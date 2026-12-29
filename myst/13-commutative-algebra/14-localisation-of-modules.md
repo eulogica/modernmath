@@ -128,6 +128,7 @@ Let $M$ and $N$ be modules.
 :::
 
 :::{prf:proof}
+  prop:tensor-product-direct-sums, thm:primes-of-a-localisation}
 (1) If $a/s=b/t$, then $(a/s)(x/1)=(b/t)(x/1)$, so $(a/s,x)\mapsto ax/s$ is well defined, and it is bilinear. So the linear map exists. It is
 $S^{-1}A$-linear. In the other direction, the elements of $S$ act bijectively on $S^{-1}A\otimes M$. So the map $x\mapsto1\otimes x$ of $M$ extends to
 $S^{-1}M$ by {prf:ref}`prop-module-of-fractions-universal-property`(2), and the extension takes $x/s$ to $\frac1s\otimes x$. The two maps are
@@ -137,15 +138,15 @@ inverse to each other, because $\frac1s\otimes ax=\frac as\otimes x$. The natura
 {prf:ref}`prop-tensor-product-direct-sums`.
 
 (3) The elements of $T$ act bijectively on $T'^{-1}(S^{-1}M)$. So the composite $M\to S^{-1}M\to T'^{-1}(S^{-1}M)$ extends to a map
-$\varphi\colon T^{-1}M\to T'^{-1}(S^{-1}M)$. The elements of $S$ act bijectively on $T^{-1}M$, so the canonical map $M\to T^{-1}M$ extends to a map
-$S^{-1}M\to T^{-1}M$, and then, since the elements of $T'$ act bijectively on $T^{-1}M$, to a map $\psi\colon T'^{-1}(S^{-1}M)\to T^{-1}M$. The composites
-$\psi\circ\varphi$ and $\varphi\circ\psi$ fix the images of the elements of $M$. By the uniqueness in
+$\varphi\colon T^{-1}M\to T'^{-1}(S^{-1}M)$. The elements of $S$ act bijectively on $T^{-1}M$, so the canonical map $M\to T^{-1}M$ extends to a
+map $S^{-1}M\to T^{-1}M$, and then, since the elements of $T'$ act bijectively on $T^{-1}M$, to a map $\psi\colon T'^{-1}(S^{-1}M)\to T^{-1}M$.
+The composites $\psi\circ\varphi$ and $\varphi\circ\psi$ fix the images of the elements of $M$. By the uniqueness in
 {prf:ref}`prop-module-of-fractions-universal-property`(2) they are the identity maps. If $\mathfrak{p}$ is disjoint from $S$, let
 $T=A\setminus\mathfrak{p}$. The fractions $t/s$ that are not in $S^{-1}\mathfrak{p}$ are those with $t\in T$
-({prf:ref}`thm-primes-of-a-localisation`). Such a fraction acts bijectively on an $S^{-1}A$-module if and only if $t/1$ does. So the localisations
-of $S^{-1}M$ with respect to $T'$ and at $S^{-1}\mathfrak{p}$ have the same universal property, and they agree. For the last statement let
-$S=\{1,f,f^2,\dots\}$ and let $T$ be the set of the products $f^ig^j$. An element of $T$ acts bijectively if $fg$ does, and $fg$ acts bijectively if and
-only if $f$ and $g$ do. So $T^{-1}M\cong M_{fg}$ and $T'^{-1}(M_f)\cong(M_f)_{g/1}$ for the same reason.
+({prf:ref}`thm-primes-of-a-localisation`). Such a fraction acts bijectively on an $S^{-1}A$-module if and only if $t/1$ does. So the
+localisations of $S^{-1}M$ with respect to $T'$ and at $S^{-1}\mathfrak{p}$ have the same universal property, and they agree. For the last
+statement let $S=\{1,f,f^2,\dots\}$ and let $T$ be the set of the products $f^ig^j$. An element of $T$ acts bijectively if $fg$ does, and $fg$
+acts bijectively if and only if $f$ and $g$ do. So $T^{-1}M\cong M_{fg}$ and $T'^{-1}(M_f)\cong(M_f)_{g/1}$ for the same reason.
 :::
 
 With item (1), {prf:ref}`thm-exactness-of-module-localisation` says that $S^{-1}A$ is a flat $A$-module. This is
@@ -183,8 +184,8 @@ $s\in S$, then $x/1=sx/s\in S^{-1}L$.
 (3) If $x_1,\dots,x_n$ generate $M$, then the fractions $x_i/1$ generate $S^{-1}M$. By (2) the map $P\mapsto\varphi^{-1}(P)$ is injective, and it
 preserves inclusions. So it takes strictly increasing and strictly decreasing sequences of submodules of $S^{-1}M$ to such sequences in $M$.
 
-(4) If $a\in\operatorname{Ann}(M)$, then $a/s$ annihilates $S^{-1}M$. Conversely, let $a/s$ annihilate $S^{-1}M$, and let $x_1,\dots,x_n$ generate $M$.
-Then $ax_i/1=0$, so $u_iax_i=0$ for some $u_i\in S$. With $u=u_1\cdots u_n$ we have $ua\in\operatorname{Ann}(M)$ and $a/s=ua/(us)$.
+(4) If $a\in\operatorname{Ann}(M)$, then $a/s$ annihilates $S^{-1}M$. Conversely, let $a/s$ annihilate $S^{-1}M$, and let $x_1,\dots,x_n$
+generate $M$. Then $ax_i/1=0$, so $u_iax_i=0$ for some $u_i\in S$. With $u=u_1\cdots u_n$ we have $ua\in\operatorname{Ann}(M)$ and $a/s=ua/(us)$.
 :::
 
 Localisation does not commute with infinite intersections. For $A=\mathbb{Z}$ and the set $S$ of the nonzero integers, the intersection of the
@@ -209,18 +210,18 @@ Let $0\to K\to M\xrightarrow{g}N\to0$ be an exact sequence of modules.
 :::{prf:proof}
 We regard $K$ as a submodule of $M$.
 
-(1) Let $p\colon A^n\to N$ be surjective with a finitely generated kernel $E$. Since $g$ is surjective, we can choose preimages of the images of the
-standard basis, and so there is a linear map $h\colon A^n\to M$ with $g\circ h=p$. Consider the map $K\to M/h(A^n)$. It is surjective: for $x\in M$
-there is $v\in A^n$ with $p(v)=g(x)$, and $x-h(v)\in K$. If $h(v)\in K$, then $p(v)=0$. So the kernel of the map is $h(E)$. So $K/h(E)$ is isomorphic to a
-quotient of $M$, and it is finitely generated. As $h(E)$ is finitely generated, so is $K$.
+(1) Let $p\colon A^n\to N$ be surjective with a finitely generated kernel $E$. Since $g$ is surjective, we can choose preimages of the images of
+the standard basis, and so there is a linear map $h\colon A^n\to M$ with $g\circ h=p$. Consider the map $K\to M/h(A^n)$. It is surjective: for
+$x\in M$ there is $v\in A^n$ with $p(v)=g(x)$, and $x-h(v)\in K$. If $h(v)\in K$, then $p(v)=0$. So the kernel of the map is $h(E)$. So $K/h(E)$
+is isomorphic to a quotient of $M$, and it is finitely generated. As $h(E)$ is finitely generated, so is $K$.
 
 (2) Let $q\colon A^n\to M$ be surjective with a finitely generated kernel. Then $N\cong A^n/q^{-1}(K)$. The module $q^{-1}(K)$ is finitely generated,
 because its submodule $\ker q$ and the quotient $q^{-1}(K)/\ker q\cong K$ are.
 
 (3) Let $q\colon A^k\to K$ and $p\colon A^n\to N$ be surjective with finitely generated kernels, and let $h\colon A^n\to M$ be as in (1). The map
 $A^k\oplus A^n\to M$, $(v,w)\mapsto q(v)+h(w)$, is surjective, since for $x\in M$ there is $w$ with $x-h(w)\in K$. Let $E$ be its kernel. If
-$(v,w)\in E$, then $p(w)=g(q(v)+h(w))=0$. So there is a map $E\to\ker p$, $(v,w)\mapsto w$. It is surjective, because $h(w)\in K$ for $w\in\ker p$, and
-its kernel is isomorphic to $\ker q$. So $E$ is finitely generated.
+$(v,w)\in E$, then $p(w)=g(q(v)+h(w))=0$. So there is a map $E\to\ker p$, $(v,w)\mapsto w$. It is surjective, because $h(w)\in K$ for
+$w\in\ker p$, and its kernel is isomorphic to $\ker q$. So $E$ is finitely generated.
 :::
 
 :::{prf:proposition} Modules of linear maps
@@ -235,8 +236,8 @@ If $M$ is finitely generated, then $\theta$ is injective. If $M$ is finitely pre
 
 :::{prf:proof}
 The map $f\mapsto S^{-1}f$ is $A$-linear, and its values are in an $S^{-1}A$-module. So $\theta$ exists by
-{prf:ref}`prop-module-of-fractions-universal-property`(2). Let $x_1,\dots,x_n$ generate $M$. If $\theta(f/s)=0$, then $f(x_i)/1=0$ for all $i$. So
-there are $u_i\in S$ with $u_if(x_i)=0$, and $u=u_1\cdots u_n$ satisfies $uf=0$. So $f/s=0$.
+{prf:ref}`prop-module-of-fractions-universal-property`(2). Let $x_1,\dots,x_n$ generate $M$. If $\theta(f/s)=0$, then $f(x_i)/1=0$ for all
+$i$. So there are $u_i\in S$ with $u_if(x_i)=0$, and $u=u_1\cdots u_n$ satisfies $uf=0$. So $f/s=0$.
 
 Let $M$ be finitely presented, with an exact sequence $A^m\xrightarrow{r}A^n\xrightarrow{p}M\to0$. A linear map from $M$ to $N$ is the same as a
 linear map $A^n\to N$ whose composite with $r$ is zero, and a linear map $A^n\to N$ is the same as an element of $N^n$. So we have an exact sequence
@@ -275,15 +276,16 @@ The same statements are true with all prime ideals instead of the maximal ideals
 :::
 
 :::{prf:proof}
+  prop:submodules-of-modules-of-fractions}
 Localisation at any prime ideal preserves exactness and inclusions, by {prf:ref}`thm-exactness-of-module-localisation`. So we have only to prove
 the implications from the maximal ideals to $A$.
 
-(1) If $x/1=0$ in $M_{\mathfrak{m}}$, then $ux=0$ for some $u\notin\mathfrak{m}$, so $\operatorname{Ann}(x)$ is not contained in $\mathfrak{m}$. If this is
-true for all $\mathfrak{m}$, then $\operatorname{Ann}(x)=A$ by {prf:ref}`cor-maximal-ideals-exist`, and $x=1x=0$.
+(1) If $x/1=0$ in $M_{\mathfrak{m}}$, then $ux=0$ for some $u\notin\mathfrak{m}$, so $\operatorname{Ann}(x)$ is not contained in $\mathfrak{m}$.
+If this is true for all $\mathfrak{m}$, then $\operatorname{Ann}(x)=A$ by {prf:ref}`cor-maximal-ideals-exist`, and $x=1x=0$.
 
-(2) For $x\in M'$ the element $g(f(x))$ is zero in all $M''_{\mathfrak{m}}$, so it is zero by (1). So $f(M')\subseteq\ker g$. Let $H=\ker g/f(M')$. By
-{prf:ref}`thm-exactness-of-module-localisation` $H_{\mathfrak{m}}$ is the quotient of $\ker g_{\mathfrak{m}}$ by the image of $f_{\mathfrak{m}}$, and
-it is zero for all $\mathfrak{m}$. So $H=0$ by (1).
+(2) For $x\in M'$ the element $g(f(x))$ is zero in all $M''_{\mathfrak{m}}$, so it is zero by (1). So $f(M')\subseteq\ker g$. Let
+$H=\ker g/f(M')$. By {prf:ref}`thm-exactness-of-module-localisation` $H_{\mathfrak{m}}$ is the quotient of $\ker g_{\mathfrak{m}}$ by the
+image of $f_{\mathfrak{m}}$, and it is zero for all $\mathfrak{m}$. So $H=0$ by (1).
 
 (3) That $f$ is zero follows from (1). The other statements are cases of (2), with $0\to M\to N$ and $M\to N\to0$.
 
@@ -291,9 +293,9 @@ it is zero for all $\mathfrak{m}$. So $H=0$ by (1).
 is zero.
 :::
 
-In (2) and (3) the maps must be given. Two modules whose localisations at all prime ideals are isomorphic need not be isomorphic. An example is the
-ideal $(2,1+\sqrt{-5})$ of $\mathbb{Z}[\sqrt{-5}\,]$, which is not principal ({prf:ref}`ex-dedekind-domains`). Its localisations at the prime ideals are nonzero principal ideals
-({prf:ref}`thm-dedekind-localisation`), so they are isomorphic to the localisations of the ring.
+In (2) and (3) the maps must be given. Two modules whose localisations at all prime ideals are isomorphic need not be isomorphic. An example is
+the ideal $(2,1+\sqrt{-5})$ of $\mathbb{Z}[\sqrt{-5}\,]$, which is not principal ({prf:ref}`ex-dedekind-domains`). Its localisations at the
+prime ideals are nonzero principal ideals ({prf:ref}`thm-dedekind-localisation`), so they are isomorphic to the localisations of the ring.
 
 :::{prf:proposition} Flatness
 :label: prop-flatness-is-local
@@ -308,12 +310,12 @@ If $M$ is flat, then $S^{-1}M$ is a flat $S^{-1}A$-module for every multiplicati
 :::
 
 :::{prf:proof}
-The last statement is {prf:ref}`prop-extension-of-scalars`(4), with {prf:ref}`thm-module-localisation-tensor-product`(1). So (1) implies (2).
-It is clear that (2) implies (3). Suppose (3), and let $f\colon L'\to L$ be injective. By
+The last statement is {prf:ref}`prop-extension-of-scalars`(4), with {prf:ref}`thm-module-localisation-tensor-product`(1). So (1)
+implies (2). It is clear that (2) implies (3). Suppose (3), and let $f\colon L'\to L$ be injective. By
 {prf:ref}`thm-module-localisation-tensor-product`(2) the localisation of $f\otimes\mathrm{id}_M$ at a maximal ideal $\mathfrak{m}$ is the map
 $f_{\mathfrak{m}}\otimes\mathrm{id}$ from $L'_{\mathfrak{m}}\otimes_{A_{\mathfrak{m}}}M_{\mathfrak{m}}$ to
-$L_{\mathfrak{m}}\otimes_{A_{\mathfrak{m}}}M_{\mathfrak{m}}$. It is injective, because $f_{\mathfrak{m}}$ is injective and $M_{\mathfrak{m}}$ is flat. So
-$f\otimes\mathrm{id}_M$ is injective by {prf:ref}`thm-local-properties-of-modules`(3).
+$L_{\mathfrak{m}}\otimes_{A_{\mathfrak{m}}}M_{\mathfrak{m}}$. It is injective, because $f_{\mathfrak{m}}$ is injective and $M_{\mathfrak{m}}$ is
+flat. So $f\otimes\mathrm{id}_M$ is injective by {prf:ref}`thm-local-properties-of-modules`(3).
 :::
 
 Let $f_1,\dots,f_r\in A$ generate the ideal $A$. By {prf:ref}`prop-principal-open-sets`(2) this means that the principal open sets
@@ -333,14 +335,15 @@ Let $f_1,\dots,f_r\in A$ generate the ideal $A$, and let $M$ be a module.
 :::
 
 :::{prf:proof}
+  lem:kernels-and-finite-presentation, prop:flatness-is-local, prop:submodules-of-modules-of-fractions}
 All properties pass from $M$ to the modules $M_{f_i}$: for (1) and (3) this follows from {prf:ref}`thm-exactness-of-module-localisation`, for (2)
 from {prf:ref}`prop-submodules-of-modules-of-fractions`(3), and for (4) from {prf:ref}`prop-flatness-is-local`. We prove the converse
 statements.
 
-(1) and (4). Let $\mathfrak{m}$ be a maximal ideal. It does not contain all $f_i$. If $f_i\notin\mathfrak{m}$, then $M_{\mathfrak{m}}$ is a localisation of
-$M_{f_i}$ at a prime ideal, by {prf:ref}`thm-module-localisation-tensor-product`(3). So the sequence of the localisations at $\mathfrak{m}$ is
-exact in (1), and $M_{\mathfrak{m}}$ is flat over $A_{\mathfrak{m}}$ in (4). So we can apply {prf:ref}`thm-local-properties-of-modules`(2) and
-{prf:ref}`prop-flatness-is-local`.
+(1) and (4). Let $\mathfrak{m}$ be a maximal ideal. It does not contain all $f_i$. If $f_i\notin\mathfrak{m}$, then $M_{\mathfrak{m}}$ is a
+localisation of $M_{f_i}$ at a prime ideal, by {prf:ref}`thm-module-localisation-tensor-product`(3). So the sequence of the localisations at
+$\mathfrak{m}$ is exact in (1), and $M_{\mathfrak{m}}$ is flat over $A_{\mathfrak{m}}$ in (4). So we can apply
+{prf:ref}`thm-local-properties-of-modules`(2) and {prf:ref}`prop-flatness-is-local`.
 
 (2) For each $i$ the module $M_{f_i}$ is generated by finitely many fractions, and we may multiply them by powers of $f_i$. So there is a finite set
 $E_i\subseteq M$ such that the fractions $x/1$ with $x\in E_i$ generate $M_{f_i}$. Let $L$ be the submodule of $M$ that is generated by
@@ -379,15 +382,16 @@ Let $M$ be a module.
 :::
 
 :::{prf:proof}
-(1) We have $M_{\mathfrak{p}}\neq0$ if and only if there is $x\in M$ with $x/1\neq0$, that is, with $ux\neq0$ for all $u\notin\mathfrak{p}$. This means
-that $\operatorname{Ann}(x)\subseteq\mathfrak{p}$. If $\operatorname{Supp}M=\varnothing$, then $M=0$ by
+  prop:submodules-of-modules-of-fractions, thm:module-localisation-tensor-product, thm:primes-of-a-localisation}
+(1) We have $M_{\mathfrak{p}}\neq0$ if and only if there is $x\in M$ with $x/1\neq0$, that is, with $ux\neq0$ for all $u\notin\mathfrak{p}$. This
+means that $\operatorname{Ann}(x)\subseteq\mathfrak{p}$. If $\operatorname{Supp}M=\varnothing$, then $M=0$ by
 {prf:ref}`thm-local-properties-of-modules`(1).
 
 (2) The sequence $0\to M'_{\mathfrak{p}}\to M_{\mathfrak{p}}\to M''_{\mathfrak{p}}\to0$ is exact. So $M_{\mathfrak{p}}=0$ if and only if
 $M'_{\mathfrak{p}}=0$ and $M''_{\mathfrak{p}}=0$.
 
-(3) By {prf:ref}`prop-submodules-of-modules-of-fractions`(1) $M_{\mathfrak{p}}$ is the sum of the submodules $(M_i)_{\mathfrak{p}}$. It is zero if and
-only if they are all zero.
+(3) By {prf:ref}`prop-submodules-of-modules-of-fractions`(1) $M_{\mathfrak{p}}$ is the sum of the submodules $(M_i)_{\mathfrak{p}}$. It is
+zero if and only if they are all zero.
 
 (4) This follows from {prf:ref}`thm-module-localisation-tensor-product`(3).
 :::
@@ -405,18 +409,19 @@ Let $M$ and $N$ be finitely generated modules, and let $I$ be an ideal of $A$.
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`prop-module-of-fractions-universal-property`(1) $M_{\mathfrak{p}}=0$ if and only if $sM=0$ for some $s\notin\mathfrak{p}$, that is, if and
-only if $\operatorname{Ann}(M)$ is not contained in $\mathfrak{p}$.
+  prop:extension-of-scalars, thm:nakayama, thm:localisation-at-a-prime, prop:support-and-exact-sequences, prop:zariski-closed-sets,
+  thm:tensor-product-free-modules}
+(1) By {prf:ref}`prop-module-of-fractions-universal-property`(1) $M_{\mathfrak{p}}=0$ if and only if $sM=0$ for some
+$s\notin\mathfrak{p}$, that is, if and only if $\operatorname{Ann}(M)$ is not contained in $\mathfrak{p}$.
 
 (2) By {prf:ref}`thm-module-localisation-tensor-product`(2) $(M\otimes N)_{\mathfrak{p}}$ is isomorphic to
-$M_{\mathfrak{p}}\otimes_{A_{\mathfrak{p}}}N_{\mathfrak{p}}$. So it is zero if one of the factors is zero. Suppose that $M_{\mathfrak{p}}\neq0$ and
-$N_{\mathfrak{p}}\neq0$, and let $k$ be the residue field of the local ring $A_{\mathfrak{p}}$. The vector spaces
+$M_{\mathfrak{p}}\otimes_{A_{\mathfrak{p}}}N_{\mathfrak{p}}$. So it is zero if one of the factors is zero. Suppose that $M_{\mathfrak{p}}\neq0$
+and $N_{\mathfrak{p}}\neq0$, and let $k$ be the residue field of the local ring $A_{\mathfrak{p}}$. The vector spaces
 $V=k\otimes_{A_{\mathfrak{p}}}M_{\mathfrak{p}}$ and $W=k\otimes_{A_{\mathfrak{p}}}N_{\mathfrak{p}}$ are the quotients of $M_{\mathfrak{p}}$ and
-$N_{\mathfrak{p}}$ by their products with the maximal ideal ({prf:ref}`prop-tensor-product-with-quotient-ring`). They are not zero, by Nakayama's
-lemma ({prf:ref}`thm-nakayama`). So $V\otimes_kW\neq0$, because it has a basis with $\dim V\cdot\dim W$ elements
-({prf:ref}`thm-tensor-product-free-modules`). By
-{prf:ref}`prop-extension-of-scalars`(3) this vector space is $k\otimes_{A_{\mathfrak{p}}}(M\otimes N)_{\mathfrak{p}}$. So
-$(M\otimes N)_{\mathfrak{p}}\neq0$.
+$N_{\mathfrak{p}}$ by their products with the maximal ideal ({prf:ref}`prop-tensor-product-with-quotient-ring`). They are not zero, by
+Nakayama's lemma ({prf:ref}`thm-nakayama`). So $V\otimes_kW\neq0$, because it has a basis with $\dim V\cdot\dim W$ elements
+({prf:ref}`thm-tensor-product-free-modules`). By {prf:ref}`prop-extension-of-scalars`(3) this vector space is
+$k\otimes_{A_{\mathfrak{p}}}(M\otimes N)_{\mathfrak{p}}$. So $(M\otimes N)_{\mathfrak{p}}\neq0$.
 
 (3) By {prf:ref}`prop-tensor-product-with-quotient-ring` $M/IM\cong(A/I)\otimes M$. So the first equality follows from (1) and (2). The second
 follows from $V(\operatorname{Ann}(M))\cap V(I)=V(\operatorname{Ann}(M)+I)$ ({prf:ref}`prop-zariski-closed-sets`(3)). By
@@ -429,21 +434,22 @@ follows from $V(\operatorname{Ann}(M))\cap V(I)=V(\operatorname{Ann}(M)+I)$ ({pr
 Let $\mathfrak{p}$ be a prime ideal of $A$, and let $f\colon M\to N$ be linear.
 
 1. If $N$ is finitely generated and $f_{\mathfrak{p}}$ is surjective, then there is $g\in A\setminus\mathfrak{p}$ such that $f_g$ is surjective.
-1. If $M$ is finitely generated, $N$ is finitely presented, and $f_{\mathfrak{p}}$ is bijective, then there is $g\in A\setminus\mathfrak{p}$ such that
-   $f_g$ is bijective.
+1. If $M$ is finitely generated, $N$ is finitely presented, and $f_{\mathfrak{p}}$ is bijective, then there is $g\in A\setminus\mathfrak{p}$
+   such that $f_g$ is bijective.
 1. If $M$ and $N$ are finitely presented and the $A_{\mathfrak{p}}$-modules $M_{\mathfrak{p}}$ and $N_{\mathfrak{p}}$ are isomorphic, then there is
    $g\in A\setminus\mathfrak{p}$ such that the $A_g$-modules $M_g$ and $N_g$ are isomorphic.
 :::
 
 :::{prf:proof}
-(1) The cokernel $C$ of $f$ is finitely generated, and $C_{\mathfrak{p}}=0$. By {prf:ref}`prop-module-of-fractions-universal-property`(1) there is
-$g\notin\mathfrak{p}$ with $gC=0$. So $C_g=0$, and $f_g$ is surjective.
+  lem:kernels-and-finite-presentation, prop:hom-and-module-localisation}
+(1) The cokernel $C$ of $f$ is finitely generated, and $C_{\mathfrak{p}}=0$. By {prf:ref}`prop-module-of-fractions-universal-property`(1)
+there is $g\notin\mathfrak{p}$ with $gC=0$. So $C_g=0$, and $f_g$ is surjective.
 
 (2) By (1) there is $s\notin\mathfrak{p}$ such that $f_s$ is surjective. Let $K$ be the kernel of $f$. By
-{prf:ref}`lem-kernels-and-finite-presentation`(1), over the ring $A_s$, the kernel $K_s$ of $f_s$ is a finitely generated $A_s$-module. Its localisation
-at the prime ideal of $A_s$ that corresponds to $\mathfrak{p}$ is $K_{\mathfrak{p}}=0$. So there is an element of $A_s$ outside this prime ideal that
-annihilates $K_s$. We may multiply it by a power of $s$ and assume that it is $t/1$ with $t\notin\mathfrak{p}$. Then $K_{st}\cong(K_s)_{t/1}=0$. Let
-$g=st$. The map $f_g$ is injective, and it is surjective because it is a localisation of $f_s$.
+{prf:ref}`lem-kernels-and-finite-presentation`(1), over the ring $A_s$, the kernel $K_s$ of $f_s$ is a finitely generated $A_s$-module. Its
+localisation at the prime ideal of $A_s$ that corresponds to $\mathfrak{p}$ is $K_{\mathfrak{p}}=0$. So there is an element of $A_s$ outside this
+prime ideal that annihilates $K_s$. We may multiply it by a power of $s$ and assume that it is $t/1$ with $t\notin\mathfrak{p}$. Then
+$K_{st}\cong(K_s)_{t/1}=0$. Let $g=st$. The map $f_g$ is injective, and it is surjective because it is a localisation of $f_s$.
 
 (3) Let $h\colon M_{\mathfrak{p}}\to N_{\mathfrak{p}}$ be an isomorphism. By {prf:ref}`prop-hom-and-module-localisation` there are a linear map
 $f\colon M\to N$ and $s\notin\mathfrak{p}$ with $h=\frac1sf_{\mathfrak{p}}$. So $f_{\mathfrak{p}}=sh$ is bijective, and (2) applies.
@@ -454,25 +460,25 @@ $f\colon M\to N$ and $s\notin\mathfrak{p}$ with $h=\frac1sf_{\mathfrak{p}}$. So 
 
 1. The support of the abelian group $\mathbb{Q}/\mathbb{Z}$ is the set of the maximal ideals of $\mathbb{Z}$. It is not closed in
    $\operatorname{Spec}\mathbb{Z}$, and $V(\operatorname{Ann}(\mathbb{Q}/\mathbb{Z}))=\operatorname{Spec}\mathbb{Z}$. Moreover
-   $\mathbb{Q}/\mathbb{Z}\otimes\mathbb{Q}/\mathbb{Z}=0$. So the items (1) and (2) of {prf:ref}`prop-support-of-finitely-generated-modules` fail for
-   some modules that are not finitely generated.
+   $\mathbb{Q}/\mathbb{Z}\otimes\mathbb{Q}/\mathbb{Z}=0$. So the items (1) and (2) of {prf:ref}`prop-support-of-finitely-generated-modules`
+   fail for some modules that are not finitely generated.
 1. Let $A$ be the ring of all sequences with values in the field $\mathbb{F}_2$ with two elements, with the operations at each index, and let
-   $\mathfrak{a}$ be the ideal of the sequences that are zero at all but finitely many indices. Let $f\colon A\to A/\mathfrak{a}$ be the quotient map, and
-   let $\mathfrak{p}$ be a prime ideal that contains $\mathfrak{a}$. Then $f_{\mathfrak{p}}$ is bijective, and $f_g$ is not injective for any
-   $g\in A\setminus\mathfrak{p}$. So in {prf:ref}`prop-isomorphisms-near-a-prime`(2) it is not enough that $N$ is finitely generated.
+   $\mathfrak{a}$ be the ideal of the sequences that are zero at all but finitely many indices. Let $f\colon A\to A/\mathfrak{a}$ be the quotient
+   map, and let $\mathfrak{p}$ be a prime ideal that contains $\mathfrak{a}$. Then $f_{\mathfrak{p}}$ is bijective, and $f_g$ is not injective for
+   any $g\in A\setminus\mathfrak{p}$. So in {prf:ref}`prop-isomorphisms-near-a-prime`(2) it is not enough that $N$ is finitely generated.
 :::
 
 :::{prf:proof}
-(1) The annihilator of the class of $m/n$ in lowest terms, with $n\geq1$, is $(n)$. The prime ideals that contain $(n)$ are generated by the prime
-factors of $n$. So by {prf:ref}`prop-support-and-exact-sequences`(1) the support is the set of the ideals $(p)$ for the prime numbers $p$. This
-set is infinite and does not contain the zero ideal. A closed set $V(a)$ with $a\neq0$ is finite, and $V(0)$ contains the zero ideal. So the support is
-not closed. An integer that annihilates $\mathbb{Q}/\mathbb{Z}$ is divisible by all $n\geq1$, so it is $0$. Let $x,y\in\mathbb{Q}/\mathbb{Z}$, and let
-$nx=0$ with $n\geq1$. There is $y'$ with $y=ny'$, and $x\otimes y=nx\otimes y'=0$.
+(1) The annihilator of the class of $m/n$ in lowest terms, with $n\geq1$, is $(n)$. The prime ideals that contain $(n)$ are generated by the
+prime factors of $n$. So by {prf:ref}`prop-support-and-exact-sequences`(1) the support is the set of the ideals $(p)$ for the prime
+numbers $p$. This set is infinite and does not contain the zero ideal. A closed set $V(a)$ with $a\neq0$ is finite, and $V(0)$ contains the zero
+ideal. So the support is not closed. An integer that annihilates $\mathbb{Q}/\mathbb{Z}$ is divisible by all $n\geq1$, so it is $0$. Let
+$x,y\in\mathbb{Q}/\mathbb{Z}$, and let $nx=0$ with $n\geq1$. There is $y'$ with $y=ny'$, and $x\otimes y=nx\otimes y'=0$.
 
 (2) Every $a\in A$ satisfies $a(1-a)=0$. If $a\in\mathfrak{p}$, then $1-a\notin\mathfrak{p}$, so $a/1=0$ in $A_{\mathfrak{p}}$. So
-$\mathfrak{a}_{\mathfrak{p}}=0$, and $f_{\mathfrak{p}}$ is bijective. Let $g\notin\mathfrak{p}$. Then $g\notin\mathfrak{a}$, so $g$ has the value $1$ at
-infinitely many indices. Let $e$ be the sequence that is $1$ at one of them and $0$ at all others. Then $e\in\mathfrak{a}$, and $g^ne=e\neq0$ for all $n$.
-So $e/1$ is a nonzero element of the kernel $\mathfrak{a}_g$ of $f_g$.
+$\mathfrak{a}_{\mathfrak{p}}=0$, and $f_{\mathfrak{p}}$ is bijective. Let $g\notin\mathfrak{p}$. Then $g\notin\mathfrak{a}$, so $g$ has the value
+$1$ at infinitely many indices. Let $e$ be the sequence that is $1$ at one of them and $0$ at all others. Then $e\in\mathfrak{a}$, and
+$g^ne=e\neq0$ for all $n$. So $e/1$ is a nonzero element of the kernel $\mathfrak{a}_g$ of $f_g$.
 :::
 
 % history
@@ -495,12 +501,12 @@ $\mathbb{Q}/\mathbb{Z}$ ((12.1)–(12.25), pp. 72–76, and (13.26)–(13.50), p
 The formalisation links to Mathlib on this page point to files on modules of fractions, in the directory
 `Mathlib/Algebra/Module/LocalizedModule`, `Basic.lean` and `Exact.lean` (by Andrew Yang and Jujian Zhang) and
 `Submodule.lean` (by Andrew Yang); to `Mathlib/RingTheory/Localization/BaseChange.lean` (by Andrew Yang and Jujian Zhang), on
-tensor products; to `Mathlib/Algebra/Module/FinitePresentation.lean` and `Mathlib/RingTheory/Support.lean` (by Andrew Yang); to
-`Mathlib/RingTheory/Spectrum/Prime/Module.lean` (by Andrew Yang); and, on local properties, to `Mathlib/RingTheory/LocalProperties/Submodule.lean`
-(by Andrew Yang and David Swinarski), `Exactness.lean` and `FinitePresentation.lean` in the same directory (by Sihan Su, Yongle
-Hu, and Yi Song), `Mathlib/RingTheory/Localization/Finiteness.lean` (by Christian Merten),
-`Mathlib/RingTheory/Flat/Localization.lean` (by Junyan Xu), and `Mathlib/RingTheory/Flat/Stability.lean` (by Christian Merten). Mathlib has the
-construction of this page, `LocalizedModule`, and a predicate, `IsLocalizedModule`: a linear map $f\colon M\to M'$ satisfies it if the
-elements of $S$ act bijectively on $M'$, if every element of $M'$ has the form $s^{-1}f(x)$, and if $f(x)=f(y)$ implies $sx=sy$ for some $s\in S$.
-Most results are stated for this predicate, over commutative semirings if subtraction is not used. A cover is there a set of elements, finite or
-not, that generates the unit ideal. The formula for the support of a tensor product was not found in Mathlib at this commit.
+tensor products; to `Mathlib/Algebra/Module/FinitePresentation.lean` and `Mathlib/RingTheory/Support.lean` (by Andrew Yang);
+and, on local properties, to `Mathlib/RingTheory/LocalProperties/Submodule.lean` (by Andrew Yang and David Swinarski),
+`Exactness.lean` and `FinitePresentation.lean` in the same directory (by Sihan Su, Yongle Hu, and Yi Song),
+`Mathlib/RingTheory/Localization/Finiteness.lean` (by Christian Merten), `Mathlib/RingTheory/Flat/Localization.lean` (by
+Junyan Xu), and `Mathlib/RingTheory/Flat/Stability.lean` (by Christian Merten). Mathlib has the construction of this page,
+`LocalizedModule`, and a predicate, `IsLocalizedModule`: a linear map $f\colon M\to M'$ satisfies it if the elements of $S$ act
+bijectively on $M'$, if every element of $M'$ has the form $s^{-1}f(x)$, and if $f(x)=f(y)$ implies $sx=sy$ for some $s\in S$. Most results are
+stated for this predicate, over commutative semirings if subtraction is not used. A cover is there a set of elements, finite or not, that
+generates the unit ideal. The formula for the support of a tensor product was not found in Mathlib at this commit.

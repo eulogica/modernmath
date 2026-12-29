@@ -71,6 +71,8 @@ component of $a^k$ of degree $km$, so $a_m^k\in I$ and $a_m\in\sqrt I$. The elem
 statement follows by induction on their number.
 :::
 
+For ideals the quotient in (1) is a case of {prf:ref}`prop-homogeneous-ideals`, on algebras that are graded by any commutative monoid.
+
 :::{prf:proposition} Homogeneous prime ideals
 :label: prop-homogeneous-prime-ideals
 
@@ -447,17 +449,18 @@ The definitions and the results on homogeneous ideals and on Noetherian graded r
 from the books of Matsumura and of Atiyah and Macdonald (Section 13, pp. 92–103 of
 {cite}`Matsumura1986`) (Chapter 10, pp. 106–111 of {cite}`AtiyahMacdonald1969`), with the graded
 form of Nakayama's lemma as in the book of Altman and Kleiman (Chapter 20, pp. 116–122 of
-{cite}`AltmanKleiman2013`). Homogeneous prime avoidance is taken from the Stacks Project, which
-also has most of the other results on this page (Tags 00JL and 00JM of {cite}`StacksProject`).
+{cite}`AltmanKleiman2013`). Homogeneous prime avoidance is taken from the Stacks Project (Tag 00JS
+of {cite}`StacksProject`), whose sections on the homogeneous prime spectrum and on Noetherian
+graded rings have several other results of this page (Tags 00JM and 00JV of
+{cite}`StacksProject`).
 
 The rings $S_{(f)}$ and the Veronese subrings are in the second chapter of the *Éléments de
 géométrie algébrique* of Grothendieck, written with the collaboration of Dieudonné, where they
 serve to construct the homogeneous prime spectrum of a graded ring: the finiteness of $S^{(d)}$,
 the isomorphism of $S_{(fg)}$ with a localisation of $S_{(f)}$, the isomorphism of $S_{(f)}$ with
 $S^{(d)}/(f-1)S^{(d)}$, and the map from the homogeneous prime ideals to the prime ideals of
-$S_{(f)}$ are in 2.1.6, 2.2.2, 2.2.5, and 2.3.6 there, according to the synopsis of Haiman
-{cite:p}`EGAII` (pp. 1–4 of {cite}`Haiman2018EGAII`). This page follows the book of Bosch in this
-part (Section 9.1, pp. 404–417 of {cite}`Bosch2013Algebraic`).
+$S_{(f)}$ are in 2.1.6, 2.2.2, 2.2.5, and 2.3.6 there (pp. 21–27 of {cite}`EGAII`). This page
+follows the book of Bosch in this part (Section 9.1, pp. 404–417 of {cite}`Bosch2013Algebraic`).
 
 The Rees algebra is named after David Rees. According to his obituary by Sharp, he used the
 extended Rees algebra in a paper of 1956 to reduce questions on the powers of an ideal to the case
@@ -474,11 +477,13 @@ The formalisation links to Mathlib on this page point to files in the directory 
 `Basic.lean` (by Eric Wieser, Kevin Buzzard, Jujian Zhang, and Fangming Li), `Homogeneous/Submodule.lean`,
 `Homogeneous/Ideal.lean`, `Radical.lean`, and `HomogeneousLocalization.lean` (by Jujian Zhang and Eric Wieser),
 `Noetherian.lean` (by Fangming Li), and `FiniteType.lean` (by Kevin Buzzard, Harald Carlens, Andrew Yang, and Jujian Zhang);
-to `Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean` (by Jujian Zhang and Andrew Yang); and to
+to `Mathlib/Algebra/GradedMonoid.lean` (by Eric Wieser) and `Mathlib/Algebra/Module/GradedModule.lean` (by Jujian Zhang); to
+`Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean` (by Jujian Zhang and Andrew Yang); and to
 `Mathlib/RingTheory/ReesAlgebra.lean` (by Andrew Yang). In Mathlib the degrees are in an arbitrary additive monoid, and a grading of a
 ring is a family of subgroups or submodules with the type class `GradedRing`. The results on prime ideals and radicals are stated there
 for linearly ordered cancellative monoids of degrees, so they hold for the gradings by $\mathbb{Z}$ of this page. Other links point to Tau Ceti:
-to files in the directory `TauCeti/RingTheory/GradedAlgebra` on Nakayama's lemma, on finiteness, and on Veronese subrings, to
-`TauCeti/AlgebraicGeometry/ProjectiveSpectrum/FiniteSet.lean` on homogeneous prime avoidance, and to files in the directories
-`TauCeti/RingTheory/ReesAlgebra` and `TauCeti/RingTheory/Ideal` on the Rees algebra and the associated graded ring of an
-ideal. The statement that the minimal prime ideals of a graded ring are homogeneous was not found in Mathlib or Tau Ceti at these commits.
+to files in the directory `TauCeti/RingTheory/GradedAlgebra` on Nakayama's lemma, on finiteness, on rings of fractions, and on Veronese
+subrings, to `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/FiniteSet.lean` on homogeneous prime avoidance, and to files in the
+directories `TauCeti/RingTheory/ReesAlgebra` and `TauCeti/RingTheory/Ideal` on the Rees algebra and the associated graded
+ring of an ideal. The statement that the minimal prime ideals of a graded ring are homogeneous was not found in Mathlib or Tau Ceti at these
+commits.

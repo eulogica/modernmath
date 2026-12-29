@@ -116,13 +116,13 @@ So in a unique factorisation domain the irreducible elements are the prime eleme
 
 :::{prf:proof}
 (1)$\Rightarrow$(3). Let $c$ be irreducible, and let $ab=cd$ with $a,b\in A$. If $a=0$ or $b=0$, then $c$ divides one of them, and if $a$ is
-invertible, then $b=ca^{-1}d$; likewise for $b$. Otherwise $d\neq0$, and $a$ and $b$ are products of irreducible elements. Together these
-give a factorisation of $ab$. The product $cd$ has a factorisation in which $c$ or an element associated with $c$ occurs. So $c$ is associated
-with one of the irreducible factors of $a$ or of $b$, by the uniqueness, and $c\mid a$ or $c\mid b$. For the chain condition let $\ell(a)$, for
-a nonzero $a$, be the number of the irreducible factors in a factorisation of $a$, and let $\ell(a)=0$ if $a$ is invertible. By the uniqueness
-this is well defined, and $\ell(ab)=\ell(a)+\ell(b)$. Now let $(a_1)\subseteq(a_2)\subseteq\cdots$. If all $a_n$ are $0$, there is nothing to
-prove, and otherwise we may leave out the first members and assume that $a_1\neq0$. Since $a_{n+1}$ divides $a_n$, we have
-$\ell(a_{n+1})\leq\ell(a_n)$, with equality only if the quotient is invertible, that is, if $(a_{n+1})=(a_n)$. A decreasing sequence of natural numbers becomes constant.
+invertible, then $b=ca^{-1}d$; likewise for $b$. Otherwise $d\neq0$, and $a$ and $b$ are products of irreducible elements. Together these give a
+factorisation of $ab$. The product $cd$ has a factorisation in which $c$ or an element associated with $c$ occurs. So $c$ is associated with one
+of the irreducible factors of $a$ or of $b$, by the uniqueness, and $c\mid a$ or $c\mid b$. For the chain condition let $\ell(a)$, for a nonzero
+$a$, be the number of the irreducible factors in a factorisation of $a$, and let $\ell(a)=0$ if $a$ is invertible. By the uniqueness this is well
+defined, and $\ell(ab)=\ell(a)+\ell(b)$. Now let $(a_1)\subseteq(a_2)\subseteq\cdots$. If all $a_n$ are $0$, there is nothing to prove, and
+otherwise we may leave out the first members and assume that $a_1\neq0$. Since $a_{n+1}$ divides $a_n$, we have $\ell(a_{n+1})\leq\ell(a_n)$,
+with equality only if the quotient is invertible, that is, if $(a_{n+1})=(a_n)$. A decreasing sequence of natural numbers becomes constant.
 
 (3)$\Rightarrow$(4). Let $B$ be the set of the elements that are neither zero nor invertible and are not products of irreducible elements.
 Let $a\in B$. Then $a$ is not irreducible, so $a=bc$, where neither $b$ nor $c$ is invertible. One of them is in $B$, since otherwise $a$
@@ -302,6 +302,7 @@ Let $A$ be a unique factorisation domain with field of fractions $K$.
 :::
 
 :::{prf:proof}
+  prop:irreducible-and-prime-elements}
 (1) Prime elements of $A$ are prime in $A[X]$ by {prf:ref}`lem-gauss-lemma-polynomials`(1). Let $f$ be a primitive polynomial of positive
 degree that is irreducible in $K[X]$. It is a prime element of $K[X]$ by {prf:ref}`prop-factorisation-in-pids`. If $f$ divides $gh$ in
 $A[X]$, then it divides $g$ or $h$ in $K[X]$, and so also in $A[X]$, by {prf:ref}`thm-factors-over-the-fraction-field`(2). So $f$ is a
@@ -436,6 +437,7 @@ Let $A$ be an integral domain and $S$ a multiplicative set in $A$ with $0\notin 
 :::
 
 :::{prf:proof}
+  prop:prime-ideal-quotients}
 Since $0\notin S$, we may regard $A$ as a subring of $S^{-1}A$, and $S^{-1}A$ as a subring of $K$
 ({prf:ref}`thm-localisation-universal-property`).
 
@@ -478,6 +480,7 @@ $A$ ({prf:ref}`prop-prime-ideal-quotients`(3)). This is $(a)$, so $a$ is a prime
 :::
 
 :::{prf:proof}
+  cor:noetherian-permanence, prop:prime-ideal-quotients}
 (1) The norm $N(a+b\sqrt{-5})=a^2+5b^2$ is multiplicative, because it is the product of the number and its complex conjugate. So an element
 of norm $1$ is invertible, and conversely an invertible element has norm $1$, so it is $1$ or $-1$. The norms of the four elements are $4$,
 $9$, $6$, and $6$. If one of them were a product of two elements that are not invertible, then one factor would have the norm $2$ or $3$. But
@@ -553,19 +556,21 @@ without the assumption that the ring is Noetherian (Chapter 15, pp. 307–322 an
 
 The formalisation links to Mathlib on this page point to files on divisibility, `Mathlib/Algebra/Group/Irreducible/Defs.lean` (by
 Johannes Hölzl, Jens Wagemaker, and Yaël Dillies), `Mathlib/Algebra/Prime/Defs.lean`,
-`Mathlib/Algebra/GroupWithZero/Associated.lean`, and `Mathlib/Algebra/GCDMonoid/Basic.lean` (by Johannes Hölzl and Jens
-Wagemaker), and `Mathlib/RingTheory/Ideal/Maximal.lean` (by Kenny Lau, Chris Hughes, and Mario Carneiro); on unique factorisation, in
-the directory `Mathlib/RingTheory/UniqueFactorizationDomain`, `Defs.lean`, `Basic.lean`, `Ideal.lean`, and
+`Mathlib/Algebra/Divisibility/Units.lean`, `Mathlib/Algebra/GroupWithZero/Associated.lean`, and
+`Mathlib/Algebra/GCDMonoid/Basic.lean` (by Johannes Hölzl and Jens Wagemaker), and `Mathlib/RingTheory/Ideal/Maximal.lean`
+(by Kenny Lau, Chris Hughes, and Mario Carneiro); on unique factorisation, in the directory
+`Mathlib/RingTheory/UniqueFactorizationDomain`, `Defs.lean`, `Basic.lean`, `Ideal.lean`, and
 `GCDMonoid.lean` (by Johannes Hölzl, Jens Wagemaker, and Aaron Anderson), and `Kaplansky.lean` (by Riccardo Brasca and Emilie
 Uthaiwat); `Mathlib/RingTheory/PrincipalIdealDomain.lean` (by Chris Hughes and Morenikeji Neri); on polynomials, in the directory
-`Mathlib/RingTheory/Polynomial`, `Content.lean` and `GaussLemma.lean` (by Aaron Anderson), `Basic.lean` and
-`UniqueFactorization.lean` (by Kenny Lau), `Eisenstein/Criterion.lean` (by Chris Hughes and Antoine Chambert-Loir), and
+`Mathlib/RingTheory/Polynomial`, `Content.lean` and `GaussLemma.lean` (by Aaron Anderson), `Basic.lean`
+and `UniqueFactorization.lean` (by Kenny Lau), `Eisenstein/Criterion.lean` (by Chris Hughes and Antoine Chambert-Loir), and
 `RationalRoot.lean` (by Anne Baanen); and on prime ideals of height one and rings of fractions,
-`Mathlib/RingTheory/Ideal/UFD.lean` (by Yongle Hu) and `Mathlib/GroupTheory/MonoidLocalization/UniqueFactorization.lean` (by
-Yongle Hu and Junyan Xu). Mathlib defines unique factorisation for a commutative monoid with zero in which nonzero elements can be cancelled,
+`Mathlib/RingTheory/Ideal/UFD.lean` (by Yongle Hu), `Mathlib/GroupTheory/MonoidLocalization/UniqueFactorization.lean` (by
+Yongle Hu and Junyan Xu), and `Mathlib/RingTheory/Localization/NumDen.lean` (by Kenny Lau, Mario Carneiro, Johan Commelin, Amelia
+Livingston, and Anne Baanen). Mathlib defines unique factorisation for a commutative monoid with zero in which nonzero elements can be cancelled,
 `UniqueFactorizationMonoid`: strict divisibility is well founded, and an element is irreducible if and only if it is prime. For the
 multiplicative monoid of an integral domain this is condition (3) of {prf:ref}`thm-ufd-prime-elements`, and the equivalence with (2) and with
-the definition of this page is proved in `Basic.lean`. The lemma of {prf:ref}`thm-nagata-ufd`(2) is there for the powers of one prime
-element of a Noetherian domain; a version for a general multiplicative set was not found in Mathlib at this commit. The link to Tau Ceti (by the
-Tau Ceti contributors) points to `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, on the ring
+the definition of this page is proved in `Basic.lean`. The lemma of {prf:ref}`thm-nagata-ufd`(2) is there for the powers of one
+prime element of a Noetherian domain; a version for a general multiplicative set was not found in Mathlib at this commit. The link to Tau Ceti
+(by the Tau Ceti contributors) points to `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, on the ring
 $\mathbb{Z}[\sqrt{-5}\,]$.

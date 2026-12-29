@@ -464,11 +464,11 @@ exchange of summands are taken from his book (Section 3.4, pp. 110–115 of {cit
 The formalisation links to Mathlib on this page point to `Mathlib/RingTheory/SimpleModule/Basic.lean` (by Aaron Anderson);
 `Mathlib/Order/JordanHolder.lean` (by Chris Hughes), which proves the Jordan–Hölder theorem for lattices with a relation of
 isomorphism between intervals; `Mathlib/RingTheory/FiniteLength.lean` (by Junyan Xu); `Mathlib/RingTheory/Length.lean` (by
-Andrew Yang); `Mathlib/RingTheory/LocalRing/Length.lean` (by Thomas Browning); and `Mathlib/RingTheory/Artinian/Module.lean`
-(by Chris Hughes). In Mathlib the length is an element of $\mathbb{N}\cup\{\infty\}$, defined as the greatest length of a chain of submodules,
-and the predicate `IsFiniteLength` is defined by induction: the zero module has it, and so has $M$ if a submodule $N$ with $M/N$ simple
-has it. Some links point to Tau Ceti: the results on the support and on localisations to the files `Support.lean` and
-`Localization.lean` in the directory `TauCeti/RingTheory/Length`, and the Krull–Schmidt theorem with Fitting's lemma to the
-files `Indecomposable.lean`, `Existence.lean`, and `Uniqueness.lean` in
-`TauCeti/RingTheory/KrullSchmidt`. The decomposition of a module of finite length into its localisations was not found in Mathlib or
-Tau Ceti at these commits.
+Andrew Yang); `Mathlib/RingTheory/LocalRing/Length.lean` (by Thomas Browning); `Mathlib/RingTheory/Artinian/Module.lean` (by
+Chris Hughes); and `Mathlib/RingTheory/Noetherian/Orzech.lean` (by Mario Carneiro and Kevin Buzzard). In Mathlib the length is an
+element of $\mathbb{N}\cup\{\infty\}$, defined as the greatest length of a chain of submodules, and the predicate `IsFiniteLength` is
+defined by induction: the zero module has it, and so has $M$ if a submodule $N$ with $M/N$ simple has it. Some links point to Tau Ceti: the
+results on the support and on localisations to the files `Support.lean` and `Localization.lean` in the directory
+`TauCeti/RingTheory/Length`, and the Krull–Schmidt theorem with Fitting's lemma to the files `Indecomposable.lean`,
+`Existence.lean`, and `Uniqueness.lean` in `TauCeti/RingTheory/KrullSchmidt`. The decomposition of a module of
+finite length into its localisations was not found in Mathlib or Tau Ceti at these commits.

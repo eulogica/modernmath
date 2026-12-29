@@ -26,9 +26,8 @@ in Definition~\ref{def:flat-module}, and finitely presented modules as in Defini
 \begin{definition}[Locally free module]\label{def:locally-free-module}
 \uses{def:module-of-fractions}
 \source{\cite[(13.49), p.~82]{AltmanKleiman2013}; \cite[Section~4.4, Definition~2, p.~136]{Bosch2013Algebraic}}
-A module $M$ is \emph{locally
-  free of finite rank} if there are $f_1,\dots,f_r\in A$ that generate the ideal $A$ such that the $A_{f_i}$-module $M_{f_i}$ has a finite basis
-  for $i=1,\dots,r$.
+A module $M$ is \emph{locally free of finite rank} if there are $f_1,\dots,f_r\in A$ that generate the ideal $A$ such that the $A_{f_i}$-module
+$M_{f_i}$ has a finite basis for $i=1,\dots,r$.
 \end{definition}
 
 Equivalently, every prime ideal $\mathfrak{p}$ has an element $f\in A\setminus\mathfrak{p}$ such that $M_f$ has a finite basis over $A_f$.
@@ -80,10 +79,10 @@ In that case $M_{\mathfrak{p}}$ is a free $A_{\mathfrak{p}}$-module with a finit
   lem:flat-modules-over-local-rings, prop:isomorphisms-near-a-prime, prop:modules-on-a-cover, prop:hom-and-module-localisation,
   thm:module-localisation-tensor-product, thm:commutative-rings-orzech-property, thm:local-properties-of-modules, cor:maximal-ideals-exist,
   thm:primes-of-a-localisation, def:locally-free-module}
-(1) implies (2). By Proposition~\ref{prop:projective-modules-are-direct-summands}(3)
-  there are a module $Q$ and an isomorphism $M\oplus Q\cong A^n$. So $M$ is flat, by Proposition~\ref{prop:flat-modules}(3). The projections make
-  $Q$ a quotient of $A^n$, so that $Q$ is finitely generated, and $M$ the quotient of $A^n$ by a submodule that is isomorphic to $Q$. So $M$ is
-  finitely presented, by Lemma~\ref{lem:kernels-and-finite-presentation}(2).
+(1) implies (2). By Proposition~\ref{prop:projective-modules-are-direct-summands}(3) there are a module $Q$ and an isomorphism
+$M\oplus Q\cong A^n$. So $M$ is flat, by Proposition~\ref{prop:flat-modules}(3). The projections make $Q$ a quotient of $A^n$, so that $Q$ is
+finitely generated, and $M$ the quotient of $A^n$ by a submodule that is isomorphic to $Q$. So $M$ is finitely presented, by
+Lemma~\ref{lem:kernels-and-finite-presentation}(2).
 
 (2) implies (3). The $A_{\mathfrak{m}}$-module $M_{\mathfrak{m}}$ is finitely generated, and it is flat by
 Proposition~\ref{prop:flatness-is-local}. So it is free, by Lemma~\ref{lem:flat-modules-over-local-rings}.
@@ -128,19 +127,18 @@ presented.
 \begin{proposition}[The free locus]\label{prop:free-locus}
 \uses{def:finitely-presented-module, def:prime-spectrum, def:module-of-fractions, def:projective-module}
 \source{\cite[Theorem~4.10(ii), p.~28]{Matsumura1986} (that $U$ is open)}
-Let $M$ be a finitely presented module, and let $U$ be the set of the
-  prime ideals $\mathfrak{p}$ for which the $A_{\mathfrak{p}}$-module $M_{\mathfrak{p}}$ is free. Then $U$ is an open subset of
-  $\operatorname{Spec}A$. For $f\in A$ we have $D(f)\subseteq U$ if and only if the $A_f$-module $M_f$ is projective. In particular
-  $U=\operatorname{Spec}A$ if and only if $M$ is projective.
+Let $M$ be a finitely presented module, and let $U$ be the set of the prime ideals $\mathfrak{p}$ for which the $A_{\mathfrak{p}}$-module
+$M_{\mathfrak{p}}$ is free. Then $U$ is an open subset of $\operatorname{Spec}A$. For $f\in A$ we have $D(f)\subseteq U$ if and only if the
+$A_f$-module $M_f$ is projective. In particular $U=\operatorname{Spec}A$ if and only if $M$ is projective.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:isomorphisms-near-a-prime, thm:module-localisation-tensor-product, thm:locally-free-modules, thm:exactness-of-module-localisation,
   thm:primes-of-a-localisation}
-Let $\mathfrak{p}\in U$. As in the proof of Theorem~\ref{thm:locally-free-modules} we have
-  $M_{\mathfrak{p}}\cong(A^n)_{\mathfrak{p}}$ for some $n$, and there is $g\in A\setminus\mathfrak{p}$ with $M_g\cong(A_g)^n$, by
-  Proposition~\ref{prop:isomorphisms-near-a-prime}(3). For $\mathfrak{q}\in D(g)$ the module $M_{\mathfrak{q}}$ is a localisation of $M_g$, by
-  Theorem~\ref{thm:module-localisation-tensor-product}(3), so it is free. Hence $\mathfrak{p}\in D(g)\subseteq U$, and $U$ is open.
+Let $\mathfrak{p}\in U$. As in the proof of Theorem~\ref{thm:locally-free-modules} we have $M_{\mathfrak{p}}\cong(A^n)_{\mathfrak{p}}$ for some
+$n$, and there is $g\in A\setminus\mathfrak{p}$ with $M_g\cong(A_g)^n$, by Proposition~\ref{prop:isomorphisms-near-a-prime}(3). For
+$\mathfrak{q}\in D(g)$ the module $M_{\mathfrak{q}}$ is a localisation of $M_g$, by Theorem~\ref{thm:module-localisation-tensor-product}(3), so
+it is free. Hence $\mathfrak{p}\in D(g)\subseteq U$, and $U$ is open.
 
 Let $f\in A$. The $A_f$-module $M_f$ is finitely presented: if $A^m\to A^n\to M\to0$ is exact, then so is $(A_f)^m\to(A_f)^n\to M_f\to0$, by
 Theorem~\ref{thm:exactness-of-module-localisation}. The prime ideals of $A_f$ are the ideals $\mathfrak{q}A_f$ with $\mathfrak{q}\in D(f)$, by
@@ -154,11 +152,10 @@ this is the last statement.
 \begin{definition}[Rank of a locally free module]\label{def:rank-of-a-locally-free-module}
 \uses{def:locally-free-module, thm:locally-free-modules, thm:commutative-rings-orzech-property}
 \source{\cite[p.~166]{Matsumura1986}}
-Let $M$ be locally free of finite rank, and let $\mathfrak{p}$ be a prime ideal. The \emph{rank}
-  $\operatorname{rank}_{\mathfrak{p}}(M)$ of $M$ at $\mathfrak{p}$ is the number of elements of a basis of the free $A_{\mathfrak{p}}$-module
-  $M_{\mathfrak{p}}$ (Theorem~\ref{thm:locally-free-modules}). It does not depend on the basis, by
-  Theorem~\ref{thm:commutative-rings-orzech-property}(3), because $A_{\mathfrak{p}}\neq0$. The module $M$ \emph{has rank} $n$ if
-  $\operatorname{rank}_{\mathfrak{p}}(M)=n$ for every prime ideal $\mathfrak{p}$.
+Let $M$ be locally free of finite rank, and let $\mathfrak{p}$ be a prime ideal. The \emph{rank} $\operatorname{rank}_{\mathfrak{p}}(M)$ of $M$
+at $\mathfrak{p}$ is the number of elements of a basis of the free $A_{\mathfrak{p}}$-module $M_{\mathfrak{p}}$
+(Theorem~\ref{thm:locally-free-modules}). It does not depend on the basis, by Theorem~\ref{thm:commutative-rings-orzech-property}(3), because
+$A_{\mathfrak{p}}\neq0$. The module $M$ \emph{has rank} $n$ if $\operatorname{rank}_{\mathfrak{p}}(M)=n$ for every prime ideal $\mathfrak{p}$.
 \end{definition}
 
 \begin{proposition}[Properties of the rank]\label{prop:rank-of-locally-free-modules}
@@ -183,12 +180,11 @@ Let $M$ and $N$ be locally free of finite rank.
 \uses{thm:locally-free-modules, thm:clopen-sets-and-idempotents, thm:module-localisation-tensor-product, prop:hom-and-module-localisation,
   thm:tensor-product-free-modules, prop:extension-of-scalars, thm:commutative-rings-orzech-property, thm:local-properties-of-modules,
   prop:local-ring-criterion, def:locally-free-module}
-(1) The function is locally constant by (5) of Theorem~\ref{thm:locally-free-modules}. So
-  the set of the prime ideals at which it has a given value is open, and so is its complement, the union of the sets for the other values. By
-  Theorem~\ref{thm:clopen-sets-and-idempotents} the set is $D(e)$ for an idempotent $e$. If $0$ and $1$ are the only idempotents, it is empty or
-  equal to $\operatorname{Spec}A$, so the function is constant. Let $e$ be idempotent, that is, $e(1-e)=0$. In an integral domain $e=0$ or $e=1$.
-  In a local ring one of the elements $e$ and $1-e$ is invertible, by Proposition~\ref{prop:local-ring-criterion}, since their sum is $1$, and
-  then the other one is $0$.
+(1) The function is locally constant by (5) of Theorem~\ref{thm:locally-free-modules}. So the set of the prime ideals at which it has a given
+value is open, and so is its complement, the union of the sets for the other values. By Theorem~\ref{thm:clopen-sets-and-idempotents} the set is
+$D(e)$ for an idempotent $e$. If $0$ and $1$ are the only idempotents, it is empty or equal to $\operatorname{Spec}A$, so the function is
+constant. Let $e$ be idempotent, that is, $e(1-e)=0$. In an integral domain $e=0$ or $e=1$. In a local ring one of the elements $e$ and $1-e$ is
+invertible, by Proposition~\ref{prop:local-ring-criterion}, since their sum is $1$, and then the other one is $0$.
 
 (2) Let $f_1,\dots,f_r$ and $g_1,\dots,g_s$ be as in Definition~\ref{def:locally-free-module} for $M$ and $N$. The products $f_ig_j$ generate the
 ideal $A$. For $h=f_ig_j$ the $A_h$-modules $M_h$ and $N_h$ are localisations of $M_{f_i}$ and $N_{g_j}$, by
@@ -249,8 +245,7 @@ In that case every module $N$ as in (2) is isomorphic to $M^*$, and every endomo
 \begin{proof}
 \uses{prop:tensor-product-isomorphisms, prop:projective-modules-are-direct-summands, thm:locally-free-modules, prop:rank-of-locally-free-modules,
   thm:module-localisation-tensor-product, prop:hom-and-module-localisation, thm:local-properties-of-modules, cor:maximal-ideals-exist}
-(1)
-  implies (2), with $N=M^*$.
+(1) implies (2), with $N=M^*$.
 
 (2) implies (3). Let $u\colon M\otimes N\to A$ be an isomorphism, and let $u\bigl(\sum_{i=1}^rx_i\otimes y_i\bigr)=1$. By
 Proposition~\ref{prop:tensor-product-isomorphisms} there are isomorphisms $w$ and $v$ from $M\otimes N\otimes M$ to $M$ with
@@ -295,9 +290,8 @@ $1$.
 \begin{definition}[Picard group]\label{def:picard-group}
 \uses{def:invertible-module, prop:picard-group}
 \source{\cite[p.~166]{Matsumura1986}; \cite[Definition~3.1.1, p.~20]{Weibel2013}; \cite[(25.22), pp.~155--156]{AltmanKleiman2013}}
-The
-  \emph{Picard group} $\operatorname{Pic}(A)$ is the set of the isomorphism classes $[M]$ of the invertible $A$-modules, with the multiplication
-  $[M][N]=[M\otimes N]$. It is an abelian group, by Proposition~\ref{prop:picard-group}(1).
+The \emph{Picard group} $\operatorname{Pic}(A)$ is the set of the isomorphism classes $[M]$ of the invertible $A$-modules, with the
+multiplication $[M][N]=[M\otimes N]$. It is an abelian group, by Proposition~\ref{prop:picard-group}(1).
 \end{definition}
 
 The isomorphism classes form a set, because every invertible module is finitely generated and hence isomorphic to a quotient of $A^n$ for some $n$.
@@ -318,12 +312,11 @@ The isomorphism classes form a set, because every invertible module is finitely 
 \begin{proof}
 \uses{thm:invertible-modules, prop:tensor-product-isomorphisms, prop:extension-of-scalars, thm:chinese-remainder, thm:nakayama,
   thm:local-properties-of-modules, prop:rank-of-locally-free-modules, thm:exactness-of-module-localisation}
-(1) By
-  Proposition~\ref{prop:tensor-product-isomorphisms}
-  $(M\otimes N)\otimes(M^*\otimes N^*)\cong(M\otimes M^*)\otimes(N\otimes N^*)\cong A\otimes A\cong A$. So $M\otimes N$ is invertible, by
-  Theorem~\ref{thm:invertible-modules}, and so is $M^*$, since $M^*\otimes M\cong A$. Isomorphic modules have isomorphic tensor products, so the
-  multiplication is well defined. It is associative and commutative with the unit element $[A]$, by
-  Proposition~\ref{prop:tensor-product-isomorphisms}, and $[M^*][M]=[A]$.
+(1) By Proposition~\ref{prop:tensor-product-isomorphisms}
+$(M\otimes N)\otimes(M^*\otimes N^*)\cong(M\otimes M^*)\otimes(N\otimes N^*)\cong A\otimes A\cong A$. So $M\otimes N$ is invertible, by
+Theorem~\ref{thm:invertible-modules}, and so is $M^*$, since $M^*\otimes M\cong A$. Isomorphic modules have isomorphic tensor products, so the
+multiplication is well defined. It is associative and commutative with the unit element $[A]$, by
+Proposition~\ref{prop:tensor-product-isomorphisms}, and $[M^*][M]=[A]$.
 
 (2) By Proposition~\ref{prop:extension-of-scalars}(3) $(B\otimes M)\otimes_B(B\otimes N)\cong B\otimes(M\otimes N)$. For $N=M^*$ this is
 isomorphic to $B$, so $B\otimes M$ is invertible, by Theorem~\ref{thm:invertible-modules}, and the map is a homomorphism. The other statements
@@ -362,10 +355,9 @@ Let $A$ be an integral domain with field of fractions $K$.
 \begin{proof}
 \uses{prop:invertible-ideals, prop:projective-modules-are-direct-summands, thm:locally-free-modules, prop:rank-of-locally-free-modules,
   thm:invertible-modules, thm:exactness-of-module-localisation, thm:module-localisation-tensor-product, cor:dedekind-fractional-ideals}
-First,
-  let $I$ be a nonzero fractional ideal, and let $\varphi\colon I\to K$ be linear. Then there is exactly one $y\in K$ with $\varphi(z)=yz$ for
-  all $z\in I$. Indeed, let $d\in A$ be nonzero with $dI\subseteq A$, and let $z,z'\in I$ be nonzero. Then
-  $dz\,\varphi(z')=\varphi(dzz')=dz'\,\varphi(z)$, so $\varphi(z)/z$ does not depend on $z$.
+First, let $I$ be a nonzero fractional ideal, and let $\varphi\colon I\to K$ be linear. Then there is exactly one $y\in K$ with $\varphi(z)=yz$
+for all $z\in I$. Indeed, let $d\in A$ be nonzero with $dI\subseteq A$, and let $z,z'\in I$ be nonzero. Then
+$dz\,\varphi(z')=\varphi(dzz')=dz'\,\varphi(z)$, so $\varphi(z)/z$ does not depend on $z$.
 
 Secondly, the map $K\otimes I\to K$, $a\otimes z\mapsto az$, is bijective. By Theorem~\ref{thm:module-localisation-tensor-product}(1) it is
 identified with the map $I_{(0)}\to K$, $z/s\mapsto s^{-1}z$. This is the localisation of the inclusion $I\to K$, so it is injective, by
@@ -404,17 +396,17 @@ Corollary~\ref{cor:dedekind-fractional-ideals}.
 \begin{proposition}[Unique factorisation domains]\label{prop:picard-group-of-a-ufd}
 \uses{def:picard-group, def:unique-factorisation-domain, def:greatest-common-divisor}
 \source{\cite[(25.12), p.~154]{AltmanKleiman2013}}
-Let $A$ be an integral domain in which any two elements have a greatest common divisor, for
-  example a unique factorisation domain. Then every invertible fractional ideal of $A$ is principal, and $\operatorname{Pic}(A)$ is trivial.
+Let $A$ be an integral domain in which any two elements have a greatest common divisor, for example a unique factorisation domain. Then every
+invertible fractional ideal of $A$ is principal, and $\operatorname{Pic}(A)$ is trivial.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:gcd-in-ufds, prop:invertible-ideals, thm:picard-group-of-a-domain}
-In a unique factorisation domain any two elements have a greatest
-  common divisor, by Proposition~\ref{prop:gcd-in-ufds}(1). By induction the same is true for finitely many elements. Let $I$ be an invertible
-  fractional ideal. It is finitely generated and not zero, by Proposition~\ref{prop:invertible-ideals}(2). After multiplication by a nonzero
-  element of $A$ we have $I=(a_1,\dots,a_n)$ with $a_i\in A$. Let $g$ be a greatest common divisor of $a_1,\dots,a_n$, and let
-  $J=g^{-1}I=(b_1,\dots,b_n)$ with $a_i=gb_i$. If $h$ divides all $b_i$, then $gh$ divides all $a_i$ and hence $g$, so $h$ is invertible.
+In a unique factorisation domain any two elements have a greatest common divisor, by Proposition~\ref{prop:gcd-in-ufds}(1). By induction the same
+is true for finitely many elements. Let $I$ be an invertible fractional ideal. It is finitely generated and not zero, by
+Proposition~\ref{prop:invertible-ideals}(2). After multiplication by a nonzero element of $A$ we have $I=(a_1,\dots,a_n)$ with $a_i\in A$. Let
+$g$ be a greatest common divisor of $a_1,\dots,a_n$, and let $J=g^{-1}I=(b_1,\dots,b_n)$ with $a_i=gb_i$. If $h$ divides all $b_i$, then $gh$
+divides all $a_i$ and hence $g$, so $h$ is invertible.
 
 We claim that $J^{-1}=A$. Since $J\subseteq A$, we have $A\subseteq J^{-1}$. Let $x\in J^{-1}$, and write $x=u/v$ with relatively prime
 $u,v\in A$, by Proposition~\ref{prop:gcd-in-ufds}(3). Then $xb_i\in A$, so $v$ divides $ub_i$, and by Proposition~\ref{prop:gcd-in-ufds}(2) it
@@ -489,7 +481,8 @@ projective modules, is on another page (\ref{sec:grothendieck-group-of-a-ring}).
 
 The formalisation links to Mathlib on this page point to \nolinkurl{Mathlib/RingTheory/LocalRing/Module.lean} (by Andrew Yang), on flat modules
 over local rings; to \nolinkurl{Mathlib/RingTheory/Flat/EquationalCriterion.lean} (by Mitchell Lee and Junyan Xu),
-\nolinkurl{Mathlib/Algebra/Module/FinitePresentation.lean} (by Andrew Yang), and \nolinkurl{Mathlib/RingTheory/LocalProperties/Projective.lean}
+\nolinkurl{Mathlib/Algebra/Module/FinitePresentation.lean} and
+\nolinkurl{Mathlib/RingTheory/Localization/Free.lean} (by Andrew Yang), and \nolinkurl{Mathlib/RingTheory/LocalProperties/Projective.lean}
 (by Andrew Yang and David Swinarski), on projective modules; to \nolinkurl{Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean} (by Andrew Yang), on
 the free locus and the rank; to \nolinkurl{Mathlib/RingTheory/Flat/LocallyFree.lean} and
 \nolinkurl{Mathlib/RingTheory/LocalProperties/Invertible.lean} (by Yongle Hu), on modules of constant rank; and to

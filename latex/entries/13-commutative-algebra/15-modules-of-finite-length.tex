@@ -481,11 +481,11 @@ to all groups with operators \cite[p.~115]{Jacobson1989}. Fitting's lemma and th
 The formalisation links to Mathlib on this page point to \nolinkurl{Mathlib/RingTheory/SimpleModule/Basic.lean} (by Aaron Anderson);
 \nolinkurl{Mathlib/Order/JordanHolder.lean} (by Chris Hughes), which proves the Jordan--Hölder theorem for lattices with a relation of
 isomorphism between intervals; \nolinkurl{Mathlib/RingTheory/FiniteLength.lean} (by Junyan Xu); \nolinkurl{Mathlib/RingTheory/Length.lean} (by
-Andrew Yang); \nolinkurl{Mathlib/RingTheory/LocalRing/Length.lean} (by Thomas Browning); and \nolinkurl{Mathlib/RingTheory/Artinian/Module.lean}
-(by Chris Hughes). In Mathlib the length is an element of $\mathbb{N}\cup\{\infty\}$, defined as the greatest length of a chain of submodules,
-and the predicate \texttt{IsFiniteLength} is defined by induction: the zero module has it, and so has $M$ if a submodule $N$ with $M/N$ simple
-has it. Some links point to Tau Ceti: the results on the support and on localisations to the files \nolinkurl{Support.lean} and
-\nolinkurl{Localization.lean} in the directory \nolinkurl{TauCeti/RingTheory/Length}, and the Krull--Schmidt theorem with Fitting's lemma to the
-files \nolinkurl{Indecomposable.lean}, \nolinkurl{Existence.lean}, and \nolinkurl{Uniqueness.lean} in
-\nolinkurl{TauCeti/RingTheory/KrullSchmidt}. The decomposition of a module of finite length into its localisations was not found in Mathlib or
-Tau Ceti at these commits.
+Andrew Yang); \nolinkurl{Mathlib/RingTheory/LocalRing/Length.lean} (by Thomas Browning); \nolinkurl{Mathlib/RingTheory/Artinian/Module.lean} (by
+Chris Hughes); and \nolinkurl{Mathlib/RingTheory/Noetherian/Orzech.lean} (by Mario Carneiro and Kevin Buzzard). In Mathlib the length is an
+element of $\mathbb{N}\cup\{\infty\}$, defined as the greatest length of a chain of submodules, and the predicate \texttt{IsFiniteLength} is
+defined by induction: the zero module has it, and so has $M$ if a submodule $N$ with $M/N$ simple has it. Some links point to Tau Ceti: the
+results on the support and on localisations to the files \nolinkurl{Support.lean} and \nolinkurl{Localization.lean} in the directory
+\nolinkurl{TauCeti/RingTheory/Length}, and the Krull--Schmidt theorem with Fitting's lemma to the files \nolinkurl{Indecomposable.lean},
+\nolinkurl{Existence.lean}, and \nolinkurl{Uniqueness.lean} in \nolinkurl{TauCeti/RingTheory/KrullSchmidt}. The decomposition of a module of
+finite length into its localisations was not found in Mathlib or Tau Ceti at these commits.
