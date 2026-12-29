@@ -976,5 +976,6 @@ stem	primary	secondary	note
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 81-quantum-theory/01-quantum-states	81P16	47B65 46N50 15B57	states as positive operators (47B65); quantum physics (46N50); Hermitian and unitary matrices, Pauli matrices (15B57)
 81-quantum-theory/02-quantum-measurements	81P15	81P18 81S07 47B15	distinguishing states (81P18); the Robertson–Schrödinger inequality (81S07); self-adjoint operators and their spectral projections (47B15)
+81-quantum-theory/03-partial-trace	81P16	15A69 81P40	operators on tensor products (15A69); correlations of the parts of a system (81P40)
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance

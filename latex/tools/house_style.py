@@ -102,6 +102,8 @@ NAMED = {
     "Eberlein and Corson compacta": "the names of two classes of compact spaces",
     "Frattini argument": "the name of a method in group theory; the word after the name also means a proof",
     "Low in the Borel hierarchy": "the adjective, which is also the surname of an author",
+    "Bell states": "the names of four states of two qubits; the word after the name is also a verb",
+    "Werner states": "the name of a family of states of two systems; the word after the name is also a verb",
 }
 OBJECTS = re.compile(r"\b(?:" + "|".join("\u200b*".join(r"\s+" if c == " " else re.escape(c) for c in n)
                                        for n in NAMED) + ")")
