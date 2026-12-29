@@ -572,8 +572,8 @@ functional calculus is part of the theorem on normal elements (Section VIII.2 of
 
 % formalisation-note
 
-The holomorphic functional calculus is formalised in Tau Ceti, by the Tau Ceti contributors, in the directory
-`TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus`, for a complex Banach algebra and for germs of holomorphic functions at the
+The holomorphic functional calculus is formalised in Tau Ceti, by the Tau Ceti contributors, in the folder
+`HolomorphicFunctionalCalculus` of `TauCeti/Analysis/Normed/Algebra`, for a complex Banach algebra and for germs of holomorphic functions at the
 spectrum. The contours there are cycles with winding number $1$ around the points of the spectrum. The files `Basic.lean`, `Unique.lean`,
 `PowerSeries.lean`, `Spectrum.lean`, and `Composition.lean` contain the homomorphism, its uniqueness, also proved with Riemann sums, power
 series, the spectral mapping theorem, and compositions. The file `Riesz.lean` contains the idempotents of {prf:ref}`thm-riesz-idempotents` and the
