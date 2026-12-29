@@ -14,22 +14,20 @@ $$
 is a projective resolution of $\mathbb{Z}/2$ that does not stop, and in fact every projective resolution of this module has infinitely many
 nonzero terms. So $\mathbb{Z}/4$ has infinite global dimension ({prf:ref}`ex-algebras-of-given-global-dimension`(3)).
 
-This page contains, as its main results, the description of the projective dimension by syzygies and by Ext groups
-({prf:ref}`thm-characterisation-of-projective-dimension`); the theorem that the global dimension of a ring $B$ with a nilpotent ideal $R$
-and a semisimple quotient $S=B/R$ is the projective dimension of $S$ ({prf:ref}`prop-global-dimension-and-nilpotent-ideals`), and that it is
-the supremum of the degrees $n$ with $\mathrm{Tor}_n^B(S,S)\neq0$ ({prf:ref}`thm-global-dimension-from-tor`); the equality of the left and
-the right global dimension of such a ring ({prf:ref}`cor-left-and-right-global-dimension`); and a small complex that computes these groups
-if $S$ is also a subring of $B$, the relative bar complex ({prf:ref}`def-relative-bar-resolution` and
-{prf:ref}`prop-relative-bar-resolution`).
+This page contains, as its main results, the theorem that the global dimension of a ring $B$ with a nilpotent ideal $R$ and a semisimple
+quotient $S=B/R$ is the projective dimension of $S$ ({prf:ref}`prop-global-dimension-and-nilpotent-ideals`), and that it is the supremum of
+the degrees $n$ with $\mathrm{Tor}_n^B(S,S)\neq0$ ({prf:ref}`thm-global-dimension-from-tor`); the equality of the left and the right global
+dimension of such a ring ({prf:ref}`cor-left-and-right-global-dimension`); and a small complex that computes these groups if $S$ is also a
+subring of $B$, the relative bar complex ({prf:ref}`def-relative-bar-resolution` and {prf:ref}`prop-relative-bar-resolution`).
 
-It also contains the definitions ({prf:ref}`def-projective-dimension` and {prf:ref}`def-global-dimension`); the behaviour of the projective
-dimension in exact sequences, filtrations, and direct sums ({prf:ref}`prop-projective-dimension-and-exact-sequences`); the rings of global
-dimension zero ({prf:ref}`prop-global-dimension-zero`) and principal ideal domains
-({prf:ref}`ex-global-dimension-of-principal-ideal-domains`); the invariance under equivalences of module categories
-({prf:ref}`prop-global-dimension-and-equivalences`); a lemma on modules modulo a nilpotent ideal
-({prf:ref}`lem-modules-modulo-a-nilpotent-ideal`); a ring whose left and right global dimensions are different
+It also contains the definition of the global dimension of a ring ({prf:ref}`def-global-dimension-of-a-ring`); the rings of global dimension
+zero ({prf:ref}`prop-global-dimension-zero`) and principal ideal domains ({prf:ref}`ex-global-dimension-of-principal-ideal-domains`); the
+invariance under equivalences of module categories ({prf:ref}`prop-global-dimension-and-equivalences`); a lemma on modules modulo a
+nilpotent ideal ({prf:ref}`lem-modules-modulo-a-nilpotent-ideal`); a ring whose left and right global dimensions are different
 ({prf:ref}`rem-left-and-right-global-dimension`); triangular matrix rings ({prf:ref}`ex-global-dimension-of-triangular-matrix-rings`); and
-algebras of every global dimension ({prf:ref}`ex-algebras-of-given-global-dimension`).
+algebras of every global dimension ({prf:ref}`ex-algebras-of-given-global-dimension`). The projective dimension of the objects of an abelian
+category, its description by resolutions and by Ext groups, and its behaviour in exact sequences are the subject of
+[](#sec-homological-dimension).
 
 **Conventions.** Rings are associative with a unit element. They need not be commutative, and the zero ring is allowed. A subring contains
 the unit element of the ring, and an ideal is two-sided unless it is called a left or a right ideal. Modules are *right* modules, as on
@@ -48,154 +46,31 @@ projective resolution $P$ of $M$. The groups $\mathrm{Tor}_n^B(M,N)$ of a right 
 Dimensions are elements of the ordered set $\{-\infty\}\cup\mathbb{N}\cup\{\infty\}$, where $\mathbb{N}$ contains $0$. The supremum of the
 empty set is $-\infty$, and $\pm\infty+1=\pm\infty=\pm\infty-1$.
 
-(sec-projective-dimension-of-a-module)=
-## The projective dimension of a module
-
-:::{prf:definition} Projective dimension
-:label: def-projective-dimension
-
-Let $B$ be a ring and let $M\neq0$ be a $B$-module. The *projective dimension* $\operatorname{pd}_B(M)$ of $M$ is the smallest
-$n\in\mathbb{N}$ for which $M$ has a projective resolution $P$ with $P_k=0$ for all $k>n$. If there is no such $n$, then
-$\operatorname{pd}_B(M)=\infty$. The projective dimension of the zero module is $-\infty$.
-:::
-
-So $\operatorname{pd}_B(M)\leq n$ with $n\in\mathbb{N}$ means that $M$ has a projective resolution $P$ with $P_k=0$ for all $k>n$, also for
-$M=0$, and $\operatorname{pd}_B(M)\leq0$ means that $M$ is projective. In another common convention the zero module has the projective
-dimension $0$.
-
-:::{prf:theorem} Projective dimension, syzygies, and Ext groups
-:label: thm-characterisation-of-projective-dimension
-
-Let $B$ be a ring, $M$ a $B$-module, and $n\in\mathbb{N}$. The following conditions are equivalent.
-
-1. $\operatorname{pd}_B(M)\leq n$.
-1. For every exact sequence
-
-   $$
-     0\to K\to P_{n-1}\to\cdots\to P_0\to M\to0
-   $$
-
-   of $B$-modules with projective modules $P_0,\dots,P_{n-1}$ the module $K$ is projective. For $n=0$ the sequence is $0\to K\to M\to0$, and
-   the condition says that $M$ is projective.
-1. There is an exact sequence as in (2) in which $K$ is projective as well.
-1. $\mathrm{Ext}^k_B(M,N)=0$ for all $k>n$ and all $B$-modules $N$.
-1. $\mathrm{Ext}^{n+1}_B(M,N)=0$ for all $B$-modules $N$.
-
-So $\operatorname{pd}_B(M)$ is the supremum of the numbers $k\in\mathbb{N}$ for which there is a $B$-module $N$ with
-$\mathrm{Ext}^k_B(M,N)\neq0$.
-:::
-
-:::{prf:proof}
-(1) and (3) are equivalent, since an exact sequence as in (3) is the same as a projective resolution $P$ of $M$ with $P_n=K$ and $P_k=0$ for
-all $k>n$.
-
-(1) implies (4), because by {prf:ref}`thm-ext-by-resolutions`(2) the group $\mathrm{Ext}^k_B(M,N)$ is the cohomology in degree $k$ of the
-complex $\mathrm{Hom}_B(P,N)$ for a projective resolution $P$ of $M$, and the group in degree $k$ of this complex is zero if $P_k=0$. It is
-clear that (4) implies (5).
-
-(5) implies (2). Let $K_0=M$, let $K_i$ be the kernel of $P_{i-1}\to K_{i-1}$ for $1\leq i\leq n$, where $P_{i-1}\to K_{i-1}$ is the
-surjective homomorphism given by the sequence, and note that $K_n\cong K$. There are exact sequences $0\to K_{i+1}\to P_i\to K_i\to0$ for
-$0\leq i<n$. By {prf:ref}`cor-dimension-shifting`(1),
-
-$$
-\mathrm{Ext}^1_B(K_n,N)\cong\mathrm{Ext}^2_B(K_{n-1},N)\cong\cdots\cong\mathrm{Ext}^{n+1}_B(K_0,N)=0
-$$
-
-for all $B$-modules $N$. So $K$ is projective by {prf:ref}`thm-projective-objects-and-ext`.
-
-(2) implies (3), since there is an exact sequence as in (2). For $n=0$ take $K=M$. For $n\geq1$ take a free resolution of $M$
-({prf:ref}`prop-free-resolutions`), its modules $P_0,\dots,P_{n-1}$, and the kernel $K$ of $P_{n-1}\to P_{n-2}$, or of $P_0\to M$ if $n=1$.
-
-For the last assertion let $s$ be the supremum. By the equivalence of (1) and (4), $\operatorname{pd}_B(M)\leq n$ if and only if $s\leq n$,
-for every $n\in\mathbb{N}$. If $M\neq0$, then $\mathrm{Ext}^0_B(M,M)\cong\mathrm{Hom}_B(M,M)\neq0$ by {prf:ref}`prop-ext-in-low-degrees`, so
-both numbers are at least $0$, and they are equal. If $M=0$, then all the groups are zero, and both numbers are $-\infty$.
-:::
-
-The modules $K$ in (2) are called the $n$-th *syzygies* of $M$. They depend on the sequence, but the theorem shows that either all of them
-are projective or none of them is. Projective modules are flat ({prf:ref}`thm-balance-of-tor`(2)), so the flat dimension of a module
-({prf:ref}`def-flat-dimension`) is at most its projective dimension.
-
-:::{prf:proposition} Projective dimension in exact sequences and direct sums
-:label: prop-projective-dimension-and-exact-sequences
-
-Let $B$ be a ring.
-
-1. Let $0\to M'\to M\to M''\to0$ be an exact sequence of $B$-modules. Then
-
-   $$
-     \begin{aligned}
-     \operatorname{pd}_B(M)&\leq\max\{\operatorname{pd}_B(M'),\operatorname{pd}_B(M'')\},\\
-     \operatorname{pd}_B(M')&\leq\max\{\operatorname{pd}_B(M),\operatorname{pd}_B(M'')-1\},\\
-     \operatorname{pd}_B(M'')&\leq\max\{\operatorname{pd}_B(M),\operatorname{pd}_B(M')+1\}.
-     \end{aligned}
-   $$
-1. If in (1) the module $M$ is projective and $M''$ is not projective, then $\operatorname{pd}_B(M'')=\operatorname{pd}_B(M')+1$.
-1. Let $0=M_0\subseteq M_1\subseteq\cdots\subseteq M_m=M$ be $B$-modules, with $m\geq1$. Then $\operatorname{pd}_B(M)\leq\max_{1\leq i\leq
-   m}\operatorname{pd}_B(M_i/M_{i-1})$.
-1. For every family $(M_i)_{i\in I}$ of $B$-modules
-
-   $$
-     \operatorname{pd}_B\Bigl(\bigoplus_{i\in I}M_i\Bigr)=\sup_{i\in I}\operatorname{pd}_B(M_i).
-   $$
-
-   In particular, the projective dimension of a direct summand of a module is at most that of the module.
-:::
-
-:::{prf:proof}
-(1) Let $m$ be the maximum on the right-hand side of one of the three inequalities. There is nothing to prove if $m=\infty$. If $m=-\infty$,
-then the two modules on the right-hand side are zero, and so is the third module of the sequence. Otherwise $m\in\mathbb{N}$: in the first
-inequality this is clear, and in the other two $M\neq0$, since for $M=0$ also $M'$ and $M''$ are zero and $m=-\infty$, so that
-$m\geq\operatorname{pd}_B(M)\geq0$. Let $N$ be a $B$-module and $k>m$. By {prf:ref}`thm-long-exact-sequences-of-ext`(2) the sequence
-
-$$
-\begin{aligned}
-\mathrm{Ext}^{k-1}_B(M',N)&\to\mathrm{Ext}^k_B(M'',N)\to\mathrm{Ext}^k_B(M,N)\\
-&\to\mathrm{Ext}^k_B(M',N)\to\mathrm{Ext}^{k+1}_B(M'',N)
-\end{aligned}
-$$
-
-is exact. We use the equivalence of (1) and (4) in {prf:ref}`thm-characterisation-of-projective-dimension`. In the first inequality the
-groups of $M'$ and $M''$ in degree $k$ vanish, and so does the group of $M$. In the second one $\mathrm{Ext}^k_B(M,N)=0$ and
-$\mathrm{Ext}^{k+1}_B(M'',N)=0$, since $k+1>m+1\geq\operatorname{pd}_B(M'')$, and so $\mathrm{Ext}^k_B(M',N)=0$. In the third one
-$\mathrm{Ext}^k_B(M,N)=0$ and $\mathrm{Ext}^{k-1}_B(M',N)=0$, since $k-1>m-1\geq\operatorname{pd}_B(M')$, and so
-$\mathrm{Ext}^k_B(M'',N)=0$. In each case the projective dimension of the module on the left-hand side is at most $m$.
-
-(2) We have $M'\neq0$, since otherwise $M''\cong M$ would be projective. So $\operatorname{pd}_B(M)\leq0\leq\operatorname{pd}_B(M')$, and
-$\operatorname{pd}_B(M'')\leq\operatorname{pd}_B(M')+1$ by the third inequality in (1). As $\operatorname{pd}_B(M'')\geq1$, the second one
-gives $\operatorname{pd}_B(M')\leq\operatorname{pd}_B(M'')-1$.
-
-(3) This follows from the first inequality in (1) for the sequences $0\to M_{i-1}\to M_i\to M_i/M_{i-1}\to0$, by induction on $m$.
-
-(4) Let $M=\bigoplus_iM_i$ and $n\in\mathbb{N}$. By {prf:ref}`prop-free-resolutions` there is for every $i$ an exact sequence $0\to K_i\to
-P_{i,n-1}\to\cdots\to P_{i,0}\to M_i\to0$ with projective modules $P_{i,j}$. The direct sum of these sequences is an exact sequence
-
-$$
-0\to\bigoplus_iK_i\to\bigoplus_iP_{i,n-1}\to\cdots\to\bigoplus_iP_{i,0}\to M\to0,
-$$
-
-in which the modules $\bigoplus_iP_{i,j}$ are projective by {prf:ref}`prop-projective-modules-are-direct-summands`(1). By the equivalence of
-(1), (2), and (3) in {prf:ref}`thm-characterisation-of-projective-dimension`, $\operatorname{pd}_B(M)\leq n$ if and only if $\bigoplus_iK_i$
-is projective. By {prf:ref}`prop-projective-modules-are-direct-summands`(1) this holds if and only if every $K_i$ is projective, that is, if
-and only if $\operatorname{pd}_B(M_i)\leq n$ for all $i$. So $\operatorname{pd}_B(M)$ and $\sup_i\operatorname{pd}_B(M_i)$ have the same
-upper bounds in $\mathbb{N}$. Moreover, one of them is $-\infty$ if and only if all $M_i$ are zero, if and only if the other one is
-$-\infty$. So they are equal.
-:::
-
 (sec-global-dimension-of-a-ring)=
 ## The global dimension of a ring
 
-:::{prf:definition} Global dimension
-:label: def-global-dimension
+:::{prf:definition} Global dimension of a ring
+:label: def-global-dimension-of-a-ring
 
-Let $B$ be a ring. The *right global dimension* $\operatorname{gldim}B$ of $B$ is the supremum of the projective dimensions
-$\operatorname{pd}_B(M)$ of all right $B$-modules $M$. The *left global dimension* of $B$ is the supremum of the projective dimensions of
-all left $B$-modules, which is $\operatorname{gldim}B^{\mathrm{op}}$.
+Let $B$ be a ring. The *projective dimension* $\operatorname{pd}_B(M)$ of a right $B$-module $M$ is its projective dimension
+({prf:ref}`def-projective-dimension`) in the abelian category of right $B$-modules. The *right global dimension* $\operatorname{gldim}B$ of
+$B$ is the global dimension of this category ({prf:ref}`def-global-dimension`). By {prf:ref}`prop-global-dimension` it is the supremum of
+the projective dimensions of all right $B$-modules. The *left global dimension* of $B$ is the supremum of the projective dimensions of all
+left $B$-modules, which is $\operatorname{gldim}B^{\mathrm{op}}$.
 :::
 
-On this page *global dimension* without a further word means the right global dimension. By
-{prf:ref}`thm-characterisation-of-projective-dimension` it is at most $n\in\mathbb{N}$ if and only if $\mathrm{Ext}^{n+1}_B(M,N)=0$ for all
-$B$-modules $M$ and $N$. All modules over the zero ring are zero, so its global dimension is $-\infty$. If $B\neq0$, then
-$\operatorname{gldim}B\geq\operatorname{pd}_B(B)=0$.
+The category of right $B$-modules has enough projective objects ({prf:ref}`prop-free-resolutions`). So $\operatorname{pd}_B(M)\leq n$ with
+$n\in\mathbb{N}$ means that $M$ has a projective resolution $P$ with $P_k=0$ for all $k>n$
+({prf:ref}`thm-projective-dimension-and-resolutions`(2)), and $\operatorname{pd}_B(M)\leq0$ means that $M$ is projective. The projective
+dimension of the zero module is $-\infty$; in another common convention it is $0$. If $0\to K\to P_{n-1}\to\cdots\to P_0\to M\to0$ is an
+exact sequence with projective modules $P_i$, then $K$ is called an $n$-th *syzygy* of $M$. It depends on the sequence, but by
+{prf:ref}`thm-projective-dimension-and-resolutions`(1) either all $n$-th syzygies of $M$ are projective or none of them is, and they are
+projective if and only if $\operatorname{pd}_B(M)\leq n$. Projective modules are flat ({prf:ref}`thm-balance-of-tor`(2)), so the flat
+dimension of a module ({prf:ref}`def-flat-dimension`) is at most its projective dimension.
+
+On this page *global dimension* without a further word means the right global dimension. By {prf:ref}`prop-global-dimension` it is at most
+$n\in\mathbb{N}$ if and only if $\mathrm{Ext}^{n+1}_B(M,N)=0$ for all $B$-modules $M$ and $N$. All modules over the zero ring are zero, so
+its global dimension is $-\infty$. If $B\neq0$, then $\operatorname{gldim}B\geq\operatorname{pd}_B(B)=0$.
 
 :::{prf:proposition} Rings of global dimension zero
 :label: prop-global-dimension-zero
@@ -205,8 +80,8 @@ The global dimension of a ring $B$ is $0$ if and only if $B$ is nonzero and semi
 
 :::{prf:proof}
 We have $\operatorname{gldim}B\geq0$ if and only if $B\neq0$. The inequality $\operatorname{gldim}B\leq0$ means that every right $B$-module
-is projective. By {prf:ref}`thm-semisimple-ring`, applied to $B^{\mathrm{op}}$, this is equivalent to the condition that $B$ is right
-semisimple, and by {prf:ref}`cor-left-right-semisimple` to the condition that $B$ is semisimple.
+is projective ({prf:ref}`prop-global-dimension`). By {prf:ref}`thm-semisimple-ring`, applied to $B^{\mathrm{op}}$, this is equivalent to the
+condition that $B$ is right semisimple, and by {prf:ref}`cor-left-right-semisimple` to the condition that $B$ is semisimple.
 :::
 
 :::{prf:example} Principal ideal domains
@@ -215,10 +90,10 @@ semisimple, and by {prf:ref}`cor-left-right-semisimple` to the condition that $B
 Let $B$ be a principal ideal domain that is not a field, for instance $\mathbb{Z}$ or the polynomial ring $k[x]$ over a field $k$. Then
 $\operatorname{gldim}B=1$. Indeed, let $M$ be a $B$-module. By {prf:ref}`prop-free-resolutions` there is an exact sequence $0\to K\to F\to
 M\to0$ with a free module $F$. The module $K$ is free by {prf:ref}`thm-submodules-of-free-modules-over-pid`(1), so
-$\operatorname{pd}_B(M)\leq1$. On the other hand, let $a\in B$ be neither zero nor invertible. The module $B/aB\neq0$ is annihilated by $a$,
-and no nonzero element of a free module is. So $B/aB$ is not isomorphic to a submodule of a free module, it is not projective by
-{prf:ref}`prop-projective-modules-are-direct-summands`(2), and $\operatorname{pd}_B(B/aB)=1$. A field has global dimension $0$ by
-{prf:ref}`prop-global-dimension-zero`.
+$\operatorname{pd}_B(M)\leq1$ by {prf:ref}`thm-projective-dimension-and-resolutions`(1). On the other hand, let $a\in B$ be neither zero nor
+invertible. The module $B/aB\neq0$ is annihilated by $a$, and no nonzero element of a free module is. So $B/aB$ is not isomorphic to a
+submodule of a free module, it is not projective by {prf:ref}`prop-projective-modules-are-direct-summands`(2), and
+$\operatorname{pd}_B(B/aB)=1$. A field has global dimension $0$ by {prf:ref}`prop-global-dimension-zero`.
 :::
 
 :::{prf:proposition} Invariance under equivalences of module categories
@@ -239,10 +114,10 @@ $$
 $$
 
 is exact, as a composite of exact functors, and so $F(P)$ is projective. Hence $F$ maps a projective resolution $P$ of $M$ with $P_k=0$ for
-all $k>n$ to a projective resolution of $F(M)$ with the same property, and $\operatorname{pd}_C(F(M))\leq\operatorname{pd}_B(M)$. The same
-argument for $G$ and the isomorphism $G(F(M))\cong M$ give the opposite inequality. Every $C$-module $N$ is isomorphic to $F(G(N))$, so the
-suprema that define $\operatorname{gldim}B$ and $\operatorname{gldim}C$ are equal. By {prf:ref}`thm-morita-invariance-of-k0`(2) the
-categories of right modules over $B$ and over $M_n(B)$ are equivalent.
+all $k>n$ to a projective resolution of $F(M)$ with the same property, and $\operatorname{pd}_C(F(M))\leq\operatorname{pd}_B(M)$ by
+{prf:ref}`thm-projective-dimension-and-resolutions`(2). The same argument for $G$ and the isomorphism $G(F(M))\cong M$ give the opposite
+inequality. Every $C$-module $N$ is isomorphic to $F(G(N))$, so the suprema that define $\operatorname{gldim}B$ and $\operatorname{gldim}C$
+are equal. By {prf:ref}`thm-morita-invariance-of-k0`(2) the categories of right modules over $B$ and over $M_n(B)$ are equivalent.
 :::
 
 (sec-nilpotent-ideals-and-global-dimension)=
@@ -315,15 +190,16 @@ Let $m\geq1$ with $R^m=0$, let $M$ be a $B$-module, and let $M_i=MR^{m-i}$ for $
 M_1\subseteq\cdots\subseteq M_m=M$. The modules $N_i=M_i/M_{i-1}$ satisfy $N_iR=0$, so they are $S$-modules. As $S$ is right semisimple
 ({prf:ref}`cor-left-right-semisimple`), $N_i$ is a projective $S$-module by {prf:ref}`thm-semisimple-ring` for $S^{\mathrm{op}}$. So $N_i$
 is isomorphic to a direct summand of a direct sum of copies of $S$, by {prf:ref}`prop-projective-modules-are-direct-summands`(2), as an
-$S$-module and hence as a $B$-module. By {prf:ref}`prop-projective-dimension-and-exact-sequences`(4),
-$\operatorname{pd}_B(N_i)\leq\operatorname{pd}_B(S)$, and by part (3) of the same proposition
-$\operatorname{pd}_B(M)\leq\operatorname{pd}_B(S)$. This proves $\operatorname{gldim}B\leq\operatorname{pd}_B(S)$, and the opposite
-inequality follows from the definition.
+$S$-module and hence as a $B$-module. By {prf:ref}`prop-projective-dimension-of-direct-sums`,
+$\operatorname{pd}_B(N_i)\leq\operatorname{pd}_B(S)$. The first inequality of {prf:ref}`thm-projective-dimension-and-exact-sequences`(1) for
+the sequences $0\to M_{i-1}\to M_i\to N_i\to0$ gives $\operatorname{pd}_B(M_i)\leq\operatorname{pd}_B(S)$ for all $i$, by induction, and for
+$i=m$ this is $\operatorname{pd}_B(M)\leq\operatorname{pd}_B(S)$. This proves $\operatorname{gldim}B\leq\operatorname{pd}_B(S)$, and the
+opposite inequality follows from the definition.
 
 Let $B\neq0$. Then $S\neq0$, since otherwise $1\in R$ and $1=1^m=0$ in $B$. By {prf:ref}`prop-semisimple-module` the right $S$-module $S$ is
 a direct sum of simple submodules, and finitely many of them suffice because $S$ is generated by $1$. These are simple as $B$-modules, and
-by {prf:ref}`prop-projective-dimension-and-exact-sequences`(4) the number $\operatorname{pd}_B(S)$ is the largest of their projective
-dimensions. No projective dimension of a $B$-module is larger than $\operatorname{gldim}B=\operatorname{pd}_B(S)$.
+by {prf:ref}`prop-projective-dimension-of-direct-sums`(1) the number $\operatorname{pd}_B(S)$ is the largest of their projective dimensions.
+No projective dimension of a $B$-module is larger than $\operatorname{gldim}B=\operatorname{pd}_B(S)$.
 :::
 
 :::{prf:example} Triangular matrices
@@ -359,13 +235,13 @@ Let $B$ be a ring with a nilpotent ideal $R$ such that $S=B/R$ is semisimple.
 :::
 
 :::{prf:proof}
-(1) If $\operatorname{pd}_B(M)\leq n$, then $M$ has a projective resolution $P$ with $P_k=0$ for all $k>n$, and
-$\mathrm{Tor}_k^B(M,S)=H_k(P\otimes_BS)=0$ for all $k>n$.
+(1) If $\operatorname{pd}_B(M)\leq n$, then by {prf:ref}`thm-projective-dimension-and-resolutions`(2) $M$ has a projective resolution $P$
+with $P_k=0$ for all $k>n$, and $\mathrm{Tor}_k^B(M,S)=H_k(P\otimes_BS)=0$ for all $k>n$.
 
 Conversely, suppose that $\mathrm{Tor}_{n+1}^B(M,S)=0$. By {prf:ref}`prop-free-resolutions` there is an exact sequence $0\to K\to
-P_{n-1}\to\cdots\to P_0\to M\to0$ with projective modules $P_0,\dots,P_{n-1}$, where $K=M$ if $n=0$. As in the proof of
-{prf:ref}`thm-characterisation-of-projective-dimension` it consists of exact sequences $0\to K_{i+1}\to P_i\to K_i\to0$ for $0\leq i<n$,
-with $K_0=M$ and $K_n\cong K$. Since $\mathrm{Tor}_k^B(P_i,S)=0$ for all $k\geq1$, by {prf:ref}`thm-balance-of-tor`(2), the long exact
+P_{n-1}\to\cdots\to P_0\to M\to0$ with projective modules $P_0,\dots,P_{n-1}$, where $K=M$ if $n=0$. Let $K_0=M$, and for $0\leq i<n$ let
+$K_{i+1}$ be the kernel of the surjective homomorphism $P_i\to K_i$ that the sequence gives. So there are exact sequences $0\to K_{i+1}\to
+P_i\to K_i\to0$, and $K_n\cong K$. Since $\mathrm{Tor}_k^B(P_i,S)=0$ for all $k\geq1$, by {prf:ref}`thm-balance-of-tor`(2), the long exact
 sequences of {prf:ref}`thm-balance-of-tor`(4) give
 
 $$
@@ -373,7 +249,7 @@ $$
 $$
 
 So $K$ is projective by {prf:ref}`lem-modules-modulo-a-nilpotent-ideal`(4), and $\operatorname{pd}_B(M)\leq n$ by
-{prf:ref}`thm-characterisation-of-projective-dimension`.
+{prf:ref}`thm-projective-dimension-and-resolutions`(1).
 
 Let $T$ be the set of all $n\in\mathbb{N}$ with $\mathrm{Tor}_n^B(M,S)\neq0$. If $M=0$, then $T$ is empty, and both sides of the formula are
 $-\infty$. Let $M\neq0$. By {prf:ref}`prop-tor-ext`(1) and {prf:ref}`lem-modules-modulo-a-nilpotent-ideal`(1), $\mathrm{Tor}_0^B(M,S)\cong

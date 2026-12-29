@@ -36,7 +36,7 @@ $G$-set $S$ let $k[S]$ be the free $k$-module with the basis $S$, with the actio
 representatives of the orbits of $G$ in $S$, and $G_s$ is the stabiliser of $s\in S$, then $S$ is isomorphic to the disjoint union of the
 $G$-sets $G/G_s$ with $s\in R$, and $k[S]\cong\bigoplus_{s\in R}k[G/G_s]$.
 
-The projective dimension $\operatorname{pd}_B(M)$ of a module $M$ over a ring $B$ is the one of [](#sec-projective-and-global-dimension).
+The projective dimension $\operatorname{pd}_B(M)$ of a module $M$ over a ring $B$ is the one of {prf:ref}`def-global-dimension-of-a-ring`.
 Results on projective modules and on projective dimensions that are stated for right modules are used here for left modules as well.
 Dimensions are elements of the ordered set $\{-\infty\}\cup\mathbb{N}\cup\{\infty\}$, where $\mathbb{N}$ contains $0$, the supremum of the
 empty set is $-\infty$, and $\pm\infty+1=\pm\infty$.
@@ -82,10 +82,10 @@ modules.
 
 :::{prf:proof}
 By {prf:ref}`thm-group-homology-resolutions`(3) we have $H^i(G;M)\cong\mathrm{Ext}^i_{kG}(k,M)$ for all $i$ and $M$. So the equivalence of
-(1), (2), and (3) is the equivalence of the conditions (1), (4), and (5) of {prf:ref}`thm-characterisation-of-projective-dimension` for the
-module $k$ over $kG$. The isomorphism between the category of left and the category of right modules in the Conventions maps projective
-resolutions of the left module $k$ to projective resolutions of the right module $k$, and conversely. So these modules have the same
-projective dimension, and (1) is equivalent to (4).
+(1) and (2) is {prf:ref}`def-projective-dimension`, and the equivalence of (1) and (3) is
+{prf:ref}`thm-characterisations-of-projective-dimension`, for the module $k$ over $kG$. The isomorphism between the category of left and the
+category of right modules in the Conventions maps projective resolutions of the left module $k$ to projective resolutions of the right
+module $k$, and conversely. So these modules have the same projective dimension, and (1) is equivalent to (4).
 
 Suppose that (1) holds, and let $P$ be a projective resolution of the $kG$-module $k$ with $P_i=0$ for all $i>n$. By
 {prf:ref}`thm-group-homology-resolutions`(2) the group $H_i(G;M)$ is isomorphic to $H_i(P\otimes_GM)$, which is zero for $i>n$. The
@@ -117,11 +117,11 @@ over $kH$ with $P_i=0$ for $i>n$, then $kG\otimes_{kH}P$ is a projective resolut
 $\operatorname{pd}_{kG}(k[G/H])\leq\operatorname{cd}_k(H)$. Conversely, a projective resolution of $k[G/H]$ over $kG$ is a projective
 resolution over $kH$, and so $\operatorname{pd}_{kH}(k[G/H])\leq\operatorname{pd}_{kG}(k[G/H])$. The subgroup $H$ fixes the element $H$ of
 $G/H$ and permutes the other cosets. So the $kH$-module $k$ is a direct summand of $k[G/H]$, and
-$\operatorname{cd}_k(H)\leq\operatorname{pd}_{kH}(k[G/H])$ by {prf:ref}`prop-projective-dimension-and-exact-sequences`(4).
+$\operatorname{cd}_k(H)\leq\operatorname{pd}_{kH}(k[G/H])$ by {prf:ref}`prop-projective-dimension-of-direct-sums`(1).
 
 (3) Let $m=[G:H]$. The $k$-linear map $k[G/H]\to k$ that maps every coset to $1$ and the $k$-linear map $k\to k[G/H]$ that maps $1$ to
 $m^{-1}\sum_{x\in G/H}x$ are homomorphisms of $kG$-modules, and $k\to k[G/H]\to k$ is the identity. So $k$ is a direct summand of $k[G/H]$.
-By (1) and {prf:ref}`prop-projective-dimension-and-exact-sequences`(4) we have $\operatorname{cd}_k(G)\leq\operatorname{cd}_k(H)$. The other
+By (1) and {prf:ref}`prop-projective-dimension-of-direct-sums`(1) we have $\operatorname{cd}_k(G)\leq\operatorname{cd}_k(H)$. The other
 inequality is (2).
 
 (4) Let $n=\operatorname{cd}_k(G)$. By {prf:ref}`prop-cohomological-dimension-and-cohomology` there is a $kG$-module $M$ with
@@ -140,14 +140,14 @@ index, and $H^n(H;F')\cong H^n(G;F)\neq0$ by {prf:ref}`thm-shapiro-lemma`(1). So
 (5) Let $Q=G/H$. We may assume that $r=\operatorname{cd}_k(H)$ and $n=\operatorname{cd}_k(Q)$ are finite. Let $P$ be a projective resolution
 of $k$ over $kQ$ with $P_i=0$ for $i>n$, and regard all $kQ$-modules as $kG$-modules through the homomorphism $G\to Q$. Then $kQ$ is the
 $kG$-module $k[G/H]$, whose projective dimension is $r$ by (1). As $P_i$ is a direct summand of a direct sum of copies of $kQ$, we have
-$\operatorname{pd}_{kG}(P_i)\leq r$ by {prf:ref}`prop-projective-dimension-and-exact-sequences`(4). Let $K_0=k$, and for $1\leq i\leq n$ let
-$K_i$ be the image of the map $P_i\to P_{i-1}$. There are exact sequences
+$\operatorname{pd}_{kG}(P_i)\leq r$ by {prf:ref}`prop-projective-dimension-of-direct-sums`. Let $K_0=k$, and for $1\leq i\leq n$ let $K_i$
+be the image of the map $P_i\to P_{i-1}$. There are exact sequences
 
 $$
 0\to K_{i+1}\to P_i\to K_i\to0\qquad(0\leq i<n),
 $$
 
-and $K_n\cong P_n$. By {prf:ref}`prop-projective-dimension-and-exact-sequences`(1) we have
+and $K_n\cong P_n$. By {prf:ref}`thm-projective-dimension-and-exact-sequences`(1) we have
 
 $$
 \operatorname{pd}_{kG}(K_i)\leq\max\{\operatorname{pd}_{kG}(P_i),\ \operatorname{pd}_{kG}(K_{i+1})+1\}\qquad(0\leq i<n).
@@ -317,9 +317,9 @@ of $\partial(c)$ at $v$ is $c_y$ or $-c_y$. Hence $\partial(c)\neq0$, and $\part
 
 By the Conventions $k[V]$ is isomorphic to a direct sum of modules $k[G/G_x]$ with $x\in V$, and $k[Y]$ to a direct sum of modules
 $k[G/G_y]$ with $y\in Y$. By {prf:ref}`prop-cohomological-dimension-of-subgroups`(1) and
-{prf:ref}`prop-projective-dimension-and-exact-sequences`(4) their projective dimensions are at most the supremum of the numbers
-$\operatorname{cd}_k(G_x)$ and the supremum of the numbers $\operatorname{cd}_k(G_y)$. The third inequality of
-{prf:ref}`prop-projective-dimension-and-exact-sequences`(1) for the sequence {eq}`eq-augmented-chain-complex-of-a-tree` gives the assertion.
+{prf:ref}`prop-projective-dimension-of-direct-sums`(2) their projective dimensions are at most the supremum of the numbers
+$\operatorname{cd}_k(G_x)$ and the supremum of the numbers $\operatorname{cd}_k(G_y)$. The second inequality of
+{prf:ref}`thm-projective-dimension-and-exact-sequences`(1) for the sequence {eq}`eq-augmented-chain-complex-of-a-tree` gives the assertion.
 
 (2) The stabiliser of an edge $y$ is a subgroup of the stabiliser of $o(y)$. By Lagrange's theorem ({prf:ref}`thm-lagrange`) it is a finite
 group whose order divides that of $G_{o(y)}$, and so its order is invertible in $k$. By
@@ -459,10 +459,10 @@ right module.
 :::
 
 :::{prf:proof}
-The sequence $0\to I_G\to kG\to k\to0$ is exact, and $kG$ is projective. So {prf:ref}`thm-characterisation-of-projective-dimension` for
-$n=1$, conditions (1) to (3), shows that $\operatorname{pd}_{kG}(k)\leq1$ if and only if $I_G$ is projective. Conditions (2) and (3) are
-equivalent by the Conventions, because the right module that corresponds to the left ideal $I_G$ is isomorphic to the right ideal $I_G$. The
-last assertion follows from {prf:ref}`lem-augmentation-ideal-of-a-finitely-generated-group`(2).
+The sequence $0\to I_G\to kG\to k\to0$ is exact, and $kG$ is projective. So {prf:ref}`thm-projective-dimension-and-resolutions`(1) for $n=1$
+shows that $\operatorname{pd}_{kG}(k)\leq1$ if and only if $I_G$ is projective. Conditions (2) and (3) are equivalent by the Conventions,
+because the right module that corresponds to the left ideal $I_G$ is isomorphic to the right ideal $I_G$. The last assertion follows from
+{prf:ref}`lem-augmentation-ideal-of-a-finitely-generated-group`(2).
 :::
 
 :::{prf:proposition} Free groups

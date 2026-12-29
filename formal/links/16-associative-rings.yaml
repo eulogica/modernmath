@@ -2057,34 +2057,7 @@ prop:flat-dimension-and-tor:
       is not part of these declarations.
     checked: 2026-12-29
 
-def:projective-dimension:
-  - decl: [CategoryTheory.projectiveDimension, CategoryTheory.HasProjectiveDimensionLT]
-    match: definition
-    note: >-
-      For objects of any abelian category. The code defines projective dimension less than n by the vanishing of all Ext groups in degrees at
-      least n, and not by projective resolutions; for modules the two agree by the theorem on projective dimension, syzygies, and Ext groups.
-      The value is an element of WithBot of the extended natural numbers, and it is the bottom element exactly for zero objects, as on this page.
-    checked: 2026-12-29
-
-thm:characterisation-of-projective-dimension:
-  - decl: [CategoryTheory.projectiveDimension_le_iff, CategoryTheory.hasProjectiveDimensionLT_iff, CategoryTheory.projective_iff_subsingleton_ext_one, CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₃_iff]
-    match: partial
-    note: >-
-      In any abelian category. The first two declarations are the equivalence of conditions (1) and (4), which holds in the code by definition; the
-      third is the case n = 0 of conditions (1) and (5); the fourth compares the projective dimensions of the two outer objects of a short
-      exact sequence with a projective middle object, which is one step of the passage to a syzygy. The conditions with a long exact sequence of
-      projective modules are not covered by these declarations.
-    checked: 2026-12-29
-
-prop:projective-dimension-and-exact-sequences:
-  - decl: [CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₂, CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₁, CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₃, CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₃_iff, CategoryTheory.Retract.projectiveDimension_le]
-    match: partial
-    note: >-
-      In any abelian category. The first three declarations are the three inequalities of item (1), stated as bounds by a natural number n; the fourth is
-      item (2); the last one is the assertion on direct summands in item (4). Filtrations and infinite direct sums are not covered by these declarations.
-    checked: 2026-12-29
-
-def:global-dimension:
+def:global-dimension-of-a-ring:
   - decl: [TauCeti.globalDimension, TauCeti.globalDimension_eq_bot_iff]
     source: tauceti
     match: definition
