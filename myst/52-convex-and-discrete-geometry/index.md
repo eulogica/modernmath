@@ -1,5 +1,5 @@
 ---
-description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, Jensen's inequality, and convex spaces."
+description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, Jensen's inequality, convex spaces, the Brunn–Minkowski inequality, and characters of lattices."
 ---
 
 (sec-about-convex-and-discrete-geometry)=
@@ -13,14 +13,13 @@ in it. Permanent tags assigned in this area begin with W.
 
 * [52Axx General convexity](https://modernmath.com/msc/52Axx/): convex sets and convex
   hulls, Carathéodory's theorem, Radon's theorem, Helly's theorem, convex functions with
-  Jensen's inequality, and convex spaces, in which convex combinations are given without an
-  ambient vector space.
+  Jensen's inequality, convex spaces, in which convex combinations are given without an ambient
+  vector space, and the Brunn–Minkowski inequality.
 * [52Bxx Polytopes and polyhedra](https://modernmath.com/msc/52Bxx/): faces, symmetries,
   and diagrams, lattice polytopes, shellability, dissections and valuations, and
   isoperimetric problems.
-* [52Cxx Discrete geometry](https://modernmath.com/msc/52Cxx/): lattices and convex
-  bodies, packings and coverings, tilings and quasicrystals, rigidity, circle packings,
-  arrangements, and oriented matroids.
+* [52Cxx Discrete geometry](https://modernmath.com/msc/52Cxx/): characters of lattices and the small
+  vectors that represent them, and metrics that are adapted to an integral lattice.
 
 The extreme points of compact convex sets in topological
 vector spaces are on [](#sec-extreme-points).

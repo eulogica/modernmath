@@ -2571,3 +2571,181 @@ ex:dual-lattices:
       discriminant, for the discriminants 4d and d; the dual of the ring of
       integers in (3) is its inverse.
     checked: 2026-12-27
+
+def:determinant-of-a-subgroup:
+  - decl: ZLattice.covolume
+    match: definition
+    note: >-
+      Mathlib defines the covolume of a subgroup L of a normed space as the measure of a fundamental domain, for a measure that is the
+      volume by default; the results on it assume that L is discrete and spans the space. A lattice of smaller rank is treated as the full
+      lattice ZLattice.comap ℝ L W.subtype in its span W, as in Tau Ceti. That this covolume is the square root of the Gram determinant of a
+      basis is Tau Ceti's ZLattice.covolume_sq_eq_det_gram, linked at Proposition~\ref{prop:determinant-of-a-subgroup}.
+    checked: 2026-12-29
+
+prop:determinant-of-a-subgroup:
+  - decl: ZLattice.covolume_sq_eq_det_gram
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) in the form of the definition: for a discrete full lattice L in a finite-dimensional real inner product space, the square
+      of the covolume for the volume of the inner product is the determinant of the Gram matrix of any ℤ-basis of L.
+    checked: 2026-12-29
+  - decl: ZLattice.covolume_div_covolume_eq_relIndex'
+    match: partial
+    note: >-
+      Item (2) for full lattices L₁ ≤ L₂ in a finite-dimensional real inner product space: covolume L₁ / covolume L₂ is the relative
+      index of L₁ in L₂.
+    checked: 2026-12-29
+  - decl: [ZLattice.covolume_comap_continuousLinearEquiv, ZLattice.covolume_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) for a linear automorphism A of the space and a full lattice: the preimage of L under A has the covolume |det A|⁻¹ times
+      that of L, for any Haar measure; and covolume (c • L) = |c|ⁿ covolume L. The inequalities of item (3) for maps that are not
+      automorphisms, and items (4) and (5), are not covered.
+    checked: 2026-12-29
+
+prop:subgroups-of-a-lattice:
+  - decl: [instModuleFinite_of_discrete_submodule, instModuleFree_of_discrete_submodule, ZLattice.rank]
+    match: partial
+    note: >-
+      Part of item (4): a discrete subgroup of a finite-dimensional real normed space is a finitely generated free ℤ-module, and a
+      discrete subgroup that spans the space has the rank of its dimension. The rest of item (4) and item (1) are not stated in this form.
+    checked: 2026-12-29
+  - decl: Submodule.exists_smith_normal_form_of_le
+    match: partial
+    note: >-
+      Item (2) for free modules of finite rank over a principal ideal domain, with bases of the larger and the smaller submodule that are
+      related by nonzero scalars aᵢ; the divisibility a₁ ∣ a₂ ∣ … is not part of this statement.
+    checked: 2026-12-29
+
+prop:primitive-subgroups:
+  - decl: ZLattice.exists_basis_sum_inl_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The implication from (c) to (e) of item (1): for a finitely generated subgroup Δ of a real normed space and a real subspace W, every
+      ℤ-basis of Δ ∩ W extends to a ℤ-basis of Δ.
+    checked: 2026-12-29
+
+lem:determinant-kernel-image:
+  - decl: [ZLattice.covolume_map_orthogonalProjectionOnto, ZLattice.isZLattice_map_orthogonalProjectionOnto, ZLattice.discreteTopology_map_orthogonalProjectionOnto]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for a discrete full lattice Δ in a finite-dimensional real inner product space E and a subspace W such that Δ ∩ W spans W:
+      the projection of Δ to the orthogonal complement of W is a full lattice there, with the covolume covolume Δ / covolume (Δ ∩ W).
+      Items (2) and (3) are not covered.
+    checked: 2026-12-29
+
+cor:determinant-kernel-functional:
+  - decl: Matrix.covolume_intLattice_ker_mulVecLin
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for the lattice ℤⁿ and a form with integral coefficients a: a matrix A with one row a ≠ 0 has the lattice of integral
+      solutions of A y = 0 with the covolume √det (A Aᵀ) divided by the gcd of the maximal minors, which is ‖a‖ divided by the gcd of the
+      coefficients. The declaration is for matrices with any number of linearly independent rows. Other lattices, and items (2) and (3), are
+      not covered.
+    checked: 2026-12-29
+
+prop:finitely-many-subgroups:
+  - decl: [Submodule.finite_subspaceHeight_le, Submodule.covolume_intLattice]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of the primitive subgroups of ℤⁿ: there are only finitely many subspaces V of Kⁿ of bounded height, for a number field K, and
+      for K = ℚ the height of V is the covolume of V ∩ ℤⁿ in the real span of V. Other lattices and subgroups that are not primitive are not
+      covered.
+    checked: 2026-12-29
+
+prop:determinants-of-sums-and-intersections:
+  - decl: [Submodule.subspaceHeight_inf_mul_sup_le, Submodule.covolume_intLattice]
+    source: tauceti
+    match: partial
+    note: >-
+      A form of item (2) for primitive subgroups of ℤⁿ: the heights of subspaces U and W of Kⁿ, for a number field K, satisfy
+      H(U ∩ W) H(U + W) ≤ H(U) H(W), and for K = ℚ the height of V is the covolume of V ∩ ℤⁿ. So the sum of the two groups is replaced by its
+      saturation (U + W) ∩ ℤⁿ, whose determinant is at most that of the sum. Items (1) and (3) are not covered.
+    checked: 2026-12-29
+
+prop:determinant-primitive-subgroup-dual:
+  - decl: [ZLattice.covolume_dual, ZLattice.covolume_comap_dual_span]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1): the dual of a discrete full lattice has the reciprocal covolume; the second declaration is the same for a discrete
+      subgroup and its dual taken in its span.
+    checked: 2026-12-29
+  - decl: [ZLattice.dual_map_orthogonalProjectionOnto, ZLattice.isZLattice_comap_dual_orthogonal, ZLattice.covolume_comap_dual_orthogonal]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (2) and (3) for a discrete full lattice Δ and a subspace W such that Δ ∩ W spans W: the dual of the projection of Δ to the
+      orthogonal complement of W, taken there, is Δ^∨ ∩ Wᗮ, which is a full lattice in Wᗮ with the covolume covolume (Δ ∩ W) / covolume Δ.
+      The primitivity and the bijection of item (4) are not stated.
+    checked: 2026-12-29
+  - decl: ZLattice.IsUnimodular.covolume_comap_orthogonal
+    source: tauceti
+    match: partial
+    note: >-
+      The equation of determinants in item (4), for every unimodular lattice Δ in the place of ℤⁿ: if Δ ∩ W spans W, then Δ ∩ Wᗮ and
+      Δ ∩ W have the same covolume.
+    checked: 2026-12-29
+
+lem:unit-ball-volume-bound:
+  - decl: InnerProductSpace.volume_ball
+    match: related
+    note: >-
+      The exact volume of a ball in a finite-dimensional real inner product space, rᵈ πᵈᐟ² / Γ(d/2 + 1). The two bounds of the lemma are not
+      stated.
+    checked: 2026-12-29
+
+prop:determinants-of-relation-lattices:
+  - decl: Matrix.covolume_intLattice_ker_mulVecLin
+    source: tauceti
+    match: partial
+    note: >-
+      The two formulas for the determinants, as the cases of a matrix A with the row (n) for n in F, and with the rows (n) and (1): the
+      covolume of the lattice of integral solutions of A y = 0 is √det (A Aᵀ) divided by the gcd of the maximal minors of A, and these are
+      the elements of F in the first case and the differences of two elements in the second. The ranks and the primitivity are not part of
+      the declaration.
+    checked: 2026-12-29
+
+def:successive-minima-lattice:
+  - decl: [ZLattice.successiveMin, ZLattice.successiveMin_isLeast]
+    source: tauceti
+    match: definition
+    note: >-
+      Tau Ceti defines the successive minima of a subgroup L for a convex body K, indexed from 0, as the infimum of the t ≥ 0 such that
+      t • K contains i + 1 linearly independent vectors of L; for a discrete lattice that spans the space and a body with 0 in its interior
+      the infimum is attained. The definition on this page is the case of the closed unit ball of the span of the lattice.
+    checked: 2026-12-29
+
+thm:minkowski-second-theorem-euclidean:
+  - decl: [ZLattice.exists_linearIndependent_gauge_eq_successiveMin, ZLattice.mem_span_image_Iio_of_gauge_lt_successiveMin]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for a discrete lattice that spans the space and a convex body with 0 in its interior, here the closed unit ball: the minima
+      are attained by one linearly independent family, and a lattice vector of gauge less than the j-th minimum lies in the span of the
+      first j vectors of such a family. The second statement is proved for a complete family, not for the first k − 1 vectors alone.
+    checked: 2026-12-29
+  - decl: ZLattice.prod_successiveMin_mul_measureReal_le_two_pow_mul_covolume
+    source: tauceti
+    match: partial
+    note: >-
+      The second inequality of item (2), for a discrete lattice L that spans a real normed space of dimension n, every symmetric convex body
+      K, and every Haar measure: the product of the successive minima and of the measure of K is at most 2ⁿ covolume L. The closed unit
+      ball of the span of the lattice gives the bound of this page. The first and the last inequality of item (2) are not part of the
+      declaration.
+    checked: 2026-12-29
+
+lem:lattice-points-in-balls:
+  - decl: ZLattice.ncard_closedBall_inter_isBigO
+    source: tauceti
+    match: related
+    note: >-
+      A full lattice in a real normed space of dimension n has O(Rⁿ) points in the closed ball of radius R about 0, as R tends to infinity,
+      without a bound in terms of the successive minima.
+    checked: 2026-12-29

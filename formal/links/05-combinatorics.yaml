@@ -3752,3 +3752,48 @@ prop:irreducible-matrix-partition:
       there is no set K as on the page. The set of the indices can be infinite. The
       entries are in a linearly ordered ring.
     checked: 2026-12-27
+
+thm:matroid-partition:
+  - decl: [Matroid.Indep.encard_le_eRk_add_eRk_compl, Matroid.exists_indep_encard_eq_eRk_add_eRk_compl]
+    source: tauceti
+    match: related
+    note: >-
+      The declarations are the two parts of the matroid intersection theorem: the largest number of elements of a set that is
+      independent in two matroids, one of them with a finite ground set, is the least value of the sum of the rank of A in the
+      first one and the rank of the complement of A in the second one. The formula in (1) can be deduced from it, but this is
+      not done in the library, and (2) and (3) are not stated there.
+    checked: 2026-12-29
+
+cor:hypergraph-colouring-bounded-degree:
+  - decl: [TauCeti.exists_two_coloring_of_card_nbhd_le, Finset.exists_two_colouring_of_card_nbhd_le]
+    source: tauceti
+    match: related
+    note: >-
+      Both declarations say the same for two colours: if every edge of a finite hypergraph has at least k vertices and meets at most D
+      other edges, and if exp(1) (D + 1) 2 is at most 2^k, then some map from the vertices to a set with two elements takes both values on
+      every edge. The condition is on the number of the edges that meet an edge, and not on the number of the edges at a vertex. The case
+      j = 2 of the corollary follows by a count that is not in the code: replace every edge by a subset with k elements; then an edge
+      meets at most k (d - 1) other edges. The code proves the theorem with the Lovasz local lemma, which the proof on the page does not
+      use. There is no statement for more than two colours.
+    checked: 2026-12-29
+  - decl: [TauCeti.Probability.measure_iInter_compl_pos_of_isDependencyDigraph, TauCeti.Probability.isDependencyDigraph_dependencyNbhd_pi]
+    source: tauceti
+    match: related
+    note: >-
+      The first declaration is the symmetric Lovasz local lemma for finitely many events with a dependency digraph: if every
+      event has at most d neighbours and a probability of at most p, and if exp(1) p (d + 1) is at most 1, then with a positive
+      probability none of the events occurs. The second one says that in a finite product of probability spaces two events may be joined if
+      they use a common coordinate. For the events that single edges are monochromatic this gives a condition of the same kind as the one in
+      the corollary, for any number of colours. The proof on the page does not use the local lemma.
+    checked: 2026-12-29
+
+thm:marcus-spielman-srivastava-partition:
+  - decl: [TauCeti.IsInterlacingFamily, TauCeti.exists_isRoot_le_of_isInterlacingFamily]
+    source: tauceti
+    match: related
+    note: >-
+      Interlacing families of real polynomials, indexed by the assignments of values in finitely many finite types, and the
+      theorem that such a family, if all leading coefficients are positive, has a member all of whose roots are at most some root of the
+      sum of all members. The published proof of the partition theorem applies this fact to the characteristic polynomials of
+      sums of matrices of rank one. The code has neither these characteristic polynomials nor the partition theorem.
+    checked: 2026-12-29

@@ -5469,3 +5469,98 @@ ex:lipschitz-groups-of-degenerate-forms:
       polar form is nondegenerate, except for the sum of two hyperbolic planes over a field
       with two elements. This exception is the form in (3).
     checked: 2026-12-27
+
+thm:farkas:
+  - decl: [Matrix.exists_nonneg_mulVec_eq_iff, TauCeti.forall_apply_nonpos_iff_exists_sum_smul_add_sum_smul_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is item (2): for a matrix A over a linearly ordered field, x ≥ 0 with A x = b exists if and
+      only if there is no y with 0 ≤ Aᵀ y and b · y < 0. The second one is item (1), over any vector space and without a
+      condition on its dimension. It is written with the opposite signs, for forms a i that are ≤ 0, and it allows
+      equations b j d = 0 besides, whose multipliers have no sign; item (1) is the case without equations.
+    checked: 2026-12-29
+  - decl: ProperCone.hyperplane_separation_point
+    match: related
+    note: >-
+      A point outside a closed convex cone in a real locally convex space is separated from the cone by a continuous
+      linear form. The closed cone is a hypothesis there; that a finitely generated cone is closed is not part of the
+      declaration.
+    checked: 2026-12-29
+
+cor:finitely-generated-cones:
+  - decl: [Submodule.FG.exists_cone_dual_nonneg_and_lt_zero, Submodule.FG.cone_dual_dual_flip_id]
+    source: tauceti
+    match: partial
+    note: >-
+      A point outside a finitely generated cone in a vector space over a linearly ordered field has a linear form that is
+      nonnegative on the cone and negative at the point, so the cone is equal to its double dual. This is the description
+      by inequalities, for vector spaces of any dimension. That the cone is closed over ℝ is not stated.
+    checked: 2026-12-29
+
+cor:theorem-of-alternatives:
+  - decl: Matrix.not_exists_mulVec_le_and_mulVec_eq_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The system A x ≤ b, E x = d over a linearly ordered field has no solution if and only if there are y ≥ 0 and z with
+      y A + z E = 0 and y · b + z · d < 0. Without the equations this is item (2). Items (1) and (3) follow when the
+      conditions x ≥ 0 and C x ≥ d are written as further rows of A, but they are not stated in the code.
+    checked: 2026-12-29
+
+cor:solutions-in-a-subfield:
+  - decl: Matrix.exists_mulVec_le_and_mulVec_eq_map_iff
+    source: tauceti
+    match: general
+    note: >-
+      The code has a monotone ring homomorphism from a linearly ordered field K to a nontrivial partially ordered ring L
+      in the place of the inclusion of a subfield, and an equivalence instead of an implication.
+    checked: 2026-12-29
+
+cor:gordan-theorem:
+  - decl: TauCeti.exists_forall_dual_pos_iff
+    source: tauceti
+    match: general
+    note: >-
+      For a finite family of vectors in a vector space over a linearly ordered field, some linear form is positive on all
+      of them if and only if the only nonnegative linear relation between them is trivial. For the columns of a matrix,
+      which are vectors of Kᵐ, this is the corollary.
+    checked: 2026-12-29
+
+thm:minimax-one-compact-set:
+  - decl: Sion.minimax'
+    match: partial
+    note: >-
+      The set X in which the function is minimised is compact and convex in a real topological vector space, the other set
+      is convex, and the values lie in a complete and densely ordered linear order. The infimum of the suprema is equal to
+      the supremum of the infima. The roles of the two variables are exchanged, and quasi-convexity and quasi-concavity
+      suffice, but the function also has to be upper semicontinuous in the variable in which it is maximised, which the
+      theorem does not assume, and both sets lie in topological vector spaces.
+    checked: 2026-12-29
+
+thm:minimax:
+  - decl: Sion.exists_isSaddlePointOn
+    match: general
+    note: >-
+      Sion's theorem for real functions on compact convex subsets of real topological vector spaces. The first variable is
+      the one in which the function is minimised, so the roles are exchanged, and it suffices that the function is
+      quasi-convex in this variable and quasi-concave in the other one. The equation between the maximum of the minima and
+      the minimum of the maxima follows from the saddle point.
+    checked: 2026-12-29
+  - decl: [IsSaddlePointOn, isSaddlePointOn_value]
+    match: related
+    note: >-
+      The definition of a saddle point (a, b) of f on X × Y by f(a, y) ≤ f(x, b) for all x ∈ X and y ∈ Y, and, for values
+      in a complete linear order, the equality of f(a, b) with both iterated extrema.
+    checked: 2026-12-29
+
+cor:minimax-matrix-games:
+  - decl: TauCeti.exists_statistical_game_saddle_point
+    source: tauceti
+    match: related
+    note: >-
+      Sion's theorem applied to a finite statistical game: a randomised decision rule and a prior distribution on a finite
+      parameter set form a saddle point of the average risk. The set of the first player consists of the risk functions of
+      decision rules and not of the probability vectors of the rows of a matrix. The value of a matrix game and its
+      optimal probability vectors are not stated.
+    checked: 2026-12-29

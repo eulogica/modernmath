@@ -16,8 +16,8 @@ in it. Permanent tags assigned in this area begin with P.
   determinants, eigenvalues, Gershgorin's circle theorem, diagonalisation with the
   Jordan–Chevalley decomposition, bilinear, sesquilinear, and quadratic forms, tensor
   products of modules, of algebras, and of bilinear and quadratic forms, Kronecker
-  products, the tensor, symmetric, exterior, and Clifford algebras, and the pin and spin
-  groups.
+  products, the tensor, symmetric, exterior, and Clifford algebras, the pin and
+  spin groups, and linear inequalities with the minimax theorem.
 * [15Bxx Special matrices](https://modernmath.com/msc/15Bxx/): Hermitian and positive
   definite matrices, permutation matrices and stochastic matrices, circulant matrices
   and Hadamard matrices, and totally unimodular and totally nonnegative matrices.

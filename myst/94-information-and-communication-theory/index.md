@@ -1,5 +1,5 @@
 ---
-description: "Information and communication theory: codes on a finite alphabet, prefix-free and uniquely decodable codes, Kraft's inequality, and the Hamming distance."
+description: "Information and communication theory: codes on a finite alphabet, prefix-free and uniquely decodable codes, Kraft's inequality, Shannon entropy, and the Hamming distance."
 ---
 
 (sec-about-information-and-communication-theory)=
@@ -11,8 +11,8 @@ their primary codes. Each sub-area below links to its page in the
 [tree of ModernMath](https://modernmath.com/msc/94-XX/), with its subjects and the pages
 in it. Permanent tags assigned in this area begin with ZI.
 
-* [94Axx Communication, information](https://modernmath.com/msc/94Axx/): prefix-free and
-  uniquely decodable codes.
+* [94Axx Communication, information](https://modernmath.com/msc/94Axx/): prefix-free and uniquely
+  decodable codes, Shannon entropy, and the entropy of signed Poisson sums.
 * [94Bxx Theory of error-correcting codes and error-detecting codes](https://modernmath.com/msc/94Bxx/):
   the Hamming distance.
 * [94Cxx Circuits, networks](https://modernmath.com/msc/94Cxx/): circuit theory,

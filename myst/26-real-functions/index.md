@@ -16,8 +16,9 @@ in it. Permanent tags assigned in this area begin with R.
   functions, functions of bounded variation, derivatives almost everywhere, integrals
   over intervals, and improper integrals.
 * [26Bxx Functions of several variables](https://modernmath.com/msc/26Bxx/): the
-  derivative of maps between normed spaces, the inverse and implicit function theorems,
-  the change of variables, the divergence theorem on boxes, and integrals along curves.
+  derivative of maps between normed spaces, the inverse and implicit
+  function theorems, the change of variables, the divergence theorem on boxes, integrals
+  along curves, and Rademacher's theorem on the derivatives of Lipschitz maps.
 * [26Cxx Polynomials, rational functions in real analysis](https://modernmath.com/msc/26Cxx/):
   analytic properties, and the location of zeros.
 * [26Dxx Inequalities in real analysis](https://modernmath.com/msc/26Dxx/): inequalities

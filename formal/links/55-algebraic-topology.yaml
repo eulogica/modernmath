@@ -2166,3 +2166,88 @@ prop:colimit-of-a-simplicial-object:
     note: >-
       The first statement of part (1).
     checked: 2026-12-28
+
+def:fixed-point-property:
+  - decl: [Function.IsFixedPt]
+    match: partial
+    note: >-
+      The declaration defines the fixed points of a map of a set to itself. The fixed-point property of a space has no name in
+      Mathlib.
+    checked: 2026-12-29
+
+prop:fixed-point-property:
+  - decl: [Homeomorph.forall_exists_isFixedPt_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration is item (1), as an equivalence for two homeomorphic spaces. The inheritance by retracts in item (2) is
+      not in this file.
+    checked: 2026-12-29
+
+thm:no-retraction-ball:
+  - decl: [TauCeti.noRetraction_diskBoundary]
+    source: tauceti
+    match: general
+    note: >-
+      The code excludes all pairs of continuous maps from the sphere to the ball and from the ball to the sphere whose
+      composite is the identity of the sphere, and not only those in which the first map is the inclusion. The dimension 0,
+      with an empty sphere, is included. The ball and the sphere are those of Mathlib's category of topological spaces.
+    checked: 2026-12-29
+
+thm:brouwer-fixed-point:
+  - decl: [TauCeti.brouwerFixedPoint_compactConvex]
+    source: tauceti
+    match: same
+    checked: 2026-12-29
+  - decl: [TauCeti.brouwerFixedPoint_compactConvex_finiteSpan, TauCeti.brouwerFixedPoint_compactConvex_continuousOn, TauCeti.brouwerFixedPoint_closedBall, TauCeti.brouwerFixedPoint_topCatDisk]
+    source: tauceti
+    match: related
+    note: >-
+      Versions for a compact convex set in a finite-dimensional subspace of any real normed space, for a function on the
+      ambient space that is continuous on the set, for closed balls, and for the disk of the category of topological spaces.
+    checked: 2026-12-29
+
+cor:fixed-point-boundary-condition:
+  - decl: [TauCeti.leraySchauderFixedPoint_closedBall]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which C is a closed ball with the centre 0 and a positive radius. The declaration is about any real normed
+      space and maps with a relatively compact image, and its hypothesis on the sphere, that no u with |u| = R is equal to θT(u)
+      with 0 < θ < 1, holds if T maps the sphere into the ball.
+    checked: 2026-12-29
+
+cor:zeros-of-maps-on-balls:
+  - decl: [TauCeti.exists_mem_closedBall_prod_eq_zero_of_inner_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration is about a map on the product of two balls each of whose components points weakly outward on the
+      sphere of its factor. If the second space is 0, it is the last assertion of item (1), in which the inner product of
+      v(x) and x is not negative on the sphere.
+    checked: 2026-12-29
+  - decl: [TauCeti.leraySchauderFixedPoint_closedBall]
+    source: tauceti
+    match: related
+    note: >-
+      A fixed-point theorem for maps with a relatively compact image on a ball of a real normed space. For the map that sends
+      x to x - v(x) its hypothesis on the sphere is the hypothesis of item (1), and its fixed points are the zeros of v.
+    checked: 2026-12-29
+
+thm:poincare-miranda:
+  - decl: [TauCeti.exists_mem_closedBall_prod_eq_zero_of_inner_nonneg]
+    source: tauceti
+    match: related
+    note: >-
+      The version for a product of two balls centred at the origin. For two balls in the real line it is the theorem for a
+      rectangle whose centre is the origin.
+    checked: 2026-12-29
+
+thm:knaster-kuratowski-mazurkiewicz:
+  - decl: [TauCeti.knaster_kuratowski_mazurkiewicz]
+    source: tauceti
+    match: same
+    note: >-
+      The points and the closed sets are indexed by any nonempty finite type. The code derives the theorem from Schauder's
+      fixed-point theorem.
+    checked: 2026-12-29

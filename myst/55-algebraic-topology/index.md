@@ -1,5 +1,5 @@
 ---
-description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, singular homology, bounded cohomology of spaces, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, the fundamental group of the circle, fibre bundles, and vector bundles."
+description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, Brouwer's fixed-point theorem, singular homology, bounded cohomology of spaces, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, the fundamental group of the circle, fibre bundles, and vector bundles."
 ---
 
 (sec-about-algebraic-topology)=
@@ -12,7 +12,7 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with X.
 
 * [55Mxx Classical topics in algebraic topology](https://modernmath.com/msc/55Mxx/): the
-  Borsuk–Ulam theorem.
+  Borsuk–Ulam theorem and Brouwer's fixed-point theorem.
 * [55Nxx Homology and cohomology theories in algebraic topology](https://modernmath.com/msc/55Nxx/):
   singular homology, the Eilenberg–Steenrod axioms for homology theories, and the bounded
   cohomology of spaces.

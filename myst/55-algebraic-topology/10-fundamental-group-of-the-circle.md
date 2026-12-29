@@ -152,7 +152,7 @@ Kronecker from 1869, which is defined for differentiable maps (Section 2 of
 
 At the end of the same paper Brouwer derives the theorem that a continuous map of an
 $n$-dimensional ball to itself has a fixed point (Satz 4 of {cite}`Brouwer1911`).
-{prf:ref}`thm-brouwer-disc` is the case $n=2$. Brown reports that Bohl had published in 1904, with
+{prf:ref}`thm-brouwer-disc` is the case $n=2$; for all $n$ see also {prf:ref}`thm-brouwer-fixed-point`. Brown reports that Bohl had published in 1904, with
 a proof for differentiable maps, a result that is equivalent to Brouwer's theorem in every
 dimension. It says that a cube in the $n$-dimensional space has no map to the complement of its
 centre that is the identity on the boundary. He credits Borsuk with the observation, made in 1931,

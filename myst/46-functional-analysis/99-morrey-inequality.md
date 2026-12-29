@@ -245,6 +245,9 @@ everywhere.
 (3) This follows from (1) and (2).
 :::
 
+A Lipschitz function also has a derivative in the usual sense at almost every point, and it agrees there with the weak gradient; see also
+{prf:ref}`thm-rademacher` and {prf:ref}`prop-gradient-of-lipschitz-functions`.
+
 For $n=1$ Morrey's inequality covers all exponents $p>1$. The functions of one variable are continuous for $p=1$ too, and they are characterised by the fundamental theorem of calculus:
 
 :::{prf:theorem} Sobolev functions of one variable

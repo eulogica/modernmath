@@ -154,6 +154,8 @@ stem	primary	secondary	note
 05-combinatorics/59-oriented-lattice-colourings	05C15	05C20 03E15	oriented colourings of lattice shifts
 05-combinatorics/60-lattice-graph-homomorphisms	05C60	05C63 37B10	continuous graph homomorphisms
 05-combinatorics/61-borel-edge-colourings	05C15	05C63 03E15	Borel edge colourings
+05-combinatorics/63-weights-on-uncolourable-hypergraphs	05C15	05D40 55M20	
+05-combinatorics/64-two-colourings-without-short-relations	05C15	42C15 43A46	
 06-order/08-incidence-algebras	06A07	06A11 05A19 11A25	an algebra of functions on a partially ordered set (06A11); the principle of inclusion and exclusion (05A19); Möbius inversion for the divisors of an integer (11A25)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
@@ -198,6 +200,7 @@ stem	primary	secondary	note
 11-number-theory/28-primes-arithmetic-progressions	11N13	11M20 11N05	the values of L-functions at 1 (11M20); the sum of the reciprocals of the primes (11N05)
 11-number-theory/29-lattice-points-in-convex-sets	11H06	52C07 11J13	lattices and convex bodies (52C07); simultaneous approximation of real numbers (11J13)
 11-number-theory/30-dual-lattices	11H06	11E12 11R29	quadratic forms over global rings (11E12); discriminants (11R29)
+11-number-theory/38-determinants-of-subgroups-of-lattices	11H06	52C07	
 11-number-theory/34-reciprocal-polynomials	11C08	11R09 11B83	reversal and sign sequences
 11-number-theory/31-integer-matrices-and-rational-conjugacy	11C20	15B36 15A21	rational conjugacy and height
 11-number-theory/32-prescribed-characteristic-polynomial	11C20	11F72 11H06	orbit counts and trace estimates
@@ -263,6 +266,7 @@ stem	primary	secondary	note
 15-linear-algebra/22-volume-forms-and-the-hodge-star	15A75	15A63 15A69	inner products (15A63); multilinear algebra (15A69)
 15-linear-algebra/11-clifford-algebras	15A66	11E88 15A63	algebras of quadratic forms (11E88); quadratic forms (15A63)
 15-linear-algebra/32-pin-and-spin-groups	15A66	20H20 11E88	groups of matrices over fields (20H20); Clifford algebras of quadratic spaces (11E88)
+15-linear-algebra/34-linear-inequalities-and-minimax	15A39	90C47	
 15-linear-algebra/23-positive-definite-matrices	15B57	15A63 15B48	Hermitian forms (15A63); positive matrices (15B48)
 15-linear-algebra/26-stochastic-matrices	15B51	15A15 15B48	permanents (15A15); nonnegative matrices (15B48)
 15-linear-algebra/27-circulant-and-hadamard-matrices	15B34	15B05 05B20	circulant matrices (15B05); combinatorial aspects of matrices (05B20)
@@ -474,6 +478,7 @@ stem	primary	secondary	note
 26-real-functions/10-change-of-variables	26B15	28A75 26B10	the measure of the image of a map (28A75); Jacobians (26B10)
 26-real-functions/13-divergence-theorem-on-boxes	26B20	26B12 30E20	the divergence of a vector field (26B12); integrals over the boundary of a rectangle in the complex plane (30E20)
 26-real-functions/14-curve-integrals	26B20	58A10 30E20	differential forms of degree one (58A10); integrals of holomorphic functions along curves (30E20)
+26-real-functions/16-rademacher-theorem	26B05	28A15	
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 28-measure-and-integration/02-constructions-of-measurable-spaces	28A05	28A20	
 28-measure-and-integration/03-contents-on-rings-of-sets	28A12	28A05 60A10	
@@ -594,6 +599,13 @@ stem	primary	secondary	note
 42-harmonic-analysis/01-stockwell-transform	42A38	42C40 94A12	a transform of Fourier type in one variable; its relation with wavelets (42C40); signal theory (94A12)
 43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
 43-abstract-harmonic-analysis/02-convolution-of-measures	43A10	28C10 43A05 60B15	invariant measures (28C10); measures on groups (43A05); products of independent random elements of a group (60B15)
+43-abstract-harmonic-analysis/03-fourier-series-on-compact-abelian-groups	43A25	42A55	
+43-abstract-harmonic-analysis/04-sidon-sets	43A46	42A55	
+43-abstract-harmonic-analysis/05-helson-sets	43A46		
+43-abstract-harmonic-analysis/06-bohr-separation-of-sidon-sets	43A46	11J71 22A05	
+43-abstract-harmonic-analysis/07-sidon-sets-with-constant-near-one	43A46	11J71	
+43-abstract-harmonic-analysis/08-kronecker-sets-and-asymptotic-interpolation	43A46	11J71 42A55	
+43-abstract-harmonic-analysis/09-partitions-into-quasi-independent-sets	43A46	05C15 11B75	
 44-integral-transforms/01-laplace-transform	44A10	44A35 26A48	convolution as an integral transform (44A35); monotone functions, generalisations (26A48)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
@@ -792,6 +804,9 @@ stem	primary	secondary	note
 52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
 52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
 52-convex-and-discrete-geometry/04-convex-spaces	52A01	51N10	affine spaces (51N10)
+52-convex-and-discrete-geometry/05-brunn-minkowski-inequality	52A40	28A75	
+52-convex-and-discrete-geometry/06-characters-of-a-lattice-and-small-vectors	52C07	11H31 11J71	
+52-convex-and-discrete-geometry/07-optimal-metrics-for-integral-lattices	52C07	11H06 11J71	
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 53-differential-geometry/02-riemannian-manifolds	53C20	53C22 57M10 58A05	complete manifolds (53C22); coverings (57M10); smooth manifolds and their charts (58A05)
 53-differential-geometry/03-conformal-hyperbolic-metrics	53C18	58J05 35J61 30F10	the Laplace--Beltrami operator (58J05); semilinear elliptic equations (35J61); compact Riemann surfaces (30F10)
@@ -901,6 +916,7 @@ stem	primary	secondary	note
 54-general-topology/06-automatic-continuity	54H11	22A05 54E52	
 54-general-topology/07-operator-image-topology	54H05	57N20 46A04 47A05 47B10	absolute Borel classes of operator images and their universality (54H05); Z-sets, strong universality and absorbing spaces (57N20); operator images of Fréchet spaces (46A04, 47A05); nuclear operators (47B10)
 55-algebraic-topology/01-borsuk-ulam	55M20	55M35 57S17	coincidences of maps and Lefschetz numbers (55M20); actions of finite groups on spheres (55M35, 57S17)
+55-algebraic-topology/38-brouwer-fixed-point-theorem	55M20	54H25	
 55-algebraic-topology/02-equivariant-cw-complexes	55P91	57S15 55N91	equivariant homotopy theory (55P91); compact Lie groups of transformations (57S15)
 55-algebraic-topology/03-infinite-loop-spaces	55P47	55S37 55P60 55R35	maps from infinite loop spaces to finite complexes (55S37); profinite completions (55P60); classifying spaces of groups (55R35)
 55-algebraic-topology/04-homotopy-groups-cw-complexes	55Q05	55P10 58B05	homotopy equivalences (55P10); the unitary group of a Hilbert space (58B05)
@@ -975,4 +991,6 @@ stem	primary	secondary	note
 68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
+94-information-and-communication-theory/04-shannon-entropy	94A17	60E15	
+94-information-and-communication-theory/05-entropy-of-signed-poisson-sums	94A17	60E15	
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance

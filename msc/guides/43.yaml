@@ -1,10 +1,10 @@
 # The reading guides of the area 43-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 43-XX:
   title: Abstract harmonic analysis
-  topics: amenable groups and convolution of measures
+  topics: amenable groups, Fourier series, and Sidon sets
   description: >-
-    Abstract harmonic analysis in ModernMath: invariant means, amenable groups, and the
-    convolution of measures on groups.
+    Abstract harmonic analysis in ModernMath: amenable groups, the convolution of measures,
+    Fourier series on compact abelian groups, and Sidon and Helson sets.
   about:
     - >-
       Abstract harmonic analysis studies functions and measures on groups. A group is
@@ -12,12 +12,19 @@
       bounded functions on it that does not change when a function is translated. The
       [convolution](43-abstract-harmonic-analysis/02-convolution-of-measures) of two measures
       on a group is the distribution of a product of independent elements.
+    - >-
+      A function on a compact abelian group has a
+      [Fourier series](43-abstract-harmonic-analysis/03-fourier-series-on-compact-abelian-groups),
+      a sum of multiples of the characters of the group. If the characters that occur in a
+      finite sum belong to a [Sidon set](43-abstract-harmonic-analysis/04-sidon-sets), then
+      the sum of the absolute values of the coefficients is at most a constant times the
+      maximum of the function.
 43Axx:
   title: Abstract harmonic analysis
-  topics: amenable groups and convolution of measures
+  topics: amenable groups, Fourier series, and Sidon sets
   description: >-
-    Abstract harmonic analysis: invariant means on groups, amenable groups, and the
-    convolution of measures on topological and measurable groups.
+    Abstract harmonic analysis: amenable groups, the convolution of measures, Fourier series
+    on compact abelian groups, and Sidon, Helson, and Kronecker sets.
   about:
     - >-
       A mean on a group assigns to every bounded real function on the group an average value,
@@ -27,9 +34,28 @@
       on a group is the distribution of the product \(xy\) if \(x\) and \(y\) are distributed
       independently by these measures.
     - >-
+      The characters of a compact abelian group form an orthonormal basis of the space of
+      square-integrable functions, and so every such function has a
+      [Fourier series](43-abstract-harmonic-analysis/03-fourier-series-on-compact-abelian-groups).
+      A set of characters is a [Sidon set](43-abstract-harmonic-analysis/04-sidon-sets) if the
+      sum of the absolute values of the coefficients of a trigonometric polynomial with
+      frequencies in the set is at most a constant times its maximum. A
+      [Helson set](43-abstract-harmonic-analysis/05-helson-sets) is a compact set on which
+      every continuous function agrees with the sum of an absolutely convergent Fourier
+      series.
+    - >-
+      Four pages are on the Sidon sets of integers: their
+      [separation from zero](43-abstract-harmonic-analysis/06-bohr-separation-of-sidon-sets)
+      by finitely many rotations of the circle, the sets whose
+      [constant is near one](43-abstract-harmonic-analysis/07-sidon-sets-with-constant-near-one),
+      the sequences of integers that belong to
+      [Kronecker sets](43-abstract-harmonic-analysis/08-kronecker-sets-and-asymptotic-interpolation),
+      and the question whether every Sidon set is a
+      [finite union of quasi-independent sets](43-abstract-harmonic-analysis/09-partitions-into-quasi-independent-sets).
+    - >-
       This sub-area, the only one of its area, is also for function spaces and algebras on
-      groups, Fourier transforms, positive definite functions, spectral synthesis, special
-      sets, almost periodic functions, hypergroups, and homogeneous spaces.
+      groups, positive definite functions, spectral synthesis, almost periodic functions,
+      hypergroups, and homogeneous spaces.
     - >-
       [Haar measure](28-measure-and-integration/23-haar-measure) and
       [Pontryagin duality](22-topological-groups/17-pontryagin-duality) have pages in the

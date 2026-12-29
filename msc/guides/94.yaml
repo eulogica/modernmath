@@ -1,10 +1,10 @@
 # The reading guides of the area 94-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 94-XX:
   title: Information and communication theory, circuits
-  topics: prefix-free codes and the Hamming distance
+  topics: prefix-free codes, entropy, and the Hamming distance
   description: >-
-    Information theory in ModernMath: prefix-free and uniquely decodable codes, and the
-    Hamming distance of error-correcting codes.
+    Information theory in ModernMath: prefix-free and uniquely decodable codes, Shannon
+    entropy, and the Hamming distance of error-correcting codes.
   about:
     - >-
       A message that is written in code words must be decoded in one way only. In a
@@ -13,12 +13,15 @@
       [Hamming distance](94-information-and-communication-theory/02-hamming-distance) of two
       words counts the places at which they differ, and so measures how many errors change one
       into the other.
+    - >-
+      The [Shannon entropy](94-information-and-communication-theory/04-shannon-entropy) of a
+      random variable measures how uncertain its value is.
 94Axx:
   title: Communication, information
-  topics: prefix-free and uniquely decodable codes
+  topics: prefix-free codes and Shannon entropy
   description: >-
-    Communication and information in ModernMath: prefix-free codes, uniquely decodable codes,
-    and the inequality for the lengths of their words.
+    Communication and information in ModernMath: prefix-free and uniquely decodable codes,
+    Shannon entropy, and the entropy of signed Poisson sums.
   about:
     - >-
       A [prefix-free code](94-information-and-communication-theory/01-prefix-free-codes) is a
@@ -26,9 +29,17 @@
       word. It is uniquely decodable: a sequence of its words can be divided into them in only
       one way.
     - >-
+      The [Shannon entropy](94-information-and-communication-theory/04-shannon-entropy) of a
+      random variable with countably many values is zero if the value is certain, and among the
+      variables with a given finite number of values it is largest if all values are equally
+      probable. If fixed vectors are added with random signs, each of them as often as an
+      independent Poisson variable says, then the
+      [entropy of the sum](94-information-and-communication-theory/05-entropy-of-signed-poisson-sums)
+      has a lower bound in terms of the linear images of the sum.
+    - >-
       This sub-area is also for communication theory, image and signal processing, detection,
-      entropy and other measures of information, sampling, the coding theorems of Shannon
-      theory, channel models, shift registers, and cryptography.
+      other measures of information, sampling, the coding theorems of Shannon theory, channel
+      models, shift registers, and cryptography.
 94Bxx:
   title: Theory of error-correcting codes and error-detecting codes
   topics: the Hamming distance

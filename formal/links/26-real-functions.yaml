@@ -1723,3 +1723,74 @@ cor:homotopy-form-of-cauchy-theorem:
       This is the existence of a primitive in (2) for a function on a convex
       set.
     checked: 2026-12-26
+
+lem:directional-derivatives-lipschitz-functions:
+  - decl: [LipschitzWith.ae_lineDifferentiableAt, LipschitzWith.integral_lineDeriv_mul_eq, LipschitzWith.ae_lineDeriv_sum_eq]
+    match: partial
+    note: >-
+      For real functions that are Lipschitz on a whole normed space E of finite dimension, with an additive Haar measure. The first declaration
+      says that the directional derivative in a fixed direction exists almost everywhere, as in item (1), the second is item (2) with a Lipschitz
+      function of compact support in the place of the test function, and the third is item (3) for finite linear combinations of arbitrary
+      vectors. Functions that are only locally Lipschitz on an open set are not covered.
+    checked: 2026-12-29
+  - decl: LocallyLipschitzOn.hasWeakLineDerivOn
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for locally Lipschitz maps on an open set of a normed space of finite dimension, with values in a complete normed space, under the
+      hypothesis that the directional derivative exists almost everywhere. The derivative in the direction v is then a weak derivative.
+    checked: 2026-12-29
+
+thm:rademacher:
+  - decl: LipschitzWith.ae_differentiableAt
+    match: partial
+    note: >-
+      Item (1) for maps that are Lipschitz on the whole space, between real normed spaces of finite dimension and for an additive Haar measure.
+    checked: 2026-12-29
+  - decl: LocallyLipschitzOn.ae_differentiableAt_of_mem
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1): a map that is locally Lipschitz on an open subset of a real normed space of finite dimension, with values in another one, is
+      differentiable at almost every point of the open set, for an additive Haar measure.
+    checked: 2026-12-29
+  - decl: [measurableSet_of_differentiableAt, measurable_fderiv, norm_fderiv_le_of_lipschitzOn]
+    match: partial
+    note: >-
+      The first two declarations are item (2), and they need no condition on the map if its target is a complete normed space: the set of the points
+      of differentiability is measurable, and so is the derivative, which is set to 0 elsewhere. The third one is item (3), for a map that is
+      Lipschitz on a neighbourhood of the point.
+    checked: 2026-12-29
+
+prop:gradient-of-lipschitz-functions:
+  - decl: LocallyLipschitzOn.hasWeakFDerivOn_fderiv
+    source: tauceti
+    match: partial
+    note: >-
+      The derivative of a locally Lipschitz map between real normed spaces of finite dimension, on an open set, is its weak derivative there. This is the
+      last claim of item (1).
+    checked: 2026-12-29
+  - decl: LipschitzWith.integral_lineDeriv_mul_eq
+    match: partial
+    note: >-
+      Integration by parts, as in item (3), for two real functions that are Lipschitz on the whole space, one of which has compact support, and
+      for the derivative in an arbitrary direction.
+    checked: 2026-12-29
+
+cor:lipschitz-maps-on-subsets:
+  - decl: LipschitzOnWith.ae_differentiableWithinAt_of_mem
+    match: partial
+    note: >-
+      The existence of the linear map T at almost every point of the subset. That T is unique at almost every point is not part of the
+      declaration.
+    checked: 2026-12-29
+
+ex:gradient-of-the-distance:
+  - decl: [TauCeti.norm_fderiv_infDist_eq_one, TauCeti.norm_fderiv_infDist_ae_eq_indicator]
+    source: tauceti
+    match: partial
+    note: >-
+      In a real normed space the derivative of the distance to a nonempty set has the norm 1 at every point outside the closure of the set at which it
+      exists. In finite dimension the norm of the derivative is 1 almost everywhere outside the closure and 0 almost everywhere on it. The
+      formula for the nearest point is not stated.
+    checked: 2026-12-29

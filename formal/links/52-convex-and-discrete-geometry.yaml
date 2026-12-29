@@ -249,3 +249,104 @@ prop:semimodules-and-affine-spaces-as-convex-spaces:
       (3) is still to be proved. For (4) see also the two theorems on two points under
       Proposition prop:rules-for-convex-combinations.
     checked: 2026-12-27
+
+prop:measurability-of-sums-of-sets:
+  - decl: [IsCompact.mul, IsOpen.mul_left, IsOpen.mul_right]
+    match: partial
+    note: >-
+      Items (1) and (2). Item (1) is proved for a topological space with a continuous multiplication, and item (2) for a group with a topology
+      in which the left or the right translations are continuous. Mathlib generates the versions for addition from them (to_additive).
+    checked: 2026-12-29
+  - decl: [MeasureTheory.AnalyticSet.image2, MeasureTheory.AnalyticSet.nullMeasurableSet]
+    source: tauceti
+    match: partial
+    note: >-
+      The two steps of item (3). The image of two analytic sets under a continuous function of two variables, here the
+      addition, is analytic, and an analytic set is measurable for the completion of every s-finite measure on the Borel sets. That Borel
+      sets are analytic is MeasurableSet.analyticSet in Mathlib. Item (3) itself is not stated.
+    checked: 2026-12-29
+
+thm:brunn-minkowski:
+  - decl: TauCeti.volume_rpow_add_volume_rpow_le
+    source: tauceti
+    match: general
+    note: >-
+      The code treats a real inner product space of finite dimension n, not zero, with its volume. The set A is arbitrary and has
+      its outer volume, B is Lebesgue measurable, and the volume of A+B is the outer volume. For a measurable set C that contains A+B
+      this gives the statement of the page. The proof goes through the inequality of Prékopa and Leindler.
+    checked: 2026-12-29
+  - decl: [TauCeti.Real.volume_add_volume_le_of_isCompact, TauCeti.Real.volume_add_volume_le]
+    source: tauceti
+    match: partial
+    note: The case n = 1, for compact sets and for Borel sets.
+    checked: 2026-12-29
+
+cor:brunn-minkowski-multiplicative:
+  - decl: [TauCeti.mul_volume_rpow_add_mul_volume_rpow_le, TauCeti.volume_rpow_mul_volume_rpow_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is item (1), with arbitrary coefficients that are not negative. The second one is the first inequality of item (2), also for
+      empty sets. One of the two sets is arbitrary, and it and the weighted sum have their outer volumes. The comparison with the
+      minimum of the two measures is not stated.
+    checked: 2026-12-29
+
+ex:brunn-minkowski:
+  - decl: Convex.volume_real_smul_add_smul_rpow_eq_iff
+    source: tauceti
+    match: related
+    note: >-
+      For compact convex sets A and B of positive volume, equality holds if and only if B is the image of A under a homothety with a positive ratio and a
+      translation. The page proves only that equality holds for such sets, and it does not assume that A is compact or that its volume is positive.
+    checked: 2026-12-29
+
+cor:sections-of-convex-sets:
+  - decl: Convex.concaveOn_volume_real_preimage_prodMk_rpow
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for a convex subset of the product of an arbitrary real vector space, in place of the line, and a real inner
+      product space of finite dimension, if all sections have finite volume. Items (2) and (3) are not stated in this declaration.
+    checked: 2026-12-29
+  - decl: Convex.concaveOn_volume_real_hyperplaneSection_rpow
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for the sections of a convex set by the hyperplanes orthogonal to a given unit vector.
+    checked: 2026-12-29
+
+cor:volumes-of-neighbourhoods:
+  - decl: TauCeti.finrank_mul_rpow_pow_mul_le_volume_real_sub
+    source: tauceti
+    match: partial
+    note: >-
+      The lower bound for the difference of the volumes of a set G and of a set F of finite volume that contains the
+      sum of G and an open ball of radius r. It gives the inequality of item (2) before the passage to the limit.
+    checked: 2026-12-29
+  - decl: [MeasureTheory.NullMeasurableSet.finrank_pow_mul_volume_ball_mul_volume_pow_le_perimeter_pow, TauCeti.perimeter_closure_le_liminf_measure_thickening_sdiff_div]
+    source: tauceti
+    match: related
+    note: >-
+      The isoperimetric inequality for the perimeter of a measurable set of finite positive volume, and the theorem that the perimeter of the
+      closure of a set is at most its lower outer Minkowski content, which is defined with open neighbourhoods. For a compact set of positive
+      volume the two together imply the inequality of item (2).
+    checked: 2026-12-29
+
+def:characters-of-a-lattice-radius:
+  - decl: AddChar.exists_continuousLinearMap_forall_apply_eq_circleExp
+    source: tauceti
+    match: related
+    note: >-
+      For a full lattice L in a finite-dimensional real normed space E, every character ψ : AddChar L Circle is γ ↦ Circle.exp (ℓ γ)
+      for a continuous real linear form ℓ on E, where Circle.exp t = exp (i t). In an inner product space ℓ = 2π⟨·, x⟩ for a vector x,
+      and x then represents the character in the sense of this definition. The declaration treats only full
+      lattices, gives no bound for ℓ, and does not define the character radius μ(M).
+    checked: 2026-12-29
+
+lem:twisted-moments-uniform:
+  - decl: Real.mul_le_sin
+    match: related
+    note: >-
+      The inequality 2 / π * x ≤ sin x for 0 ≤ x ≤ π / 2, which the proof uses for s = 0. The declaration says nothing about the
+      integral F(a, s) or about its bounds.
+    checked: 2026-12-29

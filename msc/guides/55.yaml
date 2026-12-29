@@ -23,18 +23,21 @@
       [vector bundle](55-algebraic-topology/13-vector-bundles).
 55Mxx:
   title: Classical topics in algebraic topology
-  topics: the Borsuk–Ulam theorem
+  topics: the Borsuk–Ulam theorem and Brouwer's theorem
   description: >-
-    Classical topics of algebraic topology in ModernMath: the Borsuk–Ulam theorem on
-    continuous maps from spheres to Euclidean spaces.
+    Classical topics of algebraic topology in ModernMath: the Borsuk–Ulam theorem on maps from
+    spheres to Euclidean spaces, and Brouwer's fixed-point theorem.
   about:
     - >-
       The [Borsuk–Ulam theorem](55-algebraic-topology/01-borsuk-ulam) says that every
       continuous map from the sphere of dimension \(n\) to the Euclidean space of dimension
       \(n\) takes the same value at two opposite points.
+      [Brouwer's fixed-point theorem](55-algebraic-topology/38-brouwer-fixed-point-theorem)
+      says that every continuous map from a nonempty compact convex set in a Euclidean space
+      to itself leaves a point fixed.
     - >-
       This sub-area is also for duality, dimension theory, absolute neighbourhood retracts,
-      fixed points, degree and winding numbers, the Lyusternik–Shnirel'man category, and
+      degree and winding numbers, the Lyusternik–Shnirel'man category, and
       finite groups of transformations.
 55Nxx:
   title: Homology and cohomology theories in algebraic topology

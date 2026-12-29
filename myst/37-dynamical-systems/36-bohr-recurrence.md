@@ -12,8 +12,12 @@ This page contains the following statements.
 - {prf:ref}`thm-topological-recurrence`: topological recurrence, chromatic numbers, and difference sets.
 - {prf:ref}`prop-bohr-recurrence`: Bohr recurrence and simultaneous approximation.
 - {prf:ref}`thm-bohr-topological-recurrence`: equivalent forms of the question whether Bohr recurrent sets are topologically recurrent.
+- {prf:ref}`lem-colouring-from-rotations`: colourings of the integers from rotations of the circle.
+- {prf:ref}`ex-lacunary-sets-recurrence`: lacunary sets.
+- {prf:ref}`cor-sidon-sets-not-bohr-recurrent`: Sidon sets are not Bohr recurrent, and a bound for the chromatic numbers of their graphs.
 - {prf:ref}`thm-monothetic-criteria`: minimal almost periodicity and extreme amenability of monothetic groups in terms of sets of integers.
-- {prf:ref}`cor-glasner-katznelson`: a minimally almost periodic monothetic group that is not extremely amenable gives a Bohr recurrent set that is not topologically recurrent.
+- {prf:ref}`cor-glasner-katznelson`: a minimally almost periodic monothetic group that is not extremely amenable gives a Bohr recurrent set
+  that is not topologically recurrent.
 
 As in the whole area, topological groups and compact spaces are Hausdorff, and flows are nonempty. A $\mathbb{Z}$-flow is a nonempty compact space $X$ with a homeomorphism $T\colon X\to X$. For $t\in\mathbb{R}$ let $\|t\|$ be the distance from $t$ to the nearest integer. For sets $A$ and $B$ of integers, $A+B$ and $A-B$ are the sets of the sums and of the differences of
 an element of $A$ and an element of $B$. Bohr neighbourhoods of $0$ in $\mathbb{Z}$ are described in {prf:ref}`ex-bohr-integers`.
@@ -64,8 +68,10 @@ with $T^{n+j}x\in U$, that is, $n+j\in S$. So $S$ is syndetic. If $m$ and $m+\la
 
 Let $\Lambda$ be a set of positive integers.
 
-1. The following are equivalent: (a) $\Lambda$ is Bohr recurrent; (b) $\Lambda$ meets every Bohr neighbourhood of $0$ in $\mathbb{Z}$; (c) for all $k\geq1$, $\alpha_1,\dots,\alpha_k\in\mathbb{R}$, and $\varepsilon>0$ there is $\lambda\in\Lambda$ with $\|\lambda\alpha_i\|<\varepsilon$ for $i=1,\dots,k$.
-2. If $\Lambda$ is topologically recurrent, it is Bohr recurrent.
+1. The following are equivalent: (a) $\Lambda$ is Bohr recurrent; (b) $\Lambda$ meets every Bohr neighbourhood of $0$ in $\mathbb{Z}$; (c)
+   for all $k\geq1$, $\alpha_1,\dots,\alpha_k\in\mathbb{R}$, and $\varepsilon>0$ there is $\lambda\in\Lambda$ with
+   $\|\lambda\alpha_i\|<\varepsilon$ for $i=1,\dots,k$.
+1. If $\Lambda$ is topologically recurrent, it is Bohr recurrent.
 :::
 
 :::{prf:proof}
@@ -95,6 +101,118 @@ Suppose that (b) fails for the syndetic set $S$, and let $\Lambda$ be the set of
 $n\neq0$, and $|n|$ is in $B$ and not in $S-S$, since $B=-B$ and $S-S=-(S-S)$. So $|n|\in B\cap\Lambda$. Hence $\Lambda$ is Bohr recurrent. But $(S-S)\cap\Lambda=\emptyset$, so $\Lambda$ is not topologically recurrent by {prf:ref}`thm-topological-recurrence`. So (a) fails.
 :::
 
+(sec-separation-by-rotations)=
+## Separation by rotations
+
+Suppose that there are finitely many rotations of the circle and a number $\varepsilon>0$ such that, for every $\lambda\in\Lambda$,
+$\lambda$ steps of at least one of the rotations move the points by at least $\varepsilon$. Then $\Lambda$ is not Bohr recurrent, by
+{prf:ref}`prop-bohr-recurrence`(i). The next lemma adds a bound for the chromatic number of the graph $\mathbb{Z}_\Lambda$. We apply it to
+lacunary sets, for which the rotations are found by an elementary argument, and to the Sidon sets of harmonic analysis.
+
+:::{prf:lemma} Colourings from rotations
+:label: lem-colouring-from-rotations
+
+Let $\Lambda$ be a set of positive integers, let $d\geq1$ and $N\geq1$ be integers, and let $\alpha_1,\dots,\alpha_d$ be real numbers such
+that $\max_{1\leq i\leq d}\|\lambda\alpha_i\|\geq\frac1N$ for every $\lambda\in\Lambda$, where $\|t\|$ is the distance from $t\in\mathbb{R}$
+to the nearest integer. Then $\Lambda$ is neither Bohr recurrent nor topologically recurrent, and the graph with vertex set $\mathbb{Z}$ in
+which $m$ and $n$ are adjacent if $|m-n|\in\Lambda$ has a chromatic number of at most $N^d$.
+:::
+
+:::{prf:proof}
+Condition (c) of {prf:ref}`prop-bohr-recurrence`(i) fails for $k=d$, the numbers $\alpha_1,\dots,\alpha_d$, and $\varepsilon=\frac1N$. So
+$\Lambda$ is not Bohr recurrent, and by {prf:ref}`prop-bohr-recurrence`(ii) it is not topologically recurrent.
+
+For $n\in\mathbb{Z}$ and $1\leq i\leq d$ let $c_i(n)$ be the integer in $\{0,\dots,N-1\}$ with
+
+$$
+\frac{c_i(n)}N\leq n\alpha_i-\lfloor n\alpha_i\rfloor<\frac{c_i(n)+1}N ,
+$$
+
+and let $c(n)=(c_1(n),\dots,c_d(n))$. Suppose that $c(m)=c(n)$. Then for every $i$ the number $(m-n)\alpha_i$ differs from the integer
+$\lfloor m\alpha_i\rfloor-\lfloor n\alpha_i\rfloor$ by less than $\frac1N$, so $\||m-n|\alpha_i\|=\|(m-n)\alpha_i\|<\frac1N$. By the
+hypothesis $|m-n|\notin\Lambda$. So $c(m)\neq c(n)$ if $m$ and $n$ are adjacent, and $c$ is a colouring with $N^d$ colours.
+:::
+
+:::{prf:example} Lacunary sets
+:label: ex-lacunary-sets-recurrence
+
+A set $\Lambda$ of positive integers is *lacunary* if there is a real number $q>1$ such that $\lambda'\geq q\lambda$ for all
+$\lambda,\lambda'\in\Lambda$ with $\lambda<\lambda'$. Let $\Lambda$ be such a set, and let $k\geq1$ be an integer with $q^k\geq3$.
+
+1. There are $\alpha_1,\dots,\alpha_k\in\mathbb{R}$ such that $\max_{1\leq i\leq k}\|\lambda\alpha_i\|\geq\frac14$ for every
+   $\lambda\in\Lambda$. So $\Lambda$ is neither Bohr recurrent nor topologically recurrent, and the graph with vertex set $\mathbb{Z}$ in
+   which $m$ and $n$ are adjacent if $|m-n|\in\Lambda$ has a chromatic number of at most $4^k$.
+1. The set $\Lambda$ is a Sidon set in the sense of harmonic analysis ({prf:ref}`def-sidon-set-harmonic-analysis`), where the integer $n$ is
+   identified with the character $t\mapsto e^{2\pi int}$ of $\mathbb{R}/\mathbb{Z}$.
+:::
+
+:::{prf:proof}
+Let $\lambda_1<\lambda_2<\cdots$ be the elements of $\Lambda$, finitely or infinitely many, and for $1\leq r\leq k$ let $\Lambda_r$ be the
+set of the $\lambda_j$ for which $j-r$ is divisible by $k$. If $\lambda<\lambda'$ are elements of $\Lambda_r$, then $\lambda'\geq
+q^k\lambda\geq3\lambda$.
+
+(i) By {prf:ref}`lem-colouring-from-rotations` with $d=k$ and $N=4$ it suffices to find for every $r$ a real number $\alpha_r$ with
+$\|\lambda\alpha_r\|\geq\frac14$ for all $\lambda\in\Lambda_r$. If $\Lambda_r$ is empty, let $\alpha_r=0$. Otherwise let
+$\mu_1<\mu_2<\cdots$ be the elements of $\Lambda_r$. For a positive integer $\mu$, we call the intervals $[\frac{m+1/4}\mu,\frac{m+3/4}\mu]$
+with $m\in\mathbb{Z}$ the middle intervals of $\mu$. They have the length $\frac1{2\mu}$, and $\|\mu x\|\geq\frac14$ for every $x$ in one of
+them. Their left end points form a sequence with the distances $\frac1\mu$, so every closed interval of length at least
+$\frac1\mu+\frac1{2\mu}=\frac3{2\mu}$ contains a middle interval of $\mu$. Since $\mu_{j+1}\geq3\mu_j$, a middle interval of $\mu_j$ has the
+length $\frac1{2\mu_j}\geq\frac3{2\mu_{j+1}}$, and it contains a middle interval of $\mu_{j+1}$. So there are compact intervals
+$I_1\supseteq I_2\supseteq\cdots$ such that $I_j$ is a middle interval of $\mu_j$ for every $j$. A point $\alpha_r$ of their intersection
+has the required property.
+
+(ii) We show that $\Lambda_r$ is quasi-independent ({prf:ref}`def-height-independent-set`). Suppose that
+$\sum_{\lambda\in\Lambda_r}b_\lambda\lambda=0$ with integers $b_\lambda\in\{-1,0,1\}$, of which at least one and only finitely many are not
+$0$. Let $\mu$ be the largest $\lambda\in\Lambda_r$ with $b_\lambda\neq0$. The smaller elements of $\Lambda_r$ are, in decreasing order, at
+most $\frac\mu3$, $\frac\mu9$, and so on. So
+
+$$
+\mu=\Bigl|\sum_{\lambda\in\Lambda_r,\,\lambda<\mu}b_\lambda\lambda\Bigr|\leq\sum_{\lambda\in\Lambda_r,\,\lambda<\mu}\lambda
+\leq\sum_{i\geq1}\frac\mu{3^i}=\frac\mu2 ,
+$$
+
+which is impossible. By {prf:ref}`prop-dissociated-sets-are-sidon`(1) the sets $\Lambda_1,\dots,\Lambda_k$ are Sidon sets, and so is their
+union $\Lambda$ by {prf:ref}`cor-union-of-sidon-sets`.
+:::
+
+:::{prf:corollary} Sidon sets are not Bohr recurrent
+:label: cor-sidon-sets-not-bohr-recurrent
+
+Let $\Lambda$ be a set of positive integers that is a Sidon set in the sense of harmonic analysis
+({prf:ref}`def-sidon-set-harmonic-analysis`), where the integer $n$ is identified with the character $t\mapsto e^{2\pi int}$ of
+$\mathbb{R}/\mathbb{Z}$. Then $\Lambda$ is neither Bohr recurrent nor topologically recurrent. More exactly, for every real number $C\geq1$
+there is an integer $d\geq1$ that depends only on $C$ and has the following properties for every set $\Lambda$ of positive integers whose
+Sidon constant is at most $C$.
+
+1. There are $\alpha_1,\dots,\alpha_d\in\mathbb{R}$, which depend on $\Lambda$, such that
+
+   $$
+     \max_{1\leq i\leq d}\|\lambda\alpha_i\|\geq\frac18\qquad\text{for every }\lambda\in\Lambda,
+   $$
+
+   where $\|t\|$ is the distance from $t\in\mathbb{R}$ to the nearest integer.
+1. The graph with vertex set $\mathbb{Z}$ in which $m$ and $n$ are adjacent if $|m-n|\in\Lambda$ has a chromatic number of at most $8^d$.
+
+This corollary rests on {prf:ref}`thm-lattice-covering-energy`, which is stated on [](#sec-characters-of-a-lattice-small-vectors) without
+proof.
+:::
+
+:::{prf:proof}
+Let $C\geq1$, and let $d=d(C)$ be a number as in {prf:ref}`thm-bohr-separation-sidon`(1). Let $\Lambda$ be a Sidon set of positive integers
+whose Sidon constant is at most $C$. The elements of $\Lambda$ are not $0$, so by that theorem there are points $t_1,\dots,t_d$ of
+$\mathbb{R}/\mathbb{Z}$ such that for every $\lambda\in\Lambda$ at least one of the points $\lambda t_i$ has a distance of at least
+$\frac18$ from $0$. We choose for $\alpha_i$ a real number in the class $t_i$. This gives (i), and {prf:ref}`lem-colouring-from-rotations`
+with $N=8$ gives (ii) and shows that $\Lambda$ is neither Bohr recurrent nor topologically recurrent. Every Sidon set $\Lambda$ of positive
+integers is covered, because its Sidon constant is a real number $C\geq1$ ({prf:ref}`prop-sidon-constant-elementary`(1)).
+:::
+
+By {prf:ref}`ex-lacunary-sets-recurrence`(ii) the corollary applies to all lacunary sets, and item (i) of the example gives an explicit
+bound for them. In general the proof of {prf:ref}`thm-bohr-separation-sidon` gives no explicit value of $d$ in terms of $C$. For the
+quasi-independent sets of positive integers, which are the dissociated sets of {prf:ref}`def-dissociated-set`, one number $d$ is enough by
+{prf:ref}`thm-bohr-separation-sidon`(3). So the chromatic numbers of their graphs have a common upper bound, by
+{prf:ref}`lem-colouring-from-rotations`. The converse of the corollary is false. The set of the odd positive integers is not Bohr recurrent,
+and it is not a Sidon set, because it contains arbitrarily long arithmetic progressions ({prf:ref}`ex-sidon-constants-of-integers`(2)).
+
 ## Monothetic groups
 
 A topological group is *monothetic* if it has a dense cyclic subgroup. Since it is Hausdorff, it is then abelian.
@@ -104,8 +222,10 @@ A topological group is *monothetic* if it has a dense cyclic subgroup. Since it 
 
 Let $G$ be a topological group and $g\in G$ an element that generates a dense subgroup of $G$.
 
-1. The group $G$ is minimally almost periodic if and only if for every Bohr neighbourhood $B$ of $0$ in $\mathbb{Z}$ the set $\{g^n:n\in B\}$ is dense in $G$.
-2. The group $G$ is extremely amenable if and only if for every syndetic set $S\subseteq\mathbb{Z}$ the set $\{g^n:n\in S-S\}$ is dense in $G$.
+1. The group $G$ is minimally almost periodic if and only if for every Bohr neighbourhood $B$ of $0$ in $\mathbb{Z}$ the set $\{g^n:n\in
+   B\}$ is dense in $G$.
+1. The group $G$ is extremely amenable if and only if for every syndetic set $S\subseteq\mathbb{Z}$ the set $\{g^n:n\in S-S\}$ is dense in
+   $G$.
 :::
 
 :::{prf:proof}
@@ -148,6 +268,22 @@ not a Bohr neighbourhood of $0$, and traced the question whether such sets exist
 There are minimally almost periodic group topologies on $\mathbb{Z}$ for which $\mathbb{Z}$ is a $k_\omega$-group. So Glasner's question has a positive answer if every abelian $k_\omega$-group acts freely on some compact space, which was the fifth of Pestov's problems (p. 440 of {cite}`Pestov2007`). But some nontrivial abelian $k_\omega$-groups are extremely amenable, by
 {prf:ref}`thm-abelian-k-omega-ea`, which is from a manuscript of Codenotti, Geiß, and Lupini of December 2026 {cite:p}`CodenottiGeissLupini2026`. So this condition is not satisfied.
 
-Katznelson studied the chromatic numbers of the graphs $\mathbb{Z}_\Lambda$ in a paper of 2001, in answer to a question of Erdős of 1987. The paper proves that they are infinite exactly for topologically recurrent sets, and asks whether Bohr recurrent sets are topologically recurrent {cite:p}`Katznelson2001`. This is condition (a) of {prf:ref}`thm-bohr-topological-recurrence`, and condition (b) is the question of the works that Pestov names.
+Katznelson studied the chromatic numbers of the graphs $\mathbb{Z}_\Lambda$ in a paper of 2001, in answer to a question of Erdős of 1987.
+The question was whether the chromatic number is finite if $\Lambda$ is lacunary. {prf:ref}`ex-lacunary-sets-recurrence`(i) gives the answer
+with the argument of the paper, in which several rotations are used at the same time (Theorem 1.1, p. 211, and Section 1.2, p. 212 of
+{cite}`Katznelson2001`). The paper also shows that one rotation is enough for every lacunary set (Theorem 1.2, p. 212 of
+{cite}`Katznelson2001`). It adds that Erdős had asked in 1975 whether a variant of this statement holds, and that de Mathan and Pollington
+had answered the question independently (p. 212 of {cite}`Katznelson2001`). The paper proves that the chromatic numbers of the graphs
+$\mathbb{Z}_\Lambda$ are infinite exactly for topologically recurrent sets, and asks whether Bohr recurrent sets are topologically recurrent
+{cite:p}`Katznelson2001`. This is condition (a) of {prf:ref}`thm-bohr-topological-recurrence`, and condition (b) is the question of the
+works that Pestov names.
 
 In December 2026 Alweiss posted a preprint that announces a negative answer to this question, with a construction of a Bohr recurrent set whose graph has a finite chromatic number {cite:p}`Alweiss2026`. According to the provenance statement of the preprint, its text was generated by artificial intelligence and has been checked only by such systems. It has not been refereed, and no result on this page depends on it.
+
+
+{prf:ref}`cor-sidon-sets-not-bohr-recurrent` is a consequence of a theorem in a preprint of Lupini of December 2026, which has not been
+refereed (Theorem 3.3 of {cite}`LupiniSidon2026`). The preprint does not mention recurrence. It proves that the nonzero elements of a Sidon
+set of integers are separated from $0$ by finitely many rotations, whose number is bounded in terms of the Sidon constant, and that no
+integer is an accumulation point of a Sidon set for the Bohr topology (Theorem 4.4 of {cite}`LupiniSidon2026`). The older works on the Bohr
+topology of Sidon sets, and the origin of the covering theorem on which the proof rests, are described on
+[](#sec-bohr-separation-sidon-sets).
