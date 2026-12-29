@@ -403,3 +403,71 @@ thm:straightening-vector-fields:
       the field is constant. The page has Banach spaces, the formula for the
       coordinates by the flow, and the solutions in them.
     checked: 2026-12-29
+
+prop:real-normal-forms-planar:
+  - decl: [Matrix.isParabolic_iff_exists, Matrix.exp_diagonal, Matrix.exp_conj]
+    match: related
+    note: >-
+      A matrix of size two over a field whose characteristic is not 2 is not
+      scalar and has discriminant 0 if and only if it is the sum of a scalar
+      matrix and a nonzero matrix with square 0. This is the case N(λ). The
+      exponentials of diagonal and of similar matrices are also there. A list of
+      real normal forms was not found.
+    checked: 2026-12-29
+
+thm:trace-determinant-plane:
+  - decl: [Matrix.charpoly_fin_two, Matrix.discr_fin_two, Matrix.IsHyperbolic, Matrix.IsElliptic]
+    match: related
+    note: >-
+      The characteristic polynomial X² − TX + d and the discriminant T² − 4d of a
+      matrix of size two. A matrix is hyperbolic or elliptic there if the
+      discriminant is positive or negative, which is the sense for Möbius
+      transformations and not that of this page. The types of the rest points
+      were not found.
+    checked: 2026-12-29
+
+def:hyperbolic-matrix:
+  - decl: [ContinuousLinearMap.stableSubspace, ContinuousLinearMap.unstableSubspace]
+    source: tauceti
+    match: definition
+    note: >-
+      The two subspaces for a continuous linear map of a real normed space, with
+      the same limits. Hyperbolic maps, sinks, and sources have no name of their
+      own there; the theorems have the condition on the eigenvalues as a
+      hypothesis.
+    checked: 2026-12-29
+
+prop:stable-and-unstable-subspaces:
+  - decl: [ContinuousLinearMap.isCompl_stableSubspace_unstableSubspace_of_aeval_eq_zero,
+      ContinuousLinearMap.finrank_stableSubspace_eq_card_filter_aroots,
+      ContinuousLinearMap.finrank_unstableSubspace_eq_card_filter_aroots]
+    source: tauceti
+    match: partial
+    note: >-
+      The decomposition of the space and the two dimensions, for a map of a real
+      normed space of finite dimension without eigenvalues on the imaginary axis.
+      The page also has the dimensions for every matrix, the converse in (2),
+      and part (3).
+    checked: 2026-12-29
+
+lem:decreasing-norm-linear-flow:
+  - decl: [ContinuousLinearMap.HasLyapunovForm,
+      ContinuousLinearMap.hasLyapunovForm_iff_forall_eq_zero_of_apply_eq_neg_smul_of_apply_eq_smul]
+    source: tauceti
+    match: related
+    note: >-
+      A symmetric form S with c‖v‖² ≤ ⟪S(Av), v⟫ and c > 0 exists if and only if A
+      has no eigenvalue on the imaginary axis. For a sink −S gives a norm that
+      decreases along the solutions. The integral on the page is a special
+      choice, and the time τ_A was not found.
+    checked: 2026-12-29
+
+ex:damped-oscillator:
+  - decl: [TauCeti.hasDerivAt_normalModeMotion_of_apply_eq, TauCeti.eq_of_hasDerivAt_of_hasDerivAt_apply]
+    source: tauceti
+    match: related
+    note: >-
+      The case δ = 0: the motion cos(ωt)x + (sin(ωt)/ω)y solves u'' = Au if x and y
+      are eigenvectors for −ω², and solutions are unique. The equation with
+      friction was not found.
+    checked: 2026-12-29
