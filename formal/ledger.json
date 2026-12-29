@@ -120492,7 +120492,8 @@
   "kind": "theorem",
   "line": 394,
   "labels": [
-   "prop:rules-for-positive-semidefinite-matrices"
+   "prop:rules-for-positive-semidefinite-matrices",
+   "prop:trace-positive-products"
   ],
   "sha256": null,
   "group": 2,
@@ -262520,6 +262521,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CStarMatrix.existsUnique_trace_mul_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Matrix/Trace/Duality.lean",
+  "kind": "theorem",
+  "line": 29,
+  "labels": [
+   "thm:density-operators-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CStarMatrix.gram",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Module/Gram.lean",
@@ -262605,6 +262619,32 @@
   "line": 683,
   "labels": [
    "ex:matrix-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CStarMatrix.vectorFunctional_mem_extremePoints_stateSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Matrix/VectorState.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:extreme-density-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CStarMatrix.vectorFunctional_mem_stateSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Matrix/VectorState.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:extreme-density-operators"
   ],
   "sha256": null,
   "group": 2,
@@ -278143,6 +278183,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.PosSemidef.partialTraceLeft",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "prop:partial-trace-positive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosSemidef.partialTraceRight",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:partial-trace-positive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.PosSemidef.range_toEuclideanLin_toBlocks₁₂_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/PosSemidef/Block.lean",
@@ -279349,7 +279415,8 @@
   "kind": "def",
   "line": 82,
   "labels": [
-   "thm:choi-matrix"
+   "thm:choi-matrix",
+   "thm:kraus-channels"
   ],
   "sha256": null,
   "group": 2,
@@ -279362,7 +279429,21 @@
   "kind": "theorem",
   "line": 212,
   "labels": [
-   "prop:kraus-maps"
+   "prop:kraus-maps",
+   "thm:kraus-freedom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.krausMap_apply_eq_of_unitary",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Kraus.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:kraus-freedom"
   ],
   "sha256": null,
   "group": 2,
@@ -279382,13 +279463,27 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.krausTraceDual",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Kraus.lean",
+  "kind": "def",
+  "line": 160,
+  "labels": [
+   "thm:kraus-channels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.krausTraceDual_trace_preserving_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Kraus.lean",
   "kind": "theorem",
   "line": 186,
   "labels": [
-   "prop:kraus-maps"
+   "prop:kraus-maps",
+   "thm:kraus-channels"
   ],
   "sha256": null,
   "group": 2,
@@ -279401,6 +279496,7 @@
   "kind": "theorem",
   "line": 206,
   "labels": [
+   "prop:channels-and-states",
    "prop:kraus-maps"
   ],
   "sha256": null,
@@ -279612,6 +279708,97 @@
   "line": 212,
   "labels": [
    "thm:grothendieck-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.partialTraceLeft",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+  "kind": "def",
+  "line": 179,
+  "labels": [
+   "def:partial-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.partialTraceRight",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:partial-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.partialTraceRight_conjTranspose",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:partial-trace-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.partialTraceRight_kronecker",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:partial-trace-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.partialTraceRight_kronecker_one_mul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:partial-trace-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.partialTraceRight_mul_kronecker_one",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:partial-trace-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.partialTraceRight_partialTraceLeft_reindex_prodAssoc",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "prop:iterated-partial-trace"
   ],
   "sha256": null,
   "group": 2,
@@ -279936,7 +280123,21 @@
   "kind": "theorem",
   "line": 172,
   "labels": [
-   "prop:kraus-maps"
+   "prop:kraus-maps",
+   "thm:kraus-channels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.trace_partialTraceRight",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:partial-trace-characterisation"
   ],
   "sha256": null,
   "group": 2,
@@ -309985,6 +310186,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.QuantumSpin.partialTrace_partialTrace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/QuantumSpin/LocalAlgebra.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "prop:iterated-partial-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Quaternion.complexTensorAlgEquivMatrix",
   "source": "tauceti",
   "file": "TauCeti/Algebra/CentralSimple/Quaternion.lean",
@@ -310616,6 +310830,58 @@
   "line": 280,
   "labels": [
    "prop:gelfand-kolmogorov-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SU2.coe_toSO3_torusHom",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/SU2/Adjoint.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "thm:rotations-bloch-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SU2.toSO3",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/SU2/Adjoint.lean",
+  "kind": "def",
+  "line": 299,
+  "labels": [
+   "thm:rotations-bloch-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SU2.toSO3_eq_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/SU2/Adjoint.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "thm:rotations-bloch-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SU2.toSO3_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/SU2/Adjoint.lean",
+  "kind": "theorem",
+  "line": 484,
+  "labels": [
+   "thm:rotations-bloch-ball"
   ],
   "sha256": null,
   "group": 2,
@@ -320163,7 +320429,21 @@
   "kind": "def",
   "line": 39,
   "labels": [
+   "thm:choi-channels",
    "thm:choi-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.choiMatrixAddEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Choi.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "thm:choi-channels"
   ],
   "sha256": null,
   "group": 2,
@@ -320176,6 +320456,7 @@
   "kind": "theorem",
   "line": 133,
   "labels": [
+   "thm:choi-channels",
    "thm:choi-matrix"
   ],
   "sha256": null,
@@ -321108,6 +321389,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.det_pauli",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Pauli.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:pauli-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.dftMatrix_mul_circulant",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
@@ -321548,6 +321842,19 @@
   "labels": [
    "ex:frobenius-not-closed",
    "thm:finite-field-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eq_hamiltonianPropagator_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/HamiltonianPropagator.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:von-neumann-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -322635,6 +322942,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_pauli_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Pauli.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:pauli-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_ringEquiv_pi_matrix_end_mulOpposite_blockMultiplicity",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Semisimple/Wedderburn/Canonical.lean",
@@ -323654,6 +323974,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hamiltonianPropagator_add",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/HamiltonianPropagator.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:von-neumann-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hamiltonianPropagator_const",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/HamiltonianPropagator.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:von-neumann-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hamiltonianPropagator_mem_unitary",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/HamiltonianPropagator.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:von-neumann-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.harmonicAt_kelvinTransform_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Kelvin.lean",
@@ -324051,6 +324410,19 @@
   "line": 353,
   "labels": [
    "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasDerivAt_hamiltonianPropagator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/HamiltonianPropagator.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:von-neumann-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -325866,6 +326238,19 @@
   "line": 192,
   "labels": [
    "thm:haar-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHermitian_pauli",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Pauli.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:pauli-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -329379,6 +329764,136 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.pauli",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Pauli.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:pauli-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pauliRotationHom",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/SU2/Adjoint.lean",
+  "kind": "def",
+  "line": 212,
+  "labels": [
+   "thm:rotations-bloch-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pauliRotation_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/SU2/Adjoint.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "thm:rotations-bloch-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pauliRotation_eq_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/SU2/Adjoint.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "thm:rotations-bloch-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pauliRotation_mem_specialOrthogonalGroup",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/SU2/Adjoint.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "thm:rotations-bloch-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pauli_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Pauli.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "def:pauli-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pauli_injective",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Pauli.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:pauli-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pauli_mul_pauli",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Pauli.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:pauli-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pauli_mul_self",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Pauli.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:pauli-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pauli_mul_sub_mul_pauli",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Pauli.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:pauli-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.permCoxeterSystem",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Perm/Coxeter.lean",
@@ -331901,6 +332416,19 @@
   "line": 107,
   "labels": [
    "cor:trace-integral-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.trace_pauli_mul_pauli",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Pauli.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "prop:pauli-matrices"
   ],
   "sha256": null,
   "group": 2,

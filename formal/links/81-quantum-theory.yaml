@@ -86,3 +86,101 @@ prop:von-neumann-equation:
       density operator in (2) was not found in Mathlib or Tau Ceti at these
       commits.
     checked: 2026-12-29
+
+# 03-partial-trace
+
+def:partial-trace:
+  - decl: [Matrix.partialTraceRight, Matrix.partialTraceLeft]
+    source: tauceti
+    match: definition
+    note: >-
+      For matrices with rows and columns indexed by pairs, over any additive
+      commutative monoid. The first is the partial trace over the second
+      factor, and the second is the one over the first factor.
+    checked: 2026-12-29
+
+thm:partial-trace-characterisation:
+  - decl: [Matrix.partialTraceRight_kronecker,
+      Matrix.trace_partialTraceRight,
+      Matrix.partialTraceRight_conjTranspose,
+      Matrix.partialTraceRight_kronecker_one_mul,
+      Matrix.partialTraceRight_mul_kronecker_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the formula in (2), and the others are the first three
+      rules of (3), for matrices. The equation in (1), the uniqueness in (1)
+      and (2), and the last rule of (3) were not found in Mathlib or Tau Ceti
+      at these commits.
+    checked: 2026-12-29
+
+prop:partial-trace-positive:
+  - decl: [Matrix.PosSemidef.partialTraceRight,
+      Matrix.PosSemidef.partialTraceLeft]
+    source: tauceti
+    match: partial
+    note: >-
+      The partial traces of a positive semidefinite matrix are positive
+      semidefinite. The other claims of the proposition were not found in
+      Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+prop:iterated-partial-trace:
+  - decl: [Matrix.partialTraceRight_partialTraceLeft_reindex_prodAssoc,
+      TauCeti.QuantumSpin.partialTrace_partialTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the second equation, for matrices. The second one is the
+      first equation for spaces that are tensor products of copies of one
+      space, indexed by the points of finite sets.
+    checked: 2026-12-29
+
+# 04-quantum-channels
+
+prop:channels-and-states:
+  - decl: Matrix.krausTraceDual_trace_preserving_iff_unital
+    source: tauceti
+    match: partial
+    note: >-
+      This is the first claim of (2), for maps that are given by finitely many
+      matrices as in the Kraus representation.
+    checked: 2026-12-29
+
+thm:choi-channels:
+  - decl: [TauCeti.choiMatrix, TauCeti.choiMatrixAddEquiv,
+      TauCeti.choiMatrix_krausMapLinearMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The Choi matrix, the additive bijection in (1), for matrices over a
+      semiring, and the Choi matrix of a map with given Kraus operators, which
+      is used for one half of (2). The criterion for channels in (3) was not
+      found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:kraus-channels:
+  - decl: [Matrix.krausTraceDual, Matrix.krausMap,
+      Matrix.krausTraceDual_trace_preserving_iff,
+      Matrix.trace_krausTraceDual_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the map with the Kraus operators V, the second is the
+      completely positive map that is its dual, the third is the condition in
+      (1) for the trace to be preserved, and the last one is (3). That every
+      channel has Kraus operators, and the least number in (2), were not found
+      in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:kraus-freedom:
+  - decl: [Matrix.krausMap_apply_eq_of_unitary,
+      Matrix.krausMap_apply_eq_of_isometry]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says, for the dual maps, that families related by a unitary
+      matrix give the same map, and the second one allows families of different
+      lengths and an isometry. The converse was not found in Mathlib or Tau
+      Ceti at these commits.
+    checked: 2026-12-29
