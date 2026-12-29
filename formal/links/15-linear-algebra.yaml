@@ -5469,3 +5469,86 @@ ex:lipschitz-groups-of-degenerate-forms:
       polar form is nondegenerate, except for the sum of two hyperbolic planes over a field
       with two elements. This exception is the form in (3).
     checked: 2026-12-27
+
+def:hermite-normal-form:
+  - decl: [Matrix.IsHermiteNormalForm, Matrix.IsHermitePivotedBy]
+    source: tauceti
+    match: definition
+    note: >-
+      A matrix with entries in ℤ, rows Fin m and columns Fin k, is in Hermite normal form if there is a strictly
+      increasing map p from the columns to the rows such that each pivot H (p j) j is positive, the entries below it
+      vanish, and the entries to the right of it in its row lie between 0, included, and the pivot, excluded. This is
+      the definition on this page, with rows and columns numbered from 0.
+    checked: 2026-12-29
+
+lem:hermite-normal-form-pivots:
+  - decl: [Matrix.IsHermitePivotedBy.exists_mulVec_apply_pivot, Matrix.IsHermiteNormalForm.linearIndependent_cols,
+      Matrix.IsHermiteNormalForm.rank_eq, Matrix.IsHermitePivotedBy.mem_range_iff,
+      Matrix.IsHermitePivotedBy.pivot_dvd_of_mem_range_mulVecLin]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is item (1) for integral coefficient vectors. The columns are shown to be linearly
+      independent over ℤ, and the rank is that of the column lattice. The pivot rows are characterised as the rows in
+      which some vector of the lattice has its lowest nonzero entry, which is the condition of item (3), and the pivot
+      of a column divides the entry in its row of every lattice vector that vanishes below that row. Item (2), the
+      bases of the groups of vectors vanishing below a given row, is not stated in this form.
+    checked: 2026-12-29
+
+thm:hermite-normal-form:
+  - decl: [Matrix.existsUnique_isHermiteNormalForm_range_mulVecLin_eq, Matrix.exists_isHermiteDecomposition,
+      Matrix.IsHermiteDecomposition.rank_map_eq, Matrix.IsHermiteNormalForm.sigma_mk_hermiteBasis_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is item (1): for every submodule L of ℤ^m there is exactly one pair of a number k and a
+      matrix with k columns in Hermite normal form whose column lattice is L. The second gives, for every integral
+      matrix A, a matrix U in GL n ℤ and a matrix H in Hermite normal form with A U equal to H followed by zero columns.
+      The third says that the number of columns of H is the rank of A over ℚ. The fourth is the uniqueness in item (2), in
+      the form that a matrix in Hermite normal form with the column lattice of A is the Hermite basis of A. That the
+      columns of a matrix in Hermite normal form are independent, and so form a basis of its column lattice, is
+      Matrix.IsHermiteNormalForm.linearIndependent_cols, linked at the lemma on the pivots.
+    checked: 2026-12-29
+
+prop:integral-linear-systems:
+  - decl: [Submodule.mem_iff_hermite, Matrix.mem_range_iff_hermite]
+    source: tauceti
+    match: partial
+    note: >-
+      A vector lies in a sublattice L of ℤ^m, or in the column lattice of A, if and only if it is an integral combination
+      of the columns of the Hermite normal form with unique coefficients. This is the first part of item (1); the
+      recursion for the coefficients, the solutions of A x = b, the basis of the kernel, and the bounds are not stated.
+    checked: 2026-12-29
+  - decl: [Matrix.IsHermiteNormalForm.isUpperTriangular, Matrix.IsHermiteNormalForm.det_eq_prod_diag]
+    source: tauceti
+    match: partial
+    note: >-
+      A square matrix in Hermite normal form is upper triangular, and its determinant is the product of the diagonal
+      entries: the first part of item (3). The index and the minors of A are not treated there.
+    checked: 2026-12-29
+
+def:resultant:
+  - decl: [Polynomial.sylvester, Polynomial.resultant]
+    match: definition
+    note: >-
+      The Sylvester matrix of f and g for the size arguments m and n, numbered from 0: its first m columns are the shifts
+      of the coefficients of g and its last n columns those of f, as on this page. The resultant is its determinant, over
+      a commutative ring; the size arguments are by default the degrees of f and g.
+    checked: 2026-12-29
+
+prop:resultant-common-root:
+  - decl: [Polynomial.exists_mul_add_mul_eq_C_resultant, Polynomial.resultant_map_map,
+      Polynomial.resultant_eq_zero_of_lt_lt]
+    match: partial
+    note: >-
+      The first declaration is item (1): for f and g of degrees at most m and n, with m or n not 0, there are p and q of
+      degrees less than n and m with f p + g q equal to the constant resultant. The second is item (2). The third is item
+      (4) for m and n positive: if the degrees of f and g are smaller than m and n, the resultant is 0. Item (3), which
+      follows from the first two by evaluation, is not stated in this form.
+    checked: 2026-12-29
+  - decl: Polynomial.resultant_eq_zero_iff
+    match: related
+    note: >-
+      Over a field, the resultant for the actual degrees is 0 if and only if f or g is not 0 and f and g are not coprime.
+      This concerns the actual degrees, while item (3) holds for all formal degrees.
+    checked: 2026-12-29
