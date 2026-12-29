@@ -381,9 +381,8 @@ integrable square from the limits of the Poisson integral at the points of the c
 {cite:p}`Fatou1906`. Knapp calls the theorem of Riesz and Fischer an early triumph of this
 integral: with Riemann's integral it is difficult to say which square summable families are the
 coefficients of a function (p. 78 of {cite}`Knapp2016c`). The theorem was published by Riesz and by
-Fischer in 1907
-{cite:p}`Riesz1907Orthogonal,Fischer1907`. Detailed accounts of the theory for integrable
-functions, with most of the results on this page, are Section 282 of Fremlin's treatise
+Fischer in 1907 {cite:p}`Riesz1907Orthogonal,Fischer1907`. Detailed accounts of the theory for
+integrable functions, with most of the results on this page, are Section 282 of Fremlin's treatise
 {cite:p}`Fremlin2003` and Section 7 of Chapter VI of Knapp's book.
 
 Grafakos attributes the theorem on absolutely convergent series of Hölder continuous functions to
