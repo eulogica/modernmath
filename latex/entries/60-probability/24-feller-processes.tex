@@ -14,8 +14,8 @@ processes with continuous paths in $\mathbb{R}^d$ belong to elliptic differentia
 It also contains the definitions (Definition~\ref{def:feller-semigroup}); the kernels of a Feller semigroup
 (Proposition~\ref{prop:kernels-of-feller-semigroups}); the continuity in the norm
 (Theorem~\ref{thm:strong-continuity-of-feller-semigroups}); the generators of the uniform motion, of the Poisson process, and of Brownian
-motion (Example~\ref{ex:generators-of-feller-processes}); cores of generators (Definition~\ref{def:core-of-an-operator} and
-Proposition~\ref{prop:cores-of-generators}); and the zero--one law of Blumenthal (Corollary~\ref{cor:blumenthal-zero-one-law}).
+motion (Example~\ref{ex:generators-of-feller-processes}); cores of generators (Proposition~\ref{prop:cores-of-generators}); and the
+zero--one law of Blumenthal (Corollary~\ref{cor:blumenthal-zero-one-law}).
 
 \paragraph{Conventions.} The letter $S$ stands for a nonempty locally compact Hausdorff space with a countable base, with its Borel sets.
 The Banach space $C_0(S)$ consists of the continuous functions $f\colon S\to\mathbb{R}$ that vanish at infinity, with the norm
@@ -201,22 +201,12 @@ The right side does not depend on $x$, and it tends to $0$ for $t\to0$ by domina
 $\omega(r)\to0$ for $r\to0$.
 \end{proof}
 
-\begin{definition}[Cores and the positive maximum principle]\label{def:core-of-an-operator}
-\uses{def:closed-operator, ex:continuous-function-spaces}
-\source{\cite[pp.~373 and~376]{Kallenberg2021}}
-\begin{enumerate}
-\item Let $A$ be a closed partially defined operator on a Banach space. A linear subspace $D\subseteq D(A)$ is a \emph{core} of $A$ if $A$
-  is the closure of its restriction to $D$. This means that for every $x\in D(A)$ there are $x_n\in D$ with $x_n\to x$ and $Ax_n\to Ax$.
-\item A partially defined operator $A$ on $C_0(S)$ satisfies the \emph{positive maximum principle} if $Af(x)\leq0$ for every $f\in D(A)$ and
-  every $x\in S$ with $f(x)=\sup_Sf\geq0$.
-\end{enumerate}
-\end{definition}
-
 \begin{proposition}[Cores of generators]\label{prop:cores-of-generators}
-\uses{def:core-of-an-operator, def:semigroup-generator, def:strongly-continuous-semigroup}
+\uses{def:core, def:semigroup-generator, def:strongly-continuous-semigroup}
 \source{\cite[Lemma~17.8 and Proposition~17.9, pp.~373--375]{Kallenberg2021}}
 Let $A$ be the generator of a strongly continuous contraction semigroup $T$ on a Banach space $X$, for example of a Feller semigroup, and
-let $D\subseteq D(A)$ be a linear subspace.
+let $D\subseteq D(A)$ be a linear subspace. By Definition~\ref{def:core} $D$ is a core of the closed operator $A$ if $A$ is the closure of
+its restriction to $D$, that is, if for every $x\in D(A)$ there are $x_n\in D$ with $x_n\to x$ and $Ax_n\to Ax$.
 \begin{enumerate}
 \item If $D$ is a core of $A$, then $(\lambda-A)(D)$ is dense in $X$ for every $\lambda>0$. If $(\lambda-A)(D)$ is dense in $X$ for one
   $\lambda>0$, then $D$ is a core of $A$.
@@ -249,8 +239,15 @@ expectation, if $f\in E$, because the derivatives of $f$ are bounded and continu
 $T_t$ applied to the partial derivatives of $f$, and $T_tf\in E$.
 \end{proof}
 
+\begin{definition}[Positive maximum principle]\label{def:positive-maximum-principle}
+\uses{def:partially-defined-operator, ex:continuous-function-spaces}
+\source{\cite[p.~376]{Kallenberg2021}}
+A partially defined operator $A$ on $C_0(S)$ satisfies the \emph{positive maximum principle} if $Af(x)\leq0$ for every $f\in D(A)$ and every
+$x\in S$ with $f(x)=\sup_Sf\geq0$.
+\end{definition}
+
 \begin{theorem}[Generators and the positive maximum principle]\label{thm:positive-maximum-principle}
-\uses{def:core-of-an-operator, def:feller-semigroup, def:semigroup-generator, def:dissipative-operator}
+\uses{def:positive-maximum-principle, def:feller-semigroup, def:semigroup-generator, def:dissipative-operator}
 \source{\cite[Theorem~17.11 and Lemma~17.12, pp.~376--378]{Kallenberg2021}}
 Let $A$ be a partially defined operator on $C_0(S)$.
 \begin{enumerate}

@@ -16,8 +16,7 @@ processes with continuous paths in $\mathbb{R}^d$ belong to elliptic differentia
 It also contains the definitions ({prf:ref}`def-feller-semigroup`); the kernels of a Feller semigroup
 ({prf:ref}`prop-kernels-of-feller-semigroups`); the continuity in the norm ({prf:ref}`thm-strong-continuity-of-feller-semigroups`); the
 generators of the uniform motion, of the Poisson process, and of Brownian motion ({prf:ref}`ex-generators-of-feller-processes`); cores of
-generators ({prf:ref}`def-core-of-an-operator` and {prf:ref}`prop-cores-of-generators`); and the zero–one law of Blumenthal
-({prf:ref}`cor-blumenthal-zero-one-law`).
+generators ({prf:ref}`prop-cores-of-generators`); and the zero–one law of Blumenthal ({prf:ref}`cor-blumenthal-zero-one-law`).
 
 **Conventions.** The letter $S$ stands for a nonempty locally compact Hausdorff space with a countable base, with its Borel sets. The
 Banach space $C_0(S)$ consists of the continuous functions $f\colon S\to\mathbb{R}$ that vanish at infinity, with the norm
@@ -209,20 +208,12 @@ The right side does not depend on $x$, and it tends to $0$ for $t\to0$ by domina
 $\omega(r)\to0$ for $r\to0$.
 :::
 
-:::{prf:definition} Cores and the positive maximum principle
-:label: def-core-of-an-operator
-
-1. Let $A$ be a closed partially defined operator on a Banach space. A linear subspace $D\subseteq D(A)$ is a *core* of $A$ if $A$ is the
-   closure of its restriction to $D$. This means that for every $x\in D(A)$ there are $x_n\in D$ with $x_n\to x$ and $Ax_n\to Ax$.
-1. A partially defined operator $A$ on $C_0(S)$ satisfies the *positive maximum principle* if $Af(x)\leq0$ for every $f\in D(A)$ and every
-   $x\in S$ with $f(x)=\sup_Sf\geq0$.
-:::
-
 :::{prf:proposition} Cores of generators
 :label: prop-cores-of-generators
 
 Let $A$ be the generator of a strongly continuous contraction semigroup $T$ on a Banach space $X$, for example of a Feller semigroup, and
-let $D\subseteq D(A)$ be a linear subspace.
+let $D\subseteq D(A)$ be a linear subspace. By {prf:ref}`def-core` $D$ is a core of the closed operator $A$ if $A$ is the closure of its
+restriction to $D$, that is, if for every $x\in D(A)$ there are $x_n\in D$ with $x_n\to x$ and $Ax_n\to Ax$.
 
 1. If $D$ is a core of $A$, then $(\lambda-A)(D)$ is dense in $X$ for every $\lambda>0$. If $(\lambda-A)(D)$ is dense in $X$ for one
    $\lambda>0$, then $D$ is a core of $A$.
@@ -251,6 +242,13 @@ $C_c(\mathbb{R}^d)$ for the supremum norm by {prf:ref}`thm-regularisation-test-f
 $C_0(\mathbb{R}^d)$ ({prf:ref}`ex-continuous-function-spaces`). We may differentiate $T_tf(x)=\mathbb{E}(f(x+\sqrt t\,\xi))$ under the
 expectation, if $f\in E$, because the derivatives of $f$ are bounded and continuous. So the partial derivatives of $T_tf$ are the
 functions $T_t$ applied to the partial derivatives of $f$, and $T_tf\in E$.
+:::
+
+:::{prf:definition} Positive maximum principle
+:label: def-positive-maximum-principle
+
+A partially defined operator $A$ on $C_0(S)$ satisfies the *positive maximum principle* if $Af(x)\leq0$ for every $f\in D(A)$ and every
+$x\in S$ with $f(x)=\sup_Sf\geq0$.
 :::
 
 :::{prf:theorem} Generators and the positive maximum principle
