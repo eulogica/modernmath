@@ -13,8 +13,8 @@ in it. Permanent tags assigned in this area begin with ZC.
 
 * [58Axx General theory of differentiable manifolds](https://modernmath.com/msc/58Axx/):
   smooth manifolds, smooth maps and diffeomorphisms, the tangent bundle, smooth
-  partitions of unity with embeddings of compact manifolds, and vector fields with their
-  integral curves.
+  partitions of unity with embeddings of compact manifolds, vector fields with their
+  integral curves, and submanifolds.
 * [58Bxx Infinite-dimensional manifolds](https://modernmath.com/msc/58Bxx/): topology,
   differentiability, and geometric structures, quantum groups, and noncommutative
   geometry.

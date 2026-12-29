@@ -1075,3 +1075,161 @@ ex:submersions:
       diffeomorphism of the target with the sphere of dimension 2. The other examples are not in
       these declarations.
     checked: 2026-12-29
+
+def:submanifold:
+  - decl: Manifold.IsSmoothEmbedding
+    match: definition
+    note: >-
+      Smooth embeddings of class C^n, not subsets with a structure. The image of a smooth
+      embedding is an embedded submanifold as in (1), and every embedded submanifold is the
+      image of its inclusion. The models are arbitrary, also with a boundary. A definition of
+      immersed submanifolds and of the codimension was not found in Mathlib at this commit.
+    checked: 2026-12-29
+  - decl: TauCeti.IsMAnalyticSubmanifold
+    source: tauceti
+    match: related
+    note: >-
+      Analytic submanifolds, as nonempty subsets that are flattened by analytic changes of
+      the coordinates in the preferred charts, over a nontrivially normed field.
+    checked: 2026-12-29
+
+def:adapted-chart:
+  - decl: TauCeti.IsSliceChart
+    source: tauceti
+    match: definition
+    note: >-
+      For a homeomorphism φ between open subsets of topological spaces M and F and any subset S
+      of F: φ carries the part of the set in its domain onto the part of S in its image. The
+      definition here is the case of a chart φ and the subspace S = ℝ^k of F = ℝ^m. The
+      bijection φ_S is not part of the definition.
+    checked: 2026-12-29
+
+thm:adapted-charts:
+  - decl: TauCeti.SmoothEmbedding.exists_contMDiffOn_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      (a) implies (c), for the image of a smooth embedding of class C^n, n ≠ 0, into a
+      manifold of finite dimension over a complete nontrivially normed field: near each point
+      of the image it is the zero set of a map of class C^n that is regular at all points of
+      an open set.
+    checked: 2026-12-29
+  - decl: TauCeti.isMAnalyticSubmanifold_iff_locally_eq_zero
+    source: tauceti
+    match: related
+    note: >-
+      The equivalence of (b) and (c) for analytic submanifolds.
+    checked: 2026-12-29
+
+prop:embedded-submanifolds-basic:
+  - decl: [Manifold.IsSmoothEmbedding.of_opens, Manifold.IsSmoothEmbedding.prodMap]
+    match: partial
+    note: >-
+      The first is one direction of (1): the inclusion of an open subset is a smooth embedding.
+      The second is (6), for products of smooth embeddings. Both are for class C^n.
+    checked: 2026-12-29
+  - decl: [ContMDiff.isSmoothEmbedding_graph, TauCeti.SmoothEmbedding.diagonal, TauCeti.SmoothEmbedding.mfderiv_diagonal]
+    source: tauceti
+    match: partial
+    note: >-
+      Part of (5): the map x ↦ (x, f(x)) is a smooth embedding for every map f of class C^n,
+      and so is the diagonal map, whose derivative is v ↦ (v, v). That the graph is closed is
+      not in these declarations.
+    checked: 2026-12-29
+
+thm:maps-into-submanifolds:
+  - decl: [Manifold.IsSmoothEmbedding.contMDiff_iff_comp, Manifold.IsSmoothEmbedding.exists_diffeomorph_of_range_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the second claim of (2): a map into a smoothly embedded manifold is of
+      class C^n if and only if its composite with the embedding is. The second contains the
+      uniqueness in (3) among embedded structures: two smooth embeddings with the same image
+      differ by a diffeomorphism. The uniqueness among immersed structures was not found.
+    checked: 2026-12-29
+
+thm:regular-level-sets:
+  - decl: [TauCeti.exists_constantRankFiber_smoothEmbedding, TauCeti.isManifold_regularLevel, TauCeti.isSmoothEmbedding_coe_regularLevel, TauCeti.range_mfderiv_coe_regularLevel]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1): the fibre of a map that has the constant rank r on an open set that
+      contains it is a manifold of dimension dim M − r with the subspace topology, its
+      inclusion is a smooth embedding, and the image of the tangent space is the kernel of the
+      derivative. It contains (2). The other three are (2) for maps with values in a normed
+      space of finite dimension. They hold for class C^n, n ≥ 1, over ℝ or ℂ, without the
+      Hausdorff property or a countable base. That the fibre is closed is not in these
+      declarations.
+    checked: 2026-12-29
+
+prop:tangent-space-submanifold:
+  - decl: TauCeti.SmoothEmbedding.range_mfderiv_eq_ker_mfderiv_of_regularLevel
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (a) and (d) if the image of the smooth embedding is a whole level set
+      of a regular value. The conditions (b) and (c) are not in this declaration.
+    checked: 2026-12-29
+
+prop:extension-from-submanifold:
+  - decl: [Manifold.IsSmoothEmbedding.exists_contMDiff_extension_of_isClosed_range, Topology.IsEmbedding.exists_contMDiffSection_extension]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the case of (1) in which the submanifold is closed, with W = M. The second
+      extends sections of a vector bundle along an embedding from a part with a closed image.
+      For the tangent bundle it contains (2) for closed submanifolds. The case of a submanifold
+      that is not closed, and the converse in (3), were not found.
+    checked: 2026-12-29
+
+def:transversality:
+  - decl: [TauCeti.IsTransverseAt, TauCeti.isTransverseAt_iff_range_sup_eq_top, TauCeti.isTransverseAt_iff_notMem_range]
+    source: tauceti
+    match: partial
+    note: >-
+      For two maps into a normed space, at a point of the first source: the images of the two
+      derivatives span the space at every point of the second source with the same value. For
+      the inclusion of a submanifold this is (1). The third is the remark after the definition
+      on small dimensions. The target is a vector space there, and not a manifold.
+    checked: 2026-12-29
+
+thm:transversal-preimages:
+  - decl: [TauCeti.exists_isManifold_transverseFiberProduct_isSmoothEmbedding, TauCeti.isSubmersion_snd_transverseFiberProduct]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3), for maps of class C^n, n ≥ 1, between real manifolds of finite dimension: the
+      fibre product is a manifold of dimension dim M + dim P − dim N with the subspace
+      topology, its inclusion is a smooth embedding, and its tangent spaces are as here. The
+      second says that the projection to P is a submersion if f is. That the fibre product is
+      closed, and (1) for subsets of M, are not in these declarations.
+    checked: 2026-12-29
+  - decl: [TauCeti.exists_isSliceChart_inter_of_span_tangentConeAt_sup_eq_top, TauCeti.span_tangentConeAt_inter_of_span_tangentConeAt_sup_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) near a common point, for two subsets of a Banach space that are flattened by
+      charts near it. The tangent space is the span of the tangent cone.
+    checked: 2026-12-29
+
+ex:matrix-groups-submanifolds:
+  - decl: [TauCeti.gramSym2Deriv_surjective, TauCeti.range_mfderiv_coe_stiefel, TauCeti.isCompact_stiefel, Matrix.isRegularValue_det, Matrix.SpecialLinearGroup.isSmoothEmbedding_subtypeVal, Matrix.SpecialLinearGroup.range_mvfderiv_subtypeVal_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are (1), for orthonormal families in a real inner product space of finite
+      dimension. The other three are (3), over ℝ or ℂ: the values c ≠ 0 of the determinant are
+      regular, the inclusion of SL_n is a smooth embedding, and its tangent space at the
+      identity consists of the matrices of trace 0. The matrices of fixed rank in (4) were not
+      found.
+    checked: 2026-12-29
+
+ex:not-submanifolds:
+  - decl: [TauCeti.Lie.IrrationalLine.hom_injective, TauCeti.Lie.IrrationalLine.isImmersion_hom, TauCeti.Lie.IrrationalLine.denseRange_hom, TauCeti.Lie.IrrationalLine.not_isClosed_range_hom]
+    source: tauceti
+    match: partial
+    note: >-
+      The map γ of (3) on the additive torus (ℝ/ℤ)²: it is injective, an immersion, and its
+      image is dense and not closed. That the image is not an embedded submanifold, and the
+      other examples, are not in these declarations.
+    checked: 2026-12-29

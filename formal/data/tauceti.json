@@ -2966,6 +2966,14 @@
    "start": 283,
    "kind": "theorem"
   },
+  "ContMDiff.isSmoothEmbedding_graph": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/Graph.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.Graph",
+   "line": 36,
+   "end": 56,
+   "start": 35,
+   "kind": "theorem"
+  },
   "ContMDiff.smul_totalSpace": {
    "file": "TauCeti/Geometry/Manifold/VectorBundle/Scalar.lean",
    "module": "TauCeti.Geometry.Manifold.VectorBundle.Scalar",
@@ -10105,6 +10113,30 @@
    "start": 352,
    "kind": "theorem"
   },
+  "Manifold.IsSmoothEmbedding.contMDiff_iff_comp": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.Basic",
+   "line": 114,
+   "end": 118,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "Manifold.IsSmoothEmbedding.exists_contMDiff_extension_of_isClosed_range": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/Extension/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic",
+   "line": 277,
+   "end": 287,
+   "start": 275,
+   "kind": "theorem"
+  },
+  "Manifold.IsSmoothEmbedding.exists_diffeomorph_of_range_eq": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/Diffeomorph.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph",
+   "line": 186,
+   "end": 200,
+   "start": 183,
+   "kind": "theorem"
+  },
   "Manifold.IsSubmersion.comp": {
    "file": "TauCeti/Geometry/Manifold/Submersion/Split.lean",
    "module": "TauCeti.Geometry.Manifold.Submersion.Split",
@@ -10761,12 +10793,28 @@
    "start": 115,
    "kind": "instance"
   },
+  "Matrix.SpecialLinearGroup.isSmoothEmbedding_subtypeVal": {
+   "file": "TauCeti/Geometry/Manifold/Instances/SpecialLinearGroup.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup",
+   "line": 135,
+   "end": 138,
+   "start": 134,
+   "kind": "theorem"
+  },
   "Matrix.SpecialLinearGroup.map_injective": {
    "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Basic.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic",
    "line": 235,
    "end": 238,
    "start": 234,
+   "kind": "theorem"
+  },
+  "Matrix.SpecialLinearGroup.range_mvfderiv_subtypeVal_one": {
+   "file": "TauCeti/Geometry/Manifold/Instances/SpecialLinearGroup.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup",
+   "line": 184,
+   "end": 220,
+   "start": 183,
    "kind": "theorem"
   },
   "Matrix.SpecialLinearGroup.smul_I_eq_I_iff": {
@@ -11143,6 +11191,14 @@
    "line": 470,
    "end": 477,
    "start": 468,
+   "kind": "theorem"
+  },
+  "Matrix.isRegularValue_det": {
+   "file": "TauCeti/Geometry/Manifold/MFDeriv/Det.lean",
+   "module": "TauCeti.Geometry.Manifold.MFDeriv.Det",
+   "line": 116,
+   "end": 129,
+   "start": 115,
    "kind": "theorem"
   },
   "Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero": {
@@ -25348,6 +25404,14 @@
    "start": 172,
    "kind": "theorem"
   },
+  "TauCeti.IsMAnalyticSubmanifold": {
+   "file": "TauCeti/Geometry/Manifold/AnalyticSubmanifold/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.AnalyticSubmanifold.Basic",
+   "line": 101,
+   "end": 104,
+   "start": 97,
+   "kind": "def"
+  },
   "TauCeti.IsMostowRigid": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Mostow.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Mostow",
@@ -25644,6 +25708,14 @@
    "start": 469,
    "kind": "theorem"
   },
+  "TauCeti.IsSliceChart": {
+   "file": "TauCeti/Geometry/Manifold/LocallyFlat/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.LocallyFlat.Basic",
+   "line": 174,
+   "end": 175,
+   "start": 172,
+   "kind": "def"
+  },
   "TauCeti.IsSphereBoundsBall": {
    "file": "TauCeti/Geometry/Manifold/Irreducible.lean",
    "module": "TauCeti.Geometry.Manifold.Irreducible",
@@ -25658,6 +25730,14 @@
    "line": 43,
    "end": 45,
    "start": 41,
+   "kind": "def"
+  },
+  "TauCeti.IsTransverseAt": {
+   "file": "TauCeti/Geometry/Manifold/Transversality/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Transversality.Basic",
+   "line": 89,
+   "end": 90,
+   "start": 85,
    "kind": "def"
   },
   "TauCeti.IsTwoUniformlySmooth.tendsto_modulusOfSmoothness_div": {
@@ -25994,6 +26074,38 @@
    "line": 102,
    "end": 106,
    "start": 101,
+   "kind": "theorem"
+  },
+  "TauCeti.Lie.IrrationalLine.denseRange_hom": {
+   "file": "TauCeti/Geometry/Lie/Subgroup/Immersed/IrrationalLine.lean",
+   "module": "TauCeti.Geometry.Lie.Subgroup.Immersed.IrrationalLine",
+   "line": 152,
+   "end": 166,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "TauCeti.Lie.IrrationalLine.hom_injective": {
+   "file": "TauCeti/Geometry/Lie/Subgroup/Immersed/IrrationalLine.lean",
+   "module": "TauCeti.Geometry.Lie.Subgroup.Immersed.IrrationalLine",
+   "line": 81,
+   "end": 96,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "TauCeti.Lie.IrrationalLine.isImmersion_hom": {
+   "file": "TauCeti/Geometry/Lie/Subgroup/Immersed/IrrationalLine.lean",
+   "module": "TauCeti.Geometry.Lie.Subgroup.Immersed.IrrationalLine",
+   "line": 99,
+   "end": 108,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "TauCeti.Lie.IrrationalLine.not_isClosed_range_hom": {
+   "file": "TauCeti/Geometry/Lie/Subgroup/Immersed/IrrationalLine.lean",
+   "module": "TauCeti.Geometry.Lie.Subgroup.Immersed.IrrationalLine",
+   "line": 191,
+   "end": 195,
+   "start": 190,
    "kind": "theorem"
   },
   "TauCeti.LieAlgebra.AffineLine": {
@@ -31330,6 +31442,38 @@
    "line": 133,
    "end": 139,
    "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.SmoothEmbedding.diagonal": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/Diagonal.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.Diagonal",
+   "line": 34,
+   "end": 37,
+   "start": 33,
+   "kind": "def"
+  },
+  "TauCeti.SmoothEmbedding.exists_contMDiffOn_eq_zero": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/DefiningEquation.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.DefiningEquation",
+   "line": 51,
+   "end": 74,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "TauCeti.SmoothEmbedding.mfderiv_diagonal": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/Diagonal.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.Diagonal",
+   "line": 51,
+   "end": 55,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "TauCeti.SmoothEmbedding.range_mfderiv_eq_ker_mfderiv_of_regularLevel": {
+   "file": "TauCeti/Geometry/Manifold/RegularValue/Embedding.lean",
+   "module": "TauCeti.Geometry.Manifold.RegularValue.Embedding",
+   "line": 53,
+   "end": 63,
+   "start": 50,
    "kind": "theorem"
   },
   "TauCeti.SpinPolarizationData.cliffordEquivEnd": {
@@ -37268,6 +37412,14 @@
    "start": 148,
    "kind": "theorem"
   },
+  "TauCeti.exists_constantRankFiber_smoothEmbedding": {
+   "file": "TauCeti/Geometry/Manifold/ConstantRank/Level.lean",
+   "module": "TauCeti.Geometry.Manifold.ConstantRank.Level",
+   "line": 151,
+   "end": 195,
+   "start": 147,
+   "kind": "theorem"
+  },
   "TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp": {
    "file": "TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean",
    "module": "TauCeti.Analysis.Sobolev.Wkp.ContDiffRepresentative",
@@ -37532,6 +37684,14 @@
    "start": 50,
    "kind": "theorem"
   },
+  "TauCeti.exists_isManifold_transverseFiberProduct_isSmoothEmbedding": {
+   "file": "TauCeti/Geometry/Manifold/FiberProduct/Manifold.lean",
+   "module": "TauCeti.Geometry.Manifold.FiberProduct.Manifold",
+   "line": 126,
+   "end": 189,
+   "start": 121,
+   "kind": "theorem"
+  },
   "TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel": {
    "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
    "module": "TauCeti.Analysis.Variational.MinimizingSequence",
@@ -37554,6 +37714,14 @@
    "line": 73,
    "end": 88,
    "start": 71,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isSliceChart_inter_of_span_tangentConeAt_sup_eq_top": {
+   "file": "TauCeti/Analysis/Calculus/TransverseIntersection.lean",
+   "module": "TauCeti.Analysis.Calculus.TransverseIntersection",
+   "line": 175,
+   "end": 202,
+   "start": 169,
    "kind": "theorem"
   },
   "TauCeti.exists_isSquare_mul_of_integerUnit_residue_not_isSquare": {
@@ -38227,6 +38395,14 @@
    "end": 277,
    "start": 273,
    "kind": "def"
+  },
+  "TauCeti.gramSym2Deriv_surjective": {
+   "file": "TauCeti/Geometry/Manifold/Instances/Stiefel.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.Stiefel",
+   "line": 174,
+   "end": 182,
+   "start": 172,
+   "kind": "theorem"
   },
   "TauCeti.gram_eq_iff_exists_linearIsometryEquiv": {
    "file": "TauCeti/Analysis/InnerProductSpace/Gram/Rigidity.lean",
@@ -39487,6 +39663,14 @@
    "start": 57,
    "kind": "theorem"
   },
+  "TauCeti.isCompact_stiefel": {
+   "file": "TauCeti/Geometry/Manifold/Instances/Stiefel.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.Stiefel",
+   "line": 308,
+   "end": 312,
+   "start": 307,
+   "kind": "theorem"
+  },
   "TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded": {
    "file": "TauCeti/Analysis/Variational/DirectMethod.lean",
    "module": "TauCeti.Analysis.Variational.DirectMethod",
@@ -39959,6 +40143,22 @@
    "start": 50,
    "kind": "theorem"
   },
+  "TauCeti.isMAnalyticSubmanifold_iff_locally_eq_zero": {
+   "file": "TauCeti/Geometry/Manifold/AnalyticSubmanifold/DefiningEquations.lean",
+   "module": "TauCeti.Geometry.Manifold.AnalyticSubmanifold.DefiningEquations",
+   "line": 87,
+   "end": 117,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "TauCeti.isManifold_regularLevel": {
+   "file": "TauCeti/Geometry/Manifold/RegularValue/Level/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.RegularValue.Level.Basic",
+   "line": 462,
+   "end": 475,
+   "start": 460,
+   "kind": "theorem"
+  },
   "TauCeti.isMostowRigid_iff": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Mostow.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Mostow",
@@ -40175,6 +40375,14 @@
    "start": 52,
    "kind": "theorem"
   },
+  "TauCeti.isSmoothEmbedding_coe_regularLevel": {
+   "file": "TauCeti/Geometry/Manifold/RegularValue/Level/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.RegularValue.Level.Basic",
+   "line": 515,
+   "end": 522,
+   "start": 512,
+   "kind": "theorem"
+  },
   "TauCeti.isSolvable_upperTriangular": {
    "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
    "module": "TauCeti.Algebra.Lie.GeneralLinear.Borel",
@@ -40199,6 +40407,14 @@
    "start": 362,
    "kind": "theorem"
   },
+  "TauCeti.isSubmersion_snd_transverseFiberProduct": {
+   "file": "TauCeti/Geometry/Manifold/FiberProduct/Submersion.lean",
+   "module": "TauCeti.Geometry.Manifold.FiberProduct.Submersion",
+   "line": 204,
+   "end": 217,
+   "start": 202,
+   "kind": "theorem"
+  },
   "TauCeti.isSymmetric_diagramSchurPoly": {
    "file": "TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Symmetric.lean",
    "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric",
@@ -40221,6 +40437,22 @@
    "line": 534,
    "end": 538,
    "start": 533,
+   "kind": "theorem"
+  },
+  "TauCeti.isTransverseAt_iff_notMem_range": {
+   "file": "TauCeti/Geometry/Manifold/Transversality/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Transversality.Basic",
+   "line": 138,
+   "end": 147,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "TauCeti.isTransverseAt_iff_range_sup_eq_top": {
+   "file": "TauCeti/Geometry/Manifold/Transversality/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Transversality.Basic",
+   "line": 102,
+   "end": 105,
+   "start": 100,
    "kind": "theorem"
   },
   "TauCeti.isTwoUniformlySmooth_strongDual_iff": {
@@ -42231,6 +42463,22 @@
    "start": 315,
    "kind": "theorem"
   },
+  "TauCeti.range_mfderiv_coe_regularLevel": {
+   "file": "TauCeti/Geometry/Manifold/RegularValue/Level/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.RegularValue.Level.Basic",
+   "line": 527,
+   "end": 539,
+   "start": 524,
+   "kind": "theorem"
+  },
+  "TauCeti.range_mfderiv_coe_stiefel": {
+   "file": "TauCeti/Geometry/Manifold/Instances/Stiefel.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.Stiefel",
+   "line": 347,
+   "end": 354,
+   "start": 344,
+   "kind": "theorem"
+  },
   "TauCeti.realCliffordOneOneEquivMatrix": {
    "file": "TauCeti/LinearAlgebra/CliffordAlgebra/RealForm/Basic.lean",
    "module": "TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic",
@@ -42878,6 +43126,14 @@
    "end": 157,
    "start": 136,
    "kind": "def"
+  },
+  "TauCeti.span_tangentConeAt_inter_of_span_tangentConeAt_sup_eq_top": {
+   "file": "TauCeti/Analysis/Calculus/TransverseIntersection.lean",
+   "module": "TauCeti.Analysis.Calculus.TransverseIntersection",
+   "line": 228,
+   "end": 253,
+   "start": 224,
+   "kind": "theorem"
   },
   "TauCeti.spatialTensorLinearMap": {
    "file": "TauCeti/Analysis/CStarAlgebra/SpatialNorm.lean",
@@ -44710,6 +44966,14 @@
    "end": 378,
    "start": 368,
    "kind": "def"
+  },
+  "Topology.IsEmbedding.exists_contMDiffSection_extension": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/Extension/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic",
+   "line": 311,
+   "end": 346,
+   "start": 307,
+   "kind": "theorem"
   },
   "TwoSidedIdeal.IsClosedEssential": {
    "file": "TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Essential.lean",

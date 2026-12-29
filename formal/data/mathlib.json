@@ -72911,6 +72911,22 @@
    "start": 67,
    "kind": "structure"
   },
+  "Manifold.IsSmoothEmbedding.of_opens": {
+   "file": "Mathlib/Geometry/Manifold/SmoothEmbedding.lean",
+   "module": "Mathlib.Geometry.Manifold.SmoothEmbedding",
+   "line": 89,
+   "end": 92,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "Manifold.IsSmoothEmbedding.prodMap": {
+   "file": "Mathlib/Geometry/Manifold/SmoothEmbedding.lean",
+   "module": "Mathlib.Geometry.Manifold.SmoothEmbedding",
+   "line": 82,
+   "end": 86,
+   "start": 80,
+   "kind": "theorem"
+  },
   "Manifold.IsSubmersion": {
    "file": "Mathlib/Geometry/Manifold/Submersion.lean",
    "module": "Mathlib.Geometry.Manifold.Submersion",

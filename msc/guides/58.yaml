@@ -36,7 +36,9 @@
       With [smooth partitions of unity](58-global-analysis/04-smooth-partitions-of-unity)
       every compact smooth manifold can be embedded in a Euclidean space. Through every point
       there is an [integral curve](58-global-analysis/05-vector-fields-integral-curves) of a
-      given vector field. The pages build on each other in this order.
+      given vector field. The level sets of regular values are
+      [submanifolds](58-global-analysis/07-submanifolds). The pages build on each other in
+      this order.
     - >-
       This sub-area is also for differential forms, de Rham and Hodge theory, exterior
       differential systems, jets, currents, distributions of subspaces, stratified sets, and
