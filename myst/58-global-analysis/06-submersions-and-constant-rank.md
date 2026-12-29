@@ -22,7 +22,7 @@ This page contains the following statements.
 * {prf:ref}`ex-submersions`: spheres, projective spaces, and the Hopf fibration.
 * {prf:ref}`ex-constant-rank-hypotheses`: maps for which the conclusions fail.
 
-Smooth manifolds are those of {prf:ref}`def-smooth-manifold`, so they are Hausdorff spaces with a countable base. The proofs are local, except that of {prf:ref}`thm-global-rank`(2). There the countable base is used for the source, and {prf:ref}`ex-constant-rank-hypotheses`(4) shows that it cannot be omitted. A
+Smooth manifolds are those of {prf:ref}`def-smooth-manifold`, so they are Hausdorff spaces with a countable base. Most proofs are local. In {prf:ref}`thm-global-rank`(2) the countable base is used for the source, and {prf:ref}`ex-constant-rank-hypotheses`(4) shows that it cannot be omitted. A
 chart of $M$ *at* $p$ is a chart whose domain contains $p$.
 
 (sec-rank-and-regular-points)=
@@ -274,9 +274,9 @@ there. For maps of class $C^1$ between open subsets of the spaces $\mathbb{R}^n$
 textbook of Rudin (Theorem 9.32 of {cite}`Rudin1976`). He changes the coordinates only in the
 source: if the derivatives of $F$ have the same rank and $A$ is the derivative at a point, then
 $F\circ H=A+\varphi\circ A$ near this point for a diffeomorphism $H$ and a map $\varphi$ of class
-$C^1$ from the image of $A$ to a complement of it. The proof here needs one more change of
-coordinates in the target, by the map $\Psi$, which removes the term that corresponds to
-$\varphi$.
+$C^1$ from an open subset of the image of $A$ to a complement of the image. The proof here needs
+one more change of coordinates in the target, by the map $\Psi$, which removes the term that
+corresponds to $\varphi$.
 
 Lang defines submersions by their local form, for manifolds modelled on Banach spaces, and proves
 that a map is a submersion at a point if and only if its derivative is surjective there and the
@@ -284,6 +284,13 @@ kernel has a closed complement (Chapter II, §2, Propositions 2.2 and 2.3 of {ci
 manifolds of finite dimension the condition on the kernel always holds. That the coordinates of
 the target can be prescribed at a regular point ({prf:ref}`cor-local-form-submersion`) is pointed
 out in the book of Prasolov (Theorem 5.2 of {cite}`Prasolov2006`).
+
+In a paper of 1954 Thom defines the critical points, the critical values, and the regular values
+of a differentiable map as in {prf:ref}`def-rank-regular-points`, and he uses that at a regular
+point $p$ the functions $y_i\circ f$, for coordinates $y_1,\dots,y_n$ of $N$ at $f(p)$, are a part
+of a system of coordinates of $M$ (Chapter I, nos. 1 and 2, pp. 18–19 of {cite}`Thom1954`). This
+is {prf:ref}`cor-local-form-submersion`. The origins of the constant rank theorem and of the
+notion of a submersion were not traced.
 
 % formalisation-note
 

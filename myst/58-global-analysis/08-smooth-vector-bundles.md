@@ -266,7 +266,7 @@ and this is a smooth section of $E'$ over $V$. As in the proof of {prf:ref}`thm-
 $C^\infty(M,\mathbb{K})$. The two constructions are inverse to each other.
 :::
 
-For example, for a vector field $X\ne0$ the map $C^\infty(M)\to C^\infty(M)$, $f\mapsto Xf$, is linear over $\mathbb{R}$ but not over $C^\infty(M)$, and $(Xf)(p)$ is not determined by $f(p)$. The same holds for the Lie bracket $[X,Y]$ in both arguments.
+For example, for a vector field $X\ne0$ the map $C^\infty(M)\to C^\infty(M)$, $f\mapsto Xf$, is linear over $\mathbb{R}$ but not over $C^\infty(M)$, and at a point $p$ with $X_p\ne0$ the value $(Xf)(p)$ is not determined by $f(p)$. The same holds for the Lie bracket $[X,Y]$ in both arguments.
 
 (sec-smooth-subbundles)=
 ## Subbundles, metrics, and complements
@@ -352,6 +352,8 @@ where the inner product is linear in the first argument. By induction all $v_j$ 
 (4) For a chart $\varphi\colon W\to\varphi(W)$ let $g^\varphi$ be the family of inner products on $\varphi(W)$ in {prf:ref}`def-riemannian-manifold`. It is a Riemannian metric if and only if the functions $x\mapsto g^\varphi_x(e_i,e_j)$ are smooth. They are the functions $\bigl\langle\frac\partial{\partial x_i},\frac\partial{\partial x_j}\bigr\rangle\circ\varphi^{-1}$. So the claim follows from the first remark in this proof.
 :::
 
+A smooth metric on a real vector bundle $E$ is also a Riemannian metric on $E$ in the sense of {prf:ref}`def-riemannian-metric-vector-bundle`. This follows from (3), because all norms on a real vector space of finite dimension define the same topology.
+
 :::{prf:corollary} Complements
 :label: cor-smooth-complements
 
@@ -415,7 +417,7 @@ $T_bM\times\{0\}$. So $j$ defines a smooth homomorphism $E\to z^*TE$, and its co
 
 1. The tangent bundles of $S^1$ and $S^3$ are smoothly trivial. For $S^1$ this is {prf:ref}`prop-tangent-bundle-sphere`(3). Let $\mathbb{H}$ be the space of the quaternions with the Euclidean norm, for which $|xy|=|x||y|$, and let $S^3$ be the set of all $q\in\mathbb{H}$ with $|q|=1$. For $q\in S^3$ the map $x\mapsto qx$ is a linear isometry of $\mathbb{H}$. It maps the orthonormal basis $1,i,j,k$ to the orthonormal basis $q,qi,qj,qk$. So $qi,qj,qk$ is a basis of the tangent space
    $q^\perp$ of $S^3$ at $q$, and $q\mapsto qi$, $q\mapsto qj$, and $q\mapsto qk$ are a smooth frame of $TS^3$.
-1. The sphere $S^n$ is the preimage of the regular value $1$ of the function $x\mapsto|x|^2$ on $\mathbb{R}^{n+1}$, so its normal bundle is trivial by {prf:ref}`prop-normal-bundle`(2). Hence $TS^n\oplus(S^n\times\mathbb{R})$ is smoothly isomorphic to $T\mathbb{R}^{n+1}|_{S^n}$, and it is smoothly trivial. But $TS^2$ is not trivial. This is not proved here.
+1. The sphere $S^n$ is the preimage of the regular value $1$ of the function $x\mapsto|x|^2$ on $\mathbb{R}^{n+1}$, so its normal bundle is trivial by {prf:ref}`prop-normal-bundle`(2). Hence $TS^n\oplus(S^n\times\mathbb{R})$ is smoothly isomorphic to $T\mathbb{R}^{n+1}|_{S^n}$, and it is smoothly trivial. But $TS^2$ is not trivial, not even as a topological vector bundle, because every continuous vector field on $S^2$ has a zero. This theorem is not proved here.
 1. The Möbius bundle $E\to S^1$ of {prf:ref}`ex-vector-bundles`(1) is smooth. Its local trivialisations are given by $(z,w)\mapsto w\overline{\sigma(z)}$ with continuous functions $\sigma$ on open subsets of $S^1$ that satisfy $\sigma(z)^2=z$. Two such functions differ by a factor that is locally constant with values in $\{-1,1\}$. So the coordinate changes are locally constant. The bundle is not trivial. Let $Z\subseteq E$ be the image of the zero section, which is a closed hypersurface diffeomorphic to
    $S^1$. By {prf:ref}`prop-normal-bundle`(4) its normal bundle is not trivial. So by {prf:ref}`prop-normal-bundle`(2) there is no smooth function on an open neighbourhood of $Z$ in $E$ for which $Z$ is the preimage of a regular value, although near each of its points $Z$ is such a preimage.
 1. Let $V$ be a real vector space of dimension $n+1$ and $\mathbb{P}(V)$ its projective space. The *tautological line bundle* $L=\{(\ell,v)\in\mathbb{P}(V)\times V:v\in\ell\}$ is a smooth subbundle of rank $1$ of the product bundle $\mathbb{P}(V)\times V$. With the notation of {prf:ref}`prop-projective-space-smooth-structure`, the map $\ell\mapsto(\ell,\kappa_\lambda(\ell))$ is a smooth section over $U_\lambda$ whose values are bases of the fibres of $L$. So the claim follows from
@@ -443,12 +445,13 @@ The tangent spaces of a differentiable manifold and the normal spaces of a manif
 $\mathbb{R}^n$ are already in Whitney's paper of 1935 on sphere spaces (p. 609 of
 {cite}`Zisman1999`). Milnor and Stasheff call a manifold parallelizable if its tangent bundle is
 trivial, and they give $S^2$ as an example of a manifold that is not parallelizable (§2 of
-{cite}`MilnorStasheff1974`). Lee has $S^3$ and $S^7$ as parallelizable spheres in his exercises
-(Problems 8-6 and 8-7 of {cite}`Lee2013`). The history of the topological notion is on
-[](#sec-vector-bundles).
+{cite}`MilnorStasheff1974`). Hatcher proves with the degree of maps that $S^n$ has a continuous
+vector field without zeros if and only if $n$ is odd (Theorem 2.28 of {cite}`Hatcher2002`). Lee
+has $S^3$ and $S^7$ as parallelizable spheres in his exercises (Problems 8-6 and 8-7 of
+{cite}`Lee2013`). The history of the topological notion is on [](#sec-vector-bundles).
 
 % formalisation-note
 
-The definition is formalised in the folder `Geometry/Manifold/VectorBundle` of Mathlib. The file `Basic.lean` by Floris van Doorn and Heather Macbeth contains smooth vector bundles, the smooth structure of the total space, and the constructions from trivialisations. `SmoothSection.lean` by Heather Macbeth, Floris van Doorn, and Michael Rothgang contains the module of smooth sections, `LocalFrame.lean` by Patrick Massot and Michael Rothgang contains smooth frames, and `Tensoriality.lean` by Patrick Massot, Michael Rothgang, and Heather Macbeth contains the criterion of {prf:ref}`thm-tensoriality`. The bundles of linear maps, of alternating maps, and the pullbacks are in further files of the folder. There a vector bundle is a family of topological vector spaces, its atlas is part of the data, and the base need not be a Hausdorff space.
+The definition is formalised in the folder `Geometry/Manifold/VectorBundle` of Mathlib. The file `Basic.lean` by Floris van Doorn and Heather Macbeth contains smooth vector bundles, the smooth structure of the total space, and the constructions from trivialisations. `ContMDiffSection.lean` by Heather Macbeth, Floris van Doorn, and Michael Rothgang contains the module of smooth sections, `LocalFrame.lean` by Patrick Massot and Michael Rothgang contains smooth frames, and `Tensoriality.lean` by Patrick Massot, Michael Rothgang, and Heather Macbeth contains the criterion of {prf:ref}`thm-tensoriality`. The bundles of linear maps, of alternating maps, and the pullbacks are in further files of the folder. There a vector bundle is a family of topological vector spaces, its atlas is part of the data, and the base need not be a Hausdorff space.
 
-The Tau Ceti library contains the maximal atlas of smooth local trivialisations, the correspondence between smooth frames and smooth local trivialisations, tensor products, subbundles, quotients, and kernels of maps of constant rank, the existence of smooth metrics, the normal bundle of a smooth embedding, and smooth frames of the tangent bundles of $S^1$, $S^3$, and $S^7$. {prf:ref}`prop-normal-bundle`(4) was not found in Mathlib or in Tau Ceti.
+The Tau Ceti library contains the maximal atlas of smooth local trivialisations, the correspondence between smooth frames and smooth local trivialisations, tensor products, subbundles, quotients, and kernels of maps of constant rank, the existence of smooth metrics, the normal bundle of a smooth embedding, and smooth frames of the tangent bundles of $S^1$, $S^3$, and $S^7$. That the zero section in {prf:ref}`prop-normal-bundle`(4) is a smooth embedding is in Tau Ceti. The isomorphism of $z^*NZ$ with $E$ was not found in Mathlib or in Tau Ceti.

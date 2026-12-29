@@ -286,7 +286,7 @@ Let $\mathbb{R}^{m\times n}$ be the vector space of the real matrices with $m$ r
 1. For $k=1$ this is the sphere $S^{n-1}$. For $k=n$ it is the orthogonal group $O_n(\mathbb{R})$, which is a compact submanifold of $\mathbb{R}^{n\times n}$ of dimension $\frac{n(n-1)}2$. Its tangent space at $1_n$ consists of the matrices $B$ with $B^T=-B$. The subgroup $SO_n(\mathbb{R})$ is the set of the elements with positive determinant, so it is open in $O_n(\mathbb{R})$ and a submanifold of the same dimension.
 1. Let $n\ge1$. The determinant is a polynomial function $\det\colon\mathbb{R}^{n\times n}\to\mathbb{R}$, and $\det((1+t)A)=(1+t)^n\det A$. So the derivative of $\det$ at $A$ takes the value $n\det A$ at $A$, and all real numbers $c\ne0$ are regular values of $\det$. In particular $SL_n(\mathbb{R})=\{A:\det A=1\}$ is a closed embedded hypersurface of $\mathbb{R}^{n\times n}$. The coefficient of $t$ in the polynomial $\det(1_n+tB)$ is the trace of $B$, because in the
    Leibniz formula only the product of the diagonal entries contributes to it. So the tangent space of $SL_n(\mathbb{R})$ at $1_n$ consists of the matrices of trace $0$.
-1. Let $0\le r\le\min(m,n)$. The set $S_r$ of the matrices of rank $r$ in $\mathbb{R}^{m\times n}$ is an embedded submanifold of dimension $r(m+n-r)$. To see this let $A_0\in S_r$. Permutations of the rows and of the columns are linear automorphisms of $\mathbb{R}^{m\times n}$ that preserve the rank. So we may assume that the first $r$ rows and the first $r$ columns of $A_0$ have an invertible common part. Let $U$ be the open set of the block matrices
+1. Let $0\le r\le\min(m,n)$. The set $S_r$ of the matrices of rank $r$ in $\mathbb{R}^{m\times n}$ is an embedded submanifold of dimension $r(m+n-r)$. To see this let $A_0\in S_r$. Permutations of the rows and of the columns are linear automorphisms of $\mathbb{R}^{m\times n}$ that preserve the rank. So by {prf:ref}`prop-rank-and-minors` we may assume that the first $r$ rows and the first $r$ columns of $A_0$ have an invertible common part. Let $U$ be the open set of the block matrices
 
    $$
      A=\begin{pmatrix}B&C\\D&E\end{pmatrix}\qquad\text{with }B\in GL_r(\mathbb{R}),
@@ -314,6 +314,21 @@ Let $\mathbb{R}^{m\times n}$ be the vector space of the real matrices with $m$ r
 
 % history
 
+In his paper of 1895 on analysis situs, Poincaré first defines a manifold of dimension $n-p$ as a
+subset of $\mathbb{R}^n$ that is given by $p$ equations $F_i=0$ and by strict inequalities. The
+functions have continuous derivatives, and the minors of order $p$ of the matrix of the
+derivatives $\partial F_i/\partial x_j$ are never all zero (§1 of {cite}`Poincare1895`; used here
+in the English translation by J. Stillwell, §1 of {cite}`Poincare2010`). So these manifolds are
+level sets as in {prf:ref}`thm-regular-level-sets`(2), for maps of class $C^1$ on open subsets of
+$\mathbb{R}^n$. In a paper of 1954 Thom proves that the preimage of a regular value is a
+submanifold, and that the derivative identifies its normal spaces with the tangent space of the
+target (Chapter I, no. 2, pp. 18–19 of {cite}`Thom1954`). He calls a map $f\colon M\to N$
+*$t$-regular* on a submanifold $S$ of $N$ if for every $p\in f^{-1}(S)$ the composite of $df_p$
+with the projection $T_{f(p)}N\to T_{f(p)}N/T_{f(p)}S$ is surjective, and he proves that
+$f^{-1}(S)$ is then a submanifold whose codimension is that of $S$ (Chapter I,
+pp. 22–23 of {cite}`Thom1954`). This is the condition of {prf:ref}`def-transversality`(1) and a
+part of {prf:ref}`thm-transversal-preimages`(1).
+
 The definitions and most of the theorems of this page follow the fifth chapter of the book of Lee
 {cite:p}`Lee2013`, where adapted charts are called slice charts, and a submanifold that is a
 closed subset is called properly embedded. For manifolds modelled on Banach spaces Lang takes the
@@ -321,9 +336,9 @@ existence of adapted charts as the definition of a submanifold (Chapter II, §2 
 {cite}`Lang1999`). He also defines transversality by a local condition: a map is transversal over
 a submanifold $W$ if its composite with the last coordinates of an adapted chart of $W$ is a
 submersion near the points that are mapped to $W$. His Proposition 2.4 translates this to tangent
-spaces. The definition by tangent spaces and the reduction of
-{prf:ref}`thm-transversal-preimages`(1) to regular values are as in the textbooks of tom Dieck
-(Section 15.9 of {cite}`tomDieck2008`) and Prasolov (Section 5.3 of {cite}`Prasolov2006`). The use
+spaces. The definition by tangent spaces is as in the textbooks of tom Dieck (Section 15.9 of
+{cite}`tomDieck2008`) and Prasolov (Section 5.3 of {cite}`Prasolov2006`), and the reduction of
+{prf:ref}`thm-transversal-preimages`(1) to regular values is as in the book of tom Dieck. The use
 of the diagonal for fibre products is in the books of Lang and tom Dieck.
 
 That the matrices of rank $r$, the orthogonal group, and the sets $V_k(\mathbb{R}^n)$ are

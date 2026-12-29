@@ -47,7 +47,7 @@ $dx_I=dx_{i_1}\wedge\dots\wedge dx_{i_k}$, and let $dx_\emptyset=1$.
 :::
 
 The one-forms are the one-forms of {prf:ref}`def-curve-integral` with values in $\mathbb{R}$. For $n\geq2$ we have $(dx_1\wedge dx_2)(x)(v,w)=v_1w_2-v_2w_1$. On a smooth manifold $M$ a smooth form of degree $k$ is a smooth section of the bundle with the fibres
-$\operatorname{Alt}^k(T_pM;\mathbb{R})$, which {prf:ref}`thm-operations-smooth-vector-bundles` provides. For $M=U$ and $T_xU=\mathbb{R}^n$ these are the smooth $k$-forms of the definition.
+$\operatorname{Alt}^k(T_pM;\mathbb{R})$, which {prf:ref}`thm-operations-smooth-vector-bundles` provides for $k\geq1$. For $k=0$ it is a smooth function. For $M=U$ and $T_xU=\mathbb{R}^n$ these are the smooth $k$-forms of the definition.
 
 :::{prf:proposition} Coefficients and products
 :label: prop-forms-coordinates
@@ -303,6 +303,8 @@ where $\omega_{\operatorname{curl}X}\wedge\lambda_Y=\lambda_Y\wedge\omega_{\oper
 Let $k\geq0$. A differentiable $k$-form $\omega$ on $U$ is *closed* if $d\omega=0$. If $k\geq1$, a $k$-form $\omega$ on $U$ is *exact* if there is a $(k-1)$-form $\eta$ of class $C^1$ on $U$ with $d\eta=\omega$.
 :::
 
+For a continuous one-form “exact” has the same meaning as in {prf:ref}`def-closed-one-form`, because a differentiable function with a continuous derivative is of class $C^1$.
+
 If $\eta$ is of class $C^2$, then $d\eta$ is closed ({prf:ref}`thm-exterior-derivative-rules`(3)). Every $n$-form that is differentiable is closed, because $\operatorname{Alt}^{n+1}(\mathbb{R}^n)=0$. A differentiable function $f$ is closed if and only if $Df=0$, that is, if and only if it is constant on every connected component of $U$ ({prf:ref}`cor-zero-derivative`). By the
 product rule the product of two closed forms is closed. If $\omega=d\eta$ is exact and $\lambda$ is closed and of class $C^1$, then $\omega\wedge\lambda=d(\eta\wedge\lambda)$ is exact. By {prf:ref}`thm-pullback-of-forms`(3) pullbacks along maps of class $C^2$ take closed forms to closed forms and exact forms to exact forms.
 
@@ -319,7 +321,7 @@ which is $|x|^{-n}\iota_x\nu$ by {prf:ref}`prop-contraction-of-alternating-maps`
 
 1. For a form $\gamma=\sum_{i=1}^n(-1)^{i-1}Z_i\,dx_1\wedge\dots\wedge\widehat{dx_i}\wedge\dots\wedge dx_n$ with differentiable functions $Z_i$ we have $d\gamma=\sum_i\partial_iZ_i\,\nu$. Indeed in $dx_j\wedge dx_1\wedge\dots\wedge\widehat{dx_i}\wedge\dots\wedge dx_n$ a factor is repeated if $j\neq i$, and for $j=i$ this product is $(-1)^{i-1}\nu$.
    For $\sigma$ we have $Z_i=|x|^{-n}x_i$ and $\partial_iZ_i=|x|^{-n}-n|x|^{-n-2}x_i^2$. The sum over $i$ is $n|x|^{-n}-n|x|^{-n}=0$. So $d\sigma=0$.
-1. By {prf:ref}`lem-smooth-step-function` there is a smooth function $g\colon\mathbb{R}\to[0,\infty)$ with $g(t)>0$ for $1<t<2$ and $g(t)=0$ for all other $t$. Let $G(t)=\int_0^tg(s)\,ds$ and $h(x)=G(|x|)$. The function $h$ is smooth on $\mathbb{R}^n\setminus\{0\}$, and $dh=g(|x|)\,|x|^{-1}\sum_jx_j\,dx_j$. As in (1) we obtain
+1. Let $h_0$ be the function of {prf:ref}`lem-smooth-step-function`(1) for $r=1$ and $s=2$, and let $g=h_0(1-h_0)$. This is a smooth function $g\colon\mathbb{R}\to[0,\infty)$ with $g(t)>0$ for $1<t<2$ and $g(t)=0$ for all other $t$. Let $G(t)=\int_0^tg(s)\,ds$ and $h(x)=G(|x|)$. The function $h$ is smooth on $\mathbb{R}^n\setminus\{0\}$, and $dh=g(|x|)\,|x|^{-1}\sum_jx_j\,dx_j$. As in (1) we obtain
 
    $$
      dh\wedge\sigma=g(|x|)\,|x|^{-1-n}\sum_{i=1}^nx_i^2\;\nu=g(|x|)\,|x|^{1-n}\,\nu .
@@ -509,10 +511,11 @@ are exchanged. He states “conditions of integrability”, which are equations 
 derivatives of the coefficients, one for each set of $m+1$ indices. In the language of this page
 they say that the form is closed. If they hold in a neighbourhood of a manifold, he calls certain
 integrals over closed manifolds of dimension $m$ the periods of the integral, and he relates their
-number to the Betti numbers (§7 of {cite}`Poincare1895`) (used here in the English translation by
-J. Stillwell). Élie Cartan computed in 1899 with products of differentials in which the order of
-the factors matters (no. 1, p. 244 of {cite}`Cartan1899`). For the rules of his product see
-[](#sec-products-of-alternating-maps).
+number to the Betti numbers (§7 of {cite}`Poincare1895`; used here in the English translation by
+J. Stillwell, §7 of {cite}`Poincare2010`). Élie Cartan computed in 1899 with products of
+differentials in which the order of the factors matters (no. 1, p. 244 of {cite}`Cartan1899`). For
+the rules of his product see [](#sec-products-of-alternating-maps). Who first defined the exterior
+derivative of a form of any degree was not traced.
 
 Rudin treats forms on open subsets of $\mathbb{R}^n$ as rules for integrals over surfaces with a
 parameter domain (10.11 of {cite}`Rudin1976`). He defines the exterior derivative by the formula
@@ -539,4 +542,4 @@ divergence (§1, Example 1.2 of {cite}`BottTu1982`).
 
 Differential forms on open sets and the exterior derivative are formalised in Mathlib, for forms on normed spaces with values in a normed space. In the folder `Analysis/Calculus/DifferentialForm`, the file `Basic.lean` by Yury Kudryashov and Sam Lindauer contains the exterior derivative, the equation $d(d\omega)=0$, and the compatibility with pullbacks. The file `VectorField.lean` by Yury Kudryashov contains {prf:ref}`thm-exterior-derivative-vector-fields`. The definitions of the exterior derivative there and on this page are the same, without factorials.
 
-The folder of the same name in the Tau Ceti library contains the product rule for products of forms, the formula $d\omega=\sum_jdx_j\wedge\partial_j\omega$, the regularity of $d\omega$, and the Poincaré lemma on star-shaped open sets, for normed spaces of any dimension, with the operator $K$ of {prf:ref}`thm-poincare-lemma-for-forms`. It also contains the vanishing of the integral of $d\gamma$ for forms $\gamma$ with compact support, which is a step in {prf:ref}`ex-solid-angle-form`. Differential forms on manifolds are in the folder `Geometry/Manifold/DifferentialForm` of Tau Ceti.
+The folder of the same name in the Tau Ceti library contains the formula $d\omega=\sum_jdx_j\wedge\partial_j\omega$ for Euclidean spaces and, for normed spaces of any dimension, the product rule for products of forms, the regularity of $d\omega$, and the Poincaré lemma on star-shaped open sets, with the operator $K$ of {prf:ref}`thm-poincare-lemma-for-forms`. It also contains the vanishing of the integral of $d\gamma$ for forms $\gamma$ with compact support, which is a step in {prf:ref}`ex-solid-angle-form`. Differential forms on manifolds are in the folder `Geometry/Manifold/DifferentialForm` of Tau Ceti.

@@ -182,7 +182,7 @@ Let $S$ be an embedded submanifold of dimension $k$ of a smooth manifold $M$ of 
 \end{proposition}
 
 \begin{proof}
-\uses{prop:smooth-bump-functions, thm:regular-level-sets, cor:product-rule, thm:adapted-charts, thm:maps-into-submanifolds}
+\uses{prop:smooth-bump-functions, thm:regular-level-sets, thm:adapted-charts, thm:maps-into-submanifolds}
 If $v\in T_pS$, then by Proposition~\ref{prop:velocity-curves}(2) there is a smooth map $c\colon(-\varepsilon,\varepsilon)\to S$ with $c(0)=p$ and velocity $v$ at $0$. Its composite with the inclusion has the properties in (b). If $c$ is as in (b) and $f$ is as in (c), then $df_p(v)=(f\circ c)'(0)=0$. So (b) implies (c).
 
 Suppose (c), and let $g=(g_1,\dots,g_{m-k})$. By Proposition~\ref{prop:smooth-bump-functions} there is a smooth function $\rho\colon M\to\mathbb{R}$ with support in $U$ that is $1$ on a neighbourhood of $p$, and the function $f_i$ that is $\rho g_i$ on $U$ and $0$ on $M\setminus U$ is smooth. It is $0$ on $S$, and it is equal to $g_i$ near $p$. So $d(g_i)_p(v)=d(f_i)_p(v)=0$ for all $i$, and this is (d).
@@ -266,7 +266,7 @@ So all points of $f^{-1}(S\cap V)$ are regular points of the map $g\circ f\colon
 \subsection{Examples}\label{sec:submanifold-examples}
 
 \begin{example}[Orthonormal frames, matrix groups, and matrices of fixed rank]\label{ex:matrix-groups-submanifolds}
-\uses{thm:regular-level-sets, thm:adapted-charts, prop:rank-and-schur-complements, def:classical-groups, prop:derivative-linear-bilinear, prop:inversion-differentiable, thm:heine-borel, def:determinant, def:rank-of-a-matrix, thm:maps-into-submanifolds}
+\uses{thm:regular-level-sets, thm:adapted-charts, prop:rank-and-minors, prop:rank-and-schur-complements, def:classical-groups, prop:derivative-linear-bilinear, prop:inversion-differentiable, thm:heine-borel, def:determinant, def:rank-of-a-matrix, thm:maps-into-submanifolds}
 \origin{\cite[Section~15.2, Problems~5, 7, and~9]{tomDieck2008}; \cite[Examples~7.27 and~8.47]{Lee2013} (for $O_n(\mathbb{R})$)}
 Let $\mathbb{R}^{m\times n}$ be the vector space of the real matrices with $m$ rows and $n$ columns.
 \begin{enumerate}
@@ -275,7 +275,7 @@ Let $\mathbb{R}^{m\times n}$ be the vector space of the real matrices with $m$ r
 \item For $k=1$ this is the sphere $S^{n-1}$. For $k=n$ it is the orthogonal group $O_n(\mathbb{R})$, which is a compact submanifold of $\mathbb{R}^{n\times n}$ of dimension $\frac{n(n-1)}2$. Its tangent space at $1_n$ consists of the matrices $B$ with $B^T=-B$. The subgroup $SO_n(\mathbb{R})$ is the set of the elements with positive determinant, so it is open in $O_n(\mathbb{R})$ and a submanifold of the same dimension.
 \item Let $n\ge1$. The determinant is a polynomial function $\det\colon\mathbb{R}^{n\times n}\to\mathbb{R}$, and $\det((1+t)A)=(1+t)^n\det A$. So the derivative of $\det$ at $A$ takes the value $n\det A$ at $A$, and all real numbers $c\ne0$ are regular values of $\det$. In particular $SL_n(\mathbb{R})=\{A:\det A=1\}$ is a closed embedded hypersurface of $\mathbb{R}^{n\times n}$. The coefficient of $t$ in the polynomial $\det(1_n+tB)$ is the trace of $B$, because in the
   Leibniz formula only the product of the diagonal entries contributes to it. So the tangent space of $SL_n(\mathbb{R})$ at $1_n$ consists of the matrices of trace $0$.
-\item Let $0\le r\le\min(m,n)$. The set $S_r$ of the matrices of rank $r$ in $\mathbb{R}^{m\times n}$ is an embedded submanifold of dimension $r(m+n-r)$. To see this let $A_0\in S_r$. Permutations of the rows and of the columns are linear automorphisms of $\mathbb{R}^{m\times n}$ that preserve the rank. So we may assume that the first $r$ rows and the first $r$ columns of $A_0$ have an invertible common part. Let $U$ be the open set of the block matrices
+\item Let $0\le r\le\min(m,n)$. The set $S_r$ of the matrices of rank $r$ in $\mathbb{R}^{m\times n}$ is an embedded submanifold of dimension $r(m+n-r)$. To see this let $A_0\in S_r$. Permutations of the rows and of the columns are linear automorphisms of $\mathbb{R}^{m\times n}$ that preserve the rank. So by Proposition~\ref{prop:rank-and-minors} we may assume that the first $r$ rows and the first $r$ columns of $A_0$ have an invertible common part. Let $U$ be the open set of the block matrices
   \[
   A=\begin{pmatrix}B&C\\D&E\end{pmatrix}\qquad\text{with }B\in GL_r(\mathbb{R}),
   \]
@@ -302,9 +302,14 @@ Let $\mathbb{R}^{m\times n}$ be the vector space of the real matrices with $m$ r
 
 \history
 
+In his paper of 1895 on analysis situs, Poincaré first defines a manifold of dimension $n-p$ as a subset of $\mathbb{R}^n$ that is given by $p$ equations $F_i=0$ and by strict inequalities. The functions have continuous derivatives, and the minors of order $p$ of the matrix of the derivatives $\partial F_i/\partial x_j$ are never all zero \cite[\S1]{Poincare1895} (used here in the English translation
+by J.~Stillwell \cite[\S1]{Poincare2010}). So these manifolds are level sets as in Theorem~\ref{thm:regular-level-sets}(2), for maps of class $C^1$ on open subsets of $\mathbb{R}^n$. In a paper of 1954 Thom proves that the preimage of a regular value is a submanifold, and that the derivative identifies its normal spaces with the tangent space of the target
+\cite[Chapter~I, no.~2, pp.~18--19]{Thom1954}. He calls a map $f\colon M\to N$ \emph{$t$-regular} on a submanifold $S$ of $N$ if for every $p\in f^{-1}(S)$ the composite of $df_p$ with the projection $T_{f(p)}N\to T_{f(p)}N/T_{f(p)}S$ is surjective, and he proves that $f^{-1}(S)$ is then a submanifold whose codimension is that of $S$ \cite[Chapter~I, pp.~22--23]{Thom1954}.
+This is the condition of Definition~\ref{def:transversality}(1) and a part of Theorem~\ref{thm:transversal-preimages}(1).
+
 The definitions and most of the theorems of this page follow the fifth chapter of the book of Lee \cite{Lee2013}, where adapted charts are called slice charts, and a submanifold that is a closed subset is called properly embedded. For manifolds modelled on Banach spaces Lang takes the existence of adapted charts as the definition of a submanifold \cite[Chapter~II, \S2]{Lang1999}. He also defines
-transversality by a local condition: a map is transversal over a submanifold $W$ if its composite with the last coordinates of an adapted chart of $W$ is a submersion near the points that are mapped to $W$. His Proposition~2.4 translates this to tangent spaces. The definition by tangent spaces and the reduction of Theorem~\ref{thm:transversal-preimages}(1) to regular values are as in the textbooks of tom Dieck
-\cite[Section~15.9]{tomDieck2008} and Prasolov \cite[Section~5.3]{Prasolov2006}. The use of the diagonal for fibre products is in the books of Lang and tom Dieck.
+transversality by a local condition: a map is transversal over a submanifold $W$ if its composite with the last coordinates of an adapted chart of $W$ is a submersion near the points that are mapped to $W$. His Proposition~2.4 translates this to tangent spaces. The definition by tangent spaces is as in the textbooks of tom Dieck
+\cite[Section~15.9]{tomDieck2008} and Prasolov \cite[Section~5.3]{Prasolov2006}, and the reduction of Theorem~\ref{thm:transversal-preimages}(1) to regular values is as in the book of tom Dieck. The use of the diagonal for fibre products is in the books of Lang and tom Dieck.
 
 That the matrices of rank $r$, the orthogonal group, and the sets $V_k(\mathbb{R}^n)$ are submanifolds is stated in problems of the book of tom Dieck \cite[Section~15.2, Problems~5, 7, and~9]{tomDieck2008}. The two curves in Example~\ref{ex:not-submanifolds}(1) and~(3) are standard examples, which Lee uses to explain the difference between immersed and embedded submanifolds \cite[Examples~4.19, 4.20, 5.19, and~5.28]{Lee2013}.
 
