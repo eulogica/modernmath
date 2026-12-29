@@ -30016,6 +30016,14 @@
    "start": 153,
    "kind": "lemma"
   },
+  "ContinuousAlternatingMap.compContinuousLinearMap": {
+   "file": "Mathlib/Topology/Algebra/Module/Alternating/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Alternating.Basic",
+   "line": 318,
+   "end": 320,
+   "start": 316,
+   "kind": "def"
+  },
   "ContinuousAlternatingMap.curryLeft": {
    "file": "Mathlib/Analysis/Normed/Module/Alternating/Curry.lean",
    "module": "Mathlib.Analysis.Normed.Module.Alternating.Curry",
@@ -148202,6 +148210,78 @@
    "line": 976,
    "end": 1003,
    "start": 975,
+   "kind": "theorem"
+  },
+  "extDeriv": {
+   "file": "Mathlib/Analysis/Calculus/DifferentialForm/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.DifferentialForm.Basic",
+   "line": 73,
+   "end": 74,
+   "start": 61,
+   "kind": "def"
+  },
+  "extDeriv_add": {
+   "file": "Mathlib/Analysis/Calculus/DifferentialForm/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.DifferentialForm.Basic",
+   "line": 108,
+   "end": 110,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "extDeriv_apply": {
+   "file": "Mathlib/Analysis/Calculus/DifferentialForm/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.DifferentialForm.Basic",
+   "line": 199,
+   "end": 201,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "extDeriv_apply_vectorField": {
+   "file": "Mathlib/Analysis/Calculus/DifferentialForm/VectorField.lean",
+   "module": "Mathlib.Analysis.Calculus.DifferentialForm.VectorField",
+   "line": 144,
+   "end": 154,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "extDeriv_apply_vectorField_of_pairwise_commute": {
+   "file": "Mathlib/Analysis/Calculus/DifferentialForm/VectorField.lean",
+   "module": "Mathlib.Analysis.Calculus.DifferentialForm.VectorField",
+   "line": 189,
+   "end": 197,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "extDeriv_extDeriv": {
+   "file": "Mathlib/Analysis/Calculus/DifferentialForm/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.DifferentialForm.Basic",
+   "line": 235,
+   "end": 237,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "extDeriv_extDeriv_apply": {
+   "file": "Mathlib/Analysis/Calculus/DifferentialForm/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.DifferentialForm.Basic",
+   "line": 229,
+   "end": 232,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "extDeriv_pullback": {
+   "file": "Mathlib/Analysis/Calculus/DifferentialForm/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.DifferentialForm.Basic",
+   "line": 260,
+   "end": 266,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "extDeriv_smul": {
+   "file": "Mathlib/Analysis/Calculus/DifferentialForm/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.DifferentialForm.Basic",
+   "line": 125,
+   "end": 127,
+   "start": 125,
    "kind": "theorem"
   },
   "ext_inner_left": {

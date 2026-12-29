@@ -1431,3 +1431,145 @@ ex:smooth-vector-bundles:
       between the standard charts of the projective space. The other claims are not in these
       declarations.
     checked: 2026-12-29
+
+def:differential-forms:
+  - decl: ContinuousAlternatingMap
+    match: definition
+    note: >-
+      Mathlib has no definition of its own for forms. It writes a form of degree n on a normed
+      space E with values in F as a map from E to the space of the continuous alternating maps
+      of n variables, as on this page.
+    checked: 2026-12-29
+  - decl: [ContinuousAlternatingMap.wedge, ContinuousAlternatingMap.pairedWedge]
+    source: tauceti
+    match: definition
+    note: >-
+      The product of two real alternating maps, defined by the alternatisation divided by
+      k! l!, which is the product of the page. For forms it is taken at every point.
+    checked: 2026-12-29
+
+prop:forms-coordinates:
+  - decl: [ContDiffOn.pairedWedge, DifferentiableAt.pairedWedge, ContinuousAlternatingMap.wedge_add_left, ContinuousAlternatingMap.wedge_add_right, ContinuousAlternatingMap.wedge_assoc, ContinuousAlternatingMap.wedge_comm, ContinuousAlternatingMap.wedge_self_of_odd]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2): the first two are the regularity of the product, on normed spaces and for
+      products of the values given by a bilinear map, and the others are the rules at a point.
+      The coefficients in (1) and the products of the forms dx_I in (3) are not in these
+      declarations.
+    checked: 2026-12-29
+
+def:exterior-derivative:
+  - decl: [extDeriv, extDeriv_apply]
+    match: definition
+    note: >-
+      The same definition for forms on normed spaces over a field with a nontrivial norm, with
+      values in a normed space. If ω is not differentiable at x, the value there is 0.
+    checked: 2026-12-29
+  - decl: [TauCeti.contDiffOn_extDeriv, TauCeti.extDeriv_apply_pair]
+    source: tauceti
+    match: related
+    note: >-
+      The two remarks after the definition: dω is of class C^r if ω is of class C^(r+1), and
+      the formula for one-forms.
+    checked: 2026-12-29
+
+thm:exterior-derivative-rules:
+  - decl: [extDeriv_add, extDeriv_smul, extDeriv_extDeriv_apply, extDeriv_extDeriv]
+    match: partial
+    note: >-
+      The first two are the linearity in (2). The other two are (3) for forms of class C^2 at
+      the point or everywhere, where the page needs only a form that is twice differentiable at
+      the point.
+    checked: 2026-12-29
+  - decl: [TauCeti.extDeriv_pairedWedge, TauCeti.extDeriv_eq_sum_wedgeCovector]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the product rule in (2), on normed spaces, with values multiplied by a
+      bilinear map. The second is the first formula in (1), for an orthonormal basis of a
+      Euclidean space. The characterisation (4) is not in these declarations.
+    checked: 2026-12-29
+
+def:pullback-of-forms:
+  - decl: ContinuousAlternatingMap.compContinuousLinearMap
+    match: definition
+    note: >-
+      The pullback of an alternating map along a continuous linear map. Mathlib writes the
+      pullback of a form ω along f as the map x ↦ (ω (f x)).compContinuousLinearMap (Df(x)),
+      without a definition of its own.
+    checked: 2026-12-29
+
+thm:pullback-of-forms:
+  - decl: extDeriv_pullback
+    match: partial
+    note: >-
+      Item (3) on normed spaces, for a map of class C^2 at the point. The page asks only that
+      the map is twice differentiable at the point.
+    checked: 2026-12-29
+  - decl: [ContinuousAlternatingMap.wedge_compContinuousLinearMap, ContDiffAt.differentialForm_pullback]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the rule for products in (1), at a point. The second is the last claim of
+      (2). The formula in coordinates and the determinant in (4) are not in these declarations.
+    checked: 2026-12-29
+
+prop:grad-curl-div:
+  - decl: TauCeti.inner_alternatingFormEquiv_symm_neg_extDeriv
+    source: tauceti
+    match: partial
+    note: >-
+      The second formula in (3) up to the sign, in a Euclidean space of any finite dimension:
+      the bivector of −dλ has the coefficients ∂_v λ(u) − ∂_u λ(v). The identification with a
+      vector field on ℝ³ and the other claims are not in this declaration.
+    checked: 2026-12-29
+
+def:closed-exact-forms:
+  - decl: [TauCeti.SmoothForm.IsClosed, TauCeti.exactForms]
+    source: tauceti
+    match: definition
+    note: >-
+      For smooth forms on manifolds, the first for values in a normed space and the second for
+      real values. The exact forms are the exterior derivatives of smooth forms, and in degree
+      0 only the form 0 is exact.
+    checked: 2026-12-29
+
+ex:solid-angle-form:
+  - decl: Module.Basis.integral_extDeriv_eq_zero
+    source: tauceti
+    match: related
+    note: >-
+      The step in (2) that the integral of dγ is 0 for a form γ of class C^1 with compact
+      support. The form of the example is not in this declaration.
+    checked: 2026-12-29
+
+thm:poincare-lemma-for-forms:
+  - decl: [TauCeti.poincareHomotopy, StarConvex.contDiffOn_poincareHomotopy, StarConvex.extDeriv_poincareHomotopy_add_poincareHomotopy_extDeriv, StarConvex.poincareHomotopy_extDeriv_eq_sub, StarConvex.extDeriv_poincareHomotopy, StarConvex.exists_contDiffOn_forall_extDeriv_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The operator K and the items (1), (2), and (3), for star-shaped open sets in normed
+      spaces and values in a Banach space. The transfer by a map in (4) is not in these
+      declarations.
+    checked: 2026-12-29
+
+cor:potentials-star-shaped:
+  - decl: StarConvex.exists_contDiffOn_forall_hasFDerivAt_of_fderiv_dotProduct_comm
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) without the formula, on ℝⁿ for every n: the condition on the curl is the
+      symmetry of the derivative. The vector potentials in (2) and item (3) are not in this
+      declaration.
+    checked: 2026-12-29
+
+thm:exterior-derivative-vector-fields:
+  - decl: [extDeriv_apply_vectorField, extDeriv_apply_vectorField_of_pairwise_commute]
+    match: general
+    note: >-
+      On normed spaces over a field with a nontrivial norm, for forms with values in a normed
+      space. The first is the theorem for k ≥ 1, with the second sum written over the indices
+      i ≤ j and the pairs (i, j + 1). The second one, for vector fields whose brackets vanish
+      at the point, contains the case k = 0.
+    checked: 2026-12-29
