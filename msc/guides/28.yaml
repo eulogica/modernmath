@@ -55,6 +55,8 @@
       [isodiametric inequality](28-measure-and-integration/36-isodiametric-inequality) a
       ball has the largest volume among the sets of its diameter, and with the right
       constant the Hausdorff measure of dimension n on Euclidean space is Lebesgue measure.
+      The [area formula](28-measure-and-integration/37-area-formula) computes the measure of
+      the image of a Lipschitz map as the integral of a Jacobian.
   start:
     - heading: Measures
       entries:
