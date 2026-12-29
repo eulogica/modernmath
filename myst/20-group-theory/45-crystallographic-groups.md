@@ -5,14 +5,14 @@ A crystallographic group is a discrete group of isometries of a Euclidean space 
 of the group cover the whole space. An example is the group of all isometries of the plane that map the set of the points with integral
 coordinates onto itself. It contains the translations by integral vectors and the rotation by a right angle about the origin.
 
-By Bieberbach's first theorem the translations in a crystallographic group of a space of dimension $n$ form a normal subgroup $L$ that is
+By the first Bieberbach theorem the translations in a crystallographic group of a space of dimension $n$ form a normal subgroup $L$ that is
 isomorphic to $\mathbb{Z}^n$, and it contains the translations by $n$ linearly independent vectors. The quotient $G$ by this subgroup is
 called the point group. It is finite, and it acts faithfully on $L$ by orthogonal maps. Conversely, every extension of a finite group by
 $\mathbb{Z}^n$ with a faithful action is isomorphic to a crystallographic group. So crystallographic groups are finitely generated virtually
 abelian groups that are described in geometric terms, and an isomorphism between two of them is always the conjugation by an affine map. A
 crystallographic group acts freely on the Euclidean space if and only if it is torsion-free. Its orbit space is then a compact manifold.
 
-This page contains, as its main results, the three theorems of Bieberbach: the existence of a lattice of translations
+This page contains, as its main results, the three Bieberbach theorems: the existence of a lattice of translations
 ({prf:ref}`thm-bieberbach-first`), the theorem that isomorphisms are conjugations by affine maps ({prf:ref}`thm-bieberbach-second`), and the
 finiteness of the number of isomorphism classes in each dimension ({prf:ref}`thm-bieberbach-third`). The other main results are the
 characterisation of crystallographic groups among all groups ({prf:ref}`prop-abstract-crystallographic-groups`) and a construction of
@@ -234,7 +234,7 @@ we get $N\subseteq T$, and thus $N=N\cap T=\{1\}$.
 (sec-lattice-of-translations)=
 ## The lattice of translations
 
-The first theorem of Bieberbach says that the translations in a crystallographic group form a lattice. It rests on the fact that the linear
+The first Bieberbach theorem says that the translations in a crystallographic group form a lattice. It rests on the fact that the linear
 part of an element of such a group is not close to the identity of $E$, unless it is equal to it.
 
 :::{prf:lemma} Isometries that are close to translations
@@ -329,7 +329,7 @@ So $|b_1''|<|b_1'|$, and $m(h_1)\le m(h)\le\frac18(\mu-\nu)$. Hence $(b_1,h_1)$ 
 $|b_1|\le\mu|b|+\frac14(\mu-\nu)|b|\le\bigl(\frac12+\frac18\bigr)|b|<|b|$. This contradicts the choice of $(b,h)$.
 :::
 
-:::{prf:theorem} Bieberbach's first theorem
+:::{prf:theorem} First Bieberbach theorem
 :label: thm-bieberbach-first
 
 Let $E$ be a Euclidean vector space of dimension $n\ge0$. A subgroup $\Gamma$ of $\operatorname{Isom}(E)$ is crystallographic if and only if
@@ -442,7 +442,7 @@ satisfies (a).
 (3) A torsion-free group has no finite subgroup other than $\{1\}$. So the claim follows from the equivalence of (a) and (c).
 :::
 
-:::{prf:theorem} Bieberbach's second theorem
+:::{prf:theorem} Second Bieberbach theorem
 :label: thm-bieberbach-second
 
 Let $E$ and $E'$ be Euclidean vector spaces, let $\Gamma\subseteq\operatorname{Isom}(E)$ and $\Gamma'\subseteq\operatorname{Isom}(E')$ be
@@ -499,7 +499,7 @@ $\mathbb{Z}\times2\mathbb{Z}$ in $\mathbb{R}^2$ are isomorphic groups. The linea
 translations would map the shortest vectors different from $0$ in one lattice onto those in the other one. But $\mathbb{Z}^2$ has four such
 vectors, and $\mathbb{Z}\times2\mathbb{Z}$ has two.
 
-:::{prf:theorem} Bieberbach's third theorem
+:::{prf:theorem} Third Bieberbach theorem
 :label: thm-bieberbach-third
 
 Let $n\ge0$ be an integer.
