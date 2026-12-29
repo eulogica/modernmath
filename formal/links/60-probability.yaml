@@ -2207,7 +2207,7 @@ thm:strong-markov-property-of-poisson-processes:
       TauCeti.Probability.IsFilteredPoissonProcess.shift,
       TauCeti.Probability.IsFilteredPoissonProcess.identDistrib]
     source: tauceti
-    match: general
+    match: partial
     note: >-
       The first two are the theorem for any right-continuous process with
       stationary increments that are independent of the past: the process
@@ -2215,7 +2215,8 @@ thm:strong-markov-property-of-poisson-processes:
       of τ. The other four show that a Poisson process satisfies the hypotheses for
       the filtration (ℱₜ₊) and that the law is the one of N. A process with this law
       has independent increments with the same Poisson distributions as N. The
-      values on the null set {τ = ∞} are chosen differently.
+      values on the null set {τ = ∞} are chosen differently. No single declaration
+      states the theorem: the six have to be put together as described here.
     checked: 2026-12-29
 
 thm:superposition-of-poisson-processes:
