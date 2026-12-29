@@ -1,5 +1,5 @@
 (sec-karush-kuhn-tucker-conditions)=
-# Karush--Kuhn--Tucker conditions
+# Karush–Kuhn–Tucker conditions
 
 At a minimum of a function $f$ under the constraint $g\le0$ the gradients satisfy $\nabla f+\lambda\nabla g=0$ with a multiplier $\lambda\ge0$ that is $0$ if $g<0$ at this point,
 provided that the constraint is not degenerate there. The Karush–Kuhn–Tucker conditions express this for finitely many inequalities and equations. They
@@ -41,7 +41,7 @@ g_i(x)\le0\quad(1\le i\le m),\qquad h_j(x)=0\quad(1\le j\le p).
 $$
 
 The set $S$ of the $x\in U$ that satisfy the constraints is the *feasible set*. A point $\bar x\in S$ is a *minimiser* if $f(\bar x)\le f(x)$ for all $x\in S$, and a *local
-minimiser* if this holds for all $x\in S$ in a neighbourhood of $\bar x$. For $x\in S$ let $I(x)$ be the set of the *active* indices, that is, of the $i$ with $g_i(x)=0$.
+minimiser* if this holds for all $x\in S$ in a neighbourhood of $\bar x$. It is a *strict local minimiser* if $f(\bar x)<f(x)$ for all $x\ne\bar x$ in $S$ in a neighbourhood of $\bar x$. For $x\in S$ let $I(x)$ be the set of the *active* indices, that is, of the $i$ with $g_i(x)=0$.
 
 The program is *convex* if $U$ is convex, $f$ and $g_1,\dots,g_m$ are convex, and $h_1,\dots,h_p$ are restrictions of affine functions on $\mathbb{R}^n$.
 :::
@@ -393,8 +393,10 @@ of 1939, which was not published. Its content is described by Kjeldsen (pp. 336�
 {cite}`Kjeldsen2000`) and by Cottle, according to whom it also treats conditions of the second
 order (pp. 257–258 of {cite}`Cottle2012`). Kjeldsen describes as well the paper of John of 1948,
 which contains the conditions of {prf:ref}`thm-fritz-john-conditions` for inequalities (pp.
-339–340 of {cite}`Kjeldsen2000`). The name of Karush was added to the theorem only later
-{cite:p}`Cottle2012`.
+339–340 of {cite}`Kjeldsen2000`). According to Cottle the thesis of Karush contains this theorem
+as well (p. 258 of {cite}`Cottle2012`); in the form that Kjeldsen quotes, nothing is said about
+the signs of the multipliers (p. 336 of {cite}`Kjeldsen2000`). The name of Karush was added to the
+theorem of Kuhn and Tucker only later {cite:p}`Cottle2012`.
 
 Bertsekas and Ozdaglar compare the constraint qualifications. They attribute the condition of
 {prf:ref}`def-constraint-qualifications`(2) to Mangasarian and Fromovitz, and for programs without
@@ -402,9 +404,13 @@ equations to Arrow, Hurwicz, and Uzawa (pp. 290–291 of {cite}`BertsekasOzdagla
 attribute to Gauvin the result that it holds if and only if the set of multipliers is nonempty and
 compact (p. 318 of {cite}`BertsekasOzdaglar2002`). They prove a stronger form of the Fritz John
 conditions, from which the existence of multipliers follows under many qualifications (Proposition
-2.1 of {cite}`BertsekasOzdaglar2002`). The survey of Pacaud contains the conditions of the second
-order with their consequences for the dependence of the solutions on parameters (Section 2 of
-{cite}`Pacaud2025`). The convex case is a part of the duality theory of convex optimization
+2.1 of {cite}`BertsekasOzdaglar2002`). Behling, Haeser, Ramos, and Viana describe the conditions
+of the second order. Under the Mangasarian–Fromovitz condition there is for every $d$ in the
+critical cone a multiplier for which the inequality of {prf:ref}`thm-second-order-kkt-conditions`(1)
+holds, and it may depend on $d$ (Theorem 2.1, p. 4 of {cite}`BehlingHaeserRamosViana2018`). Under
+the linear independence condition there is only one multiplier. The survey of Pacaud, a preprint
+that has not been refereed, contains these conditions with their consequences for the dependence
+of the solutions on parameters (Section 2 of {cite}`Pacaud2025`). The convex case is a part of the duality theory of convex optimization
 (Chapter 5 of {cite}`BoydVandenberghe2004`; Section 27.5 of {cite}`BauschkeCombettes2017`).
 
 % formalisation-note

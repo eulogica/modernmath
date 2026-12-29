@@ -43,7 +43,7 @@ of $Ax\le b$, because $(A^{\mathsf T}y)\cdot x=y\cdot Ax$. We call it a \emph{no
 
 \begin{theorem}[Fourier--Motzkin elimination]\label{thm:fourier-motzkin-elimination}
 \uses{def:linear-inequality-system}
-\origin{\cite[Theorem~18, p.~8]{Kaibel2011}}
+\origin{\cite[Theorem~18, p.~8]{Kaibel2011} (for $K=\mathbb{R}$)}
 Let $A\in K^{m\times n}$ with $n\ge1$, and let $b\in K^m$. Let $a_i=(a_i',\alpha_i)$ with $a_i'\in K^{n-1}$ and $\alpha_i\in K$ be the rows of $A$.
 \begin{enumerate}
 \item Let $x'\in K^{n-1}$. There is $t\in K$ such that $(x',t)$ is a solution of $Ax\le b$ if and only if $a_i'\cdot x'\le b_i$ for all $i$ with
@@ -75,7 +75,7 @@ from the left by a matrix with entries $\ge0$, and it leaves the columns zero th
 
 \begin{theorem}[Solvability of a system of linear inequalities]\label{thm:solvability-of-linear-inequalities}
 \uses{def:linear-inequality-system}
-\origin{\cite[Theorem~1, p.~2]{Kaibel2011}}
+\origin{\cite[Theorem~1, p.~2]{Kaibel2011} (for $K=\mathbb{R}$)}
 Let $A\in K^{m\times n}$ and $b\in K^m$. Exactly one of the following holds.
 \begin{enumerate}
 \item[(a)] There is $x\in K^n$ with $Ax\le b$.
@@ -95,7 +95,7 @@ $0\le b\cdot y$, which is false.
 
 \begin{theorem}[Farkas's lemma]\label{thm:farkas-lemma}
 \uses{def:linear-inequality-system}
-\origin{\cite[Theorem~1, p.~2]{Kaibel2011}; \cite[Corollary~5.85]{AliprantisBorder2006}}
+\origin{\cite[Theorem~1, p.~2]{Kaibel2011}; \cite[Corollary~5.85]{AliprantisBorder2006} (both for $K=\mathbb{R}$)}
 Let $A\in K^{m\times n}$ and $b\in K^m$. There is $x\in K^n$ with $Ax=b$ and $x\ge0$ if and only if $b\cdot y\ge0$ for every $y\in K^m$ with $A^{\mathsf T}y\ge0$.
 \end{theorem}
 
@@ -114,7 +114,7 @@ field.
 
 \begin{corollary}[Consequences of a solvable system]\label{cor:affine-farkas-lemma}
 \uses{def:linear-inequality-system}
-\origin{\cite[Theorem~12, p.~5]{Kaibel2011}}
+\origin{\cite[Theorem~12, p.~5]{Kaibel2011} (for $K=\mathbb{R}$)}
 Let $A\in K^{m\times n}$ and $b\in K^m$ such that $Ax\le b$ is solvable, and let $c\in K^n$ and $\delta\in K$. The inequality $c\cdot x\le\delta$ is a
 consequence of $Ax\le b$ if and only if there is $y\in K^m$ with $y\ge0$, $A^{\mathsf T}y=c$, and $b\cdot y\le\delta$.
 \end{corollary}
@@ -132,10 +132,11 @@ cases $c\cdot x\le\delta$ is not a consequence of $Ax\le b$.
 \end{proof}
 
 The hypothesis that the system is solvable cannot be omitted. The system $0\cdot x\le-1$ in one variable has no solution, so $x\le0$ is a
-consequence of it, but $x\le0$ is not implied by a multiple of this inequality.
+consequence of it. But there is no $y\ge0$ with $A^{\mathsf T}y=1$, since $A=0$.
 
 \begin{corollary}[Systems with strict inequalities]\label{cor:strict-linear-inequalities}
 \uses{def:linear-inequality-system}
+\origin{\cite[Theorem~6.1, p.~21]{LeikeHeizmann2015} (for $K=\mathbb{Q}$ and $K=\mathbb{R}$); \cite[Example~2.21, p.~50]{BoydVandenberghe2004} (for $l=0$ and $K=\mathbb{R}$)}
 Let $A\in K^{m\times n}$, $B\in K^{l\times n}$, $b\in K^m$, and $c\in K^l$. Exactly one of the following holds.
 \begin{enumerate}
 \item[(a)] There is $x\in K^n$ with $Ax<b$ and $Bx\le c$.
@@ -161,7 +162,7 @@ Corollary~\ref{cor:affine-farkas-lemma} there are $y,z\ge0$ with $A^{\mathsf T}y
 
 \begin{theorem}[Alternatives for homogeneous systems]\label{thm:gordan-stiemke-tucker}
 \uses{def:linear-inequality-system}
-\origin{\cite[p.~23]{Gordan1873} (part (2)); \cite[Theorems~I and~II, p.~340]{Stiemke1915} (parts (3) and (2)); \cite[Theorem~3 and pp.~9--10, 15]{vonStengel2024}}
+\origin{\cite[p.~23]{Gordan1873} (part (2)); \cite[Theorems~I and~II, p.~340]{Stiemke1915} (parts (3) and (2)); \cite[Theorem~3 and pp.~9--10, 15]{vonStengel2024} (all for $K=\mathbb{R}$)}
 Let $A\in K^{m\times n}$.
 \begin{enumerate}
 \item There are $x\in K^n$ and $y\in K^m$ with $x\ge0$, $Ax=0$, and $A^{\mathsf T}y\ge0$ such that $x+A^{\mathsf T}y>0$.
@@ -187,7 +188,7 @@ In (1) we have $x\cdot A^{\mathsf T}y=Ax\cdot y=0$. So for every $j$ exactly one
 
 \begin{definition}[Finitely generated, polyhedral, and dual cones]\label{def:finitely-generated-cone}
 \uses{def:ordered-field, def:convex-set}
-\origin{\cite[p.~3]{Kaibel2011}}
+\origin{\cite[p.~3]{Kaibel2011} (for $K=\mathbb{R}$)}
 A \emph{convex cone} in $K^n$ is a nonempty subset $C$ with $u+v\in C$ and $\lambda u\in C$ for all $u,v\in C$ and all $\lambda\ge0$ in $K$. The convex cone
 $\operatorname{cone}(X)$ \emph{generated} by a set $X\subseteq K^n$ consists of all finite sums $\sum_i\lambda_iv_i$ with $v_i\in X$ and $\lambda_i\ge0$. In particular
 $\operatorname{cone}(\emptyset)=\{0\}$.
@@ -202,7 +203,7 @@ A convex cone is a convex set, and $\operatorname{cone}(X)$ is the smallest conv
 
 \begin{lemma}[Carathéodory's theorem for cones]\label{lem:conic-caratheodory}
 \uses{def:finitely-generated-cone}
-\origin{\cite[Theorem~4, p.~3]{Kaibel2011}}
+\origin{\cite[Theorem~4, p.~3]{Kaibel2011} (for $V=\mathbb{R}^n$)}
 Let $V$ be a vector space over $K$, let $v_1,\dots,v_k\in V$, and let $v=\sum_{i=1}^k\lambda_iv_i$ with $\lambda_1,\dots,\lambda_k\ge0$. Then there are a set
 $J\subseteq\{1,\dots,k\}$ and numbers $\mu_j>0$ for $j\in J$ such that $v=\sum_{j\in J}\mu_jv_j$ and the vectors $v_j$ with $j\in J$ are linearly independent.
 In particular, if $A\in K^{m\times n}$ and if $Ax=b$ has a solution $x\ge0$, then it has such a solution for which the columns of $A$ with $x_j>0$ are linearly
@@ -218,7 +219,7 @@ the choice of $J$. For the last claim take the columns of $A$ as the vectors $v_
 
 \begin{theorem}[Finitely generated cones and polyhedral cones]\label{thm:finitely-generated-cones-are-polyhedral}
 \uses{def:finitely-generated-cone}
-\origin{\cite[Theorems~5--7, pp.~3--4]{Kaibel2011}}
+\origin{\cite[Theorems~5--7, pp.~3--4]{Kaibel2011} (for $K=\mathbb{R}$)}
 Let $C\subseteq K^n$ be a convex cone.
 \begin{enumerate}
 \item If $C$ is finitely generated, then $C^{**}=C$. For $K=\mathbb{R}$ every finitely generated cone is closed.
@@ -298,7 +299,7 @@ $f(C)$ would be finitely generated, and hence closed by Theorem~\ref{thm:finitel
 
 \history
 
-Minkowski treated systems of homogeneous linear inequalities in 1896, in an appendix to a section of his book on the geometry of numbers
+Minkowski treated systems of homogeneous linear inequalities in 1896, in an appendix to the first chapter of his book on the geometry of numbers
 \cite[\S19, pp.~39--45]{Minkowski1896}. He showed that such a system has finitely many extreme solutions, up to positive factors, and that all solutions are
 combinations of them with nonnegative coefficients. This is one half of Theorem~\ref{thm:finitely-generated-cones-are-polyhedral}. He also described, under
 additional hypotheses, the inequalities that follow from the system. Kjeldsen reports that a paper of Farkas of 1895 contains a proof of the lemma that bears his name
@@ -311,11 +312,14 @@ and Border deduce the lemma from a separation theorem and from the fact that fin
 According to Kaibel, the method of elimination is due to Motzkin, who described it in his thesis of 1936, and its idea goes back to work of Fourier in the
 early nineteenth century \cite[Section~3, p.~12]{Kaibel2011}. An alternative for systems with strict inequalities that is equivalent to
 Corollary~\ref{cor:strict-linear-inequalities} is an exercise in the lecture notes of Schrijver, who names it after Motzkin
-\cite[Exercise~2.19]{Schrijver2017}.
+\cite[Exercise~2.19]{Schrijver2017}. Leike and Heizmann state it in the form given here, for rational and for real coefficients \cite[Theorem~6.1, p.~21]{LeikeHeizmann2015}, and Boyd and
+Vandenberghe have the case in which all inequalities are strict \cite[Example~2.21, p.~50]{BoydVandenberghe2004}.
 
 Gordan proved part (2) of Theorem~\ref{thm:gordan-stiemke-tucker} for real coefficients in 1873, by induction on the number of the equations \cite[pp.~23--27]{Gordan1873}. Stiemke proved part (3)
 in 1915, by induction on the number of the unknowns, and he deduced part (2) from it \cite[pp.~340--342]{Stiemke1915}. Von Stengel attributes part (1) to Tucker, and he compares the
 three alternatives with the duality theorem of linear programming and with the minimax theorem for games \cite[pp.~3, 9--10, 15]{vonStengel2024}.
+
+The works cited treat systems over the field of real numbers, and in a few places over that of rational numbers. The proofs on this page hold over every ordered field.
 
 % formalisation-note
 

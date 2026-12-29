@@ -55,7 +55,7 @@ curve, with a bound for the number of points in the convex combinations (pp. 109
 In 1921 Radon published the first proof of a theorem on common points of convex sets that Helly had found
 before the First World War {cite:p}`Radon1921`, and Helly published his own proof in 1923 {cite:p}`Helly1923`.
 Minkowski's book also contains his theorem on the solutions of systems of linear inequalities
-(§19, pp. 39–45 of {cite}`Minkowski1896`), from which the theory of polyhedra has developed.
+(§19, pp. 39–45 of {cite}`Minkowski1896`).
 
 % formalisation-note
 

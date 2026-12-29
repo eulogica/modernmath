@@ -132,7 +132,7 @@ cases $c\cdot x\le\delta$ is not a consequence of $Ax\le b$.
 :::
 
 The hypothesis that the system is solvable cannot be omitted. The system $0\cdot x\le-1$ in one variable has no solution, so $x\le0$ is a
-consequence of it, but $x\le0$ is not implied by a multiple of this inequality.
+consequence of it. But there is no $y\ge0$ with $A^{\mathsf T}y=1$, since $A=0$.
 
 :::{prf:corollary} Systems with strict inequalities
 :label: cor-strict-linear-inequalities
@@ -305,9 +305,9 @@ $f(C)$ would be finitely generated, and hence closed by {prf:ref}`thm-finitely-g
 
 % history
 
-Minkowski treated systems of homogeneous linear inequalities in 1896, in an appendix to a section
-of his book on the geometry of numbers (§19, pp. 39–45 of {cite}`Minkowski1896`). He showed that
-such a system has finitely many extreme solutions, up to positive factors, and that all solutions
+Minkowski treated systems of homogeneous linear inequalities in 1896, in an appendix to the first
+chapter of his book on the geometry of numbers (§19, pp. 39–45 of {cite}`Minkowski1896`). He
+showed that such a system has finitely many extreme solutions, up to positive factors, and that all solutions
 are combinations of them with nonnegative coefficients. This is one half of
 {prf:ref}`thm-finitely-generated-cones-are-polyhedral`. He also described, under additional
 hypotheses, the inequalities that follow from the system. Kjeldsen reports that a paper of Farkas
@@ -323,7 +323,10 @@ According to Kaibel, the method of elimination is due to Motzkin, who described 
 of 1936, and its idea goes back to work of Fourier in the early nineteenth century (Section 3, p.
 12 of {cite}`Kaibel2011`). An alternative for systems with strict inequalities that is equivalent
 to {prf:ref}`cor-strict-linear-inequalities` is an exercise in the lecture notes of Schrijver, who
-names it after Motzkin (Exercise 2.19 of {cite}`Schrijver2017`).
+names it after Motzkin (Exercise 2.19 of {cite}`Schrijver2017`). Leike and Heizmann state it in
+the form given here, for rational and for real coefficients (Theorem 6.1, p. 21 of
+{cite}`LeikeHeizmann2015`), and Boyd and Vandenberghe have the case in which all inequalities are
+strict (Example 2.21, p. 50 of {cite}`BoydVandenberghe2004`).
 
 Gordan proved part (2) of {prf:ref}`thm-gordan-stiemke-tucker` for real coefficients in 1873, by
 induction on the number of the equations (pp. 23–27 of {cite}`Gordan1873`). Stiemke proved part
@@ -331,6 +334,9 @@ induction on the number of the equations (pp. 23–27 of {cite}`Gordan1873`). St
 340–342 of {cite}`Stiemke1915`). Von Stengel attributes part (1) to Tucker, and he compares the
 three alternatives with the duality theorem of linear programming and with the minimax theorem for
 games (pp. 3, 9–10, 15 of {cite}`vonStengel2024`).
+
+The works cited treat systems over the field of real numbers, and in a few places over that of
+rational numbers. The proofs on this page hold over every ordered field.
 
 % formalisation-note
 

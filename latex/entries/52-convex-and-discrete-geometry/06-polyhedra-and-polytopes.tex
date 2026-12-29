@@ -30,7 +30,7 @@ $S+T=\{s+t:s\in S,\ t\in T\}$.
 
 \begin{definition}[Polyhedra and polytopes]\label{def:polyhedron}
 \uses{def:linear-inequality-system, def:convex-hull, def:affine-subspace, prop:affine-span}
-\origin{\cite[pp.~2--4]{Kaibel2011}}
+\origin{\cite[pp.~1--4]{Kaibel2011}}
 A \emph{polyhedron} in $\mathbb{R}^n$ is a set of the form
 \[
 P(A,b)=\{x\in\mathbb{R}^n:Ax\le b\}
@@ -201,7 +201,6 @@ $x=\sum_{s\in S}\lambda_ss+\sum_{t\in T}\mu_tt$ with coefficients $\ge0$ and $\s
 \begin{corollary}[Polytopes and their vertices]\label{cor:polytope-convex-hull-of-vertices}
 \uses{def:polyhedron, def:face-of-a-polyhedron}
 \origin{\cite[Theorem~7.79]{AliprantisBorder2006}; \cite[Theorem~15, p.~7]{Kaibel2011}}
-Let $n\ge0$.
 \begin{enumerate}
 \item A subset of $\mathbb{R}^n$ is a polytope if and only if it is a bounded polyhedron.
 \item A polytope is the convex hull of its vertices. If $P=\operatorname{conv}(S)$ for a finite set $S$, then every vertex of $P$ belongs to $S$.
@@ -246,7 +245,7 @@ Let $P=P(A,b)\subseteq\mathbb{R}^n$ be nonempty. The \emph{recession cone} $\ope
 \end{proposition}
 
 \begin{proof}
-\uses{thm:minkowski-weyl, thm:finitely-generated-cones-are-polyhedral, thm:existence-of-vertices, prop:operations-on-polyhedra}
+\uses{thm:minkowski-weyl, thm:finitely-generated-cones-are-polyhedral, thm:vertices-of-a-polyhedron, thm:existence-of-vertices, prop:operations-on-polyhedra}
 (1) If $Au\le0$, then $A(x+tu)\le b$ for all $x\in P$ and $t\ge0$. Let $x\in P$ with $x+tu\in P$ for all $t\ge0$. Then $a_i\cdot u\le(b_i-a_i\cdot x)/t$ for all $t>0$, and so
 $a_i\cdot u\le0$. This proves the first and the last claim. The lineality space consists of the $u$ with $Au\le0$ and $-Au\le0$.
 
@@ -258,7 +257,7 @@ $P=\operatorname{conv}(S)$ is bounded. If $u\in\operatorname{rec}P$ and $u\ne0$,
 (3) Let $P=\operatorname{conv}(S)+\operatorname{cone}(T)$. If $c\cdot u>0$ for some $u\in\operatorname{rec}P$, then $c\cdot(x+tu)$ is unbounded for $t\to\infty$. If $c\cdot u\le0$ for all
 $u\in\operatorname{rec}P=\operatorname{cone}(T)$, then $c\cdot x\le\max_{s\in S}c\cdot s$ for all $x\in P$, and this value is attained at a point of $S\subseteq P$.
 
-(4) The set $V$ is finite, and $\operatorname{rec}P=\operatorname{cone}(T)$ is finitely generated. By Theorem~\ref{thm:minkowski-weyl} the set
+(4) The set $V$ is finite by Theorem~\ref{thm:vertices-of-a-polyhedron}, and $\operatorname{rec}P=\operatorname{cone}(T)$ is finitely generated. By Theorem~\ref{thm:minkowski-weyl} the set
 $Q=\operatorname{conv}(V)+\operatorname{rec}P$ is a polyhedron, and $Q\subseteq P$. Suppose that there is $x\in P$ with $x\notin Q$. Then there are $c$ and $\delta$ with
 $c\cdot x>\delta$ and $c\cdot q\le\delta$ for all $q\in Q$. Since $\operatorname{rec}Q\supseteq\operatorname{rec}P$, we have $c\cdot u\le0$ for all $u\in\operatorname{rec}P$. By (3) the function
 $c$ has a maximum on $P$, and the points where it is attained form a nonempty face of $P$. By Theorem~\ref{thm:existence-of-vertices} this face contains a vertex $v$. Then
@@ -312,7 +311,7 @@ The following polytopes exist in every dimension.
   faces of $\Delta$ onto the faces of $S$, and the nonempty faces of $\Delta$ are given by equations $\lambda_i=0$ for all $i$ in a proper subset of $\{0,\dots,d\}$.
 \item Let $n\ge1$. The \emph{cross-polytope} is the set $C$ of the $x\in\mathbb{R}^n$ with $\sum_i|x_i|\le1$. It is the convex hull of the $2n$ points $\pm e_i$, because
   $x=\sum_i|x_i|(\pm e_i)+(1-\sum_i|x_i|)\cdot0$ for $x\in C$ and suitable signs, and $0=\frac12e_1+\frac12(-e_1)$. These points are the vertices, since $\pm x_i$ has its maximum on
-  $C$ only at $\pm e_i$. The set $C$ is given by the $2^n$ inequalities $\sigma\cdot x\le1$ with $\sigma\in\{-1,1\}^n$. This system is irredundant. In fact, choose $s>\frac1n$ with
+  $C$ only at $\pm e_i$. The set $C$ is given by the $2^n$ inequalities $\sigma\cdot x\le1$ with $\sigma\in\{-1,1\}^n$. It contains a neighbourhood of $0$, so it has the dimension $n$. The system is irredundant. In fact, choose $s>\frac1n$ with
   $(n-2)s\le1$. The point $s\sigma$ satisfies $\sigma\cdot(s\sigma)=ns>1$ and $\sigma'\cdot(s\sigma)\le(n-2)s\le1$ for all $\sigma'\ne\sigma$. So $C$ has $2^n$ facets.
 \end{enumerate}
 So a polytope with few facets can have many vertices, and a polytope with few vertices can have many facets.
@@ -345,7 +344,8 @@ extreme solutions, and he characterised the extreme solutions by the rank of the
 \cite[\S19, pp.~39--45]{Minkowski1896}. He reduced the inhomogeneous case to the homogeneous one by an additional variable \cite[p.~43]{Minkowski1896}, as in the
 proof of Theorem~\ref{thm:minkowski-weyl}. Kaibel states the theorem in the form given here, names it after Weyl and Minkowski, and sees the origins of the
 underlying results on cones in the work of Farkas, Minkowski, and Weyl \cite[Theorem~8 and Section~3]{Kaibel2011}. The description of the faces, of the recession cone,
-and of the facets follows his survey \cite[Sections~1.4 and~1.5]{Kaibel2011}.
+and of the facets follows his survey \cite[Sections~1.4 and~1.5]{Kaibel2011}. He defines a polytope as a bounded polyhedron \cite[p.~1]{Kaibel2011}, which is the same by
+Corollary~\ref{cor:polytope-convex-hull-of-vertices}(1).
 
 Aliprantis and Border consider finitely many linear inequalities on a vector space of any dimension. If the set of the solutions is nonempty and compact in a weak topology, then it is a polytope, and the space has
 finite dimension \cite[Theorem~7.79]{AliprantisBorder2006}. The proof of Corollary~\ref{cor:polytope-convex-hull-of-vertices} in the lecture notes of Schrijver begins with the

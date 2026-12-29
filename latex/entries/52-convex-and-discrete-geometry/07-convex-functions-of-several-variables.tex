@@ -200,7 +200,7 @@ existence of the projection onto a closed convex set (Theorem~\ref{thm:closed-co
 
 \begin{lemma}[Functions with a Lipschitz gradient]\label{lem:descent-lemma}
 \uses{def:gradient-on-a-hilbert-space, def:lipschitz-map}
-\origin{\cite[Theorem~18.15]{BauschkeCombettes2017}}
+\origin{\cite[Lemma~2.64]{BauschkeCombettes2017}}
 Let $U\subseteq E$ be open and convex, and let $f\colon U\to\mathbb{R}$ be differentiable. If $\nabla f$ is $L$-Lipschitz on $U$, then
 \[
 \bigl|f(y)-f(x)-\langle\nabla f(x),y-x\rangle\bigr|\le\tfrac L2\|y-x\|^2\qquad\text{for all }x,y\in U.
@@ -307,20 +307,20 @@ Let $X$ be a real normed space, $U\subseteq X$ an open convex set, and $f\colon 
 \end{theorem}
 
 \begin{proof}
-\uses{thm:convex-maximum-principle}
+\uses{thm:convex-maximum-principle, thm:finite-dimensional-norms}
 (1) Let $N=M-f(a)\ge0$. For $x\in B(a,2r)$ the point $2a-x$ belongs to $B(a,2r)$ as well, and $f(a)\le\frac12f(x)+\frac12f(2a-x)$. So
-$f(x)\ge2f(a)-M=f(a)-N$. Hence $|f(x)-f(x')|\le2N$ for all $x,x'\in B(a,2r)$. Now let $x,y\in B(a,r)$ with $\rho=\|y-x\|>0$. For $0<r'<r$ the point
-$z=y+\frac{r'}\rho(y-x)$ belongs to $B(a,2r)$, and $y=(1-s)x+sz$ with $s=\rho/(\rho+r')$. So
+$f(x)\ge2f(a)-M=f(a)-N$. Hence $|f(x)-f(x')|\le2N$ for all $x,x'\in B(a,2r)$. Now let $x,y\in B(a,r)$ with $\rho=\|y-x\|>0$. The point
+$z=y+\frac r\rho(y-x)$ belongs to $B(a,2r)$, since $\|y-a\|<r$, and $y=(1-s)x+sz$ with $s=\rho/(\rho+r)$. So
 \[
-f(y)-f(x)\le s(f(z)-f(x))\le\frac{2N\rho}{\rho+r'}\le\frac{2N}{r'}\|y-x\| .
+f(y)-f(x)\le s(f(z)-f(x))\le\frac{2N\rho}{\rho+r}\le\frac{2N}r\|y-x\| ,
 \]
-For $r'\to r$ we obtain $f(y)-f(x)\le\frac{2N}r\|y-x\|$, and we may exchange $x$ and $y$.
+and we may exchange $x$ and $y$.
 
 (2) Let $f\le M$ on $B(a,\rho)\subseteq U$, and let $x\in U$. Since $U$ is open, there is $\varepsilon>0$ with $y=x+\varepsilon(x-a)\in U$. Then
 $x=\frac1{1+\varepsilon}y+\frac\varepsilon{1+\varepsilon}a$. So every point of the ball with the centre $x$ and the radius $\rho\varepsilon/(1+\varepsilon)$ is of the form
 $\frac1{1+\varepsilon}y+\frac\varepsilon{1+\varepsilon}a'$ with $a'\in B(a,\rho)$, and $f\le\max\{f(y),M\}$ on this ball. By (1), $f$ is Lipschitz on a neighbourhood of $x$.
 
-(3) Let $U\ne\emptyset$. We may assume that $X=\mathbb{R}^n$, since all norms on a space of finite dimension are equivalent. There are $a\in U$ and $\delta>0$ such that the
+(3) Let $U\ne\emptyset$. We may assume that $X=\mathbb{R}^n$, since all norms on a space of finite dimension are equivalent by Theorem~\ref{thm:finite-dimensional-norms}. There are $a\in U$ and $\delta>0$ such that the
 $2^n$ points $a+\delta\sigma$ with $\sigma\in\{-1,1\}^n$ belong to $U$. The convex hull of these points is a cube with interior points, and by
 Theorem~\ref{thm:convex-maximum-principle} $f$ is bounded above on this cube by its greatest value at these points. So the claim follows from (2).
 \end{proof}
@@ -406,11 +406,12 @@ equivalent conditions, and compared the theorem with the one of Moreau \cite[The
 Mathlib has the gradient in \nolinkurl{Mathlib/Analysis/Calculus/Gradient/Basic.lean} (by Ziyu Wang, Chenyi Li, Sébastien Gouëzel, Penghao Yu, and Zhipeng Cao), and three files on convex functions in the directory
 \nolinkurl{Mathlib/Analysis/Convex}: strongly convex functions are in \nolinkurl{Strong.lean} (by Chenyi Li, Ziyu Wang, and Yaël Dillies), the operations on convex functions in
 \nolinkurl{Function.lean} (by Alexander Bentkamp and François Dupuis), and their continuity in \nolinkurl{Continuous.lean} (by Yaël Dillies and Zichen Wang). Criteria for convexity by derivatives were
-found there only for functions of one variable.
+found there only for functions of one variable, in \nolinkurl{Deriv.lean} (by Sébastien Gouëzel, Yury Kudryashov, and David Loeffler).
 
 The library Tau Ceti has parts of the criteria for functions of several variables, in the directory \nolinkurl{TauCeti/Analysis/Convex}. The inequalities that follow from strong
 convexity, for derivatives of the first and of the second order, are in \nolinkurl{Strong.lean}. The strict inequality for strictly convex functions is in the file \nolinkurl{StrictTangent.lean},
-and the convexity of a function with a positive semidefinite second derivative is in \nolinkurl{Hessian.lean}. The file \nolinkurl{Cocoercive.lean} contains one half of Lemma~\ref{lem:descent-lemma} and two of the
+and the convexity of a function with a positive semidefinite second derivative is in \nolinkurl{Hessian.lean}. The derivative of the gradient is called the Hessian operator in
+\nolinkurl{TauCeti/Analysis/Calculus/Morse/Linearization.lean}. The file \nolinkurl{Cocoercive.lean} contains one half of Lemma~\ref{lem:descent-lemma} and two of the
 implications of Theorem~\ref{thm:baillon-haddad}. The minimiser of a strongly convex function is treated in the directory \nolinkurl{Function}, for complete convex subsets of normed spaces.
 
 The function in Example~\ref{ex:convex-functions-of-several-variables}(2) is called soft maximum in Tau Ceti. The concavity of $(\det X)^{1/n}$ on the positive semidefinite matrices is there as
