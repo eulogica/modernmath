@@ -475,7 +475,8 @@ written for this page, and so was the proof of {prf:ref}`cor-energy-functional-s
 
 % formalisation-note
 
-Tau Ceti, by the Tau Ceti contributors, proves that $x\mapsto f(x,u(x))$ is measurable for a Carathéodory function $f$, in `TauCeti/MeasureTheory/Function/StronglyMeasurable/Caratheodory.lean`. For a compact space $K$ it shows in the folder `TauCeti/Analysis/Calculus/ContinuousMap` that superposition operators on $C(K)$ are continuous, continuously
+Tau Ceti, by the Tau Ceti contributors, proves that $x\mapsto f(x,u(x))$ is measurable for a Carathéodory function $f$, in `TauCeti/MeasureTheory/Function/StronglyMeasurable/Caratheodory.lean`. That such a function is measurable in both variables together is proved in Mathlib, in
+`Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`. For a compact space $K$ Tau Ceti shows in the folder `TauCeti/Analysis/Calculus/ContinuousMap` that superposition operators on $C(K)$ are continuous, continuously
 differentiable, and of class $C^k$ if $f$ does not depend on $x$. The composition of functions in $W^{1,p}(\Omega)$ and $W^{1,p}_0(\Omega)$ with a continuously differentiable function with bounded derivative is in `TauCeti/Analysis/Sobolev/W1p`. Mathlib has the special case of a Lipschitz function $f$ of $s$ alone, with $f(0)=0$, which gives a Lipschitz map of $L^p$ into itself.
 For functionals on $L^p$, Tau Ceti has the derivative of $\int|u|^p\,d\mu$ in a given direction, in `TauCeti/MeasureTheory/Integral/AbsRpow.lean`, and the weak lower semicontinuity of $\int F(u)\,d\mu$ for a convex function $F\geq0$, in `TauCeti/MeasureTheory/Function/Lp/Integral/Functional.lean`. It also proves
 that the inclusion of $W^{1,p}_0(\Omega)$ in the space $L^q(\Omega)$ with the critical exponent $q$ is not compact, in `TauCeti/Analysis/Sobolev/Wkp/Concentration.lean`.

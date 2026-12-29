@@ -12769,6 +12769,7 @@
   "kind": "lemma",
   "line": 170,
   "labels": [
+   "cor:holomorphic-logarithms",
    "thm:logarithm-exponential"
   ],
   "sha256": null,
@@ -12834,6 +12835,7 @@
   "kind": "lemma",
   "line": 163,
   "labels": [
+   "cor:holomorphic-logarithms",
    "thm:logarithm-exponential"
   ],
   "sha256": null,
@@ -12977,6 +12979,7 @@
   "kind": "lemma",
   "line": 168,
   "labels": [
+   "cor:holomorphic-logarithms",
    "thm:powers-rules"
   ],
   "sha256": null,
@@ -55118,6 +55121,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.deriv_integral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 665,
+  "labels": [
+   "prop:superposition-measurable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.discrete_of_tendsto_cofinite_cocompact",
   "source": "mathlib",
   "file": "Mathlib/Topology/DiscreteSubset.lean",
@@ -57313,7 +57329,8 @@
   "kind": "lemma",
   "line": 407,
   "labels": [
-   "prop:closed-range-bounded-below"
+   "prop:closed-range-bounded-below",
+   "prop:decomposition-of-the-spectrum"
   ],
   "sha256": null,
   "group": 2,
@@ -112327,7 +112344,8 @@
   "kind": "theorem",
   "line": 339,
   "labels": [
-   "prop:self-adjoint-closed"
+   "prop:self-adjoint-closed",
+   "thm:self-adjointness-criterion"
   ],
   "sha256": null,
   "group": 2,
@@ -123513,6 +123531,7 @@
   "kind": "theorem",
   "line": 193,
   "labels": [
+   "prop:essentially-self-adjoint",
    "prop:symmetric-operators",
    "prop:unbounded-adjoint"
   ],
@@ -123621,6 +123640,7 @@
   "line": 331,
   "labels": [
    "prop:symmetric-operators",
+   "thm:double-adjoint",
    "thm:unbounded-adjoint-closed"
   ],
   "sha256": null,
@@ -150687,7 +150707,8 @@
   "kind": "theorem",
   "line": 1330,
   "labels": [
-   "prop:caratheodory-functions"
+   "prop:caratheodory-functions",
+   "prop:superposition-measurable"
   ],
   "sha256": null,
   "group": 2,
@@ -156512,6 +156533,7 @@
   "kind": "theorem",
   "line": 523,
   "labels": [
+   "prop:decomposition-of-the-spectrum",
    "thm:eigenvalues-as-zeros"
   ],
   "sha256": null,
@@ -267530,6 +267552,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "spectrum.map_star",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "prop:spectrum-of-the-adjoint"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "spectrum.mem_iff",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
@@ -284876,6 +284911,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "HilbertBasis.hasCompactResolvent_diagonalPMap_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Diagonal.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:self-adjoint-compact-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "HilbertBasis.hasSum_inner_apply_of_hasSum_rankOne",
   "source": "tauceti",
   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
@@ -284954,19 +285002,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "HilbertBasis.mem_resolventSet_diagonalPMap_iff",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Diagonal.lean",
-  "kind": "theorem",
-  "line": 110,
-  "labels": [
-   "ex:spectral-measure-multiplication"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "HilbertBasis.range_columnOperator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean",
@@ -285001,6 +285036,19 @@
   "line": 113,
   "labels": [
    "thm:schmidt-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HilbertBasis.spectrum_diagonalPMap",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Diagonal.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "ex:spectral-measure-multiplication"
   ],
   "sha256": null,
   "group": 2,
@@ -286690,6 +286738,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCompactOperator.finiteDimensional_genEigenspace_nat",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Compact/Eigenspace.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:isolated-spectral-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompactOperator.finiteDimensional_ker_of_garding",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean",
@@ -286749,6 +286810,19 @@
   "line": 159,
   "labels": [
    "thm:form-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompactOperator.isClopen_setOf_coe_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Compact/Spectrum.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:isolated-spectral-points"
   ],
   "sha256": null,
   "group": 2,
@@ -287619,6 +287693,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsSelfAdjoint.bddBelow_realSpectrum_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Bottom.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:spectral-measure-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsSelfAdjoint.cayley_mem_unitary",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Cayley/Basic.lean",
@@ -287626,6 +287713,19 @@
   "line": 85,
   "labels": [
    "thm:cayley-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSelfAdjoint.eq_diagonalPMap",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Diagonal.lean",
+  "kind": "theorem",
+  "line": 656,
+  "labels": [
+   "prop:self-adjoint-compact-resolvent"
   ],
   "sha256": null,
   "group": 2,
@@ -287671,24 +287771,11 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "IsSelfAdjoint.hasCompactResolvent_iff_isCompactOperator_resolvent",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/CompactResolvent.lean",
-  "kind": "theorem",
-  "line": 75,
-  "labels": [
-   "prop:self-adjoint-compact-resolvent"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "IsSelfAdjoint.inner_resolvent_apply_eq_integral",
+  "decl": "IsSelfAdjoint.integral_spectralPVM_eq_resolvent",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
   "kind": "theorem",
-  "line": 194,
+  "line": 226,
   "labels": [
    "thm:unbounded-functional-calculus"
   ],
@@ -287736,6 +287823,47 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsSelfAdjoint.mem_graph_spectralCut",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Bounded.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:spectral-measure-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSelfAdjoint.mem_resolventSet_of_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Resolvent.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:spectral-measure-spectrum",
+   "prop:spectrum-normal-operators",
+   "thm:weyl-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSelfAdjoint.mul_norm_le_norm_smul_sub_of_mem_range_spectralPVM_proj",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
+  "kind": "theorem",
+  "line": 662,
+  "labels": [
+   "prop:spectral-measure-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsSelfAdjoint.neg_inner_resolvent_apply_eq_resolventTransform",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
@@ -287754,6 +287882,19 @@
   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Gap.lean",
   "kind": "theorem",
   "line": 82,
+  "labels": [
+   "prop:spectral-measure-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSelfAdjoint.norm_spectralCut_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Bounded.lean",
+  "kind": "theorem",
+  "line": 126,
   "labels": [
    "prop:spectral-measure-spectrum"
   ],
@@ -287795,6 +287936,19 @@
   "line": 690,
   "labels": [
    "thm:self-adjointness-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSelfAdjoint.smul_sub_surjective_of_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+  "kind": "theorem",
+  "line": 660,
+  "labels": [
+   "cor:essentially-self-adjoint-real-point"
   ],
   "sha256": null,
   "group": 2,
@@ -291050,6 +291204,7 @@
   "kind": "theorem",
   "line": 479,
   "labels": [
+   "prop:deficiency-indices-constant",
    "thm:self-adjointness-criterion"
   ],
   "sha256": null,
@@ -291070,12 +291225,26 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearPMap.IsFormalAdjoint.adjoint_resolvent_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Resolvent.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:spectrum-of-the-adjoint"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean",
   "kind": "theorem",
   "line": 200,
   "labels": [
+   "prop:essentially-self-adjoint",
    "thm:self-adjointness-criterion"
   ],
   "sha256": null,
@@ -291096,13 +291265,26 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_smul_sub",
+  "decl": "LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_add_smul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
   "kind": "theorem",
-  "line": 829,
+  "line": 847,
   "labels": [
    "cor:essentially-self-adjoint-real-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.IsFormalAdjoint.mem_resolventSet_iff_forall_adjoint_apply_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:spectrum-symmetric-operators"
   ],
   "sha256": null,
   "group": 2,
@@ -291168,6 +291350,32 @@
   "line": 72,
   "labels": [
    "def:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.IsResolventAt.norm_le_norm_mul_norm_smul_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Resolvent/LowerBound.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "thm:weyl-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.adjoint_adjoint",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SubmoduleAdjoint.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:double-adjoint"
   ],
   "sha256": null,
   "group": 2,
@@ -291278,11 +291486,37 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearPMap.cayley_neg_I_smul_sub_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:cayley-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearPMap.conj_mem_pointSpectrum_adjoint_iff_not_denseRange",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SpectrumParts.lean",
   "kind": "theorem",
   "line": 45,
+  "labels": [
+   "prop:spectrum-of-the-adjoint"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.conj_mem_pointSpectrum_adjoint_of_mem_residualSpectrum",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SpectrumParts.lean",
+  "kind": "theorem",
+  "line": 53,
   "labels": [
    "prop:spectrum-of-the-adjoint"
   ],
@@ -291460,6 +291694,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearPMap.hasCompactResolvent_iff_forall_isCompactOperator_resolvent",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Compact.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:self-adjoint-compact-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearPMap.hasSum_resolvent",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/Resolvent/NeumannSeries.lean",
@@ -291585,7 +291832,20 @@
   "kind": "theorem",
   "line": 222,
   "labels": [
-   "thm:self-adjointness-criterion"
+   "thm:cayley-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.isSelfAdjoint_perturb_bounded",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Constructions.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:weyl-criterion"
   ],
   "sha256": null,
   "group": 2,
@@ -291624,7 +291884,21 @@
   "kind": "theorem",
   "line": 579,
   "labels": [
-   "def:deficiency-indices"
+   "def:deficiency-indices",
+   "thm:self-adjointness-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.mem_graph_iff_exists_cayley",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:cayley-transform"
   ],
   "sha256": null,
   "group": 2,
@@ -291651,6 +291925,19 @@
   "line": 114,
   "labels": [
    "prop:bounded-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.not_hasEigenvalue_cayley_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:cayley-transform"
   ],
   "sha256": null,
   "group": 2,
@@ -291774,6 +292061,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearPMap.spectralPVM_proj_apply_of_apply_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Eigenbasis.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "ex:spectral-measure-multiplication",
+   "prop:spectral-measure-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearPMap.spectrum",
   "source": "tauceti",
   "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
@@ -291781,6 +292082,19 @@
   "line": 152,
   "labels": [
    "def:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.sub_mul_norm_le_norm_smul_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+  "kind": "theorem",
+  "line": 392,
+  "labels": [
+   "cor:essentially-self-adjoint-real-point"
   ],
   "sha256": null,
   "group": 2,
@@ -296813,6 +297127,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Lp.isClosed_maximalMultiplication",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Basic.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "ex:parts-spectrum-multiplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.isSelfAdjoint_maximalMultiplication",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Basic.lean",
+  "kind": "theorem",
+  "line": 792,
+  "labels": [
+   "ex:spectral-measure-multiplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.ker_smulSub_maximalMultiplication_eq_bot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Basic.lean",
+  "kind": "theorem",
+  "line": 552,
+  "labels": [
+   "ex:parts-spectrum-multiplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Lp.leftInverse_compMeasurePreserving",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean",
@@ -297420,6 +297773,19 @@
   "line": 60,
   "labels": [
    "thm:maximal-inequalities-continuous-time"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.TendstoInMeasure.continuous_comp",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/ConvergenceInMeasure.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "prop:superposition-measurable"
   ],
   "sha256": null,
   "group": 2,
@@ -302489,7 +302855,8 @@
   "kind": "theorem",
   "line": 86,
   "labels": [
-   "thm:convex-weakly-lsc"
+   "thm:convex-weakly-lsc",
+   "thm:integral-functionals-convexity"
   ],
   "sha256": null,
   "group": 2,
@@ -310780,6 +311147,45 @@
   "line": 270,
   "labels": [
    "def:sigma-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Contour.Cycle.integral_circleCycle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Contour/Cycle/Circle.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:holomorphic-calculus-contours"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Contour.Cycle.windingNumber_circleCycle_eq_one_of_dist_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Contour/Cycle/Circle.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:holomorphic-calculus-contours"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Contour.Cycle.windingNumber_circleCycle_eq_zero_of_lt_dist",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Contour/Cycle/Circle.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:holomorphic-calculus-contours"
   ],
   "sha256": null,
   "group": 2,
@@ -326879,6 +327285,7 @@
   "kind": "theorem",
   "line": 405,
   "labels": [
+   "cor:energy-functional-semilinear",
    "thm:mixed-dirichlet-principle"
   ],
   "sha256": null,
@@ -328301,6 +328708,19 @@
   "line": 386,
   "labels": [
    "thm:mixed-dirichlet-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.isMinOn_w1pVanishingOn_iff_forall_energyFormH1_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "cor:energy-functional-semilinear"
   ],
   "sha256": null,
   "group": 2,
@@ -331016,7 +331436,8 @@
   "kind": "theorem",
   "line": 535,
   "labels": [
-   "def:projection-valued-measure"
+   "def:projection-valued-measure",
+   "def:spectral-measure-line"
   ],
   "sha256": null,
   "group": 2,
@@ -331167,6 +331588,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ProjValMeasure.spectralIntegral_apply_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "thm:spectral-integral-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ProjValMeasure.spectralIntegral_apply_mem_spectralIntegral_domain_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral/Mul.lean",
@@ -331193,6 +331627,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ProjValMeasure.spectralIntegral_coe_boundedBorelFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+  "kind": "theorem",
+  "line": 518,
+  "labels": [
+   "prop:spectral-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ProjValMeasure.tendsto_integral_apply_filter_of_dominated_convergence",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/DominatedConvergence.lean",
@@ -331201,6 +331648,19 @@
   "labels": [
    "thm:borel-functional-calculus",
    "thm:spectral-integral-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ProjValMeasure.tendsto_integral_truncate_spectralIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:spectral-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -338955,6 +339415,7 @@
   "kind": "theorem",
   "line": 151,
   "labels": [
+   "thm:superposition-sobolev",
    "thm:truncation-continuous"
   ],
   "sha256": null,
@@ -340481,6 +340942,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p0.continuous_posPartAbove",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/Truncation.lean",
+  "kind": "theorem",
+  "line": 519,
+  "labels": [
+   "thm:superposition-sobolev"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p0.exists_holderWith_morreyEmbedding",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean",
@@ -341847,6 +342321,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Yamabe.exists_subcriticalYamabeQuotient_eq_sInf_and_energyForm_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Yamabe/Subcritical.lean",
+  "kind": "theorem",
+  "line": 669,
+  "labels": [
+   "cor:energy-functional-semilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.abs_logNorm_sub_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
@@ -342010,6 +342497,19 @@
   "line": 123,
   "labels": [
    "thm:pettis-measurability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.aeval_jordanBlock",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "ex:holomorphic-calculus-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -343081,6 +343581,19 @@
   "line": 122,
   "labels": [
    "prop:potential-sphere-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.circleIntegral_pow_smul_resolvent",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Cycle.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "prop:holomorphic-calculus-contours"
   ],
   "sha256": null,
   "group": 2,
@@ -349544,6 +350057,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.holomorphicCalculusOn_eq_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "def:holomorphic-functional-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.holomorphicCalculusOn_polynomial",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
@@ -349597,6 +350123,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.holomorphicCalculus_ofFun_inv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
+  "kind": "theorem",
+  "line": 473,
+  "labels": [
+   "thm:holomorphic-spectral-mapping"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.holomorphicCalculus_ofScalarsSum",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/PowerSeries.lean",
@@ -349617,6 +350156,32 @@
   "line": 68,
   "labels": [
    "thm:holomorphic-spectral-mapping"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.holomorphicGerms",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Germ/Algebra.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:holomorphic-germs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.holomorphicGerms.indicator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Germ/Idempotent.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "def:holomorphic-germs"
   ],
   "sha256": null,
   "group": 2,
@@ -352391,6 +352956,19 @@
   "line": 184,
   "labels": [
    "thm:eigenvalues-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isUnit_holomorphicCalculusOn_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:holomorphic-functional-calculus"
   ],
   "sha256": null,
   "group": 2,
@@ -358525,6 +359103,19 @@
   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean",
   "kind": "theorem",
   "line": 75,
+  "labels": [
+   "thm:holomorphic-spectral-mapping"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.spectrum_holomorphicCalculus_ofFun",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean",
+  "kind": "theorem",
+  "line": 80,
   "labels": [
    "thm:holomorphic-spectral-mapping"
   ],

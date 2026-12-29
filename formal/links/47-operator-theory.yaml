@@ -2622,13 +2622,21 @@ def:approximate-point-spectrum:
     source: tauceti
     match: partial
     note: >-
-      Only for bounded operators, and as the set of the λ for which λ - T is not
-      bounded below, the second condition of
-      Proposition~\ref{prop:decomposition-of-the-spectrum}(2). A compression
-      spectrum was not found.
+      Item (1) for bounded operators on a real or complex normed space, with the
+      same sequences of unit vectors. The compression spectrum of item (2) was
+      not found.
     checked: 2026-12-29
 
 prop:decomposition-of-the-spectrum:
+  - decl: [Module.End.hasEigenvalue_iff_mem_spectrum,
+      ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective]
+    match: partial
+    note: >-
+      The first one is part (4), for a vector space of finite dimension over any
+      field. The second one, applied to λ - T for a bounded operator T, says that
+      an injective operator between Banach spaces has a closed range if and only
+      if it is bounded below, which is a part of (2).
+    checked: 2026-12-29
   - decl: [LinearPMap.IsClosed.spectrum_eq_union,
       LinearPMap.disjoint_pointSpectrum_continuousSpectrum,
       LinearPMap.disjoint_pointSpectrum_residualSpectrum,
@@ -2645,8 +2653,9 @@ prop:decomposition-of-the-spectrum:
     source: tauceti
     match: partial
     note: >-
-      For bounded operators: part of (2), and the inclusions of the point
-      spectrum in the approximate point spectrum and of this set in the spectrum.
+      For bounded operators: the equivalence of the first two conditions of (2),
+      and the inclusions of the point spectrum in the approximate point spectrum
+      and of this set in the spectrum.
     checked: 2026-12-29
 
 thm:boundary-of-the-spectrum:
@@ -2660,18 +2669,28 @@ thm:boundary-of-the-spectrum:
     checked: 2026-12-29
 
 prop:spectrum-of-the-adjoint:
+  - decl: spectrum.map_star
+    match: partial
+    note: >-
+      The formula for σ(T*) in part (2), for bounded operators.
+    checked: 2026-12-29
   - decl: ContinuousLinearMap.spectrum_precomp
     source: tauceti
     match: partial
     note: >-
       The equality σ(T') = σ(T) of part (1), for bounded operators.
     checked: 2026-12-29
-  - decl: LinearPMap.conj_mem_pointSpectrum_adjoint_iff_not_denseRange
+  - decl: [LinearPMap.conj_mem_pointSpectrum_adjoint_iff_not_denseRange,
+      LinearPMap.conj_mem_pointSpectrum_adjoint_of_mem_residualSpectrum,
+      LinearPMap.IsFormalAdjoint.adjoint_resolvent_eq]
     source: tauceti
     match: partial
     note: >-
-      The description of the eigenvalues of T* in part (2): the conjugate of λ is
-      an eigenvalue of T* if and only if the range of λ - T is not dense.
+      From part (2), for densely defined operators: the conjugate of λ is an
+      eigenvalue of T* if and only if the range of λ - T is not dense, and this is
+      so for λ in the residual spectrum. The last one is the formula for the
+      resolvent of T*, if λ belongs to ρ(T) and its conjugate to ρ(T*). The
+      equality of the spectra was not found for unbounded operators.
     checked: 2026-12-29
 
 prop:spectrum-normal-operators:
@@ -2684,23 +2703,27 @@ prop:spectrum-normal-operators:
     checked: 2026-12-29
   - decl: [IsSelfAdjoint.residualSpectrum_eq_empty,
       IsSelfAdjoint.spectrum_eq_union,
-      IsSelfAdjoint.spectrum_subset_im_eq_zero]
+      IsSelfAdjoint.spectrum_subset_im_eq_zero,
+      IsSelfAdjoint.mem_resolventSet_of_norm_le]
     source: tauceti
     match: partial
     note: >-
-      For a densely defined self-adjoint operator, bounded or not: the spectrum
-      is real, and it is the union of the point spectrum and the continuous
-      spectrum.
+      For a self-adjoint operator, bounded or not: the spectrum is real, it is the
+      union of the point spectrum and the continuous spectrum, and it does not
+      contain a number λ for which λ - T is bounded below.
     checked: 2026-12-29
 
 thm:polynomials-parts-spectrum:
-  - decl: [spectrum.map_polynomial_aeval_of_nonempty,
-      Module.End.aeval_apply_of_hasEigenvector]
+  - decl: Module.End.aeval_apply_of_hasEigenvector
+    match: partial
+    note: >-
+      An eigenvector of T for λ satisfies p(T)x = p(λ)x. This is the inclusion of
+      p(σ_p(T)) in σ_p(p(T)) in (1). The other claims were not found.
+    checked: 2026-12-29
+  - decl: spectrum.map_polynomial_aeval_of_nonempty
     match: related
     note: >-
-      The spectral mapping theorem for polynomials and the whole spectrum, and
-      the inclusion of p(σ_p(T)) in σ_p(p(T)) in the form of an equation for
-      eigenvectors. The theorem for the parts of the spectrum was not found.
+      The spectral mapping theorem for polynomials and the whole spectrum.
     checked: 2026-12-29
 
 ex:parts-spectrum-shifts:
@@ -2714,41 +2737,57 @@ ex:parts-spectrum-shifts:
     checked: 2026-12-29
 
 ex:parts-spectrum-multiplication:
-  - decl: [MeasureTheory.Lp.spectrum_maximalMultiplication,
-      MeasureTheory.Lp.mem_resolventSet_maximalMultiplication_iff]
+  - decl: [MeasureTheory.Lp.isClosed_maximalMultiplication,
+      MeasureTheory.Lp.spectrum_maximalMultiplication,
+      MeasureTheory.Lp.mem_resolventSet_maximalMultiplication_iff,
+      MeasureTheory.Lp.ker_smulSub_maximalMultiplication_eq_bot_iff]
     source: tauceti
     match: partial
     note: >-
-      The spectrum of the multiplication operator with its maximal domain is the
-      essential range, for a σ-finite measure and 1 ≤ p ≤ ∞. The parts of the
-      spectrum were not found.
+      The multiplication operator with its maximal domain is closed, its spectrum
+      is the essential range, and z is an eigenvalue if and only if {f = z} has
+      positive measure, for 1 ≤ p ≤ ∞ and, except for the first claim, a σ-finite
+      measure. The approximate point spectrum in (1) and item (3) were not found.
     checked: 2026-12-29
 
 # 19-holomorphic-functional-calculus
 
 def:holomorphic-functional-calculus:
-  - decl: [TauCeti.holomorphicCalculusOn, TauCeti.holomorphicCalculus,
-      TauCeti.holomorphicCalculus_ofFun_eq_integral]
+  - decl: [TauCeti.holomorphicCalculusOn, TauCeti.holomorphicCalculusOn_eq_integral,
+      TauCeti.holomorphicCalculus, TauCeti.holomorphicCalculus_ofFun_eq_integral]
     source: tauceti
     match: definition
     note: >-
-      A homomorphism on the algebra of germs of holomorphic functions at the
-      spectrum. The theorem gives it as the integral over any cycle that has the
-      winding number 1 around the points of the spectrum and is null-homologous
-      in the open set.
+      A homomorphism on the algebra of the holomorphic functions on an open set that
+      contains the spectrum, and one on the algebra of germs at the spectrum. The
+      two theorems give them as the integral over any cycle that has the winding
+      number 1 around the points of the spectrum and is null-homologous in the open
+      set. The page takes a contour made of dyadic squares.
     checked: 2026-12-29
 
 thm:holomorphic-functional-calculus:
   - decl: [TauCeti.holomorphicCalculusOn,
       TauCeti.holomorphicCalculusOn_polynomial,
       TauCeti.holomorphicCalculusOn_div_polynomial,
+      TauCeti.isUnit_holomorphicCalculusOn_iff,
       TauCeti.continuous_holomorphicCalculusOn]
     source: tauceti
     match: same
     note: >-
-      The first declaration is a homomorphism of complex algebras by its type.
-      Continuity is stated for the compact-open topology, which is the topology
-      of uniform convergence on compact sets.
+      The first declaration is a homomorphism of complex algebras by its type. The
+      inverse of q(a) is written with Ring.inverse, and q(a) is invertible by the fourth
+      declaration. Continuity is stated for the compact-open topology, which is the
+      topology of uniform convergence on compact sets.
+    checked: 2026-12-29
+
+def:holomorphic-germs:
+  - decl: [TauCeti.holomorphicGerms, TauCeti.holomorphicGerms.indicator]
+    source: tauceti
+    match: definition
+    note: >-
+      The algebra of the germs at any set of complex numbers, not only at a compact
+      one. The second declaration is the germ that is 1 near an open and closed part
+      of the set and 0 near the rest.
     checked: 2026-12-29
 
 thm:holomorphic-calculus-uniqueness:
@@ -2761,23 +2800,32 @@ thm:holomorphic-calculus-uniqueness:
     checked: 2026-12-29
 
 prop:holomorphic-calculus-contours:
-  - decl: TauCeti.holomorphicCalculus_ofFun_eq_integral
+  - decl: [TauCeti.holomorphicCalculus_ofFun_eq_integral,
+      TauCeti.Contour.Cycle.integral_circleCycle,
+      TauCeti.Contour.Cycle.windingNumber_circleCycle_eq_one_of_dist_lt,
+      TauCeti.Contour.Cycle.windingNumber_circleCycle_eq_zero_of_lt_dist,
+      TauCeti.circleIntegral_pow_smul_resolvent]
     source: tauceti
-    match: related
+    match: partial
     note: >-
-      The integral over a cycle that has the winding number 1 around all points
-      of the spectrum. Part (1) and circles around a part of the spectrum were
-      not found in this form.
+      The last claim of (2), for a circle with the whole spectrum inside: the first
+      declaration has the integral over any cycle that is null-homologous in the
+      open set and has the winding number 1 around the points of the spectrum, and
+      the next three show that the circle is such a cycle. The last one is the
+      formula for powers and a circle around 0. Part (1) and circles around a part
+      of the spectrum were not found.
     checked: 2026-12-29
 
 thm:holomorphic-spectral-mapping:
   - decl: [TauCeti.isUnit_holomorphicCalculus_iff,
+      TauCeti.holomorphicCalculus_ofFun_inv,
       TauCeti.holomorphicCalculus_ringInverse,
+      TauCeti.spectrum_holomorphicCalculus_ofFun,
       TauCeti.spectrum_holomorphicCalculus]
     source: tauceti
     match: partial
     note: >-
-      Parts (1) and (2).
+      Parts (1) and (2), for functions and for germs. Part (3) was not found.
     checked: 2026-12-29
 
 thm:holomorphic-calculus-composition:
@@ -2809,6 +2857,14 @@ prop:holomorphic-calculus-homomorphisms:
     checked: 2026-12-29
 
 cor:holomorphic-logarithms:
+  - decl: [CFC.exp_log, CFC.log_exp, CFC.nnrpow_inv_eq]
+    match: partial
+    note: >-
+      Part (2) for a strictly positive element a of a C*-algebra, with the
+      continuous functional calculus: exp(log a) = a, a self-adjoint b is the
+      logarithm of exp(b), and a has exactly one positive n-th root. The uniqueness
+      is only that among self-adjoint and among positive elements.
+    checked: 2026-12-29
   - decl: NormedSpace.exp_log_of_norm_sub_one_lt_one
     source: tauceti
     match: related
@@ -2853,36 +2909,58 @@ prop:isolated-spectral-points:
       The spectral radius in (1), and a characterisation of the idempotent of an
       isolated point.
     checked: 2026-12-29
-  - decl: IsCompactOperator.exists_forall_range_rieszIdempotent_eq_ker_pow
+  - decl: [IsCompactOperator.isClopen_setOf_coe_eq,
+      IsCompactOperator.exists_forall_range_rieszIdempotent_eq_ker_pow,
+      IsCompactOperator.finiteDimensional_genEigenspace_nat]
     source: tauceti
     match: partial
     note: >-
-      For a compact operator and μ ≠ 0 the range of the idempotent is the kernel
-      of a power of T - μ, and its kernel is the range of this power.
+      Part (4): a point μ ≠ 0 of the spectrum of a compact operator T is isolated,
+      the range of its idempotent is the kernel of a power of T - μ, and these
+      kernels have finite dimension. The kernel of the idempotent is the range of
+      this power.
+    checked: 2026-12-29
+
+ex:holomorphic-calculus-matrices:
+  - decl: TauCeti.aeval_jordanBlock
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for a Jordan block, of any order and over any field of
+      characteristic 0, if f is a polynomial.
     checked: 2026-12-29
 
 # 20-unbounded-spectral-theorem
 
 thm:self-adjointness-criterion:
-  - decl: [LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot,
-      LinearPMap.IsFormalAdjoint.adjoint_eq_of_smul_sub_surjective,
-      LinearPMap.isSelfAdjoint_of_surjective_addSub,
+  - decl: IsSelfAdjoint.isClosed
+    match: partial
+    note: >-
+      A self-adjoint operator is closed, which is the first claim in (b). Together
+      with the declarations of Tau Ceti this is the whole theorem.
+    checked: 2026-12-29
+  - decl: [LinearPMap.IsFormalAdjoint.abs_im_mul_norm_le_norm_smul_sub,
+      LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot,
+      LinearPMap.mem_deficiencySubspace_iff_adjoint,
       IsSelfAdjoint.smul_sub_bijective,
-      LinearPMap.IsFormalAdjoint.abs_im_mul_norm_le_norm_smul_sub]
+      LinearPMap.IsFormalAdjoint.adjoint_eq_of_smul_sub_surjective]
     source: tauceti
     match: partial
     note: >-
-      The inequality, the equivalence of (a) and (c), and that of (a) and (b) for closed
-      operators, in terms of deficiency subspaces.
+      The inequality; the equivalence of (a) and (b) for a closed operator, by
+      means of deficiency subspaces, which are the kernels in (b) by the third
+      declaration; and the equivalence of (a) and (c).
     checked: 2026-12-29
 
 def:spectral-measure-line:
-  - decl: TauCeti.ProjValMeasure
+  - decl: [TauCeti.ProjValMeasure,
+      TauCeti.ProjValMeasure.hasSum_proj_of_pairwise_disjoint]
     source: tauceti
-    match: general
+    match: definition
     note: >-
-      Projection-valued measures on any measurable space, given by their projections, which
-      are strongly countably additive.
+      Projection-valued measures on any measurable space. The measures of the vectors x are
+      a part of the data, and the strong countable additivity in (2) is the second
+      declaration.
     checked: 2026-12-29
 
 prop:spectral-integrals:
@@ -2891,13 +2969,16 @@ prop:spectral-integrals:
       TauCeti.ProjValMeasure.norm_sq_spectralIntegral_apply,
       TauCeti.ProjValMeasure.inner_spectralIntegral_apply,
       TauCeti.ProjValMeasure.existsUnique_spectralIntegral,
-      TauCeti.ProjValMeasure.integral_ofSimpleFunc]
+      TauCeti.ProjValMeasure.integral_ofSimpleFunc,
+      TauCeti.ProjValMeasure.spectralIntegral_coe_boundedBorelFunction,
+      TauCeti.ProjValMeasure.tendsto_integral_truncate_spectralIntegral]
     source: tauceti
     match: partial
     note: >-
-      The integral, its domain, and the formulas of (2), on any measurable space. The
-      integral is the limit of the integrals of truncated functions, not a multiplication
-      operator, and there is nothing on (1).
+      The integral, its domain, the norm and the inner products in (2), and the integral of
+      a simple function, on any measurable space. The integral is the limit of the integrals
+      of the truncated functions, not a multiplication operator. The convergence for other
+      sequences and part (1) were not found.
     checked: 2026-12-29
 
 thm:spectral-integral-rules:
@@ -2910,12 +2991,16 @@ thm:spectral-integral-rules:
       TauCeti.ProjValMeasure.tendsto_integral_apply_filter_of_dominated_convergence,
       TauCeti.ProjValMeasure.add_le_spectralIntegral_add,
       TauCeti.ProjValMeasure.spectralIntegral_apply_mem_spectralIntegral_domain_iff,
-      TauCeti.ProjValMeasure.spectralIntegral_apply_spectralIntegral_apply]
+      TauCeti.ProjValMeasure.spectralIntegral_apply_spectralIntegral_apply,
+      TauCeti.ProjValMeasure.spectralIntegral_apply_eq_zero_iff]
     source: tauceti
     match: partial
     note: >-
-      Parts (1) and (2), and the sum and the product of (3). The spectrum of the integral
-      of an unbounded function, part (4), is not there.
+      Parts (1) and (2), the inclusion for the sum and the product with its domain in
+      (3), and the kernel in (4): the last declaration says that the integral of f
+      maps x to 0 if and only if f = 0 almost everywhere for the measure of x, and it
+      is applied to λ - f. The spectrum in (4) was not found, and the equality for the
+      sum with a bounded function is not stated separately.
     checked: 2026-12-29
 
 thm:unbounded-spectral-theorem:
@@ -2932,26 +3017,37 @@ thm:unbounded-spectral-theorem:
     checked: 2026-12-29
 
 thm:unbounded-functional-calculus:
-  - decl: [IsSelfAdjoint.inner_resolvent_apply_eq_integral,
+  - decl: [IsSelfAdjoint.integral_spectralPVM_eq_resolvent,
       IsSelfAdjoint.spectralPVM_toPMap_top,
       IsSelfAdjoint.intertwines_iff_forall_commute_spectralPVM_proj]
     source: tauceti
     match: partial
     note: >-
-      The resolvents in (1), the case of a bounded operator in (2), and the equivalence in (3).
+      The resolvents in (1), the spectral measure of a bounded operator in (2), and the
+      equivalence in (3). The powers and the exponentials in (1), the inclusion for f(A)
+      in (3), and the square root in (4) were not found.
     checked: 2026-12-29
 
 prop:spectral-measure-spectrum:
   - decl: [IsSelfAdjoint.spectralPVM_proj_eq_zero_of_forall_mem_resolventSet,
       IsSelfAdjoint.realSpectrum_nonempty,
+      IsSelfAdjoint.mul_norm_le_norm_smul_sub_of_mem_range_spectralPVM_proj,
+      IsSelfAdjoint.mem_resolventSet_of_norm_le,
+      LinearPMap.spectralPVM_proj_apply_of_apply_eq_smul,
+      IsSelfAdjoint.mem_graph_spectralCut,
+      IsSelfAdjoint.norm_spectralCut_le,
       IsSelfAdjoint.norm_resolvent_le_of_spectrum_gap,
-      IsSelfAdjoint.isGLB_spectralBottom]
+      IsSelfAdjoint.isGLB_spectralBottom,
+      IsSelfAdjoint.bddBelow_realSpectrum_iff]
     source: tauceti
     match: partial
     note: >-
-      The spectral measure vanishes outside the spectrum, which is not empty; an upper bound
-      for the norm of the resolvent at a point in a gap of the spectrum; part (5) for
-      operators that are bounded below.
+      Part (1) without its last claim: if E((λ - δ, λ + δ)) = 0, then λ - A is bounded
+      below by δ, so λ is in the resolvent set. The range of E({λ}) in (2), where the
+      operators of the sixth and seventh declarations are taken for the set {λ} and r = 0.
+      An upper bound for the norm of the resolvent at a real point in a gap of the
+      spectrum. Part (5), with the case -∞ in the last declaration. The other claims were
+      not found.
     checked: 2026-12-29
 
 prop:bounded-transform:
@@ -2964,7 +3060,7 @@ prop:bounded-transform:
     match: partial
     note: >-
       Item (1), where the transform is defined as the integral of b with respect to the
-      spectral measure. The other items are not there.
+      spectral measure. The other items were not found.
     checked: 2026-12-29
 
 prop:stone-formula:
@@ -2980,24 +3076,38 @@ prop:stone-formula:
     checked: 2026-12-29
 
 thm:weyl-criterion:
+  - decl: [IsSelfAdjoint.mem_resolventSet_of_norm_le,
+      LinearPMap.IsResolventAt.norm_le_norm_mul_norm_smul_sub,
+      LinearPMap.isSelfAdjoint_perturb_bounded]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), in the form that λ is in the resolvent set if and only if λ - A is bounded
+      below, and the first claim of (3), for every bounded self-adjoint K. The essential
+      spectrum was not found.
+    checked: 2026-12-29
   - decl: [IsSelfAdjoint.add_of_isRelativelyCompact,
       IsSelfAdjoint.isCompactOperator_resolvent_add_sub_of_isRelativelyCompact]
     source: tauceti
     match: related
     note: >-
-      The sum of a self-adjoint and a relatively compact symmetric operator is self-adjoint,
-      which contains the first claim of (3), and the difference of the resolvents is
-      compact. The essential spectrum is not there.
+      The sum of a self-adjoint and a relatively compact symmetric operator is
+      self-adjoint, and the difference of the resolvents is compact.
     checked: 2026-12-29
 
 prop:self-adjoint-compact-resolvent:
-  - decl: [IsSelfAdjoint.hasCompactResolvent_iff_isCompactOperator_resolvent,
-      IsSelfAdjoint.exists_hilbertBasis_forall_apply_eq_smul_of_hasCompactResolvent]
+  - decl: [LinearPMap.hasCompactResolvent_iff_forall_isCompactOperator_resolvent,
+      IsSelfAdjoint.exists_hilbertBasis_forall_apply_eq_smul_of_hasCompactResolvent,
+      IsSelfAdjoint.eq_diagonalPMap,
+      HilbertBasis.hasCompactResolvent_diagonalPMap_iff]
     source: tauceti
     match: partial
     note: >-
-      Compactness of the resolvent at one point does not depend on the point, and it gives an
-      orthonormal basis of eigenvectors.
+      The equivalence of (a), (b), and (d): compactness at one point gives compactness at
+      all points of the resolvent set and an orthonormal basis of eigenvectors; an operator
+      with such a basis is the diagonal operator of its eigenvalues; and this one has a
+      compact resolvent if and only if {j : |λⱼ| ≤ r} is finite for every r. Condition (c)
+      was not found.
     checked: 2026-12-29
 
 thm:min-max-unbounded:
@@ -3013,46 +3123,67 @@ thm:min-max-unbounded:
     checked: 2026-12-29
 
 ex:spectral-measure-multiplication:
-  - decl: [HilbertBasis.diagonalPMap,
+  - decl: [MeasureTheory.Lp.isSelfAdjoint_maximalMultiplication,
+      HilbertBasis.diagonalPMap,
       HilbertBasis.isSelfAdjoint_diagonalPMap,
-      HilbertBasis.mem_resolventSet_diagonalPMap_iff]
+      HilbertBasis.spectrum_diagonalPMap,
+      LinearPMap.spectralPVM_proj_apply_of_apply_eq_smul]
     source: tauceti
     match: partial
     note: >-
-      Diagonal operators for any orthonormal basis: they are self-adjoint if the numbers are
-      real, and the points of the resolvent set are those with a positive distance to the
-      diagonal entries.
+      Multiplication by a real function on L² is self-adjoint, for any measure. For
+      diagonal operators, with respect to any orthonormal basis: they are self-adjoint if
+      the numbers are real, the spectrum is the closure of the set of these numbers, and
+      E(B) maps the basis vector for aₙ to itself or to 0, as aₙ lies in B or not. The
+      spectral measure of a general multiplication operator and the essential spectrum were
+      not found.
     checked: 2026-12-29
 
 # 21-self-adjoint-extensions
 
 thm:double-adjoint:
+  - decl: LinearPMap.adjoint_isClosed
+    match: partial
+    note: >-
+      The adjoint of a densely defined operator is closed, which is used for the second
+      claim of (2). Together with the declarations of Tau Ceti this is the whole theorem.
+    checked: 2026-12-29
   - decl: [LinearPMap.dense_adjoint_domain,
       LinearPMap.isClosable_of_dense_adjoint_domain,
-      LinearPMap.adjoint_adjoint_eq_closure]
+      LinearPMap.adjoint_adjoint_eq_closure,
+      LinearPMap.adjoint_adjoint]
     source: tauceti
     match: partial
     note: >-
-      Part (1) and the first claim of (2).
+      Part (1) and the first claim of (2). The last declaration, for the closed operator T*,
+      gives the second claim of (2).
     checked: 2026-12-29
 
 def:essentially-self-adjoint:
   - decl: LinearPMap.HasCore
     match: partial
     note: >-
-      Cores of partially defined operators. Self-adjoint extensions and essentially
-      self-adjoint operators have no names of their own.
+      Cores of partially defined operators. For an operator that is not closable the closure
+      is the operator itself by convention, which does not matter for the closed operators
+      of the page. Self-adjoint extensions and essentially self-adjoint operators have no
+      names of their own.
     checked: 2026-12-29
 
 prop:essentially-self-adjoint:
+  - decl: LinearPMap.IsFormalAdjoint.le_adjoint
+    match: partial
+    note: >-
+      The inclusion S ⊆ S* for a symmetric operator S, in (1).
+    checked: 2026-12-29
   - decl: [LinearPMap.eq_of_le_of_isFormalAdjoint,
       LinearPMap.adjoint_anti,
-      LinearPMap.deficiencySubspace_eq_bot_iff_denseRange]
+      LinearPMap.deficiencySubspace_eq_bot_iff_denseRange,
+      LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot]
     source: tauceti
     match: partial
     note: >-
-      Part (2), the step from T ⊆ S to S* ⊆ T* in (1), and the equivalence of (c) and (d)
-      in (3).
+      Part (2), the step from T ⊆ S to S* ⊆ T* in (1), the equivalence of (c) and (d) in
+      (3), and that of (a) and (c) for a closed operator T.
     checked: 2026-12-29
 
 def:deficiency-indices:
@@ -3066,44 +3197,60 @@ def:deficiency-indices:
     checked: 2026-12-29
 
 prop:deficiency-indices-constant:
-  - decl: [LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_pos,
+  - decl: [LinearPMap.IsFormalAdjoint.abs_im_mul_norm_le_norm_smul_sub,
+      LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_pos,
       LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_neg]
     source: tauceti
     match: partial
     note: >-
-      Part (2), as the existence of isometric isomorphisms between the deficiency subspaces
-      at two points of the same half-plane.
+      The set π(T) contains the numbers that are not real, and part (2), as the existence of
+      isometric isomorphisms between the deficiency subspaces at two points of the same
+      half-plane. Real points of π(T), and so part (3), were not found.
     checked: 2026-12-29
 
 cor:essentially-self-adjoint-real-point:
   - decl: [LinearPMap.denseRange_smul_sub_iff,
-      LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_smul_sub]
+      LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_add_smul,
+      LinearPMap.sub_mul_norm_le_norm_smul_sub,
+      IsSelfAdjoint.smul_sub_surjective_of_norm_le]
     source: tauceti
     match: partial
     note: >-
-      The equivalence of (b) and (c), for every densely defined operator and every number, and
-      the last claim in one direction: a symmetric operator T is self-adjoint if c - T is
-      surjective for one real number c.
+      The equivalence of (b) and (c), for every densely defined operator and every number,
+      and the criterion for T ≥ 0 to be self-adjoint: the second declaration, for c = 1, is
+      one direction, and the last two give the other one. The equivalence of (a) with the
+      other conditions was not found.
     checked: 2026-12-29
 
 thm:spectrum-symmetric-operators:
   - decl: [LinearPMap.IsFormalAdjoint.spectrum_alternatives,
+      LinearPMap.IsFormalAdjoint.mem_resolventSet_iff_forall_adjoint_apply_eq_smul,
       LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_spectrum_subset]
     source: tauceti
     match: partial
     note: >-
-      The four alternatives, without the deficiency indices that decide between them, and
-      the last claim.
+      The first declaration has the four possible spectra, without the deficiency indices.
+      The second one says for z = -i and z = i that -i is in the resolvent set if and only
+      if n₊(T) = 0, and i if and only if n₋(T) = 0. Together they give the four cases, which
+      no declaration states in terms of the indices. The third one is the last claim.
     checked: 2026-12-29
 
 thm:cayley-transform:
-  - decl: [LinearPMap.cayley, LinearPMap.IsFormalAdjoint.norm_cayley_apply,
-      IsSelfAdjoint.cayley_mem_unitary]
+  - decl: [LinearPMap.cayley, LinearPMap.cayley_neg_I_smul_sub_apply,
+      LinearPMap.IsFormalAdjoint.norm_cayley_apply,
+      LinearPMap.mem_graph_iff_exists_cayley,
+      LinearPMap.not_hasEigenvalue_cayley_one,
+      IsSelfAdjoint.cayley_mem_unitary,
+      LinearPMap.isSelfAdjoint_of_surjective_addSub]
     source: tauceti
     match: partial
     note: >-
-      The Cayley transform of an operator with -i in the resolvent set. It is isometric for
-      symmetric operators and unitary for self-adjoint operators.
+      For an operator T with -i in the resolvent set: part (1), where the graph of T
+      consists of the pairs (x - Ux, i(x + Ux)) and U is isometric if T is symmetric. From
+      (3): if T is self-adjoint, then U is unitary and 1 is not an eigenvalue of U; and a
+      symmetric operator T is self-adjoint if T + i and T - i are onto. Part (2), the
+      operator T of a given U, and the transform of a symmetric operator without the
+      condition on -i were not found.
     checked: 2026-12-29
 
 thm:friedrichs-extension:
@@ -3117,8 +3264,8 @@ thm:friedrichs-extension:
     note: >-
       The extension is the operator given by the closure of the form ⟨Tx, y⟩. It is
       self-adjoint with the same lower bound, and it is the only self-adjoint extension with
-      domain in the completion for this form. The description as a restriction of T* is not
-      there.
+      domain in the completion for this form. The description as a restriction of T* was
+      not found.
     checked: 2026-12-29
 
 ex:momentum-half-line:
@@ -3137,14 +3284,24 @@ ex:momentum-half-line:
 # 22-superposition-operators
 
 prop:superposition-measurable:
+  - decl: [MeasureTheory.stronglyMeasurable_uncurry_of_continuous_of_stronglyMeasurable,
+      Continuous.deriv_integral]
+    match: partial
+    note: >-
+      A Carathéodory function is measurable on the product, for a second variable in a
+      second countable metrizable space. With the map x ↦ (u(x), x) this gives the first
+      claim of (1). The second declaration is the derivative of F(x, ·) in (3).
+    checked: 2026-12-29
   - decl: [MeasureTheory.StronglyMeasurable.apply_of_forall_of_continuousAt,
-      MeasureTheory.AEStronglyMeasurable.apply_of_forall_of_continuousAt]
+      MeasureTheory.AEStronglyMeasurable.apply_of_forall_of_continuousAt,
+      MeasureTheory.TendstoInMeasure.continuous_comp]
     source: tauceti
     match: partial
     note: >-
       Item (1), for functions of a variable in any topological space with values in a
       pseudometrizable space. The second declaration is the version up to null sets, with
-      continuity only at the points u(x).
+      continuity only at the points u(x). The third one is item (2) for convergence in
+      measure on a finite measure space, for a function f that does not depend on x.
     checked: 2026-12-29
 
 thm:superposition-continuity:
@@ -3170,7 +3327,14 @@ thm:superposition-sobolev:
     source: tauceti
     match: partial
     note: >-
-      Items (1) and (3) for g(0) = 0. The continuity of the map in item (2) is not there.
+      Items (1) and (3) for g(0) = 0. The continuity of the map in item (2) was not found.
+    checked: 2026-12-29
+  - decl: [TauCeti.W1p.continuous_posPartAbove, TauCeti.W1p0.continuous_posPartAbove]
+    source: tauceti
+    match: related
+    note: >-
+      The continuity of u ↦ (u - k)⁺ on both Sobolev spaces, for k ≥ 0. The function
+      t ↦ (t - k)⁺ is Lipschitz and not continuously differentiable.
     checked: 2026-12-29
 
 thm:integral-functionals-lp:
@@ -3179,19 +3343,42 @@ thm:integral-functionals-lp:
     match: partial
     note: >-
       The derivative of the integral of |u|^p in the direction v, for u and v in L^p. This is
-      the formula in (1) for one function f; the Fréchet derivative and its continuity are not
-      there.
+      the formula in (1) for one function f; the Fréchet derivative and its continuity were
+      not found.
     checked: 2026-12-29
 
 thm:integral-functionals-convexity:
-  - decl: [TauCeti.lowerSemicontinuous_lintegral_ofReal_comp_toWeakSpace_symm,
+  - decl: [QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm,
+      TauCeti.lowerSemicontinuous_lintegral_ofReal_comp_toWeakSpace_symm,
       TauCeti.convex_setOf_lintegral_ofReal_comp_Lp_le]
     source: tauceti
     match: partial
     note: >-
-      Item (a) implies item (c), for the positive part of a convex function F that does not
-      depend on x, on functions with values in a normed space and for any measure. The
-      integral may be infinite, and no growth condition is needed.
+      The first declaration gives that (b) implies (c), for any continuous functional. The
+      other two are the step from (a) to (c) for the positive part of a convex function F
+      that does not depend on x, on functions with values in a normed space and for any
+      measure. The integral may be infinite, and no growth condition is needed. The
+      necessity of convexity and item (2) were not found.
+    checked: 2026-12-29
+
+cor:energy-functional-semilinear:
+  - decl: [TauCeti.PDE.isMinOn_w1pVanishingOn_iff_forall_energyFormH1_eq,
+      TauCeti.PDE.existsUnique_w1pVanishingOn_isMinOn_energyFormH1]
+    source: tauceti
+    match: related
+    note: >-
+      The linear equation, where f does not depend on u, for a symmetric form in place of
+      the Laplace operator: the minimisers of the energy are the weak solutions, and there
+      is exactly one if the form is coercive. The functions vanish on a part of the
+      boundary.
+    checked: 2026-12-29
+  - decl: TauCeti.Yamabe.exists_subcriticalYamabeQuotient_eq_sInf_and_energyForm_eq
+    source: tauceti
+    match: related
+    note: >-
+      On a closed Riemannian manifold and for an exponent q below the critical one, the
+      quotient of an energy by the square of the norm in L^q has a minimiser with the norm
+      1, and this is a weak solution of a semilinear equation with the power q - 1.
     checked: 2026-12-29
 
 ex:critical-growth-functional:
@@ -3200,5 +3387,5 @@ ex:critical-growth-functional:
     match: related
     note: >-
       The inclusion of the Sobolev space into L^p is not compact at the critical exponent; the
-      proof uses the same rescaled functions. The functional is not there.
+      proof uses the same rescaled functions. The functional was not found.
     checked: 2026-12-29

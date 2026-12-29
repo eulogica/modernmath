@@ -33303,6 +33303,14 @@
    "start": 400,
    "kind": "theorem"
   },
+  "Continuous.deriv_integral": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+   "line": 665,
+   "end": 667,
+   "start": 662,
+   "kind": "theorem"
+  },
   "Continuous.discrete_of_tendsto_cofinite_cocompact": {
    "file": "Mathlib/Topology/DiscreteSubset.lean",
    "module": "Mathlib.Topology.DiscreteSubset",
@@ -165180,6 +165188,14 @@
    "line": 118,
    "end": 123,
    "start": 116,
+   "kind": "theorem"
+  },
+  "spectrum.map_star": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 285,
+   "end": 287,
+   "start": 285,
    "kind": "theorem"
   },
   "spectrum.mem_iff": {

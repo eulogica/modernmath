@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20649 | 7337 | 0 | 27986 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20651 | 7379 | 0 | 28030 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -992,12 +992,12 @@ group.
 | `CFC.exists_measure_rpow_eq_integral_cfc_rpowIntegrand₁₀` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 644 | `prop:power-integrals-elements` | Mathlib |  |
 | `CFC.exists_pos_algebraMap_le_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 133 | `thm:positive-invertible` | Mathlib |  |
 | `CFC.exp_eq_normedSpace_exp` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 68 | `prop:functional-calculus-power-series` | Mathlib |  |
-| `CFC.exp_log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 170 | `thm:logarithm-exponential` | Mathlib |  |
+| `CFC.exp_log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 170 | `cor:holomorphic-logarithms`, `thm:logarithm-exponential` | Mathlib |  |
 | `CFC.isUnit_rpow_iff` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 544 | `thm:powers-rules` | Mathlib |  |
 | `CFC.isUnit_sqrt_iff_isStrictlyPositive` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 715 | `thm:square-root-of-a-positive-semidefinite-matrix` | Mathlib |  |
 | `CFC.log` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 120 | `def:logarithm-positive` | Mathlib |  |
 | `CFC.log_algebraMap` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 130 | `prop:logarithm-rules` | Mathlib |  |
-| `CFC.log_exp` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 163 | `thm:logarithm-exponential` | Mathlib |  |
+| `CFC.log_exp` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 163 | `cor:holomorphic-logarithms`, `thm:logarithm-exponential` | Mathlib |  |
 | `CFC.log_monotoneOn` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean`, line 80 | `thm:logarithm-operator-monotone` | Mathlib |  |
 | `CFC.log_pow'` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 156 | `prop:logarithm-rules` | Mathlib |  |
 | `CFC.log_smul'` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 143 | `prop:logarithm-rules` | Mathlib |  |
@@ -1008,7 +1008,7 @@ group.
 | `CFC.negPart_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean`, line 143 | `cor:positive-decomposition` | Mathlib |  |
 | `CFC.nnrpow` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 86 | `def:powers-positive` | Mathlib |  |
 | `CFC.nnrpow_add` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 110 | `thm:powers-rules` | Mathlib |  |
-| `CFC.nnrpow_inv_eq` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 168 | `thm:powers-rules` | Mathlib |  |
+| `CFC.nnrpow_inv_eq` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 168 | `cor:holomorphic-logarithms`, `thm:powers-rules` | Mathlib |  |
 | `CFC.nnrpow_nnrpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 147 | `thm:powers-rules` | Mathlib |  |
 | `CFC.norm_abs` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 314 | `prop:absolute-value-cstar-rules` | Mathlib |  |
 | `CFC.norm_nnrpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean`, line 45 | `thm:powers-rules` | Mathlib |  |
@@ -4233,6 +4233,7 @@ group.
 | `Continuous.continuousGeneratedBy` | Mathlib | lemma | `Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean`, line 82 | `prop:generated-continuity` | Mathlib |  |
 | `Continuous.curry_left` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 395 | `prop:product-sections` | Mathlib |  |
 | `Continuous.curry_right` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 401 | `prop:product-sections` | Mathlib |  |
+| `Continuous.deriv_integral` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 665 | `prop:superposition-measurable` | Mathlib |  |
 | `Continuous.discrete_of_tendsto_cofinite_cocompact` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 188 | `prop:closed-discrete-subsets` | Mathlib |  |
 | `Continuous.div'` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Defs.lean`, line 162 | `lem:continuous-real-functions` | Mathlib |  |
 | `Continuous.div₀` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupWithZero.lean`, line 236 | `lem:continuous-real-functions` | Mathlib |  |
@@ -4400,7 +4401,7 @@ group.
 | `ContinuousLinearMap.integrable_comp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 1222 | `prop:bochner-integral-properties` | Mathlib |  |
 | `ContinuousLinearMap.integral_comp_comm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean`, line 74 | `prop:bochner-integral-properties` | Mathlib |  |
 | `ContinuousLinearMap.intervalIntegral_comp_comm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 892 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
-| `ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective` | Mathlib | lemma | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 407 | `prop:closed-range-bounded-below` | Mathlib |  |
+| `ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective` | Mathlib | lemma | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 407 | `prop:closed-range-bounded-below`, `prop:decomposition-of-the-spectrum` | Mathlib |  |
 | `ContinuousLinearMap.isFredholm_tfae` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean`, line 343 | `thm:fredholm-characterisations` | Mathlib |  |
 | `ContinuousLinearMap.isInvertible_iff_isFredholm_and_bijective` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean`, line 435 | `prop:invertible-fredholm` | Mathlib |  |
 | `ContinuousLinearMap.isOpenMap` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 232 | `cor:inverse-mapping`, `thm:open-mapping` | Mathlib |  |
@@ -8609,7 +8610,7 @@ group.
 | `IsSelfAdjoint.exp_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 91 | `prop:functional-calculus-power-series`, `thm:logarithm-exponential` | Mathlib |  |
 | `IsSelfAdjoint.hasEigenvector_of_isMaxOn` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 278 | `ex:inverse-implicit-functions`, `thm:rayleigh-quotient` | Mathlib |  |
 | `IsSelfAdjoint.hasEigenvector_of_isMinOn` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 297 | `thm:rayleigh-quotient` | Mathlib |  |
-| `IsSelfAdjoint.isClosed` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 339 | `prop:self-adjoint-closed` | Mathlib |  |
+| `IsSelfAdjoint.isClosed` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 339 | `prop:self-adjoint-closed`, `thm:self-adjointness-criterion` | Mathlib |  |
 | `IsSelfAdjoint.le_algebraMap_norm_self` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 155 | `cor:spectral-bounds` | Mathlib |  |
 | `IsSelfAdjoint.log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 123 | `prop:logarithm-rules`, `thm:logarithm-exponential` | Mathlib |  |
 | `IsSelfAdjoint.map'` | Mathlib | lemma | `Mathlib/Algebra/Order/Star/Basic.lean`, line 534 | `prop:positive-map-bounded` | Mathlib |  |
@@ -9461,7 +9462,7 @@ group.
 | `LinearPMap.IsClosed` | Mathlib | def | `Mathlib/Topology/Algebra/Module/LinearPMap.lean`, line 59 | `def:closed-operator` | Mathlib |  |
 | `LinearPMap.IsClosed.isClosable` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/LinearPMap.lean`, line 70 | `prop:operator-closure`, `prop:symmetric-operators` | Mathlib |  |
 | `LinearPMap.IsFormalAdjoint` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 72 | `def:formal-adjoint`, `def:unbounded-self-adjoint` | Mathlib |  |
-| `LinearPMap.IsFormalAdjoint.le_adjoint` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 193 | `prop:symmetric-operators`, `prop:unbounded-adjoint` | Mathlib |  |
+| `LinearPMap.IsFormalAdjoint.le_adjoint` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 193 | `prop:essentially-self-adjoint`, `prop:symmetric-operators`, `prop:unbounded-adjoint` | Mathlib |  |
 | `LinearPMap.IsFormalAdjoint.symm` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 78 | `def:formal-adjoint`, `prop:unbounded-adjoint` | Mathlib |  |
 | `LinearPMap.adjoint` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 150 | `def:unbounded-adjoint` | Mathlib |  |
 | `LinearPMap.adjointDomain` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 88 | `def:unbounded-adjoint` | Mathlib |  |
@@ -9469,7 +9470,7 @@ group.
 | `LinearPMap.adjoint_apply_of_dense` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 176 | `def:unbounded-adjoint` | Mathlib |  |
 | `LinearPMap.adjoint_apply_of_not_dense` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 171 | `def:unbounded-adjoint` | Mathlib |  |
 | `LinearPMap.adjoint_graph_eq_graph_adjoint` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 291 | `thm:unbounded-adjoint-closed` | Mathlib |  |
-| `LinearPMap.adjoint_isClosed` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 331 | `prop:symmetric-operators`, `thm:unbounded-adjoint-closed` | Mathlib |  |
+| `LinearPMap.adjoint_isClosed` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 331 | `prop:symmetric-operators`, `thm:double-adjoint`, `thm:unbounded-adjoint-closed` | Mathlib |  |
 | `LinearPMap.adjoint_isFormalAdjoint` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 188 | `def:unbounded-adjoint`, `prop:symmetric-operators`, `prop:unbounded-adjoint` | Mathlib |  |
 | `LinearPMap.closure` | Mathlib | def | `Mathlib/Topology/Algebra/Module/LinearPMap.lean`, line 93 | `def:closed-operator` | Mathlib |  |
 | `LinearPMap.closureHasCore` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/LinearPMap.lean`, line 152 | `prop:closure-core` | Mathlib |  |
@@ -11539,7 +11540,7 @@ group.
 | `MeasureTheory.stoppedProcess` | Mathlib | def | `Mathlib/Probability/Process/Stopping.lean`, line 840 | `def:stopped-process` | Mathlib |  |
 | `MeasureTheory.stoppedValue` | Mathlib | def | `Mathlib/Probability/Process/Stopping.lean`, line 804 | `def:stopped-process` | Mathlib |  |
 | `MeasureTheory.stronglyMeasurable_condExp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 186 | `def:conditional-expectation-random-variable` | Mathlib |  |
-| `MeasureTheory.stronglyMeasurable_uncurry_of_continuous_of_stronglyMeasurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 1330 | `prop:caratheodory-functions` | Mathlib |  |
+| `MeasureTheory.stronglyMeasurable_uncurry_of_continuous_of_stronglyMeasurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 1330 | `prop:caratheodory-functions`, `prop:superposition-measurable` | Mathlib |  |
 | `MeasureTheory.submartingale_nat` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 411 | `prop:rules-for-martingales` | Mathlib |  |
 | `MeasureTheory.submartingale_of_expected_stoppedValue_mono` | Mathlib | theorem | `Mathlib/Probability/Martingale/OptionalStopping.lean`, line 67 | `thm:optional-stopping` | Mathlib |  |
 | `MeasureTheory.sum_addContent_eq_of_sUnion_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/AddContent.lean`, line 191 | `thm:content-extension` | Mathlib |  |
@@ -11985,7 +11986,7 @@ group.
 | `Module.End.genEigenspace_restrict_eq_top` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Triangularizable.lean`, line 235 | `thm:diagonalisable-endomorphisms`, `thm:triangularisable-endomorphisms` | Mathlib |  |
 | `Module.End.hasEigenvalue_iff_isRoot` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean`, line 98 | `thm:eigenvalues-as-zeros` | Mathlib |  |
 | `Module.End.hasEigenvalue_iff_isRoot_charpoly` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Charpoly.lean`, line 44 | `cor:trace-determinant-eigenvalues`, `thm:eigenvalues-as-zeros` | Mathlib |  |
-| `Module.End.hasEigenvalue_iff_mem_spectrum` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 523 | `thm:eigenvalues-as-zeros` | Mathlib |  |
+| `Module.End.hasEigenvalue_iff_mem_spectrum` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 523 | `prop:decomposition-of-the-spectrum`, `thm:eigenvalues-as-zeros` | Mathlib |  |
 | `Module.End.iSup_iInf_maxGenEigenspace_eq_top_of_iSup_maxGenEigenspace_eq_top_of_commute` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Pi.lean`, line 197 | `thm:commuting-endomorphisms` | Mathlib |  |
 | `Module.End.iSup_maxGenEigenspace_eq_top` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Triangularizable.lean`, line 74 | `thm:triangularisable-endomorphisms` | Mathlib |  |
 | `Module.End.independent_maxGenEigenspace` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 730 | `prop:generalised-eigenspaces`, `thm:triangularisable-endomorphisms` | Mathlib |  |
@@ -20469,6 +20470,7 @@ group.
 | `spectrum.map_polynomial_aeval` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean`, line 193 | `lem:polynomial-spectral-mapping` | Mathlib |  |
 | `spectrum.map_polynomial_aeval_of_degree_pos` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean`, line 96 | `thm:algebra-spectral-mapping` | Mathlib |  |
 | `spectrum.map_polynomial_aeval_of_nonempty` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean`, line 118 | `thm:algebra-spectral-mapping`, `thm:polynomials-parts-spectrum` | Mathlib |  |
+| `spectrum.map_star` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 285 | `prop:spectrum-of-the-adjoint` | Mathlib |  |
 | `spectrum.mem_iff` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 103 | `def:algebra-spectrum` | Mathlib |  |
 | `spectrum.nonempty` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean`, line 159 | `thm:spectrum-compact` | Mathlib |  |
 | `spectrum.nonempty_of_isAlgClosed_of_finiteDimensional` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean`, line 150 | `thm:finite-dimensional-spectrum` | Mathlib |  |
@@ -21796,16 +21798,17 @@ group.
 | `HilbertBasis.columnOperator` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean`, line 105 | `thm:hilbert-schmidt-hilbert-space` | Tau Ceti |  |
 | `HilbertBasis.diagonalPMap` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Diagonal.lean`, line 137 | `ex:spectral-measure-multiplication` | Tau Ceti |  |
 | `HilbertBasis.existsUnique_columnOperator_eq` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean`, line 241 | `thm:hilbert-schmidt-hilbert-space` | Tau Ceti |  |
+| `HilbertBasis.hasCompactResolvent_diagonalPMap_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Diagonal.lean`, line 168 | `prop:self-adjoint-compact-resolvent` | Tau Ceti |  |
 | `HilbertBasis.hasSum_inner_apply_of_hasSum_rankOne` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean`, line 95 | `thm:operator-trace` | Tau Ceti |  |
 | `HilbertBasis.hilbertSchmidtNorm_columnOperator` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean`, line 249 | `thm:hilbert-schmidt-hilbert-space` | Tau Ceti |  |
 | `HilbertBasis.inner_tensorProduct_mapLCompletion_tensorProduct` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/TensorProduct/HilbertBasis.lean`, line 168 | `prop:tensor-operator-matrices` | Tau Ceti |  |
 | `HilbertBasis.isCompactOperator_columnOperator` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean`, line 184 | `thm:hilbert-schmidt-singular-values` | Tau Ceti |  |
 | `HilbertBasis.isSelfAdjoint_diagonalPMap` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Diagonal.lean`, line 538 | `ex:spectral-measure-multiplication` | Tau Ceti |  |
 | `HilbertBasis.lift_mk_eq` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/HilbertBasis/Dimension.lean`, line 291 | `prop:hilbert-dimension` | Tau Ceti |  |
-| `HilbertBasis.mem_resolventSet_diagonalPMap_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Diagonal.lean`, line 110 | `ex:spectral-measure-multiplication` | Tau Ceti |  |
 | `HilbertBasis.range_columnOperator` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean`, line 231 | `thm:hilbert-schmidt-hilbert-space`, `thm:hilbert-schmidt-singular-values` | Tau Ceti |  |
 | `HilbertBasis.separableSpace_iff_countable` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/HilbertBasis/Dimension.lean`, line 185 | `cor:separable-orthonormal-basis` | Tau Ceti |  |
 | `HilbertBasis.singularValue_eq_decreasingRearrangement` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Schmidt.lean`, line 113 | `thm:schmidt-decomposition` | Tau Ceti |  |
+| `HilbertBasis.spectrum_diagonalPMap` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Diagonal.lean`, line 138 | `ex:spectral-measure-multiplication` | Tau Ceti |  |
 | `HilbertBasis.tensorCompletionEquiv` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion/HilbertSum.lean`, line 79 | `prop:tensor-hilbert-sum` | Tau Ceti |  |
 | `HilbertBasis.tensorCompletionEquiv_comp_rTensorCompletion` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion/HilbertSum.lean`, line 105 | `prop:tensor-operator-matrices` | Tau Ceti |  |
 | `HilbertBasis.tensorCompletionEquiv_symm_single` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion/HilbertSum.lean`, line 84 | `prop:tensor-hilbert-sum` | Tau Ceti |  |
@@ -21935,11 +21938,13 @@ group.
 | `IsCompactOperator.exists_subseq_tendsto_eLpNorm_of_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/AubinLions/Basic.lean`, line 226 | `thm:aubin-lions` | Tau Ceti |  |
 | `IsCompactOperator.exists_subseq_tendsto_eLpNorm_of_hasWeakLineDerivOn_gelfandDual` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/AubinLions/Basic.lean`, line 302 | `cor:aubin-lions-gelfand` | Tau Ceti |  |
 | `IsCompactOperator.exists_succ_eq_of_ascending_chain` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 159 | `lem:key-lemma` | Tau Ceti |  |
+| `IsCompactOperator.finiteDimensional_genEigenspace_nat` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Eigenspace.lean`, line 71 | `prop:isolated-spectral-points` | Tau Ceti |  |
 | `IsCompactOperator.finiteDimensional_ker_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean`, line 149 | `thm:form-fredholm-alternative` | Tau Ceti |  |
 | `IsCompactOperator.finiteDimensional_ker_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 105 | `thm:riesz-compact` | Tau Ceti |  |
 | `IsCompactOperator.finiteDimensional_quotient_range_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 278 | `thm:riesz-compact` | Tau Ceti |  |
 | `IsCompactOperator.finite_spectrum_norm_ge` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Spectrum.lean`, line 108 | `thm:compact-operator-spectrum` | Tau Ceti |  |
 | `IsCompactOperator.finrank_ker_flip_eq_finrank_ker_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean`, line 159 | `thm:form-fredholm-alternative` | Tau Ceti |  |
+| `IsCompactOperator.isClopen_setOf_coe_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Spectrum.lean`, line 158 | `prop:isolated-spectral-points` | Tau Ceti |  |
 | `IsCompactOperator.isClosed_range_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 243 | `thm:riesz-compact` | Tau Ceti |  |
 | `IsCompactOperator.isUnit_one_sub_iff_injective` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Spectrum.lean`, line 125 | `prop:fredholm-alternative-converse` | Tau Ceti |  |
 | `IsCompactOperator.zero_mem_spectrum` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Spectrum.lean`, line 95 | `thm:compact-operator-spectrum` | Tau Ceti |  |
@@ -22006,20 +22011,26 @@ group.
 | `IsSMulRegular.localizedModuleFunctor_mapDerivedCategory_map_singleδ_eq_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean`, line 86 | `ex:derived-categories` | Tau Ceti |  |
 | `IsSMulRegular.smulShortComplex_shortExact_singleδ_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean`, line 78 | `ex:derived-categories` | Tau Ceti |  |
 | `IsSelfAdjoint.add_of_isRelativelyCompact` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/RelativeCompact.lean`, line 153 | `thm:weyl-criterion` | Tau Ceti |  |
+| `IsSelfAdjoint.bddBelow_realSpectrum_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Bottom.lean`, line 194 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
 | `IsSelfAdjoint.cayley_mem_unitary` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Cayley/Basic.lean`, line 85 | `thm:cayley-transform` | Tau Ceti |  |
+| `IsSelfAdjoint.eq_diagonalPMap` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Diagonal.lean`, line 656 | `prop:self-adjoint-compact-resolvent` | Tau Ceti |  |
 | `IsSelfAdjoint.eq_spectralPVM_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 582 | `thm:unbounded-spectral-theorem` | Tau Ceti |  |
 | `IsSelfAdjoint.existsUnique_isUnitary_complexGenerator_eq_I_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Group/Stone/Unbounded.lean`, line 106 | `thm:stone` | Tau Ceti |  |
 | `IsSelfAdjoint.exists_hilbertBasis_forall_apply_eq_smul_of_hasCompactResolvent` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Eigenbasis.lean`, line 137 | `prop:self-adjoint-compact-resolvent` | Tau Ceti |  |
-| `IsSelfAdjoint.hasCompactResolvent_iff_isCompactOperator_resolvent` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/CompactResolvent.lean`, line 75 | `prop:self-adjoint-compact-resolvent` | Tau Ceti |  |
-| `IsSelfAdjoint.inner_resolvent_apply_eq_integral` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 194 | `thm:unbounded-functional-calculus` | Tau Ceti |  |
+| `IsSelfAdjoint.integral_spectralPVM_eq_resolvent` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 226 | `thm:unbounded-functional-calculus` | Tau Ceti |  |
 | `IsSelfAdjoint.intertwines_iff_forall_commute_spectralPVM_proj` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 347 | `thm:unbounded-functional-calculus` | Tau Ceti |  |
 | `IsSelfAdjoint.isCompactOperator_resolvent_add_sub_of_isRelativelyCompact` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/RelativeCompact.lean`, line 161 | `thm:weyl-criterion` | Tau Ceti |  |
 | `IsSelfAdjoint.isGLB_spectralBottom` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Bottom.lean`, line 271 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
+| `IsSelfAdjoint.mem_graph_spectralCut` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Bounded.lean`, line 141 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
+| `IsSelfAdjoint.mem_resolventSet_of_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Resolvent.lean`, line 56 | `prop:spectral-measure-spectrum`, `prop:spectrum-normal-operators`, `thm:weyl-criterion` | Tau Ceti |  |
+| `IsSelfAdjoint.mul_norm_le_norm_smul_sub_of_mem_range_spectralPVM_proj` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 662 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
 | `IsSelfAdjoint.neg_inner_resolvent_apply_eq_resolventTransform` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 218 | `prop:stone-formula` | Tau Ceti |  |
 | `IsSelfAdjoint.norm_resolvent_le_of_spectrum_gap` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Gap.lean`, line 82 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
+| `IsSelfAdjoint.norm_spectralCut_le` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Bounded.lean`, line 126 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
 | `IsSelfAdjoint.realSpectrum_nonempty` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Bottom.lean`, line 201 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
 | `IsSelfAdjoint.residualSpectrum_eq_empty` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SpectrumParts.lean`, line 68 | `prop:spectrum-normal-operators` | Tau Ceti |  |
 | `IsSelfAdjoint.smul_sub_bijective` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 690 | `thm:self-adjointness-criterion` | Tau Ceti |  |
+| `IsSelfAdjoint.smul_sub_surjective_of_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 660 | `cor:essentially-self-adjoint-real-point` | Tau Ceti |  |
 | `IsSelfAdjoint.spectralIntegral_ofReal_spectralPVM` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/SpectralIntegral.lean`, line 78 | `thm:unbounded-spectral-theorem` | Tau Ceti |  |
 | `IsSelfAdjoint.spectralPVM_proj_eq_zero_of_forall_mem_resolventSet` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 363 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
 | `IsSelfAdjoint.spectralPVM_toPMap_top` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 599 | `thm:unbounded-functional-calculus` | Tau Ceti |  |
@@ -22268,16 +22279,20 @@ group.
 | `LinearMap.transvection.sub_one_sq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Transvection.lean`, line 114 | `prop:conjugacy-of-transvections` | Tau Ceti |  |
 | `LinearPMap.IsClosed.mem_resolventSet_iff_bijective` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/Characterization.lean`, line 73 | `prop:partially-defined-resolvent` | Tau Ceti |  |
 | `LinearPMap.IsClosed.spectrum_eq_union` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/Spectrum/Parts.lean`, line 39 | `prop:decomposition-of-the-spectrum` | Tau Ceti |  |
-| `LinearPMap.IsFormalAdjoint.abs_im_mul_norm_le_norm_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 479 | `thm:self-adjointness-criterion` | Tau Ceti |  |
+| `LinearPMap.IsFormalAdjoint.abs_im_mul_norm_le_norm_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 479 | `prop:deficiency-indices-constant`, `thm:self-adjointness-criterion` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.adjoint_eq_of_smul_sub_surjective` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 791 | `thm:self-adjointness-criterion` | Tau Ceti |  |
-| `LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean`, line 200 | `thm:self-adjointness-criterion` | Tau Ceti |  |
+| `LinearPMap.IsFormalAdjoint.adjoint_resolvent_eq` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Resolvent.lean`, line 112 | `prop:spectrum-of-the-adjoint` | Tau Ceti |  |
+| `LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean`, line 200 | `prop:essentially-self-adjoint`, `thm:self-adjointness-criterion` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_spectrum_subset` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean`, line 270 | `thm:spectrum-symmetric-operators` | Tau Ceti |  |
-| `LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 829 | `cor:essentially-self-adjoint-real-point` | Tau Ceti |  |
+| `LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_add_smul` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 847 | `cor:essentially-self-adjoint-real-point` | Tau Ceti |  |
+| `LinearPMap.IsFormalAdjoint.mem_resolventSet_iff_forall_adjoint_apply_eq_smul` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean`, line 164 | `thm:spectrum-symmetric-operators` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_neg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Deficiency.lean`, line 183 | `prop:deficiency-indices-constant` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_pos` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Deficiency.lean`, line 173 | `prop:deficiency-indices-constant` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.norm_cayley_apply` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Cayley/Basic.lean`, line 63 | `thm:cayley-transform` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.spectrum_alternatives` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean`, line 257 | `thm:spectrum-symmetric-operators` | Tau Ceti |  |
 | `LinearPMap.IsResolventAt` | Tau Ceti | structure | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean`, line 72 | `def:partially-defined-resolvent` | Tau Ceti |  |
+| `LinearPMap.IsResolventAt.norm_le_norm_mul_norm_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/LowerBound.lean`, line 41 | `thm:weyl-criterion` | Tau Ceti |  |
+| `LinearPMap.adjoint_adjoint` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SubmoduleAdjoint.lean`, line 180 | `thm:double-adjoint` | Tau Ceti |  |
 | `LinearPMap.adjoint_adjoint_eq_closure` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SubmoduleAdjoint.lean`, line 172 | `thm:double-adjoint` | Tau Ceti |  |
 | `LinearPMap.adjoint_anti` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjointMaximal.lean`, line 36 | `prop:essentially-self-adjoint` | Tau Ceti |  |
 | `LinearPMap.analyticOnNhd_resolvent` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/Analytic.lean`, line 76 | `prop:partially-defined-resolvent` | Tau Ceti |  |
@@ -22286,7 +22301,9 @@ group.
 | `LinearPMap.boundedTransform` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean`, line 69 | `prop:bounded-transform` | Tau Ceti |  |
 | `LinearPMap.boundedTransform_eq_spectralPVM_integral` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean`, line 76 | `prop:bounded-transform` | Tau Ceti |  |
 | `LinearPMap.cayley` | Tau Ceti | def | `TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean`, line 77 | `thm:cayley-transform` | Tau Ceti |  |
+| `LinearPMap.cayley_neg_I_smul_sub_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean`, line 85 | `thm:cayley-transform` | Tau Ceti |  |
 | `LinearPMap.conj_mem_pointSpectrum_adjoint_iff_not_denseRange` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SpectrumParts.lean`, line 45 | `prop:spectrum-of-the-adjoint` | Tau Ceti |  |
+| `LinearPMap.conj_mem_pointSpectrum_adjoint_of_mem_residualSpectrum` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SpectrumParts.lean`, line 53 | `prop:spectrum-of-the-adjoint` | Tau Ceti |  |
 | `LinearPMap.continuousSpectrum` | Tau Ceti | def | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean`, line 69 | `def:parts-of-the-spectrum` | Tau Ceti |  |
 | `LinearPMap.deficiencySubspace` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 548 | `def:deficiency-indices` | Tau Ceti |  |
 | `LinearPMap.deficiencySubspace_eq_bot_iff_denseRange` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 586 | `prop:essentially-self-adjoint` | Tau Ceti |  |
@@ -22300,6 +22317,7 @@ group.
 | `LinearPMap.eq_of_le_of_mem_resolventSet` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean`, line 252 | `thm:semigroup-determined-by-generator` | Tau Ceti |  |
 | `LinearPMap.eq_of_le_of_smul_sub_surjective_of_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/LinearPMap/Basic.lean`, line 81 | `prop:partially-defined-resolvent` | Tau Ceti |  |
 | `LinearPMap.friedrichsExtension` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean`, line 419 | `thm:friedrichs-extension` | Tau Ceti |  |
+| `LinearPMap.hasCompactResolvent_iff_forall_isCompactOperator_resolvent` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Compact.lean`, line 141 | `prop:self-adjoint-compact-resolvent` | Tau Ceti |  |
 | `LinearPMap.hasSum_resolvent` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/NeumannSeries.lean`, line 42 | `prop:partially-defined-resolvent` | Tau Ceti |  |
 | `LinearPMap.integral_mem_domain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 96 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LinearPMap.integral_mem_graph` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 79 | `thm:bochner-closed-operators` | Tau Ceti |  |
@@ -22309,12 +22327,15 @@ group.
 | `LinearPMap.isSelfAdjoint_boundedTransform` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean`, line 102 | `prop:bounded-transform` | Tau Ceti |  |
 | `LinearPMap.isSelfAdjoint_friedrichsExtension` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean`, line 473 | `thm:friedrichs-extension` | Tau Ceti |  |
 | `LinearPMap.isSelfAdjoint_iff_exists_isUnitary_complexGenerator_eq_I_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Group/Stone/Unbounded.lean`, line 115 | `thm:skew-adjoint-generators`, `thm:stone` | Tau Ceti |  |
-| `LinearPMap.isSelfAdjoint_of_surjective_addSub` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/PairShift.lean`, line 222 | `thm:self-adjointness-criterion` | Tau Ceti |  |
+| `LinearPMap.isSelfAdjoint_of_surjective_addSub` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/PairShift.lean`, line 222 | `thm:cayley-transform` | Tau Ceti |  |
+| `LinearPMap.isSelfAdjoint_perturb_bounded` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Constructions.lean`, line 80 | `thm:weyl-criterion` | Tau Ceti |  |
 | `LinearPMap.le_friedrichsExtension` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean`, line 480 | `thm:friedrichs-extension` | Tau Ceti |  |
 | `LinearPMap.mem_continuousSpectrum_iff_not_isClosed_range` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean`, line 141 | `prop:decomposition-of-the-spectrum` | Tau Ceti |  |
-| `LinearPMap.mem_deficiencySubspace_iff_adjoint` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 579 | `def:deficiency-indices` | Tau Ceti |  |
+| `LinearPMap.mem_deficiencySubspace_iff_adjoint` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 579 | `def:deficiency-indices`, `thm:self-adjointness-criterion` | Tau Ceti |  |
+| `LinearPMap.mem_graph_iff_exists_cayley` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean`, line 93 | `thm:cayley-transform` | Tau Ceti |  |
 | `LinearPMap.mul_norm_sq_le_re_inner_friedrichsExtension` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean`, line 508 | `thm:friedrichs-extension` | Tau Ceti |  |
 | `LinearPMap.norm_boundedTransform_le_one` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean`, line 114 | `prop:bounded-transform` | Tau Ceti |  |
+| `LinearPMap.not_hasEigenvalue_cayley_one` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean`, line 121 | `thm:cayley-transform` | Tau Ceti |  |
 | `LinearPMap.one_sub_boundedTransform_mul_self` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean`, line 121 | `prop:bounded-transform` | Tau Ceti |  |
 | `LinearPMap.pointSpectrum` | Tau Ceti | def | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean`, line 57 | `def:parts-of-the-spectrum` | Tau Ceti |  |
 | `LinearPMap.residualSpectrum` | Tau Ceti | def | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean`, line 76 | `def:parts-of-the-spectrum` | Tau Ceti |  |
@@ -22324,7 +22345,9 @@ group.
 | `LinearPMap.resolvent_comm` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean`, line 357 | `prop:partially-defined-resolvent` | Tau Ceti |  |
 | `LinearPMap.resolvent_sub_resolvent` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean`, line 343 | `prop:partially-defined-resolvent` | Tau Ceti |  |
 | `LinearPMap.spectralPVM` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 159 | `thm:unbounded-spectral-theorem` | Tau Ceti |  |
+| `LinearPMap.spectralPVM_proj_apply_of_apply_eq_smul` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Eigenbasis.lean`, line 87 | `ex:spectral-measure-multiplication`, `prop:spectral-measure-spectrum` | Tau Ceti |  |
 | `LinearPMap.spectrum` | Tau Ceti | def | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean`, line 152 | `def:partially-defined-resolvent` | Tau Ceti |  |
+| `LinearPMap.sub_mul_norm_le_norm_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 392 | `cor:essentially-self-adjoint-real-point` | Tau Ceti |  |
 | `LinearPMap.tendsto_smul_resolvent_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/LinearPMap/Yosida.lean`, line 127 | `lem:yosida-approximation` | Tau Ceti |  |
 | `LinearPMap.tendsto_yosidaApproximation_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/LinearPMap/Yosida.lean`, line 142 | `lem:yosida-approximation` | Tau Ceti |  |
 | `LinearPMap.yosidaApproximation` | Tau Ceti | def | `TauCeti/Analysis/Normed/Operator/LinearPMap/Yosida.lean`, line 46 | `def:yosida-approximation` | Tau Ceti |  |
@@ -22709,6 +22732,9 @@ group.
 | `MeasureTheory.Lp.dualEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/Dual.lean`, line 347 | `thm:lp-duals` | Tau Ceti |  |
 | `MeasureTheory.Lp.dualEquiv_apply` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Dual.lean`, line 356 | `thm:lp-duals` | Tau Ceti |  |
 | `MeasureTheory.Lp.fourier_toTemperedDistribution_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean`, line 464 | `thm:fourier-tempered` | Tau Ceti |  |
+| `MeasureTheory.Lp.isClosed_maximalMultiplication` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Basic.lean`, line 347 | `ex:parts-spectrum-multiplication` | Tau Ceti |  |
+| `MeasureTheory.Lp.isSelfAdjoint_maximalMultiplication` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Basic.lean`, line 792 | `ex:spectral-measure-multiplication` | Tau Ceti |  |
+| `MeasureTheory.Lp.ker_smulSub_maximalMultiplication_eq_bot_iff` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Basic.lean`, line 552 | `ex:parts-spectrum-multiplication` | Tau Ceti |  |
 | `MeasureTheory.Lp.leftInverse_compMeasurePreserving` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean`, line 85 | `prop:invariant-measures-and-integrals` | Tau Ceti |  |
 | `MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Basic.lean`, line 104 | `thm:bessel-potential-fourier`, `thm:bessel-potential-integer-order` | Tau Ceti |  |
 | `MeasureTheory.Lp.mem_resolventSet_maximalMultiplication_iff` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Spectrum.lean`, line 309 | `ex:parts-spectrum-multiplication` | Tau Ceti |  |
@@ -22756,6 +22782,7 @@ group.
 | `MeasureTheory.Submartingale.eLpNorm_iSup_ofReal_le` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/MaximalInequality/Lp.lean`, line 450 | `thm:lp-inequality-continuous-time` | Tau Ceti |  |
 | `MeasureTheory.Submartingale.mul_measure_le_iSup_le_integral_posPart` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/MaximalInequality/Event.lean`, line 125 | `thm:maximal-inequalities-continuous-time` | Tau Ceti |  |
 | `MeasureTheory.Submartingale.mul_measure_le_iSup_le_setIntegral` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/MaximalInequality/Event.lean`, line 60 | `thm:maximal-inequalities-continuous-time` | Tau Ceti |  |
+| `MeasureTheory.TendstoInMeasure.continuous_comp` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/ConvergenceInMeasure.lean`, line 351 | `prop:superposition-measurable` | Tau Ceti |  |
 | `MeasureTheory.VectorMeasure.regularSubmodule.dualEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Dual.lean`, line 241 | `thm:riesz-representation` | Tau Ceti |  |
 | `MeasureTheory.VectorMeasure.regularSubmodule.norm_def` | Tau Ceti | theorem | `TauCeti/MeasureTheory/VectorMeasure/RegularSubmodule.lean`, line 162 | `thm:riesz-representation` | Tau Ceti |  |
 | `MeasureTheory.ae_setLIntegral_inv_enorm_fderiv_eq_ofReal_neg_deriv` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Coarea/DistributionFunction.lean`, line 314 | `cor:layers-of-lipschitz-functions` | Tau Ceti |  |
@@ -23143,7 +23170,7 @@ group.
 | `QuasiconvexOn.exists_isMinOn_of_isClosed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 138 | `cor:convex-minimum` | Tau Ceti |  |
 | `QuasiconvexOn.le_liminf_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Liminf.lean`, line 84 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `QuasiconvexOn.lowerSemicontinuousOn_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 66 | `thm:convex-weakly-lsc` | Tau Ceti |  |
-| `QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 86 | `thm:convex-weakly-lsc` | Tau Ceti |  |
+| `QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 86 | `thm:convex-weakly-lsc`, `thm:integral-functionals-convexity` | Tau Ceti |  |
 | `Quaternion.mem_specialUnitaryGroup_iff_exists_toComplexMatrix` | Tau Ceti | theorem | `TauCeti/Algebra/Quaternion/ComplexMatrix.lean`, line 260 | `ex:small-classical-groups` | Tau Ceti |  |
 | `Quiver.Path.exists_nodup_addWeight_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/Quiver/Path/LoopErasure.lean`, line 35 | `cor:quiver-path-distinct` | Tau Ceti |  |
 | `Quiver.StronglyConnectedComponent.instPartialOrder` | Tau Ceti | instance | `TauCeti/Combinatorics/Quiver/StronglyConnectedComponent.lean`, line 76 | `prop:condensation` | Tau Ceti |  |
@@ -23778,6 +23805,9 @@ group.
 | `TauCeti.ContinuousLinearMapUltraweak.continuous_toWOT` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean`, line 452 | `def:sigma-topologies` | Tau Ceti |  |
 | `TauCeti.ContinuousLinearMapUltraweak.isInducing_restrict_toWOT` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean`, line 486 | `def:sigma-topologies` | Tau Ceti |  |
 | `TauCeti.ContinuousLinearMapUltraweak.tendsto_iff_forall_tsum_inner_apply_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean`, line 270 | `def:sigma-topologies` | Tau Ceti |  |
+| `TauCeti.Contour.Cycle.integral_circleCycle` | Tau Ceti | theorem | `TauCeti/Analysis/Contour/Cycle/Circle.lean`, line 94 | `prop:holomorphic-calculus-contours` | Tau Ceti |  |
+| `TauCeti.Contour.Cycle.windingNumber_circleCycle_eq_one_of_dist_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Contour/Cycle/Circle.lean`, line 105 | `prop:holomorphic-calculus-contours` | Tau Ceti |  |
+| `TauCeti.Contour.Cycle.windingNumber_circleCycle_eq_zero_of_lt_dist` | Tau Ceti | theorem | `TauCeti/Analysis/Contour/Cycle/Circle.lean`, line 111 | `prop:holomorphic-calculus-contours` | Tau Ceti |  |
 | `TauCeti.Contour.intervalIntegral_deriv_smul_eq_sub_of_hasDerivAt` | Tau Ceti | theorem | `TauCeti/Analysis/Contour/Curve/FTC.lean`, line 42 | `prop:path-integral-properties`, `thm:primitive-disc` | Tau Ceti |  |
 | `TauCeti.ConvexRetract` | Tau Ceti | structure | `TauCeti/Geometry/Convex/ConvexRetract.lean`, line 49 | `prop:straightening` | Tau Ceti |  |
 | `TauCeti.ConvexRetract.cylinderMap_comp_toSSet_map` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Straightening.lean`, line 209 | `prop:straightening` | Tau Ceti |  |
@@ -25010,7 +25040,7 @@ group.
 | `TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 738 | `thm:dirichlet-problem` | Tau Ceti |  |
 | `TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq_and_holderOnWith_gradient_closure` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/DivergenceFormSchauder/BoundaryData.lean`, line 271 | `thm:global-gradient-holder` | Tau Ceti |  |
 | `TauCeti.PDE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 343 | `prop:neumann-problem-positive`, `thm:mixed-problem` | Tau Ceti |  |
-| `TauCeti.PDE.existsUnique_w1pVanishingOn_isMinOn_energyFormH1` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 405 | `thm:mixed-dirichlet-principle` | Tau Ceti |  |
+| `TauCeti.PDE.existsUnique_w1pVanishingOn_isMinOn_energyFormH1` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 405 | `cor:energy-functional-semilinear`, `thm:mixed-dirichlet-principle` | Tau Ceti |  |
 | `TauCeti.PDE.exists_abs_le_and_holderOnWith_iteratedFDeriv_two_closure_of_eqOn_frontier_of_nonpos` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/BoundaryValues.lean`, line 273 | `thm:global-schauder` | Tau Ceti |  |
 | `TauCeti.PDE.exists_ae_abs_value_le_add_of_sub_mem_w1p0Submodule` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/LowerOrder.lean`, line 1230 | `thm:weak-supremum-bound` | Tau Ceti |  |
 | `TauCeti.PDE.exists_ae_abs_value_le_mul_add_lowerOrder_of_memLp_add_divergence` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/LowerOrder.lean`, line 796 | `thm:weak-subsolution-local-bound` | Tau Ceti |  |
@@ -25120,6 +25150,7 @@ group.
 | `TauCeti.PDE.isLeast_rayleigh_meanZero_intervalDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean`, line 937 | `ex:neumann-eigenvalues-interval` | Tau Ceti |  |
 | `TauCeti.PDE.isLeast_rayleigh_meanZero_mixedEigenvalue_one` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/SecondEigenvalue.lean`, line 348 | `prop:neumann-eigenvalues` | Tau Ceti |  |
 | `TauCeti.PDE.isMinOn_iff_mixedSolutionL_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 386 | `thm:mixed-dirichlet-principle` | Tau Ceti |  |
+| `TauCeti.PDE.isMinOn_w1pVanishingOn_iff_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 365 | `cor:energy-functional-semilinear` | Tau Ceti |  |
 | `TauCeti.PDE.isWeakSolutionDirichlet_iff_exists_value_ae_eq_intervalDomain_of_ae_eq_sin` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean`, line 469 | `ex:resonance-interval` | Tau Ceti |  |
 | `TauCeti.PDE.isWeakSolutionDirichlet_iff_forall_testFunction` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 410 | `prop:weak-classical-solutions` | Tau Ceti |  |
 | `TauCeti.PDE.isWeakSolutionDirichlet_neg_one_iff_intervalDomain_zero_pi_of_ae_eq_sin_two_mul` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean`, line 565 | `ex:resonance-interval` | Tau Ceti |  |
@@ -25327,7 +25358,7 @@ group.
 | `TauCeti.ProjValMeasure.adjoint_spectralIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean`, line 809 | `thm:spectral-integral-rules` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.dense_spectralIntegral_domain` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean`, line 291 | `thm:spectral-integral-rules` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.existsUnique_spectralIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean`, line 953 | `prop:spectral-integrals` | Tau Ceti |  |
-| `TauCeti.ProjValMeasure.hasSum_proj_of_pairwise_disjoint` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean`, line 535 | `def:projection-valued-measure` | Tau Ceti |  |
+| `TauCeti.ProjValMeasure.hasSum_proj_of_pairwise_disjoint` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean`, line 535 | `def:projection-valued-measure`, `def:spectral-measure-line` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.inner_spectralIntegral_apply` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean`, line 356 | `prop:spectral-integrals` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.integral` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Integral.lean`, line 240 | `thm:spectral-integral-rules` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.integral_ofSimpleFunc` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Integral.lean`, line 285 | `prop:spectral-integrals` | Tau Ceti |  |
@@ -25339,9 +25370,12 @@ group.
 | `TauCeti.ProjValMeasure.proj_union` | Tau Ceti | lemma | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean`, line 257 | `def:projection-valued-measure` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.range_proj_mono` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean`, line 242 | `def:projection-valued-measure` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.spectralIntegral` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean`, line 176 | `prop:spectral-integrals` | Tau Ceti |  |
+| `TauCeti.ProjValMeasure.spectralIntegral_apply_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean`, line 326 | `thm:spectral-integral-rules` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.spectralIntegral_apply_mem_spectralIntegral_domain_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral/Mul.lean`, line 36 | `thm:spectral-integral-rules` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.spectralIntegral_apply_spectralIntegral_apply` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral/Mul.lean`, line 50 | `thm:spectral-integral-rules` | Tau Ceti |  |
+| `TauCeti.ProjValMeasure.spectralIntegral_coe_boundedBorelFunction` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean`, line 518 | `prop:spectral-integrals` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.tendsto_integral_apply_filter_of_dominated_convergence` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/DominatedConvergence.lean`, line 86 | `thm:borel-functional-calculus`, `thm:spectral-integral-rules` | Tau Ceti |  |
+| `TauCeti.ProjValMeasure.tendsto_integral_truncate_spectralIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean`, line 200 | `prop:spectral-integrals` | Tau Ceti |  |
 | `TauCeti.ProjectionKZero` | Tau Ceti | abbrev | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean`, line 73 | `def:dimension-group`, `def:k-zero-cstar` | Tau Ceti |  |
 | `TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean`, line 197 | `thm:elliott-af`, `thm:k-zero-finite-dimensional` | Tau Ceti |  |
 | `TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv_of_mk` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean`, line 206 | `thm:k-zero-finite-dimensional` | Tau Ceti |  |
@@ -25932,7 +25966,7 @@ group.
 | `TauCeti.W1p.contDiffComp_mem_w1p0Submodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Truncation.lean`, line 412 | `thm:superposition-sobolev` | Tau Ceti |  |
 | `TauCeti.W1p.continuousOn_preciseRepresentative` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean`, line 211 | `thm:morrey-inequality` | Tau Ceti |  |
 | `TauCeti.W1p.continuous_posPart` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Truncation.lean`, line 197 | `thm:truncation-continuous` | Tau Ceti |  |
-| `TauCeti.W1p.continuous_posPartAbove` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Truncation.lean`, line 151 | `thm:truncation-continuous` | Tau Ceti |  |
+| `TauCeti.W1p.continuous_posPartAbove` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Truncation.lean`, line 151 | `thm:superposition-sobolev`, `thm:truncation-continuous` | Tau Ceti |  |
 | `TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_normalHalfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 291 | `thm:half-space-trace` | Tau Ceti |  |
 | `TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_top_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 268 | `cor:density-smooth-functions-lipschitz` | Tau Ceti |  |
 | `TauCeti.W1p.dense_contDiff_representatives_Ioo` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Interval/Density.lean`, line 120 | `prop:smooth-approximation-time` | Tau Ceti |  |
@@ -26049,6 +26083,7 @@ group.
 | `TauCeti.W1p.value_localizeL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Localization.lean`, line 116 | `lem:local-extension-by-zero` | Tau Ceti |  |
 | `TauCeti.W1p.value_posPart_add_posPart_neg_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/ChainRule.lean`, line 927 | `prop:positive-part-gradient` | Tau Ceti |  |
 | `TauCeti.W1p0` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/W1p/Zero.lean`, line 327 | `def:sobolev-zero-boundary` | Tau Ceti |  |
+| `TauCeti.W1p0.continuous_posPartAbove` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Truncation.lean`, line 519 | `thm:superposition-sobolev` | Tau Ceti |  |
 | `TauCeti.W1p0.exists_holderWith_morreyEmbedding` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean`, line 328 | `cor:morrey-zero-boundary` | Tau Ceti |  |
 | `TauCeti.W1p0.exists_norm_morreyEmbedding_apply_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean`, line 351 | `cor:morrey-zero-boundary` | Tau Ceti |  |
 | `TauCeti.W1p0.gradient_extendByZeroL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Extension.lean`, line 408 | `prop:sobolev-zero-boundary` | Tau Ceti |  |
@@ -26154,6 +26189,7 @@ group.
 | `TauCeti.WorkedExamples.Δ_curve11a3` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean`, line 55 | `ex:elliptic-curve-torsion` | Tau Ceti |  |
 | `TauCeti.WorkedExamples.Δ_curve27a4` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/TateAlgorithm/WorkedExamples.lean`, line 330 | `ex:weierstrass-equations` | Tau Ceti |  |
 | `TauCeti.WorkedExamples.Δ_curve37a1` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/WorkedExamples.lean`, line 92 | `ex:weierstrass-equations` | Tau Ceti |  |
+| `TauCeti.Yamabe.exists_subcriticalYamabeQuotient_eq_sInf_and_energyForm_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Yamabe/Subcritical.lean`, line 669 | `cor:energy-functional-semilinear` | Tau Ceti |  |
 | `TauCeti.abs_logNorm_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean`, line 236 | `prop:properties-logarithmic-norm` | Tau Ceti |  |
 | `TauCeti.abs_perronSolution_sub_perronSolution_le` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 253 | `prop:perron-solution-properties` | Tau Ceti |  |
 | `TauCeti.abs_sub_div_one_sub_mul_le_pseudoHyperbolicExpr` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Triangle.lean`, line 426 | `prop:pseudo-hyperbolic-distance` | Tau Ceti |  |
@@ -26167,6 +26203,7 @@ group.
 | `TauCeti.aefinStronglyMeasurable_iff_separating_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 167 | `thm:pettis-measurability` | Tau Ceti |  |
 | `TauCeti.aestronglyMeasurable_iff_scalar_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 191 | `thm:pettis-measurability` | Tau Ceti |  |
 | `TauCeti.aestronglyMeasurable_iff_separating_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 123 | `thm:pettis-measurability` | Tau Ceti |  |
+| `TauCeti.aeval_jordanBlock` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean`, line 110 | `ex:holomorphic-calculus-matrices` | Tau Ceti |  |
 | `TauCeti.affineEquivSemidirectProductMulEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`, line 75 | `thm:affine-group` | Tau Ceti |  |
 | `TauCeti.affineEquivSemidirectProductMulEquiv_left` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`, line 97 | `thm:affine-group` | Tau Ceti |  |
 | `TauCeti.affineEquivSemidirectProductMulEquiv_right` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`, line 102 | `thm:affine-group` | Tau Ceti |  |
@@ -26249,6 +26286,7 @@ group.
 | `TauCeti.choiMatrix_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Choi.lean`, line 88 | `thm:choi-channels` | Tau Ceti |  |
 | `TauCeti.circleAverage_planarNewtonianKernel_sub_of_abs_le_norm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean`, line 113 | `prop:potential-sphere-ball` | Tau Ceti |  |
 | `TauCeti.circleAverage_planarNewtonianKernel_sub_of_norm_sub_le_abs` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean`, line 122 | `prop:potential-sphere-ball` | Tau Ceti |  |
+| `TauCeti.circleIntegral_pow_smul_resolvent` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Cycle.lean`, line 360 | `prop:holomorphic-calculus-contours` | Tau Ceti |  |
 | `TauCeti.circleRotationField` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Sphere/Circle.lean`, line 87 | `prop:tangent-bundle-sphere` | Tau Ceti |  |
 | `TauCeti.circulant_eq_inv_dftMatrix_mul_diagonal_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 145 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.classifyingSpaceFundamentalGroupMulEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/ClassifyingSpace/EilenbergMacLane.lean`, line 67 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
@@ -26743,12 +26781,16 @@ group.
 | `TauCeti.holomorphicCalculus` | Tau Ceti | def | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean`, line 276 | `def:holomorphic-functional-calculus` | Tau Ceti |  |
 | `TauCeti.holomorphicCalculusOn` | Tau Ceti | def | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean`, line 168 | `def:holomorphic-functional-calculus`, `thm:holomorphic-functional-calculus` | Tau Ceti |  |
 | `TauCeti.holomorphicCalculusOn_div_polynomial` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean`, line 506 | `thm:holomorphic-functional-calculus` | Tau Ceti |  |
+| `TauCeti.holomorphicCalculusOn_eq_integral` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean`, line 202 | `def:holomorphic-functional-calculus` | Tau Ceti |  |
 | `TauCeti.holomorphicCalculusOn_polynomial` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean`, line 188 | `thm:holomorphic-functional-calculus` | Tau Ceti |  |
 | `TauCeti.holomorphicCalculus_comp` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Composition.lean`, line 52 | `thm:holomorphic-calculus-composition` | Tau Ceti |  |
 | `TauCeti.holomorphicCalculus_ofFun_comp` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Composition.lean`, line 90 | `thm:holomorphic-calculus-composition` | Tau Ceti |  |
 | `TauCeti.holomorphicCalculus_ofFun_eq_integral` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean`, line 289 | `def:holomorphic-functional-calculus`, `prop:holomorphic-calculus-contours` | Tau Ceti |  |
+| `TauCeti.holomorphicCalculus_ofFun_inv` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean`, line 473 | `thm:holomorphic-spectral-mapping` | Tau Ceti |  |
 | `TauCeti.holomorphicCalculus_ofScalarsSum` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/PowerSeries.lean`, line 108 | `prop:holomorphic-calculus-power-series` | Tau Ceti |  |
 | `TauCeti.holomorphicCalculus_ringInverse` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean`, line 68 | `thm:holomorphic-spectral-mapping` | Tau Ceti |  |
+| `TauCeti.holomorphicGerms` | Tau Ceti | def | `TauCeti/Analysis/Complex/Germ/Algebra.lean`, line 56 | `def:holomorphic-germs` | Tau Ceti |  |
+| `TauCeti.holomorphicGerms.indicator` | Tau Ceti | def | `TauCeti/Analysis/Complex/Germ/Idempotent.lean`, line 86 | `def:holomorphic-germs` | Tau Ceti |  |
 | `TauCeti.homBoundary_surjective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Presentation.lean`, line 88 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.hypVolumeOfMetric` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Volume.lean`, line 49 | `prop:hyperbolic-manifold-volume` | Tau Ceti |  |
 | `TauCeti.hypVolumeOfMetric_eq_of_isometry` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Volume.lean`, line 80 | `prop:hyperbolic-manifold-volume` | Tau Ceti |  |
@@ -26961,6 +27003,7 @@ group.
 | `TauCeti.isTransverseAt_iff_range_sup_eq_top` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Transversality/Basic.lean`, line 102 | `def:transversality` | Tau Ceti |  |
 | `TauCeti.isTwoUniformlySmooth_strongDual_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Uniform/TwoUniform.lean`, line 288 | `def:uniformly-smooth` | Tau Ceti |  |
 | `TauCeti.isUnit_circulant_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 184 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
+| `TauCeti.isUnit_holomorphicCalculusOn_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean`, line 112 | `thm:holomorphic-functional-calculus` | Tau Ceti |  |
 | `TauCeti.isUnit_holomorphicCalculus_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean`, line 60 | `thm:holomorphic-spectral-mapping` | Tau Ceti |  |
 | `TauCeti.isUnit_propagator` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 290 | `prop:rules-propagator` | Tau Ceti |  |
 | `TauCeti.isUnitary_phaseGroup` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/PhaseGroup.lean`, line 373 | `ex:multiplication-group` | Tau Ceti |  |
@@ -27431,6 +27474,7 @@ group.
 | `TauCeti.spectrum_circulant` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 170 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.spectrum_compress_rieszIdempotent` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean`, line 291 | `thm:decomposition-along-the-spectrum`, `thm:riesz-idempotents` | Tau Ceti |  |
 | `TauCeti.spectrum_holomorphicCalculus` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean`, line 75 | `thm:holomorphic-spectral-mapping` | Tau Ceti |  |
+| `TauCeti.spectrum_holomorphicCalculus_ofFun` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean`, line 80 | `thm:holomorphic-spectral-mapping` | Tau Ceti |  |
 | `TauCeti.sphereTangentEquiv` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Sphere/Basic.lean`, line 146 | `prop:tangent-bundle-sphere` | Tau Ceti |  |
 | `TauCeti.spinAction` | Tau Ceti | def | `TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean`, line 256 | `cor:clifford-algebra-hyperbolic-ring` | Tau Ceti |  |
 | `TauCeti.spinAction_surjective` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Representation.lean`, line 111 | `cor:clifford-algebra-hyperbolic-ring` | Tau Ceti |  |

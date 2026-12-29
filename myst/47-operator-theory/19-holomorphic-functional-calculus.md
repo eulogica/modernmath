@@ -583,9 +583,11 @@ of {cite}`Conway1990`).
 
 The holomorphic functional calculus is formalised in Tau Ceti, by the Tau Ceti contributors, in the folder
 `HolomorphicFunctionalCalculus` of `TauCeti/Analysis/Normed/Algebra`, for a complex Banach algebra and for germs of holomorphic functions at the
-spectrum. The contours there are cycles with winding number $1$ around the points of the spectrum. The files `Basic.lean`, `Unique.lean`,
+spectrum. The contours there are cycles with winding number $1$ around the points of the spectrum, for instance circles around the whole spectrum. The files `Basic.lean`, `Unique.lean`,
 `PowerSeries.lean`, `Spectrum.lean`, and `Composition.lean` contain the homomorphism, its uniqueness, also proved with Riemann sums, power
 series, the spectral mapping theorem, and compositions. The file `Riesz.lean` contains the idempotents of {prf:ref}`thm-riesz-idempotents` and the
-decomposition of a Banach space. For compact operators see `TauCeti/Analysis/Normed/Operator/Compact/SpectralProjection.lean`. The mapping theorem for the
+decomposition of a Banach space. For compact operators see `TauCeti/Analysis/Normed/Operator/Compact/SpectralProjection.lean`. The value of a polynomial at a Jordan block is in
+`TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean`. Mathlib has the logarithm of a strictly positive element of a $C^*$-algebra, by means of the
+continuous functional calculus, in `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`. The mapping theorem for the
 parts of the spectrum, the rules for adjoints, the agreement with the continuous functional calculus, the logarithm for a spectrum that does not separate
-$0$ from infinity, the expansion of the resolvent at an isolated point of the spectrum, and the formula for matrices were not found in Mathlib or in Tau Ceti.
+$0$ from infinity, the expansion of the resolvent at an isolated point of the spectrum, and the formula for functions of matrices that are not polynomials were not found in Mathlib or in Tau Ceti.

@@ -499,5 +499,5 @@ the folder `TauCeti/Analysis/InnerProductSpace/ProjValMeasure`. The spectral mea
 `SymmetricSpectrum.lean` and `SelfAdjoint.lean` of the folder `LinearPMap`. That folder also treats the infimum of the spectrum, operators with compact resolvent, diagonal operators, and in `BoundedTransform.lean` the bounded transform. The inversion formula of Stieltjes, which is the scalar form of Stone's formula, is in `TauCeti/MeasureTheory/Measure/ResolventTransform/Inversion.lean`.
 For quadratic forms whose domain is compactly included in the space there is a min-max principle in the file `CourantFischer.lean` of the folder `TauCeti/Analysis/InnerProductSpace/Variational`.
 
-The multiplication form of the theorem, the inverse of the bounded transform, Stone's formula for the spectral projections, the essential spectrum with Weyl's criterion, the min-max principle for operators with essential spectrum, and the operator $-i\,d/dx$ on
+The multiplication form of the theorem, the inverse of the bounded transform, Stone's formula for the spectral projections, the essential spectrum and Weyl's criterion for it, the min-max principle for operators with essential spectrum, and the operator $-i\,d/dx$ on
 the line as a self-adjoint operator with its spectral measure were not found in Mathlib or in Tau Ceti.

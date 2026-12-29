@@ -428,6 +428,9 @@ Tau Ceti, by the Tau Ceti contributors, defines the point, the continuous, and t
 only, in `TauCeti/Analysis/Normed/Operator/ApproximatePointSpectrum.lean`, with the inclusion of the boundary of the spectrum. The
 theorems on adjoints and on self-adjoint operators are in the file `LinearPMap/SpectrumParts.lean` of the folder `TauCeti/Analysis/InnerProductSpace`, and
 the spectrum of a multiplication operator as an essential range is in
-`TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Spectrum.lean`. The compression spectrum, the mapping theorem for the parts of
+`TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Spectrum.lean`, with its eigenvalues in `Basic.lean` of the same
+folder. Mathlib shows that the spectrum consists of eigenvalues for a space of finite dimension, in
+`Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, and it has the spectrum of $a^*$ in an algebra with an involution, in
+`Mathlib/Algebra/Algebra/Spectrum/Basic.lean`. The compression spectrum, the mapping theorem for the parts of
 the spectrum, and the examples of the Volterra operator and of the differentiation operators on an interval were not found in Mathlib or in
 Tau Ceti.
