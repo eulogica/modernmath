@@ -416,6 +416,8 @@ derivative (Theorem 3 of {cite}`Zahorski1946`).
 % formalisation-note
 
 The formalisation links on this page point to Mathlib, to the file `Mathlib/Analysis/Calculus/Rademacher.lean` (by Sébastien
-Gouëzel) and, for the measurability of the derivatives, to `LineDeriv/Measurable.lean` (by the same author) and `FDeriv/Measurable.lean` (by Sébastien Gouëzel and Yury Kudryashov) in the same directory, and to
+Gouëzel) and, for the measurability of the derivatives, to `LineDeriv/Measurable.lean` (by the same author) and `FDeriv/Measurable.lean` (by Sébastien Gouëzel and Yury Kudryashov) in the same directory. The bounds for the norms of the derivatives are in `LineDeriv/Basic.lean` (by Sébastien Gouëzel) and
+`FDeriv/Basic.lean` (by Jeremy Avigad, Sébastien Gouëzel, and Yury Kudryashov) there, and the extension of Lipschitz maps is in
+`Mathlib/Analysis/Normed/Module/FiniteDimension.lean` (by Sébastien Gouëzel). Other links point to
 Tau Ceti, to the files `Calculus/Rademacher.lean`, `Calculus/FDeriv/InfDist.lean`, `Sobolev/WeakDeriv/Lipschitz.lean`, and `Sobolev/W1p/LevelSet.lean` in the directory
-`TauCeti/Analysis` (by the Tau Ceti contributors). The proof in Mathlib is the one of this page.
+`TauCeti/Analysis` and to `TauCeti/Geometry/Manifold/Riemannian/Gradient/DistanceToSet.lean` (by the Tau Ceti contributors). The proof in Mathlib is the one of this page.

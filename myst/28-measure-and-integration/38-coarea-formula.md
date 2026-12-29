@@ -454,5 +454,6 @@ functions later (Theorems 13.1 and 18.1 of {cite}`Maggi2012`).
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, to the files in `TauCeti/MeasureTheory/Function/Coarea` and to `TauCeti/Analysis/InnerProductSpace/NormDet.lean` (by the Tau Ceti contributors). Integration over spheres and over the points at a given distance from a set is in the files `Polar.lean` and `SurfaceArea.lean` of the directory `TauCeti/Geometry/Euclidean/Volume`. Some properties of the coarea factor follow from `Mathlib/Analysis/InnerProductSpace/NormDet.lean` (by Weiyi Wang). The coarea factor of a linear map is written in both libraries as the Jacobian
+The formalisation links on this page point to Tau Ceti, to the files in `TauCeti/MeasureTheory/Function/Coarea` and to
+`TauCeti/Analysis/InnerProductSpace/NormDet.lean`, `TauCeti/LinearAlgebra/ExteriorPower/Plucker.lean`, and `TauCeti/MeasureTheory/Measure/Hausdorff.lean` (by the Tau Ceti contributors). Integration over spheres and over the points at a given distance from a set is in the files `Polar.lean` and `SurfaceArea.lean` of the directory `TauCeti/Geometry/Euclidean/Volume`. Some properties of the coarea factor follow from `Mathlib/Analysis/InnerProductSpace/NormDet.lean` (by Weiyi Wang). The coarea factor of a linear map is written in both libraries as the Jacobian
 of the adjoint map. The coarea formula was not found in Mathlib at this commit.

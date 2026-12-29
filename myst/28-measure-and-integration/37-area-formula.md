@@ -462,8 +462,9 @@ to the set at every point, and he computes with it the normalised Hausdorff meas
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, to the file `Mathlib/Analysis/InnerProductSpace/NormDet.lean` (by Weiyi Wang), and to Tau Ceti, to the
+The formalisation links on this page point to Mathlib, to the files `Mathlib/Analysis/InnerProductSpace/NormDet.lean` (by Weiyi Wang),
+`Mathlib/MeasureTheory/Function/Jacobian.lean` (by Sébastien Gouëzel), and `Mathlib/LinearAlgebra/CrossProduct.lean` (by Martin Dvorak, Kyle Miller, and Eric Wieser), and to Tau Ceti, to the
 files in `TauCeti/MeasureTheory/Function/AreaFormula` and to other files that are named in the links (by the Tau Ceti contributors). The area formula for locally Lipschitz maps on open sets is in
-`TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/AreaFormula.lean`, for maps to a Riemannian manifold. The Jacobian is called
-`LinearMap.normDet` there, and the measure is the multiple `euclideanHausdorffMeasure` of the Hausdorff measure, which is normalised so that it agrees with Lebesgue measure on
+`TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/AreaFormula.lean`, for maps to a Riemannian manifold. In both libraries the Jacobian of a linear map is called
+`LinearMap.normDet`, and the measure is the multiple `euclideanHausdorffMeasure` of the Hausdorff measure, which is normalised so that it agrees with Lebesgue measure on
 Euclidean spaces.
