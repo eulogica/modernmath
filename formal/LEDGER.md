@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20662 | 5957 | 0 | 26619 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20665 | 5957 | 0 | 26622 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1913,6 +1913,7 @@ group.
 | `CategoryTheory.Equivalence.enoughProjectives_iff` | Mathlib | theorem | `Mathlib/CategoryTheory/Preadditive/Projective/Basic.lean`, line 256 | `thm:projective-objects-and-adjoint-functors` | Mathlib |  |
 | `CategoryTheory.Equivalence.inverseLinear` | Mathlib | instance | `Mathlib/CategoryTheory/Linear/LinearFunctor.lean`, line 139 | `prop:linear-functors` | Mathlib |  |
 | `CategoryTheory.Equivalence.inverseMonoidal` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 1136 | `prop:monoidal-equivalences` | Mathlib |  |
+| `CategoryTheory.Equivalence.inverse_additive` | Mathlib | instance | `Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean`, line 245 | `prop:linear-functors` | Mathlib |  |
 | `CategoryTheory.Equivalence.isEquivalence_functor` | Mathlib | instance | `Mathlib/CategoryTheory/Equivalence.lean`, line 595 | `thm:equivalence-criterion` | Mathlib |  |
 | `CategoryTheory.Equivalence.mapCommMon` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/CommMon_.lean`, line 281 | `prop:functors-and-commutative-monoids` | Mathlib |  |
 | `CategoryTheory.Equivalence.mapMon` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Mon.lean`, line 1071 | `thm:monoidal-functors-preserve-monoids` | Mathlib |  |
@@ -2087,6 +2088,8 @@ group.
 | `CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.isIso_hom` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean`, line 561 | `prop:kan-fully-faithful` | Mathlib |  |
 | `CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.isRightKanExtension` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean`, line 552 | `thm:pointwise-kan` | Mathlib |  |
 | `CategoryTheory.Functor.RightExtension.coneAt` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean`, line 405 | `def:pointwise-kan-extension` | Mathlib |  |
+| `CategoryTheory.Functor.additive_of_full_essSurj_comp` | Mathlib | lemma | `Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean`, line 110 | `prop:linear-functors` | Mathlib |  |
+| `CategoryTheory.Functor.additive_of_iso` | Mathlib | lemma | `Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean`, line 98 | `prop:linear-functors` | Mathlib |  |
 | `CategoryTheory.Functor.additive_of_preservesBinaryBiproducts` | Mathlib | theorem | `Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean`, line 221 | `def:additive-category` | Mathlib |  |
 | `CategoryTheory.Functor.additive_of_preserves_binary_products` | Mathlib | lemma | `Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean`, line 228 | `cor:adjoints-abelian`, `prop:additive-adjoint-functors`, `thm:functors-that-preserve-kernels` | Mathlib |  |
 | `CategoryTheory.Functor.asEquivalence` | Mathlib | def | `Mathlib/CategoryTheory/Equivalence.lean`, line 627 | `thm:equivalence-criterion` | Mathlib |  |

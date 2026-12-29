@@ -14477,6 +14477,14 @@
    "start": 1134,
    "kind": "def"
   },
+  "CategoryTheory.Equivalence.inverse_additive": {
+   "file": "Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean",
+   "module": "Mathlib.CategoryTheory.Preadditive.AdditiveFunctor",
+   "line": 245,
+   "end": 246,
+   "start": 245,
+   "kind": "instance"
+  },
   "CategoryTheory.Equivalence.isEquivalence_functor": {
    "file": "Mathlib/CategoryTheory/Equivalence.lean",
    "module": "Mathlib.CategoryTheory.Equivalence",
@@ -15907,6 +15915,22 @@
    "end": 413,
    "start": 402,
    "kind": "def"
+  },
+  "CategoryTheory.Functor.additive_of_full_essSurj_comp": {
+   "file": "Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean",
+   "module": "Mathlib.CategoryTheory.Preadditive.AdditiveFunctor",
+   "line": 110,
+   "end": 122,
+   "start": 110,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Functor.additive_of_iso": {
+   "file": "Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean",
+   "module": "Mathlib.CategoryTheory.Preadditive.AdditiveFunctor",
+   "line": 98,
+   "end": 102,
+   "start": 98,
+   "kind": "lemma"
   },
   "CategoryTheory.Functor.additive_of_preservesBinaryBiproducts": {
    "file": "Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean",

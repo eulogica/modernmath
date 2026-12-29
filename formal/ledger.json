@@ -24787,6 +24787,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Equivalence.inverse_additive",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean",
+  "kind": "instance",
+  "line": 245,
+  "labels": [
+   "prop:linear-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Equivalence.isEquivalence_functor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Equivalence.lean",
@@ -27050,6 +27063,32 @@
   "line": 405,
   "labels": [
    "def:pointwise-kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.additive_of_full_essSurj_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "prop:linear-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.additive_of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:linear-functors"
   ],
   "sha256": null,
   "group": 2,
