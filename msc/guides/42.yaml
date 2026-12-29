@@ -1,13 +1,22 @@
 # The reading guides of the area 42-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 42-XX:
   title: Harmonic analysis on Euclidean spaces
-  topics: the Stockwell transform
+  topics: Fourier series, orthogonal polynomials, and the Stockwell transform
   description: >-
-    Harmonic analysis on Euclidean spaces in ModernMath: the Stockwell transform, which
-    represents a function by time and frequency.
+    Harmonic analysis on Euclidean spaces in ModernMath: Fourier series with their convergence
+    and summability, orthogonal polynomials, and the Stockwell transform.
   about:
     - >-
-      Harmonic analysis represents functions by waves. The
+      Harmonic analysis represents functions by waves. A periodic function is represented by
+      its [Fourier series](42-harmonic-analysis/02-fourier-series), whose frequencies are
+      integers. For square integrable functions this is an expansion in an orthonormal basis.
+      The [convergence at a point](42-harmonic-analysis/03-pointwise-convergence-fourier-series)
+      is a more delicate question, and the
+      [means of the partial sums](42-harmonic-analysis/04-summability-fourier-series) behave
+      better than the partial sums.
+    - >-
+      [Orthogonal polynomials](42-harmonic-analysis/05-orthogonal-polynomials) take the place
+      of the waves for a measure on the real line. The
       [Stockwell transform](42-harmonic-analysis/01-stockwell-transform) represents a function
       on the real line as a function of time and frequency, by means of a window whose width
       is inversely proportional to the frequency.
@@ -17,19 +26,31 @@
       harmonic analysis on groups in the area [Abstract harmonic analysis](43-XX).
 42Axx:
   title: Harmonic analysis in one variable
-  topics: the Stockwell transform
+  topics: Fourier series, their convergence and summability, and the Stockwell transform
   description: >-
-    Harmonic analysis in one variable in ModernMath: the Stockwell transform, its admissible
-    windows, and its Plancherel and inversion formulas.
+    Harmonic analysis in one variable in ModernMath: Fourier series, criteria for their
+    convergence, Fejér's theorem, the Gibbs phenomenon, and the Stockwell transform.
   about:
+    - >-
+      The page on [Fourier series](42-harmonic-analysis/02-fourier-series) has the theory in
+      the mean, with Parseval's identity, the uniqueness of the coefficients, and their decay
+      for smooth functions. The page on
+      [convergence at a point](42-harmonic-analysis/03-pointwise-convergence-fourier-series)
+      treats the Dirichlet kernel, Dini's criterion, the Dirichlet–Jordan theorem,
+      divergence, and the Gibbs phenomenon. The page on
+      [summability](42-harmonic-analysis/04-summability-fourier-series) has Fejér's theorem
+      and the Poisson integral.
+    - >-
+      The same series give the solutions of the
+      [heat equation](35-partial-differential-equations/19-heat-equation-fourier-series),
+      in the area [Partial differential equations](35-XX).
     - >-
       The [Stockwell transform](42-harmonic-analysis/01-stockwell-transform) modulates like
       the short-time Fourier transform, and dilates its window like the wavelet transform. Its
       page treats the admissible windows, the Plancherel formula, and the inversion formula.
     - >-
-      This sub-area is also for trigonometric polynomials and series, the convergence and
-      summability of Fourier series, Fourier transforms, multipliers, conjugate functions,
-      uniqueness, and almost periodic functions.
+      This sub-area is also for Fourier transforms, multipliers, conjugate functions, and
+      almost periodic functions.
 42Bxx:
   title: Harmonic analysis in several variables
   topics: MSC2020 subjects
@@ -42,10 +63,16 @@
       relations with partial differential equations.
 42Cxx:
   title: Nontrigonometric harmonic analysis
-  topics: MSC2020 subjects
+  topics: orthogonal polynomials
   description: >-
-    Nontrigonometric harmonic analysis: the sub-area 42Cxx of MSC2020 and its subjects.
+    Nontrigonometric harmonic analysis in ModernMath: orthogonal polynomials, their recurrence,
+    their zeros, their completeness, and the classical examples.
   about:
     - >-
-      This sub-area is for harmonic analysis with other systems than the trigonometric one:
-      orthogonal functions and polynomials, frames, completeness, and wavelets.
+      The [orthogonal polynomials](42-harmonic-analysis/05-orthogonal-polynomials) of a measure
+      on the real line satisfy a recurrence with three terms, and their zeros are real and
+      simple. The page treats the general theory, the Legendre polynomials, the Chebyshev
+      polynomials, the Hermite polynomials, and the Laguerre polynomials.
+    - >-
+      This sub-area is also for other systems of orthogonal functions, for frames, for
+      completeness, and for wavelets.
