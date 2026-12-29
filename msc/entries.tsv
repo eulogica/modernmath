@@ -475,6 +475,7 @@ stem	primary	secondary	note
 26-real-functions/15-rademacher-theorem	26B05	26A16 46E35	Lipschitz functions (26A16); weak derivatives and Sobolev spaces (46E35)
 26-real-functions/13-divergence-theorem-on-boxes	26B20	26B12 30E20	the divergence of a vector field (26B12); integrals over the boundary of a rectangle in the complex plane (30E20)
 26-real-functions/14-curve-integrals	26B20	58A10 30E20	differential forms of degree one (58A10); integrals of holomorphic functions along curves (30E20)
+26-real-functions/16-surface-integrals-divergence-theorem	26B20	26B15 28A75	integrals over surfaces (26B15); the Hausdorff measure of surfaces (28A75)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 28-measure-and-integration/02-constructions-of-measurable-spaces	28A05	28A20	
 28-measure-and-integration/03-contents-on-rings-of-sets	28A12	28A05 60A10	

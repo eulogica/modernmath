@@ -94,7 +94,9 @@
       [change of variables](26-real-functions/10-change-of-variables) in integrals. The
       [divergence theorem](26-real-functions/13-divergence-theorem-on-boxes) and the
       [integrals of one-forms along curves](26-real-functions/14-curve-integrals) relate
-      integrals over a region or a curve to values on its boundary.
+      integrals over a region or a curve to values on its boundary. For regions with a smooth
+      boundary, and for surfaces in space, this is done by the theorems on
+      [surface integrals](26-real-functions/16-surface-integrals-divergence-theorem).
     - >-
       This sub-area is also for convexity and bounded variation in several variables, Hölder
       conditions, and the representation of functions by superposition.
