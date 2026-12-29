@@ -29137,6 +29137,14 @@
    "start": 204,
    "kind": "def"
   },
+  "ContMDiff.add_section": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/ContMDiffSection.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection",
+   "line": 70,
+   "end": 72,
+   "start": 70,
+   "kind": "lemma"
+  },
   "ContMDiff.clm_bundle_apply": {
    "file": "Mathlib/Geometry/Manifold/VectorBundle/Hom.lean",
    "module": "Mathlib.Geometry.Manifold.VectorBundle.Hom",
@@ -29280,6 +29288,30 @@
    "end": 201,
    "start": 192,
    "kind": "def"
+  },
+  "ContMDiffOn.add_section": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/ContMDiffSection.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection",
+   "line": 66,
+   "end": 68,
+   "start": 66,
+   "kind": "lemma"
+  },
+  "ContMDiffOn.smul_section": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/ContMDiffSection.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection",
+   "line": 130,
+   "end": 132,
+   "start": 130,
+   "kind": "lemma"
+  },
+  "ContMDiffOn.smul_section_of_tsupport": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/ContMDiffSection.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection",
+   "line": 183,
+   "end": 191,
+   "start": 179,
+   "kind": "lemma"
   },
   "ContMDiffSection": {
    "file": "Mathlib/Geometry/Manifold/VectorBundle/ContMDiffSection.lean",
@@ -35376,6 +35408,14 @@
    "end": 145,
    "start": 141,
    "kind": "def"
+  },
+  "DifferentiableAt.continuousAlternatingMapCompContinuousLinearMap": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/ContinuousAlternatingMap.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.ContinuousAlternatingMap",
+   "line": 138,
+   "end": 144,
+   "start": 138,
+   "kind": "theorem"
   },
   "DifferentiableOn": {
    "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
@@ -61819,6 +61859,14 @@
    "end": 132,
    "start": 124,
    "kind": "structure"
+  },
+  "IsLocalFrameOn.contMDiffOn_of_coeff": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/LocalFrame.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.LocalFrame",
+   "line": 250,
+   "end": 261,
+   "start": 248,
+   "kind": "lemma"
   },
   "IsLocalHomeomorph": {
    "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
@@ -151358,6 +151406,14 @@
    "start": 101,
    "kind": "lemma"
   },
+  "isClosed_diagonal": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 167,
+   "end": 168,
+   "start": 166,
+   "kind": "theorem"
+  },
   "isClosed_discrete": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -160885,6 +160941,14 @@
    "line": 103,
    "end": 106,
    "start": 101,
+   "kind": "theorem"
+  },
+  "triple_product_permutation": {
+   "file": "Mathlib/LinearAlgebra/CrossProduct.lean",
+   "module": "Mathlib.LinearAlgebra.CrossProduct",
+   "line": 95,
+   "end": 98,
+   "start": 94,
    "kind": "theorem"
   },
   "tsum_geometric_le_of_norm_lt_one": {
