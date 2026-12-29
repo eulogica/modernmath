@@ -98,7 +98,7 @@ The first claim also holds for every point $u\in N\cap W^+$ with $u_k=0$ and the
 invertible.
 
 (4) The first claim follows from the equation $D\varphi(u)=D\psi(\chi(u))\circ D\chi(u)$ in (2). Let $\varphi$ be a boundary chart of $M$ with points $(u',0)$ in its domain. By (3) a point $\varphi(u)$ with $u\in W^+$ belongs to $\partial M$ if and only if $u_k=0$. So $\partial M\cap V$ is
-the image of the map $u'\mapsto\varphi(u',0)$. This map is of class $C^r$ and injective, its derivatives are injective, and its inverse map is continuous. So it is a chart of $\partial M$, and every point of $\partial M$ belongs to the image of such a chart.
+the image of the map $u'\mapsto\varphi(u',0)$. This map is of class $C^r$ and injective, its derivatives are injective, and its inverse map is continuous. So it is a chart of $\partial M$, and every point of $\partial M$ belongs to the image of such a chart. These charts are interior charts of $\partial M$. By (3) for the surface $\partial M$ it follows that $\partial M$ has no boundary points.
 :::
 
 The integral of a function $g$ over a surface $M$ of dimension $k$ is its integral over $M$ with respect to the measure $\sigma_k$. It is called a *surface integral*. The definition uses no charts, and the next proposition computes the integral in a chart.
@@ -182,20 +182,22 @@ Let $n\geq2$, and let $M\subseteq\mathbb{R}^n$ be a surface of dimension $n-1$ a
 :::{prf:proposition} Unit normal fields
 :label: prop-unit-normal-fields
 
-1. Let $M\subseteq\mathbb{R}^3$ be a surface of dimension $2$ and class $C^1$ with a unit normal field $\nu$. Every point of $M$ belongs to $\varphi(W^+)$ for a chart $\varphi$ of $M$ that is positive for $\nu$, with the domain $W^+$. If $\varphi$ is such a chart, $B\subseteq W^+$ is a Borel set, and $F$ is a bounded Borel vector field on $M$ that is $0$ outside a compact subset of $M$, then
+In (2) and (3) let $n\geq2$ be an integer.
+
+1. Let $M\subseteq\mathbb{R}^3$ be a surface of dimension $2$ and class $C^1$ with a unit normal field $\nu$. Every point of $M$ belongs to $\varphi(W^+)$ for a chart $\varphi$ of $M$ that is positive for $\nu$, with the domain $W^+$. If $M$ is of class $C^r$, then the chart can be chosen of class $C^r$. If $\varphi$ is a positive chart, $B\subseteq W^+$ is a Borel set, and $F$ is a bounded Borel vector field on $M$ that is $0$ outside a compact subset of $M$, then
 
    $$
    \int_{\varphi(B)}\langle F,\nu\rangle\,d\sigma_2=\int_B\langle F(\varphi(u)),\,\partial_1\varphi(u)\times\partial_2\varphi(u)\rangle\,du .
    $$
 
-1. Let $n\geq2$, let $D\subseteq\mathbb{R}^n$ and $V\subseteq\mathbb{R}^n$ be open sets, and let $f\colon V\to\mathbb{R}$ be a function of class $C^1$ without zeros of the gradient such that $D\cap V=\{x\in V:f(x)<0\}$. Then $\partial D\cap V=\{x\in V:f(x)=0\}$. For $p\in\partial D\cap V$ let $\nu(p)=\nabla f(p)/|\nabla f(p)|$. This is the only unit vector $e$ that is orthogonal to the tangent space of the surface
+1. Let $D\subseteq\mathbb{R}^n$ and $V\subseteq\mathbb{R}^n$ be open sets, and let $f\colon V\to\mathbb{R}$ be a function of class $C^1$ without zeros of the gradient such that $D\cap V=\{x\in V:f(x)<0\}$. Then $\partial D\cap V=\{x\in V:f(x)=0\}$. For $p\in\partial D\cap V$ let $\nu(p)=\nabla f(p)/|\nabla f(p)|$. This is the only unit vector $e$ that is orthogonal to the tangent space of the surface
    $\partial D\cap V$ at $p$ and has the property that $p-te\in D$ and $p+te\notin\overline D$ for all sufficiently small $t>0$. If $D$ is a Lipschitz domain, then $\nu$ is equal to the outward unit normal of $D$ in {prf:ref}`def-surface-measure` at almost every point of $\partial D\cap V$ with respect to $\sigma_{n-1}$.
 1. Let $D\subseteq\mathbb{R}^n$ be an open set with a boundary of class $C^1$ and with $\partial D\neq\varnothing$. Then $\partial D$ is a surface of dimension $n-1$ and class $C^1$ without boundary. Every point of $\partial D$ has a neighbourhood $V$ with a function $f$ as in (2). So the vectors $\nu(p)$ of (2) form a unit normal field of $\partial D$, which is called the *outward unit normal field* of $D$.
 :::
 
 :::{prf:proof}
 (1) Let $\varphi\colon W\to V$ be a chart of $M$, let $u_0\in W^+$, and suppose that $W$ is a ball with the centre $u_0$. Then $W^+$ is convex. The vector $a(u)=\partial_1\varphi(u)\times\partial_2\varphi(u)$ is not $0$, and it is orthogonal to $T_{\varphi(u)}M$. So $a(u)=c(u)\,\nu(\varphi(u))$ for $u\in W^+$ with $c(u)=\langle a(u),\nu(\varphi(u))\rangle\neq0$. The
-function $c$ is continuous on $W^+$, so it has a constant sign. If $c<0$, we take the chart $(u_1,u_2)\mapsto\varphi(-u_1,u_2)$ in the place of $\varphi$. For this chart $a(u)$ is replaced by $-a(-u_1,u_2)$. So one of the two charts is positive. The formula follows from {prf:ref}`prop-surface-integrals-in-charts`(1), because
+function $c$ is continuous on $W^+$, so it has a constant sign. If $c<0$, we take the chart $(u_1,u_2)\mapsto\varphi(-u_1,u_2)$ in the place of $\varphi$. For this chart $a(u)$ is replaced by $-a(-u_1,u_2)$. So one of the two charts is positive. It has the same class as the given chart. The formula follows from {prf:ref}`prop-surface-integrals-in-charts`(1), because
 $J\varphi\cdot(\nu\circ\varphi)=\partial_1\varphi\times\partial_2\varphi$ on $W^+$. The function $\langle F,\nu\rangle$ is integrable, since it is bounded and is $0$ outside a compact subset of $M$, which has finite measure.
 
 (2) Let $p\in\partial D\cap V$. Then $p\notin D$, so $f(p)\geq0$, and $p$ is a limit of points of $D$, so $f(p)\leq0$. Conversely, let $p\in V$ and $f(p)=0$. The derivative of $f(p+te)$ at $t=0$ is $|\nabla f(p)|>0$ for $e=\nu(p)$. So $f(p-te)<0$ and $f(p+te)>0$ for all sufficiently small $t>0$. Hence $p\in\partial D$, and $e$ has the property in the statement, because $f\leq0$ on
@@ -560,22 +562,22 @@ $\partial_2\varphi(2\pi,0)=-\partial_2\varphi(0,0)$. So $a(2\pi)=-a(0)$, whereas
 % history
 
 In his memoir of 1813 on the attraction of ellipsoids Gauss considered integrals over the surface
-of a body, in which the angles between the outward normal and other directions occur. He proved
-four theorems. The volume of the body is the integral of $x_1\nu_1$ over its surface. The
+of a body, in which the angles between the outward normal and other directions occur. In Articles 3
+to 6 he proved four theorems. The volume of the body is the integral of $x_1\nu_1$ over its surface. The
 attraction of the body on a point is an integral over its surface. For the integral of
 {prf:ref}`cor-gauss-law-for-the-flux`, with the opposite sign, he found the values $0$, $-2\pi$,
 and $-4\pi$ if the point lies outside the body, on its surface, or in its interior (Articles 3–6,
-pp. 6–8 of {cite}`Gauss1813`). Kellogg reports that Lagrange had reduced triple integrals to
+pp. 5–9 of {cite}`Gauss1813`). Kellogg reports that Lagrange had reduced triple integrals to
 double integrals in a paper of 1760–61 on the propagation of sound (p. 38 of {cite}`Kellogg1929`).
 Green's essay of 1828 contains the second identity of {prf:ref}`cor-green-identities` for
 functions on a solid body. The proof is an integration by parts in the direction of each
-coordinate axis, and it goes through the first identity (Article 3, pp. 23–25 of
+coordinate axis, and it goes through the first identity (Article 3, pp. 23–26 of
 {cite}`Green1828`).
 
 The proof of the theorem on the curl was a question in the examination paper that Stokes set for
-the Smith's Prize in February 1854 (p. 320 of {cite}`Stokes1905`). A note of the editor on the
-same page says that Maxwell traced the theorem to this paper, and that Lord Kelvin had stated it
-in a letter of 1850. Kellogg's book of 1929 contains proofs of the divergence theorem for bodies
+the Smith's Prize in February 1854 (p. 320 of {cite}`Stokes1905`). A note of the editor
+says that Maxwell traced the theorem to this paper, and that Lord Kelvin had stated it in a letter
+of 1850 (pp. 320–321 of {cite}`Stokes1905`). Kellogg's book of 1929 contains proofs of the divergence theorem for bodies
 whose surface consists of finitely many smooth pieces and of Stokes' theorem for surfaces of this
 kind (Chapter IV, pp. 85–121 of {cite}`Kellogg1929`). Rudin deduces the theorems of Green and
 Stokes and the divergence theorem from the general theorem of Stokes for differential forms on
@@ -596,5 +598,5 @@ are in Section 3.3.4 of {cite}`EvansGariepy2015`, as applications of the area fo
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors), except for the divergence theorem on boxes, which is in Mathlib. The integral over the image of a parametrisation is in `TauCeti/MeasureTheory/Function/AreaFormula/Integral.lean`, the divergence theorem for Lipschitz domains is in
-`TauCeti/Analysis/BoundedVariation/LipschitzDomain/OuterNormal.lean`, Green's theorem for a simple closed curve is in the folder `TauCeti/Analysis/Green`, and Stokes' theorem for differential forms on manifolds with boundary is in the folder `TauCeti/Geometry/Manifold/DifferentialForm/Integration`. Surfaces with boundary in
-$\mathbb{R}^n$ and Stokes' theorem for the curl were not found in Mathlib at this commit.
+`TauCeti/Analysis/BoundedVariation/LipschitzDomain/OuterNormal.lean`, Green's theorem for a simple closed curve is in the folder `TauCeti/Analysis/Green`, level sets as manifolds are in the folder `TauCeti/Geometry/Manifold/RegularValue/Level`, and Stokes' theorem for differential forms on manifolds with boundary is in the folder `TauCeti/Geometry/Manifold/DifferentialForm/Integration`. Surfaces with boundary in
+$\mathbb{R}^n$ and Stokes' theorem for the curl were not found in Mathlib or Tau Ceti at these commits.

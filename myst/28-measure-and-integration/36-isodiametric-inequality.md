@@ -232,9 +232,9 @@ A set of diameter $d$ need not lie in a ball of radius $d/2$, and this is why th
 
 :::{prf:proof}
 (1) Let $\varepsilon_0,\dots,\varepsilon_n$ be the standard basis of $\mathbb{R}^{n+1}$. The points $v_i=\varepsilon_i/\sqrt2$ have mutual distances
-$1$, and they lie in the hyperplane $\{x:\sum_ix_i=1/\sqrt2\}$, which is isometric to $\mathbb{R}^n$. Let $K$ be the convex hull. As in Step 1 of
-the proof of {prf:ref}`prop-equality-in-the-isodiametric-inequality`, the diameter of $K$ is the diameter of $\{v_0,\dots,v_n\}$, which
-is $1$. Let $g=\frac1{n+1}\sum_iv_i$. Then $|v_i-g|^2=|v_i|^2-|g|^2=\frac12-\frac1{2(n+1)}=\frac n{2(n+1)}$. For every point $p$ of the hyperplane
+$1$, and they lie in the hyperplane $\{x:\sum_ix_i=1/\sqrt2\}$, which is isometric to $\mathbb{R}^n$. Let $K$ be the convex hull. The closed ball
+of radius $1$ about a vertex is convex and contains all the vertices, so it contains $K$. Hence for every point of $K$ the closed ball of radius $1$
+about this point contains all the vertices, and so it contains $K$. This shows that $K$ has the diameter $1$. Let $g=\frac1{n+1}\sum_iv_i$. Then $|v_i-g|^2=|v_i|^2-|g|^2=\frac12-\frac1{2(n+1)}=\frac n{2(n+1)}$. For every point $p$ of the hyperplane
 
 $$
 \sum_{i=0}^n|v_i-p|^2=\sum_{i=0}^n|v_i-g|^2+(n+1)|g-p|^2\geq\frac n2 ,
@@ -339,7 +339,8 @@ $U$ of $L(E)$ onto a proper subspace of $E$. This subspace is a null set of $\la
 {prf:ref}`thm-normalised-hausdorff-measure-and-lebesgue-measure`, and both sides of the formula are $0$.
 
 Let $L$ be injective. Then there is a linear isometry $U$ of $L(E)$ onto $E$. The map $T=U\circ L\colon E\to E$ is bijective, and
-$\langle T(x),T(y)\rangle=\langle L(x),L(y)\rangle$ for all $x,y\in E$. So $L^*L=T^*T$, and $\det(L^*L)=\det(T)^2>0$. By
+$\langle T(x),T(y)\rangle=\langle L(x),L(y)\rangle$ for all $x,y\in E$. So $L^*L=T^*T$. In an orthonormal basis of $E$ the matrix of $T^*$ is the transpose of
+the matrix of $T$, and so $\det(L^*L)=\det(T)^2>0$ by {prf:ref}`prop-determinant-transpose`. By
 {prf:ref}`prop-haar-measures-on-vector-spaces`(2) we have $\lambda_E(T(B))=|\det T|\,\lambda_E(B)$ for every Borel set $B$, and since $T$ and
 $T^{-1}$ map Borel sets to Borel sets, $\lambda_E^*(T(A))=|\det T|\,\lambda_E^*(A)$ for every set $A$. The map $U$ keeps distances. So
 
@@ -359,7 +360,9 @@ symmetric about a given line and has a smaller perimeter (§3 of {cite}`Steiner1
 the same for convex solids and a plane in place of the line (§11 of {cite}`Steiner1838`). Steiner
 symmetrisation has its name from this work.
 
-The proof of the isodiametric inequality with one symmetrisation for each coordinate is in the
+Böröczky and Sagmeister ascribe the isodiametric inequality to a paper of Bieberbach of 1915 for
+the plane, and to a paper of Urysohn of 1924 for $\mathbb{R}^n$ (p. 1 of
+{cite}`BoroczkySagmeister2020`). The proof with one symmetrisation for each coordinate is in the
 books of Fremlin (264H of {cite}`Fremlin2003`), Evans and Gariepy (Theorem 2.4 of
 {cite}`EvansGariepy2015`), and Maggi (Theorem 3.11 of {cite}`Maggi2012`). Evans and Gariepy follow
 Hardt, and credit to Tam the remark that the coordinate directions suffice (p. 100 of
@@ -376,6 +379,6 @@ the multiple of {prf:ref}`def-normalised-hausdorff-measure` normalised Hausdorff
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the files are `Mathlib/Geometry/Euclidean/Volume/Measure.lean`
-and `Mathlib/Analysis/InnerProductSpace/NormDet.lean` (by Weiyi Wang). In Tau Ceti (by the Tau Ceti contributors) the Steiner symmetrisation and the isodiametric
-inequality are in the files `Steiner/Basic.lean` and `Isodiametric.lean` of the directory `TauCeti/MeasureTheory/Measure/Lebesgue`, and the images
-of linear maps are cases of the area formula, in `TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean`. Tau Ceti derives the isodiametric inequality and its case of equality from the Brunn–Minkowski inequality.
+and `Mathlib/Analysis/InnerProductSpace/NormDet.lean` (by Weiyi Wang). The second one contains the measure of linear images. In Tau Ceti (by the Tau Ceti contributors) the Steiner symmetrisation and the isodiametric
+inequality are in the files `Steiner/Basic.lean` and `Isodiametric.lean` of the directory `TauCeti/MeasureTheory/Measure/Lebesgue`, and the value
+of the factor in the normalised Hausdorff measure is in `TauCeti/Geometry/Euclidean/Volume/Measure.lean`. Tau Ceti derives the isodiametric inequality and its case of equality from the Brunn–Minkowski inequality.

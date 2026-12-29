@@ -60,7 +60,7 @@ Let $L\colon E\to F$ be as in {prf:ref}`def-coarea-factor`.
 (1) We have $J(L^*)^2=\det(L^{**}L^*)=\det(LL^*)$. So $C(L)=0$ if and only if $L^*$ is not injective, that is, if and only if $L$ is not surjective. The
 other claims follow from {prf:ref}`prop-properties-of-jacobians`(2) and (4), because $\|L^*\|=\|L\|$.
 
-(2) Since $VV^*$ is the identity map, $(TLV)(TLV)^*=T(LL^*)T^*$, and the determinant of this map is $\det(T)^2C(L)^2$. Let $n=m$, and let $U\colon F\to E$ be a linear isometry
+(2) Since $VV^*$ is the identity map, $(TLV)(TLV)^*=T(LL^*)T^*$, and the determinant of this map is $\det(T)^2C(L)^2$, because $\det T^*=\det T$ by {prf:ref}`prop-determinant-transpose`. Let $n=m$, and let $U\colon F\to E$ be a linear isometry
 onto $E$. Then $J(L)=|\det(UL)|$ by {prf:ref}`prop-properties-of-jacobians`(1). The determinant of $LL^*$ is that of $U(LL^*)U^*=(UL)(UL)^*$, which is $\det(UL)^2$.
 
 (3) The image of $L^*$ is contained in $P$. So $LL^*=(L|_P)(L|_P)^*$, and $\dim P=m$. By (2) we get $C(L)=C(L|_P)=J(L|_P)$.
@@ -163,8 +163,8 @@ $y\mapsto\sigma_{n-m}(A\cap f^{-1}(y))$ is measurable. If $\lambda_n(A)=0$, then
 :::{prf:proof}
 The set $\Omega$ is the union of a sequence of balls $B_i$ such that $f$ is Lipschitz on $B_i$. If $A$ is a null set, then $\sigma_n(A\cap B_i)=0$, and {prf:ref}`lem-eilenberg-inequality`(1), for $s=n-m$ and the restriction of $f$
 to $A\cap B_i$, shows that $\sigma_{n-m}(A\cap B_i\cap f^{-1}(y))=0$ for almost every $y$. So the last claim holds. In general, $A$ is the union of a null set $N$ and of compact sets $K_1\subseteq K_2\subseteq\cdots$, by the regularity of Lebesgue measure. For almost every $y$ the set
-$A\cap f^{-1}(y)$ is the union of a set of measure zero and of the compact sets $K_j\cap f^{-1}(y)$, and its measure is the limit of the numbers $\sigma_{n-m}(K_j\cap f^{-1}(y))$. These are Borel functions of $y$ by
-{prf:ref}`lem-eilenberg-inequality`(2), because $f$ is Lipschitz on $K_j$.
+$A\cap f^{-1}(y)$ is the union of a set of measure zero and of the compact sets $K_j\cap f^{-1}(y)$. The former is contained in a Borel set of measure zero by {prf:ref}`prop-hausdorff-measures`(2). So $A\cap f^{-1}(y)$ is $\sigma_{n-m}$-measurable, and its measure is the limit of the numbers $\sigma_{n-m}(K_j\cap f^{-1}(y))$. These are Borel functions of $y$ by
+{prf:ref}`lem-eilenberg-inequality`(2), because $f$ is Lipschitz on $K_j$ by {prf:ref}`prop-locally-lipschitz`(3).
 :::
 
 (sec-coarea-main)=
@@ -360,7 +360,7 @@ Let $A\subseteq\mathbb{R}^n$ be a nonempty closed set, let $d(x)$ be the distanc
 (1) By {prf:ref}`prop-differentiability-of-distance-functions`(2) the function $d$ is $1$-Lipschitz, and $|\nabla d|=1$ almost everywhere on $\mathbb{R}^n\setminus A$. So the claim is {prf:ref}`thm-integration-over-level-sets` for $m=1$ and the restriction of $d$ to
 $\mathbb{R}^n\setminus A$, on which $d>0$.
 
-(2) By (1) we have $v(r)=\lambda_n(A)+\int_0^r\sigma_{n-1}(S_t)\,dt$, and this number is finite. So $v$ is absolutely continuous, and its derivative is the integrand almost everywhere.
+(2) By (1) we have $v(r)=\lambda_n(A)+\int_0^r\sigma_{n-1}(S_t)\,dt$, and this number is finite. By {prf:ref}`thm-derivatives-of-indefinite-integrals` the derivative of $v$ is the integrand almost everywhere. So $v$ is absolutely continuous on every compact interval in $[0,\infty)$ by {prf:ref}`thm-fundamental-theorem-absolutely-continuous`.
 :::
 
 :::{prf:corollary} Layers of a function
@@ -382,7 +382,7 @@ $$
 
 :::{prf:proof}
 By {prf:ref}`cor-almost-every-level-set`(1) the function $|\nabla u|^{-1}$ is defined at almost every point of almost every level set. We apply {prf:ref}`thm-integration-over-level-sets` to the function that is $g/|\nabla u|$ at the points with $u>t$ at which
-$\nabla u$ exists and is not $0$, and that is $0$ at all other points. Its product with $Cu=|\nabla u|$ is equal to $g$ almost everywhere on $\{u>t\}$. If $g$ is integrable, then the inner integral is an integrable function of $s$, and the last claims hold for the integral of such a function over $(t,\infty)$.
+$\nabla u$ exists and is not $0$, and that is $0$ at all other points. Its product with $Cu=|\nabla u|$ is equal to $g$ almost everywhere on $\{u>t\}$. If $g$ is integrable, then the inner integral is an integrable function of $s$. Its integral over $(t,\infty)$ is a continuous function of $t$ by {prf:ref}`thm-dominated-convergence`, and the derivative follows from {prf:ref}`thm-derivatives-of-indefinite-integrals`.
 :::
 
 :::{prf:example} Examples of level sets
@@ -454,5 +454,5 @@ functions later (Theorems 13.1 and 18.1 of {cite}`Maggi2012`).
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, to the files in `TauCeti/MeasureTheory/Function/Coarea` and to `TauCeti/Analysis/InnerProductSpace/NormDet.lean` (by the Tau Ceti contributors). The coarea factor of a linear map is written there as the Jacobian
+The formalisation links on this page point to Tau Ceti, to the files in `TauCeti/MeasureTheory/Function/Coarea` and to `TauCeti/Analysis/InnerProductSpace/NormDet.lean` (by the Tau Ceti contributors). Integration over spheres and over the points at a given distance from a set is in the files `Polar.lean` and `SurfaceArea.lean` of the directory `TauCeti/Geometry/Euclidean/Volume`. Some properties of the coarea factor follow from `Mathlib/Analysis/InnerProductSpace/NormDet.lean` (by Weiyi Wang). The coarea factor of a linear map is written in both libraries as the Jacobian
 of the adjoint map. The coarea formula was not found in Mathlib at this commit.

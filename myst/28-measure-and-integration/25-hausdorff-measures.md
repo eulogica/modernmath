@@ -344,7 +344,7 @@ $\log2/\log3$ for the ternary set (p. 172 of {cite}`Hausdorff1918`). The abstrac
 
 The constant in {prf:ref}`thm-hausdorff-lebesgue-measure`(2) for the Euclidean norm is $c=2^n/\omega_n$, where $\omega_n$ is the volume
 of the unit ball. This is a consequence of the isodiametric inequality, by which a ball has the largest volume among the sets of a given
-diameter (264H and 264I of {cite}`Fremlin2003`). The text follows Section 264 of the book of Fremlin {cite:p}`Fremlin2003`. For the Cantor set he
+diameter (264H and 264I of {cite}`Fremlin2003`); see {prf:ref}`thm-normalised-hausdorff-measure-and-lebesgue-measure`. The text follows Section 264 of the book of Fremlin {cite:p}`Fremlin2003`. For the Cantor set he
 estimates the coverings directly, and the proof here uses the Hölder continuity of the Cantor function.
 
 % formalisation-note

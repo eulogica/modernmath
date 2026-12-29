@@ -75,10 +75,10 @@ $F=E\times\mathbb{R}$ and $L(v)=(v,\langle w,v\rangle)$ with $w\in E$, then $J(L
 \end{proposition}
 
 \begin{proof}
-\uses{cor:hausdorff-measure-of-linear-images, thm:determinant-product, prop:determinant-endomorphism, ex:cross-product,
+\uses{cor:hausdorff-measure-of-linear-images, thm:determinant-product, prop:determinant-endomorphism, prop:determinant-transpose, ex:cross-product,
   thm:hausdorff-measure-holder-images}
 (1) For $v,w\in E$ the polarisation identity gives $\langle ULT(v),ULT(w)\rangle=\langle LT(v),LT(w)\rangle$. So $(ULT)^*(ULT)=T^*L^*LT$, and the determinant of
-this map is $\det(T)^2\det(L^*L)$. For $E=F$ we have $\det(L^*L)=\det(L)^2$.
+this map is $\det(T)^2\det(L^*L)$, because $\det T^*=\det T$ by Proposition~\ref{prop:determinant-transpose}. For $E=F$ we have $\det(L^*L)=\det(L)^2$.
 
 (2) If $L'$ is not injective, then neither is $L$, and $J(L)=0$. If $c=0$, then $L=0$ and $J(L)=0$, because $k\geq1$. Now let $c>0$, and let $L'$ be injective. Let $Q\subseteq E$ be a cube
 with $\lambda_E(Q)=1$. The map $C\colon L'(Q)\to F$ with $C(L'(v))=L(v)$ is $c$-Lipschitz. So
@@ -121,11 +121,11 @@ Let $f\colon\Omega\to\mathbb{R}^m$ be locally Lipschitz, and let $A\subseteq\Ome
 \end{lemma}
 
 \begin{proof}
-\uses{thm:normalised-hausdorff-measure-and-lebesgue-measure, thm:hausdorff-measure-holder-images, thm:regularity-metrizable}
+\uses{thm:normalised-hausdorff-measure-and-lebesgue-measure, thm:hausdorff-measure-holder-images, thm:regularity-metrizable, prop:hausdorff-measures}
 (1) For $K>0$ the last claim holds because $\sigma_k(f(A))\leq K^k\sigma_k(A)$ by Theorem~\ref{thm:hausdorff-measure-holder-images}(1), and $\sigma_k(A)=\lambda_k(A)$. If $K=0$,
 then $f(A)$ has at most one point, and $\sigma_k(f(A))=0$. The set $\Omega$ is a union of countably many balls on which $f$ is Lipschitz. So the image of a null set is a set of
 measure zero for $\sigma_k$. By the regularity of Lebesgue measure $A$ is the union of a null set and of countably many compact sets $K_j$. The sets $f(K_j)$ are compact, and so $f(A)$ is the
-union of a Borel set and of a set of measure zero for $\sigma_k$. Hence $f(A)$ is $\sigma_k$-measurable.
+union of a Borel set and of a set of measure zero for $\sigma_k$. The latter is contained in a Borel set of measure zero by Proposition~\ref{prop:hausdorff-measures}(2). Hence $f(A)$ is $\sigma_k$-measurable.
 
 (2) For $j\geq1$ the cubes $Q=\prod_i[2^{-j}z_i,2^{-j}(z_i+1))$ with $z\in\mathbb{Z}^k$ form a partition of $\mathbb{R}^k$. Let $N_j(y)$ be the number of the cubes of this partition
 that contain a point $x\in A$ with $f(x)=y$. Then $N_j$ is the sum of the indicator functions of the sets $f(A\cap Q)$, and it is $\sigma_k$-measurable by (1). Since every cube is a union of
@@ -312,7 +312,7 @@ $Jf=|f'|$ and $\sigma_1=\mathcal{H}^1$. If $f$ is injective on $[a,b)$, then $N(
 
 \begin{corollary}[Area of a graph]\label{cor:area-of-graphs}
 \uses{def:lipschitz-map, def:jacobian-of-a-lipschitz-map, def:normalised-hausdorff-measure}
-\source{\cite[Section~3.3.4, B]{EvansGariepy2015}; \cite[Theorem~9.1]{Maggi2012} (for $p=1$)}
+\source{\cite[Section~3.3.4, B]{EvansGariepy2015}; \cite[Theorem~9.1]{Maggi2012} (both for $p=1$)}
 Let $p\geq1$ be an integer, let $g\colon\Omega\to\mathbb{R}^p$ be locally Lipschitz, and let $A\subseteq\Omega$ be measurable. Then
 \[
 \sigma_k\big(\{(x,g(x)):x\in A\}\big)=\int_A\sqrt{\det\big(I+Dg(x)^*Dg(x)\big)}\,d\lambda_k(x) .
@@ -412,6 +412,7 @@ a sphere \cite[265E--265G]{Fremlin2003}. Federer also has a formula for maps on 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib, to the file \nolinkurl{Mathlib/Analysis/InnerProductSpace/NormDet.lean} (by Weiyi Wang), and to Tau Ceti, to the
-files in \nolinkurl{TauCeti/MeasureTheory/Function/AreaFormula} and to other files that are named in the links (by the Tau Ceti contributors). The Jacobian is called
+files in \nolinkurl{TauCeti/MeasureTheory/Function/AreaFormula} and to other files that are named in the links (by the Tau Ceti contributors). The area formula for locally Lipschitz maps on open sets is in
+\nolinkurl{TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/AreaFormula.lean}, for maps to a Riemannian manifold. The Jacobian is called
 \texttt{LinearMap.normDet} there, and the measure is the multiple \texttt{euclideanHausdorffMeasure} of the Hausdorff measure, which is normalised so that it agrees with Lebesgue measure on
 Euclidean spaces.

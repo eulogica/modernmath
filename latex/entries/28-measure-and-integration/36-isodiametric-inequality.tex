@@ -210,11 +210,11 @@ A set of diameter $d$ need not lie in a ball of radius $d/2$, and this is why th
 \end{example}
 
 \begin{proof}
-\uses{thm:convex-hull-combinations}
+\uses{def:convex-hull, def:convex-set}
 (1) Let $\varepsilon_0,\dots,\varepsilon_n$ be the standard basis of $\mathbb{R}^{n+1}$. The points $v_i=\varepsilon_i/\sqrt2$ have mutual distances
-$1$, and they lie in the hyperplane $\{x:\sum_ix_i=1/\sqrt2\}$, which is isometric to $\mathbb{R}^n$. Let $K$ be the convex hull. As in Step 1 of
-the proof of Proposition~\ref{prop:equality-in-the-isodiametric-inequality}, the diameter of $K$ is the diameter of $\{v_0,\dots,v_n\}$, which
-is $1$. Let $g=\frac1{n+1}\sum_iv_i$. Then $|v_i-g|^2=|v_i|^2-|g|^2=\frac12-\frac1{2(n+1)}=\frac n{2(n+1)}$. For every point $p$ of the hyperplane
+$1$, and they lie in the hyperplane $\{x:\sum_ix_i=1/\sqrt2\}$, which is isometric to $\mathbb{R}^n$. Let $K$ be the convex hull. The closed ball
+of radius $1$ about a vertex is convex and contains all the vertices, so it contains $K$. Hence for every point of $K$ the closed ball of radius $1$
+about this point contains all the vertices, and so it contains $K$. This shows that $K$ has the diameter $1$. Let $g=\frac1{n+1}\sum_iv_i$. Then $|v_i-g|^2=|v_i|^2-|g|^2=\frac12-\frac1{2(n+1)}=\frac n{2(n+1)}$. For every point $p$ of the hyperplane
 \[
 \sum_{i=0}^n|v_i-p|^2=\sum_{i=0}^n|v_i-g|^2+(n+1)|g-p|^2\geq\frac n2 ,
 \]
@@ -299,7 +299,7 @@ $E$, and it is $0$ if and only if $L$ is not injective.
 
 \begin{proof}
 \uses{thm:normalised-hausdorff-measure-and-lebesgue-measure, thm:hausdorff-measure-holder-images, prop:haar-measures-on-vector-spaces,
-  prop:determinant-endomorphism}
+  prop:determinant-endomorphism, prop:determinant-transpose}
 In the basis $e_1,\dots,e_n$ the matrix of $L^*L$ has the entries $\langle e_i,L^*L(e_j)\rangle=\langle L(e_i),L(e_j)\rangle$. If $L$ is not
 injective, then $L^*L$ is not injective, and $\det(L^*L)=0$. In this case the dimension of $L(E)$ is less than $n$, and there is a linear isometry
 $U$ of $L(E)$ onto a proper subspace of $E$. This subspace is a null set of $\lambda_E$ by
@@ -307,7 +307,8 @@ Proposition~\ref{prop:haar-measures-on-vector-spaces}(4). Hence $\sigma_n(L(E))=
 Theorem~\ref{thm:normalised-hausdorff-measure-and-lebesgue-measure}, and both sides of the formula are $0$.
 
 Let $L$ be injective. Then there is a linear isometry $U$ of $L(E)$ onto $E$. The map $T=U\circ L\colon E\to E$ is bijective, and
-$\langle T(x),T(y)\rangle=\langle L(x),L(y)\rangle$ for all $x,y\in E$. So $L^*L=T^*T$, and $\det(L^*L)=\det(T)^2>0$. By
+$\langle T(x),T(y)\rangle=\langle L(x),L(y)\rangle$ for all $x,y\in E$. So $L^*L=T^*T$. In an orthonormal basis of $E$ the matrix of $T^*$ is the transpose of
+the matrix of $T$, and so $\det(L^*L)=\det(T)^2>0$ by Proposition~\ref{prop:determinant-transpose}. By
 Proposition~\ref{prop:haar-measures-on-vector-spaces}(2) we have $\lambda_E(T(B))=|\det T|\,\lambda_E(B)$ for every Borel set $B$, and since $T$ and
 $T^{-1}$ map Borel sets to Borel sets, $\lambda_E^*(T(A))=|\det T|\,\lambda_E^*(A)$ for every set $A$. The map $U$ keeps distances. So
 \[
@@ -324,7 +325,8 @@ In 1838 Steiner published proofs of isoperimetric theorems, from a lecture that 
 into a polygon of the same area that is symmetric about a given line and has a smaller perimeter \cite[\S3]{Steiner1838}, and he does the
 same for convex solids and a plane in place of the line \cite[\S11]{Steiner1838}. Steiner symmetrisation has its name from this work.
 
-The proof of the isodiametric inequality with one symmetrisation for each coordinate is in the books of Fremlin \cite[264H]{Fremlin2003},
+Böröczky and Sagmeister ascribe the isodiametric inequality to a paper of Bieberbach of 1915 for the plane, and to a paper of Urysohn of 1924 for
+$\mathbb{R}^n$ \cite[p.~1]{BoroczkySagmeister2020}. The proof with one symmetrisation for each coordinate is in the books of Fremlin \cite[264H]{Fremlin2003},
 Evans and Gariepy \cite[Theorem~2.4]{EvansGariepy2015}, and Maggi \cite[Theorem~3.11]{Maggi2012}. Evans and Gariepy follow Hardt, and
 credit to Tam the remark that the coordinate directions suffice \cite[p.~100]{EvansGariepy2015}. Federer proves that a class of compact sets that
 is closed for the Hausdorff distance and invariant under all Steiner symmetrisations contains $\{0\}$ or a ball with centre $0$, and he obtains a
@@ -336,6 +338,6 @@ without a constant, and calls the multiple of Definition~\ref{def:normalised-hau
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the files are \nolinkurl{Mathlib/Geometry/Euclidean/Volume/Measure.lean}
-and \nolinkurl{Mathlib/Analysis/InnerProductSpace/NormDet.lean} (by Weiyi Wang). In Tau Ceti (by the Tau Ceti contributors) the Steiner symmetrisation and the isodiametric
-inequality are in the files \nolinkurl{Steiner/Basic.lean} and \nolinkurl{Isodiametric.lean} of the directory \nolinkurl{TauCeti/MeasureTheory/Measure/Lebesgue}, and the images
-of linear maps are cases of the area formula, in \nolinkurl{TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean}. Tau Ceti derives the isodiametric inequality and its case of equality from the Brunn--Minkowski inequality.
+and \nolinkurl{Mathlib/Analysis/InnerProductSpace/NormDet.lean} (by Weiyi Wang). The second one contains the measure of linear images. In Tau Ceti (by the Tau Ceti contributors) the Steiner symmetrisation and the isodiametric
+inequality are in the files \nolinkurl{Steiner/Basic.lean} and \nolinkurl{Isodiametric.lean} of the directory \nolinkurl{TauCeti/MeasureTheory/Measure/Lebesgue}, and the value
+of the factor in the normalised Hausdorff measure is in \nolinkurl{TauCeti/Geometry/Euclidean/Volume/Measure.lean}. Tau Ceti derives the isodiametric inequality and its case of equality from the Brunn--Minkowski inequality.

@@ -2,7 +2,7 @@
 # Rademacher's theorem
 
 Rademacher's theorem says that a Lipschitz map from $\mathbb{R}^n$ to $\mathbb{R}^m$ is differentiable at almost every point. For $n=1$ this
-is Lebesgue's theorem on functions of bounded variation. For $n\geq2$ the partial derivatives exist almost everywhere for the same
+is a special case of Lebesgue's theorem on functions of bounded variation. For $n\geq2$ the partial derivatives exist almost everywhere for the same
 reason, but the existence of the derivative needs a further argument, because it is a statement about all directions at the same time.
 
 This page contains, as its main results, Rademacher's theorem ({prf:ref}`thm-rademacher`), the fact that the derivative of a locally
@@ -388,6 +388,7 @@ arbitrary, $q=0$ almost everywhere. But $\|q_h\|_1=1$ for all $h\neq0$, which is
 :::
 
 The sets of the points at which a Lipschitz function on $\mathbb{R}$ is not differentiable are described in {prf:ref}`rem-nondifferentiability-sets`.
+The map in (2) appears also after {prf:ref}`cor-derivatives-of-functions-of-bounded-variation`, on functions of one variable.
 For $n\geq2$ the functions in $W^{1,n}(\mathbb{R}^n)$ need not have a continuous representative ({prf:ref}`ex-log-log-sobolev`). So the hypothesis $p>n$ in
 {prf:ref}`thm-differentiability-of-sobolev-functions` cannot be replaced by $p\geq n$.
 
@@ -415,5 +416,6 @@ derivative (Theorem 3 of {cite}`Zahorski1946`).
 % formalisation-note
 
 The formalisation links on this page point to Mathlib, to the file `Mathlib/Analysis/Calculus/Rademacher.lean` (by Sébastien
-Gouëzel), and to Tau Ceti, to the files `Calculus/Rademacher.lean`, `Calculus/FDeriv/InfDist.lean`, and `Sobolev/WeakDeriv/Lipschitz.lean` in the directory
+Gouëzel) and, for the measurability of the derivatives, to `LineDeriv/Measurable.lean` (by the same author) and `FDeriv/Measurable.lean` (by Sébastien Gouëzel and Yury Kudryashov) in the same directory, and to
+Tau Ceti, to the files `Calculus/Rademacher.lean`, `Calculus/FDeriv/InfDist.lean`, `Sobolev/WeakDeriv/Lipschitz.lean`, and `Sobolev/W1p/LevelSet.lean` in the directory
 `TauCeti/Analysis` (by the Tau Ceti contributors). The proof in Mathlib is the one of this page.
