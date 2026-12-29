@@ -101,6 +101,7 @@ The statement on $\lambda_1(A)$ is a case of Theorem~\ref{thm:rayleigh-quotient}
 
 \begin{theorem}[Weyl's inequalities]\label{thm:weyl-eigenvalue-inequalities}
 \uses{thm:finite-dimensional-spectral-theorem, def:positive-definite-matrix, def:operator-norm}
+\origin{\cite[Satz~I, p.~445]{Weyl1912} (item (1), for the positive eigenvalues of integral operators with symmetric kernels)}
 \source{\cite[Theorem~1.6, p.~326]{DavidsonSzarek2001} (item (3)); \cite[Vol.~1, Chapter~X, Theorem~15, p.~325]{Gantmacher1959} (item (4),
 for quadratic forms)}
 Let $A,B\in M_n(\mathbb{C})$ be Hermitian, and let $1\leq i,j,k\leq n$.
@@ -418,11 +419,13 @@ the basis of the treatment of eigenvalues in the textbook of Atkinson \cite[Theo
 In the book of Gantmacher the min-max theorem, the interlacing theorem, and the results on perturbations of small rank are stated for two
 quadratic forms, one of which is positive definite, and the subspaces are described by linear equations \cite[Vol.~1, Chapter~X, Section~7,
 pp.~317--326]{Gantmacher1959}. A remark extends them to Hermitian forms \cite[Vol.~1, Chapter~X, Section~9, p.~331]{Gantmacher1959}.
-Davidson and Szarek derive Theorem~\ref{thm:weyl-eigenvalue-inequalities}(3) with an argument that they date to a paper of Weyl of 1912
-\cite[p.~326]{DavidsonSzarek2001}. They quote the inequality of Hoffman and Wielandt for normal matrices \cite[Theorem~1.8,
-p.~328]{DavidsonSzarek2001}, and their example of a nilpotent matrix whose eigenvalues move by $\varepsilon^{1/n}$ is
-Example~\ref{ex:eigenvalue-inequalities}(1) \cite[p.~329]{DavidsonSzarek2001}. Atkinson discusses the same phenomenon and the numbers
-$n=10$ and $\varepsilon=10^{-10}$ \cite[pp.~601--602]{Atkinson1989}.
+Weyl proved the inequality in Theorem~\ref{thm:weyl-eigenvalue-inequalities}(1) in 1912 for the positive eigenvalues of integral operators
+with symmetric kernels, by a comparison with kernels of finite rank \cite[Satz~I, pp.~444--446]{Weyl1912}. Davidson and Szarek derive
+Theorem~\ref{thm:weyl-eigenvalue-inequalities}(3) with an argument that they date to this paper \cite[p.~326]{DavidsonSzarek2001}. They
+quote the inequality of Hoffman and Wielandt for normal matrices \cite[Theorem~1.8, p.~328]{DavidsonSzarek2001}, and their example of a
+nilpotent matrix whose eigenvalues move by $\varepsilon^{1/n}$ is Example~\ref{ex:eigenvalue-inequalities}(1)
+\cite[p.~329]{DavidsonSzarek2001}. Atkinson discusses the same phenomenon and the numbers $n=10$ and $\varepsilon=10^{-10}$
+\cite[pp.~601--602]{Atkinson1989}.
 
 According to Householder, the method that locates the eigenvalues of a perturbed matrix in discs around those of the given one, whose radii
 depend on the matrices of eigenvectors, was initiated by C.~T.~Fike and made more precise by Bauer and by Householder, and it contains a
@@ -435,15 +438,12 @@ principle in (1) in 1950 \cite[Section~3]{Moslehian2012}.
 
 % formalisation-note
 
-The spectral theorem for symmetric maps and Hermitian matrices, with the eigenvalues in decreasing order, is in Mathlib, and so is the fact
-that the greatest value of the Rayleigh quotient is an eigenvalue, in \nolinkurl{Mathlib/Analysis/InnerProductSpace/Rayleigh.lean}. The
-other links point to files of Tau Ceti (by the Tau Ceti contributors). The triangular form with the eigenvalues in any order is in
-\nolinkurl{TauCeti/Analysis/Matrix/Eigenvalues/Schur/Basic.lean}. The min-max theorem and Weyl's inequalities are in
-\nolinkurl{TauCeti/Analysis/InnerProductSpace/CourantFischer.lean}, the interlacing theorem and the perturbations of small rank are in the
-files \nolinkurl{Interlacing.lean} and \nolinkurl{Basic.lean} of the directory \nolinkurl{TauCeti/Analysis/Matrix/Eigenvalues}, and the
-derivative of a simple eigenvalue of a family of Hermitian matrices is in the file \nolinkurl{Smooth.lean} there. The Hoffman--Wielandt
-inequality is in \nolinkurl{TauCeti/Analysis/InnerProductSpace/HoffmanWielandt/Normal.lean} and, for Hermitian matrices, in
-\nolinkurl{TauCeti/Analysis/Matrix/HoffmanWielandt.lean}, and Theorem~\ref{thm:sums-of-largest-eigenvalues} is in the files
-\nolinkurl{KyFan.lean} and \nolinkurl{SchurHorn.lean} of the directory \nolinkurl{TauCeti/Analysis/InnerProductSpace}. No declaration was
-found for the Bauer--Fike theorem, for the residual bounds, for simple eigenvalues of matrices that are not Hermitian, or for the factors
-$\theta_k$ in Theorem~\ref{thm:eigenvalues-of-congruent-matrices}.
+The spectral theorem for symmetric maps and Hermitian matrices, with the eigenvalues in decreasing order, is in Mathlib. The file
+\nolinkurl{Rayleigh.lean} in \nolinkurl{Mathlib/Analysis/InnerProductSpace} contains the fact that the greatest value of the Rayleigh
+quotient is an eigenvalue. The other links point to files of Tau Ceti (by the Tau Ceti contributors). The directory
+\nolinkurl{TauCeti/Analysis/Matrix} contains the triangular form with the eigenvalues in any order, the interlacing theorem, the
+perturbations of small rank, the derivative of a simple eigenvalue of a family of Hermitian matrices, and the Hoffman--Wielandt inequality
+for Hermitian matrices. The directory \nolinkurl{TauCeti/Analysis/InnerProductSpace} contains the min-max theorem, Weyl's inequalities, the
+Hoffman--Wielandt inequality for normal maps, and Theorem~\ref{thm:sums-of-largest-eigenvalues}. No declaration was found for the
+Bauer--Fike theorem, for the residual bounds, for simple eigenvalues of matrices that are not Hermitian, or for the factors $\theta_k$ in
+Theorem~\ref{thm:eigenvalues-of-congruent-matrices}.

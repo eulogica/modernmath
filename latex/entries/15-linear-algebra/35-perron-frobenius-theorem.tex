@@ -270,7 +270,8 @@ an $h$-th root of unity by (1), and $d$ divides $h$.
 
 \begin{theorem}[Primitive matrices and their powers]\label{thm:primitive-matrices-and-powers}
 \uses{def:primitive-matrix, def:irreducible-matrix, def:power-bounded-matrix, def:matrix-digraph}
-\origin{\cite[Section~6, pp.~463--464, and Section~7, p.~466]{Frobenius1912} (the equivalence of (a), (b), (d), and~(e))}
+\origin{\cite[Section~5, p.~262]{Perron1907} (that (a) implies~(b)); \cite[Section~6, pp.~463--464, and Section~7,
+p.~466]{Frobenius1912} (the equivalence of (a), (b), (d), and~(e))}
 \source{\cite[Vol.~2, Chapter~XIII, Section~5, Theorem~8, pp.~80--81]{Gantmacher1959} (the equivalence of (a) and~(b))}
 Let $A\in M_n(\mathbb{R})$ be nonnegative and irreducible, let $r=r(A)$, and let $x,y>0$ with $Ax=rx$, $y^{\mathsf T}A=ry^{\mathsf T}$, and
 $y^{\mathsf T}x=1$. The following are equivalent:
@@ -317,6 +318,7 @@ By Example~\ref{ex:irreducible-matrices}(2) an irreducible matrix with a positiv
 
 \begin{corollary}[Perron's theorem for matrices with positive entries]\label{cor:perron-theorem-positive-matrices}
 \uses{def:matrix-digraph, def:power-bounded-matrix, def:characteristic-polynomial-endomorphism}
+\origin{\cite[Section~5, Satz, p.~261]{Perron1907} (the statement on the eigenvalues)}
 \source{\cite[Vol.~2, Chapter~XIII, Section~2, Theorem~1, p.~53]{Gantmacher1959}}
 Let $A\in M_n(\mathbb{R})$ with $A>0$. Then $r=r(A)$ is positive, it is a simple zero of $\chi_A$, and all other eigenvalues have an
 absolute value less than $r$. There is a column $x>0$ with $Ax=rx$, and every eigenvector $z\geq0$ of $A$ is a positive multiple of $x$.
@@ -489,16 +491,20 @@ L=\begin{pmatrix}0&4&3\\\tfrac12&0&0\\0&\tfrac14&0\end{pmatrix}.
 
 \history
 
-Perron proved the theorem for matrices with positive entries in 1907 \cite[Vol.~2, Chapter~XIII, Section~2, p.~53]{Gantmacher1959},
-\cite[Chapter~I, Section~6, p.~20]{Schaefer1974}. In a paper of 1912 Frobenius refers to two papers of his own, of 1908 and 1909, in which
-he had developed the properties of positive matrices and carried them over to nonnegative ones by limits \cite[p.~456]{Frobenius1912}. The
-paper of 1912 introduces irreducible matrices. It shows that the greatest nonnegative root $r$ of the characteristic equation of such a
-matrix is simple \cite[Section~4, p.~460]{Frobenius1912}, that the matrix has positive eigenvectors for $r$ and no nonnegative ones for
-other eigenvalues \cite[Section~7, pp.~464--465]{Frobenius1912}, that the roots of absolute value $r$ are simple and are $r$ times the
-roots of unity of an order $k$ \cite[Section~8, pp.~466--468]{Frobenius1912}, and that the matrix can then be brought to the cyclic form in
-Theorem~\ref{thm:eigenvalues-on-the-spectral-circle}(3) \cite[Section~9, pp.~469--470]{Frobenius1912}. Frobenius calls an irreducible matrix
-primitive if $r$ is greater than the absolute values of all other roots, and proves that this holds if and only if some power is positive.
-He notes that one direction is already at the end of Perron's paper, and derives the other one also from the limit of $r^{-k}A^k$
+In a paper of 1907 Perron proved that the characteristic equation of a matrix with positive entries has a simple positive root that is
+greater than the absolute values of all other roots. He obtained this root as the limit of the quotients of corresponding entries of two
+consecutive powers, and remarked that the theorem remains true for nonnegative matrices with a positive power
+\cite[Section~5, pp.~259--262]{Perron1907}. The books of Gantmacher and Schaefer attribute the theorem to him
+\cite[Vol.~2, Chapter~XIII, Section~2, p.~53]{Gantmacher1959}, \cite[Chapter~I, Section~6, p.~20]{Schaefer1974}. In a paper of 1912
+Frobenius refers to two papers of his own, of 1908 and 1909, in which he had developed the properties of positive matrices and carried them
+over to nonnegative ones by limits \cite[p.~456]{Frobenius1912}. The paper of 1912 introduces irreducible matrices. It shows that the
+greatest nonnegative root $r$ of the characteristic equation of such a matrix is simple \cite[Section~4, p.~460]{Frobenius1912}, that the
+matrix has positive eigenvectors for $r$ and no nonnegative ones for other eigenvalues \cite[Section~7, pp.~464--465]{Frobenius1912}, that
+the roots of absolute value $r$ are simple and are $r$ times the roots of unity of an order $k$ \cite[Section~8,
+pp.~466--468]{Frobenius1912}, and that the matrix can then be brought to the cyclic form in
+Theorem~\ref{thm:eigenvalues-on-the-spectral-circle}(3) \cite[Section~9, pp.~469--470]{Frobenius1912}. Frobenius calls an irreducible
+matrix primitive if $r$ is greater than the absolute values of all other roots, and proves that this holds if and only if some power is
+positive. He notes that one direction is already at the end of Perron's paper, and derives the other one also from the limit of $r^{-k}A^k$
 \cite[Section~6, p.~463]{Frobenius1912}.
 
 The proof of Theorem~\ref{thm:perron-frobenius-irreducible} by the greatest value of $c(z)$, and the comparison with complex matrices in

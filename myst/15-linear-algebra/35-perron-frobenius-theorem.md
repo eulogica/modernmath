@@ -490,17 +490,22 @@ As before, $e$ is the column with all entries $1$.
 
 % history
 
-Perron proved the theorem for matrices with positive entries in 1907 (Vol. 2, Chapter XIII,
-Section 2, p. 53 of {cite}`Gantmacher1959`; Chapter I, Section 6, p. 20 of {cite}`Schaefer1974`).
-In a paper of 1912 Frobenius refers to two papers of his own, of 1908 and 1909, in which he had
-developed the properties of positive matrices and carried them over to nonnegative ones by limits
-(p. 456 of {cite}`Frobenius1912`). The paper of 1912 introduces irreducible matrices. It shows
-that the greatest nonnegative root $r$ of the characteristic equation of such a matrix is simple
-(Section 4, p. 460 of {cite}`Frobenius1912`), that the matrix has positive eigenvectors for $r$
-and no nonnegative ones for other eigenvalues (Section 7, pp. 464–465 of {cite}`Frobenius1912`),
-that the roots of absolute value $r$ are simple and are $r$ times the roots of unity of an order
-$k$ (Section 8, pp. 466–468 of {cite}`Frobenius1912`), and that the matrix can then be brought to
-the cyclic form in {prf:ref}`thm-eigenvalues-on-the-spectral-circle`(3) (Section 9, pp. 469–470 of
+In a paper of 1907 Perron proved that the characteristic equation of a matrix with positive
+entries has a simple positive root that is greater than the absolute values of all other roots. He
+obtained this root as the limit of the quotients of corresponding entries of two consecutive
+powers, and remarked that the theorem remains true for nonnegative matrices with a positive power
+(Section 5, pp. 259–262 of {cite}`Perron1907`). The books of Gantmacher and Schaefer attribute the
+theorem to him (Vol. 2, Chapter XIII, Section 2, p. 53 of {cite}`Gantmacher1959`; Chapter I,
+Section 6, p. 20 of {cite}`Schaefer1974`). In a paper of 1912 Frobenius refers to two papers of
+his own, of 1908 and 1909, in which he had developed the properties of positive matrices and
+carried them over to nonnegative ones by limits (p. 456 of {cite}`Frobenius1912`). The paper of
+1912 introduces irreducible matrices. It shows that the greatest nonnegative root $r$ of the
+characteristic equation of such a matrix is simple (Section 4, p. 460 of {cite}`Frobenius1912`),
+that the matrix has positive eigenvectors for $r$ and no nonnegative ones for other eigenvalues
+(Section 7, pp. 464–465 of {cite}`Frobenius1912`), that the roots of absolute value $r$ are simple
+and are $r$ times the roots of unity of an order $k$ (Section 8, pp. 466–468 of
+{cite}`Frobenius1912`), and that the matrix can then be brought to the cyclic form in
+{prf:ref}`thm-eigenvalues-on-the-spectral-circle`(3) (Section 9, pp. 469–470 of
 {cite}`Frobenius1912`). Frobenius calls an irreducible matrix primitive if $r$ is greater than the
 absolute values of all other roots, and proves that this holds if and only if some power is
 positive. He notes that one direction is already at the end of Perron's paper, and derives the

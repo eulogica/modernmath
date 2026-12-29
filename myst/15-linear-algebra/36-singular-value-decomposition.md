@@ -550,11 +550,12 @@ p. 273 of {cite}`Axler2024`. Sylvester gave an iterative method in 1889 (Section
 of the expansion are the best approximations by sums of products of functions of one variable
 (Section 18, pp. 467–470 of {cite}`Schmidt1907`; Section 5 of {cite}`Stewart1993`). In 1912 Weyl
 proved the first inequality in {prf:ref}`thm-perturbation-of-singular-values`(1) for the singular
-values of integral operators with symmetric kernels (Section 6 of {cite}`Stewart1993`). Autonne
-extended the decomposition to complex matrices in 1913. Eckart and Young extended it to
-rectangular matrices in papers of 1936 and 1939, and found Schmidt's approximation theorem again
-(Section 7 of {cite}`Stewart1993`). The matrix $\hat A$ of {prf:ref}`prop-hermitian-dilation` is
-in Jordan's paper (Section 3 of {cite}`Stewart1993`).
+values of integral operators with symmetric kernels (Satz I, pp. 445–446 of {cite}`Weyl1912`;
+Section 6 of {cite}`Stewart1993`), and derived the result of Schmidt from it (Satz II and III, pp.
+446–447 of {cite}`Weyl1912`). Autonne extended the decomposition to complex matrices in 1913.
+Eckart and Young extended it to rectangular matrices in papers of 1936 and 1939, and found
+Schmidt's approximation theorem again (Section 7 of {cite}`Stewart1993`). The matrix $\hat A$ of
+{prf:ref}`prop-hermitian-dilation` is in Jordan's paper (Section 3 of {cite}`Stewart1993`).
 
 Von Neumann proved the trace inequality in 1937 (p. 303 of {cite}`Mirsky1975`) and used it to
 describe the unitarily invariant norms (Section 7 of {cite}`Stewart1993`). The proof above by the
