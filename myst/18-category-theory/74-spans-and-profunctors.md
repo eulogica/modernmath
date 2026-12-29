@@ -1,9 +1,9 @@
 (sec-spans-and-profunctors)=
 # Spans and profunctors
 
-A span from $x$ to $y$ is a pair of morphisms $x\leftarrow s\to y$, and spans are the $1$-morphisms of a bicategory in which composites are formed by pullbacks. For example, a span between finite sets, up to isomorphism, is a matrix of natural numbers, and the composition of spans is the multiplication of matrices.
+A span from $x$ to $y$ is a pair of morphisms $x\leftarrow s\to y$, and spans are the $1$-morphisms of a bicategory in which composites are formed by pullbacks. For example, a span of finite sets, up to isomorphism, is a matrix of natural numbers, and the composition of spans is the multiplication of matrices.
 
-Spans are a common generalisation of morphisms and relations. Every morphism of the given category becomes a span in two ways, and the two spans are adjoint to each other. The bicategory of profunctors has the same property for functors, and profunctors between sets are the same thing as spans. Both bicategories describe categories in a new way: a monad in the bicategory of spans of sets is a small category.
+Spans are a common generalisation of morphisms and relations. Every morphism of the given category becomes a span in two ways, and the two spans are adjoint to each other. The bicategory of profunctors has the same property for functors, and profunctors between sets are the same thing as spans. The bicategory of spans also describes categories in a new way: a monad in the bicategory of spans of sets is a small category.
 
 This page contains the following statements.
 
@@ -128,7 +128,7 @@ $$
 :::
 
 :::{prf:proof}
-Natural transformations $\alpha\colon M\Rightarrow M'$ and $\beta\colon N\Rightarrow N'$ give the natural transformation $n\otimes m\mapsto\beta(n)\otimes\alpha(m)$, which is well defined by the naturality of $\alpha$ and $\beta$. This is a functor. By {prf:ref}`thm-profunctor-composition` the three maps are isomorphisms, and they are natural. Both sides of the pentagon identity send $((k\otimes l)\otimes n)\otimes m$ to $k\otimes(l\otimes(n\otimes m))$. The two sides of the triangle identity send $(n\otimes v)\otimes m$, with $v\colon d\to d'$, to $n\otimes mv$ and to $vn\otimes m$. These elements are
+Natural transformations $\alpha\colon M\Rightarrow M'$ and $\beta\colon N\Rightarrow N'$ give the natural transformation $n\otimes m\mapsto\beta(n)\otimes\alpha(m)$, which is well defined by the naturality of $\alpha$ and $\beta$. This is a functor. The last two maps are isomorphisms by {prf:ref}`thm-coyoneda`, and the first one is the isomorphism that is constructed in the proof of {prf:ref}`thm-profunctor-composition`(2). They are natural. Both sides of the pentagon identity send $((k\otimes l)\otimes n)\otimes m$ to $k\otimes(l\otimes(n\otimes m))$. The two sides of the triangle identity send $(n\otimes v)\otimes m$, with $v\colon d\to d'$, to $n\otimes mv$ and to $vn\otimes m$. These elements are
 equal.
 :::
 
@@ -144,7 +144,7 @@ For a functor $F\colon\mathcal C\to\mathcal D$ of small categories let $F_*=\mat
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`thm-profunctor-composition`(3) the map $g\otimes h\mapsto G(h)\circ g$ is an isomorphism $G_*\odot F_*\cong(GF)_*$, and it is natural in $F$ and $G$. The associativity axiom holds, since both sides send $(k\otimes g)\otimes h$ to $(HG)(h)\circ H(g)\circ k$ for a further functor $H$. The unit axioms hold by the definition of the unitors. By the Yoneda lemma, {prf:ref}`thm-yoneda`, the transformations $\mathcal D(-,Fc)\Rightarrow\mathcal D(-,Gc)$ are the maps $u\mapsto\alpha_c\circ u$ with $\alpha_c$ in
+(1) By the proof of {prf:ref}`thm-profunctor-composition`(3) the map $g\otimes h\mapsto G(h)\circ g$ is an isomorphism $G_*\odot F_*\cong(GF)_*$, and it is natural in $F$ and $G$. The associativity axiom holds, since both sides send $(k\otimes g)\otimes h$ to $(HG)(h)\circ H(g)\circ k$ for a further functor $H$. The unit axioms hold by the definition of the unitors. By the Yoneda lemma, {prf:ref}`thm-yoneda`, the transformations $\mathcal D(-,Fc)\Rightarrow\mathcal D(-,Gc)$ are the maps $u\mapsto\alpha_c\circ u$ with $\alpha_c$ in
 $\mathcal D(Fc,Gc)$. The naturality in $c$ is the naturality of $\alpha$.
 
 (2) By {prf:ref}`thm-coyoneda` the map $v\otimes u\mapsto u\circ v$, for $v\colon Fc'\to d$ and $u\colon d\to Fc$, is an isomorphism from $(F^*\odot F_*)(c',c)$ to $\mathcal D(Fc',Fc)$. With this isomorphism the unit is the map $w\mapsto F(w)$ from $\mathcal C(c',c)$ to this set. The counit is well defined, since composition is associative. For $u$ in $F_*(d,c)=\mathcal D(d,Fc)$ the composite in the first triangle identity is
@@ -179,7 +179,7 @@ $(y,x)$, up to the order of the factors. Since $Y$ has only identities as morphi
 :label: ex-spans-and-profunctors
 
 1. Consider spans of finite sets. By {prf:ref}`prop-spans-as-profunctors` the isomorphism classes of spans from $X$ to $Y$ correspond to the matrices $A=(a_{yx})$ of natural numbers, where $a_{yx}$ is the number of elements over $(y,x)$. The composite of spans with the matrices $A$ and $B$ has the matrix with the entries $\sum_yb_{zy}a_{yx}$, which is the product $BA$. A map $f\colon X\to Y$ gives the matrix of $f_!$ with $a_{yx}=1$ for $y=f(x)$ and $a_{yx}=0$ otherwise, and the matrix of $f^*$ is its transpose.
-1. Let $G$ and $H$ be groups, regarded as categories $BG$ and $BH$ with one object. A profunctor from $BG$ to $BH$ is a set $M$ with a left action of $G$ and a right action of $H$ that commute. The composite with a profunctor $N$ from $BH$ to $BK$ is the set of the orbits of $H$ on $N\times M$ for the action $h\cdot(n,m)=(hn,mh^{-1})$. For a homomorphism $F\colon G\to H$ the profunctor $F_*$ is the set $H$ on which $H$ acts by multiplication from the right, and $G$ acts from the left through $F$.
+1. Let $G$, $H$, and $K$ be groups, regarded as categories $BG$, $BH$, and $BK$ with one object. A profunctor from $BG$ to $BH$ is a set $M$ with a left action of $G$ and a right action of $H$ that commute. The composite with a profunctor $N$ from $BH$ to $BK$ is the set of the orbits of $H$ on $N\times M$ for the action $h\cdot(n,m)=(hn,mh^{-1})$. For a homomorphism $F\colon G\to H$ the profunctor $F_*$ is the set $H$ on which $H$ acts by multiplication from the right, and $G$ acts from the left through $F$.
 
 :::
 

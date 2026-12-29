@@ -5469,6 +5469,30 @@
    "start": 143,
    "kind": "instance"
   },
+  "Bimod": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Bimod.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Bimod",
+   "line": 79,
+   "end": 95,
+   "start": 78,
+   "kind": "structure"
+  },
+  "Bimod.monBicategory": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Bimod.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Bimod",
+   "line": 979,
+   "end": 1000,
+   "start": 977,
+   "kind": "def"
+  },
+  "Bimod.tensorBimod": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Bimod.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Bimod",
+   "line": 342,
+   "end": 350,
+   "start": 340,
+   "kind": "def"
+  },
   "BinaryTree": {
    "file": "Mathlib/Data/Tree/Basic.lean",
    "module": "Mathlib.Data.Tree.Basic",
@@ -11048,6 +11072,14 @@
    "start": 43,
    "kind": "def"
   },
+  "CategoryTheory.Adjunction.op": {
+   "file": "Mathlib/CategoryTheory/Adjunction/Opposites.lean",
+   "module": "Mathlib.CategoryTheory.Adjunction.Opposites",
+   "line": 50,
+   "end": 56,
+   "start": 48,
+   "kind": "def"
+  },
   "CategoryTheory.Adjunction.preservesLeftKanExtension": {
    "file": "Mathlib/CategoryTheory/Functor/KanExtension/AdjunctionPreserves.lean",
    "module": "Mathlib.CategoryTheory.Functor.KanExtension.AdjunctionPreserves",
@@ -11130,6 +11162,14 @@
    "end": 119,
    "start": 115,
    "kind": "theorem"
+  },
+  "CategoryTheory.Adjunction.unop": {
+   "file": "Mathlib/CategoryTheory/Adjunction/Opposites.lean",
+   "module": "Mathlib.CategoryTheory.Adjunction.Opposites",
+   "line": 40,
+   "end": 46,
+   "start": 38,
+   "kind": "def"
   },
   "CategoryTheory.Arrow": {
    "file": "Mathlib/CategoryTheory/Comma/Arrow.lean",
@@ -11250,6 +11290,14 @@
    "end": 195,
    "start": 188,
    "kind": "def"
+  },
+  "CategoryTheory.Bicategory.Adj.hom₂_ext": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Adj.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Adjunction.Adj",
+   "line": 112,
+   "end": 113,
+   "start": 111,
+   "kind": "lemma"
   },
   "CategoryTheory.Bicategory.Adjunction": {
    "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
@@ -11531,6 +11579,30 @@
    "start": 162,
    "kind": "def"
   },
+  "CategoryTheory.Bicategory.OplaxTrans.ComonadBicat.mkOfComonad_comul": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Monad/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Monad.Basic",
+   "line": 157,
+   "end": 159,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Bicategory.OplaxTrans.ComonadBicat.mkOfComonad_counit": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Monad/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Monad.Basic",
+   "line": 155,
+   "end": 155,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Bicategory.OplaxTrans.ComonadBicat.mkOfComonad_hom": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Monad/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Monad.Basic",
+   "line": 153,
+   "end": 153,
+   "start": 153,
+   "kind": "theorem"
+  },
   "CategoryTheory.Bicategory.Pith": {
    "file": "Mathlib/CategoryTheory/Bicategory/LocallyGroupoid.lean",
    "module": "Mathlib.CategoryTheory.Bicategory.LocallyGroupoid",
@@ -11739,6 +11811,14 @@
    "start": 123,
    "kind": "def"
   },
+  "CategoryTheory.Bicategory.mateEquiv_apply'": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Adjunction.Mate",
+   "line": 154,
+   "end": 158,
+   "start": 154,
+   "kind": "lemma"
+  },
   "CategoryTheory.Bicategory.mateEquiv_eq_iff": {
    "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
    "module": "Mathlib.CategoryTheory.Bicategory.Adjunction.Mate",
@@ -11754,6 +11834,14 @@
    "end": 289,
    "start": 270,
    "kind": "theorem"
+  },
+  "CategoryTheory.Bicategory.mateEquiv_symm_apply'": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Adjunction.Mate",
+   "line": 160,
+   "end": 164,
+   "start": 160,
+   "kind": "lemma"
   },
   "CategoryTheory.Bicategory.mateEquiv_vcomp": {
    "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
@@ -12509,6 +12597,14 @@
    "line": 483,
    "end": 489,
    "start": 480,
+   "kind": "def"
+  },
+  "CategoryTheory.Enriched.FunctorCategory.functorHomEquiv": {
+   "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+   "module": "Mathlib.CategoryTheory.Enriched.FunctorCategory",
+   "line": 455,
+   "end": 457,
+   "start": 452,
    "kind": "def"
   },
   "CategoryTheory.Enriched.FunctorCategory.homEquiv": {
@@ -14541,6 +14637,14 @@
    "line": 54,
    "end": 58,
    "start": 52,
+   "kind": "def"
+  },
+  "CategoryTheory.Functor.opUnopEquiv": {
+   "file": "Mathlib/CategoryTheory/Opposites.lean",
+   "module": "Mathlib.CategoryTheory.Opposites",
+   "line": 856,
+   "end": 867,
+   "start": 853,
    "kind": "def"
   },
   "CategoryTheory.Functor.pointwiseLeftKanExtension": {
@@ -18724,6 +18828,14 @@
    "start": 39,
    "kind": "lemma"
   },
+  "CategoryTheory.NatTrans.op": {
+   "file": "Mathlib/CategoryTheory/Opposites.lean",
+   "module": "Mathlib.CategoryTheory.Opposites",
+   "line": 406,
+   "end": 408,
+   "start": 404,
+   "kind": "def"
+  },
   "CategoryTheory.NatTrans.rightDerivedFunctorPlus": {
    "file": "Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean",
    "module": "Mathlib.Algebra.Homology.DerivedCategory.RightDerivedFunctorPlus",
@@ -19820,6 +19932,14 @@
    "start": 248,
    "kind": "structure"
   },
+  "CategoryTheory.Pseudofunctor.CoGrothendieck.cartesianLift": {
+   "file": "Mathlib/CategoryTheory/FiberedCategory/Grothendieck.lean",
+   "module": "Mathlib.CategoryTheory.FiberedCategory.Grothendieck",
+   "line": 42,
+   "end": 42,
+   "start": 41,
+   "kind": "abbrev"
+  },
   "CategoryTheory.Pseudofunctor.CoGrothendieck.category": {
    "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
    "module": "Mathlib.CategoryTheory.Bicategory.Grothendieck",
@@ -19835,14 +19955,6 @@
    "end": 318,
    "start": 314,
    "kind": "def"
-  },
-  "CategoryTheory.Pseudofunctor.CoGrothendieck.homCartesianLift": {
-   "file": "Mathlib/CategoryTheory/FiberedCategory/Grothendieck.lean",
-   "module": "Mathlib.CategoryTheory.FiberedCategory.Grothendieck",
-   "line": 52,
-   "end": 57,
-   "start": 50,
-   "kind": "abbrev"
   },
   "CategoryTheory.Pseudofunctor.CoGrothendieck.isStronglyCartesian_homCartesianLift": {
    "file": "Mathlib/CategoryTheory/FiberedCategory/Grothendieck.lean",
@@ -21084,6 +21196,46 @@
    "start": 97,
    "kind": "theorem"
   },
+  "CategoryTheory.Sigma.desc": {
+   "file": "Mathlib/CategoryTheory/Sigma/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Sigma.Basic",
+   "line": 120,
+   "end": 128,
+   "start": 111,
+   "kind": "def"
+  },
+  "CategoryTheory.Sigma.descUniq": {
+   "file": "Mathlib/CategoryTheory/Sigma/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Sigma.Basic",
+   "line": 153,
+   "end": 156,
+   "start": 150,
+   "kind": "def"
+  },
+  "CategoryTheory.Sigma.incl": {
+   "file": "Mathlib/CategoryTheory/Sigma/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Sigma.Basic",
+   "line": 74,
+   "end": 76,
+   "start": 72,
+   "kind": "def"
+  },
+  "CategoryTheory.Sigma.inclDesc": {
+   "file": "Mathlib/CategoryTheory/Sigma/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Sigma.Basic",
+   "line": 139,
+   "end": 140,
+   "start": 136,
+   "kind": "def"
+  },
+  "CategoryTheory.Sigma.sigma": {
+   "file": "Mathlib/CategoryTheory/Sigma/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Sigma.Basic",
+   "line": 67,
+   "end": 70,
+   "start": 67,
+   "kind": "instance"
+  },
   "CategoryTheory.SimplicialCategory": {
    "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialCategory.Basic",
@@ -21661,6 +21813,14 @@
    "line": 133,
    "end": 142,
    "start": 131,
+   "kind": "def"
+  },
+  "CategoryTheory.StrictPseudofunctor.mk''": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Functor/StrictPseudofunctor.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor",
+   "line": 155,
+   "end": 169,
+   "start": 152,
    "kind": "def"
   },
   "CategoryTheory.StrictlyUnitaryLaxFunctor.comp_assoc": {
@@ -22538,6 +22698,38 @@
    "start": 42,
    "kind": "class"
   },
+  "CategoryTheory.WithInitial": {
+   "file": "Mathlib/CategoryTheory/WithTerminal/Basic.lean",
+   "module": "Mathlib.CategoryTheory.WithTerminal.Basic",
+   "line": 59,
+   "end": 62,
+   "start": 57,
+   "kind": "inductive"
+  },
+  "CategoryTheory.WithTerminal": {
+   "file": "Mathlib/CategoryTheory/WithTerminal/Basic.lean",
+   "module": "Mathlib.CategoryTheory.WithTerminal.Basic",
+   "line": 50,
+   "end": 53,
+   "start": 49,
+   "kind": "inductive"
+  },
+  "CategoryTheory.WithTerminal.equivComma": {
+   "file": "Mathlib/CategoryTheory/WithTerminal/Basic.lean",
+   "module": "Mathlib.CategoryTheory.WithTerminal.Basic",
+   "line": 406,
+   "end": 431,
+   "start": 401,
+   "kind": "def"
+  },
+  "CategoryTheory.WithTerminal.liftFromOver": {
+   "file": "Mathlib/CategoryTheory/WithTerminal/Cone.lean",
+   "module": "Mathlib.CategoryTheory.WithTerminal.Cone",
+   "line": 55,
+   "end": 55,
+   "start": 52,
+   "kind": "def"
+  },
   "CategoryTheory.Yoneda.fullyFaithful": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
    "module": "Mathlib.CategoryTheory.Yoneda",
@@ -22593,6 +22785,14 @@
    "end": 34,
    "start": 31,
    "kind": "instance"
+  },
+  "CategoryTheory.adjunctionOfStructuredArrowInitials": {
+   "file": "Mathlib/CategoryTheory/Adjunction/Comma.lean",
+   "module": "Mathlib.CategoryTheory.Adjunction.Comma",
+   "line": 75,
+   "end": 76,
+   "start": 71,
+   "kind": "def"
   },
   "CategoryTheory.any_functor_const_on_obj": {
    "file": "Mathlib/CategoryTheory/IsConnected.lean",
@@ -39511,6 +39711,30 @@
    "end": 114,
    "start": 85,
    "kind": "lemma"
+  },
+  "FGModuleCat.FGModuleCatCoevaluation_apply_one": {
+   "file": "Mathlib/Algebra/Category/FGModuleCat/Basic.lean",
+   "module": "Mathlib.Algebra.Category.FGModuleCat.Basic",
+   "line": 223,
+   "end": 227,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "FGModuleCat.FGModuleCatEvaluation_apply": {
+   "file": "Mathlib/Algebra/Category/FGModuleCat/Basic.lean",
+   "module": "Mathlib.Algebra.Category.FGModuleCat.Basic",
+   "line": 233,
+   "end": 235,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "FGModuleCat.exactPairing": {
+   "file": "Mathlib/Algebra/Category/FGModuleCat/Basic.lean",
+   "module": "Mathlib.Algebra.Category.FGModuleCat.Basic",
+   "line": 259,
+   "end": 263,
+   "start": 259,
+   "kind": "instance"
   },
   "FaithfulSMul": {
    "file": "Mathlib/Algebra/Group/Action/Faithful.lean",

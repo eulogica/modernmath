@@ -13,7 +13,7 @@ This page contains the following statements.
 * {prf:ref}`prop-opposite-as-involution` treats the passage to opposite categories.
 * {prf:ref}`ex-category-of-small-categories` contains pushouts that are not compatible with equivalences of categories.
 
-In what follows, $\mathbf{Cat}$ is the category of small categories, which is the underlying category of the $2$-category in {prf:ref}`prop-2-category-whiskering`. For a small category $\mathcal C$ let $\operatorname{ob}\mathcal C$ be the set of its objects and $\operatorname{mor}\mathcal C$ the set of its morphisms. For a set $X$ let $DX$ be the discrete category with the set of objects $X$, whose only morphisms are the identities, and let $\Delta(X)$ be the codiscrete groupoid on $X$, which has the set of objects $X$ and exactly one morphism between any two objects ({prf:ref}`prop-codiscrete-groupoids`).
+In what follows, $\mathbf{Cat}$ is the category of small categories, which is the underlying category of the $2$-category in {prf:ref}`prop-2-category-whiskering`. For a small category $\mathcal C$ let $\operatorname{ob}\mathcal C$ be the set of its objects, $\operatorname{mor}\mathcal C$ the set of its morphisms, and $\pi_0(\mathcal C)$ the set of its connected components ({prf:ref}`def-connected-category`). For a set $X$ let $DX$ be the discrete category with the set of objects $X$, whose only morphisms are the identities, and let $\Delta(X)$ be the codiscrete groupoid on $X$, which has the set of objects $X$ and exactly one morphism between any two objects ({prf:ref}`prop-codiscrete-groupoids`).
 
 :::{prf:proposition} Limits of small categories
 :label: prop-limits-of-small-categories
@@ -28,7 +28,7 @@ Let $(\mathcal C_j)$ be a diagram of small categories, indexed by a small catego
 :::{prf:proof}
 (1) The composition and the identities of $\mathcal L$ are defined in each component, and the projections $\mathcal L\to\mathcal C_j$ are functors. A family of functors $F_j\colon\mathcal T\to\mathcal C_j$ with $\mathcal C_uF_i=F_j$ gives a unique functor $\mathcal T\to\mathcal L$, $t\mapsto(F_jt)$, $f\mapsto(F_jf)$. The descriptions of the objects and the morphisms are those of limits of sets.
 
-(2) For $\mathcal J=\emptyset$ the category $\mathcal L$ in (1) has one object and one morphism. Any two terminal objects are isomorphic, and a category that is isomorphic to $\mathcal L$ has the same property.
+(2) For $\mathcal J=\emptyset$ the category $\mathcal L$ in (1) has one object and one morphism. Any two terminal objects are isomorphic, and a category that is isomorphic to $\mathcal L$ has the same property. Conversely, a category with exactly one object and exactly one morphism is isomorphic to $\mathcal L$, so it is terminal.
 :::
 
 :::{prf:theorem} Sets and small categories
@@ -48,8 +48,8 @@ Let $(\mathcal C_j)$ be a diagram of small categories, indexed by a small catego
 :::{prf:proof}
 (1) The second and the third adjunction are {prf:ref}`prop-codiscrete-groupoids`(3). A functor $\mathcal C\to DX$ is a map $\operatorname{ob}\mathcal C\to X$ that has the same value on the source and the target of every morphism. This is the same thing as a map that is constant on the connected components, that is, a map $\pi_0(\mathcal C)\to X$. This bijection is natural. For sets $X$ and $Y$ the functors $DX\to DY$ and the functors $\Delta(X)\to\Delta(Y)$ are the maps $X\to Y$.
 
-(2) A terminal category has one connected component. For objects $c$ and $c'$ of $\mathcal C$ and $d$ and $d'$ of $\mathcal D$, a zigzag from $c$ to $c'$ and a zigzag from $d$ to $d'$ give a zigzag from $(c,d)$ to $(c',d)$ and then to $(c',d')$. So $\pi_0(\mathcal C\times\mathcal D)\to\pi_0(\mathcal C)\times\pi_0(\mathcal D)$ is injective, and it is clearly surjective. The equaliser of the two functors from the terminal category to $[1]=\{0<1\}$ is empty, but the two maps between the sets of connected components agree and have an
-equaliser with one element. The category $\Delta(\{0\})\sqcup\Delta(\{1\})$ is not connected, but $\Delta(\{0,1\})$ is. So the claims follow from {prf:ref}`thm-adjoints-preserve-limits`.
+(2) Finite products and equalisers are described in {prf:ref}`prop-limits-of-small-categories`. A terminal category has one connected component. For objects $c$ and $c'$ of $\mathcal C$ and $d$ and $d'$ of $\mathcal D$, a zigzag from $c$ to $c'$ and a zigzag from $d$ to $d'$ give a zigzag from $(c,d)$ to $(c',d)$ and then to $(c',d')$. So $\pi_0(\mathcal C\times\mathcal D)\to\pi_0(\mathcal C)\times\pi_0(\mathcal D)$ is injective, and it is clearly surjective. The equaliser of the two functors from the terminal category to $[1]=\{0<1\}$ is empty, but the two maps between the sets of connected components agree and have an
+equaliser with one element. The coproduct of $\Delta(\{0\})$ and $\Delta(\{1\})$ is their disjoint union, since a functor on the disjoint union is a pair of functors. It is not connected, but $\Delta(\{0,1\})$ is. So the claims follow from {prf:ref}`thm-adjoints-preserve-limits`.
 :::
 
 :::{prf:proposition} Colimits of small categories
@@ -64,7 +64,7 @@ Every diagram $(\mathcal C_j)$ of small categories that is indexed by a small ca
 :::
 
 :::{prf:proof}
-By {prf:ref}`cor-categories-reflective-in-simplicial-sets` the colimit exists and is the homotopy category of the simplicial set $X=\operatorname{colim}_jN\mathcal C_j$. Its morphisms are the composites of the classes of edges of $X$ by {prf:ref}`def-homotopy-category-simplicial-set`. Every edge of $X$ is the image of an edge of some $N\mathcal C_j$, that is, of a morphism of $\mathcal C_j$. This proves (2). The functors $\operatorname{ob}$ and $\pi_0$ have right adjoints by {prf:ref}`thm-sets-and-small-categories`, so they preserve colimits by {prf:ref}`thm-adjoints-preserve-limits`. This proves (1). A family of functors $\mathcal C_j\to\mathcal D$ is the same thing as a functor from the disjoint union to $\mathcal D$, which proves (3).
+By {prf:ref}`cor-categories-reflective-in-simplicial-sets` the colimit exists and is the homotopy category of the simplicial set $X=\operatorname{colim}_jN\mathcal C_j$. Its morphisms are the composites of the classes of edges of $X$ by {prf:ref}`def-homotopy-category-simplicial-set`. By {prf:ref}`prop-simplicial-limits-colimits`(1) every edge of $X$ is the image of an edge of some $N\mathcal C_j$, that is, of a morphism of $\mathcal C_j$. This proves (2). The functors $\operatorname{ob}$ and $\pi_0$ have right adjoints by {prf:ref}`thm-sets-and-small-categories`, so they preserve colimits by {prf:ref}`thm-adjoints-preserve-limits`. This proves (1). A family of functors $\mathcal C_j\to\mathcal D$ is the same thing as a functor from the disjoint union to $\mathcal D$, which proves (3).
 :::
 
 :::{prf:theorem} Small categories are Cartesian closed
@@ -97,7 +97,7 @@ $$
 
 The two constructions are inverse to each other. A natural transformation $H\Rightarrow H'$ is a family of morphisms $H(c,d)\to H'(c,d)$ that is natural in $c$ and in $d$, since every morphism $(f,g)$ is the composite of $(f,1)$ and $(1,g)$. The same families are the natural transformations between the corresponding functors $\mathcal C\to\mathcal E^{\mathcal D}$. The naturality is clear.
 
-(2) The bijection on objects in (1) says that $\mathcal E\mapsto\mathcal E^{\mathcal D}$ is right adjoint to $\mathcal C\mapsto\mathcal C\times\mathcal D$. Finite products exist by {prf:ref}`prop-limits-of-small-categories`. The counit belongs to the identity functor of $\mathcal E^{\mathcal D}$, so it is $(G,d)\mapsto G(d)$ on objects.
+(2) The category $\mathcal E^{\mathcal D}$ is small, since $\mathcal D$ and $\mathcal E$ are small. The bijection on objects in (1) says that $\mathcal E\mapsto\mathcal E^{\mathcal D}$ is right adjoint to $\mathcal C\mapsto\mathcal C\times\mathcal D$. Finite products exist by {prf:ref}`prop-limits-of-small-categories`. The counit belongs to the identity functor of $\mathcal E^{\mathcal D}$, so it is $(G,d)\mapsto G(d)$ on objects.
 
 (3) We compose the isomorphisms of (1) for $\mathcal C\times\mathcal D$ and for $\mathcal D\times\mathcal C$.
 :::
@@ -128,9 +128,9 @@ Let $\mathbf1$ be the terminal category and let $D\{0,1\}\to\mathbf1$ be the uni
 
 % history
 
-Riehl's book describes the limits of small categories and deduces the existence of colimits from the fact that the nerve identifies small categories with a reflective subcategory of the category of simplicial sets (second edition, Propositions 3.6.6 and 4.5.14 and Corollary 4.5.15 of {cite}`Riehl2016`). The adjoints of the functor of objects are an exercise in the book (second edition, Exercise 4.1.ii of {cite}`Riehl2016`). The nerve and its left adjoint are treated on the page about the homotopy category of a simplicial set.
+The second edition of Riehl's book describes the limits of small categories and deduces the existence of colimits from the fact that the nerve identifies small categories with a reflective subcategory of the category of simplicial sets (Propositions 3.6.6 and 4.5.14 and Corollary 4.5.15 of {cite}`Riehl2026`). The adjoints of the functor of objects are an exercise in the book (Exercise 4.1.ii of {cite}`Riehl2026`). The nerve and its left adjoint are treated on the page about the homotopy category of a simplicial set.
 
 % formalisation-note
 
-In Mathlib, the category of small categories is by Yury Kudryashov in `Mathlib/CategoryTheory/Category/Cat.lean`. Its limits are by Kim Morrison, its colimits by Mario Carneiro and Emily Riehl, the Cartesian closed structure by Riehl, the terminal object by Robin Carlier and Riehl, the adjunctions with sets by Nicolas Rolland, and the passage to opposite categories by Jakob von Raumer, all in files of the folder `Mathlib/CategoryTheory/Category/Cat`. The links do not cover {prf:ref}`thm-sets-and-small-categories`(2), {prf:ref}`prop-colimits-of-small-categories`(1)–(3), and
+In Mathlib, the category of small categories is by Yury Kudryashov in `Mathlib/CategoryTheory/Category/Cat.lean`. Its limits are by Kim Morrison, its colimits by Mario Carneiro and Emily Riehl, the Cartesian closed structure by Riehl, the terminal object by Robin Carlier and Riehl, the first two adjunctions with sets by Nicolas Rolland, and the passage to opposite categories by Jakob von Raumer, all in files of the folder `Mathlib/CategoryTheory/Category/Cat`. The functor $\Delta$ and its adjunction are by Alvaro Belmonte and Joël Riou in `Mathlib/CategoryTheory/CodiscreteCategory.lean`, and the disjoint unions are by Bhavik Mehta in `Mathlib/CategoryTheory/Sigma/Basic.lean`. The links do not cover {prf:ref}`thm-sets-and-small-categories`(2), {prf:ref}`prop-colimits-of-small-categories`(1) and (2), and
 {prf:ref}`ex-category-of-small-categories`.

@@ -63,6 +63,8 @@ The morphism $\varphi$ is *co-Cartesian* or *strongly co-Cartesian* if it is Car
 :label: def-fibred-category
 
 The category $\mathcal X$ is *prefibred* over $\mathcal S$ if for every object $b$ of $\mathcal X$ and every morphism $f\colon R\to p(b)$ of $\mathcal S$ there is a Cartesian morphism $a\to b$ over $f$. It is *fibred* over $\mathcal S$, and $p$ is a *fibration of categories*, if moreover all composites of Cartesian morphisms are Cartesian. It is *co-fibred* over $\mathcal S$ if $\mathcal X^{\mathrm{op}}$ is fibred over $\mathcal S^{\mathrm{op}}$.
+
+Let $\mathcal X$ be fibred over $\mathcal S$. A *choice of pullbacks*, or *cleavage*, is a choice of a Cartesian morphism $\kappa_{f,b}\colon f^*b\to b$ over $f$ for every object $b$ of $\mathcal X$ and every morphism $f\colon R\to p(b)$.
 :::
 
 :::{prf:theorem} Fibred categories and strongly Cartesian morphisms
@@ -76,8 +78,6 @@ Suppose that the strongly Cartesian morphisms exist. Let $\varphi\colon a\to b$ 
 
 Now let $\mathcal X$ be fibred and let $\varphi\colon a\to b$ be Cartesian over $f\colon R\to S$. Let $g\colon R'\to R$ be a morphism and let $\varphi'\colon a'\to b$ lie over $fg$. There is a Cartesian morphism $\psi\colon c\to a$ over $g$, and $\varphi\psi$ is Cartesian over $fg$. So there is a unique $\chi_0\colon a'\to c$ over $1_{R'}$ with $\varphi\psi\chi_0=\varphi'$, and $\chi=\psi\chi_0$ lies over $g$ and satisfies $\varphi\chi=\varphi'$. Let $\chi'$ be another morphism over $g$ with $\varphi\chi'=\varphi'$. Since $\psi$ is Cartesian, $\chi'=\psi\chi_1$ with $\chi_1$ over $1_{R'}$. Then $\varphi\psi\chi_1=\varphi'$ and hence $\chi_1=\chi_0$.
 :::
-
-Let $\mathcal X$ be fibred over $\mathcal S$. A *choice of pullbacks*, or *cleavage*, is a choice of a Cartesian morphism $\kappa_{f,b}\colon f^*b\to b$ over $f$ for every object $b$ of $\mathcal X$ and every morphism $f\colon R\to p(b)$.
 
 :::{prf:proposition} Pullback functors
 :label: prop-fibred-pullback-functors
@@ -177,9 +177,9 @@ is an isomorphism over the identity, and it is natural in $a$, since $F$ is fait
 % history
 
 Grothendieck introduced fibred categories in a Bourbaki talk of December 1959 on descent, as a family of categories with chosen pullback functors and isomorphisms between their composites (Définition 1.1 of {cite}`Grothendieck1960Descent`). The seminar SGA 1 replaced this by the definition with Cartesian morphisms. It uses the name of cleaved category for the older notion, and gives as the reason that a definition without choices avoids clumsiness and leads to more intrinsic statements (Exposé VI, Section 12, last
-remark of {cite}`SGA1`). Giraud's work of 1964 continues the study of fibred categories and of descent {cite:p}`Giraud1964`.
+remark of {cite}`SGA1`). Giraud's memoir of 1964 continues the study of fibred categories and of descent (Introduction of {cite}`Giraud1964Descente`).
 
-The definition in SGA 1 requires Cartesian lifts and that Cartesian morphisms are closed under composition. The Stacks Project and Vistoli's notes require strongly Cartesian lifts instead, and Vistoli points out that this notion of Cartesian morphism is more restrictive than the one in SGA 1 (Tag 02XM of {cite}`StacksProject`) (Definitions 3.1 and 3.5 and Remark 3.2 of {cite}`Vistoli2005`). {prf:ref}`thm-fibred-category-characterisation` shows that the two definitions of a fibred category agree. The book of Johnson and Yau contains proofs that fibred categories are closed under composition and base change (Proposition 9.1.10 and Theorem 9.1.20 of {cite}`JohnsonYau2020`).
+The definition in SGA 1 requires Cartesian lifts and that Cartesian morphisms are closed under composition. The Stacks Project and Vistoli's notes require strongly Cartesian lifts instead, and Vistoli points out that this notion of Cartesian morphism is more restrictive than the one in SGA 1 (Tag 02XM of {cite}`StacksProject`) (Definitions 3.1 and 3.5 and Remark 3.2 of {cite}`Vistoli2005`). {prf:ref}`thm-fibred-category-characterisation` shows that the two definitions of a fibred category agree. It is already stated in SGA 1 (Exposé VI, Proposition 6.11 of {cite}`SGA1`). The book of Johnson and Yau contains a proof that fibred categories are closed under base change, and an exercise on their composites (Proposition 9.1.10 and Theorem 9.1.20 of {cite}`JohnsonYau2020`).
 
 % formalisation-note
 

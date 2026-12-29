@@ -3,7 +3,7 @@
 
 Coherence means that all diagrams of associators and unitors in a bicategory commute, if they are formed in the way that their shape prescribes. For example, the five ways to bracket a composite of four $1$-morphisms are connected by associators, and any two chains of associators between two of these brackets give the same isomorphism.
 
-The axioms of a bicategory contain only two diagrams, the pentagon and the triangle. The coherence theorem says that these two imply all others. It is proved by a normal form: every bracketed composite is reduced to a composite with the brackets on the right and without identities, and the reduction is compatible with all associators and unitors. As a consequence, every bicategory can be replaced by a $2$-category with the same objects and with equivalent categories of $1$-morphisms, and calculations in a bicategory
+The axioms of a bicategory contain only two diagrams, the pentagon and the triangle. The coherence theorem says that these two imply all others. It is proved by a normal form: every bracketed composite is reduced to a composite with the brackets on the right and with a single identity at the end, and the reduction is compatible with all associators and unitors. As a consequence, every bicategory can be replaced by a $2$-category with the same objects and with equivalent categories of $1$-morphisms, and calculations in a bicategory
 can be made as if the associators and unitors were identities.
 
 This page contains the following statements.
@@ -15,7 +15,7 @@ This page contains the following statements.
 * {prf:ref}`cor-omission-of-associators` justifies calculations without associators and unitors.
 * {prf:ref}`ex-non-trivial-associator` shows that the word formal in the coherence theorem cannot be omitted.
 
-In what follows, the notation for bicategories is that of {prf:ref}`def-bicategory`, and quivers and their paths are as in {prf:ref}`def-quiver-path`.
+In what follows, the notation for bicategories is that of {prf:ref}`def-bicategory`, and quivers and their paths are as in {prf:ref}`def-quiver-path`. Quivers with classes of vertices and arrows are also allowed. We write $qp$ for the path that consists of the arrows of $p$ followed by the arrows of $q$, as for composites of $1$-morphisms. In {prf:ref}`def-quiver-path` this path is written $pq$.
 
 ## Free bicategories
 
@@ -55,7 +55,7 @@ Let $Q$ be a quiver and let $u,v\colon x\to y$ be $1$-morphisms of $\mathrm{Fr}(
 :::
 
 :::{prf:proof}
-For a path $p$ from $x$ to $y$ we define a $1$-morphism $J(p)$ by $J(p)=1_x$ for the trivial path and $J(ep)=eJ(p)$, where $ep$ is the path $p$ followed by the arrow $e$. For a $1$-morphism $u\colon y\to z$ and a path $p$ from $x$ to $y$ we define an isomorphism
+For a path $p$ from $x$ to $y$ we define a $1$-morphism $J(p)$ by $J(p)=1_x$ for the trivial path and $J(ep)=eJ(p)$, where $ep$ is the path that consists of $p$ and the arrow $e$. For a $1$-morphism $u\colon y\to z$ and a path $p$ from $x$ to $y$ we define an isomorphism
 
 $$
 \varphi_{u,p}\colon uJ(p)\Rightarrow J(|u|p)
@@ -139,7 +139,7 @@ $$
 \kappa_{sq,p}\,(\kappa_{s,q}[p]),\qquad\kappa_{s,qp}\,([s]\kappa_{q,p})\,a_{[s],[q],[p]}
 $$
 
-are both canonical, so they are equal by {prf:ref}`thm-bicategory-coherence`. With the naturality of $a$ this gives $(\gamma\circ\beta)\circ\alpha=\gamma\circ(\beta\circ\alpha)$. For the trivial path $p$ at $y$ the isomorphisms $\kappa_{p,q}$ and $l_{[q]}$ are equal for the same reason, and so are $\kappa_{q,p}$ and $r_{[q]}$. So the identity of the trivial path is neutral for $\circ$, by the naturality of $l$ and $r$. Hence $\mathrm{st}(\mathcal B)$ is a $2$-category.
+are both canonical, so they are equal by {prf:ref}`thm-bicategory-coherence`. With the naturality of $a$ this gives $(\gamma\circ\beta)\circ\alpha=\gamma\circ(\beta\circ\alpha)$. For the trivial paths $p$ at $y$ and $p'$ at $z$ we have $\kappa_{p',q}=l_{[q]}$ and $\kappa_{q,p}=r_{[q]}$ for the same reason. So the identities of the trivial paths are neutral for $\circ$, by the naturality of $l$ and $r$. Hence $\mathrm{st}(\mathcal B)$ is a $2$-category.
 
 We have $[f]=f1_x$. The functor $\alpha\mapsto\alpha1_x$ is fully faithful by {prf:ref}`prop-bicategory-composition-functors`(3). Every path $p$ from $x$ to $y$ is isomorphic in $\mathrm{st}(\mathcal B)$ to the path of length $1$ that consists of $[p]$, by $r_{[p]}$. So the functors in the statement are equivalences by {prf:ref}`thm-equivalence-criterion`. The $2$-morphisms $\varepsilon_x$ and $\mu_{g,f}$ of $E$ are defined to be the canonical isomorphisms
 
@@ -147,7 +147,9 @@ $$
 1_x\Rightarrow1_x1_x,\qquad g(f1_x)\Rightarrow(gf)1_x.
 $$
 
-The naturality of $\mu_{g,f}$ follows from the naturality of the associators and unitors. The axioms of a pseudofunctor are equations between canonical isomorphisms, so they hold by {prf:ref}`thm-bicategory-coherence`.
+The naturality of $\mu_{g,f}$ follows from the naturality of the associators and unitors.
+
+It remains to verify the axioms of a pseudofunctor for $E$. Let $f\colon w\to x$, $g\colon x\to y$, and $h\colon y\to z$ be $1$-morphisms of $\mathcal B$, let $L$ be the quiver with four different vertices and three arrows $\tilde f$, $\tilde g$, $\tilde h$ that form a path, and let $P\colon\mathrm{Fr}(L)\to\mathcal B$ be the strict pseudofunctor that sends these arrows to $f$, $g$, and $h$. We call a $2$-morphism of $\mathcal B$ formal if it is the image of a $2$-morphism of $\mathrm{Fr}(L)$ under $P$. By {prf:ref}`thm-free-bicategory-coherence` two formal $2$-morphisms are equal if they come from $2$-morphisms of $\mathrm{Fr}(L)$ with the same source and the same target. The isomorphisms $\varepsilon$ and $\mu$ in the axioms are formal. The operation $\circ$ in $\mathrm{st}(\mathcal B)$ also contains isomorphisms $\kappa_{q,p}$ for paths whose arrows are composites of $f$, $g$, $h$, and identities, such as the path of length $1$ that consists of $gf$. They are formal as well. To see this, let $L'$ be the quiver that consists of the arrows of the path $qp$, with different vertices. By the uniqueness in {prf:ref}`prop-free-bicategory-universal-property` the strict pseudofunctor $\mathrm{Fr}(L')\to\mathcal B$ that is given by these arrows is the composite of $P$ with a strict pseudofunctor $\mathrm{Fr}(L')\to\mathrm{Fr}(L)$, and $\kappa_{q,p}$ is the image of a $2$-morphism of $\mathrm{Fr}(L')$. So the axioms are equations between formal $2$-morphisms with the same source and the same target, and they hold.
 :::
 
 :::{prf:corollary} Omission of the associators and unitors
@@ -199,4 +201,4 @@ pseudofunctors, and Leinster's notes explain how the commutativity of diagrams f
 
 % formalisation-note
 
-In Mathlib, free bicategories are defined by Yuma Mizuno in `Mathlib/CategoryTheory/Bicategory/Free.lean`, and {prf:ref}`thm-free-bicategory-coherence` is proved by Mizuno and Junyan Xu in `Mathlib/CategoryTheory/Bicategory/Coherence.lean`. Mathlib uses the coherence theorem in the tactics `bicategory` and `bicategory_coherence`. The links do not cover {prf:ref}`thm-bicategory-strictification`, {prf:ref}`cor-omission-of-associators`, and {prf:ref}`ex-non-trivial-associator`.
+In Mathlib, free bicategories are defined by Yuma Mizuno in `Mathlib/CategoryTheory/Bicategory/Free.lean`, and {prf:ref}`thm-free-bicategory-coherence` is proved by Mizuno and Junyan Xu in `Mathlib/CategoryTheory/Bicategory/Coherence.lean`. The tactics `bicategory` and `bicategory_coherence` of Mathlib carry out the proof of the coherence theorem for given $2$-morphisms. The links do not cover {prf:ref}`thm-bicategory-strictification`, {prf:ref}`cor-omission-of-associators`, and {prf:ref}`ex-non-trivial-associator`.

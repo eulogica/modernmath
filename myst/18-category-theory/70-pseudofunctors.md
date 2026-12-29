@@ -11,7 +11,7 @@ This page contains the following statements.
 * {prf:ref}`def-lax-functor` and {prf:ref}`def-pseudofunctor` introduce lax functors, oplax functors, and pseudofunctors, and {prf:ref}`prop-lax-functor-special-cases` describes special cases.
 * {prf:ref}`prop-composition-of-lax-functors` treats their composition, and {prf:ref}`def-pith` and {prf:ref}`prop-pith-of-a-bicategory` the bicategory of the invertible $2$-morphisms.
 * {prf:ref}`def-lax-transformation` and {prf:ref}`def-modification` introduce transformations and modifications, and {prf:ref}`thm-functor-bicategory` shows that they form a bicategory.
-* {prf:ref}`thm-bicategorical-yoneda-lemma` is the Yoneda lemma for bicategories.
+* {prf:ref}`def-representable-pseudofunctor` introduces representable pseudofunctors, and {prf:ref}`thm-bicategorical-yoneda-lemma` is the Yoneda lemma for bicategories.
 * {prf:ref}`def-monad-in-a-bicategory` introduces monads and comonads in a bicategory, and {prf:ref}`prop-monads-as-lax-functors` describes them as lax functors.
 * {prf:ref}`ex-pseudofunctors` contains the pseudofunctor from rings to bimodules.
 
@@ -197,6 +197,8 @@ for all $f\colon x\to y$.
 
 :::
 
+If the objects of $\mathcal B$ do not form a set, then the modifications between two transformations need not form a set either.
+
 :::{prf:proof}
 (1) By {prf:ref}`cor-omission-of-associators` we may omit the associators and the unitors in the computations. We first show that $\beta\alpha$ is a lax transformation. We have $(\beta\alpha)_f=(\beta_y\alpha_f)(\beta_f\alpha_x)$, which is natural in $f$. The axioms for $\beta$ and $\alpha$ give
 
@@ -226,7 +228,7 @@ $$
 \end{aligned}
 $$
 
-So $\Delta*\Gamma$ is a modification. The families with the components $a$, $l$, and $r$ are modifications, because the axiom becomes an equation between identities when the associators and the unitors are omitted. The functoriality of the composition, the naturality of the associators and unitors, the pentagon identity, and the triangle identity are equations between the components, and they hold in $\mathcal C$. If $\mathcal C$ is a $2$-category, then the associators and the unitors are identities.
+So $\Delta*\Gamma$ is a modification. The identity transformation satisfies the axioms, because they contain only the $2$-morphisms of $F$ when the unitors are omitted. The families with the components $a$, $l$, and $r$ are modifications, because the axiom becomes an equation between identities when the associators and the unitors are omitted. The functoriality of the composition, the naturality of the associators and unitors, the pentagon identity, and the triangle identity are equations between the components, and they hold in $\mathcal C$. If $\mathcal C$ is a $2$-category, then the associators and the unitors are identities.
 
 (2) If all $\alpha_f$ and $\beta_f$ are isomorphisms, then so are all $(\beta\alpha)_f$. The $2$-morphisms of the identity transformations are isomorphisms.
 
@@ -235,12 +237,20 @@ So $\Delta*\Gamma$ is a modification. The families with the components $a$, $l$,
 
 ## The Yoneda lemma
 
-In this subsection the categories $\mathcal B(x,y)$ are small. For an object $x$ of $\mathcal B$ let $h_x$ be the pseudofunctor from $\mathcal B^{\mathrm{op}}$ to $\mathbf{Cat}$ with the categories $h_x(y)=\mathcal B(y,x)$, the functors $h_x(f)=f^*\colon u\mapsto uf$ for $f\colon y'\to y$, and the $2$-isomorphisms $r_u^{-1}\colon u\Rightarrow u1_y$ and $a_{u,f,g}\colon(uf)g\Rightarrow u(fg)$.
+:::{prf:definition} Representable pseudofunctor
+:label: def-representable-pseudofunctor
+
+Let $\mathcal B$ be a bicategory whose categories $\mathcal B(y,x)$ are small, and let $x$ be an object of $\mathcal B$. The *representable pseudofunctor* $h_x$ from $\mathcal B^{\mathrm{op}}$ to the $2$-category $\mathbf{Cat}$ of small categories consists of the categories $h_x(y)=\mathcal B(y,x)$, of the functors $h_x(f)=f^*\colon u\mapsto uf$ for $f\colon y'\to y$, of the natural transformations $u\alpha\colon uf\Rightarrow uf'$ for $\alpha\colon f\Rightarrow f'$, and of the $2$-isomorphisms $r_u^{-1}\colon u\Rightarrow u1_y$ and $a_{u,f,g}\colon(uf)g\Rightarrow u(fg)$.
+:::
+
+The following theorem contains the proof that $h_x$ is a pseudofunctor.
 
 :::{prf:theorem} Yoneda lemma for bicategories
 :label: thm-bicategorical-yoneda-lemma
 
-1. For every object $x$ the data above form a pseudofunctor $h_x$. A $1$-morphism $k\colon x\to x'$ gives a strong transformation $h_k\colon h_x\Rightarrow h_{x'}$ with the functors $u\mapsto ku$ and the isomorphisms $a_{k,u,f}\colon(ku)f\Rightarrow k(uf)$. A $2$-morphism $\gamma\colon k\Rightarrow k'$ gives a modification with the components $\gamma u$. With the isomorphisms $a_{k',k,u}^{-1}\colon k'(ku)\Rightarrow(k'k)u$ and $l_u^{-1}\colon u\Rightarrow1_xu$ these data form a pseudofunctor $h\colon\mathcal B\to[\mathcal B^{\mathrm{op}},\mathbf{Cat}]$.
+Let $\mathcal B$ be a bicategory whose categories $\mathcal B(x,y)$ are small.
+
+1. For every object $x$ the data in {prf:ref}`def-representable-pseudofunctor` form a pseudofunctor $h_x$. A $1$-morphism $k\colon x\to x'$ gives a strong transformation $h_k\colon h_x\Rightarrow h_{x'}$ with the functors $u\mapsto ku$ and the isomorphisms $a_{k,u,f}\colon(ku)f\Rightarrow k(uf)$. A $2$-morphism $\gamma\colon k\Rightarrow k'$ gives a modification with the components $\gamma u$. With the isomorphisms $a_{k',k,u}^{-1}\colon k'(ku)\Rightarrow(k'k)u$ and $l_u^{-1}\colon u\Rightarrow1_xu$ these data form a pseudofunctor $h\colon\mathcal B\to[\mathcal B^{\mathrm{op}},\mathbf{Cat}]$.
 1. Let $F\colon\mathcal B^{\mathrm{op}}\to\mathbf{Cat}$ be a pseudofunctor and let $x$ be an object of $\mathcal B$. The functor
 
    $$
@@ -253,7 +263,7 @@ In this subsection the categories $\mathcal B(x,y)$ are small. For an object $x$
 :::
 
 :::{prf:proof}
-(1) The naturality conditions and the axioms are equations between $2$-morphisms of $\mathcal B$ that are built from associators and unitors. The associativity axioms for $h_x$, $h_k$, and $h$ are the pentagon identity, and the unit axioms are the triangle identity and the equations in {prf:ref}`thm-bicategory-unit-coherence`.
+(1) The naturality conditions and the axioms are equations between $2$-morphisms of $\mathcal B$ that are built from associators and unitors. The associativity axioms for $h_x$, $h_k$, and $h$ are the pentagon identity, and the unit axioms are the triangle identity and the equations in {prf:ref}`thm-bicategory-unit-coherence`. The families $\gamma u$ form a modification by the naturality of $a$. The families $a_{k',k,u}^{-1}$ and $l_u^{-1}$ form modifications by the pentagon identity and by the first equation of {prf:ref}`thm-bicategory-unit-coherence`.
 
 (2) We write $\mu$ and $\varepsilon$ for the isomorphisms of $F$. So $\mu_{g,f}$ is a natural isomorphism $F(g)F(f)\Rightarrow F(fg)$ for $f\colon y'\to y$ and $g\colon y''\to y'$. Let $\alpha\colon h_x\Rightarrow F$ be a strong transformation. For $f\colon y'\to y$ and $u\colon y\to x$ it contains isomorphisms $\alpha_{f,u}\colon F(f)\alpha_y(u)\to\alpha_{y'}(uf)$. We define
 
@@ -328,10 +338,10 @@ Let $\mathbf1$ be the category with one object $*$ and one morphism.
 
 % history
 
-Lax functors, their composition, and lax transformations go back to Bénabou's paper of 1967 {cite:p}`Benabou1967`, as Johnson and Yau report (Notes 4.7 of {cite}`JohnsonYau2020`). The name pseudofunctor is used in SGA 1 for functors up to coherent isomorphism from the opposite of a category to categories, with strict compatibility with identities (Exposé VI, Section 8 of {cite}`SGA1`). Leinster's notes call lax functors morphisms, and pseudofunctors homomorphisms (Section 1.1 of {cite}`Leinster1998`). The proof of the
+Lax functors, their composition, and lax transformations go back to Bénabou's paper of 1967 {cite:p}`Benabou1967`, as Johnson and Yau report (Notes 4.7 of {cite}`JohnsonYau2020`). The name pseudofunctor is used in SGA 1 for functors from the opposite of a category to categories that are strictly compatible with identities and compatible with composition up to coherent natural transformations (Exposé VI, Section 8 of {cite}`SGA1`). These transformations need not be invertible there, and they are invertible if and only if the corresponding category is fibred (Exposé VI, Proposition 7.2 of {cite}`SGA1`). Leinster's notes call lax functors morphisms, and pseudofunctors homomorphisms (Section 1.1 of {cite}`Leinster1998`). The proof of the
 Yoneda lemma here follows the approach of Johnson and Yau, who report that it develops shorter sketches in the literature (Sections 8.2, 8.3, and Notes 8.5 of {cite}`JohnsonYau2020`).
 
 % formalisation-note
 
 In Mathlib, lax functors, oplax functors, and pseudofunctors are in `Mathlib/CategoryTheory/Bicategory/Functor`, by Yuma Mizuno, Calle Sönne, Robin Carlier, Joël Riou, and Christian Merten. The transformations, modifications, and bicategories of functors are in the directories `NaturalTransformation`, `Modification`, and `FunctorBicategory` next to it, by Mizuno, Sönne, and Carlier. Sönne also constructs the pseudofunctor in {prf:ref}`thm-bicategorical-yoneda-lemma`(1),
-Carlier the pith, and Mizuno the comonads. For pseudofunctors, Mathlib writes the isomorphisms in the direction of an oplax functor, from $F(gf)$ to the composite of $F(f)$ and $F(g)$. The links do not cover {prf:ref}`thm-bicategorical-yoneda-lemma`(2) and (3) and {prf:ref}`ex-pseudofunctors`.
+Carlier the pith, and Mizuno the comonads. For pseudofunctors, Mathlib writes the isomorphisms in the direction of an oplax functor, from $F(gf)$ to the composite of $F(f)$ and $F(g)$. The links do not cover {prf:ref}`prop-lax-functor-special-cases`(2), {prf:ref}`thm-bicategorical-yoneda-lemma`(2) and (3) and {prf:ref}`ex-pseudofunctors`.

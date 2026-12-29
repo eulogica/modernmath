@@ -314,4 +314,4 @@ bicategory on this page are those of Johnson and Yau (Sections 6.1 and 6.2 of {c
 % formalisation-note
 
 In Mathlib, adjunctions and adjoint equivalences in bicategories are by Yuma Mizuno and Fernando Chu in `Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean`. Mates are by Mizuno and Joël Riou in `Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean`, with a separate version for categories by Bhavik Mehta, Emily Riehl, and Riou in `Mathlib/CategoryTheory/Adjunction/Mates.lean`. Riou also constructs the bicategory of adjunctions, the comparison with adjunctions between functors, and
-retracts of $1$-morphisms. Mathlib states the pseudofunctor for the left adjoints only. The links do not cover {prf:ref}`prop-adjunctions-in-bicategories-basic`(3) and (5) and {prf:ref}`ex-adjunctions-in-bicategories`.
+retracts of $1$-morphisms. Mathlib states the pseudofunctor for the left adjoints only. The dual of a vector space is in `Mathlib/Algebra/Category/FGModuleCat/Basic.lean`. The links do not cover {prf:ref}`prop-adjunctions-in-bicategories-basic`(3) and (5).

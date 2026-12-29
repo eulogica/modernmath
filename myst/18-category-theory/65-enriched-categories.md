@@ -3,8 +3,7 @@
 
 In an enriched category the morphisms between two objects form an object of a given monoidal category instead of a set. For example, the linear maps between two vector spaces form a vector space, and their composition is a linear map on a tensor product.
 
-Many familiar structures are of this kind: $2$-categories are the categories enriched in categories, and simplicial categories are those enriched in simplicial sets. Even a metric space is an enriched category, in which the distance between two points plays the role of the set of morphisms. The page treats the notions that make sense over every monoidal category: enriched functors and natural transformations,
-the underlying ordinary category, the change of the monoidal category, and the opposite category.
+Many familiar structures are of this kind: $2$-categories are the categories enriched in categories, and simplicial categories are those enriched in simplicial sets. Even a metric space is an enriched category, in which the distance between two points plays the role of the set of morphisms. The page treats the basic notions: enriched functors and natural transformations, the underlying ordinary category, and the change of the monoidal category. It also treats the opposite category, which requires a braiding of the monoidal category.
 
 This page contains the following statements.
 
@@ -85,7 +84,6 @@ gf=\Bigl(I\xrightarrow{\lambda_I^{-1}}I\otimes I\xrightarrow{g\otimes f}\mathcal
 $$
 
 The *underlying functor* $T_0\colon\mathcal A_0\to\mathcal B_0$ of a $\mathcal V$-functor $T\colon\mathcal A\to\mathcal B$ is given by $T_0x=Tx$ and $T_0f=T_{x,y}f$.
-:::
 
 For $f\colon x'\to x$ and $g\colon y\to y'$ in $\mathcal A_0$ define morphisms of $\mathcal V$ by
 
@@ -95,6 +93,8 @@ $$
 \mathcal A(f,y)&=M\,(1\otimes f)\,\rho^{-1}\colon\mathcal A(x,y)\to\mathcal A(x',y).
 \end{aligned}
 $$
+
+:::
 
 :::{prf:proposition} The functor of hom-objects
 :label: prop-enriched-hom-functor
@@ -316,8 +316,8 @@ Every $\mathcal V$-category is an enrichment of its underlying category. If $\ma
 :label: ex-enriched-categories
 
 1. Let $\mathcal V$ be the category of abelian groups with the tensor product over $\mathbb Z$ and the unit $\mathbb Z$. In a $\mathcal V$-category the morphisms between two objects form an abelian group, and the composition is bilinear. A $\mathcal V$-category with one object is a ring, and $\mathcal V$-functors between such categories are ring homomorphisms. The category of modules over a ring has an enrichment in $\mathcal V$, in which the hom-objects are the groups of homomorphisms.
-1. Let $\mathcal V$ be the ordered set $\{0<1\}$, regarded as a category, with the product as tensor product and the unit $1$. A $\mathcal V$-category is a preordered set, in which $x\le y$ means that $\mathcal A(x,y)=1$. The $\mathcal V$-functors are the monotone maps.
-1. Let $\mathcal V$ be the set $[0,\infty]$ with one morphism from $a$ to $b$ if $a\ge b$, with the tensor product $a+b$ and the unit $0$. A $\mathcal V$-category is a set with a function $d$ to $[0,\infty]$ such that $d(y,z)+d(x,y)\ge d(x,z)$ and $0\ge d(x,x)$. So a metric space is a $\mathcal V$-category that satisfies further conditions, and the $\mathcal V$-functors between metric spaces are the maps that do not increase distances. In the underlying category there is a morphism from $x$ to
+1. Let $\mathcal V$ be the ordered set $\{0<1\}$, regarded as a category, with the product as tensor product and the unit $1$. A $\mathcal V$-category with a set of objects is a preordered set, in which $x\le y$ means that $\mathcal A(x,y)=1$. The $\mathcal V$-functors are the monotone maps.
+1. Let $\mathcal V$ be the set $[0,\infty]$ with one morphism from $a$ to $b$ if $a\ge b$, with the tensor product $a+b$ and the unit $0$. A $\mathcal V$-category with a set of objects is a set with a function $d$ to $[0,\infty]$ such that $d(y,z)+d(x,y)\ge d(x,z)$ and $0\ge d(x,x)$. So a metric space is a $\mathcal V$-category that satisfies further conditions, and the $\mathcal V$-functors between metric spaces are the maps that do not increase distances. In the underlying category there is a morphism from $x$ to
    $y$ if and only if $d(x,y)=0$.
 
 :::
@@ -325,10 +325,10 @@ Every $\mathcal V$-category is an enrichment of its underlying category. If $\ma
 % history
 
 Kelly's book names Mac Lane as perhaps the first to advocate the study of enriched categories in print, in 1965, and mentions early attempts by Linton and by Kelly, further steps by Bénabou, and the long article of Eilenberg and Kelly, which covers the elementary notions and the change of the monoidal category (Introduction, p. 4 of {cite}`Kelly2005`). The article of Eilenberg and Kelly appeared in 1966 {cite:p}`EilenbergKelly1966Closed`. The first chapter of the
-book, which this page follows, draws mainly on that article (Introduction, p. 4 of {cite}`Kelly2005`). Kelly describes the enriched categories, the $2$-category that they form, the underlying category, and the duality for symmetric monoidal categories, and deliberately leaves out the change of the monoidal category (Sections 1.2–1.4 and Introduction, p. 3 of {cite}`Kelly2005`).
+book, which this page follows, draws mainly on that article and on an earlier article of Kelly (Introduction, p. 4 of {cite}`Kelly2005`). Kelly describes the enriched categories, the $2$-category that they form, the underlying category, and the duality for symmetric monoidal categories, and deliberately leaves out the change of the monoidal category (Sections 1.2–1.4 and Introduction, p. 3 of {cite}`Kelly2005`).
 Johnson and Yau give the same definitions, and identify the $2$-categories with the categories enriched in $\mathbf{Cat}$ (Section 1.3 and Proposition 2.3.9 of {cite}`JohnsonYau2020`). Guillou and May credit the change of the monoidal category to Eilenberg and Kelly, and use it for the comparison of topological and simplicial enrichments (Proposition 3.2 and Example 3.4 of {cite}`GuillouMay2011`).
 
-That metric spaces are enriched categories is the subject of a paper by Lawvere of 1973. It argues that the two conditions in {prf:ref}`ex-enriched-categories`(3) are the natural ones, without symmetry and without the requirement that distances be finite (Author commentary, pp. 1–3 of {cite}`Lawvere2002`).
+That metric spaces are enriched categories is the subject of a paper by Lawvere of 1973. The commentary to the reprint of 2002 argues that the two conditions in {prf:ref}`ex-enriched-categories`(3) are the natural ones, without symmetry and without the requirement that distances be finite (Author commentary, pp. 1–3 of {cite}`Lawvere2002`).
 
 % formalisation-note
 

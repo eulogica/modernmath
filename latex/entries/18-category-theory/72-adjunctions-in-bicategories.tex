@@ -21,7 +21,7 @@ In what follows, $\mathcal B$ is a bicategory. In the proofs and in formulas for
 
 \begin{definition}[Adjunction in a bicategory]\label{def:adjunction-in-a-bicategory}
 \uses{def:bicategory, def:special-morphisms}
-\origin{\cite[Definitions~6.1.1 and~6.2.1]{JohnsonYau2020}}
+\origin{\cite[Definitions~5.1.18, 6.1.1, and~6.2.1]{JohnsonYau2020}}
 An \emph{adjunction} $f\dashv g$ in $\mathcal B$ consists of $1$-morphisms $f\colon x\to y$ and $g\colon y\to x$ and of $2$-morphisms $\eta\colon1_x\Rightarrow gf$ and $\varepsilon\colon fg\Rightarrow1_y$, the \emph{unit} and the \emph{counit}, such that
 \[
 l_f\,(\varepsilon f)\,a_{f,g,f}^{-1}\,(f\eta)=r_f,\qquad r_g\,(g\varepsilon)\,a_{g,f,g}\,(\eta g)=l_g.
@@ -81,7 +81,7 @@ The statement for $fg$ follows by~(3).
 
 \begin{proposition}[Transposition]\label{prop:adjunction-transposes}
 \uses{def:adjunction-in-a-bicategory, prop:bicategory-composition-functors, def:adjunction}
-\origin{\cite[Example~6.1.10]{JohnsonYau2020}}
+\origin{\cite[Examples~6.1.10 and~6.1.11]{JohnsonYau2020}}
 Let $f\dashv g$ be an adjunction in $\mathcal B$ with $f\colon x\to y$, and let $w$ be an object.
 \begin{enumerate}
 \item For $1$-morphisms $u\colon w\to x$ and $v\colon w\to y$ the map
@@ -106,7 +106,7 @@ Let $f\dashv g$ be an adjunction in $\mathcal B$ with $f\colon x\to y$, and let 
 
 \begin{theorem}[Adjoint equivalences]\label{thm:adjoint-equivalences-in-bicategories}
 \uses{def:adjunction-in-a-bicategory}
-\origin{\cite[Proposition~6.2.4]{JohnsonYau2020}}
+\origin{\cite[Proposition~6.2.4, for the last statement of~(1)]{JohnsonYau2020}}
 Let $f\colon x\to y$ be a $1$-morphism of $\mathcal B$.
 \begin{enumerate}
 \item Let $f$ be an equivalence, let $g\colon y\to x$ be a $1$-morphism with $fg\cong1_y$, and let $\eta\colon1_x\Rightarrow gf$ be an isomorphism. Then there is a unique $\varepsilon\colon fg\Rightarrow1_y$ such that $\eta$ and $\varepsilon$ are the unit and the counit of an adjunction $f\dashv g$, and $\varepsilon$ is an isomorphism. So a $1$-morphism is an equivalence if and only if it is part of an adjoint equivalence.
@@ -192,7 +192,7 @@ The map $\nu\mapsto(\nu f_0)(a\eta_0)$ on $\mathcal B(y_0,x_1)(ag_0,g_1b)$ is in
 
 \begin{theorem}[Mates and pasting]\label{thm:mates-pasting}
 \uses{def:mates, thm:mates-correspondence, prop:adjunctions-in-bicategories-basic}
-\origin{\cite[Theorem~1.2, for functors]{ChengGurskiRiehl2014}}
+\origin{\cite[Theorem~1.2, for (1) and~(2) for functors]{ChengGurskiRiehl2014}}
 Let $f_i\dashv g_i$ be adjunctions with $f_i\colon x_i\to y_i$ for $i=0,1,2$.
 \begin{enumerate}
 \item Let $\omega\colon f_1a\Rightarrow bf_0$ and $\omega'\colon f_2a'\Rightarrow b'f_1$ be $2$-morphisms, where $a\colon x_0\to x_1$, $a'\colon x_1\to x_2$, $b\colon y_0\to y_1$, and $b'\colon y_1\to y_2$. Then the mate of $(b'\omega)(\omega'a)\colon f_2a'a\Rightarrow b'bf_0$ is $(\omega'^\flat b)\,(a'\omega^\flat)\colon a'ag_0\Rightarrow g_2b'b$.
@@ -283,4 +283,4 @@ bicategory on this page are those of Johnson and Yau \cite[Sections~6.1 and~6.2]
 % formalisation-note
 
 In Mathlib, adjunctions and adjoint equivalences in bicategories are by Yuma Mizuno and Fernando Chu in \nolinkurl{Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean}. Mates are by Mizuno and Jo\"el Riou in \nolinkurl{Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean}, with a separate version for categories by Bhavik Mehta, Emily Riehl, and Riou in \nolinkurl{Mathlib/CategoryTheory/Adjunction/Mates.lean}. Riou also constructs the bicategory of adjunctions, the comparison with adjunctions between functors, and
-retracts of $1$-morphisms. Mathlib states the pseudofunctor for the left adjoints only. The links do not cover Proposition~\ref{prop:adjunctions-in-bicategories-basic}(3) and~(5) and Example~\ref{ex:adjunctions-in-bicategories}.
+retracts of $1$-morphisms. Mathlib states the pseudofunctor for the left adjoints only. The dual of a vector space is in \nolinkurl{Mathlib/Algebra/Category/FGModuleCat/Basic.lean}. The links do not cover Proposition~\ref{prop:adjunctions-in-bicategories-basic}(3) and~(5).

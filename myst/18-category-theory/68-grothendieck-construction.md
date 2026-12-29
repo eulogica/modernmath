@@ -144,7 +144,7 @@ $$
 
 This is the second component of the composite of the images. If $u$ is an isomorphism, then so is $t_{f,a}\alpha_R(u)$. So $\int\alpha$ preserves Cartesian morphisms by {prf:ref}`thm-grothendieck-construction-fibred`(1).
 
-(2) The transformation $\beta\alpha$ has the components $\beta_S\alpha_S$ and the isomorphisms $(\beta_St_f)$ followed by $(t'_f\alpha_S)$, where $t'$ belongs to $\beta$. This is the formula for the composite of the functors.
+(2) The transformation $\beta\alpha$ has the components $\beta_S\alpha_S$ and the isomorphisms $(t'_f\alpha_S)(\beta_Rt_f)$ for $f\colon R\to S$, where $t'$ belongs to $\beta$. This is the formula for the composite of the functors.
 
 (3) Let $K\colon\int F\to\int G$ be a morphism of fibred categories. By {prf:ref}`thm-grothendieck-construction-fibred`(2) its restrictions to the fibres are functors $\alpha_S\colon F(S)\to G(S)$ with $K(1_S,\varepsilon u)=(1_S,\varepsilon\,\alpha_S(u))$. For $f\colon R\to S$ define $t_{f,a}\colon\alpha_R(f^*a)\to f^*(\alpha_Sa)$ by $K(f,1_{f^*a})=(f,t_{f,a})$. It is an isomorphism, since $K$ preserves Cartesian morphisms. We have the equations
 
@@ -160,12 +160,10 @@ We apply $K$ to them. The first one gives $K(f,u)=(f,t_{f,a}\alpha_R(u))$. With 
 (4) This is {prf:ref}`thm-fibrewise-equivalences`, since the functor that $\int\alpha$ induces on the fibres corresponds to $\alpha_S$.
 :::
 
-For a functor $U\colon\mathcal T\to\mathcal S$ let $FU$ be the pseudofunctor from $\mathcal T^{\mathrm{op}}$ to categories with the categories $F(UT)$ and the functors $(Uh)^*$.
-
 :::{prf:proposition} Change of the base
 :label: prop-grothendieck-construction-base-change
 
-Let $U\colon\mathcal T\to\mathcal S$ be a functor.
+Let $U\colon\mathcal T\to\mathcal S$ be a functor, and let $FU$ be the pseudofunctor from $\mathcal T^{\mathrm{op}}$ to categories with the categories $F(UT)$, the functors $(Uh)^*$, and the isomorphisms $\varepsilon_{UT}$ and $\mu_{Uh',Uh}$.
 
 1. The rules $(T,a)\mapsto(UT,a)$ and $(h,u)\mapsto(Uh,u)$ define a functor $\int FU\to\int F$. Together with the projection to $\mathcal T$ it gives an isomorphism of categories $\int FU\cong\mathcal T\times_{\mathcal S}\int F$ over $\mathcal T$.
 1. If $U$ is an equivalence of categories, then the functor $\int FU\to\int F$ is an equivalence of categories.
@@ -180,12 +178,12 @@ Let $U\colon\mathcal T\to\mathcal S$ be a functor.
 
 ## The covariant form
 
-Let now $F$ be a pseudofunctor from $\mathcal S$ to categories. It consists of categories $F(S)$, of functors $f_*\colon F(R)\to F(S)$ for $f\colon R\to S$, and of natural isomorphisms $\varepsilon_S\colon1\Rightarrow(1_S)_*$ and $\mu_{g,f}\colon g_*f_*\Rightarrow(gf)_*$ with the analogous equations.
+A pseudofunctor from $\mathcal S$ to categories gives a category that is co-fibred over $\mathcal S$.
 
 :::{prf:proposition} Covariant Grothendieck construction
 :label: prop-covariant-grothendieck-construction
 
-Let $F$ be a pseudofunctor from $\mathcal S$ to categories.
+Let $F$ be a pseudofunctor from $\mathcal S$ to categories. It consists of categories $F(S)$, of functors $f_*\colon F(R)\to F(S)$ for $f\colon R\to S$, and of natural isomorphisms $\varepsilon_S\colon1\Rightarrow(1_S)_*$ and $\mu_{g,f}\colon g_*f_*\Rightarrow(gf)_*$ that satisfy the equations of a pseudofunctor.
 
 1. There is a category $\int_{\mathcal S}F$ whose objects are the pairs $(S,a)$ with $a$ in $F(S)$, and whose morphisms $(R,b)\to(S,a)$ are the pairs $(f,u)$ with $f\colon R\to S$ and $u\colon f_*b\to a$. The composite of $(f,u)\colon(Q,c)\to(R,b)$ and $(g,v)\colon(R,b)\to(S,a)$ is $(gf,\,v\,g_*(u)\,\mu_{g,f,c}^{-1})$, and the identity of $(S,a)$ is $(1_S,\varepsilon_{S,a}^{-1})$.
 1. The category $\int_{\mathcal S}F$ is co-fibred over $\mathcal S$. The morphisms $(f,1)\colon(R,b)\to(S,f_*b)$ are strongly co-Cartesian, and the fibre over $S$ is isomorphic to $F(S)$.
@@ -204,7 +202,7 @@ $a\to f_*b$ of $F(S)^{\mathrm{op}}$. So its opposite is $\int_{\mathcal S}F$, an
 :::{prf:theorem} Universal property of the Grothendieck construction
 :label: thm-grothendieck-construction-lax-colimit
 
-Let $F$ be a pseudofunctor from $\mathcal S$ to categories, with the functors $\iota_S\colon F(S)\to\int_{\mathcal S}F$ to the fibres, and let $\iota_f\colon\iota_R\Rightarrow\iota_Sf_*$ be the natural transformation with the components $(f,1)\colon(R,b)\to(S,f_*b)$. Let $\mathcal E$ be a category. The functors $E\colon\int_{\mathcal S}F\to\mathcal E$ correspond bijectively to the families of functors $E_S\colon F(S)\to\mathcal E$ and of natural transformations $E_f\colon E_R\Rightarrow E_Sf_*$, for all $f\colon R\to S$, with
+Let $F$ be a pseudofunctor from $\mathcal S$ to categories as in {prf:ref}`prop-covariant-grothendieck-construction`, with the functors $\iota_S\colon F(S)\to\int_{\mathcal S}F$ to the fibres, and let $\iota_f\colon\iota_R\Rightarrow\iota_Sf_*$ be the natural transformation with the components $(f,1)\colon(R,b)\to(S,f_*b)$. Let $\mathcal E$ be a category. The functors $E\colon\int_{\mathcal S}F\to\mathcal E$ correspond bijectively to the families of functors $E_S\colon F(S)\to\mathcal E$ and of natural transformations $E_f\colon E_R\Rightarrow E_Sf_*$, for all $f\colon R\to S$, with
 
 $$
 E_{1_S}=E_S\varepsilon_S,\qquad E_{gf}=(E_T\,\mu_{g,f})\,(E_g\,f_*)\,E_f\qquad(g\colon S\to T).
@@ -241,7 +239,7 @@ So $E$ is a functor, and its family is the given one.
 
 % history
 
-The construction is in the seminar SGA 1. The seminar associates a pseudofunctor with a fibred category with chosen pullbacks, where pullbacks along identities are identities, and constructs the category of a pseudofunctor as the inverse. It also describes the functors between two such categories (Exposé VI, Sections 7, 8, and 12 of {cite}`SGA1`). The definition of a fibred category in Grothendieck's talk of 1959 already consists of the data of such a pseudofunctor, with values that are strictly compatible with identities (Définition 1.1 of {cite}`Grothendieck1960Descent`). Vistoli's notes explain both directions of the correspondence (Sections 3.1.2 and 3.1.3 of {cite}`Vistoli2005`), and the Stacks Project treats the case of functors separately (Tag 02XV of {cite}`StacksProject`). Johnson and
+The construction is in the seminar SGA 1. The seminar associates a pseudofunctor with a fibred category with chosen pullbacks, where pullbacks along identities are identities, and constructs the category of a pseudofunctor as the inverse. The compatibility morphisms of a pseudofunctor need not be isomorphisms in the seminar, and they are isomorphisms if and only if the category is fibred (Exposé VI, Proposition 7.2 of {cite}`SGA1`). The seminar also describes the functors between two such categories (Exposé VI, Sections 7, 8, and 12 of {cite}`SGA1`). The definition of a fibred category in Grothendieck's talk of 1959 already consists of the data of such a pseudofunctor, with values that are strictly compatible with identities (Définition 1.1 of {cite}`Grothendieck1960Descent`). Vistoli's notes explain both directions of the correspondence (Sections 3.1.2 and 3.1.3 of {cite}`Vistoli2005`), and the Stacks Project treats the case of functors separately (Tag 02XV of {cite}`StacksProject`). Johnson and
 Yau prove that the construction is a $2$-equivalence from pseudofunctors, strong transformations, and modifications to fibred categories, morphisms of fibred categories, and vertical natural transformations (Theorem 10.6.16 of {cite}`JohnsonYau2020`).
 
 % formalisation-note

@@ -66,10 +66,10 @@ Let $\mathcal B$ be a bicategory.
    $$
 
    If $\alpha$ and $\beta$ are isomorphisms, then so is $\beta*\alpha$.
-1. Let $w$ be an object. A $1$-morphism $f\colon x\to y$ gives functors $f_*\colon\mathcal B(w,x)\to\mathcal B(w,y)$, $u\mapsto fu$, and $f^*\colon\mathcal B(y,w)\to\mathcal B(x,w)$, $u\mapsto uf$. There are natural isomorphisms
+1. Let $w$ be an object. A $1$-morphism $f\colon x\to y$ gives functors $f_*\colon\mathcal B(w,x)\to\mathcal B(w,y)$, $u\mapsto fu$, and $f^*\colon\mathcal B(y,w)\to\mathcal B(x,w)$, $u\mapsto uf$. For $1$-morphisms $g\colon y\to z$ and $h\colon w\to w'$ there are natural isomorphisms
 
    $$
-   (gf)_*\cong g_*f_*,\quad(gf)^*\cong f^*g^*,\quad g_*f^*\cong f^*g_*,\quad(1_x)_*\cong1,\quad(1_x)^*\cong1
+   (gf)_*\cong g_*f_*,\quad(gf)^*\cong f^*g^*,\quad h_*f^*\cong f^*h_*,\quad(1_x)_*\cong1,\quad(1_x)^*\cong1
    $$
 
    given by the associators and the unitors.
@@ -194,9 +194,9 @@ actions of $R$ agree form the monoidal category of $R$-modules. This bicategory 
 
 % history
 
-Bicategories were introduced by Bénabou in 1967 {cite:p}`Benabou1967`, as Leinster's notes and Johnson and Yau report (Section 0 of {cite}`Leinster1998`) (Notes 2.7 of {cite}`JohnsonYau2020`). The formulas in {prf:ref}`thm-bicategory-unit-coherence` are adapted from statements of Kelly for monoidal categories (Notes 2.7 of {cite}`JohnsonYau2020`). The definitions here agree with those of Johnson and Yau and of Leinster, who writes the associator in the same direction (Section 1.0 of {cite}`Leinster1998`).
+Bicategories were introduced by Bénabou in 1967 {cite:p}`Benabou1967`, as Leinster's notes and Johnson and Yau report (Section 0 of {cite}`Leinster1998`) (Notes 2.7 of {cite}`JohnsonYau2020`). Kelly proved the analogues of the formulas in {prf:ref}`thm-bicategory-unit-coherence` for monoidal categories, and the proofs of Johnson and Yau are adapted from these proofs (Notes 2.7 of {cite}`JohnsonYau2020`). The definitions here agree with those of Johnson and Yau and of Leinster, who writes the associator in the same direction (Section 1.0 of {cite}`Leinster1998`).
 
 % formalisation-note
 
 In Mathlib, bicategories are defined by Yuma Mizuno in `Mathlib/CategoryTheory/Bicategory/Basic.lean`. The composite of $f\colon x\to y$ and $g\colon y\to z$ is written in the order of the diagram there, so the associator of Mathlib is the inverse of the one on this page. Other files in the same directory contain the special
-bicategories and constructions of this page, except for $\mathcal B^{\mathrm{co}}$. The links do not cover {prf:ref}`ex-bicategories`.
+bicategories and constructions of this page, except for $\mathcal B^{\mathrm{co}}$. The bicategory of bimodules is by Kim Morrison and Oleksandr Manzyuk in `Mathlib/CategoryTheory/Monoidal/Bimod.lean`.

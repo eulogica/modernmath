@@ -138,9 +138,9 @@ In the same way, if $M$ is an $(S,R)$-bimodule and $N$ an $(S,T)$-bimodule, then
 
 % history
 
-Extensions in a $2$-category that need not be computed by colimits are treated in Lack's survey, which refers to a paper of Street and Walters for extensions and liftings (Sections 2.2 and 2.4 of {cite}`Lack2010`). For functors, Riehl's book contains the description of adjunctions by absolute Kan extensions and the fact that left adjoints preserve left Kan extensions (Proposition 6.5.2 and Lemma 6.3.2 of {cite}`Riehl2016`). The proofs on this page are the same as for functors, since these use only the equations that hold in every bicategory.
+Extensions in a $2$-category that need not be computed by colimits are treated in Lack's survey, which refers for extensions and liftings to a paper of Street and Walters of 1978 {cite:p}`StreetWalters1978` (Sections 2.2 and 2.4 of {cite}`Lack2010`). In the survey the left Kan extensions and left Kan lifts of this page are called left extensions and left liftings. It states that a right extension or a right lifting of an identity belongs to an adjunction if and only if it is absolute (Section 2.2 of {cite}`Lack2010`). For functors, Riehl's book contains the description of adjunctions by absolute Kan extensions and the fact that left adjoints preserve left Kan extensions (Proposition 6.5.2 and Lemma 6.3.2 of {cite}`Riehl2016`). The proofs on this page are the same as for functors, since these use only the equations that hold in every bicategory.
 
 % formalisation-note
 
 In Mathlib, Kan extensions and Kan lifts in bicategories are by Yuma Mizuno. They are defined in `Mathlib/CategoryTheory/Bicategory/Extension.lean` and `Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean`, and `Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean` contains the relation to adjunctions. The file `Mathlib/CategoryTheory/Bicategory/Kan/HasKan.lean` treats the existence and the preservation of left Kan extensions and left Kan lifts. The links do not cover
-{prf:ref}`prop-kan-extensions-in-bicategories-basic`(4) and {prf:ref}`ex-kan-extensions-in-bicategories`.
+{prf:ref}`ex-kan-extensions-in-bicategories`.

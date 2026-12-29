@@ -70,7 +70,7 @@ Let a triple be given. A morphism of $\mathcal E$ is a morphism of $\mathcal E_0
 \end{proof}
 
 \begin{proposition}[Functoriality, associativity, and opposites]\label{prop:functoriality-of-joins}
-\uses{def:join-of-categories, thm:functors-out-of-a-join, def:strict-2-category, def:pseudofunctor, prop:2-category-whiskering, def:opposite-category, def:full-faithful, def:equivalence-of-categories}
+\uses{def:join-of-categories, thm:functors-out-of-a-join, def:strict-2-category, prop:2-category-whiskering, def:opposite-category, def:full-faithful, def:equivalence-of-categories}
 \begin{enumerate}
 \item For functors $F\colon\mathcal C\to\mathcal C'$ and $G\colon\mathcal D\to\mathcal D'$ there is a unique functor $F\star G\colon\mathcal C\star\mathcal D\to\mathcal C'\star\mathcal D'$ that extends $F$ and $G$, and natural transformations $\beta\colon F\Rightarrow F'$ and $\gamma\colon G\Rightarrow G'$ give a natural transformation $\beta\star\gamma\colon F\star G\Rightarrow F'\star G'$ with the components of $\beta$ and $\gamma$. These rules preserve all compositions and identities. So for fixed $\mathcal D$ the join is a $2$-functor
   $\mathcal C\mapsto\mathcal C\star\mathcal D$ from $\mathbf{Cat}$ to $\mathbf{Cat}$ if $\mathcal D$ is small, and similarly in the second variable.
@@ -170,5 +170,5 @@ Lurie defines the join of two categories as a preparation for the join of simpli
 
 % formalisation-note
 
-In Mathlib, joins of categories are by Robin Carlier in the folder \nolinkurl{Mathlib/CategoryTheory/Join}. The file \nolinkurl{Mathlib/CategoryTheory/Join/Basic.lean} contains the definition, the functors and natural transformations on a join, and the functoriality, and three other files contain the pseudofunctors, the opposite categories, and the final and initial inclusions. Mathlib states only that the inclusion of $\mathcal D$ is final if $\mathcal D$ is connected, and that the inclusion of $\mathcal C$ is initial if $\mathcal C$ is connected. The links do not cover
-Proposition~\ref{prop:functors-into-a-join}, Proposition~\ref{prop:functoriality-of-joins}(2) and the first two isomorphisms in~(3), Propositions~\ref{prop:joins-and-cones} and~\ref{prop:nerve-of-a-join}, and Example~\ref{ex:joins-of-categories}.
+In Mathlib, joins of categories are by Robin Carlier in the folder \nolinkurl{Mathlib/CategoryTheory/Join}. The file \nolinkurl{Mathlib/CategoryTheory/Join/Basic.lean} contains the definition, the functors and natural transformations on a join, and the functoriality, and three other files contain the pseudofunctors, the opposite categories, and the final and initial inclusions. The categories with an added terminal or initial object are defined separately, by Joseph Tooby-Smith and Adam Topaz in \nolinkurl{Mathlib/CategoryTheory/WithTerminal/Basic.lean}. Mathlib states only that the inclusion of $\mathcal D$ is final if $\mathcal D$ is connected, and that the inclusion of $\mathcal C$ is initial if $\mathcal C$ is connected. The links do not cover
+Proposition~\ref{prop:functors-into-a-join}, Proposition~\ref{prop:functoriality-of-joins}(2) except for one implication of its last sentence, the first two isomorphisms in its part~(3), Proposition~\ref{prop:joins-and-cones}(2), Proposition~\ref{prop:nerve-of-a-join}, and Example~\ref{ex:joins-of-categories}.

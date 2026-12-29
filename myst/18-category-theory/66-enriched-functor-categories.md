@@ -3,7 +3,7 @@
 
 Two functors with values in an enriched category have an object of natural transformations between them. For example, the linear maps between two representations of a group that commute with the action of the group form a vector space, and not only a set.
 
-This object is an end, the enriched form of the end that computes the set of natural transformations. If it exists for all functors, then the category of functors is enriched as well. The second subject of the page is a limit that is compatible with an enrichment. Such a limit is required to have the universal property for the objects of morphisms, and not only for sets of morphisms. Kelly's example at the end of the page shows that this is a stronger condition.
+This object is an end, the enriched form of the end that computes the set of natural transformations. If it exists for all functors, then the category of functors is enriched as well. The second subject of the page is a limit that is compatible with an enrichment. Such a limit is required to have the universal property for the objects of morphisms, and not only for sets of morphisms. The example at the end of the page shows that this is a stronger condition.
 
 This page contains the following statements.
 
@@ -107,17 +107,22 @@ $$
 
 exists.
 
-1. The morphisms $(f^*)^*\colon\mathcal H(F,G)(i)\to\mathcal H(F,G)(j)$ for $f\colon i\to j$ make $\mathcal H(F,G)$ a functor $\mathcal J\to\mathcal V$. The compositions and the identities of the $\mathcal V$-categories $\mathcal A^{j/\mathcal J}$ make the functors $\mathcal J\to\mathcal A_0$ the objects of a category enriched in the category of functors $\mathcal J\to\mathcal V$, with the hom-objects $\mathcal H(F,G)$.
+1. The morphisms $(f^*)^*\colon\mathcal H(F,G)(i)\to\mathcal H(F,G)(j)$ for $f\colon i\to j$ make $\mathcal H(F,G)$ a functor $\mathcal J\to\mathcal V$. For $u\colon j\to k$ let $\pi_u\colon\mathcal H(F,G)(j)\to\mathcal A(Fk,Gk)$ be the universal wedge. There are unique natural transformations $M\colon\mathcal H(G,H)\otimes\mathcal H(F,G)\Rightarrow\mathcal H(F,H)$ and $j_F\colon I\Rightarrow\mathcal H(F,F)$ with $\pi_uM=M(\pi_u\otimes\pi_u)$ and $\pi_uj_F=j_{Fk}$ for all $u$. With them the functors $\mathcal J\to\mathcal A_0$ are the objects of a category enriched in the category of functors $\mathcal J\to\mathcal V$, with the hom-objects $\mathcal H(F,G)$.
 1. If $\mathcal A^{\mathcal J}(F,G)$ exists, then it is a limit of the functor $\mathcal H(F,G)$, with the morphisms $P_j^*$ as limit cone.
 1. If $\mathcal A^{\mathcal J}(F,G)$ exists for all $F$ and $G$, then the enriched category in (1) is an enrichment of the category of functors from $\mathcal J$ to $\mathcal A_0$. The transformation that corresponds to $\sigma\colon F\Rightarrow G$ is $I\to\mathcal H(F,G)$, with the component at $j$ that belongs to $\sigma P_j\colon FP_j\Rightarrow GP_j$.
 
 :::
 
 :::{prf:proof}
-(1) The equation $(gf)^*=f^*g^*$ of functors between coslice categories and {prf:ref}`prop-enriched-functor-category-precomposition`(1) show that $\mathcal H(F,G)$ is a functor. By part (2) of that proposition its values on morphisms are compatible with the compositions and the identities, which are therefore natural transformations $\mathcal H(G,H)\otimes\mathcal H(F,G)\Rightarrow\mathcal H(F,H)$ and $I\Rightarrow\mathcal H(F,F)$. The equations in
-{prf:ref}`def-enriched-category` hold for every $j$.
+(1) The equation $(gf)^*=f^*g^*$ of functors between coslice categories and {prf:ref}`prop-enriched-functor-category-precomposition`(1) show that $\mathcal H(F,G)$ is a functor. The proof of {prf:ref}`thm-enriched-functor-category`(2) uses only the ends for the functors that occur in it. For the functors $FP_j$, $GP_j$, and $HP_j$ on $j/\mathcal J$ it shows that the components of $M$ and $j_F$ at $j$ exist, that they are unique, and that they satisfy the equations in {prf:ref}`def-enriched-category`. Let $f\colon i\to j$ be a morphism and write $f_\ast=(f^*)^*$ for the values of $\mathcal H$ on $f$. Then $\pi_uf_\ast=\pi_{uf}$ for $u\colon j\to k$, and hence
 
-(2) We write $\pi_u\colon\mathcal H(F,G)(j)\to\mathcal A(Fk,Gk)$ for the universal wedge, where $u\colon j\to k$. Then $\pi_uP_j^*=\pi_k$, and the morphisms $P_j^*$ form a cone. Let $s_j\colon X\to\mathcal H(F,G)(j)$ be a cone and put $t_j=\pi_{1_j}s_j$. For $f\colon i\to j$ we have $s_j=\mathcal H(F,G)(f)s_i$, so that $t_j=\pi_fs_i$. Since $f$ is a morphism from $1_i$ to $f$ in $i/\mathcal J$, the wedge condition gives
+$$
+\pi_uf_\ast M=M(\pi_{uf}\otimes\pi_{uf})=\pi_uM(f_\ast\otimes f_\ast),\qquad\pi_uf_\ast j_F=j_{Fk}=\pi_uj_F.
+$$
+
+So $M$ and $j_F$ are natural.
+
+(2) We have $\pi_uP_j^*=\pi_k$ for $u\colon j\to k$, and the morphisms $P_j^*$ form a cone. Let $s_j\colon X\to\mathcal H(F,G)(j)$ be a cone and put $t_j=\pi_{1_j}s_j$. For $f\colon i\to j$ we have $s_j=\mathcal H(F,G)(f)s_i$, so that $t_j=\pi_fs_i$. Since $f$ is a morphism from $1_i$ to $f$ in $i/\mathcal J$, the wedge condition gives
 
 $$
 \mathcal A(Fi,Gf)\,t_i=\mathcal A(Fi,Gf)\,\pi_{1_i}s_i=\mathcal A(Ff,Gj)\,\pi_fs_i=\mathcal A(Ff,Gj)\,t_j.
@@ -201,7 +206,7 @@ morphism $X\to\mathcal A^{\mathcal K}(F,L)$.
 
 % history
 
-Kelly's book defines the hom-objects of a functor category as ends, for enriched functors on a small enriched category with values in an enriched category, where the monoidal category is symmetric and closed (Section 2.2 of {cite}`Kelly2005`). A functor on an ordinary category, as on this page, amounts to an enriched functor on the free enriched category on it, if the monoidal category is cocomplete (Section 2.5 of {cite}`Kelly2005`). The page needs neither closedness nor symmetry, because it only considers functors on ordinary categories.
+Kelly's book defines the hom-objects of a functor category as ends, for enriched functors on a small enriched category with values in an enriched category, where the monoidal category is symmetric and closed (Section 2.2 of {cite}`Kelly2005`). A functor on an ordinary category, as on this page, amounts to an enriched functor on the free enriched category on it, if the monoidal category is symmetric, closed, and cocomplete (Section 2.5 of {cite}`Kelly2005`). The page needs neither closedness nor symmetry, because it only considers functors on ordinary categories.
 
 Conical limits appear in the book as a special case of indexed limits, which are described there as the more general notion that enriched categories require. The book contains the two criteria in {prf:ref}`thm-conical-limits-criteria`, where the second is formulated for tensored categories, and the example of the $2$-category in {prf:ref}`ex-enriched-functor-categories`(3) (Sections 3.8 and 3.9 of {cite}`Kelly2005`).
 

@@ -15368,3 +15368,4 @@ D0KL thm:bicategory-of-profunctors
 D0KM prop:functors-as-profunctors
 D0KN prop:spans-as-profunctors
 D0KO ex:spans-and-profunctors
+D0KP def:representable-pseudofunctor

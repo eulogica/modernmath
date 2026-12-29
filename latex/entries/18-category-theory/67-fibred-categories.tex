@@ -63,13 +63,15 @@ The morphism $\varphi$ is \emph{co-Cartesian} or \emph{strongly co-Cartesian} if
 
 \begin{definition}[Fibred category]\label{def:fibred-category}
 \uses{def:cartesian-morphism, def:opposite-category}
-\origin{\cite[Expos\'e~VI, D\'efinition~6.1 and Section~10]{SGA1}}
+\origin{\cite[Expos\'e~VI, D\'efinitions~6.1 and~7.1 and Section~10]{SGA1}}
 The category $\mathcal X$ is \emph{prefibred} over $\mathcal S$ if for every object $b$ of $\mathcal X$ and every morphism $f\colon R\to p(b)$ of $\mathcal S$ there is a Cartesian morphism $a\to b$ over $f$. It is \emph{fibred} over $\mathcal S$, and $p$ is a \emph{fibration of categories}, if moreover all composites of Cartesian morphisms are Cartesian. It is \emph{co-fibred} over $\mathcal S$ if $\mathcal X^{\mathrm{op}}$ is fibred over $\mathcal S^{\mathrm{op}}$.
+
+Let $\mathcal X$ be fibred over $\mathcal S$. A \emph{choice of pullbacks}, or \emph{cleavage}, is a choice of a Cartesian morphism $\kappa_{f,b}\colon f^*b\to b$ over $f$ for every object $b$ of $\mathcal X$ and every morphism $f\colon R\to p(b)$.
 \end{definition}
 
 \begin{theorem}[Fibred categories and strongly Cartesian morphisms]\label{thm:fibred-category-characterisation}
 \uses{def:fibred-category, def:cartesian-morphism}
-\origin{\cite[Remark~3.2, without proof]{Vistoli2005}}
+\origin{\cite[Expos\'e~VI, Proposition~6.11]{SGA1} and \cite[Remark~3.2]{Vistoli2005}, without proof}
 The category $\mathcal X$ is fibred over $\mathcal S$ if and only if for every object $b$ of $\mathcal X$ and every morphism $f\colon R\to p(b)$ there is a strongly Cartesian morphism $a\to b$ over $f$. In this case a morphism of $\mathcal X$ is Cartesian if and only if it is strongly Cartesian.
 \end{theorem}
 
@@ -80,11 +82,9 @@ Suppose that the strongly Cartesian morphisms exist. Let $\varphi\colon a\to b$ 
 Now let $\mathcal X$ be fibred and let $\varphi\colon a\to b$ be Cartesian over $f\colon R\to S$. Let $g\colon R'\to R$ be a morphism and let $\varphi'\colon a'\to b$ lie over $fg$. There is a Cartesian morphism $\psi\colon c\to a$ over $g$, and $\varphi\psi$ is Cartesian over $fg$. So there is a unique $\chi_0\colon a'\to c$ over $1_{R'}$ with $\varphi\psi\chi_0=\varphi'$, and $\chi=\psi\chi_0$ lies over $g$ and satisfies $\varphi\chi=\varphi'$. Let $\chi'$ be another morphism over $g$ with $\varphi\chi'=\varphi'$. Since $\psi$ is Cartesian, $\chi'=\psi\chi_1$ with $\chi_1$ over $1_{R'}$. Then $\varphi\psi\chi_1=\varphi'$ and hence $\chi_1=\chi_0$.
 \end{proof}
 
-Let $\mathcal X$ be fibred over $\mathcal S$. A \emph{choice of pullbacks}, or \emph{cleavage}, is a choice of a Cartesian morphism $\kappa_{f,b}\colon f^*b\to b$ over $f$ for every object $b$ of $\mathcal X$ and every morphism $f\colon R\to p(b)$.
-
 \begin{proposition}[Pullback functors]\label{prop:fibred-pullback-functors}
 \uses{def:fibred-category, def:fibre-of-a-functor, def:cartesian-morphism, def:functor, def:natural-transformation}
-\origin{\cite[Tag~02XO, for (1), (2), and~(3)]{StacksProject}; \cite[Section~3.1.2]{Vistoli2005}}
+\origin{\cite[Tag~02XM and the text after it, for~(1), and Tag~02XO, for (2) and~(3)]{StacksProject}; \cite[Section~3.1.2]{Vistoli2005}}
 Let $\mathcal X$ be fibred over $\mathcal S$ with a choice of pullbacks.
 \begin{enumerate}
 \item For every $f\colon R\to S$ there is a unique functor $f^*\colon\mathcal X_S\to\mathcal X_R$ with the given values on objects for which the morphisms $\kappa_{f,b}$ are natural in $b$, that is, $\kappa_{f,b'}\,f^*(\beta)=\beta\,\kappa_{f,b}$ for $\beta\colon b\to b'$ in $\mathcal X_S$.
@@ -107,7 +107,7 @@ Let $\mathcal X$ be fibred over $\mathcal S$ with a choice of pullbacks.
 
 \begin{proposition}[Composition and base change]\label{prop:fibred-composition-base-change}
 \uses{def:fibred-category, def:cartesian-morphism, def:functor}
-\origin{\cite[Proposition~3.7, for~(1)]{Vistoli2005}; \cite[Proposition~9.1.10 and Theorem~9.1.20]{JohnsonYau2020}}
+\origin{\cite[Expos\'e~VI, Corollaire~6.9, for~(2)]{SGA1}; \cite[Proposition~3.7, for~(1)]{Vistoli2005}; \cite[Tag~09WV, for~(1)]{StacksProject}; \cite[Proposition~9.1.10 and Theorem~9.1.20]{JohnsonYau2020}}
 \begin{enumerate}
 \item If $\mathcal X$ is fibred over $\mathcal Y$ and $\mathcal Y$ is fibred over $\mathcal S$, then $\mathcal X$ is fibred over $\mathcal S$ with the composite functor.
 \item Let $\mathcal X$ be fibred over $\mathcal S$ and let $u\colon\mathcal T\to\mathcal S$ be a functor. Let $\mathcal T\times_{\mathcal S}\mathcal X$ be the subcategory of $\mathcal T\times\mathcal X$ of the pairs of objects and of morphisms with the same image in $\mathcal S$. It is fibred over $\mathcal T$ with the projection.
@@ -133,7 +133,7 @@ Let $p\colon\mathcal X\to\mathcal S$ and $q\colon\mathcal Y\to\mathcal S$ be fun
 \end{definition}
 
 \begin{proposition}[The 2-category of categories over a base]\label{prop:categories-over-a-category}
-\uses{def:categories-over-a-category, def:strict-2-category, def:cartesian-morphism, def:special-morphisms}
+\uses{def:categories-over-a-category, def:strict-2-category, def:cartesian-morphism, def:special-morphisms, def:full-faithful}
 \origin{\cite[Tag~003Y, for~(1)]{StacksProject}}
 Let $\mathcal S$ be a small category.
 \begin{enumerate}
@@ -154,7 +154,7 @@ Let $\mathcal S$ be a small category.
 
 \begin{theorem}[Fibrewise equivalences]\label{thm:fibrewise-equivalences}
 \uses{def:categories-over-a-category, def:fibred-category, def:fibre-of-a-functor, def:equivalence-of-categories}
-\origin{\cite[Proposition~3.36]{Vistoli2005}}
+\origin{\cite[Expos\'e~VI, Proposition~6.10, for (1) and~(3)]{SGA1}; \cite[Proposition~3.36]{Vistoli2005}}
 Let $\mathcal X$ and $\mathcal Y$ be fibred over $\mathcal S$ and let $F\colon\mathcal X\to\mathcal Y$ be a morphism of fibred categories. The following conditions are equivalent.
 \begin{enumerate}
 \item There are a functor $G\colon\mathcal Y\to\mathcal X$ over $\mathcal S$ and natural isomorphisms $GF\cong1_{\mathcal X}$ and $FG\cong1_{\mathcal Y}$ over $\mathcal S$.
@@ -186,9 +186,9 @@ is an isomorphism over the identity, and it is natural in $a$, since $F$ is fait
 \history
 
 Grothendieck introduced fibred categories in a Bourbaki talk of December 1959 on descent, as a family of categories with chosen pullback functors and isomorphisms between their composites \cite[D\'efinition~1.1]{Grothendieck1960Descent}. The seminar SGA~1 replaced this by the definition with Cartesian morphisms. It uses the name of cleaved category for the older notion, and gives as the reason that a definition without choices avoids clumsiness and leads to more intrinsic statements \cite[Expos\'e~VI, Section~12, last
-remark]{SGA1}. Giraud's work of 1964 continues the study of fibred categories and of descent \cite{Giraud1964}.
+remark]{SGA1}. Giraud's memoir of 1964 continues the study of fibred categories and of descent \cite[Introduction]{Giraud1964Descente}.
 
-The definition in SGA~1 requires Cartesian lifts and that Cartesian morphisms are closed under composition. The Stacks Project and Vistoli's notes require strongly Cartesian lifts instead, and Vistoli points out that this notion of Cartesian morphism is more restrictive than the one in SGA~1 \cite[Tag~02XM]{StacksProject} \cite[Definitions~3.1 and~3.5 and Remark~3.2]{Vistoli2005}. Theorem~\ref{thm:fibred-category-characterisation} shows that the two definitions of a fibred category agree. The book of Johnson and Yau contains proofs that fibred categories are closed under composition and base change \cite[Proposition~9.1.10 and Theorem~9.1.20]{JohnsonYau2020}.
+The definition in SGA~1 requires Cartesian lifts and that Cartesian morphisms are closed under composition. The Stacks Project and Vistoli's notes require strongly Cartesian lifts instead, and Vistoli points out that this notion of Cartesian morphism is more restrictive than the one in SGA~1 \cite[Tag~02XM]{StacksProject} \cite[Definitions~3.1 and~3.5 and Remark~3.2]{Vistoli2005}. Theorem~\ref{thm:fibred-category-characterisation} shows that the two definitions of a fibred category agree. It is already stated in SGA~1 \cite[Expos\'e~VI, Proposition~6.11]{SGA1}. The book of Johnson and Yau contains a proof that fibred categories are closed under base change, and an exercise on their composites \cite[Proposition~9.1.10 and Theorem~9.1.20]{JohnsonYau2020}.
 
 % formalisation-note
 

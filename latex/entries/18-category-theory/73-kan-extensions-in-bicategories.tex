@@ -31,6 +31,7 @@ A \emph{right Kan extension} of $g$ along $f$ is a left Kan extension of $g$ alo
 
 \begin{definition}[Kan lift in a bicategory]\label{def:kan-lift-in-a-bicategory}
 \uses{def:kan-extension-in-a-bicategory, def:opposite-bicategory}
+\origin{\cite[Section~2.2]{Lack2010}}
 Let $f\colon b\to a$ and $g\colon c\to a$ be $1$-morphisms of $\mathcal B$. A \emph{left Kan lift} of $g$ along $f$ is a left Kan extension of $g$ along $f$ in $\mathcal B^{\mathrm{op}}$. So it is a $1$-morphism $h\colon c\to b$ with a $2$-morphism $\eta\colon g\Rightarrow fh$ such that for every $1$-morphism $k\colon c\to b$ and every $2$-morphism $\beta\colon g\Rightarrow fk$ there is a unique $2$-morphism $\tau\colon h\Rightarrow k$ with $(f\tau)\,\eta=\beta$. It is \emph{absolute} if $(hu,\eta u)$ is a left Kan lift of $gu$ along $f$ for every $1$-morphism $u$ with target $c$. \emph{Right Kan lifts} are left Kan lifts in $\mathcal B^{\mathrm{co}}$.
 \end{definition}
 
@@ -52,7 +53,7 @@ Let $f\colon a\to b$ and $g\colon a\to c$ be $1$-morphisms.
 \end{proposition}
 
 \begin{proof}
-\uses{def:kan-extension-in-a-bicategory, prop:adjoint-universal-arrows, prop:bicategory-composition-functors}
+\uses{def:kan-extension-in-a-bicategory, prop:adjoint-universal-arrows, prop:bicategory-composition-functors, cor:omission-of-associators}
 (1) This is the definition.
 
 (2) The universal properties give unique $2$-morphisms $\tau$ and $\tau'$ with $(\tau f)\eta=\eta'$ and $(\tau'f)\eta'=\eta$. Then $(\tau'\tau f)\eta=\eta$, and hence $\tau'\tau=1$ by the uniqueness. In the same way $\tau\tau'=1$.
@@ -68,7 +69,7 @@ Let $f\colon a\to b$, $f'\colon b\to b'$, and $g\colon a\to c$ be $1$-morphisms,
 \end{proposition}
 
 \begin{proof}
-\uses{prop:kan-extensions-in-bicategories-basic, def:kan-extension-in-a-bicategory}
+\uses{prop:kan-extensions-in-bicategories-basic, def:kan-extension-in-a-bicategory, cor:omission-of-associators}
 For every $m\colon b'\to c$ the map $\tau\mapsto(\tau f'f)(\theta f)\eta$ is the composite
 \[
 \mathcal B(b',c)(k,m)\to\mathcal B(b,c)(h,mf')\to\mathcal B(a,c)(g,mf'f)
@@ -80,7 +81,7 @@ of $\tau\mapsto(\tau f')\theta$ and of $\sigma\mapsto(\sigma f)\eta$. The second
 
 \begin{theorem}[Adjunctions as Kan extensions and Kan lifts]\label{thm:adjunctions-as-kan-extensions-in-bicategories}
 \uses{def:kan-extension-in-a-bicategory, def:kan-lift-in-a-bicategory, def:adjunction-in-a-bicategory}
-\origin{\cite[Proposition~6.5.2, for functors]{Riehl2016}}
+\origin{\cite[Section~2.2, for (1) and the last statement in $2$-categories]{Lack2010}; \cite[Proposition~6.5.2, for functors]{Riehl2016}}
 Let $\mathcal B$ be a bicategory.
 \begin{enumerate}
 \item Let $f\dashv g$ be an adjunction with $f\colon a\to b$ and with the unit $\eta$. Then $(g,\eta)$ is an absolute left Kan extension of $1_a$ along $f$, and $(f,\eta)$ is an absolute left Kan lift of $1_a$ along $g$.
@@ -128,9 +129,9 @@ In the same way, if $M$ is an $(S,R)$-bimodule and $N$ an $(S,T)$-bimodule, then
 
 \history
 
-Extensions in a $2$-category that need not be computed by colimits are treated in Lack's survey, which refers to a paper of Street and Walters for extensions and liftings \cite[Sections~2.2 and~2.4]{Lack2010}. For functors, Riehl's book contains the description of adjunctions by absolute Kan extensions and the fact that left adjoints preserve left Kan extensions \cite[Proposition~6.5.2 and Lemma~6.3.2]{Riehl2016}. The proofs on this page are the same as for functors, since these use only the equations that hold in every bicategory.
+Extensions in a $2$-category that need not be computed by colimits are treated in Lack's survey, which refers for extensions and liftings to a paper of Street and Walters of 1978 \cite{StreetWalters1978} \cite[Sections~2.2 and~2.4]{Lack2010}. In the survey the left Kan extensions and left Kan lifts of this page are called left extensions and left liftings. It states that a right extension or a right lifting of an identity belongs to an adjunction if and only if it is absolute \cite[Section~2.2]{Lack2010}. For functors, Riehl's book contains the description of adjunctions by absolute Kan extensions and the fact that left adjoints preserve left Kan extensions \cite[Proposition~6.5.2 and Lemma~6.3.2]{Riehl2016}. The proofs on this page are the same as for functors, since these use only the equations that hold in every bicategory.
 
 % formalisation-note
 
 In Mathlib, Kan extensions and Kan lifts in bicategories are by Yuma Mizuno. They are defined in \nolinkurl{Mathlib/CategoryTheory/Bicategory/Extension.lean} and \nolinkurl{Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean}, and \nolinkurl{Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean} contains the relation to adjunctions. The file \nolinkurl{Mathlib/CategoryTheory/Bicategory/Kan/HasKan.lean} treats the existence and the preservation of left Kan extensions and left Kan lifts. The links do not cover
-Proposition~\ref{prop:kan-extensions-in-bicategories-basic}(4) and Example~\ref{ex:kan-extensions-in-bicategories}.
+Example~\ref{ex:kan-extensions-in-bicategories}.
