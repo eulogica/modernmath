@@ -12,6 +12,7 @@ This page contains the following statements.
 * {prf:ref}`prop-essentially-self-adjoint`: extensions lie between $T$ and $T^*$, and when there is only one closed one.
 * {prf:ref}`def-deficiency-indices`: deficiency subspaces and deficiency indices.
 * {prf:ref}`prop-deficiency-indices-constant`: the dimension of the deficiency subspaces is locally constant.
+* {prf:ref}`cor-essentially-self-adjoint-real-point`: a criterion for essential self-adjointness with one real number.
 * {prf:ref}`thm-spectrum-symmetric-operators`: the four possible spectra of a closed symmetric operator.
 * {prf:ref}`thm-cayley-transform`: the Cayley transform.
 * {prf:ref}`thm-von-neumann-formula`: von Neumann's formula for the domain of $T^*$.
@@ -130,6 +131,26 @@ Hence $y=0$. If we exchange $\lambda$ and $\kappa$, the same argument applies wi
 (2) This follows from (1), because $N_\lambda(T)=R_{\overline\lambda}^\perp$ and the two open half-planes are connected.
 
 (3) If $\pi(T)$ contains a real number, it contains a disc around it. So the two half-planes lie in the same component of $\pi(T)$. If $\langle Tx,x\rangle\geq\gamma\|x\|^2$ for all $x\in D(T)$ and $\lambda<\gamma$, then $\|(T-\lambda)x\|\,\|x\|\geq\langle(T-\lambda)x,x\rangle\geq(\gamma-\lambda)\|x\|^2$. So $\lambda\in\pi(T)$.
+:::
+
+:::{prf:corollary} Operators that are bounded below
+:label: cor-essentially-self-adjoint-real-point
+
+Let $T$ be a symmetric operator on $H$ such that the set $\pi(T)$ of {prf:ref}`prop-deficiency-indices-constant` contains a real number. For every $\lambda\in\pi(T)$ the following are equivalent:
+
+- (a) $T$ is essentially self-adjoint;
+- (b) the range of $\lambda-T$ is dense in $H$;
+- (c) $\ker(\overline\lambda-T^*)=0$.
+
+In particular, let $\langle Tx,x\rangle\geq0$ for all $x\in D(T)$. Then $T$ is essentially self-adjoint if and only if the range of $I+T$ is dense in $H$, and $T$ is self-adjoint if and only if $I+T$ maps $D(T)$ onto $H$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-deficiency-indices-constant`(1) the set $\pi(T)$ is open and contains $\mathbb{C}\setminus\mathbb{R}$. So every real number in $\pi(T)$ is the centre of a disc in $\pi(T)$, and $\pi(T)$ is connected. Hence the dimension of the space
+$\bigl((\lambda-T)D(T)\bigr)^\perp=\ker(\overline\lambda-T^*)$ is the same for all $\lambda\in\pi(T)$. If it is $0$ for one $\lambda\in\pi(T)$, then it is $0$ for $i$ and $-i$, and $T$ is essentially self-adjoint by {prf:ref}`prop-essentially-self-adjoint`(3). Conversely, if $T$ is essentially self-adjoint, then it is $0$ for $\lambda=i$. So (a), (b), and (c) are equivalent.
+
+Now let $\langle Tx,x\rangle\geq0$ for all $x\in D(T)$. Then $\|(I+T)x\|\,\|x\|\geq\langle(I+T)x,x\rangle\geq\|x\|^2$, so $-1\in\pi(T)$, and the first claim follows. The same inequality holds for $\overline T$, so $I+\overline T$ is injective. If $I+T$ maps $D(T)$ onto $H$, then $T$ is essentially self-adjoint, and $T=\overline T$ because $I+\overline T$ is injective. So $T$ is self-adjoint. Conversely, let $T$ be
+self-adjoint. Then it is closed, and so the range of $I+T$ is closed ({prf:ref}`prop-decomposition-of-the-spectrum`(2)). It is also dense.
 :::
 
 :::{prf:theorem} Spectrum of a closed symmetric operator

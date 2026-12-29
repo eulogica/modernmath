@@ -16438,3 +16438,5 @@ K09U sec:spo-sobolev-functionals
 K09V thm:integral-functionals-subcritical
 K09W cor:energy-functional-semilinear
 K09X ex:critical-growth-functional
+K09Y prop:bounded-transform
+K09Z cor:essentially-self-adjoint-real-point

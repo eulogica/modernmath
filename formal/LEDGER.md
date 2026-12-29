@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20649 | 7329 | 0 | 27978 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20649 | 7337 | 0 | 27986 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -22269,9 +22269,10 @@ group.
 | `LinearPMap.IsClosed.mem_resolventSet_iff_bijective` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/Characterization.lean`, line 73 | `prop:partially-defined-resolvent` | Tau Ceti |  |
 | `LinearPMap.IsClosed.spectrum_eq_union` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/Spectrum/Parts.lean`, line 39 | `prop:decomposition-of-the-spectrum` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.abs_im_mul_norm_le_norm_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 479 | `thm:self-adjointness-criterion` | Tau Ceti |  |
+| `LinearPMap.IsFormalAdjoint.adjoint_eq_of_smul_sub_surjective` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 791 | `thm:self-adjointness-criterion` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean`, line 200 | `thm:self-adjointness-criterion` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_spectrum_subset` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean`, line 270 | `thm:spectrum-symmetric-operators` | Tau Ceti |  |
-| `LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 829 | `thm:self-adjointness-criterion` | Tau Ceti |  |
+| `LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 829 | `cor:essentially-self-adjoint-real-point` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_neg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Deficiency.lean`, line 183 | `prop:deficiency-indices-constant` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_pos` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Deficiency.lean`, line 173 | `prop:deficiency-indices-constant` | Tau Ceti |  |
 | `LinearPMap.IsFormalAdjoint.norm_cayley_apply` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Cayley/Basic.lean`, line 63 | `thm:cayley-transform` | Tau Ceti |  |
@@ -22282,11 +22283,14 @@ group.
 | `LinearPMap.analyticOnNhd_resolvent` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/Analytic.lean`, line 76 | `prop:partially-defined-resolvent` | Tau Ceti |  |
 | `LinearPMap.apply_integral` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 104 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LinearPMap.apply_resolvent` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean`, line 210 | `prop:partially-defined-resolvent` | Tau Ceti |  |
+| `LinearPMap.boundedTransform` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean`, line 69 | `prop:bounded-transform` | Tau Ceti |  |
+| `LinearPMap.boundedTransform_eq_spectralPVM_integral` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean`, line 76 | `prop:bounded-transform` | Tau Ceti |  |
 | `LinearPMap.cayley` | Tau Ceti | def | `TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean`, line 77 | `thm:cayley-transform` | Tau Ceti |  |
 | `LinearPMap.conj_mem_pointSpectrum_adjoint_iff_not_denseRange` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SpectrumParts.lean`, line 45 | `prop:spectrum-of-the-adjoint` | Tau Ceti |  |
 | `LinearPMap.continuousSpectrum` | Tau Ceti | def | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean`, line 69 | `def:parts-of-the-spectrum` | Tau Ceti |  |
 | `LinearPMap.deficiencySubspace` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 548 | `def:deficiency-indices` | Tau Ceti |  |
 | `LinearPMap.deficiencySubspace_eq_bot_iff_denseRange` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 586 | `prop:essentially-self-adjoint` | Tau Ceti |  |
+| `LinearPMap.denseRange_smul_sub_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 244 | `cor:essentially-self-adjoint-real-point` | Tau Ceti |  |
 | `LinearPMap.dense_adjoint_domain` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SubmoduleAdjoint.lean`, line 137 | `thm:double-adjoint` | Tau Ceti |  |
 | `LinearPMap.disjoint_continuousSpectrum_residualSpectrum` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean`, line 106 | `prop:decomposition-of-the-spectrum` | Tau Ceti |  |
 | `LinearPMap.disjoint_pointSpectrum_continuousSpectrum` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean`, line 96 | `prop:decomposition-of-the-spectrum` | Tau Ceti |  |
@@ -22302,12 +22306,16 @@ group.
 | `LinearPMap.isClosable_of_dense_adjoint_domain` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SubmoduleAdjoint.lean`, line 166 | `thm:double-adjoint` | Tau Ceti |  |
 | `LinearPMap.isClosed_of_mem_resolventSet` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Characterization.lean`, line 102 | `prop:m-dissipative-resolvent`, `prop:partially-defined-resolvent` | Tau Ceti |  |
 | `LinearPMap.isOpen_resolventSet` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/Unbounded.lean`, line 85 | `prop:partially-defined-resolvent` | Tau Ceti |  |
+| `LinearPMap.isSelfAdjoint_boundedTransform` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean`, line 102 | `prop:bounded-transform` | Tau Ceti |  |
 | `LinearPMap.isSelfAdjoint_friedrichsExtension` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean`, line 473 | `thm:friedrichs-extension` | Tau Ceti |  |
 | `LinearPMap.isSelfAdjoint_iff_exists_isUnitary_complexGenerator_eq_I_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Group/Stone/Unbounded.lean`, line 115 | `thm:skew-adjoint-generators`, `thm:stone` | Tau Ceti |  |
+| `LinearPMap.isSelfAdjoint_of_surjective_addSub` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/PairShift.lean`, line 222 | `thm:self-adjointness-criterion` | Tau Ceti |  |
 | `LinearPMap.le_friedrichsExtension` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean`, line 480 | `thm:friedrichs-extension` | Tau Ceti |  |
 | `LinearPMap.mem_continuousSpectrum_iff_not_isClosed_range` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean`, line 141 | `prop:decomposition-of-the-spectrum` | Tau Ceti |  |
 | `LinearPMap.mem_deficiencySubspace_iff_adjoint` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean`, line 579 | `def:deficiency-indices` | Tau Ceti |  |
 | `LinearPMap.mul_norm_sq_le_re_inner_friedrichsExtension` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean`, line 508 | `thm:friedrichs-extension` | Tau Ceti |  |
+| `LinearPMap.norm_boundedTransform_le_one` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean`, line 114 | `prop:bounded-transform` | Tau Ceti |  |
+| `LinearPMap.one_sub_boundedTransform_mul_self` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean`, line 121 | `prop:bounded-transform` | Tau Ceti |  |
 | `LinearPMap.pointSpectrum` | Tau Ceti | def | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean`, line 57 | `def:parts-of-the-spectrum` | Tau Ceti |  |
 | `LinearPMap.residualSpectrum` | Tau Ceti | def | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean`, line 76 | `def:parts-of-the-spectrum` | Tau Ceti |  |
 | `LinearPMap.resolvent` | Tau Ceti | def | `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean`, line 181 | `def:partially-defined-resolvent` | Tau Ceti |  |

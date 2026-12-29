@@ -11929,6 +11929,14 @@
    "start": 478,
    "kind": "theorem"
   },
+  "LinearPMap.IsFormalAdjoint.adjoint_eq_of_smul_sub_surjective": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint",
+   "line": 791,
+   "end": 810,
+   "start": 788,
+   "kind": "theorem"
+  },
   "LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot": {
    "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SymmetricSpectrum",
@@ -12033,6 +12041,22 @@
    "start": 209,
    "kind": "theorem"
   },
+  "LinearPMap.boundedTransform": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.BoundedTransform",
+   "line": 69,
+   "end": 70,
+   "start": 67,
+   "kind": "def"
+  },
+  "LinearPMap.boundedTransform_eq_spectralPVM_integral": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.BoundedTransform",
+   "line": 76,
+   "end": 82,
+   "start": 74,
+   "kind": "theorem"
+  },
   "LinearPMap.cayley": {
    "file": "TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean",
    "module": "TauCeti.Analysis.Normed.Operator.LinearPMap.Cayley",
@@ -12071,6 +12095,14 @@
    "line": 586,
    "end": 590,
    "start": 584,
+   "kind": "theorem"
+  },
+  "LinearPMap.denseRange_smul_sub_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint",
+   "line": 244,
+   "end": 260,
+   "start": 241,
    "kind": "theorem"
   },
   "LinearPMap.dense_adjoint_domain": {
@@ -12193,6 +12225,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "LinearPMap.isSelfAdjoint_boundedTransform": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.BoundedTransform",
+   "line": 102,
+   "end": 106,
+   "start": 101,
+   "kind": "theorem"
+  },
   "LinearPMap.isSelfAdjoint_friedrichsExtension": {
    "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Friedrichs.Basic",
@@ -12207,6 +12247,14 @@
    "line": 115,
    "end": 124,
    "start": 113,
+   "kind": "theorem"
+  },
+  "LinearPMap.isSelfAdjoint_of_surjective_addSub": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/PairShift.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.PairShift",
+   "line": 222,
+   "end": 233,
+   "start": 219,
    "kind": "theorem"
   },
   "LinearPMap.le_friedrichsExtension": {
@@ -12239,6 +12287,22 @@
    "line": 508,
    "end": 512,
    "start": 507,
+   "kind": "theorem"
+  },
+  "LinearPMap.norm_boundedTransform_le_one": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.BoundedTransform",
+   "line": 114,
+   "end": 118,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "LinearPMap.one_sub_boundedTransform_mul_self": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.BoundedTransform",
+   "line": 121,
+   "end": 132,
+   "start": 120,
    "kind": "theorem"
   },
   "LinearPMap.pointSpectrum": {

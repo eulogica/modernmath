@@ -2865,7 +2865,8 @@ prop:isolated-spectral-points:
 
 thm:self-adjointness-criterion:
   - decl: [LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot,
-      LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_smul_sub,
+      LinearPMap.IsFormalAdjoint.adjoint_eq_of_smul_sub_surjective,
+      LinearPMap.isSelfAdjoint_of_surjective_addSub,
       IsSelfAdjoint.smul_sub_bijective,
       LinearPMap.IsFormalAdjoint.abs_im_mul_norm_le_norm_smul_sub]
     source: tauceti
@@ -2951,6 +2952,19 @@ prop:spectral-measure-spectrum:
       The spectral measure vanishes outside the spectrum, which is not empty; an upper bound
       for the norm of the resolvent at a point in a gap of the spectrum; part (5) for
       operators that are bounded below.
+    checked: 2026-12-29
+
+prop:bounded-transform:
+  - decl: [LinearPMap.boundedTransform,
+      LinearPMap.boundedTransform_eq_spectralPVM_integral,
+      LinearPMap.isSelfAdjoint_boundedTransform,
+      LinearPMap.norm_boundedTransform_le_one,
+      LinearPMap.one_sub_boundedTransform_mul_self]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), where the transform is defined as the integral of b with respect to the
+      spectral measure. The other items are not there.
     checked: 2026-12-29
 
 prop:stone-formula:
@@ -3059,6 +3073,17 @@ prop:deficiency-indices-constant:
     note: >-
       Part (2), as the existence of isometric isomorphisms between the deficiency subspaces
       at two points of the same half-plane.
+    checked: 2026-12-29
+
+cor:essentially-self-adjoint-real-point:
+  - decl: [LinearPMap.denseRange_smul_sub_iff,
+      LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_smul_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (b) and (c), for every densely defined operator and every number, and
+      the last claim in one direction: a symmetric operator T is self-adjoint if c - T is
+      surjective for one real number c.
     checked: 2026-12-29
 
 thm:spectrum-symmetric-operators:

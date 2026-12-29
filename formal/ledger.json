@@ -291057,6 +291057,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearPMap.IsFormalAdjoint.adjoint_eq_of_smul_sub_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+  "kind": "theorem",
+  "line": 791,
+  "labels": [
+   "thm:self-adjointness-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean",
@@ -291089,7 +291102,7 @@
   "kind": "theorem",
   "line": 829,
   "labels": [
-   "thm:self-adjointness-criterion"
+   "cor:essentially-self-adjoint-real-point"
   ],
   "sha256": null,
   "group": 2,
@@ -291226,6 +291239,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearPMap.boundedTransform",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "prop:bounded-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.boundedTransform_eq_spectralPVM_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:bounded-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearPMap.cayley",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean",
@@ -291285,6 +291324,19 @@
   "line": 586,
   "labels": [
    "prop:essentially-self-adjoint"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.denseRange_smul_sub_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "cor:essentially-self-adjoint-real-point"
   ],
   "sha256": null,
   "group": 2,
@@ -291487,6 +291539,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearPMap.isSelfAdjoint_boundedTransform",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:bounded-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearPMap.isSelfAdjoint_friedrichsExtension",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean",
@@ -291508,6 +291573,19 @@
   "labels": [
    "thm:skew-adjoint-generators",
    "thm:stone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.isSelfAdjoint_of_surjective_addSub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/PairShift.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "thm:self-adjointness-criterion"
   ],
   "sha256": null,
   "group": 2,
@@ -291560,6 +291638,32 @@
   "line": 508,
   "labels": [
    "thm:friedrichs-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.norm_boundedTransform_le_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:bounded-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.one_sub_boundedTransform_mul_self",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/BoundedTransform.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:bounded-transform"
   ],
   "sha256": null,
   "group": 2,
