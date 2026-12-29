@@ -5580,8 +5580,9 @@ thm:perturbed-recurrences:
     match: partial
     note: >-
       In a seminormed ring: if ‖cʲ‖ ≤ K for all j ≤ k and ‖b‖ ≤ L, then ‖(c + b)ᵏ‖ ≤ K(1 + KL)ᵏ.
-      For c = A and matrices B with ‖B‖ ≤ η this gives (1) for the sequences with xₖ₊₁ = (A + B)xₖ
-      and dₖ = 0, since 1 + Mη ≤ exp(Mη). Sequences with errors dₖ and (2) are not covered.
+      For c = A and a fixed matrix B with ‖B‖ ≤ η this gives (1) for the sequences with
+      xₖ₊₁ = (A + B)xₖ, since 1 + Mη ≤ exp(Mη). Other sequences in (1), among them those with errors
+      dₖ, and (2) are not covered.
     checked: 2026-12-29
 
 thm:schur-triangular-form:

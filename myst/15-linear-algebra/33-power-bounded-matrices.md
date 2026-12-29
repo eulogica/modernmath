@@ -536,10 +536,11 @@ The spectral radius of an element of an algebra is defined in `Mathlib/Analysis/
 normed ring is in `Mathlib/Analysis/SpecificLimits/Normed.lean`, and an inequality of the kind that is used in the proof of
 {prf:ref}`thm-perturbed-recurrences` is in `Mathlib/Analysis/ODE/DiscreteGronwall.lean`. The equivalence of (1) and (4) in
 {prf:ref}`thm-powers-tending-to-zero` and a uniform bound for the powers of a real matrix are in
-`TauCeti/Analysis/Matrix/SpectralPower.lean`. The case of {prf:ref}`thm-perturbed-recurrences`(1) without the errors $d_k$, for the powers
-of a sum of two elements of a normed ring, is in `TauCeti/Analysis/Normed/Ring/PowerPerturbation.lean`. The solutions of a linear recurrence
-with constant coefficients are described in `TauCeti/Algebra/LinearRecurrence/ClosedForm.lean`. The index of an eigenvalue is in
+`TauCeti/Analysis/Matrix/SpectralPower.lean`, and the solutions of a linear recurrence with constant coefficients are described in
+`TauCeti/Algebra/LinearRecurrence/ClosedForm.lean`. The index of an eigenvalue is in
 `TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean`, and the minimal polynomial of a companion matrix is in
 `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`. Power-bounded elements of a ring with a topology are defined in
-`TauCeti/RingTheory/Huber/PowerBounded.lean`. These six files are by the Tau Ceti contributors. No declaration was found for the root
-condition, for the characterisations of power-bounded matrices, or for the Kreiss matrix theorem.
+`TauCeti/RingTheory/Huber/PowerBounded.lean`. A bound for the powers of a sum of two elements of a normed ring, which gives
+{prf:ref}`thm-perturbed-recurrences`(1) for the sequences with $x_{k+1}=(A+B)x_k$ for a fixed matrix $B$, is in
+`TauCeti/Analysis/Normed/Ring/PowerPerturbation.lean`. These six files are by the Tau Ceti contributors. No declaration was found for the
+root condition, for the characterisations of power-bounded matrices, or for the Kreiss matrix theorem.
