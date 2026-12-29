@@ -117,11 +117,17 @@
       functions, polynomials, derivatives, integral operators, sums, series, and integrals.
 26Exx:
   title: Miscellaneous topics in real functions
-  topics: MSC2020 subjects
+  topics: real-analytic functions
   description: >-
-    Miscellaneous topics in real functions: the sub-area 26Exx of MSC2020 and its subjects.
+    Real-analytic functions on tori, with their holomorphic extensions, Fourier coefficients,
+    and approximation, and other topics on real functions.
   about:
     - >-
-      This sub-area is for other topics on real functions: real-analytic, smooth, and
-      set-valued functions, calculus in infinite dimensions, non-Archimedean, nonstandard, and
+      A function is real-analytic if it is the sum of a power series near every point. A
+      [real-analytic function on a torus](26-real-functions/15-real-analytic-functions-on-tori)
+      extends to a holomorphic function on a neighbourhood of the real points, which is as
+      large as its Fourier coefficients decay fast. The page also changes one density on a
+      torus into another by a triangular map.
+    - >-
+      This sub-area is also for other topics on real functions: smooth and set-valued functions, calculus in infinite dimensions, non-Archimedean, nonstandard, and
       constructive analysis, means, and time scales.

@@ -1723,3 +1723,115 @@ cor:homotopy-form-of-cauchy-theorem:
       This is the existence of a primitive in (2) for a function on a convex
       set.
     checked: 2026-12-26
+
+def:real-analytic-map:
+  - decl: AnalyticOnNhd
+    match: definition
+    note: >-
+      The definition over the field of the real numbers and for an open set. It says that the map has a power series at every point of the
+      set, where a power series is a sequence of continuous multilinear maps whose sum converges on a ball. Domain and target can be any
+      normed spaces.
+    checked: 2026-12-29
+  - decl: [AnalyticAt.exists_hasSum_mvTaylorCoeff, TauCeti.exists_hasFPowerSeriesOnBall_of_hasSum]
+    source: tauceti
+    match: related
+    note: >-
+      The passage between multilinear power series and the expansions in monomials that this page uses, near a given point.
+    checked: 2026-12-29
+
+lem:holomorphic-functions-vanishing-at-real-points:
+  - decl: [DifferentiableOn.eqOn_zero_of_zero_on_real_axis, AnalyticAt.eventually_eq_zero_of_eventually_real]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is item (1) for functions of one variable. The second is the local form of item (1) in several variables: a
+      holomorphic function that vanishes at the real points near a real point vanishes near that point. Item (2) is not stated for arbitrary
+      families of polydiscs.
+    checked: 2026-12-29
+
+prop:holomorphic-extensions-of-real-analytic-functions:
+  - decl: [AnalyticOnNhd.exists_complexification_pi, AnalyticOnNhd.exists_eqOn_of_forall_real]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the existence of the extension in item (1) for maps with values in ℝᴹ. The neighbourhood is also invariant
+      under complex conjugation, and the extension commutes with it. The second says that two extensions agree on a smaller
+      neighbourhood of the real points, while item (2) names the connected components on which they agree. The converse in item (1) is not
+      included.
+    checked: 2026-12-29
+
+prop:rules-for-real-analytic-functions:
+  - decl: [AnalyticOnNhd.add, AnalyticOnNhd.sub, AnalyticOnNhd.mul, AnalyticOnNhd.inv, AnalyticOnNhd.div, AnalyticOnNhd.comp,
+      AnalyticOnNhd.fderiv, AnalyticOnNhd.iteratedFDeriv]
+    match: partial
+    note: >-
+      Items (1) and (2) for maps that are analytic over one field, and the part of item (3) on the derivatives, which are formed as Fréchet
+      derivatives. The composition with a holomorphic map, the derivatives of a holomorphic extension, and the integrals in item (4) are
+      not included.
+    checked: 2026-12-29
+
+thm:real-analytic-inverse-function:
+  - decl: [AnalyticAt.exists_openPartialHomeomorph, HasStrictFDerivAt.analyticAt_implicitFunctionOfProdDomain]
+    source: tauceti
+    match: partial
+    note: >-
+      The local forms, for maps on a complete normed space. A map that is analytic at a point with an invertible derivative has an analytic
+      inverse near this point, and the implicit function that the implicit function theorem gives is analytic at the point. That a given
+      injective map has an open image and an analytic inverse on it, and that a given continuous solution of the equation is
+      analytic, follow because such inverses and solutions agree locally with these. This step is not included.
+    checked: 2026-12-29
+
+def:smooth-functions-on-a-torus:
+  - decl: TauCeti.UnitAddTorus.smoothFunctions
+    source: tauceti
+    match: partial
+    note: >-
+      The vector space of the functions of class C^∞ with values in ℂ, defined by means of the lift to ℝᵈ. The functions of class Cᵏ
+      and the topology are not part of the declaration.
+    checked: 2026-12-29
+
+lem:densities-under-diffeomorphisms-of-tori:
+  - decl: MeasureTheory.map_withDensity_abs_det_fderiv_eq_addHaar
+    match: related
+    note: >-
+      The change of variables for an injective differentiable map on a measurable subset of a finite-dimensional real vector space: the
+      image of the measure with the density |det f'| is the Haar measure on the image of the set. Maps of tori are not treated.
+    checked: 2026-12-29
+
+thm:fourier-coefficients-of-real-analytic-functions:
+  - decl: TauCeti.norm_fourierCoeff_le_of_differentiableOn_strip
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for d = 1, on a circle of any length and with the closed strip |Im z| ≤ δ in place of the open one.
+    checked: 2026-12-29
+  - decl: UnitAddTorus.hasSum_mFourier_series_of_summable
+    match: related
+    note: >-
+      If the Fourier coefficients of a continuous function on the torus are summable, then the Fourier series converges uniformly to the
+      function. The continuation to a strip in item (2) is not included.
+    checked: 2026-12-29
+
+lem:convergence-in-measure-of-maps-of-the-torus:
+  - decl: MeasureTheory.tendsto_measure_symmDiff_preimage_nhds_zero
+    match: related
+    note: >-
+      The implication from (a) to (b) in item (1) under stronger hypotheses: the maps are continuous, and the convergence is that of the
+      compact-open topology, which is uniform convergence here. The spaces are more general.
+    checked: 2026-12-29
+
+lem:approximation-by-trigonometric-polynomials:
+  - decl: UnitAddTorus.span_mFourierLp_closure_eq_top
+    match: related
+    note: >-
+      The linear combinations of the characters are dense in Lᵖ for 1 ≤ p < ∞. Convergence in measure and the invariance under translations
+      are not treated.
+    checked: 2026-12-29
+
+prop:approximation-of-step-shears:
+  - decl: MeasureTheory.MeasurePreserving.skew_product
+    match: related
+    note: >-
+      The statement that skew products preserve product measures. It gives the invariance of the Haar measure in item (1), because
+      a shear is a skew product over the identity whose maps on the fibres are translations of the circle.
+    checked: 2026-12-29

@@ -22,7 +22,7 @@ in it. Permanent tags assigned in this area begin with ZC.
   mappings between manifolds, implicit function theorems, fixed-point theorems,
   integration, spectral theory, and supermanifolds.
 * [58Dxx Spaces and manifolds of mappings (including nonlinear versions of 46Exx)](https://modernmath.com/msc/58Dxx/):
-  groups of diffeomorphisms, embeddings and immersions, manifolds of metrics, measures
+  groups of diffeomorphisms of compact manifolds, embeddings and immersions, manifolds of metrics, measures
   on spaces of maps, evolution equations, and moduli problems.
 * [58Exx Variational problems in infinite-dimensional spaces](https://modernmath.com/msc/58Exx/):
   critical point theory, geodesics, minimal surfaces, Yang–Mills functionals, harmonic

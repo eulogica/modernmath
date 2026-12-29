@@ -17,7 +17,8 @@
       local constructions to global ones. A
       [vector field](58-global-analysis/05-vector-fields-integral-curves) assigns to every
       point a tangent vector, and its integral curves have the vectors of the field as their
-      velocities.
+      velocities. The diffeomorphisms of a compact manifold form a
+      [Polish group](58-global-analysis/06-groups-of-diffeomorphisms).
 58Axx:
   title: General theory of differentiable manifolds
   topics: smooth manifolds, tangent bundles, and vector fields
@@ -63,13 +64,18 @@
       supermanifolds.
 58Dxx:
   title: Spaces and manifolds of mappings (including nonlinear versions of 46Exx)
-  topics: MSC2020 subjects
+  topics: groups of diffeomorphisms
   description: >-
-    Spaces and manifolds of mappings (including nonlinear versions of 46Exx): the sub-area
-    58Dxx of MSC2020 and its subjects.
+    Groups of diffeomorphisms of compact manifolds: their smooth topology, the
+    volume-preserving and the real-analytic diffeomorphisms, and isotopy classes on tori.
   about:
     - >-
-      This sub-area is for spaces of mappings: groups of diffeomorphisms, embeddings and
+      The [diffeomorphisms of a compact manifold](58-global-analysis/06-groups-of-diffeomorphisms)
+      form a Polish group, in which maps are close if all their derivatives are close. On a
+      torus the diffeomorphisms that preserve the volume are a retract of a group of all
+      diffeomorphisms, and every isotopy class of them contains real-analytic ones.
+    - >-
+      This sub-area is also for embeddings and
       immersions, manifolds of metrics, measures on spaces of maps, evolution equations, and
       moduli problems.
 58Exx:

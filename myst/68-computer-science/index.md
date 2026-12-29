@@ -23,7 +23,8 @@ in it. Permanent tags assigned in this area begin with ZF.
   for Boolean functions, with successive and with parallel queries, and the number of
   queries needed at small error.
 * [68Rxx Discrete mathematics in relation to computer science](https://modernmath.com/msc/68Rxx/):
-  combinatorics, satisfiability, graphs, metric embeddings, and combinatorics on words.
+  the insertion-deletion distance of words, and combinatorics, satisfiability, graphs, metric
+  embeddings, and combinatorics on words.
 * [68Txx Artificial intelligence](https://modernmath.com/msc/68Txx/): learning, neural
   networks, pattern recognition, problem solving, knowledge representation, reasoning
   under uncertainty, robotics, machine vision, and natural language processing.
@@ -46,7 +47,7 @@ in it. Permanent tags assigned in this area begin with ZF.
 
 % history
 
-The two pages follow the unrefereed preprint of Luca Blanchi {cite}`BlanchiQuantum2026`.
+The two pages on quantum queries follow the unrefereed preprint of Luca Blanchi {cite}`BlanchiQuantum2026`.
 
 % formalisation-note
 

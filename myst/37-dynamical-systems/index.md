@@ -19,8 +19,9 @@ keep it.
   ergodicity, toral endomorphisms, mixing, Bernoulli shifts, Koopman representations,
   weak mixing, the Kolmogorov–Sinai entropy of maps, generating partitions, the entropy
   of Bernoulli and Markov shifts, the Shannon–McMillan–Breiman theorem, the Gauss map,
-  multiplicative cocycles, ergodic group actions, their factors and joinings, and the
-  classification of measure-preserving actions up to conjugacy and orbit equivalence.
+  multiplicative cocycles, skew products, special flows with their entropy, K-systems, the
+  group of automorphisms of a probability space and Borel classes in it, ergodic group
+  actions, their factors and joinings, and the classification of measure-preserving actions up to conjugacy and orbit equivalence.
 * [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets and
   non-wandering points of maps and flows, topological transitivity and mixing, expansive
   maps, the specification property, flows of topological groups and minimal flows, the
