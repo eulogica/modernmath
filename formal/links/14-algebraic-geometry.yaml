@@ -1329,3 +1329,168 @@ prop:linear-subspaces-and-projections:
       The action of the linear automorphisms of a module M on the projective spectrum of its
       symmetric algebra. For M = (kⁿ⁺¹)* it is the last statement of (1), before the passage to PGL.
     checked: 2026-12-29
+
+# 09-algebraic-varieties
+
+def:prevariety:
+  - decl: AlgebraicGeometry.IsNoetherian
+    match: related
+    note: >-
+      Schemes with finitely many affine open subsets, the spectra of Noetherian rings, as a cover.
+      Reduced schemes of this kind that are of finite type over k are the counterpart of
+      prevarieties. A definition of prevarieties as spaces of points was not found.
+    checked: 2026-12-29
+
+prop:properties-of-prevarieties:
+  - decl: [AlgebraicGeometry.finite_irreducibleComponents_of_isNoetherian, AlgebraicGeometry.Scheme.isBasis_affineOpens]
+    match: related
+    note: >-
+      The statements of (1) for schemes. The points of a scheme are not only the closed points.
+    checked: 2026-12-29
+  - decl: AlgebraicGeometry.functionField_isFractionRing_of_isAffineOpen
+    match: related
+    note: >-
+      The last statement of (3) for integral schemes.
+    checked: 2026-12-29
+
+prop:gluing-spaces-with-functions:
+  - decl: [AlgebraicGeometry.Scheme.GlueData, AlgebraicGeometry.Scheme.GlueData.glued, AlgebraicGeometry.Scheme.GlueData.ι_eq_iff,
+      AlgebraicGeometry.Scheme.GlueData.isOpen_iff, AlgebraicGeometry.Scheme.Cover.glueMorphisms]
+    match: related
+    note: >-
+      The gluing of schemes along open subschemes, the counterpart of (3), and the gluing of
+      morphisms on an open cover.
+    checked: 2026-12-29
+
+thm:products-of-prevarieties:
+  - decl: AlgebraicGeometry.Scheme.Pullback.openCoverOfLeftRight
+    match: related
+    note: >-
+      Fibre products of schemes over an arbitrary base and their covers by the fibre products of
+      open subschemes. Over an algebraically closed field the closed points of the fibre product
+      of two schemes of finite type are the pairs of closed points.
+    checked: 2026-12-29
+  - decl: AlgebraicGeometry.UniversallyOpen
+    match: related
+    note: >-
+      The counterpart of (3) for schemes: every morphism to the spectrum of a field is universally
+      open (an instance in the same file), and so the projections are open.
+    checked: 2026-12-29
+  - decl: AlgebraicGeometry.GeometricallyIrreducible
+    match: related
+    note: >-
+      The products of an irreducible scheme with a geometrically irreducible scheme are
+      irreducible, by instances in the same file. Over an algebraically closed field this
+      corresponds to the second statement of (3).
+    checked: 2026-12-29
+
+def:algebraic-variety:
+  - decl: [AlgebraicGeometry.IsSeparated, AlgebraicGeometry.Scheme.IsSeparated]
+    match: related
+    note: >-
+      Separated morphisms and separated schemes, defined by the condition that the diagonal is a
+      closed immersion. Varieties as spaces of points were not found.
+    checked: 2026-12-29
+
+thm:criteria-for-varieties:
+  - decl: AlgebraicGeometry.isClosedImmersion_equalizer_ι_left
+    match: related
+    note: >-
+      The implication from (a) to (b) for schemes over a base: the equaliser of two morphisms to
+      a separated scheme is a closed subscheme.
+    checked: 2026-12-29
+  - decl: AlgebraicGeometry.IsSeparated.pushout_desc_iff
+    source: tauceti
+    match: related
+    note: >-
+      The equivalence of (a) with the closedness of the image of X₁ ∩ X₂ in X₁ × X₂, which is a
+      step in the proof, for a scheme that is glued from two separated open subschemes.
+    checked: 2026-12-29
+
+prop:permanence-of-varieties:
+  - decl: [AlgebraicGeometry.IsSeparated.of_isAffineHom, AlgebraicGeometry.Proj.isSeparated]
+    match: related
+    note: >-
+      The counterpart of (1) for affine schemes and for the projective spectrum of a graded ring.
+    checked: 2026-12-29
+  - decl: AlgebraicGeometry.ext_of_isDominant
+    match: related
+    note: >-
+      The counterpart of (4) for a reduced scheme, a separated scheme, and a dominant morphism in
+      place of a dense subset.
+    checked: 2026-12-29
+  - decl: AlgebraicGeometry.IsAffineOpen.inf
+    match: related
+    note: >-
+      The first statement of (5), for schemes with an affine diagonal, for example for separated
+      schemes.
+    checked: 2026-12-29
+
+ex:prevarieties:
+  - decl: [TauCeti.AlgebraicGeometry.projectiveLine.polynomialChartι, TauCeti.AlgebraicGeometry.projectiveLine.polynomialCover]
+    source: tauceti
+    match: related
+    note: >-
+      The two affine lines that cover the projective line over a commutative ring, as open
+      subschemes. The line with two origins and the plane with two origins were not found.
+    checked: 2026-12-29
+
+def:algebraic-group:
+  - decl: AlgebraicGeometry.hopfSpec
+    match: related
+    note: >-
+      The functor from commutative Hopf algebras over a ring R to group objects in the category
+      of schemes over Spec R. The groups that it gives are the affine group schemes. Algebraic
+      groups as varieties with a group structure on the points were not found.
+    checked: 2026-12-29
+
+thm:identity-component-of-an-algebraic-group:
+  - decl: [TauCeti.HopfAlgebra.identityComponentHopfIdeal, TauCeti.HopfAlgebra.isNormal_identityComponentHopfIdeal,
+      CommHopfAlgCat.irreducibleSpace_primeSpectrum_of_connectedSpace,
+      TauCeti.FiniteTypeCommHopfAlgCat.rationalComponentMap_eq_one_iff,
+      TauCeti.FiniteTypeCommHopfAlgCat.rationalComponentMap_surjective]
+    source: tauceti
+    match: related
+    note: >-
+      The statements for affine group schemes of finite type over an algebraically closed
+      field, in terms of Hopf algebras: the identity component is a normal closed subgroup, connected
+      groups are irreducible (over a perfect field), and the connected components correspond
+      to the cosets of the identity component in the group of the points. Groups that are not
+      affine are not covered by these declarations.
+    checked: 2026-12-29
+
+ex:algebraic-groups:
+  - decl: [TauCeti.AdditiveGroup.groupScheme, TauCeti.GroupScheme.Gm, TauCeti.GeneralLinear.groupScheme,
+      TauCeti.GeneralLinear.geometricallyConnectedCommHopfAlgProperty_coordinateHopfAlgebra,
+      TauCeti.Orthogonal.groupScheme, TauCeti.AdditiveGroup.frobeniusHom]
+    source: tauceti
+    match: related
+    note: >-
+      The additive group, the multiplicative group, the general linear group, and the orthogonal group as group
+      schemes, the connectedness of the general linear group over a field, and the Frobenius
+      homomorphism of (4). The statement on the components in (3) was not found.
+    checked: 2026-12-29
+
+prop:transition-functions-of-algebraic-vector-bundles:
+  - decl: [TauCeti.AlgebraicGeometry.UnitCocycle.ofOpens, TauCeti.AlgebraicGeometry.UnitCocycle.exists_isInvertible_iso_twist]
+    source: tauceti
+    match: related
+    note: >-
+      The counterpart of (2) for line bundles on schemes, as invertible sheaves: every cocycle of
+      units on an open cover belongs to an invertible sheaf. Bundles of higher rank and
+      total spaces are not in this file.
+    checked: 2026-12-29
+
+thm:line-bundles-on-projective-space:
+  - decl: [TauCeti.SymmetricAlgebra.homogeneousSubmoduleLinearEquivTwistingSheafTop,
+      TauCeti.SymmetricAlgebra.twistingSheaf_top_eq_zero_of_neg,
+      TauCeti.SymmetricAlgebra.nonempty_iso_twistingSheaf_iff_eq]
+    source: tauceti
+    match: related
+    note: >-
+      The statements (1) and (2) for the twisting sheaves on the projective spectrum of a symmetric algebra:
+      their global sections are the forms of degree m, there are none for m < 0, and different
+      degrees give sheaves that are not isomorphic. In the same file as the last
+      statement it is proved that these are all line bundles. The bundles there are sheaves and not
+      total spaces, and the bundle in (3) was not found.
+    checked: 2026-12-29
