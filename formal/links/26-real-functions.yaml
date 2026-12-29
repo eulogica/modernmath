@@ -1723,3 +1723,214 @@ cor:homotopy-form-of-cauchy-theorem:
       This is the existence of a primitive in (2) for a function on a convex
       set.
     checked: 2026-12-26
+
+lem:directional-derivatives-of-lipschitz-functions:
+  - decl: [LipschitzWith.ae_lineDifferentiableAt, measurableSet_lineDifferentiableAt,
+      measurable_lineDeriv, norm_lineDeriv_le_of_lipschitz]
+    match: general
+    note: >-
+      In this order: the derivative in a direction exists at almost every
+      point, for a Haar measure on a real normed space of finite dimension; the
+      points where it exists form a Borel set; it is a Borel function; and the
+      bound for its norm. The second and the third hold for every continuous
+      function.
+    checked: 2026-12-29
+
+lem:linearity-of-directional-derivatives:
+  - decl: [LipschitzWith.ae_lineDeriv_sum_eq,
+      LipschitzWith.integral_lineDeriv_mul_eq]
+    match: general
+    note: >-
+      The first is the linearity, for finitely many directions in a normed
+      space of finite dimension. The second is the integration by parts, against
+      Lipschitz functions with compact support.
+    checked: 2026-12-29
+
+lem:differentiability-from-dense-directions:
+  - decl: LipschitzWith.hasFDerivAt_of_hasLineDerivAt_of_closure
+    match: partial
+    note: >-
+      In Mathlib the map is Lipschitz on the whole space, and the derivatives in
+      the directions are two-sided. The spaces are real normed spaces, the first
+      one of finite dimension.
+    checked: 2026-12-29
+
+thm:rademacher:
+  - decl: [LipschitzWith.ae_differentiableAt, measurableSet_of_differentiableAt,
+      measurable_fderiv, norm_fderiv_le_of_lipschitzOn]
+    match: partial
+    note: >-
+      The first is the theorem for a map that is Lipschitz on the whole space,
+      between real normed spaces of finite dimension. The second and the third
+      say, for every map, that the points of differentiability form a Borel set
+      and that the derivative is a Borel map. The last one is the bound for the
+      derivative of a map that is Lipschitz on a neighbourhood of the point.
+    checked: 2026-12-29
+  - decl: LocallyLipschitzOn.ae_differentiableAt_of_mem
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim for a locally Lipschitz map on an open set. Together with
+      the declarations of Mathlib this is the whole theorem.
+    checked: 2026-12-29
+
+cor:lipschitz-maps-on-subsets:
+  - decl: [LipschitzOnWith.extend_finite_dimension, LipschitzWith.ae_differentiableAt,
+      LipschitzOnWith.ae_differentiableWithinAt_of_mem,
+      LipschitzOnWith.ae_differentiableWithinAt]
+    match: partial
+    note: >-
+      This is (1): the extension of the map, the derivative of the extension at
+      almost every point, and the derivative within the set, for arbitrary sets
+      and for measurable sets. Item (2) was not found in Mathlib at this commit.
+    checked: 2026-12-29
+
+cor:derivatives-on-level-sets:
+  - decl: [TauCeti.W1p.gradient_ae_eq_on_eq, TauCeti.W1p.gradient_ae_eq_zero_on_level_set]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for real functions in the Sobolev space W¹ᵖ of an open set, with
+      1 ≤ p < ∞ and with the weak gradient, which is the gradient for a locally
+      Lipschitz function by Theorem~\ref{thm:pointwise-and-weak-gradient}. The
+      first is the case of two functions, the second is the case of a constant.
+    checked: 2026-12-29
+
+thm:pointwise-and-weak-gradient:
+  - decl: LocallyLipschitzOn.hasWeakFDerivOn_fderiv
+    source: tauceti
+    match: general
+    note: >-
+      The map has its values in a normed space of finite dimension there.
+    checked: 2026-12-29
+
+prop:differentiability-of-distance-functions:
+  - decl: [TauCeti.norm_fderiv_infDist_eq_one,
+      TauCeti.norm_fderiv_infDist_ae_eq_indicator,
+      TauCeti.Manifold.mgradient_infDist_eq_curveVelocity_of_minimizing]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that the derivative has norm 1 at every point outside of the
+      closure of the set at which it exists, for a real normed space. The second
+      gives the claims on the gradient in (2) at almost every point, for finite
+      dimension. The third is the formula for the gradient in (1) on a Riemannian
+      manifold, at a point where the distance is differentiable: the gradient is
+      the velocity of a shortest curve of unit speed from the set to the point. The
+      claims on the uniqueness of the nearest point are not among the declarations.
+    checked: 2026-12-29
+
+prop:surface-integrals-in-charts:
+  - decl: [TauCeti.lintegral_image_eq_lintegral_normDet_fderiv_mul,
+      TauCeti.integral_image_eq_integral_normDet_fderiv_smul,
+      TauCeti.integrableOn_image_iff_integrableOn_normDet_fderiv_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      This is item (1), for an injective map with injective derivatives on a
+      measurable set of a Euclidean space. Surfaces with boundary and items (2)
+      and (3) are not among the declarations.
+    checked: 2026-12-29
+
+prop:integrals-over-level-surfaces:
+  - decl: [TauCeti.isManifold_regularLevelOn, TauCeti.isSmoothEmbedding_coe_regularLevelOn,
+      TauCeti.range_mfderiv_coe_regularLevelOn,
+      TauCeti.lintegral_normalGraphEmbedding_image_eq_lintegral_sqrt_one_add_norm_fderiv_sq_mul,
+      LipschitzWith.lintegral_normalGraphEmbedding_image_eq_lintegral_sqrt_one_add_norm_fderiv_sq_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are item (1): the level set is a manifold, it is embedded,
+      and its tangent space is the kernel of the derivative. They hold for maps
+      between manifolds. The other two are the integral over the graph of a
+      function, to which item (2) is reduced by the implicit function theorem.
+      The formula with the gradient of the function that defines the level
+      surface is not among the declarations.
+    checked: 2026-12-29
+
+prop:unit-normal-fields:
+  - decl: [Set.IsLipschitzChart.ae_mem_reducedBoundary_and_outerNormal_eq,
+      TauCeti.outerNormal_eq_of_hasGradientAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the outward unit normal of a Lipschitz domain in a chart,
+      which is used in the proof of (2). The normal is defined there for sets of
+      locally finite perimeter, as a limit of averages.
+    checked: 2026-12-29
+  - decl: [TauCeti.IsRegularValue.frontier_setOfPred_le,
+      TauCeti.isOutwardPointing_scalarRegularSublevel_iff_mfderiv]
+    source: tauceti
+    match: related
+    note: >-
+      Forms of (2) for the set f ≤ c, where c is a regular value of a function f
+      on a manifold: its boundary is the level set f = c, and a tangent vector at a
+      point of the boundary points outward if and only if the derivative of f in
+      its direction is positive.
+    checked: 2026-12-29
+
+thm:divergence-theorem:
+  - decl: Set.IsLipschitzDomain.setIntegral_trace_fderiv_eq_setIntegral_inner_outerNormal
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem for Lipschitz domains, which need not be bounded, and for
+      vector fields of class C¹ on the whole space with compact support.
+    checked: 2026-12-29
+  - decl: [TauCeti.integral_divergence_ball_sdiff_closedBall,
+      TauCeti.IsJordanCurve.setIntegral_filledHull_sdiff_trace_fderiv_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a ball and of the region between two spheres with the same
+      centre, and the case of the inside of a simple closed curve of finite
+      length in the plane, for vector fields that are of class C¹ near the closed
+      region. The measure on the boundary is the one of this page.
+    checked: 2026-12-29
+  - decl: MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable
+    match: related
+    note: >-
+      The theorem for boxes, with weaker assumptions on the derivative.
+    checked: 2026-12-29
+
+cor:gauss-law-for-the-flux:
+  - decl: [TauCeti.integral_fderiv_newtonianKernel_sub_sphere_normal,
+      TauCeti.integral_fderiv_planarNewtonianKernel_sub_circle_normal]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which D is a ball with the centre a, as the flux of the
+      gradient of the Newtonian kernel, which is -1. The first is for dimensions
+      other than 2, the second is for the plane.
+    checked: 2026-12-29
+
+thm:green-theorem-in-the-plane:
+  - decl: Set.IsLipschitzDomain.setIntegral_trace_fderiv_eq_setIntegral_inner_outerNormal
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for functions of class C¹ on the whole plane with compact
+      support: it is the case of dimension 2 and of the vector field (Q, -P).
+    checked: 2026-12-29
+  - decl: [TauCeti.Green.green_ac_jordan, TauCeti.integral_oneForm_of_isCompact,
+      TauCeti.Green.green_ac_winding_sum,
+      AbsolutelyContinuousOnInterval.signedArea_eq_jordanSign_mul_volume_real]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (2) for one simple closed curve, which is only
+      assumed to be absolutely continuous, and for functions of class C¹ near the
+      closed region. The orientation of the curve is a sign in the formula. The
+      third is the formula for finitely many closed curves, with the sum of their
+      winding numbers as a weight. The last one is item (3) for one curve.
+    checked: 2026-12-29
+
+thm:stokes-theorem-for-surfaces:
+  - decl: TauCeti.integralTopForm_mextDeriv
+    source: tauceti
+    match: related
+    note: >-
+      The theorem for differential forms with compact support on an oriented smooth
+      manifold with boundary. The formulation with the curl of a vector field and
+      with the surface measure was not found in Tau Ceti at this commit.
+    checked: 2026-12-29

@@ -1,13 +1,13 @@
 # The reading guides of the area 35-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 35-XX:
   title: Partial differential equations
-  topics: elliptic equations, maximum principles, and regularity
+  topics: elliptic equations, the heat equation, and maximum principles
   description: >-
-    An introduction to elliptic partial differential equations: weak solutions, maximum
-    principles, regularity, and the Dirichlet and Neumann problems.
+    An introduction to elliptic partial differential equations and the heat equation: weak
+    solutions, maximum principles, regularity, boundary value problems, and eigenvalues.
   about:
     - >-
-      The pages of this area treat linear elliptic equations of second order, such as the
+      Most pages of this area treat linear elliptic equations of second order, such as the
       equation of Laplace and Poisson with variable coefficients. The
       [Dirichlet problem](35-partial-differential-equations/01-dirichlet-problem) asks for a
       solution of such an equation in an open set with given values on the boundary. In its
@@ -21,6 +21,12 @@
       [Maximum principles](35-partial-differential-equations/04-classical-maximum-principles)
       and [Schauder estimates](35-partial-differential-equations/13-schauder-estimates) bound
       the solutions by the data.
+    - >-
+      The [heat equation](35-partial-differential-equations/16-heat-equation) describes how a
+      temperature changes in time. On a
+      [bounded set](35-partial-differential-equations/18-heat-equation-on-bounded-domains) its
+      solutions are series of
+      [eigenfunctions of the Laplacian](35-partial-differential-equations/15-eigenvalues-of-the-laplacian).
 35Axx:
   title: General topics in partial differential equations
   topics: MSC2020 subjects
@@ -36,8 +42,8 @@
   title: Qualitative properties of solutions to partial differential equations
   topics: maximum principles, Hölder continuity, and Harnack's inequality
   description: >-
-    Properties of solutions of elliptic equations: maximum principles, Harnack's inequality,
-    Hölder continuity, and Schauder estimates, and where to start.
+    Properties of solutions of elliptic and parabolic equations: maximum principles, Harnack's
+    inequality, Hölder continuity, and Schauder estimates, and where to start.
   about:
     - >-
       A [maximum principle](35-partial-differential-equations/04-classical-maximum-principles)
@@ -45,7 +51,9 @@
       [weak solutions](35-partial-differential-equations/05-maximum-principle-weak-solutions),
       which need not have second derivatives, the principle has another proof, and the
       [Aleksandrov–Bakelman–Pucci estimate](35-partial-differential-equations/06-aleksandrov-bakelman-pucci)
-      extends it by an integral of the right-hand side.
+      extends it by an integral of the right-hand side. For
+      [parabolic equations](35-partial-differential-equations/17-parabolic-maximum-principle)
+      the maximum is taken at the initial time or on the boundary.
     - >-
       Weak solutions of equations in divergence form are
       [Hölder continuous](35-partial-differential-equations/09-holder-continuity-weak-solutions),
@@ -70,6 +78,9 @@
         - entry: 35-partial-differential-equations/06-aleksandrov-bakelman-pucci
           text: The Aleksandrov–Bakelman–Pucci estimate
           about: A bound by an integral of the data.
+        - entry: 35-partial-differential-equations/17-parabolic-maximum-principle
+          text: Parabolic equations
+          about: Comparison, uniqueness, and Harnack's inequality.
     - heading: Continuity and derivatives
       entries:
         - entry: 35-partial-differential-equations/09-holder-continuity-weak-solutions
@@ -194,15 +205,37 @@
           about: The part of the boundary in it.
 35Kxx:
   title: Parabolic equations and parabolic systems
-  topics: heat equation, parabolic equations, and reaction–diffusion equations
+  topics: the heat equation, its kernel, and boundary value problems
   description: >-
-    The heat equation, parabolic problems, and reaction–diffusion equations: the sub-area
-    35Kxx of MSC2020 and its subjects.
+    The heat equation on the whole space and on bounded sets: the heat kernel, existence,
+    uniqueness, smoothing, and the behaviour for large times, and where to start.
   about:
     - >-
-      This sub-area is for parabolic equations and systems: the heat equation and its kernel,
-      initial and boundary value problems, and semilinear, quasilinear, degenerate, and
-      reaction–diffusion equations.
+      The [heat equation](35-partial-differential-equations/16-heat-equation) is the model of a
+      parabolic equation. On the whole space the solution is the convolution of the initial
+      values with a Gaussian function, and it is smooth for every positive time. On a
+      [bounded set](35-partial-differential-equations/18-heat-equation-on-bounded-domains) the
+      values or the normal derivatives on the boundary are given too. There the solution is a
+      series of
+      [eigenfunctions of the Laplacian](35-partial-differential-equations/15-eigenvalues-of-the-laplacian),
+      and for the boundary values zero it decays exponentially.
+    - >-
+      [Maximum principles for parabolic equations](35-partial-differential-equations/17-parabolic-maximum-principle)
+      are treated in the sub-area [35Bxx](35Bxx). In functional analysis the heat equation is an
+      example of a differential equation that is solved by a
+      [strongly continuous semigroup](47-operator-theory/08-strongly-continuous-semigroups).
+    - >-
+      This sub-area is also for parabolic systems and for semilinear, quasilinear, degenerate,
+      and reaction–diffusion equations.
+  start:
+    - heading: The heat equation
+      entries:
+        - entry: 35-partial-differential-equations/16-heat-equation
+          text: The heat equation on Euclidean space
+          about: The heat kernel, smoothing, and decay.
+        - entry: 35-partial-differential-equations/18-heat-equation-on-bounded-domains
+          text: The heat equation on bounded domains
+          about: Weak solutions, eigenfunctions, and decay.
 35Lxx:
   title: Hyperbolic equations and hyperbolic systems
   topics: wave equation, hyperbolic systems, and conservation laws
@@ -235,15 +268,28 @@
       \(\overline\partial\)-Neumann problems.
 35Pxx:
   title: Spectral theory and eigenvalue problems for partial differential equations
-  topics: MSC2020 subjects
+  topics: eigenvalues and eigenfunctions of the Laplacian
   description: >-
-    Spectral theory and eigenvalue problems for partial differential equations: the sub-area
-    35Pxx of MSC2020 and its subjects.
+    Eigenvalues and eigenfunctions of the Laplacian on bounded sets: the minimum-maximum
+    principle, the first eigenvalue, and nodal domains, and where to start.
   about:
     - >-
-      This sub-area is for the spectral theory of partial differential operators: eigenvalues
-      and eigenfunctions, their estimates and distribution, scattering, and nonlinear
+      The [eigenvalues of the Laplacian](35-partial-differential-equations/15-eigenvalues-of-the-laplacian)
+      on a bounded set are proportional to the squares of the frequencies of a vibrating membrane. The
+      eigenfunctions form an orthonormal basis, and the eigenvalues are minima and maxima of a
+      quotient of two integrals. The first eigenvalue gives the best constant in
+      [Poincaré's inequality](46-functional-analysis/97-sobolev-spaces). The solutions of the
+      [heat equation](35-partial-differential-equations/18-heat-equation-on-bounded-domains)
+      are series of eigenfunctions.
+    - >-
+      This sub-area is also for the distribution of eigenvalues, scattering, and nonlinear
       eigenvalue problems.
+  start:
+    - heading: Eigenvalues
+      entries:
+        - entry: 35-partial-differential-equations/15-eigenvalues-of-the-laplacian
+          text: Eigenvalues of the Laplacian
+          about: Eigenfunctions, comparison, and nodal domains.
 35Qxx:
   title: Partial differential equations of mathematical physics and other areas of application
   topics: Navier–Stokes, Schrödinger, Boltzmann, and Einstein equations

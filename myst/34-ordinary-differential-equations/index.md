@@ -1,5 +1,5 @@
 ---
-description: "Ordinary differential equations, the area 34-XX of MSC2020 in ModernMath: local integral curves, the Picard–Lindelöf theorem, and Grönwall's inequality."
+description: "Ordinary differential equations, the area 34-XX of MSC2020 in ModernMath: the Picard–Lindelöf theorem, linear systems, dependence on initial values, and stability."
 ---
 
 (sec-about-ordinary-differential-equations)=
@@ -12,17 +12,18 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with Z2.
 
 * [34Axx General theory for ordinary differential equations](https://modernmath.com/msc/34Axx/):
-  the Picard–Lindelöf theorem on integral curves of time-dependent vector fields, and
-  Grönwall's inequality.
+  the Picard–Lindelöf theorem on integral curves of time-dependent vector fields,
+  Grönwall's inequality, linear systems, maximal solutions, and the dependence of the
+  solutions on their initial values.
 * [34Bxx Boundary value problems for ordinary differential equations](https://modernmath.com/msc/34Bxx/):
   linear and nonlinear problems, eigenvalue problems, Sturm–Liouville and Weyl theory,
   Green's functions, and problems on graphs.
 * [34Cxx Qualitative theory for ordinary differential equations](https://modernmath.com/msc/34Cxx/):
-  singular points and limit cycles, oscillation, periodic solutions, normal forms,
-  bifurcation, chaotic systems, averaging, and invariant manifolds.
+  linear systems in the plane, their types, and the classification of hyperbolic linear
+  flows up to conjugacy.
 * [34Dxx Stability theory for ordinary differential equations](https://modernmath.com/msc/34Dxx/):
-  asymptotic properties, Lyapunov exponents, dichotomies, perturbations, structural
-  stability, and attractors.
+  stable and unstable equilibria, basins of attraction, Lyapunov functions, and stability
+  by linearisation.
 * [34Exx Asymptotic theory for ordinary differential equations](https://modernmath.com/msc/34Exx/):
   asymptotic expansions, perturbations, multiple scales, canard solutions, and turning
   points.
@@ -42,7 +43,7 @@ in it. Permanent tags assigned in this area begin with Z2.
   Riemann–Hilbert problem, and Painlevé equations.
 * [34Nxx Dynamic equations on time scales or measure chains](https://modernmath.com/msc/34Nxx/).
 
-**Conventions.** On these pages a normed space is a normed space over $\mathbb{R}$, in the sense of {prf:ref}`def-normed-space`, and a Banach space is a complete one. The derivative of a curve is the limit of its difference quotients, as in {prf:ref}`def-integral-curve`. The closed ball of radius $a\ge0$ about a point $x$ is $\{y:\|y-x\|\le a\}$.
+**Conventions.** Unless a page says otherwise, a normed space is a normed space over $\mathbb{R}$, in the sense of {prf:ref}`def-normed-space`, and a Banach space is a complete one. The derivative of a curve is the limit of its difference quotients, as in {prf:ref}`def-integral-curve`. The closed ball of radius $a\ge0$ about a point $x$ is $\{y:\|y-x\|\le a\}$.
 
 ```{toctree}
 :maxdepth: 1
@@ -63,6 +64,10 @@ Gronwall proved in 1919 a lemma on integral inequalities, in order to differenti
 parameter (p. 293 of {cite}`Gronwall1919`). [Grönwall's inequality](#sec-gronwall) gives an inequality of this kind for a continuous curve $f$ in a
 real normed space: if $f$ has at every time a right derivative of norm at most $K\|f(t)\|+\varepsilon$, then $\|f(t)\|$ is at most the
 Grönwall bound of {prf:ref}`def-gronwall-bound`.
+
+[Linear systems of differential equations](#sec-linear-differential-systems) are treated on a page of their own. For the determinant of $n$ solutions Liouville gave in 1838 the formula that now bears his name (pp. 342–349 of {cite}`Liouville1838`). The page [Maximal solutions](#sec-maximal-solutions) is about the interval on which a solution exists, and
+the page on the [dependence on the initial values](#sec-dependence-on-initial-values) about its derivatives with respect to the initial value. [Planar linear systems](#sec-planar-linear-systems) and [Stability of equilibria](#sec-stability-of-equilibria) describe the orbits of linear systems and the solutions near an equilibrium. The method of functions that decrease along the solutions goes back to Lyapunov, and LaSalle stated in 1960 the invariance principle for solutions in a compact set
+(p. 520 and Theorem 1 of {cite}`LaSalle1960`).
 
 % formalisation-note
 
