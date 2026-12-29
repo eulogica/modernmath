@@ -28,6 +28,8 @@ GROUPS = {}
 ALSO = defaultdict(list)
 PARENTS = defaultdict(list)
 SIDS = {}
+# Lessons that need no earlier lesson: propositional logic, and three contextual ones.
+START = {'27.1', '9.5', '22.1', '57.1'}
 for key,t in TOPICS.items():
     GROUP[key.split('.')[0]].append(key)
     ALSO[t['title'].casefold()].append(key)
@@ -72,6 +74,46 @@ def course_link(uid):
 def topic_link(k):
     return link('../../'+topic(k), subject(k))
 
+def foundations(k):
+    if k == '27.1':
+        return link('../../#truth-values','Statements and truth values')
+    return 'This lesson needs no earlier one.'
+
+def on_reference(uid):
+    # The components of an integrated course whose topics come from a same-subject offering.
+    return [c for c in UNITS[uid]['components'] if UNITS[c]['syllabus_coverage_status']=='same_subject_reference_only']
+
+def sheet_heading(uid, g):
+    return '<h3>'+e(', '.join(SHEETS[s]['title'] for s in SIDS[uid] if SHEETS[s]['group']==g))+'</h3>' if len(GROUPS[uid])>1 else ''
+
+def preparation(uid):
+    # Sheets with the same text appear once.
+    seen={}
+    for s in SIDS[uid]:
+        if s in D['preparation']:
+            seen.setdefault(tuple(D['preparation'][s]),s)
+    body=''
+    for terms,s in seen.items():
+        body+=(f'<h3>{e(SHEETS[s]["title"])}</h3>' if len(GROUPS[uid])>1 else '')+items(map(e,terms))
+    return '<h2>Preparation stated on the sheet</h2>'+body if body else ''
+
+def scope(uid):
+    body='<h2>What the lessons cover</h2><p>The lessons introduce topics and do not teach the whole course. This editorial comparison uses the '+D['year']+' sheet, which remains the reference for the programme.</p>'
+    for g in GROUPS[uid]:
+        r=D['scope'].get(g)
+        if not r:
+            continue
+        body+=sheet_heading(uid,g)
+        if 'note' in r:
+            body+='<p>'+e(r['note'])+'</p>'
+        if 'missing' in r:
+            body+='<p><b>Not covered.</b> The lessons leave out '+e(r['missing'])+'.</p>'
+        if 'partial' in r:
+            body+='<p><b>Covered only in part.</b> The lessons do not fully treat '+e(r['partial'])+'.</p>'
+        if 'elsewhere' in r:
+            body+='<p>Lessons from other courses take up further points of the sheet.</p>'+items(map(topic_link,r['elsewhere']))
+    return body
+
 def sources(ids):
     return items(link(SHEETS[s]['url'],SHEETS[s]['title'])+f' <small>Sheet {e(s)}</small>' for s in ids)
 
@@ -95,7 +137,7 @@ def index():
     body = f'''<p class="eyebrow">University of Bologna · Mathematics · {D['year']}</p>
 <h1>Bologna mathematics</h1>
 <p class="intro">Explore {len(UNITS)} study-plan entries across both degrees. Each of the {len(TOPICS)} topic pages places a short mathematical explanation in its course context.</p>
-<p>Start with a course or {link('#topics','browse by topic')}. The same subject can have different examples and background in different courses.</p>
+<p>Start with a course or {link('#topics','browse by topic')}. The same subject can have different examples and background in different courses. The lessons do not teach whole courses, and each course page says what they leave out.</p>
 <div class="filters" hidden><label>Find a course or topic<input type="search" id="q" placeholder="Try Algebra, 6061 or Schur" autocomplete="off"></label>
 <label>Degree<select id="degree"><option value="">Both degrees</option><option value="L">Laurea Triennale</option><option value="LM">Laurea Magistrale</option></select></label>
 <label>Sheet type<select id="type"><option value="">All types</option>{''.join('<option>'+v[0]+'</option>' for v in STATUS.values())}</select></label>
@@ -129,8 +171,10 @@ def unit_page(uid):
     body=f'''<p class="eyebrow">{LEVEL[u['level']]} · {D['year']}</p>
 <h1>{e(u['title'])}</h1><p class="meta">{e(' · '.join(filter(None,info)))}</p>
 <p><b>{name}.</b> {desc}</p>'''
-    if u['level']=='LM':
-        body+='<p>'+link('https://unibo.info/matematica/magistrale/'+u['code']+'/', 'UNIBO info course page')+'</p>'
+    if on_reference(uid):
+        body+='<p><b>Reference components.</b> The topics of these components come from a same-subject offering. Check the study plan before relying on them.</p>'+items(map(course_link,on_reference(uid)))
+    info_url='https://unibo.info/matematica/magistrale/'+u['code']+'/' if u['level']=='LM' else 'https://unibo.info/departments/mat/?course='+uid
+    body+='<p>'+link(info_url, 'UNIBO info course page')+'</p>'
     if not u['active']:
         body+='<p class="muted">Listed in the study plan. Confirm availability for this cohort with the university.</p>'
     if u['components']:
@@ -138,18 +182,16 @@ def unit_page(uid):
     if PARENTS[uid]:
         body+='<h2>Part of</h2>'+items(map(course_link,PARENTS[uid]))
     if u['prerequisite_courses']:
-        body+='<h2>Catalogue background</h2>'+items(RELATION[r['type']]+' · '+course_link(r['id']) for r in u['prerequisite_courses'])
+        body+='<h2>Catalogue background</h2>'+items(RELATION[r['type']]+' · '+course_link(r['id'])+(f' <small>· {e(r["note"])}</small>' if 'note' in r else '') for r in u['prerequisite_courses'])
+    body+=preparation(uid)
     if GROUPS[uid]:
-        body+='<h2>Study sequence</h2>'
+        body+=scope(uid)+'<h2>Study sequence</h2>'
         for g in GROUPS[uid]:
-            if len(GROUPS[uid])>1:
-                body+='<h3>'+e(', '.join(SHEETS[s]['title'] for s in SIDS[uid] if SHEETS[s]['group']==g))+'</h3>'
+            body+=sheet_heading(uid,g)
             body+='<ol class="sequence">'
             for k in GROUP[g]:
                 body+=f'<li><strong>{topic_link(k)}</strong><p>{passage(k)}</p>'
-                links=[topic_link(r) for r in TOPICS[k]['background']]
-                if not links:
-                    links=[link('../../#truth-values','Statements and truth values')]
+                links=[topic_link(r) for r in TOPICS[k]['background']] or [foundations(k)]
                 body+='<small>Suggested background · '+' · '.join(links)+'</small></li>'
             body+='</ol>'
     elif SIDS[uid]:
@@ -171,7 +213,7 @@ def formal(t):
         if t.get('context'):
             body+='<p>'+e(t['context'])+'</p>'
         if any(t['pages'].values()):
-            body+='<p>Each Lean declaration below concerns an item on the linked background page. Match labels indicate how closely the code corresponds to that item.</p>'
+            body+='<p>Each Lean declaration below is cited for an item on the linked background page. The match label compares the code with that item, and says nothing about this lesson. Where an item cites several declarations, the label describes them together and only one is shown.</p>'
         elif not t['modules']:
             body+='<p class="muted">No corresponding Lean source was verified for this topic.</p>'
         for pid,ids in t['pages'].items():
@@ -180,12 +222,13 @@ def formal(t):
             rows=[]
             for lid in ids:
                 r=D['links'][lid]
-                rows.append(f'<code>{link(r["url"],r["decl"])}</code><small>{LIB[r["source"]]} · {e(MATCH[r["match"]])} · {e(r["label"])}</small>')
+                group=f' · one of {r["group"]} declarations' if 'group' in r else ''
+                rows.append(f'<code>{link(r["url"],r["decl"])}</code><small>{LIB[r["source"]]} · {e(MATCH[r["match"]])}{group} · {e(r["label"])}</small>')
             if rows:
                 body+=items(rows,'lean')
     if t['modules']:
-        body+='<h2>Related Lean modules</h2><p>These files provide supporting definitions or results. The links point to specific repository revisions.</p>'
-        body+=items('<code>'+link(m['url'],m['module'])+'</code> <small>'+LIB[m['source']]+'</small>' for m in (D['modules'][key] for key in t['modules']))
+        body+='<h2>Related Lean modules</h2><p>These files provide supporting definitions or results, which may be narrower or broader than this lesson. The links point to specific repository revisions.</p>'
+        body+=items('<code>'+link(m['url'],m['module'])+'</code> <small>'+LIB[m['source']]+(' · '+e(m['note']) if 'note' in m else '')+'</small>' for m in (D['modules'][key] for key in t['modules']))
     if not body:
         body='<p class="muted">No corresponding ModernMath page or Lean source was verified for this topic.</p>'
     return body
@@ -206,7 +249,7 @@ def topic_page(key):
     if found:
         body+=items(topic_link(k)+' · '+passage(k) for k in found)
     else:
-        body+='<p>'+link('../../#truth-values','Statements and truth values')+'</p>'
+        body+='<p>'+foundations(key)+'</p>'
     body+='<h2>Course context</h2>'+items(map(course_link,COURSES[g]))
     other=[k for k in ALSO[t['title'].casefold()] if k!=key]
     if other:
@@ -222,8 +265,10 @@ def main(out):
     graph = {k:t['background'] for k,t in TOPICS.items()}
     if set(TopologicalSorter(graph).static_order()) != set(TOPICS):
         raise ValueError('Unknown topic in background graph')
-    if [k for k,v in graph.items() if not v] != ['27.1']:
+    if {k for k,v in graph.items() if not v} != START:
         raise ValueError('Unexpected starting point for foundations')
+    if set(D['scope'])-set(GROUP) or set(D['preparation'])-set(SHEETS):
+        raise ValueError('Unknown sheet or group in the coverage notes')
     write(out,'','Mathematics courses',index(),True)
     for uid,u in UNITS.items():
         write(out,course(uid),u['title']+' · '+uid,unit_page(uid))
