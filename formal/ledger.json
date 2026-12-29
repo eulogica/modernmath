@@ -86090,6 +86090,7 @@
   "kind": "abbrev",
   "line": 156,
   "labels": [
+   "def:euler-characteristic",
    "thm:euler-poincare-formula"
   ],
   "sha256": null,
@@ -202972,6 +202973,7 @@
   "kind": "instance",
   "line": 325,
   "labels": [
+   "cor:coverings-of-graphs",
    "thm:schreier"
   ],
   "sha256": null,
@@ -261361,6 +261363,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AbstractSimplicialComplex.eulerChar_realization",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Realization/CWComplex/EulerCharacteristic.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:euler-characteristic-cw-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AbstractSimplicialComplex.eventually_exists_isSimplicialApproximation",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Subdivision/Iterated/Basic.lean",
+  "kind": "theorem",
+  "line": 451,
+  "labels": [
+   "thm:simplicial-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AbstractSimplicialComplex.join",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Join/Basic.lean",
+  "kind": "def",
+  "line": 198,
+  "labels": [
+   "def:join-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddCircle.isAddTorsion_rat",
   "source": "tauceti",
   "file": "TauCeti/Algebra/AddCircle.lean",
@@ -268896,6 +268937,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousMap.HomotopyEquiv.eulerChar_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/FiniteCWType.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:euler-characteristic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousMap.HomotopyEquiv.singularCohomologyIso",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean",
@@ -268916,6 +268970,71 @@
   "line": 247,
   "labels": [
    "thm:homology-homotopy-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.exists_apply_eq_of_homotopic_id",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LefschetzNumber/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "thm:lefschetz-fixed-point-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.exists_apply_eq_of_lefschetzNumber_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LefschetzNumber/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:lefschetz-fixed-point-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.lefschetzNumber",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LefschetzNumber/Basic.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "thm:lefschetz-fixed-point-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.lefschetzNumber_eq_zero_of_forall_apply_ne",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LefschetzNumber/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:lefschetz-fixed-point-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.lefschetzNumber_of_contractibleSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LefschetzNumber/Basic.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:lefschetz-fixed-point-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -273318,6 +273437,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "HomologicalComplex.homologyEquivOfSmithNormalForm",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/ModuleCat/SmithNormalForm.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "thm:homology-from-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "HomologicalComplex.homologyKunnethShortComplexLeftSplitting",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/Monoidal/Homology/Kunneth/Sequence/Left.lean",
@@ -274592,6 +274724,97 @@
   "line": 94,
   "labels": [
    "thm:similar-normal-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoveringMap.comp",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Covering/Comp.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:maps-between-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoveringMap.existsUnique_continuousMap_comp_eq_of_range_le",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Pointed/Basic.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:classification-of-connected-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoveringMap.exists_homeomorph_comp_eq_iff_range_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Pointed/Basic.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:classification-of-connected-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoveringMap.exists_homeomorph_comp_eq_of_simplyConnectedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Pointed/Basic.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "prop:universal-property-of-universal-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoveringMap.exists_isCoveringMap_comp_eq_iff_range_le",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Intermediate.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:classification-of-connected-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoveringMap.of_comp_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Covering/Factorization.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:maps-between-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoveringMap.semilocallySimplyConnectedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Covering.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:semilocally-simply-connected-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -277622,6 +277845,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LocallyContractibleSpace.locallyPathConnectedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Homotopy/LocallyContractible.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "prop:semilocally-simply-connected-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LowerSet.isRegular_iff",
   "source": "tauceti",
   "file": "TauCeti/Order/UpperLower.lean",
@@ -277811,6 +278047,32 @@
   "line": 73,
   "labels": [
    "thm:idempotents-projections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsColumnReduced",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/ColumnReduction.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "thm:betti-numbers-by-reduction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsColumnReduced.rank_eq_card",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/ColumnReduction.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:betti-numbers-by-reduction"
   ],
   "sha256": null,
   "group": 2,
@@ -284042,6 +284304,19 @@
   "line": 382,
   "labels": [
    "prop:p-adic-integers-power-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PreAbstractSimplicialComplex.SimplicialMap.IsSimplicialApproximation.homotopic",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Realization/SimplicialApproximation.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:simplicial-approximation"
   ],
   "sha256": null,
   "group": 2,
@@ -291782,6 +292057,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ChainComplex.capChain",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Monoidal/Cap/Basic.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "def:cap-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ChainComplex.cupCochain",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Monoidal/Cup.lean",
+  "kind": "def",
+  "line": 98,
+  "labels": [
+   "def:cup-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ChainComplex.exact_extToHomology_kronecker",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/UniversalCoefficient/Basic.lean",
@@ -292237,6 +292538,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ComplexProjectiveSpace.isZero_singularCohomology_of_odd",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/ComplexProjective/Cohomology.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:cohomology-projective-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ComplexProjectiveSpace.singularCohomologyEquivSelf",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/ComplexProjective/Cohomology.lean",
+  "kind": "def",
+  "line": 111,
+  "labels": [
+   "thm:cohomology-projective-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ConflationClass",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Exact/ExactStructure.lean",
@@ -292244,6 +292571,58 @@
   "line": 70,
   "labels": [
    "def:exact-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConnectedCoverClass.mem_range_monodromyClass_iff",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Classes.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "prop:coverings-with-finitely-many-sheets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConnectedCoverClass.monodromyClass",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Classes.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "prop:coverings-with-finitely-many-sheets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConnectedCoverClass.monodromyClass_injective",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Classes.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:coverings-with-finitely-many-sheets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConnectedCoveringSpace.monodromyEquivalence",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Equivalence.lean",
+  "kind": "def",
+  "line": 158,
+  "labels": [
+   "thm:coverings-and-groupoid-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -292689,6 +293068,45 @@
   "line": 606,
   "labels": [
    "prop:convex-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CoveringSpace.exists_monodromyFunctor_iso",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Equivalence.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:coverings-and-groupoid-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CoveringSpace.monodromyEquivalence",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Equivalence.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "thm:coverings-and-groupoid-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CoveringSpace.monodromyFunctor_isEquivalence",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Equivalence.lean",
+  "kind": "instance",
+  "line": 200,
+  "labels": [
+   "thm:coverings-and-groupoid-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -299579,6 +299997,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.FundamentalGroup.iSup_range_map_subtypeVal_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/CoverGeneration.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:seifert-van-kampen"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FundamentalGroupoid.eq_glue",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroupoid/Glue.lean",
+  "kind": "theorem",
+  "line": 697,
+  "labels": [
+   "thm:van-kampen-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FundamentalGroupoid.glue",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroupoid/Glue.lean",
+  "kind": "def",
+  "line": 663,
+  "labels": [
+   "thm:van-kampen-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FundamentalGroupoid.isColimitCechCocone",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroupoid/Cech/Colimit.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "thm:van-kampen-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FundamentalGroupoid.map_subtypeVal_comp_glue",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroupoid/Glue.lean",
+  "kind": "theorem",
+  "line": 673,
+  "labels": [
+   "thm:van-kampen-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.GLSpecialUnitary.continuousMulEquiv",
   "source": "tauceti",
   "file": "TauCeti/Topology/Algebra/UnitaryGroup.lean",
@@ -302920,6 +303403,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsTriangulable",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Triangulable/Basic.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:triangulation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsTwoUniformlySmooth.tendsto_modulusOfSmoothness_div",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convex/Uniform/TwoUniform.lean",
@@ -303553,6 +304049,19 @@
   "labels": [
    "ex:limits-of-the-structure-theory",
    "thm:submodules-of-free-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.Orientation.eulerChar_eq_two_sub_two_mul_genus",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/OrientedSurface.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "ex:euler-characteristics"
   ],
   "sha256": null,
   "group": 2,
@@ -305604,6 +306113,97 @@
   "line": 92,
   "labels": [
    "prop:trace-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.OrderedSimplicialChain",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/ChainComplex.lean",
+  "kind": "abbrev",
+  "line": 67,
+  "labels": [
+   "def:simplicial-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.OrderedSimplicialChain.augmentation_comp_boundary",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/ChainComplex.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:oriented-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.OrderedSimplicialChain.boundary",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/ChainComplex.lean",
+  "kind": "def",
+  "line": 156,
+  "labels": [
+   "def:simplicial-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.OrderedSimplicialChain.boundary_boundary",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/ChainComplex.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "prop:oriented-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.OrderedSimplicialChain.boundary_tupleChain",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "prop:oriented-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.OrderedSimplicialChain.tupleChain",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "prop:oriented-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.OrderedSimplicialComplexCat.chains",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean",
+  "kind": "def",
+  "line": 425,
+  "labels": [
+   "prop:oriented-chains"
   ],
   "sha256": null,
   "group": 2,
@@ -309131,6 +309731,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PresentationComplex",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/PresentationComplex.lean",
+  "kind": "abbrev",
+  "line": 117,
+  "labels": [
+   "thm:groups-as-fundamental-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PresentationComplex.fundamentalGroupMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/PresentationComplex.lean",
+  "kind": "def",
+  "line": 238,
+  "labels": [
+   "thm:groups-as-fundamental-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PresentationComplex.fundamentalGroupMulEquiv_mapOfEq_expLoop",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/PresentationComplex.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:groups-as-fundamental-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PresentationComplex.instCWComplex",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/PresentationComplex.lean",
+  "kind": "instance",
+  "line": 288,
+  "labels": [
+   "thm:groups-as-fundamental-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PrimitiveSpectrum",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Spectrum/Primitive/Basic.lean",
@@ -309561,6 +310213,32 @@
   "line": 241,
   "labels": [
    "prop:matrix-projections-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ProjectiveBundle.injective_singularCohomologyMap_projHom",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/LerayHirsch/RealProjective.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:cohomology-projective-bundles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ProjectiveBundle.lerayHirsch_singularCohomologyPow_bijective",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/LerayHirsch/RealProjective.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "thm:cohomology-projective-bundles"
   ],
   "sha256": null,
   "group": 2,
@@ -309998,6 +310676,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.RealProjectiveSpace.Infinite.singularCohomologyAlgEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology/Infinite.lean",
+  "kind": "def",
+  "line": 210,
+  "labels": [
+   "thm:cohomology-projective-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.RealProjectiveSpace.isLocalDiffeomorph_homeomorphProjectivization_comp_mk",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Projectivization/RealSphereCover.lean",
@@ -310018,6 +310709,19 @@
   "line": 82,
   "labels": [
    "prop:projective-space-smooth-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RealProjectiveSpace.singularCohomologyAlgEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology/Ring.lean",
+  "kind": "def",
+  "line": 366,
+  "labels": [
+   "thm:cohomology-projective-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -312005,6 +312709,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SemilocallySimplyConnectedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean",
+  "kind": "class",
+  "line": 88,
+  "labels": [
+   "def:semilocally-simply-connected-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SemilocallySimplyConnectedSpace.of_isCoveringMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Covering.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:semilocally-simply-connected-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SemilocallySimplyConnectedSpace.of_locallyContractibleSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:semilocally-simply-connected-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SeqLowerSemicontinuousOn",
   "source": "tauceti",
   "file": "TauCeti/Topology/Semicontinuity/Sequences.lean",
@@ -313024,6 +313767,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.TwoCellAttachment",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/TwoCellAttachment.lean",
+  "kind": "def",
+  "line": 121,
+  "labels": [
+   "thm:fundamental-group-attaching-cells"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.TwoCellAttachment.surjective_map_incl",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/TwoCellAttachment.lean",
+  "kind": "theorem",
+  "line": 621,
+  "labels": [
+   "thm:fundamental-group-attaching-cells"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UnitizationKZero",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
@@ -313200,6 +313969,188 @@
   "line": 93,
   "labels": [
    "prop:k-zero-unital"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Basic.lean",
+  "kind": "structure",
+  "line": 70,
+  "labels": [
+   "thm:universal-covering-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.actionCoveringSpaceFiberIso",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/ActionCover/Functor.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "thm:coverings-and-groupoid-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.actionCoveringSpaceFunctor",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/ActionCover/Functor.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "thm:coverings-and-groupoid-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.actionCoveringSpaceFunctor_isEquivalence",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/ActionCover/Functor.lean",
+  "kind": "instance",
+  "line": 147,
+  "labels": [
+   "thm:coverings-and-groupoid-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.deckFundamentalGroupEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Deck/FundamentalGroup/UniversalCover.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "prop:universal-property-of-universal-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.existsUnique_subgroup_homeomorph_subgroupQuotient",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Bijection.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "thm:classification-of-connected-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.exists_homeomorph_subgroupQuotient_comp_eq_iff_exists_eq_map_conj",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Bijection.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:classification-of-connected-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.isCoveringMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Covering.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:universal-covering-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.isCoveringMap_subgroupQuotientProj",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Existence.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:classification-of-connected-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.isQuotientCoveringMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Action.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "thm:universal-covering-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.isRegular_proj",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Deck/FundamentalGroup/UniversalCover.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:universal-property-of-universal-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.range_mapOfEq_subgroupCover",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Intermediate.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:classification-of-connected-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.simplyConnectedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Covering.lean",
+  "kind": "instance",
+  "line": 212,
+  "labels": [
+   "thm:universal-covering-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalCover.subgroupCover",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/Classification/Existence.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "thm:classification-of-connected-coverings"
   ],
   "sha256": null,
   "group": 2,
@@ -318048,6 +318999,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.WedgeSum",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/WedgeSum.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "def:wedge-of-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.WedgeSum.circleFundamentalGroupMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/WedgeSum.lean",
+  "kind": "def",
+  "line": 305,
+  "labels": [
+   "thm:fundamental-group-wedge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.WedgeSum.circleFundamentalGroupMulEquiv_expLoop",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/WedgeSum.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:fundamental-group-wedge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.WedgeSum.fundamentalGroupLift_bijective",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/WedgeSum.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "thm:fundamental-group-wedge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.WedgeSum.fundamentalGroupMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/WedgeSum.lean",
+  "kind": "def",
+  "line": 279,
+  "labels": [
+   "thm:fundamental-group-wedge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.WithMetric.riemannianVolume_rescale",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Conformal.lean",
@@ -319921,6 +320937,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.boundaryMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Persistence/BoundaryMatrix.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "thm:betti-numbers-by-reduction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.braidEquivalent_of_isReduced_wordProd_eq",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Coxeter/Matsumoto.lean",
@@ -320098,6 +321127,32 @@
   "line": 153,
   "labels": [
    "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.cellAttachmentFundamentalGroupMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Homotopy/CellAttachment.lean",
+  "kind": "def",
+  "line": 241,
+  "labels": [
+   "thm:fundamental-group-attaching-cells"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.cellPreimageEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/CWComplex/Classical/Covering.lean",
+  "kind": "def",
+  "line": 437,
+  "labels": [
+   "thm:coverings-of-cw-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -320964,6 +322019,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.cwComplexPreimage",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/CWComplex/Classical/Covering.lean",
+  "kind": "def",
+  "line": 424,
+  "labels": [
+   "thm:coverings-of-cw-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.cwEulerChar",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Basic.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "thm:euler-characteristic-cw-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.degree_toHomologicalOrientation_zpow_circle",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/Shriek/Circle.lean",
@@ -321736,6 +322817,150 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eulerChar",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/FiniteCWType.lean",
+  "kind": "def",
+  "line": 172,
+  "labels": [
+   "def:euler-characteristic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerChar_complexProjectiveSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/ComplexProjective.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "ex:euler-characteristics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerChar_eq_add_finsum_finrank_singularHomology",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Subcomplex.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:euler-characteristic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerChar_eq_finsum_finrank_singularCohomology",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Cohomology.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:euler-characteristic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerChar_eq_finsum_finrank_singularHomology",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/FiniteCWType.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "def:euler-characteristic",
+   "prop:euler-characteristic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerChar_eq_mul_of_isCoveringMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Covering.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "cor:euler-characteristic-products-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerChar_prod",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Product.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "cor:euler-characteristic-products-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerChar_realProjectiveSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/RealProjective.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "ex:euler-characteristics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerChar_sphere",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Sphere.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "ex:euler-characteristics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerChar_torus",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Torus.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "ex:euler-characteristics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerChar_union_add_eulerChar_inter",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/MayerVietoris.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:euler-characteristic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eventually_gt_of_deriv_deriv_neg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
@@ -321769,6 +322994,19 @@
   "line": 250,
   "labels": [
    "lem:local-integral-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exactAt_orderedSimplicialChainComplex_of_cone",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Acyclic.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:homology-of-cones"
   ],
   "sha256": null,
   "group": 2,
@@ -321822,6 +323060,19 @@
   "line": 114,
   "labels": [
    "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.existsUnique_vanKampenDesc",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Cover.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "thm:seifert-van-kampen"
   ],
   "sha256": null,
   "group": 2,
@@ -322977,6 +324228,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.finite_cwComplexPreimage",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/CWComplex/Classical/Covering.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "thm:coverings-of-cw-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.finite_dirichletCompetitors",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
@@ -323101,6 +324365,19 @@
   "line": 97,
   "labels": [
    "prop:tangent-space-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.finsum_finrank_singularHomology_subcomplexPair",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Subcomplex.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:euler-characteristic-cw-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -326537,6 +327814,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isPushout_fundamentalGroup",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Basic.lean",
+  "kind": "theorem",
+  "line": 350,
+  "labels": [
+   "cor:seifert-van-kampen-two-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isPushout_fundamentalGroupoid",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroupoid/Pushout.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:van-kampen-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isPushout_fundamentalGroupoidOn",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroupoid/Pushout.lean",
+  "kind": "theorem",
+  "line": 420,
+  "labels": [
+   "thm:van-kampen-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isQuotientCoveringMap_classifyingSpaceProj",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Basic.lean",
@@ -326978,6 +328294,32 @@
   "line": 71,
   "labels": [
    "cor:dimension-shifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ker_vanKampenLift",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Presentation/Basic.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "cor:seifert-van-kampen-two-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ker_vanKampenWideLift_of_isPathConnected_triple",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Presentation/Cover.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:seifert-van-kampen"
   ],
   "sha256": null,
   "group": 2,
@@ -327525,6 +328867,32 @@
   "line": 93,
   "labels": [
    "cor:norm-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lsCupLength",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Homotopy/LusternikSchnirelmann/CupLength.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "prop:cup-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lsCupLength_add_one_le_lsCategoryCount_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Homotopy/LusternikSchnirelmann/CupLength.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "prop:cup-length"
   ],
   "sha256": null,
   "group": 2,
@@ -328319,6 +329687,19 @@
   "line": 292,
   "labels": [
    "thm:commutator-subgroups-linear-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.nat_card_cell_preimage_of_card_fiber",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/CWComplex/Classical/Covering.lean",
+  "kind": "theorem",
+  "line": 504,
+  "labels": [
+   "thm:coverings-of-cw-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -329314,6 +330695,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.orderedSimplicialChainComplex",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/ChainComplex.lean",
+  "kind": "def",
+  "line": 228,
+  "labels": [
+   "def:simplicial-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.orderedSimplicialChainComplexAugmentation",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/ChainComplex.lean",
+  "kind": "def",
+  "line": 421,
+  "labels": [
+   "def:simplicial-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.orderedSimplicialChainComplexHomotopyOfCarrier",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/CarrierHomotopy.lean",
+  "kind": "def",
+  "line": 290,
+  "labels": [
+   "lem:acyclic-carriers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.orderedSimplicialChainComplexMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean",
+  "kind": "def",
+  "line": 379,
+  "labels": [
+   "prop:oriented-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.orderedSimplicialHomologyIsoSingularHomology",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Realization/CWComplex/OrderedChainComplex.lean",
+  "kind": "def",
+  "line": 213,
+  "labels": [
+   "thm:simplicial-and-singular-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.orthogonalCircleCenter",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean",
@@ -329694,6 +331140,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.preimage_skeleton",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/CWComplex/Classical/Covering.lean",
+  "kind": "theorem",
+  "line": 596,
+  "labels": [
+   "thm:coverings-of-cw-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.productMap_bijective_of_constantCompositum_eq_top",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/ConstantExtension/TensorProduct.lean",
@@ -329871,6 +331330,19 @@
   "line": 89,
   "labels": [
    "thm:quadratic-gauss-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.quasiIso_orderedSimplicialChainComplexAugmentation_of_cone",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Acyclic.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "prop:homology-of-cones"
   ],
   "sha256": null,
   "group": 2,
@@ -330416,6 +331888,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.semilocallySimplyConnectedSpace_iff_exists_isCoveringMap_and_simplyConnectedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/UniversalCover/SemilocallySimplyConnected.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:universal-covering-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.sep_ball_hyperbolicDist_eq_eq_sphere",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean",
@@ -330611,6 +332096,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.simplyConnectedSpace_of_interior_union",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Basic.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "cor:simply-connected-unions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.simultaneous_dirichlet",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/DiophantineApproximation/Dirichlet.lean",
@@ -330624,6 +332122,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.singularCap_unit",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cap/Unit.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "prop:cap-product-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.singularCohomologyPointZeroIso",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/Point.lean",
@@ -330631,6 +332142,45 @@
   "line": 127,
   "labels": [
    "prop:singular-homology-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.singularCross",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/CrossProduct.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "def:cohomology-cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.singularCross_diagonal",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/CrossProduct.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "def:cohomology-cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.singularCross_eq_singularCup",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/CrossProduct.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "def:cohomology-cross-product"
   ],
   "sha256": null,
   "group": 2,
@@ -330945,6 +332495,19 @@
   "labels": [
    "def:kleinian-thick-part",
    "def:thick-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.smul_openCell_cellPreimage",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/CWComplex/Classical/Covering.lean",
+  "kind": "theorem",
+  "line": 759,
+  "labels": [
+   "thm:coverings-of-cw-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -332126,6 +333689,71 @@
   "line": 152,
   "labels": [
    "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.vanKampenCoverQuotientEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Presentation/Cover.lean",
+  "kind": "def",
+  "line": 163,
+  "labels": [
+   "thm:seifert-van-kampen"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.vanKampenCoverRelations",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Presentation/Cover.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "thm:seifert-van-kampen"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.vanKampenEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Basic.lean",
+  "kind": "def",
+  "line": 543,
+  "labels": [
+   "cor:seifert-van-kampen-two-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.vanKampenQuotientEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Presentation/Basic.lean",
+  "kind": "def",
+  "line": 140,
+  "labels": [
+   "cor:seifert-van-kampen-two-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.vanKampenRelations",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Presentation/Basic.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "cor:seifert-van-kampen-two-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -333452,6 +335080,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TopCat.RelativeCWComplex.fundamentalGroupMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Homotopy/CellAttachment.lean",
+  "kind": "def",
+  "line": 176,
+  "labels": [
+   "cor:fundamental-group-skeletons"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.cochainValuesEquiv_cupCochain_alexanderWhitneyDiagonal",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cup/Basic.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "def:cup-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TopCat.exact_singularExtToCohomology_singularKronecker",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean",
@@ -333459,6 +335113,19 @@
   "line": 412,
   "labels": [
    "prop:singular-universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.isIso_singularCohomologyKunneth",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Kunneth.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "thm:kunneth-formula-cohomology"
   ],
   "sha256": null,
   "group": 2,
@@ -333473,6 +335140,32 @@
   "labels": [
    "prop:singular-kan",
    "prop:singular-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.lerayHirsch",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/LerayHirsch/Defs.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "thm:leray-hirsch"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.lerayHirsch_bijective_of_trivializations",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/LerayHirsch/FiniteCover.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "thm:leray-hirsch"
   ],
   "sha256": null,
   "group": 2,
@@ -333557,6 +335250,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TopCat.singularCap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cap/Basic.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "prop:cap-product-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCap_assoc",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cap/Associativity.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "prop:cap-product-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCap_comp_singularKronecker",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cap/Kronecker.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:cap-product-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCap_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cap/Basic.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "prop:cap-product-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TopCat.singularCochainComplex",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/Basic.lean",
@@ -333577,6 +335322,71 @@
   "line": 150,
   "labels": [
    "def:singular-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomologyAlgHom",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cup/Ring.lean",
+  "kind": "def",
+  "line": 393,
+  "labels": [
+   "prop:cohomology-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomologyGAlgebra",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cup/Ring.lean",
+  "kind": "instance",
+  "line": 219,
+  "labels": [
+   "prop:cohomology-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomologyGRing",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cup/Ring.lean",
+  "kind": "instance",
+  "line": 184,
+  "labels": [
+   "prop:cohomology-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomologyKunneth",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Kunneth.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "thm:kunneth-formula-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomologyKunnethIso",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Kunneth.lean",
+  "kind": "def",
+  "line": 320,
+  "labels": [
+   "thm:kunneth-formula-cohomology"
   ],
   "sha256": null,
   "group": 2,
@@ -333648,6 +335458,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TopCat.singularCup",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cup/Basic.lean",
+  "kind": "def",
+  "line": 263,
+  "labels": [
+   "prop:cohomology-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCup_gradedComm",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/GradedCommutativity.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "thm:cup-product-graded-commutative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCup_gradedComm_tensorUnit",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/GradedCommutativity.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "thm:cup-product-graded-commutative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TopCat.singularHomologyCross",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Singular/CrossProduct.lean",
@@ -333713,6 +335562,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TopCat.singularRelativeCup",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cup/Relative.lean",
+  "kind": "def",
+  "line": 355,
+  "labels": [
+   "prop:relative-cup-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularRelativeCup_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cup/Relative.lean",
+  "kind": "lemma",
+  "line": 416,
+  "labels": [
+   "prop:relative-cup-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TopCat.singularUniversalCoefficientEquiv",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean",
@@ -333720,6 +335595,32 @@
   "line": 449,
   "labels": [
    "prop:singular-universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.two_smul_singularCup_self_eq_zero_of_odd",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/GradedCommutativity.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:cup-product-graded-commutative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.ιChainComplex_capChain_alexanderWhitneyDiagonal",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cap/Basic.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "def:cap-product"
   ],
   "sha256": null,
   "group": 2,
@@ -333760,6 +335661,32 @@
   "labels": [
    "prop:relative-homology",
    "thm:singular-homology-axioms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.absoluteSingularCap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cap/AbsoluteRelative.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "prop:cap-product-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.absoluteSingularCap_comp_singularHomologyδ",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cap/AbsoluteRelative.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:cap-product-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -333813,6 +335740,19 @@
   "labels": [
    "thm:excision",
    "thm:singular-homology-axioms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularCap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cap/Relative.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "prop:cap-product-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -333891,6 +335831,32 @@
   "line": 714,
   "labels": [
    "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularCohomologyδ_singularCup",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cup/Connecting.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:relative-cup-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularCup",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Cup/Relative.lean",
+  "kind": "def",
+  "line": 203,
+  "labels": [
+   "prop:relative-cup-products"
   ],
   "sha256": null,
   "group": 2,
@@ -339070,6 +341036,19 @@
   "labels": [
    "prop:smooth-bump-functions",
    "thm:tangent-vectors-derivations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "semilocallySimplyConnectedAt_def",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "def:semilocally-simply-connected-space"
   ],
   "sha256": null,
   "group": 2,

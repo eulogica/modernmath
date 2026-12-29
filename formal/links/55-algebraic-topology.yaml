@@ -2166,3 +2166,346 @@ prop:colimit-of-a-simplicial-object:
     note: >-
       The first statement of part (1).
     checked: 2026-12-28
+
+# Simplicial homology, Euler characteristic, cup and cap products (2026-12-29).
+
+def:simplicial-homology:
+  - decl: [TauCeti.OrderedSimplicialChain, TauCeti.OrderedSimplicialChain.boundary, TauCeti.orderedSimplicialChainComplex]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2), with coefficients in a ring and for a linear ordering of the vertices. The chains are the
+      linear combinations of the simplices, and each simplex has the orientation of the ordering. By
+      Proposition~\ref{prop:oriented-chains}(4) this gives the same complex up to isomorphism.
+    checked: 2026-12-29
+  - decl: [TauCeti.orderedSimplicialChainComplexAugmentation]
+    source: tauceti
+    match: partial
+    note: >-
+      The augmentation in part (4), as a chain map to the complex that has R in degree 0.
+    checked: 2026-12-29
+
+prop:oriented-chains:
+  - decl: [TauCeti.OrderedSimplicialChain.boundary_boundary, TauCeti.OrderedSimplicialChain.augmentation_comp_boundary]
+    source: tauceti
+    match: partial
+    note: >-
+      The equation ∂∂ = 0 in part (1), for the chains of the linearly ordered simplices.
+    checked: 2026-12-29
+  - decl: [TauCeti.OrderedSimplicialChain.tupleChain, TauCeti.OrderedSimplicialChain.boundary_tupleChain, TauCeti.orderedSimplicialChainComplexMap, TauCeti.OrderedSimplicialComplexCat.chains]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) for the homology of complexes without a subcomplex. The first declaration is the oriented simplex
+      of a sequence of vertices, with the sign of the permutation that orders them. The simplicial maps need
+      not preserve the orderings of the vertices.
+    checked: 2026-12-29
+
+lem:acyclic-carriers:
+  - decl: [TauCeti.orderedSimplicialChainComplexHomotopyOfCarrier]
+    source: tauceti
+    match: partial
+    note: >-
+      A special case of part (2): the complexes are those of simplicial complexes with linearly ordered vertices,
+      and the values of the carrier are cones.
+    checked: 2026-12-29
+
+prop:homology-of-cones:
+  - decl: [TauCeti.exactAt_orderedSimplicialChainComplex_of_cone, TauCeti.quasiIso_orderedSimplicialChainComplexAugmentation_of_cone]
+    source: tauceti
+    match: related
+    note: >-
+      The same conclusion under another hypothesis: for every finite set of vertices there is a larger vertex that
+      can be added to all simplices with vertices in this set.
+    checked: 2026-12-29
+
+def:triangulation:
+  - decl: [TauCeti.IsTriangulable]
+    source: tauceti
+    match: definition
+    note: >-
+      The existence of a triangulation.
+    checked: 2026-12-29
+
+thm:simplicial-and-singular-homology:
+  - decl: [TauCeti.orderedSimplicialHomologyIsoSingularHomology]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism of homology in part (2), for complexes without a subcomplex, with linearly ordered vertices,
+      and with coefficients in a ring. It is constructed with the cellular chain complex of the realisation.
+      The formula in part (3) is not among the declarations linked here.
+    checked: 2026-12-29
+
+thm:homology-from-smith-normal-form:
+  - decl: [HomologicalComplex.homologyEquivOfSmithNormalForm]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), if only the module in the degree considered is free of finite rank and the next module is
+      torsion-free. The Smith normal form is given by a basis that is adapted to the submodule of boundaries.
+    checked: 2026-12-29
+
+thm:betti-numbers-by-reduction:
+  - decl: [TauCeti.boundaryMatrix, Matrix.IsColumnReduced, Matrix.IsColumnReduced.rank_eq_card]
+    source: tauceti
+    match: partial
+    note: >-
+      The matrix D, the property of the matrix D' that all nonzero columns have different lowest indices, and the
+      statement that the rank of such a matrix is the number of its nonzero columns. The algorithm and the Betti
+      numbers are not among the declarations linked here.
+    checked: 2026-12-29
+
+def:join-of-complexes:
+  - decl: [AbstractSimplicialComplex.join]
+    source: tauceti
+    match: definition
+    note: >-
+      The join. Its vertices are the elements of the disjoint union of the two sets of vertices.
+    checked: 2026-12-29
+
+def:euler-characteristic:
+  - decl: [TauCeti.eulerChar, TauCeti.eulerChar_eq_finsum_finrank_singularHomology]
+    source: tauceti
+    match: partial
+    note: >-
+      For spaces that are homotopy equivalent to finite CW complexes. The Euler characteristic is defined there by
+      the cells of such a complex. The second declaration is the formula with the dimensions of the homology over a
+      division ring.
+    checked: 2026-12-29
+  - decl: [HomologicalComplex.homologyEulerChar]
+    match: related
+    note: >-
+      The alternating sum of the ranks of the homology of a chain complex.
+    checked: 2026-12-29
+
+prop:euler-characteristic-properties:
+  - decl: [ContinuousMap.HomotopyEquiv.eulerChar_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for spaces that are homotopy equivalent to finite CW complexes.
+    checked: 2026-12-29
+  - decl: [TauCeti.eulerChar_eq_finsum_finrank_singularHomology, TauCeti.eulerChar_eq_finsum_finrank_singularCohomology]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) for the same class of spaces, without a subspace.
+    checked: 2026-12-29
+  - decl: [TauCeti.eulerChar_eq_add_finsum_finrank_singularHomology]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) for a subcomplex A of a finite CW complex X.
+    checked: 2026-12-29
+  - decl: [TauCeti.eulerChar_union_add_eulerChar_inter]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (4) for open subsets, if all four spaces are homotopy equivalent to finite CW complexes.
+    checked: 2026-12-29
+
+thm:euler-characteristic-cw-complexes:
+  - decl: [TauCeti.cwEulerChar, TauCeti.finsum_finrank_singularHomology_subcomplexPair]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula, with the dimensions of the relative homology over a division ring.
+    checked: 2026-12-29
+  - decl: [AbstractSimplicialComplex.eulerChar_realization]
+    source: tauceti
+    match: partial
+    note: >-
+      The last statement. The sign is written with the number of vertices of a simplex.
+    checked: 2026-12-29
+
+cor:euler-characteristic-products-coverings:
+  - decl: [TauCeti.eulerChar_prod, TauCeti.eulerChar_eq_mul_of_isCoveringMap]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2), if X and, in part (1), also Y are homotopy equivalent to finite CW complexes.
+    checked: 2026-12-29
+
+ex:euler-characteristics:
+  - decl: [TauCeti.eulerChar_sphere, TauCeti.eulerChar_torus, TauCeti.eulerChar_complexProjectiveSpace, TauCeti.eulerChar_realProjectiveSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The spheres, the tori, and the projective spaces in parts (1), (2), and (3).
+    checked: 2026-12-29
+  - decl: [TauCeti.Manifold.Orientation.eulerChar_eq_two_sub_two_mul_genus]
+    source: tauceti
+    match: related
+    note: >-
+      The equation χ = 2 − 2g for compact connected oriented smooth surfaces, whose genus is defined by the first
+      homology.
+    checked: 2026-12-29
+
+thm:simplicial-approximation:
+  - decl: [AbstractSimplicialComplex.eventually_exists_isSimplicialApproximation]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence in part (2). There the simplicial map g has the stronger property that |g|(t) belongs to the
+      smallest closed simplex that contains f(h_m(t)).
+    checked: 2026-12-29
+  - decl: [PreAbstractSimplicialComplex.SimplicialMap.IsSimplicialApproximation.homotopic]
+    source: tauceti
+    match: partial
+    note: >-
+      The homotopy in part (2) for simplicial maps with the stronger property.
+    checked: 2026-12-29
+
+thm:lefschetz-fixed-point-theorem:
+  - decl: [ContinuousMap.lefschetzNumber, ContinuousMap.lefschetzNumber_eq_zero_of_forall_apply_ne]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), with the traces on the homology over an arbitrary field, which contains the case of ℚ.
+    checked: 2026-12-29
+  - decl: [ContinuousMap.exists_apply_eq_of_homotopic_id]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2). The space is assumed to be homotopy equivalent to a finite CW complex, which holds for the
+      realisation of a finite complex.
+    checked: 2026-12-29
+  - decl: [ContinuousMap.lefschetzNumber_of_contractibleSpace, ContinuousMap.exists_apply_eq_of_lefschetzNumber_ne_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The last sentence of part (3), on contractible spaces, which follows from the two declarations.
+    checked: 2026-12-29
+
+def:cup-product:
+  - decl: [TauCeti.ChainComplex.cupCochain, TopCat.cochainValuesEquiv_cupCochain_alexanderWhitneyDiagonal]
+    source: tauceti
+    match: definition
+    note: >-
+      The product of cochains is defined with a diagonal map of chain complexes. The second declaration is the
+      formula of the definition.
+    checked: 2026-12-29
+
+prop:cohomology-ring:
+  - decl: [TopCat.singularCup, TopCat.singularCohomologyGRing, TopCat.singularCohomologyGAlgebra]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2). The ring structure and the structure of an algebra are instances.
+    checked: 2026-12-29
+  - decl: [TopCat.singularCohomologyAlgHom]
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence of part (3).
+    checked: 2026-12-29
+
+thm:cup-product-graded-commutative:
+  - decl: [TopCat.singularCup_gradedComm, TopCat.singularCup_gradedComm_tensorUnit, TopCat.two_smul_singularCup_self_eq_zero_of_odd]
+    source: tauceti
+    match: general
+    note: >-
+      For cohomology with coefficients in objects of a braided monoidal category. The theorem is the case of
+      the modules over R and the multiplication of R. The last declaration is the last sentence.
+    checked: 2026-12-29
+
+prop:relative-cup-products:
+  - decl: [TopCat.singularRelativeCup, TopCat.singularRelativeCup_naturality]
+    source: tauceti
+    match: partial
+    note: >-
+      The product in part (1) and its naturality in part (2), for sets A and B that are open in A ∪ B.
+    checked: 2026-12-29
+  - decl: [TopPair.singularCup, TopPair.singularCohomologyδ_singularCup]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) with the factors in the other order, that is, δ(b|_A ∪ a) = (−1)^q b ∪ δ(a) for a class b of degree q
+      of X.
+    checked: 2026-12-29
+
+prop:cup-length:
+  - decl: [TauCeti.lsCupLength, TauCeti.lsCupLength_add_one_le_lsCategoryCount_univ]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) for nonempty spaces. It suffices there that the inclusions of the open sets are null-homotopic. The
+      statement is an inequality between the cup length and the number of the sets.
+    checked: 2026-12-29
+
+def:cap-product:
+  - decl: [TauCeti.ChainComplex.capChain, TopCat.ιChainComplex_capChain_alexanderWhitneyDiagonal]
+    source: tauceti
+    match: definition
+    note: >-
+      The product of chains and cochains is defined with a diagonal map of chain complexes. The second
+      declaration is the formula of the definition.
+    checked: 2026-12-29
+
+prop:cap-product-rules:
+  - decl: [TopCat.singularCap, TauCeti.singularCap_unit, TopCat.singularCap_assoc, TopCat.singularCap_comp_singularKronecker, TopCat.singularCap_naturality]
+    source: tauceti
+    match: partial
+    note: >-
+      The product of homology and cohomology classes in part (1), and the equations in parts (2), (3), and (4) for
+      classes.
+    checked: 2026-12-29
+  - decl: [TopPair.singularCap, TopPair.absoluteSingularCap, TopPair.absoluteSingularCap_comp_singularHomologyδ]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (5), where one of the sets A and B is empty in the product. The last declaration is the equation for the
+      connecting homomorphisms.
+    checked: 2026-12-29
+
+def:cohomology-cross-product:
+  - decl: [TauCeti.singularCross, TauCeti.singularCross_eq_singularCup, TauCeti.singularCross_diagonal]
+    source: tauceti
+    match: definition
+    note: >-
+      The cross product is defined there on cochains. The second declaration is the formula of the definition, and
+      the third is the formula for the diagonal map after it.
+    checked: 2026-12-29
+
+thm:leray-hirsch:
+  - decl: [TopCat.lerayHirsch, TopCat.lerayHirsch_bijective_of_trivializations]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a base with a finite cover by open sets over which p is trivial, for an arbitrary topological
+      space B, and for a fibre whose homology is projective, and finitely generated up to the degree considered.
+    checked: 2026-12-29
+
+thm:kunneth-formula-cohomology:
+  - decl: [TopCat.singularCohomologyKunneth, TopCat.isIso_singularCohomologyKunneth, TopCat.singularCohomologyKunnethIso]
+    source: tauceti
+    match: partial
+    note: >-
+      The bijectivity in part (2), for arbitrary spaces X and Y, if the homology modules of one of them are
+      projective and finitely generated. The compatibility with the products is not among the declarations linked
+      here.
+    checked: 2026-12-29
+
+thm:cohomology-projective-spaces:
+  - decl: [TauCeti.RealProjectiveSpace.singularCohomologyAlgEquiv, TauCeti.RealProjectiveSpace.Infinite.singularCohomologyAlgEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), and the second isomorphism in part (3).
+    checked: 2026-12-29
+  - decl: [TauCeti.ComplexProjectiveSpace.singularCohomologyEquivSelf, TauCeti.ComplexProjectiveSpace.isZero_singularCohomology_of_odd]
+    source: tauceti
+    match: partial
+    note: >-
+      The modules in part (1), without the products.
+    checked: 2026-12-29
+
+thm:cohomology-projective-bundles:
+  - decl: [TauCeti.ProjectiveBundle.lerayHirsch_singularCohomologyPow_bijective, TauCeti.ProjectiveBundle.injective_singularCohomologyMap_projHom]
+    source: tauceti
+    match: related
+    note: >-
+      The corresponding statements for real vector bundles over compact spaces, with coefficients in the field with
+      two elements.
+    checked: 2026-12-29
