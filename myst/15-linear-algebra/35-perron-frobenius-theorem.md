@@ -1,5 +1,5 @@
 (sec-perron-frobenius-theorem)=
-# The Perron--Frobenius theorem
+# The Perron–Frobenius theorem
 
 The Perron–Frobenius theorem says that the greatest absolute value of an eigenvalue of a square matrix with nonnegative entries is itself
 an eigenvalue, and that it has an eigenvector with nonnegative entries. If the matrix is irreducible, then this eigenvalue is a simple zero

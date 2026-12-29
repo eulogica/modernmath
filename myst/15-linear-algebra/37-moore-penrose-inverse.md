@@ -1,5 +1,5 @@
 (sec-moore-penrose-inverse)=
-# Moore--Penrose inverse
+# Moore–Penrose inverse
 
 The Moore–Penrose inverse $A^+$ of a real or complex matrix $A$ is a substitute for the inverse that exists for every matrix, also for
 matrices that are not square and for those that are not invertible. The vector $A^+b$ is the shortest one among all vectors $x$ for which

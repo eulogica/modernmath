@@ -146488,6 +146488,14 @@
    "start": 49,
    "kind": "theorem"
   },
+  "discrete_gronwall": {
+   "file": "Mathlib/Analysis/ODE/DiscreteGronwall.lean",
+   "module": "Mathlib.Analysis.ODE.DiscreteGronwall",
+   "line": 80,
+   "end": 95,
+   "start": 78,
+   "kind": "theorem"
+  },
   "disjoin_le": {
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
@@ -148912,6 +148920,14 @@
    "line": 478,
    "end": 482,
    "start": 478,
+   "kind": "theorem"
+  },
+  "geom_series_mul_neg": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 451,
+   "end": 452,
+   "start": 451,
    "kind": "theorem"
   },
   "geometric_hahn_banach_closed_compact": {
@@ -155792,6 +155808,14 @@
    "start": 144,
    "kind": "theorem"
   },
+  "mul_neg_geom_series": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 454,
+   "end": 455,
+   "start": 454,
+   "kind": "theorem"
+  },
   "mul_nonneg": {
    "file": "Mathlib/Algebra/Order/GroupWithZero/Basic.lean",
    "module": "Mathlib.Algebra.Order.GroupWithZero.Basic",
@@ -159451,6 +159475,14 @@
    "end": 240,
    "start": 230,
    "kind": "theorem"
+  },
+  "summable_geometric_of_norm_lt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 448,
+   "end": 449,
+   "start": 448,
+   "kind": "lemma"
   },
   "summable_iff_vanishing_norm": {
    "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
