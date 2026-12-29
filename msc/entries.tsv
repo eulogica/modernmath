@@ -414,6 +414,7 @@ stem	primary	secondary	note
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
 20-group-theory/03-profinite-groups	20E18	22C05 12F10	
+20-group-theory/39-residually-finite-groups	20E26	20E18 20F05	profinite completions (20E18); finitely generated groups (20F05)
 20-group-theory/04-left-orderable-groups	20F60	06F15	one-sided orders are group-theoretic in MSC
 20-group-theory/05-orderability-criteria	20F60	20F05	one-relator groups
 20-group-theory/06-dynamical-realisation	20F60	57S25	actions on the line
@@ -473,6 +474,7 @@ stem	primary	secondary	note
 22-topological-groups/20-van-dantzig	22D05		
 22-topological-groups/21-locally-compact	22D05	28C10	
 22-topological-groups/22-unitary-representations	22D10	22D25 22D30	
+22-topological-groups/32-property-t	22D55	22D10 20E26	unitary representations (22D10); residually finite groups (20E26)
 22-topological-groups/23-moore-groups	22D10	22D05 22D25 46L05	
 22-topological-groups/24-ranks-moore-groups	22D25	22D10 46L05 46L35	
 22-topological-groups/25-groups-of-units	22A05	16W80 54H13	
@@ -735,16 +737,25 @@ stem	primary	secondary	note
 46-functional-analysis/108-positive-linear-maps	46L05	46L30 46L07	
 46-functional-analysis/139-dilations-completely-positive	46L07	46L05 47A20 81P47	
 46-functional-analysis/140-completely-bounded-maps	46L07	46L05 47L25	
+46-functional-analysis/154-operator-spaces	46L07	47L25	operator spaces as spaces of operators (47L25)
+46-functional-analysis/155-factorisation-of-completely-bounded-maps	46L07	47L25	operator spaces as spaces of operators (47L25)
+46-functional-analysis/156-completely-bounded-banach-mazur-distance	46L07	46B20 47L25	geometry of normed spaces (46B20); operator spaces as spaces of operators (47L25)
+46-functional-analysis/157-exactness-constants	46L07	46L06 47L25	tensor products of C*-algebras (46L06); operator spaces as spaces of operators (47L25)
+46-functional-analysis/159-operator-planes-and-unitaries	46L07	47L25	operator spaces as spaces of operators (47L25)
+46-functional-analysis/160-nonseparability-of-operator-planes	46L07	46L06 46B20	tensor products of C*-algebras (46L06); geometry of normed spaces (46B20)
+46-functional-analysis/161-borel-complexity-of-exactness	46L07	03E15 46L06	descriptive set theory (03E15); tensor products of C*-algebras (46L06)
 46-functional-analysis/141-complemented-submodules-tensor-products	46L08	46L05 46H25	
 46-functional-analysis/142-projections-k-zero	46L80	19K14 46L05	
 46-functional-analysis/143-limits-order-k-zero	46L80	46L35 19K14 46L05	
 46-functional-analysis/44-tensor-products	46L06	46L05	
 46-functional-analysis/45-cuntz-algebras	46L05	46L35	
+46-functional-analysis/162-completely-positive-lifts	46L06	46L07 46L80	completely bounded maps (46L07); K-theory (46L80)
 46-functional-analysis/46-primitive-ideal-space	46L05	46L45 54D10	
 46-functional-analysis/47-dense-ideals-prime-simple	46L05	46L45	
 46-functional-analysis/67-corona-ideals	46L05	03E15 03E50 46L30 46L80	after prime and simple C*-algebras, which it uses
 46-functional-analysis/48-type-i-cstar-algebras	46L05	46L45 22D25	Glimm's theorem
 46-functional-analysis/49-crossed-products	46L55	46L05 22D25	
+46-functional-analysis/158-free-group-cstar-algebras	46L05	22D25 46L09	group C*-algebras (22D25); free products (46L09)
 46-functional-analysis/50-derivations-automorphisms	46L57	46L40	
 46-functional-analysis/51-derivation-automorphism-length	46L57	46L40 03E15 22A05	
 46-functional-analysis/52-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	

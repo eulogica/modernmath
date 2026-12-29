@@ -216,8 +216,9 @@ Arveson defined completely contractive and completely isometric maps in 1969, to
 completely positive maps on subspaces of C*-algebras (Definition 1.2.1 of {cite}`Arveson1969`).
 The theory of the completely bounded maps came later. Pisier reports that their factorisation was
 found in the early 1980s in independent works of Wittstock, Haagerup, and Paulsen (Section 1.8 of
-{cite}`Pisier2020`). The factorisation and the extension theorems that belong to it are not
-treated here.
+{cite}`Pisier2020`). The factorisation and the extension theorem that belongs to it are proved
+on [](#sec-factorisation-of-completely-bounded-maps), in {prf:ref}`thm-cb-factorisation` and
+{prf:ref}`thm-cb-extension`.
 
 Smith proved {prf:ref}`thm-smith-completely-bounded` for C*-algebras with unit (Theorem 2.10 of
 {cite}`Smith1983`), and Paulsen credits it to him (Chapter 8, Notes of {cite}`Paulsen2002`). Smith

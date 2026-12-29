@@ -53751,6 +53751,14 @@
    "start": 88,
    "kind": "def"
   },
+  "Group.ResiduallyFinite": {
+   "file": "Mathlib/GroupTheory/ResiduallyFinite.lean",
+   "module": "Mathlib.GroupTheory.ResiduallyFinite",
+   "line": 33,
+   "end": 34,
+   "start": 30,
+   "kind": "class"
+  },
   "Group.fg_of_surjective": {
    "file": "Mathlib/GroupTheory/Finiteness.lean",
    "module": "Mathlib.GroupTheory.Finiteness",
@@ -53870,6 +53878,38 @@
    "end": 74,
    "start": 65,
    "kind": "lemma"
+  },
+  "Group.residuallyFinite_iff_exists_finiteIndex": {
+   "file": "Mathlib/GroupTheory/ResiduallyFinite.lean",
+   "module": "Mathlib.GroupTheory.ResiduallyFinite",
+   "line": 75,
+   "end": 78,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "Group.residuallyFinite_iff_exists_finiteIndexNormalSubgroup": {
+   "file": "Mathlib/GroupTheory/ResiduallyFinite.lean",
+   "module": "Mathlib.GroupTheory.ResiduallyFinite",
+   "line": 58,
+   "end": 60,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "Group.residuallyFinite_iff_forall_finiteIndex": {
+   "file": "Mathlib/GroupTheory/ResiduallyFinite.lean",
+   "module": "Mathlib.GroupTheory.ResiduallyFinite",
+   "line": 68,
+   "end": 72,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "Group.residuallyFinite_of_forall_exists_finite_monoidHom": {
+   "file": "Mathlib/GroupTheory/ResiduallyFinite.lean",
+   "module": "Mathlib.GroupTheory.ResiduallyFinite",
+   "line": 95,
+   "end": 101,
+   "start": 91,
+   "kind": "theorem"
   },
   "GroupFilterBasis": {
    "file": "Mathlib/Topology/Algebra/FilterBasis.lean",
@@ -113809,6 +113849,14 @@
    "end": 84,
    "start": 80,
    "kind": "def"
+  },
+  "ProfiniteGrp.ProfiniteCompletion.etaFn_injective_iff_residuallyFinite": {
+   "file": "Mathlib/Topology/Algebra/Category/ProfiniteGrp/Completion.lean",
+   "module": "Mathlib.Topology.Algebra.Category.ProfiniteGrp.Completion",
+   "line": 101,
+   "end": 103,
+   "start": 100,
+   "kind": "theorem"
   },
   "ProfiniteGrp.closedSubgroup_eq_sInf_open": {
    "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",

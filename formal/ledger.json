@@ -87945,6 +87945,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Group.ResiduallyFinite",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/ResiduallyFinite.lean",
+  "kind": "class",
+  "line": 33,
+  "labels": [
+   "def:residually-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Group.fg_of_surjective",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Finiteness.lean",
@@ -88136,6 +88149,58 @@
   "line": 68,
   "labels": [
    "prop:finitely-generated-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.residuallyFinite_iff_exists_finiteIndex",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/ResiduallyFinite.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:residually-finite-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.residuallyFinite_iff_exists_finiteIndexNormalSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/ResiduallyFinite.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:residually-finite-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.residuallyFinite_iff_forall_finiteIndex",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/ResiduallyFinite.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:residually-finite-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.residuallyFinite_of_forall_exists_finite_monoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/ResiduallyFinite.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:residually-finite-characterisations"
   ],
   "sha256": null,
   "group": 2,
@@ -184661,6 +184726,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProfiniteGrp.ProfiniteCompletion.etaFn_injective_iff_residuallyFinite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Category/ProfiniteGrp/Completion.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:residually-finite-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProfiniteGrp.closedSubgroup_eq_sInf_open",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",
@@ -271356,6 +271434,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CompletelyPositiveMap.IsNuclearContraction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Nuclear.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "thm:nuclear-cpap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CompletelyPositiveMap.IsNuclearContraction.exists_tendsto",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Nuclear.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:nuclear-cpap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CompletelyPositiveMap.IsNuclearContraction.of_tendsto",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Nuclear.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:nuclear-cpap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CompletelyPositiveMap.comp",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean",
@@ -272015,6 +272132,71 @@
   "line": 69,
   "labels": [
    "prop:vector-field-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContRepresentation.HasAlmostInvariantVectors",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/AlmostInvariant.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:almost-invariant-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContRepresentation.hasAlmostInvariantVectors_def",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/AlmostInvariant.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "def:almost-invariant-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContRepresentation.hilbertSum",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/HilbertSum.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "prop:unitary-representation-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContRepresentation.isUnitary_hilbertSum",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/HilbertSum.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:unitary-representation-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContRepresentation.mem_invariants_hilbertSum_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/HilbertSum.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:unitary-representation-constructions"
   ],
   "sha256": null,
   "group": 2,
@@ -278289,6 +278471,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "FreeGroup.exists_normal_isPGroup_quotient_notMem",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FreeGroup/ResiduallyP.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "prop:free-groups-residually-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FreeGroup.exists_powers_partition",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FreeGroup/PowersPartition.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "lem:powers-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FreeGroup.instResiduallyFinite",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FreeGroup/ResiduallyP.lean",
+  "kind": "instance",
+  "line": 363,
+  "labels": [
+   "prop:free-groups-residually-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FreeGroupBasis.injective_of_surjective_of_card_le",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FreeGroup/Hopfian.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "cor:hopfian-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Function.Semiconj.image_forwardOrbit",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/ForwardOrbit.lean",
@@ -278608,6 +278842,19 @@
   "line": 50,
   "labels": [
    "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Group.ResiduallyFinite.injective_of_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/ResiduallyFinite.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:residually-finite-hopfian"
   ],
   "sha256": null,
   "group": 2,
@@ -280706,6 +280953,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsMulFG.finite_monoidHom",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Finiteness.lean",
+  "kind": "instance",
+  "line": 284,
+  "labels": [
+   "lem:homomorphisms-to-a-finite-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsPreconnected.isInvertible_of_forall_norm_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean",
@@ -282179,6 +282439,7 @@
   "kind": "def",
   "line": 60,
   "labels": [
+   "def:cb-operator-spaces",
    "def:completely-bounded"
   ],
   "sha256": null,
@@ -282192,6 +282453,7 @@
   "kind": "def",
   "line": 65,
   "labels": [
+   "def:cb-operator-spaces",
    "def:completely-bounded"
   ],
   "sha256": null,
@@ -282467,7 +282729,8 @@
   "kind": "theorem",
   "line": 155,
   "labels": [
-   "thm:smith-completely-bounded"
+   "thm:smith-completely-bounded",
+   "thm:smith-operator-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -282481,6 +282744,19 @@
   "line": 163,
   "labels": [
    "prop:cb-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.cbNorm_le_iff_level",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Smith.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:smith-operator-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -282866,6 +283142,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.isCompleteContraction_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Isometry.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "def:cb-operator-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.isCompletelyBounded_iff_exists_bound_level",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Smith.lean",
@@ -283043,7 +283332,8 @@
   "kind": "theorem",
   "line": 99,
   "labels": [
-   "thm:smith-completely-bounded"
+   "thm:smith-completely-bounded",
+   "thm:smith-operator-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -293911,6 +294201,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.IsKazhdanPair",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/KazhdanPair.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:property-t"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.IsKazhdanPair.exists_mem_invariants_norm_sub_lt",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/KazhdanPair.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:kazhdan-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.IsLattice",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/Lattice.lean",
@@ -293957,6 +294273,32 @@
   "line": 100,
   "labels": [
    "def:lattice-in-locally-compact-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.RelativePropertyT",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/Basic.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:property-t"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.RelativePropertyT.map",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/Basic.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:property-t-quotients"
   ],
   "sha256": null,
   "group": 2,
@@ -294419,6 +294761,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.isKazhdanPair_top_univ_one",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/KazhdanPair.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:compact-groups-property-t"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.isLattice_iff_discreteTopology_and_covolume_lt_top",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/Lattice.lean",
@@ -294654,6 +295009,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.not_relativePropertyT_top_multiplicative_int",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/Int.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "cor:property-t-abelianisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.not_relativePropertyT_top_of_hasFoelnerSets",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/Foelner.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:amenable-property-t"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.one_le_abs_trace_sq_sub_four_add_abs_trace_commutatorElement_sub_two",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Fuchsian/Jorgensen.lean",
@@ -294740,6 +295121,45 @@
   "line": 122,
   "labels": [
    "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.relativePropertyT_iff_exists_isKazhdanPair",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/KazhdanPair.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:kazhdan-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.relativePropertyT_top_iff_of_finiteIndex",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/FiniteIndex.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:property-t-finite-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.relativePropertyT_top_of_finite",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/Basic.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:compact-groups-property-t"
   ],
   "sha256": null,
   "group": 2,
@@ -296803,6 +297223,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.CStarAction.RegularCrossedProduct.fourierCoeff_one_star_mul_self_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Expectation.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:canonical-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.CStarAction.RegularCrossedProduct.fromFull",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Regular.lean",
@@ -296835,7 +297268,47 @@
   "kind": "def",
   "line": 56,
   "labels": [
-   "def:reduced-crossed-product"
+   "def:reduced-crossed-product",
+   "def:reduced-group-cstar"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CStarAlgebra.IsExact",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Exact.lean",
+  "kind": "class",
+  "line": 97,
+  "labels": [
+   "thm:free-group-exact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CStarAlgebra.IsExact.nonUnitalStarSubalgebra",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Exact/Subalgebra.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "cor:exact-algebras-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CStarAlgebra.IsExact.of_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Exact/Subalgebra.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "cor:exact-algebras-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -296848,7 +297321,21 @@
   "kind": "class",
   "line": 246,
   "labels": [
-   "def:nuclear"
+   "def:nuclear",
+   "thm:nuclear-cpap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CStarAlgebra.IsNuclear.isExact",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Exact/Nuclear.lean",
+  "kind": "theorem",
+  "line": 25,
+  "labels": [
+   "cor:exact-algebras-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -297007,6 +297494,46 @@
   "line": 341,
   "labels": [
    "prop:hereditary-generated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CStarAlgebra.isExact_cstarMatrix_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Exact/Converse.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "cor:exact-algebras-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CStarAlgebra.isExact_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Exact.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:subspaces-exact-algebras",
+   "thm:free-group-exact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CStarAlgebra.isExact_iff_norm_map_mkStarAlgHom_eq_infDist",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Exact/QuotientNorm.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:subspaces-exact-algebras"
   ],
   "sha256": null,
   "group": 2,
@@ -310072,6 +310599,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.MaxTensorProduct.exact_map_starAlgHom_map_mkStarAlgHom",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MaxTensor/Product/Exact.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:max-projective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Mean",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Amenable/Mean.lean",
@@ -318046,6 +318586,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SpecialLinearGroup.etaFn_mem_congruenceKernel_iff_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Congruence/Kernel.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:sln-residually-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SpecialLinearGroup.principalCongruenceSubgroup",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Congruence/Kernel.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "prop:sln-residually-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SpinPolarizationData.cliffordEquivEnd",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/Spin/Structure.lean",
@@ -319410,6 +319976,32 @@
   "line": 53,
   "labels": [
    "cor:poincare-birkhoff-witt"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalUnitaryCStarAlgebra.equivFullCrossedProduct",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/FreeGroup.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "lem:identity-tensor-max"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalUnitaryCStarAlgebra.lift",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/UniversalUnitary.lean",
+  "kind": "def",
+  "line": 365,
+  "labels": [
+   "lem:identity-tensor-max"
   ],
   "sha256": null,
   "group": 2,
@@ -325481,6 +326073,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.banachMazurDist",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/BanachMazur.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:cb-banach-mazur"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.banachMazurDist_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/BanachMazur.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:level-distances"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.banachMazurDist_triangle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/BanachMazur.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:level-distances"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.besselKernel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
@@ -327739,6 +328370,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_basis_norm_eq_one_and_norm_coord_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/Bases/Auerbach.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "lem:auerbach"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean",
@@ -328449,6 +329093,19 @@
   "line": 120,
   "labels": [
    "thm:difference-quotient-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_norm_mul_norm_symm_eq_banachMazurDist",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/BanachMazur.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "prop:level-distances"
   ],
   "sha256": null,
   "group": 2,
@@ -329376,7 +330033,8 @@
   "kind": "theorem",
   "line": 543,
   "labels": [
-   "def:group-von-neumann-algebra"
+   "def:group-von-neumann-algebra",
+   "prop:canonical-trace"
   ],
   "sha256": null,
   "group": 2,
@@ -332523,6 +333181,7 @@
   "line": 534,
   "labels": [
    "def:group-von-neumann-algebra",
+   "prop:canonical-trace",
    "thm:icc-factor"
   ],
   "sha256": null,
@@ -333442,6 +334101,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.maxTensorNorm_mapNonUnitalStarAlgHom_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MaxTensor/Map.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "lem:tensor-product-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measurableSet_graph_iff_measurable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
@@ -333931,6 +334603,32 @@
   "line": 122,
   "labels": [
    "thm:min-max"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.minTensorNorm_mapNonUnitalStarAlgHom",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Norm.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "lem:tensor-product-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.minTensorNorm_mapNonUnitalStarAlgHom_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Norm.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "lem:tensor-product-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -335147,6 +335845,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.one_le_banachMazurDist",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/BanachMazur.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:level-distances"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.one_sub_conj_mul_ne_zero_of_norm_le_one_of_norm_lt_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean",
@@ -335926,6 +336637,19 @@
   "line": 503,
   "labels": [
    "prop:homology-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.relativePropertyT_inl_slTwo",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/PropertyT/SpecialLinear.lean",
+  "kind": "theorem",
+  "line": 818,
+  "labels": [
+   "thm:sl3-property-t"
   ],
   "sha256": null,
   "group": 2,
@@ -337446,6 +338170,19 @@
   "line": 405,
   "labels": [
    "prop:newtonian-potential-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_norm_map_mul_sub_of_adjoin",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/AsymptoticDomain.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "lem:asymptotically-multiplicative"
   ],
   "sha256": null,
   "group": 2,
@@ -344299,12 +345036,26 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "lp.QuotientC0",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/BoundedProduct.lean",
+  "kind": "def",
+  "line": 197,
+  "labels": [
+   "def:sequence-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "lp.QuotientC0.instCStarAlgebra",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/BoundedProduct.lean",
   "kind": "instance",
   "line": 206,
   "labels": [
+   "def:sequence-algebra",
    "thm:product-modulo-sum"
   ],
   "sha256": null,
@@ -344318,6 +345069,7 @@
   "kind": "theorem",
   "line": 239,
   "labels": [
+   "def:sequence-algebra",
    "thm:product-modulo-sum"
   ],
   "sha256": null,

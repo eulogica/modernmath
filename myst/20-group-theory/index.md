@@ -22,7 +22,8 @@ keep it.
 * [20Dxx Abstract finite groups](https://modernmath.com/msc/20Dxx/): finite $p$-groups
   and Sylow's theorems.
 * [20Exx Structure and classification of infinite or finite groups](https://modernmath.com/msc/20Exx/):
-  groups acting on trees with Bass–Serre theory, and profinite groups.
+  groups acting on trees with Bass–Serre theory, profinite groups, and residually finite
+  and Hopfian groups.
 * [20Fxx Special aspects of infinite or finite groups](https://modernmath.com/msc/20Fxx/):
   generators and relations, small cancellation, solvable and nilpotent groups, Coxeter
   groups, left-orderable groups and their spaces of orders, and geometric group theory
