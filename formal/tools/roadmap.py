@@ -168,7 +168,8 @@ TOPIC = {
 NAME = {"12Jxx": "TopologicalFieldsAndValuations", "13Exx": "ChainConditionsInCommutativeRings",
         "16Txx": "HopfAlgebrasAndQuantumGroups",
         "30Fxx": "RiemannSurfaceTheory",
-        "46Fxx": "DistributionsAndGeneralizedFunctions"}
+        "46Fxx": "DistributionsAndGeneralizedFunctions",
+        "60Jxx": "MarkovChainsAndMarkovProcesses"}
 
 SUPPLIERS = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 SUPPLIED = ("same", "general", "definition")
