@@ -418,9 +418,9 @@ take $a=Y$, because $B_Y=A_Y$. But for $\mathfrak{p}=(X,Y)$ the ring $\kappa(\ma
 
 1. Let $A=k[X,Y,Z]/(XZ,YZ)$, and let $x,y,z$ be the classes of the variables. The minimal prime ideals of $A$ are $(z)$ and $(x,y)$, with
    $A/(z)\cong k[X,Y]$ and $A/(x,y)\cong k[Z]$. So $\dim A=2$. The chains
-$$
-  (z)\subsetneq(x,z)\subsetneq(x,y,z)\quad\text{and}\quad(x,y)\subsetneq(x,y,z-1)
-$$
+   $$
+   (z)\subsetneq(x,z)\subsetneq(x,y,z)\quad\text{and}\quad(x,y)\subsetneq(x,y,z-1)
+   $$
    are both maximal. The maximal ideal $\mathfrak{m}=(x,y,z-1)$ has height $1$, so $\dim A_{\mathfrak{m}}<\dim A$, and $\dim A_z=1$. So in
    {prf:ref}`thm-dimension-and-transcendence-degree`(2), {prf:ref}`cor-height-in-finitely-generated-domains`(3), and
    {prf:ref}`prop-dimension-of-localisations`(1) it is necessary to assume that $A$ is an integral domain.

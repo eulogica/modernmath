@@ -282,9 +282,9 @@ closure of $A$ in $L$.
 
 1. There is an element $\theta\in B$ with $L=K(\theta)$. Let $\theta_1,\dots,\theta_n$ be the roots of the minimal polynomial of $\theta$ over
    $K$ in a splitting field, and let $d=\prod_{i<j}(\theta_i-\theta_j)^2$. Then $d$ is a nonzero element of $A$, and
-$$
-dB\subseteq A[\theta]=A+A\theta+\dots+A\theta^{n-1}.
-$$
+   $$
+   dB\subseteq A[\theta]=A+A\theta+\dots+A\theta^{n-1}.
+   $$
 1. If $A$ is Noetherian, then $B$ is a finitely generated $A$-module and a Noetherian normal domain.
 :::
 

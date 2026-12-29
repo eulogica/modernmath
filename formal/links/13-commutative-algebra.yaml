@@ -2998,3 +2998,118 @@ ex:quadratic-cone:
       closed domain is integrally closed. The ring of the polynomials with monomials of even degree in U and V is such an
       algebra.
     checked: 2026-12-29
+
+lem:numerical-polynomials:
+  - decl: [Polynomial.eq_of_forall_ge_intCast_eval_eq, Polynomial.eq_of_eval_intCast_of_forall_natCast]
+    source: tauceti
+    match: related
+    note: >-
+      The uniqueness that is used with this lemma: two polynomials that have the same values at all
+      sufficiently large integers are equal. The equivalences of part (1) were not found.
+    checked: 2026-12-29
+  - decl: [fwdDiff_choose, shift_eq_sum_fwdDiff_iter]
+    match: related
+    note: >-
+      The formula for the difference of a binomial coefficient, for natural numbers, and the formula
+      that expresses the values of a function by its iterated differences.
+    checked: 2026-12-29
+
+def:dimension-of-a-module:
+  - decl: [Module.supportDim, Module.supportDim_eq_ringKrullDim_quotient_annihilator]
+    match: definition
+    note: >-
+      Mathlib defines the dimension of a module as the Krull dimension of its support. By the second
+      declaration this is the dimension of A/Ann(M) if M is finitely generated.
+    checked: 2026-12-29
+
+prop:dimension-of-modules:
+  - decl: [Module.supportDim_eq_ringKrullDim_quotient_annihilator, Module.supportDim_le_of_injective,
+      Module.supportDim_le_of_surjective]
+    match: partial
+    note: >-
+      The first sentence of part (1), and the inequalities dim M' ≤ dim M and dim M'' ≤ dim M of
+      part (2).
+    checked: 2026-12-29
+
+def:hilbert-function:
+  - decl: TauCeti.GradedModule.hilbertSerre
+    source: tauceti
+    match: related
+    note: >-
+      There is no separate definition of the Hilbert function. The first claim of this theorem is that
+      the components of a finitely generated graded module over a polynomial ring in finitely many
+      variables over an Artinian ring have finite length, and that they are zero in small degrees. Its
+      series starts at a degree below which all components are zero.
+    checked: 2026-12-29
+
+prop:hilbert-functions-and-exact-sequences:
+  - decl: [TauCeti.GradedAlgebra.mk_finrank_quotientPiece_span_singleton,
+      TauCeti.GradedAlgebra.finrank_quotientPiece_span_singleton_add]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of part (3) for M = S, for a graded algebra over a field all of whose components
+      have finite dimension.
+    checked: 2026-12-29
+
+thm:hilbert-serre:
+  - decl: [TauCeti.GradedModule.hilbertSerre, TauCeti.GradedModule.hilbertSerre_of_adjoin_eq_top,
+      TauCeti.GradedModule.exists_hilbertSeries_mul_one_sub_X_pow]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which the generators of the algebra have degree 1, so that the denominator is
+      (1 − t)^r. The third declaration has no hypothesis on the ring of coefficients, with the
+      convention that components of infinite length count as 0.
+    checked: 2026-12-29
+
+lem:graded-prime-filtration:
+  - decl: IsNoetherianRing.exists_relSeries_isQuotientEquivQuotientPrime
+    match: related
+    note: >-
+      The corresponding filtration for finitely generated modules over a Noetherian ring, without a
+      grading.
+    checked: 2026-12-29
+
+thm:hilbert-polynomial:
+  - decl: [TauCeti.GradedModule.hilbertSerre, TauCeti.GradedModule.hilbertSerre_field,
+      TauCeti.GradedModule.exists_int_eval_of_eventually_eval_length]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence of the polynomial, for modules over a polynomial ring in e variables, with a degree
+      smaller than e, and the fact that it has integral values at all integers. The degree and the
+      leading coefficient in terms of the dimension of the module were not found.
+    checked: 2026-12-29
+  - decl: [Polynomial.existsUnique_hilbertPoly, Polynomial.natDegree_hilbertPoly_of_ne_zero,
+      Polynomial.coeff_mul_invOneSubPow_eq_hilbertPoly_eval]
+    match: related
+    note: >-
+      The step from the series to the polynomial: the coefficients of p/(1 − t)^d are the values of a
+      unique polynomial for all n greater than the degree of p, and the degree of this polynomial is
+      d − 1 minus the multiplicity of the root 1 of p, unless the polynomial is zero.
+    checked: 2026-12-29
+
+prop:hilbert-series-of-complete-intersections:
+  - decl: [TauCeti.GradedAlgebra.mk_finrank_mul_prod_one_sub_X_pow,
+      TauCeti.GradedAlgebra.mk_finrank_quotientPiece_of_isWeaklyRegular]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the series of part (1), for the ranks of the components over a nonzero
+      ring of coefficients in place of the lengths. The second one gives the factor ∏(1 − t^{a_i}) of
+      part (3) for a weakly regular sequence of homogeneous elements in a graded algebra over a field
+      with components of finite dimension. The dimension and the degree in part (3) were not found.
+    checked: 2026-12-29
+
+prop:hilbert-function-and-initial-ideal:
+  - decl: [MonomialOrder.finrank_map_weightedHomogeneousSubmodule_span_leadingTerm,
+      MonomialOrder.finrank_map_weightedHomogeneousSubmodule,
+      MonomialOrder.IsGroebnerBasis.basisMapWeightedHomogeneousSubmodule]
+    source: tauceti
+    match: partial
+    note: >-
+      The statement for monomial orders that are well-orderings, and for arbitrary weights of the
+      variables. On this page a monomial order need not be a well-ordering. The third declaration is
+      the basis of monomials.
+    checked: 2026-12-29
