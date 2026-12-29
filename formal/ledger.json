@@ -112003,6 +112003,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearIsometry.normDet_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:properties-of-jacobians"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearIsometry.norm_compContinuousMultilinearMap",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
@@ -115162,6 +115175,60 @@
   "line": 873,
   "labels": [
    "prop:matrices-of-sesquilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.normDet",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "def:coarea-factor",
+   "def:jacobian-of-a-lipschitz-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.normDet_comp_of_finrank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "prop:properties-of-jacobians"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.normDet_eq_abs_det",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 390,
+  "labels": [
+   "prop:properties-of-jacobians"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.normDet_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "def:coarea-factor",
+   "def:jacobian-of-a-lipschitz-map"
   ],
   "sha256": null,
   "group": 2,
@@ -139965,6 +140032,7 @@
   "kind": "theorem",
   "line": 267,
   "labels": [
+   "thm:divergence-theorem",
    "thm:divergence-theorem-on-boxes"
   ],
   "sha256": null,
@@ -141295,6 +141363,7 @@
   "line": 1186,
   "labels": [
    "lem:measure-differentiable-image",
+   "thm:area-formula",
    "thm:change-of-variables"
   ],
   "sha256": null,
@@ -261504,6 +261573,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AbsolutelyContinuousOnInterval.eVariationOn_eq_lintegral_enorm_deriv",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/MetricDerivative/Variation.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "cor:length-of-lipschitz-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.signedArea_eq_jordanSign_mul_volume_real",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Green/Examples/CurveArea/Jordan.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:green-theorem-in-the-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AbsolutelyContinuousOnInterval.tendsto_intervalIntegral_deriv_smul_of_tendstoUniformlyOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Contour/Curve/UniformApproximation.lean",
@@ -266892,6 +266987,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.continuous_normDet",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "prop:properties-of-jacobians"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.continuous_normDet_adjoint",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:properties-of-coarea-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMap.continuous_quadraticEnergy",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
@@ -267962,6 +268083,71 @@
   "line": 140,
   "labels": [
    "thm:universal-property-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.normDet_adjoint_eq_norm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:properties-of-coarea-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.normDet_adjoint_le_norm_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 477,
+  "labels": [
+   "prop:properties-of-coarea-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.normDet_graphL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "cor:area-of-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.normDet_le_norm_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "prop:properties-of-jacobians"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.normDet_normalGraphL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:properties-of-jacobians"
   ],
   "sha256": null,
   "group": 2,
@@ -269111,6 +269297,32 @@
   "line": 36,
   "labels": [
    "thm:alternatization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousOn.eVariationOn_eq_euclideanHausdorffMeasure_image",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/EMetricSpace/CurveLength.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "cor:length-of-lipschitz-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousOn.eVariationOn_eq_lintegral_encard",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/EMetricSpace/CurveLength.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "cor:length-of-lipschitz-curves"
   ],
   "sha256": null,
   "group": 2,
@@ -277269,6 +277481,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.lintegral_euclideanHausdorffMeasure_inter_preimage_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Linear.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "prop:coarea-formula-for-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.lintegral_setLIntegral_preimage_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Linear.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:coarea-formula-for-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.mem_isometryGroup_iff",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/SesquilinearForm/IsometryGroup.lean",
@@ -277328,6 +277566,71 @@
   "line": 134,
   "labels": [
    "prop:volume-forms-and-gram-determinants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.normDet_adjoint",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:properties-of-coarea-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.normDet_adjoint_eq_normDet_comp_subtype",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:properties-of-coarea-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.normDet_adjoint_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:properties-of-coarea-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.normDet_eq_norm_apply_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:properties-of-jacobians"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.normDet_le_pow_finrank_of_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 507,
+  "labels": [
+   "prop:properties-of-jacobians"
   ],
   "sha256": null,
   "group": 2,
@@ -277765,6 +278068,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LipschitzOnWith.ae_euclideanHausdorffMeasure_inter_preimage_lt_top",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Eilenberg.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "cor:almost-every-level-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LipschitzOnWith.euclideanHausdorffMeasure_image_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Haar/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "lem:images-of-lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LipschitzOnWith.exists_measurable_hausdorffMeasure_inter_preimage_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Eilenberg.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "lem:eilenberg-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LipschitzOnWith.lintegral_hausdorffMeasure_inter_preimage_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Eilenberg.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "lem:eilenberg-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LipschitzWith.aemeasurable_tsum_fiber",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Multiplicity.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "lem:images-of-lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LipschitzWith.exists_linear_approximation_cover",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "lem:linearisation-of-lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LipschitzWith.integral_image_eq_integral_normDet_fderiv_smul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "thm:change-of-variables-area-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LipschitzWith.isLipschitzDomainWith_normalEpigraph",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean",
@@ -277778,13 +278172,67 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LipschitzWith.lintegral_image_eq_lintegral_normDet_fderiv_mul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "thm:change-of-variables-area-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LipschitzWith.lintegral_normDet_fderiv_eq_euclideanHausdorffMeasure_image",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean",
   "kind": "theorem",
   "line": 288,
   "labels": [
-   "cor:hausdorff-measure-of-linear-images"
+   "cor:area-of-graphs",
+   "cor:hausdorff-measure-of-linear-images",
+   "thm:area-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LipschitzWith.lintegral_normDet_fderiv_eq_lintegral_encard",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Multiplicity.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:area-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LipschitzWith.lintegral_normDet_fderiv_mul_eq_lintegral_tsum",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Multiplicity.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "thm:change-of-variables-area-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LipschitzWith.lintegral_normalGraphEmbedding_image_eq_lintegral_sqrt_one_add_norm_fderiv_sq_mul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Graph.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "prop:integrals-over-level-surfaces"
   ],
   "sha256": null,
   "group": 2,
@@ -277804,6 +278252,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LocallyLipschitzOn.ae_euclideanHausdorffMeasure_inter_preimage_eq_zero_of_volume_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Measurability.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "lem:measurability-of-level-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LocallyLipschitzOn.ae_euclideanHausdorffMeasure_sdiff_setOf_regular_inter_preimage_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 419,
+  "labels": [
+   "cor:almost-every-level-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LocallyLipschitzOn.ae_integrableOn_fiber",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Bochner.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:integration-over-level-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LocallyLipschitzOn.ae_nullMeasurableSet_restrict_preimage",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Measurability.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "lem:measurability-of-level-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LocallyLipschitzOn.aemeasurable_euclideanHausdorffMeasure_inter_preimage",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Measurability.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "lem:measurability-of-level-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LocallyLipschitzOn.hasWeakFDerivOn_fderiv",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Lipschitz.lean",
@@ -277811,6 +278324,45 @@
   "line": 139,
   "labels": [
    "thm:pointwise-and-weak-gradient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LocallyLipschitzOn.integral_normDet_adjoint_fderiv_smul_eq_integral_setIntegral_fiber",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Bochner.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:integration-over-level-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LocallyLipschitzOn.lintegral_euclideanHausdorffMeasure_inter_preimage_eq_lintegral_normDet_adjoint_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 577,
+  "labels": [
+   "thm:coarea-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LocallyLipschitzOn.lintegral_normDet_adjoint_fderiv_mul_eq_lintegral_setLIntegral_fiber",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 565,
+  "labels": [
+   "thm:integration-over-level-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -280941,6 +281493,32 @@
   "line": 404,
   "labels": [
    "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.lintegral_euclideanHausdorffMeasure_inter_preimage_eq_lintegral_normDet_adjoint_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Basic.lean",
+  "kind": "theorem",
+  "line": 444,
+  "labels": [
+   "lem:coarea-formula-at-regular-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.volume_preimage_inter_setOf_fderiv_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Coarea/Integral.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "cor:layers-of-lipschitz-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -286643,6 +287221,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Set.IsLipschitzChart.ae_mem_reducedBoundary_and_outerNormal_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoundedVariation/LipschitzDomain/OuterNormal.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "prop:unit-normal-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Set.IsLipschitzChart.exists_ball_subset_inter_ball",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean",
@@ -286936,6 +287527,19 @@
   "line": 497,
   "labels": [
    "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.setIntegral_trace_fderiv_eq_setIntegral_inner_outerNormal",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoundedVariation/LipschitzDomain/OuterNormal.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:divergence-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -299937,6 +300541,19 @@
   "line": 47,
   "labels": [
    "prop:homogeneous-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Green.green_ac_jordan",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Green/Jordan.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:green-theorem-in-the-plane"
   ],
   "sha256": null,
   "group": 2,
@@ -322009,6 +322626,46 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.euclideanHausdorffMeasure_image_eq_zero_of_normDet_fderiv_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "cor:hausdorff-measure-of-linear-images",
+   "lem:critical-points-of-lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.euclideanHausdorffMeasure_normalGraphEmbedding_image_eq_lintegral_sqrt_one_add_norm_fderiv_sq",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Graph.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "cor:area-of-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.euclideanHausdorffMeasure_sphere",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Euclidean/Volume/Sphere.lean",
+  "kind": "theorem",
+  "line": 458,
+  "labels": [
+   "cor:surface-measure-is-hausdorff-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eventually_gt_of_deriv_deriv_neg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
@@ -325152,6 +325809,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integrableOn_image_iff_integrableOn_normDet_fderiv_smul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Integral.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:surface-integrals-in-charts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.integrable_besselKernel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
@@ -325198,6 +325868,19 @@
   "line": 122,
   "labels": [
    "thm:hilbert-schmidt-integral-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integralTopForm_mextDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/Stokes.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:stokes-theorem-for-surfaces"
   ],
   "sha256": null,
   "group": 2,
@@ -325295,6 +325978,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integral_image_eq_integral_normDet_fderiv_smul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Integral.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:surface-integrals-in-charts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.integral_inv_eq_integral_modularCharacter_smul",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
@@ -325367,6 +326063,19 @@
   "line": 189,
   "labels": [
    "thm:modular-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integral_oneForm_of_isCompact",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/DifferentialForm/Stokes/Jordan.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:green-theorem-in-the-plane"
   ],
   "sha256": null,
   "group": 2,
@@ -327686,6 +328395,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.lintegral_image_eq_lintegral_normDet_fderiv_mul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Integral.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:surface-integrals-in-charts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lintegral_normDet_fderiv_mul_eq_lintegral_tsum_of_injective_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Multiplicity.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "lem:area-formula-at-regular-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lintegral_normalGraphEmbedding_image_eq_lintegral_sqrt_one_add_norm_fderiv_sq_mul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Graph.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:integrals-over-level-surfaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.locallyFinite_smul_dirichletDomain",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
@@ -329652,6 +330400,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.outerNormal_eq_of_hasGradientAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoundedVariation/LipschitzDomain/OuterNormal.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:unit-normal-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.padicTwoSquareClassRep",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean",
@@ -330839,6 +331600,19 @@
   "line": 166,
   "labels": [
    "prop:potential-sphere-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.setIntegral_ball_trace_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/DivergenceTheorem/Ball.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "thm:divergence-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -332174,6 +332948,19 @@
   "line": 288,
   "labels": [
    "thm:rieffel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.toSphere_volume_eq_comap_euclideanHausdorffMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Euclidean/Volume/Sphere.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "cor:surface-measure-is-hausdorff-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -338472,19 +339259,6 @@
   "labels": [
    "def:unconditional-basis",
    "ex:schauder-bases"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "euclideanHausdorffMeasure_image_eq_zero_of_normDet_fderiv_eq_zero",
-  "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
-  "labels": [
-   "cor:hausdorff-measure-of-linear-images"
   ],
   "sha256": null,
   "group": 2,

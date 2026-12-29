@@ -10,7 +10,7 @@ Lipschitz function is also its weak gradient ({prf:ref}`thm-pointwise-and-weak-g
 functions of the Sobolev spaces $W^{1,p}$ with $p>n$ ({prf:ref}`thm-differentiability-of-sobolev-functions`).
 
 The proof of the first theorem has three steps: directional derivatives exist almost everywhere
-({prf:ref}`lem-directional-derivatives-of-lipschitz-functions`), they are linear in the direction
+({prf:ref}`lem-directional-derivatives-of-lipschitz-functions`), they depend linearly on the direction
 ({prf:ref}`lem-linearity-of-directional-derivatives`), and a dense set of directions is sufficient
 ({prf:ref}`lem-differentiability-from-dense-directions`). The page also contains Lipschitz maps on arbitrary subsets of $\mathbb{R}^n$
 ({prf:ref}`cor-lipschitz-maps-on-subsets`), the derivative on level sets ({prf:ref}`cor-derivatives-on-level-sets`), the points where the

@@ -112,7 +112,7 @@ Let $A$ be a metric space, let $s\geq0$ and $K\geq0$ be real numbers, and let $f
 
 :::{prf:proof}
 (1) If $K=0$, then $f$ has at most one value $y_0$, and we take $g=\infty\cdot1_{\{y_0\}}$, or $g=0$ if $A$ is empty. If $K>0$ and $\sigma_{s+m}(A)=\infty$, we take $g=\infty$. Now let $K>0$ and $\sigma_{s+m}(A)<\infty$. For every integer
-$j\geq1$ there is a sequence of nonempty sets $S_{j,i}$ of diameter at most $1/j$ that cover $A$ and satisfy
+$j\geq1$ there are countably many nonempty sets $S_{j,i}$ of diameter at most $1/j$ that cover $A$ and satisfy
 
 $$
 2^{-(s+m)}\omega_{s+m}\sum_i(\operatorname{diam}S_{j,i})^{s+m}\leq\sigma_{s+m}(A)+\frac1j .

@@ -375,7 +375,7 @@ the multiple of {prf:ref}`def-normalised-hausdorff-measure` normalised Hausdorff
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, to the file `Mathlib/Geometry/Euclidean/Volume/Measure.lean` (by Weiyi Wang), and
-to Tau Ceti, to the files `Steiner/Basic.lean` and `Isodiametric.lean` in the directory
-`TauCeti/MeasureTheory/Measure/Lebesgue` and `TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean` (by the Tau Ceti
-contributors). Tau Ceti derives the isodiametric inequality and its case of equality from the Brunn–Minkowski inequality.
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the files are `Mathlib/Geometry/Euclidean/Volume/Measure.lean`
+and `Mathlib/Analysis/InnerProductSpace/NormDet.lean` (by Weiyi Wang). In Tau Ceti (by the Tau Ceti contributors) the Steiner symmetrisation and the isodiametric
+inequality are in the files `Steiner/Basic.lean` and `Isodiametric.lean` of the directory `TauCeti/MeasureTheory/Measure/Lebesgue`, and the images
+of linear maps are cases of the area formula, in `TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean`. Tau Ceti derives the isodiametric inequality and its case of equality from the Brunn–Minkowski inequality.

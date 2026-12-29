@@ -124,7 +124,7 @@ $|g|$ and then to the positive and negative parts of the real part and of the im
 (2) This follows from $D\varphi(u)=D\psi(\chi(u))\circ D\chi(u)$ and Proposition~\ref{prop:properties-of-jacobians}(1).
 
 (3) By Theorem~\ref{thm:second-countable-lindelof} countably many of the open sets $V$ of the charts $\varphi\colon W\to V$ of $M$ cover $M$. So $M$ is the union of countably many sets $M\cap V=\varphi(W^+)$, which are Borel sets by (1). Every point of $M$ has a neighbourhood in $M$ of the form $\varphi(C)$ with a compact set $C\subseteq W^+$. By (1) the measure of $\varphi(C)$ is the integral of the continuous function $J\varphi$ over $C$, which is finite. A compact subset of $M$ is covered by finitely
-many of these neighbourhoods. By Lemma~\ref{lem:changes-of-charts}(4) the set $\partial M$ is covered by the countably many sets $\varphi(\{u\in W:u_k=0\})$, where $\varphi$ is one of the boundary charts that we have chosen, and by (1) their measure is $0$. If $U$ meets $M$, then there is a chart $\varphi$ of $M$ such that the set
+many of these neighbourhoods. By Lemma~\ref{lem:changes-of-charts}(3) the set $\partial M$ is covered by the countably many sets $\varphi(\{u\in W:u_k=0\})$, where $\varphi$ is one of the boundary charts that we have chosen, and by (1) their measure is $0$. If $U$ meets $M$, then there is a chart $\varphi$ of $M$ such that the set
 $\{u\in W^+:\varphi(u)\in U\}$ is not empty. This set is open in $W^+$, so it has positive Lebesgue measure. The measure of its image is positive by (1), because $J\varphi>0$.
 \end{proof}
 
@@ -376,6 +376,7 @@ A person who walks along $\partial M$ in the direction $\tau$, with the head in 
 
 \begin{theorem}[Stokes' theorem for surfaces in space]\label{thm:stokes-theorem-for-surfaces}
 \uses{def:unit-normal-field-and-flux, prop:orientation-of-the-boundary, def:normalised-hausdorff-measure}
+\origin{\cite[p.~320, question~8 of the examination paper of February 1854]{Stokes1905}}
 \source{\cite[Theorem~10.50]{Rudin1976}; \cite[Theorem~16.34]{Lee2013} (on Riemannian manifolds); \cite[Chapter~IV, \S~12, p.~121]{Kellogg1929}}
 Let $M\subseteq\mathbb{R}^3$ be a compact surface of dimension $2$ and class $C^2$ with a unit normal field $\nu$, and let $\tau$ be the positive unit tangent field of $\partial M$. Let $F=(F_1,F_2,F_3)$ be a vector field of class $C^1$ on an open set that contains $M$, and let
 \[
@@ -507,7 +508,7 @@ In his memoir of 1813 on the attraction of ellipsoids Gauss considered integrals
 opposite sign, he found the values $0$, $-2\pi$, and $-4\pi$ if the point lies outside the body, on its surface, or in its interior \cite[Articles~3--6, pp.~6--8]{Gauss1813}. Kellogg reports that Lagrange had reduced triple integrals to double integrals in a paper of 1760--61 on the propagation of sound \cite[p.~38]{Kellogg1929}. Green's essay of 1828 contains the second identity of
 Corollary~\ref{cor:green-identities} for functions on a solid body. The proof is an integration by parts in the direction of each coordinate axis, and it goes through the first identity \cite[Article~3, pp.~23--25]{Green1828}.
 
-According to Kellogg, the theorem on the curl was in the examination paper of Stokes for the Smith's Prize, which was printed in the Cambridge University Calendar of 1854 \cite[p.~73]{Kellogg1929}. Kellogg's book of 1929 contains proofs of the divergence theorem for bodies whose surface consists of finitely many smooth pieces and of Stokes' theorem for surfaces of this kind
+The proof of the theorem on the curl was a question in the examination paper that Stokes set for the Smith's Prize in February 1854 \cite[p.~320]{Stokes1905}. A note of the editor on the same page says that Maxwell traced the theorem to this paper, and that Lord Kelvin had stated it in a letter of 1850. Kellogg's book of 1929 contains proofs of the divergence theorem for bodies whose surface consists of finitely many smooth pieces and of Stokes' theorem for surfaces of this kind
 \cite[Chapter~IV, pp.~85--121]{Kellogg1929}. Rudin deduces the theorems of Green and Stokes and the divergence theorem from the general theorem of Stokes for differential forms on chains \cite[Theorems~10.45, 10.50, and~10.51]{Rudin1976}, and Lee deduces them from the theorem of Stokes on manifolds with boundary \cite[Theorems~16.17, 16.32, and~16.34]{Lee2013}.
 
 The proof of the divergence theorem on this page uses the trace theorem for Sobolev functions. Maggi proves the theorem for boundaries of class $C^1$ with a partition of unity and with Lipschitz functions that increase from $0$ to $1$ in a thin layer around the boundary, and he notes that the argument also works for Lipschitz boundaries. Then he extends the theorem to open sets whose

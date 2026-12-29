@@ -131,7 +131,7 @@ $|g|$ and then to the positive and negative parts of the real part and of the im
 (2) This follows from $D\varphi(u)=D\psi(\chi(u))\circ D\chi(u)$ and {prf:ref}`prop-properties-of-jacobians`(1).
 
 (3) By {prf:ref}`thm-second-countable-lindelof` countably many of the open sets $V$ of the charts $\varphi\colon W\to V$ of $M$ cover $M$. So $M$ is the union of countably many sets $M\cap V=\varphi(W^+)$, which are Borel sets by (1). Every point of $M$ has a neighbourhood in $M$ of the form $\varphi(C)$ with a compact set $C\subseteq W^+$. By (1) the measure of $\varphi(C)$ is the integral of the continuous function $J\varphi$ over $C$, which is finite. A compact subset of $M$ is covered by finitely
-many of these neighbourhoods. By {prf:ref}`lem-changes-of-charts`(4) the set $\partial M$ is covered by the countably many sets $\varphi(\{u\in W:u_k=0\})$, where $\varphi$ is one of the boundary charts that we have chosen, and by (1) their measure is $0$. If $U$ meets $M$, then there is a chart $\varphi$ of $M$ such that the set
+many of these neighbourhoods. By {prf:ref}`lem-changes-of-charts`(3) the set $\partial M$ is covered by the countably many sets $\varphi(\{u\in W:u_k=0\})$, where $\varphi$ is one of the boundary charts that we have chosen, and by (1) their measure is $0$. If $U$ meets $M$, then there is a chart $\varphi$ of $M$ such that the set
 $\{u\in W^+:\varphi(u)\in U\}$ is not empty. This set is open in $W^+$, so it has positive Lebesgue measure. The measure of its image is positive by (1), because $J\varphi>0$.
 :::
 
@@ -572,9 +572,10 @@ functions on a solid body. The proof is an integration by parts in the direction
 coordinate axis, and it goes through the first identity (Article 3, pp. 23–25 of
 {cite}`Green1828`).
 
-According to Kellogg, the theorem on the curl was in the examination paper of Stokes for the
-Smith's Prize, which was printed in the Cambridge University Calendar of 1854 (p. 73 of
-{cite}`Kellogg1929`). Kellogg's book of 1929 contains proofs of the divergence theorem for bodies
+The proof of the theorem on the curl was a question in the examination paper that Stokes set for
+the Smith's Prize in February 1854 (p. 320 of {cite}`Stokes1905`). A note of the editor on the
+same page says that Maxwell traced the theorem to this paper, and that Lord Kelvin had stated it
+in a letter of 1850. Kellogg's book of 1929 contains proofs of the divergence theorem for bodies
 whose surface consists of finitely many smooth pieces and of Stokes' theorem for surfaces of this
 kind (Chapter IV, pp. 85–121 of {cite}`Kellogg1929`). Rudin deduces the theorems of Green and
 Stokes and the divergence theorem from the general theorem of Stokes for differential forms on

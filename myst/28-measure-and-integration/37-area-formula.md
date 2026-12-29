@@ -458,7 +458,7 @@ measure (Theorem 8.7 of {cite}`Maggi2012`).
 Fremlin proves the formula for injective maps on measurable sets that have a derivative relative
 to the set at every point, and he computes with it the normalised Hausdorff measure of a sphere
 (265E–265G of {cite}`Fremlin2003`). Federer also has a formula for maps on rectifiable sets
-(3.2.20 of {cite}`Federer1969`), which are not on this page.
+(3.2.20 of {cite}`Federer1969`). Such sets are not treated on this page.
 
 % formalisation-note
 

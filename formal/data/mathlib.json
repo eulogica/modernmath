@@ -68723,6 +68723,14 @@
    "start": 247,
    "kind": "def"
   },
+  "LinearIsometry.normDet_eq_one": {
+   "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.NormDet",
+   "line": 214,
+   "end": 218,
+   "start": 210,
+   "kind": "theorem"
+  },
   "LinearIsometry.norm_compContinuousMultilinearMap": {
    "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
    "module": "Mathlib.Analysis.Normed.Module.Multilinear.Basic",
@@ -70669,6 +70677,38 @@
    "line": 873,
    "end": 875,
    "start": 873,
+   "kind": "theorem"
+  },
+  "LinearMap.normDet": {
+   "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.NormDet",
+   "line": 70,
+   "end": 74,
+   "start": 61,
+   "kind": "def"
+  },
+  "LinearMap.normDet_comp_of_finrank_eq": {
+   "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.NormDet",
+   "line": 349,
+   "end": 363,
+   "start": 349,
+   "kind": "theorem"
+  },
+  "LinearMap.normDet_eq_abs_det": {
+   "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.NormDet",
+   "line": 390,
+   "end": 391,
+   "start": 390,
+   "kind": "theorem"
+  },
+  "LinearMap.normDet_sq": {
+   "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.NormDet",
+   "line": 295,
+   "end": 298,
+   "start": 291,
    "kind": "theorem"
   },
   "LinearMap.norm_map_iff_inner_map_map": {
