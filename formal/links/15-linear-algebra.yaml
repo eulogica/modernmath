@@ -5708,3 +5708,141 @@ prop:nonnegative-off-the-diagonal:
       of exp(tC) are positive for t > 0 if every index leads to every other one. The statements on
       the eigenvalues are not among the declarations.
     checked: 2026-12-29
+
+# 36-singular-value-decomposition
+
+thm:singular-value-decomposition:
+  - decl: [Matrix.exists_unitary_mul_diagonal_mul_unitary,
+      Matrix.singularValues_toEuclideanLin_of_unitary_mul_diagonal_mul_unitary]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (1) and (2) for square matrices over ℝ or ℂ, so (3) is included for these.
+      For matrices with different numbers of rows and columns the classification by singular values is
+      the declaration of Theorem~\ref{thm:uniqueness-of-singular-vectors}.
+    checked: 2026-12-29
+
+prop:singular-vectors-and-norms:
+  - decl: [LinearMap.singularValues_adjoint, LinearMap.norm_toContinuousLinearMap_eq_singularValues_zero,
+      Matrix.frobenius_norm_sq_eq_sum_sq_singularValues, Matrix.norm_det_eq_prod_singularValues]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the statement on the singular values of the adjoint in (2), the two
+      equations in (3), and the determinant in (4). The bases in (1) and the inverse in (4) are not
+      among them.
+    checked: 2026-12-29
+
+thm:uniqueness-of-singular-vectors:
+  - decl: Matrix.exists_unitary_mul_mul_unitary_iff_singularValues_eq
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for matrices of any shape over ℝ or ℂ.
+    checked: 2026-12-29
+
+prop:hermitian-dilation:
+  - decl: [LinearMap.hermitianDilation, LinearMap.hasEigenvalue_hermitianDilation_iff,
+      LinearMap.finrank_eigenspace_hermitianDilation_eq_adjoint_comp_self,
+      LinearMap.hermitianDilation_toLp_rightSingularBasis_leftSingularVector]
+    source: tauceti
+    match: partial
+    note: >-
+      The dilation is defined as an operator on E × F for a linear map A : E → F. The declarations
+      determine its eigenvalues μ ≠ 0 with their multiplicity, which is the dimension of the
+      eigenspace of A*A for μ², and the eigenvectors made of singular vectors. The ordered list of
+      the eigenvalues is not among them.
+    checked: 2026-12-29
+
+thm:von-neumann-trace-inequality:
+  - decl: [LinearMap.sum_antitone_mul_re_inner_le_sum_mul_singularValues,
+      LinearMap.IsSymmetric.re_trace_comp_le_sum_eigenvalues_mul_eigenvalues]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says ∑ wᵢ Re⟨uᵢ, Bvᵢ⟩ ≤ ∑ wᵢ sᵢ(B) for orthonormal families (uᵢ) and (vᵢ)
+      and decreasing weights wᵢ ≥ 0. This is the inequality for the real part of the trace, with the
+      singular value decomposition of one factor written out. The second one is the inequality
+      Re tr(TS) ≤ ∑ λᵢ(T)λᵢ(S) for symmetric operators. The case of equality is not among them.
+    checked: 2026-12-29
+
+def:unitarily-invariant-norm:
+  - decl: [TauCeti.UnitarilyInvariantSeminorm, Seminorm.IsSymmetricGauge]
+    source: tauceti
+    match: definition
+    note: >-
+      The declarations are for seminorms, on the linear maps between two inner product spaces over ℝ
+      or ℂ, and on ℝⁿ. Norms are the seminorms N for which N(A) = 0 only for A = 0.
+    checked: 2026-12-29
+
+thm:unitarily-invariant-norms:
+  - decl: [TauCeti.UnitarilyInvariantSeminorm.map_eq_gauge_singularValues,
+      TauCeti.UnitarilyInvariantSeminorm.ofIsSymmetricGauge,
+      TauCeti.UnitarilyInvariantSeminorm.ofIsSymmetricGauge_gauge,
+      TauCeti.UnitarilyInvariantSeminorm.gauge_ofIsSymmetricGauge,
+      TauCeti.UnitarilyInvariantSeminorm.map_le_of_kyFanSum_le,
+      TauCeti.UnitarilyInvariantSeminorm.map_comp_le_left,
+      TauCeti.UnitarilyInvariantSeminorm.map_comp_le_right]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four declarations are the bijection in (1), for seminorms. The fifth one is the main
+      direction of (2), and the last two are (3) for each factor. The other direction of (2) is clear,
+      since the Ky Fan norms are unitarily invariant. That N is a norm if and only if g is one is not
+      stated.
+    checked: 2026-12-29
+
+thm:perturbation-of-singular-values:
+  - decl: [LinearMap.abs_singularValues_sub_singularValues_le,
+      ContinuousLinearMap.singularValue_add_index_le,
+      Matrix.sum_sq_singularValues_toEuclideanLin_sub_le_frobenius_norm_sub_sq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1), where the second one is on approximation numbers. The third
+      one is the last statement of (3), the case of the Frobenius norm. For (2) and for the other
+      norms in (3) no declaration was found.
+    checked: 2026-12-29
+
+thm:best-approximation-by-matrices-of-rank-k:
+  - decl: [Matrix.isLeast_rankApproximation_l2, Matrix.isLeast_rankApproximation_frobenius_sq,
+      Matrix.l2_opNorm_sub_truncSVD, Matrix.rank_truncSVD_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (2). Item (1) for the other unitarily invariant norms and the uniqueness
+      in (3) are not among them.
+    checked: 2026-12-29
+
+thm:orthogonal-procrustes:
+  - decl: [LinearMap.norm_trace_comp_linearIsometryEquiv_le_kyFanSum,
+      LinearMap.exists_linearIsometryEquiv_trace_comp_eq_kyFanSum,
+      ClosedSubgroup.isMinOn_matrixNearestPoint, ClosedSubgroup.matrixNearestPoint_eq_polarUnitary]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations say that the greatest value of |tr(CQ)| for unitary Q is the sum of
+      the singular values of C. With C = B*A this is the main step of (1). The last two say that the
+      unitary polar factor of an invertible matrix A is a nearest unitary matrix in the Frobenius
+      norm, which is a case of (2).
+    checked: 2026-12-29
+
+thm:wedin-singular-subspaces:
+  - decl: Matrix.mul_max_norm_sinThetaMap_singularSubspace_le
+    source: tauceti
+    match: partial
+    note: >-
+      With the roles of A and B exchanged, this is the bound of (1) by ‖A - B‖. The subspaces there
+      belong to the singular values at least a + d of one matrix and to the singular values greater
+      than a of the other one. The bound by the residuals R and R' in (1) and the inequality (2) are
+      not stated in the declaration.
+    checked: 2026-12-29
+
+thm:reduction-to-bidiagonal-form:
+  - decl: Matrix.unitaryGroupOf.exists_reflection_mulVec_eq_single
+    source: tauceti
+    match: related
+    note: >-
+      This is the step of the proof that a reflection maps a given vector to a multiple of a basis
+      vector. For the bidiagonal form itself no declaration was found.
+    checked: 2026-12-29

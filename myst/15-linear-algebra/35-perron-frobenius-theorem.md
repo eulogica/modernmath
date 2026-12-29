@@ -451,8 +451,9 @@ $B(u)$ divided by the sum of its entries is $x(u)$, and the entries of this quot
 :label: ex-perron-frobenius
 
 1. Let $A\in M_n(\mathbb{R})$ be row stochastic ({prf:ref}`def-stochastic-matrix`). Then $Ae=e$, and $r(A)=1$ by
-   {prf:ref}`cor-spectral-radius-and-row-sums`. If $A$ is irreducible, then the column $y>0$ with $y^{\mathsf T}A=y^{\mathsf T}$ and
-   $y^{\mathsf T}e=1$ is the stationary distribution ({prf:ref}`thm-stationary-distributions`). If $A$ is primitive, then
+   {prf:ref}`cor-spectral-radius-and-row-sums`. If $A$ is irreducible, then the stationary distribution of
+   {prf:ref}`thm-stationary-distributions` is $y^{\mathsf T}$ for the column $y>0$ with $y^{\mathsf T}A=y^{\mathsf T}$ and
+   $y^{\mathsf T}e=1$. If $A$ is primitive, then
    $A^k\to ey^{\mathsf T}$, so all rows of $A^k$ converge to the stationary distribution. For $n=2$ let $p,q\in(0,1]$ and
 
    $$
