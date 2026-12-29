@@ -220,6 +220,7 @@ stem	primary	secondary	note
 13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
 13-commutative-algebra/03-integral-extensions	13B21	13B22	integral closure (13B22)
 13-commutative-algebra/09-adic-completion	13B35		adic completion of rings and modules
+13-commutative-algebra/14-localisation-of-modules	13B30	13C99 13A15	modules over commutative rings (13C99); prime ideals of the support (13A15)
 13-commutative-algebra/07-krull-dimension-and-height	13C15		prime chains and the Krull height theorems
 13-commutative-algebra/08-faithfully-flat-modules	13C11		criteria for flatness and faithful flatness
 13-commutative-algebra/11-torsion-and-rank-of-modules	13C12	13G05 13B30	integral domains (13G05); localisation (13B30)
