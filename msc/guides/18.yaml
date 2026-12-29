@@ -442,9 +442,8 @@
   title: Homological algebra in category theory, derived categories and functors
   topics: chain complexes, derived categories and functors, homological dimension, and spectral sequences
   description: >-
-    Homological algebra: chain complexes, the Dold–Kan correspondence, triangulated and
-    derived categories, derived functors, Ext groups, homological dimension, and spectral
-    sequences.
+    Homological algebra: chain complexes, triangulated and derived categories, derived
+    functors, Ext groups, homological dimension, and spectral sequences.
   about:
     - >-
       In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
