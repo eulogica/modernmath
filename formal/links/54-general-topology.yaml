@@ -6765,3 +6765,47 @@ ex:order-topology:
       has an immediate successor and an immediate predecessor, unless it is the greatest or the least
       element, the order topology is discrete.
     checked: 2026-12-23
+
+thm:pettis:
+  - decl: BaireMeasurableSet.inv_mul_mem_nhds_one
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem for a topological group that is assumed to be a Baire
+      space: the set A⁻¹A is a neighbourhood of the identity. By
+      Proposition~\ref{prop:baire-groups} this assumption follows from
+      the existence of the set A, but that step is not part of the
+      declaration. BaireMeasurableSet.mul_inv_mem_nhds_one is the same
+      result for AA⁻¹.
+    checked: 2026-12-29
+
+thm:automatic-continuity:
+  - decl: MeasureTheory.Measure.AddMonoidHom.continuous_of_measurable
+    match: partial
+    note: >-
+      A special case of the first assertion: Borel measurable
+      homomorphisms from a locally compact normed additive group to a
+      real normed space. The more general result is in Tau Ceti.
+    checked: 2026-12-29
+  - decl: [TauCeti.continuous_of_baireMeasurableSet_preimage_monoidHom, TauCeti.continuous_of_measurable_monoidHom]
+    source: tauceti
+    match: partial
+    note: >-
+      The first assertion, for Baire measurable and for Borel
+      homomorphisms. The group G can be any topological group that is a
+      Baire space, and H any separable topological group. The second
+      assertion, that φ is open if its image is not meagre, is not
+      covered.
+    checked: 2026-12-29
+
+thm:semicontinuous-continuous-suprema:
+  - decl: LowerSemicontinuous.exists_boundedContinuous_monotone_iSup_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The conclusion of (2) for functions with values in [0, ∞] on a
+      pseudometric space, which need not be hereditarily Lindelöf. The
+      continuous functions of the increasing sequence are bounded, with
+      values in [0, ∞), and f is their pointwise supremum. Item (1) is
+      not covered.
+    checked: 2026-12-29

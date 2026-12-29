@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
 
+import atlas  # noqa: E402
 import status  # noqa: E402
 sys.path.insert(0, str(ROOT / "formal" / "tools"))
 import formal  # noqa: E402
@@ -68,6 +69,15 @@ class SourcesOfLinks(unittest.TestCase):
         self.assertNotIn("docs", src)
         url = formal.source_url(src, dict(file="Toolkit/A.lean", line=3, start=2, end=5))
         self.assertEqual(url, f"{src['repository']}/blob/{src['commit']}/Toolkit/A.lean#L2-L5")
+
+    def test_the_atlas_does_not_say_that_the_ledger_has_the_toolkit(self):
+        sources = formal.sources()
+        data = {"paperformalizer": dict(declarations={"T.a": dict(file="Toolkit/A.lean", line=3)})}
+        item = atlas.lean_item(dict(source="paperformalizer", match="same"), "T.a", {}, sources, data)
+        self.assertEqual(item[:4], ["T.a", "paperformalizer", "same", 0])
+        self.assertTrue(item[4].endswith("/Toolkit/A.lean#L3-L3"))
+        self.assertEqual(atlas.lean_item(dict(source="tauceti", match="same"), "B", {("tauceti", "B"): 2},
+                                         sources, data), ["B", "tauceti", "same", 2])
 
 
 if __name__ == "__main__":

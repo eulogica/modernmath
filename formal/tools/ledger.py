@@ -70,7 +70,8 @@ def native():
 
 
 def imported():
-    """The Mathlib and Tau Ceti declarations that formal/links/ links to."""
+    """The Mathlib and Tau Ceti declarations that formal/links/ links to. Those of a library
+    that certifies no result (formal.py, COUNTING_SOURCES) are left out."""
     data = formal.data()
     by_decl = {}
     for label, ls in formal.links().items():
@@ -138,7 +139,8 @@ HEAD = """# Ledger of ModernMath's Lean code
 
 This file is written by `formal/tools/ledger.py`; do not edit it by hand. It sorts every
 declaration of Lean code that ModernMath contains or links to by provenance and human
-review (ModernMath copies no code of Mathlib or Tau Ceti: it links to it):
+review (ModernMath copies no code of Mathlib or Tau Ceti: it links to it). Links to a library
+that certifies no result, such as PaperFormalizerToolkit, are not listed:
 
 1. **Not reviewed by a person:** native to ModernMath (the library in
    `formal/lean/ModernMath`), with no current review in `formal/reviews.yaml`.

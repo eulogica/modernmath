@@ -10179,3 +10179,158 @@ thm:k-zero-finite-dimensional:
       The matrix in (2) is multiplicityMatrix there; by the last declaration its
       entries are the ranks a_lk.
     checked: 2026-12-26
+
+prop:positive-operators:
+  - decl: [TauCeti.IsOrderUnitNorm.norm_map_le, TauCeti.IsOrderUnitNorm.continuous_of_monotone, TauCeti.IsOrderUnitNorm.opNorm_eq_norm_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which E and F are AM-spaces with units e and f; more
+      generally, F has the order-unit norm of f and x ≤ ‖x‖e for every x
+      in E. There a linear map T that preserves the order satisfies ‖Tx‖
+      ≤ ‖Te‖ ‖x‖, so it is continuous, and ‖T‖ = ‖Te‖ if ‖e‖ ≤ 1. Other
+      Banach lattices and the equivalence of complete lattice norms were
+      not found.
+    checked: 2026-12-29
+
+lem:additive-extension:
+  - decl: [CompactlySupportedContinuousMap.toRealPositiveLinear, CompactlySupportedContinuousMap.toRealPositiveLinear_apply, CompactlySupportedContinuousMap.eq_toRealPositiveLinear_toReal, CompactlySupportedContinuousMap.toNNRealLinear_inj]
+    match: partial
+    note: >-
+      The case E = C_c(X, ℝ), for any topological space X, and F = ℝ. A
+      map Λ on the functions with values in [0, ∞) extends to the
+      positive functional f ↦ Λ(f⁺) − Λ(f⁻), and by the last declaration
+      a positive functional is determined by its values on these
+      functions. Λ is assumed to be linear over the nonnegative reals;
+      that additivity is enough, which is part of the lemma, is not in
+      these declarations.
+    checked: 2026-12-29
+
+thm:riesz-kantorovich:
+  - decl: [TauCeti.RealRMK.posPart, TauCeti.RealRMK.posPart_apply_of_nonneg, TauCeti.RealRMK.apply_le_posPart_apply, TauCeti.RealRMK.posPart_apply_le_of_le, TauCeti.RealRMK.negPart, TauCeti.RealRMK.posPart_sub_negPart_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The case E = C_c(X, ℝ), for any topological space X, and F = ℝ. For
+      a linear functional T that is bounded above on every order interval
+      [0, f], the declarations give the formula for T⁺, that T⁺ is the
+      least positive functional above T, and T as a difference of two
+      positive functionals. General E and F, the formulas for |T|, S ∨ T,
+      and S ∧ T, and the suprema of increasing nets were not found.
+    checked: 2026-12-29
+
+thm:dual-banach-lattice:
+  - decl: [ProperCone.hyperplane_separation_point, ProperCone.positive]
+    match: partial
+    note: >-
+      The first assertion of item (4). For a point outside a closed
+      convex cone C, in a real locally convex space, there is a
+      continuous functional that is nonnegative on C and negative at the
+      point; here C is the cone E₊ (ProperCone.positive), which is closed
+      because the norm is a lattice norm. The dual as a Banach lattice,
+      the formulas for f⁺ and |f|, and the assertions on the order in the
+      other items were not found.
+    checked: 2026-12-29
+
+def:am-space:
+  - decl: [TauCeti.IsOrderUnit, TauCeti.IsOrderUnitNorm]
+    source: tauceti
+    match: partial
+    note: >-
+      IsOrderUnit u, for u in a real ordered vector space E, is the
+      condition E_u = E. IsOrderUnitNorm u asks that ‖u‖ = 1 and that for
+      every r ≥ 0 the closed ball of radius r around 0 be [−ru, ru]; for
+      a Banach lattice E ≠ {0} this means that E is an AM-space with unit
+      u. AM-spaces without a unit, AL-spaces, weak order units, and
+      quasi-interior points were not found.
+    checked: 2026-12-29
+
+prop:principal-ideals:
+  - decl: [TauCeti.IsArchimedeanOrderUnit.orderUnitSeminorm_le_iff, TauCeti.IsArchimedeanOrderUnit.normedAddCommGroup, TauCeti.IsArchimedeanOrderUnit.isOrderUnitNorm]
+    source: tauceti
+    match: partial
+    note: >-
+      For an Archimedean order unit u of a real ordered vector space,
+      such as u in E_u, the gauge of [−u, u] is a norm, and ‖x‖_u ≤ t if
+      and only if −tu ≤ x ≤ tu, for t ≥ 0. This is the norm of item (1);
+      the last declaration, for u ≠ 0, adds that ‖u‖_u = 1. That it is a
+      complete lattice norm with the AM identity, the inequality ‖x‖ ≤
+      ‖u‖ ‖x‖_u, and items (2) to (4) were not found.
+    checked: 2026-12-29
+
+thm:kakutani-am:
+  - decl: [TauCeti.OrderUnit.stateSpace, TauCeti.IsOrderUnitNorm.isCompact_stateSpace, TauCeti.IsOrderUnitNorm.le_iff_forall_mem_stateSpace, TauCeti.IsOrderUnitNorm.norm_eq_iSup_states, TauCeti.isOrderUnitNorm_continuousMap_one]
+    source: tauceti
+    match: related
+    note: >-
+      Not the theorem, but the set B with which its proof here begins.
+      For a real ordered space whose norm is the order-unit norm of u,
+      such as an AM-space E ≠ {0} with unit u, the positive functionals f
+      with f(u) = 1 form a weak* compact set B, and they determine the
+      order and the norm of the space: ‖x‖ is the supremum of |f(x)| over
+      f in B. The last declaration says that C(K) has the order-unit norm
+      of 1. The representation of E as the lattice C(K) and the assertion
+      on lattice homomorphisms were not found.
+    checked: 2026-12-29
+
+lem:seminorm-completion:
+  - decl: [gaugeSeminorm, gauge_le_one_iff_mem_closure, mul_gauge_le_norm, UniformSpace.Completion.toComplₗᵢ, UniformSpace.Completion.denseRange_coe]
+    match: partial
+    note: >-
+      Both items without the order. The first three declarations are item
+      (2), since a solid set is balanced: the gauge p of U is a seminorm,
+      p(x) ≤ 1 if and only if x is in the closure of U, and p(x) ≤ ‖x‖
+      (the third one with r = 1). The last two are the completion of a
+      seminormed space and its isometric map with dense range, as in item
+      (1). That p is a lattice seminorm, the lattice structure of the
+      completion, and the extension of lattice homomorphisms were not
+      found.
+    checked: 2026-12-29
+
+def:lattice-distance:
+  - decl: TauCeti.banachMazurDist
+    source: tauceti
+    match: related
+    note: >-
+      The Banach–Mazur distance of two normed spaces: the infimum of ‖T‖
+      ‖T⁻¹‖ over all isomorphisms T of normed spaces, and not only over
+      the lattice isomorphisms. If there is no isomorphism its value is
+      0, not ∞. The lattice distance and the free Banach lattices of the
+      definition were not found.
+    checked: 2026-12-29
+
+def:lattice-quotient-map:
+  - decl: NormedAddGroupHom.IsQuotient
+    match: partial
+    note: >-
+      For a bounded homomorphism f of seminormed groups: f is surjective,
+      and ‖f(x)‖ is the infimum of ‖x + m‖ over the elements m of the
+      kernel. For a linear map between Banach spaces this means that f
+      maps the open unit ball onto the open unit ball. That f is a
+      lattice homomorphism is not part of it.
+    checked: 2026-12-29
+
+def:absolute-neighbourhood-retract:
+  - decl: [TauCeti.NeighborhoodRetraction, TauCeti.IsEuclideanNeighborhoodRetract]
+    source: tauceti
+    match: related
+    note: >-
+      NeighborhoodRetraction X E is a retraction of an open subset of one
+      space E onto a copy of X; the definition asks for such a retraction
+      for every compact Hausdorff space that contains K.
+      IsEuclideanNeighborhoodRetract asks for one with E = ℝⁿ for some n.
+      Absolute neighbourhood retracts were not found in Mathlib or in Tau
+      Ceti.
+    checked: 2026-12-29
+
+def:lattice-direct-sums:
+  - decl: [lp, lp.norm_eq_tsum_rpow, lp.completeSpace, Prod.norm_mk]
+    match: partial
+    note: >-
+      The Banach spaces, without the lattice structure. For p = 1, lp is
+      the ℓ¹-sum of any family of normed groups, with the norm of the
+      definition, and it is complete if all summands are. By the last
+      declaration the product A × A′ has the maximum norm; it also has
+      the coordinatewise order. An order on the ℓ¹-sum, and that the two
+      norms are lattice norms, were not found.
+    checked: 2026-12-29

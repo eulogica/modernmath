@@ -2166,3 +2166,52 @@ prop:colimit-of-a-simplicial-object:
     note: >-
       The first statement of part (1).
     checked: 2026-12-28
+
+thm:brouwer-disc:
+  - decl: [TauCeti.brouwerFixedPoint_closedBall, TauCeti.brouwerFixedPoint_compactConvex]
+    source: tauceti
+    match: general
+    note: >-
+      For the closed balls, and for the nonempty compact convex sets, of
+      a finite-dimensional real normed space. The disc D is the closed
+      ball with centre 0 and radius 1 in ℂ. The proof uses the singular
+      homology of the spheres.
+    checked: 2026-12-29
+
+def:ordered-simplicial-complex:
+  - decl: [TauCeti.AbstractSimplicialComplex.orderComplex, TauCeti.AbstractSimplicialComplex.mem_orderComplex_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The order complex Ch(P), defined for any preorder P. Local
+      orderings, the simplicial set N(K,≤) and order-preserving
+      simplicial maps are not covered.
+    checked: 2026-12-29
+
+def:barycentric-subdivision:
+  - decl: [TauCeti.PreAbstractSimplicialComplex.barycentricSubdivision, TauCeti.PreAbstractSimplicialComplex.mem_barycentricSubdivision_iff, TauCeti.PreAbstractSimplicialComplex.SimplicialMap.barycentricSubdivisionMap, TauCeti.PreAbstractSimplicialComplex.SimplicialMap.coe_barycentricSubdivisionMap_apply, AbstractSimplicialComplex.faceBarycenter, AbstractSimplicialComplex.faceBarycenter_apply]
+    source: tauceti
+    match: definition
+    note: >-
+      The subdivision is the order complex of the set of the simplices of
+      K with the order by inclusion, and the third declaration is the map
+      f′, which sends x to f(x). The barycentre of a simplex is given as
+      a function on the vertices with finite support, with the values
+      stated here.
+    checked: 2026-12-29
+
+prop:contiguous-maps:
+  - decl: [PreAbstractSimplicialComplex.SimplicialMap.homotopic_realizationMap_of_image_union_image_mem, AbstractSimplicialComplex.affineHomotopy, AbstractSimplicialComplex.coe_affineHomotopy_apply, TauCeti.PreAbstractSimplicialComplex.SimplicialMap.support_realizationMap]
+    source: tauceti
+    match: same
+    note: >-
+      Contiguity has no name there; it is the hypothesis of the first
+      declaration. The homotopy is the second declaration, for two
+      continuous maps whose values at each point lie in a common simplex,
+      and the third one is its formula, that of H. The last declaration
+      says that the support of |f|(t) is the image under f of the support
+      of t, which gives this condition for contiguous maps. The
+      realisation has the topology of
+      Definition~\ref{def:realisation-simplicial-complex}, and the
+      complexes may be infinite.
+    checked: 2026-12-29
