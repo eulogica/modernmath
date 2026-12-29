@@ -170,4 +170,4 @@ Krause gives a short account of the theory, and describes its relation to Bousfi
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises the localisation of triangulated categories in `Mathlib/CategoryTheory/Localization/Triangulated.lean`, and the arrows whose cone belongs to a subcategory in `Mathlib/CategoryTheory/Triangulated/Subcategory.lean`. The file `LocalizingSubcategory.lean` in the same directory contains the comparison of the quotients. The links do not cover parts (1) and (2) of {prf:ref}`thm-properties-of-verdier-quotients`, part (3) of {prf:ref}`thm-quotients-of-subcategories`, and the examples.
+In Mathlib, Joël Riou formalises the localisation of triangulated categories in `Mathlib/CategoryTheory/Localization/Triangulated.lean`, and the arrows whose cone belongs to a subcategory in `Mathlib/CategoryTheory/Triangulated/Subcategory.lean`. The file `LocalizingSubcategory.lean` in the same directory contains the comparison of the quotients. Mathlib has no name for the quotient. The links do not cover parts (1) and (2) of {prf:ref}`thm-properties-of-verdier-quotients`, part (3) of {prf:ref}`thm-quotients-of-subcategories`, and the examples.

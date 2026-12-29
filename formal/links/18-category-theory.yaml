@@ -8308,3 +8308,827 @@ thm:global-dimension-and-quotients-of-a-generator:
       Statement (1) for modules over a ring and the ring as the
       generator. The global dimension is not defined in Mathlib.
     checked: 2026-12-29
+
+prop:localisations-and-equivalences:
+  - decl: [CategoryTheory.Functor.IsLocalization.of_equivalence_target, CategoryTheory.Functor.IsLocalization.of_equivalence_source, CategoryTheory.Functor.IsLocalization.op, CategoryTheory.Functor.IsLocalization.unop, CategoryTheory.Functor.IsLocalization.op_iff]
+    match: same
+    note: >-
+      The first declaration is (1), the second is (2), and the others
+      are (3). The version for equivalences of both categories is
+      Functor.IsLocalization.of_equivalences.
+    checked: 2026-12-29
+
+thm:localisation-in-steps:
+  - decl: [CategoryTheory.Functor.IsLocalization.comp, CategoryTheory.Functor.IsLocalization.of_comp]
+    match: same
+    note: >-
+      The declaration for (2) takes the class of all arrows that are
+      isomorphic to an element of the image. By statement (2) for
+      equivalences this is the same localisation.
+    checked: 2026-12-29
+
+thm:localisation-of-products:
+  - decl: [CategoryTheory.Functor.IsLocalization.pi, CategoryTheory.Functor.IsLocalization.prod]
+    match: same
+    note: >-
+      The second declaration is the case of two categories.
+    checked: 2026-12-29
+
+cor:functors-of-two-variables-and-localisation:
+  - decl: [CategoryTheory.MorphismProperty.IsInvertedBy₂, CategoryTheory.Localization.Lifting₂, CategoryTheory.Localization.lift₂, CategoryTheory.Localization.lift₂NatTrans, CategoryTheory.Localization.natTrans₂_ext, CategoryTheory.Localization.lift₃, CategoryTheory.Localization.lift₄]
+    match: partial
+    note: >-
+      The functors are in curried form. The last two declarations are
+      the versions with three and with four variables, and there is no
+      version for an arbitrary number of variables.
+    checked: 2026-12-29
+
+lem:induction-on-arrows-of-a-localisation:
+  - decl: [CategoryTheory.Localization.induction_structuredArrow, CategoryTheory.Localization.homEquiv, CategoryTheory.Localization.homEquiv_comp, CategoryTheory.Localization.homEquiv_map]
+    match: partial
+    note: >-
+      The first declaration is (1). The others are the bijection in (2)
+      and its two properties. Its uniqueness is not stated.
+    checked: 2026-12-29
+
+prop:adjoint-functors-between-localisations:
+  - decl: [CategoryTheory.Adjunction.localization, CategoryTheory.Adjunction.localization_unit_app, CategoryTheory.Adjunction.localization_counit_app]
+    match: partial
+    note: >-
+      The adjunction and the two formulas. Its uniqueness is not stated.
+    checked: 2026-12-29
+
+thm:localisation-by-adjoint-functors:
+  - decl: [CategoryTheory.Adjunction.isLocalization, CategoryTheory.Adjunction.isLocalization', CategoryTheory.Adjunction.isLocalization_leftAdjoint', CategoryTheory.Adjunction.isLocalization_rightAdjoint', CategoryTheory.Adjunction.isLocalization_leftAdjoint, CategoryTheory.Adjunction.isLocalization_rightAdjoint]
+    match: partial
+    note: >-
+      The functor F is a localisation at the class of the arrows that it
+      inverts if G is fully faithful, and the dual statement. The last
+      two declarations are the assertion on other classes of arrows. The
+      converse is not there.
+    checked: 2026-12-29
+
+thm:finite-products-in-localisations:
+  - decl: [CategoryTheory.Localization.hasProductsOfShape, CategoryTheory.Localization.preservesProductsOfShape, CategoryTheory.Localization.hasFiniteProducts, CategoryTheory.Localization.preservesFiniteProducts]
+    match: partial
+    note: >-
+      The statement on products. The dual statement is not there.
+    checked: 2026-12-29
+
+cor:localisation-of-additive-categories:
+  - decl: [CategoryTheory.Localization.preadditive, CategoryTheory.Localization.functor_additive]
+    match: related
+    note: >-
+      In Mathlib the addition on the localised category is constructed
+      from a left calculus of fractions, for a localisation of a
+      preadditive category.
+    checked: 2026-12-29
+
+def:localiser:
+  - decl: [CategoryTheory.LocalizerMorphism, CategoryTheory.LocalizerMorphism.localizedFunctor, CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence]
+    match: definition
+    note: >-
+      The first declaration is a morphism of localisers. A localiser
+      itself has no name in Mathlib.
+    checked: 2026-12-29
+
+prop:localised-equivalences:
+  - decl: [CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.isLocalization, CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.of_isLocalization_of_isLocalization, CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.comp, CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.of_equivalence, CategoryTheory.LocalizerMorphism.isLocalizedEquivalence_of_unit_of_unit]
+    match: partial
+    note: >-
+      The first two declarations are (2), and the third is the case of
+      (1) for a composite. The fourth is (3). The last one is (4) for
+      one natural transformation from the identity to each of the two
+      composites.
+    checked: 2026-12-29
+
+thm:localisation-and-quotient-categories:
+  - decl: [HomRel.FactorsThroughLocalization, HomRel.FactorsThroughLocalization.isLocalizedEquivalence, CategoryTheory.Quotient.isLocalization_functor, CategoryTheory.Quotient.isLocalization_functor', CategoryTheory.Functor.isLocalization_of_essSurj_of_full_of_exists_cylinders, CategoryTheory.Functor.isLocalization_of_essSurj_of_full_of_exists_pathObjects, CategoryTheory.areEqualizedByLocalization_iff]
+    match: partial
+    note: >-
+      The second declaration is (1), and the third is one direction of
+      (2). The next three are (4), where every pair of arrows satisfies
+      the same one of the two conditions. Statement (3) is part of their
+      proofs. The last declaration describes the relation in (1) for an
+      arbitrary localisation.
+    checked: 2026-12-29
+
+def:local-object:
+  - decl: [CategoryTheory.ObjectProperty.isLocal, CategoryTheory.ObjectProperty.isColocal, CategoryTheory.MorphismProperty.isLocal, CategoryTheory.MorphismProperty.isColocal]
+    match: definition
+    note: >-
+      In Mathlib the local equivalences are named after the class of
+      objects, and the local objects after the class of arrows. The
+      orthogonality of an arrow and an object has no name.
+    checked: 2026-12-29
+
+prop:properties-of-local-equivalences:
+  - decl: [CategoryTheory.ObjectProperty.le_isLocal_iff, CategoryTheory.ObjectProperty.le_isLocal_isLocal, CategoryTheory.MorphismProperty.le_isLocal_isLocal, CategoryTheory.ObjectProperty.isLocal_of_isIso, CategoryTheory.ObjectProperty.isLocal_iff_isIso]
+    match: partial
+    note: >-
+      The first three declarations are (1), the fourth is the first
+      sentence of (2), and the last one is (3). The two-out-of-three
+      property in (2), the closure under transfinite compositions in
+      (4), and the closure under limits in (5) are instances without
+      names. The other statements in (4) and (5) are not there.
+    checked: 2026-12-29
+
+thm:local-objects-and-reflective-subcategories:
+  - decl: [CategoryTheory.ObjectProperty.isLocal_iff_isIso_map, CategoryTheory.ObjectProperty.isLocal_adj_unit_app, CategoryTheory.ObjectProperty.isLocal_eq_inverseImage_isomorphisms, CategoryTheory.ObjectProperty.isLocalization_isLocal]
+    match: partial
+    note: >-
+      The first three declarations are (1), and the last one is (2).
+    checked: 2026-12-29
+
+thm:calculus-of-fractions-from-an-adjunction:
+  - decl: [CategoryTheory.Adjunction.hasLeftCalculusOfFractions, CategoryTheory.Adjunction.hasLeftCalculusOfFractions', CategoryTheory.Adjunction.hasRightCalculusOfFractions, CategoryTheory.Adjunction.hasRightCalculusOfFractions']
+    match: same
+    note: >-
+      The first and the third declaration are about a class of arrows
+      that contains the components of the unit or of the counit.
+    checked: 2026-12-29
+
+def:monoidal-class-of-arrows:
+  - decl: CategoryTheory.MorphismProperty.IsMonoidal
+    match: definition
+    checked: 2026-12-29
+
+prop:monoidal-classes-of-arrows:
+  - decl: [CategoryTheory.MorphismProperty.IsMonoidal.mk', CategoryTheory.MorphismProperty.tensorHom_mem]
+    match: partial
+    note: >-
+      Statement (1). The first sentence of (2) is an instance without a
+      name in the file Localization/Monoidal/Basic.lean. Statement (3)
+      is not there.
+    checked: 2026-12-29
+
+thm:localisation-of-a-monoidal-category:
+  - decl: [CategoryTheory.LocalizedMonoidal, CategoryTheory.Localization.Monoidal.toMonoidalCategory, CategoryTheory.Localization.Monoidal.tensorBifunctor, CategoryTheory.Localization.Monoidal.μ, CategoryTheory.Localization.Monoidal.associator, CategoryTheory.Localization.Monoidal.leftUnitor, CategoryTheory.Localization.Monoidal.rightUnitor]
+    match: partial
+    note: >-
+      The monoidal structure is on a copy of the category D, for a given
+      isomorphism from the image of the unit object. That it is a
+      monoidal structure and that the localisation functor is strong
+      monoidal are instances without names in the same file. The
+      uniqueness is not stated.
+    checked: 2026-12-29
+
+thm:universal-property-of-monoidal-localisations:
+  - decl: [CategoryTheory.Localization.Monoidal.functorMonoidalOfComp, CategoryTheory.Localization.Monoidal.lifting_isMonoidal]
+    match: partial
+    note: >-
+      The statement on strong monoidal functors in (1). The uniqueness
+      and the other statements are not there.
+    checked: 2026-12-29
+
+thm:localisation-of-braided-categories:
+  - decl: [CategoryTheory.Localization.Monoidal.braidingNatIso, CategoryTheory.Localization.Monoidal.β_hom_app]
+    match: partial
+    note: >-
+      The braiding in (1). The instances without names in the file
+      Localization/Monoidal/Braided.lean say that it is a braiding, that
+      the localisation functor is braided, and that the braiding is a
+      symmetry if the given one is. The uniqueness and (2) are not
+      there.
+    checked: 2026-12-29
+
+def:centre-of-a-category:
+  - decl: [CategoryTheory.CatCenter, CategoryTheory.CatCenter.app, CategoryTheory.CatCenter.naturality]
+    match: definition
+    checked: 2026-12-29
+
+prop:properties-of-the-centre:
+  - decl: [CategoryTheory.CatCenter.smul_eq, CategoryTheory.CatCenter.smul_eq', CategoryTheory.CatCenter.smul_iso_hom_eq, CategoryTheory.CatCenter.smul_iso_inv_eq, CategoryTheory.CatCenter.app_neg_one_zpow]
+    match: partial
+    note: >-
+      The first two declarations are the action in (2). The next two are
+      the action of the invertible elements on isomorphisms in (3), and
+      the last one belongs to (4). The commutativity in (1) and the
+      structure of a ring are instances without names.
+    checked: 2026-12-29
+
+thm:centre-and-localisation:
+  - decl: [CategoryTheory.CatCenter.ext_of_localization, CategoryTheory.CatCenter.localization, CategoryTheory.CatCenter.localization_app, CategoryTheory.CatCenter.localization_one, CategoryTheory.CatCenter.localization_mul, CategoryTheory.CatCenter.localizationRingHom]
+    match: same
+    note: >-
+      The first declaration is (1), the next four are (2), and the last
+      one is (3).
+    checked: 2026-12-29
+
+thm:linear-structures-on-localisations:
+  - decl: [CategoryTheory.Localization.linear, CategoryTheory.Localization.functor_linear, CategoryTheory.Localization.functor_linear_iff]
+    match: partial
+    note: >-
+      Statement (1) without the uniqueness.
+    checked: 2026-12-29
+
+def:exact-square:
+  - decl: [CategoryTheory.TwoSquare, CategoryTheory.TwoSquare.StructuredArrowRightwards, CategoryTheory.TwoSquare.CostructuredArrowDownwards, CategoryTheory.TwoSquare.GuitartExact]
+    match: definition
+    note: >-
+      The exact squares are named after René Guitart. Mathlib defines
+      them by the condition on initial functors, and the second and the
+      third declaration are two forms of the category of the triples.
+    checked: 2026-12-29
+
+thm:criteria-for-exact-squares:
+  - decl: [CategoryTheory.TwoSquare.guitartExact_iff_isConnected_rightwards, CategoryTheory.TwoSquare.guitartExact_iff_isConnected_downwards, CategoryTheory.TwoSquare.guitartExact_iff_final, CategoryTheory.TwoSquare.guitartExact_iff_initial, CategoryTheory.TwoSquare.guitartExact_op_iff]
+    match: same
+    checked: 2026-12-29
+
+thm:composition-of-exact-squares:
+  - decl: [CategoryTheory.TwoSquare.GuitartExact.vComp, CategoryTheory.TwoSquare.GuitartExact.of_vComp, CategoryTheory.TwoSquare.GuitartExact.vComp_iff_of_essSurj, CategoryTheory.TwoSquare.GuitartExact.hComp, CategoryTheory.TwoSquare.GuitartExact.of_hComp, CategoryTheory.TwoSquare.GuitartExact.hComp_iff_of_essSurj]
+    match: same
+    note: >-
+      The first three declarations are (1), and the others are (2).
+    checked: 2026-12-29
+
+prop:products-of-exact-squares:
+  - decl: CategoryTheory.TwoSquare.GuitartExact.prod
+    match: partial
+    note: >-
+      The product of two squares.
+    checked: 2026-12-29
+
+prop:examples-of-exact-squares:
+  - decl: [CategoryTheory.TwoSquare.guitartExact_of_isEquivalence_of_isIso, CategoryTheory.TwoSquare.guitartExact_of_isEquivalence_of_isIso', CategoryTheory.TwoSquare.overPost]
+    match: partial
+    note: >-
+      The first two declarations are (1). The last one is the square in
+      (4), and its exactness is an instance without a name in the same
+      file.
+    checked: 2026-12-29
+
+prop:exact-squares-and-homotopies:
+  - decl: [CategoryTheory.TwoSquare.GuitartExact.quotient_of_nonempty_leftHomotopy, CategoryTheory.TwoSquare.GuitartExact.quotient_of_nonempty_rightHomotopy]
+    match: partial
+    note: >-
+      The first declaration is the statement for homotopies that are
+      given by a precylinder, and the second one is its dual.
+    checked: 2026-12-29
+
+thm:exact-squares-and-kan-extensions:
+  - decl: [CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension.compTwoSquare, CategoryTheory.Functor.LeftExtension.isPointwiseLeftKanExtensionOfCompTwoSquare, CategoryTheory.Functor.LeftExtension.isPointwiseLeftKanExtensionEquivOfGuitartExact, CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.compTwoSquare, CategoryTheory.Functor.RightExtension.isPointwiseRightKanExtensionOfCompTwoSquare, CategoryTheory.Functor.RightExtension.isPointwiseRightKanExtensionEquivOfGuitartExact]
+    match: same
+    note: >-
+      The first three declarations are (1), and the others are (2).
+    checked: 2026-12-29
+
+thm:exactness-by-base-change:
+  - decl: [CategoryTheory.TwoSquare.lanBaseChange, CategoryTheory.TwoSquare.isIso_lanBaseChange_app]
+    match: partial
+    note: >-
+      The implication from (1) to (2), for functors to an arbitrary
+      category that have pointwise left Kan extensions. The converse is
+      not there.
+    checked: 2026-12-29
+
+def:derived-functor-along-a-localisation:
+  - decl: [CategoryTheory.Functor.IsRightDerivedFunctor, CategoryTheory.Functor.isRightDerivedFunctor_iff_isLeftKanExtension, CategoryTheory.Functor.totalRightDerived, CategoryTheory.Functor.IsLeftDerivedFunctor, CategoryTheory.Functor.isLeftDerivedFunctor_iff_isRightKanExtension, CategoryTheory.Functor.totalLeftDerived]
+    match: definition
+    note: >-
+      In Mathlib the total derived functor is a chosen derived functor
+      of an arbitrary functor. Absolute derived functors have no name.
+    checked: 2026-12-29
+
+prop:basic-properties-of-derived-functors:
+  - decl: [CategoryTheory.Functor.rightDerivedUnique, CategoryTheory.Functor.rightDerivedNatTrans, CategoryTheory.Functor.rightDerivedNatTrans_fac, CategoryTheory.Functor.rightDerivedNatTrans_id, CategoryTheory.Functor.rightDerivedNatTrans_comp, CategoryTheory.Functor.rightDerivedNatIso]
+    match: partial
+    note: >-
+      The first declaration is (1), and the others are (2). There are
+      dual declarations for left derived functors. Statement (3) is not
+      there.
+    checked: 2026-12-29
+
+thm:derived-functors-of-functors-that-invert:
+  - decl: [CategoryTheory.Functor.isRightDerivedFunctor_of_inverts, CategoryTheory.Functor.isPointwiseLeftKanExtensionOfIsoOfIsLocalization, CategoryTheory.Functor.isRightDerivedFunctor_iff_of_inverts, CategoryTheory.Functor.isLeftDerivedFunctor_of_inverts, CategoryTheory.Functor.isPointwiseRightKanExtensionOfIsoOfIsLocalization, CategoryTheory.Functor.isLeftDerivedFunctor_iff_of_inverts]
+    match: partial
+    note: >-
+      All statements except that the derived functors are absolute.
+    checked: 2026-12-29
+
+prop:pointwise-derived-functors:
+  - decl: [CategoryTheory.Functor.HasPointwiseRightDerivedFunctorAt, CategoryTheory.Functor.hasPointwiseRightDerivedFunctorAt_iff, CategoryTheory.Functor.hasPointwiseRightDerivedFunctorAt_iff_of_mem, CategoryTheory.Functor.hasRightDerivedFunctor_of_hasPointwiseRightDerivedFunctor, CategoryTheory.Functor.isPointwiseLeftKanExtensionOfHasPointwiseRightDerivedFunctor]
+    match: same
+    note: >-
+      The first three declarations are (1), and the others are (2).
+      There are dual declarations for left derived functors.
+    checked: 2026-12-29
+
+thm:composition-of-derived-functors:
+  - decl: [CategoryTheory.Functor.natTransOfIsRightDerivedFunctorComp, CategoryTheory.Functor.comp_natTransOfIsRightDerivedFunctorComp_app, CategoryTheory.Functor.isIso_natTransOfIsRightDerivedFunctorComp_app]
+    match: same
+    checked: 2026-12-29
+
+thm:adjunction-of-derived-functors:
+  - decl: [CategoryTheory.Adjunction.derived, CategoryTheory.Adjunction.derived', CategoryTheory.Adjunction.derivedη_fac_app, CategoryTheory.Adjunction.derivedε_fac_app]
+    match: partial
+    note: >-
+      The adjunction and the equations for its unit and counit. That the
+      equations determine them is part of the construction.
+    checked: 2026-12-29
+
+def:derived-functors-of-two-variables:
+  - decl: [CategoryTheory.Functor.IsLeftDerivedFunctor₂, CategoryTheory.Functor.HasLeftDerivedFunctor₂, CategoryTheory.Functor.leftDerived₂, CategoryTheory.Functor.leftDerived₂Lift, CategoryTheory.Functor.leftDerived₂_ext]
+    match: definition
+    note: >-
+      Only left derived functors, for functors in curried form.
+    checked: 2026-12-29
+
+def:resolutions-for-localisers:
+  - decl: [CategoryTheory.LocalizerMorphism.RightResolution, CategoryTheory.LocalizerMorphism.LeftResolution, CategoryTheory.LocalizerMorphism.RightResolution.Hom, CategoryTheory.LocalizerMorphism.LeftResolution.Hom, CategoryTheory.LocalizerMorphism.HasRightResolutions, CategoryTheory.LocalizerMorphism.arrow]
+    match: definition
+    note: >-
+      In Mathlib a right resolution of an arrow is a right resolution
+      for the morphism of localisers between the categories of arrows,
+      which is the last declaration.
+    checked: 2026-12-29
+
+def:derivability-structure:
+  - decl: [CategoryTheory.LocalizerMorphism.IsRightDerivabilityStructure, CategoryTheory.LocalizerMorphism.IsLeftDerivabilityStructure, CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_iff, CategoryTheory.LocalizerMorphism.isLeftDerivabilityStructure_iff_op]
+    match: definition
+    checked: 2026-12-29
+
+thm:derived-functors-from-derivability-structures:
+  - decl: [CategoryTheory.LocalizerMorphism.hasPointwiseRightDerivedFunctorAt_iff_of_isRightDerivabilityStructure, CategoryTheory.LocalizerMorphism.hasPointwiseRightDerivedFunctor_iff_of_isRightDerivabilityStructure, CategoryTheory.LocalizerMorphism.Derives.hasPointwiseRightDerivedFunctor, CategoryTheory.LocalizerMorphism.Derives.isIso_of_isRightDerivedFunctor, CategoryTheory.LocalizerMorphism.Derives.isRightDerivedFunctor_iff_isIso]
+    match: partial
+    note: >-
+      The first two declarations are the first two sentences of (1), the
+      next two belong to (2), and the last one is (3). There are dual
+      declarations for left derivability structures. The last sentence
+      of (1) and the absolute derived functor in (2) are not there.
+    checked: 2026-12-29
+
+thm:construction-of-derivability-structures:
+  - decl: [CategoryTheory.LocalizerMorphism.IsRightDerivabilityStructure.mk', CategoryTheory.LocalizerMorphism.IsLeftDerivabilityStructure.mk']
+    match: same
+    checked: 2026-12-29
+
+cor:functorial-resolutions-and-derivability:
+  - decl: [CategoryTheory.LocalizerMorphism.isLocalizedEquivalence_of_functorial_right_resolutions, CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_functorial_resolutions]
+    match: same
+    checked: 2026-12-29
+
+prop:operations-on-derivability-structures:
+  - decl: [CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_isLocalizedEquivalence, CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_iff_of_isLocalizedEquivalence, CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_equivalences, CategoryTheory.LocalizerMorphism.isLeftDerivabilityStructure_of_isLocalizedEquivalence]
+    match: partial
+    note: >-
+      Statement (2). Statement (3) for two derivability structures is an
+      instance without a name in the file
+      DerivabilityStructure/Product.lean. Statement (1) is not there.
+    checked: 2026-12-29
+
+thm:derivability-structures-for-model-categories:
+  - decl: [HomotopicalAlgebra.CofibrantObject.localizerMorphism, HomotopicalAlgebra.FibrantObject.localizerMorphism]
+    match: same
+    note: >-
+      The declarations are the two morphisms of localisers. That they
+      are derivability structures is said by instances without names in
+      the files DerivabilityStructureCofibrant.lean and
+      DerivabilityStructureFibrant.lean of the directory
+      Mathlib/AlgebraicTopology/ModelCategory.
+    checked: 2026-12-29
+
+def:functor-commuting-with-shifts:
+  - decl: [CategoryTheory.Functor.CommShift, CategoryTheory.Functor.CommShift.isoZero, CategoryTheory.Functor.CommShift.isoAdd, CategoryTheory.NatTrans.CommShift]
+    match: definition
+    note: >-
+      Mathlib allows shifts by an arbitrary additive monoid.
+    checked: 2026-12-29
+
+prop:operations-on-commutation-structures:
+  - decl: [CategoryTheory.Functor.CommShift.id, CategoryTheory.Functor.CommShift.comp, CategoryTheory.NatTrans.CommShift.comp, CategoryTheory.NatTrans.CommShift.of_iso_inv, CategoryTheory.NatTrans.CommShift.whiskerLeft, CategoryTheory.NatTrans.CommShift.whiskerRight, CategoryTheory.Functor.CommShift.ofIso, CategoryTheory.Functor.CommShift.ofIso_compatibility, CategoryTheory.Functor.CommShift.ofComp, CategoryTheory.Functor.CommShift.ofComp_compatibility, CategoryTheory.Functor.FullyFaithful.hasShift, CategoryTheory.Functor.CommShift.ofHasShiftOfFullyFaithful]
+    match: partial
+    note: >-
+      The first six declarations are (1), the next two are (2), the next
+      two are (3), and the last two are (4). The uniqueness in (2) and
+      (3) is not stated.
+    checked: 2026-12-29
+
+thm:adjoint-functors-and-shifts:
+  - decl: [CategoryTheory.Adjunction.CommShift, CategoryTheory.Adjunction.CommShift.compatibilityCounit_of_compatibilityUnit, CategoryTheory.Adjunction.CommShift.compatibilityUnit_unique_right, CategoryTheory.Adjunction.CommShift.compatibilityUnit_unique_left, CategoryTheory.Adjunction.rightAdjointCommShift, CategoryTheory.Adjunction.commShift_of_leftAdjoint, CategoryTheory.Adjunction.leftAdjointCommShift, CategoryTheory.Adjunction.commShift_of_rightAdjoint, CategoryTheory.Equivalence.CommShift, CategoryTheory.Equivalence.commShiftInverse]
+    match: partial
+    note: >-
+      One direction of (1), statement (2), and the last sentence.
+    checked: 2026-12-29
+
+thm:induced-shifts:
+  - decl: [CategoryTheory.MorphismProperty.IsCompatibleWithShift, CategoryTheory.HasShift.localized, CategoryTheory.Functor.CommShift.localized, CategoryTheory.Functor.commShiftOfLocalization, CategoryTheory.NatTrans.commShift_iso_hom_of_localization, CategoryTheory.NatTrans.CommShift.liftNatTrans, HomRel.IsCompatibleWithShift, CategoryTheory.HasShift.quotient, CategoryTheory.Quotient.functor_commShift, CategoryTheory.Quotient.liftCommShift, CategoryTheory.Quotient.liftCommShift_compatibility, CategoryTheory.Shift.linear_of_localization]
+    match: partial
+    note: >-
+      The existence in (1) and (2) for localisations and for quotient
+      categories, one direction of (3) for localisations, and (4) for
+      localisations. The uniqueness is not stated.
+    checked: 2026-12-29
+
+thm:derived-functors-and-shifts:
+  - decl: [CategoryTheory.Functor.IsRightDerivedFunctor.commShift, CategoryTheory.Functor.IsRightDerivedFunctor.natTrans_commShift, CategoryTheory.NatTrans.CommShift.of_isRightDerivedFunctor, CategoryTheory.NatTrans.CommShift.rightDerivedNatTrans]
+    match: partial
+    note: >-
+      The existence in (1), and (2). The uniqueness in (1) is not
+      stated.
+    checked: 2026-12-29
+
+prop:shift-on-the-opposite-category:
+  - decl: [CategoryTheory.HasShift.mkShiftCoreOp, CategoryTheory.OppositeShift, CategoryTheory.Functor.commShiftOp, CategoryTheory.NatTrans.commShift_op, CategoryTheory.Pretriangulated.shiftFunctorOpIso, CategoryTheory.Pretriangulated.opShiftFunctorEquivalence, CategoryTheory.Pretriangulated.Opposite.commShiftFunctorOpInt, CategoryTheory.Pretriangulated.Opposite.commShift_natTrans_op_int]
+    match: same
+    note: >-
+      In the first four declarations the shift by n on the opposite
+      category comes from the shift by n. The others have the change of
+      sign.
+    checked: 2026-12-29
+
+def:morphisms-of-degree-n:
+  - decl: [CategoryTheory.ShiftedHom, CategoryTheory.ShiftedHom.comp, CategoryTheory.ShiftedHom.mk₀]
+    match: definition
+    checked: 2026-12-29
+
+prop:composition-of-morphisms-of-degree-n:
+  - decl: [CategoryTheory.ShiftedHom.comp_assoc, CategoryTheory.ShiftedHom.mk₀_id_comp, CategoryTheory.ShiftedHom.comp_mk₀_id, CategoryTheory.ShiftedHom.homEquiv, CategoryTheory.ShiftedHom.mk₀_comp_mk₀, CategoryTheory.ShiftedHom.mk₀_comp, CategoryTheory.ShiftedHom.comp_mk₀, CategoryTheory.ShiftedHom.comp_add, CategoryTheory.ShiftedHom.add_comp, CategoryTheory.ShiftedHom.comp_smul, CategoryTheory.ShiftedHom.smul_comp, CategoryTheory.ShiftedHom.opEquiv, CategoryTheory.ShiftedHom.opEquiv_symm_comp]
+    match: partial
+    note: >-
+      The first seven declarations are (1), the next four are the
+      bilinearity in (2), and the last two are (3). The graded algebra
+      in (2) is not defined.
+    checked: 2026-12-29
+
+prop:functors-and-morphisms-of-degree-n:
+  - decl: [CategoryTheory.ShiftedHom.map, CategoryTheory.ShiftedHom.map_comp, CategoryTheory.ShiftedHom.map_mk₀, CategoryTheory.ShiftedHom.comp_map, CategoryTheory.ShiftedHom.map_naturality]
+    match: same
+    note: >-
+      The second and the third declaration are (1), the fourth is (2),
+      and the last one is (3).
+    checked: 2026-12-29
+
+def:functor-of-two-variables-commuting-with-shifts:
+  - decl: [CategoryTheory.CommShift₂Setup, CategoryTheory.CommShift₂Setup.int, CategoryTheory.Functor.CommShift₂, CategoryTheory.Functor.CommShift₂Int, CategoryTheory.Functor.commShift₂_comm]
+    match: definition
+    note: >-
+      Mathlib allows other rules for the interchange of the two shifts.
+      The sign of this definition is in the second declaration.
+    checked: 2026-12-29
+
+prop:sums-in-pretriangulated-categories:
+  - decl: [CategoryTheory.Pretriangulated.binaryBiproductData, CategoryTheory.Pretriangulated.productTriangle_distinguished, CategoryTheory.Pretriangulated.binaryBiproductTriangle_distinguished]
+    match: partial
+    note: >-
+      The first declaration is the second sentence of (1), and finite
+      direct sums are an instance without a name. The second one is the
+      statement on products in (2). The statement on coproducts and (3)
+      are not there.
+    checked: 2026-12-29
+
+prop:shifts-of-distinguished-triangles:
+  - decl: [CategoryTheory.Pretriangulated.Triangle.shiftFunctor, CategoryTheory.Pretriangulated.Triangle.shiftFunctorZero, CategoryTheory.Pretriangulated.Triangle.shiftFunctorAdd', CategoryTheory.Pretriangulated.rotateRotateRotateIso, CategoryTheory.Pretriangulated.Triangle.shift_distinguished, CategoryTheory.Pretriangulated.Triangle.shift_distinguished_iff]
+    match: same
+    note: >-
+      The first four declarations are (1), and the last two are (2). The
+      shift on the category of triangles is an instance without a name.
+    checked: 2026-12-29
+
+def:triangulated-functor:
+  - decl: [CategoryTheory.Functor.mapTriangle, CategoryTheory.Functor.IsTriangulated]
+    match: definition
+    checked: 2026-12-29
+
+prop:properties-of-triangulated-functors:
+  - decl: [CategoryTheory.Functor.isTriangulated_iff_of_iso, CategoryTheory.Functor.map_distinguished_iff, CategoryTheory.Functor.isTriangulated_iff_comp_right, CategoryTheory.Functor.mem_mapTriangle_essImage_of_distinguished, CategoryTheory.Functor.isTriangulated_of_precomp]
+    match: same
+    note: >-
+      The first declaration is (3), the next two are (4), and the last
+      two are (5). Statements (1) and (2) are instances without names in
+      the same file, where the additivity is the preservation of zero
+      morphisms and of binary products.
+    checked: 2026-12-29
+
+thm:adjoints-of-triangulated-functors:
+  - decl: [CategoryTheory.Adjunction.isTriangulated_rightAdjoint, CategoryTheory.Adjunction.isTriangulated_leftAdjoint, CategoryTheory.Adjunction.IsTriangulated, CategoryTheory.Equivalence.IsTriangulated.mk', CategoryTheory.Equivalence.IsTriangulated.mk'']
+    match: same
+    checked: 2026-12-29
+
+thm:transfer-of-triangulated-structures:
+  - decl: [CategoryTheory.IsTriangulated.of_fully_faithful_triangulated_functor, CategoryTheory.isTriangulated_of_essSurj_mapComposableArrows_two, CategoryTheory.Triangulated.Octahedron.map]
+    match: same
+    checked: 2026-12-29
+
+thm:opposite-triangulated-category:
+  - decl: [CategoryTheory.Pretriangulated.triangleOpEquivalence, CategoryTheory.Pretriangulated.Opposite.distinguishedTriangles, CategoryTheory.Pretriangulated.mem_distTriang_op_iff, CategoryTheory.Pretriangulated.op_distinguished, CategoryTheory.Pretriangulated.unop_distinguished, CategoryTheory.Pretriangulated.Opposite.functor_isTriangulated_op, CategoryTheory.Functor.isTriangulated_of_op, CategoryTheory.Functor.op_isTriangulated_iff]
+    match: partial
+    note: >-
+      The first five declarations are (1), and the last three are (3).
+      That the opposite category is pretriangulated, and that it is
+      triangulated if the category is, are instances without names in
+      the directory Triangulated/Opposite. The last sentence of (1) is
+      not stated.
+    checked: 2026-12-29
+
+prop:extensions-of-triangulated-functors:
+  - decl: [CategoryTheory.Functor.isTriangulated_of_leftExtension, CategoryTheory.Functor.isTriangulated_of_rightExtension, CategoryTheory.LocalizerMorphism.Derives.isTriangulated_of_isRightDerivedFunctor, CategoryTheory.LocalizerMorphism.Derives.isTriangulated_of_isLeftDerivedFunctor]
+    match: same
+    note: >-
+      The first declaration is (1), and the third is (2). The other two
+      are the dual statements.
+    checked: 2026-12-29
+
+def:homological-functor:
+  - decl: CategoryTheory.Functor.IsHomological
+    match: definition
+    note: >-
+      A cohomological functor has no name of its own. It is a
+      homological functor on the opposite category.
+    checked: 2026-12-29
+
+prop:operations-on-homological-functors:
+  - decl: [CategoryTheory.Functor.IsHomological.of_iso, CategoryTheory.Functor.isHomological_of_localization, CategoryTheory.Functor.IsHomological.mk']
+    match: partial
+    note: >-
+      The first declaration is the first sentence of (2), and the second
+      is (4). The additivity in (1) and the composite with a
+      triangulated functor in (3) are instances without names in the
+      same file. The composite with an exact functor is not there.
+    checked: 2026-12-29
+
+thm:long-exact-sequence-of-a-homological-functor:
+  - decl: [CategoryTheory.Functor.homologySequenceδ, CategoryTheory.Functor.homologySequenceδ_naturality, CategoryTheory.Functor.homologySequence_exact₁, CategoryTheory.Functor.homologySequence_exact₂, CategoryTheory.Functor.homologySequence_exact₃]
+    match: same
+    note: >-
+      Mathlib allows an arbitrary choice of the functors of degree n.
+    checked: 2026-12-29
+
+prop:criteria-from-long-exact-sequences:
+  - decl: [CategoryTheory.Functor.homologySequence_epi_shift_map_mor₁_iff, CategoryTheory.Functor.homologySequence_mono_shift_map_mor₁_iff, CategoryTheory.Functor.homologySequence_epi_shift_map_mor₂_iff, CategoryTheory.Functor.homologySequence_mono_shift_map_mor₂_iff, CategoryTheory.Functor.mem_homologicalKernel_trW_iff]
+    match: same
+    note: >-
+      The first two declarations are (1), and the next two are (2). The
+      last one contains (3).
+    checked: 2026-12-29
+
+thm:representable-functors-are-homological:
+  - decl: [CategoryTheory.Pretriangulated.preadditiveCoyoneda_homologySequenceδ_apply, CategoryTheory.Pretriangulated.preadditiveYoneda_homologySequenceδ_apply, CategoryTheory.Pretriangulated.preadditiveYoneda_map_distinguished]
+    match: same
+    note: >-
+      The first declaration is the connecting map in (1), and the second
+      is the one in (2). That the functors are homological is said by
+      instances without names in the same file.
+    checked: 2026-12-29
+
+prop:weak-kernels-in-triangulated-categories:
+  - decl: [CategoryTheory.Pretriangulated.kernelForkOfDistTriangle, CategoryTheory.Pretriangulated.isWeakLimitKernelForkOfDistTriangle, CategoryTheory.Pretriangulated.Triangle.mor₃_eq_zero_iff_epi₂, CategoryTheory.Pretriangulated.Triangle.mor₃_eq_zero_iff_mono₁]
+    match: partial
+    note: >-
+      The statement on weak kernels in (1), and the equivalence of the
+      first three conditions in (2). The last sentence of the
+      proposition is said by instances without names in the file
+      Triangulated/Pretriangulated.lean. Weak cokernels are not there.
+    checked: 2026-12-29
+
+def:triangulated-subcategory:
+  - decl: [CategoryTheory.ObjectProperty.IsTriangulated, CategoryTheory.ObjectProperty.IsTriangulatedClosed₂, CategoryTheory.ObjectProperty.IsStableUnderRetracts]
+    match: definition
+    note: >-
+      Mathlib does not assume that the subcategory is closed under
+      isomorphisms. A thick subcategory has no name.
+    checked: 2026-12-29
+
+thm:triangulated-structure-of-a-subcategory:
+  - decl: [CategoryTheory.ObjectProperty.ext_of_isTriangulatedClosed₁, CategoryTheory.ObjectProperty.ext_of_isTriangulatedClosed₂, CategoryTheory.ObjectProperty.ext_of_isTriangulatedClosed₃, CategoryTheory.ObjectProperty.isTriangulated_lift]
+    match: same
+    note: >-
+      The first three declarations are (1), and the last one is the main
+      direction of (4). The other direction is the composition with the
+      inclusion. Statements (2) and (3) are instances without names in
+      the same file.
+    checked: 2026-12-29
+
+prop:kernels-are-thick-subcategories:
+  - decl: [CategoryTheory.Functor.homologicalKernel, CategoryTheory.Functor.mem_homologicalKernel_iff]
+    match: partial
+    note: >-
+      The kernel in (2). That it is a triangulated subcategory is an
+      instance without a name in the same file.
+    checked: 2026-12-29
+
+def:extension-product:
+  - decl: [CategoryTheory.ObjectProperty.extensionProduct, CategoryTheory.ObjectProperty.extensionProduct_iff]
+    match: definition
+    checked: 2026-12-29
+
+thm:extension-product-is-associative:
+  - decl: [CategoryTheory.ObjectProperty.extensionProduct_assoc, CategoryTheory.ObjectProperty.le_extensionProduct_left, CategoryTheory.ObjectProperty.le_extensionProduct_right, CategoryTheory.ObjectProperty.extensionProduct_retractClosure_retractClosure_le]
+    match: partial
+    note: >-
+      The first declaration is (1), the next two are the last sentence
+      of (2), and the last one is (3). The closure under shifts in (2)
+      is an instance without a name.
+    checked: 2026-12-29
+
+def:generation-in-steps:
+  - decl: [CategoryTheory.ObjectProperty.triangEnvelopeIter, CategoryTheory.ObjectProperty.triangEnvelope]
+    match: definition
+    note: >-
+      The indices in Mathlib begin with zero, so that they are smaller
+      by one.
+    checked: 2026-12-29
+
+thm:thick-closure:
+  - decl: [CategoryTheory.ObjectProperty.monotone_triangEnvelopeIter, CategoryTheory.ObjectProperty.triangEnvelopeIter_add, CategoryTheory.ObjectProperty.triangEnvelope_le_iff]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last one is the second
+      sentence of (2). The first sentence of (2) is said by instances
+      without names in the same file.
+    checked: 2026-12-29
+
+def:classical-and-strong-generators:
+  - decl: [CategoryTheory.ObjectProperty.IsClassicalTriangulatedGenerator, CategoryTheory.ObjectProperty.IsStrongTriangulatedGenerator]
+    match: definition
+    checked: 2026-12-29
+
+prop:classical-generators-are-strong:
+  - decl: CategoryTheory.ObjectProperty.IsStrongTriangulatedGenerator.isClassicalTriangulatedGenerator
+    match: partial
+    note: >-
+      Statement (1).
+    checked: 2026-12-29
+
+def:arrows-with-cone-in-a-subcategory:
+  - decl: [CategoryTheory.ObjectProperty.trW, CategoryTheory.ObjectProperty.trW_iff, CategoryTheory.MorphismProperty.IsCompatibleWithTriangulation]
+    match: definition
+    checked: 2026-12-29
+
+thm:arrows-with-cone-in-a-subcategory:
+  - decl: [CategoryTheory.ObjectProperty.trW_of_isIso, CategoryTheory.ObjectProperty.trW.shift, CategoryTheory.ObjectProperty.trW.unshift, CategoryTheory.ObjectProperty.trW_iff_of_distinguished', CategoryTheory.ObjectProperty.inverseImage_trW_iff, CategoryTheory.Functor.mem_homologicalKernel_trW_iff]
+    match: partial
+    note: >-
+      The first four declarations are (1), and the last two belong to
+      (2). The statement on direct sums in (1), the composites and the
+      two calculi of fractions in (3), and the compatibility with the
+      triangulation are instances without names in the file
+      Triangulated/Subcategory.lean. The kernel of a triangulated
+      functor is not there.
+    checked: 2026-12-29
+
+thm:localisation-of-triangulated-categories:
+  - decl: [CategoryTheory.Triangulated.Localization.pretriangulated, CategoryTheory.Triangulated.Localization.isTriangulated_functor, CategoryTheory.Functor.distTriang_iff, CategoryTheory.Triangulated.Localization.isTriangulated, CategoryTheory.Functor.isTriangulated_of_precomp, CategoryTheory.Functor.isHomological_of_localization]
+    match: partial
+    note: >-
+      The first three declarations are (1), where the structure of an
+      additive category and the shift on D are given. The fourth is (2),
+      and the last two are (3).
+    checked: 2026-12-29
+
+thm:properties-of-verdier-quotients:
+  - decl: [CategoryTheory.Localization.lift, CategoryTheory.Functor.commShiftOfLocalization, CategoryTheory.Functor.isTriangulated_of_precomp_iso, CategoryTheory.Functor.isHomological_of_localization]
+    match: partial
+    note: >-
+      For an arbitrary localisation of a triangulated category. The
+      first three declarations are the functor in (3), its commutation
+      structure, and that it is triangulated. The last one belongs to
+      (4). Statements (1) and (2) and the uniqueness are not there.
+    checked: 2026-12-29
+
+thm:quotients-of-subcategories:
+  - decl: [CategoryTheory.ObjectProperty.IsVerdierRightLocalizing, CategoryTheory.ObjectProperty.isVerdierRightLocalizing_iff, CategoryTheory.ObjectProperty.IsVerdierRightLocalizing.fullyFaithful, CategoryTheory.ObjectProperty.IsVerdierLeftLocalizing, CategoryTheory.ObjectProperty.isVerdierLeftLocalizing_iff, CategoryTheory.ObjectProperty.IsVerdierLeftLocalizing.fullyFaithful]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third is (2). The
+      other three are the dual statements. Statement (3) is not there.
+    checked: 2026-12-29
+
+def:orthogonal-subcategories:
+  - decl: [CategoryTheory.ObjectProperty.rightOrthogonal, CategoryTheory.ObjectProperty.leftOrthogonal]
+    match: definition
+    checked: 2026-12-29
+
+thm:orthogonals-and-local-objects:
+  - decl: [CategoryTheory.ObjectProperty.isLocal_trW, CategoryTheory.ObjectProperty.isColocal_trW, CategoryTheory.ObjectProperty.rightOrthogonal.map_bijective_of_isTriangulated, CategoryTheory.ObjectProperty.leftOrthogonal.map_bijective_of_isTriangulated]
+    match: same
+    note: >-
+      The first two declarations are (1), and the others are (2).
+    checked: 2026-12-29
+
+thm:orthogonals-are-thick:
+  - decl: [CategoryTheory.ObjectProperty.rightOrthogonal, CategoryTheory.ObjectProperty.leftOrthogonal]
+    match: partial
+    note: >-
+      That the orthogonals are triangulated subcategories is said by
+      instances without names in the file Triangulated/Orthogonal.lean.
+      The retracts and (2) are not there.
+    checked: 2026-12-29
+
+def:t-structure:
+  - decl: CategoryTheory.Triangulated.TStructure
+    match: definition
+    note: >-
+      The definition in Mathlib has the two families of subcategories
+      for all integers.
+    checked: 2026-12-29
+
+prop:translates-of-a-t-structure:
+  - decl: [CategoryTheory.Triangulated.TStructure.isLE_shift_iff, CategoryTheory.Triangulated.TStructure.isGE_shift_iff, CategoryTheory.Triangulated.TStructure.le_monotone, CategoryTheory.Triangulated.TStructure.ge_antitone, CategoryTheory.Triangulated.TStructure.zero_of_isLE_of_isGE, CategoryTheory.Triangulated.TStructure.exists_triangle]
+    match: partial
+    note: >-
+      The first four declarations are (1), the fifth is (2), and the
+      last one is (3). Statement (4) is not there.
+    checked: 2026-12-29
+
+thm:truncation-functors:
+  - decl: [CategoryTheory.Triangulated.TStructure.truncLE, CategoryTheory.Triangulated.TStructure.truncLEι, CategoryTheory.Triangulated.TStructure.liftTruncLE, CategoryTheory.Triangulated.TStructure.truncGE, CategoryTheory.Triangulated.TStructure.truncGEπ, CategoryTheory.Triangulated.TStructure.descTruncGE, CategoryTheory.Triangulated.TStructure.triangleLEGE, CategoryTheory.Triangulated.TStructure.triangleLEGE_distinguished, CategoryTheory.Triangulated.TStructure.triangle_map_exists, CategoryTheory.Triangulated.TStructure.triangle_map_ext, CategoryTheory.Triangulated.TStructure.triangle_iso_exists]
+    match: partial
+    note: >-
+      The first six declarations are the truncation functors and their
+      universal properties, and the next two are the triangle in (2).
+      The last three are the existence of the isomorphism in (3) and the
+      uniqueness of morphisms of such triangles. The adjunctions in (1)
+      and the uniqueness of the arrow in (2) are not stated.
+    checked: 2026-12-29
+
+thm:orthogonality-for-t-structures:
+  - decl: [CategoryTheory.Triangulated.TStructure.isLE_iff_orthogonal, CategoryTheory.Triangulated.TStructure.isLE_iff_isIso_truncLEι_app, CategoryTheory.Triangulated.TStructure.isLE_iff_isZero_truncGT_obj, CategoryTheory.Triangulated.TStructure.isGE_iff_orthogonal, CategoryTheory.Triangulated.TStructure.isGE_iff_isIso_truncGEπ_app, CategoryTheory.Triangulated.TStructure.isGE_iff_isZero_truncLE_obj, CategoryTheory.Triangulated.TStructure.isLE₂, CategoryTheory.Triangulated.TStructure.isGE₂, CategoryTheory.Triangulated.TStructure.isIso₁_truncLE_map_of_isGE, CategoryTheory.Triangulated.TStructure.isIso₂_truncGE_map_of_isLE, CategoryTheory.Triangulated.TStructure.isIso_truncLE_map_iff]
+    match: partial
+    note: >-
+      The first six declarations are (1), the next two are the first
+      sentence of (2), the next two are (3), and the last one is (4).
+      The second sentence of (2) is not stated.
+    checked: 2026-12-29
+
+thm:composition-of-truncations:
+  - decl: [CategoryTheory.Triangulated.TStructure.isIso_truncLE_map_truncLEι_app, CategoryTheory.Triangulated.TStructure.isIso_truncGE_map_truncGEπ_app, CategoryTheory.Triangulated.TStructure.truncGELTToLTGE, CategoryTheory.Triangulated.TStructure.truncGELTToLTGE_app_pentagon, CategoryTheory.Triangulated.TStructure.truncGELTToLTGE_app_pentagon_uniqueness, CategoryTheory.Triangulated.TStructure.truncGELTIsoLTGE, CategoryTheory.Triangulated.TStructure.triangleLTLTGELT, CategoryTheory.Triangulated.TStructure.triangleLTLTGELT_distinguished]
+    match: partial
+    note: >-
+      The first two declarations are (1), the next four are the first
+      two sentences of (3), and the last two are the first triangle in
+      (4). Mathlib uses the truncation below a bound instead of the one
+      up to a bound. Statement (2) is said by instances without names in
+      the same file.
+    checked: 2026-12-29
+
+def:bounded-objects-of-a-t-structure:
+  - decl: [CategoryTheory.Triangulated.TStructure.plus, CategoryTheory.Triangulated.TStructure.minus, CategoryTheory.Triangulated.TStructure.bounded]
+    match: definition
+    note: >-
+      Non-degenerate and bounded t-structures have no names.
+    checked: 2026-12-29
+
+def:admissible-arrow:
+  - decl: CategoryTheory.Triangulated.AbelianSubcategory.admissibleMorphism
+    match: definition
+    checked: 2026-12-29
+
+prop:kernels-of-admissible-arrows:
+  - decl: [CategoryTheory.Triangulated.AbelianSubcategory.isLimitKernelFork, CategoryTheory.Triangulated.AbelianSubcategory.isColimitCokernelCofork, CategoryTheory.Triangulated.AbelianSubcategory.hasKernel_of_admissibleMorphism, CategoryTheory.Triangulated.AbelianSubcategory.hasCokernel_of_admissibleMorphism]
+    match: same
+    checked: 2026-12-29
+
+thm:admissible-abelian-subcategories:
+  - decl: [CategoryTheory.Triangulated.AbelianSubcategory.isLimitKernelForkOfDistTriang, CategoryTheory.Triangulated.AbelianSubcategory.isColimitCokernelCoforkOfDistTriang, CategoryTheory.Triangulated.AbelianSubcategory.abelian, CategoryTheory.Triangulated.AbelianSubcategory.exists_distinguished_triangle_of_epi]
+    match: partial
+    note: >-
+      The first two declarations are the statements on kernels and
+      cokernels in (1), and the last two are the implication from (a) to
+      (b) in (2). The uniqueness of the third arrow and the converse are
+      not there.
+    checked: 2026-12-29
+
+def:heart-of-a-t-structure:
+  - decl: [CategoryTheory.Triangulated.TStructure.heart, CategoryTheory.Triangulated.TStructure.mem_heart_iff, CategoryTheory.Triangulated.TStructure.Heart, CategoryTheory.Triangulated.TStructure.ιHeart]
+    match: definition
+    note: >-
+      The cohomology with values in the heart is not defined.
+    checked: 2026-12-29
+
+def:t-exact-functor:
+  - decl: [CategoryTheory.Functor.LeftTExact, CategoryTheory.Functor.RightTExact, CategoryTheory.Functor.TExact]
+    match: definition
+    checked: 2026-12-29
+
+thm:induced-t-structures:
+  - decl: [CategoryTheory.ObjectProperty.HasInducedTStructure, CategoryTheory.ObjectProperty.tStructure, CategoryTheory.ObjectProperty.HasInducedTStructure.mk', CategoryTheory.ObjectProperty.mem_of_hasInducedTStructure, CategoryTheory.Triangulated.TStructure.onPlus, CategoryTheory.Triangulated.TStructure.onMinus, CategoryTheory.Triangulated.TStructure.onBounded]
+    match: partial
+    note: >-
+      The first four declarations are the equivalence in (1), and the
+      last three are (3). Statement (2) is an instance without a name in
+      the same file. The truncation functors and the heart of the
+      subcategory are not there.
+    checked: 2026-12-29
+
+def:spectral-object-in-a-triangulated-category:
+  - decl: [CategoryTheory.Triangulated.SpectralObject, CategoryTheory.Triangulated.SpectralObject.triangle, CategoryTheory.Triangulated.SpectralObject.triangle_distinguished, CategoryTheory.Triangulated.SpectralObject.δ_naturality, CategoryTheory.Triangulated.SpectralObject.Hom]
+    match: definition
+    note: >-
+      Mathlib allows an arbitrary category as index, and takes the
+      objects for its arrows.
+    checked: 2026-12-29
+
+prop:images-of-spectral-objects:
+  - decl: [CategoryTheory.Triangulated.SpectralObject.precomp, CategoryTheory.Triangulated.SpectralObject.mapTriangulatedFunctor, CategoryTheory.Triangulated.SpectralObject.mapHomologicalFunctor]
+    match: same
+    checked: 2026-12-29
+
+thm:spectral-object-of-truncations:
+  - decl: [CategoryTheory.Triangulated.TStructure.spectralObject, CategoryTheory.Triangulated.TStructure.spectralObjectFunctor, CategoryTheory.Triangulated.TStructure.ω₁, CategoryTheory.Triangulated.TStructure.triangleω₁δ_distinguished]
+    match: partial
+    note: >-
+      The spectral object and its naturality. The uniqueness and the
+      description of the values are not stated.
+    checked: 2026-12-29

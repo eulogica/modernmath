@@ -250,4 +250,4 @@ Guitart introduced exact squares in a series of papers that began in 1980. Malts
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises exact squares in the directory `Mathlib/CategoryTheory/GuitartExact`, with their composition, their opposites, their products, and their relation to pointwise Kan extensions. The links do not cover {prf:ref}`thm-exact-squares-and-adjoint-functors` and {prf:ref}`thm-exactness-by-base-change`, the parts of {prf:ref}`prop-examples-of-exact-squares` on comma categories and final functors, and the examples.
+In Mathlib, Joël Riou formalises exact squares in the directory `Mathlib/CategoryTheory/GuitartExact`, with their composition, their opposites, their products, and their relation to pointwise Kan extensions. The links do not cover {prf:ref}`thm-exact-squares-and-adjoint-functors`, the converse in {prf:ref}`thm-exactness-by-base-change`, the parts of {prf:ref}`prop-examples-of-exact-squares` on comma categories and final functors, and the examples.

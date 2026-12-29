@@ -205,4 +205,4 @@ Beilinson, Bernstein, and Deligne prove that the heart of a t-structure is an ab
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises admissible arrows and the criterion for abelian subcategories in `Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean`, and the heart in `Heart.lean` in the same directory. The links do not cover the statements on the cohomology with values in the heart, on extensions, and on bounded t-structures.
+In Mathlib, Joël Riou formalises admissible arrows and the criterion for abelian subcategories in `Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean`, and the heart in `Heart.lean` in the same directory. The links do not cover the statement that the heart is abelian and the statements on the cohomology with values in the heart, on extensions, and on bounded t-structures.
