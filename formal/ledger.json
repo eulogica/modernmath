@@ -4731,6 +4731,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AffineMap.image_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Hull.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:operations-on-polyhedra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AffineMap.isAffineMap",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
@@ -96558,6 +96571,7 @@
   "kind": "theorem",
   "line": 63,
   "labels": [
+   "thm:existence-of-vertices",
    "thm:krein-milman"
   ],
   "sha256": null,
@@ -151169,7 +151183,8 @@
   "kind": "theorem",
   "line": 36,
   "labels": [
-   "thm:convex-derivative"
+   "thm:convex-derivative",
+   "thm:first-order-criterion-for-convexity"
   ],
   "sha256": null,
   "group": 2,
@@ -170490,6 +170505,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PointedCone.DualFG.dual_of_fg",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/DualFinite.lean",
+  "kind": "lemma",
+  "line": 81,
+  "labels": [
+   "thm:finitely-generated-cones-are-polyhedral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PointedCone.dual",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
@@ -179778,6 +179806,19 @@
   "labels": [
    "lem:order-distance-norm",
    "thm:farkas-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProperCone.relative_hyperplane_separation",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Cone/InnerDual.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "ex:farkas-lemma-closed-cones"
   ],
   "sha256": null,
   "group": 2,
@@ -195592,6 +195633,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.exposedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Exposed.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "def:face-of-a-polyhedron"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.extremePoints",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Extreme.lean",
@@ -195599,6 +195653,19 @@
   "line": 70,
   "labels": [
    "def:extreme-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.extremePoints_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict/Extreme.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "ex:cube-simplex-cross-polytope"
   ],
   "sha256": null,
   "group": 2,
@@ -202178,7 +202245,8 @@
   "kind": "theorem",
   "line": 157,
   "labels": [
-   "thm:convex-derivative"
+   "thm:convex-derivative",
+   "thm:first-order-criterion-for-convexity"
   ],
   "sha256": null,
   "group": 2,
@@ -233871,7 +233939,6 @@
   "kind": "theorem",
   "line": 95,
   "labels": [
-   "cor:polytope-convex-hull-of-vertices",
    "thm:krein-milman"
   ],
   "sha256": null,
@@ -236544,6 +236611,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexHull_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "theorem",
+  "line": 476,
+  "labels": [
+   "prop:operations-on-polyhedra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexHull_eq_union",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Caratheodory.lean",
@@ -237948,6 +238028,7 @@
   "kind": "theorem",
   "line": 167,
   "labels": [
+   "ex:birkhoff-polytope",
    "thm:birkhoff-von-neumann"
   ],
   "sha256": null,
@@ -240666,6 +240747,19 @@
   "labels": [
    "ex:birkhoff-polytope",
    "thm:birkhoff-von-neumann"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "extremePoints_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Extreme.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "ex:cube-simplex-cross-polytope"
   ],
   "sha256": null,
   "group": 2,
@@ -244847,6 +244941,19 @@
   "line": 261,
   "labels": [
    "def:associated-prime-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isBounded_iff_asymptoticCone_subset_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Affine/AsymptoticCone.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:recession-cone-of-a-polyhedron"
   ],
   "sha256": null,
   "group": 2,
@@ -251600,6 +251707,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_exposedPoints_iff_exposed_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Exposed.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:vertices-of-a-polyhedron"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mem_interior_iff_mem_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Neighborhoods.lean",
@@ -258217,6 +258337,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "strictConvexOn_of_deriv2_pos'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:second-order-criterion-for-convexity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "strictConvexOn_rpow",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
@@ -261247,6 +261380,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "zero_mem_tangentConeAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/TangentCone/Basic.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:tangent-cone-and-local-minimisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "zeta_eq_tsum_one_div_nat_add_one_cpow",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
@@ -261827,6 +261973,19 @@
   "line": 40,
   "labels": [
    "thm:barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineIndependent.isExtreme_convexHull",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Extreme.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "ex:cube-simplex-cross-polytope"
   ],
   "sha256": null,
   "group": 2,
@@ -267026,6 +267185,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.convexOn_quadraticEnergy",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+  "kind": "theorem",
+  "line": 420,
+  "labels": [
+   "ex:convex-functions-of-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMap.convexOn_quadraticEnergy_of_sub_nonneg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
@@ -267783,6 +267955,19 @@
   "line": 65,
   "labels": [
    "thm:kkt-conditions-for-convex-programs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.isMinOn_quadraticEnergy_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "ex:convex-functions-of-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -269316,6 +269501,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Convex.recessionCone_eq_asymptoticCone",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Recession/Basic.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:recession-cone-of-a-polyhedron"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Convex.toPointwiseConvergenceCLM_mem_closure_image_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/WeakOperatorTopology.lean",
@@ -269337,6 +269535,19 @@
   "line": 184,
   "labels": [
    "thm:first-order-criterion-for-convexity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ConvexOn.add_mul_inv_smul_add_smul_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Perspective.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:operations-on-convex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -273110,6 +273321,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "HasStrictFDerivAt.exists_hasDerivAt_eventually_mem_preimage_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/TangentCone/LevelSet.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "lem:curves-in-a-level-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Heyting.Regular.coe_iInf",
   "source": "tauceti",
   "file": "TauCeti/Order/Heyting/Regular.lean",
@@ -274666,6 +274890,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCompact.convexHull_extremePoints",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MinkowskiCaratheodory.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "cor:polytope-convex-hull-of-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompact.exists_mapClusterPt_of_comp",
   "source": "tauceti",
   "file": "TauCeti/Topology/MapClusterPt.lean",
@@ -274927,11 +275164,37 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsExposed.subset_intrinsicFrontier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Exposed.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:faces-of-a-polyhedron"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsExposed.trans_of_isConvexPolyhedron",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convex/Polyhedron/Face.lean",
   "kind": "theorem",
   "line": 226,
+  "labels": [
+   "prop:faces-of-a-polyhedron"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsExtreme.isConvexPolyhedron",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/Face.lean",
+  "kind": "theorem",
+  "line": 167,
   "labels": [
    "prop:faces-of-a-polyhedron"
   ],
@@ -275156,7 +275419,8 @@
   "kind": "theorem",
   "line": 215,
   "labels": [
-   "thm:karush-kuhn-tucker"
+   "thm:karush-kuhn-tucker",
+   "thm:kkt-conditions-for-convex-programs"
   ],
   "sha256": null,
   "group": 2,
@@ -279607,6 +279871,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.exists_nonneg_vecMul_eq_of_isMaxOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/LinearProgram.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:complementary-slackness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_perm_sum_le_sum_mul_of_mem_doublyStochastic",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/DoublyStochasticMatrix.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "ex:transport-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_primal_of_dual_upper_bound",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Convex/LinearProgramming/Duality.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:duality-of-linear-programs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.exists_smith_normal_form_of_det_ne_zero",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
@@ -279980,7 +280283,8 @@
   "line": 144,
   "labels": [
    "thm:complementary-slackness",
-   "thm:duality-of-linear-programs"
+   "thm:duality-of-linear-programs",
+   "thm:optimal-solutions-of-linear-programs"
   ],
   "sha256": null,
   "group": 2,
@@ -280007,6 +280311,32 @@
   "line": 120,
   "labels": [
    "prop:rules-for-classical-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.mem_extremePoints_iff_forall_tight",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/IntegralVertex.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:vertices-of-a-polyhedron"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.mem_extremePoints_nonneg_iff_forall_tight",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/HoffmanKruskal.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:optimal-solutions-of-linear-programs"
   ],
   "sha256": null,
   "group": 2,
@@ -284150,6 +284480,19 @@
   "labels": [
    "prop:smooth-bump-functions",
    "thm:tangent-vectors-derivations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PointedCone.DualFG.fg",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Convex/Cone/FiniteGeneration.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:finitely-generated-cones-are-polyhedral"
   ],
   "sha256": null,
   "group": 2,
@@ -294678,6 +295021,19 @@
   "line": 50,
   "labels": [
    "ex:eigenvalue-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.LinearProgramming.diagonal_unbounded_and_dual_infeasible",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Geometry/Convex/LinearProgramming.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "cor:values-of-dual-linear-programs"
   ],
   "sha256": null,
   "group": 2,
@@ -305777,6 +306133,7 @@
   "kind": "theorem",
   "line": 248,
   "labels": [
+   "thm:kkt-conditions-for-convex-programs",
    "thm:tangent-cone-under-constraint-qualifications"
   ],
   "sha256": null,
@@ -314098,6 +314455,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.TransportMatrix.exists_forall_cost_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/OptimalTransport/Finite/Duality.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "ex:transport-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.TransportMatrix.forall_cost_le_iff_exists_forall_add_le_and_support_subset_contactSet",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/OptimalTransport/Finite/Duality.lean",
+  "kind": "theorem",
+  "line": 682,
+  "labels": [
+   "ex:transport-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.TriangleOrder.IsHyperbolic",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Basic.lean",
@@ -321843,6 +322226,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.convexOn_logPartition",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "ex:convex-functions-of-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.convexOn_of_hasFDerivAt_gradient",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convex/Hessian.lean",
@@ -321850,6 +322246,19 @@
   "line": 114,
   "labels": [
    "thm:second-order-criterion-for-convexity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.convex_epigraph_iInf_prod",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/EpigraphOperations.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:operations-on-convex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -324324,6 +324733,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.finrank_vectorSpan_lt_of_disjoint_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "prop:faces-of-a-polyhedron"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
@@ -325300,6 +325722,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasFDerivAt_softMaximum",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Log/SoftMaximum.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "ex:convex-functions-of-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasGeometricStructure_iff_exists_isQuotientCoveringMap",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/GeometricStructure/UniversalCover.lean",
@@ -325763,6 +326198,19 @@
   "line": 182,
   "labels": [
    "thm:henselian-valued-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hessianOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Linearization.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "def:gradient-on-a-hilbert-space"
   ],
   "sha256": null,
   "group": 2,
@@ -328416,6 +328864,19 @@
   "line": 331,
   "labels": [
    "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.l1Ball_eq_convexHull",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/L1Ball.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "ex:cube-simplex-cross-polytope"
   ],
   "sha256": null,
   "group": 2,
@@ -331992,6 +332453,19 @@
   "line": 223,
   "labels": [
    "cor:simultaneous-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.single_active_of_exterior_witness",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/Facet.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:facets-and-irredundant-systems"
   ],
   "sha256": null,
   "group": 2,

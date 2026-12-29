@@ -6,9 +6,10 @@ def:nonlinear-program:
     source: tauceti
     match: definition
     note: >-
-      The feasible set, for functions on a whole space without any assumption. The
-      program has no name of its own there, and a local minimiser is given by
-      IsLocalMinOn in Mathlib.
+      The feasible set, for functions on a whole space without any assumption. For
+      functions on an open set U, extend them by any values: the notions at a point of
+      U do not change. The program has no name of its own there, and a local minimiser
+      is given by IsLocalMinOn in Mathlib.
     checked: 2026-12-29
 
 def:tangent-cone-and-linearised-cone:
@@ -27,10 +28,11 @@ def:tangent-cone-and-linearised-cone:
     checked: 2026-12-29
 
 prop:tangent-cone-and-local-minimisers:
-  - decl: IsLocalMinOn.hasFDerivWithinAt_nonneg
+  - decl: [zero_mem_tangentConeAt, IsLocalMinOn.hasFDerivWithinAt_nonneg]
     match: partial
     note: >-
-      This is (2), for a local minimiser on any subset of a real normed space.
+      The first one says that the tangent cone contains 0, for the scalars ≥ 0. The
+      second one is (2), for a local minimiser on any subset of a real normed space.
     checked: 2026-12-29
   - decl: [TauCeti.isClosed_tangentConeAt, TauCeti.NonlinearProgramming.posTangentConeAt_feasibleSet_subset_linearizedCone]
     source: tauceti
@@ -72,6 +74,17 @@ prop:dual-form-of-the-mangasarian-fromovitz-condition:
     match: general
     note: >-
       The parts (1) and (2), in a real normed space.
+    checked: 2026-12-29
+
+lem:curves-in-a-level-set:
+  - decl: HasStrictFDerivAt.exists_hasDerivAt_eventually_mem_preimage_singleton
+    source: tauceti
+    match: partial
+    note: >-
+      For a map between Banach spaces with a surjective strict derivative whose kernel
+      has a closed complement, which is automatic in finite dimension. The curve has
+      the derivative d at 0, and it stays in the level set for t near 0. That it is of
+      class Cᵏ near 0 is not stated.
     checked: 2026-12-29
 
 thm:tangent-cone-under-constraint-qualifications:
@@ -123,7 +136,15 @@ thm:kkt-conditions-for-convex-programs:
       This is (1), for functions on a whole Hilbert space, with subgradients in place
       of gradients and with a linear equation Ax = b in another Hilbert space.
       Convexity is not assumed there: only the subgradients at the one point are used.
-      Part (2) was not found in Mathlib or in Tau Ceti at these commits.
+    checked: 2026-12-29
+  - decl: [TauCeti.NonlinearProgramming.abadieCQ_of_continuousAffineMap, IsLocalMinOn.kktMultipliers_nonempty_of_linearizedCone_subset]
+    source: tauceti
+    match: partial
+    note: >-
+      Together these two say that a minimiser has Karush-Kuhn-Tucker multipliers if all
+      constraints are affine, which is the case of (2) for affine functions gᵢ. The
+      case of the Slater condition was not found in Mathlib or in Tau Ceti at these
+      commits.
     checked: 2026-12-29
 
 thm:second-order-kkt-conditions:
@@ -138,14 +159,18 @@ thm:second-order-kkt-conditions:
     checked: 2026-12-29
 
 thm:optimal-solutions-of-linear-programs:
-  - decl: [Matrix.exists_mem_extremePoints_dotProduct_le, Matrix.exists_isMaxOn]
+  - decl: [Matrix.exists_mem_extremePoints_dotProduct_le, Matrix.exists_isMaxOn, Matrix.linearProgramming_duality, Matrix.mem_extremePoints_nonneg_iff_forall_tight]
     source: tauceti
     match: partial
     note: >-
-      The existence of an optimal solution, and of a vertex at least as good as a
-      given point, for the constraints Mx ≤ r over any ordered field, under the
-      condition that Mu ≤ 0 implies u = 0. So the feasible sets are bounded. The parts
-      (2) and (3) are not in this list.
+      The first two give a vertex at least as good as a given point, and an optimal
+      solution, for the constraints Mx ≤ r over any ordered field, under the condition
+      that Mu ≤ 0 implies u = 0. So the feasible sets are bounded. The third one gives
+      an optimal solution for the constraints Ax = b, x ≥ 0 over the real numbers if the
+      program is feasible and has a finite value. The last one is the criterion for a
+      vertex in (2), for the constraints Ax ≤ b, x ≥ 0 over any ordered field, where
+      equations are written as two inequalities. That the optimal solutions form a
+      face, and part (3), are not in this list.
     checked: 2026-12-29
 
 prop:weak-duality-of-linear-programs:
@@ -159,31 +184,51 @@ prop:weak-duality-of-linear-programs:
     checked: 2026-12-29
 
 thm:duality-of-linear-programs:
-  - decl: Matrix.linearProgramming_duality
+  - decl: [Matrix.linearProgramming_duality, Matrix.exists_primal_of_dual_upper_bound]
     source: tauceti
     match: partial
     note: >-
-      For the problem to minimise c·x under Ax = b, x ≥ 0, if it is feasible and
-      bounded below. The hypothesis that the dual program is feasible with a finite
-      value, and the general form of the programs, are not treated there.
+      For the problem to minimise c·x under Ax = b, x ≥ 0 and its dual problem to
+      maximise b·y under Aᵀy ≤ c. The first declaration assumes that the first
+      problem is feasible and bounded below. If instead the dual problem is feasible
+      and bounded above, then the second declaration gives a feasible point of the
+      first problem, which is bounded below by
+      Proposition~\ref{prop:weak-duality-of-linear-programs}. The general form of the
+      programs is not treated there.
     checked: 2026-12-29
 
 cor:values-of-dual-linear-programs:
-  - decl: [Matrix.dual_infeasible_or_unbounded_of_primal_infeasible, Matrix.primal_infeasible_or_unbounded_of_dual_infeasible]
+  - decl: [Matrix.dual_infeasible_or_unbounded_of_primal_infeasible, Matrix.primal_infeasible_or_unbounded_of_dual_infeasible, TauCeti.Examples.LinearProgramming.diagonal_unbounded_and_dual_infeasible]
     source: tauceti
     match: partial
     note: >-
       For the constraints Ax = b, x ≥ 0, over any ordered field: if one program is not
-      feasible, then the other one is not feasible or is unbounded. That each case
-      occurs is not stated.
+      feasible, then the other one is not feasible or is unbounded. The last
+      declaration is an example over the real numbers in which one program is
+      unbounded and the other one is not feasible. That the case (d) occurs is not
+      stated.
     checked: 2026-12-29
 
 thm:complementary-slackness:
-  - decl: [Matrix.primal_objective_eq_dual_objective_iff, Matrix.linearProgramming_duality]
+  - decl: [Matrix.primal_objective_eq_dual_objective_iff, Matrix.linearProgramming_duality, Matrix.exists_nonneg_vecMul_eq_of_isMaxOn]
     source: tauceti
     match: partial
     note: >-
-      For the constraints Ax = b, x ≥ 0: the two values are equal if and only if all
-      products of the slackness conditions are 0, and optimal solutions with equal
-      values exist.
+      The first two are for the constraints Ax = b, x ≥ 0: the two values are equal if
+      and only if all products of the slackness conditions are 0, and optimal
+      solutions with equal values exist. The third one is for the constraints Ax ≤ b,
+      over any ordered field: if x is an optimal solution, then there is a feasible y
+      of the dual program with the slackness conditions.
+    checked: 2026-12-29
+
+ex:transport-problem:
+  - decl: [TauCeti.TransportMatrix.exists_forall_cost_le, TauCeti.TransportMatrix.forall_cost_le_iff_exists_forall_add_le_and_support_subset_contactSet, Matrix.exists_perm_sum_le_sum_mul_of_mem_doublyStochastic]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the existence of an optimal solution and the criterion for
+      optimality in (1), for amounts with the sum 1. The case of a sum τ > 0 follows
+      by division by τ. The third one is the statement on the minimum in (3): for
+      every doubly stochastic matrix there is a permutation whose cost is at most
+      that of the matrix. Part (2) on integral solutions is not in this list.
     checked: 2026-12-29

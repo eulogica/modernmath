@@ -326,14 +326,23 @@ lem:conic-caratheodory:
     checked: 2026-12-29
 
 thm:finitely-generated-cones-are-polyhedral:
-  - decl: [Submodule.FG.cone_dual_dual_flip_id, PointedCone.fg_iff_dualFG]
+  - decl: PointedCone.DualFG.dual_of_fg
+    match: partial
+    note: >-
+      The dual cone of a finitely generated cone is given by finitely many
+      inequalities, for any bilinear pairing of modules over an ordered commutative
+      ring. By the last declaration of the next item it is then finitely generated.
+    checked: 2026-12-29
+  - decl: [Submodule.FG.cone_dual_dual_flip_id, PointedCone.fg_iff_dualFG, PointedCone.DualFG.fg]
     source: tauceti
     match: partial
     note: >-
-      The equality C** = C of (1), in a vector space of any dimension, and the
-      equivalence in (2), in a space of finite dimension over an ordered field. The
-      dual cone consists of linear functionals. That the cone is closed for K = ℝ and
-      that C* is finitely generated follow, and they are not stated in these two
+      The equality C** = C of (1), in a vector space of any dimension, the equivalence
+      in (2), in a space of finite dimension over an ordered field, and the
+      implication of (2) from inequalities to generators for any bilinear pairing.
+      The dual cone consists of linear functionals. That the cone is closed for K = ℝ
+      follows from the links of Theorem~\ref{thm:minkowski-weyl} and
+      Proposition~\ref{prop:operations-on-polyhedra}, and it is not stated in these
       declarations.
     checked: 2026-12-29
 
@@ -347,6 +356,15 @@ prop:linear-inequalities-field-extension:
       homomorphism from K. Strict inequalities are not included.
     checked: 2026-12-29
 
+ex:farkas-lemma-closed-cones:
+  - decl: ProperCone.relative_hyperplane_separation
+    match: related
+    note: >-
+      The statement that holds for closed convex cones in Hilbert spaces: the condition
+      on y characterises the points b of the closure of f(C). The example shows that
+      the closure cannot be omitted.
+    checked: 2026-12-29
+
 def:polyhedron:
   - decl: [TauCeti.IsConvexPolyhedron, TauCeti.polyhedron]
     source: tauceti
@@ -355,68 +373,92 @@ def:polyhedron:
       The first one is the property of a subset of a real topological vector space to
       be the set of solutions of finitely many inequalities gᵢ(x) ≤ 0 with continuous
       affine functions gᵢ. The second one is the set of the x with cⱼ ≤ fⱼ(x) for a
-      family of linear functionals over any ordered field. A polytope has no name of
-      its own there, and is written as the convex hull of a finite set.
+      family of linear functionals over any ordered field. It is a polyhedron if the
+      family is finite. A polytope has no name of its own there, and is written as the
+      convex hull of a finite set.
     checked: 2026-12-29
 
 prop:operations-on-polyhedra:
+  - decl: [AffineMap.image_convexHull, convexHull_add]
+    match: partial
+    note: >-
+      This gives (3): the image of the convex hull of S under an affine map is the
+      convex hull of the image of S, and the sum of the convex hulls of S and T is the
+      convex hull of S + T. If S and T are finite, then so are these sets.
+    checked: 2026-12-29
   - decl: [TauCeti.IsConvexPolyhedron.preimage, TauCeti.IsConvexPolyhedron.inter, TauCeti.isConvexPolyhedron_univ, TauCeti.IsConvexPolyhedron.isClosed]
     source: tauceti
     match: partial
     note: >-
       Preimages under continuous affine maps and intersections, the case of the whole
       space, and that a polyhedron is closed. The product in (1) is an intersection
-      of two preimages. The images and sums of (2) and (3) are not in this list.
+      of two preimages. The images and sums of polyhedra in (2) are not in this list.
     checked: 2026-12-29
 
 def:face-of-a-polyhedron:
-  - decl: [IsExposed, ContinuousLinearMap.toExposed]
+  - decl: [IsExposed, ContinuousLinearMap.toExposed, Set.exposedPoints]
     match: definition
     note: >-
       The faces of a polyhedron are its exposed subsets: the empty set, and the sets
       of the points at which a continuous linear functional takes its maximum. The
-      definition is for subsets of a topological vector space. There is no name for
-      an edge or a facet in this list.
+      vertices are its exposed points, that is, the points x for which {x} is an
+      exposed subset. The definitions are for subsets of a topological vector space.
+      There is no name for an edge or a facet in this list.
     checked: 2026-12-29
 
 prop:faces-of-a-polyhedron:
-  - decl: [TauCeti.isExposed_setOf_active, IsExposed.eq_setOf_active, TauCeti.IsConvexPolyhedron.finite_setOf_isExposed, IsExposed.trans_of_isConvexPolyhedron, TauCeti.vectorSpan_setOf_active_eq, TauCeti.direction_affineSpan_setOf_forall_le, IsExtreme.isExposed_of_isConvexPolyhedron]
-    source: tauceti
-    match: partial
-    note: >-
-      The first three are (1), without the number 2^m + 1. The fourth one is the
-      statement on faces of faces in (2). The next two describe the direction of the
-      affine span as in (3), as an intersection of kernels. The last one is one half
-      of (5); the other half is IsExposed.isExtreme in Mathlib. Part (4) is not in
-      this list.
-    checked: 2026-12-29
   - decl: [IsExposed.inter, IsExposed.isExtreme]
     match: partial
     note: >-
       The intersection of two faces in (2), and one half of (5), for exposed subsets
       of any set.
     checked: 2026-12-29
-
-thm:vertices-of-a-polyhedron:
-  - decl: [TauCeti.mem_extremePoints_polyhedron_iff, TauCeti.finite_extremePoints_polyhedron]
+  - decl: [TauCeti.isExposed_setOf_active, IsExposed.eq_setOf_active, TauCeti.IsConvexPolyhedron.finite_setOf_isExposed, IsExtreme.isConvexPolyhedron, IsExposed.trans_of_isConvexPolyhedron, TauCeti.vectorSpan_setOf_active_eq, TauCeti.direction_affineSpan_setOf_forall_le, IsExposed.subset_intrinsicFrontier, TauCeti.finrank_vectorSpan_lt_of_disjoint_intrinsicInterior, IsExtreme.isExposed_of_isConvexPolyhedron]
     source: tauceti
     match: partial
     note: >-
-      The equivalence of (b) and (c), over any ordered field, where (c) says that 0
-      is the only vector at which all active functionals vanish, and that the number
-      of extreme points is finite. For (a) and (b) see the links of
-      Proposition~\ref{prop:faces-of-a-polyhedron}(5). The bound for the number of
-      vertices is not in this list.
+      The first four are (1), without the number 2^m + 1. The fifth one is the
+      statement on faces of faces in (2). The next two describe the direction of the
+      affine span as in (3), as an intersection of kernels. The next two give (4): a
+      face F of G with F ≠ G lies in the relative boundary of G, and a nonempty convex
+      subset of the relative boundary has a smaller dimension. The last one is one
+      half of (5); the other half is IsExposed.isExtreme in Mathlib.
+    checked: 2026-12-29
+
+thm:vertices-of-a-polyhedron:
+  - decl: mem_exposedPoints_iff_exposed_singleton
+    match: partial
+    note: >-
+      The equivalence of (a) and (d), for any subset of a topological vector space: a
+      point with the property in (d) is called an exposed point.
+    checked: 2026-12-29
+  - decl: [Matrix.mem_extremePoints_iff_forall_tight, TauCeti.mem_extremePoints_polyhedron_iff, TauCeti.finite_extremePoints_polyhedron]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the equivalence of (b) and (c), over any ordered field, for
+      the system Ax ≤ b and for a family of linear functionals. The condition (c) says
+      there that 0 is the only vector at which all active functionals vanish. The
+      third one says that there are only finitely many extreme points, without the
+      bound of the theorem. For (a) and (b) see the links of
+      Proposition~\ref{prop:faces-of-a-polyhedron}(5).
     checked: 2026-12-29
 
 thm:existence-of-vertices:
+  - decl: IsCompact.extremePoints_nonempty
+    match: partial
+    note: >-
+      The existence of a vertex if P is bounded, for extreme points of a nonempty
+      compact set in a real locally convex Hausdorff space.
+    checked: 2026-12-29
   - decl: Matrix.exists_mem_extremePoints_dotProduct_le
     source: tauceti
     match: partial
     note: >-
       Only for systems for which Mu ≤ 0 implies u = 0, that is, for bounded
       polyhedra, over any ordered field. Then every linear function takes a value at
-      some vertex that is at least the value at a given point.
+      some vertex that is at least the value at a given point. The equivalence for
+      unbounded polyhedra was not found in Mathlib or in Tau Ceti at these commits.
     checked: 2026-12-29
 
 thm:minkowski-weyl:
@@ -424,55 +466,86 @@ thm:minkowski-weyl:
     source: tauceti
     match: same
     note: >-
-      For a real topological vector space of finite dimension.
+      For a real Hausdorff topological vector space of finite dimension.
     checked: 2026-12-29
 
 cor:polytope-convex-hull-of-vertices:
-  - decl: TauCeti.isConvexPolyhedron_and_isBounded_iff_convexHull
+  - decl: extremePoints_convexHull_subset
+    match: partial
+    note: >-
+      The second statement of (2), for extreme points of the convex hull of any set S.
+      Together with the declarations of the next item this is the whole corollary.
+    checked: 2026-12-29
+  - decl: [TauCeti.isConvexPolyhedron_and_isBounded_iff_convexHull, IsCompact.convexHull_extremePoints]
     source: tauceti
     match: partial
     note: >-
-      This is (1).
-    checked: 2026-12-29
-  - decl: [extremePoints_convexHull_subset, closure_convexHull_extremePoints]
-    match: partial
-    note: >-
-      The second statement of (2) for the convex hull of any set S, and the
-      Krein-Milman theorem. The extreme points of the convex hull of a finite set are
-      finite in number, so their convex hull is closed, and the first statement of
-      (2) follows.
+      The first one is (1). The second one is the first statement of (2), for every
+      compact convex set in a real normed space of finite dimension. The vertices are
+      the extreme points by Theorem~\ref{thm:vertices-of-a-polyhedron}.
     checked: 2026-12-29
 
 prop:recession-cone-of-a-polyhedron:
-  - decl: [Set.recessionCone, Set.recessionCone_setOf_forall_eq, Matrix.exists_isMaxOn]
+  - decl: isBounded_iff_asymptoticCone_subset_singleton
+    match: partial
+    note: >-
+      The second statement of (2), for any subset of a space of finite dimension, with
+      the asymptotic cone. For a nonempty closed convex set the asymptotic cone is the
+      recession cone, by the last declaration of the next item.
+    checked: 2026-12-29
+  - decl: [Set.recessionCone, Set.recessionCone_setOf_forall_eq, Matrix.exists_isMaxOn, Convex.recessionCone_eq_asymptoticCone]
     source: tauceti
     match: partial
     note: >-
       The definition of the recession cone, its description by the homogeneous
-      inequalities in (1), and the existence of a maximum in (3), but only under the
-      condition that Mu ≤ 0 implies u = 0. The parts (2) and (4) are not in this list.
+      inequalities in (1), the existence of a maximum in (3), but only under the
+      condition that Mu ≤ 0 implies u = 0, and the equality with the asymptotic cone of
+      Mathlib. The first statement of (2) and part (4) are not in this list.
     checked: 2026-12-29
 
 thm:facets-and-irredundant-systems:
-  - decl: [TauCeti.IsConvexPolyhedron.exists_irredundant_presentation, TauCeti.exists_pos_smul_eq_of_activeSet_eq_singleton, TauCeti.polyhedron_eq_iff_exists_equiv, TauCeti.IsConvexPolyhedron.intrinsicFrontier_eq_sUnion_facets]
+  - decl: [TauCeti.single_active_of_exterior_witness, TauCeti.polyhedron_eq_iff_exists_equiv, TauCeti.exists_pos_smul_eq_of_activeSet_eq_singleton, TauCeti.IsConvexPolyhedron.exists_irredundant_presentation, TauCeti.IsConvexPolyhedron.intrinsicFrontier_eq_sUnion_facets]
     source: tauceti
     match: partial
     note: >-
-      The third declaration is (3), where a system is called irredundant if its
-      functionals are not 0 and if for every inequality there is a point at which
-      only this one is active. The first one gives such a system for every
-      polyhedron, in its affine span, whose inequalities define faces of codimension
-      one. The last one says that the relative boundary is the union of the facets.
-      That every facet comes from an inequality of a given irredundant system, and
-      part (2), are not stated.
+      The first declaration assumes that for every inequality some point violates only
+      this one, which is the condition of the theorem. It says that the direction of
+      the affine span of every Fᵢ is the kernel of aᵢ, and that some point of P lies
+      in Fᵢ and in no other Fⱼ. So every Fᵢ is a facet, and the map in (1) is
+      injective. The second one is (3), for systems with nonzero functionals in which
+      every inequality is the only active one at some point. The third one is a step
+      of its proof: an inequality that is the only active one at some point occurs in
+      every other system, up to a positive factor. The last two say that every
+      polyhedron has such a system in its affine span, and that its relative boundary
+      is the union of its facets. That the map in (1) is surjective, and part (2), are
+      not stated.
+    checked: 2026-12-29
+
+ex:cube-simplex-cross-polytope:
+  - decl: [extremePoints_pi, Set.extremePoints_Icc]
+    match: partial
+    note: >-
+      The two give the vertices of the cube in (1), as extreme points: those of a
+      product are the products of extreme points, and those of [-1, 1] are -1 and 1.
+    checked: 2026-12-29
+  - decl: [AffineIndependent.isExtreme_convexHull, TauCeti.l1Ball_eq_convexHull]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one says that the convex hull of some of the points v₀, …, v_d is a
+      face of the simplex in (2), in the form of
+      Proposition~\ref{prop:faces-of-a-polyhedron}(5). The second one says that the
+      cross-polytope in (3) is the convex hull of 0 and the points ±eᵢ. That a simplex
+      has no other faces, and the numbers of faces and facets, are not in this list.
     checked: 2026-12-29
 
 ex:birkhoff-polytope:
-  - decl: extremePoints_doublyStochastic
+  - decl: [extremePoints_doublyStochastic, doublyStochastic_eq_convexHull_permMatrix]
     match: partial
     note: >-
-      The extreme points in (1), over any linearly ordered field. The dimension and
-      the facets are not in this list.
+      This is (1), over any linearly ordered field: the extreme points of the set of
+      doubly stochastic matrices, and that this set is their convex hull. The
+      dimension and the facets are not in this list.
     checked: 2026-12-29
 
 def:gradient-on-a-hilbert-space:
@@ -483,26 +556,48 @@ def:gradient-on-a-hilbert-space:
       function is not differentiable. The Hessian matrix was not found in Mathlib at
       this commit.
     checked: 2026-12-29
+  - decl: TauCeti.hessianOperator
+    source: tauceti
+    match: definition
+    note: >-
+      The derivative of the gradient, as a linear operator on a real Hilbert space. On
+      ℝⁿ it is the multiplication by the Hessian matrix if f is twice differentiable at
+      x. If the gradient is not differentiable at x, then the operator is 0.
+    checked: 2026-12-29
 
 thm:first-order-criterion-for-convexity:
+  - decl: [MonotoneOn.convexOn_of_deriv, StrictMonoOn.strictConvexOn_of_deriv]
+    match: partial
+    note: >-
+      The implication from (c) to (a) and the corresponding one for strict convexity,
+      for functions of one real variable.
+    checked: 2026-12-29
   - decl: [ConvexOn.add_le_of_hasFDerivWithinAt, StrongConvexOn.le_inner_gradient_sub_of_differentiableAt, StrictConvexOn.fderiv_lt_sub_of_mem_closure]
     source: tauceti
     match: partial
     note: >-
       The implications from (a) to (b), in any normed space, from (a) to (c), as the
       case m = 0 of a statement on strongly convex functions, and from strict
-      convexity to the strict inequality in (b). The converse implications were not
-      found in Mathlib or in Tau Ceti at these commits.
+      convexity to the strict inequality in (b). The last one assumes that the
+      function is also convex on the closure of the open set. So it is applied to a
+      smaller open convex set that contains x and y and whose closure lies in U. The
+      converse implications in more than one variable were not found in Mathlib or in
+      Tau Ceti at these commits.
     checked: 2026-12-29
 
 thm:second-order-criterion-for-convexity:
+  - decl: strictConvexOn_of_deriv2_pos'
+    match: partial
+    note: >-
+      This is (2), for functions of one real variable.
+    checked: 2026-12-29
   - decl: [ConvexOn.fderiv_fderiv_self_nonneg, TauCeti.convexOn_of_hasFDerivAt_gradient]
     source: tauceti
     match: partial
     note: >-
       The two implications of (1). The second one is for a Hilbert space, with the
-      derivative of the gradient. The criterion (2) for strict convexity is not in
-      this list.
+      derivative of the gradient. The criterion (2) for strict convexity in more than
+      one variable was not found in Mathlib or in Tau Ceti at these commits.
     checked: 2026-12-29
 
 def:strongly-convex-function:
@@ -559,28 +654,45 @@ prop:operations-on-convex-functions:
   - decl: [ConvexOn.add, ConvexOn.smul, ConvexOn.sup, ConvexOn.comp_affineMap, ConvexOn.comp]
     match: partial
     note: >-
-      The parts (1), for the maximum of two functions, and (2), and the case k = 1 of
-      (3). The supremum of an infinite family, partial minimisation, and the
-      function sf(x/s) are not in this list.
+      The parts (1), for the maximum of two functions, and (2), and a case of (3). In
+      the last declaration the inner function takes values in any ordered module, for
+      example in ℝᵏ, but its image F(C) must be convex and takes the place of D. The
+      supremum of an infinite family was not found in Mathlib at this commit.
+    checked: 2026-12-29
+  - decl: [TauCeti.convex_epigraph_iInf_prod, ConvexOn.add_mul_inv_smul_add_smul_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is (4) for functions with values in [-∞, ∞], in terms of
+      epigraphs: here f is ∞ outside M. The second one is the inequality that says
+      that sf(x/s) is subadditive in (x, s), for a function f that is convex on the
+      whole space. Since sf(x/s) is positively homogeneous, this gives (5) in that
+      case.
     checked: 2026-12-29
 
 thm:convex-functions-are-locally-lipschitz:
   - decl: [ConvexOn.lipschitzOnWith_of_abs_le, ConvexOn.continuousOn_tfae, ConvexOn.locallyLipschitzOn]
     match: partial
     note: >-
-      The last two are (2) and (3). The first one is a version of (1): if |f| ≤ M on
-      the ball of radius r, then f has the Lipschitz constant 2M/ε on the ball of
-      radius r - ε.
+      The last two are (2) and (3). The first one says: if |f| ≤ M on the ball of
+      radius r, then f has the Lipschitz constant 2M/ε on the ball of radius r - ε. For
+      f - f(a), the radius 2r, and ε = r this gives (1), since |f - f(a)| ≤ M - f(a) on
+      the larger ball by convexity.
     checked: 2026-12-29
 
 ex:convex-functions-of-several-variables:
-  - decl: [TauCeti.iteratedFDeriv_two_softMaximum_apply, TauCeti.sup'_le_softMaximum, TauCeti.softMaximum_le_sup'_add_log_card_div]
+  - decl: [ContinuousLinearMap.convexOn_quadraticEnergy, ContinuousLinearMap.isMinOn_quadraticEnergy_iff, TauCeti.convexOn_logPartition, TauCeti.hasFDerivAt_softMaximum, TauCeti.iteratedFDeriv_two_softMaximum_apply, TauCeti.sup'_le_softMaximum, TauCeti.softMaximum_le_sup'_add_log_card_div]
     source: tauceti
     match: partial
     note: >-
-      The second derivative and the two bounds in (2), for the function
-      β⁻¹ log(∑ exp(βxᵢ)). The convexity is not stated in this list, and (1) and (3)
-      are not a part of it.
+      The first two are for the function a(u,u) - 2ℓ(u) on a normed space, which is
+      2q(u) here. They say that it is convex if a is nonnegative, and that its
+      minimisers are then the solutions of Qx = b. The third one says that the
+      function log ∫ exp(x·T) dν of x is convex where the integral is finite. For the
+      counting measure on {1, …, n} and T(i) = eᵢ this is the convexity in (2). The
+      others are the gradient, the second derivative, and the two bounds in (2), for
+      the function β⁻¹ log(∑ exp(βxᵢ)). The converse and the strong convexity in (1),
+      and (3), are not in this list.
     checked: 2026-12-29
 
 ex:convexity-of-the-log-determinant:

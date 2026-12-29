@@ -187,6 +187,14 @@
    "start": 38,
    "kind": "theorem"
   },
+  "AffineIndependent.isExtreme_convexHull": {
+   "file": "TauCeti/Analysis/Convex/Extreme.lean",
+   "module": "TauCeti.Analysis.Convex.Extreme",
+   "line": 194,
+   "end": 234,
+   "start": 192,
+   "kind": "theorem"
+  },
   "AffineIndependent.mem_intrinsicInterior_convexHull_iff": {
    "file": "TauCeti/Analysis/Convex/OpenSimplex.lean",
    "module": "TauCeti.Analysis.Convex.OpenSimplex",
@@ -3374,6 +3382,14 @@
    "start": 188,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.convexOn_quadraticEnergy": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 420,
+   "end": 422,
+   "start": 418,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.convexOn_quadraticEnergy_of_sub_nonneg": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
@@ -3836,6 +3852,14 @@
    "line": 65,
    "end": 88,
    "start": 58,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.isMinOn_quadraticEnergy_iff": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 290,
+   "end": 296,
+   "start": 288,
    "kind": "theorem"
   },
   "ContinuousLinearMap.isMinOn_quadraticEnergy_iff_of_convex": {
@@ -4774,6 +4798,14 @@
    "start": 249,
    "kind": "theorem"
   },
+  "Convex.recessionCone_eq_asymptoticCone": {
+   "file": "TauCeti/Analysis/Convex/Recession/Basic.lean",
+   "module": "TauCeti.Analysis.Convex.Recession.Basic",
+   "line": 192,
+   "end": 208,
+   "start": 191,
+   "kind": "theorem"
+  },
   "Convex.toPointwiseConvergenceCLM_mem_closure_image_iff": {
    "file": "TauCeti/Analysis/LocallyConvex/WeakOperatorTopology.lean",
    "module": "TauCeti.Analysis.LocallyConvex.WeakOperatorTopology",
@@ -4788,6 +4820,14 @@
    "line": 184,
    "end": 186,
    "start": 181,
+   "kind": "theorem"
+  },
+  "ConvexOn.add_mul_inv_smul_add_smul_le": {
+   "file": "TauCeti/Analysis/Convex/Perspective.lean",
+   "module": "TauCeti.Analysis.Convex.Perspective",
+   "line": 63,
+   "end": 74,
+   "start": 60,
    "kind": "theorem"
   },
   "ConvexOn.fderiv_fderiv_self_nonneg": {
@@ -7094,6 +7134,14 @@
    "start": 112,
    "kind": "theorem"
   },
+  "HasStrictFDerivAt.exists_hasDerivAt_eventually_mem_preimage_singleton": {
+   "file": "TauCeti/Analysis/Calculus/TangentCone/LevelSet.lean",
+   "module": "TauCeti.Analysis.Calculus.TangentCone.LevelSet",
+   "line": 52,
+   "end": 66,
+   "start": 50,
+   "kind": "theorem"
+  },
   "Heyting.Regular.coe_iInf": {
    "file": "TauCeti/Order/Heyting/Regular.lean",
    "module": "TauCeti.Order.Heyting.Regular",
@@ -8049,6 +8097,14 @@
    "start": 171,
    "kind": "theorem"
   },
+  "IsCompact.convexHull_extremePoints": {
+   "file": "TauCeti/Analysis/Convex/MinkowskiCaratheodory.lean",
+   "module": "TauCeti.Analysis.Convex.MinkowskiCaratheodory",
+   "line": 85,
+   "end": 118,
+   "start": 81,
+   "kind": "theorem"
+  },
   "IsCompact.exists_mapClusterPt_of_comp": {
    "file": "TauCeti/Topology/MapClusterPt.lean",
    "module": "TauCeti.Topology.MapClusterPt",
@@ -8209,12 +8265,28 @@
    "start": 142,
    "kind": "theorem"
   },
+  "IsExposed.subset_intrinsicFrontier": {
+   "file": "TauCeti/Analysis/Convex/Exposed.lean",
+   "module": "TauCeti.Analysis.Convex.Exposed",
+   "line": 143,
+   "end": 145,
+   "start": 142,
+   "kind": "theorem"
+  },
   "IsExposed.trans_of_isConvexPolyhedron": {
    "file": "TauCeti/Analysis/Convex/Polyhedron/Face.lean",
    "module": "TauCeti.Analysis.Convex.Polyhedron.Face",
    "line": 226,
    "end": 230,
    "start": 224,
+   "kind": "theorem"
+  },
+  "IsExtreme.isConvexPolyhedron": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Face.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Face",
+   "line": 167,
+   "end": 175,
+   "start": 166,
    "kind": "theorem"
   },
   "IsExtreme.isExposed_of_isConvexPolyhedron": {
@@ -11073,6 +11145,30 @@
    "start": 248,
    "kind": "theorem"
   },
+  "Matrix.exists_nonneg_vecMul_eq_of_isMaxOn": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/LinearProgram.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.LinearProgram",
+   "line": 67,
+   "end": 95,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "Matrix.exists_perm_sum_le_sum_mul_of_mem_doublyStochastic": {
+   "file": "TauCeti/Analysis/Convex/DoublyStochasticMatrix.lean",
+   "module": "TauCeti.Analysis.Convex.DoublyStochasticMatrix",
+   "line": 143,
+   "end": 154,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "Matrix.exists_primal_of_dual_upper_bound": {
+   "file": "TauCeti/Geometry/Convex/LinearProgramming/Duality.lean",
+   "module": "TauCeti.Geometry.Convex.LinearProgramming.Duality",
+   "line": 69,
+   "end": 78,
+   "start": 67,
+   "kind": "theorem"
+  },
   "Matrix.exists_smith_normal_form_of_det_ne_zero": {
    "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Int",
@@ -11319,6 +11415,22 @@
    "line": 120,
    "end": 126,
    "start": 119,
+   "kind": "theorem"
+  },
+  "Matrix.mem_extremePoints_iff_forall_tight": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/IntegralVertex.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.IntegralVertex",
+   "line": 89,
+   "end": 94,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "Matrix.mem_extremePoints_nonneg_iff_forall_tight": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/HoffmanKruskal.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.HoffmanKruskal",
+   "line": 60,
+   "end": 72,
+   "start": 58,
    "kind": "theorem"
   },
   "Matrix.mem_orthogonalGroup_iff_dotProduct_mulVec": {
@@ -13858,6 +13970,14 @@
    "line": 215,
    "end": 248,
    "start": 213,
+   "kind": "theorem"
+  },
+  "PointedCone.DualFG.fg": {
+   "file": "TauCeti/Geometry/Convex/Cone/FiniteGeneration.lean",
+   "module": "TauCeti.Geometry.Convex.Cone.FiniteGeneration",
+   "line": 238,
+   "end": 252,
+   "start": 236,
    "kind": "theorem"
   },
   "PointedCone.fg_iff_dualFG": {
@@ -20306,6 +20426,14 @@
    "line": 50,
    "end": 61,
    "start": 49,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.LinearProgramming.diagonal_unbounded_and_dual_infeasible": {
+   "file": "TauCeti/Examples/Geometry/Convex/LinearProgramming.lean",
+   "module": "TauCeti.Examples.Geometry.Convex.LinearProgramming",
+   "line": 69,
+   "end": 86,
+   "start": 67,
    "kind": "theorem"
   },
   "TauCeti.Examples.LpKoopman.not_measurePreserving_two_mul": {
@@ -32188,6 +32316,22 @@
    "start": 74,
    "kind": "theorem"
   },
+  "TauCeti.TransportMatrix.exists_forall_cost_le": {
+   "file": "TauCeti/MeasureTheory/OptimalTransport/Finite/Duality.lean",
+   "module": "TauCeti.MeasureTheory.OptimalTransport.Finite.Duality",
+   "line": 277,
+   "end": 283,
+   "start": 276,
+   "kind": "theorem"
+  },
+  "TauCeti.TransportMatrix.forall_cost_le_iff_exists_forall_add_le_and_support_subset_contactSet": {
+   "file": "TauCeti/MeasureTheory/OptimalTransport/Finite/Duality.lean",
+   "module": "TauCeti.MeasureTheory.OptimalTransport.Finite.Duality",
+   "line": 682,
+   "end": 696,
+   "start": 678,
+   "kind": "theorem"
+  },
   "TauCeti.TriangleOrder.IsHyperbolic": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Basic.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Basic",
@@ -36932,12 +37076,28 @@
    "start": 120,
    "kind": "theorem"
   },
+  "TauCeti.convexOn_logPartition": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Basic",
+   "line": 247,
+   "end": 266,
+   "start": 245,
+   "kind": "theorem"
+  },
   "TauCeti.convexOn_of_hasFDerivAt_gradient": {
    "file": "TauCeti/Analysis/Convex/Hessian.lean",
    "module": "TauCeti.Analysis.Convex.Hessian",
    "line": 114,
    "end": 149,
    "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.convex_epigraph_iInf_prod": {
+   "file": "TauCeti/Analysis/Convex/EpigraphOperations.lean",
+   "module": "TauCeti.Analysis.Convex.EpigraphOperations",
+   "line": 99,
+   "end": 116,
+   "start": 97,
    "kind": "theorem"
   },
   "TauCeti.convex_stateSpace": {
@@ -38452,6 +38612,14 @@
    "start": 95,
    "kind": "theorem"
   },
+  "TauCeti.finrank_vectorSpan_lt_of_disjoint_intrinsicInterior": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 267,
+   "end": 279,
+   "start": 264,
+   "kind": "theorem"
+  },
   "TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic": {
    "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
    "module": "TauCeti.FieldTheory.Finite.SepClosedSubfield",
@@ -39052,6 +39220,14 @@
    "start": 127,
    "kind": "lemma"
   },
+  "TauCeti.hasFDerivAt_softMaximum": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Log/SoftMaximum.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Log.SoftMaximum",
+   "line": 128,
+   "end": 143,
+   "start": 126,
+   "kind": "lemma"
+  },
   "TauCeti.hasGeometricStructure_iff_exists_isQuotientCoveringMap": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/GeometricStructure/UniversalCover.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.GeometricStructure.UniversalCover",
@@ -39342,6 +39518,14 @@
    "stacks": [
     "09XE"
    ]
+  },
+  "TauCeti.hessianOperator": {
+   "file": "TauCeti/Analysis/Calculus/Morse/Linearization.lean",
+   "module": "TauCeti.Analysis.Calculus.Morse.Linearization",
+   "line": 117,
+   "end": 118,
+   "start": 110,
+   "kind": "def"
   },
   "TauCeti.hilbertDim": {
    "file": "TauCeti/Analysis/InnerProductSpace/HilbertBasis/Dimension.lean",
@@ -40965,6 +41149,14 @@
    "line": 331,
    "end": 335,
    "start": 328,
+   "kind": "theorem"
+  },
+  "TauCeti.l1Ball_eq_convexHull": {
+   "file": "TauCeti/Analysis/Convex/L1Ball.lean",
+   "module": "TauCeti.Analysis.Convex.L1Ball",
+   "line": 97,
+   "end": 124,
+   "start": 95,
    "kind": "theorem"
   },
   "TauCeti.laplaceTransform": {
@@ -43157,6 +43349,14 @@
    "line": 223,
    "end": 238,
    "start": 221,
+   "kind": "theorem"
+  },
+  "TauCeti.single_active_of_exterior_witness": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Facet.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Facet",
+   "line": 84,
+   "end": 128,
+   "start": 81,
    "kind": "theorem"
   },
   "TauCeti.singularCohomologyPointZeroIso": {

@@ -2023,6 +2023,14 @@
    "start": 678,
    "kind": "theorem"
   },
+  "AffineMap.image_convexHull": {
+   "file": "Mathlib/Analysis/Convex/Hull.lean",
+   "module": "Mathlib.Analysis.Convex.Hull",
+   "line": 193,
+   "end": 201,
+   "start": 193,
+   "kind": "theorem"
+  },
   "AffineMap.isAffineMap": {
    "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
    "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineSpace",
@@ -105025,6 +105033,14 @@
    "start": 40,
    "kind": "def"
   },
+  "PointedCone.DualFG.dual_of_fg": {
+   "file": "Mathlib/Geometry/Convex/Cone/DualFinite.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.DualFinite",
+   "line": 81,
+   "end": 83,
+   "start": 80,
+   "kind": "lemma"
+  },
   "PointedCone.dual": {
    "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
    "module": "Mathlib.Geometry.Convex.Cone.Dual",
@@ -110805,6 +110821,14 @@
    "line": 132,
    "end": 134,
    "start": 130,
+   "kind": "theorem"
+  },
+  "ProperCone.relative_hyperplane_separation": {
+   "file": "Mathlib/Analysis/Convex/Cone/InnerDual.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.InnerDual",
+   "line": 111,
+   "end": 135,
+   "start": 109,
    "kind": "theorem"
   },
   "ProperSMul": {
@@ -120559,6 +120583,14 @@
    "start": 78,
    "kind": "theorem"
   },
+  "Set.exposedPoints": {
+   "file": "Mathlib/Analysis/Convex/Exposed.lean",
+   "module": "Mathlib.Analysis.Convex.Exposed",
+   "line": 178,
+   "end": 179,
+   "start": 176,
+   "kind": "def"
+  },
   "Set.extremePoints": {
    "file": "Mathlib/Analysis/Convex/Extreme.lean",
    "module": "Mathlib.Analysis.Convex.Extreme",
@@ -120566,6 +120598,14 @@
    "end": 71,
    "start": 68,
    "kind": "def"
+  },
+  "Set.extremePoints_Icc": {
+   "file": "Mathlib/Analysis/Convex/Strict/Extreme.lean",
+   "module": "Mathlib.Analysis.Convex.Strict.Extreme",
+   "line": 98,
+   "end": 101,
+   "start": 98,
+   "kind": "lemma"
   },
   "Set.isClosed_centralizer": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -145866,6 +145906,14 @@
    "start": 46,
    "kind": "def"
   },
+  "convexHull_add": {
+   "file": "Mathlib/Analysis/Convex/Combination.lean",
+   "module": "Mathlib.Analysis.Convex.Combination",
+   "line": 476,
+   "end": 477,
+   "start": 476,
+   "kind": "theorem"
+  },
   "convexHull_eq_union": {
    "file": "Mathlib/Analysis/Convex/Caratheodory.lean",
    "module": "Mathlib.Analysis.Convex.Caratheodory",
@@ -148474,6 +148522,14 @@
    "line": 180,
    "end": 199,
    "start": 177,
+   "kind": "theorem"
+  },
+  "extremePoints_pi": {
+   "file": "Mathlib/Analysis/Convex/Extreme.lean",
+   "module": "Mathlib.Analysis.Convex.Extreme",
+   "line": 217,
+   "end": 233,
+   "start": 216,
    "kind": "theorem"
   },
   "fderiv": {
@@ -151124,6 +151180,14 @@
    "line": 261,
    "end": 268,
    "start": 261,
+   "kind": "theorem"
+  },
+  "isBounded_iff_asymptoticCone_subset_singleton": {
+   "file": "Mathlib/Analysis/Normed/Affine/AsymptoticCone.lean",
+   "module": "Mathlib.Analysis.Normed.Affine.AsymptoticCone",
+   "line": 72,
+   "end": 78,
+   "start": 70,
    "kind": "theorem"
   },
   "isBounded_iff_of_bilipschitz": {
@@ -155327,6 +155391,14 @@
    "start": 38,
    "kind": "lemma"
   },
+  "mem_exposedPoints_iff_exposed_singleton": {
+   "file": "Mathlib/Analysis/Convex/Exposed.lean",
+   "module": "Mathlib.Analysis.Convex.Exposed",
+   "line": 192,
+   "end": 203,
+   "start": 191,
+   "kind": "theorem"
+  },
   "mem_interior_iff_mem_nhds": {
    "file": "Mathlib/Topology/Neighborhoods.lean",
    "module": "Mathlib.Topology.Neighborhoods",
@@ -159428,6 +159500,14 @@
    "start": 263,
    "kind": "theorem"
   },
+  "strictConvexOn_of_deriv2_pos'": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 309,
+   "end": 311,
+   "start": 305,
+   "kind": "theorem"
+  },
   "strictConvexOn_rpow": {
    "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
    "module": "Mathlib.Analysis.Convex.SpecificFunctions.Basic",
@@ -161333,6 +161413,14 @@
    "line": 90,
    "end": 90,
    "start": 90,
+   "kind": "theorem"
+  },
+  "zero_mem_tangentConeAt": {
+   "file": "Mathlib/Analysis/Calculus/TangentCone/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.TangentCone.Basic",
+   "line": 148,
+   "end": 155,
+   "start": 147,
    "kind": "theorem"
   },
   "zeta_eq_tsum_one_div_nat_add_one_cpow": {

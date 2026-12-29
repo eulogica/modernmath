@@ -434,7 +434,7 @@ compared the theorem with the one of Moreau (Theorem 2.1 and Remark 2.2 of
 
 % formalisation-note
 
-Mathlib has the gradient in `Mathlib/Analysis/Calculus/Gradient/Basic.lean` (by Ziyu Wang, Chenyi Li, Sébastien Gouëzel, Penghao Yu, and Zhipeng Cao), and three files on convex functions in the directory
+Mathlib has the gradient in `Mathlib/Analysis/Calculus/Gradient/Basic.lean` (by Ziyu Wang, Chenyi Li, Sébastien Gouëzel, Penghao Yu, and Zhipeng Cao), and several files on convex functions in the directory
 `Mathlib/Analysis/Convex`: strongly convex functions are in `Strong.lean` (by Chenyi Li, Ziyu Wang, and Yaël Dillies), the operations on convex functions in
 `Function.lean` (by Alexander Bentkamp and François Dupuis), and their continuity in `Continuous.lean` (by Yaël Dillies and Zichen Wang). Criteria for convexity by derivatives were
 found there only for functions of one variable, in `Deriv.lean` (by Sébastien Gouëzel, Yury Kudryashov, and David Loeffler).
