@@ -33,7 +33,10 @@ Let $F\colon\mathcal C\to\mathcal D$ be a triangulated functor between triangula
 \item If $F$ and $G\colon\mathcal D\to\mathcal E$ are both left t-exact or both right t-exact, then ${}^{\mathrm p}(GF)$ is naturally isomorphic to ${}^{\mathrm p}G\,{}^{\mathrm p}F$.
 \item If $F$ is t-exact, then $F$ maps $\mathcal C^\heartsuit$ to $\mathcal D^\heartsuit$, and its restriction $\mathcal C^\heartsuit\to\mathcal D^\heartsuit$ is an exact functor that is isomorphic to ${}^{\mathrm p}F$. For every object $X$ of $\mathcal C$ and $n\in\mathbb Z$ there are natural isomorphisms
   \[
-  F(\tau^{\le n}X)\cong\tau^{\le n}(FX),\qquad F(\tau^{\ge n}X)\cong\tau^{\ge n}(FX),\qquad F(H^n(X))\cong H^n(FX).
+  \begin{gathered}
+  F(\tau^{\le n}X)\cong\tau^{\le n}(FX),\qquad F(\tau^{\ge n}X)\cong\tau^{\ge n}(FX),\\
+  F(H^n(X))\cong H^n(FX).
+  \end{gathered}
   \]
 \item Let $F$ be t-exact, and suppose that $FX=0$ implies $X=0$ for every object $X$ of $\mathcal C$. Then $X\in\mathcal C^{\le n}$ if and only if $FX\in\mathcal D^{\le n}$, and $X\in\mathcal C^{\ge n}$ if and only if $FX\in\mathcal D^{\ge n}$.
 \end{enumerate}
@@ -89,7 +92,7 @@ Let $\mathcal S$ be a triangulated subcategory of a pretriangulated category $\m
 
 \begin{definition}[Spectral object in a triangulated category]\label{def:spectral-object-in-a-triangulated-category}
 \uses{def:pretriangulated-category, def:functor}
-\source{see also \cite[Chapter~II, Section~4.1.2]{Verdier1996}}
+\origin{\cite[Chapter~II, 4.1.2]{Verdier1996}}
 Let $\mathcal C$ be a pretriangulated category and let $I$ be a partially ordered set. A \emph{spectral object} $X$ in $\mathcal C$ indexed by $I$ consists of
 \begin{enumerate}
 \item objects $X(i,j)$ of $\mathcal C$ for all $i\le j$ in $I$;
@@ -106,7 +109,7 @@ is distinguished. A \emph{morphism} of spectral objects is a family of arrows $X
 For $i=j=k$ the triangle shows that $X(i,i)=0$, because two successive identities in a distinguished triangle have the composite zero.
 
 \begin{proposition}[Images of spectral objects]\label{prop:images-of-spectral-objects}
-\uses{def:spectral-object-in-a-triangulated-category, def:spectral-object, def:triangulated-functor, def:homological-functor}
+\uses{def:spectral-object-in-a-triangulated-category, def:spectral-object, def:triangulated-functor, def:homological-functor, thm:long-exact-sequence-of-a-homological-functor}
 Let $X$ be a spectral object in a pretriangulated category $\mathcal C$ indexed by $I$.
 \begin{enumerate}
 \item An order-preserving map $u\colon I'\to I$ gives a spectral object $X(u(i),u(j))$ indexed by $I'$.
@@ -133,7 +136,7 @@ X(-\infty,\infty)=X,\qquad X(n,n+1)\cong H^n(X)[-n]\quad\text{for }n\in\mathbb Z
 \end{theorem}
 
 \begin{proof}
-\uses{thm:composition-of-truncations, thm:truncation-functors, thm:orthogonality-for-t-structures, def:heart-of-a-t-structure, prop:translates-of-a-t-structure}
+\uses{thm:composition-of-truncations, thm:truncation-functors, thm:orthogonality-for-t-structures, def:heart-of-a-t-structure, prop:translates-of-a-t-structure, def:spectral-object-in-a-triangulated-category}
 For $i\le i'$ and $j\le j'$ the canonical arrows $\tau^{\le j-1}X\to\tau^{\le j'-1}X$ and $\tau^{\ge i}Y\to\tau^{\ge i'}Y$ define the arrow $X(i,j)\to X(i',j')$, and the universal properties of the truncations show that these arrows are compatible with composition.
 
 Let $i\le j\le k$, and let $Y=X(i,k)$. If $j$ is an integer, then Theorem~\ref{thm:composition-of-truncations} gives natural isomorphisms $\tau^{\le j-1}Y\cong\tau^{\ge i}\tau^{\le j-1}\tau^{\le k-1}X\cong X(i,j)$ and $\tau^{\ge j}Y\cong\tau^{\ge j}\tau^{\le k-1}X=X(j,k)$, which are compatible with the canonical arrows. So the triangle of Theorem~\ref{thm:truncation-functors} for $Y$ and $n=j-1$ gives an arrow $\delta$ for which the triangle of $X(i,j)$, $X(i,k)$, and $X(j,k)$ is distinguished. If $j=-\infty$, then $X(i,j)=0$ and $X(i,k)=X(j,k)$, and if $j=\infty$, then $X(j,k)=0$ and $X(i,j)=X(i,k)$. In these cases $\delta=0$ has this property.

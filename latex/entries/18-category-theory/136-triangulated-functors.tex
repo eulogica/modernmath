@@ -133,7 +133,7 @@ Let $F\colon\mathcal C\to\mathcal D$ be a triangulated functor between pretriang
 \subsection{The opposite category}
 
 \begin{theorem}[Opposite of a triangulated category]\label{thm:opposite-triangulated-category}
-\uses{def:pretriangulated-category, def:triangulated-category, prop:shift-on-the-opposite-category, def:triangulated-functor}
+\uses{def:pretriangulated-category, def:triangulated-category, prop:shift-on-the-opposite-category, def:triangulated-functor, def:integer-shift-of-category}
 Let $\mathcal C$ be a pretriangulated category. For a triangle $T=(X\xrightarrow{f}Y\xrightarrow{g}Z\xrightarrow{h}X[1])$ in $\mathcal C$ let $T^{\mathrm{op}}$ be the triangle
 \[
 Z\xrightarrow{\;g\;}Y\xrightarrow{\;f\;}X\xrightarrow{\;h'\;}Z[-1]\qquad\text{with}\qquad h'=\eta_X^{-1}\,h[-1]\colon Z[-1]\to X
@@ -160,9 +160,11 @@ For an object $X$ the triangle $0\to X\xrightarrow{1}X\to0[1]$ in $\mathcal C$ i
 
 (2) Let $X\xrightarrow{f}Y\xrightarrow{g}Z$ be arrows of $\mathcal C$. By (1) the distinguished triangles in $\mathcal C^{\mathrm{op}}$ whose first arrows are $g$, $gf$, and $f$ are the opposites of distinguished triangles
 \[
-K_g\xrightarrow{k_g}Y\xrightarrow{g}Z\xrightarrow{w_g}K_g[1],\quad
-K_{gf}\xrightarrow{k_{gf}}X\xrightarrow{gf}Z\xrightarrow{w_{gf}}K_{gf}[1],\quad
+\begin{gathered}
+K_g\xrightarrow{k_g}Y\xrightarrow{g}Z\xrightarrow{w_g}K_g[1],\qquad
+K_{gf}\xrightarrow{k_{gf}}X\xrightarrow{gf}Z\xrightarrow{w_{gf}}K_{gf}[1],\\
 K_f\xrightarrow{k_f}X\xrightarrow{f}Y\xrightarrow{w_f}K_f[1].
+\end{gathered}
 \]
 We apply the octahedron axiom for $\mathcal C$ to their rotations. It gives arrows $K_f[1]\to K_{gf}[1]\to K_g[1]$, which we write as $b[1]$ and $a[1]$ with $b\colon K_f\to K_{gf}$ and $a\colon K_{gf}\to K_g$, and a distinguished triangle with the arrows $b[1]$, $a[1]$, and $-w_f[1]\,k_g[1]$. The equations are
 \[

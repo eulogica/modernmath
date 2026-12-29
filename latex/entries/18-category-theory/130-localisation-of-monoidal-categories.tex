@@ -88,7 +88,10 @@ So the axiom holds. In the same way the axioms for the unit at $LX$ follow from 
 
 (2) If $\sigma$ is monoidal, then so is $\sigma L$. Conversely, suppose that $\sigma L$ is monoidal. By the naturality of $\sigma$ we have
 \[
-F'(\mu^L_{X,Y})\,\sigma_{LX\otimes LY}\,\mu^F_{LX,LY}=\sigma_{L(X\otimes Y)}\,F(\mu^L_{X,Y})\,\mu^F_{LX,LY}=F'(\mu^L_{X,Y})\,\mu^{F'}_{LX,LY}\,(\sigma_{LX}\otimes\sigma_{LY}).
+\begin{aligned}
+F'(\mu^L_{X,Y})\,\sigma_{LX\otimes LY}\,\mu^F_{LX,LY}&=\sigma_{L(X\otimes Y)}\,F(\mu^L_{X,Y})\,\mu^F_{LX,LY}\\
+&=F'(\mu^L_{X,Y})\,\mu^{F'}_{LX,LY}\,(\sigma_{LX}\otimes\sigma_{LY}).
+\end{aligned}
 \]
 We cancel the isomorphism $F'(\mu^L_{X,Y})$ and use Corollary~\ref{cor:functors-of-two-variables-and-localisation}. The equation for the unit follows in the same way.
 
@@ -106,7 +109,7 @@ Let $L\colon\mathcal C\to\mathcal D$ be a strong monoidal functor that is a loca
 \end{theorem}
 
 \begin{proof}
-\uses{cor:functors-of-two-variables-and-localisation, def:braided-monoidal-category, def:braided-monoidal-functor, def:lax-monoidal-functor}
+\uses{cor:functors-of-two-variables-and-localisation, def:braided-monoidal-category, def:braided-monoidal-functor, def:lax-monoidal-functor, thm:localisation-of-a-monoidal-category}
 (1) The functor $L$ is braided if and only if the braiding $c'$ of $\mathcal D$ satisfies
 \[
 c'_{LX,LY}=(\mu^L_{Y,X})^{-1}\,L(c_{X,Y})\,\mu^L_{X,Y}

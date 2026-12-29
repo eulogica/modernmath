@@ -57,13 +57,13 @@ Let $F\colon\mathcal C\to\mathcal D$ be left adjoint to a fully faithful functor
 \item An arrow of $\mathcal C$ is a $P$-local equivalence if and only if $F$ inverts it. For example, all arrows $\eta_X\colon X\to GFX$ are $P$-local equivalences.
 \item The functor $F$ is a localisation of $\mathcal C$ at the $P$-local equivalences.
 \item For an object $X$ of $\mathcal C$ the following conditions are equivalent.
-  \begin{itemize}
-  \item[(a)] The object $X$ is local for the class of all arrows that $F$ inverts.
-  \item[(b)] For all objects $Y$ of $\mathcal C$ the map $\mathcal C(GFY,X)\to\mathcal C(Y,X)$, $g\mapsto g\eta_Y$, is bijective.
-  \item[(c)] The arrow $\eta_X\colon X\to GFX$ is an isomorphism.
-  \item[(d)] For all objects $Y$ of $\mathcal C$ the map $\mathcal C(Y,X)\to\mathcal D(FY,FX)$, $f\mapsto Ff$, is bijective.
-  \item[(e)] The object $X$ is isomorphic to an element of $P$.
-  \end{itemize}
+  \begin{enumerate}
+  \item The object $X$ is local for the class of all arrows that $F$ inverts.
+  \item For all objects $Y$ of $\mathcal C$ the map $\mathcal C(GFY,X)\to\mathcal C(Y,X)$, $g\mapsto g\eta_Y$, is bijective.
+  \item The arrow $\eta_X\colon X\to GFX$ is an isomorphism.
+  \item For all objects $Y$ of $\mathcal C$ the map $\mathcal C(Y,X)\to\mathcal D(FY,FX)$, $f\mapsto Ff$, is bijective.
+  \item The object $X$ is isomorphic to an element of $P$.
+  \end{enumerate}
 \end{enumerate}
 \end{theorem}
 
@@ -164,7 +164,7 @@ Suppose that (2) holds. We may assume that $T=GF$ and that $\eta$ is the unit. B
 
 \history
 
-The characterisation of the localisations with a right adjoint is contained in the work of Gabriel and Zisman on the calculus of fractions, to which Krause refers \cite[Propositions~2.3.1 and~2.6.1 and Section~2.11]{Krause2010}. The name refers to Bousfield, who studied localisations of the category of spectra with respect to homology theories in 1979. Krause explains that in stable homotopy theory it is common to regard localisations as endofunctors, and that this is the origin of the term Bousfield localisation \cite[Section~4.17]{Krause2010}. The statements on local objects on this page follow Krause's survey, in which most of them are proved for classes with a calculus of left fractions \cite[Sections~2.3 to~2.6 and~3.2]{Krause2010}. The existence of the reflector for local objects in locally presentable categories is the subject of Page~\ref{sec:locally-presentable-categories}.
+The characterisation of the localisations with a right adjoint is contained in the work of Gabriel and Zisman on the calculus of fractions, to which Krause refers \cite[Propositions~2.3.1 and~2.6.1 and Section~2.11]{Krause2010}. The name refers to Bousfield, who studied localisations of the category of spectra with respect to homology theories in 1979. Krause explains that in stable homotopy theory it is common to regard localisations as endofunctors, and that this is the origin of the term Bousfield localisation \cite[Section~4.17]{Krause2010}. The statements on local objects on this page follow Krause's survey, in which most of them are proved for classes with a calculus of left fractions \cite[Sections~2.3 to~2.6 and~3.2]{Krause2010}.
 
 % formalisation-note
 

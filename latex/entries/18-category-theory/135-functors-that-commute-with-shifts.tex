@@ -95,7 +95,10 @@ S_nG\xrightarrow{\;\eta S_nG\;}GFS_nG\xrightarrow{\;Gc_nG\;}GS_nFG\xrightarrow{\
 \]
 For an object $X$ of $\mathcal C$ and an object $Y$ of $\mathcal D$ consider the bijections
 \[
-\mathcal C(X,GY)\cong\mathcal D(FX,Y)\cong\mathcal D(S_nFX,S_nY)\cong\mathcal D(FS_nX,S_nY)\cong\mathcal C(S_nX,GS_nY).
+\begin{aligned}
+\mathcal C(X,GY)&\cong\mathcal D(FX,Y)\cong\mathcal D(S_nFX,S_nY)\\
+&\cong\mathcal D(FS_nX,S_nY)\cong\mathcal C(S_nX,GS_nY).
+\end{aligned}
 \]
 They take $h\colon X\to GY$ to $G\bigl(S_n(\varepsilon_YFh)\,c_{n,X}\bigr)\eta_{S_nX}$, and this is $c_{n,Y}^\flat\,S_n(h)$ by the naturality of $c_n$ and $\eta$. Since $S_n$ is an equivalence, the composition with $c_{n,Y}^\flat$ is a bijection $\mathcal C(X',S_nGY)\to\mathcal C(X',GS_nY)$ for all objects $X'$ of $\mathcal C$. So $c_n^\flat$ is a natural isomorphism by Corollary~\ref{cor:yoneda-embedding}.
 
@@ -238,7 +241,8 @@ By the naturality of $d_{-m,-n}$ and $d_{m,-m-n}$ we obtain
 \begin{aligned}
 g'\,f'[-n]\,d_{-m,-n,X}&=e_Z\,d_{n,-n,Z}^{-1}\,g[-n]\,d_{m,-m-n,Y}^{-1}\,f[-m-n]\\
 &=e_Z\,d_{n,-n,Z}^{-1}\,d_{m,-m-n,Z[n]}^{-1}\,g[m][-m-n]\,f[-m-n]\\
-&=e_Z\,d_{m+n,-m-n,Z}^{-1}\,(d_{n,m,Z}^{-1})[-m-n]\,g[m][-m-n]\,f[-m-n]=(g\bullet f)'
+&=e_Z\,d_{m+n,-m-n,Z}^{-1}\,(d_{n,m,Z}^{-1})[-m-n]\,g[m][-m-n]\,f[-m-n]\\
+&=(g\bullet f)'
 \end{aligned}
 \]
 with the equation for the integers $n$, $m$, and $-m-n$ in the third step.

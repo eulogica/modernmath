@@ -102,7 +102,7 @@ Let $W$ be a class of arrows of a category $\mathcal C$, let $L\colon\mathcal C\
 \end{theorem}
 
 \begin{proof}
-\uses{prop:morphisms-to-local-objects, thm:equivalence-criterion, thm:derived-functors-from-derivability-structures, def:exact-square, thm:derived-functors-of-functors-that-invert}
+\uses{prop:morphisms-to-local-objects, thm:equivalence-criterion, thm:derived-functors-from-derivability-structures, def:exact-square, thm:derived-functors-of-functors-that-invert, def:derivability-structure}
 (1) By Proposition~\ref{prop:morphisms-to-local-objects} the functor $L$ induces bijections $\mathcal C(X,I)\to\mathcal D(LX,LI)$ for all objects $X$ of $\mathcal C$ and $I$ of $\mathcal I$. So its restriction to $\mathcal I$ is fully faithful. It is essentially surjective, because every object $LX$ is isomorphic to an object $LI$. The identity of $\mathcal I$ is a localisation at $W_{\mathcal I}$. So in Definition~\ref{def:derivability-structure} we can take $L_1=1$ and the restriction $L|_{\mathcal I}$ as $\overline\Phi$. Let $g\colon LX\to LI$ be an arrow of $\mathcal D$ with $I$ in $\mathcal I$. There is a unique arrow $f\colon X\to I$ of $\mathcal C$ with $L(f)=g$. An object of $\mathcal J_g$ is a triple $(I',a,b)$ with $a\colon X\to I'$, $b\colon I'\to I$, and $L(b)L(a)=g$, and this means $ba=f$. So $(I,f,1)$ is a terminal object of $\mathcal J_g$, and $\mathcal J_g$ is connected.
 
 (2) The restriction of $F$ to $\mathcal I$ inverts $W_{\mathcal I}$. So this is Theorem~\ref{thm:derived-functors-from-derivability-structures}(2).
@@ -141,7 +141,7 @@ By duality it suffices to treat $\mathcal C_{\mathrm c}$. We verify the hypothes
 
 \begin{corollary}[Quillen's adjunction theorem]\label{cor:derived-adjunction-for-model-categories}
 \uses{def:model-category, def:adjunction, def:cofibrant-fibrant-object, def:derived-functor-along-a-localisation, def:homotopy-category-model}
-\origin{\cite[Corollary, p.~5]{Maltsiniotis2007}; see also \cite[Theorem~5.8.3]{RadulescuBanu2009}}
+\origin{\cite[Corollary, p.~5]{Maltsiniotis2007}; see also \cite[Theorem~5.8.1]{RadulescuBanu2009}}
 Let $F\colon\mathcal C\to\mathcal C'$ be left adjoint to $G\colon\mathcal C'\to\mathcal C$, where $\mathcal C$ and $\mathcal C'$ are model categories. Suppose that $F$ takes weak equivalences between cofibrant objects to weak equivalences and that $G$ takes weak equivalences between fibrant objects to weak equivalences. Then $F$ has a total left derived functor $\mathrm LF\colon\operatorname{Ho}(\mathcal C)\to\operatorname{Ho}(\mathcal C')$, $G$ has a total right derived functor $\mathrm RG\colon\operatorname{Ho}(\mathcal C')\to\operatorname{Ho}(\mathcal C)$, and $\mathrm LF$ is left adjoint to $\mathrm RG$. If $X'\to X$ is a weak equivalence from a cofibrant object, then $\mathrm LF(X)\cong F(X')$ in $\operatorname{Ho}(\mathcal C')$, and if $Y\to Y'$ is a weak equivalence to a fibrant object, then $\mathrm RG(Y)\cong G(Y')$ in $\operatorname{Ho}(\mathcal C)$.
 
 The hypotheses are satisfied if $F$ preserves trivial cofibrations and $G$ preserves trivial fibrations.
@@ -164,7 +164,7 @@ Let $\gamma'\colon\mathcal C'\to\operatorname{Ho}(\mathcal C')$ be the localisat
 
 Quillen proved the existence of the total derived functors and their adjunction for model categories. Maltsiniotis derives the adjunction from a formal theorem on absolute derived functors, and remarks that the hypotheses on cofibrations and fibrations in Quillen's theorem are not needed. The paper announces a generalisation in joint work with Kahn that contains all known adjunction theorems for derived functors \cite[Remarks, p.~5]{Maltsiniotis2007}. Kahn and Sujatha also refer to this work, in connection with their conditions for an equivalence of localised categories, which imply the existence of absolute derived functors \cite[Introduction]{KahnSujatha2007}. It appeared under the title \emph{Structures de d\'erivabilit\'e} \cite{KahnMaltsiniotis2008}, and Maltsiniotis cites it for exact squares \cite[Section~2.4]{Maltsiniotis2012}.
 
-Resolutions by a functor with a natural weak equivalence are called deformations by Dwyer, Hirschhorn, Kan, and Smith. Shulman uses them to construct derived functors in homotopy theory \cite[Section~3]{Shulman2006}. R\u{a}dulescu-Banu proves the existence of derived functors for functors that satisfy an approximation property, which is similar to the hypotheses of Theorem~\ref{thm:construction-of-derivability-structures} \cite[Sections~5.4 to~5.7]{RadulescuBanu2009}.
+Resolutions by a functor with a natural weak equivalence are called deformations by Dwyer, Hirschhorn, Kan, and Smith. Shulman uses them to construct derived functors in homotopy theory \cite[Section~3]{Shulman2006}. R\u{a}dulescu-Banu proves the existence of derived functors for functors that satisfy an approximation property, which requires resolutions of objects and of arrows \cite[Sections~5.4 to~5.7]{RadulescuBanu2009}. Yekutieli gives sufficient conditions for the existence of derived functors in terms of a full subcategory in which every object has a resolution \cite[Section~8.3]{Yekutieli2020}.
 
 % formalisation-note
 
