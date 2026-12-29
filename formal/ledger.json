@@ -10225,6 +10225,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Bicategory.Opposite.bicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Opposites.lean",
+  "kind": "instance",
+  "line": 154,
+  "labels": [
+   "def:opposite-bicategory",
+   "prop:bicategory-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BinaryTree",
   "source": "mathlib",
   "file": "Mathlib/Data/Tree/Basic.lean",
@@ -19198,6 +19212,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.ofCat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Cat.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "prop:adjunctions-in-bicategories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.preservesLeftKanExtension",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/KanExtension/AdjunctionPreserves.lean",
@@ -19271,6 +19298,19 @@
   "line": 234,
   "labels": [
    "prop:adjoints-special-epi"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.toCat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Cat.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "prop:adjunctions-in-bicategories-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -19394,13 +19434,183 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.BasedCategory.bicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/BasedCategory.lean",
+  "kind": "instance",
+  "line": 283,
+  "labels": [
+   "prop:categories-over-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BasedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/BasedCategory.lean",
+  "kind": "structure",
+  "line": 56,
+  "labels": [
+   "def:categories-over-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BasedFunctor.isHomLift_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/BasedCategory.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "prop:categories-over-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BasedNatIso.mkNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/BasedCategory.lean",
+  "kind": "def",
+  "line": 230,
+  "labels": [
+   "prop:categories-over-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BasedNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/BasedCategory.lean",
+  "kind": "structure",
+  "line": 135,
+  "labels": [
+   "def:categories-over-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Bicategory",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
   "kind": "class",
   "line": 61,
   "labels": [
+   "def:bicategory",
    "def:strict-2-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Adj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Adj.lean",
+  "kind": "structure",
+  "line": 47,
+  "labels": [
+   "prop:bicategory-of-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Adj.Hom₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Adj.lean",
+  "kind": "structure",
+  "line": 85,
+  "labels": [
+   "prop:bicategory-of-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Adj.forget₁",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Adj.lean",
+  "kind": "def",
+  "line": 190,
+  "labels": [
+   "prop:bicategory-of-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Adjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "structure",
+  "line": 89,
+  "labels": [
+   "def:adjunction-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Adjunction.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "def",
+  "line": 161,
+  "labels": [
+   "prop:adjunctions-in-bicategories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Adjunction.homEquiv₁",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "prop:adjunction-transposes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Adjunction.homEquiv₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "prop:adjunction-transposes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Adjunction.id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "def",
+  "line": 106,
+  "labels": [
+   "prop:adjunctions-in-bicategories-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -19413,7 +19623,60 @@
   "kind": "def",
   "line": 48,
   "labels": [
-   "thm:adjoints-as-kan"
+   "thm:adjoints-as-kan",
+   "thm:adjunctions-as-kan-extensions-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Adjunction.isAbsoluteLeftKanLift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "thm:adjunctions-as-kan-extensions-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Comonad",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Monad/Basic.lean",
+  "kind": "abbrev",
+  "line": 42,
+  "labels": [
+   "def:monad-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Comonad.ofOplaxFromUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Monad/Basic.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "prop:monads-as-lax-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Comonad.toOplax",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Monad/Basic.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "prop:monads-as-lax-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -19426,7 +19689,126 @@
   "kind": "structure",
   "line": 242,
   "labels": [
-   "def:2-category-equivalence"
+   "def:2-category-equivalence",
+   "def:adjunction-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Equivalence.adj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "def",
+  "line": 285,
+  "labels": [
+   "thm:adjoint-equivalences-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Equivalence.mkOfAdjointifyCounit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "def",
+  "line": 276,
+  "labels": [
+   "thm:adjoint-equivalences-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.InducedBicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/InducedBicategory.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:opposite-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.InducedBicategory.bicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/InducedBicategory.lean",
+  "kind": "instance",
+  "line": 103,
+  "labels": [
+   "def:opposite-bicategory",
+   "prop:bicategory-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.IsLeftAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "class",
+  "line": 306,
+  "labels": [
+   "def:adjunction-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.IsRightAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "class",
+  "line": 332,
+  "labels": [
+   "def:adjunction-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Lan.CommuteWith",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/HasKan.lean",
+  "kind": "class",
+  "line": 125,
+  "labels": [
+   "def:kan-extension-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Extension.lean",
+  "kind": "abbrev",
+  "line": 54,
+  "labels": [
+   "def:kan-extension-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.IsAbsKan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "abbrev",
+  "line": 62,
+  "labels": [
+   "def:kan-extension-in-a-bicategory"
   ],
   "sha256": null,
   "group": 2,
@@ -19446,13 +19828,313 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.IsAbsKan.ofIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "def",
+  "line": 148,
+  "labels": [
+   "prop:kan-extensions-in-bicategories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.IsAbsKan.ofIsoAbsKan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "prop:kan-extensions-in-bicategories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.IsKan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "abbrev",
+  "line": 59,
+  "labels": [
+   "def:kan-extension-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Bicategory.LeftExtension.IsKan.adjunction",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
   "kind": "def",
   "line": 81,
   "labels": [
-   "thm:adjoints-as-kan"
+   "thm:adjoints-as-kan",
+   "thm:adjunctions-as-kan-extensions-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.IsKan.ofIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "prop:kan-extensions-in-bicategories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.IsKan.ofIsoKan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "prop:kan-extensions-in-bicategories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.IsKan.uniqueUpToIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "prop:kan-extensions-in-bicategories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.isAbsKanEquivIsAbsKanPaste",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "def",
+  "line": 223,
+  "labels": [
+   "prop:pasting-kan-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.isKanEquivIsKanPaste",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "def",
+  "line": 207,
+  "labels": [
+   "prop:pasting-kan-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.isKanOfWhiskerLeftAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
+  "kind": "def",
+  "line": 214,
+  "labels": [
+   "prop:left-adjoints-preserve-kan-extensions-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftLift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Extension.lean",
+  "kind": "abbrev",
+  "line": 252,
+  "labels": [
+   "def:kan-lift-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftLift.IsAbsKan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "abbrev",
+  "line": 239,
+  "labels": [
+   "def:kan-lift-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftLift.IsKan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "abbrev",
+  "line": 236,
+  "labels": [
+   "def:kan-lift-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftLift.IsKan.adjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "thm:adjunctions-as-kan-extensions-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Pith",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/LocallyGroupoid.lean",
+  "kind": "structure",
+  "line": 44,
+  "labels": [
+   "def:pith"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Pith.inclusion",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/LocallyGroupoid.lean",
+  "kind": "def",
+  "line": 110,
+  "labels": [
+   "prop:pith-of-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Pith.pseudofunctorToPith",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/LocallyGroupoid.lean",
+  "kind": "def",
+  "line": 121,
+  "labels": [
+   "prop:pith-of-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Pseudofunctor.ofLaxFunctorToLocallyGroupoid",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/LocallyGroupoid.lean",
+  "kind": "def",
+  "line": 162,
+  "labels": [
+   "prop:pith-of-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Pseudofunctor.ofOplaxFunctorToLocallyGroupoid",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/LocallyGroupoid.lean",
+  "kind": "def",
+  "line": 172,
+  "labels": [
+   "prop:pith-of-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.RetractArrow₁.equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/RetractArrow.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "thm:adjoint-equivalences-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.RightExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Extension.lean",
+  "kind": "abbrev",
+  "line": 450,
+  "labels": [
+   "def:kan-extension-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.RightExtension.IsKan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "abbrev",
+  "line": 411,
+  "labels": [
+   "def:kan-extension-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.RightLift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Extension.lean",
+  "kind": "abbrev",
+  "line": 649,
+  "labels": [
+   "def:kan-lift-in-a-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.RightLift.IsKan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean",
+  "kind": "abbrev",
+  "line": 588,
+  "labels": [
+   "def:kan-lift-in-a-bicategory"
   ],
   "sha256": null,
   "group": 2,
@@ -19465,7 +20147,125 @@
   "kind": "class",
   "line": 43,
   "labels": [
-   "def:strict-2-category"
+   "def:strict-2-category",
+   "prop:strict-and-locally-discrete-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.adjointifyCounit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "def",
+  "line": 220,
+  "labels": [
+   "thm:adjoint-equivalences-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.associatorNatIsoLeft",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "def",
+  "line": 493,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.associatorNatIsoMiddle",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "def",
+  "line": 500,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.associatorNatIsoRight",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "def",
+  "line": 508,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.conjugateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "def",
+  "line": 393,
+  "labels": [
+   "def:mates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.conjugateEquiv_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "theorem",
+  "line": 532,
+  "labels": [
+   "cor:conjugate-2-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.conjugateEquiv_id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "cor:conjugate-2-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.conjugateEquiv_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "instance",
+  "line": 574,
+  "labels": [
+   "cor:conjugate-2-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.conjugateEquiv_of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "theorem",
+  "line": 590,
+  "labels": [
+   "cor:conjugate-2-morphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -19478,7 +20278,309 @@
   "kind": "theorem",
   "line": 109,
   "labels": [
-   "thm:adjoints-as-kan"
+   "thm:adjoints-as-kan",
+   "thm:adjunctions-as-kan-extensions-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.isRightAdjoint_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:adjunctions-as-kan-extensions-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.iterated_mateEquiv_conjugateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "theorem",
+  "line": 650,
+  "labels": [
+   "thm:mates-pasting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.leftUnitorNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "def",
+  "line": 515,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.leftUnitor_whiskerRight",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "theorem",
+  "line": 402,
+  "labels": [
+   "thm:bicategory-unit-coherence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.mateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "def",
+  "line": 145,
+  "labels": [
+   "def:mates",
+   "thm:mates-correspondence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.mateEquiv_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "lemma",
+  "line": 148,
+  "labels": [
+   "thm:mates-correspondence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.mateEquiv_hcomp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "thm:mates-pasting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.mateEquiv_vcomp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:mates-pasting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.postcomposing",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "def",
+  "line": 486,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.postcomposing₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Yoneda.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "thm:bicategorical-yoneda-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.postcomp₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Yoneda.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "thm:bicategorical-yoneda-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.precomposing",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "def",
+  "line": 472,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.prod",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Product.lean",
+  "kind": "instance",
+  "line": 35,
+  "labels": [
+   "def:opposite-bicategory",
+   "prop:bicategory-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.rightUnitorNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "def",
+  "line": 521,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.right_triangle_of_left_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:adjoint-equivalences-in-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.unitors_equal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "theorem",
+  "line": 451,
+  "labels": [
+   "thm:bicategory-unit-coherence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.whiskerLeftIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "def",
+  "line": 227,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.whiskerLeft_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.whiskerLeft_rightUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "theorem",
+  "line": 414,
+  "labels": [
+   "thm:bicategory-unit-coherence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.whiskerRightIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "def",
+  "line": 242,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.whiskerRight_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "theorem",
+  "line": 396,
+  "labels": [
+   "prop:bicategory-composition-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.yoneda",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Yoneda.lean",
+  "kind": "def",
+  "line": 121,
+  "labels": [
+   "thm:bicategorical-yoneda-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.yoneda₀",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Yoneda.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "thm:bicategorical-yoneda-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -19524,6 +20626,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Cat.HasLimits.homDiagram",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/Limit.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "prop:limits-of-small-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.HasLimits.limitCone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/Limit.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "prop:limits-of-small-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.HasLimits.limitConeIsLimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/Limit.lean",
+  "kind": "def",
+  "line": 140,
+  "labels": [
+   "prop:limits-of-small-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Cat.bicategory",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Category/Cat.lean",
@@ -19550,13 +20691,118 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Cat.cartesianClosed",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/CartesianClosed.lean",
+  "kind": "instance",
+  "line": 79,
+  "labels": [
+   "thm:small-categories-cartesian-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.connectedComponentsTypeToCatAdj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/Adjunction.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "thm:sets-and-small-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.ihom_obj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/CartesianClosed.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "thm:small-categories-cartesian-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.isTerminalOfUniqueOfIsDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/Terminal.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "prop:limits-of-small-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.isoDiscretePUnitOfIsTerminal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/Terminal.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "prop:limits-of-small-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.opEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/Op.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "prop:opposite-as-involution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.opFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/Op.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "prop:opposite-as-involution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.opFunctorInvolutive",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/Op.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "prop:opposite-as-involution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Cat.typeToCatObjectsAdj",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Category/Cat/Adjunction.lean",
   "kind": "def",
   "line": 54,
   "labels": [
-   "prop:codiscrete-groupoids"
+   "prop:codiscrete-groupoids",
+   "thm:sets-and-small-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -19621,7 +20867,8 @@
   "kind": "def",
   "line": 147,
   "labels": [
-   "prop:codiscrete-groupoids"
+   "prop:codiscrete-groupoids",
+   "thm:sets-and-small-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -20215,13 +21462,131 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.EndMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/End.lean",
+  "kind": "abbrev",
+  "line": 27,
+  "labels": [
+   "prop:bicategories-and-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.HasEnrichedHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "abbrev",
+  "line": 55,
+  "labels": [
+   "def:enriched-hom-of-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.enrichedComp_π",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "lemma",
+  "line": 173,
+  "labels": [
+   "thm:enriched-functor-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Enriched.FunctorCategory.enrichedHom",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
   "kind": "abbrev",
   "line": 63,
   "labels": [
+   "def:enriched-hom-of-functors",
    "thm:natural-transformations-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.enrichedHomπ",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "abbrev",
+  "line": 67,
+  "labels": [
+   "def:enriched-hom-of-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.enrichedId_π",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "thm:enriched-functor-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.enrichedOrdinaryCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "def",
+  "line": 241,
+  "labels": [
+   "thm:enriched-functor-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.functorEnrichedCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "def",
+  "line": 443,
+  "labels": [
+   "thm:functor-valued-hom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.functorEnrichedHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "def",
+  "line": 309,
+  "labels": [
+   "thm:functor-valued-hom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.functorEnrichedOrdinaryCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "def",
+  "line": 483,
+  "labels": [
+   "thm:functor-valued-hom"
   ],
   "sha256": null,
   "group": 2,
@@ -20234,7 +21599,282 @@
   "kind": "def",
   "line": 89,
   "labels": [
+   "thm:enriched-functor-category",
    "thm:natural-transformations-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.isLimitConeFunctorEnrichedHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "def",
+  "line": 381,
+  "labels": [
+   "thm:functor-valued-hom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.precompEnrichedHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "abbrev",
+  "line": 283,
+  "labels": [
+   "prop:enriched-functor-category-precomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.precompEnrichedHom'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "abbrev",
+  "line": 263,
+  "labels": [
+   "prop:enriched-functor-category-precomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.HasConicalLimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Limits/HasConicalLimits.lean",
+  "kind": "class",
+  "line": 55,
+  "labels": [
+   "def:conical-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.HasConicalLimit.of_equiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Limits/HasConicalLimits.lean",
+  "kind": "instance",
+  "line": 106,
+  "labels": [
+   "prop:conical-limits-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.HasConicalLimit.of_equiv_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Limits/HasConicalLimits.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "prop:conical-limits-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.HasConicalLimit.of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Limits/HasConicalLimits.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "prop:conical-limits-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.HasConicalLimitsOfShape",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Limits/HasConicalLimits.lean",
+  "kind": "class",
+  "line": 64,
+  "labels": [
+   "def:conical-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.HasConicalProduct",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Limits/HasConicalProducts.lean",
+  "kind": "abbrev",
+  "line": 39,
+  "labels": [
+   "def:conical-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.HasConicalPullback",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Limits/HasConicalPullbacks.lean",
+  "kind": "abbrev",
+  "line": 30,
+  "labels": [
+   "def:conical-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.HasConicalTerminal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Limits/HasConicalTerminal.lean",
+  "kind": "abbrev",
+  "line": 27,
+  "labels": [
+   "def:conical-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.EnrichedCat.bicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/EnrichedCat.lean",
+  "kind": "instance",
+  "line": 115,
+  "labels": [
+   "thm:enriched-2-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.EnrichedCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "class",
+  "line": 59,
+  "labels": [
+   "def:enriched-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.EnrichedCategory.opposite",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Opposite.lean",
+  "kind": "instance",
+  "line": 42,
+  "labels": [
+   "prop:enriched-opposite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.EnrichedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "structure",
+  "line": 293,
+  "labels": [
+   "def:enriched-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.EnrichedFunctor.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "def",
+  "line": 322,
+  "labels": [
+   "def:enriched-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.EnrichedFunctor.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "def",
+  "line": 349,
+  "labels": [
+   "def:enriched-underlying-category",
+   "prop:enriched-underlying-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.EnrichedFunctor.forgetComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "def",
+  "line": 364,
+  "labels": [
+   "prop:enriched-underlying-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.EnrichedFunctor.forgetId",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "def",
+  "line": 373,
+  "labels": [
+   "prop:enriched-underlying-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.EnrichedFunctor.id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "def",
+  "line": 313,
+  "labels": [
+   "def:enriched-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.EnrichedOrdinaryCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Ordinary/Basic.lean",
+  "kind": "class",
+  "line": 44,
+  "labels": [
+   "def:enrichment-of-a-category"
   ],
   "sha256": null,
   "group": 2,
@@ -20659,6 +22299,127 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ForgetEnrichment",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "def",
+  "line": 209,
+  "labels": [
+   "def:enriched-underlying-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ForgetEnrichment.homOf",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "def",
+  "line": 245,
+  "labels": [
+   "def:enriched-underlying-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FreeBicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Free.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:free-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FreeBicategory.bicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Free.lean",
+  "kind": "instance",
+  "line": 169,
+  "labels": [
+   "def:free-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FreeBicategory.lift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Free.lean",
+  "kind": "def",
+  "line": 332,
+  "labels": [
+   "prop:free-bicategory-universal-property",
+   "thm:bicategory-coherence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FreeBicategory.locally_thin",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Coherence.lean",
+  "kind": "instance",
+  "line": 242,
+  "labels": [
+   "thm:bicategory-coherence",
+   "thm:free-bicategory-coherence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FreeBicategory.normalize",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Coherence.lean",
+  "kind": "def",
+  "line": 209,
+  "labels": [
+   "def:free-bicategory",
+   "thm:free-bicategory-coherence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FreeBicategory.normalizeEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Coherence.lean",
+  "kind": "def",
+  "line": 228,
+  "labels": [
+   "thm:bicategory-coherence",
+   "thm:free-bicategory-coherence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FreeBicategory.of",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Free.lean",
+  "kind": "def",
+  "line": 276,
+  "labels": [
+   "def:free-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.FreeGroupoid",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
@@ -21050,6 +22811,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.Fiber",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Fiber.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:fibre-of-a-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Fiber.fiberInclusion",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Fiber.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:fibre-of-a-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.Final",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Final.lean",
@@ -21271,6 +23058,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.IsCartesian",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean",
+  "kind": "class",
+  "line": 61,
+  "labels": [
+   "def:cartesian-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsCartesian.domainUniqueUpToIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "prop:strongly-cartesian-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsCartesian.of_iso_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean",
+  "kind": "instance",
+  "line": 163,
+  "labels": [
+   "prop:strongly-cartesian-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsCocartesian",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cocartesian.lean",
+  "kind": "class",
+  "line": 54,
+  "labels": [
+   "def:cartesian-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.IsCorepresentable",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -21336,6 +23175,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.IsFibered",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Fibered.lean",
+  "kind": "class",
+  "line": 64,
+  "labels": [
+   "def:fibred-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsFibered.isStronglyCartesian_of_isCartesian",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Fibered.lean",
+  "kind": "instance",
+  "line": 100,
+  "labels": [
+   "thm:fibred-category-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsFibered.of_exists_isStronglyCartesian",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Fibered.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "thm:fibred-category-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsFibered.pullbackPullbackIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Fibered.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "prop:fibred-pullback-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.IsLeftDerivedFunctor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean",
@@ -21388,6 +23279,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.IsPreFibered",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Fibered.lean",
+  "kind": "class",
+  "line": 54,
+  "labels": [
+   "def:fibred-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsPreFibered.pullbackMap",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Fibered.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "prop:fibred-pullback-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsPreFibered.pullbackObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Fibered.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "prop:fibred-pullback-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.IsRepresentable",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -21421,6 +23351,97 @@
   "line": 79,
   "labels": [
    "def:kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsStronglyCartesian",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean",
+  "kind": "class",
+  "line": 77,
+  "labels": [
+   "def:cartesian-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsStronglyCartesian.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean",
+  "kind": "instance",
+  "line": 300,
+  "labels": [
+   "prop:strongly-cartesian-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsStronglyCartesian.isCartesian_of_isStronglyCartesian",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean",
+  "kind": "instance",
+  "line": 192,
+  "labels": [
+   "prop:strongly-cartesian-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsStronglyCartesian.isIso_of_base_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean",
+  "kind": "lemma",
+  "line": 354,
+  "labels": [
+   "prop:strongly-cartesian-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsStronglyCartesian.of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean",
+  "kind": "lemma",
+  "line": 320,
+  "labels": [
+   "prop:strongly-cartesian-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsStronglyCartesian.of_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean",
+  "kind": "instance",
+  "line": 350,
+  "labels": [
+   "prop:strongly-cartesian-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsStronglyCocartesian",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Cocartesian.lean",
+  "kind": "class",
+  "line": 70,
+  "labels": [
+   "def:cartesian-morphism"
   ],
   "sha256": null,
   "group": 2,
@@ -23114,7 +25135,34 @@
   "kind": "def",
   "line": 142,
   "labels": [
-   "def:profunctor"
+   "def:profunctor",
+   "prop:functors-as-profunctors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.toProfunctorRev",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Profunctor/Basic.lean",
+  "kind": "def",
+  "line": 147,
+  "labels": [
+   "prop:functors-as-profunctors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.toPseudofunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/LocallyDiscrete.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "prop:lax-functor-special-cases"
   ],
   "sha256": null,
   "group": 2,
@@ -23208,6 +25256,110 @@
   "line": 166,
   "labels": [
    "def:glued-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "structure",
+  "line": 434,
+  "labels": [
+   "def:enriched-natural-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Grothendieck.functorFrom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Grothendieck.lean",
+  "kind": "def",
+  "line": 567,
+  "labels": [
+   "thm:grothendieck-construction-lax-colimit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Grothendieck.grothendieckTypeToCat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Grothendieck.lean",
+  "kind": "def",
+  "line": 406,
+  "labels": [
+   "prop:covariant-grothendieck-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Grothendieck.pre",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Grothendieck.lean",
+  "kind": "def",
+  "line": 420,
+  "labels": [
+   "prop:grothendieck-construction-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Grothendieck.preEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Grothendieck.lean",
+  "kind": "def",
+  "line": 475,
+  "labels": [
+   "prop:grothendieck-construction-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Grothendieck.ι",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Grothendieck.lean",
+  "kind": "def",
+  "line": 526,
+  "labels": [
+   "thm:grothendieck-construction-lax-colimit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Grothendieck.ιCompFunctorFrom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Grothendieck.lean",
+  "kind": "def",
+  "line": 576,
+  "labels": [
+   "thm:grothendieck-construction-lax-colimit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Grothendieck.ιNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Grothendieck.lean",
+  "kind": "def",
+  "line": 550,
+  "labels": [
+   "thm:grothendieck-construction-lax-colimit"
   ],
   "sha256": null,
   "group": 2,
@@ -25417,6 +27569,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Iso.eHomCongr",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/HomCongr.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "prop:enriched-hom-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.IsoCat",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/IsoCat.lean",
@@ -25424,6 +27589,370 @@
   "line": 41,
   "labels": [
    "def:equivalence-of-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "inductive",
+  "line": 50,
+  "labels": [
+   "def:join-of-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:join-of-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.costructuredArrowEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Final.lean",
+  "kind": "def",
+  "line": 29,
+  "labels": [
+   "prop:joins-and-final-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.edge",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "def:join-of-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.edgeTransform",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 203,
+  "labels": [
+   "def:join-of-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.eq_mkNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "lemma",
+  "line": 343,
+  "labels": [
+   "thm:functors-out-of-a-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.inclLeft",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 119,
+  "labels": [
+   "def:join-of-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.inclLeftFullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 174,
+  "labels": [
+   "def:join-of-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.inclRight",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "def:join-of-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.inclRightFullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "def:join-of-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.isoMkFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 417,
+  "labels": [
+   "thm:functors-out-of-a-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mapPair",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 382,
+  "labels": [
+   "prop:functoriality-of-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mapPairComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 433,
+  "labels": [
+   "prop:functoriality-of-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mapPairEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 626,
+  "labels": [
+   "prop:functoriality-of-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mapPairId",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 423,
+  "labels": [
+   "prop:functoriality-of-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mapWhiskerLeft",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 519,
+  "labels": [
+   "prop:functoriality-of-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mapWhiskerRight",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 496,
+  "labels": [
+   "prop:functoriality-of-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mkFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 218,
+  "labels": [
+   "thm:functors-out-of-a-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mkFunctorLeft",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 261,
+  "labels": [
+   "thm:functors-out-of-a-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mkFunctorRight",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 265,
+  "labels": [
+   "thm:functors-out-of-a-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mkFunctor_map_edge",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "lemma",
+  "line": 282,
+  "labels": [
+   "thm:functors-out-of-a-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mkNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 371,
+  "labels": [
+   "thm:functors-out-of-a-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.mkNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "def",
+  "line": 291,
+  "labels": [
+   "thm:functors-out-of-a-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.natTrans_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Basic.lean",
+  "kind": "lemma",
+  "line": 333,
+  "labels": [
+   "thm:functors-out-of-a-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.opEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Opposites.lean",
+  "kind": "def",
+  "line": 33,
+  "labels": [
+   "prop:functoriality-of-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.pseudofunctorLeft",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Pseudofunctor.lean",
+  "kind": "def",
+  "line": 183,
+  "labels": [
+   "prop:functoriality-of-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.pseudofunctorRight",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Pseudofunctor.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "prop:functoriality-of-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Join.structuredArrowEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Join/Final.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "prop:joins-and-final-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -25619,6 +28148,136 @@
   "line": 80,
   "labels": [
    "def:kleisli"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Lax.LaxTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/NaturalTransformation/Lax.lean",
+  "kind": "structure",
+  "line": 70,
+  "labels": [
+   "def:lax-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Lax.LaxTrans.LaxFunctor.bicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/FunctorBicategory/Lax.lean",
+  "kind": "instance",
+  "line": 101,
+  "labels": [
+   "thm:functor-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Lax.LaxTrans.Modification",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Modification/Lax.lean",
+  "kind": "structure",
+  "line": 62,
+  "labels": [
+   "def:modification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Lax.LaxTrans.Modification.vcomp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Modification/Lax.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "thm:functor-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Lax.LaxTrans.isoMk",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Modification/Lax.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "thm:functor-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Lax.LaxTrans.vComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/NaturalTransformation/Lax.lean",
+  "kind": "def",
+  "line": 172,
+  "labels": [
+   "thm:functor-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Lax.OplaxTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/NaturalTransformation/Lax.lean",
+  "kind": "structure",
+  "line": 196,
+  "labels": [
+   "def:lax-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Lax.StrongTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/NaturalTransformation/Lax.lean",
+  "kind": "structure",
+  "line": 322,
+  "labels": [
+   "def:lax-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LaxFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/Lax.lean",
+  "kind": "structure",
+  "line": 58,
+  "labels": [
+   "def:lax-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LaxFunctor.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/Lax.lean",
+  "kind": "def",
+  "line": 177,
+  "labels": [
+   "prop:composition-of-lax-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -28061,6 +30720,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.MonoidalSingleObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/SingleObj.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "prop:bicategories-and-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalSingleObj.endMonoidalStarFunctorEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/SingleObj.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "prop:bicategories-and-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.MorphismProperty.FunctorialFactorizationData",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/MorphismProperty/Factorization.lean",
@@ -29209,6 +31894,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.OplaxFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/Oplax.lean",
+  "kind": "structure",
+  "line": 55,
+  "labels": [
+   "def:lax-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Over",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
@@ -30336,6 +33034,7 @@
   "kind": "instance",
   "line": 94,
   "labels": [
+   "thm:bicategory-of-profunctors",
    "thm:profunctor-composition"
   ],
   "sha256": null,
@@ -30362,6 +33061,7 @@
   "kind": "def",
   "line": 364,
   "labels": [
+   "thm:bicategory-of-profunctors",
    "thm:profunctor-composition"
   ],
   "sha256": null,
@@ -30375,7 +33075,8 @@
   "kind": "def",
   "line": 91,
   "labels": [
-   "def:profunctor"
+   "def:profunctor",
+   "thm:bicategory-of-profunctors"
   ],
   "sha256": null,
   "group": 2,
@@ -30401,6 +33102,7 @@
   "kind": "def",
   "line": 187,
   "labels": [
+   "thm:bicategory-of-profunctors",
    "thm:coyoneda",
    "thm:profunctor-composition"
   ],
@@ -30415,6 +33117,7 @@
   "kind": "def",
   "line": 229,
   "labels": [
+   "thm:bicategory-of-profunctors",
    "thm:coyoneda",
    "thm:profunctor-composition"
   ],
@@ -30522,6 +33225,293 @@
   "line": 317,
   "labels": [
    "prop:free-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/Pseudofunctor.lean",
+  "kind": "structure",
+  "line": 56,
+  "labels": [
+   "def:pseudofunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "structure",
+  "line": 235,
+  "labels": [
+   "def:grothendieck-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "structure",
+  "line": 251,
+  "labels": [
+   "def:grothendieck-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck.category",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "instance",
+  "line": 295,
+  "labels": [
+   "def:grothendieck-construction",
+   "thm:grothendieck-construction-fibred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "def",
+  "line": 316,
+  "labels": [
+   "def:grothendieck-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck.homCartesianLift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Grothendieck.lean",
+  "kind": "abbrev",
+  "line": 52,
+  "labels": [
+   "thm:grothendieck-construction-fibred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck.isStronglyCartesian_homCartesianLift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Grothendieck.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "thm:grothendieck-construction-fibred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck.map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "def",
+  "line": 332,
+  "labels": [
+   "prop:grothendieck-construction-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck.map_comp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "lemma",
+  "line": 388,
+  "labels": [
+   "prop:grothendieck-construction-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck.map_comp_forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:grothendieck-construction-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck.map_id_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "lemma",
+  "line": 374,
+  "labels": [
+   "prop:grothendieck-construction-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.CoGrothendieck.ι",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/Grothendieck.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "thm:grothendieck-construction-fibred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.Grothendieck",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "structure",
+  "line": 75,
+  "labels": [
+   "prop:covariant-grothendieck-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.Grothendieck.category",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "instance",
+  "line": 137,
+  "labels": [
+   "prop:covariant-grothendieck-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.Grothendieck.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "prop:covariant-grothendieck-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.Grothendieck.map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "prop:covariant-grothendieck-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.Grothendieck.map_comp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "lemma",
+  "line": 225,
+  "labels": [
+   "prop:covariant-grothendieck-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.Grothendieck.map_id_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Grothendieck.lean",
+  "kind": "lemma",
+  "line": 211,
+  "labels": [
+   "prop:covariant-grothendieck-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.ObjectProperty.fullsubcategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/Cat/ObjectProperty.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "prop:lax-functor-special-cases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.StrongTrans.isoMk",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Modification/Pseudo.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "thm:functor-bicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/Pseudofunctor.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "prop:composition-of-lax-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pseudofunctor.mapAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "def",
+  "line": 376,
+  "labels": [
+   "prop:adjunctions-in-bicategories-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -33067,6 +36057,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Span",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Span/Basic.lean",
+  "kind": "structure",
+  "line": 41,
+  "labels": [
+   "def:span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Span.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Span/Basic.lean",
+  "kind": "structure",
+  "line": 57,
+  "labels": [
+   "def:span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Span.SpanBicat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Span/Basic.lean",
+  "kind": "structure",
+  "line": 150,
+  "labels": [
+   "thm:bicategory-of-spans"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Span.SpanBicat.associator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Span/Basic.lean",
+  "kind": "def",
+  "line": 337,
+  "labels": [
+   "thm:bicategory-of-spans"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Span.SpanBicat.compPullbackCone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Span/Basic.lean",
+  "kind": "def",
+  "line": 252,
+  "labels": [
+   "thm:bicategory-of-spans"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Span.SpanBicat.isLimitCompPullbackCone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Span/Basic.lean",
+  "kind": "def",
+  "line": 266,
+  "labels": [
+   "thm:bicategory-of-spans"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Span.SpanBicat.leftUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Span/Basic.lean",
+  "kind": "def",
+  "line": 353,
+  "labels": [
+   "thm:bicategory-of-spans"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Span.SpanBicat.rightUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Span/Basic.lean",
+  "kind": "def",
+  "line": 346,
+  "labels": [
+   "thm:bicategory-of-spans"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Span.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Span/Basic.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "def:span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Span.id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Span/Basic.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "def:span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.SpectralSequence",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/SpectralSequence/Basic.lean",
@@ -33132,13 +36252,105 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.StrictBicategory.category",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Strict/Basic.lean",
+  "kind": "instance",
+  "line": 62,
+  "labels": [
+   "prop:strict-and-locally-discrete-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.StrictPseudofunctor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Bicategory/Functor/StrictPseudofunctor.lean",
   "kind": "structure",
   "line": 42,
   "labels": [
+   "def:pseudofunctor",
    "def:strict-2-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.StrictPseudofunctor.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/StrictPseudofunctor.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "prop:composition-of-lax-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.StrictlyUnitaryLaxFunctor.comp_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/StrictlyUnitary.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "prop:composition-of-lax-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.StrictlyUnitaryLaxFunctor.comp_id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/StrictlyUnitary.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "prop:composition-of-lax-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.StrictlyUnitaryLaxFunctor.id_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/StrictlyUnitary.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "prop:composition-of-lax-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.StrictlyUnitaryPseudofunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/StrictlyUnitary.lean",
+  "kind": "structure",
+  "line": 224,
+  "labels": [
+   "def:pseudofunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.StrictlyUnitaryPseudofunctor.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/StrictlyUnitary.lean",
+  "kind": "def",
+  "line": 356,
+  "labels": [
+   "prop:composition-of-lax-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -34044,6 +37256,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.TransportEnrichment",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "prop:enriched-change-of-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TransportEnrichment.eComp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "lemma",
+  "line": 151,
+  "labels": [
+   "prop:enriched-change-of-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TransportEnrichment.eId_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "prop:enriched-change-of-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TransportEnrichment.forgetEnrichmentEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Ordinary/Basic.lean",
+  "kind": "def",
+  "line": 311,
+  "labels": [
+   "prop:enriched-change-of-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Triangulated.Octahedron",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Triangulated.lean",
@@ -34592,6 +37856,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.categoryForgetEnrichment",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "instance",
+  "line": 234,
+  "labels": [
+   "def:enriched-underlying-category",
+   "prop:enriched-underlying-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.classifier_isSheaf",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Sites/Closed.lean",
@@ -34612,6 +37890,19 @@
   "line": 46,
   "labels": [
    "prop:ind-hom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.conjugateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Mates.lean",
+  "kind": "def",
+  "line": 271,
+  "labels": [
+   "def:mates"
   ],
   "sha256": null,
   "group": 2,
@@ -34658,6 +37949,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.curryingIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/CartesianClosed.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "thm:small-categories-cartesian-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.decomposedEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/ConnectedComponents.lean",
@@ -34678,6 +37982,84 @@
   "line": 182,
   "labels": [
    "thm:density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.eComp_eHomWhiskerLeft",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Ordinary/Basic.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "prop:enriched-hom-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.eComp_eHomWhiskerRight",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Ordinary/Basic.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "prop:enriched-hom-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.eHomEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Ordinary/Basic.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:enrichment-of-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.eHomFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Ordinary/Basic.lean",
+  "kind": "def",
+  "line": 166,
+  "labels": [
+   "prop:enriched-hom-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.eHom_whisker_cancel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Ordinary/Basic.lean",
+  "kind": "lemma",
+  "line": 134,
+  "labels": [
+   "prop:enriched-hom-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.eHom_whisker_exchange",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Ordinary/Basic.lean",
+  "kind": "lemma",
+  "line": 150,
+  "labels": [
+   "prop:enriched-hom-functor"
   ],
   "sha256": null,
   "group": 2,
@@ -34717,6 +38099,32 @@
   "line": 71,
   "labels": [
    "prop:endofunctor-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.enrichedCategoryTypeEquivCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "prop:enriched-categories-classical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.enrichedFunctorTypeEquivFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Basic.lean",
+  "kind": "def",
+  "line": 512,
+  "labels": [
+   "prop:enriched-categories-classical"
   ],
   "sha256": null,
   "group": 2,
@@ -34912,6 +38320,32 @@
   "line": 342,
   "labels": [
    "thm:flat-left-kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.flippingIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat/CartesianClosed.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "thm:small-categories-cartesian-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.forgetEnrichmentOppositeEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/Opposite.lean",
+  "kind": "def",
+  "line": 119,
+  "labels": [
+   "prop:enriched-opposite"
   ],
   "sha256": null,
   "group": 2,
@@ -35455,6 +38889,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.iterated_mateEquiv_conjugateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Mates.lean",
+  "kind": "theorem",
+  "line": 449,
+  "labels": [
+   "thm:mates-pasting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.kernelCokernelCompSequence",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean",
@@ -35541,6 +38988,85 @@
   "line": 96,
   "labels": [
    "def:distributive-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.locallyDiscreteBicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/LocallyDiscrete.lean",
+  "kind": "instance",
+  "line": 100,
+  "labels": [
+   "prop:strict-and-locally-discrete-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.locallyDiscreteBicategory.strict",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/LocallyDiscrete.lean",
+  "kind": "instance",
+  "line": 108,
+  "labels": [
+   "prop:strict-and-locally-discrete-bicategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.mateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Mates.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "def:mates",
+   "thm:mates-correspondence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.mateEquiv_counit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Mates.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:mates-correspondence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.mateEquiv_hcomp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Mates.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "thm:mates-pasting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.mateEquiv_vcomp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Mates.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:mates-pasting"
   ],
   "sha256": null,
   "group": 2,
@@ -36353,6 +39879,19 @@
   "labels": [
    "thm:extensive-inheritance",
    "thm:extensive-sets-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.unit_mateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Mates.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:mates-correspondence"
   ],
   "sha256": null,
   "group": 2,
@@ -79593,6 +83132,19 @@
   "line": 918,
   "labels": [
    "thm:cauchy-hadamard"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFibers.fiber_factorization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/FiberedCategory/HasFibers.lean",
+  "kind": "lemma",
+  "line": 234,
+  "labels": [
+   "prop:fibred-pullback-functors"
   ],
   "sha256": null,
   "group": 2,

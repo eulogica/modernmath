@@ -19,14 +19,15 @@ keep it.
   dense functors, special epimorphisms, images, subobjects, conservative functors,
   separating families, the Karoubi envelope, quotient categories, lifting properties
   with weak factorisation systems, filtered and sifted colimits, the Mittag-Leffler
-  condition, flat functors, and ind-objects.
+  condition, flat functors, ind-objects, and joins of categories.
 * [18Bxx Special categories](https://modernmath.com/msc/18Bxx/): subgroupoids and the
   core of a category, free groupoids, distributive, extensive, and adhesive categories,
-  subobject classifiers, and elementary toposes.
+  subobject classifiers, elementary toposes, and the category of small categories.
 * [18Cxx Categories and theories](https://modernmath.com/msc/18Cxx/): monads and their
   algebras, presentable objects, and locally presentable and accessible categories.
 * [18Dxx Categorical structures](https://modernmath.com/msc/18Dxx/): exponentiable
-  morphisms and locally Cartesian closed categories.
+  morphisms, locally Cartesian closed categories, enriched categories and their functor
+  categories, fibred categories, and the Grothendieck construction.
 * [18Exx Categorical algebra](https://modernmath.com/msc/18Exx/): additive and abelian
   categories, short complexes and the snake lemma, exact and quasi-abelian categories, regular and Barr-exact categories, the
   left heart of abelian Polish groups, the exact completion of the category of Polish
@@ -43,9 +44,10 @@ keep it.
 * [18Mxx Monoidal categories and operads](https://modernmath.com/msc/18Mxx/): monoidal
   categories.
 * [18Nxx Higher categories and homotopical algebra](https://modernmath.com/msc/18Nxx/):
-  2-categories and bicategories, weak $n$-categories, model categories, their homotopy
-  categories, Reedy categories, simplicial sets, simplicial categories, quasicategories,
-  localizations, $(\infty,1)$-categories, and $\infty$-operads.
+  2-categories, bicategories with their pseudofunctors, adjunctions, and coherence theorem,
+  spans and profunctors, weak $n$-categories, model categories, their homotopy categories,
+  Reedy categories, simplicial sets, simplicial categories, quasicategories, localizations,
+  $(\infty,1)$-categories, and $\infty$-operads.
 
 [](#sec-quasi-abelian-categories) and [](#sec-regular-categories) are applied to categories of
 topological groups in [](#sec-left-heart-polish) and [](#sec-exact-completion-polish), and in

@@ -319,6 +319,7 @@ stem	primary	secondary	note
 18-category-theory/28-connected-categories-final-functors	18A30	18A35	connected categories; final and initial functors
 18-category-theory/29-ends-and-coends	18A30	18A23 18D60	dinatural transformations, ends, coends, and profunctors
 18-category-theory/30-kan-extensions	18A40	18A35	pointwise Kan extensions; limits and adjoints as Kan extensions
+18-category-theory/76-joins-of-categories	18A25	18A30 18N60	functors on a join, cones and slices, nerve of a join
 18-category-theory/31-dense-functors-and-presheaves	18A25	18A35 18A40	density of the Yoneda embedding, free cocompletion, slices of presheaf categories
 18-category-theory/32-special-epimorphisms	18A20	18A32	strong, extremal, regular, and effective epimorphisms; balanced categories
 18-category-theory/33-images	18A32	18E08	images, strong epi-mono factorisations, regular categories
@@ -337,11 +338,16 @@ stem	primary	secondary	note
 18-category-theory/41-extensive-categories	18B50	18A30	universal and van Kampen colimits, extensive categories
 18-category-theory/42-adhesive-categories	18B50	18A20 18A30	van Kampen squares, adhesive categories, unions of subobjects
 18-category-theory/43-subobject-classifiers	18B25	18F10 18D15	subobject classifiers of presheaves and sheaves, elementary toposes
+18-category-theory/75-category-of-small-categories	18B99	18A30 18D15	limits, colimits, and exponentials of small categories; discrete and codiscrete categories
 18-category-theory/10-monads	18C15	18C20	
 18-category-theory/62-presentable-objects	18C35	18A30	filtered colimits for a regular cardinal; presentable objects
 18-category-theory/63-locally-presentable-categories	18C35	18A30 18A40	detecting sets of presentable objects, orthogonality classes, adjoint functor theorem
 18-category-theory/64-accessible-categories	18C35	18A25 03E75	sharply smaller cardinals (03E75), comma categories, pure morphisms
 18-category-theory/44-locally-cartesian-closed-categories	18D15	18B25 18A25	exponentiable morphisms, dependent products
+18-category-theory/65-enriched-categories	18D20	18M05 18N10	enriched functors and transformations, change of the monoidal category, underlying categories
+18-category-theory/66-enriched-functor-categories	18D20	18A25 18A30	objects of natural transformations as ends, conical limits
+18-category-theory/67-fibred-categories	18D30	18N10	Cartesian morphisms, fibres, 2-category of categories over a base
+18-category-theory/68-grothendieck-construction	18D30	18A25 18N10	pseudofunctors and fibred categories, lax colimits
 18-category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
 18-category-theory/12-exact-categories	18E05	18G25 18E20	MSC has no code for Quillen exact categories
 18-category-theory/13-quasi-abelian-categories	18E05	18E10	MSC has no code for quasi-abelian categories; the left heart is abelian
@@ -370,6 +376,12 @@ stem	primary	secondary	note
 18-category-theory/110-total-complexes	18G35	18G15 18M05	double complexes, tensor products of complexes, balance of Tor, and the Künneth formula
 18-category-theory/111-spectral-sequences	18G40	18G10 18G80	spectral objects, filtered complexes, double complexes, and composites of derived functors
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
+18-category-theory/69-bicategories	18N10	18M05	unitors and coherence of units, monoidal categories as bicategories, opposites and products
+18-category-theory/70-pseudofunctors	18N10	18C15 18A25	lax functors, transformations, modifications, Yoneda lemma, monads in a bicategory
+18-category-theory/71-coherence-for-bicategories	18N10	18N20 18M05	free bicategories, coherence and strictification
+18-category-theory/72-adjunctions-in-bicategories	18N10	18A40	adjoint equivalences, mates, bicategory of adjunctions
+18-category-theory/73-kan-extensions-in-bicategories	18N10	18A40	Kan extensions and Kan lifts, adjunctions as absolute Kan extensions
+18-category-theory/74-spans-and-profunctors	18N10	18B10 18D60 18D40	spans (18B10), profunctors (18D60), categories as monads in spans
 18-category-theory/48-model-categories	18N40	18A32 55U35	model structures and their factorisation systems (18A32); abstract homotopy theory (55U35)
 18-category-theory/49-homotopies-in-model-categories	18N40	55U35	cylinder and path objects; the theorem of Whitehead in model categories
 18-category-theory/50-homotopy-category-of-a-model-category	18N40	18E35 55U35	localisation at the weak equivalences (18E35)
