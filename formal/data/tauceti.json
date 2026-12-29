@@ -462,6 +462,22 @@
    "start": 85,
    "kind": "theorem"
   },
+  "AlgebraicGeometry.Scheme.IsProjectiveOver": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveOver/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic",
+   "line": 76,
+   "end": 80,
+   "start": 74,
+   "kind": "class"
+  },
+  "AlgebraicGeometry.Scheme.IsProjectiveOver.isProper": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveOver/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic",
+   "line": 170,
+   "end": 173,
+   "start": 169,
+   "kind": "instance"
+  },
   "AlgebraicGeometry.Scheme.bijective_baseRingToGlobalSections_of_isAlgClosed_of_isReduced_of_connectedSpace": {
    "file": "TauCeti/AlgebraicGeometry/Geometrically/GlobalSections.lean",
    "module": "TauCeti.AlgebraicGeometry.Geometrically.GlobalSections",
@@ -17874,6 +17890,14 @@
    "line": 108,
    "end": 140,
    "start": 106,
+   "kind": "theorem"
+  },
+  "ProjectiveSpectrum.exists_ne_zero_forall_mem_symmetricAlgebra_iff_of_isClosed": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ClosedPoints.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ClosedPoints",
+   "line": 54,
+   "end": 98,
+   "start": 51,
    "kind": "theorem"
   },
   "ProjectiveSpectrum.mem_radical_of_zeroLocus_subset": {

@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20702 | 7271 | 0 | 27973 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20702 | 7274 | 0 | 27976 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -20889,6 +20889,8 @@ group.
 | `AlgebraicGeometry.Proj.veroneseIso` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Veronese.lean`, line 207 | `thm:veronese-embedding` | Tau Ceti |  |
 | `AlgebraicGeometry.Scheme.Hom.exists_isAffineOpen_superset_of_isImmersion_proj` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/FiniteSet.lean`, line 220 | `prop:affine-open-subsets-of-quasi-projective-varieties` | Tau Ceti |  |
 | `AlgebraicGeometry.Scheme.Hom.subsingleton_of_isAffine_of_universallyClosed` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/Morphisms/Proper.lean`, line 87 | `prop:regular-functions-on-complete-varieties`, `thm:regular-functions-on-projective-varieties` | Tau Ceti |  |
+| `AlgebraicGeometry.Scheme.IsProjectiveOver` | Tau Ceti | class | `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveOver/Basic.lean`, line 76 | `def:quasi-projective-variety` | Tau Ceti |  |
+| `AlgebraicGeometry.Scheme.IsProjectiveOver.isProper` | Tau Ceti | instance | `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveOver/Basic.lean`, line 170 | `cor:projective-varieties-are-complete` | Tau Ceti |  |
 | `AlgebraicGeometry.Scheme.bijective_baseRingToGlobalSections_of_isAlgClosed_of_isReduced_of_connectedSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/Geometrically/GlobalSections.lean`, line 143 | `thm:regular-functions-on-projective-varieties` | Tau Ceti |  |
 | `AlternatingMap.apply_pos_of_orientation_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Orientation/Basis.lean`, line 196 | `thm:two-orientations` | Tau Ceti |  |
 | `AlternatingMap.compLinearMap_eq_det_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Determinant/Basic.lean`, line 194 | `prop:determinant-endomorphism`, `thm:pullback-of-forms` | Tau Ceti |  |
@@ -23065,6 +23067,7 @@ group.
 | `ProbabilityTheory.iIndepFun.hasLaw_cond_sum_poissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Multinomial/Poisson.lean`, line 146 | `thm:jump-times-of-poisson-processes-given-their-number` | Tau Ceti |  |
 | `ProbabilityTheory.iIndepFun.hasLaw_sum_range_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/RandomSum.lean`, line 53 | `def:compound-poisson-process`, `thm:increments-of-compound-poisson-processes` | Tau Ceti |  |
 | `ProjectiveSpectrum.exists_homogeneous_mem_notMem_of_finset` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/FiniteSet.lean`, line 108 | `lem:homogeneous-prime-avoidance` | Tau Ceti |  |
+| `ProjectiveSpectrum.exists_ne_zero_forall_mem_symmetricAlgebra_iff_of_isClosed` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ClosedPoints.lean`, line 54 | `def:quasi-projective-variety` | Tau Ceti |  |
 | `ProjectiveSpectrum.mem_radical_of_zeroLocus_subset` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Basic.lean`, line 564 | `thm:homogeneous-nullstellensatz` | Tau Ceti |  |
 | `Projectivization.affineChart` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 152 | `prop:affine-charts`, `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
 | `Projectivization.affineChart_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 185 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |

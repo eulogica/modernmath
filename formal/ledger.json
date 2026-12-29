@@ -273020,6 +273020,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AlgebraicGeometry.Scheme.IsProjectiveOver",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveOver/Basic.lean",
+  "kind": "class",
+  "line": 76,
+  "labels": [
+   "def:quasi-projective-variety"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AlgebraicGeometry.Scheme.IsProjectiveOver.isProper",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveOver/Basic.lean",
+  "kind": "instance",
+  "line": 170,
+  "labels": [
+   "cor:projective-varieties-are-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AlgebraicGeometry.Scheme.bijective_baseRingToGlobalSections_of_isAlgClosed_of_isReduced_of_connectedSpace",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicGeometry/Geometrically/GlobalSections.lean",
@@ -301469,6 +301495,19 @@
   "line": 108,
   "labels": [
    "lem:homogeneous-prime-avoidance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProjectiveSpectrum.exists_ne_zero_forall_mem_symmetricAlgebra_iff_of_isClosed",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ClosedPoints.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "def:quasi-projective-variety"
   ],
   "sha256": null,
   "group": 2,

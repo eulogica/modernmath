@@ -435,6 +435,7 @@ them are in `Mathlib/AlgebraicGeometry/Morphisms/Proper.lean` (by Christian Mert
 proper group schemes is in `Mathlib/AlgebraicGeometry/Group/Abelian.lean` (by Andrew Yang and Christian Merten). The resultant of two polynomials is in
 `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean` (by Kenny Lau, Anne Baanen, and Andrew Yang).
 
-In Tau Ceti Chow's lemma is in `TauCeti/AlgebraicGeometry/Chow.lean` (by Axel Delaval, Jie Xu, and Shitan Xu). The rigidity lemma is in the directory `TauCeti/AlgebraicGeometry/Rigidity`, abelian varieties are in
+In Tau Ceti Chow's lemma is in `TauCeti/AlgebraicGeometry/Chow.lean` (by Axel Delaval, Jie Xu, and Shitan Xu). That projective schemes over a ring are proper is in
+`TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveOver/Basic.lean` (by the Tau Ceti contributors, Axel Delaval, Jie Xu, and Shitan Xu). The rigidity lemma is in the directory `TauCeti/AlgebraicGeometry/Rigidity`, abelian varieties are in
 `TauCeti/AlgebraicGeometry/AbelianVariety`, and the topology on the points of a scheme with values in a topological field is in `TauCeti/Topology/Algebra/PointTopology/Scheme` (all by the Tau Ceti contributors). The
 closedness of the set of the reducible forms, the density of Zariski-open sets in the classical topology, and the completeness of compact complex varieties were not found in either library.

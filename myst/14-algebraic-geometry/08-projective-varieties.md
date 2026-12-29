@@ -590,5 +590,7 @@ In Tau Ceti the homogeneous Nullstellensatz, the affine neighbourhoods of finite
 `FiniteSet.lean`, and `LinearAction.lean` of the directory `TauCeti/AlgebraicGeometry/ProjectiveSpectrum`, the homogenisation of an
 ideal is in `TauCeti/RingTheory/MvPolynomial/Homogenization.lean`, the affine charts of the set of points are in
 `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, and global functions on proper schemes are in
-`TauCeti/AlgebraicGeometry/Geometrically/GlobalSections.lean`. The classification of irreducible conics and the affine cone over a set of points were
+`TauCeti/AlgebraicGeometry/Geometrically/GlobalSections.lean`. Projective schemes over a ring are in `ProjectiveOver/Basic.lean` (by the Tau Ceti contributors, Axel
+Delaval, Jie Xu, and Shitan Xu) and the closed points of a projective space are in `ClosedPoints.lean` (by the Tau Ceti contributors), both in the same directory
+`TauCeti/AlgebraicGeometry/ProjectiveSpectrum`. The classification of irreducible conics and the affine cone over a set of points were
 not found in either library.

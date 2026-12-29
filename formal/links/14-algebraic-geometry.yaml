@@ -1236,6 +1236,22 @@ def:quasi-projective-variety:
       are locally fractions of homogeneous elements of the same degree, with values in
       homogeneous localisations.
     checked: 2026-12-29
+  - decl: AlgebraicGeometry.Scheme.IsProjectiveOver
+    source: tauceti
+    match: related
+    note: >-
+      The corresponding notion for schemes over a commutative ring R: a closed subscheme, over R, of the projective
+      spectrum of the symmetric algebra of a finite R-module. Over a field these are the closed
+      subschemes of projective spaces.
+    checked: 2026-12-29
+  - decl: ProjectiveSpectrum.exists_ne_zero_forall_mem_symmetricAlgebra_iff_of_isClosed
+    source: tauceti
+    match: related
+    note: >-
+      The connection with the points on this page: over an algebraically closed field every closed point of the projective
+      spectrum of the symmetric algebra of a finite-dimensional space consists of the polynomials that
+      vanish at a nonzero linear form on that space, in positive degrees.
+    checked: 2026-12-29
 
 prop:affine-charts:
   - decl: [Projectivization.affineChart, Projectivization.iUnion_affineOpen]
@@ -1544,6 +1560,15 @@ prop:permanence-of-complete-varieties:
     note: >-
       The counterpart of the second half of (3) for schemes: if a scheme that is universally closed over the base maps onto a
       separated scheme that is locally of finite type, then the latter is proper.
+    checked: 2026-12-29
+
+cor:projective-varieties-are-complete:
+  - decl: AlgebraicGeometry.Scheme.IsProjectiveOver.isProper
+    source: tauceti
+    match: related
+    note: >-
+      The counterpart of (1) for schemes: a projective scheme over a commutative ring is proper over
+      it. The converse for quasi-projective schemes, as in (2), was not found.
     checked: 2026-12-29
 
 ex:common-zeros-of-forms:
