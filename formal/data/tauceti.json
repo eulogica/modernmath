@@ -45516,6 +45516,14 @@
    "start": 158,
    "kind": "theorem"
   },
+  "TauCeti.finiteDimensional_algebraicClosure": {
+   "file": "TauCeti/FieldTheory/AlgebraicClosure.lean",
+   "module": "TauCeti.FieldTheory.AlgebraicClosure",
+   "line": 124,
+   "end": 141,
+   "start": 122,
+   "kind": "instance"
+  },
   "TauCeti.finite_cwComplexPreimage": {
    "file": "TauCeti/Topology/CWComplex/Classical/Covering.lean",
    "module": "TauCeti.Topology.CWComplex.Classical.Covering",
@@ -47325,6 +47333,14 @@
    "line": 129,
    "end": 131,
    "start": 128,
+   "kind": "theorem"
+  },
+  "TauCeti.isAlgebraic_of_trdeg_le": {
+   "file": "TauCeti/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
+   "module": "TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis",
+   "line": 96,
+   "end": 100,
+   "start": 93,
    "kind": "theorem"
   },
   "TauCeti.isAmenable_iff_forall_subsingleton_hochschildBimoduleCohomology_one": {
