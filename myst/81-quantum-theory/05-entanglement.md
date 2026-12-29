@@ -112,7 +112,7 @@ $p_x$, and then the parties prepare $\rho_x$ and $\tau_x$.
 1. Every separable state is a convex combination of at most $(\dim H\dim K)^2$ pure product states.
 1. The set $\operatorname{Sep}(H,K)$ is convex and compact, and its extreme points are the pure product states.
 1. For a unit vector $u\in H\otimes K$ the pure state $\theta_{u,u}$ is separable if and only if $u=x\otimes y$ for some $x\in H$ and $y\in K$.
-1. If $\Phi$ is a channel from $H$ to $H'$ and $\Psi$ is a channel from $K$ to $K'$, then $\Phi\otimes\Psi$ maps $\operatorname{Sep}(H,K)$ into $\operatorname{Sep}(H',K')$.
+1. If $\Phi$ is a channel from $H$ to $H'$ and $\Psi$ is a channel from $K$ to $K'$, then the channel $\Phi\otimes\Psi$ of {prf:ref}`prop-channels-and-states`(3) maps $\operatorname{Sep}(H,K)$ into $\operatorname{Sep}(H',K')$.
 :::
 
 :::{prf:proof}
@@ -213,7 +213,12 @@ $\sigma\in\operatorname{Sep}(H,K)$. The complex linear extension of $f$ to $B(H\
 W(x\otimes y),x\otimes y\rangle=f(\theta_{x\otimes y,\,x\otimes y})-\alpha$ is positive, but $\operatorname{tr}(W\rho)=f(\rho)-\alpha<0$. So (3) does not hold.
 :::
 
-In (2) the space $K$ can be replaced by any other space $L$: the proof that (1) implies (2) is the same for maps $\Phi\colon B(H)\to B(L)$. An operator $W$ as in (3) with $\operatorname{tr}(W\rho)<0$ is called an
+The proof that (1) implies (2) also works for the positive linear maps $\Phi\colon B(H)\to B(L)$ with any space $L$. Conversely, if $\dim L\geq\dim K$, then the condition for these maps implies
+(2): let $V\colon K\to L$ be an isometry, apply the condition to the map $X\mapsto V\Phi(X)V^*$ for a positive linear map $\Phi\colon B(H)\to B(K)$, and multiply by $V^*\otimes I$ from the left and by $V\otimes I$
+from the right. For a space $L$ of smaller dimension the condition can be weaker. If $L=\mathbb{C}$, then every state satisfies it: $\Phi(X)=\operatorname{tr}(RX)$ for some $R\geq0$
+({prf:ref}`thm-density-operators-functionals`), and $(\Phi\otimes\mathrm{id}_K)(\rho)$ is the partial trace over $H$ of the positive operator $(R^{1/2}\otimes I)\rho(R^{1/2}\otimes I)$.
+
+An operator $W$ as in (3) with $\operatorname{tr}(W\rho)<0$ is called an
 *entanglement witness* for $\rho$. It is an observable whose mean value shows that $\rho$ is entangled.
 
 :::{prf:example} An entanglement witness
@@ -334,8 +339,8 @@ right-hand side is $n^{-2}$. This is the probability of the outcome $j$, because
 :::
 
 So the state of the first system is transferred to the third one by a measurement, by the message $j$, for which there are $n^2$ possibilities, and by the unitary operator $U_j$. The party with the first two systems does
-not learn anything about $\rho$, since the probabilities of the outcomes do not depend on it, and its system is not in the state $\rho$ any more, in accordance with
-{prf:ref}`prop-no-cloning`. Before the message arrives, the state of the third system is $n^{-1}I$ by {prf:ref}`thm-no-signalling`. The formula in (2) holds for all $X$, so if the first
+not learn anything about $\rho$, since the probabilities of the outcomes do not depend on it. After the outcome $j$ the first two systems are in the pure state of $w_j$, so the first system is in the state $n^{-1}I$ ({prf:ref}`prop-maximally-entangled`(3)),
+whatever $\rho$ was. So no second copy of $\rho$ remains, in accordance with {prf:ref}`prop-no-cloning`. Before the message arrives, the state of the third system is $n^{-1}I$ by {prf:ref}`thm-no-signalling`. The formula in (2) holds for all $X$, so if the first
 system is entangled with a further one, then this entanglement is transferred to the third system.
 
 :::{prf:example} Werner states of two qubits
@@ -359,15 +364,15 @@ $$
 \omega_p=\tfrac14\Bigl(I\otimes I+p\sum_{j=1}^3\sigma_j\otimes\sigma_j^{\mathsf t}\Bigr).
 $$
 
-For $p=1$ this holds because the Pauli matrices and $I$ are an orthogonal basis of $M_2(\mathbb{C})$ for the inner product $(S,T)\mapsto\operatorname{tr}(T^*S)$ with $\operatorname{tr}(\sigma_j^2)=2$, and
-$\langle(S\otimes T)u,u\rangle=\frac12\operatorname{tr}(ST^{\mathsf t})$, and the general case follows. Let $\rho_r=\frac12(I+\sigma(r))$ be the state with the Bloch vector $r$. For $\varepsilon\in\{1,-1\}$ the mean of the six
+For $p=1$ this holds because the Pauli matrices and $I$ are an orthogonal basis of $M_2(\mathbb{C})$ for the inner product $(S,T)\mapsto\operatorname{tr}(T^*S)$ with $\operatorname{tr}(\sigma_j^2)=2$ ({prf:ref}`prop-pauli-matrices`), and
+$\langle(S\otimes T)u,u\rangle=\frac12\operatorname{tr}(ST^{\mathsf t})$ by {prf:ref}`ex-reduced-states-bell`. The general case follows. Let $\rho_r=\frac12(I+\sigma(r))$ be the state with the Bloch vector $r$. For $\varepsilon\in\{1,-1\}$ the mean of the six
 product states $\rho_r\otimes\rho_{\varepsilon r}^{\mathsf t}$, where $r$ runs through the points $\pm(1,0,0)$, $\pm(0,1,0)$, and $\pm(0,0,1)$, is
 
 $$
 \frac16\sum_r\tfrac14(I+\sigma(r))\otimes(I+\varepsilon\sigma(r)^{\mathsf t})=\tfrac14\Bigl(I\otimes I+\frac\varepsilon3\sum_{j=1}^3\sigma_j\otimes\sigma_j^{\mathsf t}\Bigr),
 $$
 
-because the terms with one factor $\sigma(r)$ cancel. This is $\omega_{1/3}$ for $\varepsilon=1$ and $\omega_{-1/3}$ for $\varepsilon=-1$. So these two states are separable, and since the separable states form a convex set, $\omega_p$ is separable for
+because the terms with one factor $\sigma(r)$ cancel. This is $\omega_{1/3}$ for $\varepsilon=1$ and $\omega_{-1/3}$ for $\varepsilon=-1$. So these two states are separable, and since the separable states form a convex set ({prf:ref}`prop-separable-states`(2)), $\omega_p$ is separable for
 $-\frac13\leq p\leq\frac13$.
 :::
 
@@ -396,3 +401,10 @@ Peres, and Wootters ({cite}`BennettEtAl1993`; Section 6.5, p. 387 of {cite}`Watr
 
 The proofs of this page are arranged for it. Wilde {cite:p}`Wilde2013` treats dense coding and
 teleportation for systems of any finite dimension.
+
+% formalisation-note
+
+For the matrix of the coefficients of a vector, the Schmidt decomposition is the singular value decomposition. Tau Ceti, by the Tau Ceti contributors, treats it in
+`TauCeti/Analysis/Matrix/SingularValues.lean` and in `TauCeti/Analysis/Matrix/SingularValues/Decomposition.lean`. The map that puts the columns of a matrix into
+one vector, which gives the vectors of {prf:ref}`prop-maximally-entangled`, is in `Mathlib/LinearAlgebra/Matrix/Vec.lean` of Mathlib, by Eric Wieser. Separable states,
+the criteria of Peres and Horodecki, dense coding, and teleportation were not found in either library.

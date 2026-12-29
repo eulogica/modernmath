@@ -73583,6 +73583,14 @@
    "start": 100,
    "kind": "theorem"
   },
+  "Matrix.IsHermitian.trace_eq_sum_eigenvalues": {
+   "file": "Mathlib/Analysis/Matrix/Spectrum.lean",
+   "module": "Mathlib.Analysis.Matrix.Spectrum",
+   "line": 240,
+   "end": 242,
+   "start": 240,
+   "kind": "theorem"
+  },
   "Matrix.IsHyperbolic": {
    "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo",
@@ -73943,6 +73951,14 @@
    "start": 393,
    "kind": "theorem"
   },
+  "Matrix.PosSemidef.eigenvalues_nonneg": {
+   "file": "Mathlib/Analysis/Matrix/PosDef.lean",
+   "module": "Mathlib.Analysis.Matrix.PosDef",
+   "line": 41,
+   "end": 42,
+   "start": 40,
+   "kind": "lemma"
+  },
   "Matrix.PosSemidef.hadamard": {
    "file": "Mathlib/Analysis/Matrix/Order.lean",
    "module": "Mathlib.Analysis.Matrix.Order",
@@ -73990,6 +74006,14 @@
    "end": 87,
    "start": 84,
    "kind": "theorem"
+  },
+  "Matrix.PosSemidef.trace_eq_zero_iff": {
+   "file": "Mathlib/Analysis/Matrix/PosDef.lean",
+   "module": "Mathlib.Analysis.Matrix.PosDef",
+   "line": 54,
+   "end": 58,
+   "start": 54,
+   "kind": "lemma"
   },
   "Matrix.ProjGenLinGroup": {
    "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Projective.lean",
@@ -75030,6 +75054,14 @@
    "line": 444,
    "end": 475,
    "start": 441,
+   "kind": "theorem"
+  },
+  "Matrix.ext_iff_trace_mul_right": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Trace",
+   "line": 317,
+   "end": 322,
+   "start": 316,
    "kind": "theorem"
   },
   "Matrix.finrank_span_range_col": {
@@ -76077,6 +76109,14 @@
    "line": 190,
    "end": 193,
    "start": 188,
+   "kind": "theorem"
+  },
+  "Matrix.star_vec_dotProduct_vec": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 95,
+   "end": 98,
+   "start": 95,
    "kind": "theorem"
   },
   "Matrix.sum_hadamard_eq": {
@@ -153329,6 +153369,14 @@
    "end": 508,
    "start": 504,
    "kind": "theorem"
+  },
+  "isStarProjection_sum_iff": {
+   "file": "Mathlib/Algebra/Order/Star/Orthogonal.lean",
+   "module": "Mathlib.Algebra.Order.Star.Orthogonal",
+   "line": 146,
+   "end": 154,
+   "start": 144,
+   "kind": "lemma"
   },
   "isStationary_iUnion_iff": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Club.lean",

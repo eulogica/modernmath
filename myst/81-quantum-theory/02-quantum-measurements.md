@@ -352,7 +352,7 @@ probability $\frac12$. If $c>0$, no measurement finds out with certainty which o
 POVM with the outcomes $1$, $2$, and $0$ that never errs: the outcome $1$ has the probability $0$ for $w$, the outcome $2$ has the probability $0$ for
 $v$, and the outcome $0$ means that nothing is found out. We show that the largest probability of the outcomes $1$ and $2$ together is $1-c$.
 
-Let $v'$ and $w'$ be unit vectors orthogonal to $v$ and to $w$. Since $\langle E_1w,w\rangle=0$ and $\langle E_2v,v\rangle=0$, we have $E_1w=0$ and $E_2v=0$
+Let $v'$ be a unit vector orthogonal to $v$, and let $w'$ be a unit vector orthogonal to $w$. Since $\langle E_1w,w\rangle=0$ and $\langle E_2v,v\rangle=0$, we have $E_1w=0$ and $E_2v=0$
 ({prf:ref}`prop-trace-positive-products`(1)). So $E_1=s\,\theta_{w',w'}$ and $E_2=t\,\theta_{v',v'}$ with $s,t\geq0$. From $1=\|v\|^2=|\langle
 v,w\rangle|^2+|\langle v,w'\rangle|^2$ we get $|\langle v,w'\rangle|^2=1-c^2$, and in the same way $|\langle w,v'\rangle|^2=1-c^2$ and $|\langle
 v',w'\rangle|=c$. The probability of the outcomes $1$ and $2$ is therefore
@@ -395,7 +395,15 @@ Robertson (equation (9) of {cite}`Schrodinger1930`), which appeared in 1929
 The measurement of {prf:ref}`ex-unambiguous-discrimination` was first examined by Ivanovic in 1987
 {cite:p}`Ivanovic1987`, and the best probability was found by Ivanovic, Dieks {cite:p}`Dieks1988`,
 and Peres {cite:p}`Peres1988`. This is the account of Chefles, who also describes experiments
-(Section III.A of {cite}`Chefles2000`).
+(Section III.A of {cite}`Chefles2000`). Nielsen and Chuang, who treat the vectors $e_1$ and
+$\frac1{\sqrt2}(e_1+e_2)$, attribute the measurement to Peres (p. 119 of
+{cite}`NielsenChuang2010`).
 
 The proofs of this page are arranged for it, and follow Watrous {cite:p}`Watrous2018` and Nielsen
 and Chuang {cite:p}`NielsenChuang2010` for the last two theorems.
+
+% formalisation-note
+
+The file `Mathlib/Algebra/Order/Star/Orthogonal.lean` of Mathlib, by Jireh Loreaux, contains the first claim of {prf:ref}`prop-projective-measurements`(1): if the
+sum of finitely many projections is a projection, then they are mutually orthogonal. Measurements, positive operator-valued measures, the theorem of Naimark, and the
+inequality of Robertson and Schrödinger were not found in Mathlib or Tau Ceti.

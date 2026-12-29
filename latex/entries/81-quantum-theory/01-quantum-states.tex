@@ -66,7 +66,7 @@ $BA=\sum_ia_i\theta_{Be_i,e_i}=0$, and $AB=(BA)^*=0$. The converse is clear.
 
 \begin{theorem}[Density operators as states of $B(H)$]\label{thm:density-operators-functionals}
 \uses{def:density-operator, def:state}
-\origin{\cite[Sections~3 and~4]{vonNeumann1927Probability}, as translated in \cite[Section~3.3, pp.~89--92]{Duncan2025}}
+\origin{\cite[Sections~3 and~4]{vonNeumann1927Probability}}
 For $R\in B(H)$ let $f_R\colon B(H)\to\mathbb{C}$ be the linear functional $f_R(A)=\operatorname{tr}(RA)$.
 \begin{enumerate}
 \item The map $R\mapsto f_R$ is a linear bijection of $B(H)$ onto the space of all linear functionals on $B(H)$.
@@ -76,6 +76,7 @@ For $R\in B(H)$ let $f_R\colon B(H)\to\mathbb{C}$ be the linear functional $f_R(
 
 \begin{proof}
 \uses{prop:trace-positive-products, prop:hilbert-positive-operators, prop:rank-one-operators, cor:spectral-invariants, prop:rayleigh-norm}
+\source{see also \cite[Section~3.3, pp.~89--92]{Duncan2025}}
 (1) The map is linear, and both spaces have dimension $n^2$. It is injective, because $f_R(\theta_{x,y})=\langle Rx,y\rangle$ for all $x,y\in H$, so
 that $f_R=0$ only for $R=0$.
 
@@ -94,8 +95,7 @@ functional that belongs to a unit vector $v$ is the vector state $A\mapsto\langl
 
 \begin{proposition}[Equal and orthogonal pure states]\label{prop:same-pure-state}
 \uses{def:density-operator}
-\origin{\cite[Section~4]{vonNeumann1927Probability}, as translated in \cite[Section~3.4, p.~95]{Duncan2025};
-  \cite[equation~(2.13), p.~64]{Watrous2018}}
+\origin{\cite[Section~4]{vonNeumann1927Probability}; \cite[equation~(2.13), p.~64]{Watrous2018} for (1)}
 Let $v,w\in H$ be unit vectors.
 \begin{enumerate}
 \item We have $\theta_{v,v}=\theta_{w,w}$ if and only if $w=cv$ for some $c\in\mathbb{C}$ with $|c|=1$.
@@ -106,6 +106,7 @@ Let $v,w\in H$ be unit vectors.
 
 \begin{proof}
 \uses{prop:trace-positive-products, prop:rank-one-operators, prop:cauchy-schwarz}
+\source{see also \cite[Section~3.4, p.~95]{Duncan2025}}
 (1) If $w=cv$ with $|c|=1$, then $\theta_{w,w}=|c|^2\theta_{v,v}=\theta_{v,v}$. Conversely, if the two operators are equal, then
 $w=\theta_{w,w}w=\theta_{v,v}w=\langle w,v\rangle v$, and $|\langle w,v\rangle|=\|w\|=1$.
 
@@ -116,8 +117,7 @@ $\theta_{v,v}^2=\theta_{v,v}$ has trace $1$. The last claim is Proposition~\ref{
 
 \begin{theorem}[Extreme points of the set of states]\label{thm:extreme-density-operators}
 \uses{def:density-operator, def:extreme-point, def:pure-state}
-\origin{\cite[Section~4]{vonNeumann1927Probability}, as translated in \cite[Section~3.4, pp.~92--95]{Duncan2025};
-  \cite[Section~2.1.2, p.~64]{Watrous2018}}
+\origin{\cite[Section~4]{vonNeumann1927Probability} for (3); \cite[Section~2.1.2, p.~64]{Watrous2018} for (2) and~(3)}
 \begin{enumerate}
 \item The set $D(H)$ is convex and compact in the finite-dimensional space $B(H)$.
 \item For every $\rho\in D(H)$ there are an orthonormal basis $e_1,\dots,e_n$ of $H$ and numbers $p_1,\dots,p_n\geq0$ with $\sum_ip_i=1$ and
@@ -131,6 +131,7 @@ $\theta_{v,v}^2=\theta_{v,v}$ has trace $1$. The last claim is Proposition~\ref{
 \begin{proof}
 \uses{thm:finite-dimensional-spectral-theorem, cor:spectral-invariants, prop:heine-borel-normed, prop:trace-positive-products,
   thm:density-operators-functionals, prop:hilbert-adjoint, prop:hilbert-positive-operators}
+\source{see also \cite[Section~3.4, pp.~92--95]{Duncan2025}}
 (2) This is Theorem~\ref{thm:finite-dimensional-spectral-theorem} for $\rho$: the eigenvalues of a positive operator are at least $0$, and their sum
 is $\operatorname{tr}\rho=1$.
 
@@ -156,7 +157,7 @@ $B(H)$, so it maps the extreme points of the first set onto those of the second.
 
 \begin{proposition}[Trace of the square of a state]\label{prop:purity-density-operator}
 \uses{def:density-operator}
-\origin{\cite[Exercise~2.71, p.~103]{NielsenChuang2010}}
+\origin{\cite[Exercise~2.71, p.~103]{NielsenChuang2010} for the upper bound}
 For $\rho\in D(H)$ we have $n^{-1}\leq\operatorname{tr}(\rho^2)\leq1$. The upper bound is attained if and only if $\rho$ is a pure state, and the
 lower bound if and only if $\rho=n^{-1}I$.
 \end{proposition}
@@ -262,7 +263,7 @@ $t+|r|$ and $t-|r|$.
 
 \begin{theorem}[The ball of the states of a qubit]\label{thm:bloch-ball}
 \uses{def:density-operator, def:pauli-matrices}
-\origin{\cite[Exercise~2.72, p.~105]{NielsenChuang2010}}
+\origin{\cite[Exercise~2.72, p.~105]{NielsenChuang2010} for (1) and~(2)}
 For $r\in\mathbb{R}^3$ let $\rho_r=\frac12(I+\sigma(r))$.
 \begin{enumerate}
 \item The map $r\mapsto\rho_r$ is an affine homeomorphism of the closed unit ball $\{r\in\mathbb{R}^3:|r|\leq1\}$ onto $D(\mathbb{C}^2)$. Its inverse maps
@@ -290,7 +291,7 @@ The sphere $|r|=1$, whose points are the pure states, is called the \emph{Bloch 
 
 \begin{example}[Bloch vectors of some pure states]\label{ex:bloch-vectors}
 \uses{thm:bloch-ball, thm:ensembles-density-operator}
-\origin{\cite[Section~1.2, p.~15, and equations~(2.162) to~(2.165), p.~103]{NielsenChuang2010}}
+\origin{\cite[Section~1.2, p.~15]{NielsenChuang2010} for the spherical coordinates}
 Let $v=(a,b)\in\mathbb{C}^2$ be a unit vector. Then $\theta_{v,v}$ has the matrix $\begin{pmatrix}|a|^2&a\bar b\\\bar ab&|b|^2\end{pmatrix}$, so its
 Bloch vector $r$ is given by
 \[
@@ -316,7 +317,7 @@ It is the rotation about the axis $a$ through the angle $t$: it fixes $a$, and i
 form an orthonormal basis of the plane orthogonal to $a$, and $R_{a,t}b=\cos t\,b+\sin t\,a\times b$.
 
 \begin{theorem}[Unitary matrices as rotations]\label{thm:rotations-bloch-ball}
-\uses{thm:bloch-ball, def:unitary-matrix, def:banach-exponential}
+\uses{thm:bloch-ball, def:unitary-matrix, def:classical-groups, def:banach-exponential}
 \origin{\cite[Exercises~4.5, 4.6, and~4.8, p.~175]{NielsenChuang2010}}
 \begin{enumerate}
 \item For every unitary $2\times2$ matrix $U$ there is exactly one real $3\times3$ matrix $R_U$ with
@@ -416,7 +417,7 @@ $\rho(t)=\rho$.
 
 In a paper of 1927 von Neumann derives from assumptions on expectations that a statistical ensemble of systems is described by a positive operator $U$:
 the expectation of an observable $S$ is, up to a constant factor, the trace of $SU$. He also shows that the ensembles that cannot be obtained by mixing two different ones are those for
-which $U$ is a multiple of the projection onto a line \cite[Sections~3 and~4]{vonNeumann1927Probability}, \cite[Sections~3.3 and~3.4]{Duncan2025}.
+which $U$ is a multiple of the projection onto a line \cite[Sections~3 and~4]{vonNeumann1927Probability}, \cite[Sections~3.3 and~3.4, pp.~89--95]{Duncan2025}.
 According to Nielsen and Chuang, and to Watrous, Landau introduced density operators independently in the same year \cite{Landau1927},
 \cite[p.~119]{NielsenChuang2010}, \cite[Section~2.5, p.~122]{Watrous2018}.
 
@@ -428,8 +429,13 @@ language of quantum information.
 
 % formalisation-note
 
-Tau Ceti, by the Tau Ceti contributors, treats the matrices $\sigma(r)$ in \texttt{TauCeti/LinearAlgebra/Matrix/Pauli.lean}, and in
-\texttt{TauCeti/RepresentationTheory/SU2/Adjoint.lean} the homomorphism from the unitary $2\times2$ matrices onto $\operatorname{SO}_3(\mathbb{R})$ with its
-kernel. The file \texttt{TauCeti/Analysis/CStarAlgebra/HamiltonianPropagator.lean} contains the solution of the Schrödinger equation, also for a
-Hamiltonian that depends on the time. That the vector states of the algebra of matrices are pure is proved in
-\texttt{TauCeti/Analysis/CStarAlgebra/Matrix/VectorState.lean}.
+Tau Ceti, by the Tau Ceti contributors, treats the matrices $\sigma(r)$ in \nolinkurl{TauCeti/LinearAlgebra/Matrix/Pauli.lean}, and in
+\nolinkurl{TauCeti/RepresentationTheory/SU2/Adjoint.lean} the homomorphism from the unitary $2\times2$ matrices onto $\operatorname{SO}_3(\mathbb{R})$ with its
+kernel. The points of the Bloch sphere that belong to the lines of $\mathbb{C}^2$ are in \nolinkurl{TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean}; the
+states inside the ball were not found in Tau Ceti or Mathlib. Theorem~\ref{thm:ensembles-density-operator} is a result on matrices in
+\nolinkurl{TauCeti/Analysis/Matrix/GramFactorization/Uniqueness.lean}: the equation $A^*A=B^*B$ holds if and only if $B=UA$ for a unitary matrix $U$. The file
+\nolinkurl{TauCeti/Analysis/CStarAlgebra/HamiltonianPropagator.lean} contains the solution of the Schrödinger equation, also for a
+Hamiltonian that depends on the time, and \nolinkurl{TauCeti/Analysis/CStarAlgebra/Action/Inner.lean} contains the derivative of $t\mapsto\exp(itK)\,a\exp(-itK)$ in a C*-algebra,
+which gives the von Neumann equation. That the vector states of the algebra of matrices are pure is proved in
+\nolinkurl{TauCeti/Analysis/CStarAlgebra/Matrix/VectorState.lean}. The spectral theorem for matrices is in Mathlib, in \nolinkurl{Mathlib/Analysis/Matrix/Spectrum.lean}, by
+Alexander Bentkamp.

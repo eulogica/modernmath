@@ -80,7 +80,7 @@ $\mathrm{id}_L\otimes(\mathrm{id}_H\otimes\Phi')=\mathrm{id}_{L\otimes H}\otimes
 
 \begin{theorem}[Choi's criterion for channels]\label{thm:choi-channels}
 \uses{def:quantum-channel, def:partial-trace}
-\origin{\cite[Theorem~2.22, p.~79, Theorem~2.26, p.~87, and Corollary~2.27, p.~89]{Watrous2018}}
+\origin{\cite[Theorem~2.22, p.~82, Theorem~2.26, p.~87, and Corollary~2.27, p.~89]{Watrous2018}}
 Let $(e_i)_{i\leq n}$ be an orthonormal basis of $H$. For a linear map $\Phi\colon B(H)\to B(K)$ let
 \[
 C_\Phi=\sum_{i,k=1}^n\theta_{e_i,e_k}\otimes\Phi(\theta_{e_i,e_k})\in B(H\otimes K)
@@ -150,7 +150,7 @@ rank at most $1$, so $s\geq r$.
 \end{proof}
 
 \begin{example}[First examples of channels]\label{ex:first-channels}
-\uses{def:quantum-channel, thm:kraus-channels, def:partial-trace, def:quantum-measurement, def:finite-povm}
+\uses{def:quantum-channel, thm:kraus-channels, prop:channels-and-states, def:partial-trace, def:quantum-measurement, def:finite-povm}
 \origin{\cite[Section~8.3.1, p.~374]{NielsenChuang2010} for the partial trace; \cite[Section~2.2.3, pp.~92--93]{Watrous2018} for (3)}
 The following maps are channels, by Theorem~\ref{thm:kraus-channels}(1) and Proposition~\ref{prop:channels-and-states}(3).
 \begin{enumerate}
@@ -184,6 +184,9 @@ $V\mapsto w_V$ is a linear bijection, this means that $W_l=\sum_ku_{lk}V_k$.
 \end{proof}
 
 Two families of different lengths are compared after maps $0$ have been added to the shorter one.
+
+Proposition~\ref{prop:kraus-maps} has the corresponding rules for matrices $V_k$: the formula for the dual map, the condition for the preservation of the trace,
+and that a change of the $V_k$ by a unitary matrix, or by a matrix with orthonormal columns, does not change the map.
 
 \begin{theorem}[Isometric dilation of a channel]\label{thm:channel-dilation}
 \uses{def:quantum-channel, def:partial-trace, thm:choi-channels}
@@ -235,7 +238,7 @@ statements are about a qubit. By Theorem~\ref{thm:bloch-ball} its states are the
 closed unit ball of $\mathbb{R}^3$, the Bloch vector of $\rho_r$.
 
 \begin{proposition}[Channels of a qubit]\label{prop:qubit-channels}
-\uses{def:quantum-channel, thm:bloch-ball, def:pauli-matrices}
+\uses{def:quantum-channel, thm:bloch-ball, def:pauli-matrices, thm:rotations-bloch-ball}
 \origin{\cite[Section~8.3.2, equation~(8.89), p.~375]{NielsenChuang2010}}
 Let $\Phi\colon M_2(\mathbb{C})\to M_2(\mathbb{C})$ be a positive trace-preserving linear map, for instance a channel. There are a unique real $3\times3$
 matrix $M$ and a unique $c\in\mathbb{R}^3$ such that $\Phi$ maps the state with the Bloch vector $r$ to the state with the Bloch vector
@@ -360,7 +363,7 @@ isometry and the partial trace.
 
 \begin{proposition}[No cloning]\label{prop:no-cloning}
 \uses{def:quantum-channel, def:density-operator}
-\origin{\cite[Box~12.1, p.~532]{NielsenChuang2010}}
+\origin{\cite[Box~12.1, p.~532]{NielsenChuang2010} for unitary operators}
 Let $v,w\in H$ be unit vectors, and suppose that there is a channel $\Phi$ from $H$ to $H\otimes H$ with
 $\Phi(\theta_{v,v})=\theta_{v,v}\otimes\theta_{v,v}$ and $\Phi(\theta_{w,w})=\theta_{w,w}\otimes\theta_{w,w}$. Then $\theta_{v,v}=\theta_{w,w}$ or $\langle v,w\rangle=0$. So for
 $\dim H\geq2$ there is no channel that maps every pure state $\rho$ of $H$ to $\rho\otimes\rho$.
@@ -377,7 +380,7 @@ $c=0$ or $c=1$. In the second case the pure states are equal by Proposition~\ref
 
 \begin{proposition}[Fixed states]\label{prop:fixed-state}
 \uses{def:quantum-channel, def:density-operator}
-\origin{\cite[Exercise~9.9, p.~408]{NielsenChuang2010}; \cite[Section~4.2.2, p.~228]{Watrous2018}}
+\origin{\cite[Theorem~4.24, p.~228]{Watrous2018}; \cite[Exercise~9.9, p.~408]{NielsenChuang2010} for channels}
 Let $\Phi\colon B(H)\to B(H)$ be a positive trace-preserving linear map, for instance a channel. Then there is a state $\rho\in D(H)$ with $\Phi(\rho)=\rho$.
 \end{proposition}
 
@@ -409,5 +412,7 @@ treats the same examples.
 % formalisation-note
 
 Tau Ceti, by the Tau Ceti contributors, treats the maps $X\mapsto\sum_kV_k^*XV_k$ of matrices and their duals in the file
-\texttt{TauCeti/Analysis/CStarAlgebra/Kraus.lean}, with the condition for the dual to preserve the trace, and Choi matrices in
-\texttt{TauCeti/LinearAlgebra/Matrix/Choi.lean}.
+\nolinkurl{TauCeti/Analysis/CStarAlgebra/Kraus.lean}, with the condition for the dual to preserve the trace, and Choi matrices in
+\nolinkurl{TauCeti/LinearAlgebra/Matrix/Choi.lean}. Compositions of completely positive maps are in \nolinkurl{TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean}. The
+matrix form of Theorem~\ref{thm:ensembles-density-operator}, which gives the freedom in the Kraus operators, is in
+\nolinkurl{TauCeti/Analysis/Matrix/GramFactorization/Uniqueness.lean}. That every channel has Kraus operators was not found in Tau Ceti or Mathlib.

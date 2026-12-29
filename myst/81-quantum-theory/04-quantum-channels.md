@@ -182,6 +182,9 @@ $V\mapsto w_V$ is a linear bijection, this means that $W_l=\sum_ku_{lk}V_k$.
 
 Two families of different lengths are compared after maps $0$ have been added to the shorter one.
 
+{prf:ref}`prop-kraus-maps` has the corresponding rules for matrices $V_k$: the formula for the dual map, the condition for the preservation of the trace,
+and that a change of the $V_k$ by a unitary matrix, or by a matrix with orthonormal columns, does not change the map.
+
 :::{prf:theorem} Isometric dilation of a channel
 :label: thm-channel-dilation
 
@@ -426,4 +429,6 @@ examples.
 
 Tau Ceti, by the Tau Ceti contributors, treats the maps $X\mapsto\sum_kV_k^*XV_k$ of matrices and their duals in the file
 `TauCeti/Analysis/CStarAlgebra/Kraus.lean`, with the condition for the dual to preserve the trace, and Choi matrices in
-`TauCeti/LinearAlgebra/Matrix/Choi.lean`.
+`TauCeti/LinearAlgebra/Matrix/Choi.lean`. Compositions of completely positive maps are in `TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean`. The
+matrix form of {prf:ref}`thm-ensembles-density-operator`, which gives the freedom in the Kraus operators, is in
+`TauCeti/Analysis/Matrix/GramFactorization/Uniqueness.lean`. That every channel has Kraus operators was not found in Tau Ceti or Mathlib.

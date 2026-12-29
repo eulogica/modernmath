@@ -102,13 +102,13 @@ A separable state can be prepared by two parties that are far from each other an
 $p_x$, and then the parties prepare $\rho_x$ and $\tau_x$.
 
 \begin{proposition}[The set of separable states]\label{prop:separable-states}
-\uses{def:separable-state, def:extreme-point, def:quantum-channel}
+\uses{def:separable-state, def:extreme-point, def:quantum-channel, prop:channels-and-states}
 \origin{\cite[Propositions~6.3, 6.5, 6.6, and~6.8, pp.~311--315]{Watrous2018} for (1) and for the first claim of (2)}
 \begin{enumerate}
 \item Every separable state is a convex combination of at most $(\dim H\dim K)^2$ pure product states.
 \item The set $\operatorname{Sep}(H,K)$ is convex and compact, and its extreme points are the pure product states.
 \item For a unit vector $u\in H\otimes K$ the pure state $\theta_{u,u}$ is separable if and only if $u=x\otimes y$ for some $x\in H$ and $y\in K$.
-\item If $\Phi$ is a channel from $H$ to $H'$ and $\Psi$ is a channel from $K$ to $K'$, then $\Phi\otimes\Psi$ maps $\operatorname{Sep}(H,K)$ into $\operatorname{Sep}(H',K')$.
+\item If $\Phi$ is a channel from $H$ to $H'$ and $\Psi$ is a channel from $K$ to $K'$, then the channel $\Phi\otimes\Psi$ of Proposition~\ref{prop:channels-and-states}(3) maps $\operatorname{Sep}(H,K)$ into $\operatorname{Sep}(H',K')$.
 \end{enumerate}
 \end{proposition}
 
@@ -211,7 +211,12 @@ $\sigma\in\operatorname{Sep}(H,K)$. The complex linear extension of $f$ to $B(H\
 W(x\otimes y),x\otimes y\rangle=f(\theta_{x\otimes y,\,x\otimes y})-\alpha$ is positive, but $\operatorname{tr}(W\rho)=f(\rho)-\alpha<0$. So (3) does not hold.
 \end{proof}
 
-In (2) the space $K$ can be replaced by any other space $L$: the proof that (1) implies (2) is the same for maps $\Phi\colon B(H)\to B(L)$. An operator $W$ as in (3) with $\operatorname{tr}(W\rho)<0$ is called an
+The proof that (1) implies (2) also works for the positive linear maps $\Phi\colon B(H)\to B(L)$ with any space $L$. Conversely, if $\dim L\geq\dim K$, then the condition for these maps implies
+(2): let $V\colon K\to L$ be an isometry, apply the condition to the map $X\mapsto V\Phi(X)V^*$ for a positive linear map $\Phi\colon B(H)\to B(K)$, and multiply by $V^*\otimes I$ from the left and by $V\otimes I$
+from the right. For a space $L$ of smaller dimension the condition can be weaker. If $L=\mathbb{C}$, then every state satisfies it: $\Phi(X)=\operatorname{tr}(RX)$ for some $R\geq0$
+(Theorem~\ref{thm:density-operators-functionals}), and $(\Phi\otimes\mathrm{id}_K)(\rho)$ is the partial trace over $H$ of the positive operator $(R^{1/2}\otimes I)\rho(R^{1/2}\otimes I)$.
+
+An operator $W$ as in (3) with $\operatorname{tr}(W\rho)<0$ is called an
 \emph{entanglement witness} for $\rho$. It is an observable whose mean value shows that $\rho$ is entangled.
 
 \begin{example}[An entanglement witness]\label{ex:entanglement-witness}
@@ -267,7 +272,7 @@ For $n=2$ the vectors $u$, $(\sigma_1\otimes I)u$, $(\sigma_2\otimes I)u$, and $
 vectors of Example~\ref{ex:reduced-states-bell}, and their pure states are the four Bell states.
 
 \begin{theorem}[Dense coding]\label{thm:dense-coding}
-\uses{def:maximally-entangled, def:quantum-channel, def:finite-povm}
+\uses{def:maximally-entangled, prop:maximally-entangled, def:quantum-channel, def:finite-povm}
 \origin{\cite[Section~2.3, pp.~97--98]{NielsenChuang2010} for qubits; \cite[Section~6.5.2, pp.~176--177]{Wilde2013}, both for (1)}
 Let $\dim H=n$. Two parties share a system with the space $H\otimes K$ in a state $\rho$. The first party holds the part $H$, applies one of
 the channels $\Phi_1,\dots,\Phi_k$ from $H$ to $H$ to it, and sends this part to the second party. Then the state of the whole system is $(\Phi_j\otimes\mathrm{id}_K)(\rho)$ if the $j$th channel was applied.
@@ -296,7 +301,7 @@ Without the shared system, that is, for $K=\mathbb{C}$, at most $n$ messages can
 two messages, but one of four messages if the parties share a Bell state. The first party does not need to know anything about the other half of this state.
 
 \begin{theorem}[Teleportation]\label{thm:teleportation}
-\uses{def:maximally-entangled, def:quantum-measurement, def:pauli-matrices}
+\uses{def:maximally-entangled, prop:maximally-entangled, def:quantum-measurement, def:pauli-matrices}
 \origin{\cite[Section~1.3.7, pp.~26--28]{NielsenChuang2010} for qubits; \cite[Section~6.5.3, pp.~177--178]{Wilde2013}}
 Let $(e_i)_{i\leq n}$ be an orthonormal basis of $H$, let $u=n^{-1/2}\sum_ie_i\otimes e_i$, let $U_1,\dots,U_{n^2}$ be unitary operators as in Proposition~\ref{prop:maximally-entangled}(4), and let
 $w_j=(U_j\otimes I)u$.
@@ -329,12 +334,12 @@ right-hand side is $n^{-2}$. This is the probability of the outcome $j$, because
 \end{proof}
 
 So the state of the first system is transferred to the third one by a measurement, by the message $j$, for which there are $n^2$ possibilities, and by the unitary operator $U_j$. The party with the first two systems does
-not learn anything about $\rho$, since the probabilities of the outcomes do not depend on it, and its system is not in the state $\rho$ any more, in accordance with
-Proposition~\ref{prop:no-cloning}. Before the message arrives, the state of the third system is $n^{-1}I$ by Theorem~\ref{thm:no-signalling}. The formula in (2) holds for all $X$, so if the first
+not learn anything about $\rho$, since the probabilities of the outcomes do not depend on it. After the outcome $j$ the first two systems are in the pure state of $w_j$, so the first system is in the state $n^{-1}I$ (Proposition~\ref{prop:maximally-entangled}(3)),
+whatever $\rho$ was. So no second copy of $\rho$ remains, in accordance with Proposition~\ref{prop:no-cloning}. Before the message arrives, the state of the third system is $n^{-1}I$ by Theorem~\ref{thm:no-signalling}. The formula in (2) holds for all $X$, so if the first
 system is entangled with a further one, then this entanglement is transferred to the third system.
 
 \begin{example}[Werner states of two qubits]\label{ex:werner-states}
-\uses{def:separable-state, thm:peres-criterion, prop:maximally-entangled, thm:bloch-ball}
+\uses{def:separable-state, prop:separable-states, thm:peres-criterion, prop:maximally-entangled, ex:reduced-states-bell, prop:pauli-matrices, thm:bloch-ball}
 \origin{\cite[equations~(7) and~(8)]{Peres1996}; \cite[Example~6.10, pp.~317--319]{Watrous2018}}
 Let $u=\frac1{\sqrt2}(e_1\otimes e_1+e_2\otimes e_2)\in\mathbb{C}^2\otimes\mathbb{C}^2$, and for $p\in\mathbb{R}$ let
 \[
@@ -350,13 +355,13 @@ For the converse we use
 \[
 \omega_p=\tfrac14\Bigl(I\otimes I+p\sum_{j=1}^3\sigma_j\otimes\sigma_j^{\mathsf t}\Bigr).
 \]
-For $p=1$ this holds because the Pauli matrices and $I$ are an orthogonal basis of $M_2(\mathbb{C})$ for the inner product $(S,T)\mapsto\operatorname{tr}(T^*S)$ with $\operatorname{tr}(\sigma_j^2)=2$, and
-$\langle(S\otimes T)u,u\rangle=\frac12\operatorname{tr}(ST^{\mathsf t})$, and the general case follows. Let $\rho_r=\frac12(I+\sigma(r))$ be the state with the Bloch vector $r$. For $\varepsilon\in\{1,-1\}$ the mean of the six
+For $p=1$ this holds because the Pauli matrices and $I$ are an orthogonal basis of $M_2(\mathbb{C})$ for the inner product $(S,T)\mapsto\operatorname{tr}(T^*S)$ with $\operatorname{tr}(\sigma_j^2)=2$ (Proposition~\ref{prop:pauli-matrices}), and
+$\langle(S\otimes T)u,u\rangle=\frac12\operatorname{tr}(ST^{\mathsf t})$ by Example~\ref{ex:reduced-states-bell}. The general case follows. Let $\rho_r=\frac12(I+\sigma(r))$ be the state with the Bloch vector $r$. For $\varepsilon\in\{1,-1\}$ the mean of the six
 product states $\rho_r\otimes\rho_{\varepsilon r}^{\mathsf t}$, where $r$ runs through the points $\pm(1,0,0)$, $\pm(0,1,0)$, and $\pm(0,0,1)$, is
 \[
 \frac16\sum_r\tfrac14(I+\sigma(r))\otimes(I+\varepsilon\sigma(r)^{\mathsf t})=\tfrac14\Bigl(I\otimes I+\frac\varepsilon3\sum_{j=1}^3\sigma_j\otimes\sigma_j^{\mathsf t}\Bigr),
 \]
-because the terms with one factor $\sigma(r)$ cancel. This is $\omega_{1/3}$ for $\varepsilon=1$ and $\omega_{-1/3}$ for $\varepsilon=-1$. So these two states are separable, and since the separable states form a convex set, $\omega_p$ is separable for
+because the terms with one factor $\sigma(r)$ cancel. This is $\omega_{1/3}$ for $\varepsilon=1$ and $\omega_{-1/3}$ for $\varepsilon=-1$. So these two states are separable, and since the separable states form a convex set (Proposition~\ref{prop:separable-states}(2)), $\omega_p$ is separable for
 $-\frac13\leq p\leq\frac13$.
 \end{example}
 
@@ -377,3 +382,10 @@ Dense coding was invented by Bennett and Wiesner \cite{BennettWiesner1992}, \cit
 \cite[Section~6.5, p.~387]{Watrous2018}.
 
 The proofs of this page are arranged for it. Wilde \cite{Wilde2013} treats dense coding and teleportation for systems of any finite dimension.
+
+% formalisation-note
+
+For the matrix of the coefficients of a vector, the Schmidt decomposition is the singular value decomposition. Tau Ceti, by the Tau Ceti contributors, treats it in
+\nolinkurl{TauCeti/Analysis/Matrix/SingularValues.lean} and in \nolinkurl{TauCeti/Analysis/Matrix/SingularValues/Decomposition.lean}. The map that puts the columns of a matrix into
+one vector, which gives the vectors of Proposition~\ref{prop:maximally-entangled}, is in \nolinkurl{Mathlib/LinearAlgebra/Matrix/Vec.lean} of Mathlib, by Eric Wieser. Separable states,
+the criteria of Peres and Horodecki, dense coding, and teleportation were not found in either library.

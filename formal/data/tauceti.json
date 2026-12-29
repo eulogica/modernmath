@@ -782,14 +782,6 @@
    "start": 421,
    "kind": "theorem"
   },
-  "CStarMatrix.existsUnique_trace_mul_eq": {
-   "file": "TauCeti/Analysis/CStarAlgebra/Matrix/Trace/Duality.lean",
-   "module": "TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Duality",
-   "line": 29,
-   "end": 36,
-   "start": 27,
-   "kind": "theorem"
-  },
   "CStarMatrix.gram": {
    "file": "TauCeti/Analysis/CStarAlgebra/Module/Gram.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.Module.Gram",
@@ -2637,6 +2629,14 @@
    "end": 167,
    "start": 164,
    "kind": "def"
+  },
+  "CompletelyPositiveMap.comp_apply": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order",
+   "line": 169,
+   "end": 170,
+   "start": 169,
+   "kind": "theorem"
   },
   "CompletelyPositiveMap.existsUnique_unitary_of_minimal": {
    "file": "TauCeti/Analysis/CStarAlgebra/Stinespring/Uniqueness.lean",
@@ -7921,6 +7921,14 @@
    "start": 237,
    "kind": "theorem"
   },
+  "InnerProductSpace.rankOne_self_eq_rankOne_self_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/RankOne.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.RankOne",
+   "line": 69,
+   "end": 88,
+   "start": 67,
+   "kind": "theorem"
+  },
   "Int.IsFundamentalDiscr.not_isSquare_rat": {
    "file": "TauCeti/NumberTheory/FundamentalDiscriminant.lean",
    "module": "TauCeti.NumberTheory.FundamentalDiscriminant",
@@ -9601,6 +9609,14 @@
    "start": 596,
    "kind": "theorem"
   },
+  "LinearMap.existsUnique_trace_mul_eq": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Trace/Duality.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Trace.Duality",
+   "line": 31,
+   "end": 41,
+   "start": 29,
+   "kind": "theorem"
+  },
   "LinearMap.exists_basis_toMatrix_isUpperTriangular": {
    "file": "TauCeti/LinearAlgebra/Eigenspace/Triangularization.lean",
    "module": "TauCeti.LinearAlgebra.Eigenspace.Triangularization",
@@ -9783,6 +9799,14 @@
    "line": 99,
    "end": 133,
    "start": 97,
+   "kind": "theorem"
+  },
+  "LinearMap.norm_toContinuousLinearMap_eq_singularValues_zero": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/EckartYoung.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung",
+   "line": 128,
+   "end": 131,
+   "start": 126,
    "kind": "theorem"
   },
   "LinearMap.separatingLeft_of_isUnit_toMatrix₂": {
@@ -10409,6 +10433,14 @@
    "start": 138,
    "kind": "theorem"
   },
+  "Matrix.PosSemidef.sum_sum_mul_nonneg": {
+   "file": "TauCeti/LinearAlgebra/Matrix/PosSemidef.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.PosSemidef",
+   "line": 295,
+   "end": 299,
+   "start": 292,
+   "kind": "theorem"
+  },
   "Matrix.ProjGenLinGroup.detClass": {
    "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/ProjGenLinGroup/Determinant.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Determinant",
@@ -10993,6 +11025,22 @@
    "start": 120,
    "kind": "theorem"
   },
+  "Matrix.exists_unitary_conjTranspose_mul_eq_singularValueDiagonal": {
+   "file": "TauCeti/Analysis/Matrix/SingularValues/Decomposition.lean",
+   "module": "TauCeti.Analysis.Matrix.SingularValues.Decomposition",
+   "line": 157,
+   "end": 175,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "Matrix.exists_unitary_mul_mul_unitary_iff_singularValues_eq": {
+   "file": "TauCeti/Analysis/Matrix/SingularValues.lean",
+   "module": "TauCeti.Analysis.Matrix.SingularValues",
+   "line": 173,
+   "end": 204,
+   "start": 171,
+   "kind": "theorem"
+  },
   "Matrix.forall_reflTransGen_ne_and_pos_iff": {
    "file": "TauCeti/LinearAlgebra/Matrix/Connected.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.Connected",
@@ -11321,6 +11369,14 @@
    "start": 55,
    "kind": "def"
   },
+  "Matrix.partialTraceRight_add": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Trace.Partial",
+   "line": 71,
+   "end": 74,
+   "start": 70,
+   "kind": "theorem"
+  },
   "Matrix.partialTraceRight_conjTranspose": {
    "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.Trace.Partial",
@@ -11359,6 +11415,14 @@
    "line": 295,
    "end": 301,
    "start": 292,
+   "kind": "theorem"
+  },
+  "Matrix.partialTraceRight_smul": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Trace.Partial",
+   "line": 77,
+   "end": 81,
+   "start": 76,
    "kind": "theorem"
   },
   "Matrix.permMatrixHom_mul_apply": {
@@ -11489,6 +11553,22 @@
    "start": 48,
    "kind": "theorem"
   },
+  "Matrix.rank_le_iff_exists_eq_mul": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Rank.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Rank",
+   "line": 906,
+   "end": 910,
+   "start": 904,
+   "kind": "theorem"
+  },
+  "Matrix.singularValues_eq_of_conjTranspose_mul_eq_rectDiagonal": {
+   "file": "TauCeti/Analysis/Matrix/SingularValues/Decomposition.lean",
+   "module": "TauCeti.Analysis.Matrix.SingularValues.Decomposition",
+   "line": 180,
+   "end": 188,
+   "start": 177,
+   "kind": "theorem"
+  },
   "Matrix.smith_normal_form_unique": {
    "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Int",
@@ -11527,6 +11607,14 @@
    "line": 128,
    "end": 143,
    "start": 125,
+   "kind": "theorem"
+  },
+  "Matrix.sq_singularValues_eq_eigenvalues₀": {
+   "file": "TauCeti/Analysis/Matrix/Eigenvalues/Gram.lean",
+   "module": "TauCeti.Analysis.Matrix.Eigenvalues.Gram",
+   "line": 54,
+   "end": 60,
+   "start": 51,
    "kind": "theorem"
   },
   "Matrix.sum_smul_permMatrix_mem_doublyStochastic": {
@@ -13204,6 +13292,14 @@
    "start": 51,
    "kind": "theorem"
   },
+  "OnePoint.dotProduct_sphereCoords_self": {
+   "file": "TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.OnePoint.RoundSphere",
+   "line": 116,
+   "end": 123,
+   "start": 114,
+   "kind": "theorem"
+  },
   "OnePoint.existsUnique_pgl_smul_zero_one_infty_eq": {
    "file": "TauCeti/Topology/Compactification/OnePoint/MultipleTransitivity.lean",
    "module": "TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity",
@@ -13219,6 +13315,62 @@
    "end": 166,
    "start": 149,
    "kind": "instance"
+  },
+  "OnePoint.pauli_sphereCoords": {
+   "file": "TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.OnePoint.RoundSphere",
+   "line": 105,
+   "end": 112,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "OnePoint.range_sphereCoords": {
+   "file": "TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.OnePoint.RoundSphere",
+   "line": 212,
+   "end": 214,
+   "start": 211,
+   "kind": "theorem"
+  },
+  "OnePoint.sphereCoords_antipode": {
+   "file": "TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.OnePoint.RoundSphere",
+   "line": 175,
+   "end": 184,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "OnePoint.sphereCoords_coe": {
+   "file": "TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.OnePoint.RoundSphere",
+   "line": 148,
+   "end": 163,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "OnePoint.sphereCoords_infty": {
+   "file": "TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.OnePoint.RoundSphere",
+   "line": 142,
+   "end": 145,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "OnePoint.sphereCoords_injective": {
+   "file": "TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.OnePoint.RoundSphere",
+   "line": 126,
+   "end": 132,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "OnePoint.sphereCoords_zero": {
+   "file": "TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.OnePoint.RoundSphere",
+   "line": 167,
+   "end": 170,
+   "start": 165,
+   "kind": "theorem"
   },
   "OpenPartialHomeomorph.exists_mem_maximalAtlas_apply_eq_zero": {
    "file": "TauCeti/Geometry/Manifold/ContMDiff/Atlas.lean",
@@ -14266,6 +14418,46 @@
    "line": 45,
    "end": 53,
    "start": 43,
+   "kind": "theorem"
+  },
+  "Projectivization.rayTransitionProbability_eq_one_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Projectivization.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Projectivization",
+   "line": 119,
+   "end": 132,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "Projectivization.rayTransitionProbability_le_one": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Projectivization.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Projectivization",
+   "line": 95,
+   "end": 98,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "Projectivization.rayTransitionProbability_mk": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Projectivization.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Projectivization",
+   "line": 73,
+   "end": 83,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "Projectivization.rayTransitionProbability_mk_eq_zero_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Projectivization.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Projectivization",
+   "line": 102,
+   "end": 107,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "Projectivization.rayTransitionProbability_nonneg": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Projectivization.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Projectivization",
+   "line": 90,
+   "end": 92,
+   "start": 90,
    "kind": "theorem"
   },
   "Projectivization.stabilizer_eq_center": {
@@ -18322,6 +18514,14 @@
    "line": 82,
    "end": 84,
    "start": 81,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAction.hasDerivAt": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Generator/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Generator.Basic",
+   "line": 146,
+   "end": 151,
+   "start": 145,
    "kind": "theorem"
   },
   "TauCeti.CStarAction.regularAlgebra": {
@@ -36244,12 +36444,28 @@
    "start": 94,
    "kind": "def"
   },
+  "TauCeti.choiMatrix_injective": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Choi.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Choi",
+   "line": 130,
+   "end": 134,
+   "start": 128,
+   "kind": "theorem"
+  },
   "TauCeti.choiMatrix_krausMapLinearMap": {
    "file": "TauCeti/Analysis/CStarAlgebra/Kraus.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.Kraus",
    "line": 133,
    "end": 142,
    "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.choiMatrix_smul": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Choi.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Choi",
+   "line": 88,
+   "end": 92,
+   "start": 86,
    "kind": "theorem"
   },
   "TauCeti.circleAverage_planarNewtonianKernel_sub_of_abs_le_norm_sub": {
@@ -36498,6 +36714,14 @@
    "line": 217,
    "end": 221,
    "start": 214,
+   "kind": "theorem"
+  },
+  "TauCeti.conjTranspose_mul_self_eq_iff_exists_unitary_mul": {
+   "file": "TauCeti/Analysis/Matrix/GramFactorization/Uniqueness.lean",
+   "module": "TauCeti.Analysis.Matrix.GramFactorization.Uniqueness",
+   "line": 55,
+   "end": 75,
+   "start": 52,
    "kind": "theorem"
   },
   "TauCeti.constantCompositum": {
@@ -47961,6 +48185,38 @@
    "end": 324,
    "start": 315,
    "kind": "def"
+  },
+  "selfAdjoint.cstarAction": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Inner.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Inner",
+   "line": 43,
+   "end": 53,
+   "start": 42,
+   "kind": "def"
+  },
+  "selfAdjoint.cstarAction_apply": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Inner.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Inner",
+   "line": 62,
+   "end": 66,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "selfAdjoint.generator_cstarAction": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Inner.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Inner",
+   "line": 111,
+   "end": 113,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "selfAdjoint.generator_cstarAction_domain": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Inner.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Inner",
+   "line": 106,
+   "end": 107,
+   "start": 104,
+   "kind": "theorem"
   },
   "spectrum.map_exp": {
    "file": "TauCeti/Analysis/Normed/Algebra/Exponential/Spectrum.lean",

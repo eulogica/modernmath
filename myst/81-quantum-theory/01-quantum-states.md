@@ -420,7 +420,7 @@ In a paper of 1927 von Neumann derives from assumptions on expectations that a s
 ensemble of systems is described by a positive operator $U$: the expectation of an observable $S$
 is, up to a constant factor, the trace of $SU$. He also shows that the ensembles that cannot be
 obtained by mixing two different ones are those for which $U$ is a multiple of the projection onto
-a line (Sections 3 and 4 of {cite}`vonNeumann1927Probability`; Sections 3.3 and 3.4 of
+a line (Sections 3 and 4 of {cite}`vonNeumann1927Probability`; Sections 3.3 and 3.4, pp. 89–95 of
 {cite}`Duncan2025`). According to Nielsen and Chuang, and to Watrous, Landau introduced density
 operators independently in the same year ({cite}`Landau1927`; p. 119 of {cite}`NielsenChuang2010`;
 Section 2.5, p. 122 of {cite}`Watrous2018`).
@@ -437,6 +437,11 @@ Watrous {cite:p}`Watrous2018` treat the same subjects in the language of quantum
 
 Tau Ceti, by the Tau Ceti contributors, treats the matrices $\sigma(r)$ in `TauCeti/LinearAlgebra/Matrix/Pauli.lean`, and in
 `TauCeti/RepresentationTheory/SU2/Adjoint.lean` the homomorphism from the unitary $2\times2$ matrices onto $\operatorname{SO}_3(\mathbb{R})$ with its
-kernel. The file `TauCeti/Analysis/CStarAlgebra/HamiltonianPropagator.lean` contains the solution of the Schrödinger equation, also for a
-Hamiltonian that depends on the time. That the vector states of the algebra of matrices are pure is proved in
-`TauCeti/Analysis/CStarAlgebra/Matrix/VectorState.lean`.
+kernel. The points of the Bloch sphere that belong to the lines of $\mathbb{C}^2$ are in `TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean`; the
+states inside the ball were not found in Tau Ceti or Mathlib. {prf:ref}`thm-ensembles-density-operator` is a result on matrices in
+`TauCeti/Analysis/Matrix/GramFactorization/Uniqueness.lean`: the equation $A^*A=B^*B$ holds if and only if $B=UA$ for a unitary matrix $U$. The file
+`TauCeti/Analysis/CStarAlgebra/HamiltonianPropagator.lean` contains the solution of the Schrödinger equation, also for a
+Hamiltonian that depends on the time, and `TauCeti/Analysis/CStarAlgebra/Action/Inner.lean` contains the derivative of $t\mapsto\exp(itK)\,a\exp(-itK)$ in a C*-algebra,
+which gives the von Neumann equation. That the vector states of the algebra of matrices are pure is proved in
+`TauCeti/Analysis/CStarAlgebra/Matrix/VectorState.lean`. The spectral theorem for matrices is in Mathlib, in `Mathlib/Analysis/Matrix/Spectrum.lean`, by
+Alexander Bentkamp.
