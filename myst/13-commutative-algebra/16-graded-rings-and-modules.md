@@ -450,17 +450,18 @@ The definitions and the results on homogeneous ideals and on Noetherian graded r
 from the books of Matsumura and of Atiyah and Macdonald (Section 13, pp. 92–103 of
 {cite}`Matsumura1986`) (Chapter 10, pp. 106–111 of {cite}`AtiyahMacdonald1969`), with the graded
 form of Nakayama's lemma as in the book of Altman and Kleiman (Chapter 20, pp. 116–122 of
-{cite}`AltmanKleiman2013`). Homogeneous prime avoidance is taken from the Stacks Project (Tag 00JS
-of {cite}`StacksProject`), whose sections on the homogeneous prime spectrum and on Noetherian
-graded rings have several other results of this page (Tags 00JM and 00JV of
-{cite}`StacksProject`).
+{cite}`AltmanKleiman2013`). Homogeneous prime avoidance is used in the book of Görtz and Wedhorn
+for the projective spectrum (proof of Proposition 13.49, p. 394 of {cite}`GortzWedhorn2020`). The
+proof on this page is close to that of the Stacks Project (Tag 00JS of {cite}`StacksProject`),
+whose sections on the homogeneous prime spectrum and on Noetherian graded rings have several other
+results of this page (Tags 00JM and 00JV of {cite}`StacksProject`).
 
 The rings $S_{(f)}$ and the Veronese subrings are in the second chapter of the *Éléments de
 géométrie algébrique* of Grothendieck, written with the collaboration of Dieudonné, where they
 serve to construct the homogeneous prime spectrum of a graded ring: the finiteness of $S^{(d)}$,
 the isomorphism of $S_{(fg)}$ with a localisation of $S_{(f)}$, the isomorphism of $S_{(f)}$ with
 $S^{(d)}/(f-1)S^{(d)}$, and the map from the homogeneous prime ideals to the prime ideals of
-$S_{(f)}$ are in 2.1.6, 2.2.2, 2.2.5, and 2.3.6 there (pp. 21–27 of {cite}`EGAII`). This page
+$S_{(f)}$ are in 2.1.6, 2.2.2, 2.2.5, and 2.3.6 there (pp. 19–27 of {cite}`EGAII`). This page
 follows the book of Bosch in this part (Section 9.1, pp. 404–417 of {cite}`Bosch2013Algebraic`).
 
 The Rees algebra is named after David Rees. According to his obituary by Sharp, he used the
