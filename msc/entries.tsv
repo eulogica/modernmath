@@ -981,7 +981,7 @@ stem	primary	secondary	note
 55-algebraic-topology/34-abstract-simplicial-complexes	55U05	05E45 55U10	abstract and geometric simplicial complexes; order complexes and nerves of coverings (05E45)
 55-algebraic-topology/35-nonsingular-simplicial-sets-and-subdivision	55U10	55U05	nonsingular simplicial sets, the subdivision, and its right adjoint; barycentric subdivision (55U05)
 55-algebraic-topology/36-semisimplicial-and-augmented-simplicial-objects	55U10	18N50 18M05	variants of the simplex category (18N50); the ordinal sum as a monoidal structure (18M05)
-55-algebraic-topology/37-homology-of-order-complexes	55U05	05E45 06A07 55U10	
+55-algebraic-topology/40-homology-of-order-complexes	55U05	05E45 06A07 55U10	
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)

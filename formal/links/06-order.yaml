@@ -613,3 +613,13 @@ cor:greatest-fixed-point-iterates:
       order. That is preservation of infima of antitone sequences, by the same reading of the
       ω-supremum. The greatest fixed point is the infimum of the iterates of the greatest element.
     checked: 2026-12-25
+
+prop:least-admissible-element:
+  - decl: [ClosureOperator.ofCompletePred]
+    match: related
+    note: >-
+      The closure operator on a complete lattice that belongs to a predicate which is preserved under arbitrary infima; its value at a is the
+      infimum of the elements above a that satisfy the predicate, and these are its closed elements. For the lattice of the elements below y
+      and the predicate that z is admissible in y, this is the map c_y of part (3). Transfer systems are not in Mathlib, so the code does not
+      state that admissible elements are closed under meets.
+    checked: 2026-12-29
