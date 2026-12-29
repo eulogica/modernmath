@@ -506,3 +506,5 @@ formula for projective bundles is the starting point of a definition of Chern cl
 19.2 of {cite}`tomDieck2008`).
 
 % formalisation-note
+
+The cup product, the cap product, and the cross product are formalised in Tau Ceti, by the Tau Ceti contributors, in the folder `TauCeti/AlgebraicTopology/Cohomology`. The products of cohomology are in its folder `Cup`, and the sign rule is in `GradedCommutativity.lean`. The folder `Cap` contains the cap product, the folder `LerayHirsch` contains cases of the Leray–Hirsch theorem, and `Kunneth.lean` contains the Künneth theorem. The cohomology rings of the real projective spaces are in the folder `TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology`. The cup product of simplicial cohomology, the cohomology rings of the surfaces, and the ring structure for complex projective spaces were not found in Mathlib or in Tau Ceti at the commits used here.

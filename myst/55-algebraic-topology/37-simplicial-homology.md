@@ -452,3 +452,5 @@ and Harer for coefficients modulo $2$, where it is used for persistent homology
 in combinatorics {cite:p}`Kozlov2008`.
 
 % formalisation-note
+
+The simplicial chain complex and its comparison with singular homology are formalised in Tau Ceti, by the Tau Ceti contributors, for simplicial complexes with linearly ordered vertices and coefficients in a ring. In the folder `TauCeti/AlgebraicTopology/SimplicialComplex`, the chain complex is in `ChainComplex.lean`, the maps of chain complexes are in `InducedChainMap.lean`, and the comparison is in `Realization/CWComplex/OrderedChainComplex.lean`. The computation by the Smith normal form is in `TauCeti/Algebra/Homology/ModuleCat/SmithNormalForm.lean`, and reduced matrices are in `TauCeti/LinearAlgebra/Matrix/ColumnReduction.lean`. The exact sequences of simplicial homology, the examples of surfaces, and the homology of joins were not found in Mathlib or in Tau Ceti at the commits used here.

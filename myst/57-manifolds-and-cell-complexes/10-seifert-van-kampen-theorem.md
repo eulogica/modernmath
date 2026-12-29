@@ -421,3 +421,5 @@ orientable surfaces of genus at least $2$ act on the hyperbolic plane is shown i
 {prf:ref}`ex-surface-groups`.
 
 % formalisation-note
+
+The theorem for fundamental groupoids and the main parts of the Seifert–van Kampen theorem are formalised in Tau Ceti, by the Tau Ceti contributors, in the folder `TauCeti/AlgebraicTopology`. The gluing of functors is in `FundamentalGroupoid/Glue.lean`. In the folder `FundamentalGroup`, the generation by the subgroups is in `CoverGeneration.lean`, the kernel is in the folder `VanKampen`, and wedges of spaces are in `WedgeSum.lean`. The complex with one vertex that belongs to a presentation is in `ClassifyingSpace/PresentationComplex.lean`. For cells that are attached, only the parts of {prf:ref}`thm-fundamental-group-attaching-cells` that are linked there were found. The results on cylinders and graphs, and the examples, were not found in Mathlib or in Tau Ceti at the commits used here.

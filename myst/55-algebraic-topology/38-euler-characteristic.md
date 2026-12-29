@@ -400,3 +400,5 @@ writes that the relation between Möbius functions and topology was pointed out 
 {cite:p}`Rota1964` and by Folkman in 1966 {cite:p}`Bjorner1995`.
 
 % formalisation-note
+
+In Mathlib, the Euler characteristics of a chain complex and of its homology are defined in `Algebra/Homology/EulerCharacteristic.lean` by Jesse Alama. The Euler characteristic of spaces is treated in Tau Ceti, by the Tau Ceti contributors, in the folder `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic`, for spaces that are homotopy equivalent to finite CW complexes. In the folder `TauCeti/AlgebraicTopology`, simplicial approximation is in `SimplicialComplex/Subdivision/Iterated/Basic.lean` and `SimplicialComplex/Realization/SimplicialApproximation.lean`, and the Lefschetz fixed point theorem is in the folder `Singular/LefschetzNumber`. The formula for fibre bundles, the polyhedron formula, the statement on free actions, and the formula for order complexes were not found in Mathlib or in Tau Ceti at the commits used here.
