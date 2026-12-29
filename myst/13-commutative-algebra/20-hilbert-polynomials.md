@@ -117,7 +117,7 @@ finitely generated $S_0$-modules, and $M_n=0$ for all sufficiently small $n$. Fi
 length by {prf:ref}`thm-finite-length-and-support`. If $S_0$ is a field, then $H_M(n)$ is the dimension of the vector space $M_n$ over $S_0$.
 :::
 
-:::{prf:proposition} Exact sequences and multiplication by a homogeneous element
+:::{prf:proposition} Hilbert series and exact sequences
 :label: prop-hilbert-functions-and-exact-sequences
 
 1. Let $M_1,\dots,M_s$ be finitely generated graded $S$-modules, and let $0\to M_1\to\dots\to M_s\to0$ be an exact sequence whose maps are

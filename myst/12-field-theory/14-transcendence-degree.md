@@ -74,8 +74,8 @@ $K(T\setminus\{s\})$ by (2). Hence it is algebraic over the larger field $K(S\se
 :::{prf:proposition} Rules for algebraic dependence
 :label: prop-algebraic-dependence
 
-Let $L/K$ be a field extension. We say that $a\in L$ *depends algebraically* on a subset $S$ of $L$ if $a$ is algebraic over $K(S)$.
-Let $a,b\in L$ and $S,T\subseteq L$.
+Let $L/K$ be a field extension. We say that $a\in L$ *depends algebraically* on a subset $S$ of $L$ if $a$ is algebraic over $K(S)$. Let
+$a,b\in L$ and $S,T\subseteq L$.
 
 1. Every element of $S$ depends algebraically on $S$. If $a$ depends algebraically on $S$, then it depends algebraically on a finite subset of $S$.
 1. If $a$ depends algebraically on $S$, and every element of $S$ depends algebraically on $T$, then $a$ depends algebraically on $T$.
@@ -101,8 +101,8 @@ over $M$, part (2) of the same lemma shows that $b$ is algebraic over $M(a)=K(S\
 :::{prf:definition} Transcendence basis
 :label: def-transcendence-basis
 
-Let $L/K$ be a field extension. A *transcendence basis* of $L/K$ is a subset $B$ of $L$ that is algebraically independent over $K$ and such that
-$L$ is algebraic over $K(B)$.
+Let $L/K$ be a field extension. A *transcendence basis* of $L/K$ is a subset $B$ of $L$ that is algebraically independent over $K$ and such
+that $L$ is algebraic over $K(B)$.
 :::
 
 If $S$ is algebraically independent over $K$, then $S$ is a transcendence basis of $K(S)/K$. The empty set is a transcendence basis of $L/K$ if and
@@ -122,11 +122,12 @@ Let $L/K$ be a field extension.
 :::
 
 :::{prf:proof}
-(1) Consider the algebraically independent sets $B'$ with $S\subseteq B'\subseteq T$, ordered by inclusion. The union of a nonempty chain of such sets
-is algebraically independent by {prf:ref}`lem-algebraic-independence-criteria`(1), since a finite subset of the union is contained in a member of the
-chain. By Zorn's lemma there is a maximal set $B$ of this kind. By {prf:ref}`lem-algebraic-independence-criteria`(2) every $t\in T\setminus
-B$ is algebraic over $K(B)$. So every element of $T$ depends algebraically on $B$, and every element of $L$ depends algebraically on $T$. By
-{prf:ref}`prop-algebraic-dependence`(2) the field $L$ is algebraic over $K(B)$. For the last statement take $T=L$.
+(1) Consider the algebraically independent sets $B'$ with $S\subseteq B'\subseteq T$, ordered by inclusion. The union of a nonempty chain of such
+sets is algebraically independent by {prf:ref}`lem-algebraic-independence-criteria`(1), since a finite subset of the union is contained in a
+member of the chain. By Zorn's lemma there is a maximal set $B$ of this kind. By {prf:ref}`lem-algebraic-independence-criteria`(2) every
+$t\in T\setminus B$ is algebraic over $K(B)$. So every element of $T$ depends algebraically on $B$, and every element of $L$ depends
+algebraically on $T$. By {prf:ref}`prop-algebraic-dependence`(2) the field $L$ is algebraic over $K(B)$. For the last statement take
+$T=L$.
 
 (2) Let $B$ be a transcendence basis. For $a\in L\setminus B$ the set $B\cup\{a\}$ is algebraically dependent by
 {prf:ref}`lem-algebraic-independence-criteria`(2). So $B$ is maximal. If $T$ is a proper subset of $B$ and $b\in B\setminus T$, then $b$ is
@@ -198,10 +199,10 @@ Let $K\subseteq M\subseteq L$ be fields.
 :::
 
 :::{prf:proof}
-(1) The elements of $T$ are transcendental over $M$, so $S\cap T=\emptyset$. The set $T$ is algebraically independent over $M$, and hence over the
-smaller field $K(S)$. By {prf:ref}`lem-algebraic-independence-criteria`(2) the set $S\cup T$ is algebraically independent over $K$. Every element of
-$M$ is algebraic over $K(S)$, and hence over $K(S\cup T)$. So every element of $M\cup T$ depends algebraically on $S\cup T$. Every element of $L$ is
-algebraic over $M(T)=K(M\cup T)$, so it depends algebraically on $S\cup T$ by {prf:ref}`prop-algebraic-dependence`(2).
+(1) The elements of $T$ are transcendental over $M$, so $S\cap T=\emptyset$. The set $T$ is algebraically independent over $M$, and hence over
+the smaller field $K(S)$. By {prf:ref}`lem-algebraic-independence-criteria`(2) the set $S\cup T$ is algebraically independent over $K$. Every
+element of $M$ is algebraic over $K(S)$, and hence over $K(S\cup T)$. So every element of $M\cup T$ depends algebraically on $S\cup T$. Every
+element of $L$ is algebraic over $M(T)=K(M\cup T)$, so it depends algebraically on $S\cup T$ by {prf:ref}`prop-algebraic-dependence`(2).
 
 (2) This follows from (1). (3) By (2) we have $\operatorname{trdeg}_M(L)=0$.
 :::
@@ -224,8 +225,8 @@ $\operatorname{trdeg}_K(A)=\operatorname{trdeg}_K(L)$.
 :::
 
 :::{prf:proof}
-(1) We have $L=K(T)$, so {prf:ref}`thm-existence-of-transcendence-bases`(1) for $S=\emptyset$ gives a transcendence basis that is contained in $T$.
-The remaining statements follow from {prf:ref}`thm-transcendence-degree`(1).
+(1) We have $L=K(T)$, so {prf:ref}`thm-existence-of-transcendence-bases`(1) for $S=\emptyset$ gives a transcendence basis that is contained in
+$T$. The remaining statements follow from {prf:ref}`thm-transcendence-degree`(1).
 
 (2) By (1) the ring $A'$ contains a transcendence basis $B'$ of its field of fractions. We choose for every $b'\in B'$ an element $b\in A$ with
 $\varphi(b)=b'$, and we let $B$ be the set of the chosen elements. If a nonzero polynomial over $K$ vanished at a family of different elements of $B$,
@@ -257,8 +258,8 @@ Let $L/K$ be a finitely generated field extension.
 
 :::{prf:proof}
 (1) Let $L=K(a_1,\dots,a_n)$. A transcendence basis can be chosen among $a_1,\dots,a_n$, by
-{prf:ref}`thm-existence-of-transcendence-bases`(1). So the transcendence degree is finite. If $B$ is any transcendence basis, then $L$ is generated
-over $K(B)$ by finitely many algebraic elements, and it is finite over $K(B)$ by {prf:ref}`thm-finite-extensions`(2).
+{prf:ref}`thm-existence-of-transcendence-bases`(1). So the transcendence degree is finite. If $B$ is any transcendence basis, then $L$ is
+generated over $K(B)$ by finitely many algebraic elements, and it is finite over $K(B)$ by {prf:ref}`thm-finite-extensions`(2).
 
 (2) Let $S$ be a transcendence basis of $M/K$, and let $T$ be a transcendence basis of $L/M$. By {prf:ref}`thm-transcendence-degree-in-towers`(1)
 $S\cup T$ is a transcendence basis of $L/K$, so $S$ is finite, and $L$ is finite over $K(S\cup T)$ by (1). We show that
@@ -274,9 +275,9 @@ $c_{i\mu}$ are $0$. Hence $m_1,\dots,m_r$ are linearly independent over $K(S\cup
 finitely many elements, which are algebraic over $K$. So it is finite over $K$ by {prf:ref}`thm-finite-extensions`(2).
 :::
 
-The corresponding statement for algebras is false: the subring $K[X,XY,XY^2,\dots]$ of the polynomial ring $K[X,Y]$ is not a finitely generated
-$K$-algebra. Indeed any finite set of its elements lies in $K[X,XY,\dots,XY^r]$ for some $r$, and in this ring the exponent of $Y$ in a monomial is at
-most $r$ times the exponent of $X$, so that $XY^{r+1}$ is not in it.
+The corresponding statement for algebras is false. The polynomial ring $K[X,Y]$ has the subring $K[X,XY,XY^2,\dots]$, which is not a finitely
+generated $K$-algebra. Indeed any finite set of its elements lies in $K[X,XY,\dots,XY^r]$ for some $r$, and in this ring the exponent of $Y$ in a
+monomial is at most $r$ times the exponent of $X$, so that $XY^{r+1}$ is not in it.
 
 (sec-separating-transcendence-bases)=
 ## Separating transcendence bases
@@ -284,8 +285,8 @@ most $r$ times the exponent of $X$, so that $XY^{r+1}$ is not in it.
 :::{prf:definition} Separating transcendence basis
 :label: def-separating-transcendence-basis
 
-A transcendence basis $B$ of a field extension $L/K$ is *separating* if $L$ is a separable algebraic extension of $K(B)$. The extension $L/K$ is
-*separably generated* if it has a separating transcendence basis.
+A transcendence basis $B$ of a field extension $L/K$ is *separating* if $L$ is a separable algebraic extension of $K(B)$. The extension
+$L/K$ is *separably generated* if it has a separating transcendence basis.
 :::
 
 In characteristic $0$ every transcendence basis is separating. An algebraic extension is separably generated if and only if it is separable,

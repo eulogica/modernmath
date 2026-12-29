@@ -3134,8 +3134,8 @@ prop:hilbert-series-of-complete-intersections:
     match: partial
     note: >-
       The first declaration is the series of part (1), for the ranks of the components over a nonzero
-      ring of coefficients in place of the lengths. The second one gives the factor ∏(1 − t^{a_i}) of
-      part (3) for a weakly regular sequence of homogeneous elements in a graded algebra over a field
+      ring of coefficients in place of the lengths. The second one gives the product of the factors 1 − tᵃ
+      of part (3), one for each degree a, for a weakly regular sequence of homogeneous elements in a graded algebra over a field
       with components of finite dimension. The dimension and the degree in part (3) were not found.
     checked: 2026-12-29
 

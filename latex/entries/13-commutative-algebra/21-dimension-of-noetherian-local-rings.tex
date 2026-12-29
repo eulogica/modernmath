@@ -226,8 +226,8 @@ Let $M\neq0$, and let $x_1,\dots,x_r\in\mathfrak{m}$.
   prop:associated-primes, thm:nakayama}
 (1) Put $N=M/(x_1,\dots,x_r)M$. It is not $0$ by Theorem~\ref{thm:nakayama}. Let $y_1,\dots,y_s$ be a system of parameters of $N$, with
 $s=\dim N$. Then $M/(x_1,\dots,x_r,y_1,\dots,y_s)M$ has finite length, so $\dim M\leq r+s$ by Theorem~\ref{thm:dimension-theorem}. If equality
-holds, then $x_1,\dots,x_r,y_1,\dots,y_s$ is a system of parameters of $M$. Conversely let $x_1,\dots,x_d$ be a system of parameters of $M$,
-where $d=\dim M$. Then $N/(x_{r+1},\dots,x_d)N$ has finite length, so $\dim N\leq d-r$.
+holds, then the elements $x_1,\dots,x_r$ and $y_1,\dots,y_s$ together are a system of parameters of $M$. Conversely let $x_1,\dots,x_d$ be a
+system of parameters of $M$, where $d=\dim M$. Then $N/(x_{r+1},\dots,x_d)N$ has finite length, so $\dim N\leq d-r$.
 
 (2) By Proposition~\ref{prop:support-of-finitely-generated-modules}(3) the set $\operatorname{Supp}(M/xM)$ consists of the prime ideals in
 $\operatorname{Supp}M$ that contain $x$. If one of the prime ideals $\mathfrak{p}$ in the statement contains $x$, then
@@ -460,8 +460,10 @@ $\chi_M^{\mathfrak{q}^s}(n)=\chi_M^{\mathfrak{q}}(s(n+1)-1)$.
 (4) Let $\mathfrak{q}=(x_1,\dots,x_d)$. If $d=0$, then $\mathfrak{q}=0$, and both sides are $\ell(M)$. Let $d>0$. There are
 $N_n=\binom{n+d-1}{d-1}$ monomials of degree $n$ in $x_1,\dots,x_d$. If they are $u_1,\dots,u_{N_n}$, then $(m_j)\mapsto\sum_ju_jm_j$ gives a
 surjective map from $(M/\mathfrak{q}M)^{N_n}$ to $\mathfrak{q}^nM/\mathfrak{q}^{n+1}M$. So
-$\ell(M/\mathfrak{q}^{n+1}M)\leq\ell(M/\mathfrak{q}M)\sum_{i=0}^nN_i=\ell(M/\mathfrak{q}M)\binom{n+d}{d}$, and the claim follows for
-$n\to\infty$.
+\[
+\ell(M/\mathfrak{q}^{n+1}M)\leq\ell(M/\mathfrak{q}M)\sum_{i=0}^nN_i=\ell(M/\mathfrak{q}M)\binom{n+d}{d},
+\]
+and the claim follows for $n\to\infty$.
 \end{proof}
 
 \begin{proposition}[Multiplicity of a hypersurface]\label{prop:multiplicity-of-hypersurfaces}

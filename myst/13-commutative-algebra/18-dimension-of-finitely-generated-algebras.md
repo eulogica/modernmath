@@ -416,7 +416,7 @@ take $a=Y$, because $B_Y=A_Y$. But for $\mathfrak{p}=(X,Y)$ the ring $\kappa(\ma
 :::{prf:example} Chains of different lengths
 :label: ex-chains-of-different-lengths
 
-1. Let $A=k[X,Y,Z]/(XZ,YZ)$, and let $x,y,z$ be the classes of the variables. The minimal prime ideals of $A$ are $(z)$ and $(x,y)$, with
+1. Let $x,y,z$ be the classes of the variables in the ring $A=k[X,Y,Z]/(XZ,YZ)$. The minimal prime ideals of $A$ are $(z)$ and $(x,y)$, with
    $A/(z)\cong k[X,Y]$ and $A/(x,y)\cong k[Z]$. So $\dim A=2$. The chains
    $$
    (z)\subsetneq(x,z)\subsetneq(x,y,z)\quad\text{and}\quad(x,y)\subsetneq(x,y,z-1)
