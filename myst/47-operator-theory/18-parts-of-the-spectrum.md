@@ -426,7 +426,7 @@ Tau Ceti, by the Tau Ceti contributors, defines the point, the continuous, and t
 `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean` and proves the decomposition for closed operators in
 `TauCeti/Analysis/Normed/Operator/Resolvent/Spectrum/Parts.lean`. The approximate point spectrum is treated there for bounded operators
 only, in `TauCeti/Analysis/Normed/Operator/ApproximatePointSpectrum.lean`, with the inclusion of the boundary of the spectrum. The
-theorems on adjoints and on self-adjoint operators are in `SpectrumParts.lean` of the folder `TauCeti/Analysis/InnerProductSpace/LinearPMap`, and
+theorems on adjoints and on self-adjoint operators are in the file `LinearPMap/SpectrumParts.lean` of the folder `TauCeti/Analysis/InnerProductSpace`, and
 the spectrum of a multiplication operator as an essential range is in
 `TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Spectrum.lean`. The compression spectrum, the mapping theorem for the parts of
 the spectrum, and the examples of the Volterra operator and of the differentiation operators on an interval were not found in Mathlib or in
