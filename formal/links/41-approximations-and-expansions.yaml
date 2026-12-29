@@ -199,9 +199,9 @@ lem:polynomials-vanishing-on-nodes:
     source: tauceti
     match: partial
     note: >-
-      The first claim, for polynomials over a field and nodes with multiplicities. The vanishing
-      is expressed by Hasse derivatives, which are the derivatives divided by j! over the real
-      numbers. The claim on the product of two functions is not part of the declaration.
+      The first claim, for polynomials over a commutative ring without zero divisors and nodes with
+      multiplicities. The vanishing is expressed by Hasse derivatives, which are the derivatives
+      divided by j! over the real numbers. The claim on the product of two functions is not part of the declaration.
     checked: 2026-12-29
 
 thm:hermite-interpolation:
