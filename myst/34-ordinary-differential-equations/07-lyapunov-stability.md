@@ -342,10 +342,10 @@ negative real parts.
 with a positive real part. By {prf:ref}`prop-stable-and-unstable-subspaces` $\mathbb{R}^n=E^s(B)\oplus E^u(B)$ and $E^u(B)\neq0$. A linear
 change of coordinates $y=Tx$ transforms the equation into $y'=Tf(T^{-1}y)$, with the derivative $TAT^{-1}$ at $0$, and $0$ is unstable for
 one equation if and only if it is unstable for the other one. So we can suppose that $B$ is a block diagonal matrix with the blocks $B_s$
-and $B_u$, where all eigenvalues of $B_s$ and $-B_u$ have negative real parts. By {prf:ref}`thm-lyapunov-matrix-equation` there are
-positive definite matrices $P_s$ and $P_u$ with $B_s^{\mathsf T}P_s+P_sB_s=-1$ and $B_u^{\mathsf T}P_u+P_uB_u=1$. Let $P$ be the block
-diagonal matrix with the blocks $-P_s$ and $P_u$. Then $B^{\mathsf T}P+PB=1$, so $A^{\mathsf T}P+PA=1+2\delta P$. Choose $\varepsilon$
-with $2\|P\|\varepsilon<1$. The estimate gives
+and $B_u$, where all eigenvalues of $B_s$ and $-B_u$ have negative real parts. If $E^s(B)=0$, the first block is omitted. By
+{prf:ref}`thm-lyapunov-matrix-equation` there are positive definite matrices $P_s$ and $P_u$ with $B_s^{\mathsf T}P_s+P_sB_s=-1$ and
+$B_u^{\mathsf T}P_u+P_uB_u=1$. Let $P$ be the block diagonal matrix with the blocks $-P_s$ and $P_u$. Then $B^{\mathsf T}P+PB=1$, so
+$A^{\mathsf T}P+PA=1+2\delta P$. Choose $\varepsilon$ with $2\|P\|\varepsilon<1$. The estimate gives
 
 $$
 \dot V(x)\ge2\delta V(x)+\bigl(1-2\|P\|\varepsilon\bigr)|x|^2\qquad\text{for }|x|\le\rho .

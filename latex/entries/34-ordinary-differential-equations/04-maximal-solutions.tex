@@ -76,7 +76,7 @@ Let $J$ be an interval and $x\colon J\to E$ a map.
 \end{proposition}
 
 \begin{proof}
-\uses{cor:zero-derivative}
+\uses{cor:zero-derivative, lem:continuous-curves}
 (1) A solution $x$ is differentiable and so continuous. Hence $r\mapsto f(r,x(r))$ is continuous, and $y(t)=x_0+\int_s^tf(r,x(r))\,dr$ has the derivative
 $f(t,x(t))$ by Lemma~\ref{lem:continuous-curves}(2), applied on compact subintervals. So $x-y$ is continuous on $J$ and has the derivative $0$ in the interior of $J$. It
 is constant there by Corollary~\ref{cor:zero-derivative}(2), so on $J$ by continuity, and $x(s)=y(s)$. Conversely, the formula gives $x(s)=x_0$ and, by the same lemma,
@@ -392,7 +392,7 @@ On the open set of the points $(t,x)$ with $t<1$ this is clear: $f$ is continuou
 every point $(1,x)$ has a neighbourhood on which $f=0$.
 
 Let $S$ be the set of all $t\in(0,1)$ such that $f(t,y)\ne0$ for some $y$ with $\|y-x\|<\frac18$. For $t\in S$ we have $\|\gamma(t)-y\|<\frac14$ for such a $y$, and so $\|\gamma(t)-x\|<\frac38$. Hence $\|\gamma(t)-\gamma(t')\|<\frac34$ for $t,t'\in S$. Let
-$t\in[t_{n-1},t_n]$ and $t'\in[t_{m-1},t_m]$ with $m\ge n+2$. Then $\gamma(t)$ is a convex combination of $e_n$ and $e_{n+1}$, and $\gamma(t')$ is one of $e_m$ and $e_{m+1}$. These two vectors are orthogonal, and the square of the norm of each of them is at least $\frac12$, because
+$t\in[t_{n-1},t_n]$ and $t'\in[t_{m-1},t_m]$ with $m\ge n+2$. Then $\gamma(t)$ is a convex combination of $e_n$ and $e_{n+1}$, and $\gamma(t')$ is a convex combination of $e_m$ and $e_{m+1}$. The vectors $\gamma(t)$ and $\gamma(t')$ are orthogonal, and the square of the norm of each of them is at least $\frac12$, because
 $(1-q)^2+q^2\ge\frac12$. So $\|\gamma(t)-\gamma(t')\|\ge1$. It follows that $S$ is contained in the union of at most three consecutive intervals $[t_{n-1},t_n]$. So there is $\delta>0$ with $S\cap(1-\delta,1)=\emptyset$, and $f$ vanishes at all $(t,y)$ with
 $|t-1|<\min\{\delta,1\}$ and $\|y-x\|<\frac18$.
 \end{proof}

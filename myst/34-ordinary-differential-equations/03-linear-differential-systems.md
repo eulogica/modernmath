@@ -634,8 +634,8 @@ in the versions on arXiv.
 
 % formalisation-note
 
-The propagator, its rules, Liouville's formula, and variation of constants are formalised in Tau Ceti by the Tau Ceti contributors, in the
-files `Propagator.lean`, `Propagator/Liouville.lean`, and `VariationOfConstants.lean` of the folder `Analysis/ODE`. The coefficient is
-there an integrable function, and the solutions are those of the integral equation. Tau Ceti also has the logarithmic norm in normed
-algebras, the exponential of a Metzler matrix, and the derivative of the Wronskian for equations of order two. The form and the growth of
-the exponential of a matrix, the formulas for logarithmic norms, and equations of order $n$ are not linked.
+The propagator, its rules, Liouville's formula, and variation of constants are formalised in Tau Ceti by the Tau Ceti contributors. They
+are in the folder `Analysis/ODE`. The coefficient is there an integrable function, and the solutions are those of the integral equation.
+Tau Ceti also has the logarithmic norm in normed algebras, the exponential of a Metzler matrix, and the derivative of the Wronskian for
+equations of order two. The form and the growth of the exponential of a matrix, the formulas for logarithmic norms, and equations of order
+$n$ are not linked.

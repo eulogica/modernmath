@@ -375,7 +375,7 @@ y(t)=\Phi(t,s,y(s))+\int_s^tD_x\Phi(t,r,y(r))\,g(r)\,dr .
 \end{theorem}
 
 \begin{proof}
-\uses{thm:chain-rule-normed, cor:zero-derivative, thm:differentiability-of-the-general-solution}
+\uses{thm:chain-rule-normed, cor:zero-derivative, lem:continuous-curves, thm:differentiability-of-the-general-solution}
 For $r$ between $s$ and $t$ let $w(r)=\Phi(t,r,y(r))$. Since $\Phi$ is of class $C^1$, the chain rule and Theorem~\ref{thm:differentiability-of-the-general-solution}(3) give
 \[
 \begin{aligned}
@@ -431,6 +431,6 @@ not seen. Their article is cited here in the version on arXiv, and Teschl's book
 % formalisation-note
 
 The estimate for approximate solutions is formalised in Mathlib by Yury Kudryashov, in the file \nolinkurl{Analysis/ODE/Gronwall.lean}. The other linked results are in Tau Ceti, by the Tau Ceti contributors. They concern mostly the equations on a whole
-Banach space with one Lipschitz constant, whose solutions exist for all times: the flow is in \nolinkurl{Dynamics/Flow/OfLipschitz.lean}, the derivatives with respect to the initial values are in \nolinkurl{Analysis/ODE/VariationalEquation.lean} and
-in \nolinkurl{Analysis/ODE/InitialCondition.lean}, and Liouville's formula is in \nolinkurl{Dynamics/Flow/Volume.lean}. The straightening theorem is in \nolinkurl{Analysis/ODE/Straightening.lean} for spaces of finite dimension. No formal version of the
+Banach space with one Lipschitz constant, whose solutions exist for all times: the flow is in \nolinkurl{Dynamics/Flow/OfLipschitz.lean}, the derivatives with respect to the initial values are in the folder
+\nolinkurl{Analysis/ODE}, and Liouville's formula is in \nolinkurl{Dynamics/Flow/Volume.lean}. The straightening theorem is formalised there for spaces of finite dimension. No formal version of the
 Alekseev--Gr\"obner formula and of the corollary on first integrals was found.

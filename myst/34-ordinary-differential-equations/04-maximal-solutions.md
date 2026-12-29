@@ -456,10 +456,10 @@ every point $(1,x)$ has a neighbourhood on which $f=0$.
 Let $S$ be the set of all $t\in(0,1)$ such that $f(t,y)\ne0$ for some $y$ with $\|y-x\|<\frac18$. For $t\in S$ we have
 $\|\gamma(t)-y\|<\frac14$ for such a $y$, and so $\|\gamma(t)-x\|<\frac38$. Hence $\|\gamma(t)-\gamma(t')\|<\frac34$ for $t,t'\in S$. Let
 $t\in[t_{n-1},t_n]$ and $t'\in[t_{m-1},t_m]$ with $m\ge n+2$. Then $\gamma(t)$ is a convex combination of $e_n$ and $e_{n+1}$, and
-$\gamma(t')$ is one of $e_m$ and $e_{m+1}$. These two vectors are orthogonal, and the square of the norm of each of them is at least
-$\frac12$, because $(1-q)^2+q^2\ge\frac12$. So $\|\gamma(t)-\gamma(t')\|\ge1$. It follows that $S$ is contained in the union of at most
-three consecutive intervals $[t_{n-1},t_n]$. So there is $\delta>0$ with $S\cap(1-\delta,1)=\emptyset$, and $f$ vanishes at all $(t,y)$
-with $|t-1|<\min\{\delta,1\}$ and $\|y-x\|<\frac18$.
+$\gamma(t')$ is a convex combination of $e_m$ and $e_{m+1}$. The vectors $\gamma(t)$ and $\gamma(t')$ are orthogonal, and the square of
+the norm of each of them is at least $\frac12$, because $(1-q)^2+q^2\ge\frac12$. So $\|\gamma(t)-\gamma(t')\|\ge1$. It follows that $S$ is
+contained in the union of at most three consecutive intervals $[t_{n-1},t_n]$. So there is $\delta>0$ with $S\cap(1-\delta,1)=\emptyset$,
+and $f$ vanishes at all $(t,y)$ with $|t-1|<\min\{\delta,1\}$ and $\|y-x\|<\frac18$.
 :::
 
 The values $f(t,\gamma(t))=\gamma'(t)$ of this field are not bounded for $t\to1$. This must be so by

@@ -260,7 +260,7 @@ Conversely let $x_*=0$ be exponentially stable with the constants $r$, $C$, and 
 let $h\to0$. This gives $|e^{tA}v|\le Ce^{-ct}|v|$ for all $t\ge0$. By Theorem~\ref{thm:growth-of-the-matrix-exponential}(3) all eigenvalues of $A$ have negative real parts.
 
 (2) Choose $\delta>0$ less than all positive real parts of eigenvalues of $A$. Then $B=A-\delta$ is hyperbolic, and it has an eigenvalue with a positive real part. By Proposition~\ref{prop:stable-and-unstable-subspaces} $\mathbb{R}^n=E^s(B)\oplus E^u(B)$ and $E^u(B)\neq0$. A linear change of coordinates $y=Tx$ transforms the equation into $y'=Tf(T^{-1}y)$,
-with the derivative $TAT^{-1}$ at $0$, and $0$ is unstable for one equation if and only if it is unstable for the other one. So we can suppose that $B$ is a block diagonal matrix with the blocks $B_s$ and $B_u$, where all eigenvalues of $B_s$ and $-B_u$ have negative real parts. By Theorem~\ref{thm:lyapunov-matrix-equation} there are positive
+with the derivative $TAT^{-1}$ at $0$, and $0$ is unstable for one equation if and only if it is unstable for the other one. So we can suppose that $B$ is a block diagonal matrix with the blocks $B_s$ and $B_u$, where all eigenvalues of $B_s$ and $-B_u$ have negative real parts. If $E^s(B)=0$, the first block is omitted. By Theorem~\ref{thm:lyapunov-matrix-equation} there are positive
 definite matrices $P_s$ and $P_u$ with $B_s^{\mathsf T}P_s+P_sB_s=-1$ and $B_u^{\mathsf T}P_u+P_uB_u=1$. Let $P$ be the block diagonal matrix with the blocks $-P_s$ and $P_u$. Then $B^{\mathsf T}P+PB=1$, so $A^{\mathsf T}P+PA=1+2\delta P$. Choose $\varepsilon$ with $2\|P\|\varepsilon<1$. The estimate gives
 \[
 \dot V(x)\ge2\delta V(x)+\bigl(1-2\|P\|\varepsilon\bigr)|x|^2\qquad\text{for }|x|\le\rho .

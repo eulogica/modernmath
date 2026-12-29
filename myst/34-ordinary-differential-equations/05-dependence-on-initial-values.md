@@ -611,6 +611,6 @@ arXiv, and Teschl's book in the preliminary version that its author has posted.
 The estimate for approximate solutions is formalised in Mathlib by Yury Kudryashov, in the file `Analysis/ODE/Gronwall.lean`. The other
 linked results are in Tau Ceti, by the Tau Ceti contributors. They concern mostly the equations on a whole Banach space with one Lipschitz
 constant, whose solutions exist for all times: the flow is in `Dynamics/Flow/OfLipschitz.lean`, the derivatives with respect to the
-initial values are in `Analysis/ODE/VariationalEquation.lean` and in `Analysis/ODE/InitialCondition.lean`, and Liouville's formula is in
-`Dynamics/Flow/Volume.lean`. The straightening theorem is in `Analysis/ODE/Straightening.lean` for spaces of finite dimension. No formal
-version of the Alekseev–Gröbner formula and of the corollary on first integrals was found.
+initial values are in the folder `Analysis/ODE`, and Liouville's formula is in `Dynamics/Flow/Volume.lean`. The straightening theorem is
+formalised there for spaces of finite dimension. No formal version of the Alekseev–Gröbner formula and of the corollary on first integrals
+was found.
