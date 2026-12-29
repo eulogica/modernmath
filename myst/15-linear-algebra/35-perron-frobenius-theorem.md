@@ -447,14 +447,16 @@ principal minors of $r1_n-A(u)$ with $n-1$ rows, which is $\operatorname{tr}B$. 
 $B(u)$ divided by the sum of its entries is $x(u)$, and the entries of this quotient are real analytic.
 :::
 
-:::{prf:example} Stochastic matrices, populations, and the hypotheses
+:::{prf:example} Stochastic matrices and populations
 :label: ex-perron-frobenius
+
+As before, $e$ is the column with all entries $1$.
 
 1. Let $A\in M_n(\mathbb{R})$ be row stochastic ({prf:ref}`def-stochastic-matrix`). Then $Ae=e$, and $r(A)=1$ by
    {prf:ref}`cor-spectral-radius-and-row-sums`. If $A$ is irreducible, then the stationary distribution of
    {prf:ref}`thm-stationary-distributions` is $y^{\mathsf T}$ for the column $y>0$ with $y^{\mathsf T}A=y^{\mathsf T}$ and
-   $y^{\mathsf T}e=1$. If $A$ is primitive, then
-   $A^k\to ey^{\mathsf T}$, so all rows of $A^k$ converge to the stationary distribution. For $n=2$ let $p,q\in(0,1]$ and
+   $y^{\mathsf T}e=1$. If $A$ is primitive, then $A^k\to ey^{\mathsf T}$, so all rows of $A^k$ converge to the stationary distribution. For
+   $n=2$ let $p,q\in(0,1]$ and
 
    $$
    A=\begin{pmatrix}1-p&p\\q&1-q\end{pmatrix}.

@@ -388,8 +388,7 @@ Let $Q\in M_n(\mathbb{C})$ be any unitary matrix, and let $N$ be a unitarily inv
 
    and equality holds for $Q=UV^*$.
 1. Let $A\in M_n(\mathbb{C})$, let $A=USV^*$ be a singular value decomposition, and let $Q_0=UV^*$. Then $N(A-Q)\geq N(A-Q_0)=N(S-1_n)$.
-   Moreover $A=Q_0H$ with the positive semidefinite
-   matrix $H=VSV^*$.
+   Moreover $A=Q_0H$, where the matrix $H=VSV^*$ is positive semidefinite.
 :::
 
 :::{prf:proof}
