@@ -459,5 +459,6 @@ separated morphisms are in `Mathlib/AlgebraicGeometry/Morphisms/Separated.lean` 
 
 In Tau Ceti the theory of affine algebraic groups is in the directory `TauCeti/Algebra/AlgebraicGroup`, with the identity component in its subdirectory
 `Connected`. The twisting sheaves are in `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/TwistingSheaf`, and it is proved in
-`TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Picard.lean` that they are all line bundles on a projective space of positive dimension. Prevarieties and varieties as
-spaces of points, the line with two origins, and the total spaces of vector bundles were not found in either library.
+`TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Picard.lean` that they are all line bundles on a projective space of positive dimension. Geometric vector bundles over a
+scheme, and their equivalence with the finite locally free sheaves, are in `TauCeti/AlgebraicGeometry/VectorBundle/Geometric/Basic.lean` (by the Tau Ceti contributors). Prevarieties and
+varieties as spaces of points, and the line with two origins as a scheme, were not found in either library.

@@ -576,8 +576,8 @@ the Nullstellensatz are in `Mathlib/RingTheory/Nullstellensatz.lean` (by Devon T
 `Mathlib/RingTheory/Spectrum/Prime/Topology.lean` (by Johan Commelin), and the structure sheaf is in
 `Mathlib/AlgebraicGeometry/StructureSheaf.lean` (by Johan Commelin, Kim Morrison, and Andrew Yang).
 
-In Tau Ceti the closure in the Zariski topology of $K^n$ and the equations of $D(f)$ are in the files `ZariskiClosure.lean` and
-`BasicOpenIdeal.lean` of the directory `TauCeti/RingTheory/MvPolynomial`, tensor products of integral domains over an algebraically
-closed field are in `TauCeti/RingTheory/TensorProduct/IsDomain.lean`, and the punctured plane is in
-`TauCeti/AlgebraicGeometry/Cohomology/PuncturedPlane.lean`. These files are by the Tau Ceti contributors. The statement on reduced algebras in
-{prf:ref}`thm-products-of-affine-varieties`(4) was not found in either library, except for tensor products with algebraic field extensions.
+In Tau Ceti the Zariski topology of $K^n$ is in `TauCeti/Topology/Algebra/MvPolynomial/Zariski/Basic.lean`, the closure in it and the
+equations of $D(f)$ are in the files `ZariskiClosure.lean` and `BasicOpenIdeal.lean` of the directory
+`TauCeti/RingTheory/MvPolynomial`, tensor products of reduced algebras and of integral domains over an algebraically closed field are in
+`TauCeti/RingTheory/FiniteType/Tensor/Product.lean` and `TauCeti/RingTheory/TensorProduct/IsDomain.lean`, and the punctured plane is in
+`TauCeti/AlgebraicGeometry/Cohomology/PuncturedPlane.lean`. These files are by the Tau Ceti contributors.

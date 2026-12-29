@@ -16004,28 +16004,12 @@
    "start": 47,
    "kind": "theorem"
   },
-  "MvPolynomial.zariskiClosure": {
-   "file": "TauCeti/RingTheory/MvPolynomial/ZariskiClosure.lean",
-   "module": "TauCeti.RingTheory.MvPolynomial.ZariskiClosure",
-   "line": 77,
-   "end": 82,
-   "start": 74,
-   "kind": "def"
-  },
   "MvPolynomial.zariskiClosure_apply": {
    "file": "TauCeti/RingTheory/MvPolynomial/ZariskiClosure.lean",
    "module": "TauCeti.RingTheory.MvPolynomial.ZariskiClosure",
    "line": 85,
    "end": 86,
    "start": 84,
-   "kind": "theorem"
-  },
-  "MvPolynomial.zariskiClosure_isClosed_iff": {
-   "file": "TauCeti/RingTheory/MvPolynomial/ZariskiClosure.lean",
-   "module": "TauCeti.RingTheory.MvPolynomial.ZariskiClosure",
-   "line": 95,
-   "end": 97,
-   "start": 94,
    "kind": "theorem"
   },
   "Nat.Partition.Dominates": {
@@ -22180,6 +22164,14 @@
    "start": 70,
    "kind": "structure"
   },
+  "TauCeti.AlgebraicGeometry.GeometricVectorBundle": {
+   "file": "TauCeti/AlgebraicGeometry/VectorBundle/Geometric/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.VectorBundle.Geometric.Basic",
+   "line": 118,
+   "end": 119,
+   "start": 113,
+   "kind": "abbrev"
+  },
   "TauCeti.AlgebraicGeometry.UnitCocycle.exists_isInvertible_iso_twist": {
    "file": "TauCeti/AlgebraicGeometry/LineBundle/Cocycle.lean",
    "module": "TauCeti.AlgebraicGeometry.LineBundle.Cocycle",
@@ -22274,6 +22266,14 @@
    "line": 523,
    "end": 526,
    "start": 521,
+   "kind": "def"
+  },
+  "TauCeti.AlgebraicGeometry.totalSpaceEquiv": {
+   "file": "TauCeti/AlgebraicGeometry/VectorBundle/Geometric/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.VectorBundle.Geometric.Basic",
+   "line": 271,
+   "end": 272,
+   "start": 265,
    "kind": "def"
   },
   "TauCeti.AlmostComplexStructure.exists_wedgePow_kahlerForm_apply_ne_zero": {
@@ -47519,6 +47519,14 @@
    "start": 47,
    "kind": "instance"
   },
+  "TauCeti.instIsReducedTensorProductOfIsAlgClosed": {
+   "file": "TauCeti/RingTheory/FiniteType/Tensor/Product.lean",
+   "module": "TauCeti.RingTheory.FiniteType.Tensor.Product",
+   "line": 37,
+   "end": 50,
+   "start": 34,
+   "kind": "instance"
+  },
   "TauCeti.instSeparatingDualOfLocallyConvexSpace": {
    "file": "TauCeti/Analysis/LocallyConvex/Separation.lean",
    "module": "TauCeti.Analysis.LocallyConvex.Separation",
@@ -47807,6 +47815,14 @@
    "start": 203,
    "kind": "theorem"
   },
+  "TauCeti.irreducibleSpace_polynomialTopology": {
+   "file": "TauCeti/Topology/Algebra/MvPolynomial/Zariski/Basic.lean",
+   "module": "TauCeti.Topology.Algebra.MvPolynomial.Zariski.Basic",
+   "line": 419,
+   "end": 434,
+   "start": 417,
+   "kind": "theorem"
+  },
   "TauCeti.isAF_continuousMap_pi": {
    "file": "TauCeti/Analysis/CStarAlgebra/AF/ContinuousMap.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.AF.ContinuousMap",
@@ -47917,6 +47933,14 @@
    "line": 96,
    "end": 98,
    "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.isClosed_polynomialTopology_iff": {
+   "file": "TauCeti/Topology/Algebra/MvPolynomial/Zariski/Basic.lean",
+   "module": "TauCeti.Topology.Algebra.MvPolynomial.Zariski.Basic",
+   "line": 312,
+   "end": 321,
+   "start": 310,
    "kind": "theorem"
   },
   "TauCeti.isClosed_tangentConeAt": {
@@ -48973,6 +48997,14 @@
    "line": 142,
    "end": 146,
    "start": 139,
+   "kind": "theorem"
+  },
+  "TauCeti.isTopologicalBasis_polynomialTopology": {
+   "file": "TauCeti/Topology/Algebra/MvPolynomial/Zariski/Basic.lean",
+   "module": "TauCeti.Topology.Algebra.MvPolynomial.Zariski.Basic",
+   "line": 286,
+   "end": 292,
+   "start": 284,
    "kind": "theorem"
   },
   "TauCeti.isTorsionFreeKleinian_bianchiGamma": {
@@ -50439,6 +50471,14 @@
    "start": 58,
    "kind": "def"
   },
+  "TauCeti.noetherianSpace_polynomialTopology": {
+   "file": "TauCeti/Topology/Algebra/MvPolynomial/Zariski/Basic.lean",
+   "module": "TauCeti.Topology.Algebra.MvPolynomial.Zariski.Basic",
+   "line": 375,
+   "end": 401,
+   "start": 373,
+   "kind": "theorem"
+  },
   "TauCeti.noise": {
    "file": "TauCeti/Analysis/Fourier/BooleanCube/Noise/Basic.lean",
    "module": "TauCeti.Analysis.Fourier.BooleanCube.Noise.Basic",
@@ -51470,6 +51510,14 @@
    "end": 160,
    "start": 129,
    "kind": "theorem"
+  },
+  "TauCeti.polynomialTopology": {
+   "file": "TauCeti/Topology/Algebra/MvPolynomial/Zariski/Basic.lean",
+   "module": "TauCeti.Topology.Algebra.MvPolynomial.Zariski.Basic",
+   "line": 94,
+   "end": 96,
+   "start": 91,
+   "kind": "def"
   },
   "TauCeti.posRoots_flip": {
    "file": "TauCeti/LinearAlgebra/RootSystem/Positive.lean",
