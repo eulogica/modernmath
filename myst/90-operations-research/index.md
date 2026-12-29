@@ -24,8 +24,7 @@ The pages rest on those on systems of linear inequalities
 ([](#sec-polyhedra-and-polytopes)), and on convex functions
 ([](#sec-convex-functions-of-several-variables)), in the area of convex geometry. The
 existence of minima of functionals on spaces of infinite dimension is treated on
-[](#sec-direct-method). The folders and files of Mathlib on the subjects of this area
-are listed at the foot of the page.
+[](#sec-direct-method).
 
 **Conventions.** Vector spaces are real and of finite dimension, and
 $x\cdot y=\sum_ix_iy_i$ for $x,y\in\mathbb{R}^n$. Inequalities between vectors are meant for each coordinate.
