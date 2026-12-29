@@ -26,7 +26,7 @@ The *opposite monoidal category* $\mathcal C^{\mathrm{op}}$ is the opposite cate
 The *reversed monoidal category* $\mathcal C^{\mathrm{rev}}$ is the category $\mathcal C$ with the tensor product $X\otimes^{\mathrm{rev}}Y=Y\otimes X$, with the unit object $I$, with the associator $\alpha^{-1}_{Z,Y,X}\colon(X\otimes^{\mathrm{rev}}Y)\otimes^{\mathrm{rev}}Z\to X\otimes^{\mathrm{rev}}(Y\otimes^{\mathrm{rev}}Z)$, and with the left unitor $\rho$ and the right unitor $\lambda$.
 :::
 
-The axioms for $\mathcal C^{\mathrm{op}}$ and $\mathcal C^{\mathrm{rev}}$ are the axioms for $\mathcal C$ with all structural isomorphisms inverted.
+The axioms for $\mathcal C^{\mathrm{op}}$ are the axioms for $\mathcal C$ with all structural isomorphisms inverted. For $\mathcal C^{\mathrm{rev}}$ the associator is inverted, and the two unitors are exchanged.
 
 :::{prf:definition} Oplax monoidal functor
 :label: def-oplax-monoidal-functor
@@ -65,7 +65,7 @@ for all objects $X$ and $Y$ of $\mathcal C$.
 :::{prf:proposition} Composition of monoidal natural transformations
 :label: prop-monoidal-natural-transformations
 
-1. Identities and vertical and horizontal composites of monoidal natural transformations are monoidal. So the monoidal categories, the lax monoidal functors with the composition of {prf:ref}`prop-composition-monoidal-functors`, and the monoidal natural transformations form a $2$-category.
+1. Identities and vertical and horizontal composites of monoidal natural transformations are monoidal. So the small monoidal categories, the lax monoidal functors with the composition of {prf:ref}`prop-composition-monoidal-functors`, and the monoidal natural transformations form a $2$-category.
 1. If a monoidal natural transformation $\theta$ is an isomorphism of functors, then $\theta^{-1}$ is monoidal.
 1. Let $F$ be a strong monoidal functor, and let $\theta\colon F\Rightarrow G$ be an isomorphism of functors. Then $G$ has a structure of a strong monoidal functor for which $\theta$ is monoidal.
 
@@ -233,7 +233,7 @@ The evaluation functors $\mathcal C^{\mathcal J}\to\mathcal C$ and the functor $
 :::{prf:corollary} Limits are lax monoidal
 :label: cor-limits-are-lax-monoidal
 
-Let $\mathcal J$ be a category for which $\mathcal C$ has all limits of shape $\mathcal J$. Then $\lim\colon\mathcal C^{\mathcal J}\to\mathcal C$ is a lax monoidal functor. The comparison map
+Let $\mathcal J$ be a small category for which $\mathcal C$ has all limits of shape $\mathcal J$. Then $\lim\colon\mathcal C^{\mathcal J}\to\mathcal C$ is a lax monoidal functor. The comparison map
 
 $$
 \lim F\otimes\lim G\to\lim(F\otimes G)
@@ -246,7 +246,7 @@ has the composites $\pi_j\otimes\pi_j$ with the projections, and $I\to\lim\Delta
 The functor $\lim$ is a right adjoint of the strong monoidal functor $\Delta$, and the components of the counit $\Delta\lim F\to F$ are the projections $\pi_j$. So the statement follows from {prf:ref}`thm-monoidal-adjunctions`.
 :::
 
-{prf:ref}`cor-limits-are-lax-monoidal` for $\mathcal C^{\mathrm{op}}$ says that colimits are oplax monoidal. If $\mathcal C$ has all colimits of shape $\mathcal J$, then $\operatorname{colim}\colon\mathcal C^{\mathcal J}\to\mathcal C$ is an oplax monoidal functor.
+{prf:ref}`cor-limits-are-lax-monoidal` for $\mathcal C^{\mathrm{op}}$ says that colimits are oplax monoidal. If $\mathcal C$ has all colimits of shape $\mathcal J$ for a small category $\mathcal J$, then $\operatorname{colim}\colon\mathcal C^{\mathcal J}\to\mathcal C$ is an oplax monoidal functor.
 
 :::{prf:example} Monoids, isomorphism classes, and global elements
 :label: ex-monoidal-adjunctions
@@ -263,4 +263,4 @@ Schwede and Shipley use the oplax monoidal structure on the left adjoint of a la
 
 % formalisation-note
 
-In Mathlib, lax, oplax, and strong monoidal functors and monoidal adjunctions are in `Mathlib/CategoryTheory/Monoidal/Functor.lean` by Michael Jendrusch, Kim Morrison, and Bhavik Mehta. Monoidal natural transformations, the reversed monoidal category, transport along an equivalence, functor categories, and discrete monoidal categories are in further files of the same folder by Kim Morrison, and the monoid of isomorphism classes is in `Mathlib/CategoryTheory/Monoidal/Skeleton.lean` by Bhavik Mehta. The links do not cover {prf:ref}`prop-left-adjoints-are-strong`. {prf:ref}`prop-constructions-of-monoidal-categories`(2) and the lax monoidal structure in {prf:ref}`cor-limits-are-lax-monoidal` are instances without names in Mathlib.
+In Mathlib, lax, oplax, and strong monoidal functors and monoidal adjunctions are in `Mathlib/CategoryTheory/Monoidal/Functor.lean` by Michael Jendrusch, Kim Morrison, and Bhavik Mehta. Monoidal natural transformations, the reversed monoidal category, transport along an equivalence, functor categories, and discrete monoidal categories are in further files of the same folder by Kim Morrison, and the monoid of isomorphism classes is in `Mathlib/CategoryTheory/Monoidal/Skeleton.lean` by Bhavik Mehta. The links do not cover {prf:ref}`prop-left-adjoints-are-strong`. The lax monoidal structure in {prf:ref}`cor-limits-are-lax-monoidal` is an instance without a name in Mathlib.

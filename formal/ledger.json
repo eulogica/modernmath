@@ -27930,6 +27930,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.GrpObj.inv_hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:group-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.GrpObj.ofInvertible",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
@@ -35470,11 +35483,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "CategoryTheory.MorphismProperty.IsMonoidalStable",
+  "decl": "CategoryTheory.MorphismProperty.IsStableUnderBraiding",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Widesubcategory.lean",
   "kind": "class",
-  "line": 57,
+  "line": 61,
   "labels": [
    "thm:deterministic-morphisms"
   ],
@@ -42645,6 +42658,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Types.tensorProductAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Types.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "ex:closed-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Under",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
@@ -43054,6 +43080,7 @@
   "kind": "theorem",
   "line": 185,
   "labels": [
+   "thm:exponential-ideals",
    "thm:frobenius-reciprocity-for-adjunctions"
   ],
   "sha256": null,
@@ -71025,7 +71052,21 @@
   "kind": "instance",
   "line": 259,
   "labels": [
-   "ex:adjunctions-in-bicategories"
+   "ex:adjunctions-in-bicategories",
+   "ex:dual-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FGModuleCat.rightRigidCategory",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Category/FGModuleCat/Basic.lean",
+  "kind": "instance",
+  "line": 268,
+  "labels": [
+   "ex:dual-objects"
   ],
   "sha256": null,
   "group": 2,
@@ -155834,6 +155875,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ModuleCat.MonoidalCategory.symmetricCategory",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Category/ModuleCat/Monoidal/Symmetric.lean",
+  "kind": "instance",
+  "line": 122,
+  "labels": [
+   "ex:braided-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ModuleCat.exists_isRegular_tfae",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Depth/Rees.lean",
@@ -181313,6 +181367,7 @@
   "kind": "lemma",
   "line": 128,
   "labels": [
+   "ex:markov-categories",
    "thm:deterministic-kernels"
   ],
   "sha256": null,
@@ -181508,6 +181563,7 @@
   "kind": "lemma",
   "line": 84,
   "labels": [
+   "ex:markov-categories",
    "thm:deterministic-kernels"
   ],
   "sha256": null,
@@ -194337,6 +194393,19 @@
   "line": 393,
   "labels": [
    "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SFinKer",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Category/SFinKer.lean",
+  "kind": "structure",
+  "line": 39,
+  "labels": [
+   "ex:markov-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -207401,6 +207470,19 @@
   "line": 529,
   "labels": [
    "thm:lebesgue-stieltjes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Stoch",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Category/Stoch.lean",
+  "kind": "abbrev",
+  "line": 69,
+  "labels": [
+   "ex:markov-categories"
   ],
   "sha256": null,
   "group": 2,

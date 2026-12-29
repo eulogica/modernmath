@@ -12,7 +12,7 @@ This page contains the following statements.
 \item Example~\ref{ex:pushout-product-monoidal-category} contains sets, spaces, and ideals of rings.
 \end{itemize}
 
-In what follows, $\mathcal C$ is a monoidal category with the unit object $I$ that has finite colimits, and the functors $X\otimes-$ and $-\otimes X$ preserve finite colimits for all objects $X$. The initial object is denoted by $\varnothing$. We write $\mathrm{Arr}(\mathcal C)$ for the category whose objects are the morphisms of $\mathcal C$ and whose morphisms are the commutative squares. It is the category of functors from the ordered set $\{0<1\}$ to $\mathcal C$, where $f\colon A\to B$ corresponds to the functor with $0\mapsto A$ and $1\mapsto B$. The pushout-product of $f\colon A\to B$ and $g\colon K\to L$ is the morphism
+In what follows, $\mathcal C$ is a locally small monoidal category with the unit object $I$ that has finite colimits, and the functors $X\otimes-$ and $-\otimes X$ preserve finite colimits for all objects $X$. The initial object is denoted by $\varnothing$. We write $\mathrm{Arr}(\mathcal C)$ for the category whose objects are the morphisms of $\mathcal C$ and whose morphisms are the commutative squares. It is the category of functors from the ordered set $\{0<1\}$ to $\mathcal C$, where $f\colon A\to B$ corresponds to the functor with $0\mapsto A$ and $1\mapsto B$. The pushout-product of $f\colon A\to B$ and $g\colon K\to L$ is the morphism
 \[
 f\mathbin{\square}g\colon(A\otimes L)\sqcup_{A\otimes K}(B\otimes K)\to B\otimes L
 \]
@@ -20,7 +20,7 @@ of Definition~\ref{def:pushout-product}.
 
 \begin{theorem}[Monoidal category of morphisms]\label{thm:pushout-product-monoidal-category}
 \uses{def:pushout-product, def:monoidal-category, def:braided-monoidal-category, def:closed-monoidal-category, def:strong-monoidal-functor, def:functor-category}
-\origin{\cite[Definition~2.2(3)]{WhiteYau2019}, for symmetric closed $\mathcal C$}
+\source{\cite[Definition~2.2(3)]{WhiteYau2019}, for symmetric closed $\mathcal C$: the tensor product, the unit object, and the closedness}
 \begin{enumerate}
 \item The category $\mathrm{Arr}(\mathcal C)$ is a monoidal category with the tensor product $f\mathbin{\square}g$ and with the unit object $\varnothing\to I$. It is the Day convolution on the category of functors $\{0<1\}\to\mathcal C$, where $\{0<1\}$ is a monoidal category with the minimum as tensor product.
 \item If $\mathcal C$ is braided or symmetric, then so is $\mathrm{Arr}(\mathcal C)$.
@@ -70,7 +70,7 @@ Let $f\colon A\to B$, $f'\colon B\to C$, and $g\colon K\to L$ be morphisms of $\
 
 \begin{theorem}[Monoids for the pushout-product]\label{thm:monoids-for-the-pushout-product}
 \uses{thm:pushout-product-monoidal-category, def:monoid-object, def:module-over-a-monoid-object}
-\origin{\cite[Section~1]{WhiteYau2019}}
+\source{\cite[Proposition~3.3.3]{WhiteYau2024}, for symmetric closed $\mathcal C$ and algebras over an operad}
 A monoid in $\mathrm{Arr}(\mathcal C)$ is the same thing as a monoid $(R,\mu,\eta)$ in $\mathcal C$ together with an object $J$ and morphisms
 \[
 l\colon R\otimes J\to J,\qquad r\colon J\otimes R\to J,\qquad j\colon J\to R
@@ -96,13 +96,13 @@ The unit axioms of $F$ say that $\eta$ is a unit of $\mu$ and that it acts as th
 \begin{enumerate}
 \item Let $A\subseteq B$ and $K\subseteq L$ be sets. The pushout-product of the inclusions for the Cartesian product is the inclusion of $(A\times L)\cup(B\times K)$ into $B\times L$. The same description holds for simplicial sets.
 \item Let $D^m$ be the cube $[0,1]^m$ with the boundary $S^{m-1}$. In the category of compactly generated weak Hausdorff spaces the pushout-product of $S^{m-1}\to D^m$ and $S^{n-1}\to D^n$ is $S^{m+n-1}\to D^{m+n}$, because a point of $D^m\times D^n$ is a boundary point if and only if one of its components is one.
-\item Let $\mathcal C$ be the category of modules over a commutative ring $k$, and let $R$ be a $k$-algebra. If $j$ is injective, then a Smith ideal $j\colon J\to R$ is the inclusion of a two-sided ideal of $R$, and condition~(3) follows from condition~(2), since $j(l(j(x)\otimes y))=j(x)j(y)=j(r(x\otimes j(y)))$. The cokernel of a Smith ideal is the $k$-algebra $R/j(J)$. An example in which $j$ is not injective is the morphism $j=0\colon J\to R$ for an $R$-bimodule $J$.
+\item Let $\mathcal C$ be the category of modules over a commutative ring $k$, and let $R$ be a $k$-algebra. If $j$ is injective, then a Smith ideal $j\colon J\to R$ is the inclusion of a two-sided ideal of $R$, and condition~(3) follows from condition~(2), since $j(l(j(x)\otimes y))=j(x)j(y)=j(r(x\otimes j(y)))$. The cokernel of a Smith ideal is the $k$-algebra $R/j(J)$. An example in which $j$ is not injective is the morphism $j=0\colon J\to R$ for a non-zero $R$-bimodule $J$.
 \end{enumerate}
 \end{example}
 
 \history
 
-The monoidal structure on the category of morphisms by the pushout-product is used by White and Yau, who refer to work of Hovey and to an unpublished talk of Smith on ideals of ring spectra \cite[Section~1]{WhiteYau2019}. They prove that for a monoidal model category the category of morphisms with the pushout-product and with the projective model structure is again a monoidal model category \cite[Theorem~3.1]{WhiteYau2019}. Riehl treats pushout-products and pullback-homs for functors of two variables \cite[Section~11.1]{Riehl2014}. In another paper White and Yau show that the cokernel is a strong symmetric monoidal functor from the category of morphisms with the pushout-product to the category of morphisms with the tensor product, and they attribute most of these observations to Hovey \cite[Proposition~2.4.3]{WhiteYau2024}. Riehl and Verity use the behaviour of pushout-products under composition in the theory of Reedy categories \cite[Observation~5.1]{RiehlVerity2014}.
+The monoidal structure on the category of morphisms by the pushout-product is due to Hovey for symmetric closed categories. In a preprint Hovey constructs it with the pullback-hom as internal hom \cite[Theorem~1.2]{Hovey2014} and describes its monoids by the conditions of Theorem~\ref{thm:monoids-for-the-pushout-product} \cite[Proposition~1.7]{Hovey2014}, following a talk of Smith on ideals of ring spectra. White and Yau use this monoidal structure \cite[Definition~2.2(3)]{WhiteYau2019} and describe the corresponding ideals for algebras over an operad, which include the monoids as a case \cite[Proposition~3.3.3]{WhiteYau2024}. They also prove that for a monoidal model category the category of morphisms with the pushout-product and with the projective model structure is again a monoidal model category \cite[Theorem~3.1]{WhiteYau2019}. Riehl treats pushout-products and pullback-homs for functors of two variables \cite[Section~11.1]{Riehl2014}. In another paper White and Yau show that the cokernel is a strong symmetric monoidal functor from the category of morphisms with the pushout-product to the category of morphisms with the tensor product, and they attribute most of these observations to Hovey \cite[Proposition~2.4.3]{WhiteYau2024}. Riehl and Verity use the behaviour of pushout-products under composition in the theory of Reedy categories \cite[Observation~5.1]{RiehlVerity2014}.
 
 % formalisation-note
 

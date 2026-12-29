@@ -40,7 +40,7 @@ We use $\lambda_I=\rho_I$, $\lambda_{X\otimes Y}\alpha_{I,X,Y}=\lambda_X\otimes1
 
 (1) By the naturality of $\lambda$ and $\rho$ we have $\lambda_I(1\otimes t)=t\lambda_I$ and $\lambda_I(s\otimes1)=\rho_I(s\otimes1)=s\rho_I=s\lambda_I$. So $\lambda_I(s\otimes t)\lambda_I^{-1}$ is equal to $\lambda_I(s\otimes1)(1\otimes t)\lambda_I^{-1}=st$ and to $\lambda_I(1\otimes t)(s\otimes1)\lambda_I^{-1}=ts$. So $s\cdot t=st=ts$, and this is also the product $t\cdot s$ of both kinds.
 
-(2) The first line follows from the functoriality of the tensor product and the naturality of $\lambda$. For the second line, $s\cdot(f\otimes h)=\lambda_{Y\otimes Y'}\,\alpha\,((s\otimes f)\otimes h)\,\alpha^{-1}\,\lambda_{X\otimes X'}^{-1}=(\lambda_Y\otimes1)((s\otimes f)\otimes h)(\lambda_X^{-1}\otimes1)=(s\cdot f)\otimes h$, and the third equation is similar with $\rho$. By the triangle identity
+(2) The equations for $1_I\cdot f$, $(st)\cdot f$, and $s\cdot(gf)$ follow from the functoriality of the tensor product and the naturality of $\lambda$. Moreover $s\cdot(f\otimes h)=\lambda_{Y\otimes Y'}\,\alpha\,((s\otimes f)\otimes h)\,\alpha^{-1}\,\lambda_{X\otimes X'}^{-1}=(\lambda_Y\otimes1)((s\otimes f)\otimes h)(\lambda_X^{-1}\otimes1)=(s\cdot f)\otimes h$, and the equation $f\otimes(h\cdot s)=(f\otimes h)\cdot s$ is similar with $\rho$. By the triangle identity
 
 $$
 \begin{aligned}
@@ -99,7 +99,7 @@ In particular, by {prf:ref}`prop-scalars-of-a-monoidal-category`(3) a braided pr
 :::{prf:theorem} Tensor products of colimits
 :label: thm-tensor-products-of-colimits
 
-1. Let $F\colon\mathcal J\to\mathcal C$ and $G\colon\mathcal K\to\mathcal C$ be functors with the colimit cones $x_j\colon F(j)\to X$ and $y_k\colon G(k)\to Y$. Suppose that $-\otimes G(k)$ preserves the colimit of $F$ for every object $k$ and that $X\otimes-$ preserves the colimit of $G$. Then the morphisms $x_j\otimes y_k$ are a colimit cone of the functor $\mathcal J\times\mathcal K\to\mathcal C$ with $(j,k)\mapsto F(j)\otimes G(k)$. So
+1. Let $F\colon\mathcal J\to\mathcal C$ and $G\colon\mathcal K\to\mathcal C$ be functors with the colimit cones $x_j\colon F(j)\to X$ and $y_k\colon G(k)\to Y$. Suppose that for every object $Z$ of $\mathcal C$ the functor $-\otimes Z$ preserves the colimit of $F$ and the functor $Z\otimes-$ preserves the colimit of $G$. Then the morphisms $x_j\otimes y_k$ are a colimit cone of the functor $\mathcal J\times\mathcal K\to\mathcal C$ with $(j,k)\mapsto F(j)\otimes G(k)$. So
 
    $$
    \operatorname*{colim}_{j,k}F(j)\otimes G(k)\cong\operatorname*{colim}_jF(j)\otimes\operatorname*{colim}_kG(k).
@@ -110,17 +110,19 @@ In particular, by {prf:ref}`prop-scalars-of-a-monoidal-category`(3) a braided pr
 :::
 
 :::{prf:proof}
-(1) Let $(z_{j,k}\colon F(j)\otimes G(k)\to Z)$ be a cone. For every $k$ there is a unique morphism $z_k\colon X\otimes G(k)\to Z$ with $z_k(x_j\otimes1)=z_{j,k}$ for all $j$. For $v\colon k\to l$ the morphisms $z_l(1\otimes G(v))$ and $z_k$ have the same composites with all $x_j\otimes1$, so they are equal. Hence there is a unique morphism $z\colon X\otimes Y\to Z$ with $z(1\otimes y_k)=z_k$ for all $k$. It is the unique morphism with $z(x_j\otimes y_k)=z_{j,k}$ for all $j$ and $k$.
+(1) Let $(z_{j,k}\colon F(j)\otimes G(k)\to W)$ be a cone. For every $k$ there is a unique morphism $z_k\colon X\otimes G(k)\to W$ with $z_k(x_j\otimes1)=z_{j,k}$ for all $j$. For $v\colon k\to l$ the morphisms $z_l(1\otimes G(v))$ and $z_k$ have the same composites with all $x_j\otimes1$, so they are equal. Hence there is a unique morphism $z\colon X\otimes Y\to W$ with $z(1\otimes y_k)=z_k$ for all $k$. It is the unique morphism with $z(x_j\otimes y_k)=z_{j,k}$ for all $j$ and $k$.
 
 (2) The diagonal functor $\mathcal J\to\mathcal J\times\mathcal J$ is final by {prf:ref}`def-sifted-category`, so the assertion follows from (1) and {prf:ref}`thm-final-functor-colimits`.
 
 (3) The braiding is a natural isomorphism between the functors $X\otimes-$ and $-\otimes X$.
 :::
 
+The proof of (1) uses only that the functors $-\otimes G(k)$ preserve the colimit of $F$ and that $X\otimes-$ preserves the colimit of $G$.
+
 :::{prf:theorem} Tensor products of cokernels
 :label: thm-tensor-products-of-cokernels
 
-Let $\mathcal C$ be a preadditive monoidal category. Let $q_1\colon Y_1\to Z_1$ be a cokernel of $f_1\colon X_1\to Y_1$, and let $q_2\colon Y_2\to Z_2$ be a cokernel of $f_2\colon X_2\to Y_2$. Suppose that $-\otimes X_2$ and $-\otimes Y_2$ preserve the cokernel of $f_1$, that $Z_1\otimes-$ preserves the cokernel of $f_2$, and that the direct sum $(X_1\otimes Y_2)\oplus(Y_1\otimes X_2)$ exists. Then $q_1\otimes q_2\colon Y_1\otimes Y_2\to Z_1\otimes Z_2$ is a cokernel of the morphism
+Let $\mathcal C$ be a preadditive monoidal category. As in a category with a zero object, a *cokernel* of $f$ is a coequaliser of $f$ and the zero morphism. Let $q_1\colon Y_1\to Z_1$ be a cokernel of $f_1\colon X_1\to Y_1$, and let $q_2\colon Y_2\to Z_2$ be a cokernel of $f_2\colon X_2\to Y_2$. Suppose that $-\otimes X_2$ and $-\otimes Y_2$ preserve the cokernel of $f_1$, that $Z_1\otimes-$ preserves the cokernel of $f_2$, and that the direct sum $(X_1\otimes Y_2)\oplus(Y_1\otimes X_2)$ exists. Then $q_1\otimes q_2\colon Y_1\otimes Y_2\to Z_1\otimes Z_2$ is a cokernel of the morphism
 
 $$
 (X_1\otimes Y_2)\oplus(Y_1\otimes X_2)\to Y_1\otimes Y_2

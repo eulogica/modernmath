@@ -141,7 +141,7 @@ So every $h\colon Z\to X\otimes Y$ satisfies $h=(p\otimes q)\Delta_{X\otimes Y}h
 
 1. Let $\mathcal C$ be a category with pullbacks and let $S$ be an object. The slice category $\mathcal C/S$ is a Cartesian monoidal category with the tensor product $X\times_SY$ and the unit object $1_S$. For every morphism $f\colon T\to S$ the base change $f^*\colon\mathcal C/S\to\mathcal C/T$ is a strong monoidal functor. So it sends monoids in $\mathcal C/S$ to monoids in $\mathcal C/T$.
 1. If $\mathcal C$ is a Cartesian monoidal category, then so is the category of functors $\mathcal J\to\mathcal C$ with the tensor product $(F\otimes G)(j)=F(j)\otimes G(j)$, for every category $\mathcal J$.
-1. If $\mathcal C$ is a Cartesian monoidal category, then so is every full subcategory that contains $I$ and contains $X\otimes Y$ with $X$ and $Y$.
+1. If $\mathcal C$ is a Cartesian monoidal category, then so is every full subcategory that contains all terminal objects of $\mathcal C$ and, with $X$ and $Y$, all products of $X$ and $Y$ in $\mathcal C$.
 1. Let $\mathcal C$ be a category with finite coproducts. Then $\mathcal C$ is a symmetric monoidal category with the tensor product $X\amalg Y$ and with an initial object as unit object.
 
 :::
@@ -155,6 +155,8 @@ So every $h\colon Z\to X\otimes Y$ satisfies $h=(p\otimes q)\Delta_{X\otimes Y}h
 
 (4) The category $\mathcal C^{\mathrm{op}}$ has finite products. So it has the monoidal structure of {prf:ref}`prop-cartesian-tensor-products`, which is Cartesian and symmetric by {prf:ref}`prop-cartesian-monoidal-categories-basic`(3), and we take the opposite monoidal category.
 :::
+
+In the third part of {prf:ref}`prop-constructions-of-cartesian-monoidal-categories` it suffices that the subcategory contains $I$ and, with $X$ and $Y$, the product $X\otimes Y$.
 
 Monoids in a category with finite coproducts are comonoids in the opposite category, which has finite products. So by the dual of {prf:ref}`thm-comonoids-in-cartesian-categories`, for the tensor product $X\amalg Y$ every object $X$ has exactly one structure of a monoid, given by the codiagonal $X\amalg X\to X$, and the forgetful functor $\mathrm{Mon}(\mathcal C)\to\mathcal C$ is an isomorphism of categories.
 
@@ -175,4 +177,4 @@ Selinger's survey describes categories with finite products as symmetric monoida
 
 % formalisation-note
 
-In Mathlib, Cartesian and semicartesian monoidal categories are in `Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean` by Kim Morrison, Simon Hudon, Adam Topaz, and Robin Carlier. The comonoids are in `Mathlib/CategoryTheory/Monoidal/Cartesian/Comon_.lean` by Kim Morrison, and slice categories are in `Mathlib/CategoryTheory/Monoidal/Cartesian/Over.lean` by Andrew Yang. The links do not cover {prf:ref}`thm-cartesian-categories-and-comonoids`, the third part of {prf:ref}`thm-functors-of-cartesian-monoidal-categories`, and the last two parts of {prf:ref}`ex-cartesian-monoidal-categories`.
+In Mathlib, Cartesian and semicartesian monoidal categories are in `Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean` by Kim Morrison, Simon Hudon, Adam Topaz, and Robin Carlier. The comonoids are in `Mathlib/CategoryTheory/Monoidal/Cartesian/Comon_.lean` by Kim Morrison, and slice categories are in `Mathlib/CategoryTheory/Monoidal/Cartesian/Over.lean` by Andrew Yang. The links do not cover {prf:ref}`thm-cartesian-categories-and-comonoids`, and of {prf:ref}`ex-cartesian-monoidal-categories` they cover only the small categories and the ordered sets.

@@ -34,7 +34,7 @@ The names are not uniform: in this situation $Y$ is also called a right dual of 
 
 \begin{theorem}[Exact pairings and adjunctions]\label{thm:dual-objects-and-adjunctions}
 \uses{def:dual-object, def:adjunction, def:closed-monoidal-category}
-\source{\cite[Section~1.5]{Mueger2010}; \cite[Section~4.1]{Selinger2011}}
+\source{\cite[Section~2]{HylandLopezFrancoVasilakopoulou2017}, for the adjunction and the internal hom; \cite[Section~4.1]{Selinger2011}, for the uniqueness}
 Let $\mathrm{ev}\colon Y\otimes X\to I$ be a morphism. The following statements are equivalent.
 \begin{enumerate}
 \item There is a morphism $\mathrm{coev}\colon I\to X\otimes Y$ that forms an exact pairing with $\mathrm{ev}$.
@@ -133,7 +133,7 @@ In this case $[X,I]$ with $\mathrm{ev}$ is a left dual of $X$.
 
 \begin{proposition}[Duals in braided categories]\label{prop:duals-in-braided-categories}
 \uses{def:dual-object, def:braided-monoidal-category}
-\source{\cite[Section~2]{PontoShulman2014}, for symmetric monoidal categories}
+\source{\cite[Lemma~4.17]{Selinger2011}; \cite[Section~2]{PontoShulman2014}, for symmetric monoidal categories}
 Let $\mathcal C$ be braided, and let $\mathrm{ev}\colon Y\otimes X\to I$ and $\mathrm{coev}\colon I\to X\otimes Y$ be an exact pairing. Then $\mathrm{ev}\,c_{X,Y}\colon X\otimes Y\to I$ and $c_{Y,X}^{-1}\,\mathrm{coev}\colon I\to Y\otimes X$ are an exact pairing. So a left dual of $X$ is also a right dual of $X$, and a braided category that is left rigid or right rigid is rigid.
 \end{proposition}
 
@@ -211,7 +211,7 @@ So the morphisms $\mathrm{ev}_{F(x)}$ are a natural transformation $F^*\otimes F
 \begin{example}[Modules, representations, endofunctors]\label{ex:dual-objects}
 \uses{def:dual-object, thm:dualizable-in-closed-categories, prop:duals-in-functor-categories, def:tensor-product-of-modules, prop:endofunctor-monoidal-category, def:adjunction, def:cartesian-monoidal-category}
 \begin{enumerate}
-\item Let $k$ be a commutative ring. A $k$-module $X$ has a dual in the category of $k$-modules if and only if it is finitely generated and projective. By Theorem~\ref{thm:dualizable-in-closed-categories} the condition is that there is an element $\sum_{i=1}^nx_i\otimes f_i$ of $X\otimes\mathrm{Hom}_k(X,k)$ with $x=\sum_if_i(x)x_i$ for all $x\in X$. This means that the maps $x\mapsto(f_i(x))_i$ and $(r_i)_i\mapsto\sum_ir_ix_i$ present $X$ as a direct summand of $k^n$. In particular the category of finite-dimensional vector spaces over a field is rigid.
+\item Let $k$ be a commutative ring. A $k$-module $X$ has a dual in the category of $k$-modules if and only if it is finitely generated and projective. By Theorem~\ref{thm:dualizable-in-closed-categories} and its proof the condition is that $1_X$ is in the image of the map $X\otimes\mathrm{Hom}_k(X,k)\to\mathrm{Hom}_k(X,X)$, that is, that there is an element $\sum_{i=1}^nx_i\otimes f_i$ of $X\otimes\mathrm{Hom}_k(X,k)$ with $x=\sum_if_i(x)x_i$ for all $x\in X$. This means that the maps $x\mapsto(f_i(x))_i$ and $(r_i)_i\mapsto\sum_ir_ix_i$ present $X$ as a direct summand of $k^n$. In particular the category of finite-dimensional vector spaces over a field is rigid.
 \item By Proposition~\ref{prop:duals-in-functor-categories} the category of finite-dimensional representations of a group over a field is rigid. The dual of a representation $\pi$ on $V$ is the space $V^*$ with the representation $g\mapsto(\pi(g)^{-1})^*$.
 \item Let $\mathcal A$ be a category, and let $\mathrm{End}(\mathcal A)$ be the monoidal category of its endofunctors with $F\otimes G=GF$ as in Proposition~\ref{prop:endofunctor-monoidal-category}. An exact pairing for $F$ and $G$ consists of natural transformations $\mathrm{ev}\colon FG\Rightarrow1$ and $\mathrm{coev}\colon1\Rightarrow GF$ that satisfy the triangle identities. So $G$ is a left dual of $F$ if and only if $G$ is a right adjoint of $F$.
 \item In a Cartesian monoidal category only the terminal objects have duals. If $\mathrm{coev}\colon1\to X\times Y$ has the components $x$ and $y$, then the first equation of Definition~\ref{def:dual-object} says that $1_X$ is the composite $X\to1\xrightarrow{x}X$. So $X$ is terminal.
@@ -220,8 +220,8 @@ So the morphisms $\mathrm{ev}_{F(x)}$ are a natural transformation $F^*\otimes F
 
 \history
 
-M\"uger's survey introduces duals in monoidal categories as a generalisation of the dual of a representation, and it stresses that the existence of duals is a property of the category \cite[Section~1.5]{Mueger2010}. Selinger's survey attributes exact pairings and rigid categories, which it calls autonomous, to work of Joyal and Street, and it describes graphical languages for them \cite[Section~4.1]{Selinger2011}. The invertibility of half-braidings at objects with duals is proved by M\"uger \cite[Lemma~3.2]{Mueger2003}. Ponto and Shulman use dual objects in symmetric monoidal categories to define traces of endomorphisms \cite[Section~2]{PontoShulman2014}.
+M\"uger's survey introduces duals in monoidal categories as a generalisation of the dual of a representation, and it stresses that the existence of duals is a property of the category \cite[Section~1.5]{Mueger2010}. Selinger's survey attributes exact pairings and rigid categories, which it calls autonomous, to work of Joyal and Street, and it describes graphical languages for them \cite[Section~4.1]{Selinger2011}. It also shows, again with a reference to Joyal and Street, that in a braided category the right duals are left duals \cite[Lemma~4.17]{Selinger2011}. Hyland, L\'opez Franco, and Vasilakopoulou recall that a dual pair gives an adjunction between tensor products and an internal hom \cite[Section~2]{HylandLopezFrancoVasilakopoulou2017}. The invertibility of half-braidings at objects with duals is proved by M\"uger \cite[Lemma~3.2]{Mueger2003}. Ponto and Shulman use dual objects in symmetric monoidal categories to define traces of endomorphisms \cite[Section~2]{PontoShulman2014}.
 
 % formalisation-note
 
-In Mathlib, exact pairings and rigid categories are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean} by Jakob von Raumer, and the other files of the same folder treat braided categories, functor categories, equivalences, and the functors that send an object to its dual. In Mathlib the object $Y$ of Definition~\ref{def:dual-object} is called a right dual of $X$. The links do not cover Theorem~\ref{thm:dualizable-in-closed-categories}, Proposition~\ref{prop:invertibility-from-duals}, and Example~\ref{ex:dual-objects}.
+In Mathlib, exact pairings and rigid categories are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean} by Jakob von Raumer, and the other files of the same folder treat braided categories, functor categories, equivalences, and the functors that send an object to its dual. In Mathlib the object $Y$ of Definition~\ref{def:dual-object} is called a right dual of $X$. The links do not cover Theorem~\ref{thm:dualizable-in-closed-categories} and Proposition~\ref{prop:invertibility-from-duals}, and of Example~\ref{ex:dual-objects} they cover only the vector spaces.

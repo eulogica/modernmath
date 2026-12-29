@@ -165,4 +165,4 @@ Johnson and Yau define monoids in a monoidal category and explain the two catego
 
 % formalisation-note
 
-In Mathlib, monoids and comonoids in monoidal categories are by Kim Morrison in the files `Mon.lean` and `Comon_.lean` of the folder `Mathlib/CategoryTheory/Monoidal` and in its subfolder `Internal`, with contributions by Bhavik Mehta and others. The links do not cover the parts (3), (4), and (5) of {prf:ref}`ex-monoid-objects`. The first part of {prf:ref}`prop-monoid-objects-basic` and {prf:ref}`thm-limits-of-monoid-objects` are instances without names in Mathlib.
+In Mathlib, monoids and comonoids in monoidal categories are by Kim Morrison in the files `Mon.lean` and `Comon_.lean` of the folder `Mathlib/CategoryTheory/Monoidal` and in its subfolder `Internal`, with contributions by Bhavik Mehta and others. The links do not cover the statement on comonads in the part (3) of {prf:ref}`ex-monoid-objects` and its parts (4) and (5). The statements that the forgetful functor reflects isomorphisms, in {prf:ref}`prop-monoid-objects-basic`, and that it creates limits, in {prf:ref}`thm-limits-of-monoid-objects`, are instances without names in Mathlib.

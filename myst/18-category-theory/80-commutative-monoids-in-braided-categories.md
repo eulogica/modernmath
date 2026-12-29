@@ -107,7 +107,7 @@ and $\mu(\eta\otimes\eta)=\eta$, so $\mu$ is a homomorphism. The morphism $\eta$
 :label: prop-functors-and-commutative-monoids
 
 1. If $F\colon\mathcal C\to\mathcal D$ is a braided lax monoidal functor and $A$ is a commutative monoid in $\mathcal C$, then $FA$ is a commutative monoid. This gives a functor $\mathrm{CMon}(F)\colon\mathrm{CMon}(\mathcal C)\to\mathrm{CMon}(\mathcal D)$, and it is compatible with composition and with monoidal natural transformations.
-1. If $F$ is braided strong monoidal and has a right adjoint $G$, then $\mathrm{CMon}(G)$ is a right adjoint of $\mathrm{CMon}(F)$. If $F$ is moreover fully faithful or an equivalence of categories, then so is $\mathrm{CMon}(F)$.
+1. Let $F$ be a braided strong monoidal functor. If $F$ is fully faithful, then so is $\mathrm{CMon}(F)$. If $F$ has a right adjoint $G$ for which the lax monoidal structure of {prf:ref}`thm-monoidal-adjunctions`(2) is braided, then $\mathrm{CMon}(G)$ is a right adjoint of $\mathrm{CMon}(F)$, and if $F$ is moreover an equivalence of categories, then so is $\mathrm{CMon}(F)$.
 1. The isomorphism of {prf:ref}`prop-monoids-as-monoidal-functors` restricts to an isomorphism from the category of braided lax monoidal functors $\mathbf1\to\mathcal C$ to $\mathrm{CMon}(\mathcal C)$.
 
 :::
@@ -115,10 +115,12 @@ and $\mu(\eta\otimes\eta)=\eta$, so $\mu$ is a homomorphism. The morphism $\eta$
 :::{prf:proof}
 (1) We have $F(\mu)\,\mu^F\,c_{FA,FA}=F(\mu)\,F(c_{A,A})\,\mu^F=F(\mu)\,\mu^F$. The other statements follow from {prf:ref}`thm-monoidal-functors-preserve-monoids`, because $\mathrm{CMon}$ is a full subcategory of $\mathrm{Mon}$.
 
-(2) The functor $G$ is braided by {prf:ref}`prop-braided-functors`(3), so $\mathrm{Mon}(F)$ and $\mathrm{Mon}(G)$ preserve commutative monoids, and the adjunction of {prf:ref}`thm-monoidal-functors-preserve-monoids`(4) restricts to the full subcategories. The other statements follow in the same way.
+(2) If $F$ is fully faithful, then so is $\mathrm{Mon}(F)$ by {prf:ref}`thm-monoidal-functors-preserve-monoids`, and hence so is its restriction to the full subcategories. If $G$ is braided, then $\mathrm{Mon}(F)$ and $\mathrm{Mon}(G)$ preserve commutative monoids by (1), so the adjunction of {prf:ref}`thm-monoidal-functors-preserve-monoids`(4) restricts to the full subcategories. If $F$ is an equivalence of categories, then the unit and the counit are isomorphisms, and so are those of the restriction.
 
 (3) For a lax monoidal functor $F\colon\mathbf1\to\mathcal C$ with the monoid $A=F(*)$ the condition of {prf:ref}`def-braided-monoidal-functor` is $\mu=\mu\,c_{A,A}$.
 :::
+
+By {prf:ref}`prop-braided-functors`(3) the right adjoint $G$ of a braided strong monoidal functor is always braided. So the condition on $G$ in {prf:ref}`prop-functors-and-commutative-monoids`(2) holds for every right adjoint.
 
 :::{prf:proposition} Functor categories and tensor products
 :label: prop-tensor-products-of-commutative-monoids
@@ -191,4 +193,4 @@ Majid proves by a graphical calculation that the tensor product of two algebras 
 
 % formalisation-note
 
-In Mathlib, the tensor product of monoids is in `Mathlib/CategoryTheory/Monoidal/Mon.lean`, and commutative monoids are in `Mathlib/CategoryTheory/Monoidal/CommMon_.lean`, both by Kim Morrison. Cocommutative comonoids are by Jacob Reinhold in `Mathlib/CategoryTheory/Monoidal/CommComon_.lean`. The links do not cover {prf:ref}`thm-eckmann-hilton-for-monoids` and {prf:ref}`thm-coproducts-of-commutative-monoids`. Some structures in {prf:ref}`thm-tensor-product-of-monoid-objects`, {prf:ref}`prop-braided-functors-and-monoids`, and {prf:ref}`prop-tensor-products-of-commutative-monoids` are instances without names in Mathlib.
+In Mathlib, the tensor product of monoids is in `Mathlib/CategoryTheory/Monoidal/Mon.lean`, and commutative monoids are in `Mathlib/CategoryTheory/Monoidal/CommMon_.lean`, both by Kim Morrison. Cocommutative comonoids are by Jacob Reinhold in `Mathlib/CategoryTheory/Monoidal/CommComon_.lean`. Of {prf:ref}`thm-eckmann-hilton-for-monoids` the links cover only the statement that the multiplication of a commutative monoid is a homomorphism, and they do not cover {prf:ref}`thm-coproducts-of-commutative-monoids` or the symmetry of the category of comonoids in {prf:ref}`thm-tensor-product-of-monoid-objects`. Some structures in {prf:ref}`thm-tensor-product-of-monoid-objects`, {prf:ref}`prop-braided-functors-and-monoids`, and {prf:ref}`prop-tensor-products-of-commutative-monoids` are instances without names in Mathlib.

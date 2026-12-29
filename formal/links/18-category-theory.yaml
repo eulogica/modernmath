@@ -6693,21 +6693,23 @@ prop:transport-of-braidings:
     checked: 2026-12-29
 
 ex:braided-monoidal-categories:
-  - decl: [CategoryTheory.Monoidal.functorCategoryBraided, CategoryTheory.Monoidal.functorCategorySymmetric]
+  - decl: [ModuleCat.MonoidalCategory.symmetricCategory, CategoryTheory.Monoidal.functorCategoryBraided, CategoryTheory.Monoidal.functorCategorySymmetric]
     match: partial
     note: >-
-      The braiding and the symmetry of a category of functors.
+      The symmetric monoidal category of modules over a commutative
+      ring, and the braiding and the symmetry of a category of functors.
     checked: 2026-12-29
 
 thm:tensor-product-of-monoid-objects:
   - decl: [CategoryTheory.Mon.tensorObj_one, CategoryTheory.Mon.tensorObj_mul, CategoryTheory.Mon.monMonoidal, CategoryTheory.Mon.forget_μ, CategoryTheory.Mon.forget_ε, CategoryTheory.MonObj.mul_braiding, CategoryTheory.Comon.monoidal, CategoryTheory.Comon.tensorObj_comul]
-    match: same
+    match: partial
     note: >-
       The structure on the tensor product, the monoidal category, and
       the forgetful functor. The symmetry of the category of monoids
       over a symmetric category, and the statement that the braiding is
       a homomorphism, are instances without names in the same file. The
-      last two declarations are for comonoids.
+      last two declarations are for comonoids. The symmetry of the
+      category of comonoids over a symmetric category is not there.
     checked: 2026-12-29
 
 prop:braided-functors-and-monoids:
@@ -6742,7 +6744,9 @@ prop:functors-and-commutative-monoids:
       The equations between functors are given as natural isomorphisms
       with identities as components. The last declaration is the last
       statement, as an equivalence whose unit and counit are identities
-      on the underlying objects.
+      on the underlying objects. For an equivalence of categories
+      Mathlib assumes that the inverse functor is braided, which is the
+      condition on G.
     checked: 2026-12-29
 
 prop:tensor-products-of-commutative-monoids:
@@ -6835,9 +6839,8 @@ thm:closed-functor-categories:
   - decl: [CategoryTheory.MonoidalClosed.FunctorCategory.homEquiv, CategoryTheory.MonoidalClosed.FunctorCategory.adj, CategoryTheory.MonoidalClosed.FunctorCategory.monoidalClosed, CategoryTheory.Functor.functorCategoryMonoidalClosed, CategoryTheory.Functor.closedIhom, CategoryTheory.Functor.monoidalClosed]
     match: same
     note: >-
-      The first three declarations are the case of functors on a small
-      category, with the internal hom given by ends, and the others are
-      the case of functors on a groupoid. For the side of the tensor
+      The first three declarations are (1), with the internal hom given
+      by ends, and the others are (2). For the side of the tensor
       product see Definition~\ref{def:closed-monoidal-category}.
     checked: 2026-12-29
 
@@ -6855,9 +6858,19 @@ prop:cartesian-closed-zero-object:
     match: same
     checked: 2026-12-29
 
+ex:closed-monoidal-categories:
+  - decl: CategoryTheory.Types.tensorProductAdjunction
+    match: partial
+    note: >-
+      The adjunction in (1). An instance without a name in the same file
+      says that the category of sets is closed.
+    checked: 2026-12-29
+
 thm:day-reflection:
   - decl: CategoryTheory.Monoidal.Reflective.isIso_tfae
-    match: same
+    match: partial
+    note: >-
+      Mathlib assumes that the monoidal category is symmetric.
     checked: 2026-12-29
 
 thm:reflective-monoidal-subcategories:
@@ -6866,7 +6879,8 @@ thm:reflective-monoidal-subcategories:
     note: >-
       The statement on the internal homs. Mathlib assumes a monoidal
       structure on the subcategory for which the reflection is a
-      monoidal functor, and does not construct it.
+      monoidal functor, and does not construct it. It also assumes that
+      the monoidal category is symmetric.
     checked: 2026-12-29
 
 def:exponential-ideal:
@@ -6875,8 +6889,11 @@ def:exponential-ideal:
     checked: 2026-12-29
 
 thm:exponential-ideals:
-  - decl: [CategoryTheory.exponentialIdeal_of_preservesBinaryProducts, CategoryTheory.Limits.PreservesFiniteProducts.of_exponentialIdeal, CategoryTheory.cartesianClosedOfReflective, CategoryTheory.exponentialIdealReflective]
+  - decl: [CategoryTheory.exponentialIdeal_of_preservesBinaryProducts, CategoryTheory.Limits.PreservesFiniteProducts.of_exponentialIdeal, CategoryTheory.cartesianClosedOfReflective, CategoryTheory.exponentialIdealReflective, CategoryTheory.cartesianClosedFunctorOfLeftAdjointPreservesBinaryProducts]
     match: same
+    note: >-
+      The last declaration says that the inclusion preserves
+      exponentials.
     checked: 2026-12-29
 
 thm:frobenius-reciprocity-for-adjunctions:
@@ -6914,8 +6931,9 @@ thm:monoidal-adjunctions:
     note: >-
       The first three declarations are the bijection, and the last four
       are the equations that characterise it. For a strong monoidal left
-      adjoint, two instances without names in the same file say that the
-      unit and the counit are monoidal.
+      adjoint, two instances without names in the file
+      Monoidal/NaturalTransformation.lean say that the unit and the
+      counit are monoidal.
     checked: 2026-12-29
 
 prop:monoidal-equivalences:
@@ -6999,9 +7017,6 @@ prop:constructions-of-cartesian-monoidal-categories:
       The first two declarations are (1), where the strong monoidal
       structure of the base change is an instance without a name in the
       same file. The next two are (2) and (3), and the last two are (4).
-      In (3) Mathlib assumes that the subcategory is closed under the
-      products of two objects and under terminal objects, so that it is
-      also closed under isomorphisms of such objects.
     checked: 2026-12-29
 
 ex:cartesian-monoidal-categories:
@@ -7101,7 +7116,7 @@ prop:kan-extensions-and-external-products:
 
 thm:day-convolution-monoidal-category:
   - decl: [CategoryTheory.MonoidalCategory.monoidalOfHasDayConvolutions, CategoryTheory.MonoidalCategory.DayConvolution.associator, CategoryTheory.MonoidalCategory.DayConvolution.associator_hom_unit_unit, CategoryTheory.MonoidalCategory.DayConvolutionUnit.leftUnitor, CategoryTheory.MonoidalCategory.DayConvolutionUnit.leftUnitor_hom_unit_app, CategoryTheory.MonoidalCategory.DayConvolutionUnit.rightUnitor, CategoryTheory.MonoidalCategory.DayConvolutionUnit.rightUnitor_hom_unit_app, CategoryTheory.MonoidalCategory.DayConvolution.pentagon, CategoryTheory.MonoidalCategory.DayConvolution.triangle, CategoryTheory.MonoidalCategory.DayConvolution.braiding, CategoryTheory.MonoidalCategory.DayConvolution.unit_app_braiding_hom_app, CategoryTheory.MonoidalCategory.DayConvolution.braiding_naturality_left, CategoryTheory.MonoidalCategory.DayConvolution.braiding_naturality_right, CategoryTheory.MonoidalCategory.DayConvolution.hexagon_forward, CategoryTheory.MonoidalCategory.DayConvolution.hexagon_reverse, CategoryTheory.MonoidalCategory.DayConvolution.symmetry]
-    match: same
+    match: partial
     note: >-
       The first declaration is the monoidal category, for a category
       that is equivalent to a full subcategory of the category of
@@ -7196,6 +7211,13 @@ prop:duals-in-functor-categories:
       Definition~\ref{def:dual-object}.
     checked: 2026-12-29
 
+ex:dual-objects:
+  - decl: [FGModuleCat.exactPairing, FGModuleCat.rightRigidCategory]
+    match: partial
+    note: >-
+      The last sentence of (1). Mathlib gives the duals on one side.
+    checked: 2026-12-29
+
 prop:convolution-of-morphisms:
   - decl: [CategoryTheory.Conv, CategoryTheory.Conv.one_eq, CategoryTheory.Conv.mul_eq]
     match: partial
@@ -7252,10 +7274,10 @@ thm:group-objects-and-representable-functors:
     checked: 2026-12-29
 
 prop:group-objects-basic:
-  - decl: [CategoryTheory.GrpObj.inv_comp_inv, CategoryTheory.GrpObj.one_inv, CategoryTheory.isCommMonObj_iff_commutator_eq_toUnit_η, CategoryTheory.GrpObj.conj_eq_snd_of_isCommMonObj, CategoryTheory.Functor.mapGrp, CategoryTheory.Functor.mapCommGrp, CategoryTheory.Grp.isZero_trivial, CategoryTheory.Grp.limitAux]
+  - decl: [CategoryTheory.GrpObj.inv_comp_inv, CategoryTheory.GrpObj.one_inv, CategoryTheory.GrpObj.inv_hom, CategoryTheory.isCommMonObj_iff_commutator_eq_toUnit_η, CategoryTheory.GrpObj.conj_eq_snd_of_isCommMonObj, CategoryTheory.Functor.mapGrp, CategoryTheory.Functor.mapCommGrp, CategoryTheory.Grp.isZero_trivial, CategoryTheory.Grp.limitAux]
     match: partial
     note: >-
-      The first two declarations are in (1), the next two in (2), the
+      The first three declarations are (1), the next two are in (2), the
       next two are (3), and the last two are in (4). Instances without
       names say that the inverse of a commutative group object is a
       homomorphism, that the forgetful functor creates limits, and that
@@ -7325,13 +7347,15 @@ def:deterministic-morphism:
     checked: 2026-12-29
 
 thm:deterministic-morphisms:
-  - decl: [CategoryTheory.MorphismProperty.IsStableUnderComonoid, CategoryTheory.MorphismProperty.IsMonoidalStable]
+  - decl: [CategoryTheory.MorphismProperty.IsStableUnderComonoid, CategoryTheory.MorphismProperty.IsStableUnderBraiding]
     match: partial
     note: >-
       The conditions in (4). An instance without a name in the file
       CopyDiscardCategory/Widesubcategory.lean says that such a
-      subcategory is a copy-discard category. The other statements are
-      not there.
+      subcategory is a copy-discard category. For (1), instances without
+      names in the file Monoidal/Comon_.lean say that identities,
+      composites, and inverses are homomorphisms of comonoids. The other
+      statements are not there.
     checked: 2026-12-29
 
 cor:cartesian-markov-categories:
@@ -7349,6 +7373,18 @@ def:positive-markov-category:
     note: >-
       An instance without a name in the same file is
       Theorem~\ref{thm:positive-markov-categories}(1).
+    checked: 2026-12-29
+
+ex:markov-categories:
+  - decl: [Stoch, SFinKer, ProbabilityTheory.Kernel.isDeterministic_iff_isZeroOneMeasure, ProbabilityTheory.Kernel.comp_parallelComp_comp_copy]
+    match: partial
+    note: >-
+      The category of Markov kernels in (2) is the first declaration.
+      Mathlib constructs it as a subcategory of the category of s-finite
+      kernels, which is the second one, and their structures are
+      instances without names. The third declaration is the last
+      statement of (2), and the fourth is the equation in (3). An
+      instance without a name says that Stoch is positive.
     checked: 2026-12-29
 
 def:action-of-a-monoidal-category:

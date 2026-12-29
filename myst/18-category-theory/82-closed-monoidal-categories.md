@@ -119,13 +119,13 @@ Let $f\colon X\to Y$ and $g\colon Y\to Z$ be morphisms with the corresponding mo
 
 Let $\mathcal C$ be a closed monoidal category and let $\mathcal J$ be a category. Let $\mathcal C^{\mathcal J}$ have the tensor product $(F\otimes G)(j)=F(j)\otimes G(j)$.
 
-1. Let $F,G\colon\mathcal J\to\mathcal C$ be functors for which the ends
+1. Suppose that for all functors $F,G\colon\mathcal J\to\mathcal C$ and all objects $j$ the end
 
    $$
    [F,G](j)=\int_{u\colon j\to k}[F(k),G(k)]
    $$
 
-   over the coslice categories $j/\mathcal J$ exist for all objects $j$. Then there are bijections $\mathcal C^{\mathcal J}(H\otimes F,G)\cong\mathcal C^{\mathcal J}(H,[F,G])$, natural in $H$. In particular, if $\mathcal J$ is small and $\mathcal C$ is complete, then $\mathcal C^{\mathcal J}$ is a closed monoidal category.
+   over the coslice category $j/\mathcal J$ exists. Then there are bijections $\mathcal C^{\mathcal J}(H\otimes F,G)\cong\mathcal C^{\mathcal J}(H,[F,G])$, natural in $H$, so $\mathcal C^{\mathcal J}$ is closed. In particular, if $\mathcal J$ is small and $\mathcal C$ is complete, then $\mathcal C^{\mathcal J}$ is a closed monoidal category.
 1. If $\mathcal J$ is a groupoid, then $\mathcal C^{\mathcal J}$ is closed for every closed monoidal category $\mathcal C$, with $[F,G](j)=[F(j),G(j)]$ and $[F,G](u)=[F(u^{-1}),G(u)]$ for $u\colon j\to k$.
 
 :::
@@ -142,7 +142,7 @@ for all $v\colon k\to l$. Let $s'_k\colon H(k)\otimes F(k)\to G(k)$ correspond t
 (2) The same computation applies more directly. A family of morphisms $s_k\colon H(k)\to[F(k),G(k)]$ is a natural transformation $H\Rightarrow[F,G]$ if and only if $[F(v^{-1}),G(v)]\,s_k=s_l\,H(v)$ for all $v\colon k\to l$. By composition with the isomorphism $[F(v),G(l)]$ this is the equation above.
 :::
 
-If $\mathcal C$ is the category of sets, then part (1) for the category $\mathcal J=\mathcal A^{\mathrm{op}}$ is the construction of exponentials of presheaves in {prf:ref}`thm-presheaf-exponentials`.
+The proof of part (1) gives the bijections for two given functors $F$ and $G$ as soon as the ends for this pair exist. If $\mathcal C$ is the category of sets, then part (1) for the category $\mathcal J=\mathcal A^{\mathrm{op}}$ is the construction of exponentials of presheaves in {prf:ref}`thm-presheaf-exponentials`.
 
 :::{prf:proposition} Equivalences and subcategories
 :label: prop-transport-of-closed-structures
@@ -193,8 +193,8 @@ In particular, the category of groups and the category of modules over a nonzero
 
 % history
 
-Kelly's book treats closed and biclosed monoidal categories in the first chapter, with sets, modules, bimodules, and ordered sets as examples, and it constructs the enrichment of a closed monoidal category in itself (Sections 1.5 and 1.6 of {cite}`Kelly2005`). Johnson and Yau give the definition for symmetric monoidal categories (Definition 1.2.33 of {cite}`JohnsonYau2020`). Janelidze and Kelly describe the enrichment in itself as a special case of the category that belongs to a closed action (Section 2 of {cite}`JanelidzeKelly2001`).
+Kelly's book treats closed and biclosed monoidal categories in the first chapter, with sets, modules, bimodules, and ordered sets as examples, and it constructs the enrichment of a closed symmetric monoidal category in itself (Sections 1.5 and 1.6 of {cite}`Kelly2005`). Johnson and Yau give the definition for symmetric monoidal categories (Definition 1.2.33 of {cite}`JohnsonYau2020`). Janelidze and Kelly describe the enrichment in itself as a special case of the category that belongs to a closed action (Section 2 of {cite}`JanelidzeKelly2001`).
 
 % formalisation-note
 
-In Mathlib, closed monoidal categories are in `Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean` by Kim Morrison, Bhavik Mehta, Daniel Carranza, and Joël Riou, and further files of the same folder contain the enrichment by Carranza and Riou and functor categories by Riou, Dagur Asgeirsson, and Antoine Labelle. Mathlib requires that the functors $Y\mapsto X\otimes Y$ have right adjoints. So its internal homs in $\mathcal C$ are the internal homs of this page in the reversed monoidal category $\mathcal C^{\mathrm{rev}}$, and for a braided monoidal category the two notions agree by {prf:ref}`prop-closed-monoidal-categories-and-limits`(2). The links do not cover {prf:ref}`ex-closed-monoidal-categories`, except for its first part.
+In Mathlib, closed monoidal categories are in `Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean` by Kim Morrison, Bhavik Mehta, Daniel Carranza, and Joël Riou, and further files of the same folder contain the enrichment by Carranza and Riou and functor categories by Riou, Dagur Asgeirsson, and Antoine Labelle. Mathlib requires that the functors $Y\mapsto X\otimes Y$ have right adjoints. So its internal homs in $\mathcal C$ are the internal homs of this page in the reversed monoidal category $\mathcal C^{\mathrm{rev}}$, and for a braided monoidal category the two notions agree by {prf:ref}`prop-closed-monoidal-categories-and-limits`(2). Of {prf:ref}`ex-closed-monoidal-categories` the links cover only the first part.

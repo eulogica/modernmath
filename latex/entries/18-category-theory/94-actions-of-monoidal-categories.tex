@@ -39,12 +39,12 @@ The category $\mathcal C$ acts on itself from the left and from the right by its
 
 \begin{proposition}[Equivalent descriptions of actions]\label{prop:actions-of-monoidal-categories-basic}
 \uses{def:action-of-a-monoidal-category, prop:endofunctor-monoidal-category, def:strong-monoidal-functor, def:opposite-monoidal-category, def:bicategory, def:opposite-category}
-\origin{\cite[Section~1]{JanelidzeKelly2001}}
+\origin{\cite[Section~1]{JanelidzeKelly2001}, for~(1), (2), and~(3)}
 Let $\mathcal A$ be a category.
 \begin{enumerate}
 \item For every action of $\mathcal C$ on $\mathcal A$ and for all $X\in\mathcal C$ and $A\in\mathcal A$ we have $\lambda^\odot_{X\odot A}\,\alpha^\odot_{I,X,A}=\lambda_X\odot1_A$.
 \item Let $\mathrm{End}(\mathcal A)$ be the monoidal category of endofunctors with $F\otimes G=GF$ of Proposition~\ref{prop:endofunctor-monoidal-category}. The actions of $\mathcal C$ on $\mathcal A$ correspond to the strong monoidal functors $\mathcal C^{\mathrm{rev}}\to\mathrm{End}(\mathcal A)$. The functor that corresponds to an action sends $X$ to $X\odot-$, and its comparison maps are the inverses of $\alpha^\odot$ and $\lambda^\odot$.
-\item An action of $\mathcal C$ on $\mathcal A$ is the same as a bicategory with two objects $0$ and $1$ for which the category of $1$-morphisms $1\to1$ is $\mathcal C$, that of $1$-morphisms $0\to1$ is $\mathcal A$, that of $1$-morphisms $0\to0$ has one object and one morphism, and there are no $1$-morphisms $1\to0$. In this bicategory the unitors $A1_0\to A$ and the associators $(XA)1_0\to X(A1_0)$ are identities for $X\in\mathcal C$ and $A\in\mathcal A$.
+\item An action of $\mathcal C$ on $\mathcal A$ is the same as a bicategory with two objects $0$ and $1$ for which the category of $1$-morphisms $1\to1$ is $\mathcal C$, that of $1$-morphisms $0\to1$ is $\mathcal A$, that of $1$-morphisms $0\to0$ has one object and one morphism, there are no $1$-morphisms $1\to0$, and the unitors $A1_0\to A$ and the associators $(XA)1_0\to X(A1_0)$ are identities for $X\in\mathcal C$ and $A\in\mathcal A$.
 \item An action of $\mathcal C$ on $\mathcal A$ gives an action of $\mathcal C^{\mathrm{op}}$ on $\mathcal A^{\mathrm{op}}$ with the same values on objects.
 \end{enumerate}
 \end{proposition}
@@ -76,7 +76,7 @@ It is \emph{$\mathcal C$-linear} if all $\theta_{X,A}$ are isomorphisms. An \emp
 
 \begin{proposition}[Composition and adjoints of linear functors]\label{prop:linear-functors-basic}
 \uses{def:linear-functor-between-actions, def:adjunction}
-\source{\cite[Definition~2.7 and Lemma~2.11]{DouglasSchommerPriesSnyder2019}, for linear categories}
+\source{\cite[Definition~2.7]{DouglasSchommerPriesSnyder2019}, for the composition, and \cite[Lemma~2.11]{DouglasSchommerPriesSnyder2019}, for the adjoints, both for linear categories}
 Let $\mathcal C$ act on $\mathcal A$, $\mathcal B$, and $\mathcal D$.
 \begin{enumerate}
 \item If $F\colon\mathcal A\to\mathcal B$ and $G\colon\mathcal B\to\mathcal D$ are lax linear with the morphisms $\theta$ and $\theta'$, then $GF$ is lax linear with the morphisms $G(\theta_{X,A})\,\theta'_{X,F(A)}$.
@@ -171,7 +171,7 @@ and $F(a)\theta_{M,A}(e\odot1)=F(a(e\odot1))\theta_{I,A}=F(\lambda^\odot_A)\thet
 \begin{theorem}[Closed actions and enriched categories]\label{thm:closed-actions-and-enrichment}
 \uses{def:action-of-a-monoidal-category, def:adjunction, def:enriched-category, def:enriched-underlying-category, def:enrichment-of-a-category, def:module-over-a-monoid-object, def:monoid-object}
 \origin{\cite[Section~2]{JanelidzeKelly2001}, for the first part}
-Let $\mathcal C$ act on a locally small category $\mathcal A$, and suppose that for every object $A$ of $\mathcal A$ the functor $-\odot A\colon\mathcal C\to\mathcal A$ has a right adjoint $\mathcal H(A,-)$, with the counit $\mathrm{ev}\colon\mathcal H(A,B)\odot A\to B$.
+Let $\mathcal C$ be locally small and act on a locally small category $\mathcal A$. Suppose that for every object $A$ of $\mathcal A$ the functor $-\odot A\colon\mathcal C\to\mathcal A$ has a right adjoint $\mathcal H(A,-)$, with the counit $\mathrm{ev}\colon\mathcal H(A,B)\odot A\to B$.
 \begin{enumerate}
 \item The objects of $\mathcal A$ are the objects of a $\mathcal C$-category with the hom-objects $\mathcal H(A,B)$. The composition $\mathcal H(B,C)\otimes\mathcal H(A,B)\to\mathcal H(A,C)$ corresponds to
   \[
@@ -201,7 +201,7 @@ The morphisms $he$ and $j_A$ correspond to $a(e\odot1)$ and to the identity. So 
 \begin{example}[Copies of objects, rings, and monads]\label{ex:actions-of-monoidal-categories}
 \uses{def:action-of-a-monoidal-category, def:module-over-a-monoid-object, thm:closed-actions-and-enrichment, prop:endofunctor-monoidal-category, def:eilenberg-moore, def:strong-monoidal-functor, def:closed-monoidal-category}
 \begin{enumerate}
-\item Let $\mathcal A$ be a category with coproducts. The category of sets with the Cartesian product acts on $\mathcal A$, and $S\odot A$ is the coproduct of copies of $A$ indexed by the elements of $S$. The right adjoint of $-\odot A$ is $\mathcal A(A,-)$. A monoid in the category of sets is an ordinary monoid $M$, and by Theorem~\ref{thm:closed-actions-and-enrichment}(2) an $M$-module in $\mathcal A$ is an object $A$ with a homomorphism from $M$ to the monoid of endomorphisms of $A$. For a group $M$ and the category of sets these are the sets with an action of $M$.
+\item Let $\mathcal A$ be a locally small category with coproducts. The category of sets with the Cartesian product acts on $\mathcal A$, and $S\odot A$ is the coproduct of copies of $A$ indexed by the elements of $S$. The right adjoint of $-\odot A$ is $\mathcal A(A,-)$. A monoid in the category of sets is an ordinary monoid $M$, and by Theorem~\ref{thm:closed-actions-and-enrichment}(2) an $M$-module in $\mathcal A$ is an object $A$ with a homomorphism from $M$ to the monoid of endomorphisms of $A$. For a group $M$ and the category of sets these are the sets with an action of $M$.
 \item The action of $\mathcal C$ on itself from the left satisfies the condition of Theorem~\ref{thm:closed-actions-and-enrichment} if and only if $\mathcal C$ is closed. In this case the theorem gives the enrichment of $\mathcal C$ in itself.
 \item Let $\mathcal C$ be the category of abelian groups with the tensor product. A monoid in $\mathcal C$ is a ring $R$, and the left and right $R$-modules in $\mathcal C$ are the usual ones. For an $R$-module $N$ and an abelian group $X$ the group $X\otimes N$ is an $R$-module. This is an action of $\mathcal C$ on the category of $R$-modules, and $\mathcal H(N,N')$ is the group of homomorphisms $N\to N'$ of $R$-modules.
 \item For every category $\mathcal A$ the category $\mathrm{End}(\mathcal A)^{\mathrm{rev}}$ acts on $\mathcal A$ by $F\odot A=F(A)$. The monoids in it are the monads on $\mathcal A$, and the modules over a monad are its algebras.
@@ -215,4 +215,4 @@ Janelidze and Kelly define an action of a monoidal category by a strong monoidal
 
 % formalisation-note
 
-In Mathlib, actions of monoidal categories are in the folder \nolinkurl{Mathlib/CategoryTheory/Monoidal/Action} by Robin Carlier, and modules over monoids are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Mod.lean} by Kim Morrison, Paul Lezeau, and Robin Carlier. Mathlib also requires the equation of Proposition~\ref{prop:actions-of-monoidal-categories-basic}(1) in the definition of an action. The links do not cover Theorem~\ref{thm:closed-actions-and-enrichment}, the adjoints in Proposition~\ref{prop:linear-functors-basic}, and the monad in Theorem~\ref{thm:modules-over-monoid-objects}.
+In Mathlib, actions of monoidal categories are in the folder \nolinkurl{Mathlib/CategoryTheory/Monoidal/Action} by Robin Carlier, and modules over monoids are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Mod.lean} by Kim Morrison, Paul Lezeau, and Robin Carlier. Mathlib also requires the equation of Proposition~\ref{prop:actions-of-monoidal-categories-basic}(1) in the definition of an action. The links do not cover Proposition~\ref{prop:linear-functors-basic}, Theorem~\ref{thm:modules-over-monoid-objects}, Remark~\ref{rem:modules-and-linear-functors}, and Theorem~\ref{thm:closed-actions-and-enrichment}.

@@ -38,7 +38,7 @@ If $c_{Y,X}c_{X,Y}=1$ for all $X$ and $Y$, then each of them implies the other o
 
 \begin{proposition}[Unit equations and Yang--Baxter equation]\label{prop:braiding-equations}
 \uses{def:braided-monoidal-category}
-\source{\cite[Section~1.4]{Kelly2005}, for the remark that the first unit equation follows from the hexagon identity in the symmetric case}
+\source{\cite[Section~1.4]{Kelly2005}, for the remark that in the symmetric case the unit equation determines one unitor by the other}
 Let $c$ be a braiding on $\mathcal C$, and let $X$, $Y$, and $Z$ be objects.
 \begin{enumerate}
 \item We have $\lambda_X\,c_{X,I}=\rho_X$ and $\rho_X\,c_{I,X}=\lambda_X$. In particular $c_{I,I}=1_{I\otimes I}$.
@@ -230,4 +230,4 @@ Kelly defines symmetries by the hexagon identity, the unit equation, and the con
 
 % formalisation-note
 
-In Mathlib, braided and symmetric monoidal categories are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean} by Kim Morrison. The braidings on the opposite and the reversed monoidal category are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Braided/Opposite.lean}, also by Kim Morrison, and the transport along an equivalence is by Dagur Asgeirsson in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Braided/Transport.lean}. The links do not cover the third part of Proposition~\ref{prop:braided-functors} and Example~\ref{ex:braided-monoidal-categories}.
+In Mathlib, braided and symmetric monoidal categories are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean} by Kim Morrison. The braidings on the opposite and the reversed monoidal category are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Braided/Opposite.lean}, also by Kim Morrison, and the transport along an equivalence is by Dagur Asgeirsson in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Braided/Transport.lean}. The links do not cover the third part of Proposition~\ref{prop:braided-functors}, and of Example~\ref{ex:braided-monoidal-categories} they cover only the categories of functors.

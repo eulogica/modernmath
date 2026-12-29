@@ -96,7 +96,7 @@ where the third one is given by the isomorphism $u$ of Theorem~\ref{thm:day-refl
 
 \begin{definition}[Exponential ideal]\label{def:exponential-ideal}
 \uses{def:cartesian-closed-category, def:full-faithful}
-\source{\cite[Section~1]{GarnerStreicher2021}}
+\source{\cite[Section~1]{GarnerStreicher2021}, for the term}
 Let $\mathcal C$ be a Cartesian closed category. A full subcategory $\mathcal A$ of $\mathcal C$ is an \emph{exponential ideal} if for all objects $Y$ of $\mathcal C$ and $Z$ of $\mathcal A$ the exponential $Z^Y$ is isomorphic to an object of $\mathcal A$.
 \end{definition}
 
@@ -166,4 +166,4 @@ Lack and Street attribute the reflection theorem to Day and extend it to skew mo
 
 % formalisation-note
 
-In Mathlib, Day's reflection theorem is in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Braided/Reflection.lean} by Dagur Asgeirsson. Exponential ideals are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Closed/Ideal.lean}, and the comparison of exponentials is in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Closed/Functor.lean}, both by Bhavik Mehta. The links do not cover the construction of the monoidal structure in Theorem~\ref{thm:reflective-monoidal-subcategories} and Example~\ref{ex:exponential-ideals}, except for its third part.
+In Mathlib, Day's reflection theorem is in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Braided/Reflection.lean} by Dagur Asgeirsson. Exponential ideals are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Closed/Ideal.lean}, and the comparison of exponentials is in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Closed/Functor.lean}, both by Bhavik Mehta. Mathlib proves the reflection theorem for symmetric monoidal categories. The links do not cover the construction of the monoidal structure in Theorem~\ref{thm:reflective-monoidal-subcategories} and Example~\ref{ex:exponential-ideals}, whose third part is an instance without a name in Mathlib.

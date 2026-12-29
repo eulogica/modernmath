@@ -143,7 +143,7 @@ So $S^2$ and $1_H$ are right inverses of $S$. Since $S$ has the left inverse $1_
 \end{proof}
 
 \begin{example}[Hopf algebras]\label{ex:hopf-monoids}
-\uses{def:hopf-monoid, def:hopf-algebra, def:bialgebra, def:coalgebra-convolution, prop:braiding-of-graded-objects, def:exterior-algebra}
+\uses{def:hopf-monoid, def:hopf-algebra, def:bialgebra, def:coalgebra-convolution, prop:braiding-of-graded-objects, def:exterior-algebra, def:tensor-algebra}
 Let $k$ be a commutative ring.
 \begin{enumerate}
 \item In the category of $k$-modules with the usual symmetry the bimonoids and the Hopf monoids are the $k$-bialgebras and the Hopf algebras over $k$ of Definitions~\ref{def:bialgebra} and~\ref{def:hopf-algebra}. The convolution is that of Definition~\ref{def:coalgebra-convolution}.
@@ -162,4 +162,4 @@ Majid's introduction develops the theory of Hopf algebras in braided categories 
 
 % formalisation-note
 
-In Mathlib, bimonoids and Hopf monoids are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Bimon_.lean} and \nolinkurl{Mathlib/CategoryTheory/Monoidal/Hopf_.lean}, and the convolution is in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Conv.lean}, all by Kim Morrison. The links do not cover the statement on commutative convolution in Proposition~\ref{prop:convolution-of-morphisms}, the parts~(3) and~(4) of Theorem~\ref{thm:bimonoids-as-comonoids}, Theorem~\ref{thm:modules-over-a-bimonoid}, and the last part of Theorem~\ref{thm:antipode-of-a-hopf-monoid}.
+In Mathlib, bimonoids and Hopf monoids are in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Bimon_.lean} and \nolinkurl{Mathlib/CategoryTheory/Monoidal/Hopf_.lean}, and the convolution is in \nolinkurl{Mathlib/CategoryTheory/Monoidal/Conv.lean}, all by Kim Morrison. Of Proposition~\ref{prop:convolution-of-morphisms} the links cover only the monoid with the convolution, and of Theorem~\ref{thm:bimonoids-as-comonoids} they cover the relation between comonoids in monoids and monoids in comonoids. They do not cover Theorem~\ref{thm:modules-over-a-bimonoid}, Example~\ref{ex:hopf-monoids}, and, in Theorem~\ref{thm:antipode-of-a-hopf-monoid}, the uniqueness in~(1), the cocommutative case of~(4), and the part~(5).

@@ -16445,6 +16445,14 @@
    "start": 215,
    "kind": "theorem"
   },
+  "CategoryTheory.GrpObj.inv_hom": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Grp",
+   "line": 314,
+   "end": 318,
+   "start": 311,
+   "kind": "theorem"
+  },
   "CategoryTheory.GrpObj.ofInvertible": {
    "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
    "module": "Mathlib.CategoryTheory.Monoidal.Grp",
@@ -21129,12 +21137,12 @@
    "start": 71,
    "kind": "class"
   },
-  "CategoryTheory.MorphismProperty.IsMonoidalStable": {
+  "CategoryTheory.MorphismProperty.IsStableUnderBraiding": {
    "file": "Mathlib/CategoryTheory/Monoidal/Widesubcategory.lean",
    "module": "Mathlib.CategoryTheory.Monoidal.Widesubcategory",
-   "line": 57,
+   "line": 61,
    "end": 64,
-   "start": 56,
+   "start": 60,
    "kind": "class"
   },
   "CategoryTheory.MorphismProperty.IsStableUnderComonoid": {
@@ -25572,6 +25580,14 @@
    "end": 142,
    "start": 128,
    "kind": "lemma"
+  },
+  "CategoryTheory.Types.tensorProductAdjunction": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Closed/Types.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Closed.Types",
+   "line": 40,
+   "end": 43,
+   "start": 38,
+   "kind": "def"
   },
   "CategoryTheory.Under": {
    "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
@@ -43241,6 +43257,14 @@
    "line": 259,
    "end": 263,
    "start": 259,
+   "kind": "instance"
+  },
+  "FGModuleCat.rightRigidCategory": {
+   "file": "Mathlib/Algebra/Category/FGModuleCat/Basic.lean",
+   "module": "Mathlib.Algebra.Category.FGModuleCat.Basic",
+   "line": 268,
+   "end": 268,
+   "start": 268,
    "kind": "instance"
   },
   "FaithfulSMul": {
@@ -95850,6 +95874,14 @@
    "start": 103,
    "kind": "lemma"
   },
+  "ModuleCat.MonoidalCategory.symmetricCategory": {
+   "file": "Mathlib/Algebra/Category/ModuleCat/Monoidal/Symmetric.lean",
+   "module": "Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric",
+   "line": 122,
+   "end": 123,
+   "start": 122,
+   "kind": "instance"
+  },
   "ModuleCat.exists_isRegular_tfae": {
    "file": "Mathlib/RingTheory/Depth/Rees.lean",
    "module": "Mathlib.RingTheory.Depth.Rees",
@@ -119795,6 +119827,14 @@
    "start": 393,
    "kind": "lemma"
   },
+  "SFinKer": {
+   "file": "Mathlib/Probability/Kernel/Category/SFinKer.lean",
+   "module": "Mathlib.Probability.Kernel.Category.SFinKer",
+   "line": 39,
+   "end": 43,
+   "start": 38,
+   "kind": "structure"
+  },
   "SMulMemClass.continuousSMul": {
    "file": "Mathlib/Topology/Algebra/MulAction.lean",
    "module": "Mathlib.Topology.Algebra.MulAction",
@@ -127856,6 +127896,14 @@
    "end": 531,
    "start": 528,
    "kind": "theorem"
+  },
+  "Stoch": {
+   "file": "Mathlib/Probability/Kernel/Category/Stoch.lean",
+   "module": "Mathlib.Probability.Kernel.Category.Stoch",
+   "line": 69,
+   "end": 69,
+   "start": 68,
+   "kind": "abbrev"
   },
   "StoneCech": {
    "file": "Mathlib/Topology/Compactification/StoneCech.lean",

@@ -2,7 +2,7 @@
 
 Day convolution is a tensor product of functors defined on a monoidal category. The value of the convolution of two functors at an object is a colimit of tensor products of values of the two functors, over all ways to map a tensor product of two objects to the given object. This generalises the convolution of functions on a monoid and the tensor product of graded objects.
 
-The monoids for Day convolution are the lax monoidal functors. The category of presheaves on a small monoidal category with Day convolution is the free cocomplete monoidal category on it, and it is closed.
+The monoids for Day convolution are the lax monoidal functors. With Day convolution the category of presheaves on a small monoidal category is a closed monoidal category, and strong monoidal functors to a cocomplete monoidal category whose tensor product preserves colimits in each variable extend to it.
 
 This page contains the following statements.
 \begin{itemize}
@@ -10,7 +10,7 @@ This page contains the following statements.
 \item Proposition~\ref{prop:kan-extensions-and-external-products} is about left Kan extensions and external products.
 \item Theorem~\ref{thm:day-convolution-monoidal-category} constructs the monoidal category of functors, and Theorem~\ref{thm:day-convolution-closed} its internal homs.
 \item Theorem~\ref{thm:monoids-for-day-convolution} identifies the monoids with the lax monoidal functors.
-\item Theorem~\ref{thm:day-convolution-of-presheaves} contains the universal property of the category of presheaves.
+\item Theorem~\ref{thm:day-convolution-of-presheaves} extends strong monoidal functors to the category of presheaves.
 \item Example~\ref{ex:day-convolution} contains graded objects, sets over a monoid, and functions on a monoid.
 \end{itemize}
 
@@ -56,7 +56,7 @@ Let $F,G,H\in\mathcal V^{\mathcal A}$.
 
 \begin{proposition}[Kan extensions and external products]\label{prop:kan-extensions-and-external-products}
 \uses{def:day-convolution, def:pointwise-kan-extension}
-Let $K\colon\mathcal J\to\mathcal J'$ be a functor between categories with fewer than $\kappa$ morphisms, and let $\widehat F\colon\mathcal J'\to\mathcal V$ with $\eta\colon F\Rightarrow\widehat FK$ be a pointwise left Kan extension of $F\colon\mathcal J\to\mathcal V$ along $K$. For every functor $G\colon\mathcal K\to\mathcal V$ on a category $\mathcal K$ the functor $\widehat F\boxtimes G$ with the morphisms $\eta_j\otimes1_{G(k)}$ is a pointwise left Kan extension of $F\boxtimes G$ along $K\times1_{\mathcal K}$, and $G\boxtimes\widehat F$ with the morphisms $1_{G(k)}\otimes\eta_j$ is a pointwise left Kan extension of $G\boxtimes F$ along $1_{\mathcal K}\times K$.
+Let $K\colon\mathcal J\to\mathcal J'$ be a functor between categories with fewer than $\kappa$ morphisms, and let $\widehat F\colon\mathcal J'\to\mathcal V$ with $\eta\colon F\Rightarrow\widehat FK$ be a pointwise left Kan extension of $F\colon\mathcal J\to\mathcal V$ along $K$. For every functor $G\colon\mathcal K\to\mathcal V$ on a small category $\mathcal K$ the functor $\widehat F\boxtimes G$ with the morphisms $\eta_j\otimes1_{G(k)}$ is a pointwise left Kan extension of $F\boxtimes G$ along $K\times1_{\mathcal K}$, and $G\boxtimes\widehat F$ with the morphisms $1_{G(k)}\otimes\eta_j$ is a pointwise left Kan extension of $G\boxtimes F$ along $1_{\mathcal K}\times K$.
 \end{proposition}
 
 \begin{proof}
@@ -152,13 +152,13 @@ So the associative law for $\mu$ is the axiom of a lax monoidal functor for the 
 
 \subsection{Presheaves}
 
-\begin{theorem}[Universal property of convolution of presheaves]\label{thm:day-convolution-of-presheaves}
+\begin{theorem}[Convolution of presheaves and monoidal functors]\label{thm:day-convolution-of-presheaves}
 \uses{thm:day-convolution-monoidal-category, thm:free-cocompletion, def:strong-monoidal-functor, cor:yoneda-embedding, def:opposite-monoidal-category, def:preserve-reflect-create}
 \source{\cite[Corollary~5.1.10]{Brandenburg2014}, for symmetric monoidal categories}
 Let $\widehat{\mathcal A}=\mathbf{Set}^{\mathcal A^{\mathrm{op}}}$ be the category of presheaves on $\mathcal A$, with the Day convolution for the monoidal category $\mathcal A^{\mathrm{op}}$ and the Cartesian product of sets.
 \begin{enumerate}
 \item The Yoneda embedding $y\colon\mathcal A\to\widehat{\mathcal A}$ is a strong monoidal functor.
-\item Suppose that $\mathcal V$ is cocomplete and that the functors $X\otimes-$ and $-\otimes X$ preserve all colimits. Let $T\colon\mathcal A\to\mathcal V$ be a strong monoidal functor. The colimit-preserving functor $T_!\colon\widehat{\mathcal A}\to\mathcal V$ with $T_!y\cong T$ of Theorem~\ref{thm:free-cocompletion} is a strong monoidal functor for which this isomorphism is monoidal.
+\item Suppose that $\mathcal V$ is cocomplete and that the functors $X\otimes-$ and $-\otimes X$ preserve all colimits. Let $T\colon\mathcal A\to\mathcal V$ be a strong monoidal functor. The colimit-preserving functor $T_!\colon\widehat{\mathcal A}\to\mathcal V$ with $T_!y\cong T$ of Theorem~\ref{thm:free-cocompletion} has exactly one structure of a strong monoidal functor for which this isomorphism is monoidal.
 \end{enumerate}
 \end{theorem}
 
@@ -172,7 +172,7 @@ Let $\widehat{\mathcal A}=\mathbf{Set}^{\mathcal A^{\mathrm{op}}}$ be the catego
 \]
 are natural in $a$ and $b$. So they define natural transformations $N(v)*N(w)\Rightarrow N(v\otimes w)$, and with the element $(e^T)^{-1}$ of $\mathcal V(T(I),I)$ they make $N$ a lax monoidal functor. The axioms hold by the axioms for $T$. By Theorem~\ref{thm:monoidal-adjunctions} the functor $T_!$ is oplax monoidal, with comparison maps $\delta\colon T_!(P*Q)\to T_!P\otimes T_!Q$ and $T_!(J)\to I$.
 
-We compute them on representable presheaves with $T_!y\cong T$. The unit $y(a)\to NT_!y(a)$ of the adjunction corresponds to the element $1_{T(a)}$ of $\mathcal V(T(a),T(a))$. So by the characterisation of $\delta$ in Theorem~\ref{thm:monoidal-adjunctions}(1) the comparison map $T(a\otimes b)\to T(a)\otimes T(b)$ is $(\mu^T_{a,b})^{-1}$, and the map $T(I)\to I$ is $(e^T)^{-1}$. In particular they are isomorphisms. The convolution of presheaves preserves colimits in each variable, because $\widehat{\mathcal A}$ and its reversed monoidal category are closed by Theorem~\ref{thm:day-convolution-closed}. Since $T_!$ preserves colimits and every presheaf is a colimit of representable presheaves by Theorem~\ref{thm:density}, the comparison maps are isomorphisms for all presheaves $P$ and $Q$. So $T_!$ is strong monoidal, and the computation shows that $T_!y\cong T$ is monoidal.
+We compute them on representable presheaves with $T_!y\cong T$. The unit $y(a)\to NT_!y(a)$ of the adjunction corresponds to the element $1_{T(a)}$ of $\mathcal V(T(a),T(a))$. So by the characterisation of $\delta$ in Theorem~\ref{thm:monoidal-adjunctions}(1) the comparison map $T(a\otimes b)\to T(a)\otimes T(b)$ is $(\mu^T_{a,b})^{-1}$, and the map $T(I)\to I$ is $(e^T)^{-1}$. In particular they are isomorphisms. The convolution of presheaves preserves colimits in each variable, because $\widehat{\mathcal A}$ and its reversed monoidal category are closed by Theorem~\ref{thm:day-convolution-closed}. Since $T_!$ preserves colimits and every presheaf is a colimit of representable presheaves by Theorem~\ref{thm:density}, the comparison maps are isomorphisms for all presheaves $P$ and $Q$. So $T_!$ is strong monoidal, and the computation shows that $T_!y\cong T$ is monoidal. Conversely, if this isomorphism is monoidal, then the comparison maps of $T_!$ are determined at $J$ and at representable presheaves $P$ and $Q$. By naturality they are determined for all $P$ and $Q$, because $T_!P\otimes T_!Q$ is a colimit of the objects $T_!y(a)\otimes T_!y(b)$. So the structure is unique.
 \end{proof}
 
 \begin{example}[Graded objects and functions on a monoid]\label{ex:day-convolution}
