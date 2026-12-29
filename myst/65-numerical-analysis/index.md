@@ -1,5 +1,5 @@
 ---
-description: "Numerical analysis, the area 65-XX of MSC2020 in ModernMath: its sub-areas and subjects, Bézier curves and B-spline curves, and the folders and files of Mathlib on them."
+description: "Numerical analysis, the area 65-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the theory of Bézier curves and B-spline curves with proofs."
 ---
 
 (sec-about-numerical-analysis)=
@@ -57,9 +57,6 @@ in it. Permanent tags assigned in this area begin with ZE.
   complexity.
 * [65Zxx Applications to the sciences](https://modernmath.com/msc/65Zxx/): applications
   of numerical analysis to the sciences.
-
-The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
 
 The theory of splines as functions of one variable, with interpolation and estimates of the error,
 is in the area [Approximations and expansions](#sec-about-approximations-and-expansions).

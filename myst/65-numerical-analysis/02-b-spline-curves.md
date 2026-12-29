@@ -67,7 +67,7 @@ satisfies $F(x,\dots,x)=p(x)$ for all $x\in\mathbb{R}$.
 
 Let $p\colon\mathbb{R}\to\mathbb{R}^d$ be a polynomial map of degree at most $k$.
 
-1. There is exactly one polar form $F$ of $p$ of degree $k$. If $p(x)=\sum_{j=0}^k\binom kjx^ja_j$ with $a_0,\dots,a_k\in\mathbb{R}^d$, then
+1. The map $p$ has exactly one polar form $F$ of degree $k$. If $p(x)=\sum_{j=0}^k\binom kjx^ja_j$ with $a_0,\dots,a_k\in\mathbb{R}^d$, then
    $$
    F(x_1,\dots,x_k)=\sum_{j=0}^ke_j(x_1,\dots,x_k)\,a_j .
    $$
@@ -123,7 +123,10 @@ Then $0\le\alpha_i^r\le1$, and $d_i^r=F_j(t_{i+1},\dots,t_{i+k-r},x^{\langle r\r
 :::{prf:proof}
 For the given indices $t_i\le t_j\le x<t_{j+1}\le t_{i+k+1-r}$, so $\alpha_i^r$ is defined and lies in $[0,1]$. The formula for $d_i^r$ holds for $r=0$ by {prf:ref}`thm-control-points-as-polar-values`(2). Let it hold for $r-1$. Then
 $$
-d_{i-1}^{r-1}=F_j(t_i,t_{i+1},\dots,t_{i+k-r},x^{\langle r-1\rangle}),\qquad d_i^{r-1}=F_j(t_{i+1},\dots,t_{i+k-r},t_{i+k+1-r},x^{\langle r-1\rangle}).
+\begin{aligned}
+d_{i-1}^{r-1}&=F_j(t_i,t_{i+1},\dots,t_{i+k-r},x^{\langle r-1\rangle}),\\
+d_i^{r-1}&=F_j(t_{i+1},\dots,t_{i+k-r},t_{i+k+1-r},x^{\langle r-1\rangle}).
+\end{aligned}
 $$
 The arguments differ only in $t_i$ and $t_{i+k+1-r}$, and $x=(1-\alpha_i^r)\,t_i+\alpha_i^r\,t_{i+k+1-r}$. Since $F_j$ is symmetric and affine in each variable, the formula for $d_i^r$ follows. For $r=k$ and $i=j$ it is $d_j^k=F_j(x,\dots,x)=c(x)$.
 :::
@@ -222,7 +225,10 @@ The polar form of $x^2$ is $\binom k2^{-1}e_2$. So $\sum_i\tau_i^2N_{i,k}(x)=x^2
 Let $e\in\mathbb{R}^d$ with $|e|=1$, and let $g(x)=\langle e,P(x)\rangle$. Let $Q\colon\mathbb{R}\to\mathbb{R}$ be the continuous function with $Q(\tau_i)=\frac12M\tau_i^2$ that is affine between these points. The second differences of its values are $M$. So the functions $H=Q+g$ and $H=Q-g$ are convex, and
 $\sum_iN_{i,k}(x)H(\tau_i)\ge H(x)$ by Jensen's inequality ({prf:ref}`thm-jensen-ordered-field`). This gives
 $$
-|\langle e,c(x)-P(x)\rangle|\le\sum_iN_{i,k}(x)\,Q(\tau_i)-Q(x)\le\frac M2\Bigl(x^2+\frac{k+1}{12}\Bigr)-\frac M2\,x^2=\frac{k+1}{24}\,M,
+\begin{aligned}
+|\langle e,c(x)-P(x)\rangle|&\le\sum_iN_{i,k}(x)\,Q(\tau_i)-Q(x)\\
+&\le\frac M2\Bigl(x^2+\frac{k+1}{12}\Bigr)-\frac M2\,x^2=\frac{k+1}{24}\,M,
+\end{aligned}
 $$
 since $Q(x)\ge\frac12Mx^2$. The claim follows because $e$ is arbitrary.
 :::
@@ -285,8 +291,10 @@ $k=3$ we get $d'_{2i}=\frac18(d_{i-2}+6d_{i-1}+d_i)$ and $d'_{2i+1}=\frac12(d_{i
 Let $k=3$ and $t_i=i$ for all $i$. On $[j,j+1)$ the curve depends on the points $q_r=d_{j-3+r}$ with $0\le r\le3$. We have $q_0=F_j(j-2,j-1,j)$, $q_1=F_j(j-1,j,j+1)$, $q_2=F_j(j,j+1,j+2)$, and $q_3=F_j(j+1,j+2,j+3)$. Since $F_j$ is affine in each variable, the control points of the segment as a Bézier curve are
 $$
 \begin{aligned}
-F_j(j,j,j)&=\tfrac16(q_0+4q_1+q_2),&\qquad F_j(j,j,j+1)&=\tfrac13(2q_1+q_2),\\
-F_j(j,j+1,j+1)&=\tfrac13(q_1+2q_2),&\qquad F_j(j+1,j+1,j+1)&=\tfrac16(q_1+4q_2+q_3).
+F_j(j,j,j)&=\tfrac16(q_0+4q_1+q_2),\\
+F_j(j,j,j+1)&=\tfrac13(2q_1+q_2),\\
+F_j(j,j+1,j+1)&=\tfrac13(q_1+2q_2),\\
+F_j(j+1,j+1,j+1)&=\tfrac16(q_1+4q_2+q_3).
 \end{aligned}
 $$
 For example, $F_j(j,j,j+1)$ is the value at $\frac13$ of the affine map $[0,1]\to\mathbb{R}^d$ from $F_j(j-1,j,j+1)$ to $F_j(j+2,j,j+1)$, and $F_j(j,j,j)$ is the midpoint of $F_j(j-1,j,j)=\frac13(q_0+2q_1)$ and $F_j(j+1,j,j)$. In terms of $s=x-j$ this means
