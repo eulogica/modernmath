@@ -175,13 +175,15 @@ def registration_errors(latex_dir=LATEX, myst_dir=MYST):
 
 def stems(latex_dir=LATEX):
     """Every entry file, as a stem, in document order."""
-    latex_dir = Path(latex_dir)
+    return stems_of(lambda name: (Path(latex_dir) / name).read_text(encoding="utf-8"))
+
+
+def stems_of(read):
+    """The same, given what reads a file of latex/ by its name there, as from a commit that
+    is not checked out (tag_preflight.py)."""
     out = []
-    for name in INPUT.findall((latex_dir / MAIN).read_text(encoding="utf-8")):
-        if name.endswith("/part"):
-            out += INPUT.findall((latex_dir / "entries" / f"{name}.tex").read_text(encoding="utf-8"))
-        else:
-            out.append(name)
+    for name in INPUT.findall(read(MAIN)):
+        out += INPUT.findall(read(f"entries/{name}.tex")) if name.endswith("/part") else [name]
     return out
 
 
