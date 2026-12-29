@@ -180,17 +180,17 @@ So the assertion is the second spectral sequence of {prf:ref}`thm-convergence-of
 Let $\mathcal A$ and $\mathcal B$ be abelian categories, and consider the natural t-structures.
 
 1. An exact functor $\mathcal A\to\mathcal B$ induces a t-exact functor $\mathrm D(\mathcal A)\to\mathrm D(\mathcal B)$ by {prf:ref}`thm-exact-functors-and-derived-categories`.
-1. Suppose that $\mathcal A$ has enough injectives, and let $G\colon\mathcal A\to\mathcal B$ be a left exact functor. The right derived functor $\mathrm RG\colon\mathrm D^+(\mathcal A)\to\mathrm D(\mathcal B)$ is left t-exact, and ${}^{\mathrm p}(\mathrm RG)$ corresponds to $G$. The spectral sequence of {prf:ref}`cor-spectral-sequence-of-a-t-structure` for $K=H^0\,\mathrm RG$ is the spectral sequence $\mathrm R^pG(H^q(X))\Rightarrow\mathrm R^{p+q}G(X)$ of {prf:ref}`thm-spectral-sequence-of-a-derived-functor`.
+1. Suppose that $\mathcal A$ has enough injectives, and let $G\colon\mathcal A\to\mathcal B$ be a left exact functor. The right derived functor $\mathrm RG\colon\mathrm D^+(\mathcal A)\to\mathrm D(\mathcal B)$ is left t-exact, and ${}^{\mathrm p}(\mathrm RG)$ corresponds to $G$. Let $X$ be an object of $\mathrm D^{\ge a}(\mathcal A)$ and let $K=H^0\,\mathrm RG$. Then $\tau^{\le i}X=0$ for $i<a$, and $K^n(\tau^{\ge i}X)=0$ for $i>n$ because $\mathrm RG$ is left t-exact. So {prf:ref}`cor-spectral-sequence-of-a-t-structure` applies to $X$. Its spectral sequence is the spectral sequence $\mathrm R^pG(H^q(X))\Rightarrow\mathrm R^{p+q}G(X)$ of {prf:ref}`thm-spectral-sequence-of-a-derived-functor`.
 1. Let $\mathcal S$ be a Serre class in $\mathcal A$. By the long exact cohomology sequence the complexes whose cohomology objects belong to $\mathcal S$ form a triangulated subcategory $\mathrm D_{\mathcal S}(\mathcal A)$ of $\mathrm D(\mathcal A)$. It is stable under the truncations. So it has an induced t-structure, and its heart is equivalent to $\mathcal S$.
 
 :::
 
 % history
 
-Beilinson, Bernstein, and Deligne define t-exact functors, and they prove the statements on the functors between the hearts, on adjoint functors, and on induced t-structures (Sections 1.3.16 to 1.3.19 of {cite}`BeilinsonBernsteinDeligne1982`). The superscript $\mathrm p$ in the notation refers to the perverse t-structure.
+Beilinson, Bernstein, and Deligne define t-exact functors, and they prove the statements on the functors between the hearts, on adjoint functors, and on induced t-structures (Sections 1.3.16 to 1.3.19 of {cite}`BeilinsonBernsteinDeligne1982`). The superscript $\mathrm p$ in the notation refers to perverse sheaves (Section 2.1.7 of {cite}`BeilinsonBernsteinDeligne1982`).
 
-Verdier defines spectral objects in triangulated categories and in abelian categories, and constructs the spectral sequence of a spectral object (Chapter II, Section 4 of {cite}`Verdier1996`).
+Verdier defines spectral objects in triangulated categories and in abelian categories, and constructs the spectral sequence of a spectral object (Chapter II, Section 4 of {cite}`Verdier1996`). The same work applies this to the canonical truncations in a derived category (Chapter III, 4.3 and 4.4 of {cite}`Verdier1996`).
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises t-exact functors, induced t-structures, and the spectral object of the truncations in `Mathlib/CategoryTheory/Triangulated/TStructure/TExact.lean`, `Induced.lean`, and `SpectralObject.lean`. Spectral objects in triangulated categories are in `Mathlib/CategoryTheory/Triangulated/SpectralObject.lean`. The links do not cover the statements on the functors between the hearts, on adjoint functors, and on the spectral sequence.
+In Mathlib, Joël Riou formalises t-exact functors, induced t-structures, and the spectral object of the truncations in `Mathlib/CategoryTheory/Triangulated/TStructure/TExact.lean`, `Induced.lean`, and `SpectralObject.lean`. Spectral objects in triangulated categories are in `Mathlib/CategoryTheory/Triangulated/SpectralObject.lean`. The links do not cover the statements on the functors between the hearts, on adjoint functors, and on the spectral sequence, and the examples.

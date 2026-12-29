@@ -200,7 +200,7 @@ Let $X$ be an object of $\mathrm D(\mathcal A)$, and let $X'=\tau^{\le0}X$ be it
 
 Beilinson, Bernstein, and Deligne introduce t-structures in their work on perverse sheaves, in which the category of perverse sheaves is obtained from a t-structure on a derived category of sheaves (Section 1.3 of {cite}`BeilinsonBernsteinDeligne1982`). The definition, the truncation functors, and the results on their composites are from this work.
 
-Parra and Vitória describe the t-structure of a torsion theory (Section 5.1 of {cite}`ParraVitoria2019`), and they refer for its construction to the work of Happel, Reiten, and Smalø on tilting in abelian categories {cite:p}`HappelReitenSmalo1996`. They consider t-structures as a special case of torsion pairs in triangulated categories (Section 2.4 of {cite}`ParraVitoria2019`).
+Bondal and Van den Bergh state the t-structure of a torsion theory on the bounded derived category (Section 5.4 of {cite}`BondalVandenBergh2003`). Parra and Vitória describe the heart of this t-structure (Section 5.1 of {cite}`ParraVitoria2019`), and they refer for its construction to the work of Happel, Reiten, and Smalø on tilting in abelian categories {cite:p}`HappelReitenSmalo1996`. They consider t-structures as a special case of torsion pairs in triangulated categories (Section 2.4 of {cite}`ParraVitoria2019`).
 
 % formalisation-note
 

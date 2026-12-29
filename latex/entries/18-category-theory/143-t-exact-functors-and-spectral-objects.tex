@@ -72,7 +72,7 @@ and these bijections are natural.
 
 \begin{theorem}[Induced t-structures]\label{thm:induced-t-structures}
 \uses{def:t-structure, thm:triangulated-structure-of-a-subcategory, thm:truncation-functors, def:t-exact-functor, def:bounded-objects-of-a-t-structure}
-\origin{\cite[Section~1.3.19]{BeilinsonBernsteinDeligne1982}}
+\origin{\cite[Section~1.3.19]{BeilinsonBernsteinDeligne1982}, for (1)}
 Let $\mathcal S$ be a triangulated subcategory of a pretriangulated category $\mathcal C$ with a t-structure.
 \begin{enumerate}
 \item The pair $(\mathcal S\cap\mathcal C^{\le0},\mathcal S\cap\mathcal C^{\ge0})$ is a t-structure on $\mathcal S$ if and only if $\tau^{\le0}X\in\mathcal S$ for all $X\in\mathcal S$. It is called the \emph{induced t-structure}. In this case the truncation functors of $\mathcal C$ map $\mathcal S$ to itself, their restrictions are the truncation functors of $\mathcal S$, and the inclusion $\mathcal S\to\mathcal C$ is t-exact. If $\mathcal C$ is a triangulated category, then the heart of $\mathcal S$ is $\mathcal S\cap\mathcal C^\heartsuit$.
@@ -110,6 +110,7 @@ For $i=j=k$ the triangle shows that $X(i,i)=0$, because two successive identitie
 
 \begin{proposition}[Images of spectral objects]\label{prop:images-of-spectral-objects}
 \uses{def:spectral-object-in-a-triangulated-category, def:spectral-object, def:triangulated-functor, def:homological-functor, thm:long-exact-sequence-of-a-homological-functor}
+\origin{\cite[Chapter~II, 4.1.5]{Verdier1996}, for (2) and~(3)}
 Let $X$ be a spectral object in a pretriangulated category $\mathcal C$ indexed by $I$.
 \begin{enumerate}
 \item An order-preserving map $u\colon I'\to I$ gives a spectral object $X(u(i),u(j))$ indexed by $I'$.
@@ -125,6 +126,7 @@ Assertions (1) and (2) follow from the definitions. Assertion (3) follows from T
 
 \begin{theorem}[Spectral object of the truncations]\label{thm:spectral-object-of-truncations}
 \uses{def:spectral-object-in-a-triangulated-category, thm:composition-of-truncations, thm:truncation-functors}
+\origin{\cite[Chapter~III, 4.3.1 to~4.3.4]{Verdier1996}, for the natural t-structure}
 Let $\mathcal C$ be a triangulated category with a t-structure, and let $X$ be an object of $\mathcal C$. Let $I=\mathbb Z\cup\{-\infty,\infty\}$. For $i\le j$ in $I$ let
 \[
 X(i,j)=\tau^{\ge i}\tau^{\le j-1}X,
@@ -148,6 +150,7 @@ The first equality at the end holds by definition, and $X(n,n+1)=\tau^{\ge n}\ta
 
 \begin{corollary}[Spectral sequence of a t-structure]\label{cor:spectral-sequence-of-a-t-structure}
 \uses{thm:spectral-object-of-truncations, prop:images-of-spectral-objects, def:convergent-spectral-sequence, thm:convergence-of-the-spectral-sequence-of-a-spectral-object}
+\origin{\cite[Chapter~III, 4.4.5 and Proposition~4.4.6]{Verdier1996}, for the natural t-structure}
 Let $\mathcal C$ be a triangulated category with a t-structure, and let $K\colon\mathcal C\to\mathcal B$ be a homological functor to an abelian category. We write $K^n(X)=K(X[n])$. Let $X$ be an object of $\mathcal C$ such that for every $n$ there are integers $a$ and $b$ with $K^n(\tau^{\le i}X)=0$ for all $i\le a$ and $K^n(\tau^{\ge i}X)=0$ for all $i\ge b$. There is a convergent spectral sequence
 \[
 E_2^{p,q}=K^p(H^q(X))\Rightarrow K^{p+q}(X).
@@ -166,20 +169,21 @@ So the assertion is the second spectral sequence of Theorem~\ref{thm:convergence
 
 \begin{example}[t-exact functors]\label{ex:t-exact-functors}
 \uses{def:t-exact-functor, thm:t-exact-functors-and-hearts, thm:induced-t-structures, cor:spectral-sequence-of-a-t-structure, thm:exact-functors-and-derived-categories, thm:existence-of-right-derived-functors, def:higher-derived-functors, thm:spectral-sequence-of-a-derived-functor, def:serre-class, ex:t-structures, ex:hearts-of-t-structures, thm:derived-category-is-triangulated}
+\origin{\cite[Introduction, p.~13]{BeilinsonBernsteinDeligne1982}, for (3)}
 Let $\mathcal A$ and $\mathcal B$ be abelian categories, and consider the natural t-structures.
 \begin{enumerate}
 \item An exact functor $\mathcal A\to\mathcal B$ induces a t-exact functor $\mathrm D(\mathcal A)\to\mathrm D(\mathcal B)$ by Theorem~\ref{thm:exact-functors-and-derived-categories}.
-\item Suppose that $\mathcal A$ has enough injectives, and let $G\colon\mathcal A\to\mathcal B$ be a left exact functor. The right derived functor $\mathrm RG\colon\mathrm D^+(\mathcal A)\to\mathrm D(\mathcal B)$ is left t-exact, and ${}^{\mathrm p}(\mathrm RG)$ corresponds to $G$. The spectral sequence of Corollary~\ref{cor:spectral-sequence-of-a-t-structure} for $K=H^0\,\mathrm RG$ is the spectral sequence $\mathrm R^pG(H^q(X))\Rightarrow\mathrm R^{p+q}G(X)$ of Theorem~\ref{thm:spectral-sequence-of-a-derived-functor}.
+\item Suppose that $\mathcal A$ has enough injectives, and let $G\colon\mathcal A\to\mathcal B$ be a left exact functor. The right derived functor $\mathrm RG\colon\mathrm D^+(\mathcal A)\to\mathrm D(\mathcal B)$ is left t-exact, and ${}^{\mathrm p}(\mathrm RG)$ corresponds to $G$. Let $X$ be an object of $\mathrm D^{\ge a}(\mathcal A)$ and let $K=H^0\,\mathrm RG$. Then $\tau^{\le i}X=0$ for $i<a$, and $K^n(\tau^{\ge i}X)=0$ for $i>n$ because $\mathrm RG$ is left t-exact. So Corollary~\ref{cor:spectral-sequence-of-a-t-structure} applies to $X$. Its spectral sequence is the spectral sequence $\mathrm R^pG(H^q(X))\Rightarrow\mathrm R^{p+q}G(X)$ of Theorem~\ref{thm:spectral-sequence-of-a-derived-functor}.
 \item Let $\mathcal S$ be a Serre class in $\mathcal A$. By the long exact cohomology sequence the complexes whose cohomology objects belong to $\mathcal S$ form a triangulated subcategory $\mathrm D_{\mathcal S}(\mathcal A)$ of $\mathrm D(\mathcal A)$. It is stable under the truncations. So it has an induced t-structure, and its heart is equivalent to $\mathcal S$.
 \end{enumerate}
 \end{example}
 
 \history
 
-Beilinson, Bernstein, and Deligne define t-exact functors, and they prove the statements on the functors between the hearts, on adjoint functors, and on induced t-structures \cite[Sections~1.3.16 to~1.3.19]{BeilinsonBernsteinDeligne1982}. The superscript $\mathrm p$ in the notation refers to the perverse t-structure.
+Beilinson, Bernstein, and Deligne define t-exact functors, and they prove the statements on the functors between the hearts, on adjoint functors, and on induced t-structures \cite[Sections~1.3.16 to~1.3.19]{BeilinsonBernsteinDeligne1982}. The superscript $\mathrm p$ in the notation refers to perverse sheaves \cite[Section~2.1.7]{BeilinsonBernsteinDeligne1982}.
 
-Verdier defines spectral objects in triangulated categories and in abelian categories, and constructs the spectral sequence of a spectral object \cite[Chapter~II, Section~4]{Verdier1996}.
+Verdier defines spectral objects in triangulated categories and in abelian categories, and constructs the spectral sequence of a spectral object \cite[Chapter~II, Section~4]{Verdier1996}. The same work applies this to the canonical truncations in a derived category \cite[Chapter~III, 4.3 and~4.4]{Verdier1996}.
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises t-exact functors, induced t-structures, and the spectral object of the truncations in \nolinkurl{Mathlib/CategoryTheory/Triangulated/TStructure/TExact.lean}, \nolinkurl{Induced.lean}, and \nolinkurl{SpectralObject.lean}. Spectral objects in triangulated categories are in \nolinkurl{Mathlib/CategoryTheory/Triangulated/SpectralObject.lean}. The links do not cover the statements on the functors between the hearts, on adjoint functors, and on the spectral sequence.
+In Mathlib, Joël Riou formalises t-exact functors, induced t-structures, and the spectral object of the truncations in \nolinkurl{Mathlib/CategoryTheory/Triangulated/TStructure/TExact.lean}, \nolinkurl{Induced.lean}, and \nolinkurl{SpectralObject.lean}. Spectral objects in triangulated categories are in \nolinkurl{Mathlib/CategoryTheory/Triangulated/SpectralObject.lean}. The links do not cover the statements on the functors between the hearts, on adjoint functors, and on the spectral sequence, and the examples.

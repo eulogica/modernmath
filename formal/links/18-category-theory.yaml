@@ -9048,8 +9048,8 @@ thm:orthogonality-for-t-structures:
     match: partial
     note: >-
       The first six declarations are (1), the next two are the first
-      sentence of (2), the next two are (3), and the last one is (4).
-      The second sentence of (2) is not stated.
+      sentence of (2), the next two are (3) for triangulated categories,
+      and the last one is (4). The second sentence of (2) is not stated.
     checked: 2026-12-29
 
 thm:composition-of-truncations:
@@ -9070,9 +9070,21 @@ def:bounded-objects-of-a-t-structure:
       Non-degenerate and bounded t-structures have no names.
     checked: 2026-12-29
 
+ex:t-structures:
+  - decl: [DerivedCategory.TStructure.t, DerivedCategory.isLE_iff, DerivedCategory.isGE_iff]
+    match: partial
+    note: >-
+      The t-structure in (1), with its description by the cohomology.
+      The other statements of (1) and part (2) are not linked.
+    checked: 2026-12-29
+
 def:admissible-arrow:
   - decl: CategoryTheory.Triangulated.AbelianSubcategory.admissibleMorphism
     match: definition
+    note: >-
+      Mathlib asks for the condition for all distinguished triangles on
+      the arrow. This is equivalent, because their third objects are
+      isomorphic.
     checked: 2026-12-29
 
 prop:kernels-of-admissible-arrows:
@@ -9106,10 +9118,12 @@ thm:induced-t-structures:
   - decl: [CategoryTheory.ObjectProperty.HasInducedTStructure, CategoryTheory.ObjectProperty.tStructure, CategoryTheory.ObjectProperty.HasInducedTStructure.mk', CategoryTheory.ObjectProperty.mem_of_hasInducedTStructure, CategoryTheory.Triangulated.TStructure.onPlus, CategoryTheory.Triangulated.TStructure.onMinus, CategoryTheory.Triangulated.TStructure.onBounded]
     match: partial
     note: >-
-      The first four declarations are the equivalence in (1), and the
-      last three are (3). Statement (2) is an instance without a name in
-      the same file. The truncation functors and the heart of the
-      subcategory are not there.
+      The first four declarations are the equivalence in (1), where the
+      subcategory is stable under all truncation functors, not only
+      under one. The last three are (3) for triangulated categories.
+      Statement (2) is an instance without a name in the same file. The
+      truncation functors and the heart of the subcategory are not
+      there.
     checked: 2026-12-29
 
 def:spectral-object-in-a-triangulated-category:
