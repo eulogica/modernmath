@@ -1,3 +1,6 @@
+---
+description: "Spans in a category with pullbacks and profunctors between categories: the bicategories they form, their adjoints, and small categories as monads in the bicategory of spans."
+---
 (sec-spans-and-profunctors)=
 # Spans and profunctors
 
