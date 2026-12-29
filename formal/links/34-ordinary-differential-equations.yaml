@@ -261,8 +261,8 @@ thm:growth-bound-logarithmic-norm:
       The first is the bound of part (2) with the integral of the norm of the
       coefficient. The second is part (3), for a point of the spectrum of an
       element of a normed algebra over the same field; the non-real eigenvalues
-      of a real matrix are not covered. The bounds with the
-      logarithmic norm of the coefficient were not found.
+      of a real matrix are not covered. The bounds with the logarithmic norm of
+      the coefficient were not found.
     checked: 2026-12-29
 
 prop:nonnegative-solutions-metzler:
@@ -356,9 +356,9 @@ thm:maximal-solution-ode:
     match: partial
     note: >-
       The interval is open and contains the initial time, the function is a
-      solution on it with a graph in the domain, and every solution on an open interval about the initial
-      time is a restriction. The last claim of the page, on another initial
-      point of the same solution, is not stated.
+      solution on it with a graph in the domain, and every solution on an open
+      interval about the initial time is a restriction. The last claim of the
+      page, on another initial point of the same solution, is not stated.
     checked: 2026-12-29
 
 thm:solutions-leave-compact-sets:
@@ -748,11 +748,12 @@ thm:stability-by-linearisation:
       For a field of class Cⁿ, n ≥ 1, near an equilibrium whose linear part has an
       exponential dichotomy with a projection P. The first: the initial values
       whose solutions stay near the equilibrium form a graph over the range of P,
-      and these solutions tend to the equilibrium; for P = 1 this is the
-      asymptotic stability in (1). The second is the exponential estimate for the
-      bounded solutions of y′ = Ay + N(y), where N has a small Lipschitz constant
-      on the whole space. The third is the graph of the solutions that tend to the
-      equilibrium as t → −∞; for P ≠ 1 it gives (2) if no eigenvalue is on the
-      imaginary axis. The converse in (1), and (2) with eigenvalues on the
-      imaginary axis, were not found.
+      and these solutions tend to the equilibrium. For P = 1 the graph is a ball,
+      so all solutions that start near the equilibrium stay in one ball and tend
+      to the equilibrium, which is a part of (1). The second is the exponential
+      estimate for the bounded solutions of y′ = Ay + N(y), where N has a small
+      Lipschitz constant on the whole space. The third is the graph of the
+      solutions that tend to the equilibrium as t → −∞; for P ≠ 1 it gives (2) if
+      no eigenvalue is on the imaginary axis. The converse in (1), and (2) with
+      eigenvalues on the imaginary axis, were not found.
     checked: 2026-12-29

@@ -612,10 +612,10 @@ arXiv, and Teschl's book in the preliminary version that its author has posted.
 % formalisation-note
 
 The estimate for approximate solutions is formalised in Mathlib by Yury Kudryashov, in the file `Analysis/ODE/Gronwall.lean`. The other
-linked results are in Tau Ceti, by the Tau Ceti contributors. They are of two kinds. The first are for equations on a whole Banach space
-with one Lipschitz constant, whose solutions exist for all times: the flow is in `Dynamics/Flow/OfLipschitz.lean`, the derivatives with
-respect to the initial values are in the folder `Analysis/ODE`, and Liouville's formula is in `Dynamics/Flow/Volume.lean`. The second are
-for the maximal integral curves of a continuously differentiable vector field on a manifold, for example on an open subset of a Banach
+linked results are in Tau Ceti, by the Tau Ceti contributors. Most of them are of two kinds. The first are for equations on a whole Banach
+space with one Lipschitz constant, whose solutions exist for all times: the flow is in `Dynamics/Flow/OfLipschitz.lean`, the derivatives
+with respect to the initial values are in the folder `Analysis/ODE`, and Liouville's formula is in `Dynamics/Flow/Volume.lean`. The second
+are for the maximal integral curves of a continuously differentiable vector field on a manifold, for example on an open subset of a Banach
 space: the domain of the flow and its differentiability are in `Geometry/Manifold/IntegralCurve/Flow.lean`, and the functions that are
 constant along the curves are in `Geometry/Manifold/IntegralCurve/Monotone.lean`. The straightening theorem is formalised for spaces of
 finite dimension. No formal version of the Alekseev–Gröbner formula was found.
