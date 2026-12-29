@@ -85,4 +85,7 @@ def update(site, paths, changed=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("site", type=Path)
-    update(parser.parse_args().site, hub_paths(Tree()), changes())
+    site = parser.parse_args().site
+    guide = {"/" + page.parent.relative_to(site).as_posix() + "/"
+             for page in (site / "bologna").rglob("index.html")}
+    update(site, set(hub_paths(Tree())) | guide, changes())
