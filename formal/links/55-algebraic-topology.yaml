@@ -2398,8 +2398,8 @@ thm:simplicial-approximation:
     match: partial
     note: >-
       The last sentence of part (2), for two arbitrary continuous maps into |L| whose values at every point
-      belong to a common closed simplex. With the item before this gives part (2). Part (1) is not among the
-      declarations linked here.
+      belong to a common closed simplex. Together with the previous item, this gives part (2). Part (1) is not
+      among the declarations linked here.
     checked: 2026-12-29
 
 thm:lefschetz-fixed-point-theorem:
@@ -2497,7 +2497,7 @@ prop:cap-product-rules:
     match: partial
     note: >-
       The formula for the boundary in part (1), and the equations in parts (2), (3), and (4) for chains and
-      cochains. With the item before this gives parts (1) to (4).
+      cochains. Together with the previous item, this gives parts (1) to (4).
     checked: 2026-12-29
   - decl: [TopPair.singularCap, TopPair.absoluteSingularCap, TopPair.absoluteSingularCap_comp_singularHomologyδ]
     source: tauceti
