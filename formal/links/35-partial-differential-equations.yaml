@@ -1584,11 +1584,11 @@ ex:heat-equation-interval:
     checked: 2026-12-29
 
 def:periodic-heat-kernel:
-  - decl: [HurwitzZeta.cosKernel, HurwitzZeta.hasSum_int_cosKernel]
+  - decl: [HurwitzZeta.cosKernel, HurwitzZeta.hasSum_int_cosKernel, HurwitzZeta.hasSum_nat_cosKernel₀]
     match: definition
     note: >-
       The number G_t(x) is the value of cosKernel at the class of x/(2π) and at
-      t/π.
+      t/π. The last declaration is the second form of the series, with cosines.
     checked: 2026-12-29
 
 thm:periodic-heat-kernel:
@@ -1596,19 +1596,35 @@ thm:periodic-heat-kernel:
     match: partial
     note: >-
       Item (2), where the sum of the translates is √(π/t) times evenKernel at
-      x/(2π) and π/t, and the symmetry in item (3). The heat equation, the
-      other claims of item (3), and items (4) and (5) are not stated.
+      x/(2π) and π/t, and the symmetry in item (3).
     checked: 2026-12-29
-
-thm:heat-equation-circle:
-  - decl: [TauCeti.contDiff_heatKernel_convolution, TauCeti.hasDerivAt_heatKernel_convolution, TauCeti.tendstoUniformly_heatKernel_convolution]
+  - decl: [TauCeti.hasDerivAt_jacobiTheta₂_snd, TauCeti.Probability.hasSum_wrappedNormalPDFReal_coe, TauCeti.Probability.wrappedNormalPDFReal_coe, TauCeti.Probability.wrappedNormalPDFReal_pos, TauCeti.Probability.integral_wrappedNormalPDFReal, TauCeti.Probability.wrappedNormalMeasure_conv_wrappedNormalMeasure]
     source: tauceti
     match: partial
     note: >-
-      For bounded f, the last expression for u is infinitely differentiable in
-      x and satisfies the heat equation. For continuous f, the uniform
-      convergence in item (2). These are statements on the heat kernel of the
-      line, and f need not be periodic.
+      The first one is the heat equation in item (1), for the theta function
+      with G_t(x) = θ(x/(2π), it/π). The others are for the density of the
+      wrapped normal distribution with the variance 2t, which is G_t: its
+      Fourier series, the first formula in item (2), and in item (3) that the
+      kernel is positive and has the integral 1. The formula for G_s * G_t is
+      stated for the measures with these densities. Items (4) and (5) were not
+      found.
+    checked: 2026-12-29
+
+thm:heat-equation-circle:
+  - decl: [TauCeti.contDiff_heatKernel_convolution, TauCeti.hasDerivAt_heatKernel_convolution, TauCeti.heatCauchyPotentialBCF_add, TauCeti.tendstoUniformly_heatKernel_convolution, TauCeti.tendsto_heatKernel_convolution, TauCeti.PDE.eq_of_deriv_sub_iteratedDeriv_two_eq_of_abs_sub_le_mul_exp]
+    source: tauceti
+    match: partial
+    note: >-
+      These are statements on the heat kernel of the line, and f need not be
+      periodic. For bounded f, the last expression for u is infinitely
+      differentiable in x and satisfies the heat equation, and u(x, t) tends to
+      f(y) as (x, t) tends to (y, 0), if f is continuous at y. For continuous
+      f, the semigroup property in item (1) and the uniform convergence in item
+      (2). The last declaration contains the uniqueness for real-valued
+      solutions that are continuous up to the time t = 0. Item (3), the limits
+      almost everywhere and at jumps in item (4), and item (5) for integrable f
+      were not found.
     checked: 2026-12-29
   - decl: [TauCeti.UnitAddTorus.heatSemigroup, TauCeti.UnitAddTorus.heatSemigroup_apply]
     source: tauceti
@@ -1618,13 +1634,44 @@ thm:heat-equation-circle:
       dimension by exp(-4π²t|n|²), as an operator on families of coefficients.
     checked: 2026-12-29
 
+prop:heat-circle-positivity:
+  - decl: [TauCeti.norm_heatKernel_convolution_le, TauCeti.Manifold.heat_supersolution_positive_at_later_time]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one gives |u| ≤ M if |f| ≤ M almost everywhere, for the heat
+      kernel of a Euclidean space, and so the first claim of item (1) after a
+      constant is subtracted. The second one is the positivity of a nonnegative
+      solution at all points at a time t, if it is positive at one point at an
+      earlier time, on a connected manifold with Riemannian metrics that may
+      depend on t. The line with the flat metric is a case. The statements for
+      initial values that are only integrable were not found.
+    checked: 2026-12-29
+
 thm:heat-equation-interval-reflection:
+  - decl: [TauCeti.eqOn_of_deriv_sub_laplacian_eq_of_eqOn_parabolicBoundary]
+    source: tauceti
+    match: partial
+    note: >-
+      The uniqueness in item (1), for real-valued functions and a compact set K
+      in a Euclidean space, here K = [0, ℓ]. The existence of the classical
+      solution, its two formulas, and item (2) were not found.
+    checked: 2026-12-29
   - decl: [TauCeti.PDE.inner_sineHilbertBasis_eq_exp_mul_of_hasWeakLineDerivOn_gelfandDual]
     source: tauceti
     match: related
     note: >-
       For weak solutions on an interval (a, b) with the boundary values 0 and
       square integrable initial values, the coefficients for the sine functions
-      are multiplied by exp(-λₖt), as in the series in item (1). Classical
-      solutions and the reflection were not found.
+      are multiplied by exp(-λₖt), as in the series in item (1).
+    checked: 2026-12-29
+
+cor:heat-interval-constant-boundary-values:
+  - decl: [TauCeti.eqOn_of_deriv_sub_laplacian_eq_of_eqOn_parabolicBoundary]
+    source: tauceti
+    match: partial
+    note: >-
+      The uniqueness, for real-valued functions with arbitrary boundary values
+      and a compact set K in a Euclidean space, here K = [0, ℓ]. The existence
+      and the limit as t tends to ∞ were not found.
     checked: 2026-12-29

@@ -58831,6 +58831,14 @@
    "start": 226,
    "kind": "lemma"
   },
+  "HurwitzZeta.hasSum_nat_cosKernel₀": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaEven",
+   "line": 205,
+   "end": 218,
+   "start": 205,
+   "kind": "lemma"
+  },
   "HurwitzZeta.oddKernel_functional_equation": {
    "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
    "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaOdd",
@@ -90165,6 +90173,14 @@
    "start": 596,
    "kind": "theorem"
   },
+  "MeasureTheory.eNorm_convolution_le": {
+   "file": "Mathlib/Analysis/Convolution.lean",
+   "module": "Mathlib.Analysis.Convolution",
+   "line": 557,
+   "end": 562,
+   "start": 555,
+   "kind": "theorem"
+  },
   "MeasureTheory.eNorm_le_eLpNorm_count": {
    "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Count.lean",
    "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Count",
@@ -107549,14 +107565,6 @@
    "start": 102,
    "kind": "theorem"
   },
-  "Orthonormal.sum_inner_products_le": {
-   "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
-   "module": "Mathlib.Analysis.InnerProductSpace.Orthonormal",
-   "line": 441,
-   "end": 457,
-   "start": 440,
-   "kind": "theorem"
-  },
   "Orthonormal.tmul": {
    "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
@@ -110970,6 +110978,22 @@
    "start": 280,
    "kind": "theorem"
   },
+  "Polynomial.hermite": {
+   "file": "Mathlib/RingTheory/Polynomial/Hermite/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Hermite.Basic",
+   "line": 47,
+   "end": 49,
+   "start": 46,
+   "kind": "def"
+  },
+  "Polynomial.hermite_eq_deriv_gaussian": {
+   "file": "Mathlib/RingTheory/Polynomial/Hermite/Gaussian.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Hermite.Gaussian",
+   "line": 59,
+   "end": 64,
+   "start": 59,
+   "kind": "theorem"
+  },
   "Polynomial.irreducible_iff_dvd_X_pow_card_pow_sub_X_and_isCoprime'": {
    "file": "Mathlib/FieldTheory/Finite/Extension.lean",
    "module": "Mathlib.FieldTheory.Finite.Extension",
@@ -111008,6 +111032,14 @@
      "Hilbert's basis theorem"
     ]
    ]
+  },
+  "Polynomial.leadingCoeff_hermite": {
+   "file": "Mathlib/RingTheory/Polynomial/Hermite/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Hermite.Basic",
+   "line": 112,
+   "end": 113,
+   "start": 111,
+   "kind": "theorem"
   },
   "Polynomial.natSepDegree_eq_of_splits": {
    "file": "Mathlib/FieldTheory/SeparableDegree.lean",
@@ -151044,6 +151076,14 @@
    "start": 96,
    "kind": "theorem"
   },
+  "contDiff_tsum": {
+   "file": "Mathlib/Analysis/Calculus/SmoothSeries.lean",
+   "module": "Mathlib.Analysis.Calculus.SmoothSeries",
+   "line": 225,
+   "end": 246,
+   "start": 222,
+   "kind": "theorem"
+  },
   "contMDiffAt_iff_of_mem_maximalAtlas": {
    "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
    "module": "Mathlib.Geometry.Manifold.ContMDiff.Defs",
@@ -154767,6 +154807,14 @@
      "Four functions theorem"
     ]
    ]
+  },
+  "fourierCoeff_bernoulli_eq": {
+   "file": "Mathlib/NumberTheory/ZetaValues.lean",
+   "module": "Mathlib.NumberTheory.ZetaValues",
+   "line": 282,
+   "end": 288,
+   "start": 282,
+   "kind": "theorem"
   },
   "fourier_gaussian_innerProductSpace": {
    "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/FourierTransform.lean",
@@ -159897,6 +159945,14 @@
    "end": 807,
    "start": 804,
    "kind": "def"
+  },
+  "iteratedFDeriv_tsum": {
+   "file": "Mathlib/Analysis/Calculus/SmoothSeries.lean",
+   "module": "Mathlib.Analysis.Calculus.SmoothSeries",
+   "line": 189,
+   "end": 211,
+   "start": 187,
+   "kind": "theorem"
   },
   "jacobiSum": {
    "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",

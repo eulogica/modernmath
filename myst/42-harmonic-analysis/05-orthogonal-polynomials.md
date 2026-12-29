@@ -297,9 +297,9 @@ This is $0$ if the degree of $q$ is less than $n$. For $q=L_n$ the derivative is
 % history
 
 The Legendre polynomials are older than the general theory. According to Whittaker and Watson,
-Legendre introduced them in 1785 and found their orthogonality in papers of 1784 and 1789, and the
-formula with the $n$-th derivative is in a work of Rodrigues published between 1814 and 1816. They
-add that the recurrence with three terms is contained in substance in a memoir of Lagrange on
+Legendre introduced them in 1784, in a memoir published in 1785, and gave their orthogonality in
+1784 and 1789, and the formula with the $n$-th derivative is in a work of Rodrigues published
+between 1814 and 1816. They add that the recurrence with three terms is contained in substance in a memoir of Lagrange on
 probability from the years 1770 to 1773 (Sections 15.1, 15.11, 15.14, and 15.21 of
 {cite}`WhittakerWatson1920`). Damanik, Pushnitski, and Simon write that the theory of orthogonal
 polynomials on the real line was developed in the nineteenth century (p. 2 of
@@ -307,9 +307,11 @@ polynomials on the real line was developed in the nineteenth century (p. 2 of
 
 Existence, the recurrence, and the zeros are treated for weights on an interval by Powell
 (Sections 11.4 and 12.1 of {cite}`Powell1981`) and by Atkinson (Section 4.4 of
-{cite}`Atkinson1989`). Powell derives the formulae with $n$-th derivatives for the polynomials of
-Legendre, Laguerre, and Hermite from one characterisation of the orthogonal polynomials (Section
-12.3 of {cite}`Powell1981`). Pastur and Shcherbina use the Christoffel–Darboux formula for the
+{cite}`Atkinson1989`). Koornwinder's survey treats the general theory and the classical polynomials
+together, and it names the Legendre and Hermite polynomials as examples for even weights (Section
+3.1 of {cite}`Koornwinder2013`). Powell derives the formulae with $n$-th derivatives for the
+polynomials of Legendre, Laguerre, and Hermite from one characterisation of the orthogonal
+polynomials (Section 12.3 of {cite}`Powell1981`). Pastur and Shcherbina use the Christoffel–Darboux formula for the
 eigenvalues of random matrices (Section 4.2 of {cite}`PasturShcherbina2011`). Damanik, Pushnitski,
 and Simon prove it for measures whose values are matrices, and they obtain the interlacing of the
 zeros from the minimax principle for the eigenvalues of the Jacobi matrix (Sections 2.6 and 2.9 of
@@ -323,4 +325,4 @@ Stone–Weierstrass theorem (Chapter IV, Problem 21 of {cite}`ReedSimon1980`).
 
 % formalisation-note
 
-The general theory is formalised in Tau Ceti (by the Tau Ceti contributors) for polynomials with real coefficients, in the folder `TauCeti/Analysis/OrthogonalPolynomials`, with the same assumptions on the measure as here. The Christoffel–Darboux formula and the characteristic polynomial of a Jacobi matrix are in `TauCeti/RingTheory/Polynomial/ThreeTermRecurrence.lean`, for sequences that are given by a recurrence, and the completeness is in `TauCeti/Analysis/InnerProductSpace/PolynomialCompleteness.lean`. The classical polynomials are in the folders `Hermite`, `Laguerre`, `Jacobi`, and `Legendre` of `TauCeti/Analysis/SpecialFunctions` and in the folders of `TauCeti/RingTheory/Polynomial`. The orthogonality of the Chebyshev polynomials is in Mathlib, in `Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Orthogonality.lean` (by Yuval Filmus). The extremal property, the case of an even weight, and the theorems on the zeros were not found in Mathlib or Tau Ceti at the commits linked here.
+The general theory is formalised in Tau Ceti (by the Tau Ceti contributors) for polynomials with real coefficients, in the folder `TauCeti/Analysis/OrthogonalPolynomials`, with the same assumptions on the measure as here. The Christoffel–Darboux formula and the characteristic polynomial of a Jacobi matrix are in `TauCeti/RingTheory/Polynomial/ThreeTermRecurrence.lean`, for sequences that are given by a recurrence, and the completeness is in `TauCeti/Analysis/InnerProductSpace/PolynomialCompleteness.lean`. The classical polynomials are in the folders `Hermite`, `Laguerre`, `Jacobi`, and `Legendre` of `TauCeti/Analysis/SpecialFunctions` and in the folders of `TauCeti/RingTheory/Polynomial`. The orthogonality and the zeros of the Chebyshev polynomials are in Mathlib, in `Orthogonality.lean` and `RootsExtrema.lean` of the folder `Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev` (by Yuval Filmus). The extremal property is there for subspaces of an arbitrary inner product space, in `Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean` (by Zhouhang Zhou, Frédéric Dupuis, and Heather Macbeth). The case of an even weight and the general theorems on the zeros were not found in Mathlib or Tau Ceti at the commits linked here.

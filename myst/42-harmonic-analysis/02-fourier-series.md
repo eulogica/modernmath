@@ -193,7 +193,7 @@ and by $\sin nx=\frac1{2i}(e_n-e_{-n})$ and the orthogonality of the functions $
 
 1. If $f\in L^1(\mathbb{T})$ and $\hat f(n)=0$ for all $n$, then $f=0$ almost everywhere. So two functions in $L^1(\mathbb{T})$ with the same Fourier coefficients are equal almost everywhere.
 1. Let $(c_n)_{n\in\mathbb{Z}}$ be complex numbers with $\sum_n|c_n|<\infty$. Then the series $g(x)=\sum_{n\in\mathbb{Z}}c_ne^{inx}$ converges uniformly, its sum $g$ is a continuous periodic function, and $\hat g(n)=c_n$ for all $n$.
-1. If $f\in L^1(\mathbb{T})$ and $\sum_n|\hat f(n)|<\infty$, then $f$ is equal almost everywhere to the continuous function $\sum_{n\in\mathbb{Z}}\hat f(n)e^{inx}$. If $f$ is continuous, then $S_Nf\to f$ uniformly.
+1. If $f\in L^1(\mathbb{T})$ and $\sum_n|\hat f(n)|<\infty$, then $f$ is equal almost everywhere to the continuous function $\sum_{n\in\mathbb{Z}}\hat f(n)e^{inx}$. If $f$ is also continuous, then $S_Nf\to f$ uniformly.
 
 :::
 
@@ -365,18 +365,23 @@ So $\bigl(\frac\pi\ell\bigr)^2$ is the least eigenvalue of $-\frac{d^2}{dx^2}$ o
 
 Trigonometric series came up in questions of physics, in the theory of oscillations and in that of
 the conduction of heat. Fourier's book on heat, the *Théorie analytique de la chaleur*, was
-published in 1822 (p. 173 of {cite}`Rudin1976`). Grafakos adds that Fourier had announced his
-results in 1811, and that the systematic theory of these series began with Dirichlet (Historical
-Notes to Chapter 3, pp. 239–240 of {cite}`Grafakos2014Classical`). Euler had found the value
-$\frac{\pi^2}6$ of the sum $\sum n^{-2}$ by other means before the work of Fourier (p. 74 of
-{cite}`Knapp2016c`).
+published in 1822 (the text after Definition 8.9 of {cite}`Rudin1976`). Grafakos adds that Fourier
+had announced his results in 1811, and that the systematic theory of these series began with
+Dirichlet (Historical Notes to Chapter 3, pp. 239–240 of {cite}`Grafakos2014Classical`). Euler had
+found the value $\frac{\pi^2}6$ of the sum $\sum n^{-2}$ by other means before the work of Fourier
+(p. 74 of {cite}`Knapp2016c`). A paper of Weierstrass from 1885 has the theorem that continuous
+periodic functions are approximated uniformly by finite Fourier series (Theorem (D), p. 801 of
+{cite}`Weierstrass1885`).
 
 By the same notes of Grafakos, Riemann proved in his memoir on trigonometric series that the
 coefficients tend to $0$, and Lebesgue extended this to the functions that are integrable in his
 sense. The theory was then rebuilt on Lebesgue's integral, mainly by de la Vallée-Poussin and
-Fatou. Knapp calls the theorem of Riesz and Fischer an early triumph of this integral: with
-Riemann's integral it is difficult to say which square summable families are the coefficients of a
-function (p. 78 of {cite}`Knapp2016c`). The theorem was published by Riesz and by Fischer in 1907
+Fatou. In his article of 1906 Fatou deduced Parseval's formula for all functions with an
+integrable square from the limits of the Poisson integral at the points of the circle
+{cite:p}`Fatou1906`. Knapp calls the theorem of Riesz and Fischer an early triumph of this
+integral: with Riemann's integral it is difficult to say which square summable families are the
+coefficients of a function (p. 78 of {cite}`Knapp2016c`). The theorem was published by Riesz and by
+Fischer in 1907
 {cite:p}`Riesz1907Orthogonal,Fischer1907`. Detailed accounts of the theory for integrable
 functions, with most of the results on this page, are Section 282 of Fremlin's treatise
 {cite:p}`Fremlin2003` and Section 7 of Chapter VI of Knapp's book.
@@ -384,10 +389,14 @@ functions, with most of the results on this page, are Section 282 of Fremlin's t
 Grafakos attributes the theorem on absolutely convergent series of Hölder continuous functions to
 Bernstein. He proves it, for functions of several variables too, by the mean squares of
 differences of translates and by blocks of frequencies between two powers of $2$ (Theorem 3.3.16,
-pp. 201–202 of {cite}`Grafakos2014Classical`). The proof given here has the same plan. For the
-inequality between the mean squares of a function and of its derivative Brezis uses the name
+pp. 201–202 of {cite}`Grafakos2014Classical`). The proof given here has the same plan. He also
+proves the inequality between the mean squares of a function and of its derivative, by Parseval's
+identity and with the case of equality, and he derives the isoperimetric inequality for plane
+curves from it (Section 4.4.1, pp. 293–294 of {cite}`Grafakos2014Classical`). Brezis uses the name
 Poincaré–Wirtinger inequality, and he asks for the best constant on an interval in a problem
-(Problem 47, pp. 511–513 of {cite}`Brezis2011`).
+(Problem 47, pp. 511–513 of {cite}`Brezis2011`). The sine functions on the interval $(0,\pi)$
+occur in Han's book as the eigenfunctions of the second derivative for the boundary values $0$, in
+the solution of the heat equation by separation of variables (pp. 75–76 of {cite}`Han2011`).
 
 % formalisation-note
 

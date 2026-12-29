@@ -64,6 +64,7 @@ Let $\sup_X|\sigma_n-s|\le\varepsilon$ for $n\ge m$. The terms with $n\ge m$ con
 
 \begin{example}[Divergent series with a sum]\label{ex:summable-divergent-series}
 \uses{def:cesaro-abel-means}
+\origin{\cite[Sections~1.1 to~1.3, pp.~1--9]{Hardy1949} (the values of the sums); \cite[Section~5.2, p.~94]{Hardy1949} (the second series in item (1) is not Cesàro summable)}
 \begin{enumerate}
 \item The series $1-1+1-1+\cdots$ is Cesàro summable to $\frac12$. The series $1-2+3-4+\cdots$ is Abel summable to $\frac14$, but it is not Cesàro summable.
 \item For $x\notin2\pi\mathbb{Z}$ the series $\frac12+\sum_{n\ge1}\cos nx$ is Cesàro summable to $0$, and $\sum_{n\ge1}\sin nx$ is Cesàro summable to $\frac12\cot\frac x2$.
@@ -110,7 +111,7 @@ The last two terms tend to $0$ as $n\to\infty$, and uniformly on $X$ in the seco
 
 \begin{definition}[Fejér kernel and Fejér means]\label{def:fejer-kernel}
 \uses{def:dirichlet-kernel, def:fourier-series, def:cesaro-abel-means}
-\origin{\cite[Exercise~8.15]{Rudin1976}; \cite[282B(d) and~282D]{Fremlin2003}}
+\origin{\cite[Exercise~8.15]{Rudin1976}; \cite[282A(d) and~282D]{Fremlin2003}}
 For $N\ge0$ the \emph{Fejér kernel} is the trigonometric polynomial
 \[
 K_N(t)=\frac1{N+1}\sum_{n=0}^ND_n(t)=\sum_{|n|\le N}\Bigl(1-\frac{|n|}{N+1}\Bigr)e^{int}.
@@ -162,7 +163,7 @@ The right-hand side is $\sin^2\frac{(N+1)t}2$. The value at $0$ is $\frac1{N+1}\
 
 \begin{theorem}[Fejér's theorem]\label{thm:fejer-theorem}
 \uses{def:fejer-kernel, def:lebesgue-space, def:one-sided-limits}
-\origin{\cite[Theorem~6.48]{Knapp2016c}; \cite[Exercises~8.15 and~8.16]{Rudin1976} (items (1) and (3), for Riemann integrable functions); \cite[282G and~282I]{Fremlin2003} (items (1) and (3), and item (2) for $p=1$); \cite[Theorem~3.4.1 and Proposition~3.4.2, pp.~205--206]{Grafakos2014Classical} (item (3))}
+\origin{\cite[Theorem~6.48]{Knapp2016c} (item (2) for $p=1$ and $p=2$, and items (1) and (3) for bounded $f$); \cite[Exercises~8.15 and~8.16]{Rudin1976} (items (1) and (3), for Riemann integrable functions); \cite[282G and~282I]{Fremlin2003} (items (1) and (3), and item (2) for $p=1$); \cite[Theorem~3.4.1 and Proposition~3.4.2, pp.~205--206]{Grafakos2014Classical} (item (3))}
 \begin{enumerate}
 \item If $f\in C(\mathbb{T})$, then $\sigma_Nf\to f$ uniformly. If $f$ is also real-valued with $m\le f\le M$, then $m\le\sigma_Nf\le M$ for all $N$.
 \item If $1\le p<\infty$ and $f\in L^p(\mathbb{T})$, then $\|\sigma_Nf\|_p\le\|f\|_p$ and $\|\sigma_Nf-f\|_p\to0$.
@@ -237,7 +238,7 @@ The third term tends to $0$ as $N\to\infty$.
 
 \begin{proposition}[Poisson kernel of the disc]\label{prop:poisson-kernel-fourier-series}
 \uses{def:fourier-series, prop:convolution-periodic-functions}
-\origin{\cite[Exercise~3.1.7, p.~183]{Grafakos2014Classical} (item (1)); \cite[Chapter~I, Problem~27]{Knapp2016c} (items (1) and (2))}
+\origin{\cite[Exercise~3.1.7, p.~183]{Grafakos2014Classical} (item (1)); \cite[Chapter~I, Problem~28]{Knapp2016c} (item (1)); \cite[Chapter~I, Problem~27]{Knapp2016c} (item (2))}
 For $0\le r<1$ let $P_r(t)=\sum_{n\in\mathbb{Z}}r^{|n|}e^{int}$.
 \begin{enumerate}
 \item We have $P_r(t)=\dfrac{1-r^2}{1-2r\cos t+r^2}>0$ and $\frac1{2\pi}\int_{-\pi}^\pi P_r(t)\,dt=1$.
@@ -294,7 +295,7 @@ for almost every $x$. The series converges absolutely in $L^p(\mathbb{T})$, beca
 
 \history
 
-Hardy's book on divergent series is the source of the results on numerical series, and its notes tell their history. The papers of Frobenius from 1880 and of Hölder from 1882 used means of partial sums. Cesàro's paper of 1890 was mainly concerned with the multiplication of series \cite[Notes on Chapter~V, p.~118]{Hardy1949}. The theorem of Abel on the continuity of power series gave the method of the Abel means its name, and Tauber proved the converse for series with $na_n\to0$. Hardy proved the Tauberian theorem for Cesàro means under the condition that the numbers $na_n$ are bounded in 1910, and Landau proved the version with a bound on one side \cite[Notes on Chapter~VI, p.~145]{Hardy1949}. Hardy's book also has the deeper theorem for Abel means under the same condition \cite[Theorem~90, p.~154]{Hardy1949}.
+Hardy's book on divergent series is the source of the results on numerical series, and it tells their history. Frobenius used the means of the partial sums in 1880 and Hölder in 1882, but only implicitly. According to Hardy, it was Cesàro who stated them formally as a definition of the sum of a series in 1890, in a paper that was mainly concerned with the multiplication of series \cite[Section~1.3, p.~8, and the notes on Chapter~V, p.~118]{Hardy1949}. The method of the Abel means has its name from the theorem of Abel on the continuity of power series \cite[Section~1.3, p.~8]{Hardy1949}, and Tauber proved the converse for series with $na_n\to0$ \cite[Theorem~85, p.~149]{Hardy1949}. Hardy proved the Tauberian theorem for Cesàro means under the condition that the numbers $na_n$ are bounded in 1910, and Landau proved the version with a bound on one side \cite[Notes on Chapter~VI, p.~145]{Hardy1949}. Hardy's book also has the deeper theorem for Abel means under the same condition \cite[Theorem~90, p.~154]{Hardy1949}.
 
 The means of the partial sums of a Fourier series are named after Fejér. Fatou refers to a note of Fejér from December 1900 and to a longer article \cite[p.~338]{Fatou1906}. The convergence almost everywhere for integrable functions is due to Lebesgue, by the notes of Grafakos \cite[Historical Notes to Chapter~3, p.~239]{Grafakos2014Classical}. Proofs are in the treatise of Fremlin \cite[Section~282]{Fremlin2003} and in the books of Grafakos and Knapp \cite[Theorem~6.48]{Knapp2016c}. In Rudin's textbook Fejér's theorem is an exercise \cite[Exercises~8.15 and~8.16]{Rudin1976}.
 

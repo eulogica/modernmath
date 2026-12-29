@@ -244,20 +244,26 @@ So the solution does not overshoot the values $\pm1$, although every partial sum
 % history
 
 Fourier's work on the conduction of heat is the origin of the series that have his name. His book
-on the subject was published in 1822 (p. 173 of {cite}`Rudin1976`), and Grafakos writes that it
-was this work that led to the systematic study of trigonometric series (Historical Notes to
-Chapter 3, p. 239 of {cite}`Grafakos2014Classical`).
+on the subject was published in 1822 (the text after Definition 8.9 of {cite}`Rudin1976`), and
+Grafakos writes that it was this work that led to the systematic study of trigonometric series
+(Historical Notes to Chapter 3, p. 239 of {cite}`Grafakos2014Classical`).
 
 Grafakos treats the heat equation on the torus of any dimension for infinitely differentiable
 periodic data, with the heat kernel as a Fourier series and with uniqueness by the differential
 equation for each coefficient (Section 4.4.2 of {cite}`Grafakos2014Classical`). This is the method
-of the uniqueness proof given here. Han solves the problem on an interval by separation of
-variables for square integrable initial values, and for continuously differentiable ones up to the
-time $0$. He notes that the case of continuous initial values leads to the pointwise convergence
-of Fourier series, which he does not pursue (Section 3.3.2, pp. 75–81 of {cite}`Han2011`). On this
-page that case follows from the positivity of the kernel. The method of reflection appears in
-Han's book for the wave equation (Section 6.1, pp. 208 and 211 of {cite}`Han2011`).
+of the uniqueness proof given here. He obtains the kernel as a sum of translates by Poisson's
+summation formula, and concludes that the solution tends to the initial value (p. 297 of
+{cite}`Grafakos2014Classical`). The limit for large times and the formula $G_s*G_t=G_{s+t}$ are
+exercises in his book (Exercises 4.4.1 and 4.4.2, p. 298 of {cite}`Grafakos2014Classical`). Han
+solves the problem on an interval by separation of variables for square integrable initial values,
+and for continuously differentiable ones up to the time $0$. He notes that the case of continuous
+initial values leads to the pointwise convergence of Fourier series, which he does not pursue
+(Section 3.3.2, pp. 75–81 of {cite}`Han2011`). On this page that case follows from the positivity
+of the kernel. The method of reflection appears in Han's book for the wave equation (Section 6.1,
+pp. 208 and 211 of {cite}`Han2011`). The proofs of {prf:ref}`prop-heat-circle-positivity`,
+{prf:ref}`cor-heat-interval-constant-boundary-values`, and {prf:ref}`ex-heat-circle-square-wave`
+were written for this page, and no source was consulted for these statements.
 
 % formalisation-note
 
-The heat kernel of the circle is in Mathlib, up to a change of variables, as a kernel for the Hurwitz zeta function, with the formula of {prf:ref}`thm-periodic-heat-kernel`(2) as its functional equation, in `Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean` (by David Loeffler). Tau Ceti (by the Tau Ceti contributors) has the solutions on the line for bounded initial values in the folder `TauCeti/Analysis/PDE/HeatKernel`, and there the heat semigroup of a torus, as an operator on families of Fourier coefficients, in `Torus.lean`. Weak solutions on an interval are expanded in sine functions in `TauCeti/Analysis/PDE/Parabolic/SineSeries.lean`. The rate of convergence on the circle, uniqueness for integrable data, and classical solutions on an interval were not found in Mathlib or Tau Ceti at the commits linked here.
+The heat kernel of the circle is in Mathlib, up to a change of variables, as a kernel for the Hurwitz zeta function, with the formula of {prf:ref}`thm-periodic-heat-kernel`(2) as its functional equation, in `Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean` (by David Loeffler). Tau Ceti (by the Tau Ceti contributors) has the solutions on the line for bounded initial values in the folder `TauCeti/Analysis/PDE/HeatKernel`, and there the heat semigroup of a torus, as an operator on families of Fourier coefficients, in `Torus.lean`. It has the kernel of the circle as the density of the wrapped normal distribution, in `TauCeti/Probability/Distributions/WrappedNormal/Density.lean`, and the uniqueness of classical solutions on a compact set with given initial and boundary values, in `TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/Basic.lean`. Weak solutions on an interval are expanded in sine functions in `TauCeti/Analysis/PDE/Parabolic/SineSeries.lean`. The rate of convergence on the circle, uniqueness for integrable data, and the formulas for the classical solutions on an interval were not found in Mathlib or Tau Ceti at the commits linked here.

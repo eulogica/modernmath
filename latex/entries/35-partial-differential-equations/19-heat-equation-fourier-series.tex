@@ -26,6 +26,7 @@ G_t(x)=\sum_{n\in\mathbb{Z}}e^{-n^2t}\,e^{inx}=1+2\sum_{n=1}^\infty e^{-n^2t}\co
 
 \begin{theorem}[Properties of the heat kernel of the circle]\label{thm:periodic-heat-kernel}
 \uses{def:periodic-heat-kernel, def:heat-kernel, def:heat-equation-solution, prop:convolution-periodic-functions}
+\origin{\cite[the text after Proposition~4.4.3, p.~297]{Grafakos2014Classical} (item (2), and in item (3) that the kernel is nonnegative with the integral $1$); \cite[Exercise~4.4.2, p.~298]{Grafakos2014Classical} (the formula for $G_s*G_t$)}
 \begin{enumerate}
 \item The function $(x,t)\mapsto G_t(x)$ is infinitely differentiable on $\mathbb{R}\times(0,\infty)$, its series can be differentiated term by term any number of times, and it is a periodic solution of the heat equation.
 \item For $x\in\mathbb{R}$ and $t>0$ we have
@@ -62,8 +63,8 @@ and the right-hand side tends to $0$ as $t\to0$.
 \subsection{The initial value problem on the circle}
 
 \begin{theorem}[The heat equation on the circle]\label{thm:heat-equation-circle}
-\uses{def:periodic-heat-kernel, def:heat-equation-solution, def:heat-kernel, def:lebesgue-space, def:one-sided-limits}
-\origin{\cite[Proposition~4.4.3, p.~296]{Grafakos2014Classical} (for infinitely differentiable $f$)}
+\uses{def:periodic-heat-kernel, def:heat-equation-solution, def:heat-kernel, def:lebesgue-space, def:one-sided-limits, prop:convolution-periodic-functions}
+\origin{\cite[Proposition~4.4.3 and the text after it, pp.~296--297]{Grafakos2014Classical} (for infinitely differentiable $f$)}
 Let $f\in L^1(\mathbb{T})$. For $x\in\mathbb{R}$ and $t>0$ let
 \[
 u(x,t)=\sum_{n\in\mathbb{Z}}\hat f(n)\,e^{-n^2t}\,e^{inx}=(f*G_t)(x)=\int_{-\infty}^\infty h_t(x-y)\,f(y)\,dy.
@@ -130,6 +131,7 @@ So a local disturbance has an effect at once at all points of the circle. The ke
 
 \begin{proposition}[Decay for large times, and smoothing]\label{prop:heat-circle-decay}
 \uses{thm:heat-equation-circle}
+\origin{\cite[Exercise~4.4.1, p.~298]{Grafakos2014Classical} (in item (1) the mean value, and the limit as $t\to\infty$ without a rate)}
 Let $f\in L^1(\mathbb{T})$, let $u$ be the solution of Theorem~\ref{thm:heat-equation-circle}, let $m=\frac1{2\pi}\int_{-\pi}^\pi f\,dx$, and let $t>0$.
 \begin{enumerate}
 \item We have $\frac1{2\pi}\int_{-\pi}^\pi u(x,t)\,dx=m$ and $|u(x,t)-m|\le\dfrac{2e^{-t}}{1-e^{-3t}}\,\|f-m\|_1$ for all $x\in\mathbb{R}$.
@@ -246,10 +248,10 @@ So the solution does not overshoot the values $\pm1$, although every partial sum
 
 \history
 
-Fourier's work on the conduction of heat is the origin of the series that have his name. His book on the subject was published in 1822 \cite[p.~173]{Rudin1976}, and Grafakos writes that it was this work that led to the systematic study of trigonometric series \cite[Historical Notes to Chapter~3, p.~239]{Grafakos2014Classical}.
+Fourier's work on the conduction of heat is the origin of the series that have his name. His book on the subject was published in 1822 \cite[the text after Definition~8.9]{Rudin1976}, and Grafakos writes that it was this work that led to the systematic study of trigonometric series \cite[Historical Notes to Chapter~3, p.~239]{Grafakos2014Classical}.
 
-Grafakos treats the heat equation on the torus of any dimension for infinitely differentiable periodic data, with the heat kernel as a Fourier series and with uniqueness by the differential equation for each coefficient \cite[Section~4.4.2]{Grafakos2014Classical}. This is the method of the uniqueness proof given here. Han solves the problem on an interval by separation of variables for square integrable initial values, and for continuously differentiable ones up to the time $0$. He notes that the case of continuous initial values leads to the pointwise convergence of Fourier series, which he does not pursue \cite[Section~3.3.2, pp.~75--81]{Han2011}. On this page that case follows from the positivity of the kernel. The method of reflection appears in Han's book for the wave equation \cite[Section~6.1, pp.~208 and~211]{Han2011}.
+Grafakos treats the heat equation on the torus of any dimension for infinitely differentiable periodic data, with the heat kernel as a Fourier series and with uniqueness by the differential equation for each coefficient \cite[Section~4.4.2]{Grafakos2014Classical}. This is the method of the uniqueness proof given here. He obtains the kernel as a sum of translates by Poisson's summation formula, and concludes that the solution tends to the initial value \cite[p.~297]{Grafakos2014Classical}. The limit for large times and the formula $G_s*G_t=G_{s+t}$ are exercises in his book \cite[Exercises~4.4.1 and~4.4.2, p.~298]{Grafakos2014Classical}. Han solves the problem on an interval by separation of variables for square integrable initial values, and for continuously differentiable ones up to the time $0$. He notes that the case of continuous initial values leads to the pointwise convergence of Fourier series, which he does not pursue \cite[Section~3.3.2, pp.~75--81]{Han2011}. On this page that case follows from the positivity of the kernel. The method of reflection appears in Han's book for the wave equation \cite[Section~6.1, pp.~208 and~211]{Han2011}. The proofs of Proposition~\ref{prop:heat-circle-positivity}, Corollary~\ref{cor:heat-interval-constant-boundary-values}, and Example~\ref{ex:heat-circle-square-wave} were written for this page, and no source was consulted for these statements.
 
 % formalisation-note
 
-The heat kernel of the circle is in Mathlib, up to a change of variables, as a kernel for the Hurwitz zeta function, with the formula of Theorem~\ref{thm:periodic-heat-kernel}(2) as its functional equation, in \nolinkurl{Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean} (by David Loeffler). Tau Ceti (by the Tau Ceti contributors) has the solutions on the line for bounded initial values in the folder \nolinkurl{TauCeti/Analysis/PDE/HeatKernel}, and there the heat semigroup of a torus, as an operator on families of Fourier coefficients, in \nolinkurl{Torus.lean}. Weak solutions on an interval are expanded in sine functions in \nolinkurl{TauCeti/Analysis/PDE/Parabolic/SineSeries.lean}. The rate of convergence on the circle, uniqueness for integrable data, and classical solutions on an interval were not found in Mathlib or Tau Ceti at the commits linked here.
+The heat kernel of the circle is in Mathlib, up to a change of variables, as a kernel for the Hurwitz zeta function, with the formula of Theorem~\ref{thm:periodic-heat-kernel}(2) as its functional equation, in \nolinkurl{Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean} (by David Loeffler). Tau Ceti (by the Tau Ceti contributors) has the solutions on the line for bounded initial values in the folder \nolinkurl{TauCeti/Analysis/PDE/HeatKernel}, and there the heat semigroup of a torus, as an operator on families of Fourier coefficients, in \nolinkurl{Torus.lean}. It has the kernel of the circle as the density of the wrapped normal distribution, in \nolinkurl{TauCeti/Probability/Distributions/WrappedNormal/Density.lean}, and the uniqueness of classical solutions on a compact set with given initial and boundary values, in \nolinkurl{TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/Basic.lean}. Weak solutions on an interval are expanded in sine functions in \nolinkurl{TauCeti/Analysis/PDE/Parabolic/SineSeries.lean}. The rate of convergence on the circle, uniqueness for integrable data, and the formulas for the classical solutions on an interval were not found in Mathlib or Tau Ceti at the commits linked here.

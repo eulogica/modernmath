@@ -289,15 +289,17 @@ for almost every $x$. The series converges absolutely in $L^p(\mathbb{T})$, beca
 
 % history
 
-Hardy's book on divergent series is the source of the results on numerical series, and its notes
-tell their history. The papers of Frobenius from 1880 and of Hölder from 1882 used means of
-partial sums. Cesàro's paper of 1890 was mainly concerned with the multiplication of series (Notes
-on Chapter V, p. 118 of {cite}`Hardy1949`). The theorem of Abel on the continuity of power series
-gave the method of the Abel means its name, and Tauber proved the converse for series with
-$na_n\to0$. Hardy proved the Tauberian theorem for Cesàro means under the condition that the
-numbers $na_n$ are bounded in 1910, and Landau proved the version with a bound on one side (Notes
-on Chapter VI, p. 145 of {cite}`Hardy1949`). Hardy's book also has the deeper theorem for Abel
-means under the same condition (Theorem 90, p. 154 of {cite}`Hardy1949`).
+Hardy's book on divergent series is the source of the results on numerical series, and it tells
+their history. Frobenius used the means of the partial sums in 1880 and Hölder in 1882, but only
+implicitly. According to Hardy, it was Cesàro who stated them formally as a definition of the sum
+of a series in 1890, in a paper that was mainly concerned with the multiplication of series
+(Section 1.3, p. 8, and the notes on Chapter V, p. 118 of {cite}`Hardy1949`). The method of the
+Abel means has its name from the theorem of Abel on the continuity of power series (Section 1.3,
+p. 8 of {cite}`Hardy1949`), and Tauber proved the converse for series with $na_n\to0$ (Theorem 85,
+p. 149 of {cite}`Hardy1949`). Hardy proved the Tauberian theorem for Cesàro means under the
+condition that the numbers $na_n$ are bounded in 1910, and Landau proved the version with a bound
+on one side (Notes on Chapter VI, p. 145 of {cite}`Hardy1949`). Hardy's book also has the deeper
+theorem for Abel means under the same condition (Theorem 90, p. 154 of {cite}`Hardy1949`).
 
 The means of the partial sums of a Fourier series are named after Fejér. Fatou refers to a note of
 Fejér from December 1900 and to a longer article (p. 338 of {cite}`Fatou1906`). The convergence

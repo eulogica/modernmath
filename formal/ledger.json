@@ -96201,6 +96201,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HurwitzZeta.hasSum_nat_cosKernel₀",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+  "kind": "lemma",
+  "line": 205,
+  "labels": [
+   "def:periodic-heat-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HurwitzZeta.oddKernel_functional_equation",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
@@ -99351,7 +99364,8 @@
   "kind": "theorem",
   "line": 103,
   "labels": [
-   "cor:poisson-representation"
+   "cor:poisson-representation",
+   "thm:abel-means-fourier-series"
   ],
   "sha256": null,
   "group": 2,
@@ -138418,6 +138432,7 @@
   "line": 54,
   "labels": [
    "prop:bochner-mollification",
+   "prop:convolution-periodic-functions",
    "thm:continuity-of-composition-lebesgue"
   ],
   "sha256": null,
@@ -146737,6 +146752,19 @@
   "labels": [
    "thm:hoelder-inequality-integrals",
    "thm:lp-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.eNorm_convolution_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convolution.lean",
+  "kind": "theorem",
+  "line": 557,
+  "labels": [
+   "prop:convolution-periodic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -174632,19 +174660,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Orthonormal.sum_inner_products_le",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
-  "kind": "theorem",
-  "line": 441,
-  "labels": [
-   "prop:best-approximation-partial-sums"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "Orthonormal.tmul",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
@@ -174665,6 +174680,7 @@
   "kind": "theorem",
   "line": 460,
   "labels": [
+   "prop:best-approximation-partial-sums",
    "thm:orthonormal-sets"
   ],
   "sha256": null,
@@ -179780,7 +179796,8 @@
   "kind": "theorem",
   "line": 167,
   "labels": [
-   "prop:chebyshev-polynomials"
+   "prop:chebyshev-polynomials",
+   "thm:zeros-orthogonal-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -180140,6 +180157,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.hermite",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Hermite/Basic.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "thm:hermite-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.hermite_eq_deriv_gaussian",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Hermite/Gaussian.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:hermite-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.irreducible_iff_dvd_X_pow_card_pow_sub_X_and_isCoprime'",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Finite/Extension.lean",
@@ -180186,6 +180229,19 @@
   "line": 756,
   "labels": [
    "thm:hilbert-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.leadingCoeff_hermite",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Hermite/Basic.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:hermite-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -215064,6 +215120,8 @@
   "kind": "theorem",
   "line": 292,
   "labels": [
+   "prop:best-approximation-partial-sums",
+   "prop:extremal-property-orthogonal-polynomials",
    "prop:orthogonal-projection",
    "thm:closed-convex-projection"
   ],
@@ -244909,6 +244967,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "contDiff_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/SmoothSeries.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:decay-of-fourier-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "contMDiffAt_iff_of_mem_maximalAtlas",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
@@ -250796,6 +250867,19 @@
   "line": 303,
   "labels": [
    "thm:four-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "fourierCoeff_bernoulli_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ZetaValues.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "ex:classical-fourier-series"
   ],
   "sha256": null,
   "group": 2,
@@ -259010,6 +259094,19 @@
   "line": 805,
   "labels": [
    "def:frechet-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "iteratedFDeriv_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/SmoothSeries.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:decay-of-fourier-coefficients"
   ],
   "sha256": null,
   "group": 2,
@@ -295932,6 +296029,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Integrable.convolution_sum_mul_mFourier_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/Torus/Convolution.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:convolution-periodic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Integrable.tendsto_integral_mul_sin_atTop",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/RiemannLebesgue.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:riemann-lebesgue-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Integrable.tendsto_intervalIntegral_fourierInv_fourier",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/Inversion.lean",
@@ -296805,6 +296928,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.convolutionExists_of_integrable_of_ae_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convolution/Basic.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:convolution-periodic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.covolume_conjAct_smul",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
@@ -296845,6 +296981,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.eLpNorm_convolution_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convolution/Young.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "prop:convolution-periodic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convolution/Young.lean",
@@ -296865,6 +297014,19 @@
   "line": 444,
   "labels": [
    "lem:coarea-formula-at-regular-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.norm_convolution_lsmul_add_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convolution/Basic.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "prop:convolution-periodic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -299646,6 +299808,8 @@
   "kind": "theorem",
   "line": 152,
   "labels": [
+   "prop:best-approximation-partial-sums",
+   "prop:extremal-property-orthogonal-polynomials",
    "prop:projection-orthonormal-basis"
   ],
   "sha256": null,
@@ -300494,6 +300658,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Polynomial.jacobiNormSq_eq_div",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Jacobi/Orthogonality.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "thm:legendre-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Polynomial.jacobi_comp_neg_X",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Polynomial/Jacobi/Basic.lean",
@@ -300566,6 +300743,19 @@
   "line": 73,
   "labels": [
    "thm:gauss-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.leadingCoeff_jacobi",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Jacobi/Basic.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "thm:legendre-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -318054,6 +318244,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HardySpace.tendsto_eLpNorm_diskFunction_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/Hardy/DiskFunction.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "thm:abel-means-fourier-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasApproximationProperty",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/ApproximationProperty/Basic.lean",
@@ -322861,7 +323064,8 @@
   "kind": "theorem",
   "line": 434,
   "labels": [
-   "cor:parabolic-positivity"
+   "cor:parabolic-positivity",
+   "prop:heat-circle-positivity"
   ],
   "sha256": null,
   "group": 2,
@@ -326594,6 +326798,7 @@
   "kind": "theorem",
   "line": 289,
   "labels": [
+   "thm:heat-equation-circle",
    "thm:heat-equation-growth-uniqueness"
   ],
   "sha256": null,
@@ -330440,6 +330645,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.hasSum_wrappedCauchyPDFReal_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/WrappedCauchy/Density.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:poisson-kernel-fourier-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.hasSum_wrappedNormalPDFReal_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/WrappedNormal/Density.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:periodic-heat-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.identDistrib_renewalCountNat_of_isFilteredPoissonProcess",
   "source": "tauceti",
   "file": "TauCeti/Probability/Renewal/Exponential/Process.lean",
@@ -330499,6 +330730,32 @@
   "line": 56,
   "labels": [
    "ex:ruin-probability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.integral_wrappedCauchyPDFReal",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/WrappedCauchy/Density.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "prop:poisson-kernel-fourier-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.integral_wrappedNormalPDFReal",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/WrappedNormal/Density.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "thm:periodic-heat-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -330799,6 +331056,71 @@
   "line": 369,
   "labels": [
    "thm:limit-theorems-for-poisson-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.wrappedCauchyPDFReal_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/WrappedCauchy/Density.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:poisson-kernel-fourier-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.wrappedCauchyPDFReal_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/WrappedCauchy/Density.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:poisson-kernel-fourier-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.wrappedNormalMeasure_conv_wrappedNormalMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/WrappedNormal/Basic.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "thm:periodic-heat-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.wrappedNormalPDFReal_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/WrappedNormal/Density.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:periodic-heat-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.wrappedNormalPDFReal_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/WrappedNormal/Density.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "thm:periodic-heat-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -335135,6 +335457,19 @@
   "line": 159,
   "labels": [
    "thm:heat-equation-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UnitAddTorus.tsum_smul_mFourier_mem_smoothFunctions_of_bounded",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/Torus/Smooth.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "prop:decay-of-fourier-coefficients"
   ],
   "sha256": null,
   "group": 2,
@@ -344644,6 +344979,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eqOn_of_deriv_sub_laplacian_eq_of_eqOn_parabolicBoundary",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/Basic.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "cor:heat-interval-constant-boundary-values",
+   "thm:heat-equation-interval-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eqOn_of_forall_mem_eq_picard_of_lipschitzWith",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/NonlinearCaratheodory/Interval.lean",
@@ -347599,6 +347948,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.fourierCoeff_fejerKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/Fejer.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "def:fejer-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.fourierCoeff_fourierLp_smul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/AddCircle.lean",
@@ -348668,6 +349030,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasDerivAt_jacobiTheta₂_snd",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ModularForms/JacobiTheta/HeatEquation.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:periodic-heat-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasDerivAt_logisticSolution",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Logistic.lean",
@@ -349280,6 +349655,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.heatCauchyPotentialBCF_add",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/BoundedContinuous.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:heat-equation-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.heatDuhamelPotential",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/HeatKernel/DuhamelPotential/Basic.lean",
@@ -349417,6 +349805,19 @@
   "file": "TauCeti/Analysis/SpecialFunctions/Hermite/Function/MemLp.lean",
   "kind": "def",
   "line": 56,
+  "labels": [
+   "thm:hermite-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hermiteFunction_oscillator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Hermite/Function/Oscillator.lean",
+  "kind": "theorem",
+  "line": 102,
   "labels": [
    "thm:hermite-polynomials"
   ],
@@ -350021,19 +350422,6 @@
   "line": 363,
   "labels": [
    "prop:fejer-kernel"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.integral_fourier_smul_sub_eq",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/Fourier/AddCircle.lean",
-  "kind": "theorem",
-  "line": 617,
-  "labels": [
-   "prop:convolution-periodic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -354363,6 +354751,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mul_integral_norm_sq_le_integral_norm_sq_of_integral_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/MixedWirtinger.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:wirtinger-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mul_setIntegral_ball_le_mul_integral_toSphere_of_laplacian_nonneg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
@@ -355020,6 +355421,7 @@
   "kind": "theorem",
   "line": 116,
   "labels": [
+   "prop:heat-circle-positivity",
    "prop:heat-equation-order-mass",
    "thm:heat-equation-continuous-data",
    "thm:heat-equation-integrable-data"
@@ -355218,6 +355620,19 @@
   "line": 124,
   "labels": [
    "thm:taylor-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_sum_Icc_zpow_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Field/GeomSum.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:dirichlet-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -355744,6 +356159,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.one_sub_mul_sum_Icc_zpow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Field/GeomSum.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:dirichlet-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.one_sub_pseudoHyperbolicExpr_sq_of_den_ne_zero",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean",
@@ -356171,6 +356599,19 @@
   "line": 357,
   "labels": [
    "ex:multiplication-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pi_div_sin_eq_one_div_add_tsum",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Trigonometric/PartialFraction.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "ex:special-sums-fourier-series"
   ],
   "sha256": null,
   "group": 2,
@@ -359009,6 +359450,7 @@
   "kind": "theorem",
   "line": 165,
   "labels": [
+   "thm:heat-equation-circle",
    "thm:heat-equation-continuous-data"
   ],
   "sha256": null,

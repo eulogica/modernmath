@@ -12,7 +12,7 @@ This page contains:
 \item special values, with Leibniz's series and the partial fractions of the cotangent (Example~\ref{ex:special-sums-fourier-series}).
 \end{itemize}
 
-\paragraph{Conventions.} The conventions of Page~\ref{sec:fourier-series} are in force. So functions are complex-valued, periodic means that $2\pi$ is a period, and $\|f\|_1=\frac1{2\pi}\int_{-\pi}^\pi|f|\,dx$. A function in $L^1(\mathbb{T})$ is given here with its values at all points, because we speak of its limits at a point, but its partial sums $S_Nf$ depend only on its class. For $f\in C(\mathbb{T})$ let $\omega_f(\delta)=\sup\{|f(x)-f(y)|:|x-y|\le\delta\}$ be the modulus of continuity. For a function $f$ of bounded variation on an interval, $f(x+)$ and $f(x-)$ are the limits from the right and from the left, and $V(f;S)$ is the variation on a set $S$ (Definition~\ref{def:variation-of-a-function}).
+\paragraph{Conventions.} The conventions of Page~\ref{sec:fourier-series} are in force. So functions are complex-valued, periodic means that $2\pi$ is a period, and $\|f\|_1=\frac1{2\pi}\int_{-\pi}^\pi|f|\,dx$. A function in $L^1(\mathbb{T})$ is given here with its values at all points, because we speak of its limits at a point, but its partial sums $S_Nf$ depend only on its class. For $f\in C(\mathbb{T})$ let $\omega_f(\delta)=\sup\{|f(x)-f(y)|:|x-y|\le\delta\}$ be the modulus of continuity, as in Definition~\ref{def:modulus-of-continuity} for real-valued functions. For a function $f$ of bounded variation on an interval, $f(x+)$ and $f(x-)$ are the limits from the right and from the left, and $V(f;S)$ is the variation on a set $S$ (Definition~\ref{def:variation-of-a-function}).
 
 \subsection{The Dirichlet kernel}
 
@@ -129,7 +129,7 @@ The map that takes $x$ to the function $t\mapsto f(x+t)w(t)$ is continuous from 
 \end{proof}
 
 \begin{theorem}[Dini's criterion]\label{thm:dini-criterion}
-\uses{def:fourier-series}
+\uses{def:fourier-series, def:modulus-of-continuity}
 \origin{\cite[Theorem~6.46]{Knapp2016c} and \cite[Theorem~3.4.7, p.~212]{Grafakos2014Classical} (item (1), with $|f(x+t)-f(x)|$)}
 \begin{enumerate}
 \item Let $f\in L^1(\mathbb{T})$, $x\in\mathbb{R}$, and $c\in\mathbb{C}$ with
@@ -172,7 +172,7 @@ Let $f\in L^1(\mathbb{T})$, $x\in\mathbb{R}$, $0<\alpha\le1$, and $C\ge0$.
 
 \begin{theorem}[Dirichlet--Jordan theorem]\label{thm:dirichlet-jordan}
 \uses{def:fourier-series, def:variation-of-a-function, def:one-sided-limits}
-\origin{\cite[282O and~282P]{Fremlin2003} (item (1), and the uniform convergence in item (3)); \cite[Theorem~3.5.4, p.~219]{Grafakos2014Classical} (item (1)); \cite[Theorem~6.55, pp.~386--388]{Knapp2016c} (for functions of bounded variation on $[-\pi,\pi]$)}
+\origin{\cite[282O and~282P]{Fremlin2003} (item (1), and the uniform convergence in item (3)); \cite[Theorem~3.5.4, p.~219]{Grafakos2014Classical} (item (1)); \cite[Theorem~6.55, pp.~386--388]{Knapp2016c} (for functions of bounded variation on $[-\pi,\pi]$); see also \cite[Theorem~3.5.5, p.~221]{Grafakos2014Classical} (another bound for the partial sums in item (3))}
 Let $f\in L^1(\mathbb{T})$ be of bounded variation on an interval $[a,b]$ with $a<b$.
 \begin{enumerate}
 \item For $a<x<b$ we have $S_Nf(x)\to\frac12\bigl(f(x+)+f(x-)\bigr)$.
@@ -205,7 +205,8 @@ and $V(\varphi_x;(0,\delta])\le V(f;(x,x+\delta])+V(f;[x-\delta,x))$.
 In particular the Fourier series of an absolutely continuous periodic function converges uniformly to the function. The functions with a derivative in $L^2(\mathbb{T})$ are among them, and for them Theorem~\ref{thm:absolutely-convergent-fourier-series} gives an estimate of the error.
 
 \begin{theorem}[Dini--Lipschitz theorem]\label{thm:dini-lipschitz}
-\uses{def:fourier-series, def:dirichlet-kernel}
+\uses{def:fourier-series, def:dirichlet-kernel, def:modulus-of-continuity}
+\origin{\cite[Theorem~16.3, p.~193]{Powell1981} (item (2), and in the proof the estimate in item (1) with the factor $\frac32$, for real-valued functions)}
 Let $f\in C(\mathbb{T})$ and $N\ge1$.
 \begin{enumerate}
 \item If $q$ is a trigonometric polynomial of degree at most $N$, then $\|f-S_Nf\|_\infty\le(1+\|D_N\|_1)\,\|f-q\|_\infty$. Moreover
@@ -291,7 +292,7 @@ and $S_Nf\bigl(x_0+\frac\pi N\bigr)\to f(x_0+)+\kappa d$ and $S_Nf\bigl(x_0-\fra
 
 \begin{proof}
 \uses{prop:partial-sums-sawtooth, thm:dirichlet-jordan, ex:classical-fourier-series, lem:sine-integral}
-(1) Let $s$ be the sawtooth of Example~\ref{ex:classical-fourier-series}(1). It is of bounded variation on $[-\pi,\pi]$ with $s(0+)=\frac\pi2$ and $s(0-)=-\frac\pi2$. Let $h(x)=f(x)-\frac d\pi s(x-x_0)$ for $x\ne x_0$ and $h(x_0)=m$. The one-sided limits of $h$ at $x_0$ are $f(x_0+)-\frac d2=m$ and $f(x_0-)+\frac d2=m$. So $h$ is continuous at $x_0$ and of bounded variation near $x_0$, and $S_Nh(x_N)\to m$ by the Dirichlet--Jordan theorem (Theorem~\ref{thm:dirichlet-jordan}(2)). Let $u_N=x_N-x_0$. By Proposition~\ref{prop:partial-sums-sawtooth}(1) we have $S_Ns(u_N)-\operatorname{Si}((N+\frac12)u_N)\to0$. Since $S_Nf(x_N)=S_Nh(x_N)+\frac d\pi S_Ns(u_N)$, this proves (1).
+(1) Let $s$ be the sawtooth of Example~\ref{ex:classical-fourier-series}(1). It is of bounded variation on $[-\pi,\pi]$ with $s(0+)=\frac\pi2$ and $s(0-)=-\frac\pi2$. Let $h(x)=f(x)-\frac d\pi s(x-x_0)$ for $x\notin x_0+2\pi\mathbb{Z}$, and let $h(x)=m$ for $x\in x_0+2\pi\mathbb{Z}$. The one-sided limits of $h$ at $x_0$ are $f(x_0+)-\frac d2=m$ and $f(x_0-)+\frac d2=m$. So $h$ is continuous at $x_0$ and of bounded variation near $x_0$, and $S_Nh(x_N)\to m$ by the Dirichlet--Jordan theorem (Theorem~\ref{thm:dirichlet-jordan}(2)). Let $u_N=x_N-x_0$. By Proposition~\ref{prop:partial-sums-sawtooth}(1) we have $S_Ns(u_N)-\operatorname{Si}((N+\frac12)u_N)\to0$. Since $S_Nf(x_N)=S_Nh(x_N)+\frac d\pi S_Ns(u_N)$, this proves (1).
 
 (2) If the convergence were not uniform for $|y|\le R$, there would be numbers $y_N\in[-R,R]$ such that the difference for $y=y_N$ does not tend to $0$. This contradicts (1) for $x_N=x_0+\frac{y_N}N$, because $|\operatorname{Si}((N+\frac12)\frac{y_N}N)-\operatorname{Si}(y_N)|\le\frac R{2N}$ by Lemma~\ref{lem:sine-integral}.
 
@@ -302,7 +303,7 @@ For the square wave of Example~\ref{ex:classical-fourier-series}(2) we have $m=0
 
 \begin{example}[Special values]\label{ex:special-sums-fourier-series}
 \uses{def:fourier-series}
-\origin{\cite[Exercise~8.12]{Rudin1976} (the first series in item (1))}
+\origin{\cite[Exercise~8.12]{Rudin1976} (the first series in item (1)); \cite[Exercise~4.4.5, p.~298]{Grafakos2014Classical} (item (2) without the series for $\frac\pi{\sin\pi a}$)}
 \begin{enumerate}
 \item We have $\sum_{n=1}^\infty\frac{\sin nx}n=\frac{\pi-x}2$ for $0<x<2\pi$, and $\sum_{k=0}^\infty\frac{\sin(2k+1)x}{2k+1}=\frac\pi4$ for $0<x<\pi$. The point $x=\frac\pi2$ gives Leibniz's series
 \[
@@ -335,7 +336,7 @@ for $n\ge0$. They are summable, so the series converges uniformly to $f$ by Theo
 
 \history
 
-By the notes of Grafakos the systematic theory of Fourier series began with Dirichlet, who studied the convergence for piecewise monotone functions by means of the kernel that now has his name. Jordan introduced and studied the functions of bounded variation, and Grafakos attributes to him the theorem on their Fourier series \cite[Historical Notes to Chapter~3, p.~239]{Grafakos2014Classical}. A paper of Jordan from 1881 bears the title \emph{Sur la série de Fourier} \cite{Jordan1881}. The criterion on the integral of $\frac{|f(x+t)-f(x)|}t$ is called Dini's in the books of Grafakos and Knapp, and Grafakos gives the localisation principle under Riemann's name.
+By the notes of Grafakos the systematic theory of Fourier series began with Dirichlet, who studied the convergence for piecewise monotone functions by means of the kernel that now has his name. Jordan introduced and studied the functions of bounded variation, and Grafakos attributes to him the theorem on their Fourier series \cite[Historical Notes to Chapter~3, p.~239]{Grafakos2014Classical}. Jordan's note of 1881 introduces these functions, and it shows that Dirichlet's proof of the convergence applies to all of them \cite[pp.~228--229]{Jordan1881}. The history of the notion is on Page~\ref{sec:functions-of-bounded-variation}. The criterion on the integral of $\frac{|f(x+t)-f(x)|}t$ is called Dini's in the books of Grafakos and Knapp, and Grafakos gives the localisation principle under Riemann's name. Powell proves the theorem of Dini and Lipschitz for real-valued functions in the way that is used here, from Jackson's theorem and a bound for the norms of the operators $S_N$ \cite[Section~16.2, pp.~192--193]{Powell1981}.
 
 That the Fourier series of a continuous function can diverge was observed by du Bois-Reymond. Grafakos gives the year 1873, Olevskiĭ gives 1872 \cite[p.~200]{Olevskii1995}, and Fremlin cites a paper from 1876 for the construction \cite[Section~282, Notes and comments]{Fremlin2003}. The proof given here, with the uniform boundedness principle and the growth of the Lebesgue constants, is the one in the book of Grafakos.
 
@@ -347,4 +348,4 @@ Rudin's textbook has the convergence under a Lipschitz condition at a point and 
 
 % formalisation-note
 
-Tau Ceti (by the Tau Ceti contributors) has the sine integral, with the maximum at $\pi$, in \nolinkurl{TauCeti/Analysis/SpecialFunctions/SineIntegral.lean}, the sum of the sawtooth series in \nolinkurl{TauCeti/Analysis/SpecialFunctions/Complex/Log/UnitCircle.lean}, Dini's criterion for the Fourier transform on the line in \nolinkurl{TauCeti/Analysis/Fourier/Inversion.lean}, and Fejér's construction of a power series that is continuous on the closed disc and has unbounded partial sums at a boundary point in \nolinkurl{TauCeti/Analysis/Complex/PowerSeries/Fejer.lean}. Leibniz's series is in Mathlib in \nolinkurl{Mathlib/Analysis/Real/Pi/Leibniz.lean} (by Benjamin Davidson and Jeremy Tan), and the series of the cotangent in \nolinkurl{Mathlib/Analysis/SpecialFunctions/Trigonometric/Cotangent.lean} (by Chris Birkbeck). The Dirichlet kernel of Fourier series, the Lebesgue constants, the criteria for the convergence of Fourier series, and the Gibbs phenomenon were not found in Mathlib or Tau Ceti at the commits linked here.
+Tau Ceti (by the Tau Ceti contributors) has the sine integral, with the maximum at $\pi$, in \nolinkurl{TauCeti/Analysis/SpecialFunctions/SineIntegral.lean}, the sum of the sawtooth series in \nolinkurl{TauCeti/Analysis/SpecialFunctions/Complex/Log/UnitCircle.lean}, Dini's criterion for the Fourier transform on the line in \nolinkurl{TauCeti/Analysis/Fourier/Inversion.lean}, and Fejér's construction of a power series that is continuous on the closed disc and has unbounded partial sums at a boundary point in \nolinkurl{TauCeti/Analysis/Complex/PowerSeries/Fejer.lean}. Leibniz's series is in Mathlib in \nolinkurl{Mathlib/Analysis/Real/Pi/Leibniz.lean} (by Benjamin Davidson and Jeremy Tan), and the series of the cotangent in \nolinkurl{Mathlib/Analysis/SpecialFunctions/Trigonometric/Cotangent.lean} (by Chris Birkbeck). Tau Ceti has the series of $\frac\pi{\sin\pi a}$ in \nolinkurl{TauCeti/Analysis/SpecialFunctions/Trigonometric/PartialFraction.lean}, and in \nolinkurl{TauCeti/Algebra/Field/GeomSum.lean} the sum of the powers $z^j$ for $|j|\le N$, which is the closed formula for the Dirichlet kernel. The formula for the partial sums with this kernel, the Lebesgue constants, the criteria for the convergence of Fourier series, and the Gibbs phenomenon were not found in Mathlib or Tau Ceti at the commits linked here.
