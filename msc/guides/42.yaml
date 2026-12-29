@@ -28,8 +28,8 @@
   title: Harmonic analysis in one variable
   topics: Fourier series, their convergence and summability, and the Stockwell transform
   description: >-
-    Harmonic analysis in one variable in ModernMath: Fourier series, criteria for their
-    convergence, Fejér's theorem, the Gibbs phenomenon, and the Stockwell transform.
+    Harmonic analysis in one variable: Fourier series, criteria for their convergence, Fejér's
+    theorem, the Gibbs phenomenon, and the Stockwell transform.
   about:
     - >-
       The page on [Fourier series](42-harmonic-analysis/02-fourier-series) has the theory in
