@@ -235,6 +235,7 @@ stem	primary	secondary	note
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
 13-commutative-algebra/10-kaehler-differentials	13N05		derivations and the module of differentials
 14-algebraic-geometry/01-prime-spectrum	14A05	13A15 14A15	prime and radical ideals (13A15); structure sheaf (14A15)
+14-algebraic-geometry/07-affine-varieties	14A10	14R10	the spaces of the form k^n (14R10)
 14-algebraic-geometry/02-weierstrass-equations	14H52	11G05 14H20	singular points of cubic curves (14H20); elliptic curves over the rational numbers (11G05)
 14-algebraic-geometry/03-j-invariant	14H52	11G05 14H37	automorphisms of elliptic curves (14H37); quadratic twists (11G05)
 14-algebraic-geometry/04-group-law	14H52	11G05 11G07 14C22	the class group of the coordinate ring (14C22); examples over the rational numbers (11G05) and finite fields (11G07)
