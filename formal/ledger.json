@@ -51543,6 +51543,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.normDet_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "cor:hausdorff-measure-of-linear-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.norm_abs",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
@@ -64716,6 +64729,19 @@
   "line": 179,
   "labels": [
    "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanSpace.euclideanHausdorffMeasure_eq_volume",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Measure.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "thm:normalised-hausdorff-measure-and-lebesgue-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -92541,6 +92567,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "InnerProductSpace.euclideanHausdorffMeasure_eq_volume",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Measure.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "thm:normalised-hausdorff-measure-and-lebesgue-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "InnerProductSpace.gramSchmidt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
@@ -117075,6 +117114,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LipschitzOnWith.ae_differentiableWithinAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "cor:lipschitz-maps-on-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzOnWith.ae_differentiableWithinAt_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+  "kind": "theorem",
+  "line": 362,
+  "labels": [
+   "cor:lipschitz-maps-on-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LipschitzOnWith.ae_differentiableWithinAt_of_mem_real",
   "source": "mathlib",
   "file": "Mathlib/Analysis/BoundedVariation.lean",
@@ -117187,6 +117252,45 @@
   "line": 59,
   "labels": [
    "def:lipschitz-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.ae_differentiableAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "thm:rademacher"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.ae_lineDeriv_sum_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "lem:linearity-of-directional-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.ae_lineDifferentiableAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "lem:directional-derivatives-of-lipschitz-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -117323,6 +117427,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LipschitzWith.hasFDerivAt_of_hasLineDerivAt_of_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "lem:differentiability-from-dense-directions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LipschitzWith.iff_le_add_mul",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
@@ -117330,6 +117447,19 @@
   "line": 94,
   "labels": [
    "prop:lipschitz-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.integral_lineDeriv_mul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "lem:linearity-of-directional-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -117409,6 +117539,19 @@
   "line": 183,
   "labels": [
    "prop:lipschitz-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.memLp_lineDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "lem:directional-derivatives-of-lipschitz-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -131822,6 +131965,19 @@
   "line": 163,
   "labels": [
    "prop:mutually-singular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.euclideanHausdorffMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Measure.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:normalised-hausdorff-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -277622,6 +277778,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LipschitzWith.lintegral_normDet_fderiv_eq_euclideanHausdorffMeasure_image",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "cor:hausdorff-measure-of-linear-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LocallyLipschitzOn.ae_differentiableAt_of_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Rademacher.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:rademacher"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LocallyLipschitzOn.hasWeakFDerivOn_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:pointwise-and-weak-gradient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LowerSet.isRegular_iff",
   "source": "tauceti",
   "file": "TauCeti/Order/UpperLower.lean",
@@ -280464,6 +280659,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.addHaar_eq_addHaar_closedBall_diam_div_two_iff_exists_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "prop:equality-in-the-isodiametric-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.addHaar_eq_addHaar_closedBall_diam_div_two_iff_exists_eq",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:equality-in-the-isodiametric-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.addHaar_le_addHaar_closedBall_diam_div_two",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:isodiametric-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.addHaar_le_ediam_div_two_pow_mul_addHaar_ball",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:isodiametric-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.ae_tendsto_average_ball",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Covering/MovingBall.lean",
@@ -280485,6 +280732,19 @@
   "labels": [
    "thm:fundamental-domains-of-properly-discontinuous-actions",
    "thm:kleinian-fundamental-domain-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.exists_subset_closedBall_diam_div_two_of_addHaar_ge",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "prop:equality-in-the-isodiametric-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -320756,6 +321016,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.convex_steinerSymmetrization",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:properties-of-steiner-symmetrisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.cosh_hyperbolicDist",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean",
@@ -328690,6 +328963,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.norm_fderiv_infDist_ae_eq_indicator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/FDeriv/InfDist.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:differentiability-of-distance-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_fderiv_infDist_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/FDeriv/InfDist.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "prop:differentiability-of-distance-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.norm_jacobiSum_of_mul_ne_one",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/JacobiSum/Norm.lean",
@@ -329236,6 +329535,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.nullMeasurableSet_steinerSymmetrization",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "prop:properties-of-steiner-symmetrisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.numClasses_alternatingGroupFourClassData",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
@@ -329688,6 +330000,19 @@
   "line": 225,
   "labels": [
    "cor:dimension-shifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.preimage_reflection_steinerSymmetrization",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:properties-of-steiner-symmetrisation"
   ],
   "sha256": null,
   "group": 2,
@@ -331175,6 +331500,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.steinerSymmetrization",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:steiner-symmetrisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.steinerSymmetrization_mono",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:properties-of-steiner-symmetrisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.steinerSymmetrization_vadd_of_inner_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:properties-of-steiner-symmetrisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.stereographic'_mem_maximalAtlas",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Instances/Sphere.lean",
@@ -332178,6 +332542,19 @@
   "line": 76,
   "labels": [
    "def:e0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.volume_steinerSymmetrization",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:properties-of-steiner-symmetrisation"
   ],
   "sha256": null,
   "group": 2,
@@ -338095,6 +338472,19 @@
   "labels": [
    "def:unconditional-basis",
    "ex:schauder-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "euclideanHausdorffMeasure_image_eq_zero_of_normDet_fderiv_eq_zero",
+  "source": "tauceti",
+  "file": "",
+  "kind": "",
+  "line": null,
+  "labels": [
+   "cor:hausdorff-measure-of-linear-images"
   ],
   "sha256": null,
   "group": 2,

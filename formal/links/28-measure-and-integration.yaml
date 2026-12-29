@@ -3582,3 +3582,94 @@ thm:disintegration-along-a-map:
       For the identity map of X and the map h these are the three claims of (1).
       Item (2) is not among the declarations.
     checked: 2026-12-27
+
+def:steiner-symmetrisation:
+  - decl: TauCeti.steinerSymmetrization
+    source: tauceti
+    match: related
+    note: >-
+      In Tau Ceti the section of the symmetral is the open interval of the same
+      length, which is empty if the section of the set is a null set. On this
+      page it is the closed interval, for every nonempty section. The two sets
+      have the same measure.
+    checked: 2026-12-29
+
+prop:properties-of-steiner-symmetrisation:
+  - decl: [TauCeti.nullMeasurableSet_steinerSymmetrization,
+      TauCeti.volume_steinerSymmetrization,
+      TauCeti.steinerSymmetrization_mono,
+      TauCeti.steinerSymmetrization_vadd_of_inner_eq_zero,
+      TauCeti.preimage_reflection_steinerSymmetrization,
+      TauCeti.convex_steinerSymmetrization]
+    source: tauceti
+    match: partial
+    note: >-
+      For the symmetral with open sections: the first two are (1), the next two
+      are (2), then comes the first claim of (3), and the last is (5). Tau Ceti
+      treats all Lebesgue measurable sets. The items (4) and (6), on the
+      diameter and on compact sets, were not found in Mathlib or Tau Ceti at
+      these commits.
+    checked: 2026-12-29
+
+thm:isodiametric-inequality:
+  - decl: [MeasureTheory.Measure.addHaar_le_ediam_div_two_pow_mul_addHaar_ball,
+      MeasureTheory.Measure.addHaar_le_addHaar_closedBall_diam_div_two]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the inequality for every set and every Haar measure of a
+      Euclidean space, and the second is the form with a ball of the same
+      diameter, for bounded sets. Tau Ceti deduces them from the
+      Brunn–Minkowski inequality.
+    checked: 2026-12-29
+
+prop:equality-in-the-isodiametric-inequality:
+  - decl: [MeasureTheory.Measure.exists_subset_closedBall_diam_div_two_of_addHaar_ge,
+      MeasureTheory.Measure.addHaar_eq_addHaar_closedBall_diam_div_two_iff_exists_ae_eq,
+      MeasureTheory.Measure.addHaar_eq_addHaar_closedBall_diam_div_two_iff_exists_eq]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the inclusion in a ball, which holds there also for sets
+      that are not measurable, the second is the equality up to a null set, and
+      the third is the case of closed sets.
+    checked: 2026-12-29
+
+def:normalised-hausdorff-measure:
+  - decl: MeasureTheory.Measure.euclideanHausdorffMeasure
+    match: related
+    note: >-
+      Mathlib treats only exponents that are natural numbers d. There the
+      factor is defined as the number for which the measure on Euclidean space
+      of dimension d is Lebesgue measure. That it is the volume of a ball of
+      diameter 1 is Theorem~\ref{thm:normalised-hausdorff-measure-and-lebesgue-measure},
+      which was not found in Mathlib at this commit.
+    checked: 2026-12-29
+
+thm:normalised-hausdorff-measure-and-lebesgue-measure:
+  - decl: [EuclideanSpace.euclideanHausdorffMeasure_eq_volume,
+      InnerProductSpace.euclideanHausdorffMeasure_eq_volume]
+    match: related
+    note: >-
+      The multiple of the Hausdorff measure that Mathlib uses agrees with
+      Lebesgue measure by the definition of its factor. The value of the factor,
+      which is the content of the theorem, is named there as a task that is open.
+    checked: 2026-12-29
+
+cor:hausdorff-measure-of-linear-images:
+  - decl: ContinuousLinearMap.normDet_sq
+    match: partial
+    note: >-
+      LinearMap.normDet is the factor of the corollary, and this says that its
+      square is the determinant of L*L.
+    checked: 2026-12-29
+  - decl: [LipschitzWith.lintegral_normDet_fderiv_eq_euclideanHausdorffMeasure_image,
+      TauCeti.euclideanHausdorffMeasure_image_eq_zero_of_normDet_fderiv_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      These are forms of the area formula, for measurable sets and for the
+      multiple of the Hausdorff measure that Mathlib uses. The formula for an
+      injective linear map is the case of a map that is its own derivative, and
+      the second one gives the case of the other linear maps.
+    checked: 2026-12-29

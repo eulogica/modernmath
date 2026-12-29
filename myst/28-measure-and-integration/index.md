@@ -14,8 +14,8 @@ in it. Permanent tags assigned in this area begin with S.
 * [28Axx Classical measure theory](https://modernmath.com/msc/28Axx/): measures and
   their extension, null sets, signed and complex measures, the Lebesgue integral, modes
   of convergence and uniform integrability, product measures with Fubini's theorem, the
-  Radon–Nikodym theorem, weak convergence, disintegration, covering theorems, and
-  Hausdorff measures.
+  Radon–Nikodym theorem, weak convergence, disintegration, covering theorems,
+  Hausdorff measures, and the isodiametric inequality.
 * [28Bxx Set functions, measures and integrals with values in abstract spaces](https://modernmath.com/msc/28Bxx/):
   operators on integrable functions, vector measures, and integration with respect to
   vector measures.

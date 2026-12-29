@@ -85,7 +85,9 @@
       at a point is the bounded linear map that best approximates the increments of the map.
       The [inverse function theorem](26-real-functions/07-inverse-implicit-functions) says
       that a continuously differentiable map is invertible near every point at which its
-      derivative is invertible.
+      derivative is invertible. By
+      [Rademacher's theorem](26-real-functions/15-rademacher-theorem) a Lipschitz map has
+      a derivative at almost every point.
     - >-
       Near a point a differentiable map changes volumes by the absolute value of the
       determinant of its derivative, which gives the formula for the

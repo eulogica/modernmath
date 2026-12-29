@@ -31122,6 +31122,14 @@
    "start": 485,
    "kind": "lemma"
   },
+  "ContinuousLinearMap.normDet_sq": {
+   "file": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.NormDet",
+   "line": 268,
+   "end": 289,
+   "start": 265,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.norm_abs": {
    "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Abs",
@@ -39359,6 +39367,14 @@
    "wikidata": [
     "Q847073"
    ]
+  },
+  "EuclideanSpace.euclideanHausdorffMeasure_eq_volume": {
+   "file": "Mathlib/Geometry/Euclidean/Volume/Measure.lean",
+   "module": "Mathlib.Geometry.Euclidean.Volume.Measure",
+   "line": 187,
+   "end": 189,
+   "start": 187,
+   "kind": "theorem"
   },
   "EuclideanSpace.instChartedSpaceSphere": {
    "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
@@ -56606,6 +56622,14 @@
    "start": 204,
    "kind": "theorem"
   },
+  "InnerProductSpace.euclideanHausdorffMeasure_eq_volume": {
+   "file": "Mathlib/Geometry/Euclidean/Volume/Measure.lean",
+   "module": "Mathlib.Geometry.Euclidean.Volume.Measure",
+   "line": 191,
+   "end": 197,
+   "start": 191,
+   "kind": "theorem"
+  },
   "InnerProductSpace.gramSchmidt": {
    "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho",
@@ -71841,6 +71865,29 @@
    "start": 310,
    "kind": "theorem"
   },
+  "LipschitzOnWith.ae_differentiableWithinAt": {
+   "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+   "module": "Mathlib.Analysis.Calculus.Rademacher",
+   "line": 376,
+   "end": 380,
+   "start": 374,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q132427",
+     "Rademacher's theorem"
+    ]
+   ]
+  },
+  "LipschitzOnWith.ae_differentiableWithinAt_of_mem": {
+   "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+   "module": "Mathlib.Analysis.Calculus.Rademacher",
+   "line": 362,
+   "end": 372,
+   "start": 360,
+   "kind": "theorem"
+  },
   "LipschitzOnWith.ae_differentiableWithinAt_of_mem_real": {
    "file": "Mathlib/Analysis/BoundedVariation.lean",
    "module": "Mathlib.Analysis.BoundedVariation",
@@ -71912,6 +71959,30 @@
    "end": 59,
    "start": 57,
    "kind": "def"
+  },
+  "LipschitzWith.ae_differentiableAt": {
+   "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+   "module": "Mathlib.Analysis.Calculus.Rademacher",
+   "line": 386,
+   "end": 389,
+   "start": 384,
+   "kind": "theorem"
+  },
+  "LipschitzWith.ae_lineDeriv_sum_eq": {
+   "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+   "module": "Mathlib.Analysis.Calculus.Rademacher",
+   "line": 205,
+   "end": 240,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "LipschitzWith.ae_lineDifferentiableAt": {
+   "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+   "module": "Mathlib.Analysis.Calculus.Rademacher",
+   "line": 74,
+   "end": 89,
+   "start": 74,
+   "kind": "theorem"
   },
   "LipschitzWith.comap_cobounded_le": {
    "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
@@ -71993,12 +72064,28 @@
    "start": 220,
    "kind": "theorem"
   },
+  "LipschitzWith.hasFDerivAt_of_hasLineDerivAt_of_closure": {
+   "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+   "module": "Mathlib.Analysis.Calculus.Rademacher",
+   "line": 265,
+   "end": 315,
+   "start": 263,
+   "kind": "theorem"
+  },
   "LipschitzWith.iff_le_add_mul": {
    "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Lipschitz",
    "line": 94,
    "end": 96,
    "start": 94,
+   "kind": "theorem"
+  },
+  "LipschitzWith.integral_lineDeriv_mul_eq": {
+   "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+   "module": "Mathlib.Analysis.Calculus.Rademacher",
+   "line": 170,
+   "end": 201,
+   "start": 168,
    "kind": "theorem"
   },
   "LipschitzWith.isBounded_image": {
@@ -72047,6 +72134,14 @@
    "line": 183,
    "end": 185,
    "start": 183,
+   "kind": "theorem"
+  },
+  "LipschitzWith.memLp_lineDeriv": {
+   "file": "Mathlib/Analysis/Calculus/Rademacher.lean",
+   "module": "Mathlib.Analysis.Calculus.Rademacher",
+   "line": 67,
+   "end": 70,
+   "start": 67,
    "kind": "theorem"
   },
   "LipschitzWith.min": {
@@ -80974,6 +81069,14 @@
    "end": 167,
    "start": 163,
    "kind": "lemma"
+  },
+  "MeasureTheory.Measure.euclideanHausdorffMeasure": {
+   "file": "Mathlib/Geometry/Euclidean/Volume/Measure.lean",
+   "module": "Mathlib.Geometry.Euclidean.Volume.Measure",
+   "line": 68,
+   "end": 69,
+   "start": 68,
+   "kind": "def"
   },
   "MeasureTheory.Measure.everywherePosSubset_ae_eq_of_measure_ne_top": {
    "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",

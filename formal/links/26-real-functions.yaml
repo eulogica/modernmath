@@ -1723,3 +1723,75 @@ cor:homotopy-form-of-cauchy-theorem:
       This is the existence of a primitive in (2) for a function on a convex
       set.
     checked: 2026-12-26
+
+lem:directional-derivatives-of-lipschitz-functions:
+  - decl: [LipschitzWith.ae_lineDifferentiableAt, LipschitzWith.memLp_lineDeriv]
+    match: general
+    note: >-
+      The first is the existence of the derivative in a direction at almost
+      every point, for a Haar measure on a real normed space of finite
+      dimension. The second is the bound for it.
+    checked: 2026-12-29
+
+lem:linearity-of-directional-derivatives:
+  - decl: [LipschitzWith.ae_lineDeriv_sum_eq,
+      LipschitzWith.integral_lineDeriv_mul_eq]
+    match: general
+    note: >-
+      The first is the linearity, for finitely many directions in a normed
+      space of finite dimension. The second is the integration by parts, against
+      Lipschitz functions with compact support.
+    checked: 2026-12-29
+
+lem:differentiability-from-dense-directions:
+  - decl: LipschitzWith.hasFDerivAt_of_hasLineDerivAt_of_closure
+    match: related
+    note: >-
+      In Mathlib the map is Lipschitz on the whole space, and the derivatives in
+      the directions are two-sided. The spaces are real normed spaces, the first
+      one of finite dimension.
+    checked: 2026-12-29
+
+thm:rademacher:
+  - decl: LipschitzWith.ae_differentiableAt
+    match: partial
+    note: >-
+      This is the theorem for a Lipschitz map between real normed spaces of
+      finite dimension.
+    checked: 2026-12-29
+  - decl: LocallyLipschitzOn.ae_differentiableAt_of_mem
+    source: tauceti
+    match: general
+    note: >-
+      This is the first claim for a locally Lipschitz map on an open set. The
+      measurability of the derivative holds for every map, by results of
+      Mathlib.
+    checked: 2026-12-29
+
+cor:lipschitz-maps-on-subsets:
+  - decl: [LipschitzOnWith.ae_differentiableWithinAt_of_mem,
+      LipschitzOnWith.ae_differentiableWithinAt]
+    match: partial
+    note: >-
+      This is (1), without the extension of the map, for arbitrary sets and for
+      measurable sets.
+    checked: 2026-12-29
+
+thm:pointwise-and-weak-gradient:
+  - decl: LocallyLipschitzOn.hasWeakFDerivOn_fderiv
+    source: tauceti
+    match: general
+    note: >-
+      The map has its values in a normed space of finite dimension there.
+    checked: 2026-12-29
+
+prop:differentiability-of-distance-functions:
+  - decl: [TauCeti.norm_fderiv_infDist_eq_one,
+      TauCeti.norm_fderiv_infDist_ae_eq_indicator]
+    source: tauceti
+    match: partial
+    note: >-
+      These are the norm of the derivative outside of the closure of the set, and
+      the claims on the gradient in (2), for a real normed space. The nearest
+      point and the formula for the gradient are not among the declarations.
+    checked: 2026-12-29

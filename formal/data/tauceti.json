@@ -10025,6 +10025,30 @@
    "start": 42,
    "kind": "theorem"
   },
+  "LipschitzWith.lintegral_normDet_fderiv_eq_euclideanHausdorffMeasure_image": {
+   "file": "TauCeti/MeasureTheory/Function/AreaFormula/Lipschitz.lean",
+   "module": "TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz",
+   "line": 288,
+   "end": 291,
+   "start": 285,
+   "kind": "theorem"
+  },
+  "LocallyLipschitzOn.ae_differentiableAt_of_mem": {
+   "file": "TauCeti/Analysis/Calculus/Rademacher.lean",
+   "module": "TauCeti.Analysis.Calculus.Rademacher",
+   "line": 74,
+   "end": 77,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "LocallyLipschitzOn.hasWeakFDerivOn_fderiv": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Lipschitz.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz",
+   "line": 139,
+   "end": 142,
+   "start": 135,
+   "kind": "theorem"
+  },
   "LowerSet.isRegular_iff": {
    "file": "TauCeti/Order/UpperLower.lean",
    "module": "TauCeti.Order.UpperLower",
@@ -11769,6 +11793,38 @@
    "start": 242,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.addHaar_eq_addHaar_closedBall_diam_div_two_iff_exists_ae_eq": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Isodiametric",
+   "line": 211,
+   "end": 223,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.addHaar_eq_addHaar_closedBall_diam_div_two_iff_exists_eq": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Isodiametric",
+   "line": 228,
+   "end": 249,
+   "start": 225,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.addHaar_le_addHaar_closedBall_diam_div_two": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Isodiametric",
+   "line": 82,
+   "end": 114,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.addHaar_le_ediam_div_two_pow_mul_addHaar_ball": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Isodiametric",
+   "line": 127,
+   "end": 142,
+   "start": 124,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.ae_tendsto_average_ball": {
    "file": "TauCeti/MeasureTheory/Covering/MovingBall.lean",
    "module": "TauCeti.MeasureTheory.Covering.MovingBall",
@@ -11783,6 +11839,14 @@
    "line": 105,
    "end": 144,
    "start": 101,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.exists_subset_closedBall_diam_div_two_of_addHaar_ge": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Isodiametric.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Isodiametric",
+   "line": 174,
+   "end": 205,
+   "start": 171,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant": {
@@ -36436,6 +36500,14 @@
    "start": 222,
    "kind": "theorem"
   },
+  "TauCeti.convex_steinerSymmetrization": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic",
+   "line": 208,
+   "end": 246,
+   "start": 207,
+   "kind": "theorem"
+  },
   "TauCeti.cosh_hyperbolicDist": {
    "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.Hyperbolic.ClosedForm",
@@ -41303,6 +41375,22 @@
    "start": 261,
    "kind": "theorem"
   },
+  "TauCeti.norm_fderiv_infDist_ae_eq_indicator": {
+   "file": "TauCeti/Analysis/Calculus/FDeriv/InfDist.lean",
+   "module": "TauCeti.Analysis.Calculus.FDeriv.InfDist",
+   "line": 96,
+   "end": 105,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_fderiv_infDist_eq_one": {
+   "file": "TauCeti/Analysis/Calculus/FDeriv/InfDist.lean",
+   "module": "TauCeti.Analysis.Calculus.FDeriv.InfDist",
+   "line": 36,
+   "end": 85,
+   "start": 33,
+   "kind": "theorem"
+  },
   "TauCeti.norm_jacobiSum_of_mul_ne_one": {
    "file": "TauCeti/NumberTheory/JacobiSum/Norm.lean",
    "module": "TauCeti.NumberTheory.JacobiSum.Norm",
@@ -41639,6 +41727,14 @@
    "start": 179,
    "kind": "def"
   },
+  "TauCeti.nullMeasurableSet_steinerSymmetrization": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic",
+   "line": 285,
+   "end": 290,
+   "start": 284,
+   "kind": "theorem"
+  },
   "TauCeti.numClasses_alternatingGroupFourClassData": {
    "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
    "module": "TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Alternating.Four",
@@ -41917,6 +42013,14 @@
    "line": 225,
    "end": 232,
    "start": 222,
+   "kind": "theorem"
+  },
+  "TauCeti.preimage_reflection_steinerSymmetrization": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic",
+   "line": 194,
+   "end": 205,
+   "start": 191,
    "kind": "theorem"
   },
   "TauCeti.productMap_bijective_of_constantCompositum_eq_top": {
@@ -42823,6 +42927,30 @@
    "start": 77,
    "kind": "theorem"
   },
+  "TauCeti.steinerSymmetrization": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic",
+   "line": 55,
+   "end": 57,
+   "start": 52,
+   "kind": "def"
+  },
+  "TauCeti.steinerSymmetrization_mono": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic",
+   "line": 108,
+   "end": 115,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "TauCeti.steinerSymmetrization_vadd_of_inner_eq_zero": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic",
+   "line": 160,
+   "end": 163,
+   "start": 159,
+   "kind": "theorem"
+  },
   "TauCeti.stereographic'_mem_maximalAtlas": {
    "file": "TauCeti/Geometry/Manifold/Instances/Sphere.lean",
    "module": "TauCeti.Geometry.Manifold.Instances.Sphere",
@@ -43438,6 +43566,14 @@
    "end": 77,
    "start": 73,
    "kind": "def"
+  },
+  "TauCeti.volume_steinerSymmetrization": {
+   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic",
+   "line": 294,
+   "end": 299,
+   "start": 292,
+   "kind": "theorem"
   },
   "TauCeti.w1p0Submodule": {
    "file": "TauCeti/Analysis/Sobolev/W1p/Zero.lean",
