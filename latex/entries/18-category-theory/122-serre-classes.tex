@@ -26,7 +26,7 @@ So a Serre class contains $0$, all objects isomorphic to one of its members, and
 
 \begin{proposition}[Properties of Serre classes]\label{prop:properties-of-serre-classes}
 \uses{def:serre-class, def:exact-sequence, def:exact-functor-abelian}
-\origin{\cite[Tags~02MP and~02MQ]{StacksProject}, for~(1), (2), and~(3)}
+\origin{\cite[Tag~02MO]{StacksProject}, for~(1); \cite[Tag~02MP]{StacksProject}, for~(2); \cite[Tag~02MQ]{StacksProject}, for the kernel in~(3)}
 Let $\mathcal S$ be a Serre class in $\mathcal A$.
 \begin{enumerate}
 \item If $X\to Y\to Z$ is exact at $Y$, and $X$ and $Z$ belong to $\mathcal S$, then $Y$ belongs to $\mathcal S$.
@@ -66,8 +66,8 @@ Let $\mathcal S$ be a Serre class in $\mathcal A$.
 \end{proposition}
 
 \begin{proof}
-\uses{def:serre-class, prop:properties-of-serre-classes, thm:snake-lemma, thm:squares-and-exact-sequences}
-(1) For $f\colon X\to Y$ and $g\colon Y\to Z$ there is an exact sequence
+\uses{def:serre-class, prop:properties-of-serre-classes, thm:kernels-and-cokernels-of-a-composite, thm:squares-and-exact-sequences}
+(1) For $f\colon X\to Y$ and $g\colon Y\to Z$ there is by Theorem~\ref{thm:kernels-and-cokernels-of-a-composite} an exact sequence
 \[
 0\to\ker f\to\ker gf\to\ker g\to\mathrm{coker}\,f\to\mathrm{coker}\,gf\to\mathrm{coker}\,g\to0 .
 \]
@@ -209,7 +209,7 @@ Let $\mathcal S$ be a Serre class in $\mathcal A$. For an object $M$ of $\mathca
 
 \begin{theorem}[Localising classes]\label{thm:localising-classes}
 \uses{def:closed-object, def:grothendieck-axioms, def:reflective-subcategory}
-\origin{\cite[Chapitre~III, Section~2, Lemme~2 and Propositions~3 and~4, pp.~371--372]{Gabriel1962}, for~(1) and~(2)}
+\origin{\cite[Chapitre~III, Section~2, Lemme~2 and Propositions~2 to~4, pp.~369--372]{Gabriel1962}, for~(1) and~(2); \cite[Chapitre~III, Section~4, Propositions~8 and~9, pp.~377--378]{Gabriel1962}, for~(3)}
 Let $\mathcal S$ be a Serre class in $\mathcal A$.
 \begin{enumerate}
 \item If $\mathcal S$ is localising, then the section functor $J\colon\mathcal A/\mathcal S\to\mathcal A$ is full, faithful, and left exact, and its values are, up to isomorphism, the $\mathcal S$-closed objects. For every object $X$ the unit $X\to JQX$ belongs to $W_{\mathcal S}$.

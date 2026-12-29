@@ -66,7 +66,7 @@ Let $\mathcal S$ be a Serre class in $\mathcal A$.
 :::
 
 :::{prf:proof}
-(1) For $f\colon X\to Y$ and $g\colon Y\to Z$ there is an exact sequence
+(1) For $f\colon X\to Y$ and $g\colon Y\to Z$ there is by {prf:ref}`thm-kernels-and-cokernels-of-a-composite` an exact sequence
 
 $$
 0\to\ker f\to\ker gf\to\ker g\to\mathrm{coker}\,f\to\mathrm{coker}\,gf\to\mathrm{coker}\,g\to0 .

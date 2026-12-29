@@ -110,7 +110,7 @@ A sequence of objects of $\Sigma R$ is determined by its length, and the composi
 :::{prf:definition} Additive Karoubi envelope
 :label: def-additive-karoubi-envelope
 
-The *additive Karoubi envelope* of $\mathcal C$ is the Karoubi envelope $\mathrm{Kar}(\mathrm{Mat}(\mathcal C))$ of its additive envelope. We write $K\colon\mathcal C\to\mathrm{Kar}(\mathrm{Mat}(\mathcal C))$ for the composite of the canonical functors.
+The *additive Karoubi envelope* of $\mathcal C$ is the Karoubi envelope $\mathrm{Kar}(\mathrm{Mat}(\mathcal C))$ of its additive envelope. We write $K\colon\mathcal C\to\mathrm{Kar}(\mathrm{Mat}(\mathcal C))$ for the composite of the canonical functors. If $\mathcal C$ is a $k$-linear category for a commutative ring $k$, then so is $\mathrm{Kar}(\mathrm{Mat}(\mathcal C))$, because the condition $e'fe=f$ on a morphism $f\colon(X,e)\to(X',e')$ is $k$-linear.
 :::
 
 :::{prf:theorem} Properties of the additive Karoubi envelope
@@ -169,7 +169,7 @@ A right module over $\mathcal C$ is a $k$-linear functor from $\mathcal C$ to th
 :label: ex-additive-envelopes
 
 1. Let $R$ be a ring and $n\ge1$. The ring $M_n(R)$ of matrices of size $n$ is the ring of endomorphisms of the right $R$-module $R^n$. Every finitely generated projective right $R$-module is a direct summand of a power of $R^n$. So by {prf:ref}`thm-projectivisation` the finitely generated projective right modules over $R$ and over $M_n(R)$ form equivalent categories. These are the additive Karoubi envelopes of $\Sigma R$ and $\Sigma M_n(R)$. By {prf:ref}`thm-modules-over-additive-envelopes` the categories of all right modules over $R$ and over $M_n(R)$ are equivalent too.
-1. Let $k$ be a field. The additive envelope of $\Sigma k$ is the category of vector spaces of finite dimension, up to equivalence. It is idempotent complete, since every subspace is a direct summand.
+1. Let $k$ be a field. The additive envelope of $\Sigma k$ is the category of vector spaces of finite dimension, up to equivalence. It is idempotent complete, since the image of an idempotent endomorphism of a vector space of finite dimension is again a vector space of finite dimension.
 1. Let $k$ be a field, and let $R=k\times k$. The module $k\times0$ is projective and not free. So the additive envelope of $\Sigma R$ is not idempotent complete.
 1. Let $\mathcal C$ be a category. The additive envelope of the free $\mathbb Z$-linear category $\mathbb Z[\mathcal C]$ is an additive category with a functor from $\mathcal C$, and it is universal with this property. For a category whose objects are curves and whose morphisms are surfaces with these curves as boundary, complexes in such an envelope are used to define homology groups of knots.
 
@@ -177,7 +177,7 @@ A right module over $\mathcal C$ is a $k$-linear functor from $\mathcal C$ to th
 
 % history
 
-In an exercise of a book of 1964, Freyd constructed the category of the rectilinear matrices of a preadditive category, noted that it has finite products, and stated that additive functors to additive categories extend to it, uniquely up to isomorphism (Exercise 2-A, p. 60 of {cite}`Freyd1964`). The next exercise adds the direct summands to an arbitrary category (Exercise 2-B, p. 61 of {cite}`Freyd1964`). Bar-Natan introduced the category of matrices under the name additive closure, for complexes of cobordisms (Definition 3.2 of {cite}`BarNatan2005`). Krause uses the equivalence of {prf:ref}`thm-projectivisation`, under the name projectivisation, to study decompositions into direct sums by means of projective modules (Proposition 2.3 of {cite}`Krause2015`).
+In an exercise of a book of 1964, Freyd constructed the category of the rectilinear matrices of a preadditive category, noted that it has finite products, and stated that additive functors to additive categories extend to it, uniquely up to isomorphism (Exercise 2-A, p. 60 of {cite}`Freyd1964`). The next exercise adds the direct summands to an arbitrary category (Exercise 2-B, p. 61 of {cite}`Freyd1964`). Bar-Natan used the category of matrices for complexes of cobordisms, and noted that it is often called the additive closure (Definition 3.2 of {cite}`BarNatan2005`). Krause uses the equivalence of {prf:ref}`thm-projectivisation`, under the name projectivisation, to study decompositions into direct sums by means of projective modules (Proposition 2.3 of {cite}`Krause2015`).
 
 % formalisation-note
 

@@ -17,7 +17,7 @@ Abelian categories are defined in Definition~\ref{def:abelian-category}. The \em
 
 \begin{definition}[Categories with normal monomorphisms and epimorphisms]\label{def:normal-category}
 \uses{def:initial-terminal, def:special-limits, def:special-morphisms}
-\origin{\cite[Section~2, p.~35]{Freyd1964}}
+\origin{\cite[Chapter~2, p.~35]{Freyd1964}}
 Let $\mathcal C$ be a category with a zero object. The \emph{kernel} of a morphism $f\colon A\to B$ is the equaliser of $f$ and $0$, and its \emph{cokernel} is the coequaliser of $f$ and $0$. A monomorphism is \emph{normal} if it is a kernel of some morphism, and an epimorphism is \emph{normal} if it is a cokernel of some morphism. On this page a \emph{normal category} is a category with a zero object in which every two objects have a product and a coproduct, every morphism has a kernel and a cokernel, and all monomorphisms and all epimorphisms are normal.
 \end{definition}
 
@@ -107,8 +107,8 @@ The first two assertions follow from the definitions. So the image of $f^{\mathr
 
 \begin{theorem}[Functors with values in an abelian category]\label{thm:categories-of-functors-are-abelian}
 \uses{def:abelian-category, def:functor-category, def:additive-category, def:exact-functor-abelian, def:exact-sequence}
-\origin{\cite[Theorem~5.11]{Freyd1964}, for additive functors to abelian groups}
-Let $\mathcal A$ be an abelian category and let $\mathcal J$ be a category.
+\origin{\cite[Theorem~5.11]{Freyd1964}, for additive functors from a small abelian category to abelian groups}
+Let $\mathcal A$ be an abelian category and let $\mathcal J$ be a small category.
 \begin{enumerate}
 \item The category of functors $\mathcal J\to\mathcal A$ is abelian. Kernels, cokernels, images, and finite direct sums are formed at every object of $\mathcal J$.
 \item A sequence $F\to G\to H$ of functors is exact if and only if the sequences $F(j)\to G(j)\to H(j)$ are exact for all objects $j$ of $\mathcal J$. So the evaluation functors $F\mapsto F(j)$ are exact.
@@ -143,11 +143,11 @@ Suppose (2). The kernel of an identity of $\mathcal B$ is a zero object, and so 
 \begin{theorem}[Transfer of abelian categories]\label{thm:transfer-of-abelian-categories}
 \uses{def:abelian-category, def:additive-category, def:adjunction, def:reflective-subcategory, def:equivalence-of-categories, def:exact-functor-abelian}
 \origin{\cite[Lemma~12.7.4]{StacksProject}}
-Let $\mathcal A$ be an abelian category, and let $\mathcal D$ be an additive category.
+Let $\mathcal A$ be an abelian category.
 \begin{enumerate}
-\item Let $R\colon\mathcal D\to\mathcal A$ be a functor, and let $L\colon\mathcal A\to\mathcal D$ be an additive functor that preserves kernels and cokernels, with $LR\cong1_{\mathcal D}$. Then $\mathcal D$ is an abelian category, and $L$ is exact. For a morphism $f$ of $\mathcal D$, a kernel of $f$ is $L(\ker Rf)$, and a cokernel of $f$ is $L(\mathrm{coker}\,Rf)$.
+\item Let $\mathcal D$ be an additive category, let $R\colon\mathcal D\to\mathcal A$ be a functor, and let $L\colon\mathcal A\to\mathcal D$ be an additive functor that preserves kernels and cokernels, with $LR\cong1_{\mathcal D}$. Then $\mathcal D$ is an abelian category, and $L$ is exact. For a morphism $f$ of $\mathcal D$, a kernel of $f$ is $L(\ker Rf)$, and a cokernel of $f$ is $L(\mathrm{coker}\,Rf)$.
 \item Let $\mathcal D$ be a full reflective subcategory of $\mathcal A$ for which the reflector $L\colon\mathcal A\to\mathcal D$ preserves kernels. Then $\mathcal D$ is abelian, the reflector is exact, and the inclusion functor is left exact.
-\item If there is an equivalence of categories between $\mathcal D$ and $\mathcal A$, then $\mathcal D$ is abelian.
+\item If $\mathcal D$ is an additive category and there is an equivalence of categories between $\mathcal D$ and $\mathcal A$, then $\mathcal D$ is abelian.
 \end{enumerate}
 \end{theorem}
 
@@ -155,15 +155,15 @@ Let $\mathcal A$ be an abelian category, and let $\mathcal D$ be an additive cat
 \uses{def:abelian-category, def:reflective-subcategory, cor:adjoints-abelian, thm:adjoints-preserve-limits, prop:additive-adjoint-functors, thm:functors-that-preserve-kernels, def:exact-functor-abelian}
 (1) Let $f$ be a morphism of $\mathcal D$. The functor $L$ maps a kernel and a cokernel of $Rf$ to a kernel and a cokernel of $LRf$, and $LRf$ is isomorphic to $f$. So $\mathcal D$ has kernels and cokernels. The canonical morphism of $LRf$ is the image under $L$ of the canonical morphism of $Rf$, because $L$ preserves kernels and cokernels. So it is an isomorphism. Hence $\mathcal D$ is abelian. An additive functor that preserves kernels and cokernels is exact.
 
-(2) Let $R$ be the inclusion functor. The counit $LR\to1$ is an isomorphism, because $\mathcal D$ is a full reflective subcategory. The left adjoint $L$ preserves all colimits by Theorem~\ref{thm:adjoints-preserve-limits}. So it preserves cokernels and finite direct sums, and it is additive. So~(1) applies. The right adjoint $R$ preserves limits, and so it is left exact.
+(2) The subcategory $\mathcal D$ is additive, because it is closed under finite limits up to isomorphism. Let $R$ be the inclusion functor. The counit $LR\to1$ is an isomorphism, because $\mathcal D$ is a full reflective subcategory. The left adjoint $L$ preserves all colimits by Theorem~\ref{thm:adjoints-preserve-limits}. So it preserves cokernels and finite direct sums, and it is additive. So~(1) applies. The right adjoint $R$ preserves limits, and so it is left exact.
 
 (3) An equivalence preserves limits and colimits, and it is an additive functor because it preserves finite direct sums. So~(1) applies.
 \end{proof}
 
 \begin{example}[Abelian categories from algebra]\label{ex:constructions-of-abelian-categories}
-\uses{thm:abelian-sheaves-site, thm:full-abelian-subcategories, thm:categories-of-functors-are-abelian, thm:transfer-of-abelian-categories, prop:criterion-for-abelian-categories, thm:category-of-modules-over-a-linear-category, thm:abelian-freyd-categories, prop:chain-conditions}
+\uses{thm:abelian-sheaves-site, thm:full-abelian-subcategories, thm:categories-of-functors-are-abelian, thm:transfer-of-abelian-categories, thm:category-of-modules-over-a-linear-category, prop:chain-conditions}
 \begin{enumerate}
-\item Let $\mathcal C$ be a small $k$-linear category. By Theorem~\ref{thm:categories-of-functors-are-abelian}(3) the category of right modules over $\mathcal C$ is abelian. For a category with one object this is the category of modules over a ring.
+\item Let $\mathcal C$ be a small $k$-linear category. A right module over $\mathcal C$ is the same as an additive functor $\mathcal C^{\mathrm{op}}\to\mathbf{Ab}$, because $r\in k$ acts on $M(X)$ by $M(r1_X)$. So the category of right modules over $\mathcal C$ is abelian by Theorem~\ref{thm:categories-of-functors-are-abelian}(3), as in Theorem~\ref{thm:category-of-modules-over-a-linear-category}. For a category with one object this is the category of modules over a ring.
 \item Let $R$ be a right Noetherian ring. Submodules, quotient modules, and finite direct sums of finitely generated right $R$-modules are finitely generated. So the finitely generated right $R$-modules form an abelian category by Theorem~\ref{thm:full-abelian-subcategories}. In the same way the torsion abelian groups and the finite abelian groups form abelian categories.
 \item The free abelian groups of finite rank form an additive category in which all morphisms have kernels and cokernels. The cokernel of $f\colon A\to B$ in this category is the quotient of $B/f(A)$ by its torsion subgroup. The multiplication by $2$ on $\mathbb Z$ is a monomorphism and an epimorphism of this category, and it is not an isomorphism. So the category is not abelian.
 \item Let $\mathcal C$ be a small category with a Grothendieck topology. The abelian sheaves form a full reflective subcategory of the category of functors $\mathcal C^{\mathrm{op}}\to\mathbf{Ab}$, and the reflector preserves kernels. So Theorem~\ref{thm:transfer-of-abelian-categories}(2) shows again that they form an abelian category, as in Theorem~\ref{thm:abelian-sheaves-site}. The inclusion functor is not exact in general, because the cokernel of a morphism of sheaves is the sheaf associated with the cokernel of presheaves.
@@ -176,4 +176,4 @@ Freyd's book of 1964 defines abelian categories by the conditions of Definition~
 
 % formalisation-note
 
-In Mathlib, the construction of the addition is in \nolinkurl{Mathlib/CategoryTheory/Abelian/NonPreadditive.lean}, by Markus Himmel, and abelian categories are in \nolinkurl{Mathlib/CategoryTheory/Abelian/Basic.lean}. The files \texttt{Opposite.lean}, \texttt{Subobject.lean}, \texttt{FunctorCategory.lean}, \texttt{Subcategory.lean}, and \texttt{Transfer.lean} of the same directory contain the other constructions. The links do not cover categories of additive functors and the converse direction of Theorem~\ref{thm:full-abelian-subcategories}.
+In Mathlib, the construction of the addition is in \nolinkurl{Mathlib/CategoryTheory/Abelian/NonPreadditive.lean}, by Markus Himmel, and abelian categories are in \nolinkurl{Mathlib/CategoryTheory/Abelian/Basic.lean}. The files \texttt{Opposite.lean}, \texttt{Subobject.lean}, \texttt{FunctorCategory.lean}, \texttt{Subcategory.lean}, and \texttt{Transfer.lean} of the same directory contain the other constructions. The links do not cover categories of additive functors. Theorem~\ref{thm:full-abelian-subcategories} has no link, because its sufficient condition is an instance without a name in \texttt{Subcategory.lean}, by Justus Springer.

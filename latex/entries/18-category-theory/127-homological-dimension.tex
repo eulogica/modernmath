@@ -49,7 +49,7 @@ The last statement is Theorem~\ref{thm:projective-objects-and-ext}.
 
 \begin{theorem}[Dimensions in a short exact sequence]\label{thm:projective-dimension-and-exact-sequences}
 \uses{def:projective-dimension, def:exact-sequence, def:projective-injective}
-\origin{\cite[Tag~065S]{StacksProject}, for modules}
+\origin{\cite[Tag~065S]{StacksProject}, for~(1) and modules}
 Let $0\to A'\to A\to A''\to0$ be an exact sequence in $\mathcal A$.
 \begin{enumerate}
 \item We have the inequalities
@@ -90,7 +90,7 @@ is exact. If two of the terms with a common neighbour vanish, then so does the n
 \uses{def:projective-dimension, thm:projective-dimension-and-resolutions, prop:closure-properties-of-projective-objects, def:exact-colimits-of-a-shape}
 (1) If $A$ is a retract of $B$, then $\mathrm{Ext}^n(A,C)$ is a retract of $\mathrm{Ext}^n(B,C)$. The groups $\mathrm{Ext}^n(A\oplus B,C)$ are the products of $\mathrm{Ext}^n(A,C)$ and $\mathrm{Ext}^n(B,C)$.
 
-(2) The inequality $\ge$ follows from~(1). Conversely, let $\operatorname{pd}(A_j)\le n$ for all $j$ and an integer $n\ge0$. By Theorem~\ref{thm:projective-dimension-and-resolutions} the objects $A_j$ have projective resolutions of length $n$. Their coproduct is a projective resolution of $\coprod_jA_j$ of length $n$, because coproducts of projective objects are projective.
+(2) The inequality $\ge$ follows from~(1). If all $A_j$ are zero, there is nothing to show. Conversely, let $\operatorname{pd}(A_j)\le n$ for all $j$ and an integer $n\ge0$. By Theorem~\ref{thm:projective-dimension-and-resolutions} the objects $A_j$ have projective resolutions of length $n$. Their coproduct is a projective resolution of $\coprod_jA_j$ of length $n$, because coproducts of projective objects are projective.
 \end{proof}
 
 \begin{theorem}[Projective dimension and resolutions]\label{thm:projective-dimension-and-resolutions}
@@ -115,12 +115,12 @@ Let $A$ be an object of $\mathcal A$ and let $n\ge0$.
 \begin{definition}[Global dimension]\label{def:global-dimension}
 \uses{def:ext-groups, def:projective-injective}
 \origin{\cite[Section~1.5]{ChenKrause2010}; \cite[Section~2.1]{Kanda2021}}
-The \emph{global dimension} $\operatorname{gldim}(\mathcal A)$ is the supremum of the integers $n\ge0$ for which there are objects $A$ and $B$ of $\mathcal A$ with $\mathrm{Ext}^n(A,B)\neq0$. This is the homological dimension of Definition~\ref{def:projective-injective}, if $\mathcal A$ is not zero. The category $\mathcal A$ is \emph{semisimple} if $\operatorname{gldim}(\mathcal A)\le0$, and it is \emph{hereditary} if $\operatorname{gldim}(\mathcal A)\le1$.
+The \emph{global dimension} $\operatorname{gldim}(\mathcal A)$ is the supremum of the integers $n\ge0$ for which there are objects $A$ and $B$ of $\mathcal A$ with $\mathrm{Ext}^n(A,B)\neq0$. If $\mathcal A$ is not zero and the supremum is finite, then it is the homological dimension of Definition~\ref{def:projective-injective}. The category $\mathcal A$ is \emph{semisimple} if $\operatorname{gldim}(\mathcal A)\le0$, and it is \emph{hereditary} if $\operatorname{gldim}(\mathcal A)\le1$.
 \end{definition}
 
 \begin{proposition}[Characterisations of the global dimension]\label{prop:global-dimension}
 \uses{def:global-dimension, def:projective-dimension, def:exact-sequence}
-\origin{\cite[Section~1.5]{ChenKrause2010}}
+\origin{\cite[Section~1.5]{ChenKrause2010}, for the first two sentences}
 We have
 \[
 \operatorname{gldim}(\mathcal A)=\sup_A\operatorname{pd}(A)=\sup_A\operatorname{id}(A),
@@ -135,7 +135,7 @@ The first statement is clear from the definitions. The second one follows from T
 
 \begin{theorem}[Global dimension and quotients of a generator]\label{thm:global-dimension-and-quotients-of-a-generator}
 \uses{def:global-dimension, def:projective-dimension, def:grothendieck-axioms}
-\origin{\cite[Tag~065T]{StacksProject}, for modules over a commutative ring}
+\origin{\cite[Tag~065T]{StacksProject}, for~(2) and modules over a commutative ring}
 Let $\mathcal A$ be a Grothendieck category with a generator $G$, and let $n\ge0$.
 \begin{enumerate}
 \item An object $A$ of $\mathcal A$ satisfies $\operatorname{id}(A)\le n$ if and only if $\mathrm{Ext}^{n+1}(G/U,A)=0$ for all subobjects $U$ of $G$.
@@ -205,8 +205,8 @@ under the epimorphism $X^{n-1}\to B^n$. This means that there is a morphism $v\c
 
 \history
 
-Cartan and Eilenberg study the dimension of modules, with the equivalence of the conditions on Ext groups and on resolutions \cite[Chapter~VI, Proposition~2.1]{CartanEilenberg1956}. Chen and Krause define the projective and the global dimension of an abelian category by Ext groups, and prove the characterisation of Theorem~\ref{thm:characterisations-of-projective-dimension} without the assumption that there are projective objects \cite[Section~1.5]{ChenKrause2010}. Kanda uses the same definition, and shows that the global dimension of a locally noetherian Grothendieck category is the global dimension of its category of noetherian objects \cite[Proposition~2.8]{Kanda2021}. The description of the derived category of a hereditary abelian category is taken from the notes of Krause \cite[Section~1.6]{Krause2007}. The statement on cyclic modules is in the Stacks Project, which refers for its proof to a paper of Auslander \cite[Tags~0D1U and~065T]{StacksProject}.
+Cartan and Eilenberg study the dimension of modules, with the equivalence of the conditions on Ext groups and on resolutions \cite[Chapter~VI, Proposition~2.1]{CartanEilenberg1956}. Chen and Krause define the projective and the global dimension of an abelian category by Ext groups, and prove the characterisation of Theorem~\ref{thm:characterisations-of-projective-dimension} without the assumption that there are projective objects \cite[Section~1.5]{ChenKrause2010}. Kanda defines the injective and the global dimension in the same way, and shows that the global dimension of a locally noetherian Grothendieck category is the global dimension of its category of noetherian objects \cite[Proposition~2.8]{Kanda2021}. Both texts give other values to the dimensions of zero objects than this page. The description of the derived category of a hereditary abelian category is taken from the notes of Krause \cite[Section~1.6]{Krause2007}. The statement on cyclic modules is in the Stacks Project. Its proof uses a lemma on unions of well-ordered families of submodules, for which the Stacks Project refers to a paper of Auslander \cite[Tags~0D1U and~065T]{StacksProject}.
 
 % formalisation-note
 
-In Mathlib, the projective and the injective dimension are in the files \nolinkurl{Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean}, by Jo\"el Riou and Nailin Guan, and \nolinkurl{Mathlib/CategoryTheory/Abelian/Injective/Dimension.lean}, by Nailin Guan. The links cover the definition, the inequalities for short exact sequences, and retracts and direct sums of two objects. They do not cover the resolutions, the global dimension, and the statements on hereditary categories.
+In Mathlib, the projective and the injective dimension are in the files \nolinkurl{Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean}, by Jo\"el Riou and Nailin Guan, and \nolinkurl{Mathlib/CategoryTheory/Abelian/Injective/Dimension.lean}, by Nailin Guan. The links cover the definition, the inequalities for short exact sequences, and retracts and direct sums of two objects. The characterisation by resolutions of finite length is in \nolinkurl{Mathlib/CategoryTheory/ObjectProperty/HasFiniteResolution/Projective.lean}, by Yongle Hu, and the criterion for the injective dimension of modules by the quotients of the ring is in \nolinkurl{Mathlib/Algebra/Category/ModuleCat/Ext/Baer.lean}, by Nailin Guan. The links do not cover the global dimension and the statements on hereditary categories.

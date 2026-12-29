@@ -100,7 +100,7 @@ An object $P$ of an abelian category $\mathcal A$ is projective if the functor $
 
 \begin{theorem}[Projective generators]\label{thm:projective-generators-and-modules}
 \uses{def:projective-injective, def:grothendieck-axioms, def:full-faithful, def:exact-functor-abelian}
-\origin{\cite[Theorem~4.44]{Freyd1964}, for~(2); \cite[Exercise~4-F, p.~106]{Freyd1964}, for~(3)}
+\origin{\cite[proof of Theorem~4.44]{Freyd1964}, for~(2); \cite[Exercise~4-F, p.~106]{Freyd1964}, for~(3)}
 Let $\mathcal A$ be an abelian category with a projective generator $P$, and let $R=\mathcal A(P,P)$.
 \begin{enumerate}
 \item The functor $h_P\colon\mathcal A\to\mathrm{Mod}(R)$ is exact and faithful.
@@ -133,7 +133,7 @@ The right module $R$ is a small projective generator of $\mathrm{Mod}(R)$, since
 
 \begin{theorem}[Embedding the opposite of a Grothendieck category]\label{thm:embedding-into-modules}
 \uses{def:grothendieck-axioms, def:full-faithful, def:exact-functor-abelian, def:opposite-category}
-\origin{\cite[Theorem~4.44]{Freyd1964}, in the dual form}
+\origin{\cite[proof of Theorem~4.44]{Freyd1964}, in the dual form}
 Let $\mathcal A$ be a Grothendieck category, and let $S$ be a set of objects of $\mathcal A$. There are a ring $R$ and an exact and faithful functor $H\colon\mathcal A^{\mathrm{op}}\to\mathrm{Mod}(R)$ such that the map
 \[
 \mathcal A(Y,X)\to\mathrm{Hom}_R(H(X),H(Y))
@@ -178,4 +178,4 @@ That a cocomplete abelian category with a small projective generator is a catego
 
 % formalisation-note
 
-In Mathlib, the Gabriel--Popescu theorem is in the file \nolinkurl{Mathlib/CategoryTheory/Abelian/GrothendieckCategory/ModuleEmbedding/GabrielPopescu.lean}, and the embedding of the opposite of a Grothendieck category is in the file \nolinkurl{Opposite.lean} of the same directory. The theorem of Freyd and Mitchell is in \nolinkurl{Mathlib/CategoryTheory/Abelian/FreydMitchell.lean}. All three are by Markus Himmel. The proof of the first theorem follows a short proof by Mitchell, and the third uses ind-objects, for which the documentation refers to the book of Kashiwara and Schapira. The links do not cover the converse direction of the characterisation of Grothendieck categories and the version for sets of objects of an abelian category.
+In Mathlib, the Gabriel--Popescu theorem is in the file \nolinkurl{Mathlib/CategoryTheory/Abelian/GrothendieckCategory/ModuleEmbedding/GabrielPopescu.lean}, and the embedding of the opposite of a Grothendieck category is in the file \nolinkurl{Opposite.lean} of the same directory. The theorem of Freyd and Mitchell is in \nolinkurl{Mathlib/CategoryTheory/Abelian/FreydMitchell.lean}. All three are by Markus Himmel. The proof of the first theorem follows a short proof by Mitchell, and the third uses ind-objects, for which the documentation refers to the book of Kashiwara and Schapira. The links do not cover the equivalence for a small projective generator, the converse direction of the characterisation of Grothendieck categories, and the version for sets of objects of an abelian category.

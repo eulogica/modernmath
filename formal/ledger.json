@@ -2745,6 +2745,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddCommGrpCat.leftExactFunctorForgetEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Category/Grp/LeftExactFunctor.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "thm:ind-objects-of-an-abelian-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddDissociated.randomisation",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Additive/Randomisation.lean",
@@ -19468,6 +19481,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Abelian.has_injective_coseparator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Generator/Abelian.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "cor:injective-coseparator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Abelian.image",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/Images.lean",
@@ -19897,6 +19923,19 @@
   "line": 43,
   "labels": [
    "thm:exact-functors-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.hasExactColimitsOfShape",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/HasExactLimitsOfShape.lean",
+  "kind": "lemma",
+  "line": 163,
+  "labels": [
+   "thm:exact-colimits-in-functor-and-sheaf-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -21989,6 +22028,19 @@
   "file": "Mathlib/CategoryTheory/Preadditive/Biproducts.lean",
   "kind": "def",
   "line": 758,
+  "labels": [
+   "thm:gaussian-elimination"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Biprod.gaussian'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Preadditive/Biproducts.lean",
+  "kind": "def",
+  "line": 747,
   "labels": [
    "thm:gaussian-elimination"
   ],
@@ -27543,6 +27595,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.fullSubcategoryInclusionLinear",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Linear/LinearFunctor.lean",
+  "kind": "instance",
+  "line": 115,
+  "labels": [
+   "prop:constructions-of-linear-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.functorCategoryMonoidalClosed",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorCategory/Complete.lean",
@@ -30486,13 +30551,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Ind.isSeparating_range_yoneda",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Generator/Indization.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "thm:ind-objects-of-an-abelian-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Ind.leftExactFunctorEquivalence",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Indization/Category.lean",
   "kind": "def",
   "line": 310,
   "labels": [
-   "thm:ind-left-exact"
+   "thm:ind-left-exact",
+   "thm:ind-objects-of-an-abelian-category"
   ],
   "sha256": null,
   "group": 2,
@@ -30505,7 +30584,21 @@
   "kind": "def",
   "line": 102,
   "labels": [
-   "def:ind-object"
+   "def:ind-object",
+   "thm:ind-objects-of-an-abelian-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Ind.yoneda.fullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/Category.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "thm:ind-objects-of-an-abelian-category"
   ],
   "sha256": null,
   "group": 2,
@@ -33393,6 +33486,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.BinaryBicone.isColimitInlCokernelCofork",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/BinaryBiproducts.lean",
+  "kind": "def",
+  "line": 828,
+  "labels": [
+   "thm:recognition-of-direct-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.BinaryBicone.isLimitSndKernelFork",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/BinaryBiproducts.lean",
+  "kind": "def",
+  "line": 822,
+  "labels": [
+   "thm:recognition-of-direct-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.BinaryCoproductDisjoint",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Shapes/DisjointCoproduct.lean",
@@ -33770,6 +33889,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.HasWeakKernel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/WeakLimits/WeakKernels.lean",
+  "kind": "abbrev",
+  "line": 38,
+  "labels": [
+   "def:weak-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.HasWeakKernels",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/WeakLimits/WeakKernels.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "def:weak-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.HasZeroMorphisms",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Shapes/ZeroMorphisms.lean",
@@ -33803,6 +33948,19 @@
   "line": 58,
   "labels": [
    "def:ind-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.IsBilimit.total",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Preadditive/Biproducts.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:recognition-of-direct-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -35641,6 +35799,58 @@
   "line": 918,
   "labels": [
    "thm:strong-epi-mono-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.weakKernel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/WeakLimits/WeakKernels.lean",
+  "kind": "abbrev",
+  "line": 57,
+  "labels": [
+   "def:weak-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.weakKernel.lift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/WeakLimits/WeakKernels.lean",
+  "kind": "abbrev",
+  "line": 78,
+  "labels": [
+   "def:weak-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.weakKernel.lift_ι",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/WeakLimits/WeakKernels.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "def:weak-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.weakKernel.ι",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/WeakLimits/WeakKernels.lean",
+  "kind": "abbrev",
+  "line": 61,
+  "labels": [
+   "def:weak-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -39160,6 +39370,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.NonPreadditiveAbelian.epiIsCokernelOfKernel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/NonPreadditive.lean",
+  "kind": "def",
+  "line": 189,
+  "labels": [
+   "lem:kernels-in-a-normal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NonPreadditiveAbelian.monoIsKernelOfCokernel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/NonPreadditive.lean",
+  "kind": "def",
+  "line": 199,
+  "labels": [
+   "lem:kernels-in-a-normal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.NonPreadditiveAbelian.preadditive",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/NonPreadditive.lean",
@@ -39167,6 +39403,58 @@
   "line": 402,
   "labels": [
    "thm:normal-categories-are-abelian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NormalEpiCategory.hasCoequalizers",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Equalizers.lean",
+  "kind": "instance",
+  "line": 297,
+  "labels": [
+   "lem:kernels-in-a-normal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NormalEpiCategory.mono_of_zero_kernel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Equalizers.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "lem:kernels-in-a-normal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NormalMonoCategory.epi_of_zero_cokernel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Equalizers.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "lem:kernels-in-a-normal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NormalMonoCategory.hasEqualizers",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Equalizers.lean",
+  "kind": "instance",
+  "line": 138,
+  "labels": [
+   "lem:kernels-in-a-normal-category"
   ],
   "sha256": null,
   "group": 2,
@@ -39683,6 +39971,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.hasFiniteResolutionOfLength",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/ObjectProperty/HasFiniteResolution/Basic.lean",
+  "kind": "inductive",
+  "line": 54,
+  "labels": [
+   "thm:projective-dimension-and-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.hasFiniteResolutionOfLength.iff_hasProjectiveDimensionLE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/ObjectProperty/HasFiniteResolution/Projective.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "thm:projective-dimension-and-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.ihom_obj",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Subcategory.lean",
@@ -39833,6 +40147,19 @@
   "line": 57,
   "labels": [
    "def:serre-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.rightOrthogonal_cokernel_sSup",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/OrthogonalClosed.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "thm:characterisation-of-torsion-classes"
   ],
   "sha256": null,
   "group": 2,
@@ -42424,6 +42751,7 @@
   "line": 79,
   "labels": [
    "thm:abelian-sheaves-site",
+   "thm:constructions-of-grothendieck-categories",
    "thm:sheaves-injectives"
   ],
   "sha256": null,
@@ -48243,6 +48571,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.isLeftAdjoint_of_preservesColimits_of_isSeparating",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "cor:adjoints-between-grothendieck-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.isMonHom_ofIso",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
@@ -49169,6 +49510,19 @@
   "line": 588,
   "labels": [
    "thm:associated-sheaf"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.preservesFiniteColimits_preadditiveCoyonedaObj_of_projective",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Basic.lean",
+  "kind": "instance",
+  "line": 40,
+  "labels": [
+   "thm:projective-objects-in-abelian-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -160101,6 +160455,19 @@
   "labels": [
    "ex:adjunctions-in-bicategories",
    "thm:extension-of-scalars-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ModuleCat.hasInjectiveDimensionLT_iff_quotients",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Category/ModuleCat/Ext/Baer.lean",
+  "kind": "lemma",
+  "line": 153,
+  "labels": [
+   "thm:global-dimension-and-quotients-of-a-generator"
   ],
   "sha256": null,
   "group": 2,

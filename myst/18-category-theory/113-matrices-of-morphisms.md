@@ -11,7 +11,7 @@ This page contains the following statements.
 * {prf:ref}`thm-commutative-group-objects-and-additive-categories` describes additive categories by commutative group objects.
 * {prf:ref}`ex-matrices-of-morphisms` contains examples from algebra.
 
-Throughout, $\mathcal C$ is a preadditive category ({prf:ref}`def-additive-category`), unless something else is stated.
+Throughout, $\mathcal C$ is a preadditive category ({prf:ref}`def-additive-category`), unless something else is stated. A *kernel* of a morphism $f$ is an equaliser of $f$ and $0$, and a *cokernel* is a coequaliser of $f$ and $0$, also if $\mathcal C$ has no zero object.
 
 ## Direct sums and matrices
 
@@ -200,7 +200,7 @@ Now let $+$ be any family of operations as in the statement. Then $p_1(s_1p_1+s_
 
 % history
 
-Freyd starts from a definition of abelian categories without an addition, defines two additions by the diagonal and the codiagonal, and shows that they are equal and make the sets of morphisms abelian groups (Section 2.3 of {cite}`Freyd1964`). An exercise of the same book states the uniqueness of the addition for categories in which finite products and coproducts agree, and notes that in this generality the sets of morphisms are only commutative monoids (Exercise 2-A, p. 60 of {cite}`Freyd1964`). Another exercise treats groups in a category with finite products (Exercise 2-C, pp. 61–63 of {cite}`Freyd1964`). Lack proved that a category with a zero object and with finite products and coproducts is semiadditive as soon as there is any natural isomorphism between the coproduct and the product of two objects {cite:p}`Lack2012`, and Karvonen defined direct sums in an arbitrary category, without a zero object or an addition {cite:p}`Karvonen2020`. Krause lists the equivalence of direct sums, products, and coproducts for preadditive categories (Lemma 2.1 of {cite}`Krause2015`).
+Freyd starts from a definition of abelian categories without an addition, defines two additions by the diagonal and the codiagonal, and shows that they are equal and make the sets of morphisms abelian groups (Section 2.3 of {cite}`Freyd1964`). An exercise of the same book states the uniqueness of the addition for categories in which finite products and coproducts agree, and notes that in this generality the sets of morphisms are only commutative monoids (Exercise 2-A, p. 60 of {cite}`Freyd1964`). Another exercise treats groups in a category with finite products (Exercise 2-C, pp. 61–63 of {cite}`Freyd1964`). Lack proved that a category with finite products and coproducts is semiadditive as soon as there is any natural isomorphism between the coproduct and the product of two objects, and that the zero object need not be assumed (Theorem 5 of {cite}`Lack2012`), and Karvonen defined direct sums in an arbitrary category, without a zero object or an addition {cite:p}`Karvonen2020`. Krause lists the equivalence of direct sums, products, and coproducts for additive categories (Lemma 2.1 of {cite}`Krause2015`).
 
 Bar-Natan stated Gaussian elimination for complexes over an additive category in order to compute Khovanov homology with a computer (Lemma 4.2 of {cite}`BarNatan2007`). There a complex is simplified step by step, by removing the isomorphisms that appear in the matrices of its differentials.
 

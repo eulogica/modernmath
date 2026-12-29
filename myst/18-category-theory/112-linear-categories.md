@@ -34,7 +34,7 @@ A $k$-linear category is preadditive ({prf:ref}`def-additive-category`), and a $
 
 Let $\mathcal C$ be a preadditive category. The *centre* $Z(\mathcal C)$ of $\mathcal C$ consists of the natural transformations from the identity functor of $\mathcal C$ to itself. These are the families $z=(z_X)$ of endomorphisms $z_X\colon X\to X$ with $fz_X=z_Yf$ for all $f\colon X\to Y$.
 
-1. With the addition and the composition of the components, $Z(\mathcal C)$ is a commutative ring.
+1. With the addition and the composition of the components, $Z(\mathcal C)$ is a commutative ring. If $\mathcal C$ is not small, its elements may form a proper class.
 1. The structures of a $k$-linear category on $\mathcal C$ with the given addition correspond to the homomorphisms of rings $\varphi\colon k\to Z(\mathcal C)$. The homomorphism that corresponds to a $k$-linear structure is $\varphi(r)_X=r1_X$, and $\varphi$ determines the structure by $rf=f\varphi(r)_X=\varphi(r)_Yf$ for $f\colon X\to Y$.
 
 :::
@@ -149,7 +149,7 @@ In each case the morphisms from one object to another form a submodule of a modu
 
 Let $\mathcal C$ be a category. Let $k[\mathcal C]$ have the same objects as $\mathcal C$, and let its morphisms from $X$ to $Y$ be the elements of the free $k$-module on the set $\mathcal C(X,Y)$. The composition of $k[\mathcal C]$ is the $k$-bilinear map that extends the composition of $\mathcal C$.
 
-1. This is a $k$-linear category, and the inclusions $\mathcal C(X,Y)\subseteq k[\mathcal C](X,Y)$ define a functor $J\colon\mathcal C\to k[\mathcal C]$.
+1. This is a $k$-linear category, and the canonical maps $\mathcal C(X,Y)\to k[\mathcal C](X,Y)$ define a functor $J\colon\mathcal C\to k[\mathcal C]$.
 1. For every $k$-linear category $\mathcal D$ and every functor $F\colon\mathcal C\to\mathcal D$ there is a unique $k$-linear functor $\overline F\colon k[\mathcal C]\to\mathcal D$ with $\overline FJ=F$. For two functors $F$ and $G$ from $\mathcal C$ to $\mathcal D$, the natural transformations from $\overline F$ to $\overline G$ are the same as the natural transformations from $F$ to $G$.
 
 :::
@@ -219,7 +219,7 @@ Let $\mathcal C$ be a small $k$-linear category.
 
 % history
 
-In an exercise of a book of 1964, Freyd defined pre-additive categories by an addition of the morphisms with a common source and target, subject to the distributive laws, and called a functor between them additive if it preserves this addition (Exercise 2-A, p. 60 of {cite}`Freyd1964`). The foreword to the reprint adds that this exercise was rewritten for the second printing, and that the first printing had used the word monoidal for these categories. The same book shows that a functor between abelian categories that preserves kernels is additive (Theorem 3.12 of {cite}`Freyd1964`), that the additive functors from a small abelian category to the category of abelian groups form an abelian category (Theorem 5.11 of {cite}`Freyd1964`), and that the Yoneda lemma holds for them (Theorem 5.34 of {cite}`Freyd1964`). Mitchell regarded preadditive categories as rings with several objects {cite:p}`Mitchell1972`. Garkusha calls the categories of additive functors from a small preadditive category to the category of abelian groups module categories, and represents every Grothendieck category as a quotient category of such a category (Introduction and Theorem 4.1 of {cite}`Garkusha2001`).
+In an exercise of a book of 1964, Freyd defined a pre-additive category as a category with a zero object and an addition of the morphisms with a common source and target, subject to the distributive laws, and called a functor between them additive if it preserves this addition (Exercise 2-A, p. 60 of {cite}`Freyd1964`). The foreword to the reprint adds that this exercise was rewritten for the second printing, and that the first printing had used the word monoidal for these categories. The same book shows that a functor between abelian categories that preserves kernels is additive (Theorem 3.12 of {cite}`Freyd1964`), that the additive functors from a small abelian category to the category of abelian groups form an abelian category (Theorem 5.11 of {cite}`Freyd1964`), and that the Yoneda lemma holds for them (Theorem 5.34 of {cite}`Freyd1964`). Mitchell regarded preadditive categories as rings with several objects {cite:p}`Mitchell1972`. Garkusha calls the categories of additive functors from a small preadditive category to the category of abelian groups module categories, and represents every Grothendieck category as a quotient category of such a category (Introduction and Theorem 4.1 of {cite}`Garkusha2001`).
 
 Bar-Natan formed linear combinations of the morphisms of a category of cobordisms in order to construct Khovanov's homology for tangles (Section 3 of {cite}`BarNatan2005`). The Stacks Project defines linear categories as a preparation for differential graded categories (Tag 09MI of {cite}`StacksProject`).
 

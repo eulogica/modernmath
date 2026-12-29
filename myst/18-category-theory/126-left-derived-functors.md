@@ -41,7 +41,7 @@ Let $f\colon A\to B$ be a morphism of $\mathcal A$. Let $P$ be a complex of proj
 :::
 
 :::{prf:proof}
-(1) Let $Q_{-1}=B$ and $d_0=\eta$ on $Q_0$. We use the following fact. Let $n\ge0$ and let $g\colon P_n\to Q_{n-1}$ be a morphism with $d_{n-1}g=0$, where the condition is empty for $n=0$. Then $g$ factors through the image of $d_n\colon Q_n\to Q_{n-1}$ by exactness, and as $P_n$ is projective, there is a morphism $h\colon P_n\to Q_n$ with $d_nh=g$.
+(1) Let $Q_{-1}=B$ and $d_0=\eta$ on $Q_0$. We use the following fact. Let $n\ge0$, let $R$ be a projective object, and let $g\colon R\to Q_{n-1}$ be a morphism with $d_{n-1}g=0$, where the condition is empty for $n=0$. Then $g$ factors through the image of $d_n\colon Q_n\to Q_{n-1}$ by exactness, and as $R$ is projective, there is a morphism $h\colon R\to Q_n$ with $d_nh=g$.
 
 For $g=f\varepsilon$ we obtain $\varphi_0$. If $\varphi_0,\dots,\varphi_{n-1}$ are constructed, then $g=\varphi_{n-1}d_n$ satisfies $d_{n-1}g=0$, since $d_{n-1}\varphi_{n-1}d_n=\varphi_{n-2}d_{n-1}d_n=0$ for $n\ge2$, and $\eta\varphi_0d_1=f\varepsilon d_1=0$ for $n=1$. So there is a morphism $\varphi_n$ with $d_n\varphi_n=\varphi_{n-1}d_n$.
 

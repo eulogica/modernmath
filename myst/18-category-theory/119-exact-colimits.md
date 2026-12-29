@@ -166,7 +166,7 @@ The projection from the kernel of the last morphism to $X$ is an isomorphism.
 
 Let $\mathcal J$ be a small category for which $\mathcal A$ has exact colimits of shape $\mathcal J$.
 
-1. For every category $\mathcal C$ the category of functors $\mathcal C\to\mathcal A$ has exact colimits of shape $\mathcal J$.
+1. For every small category $\mathcal C$ the category of functors $\mathcal C\to\mathcal A$ has exact colimits of shape $\mathcal J$.
 1. Let $\mathcal D$ be a full reflective subcategory of $\mathcal A$ whose reflector preserves kernels. Then the abelian category $\mathcal D$ has exact colimits of shape $\mathcal J$.
 1. Let $\mathcal C$ be a small category with a Grothendieck topology. The category of sheaves of abelian groups on $\mathcal C$ satisfies AB 5).
 
@@ -177,7 +177,7 @@ Let $\mathcal J$ be a small category for which $\mathcal A$ has exact colimits o
 
 (2) The category $\mathcal D$ is abelian by {prf:ref}`thm-transfer-of-abelian-categories`(2). Let $R$ be the inclusion functor and $L$ the reflector. The colimit of a functor $F\colon\mathcal J\to\mathcal D$ is $L(\mathrm{colim}\,RF)$. The functor $R$ is left exact, and $\mathrm{colim}$ and $L$ are exact. So the colimit in $\mathcal D$ is left exact, and {prf:ref}`prop-exact-colimits-basic`(1) applies.
 
-(3) Filtered colimits of abelian groups are exact, because they commute with finite limits. So by (1) the category of functors $\mathcal C^{\mathrm{op}}\to\mathbf{Ab}$ has exact filtered colimits. The sheaves form a full reflective subcategory whose reflector preserves kernels, and so (2) applies. Coproducts exist by the same construction.
+(3) The functor $\mathbf{Ab}\to\mathbf{Set}$ preserves and reflects filtered colimits and finite limits. Filtered colimits commute with finite limits in $\mathbf{Set}$, and so they commute with them in $\mathbf{Ab}$. Hence filtered colimits of abelian groups are exact. So by (1) the category of functors $\mathcal C^{\mathrm{op}}\to\mathbf{Ab}$ has exact filtered colimits. The sheaves form a full reflective subcategory whose reflector preserves kernels, and so (2) applies. Coproducts exist by the same construction, and AB 5) follows from {prf:ref}`thm-equivalent-forms-of-ab5`.
 :::
 
 :::{prf:example} Exact and inexact limits and colimits
@@ -196,4 +196,4 @@ Grothendieck stated the axioms AB 4) and AB 5) in the form of conditions on mono
 
 % formalisation-note
 
-In Mathlib, exact colimits of a given shape and Grothendieck's axioms are in the directory `Mathlib/CategoryTheory/Abelian/GrothendieckAxioms`, by Dagur Asgeirsson, Isaac Hernando, Markus Himmel, Coleton Kotch, Joël Riou, and Adam Topaz. The axioms are stated there for diagrams whose size is bounded by given universes. The links do not cover the conditions on subobjects in {prf:ref}`thm-equivalent-forms-of-ab5` and the examples.
+In Mathlib, exact colimits of a given shape are in `Mathlib/CategoryTheory/Limits/HasExactLimitsOfShape.lean`, and Grothendieck's axioms are in the directory `Mathlib/CategoryTheory/Abelian/GrothendieckAxioms`. The authors are Dagur Asgeirsson, Isaac Hernando, Markus Himmel, Coleton Kotch, Joël Riou, and Adam Topaz. The axioms are stated there for diagrams whose size is bounded by given universes. For {prf:ref}`thm-equivalent-forms-of-ab5` the links cover only condition (2), for Grothendieck categories, and not the equivalence of the conditions. They do not cover the examples.

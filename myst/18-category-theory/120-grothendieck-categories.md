@@ -38,7 +38,7 @@ Let $\mathcal A$ be a Grothendieck category with a generator $G$.
 
 (4) This is {prf:ref}`thm-ab5-implies-ab4`.
 
-(5) By {prf:ref}`thm-transfer-of-abelian-categories`(3) the category is abelian, and an equivalence preserves colimits, exactness, and generators.
+(5) The addition of morphisms is transported along the equivalence, and so the category is additive. By {prf:ref}`thm-transfer-of-abelian-categories`(3) it is abelian, and an equivalence preserves colimits, exactness, and generators.
 :::
 
 :::{prf:corollary} Adjoint functors and representable functors
@@ -211,7 +211,7 @@ By AB 5) and Zorn's lemma there is also a maximal subobject $C$ of $I$ with $C\c
 1. In $\mathbf{Ab}$ the group $\mathbb Z$ is a generator, and the injective objects are the divisible groups. The group $\mathbb Q$ is the injective envelope of $\mathbb Z$, since every nonzero subgroup of $\mathbb Q$ contains a nonzero integer. The Prüfer group $\mathbb Z[1/p]/\mathbb Z$ is the injective envelope of $\mathbb Z/p$, and $\mathbb Q/\mathbb Z$ is an injective coseparator.
 1. The torsion abelian groups form a Grothendieck category with the generator $\bigoplus_{n\ge1}\mathbb Z/n$. The only projective object is $0$. Indeed, a projective object is a direct summand of a direct sum of finite cyclic groups, and so it is itself a direct sum of cyclic groups of prime power order. But $\mathbb Z/p^k$ is not projective for $k\ge1$, because the epimorphism $\mathbb Z/p^{k+1}\to\mathbb Z/p^k$ does not split.
 1. The category $\mathbf{Ab}^{\mathrm{op}}$ satisfies AB 4) and has a generator, by {prf:ref}`cor-injective-coseparator` for $\mathbf{Ab}$. It is not a Grothendieck category, because it does not satisfy AB 5) ({prf:ref}`ex-exact-colimits`).
-1. The finitely generated abelian groups form an abelian category with the generator $\mathbb Z$ that is not a Grothendieck category, because it does not have infinite coproducts. Its category of ind-objects is equivalent to $\mathbf{Ab}$, because every abelian group is the filtered colimit of its finitely generated subgroups.
+1. The finitely generated abelian groups form an abelian category with the generator $\mathbb Z$ that is not a Grothendieck category, because it does not have infinite coproducts. Its category of ind-objects is equivalent to $\mathbf{Ab}$. Indeed, every abelian group is the filtered colimit of its finitely generated subgroups. A finitely generated abelian group $A$ is finitely presented, and so $\mathrm{Hom}(A,-)$ preserves filtered colimits.
 
 :::
 
@@ -223,4 +223,4 @@ Gabriel's thesis develops the theory of these categories, under the name of cate
 
 % formalisation-note
 
-In Mathlib, Grothendieck categories are in the directory `Mathlib/CategoryTheory/Abelian/GrothendieckCategory`. The definition is by Paul Reichert, and the existence of enough injective objects is by Joël Riou. The proof in Mathlib shows that every monomorphism is a transfinite composite of pushouts of the inclusions of subobjects of the generator, and then it applies the small object argument. The theorem that the ind-objects of a small abelian category form a Grothendieck category is by Markus Himmel. The links do not cover injective envelopes and the comparison of ind-objects with left exact functors to abelian groups.
+In Mathlib, Grothendieck categories are in the directory `Mathlib/CategoryTheory/Abelian/GrothendieckCategory`. The definition is by Paul Reichert, and the existence of enough injective objects is by Joël Riou. The proof in Mathlib shows that every monomorphism is a transfinite composite of pushouts of the inclusions of subobjects of the generator, and then it applies the small object argument. The theorem that the ind-objects of a small abelian category form a Grothendieck category is by Markus Himmel. The comparison of ind-objects with left exact functors is stated in Mathlib for functors with values in sets. The links do not cover injective envelopes, and the constructions of {prf:ref}`thm-constructions-of-grothendieck-categories` are there only for sheaves and for modules.
