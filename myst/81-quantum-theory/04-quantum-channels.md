@@ -381,7 +381,7 @@ $\dim H\geq2$ there is no channel that maps every pure state $\rho$ of $H$ to $\
 :::{prf:proof}
 Let $V\colon H\to H\otimes H\otimes E$ be an isometry with $\Phi(X)=\operatorname{tr}_E(VXV^*)$. The unit vector $Vv$ has the reduced state $\theta_{v\otimes
 v,\,v\otimes v}$ on $H\otimes H$, which is pure. By {prf:ref}`prop-pure-reduced-state`(2) it is a product $x\otimes a$ with unit vectors $x$ and $a$, and
-$\theta_{x,x}=\theta_{v\otimes v,\,v\otimes v}$. So $x$ is a multiple of $v\otimes v$, and we may take $Vv=v\otimes v\otimes a$. In the same way $Vw=w\otimes w\otimes b$ with a unit
+$\theta_{x,x}=\theta_{v\otimes v,\,v\otimes v}$. So $x$ is a multiple of $v\otimes v$ by {prf:ref}`prop-same-pure-state`(1), and we may take $Vv=v\otimes v\otimes a$. In the same way $Vw=w\otimes w\otimes b$ with a unit
 vector $b$. Hence $\langle v,w\rangle=\langle Vv,Vw\rangle=\langle v,w\rangle^2\langle a,b\rangle$. So $c=|\langle v,w\rangle|$ satisfies $c\leq c^2$ and $c\leq1$, which gives
 $c=0$ or $c=1$. In the second case the pure states are equal by {prf:ref}`prop-same-pure-state`(2).
 :::
