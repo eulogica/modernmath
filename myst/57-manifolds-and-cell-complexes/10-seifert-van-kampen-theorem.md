@@ -295,7 +295,7 @@ Let $n\ge2$, and let the space $Y$ be obtained from a topological space $X$ by a
 :::{prf:proof}
 Let $\Phi_j\colon D^n\to Y$ be the characteristic maps and $E^n=D^n\setminus S^{n-1}$. Let $V=Y\setminus X$, and let $U$ be the complement of the closed set $\{\Phi_j(0)\mid j\in J\}$ in $Y$. The sets $U$ and $V$ are open and cover $Y$. The set $V$ is homeomorphic to the sum of the open discs $V_j=\Phi_j(E^n)$, and $U\cap V$ is the sum of the sets $V_j^\circ=\Phi_j(E^n\setminus\{0\})$. For $t\in[0,1]$ let $r_t\colon U\to U$ be the identity map on $X$, and let $r_t(\Phi_j(z))=\Phi_j((1-t)z+tz/\|z\|)$ for $z\in D^n\setminus\{0\}$. By {prf:ref}`thm-quotient-map-product` the map $(u,t)\mapsto r_t(u)$ is continuous. So $r=r_1$ is a retraction of $U$ onto $X$, which is homotopic to the identity map of $U$ relative to $X$.
 
-(1) Let $\gamma$ be a path in $Y$ with end points in $X$. As in the proof of {prf:ref}`thm-fundamental-group-gluing-cylinders` there is a subdivision of $[0,1]$ such that $\gamma$ maps every one of its intervals into $U$ or into $V$ and such that all points of the subdivision are mapped into $U$. A part $\sigma$ of $\gamma$ in $V$ is a path in one of the sets $V_j$ with end points in $V_j^\circ$. Since $n\ge2$, the set $E^n\setminus\{0\}$ is path-connected, and there is a path $\sigma'$ in $V_j^\circ$ with the same end points. The convex set $E^n$ is simply connected, so $\sigma$ and $\sigma'$ are homotopic. Hence $\gamma$ is homotopic to a path $\gamma'$ in $U$. The path $r\circ\gamma'$ lies in $X$, and it is homotopic to $\gamma'$ relative to $\{0,1\}$, because the maps $r_t$ are the identity on $X$.
+(1) Let $\gamma$ be a path in $Y$ with end points in $X$. By {prf:ref}`thm-lebesgue-number` there is a subdivision of $[0,1]$ such that $\gamma$ maps every one of its intervals into $U$ or into $V$. We choose one with the smallest number of points. Then $\gamma$ maps every inner point of the subdivision into $U\cap V$. Otherwise the two neighbouring intervals would be mapped into the same one of the sets $U$ and $V$, and the point could be omitted. The end points of $\gamma$ lie in $X\subseteq U$. So a part $\sigma$ of $\gamma$ in $V$ is a path in one of the sets $V_j$ with end points in $V_j^\circ$. Since $n\ge2$, the set $E^n\setminus\{0\}$ is path-connected, and there is a path $\sigma'$ in $V_j^\circ$ with the same end points. The convex set $E^n$ is simply connected, so $\sigma$ and $\sigma'$ are homotopic. Hence $\gamma$ is homotopic to a path $\gamma'$ in $U$. The path $r\circ\gamma'$ lies in $X$, and it is homotopic to $\gamma'$ relative to $\{0,1\}$, because the maps $r_t$ are the identity on $X$.
 
 (2) and (3). By (1) the homomorphism $i_*$ is surjective. Let $N$ be the normal closure in (3) if $n=2$, and let $N$ be trivial if $n\ge3$. The loop $\omega_j$ is null-homotopic in $Y$, since $\Phi_j$ extends $\varphi_j$ to the simply connected space $D^2$. So $N\subseteq\ker i_*$. Let $H=\pi_1(X,x)/N$ and let $\psi\colon\pi_1(X,x)\to H$ be the projection. We construct a homomorphism $\Psi\colon\pi_1(Y,x)\to H$ with $\Psi\circ i_*=\psi$. Then $\ker i_*\subseteq N$, and the proof is complete.
 
@@ -335,7 +335,7 @@ For $n\ge2$ the space $X_n$ is obtained from $X_{n-1}$ by attaching $n$-cells ({
 :::{prf:example} Polygons with glued sides
 :label: ex-fundamental-groups-of-surfaces
 
-Let $m\ge1$, and let $w=s_1^{\varepsilon_1}\cdots s_m^{\varepsilon_m}$ with $\varepsilon_k\in\{1,-1\}$ be a word in the letters of a finite set $S$ in which every letter occurs. We regard the disc $D^2$ as a polygon with the vertices $v_k=e^{2\pi ik/m}$ for $0\le k\le m$, where $v_m=v_0$, and with the $m$ arcs between $v_{k-1}$ and $v_k$ as sides. The $k$-th side is parametrised by $\lambda_k(t)=e^{2\pi i(k-1+t)/m}$ if $\varepsilon_k=1$ and by $\lambda_k(t)=e^{2\pi i(k-t)/m}$ if $\varepsilon_k=-1$. Let $X_w$ be the quotient space of $D^2$ in which $\lambda_k(t)$ is identified with $\lambda_l(t)$ for all $t\in[0,1]$ whenever $s_k=s_l$. Suppose that these identifications make all vertices equal. Then the image of $S^1$ in $X_w$ is a graph with one $0$-cell and one loop for each letter, and $X_w$ is the presentation complex of $\langle S\mid w\rangle$. Indeed the canonical map from $D^2$ to the presentation complex is a surjective continuous map from a compact space to a Hausdorff space, and it makes the same identifications. So $\pi_1(X_w)\cong\langle S\mid w\rangle$ by {prf:ref}`thm-groups-as-fundamental-groups`.
+Let $m\ge1$, and let $w=s_1^{\varepsilon_1}\cdots s_m^{\varepsilon_m}$ with $\varepsilon_k\in\{1,-1\}$ be a freely reduced word in the letters of a finite set $S$ in which every letter occurs. We regard the disc $D^2$ as a polygon with the vertices $v_k=e^{2\pi ik/m}$ for $0\le k\le m$, where $v_m=v_0$, and with the $m$ arcs between $v_{k-1}$ and $v_k$ as sides. The $k$-th side is parametrised by $\lambda_k(t)=e^{2\pi i(k-1+t)/m}$ if $\varepsilon_k=1$ and by $\lambda_k(t)=e^{2\pi i(k-t)/m}$ if $\varepsilon_k=-1$. Let $X_w$ be the quotient space of $D^2$ in which $\lambda_k(t)$ is identified with $\lambda_l(t)$ for all $t\in[0,1]$ whenever $s_k=s_l$. Suppose that these identifications make all vertices equal. Then the image of $S^1$ in $X_w$ is a graph with one $0$-cell and one loop for each letter, and $X_w$ is the presentation complex of $\langle S\mid w\rangle$. Indeed the canonical map from $D^2$ to the presentation complex is a surjective continuous map from a compact space to a Hausdorff space, and it makes the same identifications. So $\pi_1(X_w)\cong\langle S\mid w\rangle$ by {prf:ref}`thm-groups-as-fundamental-groups`.
 
 1. For $w=aba^{-1}b^{-1}$ the opposite sides of a square are identified by translations, and $X_w$ is the torus. Its fundamental group is $\langle a,b\mid aba^{-1}b^{-1}\rangle\cong\mathbb{Z}^2$, in agreement with {prf:ref}`cor-fundamental-group-torus`. For $w=aa$ opposite points of the boundary of the disc are identified. The space $X_w$ is the real projective plane, and its fundamental group has order $2$, in agreement with {prf:ref}`cor-projective-space-fundamental-group`.
 1. For $g\ge1$ let $M_g=X_w$ with
@@ -391,28 +391,29 @@ Let $S^3=\{(z,w)\in\mathbb{C}^2\mid|z|^2+|w|^2=1\}$. We remove a closed curve $K
 
 % history
 
-According to Gramain's account of the theorem and its history {cite:p}`Gramain1992`, Seifert
-proved the theorem for two sets in 1931, for subcomplexes of a simplicial complex, in his work on
-three-dimensional closed spaces {cite:p}`Seifert1931`. Van Kampen found it again in 1933 as a
-special case of a more general theorem {cite:p}`VanKampen1933`. In that theorem several closed
-subsets of a space, which are homeomorphic to each other, are identified. Van Kampen needed it to
-compute the fundamental group of the complement of an algebraic curve in the complex projective
-plane, a question that Zariski had asked. Part (1) of
+According to Gramain's account of the theorem and its history (p. 238 of {cite}`Gramain1992`),
+Seifert proved the theorem for two sets in 1931, for subcomplexes of a simplicial complex, in his
+work on three-dimensional closed spaces {cite:p}`Seifert1931`. Van Kampen found it again in 1933
+as a special case of a more general theorem {cite:p}`VanKampen1933` (p. 238 of
+{cite}`Gramain1992`). In that theorem several closed subsets of a space, which are homeomorphic to
+each other, are identified. Van Kampen needed it to compute the fundamental group of the
+complement of an algebraic curve in the complex projective plane, a question that Zariski had
+asked (p. 239 of {cite}`Gramain1992`). Part (1) of
 {prf:ref}`thm-fundamental-group-gluing-cylinders` is a version of this theorem for cylinders, in
 which no local condition on the spaces is needed.
 
 Crowell stated the theorem in 1959 for a family of path-connected open sets that is closed under
 finite intersections, as a direct limit of groups {cite:p}`Crowell1959`. He attributes the
 formulation with direct limits to Fox and says that his proof was distilled from an earlier proof
-of Fox. The theorem for fundamental groupoids is attributed to Brown by tom Dieck
-{cite:p}`tomDieck2008`. Brown's paper appeared in 1967 {cite:p}`Brown1967`, and his book develops
-the theory with groupoids throughout and treats the fundamental group of a cell complex in this
-way {cite:p}`Brown2006`. The proof of {prf:ref}`thm-van-kampen-groupoid` is that of tom Dieck's
-book, for families of sets. The step from groupoids to groups for families, with the condition on
-the intersections of three sets, takes the place of the subdivision of a square into bricks in
-Hatcher's proof {cite:p}`Hatcher2002`. The theorem for two sets, the attaching of a $2$-cell,
-wedges of circles, and polygons with glued sides are treated in Munkres' book
-{cite:p}`Munkres2000`.
+of Fox. The theorem for fundamental groupoids is attributed by tom Dieck (Theorem 2.6.1, p. 45 of
+{cite}`tomDieck2008`) to Brown's paper of 1967 {cite:p}`Brown1967`. Brown's book develops the
+theory with groupoids throughout and treats the fundamental group of a cell complex in this way
+(6.7.2 and Section 9.1 of {cite}`Brown2006`). The proof of {prf:ref}`thm-van-kampen-groupoid` is
+that of tom Dieck's book, for families of sets. The step from groupoids to groups for families,
+with the condition on the intersections of three sets, takes the place of the subdivision of a
+square into bricks in Hatcher's proof {cite:p}`Hatcher2002`. The theorem for two sets, the
+attaching of a $2$-cell, wedges of circles, and polygons with glued sides are treated in Munkres'
+book {cite:p}`Munkres2000`.
 
 HNN extensions were introduced by Higman, B. H. Neumann, and H. Neumann in 1949 as a construction
 in group theory {cite:p}`HigmanNeumannNeumann1949`. Presentation complexes and small cancellation
@@ -422,4 +423,4 @@ orientable surfaces of genus at least $2$ act on the hyperbolic plane is shown i
 
 % formalisation-note
 
-The theorem for fundamental groupoids and the main parts of the Seifert–van Kampen theorem are formalised in Tau Ceti, by the Tau Ceti contributors, in the folder `TauCeti/AlgebraicTopology`. The gluing of functors is in `FundamentalGroupoid/Glue.lean`. In the folder `FundamentalGroup`, the generation by the subgroups is in `CoverGeneration.lean`, the kernel is in the folder `VanKampen`, and wedges of spaces are in `WedgeSum.lean`. The complex with one vertex that belongs to a presentation is in the file `PresentationComplex.lean` of the folder `ClassifyingSpace`. For cells that are attached, only the parts of {prf:ref}`thm-fundamental-group-attaching-cells` that are linked there were found. The results on cylinders and graphs, and the examples, were not found in Mathlib or in Tau Ceti at the commits used here.
+The theorem for fundamental groupoids and the main parts of the Seifert–van Kampen theorem are formalised in Tau Ceti, by the Tau Ceti contributors, in the folder `TauCeti/AlgebraicTopology`. The gluing of functors is in `FundamentalGroupoid/Glue.lean`. In the folder `FundamentalGroup`, the generation by the subgroups is in `CoverGeneration.lean`, the kernel is in the folder `VanKampen`, and wedges of spaces are in `WedgeSum.lean`. The complex with one vertex that belongs to a presentation is in the file `PresentationComplex.lean` of the folder `ClassifyingSpace`. The attaching of cells and the skeletons of a CW complex are treated for all homotopy groups in the folder `Homotopy`, in the files `CellAttachment.lean` and `Relative/Skeleton.lean`. Part (3) of {prf:ref}`thm-fundamental-group-attaching-cells` for arbitrary attaching maps, the results on cylinders and graphs, and the examples were not found in Mathlib or in Tau Ceti at the commits used here.

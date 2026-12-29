@@ -152,7 +152,7 @@ where $U$ is a relatively simply connected open subset of $X$ and $\gamma$ is a 
 :::
 
 :::{prf:proof}
-A simply connected space is semilocally simply connected, and a covering map from a nonempty space onto a path-connected space is surjective ({prf:ref}`thm-path-lifting`(3)). So the condition is necessary by {prf:ref}`prop-semilocally-simply-connected-spaces`(4).
+A simply connected space is semilocally simply connected, and a covering map from a nonempty space to a path-connected space is surjective ({prf:ref}`thm-path-lifting`(3)). So the condition is necessary by {prf:ref}`prop-semilocally-simply-connected-spaces`(4).
 
 Let $X$ be semilocally simply connected. For $y\in X$ let $T(y)$ be the set of the classes of the paths from $x$ to $y$, with $[\gamma]\cdot[\delta]=[\gamma\cdot\delta]$. This is a functor from $\Pi(X)$ to sets, and $\widetilde X$ with the map $p$ is the covering space $E_T$ of {prf:ref}`thm-coverings-and-groupoid-actions`(2). The lift of a path $\gamma$ from $x$ to $y$ with the initial point $[c_x]$ ends at $[c_x]\cdot[\gamma]=[\gamma]$. So $\widetilde X$ is path-connected. The stabiliser of $[c_x]$ in $\pi_1(X,x)$ is trivial, because $[c_x]\cdot\alpha=\alpha$. By {prf:ref}`thm-covering-fundamental-group`(1) and (3) the group $\pi_1(\widetilde X,[c_x])$ is trivial. So $\widetilde X$ is simply connected.
 
@@ -287,7 +287,7 @@ In (1) and (2) the covering space has $3$ cells of dimension $0$ and $6$ cells o
 :::{prf:example} Hawaiian earring
 :label: ex-hawaiian-earring
 
-For $n\ge1$ let $C_n$ be the circle in $\mathbb{R}^2$ with the centre $(\frac1n,0)$ and the radius $\frac1n$. The union $X$ of these circles is called the *Hawaiian earring*. It is path-connected. It is also locally path-connected. Indeed, any two different circles meet only in the point $o=(0,0)$, and a disc around $o$ with the radius $\varepsilon$ contains $C_n$ if $n>2/\varepsilon$ and meets each other circle in an arc that contains $o$. For every $n$ the map $r_n\colon X\to C_n$ that is the identity on $C_n$ and maps all other circles to $o$ is continuous, because the inverse image of $C_n\setminus\{o\}$ is an open subset of $X$ on which $r_n$ is the identity, and $r_n$ maps the disc with the radius $\varepsilon$ around $o$ into itself. So a loop that runs once around $C_n$ is not null-homotopic in $X$, because its image under $r_n$ is not null-homotopic in $C_n$. Every neighbourhood of $o$ contains such loops. Hence $X$ is not semilocally simply connected, and it has no universal covering ({prf:ref}`thm-universal-covering-space`).
+For $n\ge1$ let $C_n$ be the circle in $\mathbb{R}^2$ with the centre $(\frac1n,0)$ and the radius $\frac1n$. The union $X$ of these circles is called the *Hawaiian earring*. It is path-connected. It is also locally path-connected. Indeed, any two different circles meet only in the point $o=(0,0)$, and a disc around $o$ with the radius $\varepsilon$ contains $C_n$ if $n>2/\varepsilon$ and meets each other circle in an arc that contains $o$. For every $n$ the map $r_n\colon X\to C_n$ that is the identity on $C_n$ and maps all other circles to $o$ is continuous, because the inverse image of $C_n\setminus\{o\}$ is an open subset of $X$ on which $r_n$ is the identity, $r_n$ is constant on the open set $X\setminus C_n$, and $r_n$ maps the disc with the radius $\varepsilon$ around $o$ into itself. So a loop that runs once around $C_n$ is not null-homotopic in $X$, because its image under $r_n$ is not null-homotopic in $C_n$. Every neighbourhood of $o$ contains such loops. Hence $X$ is not semilocally simply connected, and it has no universal covering ({prf:ref}`thm-universal-covering-space`).
 
 Let $CX=(X\times[0,1])/(X\times\{1\})$ be the cone over $X$. It is contractible, so it is semilocally simply connected. But a neighbourhood of the point $(o,0)$ that does not meet $X\times[\frac12,1]$ is never simply connected, since it is mapped to $X$ by the projection and contains loops around circles $C_n$. So in {prf:ref}`def-semilocally-simply-connected-space` it is essential that the homotopies may leave the set $U$.
 :::
@@ -296,17 +296,21 @@ Let $CX=(X\times[0,1])/(X\times\{1\})$ be the cone over $X$. It is contractible,
 
 The construction of the universal covering surface by homotopy classes of paths goes back to the
 uniformisation of functions. Poincaré defined a surface over a given one in 1883 in this way, by
-means of the closed paths along which many-valued functions are continued {cite:p}`Poincare1883`,
-and he returned to it in 1907 {cite:p}`Poincare1907` {cite:p}`Hawkins1999`. According to Hawkins,
-Weyl's book of 1913 contains the description that has become customary. The points of the
-universal covering surface are the classes of the curves from a fixed point, and a neighbourhood
-of such a point is obtained by attaching all curves in a neighbourhood of the end point (pp. 47–51
-of {cite}`Weyl1913`) {cite:p}`Hawkins1999`. This is the topology in
-{prf:ref}`thm-universal-covering-space`. Hawkins also reports that Schreier constructed the
-universal covering group of a topological group in 1925 in a different way {cite:p}`Schreier1925`.
+means of the closed paths along which many-valued functions are continued {cite:p}`Poincare1883`
+(p. 179 of {cite}`Hawkins1999`), and he returned to it in 1907 {cite:p}`Poincare1907` (pp. 180–181
+of {cite}`Hawkins1999`). According to Hawkins, Weyl's book of 1913 contains the description that
+has become customary. The points of the universal covering surface are the classes of the curves
+from a fixed point, and a neighbourhood of such a point is obtained by attaching all curves in a
+neighbourhood of the end point (pp. 47–51 of {cite}`Weyl1913`) (p. 183 of {cite}`Hawkins1999`).
+This is the topology in {prf:ref}`thm-universal-covering-space`. Hawkins also reports that
+Schreier constructed the universal covering group of a topological group in 1925 in a different
+way {cite:p}`Schreier1925` (p. 171 of {cite}`Hawkins1999`).
 
-The Nielsen–Schreier theorem is contained in Schreier's paper of 1927 {cite:p}`Schreier1927`. The
-topological proof in {prf:ref}`cor-coverings-of-graphs` is that of Hatcher's book
+That every subgroup of a free group is free is proved in Schreier's paper of 1927, together with
+the formula for the rank of a subgroup of finite index in {prf:ref}`cor-coverings-of-graphs` (pp.
+161–162 of {cite}`Schreier1927`). Schreier writes that Nielsen had proved the theorem in 1921 for
+subgroups with finitely many generators {cite:p}`Nielsen1921` (p. 161 of {cite}`Schreier1927`).
+The topological proof in {prf:ref}`cor-coverings-of-graphs` is that of Hatcher's book
 {cite:p}`Hatcher2002`.
 
 The equivalence of covering maps with functors on the fundamental groupoid is the first of the
@@ -319,4 +323,4 @@ infinite earring and by Hatcher as the shrinking wedge of circles.
 
 % formalisation-note
 
-In Mathlib, covering maps are defined by Thomas Browning in the file `Covering/Basic.lean` of the folder `Topology`, and the lifting of paths and homotopies and the monodromy are treated by Junyan Xu in `Homotopy/Lifting.lean` of the same folder. The universal covering space and the classification are formalised in Tau Ceti, in the folder `TauCeti/AlgebraicTopology/UniversalCover`. Its files `Basic.lean`, `Covering.lean`, and `Action.lean`, with the construction and the action of the fundamental group, are by Kim Morrison. Its folder `Classification`, with the subgroups and the monodromy, is by the Tau Ceti contributors. Coverings of CW complexes are in the file `Classical/Covering.lean` of the folder `TauCeti/Topology/CWComplex`, also by the Tau Ceti contributors. That subgroups of free groups are free is proved in Mathlib by David Wärn, in the file `NielsenSchreier.lean` of the folder `GroupTheory/FreeGroup`. {prf:ref}`prop-cw-locally-contractible`, the formula for the rank, the count of covering spaces, and the examples of the figure eight and the Hawaiian earring were not found in Mathlib or in Tau Ceti at the commits used here.
+In Mathlib, covering maps are defined by Thomas Browning in the file `Covering/Basic.lean` of the folder `Topology`, and the lifting of paths and homotopies and the monodromy are treated by Junyan Xu in `Homotopy/Lifting.lean` of the same folder. The universal covering space and the classification are formalised in Tau Ceti, in the folder `TauCeti/AlgebraicTopology/UniversalCover`. Its files `Basic.lean`, `Covering.lean`, and `Action.lean`, with the construction and the action of the fundamental group, are by Kim Morrison. Its folder `Classification`, with the subgroups and the monodromy, is by the Tau Ceti contributors. Coverings of CW complexes are in the file `Classical/Covering.lean` of the folder `TauCeti/Topology/CWComplex`, also by the Tau Ceti contributors. That subgroups of free groups are free is proved in Mathlib by David Wärn, in the file `NielsenSchreier.lean` of the folder `GroupTheory/FreeGroup`. The formula for the rank of a subgroup of finite index is in Tau Ceti, in the file `Schreier.lean` of the folder `TauCeti/GroupTheory/FreeGroup`. Covering spaces of the circle and of tori are treated there in the file `Torus/Cover.lean` of the folder `UniversalCover`, as covering spaces of quotients of commutative topological groups. Of {prf:ref}`prop-cw-locally-contractible` only the local path-connectedness was found. The bounds in {prf:ref}`prop-coverings-with-finitely-many-sheets`, the count of the coverings of the torus, and the examples of the figure eight and the Hawaiian earring were not found in Mathlib or in Tau Ceti at the commits used here.

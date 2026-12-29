@@ -131,7 +131,7 @@ $$
 
 For every space $Z$ its product with $\mathrm{id}_Z$ is closed, because $q$ is proper. Since the sets $p^{-1}(W)$ form an open covering of $E$, the map $\widetilde q\times\mathrm{id}_Z$ is closed. In particular $\widetilde q\times\mathrm{id}_{[0,1]}$ is a closed continuous surjection onto $E\times[0,1]$, and so is its restriction to the inverse image of $p^{-1}(U)\times[0,1]$ as a map to this set. Hence this restriction is a quotient map.
 
-For $x\in D^{n_i}\setminus\{0\}$ and $s\in[0,1]$ let $\rho_s(x)=(1-s+s/|x|)x$. The part of $\widetilde Y$ over $U$ consists of $p^{-1}(A)$ and of the sets $(D^{n_i}\setminus\{0\})\times F$. It has the homotopy that is constant on $p^{-1}(A)$ and maps $((x,v),s)$ to $(\rho_s(x),v)$. This homotopy is compatible with $\widetilde q$. Indeed $\widetilde q$ is injective on the union of the sets $(\mathring D^{n_i}\setminus\{0\})\times F$, the image of this union is disjoint from $p^{-1}(A)$, and the points $(x,v)$ with $|x|=1$ do not move. So we obtain a continuous homotopy $p^{-1}(U)\times[0,1]\to p^{-1}(U)$ that starts with the identity, is constant on $p^{-1}(A)$, and ends with a map to $p^{-1}(A)$.
+For $x\in D^{n_i}\setminus\{0\}$ and $s\in[0,1]$ let $\rho_s(x)=(1-s+s/|x|)x$. The part of $\widetilde Y$ over $U$ consists of $p^{-1}(A)$ and of the sets $(D^{n_i}\setminus\{0\})\times F$. It has the homotopy that is constant on $p^{-1}(A)$ and maps $((x,v),s)$ to $(\rho_s(x),v)$. This homotopy is compatible with $\widetilde q$. To see this, we first show that $\Phi_i(S^{n_i-1})\subseteq A$. Otherwise some $x$ with $|x|=1$ is mapped into a cell $e_j$. The set $\Phi_i^{-1}(e_j)$ is open and contains $x$, so it contains points of the open disc, and $e_i=e_j$. But $\Phi_i$ maps $S^{n_i-1}$ into the complement of $e_i$. Now $\widetilde q$ is injective on the union of the sets $(\mathring D^{n_i}\setminus\{0\})\times F$, the image of this union is disjoint from $p^{-1}(A)$, and the points $(x,v)$ with $|x|=1$ do not move. So we obtain a continuous homotopy $p^{-1}(U)\times[0,1]\to p^{-1}(U)$ that starts with the identity, is constant on $p^{-1}(A)$, and ends with a map to $p^{-1}(A)$.
 :::
 
 :::{prf:theorem} Euler characteristic of fibre bundles
@@ -373,14 +373,16 @@ According to Wilson, Euler stated the formula $V-E+F=2$ for polyhedra in a lette
 1750. Two years later he produced a proof that had a gap, and Legendre gave a valid proof in 1794.
 Cauchy proved the formula in 1813 by topological arguments. Lhuilier found polyhedra for which it
 is false. He obtained the number $0$ for polyhedra in the form of a ring, and the number $2-2g$
-for polyhedral surfaces with $g$ tunnels {cite:p}`Wilson1999`. Burde and Zieschang report that
-Descartes had already found a theorem on the angles of a polyhedron from which Euler's formula can
-be derived, that Cayley and Listing in 1861 and Jordan in 1866 recognised its topological nature,
-and that Schläfli extended it in 1852 to convex polytopes of all dimensions, with gaps in the
-formulation {cite:p}`BurdeZieschang1999`. The connection with homology goes back to Poincaré, as
-tom Dieck notes {cite:p}`tomDieck2008`. The proof of Euler's formula in
-{prf:ref}`cor-euler-polyhedron-formula` uses the solid polyhedron and not its surface, so that it
-works in all dimensions with the contractibility of convex sets as the only topological input.
+for polyhedral surfaces with $g$ tunnels (pp. 515–516 of {cite}`Wilson1999`). For surfaces whose
+edges and faces can be curved, Burde and Zieschang call the proof of von Staudt the first
+satisfactory one. They also report that Descartes had already found a theorem on the angles of a
+polyhedron from which Euler's formula can be derived, that Cayley and Listing in 1861 and Jordan
+in 1866 recognised its topological nature, and that Schläfli extended it in 1852 to convex
+polytopes of all dimensions, with gaps in the formulation (p. 104 of {cite}`BurdeZieschang1999`).
+The connection with homology goes back to Poincaré, as tom Dieck notes (p. 310 of
+{cite}`tomDieck2008`). The proof of Euler's formula in {prf:ref}`cor-euler-polyhedron-formula`
+uses the solid polyhedron and not its surface, so that it works in all dimensions with the
+contractibility of convex sets as the only topological input.
 
 R. F. Brown describes how Lefschetz found his fixed point formula for manifolds in the years from
 1923 on, and that Hopf proved the theorem for finite polyhedra in 1929 by a simplicial
@@ -401,4 +403,4 @@ writes that the relation between Möbius functions and topology was pointed out 
 
 % formalisation-note
 
-In Mathlib, the Euler characteristics of a chain complex and of its homology are defined by Jesse Alama in the file `EulerCharacteristic.lean` of the folder `Algebra/Homology`. The Euler characteristic of spaces is treated in Tau Ceti, by the Tau Ceti contributors, for spaces that are homotopy equivalent to finite CW complexes. It is in the folder `Cellular/EulerCharacteristic` of `TauCeti/AlgebraicTopology`. Simplicial approximation is in the folder `SimplicialComplex`, in the files `Subdivision/Iterated/Basic.lean` and `Realization/SimplicialApproximation.lean`, and the Lefschetz fixed point theorem is in the folder `Singular/LefschetzNumber`. The formula for fibre bundles, the polyhedron formula, the statement on free actions, and the formula for order complexes were not found in Mathlib or in Tau Ceti at the commits used here.
+In Mathlib, the Euler characteristics of a chain complex and of its homology are defined by Jesse Alama in the file `EulerCharacteristic.lean` of the folder `Algebra/Homology`. The Euler characteristic of spaces is treated in Tau Ceti, by the Tau Ceti contributors, for spaces that are homotopy equivalent to finite CW complexes. It is in the folder `Cellular/EulerCharacteristic` of `TauCeti/AlgebraicTopology`. Simplicial approximation is in the folder `SimplicialComplex`, in the files `Subdivision/Iterated/Basic.lean` and `Realization/SimplicialApproximation.lean`, and the Lefschetz fixed point theorem is in the folder `Singular/LefschetzNumber`. {prf:ref}`lem-bundles-over-cubes` was found only for intervals, in Mathlib, and for vector bundles, in Tau Ceti. The formula for fibre bundles, the polyhedron formula, the statement on free actions, and the formula for order complexes were not found in Mathlib or in Tau Ceti at the commits used here.

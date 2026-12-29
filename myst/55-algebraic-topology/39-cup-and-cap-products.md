@@ -118,7 +118,7 @@ Let $A$ and $B$ be an admissible pair of subspaces of a space $X$. Let $\varphi\
    H^p(X,A;R)\times H^q(X,B;R)\to H^{p+q}(X,A\cup B;R),\qquad(a,b)\mapsto a\cup b.
    $$
 
-1. If $f\colon X'\to X$ is a continuous map, and if $A'$ and $B'$ form an admissible pair of subspaces of $X'$ with $f(A')\subseteq A$ and $f(B')\subseteq B$, then $f^*(a\cup b)=f^*a\cup f^*b$. The relative cup products are associative for three open sets and for three subcomplexes.
+1. If $f\colon X'\to X$ is a continuous map, and if $A'$ and $B'$ form an admissible pair of subspaces of $X'$ with $f(A')\subseteq A$ and $f(B')\subseteq B$, then $f^*(a\cup b)=f^*a\cup f^*b$. Let $A$, $B$, and $D$ be three open subsets of $X$, or three subcomplexes of a CW complex $X$. Then $(a\cup b)\cup c=a\cup(b\cup c)$ in $H^*(X,A\cup B\cup D;R)$ for all homogeneous classes $a\in H^*(X,A;R)$, $b\in H^*(X,B;R)$, and $c\in H^*(X,D;R)$.
 1. Let $\delta\colon H^p(A;R)\to H^{p+1}(X,A;R)$ be the connecting homomorphism of the pair $(X,A)$. For $a\in H^p(A;R)$ and $b\in H^q(X;R)$ with the restriction $b|_A$ to $A$ we have
 
    $$
@@ -137,7 +137,24 @@ $$
 
 So the inclusion of $C^\bullet(X,A\cup B;R)$ into $C^\bullet_{A,B}$ induces isomorphisms on cohomology. The cochain $\varphi\cup\psi$ belongs to $C^\bullet_{A,B}$, because the faces of a singular simplex in $A$ or in $B$ lie in the same set. By {prf:ref}`prop-cohomology-ring`(1) its class in the cohomology of this complex depends only on the classes of $\varphi$ and $\psi$ in $H^p(X,A;R)$ and $H^q(X,B;R)$. The relative cup product is the class in $H^{p+q}(X,A\cup B;R)$ that corresponds to it.
 
-(2) Both assertions hold for the products of cochains.
+(2) The map $f^*$ on cochains commutes with $\delta$ and with the products of cochains, and it maps cochains that vanish on the simplices in $A$ or in $B$ to cochains that vanish on those in $A'$ or in $B'$, respectively. This gives the first assertion.
+
+For the second assertion let $\varphi$, $\psi$, and $\chi$ be cocycles of the classes $a$, $b$, and $c$ that vanish on the simplices in $A$, in $B$, and in $D$, and let $p$ be the degree of $\varphi$. Let $C^\bullet_{A,B,D}$ be the complex of the cochains of $X$ that vanish on the simplices in $A$, on those in $B$, and on those in $D$. If $\varphi\cup\psi+\delta\eta$ represents $a\cup b$ and $\psi\cup\chi+\delta\theta$ represents $b\cup c$ as in (1), then
+
+$$
+\begin{aligned}
+(\varphi\cup\psi+\delta\eta)\cup\chi&=\varphi\cup\psi\cup\chi+\delta(\eta\cup\chi),\\
+\varphi\cup(\psi\cup\chi+\delta\theta)&=\varphi\cup\psi\cup\chi+(-1)^p\delta(\varphi\cup\theta),
+\end{aligned}
+$$
+
+and $\eta\cup\chi$ and $\varphi\cup\theta$ belong to $C^\bullet_{A,B,D}$. So the images of $(a\cup b)\cup c$ and of $a\cup(b\cup c)$ in the cohomology of $C^\bullet_{A,B,D}$ are both the class of $\varphi\cup\psi\cup\chi$. It remains to show that the inclusion of $C^\bullet(X,A\cup B\cup D;R)$ into $C^\bullet_{A,B,D}$ induces injective maps on cohomology. As in (1) this follows if the complex
+
+$$
+Q'=C(A\cup B\cup D)/(C(A)+C(B)+C(D))
+$$
+
+has the homology zero, because it consists of free modules. Write $Q_{A,B}$ for the complex $Q$ of (1). The complex $Q'$ has the quotient $C(A\cup B\cup D)/(C(A\cup B)+C(D))=Q_{A\cup B,D}$. The kernel of $Q'\to Q_{A\cup B,D}$ has the basis of the simplices in $A\cup B$ that lie neither in $A$ nor in $B$ nor in $D$. So it is the quotient of $Q_{A,B}$ by the subcomplex $Q_{A\cap D,B\cap D}$. By the proof of (1) the complexes $Q_{A\cup B,D}$, $Q_{A,B}$, and $Q_{A\cap D,B\cap D}$ have the homology zero. By {prf:ref}`thm-long-exact-homology-sequence` the same is true for the kernel and then for $Q'$.
 
 (3) Let $\varphi\in C^p(X;R)$ be a cochain whose restriction to $A$ is a cocycle of the class $a$, and let $\psi$ be a cocycle of the class $b$. Then $\delta(a)$ is the class of $\delta\varphi$. The restriction of $\varphi\cup\psi$ to $A$ is a cocycle of the class $a\cup b|_A$, and $\delta(\varphi\cup\psi)=\delta\varphi\cup\psi$.
 :::
@@ -220,7 +237,7 @@ So the cap product of a cycle and a cocycle is a cycle, and it is a boundary if 
 
 (3) and (4) follow directly from the definitions.
 
-(5) If $\sigma$ is a singular simplex in $A$ and $\varphi$ vanishes on $A$, then $\sigma\cap\varphi=0$. If $\sigma$ is a simplex in $B$, so is $\sigma_{\geq p}$. Hence the cap product with a cocycle $\varphi$ that vanishes on $A$ is, up to the sign in (1), a chain map from $C(X)/(C(A)+C(B))$ to $C(X)/C(B)$. By the proof of {prf:ref}`prop-relative-cup-products` the homology of the first complex is $H_n(X,A\cup B;R)$. The last assertion follows from (1).
+(5) If $\sigma$ is a singular simplex in $A$ and $\varphi$ vanishes on $A$, then $\sigma\cap\varphi=0$. If $\sigma$ is a simplex in $B$, so is $\sigma_{\geq p}$. Hence the cap product with a cocycle $\varphi$ that vanishes on $A$ is, up to the sign in (1), a chain map from $C(X)/(C(A)+C(B))$ to $C(X)/C(B)$. By the proof of {prf:ref}`prop-relative-cup-products` the homology of the first complex is $H_n(X,A\cup B;R)$. The induced map depends only on the class of $\varphi$ in $H^p(X,A;R)$. Indeed let $\varphi=\delta\alpha$ for a cochain $\alpha$ that vanishes on $A$, and let $c$ be a chain with $dc\in C(A)+C(B)$. By (1) the chain $c\cap\delta\alpha$ differs from $dc\cap\alpha$ by a boundary, and $dc\cap\alpha$ belongs to $C(B)$. The last assertion follows from (1).
 :::
 
 By (3) the cup product determines the cap product if the evaluation of cohomology classes on homology classes separates the points of $H_{n-p}(X;R)$. This is the case if $R$ is a field.
@@ -465,7 +482,7 @@ is an open continuous surjection, hence a quotient map. So the open set $\pi^{-1
 
 (2) On the fibre over $b\in B$ the map $[v]\mapsto[g(v)]$ is given by an injective linear map $\mathbb C^n\to\mathbb C^N$. By part (i) of the proof of {prf:ref}`thm-cohomology-projective-spaces` and by the theorem itself the restrictions of $1,c,\dots,c^{n-1}$ to the fibre form a basis of its cohomology. For $n=1$ the fibre is a point. So {prf:ref}`thm-leray-hirsch` applies. Since $1$ is an element of the basis, $\pi^*$ is injective. The classes $-a_i$ are the coefficients of $c^n$. Since $c$ has even degree, it commutes with all elements of $H^*(P(V);R)$. So $t\mapsto c$ defines a surjective homomorphism of rings from $H^*(B;R)[t]$ to $H^*(P(V);R)$ whose kernel contains $f=t^n+a_1t^{n-1}+\dots+a_n$. The coefficients of $f$ have even degrees and commute with all elements of $H^*(B;R)$. By division by the monic polynomial $f$ every polynomial is congruent modulo the ideal $(f)$ to a polynomial of degree less than $n$ in $t$, and a polynomial of this kind in the kernel is zero.
 
-(3) The space $B$ is compact and Hausdorff, hence normal. Let $U_1,\dots,U_r$ be open sets that cover $B$, with linear trivialisations $v\mapsto(p(v),h_i(v))$ of $p$ over $U_i$, and let $f_1,\dots,f_r$ be a partition of unity with $\operatorname{supp}(f_i)\subseteq U_i$. The map
+(3) The space $B$ is compact by {prf:ref}`prop-cw-compact-subsets`. It is a Hausdorff space, and so it is normal ({prf:ref}`thm-compact-normal`). Let $U_1,\dots,U_r$ be open sets that cover $B$, with linear trivialisations $v\mapsto(p(v),h_i(v))$ of $p$ over $U_i$, and let $f_1,\dots,f_r$ be a partition of unity with $\operatorname{supp}(f_i)\subseteq U_i$. The map
 
 $$
 g\colon V\to(\mathbb C^n)^r,\qquad g(v)=\bigl(f_i(p(v))\,h_i(v)\bigr)_{i=1,\dots,r},
@@ -486,8 +503,8 @@ published it in 1936, with complete proofs for finite simplicial complexes, toge
 product and a proof of Poincaré duality. Whitney's paper of 1938 treats more general complexes and
 the behaviour of the products under continuous maps, and it apparently introduced the words
 cocycle, coboundary, cohomology, cup product, and cap product. In his book of 1942 Lefschetz
-explained the cup product by means of the diagonal map $X\to X\times X$ ({cite}`Lefschetz1942`;
-{cite}`Massey1999`).
+explained the cup product by means of the diagonal map $X\to X\times X$ {cite:p}`Lefschetz1942`
+(p. 589 of {cite}`Massey1999`).
 
 The definitions on this page and the proofs of the first rules follow Hatcher's book
 {cite:p}`Hatcher2002`. The signs in the cup and cap products of tom Dieck {cite:p}`tomDieck2008`
@@ -507,4 +524,4 @@ formula for projective bundles is the starting point of a definition of Chern cl
 
 % formalisation-note
 
-The cup product, the cap product, and the cross product are formalised in Tau Ceti, by the Tau Ceti contributors, in the folder `Cohomology` of `TauCeti/AlgebraicTopology`. The products of cohomology are in its folder `Cup`, and the sign rule is in `GradedCommutativity.lean`. The folder `Cap` contains the cap product, the folder `LerayHirsch` contains cases of the Leray–Hirsch theorem, and `Kunneth.lean` contains the Künneth theorem. The cohomology rings of the real projective spaces are in the folder `Cellular/RealProjective/Cohomology` of `TauCeti/AlgebraicTopology`. The cup product of simplicial cohomology, the cohomology rings of the surfaces, and the ring structure for complex projective spaces were not found in Mathlib or in Tau Ceti at the commits used here.
+The cup product, the cap product, and the cross product are formalised in Tau Ceti, by the Tau Ceti contributors, in the folder `Cohomology` of `TauCeti/AlgebraicTopology`. The products of cohomology are in its folder `Cup`, and the sign rule is in `GradedCommutativity.lean`. The folder `Cap` contains the cap product, the folder `LerayHirsch` contains cases of the Leray–Hirsch theorem, and `Kunneth.lean` contains the Künneth theorem. The cohomology rings of the real projective spaces are in the folder `Cellular/RealProjective/Cohomology` of `TauCeti/AlgebraicTopology`, and those of the tori are in the folder `AddCircle` and in the file `Torus.lean` of the folder `Cohomology`. The cup product of simplicial cohomology, the cohomology rings of the closed surfaces other than the sphere, the torus, and the projective plane, and the ring structure for complex projective spaces were not found in Mathlib or in Tau Ceti at the commits used here.
