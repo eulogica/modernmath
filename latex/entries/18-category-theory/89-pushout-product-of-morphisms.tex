@@ -58,10 +58,10 @@ Let $f\colon A\to B$, $f'\colon B\to C$, and $g\colon K\to L$ be morphisms of $\
 \end{proposition}
 
 \begin{proof}
-\uses{thm:pushout-product-monoidal-category, def:pushout-product, def:special-limits, thm:tensor-products-of-cokernels, def:strong-monoidal-functor, def:full-faithful}
+\uses{thm:pushout-product-monoidal-category, def:pushout-product, def:special-limits, thm:tensor-products-of-cokernels, def:strong-monoidal-functor, def:full-faithful, prop:pullback-stability}
 (1) The objects $\varnothing\otimes K$ and $\varnothing\otimes L$ are initial, because the tensor product preserves initial objects. So the pushout is $X\otimes K$, and the pushout-product is $1_X\otimes g$. The other statement is similar. In particular the pushout-product of $\varnothing\to X$ and $\varnothing\to Y$ is $\varnothing\to X\otimes Y$. A morphism from $\varnothing\to X$ to $\varnothing\to Y$ is a morphism $X\to Y$. By Theorem~\ref{thm:pushout-product-monoidal-category}(3) the axioms of a monoidal functor hold on the codomains, and on the initial domains they are clear.
 
-(2) If $f$ is an isomorphism, then $A\otimes K\to B\otimes K$ is one, so the coprojection of $A\otimes L$ into the pushout is an isomorphism. Its composite with $f\mathbin{\square}g$ is the isomorphism $f\otimes1_L$.
+(2) If $f$ is an isomorphism, then $A\otimes K\to B\otimes K$ is one, so the coprojection of $A\otimes L$ into the pushout is an isomorphism by Proposition~\ref{prop:pullback-stability}. Its composite with $f\mathbin{\square}g$ is the isomorphism $f\otimes1_L$.
 
 (3) Let $P$ be the domain of $(f'f)\mathbin{\square}g$. The morphism $f'$ induces a morphism from the domain of $f\mathbin{\square}g$ to $P$. We compute the pushout of this morphism and of $f\mathbin{\square}g$. A morphism from it to an object $T$ consists of a morphism $u\colon B\otimes L\to T$ and of a morphism $P\to T$, that is, of morphisms $v\colon A\otimes L\to T$ and $w\colon C\otimes K\to T$ that agree on $A\otimes K$, with $v=u(f\otimes1)$ and $w(f'\otimes1)=u(1\otimes g)$. So $v$ is determined by $u$, and it agrees with $w$ on $A\otimes K$. Hence such a morphism is a pair $(u,w)$ with $w(f'\otimes1)=u(1\otimes g)$, and the pushout is the domain of $f'\mathbin{\square}g$. The composite $P\to C\otimes L$ is given by $f'f\otimes1$ and $1\otimes g$, so it is $(f'f)\mathbin{\square}g$.
 
