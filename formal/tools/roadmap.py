@@ -143,7 +143,7 @@ TOPIC = {
     "47Axx": "math.FA", "47Bxx": "math.FA", "47Dxx": "math.FA",
     "49Jxx": "math.OC",
     "51Axx": "math.MG", "51Mxx": "math.MG", "51Nxx": "math.MG",
-    "52Axx": "math.MG",
+    "52Axx": "math.MG", "52Bxx": "math.MG",
     "53Bxx": "math.DG", "53Cxx": "math.DG",
     "54Axx": "math.GN", "54Bxx": "math.GN", "54Cxx": "math.GN", "54Dxx": "math.GN",
     "54Exx": "math.GN", "54Fxx": "math.GN", "54Gxx": "math.GN", "54Hxx": "math.GN",
@@ -154,6 +154,7 @@ TOPIC = {
     "60Fxx": "math.PR", "60Gxx": "math.PR", "60Jxx": "math.PR",
     "62Cxx": "math.ST",
     "68Qxx": "cs.CC",
+    "90Cxx": "math.OC",
     "94Axx": "math.IT",
     "94Bxx": "math.IT",
 }

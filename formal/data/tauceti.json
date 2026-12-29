@@ -3830,6 +3830,14 @@
    "start": 51,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.isMinOn_of_kkt": {
+   "file": "TauCeti/Analysis/Convex/KKT.lean",
+   "module": "TauCeti.Analysis.Convex.KKT",
+   "line": 65,
+   "end": 88,
+   "start": 58,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.isMinOn_quadraticEnergy_iff_of_convex": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
@@ -4772,6 +4780,22 @@
    "line": 208,
    "end": 222,
    "start": 206,
+   "kind": "theorem"
+  },
+  "ConvexOn.add_le_of_hasFDerivWithinAt": {
+   "file": "TauCeti/Analysis/Convex/Strong.lean",
+   "module": "TauCeti.Analysis.Convex.Strong",
+   "line": 184,
+   "end": 186,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "ConvexOn.fderiv_fderiv_self_nonneg": {
+   "file": "TauCeti/Analysis/Convex/Strong.lean",
+   "module": "TauCeti.Analysis.Convex.Strong",
+   "line": 321,
+   "end": 326,
+   "start": 318,
    "kind": "theorem"
   },
   "ConvexOn.isMinOn_iff_forall_apply_sub_nonneg": {
@@ -8177,6 +8201,30 @@
    "start": 90,
    "kind": "theorem"
   },
+  "IsExposed.eq_setOf_active": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Face.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Face",
+   "line": 144,
+   "end": 148,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "IsExposed.trans_of_isConvexPolyhedron": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Face.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Face",
+   "line": 226,
+   "end": 230,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "IsExtreme.isExposed_of_isConvexPolyhedron": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Face.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Face",
+   "line": 216,
+   "end": 222,
+   "start": 215,
+   "kind": "theorem"
+  },
   "IsIdempotentElem.exists_isStarProjection_mul_eq": {
    "file": "TauCeti/Analysis/CStarAlgebra/DedekindFinite.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.DedekindFinite",
@@ -8273,6 +8321,14 @@
    "start": 114,
    "kind": "theorem"
   },
+  "IsLocalMinOn.exists_fritzJohn": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/FritzJohn.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.FritzJohn",
+   "line": 96,
+   "end": 119,
+   "start": 90,
+   "kind": "theorem"
+  },
   "IsLocalMinOn.hasFDerivWithinAt_apply_eq_zero_of_mem_direction": {
    "file": "TauCeti/Analysis/Variational/FirstVariation.lean",
    "module": "TauCeti.Analysis.Variational.FirstVariation",
@@ -8287,6 +8343,30 @@
    "line": 66,
    "end": 69,
    "start": 63,
+   "kind": "theorem"
+  },
+  "IsLocalMinOn.kktMultipliers_nonempty_of_linearizedCone_subset": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/KKTMultiplier.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.KKTMultiplier",
+   "line": 215,
+   "end": 219,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "IsLocalMinOn.kktMultipliers_nonempty_of_mfcq": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/Gauvin.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.Gauvin",
+   "line": 200,
+   "end": 216,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "IsLocalMinOn.mfcq_iff_kktMultipliers_nonempty_and_isCompact": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/Gauvin.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.Gauvin",
+   "line": 222,
+   "end": 228,
+   "start": 218,
    "kind": "theorem"
   },
   "IsLocalMinOn.nonneg_of_hasDerivWithinAt_add_smul_sub": {
@@ -10801,6 +10881,14 @@
    "start": 167,
    "kind": "theorem"
   },
+  "Matrix.concaveOn_det_rpow": {
+   "file": "TauCeti/Analysis/Matrix/MinkowskiDeterminant.lean",
+   "module": "TauCeti.Analysis.Matrix.MinkowskiDeterminant",
+   "line": 119,
+   "end": 132,
+   "start": 118,
+   "kind": "theorem"
+  },
   "Matrix.det_eq_one_iff_of_mul_self_eq_one_fin_two": {
    "file": "TauCeti/LinearAlgebra/Matrix/Determinant/Involution.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.Determinant.Involution",
@@ -10847,6 +10935,22 @@
    "line": 115,
    "end": 121,
    "start": 113,
+   "kind": "theorem"
+  },
+  "Matrix.dual_infeasible_or_unbounded_of_primal_infeasible": {
+   "file": "TauCeti/Geometry/Convex/LinearProgramming/Duality.lean",
+   "module": "TauCeti.Geometry.Convex.LinearProgramming.Duality",
+   "line": 81,
+   "end": 91,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "Matrix.dual_objective_le_primal_objective": {
+   "file": "TauCeti/Geometry/Convex/LinearProgramming/Duality.lean",
+   "module": "TauCeti.Geometry.Convex.LinearProgramming.Duality",
+   "line": 113,
+   "end": 119,
+   "start": 112,
    "kind": "theorem"
   },
   "Matrix.dvd_prod_of_mul_mul_eq_diagonal": {
@@ -10905,6 +11009,30 @@
    "start": 48,
    "kind": "theorem"
   },
+  "Matrix.exists_isMaxOn": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/LinearProgram.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.LinearProgram",
+   "line": 173,
+   "end": 183,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "Matrix.exists_mem_extremePoints_dotProduct_le": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/LinearProgram.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.LinearProgram",
+   "line": 140,
+   "end": 169,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "Matrix.exists_mulVec_le_and_mulVec_eq_map_iff": {
+   "file": "TauCeti/Geometry/Convex/Cone/Farkas.lean",
+   "module": "TauCeti.Geometry.Convex.Cone.Farkas",
+   "line": 264,
+   "end": 281,
+   "start": 260,
+   "kind": "theorem"
+  },
   "Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly": {
    "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Separable.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.Charpoly.Separable",
@@ -10937,6 +11065,14 @@
    "start": 47,
    "kind": "theorem"
   },
+  "Matrix.exists_nonneg_mulVec_eq_iff": {
+   "file": "TauCeti/Geometry/Convex/Cone/Farkas.lean",
+   "module": "TauCeti.Geometry.Convex.Cone.Farkas",
+   "line": 251,
+   "end": 258,
+   "start": 248,
+   "kind": "theorem"
+  },
   "Matrix.exists_smith_normal_form_of_det_ne_zero": {
    "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Int",
@@ -10951,6 +11087,14 @@
    "line": 124,
    "end": 160,
    "start": 120,
+   "kind": "theorem"
+  },
+  "Matrix.forall_dotProduct_le_iff_exists_vecMul_add_vecMul_eq": {
+   "file": "TauCeti/Geometry/Convex/Cone/Farkas.lean",
+   "module": "TauCeti.Geometry.Convex.Cone.Farkas",
+   "line": 193,
+   "end": 219,
+   "start": 189,
    "kind": "theorem"
   },
   "Matrix.forall_reflTransGen_ne_and_pos_iff": {
@@ -11007,6 +11151,14 @@
    "line": 256,
    "end": 263,
    "start": 253,
+   "kind": "theorem"
+  },
+  "Matrix.isMinOn_and_isMaxOn_of_primal_le_dual": {
+   "file": "TauCeti/Geometry/Convex/LinearProgramming/Duality.lean",
+   "module": "TauCeti.Geometry.Convex.LinearProgramming.Duality",
+   "line": 123,
+   "end": 130,
+   "start": 121,
    "kind": "theorem"
   },
   "Matrix.isMurrayVonNeumannEquivalent_fromBlocks_comm": {
@@ -11145,6 +11297,14 @@
    "start": 40,
    "kind": "theorem"
   },
+  "Matrix.linearProgramming_duality": {
+   "file": "TauCeti/Geometry/Convex/LinearProgramming/Duality.lean",
+   "module": "TauCeti.Geometry.Convex.LinearProgramming.Duality",
+   "line": 144,
+   "end": 171,
+   "start": 142,
+   "kind": "theorem"
+  },
   "Matrix.map_charpoly_kronecker": {
    "file": "TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.Kronecker.Charpoly",
@@ -11249,6 +11409,14 @@
    "start": 207,
    "kind": "theorem"
   },
+  "Matrix.not_exists_mulVec_le_and_mulVec_eq_iff": {
+   "file": "TauCeti/Geometry/Convex/Cone/Farkas.lean",
+   "module": "TauCeti.Geometry.Convex.Cone.Farkas",
+   "line": 233,
+   "end": 246,
+   "start": 230,
+   "kind": "theorem"
+  },
   "Matrix.permMatrixHom_mul_apply": {
    "file": "TauCeti/LinearAlgebra/Matrix/Permutation.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.Permutation",
@@ -11351,6 +11519,30 @@
    "line": 105,
    "end": 109,
    "start": 103,
+   "kind": "theorem"
+  },
+  "Matrix.primal_infeasible_or_unbounded_of_dual_infeasible": {
+   "file": "TauCeti/Geometry/Convex/LinearProgramming/Duality.lean",
+   "module": "TauCeti.Geometry.Convex.LinearProgramming.Duality",
+   "line": 94,
+   "end": 104,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "Matrix.primal_objective_eq_dual_objective_iff": {
+   "file": "TauCeti/Geometry/Convex/LinearProgramming/Duality.lean",
+   "module": "TauCeti.Geometry.Convex.LinearProgramming.Duality",
+   "line": 133,
+   "end": 140,
+   "start": 132,
+   "kind": "theorem"
+  },
+  "Matrix.primal_sub_dual_objective_eq_dotProduct_slack": {
+   "file": "TauCeti/Geometry/Convex/LinearProgramming/Duality.lean",
+   "module": "TauCeti.Geometry.Convex.LinearProgramming.Duality",
+   "line": 107,
+   "end": 110,
+   "start": 106,
    "kind": "theorem"
   },
   "Matrix.prod_dvd_det_submatrix_of_mul_mul_eq_diagonal": {
@@ -13668,6 +13860,14 @@
    "start": 213,
    "kind": "theorem"
   },
+  "PointedCone.fg_iff_dualFG": {
+   "file": "TauCeti/Geometry/Convex/Cone/MinkowskiWeyl.lean",
+   "module": "TauCeti.Geometry.Convex.Cone.MinkowskiWeyl",
+   "line": 59,
+   "end": 61,
+   "start": 57,
+   "kind": "theorem"
+  },
   "PointwiseConvergenceCLM.exists_finset_sum_eq": {
    "file": "TauCeti/Analysis/LocallyConvex/PointwiseConvergence.lean",
    "module": "TauCeti.Analysis.LocallyConvex.PointwiseConvergence",
@@ -15660,6 +15860,22 @@
    "start": 225,
    "kind": "theorem"
   },
+  "Set.recessionCone": {
+   "file": "TauCeti/Analysis/Convex/Recession/Basic.lean",
+   "module": "TauCeti.Analysis.Convex.Recession.Basic",
+   "line": 58,
+   "end": 73,
+   "start": 56,
+   "kind": "def"
+  },
+  "Set.recessionCone_setOf_forall_eq": {
+   "file": "TauCeti/Analysis/Convex/Recession/Basic.lean",
+   "module": "TauCeti.Analysis.Convex.Recession.Basic",
+   "line": 155,
+   "end": 160,
+   "start": 154,
+   "kind": "theorem"
+  },
   "Set.smul_vaughtTransform": {
    "file": "TauCeti/SetTheory/Descriptive/VaughtTransform.lean",
    "module": "TauCeti.SetTheory.Descriptive.VaughtTransform",
@@ -16002,6 +16218,62 @@
    "line": 221,
    "end": 226,
    "start": 219,
+   "kind": "theorem"
+  },
+  "StrictConvexOn.fderiv_lt_sub_of_mem_closure": {
+   "file": "TauCeti/Analysis/Convex/StrictTangent.lean",
+   "module": "TauCeti.Analysis.Convex.StrictTangent",
+   "line": 37,
+   "end": 70,
+   "start": 35,
+   "kind": "theorem"
+  },
+  "StrongConvexOn.add_add_le_of_hasFDerivWithinAt": {
+   "file": "TauCeti/Analysis/Convex/Strong.lean",
+   "module": "TauCeti.Analysis.Convex.Strong",
+   "line": 138,
+   "end": 141,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "StrongConvexOn.existsUnique_isMinOn": {
+   "file": "TauCeti/Analysis/Convex/Function/Minimizer.lean",
+   "module": "TauCeti.Analysis.Convex.Function.Minimizer",
+   "line": 76,
+   "end": 88,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "StrongConvexOn.le_fderiv_fderiv_self": {
+   "file": "TauCeti/Analysis/Convex/Strong.lean",
+   "module": "TauCeti.Analysis.Convex.Strong",
+   "line": 304,
+   "end": 316,
+   "start": 302,
+   "kind": "theorem"
+  },
+  "StrongConvexOn.le_inner_gradient_sub_of_differentiableAt": {
+   "file": "TauCeti/Analysis/Convex/Strong.lean",
+   "module": "TauCeti.Analysis.Convex.Strong",
+   "line": 159,
+   "end": 168,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "StrongConvexOn.mul_norm_sub_sq_le_sub_of_isMinOn": {
+   "file": "TauCeti/Analysis/Convex/Function/Uniform.lean",
+   "module": "TauCeti.Analysis.Convex.Function.Uniform",
+   "line": 46,
+   "end": 49,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "StrongConvexOn.mul_sub_le_norm_sq_of_hasFDerivWithinAt": {
+   "file": "TauCeti/Analysis/Convex/Strong.lean",
+   "module": "TauCeti.Analysis.Convex.Strong",
+   "line": 172,
+   "end": 179,
+   "start": 170,
    "kind": "theorem"
   },
   "StrongDual.bipolar_eq_closedAbsConvexHull": {
@@ -16948,6 +17220,14 @@
    "start": 101,
    "kind": "theorem"
   },
+  "Submodule.FG.cone_dual_dual_flip_id": {
+   "file": "TauCeti/Geometry/Convex/Cone/FiniteDuality.lean",
+   "module": "TauCeti.Geometry.Convex.Cone.FiniteDuality",
+   "line": 82,
+   "end": 92,
+   "start": 79,
+   "kind": "theorem"
+  },
   "Submodule.IsSubtractive": {
    "file": "TauCeti/Algebra/Module/Submodule/Subtractive.lean",
    "module": "TauCeti.Algebra.Module.Submodule.Subtractive",
@@ -17002,6 +17282,14 @@
    "line": 138,
    "end": 147,
    "start": 136,
+   "kind": "theorem"
+  },
+  "Submodule.exists_pos_dotProduct_eq_zero_iff": {
+   "file": "TauCeti/Geometry/Convex/Cone/Alternative.lean",
+   "module": "TauCeti.Geometry.Convex.Cone.Alternative",
+   "line": 212,
+   "end": 229,
+   "start": 210,
    "kind": "theorem"
   },
   "Submodule.finrank_add_finrank_orthogonalBilin": {
@@ -24868,6 +25156,62 @@
    "start": 146,
    "kind": "def"
   },
+  "TauCeti.IsConvexPolyhedron": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Basic.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Basic",
+   "line": 63,
+   "end": 64,
+   "start": 61,
+   "kind": "def"
+  },
+  "TauCeti.IsConvexPolyhedron.exists_irredundant_presentation": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Facet.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Facet",
+   "line": 166,
+   "end": 176,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "TauCeti.IsConvexPolyhedron.finite_setOf_isExposed": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Face.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Face",
+   "line": 191,
+   "end": 193,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "TauCeti.IsConvexPolyhedron.inter": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Basic.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Basic",
+   "line": 103,
+   "end": 107,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "TauCeti.IsConvexPolyhedron.intrinsicFrontier_eq_sUnion_facets": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Facet.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Facet",
+   "line": 207,
+   "end": 214,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "TauCeti.IsConvexPolyhedron.isClosed": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Basic.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Basic",
+   "line": 89,
+   "end": 92,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "TauCeti.IsConvexPolyhedron.preimage": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Basic.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Basic",
+   "line": 111,
+   "end": 114,
+   "start": 109,
+   "kind": "theorem"
+  },
   "TauCeti.IsDeltaSystem": {
    "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
    "module": "TauCeti.SetTheory.Cardinal.DeltaSystem",
@@ -26698,6 +27042,166 @@
    "line": 98,
    "end": 102,
    "start": 96,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.AbadieCQ": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/ConstraintQualification.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.ConstraintQualification",
+   "line": 100,
+   "end": 101,
+   "start": 98,
+   "kind": "def"
+  },
+  "TauCeti.NonlinearProgramming.IsKKTMultiplier": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/KKTMultiplier.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.KKTMultiplier",
+   "line": 85,
+   "end": 93,
+   "start": 78,
+   "kind": "structure"
+  },
+  "TauCeti.NonlinearProgramming.LICQ": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/ConstraintQualification.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.ConstraintQualification",
+   "line": 82,
+   "end": 84,
+   "start": 78,
+   "kind": "def"
+  },
+  "TauCeti.NonlinearProgramming.LICQ.mfcq": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/ConstraintQualification.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.ConstraintQualification",
+   "line": 147,
+   "end": 163,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.LICQ.subsingleton_kktMultipliers": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/Gauvin.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.Gauvin",
+   "line": 164,
+   "end": 190,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.MFCQ": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/ConstraintQualification.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.ConstraintQualification",
+   "line": 90,
+   "end": 96,
+   "start": 86,
+   "kind": "structure"
+  },
+  "TauCeti.NonlinearProgramming.MFCQ.isBounded_kktMultipliers": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/Gauvin.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.Gauvin",
+   "line": 107,
+   "end": 131,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.abadieCQ_of_continuousAffineMap": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/ConstraintQualification.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.ConstraintQualification",
+   "line": 248,
+   "end": 273,
+   "start": 245,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.convex_kktMultipliers": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/KKTMultiplier.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.KKTMultiplier",
+   "line": 151,
+   "end": 161,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.criticalCone": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/LinearizedCone.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.LinearizedCone",
+   "line": 190,
+   "end": 199,
+   "start": 186,
+   "kind": "def"
+  },
+  "TauCeti.NonlinearProgramming.exists_quadratic_growth_of_fderiv_fderiv_pos_on_criticalCone": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/SecondOrderSufficient.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.SecondOrderSufficient",
+   "line": 56,
+   "end": 62,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.feasibleSet": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/LinearizedCone.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.LinearizedCone",
+   "line": 81,
+   "end": 82,
+   "start": 79,
+   "kind": "def"
+  },
+  "TauCeti.NonlinearProgramming.isClosed_kktMultipliers": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/KKTMultiplier.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.KKTMultiplier",
+   "line": 138,
+   "end": 148,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.kktMultipliers": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/KKTMultiplier.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.KKTMultiplier",
+   "line": 127,
+   "end": 129,
+   "start": 126,
+   "kind": "def"
+  },
+  "TauCeti.NonlinearProgramming.kktMultipliers_nonempty_iff": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/KKTMultiplier.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.KKTMultiplier",
+   "line": 172,
+   "end": 193,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.linearizedCone": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/LinearizedCone.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.LinearizedCone",
+   "line": 111,
+   "end": 114,
+   "start": 108,
+   "kind": "def"
+  },
+  "TauCeti.NonlinearProgramming.mfcq_iff_forall_eq_zero_of_sum_smul_fderiv_eq_zero": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/ConstraintQualification.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.ConstraintQualification",
+   "line": 200,
+   "end": 241,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.mfcq_of_kktMultipliers_nonempty_of_isBounded": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/Gauvin.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.Gauvin",
+   "line": 141,
+   "end": 160,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.posTangentConeAt_feasibleSet_eq_linearizedCone": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/MangasarianFromovitz.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.MangasarianFromovitz",
+   "line": 125,
+   "end": 143,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "TauCeti.NonlinearProgramming.posTangentConeAt_feasibleSet_subset_linearizedCone": {
+   "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/LinearizedCone.lean",
+   "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.LinearizedCone",
+   "line": 158,
+   "end": 180,
+   "start": 154,
    "kind": "theorem"
   },
   "TauCeti.NormedContDiffMapSupportedIn.continuousLinearEquiv": {
@@ -36428,6 +36932,14 @@
    "start": 120,
    "kind": "theorem"
   },
+  "TauCeti.convexOn_of_hasFDerivAt_gradient": {
+   "file": "TauCeti/Analysis/Convex/Hessian.lean",
+   "module": "TauCeti.Analysis.Convex.Hessian",
+   "line": 114,
+   "end": 149,
+   "start": 110,
+   "kind": "theorem"
+  },
   "TauCeti.convex_stateSpace": {
    "file": "TauCeti/Analysis/CStarAlgebra/State/Space.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.State.Space",
@@ -36731,6 +37243,14 @@
    "end": 797,
    "start": 787,
    "kind": "def"
+  },
+  "TauCeti.direction_affineSpan_setOf_forall_le": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Direction.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Direction",
+   "line": 87,
+   "end": 106,
+   "start": 85,
+   "kind": "theorem"
   },
   "TauCeti.dirichletDomain": {
    "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
@@ -37212,6 +37732,14 @@
    "start": 138,
    "kind": "theorem"
   },
+  "TauCeti.exists_forall_dual_pos_iff": {
+   "file": "TauCeti/Geometry/Convex/Cone/Alternative.lean",
+   "module": "TauCeti.Geometry.Convex.Cone.Alternative",
+   "line": 192,
+   "end": 202,
+   "start": 190,
+   "kind": "theorem"
+  },
   "TauCeti.exists_forall_eq_of_apply_zero_eq": {
    "file": "TauCeti/SetTheory/Cardinal/Partition/EndHomogeneous.lean",
    "module": "TauCeti.SetTheory.Cardinal.Partition.EndHomogeneous",
@@ -37556,6 +38084,38 @@
    "start": 92,
    "kind": "theorem"
   },
+  "TauCeti.exists_nonneg_affine_le_iff": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Projection.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Projection",
+   "line": 82,
+   "end": 110,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_nonneg_mul_le_iff": {
+   "file": "TauCeti/Analysis/Convex/FourierMotzkin.lean",
+   "module": "TauCeti.Analysis.Convex.FourierMotzkin",
+   "line": 74,
+   "end": 90,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_nonneg_sum_smul_eq_and_linearIndepOn": {
+   "file": "TauCeti/Analysis/Convex/Cone/Caratheodory.lean",
+   "module": "TauCeti.Analysis.Convex.Cone.Caratheodory",
+   "line": 109,
+   "end": 120,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_nonneg_sum_smul_eq_zero_and_forall_coeff_add_dual_pos": {
+   "file": "TauCeti/Geometry/Convex/Cone/Alternative.lean",
+   "module": "TauCeti.Geometry.Convex.Cone.Alternative",
+   "line": 152,
+   "end": 165,
+   "start": 148,
+   "kind": "theorem"
+  },
   "TauCeti.exists_norm_le_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_mul_sub_le": {
    "file": "TauCeti/Analysis/Sobolev/DifferenceQuotient.lean",
    "module": "TauCeti.Analysis.Sobolev.DifferenceQuotient",
@@ -37586,6 +38146,14 @@
    "line": 139,
    "end": 161,
    "start": 136,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_pos_smul_eq_of_activeSet_eq_singleton": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Irredundant.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Irredundant",
+   "line": 93,
+   "end": 121,
+   "start": 89,
    "kind": "theorem"
   },
   "TauCeti.exists_ringEquiv_pi_matrix_end_mulOpposite_blockMultiplicity": {
@@ -37802,6 +38370,14 @@
    "line": 124,
    "end": 134,
    "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.finite_extremePoints_polyhedron": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Extreme.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Extreme",
+   "line": 227,
+   "end": 228,
+   "start": 226,
    "kind": "theorem"
   },
   "TauCeti.finite_setOf_dirichletFace_inter_nonempty": {
@@ -39263,6 +39839,14 @@
    "start": 95,
    "kind": "theorem"
   },
+  "TauCeti.isClosed_tangentConeAt": {
+   "file": "TauCeti/Analysis/Calculus/TangentCone/Basic.lean",
+   "module": "TauCeti.Analysis.Calculus.TangentCone.Basic",
+   "line": 71,
+   "end": 74,
+   "start": 70,
+   "kind": "theorem"
+  },
   "TauCeti.isClosed_thickPart": {
    "file": "TauCeti/Topology/MetricSpace/ThickPart.lean",
    "module": "TauCeti.Topology.MetricSpace.ThickPart",
@@ -39431,6 +40015,38 @@
    "start": 210,
    "kind": "theorem"
   },
+  "TauCeti.isConvexPolyhedron_and_isBounded_iff_convexHull": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/MinkowskiWeyl.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.MinkowskiWeyl",
+   "line": 124,
+   "end": 141,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "TauCeti.isConvexPolyhedron_iff_convexHull_add_hull": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/MinkowskiWeyl.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.MinkowskiWeyl",
+   "line": 74,
+   "end": 108,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "TauCeti.isConvexPolyhedron_setOf_exists_nonneg_affine_le": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Projection.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Projection",
+   "line": 121,
+   "end": 125,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "TauCeti.isConvexPolyhedron_univ": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Basic.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Basic",
+   "line": 84,
+   "end": 85,
+   "start": 83,
+   "kind": "theorem"
+  },
   "TauCeti.isCuspPoint_Gamma0_iff_rat": {
    "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Fuchsian.lean",
    "module": "TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian",
@@ -39493,6 +40109,14 @@
    "line": 132,
    "end": 152,
    "start": 129,
+   "kind": "theorem"
+  },
+  "TauCeti.isExposed_setOf_active": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Face.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Face",
+   "line": 199,
+   "end": 213,
+   "start": 195,
    "kind": "theorem"
   },
   "TauCeti.isFactor_groupVonNeumannAlgebra_iff": {
@@ -40167,6 +40791,14 @@
    "start": 112,
    "kind": "theorem"
   },
+  "TauCeti.iteratedFDeriv_two_softMaximum_apply": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Log/SoftMaximum.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Log.SoftMaximum",
+   "line": 199,
+   "end": 216,
+   "start": 197,
+   "kind": "lemma"
+  },
   "TauCeti.jacobiChar": {
    "file": "TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean",
    "module": "TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.Char",
@@ -40389,6 +41021,14 @@
    "line": 97,
    "end": 102,
    "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.le_add_inner_add_of_lipschitzWith": {
+   "file": "TauCeti/Analysis/Convex/Cocoercive.lean",
+   "module": "TauCeti.Analysis.Convex.Cocoercive",
+   "line": 69,
+   "end": 76,
+   "start": 66,
    "kind": "theorem"
   },
   "TauCeti.le_average_toSphere_of_laplacian_nonneg": {
@@ -40725,6 +41365,14 @@
    "line": 260,
    "end": 269,
    "start": 258,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_extremePoints_polyhedron_iff": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Extreme.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Extreme",
+   "line": 192,
+   "end": 214,
+   "start": 189,
    "kind": "theorem"
   },
   "TauCeti.mem_extremePoints_stateSpace_of_mul_mul_eq_smul": {
@@ -41383,6 +42031,14 @@
    "start": 33,
    "kind": "theorem"
   },
+  "TauCeti.norm_sub_sq_le_mul_inner_sub": {
+   "file": "TauCeti/Analysis/Convex/Cocoercive.lean",
+   "module": "TauCeti.Analysis.Convex.Cocoercive",
+   "line": 81,
+   "end": 124,
+   "start": 78,
+   "kind": "theorem"
+  },
   "TauCeti.norm_sub_taylorWithinEval_Icc_le": {
    "file": "TauCeti/Analysis/Calculus/Taylor/Basic.lean",
    "module": "TauCeti.Analysis.Calculus.Taylor.Basic",
@@ -41869,6 +42525,22 @@
    "line": 51,
    "end": 55,
    "start": 48,
+   "kind": "theorem"
+  },
+  "TauCeti.polyhedron": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Extreme.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Extreme",
+   "line": 94,
+   "end": 95,
+   "start": 93,
+   "kind": "def"
+  },
+  "TauCeti.polyhedron_eq_iff_exists_equiv": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Irredundant.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Irredundant",
+   "line": 132,
+   "end": 160,
+   "start": 129,
    "kind": "theorem"
   },
   "TauCeti.posRoots_flip": {
@@ -42703,6 +43375,14 @@
    "start": 136,
    "kind": "def"
   },
+  "TauCeti.softMaximum_le_sup'_add_log_card_div": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Log/SoftMaximum.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Log.SoftMaximum",
+   "line": 235,
+   "end": 273,
+   "start": 233,
+   "kind": "lemma"
+  },
   "TauCeti.spatialTensorLinearMap": {
    "file": "TauCeti/Analysis/CStarAlgebra/SpatialNorm.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.SpatialNorm",
@@ -42934,6 +43614,14 @@
    "end": 211,
    "start": 205,
    "kind": "theorem"
+  },
+  "TauCeti.sup'_le_softMaximum": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Log/SoftMaximum.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Log.SoftMaximum",
+   "line": 219,
+   "end": 231,
+   "start": 218,
+   "kind": "lemma"
   },
   "TauCeti.surjective_inclusionInDoubleDual_iff_forall_exists_norm_apply_eq_norm": {
    "file": "TauCeti/Analysis/Normed/Module/Dual/Reflexive/NormAttaining.lean",
@@ -43414,6 +44102,14 @@
    "end": 115,
    "start": 77,
    "kind": "def"
+  },
+  "TauCeti.vectorSpan_setOf_active_eq": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Direction.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Direction",
+   "line": 45,
+   "end": 83,
+   "start": 43,
+   "kind": "theorem"
   },
   "TauCeti.virtualFiberingConjecture_iff": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/VirtualFibering.lean",

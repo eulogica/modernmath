@@ -1,0 +1,189 @@
+# Formalisations of statements of the area Operations research, mathematical programming (90-XX)
+# (see formal/README.md).
+
+def:nonlinear-program:
+  - decl: TauCeti.NonlinearProgramming.feasibleSet
+    source: tauceti
+    match: definition
+    note: >-
+      The feasible set, for functions on a whole space without any assumption. The
+      program has no name of its own there, and a local minimiser is given by
+      IsLocalMinOn in Mathlib.
+    checked: 2026-12-29
+
+def:tangent-cone-and-linearised-cone:
+  - decl: posTangentConeAt
+    match: definition
+    note: >-
+      The tangent cone of any subset of a real topological vector space, defined by
+      limits along filters.
+    checked: 2026-12-29
+  - decl: [TauCeti.NonlinearProgramming.linearizedCone, TauCeti.NonlinearProgramming.criticalCone]
+    source: tauceti
+    match: definition
+    note: >-
+      In a real normed space. The critical cone is defined there by Df(x)d ≤ 0. This
+      is the same as Df(x)d = 0 if there are Karush-Kuhn-Tucker multipliers at x.
+    checked: 2026-12-29
+
+prop:tangent-cone-and-local-minimisers:
+  - decl: IsLocalMinOn.hasFDerivWithinAt_nonneg
+    match: partial
+    note: >-
+      This is (2), for a local minimiser on any subset of a real normed space.
+    checked: 2026-12-29
+  - decl: [TauCeti.isClosed_tangentConeAt, TauCeti.NonlinearProgramming.posTangentConeAt_feasibleSet_subset_linearizedCone]
+    source: tauceti
+    match: partial
+    note: >-
+      Two statements of (1): the tangent cone is closed, and it is contained in the
+      linearised cone.
+    checked: 2026-12-29
+
+def:kkt-multipliers:
+  - decl: [TauCeti.NonlinearProgramming.IsKKTMultiplier, TauCeti.NonlinearProgramming.kktMultipliers]
+    source: tauceti
+    match: definition
+    note: >-
+      The pairs of multipliers and their set, in a real normed space with derivatives
+      in place of gradients. The Lagrangian function has no name there.
+    checked: 2026-12-29
+
+prop:kkt-multipliers-and-the-linearised-cone:
+  - decl: TauCeti.NonlinearProgramming.kktMultipliers_nonempty_iff
+    source: tauceti
+    match: general
+    note: >-
+      In a real normed space.
+    checked: 2026-12-29
+
+def:constraint-qualifications:
+  - decl: [TauCeti.NonlinearProgramming.LICQ, TauCeti.NonlinearProgramming.MFCQ, TauCeti.NonlinearProgramming.AbadieCQ]
+    source: tauceti
+    match: definition
+    note: >-
+      The conditions (1), (2), and (3), in a real normed space. The Slater condition
+      was not found in Mathlib or in Tau Ceti at these commits.
+    checked: 2026-12-29
+
+prop:dual-form-of-the-mangasarian-fromovitz-condition:
+  - decl: [TauCeti.NonlinearProgramming.mfcq_iff_forall_eq_zero_of_sum_smul_fderiv_eq_zero, TauCeti.NonlinearProgramming.LICQ.mfcq]
+    source: tauceti
+    match: general
+    note: >-
+      The parts (1) and (2), in a real normed space.
+    checked: 2026-12-29
+
+thm:tangent-cone-under-constraint-qualifications:
+  - decl: [TauCeti.NonlinearProgramming.posTangentConeAt_feasibleSet_eq_linearizedCone, TauCeti.NonlinearProgramming.abadieCQ_of_continuousAffineMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The case (1), in a Banach space, where the equations are strictly
+      differentiable at x and the inactive inequalities are continuous there, and the
+      case (2) if all inequalities are affine. The case (3) was not found in Mathlib
+      or in Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:karush-kuhn-tucker:
+  - decl: [IsLocalMinOn.kktMultipliers_nonempty_of_linearizedCone_subset, IsLocalMinOn.kktMultipliers_nonempty_of_mfcq]
+    source: tauceti
+    match: general
+    note: >-
+      The theorem under the Abadie condition, in a real normed space, for a function
+      f that is differentiable at x and constraints without any other assumption, and
+      its case for the Mangasarian-Fromovitz condition in a Banach space.
+    checked: 2026-12-29
+
+thm:fritz-john-conditions:
+  - decl: IsLocalMinOn.exists_fritzJohn
+    source: tauceti
+    match: general
+    note: >-
+      In a Banach space. The equations are strictly differentiable at x and the
+      inactive inequalities are continuous there.
+    checked: 2026-12-29
+
+thm:set-of-kkt-multipliers:
+  - decl: [TauCeti.NonlinearProgramming.isClosed_kktMultipliers, TauCeti.NonlinearProgramming.convex_kktMultipliers, TauCeti.NonlinearProgramming.MFCQ.isBounded_kktMultipliers, TauCeti.NonlinearProgramming.mfcq_of_kktMultipliers_nonempty_of_isBounded, TauCeti.NonlinearProgramming.LICQ.subsingleton_kktMultipliers, IsLocalMinOn.mfcq_iff_kktMultipliers_nonempty_and_isCompact]
+    source: tauceti
+    match: partial
+    note: >-
+      All statements except that the set of multipliers is a polyhedron, for which
+      the first two declarations say that it is closed and convex. The last one is the
+      statement on local minimisers, in a Banach space, with "compact" in place of
+      "bounded".
+    checked: 2026-12-29
+
+thm:kkt-conditions-for-convex-programs:
+  - decl: ContinuousLinearMap.isMinOn_of_kkt
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for functions on a whole Hilbert space, with subgradients in place
+      of gradients and with a linear equation Ax = b in another Hilbert space.
+      Convexity is not assumed there: only the subgradients at the one point are used.
+      Part (2) was not found in Mathlib or in Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:second-order-kkt-conditions:
+  - decl: TauCeti.NonlinearProgramming.exists_quadratic_growth_of_fderiv_fderiv_pos_on_criticalCone
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2), in a real normed space in which closed balls are compact, for any
+      function L with a stationary point at x whose increments on the feasible set
+      are at most those of f, for example the Lagrangian function. The necessary
+      condition (1) was not found in Mathlib or in Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:optimal-solutions-of-linear-programs:
+  - decl: [Matrix.exists_mem_extremePoints_dotProduct_le, Matrix.exists_isMaxOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence of an optimal solution, and of a vertex at least as good as a
+      given point, for the constraints Mx ≤ r over any ordered field, under the
+      condition that Mu ≤ 0 implies u = 0. So the feasible sets are bounded. The parts
+      (2) and (3) are not in this list.
+    checked: 2026-12-29
+
+prop:weak-duality-of-linear-programs:
+  - decl: [Matrix.primal_sub_dual_objective_eq_dotProduct_slack, Matrix.dual_objective_le_primal_objective, Matrix.isMinOn_and_isMaxOn_of_primal_le_dual]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula, the inequality, and the criterion for optimality, for the problem
+      to minimise c·x under Ax = b, x ≥ 0 and its dual problem to maximise b·y under
+      Aᵀy ≤ c. The general form of the programs on this page is not treated there.
+    checked: 2026-12-29
+
+thm:duality-of-linear-programs:
+  - decl: Matrix.linearProgramming_duality
+    source: tauceti
+    match: partial
+    note: >-
+      For the problem to minimise c·x under Ax = b, x ≥ 0, if it is feasible and
+      bounded below. The hypothesis that the dual program is feasible with a finite
+      value, and the general form of the programs, are not treated there.
+    checked: 2026-12-29
+
+cor:values-of-dual-linear-programs:
+  - decl: [Matrix.dual_infeasible_or_unbounded_of_primal_infeasible, Matrix.primal_infeasible_or_unbounded_of_dual_infeasible]
+    source: tauceti
+    match: partial
+    note: >-
+      For the constraints Ax = b, x ≥ 0, over any ordered field: if one program is not
+      feasible, then the other one is not feasible or is unbounded. That each case
+      occurs is not stated.
+    checked: 2026-12-29
+
+thm:complementary-slackness:
+  - decl: [Matrix.primal_objective_eq_dual_objective_iff, Matrix.linearProgramming_duality]
+    source: tauceti
+    match: partial
+    note: >-
+      For the constraints Ax = b, x ≥ 0: the two values are equal if and only if all
+      products of the slackness conditions are 0, and optimal solutions with equal
+      values exist.
+    checked: 2026-12-29

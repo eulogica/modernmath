@@ -792,6 +792,9 @@ stem	primary	secondary	note
 52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
 52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
 52-convex-and-discrete-geometry/04-convex-spaces	52A01	51N10	affine spaces (51N10)
+52-convex-and-discrete-geometry/05-linear-inequalities-and-farkas-lemma	52A20	15A39 90C05	Farkas's lemma and the elimination of variables (15A39); the basis of linear programming (90C05)
+52-convex-and-discrete-geometry/06-polyhedra-and-polytopes	52B11	90C05	polyhedra in Euclidean spaces; the vertices of a polyhedron in linear programming (90C05)
+52-convex-and-discrete-geometry/07-convex-functions-of-several-variables	52A41	26B25	convex functions, their gradients and Hessian matrices (26B25)
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 53-differential-geometry/02-riemannian-manifolds	53C20	53C22 57M10 58A05	complete manifolds (53C22); coverings (57M10); smooth manifolds and their charts (58A05)
 53-differential-geometry/03-conformal-hyperbolic-metrics	53C18	58J05 35J61 30F10	the Laplace--Beltrami operator (58J05); semilinear elliptic equations (35J61); compact Riemann surfaces (30F10)
@@ -974,5 +977,7 @@ stem	primary	secondary	note
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
 68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
+90-operations-research/01-karush-kuhn-tucker-conditions	90C46	90C30	optimality conditions with multipliers; nonlinear programs (90C30)
+90-operations-research/02-linear-programming-duality	90C05	90C46	linear programs; duality and complementary slackness (90C46)
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance
