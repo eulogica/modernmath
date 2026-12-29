@@ -328,10 +328,10 @@ the solutions that tend to an equilibrium. Its first theorem is the invariance p
 Khalil calls the criterion for global asymptotic stability the Barbashin--Krasovskii theorem. According to him, Barbashin and Krasovskii also proved the criteria in which $\dot V$ may vanish outside the equilibrium, before the invariance principle was introduced \cite[Theorem~4.2 and Section~4.2]{Khalil2002}. The proofs of the invariance principle
 and of Chetaev's theorem on this page follow his book. He also proves the instability by linearisation with Chetaev's theorem, and he states that exponential stability is equivalent to the condition on the eigenvalues \cite[Theorems~4.3 and~4.7, Corollary~4.3]{Khalil2002}. Here the converse is derived from the differentiability of the flow.
 
-The estimate of the basin and the pendulum are taken from the textbook of Hirsch, Smale, and Devaney \cite[Section~9.2]{HirschSmaleDevaney2004}. The examples in which the linearisation does not decide are in the books of Teschl \cite[Section~6.5]{Teschl2012} and of Ahmad and Ambrosetti \cite[Section~12.5]{AhmadAmbrosetti2015}.
+The estimate of the basin and the pendulum are taken from the textbook of Hirsch, Smale, and Devaney \cite[Section~9.2]{HirschSmaleDevaney2004}. The examples in which the linearisation does not decide are in the books of Teschl \cite[Section~6.5]{Teschl2012} and of Ahmad and Ambrosetti \cite[Section~12.5]{AhmadAmbrosetti2015}. Teschl's book is cited in the preliminary version that its author has posted.
 
 % formalisation-note
 
-The linked results are formalised in Tau Ceti by the Tau Ceti contributors. The notions of stability are defined in \nolinkurl{Analysis/ODE/LyapunovStability/Basic.lean}, for vector fields on a whole normed space and without uniqueness of the solutions. The file
+The linked results are formalised in Tau Ceti by the Tau Ceti contributors. The notions of stability are defined there for vector fields on a whole normed space and without uniqueness of the solutions, in the file \nolinkurl{Analysis/ODE/LyapunovStability/Basic.lean}. The file
 \nolinkurl{Dynamics/Flow/Lyapunov.lean} has the step of the invariance principle in which the function is constant on the orbits of the limit points. Symmetric forms that increase along the solutions of a linear system are in the folder \nolinkurl{Analysis/InnerProductSpace/LyapunovForm}, and the solutions
 near a hyperbolic equilibrium are studied in \nolinkurl{Analysis/ODE/LyapunovPerron}. No formal version of Lyapunov's stability theorem and of Chetaev's theorem was found.

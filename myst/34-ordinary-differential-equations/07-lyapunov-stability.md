@@ -438,12 +438,13 @@ differentiability of the flow.
 
 The estimate of the basin and the pendulum are taken from the textbook of Hirsch, Smale, and Devaney (Section 9.2 of
 {cite}`HirschSmaleDevaney2004`). The examples in which the linearisation does not decide are in the books of Teschl (Section 6.5 of
-{cite}`Teschl2012`) and of Ahmad and Ambrosetti (Section 12.5 of {cite}`AhmadAmbrosetti2015`).
+{cite}`Teschl2012`) and of Ahmad and Ambrosetti (Section 12.5 of {cite}`AhmadAmbrosetti2015`). Teschl's book is cited in the preliminary
+version that its author has posted.
 
 % formalisation-note
 
-The linked results are formalised in Tau Ceti by the Tau Ceti contributors. The notions of stability are defined in
-`Analysis/ODE/LyapunovStability/Basic.lean`, for vector fields on a whole normed space and without uniqueness of the solutions. The file
+The linked results are formalised in Tau Ceti by the Tau Ceti contributors. The notions of stability are defined there for vector fields
+on a whole normed space and without uniqueness of the solutions, in the file `Analysis/ODE/LyapunovStability/Basic.lean`. The file
 `Dynamics/Flow/Lyapunov.lean` has the step of the invariance principle in which the function is constant on the orbits of the limit
 points. Symmetric forms that increase along the solutions of a linear system are in the folder `Analysis/InnerProductSpace/LyapunovForm`,
 and the solutions near a hyperbolic equilibrium are studied in `Analysis/ODE/LyapunovPerron`. No formal version of Lyapunov's stability

@@ -3222,6 +3222,14 @@
    "start": 264,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.HasLyapunovForm": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LyapunovForm/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic",
+   "line": 83,
+   "end": 84,
+   "start": 80,
+   "kind": "def"
+  },
   "ContinuousLinearMap.IsFredholm.add_of_isCompactOperator": {
    "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
    "module": "TauCeti.Analysis.Fredholm.CompactPerturbation",
@@ -3550,6 +3558,30 @@
    "start": 105,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.finrank_pointSpectralSubspace_Iio_eq_card_filter_aroots": {
+   "file": "TauCeti/Analysis/ODE/ExponentialDichotomy/StableSubspace.lean",
+   "module": "TauCeti.Analysis.ODE.ExponentialDichotomy.StableSubspace",
+   "line": 205,
+   "end": 210,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.finrank_stableSubspace_eq_card_filter_aroots": {
+   "file": "TauCeti/Analysis/ODE/ExponentialDichotomy/StableSubspace.lean",
+   "module": "TauCeti.Analysis.ODE.ExponentialDichotomy.StableSubspace",
+   "line": 139,
+   "end": 149,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.finrank_unstableSubspace_eq_card_filter_aroots": {
+   "file": "TauCeti/Analysis/ODE/ExponentialDichotomy/StableSubspace.lean",
+   "module": "TauCeti.Analysis.ODE.ExponentialDichotomy.StableSubspace",
+   "line": 156,
+   "end": 168,
+   "start": 151,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.forall_commute_borelCalculus_iff": {
    "file": "TauCeti/Analysis/InnerProductSpace/BorelCalculus/Basic.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic",
@@ -3620,6 +3652,14 @@
    "line": 897,
    "end": 900,
    "start": 895,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hasLyapunovForm_iff_forall_eq_zero_of_apply_eq_neg_smul_of_apply_eq_smul": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LyapunovForm/Hyperbolic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LyapunovForm.Hyperbolic",
+   "line": 222,
+   "end": 259,
+   "start": 218,
    "kind": "theorem"
   },
   "ContinuousLinearMap.hasSum_inner_apply_apply_trace_adjoint_comp": {
@@ -3812,6 +3852,14 @@
    "line": 125,
    "end": 128,
    "start": 123,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.isCompl_stableSubspace_unstableSubspace_of_aeval_eq_zero": {
+   "file": "TauCeti/Analysis/ODE/ExponentialDichotomy/StableSubspace.lean",
+   "module": "TauCeti.Analysis.ODE.ExponentialDichotomy.StableSubspace",
+   "line": 126,
+   "end": 132,
+   "start": 122,
    "kind": "theorem"
   },
   "ContinuousLinearMap.isCompletelyBounded_toLinearMap_of_comm": {
@@ -4278,6 +4326,14 @@
    "start": 180,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.setOf_exists_isIntegralCurveOn_mapsTo_closedBall_eq_image": {
+   "file": "TauCeti/Analysis/ODE/LyapunovPerron/Local.lean",
+   "module": "TauCeti.Analysis.ODE.LyapunovPerron.Local",
+   "line": 447,
+   "end": 491,
+   "start": 437,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.singularValue": {
    "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
    "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
@@ -4398,6 +4454,14 @@
    "start": 109,
    "kind": "def"
   },
+  "ContinuousLinearMap.stableSubspace": {
+   "file": "TauCeti/Analysis/ODE/Linear.lean",
+   "module": "TauCeti.Analysis.ODE.Linear",
+   "line": 93,
+   "end": 101,
+   "start": 90,
+   "kind": "def"
+  },
   "ContinuousLinearMap.summingENorm": {
    "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
    "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
@@ -4508,6 +4572,14 @@
    "line": 189,
    "end": 193,
    "start": 187,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.tendsto_of_isIntegralCurveOn_mapsTo_closedBall": {
+   "file": "TauCeti/Analysis/ODE/LyapunovPerron/Local.lean",
+   "module": "TauCeti.Analysis.ODE.LyapunovPerron.Local",
+   "line": 423,
+   "end": 435,
+   "start": 420,
    "kind": "theorem"
   },
   "ContinuousLinearMap.tendsto_of_tendsto_quadraticEnergy_convex": {
@@ -4645,6 +4717,14 @@
    "end": 200,
    "start": 194,
    "kind": "theorem"
+  },
+  "ContinuousLinearMap.unstableSubspace": {
+   "file": "TauCeti/Analysis/ODE/Linear.lean",
+   "module": "TauCeti.Analysis.ODE.Linear",
+   "line": 105,
+   "end": 113,
+   "start": 103,
+   "kind": "def"
   },
   "ContinuousLinearMapWOT.continuous_ofPointwiseConvergenceCLM": {
    "file": "TauCeti/Analysis/LocallyConvex/WeakOperatorTopology.lean",
@@ -5468,6 +5548,14 @@
    "line": 321,
    "end": 325,
    "start": 319,
+   "kind": "theorem"
+  },
+  "DifferentiableAt.hasDerivAt_wronskian_of_secondOrderLinearEquation": {
+   "file": "TauCeti/Analysis/ODE/Wronskian.lean",
+   "module": "TauCeti.Analysis.ODE.Wronskian",
+   "line": 83,
+   "end": 97,
+   "start": 79,
    "kind": "theorem"
   },
   "DifferentiableOn.hasSum_mvTaylorCoeff": {
@@ -6558,6 +6646,14 @@
    "start": 89,
    "kind": "theorem"
   },
+  "Flow.apply_flow_eq_of_mapClusterPt_of_antitone": {
+   "file": "TauCeti/Dynamics/Flow/Lyapunov.lean",
+   "module": "TauCeti.Dynamics.Flow.Lyapunov",
+   "line": 127,
+   "end": 130,
+   "start": 124,
+   "kind": "theorem"
+  },
   "Flow.contMDiff_generator": {
    "file": "TauCeti/Dynamics/Flow/Generator.lean",
    "module": "TauCeti.Dynamics.Flow.Generator",
@@ -6596,6 +6692,14 @@
    "line": 253,
    "end": 266,
    "start": 250,
+   "kind": "theorem"
+  },
+  "Flow.exists_tendsto_atTop_of_antitone": {
+   "file": "TauCeti/Dynamics/Flow/Lyapunov.lean",
+   "module": "TauCeti.Dynamics.Flow.Lyapunov",
+   "line": 185,
+   "end": 195,
+   "start": 181,
    "kind": "theorem"
   },
   "Flow.generator": {
@@ -6668,6 +6772,14 @@
    "line": 154,
    "end": 157,
    "start": 153,
+   "kind": "theorem"
+  },
+  "Flow.isInvariant_stableSet": {
+   "file": "TauCeti/Dynamics/Flow/Stable.lean",
+   "module": "TauCeti.Dynamics.Flow.Stable",
+   "line": 119,
+   "end": 124,
+   "start": 118,
    "kind": "theorem"
   },
   "Flow.isMIntegralCurve_orbit": {
@@ -6773,6 +6885,14 @@
    "end": 161,
    "start": 159,
    "kind": "theorem"
+  },
+  "Flow.stableSet": {
+   "file": "TauCeti/Dynamics/Flow/Stable.lean",
+   "module": "TauCeti.Dynamics.Flow.Stable",
+   "line": 78,
+   "end": 79,
+   "start": 76,
+   "kind": "def"
   },
   "Flow.tendstoUniformly_nhds": {
    "file": "TauCeti/Dynamics/Flow/Basic.lean",
@@ -7044,6 +7164,14 @@
    "line": 50,
    "end": 57,
    "start": 45,
+   "kind": "theorem"
+  },
+  "HasDerivAt.wronskian_of_secondOrderLinearEquation": {
+   "file": "TauCeti/Analysis/ODE/Wronskian.lean",
+   "module": "TauCeti.Analysis.ODE.Wronskian",
+   "line": 71,
+   "end": 77,
+   "start": 68,
    "kind": "theorem"
   },
   "HasFDerivAt.clm_inverse_of_completeSpace": {
@@ -8335,6 +8463,14 @@
    "line": 132,
    "end": 136,
    "start": 128,
+   "kind": "theorem"
+  },
+  "IsPreconnected.ode_eqOn": {
+   "file": "TauCeti/Analysis/ODE/ExistUnique.lean",
+   "module": "TauCeti.Analysis.ODE.ExistUnique",
+   "line": 122,
+   "end": 143,
+   "start": 119,
    "kind": "theorem"
   },
   "IsPreconnected.surjective_iff_of_forall_norm_le": {
@@ -10953,6 +11089,14 @@
    "start": 120,
    "kind": "theorem"
   },
+  "Matrix.exp_smul_nonneg_iff_isMetzler": {
+   "file": "TauCeti/Analysis/Matrix/Exponential/Metzler.lean",
+   "module": "TauCeti.Analysis.Matrix.Exponential.Metzler",
+   "line": 160,
+   "end": 170,
+   "start": 157,
+   "kind": "theorem"
+  },
   "Matrix.forall_reflTransGen_ne_and_pos_iff": {
    "file": "TauCeti/LinearAlgebra/Matrix/Connected.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.Connected",
@@ -13082,6 +13226,118 @@
    "line": 54,
    "end": 71,
    "start": 51,
+   "kind": "theorem"
+  },
+  "ODE.contDiff_globalSolution": {
+   "file": "TauCeti/Analysis/ODE/InitialCondition.lean",
+   "module": "TauCeti.Analysis.ODE.InitialCondition",
+   "line": 219,
+   "end": 233,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "ODE.contDiff_one_nonautonomousSolution": {
+   "file": "TauCeti/Analysis/ODE/VariationalEquation.lean",
+   "module": "TauCeti.Analysis.ODE.VariationalEquation",
+   "line": 233,
+   "end": 265,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "ODE.continuous_nonautonomousSolution": {
+   "file": "TauCeti/Analysis/ODE/Nonautonomous.lean",
+   "module": "TauCeti.Analysis.ODE.Nonautonomous",
+   "line": 380,
+   "end": 398,
+   "start": 378,
+   "kind": "theorem"
+  },
+  "ODE.det_fderiv_nonautonomousSolution": {
+   "file": "TauCeti/Dynamics/Flow/Volume.lean",
+   "module": "TauCeti.Dynamics.Flow.Volume",
+   "line": 83,
+   "end": 91,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "ODE.dist_nonautonomousSolution_le": {
+   "file": "TauCeti/Analysis/ODE/Nonautonomous.lean",
+   "module": "TauCeti.Analysis.ODE.Nonautonomous",
+   "line": 363,
+   "end": 376,
+   "start": 361,
+   "kind": "theorem"
+  },
+  "ODE.eq_globalSolution": {
+   "file": "TauCeti/Analysis/ODE/GlobalSolution.lean",
+   "module": "TauCeti.Analysis.ODE.GlobalSolution",
+   "line": 83,
+   "end": 85,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "ODE.exists_contDiffOn_localFlow": {
+   "file": "TauCeti/Analysis/ODE/LocalFlow.lean",
+   "module": "TauCeti.Analysis.ODE.LocalFlow",
+   "line": 42,
+   "end": 68,
+   "start": 38,
+   "kind": "theorem"
+  },
+  "ODE.exists_contDiffOn_picard_solution": {
+   "file": "TauCeti/Analysis/ODE/SmoothParameter.lean",
+   "module": "TauCeti.Analysis.ODE.SmoothParameter",
+   "line": 172,
+   "end": 227,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "ODE.globalSolution": {
+   "file": "TauCeti/Analysis/ODE/GlobalSolution.lean",
+   "module": "TauCeti.Analysis.ODE.GlobalSolution",
+   "line": 52,
+   "end": 53,
+   "start": 49,
+   "kind": "def"
+  },
+  "ODE.hasDerivAt_fderiv_nonautonomousSolution": {
+   "file": "TauCeti/Analysis/ODE/VariationalEquation.lean",
+   "module": "TauCeti.Analysis.ODE.VariationalEquation",
+   "line": 153,
+   "end": 159,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "ODE.hasDerivAt_globalSolution": {
+   "file": "TauCeti/Analysis/ODE/GlobalSolution.lean",
+   "module": "TauCeti.Analysis.ODE.GlobalSolution",
+   "line": 72,
+   "end": 74,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "ODE.hasDerivAt_nonautonomousSolution_initialTime": {
+   "file": "TauCeti/Analysis/ODE/VariationalEquation.lean",
+   "module": "TauCeti.Analysis.ODE.VariationalEquation",
+   "line": 220,
+   "end": 228,
+   "start": 219,
+   "kind": "theorem"
+  },
+  "ODE.hasFDerivAt_nonautonomousSolution": {
+   "file": "TauCeti/Analysis/ODE/VariationalEquation.lean",
+   "module": "TauCeti.Analysis.ODE.VariationalEquation",
+   "line": 87,
+   "end": 135,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "ODE.measurePreserving_nonautonomousSolution": {
+   "file": "TauCeti/Dynamics/Flow/Volume.lean",
+   "module": "TauCeti.Dynamics.Flow.Volume",
+   "line": 96,
+   "end": 107,
+   "start": 93,
    "kind": "theorem"
   },
   "OnePoint.existsUnique_pgl_smul_zero_one_infty_eq": {
@@ -24764,6 +25020,14 @@
    "start": 63,
    "kind": "def"
   },
+  "TauCeti.IsAsymptoticallyStable": {
+   "file": "TauCeti/Analysis/ODE/LyapunovStability/Basic.lean",
+   "module": "TauCeti.Analysis.ODE.LyapunovStability.Basic",
+   "line": 185,
+   "end": 187,
+   "start": 181,
+   "kind": "def"
+  },
   "TauCeti.IsBarrier": {
    "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
    "module": "TauCeti.Analysis.PDE.Perron.Barrier",
@@ -24948,6 +25212,14 @@
    "start": 36,
    "kind": "def"
   },
+  "TauCeti.IsExponentiallyStable": {
+   "file": "TauCeti/Analysis/ODE/LyapunovStability/Basic.lean",
+   "module": "TauCeti.Analysis.ODE.LyapunovStability.Basic",
+   "line": 252,
+   "end": 255,
+   "start": 247,
+   "kind": "def"
+  },
   "TauCeti.IsFactorMap.ergodic": {
    "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
    "module": "TauCeti.Dynamics.Ergodic.Factor",
@@ -24979,6 +25251,14 @@
    "end": 125,
    "start": 121,
    "kind": "theorem"
+  },
+  "TauCeti.IsGloballyAsymptoticallyStable": {
+   "file": "TauCeti/Analysis/ODE/LyapunovStability/Basic.lean",
+   "module": "TauCeti.Analysis.ODE.LyapunovStability.Basic",
+   "line": 192,
+   "end": 194,
+   "start": 189,
+   "kind": "def"
   },
   "TauCeti.IsHaarSpace": {
    "file": "TauCeti/Analysis/Approximation/HaarSpace.lean",
@@ -25227,6 +25507,14 @@
    "end": 185,
    "start": 172,
    "kind": "theorem"
+  },
+  "TauCeti.IsLyapunovStable": {
+   "file": "TauCeti/Analysis/ODE/LyapunovStability/Basic.lean",
+   "module": "TauCeti.Analysis.ODE.LyapunovStability.Basic",
+   "line": 110,
+   "end": 113,
+   "start": 106,
+   "kind": "def"
   },
   "TauCeti.IsMostowRigid": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Mostow.lean",
@@ -35428,6 +35716,14 @@
    "start": 90,
    "kind": "theorem"
   },
+  "TauCeti.abs_logNorm_sub_le": {
+   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.LogarithmicNorm",
+   "line": 236,
+   "end": 242,
+   "start": 235,
+   "kind": "theorem"
+  },
   "TauCeti.abs_perronSolution_sub_perronSolution_le": {
    "file": "TauCeti/Analysis/PDE/Perron/Basic.lean",
    "module": "TauCeti.Analysis.PDE.Perron.Basic",
@@ -35466,6 +35762,14 @@
    "line": 68,
    "end": 79,
    "start": 65,
+   "kind": "theorem"
+  },
+  "TauCeti.ae_hasDerivAt_propagator_right": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 590,
+   "end": 615,
+   "start": 588,
    "kind": "theorem"
   },
   "TauCeti.ae_integrable_kernel_mul": {
@@ -36420,6 +36724,14 @@
    "start": 219,
    "kind": "theorem"
   },
+  "TauCeti.continuousOn_propagator": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 343,
+   "end": 353,
+   "start": 341,
+   "kind": "theorem"
+  },
   "TauCeti.continuous_modularCharacter": {
    "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
    "module": "TauCeti.MeasureTheory.Group.ModularCharacter",
@@ -36650,6 +36962,22 @@
    "line": 130,
    "end": 134,
    "start": 127,
+   "kind": "theorem"
+  },
+  "TauCeti.det_propagator": {
+   "file": "TauCeti/Analysis/ODE/Propagator/Liouville.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator.Liouville",
+   "line": 92,
+   "end": 135,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "TauCeti.det_toMatrix'_propagator": {
+   "file": "TauCeti/Analysis/ODE/Propagator/Liouville.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator.Liouville",
+   "line": 139,
+   "end": 146,
+   "start": 137,
    "kind": "theorem"
   },
   "TauCeti.dftMatrix_mul_circulant": {
@@ -36900,6 +37228,14 @@
    "start": 51,
    "kind": "theorem"
   },
+  "TauCeti.eqOn_odeMaximalSolution": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 301,
+   "end": 315,
+   "start": 297,
+   "kind": "theorem"
+  },
   "TauCeti.eq_arborescenceSum_div_of_vecMul_eq": {
    "file": "TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean",
    "module": "TauCeti.Combinatorics.WeightedDigraph.MarkovChainTree",
@@ -36914,6 +37250,14 @@
    "line": 71,
    "end": 89,
    "start": 69,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_flowOfLipschitz": {
+   "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+   "module": "TauCeti.Dynamics.Flow.OfLipschitz",
+   "line": 121,
+   "end": 123,
+   "start": 120,
    "kind": "theorem"
   },
   "TauCeti.eq_frobeniusFixedSubfield_of_natCard": {
@@ -36964,6 +37308,14 @@
    "start": 504,
    "kind": "theorem"
   },
+  "TauCeti.eq_of_hasDerivAt_of_hasDerivAt_apply": {
+   "file": "TauCeti/Analysis/ODE/NormalMode.lean",
+   "module": "TauCeti.Analysis.ODE.NormalMode",
+   "line": 144,
+   "end": 154,
+   "start": 142,
+   "kind": "theorem"
+  },
   "TauCeti.eq_one_of_mapsTo_posRoots": {
    "file": "TauCeti/LinearAlgebra/RootSystem/Inversions/StrongExchange.lean",
    "module": "TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange",
@@ -36978,6 +37330,22 @@
    "line": 214,
    "end": 228,
    "start": 211,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_propagator_apply": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 245,
+   "end": 254,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_propagator_apply_add_integral": {
+   "file": "TauCeti/Analysis/ODE/VariationOfConstants.lean",
+   "module": "TauCeti.Analysis.ODE.VariationOfConstants",
+   "line": 198,
+   "end": 211,
+   "start": 195,
    "kind": "theorem"
   },
   "TauCeti.eq_riemannianVolume_iff": {
@@ -37002,6 +37370,14 @@
    "line": 189,
    "end": 215,
    "start": 187,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_zero_of_sum_eval_mul_cexp_eq_zero_of_injOn": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Exp/ExponentialPolynomial.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Exp.ExponentialPolynomial",
+   "line": 267,
+   "end": 306,
+   "start": 264,
    "kind": "theorem"
   },
   "TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary": {
@@ -37058,6 +37434,22 @@
    "line": 250,
    "end": 258,
    "start": 246,
+   "kind": "theorem"
+  },
+  "TauCeti.eventually_notMem_nhdsGT_odeMaximalSolution": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 390,
+   "end": 395,
+   "start": 387,
+   "kind": "theorem"
+  },
+  "TauCeti.eventually_notMem_nhdsLT_odeMaximalSolution": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 363,
+   "end": 368,
+   "start": 360,
    "kind": "theorem"
   },
   "TauCeti.existsUnique_eq_unitDiscStandardAutomorphismEquiv": {
@@ -37580,6 +37972,14 @@
    "start": 285,
    "kind": "theorem"
   },
+  "TauCeti.exists_openPartialHomeomorph_fderiv_eq_const": {
+   "file": "TauCeti/Analysis/ODE/Straightening.lean",
+   "module": "TauCeti.Analysis.ODE.Straightening",
+   "line": 338,
+   "end": 347,
+   "start": 332,
+   "kind": "theorem"
+  },
   "TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt": {
    "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
    "module": "TauCeti.SetTheory.Cardinal.DeltaSystem",
@@ -37883,6 +38283,14 @@
    "end": 163,
    "start": 156,
    "kind": "theorem"
+  },
+  "TauCeti.flowOfLipschitz": {
+   "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+   "module": "TauCeti.Dynamics.Flow.OfLipschitz",
+   "line": 74,
+   "end": 79,
+   "start": 72,
+   "kind": "def"
   },
   "TauCeti.flowOf_add": {
    "file": "TauCeti/Geometry/Manifold/Flow/Basic.lean",
@@ -38458,6 +38866,46 @@
    "line": 353,
    "end": 361,
    "start": 352,
+   "kind": "theorem"
+  },
+  "TauCeti.hasDerivAt_flowOfLipschitz": {
+   "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+   "module": "TauCeti.Dynamics.Flow.OfLipschitz",
+   "line": 111,
+   "end": 113,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.hasDerivAt_logisticSolution": {
+   "file": "TauCeti/Analysis/ODE/Logistic.lean",
+   "module": "TauCeti.Analysis.ODE.Logistic",
+   "line": 152,
+   "end": 166,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "TauCeti.hasDerivAt_normalModeMotion_of_apply_eq": {
+   "file": "TauCeti/Analysis/ODE/NormalMode.lean",
+   "module": "TauCeti.Analysis.ODE.NormalMode",
+   "line": 136,
+   "end": 140,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "TauCeti.hasDerivAt_odeMaximalSolution": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 319,
+   "end": 324,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "TauCeti.hasDerivAt_propagator_left": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 568,
+   "end": 586,
+   "start": 566,
    "kind": "theorem"
   },
   "TauCeti.hasDerivAt_single_of_differentiableAt": {
@@ -39207,6 +39655,14 @@
    "start": 43,
    "kind": "theorem"
   },
+  "TauCeti.isAsymptoticallyStable_const_smul_iff": {
+   "file": "TauCeti/Analysis/ODE/LyapunovStability/Linear.lean",
+   "module": "TauCeti.Analysis.ODE.LyapunovStability.Linear",
+   "line": 62,
+   "end": 74,
+   "start": 60,
+   "kind": "theorem"
+  },
   "TauCeti.isBarrier_log_norm_sub": {
    "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
    "module": "TauCeti.Analysis.PDE.Perron.Barrier",
@@ -39495,6 +39951,14 @@
    "start": 129,
    "kind": "theorem"
   },
+  "TauCeti.isExponentiallyStable_const_smul_iff": {
+   "file": "TauCeti/Analysis/ODE/LyapunovStability/Linear.lean",
+   "module": "TauCeti.Analysis.ODE.LyapunovStability.Linear",
+   "line": 78,
+   "end": 81,
+   "start": 76,
+   "kind": "theorem"
+  },
   "TauCeti.isFactor_groupVonNeumannAlgebra_iff": {
    "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Factor.lean",
    "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Factor",
@@ -39629,6 +40093,14 @@
    "line": 61,
    "end": 65,
    "start": 60,
+   "kind": "theorem"
+  },
+  "TauCeti.isIntegralCurveOn_logisticField_iff": {
+   "file": "TauCeti/Analysis/ODE/Logistic.lean",
+   "module": "TauCeti.Analysis.ODE.Logistic",
+   "line": 206,
+   "end": 211,
+   "start": 203,
    "kind": "theorem"
   },
   "TauCeti.isIrreducible_blockRepresentation": {
@@ -39887,6 +40359,14 @@
    "start": 37,
    "kind": "instance"
   },
+  "TauCeti.isOpen_odeMaximalInterval": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 125,
+   "end": 128,
+   "start": 124,
+   "kind": "theorem"
+  },
   "TauCeti.isOpen_unitsPrincipal": {
    "file": "TauCeti/NumberTheory/Padics/PrincipalUnits.lean",
    "module": "TauCeti.NumberTheory.Padics.PrincipalUnits",
@@ -40077,6 +40557,14 @@
    "line": 184,
    "end": 186,
    "start": 182,
+   "kind": "theorem"
+  },
+  "TauCeti.isUnit_propagator": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 290,
+   "end": 292,
+   "start": 288,
    "kind": "theorem"
   },
   "TauCeti.isUnitary_phaseGroup": {
@@ -40559,6 +41047,46 @@
    "start": 79,
    "kind": "theorem"
   },
+  "TauCeti.logNorm": {
+   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.LogarithmicNorm",
+   "line": 63,
+   "end": 64,
+   "start": 60,
+   "kind": "def"
+  },
+  "TauCeti.logNorm_add_le": {
+   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.LogarithmicNorm",
+   "line": 215,
+   "end": 233,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "TauCeti.logNorm_add_ofReal_smul_one": {
+   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.LogarithmicNorm",
+   "line": 210,
+   "end": 212,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "TauCeti.logNorm_le_norm": {
+   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.LogarithmicNorm",
+   "line": 134,
+   "end": 135,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "TauCeti.logNorm_ofReal_smul": {
+   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.LogarithmicNorm",
+   "line": 204,
+   "end": 206,
+   "start": 203,
+   "kind": "theorem"
+  },
   "TauCeti.longestElement": {
    "file": "TauCeti/LinearAlgebra/RootSystem/LongestElement.lean",
    "module": "TauCeti.LinearAlgebra.RootSystem.LongestElement",
@@ -40791,6 +41319,14 @@
    "start": 419,
    "kind": "theorem"
   },
+  "TauCeti.mem_odeMaximalInterval_of_isCompact_of_mapsTo_Ico": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 400,
+   "end": 418,
+   "start": 397,
+   "kind": "theorem"
+  },
   "TauCeti.mem_range_powerSeries_of_dvd_sub": {
    "file": "TauCeti/RingTheory/PowerSeries/Adic/Surjective.lean",
    "module": "TauCeti.RingTheory.PowerSeries.Adic.Surjective",
@@ -40967,6 +41503,14 @@
    "start": 59,
    "kind": "def"
   },
+  "TauCeti.monotoneOn_norm_one_add_smul_sub_one_div": {
+   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.LogarithmicNorm",
+   "line": 107,
+   "end": 120,
+   "start": 105,
+   "kind": "theorem"
+  },
   "TauCeti.montel": {
    "file": "TauCeti/Analysis/Complex/HolomorphicFunctions/Montel/Basic.lean",
    "module": "TauCeti.Analysis.Complex.HolomorphicFunctions.Montel.Basic",
@@ -41125,6 +41669,14 @@
    "line": 108,
    "end": 120,
    "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.neg_norm_le_logNorm": {
+   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.LogarithmicNorm",
+   "line": 130,
+   "end": 131,
+   "start": 129,
    "kind": "theorem"
   },
   "TauCeti.newtonianKernel": {
@@ -41341,6 +41893,14 @@
    "line": 80,
    "end": 118,
    "start": 75,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_propagator_le": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 300,
+   "end": 309,
+   "start": 299,
    "kind": "theorem"
   },
   "TauCeti.norm_smul_iteratedDeriv_sub_le_of_hasLaplace": {
@@ -41583,6 +42143,14 @@
    "start": 205,
    "kind": "theorem"
   },
+  "TauCeti.not_mapClusterPt_nhdsLT_odeMaximalSolution": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 348,
+   "end": 358,
+   "start": 345,
+   "kind": "theorem"
+  },
   "TauCeti.not_memLp_top_log_norm": {
    "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
    "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log",
@@ -41647,6 +42215,22 @@
    "start": 76,
    "kind": "theorem"
   },
+  "TauCeti.odeMaximalInterval": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 105,
+   "end": 107,
+   "start": 98,
+   "kind": "def"
+  },
+  "TauCeti.odeMaximalSolution": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 221,
+   "end": 224,
+   "start": 214,
+   "kind": "def"
+  },
   "TauCeti.ofReal_le_setLAverage_enorm_log_norm_sub_setAverage_ball_zero": {
    "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
    "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log",
@@ -41685,6 +42269,14 @@
    "line": 229,
    "end": 238,
    "start": 226,
+   "kind": "theorem"
+  },
+  "TauCeti.ordConnected_odeMaximalInterval": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 131,
+   "end": 137,
+   "start": 130,
    "kind": "theorem"
   },
   "TauCeti.orthogonalCircleCenter": {
@@ -41927,6 +42519,62 @@
    "start": 69,
    "kind": "theorem"
   },
+  "TauCeti.propagator": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 111,
+   "end": 113,
+   "start": 105,
+   "kind": "def"
+  },
+  "TauCeti.propagator_apply_add_integral_eq": {
+   "file": "TauCeti/Analysis/ODE/VariationOfConstants.lean",
+   "module": "TauCeti.Analysis.ODE.VariationOfConstants",
+   "line": 178,
+   "end": 193,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "TauCeti.propagator_apply_eq_add_integral": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 233,
+   "end": 241,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "TauCeti.propagator_comp_propagator": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 257,
+   "end": 271,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "TauCeti.propagator_const": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 394,
+   "end": 405,
+   "start": 391,
+   "kind": "theorem"
+  },
+  "TauCeti.propagator_self": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 166,
+   "end": 173,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "TauCeti.propagator_sub_propagator_eq_integral": {
+   "file": "TauCeti/Analysis/ODE/VariationOfConstants.lean",
+   "module": "TauCeti.Analysis.ODE.VariationOfConstants",
+   "line": 229,
+   "end": 261,
+   "start": 224,
+   "kind": "theorem"
+  },
   "TauCeti.pseudoHyperbolicCenter": {
    "file": "TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.Poincare.Ball",
@@ -42055,6 +42703,14 @@
    "start": 315,
    "kind": "theorem"
   },
+  "TauCeti.re_le_logNorm_of_mem_spectrum": {
+   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.LogarithmicNorm",
+   "line": 255,
+   "end": 266,
+   "start": 251,
+   "kind": "theorem"
+  },
   "TauCeti.realCliffordOneOneEquivMatrix": {
    "file": "TauCeti/LinearAlgebra/CliffordAlgebra/RealForm/Basic.lean",
    "module": "TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic",
@@ -42181,6 +42837,14 @@
    "line": 230,
    "end": 260,
    "start": 225,
+   "kind": "theorem"
+  },
+  "TauCeti.ringInverse_propagator": {
+   "file": "TauCeti/Analysis/ODE/Propagator.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator",
+   "line": 295,
+   "end": 297,
+   "start": 294,
    "kind": "theorem"
   },
   "TauCeti.ringKrullDim_eq_of_isIntegral_of_faithfulSMul": {
@@ -42357,6 +43021,14 @@
    "line": 91,
    "end": 92,
    "start": 90,
+   "kind": "theorem"
+  },
+  "TauCeti.self_mem_odeMaximalInterval_iff": {
+   "file": "TauCeti/Analysis/ODE/Maximal.lean",
+   "module": "TauCeti.Analysis.ODE.Maximal",
+   "line": 148,
+   "end": 159,
+   "start": 145,
    "kind": "theorem"
   },
   "TauCeti.sep_ball_hyperbolicDist_eq_eq_sphere": {
@@ -43069,6 +43741,22 @@
    "line": 136,
    "end": 138,
    "start": 135,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_logNorm": {
+   "file": "TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.LogarithmicNorm",
+   "line": 123,
+   "end": 127,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_logisticSolution_atTop": {
+   "file": "TauCeti/Analysis/ODE/Logistic.lean",
+   "module": "TauCeti.Analysis.ODE.Logistic",
+   "line": 214,
+   "end": 222,
+   "start": 213,
    "kind": "theorem"
   },
   "TauCeti.tendsto_newtonianKernel_convolution_cocompact": {

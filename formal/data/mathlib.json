@@ -74406,6 +74406,14 @@
    "start": 317,
    "kind": "theorem"
   },
+  "Matrix.charpoly_fin_two": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff",
+   "line": 228,
+   "end": 230,
+   "start": 228,
+   "kind": "lemma"
+  },
   "Matrix.charpoly_fromBlocks_zero₁₂": {
    "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Charpoly.Basic",
@@ -75032,6 +75040,22 @@
    "start": 441,
    "kind": "theorem"
   },
+  "Matrix.exp_conj": {
+   "file": "Mathlib/Analysis/Normed/Algebra/MatrixExponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+   "line": 185,
+   "end": 188,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "Matrix.exp_diagonal": {
+   "file": "Mathlib/Analysis/Normed/Algebra/MatrixExponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+   "line": 82,
+   "end": 83,
+   "start": 82,
+   "kind": "theorem"
+  },
   "Matrix.finrank_span_range_col": {
    "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Rank",
@@ -75255,6 +75279,14 @@
    "end": 240,
    "start": 223,
    "kind": "theorem"
+  },
+  "Matrix.isParabolic_iff_exists": {
+   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo",
+   "line": 109,
+   "end": 126,
+   "start": 107,
+   "kind": "lemma"
   },
   "Matrix.isStrictlyPositive_iff_posDef": {
    "file": "Mathlib/Analysis/Matrix/Order.lean",
@@ -146534,6 +146566,22 @@
    "line": 79,
    "end": 80,
    "start": 76,
+   "kind": "theorem"
+  },
+  "dist_le_of_approx_trajectories_ODE": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 188,
+   "end": 200,
+   "start": 183,
+   "kind": "theorem"
+  },
+  "dist_le_of_approx_trajectories_ODE_of_mem": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 162,
+   "end": 181,
+   "start": 156,
    "kind": "theorem"
   },
   "dist_le_range_sum_dist": {

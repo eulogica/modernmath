@@ -454,7 +454,7 @@ The normal forms, the phase portraits, and the plane of the trace and the determ
 Smale, and Devaney (Chapters 3 and 4 of {cite}`HirschSmaleDevaney2004`). They speak of spiral sinks and spiral sources, where Khalil, and
 also Ahmad and Ambrosetti, say stable and unstable focus (Section 2.1 of {cite}`Khalil2002`; Section 12.3 of {cite}`AhmadAmbrosetti2015`).
 Teschl discusses the three cases of damping for an electric circuit with a resistor, an inductor, and a capacitor (Section 3.3 of
-{cite}`Teschl2012`).
+{cite}`Teschl2012`). His book is cited in the preliminary version that he has posted.
 
 Hirsch, Smale, and Devaney also prove that hyperbolic systems in the plane are conjugate if and only if they have the same number of
 eigenvalues with a negative real part, and they note that a differentiable conjugacy would be too strict for such a classification. They
