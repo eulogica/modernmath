@@ -10185,12 +10185,13 @@ prop:positive-operators:
     source: tauceti
     match: partial
     note: >-
-      The case in which E and F are AM-spaces with units e and f; more
-      generally, F has the order-unit norm of f and x ≤ ‖x‖e for every x
-      in E. There a linear map T that preserves the order satisfies ‖Tx‖
-      ≤ ‖Te‖ ‖x‖, so it is continuous, and ‖T‖ = ‖Te‖ if ‖e‖ ≤ 1. Other
-      Banach lattices and the equivalence of complete lattice norms were
-      not found.
+      The case in which E and F ≠ {0} are AM-spaces with units e and f;
+      more generally, F has the order-unit norm of f and x ≤ ‖x‖e for
+      every x in E. There a linear map T that preserves the order
+      satisfies ‖Tx‖ ≤ ‖Te‖ ‖x‖, so it is continuous, and ‖T‖ = ‖Te‖ if
+      ‖e‖ ≤ 1, which gives the formula for ‖T‖. The inequality |Tx| ≤
+      T|x| is not in these declarations. Other Banach lattices and the
+      equivalence of complete lattice norms were not found.
     checked: 2026-12-29
 
 lem:additive-extension:
@@ -10268,21 +10269,24 @@ thm:kakutani-am:
       such as an AM-space E ≠ {0} with unit u, the positive functionals f
       with f(u) = 1 form a weak* compact set B, and they determine the
       order and the norm of the space: ‖x‖ is the supremum of |f(x)| over
-      f in B. The last declaration says that C(K) has the order-unit norm
-      of 1. The representation of E as the lattice C(K) and the assertion
-      on lattice homomorphisms were not found.
+      f in B. The last declaration says that C(K), for a nonempty compact
+      space K, has the order-unit norm of 1. The representation of E as
+      the lattice C(K) and the assertion on lattice homomorphisms were
+      not found.
     checked: 2026-12-29
 
 lem:seminorm-completion:
   - decl: [gaugeSeminorm, gauge_le_one_iff_mem_closure, mul_gauge_le_norm, UniformSpace.Completion.toComplₗᵢ, UniformSpace.Completion.denseRange_coe]
     match: partial
     note: >-
-      Both items without the order. The first three declarations are item
-      (2), since a solid set is balanced: the gauge p of U is a seminorm,
-      p(x) ≤ 1 if and only if x is in the closure of U, and p(x) ≤ ‖x‖
-      (the third one with r = 1). The last two are the completion of a
-      seminormed space and its isometric map with dense range, as in item
-      (1). That p is a lattice seminorm, the lattice structure of the
+      Item (2), and the first half of item (1), without the order. The
+      first three declarations are item (2), since a solid set is
+      balanced: the gauge p of U is a seminorm, p(x) ≤ 1 if and only if x
+      is in the closure of U, and p(x) ≤ ‖x‖ (the third one with r = 1).
+      The last two are the completion of a seminormed space and its
+      isometric map with dense range, as in item (1). The extension of T
+      to the completion is not in these declarations, not even for linear
+      maps. That p is a lattice seminorm, the lattice structure of the
       completion, and the extension of lattice homomorphisms were not
       found.
     checked: 2026-12-29

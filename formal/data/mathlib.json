@@ -86337,6 +86337,14 @@
    "start": 978,
    "kind": "instance"
   },
+  "MeasureTheory.isAddHaarMeasure_volume_pi": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+   "line": 123,
+   "end": 125,
+   "start": 123,
+   "kind": "theorem"
+  },
   "MeasureTheory.isClopenable_iff_measurableSet": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",

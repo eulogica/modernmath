@@ -6785,7 +6785,8 @@ thm:automatic-continuity:
     note: >-
       A special case of the first assertion: Borel measurable
       homomorphisms from a locally compact normed additive group to a
-      real normed space. The more general result is in Tau Ceti.
+      real normed space. The first assertion for all Polish groups is in
+      Tau Ceti.
     checked: 2026-12-29
   - decl: [TauCeti.continuous_of_baireMeasurableSet_preimage_monoidHom, TauCeti.continuous_of_measurable_monoidHom]
     source: tauceti

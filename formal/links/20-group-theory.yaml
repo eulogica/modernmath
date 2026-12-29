@@ -2391,13 +2391,14 @@ def:serre-graph:
     match: definition
     note: >-
       The terminus of an edge is defined as the origin of its reverse. A
-      tree is a connected graph in which every reduced closed path is
-      empty, which is the same as a connected non-empty graph without
-      circuits. An action is a homomorphism to the group of
-      automorphisms, and the quotient graph is defined for actions
-      without inversion. The last declaration is a tree with such an
-      action. A free action has no name there: it is one for which the
-      stabilisers of the vertices are trivial.
+      connected graph is non-empty there, and a tree is a connected graph
+      in which every reduced closed path is empty, which is the same as a
+      connected non-empty graph without circuits. An action is a
+      homomorphism to the group of automorphisms, and the quotient graph
+      is defined for actions without inversion. The last declaration is a
+      tree with such an action. A free action has no name there: it is an
+      action without inversion for which the stabilisers of the vertices
+      are trivial.
     checked: 2026-12-29
 
 thm:free-action-tree:
@@ -2409,10 +2410,10 @@ thm:free-action-tree:
       give a basis: for a tree of representatives that is the lift of a
       maximal tree of the quotient graph, and for an orientation of the
       quotient graph, it consists of one element g for each edge y of the
-      orientation outside the maximal tree, such that a lift of y goes
-      from the tree of representatives to its translate by g. That these
-      are all the elements g ≠ 1 with an edge from T to gT in the given
-      orientation is not stated.
+      orientation outside the maximal tree. A lift of y goes from the
+      tree of representatives to its translate by g; the last declaration
+      says where it ends. That these are all the elements g ≠ 1 with an
+      edge from T to gT in the given orientation is not stated.
     checked: 2026-12-29
 
 def:graph-of-groups:
@@ -2437,11 +2438,12 @@ thm:bass-serre-tree:
       at a vertex of Y. The declaration π₁Equiv is the isomorphism of
       this group with the group π₁(G,Y,T) of
       Definition~\ref{def:graph-of-groups}, for every maximal tree T, and
-      the one after it says that the vertex groups correspond. The
-      vertices and the edges of the tree are given by paths p that start
-      at the base vertex, and their stabilisers are the conjugates by p
-      of the images of the vertex and edge groups. The last declaration
-      is the embedding of the vertex groups.
+      the one after it says that the vertex groups correspond. A vertex
+      of the tree is given by a path p that starts at the base vertex,
+      and an edge by such a path p and an edge of Y that starts where p
+      ends. Their stabilisers are the conjugates by p of the vertex group
+      at the end of p and of the image of the edge group in it. The last
+      declaration is the embedding of the vertex groups.
     checked: 2026-12-29
 
 thm:structure-group-acting-tree:
@@ -2449,15 +2451,16 @@ thm:structure-group-acting-tree:
     source: tauceti
     match: same
     note: >-
-      A lifting consists of a maximal tree of the quotient graph and of
-      lifts of the vertices and edges to X; it exists for every maximal
-      tree. The vertex and edge groups are the stabilisers of the lifts.
-      The isomorphism of G with π₁(G,Y,T) is stated for the maximal tree
-      of the lifting, and the two declarations named π₁Equiv give it for
-      the same graph of groups and any other maximal tree. The Bass–Serre
-      tree is that of the fundamental group at a vertex, and the last two
-      declarations say that the isomorphism of trees respects the
-      actions.
+      A lifting consists of a maximal tree of the quotient graph, of
+      lifts of the vertices and edges to X, and of an element of G for
+      each edge y, the image of the generator g_y, which is 1 on the
+      maximal tree; it exists for every maximal tree. The vertex and edge
+      groups are the stabilisers of the lifts. The isomorphism of G with
+      π₁(G,Y,T) is stated for the maximal tree of the lifting, and the
+      two declarations named π₁Equiv give it for the same graph of groups
+      and any other maximal tree. The Bass–Serre tree is that of the
+      fundamental group at a vertex, and the last two declarations say
+      that the isomorphism of trees respects the actions.
     checked: 2026-12-29
 
 prop:profinite-completion:

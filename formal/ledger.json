@@ -140477,6 +140477,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.isAddHaarMeasure_volume_pi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "ex:fundamental-domains-of-translations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.isClopenable_iff_measurableSet",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -275311,6 +275324,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsIdempotentElem.fromBlocks_zero₁₂_zero₂₁",
+  "source": "tauceti",
+  "file": "TauCeti/Data/Matrix/Block.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "prop:projective-modules-and-idempotent-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsIdempotentElem.isCompl_span_singleton_one_sub",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Idempotents/Primitive/Basic.lean",
@@ -302803,6 +302829,19 @@
   "line": 304,
   "labels": [
    "def:interior-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IrrepClass",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Compact/PeterWeyl.lean",
+  "kind": "def",
+  "line": 691,
+  "labels": [
+   "def:unitary-representation"
   ],
   "sha256": null,
   "group": 2,

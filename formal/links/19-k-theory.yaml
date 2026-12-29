@@ -199,14 +199,14 @@ prop:projective-modules-and-idempotent-matrices:
       multiplication by e on the columns, which is linear over the
       opposite ring.
     checked: 2026-12-29
-  - decl: [IsIdempotentElem.mem_range_mulVecBilin_iff, IsIdempotentElem.projective_range_mulVecBilin, Matrix.finite_range_mulVecBilin, Module.Finite.exists_linearEquiv_range_mulVecBilin, Matrix.nonempty_linearEquiv_range_mulVecBilin_iff, Matrix.idempotentEquivalent_iff_exists_mul_eq, Matrix.rangeMulVecBilinFromBlocksEquiv]
+  - decl: [IsIdempotentElem.mem_range_mulVecBilin_iff, IsIdempotentElem.projective_range_mulVecBilin, Matrix.finite_range_mulVecBilin, Module.Finite.exists_linearEquiv_range_mulVecBilin, Matrix.nonempty_linearEquiv_range_mulVecBilin_iff, Matrix.idempotentEquivalent_iff_exists_mul_eq, Matrix.rangeMulVecBilinFromBlocksEquiv, IsIdempotentElem.fromBlocks_zero₁₂_zero₂₁]
     source: tauceti
     match: partial
     note: >-
-      Part (1) without the decomposition of Rⁿ, part (2), and the
-      isomorphism in part (3), over any semiring. Right modules are
-      modules over the opposite ring, and eRⁿ is the image of the
-      multiplication by e on the columns. Part (2) is given by the fifth
-      and the sixth declaration together. That the block sum of e and f
-      is idempotent is not stated by itself.
+      Parts (1), (2) and (3), except the decomposition of Rⁿ in (1), over
+      any semiring. Right modules are modules over the opposite ring, and
+      eRⁿ is the image of the multiplication by e on the columns. Part
+      (2) is given by the fifth and the sixth declaration together. In
+      part (3) the seventh declaration is the isomorphism, and the last
+      one says that the block sum of e and f is idempotent.
     checked: 2026-12-29

@@ -8273,6 +8273,14 @@
    "start": 220,
    "kind": "theorem"
   },
+  "IsIdempotentElem.fromBlocks_zero₁₂_zero₂₁": {
+   "file": "TauCeti/Data/Matrix/Block.lean",
+   "module": "TauCeti.Data.Matrix.Block",
+   "line": 514,
+   "end": 518,
+   "start": 512,
+   "kind": "theorem"
+  },
   "IsIdempotentElem.isCompl_span_singleton_one_sub": {
    "file": "TauCeti/RingTheory/Idempotents/Primitive/Basic.lean",
    "module": "TauCeti.RingTheory.Idempotents.Primitive.Basic",
@@ -25114,6 +25122,14 @@
    "line": 304,
    "end": 304,
    "start": 303,
+   "kind": "def"
+  },
+  "TauCeti.IrrepClass": {
+   "file": "TauCeti/RepresentationTheory/Compact/PeterWeyl.lean",
+   "module": "TauCeti.RepresentationTheory.Compact.PeterWeyl",
+   "line": 691,
+   "end": 691,
+   "start": 688,
    "kind": "def"
   },
   "TauCeti.IsAF": {
