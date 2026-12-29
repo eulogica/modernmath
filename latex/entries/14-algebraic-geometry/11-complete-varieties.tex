@@ -24,7 +24,7 @@ A variety $X$ is \emph{complete} if for every variety $Y$ the projection $\opera
 
 \begin{theorem}[Main theorem of elimination theory]\label{thm:main-theorem-of-elimination-theory}
 \uses{def:complete-variety, def:projective-algebraic-set, def:affine-variety}
-\source{\cite[Chapter~I, Section~9, Theorem~1, pp.~55--56]{Mumford1999}; \cite[Chapter~1, Section~5.2, Theorem~1.11, p.~57]{Shafarevich2013One}; \cite[Theorem~8.4.10]{Vakil2025}}
+\source{\cite[Chapter~I, Section~9, Theorem~1, pp.~55--56]{Mumford1999}; \cite[Chapter~1, Section~5.2, Theorem~1.11, p.~58]{Shafarevich2013One}; \cite[Theorem~8.4.10]{Vakil2025}}
 Let $m\geq0$.
 \begin{enumerate}
 \item Let $Y$ be an affine variety, and let $f_1,\dots,f_r\in k[Y][T_0,\dots,T_m]$ be homogeneous polynomials. The set of the points $y\in Y$ for which the polynomials
@@ -107,7 +107,7 @@ Proposition~\ref{prop:permanence-of-complete-varieties}(3) for the inclusion in 
 \end{example}
 
 \begin{proof}
-\uses{thm:main-theorem-of-elimination-theory, thm:polynomial-rings-over-ufds, prop:affine-cones}
+\uses{thm:main-theorem-of-elimination-theory, thm:polynomial-rings-over-ufds}
 (1) The image does not contain $0$, and it is infinite, but a closed subset of $\mathbb{A}^1$ that is not $\mathbb{A}^1$ is finite.
 
 (2) This is Theorem~\ref{thm:main-theorem-of-elimination-theory}(1) for the affine space $Y$ of all families and for the polynomials whose coefficients are the coordinate functions.
@@ -144,7 +144,8 @@ $\mathbb{P}^1$. Hence $X$ is affine and projective, and it is complete by Coroll
 
 \begin{corollary}[Intersections with hypersurfaces]\label{cor:infinite-closed-sets-meet-hypersurfaces}
 \uses{def:projective-algebraic-set}
-\source{\cite[Chapter~I, Section~7, Theorem~2*]{Mumford1999} (item (1) for irreducible closed sets)}
+\source{\cite[Chapter~I, Section~7, Theorem~2*]{Mumford1999} (item (1) for irreducible closed sets); \cite[Exercise~I.3.7]{Hartshorne1977} (item (1) for irreducible closed sets, and item (3) for curves in $\mathbb{P}^2$);
+  \cite[Chapter~1, Section~6.2, Corollaries~1.6 and~1.8, p.~71]{Shafarevich2013One} (item (2) as the case of dimension $0$, and item (3) for curves in $\mathbb{P}^2$)}
 \begin{enumerate}
 \item Let $X\subseteq\mathbb{P}^n$ be an infinite closed set and $F\in k[T_0,\dots,T_n]$ a homogeneous polynomial of positive degree. Then $X\cap\mathcal{V}_+(F)\neq\varnothing$.
 \item A closed subset $X$ of $\mathbb{P}^n$ is finite if and only if there is a hypersurface, or equivalently a hyperplane, that has no common point with $X$.
@@ -176,7 +177,7 @@ Let $n\geq1$ and $d\geq2$, and let $S_d$ be the space of the homogeneous polynom
 \end{example}
 
 \begin{proof}
-\uses{cor:projective-varieties-are-complete, cor:products-of-projective-varieties, prop:morphisms-to-projective-spaces, prop:projective-closure}
+\uses{cor:projective-varieties-are-complete, cor:products-of-projective-varieties, prop:morphisms-to-projective-spaces, cor:projective-nullstellensatz-correspondence}
 The factors of a homogeneous polynomial are homogeneous. So the three sets are finite unions of the images of the maps
 \begin{align*}
 \mathbb{P}(S_a)\times\mathbb{P}(S_{d-a})&\to\mathbb{P}(S_d),\quad([G],[H])\mapsto[GH],&&1\leq a\leq d-1,\\
@@ -406,7 +407,8 @@ statement that projective morphisms are proper \cite[Théorème~5.5.3]{EGAII}.
 
 The proof of the elimination theorem on this page, with the rank of a matrix, is close to that of Shafarevich \cite[Chapter~1, Section~5.2, pp.~57--59]{Shafarevich2013One}. Mumford attributes his proof, which uses Nakayama's lemma, to Grothendieck \cite[pp.~55--56]{Mumford1999}. The theorem that the image of a projective variety is
 closed, its corollaries on regular functions and on maps to affine varieties, and the example of reducible forms are in the same section of Shafarevich's book. Subvarieties, products, and images are in Mumford's lectures \cite[p.~55]{Mumford1999} and in Borel's book \cite[Section~AG.7.4, pp.~18--19]{Borel1991}. The intersection of closed sets with
-hypersurfaces is a part of Theorem~2* in Section~7 of the first chapter of Mumford's lectures \cite[Chapter~I, Section~7]{Mumford1999}, which also gives the dimension.
+hypersurfaces is a part of Theorem~2* in Section~7 of the first chapter of Mumford's lectures \cite[Chapter~I, Section~7]{Mumford1999}, which also gives the dimension, and an exercise of Hartshorne \cite[Exercise~I.3.7]{Hartshorne1977}. In Shafarevich's book the dimension of a projective
+variety is described by the linear subspaces that do not meet it, and it is deduced that any two curves in the projective plane meet \cite[Chapter~1, Section~6.2, p.~71]{Shafarevich2013One}.
 
 The rigidity lemma and its consequences for abelian varieties are given as here by Vakil \cite[Section~11.4, pp.~246--248]{Vakil2025}, for irreducible varieties. Examples of abelian varieties are the elliptic curves, whose addition is a morphism \cite[Proposition~IV.4.8]{Hartshorne1977}. According to Hartshorne's survey
 \cite[Remark~II.4.10.2]{Hartshorne1977}, Weil showed that all abelian varieties are projective, all complete curves and all nonsingular complete surfaces are projective, Nagata found a complete variety that is not projective, and there are such examples that are nonsingular of dimension $3$. An example of Hironaka is described by
@@ -425,5 +427,6 @@ proper group schemes is in \nolinkurl{Mathlib/AlgebraicGeometry/Group/Abelian.le
 
 In Tau Ceti Chow's lemma is in \nolinkurl{TauCeti/AlgebraicGeometry/Chow.lean} (by Axel Delaval, Jie Xu, and Shitan Xu). That projective schemes over a ring are proper is in
 \nolinkurl{TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveOver/Basic.lean} (by the Tau Ceti contributors, Axel Delaval, Jie Xu, and Shitan Xu). The rigidity lemma is in the directory \nolinkurl{TauCeti/AlgebraicGeometry/Rigidity}, abelian varieties are in
-\nolinkurl{TauCeti/AlgebraicGeometry/AbelianVariety}, and the topology on the points of a scheme with values in a topological field is in \nolinkurl{TauCeti/Topology/Algebra/PointTopology/Scheme} (all by the Tau Ceti contributors). The
-closedness of the set of the reducible forms, the density of Zariski-open sets in the classical topology, and the completeness of compact complex varieties were not found in either library.
+\nolinkurl{TauCeti/AlgebraicGeometry/AbelianVariety}, and the topology on the points of a scheme with values in a topological field is in \nolinkurl{TauCeti/Topology/Algebra/PointTopology/Scheme} (all by the Tau Ceti contributors). That
+fewer than $N$ polynomials in $N$ variables over an algebraically closed field, with the common zero $0$, have another common zero is in \nolinkurl{TauCeti/RingTheory/MvPolynomial/CommonZero.lean}, and the compactness of the sets of zeros in complex projective spaces is in
+\nolinkurl{TauCeti/Topology/Algebra/Projectivization/ZeroLocus.lean} (both by the Tau Ceti contributors). The closedness of the set of the reducible forms, the density of Zariski-open sets in the classical topology, and the completeness of compact complex varieties were not found in either library.

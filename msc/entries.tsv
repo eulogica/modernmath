@@ -235,7 +235,7 @@ stem	primary	secondary	note
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
 13-commutative-algebra/10-kaehler-differentials	13N05		derivations and the module of differentials
 14-algebraic-geometry/01-prime-spectrum	14A05	13A15 14A15	prime and radical ideals (13A15); structure sheaf (14A15)
-14-algebraic-geometry/07-affine-varieties	14A10	14R10	the spaces of the form k^n (14R10)
+14-algebraic-geometry/07-affine-varieties	14A10		
 14-algebraic-geometry/08-projective-varieties	14A10	14N05	projective closures, projections, and conics (14N05)
 14-algebraic-geometry/09-algebraic-varieties	14A10	14J60 14L10	algebraic groups (14L10); vector bundles and line bundles on projective spaces (14J60)
 14-algebraic-geometry/11-complete-varieties	14A10	14K05 14L10	abelian varieties (14K05); morphisms to algebraic groups (14L10)

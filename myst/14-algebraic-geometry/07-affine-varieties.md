@@ -451,8 +451,8 @@ so is $X\times Y$ by (3). Hence $k[X\times Y]$ is an integral domain.
 :::
 
 By (1) any two affine varieties $X$ and $Y$ have a product $X\times Y$, which is unique up to a unique isomorphism. Its set of points is the product of
-the sets of points. Its topology is finer than the product topology, in general strictly ({prf:ref}`ex-affine-varieties`(5)). In (4) the
-field must be algebraically closed: $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ is not an integral domain
+the sets of points. Its topology is finer than the product topology, in general strictly ({prf:ref}`ex-affine-varieties`(5)). In the
+second statement of (4) the field must be algebraically closed: $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ is not an integral domain
 ({prf:ref}`ex-tensor-products-of-fields`(1)).
 
 (sec-finite-morphisms-of-affine-varieties)=
@@ -556,8 +556,9 @@ The Nullstellensatz, on which all this rests, is on another page ({prf:ref}`thm-
 Spaces with functions are taken from the book of Görtz and Wedhorn (Sections 1.12 to 1.18, pp.
 19–26 of {cite}`GortzWedhorn2020`); condition (iii) of {prf:ref}`def-space-with-functions` was
 added on this page, in order to state {prf:ref}`thm-morphisms-to-affine-varieties` for all spaces
-with functions. The books of Hartshorne (Sections I.1 and I.3, pp. 1–23 of {cite}`Hartshorne1977`)
-and Mumford (Chapter I, Sections 2 to 7 of {cite}`Mumford1999`) define affine varieties to be
+with functions. The books of Hartshorne (Sections I.1 and I.3, pp. 1–23 of
+{cite}`Hartshorne1977`), Mumford (Chapter I, Sections 2 to 7 of {cite}`Mumford1999`), and Görtz
+and Wedhorn (Definition 1.46, p. 23 of {cite}`GortzWedhorn2020`) define affine varieties to be
 irreducible. The books of Shafarevich {cite:p}`Shafarevich2013One` and Borel (Chapter AG, Sections
 5 and 6 of {cite}`Borel1991`) do not, and this page follows them.
 
@@ -573,11 +574,15 @@ Example 1.10, p. 26 of {cite}`Shafarevich2013One`).
 The formalisation links on this page point to Mathlib and to Tau Ceti. Neither library was found to contain varieties as sets of points with their regular
 functions, so many of the links are to the corresponding statements on prime spectra and schemes. In Mathlib the maps $\mathcal{V}$ and $\mathcal{I}$ and
 the Nullstellensatz are in `Mathlib/RingTheory/Nullstellensatz.lean` (by Devon Tuma), the topology of the prime spectrum is in
-`Mathlib/RingTheory/Spectrum/Prime/Topology.lean` (by Johan Commelin), and the structure sheaf is in
-`Mathlib/AlgebraicGeometry/StructureSheaf.lean` (by Johan Commelin, Kim Morrison, and Andrew Yang).
+`Mathlib/RingTheory/Spectrum/Prime/Topology.lean` (by Johan Commelin), the structure sheaf is in
+`Mathlib/AlgebraicGeometry/StructureSheaf.lean` (by Johan Commelin, Kim Morrison, and Andrew Yang), and Noether normalisation is in
+`Mathlib/RingTheory/NoetherNormalization.lean` (by Riccardo Brasca, Sihan Su, Wan Lin, and Xiaoyang Su).
 
 In Tau Ceti the Zariski topology of $K^n$ is in `TauCeti/Topology/Algebra/MvPolynomial/Zariski/Basic.lean`, the closure in it and the
 equations of $D(f)$ are in the files `ZariskiClosure.lean` and `BasicOpenIdeal.lean` of the directory
 `TauCeti/RingTheory/MvPolynomial`, tensor products of reduced algebras and of integral domains over an algebraically closed field are in
 `TauCeti/RingTheory/FiniteType/Tensor/Product.lean` and `TauCeti/RingTheory/TensorProduct/IsDomain.lean`, and the punctured plane is in
-`TauCeti/AlgebraicGeometry/Cohomology/PuncturedPlane.lean`. These files are by the Tau Ceti contributors.
+`TauCeti/AlgebraicGeometry/Cohomology/PuncturedPlane.lean`. The extension of functions from the complement of a point, as in
+{prf:ref}`ex-affine-varieties`(3), is treated for modules in `TauCeti/AlgebraicGeometry/Modules/Tilde/Hartogs.lean`, the cuspidal cubic is in
+`TauCeti/Examples/AlgebraicGeometry/Morphisms/UniversalHomeomorphism.lean`, and the Frobenius morphism of affine spaces is in
+`TauCeti/AlgebraicGeometry/Frobenius/AffineSpace.lean`. These files are by the Tau Ceti contributors.

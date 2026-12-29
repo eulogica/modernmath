@@ -79929,6 +79929,14 @@
    "start": 219,
    "kind": "theorem"
   },
+  "Matrix.det_projVandermonde": {
+   "file": "Mathlib/LinearAlgebra/Vandermonde.lean",
+   "module": "Mathlib.LinearAlgebra.Vandermonde",
+   "line": 209,
+   "end": 220,
+   "start": 208,
+   "kind": "theorem"
+  },
   "Matrix.det_smul": {
    "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
@@ -82889,6 +82897,14 @@
    "line": 211,
    "end": 212,
    "start": 211,
+   "kind": "theorem"
+  },
+  "MaximalSpectrum.iInf_localization_eq_bot": {
+   "file": "Mathlib/RingTheory/Spectrum/Maximal/Localization.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Maximal.Localization",
+   "line": 38,
+   "end": 52,
+   "start": 36,
    "kind": "theorem"
   },
   "MaximalSpectrum.toPiLocalizationEquiv": {
@@ -112295,6 +112311,17 @@
    "start": 72,
    "kind": "lemma"
   },
+  "PrimeSpectrum.isHomeomorph_comap": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Homeomorph.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Homeomorph",
+   "line": 40,
+   "end": 62,
+   "start": 35,
+   "kind": "lemma",
+   "stacks": [
+    "0BR8"
+   ]
+  },
   "PrimeSpectrum.isIdempotentElemEquivClopens": {
    "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
@@ -112313,6 +112340,17 @@
    "end": 258,
    "start": 255,
    "kind": "theorem"
+  },
+  "PrimeSpectrum.isOpenMap_comap_algebraMap_tensorProduct_of_field": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Chevalley.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Chevalley",
+   "line": 76,
+   "end": 106,
+   "start": 75,
+   "kind": "theorem",
+   "stacks": [
+    "037G"
+   ]
   },
   "PrimeSpectrum.isTopologicalBasis_basic_opens": {
    "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",

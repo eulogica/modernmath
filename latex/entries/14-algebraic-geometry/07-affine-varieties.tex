@@ -56,7 +56,8 @@ polynomials.
 \uses{def:coordinate-ring, def:radical-of-an-ideal, def:prime-ideal, def:irreducible-space, def:irreducible-component, def:noetherian-space,
   def:topological-basis}
 \source{\cite[Corollary~1.13, Propositions~1.20, 1.26, and~1.32, and Lemma~1.31]{GortzWedhorn2020}; \cite[Corollary~I.1.4, Examples~I.1.4.4
-  and~I.1.4.7, and Corollary~I.1.6]{Hartshorne1977} (items (2) to (4))}
+  and~I.1.4.7, and Corollary~I.1.6]{Hartshorne1977} (items (2) to (4)); \cite[Chapter~1, Section~2.2, p.~26]{Shafarevich2013One} (the last
+  statement of (5))}
 Let $X$ be a closed subset of $\mathbb{A}^n$.
 \begin{enumerate}
 \item The algebra $k[X]$ is finitely generated and reduced. It is zero if and only if $X=\varnothing$.
@@ -472,8 +473,8 @@ so is $X\times Y$ by (3). Hence $k[X\times Y]$ is an integral domain.
 \end{proof}
 
 By (1) any two affine varieties $X$ and $Y$ have a product $X\times Y$, which is unique up to a unique isomorphism. Its set of points is the product of
-the sets of points. Its topology is finer than the product topology, in general strictly (Example~\ref{ex:affine-varieties}(5)). In (4) the
-field must be algebraically closed: $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ is not an integral domain
+the sets of points. Its topology is finer than the product topology, in general strictly (Example~\ref{ex:affine-varieties}(5)). In the
+second statement of (4) the field must be algebraically closed: $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ is not an integral domain
 (Example~\ref{ex:tensor-products-of-fields}(1)).
 
 \subsection{Finite morphisms}\label{sec:finite-morphisms-of-affine-varieties}
@@ -578,8 +579,8 @@ Shafarevich \cite[Chapter~1, Section~4.2, p.~47]{Shafarevich2013One}. The topolo
 
 Spaces with functions are taken from the book of Görtz and Wedhorn \cite[Sections~1.12 to~1.18, pp.~19--26]{GortzWedhorn2020}; condition~(iii) of
 Definition~\ref{def:space-with-functions} was added on this page, in order to state Theorem~\ref{thm:morphisms-to-affine-varieties} for all spaces
-with functions. The books of Hartshorne \cite[Sections~I.1 and~I.3, pp.~1--23]{Hartshorne1977} and Mumford
-\cite[Chapter~I, Sections~2 to~7]{Mumford1999} define affine varieties to be irreducible. The books of Shafarevich \cite{Shafarevich2013One} and
+with functions. The books of Hartshorne \cite[Sections~I.1 and~I.3, pp.~1--23]{Hartshorne1977}, Mumford
+\cite[Chapter~I, Sections~2 to~7]{Mumford1999}, and Görtz and Wedhorn \cite[Definition~1.46, p.~23]{GortzWedhorn2020} define affine varieties to be irreducible. The books of Shafarevich \cite{Shafarevich2013One} and
 Borel \cite[Chapter~AG, Sections~5 and~6]{Borel1991} do not, and this page follows them.
 
 The examples are among the examples and exercises of the books of Hartshorne \cite[Exercises~I.1.4, I.3.2, and~I.3.6]{Hartshorne1977} and Shafarevich
@@ -592,11 +593,15 @@ of Shafarevich \cite[Chapter~1, Example~1.10, p.~26]{Shafarevich2013One}.
 The formalisation links on this page point to Mathlib and to Tau Ceti. Neither library was found to contain varieties as sets of points with their regular
 functions, so many of the links are to the corresponding statements on prime spectra and schemes. In Mathlib the maps $\mathcal{V}$ and $\mathcal{I}$ and
 the Nullstellensatz are in \nolinkurl{Mathlib/RingTheory/Nullstellensatz.lean} (by Devon Tuma), the topology of the prime spectrum is in
-\nolinkurl{Mathlib/RingTheory/Spectrum/Prime/Topology.lean} (by Johan Commelin), and the structure sheaf is in
-\nolinkurl{Mathlib/AlgebraicGeometry/StructureSheaf.lean} (by Johan Commelin, Kim Morrison, and Andrew Yang).
+\nolinkurl{Mathlib/RingTheory/Spectrum/Prime/Topology.lean} (by Johan Commelin), the structure sheaf is in
+\nolinkurl{Mathlib/AlgebraicGeometry/StructureSheaf.lean} (by Johan Commelin, Kim Morrison, and Andrew Yang), and Noether normalisation is in
+\nolinkurl{Mathlib/RingTheory/NoetherNormalization.lean} (by Riccardo Brasca, Sihan Su, Wan Lin, and Xiaoyang Su).
 
 In Tau Ceti the Zariski topology of $K^n$ is in \nolinkurl{TauCeti/Topology/Algebra/MvPolynomial/Zariski/Basic.lean}, the closure in it and the
 equations of $D(f)$ are in the files \nolinkurl{ZariskiClosure.lean} and \nolinkurl{BasicOpenIdeal.lean} of the directory
 \nolinkurl{TauCeti/RingTheory/MvPolynomial}, tensor products of reduced algebras and of integral domains over an algebraically closed field are in
 \nolinkurl{TauCeti/RingTheory/FiniteType/Tensor/Product.lean} and \nolinkurl{TauCeti/RingTheory/TensorProduct/IsDomain.lean}, and the punctured plane is in
-\nolinkurl{TauCeti/AlgebraicGeometry/Cohomology/PuncturedPlane.lean}. These files are by the Tau Ceti contributors.
+\nolinkurl{TauCeti/AlgebraicGeometry/Cohomology/PuncturedPlane.lean}. The extension of functions from the complement of a point, as in
+Example~\ref{ex:affine-varieties}(3), is treated for modules in \nolinkurl{TauCeti/AlgebraicGeometry/Modules/Tilde/Hartogs.lean}, the cuspidal cubic is in
+\nolinkurl{TauCeti/Examples/AlgebraicGeometry/Morphisms/UniversalHomeomorphism.lean}, and the Frobenius morphism of affine spaces is in
+\nolinkurl{TauCeti/AlgebraicGeometry/Frobenius/AffineSpace.lean}. These files are by the Tau Ceti contributors.

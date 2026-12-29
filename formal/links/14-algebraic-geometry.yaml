@@ -1061,13 +1061,14 @@ prop:closed-subsets-and-ideals:
       Mathlib only for spaces of prime ideals, as PrimeSpectrum.isIrreducible_iff_vanishingIdeal_isPrime,
       PrimeSpectrum.isTopologicalBasis_basic_opens, and PrimeSpectrum.basicOpen_mul.
     checked: 2026-12-29
-  - decl: [MvPolynomial.zariskiClosure_apply, TauCeti.isTopologicalBasis_polynomialTopology,
+  - decl: [MvPolynomial.zariskiClosure_eq_closureOperator, MvPolynomial.zariskiClosure_apply,
+      TauCeti.isTopologicalBasis_polynomialTopology,
       TauCeti.noetherianSpace_polynomialTopology, TauCeti.irreducibleSpace_polynomialTopology]
     source: tauceti
     match: partial
     note: >-
-      For X = Kⁿ: the closure of a set S is 𝒱(ℐ(S)), as in (2); the space is Noetherian, as in (4), and
-      irreducible for infinite K; and the principal open subsets form a base, as in (5).
+      For X = Kⁿ: the closure of a set S is 𝒱(ℐ(S)), as in (2), by the first two declarations together; the space
+      is Noetherian, as in (4), and irreducible for infinite K; and the principal open subsets form a base, as in (5).
     checked: 2026-12-29
 
 def:space-with-functions:
@@ -1147,6 +1148,18 @@ prop:local-rings-of-affine-varieties:
       fractions of R, and the sections of an integral scheme on a nonempty open set embed into the
       function field.
     checked: 2026-12-29
+  - decl: MaximalSpectrum.iInf_localization_eq_bot
+    match: partial
+    note: >-
+      The formula in (2) for U = X, for any integral domain R in place of k[X]: in the field of
+      fractions, R is the intersection of its localisations at the maximal ideals.
+    checked: 2026-12-29
+  - decl: AlgebraicGeometry.StructureSheaf.IsLocalization.to_stalk
+    match: related
+    note: >-
+      The counterpart of (1) for prime spectra: the stalk of the structure sheaf of Spec R at a prime ideal
+      is the localisation of R at this ideal.
+    checked: 2026-12-29
 
 thm:products-of-affine-varieties:
   - decl: AlgebraicGeometry.pullbackSpecIso
@@ -1160,7 +1173,14 @@ thm:products-of-affine-varieties:
     match: partial
     note: >-
       The two statements of (4). In the first only one of the algebras must be finitely generated, in the
-      second none, and one factor need not be commutative. The items (1) to (3) are not covered.
+      second none, and one factor need not be commutative. The items (1) and (2) are not covered. The second statement of (3) is the
+      geometric form of the second statement here.
+    checked: 2026-12-29
+  - decl: PrimeSpectrum.isOpenMap_comap_algebraMap_tensorProduct_of_field
+    match: related
+    note: >-
+      The counterpart of the first statement of (3): for commutative algebras A and B over a field K the map from the
+      prime spectrum of A ⊗ B to that of A is open.
     checked: 2026-12-29
 
 def:finite-morphism-of-affine-varieties:
@@ -1178,14 +1198,41 @@ prop:finite-morphisms-of-affine-varieties:
       The analogues for prime spectra of the statements in (1): the map of spectra of an integral
       homomorphism is closed, and it is surjective if the homomorphism is injective.
     checked: 2026-12-29
-
-ex:affine-varieties:
-  - decl: TauCeti.PuncturedAffineSpace.not_isAffine_puncturedPlane
-    source: tauceti
+  - decl: exists_finite_inj_algHom_of_fg
     match: partial
     note: >-
-      The last statement of (3) for n = 2 and schemes, over every nonzero commutative ring. The
-      other examples were not found in Mathlib or Tau Ceti at these commits.
+      The algebraic form of (4), over any field k: for a nonzero finitely generated k-algebra R there is an
+      injective homomorphism k[X₁, …, X_s] → R that makes R a finite module. By (1) the morphism of
+      varieties is then surjective. The bound in (2) was not found.
+    checked: 2026-12-29
+
+ex:affine-varieties:
+  - decl: PrimeSpectrum.isHomeomorph_comap
+    match: related
+    note: >-
+      If the kernel of a homomorphism f : R → S of commutative rings consists of nilpotent elements and
+      every element of S has a positive power in the image of f, then the map of prime spectra is a
+      homeomorphism. For T ↦ Tᵖ over a field of characteristic p this is the counterpart of the
+      statement on t ↦ tᵖ in (1).
+    checked: 2026-12-29
+  - decl: [TauCeti.AlgebraicGeometry.isUniversalHomeomorphism_cusp_normalization,
+      AlgebraicGeometry.AffineSpace.isFinite_relativeFrobenius]
+    source: tauceti
+    match: related
+    note: >-
+      Two counterparts of (1) for schemes. For every commutative ring k the morphism
+      Spec k[t] ⟶ Spec k[t², t³] is a universal homeomorphism. The relative Frobenius morphism of an
+      affine space in finitely many variables, over a scheme in which p = 0, is finite.
+    checked: 2026-12-29
+  - decl: [TauCeti.AlgebraicGeometry.StructureSheaf.toOpenₗ_bijective_of_isWeaklyRegular,
+      TauCeti.PuncturedAffineSpace.not_isAffine_puncturedPlane]
+    source: tauceti
+    match: related
+    note: >-
+      Two counterparts of (3) for schemes. If a, b is a weakly regular sequence in R and the open set U of
+      Spec R contains D(a) and D(b), then R → 𝒪(U) is bijective; for a = T₁ and b = T₂ in k[T₁, …, Tₙ] this is
+      the first statement. The punctured plane, so n = 2, is not affine over any nonzero commutative ring.
+      The examples (2), (4), and (5) were not found in Mathlib or Tau Ceti at these commits.
     checked: 2026-12-29
 
 # 08-projective-varieties
@@ -1209,6 +1256,14 @@ def:projective-algebraic-set:
     checked: 2026-12-29
 
 thm:homogeneous-nullstellensatz:
+  - decl: TauCeti.exists_homogeneous_coordinate_certificate
+    source: tauceti
+    match: partial
+    note: >-
+      The harder direction of (1), for points: if homogeneous polynomials in finitely many variables have no
+      common zero except the origin over an algebraically closed field, then the ideal that they generate contains a
+      power of every variable. The other direction and the items (2) and (3) are not covered.
+    checked: 2026-12-29
   - decl: ProjectiveSpectrum.mem_radical_of_zeroLocus_subset
     source: tauceti
     match: related
@@ -1261,14 +1316,24 @@ prop:affine-charts:
       The bijections of (1), as partial equivalences, and the cover by the sets Uᵢ, over any
       field. Regular functions are not considered.
     checked: 2026-12-29
+  - decl: [TauCeti.complexProjectiveZeroLocus_mk_insertNth_iff,
+      TauCeti.mem_complexProjectiveZeroLocus_iff_eval_affineChart]
+    source: tauceti
+    match: partial
+    note: >-
+      The equations in (2), over the complex numbers: in the i-th chart the set of the common zeros of a
+      family of homogeneous polynomials is given by the polynomials with 1 in place of the i-th variable.
+    checked: 2026-12-29
 
 prop:projective-closure:
-  - decl: [Ideal.homogenization, Ideal.mem_homogenization_iff_of_isHomogeneous]
+  - decl: [Ideal.homogenization, Ideal.mem_homogenization_iff_of_isHomogeneous,
+      Ideal.map_dehomogenize_homogenization]
     source: tauceti
     match: partial
     note: >-
       The ideal that is generated by the homogeneous polynomials whose dehomogenisation lies in an
-      ideal J, over any commutative ring. For J = ℐ(X) this is ℐ₊(X̄). The closure of X as a set of
+      ideal J, over any commutative ring, and the statement that its dehomogenisation is J. For J = ℐ(X) this ideal
+      is ℐ₊(X̄), and the last statement is the form for ideals of X̄ ∩ 𝔸ⁿ = X in (1). The closure of X as a set of
       points is not considered.
     checked: 2026-12-29
   - decl: TauCeti.DenseCompactification.projectiveClosure
@@ -1345,6 +1410,15 @@ prop:linear-subspaces-and-projections:
       The action of the linear automorphisms of a module M on the projective spectrum of its
       symmetric algebra. For M = (kⁿ⁺¹)* it is the last statement of (1), before the passage to PGL.
     checked: 2026-12-29
+  - decl: [Projectivization.linearProjectionDomain, Projectivization.linearProjection,
+      Projectivization.linearProjection_mk]
+    source: tauceti
+    match: partial
+    note: >-
+      The map in (2) on points: a linear map G : V → W takes [v] to [G v] if G v ≠ 0, over any division ring.
+      On the centre, where G v = 0, the Lean function has an arbitrary value. That the projection is a surjective
+      morphism and the description of its fibres are not covered.
+    checked: 2026-12-29
 
 # 09-algebraic-varieties
 
@@ -1399,6 +1473,13 @@ thm:products-of-prevarieties:
       irreducible, by instances in the same file. Over an algebraically closed field this
       corresponds to the second statement of (3).
     checked: 2026-12-29
+  - decl: TauCeti.AlgebraicGeometry.geometricallyIrreducible_Spec_of_isSepClosed
+    source: tauceti
+    match: related
+    note: >-
+      An irreducible affine scheme over a separably closed field is geometrically irreducible. With the
+      preceding declaration this gives the counterpart of the second statement of (3) for affine schemes.
+    checked: 2026-12-29
 
 def:algebraic-variety:
   - decl: [AlgebraicGeometry.IsSeparated, AlgebraicGeometry.Scheme.IsSeparated]
@@ -1413,7 +1494,7 @@ thm:criteria-for-varieties:
     match: related
     note: >-
       The implication from (a) to (b) for schemes over a base: the equaliser of two morphisms to
-      a separated scheme is a closed subscheme.
+      a separated scheme is a closed subscheme. The condition (c) was not found.
     checked: 2026-12-29
   - decl: AlgebraicGeometry.IsSeparated.pushout_desc_iff
     source: tauceti
@@ -1427,7 +1508,9 @@ prop:permanence-of-varieties:
   - decl: [AlgebraicGeometry.IsSeparated.of_isAffineHom, AlgebraicGeometry.Proj.isSeparated]
     match: related
     note: >-
-      The counterpart of (1) for affine schemes and for the projective spectrum of a graded ring.
+      The counterpart of (1) for affine schemes and for the projective spectrum of a graded ring. That the graph
+      of a morphism to a separated scheme is a closed immersion, as in (3), is an instance without a name in
+      Mathlib/AlgebraicGeometry/Morphisms/Separated.lean.
     checked: 2026-12-29
   - decl: AlgebraicGeometry.ext_of_isDominant
     match: related
@@ -1439,7 +1522,7 @@ prop:permanence-of-varieties:
     match: related
     note: >-
       The first statement of (5), for schemes with an affine diagonal, for example for separated
-      schemes.
+      schemes. The second statement of (5) was not found.
     checked: 2026-12-29
 
 ex:prevarieties:
@@ -1484,7 +1567,32 @@ ex:algebraic-groups:
     note: >-
       The additive group, the multiplicative group, the general linear group, and the orthogonal group as group
       schemes, the connectedness of the general linear group over a field, and the Frobenius
-      homomorphism of (4). The statement on the components in (3) was not found.
+      homomorphism of (4).
+    checked: 2026-12-29
+  - decl: [TauCeti.MultiplicativeGroup.groupLikeMulEquivBialgHom,
+      TauCeti.MultiplicativeGroup.exists_eq_groupLikeT_zpow]
+    source: tauceti
+    match: related
+    note: >-
+      The last statement of (1) for coordinate rings: the homomorphisms of bialgebras from R[T, T⁻¹] to H correspond
+      to the group-like elements of H, and for an integral domain R and H = R[T, T⁻¹] these are the powers Tᵐ
+      with m ∈ ℤ.
+    checked: 2026-12-29
+  - decl: [TauCeti.SpecialLinear.isClosedImmersion_groupSchemeι, TauCeti.GeneralLinear.UpperTriangular.groupScheme,
+      TauCeti.GeneralLinear.isClosedImmersion_diagonalTorus]
+    source: tauceti
+    match: related
+    note: >-
+      The closed subgroups in (2) as closed subgroup schemes of the general linear group: the special linear
+      group, the group of the upper triangular matrices, and the group of the diagonal matrices.
+    checked: 2026-12-29
+  - decl: TauCeti.Matrix.not_isPreconnected_orthogonalGroup
+    source: tauceti
+    match: related
+    note: >-
+      The analogue of the last statement in (3) for a topological ring in place of the Zariski topology: over a
+      topological commutative ring without zero divisors that is a T₁ space and in which 2 ≠ 0, for example ℂ, the group of the
+      orthogonal n × n matrices with n ≥ 1 is not connected. The proof is also by the determinant.
     checked: 2026-12-29
 
 def:algebraic-vector-bundle:
@@ -1520,7 +1628,9 @@ thm:line-bundles-on-projective-space:
       their global sections are the forms of degree m, there are none for m < 0, and different
       degrees give sheaves that are not isomorphic. In the same file as the last
       statement it is proved that these are all line bundles. The bundles there are sheaves and not
-      total spaces, and the description in (3) by pairs of a line and a vector was not found.
+      total spaces, and the description in (3) by pairs of a line and a vector was not found. The dual
+      notion for sheaves, the tautological quotient of a projective bundle, is in
+      TauCeti/AlgebraicGeometry/ProjectiveBundle/Basic.lean.
     checked: 2026-12-29
 
 # 11-complete-varieties
@@ -1584,7 +1694,15 @@ ex:common-zeros-of-forms:
     match: partial
     note: >-
       The resultant of two homogeneous polynomials in two variables, and one direction of (3), over
-      commutative rings without zero divisors: if the resultant is not 0, then there is no common zero. The items (1) and (2) are not covered.
+      commutative rings without zero divisors: if the resultant is not 0 and the degrees are not both 0, then there is no common zero. The items (1) and (2) are not covered.
+    checked: 2026-12-29
+  - decl: [TauCeti.isClosed_complexProjectiveIncidence, TauCeti.isProperMap_complexProjectiveIncidence_fst]
+    source: tauceti
+    match: related
+    note: >-
+      The analogue of (2) for the classical topology over ℂ: the pairs of a family of forms of given degrees and a
+      common zero form a closed set, and its projection to the space of the families is a proper map, so the
+      image is closed.
     checked: 2026-12-29
 
 prop:regular-functions-on-complete-varieties:
@@ -1604,13 +1722,26 @@ prop:regular-functions-on-complete-varieties:
       has at most one point.
     checked: 2026-12-29
 
+cor:infinite-closed-sets-meet-hypersurfaces:
+  - decl: MvPolynomial.exists_ne_zero_forall_aeval_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (3), in a more general form: over an algebraically closed field, fewer than N polynomials in N
+      variables with constant term 0 have a common zero different from the origin. The polynomials need not be
+      homogeneous. The items (1) and (2) are not covered.
+    checked: 2026-12-29
+
 thm:rigidity-lemma:
-  - decl: [TauCeti.AlgebraicGeometry.eq_snd_comp_lift_comp_of_isIntegral]
+  - decl: [TauCeti.AlgebraicGeometry.existsUnique_snd_comp_eq,
+      TauCeti.AlgebraicGeometry.eq_snd_comp_lift_comp_of_isIntegral]
     source: tauceti
     match: related
     note: >-
-      The rigidity lemma for schemes over a field: X is proper, X × Y is integral, Z is
-      separated, and the points x₀ and y₀ are rational. On this page X and Y can be reducible, but they are connected.
+      The rigidity lemma for schemes over a field, with a rational point y₀ and a separated scheme Z. In the
+      first declaration X is proper and geometrically integral and Y is geometrically integral, and there is exactly one β. In
+      the second X is proper, X × Y is integral, x₀ is a rational point, and β(y) = α(x₀, y). On this page X and Y can
+      be reducible, but they are connected.
     checked: 2026-12-29
 
 def:abelian-variety:
@@ -1656,6 +1787,13 @@ def:classical-topology:
     checked: 2026-12-29
 
 prop:classical-topology:
+  - decl: [TauCeti.isClosed_complexProjectiveZeroLocus, TauCeti.isCompact_complexProjectiveZeroLocus]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (5), for sets of points: the set of the common zeros of any family of polynomials in the
+      projective space of ℂᴺ is closed and compact for the quotient topology of ℂᴺ ∖ {0}.
+    checked: 2026-12-29
   - decl: [TauCeti.SchemePointTopology.continuous_map, TauCeti.SchemePointTopology.isClosedEmbedding_of_isClosedImmersion,
       TauCeti.SchemePointTopology.pointsProdHomeomorphOfIsPullback, TauCeti.SchemePointTopology.t2Space_of_isSeparated,
       TauCeti.SchemePointTopology.compactSpace_of_isProjectiveOver]
@@ -1665,6 +1803,15 @@ prop:classical-topology:
       The counterparts for the points of schemes with values in a topological field: continuity of
       morphisms, closed subschemes, products, the Hausdorff property of separated schemes, and the compactness of
       projective schemes, if the points of projective spaces form compact spaces.
+    checked: 2026-12-29
+
+thm:density-in-the-classical-topology:
+  - decl: AnalyticOnNhd.dense_setOf_ne_zero
+    source: tauceti
+    match: related
+    note: >-
+      The set where an analytic function on a connected normed space does not vanish is empty or dense. For a
+      polynomial function on ℂⁿ this is the statement (1) for the open sets D(f) of 𝔸ⁿ. Varieties are not considered.
     checked: 2026-12-29
 
 thm:complete-complex-varieties:
@@ -1712,10 +1859,11 @@ cor:products-of-projective-varieties:
 def:veronese-map:
   - decl: [Projectivization.veronese]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
       The Veronese map on the points of the projective space of Kᴺ, for every field K and every degree
       d ≥ 0. The monomials are numbered in lexicographic order. The number N of the coordinates is n + 1 on this page.
+      The Veronese variety has no name of its own there; it is the range of this map. The Veronese matrix is not covered.
     checked: 2026-12-29
 
 thm:veronese-embedding:
@@ -1726,7 +1874,7 @@ thm:veronese-embedding:
     note: >-
       The Veronese map of positive degree is injective over every field. Over the complex
       numbers its image is the set of the common zeros of all binomials Z_α Z_β − Z_γ Z_δ with
-      α + β = γ + δ, which contain the minors in (1). The third declaration is the formula for the inverse map in (2)
+      α + β = γ + δ, which contain the minors in (1); that the minors are enough was not found. The third declaration is the formula for the inverse map in (2)
       on the set where the i-th coordinate is not 0. That the map is an isomorphism of varieties onto its image is not part of it.
     checked: 2026-12-29
   - decl: [AlgebraicGeometry.Proj.veroneseIso]
@@ -1755,13 +1903,37 @@ prop:ideals-of-segre-and-veronese-varieties:
       The ideal that is generated by the minors of a given size of a matrix of variables. For the size 2 it is the
       ideal in (1). That it is the kernel of the homomorphism θ was not found.
     checked: 2026-12-29
+  - decl: [TauCeti.toricIdeal_eq_ker_aeval_monomial, TauCeti.toricIdeal_eq_span]
+    source: tauceti
+    match: related
+    note: >-
+      The kernel of a homomorphism of polynomial rings that takes each variable to a monomial is generated by the
+      differences of two monomials with the same image, over any commutative ring. Both kernels in (1) and (2) are
+      of this kind. That the 2 × 2 minors are enough was not found.
+    checked: 2026-12-29
+
+thm:rational-normal-curves:
+  - decl: Matrix.det_projVandermonde
+    match: related
+    note: >-
+      The determinant of the matrix whose rows are the values of all monomials of degree n − 1 at n
+      points (vᵢ, wᵢ) is the product of the vⱼwᵢ − vᵢwⱼ with i < j. It is not 0 if the points [vᵢ, wᵢ] of the
+      projective line are different, and (3) follows from this. Rational normal curves were not found.
+    checked: 2026-12-29
 
 def:incidence-variety:
+  - decl: [Projectivization.orthogonal, Projectivization.orthogonal_mk]
+    match: partial
+    note: >-
+      The relation between two points [x] and [a] of the projective space of Fⁿ⁺¹, for any field F, that holds if
+      and only if a₀x₀ + … + aₙxₙ = 0. The incidence variety is the set of the pairs in this relation.
+      The dual projective space has no name of its own there.
+    checked: 2026-12-29
   - decl: [TauCeti.Hyperplane, TauCeti.Hyperplane.mem_submodule_mk, TauCeti.Hyperplane.submodule_injective]
     source: tauceti
     match: related
     note: >-
       The hyperplanes of Kᴺ as classes of row vectors a ≠ 0, where the class of a belongs to the
       hyperplane a · x = 0, and the statement that a hyperplane determines the class. These are the
-      points of the dual projective space. The incidence variety was not found.
+      points of the dual projective space.
     checked: 2026-12-29

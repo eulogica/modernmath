@@ -438,7 +438,7 @@ $\mathbb{P}^n$, but they are the sections of $\mathcal{O}(m)$.
 \history
 
 The definition of an algebraic variety on this page, by a finite affine cover and the closed diagonal, is the one of Serre's paper of 1955 \cite[no.~34, pp.~226--228]{Serre1955}. There a
-prevariety is called a \emph{variété préalgébrique}, varieties may be reducible, and the axiom on the diagonal is compared with the separation axiom for topological spaces. Weil had
+prevariety is called a \emph{variété préalgébrique}, varieties may be reducible, and the axiom on the diagonal is compared with the condition of separation in the definition of topological, differentiable, and analytic manifolds. Weil had
 defined abstract varieties in 1946 as systems of affine varieties that are connected by birational correspondences with certain conditions
 \cite[Chapter~VII, \S1]{Weil1946}. The gluing in Proposition~\ref{prop:gluing-spaces-with-functions}(1) and the construction of products from it are Proposition~8 and its corollary in Serre's paper
 \cite[no.~34, p.~227]{Serre1955}, and the statements on graphs and on the intersection of affine open subsets are there too \cite[nos.~35 and~42]{Serre1955}.
@@ -446,7 +446,7 @@ defined abstract varieties in 1946 as systems of affine varieties that are conne
 The presentation of the criteria follows Mumford's lectures \cite[Chapter~I, Sections~5 and~6, pp.~25--39]{Mumford1999}, where varieties are irreducible. There a prevariety $X$ is called a variety if the set on which two
 morphisms to $X$ agree is always closed, and the two ways to glue two affine lines are Examples~Q and~R. The condition on the algebras $k[X_i\cap X_j]$ is a problem in these lectures. In the language of
 schemes the corresponding results are in the books of Shafarevich \cite[Chapter~5, Section~4.3]{Shafarevich2013Two} and of Görtz and Wedhorn
-\cite[Chapter~1 and Chapter~9]{GortzWedhorn2020}.
+\cite[Definition and Proposition~9.7, p.~233, and Proposition~9.15, pp.~235--236]{GortzWedhorn2020}.
 
 The theorem on the identity component is in Section~1.2 of Borel's book on linear algebraic groups \cite[pp.~46--47]{Borel1991}, whose prevarieties and products are in
 \cite[Sections~AG.5 and~AG.6]{Borel1991}, and the matrix groups are among the examples of
@@ -459,13 +459,13 @@ Shafarevich's book \cite[Chapter~6, Sections~1.2--1.4]{Shafarevich2013Two}.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti, and all of them are to the corresponding notions for schemes. In Mathlib the gluing of schemes is in
+The formalisation links on this page point to Mathlib and to Tau Ceti, and nearly all of them are to the corresponding notions for schemes. In Mathlib the gluing of schemes is in
 \nolinkurl{Mathlib/AlgebraicGeometry/Gluing.lean} and fibre products are in \nolinkurl{Mathlib/AlgebraicGeometry/Pullbacks.lean} (both by Andrew Yang), and
 separated morphisms are in \nolinkurl{Mathlib/AlgebraicGeometry/Morphisms/Separated.lean} (by Christian Merten and Andrew Yang). Affine group schemes are in
 \nolinkurl{Mathlib/AlgebraicGeometry/Group/Affine.lean} (by Yaël Dillies, Christian Merten, Michał Mrugała, and Andrew Yang).
 
 In Tau Ceti the theory of affine algebraic groups is in the directory \nolinkurl{TauCeti/Algebra/AlgebraicGroup}, with the identity component in its subdirectory
-\nolinkurl{Connected}. The twisting sheaves are in \nolinkurl{TauCeti/AlgebraicGeometry/ProjectiveSpectrum/TwistingSheaf}, and it is proved in
+\nolinkurl{Connected}. The orthogonal group over a topological ring, which is not connected, is in \nolinkurl{TauCeti/Topology/Algebra/OrthogonalGroup.lean} (by the Tau Ceti contributors). The twisting sheaves are in \nolinkurl{TauCeti/AlgebraicGeometry/ProjectiveSpectrum/TwistingSheaf}, and it is proved in
 \nolinkurl{TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Picard.lean} that they are all line bundles on a projective space of positive dimension. Geometric vector bundles over a
 scheme, and their equivalence with the finite locally free sheaves, are in \nolinkurl{TauCeti/AlgebraicGeometry/VectorBundle/Geometric/Basic.lean} (by the Tau Ceti contributors). Prevarieties and
 varieties as spaces of points, and the line with two origins as a scheme, were not found in either library.

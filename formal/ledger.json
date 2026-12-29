@@ -7368,6 +7368,7 @@
   "kind": "instance",
   "line": 906,
   "labels": [
+   "prop:local-rings-of-affine-varieties",
    "thm:sections-of-the-structure-sheaf"
   ],
   "sha256": null,
@@ -130209,6 +130210,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.det_projVandermonde",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Vandermonde.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "thm:rational-normal-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.det_smul",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
@@ -135030,6 +135044,19 @@
   "line": 211,
   "labels": [
    "prop:matroid-one-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MaximalSpectrum.iInf_localization_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Maximal/Localization.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "prop:local-rings-of-affine-varieties"
   ],
   "sha256": null,
   "group": 2,
@@ -182275,6 +182302,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PrimeSpectrum.isHomeomorph_comap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Homeomorph.lean",
+  "kind": "lemma",
+  "line": 40,
+  "labels": [
+   "ex:affine-varieties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PrimeSpectrum.isIdempotentElemEquivClopens",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
@@ -182295,6 +182335,19 @@
   "line": 255,
   "labels": [
    "thm:irreducible-closed-sets-of-the-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isOpenMap_comap_algebraMap_tensorProduct_of_field",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Chevalley.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:products-of-affine-varieties"
   ],
   "sha256": null,
   "group": 2,
@@ -189133,6 +189186,7 @@
   "kind": "def",
   "line": 37,
   "labels": [
+   "def:incidence-variety",
    "prop:orthogonality-and-vector-product"
   ],
   "sha256": null,
@@ -189159,6 +189213,7 @@
   "kind": "lemma",
   "line": 42,
   "labels": [
+   "def:incidence-variety",
    "prop:orthogonality-and-vector-product"
   ],
   "sha256": null,
@@ -249356,6 +249411,7 @@
   "kind": "theorem",
   "line": 295,
   "labels": [
+   "prop:finite-morphisms-of-affine-varieties",
    "thm:noether-normalisation"
   ],
   "sha256": null,
@@ -272863,6 +272919,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AlgebraicGeometry.AffineSpace.isFinite_relativeFrobenius",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/Frobenius/AffineSpace.lean",
+  "kind": "instance",
+  "line": 125,
+  "labels": [
+   "ex:affine-varieties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AlgebraicGeometry.IsProper.of_comp_surjective",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicGeometry/Morphisms/Proper.lean",
@@ -273120,6 +273189,19 @@
   "line": 320,
   "labels": [
    "thm:determinant-alternating-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AnalyticOnNhd.dense_setOf_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Analytic/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "thm:density-in-the-classical-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -286643,6 +286725,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ideal.map_dehomogenize_homogenization",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/MvPolynomial/Homogenization.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:projective-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ideal.mem_homogenization_iff_of_isHomogeneous",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/MvPolynomial/Homogenization.lean",
@@ -298387,6 +298482,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MvPolynomial.exists_ne_zero_forall_aeval_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/MvPolynomial/CommonZero.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "cor:infinite-closed-sets-meet-hypersurfaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MvPolynomial.ker_eval",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/MvPolynomial/Ideal.lean",
@@ -298444,6 +298552,19 @@
   "file": "TauCeti/RingTheory/MvPolynomial/ZariskiClosure.lean",
   "kind": "theorem",
   "line": 85,
+  "labels": [
+   "prop:closed-subsets-and-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.zariskiClosure_eq_closureOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/MvPolynomial/Zariski/Basic.lean",
+  "kind": "theorem",
+  "line": 335,
   "labels": [
    "prop:closed-subsets-and-ideals"
   ],
@@ -301808,6 +301929,45 @@
   "line": 456,
   "labels": [
    "thm:veronese-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.linearProjection",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "def",
+  "line": 191,
+  "labels": [
+   "prop:linear-subspaces-and-projections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.linearProjectionDomain",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "def",
+  "line": 172,
+  "labels": [
+   "prop:linear-subspaces-and-projections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.linearProjection_mk",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:linear-subspaces-and-projections"
   ],
   "sha256": null,
   "group": 2,
@@ -308535,6 +308695,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.AlgebraicGeometry.StructureSheaf.toOpenₗ_bijective_of_isWeaklyRegular",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/Modules/Tilde/Hartogs.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "ex:affine-varieties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.AlgebraicGeometry.UnitCocycle.exists_isInvertible_iso_twist",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicGeometry/LineBundle/Cocycle.lean",
@@ -308613,6 +308786,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.AlgebraicGeometry.existsUnique_snd_comp_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/Rigidity/Relative.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:rigidity-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.AlgebraicGeometry.exists_chowModification_of_finite_irreducibleComponents",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicGeometry/Chow.lean",
@@ -308639,6 +308825,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.AlgebraicGeometry.geometricallyIrreducible_Spec_of_isSepClosed",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/Geometrically/Irreducible.lean",
+  "kind": "instance",
+  "line": 149,
+  "labels": [
+   "thm:products-of-prevarieties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.AlgebraicGeometry.grpObj_eq_of_one_eq",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicGeometry/Rigidity/GroupScheme.lean",
@@ -308659,6 +308858,19 @@
   "line": 218,
   "labels": [
    "thm:complete-algebraic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AlgebraicGeometry.isUniversalHomeomorphism_cusp_normalization",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/AlgebraicGeometry/Morphisms/UniversalHomeomorphism.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "ex:affine-varieties"
   ],
   "sha256": null,
   "group": 2,
@@ -318332,6 +318544,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.GeneralLinear.UpperTriangular.groupScheme",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/UpperTriangular/Basic.lean",
+  "kind": "abbrev",
+  "line": 132,
+  "labels": [
+   "ex:algebraic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.GeneralLinear.geometricallyConnectedCommHopfAlgProperty_coordinateHopfAlgebra",
   "source": "tauceti",
   "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/SmoothConnected.lean",
@@ -318350,6 +318575,19 @@
   "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Scheme.lean",
   "kind": "def",
   "line": 90,
+  "labels": [
+   "ex:algebraic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GeneralLinear.isClosedImmersion_diagonalTorus",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/DiagonalTorus/ClosedImmersion.lean",
+  "kind": "instance",
+  "line": 109,
   "labels": [
    "ex:algebraic-groups"
   ],
@@ -323893,6 +324131,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Matrix.not_isPreconnected_orthogonalGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/OrthogonalGroup.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "ex:algebraic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Matrix.of_div_mulVec_monoidHom",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/GroupMatrix.lean",
@@ -324475,6 +324726,32 @@
   "line": 72,
   "labels": [
    "thm:hyperbolic-homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MultiplicativeGroup.exists_eq_groupLikeT_zpow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AlgebraicGroup/MultiplicativeGroup/Basic.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "ex:algebraic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MultiplicativeGroup.groupLikeMulEquivBialgHom",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AlgebraicGroup/MultiplicativeGroup/Character.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "ex:algebraic-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -334713,6 +334990,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SpecialLinear.isClosedImmersion_groupSchemeι",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AlgebraicGroup/SpecialLinear/Scheme.lean",
+  "kind": "instance",
+  "line": 110,
+  "labels": [
+   "ex:algebraic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SpinPolarizationData.cliffordEquivEnd",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/Spin/Structure.lean",
@@ -343676,6 +343966,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.complexProjectiveZeroLocus_mk_insertNth_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/ZeroLocus.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:affine-charts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.compositionMultiplicity",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/CompositionSeries/Multiplicity.lean",
@@ -346277,6 +346580,19 @@
   "line": 368,
   "labels": [
    "prop:newtonian-potential-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_homogeneous_coordinate_certificate",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/MvPolynomial/Homogeneous/ProjectiveNullstellensatz.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "thm:homogeneous-nullstellensatz"
   ],
   "sha256": null,
   "group": 2,
@@ -350603,6 +350919,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isClosed_complexProjectiveIncidence",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Projectivization/ZeroLocus.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "ex:common-zeros-of-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isClosed_complexProjectiveZeroLocus",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Projectivization/ZeroLocus.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:classical-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isClosed_dirichletDomain",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
@@ -350716,6 +351058,19 @@
   "line": 148,
   "labels": [
    "thm:eberlein-smulian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isCompact_complexProjectiveZeroLocus",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Projectivization/ZeroLocus.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:classical-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -352141,6 +352496,19 @@
   "line": 240,
   "labels": [
    "prop:galois-group-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isProperMap_complexProjectiveIncidence_fst",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Projectivization/ZeroLocus.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "ex:common-zeros-of-forms"
   ],
   "sha256": null,
   "group": 2,
@@ -353865,6 +354233,19 @@
   "line": 82,
   "labels": [
    "def:bianchi-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_complexProjectiveZeroLocus_iff_eval_affineChart",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/ZeroLocus.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:affine-charts"
   ],
   "sha256": null,
   "group": 2,
@@ -359393,6 +359774,32 @@
   "line": 42,
   "labels": [
    "prop:weak-infinite-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.toricIdeal_eq_ker_aeval_monomial",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/MvPolynomial/ToricIdeal/Basic.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:ideals-of-segre-and-veronese-varieties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.toricIdeal_eq_span",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/MvPolynomial/ToricIdeal/Basic.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "prop:ideals-of-segre-and-veronese-varieties"
   ],
   "sha256": null,
   "group": 2,

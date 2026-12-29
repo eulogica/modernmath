@@ -421,7 +421,8 @@ $\mathbb{P}^n$, but they are the sections of $\mathcal{O}(m)$.
 The definition of an algebraic variety on this page, by a finite affine cover and the closed
 diagonal, is the one of Serre's paper of 1955 (no. 34, pp. 226–228 of {cite}`Serre1955`). There a
 prevariety is called a *variété préalgébrique*, varieties may be reducible, and the axiom on the
-diagonal is compared with the separation axiom for topological spaces. Weil had defined abstract
+diagonal is compared with the condition of separation in the definition of topological,
+differentiable, and analytic manifolds. Weil had defined abstract
 varieties in 1946 as systems of affine varieties that are connected by birational correspondences
 with certain conditions (Chapter VII, §1 of {cite}`Weil1946`). The gluing in
 {prf:ref}`prop-gluing-spaces-with-functions`(1) and the construction of products from it are
@@ -435,7 +436,8 @@ variety if the set on which two morphisms to $X$ agree is always closed, and the
 two affine lines are Examples Q and R. The condition on the algebras $k[X_i\cap X_j]$ is a problem
 in these lectures. In the language of schemes the corresponding results are in the books of
 Shafarevich (Chapter 5, Section 4.3 of {cite}`Shafarevich2013Two`) and of Görtz and Wedhorn
-(Chapter 1 and Chapter 9 of {cite}`GortzWedhorn2020`).
+(Definition and Proposition 9.7, p. 233, and Proposition 9.15, pp. 235–236 of
+{cite}`GortzWedhorn2020`).
 
 The theorem on the identity component is in Section 1.2 of Borel's book on linear algebraic groups
 (pp. 46–47 of {cite}`Borel1991`), whose prevarieties and products are in Sections AG.5 and AG.6 of
@@ -452,13 +454,13 @@ the tautological line bundle are in Shafarevich's book (Chapter 6, Sections 1.2�
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti, and all of them are to the corresponding notions for schemes. In Mathlib the gluing of schemes is in
+The formalisation links on this page point to Mathlib and to Tau Ceti, and nearly all of them are to the corresponding notions for schemes. In Mathlib the gluing of schemes is in
 `Mathlib/AlgebraicGeometry/Gluing.lean` and fibre products are in `Mathlib/AlgebraicGeometry/Pullbacks.lean` (both by Andrew Yang), and
 separated morphisms are in `Mathlib/AlgebraicGeometry/Morphisms/Separated.lean` (by Christian Merten and Andrew Yang). Affine group schemes are in
 `Mathlib/AlgebraicGeometry/Group/Affine.lean` (by Yaël Dillies, Christian Merten, Michał Mrugała, and Andrew Yang).
 
 In Tau Ceti the theory of affine algebraic groups is in the directory `TauCeti/Algebra/AlgebraicGroup`, with the identity component in its subdirectory
-`Connected`. The twisting sheaves are in `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/TwistingSheaf`, and it is proved in
+`Connected`. The orthogonal group over a topological ring, which is not connected, is in `TauCeti/Topology/Algebra/OrthogonalGroup.lean` (by the Tau Ceti contributors). The twisting sheaves are in `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/TwistingSheaf`, and it is proved in
 `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Picard.lean` that they are all line bundles on a projective space of positive dimension. Geometric vector bundles over a
 scheme, and their equivalence with the finite locally free sheaves, are in `TauCeti/AlgebraicGeometry/VectorBundle/Geometric/Basic.lean` (by the Tau Ceti contributors). Prevarieties and
 varieties as spaces of points, and the line with two origins as a scheme, were not found in either library.

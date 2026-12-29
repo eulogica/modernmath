@@ -407,7 +407,10 @@ Shafarevich's book. Subvarieties, products, and images are in Mumford's lectures
 {cite}`Mumford1999`) and in Borel's book (Section AG.7.4, pp. 18–19 of {cite}`Borel1991`). The
 intersection of closed sets with hypersurfaces is a part of Theorem 2* in Section 7 of the first
 chapter of Mumford's lectures (Chapter I, Section 7 of {cite}`Mumford1999`), which also gives the
-dimension.
+dimension, and an exercise of Hartshorne (Exercise I.3.7 of {cite}`Hartshorne1977`). In
+Shafarevich's book the dimension of a projective variety is described by the linear subspaces that
+do not meet it, and it is deduced that any two curves in the projective plane meet (Chapter 1,
+Section 6.2, p. 71 of {cite}`Shafarevich2013One`).
 
 The rigidity lemma and its consequences for abelian varieties are given as here by Vakil (Section
 11.4, pp. 246–248 of {cite}`Vakil2025`), for irreducible varieties. Examples of abelian varieties
@@ -437,5 +440,6 @@ proper group schemes is in `Mathlib/AlgebraicGeometry/Group/Abelian.lean` (by An
 
 In Tau Ceti Chow's lemma is in `TauCeti/AlgebraicGeometry/Chow.lean` (by Axel Delaval, Jie Xu, and Shitan Xu). That projective schemes over a ring are proper is in
 `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveOver/Basic.lean` (by the Tau Ceti contributors, Axel Delaval, Jie Xu, and Shitan Xu). The rigidity lemma is in the directory `TauCeti/AlgebraicGeometry/Rigidity`, abelian varieties are in
-`TauCeti/AlgebraicGeometry/AbelianVariety`, and the topology on the points of a scheme with values in a topological field is in `TauCeti/Topology/Algebra/PointTopology/Scheme` (all by the Tau Ceti contributors). The
-closedness of the set of the reducible forms, the density of Zariski-open sets in the classical topology, and the completeness of compact complex varieties were not found in either library.
+`TauCeti/AlgebraicGeometry/AbelianVariety`, and the topology on the points of a scheme with values in a topological field is in `TauCeti/Topology/Algebra/PointTopology/Scheme` (all by the Tau Ceti contributors). That
+fewer than $N$ polynomials in $N$ variables over an algebraically closed field, with the common zero $0$, have another common zero is in `TauCeti/RingTheory/MvPolynomial/CommonZero.lean`, and the compactness of the sets of zeros in complex projective spaces is in
+`TauCeti/Topology/Algebra/Projectivization/ZeroLocus.lean` (both by the Tau Ceti contributors). The closedness of the set of the reducible forms, the density of Zariski-open sets in the classical topology, and the completeness of compact complex varieties were not found in either library.
