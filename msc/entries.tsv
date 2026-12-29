@@ -531,6 +531,7 @@ stem	primary	secondary	note
 33-special-functions/02-beta-function	33B15		the beta function
 34-ordinary-differential-equations/01-picard-lindelof	34A12		the Picard--Lindelöf theorem
 34-ordinary-differential-equations/02-gronwall	34A40		Grönwall's inequality
+34-ordinary-differential-equations/03-linear-differential-systems	34A30	34A12 15A16	linear systems (34A30) with global solutions for every initial value (34A12); the exponential of a matrix (15A16)
 35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
 35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)
 35-partial-differential-equations/06-aleksandrov-bakelman-pucci	35B50	35J15 35B45 28A75	the maximum principle for strong solutions of elliptic equations in non-divergence form (35J15), with estimates (35B45); the measure of the image of a contact set (28A75)
