@@ -3113,3 +3113,162 @@ prop:hilbert-function-and-initial-ideal:
       variables. On this page a monomial order need not be a well-ordering. The third declaration is
       the basis of monomials.
     checked: 2026-12-29
+
+lem:quotients-of-finite-length:
+  - decl: Ideal.isFiniteLength_quotient_smul_top_of_isMaximal_radical
+    source: tauceti
+    match: partial
+    note: >-
+      If the radical of I is a maximal ideal of a Noetherian ring, then M/IM has finite length for every
+      finitely generated module M. This is a part of the step from (3) to (1). The other steps were not
+      found in this form.
+    checked: 2026-12-29
+  - decl: Module.isFiniteLength_iff_supportDim_le_zero
+    source: tauceti
+    match: related
+    note: >-
+      A finitely generated module over a Noetherian ring has finite length if and only if its support has
+      dimension at most 0. With M/IM in place of M this gives the equivalence of (1) and (4).
+    checked: 2026-12-29
+
+def:hilbert-samuel-function:
+  - decl: [Ideal.hilbertSamuelSeries, Ideal.coeff_hilbertSamuelSeries]
+    source: tauceti
+    match: definition
+    note: >-
+      The power series whose coefficient at n is the length of M/I^(n+1)M, for an ideal I of any
+      commutative ring. Infinite lengths count as 0.
+    checked: 2026-12-29
+  - decl: [Ideal.localQuotientHilbertSamuel, Ideal.localQuotientHilbertSamuel_bot,
+      Ideal.localQuotientHilbertSamuel_ne_top]
+    source: tauceti
+    match: definition
+    note: >-
+      The case of the maximal ideal and of a quotient ring A/I in place of M, as a function with values
+      in ℕ ∪ {∞}. The third declaration says that the values are finite over a Noetherian local ring.
+    checked: 2026-12-29
+
+thm:hilbert-samuel-polynomial:
+  - decl: [Ideal.hilbertSamuelSeries_mul_one_sub_X,
+      Ideal.eventually_eval_hilbertPoly_eq_of_adicGradedLengthSeries,
+      Ideal.eventually_eval_eq_length_iff_eq_hilbertPoly]
+    source: tauceti
+    match: related
+    note: >-
+      The step from the graded module to the function: if the series of the lengths of the modules
+      I^n M/I^(n+1) M is q/(1 − t)^e with a polynomial q, then the length of M/I^(n+1)M is given by a
+      unique polynomial for all large n. The degree and the leading coefficient in terms of the
+      dimension, and the independence of the ideal, were not found.
+    checked: 2026-12-29
+
+thm:dimension-theorem:
+  - decl: [TauCeti.exists_isSystemOfParameters,
+      TauCeti.IsSystemOfParameters.of_length_le_of_radical_ofList_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The equality of the numbers (1) and (3) for M = A, with the condition that the radical of the ideal
+      is the maximal ideal in place of finite length. The proof uses Krull's height theorem. The equality
+      with the degree of the Hilbert–Samuel polynomial was not found.
+    checked: 2026-12-29
+
+def:system-of-parameters:
+  - decl: TauCeti.IsSystemOfParameters
+    source: tauceti
+    match: definition
+    note: >-
+      The case M = A: a list of elements whose length is the dimension and which generate an ideal with
+      the radical 𝔪. This is equivalent to finite length over a Noetherian local ring.
+    checked: 2026-12-29
+
+prop:quotients-by-elements-of-the-maximal-ideal:
+  - decl: [Module.supportDim_le_supportDim_quotSMulTop_succ,
+      Module.supportDim_quotSMulTop_succ_eq_of_notMem_minimalPrimes_of_mem_maximalIdeal,
+      Module.supportDim_quotSMulTop_succ_eq_supportDim,
+      Module.supportDim_add_length_eq_supportDim_of_isRegular]
+    match: partial
+    note: >-
+      The inequality of part (1) for one element; the equality in part (2) under the stronger hypothesis
+      that x is in no minimal prime ideal over Ann(M), and for an injective multiplication by x; and the
+      equality dim M/(x_1, …, x_r)M + r = dim M for regular sequences. The relation with systems of
+      parameters is not contained in them.
+    checked: 2026-12-29
+  - decl: TauCeti.IsSystemOfParameters.quotient
+    source: tauceti
+    match: partial
+    note: >-
+      For M = A: if x, x_2, …, x_d is a system of parameters of A, then the classes of x_2, …, x_d are a
+      system of parameters of A/xA.
+    checked: 2026-12-29
+
+cor:heights-and-numbers-of-generators:
+  - decl: [ringKrullDim_le_spanFinrank_maximalIdeal,
+      IsLocalRing.spanFinrank_maximalIdeal_eq_finrank_cotangentSpace,
+      Ideal.exists_finset_card_eq_height_of_isNoetherianRing]
+    match: partial
+    note: >-
+      Part (1) and the first sentence of part (2). The heights of the prime ideals 𝔭/(a_1, …, a_i) are
+      not contained in these declarations.
+    checked: 2026-12-29
+
+thm:dimension-of-the-closed-fibre:
+  - decl: [TauCeti.ringKrullDim_le_ringKrullDim_add_ringKrullDim_quotient_map_maximalIdeal,
+      TauCeti.ringKrullDim_eq_ringKrullDim_add_ringKrullDim_quotient_map_maximalIdeal,
+      Ideal.height_le_height_add_height_map_quotientMk,
+      Ideal.height_eq_height_add_height_map_quotientMk_of_hasGoingDown]
+    source: tauceti
+    match: general
+    note: >-
+      Only the target ring is assumed to be Noetherian, and flatness is replaced by the going-down
+      property, which Mathlib derives from flatness. In part (3) the dimension of the local ring of the
+      fibre is given as the height of the image of 𝔓 in R'/𝔭R'.
+    checked: 2026-12-29
+
+lem:noetherian-power-series-rings:
+  - decl: MvPowerSeries.isNoetherianRing
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-29
+  - decl: Ideal.isNoetherianRing_adicCompletion
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2). The proof uses a criterion for complete rings in place of a quotient of a ring of power
+      series.
+    checked: 2026-12-29
+
+cor:dimension-of-polynomial-and-power-series-rings:
+  - decl: MvPolynomial.ringKrullDim_of_isNoetherianRing_of_finite
+    match: partial
+    note: >-
+      The dimension of the polynomial ring.
+    checked: 2026-12-29
+  - decl: TauCeti.MvPowerSeries.ringKrullDim_of_isNoetherianRing_of_finite
+    source: tauceti
+    match: partial
+    note: >-
+      The dimension of the ring of formal power series.
+    checked: 2026-12-29
+
+prop:dimension-of-the-completion:
+  - decl: [TauCeti.AdicCompletion.isLocalRing_of_le, TauCeti.AdicCompletion.maximalIdeal_eq_map_of_le,
+      TauCeti.AdicCompletion.ringKrullDim_eq,
+      Ideal.localQuotientHilbertSamuel_map_algebraMap_adicCompletion]
+    source: tauceti
+    match: partial
+    note: >-
+      All claims except the one on systems of parameters; the Noetherian property is a separate
+      declaration. The first three hold for the completion along any ideal of A in the maximal ideal,
+      and the last one for the quotients of A by any ideal.
+    checked: 2026-12-29
+
+prop:multiplicity-of-hypersurfaces:
+  - decl: Ideal.localQuotientHilbertSamuel_map_algebraMap_atPrime_pointToPoint
+    source: tauceti
+    match: related
+    note: >-
+      The Hilbert–Samuel function of a quotient of the local ring of affine space at a rational point as
+      the dimension of a quotient of the polynomial ring. The formulas of this proposition were not
+      found.
+    checked: 2026-12-29

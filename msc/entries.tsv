@@ -226,6 +226,7 @@ stem	primary	secondary	note
 13-commutative-algebra/14-localisation-of-modules	13B30	13C99 13A15	modules over commutative rings (13C99); prime ideals of the support (13A15)
 13-commutative-algebra/07-krull-dimension-and-height	13C15		prime chains and the Krull height theorems
 13-commutative-algebra/18-dimension-of-finitely-generated-algebras	13C15	13B02	extensions of rings and their fibres (13B02)
+13-commutative-algebra/21-dimension-of-noetherian-local-rings	13C15	13H15	multiplicities (13H15)
 13-commutative-algebra/08-faithfully-flat-modules	13C11		criteria for flatness and faithful flatness
 13-commutative-algebra/11-torsion-and-rank-of-modules	13C12	13G05 13B30	integral domains (13G05); localisation (13B30)
 13-commutative-algebra/17-locally-free-modules	13C10	13C20 14C22	Picard group and class group (13C20; 14C22)
