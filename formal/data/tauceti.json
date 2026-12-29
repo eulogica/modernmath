@@ -42247,6 +42247,14 @@
    "start": 632,
    "kind": "theorem"
   },
+  "TauCeti.norm_add_pow_le_mul_one_add_mul_pow": {
+   "file": "TauCeti/Analysis/Normed/Ring/PowerPerturbation.lean",
+   "module": "TauCeti.Analysis.Normed.Ring.PowerPerturbation",
+   "line": 40,
+   "end": 73,
+   "start": 38,
+   "kind": "theorem"
+  },
   "TauCeti.norm_apply_eq_minTensorNorm_of_injective": {
    "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/ContinuousMap/Basic.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.ContinuousMap.Basic",

@@ -5575,6 +5575,14 @@ thm:perturbed-recurrences:
       The inequality u(k) ≤ (u(0) + Σ b(j)) exp(Σ c(j)) for real numbers u(0), b(k), c(k) ≥ 0 with
       u(k+1) ≤ (1 + c(k))u(k) + b(k), which is the last step of the proof of (1).
     checked: 2026-12-29
+  - decl: TauCeti.norm_add_pow_le_mul_one_add_mul_pow
+    source: tauceti
+    match: partial
+    note: >-
+      In a seminormed ring: if ‖cʲ‖ ≤ K for all j ≤ k and ‖b‖ ≤ L, then ‖(c + b)ᵏ‖ ≤ K(1 + KL)ᵏ.
+      For c = A and matrices B with ‖B‖ ≤ η this gives (1) for the sequences with xₖ₊₁ = (A + B)xₖ
+      and dₖ = 0, since 1 + Mη ≤ exp(Mη). Sequences with errors dₖ and (2) are not covered.
+    checked: 2026-12-29
 
 thm:schur-triangular-form:
   - decl: [Matrix.exists_unitary_isUpperTriangular_diag_iff,

@@ -330318,6 +330318,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.norm_add_pow_le_mul_one_add_mul_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Ring/PowerPerturbation.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "thm:perturbed-recurrences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.norm_apply_eq_minTensorNorm_of_injective",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/ContinuousMap/Basic.lean",

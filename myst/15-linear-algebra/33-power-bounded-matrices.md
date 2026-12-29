@@ -486,8 +486,9 @@ corresponding numbers $M_A$, and let $q$ be the greatest of the $q_A$. If $\math
    entries in the right upper corner are $100$, $100$, $75$, $50$ for $k=1,2,3,4$. So powers that tend to $0$ may be large at the beginning.
 1. For $j\geq1$ let $A_j$ be the matrix in (1) for $a=1-\frac1j$ and $b=1$. Every $A_j$ is power-bounded, and $A_j^k\to0$ for
    $k\to\infty$. But the entry of $A_j^j$ in the right upper corner is $j(1-\frac1j)^{j-1}\geq j/e$. So the set of the $A_j$ has no common
-   bound for all powers. So in {prf:ref}`cor-uniformly-power-bounded-families`(2) it cannot be omitted that $\mathcal F$ is compact. If
-   the limit of the matrices $A_j$ is added, then the set is compact, but the limit has the eigenvalue $1$.
+   bound for all powers. This shows that the compactness of $\mathcal F$ cannot be omitted in
+   {prf:ref}`cor-uniformly-power-bounded-families`(2). If the limit of the matrices $A_j$ is added, then the set is compact, but the limit
+   has the eigenvalue $1$.
 1. The recurrence $u(k+2)=2u(k+1)-u(k)$ has the characteristic polynomial $(X-1)^2$ and the unbounded solution $u(k)=k$. The recurrence
    $u(k+2)=-4u(k+1)+5u(k)$ has the characteristic polynomial $(X-1)(X+5)$, and $u(k)=1+\varepsilon(-5)^k$ is a solution for every
    $\varepsilon$. So the constant solution $1$ is not stable: the absolute value of an error in the initial values is multiplied by $5$ in
@@ -535,9 +536,10 @@ The spectral radius of an element of an algebra is defined in `Mathlib/Analysis/
 normed ring is in `Mathlib/Analysis/SpecificLimits/Normed.lean`, and an inequality of the kind that is used in the proof of
 {prf:ref}`thm-perturbed-recurrences` is in `Mathlib/Analysis/ODE/DiscreteGronwall.lean`. The equivalence of (1) and (4) in
 {prf:ref}`thm-powers-tending-to-zero` and a uniform bound for the powers of a real matrix are in
-`TauCeti/Analysis/Matrix/SpectralPower.lean`, and the solutions of a linear recurrence with constant coefficients are described in
-`TauCeti/Algebra/LinearRecurrence/ClosedForm.lean`. The index of an eigenvalue is in
+`TauCeti/Analysis/Matrix/SpectralPower.lean`. The case of {prf:ref}`thm-perturbed-recurrences`(1) without the errors $d_k$, for the powers
+of a sum of two elements of a normed ring, is in `TauCeti/Analysis/Normed/Ring/PowerPerturbation.lean`. The solutions of a linear recurrence
+with constant coefficients are described in `TauCeti/Algebra/LinearRecurrence/ClosedForm.lean`. The index of an eigenvalue is in
 `TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean`, and the minimal polynomial of a companion matrix is in
 `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`. Power-bounded elements of a ring with a topology are defined in
-`TauCeti/RingTheory/Huber/PowerBounded.lean`. These five files are by the Tau Ceti contributors. No declaration was found for the root
+`TauCeti/RingTheory/Huber/PowerBounded.lean`. These six files are by the Tau Ceti contributors. No declaration was found for the root
 condition, for the characterisations of power-bounded matrices, or for the Kreiss matrix theorem.
