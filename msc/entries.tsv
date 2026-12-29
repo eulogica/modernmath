@@ -971,6 +971,7 @@ stem	primary	secondary	note
 60-probability/19-gaussian-processes	60G15	60G51 60G05	processes with independent increments (60G51); finite-dimensional distributions (60G05)
 60-probability/20-kolmogorov-continuity-theorem	60G17	60G05	finite-dimensional distributions (60G05)
 60-probability/23-martingales-in-continuous-time	60G44	60G07 60G17	filtrations with the usual hypotheses (60G07); regularity of the paths (60G17)
+60-probability/24-feller-processes	60G53	60J35 47D07	generators and resolvents (60J35); semigroups of operators of Markov processes (47D07)
 60-probability/21-brownian-motion	60J65	60G15 60G17	Gaussian processes (60G15); properties of the paths (60G17)
 60-probability/22-markov-processes	60J25	60J35	transition functions (60J35)
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
