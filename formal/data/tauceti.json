@@ -13532,6 +13532,14 @@
    "start": 127,
    "kind": "theorem"
   },
+  "PiNat.flipAt": {
+   "file": "TauCeti/Topology/Instances/CantorSpace.lean",
+   "module": "TauCeti.Topology.Instances.CantorSpace",
+   "line": 391,
+   "end": 396,
+   "start": 389,
+   "kind": "def"
+  },
   "PiTensorProduct.ext_sigma_tprod": {
    "file": "TauCeti/LinearAlgebra/PiTensorProduct/Sigma.lean",
    "module": "TauCeti.LinearAlgebra.PiTensorProduct.Sigma",
@@ -36836,6 +36844,14 @@
    "start": 84,
    "kind": "def"
   },
+  "TauCeti.eZero_flipAt": {
+   "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
+   "module": "TauCeti.SetTheory.Descriptive.EZero",
+   "line": 104,
+   "end": 105,
+   "start": 103,
+   "kind": "theorem"
+  },
   "TauCeti.element_annihilator_flat_baseChange": {
    "file": "TauCeti/RingTheory/Flat/Annihilator.lean",
    "module": "TauCeti.RingTheory.Flat.Annihilator",
@@ -39813,6 +39829,14 @@
    "line": 53,
    "end": 83,
    "start": 50,
+   "kind": "theorem"
+  },
+  "TauCeti.isMeagre_or_mem_residual_of_eZero_invariant": {
+   "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
+   "module": "TauCeti.SetTheory.Descriptive.EZero",
+   "line": 173,
+   "end": 192,
+   "start": 171,
    "kind": "theorem"
   },
   "TauCeti.isMostowRigid_iff": {

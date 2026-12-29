@@ -6787,3 +6787,24 @@ thm:completion-transitive-model:
       The third says that it contains the elements e_P(p), the next four are (2), the next
       three are (3), and the last two are (4).
     checked: 2026-12-26
+
+lem:e0-invariant-maps:
+  - decl: [TauCeti.isMeagre_or_mem_residual_of_eZero_invariant]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1): a set of Boolean sequences that has the Baire property and is a union of classes of
+      eventual equality is meagre or comeagre. Invariance is stated as the equality of the set with the
+      preimage of its image in the quotient. Part (2), on Borel maps that are constant on the classes, is
+      not a separate declaration.
+    checked: 2026-12-29
+
+lem:bit-flip-difference:
+  - decl: [PiNat.flipAt, TauCeti.eZero_flipAt]
+    source: tauceti
+    match: related
+    note: >-
+      flipAt n is the homeomorphism of the space of Boolean sequences that negates the term with the index
+      n, the map s_n of the statement, and eZero_flipAt says that it does not change the class of eventual
+      equality. The statement on Borel maps with countable fibres and the fair measure is not formalised.
+    checked: 2026-12-29
