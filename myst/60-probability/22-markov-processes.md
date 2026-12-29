@@ -581,3 +581,13 @@ Bachelier, and Doob proved it in 1945 in a special case (p. 862 of {cite}`Kallen
 it discussed with rigour, and he proved it for the Brownian motion (p. 294 and Theorem 2.5, p. 297 of {cite}`Hunt1956`).
 
 The text follows Kallenberg (Chapter 11 of {cite}`Kallenberg2021`).
+
+% formalisation-note
+
+The formalisation links on this page concern the case $T=\mathbb{N}$ with a homogeneous transition function, that is, with the powers of
+one kernel. Tau Ceti treats this case for any measurable space of states, in files by the Tau Ceti contributors. Most of them are in the
+directory `TauCeti/Probability/MarkovChain`; its subdirectory `Filtered` contains the Markov property for a general filtration and the
+strong Markov property. Two links point to Mathlib: the Chapman–Kolmogorov equation for the powers of a kernel is in the file `Comp.lean`
+of the directory `Mathlib/Probability/Kernel/Composition` (by Rémy Degenne and Etienne Marion), and the convolution of two normal
+distributions is in the file `Gaussian/Real.lean` of the directory `Mathlib/Probability/Distributions` (by Lorenzo Luccioli, Rémy Degenne,
+and Alexander Bentkamp). Transition functions and Markov processes in continuous time were not found in these libraries.

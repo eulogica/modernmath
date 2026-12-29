@@ -11569,6 +11569,54 @@
    "start": 51,
    "kind": "theorem"
   },
+  "MeasureTheory.Filtration.isRightContinuous_nullAugment": {
+   "file": "TauCeti/Probability/Process/Filtration/NullAugmentation.lean",
+   "module": "TauCeti.Probability.Process.Filtration.NullAugmentation",
+   "line": 163,
+   "end": 166,
+   "start": 161,
+   "kind": "instance"
+  },
+  "MeasureTheory.Filtration.measurableSet_nullAugment_iff": {
+   "file": "TauCeti/Probability/Process/Filtration/NullAugmentation.lean",
+   "module": "TauCeti.Probability.Process.Filtration.NullAugmentation",
+   "line": 63,
+   "end": 67,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Filtration.measurableSet_nullAugment_of_null": {
+   "file": "TauCeti/Probability/Process/Filtration/NullAugmentation.lean",
+   "module": "TauCeti.Probability.Process.Filtration.NullAugmentation",
+   "line": 76,
+   "end": 81,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Filtration.nullAugment": {
+   "file": "TauCeti/Probability/Process/Filtration/NullAugmentation.lean",
+   "module": "TauCeti.Probability.Process.Filtration.NullAugmentation",
+   "line": 47,
+   "end": 55,
+   "start": 45,
+   "kind": "def"
+  },
+  "MeasureTheory.Filtration.nullAugment_le_iff": {
+   "file": "TauCeti/Probability/Process/Filtration/NullAugmentation.lean",
+   "module": "TauCeti.Probability.Process.Filtration.NullAugmentation",
+   "line": 85,
+   "end": 94,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Filtration.rightCont_nullAugment_apply": {
+   "file": "TauCeti/Probability/Process/Filtration/NullAugmentation.lean",
+   "module": "TauCeti.Probability.Process.Filtration.NullAugmentation",
+   "line": 121,
+   "end": 159,
+   "start": 118,
+   "kind": "theorem"
+  },
   "MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero": {
    "file": "TauCeti/Analysis/Fourier/IntegrableUniqueness.lean",
    "module": "TauCeti.Analysis.Fourier.IntegrableUniqueness",
@@ -11623,6 +11671,14 @@
    "line": 91,
    "end": 95,
    "start": 85,
+   "kind": "theorem"
+  },
+  "MeasureTheory.IsStoppingTime.dyadicCeilTime": {
+   "file": "TauCeti/Probability/Process/StoppingApproximation.lean",
+   "module": "TauCeti.Probability.Process.StoppingApproximation",
+   "line": 260,
+   "end": 266,
+   "start": 259,
    "kind": "theorem"
   },
   "MeasureTheory.LocallyIntegrableOn.exists_ae_eq_const_Ioo_of_integral_deriv_smul_eq_zero": {
@@ -11769,12 +11825,100 @@
    "start": 242,
    "kind": "theorem"
   },
+  "MeasureTheory.Martingale.ae_terminal_pos_imp_forall_pos": {
+   "file": "TauCeti/Probability/Martingale/Positivity.lean",
+   "module": "TauCeti.Probability.Martingale.Positivity",
+   "line": 76,
+   "end": 111,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.eLpNorm_iSup_eNorm_le": {
+   "file": "TauCeti/Probability/Martingale/MaximalInequality/Lp.lean",
+   "module": "TauCeti.Probability.Martingale.MaximalInequality.Lp",
+   "line": 640,
+   "end": 647,
+   "start": 638,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.integral_stoppedProcess_eq_of_ae_isRightContinuous": {
+   "file": "TauCeti/Probability/Martingale/ContinuousStopping.lean",
+   "module": "TauCeti.Probability.Martingale.ContinuousStopping",
+   "line": 197,
+   "end": 211,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.nullAugment": {
+   "file": "TauCeti/Probability/Martingale/NullAugmentation.lean",
+   "module": "TauCeti.Probability.Martingale.NullAugmentation",
+   "line": 61,
+   "end": 71,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.rightCont": {
+   "file": "TauCeti/Probability/Martingale/RightContinuousFiltration.lean",
+   "module": "TauCeti.Probability.Martingale.RightContinuousFiltration",
+   "line": 56,
+   "end": 82,
+   "start": 53,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.rpow_mul_measure_le_iSup_eNorm_le_setLIntegral": {
+   "file": "TauCeti/Probability/Martingale/MaximalInequality/Lp.lean",
+   "module": "TauCeti.Probability.Martingale.MaximalInequality.Lp",
+   "line": 604,
+   "end": 612,
+   "start": 602,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.stoppedProcess_of_isRightContinuous": {
+   "file": "TauCeti/Probability/Martingale/ContinuousStopping.lean",
+   "module": "TauCeti.Probability.Martingale.ContinuousStopping",
+   "line": 182,
+   "end": 186,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.stoppedValue_ae_eq_condExp_of_le_const_of_ae_isRightContinuous": {
+   "file": "TauCeti/Probability/Martingale/ContinuousStopping.lean",
+   "module": "TauCeti.Probability.Martingale.ContinuousStopping",
+   "line": 125,
+   "end": 163,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.stoppedValue_ae_eq_condExp_of_le_of_ae_isRightContinuous": {
+   "file": "TauCeti/Probability/Martingale/ContinuousStopping.lean",
+   "module": "TauCeti.Probability.Martingale.ContinuousStopping",
+   "line": 167,
+   "end": 178,
+   "start": 165,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.additiveWalk_comp": {
+   "file": "TauCeti/Probability/MarkovChain/RandomWalk.lean",
+   "module": "TauCeti.Probability.MarkovChain.RandomWalk",
+   "line": 74,
+   "end": 82,
+   "start": 73,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.ae_tendsto_average_ball": {
    "file": "TauCeti/MeasureTheory/Covering/MovingBall.lean",
    "module": "TauCeti.MeasureTheory.Covering.MovingBall",
    "line": 163,
    "end": 171,
    "start": 158,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.condExp_shift_iterate_markovChainLaw": {
+   "file": "TauCeti/Probability/MarkovChain/MarkovProperty.lean",
+   "module": "TauCeti.Probability.MarkovChain.MarkovProperty",
+   "line": 263,
+   "end": 309,
+   "start": 259,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.exists_isFundamentalDomain_of_properlyDiscontinuousSMul": {
@@ -11785,12 +11929,36 @@
    "start": 101,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.isPoissonRandomMeasure_poissonLaw": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Construction.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Construction",
+   "line": 141,
+   "end": 144,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.lintegral_intensity": {
+   "file": "TauCeti/Probability/RandomMeasure/Intensity.lean",
+   "module": "TauCeti.Probability.RandomMeasure.Intensity",
+   "line": 62,
+   "end": 65,
+   "start": 60,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant": {
    "file": "TauCeti/MeasureTheory/Group/InvariantProbabilityMeasure.lean",
    "module": "TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure",
    "line": 79,
    "end": 86,
    "start": 75,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.measurePreserving_shift_markovChainLaw_iff": {
+   "file": "TauCeti/Probability/MarkovChain/Stationary.lean",
+   "module": "TauCeti.Probability.MarkovChain.Stationary",
+   "line": 63,
+   "end": 71,
+   "start": 61,
    "kind": "theorem"
   },
   "MeasureTheory.MeasurePreserving.apply_le_self_of_strictMono": {
@@ -11849,6 +12017,22 @@
    "start": 433,
    "kind": "theorem"
   },
+  "MeasureTheory.Submartingale.eLpNorm_iSup_ofReal_le": {
+   "file": "TauCeti/Probability/Martingale/MaximalInequality/Lp.lean",
+   "module": "TauCeti.Probability.Martingale.MaximalInequality.Lp",
+   "line": 450,
+   "end": 462,
+   "start": 447,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Submartingale.rpow_mul_measure_le_iSup_le_setIntegral_posPart": {
+   "file": "TauCeti/Probability/Martingale/MaximalInequality/Lp.lean",
+   "module": "TauCeti.Probability.Martingale.MaximalInequality.Lp",
+   "line": 174,
+   "end": 211,
+   "start": 172,
+   "kind": "theorem"
+  },
   "MeasureTheory.VectorMeasure.regularSubmodule.dualEquiv": {
    "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Dual.lean",
    "module": "TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Dual",
@@ -11903,6 +12087,22 @@
    "line": 404,
    "end": 423,
    "start": 400,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendsto_ae_condExp_iInf": {
+   "file": "TauCeti/Probability/Martingale/Convergence.lean",
+   "module": "TauCeti.Probability.Martingale.Convergence",
+   "line": 179,
+   "end": 185,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendsto_eLpNorm_condExp_iInf": {
+   "file": "TauCeti/Probability/Martingale/Convergence.lean",
+   "module": "TauCeti.Probability.Martingale.Convergence",
+   "line": 197,
+   "end": 200,
+   "start": 187,
    "kind": "theorem"
   },
   "MellinConvergent.ae_eq_of_mellin_eq_on_verticalLine": {
@@ -13962,6 +14162,110 @@
    "line": 382,
    "end": 383,
    "start": 380,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasIndepIncrements.add_and_hasLaw_sub_poissonMeasure_smul_nnvolume": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/CountingPath.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.CountingPath",
+   "line": 143,
+   "end": 161,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasIndepIncrements.ae_tendsto_div_of_hasLaw_poissonMeasure": {
+   "file": "TauCeti/Probability/Process/Poisson/StrongLaw.lean",
+   "module": "TauCeti.Probability.Process.Poisson.StrongLaw",
+   "line": 92,
+   "end": 112,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasIndepIncrements.exists_bernoulli_thinning_of_hasLaw_poissonMeasure": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/CountingPath.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.CountingPath",
+   "line": 175,
+   "end": 213,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasIndepIncrements.hasLaw_sub_poissonMeasure_iff_stationary_small_time": {
+   "file": "TauCeti/Probability/Process/Poisson/Microscopic.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Microscopic",
+   "line": 80,
+   "end": 97,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasIndepIncrements.measure_inter_stoppedValue_sub_preimage_eq_mul_of_hasLaw_poissonMeasure": {
+   "file": "TauCeti/Probability/Process/Poisson/Stopping.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Stopping",
+   "line": 40,
+   "end": 61,
+   "start": 35,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IndepFun.hasLaw_add_compoundPoissonMeasure_cond": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Intensity",
+   "line": 100,
+   "end": 112,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IsBrownianReal.ae_hittingAfter_compl_Ioo_ne_top": {
+   "file": "TauCeti/Probability/BrownianMotion/IntervalExit.lean",
+   "module": "TauCeti.Probability.BrownianMotion.IntervalExit",
+   "line": 49,
+   "end": 52,
+   "start": 47,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IsBrownianReal.integral_hittingAfter_compl_Ioo": {
+   "file": "TauCeti/Probability/BrownianMotion/IntervalExit.lean",
+   "module": "TauCeti.Probability.BrownianMotion.IntervalExit",
+   "line": 351,
+   "end": 366,
+   "start": 348,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IsBrownianReal.measureReal_eval_hittingAfter_compl_Ioo_eq_left": {
+   "file": "TauCeti/Probability/BrownianMotion/IntervalExit.lean",
+   "module": "TauCeti.Probability.BrownianMotion.IntervalExit",
+   "line": 292,
+   "end": 303,
+   "start": 290,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IsBrownianReal.measureReal_eval_hittingAfter_compl_Ioo_eq_right": {
+   "file": "TauCeti/Probability/BrownianMotion/IntervalExit.lean",
+   "module": "TauCeti.Probability.BrownianMotion.IntervalExit",
+   "line": 249,
+   "end": 279,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.Invariant.markovChainLaw_map_eval_of_stationary": {
+   "file": "TauCeti/Probability/MarkovChain/Stationary.lean",
+   "module": "TauCeti.Probability.MarkovChain.Stationary",
+   "line": 41,
+   "end": 45,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.markovChainKernel": {
+   "file": "TauCeti/Probability/Process/MarkovChain.lean",
+   "module": "TauCeti.Probability.Process.MarkovChain",
+   "line": 189,
+   "end": 192,
+   "start": 185,
+   "kind": "def"
+  },
+  "ProbabilityTheory.iIndepFun.hasLaw_sum_range_compoundPoissonMeasure": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/RandomSum.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.RandomSum",
+   "line": 53,
+   "end": 59,
+   "start": 51,
    "kind": "theorem"
   },
   "Projectivization.affineChart": {
@@ -29380,6 +29684,398 @@
    "start": 77,
    "kind": "def"
   },
+  "TauCeti.Probability.IsFilteredPoissonProcess": {
+   "file": "TauCeti/Probability/Process/Poisson/Filtered.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Filtered",
+   "line": 84,
+   "end": 93,
+   "start": 80,
+   "kind": "structure"
+  },
+  "TauCeti.Probability.IsFilteredPoissonProcess.ae_isSimpleCountingPath_of_isRightContinuous": {
+   "file": "TauCeti/Probability/Process/Poisson/Regularization.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Regularization",
+   "line": 68,
+   "end": 76,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsFilteredPoissonProcess.exists_isSimpleCountingPath_version": {
+   "file": "TauCeti/Probability/Process/Poisson/Regularization.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Regularization",
+   "line": 335,
+   "end": 351,
+   "start": 330,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsFilteredPoissonProcess.hasLaw_untopA_hittingAfter_Ici_gammaMeasure": {
+   "file": "TauCeti/Probability/Process/Poisson/JumpTimes.lean",
+   "module": "TauCeti.Probability.Process.Poisson.JumpTimes",
+   "line": 143,
+   "end": 169,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsFilteredPoissonProcess.martingale_compensated": {
+   "file": "TauCeti/Probability/Process/Poisson/Martingale.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Martingale",
+   "line": 106,
+   "end": 119,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsFilteredPoissonProcess.martingale_compensated_sq_sub": {
+   "file": "TauCeti/Probability/Process/Poisson/Martingale.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Martingale",
+   "line": 148,
+   "end": 158,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsFilteredPoissonProcess.nullAugment": {
+   "file": "TauCeti/Probability/Process/Poisson/Augmentation.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Augmentation",
+   "line": 110,
+   "end": 119,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsFilteredPoissonProcess.rightCont": {
+   "file": "TauCeti/Probability/Process/Poisson/Augmentation.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Augmentation",
+   "line": 91,
+   "end": 106,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsMarkovChain": {
+   "file": "TauCeti/Probability/MarkovChain/Filtered/Basic.lean",
+   "module": "TauCeti.Probability.MarkovChain.Filtered.Basic",
+   "line": 49,
+   "end": 54,
+   "start": 46,
+   "kind": "structure"
+  },
+  "TauCeti.Probability.IsMarkovChain.condExp_add": {
+   "file": "TauCeti/Probability/MarkovChain/Filtered/Basic.lean",
+   "module": "TauCeti.Probability.MarkovChain.Filtered.Basic",
+   "line": 72,
+   "end": 103,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsMarkovChain.condExp_processShift": {
+   "file": "TauCeti/Probability/MarkovChain/Filtered/Path.lean",
+   "module": "TauCeti.Probability.MarkovChain.Filtered.Path",
+   "line": 87,
+   "end": 97,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsMarkovChain.condExp_stoppedValue_processShift_of_bounded": {
+   "file": "TauCeti/Probability/MarkovChain/Filtered/StrongMarkov.lean",
+   "module": "TauCeti.Probability.MarkovChain.Filtered.StrongMarkov",
+   "line": 169,
+   "end": 183,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsPoissonRandomMeasure": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Basic.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Basic",
+   "line": 48,
+   "end": 55,
+   "start": 45,
+   "kind": "def"
+  },
+  "TauCeti.Probability.IsPoissonRandomMeasure.compProd_optionalTupleMarking": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Marking.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Marking",
+   "line": 67,
+   "end": 86,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsPoissonRandomMeasure.exists_categorical_thinning_const": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Thinning.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Thinning",
+   "line": 157,
+   "end": 167,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsPoissonRandomMeasure.iIndepFun_eval": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Basic.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Basic",
+   "line": 174,
+   "end": 197,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsPoissonRandomMeasure.iIndepFun_restrict": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Independence.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Independence",
+   "line": 82,
+   "end": 107,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsPoissonRandomMeasure.laplaceFunctional_eq_expNeg": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Laplace.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Laplace",
+   "line": 140,
+   "end": 167,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsPoissonRandomMeasure.map": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Basic.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Basic",
+   "line": 244,
+   "end": 256,
+   "start": 242,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsPoissonRandomMeasure.restrict": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Basic.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Basic",
+   "line": 259,
+   "end": 275,
+   "start": 258,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsSimpleCountingPath": {
+   "file": "TauCeti/Probability/Process/SimpleCountingPath.lean",
+   "module": "TauCeti.Probability.Process.SimpleCountingPath",
+   "line": 39,
+   "end": 47,
+   "start": 37,
+   "kind": "structure"
+  },
+  "TauCeti.Probability.additiveWalk_poissonMeasure_comp": {
+   "file": "TauCeti/Probability/MarkovChain/Poisson.lean",
+   "module": "TauCeti.Probability.MarkovChain.Poisson",
+   "line": 41,
+   "end": 44,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.ae_count_le_add_one_of_hasLaw_sub_poissonMeasure": {
+   "file": "TauCeti/Probability/Process/Poisson/Microscopic.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Microscopic",
+   "line": 108,
+   "end": 122,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.ae_count_le_add_one_of_small_time": {
+   "file": "TauCeti/Probability/Process/Poisson/Simplicity.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Simplicity",
+   "line": 105,
+   "end": 127,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.charFun_compoundPoissonMeasure": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Basic",
+   "line": 262,
+   "end": 284,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.charFun_compoundPoissonMeasure_cond": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Intensity",
+   "line": 57,
+   "end": 76,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.compoundPoissonMeasure": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Basic",
+   "line": 65,
+   "end": 66,
+   "start": 63,
+   "kind": "def"
+  },
+  "TauCeti.Probability.compoundPoissonMeasure_add_intensity": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Intensity",
+   "line": 80,
+   "end": 91,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.compoundPoissonMeasure_conv_compoundPoissonMeasure": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Basic",
+   "line": 199,
+   "end": 203,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.compoundPoissonMeasure_eq_sum": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Basic",
+   "line": 80,
+   "end": 88,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.count_increments_iff_iIndepFun_toReal_occurrenceGap": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Interarrival.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Interarrival",
+   "line": 340,
+   "end": 351,
+   "start": 334,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.countingPathMeasure_Iic": {
+   "file": "TauCeti/Probability/PointProcess/OccurrenceTime/CountingPath.lean",
+   "module": "TauCeti.Probability.PointProcess.OccurrenceTime.CountingPath",
+   "line": 125,
+   "end": 131,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.covariance_compoundPoissonMeasure": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Moments",
+   "line": 196,
+   "end": 214,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.exists_isFilteredPoissonProcess": {
+   "file": "TauCeti/Probability/Process/Poisson/Existence.lean",
+   "module": "TauCeti.Probability.Process.Poisson.Existence",
+   "line": 78,
+   "end": 129,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.finitePoissonLaw_eq_map_prod_infinitePi": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Finite.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Finite",
+   "line": 58,
+   "end": 70,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.hasLaw_markovChainLaw_iff_isMarkovChain_naturalOfMeasurable": {
+   "file": "TauCeti/Probability/MarkovChain/Filtered/Basic.lean",
+   "module": "TauCeti.Probability.MarkovChain.Filtered.Basic",
+   "line": 225,
+   "end": 233,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.hasLaw_markovChainLaw_partialSums": {
+   "file": "TauCeti/Probability/MarkovChain/RandomWalk.lean",
+   "module": "TauCeti.Probability.MarkovChain.RandomWalk",
+   "line": 119,
+   "end": 142,
+   "start": 117,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.integral_id_compoundPoissonMeasure": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Moments",
+   "line": 116,
+   "end": 137,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.isMarkovChain_iff_prefix_recursion": {
+   "file": "TauCeti/Probability/MarkovChain/Filtered/Basic.lean",
+   "module": "TauCeti.Probability.MarkovChain.Filtered.Basic",
+   "line": 214,
+   "end": 221,
+   "start": 211,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.isMarkovChain_markovChainLaw": {
+   "file": "TauCeti/Probability/MarkovChain/Filtered/Basic.lean",
+   "module": "TauCeti.Probability.MarkovChain.Filtered.Basic",
+   "line": 140,
+   "end": 155,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.isPoissonRandomMeasure_finitePoissonLaw": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Sampling/Counts.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Sampling.Counts",
+   "line": 154,
+   "end": 174,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.isPoissonRandomMeasure_iff": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Basic.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Basic",
+   "line": 58,
+   "end": 67,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.isPoissonRandomMeasure_of_laplaceFunctional": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/LaplaceCharacterization.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.LaplaceCharacterization",
+   "line": 146,
+   "end": 188,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.isPoissonRandomMeasure_sum": {
+   "file": "TauCeti/Probability/PointProcess/Poisson/Superposition/Countable.lean",
+   "module": "TauCeti.Probability.PointProcess.Poisson.Superposition.Countable",
+   "line": 40,
+   "end": 52,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.map_compoundPoissonMeasure": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Basic",
+   "line": 207,
+   "end": 213,
+   "start": 205,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.measurable_countingPathMeasure": {
+   "file": "TauCeti/Probability/PointProcess/OccurrenceTime/CountingPath.lean",
+   "module": "TauCeti.Probability.PointProcess.OccurrenceTime.CountingPath",
+   "line": 107,
+   "end": 108,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.mgf_compoundPoissonMeasure": {
+   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Transforms.lean",
+   "module": "TauCeti.Probability.Distributions.CompoundPoisson.Transforms",
+   "line": 99,
+   "end": 105,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.ruinProb": {
+   "file": "TauCeti/Probability/Ruin/Basic.lean",
+   "module": "TauCeti.Probability.Ruin.Basic",
+   "line": 119,
+   "end": 120,
+   "start": 118,
+   "kind": "def"
+  },
+  "TauCeti.Probability.ruinProb_le_exp": {
+   "file": "TauCeti/Probability/Ruin/Lundberg.lean",
+   "module": "TauCeti.Probability.Ruin.Lundberg",
+   "line": 108,
+   "end": 115,
+   "start": 105,
+   "kind": "theorem"
+  },
   "TauCeti.ProjValMeasure": {
    "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic",
@@ -35636,6 +36332,14 @@
    "start": 187,
    "kind": "theorem"
   },
+  "TauCeti.antitone_dyadicCeilTime": {
+   "file": "TauCeti/Probability/Process/StoppingApproximation.lean",
+   "module": "TauCeti.Probability.Process.StoppingApproximation",
+   "line": 133,
+   "end": 144,
+   "start": 132,
+   "kind": "theorem"
+  },
   "TauCeti.apply_add_eq_zero_of_le_div_sub_rpow_mul_rpow": {
    "file": "TauCeti/Analysis/SpecificLimits/Stampacchia.lean",
    "module": "TauCeti.Analysis.SpecificLimits.Stampacchia",
@@ -36818,6 +37522,14 @@
    "line": 61,
    "end": 73,
    "start": 58,
+   "kind": "def"
+  },
+  "TauCeti.dyadicCeilTime": {
+   "file": "TauCeti/Probability/Process/StoppingApproximation.lean",
+   "module": "TauCeti.Probability.Process.StoppingApproximation",
+   "line": 54,
+   "end": 55,
+   "start": 52,
    "kind": "def"
   },
   "TauCeti.eLpNorm_normed_convolution_le": {
@@ -43029,6 +43741,14 @@
    "line": 324,
    "end": 375,
    "start": 321,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_dyadicCeilTime": {
+   "file": "TauCeti/Probability/Process/StoppingApproximation.lean",
+   "module": "TauCeti.Probability.Process.StoppingApproximation",
+   "line": 147,
+   "end": 159,
+   "start": 146,
    "kind": "theorem"
   },
   "TauCeti.tendsto_eLpNorm_normed_convolution_sub": {

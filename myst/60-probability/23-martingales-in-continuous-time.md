@@ -557,3 +557,13 @@ The text follows Kallenberg (Chapter 9 of {cite}`Kallenberg2021`). The direct pr
 {prf:ref}`lem-reversed-submartingales` takes the place of a decomposition of the submartingale in Kallenberg's proof. Pham's book on
 stochastic control lists the theorems for right-continuous martingales with left limits without proofs (Section 1.1.4 of
 {cite}`Pham2009`).
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib and to Tau Ceti. Mathlib defines complete filtrations and right-continuous
+filtrations in the file `Mathlib/Probability/Process/Filtration.lean` (by Kexing Ying and Rémy Degenne). All other links are to Tau Ceti,
+to files by the Tau Ceti contributors. The usual augmentation and the approximation of stopping times are in the directory
+`TauCeti/Probability/Process`. Reversed time, the inequalities for the supremum, optional sampling, and the behaviour at zero are in the
+directory `TauCeti/Probability/Martingale`. The exit of a Brownian motion from an interval is in the directory
+`TauCeti/Probability/BrownianMotion`. The regularisation of submartingales, the upcrossing inequality, and the theorems on convergence for
+$t\to\infty$ were not found in these libraries for continuous time.

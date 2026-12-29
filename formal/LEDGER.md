@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19863 | 5957 | 0 | 25820 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19864 | 6047 | 0 | 25911 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -9850,8 +9850,8 @@ group.
 | `MeasureTheory.Dieudonne.support_measure` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Dieudonne.lean`, line 158 | `prop:dieudonne-measure` | Mathlib |  |
 | `MeasureTheory.DominatedFinMeasAdditive` | Mathlib | def | `Mathlib/MeasureTheory/Integral/FinMeasAdditive.lean`, line 174 | `def:dominated-set-function` | Mathlib |  |
 | `MeasureTheory.Filtration` | Mathlib | structure | `Mathlib/Probability/Process/Filtration.lean`, line 51 | `def:filtration` | Mathlib |  |
-| `MeasureTheory.Filtration.IsComplete` | Mathlib | class | `Mathlib/Probability/Process/Filtration.lean`, line 396 | `def:filtration` | Mathlib |  |
-| `MeasureTheory.Filtration.IsRightContinuous` | Mathlib | class | `Mathlib/Probability/Process/Filtration.lean`, line 375 | `def:filtration` | Mathlib |  |
+| `MeasureTheory.Filtration.IsComplete` | Mathlib | class | `Mathlib/Probability/Process/Filtration.lean`, line 396 | `def:filtration`, `def:usual-hypotheses` | Mathlib |  |
+| `MeasureTheory.Filtration.IsRightContinuous` | Mathlib | class | `Mathlib/Probability/Process/Filtration.lean`, line 375 | `def:filtration`, `def:usual-hypotheses` | Mathlib |  |
 | `MeasureTheory.Filtration.natural` | Mathlib | def | `Mathlib/Probability/Process/Filtration.lean`, line 434 | `def:adapted-process` | Mathlib |  |
 | `MeasureTheory.Filtration.predictable` | Mathlib | def | `Mathlib/Probability/Process/Predictable.lean`, line 51 | `def:adapted-process` | Mathlib |  |
 | `MeasureTheory.Filtration.rightCont` | Mathlib | def | `Mathlib/Probability/Process/Filtration.lean`, line 271 | `def:filtration` | Mathlib |  |
@@ -13479,8 +13479,8 @@ group.
 | `ProbabilityTheory.Kernel.partialTraj_map_frestrictLe₂` | Mathlib | theorem | `Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean`, line 270 | `prop:kernels-of-finite-trajectories` | Mathlib |  |
 | `ProbabilityTheory.Kernel.partialTraj_self` | Mathlib | lemma | `Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean`, line 117 | `def:kernels-of-finite-trajectories` | Mathlib |  |
 | `ProbabilityTheory.Kernel.partialTraj_succ_of_le` | Mathlib | lemma | `Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean`, line 132 | `def:kernels-of-finite-trajectories` | Mathlib |  |
-| `ProbabilityTheory.Kernel.pow_add` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 249 | `cor:chapman-kolmogorov` | Mathlib |  |
-| `ProbabilityTheory.Kernel.pow_add_apply_eq_lintegral` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 253 | `cor:chapman-kolmogorov` | Mathlib |  |
+| `ProbabilityTheory.Kernel.pow_add` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 249 | `cor:chapman-kolmogorov`, `def:transition-function` | Mathlib |  |
+| `ProbabilityTheory.Kernel.pow_add_apply_eq_lintegral` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 253 | `cor:chapman-kolmogorov`, `def:transition-function` | Mathlib |  |
 | `ProbabilityTheory.Kernel.prod` | Mathlib | def | `Mathlib/Probability/Kernel/Composition/Prod.lean`, line 52 | `def:composition-of-kernels` | Mathlib |  |
 | `ProbabilityTheory.Kernel.prodMkLeft` | Mathlib | def | `Mathlib/Probability/Kernel/Composition/MapComap.lean`, line 236 | `def:composition-of-kernels` | Mathlib |  |
 | `ProbabilityTheory.Kernel.prodMkRight` | Mathlib | def | `Mathlib/Probability/Kernel/Composition/MapComap.lean`, line 240 | `def:composition-of-kernels` | Mathlib |  |
@@ -13576,6 +13576,7 @@ group.
 | `ProbabilityTheory.gaussianReal_add_const` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Real.lean`, line 385 | `prop:rules-for-normal-distributions` | Mathlib |  |
 | `ProbabilityTheory.gaussianReal_add_gaussianReal_of_indepFun` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Real.lean`, line 653 | `prop:rules-for-normal-distributions` | Mathlib |  |
 | `ProbabilityTheory.gaussianReal_const_mul` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Real.lean`, line 403 | `prop:rules-for-normal-distributions` | Mathlib |  |
+| `ProbabilityTheory.gaussianReal_conv_gaussianReal` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Real.lean`, line 642 | `ex:poisson-and-gaussian-transition-functions` | Mathlib |  |
 | `ProbabilityTheory.gaussian_charFunDual_congr` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/CharFun.lean`, line 87 | `thm:mean-and-covariance-gaussian` | Mathlib |  |
 | `ProbabilityTheory.geometricMeasure` | Mathlib | def | `Mathlib/Probability/Distributions/Geometric.lean`, line 52 | `def:binomial-geometric-poisson` | Mathlib |  |
 | `ProbabilityTheory.geometricMeasure_singleton` | Mathlib | lemma | `Mathlib/Probability/Distributions/Geometric.lean`, line 71 | `def:binomial-geometric-poisson` | Mathlib |  |
@@ -21438,6 +21439,12 @@ group.
 | `MeasureTheory.AnalyticSet.exists_measurable_uniformization` | Tau Ceti | theorem | `TauCeti/MeasureTheory/MeasurableSpace/Uniformization.lean`, line 131 | `thm:jankov-von-neumann` | Tau Ceti |  |
 | `MeasureTheory.AnalyticSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/PerfectSet.lean`, line 101 | `thm:perfect-set-analytic` | Tau Ceti |  |
 | `MeasureTheory.Conservative.exists_mem_frequently_iterate_mem_of_isOpen` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Conservative.lean`, line 54 | `cor:recurrence-under-strictly-positive-measures` | Tau Ceti |  |
+| `MeasureTheory.Filtration.isRightContinuous_nullAugment` | Tau Ceti | instance | `TauCeti/Probability/Process/Filtration/NullAugmentation.lean`, line 163 | `prop:usual-augmentation` | Tau Ceti |  |
+| `MeasureTheory.Filtration.measurableSet_nullAugment_iff` | Tau Ceti | theorem | `TauCeti/Probability/Process/Filtration/NullAugmentation.lean`, line 63 | `prop:usual-augmentation` | Tau Ceti |  |
+| `MeasureTheory.Filtration.measurableSet_nullAugment_of_null` | Tau Ceti | theorem | `TauCeti/Probability/Process/Filtration/NullAugmentation.lean`, line 76 | `prop:usual-augmentation` | Tau Ceti |  |
+| `MeasureTheory.Filtration.nullAugment` | Tau Ceti | def | `TauCeti/Probability/Process/Filtration/NullAugmentation.lean`, line 47 | `def:usual-hypotheses` | Tau Ceti |  |
+| `MeasureTheory.Filtration.nullAugment_le_iff` | Tau Ceti | theorem | `TauCeti/Probability/Process/Filtration/NullAugmentation.lean`, line 85 | `prop:usual-augmentation` | Tau Ceti |  |
+| `MeasureTheory.Filtration.rightCont_nullAugment_apply` | Tau Ceti | theorem | `TauCeti/Probability/Process/Filtration/NullAugmentation.lean`, line 121 | `def:usual-hypotheses` | Tau Ceti |  |
 | `MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/IntegrableUniqueness.lean`, line 42 | `thm:fourier-inversion` | Tau Ceti |  |
 | `MeasureTheory.Integrable.coeFn_fourier_toLp` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/LpSpace.lean`, line 83 | `thm:fourier-plancherel` | Tau Ceti |  |
 | `MeasureTheory.IsFundamentalDomain.exists_measure_le_mul_encard` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/GeometryOfNumbers.lean`, line 58 | `prop:packing-and-covering` | Tau Ceti |  |
@@ -21445,6 +21452,7 @@ group.
 | `MeasureTheory.IsFundamentalDomain.isMulRightInvariant_of_measure_ne_top` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ModularCharacter/FiniteCovolume.lean`, line 89 | `thm:lattice-implies-unimodular` | Tau Ceti |  |
 | `MeasureTheory.IsFundamentalDomain.measure_le_of_subset_iUnion_smul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/FundamentalDomain.lean`, line 414 | `prop:packing-and-covering` | Tau Ceti |  |
 | `MeasureTheory.IsFundamentalDomain.measure_lt_top_of_compactSpace_quotientGroup` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/FundamentalDomain/Compact.lean`, line 91 | `prop:fundamental-domains-of-discrete-subgroups` | Tau Ceti |  |
+| `MeasureTheory.IsStoppingTime.dyadicCeilTime` | Tau Ceti | theorem | `TauCeti/Probability/Process/StoppingApproximation.lean`, line 260 | `lem:dyadic-approximation-of-stopping-times` | Tau Ceti |  |
 | `MeasureTheory.LocallyIntegrableOn.exists_ae_eq_const_Ioo_of_integral_deriv_smul_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/DuBoisReymond.lean`, line 154 | `prop:distributions-interval` | Tau Ceti |  |
 | `MeasureTheory.LocallyIntegrableOn.exists_ae_eq_exp_smul_Ioo_of_integral_deriv_add_mul_smul_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/DuBoisReymond.lean`, line 208 | `prop:distributions-interval` | Tau Ceti |  |
 | `MeasureTheory.Lp.ae_ae_curryₗᵢ_apply` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Curry.lean`, line 421 | `thm:bochner-lp` | Tau Ceti |  |
@@ -21463,9 +21471,23 @@ group.
 | `MeasureTheory.Lp.surjective_inclusionInDoubleDual` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/UniformConvex.lean`, line 278 | `ex:reflexive-spaces` | Tau Ceti |  |
 | `MeasureTheory.Lp.topologicalClosure_span_compLp_toSpanSingleton_eq_top` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/DenseSpan.lean`, line 235 | `thm:bochner-lp` | Tau Ceti |  |
 | `MeasureTheory.Lp.uniformConvexSpace` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/UniformConvex.lean`, line 244 | `ex:uniformly-convex-spaces` | Tau Ceti |  |
+| `MeasureTheory.Martingale.ae_terminal_pos_imp_forall_pos` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/Positivity.lean`, line 76 | `prop:absorption-of-supermartingales-at-zero` | Tau Ceti |  |
+| `MeasureTheory.Martingale.eLpNorm_iSup_eNorm_le` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/MaximalInequality/Lp.lean`, line 640 | `thm:lp-inequality-continuous-time` | Tau Ceti |  |
+| `MeasureTheory.Martingale.integral_stoppedProcess_eq_of_ae_isRightContinuous` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/ContinuousStopping.lean`, line 197 | `prop:martingales-and-bounded-stopping-times` | Tau Ceti |  |
+| `MeasureTheory.Martingale.nullAugment` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/NullAugmentation.lean`, line 61 | `prop:usual-augmentation` | Tau Ceti |  |
+| `MeasureTheory.Martingale.rightCont` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/RightContinuousFiltration.lean`, line 56 | `prop:usual-augmentation` | Tau Ceti |  |
+| `MeasureTheory.Martingale.rpow_mul_measure_le_iSup_eNorm_le_setLIntegral` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/MaximalInequality/Lp.lean`, line 604 | `thm:maximal-inequalities-continuous-time` | Tau Ceti |  |
+| `MeasureTheory.Martingale.stoppedProcess_of_isRightContinuous` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/ContinuousStopping.lean`, line 182 | `thm:optional-sampling-continuous-time` | Tau Ceti |  |
+| `MeasureTheory.Martingale.stoppedValue_ae_eq_condExp_of_le_const_of_ae_isRightContinuous` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/ContinuousStopping.lean`, line 125 | `prop:martingales-and-bounded-stopping-times` | Tau Ceti |  |
+| `MeasureTheory.Martingale.stoppedValue_ae_eq_condExp_of_le_of_ae_isRightContinuous` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/ContinuousStopping.lean`, line 167 | `thm:optional-sampling-continuous-time` | Tau Ceti |  |
+| `MeasureTheory.Measure.additiveWalk_comp` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/RandomWalk.lean`, line 74 | `thm:independent-increments-and-markov-processes` | Tau Ceti |  |
 | `MeasureTheory.Measure.ae_tendsto_average_ball` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Covering/MovingBall.lean`, line 163 | `thm:bochner-lebesgue-points` | Tau Ceti |  |
+| `MeasureTheory.Measure.condExp_shift_iterate_markovChainLaw` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/MarkovProperty.lean`, line 263 | `thm:canonical-markov-processes` | Tau Ceti |  |
 | `MeasureTheory.Measure.exists_isFundamentalDomain_of_properlyDiscontinuousSMul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ProperlyDiscontinuous.lean`, line 105 | `thm:fundamental-domains-of-properly-discontinuous-actions`, `thm:kleinian-fundamental-domain-existence` | Tau Ceti |  |
+| `MeasureTheory.Measure.isPoissonRandomMeasure_poissonLaw` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Construction.lean`, line 141 | `thm:existence-of-poisson-random-measures` | Tau Ceti |  |
+| `MeasureTheory.Measure.lintegral_intensity` | Tau Ceti | theorem | `TauCeti/Probability/RandomMeasure/Intensity.lean`, line 62 | `thm:integrals-with-respect-to-poisson-random-measures` | Tau Ceti |  |
 | `MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/InvariantProbabilityMeasure.lean`, line 79 | `ex:convolutions-of-measures` | Tau Ceti |  |
+| `MeasureTheory.Measure.measurePreserving_shift_markovChainLaw_iff` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Stationary.lean`, line 63 | `prop:invariant-distributions-and-stationary-processes` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.apply_le_self_of_strictMono` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 112 | `thm:monotone-measure-preserving-maps` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.isFixedPt_of_strictMono` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 138 | `thm:monotone-measure-preserving-maps` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.piecewise` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 87 | `prop:restriction-and-gluing-of-measure-preserving-maps` | Tau Ceti |  |
@@ -21473,6 +21495,8 @@ group.
 | `MeasureTheory.MeasurePreserving.withDensity_comp` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/WithDensity.lean`, line 426 | `thm:density-of-an-invariant-measure` | Tau Ceti |  |
 | `MeasureTheory.MemLp.ae_convolutionExistsAt` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 444 | `prop:young-convolution` | Tau Ceti |  |
 | `MeasureTheory.MemLp.memLp_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 436 | `prop:young-convolution` | Tau Ceti |  |
+| `MeasureTheory.Submartingale.eLpNorm_iSup_ofReal_le` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/MaximalInequality/Lp.lean`, line 450 | `thm:lp-inequality-continuous-time` | Tau Ceti |  |
+| `MeasureTheory.Submartingale.rpow_mul_measure_le_iSup_le_setIntegral_posPart` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/MaximalInequality/Lp.lean`, line 174 | `thm:maximal-inequalities-continuous-time` | Tau Ceti |  |
 | `MeasureTheory.VectorMeasure.regularSubmodule.dualEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Dual.lean`, line 241 | `thm:riesz-representation` | Tau Ceti |  |
 | `MeasureTheory.VectorMeasure.regularSubmodule.norm_def` | Tau Ceti | theorem | `TauCeti/MeasureTheory/VectorMeasure/RegularSubmodule.lean`, line 162 | `thm:riesz-representation` | Tau Ceti |  |
 | `MeasureTheory.analyticSet_setOf_orbitRel` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Analytic.lean`, line 225 | `prop:orbit-er-analytic` | Tau Ceti |  |
@@ -21480,6 +21504,8 @@ group.
 | `MeasureTheory.covolume_eq_card_mul_covolume` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/FundamentalDomain.lean`, line 449 | `thm:kleinian-covolume-index` | Tau Ceti |  |
 | `MeasureTheory.covolume_eq_index_mul_covolume` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/FundamentalDomain.lean`, line 472 | `prop:covolume-of-subgroup-action`, `thm:kleinian-covolume-index` | Tau Ceti |  |
 | `MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 404 | `prop:young-convolution` | Tau Ceti |  |
+| `MeasureTheory.tendsto_ae_condExp_iInf` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/Convergence.lean`, line 179 | `lem:reversed-submartingales` | Tau Ceti |  |
+| `MeasureTheory.tendsto_eLpNorm_condExp_iInf` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/Convergence.lean`, line 197 | `lem:reversed-submartingales` | Tau Ceti |  |
 | `MellinConvergent.ae_eq_of_mellin_eq_on_verticalLine` | Tau Ceti | theorem | `TauCeti/Analysis/MellinTransform/Uniqueness.lean`, line 35 | `thm:laplace-uniqueness` | Tau Ceti |  |
 | `Module.AEval'.nonempty_linearEquiv_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Polynomial/Module/AEval.lean`, line 88 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Module.Basis.exists_discr_eq_sq_sub_four_mul_of_isIntegral` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Discriminant/Stickelberger.lean`, line 56 | `thm:discriminant-modulo-four` | Tau Ceti |  |
@@ -21737,6 +21763,19 @@ group.
 | `PositiveLinearMap.toCompletelyPositiveMapOfCommDomain` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Commutative.lean`, line 256 | `ex:completely-positive` | Tau Ceti |  |
 | `PowerSeries.adicEval₂Hom` | Tau Ceti | def | `TauCeti/RingTheory/PowerSeries/Evaluation.lean`, line 355 | `prop:p-adic-integers-power-series` | Tau Ceti |  |
 | `PowerSeries.adicEval₂Hom_X` | Tau Ceti | theorem | `TauCeti/RingTheory/PowerSeries/Evaluation.lean`, line 382 | `prop:p-adic-integers-power-series` | Tau Ceti |  |
+| `ProbabilityTheory.HasIndepIncrements.add_and_hasLaw_sub_poissonMeasure_smul_nnvolume` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/CountingPath.lean`, line 143 | `thm:superposition-of-poisson-processes` | Tau Ceti |  |
+| `ProbabilityTheory.HasIndepIncrements.ae_tendsto_div_of_hasLaw_poissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/StrongLaw.lean`, line 92 | `thm:limit-theorems-for-poisson-processes` | Tau Ceti |  |
+| `ProbabilityTheory.HasIndepIncrements.exists_bernoulli_thinning_of_hasLaw_poissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/CountingPath.lean`, line 175 | `thm:thinning-of-poisson-processes` | Tau Ceti |  |
+| `ProbabilityTheory.HasIndepIncrements.hasLaw_sub_poissonMeasure_iff_stationary_small_time` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Microscopic.lean`, line 80 | `thm:counting-processes-with-stationary-independent-increments` | Tau Ceti |  |
+| `ProbabilityTheory.HasIndepIncrements.measure_inter_stoppedValue_sub_preimage_eq_mul_of_hasLaw_poissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Stopping.lean`, line 40 | `thm:strong-markov-property-of-poisson-processes` | Tau Ceti |  |
+| `ProbabilityTheory.IndepFun.hasLaw_add_compoundPoissonMeasure_cond` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean`, line 100 | `prop:sums-of-compound-poisson-processes` | Tau Ceti |  |
+| `ProbabilityTheory.IsBrownianReal.ae_hittingAfter_compl_Ioo_ne_top` | Tau Ceti | theorem | `TauCeti/Probability/BrownianMotion/IntervalExit.lean`, line 49 | `ex:exit-of-brownian-motion-from-an-interval` | Tau Ceti |  |
+| `ProbabilityTheory.IsBrownianReal.integral_hittingAfter_compl_Ioo` | Tau Ceti | theorem | `TauCeti/Probability/BrownianMotion/IntervalExit.lean`, line 351 | `ex:exit-of-brownian-motion-from-an-interval` | Tau Ceti |  |
+| `ProbabilityTheory.IsBrownianReal.measureReal_eval_hittingAfter_compl_Ioo_eq_left` | Tau Ceti | theorem | `TauCeti/Probability/BrownianMotion/IntervalExit.lean`, line 292 | `ex:exit-of-brownian-motion-from-an-interval` | Tau Ceti |  |
+| `ProbabilityTheory.IsBrownianReal.measureReal_eval_hittingAfter_compl_Ioo_eq_right` | Tau Ceti | theorem | `TauCeti/Probability/BrownianMotion/IntervalExit.lean`, line 249 | `ex:exit-of-brownian-motion-from-an-interval` | Tau Ceti |  |
+| `ProbabilityTheory.Kernel.Invariant.markovChainLaw_map_eval_of_stationary` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Stationary.lean`, line 41 | `prop:invariant-distributions-and-stationary-processes` | Tau Ceti |  |
+| `ProbabilityTheory.Kernel.markovChainKernel` | Tau Ceti | def | `TauCeti/Probability/Process/MarkovChain.lean`, line 189 | `thm:canonical-markov-processes` | Tau Ceti |  |
+| `ProbabilityTheory.iIndepFun.hasLaw_sum_range_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/RandomSum.lean`, line 53 | `def:compound-poisson-process`, `thm:increments-of-compound-poisson-processes` | Tau Ceti |  |
 | `Projectivization.affineChart` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 152 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
 | `Projectivization.affineChart_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 185 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
 | `Projectivization.affineChart_source` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 175 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
@@ -23664,6 +23703,55 @@ group.
 | `TauCeti.PrimitiveSpectrum.hull` | Tau Ceti | def | `TauCeti/RingTheory/Spectrum/Primitive/Basic.lean`, line 69 | `def:primitive-ideal-space` | Tau Ceti |  |
 | `TauCeti.PrimitiveSpectrum.isClosed_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/Spectrum/Primitive/Basic.lean`, line 166 | `thm:jacobson-topology` | Tau Ceti |  |
 | `TauCeti.PrimitiveSpectrum.kernel` | Tau Ceti | def | `TauCeti/RingTheory/Spectrum/Primitive/Basic.lean`, line 78 | `def:primitive-ideal-space` | Tau Ceti |  |
+| `TauCeti.Probability.IsFilteredPoissonProcess` | Tau Ceti | structure | `TauCeti/Probability/Process/Poisson/Filtered.lean`, line 84 | `def:poisson-process` | Tau Ceti |  |
+| `TauCeti.Probability.IsFilteredPoissonProcess.ae_isSimpleCountingPath_of_isRightContinuous` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Regularization.lean`, line 68 | `def:poisson-process` | Tau Ceti |  |
+| `TauCeti.Probability.IsFilteredPoissonProcess.exists_isSimpleCountingPath_version` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Regularization.lean`, line 335 | `thm:poisson-process-from-waiting-times` | Tau Ceti |  |
+| `TauCeti.Probability.IsFilteredPoissonProcess.hasLaw_untopA_hittingAfter_Ici_gammaMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/JumpTimes.lean`, line 143 | `thm:waiting-times-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.IsFilteredPoissonProcess.martingale_compensated` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Martingale.lean`, line 106 | `prop:martingales-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.IsFilteredPoissonProcess.martingale_compensated_sq_sub` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Martingale.lean`, line 148 | `prop:martingales-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.IsFilteredPoissonProcess.nullAugment` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Augmentation.lean`, line 110 | `thm:poisson-processes-and-compensated-martingales` | Tau Ceti |  |
+| `TauCeti.Probability.IsFilteredPoissonProcess.rightCont` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Augmentation.lean`, line 91 | `thm:poisson-processes-and-compensated-martingales` | Tau Ceti |  |
+| `TauCeti.Probability.IsMarkovChain` | Tau Ceti | structure | `TauCeti/Probability/MarkovChain/Filtered/Basic.lean`, line 49 | `def:markov-process` | Tau Ceti |  |
+| `TauCeti.Probability.IsMarkovChain.condExp_add` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Filtered/Basic.lean`, line 72 | `def:markov-process` | Tau Ceti |  |
+| `TauCeti.Probability.IsMarkovChain.condExp_processShift` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Filtered/Path.lean`, line 87 | `prop:extended-markov-property`, `thm:canonical-markov-processes` | Tau Ceti |  |
+| `TauCeti.Probability.IsMarkovChain.condExp_stoppedValue_processShift_of_bounded` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Filtered/StrongMarkov.lean`, line 169 | `prop:strong-markov-property-countable-times` | Tau Ceti |  |
+| `TauCeti.Probability.IsPoissonRandomMeasure` | Tau Ceti | def | `TauCeti/Probability/PointProcess/Poisson/Basic.lean`, line 48 | `def:poisson-random-measure` | Tau Ceti |  |
+| `TauCeti.Probability.IsPoissonRandomMeasure.compProd_optionalTupleMarking` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Marking.lean`, line 67 | `thm:images-of-poisson-random-measures` | Tau Ceti |  |
+| `TauCeti.Probability.IsPoissonRandomMeasure.exists_categorical_thinning_const` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Thinning.lean`, line 157 | `thm:thinning-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.IsPoissonRandomMeasure.iIndepFun_eval` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Basic.lean`, line 174 | `def:poisson-random-measure` | Tau Ceti |  |
+| `TauCeti.Probability.IsPoissonRandomMeasure.iIndepFun_restrict` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Independence.lean`, line 82 | `thm:images-of-poisson-random-measures` | Tau Ceti |  |
+| `TauCeti.Probability.IsPoissonRandomMeasure.laplaceFunctional_eq_expNeg` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Laplace.lean`, line 140 | `thm:integrals-with-respect-to-poisson-random-measures` | Tau Ceti |  |
+| `TauCeti.Probability.IsPoissonRandomMeasure.map` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Basic.lean`, line 244 | `thm:images-of-poisson-random-measures` | Tau Ceti |  |
+| `TauCeti.Probability.IsPoissonRandomMeasure.restrict` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Basic.lean`, line 259 | `thm:images-of-poisson-random-measures` | Tau Ceti |  |
+| `TauCeti.Probability.IsSimpleCountingPath` | Tau Ceti | structure | `TauCeti/Probability/Process/SimpleCountingPath.lean`, line 39 | `def:poisson-process` | Tau Ceti |  |
+| `TauCeti.Probability.additiveWalk_poissonMeasure_comp` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Poisson.lean`, line 41 | `ex:poisson-and-gaussian-transition-functions` | Tau Ceti |  |
+| `TauCeti.Probability.ae_count_le_add_one_of_hasLaw_sub_poissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Microscopic.lean`, line 108 | `thm:waiting-times-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.ae_count_le_add_one_of_small_time` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Simplicity.lean`, line 105 | `thm:counting-processes-with-stationary-independent-increments` | Tau Ceti |  |
+| `TauCeti.Probability.charFun_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 262 | `prop:compound-poisson-distributions`, `thm:increments-of-compound-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.charFun_compoundPoissonMeasure_cond` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean`, line 57 | `prop:compound-poisson-distributions` | Tau Ceti |  |
+| `TauCeti.Probability.compoundPoissonMeasure` | Tau Ceti | def | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 65 | `def:compound-poisson-process` | Tau Ceti |  |
+| `TauCeti.Probability.compoundPoissonMeasure_add_intensity` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean`, line 80 | `prop:compound-poisson-distributions` | Tau Ceti |  |
+| `TauCeti.Probability.compoundPoissonMeasure_conv_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 199 | `prop:compound-poisson-distributions` | Tau Ceti |  |
+| `TauCeti.Probability.compoundPoissonMeasure_eq_sum` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 80 | `def:compound-poisson-process` | Tau Ceti |  |
+| `TauCeti.Probability.count_increments_iff_iIndepFun_toReal_occurrenceGap` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Interarrival.lean`, line 340 | `thm:poisson-process-from-waiting-times`, `thm:waiting-times-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.countingPathMeasure_Iic` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/OccurrenceTime/CountingPath.lean`, line 125 | `thm:waiting-times-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.covariance_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean`, line 196 | `prop:martingales-of-compound-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.exists_isFilteredPoissonProcess` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Existence.lean`, line 78 | `thm:poisson-process-from-waiting-times` | Tau Ceti |  |
+| `TauCeti.Probability.finitePoissonLaw_eq_map_prod_infinitePi` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Finite.lean`, line 58 | `thm:existence-of-poisson-random-measures` | Tau Ceti |  |
+| `TauCeti.Probability.hasLaw_markovChainLaw_iff_isMarkovChain_naturalOfMeasurable` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Filtered/Basic.lean`, line 225 | `thm:existence-of-markov-processes`, `thm:finite-dimensional-distributions-of-markov-processes` | Tau Ceti |  |
+| `TauCeti.Probability.hasLaw_markovChainLaw_partialSums` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/RandomWalk.lean`, line 119 | `thm:independent-increments-and-markov-processes` | Tau Ceti |  |
+| `TauCeti.Probability.integral_id_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean`, line 116 | `prop:martingales-of-compound-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.isMarkovChain_iff_prefix_recursion` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Filtered/Basic.lean`, line 214 | `thm:finite-dimensional-distributions-of-markov-processes` | Tau Ceti |  |
+| `TauCeti.Probability.isMarkovChain_markovChainLaw` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Filtered/Basic.lean`, line 140 | `thm:existence-of-markov-processes` | Tau Ceti |  |
+| `TauCeti.Probability.isPoissonRandomMeasure_finitePoissonLaw` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Sampling/Counts.lean`, line 154 | `thm:existence-of-poisson-random-measures` | Tau Ceti |  |
+| `TauCeti.Probability.isPoissonRandomMeasure_iff` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Basic.lean`, line 58 | `def:poisson-random-measure` | Tau Ceti |  |
+| `TauCeti.Probability.isPoissonRandomMeasure_of_laplaceFunctional` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/LaplaceCharacterization.lean`, line 146 | `thm:integrals-with-respect-to-poisson-random-measures` | Tau Ceti |  |
+| `TauCeti.Probability.isPoissonRandomMeasure_sum` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Superposition/Countable.lean`, line 40 | `thm:existence-of-poisson-random-measures`, `thm:superposition-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.map_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 207 | `prop:sums-of-compound-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.measurable_countingPathMeasure` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/OccurrenceTime/CountingPath.lean`, line 107 | `thm:waiting-times-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.mgf_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Transforms.lean`, line 99 | `prop:martingales-of-compound-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.ruinProb` | Tau Ceti | def | `TauCeti/Probability/Ruin/Basic.lean`, line 119 | `ex:ruin-probability` | Tau Ceti |  |
+| `TauCeti.Probability.ruinProb_le_exp` | Tau Ceti | theorem | `TauCeti/Probability/Ruin/Lundberg.lean`, line 108 | `ex:ruin-probability` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure` | Tau Ceti | structure | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean`, line 98 | `def:projection-valued-measure` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.hasSum_proj_of_pairwise_disjoint` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean`, line 535 | `def:projection-valued-measure` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.proj_union` | Tau Ceti | lemma | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean`, line 257 | `def:projection-valued-measure` | Tau Ceti |  |
@@ -24446,6 +24534,7 @@ group.
 | `TauCeti.analyticOnNhd_iff_continuousOn_and_differentiableAt_update` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean`, line 334 | `thm:osgood-lemma` | Tau Ceti |  |
 | `TauCeti.analyticOnNhd_iff_differentiableOn_of_finiteDimensional` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean`, line 434 | `thm:osgood-lemma` | Tau Ceti |  |
 | `TauCeti.analyticSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 189 | `thm:borel-graph` | Tau Ceti |  |
+| `TauCeti.antitone_dyadicCeilTime` | Tau Ceti | theorem | `TauCeti/Probability/Process/StoppingApproximation.lean`, line 133 | `lem:dyadic-approximation-of-stopping-times` | Tau Ceti |  |
 | `TauCeti.apply_add_eq_zero_of_le_div_sub_rpow_mul_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/Stampacchia.lean`, line 99 | `lem:stampacchia-iteration` | Tau Ceti |  |
 | `TauCeti.apply_eq_zero_of_comp_swap_castSucc_succ_eq_neg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Alternating/Basic.lean`, line 109 | `prop:alternating-characterisations` | Tau Ceti |  |
 | `TauCeti.baire` | Tau Ceti | def | `TauCeti/MeasureTheory/Constructions/Baire/Basic.lean`, line 52 | `def:baire-functions`, `def:baire-sets` | Tau Ceti |  |
@@ -24594,6 +24683,7 @@ group.
 | `TauCeti.dixmierTrace_eq_of_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Basic.lean`, line 159 | `ex:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.dominates_of_kostkaNumber_ne_zero` | Tau Ceti | theorem | `TauCeti/Combinatorics/Young/Kostka.lean`, line 295 | `thm:kostka-dominance` | Tau Ceti |  |
 | `TauCeti.doubleGlueData` | Tau Ceti | def | `TauCeti/Topology/Category/TopCat/GlueData/Double.lean`, line 61 | `ex:smooth-manifolds` | Tau Ceti |  |
+| `TauCeti.dyadicCeilTime` | Tau Ceti | def | `TauCeti/Probability/Process/StoppingApproximation.lean`, line 54 | `lem:dyadic-approximation-of-stopping-times` | Tau Ceti |  |
 | `TauCeti.eLpNorm_normed_convolution_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 189 | `prop:bochner-mollification` | Tau Ceti |  |
 | `TauCeti.eZero` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 86 | `def:e0` | Tau Ceti |  |
 | `TauCeti.element_annihilator_flat_baseChange` | Tau Ceti | theorem | `TauCeti/RingTheory/Flat/Annihilator.lean`, line 79 | `prop:vanishing-of-pure-tensors` | Tau Ceti |  |
@@ -25370,6 +25460,7 @@ group.
 | `TauCeti.tendstoLocallyUniformlyOn_iSup_of_monotone` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Harnack/Convergence.lean`, line 65 | `thm:harnack-monotone` | Tau Ceti |  |
 | `TauCeti.tendsto_atTop_of_monotone_of_not_bddAbove` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Harnack/Convergence.lean`, line 113 | `thm:harnack-monotone` | Tau Ceti |  |
 | `TauCeti.tendsto_ballPoissonIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean`, line 324 | `thm:poisson-integral` | Tau Ceti |  |
+| `TauCeti.tendsto_dyadicCeilTime` | Tau Ceti | theorem | `TauCeti/Probability/Process/StoppingApproximation.lean`, line 147 | `lem:dyadic-approximation-of-stopping-times` | Tau Ceti |  |
 | `TauCeti.tendsto_eLpNorm_normed_convolution_sub` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 320 | `prop:bochner-mollification` | Tau Ceti |  |
 | `TauCeti.tendsto_halfSpacePoissonIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean`, line 340 | `thm:poisson-half-space` | Tau Ceti |  |
 | `TauCeti.tendsto_hyperbolicDist_div_norm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Density.lean`, line 150 | `prop:poincare-disc-formulas` | Tau Ceti |  |

@@ -109263,6 +109263,14 @@
    "start": 401,
    "kind": "lemma"
   },
+  "ProbabilityTheory.gaussianReal_conv_gaussianReal": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 642,
+   "end": 649,
+   "start": 640,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.gaussian_charFunDual_congr": {
    "file": "Mathlib/Probability/Distributions/Gaussian/CharFun.lean",
    "module": "Mathlib.Probability.Distributions.Gaussian.CharFun",

@@ -639,3 +639,12 @@ increments follow Billingsley (Section 23 of {cite}`Billingsley1995`) and Durret
 distribution of the jump times, shortens these proofs. Kallenberg obtains the exponential waiting times from the general theory of Markov
 processes with jumps (Theorem 13.6, pp. 281–282 of {cite}`Kallenberg2021`), and Last and Penrose treat Poisson processes on general spaces
 from the beginning {cite:p}`LastPenrose2018`.
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti, to files by the Tau Ceti contributors. The Poisson processes with respect to a
+filtration, their paths, their jump times, and their martingales are in the directory `TauCeti/Probability/Process/Poisson`. The waiting
+times, the superposition, and the thinning are treated for random measures, in the directory `TauCeti/Probability/PointProcess/Poisson`. A
+Poisson process there has real values, and nothing is required of its paths; the statements on waiting times are written for the random
+measure whose mass on $[0,t]$ is $N_t$. The distribution of the jump times for a given number of jumps, the processes with a general mean
+function, and the characterisation by the compensated process were not found there.
