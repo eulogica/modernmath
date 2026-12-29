@@ -459,6 +459,14 @@
    "start": 573,
    "kind": "theorem"
   },
+  "AddCircle.coe_fourierBasis": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 421,
+   "end": 422,
+   "start": 418,
+   "kind": "theorem"
+  },
   "AddCircle.compactSpace": {
    "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
    "module": "Mathlib.Topology.Instances.AddCircle.Real",
@@ -537,6 +545,124 @@
    "line": 199,
    "end": 205,
    "start": 199,
+   "kind": "theorem"
+  },
+  "AddCircle.fourier": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 124,
+   "end": 126,
+   "start": 122,
+   "kind": "def"
+  },
+  "AddCircle.fourierBasis": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 415,
+   "end": 416,
+   "start": 413,
+   "kind": "def"
+  },
+  "AddCircle.fourierBasis_repr": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 427,
+   "end": 434,
+   "start": 424,
+   "kind": "theorem"
+  },
+  "AddCircle.fourierCoeff": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 302,
+   "end": 303,
+   "start": 300,
+   "kind": "def",
+   "lists": [
+    [
+     "100",
+     "76",
+     "Fourier Series"
+    ]
+   ]
+  },
+  "AddCircle.fourierCoeffOn": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 357,
+   "end": 359,
+   "start": 355,
+   "kind": "def"
+  },
+  "AddCircle.fourierCoeff_add": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 324,
+   "end": 328,
+   "start": 324,
+   "kind": "theorem"
+  },
+  "AddCircle.fourierCoeff_const_smul": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 342,
+   "end": 345,
+   "start": 342,
+   "kind": "theorem"
+  },
+  "AddCircle.fourierCoeff_fourier": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 518,
+   "end": 525,
+   "start": 518,
+   "kind": "theorem"
+  },
+  "AddCircle.fourierCoeff_tsum_fourier_smul": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 658,
+   "end": 661,
+   "start": 658,
+   "kind": "theorem"
+  },
+  "AddCircle.hasSum_fourier_series_L2": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 437,
+   "end": 440,
+   "start": 436,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "76",
+     "Fourier Series"
+    ]
+   ]
+  },
+  "AddCircle.hasSum_fourier_series_apply_of_summable": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 508,
+   "end": 510,
+   "start": 506,
+   "kind": "theorem"
+  },
+  "AddCircle.hasSum_fourier_series_of_summable": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 498,
+   "end": 504,
+   "start": 496,
+   "kind": "theorem"
+  },
+  "AddCircle.hasSum_sq_fourierCoeff": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 444,
+   "end": 455,
+   "start": 442,
    "kind": "theorem"
   },
   "AddCircle.homeoIccQuot": {
@@ -707,6 +833,14 @@
    "start": 444,
    "kind": "def"
   },
+  "AddCircle.orthonormal_fourier": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 276,
+   "end": 287,
+   "start": 275,
+   "kind": "theorem"
+  },
   "AddCircle.pathConnectedSpace": {
    "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
    "module": "Mathlib.Topology.Instances.AddCircle.Real",
@@ -714,6 +848,22 @@
    "end": 33,
    "start": 32,
    "kind": "instance"
+  },
+  "AddCircle.span_fourierLp_closure_eq_top": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 265,
+   "end": 273,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "AddCircle.span_fourier_closure_eq_top": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 249,
+   "end": 252,
+   "start": 248,
+   "kind": "theorem"
   },
   "AddCircle.toCircle_add": {
    "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
@@ -31549,6 +31699,14 @@
    "start": 102,
    "kind": "theorem"
   },
+  "Complex.tendsto_tsum_powerSeries_nhdsWithin_lt": {
+   "file": "Mathlib/Analysis/Complex/AbelLimit.lean",
+   "module": "Mathlib.Analysis.Complex.AbelLimit",
+   "line": 248,
+   "end": 252,
+   "start": 248,
+   "kind": "theorem"
+  },
   "Complex.two_pi_I_inv_smul_circleIntegral_sub_inv_smul_of_differentiable_on_off_countable": {
    "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
    "module": "Mathlib.Analysis.Complex.CauchyIntegral",
@@ -44234,6 +44392,14 @@
    "line": 201,
    "end": 203,
    "start": 201,
+   "kind": "theorem"
+  },
+  "Filter.Tendsto.cesaro_smul": {
+   "file": "Mathlib/Analysis/Asymptotics/SpecificAsymptotics.lean",
+   "module": "Mathlib.Analysis.Asymptotics.SpecificAsymptotics",
+   "line": 176,
+   "end": 188,
+   "start": 175,
    "kind": "theorem"
   },
   "Filter.Tendsto.comp": {
@@ -58608,6 +58774,22 @@
    "end": 60,
    "start": 55,
    "kind": "class"
+  },
+  "HurwitzZeta.cosKernel": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaEven",
+   "line": 92,
+   "end": 94,
+   "start": 90,
+   "kind": "def"
+  },
+  "HurwitzZeta.cosKernel_neg": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaEven",
+   "line": 115,
+   "end": 117,
+   "start": 114,
+   "kind": "lemma"
   },
   "HurwitzZeta.evenKernel_functional_equation": {
    "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
@@ -83932,6 +84114,14 @@
    "start": 449,
    "kind": "theorem"
   },
+  "MeasureTheory.Integrable.ae_convolution_exists": {
+   "file": "Mathlib/Analysis/Convolution.lean",
+   "module": "Mathlib.Analysis.Convolution",
+   "line": 287,
+   "end": 291,
+   "start": 287,
+   "kind": "theorem"
+  },
   "MeasureTheory.Integrable.ae_eq_of_forall_setIntegral_eq": {
    "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
    "module": "Mathlib.MeasureTheory.Function.AEEqOfIntegral",
@@ -83978,6 +84168,14 @@
      "Fourier theorem"
     ]
    ]
+  },
+  "MeasureTheory.Integrable.integrable_convolution": {
+   "file": "Mathlib/Analysis/Convolution.lean",
+   "module": "Mathlib.Analysis.Convolution",
+   "line": 526,
+   "end": 528,
+   "start": 526,
+   "kind": "theorem"
   },
   "MeasureTheory.Integrable.integral_prod_left": {
    "file": "Mathlib/MeasureTheory/Integral/Prod.lean",
@@ -89822,6 +90020,14 @@
    "end": 101,
    "start": 75,
    "kind": "lemma"
+  },
+  "MeasureTheory.convolution_flip": {
+   "file": "Mathlib/Analysis/Convolution.lean",
+   "module": "Mathlib.Analysis.Convolution",
+   "line": 684,
+   "end": 688,
+   "start": 683,
+   "kind": "theorem"
   },
   "MeasureTheory.covolume": {
    "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
@@ -107343,6 +107549,14 @@
    "start": 102,
    "kind": "theorem"
   },
+  "Orthonormal.sum_inner_products_le": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Orthonormal",
+   "line": 441,
+   "end": 457,
+   "start": 440,
+   "kind": "theorem"
+  },
   "Orthonormal.tmul": {
    "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
@@ -110478,6 +110692,38 @@
    "line": 283,
    "end": 293,
    "start": 283,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.integral_T_real_mul_self_measureT_of_ne_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Orthogonality.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Orthogonality",
+   "line": 143,
+   "end": 147,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.integral_eval_T_real_mul_eval_T_real_measureT_of_ne": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Orthogonality.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Orthogonality",
+   "line": 131,
+   "end": 136,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.integral_eval_T_real_mul_self_measureT_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Orthogonality.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Orthogonality",
+   "line": 138,
+   "end": 141,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.integral_measureT_eq_integral_cos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Orthogonality.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Orthogonality",
+   "line": 81,
+   "end": 94,
+   "start": 81,
    "kind": "theorem"
   },
   "Polynomial.Chebyshev.leadingCoeff_T": {
@@ -119569,6 +119815,29 @@
    "end": 277,
    "start": 259,
    "kind": "theorem"
+  },
+  "Real.tendsto_integral_exp_smul_cocompact": {
+   "file": "Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean",
+   "module": "Mathlib.Analysis.Fourier.RiemannLebesgueLemma",
+   "line": 207,
+   "end": 210,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "Real.tendsto_sum_pi_div_four": {
+   "file": "Mathlib/Analysis/Real/Pi/Leibniz.lean",
+   "module": "Mathlib.Analysis.Real.Pi.Leibniz",
+   "line": 27,
+   "end": 63,
+   "start": 25,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "26",
+     "Leibniz’s Series for Pi"
+    ]
+   ]
   },
   "Real.tendsto_sum_range_one_div_nat_succ_atTop": {
    "file": "Mathlib/Analysis/PSeries.lean",
@@ -151709,6 +151978,14 @@
     ]
    ]
   },
+  "cot_series_rep": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Cotangent.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Cotangent",
+   "line": 233,
+   "end": 239,
+   "start": 232,
+   "kind": "theorem"
+  },
   "countableInterFilter_residual": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -155706,6 +155983,22 @@
    "line": 576,
    "end": 580,
    "start": 574,
+   "kind": "theorem"
+  },
+  "hasSum_one_div_nat_pow_mul_cos": {
+   "file": "Mathlib/NumberTheory/ZetaValues.lean",
+   "module": "Mathlib.NumberTheory.ZetaValues",
+   "line": 358,
+   "end": 389,
+   "start": 358,
+   "kind": "theorem"
+  },
+  "hasSum_zeta_four": {
+   "file": "Mathlib/NumberTheory/ZetaValues.lean",
+   "module": "Mathlib.NumberTheory.ZetaValues",
+   "line": 458,
+   "end": 463,
+   "start": 458,
    "kind": "theorem"
   },
   "hasSum_zeta_two": {

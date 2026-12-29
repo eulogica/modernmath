@@ -1582,3 +1582,49 @@ ex:heat-equation-interval:
       0, is multiplied by exp(-λₖt). The coefficients of the function 1, the
       other claims of item (2), and items (1) and (3) were not found.
     checked: 2026-12-29
+
+def:periodic-heat-kernel:
+  - decl: [HurwitzZeta.cosKernel, HurwitzZeta.hasSum_int_cosKernel]
+    match: definition
+    note: >-
+      The number G_t(x) is the value of cosKernel at the class of x/(2π) and at
+      t/π.
+    checked: 2026-12-29
+
+thm:periodic-heat-kernel:
+  - decl: [HurwitzZeta.hasSum_int_evenKernel, HurwitzZeta.evenKernel_functional_equation, HurwitzZeta.cosKernel_neg]
+    match: partial
+    note: >-
+      Item (2), where the sum of the translates is √(π/t) times evenKernel at
+      x/(2π) and π/t, and the symmetry in item (3). The heat equation, the
+      other claims of item (3), and items (4) and (5) are not stated.
+    checked: 2026-12-29
+
+thm:heat-equation-circle:
+  - decl: [TauCeti.contDiff_heatKernel_convolution, TauCeti.hasDerivAt_heatKernel_convolution, TauCeti.tendstoUniformly_heatKernel_convolution]
+    source: tauceti
+    match: partial
+    note: >-
+      For bounded f, the last expression for u is infinitely differentiable in
+      x and satisfies the heat equation. For continuous f, the uniform
+      convergence in item (2). These are statements on the heat kernel of the
+      line, and f need not be periodic.
+    checked: 2026-12-29
+  - decl: [TauCeti.UnitAddTorus.heatSemigroup, TauCeti.UnitAddTorus.heatSemigroup_apply]
+    source: tauceti
+    match: related
+    note: >-
+      The multiplication of the Fourier coefficients on a torus of arbitrary
+      dimension by exp(-4π²t|n|²), as an operator on families of coefficients.
+    checked: 2026-12-29
+
+thm:heat-equation-interval-reflection:
+  - decl: [TauCeti.PDE.inner_sineHilbertBasis_eq_exp_mul_of_hasWeakLineDerivOn_gelfandDual]
+    source: tauceti
+    match: related
+    note: >-
+      For weak solutions on an interval (a, b) with the boundary values 0 and
+      square integrable initial values, the coefficients for the sine functions
+      are multiplied by exp(-λₖt), as in the series in item (1). Classical
+      solutions and the reflection were not found.
+    checked: 2026-12-29

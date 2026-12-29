@@ -218,7 +218,9 @@
       values or the normal derivatives on the boundary are given too. There the solution is a
       series of
       [eigenfunctions of the Laplacian](35-partial-differential-equations/15-eigenvalues-of-the-laplacian),
-      and for the boundary values zero it decays exponentially.
+      and for the boundary values zero it decays exponentially. On the
+      [circle and on an interval](35-partial-differential-equations/19-heat-equation-fourier-series)
+      this series is a [Fourier series](42-harmonic-analysis/02-fourier-series).
     - >-
       [Maximum principles for parabolic equations](35-partial-differential-equations/17-parabolic-maximum-principle)
       are treated in the sub-area [35Bxx](35Bxx). In functional analysis the heat equation is an
@@ -236,6 +238,9 @@
         - entry: 35-partial-differential-equations/18-heat-equation-on-bounded-domains
           text: The heat equation on bounded domains
           about: Weak solutions, eigenfunctions, and decay.
+        - entry: 35-partial-differential-equations/19-heat-equation-fourier-series
+          text: The heat equation on an interval and on the circle
+          about: Fourier series, the heat kernel of the circle, and reflection.
 35Lxx:
   title: Hyperbolic equations and hyperbolic systems
   topics: wave equation, hyperbolic systems, and conservation laws

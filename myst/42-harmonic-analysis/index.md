@@ -1,5 +1,5 @@
 ---
-description: "Harmonic analysis on Euclidean spaces: the Stockwell transform, a time-frequency transform on the real line, with its Plancherel and inversion formulas."
+description: "Harmonic analysis on Euclidean spaces: Fourier series, their pointwise convergence and their summability, the Stockwell transform, and the general theory of orthogonal polynomials."
 ---
 
 (sec-about-harmonic-analysis)=
@@ -11,16 +11,18 @@ their primary codes. Each sub-area below links to its page in the
 [tree of ModernMath](https://modernmath.com/msc/42-XX/), with its subjects and the pages
 in it. Permanent tags assigned in this area begin with Z6.
 
-* [42Axx Harmonic analysis in one variable](https://modernmath.com/msc/42Axx/): the
-  Stockwell transform.
+* [42Axx Harmonic analysis in one variable](https://modernmath.com/msc/42Axx/): Fourier
+  series, their convergence at a point and their summability, and the Stockwell
+  transform.
 * [42Bxx Harmonic analysis in several variables](https://modernmath.com/msc/42Bxx/):
   Fourier series and transforms, multipliers, singular integrals, maximal functions,
   Hardy spaces, and relations with partial differential equations.
 * [42Cxx Nontrigonometric harmonic analysis](https://modernmath.com/msc/42Cxx/):
-  orthogonal functions and polynomials, frames, completeness, and wavelets.
+  the orthogonal polynomials of a measure on the real line.
 
-**Conventions.** Functions are complex-valued, and the Fourier transform of an integrable
-function $f$ on $\mathbb{R}^n$ is
+**Conventions.** Functions are complex-valued. The Fourier coefficients of a function $f$
+with the period $2\pi$ are $\hat f(n)=\frac1{2\pi}\int_{-\pi}^\pi f(t)\,e^{-int}\,dt$
+({prf:ref}`def-fourier-series`), and the Fourier transform of an integrable function $f$ on $\mathbb{R}^n$ is
 $\hat f(\eta)=(2\pi)^{-n/2}\int_{\mathbb{R}^n}e^{-ix\cdot\eta}f(x)\,dx$
 ({prf:ref}`def-fourier-transform-l1`).
 

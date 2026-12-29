@@ -38,8 +38,8 @@ in it. Permanent tags assigned in this area begin with Z3.
   boundary regularity of weak solutions, the Fredholm alternative, and the Dirichlet
   problem in Hölder spaces.
 * [35Kxx Parabolic equations and parabolic systems](https://modernmath.com/msc/35Kxx/):
-  the heat equation on the whole space and on bounded sets, with the heat kernel, smoothing,
-  and the behaviour for large times.
+  the heat equation on the whole space, on bounded sets, on the circle, and on an interval,
+  with the heat kernel, smoothing, and the behaviour for large times.
 * [35Lxx Hyperbolic equations and hyperbolic systems](https://modernmath.com/msc/35Lxx/):
   the wave equation, initial and boundary value problems, conservation laws, shocks, and
   nonlinear hyperbolic equations.

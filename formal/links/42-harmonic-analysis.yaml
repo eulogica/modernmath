@@ -1,0 +1,389 @@
+# Formalisations of statements of the area Harmonic analysis on Euclidean spaces (42-XX)
+# (see formal/README.md).
+
+# 02-fourier-series
+def:fourier-series:
+  - decl: [AddCircle.fourier, AddCircle.fourierCoeff, AddCircle.fourierCoeffOn]
+    match: partial
+    note: >-
+      The functions e_n and the Fourier coefficients, for an arbitrary period
+      and with the normalised measure. Trigonometric polynomials appear as the
+      linear span of the functions e_n. The partial sums and the real form have
+      no name there.
+    checked: 2026-12-29
+
+prop:convolution-periodic-functions:
+  - decl: [MeasureTheory.Integrable.ae_convolution_exists, MeasureTheory.Integrable.integrable_convolution, MeasureTheory.convolution_flip]
+    match: partial
+    note: >-
+      Item (1) without the inequality of the norms, for integrable functions on
+      a group with an invariant measure. The formula for the coefficients of f
+      * g was not found.
+    checked: 2026-12-29
+  - decl: [TauCeti.integral_fourier_smul_sub_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The second formula in item (2) for p = e_m.
+    checked: 2026-12-29
+
+prop:rules-for-fourier-coefficients:
+  - decl: [AddCircle.fourierCoeff_add, AddCircle.fourierCoeff_const_smul, AddCircle.fourierCoeff_fourier]
+    match: partial
+    note: >-
+      The linearity in item (1), and the coefficients of the functions e_n.
+    checked: 2026-12-29
+  - decl: [TauCeti.eNorm_fourierCoeff_le_eLpNorm_one, TauCeti.fourierCoeff_sum_fourier_smul, TauCeti.fourierCoeff_comp_add_right, TauCeti.fourierCoeff_fourierLp_smul, TauCeti.fourierCoeff_star, TauCeti.fourierCoeff_comp_neg, TauCeti.fourierCoeffOn_ae_derivative_of_eq_endpoints]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality and the coefficients of a trigonometric polynomial in item
+      (1), items (2) and (3), and item (5). The second claim of item (2) is
+      stated for functions in a space L^p. The series of even and odd functions
+      in item (4) were not found.
+    checked: 2026-12-29
+
+prop:best-approximation-partial-sums:
+  - decl: [AddCircle.orthonormal_fourier, Orthonormal.sum_inner_products_le]
+    match: partial
+    note: >-
+      The functions e_n are orthonormal, and Bessel's inequality holds for
+      every finite set of members of an orthonormal family in an inner product
+      space. The first formula is not stated.
+    checked: 2026-12-29
+
+thm:density-trigonometric-polynomials:
+  - decl: [AddCircle.span_fourier_closure_eq_top, AddCircle.span_fourierLp_closure_eq_top]
+    match: same
+    note: >-
+      Items (1) and (2), for an arbitrary period.
+    checked: 2026-12-29
+
+thm:parseval-fourier-series:
+  - decl: [AddCircle.fourierBasis, AddCircle.coe_fourierBasis, AddCircle.fourierBasis_repr, AddCircle.hasSum_fourier_series_L2, AddCircle.hasSum_sq_fourierCoeff, HilbertBasis.hasSum_inner_mul_inner]
+    match: partial
+    note: >-
+      Item (1), the identities in item (2) in the complex form, the first one
+      for an arbitrary Hilbert basis, and item (3): the basis is given by an
+      isometric isomorphism of L² onto the space of the square summable
+      families, and the image of f is the family of its Fourier coefficients.
+      The real form in item (2) is not stated.
+    checked: 2026-12-29
+
+cor:sine-and-cosine-series:
+  - decl: [TauCeti.PDE.sineHilbertBasis, TauCeti.PDE.sineHilbertBasis_ae_eq, TauCeti.PDE.sineHilbertBasis_repr_apply, TauCeti.chebyshevCosineHilbertBasis, TauCeti.coeFn_chebyshevCosineHilbertBasis, TauCeti.chebyshevCosineHilbertBasis_repr_apply_interval]
+    source: tauceti
+    match: partial
+    note: >-
+      Both bases and the formulas for the coefficients. The sine functions are
+      treated on an arbitrary interval (a, b) with real scalars only, the
+      cosine functions on the interval (0, π] with real or complex scalars. The
+      series and the sums of squares are those of a Hilbert basis.
+    checked: 2026-12-29
+
+thm:uniqueness-fourier-coefficients:
+  - decl: [MeasureTheory.Integrable.ae_eq_zero_of_forall_fourierCoeff_eq_zero, MeasureTheory.Integrable.ae_eq_of_forall_fourierCoeff_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-29
+  - decl: [AddCircle.fourierCoeff_tsum_fourier_smul, AddCircle.hasSum_fourier_series_of_summable, AddCircle.hasSum_fourier_series_apply_of_summable]
+    match: partial
+    note: >-
+      The coefficients of the sum in item (2), and item (3) for continuous
+      functions, where the series converges in the space of the continuous
+      functions. The first claim of item (3) for integrable functions is not
+      stated.
+    checked: 2026-12-29
+
+thm:riemann-lebesgue-lemma:
+  - decl: [Real.tendsto_integral_exp_smul_cocompact]
+    match: partial
+    note: >-
+      Item (1) for J = ℝ and the exponential function. A function on J can be
+      extended by 0.
+    checked: 2026-12-29
+  - decl: [TauCeti.tendsto_intervalIntegral_exp_mul_I_smul_cocompact, TauCeti.tendsto_fourierCoeff_cofinite]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for bounded intervals and the exponential function, and item
+      (3). The uniform convergence in item (2) was not found.
+    checked: 2026-12-29
+
+prop:decay-of-fourier-coefficients:
+  - decl: [TauCeti.exists_abs_pow_mul_norm_fourierCoeff_le, TauCeti.fourierCoeffOn_iteratedDeriv, TauCeti.hasSum_sq_frequency_mul_sq_fourierCoeffOn]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts of item (2): the numbers n^k times the n-th coefficient are bounded
+      for functions of class C^k, the coefficients of the derivatives, and the
+      last formula for k = 1. Items (1), (3), (4), and (5) were not found.
+    checked: 2026-12-29
+
+thm:absolutely-convergent-fourier-series:
+  - decl: [TauCeti.summable_fourierCoeff_of_contDiff, TauCeti.CircleSobolev.summable_norm_coeff]
+    source: tauceti
+    match: related
+    note: >-
+      The coefficients are summable for functions of class C², and for the
+      elements of a Sobolev space of order s > 1/2 that is defined by the
+      coefficients. The estimate of the error in item (1) and Bernstein's
+      theorem were not found.
+    checked: 2026-12-29
+
+ex:classical-fourier-series:
+  - decl: [hasSum_one_div_nat_pow_mul_cos, hasSum_zeta_two, hasSum_zeta_four]
+    match: partial
+    note: >-
+      The series in item (3), which is the case k = 1 of the first theorem
+      after a change of variables, and the first and the last of the three
+      sums. Items (1) and (2) are not stated as formulas for partial sums of
+      Fourier series.
+    checked: 2026-12-29
+
+thm:wirtinger-inequality:
+  - decl: [TauCeti.integral_norm_sub_average_sq_le, TauCeti.integral_norm_sub_average_sq_eq_iff, TauCeti.exists_mem_integral_norm_sub_sq_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1) on an interval [a, b] for functions with f(a)
+      = f(b) and values in a real inner product space of finite dimension. The
+      third one contains the inequality in item (2) for functions with f(0) =
+      f(ℓ) = 0 that are differentiable on (0, ℓ). The cases of equality in item
+      (2) were not found.
+    checked: 2026-12-29
+
+# 03-pointwise-convergence-fourier-series
+lem:sine-integral:
+  - decl: [Real.sineIntegral, Real.sineIntegral_eq_integral_sin_div, Real.odd_sineIntegral, Real.continuous_sineIntegral, Real.tendsto_sineIntegral_mul_atTop, Real.sineIntegral_nonneg, Real.sineIntegral_le_sineIntegral_pi]
+    source: tauceti
+    match: partial
+    note: >-
+      The function, that it is odd and continuous, the limit, and the
+      inequalities 0 ≤ Si(x) ≤ Si(π). The Lipschitz condition, the series for
+      Si(π), and the claim on equality are not stated.
+    checked: 2026-12-29
+
+thm:dini-criterion:
+  - decl: [MeasureTheory.Integrable.tendsto_intervalIntegral_fourierInv_fourier]
+    source: tauceti
+    match: related
+    note: >-
+      Dini's criterion for the Fourier transform on the line: the symmetric
+      partial integrals of the inversion formula converge to f(x), if (f(x-u) -
+      f(x))/u is integrable near 0. The criterion for Fourier series was not
+      found.
+    checked: 2026-12-29
+
+thm:divergence-fourier-series:
+  - decl: [TauCeti.exists_continuousOn_closedBall_hasSum_unbounded_sum_range]
+    source: tauceti
+    match: related
+    note: >-
+      There is a function that is continuous on the closed unit disc and
+      holomorphic inside, and whose power series has unbounded partial sums at
+      the point 1. Its values on the unit circle are a continuous periodic
+      function with unbounded partial sums at the point 0, but this is not
+      stated. The statements on meagre sets were not found.
+    checked: 2026-12-29
+
+prop:partial-sums-sawtooth:
+  - decl: [TauCeti.abs_sum_Icc_sin_div_le]
+    source: tauceti
+    match: related
+    note: >-
+      The sums in item (2) have the bound 1 + 2π there, instead of π.
+    checked: 2026-12-29
+
+ex:special-sums-fourier-series:
+  - decl: [Real.tendsto_sum_Icc_sin_mul_div]
+    source: tauceti
+    match: partial
+    note: >-
+      The first series in item (1).
+    checked: 2026-12-29
+  - decl: [Real.tendsto_sum_pi_div_four, cot_series_rep]
+    match: partial
+    note: >-
+      Leibniz's series in item (1), and the series for the cotangent in item
+      (2). The other series were not found.
+    checked: 2026-12-29
+
+# 04-summability-fourier-series
+thm:cesaro-abel-regularity:
+  - decl: [Filter.Tendsto.cesaro_smul, Complex.tendsto_tsum_powerSeries_nhdsWithin_lt]
+    match: partial
+    note: >-
+      Item (1) for sequences in a real normed space, and item (3). Item (2) and
+      the uniform convergence were not found.
+    checked: 2026-12-29
+
+thm:hardy-landau-tauberian:
+  - decl: [TauCeti.tendsto_of_cesaro_of_norm_mul_le, TauCeti.tendsto_of_cesaro_of_mul_ge]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for series in a normed space, and item (2). The uniform
+      convergence in item (1) is not stated.
+    checked: 2026-12-29
+
+def:fejer-kernel:
+  - decl: [TauCeti.fejerKernel, TauCeti.sum_Icc_max_sub_abs_mul_fourier]
+    source: tauceti
+    match: partial
+    note: >-
+      The kernel, for an arbitrary period. It is defined as the square of the
+      absolute value of a sum, and the second declaration contains the formula
+      with the factors 1 - |n|/(N+1). The number N there is N + 1 here. The
+      Fejér means of a function are not defined.
+    checked: 2026-12-29
+
+prop:fejer-kernel:
+  - decl: [TauCeti.natCast_mul_fejerKernel_coe, TauCeti.fejerKernel_apply_zero, TauCeti.fejerKernel_nonneg, TauCeti.integral_fejerKernel, TauCeti.fejerKernel_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), and in item (2) that the kernel is nonnegative with the
+      integral 1, and an upper bound with |exp(it) - 1|² in the denominator,
+      which gives the bound with t² because of |sin(t/2)| ≥ |t|/π. Item (3) is
+      not stated.
+    checked: 2026-12-29
+
+prop:poisson-kernel-fourier-series:
+  - decl: [TauCeti.hasSum_poissonKernel, TauCeti.integral_poissonKernel_toCircle]
+    source: tauceti
+    match: partial
+    note: >-
+      In item (1), the series of the Poisson kernel, as the sum of the terms 2
+      Re(z^n), and its integral. Item (2) is not stated.
+    checked: 2026-12-29
+
+thm:abel-means-fourier-series:
+  - decl: [TauCeti.planarPoissonIntegral, TauCeti.harmonicOnNhd_planarPoissonIntegral, TauCeti.tendsto_planarPoissonIntegral]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), and in item (2) the continuity at the points of the circle, for
+      real-valued functions on a circle with an arbitrary centre and radius.
+      Items (3) and (4) were not found for the disc.
+    checked: 2026-12-29
+
+# 05-orthogonal-polynomials
+def:orthogonal-polynomials:
+  - decl: [TauCeti.OrthogonalPolynomials.IsOrthogonalityMeasure, TauCeti.OrthogonalPolynomials.IsOrthogonal, TauCeti.OrthogonalPolynomials.normSq, TauCeti.OrthogonalPolynomials.orthonormal]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the assumption on the measure. The polynomials
+      have real coefficients. The orthonormal polynomials with positive leading
+      coefficients are defined, but not orthonormal sequences in general.
+    checked: 2026-12-29
+
+thm:existence-orthogonal-polynomials:
+  - decl: [TauCeti.OrthogonalPolynomials.monic, TauCeti.OrthogonalPolynomials.isOrthogonal_monic, TauCeti.OrthogonalPolynomials.eq_monic_iff, TauCeti.OrthogonalPolynomials.isOrthogonal_iff, TauCeti.OrthogonalPolynomials.orthonormal_spec, TauCeti.OrthogonalPolynomials.IsOrthogonal.span_image_Iio, TauCeti.OrthogonalPolynomials.IsOrthogonal.pairing_eq_zero_of_natDegree_lt]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) without the uniqueness of the orthonormal sequence, item (2),
+      and item (3) for monic polynomials, all for polynomials with real
+      coefficients.
+    checked: 2026-12-29
+
+thm:three-term-recurrence:
+  - decl: [TauCeti.OrthogonalPolynomials.X_mul_eq_recurrence, TauCeti.OrthogonalPolynomials.recA, TauCeti.OrthogonalPolynomials.recB, TauCeti.OrthogonalPolynomials.recC, TauCeti.OrthogonalPolynomials.recA_mul_recC_pos, TauCeti.OrthogonalPolynomials.forall_normSq_eq_one_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The recurrence for an arbitrary sequence of orthogonal polynomials, which
+      contains both forms, and the signs of the coefficients. That the numbers
+      a_n are interior points of I was not found.
+    checked: 2026-12-29
+
+thm:christoffel-darboux:
+  - decl: [TauCeti.christoffelDarboux_of_recurrence]
+    source: tauceti
+    match: partial
+    note: >-
+      The first formula, for every sequence of functions on a commutative ring
+      that satisfies a recurrence of this form. The second formula is stated
+      only for the Legendre polynomials.
+    checked: 2026-12-29
+  - decl: [TauCeti.legP_christoffelDarboux_confluent]
+    source: tauceti
+    match: partial
+    note: >-
+      The second formula for the Legendre polynomials.
+    checked: 2026-12-29
+
+prop:jacobi-matrix-orthogonal-polynomials:
+  - decl: [TauCeti.jacobiMatrix, TauCeti.charpoly_jacobiMatrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The characteristic polynomial of a tridiagonal matrix satisfies the
+      recurrence with three terms. The orthogonal polynomials of a measure and
+      the eigenvectors are not mentioned.
+    checked: 2026-12-29
+
+thm:completeness-orthogonal-polynomials:
+  - decl: [TauCeti.orthogonal_span_range_bareNormalizedLp_eq_bot, TauCeti.hilbertBasisOfWeightedMeasure]
+    source: tauceti
+    match: partial
+    note: >-
+      The completeness for a measure of the form w dμ with the same condition
+      on the exponential moment, for real or complex scalars. The second
+      declaration is the Hilbert basis. The case of a bounded interval I is not
+      stated separately.
+    checked: 2026-12-29
+
+thm:legendre-polynomials:
+  - decl: [Polynomial.jacobi_zero_zero_eq_shiftedLegendre_comp, Polynomial.iterate_derivative_X_sq_sub_one_pow, Polynomial.integral_jacobi_mul_jacobi_jacobiMeasure, Polynomial.eval_one_jacobi, Polynomial.jacobi_comp_neg_X, Complex.legP_succ_succ, Polynomial.one_sub_X_sq_mul_derivative_derivative_jacobi]
+    source: tauceti
+    match: partial
+    note: >-
+      The Legendre polynomials are the Jacobi polynomials for α = β = 0. The
+      declarations contain the formula with the n-th derivative, item (1)
+      without the leading coefficient, and items (2) and (3). Item (4) was not
+      found.
+    checked: 2026-12-29
+
+thm:chebyshev-polynomials-orthogonal:
+  - decl: [Polynomial.Chebyshev.integral_eval_T_real_mul_eval_T_real_measureT_of_ne, Polynomial.Chebyshev.integral_eval_T_real_mul_self_measureT_zero, Polynomial.Chebyshev.integral_T_real_mul_self_measureT_of_ne_zero, Polynomial.Chebyshev.integral_measureT_eq_integral_cos]
+    match: partial
+    note: >-
+      The orthogonality and the integrals in item (1), and the substitution x =
+      cos θ, on which item (2) rests.
+    checked: 2026-12-29
+  - decl: [TauCeti.chebyshevTHilbertBasis, TauCeti.hasSum_chebyshevT_expansion]
+    source: tauceti
+    match: partial
+    note: >-
+      The convergence in the norm in item (2). The monic polynomials with the
+      numbers a_n and b_n, and the partial sums of the Fourier series, were not
+      found.
+    checked: 2026-12-29
+
+thm:hermite-polynomials:
+  - decl: [TauCeti.hermiteDilated, TauCeti.integral_hermiteDilated_mul_hermiteDilated_mul_gaussianWeight, Polynomial.hermite_aeval_neg, Polynomial.derivative_hermite_succ, Polynomial.hermite_add_two, TauCeti.hermiteHilbertBasis, TauCeti.coe_hermiteHilbertBasis]
+    source: tauceti
+    match: partial
+    note: >-
+      The polynomials there are those for the weight exp(-x²/2) with the
+      leading coefficient 1, denoted by He_n, and hermiteDilated is He_n(√2 x),
+      so that H_n(x) = 2^(n/2) He_n(√2 x). The declarations contain the
+      integrals and the parity in item (1), the first two formulas in item (2),
+      and item (3).
+    checked: 2026-12-29
+
+thm:laguerre-polynomials:
+  - decl: [Polynomial.laguerre, Polynomial.coeff_laguerre, Polynomial.laguerre_rodrigues, Polynomial.integral_laguerre_mul_laguerre_laguerreMeasure, Polynomial.laguerre_succ_succ, Polynomial.X_mul_derivative_derivative_laguerre, Polynomial.exists_hilbertBasis_laguerreFunction]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) to (3) and the formula for the coefficients, for the
+      generalised Laguerre polynomials with the weight x^α exp(-x), where α >
+      -1. Here α = 0. The formula with the n-th derivative is stated only for x
+      > 0.
+    checked: 2026-12-29

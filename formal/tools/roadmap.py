@@ -134,7 +134,7 @@ TOPIC = {
     "40Axx": "math.CA",
     "41Axx": "math.CA",
     "39Axx": "math.CA",
-    "42Axx": "math.CA",
+    "42Axx": "math.CA", "42Cxx": "math.CA",
     "43Axx": "math.FA",
     "44Axx": "math.CA",
     "46Axx": "math.FA", "46Bxx": "math.FA", "46Cxx": "math.FA", "46Exx": "math.FA",
