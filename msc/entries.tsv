@@ -226,6 +226,7 @@ stem	primary	secondary	note
 13-commutative-algebra/101-local-cohomology	13D45	13C15 18G15	power torsion, regular sequences (13C15), and Ext modules (18G15)
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
+13-commutative-algebra/13-unique-factorisation-domains	13F15	13A05	divisibility and greatest common divisors (13A05)
 13-commutative-algebra/12-modules-over-principal-ideal-domains	13F10	13C10 15A21 20K25	projective and free modules (13C10); canonical forms (15A21); direct sums of abelian groups (20K25)
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
 13-commutative-algebra/10-kaehler-differentials	13N05		derivations and the module of differentials
