@@ -388,9 +388,9 @@ Let $X$ be an affine variety.
    function $g/h$ on $D(h)$.
 1. Let $X$ be irreducible. There is an isomorphism from the field of fractions of the integral domain $k[X]$ to $k(X)$ that takes $g/h$ with $h\neq0$
    to the class of the function $g/h$ on $D(h)$. If the rings $k[X]_{\mathfrak{m}_x}$ and $\mathcal{O}_X(U)$ are regarded as subrings of $k(X)$, then
-$$
-  \mathcal{O}_X(U)=\bigcap_{x\in U}\mathcal{O}_{X,x}=\bigcap_{x\in U}k[X]_{\mathfrak{m}_x}
-$$
+   $$
+   \mathcal{O}_X(U)=\bigcap_{x\in U}\mathcal{O}_{X,x}=\bigcap_{x\in U}k[X]_{\mathfrak{m}_x}
+   $$
    for every nonempty open subset $U$ of $X$.
 1. If $\varphi\colon X\to Y$ is a dominant morphism of irreducible affine varieties, then $\varphi^*$ extends to a homomorphism of fields
    $k(Y)\to k(X)$.

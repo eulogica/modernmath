@@ -207,9 +207,9 @@ allowed.
 For $0\leq i\leq n$ let $U_i=D_+(T_i)$ be the open subset of $\mathbb{P}^n$ that consists of the points with $x_i\neq0$.
 
 1. The sets $U_0,\dots,U_n$ cover $\mathbb{P}^n$. The map
-$$
-  \varphi_i\colon\mathbb{A}^n\to U_i,\qquad(y_0,\dots,y_{i-1},y_{i+1},\dots,y_n)\mapsto[y_0,\dots,y_{i-1},1,y_{i+1},\dots,y_n],
-$$
+   $$
+   \varphi_i\colon\mathbb{A}^n\to U_i,\qquad(y_0,\dots,y_{i-1},y_{i+1},\dots,y_n)\mapsto[y_0,\dots,y_{i-1},1,y_{i+1},\dots,y_n],
+   $$
    is an isomorphism. Its inverse map takes $[x_0,\dots,x_n]$ to the point with the coordinates $x_j/x_i$ for $j\neq i$.
 1. Let $X$ be a closed subset of $\mathbb{P}^n$. Then $X\cap U_i$ is an affine open subset of $X$, and $\varphi_i^{-1}(X)$ is the set of the zeros
    of the polynomials $F(T_0,\dots,T_{i-1},1,T_{i+1},\dots,T_n)$ with homogeneous $F\in\mathcal{I}_+(X)$.
@@ -435,9 +435,9 @@ family gives the morphism on the whole of $X$ ({prf:ref}`prop-irreducible-conics
    $\mathbb{P}^m$ to the projective subspace $\mathbb{P}(\operatorname{im}f)$, which is a closed subset of $\mathbb{P}^n$. In particular the group
    $\operatorname{PGL}_{n+1}(k)$ acts on $\mathbb{P}^n$ by automorphisms.
 1. Let $L_0,\dots,L_m\in S$ be linearly independent linear forms, and let $E=\mathcal{V}_+(L_0,\dots,L_m)$. The map
-$$
-  \pi_E\colon\mathbb{P}^n\setminus E\to\mathbb{P}^m,\qquad x\mapsto[L_0(x),\dots,L_m(x)],
-$$
+   $$
+   \pi_E\colon\mathbb{P}^n\setminus E\to\mathbb{P}^m,\qquad x\mapsto[L_0(x),\dots,L_m(x)],
+   $$
    is a surjective morphism, the *projection* with the centre $E$. Its fibres are the sets $E'\setminus E$ for the projective subspaces $E'\supseteq E$ of
    dimension $n-m$.
 
@@ -507,9 +507,9 @@ the zeros of $g$ in $\mathbb{P}^1$ would give common zeros of $F_0$ and $F_1$ in
 :label: ex-projective-varieties
 
 1. Let $X=\{(t,t^2,t^3):t\in k\}\subseteq\mathbb{A}^3$. It is the closed subset given by $T_2=T_1^2$ and $T_3=T_1^3$. Its projective closure is
-$$
-  \overline X=X\cup\{[0,0,0,1]\}=\{[s^3,s^2t,st^2,t^3]:[s,t]\in\mathbb{P}^1\},
-$$
+   $$
+   \overline X=X\cup\{[0,0,0,1]\}=\{[s^3,s^2t,st^2,t^3]:[s,t]\in\mathbb{P}^1\},
+   $$
    the *twisted cubic*. The polynomials $T_2-T_1^2$ and $T_3-T_1^3$ generate $\mathcal{I}(X)$, but their homogenisations $T_0T_2-T_1^2$ and
    $T_0^2T_3-T_1^3$ both vanish on the line $T_0=T_1=0$, so they do not define $\overline X$.
 1. The set $\mathbb{P}^2\setminus\{p\}$ for a point $p$ is a quasi-projective variety. All its regular functions are constant, so it is not affine.
