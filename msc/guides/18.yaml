@@ -59,7 +59,8 @@
       increasing unions, and in the category of sets they commute with finite limits. Colimits over
       [sifted categories](18-category-theory/59-sifted-categories) commute with finite products.
       The [ind-objects](18-category-theory/61-ind-objects) of a category are formal filtered
-      colimits of its objects.
+      colimits of its objects. The [join](18-category-theory/76-joins-of-categories) of two
+      categories describes cones and slice categories by functors.
   start:
     - heading: The basic notions
       entries:
@@ -122,10 +123,10 @@
           about: The completion of a category under filtered colimits.
 18Bxx:
   title: Special categories
-  topics: groupoids, extensive and adhesive categories, and elementary toposes
+  topics: groupoids, extensive and adhesive categories, elementary toposes, and small categories
   description: >-
-    Special categories: groupoids and cores, distributive, extensive, and adhesive categories,
-    subobject classifiers, and elementary toposes.
+    Special categories: groupoids, distributive, extensive, and adhesive categories, subobject
+    classifiers, elementary toposes, and small categories.
   about:
     - >-
       A groupoid is a category in which every morphism is an isomorphism. It has
@@ -142,10 +143,40 @@
       [adhesive category](18-category-theory/42-adhesive-categories) pushouts along
       monomorphisms are.
     - >-
-      A [subobject classifier](18-category-theory/43-subobject-classifiers) plays the part that
-      the set of the two truth values plays for sets. It is one of the conditions in the
-      definition of an elementary topos. This sub-area is also for categories of relations and of
-      automata, and for ordered sets viewed as categories.
+      A [subobject classifier](18-category-theory/43-subobject-classifiers) plays the part that the
+      set of the two truth values plays for sets. It is one of the conditions in the definition of
+      an elementary topos. The [category of small
+      categories](18-category-theory/75-category-of-small-categories) has all small limits and
+      colimits, and functor categories are its exponentials. This sub-area is also for categories of
+      relations and of automata, and for ordered sets viewed as categories.
+  start:
+    - heading: Groupoids
+      entries:
+        - entry: 18-category-theory/38-subgroupoids-and-cores
+          text: Subgroupoids and cores
+          about: Kernels and quotients of groupoids, and the largest groupoid in a category.
+        - entry: 18-category-theory/39-free-groupoids
+          text: Free groupoids
+          about: Reduced paths in a quiver, and the free groupoid on a category.
+    - heading: Categories that resemble the category of sets
+      entries:
+        - entry: 18-category-theory/40-distributive-categories
+          text: Distributive categories
+          about: Products that distribute over coproducts.
+        - entry: 18-category-theory/41-extensive-categories
+          text: Extensive categories
+          about: Coproducts that are compatible with pullbacks.
+        - entry: 18-category-theory/42-adhesive-categories
+          text: Adhesive categories
+          about: Pushouts along monomorphisms, and unions of subobjects.
+        - entry: 18-category-theory/43-subobject-classifiers
+          text: Subobject classifiers
+          about: Objects of truth values, and elementary toposes.
+    - heading: Categories of categories
+      entries:
+        - entry: 18-category-theory/75-category-of-small-categories
+          text: The category of small categories
+          about: Its limits, colimits, and exponentials, and its relation to sets.
 18Cxx:
   title: Categories and theories
   topics: monads, presentable objects, and accessible categories
@@ -169,18 +200,28 @@
       and the categorical semantics of formal languages.
 18Dxx:
   title: Categorical structures
-  topics: exponentiable morphisms and locally Cartesian closed categories
+  topics: locally Cartesian closed, enriched, and fibred categories
   description: >-
-    Categorical structures: exponentiable morphisms, dependent products, and locally Cartesian
-    closed categories.
+    Categorical structures: exponentiable morphisms, locally Cartesian closed categories,
+    enriched categories, fibred categories, and the Grothendieck construction.
   about:
     - >-
       In a [locally Cartesian closed category](18-category-theory/44-locally-cartesian-closed-categories)
       there are objects of maps between families of objects, and the pullback along every
       morphism has a right adjoint, the dependent product.
     - >-
-      This sub-area is also for closed, enriched, fibred, and internal categories, actions of
-      monoidal categories, profunctors, and formal category theory.
+      In an [enriched category](18-category-theory/65-enriched-categories) the morphisms between
+      two objects form an object of a monoidal category, such as an abelian group or a distance.
+      The enriched functors between two such categories form an
+      [enriched functor category](18-category-theory/66-enriched-functor-categories), whose
+      objects of morphisms are ends.
+    - >-
+      A [fibred category](18-category-theory/67-fibred-categories) is a family of categories over
+      the objects of a base category that can be pulled back along the morphisms of the base. The
+      [Grothendieck construction](18-category-theory/68-grothendieck-construction) obtains it from
+      a pseudofunctor with values in categories, and every fibred category arises in this way.
+      This sub-area is also for closed and internal categories, actions of monoidal categories,
+      profunctors, and formal category theory.
 18Exx:
   title: Categorical algebra
   topics: abelian, exact, and regular categories, and localisation
@@ -358,11 +399,21 @@
       string diagrams, dagger categories, and operads with their generalizations.
 18Nxx:
   title: Higher categories and homotopical algebra
-  topics: model categories, quasicategories, and simplicial categories
+  topics: bicategories, model categories, quasicategories, and simplicial categories
   description: >-
-    Homotopical algebra and higher categories: model categories, Reedy categories,
-    quasicategories, 2-categories, and simplicial categories.
+    Homotopical algebra and higher categories: bicategories, 2-categories, model categories,
+    Reedy categories, quasicategories, and simplicial categories.
   about:
+    - >-
+      A [bicategory](18-category-theory/69-bicategories) has morphisms between its morphisms, and
+      the composition of its 1-morphisms is associative up to isomorphism. The
+      [coherence theorem](18-category-theory/71-coherence-for-bicategories) shows that these
+      isomorphisms can be omitted in calculations. The morphisms between bicategories are the
+      [pseudofunctors](18-category-theory/70-pseudofunctors). Notions of category theory, such as
+      [adjunctions](18-category-theory/72-adjunctions-in-bicategories) and
+      [Kan extensions](18-category-theory/73-kan-extensions-in-bicategories), make sense in every
+      bicategory, for example in those of
+      [spans and of profunctors](18-category-theory/74-spans-and-profunctors).
     - >-
       A [model category](18-category-theory/48-model-categories) is a category with three
       classes of morphisms, the weak equivalences, the cofibrations, and the fibrations. Its
@@ -377,10 +428,29 @@
       [2-category](18-category-theory/55-homotopy-2-category-of-quasicategories). Many of them
       are obtained from [simplicial categories](18-category-theory/54-simplicial-categories) by
       the [homotopy coherent nerve](18-category-theory/56-homotopy-coherent-nerve).
-    - >-
-      This sub-area is also for bicategories, weak \(n\)-categories, localizations, other
+      This sub-area is also for double categories, weak \(n\)-categories, localizations, other
       models of \((\infty,1)\)-categories, and \(\infty\)-operads.
   start:
+    - heading: Bicategories
+      entries:
+        - entry: 18-category-theory/69-bicategories
+          text: Bicategories
+          about: Associators and unitors, and monoidal categories as bicategories.
+        - entry: 18-category-theory/70-pseudofunctors
+          text: Pseudofunctors
+          about: Lax functors, transformations, modifications, and the Yoneda lemma.
+        - entry: 18-category-theory/71-coherence-for-bicategories
+          text: Coherence for bicategories
+          about: Why associators and unitors can be omitted.
+        - entry: 18-category-theory/72-adjunctions-in-bicategories
+          text: Adjunctions in bicategories
+          about: Adjoint equivalences, and the correspondence of mates.
+        - entry: 18-category-theory/73-kan-extensions-in-bicategories
+          text: Kan extensions in bicategories
+          about: Kan extensions and Kan lifts, and their relation to adjunctions.
+        - entry: 18-category-theory/74-spans-and-profunctors
+          text: Spans and profunctors
+          about: Two bicategories that generalise matrices.
     - heading: Model categories
       entries:
         - entry: 18-category-theory/48-model-categories
@@ -395,7 +465,7 @@
         - entry: 18-category-theory/51-reedy-categories
           text: Reedy categories
           about: Induction over the degrees of a diagram.
-    - heading: Quasicategories
+    - heading: Quasicategories and simplicial categories
       entries:
         - entry: 18-category-theory/52-quasicategories
           text: Quasicategories
@@ -406,8 +476,6 @@
         - entry: 18-category-theory/55-homotopy-2-category-of-quasicategories
           text: The homotopy 2-category of quasicategories
           about: 2-categories, and equivalences of quasicategories.
-    - heading: Simplicial categories
-      entries:
         - entry: 18-category-theory/54-simplicial-categories
           text: Simplicial categories
           about: Categories with homotopies of all dimensions between their morphisms.
