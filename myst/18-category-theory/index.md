@@ -24,10 +24,13 @@ keep it.
   core of a category, free groupoids, distributive, extensive, and adhesive categories,
   subobject classifiers, elementary toposes, and the category of small categories.
 * [18Cxx Categories and theories](https://modernmath.com/msc/18Cxx/): monads and their
-  algebras, presentable objects, and locally presentable and accessible categories.
+  algebras, presentable objects, locally presentable and accessible categories, algebras of
+  an endofunctor, and monoids, commutative monoids, group objects, and ring objects in a
+  category.
 * [18Dxx Categorical structures](https://modernmath.com/msc/18Dxx/): exponentiable
-  morphisms, locally Cartesian closed categories, enriched categories and their functor
-  categories, fibred categories, and the Grothendieck construction.
+  morphisms, locally Cartesian closed categories, closed monoidal categories, exponential
+  ideals, enriched categories and their functor categories, actions of monoidal categories,
+  fibred categories, and the Grothendieck construction.
 * [18Exx Categorical algebra](https://modernmath.com/msc/18Exx/): additive and abelian
   categories, short complexes and the snake lemma, exact and quasi-abelian categories, regular and Barr-exact categories, the
   left heart of abelian Polish groups, the exact completion of the category of Polish
@@ -42,7 +45,9 @@ keep it.
   complexes of morphisms, truncations, triangulated categories, derived categories,
   derived functors, Ext groups, tensor products of complexes, and spectral sequences.
 * [18Mxx Monoidal categories and operads](https://modernmath.com/msc/18Mxx/): monoidal
-  categories.
+  categories, their adjunctions and duals, braided, symmetric, and Cartesian monoidal
+  categories, the Drinfeld centre, additive monoidal categories, graded objects, Day
+  convolution, the monoidal category of morphisms, Hopf monoids, and Markov categories.
 * [18Nxx Higher categories and homotopical algebra](https://modernmath.com/msc/18Nxx/):
   2-categories, bicategories with their pseudofunctors, adjunctions, and coherence theorem,
   spans and profunctors, weak $n$-categories, model categories, their homotopy categories,

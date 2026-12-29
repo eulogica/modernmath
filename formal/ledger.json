@@ -19002,6 +19002,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.IsMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "class",
+  "line": 984,
+  "labels": [
+   "thm:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.adjToMonadIso",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monad/Adjunction.lean",
@@ -19172,6 +19185,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.laxMonoidalEquivOplaxMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "def",
+  "line": 1101,
+  "labels": [
+   "thm:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.leftAdjointOplaxMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "def",
+  "line": 1040,
+  "labels": [
+   "thm:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.leftAdjointUniq",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Adjunction/Unique.lean",
@@ -19219,6 +19258,58 @@
   "line": 40,
   "labels": [
    "cor:adjoints-abelian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.mapCommMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "def",
+  "line": 270,
+  "labels": [
+   "prop:functors-and-commutative-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.mapMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 1059,
+  "labels": [
+   "thm:monoidal-functors-preserve-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.map_ε_comp_counit_app_unit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "lemma",
+  "line": 1011,
+  "labels": [
+   "thm:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.map_μ_comp_counit_app_tensor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "lemma",
+  "line": 1015,
+  "labels": [
+   "thm:monoidal-adjunctions"
   ],
   "sha256": null,
   "group": 2,
@@ -19303,6 +19394,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.rightAdjointLaxMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "def",
+  "line": 929,
+  "labels": [
+   "thm:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.rightAdjointUniq",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Adjunction/Unique.lean",
@@ -19376,6 +19480,32 @@
   "line": 48,
   "labels": [
    "prop:monad-from-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.unit_app_tensor_comp_map_δ",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "lemma",
+  "line": 1005,
+  "labels": [
+   "thm:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.unit_app_unit_comp_map_η",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "lemma",
+  "line": 1001,
+  "labels": [
+   "thm:monoidal-adjunctions"
   ],
   "sha256": null,
   "group": 2,
@@ -20731,6 +20861,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Bimon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Bimon_.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:bimonoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bimon.compatibility",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Bimon_.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "thm:bimonoids-as-comonoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bimon.equivMonComon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Bimon_.lean",
+  "kind": "def",
+  "line": 231,
+  "labels": [
+   "thm:bimonoids-as-comonoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BimonObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Bimon_.lean",
+  "kind": "class",
+  "line": 48,
+  "labels": [
+   "def:bimonoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.BinaryCofan.isVanKampen_iff",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/VanKampen.lean",
@@ -20738,6 +20920,267 @@
   "line": 439,
   "labels": [
    "def:extensive-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BraidedCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "class",
+  "line": 48,
+  "labels": [
+   "def:braided-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BraidedCategory.exactPairing_swap",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Braided.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "prop:duals-in-braided-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BraidedCategory.hasLeftDualOfHasRightDual",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Braided.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "prop:duals-in-braided-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BraidedCategory.ofCartesianMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "def",
+  "line": 471,
+  "labels": [
+   "prop:cartesian-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BraidedCategory.ofFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "def",
+  "line": 208,
+  "labels": [
+   "prop:transport-of-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BraidedCategory.ofFullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "def",
+  "line": 252,
+  "labels": [
+   "prop:transport-of-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BraidedCategory.rigidCategoryOfLeftRigidCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Braided.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "prop:duals-in-braided-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BraidedCategory.rigidCategoryOfRightRigidCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Braided.lean",
+  "kind": "def",
+  "line": 113,
+  "labels": [
+   "prop:duals-in-braided-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.BraidedCategory.yang_baxter",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:braiding-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianCopyDiscard.instDeterministic",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CopyDiscardCategory/Cartesian.lean",
+  "kind": "instance",
+  "line": 55,
+  "labels": [
+   "cor:cartesian-markov-categories",
+   "thm:comonoids-in-cartesian-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianCopyDiscard.instIsCommComonObjOfCartesian",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CopyDiscardCategory/Cartesian.lean",
+  "kind": "instance",
+  "line": 47,
+  "labels": [
+   "thm:comonoids-in-cartesian-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianCopyDiscard.ofCartesianMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CopyDiscardCategory/Cartesian.lean",
+  "kind": "abbrev",
+  "line": 50,
+  "labels": [
+   "cor:cartesian-markov-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "class",
+  "line": 97,
+  "labels": [
+   "def:cartesian-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianMonoidalCategory.associator_hom_fst",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "lemma",
+  "line": 324,
+  "labels": [
+   "prop:cartesian-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianMonoidalCategory.associator_hom_snd_fst",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "lemma",
+  "line": 330,
+  "labels": [
+   "prop:cartesian-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianMonoidalCategory.associator_hom_snd_snd",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "lemma",
+  "line": 335,
+  "labels": [
+   "prop:cartesian-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianMonoidalCategory.braiding_hom_fst",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "theorem",
+  "line": 420,
+  "labels": [
+   "prop:cartesian-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianMonoidalCategory.braiding_hom_snd",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "prop:cartesian-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianMonoidalCategory.fullSubcategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "instance",
+  "line": 804,
+  "labels": [
+   "prop:constructions-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianMonoidalCategory.leftUnitor_hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "lemma",
+  "line": 367,
+  "labels": [
+   "prop:cartesian-monoidal-categories-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -20764,6 +21207,32 @@
   "line": 221,
   "labels": [
    "prop:cartesian-tensor-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianMonoidalCategory.rightUnitor_hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "lemma",
+  "line": 368,
+  "labels": [
+   "prop:cartesian-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CartesianMonoidalCategory.toSymmetricCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "instance",
+  "line": 466,
+  "labels": [
+   "prop:cartesian-monoidal-categories-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -20868,6 +21337,19 @@
   "line": 83,
   "labels": [
    "thm:small-categories-cartesian-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.isLimitProdCone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Cat.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "ex:cartesian-monoidal-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -20992,6 +21474,214 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Center",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:half-braiding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "structure",
+  "line": 81,
+  "labels": [
+   "def:half-braiding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.braidedCategoryCenter",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "instance",
+  "line": 362,
+  "labels": [
+   "thm:drinfeld-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.braiding",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "def",
+  "line": 353,
+  "labels": [
+   "thm:drinfeld-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:drinfeld-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "def",
+  "line": 325,
+  "labels": [
+   "thm:drinfeld-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.forget_μ",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "lemma",
+  "line": 340,
+  "labels": [
+   "thm:drinfeld-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.isIso_of_f_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "instance",
+  "line": 117,
+  "labels": [
+   "thm:drinfeld-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.ofBraided",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "def",
+  "line": 382,
+  "labels": [
+   "prop:braidings-and-the-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.ofBraidedObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "def",
+  "line": 374,
+  "labels": [
+   "prop:braidings-and-the-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.ofBraided_ε_f",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "lemma",
+  "line": 399,
+  "labels": [
+   "prop:braidings-and-the-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.ofBraided_μ_f",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "lemma",
+  "line": 404,
+  "labels": [
+   "prop:braidings-and-the-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.tensorObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "thm:drinfeld-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.tensorUnit_β",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "thm:drinfeld-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Center.tensor_β",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:drinfeld-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Closed",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:closed-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Codiscrete",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/CodiscreteCategory.lean",
@@ -21079,6 +21769,84 @@
   "line": 110,
   "labels": [
    "def:spectral-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CommComon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommComon_.lean",
+  "kind": "structure",
+  "line": 39,
+  "labels": [
+   "def:commutative-monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CommGrp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommGrp_.lean",
+  "kind": "structure",
+  "line": 29,
+  "labels": [
+   "def:group-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CommMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "structure",
+  "line": 29,
+  "labels": [
+   "def:commutative-monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CommMon.equivLaxBraidedFunctorPUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "def",
+  "line": 377,
+  "labels": [
+   "prop:functors-and-commutative-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CommRingObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Ring.lean",
+  "kind": "class",
+  "line": 118,
+  "labels": [
+   "def:ring-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CommRingObjCat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Ring.lean",
+  "kind": "structure",
+  "line": 198,
+  "labels": [
+   "def:ring-object"
   ],
   "sha256": null,
   "group": 2,
@@ -21319,6 +22087,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Comon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Comon_.lean",
+  "kind": "structure",
+  "line": 98,
+  "labels": [
+   "def:comonoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comon.Comon_EquivMon_OpOp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Comon_.lean",
+  "kind": "def",
+  "line": 316,
+  "labels": [
+   "def:comonoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comon.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Comon_.lean",
+  "kind": "def",
+  "line": 194,
+  "labels": [
+   "def:comonoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comon.monoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Comon_.lean",
+  "kind": "instance",
+  "line": 342,
+  "labels": [
+   "thm:tensor-product-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comon.tensorObj_comul",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Comon_.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "thm:tensor-product-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ComonObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Comon_.lean",
+  "kind": "class",
+  "line": 42,
+  "labels": [
+   "def:comonoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ComposableArrows.Exact",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ExactSequence.lean",
@@ -21392,6 +22238,58 @@
   "line": 91,
   "labels": [
    "prop:category-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Conv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Conv.lean",
+  "kind": "def",
+  "line": 30,
+  "labels": [
+   "prop:convolution-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Conv.mul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Conv.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:convolution-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Conv.one_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Conv.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "prop:convolution-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CopyDiscardCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CopyDiscardCategory/Basic.lean",
+  "kind": "class",
+  "line": 52,
+  "labels": [
+   "def:markov-category"
   ],
   "sha256": null,
   "group": 2,
@@ -21528,6 +22426,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Deterministic",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CopyDiscardCategory/Deterministic.lean",
+  "kind": "abbrev",
+  "line": 48,
+  "labels": [
+   "def:deterministic-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Deterministic.copy_natural",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CopyDiscardCategory/Deterministic.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "def:deterministic-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Deterministic.discard_natural",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CopyDiscardCategory/Deterministic.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "def:deterministic-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.DinatTrans",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/DinatTrans.lean",
@@ -21535,6 +22472,32 @@
   "line": 39,
   "labels": [
    "def:dinatural-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Discrete.monoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Discrete.lean",
+  "kind": "instance",
+  "line": 33,
+  "labels": [
+   "ex:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Discrete.monoidalFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Discrete.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "ex:monoidal-adjunctions"
   ],
   "sha256": null,
   "group": 2,
@@ -21613,6 +22576,383 @@
   "line": 27,
   "labels": [
    "prop:bicategories-and-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Adjunction.Algebra.toCoalgebraOf",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 450,
+  "labels": [
+   "thm:algebras-of-adjoint-endofunctors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Adjunction.Coalgebra.toAlgebraOf",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 461,
+  "labels": [
+   "thm:algebras-of-adjoint-endofunctors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Adjunction.algebraCoalgebraEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 491,
+  "labels": [
+   "thm:algebras-of-adjoint-endofunctors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "structure",
+  "line": 42,
+  "labels": [
+   "def:algebra-of-an-endofunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "structure",
+  "line": 68,
+  "labels": [
+   "def:algebra-of-an-endofunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.Initial.str_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:lambek-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.epi_of_epi",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.equivOfNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 198,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 134,
+  "labels": [
+   "def:algebra-of-an-endofunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.forget_faithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "instance",
+  "line": 145,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.forget_reflects_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "instance",
+  "line": 143,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.functorOfNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 159,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.functorOfNatTransComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 176,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.functorOfNatTransId",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 169,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.iso_of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Algebra.mono_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "structure",
+  "line": 236,
+  "labels": [
+   "def:algebra-of-an-endofunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "structure",
+  "line": 262,
+  "labels": [
+   "def:algebra-of-an-endofunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.Terminal.str_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "theorem",
+  "line": 426,
+  "labels": [
+   "thm:lambek-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.epi_of_epi",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.equivOfNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 395,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 328,
+  "labels": [
+   "def:algebra-of-an-endofunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.forget_faithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "instance",
+  "line": 341,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.forget_reflects_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "instance",
+  "line": 339,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.functorOfNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 355,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.functorOfNatTransComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 374,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.functorOfNatTransId",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "def",
+  "line": 367,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.iso_of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Endofunctor.Coalgebra.mono_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Endofunctor/Algebra.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "prop:algebras-of-an-endofunctor-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -22077,6 +23417,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Equivalence.IsMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "abbrev",
+  "line": 1148,
+  "labels": [
+   "prop:monoidal-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Equivalence.adjointify_η_ε",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Equivalence.lean",
@@ -22103,6 +23456,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Equivalence.inverseMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "def",
+  "line": 1136,
+  "labels": [
+   "prop:monoidal-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Equivalence.isEquivalence_functor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Equivalence.lean",
@@ -22110,6 +23476,32 @@
   "line": 595,
   "labels": [
    "thm:equivalence-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Equivalence.mapCommMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "def",
+  "line": 281,
+  "labels": [
+   "prop:functors-and-commutative-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Equivalence.mapMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 1071,
+  "labels": [
+   "thm:monoidal-functors-preserve-monoids"
   ],
   "sha256": null,
   "group": 2,
@@ -22196,6 +23588,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ExactPairing",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "class",
+  "line": 77,
+  "labels": [
+   "def:dual-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ExactPairing.ofFullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "prop:dual-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ExactPairing.tensor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "instance",
+  "line": 140,
+  "labels": [
+   "prop:dual-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ExponentiableMorphism",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/LocallyCartesianClosed/ExponentiableMorphism.lean",
@@ -22255,6 +23686,32 @@
   "line": 156,
   "labels": [
    "prop:exponentiable-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ExponentialIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Ideal.lean",
+  "kind": "class",
+  "line": 47,
+  "labels": [
+   "def:exponential-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ExponentialIdeal.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Ideal.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "def:exponential-ideal"
   ],
   "sha256": null,
   "group": 2,
@@ -22785,6 +24242,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.Braided",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "class",
+  "line": 526,
+  "labels": [
+   "def:braided-monoidal-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Braided.ofChosenFiniteProducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "def",
+  "line": 974,
+  "labels": [
+   "thm:functors-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.CoreMonoidal",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
@@ -22968,6 +24451,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.Faithful.mapMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "instance",
+  "line": 896,
+  "labels": [
+   "thm:monoidal-functors-preserve-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.Fiber",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/FiberedCategory/Fiber.lean",
@@ -23118,6 +24614,32 @@
   "line": 132,
   "labels": [
    "def:full-faithful"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.FullyFaithful.mapCommMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "def",
+  "line": 252,
+  "labels": [
+   "prop:functors-and-commutative-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.FullyFaithful.mapMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 968,
+  "labels": [
+   "thm:monoidal-functors-preserve-monoids"
   ],
   "sha256": null,
   "group": 2,
@@ -23605,6 +25127,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.LaxBraided",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "class",
+  "line": 381,
+  "labels": [
+   "def:braided-monoidal-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.LaxBraided.id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "instance",
+  "line": 389,
+  "labels": [
+   "prop:braided-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.LaxBraided.ofNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "def",
+  "line": 404,
+  "labels": [
+   "prop:braided-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.LaxLeftLinear",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/LinearFunctor.lean",
+  "kind": "class",
+  "line": 47,
+  "labels": [
+   "def:linear-functor-between-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.LaxMonoidal",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
@@ -23722,6 +25296,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.LeftLinear",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/LinearFunctor.lean",
+  "kind": "class",
+  "line": 155,
+  "labels": [
+   "def:linear-functor-between-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.Monoidal",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
@@ -23735,6 +25322,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.Monoidal.natTransIsMonoidal_of_transport",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean",
+  "kind": "lemma",
+  "line": 230,
+  "labels": [
+   "prop:monoidal-natural-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Monoidal.nonempty_monoidal_iff_preservesFiniteProducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "lemma",
+  "line": 959,
+  "labels": [
+   "thm:functors-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Monoidal.ofChosenFiniteProducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "def",
+  "line": 936,
+  "labels": [
+   "thm:functors-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.Monoidal.ofLaxMonoidal",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
@@ -23742,6 +25368,84 @@
   "line": 753,
   "labels": [
    "def:strong-monoidal-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Monoidal.transport",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "def",
+  "line": 1345,
+  "labels": [
+   "prop:monoidal-natural-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.OplaxLeftLinear",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/LinearFunctor.lean",
+  "kind": "class",
+  "line": 100,
+  "labels": [
+   "def:linear-functor-between-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.OplaxMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
+  "kind": "class",
+  "line": 250,
+  "labels": [
+   "def:oplax-monoidal-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.OplaxMonoidal.ofChosenFiniteProducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "def",
+  "line": 878,
+  "labels": [
+   "thm:functors-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.OplaxMonoidal.δ_of_cartesianMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "lemma",
+  "line": 861,
+  "labels": [
+   "thm:functors-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.OplaxMonoidal.η_of_cartesianMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "lemma",
+  "line": 838,
+  "labels": [
+   "thm:functors-of-cartesian-monoidal-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -23956,6 +25660,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.cartesianMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.lean",
+  "kind": "instance",
+  "line": 32,
+  "labels": [
+   "prop:constructions-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.category",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/Category.lean",
@@ -23963,6 +25680,19 @@
   "line": 56,
   "labels": [
    "def:functor-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.closedIhom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorCategory/Groupoid.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "thm:closed-functor-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -24133,6 +25863,19 @@
   "line": 206,
   "labels": [
    "thm:exact-functors-and-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.essImage_mapMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "lemma",
+  "line": 979,
+  "labels": [
+   "thm:monoidal-functors-preserve-monoids"
   ],
   "sha256": null,
   "group": 2,
@@ -24402,6 +26145,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.functorCategoryMonoidalClosed",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorCategory/Complete.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "thm:closed-functor-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.functorHom",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/FunctorHom.lean",
@@ -24568,6 +26324,19 @@
   "line": 875,
   "labels": [
    "thm:colimits-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isCommMonObj_obj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "instance",
+  "line": 159,
+  "labels": [
+   "prop:functors-and-commutative-monoids"
   ],
   "sha256": null,
   "group": 2,
@@ -24810,6 +26579,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.mapCommGrp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommGrp_.lean",
+  "kind": "def",
+  "line": 202,
+  "labels": [
+   "prop:group-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapCommMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "def",
+  "line": 171,
+  "labels": [
+   "prop:functors-and-commutative-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapCommMonCompIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "def",
+  "line": 211,
+  "labels": [
+   "prop:functors-and-commutative-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapCommMonFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "def",
+  "line": 219,
+  "labels": [
+   "prop:functors-and-commutative-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapCommMonIdIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "prop:functors-and-commutative-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapCommMonNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
+  "kind": "def",
+  "line": 231,
+  "labels": [
+   "prop:functors-and-commutative-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.mapDerivedCategory",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean",
@@ -24901,6 +26748,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.mapGrp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
+  "kind": "def",
+  "line": 598,
+  "labels": [
+   "prop:group-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.mapHomologicalComplex",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/Additive.lean",
@@ -24941,6 +26801,72 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.mapMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 861,
+  "labels": [
+   "prop:braided-functors-and-monoids",
+   "thm:monoidal-functors-preserve-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapMonCompIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 892,
+  "labels": [
+   "thm:monoidal-functors-preserve-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapMonFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 1042,
+  "labels": [
+   "thm:monoidal-functors-preserve-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapMonIdIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 885,
+  "labels": [
+   "thm:monoidal-functors-preserve-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapMonNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 903,
+  "labels": [
+   "thm:monoidal-functors-preserve-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.mapVertexGroup",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Groupoid/VertexGroup.lean",
@@ -24974,6 +26900,32 @@
   "line": 127,
   "labels": [
    "def:eventual-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.monObjObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "abbrev",
+  "line": 821,
+  "labels": [
+   "thm:monoidal-functors-preserve-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.monoidalClosed",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorCategory/Groupoid.lean",
+  "kind": "instance",
+  "line": 85,
+  "labels": [
+   "thm:closed-functor-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -25445,6 +27397,214 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.GradedObject",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:graded-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.HasMap",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject.lean",
+  "kind": "abbrev",
+  "line": 292,
+  "labels": [
+   "def:graded-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.Monoidal.associator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject/Monoidal.lean",
+  "kind": "def",
+  "line": 288,
+  "labels": [
+   "thm:tensor-product-of-graded-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.Monoidal.braiding",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject/Braiding.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "prop:braiding-of-graded-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.Monoidal.pentagon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject/Monoidal.lean",
+  "kind": "lemma",
+  "line": 457,
+  "labels": [
+   "thm:tensor-product-of-graded-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.Monoidal.tensorObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject/Monoidal.lean",
+  "kind": "abbrev",
+  "line": 58,
+  "labels": [
+   "thm:tensor-product-of-graded-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.braidedCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject/Braiding.lean",
+  "kind": "instance",
+  "line": 163,
+  "labels": [
+   "prop:braiding-of-graded-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.comap",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject.lean",
+  "kind": "abbrev",
+  "line": 158,
+  "labels": [
+   "def:graded-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.comapEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject.lean",
+  "kind": "def",
+  "line": 190,
+  "labels": [
+   "prop:change-of-grading"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.isColimitCofanMapObjComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject.lean",
+  "kind": "def",
+  "line": 453,
+  "labels": [
+   "prop:change-of-grading"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.mapObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject.lean",
+  "kind": "def",
+  "line": 305,
+  "labels": [
+   "def:graded-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.monoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject/Monoidal.lean",
+  "kind": "instance",
+  "line": 584,
+  "labels": [
+   "thm:tensor-product-of-graded-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.single",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject/Single.lean",
+  "kind": "def",
+  "line": 33,
+  "labels": [
+   "def:graded-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.singleCompEval",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject/Single.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "prop:change-of-grading"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.symmetricCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject/Braiding.lean",
+  "kind": "instance",
+  "line": 171,
+  "labels": [
+   "prop:braiding-of-graded-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GradedObject.total",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GradedObject.lean",
+  "kind": "def",
+  "line": 255,
+  "labels": [
+   "def:graded-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Grothendieck.functorFrom",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Grothendieck.lean",
@@ -25679,6 +27839,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Grp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
+  "kind": "structure",
+  "line": 81,
+  "labels": [
+   "def:group-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Grp.isZero_trivial",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
+  "kind": "lemma",
+  "line": 445,
+  "labels": [
+   "prop:group-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Grp.limitAux",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/GrpLimits.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "prop:group-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GrpObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "def:group-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GrpObj.conj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Grp.lean",
+  "kind": "def",
+  "line": 210,
+  "labels": [
+   "def:normal-subgroup-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GrpObj.conj_eq_snd_of_isCommMonObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Grp.lean",
+  "kind": "lemma",
+  "line": 321,
+  "labels": [
+   "prop:group-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GrpObj.inv_comp_inv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:group-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GrpObj.inv_hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:group-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GrpObj.ofInvertible",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
+  "kind": "def",
+  "line": 337,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GrpObj.one_inv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Grp.lean",
+  "kind": "lemma",
+  "line": 193,
+  "labels": [
+   "prop:group-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GrpObj.toMonObj_injective",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Grp.lean",
+  "kind": "lemma",
+  "line": 321,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Grpd.free",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
@@ -25699,6 +28002,32 @@
   "line": 303,
   "labels": [
    "thm:free-groupoid-on-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HalfBraiding",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+  "kind": "structure",
+  "line": 53,
+  "labels": [
+   "def:half-braiding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HasLeftDual",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "class",
+  "line": 242,
+  "labels": [
+   "def:dual-object"
   ],
   "sha256": null,
   "group": 2,
@@ -25751,6 +28080,19 @@
   "line": 63,
   "labels": [
    "def:extensive-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HasRightDual",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "class",
+  "line": 236,
+  "labels": [
+   "def:dual-object"
   ],
   "sha256": null,
   "group": 2,
@@ -25836,6 +28178,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Hom.commRing",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Ring.lean",
+  "kind": "abbrev",
+  "line": 121,
+  "labels": [
+   "prop:ring-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Hom.group",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Grp.lean",
+  "kind": "abbrev",
+  "line": 61,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Hom.monoid",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mon.lean",
+  "kind": "abbrev",
+  "line": 207,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Hom.mulAction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mod.lean",
+  "kind": "instance",
+  "line": 62,
+  "labels": [
+   "prop:actions-of-group-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Hom.ring",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Ring.lean",
+  "kind": "abbrev",
+  "line": 104,
+  "labels": [
+   "prop:ring-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.HomRel.CompClosure",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Quotient.lean",
@@ -25843,6 +28250,110 @@
   "line": 66,
   "labels": [
    "prop:generated-congruence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Hopf",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Hopf_.lean",
+  "kind": "structure",
+  "line": 59,
+  "labels": [
+   "def:hopf-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HopfObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Hopf_.lean",
+  "kind": "class",
+  "line": 38,
+  "labels": [
+   "def:hopf-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HopfObj.antipode_antipode",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Hopf_.lean",
+  "kind": "theorem",
+  "line": 447,
+  "labels": [
+   "thm:antipode-of-a-hopf-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HopfObj.antipode_comul",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Hopf_.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "thm:antipode-of-a-hopf-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HopfObj.antipode_counit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Hopf_.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:antipode-of-a-hopf-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HopfObj.hom_antipode",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Hopf_.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:antipode-of-a-hopf-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HopfObj.mul_antipode",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Hopf_.lean",
+  "kind": "theorem",
+  "line": 421,
+  "labels": [
+   "thm:antipode-of-a-hopf-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HopfObj.one_antipode",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Hopf_.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:antipode-of-a-hopf-monoid"
   ],
   "sha256": null,
   "group": 2,
@@ -26278,6 +28789,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.IsBimonHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Bimon_.lean",
+  "kind": "class",
+  "line": 61,
+  "labels": [
+   "def:bimonoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.IsCardinalAccessibleCategory",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Presentable/LocallyPresentable.lean",
@@ -26519,6 +29043,45 @@
   "line": 70,
   "labels": [
    "thm:distributive-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCommComonObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Comon_.lean",
+  "kind": "class",
+  "line": 456,
+  "labels": [
+   "def:commutative-monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCommMonObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "class",
+  "line": 1219,
+  "labels": [
+   "def:commutative-monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsComonHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Comon_.lean",
+  "kind": "class",
+  "line": 77,
+  "labels": [
+   "def:comonoid-object"
   ],
   "sha256": null,
   "group": 2,
@@ -26997,6 +29560,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.IsModHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mod.lean",
+  "kind": "class",
+  "line": 190,
+  "labels": [
+   "def:module-over-a-monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsModHom.map_smul",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mod.lean",
+  "kind": "lemma",
+  "line": 75,
+  "labels": [
+   "prop:actions-of-group-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsMonHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "class",
+  "line": 212,
+  "labels": [
+   "def:monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsMonHom.Normal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Normal.lean",
+  "kind": "class",
+  "line": 59,
+  "labels": [
+   "def:normal-subgroup-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsMonHom.Normal.of_isPullback_η",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Normal.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "thm:normal-subgroup-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsMonHom.monoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mon.lean",
+  "kind": "def",
+  "line": 298,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsMonHom.normal_iff_normal_monoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Normal.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:normal-subgroup-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.IsMonoidalDistrib",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Distributive/Monoidal.lean",
@@ -27420,6 +30074,19 @@
   "line": 93,
   "labels": [
    "def:strong-epimorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsRingHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Ring.lean",
+  "kind": "class",
+  "line": 126,
+  "labels": [
+   "def:ring-object"
   ],
   "sha256": null,
   "group": 2,
@@ -28467,6 +31134,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.LeftRigidCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "class",
+  "line": 712,
+  "labels": [
+   "def:dual-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.BinaryBicone",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Shapes/BinaryBiproducts.lean",
@@ -28500,6 +31180,32 @@
   "line": 133,
   "labels": [
    "def:diagram-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.CokernelCofork.isColimitTensor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Limits/Cokernels.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "thm:tensor-products-of-cokernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.CokernelCofork.tensor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Limits/Cokernels.lean",
+  "kind": "abbrev",
+  "line": 40,
+  "labels": [
+   "thm:tensor-products-of-cokernels"
   ],
   "sha256": null,
   "group": 2,
@@ -28864,6 +31570,32 @@
   "line": 58,
   "labels": [
    "def:ind-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.IsColimit.tensor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Limits/Colimits.lean",
+  "kind": "def",
+  "line": 76,
+  "labels": [
+   "thm:tensor-products-of-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.IsColimit.tensor₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Limits/Colimits.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "thm:tensor-products-of-colimits"
   ],
   "sha256": null,
   "group": 2,
@@ -29249,6 +31981,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.PreservesColimit₂.of_preservesColimits_in_each_variable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Preserves/Bifunctor.lean",
+  "kind": "instance",
+  "line": 209,
+  "labels": [
+   "thm:tensor-products-of-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.PreservesFilteredColimits",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Preserves/Filtered.lean",
@@ -29283,6 +32028,19 @@
   "labels": [
    "def:exact-functors",
    "def:preserve-reflect-create"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.PreservesFiniteProducts.of_exponentialIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Ideal.lean",
+  "kind": "lemma",
+  "line": 326,
+  "labels": [
+   "thm:exponential-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -30279,6 +33037,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.lim_ε_π",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Limits/Basic.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "cor:limits-are-lax-monoidal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.lim_μ_π",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Limits/Basic.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "cor:limits-are-lax-monoidal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.limitCompCoyonedaIsoCone",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Types/Yoneda.lean",
@@ -30630,6 +33414,435 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.MarkovCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/MarkovCategory/Basic.lean",
+  "kind": "class",
+  "line": 54,
+  "labels": [
+   "def:markov-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MarkovCategory.eq_discard",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/MarkovCategory/Basic.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:markov-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MarkovCategory.isTerminalUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/MarkovCategory/Basic.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "prop:markov-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mod",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mod.lean",
+  "kind": "structure",
+  "line": 224,
+  "labels": [
+   "def:module-over-a-monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mod.comap",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mod.lean",
+  "kind": "def",
+  "line": 394,
+  "labels": [
+   "prop:restriction-of-scalars-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mod.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mod.lean",
+  "kind": "def",
+  "line": 338,
+  "labels": [
+   "def:module-over-a-monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mod.regular",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mod.lean",
+  "kind": "def",
+  "line": 327,
+  "labels": [
+   "ex:actions-of-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mod.scalarRestriction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mod.lean",
+  "kind": "def",
+  "line": 354,
+  "labels": [
+   "prop:restriction-of-scalars-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ModObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mod.lean",
+  "kind": "class",
+  "line": 62,
+  "labels": [
+   "def:module-over-a-monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ModObj.comp_smul",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mod.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "prop:actions-of-group-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ModObj.isIso_leftSMul_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mod.lean",
+  "kind": "lemma",
+  "line": 113,
+  "labels": [
+   "prop:actions-of-group-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ModObj.leftSMul",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mod.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "prop:actions-of-group-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "structure",
+  "line": 251,
+  "labels": [
+   "def:monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.equivLaxMonoidalFunctorPUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 1190,
+  "labels": [
+   "prop:monoids-as-monoidal-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 589,
+  "labels": [
+   "def:monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.forget_faithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "instance",
+  "line": 596,
+  "labels": [
+   "prop:monoid-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.forget_ε",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "lemma",
+  "line": 731,
+  "labels": [
+   "thm:tensor-product-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.forget_μ",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "lemma",
+  "line": 737,
+  "labels": [
+   "thm:tensor-product-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.limit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/Limits.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "thm:limits-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.limitCone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/Limits.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "thm:limits-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.limitConeIsLimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/Limits.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "thm:limits-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.limitConeLiftsToLimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/Limits.lean",
+  "kind": "def",
+  "line": 103,
+  "labels": [
+   "thm:limits-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.monMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "instance",
+  "line": 711,
+  "labels": [
+   "thm:tensor-product-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.tensorObj_mul",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "lemma",
+  "line": 677,
+  "labels": [
+   "thm:tensor-product-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.tensorObj_one",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "lemma",
+  "line": 674,
+  "labels": [
+   "thm:tensor-product-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.trivial",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 265,
+  "labels": [
+   "prop:monoid-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Mon.uniqueHomFromTrivial",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "instance",
+  "line": 635,
+  "labels": [
+   "prop:monoid-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "class",
+  "line": 72,
+  "labels": [
+   "def:monoid-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonObj.mul_braiding",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "lemma",
+  "line": 762,
+  "labels": [
+   "thm:tensor-product-of-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonObj.mul_mul_mul_comm",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "lemma",
+  "line": 1240,
+  "labels": [
+   "thm:eckmann-hilton-for-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonObj.ofIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "def",
+  "line": 111,
+  "labels": [
+   "prop:monoid-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonObj.ofRepresentableBy",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mon.lean",
+  "kind": "def",
+  "line": 179,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonObj.ofRepresentableBy_yonedaMonObjRepresentableBy",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mon.lean",
+  "kind": "lemma",
+  "line": 378,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Monad",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monad/Basic.lean",
@@ -30799,6 +34012,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Monad.monadMonEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monad/EquivMon.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "ex:monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monad/Monadicity.lean",
@@ -30838,6 +34064,240 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Monoidal.Reflective.closed",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Reflection.lean",
+  "kind": "def",
+  "line": 219,
+  "labels": [
+   "thm:reflective-monoidal-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.Reflective.isIso_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Reflection.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:day-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.Reflective.monoidalClosed",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Reflection.lean",
+  "kind": "def",
+  "line": 239,
+  "labels": [
+   "thm:reflective-monoidal-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.Transported",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Transport.lean",
+  "kind": "def",
+  "line": 174,
+  "labels": [
+   "prop:monoidal-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.Transported.instBraidedCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Transport.lean",
+  "kind": "instance",
+  "line": 32,
+  "labels": [
+   "prop:transport-of-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.Transported.instSymmetricCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Transport.lean",
+  "kind": "instance",
+  "line": 81,
+  "labels": [
+   "prop:transport-of-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.commMonFunctorCategoryEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/FunctorCategory.lean",
+  "kind": "def",
+  "line": 313,
+  "labels": [
+   "prop:tensor-products-of-commutative-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.comonFunctorCategoryEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/FunctorCategory.lean",
+  "kind": "def",
+  "line": 247,
+  "labels": [
+   "prop:monoids-in-functor-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.equivalenceTransported",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Transport.lean",
+  "kind": "abbrev",
+  "line": 194,
+  "labels": [
+   "prop:monoidal-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.functorCategoryBraided",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/FunctorCategory.lean",
+  "kind": "instance",
+  "line": 175,
+  "labels": [
+   "ex:braided-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.functorCategoryMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/FunctorCategory.lean",
+  "kind": "instance",
+  "line": 161,
+  "labels": [
+   "prop:constructions-of-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.functorCategorySymmetric",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/FunctorCategory.lean",
+  "kind": "instance",
+  "line": 195,
+  "labels": [
+   "ex:braided-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.functorHasLeftDual",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/FunctorCategory.lean",
+  "kind": "instance",
+  "line": 58,
+  "labels": [
+   "prop:duals-in-functor-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.functorHasRightDual",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/FunctorCategory.lean",
+  "kind": "instance",
+  "line": 33,
+  "labels": [
+   "prop:duals-in-functor-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.monFunctorCategoryEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/FunctorCategory.lean",
+  "kind": "def",
+  "line": 137,
+  "labels": [
+   "prop:monoids-in-functor-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.rigidFunctorCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/FunctorCategory.lean",
+  "kind": "instance",
+  "line": 75,
+  "labels": [
+   "prop:duals-in-functor-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.tensorObj_obj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/FunctorCategory.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:constructions-of-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monoidal.transport",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Transport.lean",
+  "kind": "def",
+  "line": 160,
+  "labels": [
+   "prop:monoidal-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.MonoidalCategory",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Category.lean",
@@ -30845,6 +34305,682 @@
   "line": 162,
   "labels": [
    "def:monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.associator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/PushoutProduct.lean",
+  "kind": "def",
+  "line": 156,
+  "labels": [
+   "thm:pushout-product-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.braidedCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Arrow.lean",
+  "kind": "instance",
+  "line": 149,
+  "labels": [
+   "thm:pushout-product-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.isInitialIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/PushoutProduct.lean",
+  "kind": "def",
+  "line": 213,
+  "labels": [
+   "prop:pushout-products-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.isInitialIso'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/PushoutProduct.lean",
+  "kind": "def",
+  "line": 226,
+  "labels": [
+   "prop:pushout-products-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.leftUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/PushoutProduct.lean",
+  "kind": "def",
+  "line": 279,
+  "labels": [
+   "thm:pushout-product-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.pentagon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Arrow.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "thm:pushout-product-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.rightUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/PushoutProduct.lean",
+  "kind": "def",
+  "line": 263,
+  "labels": [
+   "thm:pushout-product-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.symmetricCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Arrow.lean",
+  "kind": "instance",
+  "line": 158,
+  "labels": [
+   "thm:pushout-product-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.triangle",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Arrow.lean",
+  "kind": "lemma",
+  "line": 111,
+  "labels": [
+   "thm:pushout-product-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Arrow.pullbackHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/PushoutProduct.lean",
+  "kind": "abbrev",
+  "line": 85,
+  "labels": [
+   "thm:pushout-product-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "class",
+  "line": 68,
+  "labels": [
+   "def:day-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.associator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "def",
+  "line": 271,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.associator_hom_unit_unit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "lemma",
+  "line": 279,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.braiding",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/Braided.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.braiding_naturality_left",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/Braided.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.braiding_naturality_right",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/Braided.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.corepresentableBy",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "prop:day-convolution-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.hexagon_forward",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/Braided.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.hexagon_reverse",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/Braided.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.pentagon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "lemma",
+  "line": 355,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.symmetry",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/Braided.lean",
+  "kind": "lemma",
+  "line": 202,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.triangle",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "lemma",
+  "line": 679,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolution.unit_app_braiding_hom_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/Braided.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolutionInternalHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/Closed.lean",
+  "kind": "structure",
+  "line": 69,
+  "labels": [
+   "thm:day-convolution-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolutionInternalHom.left_triangle_components",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/Closed.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "thm:day-convolution-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolutionInternalHom.right_triangle_components",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/Closed.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "thm:day-convolution-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolutionUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "class",
+  "line": 417,
+  "labels": [
+   "def:day-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolutionUnit.leftUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "def",
+  "line": 548,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolutionUnit.leftUnitor_hom_unit_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "lemma",
+  "line": 566,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolutionUnit.rightUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "def",
+  "line": 553,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayConvolutionUnit.rightUnitor_hom_unit_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "lemma",
+  "line": 617,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayFunctor.isoPointwiseLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/DayFunctor.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "prop:day-convolution-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayFunctor.tensorDesc",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/DayFunctor.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "prop:day-convolution-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.DayFunctor.unitDesc",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution/DayFunctor.lean",
+  "kind": "def",
+  "line": 231,
+  "labels": [
+   "prop:day-convolution-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.ExternalProduct.isPointwiseLeftKanExtensionExtensionUnitLeft",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/ExternalProduct/KanExtension.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "prop:kan-extensions-and-external-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.ExternalProduct.isPointwiseLeftKanExtensionExtensionUnitRight",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/ExternalProduct/KanExtension.lean",
+  "kind": "def",
+  "line": 141,
+  "labels": [
+   "prop:kan-extensions-and-external-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Limits.preservesColimit_of_braided_and_preservesColimit_tensor_left",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Limits/Preserves.lean",
+  "kind": "instance",
+  "line": 27,
+  "labels": [
+   "thm:tensor-products-of-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Limits.preservesColimit_of_braided_and_preservesColimit_tensor_right",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Limits/Preserves.lean",
+  "kind": "lemma",
+  "line": 36,
+  "labels": [
+   "thm:tensor-products-of-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Limits.preservesLimit_of_braided_and_preservesLimit_tensor_left",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Limits/Preserves.lean",
+  "kind": "instance",
+  "line": 55,
+  "labels": [
+   "thm:tensor-products-of-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.Limits.preservesLimit_of_braided_and_preservesLimit_tensor_right",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Limits/Preserves.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "thm:tensor-products-of-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.MonoidalLeftAction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/Basic.lean",
+  "kind": "class",
+  "line": 120,
+  "labels": [
+   "def:action-of-a-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.MonoidalLeftAction.actionOfMonoidalFunctorToEndofunctorMop",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/End.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "prop:actions-of-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.MonoidalLeftAction.curriedAction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/Basic.lean",
+  "kind": "def",
+  "line": 325,
+  "labels": [
+   "prop:actions-of-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.MonoidalLeftAction.curriedActionActionOfMonoidalFunctorToEndofunctorMopIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/End.lean",
+  "kind": "def",
+  "line": 147,
+  "labels": [
+   "prop:actions-of-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.MonoidalLeftAction.curriedActionMopMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/End.lean",
+  "kind": "instance",
+  "line": 68,
+  "labels": [
+   "prop:actions-of-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.MonoidalLeftAction.oppositeLeftAction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/Opposites.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "prop:actions-of-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.MonoidalRightAction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/Basic.lean",
+  "kind": "class",
+  "line": 434,
+  "labels": [
+   "def:action-of-a-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.associator_monoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "theorem",
+  "line": 753,
+  "labels": [
+   "thm:tensor-product-is-monoidal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.endofunctorMonoidalCategory.evaluationRightAction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/End.lean",
+  "kind": "instance",
+  "line": 219,
+  "labels": [
+   "ex:actions-of-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.externalProduct",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/ExternalProduct/Basic.lean",
+  "kind": "abbrev",
+  "line": 47,
+  "labels": [
+   "def:day-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.leftUnitor_monoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "theorem",
+  "line": 727,
+  "labels": [
+   "thm:tensor-product-is-monoidal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.monoidalOfHasDayConvolutions",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/DayConvolution.lean",
+  "kind": "def",
+  "line": 1326,
+  "labels": [
+   "thm:day-convolution-monoidal-category"
   ],
   "sha256": null,
   "group": 2,
@@ -30864,6 +35000,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.MonoidalCategory.rightUnitor_monoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "theorem",
+  "line": 739,
+  "labels": [
+   "thm:tensor-product-is-monoidal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.selfLeftAction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Action/Basic.lean",
+  "kind": "instance",
+  "line": 174,
+  "labels": [
+   "ex:actions-of-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.MonoidalCategory.tensor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Category.lean",
@@ -30877,13 +35039,210 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.MonoidalCategory.tensorMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "instance",
+  "line": 709,
+  "labels": [
+   "thm:tensor-product-is-monoidal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalCategory.tensorμ",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "def",
+  "line": 601,
+  "labels": [
+   "thm:tensor-product-is-monoidal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.MonoidalClosed",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
   "kind": "class",
   "line": 47,
   "labels": [
-   "def:cartesian-closed-category"
+   "def:cartesian-closed-category",
+   "def:closed-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.FunctorCategory.adj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorCategory/Basic.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "thm:closed-functor-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.FunctorCategory.homEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorCategory/Basic.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "thm:closed-functor-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.FunctorCategory.monoidalClosed",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorCategory/Basic.lean",
+  "kind": "instance",
+  "line": 147,
+  "labels": [
+   "thm:closed-functor-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.assoc",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "lemma",
+  "line": 435,
+  "labels": [
+   "thm:closed-category-self-enriched"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 387,
+  "labels": [
+   "thm:closed-category-self-enriched"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.curry",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 147,
+  "labels": [
+   "def:closed-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.curryHomEquiv'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 471,
+  "labels": [
+   "prop:internal-hom-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.enrichedCategorySelf",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Enrichment.lean",
+  "kind": "instance",
+  "line": 41,
+  "labels": [
+   "thm:closed-category-self-enriched"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.enrichedOrdinaryCategorySelf",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Enrichment.lean",
+  "kind": "instance",
+  "line": 63,
+  "labels": [
+   "thm:closed-category-self-enriched"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 375,
+  "labels": [
+   "thm:closed-category-self-enriched"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.ihomCurryIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/InternalCurrying.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "prop:internal-hom-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.internalHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 289,
+  "labels": [
+   "prop:internal-hom-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.internalHomAdjunction₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 301,
+  "labels": [
+   "prop:closed-monoidal-categories-and-limits",
+   "prop:internal-hom-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -30897,6 +35256,149 @@
   "line": 236,
   "labels": [
    "prop:closed-distributive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.ofEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 314,
+  "labels": [
+   "prop:transport-of-closed-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.pre",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 242,
+  "labels": [
+   "prop:internal-hom-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.uncurry",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 151,
+  "labels": [
+   "def:closed-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalClosed.unitNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 227,
+  "labels": [
+   "prop:internal-hom-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalLinear",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Linear.lean",
+  "kind": "class",
+  "line": 36,
+  "labels": [
+   "def:additive-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalLinear.ofFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Linear.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "prop:additive-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalOpposite",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Opposite.lean",
+  "kind": "structure",
+  "line": 34,
+  "labels": [
+   "def:opposite-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalOpposite.instBraiding",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Opposite.lean",
+  "kind": "instance",
+  "line": 58,
+  "labels": [
+   "prop:reversed-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalOpposite.mopFunctor_ε",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Opposite.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:reversed-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalOpposite.mopFunctor_μ",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Opposite.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:reversed-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MonoidalPreadditive",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Preadditive.lean",
+  "kind": "class",
+  "line": 38,
+  "labels": [
+   "def:additive-monoidal-category"
   ],
   "sha256": null,
   "group": 2,
@@ -30988,6 +35490,32 @@
   "line": 75,
   "labels": [
    "def:permits-small-object-argument"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MorphismProperty.IsStableUnderBraiding",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Widesubcategory.lean",
+  "kind": "class",
+  "line": 61,
+  "labels": [
+   "thm:deterministic-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MorphismProperty.IsStableUnderComonoid",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CopyDiscardCategory/Widesubcategory.lean",
+  "kind": "class",
+  "line": 31,
+  "labels": [
+   "thm:deterministic-morphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -31683,6 +36211,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.NatTrans.IsMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean",
+  "kind": "class",
+  "line": 48,
+  "labels": [
+   "def:monoidal-natural-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.IsMonoidal.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean",
+  "kind": "instance",
+  "line": 58,
+  "labels": [
+   "prop:monoidal-natural-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.IsMonoidal.hcomp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean",
+  "kind": "instance",
+  "line": 61,
+  "labels": [
+   "prop:monoidal-natural-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.IsMonoidal.id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean",
+  "kind": "instance",
+  "line": 56,
+  "labels": [
+   "prop:monoidal-natural-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.IsMonoidal.of_cartesianMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "instance",
+  "line": 1002,
+  "labels": [
+   "thm:functors-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.NatTrans.epi_iff_epi_app",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/FunctorCategory/EpiMono.lean",
@@ -32051,6 +36644,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.fullMonoidalClosedSubcategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Subcategory.lean",
+  "kind": "instance",
+  "line": 183,
+  "labels": [
+   "prop:transport-of-closed-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.fullMonoidalSubcategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Subcategory.lean",
+  "kind": "instance",
+  "line": 95,
+  "labels": [
+   "prop:constructions-of-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.ihom_obj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Subcategory.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:transport-of-closed-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.isFiltered",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
@@ -32090,6 +36722,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.monoidalι",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Subcategory.lean",
+  "kind": "instance",
+  "line": 103,
+  "labels": [
+   "prop:constructions-of-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.OplaxFunctor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Bicategory/Functor/Oplax.lean",
@@ -32123,6 +36768,19 @@
   "line": 309,
   "labels": [
    "thm:slice-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.cartesianMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Over.lean",
+  "kind": "abbrev",
+  "line": 34,
+  "labels": [
+   "prop:constructions-of-cartesian-monoidal-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -32318,6 +36976,19 @@
   "line": 295,
   "labels": [
    "prop:slice-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.monObjMkPullbackSnd",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Over.lean",
+  "kind": "abbrev",
+  "line": 294,
+  "labels": [
+   "prop:constructions-of-cartesian-monoidal-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -32552,6 +37223,19 @@
   "line": 56,
   "labels": [
    "def:free-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.PositiveCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/MarkovCategory/Positive.lean",
+  "kind": "class",
+  "line": 54,
+  "labels": [
+   "def:positive-markov-category"
   ],
   "sha256": null,
   "group": 2,
@@ -34159,6 +38843,84 @@
   "line": 43,
   "labels": [
    "prop:retract-argument"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.RightRigidCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "class",
+  "line": 708,
+  "labels": [
+   "def:dual-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.RigidCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "class",
+  "line": 732,
+  "labels": [
+   "def:dual-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.RingObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Ring.lean",
+  "kind": "class",
+  "line": 87,
+  "labels": [
+   "def:ring-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.RingObjCat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Ring.lean",
+  "kind": "structure",
+  "line": 139,
+  "labels": [
+   "def:ring-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SemiCartesianMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
+  "kind": "class",
+  "line": 51,
+  "labels": [
+   "def:cartesian-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SemilatticeInf.cartesianMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/InfSemilattice.lean",
+  "kind": "instance",
+  "line": 37,
+  "labels": [
+   "ex:cartesian-monoidal-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -36318,6 +41080,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Skeleton.instMonoid",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Skeleton.lean",
+  "kind": "instance",
+  "line": 59,
+  "labels": [
+   "ex:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Skeleton.monoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Skeleton.lean",
+  "kind": "def",
+  "line": 110,
+  "labels": [
+   "ex:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Skeleton.mulEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Skeleton.lean",
+  "kind": "def",
+  "line": 127,
+  "labels": [
+   "ex:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.SmallObject.functorialFactorizationData",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/SmallObject/IsCardinalForSmallObjectArgument.lean",
@@ -37555,6 +42356,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.SymmetricCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "class",
+  "line": 363,
+  "labels": [
+   "def:braided-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SymmetricCategory.ofFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "def",
+  "line": 538,
+  "labels": [
+   "prop:transport-of-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SymmetricCategory.ofFullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "def",
+  "line": 545,
+  "labels": [
+   "prop:transport-of-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SymmetricCategory.reverseBraiding_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "lemma",
+  "line": 811,
+  "labels": [
+   "prop:reversed-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SymmetricCategory.tensorμ_braid_swap",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "theorem",
+  "line": 793,
+  "labels": [
+   "thm:tensor-product-is-monoidal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Tor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
@@ -37865,6 +42731,19 @@
   "line": 128,
   "labels": [
    "thm:presentable-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Types.tensorProductAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Types.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "ex:closed-monoidal-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -38248,6 +43127,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.braiding_leftUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "prop:braiding-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.braiding_rightUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "prop:braiding-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.cartesianClosedFunctorOfLeftAdjointPreservesBinaryProducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Functor.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:exponential-ideals",
+   "thm:frobenius-reciprocity-for-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.cartesianClosedOfEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Closed/Cartesian.lean",
@@ -38255,6 +43174,32 @@
   "line": 137,
   "labels": [
    "prop:cartesian-closed-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.cartesianClosedOfReflective",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Ideal.lean",
+  "kind": "def",
+  "line": 220,
+  "labels": [
+   "thm:exponential-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.cartesianComon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Comon_.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "thm:comonoids-in-cartesian-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -38288,6 +43233,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.coevaluation_comp_rightAdjointMate",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "theorem",
+  "line": 571,
+  "labels": [
+   "thm:duals-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.colimitYonedaHomEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Indization/LocallySmall.lean",
@@ -38301,6 +43259,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.comonEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Comon_.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "thm:comonoids-in-cartesian-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.comp_rightAdjointMate",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "thm:duals-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.comul_eq_lift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Comon_.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:comonoids-in-cartesian-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.conjugateEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Adjunction/Mates.lean",
@@ -38308,6 +43305,19 @@
   "line": 271,
   "labels": [
    "def:mates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.counit_eq_toUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Comon_.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:comonoids-in-cartesian-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -38575,6 +43585,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.equivPUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Zero.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "prop:cartesian-closed-zero-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.essImage_yonedaGrp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Grp.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.essImage_yonedaMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mon.lean",
+  "kind": "lemma",
+  "line": 414,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.exactPairingCongr",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "def",
+  "line": 654,
+  "labels": [
+   "prop:dual-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.exactPairingUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "instance",
+  "line": 132,
+  "labels": [
+   "prop:dual-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.exists_colimitsOfShape_splitMonomorphisms_of_isCardinalPure",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Presentable/CardinalPure.lean",
@@ -38595,6 +43670,58 @@
   "line": 439,
   "labels": [
    "prop:category-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.expComparison",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Functor.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "thm:frobenius-reciprocity-for-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.expComparison_iso_of_frobeniusMorphism_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Functor.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:frobenius-reciprocity-for-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.exponentialIdealReflective",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Ideal.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "thm:exponential-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.exponentialIdeal_of_preservesBinaryProducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Ideal.lean",
+  "kind": "instance",
+  "line": 160,
+  "labels": [
+   "thm:exponential-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -38757,6 +43884,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.frobeniusMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Functor.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "thm:frobenius-reciprocity-for-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.frobeniusMorphism_iso_of_expComparison_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Functor.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:frobenius-reciprocity-for-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.frobeniusMorphism_iso_of_preserves_binary_products",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Functor.lean",
+  "kind": "instance",
+  "line": 68,
+  "labels": [
+   "thm:frobenius-reciprocity-for-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.frobeniusMorphism_mate",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Functor.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:frobenius-reciprocity-for-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.fromSkeleton",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Skeletal.lean",
@@ -38913,6 +44092,59 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ihom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 77,
+  "labels": [
+   "def:closed-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ihom.adjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "def:closed-monoidal-category",
+   "prop:closed-monoidal-categories-and-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ihom.coev",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "def:closed-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ihom.ev",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "def:closed-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.initial_mono",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Closed/Cartesian.lean",
@@ -38998,6 +44230,32 @@
   "line": 37,
   "labels": [
    "prop:representably-flat-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isCommMonObj_iff_commutator_eq_toUnit_η",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Grp.lean",
+  "kind": "lemma",
+  "line": 329,
+  "labels": [
+   "prop:group-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isCommMonObj_iff_isMulCommutative",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mon.lean",
+  "kind": "lemma",
+  "line": 478,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -39128,6 +44386,19 @@
   "line": 128,
   "labels": [
    "prop:epimorphism-hierarchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isMonHom_ofIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Mon.lean",
+  "kind": "instance",
+  "line": 227,
+  "labels": [
+   "prop:monoid-objects-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -39308,6 +44579,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.isoCartesianComon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Comon_.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "thm:comonoids-in-cartesian-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.iterated_mateEquiv_conjugateEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Adjunction/Mates.lean",
@@ -39408,6 +44692,45 @@
   "line": 96,
   "labels": [
    "def:distributive-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.leftDistributor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Preadditive.lean",
+  "kind": "def",
+  "line": 153,
+  "labels": [
+   "prop:additive-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.leftDualIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "def",
+  "line": 672,
+  "labels": [
+   "prop:dual-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.leftRigidCategoryOfEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "prop:dual-objects-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -39579,6 +44902,71 @@
   "line": 74,
   "labels": [
    "prop:mono-kernel-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.monoidalCategoryMop",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Opposite.lean",
+  "kind": "instance",
+  "line": 244,
+  "labels": [
+   "def:opposite-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.monoidalCategoryOp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Opposite.lean",
+  "kind": "instance",
+  "line": 162,
+  "labels": [
+   "def:opposite-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.monoidalClosedOfLeftRigidCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "def",
+  "line": 727,
+  "labels": [
+   "thm:dual-objects-and-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.monoidalOfHasFiniteCoproducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/OfHasFiniteProducts.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "prop:constructions-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.monoidalPreadditive_of_faithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Preadditive.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:additive-monoidal-categories-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -39800,6 +45188,19 @@
   "line": 149,
   "labels": [
    "lem:ind-parallel-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.op_braiding",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Opposite.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "prop:reversed-braidings"
   ],
   "sha256": null,
   "group": 2,
@@ -40119,6 +45520,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.reverseBraiding",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Braided/Basic.lean",
+  "kind": "abbrev",
+  "line": 806,
+  "labels": [
+   "prop:reversed-braidings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.rightAdjointMate",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "def",
+  "line": 295,
+  "labels": [
+   "thm:duals-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.rightAdjointMate_comp_evaluation",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "theorem",
+  "line": 589,
+  "labels": [
+   "thm:duals-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.rightAdjointMate_id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "thm:duals-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.rightDistributor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Preadditive.lean",
+  "kind": "def",
+  "line": 223,
+  "labels": [
+   "prop:additive-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.rightDualFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Functor.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "thm:duals-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.rightDualIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "def",
+  "line": 660,
+  "labels": [
+   "prop:dual-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.rightRigidCategoryOfEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "prop:dual-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.rigidCategoryOfEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "prop:dual-objects-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.sheafIsAbelian",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Sites/Abelian.lean",
@@ -40305,6 +45823,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.symmetricOfHasFiniteCoproducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/OfHasFiniteProducts.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "prop:constructions-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.tensorLeftAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "def",
+  "line": 455,
+  "labels": [
+   "thm:dual-objects-and-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.tensorLeftHomEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "def",
+  "line": 386,
+  "labels": [
+   "thm:dual-objects-and-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.tensorLeft_additive",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Preadditive.lean",
+  "kind": "instance",
+  "line": 75,
+  "labels": [
+   "prop:additive-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.tensorRightAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "def",
+  "line": 464,
+  "labels": [
+   "thm:dual-objects-and-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.tensorRightHomEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+  "kind": "def",
+  "line": 410,
+  "labels": [
+   "thm:dual-objects-and-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.tensorRight_additive",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Preadditive.lean",
+  "kind": "instance",
+  "line": 77,
+  "labels": [
+   "prop:additive-monoidal-categories-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.toQuotientPaths",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
@@ -40326,6 +45935,32 @@
   "labels": [
    "thm:extensive-inheritance",
    "thm:extensive-sets-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.uniqueHomsetOfInitialIsoUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Zero.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "prop:cartesian-closed-zero-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.uniqueHomsetOfZero",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/Zero.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "prop:cartesian-closed-zero-object"
   ],
   "sha256": null,
   "group": 2,
@@ -40371,6 +46006,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.yonedaCommRing",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Ring.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "prop:ring-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.yonedaEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -40410,6 +46058,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.yonedaGrp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Grp.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.yonedaGrpFullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Grp.lean",
+  "kind": "def",
+  "line": 134,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.yonedaLemma",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -40417,6 +46091,45 @@
   "line": 831,
   "labels": [
    "thm:yoneda"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.yonedaMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mon.lean",
+  "kind": "def",
+  "line": 353,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.yonedaMonFullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Mon.lean",
+  "kind": "def",
+  "line": 386,
+  "labels": [
+   "thm:group-objects-and-representable-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.yonedaRing",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Ring.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "prop:ring-objects"
   ],
   "sha256": null,
   "group": 2,
@@ -41831,6 +47544,19 @@
   "line": 103,
   "labels": [
    "prop:cluster-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoalgCat.comonEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Category/CoalgCat/ComonEquivalence.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "ex:monoid-objects"
   ],
   "sha256": null,
   "group": 2,
@@ -65445,7 +71171,21 @@
   "kind": "instance",
   "line": 259,
   "labels": [
-   "ex:adjunctions-in-bicategories"
+   "ex:adjunctions-in-bicategories",
+   "ex:dual-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FGModuleCat.rightRigidCategory",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Category/FGModuleCat/Basic.lean",
+  "kind": "instance",
+  "line": 268,
+  "labels": [
+   "ex:dual-objects"
   ],
   "sha256": null,
   "group": 2,
@@ -150306,6 +156046,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ModuleCat.MonoidalCategory.symmetricCategory",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Category/ModuleCat/Monoidal/Symmetric.lean",
+  "kind": "instance",
+  "line": 122,
+  "labels": [
+   "ex:braided-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ModuleCat.exists_isRegular_tfae",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Depth/Rees.lean",
@@ -150333,6 +156086,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ModuleCat.monModuleEquivalenceAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/Module.lean",
+  "kind": "def",
+  "line": 181,
+  "labels": [
+   "ex:monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ModuleCat.monoidalClosedHomEquiv",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Category/ModuleCat/Monoidal/Closed.lean",
@@ -150353,6 +156119,19 @@
   "line": 44,
   "labels": [
    "thm:functorial-left-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonObj.mopEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Opposite/Mon.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "prop:monoid-objects-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -175772,6 +181551,7 @@
   "kind": "lemma",
   "line": 128,
   "labels": [
+   "ex:markov-categories",
    "thm:deterministic-kernels"
   ],
   "sha256": null,
@@ -175967,6 +181747,7 @@
   "kind": "lemma",
   "line": 84,
   "labels": [
+   "ex:markov-categories",
    "thm:deterministic-kernels"
   ],
   "sha256": null,
@@ -188796,6 +194577,19 @@
   "line": 393,
   "labels": [
    "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SFinKer",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Category/SFinKer.lean",
+  "kind": "structure",
+  "line": 39,
+  "labels": [
+   "ex:markov-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -201860,6 +207654,19 @@
   "line": 529,
   "labels": [
    "thm:lebesgue-stieltjes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Stoch",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Category/Stoch.lean",
+  "kind": "abbrev",
+  "line": 69,
+  "labels": [
+   "ex:markov-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -234243,6 +240050,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "commGrpTypeEquivalenceCommGrp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/Types/CommGrp_.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "ex:group-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "commMonTypeEquivalenceCommMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/Types/Basic.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "ex:commutative-monoid-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "commProb_def'",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/CommutingProbability.lean",
@@ -242139,6 +247972,19 @@
   "line": 417,
   "labels": [
    "prop:closures-in-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "grpTypeEquivalenceGrp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/Types/Grp.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "ex:group-objects"
   ],
   "sha256": null,
   "group": 2,
@@ -252317,6 +258163,19 @@
    "prop:bases-of-free-modules",
    "thm:cardinality-of-bases",
    "thm:invariance-of-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "monTypeEquivalenceMon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Internal/Types/Basic.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "ex:monoid-objects"
   ],
   "sha256": null,
   "group": 2,
