@@ -316,9 +316,10 @@ paper of 1935, as Lin reports {cite:p}`Lin2011`. For non-negative solutions Widd
 in one space variable, that a solution with the initial values zero vanishes, and that every
 solution is the convolution of the heat kernel with a measure. Eldredge and Saloff-Coste describe
 his results and extend the representation to heat equations on Dirichlet spaces
-{cite:p}`EldredgeSaloffCoste2014`. According to Gonzálvez, Quirós, Soria, and Vondraček,
-Krzyżański extended the representation to several space variables, and Aronson settled in which
-sense the measure is the initial value {cite:p}`GonzalvezQuirosSoriaVondracek2025`.
+{cite:p}`EldredgeSaloffCoste2014`. Aronson extended both theorems to weak solutions of equations
+with measurable coefficients in several space variables, and proved that the measure is unique. He
+notes that Krzyżański had derived the representation for classical solutions of equations with
+smooth coefficients {cite:p}`Aronson1968`.
 
 Harnack's inequality for non-negative solutions of the heat equation, between points at different
 times, was found by Pini and by Hadamard, independently of each other, in 1954, as Kassmann writes
