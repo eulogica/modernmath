@@ -35,7 +35,10 @@
       [infinite product](60-probability/08-independent-variables-infinite-products) of
       probability spaces describes a sequence of experiments that do not influence each other.
       The [conditional expectation](60-probability/02-conditional-expectation) of a random
-      variable is the best prediction of it from a part of the information.
+      variable is the best prediction of it from a part of the information. By the
+      Hewitt–Savage law, an event that depends on independent and identically distributed
+      variables, and does not change when finitely many of them are permuted, has probability
+      zero or one.
     - >-
       A [transition kernel](60-probability/12-transition-kernels) assigns to every point a
       measure on another space, and by the
@@ -149,7 +152,8 @@
       is a random time that is known when it comes. A
       [martingale](60-probability/17-martingales) is a process that is a fair game with
       respect to a filtration, and if its expected absolute values are bounded, it
-      [converges](60-probability/18-convergence-of-martingales) almost surely.
+      [converges](60-probability/18-convergence-of-martingales) almost surely. The bounded
+      differences inequality, for functions of independent variables, is on the page on martingales.
     - >-
       All finite linear combinations of the variables of a
       [Gaussian process](60-probability/19-gaussian-processes) are normally distributed.

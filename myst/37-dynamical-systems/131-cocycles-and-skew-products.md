@@ -926,7 +926,8 @@ $\varepsilon$ is small enough. The coboundaries are the case in which $c_0$ is c
 :::
 
 The proposition applies to every free action, in the sense of {prf:ref}`def-pmp-actions`, whose orbit equivalence relation is hyperfinite on
-an invariant Borel set of measure $1$: one removes a null set.
+an invariant Borel set of measure $1$: one removes a null set. The orbit equivalence relation of every action of a countable amenable group
+is of this kind ({prf:ref}`thm-hyperfinite-almost-everywhere`(2)).
 
 (sec-twisted-representations)=
 ## Twisted representations

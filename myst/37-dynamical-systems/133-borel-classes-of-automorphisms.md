@@ -426,7 +426,8 @@ itself by conjugation ({prf:ref}`prop-conjugation-of-automorphisms`(3)). The orb
 :::
 
 Items (1) and (2) are the case of the group $\mathbb{Z}$ in {prf:ref}`prop-conjugacy-is-analytic`, since an action of $\mathbb{Z}$ is given
-by one automorphism. Two automorphisms each of which is a factor of the other are called weakly isomorphic. So by (2) weak isomorphism is an
+by one automorphism. Two automorphisms each of which is a factor of the other are called weakly isomorphic
+({prf:ref}`def-weak-isomorphism`). So by (2) weak isomorphism is an
 analytic relation as well. Item (4) applies to the ergodic automorphisms, the weakly mixing ones, the mixing ones, the K-automorphisms, and
 the K-automorphisms of a given entropy.
 
