@@ -114643,12 +114643,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.finrank_eigenspace_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Zero.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "lem:index-and-jordan-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.finrank_maxGenEigenspace_eq",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Eigenspace/Zero.lean",
   "kind": "lemma",
   "line": 204,
   "labels": [
+   "lem:index-and-jordan-blocks",
    "prop:decomposition-triangularisable",
    "prop:generalised-eigenspaces",
    "thm:triangularisable-endomorphisms"
@@ -123902,6 +123916,19 @@
   "line": 278,
   "labels": [
    "def:classical-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.spectralRadius_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Spectrum.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "thm:perron-frobenius-nonnegative"
   ],
   "sha256": null,
   "group": 2,
@@ -257195,6 +257222,7 @@
   "kind": "theorem",
   "line": 393,
   "labels": [
+   "lem:norm-close-to-the-spectral-radius",
    "thm:gelfand-radius-neumann"
   ],
   "sha256": null,
@@ -265135,32 +265163,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "ClosedSubgroup.isMinOn_matrixNearestPoint",
-  "source": "tauceti",
-  "file": "TauCeti/Geometry/Lie/Subgroup/Unitary/NearestPoint.lean",
-  "kind": "theorem",
-  "line": 103,
-  "labels": [
-   "thm:orthogonal-procrustes"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "ClosedSubgroup.matrixNearestPoint_eq_polarUnitary",
-  "source": "tauceti",
-  "file": "TauCeti/Geometry/Lie/Subgroup/Unitary/NearestPoint/Polar.lean",
-  "kind": "theorem",
-  "line": 46,
-  "labels": [
-   "thm:orthogonal-procrustes"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "CochainComplex.Bounded",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/HomotopyCategory/Bounded/Basic.lean",
@@ -267080,6 +267082,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.exists_norm_sub_le_cond_mul_norm_of_mem_spectrum",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/BauerFike.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:bauer-fike"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.exists_norm_sub_mul_norm_le_cond_mul_norm_apply_sub_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/BauerFike.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:residual-bounds-for-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMap.exists_rank_le_nnnorm_sub_eq_singularValue",
   "source": "tauceti",
   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Attainment.lean",
@@ -267625,6 +267653,19 @@
   "line": 372,
   "labels": [
    "thm:borel-functional-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.kato_temple",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Spectral/KatoTemple.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:residual-bounds-for-eigenvalues"
   ],
   "sha256": null,
   "group": 2,
@@ -268395,7 +268436,8 @@
   "kind": "theorem",
   "line": 71,
   "labels": [
-   "cor:singular-values-eigenvalues"
+   "cor:singular-values-eigenvalues",
+   "thm:perturbation-of-singular-values"
   ],
   "sha256": null,
   "group": 2,
@@ -276447,6 +276489,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.IsLeastSquares.eq_of_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LeastSquares/Basic.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "thm:linear-systems-and-the-moore-penrose-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsLeastSquares.isLeastSquares_iff_sub_mem_ker",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LeastSquares/Basic.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "thm:linear-systems-and-the-moore-penrose-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsLeastSquares.norm_le_of_mem_orthogonal_ker",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LeastSquares/Basic.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "thm:linear-systems-and-the-moore-penrose-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.IsMoorePenroseInverse",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/MoorePenrose.lean",
@@ -276577,19 +276658,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "LinearMap.IsSymmetric.abs_eigenvalues_sub_le_opNorm",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/InnerProductSpace/CourantFischer.lean",
-  "kind": "theorem",
-  "line": 505,
-  "labels": [
-   "thm:weyl-eigenvalue-inequalities"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "LinearMap.IsSymmetric.eigenvalue_mono",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/CourantFischer.lean",
@@ -276604,24 +276672,24 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "LinearMap.IsSymmetric.eigenvalues_add_le",
+  "decl": "LinearMap.IsSymmetric.eigenvalues_eq_iSup_iInf_re_inner",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/CourantFischer.lean",
   "kind": "theorem",
-  "line": 570,
+  "line": 302,
   "labels": [
-   "thm:weyl-eigenvalue-inequalities"
+   "thm:min-max-eigenvalues"
   ],
   "sha256": null,
   "group": 2,
   "review": "Tau Ceti"
  },
  {
-  "decl": "LinearMap.IsSymmetric.eigenvalues_eq_iSup_iInf_re_inner",
+  "decl": "LinearMap.IsSymmetric.eigenvalues_neg",
   "source": "tauceti",
-  "file": "TauCeti/Analysis/InnerProductSpace/CourantFischer.lean",
+  "file": "TauCeti/Analysis/InnerProductSpace/Spectrum.lean",
   "kind": "theorem",
-  "line": 302,
+  "line": 606,
   "labels": [
    "thm:min-max-eigenvalues"
   ],
@@ -276669,13 +276737,26 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "LinearMap.IsSymmetric.le_eigenvalues_add",
+  "decl": "LinearMap.IsSymmetric.moorePenroseInverse_eq_rangeEquiv_symm_comp",
   "source": "tauceti",
-  "file": "TauCeti/Analysis/InnerProductSpace/CourantFischer.lean",
+  "file": "TauCeti/Analysis/InnerProductSpace/Symmetric/Range.lean",
   "kind": "theorem",
-  "line": 598,
+  "line": 102,
   "labels": [
-   "thm:weyl-eigenvalue-inequalities"
+   "prop:geometry-of-the-moore-penrose-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.mul_norm_starProjection_orthogonal_le_norm_apply_sub_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/UnitarilyInvariantSeminorm/SinTheta/Corollaries.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:residual-bounds-for-eigenvalues"
   ],
   "sha256": null,
   "group": 2,
@@ -276701,6 +276782,7 @@
   "kind": "theorem",
   "line": 78,
   "labels": [
+   "thm:hoffman-wielandt",
    "thm:von-neumann-trace-inequality"
   ],
   "sha256": null,
@@ -276767,6 +276849,19 @@
   "line": 520,
   "labels": [
    "thm:sums-of-largest-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.wielandt_minimax",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/EigenvalueInequalities/Wielandt.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:lidskii-wielandt"
   ],
   "sha256": null,
   "group": 2,
@@ -277179,6 +277274,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.existsUnique_isLeastSquares_mem_orthogonal_ker",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LeastSquares/Basic.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:linear-systems-and-the-moore-penrose-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.existsUnique_schwartzKernel_distribution_of_continuous",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean",
@@ -277349,6 +277457,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.hermitianDilation_toLp_rightSingularBasis_neg_leftSingularVector",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/HermitianDilation/Spectrum.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:hermitian-dilation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.index_range_eq_natAbs_det_toMatrix",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/FreeModule/Int.lean",
@@ -277382,6 +277503,19 @@
   "line": 137,
   "labels": [
    "thm:smith-completely-bounded"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.isLeastSquares_iff_apply_eq_starProjection",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LeastSquares/Basic.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:linear-systems-and-the-moore-penrose-inverse"
   ],
   "sha256": null,
   "group": 2,
@@ -277434,6 +277568,19 @@
   "line": 347,
   "labels": [
    "thm:nondegenerate-tensor-products-of-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.isSymmetric_hermitianDilation",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/HermitianDilation/Basic.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:hermitian-dilation"
   ],
   "sha256": null,
   "group": 2,
@@ -277514,6 +277661,32 @@
   "line": 116,
   "labels": [
    "def:isometry-of-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.minimalStretch_def",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/SingularValues/Least.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:singular-vectors-and-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.minimalStretch_mul_norm_symm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/SingularValues/Least.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:singular-vectors-and-norms"
   ],
   "sha256": null,
   "group": 2,
@@ -277761,6 +277934,19 @@
   "line": 301,
   "labels": [
    "thm:von-neumann-trace-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.sum_comp_eigenvalueModuli_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/EigenvalueInequalities/WeylMajorant.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:schur-triangular-form"
   ],
   "sha256": null,
   "group": 2,
@@ -278341,6 +278527,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.IsHermitian.abs_eigenvalues₀_sub_le_norm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean",
+  "kind": "theorem",
+  "line": 435,
+  "labels": [
+   "thm:weyl-eigenvalue-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermitian.eigenvalues₀_add_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean",
+  "kind": "theorem",
+  "line": 713,
+  "labels": [
+   "thm:weyl-eigenvalue-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.IsHermitian.eigenvalues₀_le_of_rank_sub_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean",
@@ -278393,6 +278605,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.IsHermitian.le_eigenvalues₀_add",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean",
+  "kind": "theorem",
+  "line": 727,
+  "labels": [
+   "thm:weyl-eigenvalue-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.IsHermitian.posSemidef_iff_trace_nonneg_and_det_nonneg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/PosSemidef/FinTwo.lean",
@@ -278400,6 +278625,19 @@
   "line": 46,
   "labels": [
    "thm:sylvester-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermitian.signature_congr",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Hermitian/Signature/Basic.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:eigenvalues-of-congruent-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -278445,11 +278683,11 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "Matrix.IsIrreducible.exists_eq_smul_of_mulVec_eq_smul",
+  "decl": "Matrix.IsIrreducible.eq_zero_of_mulVec_eq_smul_of_dotProduct_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean",
   "kind": "theorem",
-  "line": 190,
+  "line": 251,
   "labels": [
    "thm:perron-frobenius-irreducible"
   ],
@@ -278490,6 +278728,7 @@
   "kind": "theorem",
   "line": 236,
   "labels": [
+   "cor:perron-theorem-positive-matrices",
    "thm:perron-frobenius-irreducible"
   ],
   "sha256": null,
@@ -278529,6 +278768,7 @@
   "kind": "theorem",
   "line": 304,
   "labels": [
+   "cor:perron-theorem-positive-matrices",
    "thm:perron-frobenius-irreducible"
   ],
   "sha256": null,
@@ -278673,6 +278913,7 @@
   "kind": "theorem",
   "line": 120,
   "labels": [
+   "cor:perron-theorem-positive-matrices",
    "thm:primitive-matrices-and-powers"
   ],
   "sha256": null,
@@ -279839,6 +280080,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.exists_mem_unitaryGroup_star_mul_mul_eq_diagonal",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Normal.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:schur-triangular-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.exists_mulVec_eq_smul_of_nonneg",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Nonnegative.lean",
@@ -279969,6 +280223,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.exists_unitary_conjTranspose_mul_eq_singularValueDiagonal",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/SingularValues/Decomposition.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "thm:singular-value-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.exists_unitary_isUpperTriangular",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/Eigenvalues/Schur/Basic.lean",
@@ -279989,19 +280256,6 @@
   "line": 176,
   "labels": [
    "thm:schur-triangular-form"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "Matrix.exists_unitary_mul_diagonal_mul_unitary",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/Matrix/SingularValues.lean",
-  "kind": "theorem",
-  "line": 120,
-  "labels": [
-   "thm:singular-value-decomposition"
   ],
   "sha256": null,
   "group": 2,
@@ -280054,6 +280308,32 @@
   "line": 375,
   "labels": [
    "prop:singular-vectors-and-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.frobenius_norm_sub_le_of_posSemidef",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Polar/NearestUnitary.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:orthogonal-procrustes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.frobenius_norm_sub_truncSVD_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/EckartYoung.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "thm:best-approximation-by-matrices-of-rank-k"
   ],
   "sha256": null,
   "group": 2,
@@ -280616,6 +280896,7 @@
   "kind": "theorem",
   "line": 277,
   "labels": [
+   "cor:spectral-radius-and-row-sums",
    "thm:collatz-wielandt-formula"
   ],
   "sha256": null,
@@ -280642,6 +280923,7 @@
   "kind": "theorem",
   "line": 189,
   "labels": [
+   "cor:spectral-radius-and-row-sums",
    "thm:collatz-wielandt-formula"
   ],
   "sha256": null,
@@ -280883,11 +281165,11 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "Matrix.singularValues_toEuclideanLin_of_unitary_mul_diagonal_mul_unitary",
+  "decl": "Matrix.singularValues_eq_of_conjTranspose_mul_eq_rectDiagonal",
   "source": "tauceti",
-  "file": "TauCeti/Analysis/Matrix/SingularValues.lean",
+  "file": "TauCeti/Analysis/Matrix/SingularValues/Decomposition.lean",
   "kind": "theorem",
-  "line": 159,
+  "line": 180,
   "labels": [
    "thm:singular-value-decomposition"
   ],
@@ -280949,6 +281231,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.spectralRadius_inv_mul_lt_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/WeakRegularSplitting.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:nonnegative-inverses"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.spectralRadius_le_spectralRadius_of_norm_le",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Comparison.lean",
@@ -280969,6 +281264,19 @@
   "line": 94,
   "labels": [
    "thm:monotonicity-of-the-spectral-radius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.spectralRadius_map_le_linfty_opNorm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/SpectralRadius/NormBounds.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "cor:spectral-radius-and-row-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -281047,6 +281355,58 @@
   "line": 73,
   "labels": [
    "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.tendsto_inv_sq_add_smul_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/CovariancePseudoInverse.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:tikhonov-regularisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.toEuclideanLin_covariancePseudoInverse",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/CovariancePseudoInverse.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:rules-for-the-moore-penrose-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.toEuclideanLin_covariancePseudoInverse_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/CovariancePseudoInverse.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:geometry-of-the-moore-penrose-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.toEuclideanLin_mul_covariancePseudoInverse",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/CovariancePseudoInverse.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:geometry-of-the-moore-penrose-inverse"
   ],
   "sha256": null,
   "group": 2,
@@ -282236,6 +282596,19 @@
   "line": 163,
   "labels": [
    "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.exists_norm_pow_le_of_hasEigenvalue",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/SpectralPower.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "thm:growth-of-matrix-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -284784,6 +285157,7 @@
   "kind": "def",
   "line": 102,
   "labels": [
+   "prop:powers-of-companion-matrices",
    "thm:rational-canonical-form"
   ],
   "sha256": null,
@@ -284840,6 +285214,19 @@
   "labels": [
    "thm:hensel-lemma",
    "thm:henselian-valued-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.hasEigenvalue_toLin'_companion_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:powers-of-companion-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -284904,6 +285291,7 @@
   "kind": "theorem",
   "line": 202,
   "labels": [
+   "prop:powers-of-companion-matrices",
    "thm:rational-canonical-form"
   ],
   "sha256": null,
@@ -301954,6 +302342,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Huber.IsPowerBounded",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Huber/PowerBounded.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "def:power-bounded-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HurewiczOne.hurewiczHomologyAddEquiv",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Homotopy/Hurewicz/One/Basic.lean",
@@ -310209,6 +310610,32 @@
   "line": 167,
   "labels": [
    "cor:poincare-disc-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Polynomial.contDiffAt_of_eventually_isRoot",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/SimpleRoots/ContDiff.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:analytic-dependence-of-the-spectral-radius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Polynomial.exists_contDiffAt_isRoot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/SimpleRoots/ContDiff.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:simple-eigenvalues-are-holomorphic"
   ],
   "sha256": null,
   "group": 2,
@@ -323771,6 +324198,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_mem_spectrum_norm_sub_le_of_isStarNormal",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Spectrum/Perturbation.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "thm:bauer-fike"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_mem_stateSpace_norm_apply_eq_norm_of_isStarNormal",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/State/Spectrum.lean",
@@ -328179,6 +328619,32 @@
   "line": 42,
   "labels": [
    "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.jordanIndex",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean",
+  "kind": "def",
+  "line": 121,
+  "labels": [
+   "def:power-bounded-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.jordanIndex_jordanBlock",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "lem:index-and-jordan-blocks"
   ],
   "sha256": null,
   "group": 2,
@@ -333036,6 +333502,19 @@
   "labels": [
    "def:kleinian-thick-part",
    "def:thick-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tikhonov_spec",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InverseProblems/Tikhonov.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:tikhonov-regularisation"
   ],
   "sha256": null,
   "group": 2,
