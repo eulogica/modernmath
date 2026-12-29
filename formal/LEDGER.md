@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19863 | 6109 | 0 | 25972 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19863 | 6168 | 0 | 26031 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -5023,7 +5023,7 @@ group.
 | `FiberBundle.continuousWithinAt_section` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Basic.lean`, line 324 | `prop:fibre-bundle-continuity` | Mathlib |  |
 | `FiberBundle.continuousWithinAt_totalSpace` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Basic.lean`, line 310 | `prop:fibre-bundle-continuity` | Mathlib |  |
 | `FiberBundle.continuous_proj` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Basic.lean`, line 246 | `prop:fibre-bundle-projection` | Mathlib |  |
-| `FiberBundle.exists_trivialization_Icc_subset` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Basic.lean`, line 343 | `thm:bundles-over-intervals` | Mathlib |  |
+| `FiberBundle.exists_trivialization_Icc_subset` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Basic.lean`, line 343 | `lem:bundles-over-cubes`, `thm:bundles-over-intervals` | Mathlib |  |
 | `FiberBundle.extend` | Mathlib | def | `Mathlib/Topology/FiberBundle/Basic.lean`, line 905 | `prop:vector-field-components` | Mathlib |  |
 | `FiberBundle.homeomorphAt` | Mathlib | def | `Mathlib/Topology/FiberBundle/Basic.lean`, line 279 | `prop:fibre-bundle-projection` | Mathlib |  |
 | `FiberBundle.isCoveringMap` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 426 | `prop:fibre-bundle-projection` | Mathlib |  |
@@ -7486,7 +7486,7 @@ group.
 | `IsCoveringMap.eq_liftHomotopy_iff` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Lifting.lean`, line 330 | `thm:homotopy-lifting` | Mathlib |  |
 | `IsCoveringMap.eq_liftPath_iff` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Lifting.lean`, line 267 | `thm:covering-homotopy`, `thm:path-lifting` | Mathlib |  |
 | `IsCoveringMap.eq_of_comp_eq` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 370 | `thm:uniqueness-of-lifts` | Mathlib |  |
-| `IsCoveringMap.existsUnique_continuousMap_lifts` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 501 | `thm:lifting-criterion` | Mathlib |  |
+| `IsCoveringMap.existsUnique_continuousMap_lifts` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 501 | `prop:universal-property-of-universal-covering`, `thm:lifting-criterion` | Mathlib |  |
 | `IsCoveringMap.existsUnique_continuousMap_lifts_of_range_le` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 522 | `thm:lifting-criterion` | Mathlib |  |
 | `IsCoveringMap.exists_path_lifts` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 220 | `thm:covering-homotopy`, `thm:path-lifting` | Mathlib |  |
 | `IsCoveringMap.homeomorph_comp` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 395 | `prop:covering-map-constructions` | Mathlib |  |
@@ -20001,10 +20001,15 @@ group.
 | `AbsoluteValue.rpow_add_le_of_le_one` | Tau Ceti | theorem | `TauCeti/Analysis/AbsoluteValue/Rpow.lean`, line 83 | `thm:ostrowski-rational-numbers` | Tau Ceti |  |
 | `AbsoluteValue.toValuation` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/AbsoluteValue.lean`, line 90 | `prop:absolute-values-and-valuations`, `thm:absolute-values-rational-functions` | Tau Ceti |  |
 | `AbsolutelyContinuousOnInterval.tendsto_intervalIntegral_deriv_smul_of_tendstoUniformlyOn` | Tau Ceti | theorem | `TauCeti/Analysis/Contour/Curve/UniformApproximation.lean`, line 54 | `prop:path-integral-properties` | Tau Ceti |  |
+| `AbstractSimplicialComplex.affineHomotopy` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/Realization/SimplicialApproximation.lean`, line 144 | `thm:simplicial-approximation` | Tau Ceti |  |
+| `AbstractSimplicialComplex.contractibleSpace_realization_of_isCone` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/Realization/Cone.lean`, line 99 | `prop:homology-of-cones` | Tau Ceti |  |
 | `AbstractSimplicialComplex.eulerChar_realization` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/Realization/CWComplex/EulerCharacteristic.lean`, line 146 | `thm:euler-characteristic-cw-complexes` | Tau Ceti |  |
 | `AbstractSimplicialComplex.eventually_exists_isSimplicialApproximation` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/Subdivision/Iterated/Basic.lean`, line 451 | `thm:simplicial-approximation` | Tau Ceti |  |
 | `AbstractSimplicialComplex.join` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/Join/Basic.lean`, line 198 | `def:join-of-complexes` | Tau Ceti |  |
+| `AddCircle.coe_singularCohomologyPiExteriorPowerEquiv_symm_singularCup` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/AddCircle/Pi.lean`, line 325 | `ex:cohomology-rings-tori` | Tau Ceti |  |
+| `AddCircle.finrank_singularCohomology_pi` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/AddCircle/Pi.lean`, line 241 | `ex:cohomology-rings-tori` | Tau Ceti |  |
 | `AddCircle.isAddTorsion_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 694 | `ex:torsion-submodules` | Tau Ceti |  |
+| `AddCircle.singularCohomologyPiExteriorPowerEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/AddCircle/Pi.lean`, line 266 | `ex:cohomology-rings-tori` | Tau Ceti |  |
 | `AddValuation.eq_ofNorm_of_norm_eq_rpow` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 354 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
 | `AddValuation.norm_eq_rpow_neg_ofNorm_of_ne_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 346 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
 | `AddValuation.ofNorm` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 195 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
@@ -20582,6 +20587,7 @@ group.
 | `ContinuousLinearMapWOT.isCompact_image_ofCLM_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/WeakOperatorTopology/Compact.lean`, line 97 | `thm:wot-ball-compact` | Tau Ceti |  |
 | `ContinuousMap.Homotopic.homologyMap_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean`, line 330 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
 | `ContinuousMap.HomotopyEquiv.eulerChar_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/FiniteCWType.lean`, line 206 | `prop:euler-characteristic-properties` | Tau Ceti |  |
+| `ContinuousMap.HomotopyEquiv.isIso_singularCohomologyMap` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean`, line 141 | `prop:cohomology-ring` | Tau Ceti |  |
 | `ContinuousMap.HomotopyEquiv.singularCohomologyIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean`, line 149 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
 | `ContinuousMap.HomotopyEquiv.singularHomologyIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean`, line 247 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
 | `ContinuousMap.exists_apply_eq_of_homotopic_id` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LefschetzNumber/FixedPoint.lean`, line 200 | `thm:lefschetz-fixed-point-theorem` | Tau Ceti |  |
@@ -20954,6 +20960,7 @@ group.
 | `HomologicalComplex₂.total_map_flip_totalFlipIso_hom` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/TotalComplex/Basic.lean`, line 278 | `prop:properties-of-total-complexes` | Tau Ceti |  |
 | `HomotopyGroup.bijective_hurewicz` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Homotopy/Hurewicz/Absolute.lean`, line 164 | `thm:hurewicz` | Tau Ceti |  |
 | `HomotopyGroup.bijective_hurewiczIntHom_of_simplyConnectedSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Homotopy/Hurewicz/Absolute.lean`, line 218 | `thm:hurewicz` | Tau Ceti |  |
+| `HomotopyGroup.bijective_map_iff_bijective_mapOfEq` | Tau Ceti | theorem | `TauCeti/Topology/Homotopy/HomotopyGroup/Map.lean`, line 313 | `cor:fundamental-group-skeletons` | Tau Ceti |  |
 | `HomotopyGroup.hurewiczAddEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Homotopy/Hurewicz/Absolute.lean`, line 182 | `thm:hurewicz` | Tau Ceti |  |
 | `Ideal.FG.isAssociatedPrime_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/Ideal/AssociatedPrime/Basic.lean`, line 222 | `def:associated-prime-ideal` | Tau Ceti |  |
 | `Ideal.IsPrimitive` | Tau Ceti | def | `TauCeti/RingTheory/Ideal/Primitive.lean`, line 42 | `def:primitive-ideal-space` | Tau Ceti |  |
@@ -21026,11 +21033,16 @@ group.
 | `IsConj.exists_mem_unitary_mul_mul_star_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Unitary/Polar.lean`, line 94 | `thm:similar-normal-elements` | Tau Ceti |  |
 | `IsCoveringMap.comp` | Tau Ceti | theorem | `TauCeti/Topology/Covering/Comp.lean`, line 154 | `prop:maps-between-coverings` | Tau Ceti |  |
 | `IsCoveringMap.existsUnique_continuousMap_comp_eq_of_range_le` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Pointed/Basic.lean`, line 88 | `thm:classification-of-connected-coverings` | Tau Ceti |  |
+| `IsCoveringMap.exists_homeomorph_comp_eq_iff_exists_range_eq_map_conj` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Unpointed.lean`, line 144 | `thm:classification-of-connected-coverings` | Tau Ceti |  |
 | `IsCoveringMap.exists_homeomorph_comp_eq_iff_range_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Pointed/Basic.lean`, line 147 | `thm:classification-of-connected-coverings` | Tau Ceti |  |
+| `IsCoveringMap.exists_homeomorph_comp_eq_of_card_fiber_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Cyclic.lean`, line 54 | `ex:coverings-of-circle-and-torus` | Tau Ceti |  |
 | `IsCoveringMap.exists_homeomorph_comp_eq_of_simplyConnectedSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Pointed/Basic.lean`, line 258 | `prop:universal-property-of-universal-covering` | Tau Ceti |  |
+| `IsCoveringMap.exists_homeomorph_comp_eq_quotientMapOfLE` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Torus/Cover.lean`, line 139 | `ex:coverings-of-circle-and-torus` | Tau Ceti |  |
 | `IsCoveringMap.exists_isCoveringMap_comp_eq_iff_range_le` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Intermediate.lean`, line 73 | `thm:classification-of-connected-coverings` | Tau Ceti |  |
-| `IsCoveringMap.of_comp_eq` | Tau Ceti | theorem | `TauCeti/Topology/Covering/Factorization.lean`, line 109 | `prop:maps-between-coverings` | Tau Ceti |  |
+| `IsCoveringMap.isRegular_iff_normal_range` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Regular.lean`, line 49 | `prop:universal-property-of-universal-covering` | Tau Ceti |  |
+| `IsCoveringMap.of_comp_eq` | Tau Ceti | theorem | `TauCeti/Topology/Covering/Factorization.lean`, line 109 | `prop:maps-between-coverings`, `prop:universal-property-of-universal-covering` | Tau Ceti |  |
 | `IsCoveringMap.semilocallySimplyConnectedSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Covering.lean`, line 118 | `prop:semilocally-simply-connected-spaces` | Tau Ceti |  |
+| `IsCoveringMap.surjective` | Tau Ceti | theorem | `TauCeti/Topology/Covering/Clopen.lean`, line 173 | `prop:maps-between-coverings`, `thm:classification-of-connected-coverings` | Tau Ceti |  |
 | `IsIdempotentElem.exists_isStarProjection_mul_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/DedekindFinite.lean`, line 93 | `thm:idempotents-projections` | Tau Ceti |  |
 | `IsIdempotentElem.exp_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/Exponential.lean`, line 222 | `ex:exponentials` | Tau Ceti |  |
 | `IsIdempotentElem.isCompl_span_singleton_one_sub` | Tau Ceti | theorem | `TauCeti/RingTheory/Idempotents/Primitive/Basic.lean`, line 392 | `thm:principal-right-ideal-lattice`, `thm:regular-characterisations` | Tau Ceti |  |
@@ -21405,6 +21417,7 @@ group.
 | `Matrix.leadsTo_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Communication.lean`, line 99 | `prop:irreducible-matrix-partition` | Tau Ceti |  |
 | `Matrix.lie_single_lie_single_of_ne` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Matrix/Single.lean`, line 81 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `Matrix.lie_single_single` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Matrix/Single.lean`, line 43 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `Matrix.low_eq_low_of_eq_mul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ColumnReduction.lean`, line 330 | `thm:betti-numbers-by-reduction` | Tau Ceti |  |
 | `Matrix.map_charpoly_kronecker` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean`, line 114 | `thm:eigenvalues-of-kronecker-products` | Tau Ceti |  |
 | `Matrix.map_mem_unitary` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/UnitaryGroup/Basic.lean`, line 120 | `prop:rules-for-classical-groups` | Tau Ceti |  |
 | `Matrix.mem_orthogonalGroup_iff_dotProduct_mulVec` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/OrthogonalGroup/Basic.lean`, line 137 | `prop:isometry-groups-of-standard-forms` | Tau Ceti |  |
@@ -21757,7 +21770,7 @@ group.
 | `PositiveLinearMap.toCompletelyPositiveMapOfCommDomain` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Commutative.lean`, line 256 | `ex:completely-positive` | Tau Ceti |  |
 | `PowerSeries.adicEval₂Hom` | Tau Ceti | def | `TauCeti/RingTheory/PowerSeries/Evaluation.lean`, line 355 | `prop:p-adic-integers-power-series` | Tau Ceti |  |
 | `PowerSeries.adicEval₂Hom_X` | Tau Ceti | theorem | `TauCeti/RingTheory/PowerSeries/Evaluation.lean`, line 382 | `prop:p-adic-integers-power-series` | Tau Ceti |  |
-| `PreAbstractSimplicialComplex.SimplicialMap.IsSimplicialApproximation.homotopic` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/Realization/SimplicialApproximation.lean`, line 319 | `thm:simplicial-approximation` | Tau Ceti |  |
+| `PreAbstractSimplicialComplex.SimplicialMap.homotopic_realizationMap_of_image_union_image_mem` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/Realization/SimplicialApproximation.lean`, line 230 | `prop:ordered-and-oriented-chains` | Tau Ceti |  |
 | `Projectivization.affineChart` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 152 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
 | `Projectivization.affineChart_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 185 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
 | `Projectivization.affineChart_source` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 175 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
@@ -22129,6 +22142,8 @@ group.
 | `Subgroup.properlyDiscontinuousSMul_iff_discreteTopology` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Group/DiscontinuousSubgroup.lean`, line 116 | `prop:hyperbolic-isometry-group`, `thm:kleinian-action` | Tau Ceti |  |
 | `Subgroup.quotientEquivOfConjAct` | Tau Ceti | def | `TauCeti/Algebra/GroupAction/CosetRepresentation.lean`, line 102 | `prop:transitive-actions-cosets` | Tau Ceti |  |
 | `Subgroup.quotientEquivOfConjAct_smul` | Tau Ceti | theorem | `TauCeti/Algebra/GroupAction/CosetRepresentation.lean`, line 122 | `prop:transitive-actions-cosets` | Tau Ceti |  |
+| `Subgroup.rank_add_index_eq_index_mul_rank_add_one` | Tau Ceti | theorem | `TauCeti/GroupTheory/FreeGroup/Schreier.lean`, line 81 | `cor:coverings-of-graphs` | Tau Ceti |  |
+| `Subgroup.rank_sub_one_eq_index_mul_rank_sub_one` | Tau Ceti | theorem | `TauCeti/GroupTheory/FreeGroup/Schreier.lean`, line 93 | `cor:coverings-of-graphs` | Tau Ceti |  |
 | `Subgroup.smul_limitSet` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 123 | `prop:limit-set-properties` | Tau Ceti |  |
 | `Subgroup.sum_localMultiplicity_compactifiedQuotientMap_fiber_ofCusp` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Degree.lean`, line 104 | `prop:cusps-finite-index` | Tau Ceti |  |
 | `Submodule.IsSubtractive` | Tau Ceti | def | `TauCeti/Algebra/Module/Submodule/Subtractive.lean`, line 34 | `def:semiring-ideal` | Tau Ceti |  |
@@ -22261,6 +22276,7 @@ group.
 | `TauCeti.Amenable.of_surjective` | Tau Ceti | theorem | `TauCeti/GroupTheory/Amenable/Discrete.lean`, line 240 | `thm:amenable-permanence` | Tau Ceti |  |
 | `TauCeti.ApproximatelyUnitarilyEquivalent.projectionKZero_map_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/ApproximateUnitaryEquivalence/KZero.lean`, line 76 | `thm:k-zero-homotopy` | Tau Ceti |  |
 | `TauCeti.ArithmeticFunction.sigmaC_natCast` | Tau Ceti | theorem | `TauCeti/NumberTheory/ArithmeticFunction/Sigma/Complex.lean`, line 158 | `prop:dirichlet-series-examples` | Tau Ceti |  |
+| `TauCeti.AssociatedBundle.lerayHirsch_bijective_of_fiberInclusion` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/LerayHirsch/Associated.lean`, line 123 | `thm:leray-hirsch` | Tau Ceti |  |
 | `TauCeti.AugmentationIdeal.singleSub` | Tau Ceti | def | `TauCeti/RepresentationTheory/Homological/Augmentation/Basic.lean`, line 316 | `lem:augmentation-ideal` | Tau Ceti |  |
 | `TauCeti.AugmentationIdeal.span_range_singleSub_eq_top` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Homological/Augmentation/Basic.lean`, line 380 | `lem:augmentation-ideal` | Tau Ceti |  |
 | `TauCeti.BilinForm.IsIsometry.det_eq_one_of_isAlt` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/Isometry.lean`, line 597 | `thm:determinant-of-symplectic-matrices` | Tau Ceti |  |
@@ -22351,7 +22367,11 @@ group.
 | `TauCeti.CategoryTheory.isEquivalenceRelation_iff` | Tau Ceti | theorem | `TauCeti/CategoryTheory/EquivalenceRelation.lean`, line 98 | `def:barr-exact-category` | Tau Ceti |  |
 | `TauCeti.CategoryTheory.quotientSheaf.kernelPair` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Sites/QuotientSheaf.lean`, line 195 | `prop:topos-properties` | Tau Ceti |  |
 | `TauCeti.ChainComplex.capChain` | Tau Ceti | def | `TauCeti/Algebra/Homology/Monoidal/Cap/Basic.lean`, line 84 | `def:cap-product` | Tau Ceti |  |
-| `TauCeti.ChainComplex.cupCochain` | Tau Ceti | def | `TauCeti/Algebra/Homology/Monoidal/Cup.lean`, line 98 | `def:cup-product` | Tau Ceti |  |
+| `TauCeti.ChainComplex.capChain_comp` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Monoidal/Cap/Kronecker.lean`, line 75 | `prop:cap-product-rules` | Tau Ceti |  |
+| `TauCeti.ChainComplex.capChain_comp_d` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Monoidal/Cap/Basic.lean`, line 98 | `prop:cap-product-rules` | Tau Ceti |  |
+| `TauCeti.ChainComplex.capChain_naturality` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Monoidal/Cap/Basic.lean`, line 132 | `prop:cap-product-rules` | Tau Ceti |  |
+| `TauCeti.ChainComplex.cupCochain` | Tau Ceti | def | `TauCeti/Algebra/Homology/Monoidal/Cup.lean`, line 98 | `def:cup-product`, `prop:cohomology-ring` | Tau Ceti |  |
+| `TauCeti.ChainComplex.d_comp_cupCochain` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Monoidal/Cup.lean`, line 115 | `prop:cohomology-ring` | Tau Ceti |  |
 | `TauCeti.ChainComplex.exact_extToHomology_kronecker` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/UniversalCoefficient/Basic.lean`, line 224 | `thm:universal-coefficients` | Tau Ceti |  |
 | `TauCeti.ChainComplex.extToHomology_injective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/UniversalCoefficient/Basic.lean`, line 197 | `thm:universal-coefficients` | Tau Ceti |  |
 | `TauCeti.ChainComplex.kronecker` | Tau Ceti | def | `TauCeti/Algebra/Homology/Kronecker.lean`, line 107 | `prop:evaluation-pairing` | Tau Ceti |  |
@@ -22393,7 +22413,6 @@ group.
 | `TauCeti.ConnectedCoverClass.mem_range_monodromyClass_iff` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Classes.lean`, line 177 | `prop:coverings-with-finitely-many-sheets` | Tau Ceti |  |
 | `TauCeti.ConnectedCoverClass.monodromyClass` | Tau Ceti | def | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Classes.lean`, line 90 | `prop:coverings-with-finitely-many-sheets` | Tau Ceti |  |
 | `TauCeti.ConnectedCoverClass.monodromyClass_injective` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Classes.lean`, line 128 | `prop:coverings-with-finitely-many-sheets` | Tau Ceti |  |
-| `TauCeti.ConnectedCoveringSpace.monodromyEquivalence` | Tau Ceti | def | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Equivalence.lean`, line 158 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
 | `TauCeti.ConnectedSum` | Tau Ceti | def | `TauCeti/Geometry/Manifold/ConnectedSum/Basic.lean`, line 212 | `def:connected-sum` | Tau Ceti |  |
 | `TauCeti.ConnectedSum.compactSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/ConnectedSum/Topology.lean`, line 92 | `prop:gluing-along-spheres` | Tau Ceti |  |
 | `TauCeti.ConnectedSum.connectedSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/ConnectedSum/Topology.lean`, line 131 | `prop:gluing-along-spheres` | Tau Ceti |  |
@@ -22428,9 +22447,12 @@ group.
 | `TauCeti.ConvexSubgroup.quotientIsOrderedMonoid` | Tau Ceti | instance | `TauCeti/Algebra/Order/Group/ConvexSubgroup.lean`, line 621 | `prop:convex-quotient` | Tau Ceti |  |
 | `TauCeti.ConvexSubgroup.quotientLinearOrder` | Tau Ceti | instance | `TauCeti/Algebra/Order/Group/ConvexSubgroup.lean`, line 599 | `prop:convex-quotient` | Tau Ceti |  |
 | `TauCeti.ConvexSubgroup.quotient_le_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Order/Group/ConvexSubgroup.lean`, line 606 | `prop:convex-quotient` | Tau Ceti |  |
-| `TauCeti.CoveringSpace.exists_monodromyFunctor_iso` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Equivalence.lean`, line 178 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
-| `TauCeti.CoveringSpace.monodromyEquivalence` | Tau Ceti | def | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Equivalence.lean`, line 205 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
-| `TauCeti.CoveringSpace.monodromyFunctor_isEquivalence` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Monodromy/Equivalence.lean`, line 200 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
+| `TauCeti.CoveringSpace.exists_monodromyFunctor_iso_of_locallyPathConnectedSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Components.lean`, line 62 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
+| `TauCeti.CoveringSpace.fiberActionEquivalence` | Tau Ceti | def | `TauCeti/AlgebraicTopology/UniversalCover/Classification/FundamentalGroupAction.lean`, line 175 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
+| `TauCeti.CoveringSpace.isTransitiveAction_fiberAction_iff_connectedSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Connected.lean`, line 71 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
+| `TauCeti.CoveringSpace.monodromyEquivalenceOfLocallyPathConnectedSpace` | Tau Ceti | def | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Components.lean`, line 96 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
+| `TauCeti.CoveringSpace.monodromyFunctor_faithful` | Tau Ceti | instance | `TauCeti/Topology/Covering/Monodromy/Basic.lean`, line 106 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
+| `TauCeti.CoveringSpace.monodromyFunctor_full` | Tau Ceti | instance | `TauCeti/Topology/Covering/Monodromy/Full.lean`, line 37 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
 | `TauCeti.CuntzLE` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean`, line 69 | `def:cuntz-subequivalence` | Tau Ceti |  |
 | `TauCeti.CuntzLE.of_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean`, line 213 | `prop:cuntz-subequivalence` | Tau Ceti |  |
 | `TauCeti.CuntzLE.refl` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean`, line 116 | `prop:cuntz-subequivalence` | Tau Ceti |  |
@@ -22439,6 +22461,8 @@ group.
 | `TauCeti.CuspidalCurveExample.not_isIntegrallyClosed` | Tau Ceti | theorem | `TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean`, line 159 | `ex:integral-extensions` | Tau Ceti |  |
 | `TauCeti.CuspidalCurveExample.param` | Tau Ceti | def | `TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean`, line 89 | `ex:integral-extensions` | Tau Ceti |  |
 | `TauCeti.CuspidalCurveExample.param_injective` | Tau Ceti | theorem | `TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean`, line 121 | `ex:integral-extensions` | Tau Ceti |  |
+| `TauCeti.Deck.IsRegular.deckFundamentalGroupEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/UniversalCover/Deck/FundamentalGroup/Opposite.lean`, line 62 | `prop:universal-property-of-universal-covering` | Tau Ceti |  |
+| `TauCeti.Deck.IsRegular.isQuotientCoveringMap` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Deck/Quotient/Covering.lean`, line 52 | `prop:universal-property-of-universal-covering` | Tau Ceti |  |
 | `TauCeti.DeligneTorus.tautologicalSplitting` | Tau Ceti | def | `TauCeti/Algebra/AlgebraicGroup/DeligneTorus/Tautological.lean`, line 186 | `ex:tensor-products-of-fields` | Tau Ceti |  |
 | `TauCeti.DeligneTorus.tautologicalSplitting_tmul` | Tau Ceti | theorem | `TauCeti/Algebra/AlgebraicGroup/DeligneTorus/Tautological.lean`, line 190 | `ex:tensor-products-of-fields` | Tau Ceti |  |
 | `TauCeti.DerivedCategory.Bounded.Qh` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/Bounded/Localization.lean`, line 60 | `thm:bounded-derived-categories` | Tau Ceti |  |
@@ -23432,8 +23456,12 @@ group.
 | `TauCeti.OrderedSimplicialChain.boundary` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/ChainComplex.lean`, line 156 | `def:simplicial-homology` | Tau Ceti |  |
 | `TauCeti.OrderedSimplicialChain.boundary_boundary` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/ChainComplex.lean`, line 203 | `prop:oriented-chains` | Tau Ceti |  |
 | `TauCeti.OrderedSimplicialChain.boundary_tupleChain` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean`, line 233 | `prop:oriented-chains` | Tau Ceti |  |
+| `TauCeti.OrderedSimplicialChain.map_tupleChain` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean`, line 328 | `prop:oriented-chains` | Tau Ceti |  |
 | `TauCeti.OrderedSimplicialChain.tupleChain` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean`, line 129 | `prop:oriented-chains` | Tau Ceti |  |
+| `TauCeti.OrderedSimplicialChain.tupleChain_comp_perm` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean`, line 152 | `prop:oriented-chains` | Tau Ceti |  |
+| `TauCeti.OrderedSimplicialChain.tupleChain_eq_zero_of_not_injective` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean`, line 166 | `prop:oriented-chains` | Tau Ceti |  |
 | `TauCeti.OrderedSimplicialComplexCat.chains` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean`, line 425 | `prop:oriented-chains` | Tau Ceti |  |
+| `TauCeti.OrderedSimplicialComplexCat.homologyIsoSingularHomology` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/Realization/CWComplex/Naturality.lean`, line 305 | `thm:simplicial-and-singular-homology` | Tau Ceti |  |
 | `TauCeti.PDE.CaccioppoliAbove` | Tau Ceti | def | `TauCeti/Analysis/PDE/Regularity/LocalBoundedness/DeGiorgiClass.lean`, line 71 | `def:de-giorgi-class` | Tau Ceti |  |
 | `TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_frontierTraceOfIsLipschitzDomain_ae_eq_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 893 | `thm:mixed-problem` | Tau Ceti |  |
 | `TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative.lean`, line 510 | `cor:dirichlet-fredholm-alternative` | Tau Ceti |  |
@@ -23741,8 +23769,10 @@ group.
 | `TauCeti.ProjectionMonoid.mk_add_of_mul_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Basic.lean`, line 250 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `TauCeti.ProjectionMonoid.mk_eq_mk_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Basic.lean`, line 115 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `TauCeti.ProjectionMonoid.mk_fromBlocks` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Basic.lean`, line 241 | `prop:matrix-projections-sum` | Tau Ceti |  |
+| `TauCeti.ProjectiveBundle` | Tau Ceti | abbrev | `TauCeti/Topology/VectorBundle/Projectivization/Basic.lean`, line 98 | `thm:cohomology-projective-bundles` | Tau Ceti |  |
+| `TauCeti.ProjectiveBundle.fiberHomeomorph` | Tau Ceti | def | `TauCeti/Topology/VectorBundle/Projectivization/Basic.lean`, line 106 | `thm:cohomology-projective-bundles` | Tau Ceti |  |
 | `TauCeti.ProjectiveBundle.injective_singularCohomologyMap_projHom` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/LerayHirsch/RealProjective.lean`, line 197 | `thm:cohomology-projective-bundles` | Tau Ceti |  |
-| `TauCeti.ProjectiveBundle.lerayHirsch_singularCohomologyPow_bijective` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/LerayHirsch/RealProjective.lean`, line 182 | `thm:cohomology-projective-bundles` | Tau Ceti |  |
+| `TauCeti.ProjectiveBundle.lerayHirsch_singularCohomologyPow_modTwoLineClass_bijective` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/Projectivization/LineClass.lean`, line 322 | `thm:cohomology-projective-bundles` | Tau Ceti |  |
 | `TauCeti.ProjectiveTensor.comm` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/TensorProduct/Associator.lean`, line 63 | `cor:projective-tensor-dual` | Tau Ceti |  |
 | `TauCeti.ProjectiveTensor.image_mapL_ball` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/TensorProduct/Quotient.lean`, line 112 | `prop:projective-tensor-operators` | Tau Ceti |  |
 | `TauCeti.ProjectiveTensor.liftIsometry` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/TensorProduct/ProjectiveSeminorm.lean`, line 412 | `cor:projective-tensor-dual` | Tau Ceti |  |
@@ -23777,9 +23807,12 @@ group.
 | `TauCeti.QuadraticOrder.toSubalgebra_eq_integralClosure_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/QuadraticOrder/Basic.lean`, line 277 | `thm:quadratic-fields` | Tau Ceti |  |
 | `TauCeti.Quaternion.complexTensorAlgEquivMatrix` | Tau Ceti | def | `TauCeti/Algebra/CentralSimple/Quaternion.lean`, line 118 | `ex:tensor-products-of-fields` | Tau Ceti |  |
 | `TauCeti.RealProjectiveSpace.Infinite.singularCohomologyAlgEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology/Infinite.lean`, line 210 | `thm:cohomology-projective-spaces` | Tau Ceti |  |
+| `TauCeti.RealProjectiveSpace.finrank_modTwoCohomology` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology/Ring.lean`, line 110 | `thm:cohomology-projective-spaces` | Tau Ceti |  |
 | `TauCeti.RealProjectiveSpace.isLocalDiffeomorph_homeomorphProjectivization_comp_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Projectivization/RealSphereCover.lean`, line 39 | `ex:smooth-maps` | Tau Ceti |  |
 | `TauCeti.RealProjectiveSpace.isQuotientCoveringMap_sphereProjectivizationCover` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/RealProjective/SphereCover.lean`, line 82 | `prop:projective-space-smooth-structure` | Tau Ceti |  |
 | `TauCeti.RealProjectiveSpace.singularCohomologyAlgEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology/Ring.lean`, line 366 | `thm:cohomology-projective-spaces` | Tau Ceti |  |
+| `TauCeti.RealProjectiveSpace.singularCup_self_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology/Basic.lean`, line 198 | `ex:cohomology-rings-surfaces` | Tau Ceti |  |
+| `TauCeti.RealProjectiveSpace.span_singleton_eq_top_iff` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology/Ring.lean`, line 124 | `thm:cohomology-projective-spaces` | Tau Ceti |  |
 | `TauCeti.RealProjectiveSpace.sphereProjectivizationCover_apply` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/RealProjective/SphereCover.lean`, line 75 | `prop:projective-space-smooth-structure` | Tau Ceti |  |
 | `TauCeti.RelationalConfiguration` | Tau Ceti | def | `TauCeti/ModelTheory/RelationalConfiguration/Basic.lean`, line 84 | `def:logic-action` | Tau Ceti |  |
 | `TauCeti.RelationalConfiguration.BorelComplete` | Tau Ceti | def | `TauCeti/ModelTheory/RelationalConfiguration/BorelComplete.lean`, line 79 | `def:borel-complete` | Tau Ceti |  |
@@ -24028,16 +24061,11 @@ group.
 | `TauCeti.UnitizationKZero.range_map_eq_ker_map` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/KZero/Exact.lean`, line 87 | `thm:k-zero-half-exact` | Tau Ceti |  |
 | `TauCeti.UnitizationKZero.unitalEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/UnitalComparison.lean`, line 93 | `prop:k-zero-unital` | Tau Ceti |  |
 | `TauCeti.UniversalCover` | Tau Ceti | structure | `TauCeti/AlgebraicTopology/UniversalCover/Basic.lean`, line 70 | `thm:universal-covering-space` | Tau Ceti |  |
-| `TauCeti.UniversalCover.actionCoveringSpaceFiberIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/UniversalCover/Classification/ActionCover/Functor.lean`, line 71 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
-| `TauCeti.UniversalCover.actionCoveringSpaceFunctor` | Tau Ceti | def | `TauCeti/AlgebraicTopology/UniversalCover/Classification/ActionCover/Functor.lean`, line 48 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
-| `TauCeti.UniversalCover.actionCoveringSpaceFunctor_isEquivalence` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/UniversalCover/Classification/ActionCover/Functor.lean`, line 147 | `thm:coverings-and-groupoid-actions` | Tau Ceti |  |
-| `TauCeti.UniversalCover.deckFundamentalGroupEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/UniversalCover/Deck/FundamentalGroup/UniversalCover.lean`, line 117 | `prop:universal-property-of-universal-covering` | Tau Ceti |  |
 | `TauCeti.UniversalCover.existsUnique_subgroup_homeomorph_subgroupQuotient` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Bijection.lean`, line 99 | `thm:classification-of-connected-coverings` | Tau Ceti |  |
-| `TauCeti.UniversalCover.exists_homeomorph_subgroupQuotient_comp_eq_iff_exists_eq_map_conj` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Bijection.lean`, line 132 | `thm:classification-of-connected-coverings` | Tau Ceti |  |
 | `TauCeti.UniversalCover.isCoveringMap` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Covering.lean`, line 60 | `thm:universal-covering-space` | Tau Ceti |  |
 | `TauCeti.UniversalCover.isCoveringMap_subgroupQuotientProj` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Existence.lean`, line 64 | `thm:classification-of-connected-coverings` | Tau Ceti |  |
+| `TauCeti.UniversalCover.isOpen_sheet` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Basic.lean`, line 349 | `thm:universal-covering-space` | Tau Ceti |  |
 | `TauCeti.UniversalCover.isQuotientCoveringMap` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Action.lean`, line 177 | `thm:universal-covering-space` | Tau Ceti |  |
-| `TauCeti.UniversalCover.isRegular_proj` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Deck/FundamentalGroup/UniversalCover.lean`, line 106 | `prop:universal-property-of-universal-covering` | Tau Ceti |  |
 | `TauCeti.UniversalCover.range_mapOfEq_subgroupCover` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Intermediate.lean`, line 124 | `thm:classification-of-connected-coverings` | Tau Ceti |  |
 | `TauCeti.UniversalCover.simplyConnectedSpace` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/UniversalCover/Covering.lean`, line 212 | `thm:universal-covering-space` | Tau Ceti |  |
 | `TauCeti.UniversalCover.subgroupCover` | Tau Ceti | def | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Existence.lean`, line 116 | `thm:classification-of-connected-coverings` | Tau Ceti |  |
@@ -24526,6 +24554,7 @@ group.
 | `TauCeti.analyticSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 189 | `thm:borel-graph` | Tau Ceti |  |
 | `TauCeti.apply_add_eq_zero_of_le_div_sub_rpow_mul_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/Stampacchia.lean`, line 99 | `lem:stampacchia-iteration` | Tau Ceti |  |
 | `TauCeti.apply_eq_zero_of_comp_swap_castSucc_succ_eq_neg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Alternating/Basic.lean`, line 109 | `prop:alternating-characterisations` | Tau Ceti |  |
+| `TauCeti.apply_map_cellPreimageEquiv_symm` | Tau Ceti | theorem | `TauCeti/Topology/CWComplex/Classical/Covering.lean`, line 468 | `thm:coverings-of-cw-complexes` | Tau Ceti |  |
 | `TauCeti.baire` | Tau Ceti | def | `TauCeti/MeasureTheory/Constructions/Baire/Basic.lean`, line 52 | `def:baire-functions`, `def:baire-sets` | Tau Ceti |  |
 | `TauCeti.baire_eq_borel` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Baire/Basic.lean`, line 84 | `def:baire-sets` | Tau Ceti |  |
 | `TauCeti.ballGreenKernel` | Tau Ceti | def | `TauCeti/Analysis/PDE/GreenFunction/Ball.lean`, line 310 | `thm:green-function-ball` | Tau Ceti |  |
@@ -24562,6 +24591,7 @@ group.
 | `TauCeti.bochnerDualEquivOfAtoms` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/Atom.lean`, line 352 | `lem:finite-sum-duality` | Tau Ceti |  |
 | `TauCeti.boundaryMatrix` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Persistence/BoundaryMatrix.lean`, line 49 | `thm:betti-numbers-by-reduction` | Tau Ceti |  |
 | `TauCeti.braidEquivalent_of_isReduced_wordProd_eq` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Matsumoto.lean`, line 83 | `thm:coxeter-braid-moves` | Tau Ceti |  |
+| `TauCeti.capChain_unit` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Cap/Unit.lean`, line 74 | `prop:cap-product-rules` | Tau Ceti |  |
 | `TauCeti.card_classes_alternatingGroupFourClassData` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean`, line 91 | `ex:alternating-group-four` | Tau Ceti |  |
 | `TauCeti.card_cuspOrbit_Gamma_two` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean`, line 125 | `ex:congruence-subgroup-cusps`, `ex:signatures-modular-subgroups` | Tau Ceti |  |
 | `TauCeti.card_frobeniusFixedSubfield` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 124 | `ex:frobenius-not-closed` | Tau Ceti |  |
@@ -24716,6 +24746,7 @@ group.
 | `TauCeti.eulerChar_torus` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Torus.lean`, line 50 | `ex:euler-characteristics` | Tau Ceti |  |
 | `TauCeti.eulerChar_union_add_eulerChar_inter` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/MayerVietoris.lean`, line 93 | `prop:euler-characteristic-properties` | Tau Ceti |  |
 | `TauCeti.eventually_gt_of_deriv_deriv_neg` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 205 | `thm:higher-derivative-test` | Tau Ceti |  |
+| `TauCeti.eventually_isZero_singularHomology_complexBasePair` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Singular.lean`, line 70 | `thm:euler-characteristic-cw-complexes` | Tau Ceti |  |
 | `TauCeti.eventually_lt_of_deriv_deriv_pos` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 197 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.eventually_mem_maximalIntegralCurveInterval` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 250 | `lem:local-integral-curves` | Tau Ceti |  |
 | `TauCeti.exactAt_orderedSimplicialChainComplex_of_cone` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/Acyclic.lean`, line 239 | `prop:homology-of-cones` | Tau Ceti |  |
@@ -24728,10 +24759,12 @@ group.
 | `TauCeti.exists_analyticOnNhd_eqOn_sdiff_setOf_forall_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/RiemannExtension.lean`, line 221 | `thm:riemann-extension-several-variables` | Tau Ceti |  |
 | `TauCeti.exists_analyticOnNhd_eqOn_sdiff_singleton` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Hartogs.lean`, line 328 | `cor:isolated-singularities-several-variables` | Tau Ceti |  |
 | `TauCeti.exists_analyticOnNhd_prod_ball_eqOn_sdiff_prod_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Hartogs.lean`, line 153 | `thm:hartogs-extension` | Tau Ceti |  |
+| `TauCeti.exists_connectedPointedCoverClass_equiv_index` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Pointed/Equivalence.lean`, line 317 | `prop:coverings-with-finitely-many-sheets` | Tau Ceti |  |
 | `TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 184 | `prop:sobolev-interior-continuity` | Tau Ceti |  |
 | `TauCeti.exists_contMDiffMap_isProperMap_nonneg` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Exhaustion.lean`, line 94 | `prop:smooth-exhaustion` | Tau Ceti |  |
 | `TauCeti.exists_continuousOn_frontier_not_exists_harmonicOnNhd_eqOn_frontier` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 250 | `prop:isolated-boundary-point` | Tau Ceti |  |
 | `TauCeti.exists_continuousOn_inner_eq_zero_and_ne_zero_iff_odd` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Degree/HairyBall.lean`, line 158 | `ex:vector-fields` | Tau Ceti |  |
+| `TauCeti.exists_continuous_injective_fin_of_compactSpace` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/TrivialEmbedding.lean`, line 138 | `thm:cohomology-projective-bundles` | Tau Ceti |  |
 | `TauCeti.exists_convexOn_forall_not_differentiableAt_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SingularSet/CMinusC.lean`, line 374 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
 | `TauCeti.exists_countable_isCMinusCHypersurface_cover_not_subsingleton_subdifferential` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SingularSet/CMinusC.lean`, line 287 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
 | `TauCeti.exists_det_ne_zero_mul_eq_mul_companionFinTwo` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/RationalCanonicalFormFinTwo.lean`, line 130 | `thm:rational-canonical-form` | Tau Ceti |  |
@@ -24797,6 +24830,7 @@ group.
 | `TauCeti.exists_tendsto_atTop_of_setOf_mapClusterPt_subset` | Tau Ceti | theorem | `TauCeti/Topology/OmegaLimit.lean`, line 98 | `cor:convergence-to-a-totally-disconnected-set` | Tau Ceti |  |
 | `TauCeti.exists_tendsto_atTop_of_setOf_mapClusterPt_subset_of_isTotallyDisconnected` | Tau Ceti | theorem | `TauCeti/Topology/OmegaLimit.lean`, line 84 | `cor:convergence-to-a-totally-disconnected-set` | Tau Ceti |  |
 | `TauCeti.exists_tendsto_sum_smul_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Mazur.lean`, line 97 | `cor:weak-convex-combinations`, `thm:mazur` | Tau Ceti |  |
+| `TauCeti.exists_trivialization_baseSet_eq_univ_of_contractibleSpace` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/Contractible.lean`, line 123 | `lem:bundles-over-cubes` | Tau Ceti |  |
 | `TauCeti.exists_unit_conj_of_algEquiv` | Tau Ceti | theorem | `TauCeti/Algebra/CentralSimple/SkolemNoether.lean`, line 134 | `thm:skolem-noether` | Tau Ceti |  |
 | `TauCeti.exists_w1p_value_eq_log_log_not_memLp_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 348 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.exteriorPower.coe_prodEquivTensor_symm_lof_tmul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/Prod/Basic.lean`, line 347 | `prop:exterior-algebra-direct-sum` | Tau Ceti |  |
@@ -24815,6 +24849,7 @@ group.
 | `TauCeti.finite_cwComplexPreimage` | Tau Ceti | theorem | `TauCeti/Topology/CWComplex/Classical/Covering.lean`, line 483 | `thm:coverings-of-cw-complexes` | Tau Ceti |  |
 | `TauCeti.finite_dirichletCompetitors` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 124 | `thm:dirichlet-domain-half-planes` | Tau Ceti |  |
 | `TauCeti.finite_setOf_dirichletFace_inter_nonempty` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean`, line 84 | `prop:dirichlet-faces` | Tau Ceti |  |
+| `TauCeti.finite_singularHomology_complexBasePair` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Singular.lean`, line 84 | `thm:euler-characteristic-cw-complexes` | Tau Ceti |  |
 | `TauCeti.finitelyRepresentable_doubleDual` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/LocalReflexivity.lean`, line 396 | `prop:finitely-representable` | Tau Ceti |  |
 | `TauCeti.finitelyRepresentable_iff_banachMazurDist_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/FinitelyRepresentable.lean`, line 296 | `def:finitely-representable` | Tau Ceti |  |
 | `TauCeti.finrank_biSup_eq_sum_finrank_of_iSupIndep` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/DirectSum.lean`, line 84 | `prop:rank-of-submodules-and-quotients` | Tau Ceti |  |
@@ -24823,6 +24858,7 @@ group.
 | `TauCeti.finrank_iSup_eq_sum_finrank_of_iSupIndep` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/DirectSum.lean`, line 72 | `prop:rank-of-submodules-and-quotients` | Tau Ceti |  |
 | `TauCeti.finrank_mul_finrank_centralizer_of_isSimpleRing_tensorProduct_mulOpposite` | Tau Ceti | theorem | `TauCeti/Algebra/CentralSimple/Centralizer/Basic.lean`, line 315 | `thm:double-centraliser` | Tau Ceti |  |
 | `TauCeti.finrank_tangentSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IsManifold/Basic.lean`, line 97 | `prop:tangent-space-coordinates` | Tau Ceti |  |
+| `TauCeti.finsum_finrank_singularHomology_complexBasePair` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Singular.lean`, line 109 | `thm:euler-characteristic-cw-complexes` | Tau Ceti |  |
 | `TauCeti.finsum_finrank_singularHomology_subcomplexPair` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Subcomplex.lean`, line 91 | `thm:euler-characteristic-cw-complexes` | Tau Ceti |  |
 | `TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 157 | `ex:frobenius-not-closed` | Tau Ceti |  |
 | `TauCeti.flowOf_add` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Basic.lean`, line 305 | `thm:maximal-integral-curves` | Tau Ceti |  |
@@ -24956,7 +24992,9 @@ group.
 | `TauCeti.indepNum_kneserGraph` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean`, line 119 | `thm:erdos-ko-rado` | Tau Ceti |  |
 | `TauCeti.index_sl2ZModThreeQuaternionSubgroup` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/ZMod/Three.lean`, line 298 | `thm:commutator-subgroups-linear-groups` | Tau Ceti |  |
 | `TauCeti.index_toeplitz_toLp` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Hardy/Fredholm.lean`, line 141 | `ex:toeplitz` | Tau Ceti |  |
+| `TauCeti.injective_homotopyGroupMap_skeletonLT` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Homotopy/Relative/Skeleton.lean`, line 139 | `cor:fundamental-group-skeletons` | Tau Ceti |  |
 | `TauCeti.instContractibleSpaceUniversalGSpace` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean`, line 36 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
+| `TauCeti.instDeltaGeneratedSpaceOfCWComplexUniv` | Tau Ceti | instance | `TauCeti/Topology/CWComplex/Classical/DeltaGenerated.lean`, line 66 | `prop:cw-locally-contractible` | Tau Ceti |  |
 | `TauCeti.instGradedAlgebraGradedTensorGrading` | Tau Ceti | instance | `TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean`, line 359 | `def:graded-tensor-product`, `thm:clifford-algebra-orthogonal-sum` | Tau Ceti |  |
 | `TauCeti.instSeparatingDualOfLocallyConvexSpace` | Tau Ceti | instance | `TauCeti/Analysis/LocallyConvex/Separation.lean`, line 63 | `cor:separating-dual` | Tau Ceti |  |
 | `TauCeti.integrableOn_cexp_neg_mul_smul_ofReal_of_ae_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Landau.lean`, line 186 | `thm:landau-laplace` | Tau Ceti |  |
@@ -25108,6 +25146,7 @@ group.
 | `TauCeti.isZero_localHomology_of_isCompact` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean`, line 279 | `lem:homology-compact-subset-manifold` | Tau Ceti |  |
 | `TauCeti.isZero_reducedSingularHomologyFunctor_sphere_of_ne` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Sphere.lean`, line 444 | `prop:homology-spheres` | Tau Ceti |  |
 | `TauCeti.isZero_singularCohomology_of_contractibleSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Point.lean`, line 272 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
+| `TauCeti.isZero_singularCohomology_topCatSphere_of_ne` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Sphere/Basic.lean`, line 168 | `ex:cohomology-rings-tori` | Tau Ceti |  |
 | `TauCeti.isZero_singularHomologyFunctor_of_contractibleSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Contractible.lean`, line 61 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
 | `TauCeti.isZero_singularHomology_complSingleton_of_ne` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Basic.lean`, line 388 | `prop:local-homology-manifolds` | Tau Ceti |  |
 | `TauCeti.isZero_singularHomology_of_compactSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean`, line 396 | `thm:fundamental-class` | Tau Ceti |  |
@@ -25116,6 +25155,7 @@ group.
 | `TauCeti.jacobiChar` | Tau Ceti | def | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 50 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.jacobiChar_intCast` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 72 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.jacobiChar_isQuadratic` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 117 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
+| `TauCeti.joined_skeletonLT_iff` | Tau Ceti | theorem | `TauCeti/Topology/CWComplex/Classical/Skeleton/Compression.lean`, line 268 | `cor:fundamental-group-skeletons` | Tau Ceti |  |
 | `TauCeti.jordanBlock` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/JordanBlock/Basic.lean`, line 36 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `TauCeti.jordanBlock_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/JordanBlock/Basic.lean`, line 42 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `TauCeti.kInjectiveReplacement` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean`, line 199 | `thm:derived-category-and-injective-objects` | Tau Ceti |  |
@@ -25231,6 +25271,8 @@ group.
 | `TauCeti.natCard_linearEquiv_eq_natCard_GL` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Card.lean`, line 147 | `thm:orders-of-linear-groups` | Tau Ceti |  |
 | `TauCeti.natCard_linearIndependent` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/LinearIndependent/Card.lean`, line 30 | `thm:orders-of-linear-groups` | Tau Ceti |  |
 | `TauCeti.natCard_sl2ZModThreeQuaternionSubgroup` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/ZMod/Three.lean`, line 292 | `thm:commutator-subgroups-linear-groups` | Tau Ceti |  |
+| `TauCeti.natCast_le_lsCupLength_pi_sphere` | Tau Ceti | theorem | `TauCeti/Topology/Homotopy/LusternikSchnirelmann/Sphere.lean`, line 248 | `ex:cohomology-rings-tori` | Tau Ceti |  |
+| `TauCeti.natCast_le_normalizedLSCategory_pi_sphere` | Tau Ceti | theorem | `TauCeti/Topology/Homotopy/LusternikSchnirelmann/Sphere.lean`, line 256 | `ex:cohomology-rings-tori` | Tau Ceti |  |
 | `TauCeti.nat_card_cell_preimage_of_card_fiber` | Tau Ceti | theorem | `TauCeti/Topology/CWComplex/Classical/Covering.lean`, line 504 | `thm:coverings-of-cw-complexes` | Tau Ceti |  |
 | `TauCeti.ncard_carrier_mk_of_trace_eq_two_mul_of_det_eq_mul_self` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/ClassSize.lean`, line 91 | `prop:conjugacy-of-transvections` | Tau Ceti |  |
 | `TauCeti.ncard_inversions_longestElement` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/LongestElement.lean`, line 276 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
@@ -25312,12 +25354,13 @@ group.
 | `TauCeti.orderedSimplicialChainComplexAugmentation` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/ChainComplex.lean`, line 421 | `def:simplicial-homology` | Tau Ceti |  |
 | `TauCeti.orderedSimplicialChainComplexHomotopyOfCarrier` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/CarrierHomotopy.lean`, line 290 | `lem:acyclic-carriers` | Tau Ceti |  |
 | `TauCeti.orderedSimplicialChainComplexMap` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/InducedChainMap.lean`, line 379 | `prop:oriented-chains` | Tau Ceti |  |
-| `TauCeti.orderedSimplicialHomologyIsoSingularHomology` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/Realization/CWComplex/OrderedChainComplex.lean`, line 213 | `thm:simplicial-and-singular-homology` | Tau Ceti |  |
+| `TauCeti.orderedSimplicialHomologyIsoSingularHomology` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/Realization/CWComplex/OrderedChainComplex.lean`, line 213 | `prop:homology-of-cones`, `thm:simplicial-and-singular-homology` | Tau Ceti |  |
 | `TauCeti.orthogonalCircleCenter` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean`, line 189 | `thm:poincare-disc-lines` | Tau Ceti |  |
 | `TauCeti.orthogonalCircleRadius` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean`, line 202 | `thm:poincare-disc-lines` | Tau Ceti |  |
 | `TauCeti.padicTwoSquareClassRep` | Tau Ceti | def | `TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean`, line 415 | `thm:squares-p-adic` | Tau Ceti |  |
 | `TauCeti.paleyGraph_isSRGWith` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Paley/Basic.lean`, line 275 | `thm:paley-construction-of-hadamard-matrices` | Tau Ceti |  |
 | `TauCeti.partialDeriv_comm` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/PartialDeriv.lean`, line 195 | `thm:cauchy-inequalities-polydisc` | Tau Ceti |  |
+| `TauCeti.pathConnectedSpace_cellAttachment` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Homotopy/CellAttachment.lean`, line 234 | `thm:fundamental-group-attaching-cells` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem` | Tau Ceti | def | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 220 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem_length_eq_card_inversion` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 318 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem_length_revPerm` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/LongestElement.lean`, line 41 | `ex:classical-bases` | Tau Ceti |  |
@@ -25419,9 +25462,15 @@ group.
 | `TauCeti.simultaneous_dirichlet` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/Dirichlet.lean`, line 223 | `cor:simultaneous-approximation` | Tau Ceti |  |
 | `TauCeti.singularCap_unit` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Cap/Unit.lean`, line 115 | `prop:cap-product-rules` | Tau Ceti |  |
 | `TauCeti.singularCohomologyPointZeroIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Point.lean`, line 127 | `prop:singular-homology-components` | Tau Ceti |  |
+| `TauCeti.singularCohomologyPow_modTwoLineClass_eq_sum` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/Projectivization/StiefelWhitney.lean`, line 252 | `thm:cohomology-projective-bundles` | Tau Ceti |  |
+| `TauCeti.singularCohomologyPow_modTwoLineClass_eq_sum_iff` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/Projectivization/StiefelWhitney.lean`, line 266 | `thm:cohomology-projective-bundles` | Tau Ceti |  |
+| `TauCeti.singularCohomologyTopCatSphereEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Sphere/Basic.lean`, line 78 | `ex:cohomology-rings-tori` | Tau Ceti |  |
+| `TauCeti.singularCohomologyTorusOneEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Torus.lean`, line 127 | `ex:cohomology-rings-surfaces` | Tau Ceti |  |
+| `TauCeti.singularCohomologyTorusTwoEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Torus.lean`, line 168 | `ex:cohomology-rings-surfaces` | Tau Ceti |  |
 | `TauCeti.singularCross` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/CrossProduct.lean`, line 83 | `def:cohomology-cross-product` | Tau Ceti |  |
 | `TauCeti.singularCross_diagonal` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/CrossProduct.lean`, line 119 | `def:cohomology-cross-product` | Tau Ceti |  |
 | `TauCeti.singularCross_eq_singularCup` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/CrossProduct.lean`, line 131 | `def:cohomology-cross-product` | Tau Ceti |  |
+| `TauCeti.singularCup_singularCohomologyTorusOneEquiv` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Torus.lean`, line 207 | `ex:cohomology-rings-surfaces` | Tau Ceti |  |
 | `TauCeti.singularHomologyComplSingletonFinrankIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Basic.lean`, line 515 | `prop:local-homology-manifolds` | Tau Ceti |  |
 | `TauCeti.singularValue_le_liminf_singularValue_of_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/ApproximationNumber/StrongConvergence.lean`, line 84 | `cor:singular-values-comparison` | Tau Ceti |  |
 | `TauCeti.sinh_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 102 | `prop:poincare-disc-formulas` | Tau Ceti |  |
@@ -25478,6 +25527,8 @@ group.
 | `TauCeti.summable_norm_apply_of_forall_norm_sum_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/BoundedCoefficients.lean`, line 317 | `thm:bessaga-pelczynski-c0` | Tau Ceti |  |
 | `TauCeti.summable_norm_catalan_mul_pow` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/Catalan.lean`, line 39 | `thm:catalan-generating-function` | Tau Ceti |  |
 | `TauCeti.summable_of_forall_hasSum_strongDual_indicator` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/OrliczPettis.lean`, line 207 | `thm:orlicz-pettis` | Tau Ceti |  |
+| `TauCeti.surjective_homotopyGroupMap_cellAttachmentIncl` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Homotopy/CellAttachment.lean`, line 222 | `thm:fundamental-group-attaching-cells` | Tau Ceti |  |
+| `TauCeti.surjective_homotopyGroupMap_skeletonLT` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Homotopy/Relative/Skeleton.lean`, line 112 | `cor:fundamental-group-skeletons` | Tau Ceti |  |
 | `TauCeti.surjective_inclusionInDoubleDual_iff_forall_exists_norm_apply_eq_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/Reflexive/NormAttaining.lean`, line 135 | `thm:james` | Tau Ceti |  |
 | `TauCeti.surjective_inclusionInDoubleDual_iff_isCompact_toWeakSpace_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/Reflexive/WeakCompact.lean`, line 98 | `thm:kakutani` | Tau Ceti |  |
 | `TauCeti.surjective_inclusionInDoubleDual_of_finiteDimensional` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/Reflexive/Basic.lean`, line 89 | `ex:reflexive-spaces` | Tau Ceti |  |
@@ -25643,13 +25694,17 @@ group.
 | `TopCat.Homotopy.congr_singularCohomologyMap` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean`, line 89 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
 | `TopCat.Presheaf.EtaleSpace.isLocalHomeomorph_base` | Tau Ceti | theorem | `TauCeti/Topology/Sheaves/EtaleSpace.lean`, line 156 | `thm:sheaves-etale` | Tau Ceti |  |
 | `TopCat.Presheaf.EtaleSpace.isOpenEmbedding_germSection` | Tau Ceti | theorem | `TauCeti/Topology/Sheaves/EtaleSpace.lean`, line 118 | `thm:sheaves-etale` | Tau Ceti |  |
-| `TopCat.RelativeCWComplex.fundamentalGroupMulEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Homotopy/CellAttachment.lean`, line 176 | `cor:fundamental-group-skeletons` | Tau Ceti |  |
+| `TopCat.capChain_alexanderWhitneyDiagonal_assoc` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Cap/Associativity.lean`, line 45 | `prop:cap-product-rules` | Tau Ceti |  |
 | `TopCat.cochainValuesEquiv_cupCochain_alexanderWhitneyDiagonal` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Cup/Basic.lean`, line 214 | `def:cup-product` | Tau Ceti |  |
+| `TopCat.cupCochain_alexanderWhitneyDiagonal_assoc` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Cup/Basic.lean`, line 119 | `prop:cohomology-ring` | Tau Ceti |  |
+| `TopCat.cupCochain_constCochain_left` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Cup/Basic.lean`, line 164 | `prop:cohomology-ring` | Tau Ceti |  |
+| `TopCat.cupCochain_constCochain_right` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Cup/Basic.lean`, line 187 | `prop:cohomology-ring` | Tau Ceti |  |
 | `TopCat.exact_singularExtToCohomology_singularKronecker` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean`, line 412 | `prop:singular-universal-coefficients` | Tau Ceti |  |
 | `TopCat.isIso_singularCohomologyKunneth` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Kunneth.lean`, line 345 | `thm:kunneth-formula-cohomology` | Tau Ceti |  |
 | `TopCat.kanComplex_toSSet_obj` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 48 | `prop:singular-kan`, `prop:singular-simplicial-set` | Tau Ceti |  |
 | `TopCat.lerayHirsch` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/LerayHirsch/Defs.lean`, line 64 | `thm:leray-hirsch` | Tau Ceti |  |
 | `TopCat.lerayHirsch_bijective_of_trivializations` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/LerayHirsch/FiniteCover.lean`, line 155 | `thm:leray-hirsch` | Tau Ceti |  |
+| `TopCat.lerayHirsch_fst_bijective_of_fiberwise_basis` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/LerayHirsch/FiberwiseBasis.lean`, line 365 | `thm:leray-hirsch` | Tau Ceti |  |
 | `TopCat.mayerVietoris_exact₁` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean`, line 232 | `thm:mayer-vietoris` | Tau Ceti |  |
 | `TopCat.mayerVietoris_exact₂` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean`, line 246 | `thm:mayer-vietoris` | Tau Ceti |  |
 | `TopCat.mayerVietoris_exact₃` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean`, line 260 | `thm:mayer-vietoris` | Tau Ceti |  |
@@ -25665,6 +25720,7 @@ group.
 | `TopCat.singularCohomologyAlgHom` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Cup/Ring.lean`, line 393 | `prop:cohomology-ring` | Tau Ceti |  |
 | `TopCat.singularCohomologyGAlgebra` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/Cohomology/Cup/Ring.lean`, line 219 | `prop:cohomology-ring` | Tau Ceti |  |
 | `TopCat.singularCohomologyGRing` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/Cohomology/Cup/Ring.lean`, line 184 | `prop:cohomology-ring` | Tau Ceti |  |
+| `TopCat.singularCohomologyGRing_gOne` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Cup/Ring.lean`, line 209 | `prop:cohomology-ring` | Tau Ceti |  |
 | `TopCat.singularCohomologyKunneth` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Kunneth.lean`, line 88 | `thm:kunneth-formula-cohomology` | Tau Ceti |  |
 | `TopCat.singularCohomologyKunnethIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Kunneth.lean`, line 320 | `thm:kunneth-formula-cohomology` | Tau Ceti |  |
 | `TopCat.singularCohomologyMap` | Tau Ceti | abbrev | `TauCeti/AlgebraicTopology/Cohomology/Basic.lean`, line 156 | `def:singular-homology` | Tau Ceti |  |
@@ -25673,8 +25729,10 @@ group.
 | `TopCat.singularCohomologyMayerVietoris_exact₃` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/MayerVietoris/Basic.lean`, line 524 | `thm:mayer-vietoris` | Tau Ceti |  |
 | `TopCat.singularCohomologyMayerVietorisδ` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/MayerVietoris/Basic.lean`, line 463 | `thm:mayer-vietoris` | Tau Ceti |  |
 | `TopCat.singularCup` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Cup/Basic.lean`, line 263 | `prop:cohomology-ring` | Tau Ceti |  |
-| `TopCat.singularCup_gradedComm` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/GradedCommutativity.lean`, line 70 | `thm:cup-product-graded-commutative` | Tau Ceti |  |
+| `TopCat.singularCup_fst_snd_singularCup_fst_snd` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Cup/Prod.lean`, line 60 | `thm:kunneth-formula-cohomology` | Tau Ceti |  |
+| `TopCat.singularCup_gradedComm` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/GradedCommutativity.lean`, line 70 | `prop:relative-cup-products`, `thm:cup-product-graded-commutative` | Tau Ceti |  |
 | `TopCat.singularCup_gradedComm_tensorUnit` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/GradedCommutativity.lean`, line 86 | `thm:cup-product-graded-commutative` | Tau Ceti |  |
+| `TopCat.singularCup_singularCohomologyTopCatSphereGenerator_self` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Sphere/Basic.lean`, line 266 | `ex:cohomology-rings-tori` | Tau Ceti |  |
 | `TopCat.singularHomologyCross` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/CrossProduct.lean`, line 108 | `prop:fundamental-class-product` | Tau Ceti |  |
 | `TopCat.singularKronecker` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Kronecker.lean`, line 86 | `prop:singular-universal-coefficients` | Tau Ceti |  |
 | `TopCat.singularKroneckerEquivOne` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean`, line 179 | `prop:singular-universal-coefficients` | Tau Ceti |  |
@@ -25703,6 +25761,7 @@ group.
 | `TopPair.singularCohomologyδ_naturality` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 714 | `prop:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomologyδ_singularCup` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Cup/Connecting.lean`, line 64 | `prop:relative-cup-products` | Tau Ceti |  |
 | `TopPair.singularCup` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Cup/Relative.lean`, line 203 | `prop:relative-cup-products` | Tau Ceti |  |
+| `TopPair.singularCup_gradedComm` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Cup/Relative.lean`, line 328 | `prop:relative-cup-products` | Tau Ceti |  |
 | `TopPair.singularHomology_exact_relative` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 827 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
 | `TopPair.singularHomology_exact_space` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 822 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
 | `TopPair.singularHomology_exact_subspace` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 817 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
