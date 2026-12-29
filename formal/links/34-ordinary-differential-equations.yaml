@@ -317,3 +317,89 @@ ex:blow-up-ode:
       of the logistic equation, its uniqueness on the half-line, and its
       limit. The other parts were not found.
     checked: 2026-12-29
+
+lem:approximate-solutions-ode:
+  - decl: [dist_le_of_approx_trajectories_ODE_of_mem, dist_le_of_approx_trajectories_ODE]
+    match: partial
+    note: >-
+      The estimate for the times after the initial time, with the right
+      derivative within the half-line. The field is Lipschitz in the state on
+      given sets that contain the two curves; the page asks for the inequality
+      only for the two curves, and it has the times before the initial time as
+      well.
+    checked: 2026-12-29
+
+thm:continuity-of-the-general-solution:
+  - decl: [ODE.continuous_nonautonomousSolution, ODE.dist_nonautonomousSolution_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a field on the whole space with one Lipschitz constant for
+      all times: the solution is jointly continuous in the initial time, the
+      initial state, and the time, and two solutions separate at most
+      exponentially. Fields on open sets, whose solutions may end, and
+      parameters are not covered.
+    checked: 2026-12-29
+
+cor:flow-of-an-autonomous-equation:
+  - decl: [TauCeti.flowOfLipschitz, TauCeti.eq_flowOfLipschitz, TauCeti.hasDerivAt_flowOfLipschitz]
+    source: tauceti
+    match: partial
+    note: >-
+      The flow of a Lipschitz field on the whole Banach space, which is a case
+      of part (2), and the fact that every solution on the line is one of its
+      orbits.
+    checked: 2026-12-29
+
+thm:differentiability-of-the-general-solution:
+  - decl: [ODE.contDiff_one_nonautonomousSolution, ODE.hasFDerivAt_nonautonomousSolution, ODE.hasDerivAt_fderiv_nonautonomousSolution, ODE.hasDerivAt_nonautonomousSolution_initialTime]
+    source: tauceti
+    match: partial
+    note: >-
+      All three parts, for a field on the whole space with one Lipschitz
+      constant for all times. The page has fields on open sets, without a
+      global Lipschitz condition.
+    checked: 2026-12-29
+
+thm:higher-derivatives-of-the-general-solution:
+  - decl: [ODE.contDiff_globalSolution, ODE.exists_contDiffOn_localFlow]
+    source: tauceti
+    match: partial
+    note: >-
+      For autonomous equations. The first is the joint differentiability of
+      the global solution of a Lipschitz field on the whole space, the second
+      a local flow of the same class near a point where the field is of this
+      class.
+    checked: 2026-12-29
+
+cor:sensitivity-equation:
+  - decl: ODE.exists_contDiffOn_picard_solution
+    source: tauceti
+    match: related
+    note: >-
+      Solutions of an autonomous equation on the unit interval that depend
+      differentiably on a parameter in a Banach space, near a parameter for
+      which the field vanishes near the initial state. The equation for the
+      derivative is not stated there.
+    checked: 2026-12-29
+
+thm:liouville-formula-flow:
+  - decl: [ODE.det_fderiv_nonautonomousSolution, ODE.measurePreserving_nonautonomousSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), and the invariance of the Haar measures for a field without
+      divergence, both for a field on the whole space with one Lipschitz
+      constant for all times. The formula for the measure of an image and part
+      (3) were not found.
+    checked: 2026-12-29
+
+thm:straightening-vector-fields:
+  - decl: TauCeti.exists_openPartialHomeomorph_fderiv_eq_const
+    source: tauceti
+    match: partial
+    note: >-
+      For a space of finite dimension: coordinates of the same class in which
+      the field is constant. The page has Banach spaces, the formula for the
+      coordinates by the flow, and the solutions in them.
+    checked: 2026-12-29
