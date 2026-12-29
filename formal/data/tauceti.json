@@ -9897,6 +9897,14 @@
    "start": 268,
    "kind": "theorem"
   },
+  "IsSelfAdjoint.neg_inner_resolvent_apply_eq_resolventTransform": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic",
+   "line": 218,
+   "end": 221,
+   "start": 215,
+   "kind": "theorem"
+  },
   "IsSelfAdjoint.norm_resolvent_le_of_spectrum_gap": {
    "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Gap.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Gap",
@@ -15705,6 +15713,14 @@
    "start": 442,
    "kind": "theorem"
   },
+  "MeasureTheory.MemLp.hasDerivAt_integral_abs_add_mul_rpow": {
+   "file": "TauCeti/MeasureTheory/Integral/AbsRpow.lean",
+   "module": "TauCeti.MeasureTheory.Integral.AbsRpow",
+   "line": 78,
+   "end": 112,
+   "start": 75,
+   "kind": "theorem"
+  },
   "MeasureTheory.MemLp.memLp_convolution": {
    "file": "TauCeti/Analysis/Convolution/Young.lean",
    "module": "TauCeti.Analysis.Convolution.Young",
@@ -15831,6 +15847,14 @@
    "line": 197,
    "end": 200,
    "start": 187,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendsto_intervalIntegral_im_resolventTransform": {
+   "file": "TauCeti/MeasureTheory/Measure/ResolventTransform/Inversion.lean",
+   "module": "TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion",
+   "line": 98,
+   "end": 118,
+   "start": 96,
    "kind": "theorem"
   },
   "MeasureTheory.volume_preimage_inter_setOf_fderiv_ne_zero": {
@@ -23628,6 +23652,14 @@
    "start": 129,
    "kind": "theorem"
   },
+  "TauCeti.CompactFormPair.eigenvalue_eq_rayleighMinMax": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/CourantFischer.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.CourantFischer",
+   "line": 363,
+   "end": 375,
+   "start": 358,
+   "kind": "theorem"
+  },
   "TauCeti.CompactFormPair.isLeast_rayleigh_inclusion_mem_orthogonal_span": {
    "file": "TauCeti/Analysis/InnerProductSpace/Variational/Interlacing.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.Variational.Interlacing",
@@ -23643,6 +23675,14 @@
    "end": 381,
    "start": 353,
    "kind": "theorem"
+  },
+  "TauCeti.CompactFormPair.rayleighMinMax": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/CourantFischer.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.CourantFischer",
+   "line": 84,
+   "end": 86,
+   "start": 80,
+   "kind": "def"
   },
   "TauCeti.CompletedProjectiveTensor": {
    "file": "TauCeti/Analysis/Normed/Module/TensorProduct/Completion.lean",
@@ -44172,6 +44212,14 @@
    "start": 97,
    "kind": "theorem"
   },
+  "TauCeti.convex_setOf_lintegral_ofReal_comp_Lp_le": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Integral/Functional.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Integral.Functional",
+   "line": 105,
+   "end": 136,
+   "start": 103,
+   "kind": "theorem"
+  },
   "TauCeti.convex_stateSpace": {
    "file": "TauCeti/Analysis/CStarAlgebra/State/Space.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.State.Space",
@@ -50085,6 +50133,14 @@
    "line": 240,
    "end": 243,
    "start": 238,
+   "kind": "theorem"
+  },
+  "TauCeti.lowerSemicontinuous_lintegral_ofReal_comp_toWeakSpace_symm": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Integral/Functional.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Integral.Functional",
+   "line": 141,
+   "end": 147,
+   "start": 138,
    "kind": "theorem"
   },
   "TauCeti.lowerSemicontinuous_norm_comp_toWeakSpace_symm": {

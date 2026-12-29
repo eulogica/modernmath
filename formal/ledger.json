@@ -287736,6 +287736,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsSelfAdjoint.neg_inner_resolvent_apply_eq_resolventTransform",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:stone-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsSelfAdjoint.norm_resolvent_le_of_spectrum_gap",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Gap.lean",
@@ -297231,6 +297244,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.MemLp.hasDerivAt_integral_abs_add_mul_rpow",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/AbsRpow.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:integral-functionals-lp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.MemLp.memLp_convolution",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convolution/Young.lean",
@@ -297434,6 +297460,19 @@
   "line": 197,
   "labels": [
    "lem:reversed-submartingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_intervalIntegral_im_resolventTransform",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/ResolventTransform/Inversion.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:stone-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -310174,6 +310213,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.CompactFormPair.eigenvalue_eq_rayleighMinMax",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/CourantFischer.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "thm:min-max-unbounded"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.CompactFormPair.isLeast_rayleigh_inclusion_mem_orthogonal_span",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Interlacing.lean",
@@ -310195,6 +310247,19 @@
   "labels": [
    "cor:poincare-optimal-constant",
    "thm:dirichlet-eigenvalues-min-max"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CompactFormPair.rayleighMinMax",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/CourantFischer.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "thm:min-max-unbounded"
   ],
   "sha256": null,
   "group": 2,
@@ -340435,6 +340500,7 @@
   "kind": "theorem",
   "line": 492,
   "labels": [
+   "ex:critical-growth-functional",
    "prop:sobolev-embeddings-not-compact"
   ],
   "sha256": null,
@@ -343738,6 +343804,19 @@
   "line": 99,
   "labels": [
    "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.convex_setOf_lintegral_ofReal_comp_Lp_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/Integral/Functional.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:integral-functionals-convexity"
   ],
   "sha256": null,
   "group": 2,
@@ -353394,6 +353473,19 @@
   "line": 240,
   "labels": [
    "cor:weyl-group-simply-transitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lowerSemicontinuous_lintegral_ofReal_comp_toWeakSpace_symm",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/Integral/Functional.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "thm:integral-functionals-convexity"
   ],
   "sha256": null,
   "group": 2,

@@ -2953,6 +2953,18 @@ prop:spectral-measure-spectrum:
       operators that are bounded below.
     checked: 2026-12-29
 
+prop:stone-formula:
+  - decl: [MeasureTheory.tendsto_intervalIntegral_im_resolventTransform,
+      IsSelfAdjoint.neg_inner_resolvent_apply_eq_resolventTransform]
+    source: tauceti
+    match: related
+    note: >-
+      The inversion formula of Stieltjes for a finite measure on the line, and the inner
+      product of (A - z)⁻¹x with x as the transform of the measure of x. Together they give the
+      formula for these inner products, which is not stated there, and neither is the limit of
+      the vectors.
+    checked: 2026-12-29
+
 thm:weyl-criterion:
   - decl: [IsSelfAdjoint.add_of_isRelativelyCompact,
       IsSelfAdjoint.isCompactOperator_resolvent_add_sub_of_isRelativelyCompact]
@@ -2972,6 +2984,18 @@ prop:self-adjoint-compact-resolvent:
     note: >-
       Compactness of the resolvent at one point does not depend on the point, and it gives an
       orthonormal basis of eigenvectors.
+    checked: 2026-12-29
+
+thm:min-max-unbounded:
+  - decl: [TauCeti.CompactFormPair.rayleighMinMax,
+      TauCeti.CompactFormPair.eigenvalue_eq_rayleighMinMax]
+    source: tauceti
+    match: related
+    note: >-
+      The min-max principle for the eigenvalues of a quadratic form that is bounded below, if
+      its domain is compactly included in the space and there is an orthonormal basis of
+      eigenvectors. The subspaces are those of the domain of the form, not of an operator,
+      and there is no essential spectrum.
     checked: 2026-12-29
 
 ex:spectral-measure-multiplication:
@@ -3122,4 +3146,34 @@ thm:superposition-sobolev:
     match: partial
     note: >-
       Items (1) and (3) for g(0) = 0. The continuity of the map in item (2) is not there.
+    checked: 2026-12-29
+
+thm:integral-functionals-lp:
+  - decl: MeasureTheory.MemLp.hasDerivAt_integral_abs_add_mul_rpow
+    source: tauceti
+    match: partial
+    note: >-
+      The derivative of the integral of |u|^p in the direction v, for u and v in L^p. This is
+      the formula in (1) for one function f; the Fréchet derivative and its continuity are not
+      there.
+    checked: 2026-12-29
+
+thm:integral-functionals-convexity:
+  - decl: [TauCeti.lowerSemicontinuous_lintegral_ofReal_comp_toWeakSpace_symm,
+      TauCeti.convex_setOf_lintegral_ofReal_comp_Lp_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (a) implies item (c), for the positive part of a convex function F that does not
+      depend on x, on functions with values in a normed space and for any measure. The
+      integral may be infinite, and no growth condition is needed.
+    checked: 2026-12-29
+
+ex:critical-growth-functional:
+  - decl: TauCeti.W1p0.not_isCompactOperator_sobolevEmbeddingL
+    source: tauceti
+    match: related
+    note: >-
+      The inclusion of the Sobolev space into L^p is not compact at the critical exponent; the
+      proof uses the same rescaled functions. The functional is not there.
     checked: 2026-12-29

@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20649 | 7322 | 0 | 27971 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20649 | 7329 | 0 | 27978 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -22015,6 +22015,7 @@ group.
 | `IsSelfAdjoint.intertwines_iff_forall_commute_spectralPVM_proj` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 347 | `thm:unbounded-functional-calculus` | Tau Ceti |  |
 | `IsSelfAdjoint.isCompactOperator_resolvent_add_sub_of_isRelativelyCompact` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/RelativeCompact.lean`, line 161 | `thm:weyl-criterion` | Tau Ceti |  |
 | `IsSelfAdjoint.isGLB_spectralBottom` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Bottom.lean`, line 271 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
+| `IsSelfAdjoint.neg_inner_resolvent_apply_eq_resolventTransform` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean`, line 218 | `prop:stone-formula` | Tau Ceti |  |
 | `IsSelfAdjoint.norm_resolvent_le_of_spectrum_gap` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Gap.lean`, line 82 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
 | `IsSelfAdjoint.realSpectrum_nonempty` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Bottom.lean`, line 201 | `prop:spectral-measure-spectrum` | Tau Ceti |  |
 | `IsSelfAdjoint.residualSpectrum_eq_empty` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/SpectrumParts.lean`, line 68 | `prop:spectrum-normal-operators` | Tau Ceti |  |
@@ -22741,6 +22742,7 @@ group.
 | `MeasureTheory.MeasurePreserving.preimage_ae_eq_preimage_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 78 | `prop:measures-of-preimages` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.withDensity_comp` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/WithDensity.lean`, line 426 | `thm:density-of-an-invariant-measure` | Tau Ceti |  |
 | `MeasureTheory.MemLp.ae_convolutionExistsAt` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 444 | `prop:young-convolution` | Tau Ceti |  |
+| `MeasureTheory.MemLp.hasDerivAt_integral_abs_add_mul_rpow` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/AbsRpow.lean`, line 78 | `thm:integral-functionals-lp` | Tau Ceti |  |
 | `MeasureTheory.MemLp.memLp_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 436 | `prop:young-convolution` | Tau Ceti |  |
 | `MeasureTheory.StronglyMeasurable.apply_of_forall_of_continuousAt` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/Caratheodory.lean`, line 54 | `prop:superposition-measurable` | Tau Ceti |  |
 | `MeasureTheory.Submartingale.eLpNorm_iSup_ofReal_le` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/MaximalInequality/Lp.lean`, line 450 | `thm:lp-inequality-continuous-time` | Tau Ceti |  |
@@ -22757,6 +22759,7 @@ group.
 | `MeasureTheory.lintegral_euclideanHausdorffMeasure_inter_preimage_eq_lintegral_normDet_adjoint_fderiv` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Coarea/Basic.lean`, line 444 | `lem:coarea-formula-at-regular-points` | Tau Ceti |  |
 | `MeasureTheory.tendsto_ae_condExp_iInf` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/Convergence.lean`, line 179 | `lem:reversed-submartingales` | Tau Ceti |  |
 | `MeasureTheory.tendsto_eLpNorm_condExp_iInf` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/Convergence.lean`, line 197 | `lem:reversed-submartingales` | Tau Ceti |  |
+| `MeasureTheory.tendsto_intervalIntegral_im_resolventTransform` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/ResolventTransform/Inversion.lean`, line 98 | `prop:stone-formula` | Tau Ceti |  |
 | `MeasureTheory.volume_preimage_inter_setOf_fderiv_ne_zero` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Coarea/Integral.lean`, line 216 | `cor:layers-of-lipschitz-functions` | Tau Ceti |  |
 | `MellinConvergent.ae_eq_of_mellin_eq_on_verticalLine` | Tau Ceti | theorem | `TauCeti/Analysis/MellinTransform/Uniqueness.lean`, line 35 | `thm:laplace-uniqueness` | Tau Ceti |  |
 | `Module.AEval'.nonempty_linearEquiv_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Polynomial/Module/AEval.lean`, line 88 | `thm:rational-canonical-form` | Tau Ceti |  |
@@ -23731,8 +23734,10 @@ group.
 | `TauCeti.CliffordAlgebra.evenProdSMulSqEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/CliffordAlgebra/Even/Scaling.lean`, line 124 | `prop:even-clifford-algebra` | Tau Ceti |  |
 | `TauCeti.CliffordAlgebra.evenProdSMulSqEquiv_symm_ι` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Even/Scaling.lean`, line 148 | `prop:even-clifford-algebra` | Tau Ceti |  |
 | `TauCeti.CompactFormPair.eigenvalue_eq_iSup_iInf_rayleigh` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Interlacing.lean`, line 135 | `thm:dirichlet-eigenvalues-min-max` | Tau Ceti |  |
+| `TauCeti.CompactFormPair.eigenvalue_eq_rayleighMinMax` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/CourantFischer.lean`, line 363 | `thm:min-max-unbounded` | Tau Ceti |  |
 | `TauCeti.CompactFormPair.isLeast_rayleigh_inclusion_mem_orthogonal_span` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Interlacing.lean`, line 104 | `thm:dirichlet-eigenvalues-min-max` | Tau Ceti |  |
 | `TauCeti.CompactFormPair.mem_formEigenspace_iff_of_isMinOn` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Form/Kernel.lean`, line 357 | `cor:poincare-optimal-constant`, `thm:dirichlet-eigenvalues-min-max` | Tau Ceti |  |
+| `TauCeti.CompactFormPair.rayleighMinMax` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/Variational/CourantFischer.lean`, line 84 | `thm:min-max-unbounded` | Tau Ceti |  |
 | `TauCeti.CompletedProjectiveTensor` | Tau Ceti | abbrev | `TauCeti/Analysis/Normed/Module/TensorProduct/Completion.lean`, line 83 | `def:projective-tensor-product` | Tau Ceti |  |
 | `TauCeti.CompletedProjectiveTensor.exists_hasSum_tmul_of_norm_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/TensorProduct/Series.lean`, line 107 | `thm:projective-tensor-series` | Tau Ceti |  |
 | `TauCeti.CompletedProjectiveTensor.liftIsometry` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/TensorProduct/Completion.lean`, line 233 | `cor:projective-tensor-product-universal` | Tau Ceti |  |
@@ -26045,7 +26050,7 @@ group.
 | `TauCeti.W1p0.morreyEmbedding_apply_of_notMem` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean`, line 303 | `cor:morrey-zero-boundary` | Tau Ceti |  |
 | `TauCeti.W1p0.norm_extendByZeroL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Extension.lean`, line 275 | `prop:sobolev-zero-boundary` | Tau Ceti |  |
 | `TauCeti.W1p0.not_isCompactOperator_of_apply_eq_of_pairwise_disjoint` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/DisjointBalls.lean`, line 136 | `prop:sobolev-embeddings-not-compact` | Tau Ceti |  |
-| `TauCeti.W1p0.not_isCompactOperator_sobolevEmbeddingL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Concentration.lean`, line 492 | `prop:sobolev-embeddings-not-compact` | Tau Ceti |  |
+| `TauCeti.W1p0.not_isCompactOperator_sobolevEmbeddingL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Concentration.lean`, line 492 | `ex:critical-growth-functional`, `prop:sobolev-embeddings-not-compact` | Tau Ceti |  |
 | `TauCeti.W1p0.planarLpEmbeddingL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/Planar.lean`, line 359 | `cor:sobolev-embeddings` | Tau Ceti |  |
 | `TauCeti.W1p0.sobolevEmbeddingL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Embedding.lean`, line 676 | `thm:gagliardo-nirenberg-sobolev` | Tau Ceti |  |
 | `TauCeti.W1p0.value_extendByZeroL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Extension.lean`, line 390 | `prop:sobolev-zero-boundary` | Tau Ceti |  |
@@ -26299,6 +26304,7 @@ group.
 | `TauCeti.convexOn_logPartition` | Tau Ceti | theorem | `TauCeti/Statistics/ExponentialFamily/Basic.lean`, line 247 | `ex:convex-functions-of-several-variables` | Tau Ceti |  |
 | `TauCeti.convexOn_of_hasFDerivAt_gradient` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Hessian.lean`, line 114 | `thm:second-order-criterion-for-convexity` | Tau Ceti |  |
 | `TauCeti.convex_epigraph_iInf_prod` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/EpigraphOperations.lean`, line 99 | `prop:operations-on-convex-functions` | Tau Ceti |  |
+| `TauCeti.convex_setOf_lintegral_ofReal_comp_Lp_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Integral/Functional.lean`, line 105 | `thm:integral-functionals-convexity` | Tau Ceti |  |
 | `TauCeti.convex_stateSpace` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/State/Space.lean`, line 223 | `def:pure-state` | Tau Ceti |  |
 | `TauCeti.convex_steinerSymmetrization` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean`, line 208 | `prop:properties-of-steiner-symmetrisation` | Tau Ceti |  |
 | `TauCeti.cosh_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 117 | `prop:poincare-disc-formulas` | Tau Ceti |  |
@@ -27038,6 +27044,7 @@ group.
 | `TauCeti.logNorm_ofReal_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean`, line 204 | `prop:properties-logarithmic-norm` | Tau Ceti |  |
 | `TauCeti.longestElement` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/LongestElement.lean`, line 199 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
 | `TauCeti.longestElement_sq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/LongestElement.lean`, line 240 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
+| `TauCeti.lowerSemicontinuous_lintegral_ofReal_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Integral/Functional.lean`, line 141 | `thm:integral-functionals-convexity` | Tau Ceti |  |
 | `TauCeti.lowerSemicontinuous_norm_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean`, line 86 | `prop:weak-convergence` | Tau Ceti |  |
 | `TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean`, line 93 | `cor:norm-weakly-lsc` | Tau Ceti |  |
 | `TauCeti.lsCupLength` | Tau Ceti | def | `TauCeti/Topology/Homotopy/LusternikSchnirelmann/CupLength.lean`, line 101 | `prop:cup-length` | Tau Ceti |  |
