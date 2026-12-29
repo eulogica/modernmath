@@ -167,12 +167,21 @@
       operators.
 47Hxx:
   title: Nonlinear operators and their properties
-  topics: MSC2020 subjects
+  topics: superposition operators and integral functionals
   description: >-
-    Nonlinear operators and their properties: the sub-area 47Hxx of MSC2020 and its subjects.
+    Nonlinear operators and their properties: superposition operators between Lebesgue and
+    Sobolev spaces, integral functionals, and the subjects of the sub-area 47Hxx of MSC2020.
   about:
     - >-
-      This sub-area is for nonlinear operators: set-valued, monotone, and accretive operators,
+      A [superposition operator](47-operator-theory/22-superposition-operators) maps a function
+      \(u\) to the function \(x\mapsto f(x,u(x))\), for a given function \(f\) of two variables.
+      From \(L^p\) to \(L^q\) it is continuous as soon as it is defined, and for measures
+      without atoms this is a condition on the growth of \(f\). It is continuously
+      differentiable for \(q<p\) under a growth condition for the derivative of \(f\), but for
+      \(q\ge p\) only if \(f(x,s)\) is affine in \(s\). The page also treats the functionals
+      \(u\mapsto\int F(x,u)\), and the energy functional of the equation \(-\Delta u=f(x,u)\).
+    - >-
+      This sub-area is also for set-valued, monotone, and accretive operators,
       nonexpansive mappings, fixed-point theorems, degree theory, semigroups of nonlinear
       operators, and nonlinear ergodic theorems.
 47Jxx:

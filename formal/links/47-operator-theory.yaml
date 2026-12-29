@@ -3084,3 +3084,42 @@ ex:momentum-half-line:
       support in the half-line: its deficiency subspaces, and that it has no self-adjoint
       extension.
     checked: 2026-12-29
+
+# 22-superposition-operators
+
+prop:superposition-measurable:
+  - decl: [MeasureTheory.StronglyMeasurable.apply_of_forall_of_continuousAt,
+      MeasureTheory.AEStronglyMeasurable.apply_of_forall_of_continuousAt]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for functions of a variable in any topological space with values in a
+      pseudometrizable space. The second declaration is the version up to null sets, with
+      continuity only at the points u(x).
+    checked: 2026-12-29
+
+thm:superposition-continuity:
+  - decl: [LipschitzWith.compLp, LipschitzWith.norm_compLp_le, LipschitzWith.continuous_compLp]
+    match: partial
+    note: >-
+      The case p = q of a Lipschitz function f that does not depend on x and vanishes at 0.
+    checked: 2026-12-29
+
+prop:superposition-continuous-functions:
+  - decl: [ContinuousMap.continuous_comp_prodMk, ContinuousMap.hasFDerivAt_comp_prodMk,
+      ContinuousMap.contDiff_comp_prodMk, ContinuousMap.contDiff_postcomp]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), and item (2) for k = 1, for functions with values in normed spaces. For
+      larger k the last declaration has the case of a function f that does not depend on x.
+    checked: 2026-12-29
+
+thm:superposition-sobolev:
+  - decl: [TauCeti.W1p.contDiffComp, TauCeti.W1p.value_contDiffComp_ae,
+      TauCeti.W1p.gradient_contDiffComp_ae, TauCeti.W1p.contDiffComp_mem_w1p0Submodule]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (3) for g(0) = 0. The continuity of the map in item (2) is not there.
+    checked: 2026-12-29
