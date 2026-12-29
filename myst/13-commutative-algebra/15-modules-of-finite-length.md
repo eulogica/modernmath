@@ -60,10 +60,10 @@ and itself, and it is not $0$.
 :label: def-composition-factors-of-a-module
 
 Two composition series $0=M_0\subsetneq\dots\subsetneq M_n=M$ and $0=N_0\subsetneq\dots\subsetneq N_m=N$ of modules $M$ and $N$ are
-*equivalent* if $m=n$ and there is a permutation $\sigma$ of $\{1,\dots,n\}$ such that
-$M_i/M_{i-1}\cong N_{\sigma(i)}/N_{\sigma(i)-1}$ for all $i$. The factors of a composition series of $M$ are the *composition factors* of $M$. The
-*multiplicity* of a simple module $E$ is the number of the $i$ with $M_i/M_{i-1}\cong E$. By {prf:ref}`thm-jordan-holder-modules` the
-composition factors, up to isomorphism, and their multiplicities do not depend on the composition series.
+*equivalent* if $m=n$ and there is a permutation $\sigma$ of $\{1,\dots,n\}$ such that $M_i/M_{i-1}\cong N_{\sigma(i)}/N_{\sigma(i)-1}$ for
+all $i$. The factors of a composition series of $M$ are the *composition factors* of $M$. The *multiplicity* of a simple module $E$ is
+the number of the $i$ with $M_i/M_{i-1}\cong E$. By {prf:ref}`thm-jordan-holder-modules` the composition factors, up to isomorphism, and their
+multiplicities do not depend on the composition series.
 :::
 
 :::{prf:lemma} Composition series of submodules and quotients
@@ -102,23 +102,23 @@ $M_i=K_i=(N\cap M_i)+M_{i-1}\subseteq N$. For $i=n$ we get $N=M$.
 Let $M$ be an $R$-module that has a composition series with $n$ factors.
 
 1. Every composition series of $M$ is equivalent to the given one. In particular it has $n$ factors.
-1. Every chain $L_0\subsetneq L_1\subsetneq\dots\subsetneq L_r$ of submodules of $M$ can be completed to a composition series of $M$ by the insertion
-   of further submodules. In particular $r\leq n$.
+1. Every chain $L_0\subsetneq L_1\subsetneq\dots\subsetneq L_r$ of submodules of $M$ can be completed to a composition series of $M$ by the
+   insertion of further submodules. In particular $r\leq n$.
 :::
 
 :::{prf:proof}
 (1) We use induction on $n$. If $n=0$, then $M=0$, and the only composition series is the one without factors. Let $n\geq1$, let
-$0=M_0\subsetneq\dots\subsetneq M_n=M$ be the given composition series, and let $0=N_0\subsetneq\dots\subsetneq N_m=M$ be another one. Then $M\neq0$,
-so $m\geq1$. Put $N=N_{m-1}$, and let $I$ be the set of {prf:ref}`lem-composition-series-of-submodules` for the series $(M_i)$ and the submodule
-$N$. The simple module $M/N$ has only the composition series $0\subsetneq M/N$. So exactly one index $j$ is not in $I$, and
-$M/N\cong M_j/M_{j-1}$. The submodule $N$ has a composition series whose $n-1$ factors are isomorphic to the modules $M_i/M_{i-1}$ with $i\neq j$. By the
-induction hypothesis the composition series $N_0\subsetneq\dots\subsetneq N_{m-1}$ of $N$ is equivalent to it. Hence $m-1=n-1$, and we can match
-the factors of the two composition series of $M$: the factor $M/N$ with $M_j/M_{j-1}$, and the others by this equivalence.
+$0=M_0\subsetneq\dots\subsetneq M_n=M$ be the given composition series, and let $0=N_0\subsetneq\dots\subsetneq N_m=M$ be another one. Then
+$M\neq0$, so $m\geq1$. Put $N=N_{m-1}$, and let $I$ be the set of {prf:ref}`lem-composition-series-of-submodules` for the series $(M_i)$ and the
+submodule $N$. The simple module $M/N$ has only the composition series $0\subsetneq M/N$. So exactly one index $j$ is not in $I$, and
+$M/N\cong M_j/M_{j-1}$. The submodule $N$ has a composition series whose $n-1$ factors are isomorphic to the modules $M_i/M_{i-1}$ with
+$i\neq j$. By the induction hypothesis the composition series $N_0\subsetneq\dots\subsetneq N_{m-1}$ of $N$ is equivalent to it. Hence $m-1=n-1$,
+and we can match the factors of the two composition series of $M$: the factor $M/N$ with $M_j/M_{j-1}$, and the others by this equivalence.
 
 (2) We may add $0$ and $M$ to the chain, so let $L_0=0$ and $L_r=M$. By {prf:ref}`lem-composition-series-of-submodules` the module $L_k$ and its
 quotient $L_k/L_{k-1}$ have composition series, for $k=1,\dots,r$. The inverse images in $L_k$ of the terms of a composition series of
-$L_k/L_{k-1}$ form a chain from $L_{k-1}$ to $L_k$ with simple factors. These chains together are a composition series of $M$ that contains all $L_k$. By
-(1) it has $n$ factors, so $r\leq n$.
+$L_k/L_{k-1}$ form a chain from $L_{k-1}$ to $L_k$ with simple factors. These chains together are a composition series of $M$ that contains all
+$L_k$. By (1) it has $n$ factors, so $r\leq n$.
 :::
 
 (sec-length-of-a-module)=
@@ -159,8 +159,8 @@ $L_0=0$, $L_r=M$, and there is no submodule strictly between $L_{k-1}$ and $L_k$
 :::{prf:proposition} Additivity of the length
 :label: prop-additivity-of-length
 
-1. If $0\to N\to M\to P\to0$ is an exact sequence of $R$-modules, then $\ell(M)=\ell(N)+\ell(P)$. In particular $M$ has finite length if and only if
-   $N$ and $P$ have finite length. Then the multiplicity of a simple module in $M$ is the sum of its multiplicities in $N$ and $P$.
+1. If $0\to N\to M\to P\to0$ is an exact sequence of $R$-modules, then $\ell(M)=\ell(N)+\ell(P)$. In particular $M$ has finite length if and
+   only if $N$ and $P$ have finite length. Then the multiplicity of a simple module in $M$ is the sum of its multiplicities in $N$ and $P$.
 1. If $0\to M_1\to M_2\to\dots\to M_n\to0$ is an exact sequence of modules of finite length, then $\sum_{i=1}^n(-1)^i\ell(M_i)=0$.
 1. Let $N$ and $P$ be submodules of finite length of a module. Then $\ell(N+P)+\ell(N\cap P)=\ell(N)+\ell(P)$.
 1. Let $M$ have finite length, and let $f\colon M\to M$ be linear. Then $\ell(\ker f)=\ell(M/f(M))$. In particular $f$ is injective if and only if
@@ -187,7 +187,8 @@ $\ker f$ and $M/f(M)$ have the same length, and one of them is $0$ if and only i
 :::{prf:proposition} Length and dimension
 :label: prop-length-and-dimension
 
-1. Let $k$ be a field. The length of a $k$-vector space $V$ is $\dim_kV$, where infinite dimensions count as $\infty$.
+1. Let $k$ be a field. The length of a $k$-vector space $V$ is $\dim_kV$, where infinite dimensions count as $\infty$. The
+   dimension of $V$ is finite if and only if $V$ is Noetherian, and if and only if $V$ is Artinian.
 1. Let $\mathfrak{m}$ be a maximal ideal of $A$, and let $M$ be an $A$-module with $\mathfrak{m}M=0$. Then $\ell_A(M)$ is the dimension of $M$
    over the field $A/\mathfrak{m}$.
 1. Let $A$ be a local ring with maximal ideal $\mathfrak{m}$ that is an algebra over a field $k$, and suppose that $k\to A/\mathfrak{m}$ is an
@@ -195,10 +196,13 @@ $\ker f$ and $M/f(M)$ have the same length, and one of them is $0$ if and only i
 :::
 
 :::{prf:proof}
-(1) If $x_1,\dots,x_r$ are linearly independent vectors of $V$, then the subspaces that are spanned by $x_1,\dots,x_i$, for $i=0,\dots,r$, form a chain with
-$r$ strict inclusions. So $\ell(V)\geq r$ by {prf:ref}`prop-length-and-chains`(1), and $\ell(V)\geq\dim V$. If $V$ has finite dimension, then
-the dimensions of the subspaces in a chain with strict inclusions increase strictly ({prf:ref}`prop-dimension-of-subspaces`), so
-$\ell(V)\leq\dim V$.
+(1) If $x_1,\dots,x_r$ are linearly independent vectors of $V$, then the subspaces that are spanned by $x_1,\dots,x_i$, for $i=0,\dots,r$, form a
+chain with $r$ strict inclusions. So $\ell(V)\geq r$ by {prf:ref}`prop-length-and-chains`(1), and $\ell(V)\geq\dim V$. If $V$ has finite
+dimension, then the dimensions of the subspaces in a chain with strict inclusions increase strictly
+({prf:ref}`prop-dimension-of-subspaces`), so $\ell(V)\leq\dim V$, and every ascending and every descending sequence of subspaces is
+constant from some point on. If the dimension of $V$ is infinite, then there is an infinite sequence $x_1,x_2,\dots$ of linearly independent
+vectors in $V$. The subspaces that are spanned by $x_1,\dots,x_n$, for $n\geq1$, increase strictly, and the subspaces that are spanned by
+$x_n,x_{n+1},\dots$ decrease strictly. So $V$ is neither Noetherian nor Artinian.
 
 (2) The $A$-submodules of $M$ are the subspaces of $M$ over $A/\mathfrak{m}$. So the lengths of $M$ over $A$ and over $A/\mathfrak{m}$ are equal, and
 (1) gives the statement.
@@ -223,42 +227,48 @@ Let $A$ be a Noetherian commutative ring and $M$ a finitely generated $A$-module
 1. Every prime ideal in $\operatorname{Ass}(M)$ is maximal.
 1. The ring $A/\operatorname{Ann}(M)$ is Artinian.
 
-In this case $\operatorname{Supp}M=\operatorname{Ass}(M)$ is finite, and it consists of the maximal ideals $\mathfrak{m}$ such that $A/\mathfrak{m}$ is a
-composition factor of $M$. In particular every finitely generated module over a commutative Artinian ring has finite length.
+In this case $\operatorname{Supp}M=\operatorname{Ass}(M)$ is finite, and it consists of the maximal ideals $\mathfrak{m}$ such that
+$A/\mathfrak{m}$ is a composition factor of $M$. In particular every finitely generated module over a commutative Artinian ring has finite
+length.
 :::
 
 :::{prf:proof}
-  prop:minimal-primes, prop:minimal-primes-are-associated, thm:prime-filtration, thm:commutative-artinian-rings, cor:noetherian-permanence}
-By {prf:ref}`prop-support-of-finitely-generated-modules`(1) the support of $M$ consists of the prime ideals that contain $\operatorname{Ann}(M)$.
+  prop:prime-ideal-quotients, prop:minimal-primes, prop:minimal-primes-are-associated, thm:prime-filtration, thm:commutative-artinian-rings,
+  cor:noetherian-permanence}
+By {prf:ref}`prop-support-of-finitely-generated-modules`(1) the support of $M$ consists of the prime ideals that contain
+$\operatorname{Ann}(M)$.
 
 (1) implies (2). Let $0=M_0\subsetneq\dots\subsetneq M_n=M$ be a composition series. By
 {prf:ref}`prop-simple-modules-over-commutative-rings`(2) there are maximal ideals $\mathfrak{m}_i$ with
 $M_i/M_{i-1}\cong A/\mathfrak{m}_i$. Then $\mathfrak{m}_iM_i\subseteq M_{i-1}$ for all $i$, so $\mathfrak{m}_1\cdots\mathfrak{m}_nM=0$.
 
-(2) implies (3). Let $\mathfrak{p}\in\operatorname{Supp}M$. Then $\mathfrak{m}_1\cdots\mathfrak{m}_n\subseteq\operatorname{Ann}(M)\subseteq\mathfrak{p}$, so
-$\mathfrak{m}_i\subseteq\mathfrak{p}$ for some $i$ ({prf:ref}`prop-prime-ideal-quotients`(2)), and $\mathfrak{p}=\mathfrak{m}_i$ is maximal.
+(2) implies (3). Let $\mathfrak{p}\in\operatorname{Supp}M$. Then
+$\mathfrak{m}_1\cdots\mathfrak{m}_n\subseteq\operatorname{Ann}(M)\subseteq\mathfrak{p}$, so $\mathfrak{m}_i\subseteq\mathfrak{p}$ for some $i$
+({prf:ref}`prop-prime-ideal-quotients`(2)), and $\mathfrak{p}=\mathfrak{m}_i$ is maximal.
 
 (3) implies (4). If $\mathfrak{p}=\operatorname{Ann}(x)$ is in $\operatorname{Ass}(M)$, then $\operatorname{Ann}(M)\subseteq\mathfrak{p}$, so
 $\mathfrak{p}\in\operatorname{Supp}M$. Hence $\operatorname{Ass}(M)\subseteq\operatorname{Supp}M$.
 
 (4) implies (3). Let $\mathfrak{p}\in\operatorname{Supp}M$. It contains a prime ideal $\mathfrak{q}$ that is minimal over $\operatorname{Ann}(M)$
-({prf:ref}`prop-minimal-primes`(1)), and $\mathfrak{q}\in\operatorname{Ass}(M)$ by {prf:ref}`prop-minimal-primes-are-associated`. By (4) the
-ideal $\mathfrak{q}$ is maximal, so $\mathfrak{p}=\mathfrak{q}$. This also shows that $\operatorname{Supp}M=\operatorname{Ass}(M)$.
+({prf:ref}`prop-minimal-primes`(1)), and $\mathfrak{q}\in\operatorname{Ass}(M)$ by {prf:ref}`prop-minimal-primes-are-associated`.
+By (4) the ideal $\mathfrak{q}$ is maximal, so $\mathfrak{p}=\mathfrak{q}$. This also shows that $\operatorname{Supp}M=\operatorname{Ass}(M)$.
 
 (3) implies (1). By {prf:ref}`thm-prime-filtration` there is a chain $0=M_0\subsetneq\dots\subsetneq M_n=M$ of submodules with
 $M_i/M_{i-1}\cong A/\mathfrak{p}_i$ for prime ideals $\mathfrak{p}_i$; for $M=0$ take $n=0$. By
 {prf:ref}`prop-support-and-exact-sequences`(2) and {prf:ref}`prop-support-of-finitely-generated-modules`(1) we have
-$\mathfrak{p}_i\in V(\mathfrak{p}_i)=\operatorname{Supp}(A/\mathfrak{p}_i)\subseteq\operatorname{Supp}M$. So $\mathfrak{p}_i$ is maximal by (3), and the
-factors are simple.
+$\mathfrak{p}_i\in V(\mathfrak{p}_i)=\operatorname{Supp}(A/\mathfrak{p}_i)\subseteq\operatorname{Supp}M$. So $\mathfrak{p}_i$ is maximal by (3),
+and the factors are simple.
 
-(3) is equivalent to (5). The prime ideals of $A/\operatorname{Ann}(M)$ correspond to the prime ideals in $\operatorname{Supp}M$, and maximal ideals to
-maximal ideals ({prf:ref}`prop-prime-ideal-quotients`). The ring $A/\operatorname{Ann}(M)$ is Noetherian ({prf:ref}`cor-noetherian-permanence`). So
-it is Artinian if and only if all prime ideals in $\operatorname{Supp}M$ are maximal ({prf:ref}`thm-commutative-artinian-rings`(1)).
+(3) is equivalent to (5). The prime ideals of $A/\operatorname{Ann}(M)$ correspond to the prime ideals in $\operatorname{Supp}M$, and maximal
+ideals to maximal ideals ({prf:ref}`prop-prime-ideal-quotients`). The ring $A/\operatorname{Ann}(M)$ is Noetherian
+({prf:ref}`cor-noetherian-permanence`). So it is Artinian if and only if all prime ideals in $\operatorname{Supp}M$ are maximal
+({prf:ref}`thm-commutative-artinian-rings`(1)).
 
 Now let these conditions be satisfied, and take a composition series with factors $A/\mathfrak{m}_i$ as above. By
-{prf:ref}`prop-support-and-exact-sequences`(2) the support of $M$ is the union of the sets $\operatorname{Supp}(A/\mathfrak{m}_i)=\{\mathfrak{m}_i\}$. It
-equals $\operatorname{Ass}(M)$ by the proof that (4) implies (3). A commutative Artinian ring is Noetherian and all its prime ideals are maximal
-({prf:ref}`thm-commutative-artinian-rings`(1)), so (3) holds for each of its finitely generated modules.
+{prf:ref}`prop-support-and-exact-sequences`(2) the support of $M$ is the union of the sets
+$\operatorname{Supp}(A/\mathfrak{m}_i)=\{\mathfrak{m}_i\}$. It equals $\operatorname{Ass}(M)$ by the proof that (4) implies (3). A commutative
+Artinian ring is Noetherian and all its prime ideals are maximal ({prf:ref}`thm-commutative-artinian-rings`(1)), so (3) holds for each of its
+finitely generated modules.
 :::
 
 :::{prf:proposition} Length and localisation
@@ -268,29 +278,29 @@ Let $S$ be a multiplicative set in $A$ and $M$ an $A$-module.
 
 1. $\ell_{S^{-1}A}(S^{-1}M)\leq\ell_A(M)$.
 1. If $M$ has finite length, then $\ell_{S^{-1}A}(S^{-1}M)$ is the number of the composition factors $A/\mathfrak{m}$ of $M$, with their
-   multiplicities, such that $\mathfrak{m}\cap S=\varnothing$. In particular $\ell_{A_{\mathfrak{m}}}(M_{\mathfrak{m}})$ is the multiplicity of $A/\mathfrak{m}$ in
-   $M$, for every maximal ideal $\mathfrak{m}$.
+   multiplicities, such that $\mathfrak{m}\cap S=\varnothing$. In particular $\ell_{A_{\mathfrak{m}}}(M_{\mathfrak{m}})$ is the multiplicity of
+   $A/\mathfrak{m}$ in $M$, for every maximal ideal $\mathfrak{m}$.
 :::
 
 :::{prf:proof}
-  prop:additivity-of-length}
+  prop:length-and-chains, prop:additivity-of-length}
 (1) Let $P_0\subsetneq\dots\subsetneq P_r$ be a chain of $S^{-1}A$-submodules of $S^{-1}M$, and let $L_i$ be the inverse image of $P_i$ in $M$. Then
 $P_i=S^{-1}L_i$ ({prf:ref}`prop-submodules-of-modules-of-fractions`(2)), so $L_0\subsetneq\dots\subsetneq L_r$ is a chain with strict
 inclusions. The statement follows from {prf:ref}`prop-length-and-chains`(1).
 
 (2) Let $0=M_0\subsetneq\dots\subsetneq M_n=M$ be a composition series with $M_i/M_{i-1}\cong A/\mathfrak{m}_i$
-({prf:ref}`prop-simple-modules-over-commutative-rings`(2)). By {prf:ref}`thm-exactness-of-module-localisation` the modules $S^{-1}M_i$ form a chain of
-submodules of $S^{-1}M$ from $0$ to $S^{-1}M$ with factors $S^{-1}(A/\mathfrak{m}_i)$. By {prf:ref}`prop-simple-modules-over-commutative-rings`(3) these
-are $0$ if $\mathfrak{m}_i\cap S\neq\varnothing$, and simple otherwise. The length is additive ({prf:ref}`prop-additivity-of-length`(1)), which gives
-the first statement. For $S=A\setminus\mathfrak{m}$ the condition $\mathfrak{m}_i\cap S=\varnothing$ means $\mathfrak{m}_i\subseteq\mathfrak{m}$, that is,
-$\mathfrak{m}_i=\mathfrak{m}$.
+({prf:ref}`prop-simple-modules-over-commutative-rings`(2)). By {prf:ref}`thm-exactness-of-module-localisation` the modules $S^{-1}M_i$
+form a chain of submodules of $S^{-1}M$ from $0$ to $S^{-1}M$ with factors $S^{-1}(A/\mathfrak{m}_i)$. By
+{prf:ref}`prop-simple-modules-over-commutative-rings`(3) these are $0$ if $\mathfrak{m}_i\cap S\neq\varnothing$, and simple otherwise. The
+length is additive ({prf:ref}`prop-additivity-of-length`(1)), which gives the first statement. For $S=A\setminus\mathfrak{m}$ the
+condition $\mathfrak{m}_i\cap S=\varnothing$ means $\mathfrak{m}_i\subseteq\mathfrak{m}$, that is, $\mathfrak{m}_i=\mathfrak{m}$.
 :::
 
 :::{prf:theorem} Decomposition into localisations
 :label: thm-finite-length-decomposition
 
-Let $M$ be an $A$-module of finite length. Then $\operatorname{Supp}M$ is a finite set of maximal ideals, and the canonical maps $M\to M_{\mathfrak{m}}$ give an
-isomorphism
+Let $M$ be an $A$-module of finite length. Then $\operatorname{Supp}M$ is a finite set of maximal ideals, and the canonical maps
+$M\to M_{\mathfrak{m}}$ give an isomorphism
 $$
 M\to\bigoplus_{\mathfrak{m}\in\operatorname{Supp}M}M_{\mathfrak{m}}.
 $$
@@ -299,28 +309,28 @@ $\ell_A(M)=\sum_{\mathfrak{m}\in\operatorname{Supp}M}\ell_{A_{\mathfrak{m}}}(M_{
 :::
 
 :::{prf:proof}
-  prop:support-of-finitely-generated-modules, thm:exactness-of-module-localisation, thm:local-properties-of-modules, thm:module-localisation-tensor-product,
-  prop:module-of-fractions-universal-property, thm:jordan-holder-modules}
+  prop:support-of-finitely-generated-modules, thm:exactness-of-module-localisation, thm:local-properties-of-modules,
+  thm:module-localisation-tensor-product, prop:module-of-fractions-universal-property, thm:jordan-holder-modules}
 Let $A/\mathfrak{m}_1,\dots,A/\mathfrak{m}_n$ be the factors of a composition series of $M$. By
 {prf:ref}`prop-support-and-exact-sequences`(2) and {prf:ref}`prop-support-of-finitely-generated-modules`(1) we have
 $\operatorname{Supp}M=\{\mathfrak{m}_1,\dots,\mathfrak{m}_n\}$. Let $\mathfrak{m}\in\operatorname{Supp}M$. As in the proof of
-{prf:ref}`prop-length-and-localisation`(2), the module $M_{\mathfrak{m}}$ has a finite chain of submodules whose factors are $0$ or isomorphic to
-$(A/\mathfrak{m})_{\mathfrak{m}}$, and this is isomorphic to $A/\mathfrak{m}$ as an $A$-module. So $M_{\mathfrak{m}}$ has finite length as an
-$A$-module, and its composition factors are isomorphic to $A/\mathfrak{m}$.
+{prf:ref}`prop-length-and-localisation`(2), the module $M_{\mathfrak{m}}$ has a finite chain of submodules whose factors are $0$ or
+isomorphic to $(A/\mathfrak{m})_{\mathfrak{m}}$, and this is isomorphic to $A/\mathfrak{m}$ as an $A$-module. So $M_{\mathfrak{m}}$ has finite
+length as an $A$-module, and its composition factors are isomorphic to $A/\mathfrak{m}$.
 
-Let $\varphi$ be the map of the theorem. By {prf:ref}`thm-local-properties-of-modules`(3) it is enough that $\varphi_{\mathfrak{n}}$ is bijective for
-every maximal ideal $\mathfrak{n}$ of $A$. If $\mathfrak{m}\in\operatorname{Supp}M$ and $\mathfrak{m}\neq\mathfrak{n}$, then
+Let $\varphi$ be the map of the theorem. By {prf:ref}`thm-local-properties-of-modules`(3) it is enough that $\varphi_{\mathfrak{n}}$ is
+bijective for every maximal ideal $\mathfrak{n}$ of $A$. If $\mathfrak{m}\in\operatorname{Supp}M$ and $\mathfrak{m}\neq\mathfrak{n}$, then
 $(M_{\mathfrak{m}})_{\mathfrak{n}}=0$: the module $M_{\mathfrak{m}}$ has a composition series with factors $A/\mathfrak{m}$, and
 $(A/\mathfrak{m})_{\mathfrak{n}}=0$ since $\mathfrak{m}\not\subseteq\mathfrak{n}$. If $\mathfrak{n}\notin\operatorname{Supp}M$, then
 $M_{\mathfrak{n}}=0$, and the localisation at $\mathfrak{n}$ of the direct sum is $0$ too
-({prf:ref}`thm-module-localisation-tensor-product`(2)), so $\varphi_{\mathfrak{n}}$ is bijective. If $\mathfrak{n}\in\operatorname{Supp}M$, then
-$\varphi_{\mathfrak{n}}$ is, up to summands $0$, the localisation $M_{\mathfrak{n}}\to(M_{\mathfrak{n}})_{\mathfrak{n}}$ of the canonical map
-$M\to M_{\mathfrak{n}}$. It takes $x/s$ to $(x/1)/s$. The elements of $A\setminus\mathfrak{n}$ act bijectively on $M_{\mathfrak{n}}$, so this
+({prf:ref}`thm-module-localisation-tensor-product`(2)), so $\varphi_{\mathfrak{n}}$ is bijective. If $\mathfrak{n}\in\operatorname{Supp}M$,
+then $\varphi_{\mathfrak{n}}$ is, up to summands $0$, the localisation $M_{\mathfrak{n}}\to(M_{\mathfrak{n}})_{\mathfrak{n}}$ of the canonical
+map $M\to M_{\mathfrak{n}}$. It takes $x/s$ to $(x/1)/s$. The elements of $A\setminus\mathfrak{n}$ act bijectively on $M_{\mathfrak{n}}$, so this
 map is bijective: if $(x/1)/s=0$, then $u(x/1)=0$ for some $u\notin\mathfrak{n}$, so $x/1=0$ and $x/s=0$; and an element $y/s$ with
 $y\in M_{\mathfrak{n}}$ is $z/1$ with $z=s^{-1}y\in M_{\mathfrak{n}}$, and $z=x/t$ gives $z/1=(x/1)/t$, which is the image of $x/t$.
 
-By {prf:ref}`prop-length-and-localisation`(2) the number $\ell_{A_{\mathfrak{m}}}(M_{\mathfrak{m}})$ is the multiplicity of $A/\mathfrak{m}$ in $M$. The sum of
-the multiplicities is $\ell_A(M)$.
+By {prf:ref}`prop-length-and-localisation`(2) the number $\ell_{A_{\mathfrak{m}}}(M_{\mathfrak{m}})$ is the multiplicity of
+$A/\mathfrak{m}$ in $M$. The sum of the multiplicities is $\ell_A(M)$.
 :::
 
 (sec-krull-schmidt-theorem)=
@@ -332,8 +342,8 @@ the multiplicities is $\ell_A(M)$.
 An $R$-module $M$ is *indecomposable* if $M\neq0$ and if $M=P\oplus Q$ for submodules $P$ and $Q$ implies $P=0$ or $Q=0$.
 :::
 
-Simple modules are indecomposable. The abelian group $\mathbb{Z}/4$ is indecomposable but not simple, because any two nonzero subgroups contain the class
-of $2$.
+Simple modules are indecomposable. The abelian group $\mathbb{Z}/4$ is indecomposable but not simple, because any two nonzero subgroups contain
+the class of $2$.
 
 :::{prf:proposition} Fitting's lemma
 :label: prop-fitting-lemma
@@ -348,23 +358,23 @@ Let $M$ be an $R$-module of finite length $n$, and let $f\colon M\to M$ be linea
 
 :::{prf:proof}
 (1) If $\ker f^i=\ker f^{i+1}$ for some $i\geq0$, then $\ker f^{i+1}=\ker f^{i+2}$: if $f^{i+2}(x)=0$, then $f(x)\in\ker f^{i+1}=\ker f^i$, so
-$f^{i+1}(x)=0$. So the chain $0=\ker f^0\subseteq\ker f\subseteq\ker f^2\subseteq\cdots$ increases strictly up to some index and is constant from there
-on. By {prf:ref}`prop-length-and-chains`(1) the index is at most $n$, so $\ker f^{2n}=\ker f^n$. Let $x\in\ker f^n\cap f^n(M)$, and
+$f^{i+1}(x)=0$. So the chain $0=\ker f^0\subseteq\ker f\subseteq\ker f^2\subseteq\cdots$ increases strictly up to some index and is constant from
+there on. By {prf:ref}`prop-length-and-chains`(1) the index is at most $n$, so $\ker f^{2n}=\ker f^n$. Let $x\in\ker f^n\cap f^n(M)$, and
 write $x=f^n(y)$. Then $f^{2n}(y)=0$, so $f^n(y)=0$ and $x=0$. By {prf:ref}`prop-additivity-of-length`, (3) and (1),
 $$
 \ell(\ker f^n+f^n(M))=\ell(\ker f^n)+\ell(f^n(M))=\ell(M),
 $$
-since $f^n(M)\cong M/\ker f^n$. So $\ker f^n+f^n(M)=M$ by {prf:ref}`prop-length-and-chains`(4). Clearly $f$ takes both summands into themselves, and it
-is nilpotent on the first one. On $f^n(M)$ it is injective, since $\ker f\cap f^n(M)\subseteq\ker f^n\cap f^n(M)=0$ if $n\geq1$; for $n=0$ all modules are
-$0$. By {prf:ref}`prop-additivity-of-length`(4) it is bijective there.
+since $f^n(M)\cong M/\ker f^n$. So $\ker f^n+f^n(M)=M$ by {prf:ref}`prop-length-and-chains`(4). Clearly $f$ takes both summands into
+themselves, and it is nilpotent on the first one. On $f^n(M)$ it is injective, since $\ker f\cap f^n(M)\subseteq\ker f^n\cap f^n(M)=0$ if
+$n\geq1$; for $n=0$ all modules are $0$. By {prf:ref}`prop-additivity-of-length`(4) it is bijective there.
 
 (2) By (1) one of the two summands is $0$. If $f^n(M)=0$, then $f$ is nilpotent. If $\ker f^n=0$, then $f^n(M)=M$, and $f$ is bijective.
 
 (3) By induction on $r$ it is enough to treat $r=2$; for $r=1$ there is nothing to prove, and $r=0$ is impossible because the map $0$ is not
-bijective on $M\neq0$. Let $g=f_1+f_2$ be bijective, and put $h=g^{-1}f_1$. If $h$ is bijective, then so is $f_1=gh$. Otherwise $h$ is nilpotent by (2), say
-$h^m=0$. Then $1-h$ is bijective with the inverse $1+h+\dots+h^{m-1}$, and $f_2=g(1-h)$ is bijective. So sums of endomorphisms that are not bijective are not
-bijective. If $f$ is not bijective, then it is neither injective nor surjective ({prf:ref}`prop-additivity-of-length`(4)). So
-$gf$ is not injective and $fg$ is not surjective, for every endomorphism $g$.
+bijective on $M\neq0$. Let $g=f_1+f_2$ be bijective, and put $h=g^{-1}f_1$. If $h$ is bijective, then so is $f_1=gh$. Otherwise $h$ is nilpotent
+by (2), say $h^m=0$. Then $1-h$ is bijective with the inverse $1+h+\dots+h^{m-1}$, and $f_2=g(1-h)$ is bijective. So sums of endomorphisms that
+are not bijective are not bijective. If $f$ is not bijective, then it is neither injective nor surjective
+({prf:ref}`prop-additivity-of-length`(4)). So $gf$ is not injective and $fg$ is not surjective, for every endomorphism $g$.
 :::
 
 :::{prf:theorem} Krull–Schmidt theorem
@@ -382,18 +392,19 @@ Let $M$ be an $R$-module of finite length.
 $\ell(P),\ell(Q)<\ell(M)$ ({prf:ref}`prop-length-and-chains`(4)), so $P$ and $Q$ are direct sums of indecomposable submodules by the induction
 hypothesis, and so is $M$.
 
-(2) We use induction on $r$, for all modules of finite length at the same time. If $r=0$, then $M=0$ and $s=0$. Let $r\geq1$, and let $e_i\colon M\to M_i$ and
-$p_j\colon M\to N_j$ be the projections that belong to the two decompositions. For $x\in M_1$ we have
+(2) We use induction on $r$, for all modules of finite length at the same time. If $r=0$, then $M=0$ and $s=0$. Let $r\geq1$, and let
+$e_i\colon M\to M_i$ and $p_j\colon M\to N_j$ be the projections that belong to the two decompositions. For $x\in M_1$ we have
 $$
 x=e_1(x)=\sum_{j=1}^se_1(p_j(x)).
 $$
-So the identity of $M_1$ is the sum of the linear maps $x\mapsto e_1(p_j(x))$ from $M_1$ to $M_1$. The module $M_1$ is indecomposable and has finite
-length. By {prf:ref}`prop-fitting-lemma`(3) one of these maps is bijective; after a renumbering of the $N_j$ we may assume that it is the one with
-$j=1$. Let $u\colon M_1\to N_1$ be the restriction of $p_1$ and $v\colon N_1\to M_1$ the restriction of $e_1$, so that $w=vu$ is bijective.
+So the identity of $M_1$ is the sum of the linear maps $x\mapsto e_1(p_j(x))$ from $M_1$ to $M_1$. The module $M_1$ is indecomposable and has
+finite length. By {prf:ref}`prop-fitting-lemma`(3) one of these maps is bijective; after a renumbering of the $N_j$ we may assume that it
+is the one with $j=1$. Let $u\colon M_1\to N_1$ be the restriction of $p_1$ and $v\colon N_1\to M_1$ the restriction of $e_1$, so that $w=vu$ is
+bijective.
 
 We show that $u$ is bijective. It is injective since $vu$ is. For $y\in N_1$ the element $y-u(w^{-1}(v(y)))$ is in $\ker v$, and
-$u(M_1)\cap\ker v=0$ since $vu$ is injective. So $N_1=u(M_1)\oplus\ker v$. As $N_1$ is indecomposable and $u(M_1)\cong M_1\neq0$, we get $\ker v=0$ and
-$u(M_1)=N_1$. Hence $M_1\cong N_1$.
+$u(M_1)\cap\ker v=0$ since $vu$ is injective. So $N_1=u(M_1)\oplus\ker v$. As $N_1$ is indecomposable and $u(M_1)\cong M_1\neq0$, we get
+$\ker v=0$ and $u(M_1)=N_1$. Hence $M_1\cong N_1$.
 
 Put $N'=N_2\oplus\dots\oplus N_s$; this is the kernel of $p_1$. Then $M=M_1\oplus N'$: if $x\in M_1\cap N'$, then $u(x)=0$, so $x=0$; and for
 $x\in M$ there is $z\in M_1$ with $p_1(z)=p_1(x)$, so $x-z\in N'$. Hence
@@ -408,23 +419,23 @@ $M_2\oplus\dots\oplus M_r$, we have $r-1=s-1$, and the modules $M_2,\dots,M_r$ a
 :label: ex-modules-of-finite-length
 
 1. The simple abelian groups are the groups $\mathbb{Z}/p$ with $p$ a prime number. So an abelian group has finite length if and only if it is
-   finite. If $n=p_1p_2\cdots p_r$ with prime numbers $p_i$, then $\mathbb{Z}/n$ has the composition factors $\mathbb{Z}/p_1,\dots,\mathbb{Z}/p_r$, because
-   the chain
+   finite. If $n=p_1p_2\cdots p_r$ with prime numbers $p_i$, then $\mathbb{Z}/n$ has the composition factors
+   $\mathbb{Z}/p_1,\dots,\mathbb{Z}/p_r$, because the chain
    $$
    n\mathbb{Z}\subset(p_2\cdots p_r)\mathbb{Z}\subset\dots\subset p_r\mathbb{Z}\subset\mathbb{Z}
    $$
-   has these factors. The Jordan–Hölder theorem ({prf:ref}`thm-jordan-holder-modules`) shows again that the $p_i$ are determined by $n$, up to the order. The Noetherian module
-   $\mathbb{Z}$ has infinite length.
-1. Let $k$ be a field and $A=k[X,Y]/(X^2,XY,Y^3)$, with the classes $x,y$ of $X,Y$. The monomials $1,x,y,y^2$ form a basis of $A$ over $k$. The ring $A$
-   is local with the maximal ideal $(x,y)$, because every element of $(x,y)$ is nilpotent and $A/(x,y)=k$. By
+   has these factors. The Jordan–Hölder theorem ({prf:ref}`thm-jordan-holder-modules`) shows again that the $p_i$ are determined by $n$, up to
+   the order. The Noetherian module $\mathbb{Z}$ has infinite length.
+1. Let $k$ be a field and $A=k[X,Y]/(X^2,XY,Y^3)$, with the classes $x,y$ of $X,Y$. The monomials $1,x,y,y^2$ form a basis of $A$ over $k$.
+   The ring $A$ is local with the maximal ideal $(x,y)$, because every element of $(x,y)$ is nilpotent and $A/(x,y)=k$. By
    {prf:ref}`prop-length-and-dimension`(3) the module $A$ has length $4$, and a composition series is
-   $0\subset(x)\subset(x,y^2)\subset(x,y)\subset A$. All its factors are isomorphic to $k$. The $A$-module $A$ is indecomposable, because a local ring has only the
-   idempotents $0$ and $1$.
-1. Let $k$ be a field, and let $f=cf_1^{e_1}\cdots f_r^{e_r}\in k[X]$ with $c\in k^\times$, irreducible polynomials $f_i$ that are pairwise not associated,
-   and $e_i\geq1$. As in (1), the $k[X]$-module $k[X]/(f)$ has length $e_1+\dots+e_r$. Its dimension over $k$ is
+   $0\subset(x)\subset(x,y^2)\subset(x,y)\subset A$. All its factors are isomorphic to $k$. The $A$-module $A$ is indecomposable, because a local
+   ring has only the idempotents $0$ and $1$.
+1. Let $k$ be a field, and let $f=cf_1^{e_1}\cdots f_r^{e_r}\in k[X]$ with $c\in k^\times$, irreducible polynomials $f_i$ that are pairwise
+   not associated, and $e_i\geq1$. As in (1), the $k[X]$-module $k[X]/(f)$ has length $e_1+\dots+e_r$. Its dimension over $k$ is
    $e_1\deg f_1+\dots+e_r\deg f_r$, which is greater if some $f_i$ is not linear. The hypothesis on the residue field in
-   {prf:ref}`prop-length-and-dimension`(3) cannot be omitted. By {prf:ref}`thm-finite-length-decomposition` the module is the direct sum of its
-   localisations at the ideals $(f_i)$, and these have the lengths $e_i$.
+   {prf:ref}`prop-length-and-dimension`(3) cannot be omitted. By {prf:ref}`thm-finite-length-decomposition` the module is the direct sum
+   of its localisations at the ideals $(f_i)$, and these have the lengths $e_i$.
 :::
 
 % history
@@ -451,12 +462,13 @@ exchange of summands are taken from his book (Section 3.4, pp. 110–115 of {cit
 % formalisation-note
 
 The formalisation links to Mathlib on this page point to `Mathlib/RingTheory/SimpleModule/Basic.lean` (by Aaron Anderson);
-`Mathlib/Order/JordanHolder.lean` (by Chris Hughes), which proves the Jordan–Hölder theorem for lattices with a relation of isomorphism between
-intervals; `Mathlib/RingTheory/FiniteLength.lean` (by Junyan Xu); `Mathlib/RingTheory/Length.lean` (by Andrew Yang);
-`Mathlib/RingTheory/LocalRing/Length.lean` (by Thomas Browning); and `Mathlib/RingTheory/Artinian/Module.lean` (by Chris Hughes). In Mathlib the
-length is an element of $\mathbb{N}\cup\{\infty\}$, defined as the greatest length of a chain of submodules, and the predicate
-`IsFiniteLength` is defined by induction: the zero module has it, and so has $M$ if a submodule $N$ with $M/N$ simple has it. Some links point to
-Tau Ceti: the results on the support and on localisations to the files `Support.lean` and `Localization.lean` in the directory
-`TauCeti/RingTheory/Length`, and the Krull–Schmidt theorem with Fitting's lemma to the files `Indecomposable.lean`,
-`Existence.lean`, and `Uniqueness.lean` in `TauCeti/RingTheory/KrullSchmidt`. The decomposition of a module of finite
-length into its localisations was not found in Mathlib or Tau Ceti at these commits.
+`Mathlib/Order/JordanHolder.lean` (by Chris Hughes), which proves the Jordan–Hölder theorem for lattices with a relation of
+isomorphism between intervals; `Mathlib/RingTheory/FiniteLength.lean` (by Junyan Xu); `Mathlib/RingTheory/Length.lean` (by
+Andrew Yang); `Mathlib/RingTheory/LocalRing/Length.lean` (by Thomas Browning); and `Mathlib/RingTheory/Artinian/Module.lean`
+(by Chris Hughes). In Mathlib the length is an element of $\mathbb{N}\cup\{\infty\}$, defined as the greatest length of a chain of submodules,
+and the predicate `IsFiniteLength` is defined by induction: the zero module has it, and so has $M$ if a submodule $N$ with $M/N$ simple
+has it. Some links point to Tau Ceti: the results on the support and on localisations to the files `Support.lean` and
+`Localization.lean` in the directory `TauCeti/RingTheory/Length`, and the Krull–Schmidt theorem with Fitting's lemma to the
+files `Indecomposable.lean`, `Existence.lean`, and `Uniqueness.lean` in
+`TauCeti/RingTheory/KrullSchmidt`. The decomposition of a module of finite length into its localisations was not found in Mathlib or
+Tau Ceti at these commits.

@@ -225,6 +225,7 @@ stem	primary	secondary	note
 13-commutative-algebra/07-krull-dimension-and-height	13C15		prime chains and the Krull height theorems
 13-commutative-algebra/08-faithfully-flat-modules	13C11		criteria for flatness and faithful flatness
 13-commutative-algebra/11-torsion-and-rank-of-modules	13C12	13G05 13B30	integral domains (13G05); localisation (13B30)
+13-commutative-algebra/17-locally-free-modules	13C10	13C20 14C22	Picard group and class group (13C20; 14C22)
 13-commutative-algebra/101-local-cohomology	13D45	13C15 18G15	power torsion, regular sequences (13C15), and Ext modules (18G15)
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/15-modules-of-finite-length	13E10	16D60 16P20 16D70	simple modules (16D60); chain conditions for modules (16P20); direct sum decompositions (16D70)

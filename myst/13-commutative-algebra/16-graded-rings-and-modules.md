@@ -1,18 +1,19 @@
 (sec-graded-rings-and-modules)=
 # Graded rings and modules
 
-A graded ring is a ring $S$ that is the direct sum of additive subgroups $S_n$, for integers $n$, such that the product of an element of $S_m$ and an
-element of $S_n$ is in $S_{m+n}$. The basic example is a polynomial ring $k[X_0,\dots,X_r]$, where $S_n$ consists of the homogeneous polynomials of degree
-$n$. Many properties of a graded ring can be tested on its homogeneous elements, that is, on the elements of the subgroups $S_n$.
+A graded ring is a ring $S$ that is the direct sum of additive subgroups $S_n$, for integers $n$, such that the product of an element of $S_m$
+and an element of $S_n$ is in $S_{m+n}$. The basic example is a polynomial ring $k[X_0,\dots,X_r]$, where $S_n$ consists of the homogeneous
+polynomials of degree $n$. Many properties of a graded ring can be tested on its homogeneous elements, that is, on the elements of the subgroups
+$S_n$.
 
 This page contains graded rings and modules ({prf:ref}`def-graded-ring`) with their homogeneous submodules
-({prf:ref}`prop-homogeneous-submodules`); homogeneous prime ideals ({prf:ref}`prop-homogeneous-prime-ideals`), the associated prime ideals of
-graded modules ({prf:ref}`prop-associated-primes-of-graded-modules`), and homogeneous prime avoidance
-({prf:ref}`lem-homogeneous-prime-avoidance`); the graded form of Nakayama's lemma ({prf:ref}`lem-graded-nakayama`) and the Noetherian graded rings
-({prf:ref}`thm-noetherian-graded-rings`); homogeneous localisation ({prf:ref}`def-homogeneous-localisation`), its properties
-({prf:ref}`prop-homogeneous-localisation`) and its prime ideals ({prf:ref}`thm-primes-of-a-homogeneous-localisation`); Veronese subrings
-({prf:ref}`def-veronese-subring` and {prf:ref}`prop-veronese-subrings`); the Rees algebra and the associated graded ring of an ideal
-({prf:ref}`def-rees-algebra` and {prf:ref}`thm-rees-algebra`); and examples ({prf:ref}`ex-graded-rings`).
+({prf:ref}`prop-homogeneous-submodules`); homogeneous prime ideals ({prf:ref}`prop-homogeneous-prime-ideals`), the associated prime
+ideals of graded modules ({prf:ref}`prop-associated-primes-of-graded-modules`), and homogeneous prime avoidance
+({prf:ref}`lem-homogeneous-prime-avoidance`); the graded form of Nakayama's lemma ({prf:ref}`lem-graded-nakayama`) and the Noetherian graded
+rings ({prf:ref}`thm-noetherian-graded-rings`); homogeneous localisation ({prf:ref}`def-homogeneous-localisation`), its properties
+({prf:ref}`prop-homogeneous-localisation`) and its prime ideals ({prf:ref}`thm-primes-of-a-homogeneous-localisation`); Veronese
+subrings ({prf:ref}`def-veronese-subring` and {prf:ref}`prop-veronese-subrings`); the Rees algebra and the associated graded ring of
+an ideal ({prf:ref}`def-rees-algebra` and {prf:ref}`thm-rees-algebra`); and examples ({prf:ref}`ex-graded-rings`).
 
 **Conventions.** Rings on this page are commutative with $1$. Prime ideals, radicals, and rings and modules of fractions are those of
 {prf:ref}`def-prime-ideal`, {prf:ref}`def-radical-of-an-ideal`, {prf:ref}`def-localisation`, and {prf:ref}`def-module-of-fractions`. The set $\mathbb{N}$
@@ -30,14 +31,14 @@ $S_mS_n\subseteq S_{m+n}$ for all $m,n$. In other words, it is a commutative $\m
 $S/S_+\cong S_0$. A *graded module* over $S$ is an $S$-module $M$ with additive subgroups $M_n$ for $n\in\mathbb{Z}$ such that
 $M=\bigoplus_{n\in\mathbb{Z}}M_n$ and $S_mM_n\subseteq M_{m+n}$ for all $m,n$.
 
-The elements of $M_n$ are *homogeneous* of *degree* $n$. For $x=\sum_nx_n$ with $x_n\in M_n$ the elements $x_n$ are the *homogeneous
-components* of $x$. For $d\in\mathbb{Z}$ the *shifted* module $M(d)$ is the $S$-module $M$ with the grading $M(d)_n=M_{d+n}$. An $S$-linear map
-$f\colon M\to N$ of graded modules is *homogeneous of degree* $d$ if $f(M_n)\subseteq N_{n+d}$ for all $n$, that is, if it is homogeneous of degree
-$0$ as a map from $M$ to $N(d)$.
+The elements of $M_n$ are *homogeneous* of *degree* $n$. For $x=\sum_nx_n$ with $x_n\in M_n$ the elements $x_n$ are the
+*homogeneous components* of $x$. For $d\in\mathbb{Z}$ the *shifted* module $M(d)$ is the $S$-module $M$ with the grading
+$M(d)_n=M_{d+n}$. An $S$-linear map $f\colon M\to N$ of graded modules is *homogeneous of degree* $d$ if $f(M_n)\subseteq N_{n+d}$ for all
+$n$, that is, if it is homogeneous of degree $0$ as a map from $M$ to $N(d)$.
 :::
 
-So $S_0$ is a subring of $S$, and every $M_n$ is an $S_0$-module. The element $0$ is homogeneous of every degree, and every other homogeneous element has
-only one degree. Multiplication by $a\in S_d$ is a homogeneous map $M\to M$ of degree $d$.
+So $S_0$ is a subring of $S$, and every $M_n$ is an $S_0$-module. The element $0$ is homogeneous of every degree, and every other homogeneous
+element has only one degree. Multiplication by $a\in S_d$ is a homogeneous map $M\to M$ of degree $d$.
 
 :::{prf:proposition} Homogeneous submodules
 :label: prop-homogeneous-submodules
@@ -45,28 +46,29 @@ only one degree. Multiplication by $a\in S_d$ is a homogeneous map $M\to M$ of d
 Let $S$ be a graded ring, $M$ a graded $S$-module, and $N$ a submodule of $M$.
 
 1. The following are equivalent: $N$ is generated by homogeneous elements; the homogeneous components of every element of $N$ are in $N$; and
-   $N=\bigoplus_n(N\cap M_n)$. In this case $N$ is called *homogeneous*, and $M/N$ is a graded module whose component of degree $n$ consists of the
-   classes of the elements of $M_n$.
+   $N=\bigoplus_n(N\cap M_n)$. In this case $N$ is called *homogeneous*, and $M/N$ is a graded module whose component of degree $n$ consists
+   of the classes of the elements of $M_n$.
 1. Sums and intersections of families of homogeneous submodules are homogeneous, and $IN$ is homogeneous if $I$ is a homogeneous ideal and $N$ is a
    homogeneous submodule. Kernels and images of homogeneous maps are homogeneous.
 1. If $N$ is homogeneous, then so is the ideal $\operatorname{Ann}(N)$. The radical of a homogeneous ideal is homogeneous.
 :::
 
 :::{prf:proof}
-(1) Let $N$ be generated by homogeneous elements $x_i$ of degrees $d_i$, for $i\in I$, and let $y\in N$. Then $y=\sum_ia_ix_i$ is a finite sum with
-$a_i\in S$. The component of $y$ of degree $n$ is $\sum_ib_ix_i$, where $b_i$ is the component of $a_i$ of degree $n-d_i$. So it is in $N$. If the
-components of the elements of $N$ are in $N$, then $N$ is the sum of the groups $N\cap M_n$, and this sum is direct. If $N=\bigoplus_n(N\cap M_n)$, then the
-homogeneous elements of $N$ generate $N$. Then the groups $M_n/(N\cap M_n)$ have the direct sum $M/N$, and the module structure respects the degrees.
+(1) Let $N$ be generated by homogeneous elements $x_i$ of degrees $d_i$, for $i\in I$, and let $y\in N$. Then $y=\sum_ia_ix_i$ is a finite sum
+with $a_i\in S$. The component of $y$ of degree $n$ is $\sum_ib_ix_i$, where $b_i$ is the component of $a_i$ of degree $n-d_i$. So it is in $N$.
+If the components of the elements of $N$ are in $N$, then $N$ is the sum of the groups $N\cap M_n$, and this sum is direct. If
+$N=\bigoplus_n(N\cap M_n)$, then the homogeneous elements of $N$ generate $N$. Then the groups $M_n/(N\cap M_n)$ have the direct sum $M/N$, and
+the module structure respects the degrees.
 
-(2) For sums and for $IN$ use the first condition in (1), as $IN$ is generated by the products of homogeneous elements of $I$ and $N$; for intersections use the
-second one. The image of a homogeneous map $f$ is generated by the images of the homogeneous elements. If $f$ has degree $d$ and $f(x)=0$, then
-$\sum_nf(x_n)=0$ with $f(x_n)$ in the component of degree $n+d$. So $f(x_n)=0$ for all $n$.
+(2) For sums and for $IN$ use the first condition in (1), as $IN$ is generated by the products of homogeneous elements of $I$ and $N$; for
+intersections use the second one. The image of a homogeneous map $f$ is generated by the images of the homogeneous elements. If $f$ has degree
+$d$ and $f(x)=0$, then $\sum_nf(x_n)=0$ with $f(x_n)$ in the component of degree $n+d$. So $f(x_n)=0$ for all $n$.
 
-(3) Let $a\in\operatorname{Ann}(N)$, with the components $a_m$, and let $x\in N\cap M_n$. Then $0=ax=\sum_ma_mx$, and $a_mx$ is homogeneous of degree
-$m+n$. So $a_mx=0$ for all $m$. Since $N$ is generated by such $x$, all $a_m$ are in $\operatorname{Ann}(N)$. Now let $I$ be a homogeneous ideal and
-$a\in\sqrt I$ with $a\neq0$. Let $a_m$ be the nonzero component of $a$ of the greatest degree $m$. If $a^k\in I$, then $a_m^k$ is the component of $a^k$ of
-degree $km$, so $a_m^k\in I$ and $a_m\in\sqrt I$. The element $a-a_m\in\sqrt I$ has fewer nonzero components, and the statement follows by induction on
-their number.
+(3) Let $a\in\operatorname{Ann}(N)$, with the components $a_m$, and let $x\in N\cap M_n$. Then $0=ax=\sum_ma_mx$, and $a_mx$ is homogeneous of
+degree $m+n$. So $a_mx=0$ for all $m$. Since $N$ is generated by such $x$, all $a_m$ are in $\operatorname{Ann}(N)$. Now let $I$ be a homogeneous
+ideal and $a\in\sqrt I$ with $a\neq0$. Let $a_m$ be the nonzero component of $a$ of the greatest degree $m$. If $a^k\in I$, then $a_m^k$ is the
+component of $a^k$ of degree $km$, so $a_m^k\in I$ and $a_m\in\sqrt I$. The element $a-a_m\in\sqrt I$ has fewer nonzero components, and the
+statement follows by induction on their number.
 :::
 
 :::{prf:proposition} Homogeneous prime ideals
@@ -75,21 +77,21 @@ their number.
 Let $S$ be a graded ring.
 
 1. A homogeneous ideal $P\neq S$ is prime if and only if for all homogeneous $a,b\in S$ with $ab\in P$ we have $a\in P$ or $b\in P$.
-1. For an ideal $I$ let $I^*$ be the ideal that is generated by the homogeneous elements of $I$. It is the greatest homogeneous ideal that is contained in
-   $I$. If $P$ is a prime ideal, then $P^*$ is a prime ideal.
+1. For an ideal $I$ let $I^*$ be the ideal that is generated by the homogeneous elements of $I$. It is the greatest homogeneous ideal that is
+   contained in $I$. If $P$ is a prime ideal, then $P^*$ is a prime ideal.
 1. Let $I$ be a homogeneous ideal. Every prime ideal that is minimal over $I$ is homogeneous. In particular the minimal prime ideals of $S$ are
    homogeneous.
 :::
 
 :::{prf:proof}
-(1) The condition is clearly necessary. Let it be satisfied, and suppose that there are $a,b\in S\setminus P$ with $ab\in P$. We may omit from $a$ and $b$ the
-homogeneous components that are in $P$. Then all nonzero components of $a$ and $b$ are outside $P$, and $a,b\neq0$. Let $a_m$ and $b_n$ be the nonzero
-components of the greatest degrees. Then $a_mb_n$ is the component of $ab$ of degree $m+n$. It is in $P$ since $P$ is homogeneous. By the condition $a_m\in P$ or
-$b_n\in P$, a contradiction.
+(1) The condition is clearly necessary. Let it be satisfied, and suppose that there are $a,b\in S\setminus P$ with $ab\in P$. We may omit from
+$a$ and $b$ the homogeneous components that are in $P$. Then all nonzero components of $a$ and $b$ are outside $P$, and $a,b\neq0$. Let $a_m$ and
+$b_n$ be the nonzero components of the greatest degrees. Then $a_mb_n$ is the component of $ab$ of degree $m+n$. It is in $P$ since $P$ is
+homogeneous. By the condition $a_m\in P$ or $b_n\in P$, a contradiction.
 
-(2) The ideal $I^*$ is homogeneous and contained in $I$. If $J\subseteq I$ is a homogeneous ideal, then $J$ is generated by homogeneous elements of $I$, so
-$J\subseteq I^*$. Let $P$ be prime. Then $P^*\neq S$. If $a,b$ are homogeneous with $ab\in P^*$, then $ab\in P$, so $a\in P$ or $b\in P$, and the one that is in
-$P$ is in $P^*$. By (1) $P^*$ is prime.
+(2) The ideal $I^*$ is homogeneous and contained in $I$. If $J\subseteq I$ is a homogeneous ideal, then $J$ is generated by homogeneous elements
+of $I$, so $J\subseteq I^*$. Let $P$ be prime. Then $P^*\neq S$. If $a,b$ are homogeneous with $ab\in P^*$, then $ab\in P$, so $a\in P$ or
+$b\in P$, and the one that is in $P$ is in $P^*$. By (1) $P^*$ is prime.
 
 (3) Let $P$ be minimal over $I$. Since $I$ is generated by homogeneous elements of $P$, we have $I\subseteq P^*\subseteq P$. By (2) $P^*$ is prime, so
 $P^*=P$. The minimal prime ideals of $S$ are the ones that are minimal over the homogeneous ideal $0$.
@@ -100,19 +102,19 @@ The proofs use that the degrees are ordered, and the statements are false for gr
 :::{prf:proposition} Associated prime ideals of graded modules
 :label: prop-associated-primes-of-graded-modules
 
-Let $M$ be a graded module over a graded ring $S$. Every prime ideal that is associated to $M$ is homogeneous, and it is the annihilator of a homogeneous
-element of $M$.
+Let $M$ be a graded module over a graded ring $S$. Every prime ideal that is associated to $M$ is homogeneous, and it is the annihilator of a
+homogeneous element of $M$.
 :::
 
 :::{prf:proof}
-Let $P=\operatorname{Ann}(x)$ be a prime ideal with $x\in M$. We show that the components of every $a\in P$ are in $P$, by induction on the number of the nonzero
-ones. Let $a\neq0$, and let $b$ be its nonzero component of the least degree. It is enough to show $b\in P$, because then $a-b\in P$ has fewer nonzero
-components. For this we show that $b^kx=0$ for some $k\geq0$. Let $y=b^ix\neq0$, and let $y'$ be the nonzero component of $y$ of the least degree. Then $ay=0$,
-and $by'$ is the component of $ay$ of the least possible degree, so $by'=0$. Hence $by=b^{i+1}x$ has fewer nonzero components than $y$. So after finitely many
-steps $b^kx=0$. Then $b^k\in P$, and $b\in P$, because $P$ is prime.
+Let $P=\operatorname{Ann}(x)$ be a prime ideal with $x\in M$. We show that the components of every $a\in P$ are in $P$, by induction on the
+number of the nonzero ones. Let $a\neq0$, and let $b$ be its nonzero component of the least degree. It is enough to show $b\in P$, because then
+$a-b\in P$ has fewer nonzero components. For this we show that $b^kx=0$ for some $k\geq0$. Let $y=b^ix\neq0$, and let $y'$ be the nonzero
+component of $y$ of the least degree. Then $ay=0$, and $by'$ is the component of $ay$ of the least possible degree, so $by'=0$. Hence
+$by=b^{i+1}x$ has fewer nonzero components than $y$. So after finitely many steps $b^kx=0$. Then $b^k\in P$, and $b\in P$, because $P$ is prime.
 
-Now let $x_1,\dots,x_r$ be the nonzero components of $x$. If $a\in P$ is homogeneous, then the elements $ax_i$ are the components of $ax=0$, so $ax_i=0$. As $P$ is
-generated by homogeneous elements, $P\subseteq\operatorname{Ann}(x_i)$ for all $i$. On the other hand
+Now let $x_1,\dots,x_r$ be the nonzero components of $x$. If $a\in P$ is homogeneous, then the elements $ax_i$ are the components of $ax=0$, so
+$ax_i=0$. As $P$ is generated by homogeneous elements, $P\subseteq\operatorname{Ann}(x_i)$ for all $i$. On the other hand
 $\operatorname{Ann}(x_1)\cdots\operatorname{Ann}(x_r)\subseteq\bigcap_i\operatorname{Ann}(x_i)\subseteq\operatorname{Ann}(x)=P$. By
 {prf:ref}`prop-prime-ideal-quotients`(2) some $\operatorname{Ann}(x_i)$ is contained in $P$, and then it equals $P$.
 :::
@@ -120,24 +122,26 @@ $\operatorname{Ann}(x_1)\cdots\operatorname{Ann}(x_r)\subseteq\bigcap_i\operator
 :::{prf:lemma} Homogeneous prime avoidance
 :label: lem-homogeneous-prime-avoidance
 
-Let $S$ be a graded ring, let $I$ be an ideal that is generated by homogeneous elements of positive degree, and let $P_1,\dots,P_r$ be prime ideals with
-$I\not\subseteq P_i$ for all $i$. Then there is a homogeneous element $f\in I$ of positive degree with $f\notin P_i$ for all $i$.
+Let $S$ be a graded ring, let $I$ be an ideal that is generated by homogeneous elements of positive degree, and let $P_1,\dots,P_r$ be prime
+ideals with $I\not\subseteq P_i$ for all $i$. Then there is a homogeneous element $f\in I$ of positive degree with $f\notin P_i$ for all $i$.
 :::
 
 :::{prf:proof}
-A homogeneous element is in $P_i$ if and only if it is in $P_i^*$, which is a prime ideal by {prf:ref}`prop-homogeneous-prime-ideals`(2). So we may assume that
-all $P_i$ are homogeneous. We may also omit $P_i$ if $P_i\subseteq P_j$ for some $j\neq i$, so we assume that there are no inclusions among the $P_i$. We use
-induction on $r$. For $r=0$ take $f=0$. For $r=1$ one of the homogeneous generators of $I$ of positive degree is not in $P_1$.
+A homogeneous element is in $P_i$ if and only if it is in $P_i^*$, which is a prime ideal by {prf:ref}`prop-homogeneous-prime-ideals`(2).
+So we may assume that all $P_i$ are homogeneous. We may also omit $P_i$ if $P_i\subseteq P_j$ for some $j\neq i$, so we assume that there are no
+inclusions among the $P_i$. We use induction on $r$. For $r=0$ take $f=0$. For $r=1$ one of the homogeneous generators of $I$ of positive degree
+is not in $P_1$.
 
-Let $r\geq2$. By the induction hypothesis there is a homogeneous $g\in I$ of positive degree with $g\notin P_1,\dots,P_{r-1}$. If $g\notin P_r$, we are done. Let
-$g\in P_r$. The product $IP_1\cdots P_{r-1}$ is not contained in $P_r$ ({prf:ref}`prop-prime-ideal-quotients`(2)). So there are a homogeneous $a\in I$ of
-positive degree and homogeneous $b_i\in P_i$ with $ab_1\cdots b_{r-1}\notin P_r$. Then $h=a^mb_1\cdots b_{r-1}\notin P_r$ for all $m\geq1$, and for large $m$ the
-degree of $h$ is positive. So $h$ is a homogeneous element of $I\cap P_1\cap\dots\cap P_{r-1}$ of positive degree that is not in $P_r$. Put
+Let $r\geq2$. By the induction hypothesis there is a homogeneous $g\in I$ of positive degree with $g\notin P_1,\dots,P_{r-1}$. If $g\notin P_r$,
+we are done. Let $g\in P_r$. The product $IP_1\cdots P_{r-1}$ is not contained in $P_r$ ({prf:ref}`prop-prime-ideal-quotients`(2)). So
+there are a homogeneous $a\in I$ of positive degree and homogeneous $b_i\in P_i$ with $ab_1\cdots b_{r-1}\notin P_r$. Then
+$h=a^mb_1\cdots b_{r-1}\notin P_r$ for all $m\geq1$, and for large $m$ the degree of $h$ is positive. So $h$ is a homogeneous element of
+$I\cap P_1\cap\dots\cap P_{r-1}$ of positive degree that is not in $P_r$. Put
 $$
 f=g^{\deg h}+h^{\deg g}.
 $$
-This is a homogeneous element of $I$ of degree $\deg g\cdot\deg h>0$. For $i<r$ it is not in $P_i$, because $h\in P_i$ and $g\notin P_i$. It is not in $P_r$,
-because $g\in P_r$ and $h\notin P_r$.
+This is a homogeneous element of $I$ of degree $\deg g\cdot\deg h>0$. For $i<r$ it is not in $P_i$, because $h\in P_i$ and $g\notin P_i$. It is
+not in $P_r$, because $g\in P_r$ and $h\notin P_r$.
 :::
 
 (sec-finiteness-of-graded-rings)=
@@ -154,13 +158,13 @@ Let $S$ be a ring graded by $\mathbb{N}$, and let $M$ be a graded $S$-module for
 :::
 
 :::{prf:proof}
-(1) Suppose that $M\neq0$, and let $n$ be the least integer with $M_n\neq0$. Every element of $S_+M$ is a sum of products $ax$ of homogeneous elements $a\in S_+$ and
-$x\in M$, whose degrees are at least $1$ and $n$, unless $ax=0$. So $(S_+M)_n=0$, a contradiction.
+(1) Suppose that $M\neq0$, and let $n$ be the least integer with $M_n\neq0$. Every element of $S_+M$ is a sum of products $ax$ of homogeneous
+elements $a\in S_+$ and $x\in M$, whose degrees are at least $1$ and $n$, unless $ax=0$. So $(S_+M)_n=0$, a contradiction.
 
 (2) The graded module $M/N$ also vanishes in the degrees below $n_0$, and $S_+(M/N)=(S_+M+N)/N=M/N$. So $M/N=0$ by (1).
 
-(3) Let $N$ be the submodule that is generated by the $x_i$. It is homogeneous. The $S$-module $M/S_+M$ is a module over $S/S_+=S_0$. The classes of the $x_i$ generate it
-if and only if $N+S_+M=M$, and by (2) this holds if and only if $N=M$.
+(3) Let $N$ be the submodule that is generated by the $x_i$. It is homogeneous. The $S$-module $M/S_+M$ is a module over $S/S_+=S_0$. The classes
+of the $x_i$ generate it if and only if $N+S_+M=M$, and by (2) this holds if and only if $N=M$.
 :::
 
 :::{prf:theorem} Noetherian graded rings
@@ -168,27 +172,31 @@ if and only if $N+S_+M=M$, and by (2) this holds if and only if $N=M$.
 
 Let $S$ be a ring graded by $\mathbb{N}$.
 
-1. Let $x_i$, for $i\in I$, be homogeneous elements of positive degree. They generate the ideal $S_+$ if and only if they generate $S$ as an algebra over $S_0$.
-1. The following are equivalent: $S$ is Noetherian; $S_0$ is Noetherian and $S_+$ is a finitely generated ideal; and $S_0$ is Noetherian and $S$ is a finitely
-   generated $S_0$-algebra.
-1. Let $S$ be a finitely generated $S_0$-algebra and $M$ a finitely generated graded $S$-module. Then all $M_n$ are finitely generated $S_0$-modules, and there is $n_0$
-   with $M_n=0$ for all $n<n_0$.
+1. Let $x_i$, for $i\in I$, be homogeneous elements of positive degree. They generate the ideal $S_+$ if and only if they generate $S$ as an
+   algebra over $S_0$.
+1. The following are equivalent: $S$ is Noetherian; $S_0$ is Noetherian and $S_+$ is a finitely generated ideal; and $S_0$ is Noetherian and
+   $S$ is a finitely generated $S_0$-algebra.
+1. Let $S$ be a finitely generated $S_0$-algebra and $M$ a finitely generated graded $S$-module. Then all $M_n$ are finitely generated
+   $S_0$-modules, and there is $n_0$ with $M_n=0$ for all $n<n_0$.
 :::
 
 :::{prf:proof}
-(1) If the $x_i$ generate $S$ as an $S_0$-algebra, then every element of $S$ is a sum of an element of $S_0$ and an element of the ideal $J$ that is generated by the
-$x_i$. As $J\subseteq S_+$, an element of $S_+$ is in $J$. Conversely, let the $x_i$ generate the ideal $S_+$, and let $S'$ be the $S_0$-subalgebra that they generate.
-We show $S_n\subseteq S'$ by induction on $n$. This is clear for $n=0$. Let $n\geq1$ and $y\in S_n$. Then $y=\sum_ia_ix_i$, a finite sum with $a_i\in S$. Comparing
-the components of degree $n$, we may take $a_i$ homogeneous of degree $n-\deg x_i<n$ (and $a_i=0$ if this is negative). By the induction hypothesis $a_i\in S'$, so $y\in S'$.
+(1) If the $x_i$ generate $S$ as an $S_0$-algebra, then every element of $S$ is a sum of an element of $S_0$ and an element of the ideal $J$ that
+is generated by the $x_i$. As $J\subseteq S_+$, an element of $S_+$ is in $J$. Conversely, let the $x_i$ generate the ideal $S_+$, and let $S'$
+be the $S_0$-subalgebra that they generate. We show $S_n\subseteq S'$ by induction on $n$. This is clear for $n=0$. Let $n\geq1$ and $y\in S_n$.
+Then $y=\sum_ia_ix_i$, a finite sum with $a_i\in S$. Comparing the components of degree $n$, we may take $a_i$ homogeneous of degree
+$n-\deg x_i<n$ (and $a_i=0$ if this is negative). By the induction hypothesis $a_i\in S'$, so $y\in S'$.
 
-(2) If $S$ is Noetherian, then so is $S_0\cong S/S_+$, and $S_+$ is finitely generated. If $S_+$ is finitely generated, then the homogeneous components of finitely many
-generators are finitely many homogeneous generators of positive degree, and by (1) $S$ is a finitely generated $S_0$-algebra. If $S_0$ is Noetherian and $S$ is a finitely
-generated $S_0$-algebra, then $S$ is Noetherian by {prf:ref}`cor-noetherian-permanence`(3).
+(2) If $S$ is Noetherian, then so is $S_0\cong S/S_+$, and $S_+$ is finitely generated. If $S_+$ is finitely generated, then the homogeneous
+components of finitely many generators are finitely many homogeneous generators of positive degree, and by (1) $S$ is a finitely generated
+$S_0$-algebra. If $S_0$ is Noetherian and $S$ is a finitely generated $S_0$-algebra, then $S$ is Noetherian by
+{prf:ref}`cor-noetherian-permanence`(3).
 
-(3) The components of finitely many generators generate $S$, so $S=S_0[x_1,\dots,x_r]$ with homogeneous $x_i$, and we may assume $d_i=\deg x_i>0$. In the same way $M$ is
-generated by homogeneous elements $y_1,\dots,y_s$ of degrees $e_1,\dots,e_s$. An element of $M_n$ is a sum $\sum_ja_jy_j$ with $a_j\in S_{n-e_j}$. So it is a combination, with
-coefficients in $S_0$, of the products $x_1^{\alpha_1}\cdots x_r^{\alpha_r}y_j$ with $\alpha_1d_1+\dots+\alpha_rd_r=n-e_j$. There are finitely many of them, and none if $n$ is
-less than all $e_j$.
+(3) The components of finitely many generators generate $S$, so $S=S_0[x_1,\dots,x_r]$ with homogeneous $x_i$, and we may assume
+$d_i=\deg x_i>0$. In the same way $M$ is generated by homogeneous elements $y_1,\dots,y_s$ of degrees $e_1,\dots,e_s$. An element of $M_n$ is a
+sum $\sum_ja_jy_j$ with $a_j\in S_{n-e_j}$. So it is a combination, with coefficients in $S_0$, of the products
+$x_1^{\alpha_1}\cdots x_r^{\alpha_r}y_j$ with $\alpha_1d_1+\dots+\alpha_rd_r=n-e_j$. There are finitely many of them, and none if $n$ is less
+than all $e_j$.
 :::
 
 (sec-homogeneous-localisation)=
@@ -197,51 +205,55 @@ less than all $e_j$.
 :::{prf:definition} Homogeneous localisation
 :label: def-homogeneous-localisation
 
-Let $S$ be a graded ring, $M$ a graded $S$-module, and $T$ a multiplicative set of homogeneous elements of $S$. For $n\in\mathbb{Z}$ let $(T^{-1}M)_n$ be the set of the
-fractions $x/t$ with $t\in T$ and $x$ homogeneous of degree $n+\deg t$. By {prf:ref}`prop-homogeneous-localisation` this makes $T^{-1}S$ a graded ring and $T^{-1}M$ a graded
-$T^{-1}S$-module.
+Let $S$ be a graded ring, $M$ a graded $S$-module, and $T$ a multiplicative set of homogeneous elements of $S$. For $n\in\mathbb{Z}$ let
+$(T^{-1}M)_n$ be the set of the fractions $x/t$ with $t\in T$ and $x$ homogeneous of degree $n+\deg t$. By
+{prf:ref}`prop-homogeneous-localisation` this makes $T^{-1}S$ a graded ring and $T^{-1}M$ a graded $T^{-1}S$-module.
 
-If $f\in S$ is homogeneous, then $S_{(f)}$ and $M_{(f)}$ are the components of degree $0$ of $S_f$ and $M_f$. If $P$ is a prime ideal of $S$, then
-$S_{(P)}$ and $M_{(P)}$ are the components of degree $0$ of $T^{-1}S$ and $T^{-1}M$ for the set $T$ of the homogeneous elements of $S\setminus P$. The rings $S_{(f)}$ and
-$S_{(P)}$ are the *homogeneous localisations* of $S$ at $f$ and at $P$.
+If $f\in S$ is homogeneous, then $S_{(f)}$ and $M_{(f)}$ are the components of degree $0$ of $S_f$ and $M_f$. If $P$ is a prime ideal of $S$,
+then $S_{(P)}$ and $M_{(P)}$ are the components of degree $0$ of $T^{-1}S$ and $T^{-1}M$ for the set $T$ of the homogeneous elements of
+$S\setminus P$. The rings $S_{(f)}$ and $S_{(P)}$ are the *homogeneous localisations* of $S$ at $f$ and at $P$.
 :::
 
-For example, for $S=k[X_0,\dots,X_r]$ over a field $k$ the ring $S_{(X_0)}$ consists of the fractions $a/X_0^m$ with $a$ homogeneous of degree $m$. It is the polynomial ring
-$k[X_1/X_0,\dots,X_r/X_0]$.
+For example, for $S=k[X_0,\dots,X_r]$ over a field $k$ the ring $S_{(X_0)}$ consists of the fractions $a/X_0^m$ with $a$ homogeneous of degree
+$m$. It is the polynomial ring $k[X_1/X_0,\dots,X_r/X_0]$.
 
 :::{prf:proposition} Properties of homogeneous localisations
 :label: prop-homogeneous-localisation
 
 Let $S$ be a graded ring and $M$ a graded $S$-module.
 
-1. Let $T$ be a multiplicative set of homogeneous elements. Then $T^{-1}S=\bigoplus_n(T^{-1}S)_n$ is a graded ring, and $T^{-1}M=\bigoplus_n(T^{-1}M)_n$ is a graded
-   $T^{-1}S$-module.
+1. Let $T$ be a multiplicative set of homogeneous elements. Then $T^{-1}S=\bigoplus_n(T^{-1}S)_n$ is a graded ring, and
+   $T^{-1}M=\bigoplus_n(T^{-1}M)_n$ is a graded $T^{-1}S$-module.
 1. For a prime ideal $P$ the ring $S_{(P)}$ is local. Its maximal ideal consists of the fractions $a/t$ in $S_{(P)}$ with $a\in P$.
-1. Let $f\in S_d$ and $g\in S_e$ with $d,e>0$, and let $u=g^d/f^e\in S_{(f)}$. The canonical map $S_f\to S_{fg}$ induces an isomorphism from the localisation
-   $(S_{(f)})_u$ to $S_{(fg)}$.
+1. Let $f\in S_d$ and $g\in S_e$ with $d,e>0$, and let $u=g^d/f^e\in S_{(f)}$. The canonical map $S_f\to S_{fg}$ induces an isomorphism from
+   the localisation $(S_{(f)})_u$ to $S_{(fg)}$.
 1. If $f\in S_1$, then $S_f=\bigoplus_{n\in\mathbb{Z}}S_{(f)}f^n$ is the ring of Laurent polynomials in $f$ over $S_{(f)}$.
 :::
 
 :::{prf:proof}
-(1) If $0\in T$, then all these modules are $0$. Let $0\notin T$; then every $t\in T$ has one degree. The sum of two fractions $x/s$ and $y/t$ in $(T^{-1}M)_n$ is $(tx+sy)/(st)$,
-and $tx+sy$ is homogeneous of degree $n+\deg s+\deg t$. So $(T^{-1}M)_n$ is a subgroup. Clearly $(T^{-1}S)_m(T^{-1}M)_n\subseteq(T^{-1}M)_{m+n}$ and $1\in(T^{-1}S)_0$. If
-$x=\sum_nx_n$, then $x/t=\sum_nx_n/t$, so $T^{-1}M$ is the sum of these subgroups. The sum is direct: let $\sum_nz_n=0$ with $z_n\in(T^{-1}M)_n$, almost all $0$. With a
-common denominator $t\in T$ we have $z_n=y_n/t$, where $y_n$ is homogeneous of degree $n+\deg t$. Then $v\sum_ny_n=0$ for some $v\in T$. The elements $vy_n$ are homogeneous of
+(1) If $0\in T$, then all these modules are $0$. Let $0\notin T$; then every $t\in T$ has one degree. The sum of two fractions $x/s$ and $y/t$ in
+$(T^{-1}M)_n$ is $(tx+sy)/(st)$, and $tx+sy$ is homogeneous of degree $n+\deg s+\deg t$. So $(T^{-1}M)_n$ is a subgroup. Clearly
+$(T^{-1}S)_m(T^{-1}M)_n\subseteq(T^{-1}M)_{m+n}$ and $1\in(T^{-1}S)_0$. If $x=\sum_nx_n$, then $x/t=\sum_nx_n/t$, so $T^{-1}M$ is the sum of
+these subgroups. The sum is direct: let $\sum_nz_n=0$ with $z_n\in(T^{-1}M)_n$, almost all $0$. With a common denominator $t\in T$ we have
+$z_n=y_n/t$, where $y_n$ is homogeneous of degree $n+\deg t$. Then $v\sum_ny_n=0$ for some $v\in T$. The elements $vy_n$ are homogeneous of
 different degrees, so $vy_n=0$ and $z_n=0$ for all $n$.
 
-(2) Let $\mathfrak{m}$ be the set of the fractions $a/t\in S_{(P)}$ with $a\in P$. If $a/t=b/s$ and $a\in P$, then $v(sa-tb)=0$ for some homogeneous $v\notin P$, so $vtb\in P$
-and $b\in P$. Hence $\mathfrak{m}$ is an ideal that does not contain $1=1/1$. An element $a/t$ of $S_{(P)}$ outside $\mathfrak{m}$ has a homogeneous numerator $a\notin P$, so
-$t/a\in S_{(P)}$ is its inverse. By {prf:ref}`prop-local-ring-criterion` $S_{(P)}$ is local with the maximal ideal $\mathfrak{m}$.
+(2) Let $\mathfrak{m}$ be the set of the fractions $a/t\in S_{(P)}$ with $a\in P$. If $a/t=b/s$ and $a\in P$, then $v(sa-tb)=0$ for some
+homogeneous $v\notin P$, so $vtb\in P$ and $b\in P$. Hence $\mathfrak{m}$ is an ideal that does not contain $1=1/1$. An element $a/t$ of
+$S_{(P)}$ outside $\mathfrak{m}$ has a homogeneous numerator $a\notin P$, so $t/a\in S_{(P)}$ is its inverse. By
+{prf:ref}`prop-local-ring-criterion` $S_{(P)}$ is local with the maximal ideal $\mathfrak{m}$.
 
 (3) The image of $u$ in $S_{fg}$ has the inverse $f^e/g^d=f^{d+e}/(fg)^d$, which has degree $0$. So the canonical map induces a homomorphism
 $\psi\colon(S_{(f)})_u\to S_{(fg)}$. Let $a/(fg)^k\in S_{(fg)}$, where $a$ is homogeneous of degree $k(d+e)$. Then
 $$
 \frac{a}{(fg)^k}\cdot u^k=\frac{ag^{k(d-1)}}{f^{k(e+1)}},
 $$
-which is the image of an element of $S_{(f)}$, because $\deg(ag^{k(d-1)})=k(d+e)+k(d-1)e=kd(e+1)$. So $\psi$ is surjective. Let $b/f^m\in S_{(f)}$ have the image $0$ in
-$S_{fg}$. Then $(fg)^kb=0$ for some $k$, so $g^{dk}b/1=0$ in $S_f$ and $u^k\cdot(b/f^m)=0$. So $b/f^m$ is $0$ in $(S_{(f)})_u$, and $\psi$ is injective.
+which is the image of an element of $S_{(f)}$, because $\deg(ag^{k(d-1)})=k(d+e)+k(d-1)e=kd(e+1)$. So $\psi$ is surjective. Let
+$b/f^m\in S_{(f)}$ have the image $0$ in $S_{fg}$. Then $(fg)^kb=0$ for some $k$, so $g^{dk}b/1=0$ in $S_f$ and $u^k\cdot(b/f^m)=0$. So $b/f^m$
+is $0$ in $(S_{(f)})_u$, and $\psi$ is injective.
 
-(4) For $f\in S_1$ and $z\in(S_f)_n$ we have $zf^{-n}\in S_{(f)}$, so $(S_f)_n=S_{(f)}f^n$, and $zf^n=0$ with $z\in S_{(f)}$ implies $z=0$, since $f$ is a unit in $S_f$.
+(4) For $f\in S_1$ and $z\in(S_f)_n$ we have $zf^{-n}\in S_{(f)}$, so $(S_f)_n=S_{(f)}f^n$, and $zf^n=0$ with $z\in S_{(f)}$ implies $z=0$, since
+$f$ is a unit in $S_f$.
 :::
 
 :::{prf:theorem} Prime ideals of a homogeneous localisation
@@ -251,32 +263,34 @@ Let $S$ be a graded ring, and let $f\in S$ be homogeneous of degree $d>0$. The m
 $$
 P\mapsto PS_f\cap S_{(f)}
 $$
-is a bijection from the set of the homogeneous prime ideals $P$ of $S$ with $f\notin P$ to $\operatorname{Spec}S_{(f)}$. It preserves and reflects inclusions. A homogeneous
-element $a$ of degree $n$ is in $P$ if and only if $a^d/f^n$ is in $PS_f\cap S_{(f)}$.
+is a bijection from the set of the homogeneous prime ideals $P$ of $S$ with $f\notin P$ to $\operatorname{Spec}S_{(f)}$. It preserves and
+reflects inclusions. A homogeneous element $a$ of degree $n$ is in $P$ if and only if $a^d/f^n$ is in $PS_f\cap S_{(f)}$.
 :::
 
 :::{prf:proof}
-Put $R=S_f$. This is a graded ring by {prf:ref}`prop-homogeneous-localisation`, $f$ is a unit of degree $d$ in $R$, and $R_0=S_{(f)}$. For $n<0$ we read $a/f^n$ as
-$af^{-n}$. By {prf:ref}`thm-primes-of-a-localisation`(3) the map $P\mapsto PR$ is a bijection from the prime ideals of $S$ that do not contain $f$ to the prime ideals of
-$R$, and the inverse map takes $P'$ to its preimage in $S$. If $P$ is homogeneous, then $PR$ is generated by homogeneous elements. If $P'$ is
-homogeneous, and if $a\in S$ has an image in $P'$, then the images of the components of $a$ are in $P'$, so the preimage of $P'$ is homogeneous. Both maps preserve inclusions. So it is
-enough to prove that $Q\mapsto Q\cap R_0$ is a bijection from the homogeneous prime ideals of $R$ to the prime ideals of $R_0$ that preserves and reflects inclusions, and that an element
+Put $R=S_f$. This is a graded ring by {prf:ref}`prop-homogeneous-localisation`, $f$ is a unit of degree $d$ in $R$, and $R_0=S_{(f)}$. For
+$n<0$ we read $a/f^n$ as $af^{-n}$. By {prf:ref}`thm-primes-of-a-localisation`(3) the map $P\mapsto PR$ is a bijection from the prime ideals
+of $S$ that do not contain $f$ to the prime ideals of $R$, and the inverse map takes $P'$ to its preimage in $S$. If $P$ is homogeneous, then
+$PR$ is generated by homogeneous elements. If $P'$ is homogeneous, and if $a\in S$ has an image in $P'$, then the images of the components of $a$
+are in $P'$, so the preimage of $P'$ is homogeneous. Both maps preserve inclusions. So it is enough to prove that $Q\mapsto Q\cap R_0$ is a
+bijection from the homogeneous prime ideals of $R$ to the prime ideals of $R_0$ that preserves and reflects inclusions, and that an element
 $a\in R_n$ is in $Q$ if and only if $a^df^{-n}$ is in $Q\cap R_0$.
 
-Let $Q$ be a homogeneous prime ideal of $R$. Then $Q\cap R_0$ is a prime ideal of $R_0$. For $a\in R_n$ the element $a^df^{-n}$ has degree $0$, and it is in $Q$ if and only if $a\in Q$, since $f$
-is a unit and $Q$ is prime. This is the last statement. A homogeneous ideal is determined by its homogeneous elements. So $Q\cap R_0\subseteq Q'\cap R_0$ implies
-$Q\subseteq Q'$, and the map is injective.
+Let $Q$ be a homogeneous prime ideal of $R$. Then $Q\cap R_0$ is a prime ideal of $R_0$. For $a\in R_n$ the element $a^df^{-n}$ has degree $0$,
+and it is in $Q$ if and only if $a\in Q$, since $f$ is a unit and $Q$ is prime. This is the last statement. A homogeneous ideal is determined by
+its homogeneous elements. So $Q\cap R_0\subseteq Q'\cap R_0$ implies $Q\subseteq Q'$, and the map is injective.
 
-Now let $\mathfrak{q}$ be a prime ideal of $R_0$. Let $Q_n$ be the set of the $a\in R_n$ with $a^df^{-n}\in\mathfrak{q}$. We show that $Q=\bigoplus_nQ_n$ is a homogeneous prime ideal with
-$Q\cap R_0=\mathfrak{q}$. Let $a,b\in Q_n$. In
+Now let $\mathfrak{q}$ be a prime ideal of $R_0$. Let $Q_n$ be the set of the $a\in R_n$ with $a^df^{-n}\in\mathfrak{q}$. We show that
+$Q=\bigoplus_nQ_n$ is a homogeneous prime ideal with $Q\cap R_0=\mathfrak{q}$. Let $a,b\in Q_n$. In
 $$
 \bigl((a+b)^df^{-n}\bigr)^2=\sum_{i=0}^{2d}\binom{2d}{i}a^ib^{2d-i}f^{-2n}
 $$
-every summand is in $\mathfrak{q}$: if $i\geq d$, it is a multiple of $a^df^{-n}\cdot a^{i-d}b^{2d-i}f^{-n}$, where both factors have degree $0$ and the first one is in $\mathfrak{q}$; if $i<d$, the
-same holds with $a$ and $b$ exchanged. So $(a+b)^df^{-n}\in\mathfrak{q}$, because $\mathfrak{q}$ is prime, and $a+b\in Q_n$. If $c\in R_m$ and $a\in Q_n$, then
-$(ca)^df^{-m-n}=c^df^{-m}\cdot a^df^{-n}\in\mathfrak{q}$, so $ca\in Q_{m+n}$. Hence $Q$ is a homogeneous ideal, and $Q\cap R_0=Q_0=\{a\in R_0:a^d\in\mathfrak{q}\}=\mathfrak{q}$. In particular
-$1\notin Q$. If $a\in R_m$ and $b\in R_n$ satisfy $ab\in Q$, then $a^df^{-m}\cdot b^df^{-n}\in\mathfrak{q}$, so one of the factors is in $\mathfrak{q}$, and $a\in Q$ or $b\in Q$. By
-{prf:ref}`prop-homogeneous-prime-ideals`(1) $Q$ is prime.
+every summand is in $\mathfrak{q}$: if $i\geq d$, it is a multiple of $a^df^{-n}\cdot a^{i-d}b^{2d-i}f^{-n}$, where both factors have degree $0$
+and the first one is in $\mathfrak{q}$; if $i<d$, the same holds with $a$ and $b$ exchanged. So $(a+b)^df^{-n}\in\mathfrak{q}$, because
+$\mathfrak{q}$ is prime, and $a+b\in Q_n$. If $c\in R_m$ and $a\in Q_n$, then $(ca)^df^{-m-n}=c^df^{-m}\cdot a^df^{-n}\in\mathfrak{q}$, so
+$ca\in Q_{m+n}$. Hence $Q$ is a homogeneous ideal, and $Q\cap R_0=Q_0=\{a\in R_0:a^d\in\mathfrak{q}\}=\mathfrak{q}$. In particular $1\notin Q$.
+If $a\in R_m$ and $b\in R_n$ satisfy $ab\in Q$, then $a^df^{-m}\cdot b^df^{-n}\in\mathfrak{q}$, so one of the factors is in $\mathfrak{q}$, and
+$a\in Q$ or $b\in Q$. By {prf:ref}`prop-homogeneous-prime-ideals`(1) $Q$ is prime.
 :::
 
 (sec-veronese-subrings)=
@@ -285,8 +299,8 @@ $1\notin Q$. If $a\in R_m$ and $b\in R_n$ satisfy $ab\in Q$, then $a^df^{-m}\cdo
 :::{prf:definition} Veronese subring
 :label: def-veronese-subring
 
-Let $S$ be a ring graded by $\mathbb{N}$ and $d\geq1$. The *Veronese subring* $S^{(d)}$ is the subring $\bigoplus_{n\geq0}S_{nd}$ of $S$. It is graded by $\mathbb{N}$ with
-$(S^{(d)})_n=S_{nd}$.
+Let $S$ be a ring graded by $\mathbb{N}$ and $d\geq1$. The *Veronese subring* $S^{(d)}$ is the subring $\bigoplus_{n\geq0}S_{nd}$ of $S$. It
+is graded by $\mathbb{N}$ with $(S^{(d)})_n=S_{nd}$.
 :::
 
 :::{prf:proposition} Properties of Veronese subrings
@@ -295,32 +309,38 @@ $(S^{(d)})_n=S_{nd}$.
 Let $S$ be a ring graded by $\mathbb{N}$.
 
 1. If $S$ is a finitely generated $S_0$-algebra, then so is $S^{(d)}$ for every $d\geq1$, and $S$ is a finitely generated $S^{(d)}$-module.
-1. If $S$ is a finitely generated $S_0$-algebra, then there is $d\geq1$ such that $S^{(d)}$ is generated as an $S_0$-algebra by $S_d$, that is, by its elements of
-   degree $1$.
-1. Let $f\in S_d$ with $d\geq1$. The map $S^{(d)}\to S_{(f)}$ that takes $a\in S_{nd}$ to $a/f^n$ is a surjective homomorphism of rings, and its kernel is the ideal that is generated by
-   $f-1$. So $S_{(f)}\cong S^{(d)}/(f-1)S^{(d)}$. In particular, if $S$ is a finitely generated $S_0$-algebra, then so is $S_{(f)}$.
+1. If $S$ is a finitely generated $S_0$-algebra, then there is $d\geq1$ such that $S^{(d)}$ is generated as an $S_0$-algebra by $S_d$, that
+   is, by its elements of degree $1$.
+1. Let $f\in S_d$ with $d\geq1$. The map $S^{(d)}\to S_{(f)}$ that takes $a\in S_{nd}$ to $a/f^n$ is a surjective homomorphism of rings, and
+   its kernel is the ideal that is generated by $f-1$. So $S_{(f)}\cong S^{(d)}/(f-1)S^{(d)}$. In particular, if $S$ is a finitely generated
+   $S_0$-algebra, then so is $S_{(f)}$.
 :::
 
 :::{prf:proof}
-In (1) and (2) let $S=S_0[x_1,\dots,x_r]$ with homogeneous $x_i$ of degrees $d_i>0$. If $r=0$, then $S=S_0$, and the statements are clear with any $d$. For $\alpha\in\mathbb{N}^r$ write
-$x^\alpha=x_1^{\alpha_1}\cdots x_r^{\alpha_r}$ and $|\alpha|=\alpha_1d_1+\dots+\alpha_rd_r$. Then $S_n$ is generated as an $S_0$-module by the $x^\alpha$ with $|\alpha|=n$.
+In (1) and (2) let $S=S_0[x_1,\dots,x_r]$ with homogeneous $x_i$ of degrees $d_i>0$. If $r=0$, then $S=S_0$, and the statements are clear with
+any $d$. For $\alpha\in\mathbb{N}^r$ write $x^\alpha=x_1^{\alpha_1}\cdots x_r^{\alpha_r}$ and $|\alpha|=\alpha_1d_1+\dots+\alpha_rd_r$. Then
+$S_n$ is generated as an $S_0$-module by the $x^\alpha$ with $|\alpha|=n$.
 
-(1) Division with remainder in the exponents gives $\alpha=d\gamma+\beta$ with $0\leq\beta_i<d$, and $x^\alpha=(x_1^d)^{\gamma_1}\cdots(x_r^d)^{\gamma_r}x^\beta$. The elements $x_i^d$ are in
-$S^{(d)}$. So the finitely many monomials $x^\beta$ with $\beta_i<d$ generate $S$ as a module over $S^{(d)}$. If $d$ divides $|\alpha|$, then it divides $|\beta|=|\alpha|-d|\gamma|$. So
-the $x_i^d$ and the monomials $x^\beta$ with $\beta_i<d$ for all $i$ and $d\mid|\beta|$ generate the $S_0$-algebra $S^{(d)}$.
+(1) Division with remainder in the exponents gives $\alpha=d\gamma+\beta$ with $0\leq\beta_i<d$, and
+$x^\alpha=(x_1^d)^{\gamma_1}\cdots(x_r^d)^{\gamma_r}x^\beta$. The elements $x_i^d$ are in $S^{(d)}$. So the finitely many monomials $x^\beta$
+with $\beta_i<d$ generate $S$ as a module over $S^{(d)}$. If $d$ divides $|\alpha|$, then it divides $|\beta|=|\alpha|-d|\gamma|$. So the $x_i^d$
+and the monomials $x^\beta$ with $\beta_i<d$ for all $i$ and $d\mid|\beta|$ generate the $S_0$-algebra $S^{(d)}$.
 
-(2) Let $m$ be a common multiple of $d_1,\dots,d_r$ with $m\geq1$, let $y_i=x_i^{m/d_i}\in S_m$, and let $d=rm$. If $|\alpha|\geq rm$, then $\alpha_id_i\geq m$ for some $i$, so $x^\alpha$ is the product
-of $y_i$ and a monomial. We show by induction on $n\geq1$ that every $x^\alpha$ with $|\alpha|=nd$ is a product of $n$ monomials in $S_d$. This is clear for $n=1$. Let $n\geq2$. We
-can split off $r$ factors from $y_1,\dots,y_r$, one after the other, because before each step the degree of the remaining monomial is at least $nd-(r-1)m>(n-1)d\geq rm$. The product of
-these $r$ factors is a monomial of degree $rm=d$, and what remains is a monomial of degree $(n-1)d$. The induction hypothesis applies to it.
+(2) Let $m$ be a common multiple of $d_1,\dots,d_r$ with $m\geq1$, let $y_i=x_i^{m/d_i}\in S_m$, and let $d=rm$. If $|\alpha|\geq rm$, then
+$\alpha_id_i\geq m$ for some $i$, so $x^\alpha$ is the product of $y_i$ and a monomial. We show by induction on $n\geq1$ that every $x^\alpha$
+with $|\alpha|=nd$ is a product of $n$ monomials in $S_d$. This is clear for $n=1$. Let $n\geq2$. We can split off $r$ factors from
+$y_1,\dots,y_r$, one after the other, because before each step the degree of the remaining monomial is at least $nd-(r-1)m>(n-1)d\geq rm$. The
+product of these $r$ factors is a monomial of degree $rm=d$, and what remains is a monomial of degree $(n-1)d$. The induction hypothesis applies
+to it.
 
-(3) The map is additive, it is multiplicative on homogeneous elements, and it takes $1$ to $1$. So it is a homomorphism. An element of $S_{(f)}$ has the form $a/f^n$ with $a\in S_{nd}$, so the map is surjective. It
-takes $f-1$ to $f/f-1=0$. Let $a=\sum_{n=0}^Na_n$ with $a_n\in S_{nd}$ be in the kernel. Then
+(3) The map is additive, it is multiplicative on homogeneous elements, and it takes $1$ to $1$. So it is a homomorphism. An element of $S_{(f)}$
+has the form $a/f^n$ with $a\in S_{nd}$, so the map is surjective. It takes $f-1$ to $f/f-1=0$. Let $a=\sum_{n=0}^Na_n$ with $a_n\in S_{nd}$ be
+in the kernel. Then
 $$
 \frac{1}{f^N}\sum_{n=0}^Na_nf^{N-n}=0
 $$
-in $S_f$, so $f^k\sum_na_nf^{N-n}=0$ in $S$ for some $k$. We replace $N$ by $N+k$, with $a_n=0$ for the new $n$, and get $\sum_na_nf^{N-n}=0$ in $S^{(d)}$. Therefore
-$a=\sum_na_n(1-f^{N-n})$, and this is a multiple of $f-1$ in $S^{(d)}$. The last statement follows from (1).
+in $S_f$, so $f^k\sum_na_nf^{N-n}=0$ in $S$ for some $k$. We replace $N$ by $N+k$, with $a_n=0$ for the new $n$, and get $\sum_na_nf^{N-n}=0$ in
+$S^{(d)}$. Therefore $a=\sum_na_n(1-f^{N-n})$, and this is a multiple of $f-1$ in $S^{(d)}$. The last statement follows from (1).
 :::
 
 (sec-rees-algebras)=
@@ -329,16 +349,19 @@ $a=\sum_na_n(1-f^{N-n})$, and this is a multiple of $f-1$ in $S^{(d)}$. The last
 :::{prf:definition} Rees algebra and associated graded ring
 :label: def-rees-algebra
 
-Let $I$ be an ideal of a ring $A$, and put $I^n=A$ for $n\leq0$. In the ring $A[t,t^{-1}]$ of Laurent polynomials, graded by the degree in $t$, consider the graded subrings
+Let $I$ be an ideal of a ring $A$, and put $I^n=A$ for $n\leq0$. In the ring $A[t,t^{-1}]$ of Laurent polynomials, graded by the degree in $t$,
+consider the graded subrings
 $$
 \mathcal{R}(I)=\bigoplus_{n\geq0}I^nt^n,\qquad\mathcal{R}'(I)=\bigoplus_{n\in\mathbb{Z}}I^nt^n.
 $$
-The ring $\mathcal{R}(I)$ is the *Rees algebra* of $I$, and $\mathcal{R}'(I)$ is the *extended Rees algebra*. The *associated graded ring* of $I$ is
+The ring $\mathcal{R}(I)$ is the *Rees algebra* of $I$, and $\mathcal{R}'(I)$ is the *extended Rees algebra*. The *associated
+graded ring* of $I$ is
 $$
 \operatorname{gr}_I(A)=\bigoplus_{n\geq0}I^n/I^{n+1},
 $$
 with the product $(a+I^{m+1})(b+I^{n+1})=ab+I^{m+n+1}$ for $a\in I^m$ and $b\in I^n$. For an $A$-module $M$ the direct sum
-$\operatorname{gr}_I(M)=\bigoplus_{n\geq0}I^nM/I^{n+1}M$ is a graded $\operatorname{gr}_I(A)$-module with $(a+I^{m+1})(x+I^{n+1}M)=ax+I^{m+n+1}M$ for $a\in I^m$ and $x\in I^nM$.
+$\operatorname{gr}_I(M)=\bigoplus_{n\geq0}I^nM/I^{n+1}M$ is a graded $\operatorname{gr}_I(A)$-module with $(a+I^{m+1})(x+I^{n+1}M)=ax+I^{m+n+1}M$
+for $a\in I^m$ and $x\in I^nM$.
 :::
 
 The products are well defined, because $I^{m+1}I^n$ and $I^mI^{n+1}$ are contained in $I^{m+n+1}$.
@@ -348,38 +371,41 @@ The products are well defined, because $I^{m+1}I^n$ and $I^mI^{n+1}$ are contain
 
 Let $I$ be an ideal of a ring $A$.
 
-1. If $I=(a_1,\dots,a_r)$, then $\mathcal{R}(I)=A[a_1t,\dots,a_rt]$ and $\mathcal{R}'(I)=A[a_1t,\dots,a_rt,t^{-1}]$, and the classes of $a_1,\dots,a_r$ in $I/I^2$ generate
-   $\operatorname{gr}_I(A)$ as an algebra over $A/I$.
+1. If $I=(a_1,\dots,a_r)$, then $\mathcal{R}(I)=A[a_1t,\dots,a_rt]$ and $\mathcal{R}'(I)=A[a_1t,\dots,a_rt,t^{-1}]$, and the classes of
+   $a_1,\dots,a_r$ in $I/I^2$ generate $\operatorname{gr}_I(A)$ as an algebra over $A/I$.
 1. There are isomorphisms of rings
    $$
    \mathcal{R}(I)/I\mathcal{R}(I)\cong\operatorname{gr}_I(A)\cong\mathcal{R}'(I)/t^{-1}\mathcal{R}'(I),\qquad\mathcal{R}'(I)/(t^{-1}-1)\mathcal{R}'(I)\cong A.
    $$
-1. If $A$ is Noetherian, then $\mathcal{R}(I)$, $\mathcal{R}'(I)$, and $\operatorname{gr}_I(A)$ are Noetherian, and $\operatorname{gr}_I(M)$ is a finitely generated
-   $\operatorname{gr}_I(A)$-module for every finitely generated $A$-module $M$.
+1. If $A$ is Noetherian, then $\mathcal{R}(I)$, $\mathcal{R}'(I)$, and $\operatorname{gr}_I(A)$ are Noetherian, and $\operatorname{gr}_I(M)$
+   is a finitely generated $\operatorname{gr}_I(A)$-module for every finitely generated $A$-module $M$.
 1. If $\bigcap_{n\geq0}I^n=0$ and $\operatorname{gr}_I(A)$ is an integral domain, then $A$ is an integral domain.
 :::
 
 :::{prf:proof}
-(1) The ideal $I^n$ is generated by the products of $n$ of the elements $a_i$, with repetitions. So every element of $I^nt^n$ with $n\geq1$ is a combination with coefficients in $A$ of products
-of $n$ of the elements $a_it$. For $n<0$ we have $I^nt^n=A(t^{-1})^{-n}$. The group $I^n/I^{n+1}$ consists of the combinations of the products of $n$ classes of the $a_i$ with
-coefficients in $A/I$.
+(1) The ideal $I^n$ is generated by the products of $n$ of the elements $a_i$, with repetitions. So every element of $I^nt^n$ with $n\geq1$ is a
+combination with coefficients in $A$ of products of $n$ of the elements $a_it$. For $n<0$ we have $I^nt^n=A(t^{-1})^{-n}$. The group
+$I^n/I^{n+1}$ consists of the combinations of the products of $n$ classes of the $a_i$ with coefficients in $A/I$.
 
-(2) The component of degree $n$ of $I\mathcal{R}(I)$ is $I^{n+1}t^n$ for $n\geq0$. So the homomorphism $\mathcal{R}(I)\to\operatorname{gr}_I(A)$ that takes $at^n$ with $a\in I^n$ to $a+I^{n+1}$ is
-surjective with the kernel $I\mathcal{R}(I)$. The component of degree $n$ of $t^{-1}\mathcal{R}'(I)$ is $I^{n+1}t^n$, which is all of $At^n$ if $n<0$. This gives the second isomorphism. The
-substitution $t\mapsto1$ defines a homomorphism $\varepsilon\colon\mathcal{R}'(I)\to A$, which is the identity on $A$. Let $z=\sum_nc_nt^n$ with $c_n\in I^n$ be in its kernel, so
+(2) The component of degree $n$ of $I\mathcal{R}(I)$ is $I^{n+1}t^n$ for $n\geq0$. So the homomorphism $\mathcal{R}(I)\to\operatorname{gr}_I(A)$
+that takes $at^n$ with $a\in I^n$ to $a+I^{n+1}$ is surjective with the kernel $I\mathcal{R}(I)$. The component of degree $n$ of
+$t^{-1}\mathcal{R}'(I)$ is $I^{n+1}t^n$, which is all of $At^n$ if $n<0$. This gives the second isomorphism. The substitution $t\mapsto1$ defines
+a homomorphism $\varepsilon\colon\mathcal{R}'(I)\to A$, which is the identity on $A$. Let $z=\sum_nc_nt^n$ with $c_n\in I^n$ be in its kernel, so
 $\sum_nc_n=0$ and $z=\sum_nc_n(t^n-1)$. For $n>0$
 $$
 c_n(t^n-1)=\sum_{j=1}^nc_n(t^j-t^{j-1})=(1-t^{-1})\sum_{j=1}^nc_nt^j,
 $$
-and $c_nt^j\in\mathcal{R}'(I)$ for $1\leq j\leq n$, since $c_n\in I^n\subseteq I^j$. For $n<0$ the element $t^n-1=(t^{-1})^{-n}-1$ is a multiple of $t^{-1}-1$ in $A[t^{-1}]\subseteq\mathcal{R}'(I)$. So
-$z\in(t^{-1}-1)\mathcal{R}'(I)$. As $\varepsilon(t^{-1}-1)=0$, the kernel is $(t^{-1}-1)\mathcal{R}'(I)$.
+and $c_nt^j\in\mathcal{R}'(I)$ for $1\leq j\leq n$, since $c_n\in I^n\subseteq I^j$. For $n<0$ the element $t^n-1=(t^{-1})^{-n}-1$ is a multiple
+of $t^{-1}-1$ in $A[t^{-1}]\subseteq\mathcal{R}'(I)$. So $z\in(t^{-1}-1)\mathcal{R}'(I)$. As $\varepsilon(t^{-1}-1)=0$, the kernel is
+$(t^{-1}-1)\mathcal{R}'(I)$.
 
-(3) The ideal $I$ is finitely generated. By (1) the three rings are finitely generated algebras over the Noetherian rings $A$ and $A/I$, so they are Noetherian by
-{prf:ref}`cor-noetherian-permanence`. If $x_1,\dots,x_s$ generate $M$, then the elements of $I^nM$ have the form $\sum_jb_jx_j$ with $b_j\in I^n$. So the classes of the $x_j$ in $M/IM$
-generate $\operatorname{gr}_I(M)$.
+(3) The ideal $I$ is finitely generated. By (1) the three rings are finitely generated algebras over the Noetherian rings $A$ and $A/I$, so they
+are Noetherian by {prf:ref}`cor-noetherian-permanence`. If $x_1,\dots,x_s$ generate $M$, then the elements of $I^nM$ have the form
+$\sum_jb_jx_j$ with $b_j\in I^n$. So the classes of the $x_j$ in $M/IM$ generate $\operatorname{gr}_I(M)$.
 
-(4) We have $A\neq0$, since $\operatorname{gr}_I(A)\neq0$. Let $a,b\in A$ be nonzero. There are $m$ and $n$ with $a\in I^m\setminus I^{m+1}$ and $b\in I^n\setminus I^{n+1}$. The
-classes of $a$ in $I^m/I^{m+1}$ and of $b$ in $I^n/I^{n+1}$ are not $0$. So their product, the class of $ab$ in $I^{m+n}/I^{m+n+1}$, is not $0$, and $ab\neq0$.
+(4) We have $A\neq0$, since $\operatorname{gr}_I(A)\neq0$. Let $a,b\in A$ be nonzero. There are $m$ and $n$ with $a\in I^m\setminus I^{m+1}$ and
+$b\in I^n\setminus I^{n+1}$. The classes of $a$ in $I^m/I^{m+1}$ and of $b$ in $I^n/I^{n+1}$ are not $0$. So their product, the class of $ab$ in
+$I^{m+n}/I^{m+n+1}$, is not $0$, and $ab\neq0$.
 :::
 
 (sec-examples-of-graded-rings)=
@@ -388,25 +414,31 @@ classes of $a$ in $I^m/I^{m+1}$ and of $b$ in $I^n/I^{n+1}$ are not $0$. So thei
 :::{prf:example} Polynomial rings with weights, and other gradings
 :label: ex-graded-rings
 
+  thm:noetherian-graded-rings, prop:homogeneous-submodules}
 Let $k$ be a field.
 
-1. Let $a_0,\dots,a_r\geq1$. The polynomial ring $S=k[X_0,\dots,X_r]$ is graded by $\mathbb{N}$ if the monomial $X_0^{\alpha_0}\cdots X_r^{\alpha_r}$ gets the degree
-   $\alpha_0a_0+\dots+\alpha_ra_r$. Then $S_0=k$, and all $S_n$ have finite dimension ({prf:ref}`thm-noetherian-graded-rings`(3)).
-1. In particular let $S=k[X,Y,Z]$, where $X$ and $Y$ have degree $1$ and $Z$ has degree $2$. A monomial has even degree if and only if it is a product of $X^2$, $XY$, $Y^2$, and $Z$. So
-   $S^{(2)}=k[X^2,XY,Y^2,Z]$ is generated by its elements of degree $1$, while $S$ is not, since $Z$ is not a polynomial in the elements of $S_1$. By
-   {prf:ref}`prop-veronese-subrings`(3)
+1. Let $a_0,\dots,a_r\geq1$. The polynomial ring $S=k[X_0,\dots,X_r]$ is graded by $\mathbb{N}$ if the monomial
+   $X_0^{\alpha_0}\cdots X_r^{\alpha_r}$ gets the degree $\alpha_0a_0+\dots+\alpha_ra_r$. Then $S_0=k$, and all $S_n$ have finite dimension
+   ({prf:ref}`thm-noetherian-graded-rings`(3)).
+1. In particular let $S=k[X,Y,Z]$, where $X$ and $Y$ have degree $1$ and $Z$ has degree $2$. A monomial has even degree if and only if it is a
+   product of $X^2$, $XY$, $Y^2$, and $Z$. So $S^{(2)}=k[X^2,XY,Y^2,Z]$ is generated by its elements of degree $1$, while $S$ is not, since $Z$ is
+   not a polynomial in the elements of $S_1$. By {prf:ref}`prop-veronese-subrings`(3)
    $$
    S_{(Z)}\cong S^{(2)}/(Z-1)\cong k[X^2,XY,Y^2]\cong k[U,V,W]/(UW-V^2).
    $$
-   For the last isomorphism consider the surjection $k[U,V,W]\to k[X^2,XY,Y^2]$ with $U\mapsto X^2$, $V\mapsto XY$, $W\mapsto Y^2$. Modulo $UW-V^2$ every polynomial is congruent to $p(U,W)+Vq(U,W)$, and its image
-   $p(X^2,Y^2)+XYq(X^2,Y^2)$ is $0$ only if $p=q=0$. The ideal $(X^2-Z)$ is a homogeneous prime ideal for this grading, but not for the one in which $Z$ has degree $1$.
-1. Let $k$ be algebraically closed, and let $X$ and $Y$ have degree $1$. The homogeneous prime ideals of $k[X,Y]$ are $0$, $(X,Y)$, and the ideals $(bX-aY)$ with $(a,b)\in k^2$ different from $(0,0)$. Indeed, let
-   $P\neq0$ be such an ideal. It contains a homogeneous polynomial that is not constant. This is a product of linear forms, because a homogeneous polynomial in $X$ and $Y$ is a power of $Y$ times
-   a polynomial in $X/Y$, with a power of $Y$ that removes the denominators. So $P$ contains a linear form $l\neq0$. The ring $k[X,Y]/(l)$ is isomorphic to $k[T]$ with
-   $T$ of degree $1$. The homogeneous ideals of $k[T]$ are $0$ and the ideals $(T^n)$, and only $0$ and $(T)$ are prime. Hence $P=(l)$ or $P=(X,Y)$. The prime ideal $P=(X-1)$ of $k[X,Y]$ is not homogeneous, and $P^*=0$.
-1. {prf:ref}`prop-homogeneous-submodules`(3) and {prf:ref}`prop-homogeneous-prime-ideals`(1) do not hold for gradings by $\mathbb{Z}/2$. Let $R=k[X]/(X^2-1)$ with the class $x$ of $X$, and let $R_0=k$ and
-   $R_1=kx$. Products of nonzero elements of $R_0\cup R_1$ are not $0$. So the homogeneous ideal $0$ satisfies the condition in {prf:ref}`prop-homogeneous-prime-ideals`(1). It is not prime,
-   since $(x-1)(x+1)=0$. If $k$ has characteristic $2$, then $(x+1)^2=0$, and the radical of $0$ is $(x+1)$. It contains neither $x$ nor $1$, so it is not homogeneous.
+   For the last isomorphism consider the surjection $k[U,V,W]\to k[X^2,XY,Y^2]$ with $U\mapsto X^2$, $V\mapsto XY$, $W\mapsto Y^2$. Modulo
+   $UW-V^2$ every polynomial is congruent to $p(U,W)+Vq(U,W)$, and its image $p(X^2,Y^2)+XYq(X^2,Y^2)$ is $0$ only if $p=q=0$. The ideal $(X^2-Z)$
+   is a homogeneous prime ideal for this grading, but not for the one in which $Z$ has degree $1$.
+1. Let $k$ be algebraically closed, and let $X$ and $Y$ have degree $1$. The homogeneous prime ideals of $k[X,Y]$ are $0$, $(X,Y)$, and the
+   ideals $(bX-aY)$ with $(a,b)\in k^2$ different from $(0,0)$. Indeed, let $P\neq0$ be such an ideal. It contains a homogeneous polynomial that
+   is not constant. This is a product of linear forms, because a homogeneous polynomial in $X$ and $Y$ is a power of $Y$ times a polynomial in
+   $X/Y$, with a power of $Y$ that removes the denominators. So $P$ contains a linear form $l\neq0$. The ring $k[X,Y]/(l)$ is isomorphic to $k[T]$
+   with $T$ of degree $1$. The homogeneous ideals of $k[T]$ are $0$ and the ideals $(T^n)$, and only $0$ and $(T)$ are prime. Hence $P=(l)$ or
+   $P=(X,Y)$. The prime ideal $P=(X-1)$ of $k[X,Y]$ is not homogeneous, and $P^*=0$.
+1. {prf:ref}`prop-homogeneous-submodules`(3) and {prf:ref}`prop-homogeneous-prime-ideals`(1) do not hold for gradings by $\mathbb{Z}/2$.
+   Let $R=k[X]/(X^2-1)$ with the class $x$ of $X$, and let $R_0=k$ and $R_1=kx$. Products of nonzero elements of $R_0\cup R_1$ are not $0$. So the
+   homogeneous ideal $0$ satisfies the condition in {prf:ref}`prop-homogeneous-prime-ideals`(1). It is not prime, since $(x-1)(x+1)=0$. If
+   $k$ has characteristic $2$, then $(x+1)^2=0$, and the radical of $0$ is $(x+1)$. It contains neither $x$ nor $1$, so it is not homogeneous.
 :::
 
 % history
@@ -438,13 +470,15 @@ in {prf:ref}`thm-rees-algebra`(2) is close to the one in the book of Matsumura (
 
 % formalisation-note
 
-The formalisation links to Mathlib on this page point to files in the directory `Mathlib/RingTheory/GradedAlgebra`: `Basic.lean` (by Eric Wieser, Kevin
-Buzzard, Jujian Zhang, and Fangming Li), `Homogeneous/Submodule.lean`, `Homogeneous/Ideal.lean`, `Radical.lean`, and
-`HomogeneousLocalization.lean` (by Jujian Zhang and Eric Wieser), `Noetherian.lean` (by Fangming Li), and `FiniteType.lean` (by Kevin Buzzard,
-Harald Carlens, Andrew Yang, and Jujian Zhang); to `Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean` (by Jujian Zhang and Andrew Yang); and to
-`Mathlib/RingTheory/ReesAlgebra.lean` (by Andrew Yang). In Mathlib the degrees are in an arbitrary additive monoid, and a grading of a ring is a family of subgroups
-or submodules with the type class `GradedRing`. The results on prime ideals and radicals are stated there for linearly ordered cancellative monoids of degrees, so they
-hold for the gradings by $\mathbb{Z}$ of this page. Other links point to Tau Ceti: to files in the directory `TauCeti/RingTheory/GradedAlgebra` on Nakayama's lemma, on
-finiteness, and on Veronese subrings, to `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/FiniteSet.lean` on homogeneous prime avoidance, and to files in the directories
-`TauCeti/RingTheory/ReesAlgebra` and `TauCeti/RingTheory/Ideal` on the Rees algebra and the associated graded ring of an ideal. The statement that the minimal prime
-ideals of a graded ring are homogeneous was not found in Mathlib or Tau Ceti at these commits.
+The formalisation links to Mathlib on this page point to files in the directory `Mathlib/RingTheory/GradedAlgebra`:
+`Basic.lean` (by Eric Wieser, Kevin Buzzard, Jujian Zhang, and Fangming Li), `Homogeneous/Submodule.lean`,
+`Homogeneous/Ideal.lean`, `Radical.lean`, and `HomogeneousLocalization.lean` (by Jujian Zhang and Eric Wieser),
+`Noetherian.lean` (by Fangming Li), and `FiniteType.lean` (by Kevin Buzzard, Harald Carlens, Andrew Yang, and Jujian Zhang);
+to `Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean` (by Jujian Zhang and Andrew Yang); and to
+`Mathlib/RingTheory/ReesAlgebra.lean` (by Andrew Yang). In Mathlib the degrees are in an arbitrary additive monoid, and a grading of a
+ring is a family of subgroups or submodules with the type class `GradedRing`. The results on prime ideals and radicals are stated there
+for linearly ordered cancellative monoids of degrees, so they hold for the gradings by $\mathbb{Z}$ of this page. Other links point to Tau Ceti:
+to files in the directory `TauCeti/RingTheory/GradedAlgebra` on Nakayama's lemma, on finiteness, and on Veronese subrings, to
+`TauCeti/AlgebraicGeometry/ProjectiveSpectrum/FiniteSet.lean` on homogeneous prime avoidance, and to files in the directories
+`TauCeti/RingTheory/ReesAlgebra` and `TauCeti/RingTheory/Ideal` on the Rees algebra and the associated graded ring of an
+ideal. The statement that the minimal prime ideals of a graded ring are homogeneous was not found in Mathlib or Tau Ceti at these commits.
