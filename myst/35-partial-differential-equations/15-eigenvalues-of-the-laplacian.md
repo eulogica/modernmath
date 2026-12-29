@@ -89,17 +89,17 @@ Let $k\ge1$.
    $$
    \lambda_1=\min\{R(u):u\in H^1_0(\Omega),\ u\ne0\},
    $$
-      and the minimum is attained exactly at the eigenfunctions for $\lambda_1$.
+   and the minimum is attained exactly at the eigenfunctions for $\lambda_1$.
 1. We have
    $$
    \lambda_k=\min_{E}\ \max_{0\ne u\in E}R(u),
    $$
-      where $E$ runs through the subspaces of $H^1_0(\Omega)$ of dimension $k$.
+   where $E$ runs through the subspaces of $H^1_0(\Omega)$ of dimension $k$.
 1. We have
    $$
    \lambda_k=\max_{F}\ \inf\{R(u):u\in H^1_0(\Omega),\ u\ne0,\ \langle u,f\rangle=0\text{ for all }f\in F\},
    $$
-      where $F$ runs through the subspaces of $L^2(\Omega)$ of dimension at most $k-1$.
+   where $F$ runs through the subspaces of $L^2(\Omega)$ of dimension at most $k-1$.
 
 :::
 
@@ -188,18 +188,18 @@ In item (2) the set $V$ has to be connected: if $U$ is a ball and $V$ is the uni
    $$
    s_m(x)=\prod_{i=1}^n\sqrt{\frac2{a_i}}\,\sin\frac{m_i\pi x_i}{a_i},\qquad\kappa_m=\pi^2\sum_{i=1}^n\frac{m_i^2}{a_i^2}.
    $$
-      These functions are smooth, they vanish on $\partial\Omega$, and $-\Delta s_m=\kappa_ms_m$. So they are eigenfunctions ({prf:ref}`prop-dirichlet-eigenfunctions-regular`(4)). They form an orthonormal basis of $L^2(\Omega)$. For $n=1$ this follows from {prf:ref}`thm-dirichlet-eigenfunction-basis`, because the eigenfunctions on $(0,a_1)$ are the multiples of the functions $s_m$ by {prf:ref}`ex-resonance-interval`(1). Let $n\ge2$, and let $f\in L^2(\Omega)$ be orthogonal to all $s_m$. We write $x=(x',t)$ and $s_m(x)=s_{m'}(x')\,s_{m_n}(t)$. For fixed $m'$ the function $g(t)=\int f(x',t)\,s_{m'}(x')\,dx'$ belongs to $L^2(0,a_n)$ and is orthogonal to all $s_{m_n}$. So $g(t)=0$ for almost every $t$. As there are countably many $m'$, for almost every $t$ the function $f(\cdot,t)$ is orthogonal to all $s_{m'}$, and it is $0$ by induction. Hence $f=0$. So the eigenvalues on $\Omega$, with their multiplicities, are the numbers $\kappa_m$. The first one is $\pi^2(a_1^{-2}+\dots+a_n^{-2})$.
+   These functions are smooth, they vanish on $\partial\Omega$, and $-\Delta s_m=\kappa_ms_m$. So they are eigenfunctions ({prf:ref}`prop-dirichlet-eigenfunctions-regular`(4)). They form an orthonormal basis of $L^2(\Omega)$. For $n=1$ this follows from {prf:ref}`thm-dirichlet-eigenfunction-basis`, because the eigenfunctions on $(0,a_1)$ are the multiples of the functions $s_m$ by {prf:ref}`ex-resonance-interval`(1). Let $n\ge2$, and let $f\in L^2(\Omega)$ be orthogonal to all $s_m$. We write $x=(x',t)$ and $s_m(x)=s_{m'}(x')\,s_{m_n}(t)$. For fixed $m'$ the function $g(t)=\int f(x',t)\,s_{m'}(x')\,dx'$ belongs to $L^2(0,a_n)$ and is orthogonal to all $s_{m_n}$. So $g(t)=0$ for almost every $t$. As there are countably many $m'$, for almost every $t$ the function $f(\cdot,t)$ is orthogonal to all $s_{m'}$, and it is $0$ by induction. Hence $f=0$. So the eigenvalues on $\Omega$, with their multiplicities, are the numbers $\kappa_m$. The first one is $\pi^2(a_1^{-2}+\dots+a_n^{-2})$.
 1. On the square $(0,\pi)^2$ the eigenvalues are the sums $m_1^2+m_2^2$ of two squares of positive integers: $\lambda_1=2$, $\lambda_2=\lambda_3=5$, $\lambda_4=8$. The eigenvalue $50=1+49=49+1=25+25$ has the multiplicity $3$.
 1. Let $\Omega$ be the unit disc in $\mathbb{R}^2$, and let
    $$
    J(r)=\sum_{m=0}^\infty\frac{(-1)^m}{(m!)^2}\Bigl(\frac r2\Bigr)^{2m},
    $$
-      which is the Bessel function of order $0$. Let $h(t)=\sum_m(-t)^m/(m!)^2=1-t+\frac{t^2}4-\frac{t^3}{36}+\cdots$, so that $J(r)=h(r^2/4)$. For $0\le t\le1$ the absolute values of the terms decrease, and so $h(t)>0$. Moreover $h(2)=-\frac29+\frac1{36}-\frac1{450}+\cdots<0$, because these terms alternate in sign and decrease in absolute value. So $J$ has a least positive zero $j$, and $4<j^2<8$. By {prf:ref}`lem-laplacian-radial`(2) we have $\Delta|x|^{2m}=4m^2|x|^{2m-2}$. So $u(x)=J(j|x|)$ satisfies $-\Delta u=j^2u$. It is positive in the disc and vanishes on the circle. Hence it is an eigenfunction, and $\lambda_1=j^2$ by {prf:ref}`thm-first-dirichlet-eigenvalue`(3). Numerically $j=2.4048\ldots$ and $j^2=5.7831\ldots$ A disc of radius $r$ has the first eigenvalue $j^2/r^2$, and by {prf:ref}`prop-dirichlet-eigenvalues-domain`(1) every bounded open set in the plane that contains it has a first eigenvalue at most $j^2/r^2$.
+   which is the Bessel function of order $0$. Let $h(t)=\sum_m(-t)^m/(m!)^2=1-t+\frac{t^2}4-\frac{t^3}{36}+\cdots$, so that $J(r)=h(r^2/4)$. For $0\le t\le1$ the absolute values of the terms decrease, and so $h(t)>0$. Moreover $h(2)=-\frac29+\frac1{36}-\frac1{450}+\cdots<0$, because these terms alternate in sign and decrease in absolute value. So $J$ has a least positive zero $j$, and $4<j^2<8$. By {prf:ref}`lem-laplacian-radial`(2) we have $\Delta|x|^{2m}=4m^2|x|^{2m-2}$. So $u(x)=J(j|x|)$ satisfies $-\Delta u=j^2u$. It is positive in the disc and vanishes on the circle. Hence it is an eigenfunction, and $\lambda_1=j^2$ by {prf:ref}`thm-first-dirichlet-eigenvalue`(3). Numerically $j=2.4048\ldots$ and $j^2=5.7831\ldots$ A disc of radius $r$ has the first eigenvalue $j^2/r^2$, and by {prf:ref}`prop-dirichlet-eigenvalues-domain`(1) every bounded open set in the plane that contains it has a first eigenvalue at most $j^2/r^2$.
 1. Let $\Omega$ be the unit ball in $\mathbb{R}^3$. The function
    $$
    u(x)=\frac{\sin(\pi|x|)}{|x|}=\sum_{m=0}^\infty\frac{(-1)^m\pi^{2m+1}|x|^{2m}}{(2m+1)!}
    $$
-      is smooth and positive in $\Omega$, and it vanishes on the sphere. For $f(r)=\sin(\pi r)/r$ we have $f''+\frac2rf'=\frac1r(rf)''=-\pi^2f$. So $-\Delta u=\pi^2u$, and $\lambda_1=\pi^2$.
+   is smooth and positive in $\Omega$, and it vanishes on the sphere. For $f(r)=\sin(\pi r)/r$ we have $f''+\frac2rf'=\frac1r(rf)''=-\pi^2f$. So $-\Delta u=\pi^2u$, and $\lambda_1=\pi^2$.
 
 :::
 
@@ -244,12 +244,12 @@ Let $f$ be a twice continuously differentiable function on $\Omega$ with $f>0$.
    $$
    \inf_\Omega\frac{-\Delta f}f\le\lambda_1.
    $$
-      If $\Omega$ is connected, there is equality if and only if $f$ is an eigenfunction for $\lambda_1$.
+   If $\Omega$ is connected, there is equality if and only if $f$ is an eigenfunction for $\lambda_1$.
 1. If $f$ extends to a continuous function on $\overline\Omega$ that vanishes on $\partial\Omega$, then
    $$
    \lambda_1\le\sup_\Omega\frac{-\Delta f}f,
    $$
-      with equality if and only if $f$ is an eigenfunction for $\lambda_1$.
+   with equality if and only if $f$ is an eigenfunction for $\lambda_1$.
 
 :::
 
@@ -345,7 +345,7 @@ Let $f\in L^2(\Omega)$ and $\lambda\in\mathbb{R}$.
    $$
    u=\sum_{k=1}^\infty\frac{\langle f,\varphi_k\rangle}{\lambda_k-\lambda}\,\varphi_k,
    $$
-      where the series converges in $H^1(\Omega)$, and $\|u\|\le\|f\|/\min_k|\lambda_k-\lambda|$.
+   where the series converges in $H^1(\Omega)$, and $\|u\|\le\|f\|/\min_k|\lambda_k-\lambda|$.
 1. If $\lambda$ is an eigenvalue, there is a weak solution in $H^1_0(\Omega)$ if and only if $\langle f,\varphi_k\rangle=0$ for all $k$ with $\lambda_k=\lambda$. The solutions are then the sums of the series in item (2) over the indices with $\lambda_k\ne\lambda$ and of the elements of the eigenspace of $\lambda$.
 
 :::

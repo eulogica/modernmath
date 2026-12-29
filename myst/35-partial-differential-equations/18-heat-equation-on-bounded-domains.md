@@ -46,17 +46,17 @@ Let $0<T<\infty$, $u_0\in L^2(\Omega)$, and $f\in L^2(0,T;H^{-1}(\Omega))$. Let 
    $$
    u(t)=\sum_{k=1}^\infty u_k(t)\,\varphi_k,\qquad u_k(t)=e^{-\lambda_kt}c_k+\int_0^te^{-\lambda_k(t-s)}f_k(s)\,ds,
    $$
-      and the series converges in $\mathcal{W}(0,T;H^1_0(\Omega))$, and in $L^2(\Omega)$ uniformly for $t\in[0,T]$.
+   and the series converges in $\mathcal{W}(0,T;H^1_0(\Omega))$, and in $L^2(\Omega)$ uniformly for $t\in[0,T]$.
 1. For $0\le s\le t\le T$ we have
    $$
    \tfrac12\|u(t)\|^2+\int_s^t\|\nabla u(r)\|^2\,dr=\tfrac12\|u(s)\|^2+\int_s^t\langle f(r),u(r)\rangle\,dr.
    $$
-      In particular $\|u(t)\|^2+\int_0^t\|\nabla u(r)\|^2\,dr\le\|u_0\|^2+\int_0^t\|f(r)\|_{-1}^2\,dr$.
+   In particular $\|u(t)\|^2+\int_0^t\|\nabla u(r)\|^2\,dr\le\|u_0\|^2+\int_0^t\|f(r)\|_{-1}^2\,dr$.
 1. Let $S$ be the semigroup on $L^2(\Omega)$ of {prf:ref}`ex-dirichlet-heat-semigroup`. The weak solution for $f=0$ is
    $$
    u(t)=S(t)u_0=\sum_{k=1}^\infty e^{-\lambda_kt}c_k\,\varphi_k,
    $$
-      and $\|S(t)\|=e^{-\lambda_1t}$. For $f\in L^2(0,T;L^2(\Omega))$ the weak solution is $u(t)=S(t)u_0+\int_0^tS(t-s)f(s)\,ds$.
+   and $\|S(t)\|=e^{-\lambda_1t}$. For $f\in L^2(0,T;L^2(\Omega))$ the weak solution is $u(t)=S(t)u_0+\int_0^tS(t-s)f(s)\,ds$.
 
 :::
 
@@ -290,7 +290,7 @@ Let $u_0\in L^2(\Omega)$. Values at points refer to the functions in {prf:ref}`t
    $$
    \sup_\Omega\bigl|e^{\lambda_1t}\,S(t)u_0-c_1\varphi_1\bigr|\le(8\pi)^{-n/4}\,e^{\lambda_2}\,e^{-(\lambda_2-\lambda_1)t}\,\|u_0\|,
    $$
-      and $\lambda_1<\lambda_2$. If $u_0\ge0$ does not vanish almost everywhere, then $c_1\varphi_1>0$ on $\Omega$.
+   and $\lambda_1<\lambda_2$. If $u_0\ge0$ does not vanish almost everywhere, then $c_1\varphi_1>0$ on $\Omega$.
 1. Let $f\in L^2(\Omega)$ be independent of the time, and let $w\in H^1_0(\Omega)$ be the weak solution of $-\Delta w=f$. The weak solution $u$ for the data $u_0$ and $f$ satisfies $\|u(t)-w\|\le e^{-\lambda_1t}\,\|u_0-w\|$ for all $t\ge0$.
 
 :::
@@ -367,7 +367,7 @@ Let $n=1$ and $\Omega=(0,\pi)$. By {prf:ref}`ex-dirichlet-eigenvalues-boxes-ball
    $$
    u(x,t)=\frac4\pi\sum_{k\text{ odd}}\frac{e^{-k^2t}\sin(kx)}k.
    $$
-      All its derivatives extend continuously to $[0,\pi]\times(0,\infty)$, but $u$ is not the restriction of a continuous function on $[0,\pi]\times[0,\infty)$, because $u(0,t)=0$ for $t>0$ and $u_0=1$.
+   All its derivatives extend continuously to $[0,\pi]\times(0,\infty)$, but $u$ is not the restriction of a continuous function on $[0,\pi]\times[0,\infty)$, because $u(0,t)=0$ for $t>0$ and $u_0=1$.
 1. Not every function is the value of a solution at a positive time. There is $u_0\in L^2(0,\pi)$ with $S(T)u_0=g$ if and only if $\sum_ke^{2k^2T}\langle g,\varphi_k\rangle^2<\infty$. For $g=1$ this is false for all $T>0$.
 
 :::

@@ -227,7 +227,7 @@ with constants that do not depend on $x$ and $t$. So {prf:ref}`thm-heat-equation
    $$
    t\,|\nabla u(x,t)|^2+\tfrac12u(x,t)^2\le\tfrac12K^2\qquad\text{for all }x\in\mathbb{R}^n\text{ and }0<t<T.
    $$
-      So $|\nabla u(x,t)|\le K/\sqrt{2t}$, and if $a\le u\le b$ with constants $a$ and $b$, then $|\nabla u(x,t)|\le(b-a)/\sqrt{8t}$.
+   So $|\nabla u(x,t)|\le K/\sqrt{2t}$, and if $a\le u\le b$ with constants $a$ and $b$, then $|\nabla u(x,t)|\le(b-a)/\sqrt{8t}$.
 
 :::
 

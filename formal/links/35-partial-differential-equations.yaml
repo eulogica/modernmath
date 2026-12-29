@@ -1238,3 +1238,222 @@ cor:poisson-dirichlet-holder:
       The first one is existence with the regularity, for the equation Δu = f,
       and the second one is uniqueness.
     checked: 2026-12-25
+
+def:dirichlet-eigenvalue:
+  - decl: [TauCeti.PDE.IsDirichletEigenvalue]
+    source: tauceti
+    match: definition
+    note: >-
+      Defined for all operators in divergence form. The Laplacian is the case
+      with the identity matrix and without terms of lower order.
+    checked: 2026-12-29
+
+thm:dirichlet-eigenfunction-basis:
+  - decl: [TauCeti.PDE.exists_hilbertBasis_nat_isDirichletEigenvalue_laplacian_monotone, TauCeti.PDE.dirichletEigenvalue_eq_of_hilbertBasis]
+    source: tauceti
+    match: partial
+    note: >-
+      The basis exists, the eigenvalues are the numbers of the sequence, and
+      the sequence does not depend on the basis. The description of the
+      eigenspaces in item (1) and items (2) and (3) were not found.
+    checked: 2026-12-29
+
+thm:dirichlet-eigenvalues-min-max:
+  - decl: [TauCeti.PDE.isLeast_rayleighQuotient_firstDirichletEigenvalue, TauCeti.PDE.isLeast_dirichletEigenvalue]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for λ₁ in item (1) and item (2), for symmetric coercive
+      forms, where the eigenvalues are counted from 0. The other minima in
+      item (1), the case of equality, and item (3) were not found.
+    checked: 2026-12-29
+
+cor:poincare-optimal-constant:
+  - decl: [TauCeti.PDE.isGreatest_firstDirichletEigenvalue]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality, and that no smaller constant is possible, for symmetric
+      coercive forms. The case of equality and the bound for sets between two
+      hyperplanes were not found.
+    checked: 2026-12-29
+
+prop:dirichlet-eigenvalues-domain:
+  - decl: [TauCeti.PDE.dirichletEigenvalue_laplacian_le_of_domain_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1). The other items were not found.
+    checked: 2026-12-29
+
+ex:dirichlet-eigenvalues-boxes-balls:
+  - decl: [TauCeti.PDE.isDirichletEigenvalue_laplacian_boxDomain_iff, TauCeti.PDE.finrank_eigenspace_dirichletSolutionOperator_boxDomain]
+    source: tauceti
+    match: partial
+    note: >-
+      The eigenvalues of a box and their multiplicities, that is, item (1). The
+      disc and the ball were not found.
+    checked: 2026-12-29
+
+prop:neumann-eigenvalues:
+  - decl: [TauCeti.PDE.exists_hilbertBasis_mixedEigenvalue_laplacian_of_isLipschitzDomain, TauCeti.PDE.mixedEigenvalue_laplacian_spectrum_of_isLipschitzDomain, TauCeti.PDE.isLeast_mixedEigenvalue_laplacian_of_isLipschitzDomain, TauCeti.PDE.mixedEigenvalue_laplacian_empty_eq_zero_iff, TauCeti.PDE.mixedEigenvalue_laplacian_le_dirichletEigenvalue]
+    source: tauceti
+    match: partial
+    note: >-
+      Stated for boundary values zero on a part Γ of the boundary, with the
+      eigenvalues counted from 0. The Neumann eigenvalues are the case that Γ
+      is empty. The declarations give the basis, the eigenvalues, the
+      minimum-maximum principle, the multiplicity of 0, and item (2). The
+      description of the eigenspaces and the example in item (3) were not found.
+    checked: 2026-12-29
+
+cor:eigenfunction-expansion-dirichlet:
+  - decl: [TauCeti.PDE.existsUnique_isWeakSolutionDirichlet_sub_const_of_not_isDirichletEigenvalue, TauCeti.PDE.exists_hilbertBasis_forall_isDirichletEigenvalue]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence and uniqueness in item (2), and the series for λ = 0, with
+      convergence in L²(Ω). Items (1) and (3) were not found.
+    checked: 2026-12-29
+
+def:heat-kernel:
+  - decl: [TauCeti.heatKernel]
+    source: tauceti
+    match: definition
+    note: >-
+      Defined on every finite-dimensional real inner product space.
+    checked: 2026-12-29
+
+prop:heat-kernel:
+  - decl: [TauCeti.contDiffAt_heatKernel_uncurry, TauCeti.heatKernel_pos, TauCeti.hasDerivAt_heatKernel, TauCeti.integral_heatKernel, TauCeti.fourier_heatKernel, TauCeti.heatKernel_convolution_heatKernel, TauCeti.heatKernel_eq_mul_heatKernel_one_smul, TauCeti.eLpNorm_heatKernel_le, TauCeti.exists_norm_iteratedDeriv_iteratedFDeriv_heatKernel_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2), the scaling and the bound for the norm of the kernel
+      in item (3), and item (4) for ε = 1. The Fourier transform is normalised
+      with the factor 2π in the exponent. The norms of the derivatives in item
+      (3) were not found.
+    checked: 2026-12-29
+
+thm:heat-equation-continuous-data:
+  - decl: [TauCeti.contDiff_heatKernel_convolution, TauCeti.hasDerivAt_heatKernel_convolution, TauCeti.tendsto_heatKernel_convolution, TauCeti.contDiffOn_gaussWeierstrass, TauCeti.hasDerivAt_gaussWeierstrass]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are items (1) and (2) for bounded initial values, where
+      the smoothness is stated in x for fixed t. The last two are the
+      smoothness and the heat equation for n = 1 with a measure of Gaussian
+      growth as the initial value. The initial values in item (2) for functions
+      that are not bounded and item (3) were not found.
+    checked: 2026-12-29
+
+thm:heat-equation-integrable-data:
+  - decl: [TauCeti.exists_contDiff_ae_eq_heatSemigroup, TauCeti.heatSemigroup, TauCeti.tendsto_convolutionLp_heatKernel]
+    source: tauceti
+    match: partial
+    note: >-
+      For p < ∞: the smoothness in x for fixed t, the inequality in item (1),
+      which is a part of the definition of a contraction semigroup, and the
+      convergence in item (2). The case p = ∞ of item (2) and item (3) were not
+      found.
+    checked: 2026-12-29
+
+prop:heat-equation-order-mass:
+  - decl: [TauCeti.heatSemigroup_nonneg, TauCeti.integral_heatSemigroup, TauCeti.norm_heatSemigroup_of_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for p < ∞ with u ≥ 0 instead of u > 0, the first formula in item
+      (3), and the equality of the norms for u₀ ≥ 0. Item (2) and the second
+      formula in item (3) were not found.
+    checked: 2026-12-29
+
+thm:heat-equation-smoothing:
+  - decl: [TauCeti.eLpNorm_heatSemigroup_top_le, TauCeti.exists_eLpNorm_iteratedFDeriv_le_of_ae_eq_heatSemigroup_of_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For p < ∞: the first inequality for q = ∞, and the second one for all q ≥
+      p and k = 0. The derivatives with respect to t and the last claim were not
+      found.
+    checked: 2026-12-29
+
+prop:heat-equation-energy:
+  - decl: [TauCeti.eLpNorm_hilbertSchmidtNorm_le_of_hasWeakFDerivOn_heatSemigroup, TauCeti.lintegral_eLpNorm_hilbertSchmidtNorm_sq_eq_of_hasWeakFDerivOn_heatSemigroup]
+    source: tauceti
+    match: partial
+    note: >-
+      The bound for the gradient in item (1), and the identity in item (1) for
+      the integral over all times. Items (2) and (3) were not found.
+    checked: 2026-12-29
+
+thm:inhomogeneous-heat-equation:
+  - decl: [TauCeti.heatDuhamelPotential, TauCeti.contDiff_heatDuhamelPotential_of_holderWith, TauCeti.hasDerivAt_heatDuhamelPotential, TauCeti.norm_heatDuhamelPotential_le, TauCeti.exists_norm_fderiv_heatDuhamelPotential_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The function w, its second derivatives in x, the equation in item (1),
+      and the bounds in item (2), where the second one has a constant that is
+      not specified. Continuity of f in t is needed only at the point in
+      question. Item (3) was not found.
+    checked: 2026-12-29
+
+thm:parabolic-weak-maximum-principle:
+  - decl: [TauCeti.PDE.le_of_deriv_le_sum_mul_fderiv_fderiv_add_fderiv_le_parabolicBoundary, TauCeti.PDE.le_of_deriv_le_sum_mul_fderiv_fderiv_add_fderiv_add_mul_le_parabolicBoundary, TauCeti.PDE.le_exp_mul_mul_add_mul_of_le_parabolicBoundary]
+    source: tauceti
+    match: partial
+    note: >-
+      In order, items (1) to (3), for a compact set K and the equation on
+      (0, T) × int K, without a condition at the time T. With the closure of Ω
+      for K this covers the sets Ω that are the interior of their closure.
+    checked: 2026-12-29
+
+cor:parabolic-comparison:
+  - decl: [TauCeti.PDE.le_of_deriv_sub_sum_mul_fderiv_fderiv_add_fderiv_add_mul_le_of_le_parabolicBoundary, TauCeti.PDE.eqOn_of_deriv_sub_sum_mul_fderiv_fderiv_add_fderiv_add_mul_eq_of_eqOn_parabolicBoundary, TauCeti.PDE.abs_le_exp_mul_mul_add_mul_of_abs_le_parabolicBoundary]
+    source: tauceti
+    match: partial
+    note: >-
+      In order, items (1) to (3), for the same sets as in
+      Theorem~\ref{thm:parabolic-weak-maximum-principle}.
+    checked: 2026-12-29
+
+thm:heat-equation-growth-uniqueness:
+  - decl: [TauCeti.PDE.nonpos_of_deriv_le_iteratedDeriv_two_of_le_mul_exp, TauCeti.PDE.eq_of_deriv_sub_iteratedDeriv_two_eq_of_abs_sub_le_mul_exp, TauCeti.PDE.eqOn_of_deriv_sub_sum_mul_fderiv_fderiv_add_fderiv_add_mul_eq_of_eqOn_initial]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1) for K = 0 and item (2) for n = 1. The third is
+      uniqueness for all n and for operators with variable coefficients, if the
+      difference of the solutions is bounded. Item (3) was not found.
+    checked: 2026-12-29
+
+thm:dirichlet-heat-existence:
+  - decl: [TauCeti.PDE.exists_hasWeakLineDerivOn_gelfandDual_energyFormH1, TauCeti.PDE.eqOn_of_hasWeakLineDerivOn_gelfandDual_energyFormH1, TauCeti.PDE.norm_sq_add_two_mul_integral_energyFormH1_eq_of_hasWeakLineDerivOn_gelfandDual, TauCeti.PDE.hasSum_dirichletSemigroup_apply, TauCeti.PDE.eqOn_dirichletSemigroup_add_setIntegral_of_hasWeakLineDerivOn_gelfandDual]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence and uniqueness in item (1) and the identity in item (2), for
+      operators with coefficients that depend on x and t, the series for f = 0,
+      and the last formula in item (3). The series in item (1) for f ≠ 0, the
+      estimate in item (2), and the norm of S(t) were not found.
+    checked: 2026-12-29
+
+prop:dirichlet-heat-strong-solutions:
+  - decl: [TauCeti.PDE.exists_memLp_hasWeakLineDerivOn_valueL_energyFormH1_of_isSymm]
+    source: tauceti
+    match: partial
+    note: >-
+      The continuity with values in H₀¹(Ω) and the weak derivative in L²(Ω),
+      for symmetric uniformly elliptic operators with coefficients that do not
+      depend on t. The identity for the gradient was not found.
+    checked: 2026-12-29
+
+thm:dirichlet-heat-maximum-principle:
+  - decl: [TauCeti.PDE.ae_le_of_hasWeakLineDerivOn_gelfandDual_energyFormH1, TauCeti.PDE.ae_abs_le_of_hasWeakLineDerivOn_gelfandDual_energyFormH1]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for F = 0 and weak subsolutions, and the second claim of item
+      (2) for f = 0, for uniformly elliptic operators with coefficients that
+      depend on x and t. Items (3) and (4) were not found.
+    checked: 2026-12-29

@@ -74,7 +74,7 @@ $$
    $$
    |u(x,t)|\le M\,(1-4At)^{-n/2}\,\exp\Bigl(\frac{A|x|^2}{1-4At}\Bigr),
    $$
-      with equality for $u_0(y)=M\,e^{A|y|^2}$.
+   with equality for $u_0(y)=M\,e^{A|y|^2}$.
 
 :::
 
@@ -149,7 +149,7 @@ Let $1\le p\le\infty$, let $u_0\in L^p(\mathbb{R}^n)$, and let $u(t)=h_t*u_0$ fo
    $$
    \|u(t)\|_1=\|u_0\|_1-2\int_{\mathbb{R}^n}\min\bigl(h_t*u_0^+,\,h_t*u_0^-\bigr)\,dx.
    $$
-      So $\|u(t)\|_1=\|u_0\|_1$ holds for one $t>0$ if and only if $u_0\ge0$ almost everywhere or $u_0\le0$ almost everywhere, and then it holds for all $t$.
+   So $\|u(t)\|_1=\|u_0\|_1$ holds for one $t>0$ if and only if $u_0\ge0$ almost everywhere or $u_0\le0$ almost everywhere, and then it holds for all $t$.
 
 :::
 
@@ -364,7 +364,7 @@ We also set $u(x,t)=0$ for $t\le0$. Then $u$ is infinitely differentiable on $\m
    $$
    |u(x,t)|\le\exp\Bigl(\frac{x^2}{\theta t}-\frac1{2t^\beta}\Bigr)\qquad\text{for }x\in\mathbb{R},\ t>0.
    $$
-      In the same way the series of the derivatives of the terms with respect to $t$, and of their derivatives with respect to $x$ of the first and second order, converge uniformly on compact subsets of $\mathbb{R}\times(0,\infty)$. So we can differentiate term by term, and both $\partial_tu$ and $\partial_x^2u$ are equal to $\sum_ka^{(k+1)}(t)\,x^{2k}/(2k)!$. Hence $u$ is a classical solution on $\mathbb{R}\times(0,\infty)$.
+   In the same way the series of the derivatives of the terms with respect to $t$, and of their derivatives with respect to $x$ of the first and second order, converge uniformly on compact subsets of $\mathbb{R}\times(0,\infty)$. So we can differentiate term by term, and both $\partial_tu$ and $\partial_x^2u$ are equal to $\sum_ka^{(k+1)}(t)\,x^{2k}/(2k)!$. Hence $u$ is a classical solution on $\mathbb{R}\times(0,\infty)$.
 1. Since $\beta>1$, the bound in (2) tends to $0$ as $t\to0$, uniformly for $|x|\le r$. So $u$ is continuous on $\mathbb{R}\times\mathbb{R}$, and it is a classical solution on the set where $t\ne0$. By {prf:ref}`thm-heat-equation-interior-estimates` it is an infinitely differentiable solution on $\mathbb{R}\times\mathbb{R}$. We have $u(0,t)=a(t)\ne0$ for $t>0$. The function $t\mapsto u(0,t)$ is not analytic at $t=0$.
 1. The maximum over $t>0$ of the exponent in (2) is a multiple of $|x|^{2\beta/(\beta-1)}$. So there is a constant $C$ with $|u(x,t)|\le\exp\bigl(C|x|^{2+\frac2{\beta-1}}\bigr)$ for all $(x,t)$. By the choice of $\beta$ the exponent of $|x|$ can be made as close to $2$ as we like.
 
