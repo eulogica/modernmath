@@ -1392,10 +1392,10 @@ thm:smooth-bundle-metrics:
     source: tauceti
     match: partial
     note: >-
-      The first is (1) for real vector bundles, for class C^n with n ≤ ∞ over Hausdorff
-      σ-compact manifolds. The second is the smoothness of the Gram–Schmidt process in (2), and
-      the third gives orthonormal frames near every point. Metrics on complex vector bundles
-      are not in these declarations.
+      The first is the first claim of (1) for real vector bundles, for class C^n with n ≤ ∞ over
+      Hausdorff σ-compact manifolds. The second is the smoothness of the Gram–Schmidt process in
+      (2), and the third gives orthonormal frames near every point. Metrics on complex vector
+      bundles, and metrics that are given near a closed set, are not in these declarations.
     checked: 2026-12-29
 
 cor:smooth-complements:

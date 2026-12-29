@@ -318,7 +318,7 @@ have values in $\ker u$, and they are linearly independent at every point of $U$
 
 Let $E\to M$ be a smooth vector bundle over $\mathbb{K}$ of rank $r$. A *smooth metric* on $E$ is a family $(\langle\cdot,\cdot\rangle_b)_{b\in M}$ of inner products on the spaces $E_b$ such that the function $b\mapsto\langle s(b),s'(b)\rangle_b$ on $U$ is smooth for every open set $U\subseteq M$ and all $s,s'\in\Gamma(U,E)$.
 
-1. Every smooth vector bundle has a smooth metric.
+1. Every smooth vector bundle has a smooth metric. Let $A\subseteq M$ be closed, $W\subseteq M$ an open set that contains $A$, and $\langle\cdot,\cdot\rangle'$ a smooth metric on the restriction of $E$ to $W$. There is a smooth metric on $E$ that is equal to $\langle\cdot,\cdot\rangle'$ at all points of a neighbourhood of $A$.
 1. Let $\langle\cdot,\cdot\rangle$ be a smooth metric on $E$ and $s_1,\dots,s_r$ a smooth frame over $U$. There is a smooth frame $t_1,\dots,t_r$ over $U$ such that for all $b\in U$ the vectors $t_1(b),\dots,t_r(b)$ are orthonormal, and $t_1(b),\dots,t_j(b)$ span the same subspace as $s_1(b),\dots,s_j(b)$ for $j=1,\dots,r$.
 1. If $\mathbb{K}=\mathbb{R}$ and $\langle\cdot,\cdot\rangle$ is a smooth metric on $E$, then $E\to E^*$, $e\mapsto\langle e,\cdot\rangle$, is a smooth isomorphism.
 1. The smooth metrics on the tangent bundle $TM$ are the Riemannian metrics on $M$ in the sense of {prf:ref}`def-riemannian-manifold`. So every smooth manifold has a Riemannian metric.
@@ -335,6 +335,9 @@ $$
 $$
 
 Near every point only finitely many summands are different from $0$. Every summand is Hermitian and positive semidefinite, and for $e\ne0$ at least one of the numbers $\rho_i(b)\,|\hat h_i(e)|^2$ is positive. So these are inner products, and they depend smoothly on $b$.
+
+For the second claim let $\langle\cdot,\cdot\rangle$ be a smooth metric on $E$, and let $\rho\colon M\to[0,1]$ be a smooth function with support in $W$ that is $1$ on a neighbourhood of $A$ ({prf:ref}`cor-smooth-separation-extension`(1)). The metric that is
+$\rho(b)\langle\cdot,\cdot\rangle'_b+(1-\rho(b))\langle\cdot,\cdot\rangle_b$ for $b\in W$ and $\langle\cdot,\cdot\rangle_b$ for $b\in M\setminus W$ has the required properties. It is smooth on the open sets $W$ and $M\setminus\operatorname{supp}(\rho)$, which cover $M$.
 
 (2) The Gram–Schmidt process gives
 
