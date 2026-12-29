@@ -2860,3 +2860,127 @@ prop:isolated-spectral-points:
       For a compact operator and μ ≠ 0 the range of the idempotent is the kernel
       of a power of T - μ, and its kernel is the range of this power.
     checked: 2026-12-29
+
+# 20-unbounded-spectral-theorem
+
+thm:self-adjointness-criterion:
+  - decl: [LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot,
+      LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_smul_sub,
+      IsSelfAdjoint.smul_sub_bijective,
+      LinearPMap.IsFormalAdjoint.abs_im_mul_norm_le_norm_smul_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality, the equivalence of (a) and (c), and that of (a) and (b) for closed
+      operators, in terms of deficiency subspaces.
+    checked: 2026-12-29
+
+def:spectral-measure-line:
+  - decl: TauCeti.ProjValMeasure
+    source: tauceti
+    match: general
+    note: >-
+      Projection-valued measures on any measurable space, given by their projections, which
+      are strongly countably additive.
+    checked: 2026-12-29
+
+prop:spectral-integrals:
+  - decl: [TauCeti.ProjValMeasure.spectralIntegral,
+      TauCeti.ProjValMeasure.mem_spectralIntegral_domain_iff_integrable_norm_sq,
+      TauCeti.ProjValMeasure.norm_sq_spectralIntegral_apply,
+      TauCeti.ProjValMeasure.inner_spectralIntegral_apply,
+      TauCeti.ProjValMeasure.existsUnique_spectralIntegral,
+      TauCeti.ProjValMeasure.integral_ofSimpleFunc]
+    source: tauceti
+    match: partial
+    note: >-
+      The integral, its domain, and the formulas of (2), on any measurable space. The
+      integral is the limit of the integrals of truncated functions, not a multiplication
+      operator, and there is nothing on (1).
+    checked: 2026-12-29
+
+thm:spectral-integral-rules:
+  - decl: [TauCeti.ProjValMeasure.isClosed_spectralIntegral,
+      TauCeti.ProjValMeasure.dense_spectralIntegral_domain,
+      TauCeti.ProjValMeasure.adjoint_spectralIntegral,
+      TauCeti.ProjValMeasure.isSelfAdjoint_spectralIntegral_ofReal,
+      TauCeti.ProjValMeasure.integral,
+      TauCeti.ProjValMeasure.norm_integral_le,
+      TauCeti.ProjValMeasure.tendsto_integral_apply_filter_of_dominated_convergence,
+      TauCeti.ProjValMeasure.add_le_spectralIntegral_add,
+      TauCeti.ProjValMeasure.spectralIntegral_apply_mem_spectralIntegral_domain_iff,
+      TauCeti.ProjValMeasure.spectralIntegral_apply_spectralIntegral_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2), and the sum and the product of (3). The spectrum of the integral
+      of an unbounded function, part (4), is not there.
+    checked: 2026-12-29
+
+thm:unbounded-spectral-theorem:
+  - decl: [LinearPMap.spectralPVM,
+      IsSelfAdjoint.spectralIntegral_ofReal_spectralPVM,
+      IsSelfAdjoint.eq_spectralPVM_iff,
+      TauCeti.ProjValMeasure.isSelfAdjoint_spectralIntegral_ofReal]
+    source: tauceti
+    match: partial
+    note: >-
+      The spectral measure and the integral formula. The uniqueness is stated for the
+      measures that give the inner products with the resolvent as integrals of 1/(z - s),
+      not for those with the integral A.
+    checked: 2026-12-29
+
+thm:unbounded-functional-calculus:
+  - decl: [IsSelfAdjoint.inner_resolvent_apply_eq_integral,
+      IsSelfAdjoint.spectralPVM_toPMap_top,
+      IsSelfAdjoint.intertwines_iff_forall_commute_spectralPVM_proj]
+    source: tauceti
+    match: partial
+    note: >-
+      The resolvents in (1), the case of a bounded operator in (2), and the equivalence in (3).
+    checked: 2026-12-29
+
+prop:spectral-measure-spectrum:
+  - decl: [IsSelfAdjoint.spectralPVM_proj_eq_zero_of_forall_mem_resolventSet,
+      IsSelfAdjoint.realSpectrum_nonempty,
+      IsSelfAdjoint.norm_resolvent_le_of_spectrum_gap,
+      IsSelfAdjoint.isGLB_spectralBottom]
+    source: tauceti
+    match: partial
+    note: >-
+      The spectral measure vanishes outside the spectrum, which is not empty; an upper bound
+      for the norm of the resolvent at a point in a gap of the spectrum; part (5) for
+      operators that are bounded below.
+    checked: 2026-12-29
+
+thm:weyl-criterion:
+  - decl: IsSelfAdjoint.add_of_isRelativelyBounded
+    source: tauceti
+    match: related
+    note: >-
+      The theorem of Kato and Rellich on self-adjoint perturbations with relative bound less
+      than 1, which contains the claim in (3) that A + K is self-adjoint. The essential
+      spectrum is not there.
+    checked: 2026-12-29
+
+prop:self-adjoint-compact-resolvent:
+  - decl: [IsSelfAdjoint.hasCompactResolvent_iff_isCompactOperator_resolvent,
+      IsSelfAdjoint.exists_hilbertBasis_forall_apply_eq_smul_of_hasCompactResolvent]
+    source: tauceti
+    match: partial
+    note: >-
+      Compactness of the resolvent at one point does not depend on the point, and it gives an
+      orthonormal basis of eigenvectors.
+    checked: 2026-12-29
+
+ex:spectral-measure-multiplication:
+  - decl: [HilbertBasis.diagonalPMap,
+      HilbertBasis.isSelfAdjoint_diagonalPMap,
+      HilbertBasis.mem_resolventSet_diagonalPMap_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Diagonal operators for any orthonormal basis: they are self-adjoint if the numbers are
+      real, and the points of the resolvent set are those with a positive distance to the
+      diagonal entries.
+    checked: 2026-12-29
