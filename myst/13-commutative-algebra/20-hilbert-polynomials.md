@@ -504,7 +504,10 @@ and wrote it as a combination of the polynomials $\binom{R}{i}$ with integral co
 511–512 of {cite}`Hilbert1890`). He also stated that the degree of the polynomial is the dimension
 of the algebraic set of the common zeros, and that its last coefficient is the order of this set
 (p. 520 of {cite}`Hilbert1890`). One of his examples is the twisted cubic, with the polynomial
-$1+3R$ (p. 519 of {cite}`Hilbert1890`).
+$1+3R$ (p. 519 of {cite}`Hilbert1890`). In an article of 1951, announced in 1947, Samuel extended
+the theorem to homogeneous ideals in polynomial rings over Artinian rings, with the length in
+place of the dimension of vector spaces (Chapitre I, Théorème 8, pp. 173–174, and Bibliographie,
+p. 204 of {cite}`Samuel1951Multiplicite`).
 
 {prf:ref}`thm-hilbert-serre` is attributed to Hilbert and Serre in the book of Atiyah and
 Macdonald (Theorem 11.1, p. 117 of {cite}`AtiyahMacdonald1969`), and Hartshorne uses the name for

@@ -505,9 +505,21 @@ on the number of the generators, without the Hilbert–Samuel function (p. 100 o
 According to Matsumura, Chevalley initiated the theory of the multiplicities of local rings in the
 1940s and applied it to the intersection of algebraic varieties, and Samuel simplified it in 1951
 with a definition of the multiplicity by the function $\ell(A/\mathfrak{q}^{n+1})$ (p. x, p. 92,
-and p. 97 of {cite}`Matsumura1986`). The proof of {prf:ref}`thm-dimension-theorem` with this
-function, from which the height theorem follows as a corollary, is the method of Grothendieck's
-*Éléments de géométrie algébrique* (p. 92 of {cite}`Matsumura1986`).
+and p. 97 of {cite}`Matsumura1986`). Samuel had announced his results in notes of 1947 and 1949
+(Bibliographie, p. 204 of {cite}`Samuel1951Multiplicite`). He extended the theorem of Hilbert to
+homogeneous ideals in polynomial rings over Artinian rings, and he deduced that
+$\ell(A/\mathfrak{q}^n)$ is a polynomial in $n$ for large $n$ (Chapitre I, Théorèmes 8 and 9, pp.
+173–177 of {cite}`Samuel1951Multiplicite`). He defined the dimension of $A$ as the degree of this
+polynomial and the multiplicity of $\mathfrak{q}$ by its leading coefficient (Chapitre II,
+Sections 1 and 2, pp. 180 and 186 of {cite}`Samuel1951Multiplicite`). He proved that this
+dimension is the least number of generators of an $\mathfrak{m}$-primary ideal, which was
+Chevalley's definition. The name system of parameters he took from Chevalley, and the equality
+with the length of the chains of prime ideals he attributed to Krull (Chapitre II, Théorèmes 1 and
+3, pp. 180 and 183–184 of {cite}`Samuel1951Multiplicite`).
+
+The proof of {prf:ref}`thm-dimension-theorem` with this function, from which the height theorem
+follows as a corollary, is the method of Grothendieck's *Éléments de géométrie algébrique* (p. 92
+of {cite}`Matsumura1986`).
 
 The same method is used in the book of Atiyah and Macdonald, who state the theorem for the ring
 (Theorem 11.14, p. 121 of {cite}`AtiyahMacdonald1969`), and by Greuel and Pfister, who compute the
