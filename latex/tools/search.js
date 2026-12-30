@@ -378,9 +378,11 @@
     if (r.type === "a") {
       const [slug, , code, intro] = d.areas[r.i];
       out.push(["read", "Introduction", u(intro)]);
-      out.push(["graph", "Dependency graph", u(`depgraph/${slug}/`)]);
+      // An area with only an introduction has no graph or atlas sector.
+      const populated = d.entries.some(e => e[3] === r.i && !e[8]);
+      if (populated) out.push(["graph", "Dependency graph", u(`depgraph/${slug}/`)]);
       out.push(["msc", "In the tree", u(`msc/${code}/`)]);
-      out.push(["atlas", "In the atlas", u(`atlas/#area=${encodeURIComponent(slug)}`)]);
+      if (populated) out.push(["atlas", "In the atlas", u(`atlas/#area=${encodeURIComponent(slug)}`)]);
     } else if (r.type === "e") {
       const [stem, , , area, primary, , slug, page, , tag] = d.entries[r.i];
       const ar = d.areas[area];
