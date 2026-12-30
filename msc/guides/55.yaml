@@ -32,7 +32,7 @@
       The [Borsuk–Ulam theorem](55-algebraic-topology/01-borsuk-ulam) says that every
       continuous map from the sphere of dimension \(n\) to the Euclidean space of dimension
       \(n\) takes the same value at two opposite points.
-      [Brouwer's fixed-point theorem](55-algebraic-topology/38-brouwer-fixed-point-theorem)
+      [Brouwer's fixed-point theorem](55-algebraic-topology/41-brouwer-fixed-point-theorem)
       says that every continuous map from a nonempty compact convex set in a Euclidean space
       to itself leaves a point fixed.
     - >-

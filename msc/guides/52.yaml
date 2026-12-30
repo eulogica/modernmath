@@ -18,7 +18,7 @@
       Discrete geometry studies, among other things, lattices in Euclidean spaces. Every
       homomorphism from a lattice to the circle group is given by the inner product with a
       vector, and one asks for a
-      [small vector](52-convex-and-discrete-geometry/06-characters-of-a-lattice-and-small-vectors)
+      [small vector](52-convex-and-discrete-geometry/09-characters-of-a-lattice-and-small-vectors)
       with this property.
 52Axx:
   title: General convexity
@@ -41,7 +41,7 @@
       set whose points have such means, with the usual rules for them; no ambient vector space
       is given, and there may be none. All these pages build on the page on convex sets.
     - >-
-      The [Brunn–Minkowski inequality](52-convex-and-discrete-geometry/05-brunn-minkowski-inequality)
+      The [Brunn–Minkowski inequality](52-convex-and-discrete-geometry/08-brunn-minkowski-inequality)
       bounds the volume of the set of all sums of a point of one set and a point of another
       from below by the volumes of the two sets.
     - >-
@@ -67,9 +67,9 @@
       A homomorphism from a lattice in a Euclidean space to the circle group is given by the
       inner product with a vector of the space, modulo the integers. The determinants of the
       subgroups of the lattice give a bound for the
-      [least size of such a vector](52-convex-and-discrete-geometry/06-characters-of-a-lattice-and-small-vectors).
+      [least size of such a vector](52-convex-and-discrete-geometry/09-characters-of-a-lattice-and-small-vectors).
       The bound depends on the inner product, and the page on
-      [optimal metrics](52-convex-and-discrete-geometry/07-optimal-metrics-for-integral-lattices)
+      [optimal metrics](52-convex-and-discrete-geometry/10-optimal-metrics-for-integral-lattices)
       chooses another one for which these determinants are large.
     - >-
       This sub-area is also for lattices and convex bodies, packings and coverings, tilings

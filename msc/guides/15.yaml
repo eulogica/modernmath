@@ -59,7 +59,7 @@
       elements of a Clifford algebra, and they act on the underlying space by isometries of
       the quadratic form.
     - >-
-      If a finite system of [linear inequalities](15-linear-algebra/34-linear-inequalities-and-minimax)
+      If a finite system of [linear inequalities](15-linear-algebra/39-linear-inequalities-and-minimax)
       has no solution, then nonnegative multiples of its inequalities add up to a
       contradiction. The minimax theorem, on functions of two variables that are concave in
       the first and convex in the second, follows from a theorem of this kind.

@@ -266,7 +266,7 @@ stem	primary	secondary	note
 15-linear-algebra/22-volume-forms-and-the-hodge-star	15A75	15A63 15A69	inner products (15A63); multilinear algebra (15A69)
 15-linear-algebra/11-clifford-algebras	15A66	11E88 15A63	algebras of quadratic forms (11E88); quadratic forms (15A63)
 15-linear-algebra/32-pin-and-spin-groups	15A66	20H20 11E88	groups of matrices over fields (20H20); Clifford algebras of quadratic spaces (11E88)
-15-linear-algebra/34-linear-inequalities-and-minimax	15A39	90C47	
+15-linear-algebra/39-linear-inequalities-and-minimax	15A39	90C47	
 15-linear-algebra/23-positive-definite-matrices	15B57	15A63 15B48	Hermitian forms (15A63); positive matrices (15B48)
 15-linear-algebra/26-stochastic-matrices	15B51	15A15 15B48	permanents (15A15); nonnegative matrices (15B48)
 15-linear-algebra/27-circulant-and-hadamard-matrices	15B34	15B05 05B20	circulant matrices (15B05); combinatorial aspects of matrices (05B20)
@@ -854,9 +854,9 @@ stem	primary	secondary	note
 52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
 52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
 52-convex-and-discrete-geometry/04-convex-spaces	52A01	51N10	affine spaces (51N10)
-52-convex-and-discrete-geometry/05-brunn-minkowski-inequality	52A40	28A75	
-52-convex-and-discrete-geometry/06-characters-of-a-lattice-and-small-vectors	52C07	11H31 11J71	
-52-convex-and-discrete-geometry/07-optimal-metrics-for-integral-lattices	52C07	11H06 11J71	
+52-convex-and-discrete-geometry/08-brunn-minkowski-inequality	52A40	28A75	
+52-convex-and-discrete-geometry/09-characters-of-a-lattice-and-small-vectors	52C07	11H31 11J71	
+52-convex-and-discrete-geometry/10-optimal-metrics-for-integral-lattices	52C07	11H06 11J71	
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 53-differential-geometry/02-riemannian-manifolds	53C20	53C22 57M10 58A05	complete manifolds (53C22); coverings (57M10); smooth manifolds and their charts (58A05)
 53-differential-geometry/03-conformal-hyperbolic-metrics	53C18	58J05 35J61 30F10	the Laplace--Beltrami operator (58J05); semilinear elliptic equations (35J61); compact Riemann surfaces (30F10)
@@ -966,7 +966,7 @@ stem	primary	secondary	note
 54-general-topology/06-automatic-continuity	54H11	22A05 54E52	
 54-general-topology/07-operator-image-topology	54H05	57N20 46A04 47A05 47B10	absolute Borel classes of operator images and their universality (54H05); Z-sets, strong universality and absorbing spaces (57N20); operator images of Fréchet spaces (46A04, 47A05); nuclear operators (47B10)
 55-algebraic-topology/01-borsuk-ulam	55M20	55M35 57S17	coincidences of maps and Lefschetz numbers (55M20); actions of finite groups on spheres (55M35, 57S17)
-55-algebraic-topology/38-brouwer-fixed-point-theorem	55M20	54H25	
+55-algebraic-topology/41-brouwer-fixed-point-theorem	55M20	54H25	
 55-algebraic-topology/02-equivariant-cw-complexes	55P91	57S15 55N91	equivariant homotopy theory (55P91); compact Lie groups of transformations (57S15)
 55-algebraic-topology/03-infinite-loop-spaces	55P47	55S37 55P60 55R35	maps from infinite loop spaces to finite complexes (55S37); profinite completions (55P60); classifying spaces of groups (55R35)
 55-algebraic-topology/04-homotopy-groups-cw-complexes	55Q05	55P10 58B05	homotopy equivalences (55P10); the unitary group of a Hilbert space (58B05)
