@@ -1,10 +1,10 @@
 # The reading guides of the area 14-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 14-XX:
   title: Algebraic geometry
-  topics: the prime spectrum and elliptic curves
+  topics: the prime spectrum, algebraic varieties, and elliptic curves
   description: >-
-    Algebraic geometry in ModernMath: the prime spectrum of a commutative ring with its
-    structure sheaf, and elliptic curves over an arbitrary field.
+    Algebraic geometry in ModernMath: the prime spectrum of a commutative ring, affine and
+    projective varieties, and elliptic curves over an arbitrary field.
   about:
     - >-
       Algebraic geometry attaches spaces to commutative rings. The
@@ -12,16 +12,23 @@
       prime ideals, with a topology whose closed sets are defined by elements of the ring, and
       with a sheaf of rings.
     - >-
+      An [affine variety](14-algebraic-geometry/07-affine-varieties) over an algebraically
+      closed field is the set of the common zeros of polynomials, together with its regular
+      functions. A [projective variety](14-algebraic-geometry/08-projective-varieties) is
+      defined in the same way by homogeneous polynomials, in a projective space. General
+      [algebraic varieties](14-algebraic-geometry/09-algebraic-varieties) are glued from
+      finitely many affine ones.
+    - >-
       An [elliptic curve](14-algebraic-geometry/02-weierstrass-equations) over a field is
       given by a cubic equation of a particular form. Its points form an
       [abelian group](14-algebraic-geometry/04-group-law), in which the sum of three points is
       the neutral element if and only if they lie on a line, counted with multiplicity.
 14Axx:
   title: Foundations of algebraic geometry
-  topics: the prime spectrum of a commutative ring
+  topics: the prime spectrum, and affine, projective, and complete varieties
   description: >-
-    Foundations of algebraic geometry in ModernMath: the prime spectrum of a commutative ring,
-    the Zariski topology, and the structure sheaf.
+    Foundations of algebraic geometry: the prime spectrum with its structure sheaf, and
+    affine, projective, and complete varieties over a field.
   about:
     - >-
       The [prime spectrum](14-algebraic-geometry/01-prime-spectrum) of a commutative ring is
@@ -29,7 +36,16 @@
       continuous map between their spectra in the opposite direction, and the structure sheaf
       recovers the ring from its spectrum.
     - >-
-      This sub-area is for varieties, schemes, and their generalizations, such as stacks,
+      Over an algebraically closed field, [affine varieties](14-algebraic-geometry/07-affine-varieties)
+      correspond to the reduced finitely generated algebras, their rings of regular functions.
+      [Projective varieties](14-algebraic-geometry/08-projective-varieties) are defined by
+      homogeneous polynomials. An
+      [algebraic variety](14-algebraic-geometry/09-algebraic-varieties) is glued from finitely
+      many affine varieties and satisfies a condition of separation. All projective varieties
+      are [complete](14-algebraic-geometry/11-complete-varieties): the projection from a
+      product with such a variety to the other factor is a closed map.
+    - >-
+      This sub-area is also for general schemes and for their generalizations, such as stacks,
       logarithmic, noncommutative, and derived geometry.
 14Bxx:
   title: Local theory in algebraic geometry
@@ -162,15 +178,21 @@
       varieties, toric varieties, and character varieties.
 14Nxx:
   title: Projective and enumerative algebraic geometry
-  topics: MSC2020 subjects
+  topics: Segre and Veronese embeddings, and rational normal curves
   description: >-
-    Projective and enumerative algebraic geometry: the sub-area 14Nxx of MSC2020 and its
-    subjects.
+    Projective algebraic geometry in ModernMath: the Segre and Veronese embeddings, products
+    of projective varieties, and rational normal curves.
   about:
     - >-
-      This sub-area is for projective and enumerative geometry: secant varieties, enumerative
-      problems, Schubert calculus, arrangements of linear subspaces, varieties of low degree,
-      and Gromov–Witten invariants.
+      The [Segre and Veronese embeddings](14-algebraic-geometry/10-segre-and-veronese-embeddings)
+      are given by monomials. The first embeds a product of two projective spaces in a
+      projective space, so that products of projective varieties are projective. The second
+      turns the hypersurfaces of degree \(d\) into hyperplane sections. Its images of the
+      projective line are the rational normal curves, such as the twisted cubic in
+      \(\mathbb{P}^3\).
+    - >-
+      This sub-area is also for secant varieties, enumerative problems, Schubert calculus,
+      arrangements of linear subspaces, varieties of low degree, and Gromov–Witten invariants.
 14Pxx:
   title: Real algebraic and real-analytic geometry
   topics: MSC2020 subjects

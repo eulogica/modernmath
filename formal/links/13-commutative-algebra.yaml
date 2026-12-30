@@ -2688,3 +2688,890 @@ ex:locally-free-modules:
       projective, and its rank at 𝔭 is 0 if e is in 𝔭, and otherwise that of A. Item (3) is not
       covered.
     checked: 2026-12-29
+
+thm:dimension-and-transcendence-degree:
+  - decl: [TauCeti.ringKrullDim_eq_toNat_trdeg, TauCeti.finiteRingKrullDim_of_finiteType]
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (1), with the transcendence degree of the algebra A itself, which is that of its
+      field of fractions; the declaration TauCeti.ringKrullDim_eq_toNat_trdeg_of_isFractionRing in the
+      same file uses the field of fractions. Part (2) was not found as one declaration; it follows from
+      Corollary~\ref{cor:height-in-finitely-generated-domains}(3) and from
+      TauCeti.Order.IsCatenary.krullDim_Icc_eq_length, the length of a saturated chain in a catenary ordered set.
+    checked: 2026-12-29
+  - decl: MvPolynomial.ringKrullDim_of_isNoetherianRing_of_finite
+    match: partial
+    note: >-
+      This is part (3): for a Noetherian ring R and n variables the polynomial ring has dimension
+      dim R + n.
+    checked: 2026-12-29
+
+cor:height-in-finitely-generated-domains:
+  - decl: [Ideal.height_add_ringKrullDim_quotient_of_finiteType, TauCeti.height_eq_ringKrullDim_of_isMaximal]
+    source: tauceti
+    match: partial
+    note: >-
+      These are parts (1) and (3), for finitely generated algebras with an irreducible spectrum, which need
+      not be integral domains. Part (2) follows from part (1) for the rings A and A/𝔭.
+    checked: 2026-12-29
+
+def:catenary-ring:
+  - decl: [TauCeti.Excellence.IsCatenary, TauCeti.Order.IsCatenary]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition for the ordered set of the prime ideals. Instead of the existence of a saturated
+      chain from 𝔭 to 𝔮 it demands that the lengths of all chains from 𝔭 to 𝔮 are bounded. For
+      Noetherian rings, where heights are finite, both conditions always hold.
+    checked: 2026-12-29
+
+cor:finitely-generated-algebras-are-catenary:
+  - decl: [TauCeti.topologicalKrullDim_eq_iSup_irreducibleComponents, Ideal.topologicalKrullDim_zeroLocus,
+      Ideal.ringKrullDim_quotient_eq_toNat_trdeg_residueField, TauCeti.finiteRingKrullDim_of_finiteType]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) in steps: the dimension of a space is the supremum of the dimensions of its irreducible
+      components, the dimension of V(𝔭) is dim A/𝔭, and this is the transcendence degree of the field of
+      fractions of A/𝔭. The last declaration says that dim A is finite if A ≠ 0.
+    checked: 2026-12-29
+  - decl: [TauCeti.Excellence.IsUniversallyCatenary.isCatenary_of_essFiniteType,
+      TauCeti.Excellence.isUniversallyCatenary_of_isDomain_of_krullDimLE_one]
+    source: tauceti
+    match: partial
+    note: >-
+      By the second declaration a field is universally catenary, and by the first one every
+      localisation of a finitely generated algebra over a universally catenary ring is
+      catenary. This is the first sentence of part (2).
+    checked: 2026-12-29
+  - decl: [TauCeti.Order.IsCatenary.krullDim_Icc_eq_length, PrimeSpectrum.krullDim_Icc,
+      Ideal.height_add_ringKrullDim_quotient_of_finiteType]
+    source: tauceti
+    match: partial
+    note: >-
+      The second sentence of part (2) in steps: a saturated chain from 𝔭 to 𝔮 has the length of the interval
+      between them, this is the height of 𝔮/𝔭 in A/𝔭, and the height is dim A/𝔭 − dim A/𝔮. The three
+      items together give the whole corollary.
+    checked: 2026-12-29
+
+prop:dimension-and-algebraic-independence:
+  - decl: [AlgebraicIndependent.natCard_le_ringKrullDim, TauCeti.exists_algebraicIndependent_of_le_ringKrullDim,
+      TauCeti.finiteRingKrullDim_of_finiteType]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is part (1). By the second one, a set of generators of an algebra of
+      dimension at least n contains n algebraically independent elements; with n = dim A, which is finite by
+      the third one, this is part (2).
+    checked: 2026-12-29
+
+prop:dimension-of-localisations:
+  - decl: TauCeti.ringKrullDim_localization_away
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (1).
+    checked: 2026-12-29
+  - decl: [TauCeti.topologicalKrullDim_inter_eq_of_finiteType,
+      TauCeti.topologicalKrullDim_eq_iSup_irreducibleComponents]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) for the spectrum: a nonempty open part of an irreducible closed subset Z has the same dimension as
+      Z, and the dimension of a space is the supremum of the dimensions of its irreducible components. One
+      applies this to the open set of the prime ideals that do not contain f.
+    checked: 2026-12-29
+  - decl: [Ideal.exists_mem_minimalPrimes_height_map_quotientMk_eq, Ideal.height_map_quotientMk_le,
+      Ideal.height_add_ringKrullDim_quotient_of_finiteType]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) in steps: the height of 𝔮 is the greatest of the heights of 𝔮/𝔭 for the minimal prime ideals
+      𝔭 ⊆ 𝔮, and in the integral domain A/𝔭 this height is dim A/𝔭 − dim A/𝔮.
+    checked: 2026-12-29
+
+prop:dimension-of-quotients-of-affine-domains:
+  - decl: Ideal.height_le_card_of_mem_minimalPrimes_span_finset
+    match: partial
+    note: >-
+      The height theorem of Krull: a prime ideal that is minimal over an ideal with r generators has height at
+      most r. With the dimension formula of the next item this is part (2).
+    checked: 2026-12-29
+  - decl: [Ideal.height_eq_one_of_mem_minimalPrimes_span_singleton,
+      Ideal.height_add_ringKrullDim_quotient_of_finiteType]
+    source: tauceti
+    match: partial
+    note: >-
+      By the first declaration the prime ideals that are minimal over (f) have height 1, if f is in no
+      minimal prime ideal of the Noetherian ring. The second one is ht 𝔭 + dim A/𝔭 = dim A. Together they are the
+      first sentence of part (1).
+    checked: 2026-12-29
+  - decl: Module.ringKrullDim_quotient_add_one_of_mem_nonZeroDivisors
+    match: partial
+    note: >-
+      For a nonzerodivisor r of a Noetherian ring R that lies in a prime ideal of height dim R, the
+      declaration gives dim R/(r) + 1 = dim R. In a finitely generated domain over a field all maximal ideals have
+      this height, so this contains the second statement of part (1). The three items together give the whole
+      proposition.
+    checked: 2026-12-29
+
+cor:dimension-of-hypersurfaces:
+  - decl: [UniqueFactorizationMonoid.isPrincipal_of_height_eq_one, Ideal.eq_span_singleton_of_height_eq_one]
+    match: related
+    note: >-
+      The step of part (1) in which a prime ideal of height one of a unique factorisation domain is principal;
+      by the second declaration it is generated by any prime element that it contains.
+    checked: 2026-12-29
+  - decl: [Ideal.height_eq_one_of_mem_minimalPrimes_span_singleton,
+      Ideal.height_add_ringKrullDim_quotient_of_finiteType]
+    source: tauceti
+    match: partial
+    note: >-
+      For f ≠ 0 the prime ideals 𝔭 that are minimal over (f) have height 1, and dim R/𝔭 = dim R − ht 𝔭. So
+      dim R/(f) = n − 1 for an irreducible f, which is one direction of part (1). By the second declaration
+      dim R/𝔭 = n − 1 means that 𝔭 has height 1; with the first item this is the other direction.
+    checked: 2026-12-29
+
+prop:dimension-of-tensor-products:
+  - decl: TauCeti.ringKrullDim_tensorProduct_of_isNoetherianRing_of_finiteType
+    source: tauceti
+    match: partial
+    note: >-
+      This contains part (1). Only one of the two algebras has to be finitely generated, and the other one is a
+      Noetherian ring; the zero rings are allowed. Part (2) was not found.
+    checked: 2026-12-29
+
+cor:dimension-and-base-field:
+  - decl: [TauCeti.ringKrullDim_tensorProduct_field_of_finiteType,
+      Ideal.ringKrullDim_quotient_tensorProduct_of_mem_minimalPrimes]
+    source: tauceti
+    match: general
+    note: >-
+      The second declaration is for every finitely generated algebra A: a minimal prime ideal 𝔭 of K ⊗ A satisfies
+      dim (K ⊗ A)/𝔭 = dim A/(𝔭 ∩ A). If A is an integral domain, then 𝔭 ∩ A = 0, because this
+      intersection is a minimal prime ideal of A (Ideal.comap_includeRight_mem_minimalPrimes).
+    checked: 2026-12-29
+
+prop:heights-in-integral-extensions:
+  - decl: [TauCeti.ringKrullDim_eq_of_isIntegral_of_faithfulSMul, Ideal.height_le_height_under_of_isIntegral,
+      Ideal.height_eq_height_of_isIntegral_of_isIntegrallyClosed, Ideal.height_eq_height_under_of_isIntegral_of_finiteType]
+    source: tauceti
+    match: general
+    note: >-
+      The first statement of part (1) is the first declaration for the rings A/𝔭 and B/𝔮. In the declaration for part (2)
+      only the localisation of A at 𝔭 has to be integrally closed, and B is a torsion-free algebra
+      over the integral domain A.
+    checked: 2026-12-29
+
+thm:generic-freeness:
+  - decl: [Module.freeLocus_mem_nhds_bot, Module.exists_flat_localizedModule_away_of_finiteType]
+    source: tauceti
+    match: partial
+    note: >-
+      The integral domain A need not be Noetherian, but the conclusion is weaker: there is a nonzero a such that
+      M_a is flat over A_a, and there is an open neighbourhood of the generic point such that the
+      localisations of M at all prime ideals in it are free. That M_a itself is free for some a was not
+      found.
+    checked: 2026-12-29
+
+thm:dimension-of-the-general-fibre:
+  - decl: [AlgebraicGeometry.Scheme.Hom.topologicalKrullDim_eq_iSup_height_add_fiber,
+      AlgebraicGeometry.Scheme.Hom.topologicalKrullDim_eq_add_of_fiber]
+    source: tauceti
+    match: related
+    note: >-
+      For a morphism X → Y of schemes that are locally of finite type over a field, dim X is the supremum over
+      the points y of Y of the dimension of the closure of y plus the dimension of the fibre over y. If all
+      fibres have the dimension d, then dim X = dim Y + d. That the dimension of the fibres is constant on a
+      nonempty open set was not found.
+    checked: 2026-12-29
+  - decl: TauCeti.ringKrullDim_eq_toNat_trdeg
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim of part (1): K ⊗ B is an integral domain and a finitely generated algebra over the
+      field K, so its dimension is its transcendence degree over K. The same declaration over k, for A and B, gives
+      part (2) with the additivity of the transcendence degree in towers.
+    checked: 2026-12-29
+
+ex:two-by-three-matrices:
+  - decl: [MvPolynomial.determinantalIdeal, MvPolynomial.determinantalIdeal_le_iff]
+    match: related
+    note: >-
+      The ideal generated by the minors of a given size of a matrix of variables. The declarations do not
+      contain the dimension.
+    checked: 2026-12-29
+
+def:normal-ring:
+  - decl: [TauCeti.AlgebraicGeometry.isNormalScheme_Spec_iff_forall_localization,
+      TauCeti.AlgebraicGeometry.IsNormalScheme, TauCeti.AlgebraicGeometry.isNormalScheme_Spec_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      Tau Ceti has no separate predicate for normal rings. By the first declaration, all localisations
+      of A at prime ideals are integrally closed domains if and only if the scheme Spec A is normal. The
+      third one is the last sentence: for an integral domain A this holds if and only if A is integrally closed.
+    checked: 2026-12-29
+
+prop:normal-rings:
+  - decl: [TauCeti.AlgebraicGeometry.IsNormalScheme.isReduced,
+      TauCeti.AlgebraicGeometry.existsUnique_mem_irreducibleComponents_of_unique_minimalPrime_stalk]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), for schemes: a normal scheme is reduced, and a point whose local ring has only one minimal
+      prime ideal, for example a point whose local ring is an integral domain, lies on exactly one irreducible
+      component.
+    checked: 2026-12-29
+  - decl: TauCeti.AlgebraicGeometry.isOpen_of_mem_irreducibleComponents_of_unique_minimalPrime_stalk
+    source: tauceti
+    match: related
+    note: >-
+      The geometric form of part (3): if a scheme is locally Noetherian and all its local rings have only one
+      minimal prime ideal, then its irreducible components are open. The decomposition of the ring as a product,
+      and part (2), were not found.
+    checked: 2026-12-29
+
+lem:monic-factors:
+  - decl: [Polynomial.isIntegral_coeff_of_dvd, IsIntegrallyClosed.eq_map_mul_C_of_dvd,
+      Polynomial.Monic.irreducible_iff_irreducible_map_fraction_map]
+    match: same
+    note: >-
+      The first declaration is part (1) for each of the two factors, without the hypothesis that B is
+      an integral domain; its monic polynomial has coefficients in the smaller ring, and one applies it
+      to C ⊆ B. The other two declarations are the two claims of part (2).
+    checked: 2026-12-29
+
+prop:normality-of-polynomial-rings:
+  - decl: MvPolynomial.isIntegral_iff_isIntegral_coeff
+    match: partial
+    note: >-
+      Part (1) for an algebra S over a commutative ring R and an arbitrary set of variables: a
+      polynomial over S is integral over the polynomial ring over R if and only if its coefficients are
+      integral over R.
+    checked: 2026-12-29
+  - decl: [TauCeti.MvPolynomial.isIntegrallyClosed, TauCeti.IsIntegrallyClosed.of_faithfullyFlat,
+      TauCeti.MvPolynomial.forall_isDomain_and_isIntegrallyClosed]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is one direction of part (2), and the last one is part (3), for an arbitrary set of
+      variables. The second one, the descent along faithfully flat homomorphisms, gives the other direction of
+      part (2), because the polynomial ring is a free module over A. With the first item this is the whole
+      proposition.
+    checked: 2026-12-29
+
+prop:normality-of-square-root-extensions:
+  - decl: QuadraticAlgebra.isIntegral_iff
+    match: related
+    note: >-
+      The step of the proof in which an element is integral if and only if its trace and its norm are in
+      A, for quadratic algebras over a ring in which A is integrally closed. The conclusion for
+      square-free f was not found.
+    checked: 2026-12-29
+
+prop:subrings-of-normal-domains:
+  - decl: Subring.isIntegrallyClosedIn_comap
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1): the preimage of an integrally closed subring under a homomorphism of rings is integrally
+      closed. One applies this to the inclusion of K in the field of fractions of B and to its subring B; the
+      preimage is B ∩ K = A.
+    checked: 2026-12-29
+  - decl: TauCeti.SplitAlgebra.comap_map_eq_self
+    source: tauceti
+    match: partial
+    note: >-
+      The second sentence of part (2): if the homomorphism A → B has an A-linear left inverse, that is, if A is a
+      direct summand of B, then IB ∩ A = I for every ideal I of A.
+    checked: 2026-12-29
+  - decl: TauCeti.IsIntegrallyClosed.of_faithfullyFlat
+    source: tauceti
+    match: related
+    note: >-
+      Integral closedness descends along faithfully flat homomorphisms A → B. The proof uses
+      bB ∩ A = bA, the condition in part (2).
+    checked: 2026-12-29
+  - decl: TauCeti.ComoduleAlgebra.isIntegrallyClosed_coinvariants
+    source: tauceti
+    match: partial
+    note: >-
+      The counterpart of part (3) for the action of an affine monoid scheme: the ring of invariants of a
+      comodule algebra over a flat bialgebra is integrally closed if the algebra is an integrally closed
+      domain. An action of a finite group corresponds to a coaction of its algebra of functions. The actions
+      of infinite abstract groups are not contained in it.
+    checked: 2026-12-29
+
+thm:normality-and-height-one-primes:
+  - decl: [TauCeti.forall_isDomain_and_isIntegrallyClosed_iff_satisfiesSerreR_one_and_satisfiesSerreS_two,
+      TauCeti.isIntegrallyClosed_of_satisfiesSerreR_one_of_satisfiesSerreS_two]
+    source: tauceti
+    match: related
+    note: >-
+      The criterion of Serre for a Noetherian ring: it is normal if and only if it satisfies (R₁) and
+      (S₂). For integral domains these are the two conditions in (3), but this translation is not part
+      of the declarations. Condition (2) was not found.
+    checked: 2026-12-29
+  - decl: [IsLocalization.AtPrime.isDiscreteValuationRing_of_height_eq_one,
+      Module.SatisfiesSerreS.height_eq_one_of_isAssociatedPrime_quotient_span_singleton,
+      TauCeti.satisfiesSerreS_two_of_forall_isIntegrallyClosed]
+    source: tauceti
+    match: partial
+    note: >-
+      Together these are the implication from (1) to (3).
+    checked: 2026-12-29
+
+cor:intersection-over-height-one-primes:
+  - decl: [TauCeti.mem_range_algebraMap_of_forall_height_eq_one,
+      IsLocalization.AtPrime.isDiscreteValuationRing_of_height_eq_one]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1): an element z of K such that for every prime ideal P of height one there is an s ∉ P
+      with sz ∈ A is in A, and the local rings at these prime ideals are discrete valuation rings. Part (2) follows
+      from it, but it was not found as a declaration.
+    checked: 2026-12-29
+
+def:normalisation-and-conductor:
+  - decl: integralClosure
+    match: partial
+    note: >-
+      The integral closure of a commutative ring R in an R-algebra. The normalisation of the page is
+      integralClosure A K for the field of fractions K of A. Together with the next item this is the whole
+      definition.
+    checked: 2026-12-29
+  - decl: [TauCeti.Algebra.conductor, TauCeti.Algebra.mem_conductor_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The conductor of an arbitrary algebra B over A, the annihilator of the quotient of B by the image of A;
+      by the second declaration it consists of the a with aB ⊆ A. Here B is the normalisation of A.
+    checked: 2026-12-29
+
+prop:normalisation:
+  - decl: [integralClosure.isIntegrallyClosedOfFiniteExtension, integralClosure.isFractionRing_of_finite_extension,
+      IsIntegrallyClosed.integralClosure_eq_bot_iff, IsLocalization.integralClosure]
+    match: partial
+    note: >-
+      The first two declarations, with L = K, say that the normalisation is integrally closed and has the field
+      of fractions K. By the third one it is equal to A if and only if A is integrally closed. With the next
+      item this is part (1). The last declaration is part (2), for the integral closure of a ring R in an
+      algebra S and its localisations. Part (3) was not found.
+    checked: 2026-12-29
+  - decl: TauCeti.ringKrullDim_eq_of_isIntegral_of_faithfulSMul
+    source: tauceti
+    match: partial
+    note: >-
+      The equality of the dimensions in part (1), for all injective integral extensions.
+    checked: 2026-12-29
+
+thm:finiteness-of-integral-closure-separable:
+  - decl: [Field.exists_primitive_element, Algebra.discr_powerBasis_eq_prod, Algebra.discr_not_zero_of_basis,
+      Algebra.discr_isIntegral, Algebra.discr_mul_isIntegral_mem_adjoin]
+    match: partial
+    note: >-
+      Part (1) in steps. The first declaration gives a generator of L over K; that a multiple of it by an
+      element of A is integral is a separate step. For an integral generator θ the discriminant d, which is
+      defined there by the trace, is expressed by the conjugates of θ, it is not 0, and it is integral over A. By
+      the last declaration d·z ∈ A[θ] for every z ∈ L that is integral over A.
+    checked: 2026-12-29
+  - decl: [IsIntegralClosure.finite, IsIntegralClosure.isNoetherianRing,
+      integralClosure.isIntegrallyClosedOfFiniteExtension]
+    match: partial
+    note: >-
+      Part (2): B is a finitely generated A-module, a Noetherian ring, and integrally closed. Together with the
+      first item this is the whole theorem, except for the step that is named there.
+    checked: 2026-12-29
+
+thm:finiteness-of-normalisation:
+  - decl: integralClosure.isIntegrallyClosedOfFiniteExtension
+    match: partial
+    note: >-
+      The integral closure of an integral domain A in a finite extension of its field of fractions is
+      integrally closed.
+    checked: 2026-12-29
+  - decl: [TauCeti.Ring.IsUniversallyJapanese.of_field, TauCeti.Ring.IsUniversallyJapanese.isJapanese,
+      TauCeti.Ring.IsJapanese.finite_integralClosure, TauCeti.ringKrullDim_eq_of_isIntegral_of_faithfulSMul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations say that B is a finitely generated A-module: a field is universally Japanese,
+      so a finitely generated integral domain A over it is Japanese, and the integral closure of A in L is
+      finite. The field extension L/K may even be finitely generated and transcendental. The last one is
+      dim B = dim A. Together with the first item this is the whole theorem.
+    checked: 2026-12-29
+
+prop:conductor-and-normal-locus:
+  - decl: Subring.le_conductor_iff
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), for the conductor of a subring A of an arbitrary commutative ring B as an ideal of B.
+    checked: 2026-12-29
+  - decl: [TauCeti.IntegralOrder.IsOrder.colon_integralClosure_ne_bot, TauCeti.Algebra.conductor_eq_map,
+      TauCeti.Algebra.conductor_eq_top_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) in steps. If the normalisation is a finitely generated A-module, then the conductor is not 0;
+      the declaration is for all orders, and A is an order in its field of fractions. In this case the
+      conductor commutes with localisations. It is the unit ideal if and only if A is equal to its
+      normalisation. So A_𝔭 is integrally closed if and only if the conductor is not contained in 𝔭, because
+      the normalisation commutes with localisations too (IsLocalization.integralClosure in Mathlib). Part (3) was
+      not found.
+    checked: 2026-12-29
+
+thm:grauert-remmert-criterion:
+  - decl: isIntegral_of_smul_mem_submodule
+    match: partial
+    note: >-
+      The second inclusion: if xN ⊆ N for a finitely generated A-submodule N ≠ 0 of K, then x is integral over A.
+      Here N is the ideal J. The criterion was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+ex:normalisation-of-curves-and-surfaces:
+  - decl: [TauCeti.NodeAlgebra.isIntegralClosure_branchFractionMap,
+      TauCeti.NodeAlgebra.comap_branchConductor_eq_jacobianIdeal]
+    source: tauceti
+    match: related
+    note: >-
+      The normalisation and the conductor of the node R[x,y]/(xy), which has two branches and is not an
+      integral domain. The nodal cubic of part (2) is irreducible.
+    checked: 2026-12-29
+  - decl: [TauCeti.CuspidalCurveExample.not_isIntegrallyClosed, TauCeti.CuspidalCurveExample.param_injective]
+    source: tauceti
+    match: related
+    note: >-
+      The curves y² + (x + c)ⁿ = 0 with n ≥ 3 odd: their coordinate rings are not integrally closed, and they
+      embed in a polynomial ring in one variable. For n = 3 this is the cuspidal cubic of part (1), after a change
+      of coordinates. The normalisation and the conductor are not computed there.
+    checked: 2026-12-29
+
+ex:quadratic-cone:
+  - decl: AddSubmonoid.NSMulSaturated.isIntegrallyClosed_addMonoidAlgebra
+    source: tauceti
+    match: related
+    note: >-
+      The monoid algebra of a saturated submonoid of a torsion-free abelian group over an integrally
+      closed domain is integrally closed. The ring of the polynomials with monomials of even degree in U and V is such an
+      algebra.
+    checked: 2026-12-29
+
+lem:numerical-polynomials:
+  - decl: [TauCeti.binomialPolynomialBasis, TauCeti.binomialPolynomialBasis_apply,
+      TauCeti.leadingCoeff_ringChoose_X]
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence of part (1), for polynomials over a commutative ℚ-algebra: the binomial polynomials are a
+      basis. The third declaration says that the one of degree n has the leading coefficient 1/n!. The equivalences
+      of part (1), and part (2), were not found.
+    checked: 2026-12-29
+  - decl: [Polynomial.eq_of_forall_ge_intCast_eval_eq, Polynomial.eq_of_eval_intCast_of_forall_natCast]
+    source: tauceti
+    match: related
+    note: >-
+      The uniqueness that is used with this lemma: two polynomials that have the same values at all
+      sufficiently large integers are equal. The equivalences of part (1) were not found.
+    checked: 2026-12-29
+  - decl: [fwdDiff_choose, shift_eq_sum_fwdDiff_iter]
+    match: related
+    note: >-
+      The formula for the difference of a binomial coefficient, for natural numbers, and the formula
+      that expresses the values of a function by its iterated differences.
+    checked: 2026-12-29
+
+def:dimension-of-a-module:
+  - decl: [Module.supportDim, Module.supportDim_eq_ringKrullDim_quotient_annihilator]
+    match: definition
+    note: >-
+      Mathlib defines the dimension of a module as the Krull dimension of its support. By the second
+      declaration this is the dimension of A/Ann(M) if M is finitely generated. For other modules the two
+      numbers can be different.
+    checked: 2026-12-29
+
+prop:dimension-of-modules:
+  - decl: [Module.supportDim_eq_ringKrullDim_quotient_annihilator, Module.supportDim_le_of_injective,
+      Module.supportDim_le_of_surjective, Module.support_of_exact]
+    match: partial
+    note: >-
+      The first sentence of part (1), the inequalities dim M' ≤ dim M and dim M'' ≤ dim M of part (2), and the
+      fact that the support of M is the union of the supports of M' and M'' for an exact sequence.
+    checked: 2026-12-29
+  - decl: [Order.krullDim_union_of_isUpperSet, Module.ringKrullDim_quotient_le_supportDim_of_mem_support]
+    source: tauceti
+    match: partial
+    note: >-
+      The dimension of the union of two upper sets of an ordered set is the larger one of their dimensions.
+      With the last declaration of the first item this is the formula for exact sequences in part (2). The second
+      declaration is dim A/𝔭 ≤ dim M for 𝔭 in the support of M, one half of the second sentence of part (1).
+    checked: 2026-12-29
+
+def:hilbert-function:
+  - decl: [TauCeti.GradedModule.length_piece_ne_top, TauCeti.GradedModule.gradedPiecesFinite]
+    source: tauceti
+    match: related
+    note: >-
+      There is no separate definition of the Hilbert function. These declarations are the claims after it: the
+      components of a finitely generated graded module over a graded algebra of finite type are finitely generated
+      over the component of degree 0, they are zero in small degrees, and over an Artinian ring they have
+      finite length.
+    checked: 2026-12-29
+
+prop:hilbert-functions-and-exact-sequences:
+  - decl: [TauCeti.GradedModule.length_piece_eq_add_of_exact,
+      TauCeti.InternalGrading.length_ker_piece_add_length_piece_add]
+    source: tauceti
+    match: partial
+    note: >-
+      The statements for the lengths of the components in each degree, without the series. The first declaration
+      is part (1) for a short exact sequence. The second one, for the multiplication by x as a homomorphism of
+      degree d from M to M, is ℓ(K_n) + ℓ(M_(n+d)) = ℓ(M_n) + ℓ((M/xM)_(n+d)), which is the formula of part (3).
+      Longer exact sequences, and part (2), were not found as declarations on series.
+    checked: 2026-12-29
+  - decl: [TauCeti.GradedAlgebra.mk_finrank_quotientPiece_span_singleton,
+      TauCeti.GradedAlgebra.finrank_quotientPiece_span_singleton_add]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of part (3) for M = S, as an identity of series, for a graded algebra over a field all of
+      whose components have finite dimension.
+    checked: 2026-12-29
+
+thm:hilbert-serre:
+  - decl: [TauCeti.GradedModule.hilbertSerre, TauCeti.GradedModule.hilbertSerre_of_adjoin_eq_top,
+      TauCeti.GradedModule.exists_hilbertSeries_mul_one_sub_X_pow]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which the generators of the algebra have degree 1, so that the denominator is
+      (1 − t)^r. The third declaration has no hypothesis on the ring of coefficients, with the
+      convention that components of infinite length count as 0.
+    checked: 2026-12-29
+
+lem:graded-prime-filtration:
+  - decl: IsNoetherianRing.exists_relSeries_isQuotientEquivQuotientPrime
+    match: related
+    note: >-
+      The corresponding filtration for finitely generated modules over a Noetherian ring, without a
+      grading.
+    checked: 2026-12-29
+
+thm:hilbert-polynomial:
+  - decl: [TauCeti.GradedModule.hilbertSerre, TauCeti.GradedModule.hilbertSerre_field,
+      TauCeti.GradedModule.exists_int_eval_of_eventually_eval_length]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence of the polynomial, for modules over a polynomial ring in e variables, with a degree
+      smaller than e, and the fact that it has integral values at all integers. The degree and the
+      leading coefficient in terms of the dimension of the module were not found.
+    checked: 2026-12-29
+  - decl: [Polynomial.existsUnique_hilbertPoly, Polynomial.natDegree_hilbertPoly_of_ne_zero,
+      Polynomial.coeff_mul_invOneSubPow_eq_hilbertPoly_eval]
+    match: related
+    note: >-
+      The step from the series to the polynomial: the coefficients of p/(1 − t)^d are the values of a
+      unique polynomial for all n greater than the degree of p, and the degree of this polynomial is
+      d − 1 minus the multiplicity of the root 1 of p, unless the polynomial is zero.
+    checked: 2026-12-29
+  - decl: [Polynomial.exists_int_eval_hilbertPoly_map_intCast, Polynomial.exists_map_eq_factorial_nsmul_hilbertPoly]
+    source: tauceti
+    match: related
+    note: >-
+      If p has integral coefficients, then the polynomial that belongs to p/(1 − t)^d has integral values at the
+      integers, and its product with a factorial has integral coefficients.
+    checked: 2026-12-29
+
+prop:properties-of-the-degree:
+  - decl: TauCeti.GradedModule.eq_add_of_exact_of_eventually_eval_length
+    source: tauceti
+    match: partial
+    note: >-
+      The formula P_M = P_M' + P_M'' of part (1): if polynomials give the lengths of the components of the three
+      modules of a short exact sequence in all large degrees, then the second one is the sum of the other two. The
+      claims on the degree e(M) were not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+prop:hilbert-series-of-complete-intersections:
+  - decl: MvPolynomial.ringKrullDim_of_isNoetherianRing_of_finite
+    match: partial
+    note: >-
+      The dimension in part (1): the polynomial ring in r variables over a Noetherian ring S_0 has dimension
+      dim S_0 + r, and an Artinian ring S_0 ≠ 0 has dimension 0.
+    checked: 2026-12-29
+  - decl: [TauCeti.GradedAlgebra.mk_finrank_mul_prod_one_sub_X_pow,
+      TauCeti.finrank_homogeneousSubmodule_eq_multichoose,
+      TauCeti.GradedAlgebra.mk_finrank_quotientPiece_of_isWeaklyRegular]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the series of part (1), and the second one the values of the Hilbert function in
+      part (2) for n ≥ 0, for the ranks of the components over the ring of coefficients in place of the lengths;
+      the rank is the number of multisets of n elements in a set of r elements. The third one gives the product
+      of the factors 1 − tᵃ of part (3), one for each degree a, for a weakly regular sequence of homogeneous
+      elements in a graded algebra over a field with components of finite dimension. The dimension and the
+      degree in part (3) were not found.
+    checked: 2026-12-29
+
+ex:veronese-and-segre-rings:
+  - decl: [TauCeti.finrank_map_weightedHomogeneousSubmodule_toricIdeal,
+      TauCeti.exists_mk_finrank_gradeBy_eq_mul_invOneSubPow, TauCeti.exists_card_closure_eq_hilbertPoly_eval]
+    source: tauceti
+    match: related
+    note: >-
+      The algebra of a commutative monoid that is generated by finitely many elements of degree one: its
+      Hilbert function counts the elements of degree n, its Hilbert series is p/(1 − t)^r with a polynomial p, and
+      there is a Hilbert polynomial. The rings of this example are such algebras. Their Hilbert functions and
+      degrees are not computed there.
+    checked: 2026-12-29
+
+prop:degree-and-rank:
+  - decl: TauCeti.exists_linear_normalization_of_finite
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1): let A ≠ 0 be a finite algebra over the image of a polynomial ring over an infinite field, with
+      the images x_1, …, x_n of the variables. Then there are d = dim A linear combinations of the x_i with
+      coefficients in the field that are algebraically independent and over which A is a finitely generated
+      module. No grading is needed. The rank and the degree in part (2) were not found.
+    checked: 2026-12-29
+
+prop:hilbert-function-and-initial-ideal:
+  - decl: [MonomialOrder.finrank_map_weightedHomogeneousSubmodule_span_leadingTerm,
+      MonomialOrder.finrank_map_weightedHomogeneousSubmodule,
+      MonomialOrder.IsGroebnerBasis.basisMapWeightedHomogeneousSubmodule]
+    source: tauceti
+    match: partial
+    note: >-
+      The statement for monomial orders that are well-orderings, and for arbitrary weights of the
+      variables. On this page a monomial order need not be a well-ordering. The third declaration is
+      the basis of monomials.
+    checked: 2026-12-29
+
+ex:hilbert-functions-that-are-not-polynomials:
+  - decl: TauCeti.GradedAlgebra.mk_finrank_mul_prod_one_sub_X_pow
+    source: tauceti
+    match: related
+    note: >-
+      The Hilbert series of a polynomial ring whose variables have arbitrary positive degrees. With the degrees 1 and
+      2 this is the series of part (1).
+    checked: 2026-12-29
+
+lem:quotients-of-finite-length:
+  - decl: Module.support_quotient
+    match: partial
+    note: >-
+      The support of M/IM consists of the prime ideals in the support of M that contain I. With the next item this
+      is the equivalence of (1) and (4).
+    checked: 2026-12-29
+  - decl: [Module.isFiniteLength_iff_supportDim_le_zero,
+      Ideal.isFiniteLength_quotient_smul_top_of_isMaximal_radical]
+    source: tauceti
+    match: partial
+    note: >-
+      A finitely generated module over a Noetherian ring has finite length if and only if its support has
+      dimension at most 0. By the second declaration M/IM has finite length if the radical of I is a maximal ideal,
+      which is a part of the step from (3) to (1). The other steps were not found in this form.
+    checked: 2026-12-29
+
+def:hilbert-samuel-function:
+  - decl: [Ideal.hilbertSamuelSeries, Ideal.coeff_hilbertSamuelSeries]
+    source: tauceti
+    match: definition
+    note: >-
+      The power series whose coefficient at n is the length of M/I^(n+1)M, for an ideal I of any
+      commutative ring. Infinite lengths count as 0.
+    checked: 2026-12-29
+  - decl: [Ideal.localQuotientHilbertSamuel, Ideal.localQuotientHilbertSamuel_bot,
+      Ideal.localQuotientHilbertSamuel_ne_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of the maximal ideal and of a quotient ring A/I in place of M, as a function with values
+      in ℕ ∪ {∞}. The third declaration says that the values are finite over a Noetherian local ring.
+    checked: 2026-12-29
+
+thm:hilbert-samuel-polynomial:
+  - decl: [Ideal.hilbertSamuelSeries_mul_one_sub_X,
+      Ideal.eventually_eval_hilbertPoly_eq_of_adicGradedLengthSeries,
+      Ideal.eventually_eval_eq_length_iff_eq_hilbertPoly]
+    source: tauceti
+    match: related
+    note: >-
+      The step from the graded module to the function: if the series of the lengths of the modules
+      I^n M/I^(n+1) M is q/(1 − t)^e with a polynomial q, then the length of M/I^(n+1)M is given by a
+      unique polynomial for all large n. The degree and the leading coefficient in terms of the
+      dimension, and the independence of the ideal, were not found.
+    checked: 2026-12-29
+
+thm:dimension-theorem:
+  - decl: [TauCeti.exists_isSecant_supportDim_eq_zero, TauCeti.IsSecant.supportDim_add_length_eq,
+      Module.supportDim_le_supportDim_quotient_add_length, Module.isFiniteLength_iff_supportDim_le_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The equality of the numbers (1) and (3). By the first two declarations there are dim M elements of 𝔪 such
+      that the quotient of M by them has dimension 0. By the third one, dim M ≤ dim M/(x_1, …, x_s)M + s, so fewer
+      elements are not enough. By the last one, dimension at most 0 means finite length. The equality
+      with the degree of the Hilbert–Samuel polynomial, and the dimension of the associated graded ring, were
+      not found.
+    checked: 2026-12-29
+  - decl: [TauCeti.exists_isSystemOfParameters,
+      TauCeti.IsSystemOfParameters.of_length_le_of_radical_ofList_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The same equality for M = A, with the condition that the radical of the ideal is the maximal ideal in place of
+      finite length.
+    checked: 2026-12-29
+
+def:system-of-parameters:
+  - decl: TauCeti.IsSystemOfParameters
+    source: tauceti
+    match: partial
+    note: >-
+      The case M = A: a list of elements whose length is the dimension and which generate an ideal with
+      the radical 𝔪. This is equivalent to finite length over a Noetherian local ring.
+    checked: 2026-12-29
+  - decl: [TauCeti.IsSecant, TauCeti.isSecant_iff_supportDim_add_length_eq, TauCeti.IsSecant.exists_append]
+    source: tauceti
+    match: partial
+    note: >-
+      For finitely generated modules M ≠ 0, in other words. A list in 𝔪 is secant for M if each of its elements
+      lowers the dimension of the quotient, equivalently if dim M/(x_1, …, x_r)M + r = dim M. By the third
+      declaration every secant list can be extended to one whose quotient has dimension 0. So the secant
+      lists are the parts of systems of parameters, and those with a quotient of dimension 0 are the systems of
+      parameters.
+    checked: 2026-12-29
+
+prop:quotients-by-elements-of-the-maximal-ideal:
+  - decl: [Module.supportDim_le_supportDim_quotSMulTop_succ,
+      Module.supportDim_quotSMulTop_succ_eq_of_notMem_minimalPrimes_of_mem_maximalIdeal,
+      Module.supportDim_quotSMulTop_succ_eq_supportDim,
+      Module.supportDim_add_length_eq_supportDim_of_isRegular]
+    match: partial
+    note: >-
+      The inequality of part (1) for one element; the equality in part (2) under the stronger hypothesis
+      that x is in no minimal prime ideal over Ann(M), and for an injective multiplication by x; and the
+      equality dim M/(x_1, …, x_r)M + r = dim M for regular sequences.
+    checked: 2026-12-29
+  - decl: [Module.supportDim_le_supportDim_quotient_add_length, TauCeti.isSecant_iff_supportDim_add_length_eq,
+      TauCeti.IsSecant.exists_append, RingTheory.Sequence.IsRegular.isSecant,
+      TauCeti.IsSecant.length_le_supportDim]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (3). The first declaration is the inequality for r elements. By the second one equality holds
+      if and only if the list is secant, that is, if each element lowers the dimension. By the third one these are
+      the parts of systems of parameters. By the last two a regular sequence is secant, and a secant list has at
+      most dim M elements.
+    checked: 2026-12-29
+  - decl: TauCeti.IsSystemOfParameters.quotient
+    source: tauceti
+    match: related
+    note: >-
+      For M = A: if x, x_2, …, x_d is a system of parameters of A, then the classes of x_2, …, x_d are a
+      system of parameters of A/xA.
+    checked: 2026-12-29
+
+cor:heights-and-numbers-of-generators:
+  - decl: [ringKrullDim_le_spanFinrank_maximalIdeal,
+      IsLocalRing.spanFinrank_maximalIdeal_eq_finrank_cotangentSpace,
+      Ideal.exists_finset_card_eq_height_of_isNoetherianRing,
+      Ideal.height_le_height_add_encard_of_subset, Ideal.height_le_card_of_mem_minimalPrimes_span_finset]
+    match: partial
+    note: >-
+      The first two declarations are part (1). The third
+      one is the first sentence of part (2). The heights in the second sentence follow from the last two: the
+      height of 𝔭 is at most the height of 𝔭/(a_1, …, a_i) plus i, and this ideal is minimal over the classes of
+      the other r − i elements.
+    checked: 2026-12-29
+
+def:regular-local-ring:
+  - decl: [IsRegularLocalRing, IsRegularLocalRing.iff_finrank_cotangentSpace]
+    match: definition
+    note: >-
+      The class of the Noetherian local rings whose dimension is the least number of generators of the maximal
+      ideal 𝔪. The second declaration is the condition of the page, that this dimension is the one of the vector
+      space 𝔪/𝔪² over the residue field.
+    checked: 2026-12-29
+
+thm:dimension-of-the-closed-fibre:
+  - decl: [Ideal.height_le_height_add_of_liesOver, Ideal.height_eq_height_add_of_liesOver_of_hasGoingDown,
+      Algebra.HasGoingDown.of_flat, IsLocalRing.maximalIdeal_height_eq_ringKrullDim]
+    match: general
+    note: >-
+      The first two declarations are part (3), where the dimension of the local ring of the fibre is given as the
+      height of the image of 𝔓 in R'/𝔭R', and flatness is replaced by the going-down property, which follows from it
+      by the third one. Parts (1) and (2) are the case of the maximal ideals, whose heights are the dimensions of
+      the local rings by the last declaration.
+    checked: 2026-12-29
+
+lem:noetherian-power-series-rings:
+  - decl: MvPowerSeries.isNoetherianRing
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-29
+  - decl: Ideal.isNoetherianRing_adicCompletion
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2). The proof uses a criterion for complete rings in place of a quotient of a ring of power
+      series. The two items together give the whole lemma.
+    checked: 2026-12-29
+
+cor:dimension-of-polynomial-and-power-series-rings:
+  - decl: MvPolynomial.ringKrullDim_of_isNoetherianRing_of_finite
+    match: partial
+    note: >-
+      The dimension of the polynomial ring.
+    checked: 2026-12-29
+  - decl: TauCeti.MvPowerSeries.ringKrullDim_of_isNoetherianRing_of_finite
+    source: tauceti
+    match: partial
+    note: >-
+      The dimension of the ring of formal power series. The two items together give the whole corollary.
+    checked: 2026-12-29
+
+prop:dimension-of-the-completion:
+  - decl: [Ideal.isNoetherianRing_adicCompletion, TauCeti.AdicCompletion.isLocalRing_of_le,
+      TauCeti.AdicCompletion.maximalIdeal_eq_map_of_le, TauCeti.AdicCompletion.ringKrullDim_eq,
+      Ideal.localQuotientHilbertSamuel_map_algebraMap_adicCompletion]
+    source: tauceti
+    match: partial
+    note: >-
+      All claims except the one on systems of parameters, which was not found. The first four hold for the
+      completion along any ideal of A in the maximal ideal. The last one compares the quotients of A by any ideal
+      I with those of the completion; with I = 0 it says that A and its completion have the same Hilbert–Samuel
+      function.
+    checked: 2026-12-29
+
+prop:multiplicity-of-hypersurfaces:
+  - decl: RingTheory.Sequence.IsWeaklyRegular.associatedGradedEquiv
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence of part (1): if a regular sequence of r elements generates the ideal I of a ring B, then
+      the associated graded ring of I is the polynomial ring in r variables over B/I, and the variables correspond
+      to the classes of the sequence. Here the sequence is X_1, …, X_r.
+    checked: 2026-12-29
+  - decl: [MvPowerSeries.localQuotientHilbertSamuel_bot_eq_choose,
+      TauCeti.MvPowerSeries.ringKrullDim_of_isNoetherianRing_of_finite, MvPolynomial.height_eq_natCard_of_isMaximal]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the length in part (1), for the ring of formal power series, and the dimension of B: for the
+      power series, and for the localisation of the polynomial ring as the height of the maximal ideal. The
+      multiplicity e(B) and part (2) were not found.
+    checked: 2026-12-29
+  - decl: Ideal.localQuotientHilbertSamuel_map_algebraMap_atPrime_pointToPoint
+    source: tauceti
+    match: related
+    note: >-
+      The Hilbert–Samuel function of a quotient of the local ring of affine space at a rational point as
+      the dimension of a quotient of the polynomial ring. The formula of part (2) was not found.
+    checked: 2026-12-29

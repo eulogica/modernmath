@@ -1,0 +1,57 @@
+# Formalisations of statements of the area Numerical analysis (65-XX)
+# (see formal/README.md).
+
+# 01-bezier-curves
+def:bezier-curve:
+  - decl: [bernsteinApproximation, bernsteinApproximation.apply]
+    match: partial
+    note: >-
+      For a continuous map f from [0, 1] to a real topological vector space, bernsteinApproximation
+      n f is the Bézier curve of degree n with the control points f(i/n), by the second declaration.
+      Every sequence of control points is of this form. The control polygon is not defined there.
+    checked: 2026-12-29
+
+prop:bernstein-basis-identities:
+  - decl: bernsteinPolynomial.flip
+    match: partial
+    note: >-
+      The identity (1), for polynomials over a commutative ring. The identities (2) and (3) are
+      not part of the declaration.
+    checked: 2026-12-29
+
+thm:bernstein-basis:
+  - decl: bernsteinPolynomial.linearIndependent
+    match: partial
+    note: >-
+      The linear independence, over the rational numbers. The two formulas for the change of the
+      basis are not part of the declaration.
+    checked: 2026-12-29
+
+prop:bezier-curve-geometry:
+  - decl: [bernsteinApproximation.apply_zero, bernsteinApproximation.apply_one, bernstein_nonneg, bernstein.probability]
+    match: partial
+    note: >-
+      The first two declarations are (1), for the Bézier curve with the control points f(i/n),
+      where f is a continuous map from [0, 1] to a real topological vector space, and n ≥ 1 for the
+      second one. The other two say that the Bernstein polynomials are at least 0 on [0, 1] and
+      have the sum 1. This is what the proofs of (2) and (3) use. The convex hull, affine maps,
+      and (4) are not among the declarations.
+    checked: 2026-12-29
+
+thm:bezier-curve-derivatives:
+  - decl: [bernsteinPolynomial.derivative_succ, bernsteinPolynomial.derivative_zero]
+    match: partial
+    note: >-
+      The first derivatives of the Bernstein polynomials, over a commutative ring. The formula of
+      the theorem for r = 1 follows from them. The curves and the higher derivatives are not among
+      the declarations.
+    checked: 2026-12-29
+
+lem:descartes-rule-of-signs:
+  - decl: Polynomial.roots_countP_pos_le_signVariations
+    match: general
+    note: >-
+      For a polynomial over a linearly ordered commutative ring. The roots are counted with their
+      multiplicities, and the sign changes are those of the list of the coefficients without the
+      zeros. The list begins with the leading coefficient, which does not change their number.
+    checked: 2026-12-29
