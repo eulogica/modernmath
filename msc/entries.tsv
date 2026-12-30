@@ -399,6 +399,22 @@ stem	primary	secondary	note
 18-category-theory/125-projective-objects	18G05	18E10	projective and injective objects, lifting properties, internally projective objects
 18-category-theory/126-left-derived-functors	18G10	18G05 18E10	projective resolutions, the horseshoe lemma, left derived functors
 18-category-theory/127-homological-dimension	18G20	18G15 16E10	projective, injective, and global dimension; hereditary categories
+18-category-theory/128-operations-on-localisations	18E35	18A40	localisation in steps, of products, and by adjoint functors
+18-category-theory/129-local-objects-and-bousfield-localisation	18E35	18A40 18N55	local objects, reflective subcategories, localisation functors
+18-category-theory/130-localisation-of-monoidal-categories	18M05	18E35 18M15	tensor products on localisations
+18-category-theory/131-the-centre-of-a-category	18E05	18E35 18G80	endomorphisms of the identity functor and linear structures
+18-category-theory/132-exact-squares	18A40	18A25 18G10	exact squares and their relation to Kan extensions
+18-category-theory/133-derived-functors-as-kan-extensions	18E35	18G10 18A40	total derived functors, their composites, and adjunctions between them
+18-category-theory/134-derivability-structures	18E35	18N40 18G10	resolutions and derived functors, model categories
+18-category-theory/135-functors-that-commute-with-shifts	18G80	18E35	commutation with shifts, morphisms of degree $n$, signs
+18-category-theory/136-triangulated-functors	18G80		triangulated functors, their adjoints, and the opposite category
+18-category-theory/137-homological-functors	18G80	18E10	homological functors and long exact sequences
+18-category-theory/138-triangulated-subcategories-and-generators	18G80		triangulated and thick subcategories, generators
+18-category-theory/139-verdier-quotients	18G80	18E35	quotients of triangulated categories
+18-category-theory/140-orthogonal-subcategories	18G80	18E35 18A40	orthogonals and Bousfield localisation of triangulated categories
+18-category-theory/141-t-structures	18G80	18E40	truncations, orthogonality, t-structures of torsion theories
+18-category-theory/142-heart-of-a-t-structure	18G80	18E10	admissible arrows, hearts, cohomology with values in the heart
+18-category-theory/143-t-exact-functors-and-spectral-objects	18G80	18G40	t-exact functors, induced t-structures, spectral objects
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
 18-category-theory/84-monoidal-adjunctions	18M05	18A40	oplax monoidal functors, doctrinal adjunction, transport of monoidal structures
 18-category-theory/79-braided-monoidal-categories	18M15	18M05	braidings, symmetric monoidal categories, braided functors

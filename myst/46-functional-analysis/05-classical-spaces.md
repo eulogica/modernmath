@@ -51,8 +51,8 @@ measure on $\mathbb{N}$ gives the spaces $\ell^p$.
 :::
 
 :::{prf:proof}
-The three items are [](#thm-hoelder-inequality-integrals), [](#thm-minkowski-inequality-integrals), and
-[](#thm-completeness-lebesgue-spaces) for exponents that are at least $1$.
+The three items are {prf:ref}`thm-hoelder-inequality-integrals`, {prf:ref}`thm-minkowski-inequality-integrals`, and
+{prf:ref}`thm-completeness-lebesgue-spaces` for exponents that are at least $1$.
 :::
 
 :::{prf:example} Spaces of continuous functions
