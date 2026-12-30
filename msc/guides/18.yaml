@@ -62,7 +62,7 @@
       colimits of its objects. The [join](18-category-theory/76-joins-of-categories) of two
       categories describes cones and slice categories by functors. The functors from a finite
       category to vector spaces are the modules over its
-      [category algebra](18-category-theory/128-category-algebras).
+      [category algebra](18-category-theory/144-category-algebras).
   start:
     - heading: The basic notions
       entries:

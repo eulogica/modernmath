@@ -337,7 +337,7 @@ stem	primary	secondary	note
 18-category-theory/59-sifted-categories	18A30	18A35 18C35	sifted colimits, reflexive coequalisers, commutation with finite products
 18-category-theory/60-flat-functors	18A35	18A25 18A40	flat set-valued functors, representably flat functors, left Kan extensions that preserve finite limits
 18-category-theory/61-ind-objects	18A35	18A25 18A30	completion of a category under filtered colimits; ind-objects as presheaves
-18-category-theory/128-category-algebras	18A25	16E10 16G20 18G20 20C05	
+18-category-theory/144-category-algebras	18A25	16E10 16G20 18G20 20C05	
 18-category-theory/38-subgroupoids-and-cores	18B40	20L05	vertex groups, normal subgroupoids, kernels and quotients, core of a category
 18-category-theory/39-free-groupoids	18B40	20L05	free groupoid on a quiver and on a category, reduced paths
 18-category-theory/40-distributive-categories	18B50	18D15	strict initial objects, disjoint coproducts, distributive categories
