@@ -414,7 +414,7 @@ differentiable maps.
 
 The text follows Mathlib and Fremlin (Sections 262 and 263 of {cite}`Fremlin2003`). Cohn proves the formula for diffeomorphisms of class $C^1$
 (Theorem 6.1.7 of {cite}`Cohn2013`). The formula in {prf:ref}`thm-measure-of-differentiable-images` has a generalisation to Lipschitz maps
-$\mathbb{R}^n\to\mathbb{R}^m$ with $n\leq m$, the area formula, in which Hausdorff measure replaces Lebesgue measure on the image, and in
+$\mathbb{R}^n\to\mathbb{R}^m$ with $n\leq m$, the area formula ({prf:ref}`thm-area-formula`), in which Hausdorff measure replaces Lebesgue measure on the image, and in
 which points of the image are counted with their number of preimages (Theorem 3.8 of {cite}`EvansGariepy2015`).
 
 % formalisation-note
