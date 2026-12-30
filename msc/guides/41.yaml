@@ -1,10 +1,10 @@
 # The reading guides of the area 41-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 41-XX:
   title: Approximations and expansions
-  topics: approximation by polynomials and quadrature
+  topics: approximation by polynomials, splines, and quadrature
   description: >-
-    Approximation theory in ModernMath: approximation by polynomials and Weierstrass's
-    theorem, approximate identities, and the trapezoidal rule.
+    Approximation theory in ModernMath: approximation by polynomials, interpolation, splines,
+    approximate identities, and the trapezoidal rule.
   about:
     - >-
       Approximation theory asks how closely a function can be approximated by simpler
@@ -15,12 +15,16 @@
       concentrate near a point. The
       [trapezoidal rule](41-approximations-and-expansions/03-trapezoidal-rule) approximates an
       integral by a finite sum.
+    - >-
+      [Divided differences](41-approximations-and-expansions/04-divided-differences) describe the
+      polynomials with given values and derivatives. [Splines](41-approximations-and-expansions/05-b-splines)
+      consist of polynomial pieces that fit together smoothly.
 41Axx:
   title: Approximations and expansions
-  topics: polynomials, peak functions, and the trapezoidal rule
+  topics: polynomials, interpolation, splines, and peak functions
   description: >-
-    Approximations and expansions: approximation by polynomials, peak functions and
-    approximate identities, and the trapezoidal rule.
+    Approximations and expansions: polynomials, divided differences, splines, peak functions
+    and approximate identities, and the trapezoidal rule.
   about:
     - >-
       How closely can a continuous function on a compact interval be approximated by
@@ -34,6 +38,38 @@
       interval into parts of the same length and replaces the function by a linear function on
       each part.
     - >-
-      This sub-area, the only one of its area, is also for interpolation, splines, rational
-      and Padé approximation, inequalities, widths, best approximation, and asymptotic
-      expansions.
+      Many different values and derivatives can be prescribed for a polynomial, and the
+      coefficients of the solution are
+      [divided differences](41-approximations-and-expansions/04-divided-differences). Polynomials
+      of high degree may oscillate strongly between the given points. Therefore one often uses
+      [splines](41-approximations-and-expansions/05-b-splines), functions that consist of
+      polynomials of low degree, for
+      [interpolation](41-approximations-and-expansions/06-spline-interpolation).
+    - >-
+      This sub-area, the only one of its area, is also for rational and Padé approximation,
+      inequalities, widths, and asymptotic expansions.
+  start:
+    - heading: Polynomials
+      entries:
+        - entry: 41-approximations-and-expansions/01-approximation-by-polynomials
+          text: Approximation by polynomials
+          about: Uniform and best approximation of continuous functions.
+        - entry: 41-approximations-and-expansions/04-divided-differences
+          text: Divided differences
+          about: Polynomials with given values and derivatives.
+    - heading: Splines
+      entries:
+        - entry: 41-approximations-and-expansions/05-b-splines
+          text: B-splines
+          about: A basis of functions with small supports.
+        - entry: 41-approximations-and-expansions/06-spline-interpolation
+          text: Interpolation by splines
+          about: Existence, minimal property, error, and convergence.
+    - heading: Integrals
+      entries:
+        - entry: 41-approximations-and-expansions/02-peak-functions
+          text: Peak functions
+          about: Integrals that concentrate near a point.
+        - entry: 41-approximations-and-expansions/03-trapezoidal-rule
+          text: The trapezoidal rule
+          about: Numerical integration with an estimate of the error.

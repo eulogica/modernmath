@@ -1,5 +1,5 @@
 ---
-description: "Commutative algebra: prime ideals, rings of fractions, primary decomposition, integral extensions, torsion and rank of modules, local cohomology, Noetherian rings, Dedekind domains, modules over principal ideal domains, and Hilbert's Nullstellensatz."
+description: "Commutative algebra: prime ideals, rings of fractions, primary decomposition, integral extensions, dimension theory, torsion and rank of modules, local cohomology, Noetherian rings, Dedekind domains, modules over principal ideal domains, and Hilbert's Nullstellensatz."
 ---
 
 (sec-about-commutative-algebra)=
@@ -15,14 +15,17 @@ in it. Permanent tags assigned in this area begin with N.
   maximal ideals, the radical of an ideal, the Chinese remainder theorem, local rings,
   localisation, associated prime ideals, primary decomposition, and graded rings.
 * [13Bxx Commutative ring extensions and related topics](https://modernmath.com/msc/13Bxx/):
-  integral elements, integrally closed domains, the prime ideals of integral extensions,
-  the localisation of modules, and the adic completion of rings and modules.
+  integral elements, the prime ideals of integral extensions, normal domains and the
+  finiteness of the integral closure, the localisation of modules, and the adic completion
+  of rings and modules.
 * [13Cxx Theory of modules and ideals in commutative rings](https://modernmath.com/msc/13Cxx/):
-  the Krull dimension of a ring and the height of its prime ideals, faithfully flat
+  the Krull dimension of a ring and the height of its prime ideals, the dimension of
+  finitely generated algebras and of Noetherian local rings, faithfully flat
   modules, the torsion and the rank of modules over integral domains, and locally free
   modules with the Picard group.
 * [13Dxx Homological methods in commutative ring theory](https://modernmath.com/msc/13Dxx/):
-  local cohomology with its relation to regular sequences.
+  Hilbert functions and Hilbert polynomials of graded modules, and local cohomology with
+  its relation to regular sequences.
 * [13Exx Chain conditions, finiteness conditions in commutative ring theory](https://modernmath.com/msc/13Exx/):
   Noetherian rings and their minimal prime ideals, commutative Artinian rings, Krull's
   intersection theorem, and modules of finite length.
@@ -83,7 +86,8 @@ Noetherian rings with zero divisors {cite:p}`Chevalley1944`. The histories of th
 details.
 
 The pages follow the books of Atiyah and Macdonald {cite:p}`AtiyahMacdonald1969`, Matsumura
-{cite:p}`Matsumura1986`, Jacobson {cite:p}`Jacobson1989`, and Lang {cite:p}`Lang2002`.
+{cite:p}`Matsumura1986`, Jacobson {cite:p}`Jacobson1989`, and Lang {cite:p}`Lang2002`, and the page on
+Hilbert polynomials also the book of Greuel and Pfister {cite:p}`GreuelPfister2008`.
 
 % formalisation-note
 
