@@ -18,7 +18,8 @@ keep it.
   for each power of a prime number.
 * [12Fxx Field extensions](https://modernmath.com/msc/12Fxx/): algebraic extensions and
   minimal polynomials, splitting fields and algebraic closures, separable and purely
-  inseparable extensions, and the Galois correspondence.
+  inseparable extensions, the Galois correspondence, and transcendence bases with the
+  transcendence degree.
 * [12Gxx Homological methods (field theory)](https://modernmath.com/msc/12Gxx/): Galois
   cohomology and the cohomological dimension of fields.
 * [12Hxx Differential and difference algebra](https://modernmath.com/msc/12Hxx/):
@@ -92,7 +93,9 @@ extensions of an arbitrary field, and he introduced the algebraic closure and th
 finite fields in the form of congruences, and he used a group of permutations of the roots to
 study an equation (pp. 15–17 and 38–42 of {cite}`Galois1897`). A systematic theory of finite fields opens the book of
 Dickson of 1901 {cite:p}`Dickson1901`. The pages on field extensions and on finite fields follow
-the book of Lang {cite:p}`Lang2002` and the Stacks Project {cite:p}`StacksProject`.
+the book of Lang {cite:p}`Lang2002` and the Stacks Project {cite:p}`StacksProject`, and the page
+on transcendence bases follows the books of Jacobson {cite:p}`Jacobson1989` and Hungerford
+{cite:p}`Hungerford1980`.
 
 Absolute values on a field were introduced in general by Kürschák in 1913, with the $p$-adic
 absolute values of the rational numbers among the examples {cite:p}`Kuerschak1913`. A few years
