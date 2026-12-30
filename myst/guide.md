@@ -616,6 +616,14 @@ theorem that a decision rule has the smallest mean risk with respect to a prior 
 if, for every observation, its decision minimises the mean loss with respect to the posterior
 distribution.
 
+[Quantum theory](#sec-about-quantum-theory) treats the mathematics of quantum information for
+finite-dimensional Hilbert spaces: density operators, which describe the states of a system
+and form a ball in the case of a qubit; measurements, with the uncertainty relation and
+Naimark's theorem; the partial trace, reduced states, and purifications; quantum channels,
+with the theorems on their Choi matrices and Kraus operators; and entanglement, with the
+criteria of Peres and of the Horodeckis for separable states, dense coding, and
+teleportation.
+
 [Information and communication theory,
 circuits](#sec-about-information-and-communication-theory) treats prefix-free and uniquely
 decodable codes, with Kraft's inequality and the Kraft–McMillan inequality on the lengths of

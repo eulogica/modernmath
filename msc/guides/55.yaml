@@ -38,10 +38,10 @@
       finite groups of transformations.
 55Nxx:
   title: Homology and cohomology theories in algebraic topology
-  topics: singular homology, the Eilenberg–Steenrod axioms, and bounded cohomology
+  topics: singular homology, the Eilenberg–Steenrod axioms, the Euler characteristic, and cup products
   description: >-
-    Homology theories in ModernMath: singular homology, the Eilenberg–Steenrod axioms, and the
-    bounded cohomology of spaces.
+    Homology theories in ModernMath: singular homology, its axioms, the Euler characteristic,
+    cup products, and the bounded cohomology of spaces.
   about:
     - >-
       The [singular homology](55-algebraic-topology/15-singular-homology) groups of a space
@@ -53,9 +53,15 @@
       is defined like its singular cohomology with real coefficients, but only with the
       bounded cochains.
     - >-
+      The [Euler characteristic](55-algebraic-topology/38-euler-characteristic) of a space is
+      the alternating sum of the ranks of its homology groups. For a finite complex it can be
+      found by counting cells, and it leads to the Lefschetz fixed point theorem. The
+      [cup product](55-algebraic-topology/39-cup-and-cap-products) makes cohomology into a ring,
+      which can distinguish spaces with the same homology groups.
+    - >-
       This sub-area is also for Čech and sheaf cohomology, generalized theories such as
       \(K\)-theory and cobordism, local coefficients, persistent, intersection, and
-      equivariant homology, and products.
+      equivariant homology.
 55Pxx:
   title: Homotopy theory
   topics: homotopy equivalences, H-spaces, and equivariant CW complexes
@@ -171,6 +177,9 @@
       is given by the finite sets of vertices that span its simplices. If the vertices are
       ordered, it defines a simplicial set, and this simplicial set is
       [nonsingular](55-algebraic-topology/35-nonsingular-simplicial-sets-and-subdivision). The
+      [simplicial homology](55-algebraic-topology/37-simplicial-homology) of a complex is
+      computed from its simplices by matrices and agrees with the singular homology of its
+      realisation. The
       geometric realisation is compatible with products if these are formed in a
       [Cartesian closed category of spaces](55-algebraic-topology/33-cartesian-closed-categories-of-spaces),
       such as the category of compactly generated spaces.
@@ -195,6 +204,9 @@
         - entry: 55-algebraic-topology/34-abstract-simplicial-complexes
           text: Abstract simplicial complexes
           about: Vertices and simplices, the realisation, and barycentric subdivision.
+        - entry: 55-algebraic-topology/37-simplicial-homology
+          text: Simplicial homology
+          about: Homology groups of simplicial complexes and their computation.
     - heading: Categories and spaces
       entries:
         - entry: 55-algebraic-topology/21-nerve-of-a-category
