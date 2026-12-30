@@ -143,8 +143,8 @@ Finally, (1) follows from {eq}`eq-divergence-formula-chart` and the uniqueness o
 Let $\Omega$ be a Lipschitz domain. The measure $\sigma$ of {prf:ref}`prop-surface-measure` is the *surface measure* of $\partial\Omega$, and the map $\nu$, which is determined $\sigma$-almost everywhere, is the *outward unit normal* of $\Omega$. We write $L^p(\partial\Omega)$ for the space $L^p$ of the measure $\sigma$.
 :::
 
-If $\Omega$ is bounded, then $\sigma(\partial\Omega)<\infty$. For $\Omega=H$ the surface measure is Lebesgue measure on $\mathbb{R}^{n-1}$, and $\nu=-e_n$. The surface measure is equal to the $(n-1)$-dimensional Hausdorff measure on $\partial\Omega$, if this is normalised so that it agrees with Lebesgue measure on $\mathbb{R}^{n-1}$; this follows from the area
-formula, and it is not used here.
+If $\Omega$ is bounded, then $\sigma(\partial\Omega)<\infty$. For $\Omega=H$ the surface measure is Lebesgue measure on $\mathbb{R}^{n-1}$, and $\nu=-e_n$. The surface measure is equal to the $(n-1)$-dimensional Hausdorff measure on $\partial\Omega$, if this is normalised so that it agrees with Lebesgue measure on $\mathbb{R}^{n-1}$; this follows from the area formula
+({prf:ref}`cor-surface-measure-is-hausdorff-measure`), and it is not used here.
 
 ## The trace theorem
 

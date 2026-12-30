@@ -24,10 +24,10 @@
       with it.
 15Axx:
   title: Basic linear algebra
-  topics: vector spaces, determinants, eigenvalues, and tensor algebra
+  topics: vector spaces, determinants, eigenvalues, singular values, and tensor algebra
   description: >-
-    Basic linear algebra: bases, matrices, determinants, eigenvalues, bilinear and quadratic
-    forms, tensor products, and exterior algebra, and where to start.
+    Basic linear algebra: bases, matrices, determinants, eigenvalues, singular values, bilinear
+    and quadratic forms, tensor products, and exterior algebra.
   about:
     - >-
       A [basis](15-linear-algebra/01-bases-and-dimension) of a vector space is a set of
@@ -45,6 +45,17 @@
       [Gershgorin's circle theorem](15-linear-algebra/24-gershgorin-circle-theorem) the
       eigenvalues of a matrix lie in discs that are read off its entries.
     - >-
+      The eigenvalues of a Hermitian matrix are real, and
+      [inequalities](15-linear-algebra/34-eigenvalue-inequalities) say how much they change if
+      the matrix changes. Every real or complex matrix, square or not, has a
+      [singular value decomposition](15-linear-algebra/36-singular-value-decomposition), which
+      gives its norms and its best approximations of small rank. The
+      [Moore–Penrose inverse](15-linear-algebra/37-moore-penrose-inverse) solves systems of
+      linear equations as well as possible if there is no solution. The powers of a square
+      matrix stay [bounded](15-linear-algebra/33-power-bounded-matrices) if and only if all
+      eigenvalues have absolute value at most 1 and those of absolute value 1 have no Jordan
+      block of size greater than 1.
+    - >-
       A [bilinear form](15-linear-algebra/05-bilinear-forms) is a scalar-valued function of
       two vectors that is linear in each of them. A
       [sesquilinear form](15-linear-algebra/30-sesquilinear-forms), such as the inner product
@@ -58,11 +69,6 @@
       [pin and spin groups](15-linear-algebra/32-pin-and-spin-groups) consist of invertible
       elements of a Clifford algebra, and they act on the underlying space by isometries of
       the quadratic form.
-    - >-
-      If a finite system of [linear inequalities](15-linear-algebra/39-linear-inequalities-and-minimax)
-      has no solution, then nonnegative multiples of its inequalities add up to a
-      contradiction. The minimax theorem, on functions of two variables that are concave in
-      the first and convex in the second, follows from a theorem of this kind.
   start:
     - heading: Vector spaces and matrices
       entries:
@@ -89,6 +95,9 @@
         - entry: 15-linear-algebra/04-diagonalisation
           text: Diagonalisation
           about: Bases of eigenvectors, and the Jordan–Chevalley decomposition.
+        - entry: 15-linear-algebra/36-singular-value-decomposition
+          text: Singular value decomposition
+          about: Every matrix is diagonal in suitable orthonormal bases.
         - entry: 15-linear-algebra/05-bilinear-forms
           text: Bilinear forms
           about: Functions that are linear in each of two vectors.
@@ -108,10 +117,10 @@
           about: The algebra of a quadratic form.
 15Bxx:
   title: Special matrices
-  topics: positive definite, stochastic, and Hadamard matrices
+  topics: positive definite, nonnegative, stochastic, and Hadamard matrices
   description: >-
-    Special matrices: Hermitian and positive definite, permutation, stochastic, circulant,
-    Hadamard, totally unimodular, and totally nonnegative matrices.
+    Special matrices: Hermitian, positive definite, permutation, stochastic, nonnegative,
+    circulant, Hadamard, totally unimodular, and totally nonnegative.
   about:
     - >-
       A square matrix is [positive definite](15-linear-algebra/23-positive-definite-matrices)
@@ -119,6 +128,9 @@
       \(x\neq0\). A [doubly stochastic matrix](15-linear-algebra/26-stochastic-matrices) has
       nonnegative entries whose sum is 1 in every row and every column. By the Birkhoff–von
       Neumann theorem these matrices are the convex combinations of the permutation matrices.
+      The [Perron–Frobenius theorem](15-linear-algebra/35-perron-frobenius-theorem) says that
+      every square matrix with nonnegative entries has an eigenvector with nonnegative entries
+      whose eigenvalue is the spectral radius.
     - >-
       In a [circulant matrix](15-linear-algebra/27-circulant-and-hadamard-matrices) every row
       is the row above it, moved cyclically by one place, and in a Hadamard matrix the entries

@@ -128,8 +128,8 @@ TOPIC = {
     "30Fxx": "math.CV",
     "31Bxx": "math.AP",
     "33Bxx": "math.CA",
-    "34Axx": "math.CA",
-    "35Bxx": "math.AP", "35Jxx": "math.AP",
+    "34Axx": "math.CA", "34Cxx": "math.CA", "34Dxx": "math.CA",
+    "35Bxx": "math.AP", "35Jxx": "math.AP", "35Kxx": "math.AP", "35Pxx": "math.AP",
     "37Axx": "math.DS", "37Bxx": "math.DS", "37Cxx": "math.DS",
     "40Axx": "math.CA",
     "41Axx": "math.CA",
@@ -143,17 +143,19 @@ TOPIC = {
     "47Axx": "math.FA", "47Bxx": "math.FA", "47Dxx": "math.FA",
     "49Jxx": "math.OC",
     "51Axx": "math.MG", "51Mxx": "math.MG", "51Nxx": "math.MG",
-    "52Axx": "math.MG", "52Cxx": "math.MG",
+    "52Axx": "math.MG", "52Bxx": "math.MG", "52Cxx": "math.MG",
     "53Bxx": "math.DG", "53Cxx": "math.DG",
     "54Axx": "math.GN", "54Bxx": "math.GN", "54Cxx": "math.GN", "54Dxx": "math.GN",
     "54Exx": "math.GN", "54Fxx": "math.GN", "54Gxx": "math.GN", "54Hxx": "math.GN",
     "55Mxx": "math.AT", "55Nxx": "math.AT", "55Pxx": "math.AT", "55Qxx": "math.AT", "55Rxx": "math.AT", "55Uxx": "math.AT",
     "57Kxx": "math.GT", "57Mxx": "math.GT", "57Nxx": "math.GT", "57Qxx": "math.GT",
-    "58Axx": "math.DG",
+    "58Axx": "math.DG", "58Cxx": "math.DG",
     "60Axx": "math.PR", "60Bxx": "math.PR", "60Exx": "math.PR",
     "60Fxx": "math.PR", "60Gxx": "math.PR", "60Jxx": "math.PR",
     "62Cxx": "math.ST",
     "68Qxx": "cs.CC",
+    "90Cxx": "math.OC",
+    "81Pxx": "quant-ph",
     "94Axx": "math.IT",
     "94Bxx": "math.IT",
 }
@@ -168,7 +170,8 @@ TOPIC = {
 NAME = {"12Jxx": "TopologicalFieldsAndValuations", "13Exx": "ChainConditionsInCommutativeRings",
         "16Txx": "HopfAlgebrasAndQuantumGroups",
         "30Fxx": "RiemannSurfaceTheory",
-        "46Fxx": "DistributionsAndGeneralizedFunctions"}
+        "46Fxx": "DistributionsAndGeneralizedFunctions",
+        "60Jxx": "MarkovChainsAndMarkovProcesses"}
 
 SUPPLIERS = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 SUPPLIED = ("same", "general", "definition")

@@ -285,9 +285,16 @@ $$
 The left side is a weighted mean of the numbers in the brackets. So at least one of these numbers, for a vertex $i=r(e)$ of $e$, is at least
 $1$. This is condition (2) of the lemma. Hence $H$ is $j$-colourable, a contradiction.
 
-*The multipliers.* We apply {prf:ref}`cor-theorem-of-alternatives`(3) over the field $\mathbb{R}$ to the system, with one variable $z_B$ for
-each $B\in\mathcal{B}_2$, with one inequality $\leq$ for each $i\in V$, and with one inequality $\geq$ for each $e\in E$. None of these
-three sets is empty. Since the system has no solution, there are $\lambda_i'\geq0$ for $i\in V$ and $\mu_e'\geq0$ for $e\in E$ with
+*The multipliers.* We multiply the inequalities $z_B\geq0$ and {eq}`eq-edge-requirements` by $-1$, so that all inequalities of the system
+have the sign $\leq$, and we apply {prf:ref}`thm-solvability-of-linear-inequalities` over the field $\mathbb{R}$. Since the system has no
+solution, there are $\nu_B\geq0$ for $B\in\mathcal{B}_2$, $\lambda_i'\geq0$ for $i\in V$, and $\mu_e'\geq0$ for $e\in E$ with
+
+$$
+q^{|B|-1}\sum_{i\in B}\lambda_i'-\sum_{e\supseteq B}\mu_e'\sum_{i\in B}\alpha_i(e)=\nu_B\quad(B\in\mathcal{B}_2)
+\qquad\text{and}\qquad\sum_{i\in V}\lambda_i'-\sum_{e\in E}\mu_e'<0 .
+$$
+
+Since the numbers $\nu_B$ are not negative, this gives
 
 $$
 \sum_{e\supseteq B}\mu_e'\sum_{i\in B}\alpha_i(e)\leq q^{|B|-1}\sum_{i\in B}\lambda_i'\quad(B\in\mathcal{B}_2)

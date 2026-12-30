@@ -1,231 +1,33 @@
-(sec-linear-inequalities-and-minimax)=
-# Linear inequalities and the minimax theorem
+(sec-minimax)=
+# The minimax theorem
 
-If a finite system of linear inequalities has no solution, then nonnegative multiples of its inequalities add up to a contradictory
-inequality between numbers. For example, the inequalities $x+y\leq1$, $x\geq1$, and $y\geq1$ have no common solution, and the sum of
-$x+y\leq1$, $-x\leq-1$, and $-y\leq-1$ is $0\leq-1$. Such a contradiction certifies that the system has no solution. The theorems of this
-kind, called theorems of alternatives, say that exactly one of two systems has a solution. The minimax theorem, which is derived here from
-such a theorem for concave functions, concerns a function of two variables that one player wants to make large and another player wants to
-make small. If the function is concave in the variable of the first player and convex in that of the second, if it satisfies conditions of
-semicontinuity, and if both variables run through compact convex sets, then it does not matter which of the players has to choose first.
+The minimax theorem concerns a function of two variables that one player wants to make large and another player wants to make small. If the
+function is concave in the variable of the first player and convex in that of the second, if it satisfies conditions of semicontinuity, and
+if both variables run through compact convex sets, then it does not matter which of the players has to choose first. For example, two
+players who write down the number $1$ or $2$, and of whom the first wins if the numbers are equal, can both secure a fair game on average,
+if they choose the numbers at random with equal probabilities.
 
-This page contains, as its main results, Farkas' lemma ({prf:ref}`thm-farkas`); three theorems of alternatives for systems of linear
-inequalities ({prf:ref}`cor-theorem-of-alternatives`); and the minimax theorem, which gives a saddle point for functions on a product of two
-compact convex sets, and in particular for bilinear functions in finite dimension ({prf:ref}`thm-minimax`).
+This page contains, as its main result, the minimax theorem, which gives a saddle point for functions on a product of two compact convex
+sets, and in particular for bilinear functions in finite dimension ({prf:ref}`thm-minimax`). It is derived from a theorem of alternatives
+for concave functions ({prf:ref}`thm-alternatives-concave-functions`), which is related to the theorems of alternatives for systems of
+linear inequalities on [](#sec-linear-inequalities-and-farkas-lemma).
 
-It also contains the description of finitely generated convex cones by inequalities ({prf:ref}`cor-finitely-generated-cones`) and an example
-that shows that Farkas' lemma fails for infinitely many inequalities ({prf:ref}`ex-farkas-infinitely-many-forms`); the theorem that a system
-of linear inequalities over a field $K$ has a solution in $K$ if it has one in a larger ordered field
-({prf:ref}`cor-solutions-in-a-subfield`); Gordan's theorem ({prf:ref}`cor-gordan-theorem`); a theorem of alternatives for concave functions
-({prf:ref}`thm-alternatives-concave-functions`); a minimax theorem in which only one of the two sets is compact
-({prf:ref}`thm-minimax-one-compact-set`); the minimax theorem for matrix games ({prf:ref}`cor-minimax-matrix-games`); and examples that show
-that the hypotheses are needed ({prf:ref}`ex-minimax-hypotheses`).
+It also contains a minimax theorem in which only one of the two sets is compact ({prf:ref}`thm-minimax-one-compact-set`); the minimax
+theorem for matrix games ({prf:ref}`cor-minimax-matrix-games`); and examples that show that the hypotheses are needed
+({prf:ref}`ex-minimax-hypotheses`).
 
-**Conventions.** The letter $K$ stands for an ordered field ({prf:ref}`def-ordered-field`), for example $\mathbb{Q}$ or $\mathbb{R}$. The
-set of matrices with $m$ rows, $n$ columns, and entries in $K$ is $M_{m,n}(K)$, the matrix $A^{\mathsf T}$ is the transpose of $A$, and
-$1_n$ is the unit matrix with $n$ rows. The elements of $K^n$ are columns, and $x_j$ is the coordinate of $x\in K^n$ with the number $j$. So
-$x^{\mathsf T}x'=\sum_jx_jx'_j$ for $x,x'\in K^n$. Inequalities between elements of $K^n$ are meant coordinate by coordinate: $x\leq x'$
-says that $x_j\leq x'_j$ for all $j$, and $x\geq0$ says that all coordinates of $x$ are nonnegative. Results on lower semicontinuous
-functions are used for upper semicontinuous functions as well, by passing to the opposite order on the set of values.
-
-(sec-farkas-lemma)=
-## Farkas' lemma
-
-Let $f_1,\dots,f_n$ be linear forms on a vector space. If $g=\lambda_1f_1+\dots+\lambda_nf_n$ with nonnegative coefficients, then $g$ is
-nonnegative at every point at which all the $f_j$ are nonnegative. Farkas' lemma is the converse. Its second form concerns the nonnegative
-solutions of a system of linear equations.
-
-:::{prf:theorem} Farkas' lemma
-:label: thm-farkas
-
-Let $K$ be an ordered field.
-
-1. Let $V$ be a vector space over $K$, and let $f_1,\dots,f_n$, with $n\geq0$, and $g$ be linear forms on $V$. Then the following are
-   equivalent: $g(v)\geq0$ for every $v\in V$ with $f_1(v)\geq0,\dots,f_n(v)\geq0$; there are $\lambda_1,\dots,\lambda_n\in K$ with
-   $\lambda_j\geq0$ for all $j$ and $g=\lambda_1f_1+\dots+\lambda_nf_n$.
-1. Let $m,n\geq1$, $A\in M_{m,n}(K)$, and $b\in K^m$. Then exactly one of the following holds:
-
-   - (a) there is $x\in K^n$ with $x\geq0$ and $Ax=b$;
-   - (b) there is $y\in K^m$ with $A^{\mathsf T}y\geq0$ and $b^{\mathsf T}y<0$.
-:::
-
-:::{prf:proof}
-(1) If $g=\sum_j\lambda_jf_j$ with $\lambda_j\geq0$, then $g(v)=\sum_j\lambda_jf_j(v)\geq0$ whenever $f_j(v)\geq0$ for all $j$. We prove the
-converse by induction on $n$. Suppose that $g(v)\geq0$ for every $v\in V$ with $f_1(v)\geq0,\dots,f_n(v)\geq0$. If $n=0$, then $g(v)\geq0$
-and $-g(v)=g(-v)\geq0$ for every $v\in V$, so $g=0$, which is the empty sum.
-
-Let $n\geq1$, and let the assertion be true for $n-1$ linear forms. If $g(v)\geq0$ for every $v\in V$ with
-$f_1(v)\geq0,\dots,f_{n-1}(v)\geq0$, then $g$ is a combination of $f_1,\dots,f_{n-1}$ with nonnegative coefficients, and we put
-$\lambda_n=0$. Otherwise there is $w\in V$ with $f_j(w)\geq0$ for all $j<n$ and $g(w)<0$. By hypothesis, $f_n(w)\geq0$ is impossible. So
-$f_n(w)<0$, and after multiplication of $w$ with the positive number $-f_n(w)^{-1}$ we may assume that $f_n(w)=-1$. Consider the linear
-forms
-
-$$
-f'_j=f_j+f_j(w)f_n\quad(j<n),\qquad g'=g+g(w)f_n.
-$$
-
-For $v\in V$ let $v'=v+f_n(v)w$. Then $f_n(v')=f_n(v)-f_n(v)=0$, $f_j(v')=f_j(v)+f_n(v)f_j(w)=f'_j(v)$ for $j<n$, and $g(v')=g'(v)$. If
-$f'_j(v)\geq0$ for all $j<n$, then all the numbers $f_1(v'),\dots,f_n(v')$ are nonnegative, and hence $g'(v)=g(v')\geq0$. By the inductive
-hypothesis there are $\lambda_1,\dots,\lambda_{n-1}\geq0$ in $K$ with $g'=\sum_{j<n}\lambda_jf'_j$. It follows that
-
-$$
-g=g'-g(w)f_n=\sum_{j<n}\lambda_jf_j+\lambda_nf_n\qquad\text{with}\quad\lambda_n=\sum_{j<n}\lambda_jf_j(w)-g(w),
-$$
-
-and $\lambda_n>0$, because $\lambda_jf_j(w)\geq0$ for $j<n$ and $g(w)<0$.
-
-(2) We apply (1) to $V=K^m$ and the linear forms $f_j(y)=(A^{\mathsf T}y)_j$, for $1\leq j\leq n$, and $g(y)=b^{\mathsf T}y$. The statement
-(b) is false if and only if $g(y)\geq0$ for every $y\in K^m$ with $f_1(y)\geq0,\dots,f_n(y)\geq0$. By (1) this holds if and only if there is
-$x\in K^n$ with $x\geq0$ and $b^{\mathsf T}y=\sum_jx_j(A^{\mathsf T}y)_j=(Ax)^{\mathsf T}y$ for all $y\in K^m$. The last condition says that
-$Ax=b$, as one sees by inserting the columns of $1_m$ for $y$. So (b) is false if and only if (a) is true.
-:::
-
-In geometric terms, Farkas' lemma says that a finitely generated cone is an intersection of half-spaces.
-
-:::{prf:corollary} Finitely generated cones
-:label: cor-finitely-generated-cones
-
-Let $K$ be an ordered field, let $m\geq1$ and $n\geq0$, and let $a_1,\dots,a_n\in K^m$. The *convex cone generated by* $a_1,\dots,a_n$ is
-the set
-
-$$
-C=\{x_1a_1+\dots+x_na_n:x_1,\dots,x_n\in K,\ x_j\geq0\text{ for all }j\}.
-$$
-
-An element $b$ of $K^m$ belongs to $C$ if and only if $b^{\mathsf T}y\geq0$ for every $y\in K^m$ with $a_1^{\mathsf
-T}y\geq0,\dots,a_n^{\mathsf T}y\geq0$. If $K=\mathbb{R}$, then $C$ is a closed subset of $\mathbb{R}^m$.
-:::
-
-:::{prf:proof}
-A linear form $y\mapsto c^{\mathsf T}y$ on $K^m$ determines $c\in K^m$. So $b\in C$ if and only if the linear form $y\mapsto b^{\mathsf T}y$
-is a combination of the linear forms $y\mapsto a_j^{\mathsf T}y$ with nonnegative coefficients. By {prf:ref}`thm-farkas`(1) this is the
-condition of the corollary. Let $K=\mathbb{R}$, and let $Y$ be the set of all $y\in\mathbb{R}^m$ with $a_j^{\mathsf T}y\geq0$ for all $j$.
-For $y\in Y$ the set $\{b\in\mathbb{R}^m:b^{\mathsf T}y\geq0\}$ is the preimage of the closed set $[0,\infty)$ under a continuous function,
-and it is closed ({prf:ref}`thm-continuity-criteria`). The set $C$ is the intersection of these sets, so it is closed
-({prf:ref}`prop-open-closed-sets`(2)).
-:::
-
-These cones are not to be confused with the cones of a field (compare {prf:ref}`def-cone`). The number of the generators has to be finite.
-
-:::{prf:example} Infinitely many inequalities
-:label: ex-farkas-infinitely-many-forms
-
-Let $D\subseteq\mathbb{R}^2$ be the closed disc of radius $1$ with centre $(0,1)$, and let $C$ be the set of all finite sums $\sum_jx_ja_j$
-with $a_j\in D$ and real numbers $x_j\geq0$. Then
-
-$$
-C=\{(s,t)\in\mathbb{R}^2:t>0\}\cup\{(0,0)\}.
-$$
-
-The set on the right contains $D$ and is closed under sums and under multiplication with nonnegative numbers, so it contains $C$.
-Conversely, $(0,0)\in D\subseteq C$. Let $s\in\mathbb{R}$, $t>0$, and $\lambda=(s^2+t^2)/(2t)$. Then $\lambda>0$, and $\lambda^{-1}(s,t)$
-belongs to $D$, because
-
-$$
-\Bigl(\frac{s}{\lambda}\Bigr)^2+\Bigl(\frac{t}{\lambda}-1\Bigr)^2=\frac{s^2+t^2}{\lambda^2}-\frac{2t}{\lambda}+1=1.
-$$
-
-So $(s,t)\in C$. The set $C$ is not closed, and it does not contain $b=(1,0)$. Let $y\in\mathbb{R}^2$ be such that $a^{\mathsf T}y\geq0$ for
-all $a\in D$. Then $c^{\mathsf T}y\geq0$ for all $c\in C$, and $\pm y_1+ty_2\geq0$ for all $t>0$. For $t\to0$ we obtain $\pm y_1\geq0$, so
-that $y_1=0$ and $b^{\mathsf T}y=0$. So the linear form $y\mapsto b^{\mathsf T}y$ is nonnegative wherever all the linear forms $y\mapsto
-a^{\mathsf T}y$ with $a\in D$ are nonnegative, and it is not a combination of finitely many of them with nonnegative coefficients. This
-shows that the finiteness of the number of the linear forms in {prf:ref}`thm-farkas`(1) and of the generators in
-{prf:ref}`cor-finitely-generated-cones` cannot be omitted.
-:::
-
-(sec-alternatives-for-linear-inequalities)=
-## Theorems of alternatives for linear inequalities
-
-In each item of the following corollary a solution of (b) gives nonnegative numbers with which the inequalities of (a) can be multiplied and
-then added, and the result is a contradiction. In item (2), for example, a solution $y$ of (b) and $Ax\leq b$ would give $0=y^{\mathsf
-T}Ax\leq y^{\mathsf T}b<0$.
-
-:::{prf:corollary} Theorems of alternatives for linear inequalities
-:label: cor-theorem-of-alternatives
-
-Let $K$ be an ordered field, and let $m,n\geq1$, $A\in M_{m,n}(K)$, and $b\in K^m$. In each of the following items exactly one of the
-statements (a) and (b) holds.
-
-1. - (a) There is $x\in K^n$ with $x\geq0$ and $Ax\leq b$.
-   - (b) There is $y\in K^m$ with $y\geq0$, $A^{\mathsf T}y\geq0$, and $b^{\mathsf T}y<0$.
-1. - (a) There is $x\in K^n$ with $Ax\leq b$.
-   - (b) There is $y\in K^m$ with $y\geq0$, $A^{\mathsf T}y=0$, and $b^{\mathsf T}y<0$.
-1. Let also $p\geq1$, $C\in M_{p,n}(K)$, and $d\in K^p$.
-
-   - (a) There is $x\in K^n$ with $x\geq0$, $Ax\leq b$, and $Cx\geq d$.
-   - (b) There are $y\in K^m$ and $u\in K^p$ with $y\geq0$, $u\geq0$, $C^{\mathsf T}u\leq A^{\mathsf T}y$, and $d^{\mathsf T}u>b^{\mathsf
-     T}y$.
-:::
-
-:::{prf:proof}
-(1) For $x\in K^n$ the inequality $Ax\leq b$ holds if and only if there is $s\in K^m$ with $s\geq0$ and $Ax+s=b$. So (a) says that there is
-$z\in K^{n+m}$ with $z\geq0$ and $\begin{pmatrix}A&1_m\end{pmatrix}z=b$. By {prf:ref}`thm-farkas`(2) this is false if and only if there is
-$y\in K^m$ with $A^{\mathsf T}y\geq0$, $y=1_m^{\mathsf T}y\geq0$, and $b^{\mathsf T}y<0$, which is (b).
-
-(2) Every $x\in K^n$ is a difference $x'-x''$ with $x',x''\in K^n$, $x'\geq0$, and $x''\geq0$: one can take $x'_j=\max(x_j,0)$ and
-$x''_j=\max(-x_j,0)$. So (a) says that there is $z\in K^{2n}$ with $z\geq0$ and $\begin{pmatrix}A&-A\end{pmatrix}z\leq b$. By (1) this is
-false if and only if there is $y\in K^m$ with $y\geq0$, $A^{\mathsf T}y\geq0$, $-A^{\mathsf T}y\geq0$, and $b^{\mathsf T}y<0$. The second
-and the third of these conditions together say that $A^{\mathsf T}y=0$.
-
-(3) The inequality $Cx\geq d$ is equivalent to $-Cx\leq-d$. So (a) is the statement (a) of item (1) for the matrix and the vector
-
-$$
-\begin{pmatrix}A\\-C\end{pmatrix}\in M_{m+p,n}(K),\qquad\begin{pmatrix}b\\-d\end{pmatrix}\in K^{m+p}.
-$$
-
-By (1) it is false if and only if there are $y\in K^m$ and $u\in K^p$ with $y\geq0$, $u\geq0$, $A^{\mathsf T}y-C^{\mathsf T}u\geq0$, and
-$b^{\mathsf T}y-d^{\mathsf T}u<0$. This is (b).
-:::
-
-The certificates of item (2) have their coordinates in the field that contains the coefficients of the system. This has the following
-consequence. For example, a system of linear inequalities with rational coefficients that has a real solution has a rational solution.
-
-:::{prf:corollary} Solutions in a subfield
-:label: cor-solutions-in-a-subfield
-
-Let $L$ be an ordered field, and let $K$ be a subfield of $L$ with the ordering of $L$. Let $m,n,p\geq1$, $A\in M_{m,n}(K)$, $b\in K^m$,
-$E\in M_{p,n}(K)$, and $d\in K^p$. If there is $x\in L^n$ with $Ax\leq b$ and $Ex=d$, then there is $x\in K^n$ with $Ax\leq b$ and $Ex=d$.
-:::
-
-:::{prf:proof}
-The equation $Ex=d$ is equivalent to the two inequalities $Ex\leq d$ and $-Ex\leq-d$. So the two conditions can be written as one system
-$A'x\leq b'$ with $A'\in M_{m+2p,n}(K)$ and $b'\in K^{m+2p}$. Suppose that it has no solution in $K^n$. By
-{prf:ref}`cor-theorem-of-alternatives`(2) for the field $K$ there is $y\in K^{m+2p}$ with $y\geq0$, $A'^{\mathsf T}y=0$, and $b'^{\mathsf
-T}y<0$. Since $y\in L^{m+2p}$, the same corollary for the field $L$ shows that the system has no solution in $L^n$.
-:::
-
-A system of strict inequalities is treated by Gordan's theorem.
-
-:::{prf:corollary} Gordan's theorem
-:label: cor-gordan-theorem
-
-Let $K$ be an ordered field, and let $m,n\geq1$ and $A\in M_{m,n}(K)$. Then exactly one of the following holds:
-
-- (a) there is $y\in K^m$ such that all coordinates of $A^{\mathsf T}y$ are positive;
-- (b) there is $x\in K^n$ with $x\geq0$, $x\neq0$, and $Ax=0$.
-:::
-
-:::{prf:proof}
-If $y$ is as in (a) and $x$ is as in (b), then $0=(Ax)^{\mathsf T}y=\sum_jx_j(A^{\mathsf T}y)_j>0$, because no summand is negative and some
-$x_j$ is positive. This is a contradiction, so (a) and (b) do not both hold.
-
-Suppose that (b) is false, and let $e\in K^n$ be the vector all of whose coordinates are $1$. There is no $x\in K^n$ with $x\geq0$, $Ax=0$,
-and $e^{\mathsf T}x=1$, because such a vector is not $0$. So {prf:ref}`thm-farkas`(2) for the matrix and the vector
-
-$$
-\begin{pmatrix}A\\e^{\mathsf T}\end{pmatrix}\in M_{m+1,n}(K),\qquad\begin{pmatrix}0\\1\end{pmatrix}\in K^{m+1}
-$$
-
-gives $y\in K^m$ and $s\in K$ with $A^{\mathsf T}y+se\geq0$ and $s<0$. All coordinates of $A^{\mathsf T}y$ are then at least $-s>0$, and (a)
-holds.
-:::
+**Conventions.** The set of matrices with $m$ rows, $n$ columns, and entries in a field $K$ is $M_{m,n}(K)$, the matrix $A^{\mathsf T}$ is
+the transpose of $A$, and $1_n$ is the unit matrix with $n$ rows. The elements of $K^n$ are columns, and $x_j$ is the coordinate of $x\in
+K^n$ with the number $j$. For $x\in\mathbb{R}^n$ the inequality $x\geq0$ says that all coordinates of $x$ are nonnegative. A function $g$ on
+a convex set is concave if $-g$ is convex. Results on lower semicontinuous functions are used for upper semicontinuous functions as well, by
+passing to the opposite order on the set of values.
 
 (sec-alternative-for-concave-functions)=
 ## An alternative for concave functions
 
-The following theorem replaces linear forms by concave functions on a convex set. Its proof uses the separation of convex sets by
-hyperplanes in $\mathbb{R}^n$, where $n$ is the number of the functions, and it needs neither a topology on $X$ nor a condition of
-continuity.
+In the theorems of alternatives for linear inequalities, exactly one of two systems has a solution. The following theorem replaces linear
+forms by concave functions on a convex set. Its proof uses the separation of convex sets by hyperplanes in $\mathbb{R}^n$, where $n$ is the
+number of the functions, and it needs neither a topology on $X$ nor a condition of continuity.
 
 :::{prf:theorem} Alternative for concave functions
 :label: thm-alternatives-concave-functions
@@ -448,8 +250,8 @@ and in the same way $v'\leq v$. So $v$ is uniquely determined.
 
 Let the entries of $A$ belong to the subfield $K$. The conditions $p\in\Delta_m$, $q\in\Delta_n$, and {eq}`eq-value-of-a-matrix-game` are
 linear equations and inequalities for the vector $(p,q,v)$ in $\mathbb{R}^{m+n+1}$, and the coefficients belong to $K$. We have shown that
-there is a real solution. By {prf:ref}`cor-solutions-in-a-subfield` there is a solution in $K^{m+n+1}$, and its last coordinate is the value
-$v$, because the value is uniquely determined.
+there is a real solution. By {prf:ref}`prop-linear-inequalities-field-extension` there is a solution in $K^{m+n+1}$, and its last coordinate
+is the value $v$, because the value is uniquely determined.
 :::
 
 :::{prf:example} On the hypotheses of the minimax theorem
@@ -481,21 +283,6 @@ $v$, because the value is uniquely determined.
 
 % history
 
-Gordan asked in 1873 when a system of homogeneous linear equations with real coefficients has a solution in nonnegative numbers that are not
-all zero. He proved, by induction on the number of the equations, that there is no such solution if and only if one can derive from the
-system an equation all of whose coefficients are positive (pp. 23–24 of {cite}`Gordan1873`). This is {prf:ref}`cor-gordan-theorem` over the
-real numbers.
-
-Farkas came to linear inequalities from analytical mechanics. In his view its natural foundation is the principle of virtual displacements
-in the form of an inequality, which he credits to Fourier and to Gauss, and this requires knowledge about homogeneous linear inequalities
-that had been almost entirely missing (p. 1 of {cite}`Farkas1902`). What he calls in 1902 the principle of simple inequalities is
-{prf:ref}`thm-farkas`(1) for linear forms in finitely many real variables (Section IV, p. 5 of {cite}`Farkas1902`). Schrijver cites papers
-of Farkas of 1894, 1896, and 1898 for the lemma (pp. 31 and 201–202 of {cite}`Schrijver2017`), and Dvorak and Kolmogorov name Minkowski as a
-further source (p. 2 of {cite}`DvorakKolmogorov2026`). They treat the version for linear forms on an arbitrary vector space, even over an
-ordered division ring, among the generalisations that they attribute to Bartl, and the inductive proof on this page is the one that they
-give after him (pp. 3–4 and 25–26 of {cite}`DvorakKolmogorov2026`). Systems of inequalities as in {prf:ref}`cor-theorem-of-alternatives` are
-treated in textbooks on convex optimisation (Section 5.8, pp. 258–264 of {cite}`BoydVandenberghe2004`).
-
 Von Neumann proved the minimax theorem in 1928 in his theory of games. He let the players choose probabilities instead of moves (p. 304 of
 {cite}`vonNeumann1928`), and stated that for every bilinear form on a product of two simplices the maximum of the minima is equal to the
 minimum of the maxima (p. 305 of {cite}`vonNeumann1928`). This is {prf:ref}`cor-minimax-matrix-games`, without the statement on subfields.
@@ -517,10 +304,7 @@ function is at least, or at most, a given number (Theorem 3.4, p. 174 of {cite}`
 % formalisation-note
 
 Mathlib proves Sion's form of the minimax theorem in `Mathlib/Topology/Sion.lean`. Saddle points are defined in
-`Mathlib/Order/SaddlePoint.lean`. Tau Ceti proves Farkas' lemma and several theorems of alternatives over ordered fields in
-`TauCeti/Geometry/Convex/Cone/Farkas.lean`, `TauCeti/Geometry/Convex/Cone/FiniteDuality.lean`, and
-`TauCeti/Geometry/Convex/Cone/Alternative.lean`, where Gordan's theorem and the theorem on solutions in a larger ordered field can be found
-as well. The alternative for concave functions ({prf:ref}`thm-alternatives-concave-functions`), the minimax theorem without semicontinuity
-in the second variable ({prf:ref}`thm-minimax-one-compact-set`), and the examples are not in this code. The value of matrix games is not
-stated there as in {prf:ref}`cor-minimax-matrix-games`; Tau Ceti applies Sion's theorem to finite statistical games in
+`Mathlib/Order/SaddlePoint.lean`. The alternative for concave functions ({prf:ref}`thm-alternatives-concave-functions`), the minimax theorem
+without semicontinuity in the second variable ({prf:ref}`thm-minimax-one-compact-set`), and the examples are not in this code. The value of
+matrix games is not stated there as in {prf:ref}`cor-minimax-matrix-games`; Tau Ceti applies Sion's theorem to finite statistical games in
 `TauCeti/Statistics/Decision/FiniteGame.lean`.

@@ -1,5 +1,5 @@
 ---
-description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, Jensen's inequality, convex spaces, the Brunn–Minkowski inequality, and characters of lattices."
+description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, Jensen's inequality, convex spaces, linear inequalities, polyhedra, the Brunn–Minkowski inequality, and characters of lattices."
 ---
 
 (sec-about-convex-and-discrete-geometry)=
@@ -13,16 +13,20 @@ in it. Permanent tags assigned in this area begin with W.
 
 * [52Axx General convexity](https://modernmath.com/msc/52Axx/): convex sets and convex
   hulls, Carathéodory's theorem, Radon's theorem, Helly's theorem, convex functions with
-  Jensen's inequality, convex spaces, in which convex combinations are given without an ambient
-  vector space, and the Brunn–Minkowski inequality.
-* [52Bxx Polytopes and polyhedra](https://modernmath.com/msc/52Bxx/): faces, symmetries,
-  and diagrams, lattice polytopes, shellability, dissections and valuations, and
-  isoperimetric problems.
-* [52Cxx Discrete geometry](https://modernmath.com/msc/52Cxx/): characters of lattices and the small
-  vectors that represent them, and metrics that are adapted to an integral lattice.
+  Jensen's inequality, convex spaces, in which convex combinations are given without an
+  ambient vector space, systems of linear inequalities with Farkas's lemma, convex
+  functions of several variables with their gradients, and the Brunn–Minkowski inequality.
+* [52Bxx Polytopes and polyhedra](https://modernmath.com/msc/52Bxx/): polyhedra and
+  polytopes with their faces, vertices, and facets. The sub-area is also for symmetries and
+  diagrams, lattice polytopes, shellability, dissections and valuations, and isoperimetric
+  problems.
+* [52Cxx Discrete geometry](https://modernmath.com/msc/52Cxx/): characters of lattices and
+  the small vectors that represent them, and metrics that are adapted to an integral
+  lattice.
 
 The extreme points of compact convex sets in topological
-vector spaces are on [](#sec-extreme-points).
+vector spaces are on [](#sec-extreme-points). The minimisation of functions on convex sets
+is continued in the area of operations research ([](#sec-about-operations-research)).
 
 **Conventions.** Semirings and semimodules are those of {prf:ref}`def-semiring`
 and {prf:ref}`def-semimodule`, and a semimodule is a left semimodule. The product of a scalar $a$ and
@@ -50,6 +54,8 @@ Minkowski studied convex bodies in his book on the geometry of numbers of 1896
 curve, with a bound for the number of points in the convex combinations (pp. 109–110 of {cite}`Caratheodory1907b`).
 In 1921 Radon published the first proof of a theorem on common points of convex sets that Helly had found
 before the First World War {cite:p}`Radon1921`, and Helly published his own proof in 1923 {cite:p}`Helly1923`.
+Minkowski's book also contains his theorem on the solutions of systems of linear inequalities
+(§19, pp. 39–45 of {cite}`Minkowski1896`).
 
 % formalisation-note
 

@@ -125,3 +125,635 @@ thm:gronwall:
       derivative, and the scalar formulations by an auxiliary function and by
       the liminf are equivalent.
     checked: 2026-12-25
+
+thm:linear-ode-global-solutions:
+  - decl: [TauCeti.exists_continuousOn_forall_mem_eq_picard_of_lipschitzWith, TauCeti.eqOn_of_forall_mem_eq_picard_of_lipschitzWith, TauCeti.propagator_apply_add_integral_eq, TauCeti.eq_propagator_apply_add_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) in the form of the integral equation. The first two are existence
+      and uniqueness on any interval I for an equation x′ = F(t, x) in a Banach
+      space, where F(t, ·) has a Lipschitz constant L(t) and L is integrable on
+      the compact parts of I; the page has F(t, x) = A(t)x + b(t) and
+      L(t) = ‖A(t)‖. The other two are the linear equation on a compact interval,
+      with the solution written by the propagator. The space of the solutions and
+      its dimension, part (2), are not stated.
+    checked: 2026-12-29
+
+def:propagator-linear-ode:
+  - decl: TauCeti.propagator
+    source: tauceti
+    match: definition
+    note: >-
+      The propagator is defined for a function P from the real numbers to the
+      bounded operators, without a hypothesis: it is the value at t of the
+      continuous solution N of N(r) = 1 + ∫ P N from s to r on the interval
+      between s and t, and 1 if there is none. In a Banach space and for P
+      integrable on the interval the solution exists and is unique, and for
+      continuous P its values are the operators U(t, s) of the page.
+      Fundamental matrices have no definition there.
+    checked: 2026-12-29
+
+prop:rules-propagator:
+  - decl: [TauCeti.propagator_self, TauCeti.propagator_comp_propagator, TauCeti.isUnit_propagator, TauCeti.ringInverse_propagator, TauCeti.continuousOn_propagator, TauCeti.hasDerivAt_propagator_left, TauCeti.ae_hasDerivAt_propagator_right, TauCeti.propagator_eq_of_hasDerivAt, TauCeti.eq_propagator_apply_of_hasDerivAt]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), and the continuity in (2) on the square of a compact interval,
+      for an integrable coefficient. The derivative in t is stated for a
+      coefficient that is continuous on the whole line, and the derivative in s
+      at almost every s. The last two give part (3): an operator solution with
+      the value 1 at s is the propagator, and a solution x in the space is
+      U(t, s)x(s), which one applies to Y(t)v for every vector v. The
+      fundamental matrices of part (4) are not stated.
+    checked: 2026-12-29
+
+thm:liouville-formula-linear:
+  - decl: [TauCeti.det_toMatrix'_propagator, TauCeti.det_propagator]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the determinant of the propagator, for matrices and for
+      operators on a normed space, with a coefficient that is integrable on a
+      compact interval. The formula for any matrix solution X is not stated.
+    checked: 2026-12-29
+
+thm:variation-of-constants-linear:
+  - decl: [TauCeti.propagator_apply_add_integral_eq, TauCeti.eq_propagator_apply_add_integral, TauCeti.propagator_sub_propagator_eq_integral]
+    source: tauceti
+    match: general
+    note: >-
+      The first two are part (1), for solutions of the integral equation on a
+      compact interval, with integrable coefficient and integrable
+      inhomogeneous term. The third is part (2), for two integrable
+      coefficients. For continuous coefficients the solutions of the integral
+      equation are those of the differential equation, and one takes a compact
+      interval that contains s and t.
+    checked: 2026-12-29
+
+prop:commuting-coefficients-propagator:
+  - decl: NormedSpace.exp_add_of_commute
+    match: partial
+    note: >-
+      One half of part (2): the exponential of a sum of two commuting elements of
+      a Banach algebra is the product of the exponentials; one applies it to tA
+      and tB. The converse was not found in Mathlib at this commit.
+    checked: 2026-12-29
+  - decl: [TauCeti.propagator_const, ContinuousOn.propagator_ofReal_smul_one, Matrix.det_exp]
+    source: tauceti
+    match: partial
+    note: >-
+      The propagator of a constant coefficient, the last claim of part (1); the
+      formula of (1) for a real function times the identity; and part (3), for
+      real and complex matrices. The formula of (1) for any commuting
+      coefficients and the converse in (2) were not found.
+    checked: 2026-12-29
+
+lem:exponential-polynomials-independent:
+  - decl: [TauCeti.eq_zero_of_sum_eval_mul_cexp_eq_zero_of_injOn, TauCeti.finite_setOf_sum_eval_mul_exp_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      A finite sum of products of polynomials and exponential functions with
+      different complex frequencies that vanishes on the whole complex plane
+      has zero polynomials as coefficients. The second: with nonzero real
+      polynomials and different real exponents such a sum has only finitely many
+      real zeros, which gives the lemma for real exponents. The lemma for complex
+      exponents on an interval of real numbers was not found.
+    checked: 2026-12-29
+
+thm:growth-of-the-matrix-exponential:
+  - decl: [TauCeti.exists_norm_exp_smul_le_of_re_lt, TauCeti.exists_norm_exp_smul_le_of_re_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      For an element of a complex Banach algebra, in particular for a matrix. If
+      all points of the spectrum have a real part less than c, then
+      ‖exp(ta)‖ ≤ Ke^((c − α)t) for t ≥ 0 with K, α > 0. This is the first claim
+      of (1), and with c = 0 the estimate in (3) and the fact that all solutions
+      tend to 0. The converses, the semisimple eigenvalues, and parts (2) and (4)
+      were not found.
+    checked: 2026-12-29
+
+def:logarithmic-norm:
+  - decl: TauCeti.logNorm
+    source: tauceti
+    match: definition
+    note: >-
+      The same infimum, for an element of a normed algebra over the real or
+      the complex numbers; the page has the algebra of the bounded operators.
+    checked: 2026-12-29
+
+prop:properties-logarithmic-norm:
+  - decl: [TauCeti.monotoneOn_norm_one_add_smul_sub_one_div, TauCeti.tendsto_logNorm, TauCeti.neg_norm_le_logNorm, TauCeti.logNorm_le_norm, TauCeti.logNorm_add_le, TauCeti.logNorm_add_ofReal_smul_one, TauCeti.logNorm_ofReal_smul, TauCeti.abs_logNorm_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2), for normed algebras. The formulas of part (3) for
+      three norms are not stated.
+    checked: 2026-12-29
+
+thm:growth-bound-logarithmic-norm:
+  - decl: [TauCeti.norm_propagator_le, TauCeti.re_le_logNorm_of_mem_spectrum]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the bound of part (2) with the integral of the norm of the
+      coefficient. The second is part (3), for a point of the spectrum of an
+      element of a normed algebra over the same field; the non-real eigenvalues
+      of a real matrix are not covered. The bounds with the logarithmic norm of
+      the coefficient were not found.
+    checked: 2026-12-29
+
+prop:nonnegative-solutions-metzler:
+  - decl: Matrix.exp_smul_nonneg_iff_isMetzler
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3). A Metzler matrix is defined there as on the page, by
+      Matrix.IsMetzler. Coefficients that depend on the time were not found.
+    checked: 2026-12-29
+
+thm:linear-equations-of-order-n:
+  - decl: [TauCeti.exists_contDiffOn_iteratedDeriv_eq_mul, TauCeti.eqOn_of_iteratedDeriv_eq_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence and the uniqueness in part (1) for the equation x″ = q(t)x
+      with q continuous on an open interval, with given values of x and x′ at one
+      time. Equations of order n were found only for holomorphic coefficients, and
+      the basis in part (2) was not found.
+    checked: 2026-12-29
+
+prop:wronskian-of-solutions:
+  - decl: [HasDerivAt.wronskian_of_secondOrderLinearEquation, DifferentiableAt.hasDerivAt_wronskian_of_secondOrderLinearEquation, TauCeti.eqOn_mul_of_wronskian_eq_zero, TauCeti.LinearEquation.linearIndependent_iff_wronskian_ne_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      For equations of order two. The first two are the derivative of the
+      Wronskian of two solutions, for functions from a field to itself. The third
+      is for x″ = q(t)x on an open interval: if the Wronskian of u and w is 0 at a
+      time where u is not 0, then w is a multiple of u. The fourth is the
+      equivalence of linear independence and a Wronskian different from 0, for
+      holomorphic solutions on a connected open set. The formula with the
+      integral and the equations of other orders are not stated.
+    checked: 2026-12-29
+
+def:maximal-solution-ode:
+  - decl: [TauCeti.odeMaximalInterval, TauCeti.odeMaximalSolution]
+    source: tauceti
+    match: related
+    note: >-
+      The set of the times that are reached by a solution on an open interval
+      about the initial time, and a function on the line whose value at such a
+      time is the value of one of these solutions. The page defines a maximal
+      solution as one without a proper extension. The two agree under the
+      hypotheses of the theorem on the maximal solution.
+    checked: 2026-12-29
+
+prop:rules-for-solutions-ode:
+  - decl: [ODE.picard_eq_of_hasDerivAt, ODE.hasDerivWithinAt_picard_Icc, isIntegralCurveOn_comp_mul_ne_zero]
+    match: partial
+    note: >-
+      The first two are the two directions of part (1) on a compact interval, for
+      a field that is continuous on the product of the interval and a set of
+      states. The third, with the factor −1, is part (3), for any set of times.
+    checked: 2026-12-29
+  - decl: [TauCeti.exists_eq_hasDerivAt_of_hasDerivWithinAt_Icc, TauCeti.hasDerivWithinAt_ite_Ico, TauCeti.globalSolution_timeDependentSuspension]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two join solutions on adjacent intervals, as in part (2). The
+      third is part (5) for a field on the whole space for which (1, f) is
+      Lipschitz. Part (4) was not found.
+    checked: 2026-12-29
+
+lem:uniform-local-solutions:
+  - decl: [TauCeti.exists_forall_mem_Ioo_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt_and_mem, IsIntegralCurveOn.dist_le_mul_exp_of_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the existence in part (3) near one point (t₀, x₀): one number ε
+      serves for all initial times and initial states near it. The page has a
+      compact set of such points. The second is the estimate of part (2).
+    checked: 2026-12-29
+
+thm:uniqueness-locally-lipschitz-ode:
+  - decl: IsPreconnected.ode_eqOn
+    source: tauceti
+    match: general
+    note: >-
+      Two solutions on a preconnected set of times that agree at one time
+      agree. The Lipschitz condition is assumed only near the graph of the
+      first solution, and the space need not be complete. The two solutions
+      have the same set of times; on the page this is the intersection of the
+      two intervals.
+    checked: 2026-12-29
+
+thm:maximal-solution-ode:
+  - decl: [TauCeti.self_mem_odeMaximalInterval_iff, TauCeti.isOpen_odeMaximalInterval, TauCeti.ordConnected_odeMaximalInterval, TauCeti.hasDerivAt_odeMaximalSolution, TauCeti.prodMk_odeMaximalSolution_mem_of_mem_odeMaximalInterval, TauCeti.eqOn_odeMaximalSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      The interval is open and contains the initial time, the function is a
+      solution on it with a graph in the domain, and every solution on an open
+      interval about the initial time is a restriction. The last claim of the
+      page, on another initial point of the same solution, is not stated.
+    checked: 2026-12-29
+
+thm:solutions-leave-compact-sets:
+  - decl: [TauCeti.eventually_notMem_nhdsLT_odeMaximalSolution, TauCeti.eventually_notMem_nhdsGT_odeMaximalSolution, TauCeti.not_mapClusterPt_nhdsLT_odeMaximalSolution, TauCeti.mem_odeMaximalInterval_of_isCompact_of_mapsTo_Ico]
+    source: tauceti
+    match: partial
+    note: >-
+      The graph of the maximal solution is eventually outside every compact
+      subset of the domain at a finite right or left end point, and it has no
+      cluster point over the domain there. The fourth is part (3), for one
+      finite time. That one number ε serves for all solutions is not stated.
+    checked: 2026-12-29
+
+cor:bounded-solutions-ode:
+  - decl: [TauCeti.eventually_notMem_nhdsLT_odeMaximalSolution, TauCeti.eventually_notMem_nhdsGT_odeMaximalSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) in finite dimension: the graph of the maximal solution leaves every
+      compact subset of the domain at a finite end point, and one takes the
+      products of a compact interval and a closed ball. Part (1) and part (2) in
+      infinite dimension are not stated.
+    checked: 2026-12-29
+
+prop:autonomous-solutions-ode:
+  - decl: [isIntegralCurveOn_comp_add, IsMIntegralCurve.periodic_xor_injective]
+    match: partial
+    note: >-
+      The first is the translation in time of part (1), without the maximality.
+      The second is part (3) for the integral curves that exist on the whole line,
+      of a field of class C¹ on a Hausdorff manifold without boundary: such a curve
+      is either injective or periodic with a positive period. The periodic curves
+      contain the constant ones, and the smallest period is not stated.
+    checked: 2026-12-29
+  - decl: [TauCeti.mem_maximalIntegralCurveInterval_maximalIntegralCurve_iff, TauCeti.maximalIntegralCurve_add]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) for fields of class C¹ on manifolds without boundary: the maximal
+      curve through a point of another maximal curve is its translate, with the
+      translated interval.
+    checked: 2026-12-29
+
+thm:comparison-principle-ode:
+  - decl: image_le_of_liminf_slope_right_lt_deriv_boundary'
+    match: partial
+    note: >-
+      The first claim when v has a right derivative that is greater than
+      g(t, v(t)): then u ≤ v follows from u(a) ≤ v(a), and g needs no Lipschitz
+      condition. The declaration has functions f and B and asks for the strict
+      inequality of the derivatives only where f = B. The case of the inequality
+      with ≥ and the second claim were not found.
+    checked: 2026-12-29
+
+cor:global-solutions-ode:
+  - decl: [TauCeti.exists_continuousOn_forall_mem_eq_picard_of_lipschitzWith, TauCeti.eqOn_of_forall_mem_eq_picard_of_lipschitzWith, ODE.globalSolution, ODE.hasDerivAt_globalSolution, ODE.eq_globalSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2). The first two are the existence and the uniqueness of the solution
+      of the integral equation on any interval, for a field whose Lipschitz
+      constant K(t) is integrable on the compact parts of the interval. The others
+      are the solution on the whole line for an autonomous field with one
+      Lipschitz constant. The existence for fields of linear growth and part (3)
+      were not found.
+    checked: 2026-12-29
+
+ex:blow-up-ode:
+  - decl: [TauCeti.hasDerivAt_logisticSolution, TauCeti.isIntegralCurveOn_logisticField_iff, TauCeti.tendsto_logisticSolution_atTop]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3): the formula for the solution of the logistic equation, its
+      uniqueness on the half-line for a nonnegative initial value, and its
+      limit. The other parts were not found.
+    checked: 2026-12-29
+
+lem:approximate-solutions-ode:
+  - decl: [dist_le_of_approx_trajectories_ODE_of_mem, dist_le_of_approx_trajectories_ODE]
+    match: partial
+    note: >-
+      The estimate for the times after the initial time, with the right
+      derivative within the half-line. In the first the field is Lipschitz in the
+      state on a set s(t) that contains both curves at the time t; with
+      s(t) = {x(t), y(t)} this is the hypothesis of the page. The times before the
+      initial time follow by reversing the time and are not stated.
+    checked: 2026-12-29
+
+thm:continuity-of-the-general-solution:
+  - decl: [ODE.continuous_nonautonomousSolution, ODE.dist_nonautonomousSolution_le, TauCeti.isOpen_maximalIntegralCurveFlowDomain, TauCeti.continuousAt_maximalIntegralCurve]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are for a field on the whole space with one Lipschitz constant
+      for all times: the solution is jointly continuous in the initial time, the
+      initial state, and the time, and two solutions separate at most
+      exponentially. The other two are part (2) for the maximal integral curves
+      of a vector field of class C¹ on a manifold without boundary, modelled on a
+      Banach space. For f of class C¹ and parameters in a Banach space one applies
+      them to the field (1, f, 0) on the open set D. The page needs only a locally
+      Lipschitz f and any space of parameters.
+    checked: 2026-12-29
+
+cor:flow-of-an-autonomous-equation:
+  - decl: [TauCeti.flowOfLipschitz, TauCeti.eq_flowOfLipschitz, TauCeti.hasDerivAt_flowOfLipschitz, TauCeti.isOpen_maximalIntegralCurveFlowDomain, TauCeti.maximalIntegralCurve_add, TauCeti.mem_maximalIntegralCurveInterval_maximalIntegralCurve_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are the flow of a Lipschitz field on the whole Banach space,
+      which is a case of part (2), and the fact that every solution on the line is
+      one of its orbits. The other three are part (1) for a vector field of class
+      C¹ on a manifold without boundary, in particular on an open set: the set of
+      all (x, t) with t in J(x) is open, J(φ_r(x)) = J(x) − r, and
+      φ_s(φ_t(x)) = φ_(t+s)(x). The page has locally Lipschitz fields.
+    checked: 2026-12-29
+
+thm:differentiability-of-the-general-solution:
+  - decl: [ODE.contDiff_one_nonautonomousSolution, ODE.hasFDerivAt_nonautonomousSolution, ODE.hasDerivAt_fderiv_nonautonomousSolution, ODE.hasDerivAt_nonautonomousSolution_initialTime, TauCeti.contMDiffOn_maximalIntegralCurve]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are all three parts, for a field on the whole space with
+      one Lipschitz constant for all times. The last is for fields of class C¹
+      on manifolds without boundary, in particular on open sets: the maximal
+      flow is of class C¹ in the initial point and the time together. For a field
+      f of class C¹ in all variables one applies it to (1, f). The page asks only
+      for a continuous derivative in the state.
+    checked: 2026-12-29
+
+thm:higher-derivatives-of-the-general-solution:
+  - decl: TauCeti.contMDiffOn_maximalIntegralCurve
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem for autonomous equations: the maximal flow of a vector field of
+      class Cⁿ, 1 ≤ n ≤ ∞, on a manifold without boundary that is modelled on a
+      Banach space, in particular on an open set, is of class Cⁿ in the initial
+      point and the time together, on its whole domain. An equation x′ = f(t, x)
+      on D becomes autonomous with the field (1, f) on the open set D of ℝ × E:
+      the solution Φ(t, s, x) is the second component of the integral curve
+      through (s, x) at the time t − s, and its derivative in t is f(t, Φ). This
+      step is not stated there.
+    checked: 2026-12-29
+
+cor:sensitivity-equation:
+  - decl: TauCeti.contMDiffOn_maximalIntegralCurve
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim: the maximal flow of a vector field of class Cⁿ, 1 ≤ n ≤ ∞,
+      on a manifold without boundary that is modelled on a Banach space is jointly
+      of class Cⁿ. One applies it to the field (1, f, 0) on the open set D of
+      ℝ × E × P. The sensitivity equation and the case in which only the
+      derivatives in the state and the parameter exist were not found.
+    checked: 2026-12-29
+
+thm:liouville-formula-flow:
+  - decl: [ODE.det_fderiv_nonautonomousSolution, TauCeti.IsFlowOn.map_withDensity, ODE.measurePreserving_nonautonomousSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), the formula in (2), and the invariance of the Haar measures for a
+      field without divergence, all for a field on the whole space with one
+      Lipschitz constant for all times. The second says that the map φ from the
+      time a to a later time t takes the measure with the density p to the measure
+      with the density q if q(φ(x)) = p(x) exp(−∫ div); for p equal to
+      exp(∫ div) on B and to 0 elsewhere this is the formula for the measure of
+      φ(B). Part (3) was not found.
+    checked: 2026-12-29
+
+thm:straightening-vector-fields:
+  - decl: TauCeti.exists_openPartialHomeomorph_fderiv_eq_const
+    source: tauceti
+    match: partial
+    note: >-
+      For a space of finite dimension: coordinates of the same class in which
+      the field is constant. The page has Banach spaces, the formula for the
+      coordinates by the flow, and the solutions in them.
+    checked: 2026-12-29
+
+cor:first-integrals-near-a-regular-point:
+  - decl: TauCeti.forall_mvfderiv_apply_eq_zero_iff_forall_isMIntegralCurveOn
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for a field of class C¹ on a manifold without boundary that is
+      modelled on a Banach space, in particular on an open set W: a differentiable
+      function is constant along every integral curve if and only if its derivative
+      in the direction of the field is 0 everywhere. The page has locally Lipschitz
+      fields. Part (2) was not found.
+    checked: 2026-12-29
+
+ex:dependence-on-initial-values:
+  - decl: [TauCeti.isIntegralCurveOn_logisticField_iff, TauCeti.tendsto_logisticSolution_atTop]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (4), with the growth rate and the capacity equal to 1: the solution of
+      the logistic equation for a positive initial value and its limit 1. The
+      other parts were not found.
+    checked: 2026-12-29
+
+prop:real-normal-forms-planar:
+  - decl: [Matrix.isParabolic_iff_exists, Matrix.exp_diagonal, Matrix.exp_conj]
+    match: related
+    note: >-
+      A matrix of size two over a field whose characteristic is not 2 is not
+      scalar and has discriminant 0 if and only if it is the sum of a scalar
+      matrix and a nonzero matrix with square 0. This is the case N(λ). The
+      exponentials of diagonal and of similar matrices are also there. A list of
+      real normal forms was not found.
+    checked: 2026-12-29
+  - decl: [ContinuousLinearMap.exp_apply_eq_cos_smul_add_sin_smul, TauCeti.propagator_const_eq_one_add_of_mul_self_eq_zero]
+    source: tauceti
+    match: related
+    note: >-
+      Steps to part (2) for operators on Banach spaces. If Bx = ay and By = −ax,
+      then exp(B)x = cos(a)x + sin(a)y; this is the case R(0, β). If A² = 0, the
+      propagator of the constant coefficient A is 1 + (t − s)A; this is the case
+      N(0).
+    checked: 2026-12-29
+
+thm:trace-determinant-plane:
+  - decl: [Matrix.charpoly_fin_two, Matrix.discr_fin_two, Matrix.IsHyperbolic, Matrix.IsElliptic]
+    match: related
+    note: >-
+      The characteristic polynomial X² − TX + d and the discriminant T² − 4d of a
+      matrix of size two. A matrix is hyperbolic or elliptic there if the
+      discriminant is positive or negative, which is the sense for Möbius
+      transformations and not that of this page. The types of the rest points
+      were not found.
+    checked: 2026-12-29
+
+thm:differentiable-conjugacy-linear-flows:
+  - decl: Matrix.mul_eq_mul_iff_forall_exp_smul_mul_eq_mul_exp_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1) and (2): AX = XB if and only if e^(tA)X = Xe^(tB) for
+      all real t. For an invertible X the first says that A and B are similar, the
+      second that X conjugates the flows. The differentiable conjugacies of (3) and
+      (4) were not found.
+    checked: 2026-12-29
+
+def:hyperbolic-matrix:
+  - decl: [ContinuousLinearMap.stableSubspace, ContinuousLinearMap.unstableSubspace]
+    source: tauceti
+    match: definition
+    note: >-
+      The two subspaces for a continuous linear map of a real normed space, with
+      the same limits. Hyperbolic maps, sinks, and sources have no name of their
+      own there; the theorems have the condition on the eigenvalues as a
+      hypothesis.
+    checked: 2026-12-29
+
+prop:stable-and-unstable-subspaces:
+  - decl: [ContinuousLinearMap.isCompl_stableSubspace_unstableSubspace_of_aeval_eq_zero,
+      ContinuousLinearMap.finrank_stableSubspace_eq_card_filter_aroots,
+      ContinuousLinearMap.finrank_unstableSubspace_eq_card_filter_aroots,
+      ContinuousLinearMap.stableSubspace_eq_ker_aeval, ContinuousLinearMap.unstableSubspace_eq_ker_aeval]
+    source: tauceti
+    match: partial
+    note: >-
+      The decomposition of the space and the two dimensions, for a map A of a real
+      normed space of finite dimension without eigenvalues on the imaginary axis.
+      The last two are near to part (3): if pq annihilates A, where the complex
+      roots of the real polynomials p and q have negative and positive real
+      parts, then the two subspaces are the kernels of p(A) and q(A). The page
+      also has the dimensions for every matrix, the converse in (2), and part (3)
+      without this condition.
+    checked: 2026-12-29
+
+lem:decreasing-norm-linear-flow:
+  - decl: [ContinuousLinearMap.HasLyapunovForm,
+      ContinuousLinearMap.hasLyapunovForm_iff_forall_eq_zero_of_apply_eq_neg_smul_of_apply_eq_smul,
+      Flow.levelCrossingTime, Flow.levelCrossingTime_flow, Flow.continuousOn_levelCrossingTime]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two: a symmetric form S with c‖v‖² ≤ ⟪S(Av), v⟫ and c > 0 exists if
+      and only if A has no eigenvalue on the imaginary axis. For a sink −S gives a
+      norm that decreases along the solutions; the integral on the page is a
+      special choice. The other three are for any flow and a continuous function
+      that decreases strictly along each orbit of an invariant set and takes the
+      value c on it: the time τ(x) at which it takes this value,
+      τ(φ_t(x)) = τ(x) − t, and the continuity of τ. For the norm of the page and
+      c = 1 this is τ_A. The estimate in (1) for this norm and the limit in (3)
+      are not stated.
+    checked: 2026-12-29
+
+ex:damped-oscillator:
+  - decl: [TauCeti.hasDerivAt_normalModeMotion_of_apply_eq, TauCeti.eq_of_hasDerivAt_of_hasDerivAt_apply]
+    source: tauceti
+    match: related
+    note: >-
+      The case δ = 0: the motion cos(ωt)x + (sin(ωt)/ω)y solves u'' = Au if x and y
+      are eigenvectors for −ω², and solutions are unique. The equation with
+      friction was not found.
+    checked: 2026-12-29
+
+def:stability-of-equilibria:
+  - decl: [TauCeti.IsLyapunovStable, TauCeti.IsAsymptoticallyStable,
+      TauCeti.IsGloballyAsymptoticallyStable, TauCeti.IsExponentiallyStable]
+    source: tauceti
+    match: definition
+    note: >-
+      The four notions for a field f : E → E on a whole normed space, without a
+      hypothesis on f: near the point every initial value has a solution on
+      [0, ∞), and the condition holds for every such solution. For a locally
+      Lipschitz field the solutions are unique, and the notions are those of the
+      page. The constant C may be any real number there.
+    checked: 2026-12-29
+  - decl: Flow.stableSet
+    source: tauceti
+    match: definition
+    note: >-
+      The basin of attraction of a point under a flow of ℝ on a topological space.
+      The page also has solutions that do not exist for all times.
+    checked: 2026-12-29
+
+prop:basin-of-attraction:
+  - decl: Flow.isInvariant_stableSet
+    source: tauceti
+    match: partial
+    note: >-
+      Only the invariance in (1), for a flow on a topological space and without
+      the hypothesis of stability.
+    checked: 2026-12-29
+
+prop:stability-of-linear-systems:
+  - decl: [ContinuousLinearMap.exists_norm_exp_smul_le_of_aeval_eq_zero, TauCeti.isAsymptoticallyStable_const_smul_iff, TauCeti.isExponentiallyStable_const_smul_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the estimate for one direction of (2): if a real operator B on
+      a space of finite dimension is annihilated by a polynomial whose complex
+      roots have negative real parts, for example by its characteristic
+      polynomial, then ‖exp(tB)‖ ≤ Ke^(−αt) for t ≥ 0 with K, α > 0. The word
+      stability is not in it. The other two have the equivalence of (2) only for
+      multiples of the identity. The converse for other matrices and part (1)
+      were not found.
+    checked: 2026-12-29
+
+thm:lasalle-invariance-principle:
+  - decl: [Flow.apply_flow_eq_of_mapClusterPt_of_antitone, Flow.exists_tendsto_atTop_of_antitone, TauCeti.mapClusterPt_atTop_maximalIntegralCurve, TauCeti.completeOrbitSet]
+    source: tauceti
+    match: partial
+    note: >-
+      For a flow of ℝ on a topological space and a continuous function that
+      decreases along the orbit of y, the function is constant along the orbit of
+      every cluster point of the forward orbit of y. If the space is compact and
+      Hausdorff and there are only finitely many such points, the orbit converges.
+      The third is for the maximal integral curves of a field of class C¹ that
+      exist for all positive times: the set of these cluster points contains the
+      whole curve through each of them. The fourth is the set of the points of a
+      set S whose solution exists on ℝ and stays in S; for the points of S with
+      V̇ = 0 this is the set M. The theorem of the page itself, for a compact
+      forward invariant set, is not stated.
+    checked: 2026-12-29
+
+thm:lyapunov-matrix-equation:
+  - decl: [ContinuousLinearMap.hasLyapunovForm_iff_forall_eq_zero_of_apply_eq_neg_smul_of_apply_eq_smul,
+      ContinuousLinearMap.finrank_pointSpectralSubspace_Iio_eq_card_filter_aroots,
+      Matrix.sylvesterMap_integral, Matrix.bijective_sylvesterMap_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      A symmetric form S with c‖v‖² ≤ ⟪S(Av), v⟫ and c > 0 exists if and only if A
+      has no eigenvalue on the imaginary axis, and then S has as many negative
+      eigenvalues as A has eigenvalues with negative real parts. With S = −P this
+      contains the equivalence of (1) and (2). The last two are about the
+      equation AX − XB = C for complex matrices: X ↦ AX − XB is bijective if and
+      only if A and B have no common eigenvalue, and if the eigenvalues of A have
+      positive and those of B negative real parts, the solution is the integral
+      of e^(−tA) C e^(tB) over (0, ∞). With −Aᵀ, A, Q in the place of A, B, C this
+      is the last claim of the page. That the solution for a positive definite Q
+      is positive definite is not stated.
+    checked: 2026-12-29
+
+thm:stability-by-linearisation:
+  - decl: [ContinuousLinearMap.exists_localStableGraph_of_contDiffAt,
+      ContinuousLinearMap.norm_le_of_isIntegralCurveOn_of_bounded,
+      ContinuousLinearMap.exists_localUnstableGraph_of_contDiffAt]
+    source: tauceti
+    match: partial
+    note: >-
+      For a field of class Cⁿ, n ≥ 1, near an equilibrium whose linear part has an
+      exponential dichotomy with a projection P. The first: the initial values
+      whose solutions stay near the equilibrium form a graph over the range of P,
+      and these solutions tend to the equilibrium. For P = 1 the graph is a ball,
+      so all solutions that start near the equilibrium stay in one ball and tend
+      to the equilibrium, which is a part of (1). The second is the exponential
+      estimate for the bounded solutions of y′ = Ay + N(y), where N has a small
+      Lipschitz constant on the whole space. The third is the graph of the
+      solutions that tend to the equilibrium as t → −∞; for P ≠ 1 it gives (2) if
+      no eigenvalue is on the imaginary axis. The converse in (1), and (2) with
+      eigenvalues on the imaginary axis, were not found.
+    checked: 2026-12-29
