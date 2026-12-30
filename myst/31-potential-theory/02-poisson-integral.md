@@ -186,9 +186,11 @@ Let $n\ge2$ and $H=\{x\in\mathbb{R}^n:x_n>0\}$. We write points of $\mathbb{R}^n
 :label: def-poisson-kernel-half-space
 
 Let $n\ge2$. The *Poisson kernel* of the half-space $H$ is the function
+
 $$
 K(x,y)=\frac{2x_n}{n\omega_n\,|x-y|^n}\qquad\text{for }x\in H\text{ and }y\in\partial H.
 $$
+
 For a bounded Borel function $g$ on $\partial H$ the *Poisson integral* of $g$ is $K[g](x)=\int_{\partial H}K(x,y)\,g(y)\,dy$ for $x\in H$.
 :::
 
