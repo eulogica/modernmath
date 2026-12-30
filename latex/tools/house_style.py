@@ -98,10 +98,14 @@ NAMED = {
     "Perron's method": "the name of a method for the Dirichlet problem; the word after the name is also one for writings",
     "right Ore": "a domain is right Ore",
     "is McDuff": "a factor is McDuff",
+    "is Eisenstein": "a polynomial is Eisenstein at a prime number",
     "weakly Lindelöf determined": "the name of a class of Banach spaces",
     "Eberlein and Corson compacta": "the names of two classes of compact spaces",
+    "Schrödinger and Dirac operators": "the names of two classes of differential operators",
     "Frattini argument": "the name of a method in group theory; the word after the name also means a proof",
     "Low in the Borel hierarchy": "the adjective, which is also the surname of an author",
+    "Bell state": "the name of each of four states of two qubits; the word after the name is also a verb",
+    "Werner state": "the name of each member of a family of states of two systems; the word after the name is also a verb",
 }
 OBJECTS = re.compile(r"\b(?:" + "|".join("\u200b*".join(r"\s+" if c == " " else re.escape(c) for c in n)
                                        for n in NAMED) + ")")

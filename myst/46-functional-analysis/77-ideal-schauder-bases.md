@@ -348,7 +348,7 @@ Let $X$ and $Y$ be Banach spaces and $R_n\colon X\to Y$ operators eventually nul
 subspace, with proper error ideal $\mathcal{E}(R)$. Then for all $w_1,\dots,w_s\in X^{**}$,
 
 $$
-\liminf_{n\to\infty}\max_{i\leq s}\|R_n^{**}w_i\|<\infty
+\liminf_{n\to\infty}\max_{i\leq s}\|R_n^{**}w_i\|<\infty.
 $$
 :::
 
@@ -650,7 +650,7 @@ and $R_nf^\alpha=R_nx^\alpha$ for $n\geq N_\alpha$; let $g^1,\dots,g^m$ be as in
 
 Fix $j$. Since $A_j$ has finitely many witnesses and $B_nx\to0$ for every $x$, there is a finite set
 $F_j$ such that for every $n\in A_j\setminus F_j$ some witness $x^\alpha$ of $A_j$ has
-$\|R_nf^\alpha\|=\|R_nx^\alpha\|\geq1$, and every witness of $A_j$ has $\|B_nf^\alpha\|<1/4$. For such
+$\|R_nf^\alpha\|=\|R_nx^\alpha\|\geq1$, and $\|B_nf^\beta\|<1/4$ for each witness $x^\beta$ of $A_j$. For such
 $n$ and $\alpha$, $\|T_nf^\alpha\|\geq\|R_nf^\alpha\|-\|B_nf^\alpha\|>3/4$, so some $l$ has
 $\|T_ng^l\|\geq3/(4mH)$. Choose $N$ with $\|B_ng^l\|<1/(2mH)$ for $n\geq N$ and every $l$. Then
 $\|R_ng^l\|\geq\|T_ng^l\|-\|B_ng^l\|\geq1/(4mH)$ for $n\in A_j\setminus F_j$ with $n\geq N$. Thus the
@@ -986,7 +986,7 @@ $\bigcup_m\mathcal{C}_m$.
 For $k\geq K$, $c_{m,k}(A_k)<1$, so there are feasible $v_{1,k},\dots,v_{m,k}\in E_k$ with
 $\sum_i\|v_{i,k}\|^p\leq c_{m,k}(A_k)+2^{-k}$, respectively
 $\max_i\|v_{i,k}\|\leq c_{m,k}(A_k)+1/k$; put $v_{i,k}=0$ for $k<K$. Then $v_i=(v_{i,k})_k$ lies
-in $X$, since $\sum_kc_{m,k}(A_k)<\infty$ in the $\ell^p$ case and $c_{m,k}(A_k)\to0$ in the
+in $X$, since $\sum_{k\geq K}c_{m,k}(A_k)<\infty$ in the $\ell^p$ case and $c_{m,k}(A_k)\to0$ in the
 $c_0$ case.
 (2)$\Rightarrow$(1): For $k\geq K$ the vectors $(v_i)_k$ are feasible, so
 $\theta_{m,k}(A_k)\leq\sum_i\|(v_i)_k\|^p$, respectively $\leq\max_i\|(v_i)_k\|$; the first is
@@ -1182,8 +1182,8 @@ $\mathcal{C}$, and $\mathcal{C}$ is not a P-ideal ({prf:ref}`prop-block-witness-
 levels increase with union $\mathcal{C}$ ({prf:ref}`lem-global-local-covering`). So
 $\mathcal{C}=\mathcal{C}_m$ if and only if $\mathcal{C}_s=\mathcal{C}_m$ for every $s>m$, and by
 {prf:ref}`prop-quantitative-width-gap`(1) this holds if and only if the condition of (2) holds
-for $m$: the condition with $\delta$ gives that of
-{prf:ref}`prop-quantitative-width-gap`(1) with $\delta/2$, and conversely, and for $s\leq m$
+for $m$. The strict premise with $\delta$ yields the criterion of
+{prf:ref}`prop-quantitative-width-gap`(1) with $\delta/2$. The reverse implication uses the same $\delta$. For $s\leq m$
 the condition holds with $\delta=\eta$ and $N=1$. By
 {prf:ref}`prop-block-witness-criterion`, $\mathcal{C}$ is a P-ideal if and only if
 $\mathcal{C}=\mathcal{C}_m$ for some $m$.
