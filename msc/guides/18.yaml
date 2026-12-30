@@ -54,6 +54,8 @@
       Many classes of morphisms are described by a
       [lifting property](18-category-theory/45-lifting-properties), which asks for diagonals
       in commutative squares.
+      [Exact squares](18-category-theory/132-exact-squares) of functors are those that are compatible with
+      pointwise Kan extensions.
     - >-
       Colimits over [filtered categories](18-category-theory/57-filtered-categories) generalise
       increasing unions, and in the category of sets they commute with finite limits. Colimits over
@@ -104,6 +106,9 @@
         - entry: 18-category-theory/30-kan-extensions
           text: Kan extensions
           about: Extending one functor along another.
+        - entry: 18-category-theory/132-exact-squares
+          text: Exact squares
+          about: Base change for Kan extensions.
         - entry: 18-category-theory/45-lifting-properties
           text: Lifting properties
           about: Weak factorisation systems and the small object argument.
@@ -345,6 +350,16 @@
       of a category invertible, and a
       [calculus of fractions](18-category-theory/23-calculus-of-fractions) describes the
       arrows that this produces.
+    - >-
+      Localisations are [compatible with composites, products, and
+      adjunctions](18-category-theory/128-operations-on-localisations). In a
+      [Bousfield localisation](18-category-theory/129-local-objects-and-bousfield-localisation) the localised
+      category is the subcategory of the local objects. The
+      [derived functors](18-category-theory/133-derived-functors-as-kan-extensions) of a functor are its Kan
+      extensions along a localisation, and a
+      [derivability structure](18-category-theory/134-derivability-structures) computes them with resolutions.
+      The [centre of a category](18-category-theory/131-the-centre-of-a-category) generalises the centre of a
+      ring.
   start:
     - heading: Abelian and exact categories
       entries:
@@ -380,6 +395,9 @@
         - entry: 18-category-theory/112-linear-categories
           text: Linear categories and their modules
           about: Rings with several objects.
+        - entry: 18-category-theory/131-the-centre-of-a-category
+          text: The centre of a category
+          about: Natural endomorphisms of the identity functor.
         - entry: 18-category-theory/113-matrices-of-morphisms
           text: Matrices of morphisms
           about: Direct sums and Gaussian elimination.
@@ -417,6 +435,18 @@
         - entry: 18-category-theory/23-calculus-of-fractions
           text: Calculus of fractions
           about: Arrows as fractions with one denominator.
+        - entry: 18-category-theory/128-operations-on-localisations
+          text: Operations on localisations
+          about: Composites, products, adjunctions, and quotient categories.
+        - entry: 18-category-theory/129-local-objects-and-bousfield-localisation
+          text: Local objects and Bousfield localisation
+          about: Localisations with a right adjoint.
+        - entry: 18-category-theory/133-derived-functors-as-kan-extensions
+          text: Derived functors as Kan extensions
+          about: The universal property, composites, and adjunctions.
+        - entry: 18-category-theory/134-derivability-structures
+          text: Derivability structures
+          about: Derived functors by resolutions.
 18Fxx:
   title: Categories in geometry and topology
   topics: sheaves, sites, and Grothendieck toposes
@@ -440,10 +470,10 @@
       frames and locales.
 18Gxx:
   title: Homological algebra in category theory, derived categories and functors
-  topics: chain complexes, derived categories and functors, homological dimension, and spectral sequences
+  topics: chain complexes, triangulated and derived categories, derived functors, t-structures, and spectral sequences
   description: >-
-    Homological algebra: chain complexes, triangulated and derived categories, derived
-    functors, Ext groups, homological dimension, and spectral sequences.
+    Homological algebra: chain complexes, triangulated and derived categories, t-structures,
+    derived functors, Ext groups, and spectral sequences.
   about:
     - >-
       In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
@@ -451,8 +481,17 @@
       exact. An exact sequence of
       [complexes in an abelian category](18-category-theory/103-complexes-in-abelian-categories)
       gives a long exact sequence of their cohomology objects. In a [triangulated category](18-category-theory/24-triangulated-categories)
-      distinguished triangles take the place of short exact sequences, and representable
-      functors turn them into long exact sequences.
+      distinguished triangles take the place of short exact sequences, and
+      [homological functors](18-category-theory/137-homological-functors) turn them into long exact sequences.
+    - >-
+      A [triangulated functor](18-category-theory/136-triangulated-functors) preserves the distinguished
+      triangles and [commutes with the shifts](18-category-theory/135-functors-that-commute-with-shifts). The
+      [triangulated subcategories](18-category-theory/138-triangulated-subcategories-and-generators) are the
+      kernels of the [Verdier quotients](18-category-theory/139-verdier-quotients), up to direct summands, and
+      their [orthogonal subcategories](18-category-theory/140-orthogonal-subcategories) describe the quotients
+      that have an adjoint. A [t-structure](18-category-theory/141-t-structures) has truncation functors and an
+      abelian category, its [heart](18-category-theory/142-heart-of-a-t-structure). A
+      [t-exact functor](18-category-theory/143-t-exact-functors-and-spectral-objects) is compatible with both.
     - >-
       The [homotopy category of complexes](18-category-theory/104-homotopy-category-of-complexes)
       identifies homotopic morphisms, and it is triangulated by the mapping cones. Its
@@ -507,6 +546,35 @@
         - entry: 18-category-theory/105-complexes-of-morphisms
           text: Complexes of morphisms
           about: Morphisms up to homotopy as the cohomology of a complex.
+        - entry: 18-category-theory/135-functors-that-commute-with-shifts
+          text: Functors that commute with shifts
+          about: Commutation isomorphisms and morphisms of degree n.
+        - entry: 18-category-theory/136-triangulated-functors
+          text: Triangulated functors
+          about: Adjoints, opposite categories, and derived functors.
+        - entry: 18-category-theory/137-homological-functors
+          text: Homological functors
+          about: Long exact sequences and weak kernels.
+        - entry: 18-category-theory/138-triangulated-subcategories-and-generators
+          text: Triangulated subcategories and generators
+          about: Thick subcategories and generation in steps.
+        - entry: 18-category-theory/139-verdier-quotients
+          text: Verdier quotients
+          about: Localisation of triangulated categories.
+        - entry: 18-category-theory/140-orthogonal-subcategories
+          text: Orthogonal subcategories
+          about: Quotients with an adjoint and the localisation triangle.
+    - heading: t-structures
+      entries:
+        - entry: 18-category-theory/141-t-structures
+          text: t-structures
+          about: Truncation functors and their composites.
+        - entry: 18-category-theory/142-heart-of-a-t-structure
+          text: The heart of a t-structure
+          about: Abelian subcategories and cohomology.
+        - entry: 18-category-theory/143-t-exact-functors-and-spectral-objects
+          text: t-exact functors and spectral objects
+          about: Functors between hearts and a spectral sequence.
     - heading: Derived categories and derived functors
       entries:
         - entry: 18-category-theory/107-derived-categories
@@ -548,7 +616,9 @@
       A [monoidal category](18-category-theory/25-monoidal-categories) has a tensor product
       and a unit object, with coherent isomorphisms that reassociate products and remove
       units. If the left adjoint of an adjunction preserves tensor products, then the right adjoint is
-      [compatible with them](18-category-theory/84-monoidal-adjunctions) in a weaker sense.
+      [compatible with them](18-category-theory/84-monoidal-adjunctions) in a weaker sense. A
+      [localisation](18-category-theory/130-localisation-of-monoidal-categories) at arrows that are stable under
+      tensor products is again monoidal.
     - >-
       A [braiding](18-category-theory/79-braided-monoidal-categories) exchanges the two factors of a tensor product, and a
       symmetry is a braiding whose square is the identity. The
@@ -580,6 +650,9 @@
         - entry: 18-category-theory/86-additive-monoidal-categories
           text: Additive monoidal categories
           about: Tensor products of sums and of cokernels.
+        - entry: 18-category-theory/130-localisation-of-monoidal-categories
+          text: Localisation of monoidal categories
+          about: Tensor products on a localised category.
     - heading: Braidings
       entries:
         - entry: 18-category-theory/79-braided-monoidal-categories

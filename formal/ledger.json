@@ -19960,6 +19960,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.CommShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Adjunction.lean",
+  "kind": "class",
+  "line": 202,
+  "labels": [
+   "thm:adjoint-functors-and-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.CommShift.compatibilityCounit_of_compatibilityUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Adjunction.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "thm:adjoint-functors-and-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.CommShift.compatibilityUnit_unique_left",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Adjunction.lean",
+  "kind": "lemma",
+  "line": 151,
+  "labels": [
+   "thm:adjoint-functors-and-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.CommShift.compatibilityUnit_unique_right",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Adjunction.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "thm:adjoint-functors-and-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.CoreHomEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Adjunction/Basic.lean",
@@ -19986,6 +20038,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.IsTriangulated",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Adjunction.lean",
+  "kind": "class",
+  "line": 145,
+  "labels": [
+   "thm:adjoints-of-triangulated-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.adjToMonadIso",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monad/Adjunction.lean",
@@ -19993,6 +20058,32 @@
   "line": 81,
   "labels": [
    "def:eilenberg-moore"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.commShift_of_leftAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Adjunction.lean",
+  "kind": "lemma",
+  "line": 387,
+  "labels": [
+   "thm:adjoint-functors-and-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.commShift_of_rightAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Adjunction.lean",
+  "kind": "lemma",
+  "line": 471,
+  "labels": [
+   "thm:adjoint-functors-and-shifts"
   ],
   "sha256": null,
   "group": 2,
@@ -20025,6 +20116,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.derived",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/Adjunction.lean",
+  "kind": "def",
+  "line": 140,
+  "labels": [
+   "thm:adjunction-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.derived'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/Adjunction.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "thm:adjunction-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.derivedε_fac_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/Adjunction.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "thm:adjunction-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.derivedη_fac_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/Adjunction.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "thm:adjunction-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.extEquiv",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/MapAdjunction.lean",
@@ -20051,6 +20194,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.hasLeftCalculusOfFractions",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions/OfAdjunction.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "thm:calculus-of-fractions-from-an-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.hasLeftCalculusOfFractions'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions/OfAdjunction.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "thm:calculus-of-fractions-from-an-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.hasLiftingProperty_iff",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/LiftingProperties/Adjunction.lean",
@@ -20058,6 +20227,32 @@
   "line": 96,
   "labels": [
    "prop:lifting-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.hasRightCalculusOfFractions",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions/OfAdjunction.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "thm:calculus-of-fractions-from-an-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.hasRightCalculusOfFractions'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions/OfAdjunction.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "thm:calculus-of-fractions-from-an-adjunction"
   ],
   "sha256": null,
   "group": 2,
@@ -20182,6 +20377,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Adjunction.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "thm:localisation-by-adjoint-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.isLocalization'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Adjunction.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "thm:localisation-by-adjoint-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.isLocalization_leftAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions/OfAdjunction.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "thm:localisation-by-adjoint-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.isLocalization_leftAdjoint'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions/OfAdjunction.lean",
+  "kind": "lemma",
+  "line": 108,
+  "labels": [
+   "thm:localisation-by-adjoint-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.isLocalization_rightAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions/OfAdjunction.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "thm:localisation-by-adjoint-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.isLocalization_rightAdjoint'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions/OfAdjunction.lean",
+  "kind": "lemma",
+  "line": 113,
+  "labels": [
+   "thm:localisation-by-adjoint-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.isTriangulated_leftAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Adjunction.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "thm:adjoints-of-triangulated-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.isTriangulated_rightAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Adjunction.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "thm:adjoints-of-triangulated-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.laxMonoidalEquivOplaxMonoidal",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
@@ -20189,6 +20488,19 @@
   "line": 1101,
   "labels": [
    "thm:monoidal-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.leftAdjointCommShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Adjunction.lean",
+  "kind": "def",
+  "line": 457,
+  "labels": [
+   "thm:adjoint-functors-and-shifts"
   ],
   "sha256": null,
   "group": 2,
@@ -20256,6 +20568,45 @@
   "labels": [
    "cor:adjoints-abelian",
    "prop:additive-adjoint-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.localization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Adjunction.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "prop:adjoint-functors-between-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.localization_counit_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Adjunction.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "prop:adjoint-functors-between-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.localization_unit_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Adjunction.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "prop:adjoint-functors-between-localisations"
   ],
   "sha256": null,
   "group": 2,
@@ -20412,6 +20763,19 @@
   "line": 209,
   "labels": [
    "thm:projective-objects-and-adjoint-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.rightAdjointCommShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Adjunction.lean",
+  "kind": "def",
+  "line": 373,
+  "labels": [
+   "thm:adjoint-functors-and-shifts"
   ],
   "sha256": null,
   "group": 2,
@@ -22758,6 +23122,188 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.CatCenter",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Basic.lean",
+  "kind": "abbrev",
+  "line": 34,
+  "labels": [
+   "def:centre-of-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Basic.lean",
+  "kind": "abbrev",
+  "line": 43,
+  "labels": [
+   "def:centre-of-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.app_neg_one_zpow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/NegOnePow.lean",
+  "kind": "lemma",
+  "line": 28,
+  "labels": [
+   "prop:properties-of-the-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.ext_of_localization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Localization.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "thm:centre-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.localization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Localization.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "thm:centre-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.localizationRingHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Localization.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "thm:centre-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.localization_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Localization.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "thm:centre-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.localization_mul",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Localization.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "thm:centre-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.localization_one",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Localization.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "thm:centre-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.naturality",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Basic.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "def:centre-of-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.smul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Basic.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "prop:properties-of-the-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.smul_eq'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Basic.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "prop:properties-of-the-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.smul_iso_hom_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Basic.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "prop:properties-of-the-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CatCenter.smul_iso_inv_eq",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Center/Basic.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:properties-of-the-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Category",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Category/Basic.lean",
@@ -23170,6 +23716,32 @@
   "line": 198,
   "labels": [
    "def:ring-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CommShift₂Setup",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShiftTwo.lean",
+  "kind": "structure",
+  "line": 55,
+  "labels": [
+   "def:functor-of-two-variables-commuting-with-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CommShift₂Setup.int",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShiftTwo.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:functor-of-two-variables-commuting-with-shifts"
   ],
   "sha256": null,
   "group": 2,
@@ -24818,6 +25390,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Equivalence.CommShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Adjunction.lean",
+  "kind": "abbrev",
+  "line": 495,
+  "labels": [
+   "thm:adjoint-functors-and-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Equivalence.IsMonoidal",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
@@ -24831,6 +25416,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Equivalence.IsTriangulated.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Adjunction.lean",
+  "kind": "lemma",
+  "line": 200,
+  "labels": [
+   "thm:adjoints-of-triangulated-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Equivalence.IsTriangulated.mk''",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Adjunction.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "thm:adjoints-of-triangulated-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Equivalence.adjointify_η_ε",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Equivalence.lean",
@@ -24838,6 +25449,19 @@
   "line": 324,
   "labels": [
    "prop:adjoint-equivalence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Equivalence.commShiftInverse",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Adjunction.lean",
+  "kind": "def",
+  "line": 584,
+  "labels": [
+   "thm:adjoint-functors-and-shifts"
   ],
   "sha256": null,
   "group": 2,
@@ -25812,6 +26436,175 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.CommShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "class",
+  "line": 143,
+  "labels": [
+   "def:functor-commuting-with-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "instance",
+  "line": 196,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift.id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "instance",
+  "line": 192,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift.isoAdd",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:functor-commuting-with-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift.isoZero",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:functor-commuting-with-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift.localized",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Localization.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "thm:induced-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift.ofComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "def",
+  "line": 573,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift.ofComp_compatibility",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "lemma",
+  "line": 590,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift.ofHasShiftOfFullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "def",
+  "line": 498,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift.ofIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "def",
+  "line": 458,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift.ofIso_compatibility",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "lemma",
+  "line": 472,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShiftTwo.lean",
+  "kind": "class",
+  "line": 87,
+  "labels": [
+   "def:functor-of-two-variables-commuting-with-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.CommShift₂Int",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShiftTwo.lean",
+  "kind": "abbrev",
+  "line": 111,
+  "labels": [
+   "def:functor-of-two-variables-commuting-with-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.CoreMonoidal",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Functor.lean",
@@ -26164,6 +26957,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.FullyFaithful.hasShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Basic.lean",
+  "kind": "def",
+  "line": 748,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.FullyFaithful.mapCommMon",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/CommMon_.lean",
@@ -26203,6 +27009,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.HasLeftDerivedFunctor₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerivedTwo.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:derived-functors-of-two-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.HasPointwiseLeftKanExtension",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
@@ -26210,6 +27029,19 @@
   "line": 54,
   "labels": [
    "def:pointwise-kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.HasPointwiseRightDerivedFunctorAt",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseRightDerived.lean",
+  "kind": "class",
+  "line": 46,
+  "labels": [
+   "prop:pointwise-derived-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -26450,13 +27282,66 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.IsHomological",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "class",
+  "line": 80,
+  "labels": [
+   "def:homological-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsHomological.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "prop:operations-on-homological-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsHomological.of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "prop:operations-on-homological-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.IsLeftDerivedFunctor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean",
   "kind": "class",
   "line": 53,
   "labels": [
+   "def:derived-functor-along-a-localisation",
    "def:right-derived-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsLeftDerivedFunctor₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerivedTwo.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:derived-functors-of-two-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -26483,6 +27368,123 @@
   "line": 53,
   "labels": [
    "def:categorical-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsLocalization.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Composition.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "thm:localisation-in-steps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsLocalization.of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Composition.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "thm:localisation-in-steps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsLocalization.of_equivalence_source",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Equivalence.lean",
+  "kind": "lemma",
+  "line": 75,
+  "labels": [
+   "prop:localisations-and-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsLocalization.of_equivalence_target",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "prop:localisations-and-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsLocalization.op",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Opposite.lean",
+  "kind": "instance",
+  "line": 59,
+  "labels": [
+   "prop:localisations-and-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsLocalization.op_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Opposite.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "prop:localisations-and-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsLocalization.pi",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Pi.lean",
+  "kind": "instance",
+  "line": 34,
+  "labels": [
+   "thm:localisation-of-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsLocalization.prod",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Prod.lean",
+  "kind": "instance",
+  "line": 141,
+  "labels": [
+   "thm:localisation-of-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsLocalization.unop",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Opposite.lean",
+  "kind": "instance",
+  "line": 63,
+  "labels": [
+   "prop:localisations-and-equivalences"
   ],
   "sha256": null,
   "group": 2,
@@ -26560,7 +27562,34 @@
   "kind": "class",
   "line": 53,
   "labels": [
+   "def:derived-functor-along-a-localisation",
    "def:right-derived-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsRightDerivedFunctor.commShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedCommShift.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "thm:derived-functors-and-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsRightDerivedFunctor.natTrans_commShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedCommShift.lean",
+  "kind": "instance",
+  "line": 129,
+  "labels": [
+   "thm:derived-functors-and-shifts"
   ],
   "sha256": null,
   "group": 2,
@@ -26665,6 +27694,19 @@
   "line": 70,
   "labels": [
    "def:cartesian-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsTriangulated",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "class",
+  "line": 167,
+  "labels": [
+   "def:triangulated-functor"
   ],
   "sha256": null,
   "group": 2,
@@ -26801,6 +27843,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension.compTwoSquare",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/KanExtension.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "thm:exact-squares-and-kan-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension.isIso_hom",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
@@ -26840,6 +27895,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.LeftExtension.isPointwiseLeftKanExtensionEquivOfGuitartExact",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/KanExtension.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "thm:exact-squares-and-kan-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.LeftExtension.isPointwiseLeftKanExtensionOfCompTwoSquare",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/KanExtension.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "thm:exact-squares-and-kan-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.LeftLinear",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Action/LinearFunctor.lean",
@@ -26847,6 +27928,19 @@
   "line": 155,
   "labels": [
    "def:linear-functor-between-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.LeftTExact",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TExact.lean",
+  "kind": "class",
+  "line": 36,
+  "labels": [
+   "def:t-exact-functor"
   ],
   "sha256": null,
   "group": 2,
@@ -27139,6 +28233,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.compTwoSquare",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/KanExtension.lean",
+  "kind": "def",
+  "line": 152,
+  "labels": [
+   "thm:exact-squares-and-kan-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.isIso_hom",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
@@ -27172,6 +28279,58 @@
   "line": 405,
   "labels": [
    "def:pointwise-kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.RightExtension.isPointwiseRightKanExtensionEquivOfGuitartExact",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/KanExtension.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "thm:exact-squares-and-kan-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.RightExtension.isPointwiseRightKanExtensionOfCompTwoSquare",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/KanExtension.lean",
+  "kind": "def",
+  "line": 161,
+  "labels": [
+   "thm:exact-squares-and-kan-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.RightTExact",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TExact.lean",
+  "kind": "class",
+  "line": 42,
+  "labels": [
+   "def:t-exact-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.TExact",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TExact.lean",
+  "kind": "class",
+  "line": 52,
+  "labels": [
+   "def:t-exact-functor"
   ],
   "sha256": null,
   "group": 2,
@@ -27310,12 +28469,53 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.commShiftOfLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Localization.lean",
+  "kind": "def",
+  "line": 185,
+  "labels": [
+   "thm:induced-shifts",
+   "thm:properties-of-verdier-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.commShiftOp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Opposite.lean",
+  "kind": "instance",
+  "line": 172,
+  "labels": [
+   "prop:shift-on-the-opposite-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.commShift₂_comm",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShiftTwo.lean",
+  "kind": "alias",
+  "line": 102,
+  "labels": [
+   "def:functor-of-two-variables-commuting-with-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.comp_natTransOfIsRightDerivedFunctorComp_app",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedComposition.lean",
   "kind": "lemma",
   "line": 69,
   "labels": [
+   "thm:composition-of-derived-functors",
    "thm:derived-functors-of-composites"
   ],
   "sha256": null,
@@ -27435,6 +28635,19 @@
   "line": 57,
   "labels": [
    "def:dense-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.distTriang_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Triangulated.lean",
+  "kind": "lemma",
+  "line": 252,
+  "labels": [
+   "thm:localisation-of-triangulated-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -27782,6 +28995,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.hasPointwiseRightDerivedFunctorAt_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseRightDerived.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:pointwise-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.hasPointwiseRightDerivedFunctorAt_iff_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseRightDerived.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "prop:pointwise-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.hasRightDerivedFunctor_of_hasPointwiseRightDerivedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseRightDerived.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "prop:pointwise-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.hom",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/Hom.lean",
@@ -27834,6 +29086,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.homologicalKernel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "prop:kernels-are-thick-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.homologySequence_epi_shift_map_mor₁_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "lemma",
+  "line": 233,
+  "labels": [
+   "prop:criteria-from-long-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.homologySequence_epi_shift_map_mor₂_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "lemma",
+  "line": 241,
+  "labels": [
+   "prop:criteria-from-long-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.homologySequence_exact₁",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
@@ -27841,6 +29132,7 @@
   "line": 223,
   "labels": [
    "thm:cohomology-of-cones",
+   "thm:long-exact-sequence-of-a-homological-functor",
    "thm:representable-exactness-for-triangles"
   ],
   "sha256": null,
@@ -27855,6 +29147,7 @@
   "line": 209,
   "labels": [
    "thm:cohomology-of-cones",
+   "thm:long-exact-sequence-of-a-homological-functor",
    "thm:representable-exactness-for-triangles"
   ],
   "sha256": null,
@@ -27869,7 +29162,60 @@
   "line": 217,
   "labels": [
    "thm:cohomology-of-cones",
+   "thm:long-exact-sequence-of-a-homological-functor",
    "thm:representable-exactness-for-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.homologySequence_mono_shift_map_mor₁_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "prop:criteria-from-long-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.homologySequence_mono_shift_map_mor₂_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "lemma",
+  "line": 245,
+  "labels": [
+   "prop:criteria-from-long-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.homologySequenceδ",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "def",
+  "line": 170,
+  "labels": [
+   "thm:long-exact-sequence-of-a-homological-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.homologySequenceδ_naturality",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "lemma",
+  "line": 176,
+  "labels": [
+   "thm:long-exact-sequence-of-a-homological-functor"
   ],
   "sha256": null,
   "group": 2,
@@ -28006,13 +29352,68 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.isHomological_of_localization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "prop:operations-on-homological-functors",
+   "thm:localisation-of-triangulated-categories",
+   "thm:properties-of-verdier-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.isIso_natTransOfIsRightDerivedFunctorComp_app",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedComposition.lean",
   "kind": "lemma",
   "line": 74,
   "labels": [
+   "thm:composition-of-derived-functors",
    "thm:derived-functors-of-composites"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isLeftDerivedFunctor_iff_isRightKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "def:derived-functor-along-a-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isLeftDerivedFunctor_iff_of_inverts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseLeftDerived.lean",
+  "kind": "lemma",
+  "line": 194,
+  "labels": [
+   "thm:derived-functors-of-functors-that-invert"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isLeftDerivedFunctor_of_inverts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseLeftDerived.lean",
+  "kind": "lemma",
+  "line": 173,
+  "labels": [
+   "thm:derived-functors-of-functors-that-invert"
   ],
   "sha256": null,
   "group": 2,
@@ -28026,6 +29427,32 @@
   "line": 927,
   "labels": [
    "thm:colimits-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isLocalization_of_essSurj_of_full_of_exists_cylinders",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/OfQuotient.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "thm:localisation-and-quotient-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isLocalization_of_essSurj_of_full_of_exists_pathObjects",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/OfQuotient.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "thm:localisation-and-quotient-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -28078,6 +29505,176 @@
   "line": 159,
   "labels": [
    "prop:mittag-leffler-sufficient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isPointwiseLeftKanExtensionOfHasPointwiseRightDerivedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseRightDerived.lean",
+  "kind": "def",
+  "line": 98,
+  "labels": [
+   "prop:pointwise-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isPointwiseLeftKanExtensionOfIsoOfIsLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseRightDerived.lean",
+  "kind": "def",
+  "line": 148,
+  "labels": [
+   "thm:derived-functors-of-functors-that-invert"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isPointwiseRightKanExtensionOfIsoOfIsLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseLeftDerived.lean",
+  "kind": "def",
+  "line": 149,
+  "labels": [
+   "thm:derived-functors-of-functors-that-invert"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isRightDerivedFunctor_iff_isLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "def:derived-functor-along-a-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isRightDerivedFunctor_iff_of_inverts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseRightDerived.lean",
+  "kind": "lemma",
+  "line": 193,
+  "labels": [
+   "thm:derived-functors-of-functors-that-invert"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isRightDerivedFunctor_of_inverts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/PointwiseRightDerived.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "thm:derived-functors-of-functors-that-invert"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isTriangulated_iff_comp_right",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "lemma",
+  "line": 251,
+  "labels": [
+   "prop:properties-of-triangulated-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isTriangulated_iff_of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "lemma",
+  "line": 242,
+  "labels": [
+   "prop:properties-of-triangulated-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isTriangulated_of_leftExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedTriangulated.lean",
+  "kind": "lemma",
+  "line": 41,
+  "labels": [
+   "prop:extensions-of-triangulated-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isTriangulated_of_op",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Functor.lean",
+  "kind": "lemma",
+  "line": 244,
+  "labels": [
+   "thm:opposite-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isTriangulated_of_precomp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "lemma",
+  "line": 271,
+  "labels": [
+   "prop:properties-of-triangulated-functors",
+   "thm:localisation-of-triangulated-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isTriangulated_of_precomp_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "lemma",
+  "line": 280,
+  "labels": [
+   "thm:properties-of-verdier-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isTriangulated_of_rightExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerivedTriangulated.lean",
+  "kind": "lemma",
+  "line": 41,
+  "labels": [
+   "prop:extensions-of-triangulated-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -28190,6 +29787,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.leftDerived_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "thm:adjunction-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.leftDerived_map_eq",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/LeftDerived.lean",
@@ -28197,6 +29807,45 @@
   "line": 159,
   "labels": [
    "thm:properties-of-left-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.leftDerived₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerivedTwo.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:derived-functors-of-two-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.leftDerived₂Lift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerivedTwo.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:derived-functors-of-two-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.leftDerived₂_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerivedTwo.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "def:derived-functors-of-two-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -28621,6 +30270,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.mapTriangle",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:triangulated-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.mapVertexGroup",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Groupoid/VertexGroup.lean",
@@ -28628,6 +30290,19 @@
   "line": 78,
   "labels": [
    "prop:vertex-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.map_distinguished_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "lemma",
+  "line": 229,
+  "labels": [
+   "prop:properties-of-triangulated-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -28654,6 +30329,46 @@
   "line": 127,
   "labels": [
    "def:eventual-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mem_homologicalKernel_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "prop:kernels-are-thick-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mem_homologicalKernel_trW_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean",
+  "kind": "lemma",
+  "line": 250,
+  "labels": [
+   "prop:criteria-from-long-exact-sequences",
+   "thm:arrows-with-cone-in-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mem_mapTriangle_essImage_of_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "lemma",
+  "line": 261,
+  "labels": [
+   "prop:properties-of-triangulated-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -28692,6 +30407,7 @@
   "kind": "def",
   "line": 54,
   "labels": [
+   "thm:composition-of-derived-functors",
    "thm:derived-functors-of-composites"
   ],
   "sha256": null,
@@ -28706,6 +30422,19 @@
   "line": 856,
   "labels": [
    "prop:opposite-as-involution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.op_isTriangulated_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Functor.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "thm:opposite-triangulated-category"
   ],
   "sha256": null,
   "group": 2,
@@ -29031,6 +30760,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.rightDerivedNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "prop:basic-properties-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "prop:basic-properties-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedNatTrans_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "prop:basic-properties-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedNatTrans_fac",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:basic-properties-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedNatTrans_id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "prop:basic-properties-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedUnique",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "abbrev",
+  "line": 137,
+  "labels": [
+   "prop:basic-properties-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.rightDerivedZeroIsoSelf",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/RightDerived.lean",
@@ -29038,6 +30845,19 @@
   "line": 364,
   "labels": [
    "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerived_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "thm:adjunction-of-derived-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -29156,6 +30976,32 @@
   "line": 301,
   "labels": [
    "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.totalLeftDerived",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean",
+  "kind": "def",
+  "line": 201,
+  "labels": [
+   "def:derived-functor-along-a-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.totalRightDerived",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "def",
+  "line": 201,
+  "labels": [
+   "def:derived-functor-along-a-localisation"
   ],
   "sha256": null,
   "group": 2,
@@ -30043,6 +31889,45 @@
   "line": 67,
   "labels": [
    "def:integer-shift-of-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HasShift.localized",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Localization.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "thm:induced-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HasShift.mkShiftCoreOp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Opposite.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "prop:shift-on-the-opposite-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.HasShift.quotient",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Quotient.lean",
+  "kind": "instance",
+  "line": 50,
+  "labels": [
+   "thm:induced-shifts"
   ],
   "sha256": null,
   "group": 2,
@@ -32770,6 +34655,19 @@
   "line": 300,
   "labels": [
    "def:triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsTriangulated.of_fully_faithful_triangulated_functor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "lemma",
+  "line": 344,
+  "labels": [
+   "thm:transfer-of-triangulated-structures"
   ],
   "sha256": null,
   "group": 2,
@@ -36148,6 +38046,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Localization.Lifting₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bifunctor.lean",
+  "kind": "class",
+  "line": 62,
+  "labels": [
+   "cor:functors-of-two-variables-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.Monoidal.associator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Basic.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "thm:localisation-of-a-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.Monoidal.braidingNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Braided.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "thm:localisation-of-braided-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.Monoidal.functorMonoidalOfComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Functor.lean",
+  "kind": "def",
+  "line": 137,
+  "labels": [
+   "thm:universal-property-of-monoidal-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.Monoidal.leftUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Basic.lean",
+  "kind": "def",
+  "line": 150,
+  "labels": [
+   "thm:localisation-of-a-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.Monoidal.lifting_isMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Functor.lean",
+  "kind": "instance",
+  "line": 158,
+  "labels": [
+   "thm:universal-property-of-monoidal-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.Monoidal.rightUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Basic.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "thm:localisation-of-a-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.Monoidal.tensorBifunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Basic.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "thm:localisation-of-a-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.Monoidal.toMonoidalCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Basic.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "thm:localisation-of-a-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.Monoidal.β_hom_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Braided.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "thm:localisation-of-braided-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.Monoidal.μ",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Basic.lean",
+  "kind": "def",
+  "line": 183,
+  "labels": [
+   "thm:localisation-of-a-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Localization.compUniqFunctor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
@@ -36213,6 +38254,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Localization.functor_additive",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions/Preadditive.lean",
+  "kind": "lemma",
+  "line": 314,
+  "labels": [
+   "cor:localisation-of-additive-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.functor_linear",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Linear.lean",
+  "kind": "lemma",
+  "line": 43,
+  "labels": [
+   "thm:linear-structures-on-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.functor_linear_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Linear.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "thm:linear-structures-on-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Localization.groupoid",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
@@ -36220,6 +38300,84 @@
   "line": 503,
   "labels": [
    "prop:groupoid-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.hasFiniteProducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/FiniteProducts.lean",
+  "kind": "lemma",
+  "line": 113,
+  "labels": [
+   "thm:finite-products-in-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.hasProductsOfShape",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/FiniteProducts.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "thm:finite-products-in-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.homEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/HomEquiv.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "lem:induction-on-arrows-of-a-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.homEquiv_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/HomEquiv.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "lem:induction-on-arrows-of-a-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.homEquiv_map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/HomEquiv.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "lem:induction-on-arrows-of-a-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.induction_structuredArrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/StructuredArrow.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "lem:induction-on-arrows-of-a-localisation"
   ],
   "sha256": null,
   "group": 2,
@@ -36252,6 +38410,162 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Localization.lift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
+  "kind": "def",
+  "line": 306,
+  "labels": [
+   "thm:properties-of-verdier-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.liftNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
+  "kind": "def",
+  "line": 359,
+  "labels": [
+   "thm:properties-of-verdier-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.lift₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bifunctor.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "cor:functors-of-two-variables-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.lift₂NatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bifunctor.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "cor:functors-of-two-variables-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.lift₃",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Trifunctor.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "cor:functors-of-two-variables-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.lift₄",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Quadrifunctor.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "cor:functors-of-two-variables-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.linear",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Linear.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "thm:linear-structures-on-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.natTrans_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "thm:properties-of-verdier-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.natTrans₂_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bifunctor.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "cor:functors-of-two-variables-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.preadditive",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions/Preadditive.lean",
+  "kind": "def",
+  "line": 309,
+  "labels": [
+   "cor:localisation-of-additive-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.preservesFiniteProducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/FiniteProducts.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "thm:finite-products-in-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.preservesProductsOfShape",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/FiniteProducts.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "thm:finite-products-in-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Localization.strictUniversalPropertyFixedTargetQ",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
@@ -36272,6 +38586,474 @@
   "line": 440,
   "labels": [
    "prop:equivalence-of-categorical-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizedMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Basic.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "thm:localisation-of-a-monoidal-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/LocalizerMorphism.lean",
+  "kind": "structure",
+  "line": 43,
+  "labels": [
+   "def:localiser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.Derives.hasPointwiseRightDerivedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/Derives.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "thm:derived-functors-from-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.Derives.isIso_of_isRightDerivedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/Derives.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "thm:derived-functors-from-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.Derives.isRightDerivedFunctor_iff_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/Derives.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "thm:derived-functors-from-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.Derives.isTriangulated_of_isLeftDerivedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/DerivesTriangulated.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "prop:extensions-of-triangulated-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.Derives.isTriangulated_of_isRightDerivedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/DerivesTriangulated.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "prop:extensions-of-triangulated-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.HasRightResolutions",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Resolution.lean",
+  "kind": "abbrev",
+  "line": 84,
+  "labels": [
+   "def:resolutions-for-localisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.IsLeftDerivabilityStructure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/Basic.lean",
+  "kind": "class",
+  "line": 136,
+  "labels": [
+   "def:derivability-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.IsLeftDerivabilityStructure.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/Constructor.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "thm:construction-of-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/LocalizerMorphism.lean",
+  "kind": "class",
+  "line": 175,
+  "labels": [
+   "def:localiser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/LocalizerMorphism.lean",
+  "kind": "instance",
+  "line": 262,
+  "labels": [
+   "prop:localised-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/LocalizerMorphism.lean",
+  "kind": "instance",
+  "line": 229,
+  "labels": [
+   "prop:localised-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.of_equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/LocalizerMorphism.lean",
+  "kind": "lemma",
+  "line": 217,
+  "labels": [
+   "prop:localised-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.of_isLocalization_of_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/LocalizerMorphism.lean",
+  "kind": "lemma",
+  "line": 207,
+  "labels": [
+   "prop:localised-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.IsRightDerivabilityStructure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/Basic.lean",
+  "kind": "class",
+  "line": 74,
+  "labels": [
+   "def:derivability-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.IsRightDerivabilityStructure.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/Constructor.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "thm:construction-of-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.LeftResolution",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Resolution.lean",
+  "kind": "structure",
+  "line": 66,
+  "labels": [
+   "def:resolutions-for-localisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.LeftResolution.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Resolution.lean",
+  "kind": "structure",
+  "line": 153,
+  "labels": [
+   "def:resolutions-for-localisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.RightResolution",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Resolution.lean",
+  "kind": "structure",
+  "line": 57,
+  "labels": [
+   "def:resolutions-for-localisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.RightResolution.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Resolution.lean",
+  "kind": "structure",
+  "line": 95,
+  "labels": [
+   "def:resolutions-for-localisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.arrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/LocalizerMorphism.lean",
+  "kind": "abbrev",
+  "line": 363,
+  "labels": [
+   "def:resolutions-for-localisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.hasPointwiseRightDerivedFunctorAt_iff_of_isRightDerivabilityStructure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/PointwiseRightDerived.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "thm:derived-functors-from-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.hasPointwiseRightDerivedFunctor_iff_of_isRightDerivabilityStructure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/PointwiseRightDerived.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "thm:derived-functors-from-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.isLeftDerivabilityStructure_iff_op",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/Basic.lean",
+  "kind": "lemma",
+  "line": 146,
+  "labels": [
+   "def:derivability-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.isLeftDerivabilityStructure_of_isLocalizedEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/OfLocalizedEquivalences.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "prop:operations-on-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.isLocalizedEquivalence_of_functorial_right_resolutions",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/OfFunctorialResolutions.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "cor:functorial-resolutions-and-derivability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.isLocalizedEquivalence_of_unit_of_unit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/LocalizerMorphism.lean",
+  "kind": "lemma",
+  "line": 233,
+  "labels": [
+   "prop:localised-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/Basic.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "def:derivability-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_iff_of_isLocalizedEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/OfLocalizedEquivalences.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:operations-on-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_equivalences",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/OfLocalizedEquivalences.lean",
+  "kind": "lemma",
+  "line": 176,
+  "labels": [
+   "prop:operations-on-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_functorial_resolutions",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/OfFunctorialResolutions.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "cor:functorial-resolutions-and-derivability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_isLocalizedEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/OfLocalizedEquivalences.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "prop:operations-on-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.localizedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/LocalizerMorphism.lean",
+  "kind": "def",
+  "line": 103,
+  "labels": [
+   "def:localiser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.rightDerivedFunctorComparison",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/PointwiseRightDerived.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "thm:derived-functors-from-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.rightDerivedFunctorComparison_fac",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/PointwiseRightDerived.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "thm:derived-functors-from-derivability-structures"
   ],
   "sha256": null,
   "group": 2,
@@ -38516,6 +41298,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.MorphismProperty.IsCompatibleWithShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Localization.lean",
+  "kind": "class",
+  "line": 42,
+  "labels": [
+   "thm:induced-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MorphismProperty.IsCompatibleWithTriangulation",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Triangulated.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "def:arrows-with-cone-in-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MorphismProperty.IsInvertedBy₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bifunctor.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "cor:functors-of-two-variables-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MorphismProperty.IsMonoidal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Basic.lean",
+  "kind": "class",
+  "line": 46,
+  "labels": [
+   "def:monoidal-class-of-arrows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MorphismProperty.IsMonoidal.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Basic.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "prop:monoidal-classes-of-arrows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.MorphismProperty.IsStableUnderBraiding",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Widesubcategory.lean",
@@ -38867,6 +41714,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.MorphismProperty.isColocal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/ObjectProperty/Local.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:local-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MorphismProperty.isLocal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/ObjectProperty/Local.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:local-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.MorphismProperty.isLocallyPresentable_isLocal",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Presentable/OrthogonalReflection.lean",
@@ -38900,6 +41773,19 @@
   "line": 255,
   "labels": [
    "prop:lifting-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MorphismProperty.le_isLocal_isLocal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "lemma",
+  "line": 285,
+  "labels": [
+   "prop:properties-of-local-equivalences"
   ],
   "sha256": null,
   "group": 2,
@@ -39166,6 +42052,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.MorphismProperty.tensorHom_mem",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Monoidal/Basic.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "prop:monoidal-classes-of-arrows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.MorphismProperty.transfiniteCompositions",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/MorphismProperty/TransfiniteComposition.lean",
@@ -39212,6 +42111,110 @@
   "line": 53,
   "labels": [
    "def:natural-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.CommShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "class",
+  "line": 342,
+  "labels": [
+   "def:functor-commuting-with-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.CommShift.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "instance",
+  "line": 410,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.CommShift.liftNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Localization.lean",
+  "kind": "instance",
+  "line": 340,
+  "labels": [
+   "thm:induced-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.CommShift.of_isRightDerivedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedCommShift.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "thm:derived-functors-and-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.CommShift.of_iso_inv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "instance",
+  "line": 385,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.CommShift.rightDerivedNatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedCommShift.lean",
+  "kind": "instance",
+  "line": 180,
+  "labels": [
+   "thm:derived-functors-and-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.CommShift.whiskerLeft",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "instance",
+  "line": 421,
+  "labels": [
+   "prop:operations-on-commutation-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.CommShift.whiskerRight",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/CommShift.lean",
+  "kind": "instance",
+  "line": 413,
+  "labels": [
+   "prop:operations-on-commutation-structures"
   ],
   "sha256": null,
   "group": 2,
@@ -39290,6 +42293,32 @@
   "line": 1002,
   "labels": [
    "thm:functors-of-cartesian-monoidal-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.commShift_iso_hom_of_localization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Localization.lean",
+  "kind": "instance",
+  "line": 245,
+  "labels": [
+   "thm:induced-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.commShift_op",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Opposite.lean",
+  "kind": "instance",
+  "line": 225,
+  "labels": [
+   "prop:shift-on-the-opposite-category"
   ],
   "sha256": null,
   "group": 2,
@@ -39622,6 +42651,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.HasInducedTStructure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Induced.lean",
+  "kind": "class",
+  "line": 41,
+  "labels": [
+   "thm:induced-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.HasInducedTStructure.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Induced.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "thm:induced-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.IsCardinalFilteredGenerator.essentiallySmall_isPresentable",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Presentable/CardinalFilteredPresentation.lean",
@@ -39655,6 +42710,19 @@
   "line": 140,
   "labels": [
    "prop:canonical-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsClassicalTriangulatedGenerator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Generators.lean",
+  "kind": "def",
+  "line": 192,
+  "labels": [
+   "def:classical-and-strong-generators"
   ],
   "sha256": null,
   "group": 2,
@@ -39794,6 +42862,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.IsStableUnderRetracts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/ObjectProperty/Retract.lean",
+  "kind": "class",
+  "line": 30,
+  "labels": [
+   "def:triangulated-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.IsStrongGenerator.extremalEpi_coproductFrom",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Generator/StrongGenerator.lean",
@@ -39827,6 +42908,110 @@
   "line": 104,
   "labels": [
    "prop:separating-coproduct"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsStrongTriangulatedGenerator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Generators.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "def:classical-and-strong-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsStrongTriangulatedGenerator.isClassicalTriangulatedGenerator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Generators.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "prop:classical-generators-are-strong"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsTriangulated",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "class",
+  "line": 174,
+  "labels": [
+   "def:triangulated-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsTriangulatedClosed₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "class",
+  "line": 68,
+  "labels": [
+   "def:triangulated-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsVerdierLeftLocalizing",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/LocalizingSubcategory.lean",
+  "kind": "class",
+  "line": 57,
+  "labels": [
+   "thm:quotients-of-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsVerdierLeftLocalizing.fullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/LocalizingSubcategory.lean",
+  "kind": "def",
+  "line": 319,
+  "labels": [
+   "thm:quotients-of-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsVerdierRightLocalizing",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/LocalizingSubcategory.lean",
+  "kind": "class",
+  "line": 46,
+  "labels": [
+   "thm:quotients-of-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsVerdierRightLocalizing.fullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/LocalizingSubcategory.lean",
+  "kind": "def",
+  "line": 333,
+  "labels": [
+   "thm:quotients-of-subcategories"
   ],
   "sha256": null,
   "group": 2,
@@ -40080,6 +43265,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.ext_of_isTriangulatedClosed₁",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "thm:triangulated-structure-of-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.ext_of_isTriangulatedClosed₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "thm:triangulated-structure-of-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.ext_of_isTriangulatedClosed₃",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "thm:triangulated-structure-of-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.extensionProduct",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "def",
+  "line": 200,
+  "labels": [
+   "def:extension-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.extensionProduct_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 280,
+  "labels": [
+   "thm:extension-product-is-associative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.extensionProduct_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "def:extension-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.extensionProduct_retractClosure_retractClosure_le",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 306,
+  "labels": [
+   "thm:extension-product-is-associative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.final_ι_iff_of_isFilteredOrEmpty",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
@@ -40158,6 +43434,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.inverseImage_trW_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 562,
+  "labels": [
+   "thm:arrows-with-cone-in-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isColocal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "def",
+  "line": 134,
+  "labels": [
+   "def:local-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isColocal_trW",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Orthogonal.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "thm:orthogonals-and-local-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.isFiltered",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
@@ -40171,6 +43486,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.isLocal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:local-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isLocal_adj_unit_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "thm:local-objects-and-reflective-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isLocal_eq_inverseImage_isomorphisms",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "lemma",
+  "line": 231,
+  "labels": [
+   "thm:local-objects-and-reflective-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isLocal_iff_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "prop:properties-of-local-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isLocal_iff_isIso_map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "lemma",
+  "line": 222,
+  "labels": [
+   "thm:local-objects-and-reflective-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isLocal_of_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "prop:properties-of-local-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isLocal_trW",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Orthogonal.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "thm:orthogonals-and-local-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isLocalization_isLocal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "thm:local-objects-and-reflective-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.isSeparating_iff_epi",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
@@ -40178,6 +43597,45 @@
   "line": 393,
   "labels": [
    "prop:separating-coproduct"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isTriangulated_lift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "instance",
+  "line": 710,
+  "labels": [
+   "thm:triangulated-structure-of-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isVerdierLeftLocalizing_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/LocalizingSubcategory.lean",
+  "kind": "lemma",
+  "line": 135,
+  "labels": [
+   "thm:quotients-of-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isVerdierRightLocalizing_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/LocalizingSubcategory.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "thm:quotients-of-subcategories"
   ],
   "sha256": null,
   "group": 2,
@@ -40210,6 +43668,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.le_extensionProduct_left",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "thm:extension-product-is-associative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.le_extensionProduct_right",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 265,
+  "labels": [
+   "thm:extension-product-is-associative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.le_isCardinalPresentable",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Presentable/LocallyPresentable.lean",
@@ -40223,6 +43707,59 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.le_isLocal_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "prop:properties-of-local-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.le_isLocal_isLocal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Bousfield.lean",
+  "kind": "lemma",
+  "line": 281,
+  "labels": [
+   "prop:properties-of-local-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.leftOrthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/ObjectProperty/Orthogonal.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:orthogonal-subcategories",
+   "thm:orthogonals-are-thick"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.leftOrthogonal.map_bijective_of_isTriangulated",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Orthogonal.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "thm:orthogonals-and-local-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.leftOrthogonal_rightOrthogonal_eq_self",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/OrthogonalClosed.lean",
@@ -40230,6 +43767,19 @@
   "line": 131,
   "labels": [
    "thm:characterisation-of-torsion-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.mem_of_hasInducedTStructure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Induced.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "thm:induced-t-structures"
   ],
   "sha256": null,
   "group": 2,
@@ -40275,6 +43825,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.monotone'_triangEnvelopeIter",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Generators.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "thm:thick-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.prop_X₂_of_exact",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/SerreClass/Basic.lean",
@@ -40301,6 +43864,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.rightOrthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/ObjectProperty/Orthogonal.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:orthogonal-subcategories",
+   "thm:orthogonals-are-thick"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.rightOrthogonal.map_bijective_of_isTriangulated",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Orthogonal.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "thm:orthogonals-and-local-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.rightOrthogonal_cokernel_sSup",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/OrthogonalClosed.lean",
@@ -40314,6 +43904,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.tStructure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Induced.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "thm:induced-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.trW",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "def",
+  "line": 446,
+  "labels": [
+   "def:arrows-with-cone-in-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.trW.shift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 513,
+  "labels": [
+   "thm:arrows-with-cone-in-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.trW.unshift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 519,
+  "labels": [
+   "thm:arrows-with-cone-in-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.trW_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 450,
+  "labels": [
+   "def:arrows-with-cone-in-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.trW_iff_of_distinguished'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 547,
+  "labels": [
+   "thm:arrows-with-cone-in-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.trW_of_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Subcategory.lean",
+  "kind": "lemma",
+  "line": 504,
+  "labels": [
+   "thm:arrows-with-cone-in-a-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.triangEnvelope",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Generators.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "def:generation-in-steps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.triangEnvelopeIter",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Generators.lean",
+  "kind": "abbrev",
+  "line": 63,
+  "labels": [
+   "def:generation-in-steps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.triangEnvelopeIter_add",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Generators.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "thm:thick-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.triangEnvelope_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Generators.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "thm:thick-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.OplaxFunctor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Bicategory/Functor/Oplax.lean",
@@ -40321,6 +44054,19 @@
   "line": 55,
   "labels": [
    "def:lax-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.OppositeShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Opposite.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "prop:shift-on-the-opposite-category"
   ],
   "sha256": null,
   "group": 2,
@@ -41354,6 +45100,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Pretriangulated.Opposite.commShiftFunctorOpInt",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Functor.lean",
+  "kind": "instance",
+  "line": 43,
+  "labels": [
+   "prop:shift-on-the-opposite-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.Opposite.commShift_natTrans_op_int",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Functor.lean",
+  "kind": "instance",
+  "line": 50,
+  "labels": [
+   "prop:shift-on-the-opposite-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.Opposite.distinguishedTriangles",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Pretriangulated.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "thm:opposite-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.Opposite.functor_isTriangulated_op",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Functor.lean",
+  "kind": "instance",
+  "line": 231,
+  "labels": [
+   "thm:opposite-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Pretriangulated.Triangle",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Basic.lean",
@@ -41393,6 +45191,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Pretriangulated.Triangle.mor₃_eq_zero_iff_epi₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 259,
+  "labels": [
+   "prop:weak-kernels-in-triangulated-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.Triangle.mor₃_eq_zero_iff_mono₁",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 301,
+  "labels": [
+   "prop:weak-kernels-in-triangulated-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Pretriangulated.Triangle.rotate",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Rotate.lean",
@@ -41400,6 +45224,71 @@
   "line": 51,
   "labels": [
    "prop:rotation-of-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.Triangle.shiftFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TriangleShift.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "prop:shifts-of-distinguished-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.Triangle.shiftFunctorAdd'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TriangleShift.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "prop:shifts-of-distinguished-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.Triangle.shiftFunctorZero",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TriangleShift.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "prop:shifts-of-distinguished-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.Triangle.shift_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 371,
+  "labels": [
+   "prop:shifts-of-distinguished-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.Triangle.shift_distinguished_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 402,
+  "labels": [
+   "prop:shifts-of-distinguished-triangles"
   ],
   "sha256": null,
   "group": 2,
@@ -41419,13 +45308,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Pretriangulated.binaryBiproductData",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean",
+  "kind": "def",
+  "line": 504,
+  "labels": [
+   "prop:sums-in-pretriangulated-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Pretriangulated.binaryBiproductTriangle_distinguished",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean",
   "kind": "lemma",
   "line": 557,
   "labels": [
-   "prop:split-distinguished-triangles"
+   "prop:split-distinguished-triangles",
+   "prop:sums-in-pretriangulated-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -41477,7 +45380,8 @@
   "kind": "lemma",
   "line": 543,
   "labels": [
-   "prop:split-distinguished-triangles"
+   "prop:split-distinguished-triangles",
+   "prop:sums-in-pretriangulated-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -41526,6 +45430,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Pretriangulated.isWeakLimitKernelForkOfDistTriangle",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/WeakKernels.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "prop:weak-kernels-in-triangulated-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Pretriangulated.isoTriangleOfIso₁₂",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean",
@@ -41539,13 +45456,66 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Pretriangulated.kernelForkOfDistTriangle",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/WeakKernels.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "prop:weak-kernels-in-triangulated-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.mem_distTriang_op_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "thm:opposite-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.opShiftFunctorEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Basic.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "prop:shift-on-the-opposite-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.op_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 181,
+  "labels": [
+   "thm:opposite-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Pretriangulated.preadditiveCoyoneda_homologySequenceδ_apply",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Yoneda.lean",
   "kind": "lemma",
   "line": 69,
   "labels": [
-   "thm:representable-exactness-for-triangles"
+   "thm:representable-exactness-for-triangles",
+   "thm:representable-functors-are-homological"
   ],
   "sha256": null,
   "group": 2,
@@ -41558,7 +45528,34 @@
   "kind": "lemma",
   "line": 98,
   "labels": [
-   "thm:representable-exactness-for-triangles"
+   "thm:representable-exactness-for-triangles",
+   "thm:representable-functors-are-homological"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.preadditiveYoneda_map_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Yoneda.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "thm:representable-functors-are-homological"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.productTriangle_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 586,
+  "labels": [
+   "prop:sums-in-pretriangulated-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -41578,6 +45575,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Pretriangulated.rotateRotateRotateIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TriangleShift.lean",
+  "kind": "def",
+  "line": 112,
+  "labels": [
+   "prop:shifts-of-distinguished-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.shiftFunctorOpIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Basic.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "prop:shift-on-the-opposite-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Pretriangulated.triangleCategory",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Basic.lean",
@@ -41591,6 +45614,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Pretriangulated.triangleOpEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Triangle.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "thm:opposite-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Pretriangulated.triangleRotation",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Rotate.lean",
@@ -41598,6 +45634,19 @@
   "line": 131,
   "labels": [
    "prop:rotation-of-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Pretriangulated.unop_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Opposite/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 186,
+  "labels": [
+   "thm:opposite-triangulated-category"
   ],
   "sha256": null,
   "group": 2,
@@ -42294,6 +46343,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Quotient.functor_commShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Quotient.lean",
+  "kind": "instance",
+  "line": 58,
+  "labels": [
+   "thm:induced-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Quotient.functor_homRel_eq_compClosure_eqvGen",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Quotient.lean",
@@ -42321,6 +46383,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Quotient.isLocalization_functor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/OfQuotient.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "thm:localisation-and-quotient-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Quotient.isLocalization_functor'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/OfQuotient.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "thm:localisation-and-quotient-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Quotient.lift",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Quotient.lean",
@@ -42330,6 +46418,32 @@
    "prop:functor-congruence",
    "thm:homotopy-category-of-complexes",
    "thm:quotient-universal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Quotient.liftCommShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Quotient.lean",
+  "kind": "instance",
+  "line": 107,
+  "labels": [
+   "thm:induced-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Quotient.liftCommShift_compatibility",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Quotient.lean",
+  "kind": "instance",
+  "line": 139,
+  "labels": [
+   "thm:induced-shifts"
   ],
   "sha256": null,
   "group": 2,
@@ -42973,6 +47087,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Shift.linear_of_localization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Linear.lean",
+  "kind": "lemma",
+  "line": 35,
+  "labels": [
+   "thm:induced-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ShiftMkCore",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Shift/Basic.lean",
@@ -42980,6 +47107,279 @@
   "line": 74,
   "labels": [
    "def:integer-shift-of-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "abbrev",
+  "line": 30,
+  "labels": [
+   "def:morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.add_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.comp_add",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 150,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.comp_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.comp_map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "prop:functors-and-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.comp_mk₀",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.comp_mk₀_id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.comp_smul",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 259,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.homEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "def",
+  "line": 189,
+  "labels": [
+   "prop:functors-and-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 230,
+  "labels": [
+   "prop:functors-and-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.map_mk₀",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 194,
+  "labels": [
+   "prop:functors-and-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.map_naturality",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 207,
+  "labels": [
+   "prop:functors-and-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.mk₀",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.mk₀_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.mk₀_comp_mk₀",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.mk₀_id_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.opEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHomOpposite.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.opEquiv_symm_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHomOpposite.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShiftedHom.smul_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/ShiftedHom.lean",
+  "kind": "lemma",
+  "line": 266,
+  "labels": [
+   "prop:composition-of-morphisms-of-degree-n"
   ],
   "sha256": null,
   "group": 2,
@@ -46425,6 +50825,162 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Triangulated.AbelianSubcategory.abelian",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean",
+  "kind": "def",
+  "line": 291,
+  "labels": [
+   "thm:admissible-abelian-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.AbelianSubcategory.admissibleMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "def:admissible-arrow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.AbelianSubcategory.exists_distinguished_triangle_of_epi",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean",
+  "kind": "lemma",
+  "line": 262,
+  "labels": [
+   "thm:admissible-abelian-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.AbelianSubcategory.hasCokernel_of_admissibleMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean",
+  "kind": "lemma",
+  "line": 202,
+  "labels": [
+   "prop:kernels-of-admissible-arrows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.AbelianSubcategory.hasKernel_of_admissibleMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean",
+  "kind": "lemma",
+  "line": 194,
+  "labels": [
+   "prop:kernels-of-admissible-arrows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.AbelianSubcategory.isColimitCokernelCofork",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "prop:kernels-of-admissible-arrows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.AbelianSubcategory.isColimitCokernelCoforkOfDistTriang",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean",
+  "kind": "def",
+  "line": 237,
+  "labels": [
+   "thm:admissible-abelian-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.AbelianSubcategory.isLimitKernelFork",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean",
+  "kind": "def",
+  "line": 150,
+  "labels": [
+   "prop:kernels-of-admissible-arrows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.AbelianSubcategory.isLimitKernelForkOfDistTriang",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/AbelianSubcategory.lean",
+  "kind": "def",
+  "line": 217,
+  "labels": [
+   "thm:admissible-abelian-subcategories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.Localization.isTriangulated",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Triangulated.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "thm:localisation-of-triangulated-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.Localization.isTriangulated_functor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Triangulated.lean",
+  "kind": "instance",
+  "line": 204,
+  "labels": [
+   "thm:localisation-of-triangulated-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.Localization.pretriangulated",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Triangulated.lean",
+  "kind": "def",
+  "line": 195,
+  "labels": [
+   "thm:localisation-of-triangulated-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Triangulated.Octahedron",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Triangulated.lean",
@@ -46432,6 +50988,19 @@
   "line": 70,
   "labels": [
    "def:triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.Octahedron.map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "def",
+  "line": 307,
+  "labels": [
+   "thm:transfer-of-triangulated-structures"
   ],
   "sha256": null,
   "group": 2,
@@ -46464,13 +51033,170 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Triangulated.SpectralObject",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/SpectralObject.lean",
+  "kind": "structure",
+  "line": 45,
+  "labels": [
+   "def:spectral-object-in-a-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.SpectralObject.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/SpectralObject.lean",
+  "kind": "structure",
+  "line": 200,
+  "labels": [
+   "def:spectral-object-in-a-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Triangulated.SpectralObject.mapHomologicalFunctor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/SpectralObject.lean",
   "kind": "def",
   "line": 246,
   "labels": [
+   "prop:images-of-spectral-objects",
    "thm:spectral-sequence-of-a-derived-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.SpectralObject.mapTriangulatedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/SpectralObject.lean",
+  "kind": "def",
+  "line": 185,
+  "labels": [
+   "prop:images-of-spectral-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.SpectralObject.precomp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/SpectralObject.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "prop:images-of-spectral-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.SpectralObject.triangle",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/SpectralObject.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "def:spectral-object-in-a-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.SpectralObject.triangle_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/SpectralObject.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "def:spectral-object-in-a-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.SpectralObject.δ_naturality",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/SpectralObject.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "def:spectral-object-in-a-triangulated-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "structure",
+  "line": 54,
+  "labels": [
+   "def:t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.Heart",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Heart.lean",
+  "kind": "class",
+  "line": 58,
+  "labels": [
+   "def:heart-of-a-t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.bounded",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "def",
+  "line": 260,
+  "labels": [
+   "def:bounded-objects-of-a-t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.descTruncGE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "def",
+  "line": 577,
+  "labels": [
+   "thm:truncation-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.exists_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "prop:translates-of-a-t-structure"
   ],
   "sha256": null,
   "group": 2,
@@ -46490,6 +51216,253 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Triangulated.TStructure.ge_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "prop:translates-of-a-t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.heart",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Heart.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:heart-of-a-t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isGE_iff_isIso_truncGEπ_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 465,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isGE_iff_isZero_truncLE_obj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "lemma",
+  "line": 247,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isGE_iff_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 594,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isGE_shift_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "lemma",
+  "line": 225,
+  "labels": [
+   "prop:translates-of-a-t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isGE₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 608,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isIso_truncGE_map_truncGEπ_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 743,
+  "labels": [
+   "thm:composition-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isIso_truncLE_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "lemma",
+  "line": 307,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isIso_truncLE_map_truncLEι_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "lemma",
+  "line": 369,
+  "labels": [
+   "thm:composition-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isIso₁_truncLE_map_of_isGE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "lemma",
+  "line": 346,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isIso₂_truncGE_map_of_isLE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 703,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isLE_iff_isIso_truncLEι_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "lemma",
+  "line": 228,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isLE_iff_isZero_truncGT_obj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "lemma",
+  "line": 242,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isLE_iff_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 588,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isLE_shift_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "lemma",
+  "line": 217,
+  "labels": [
+   "prop:translates-of-a-t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.isLE₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 600,
+  "labels": [
+   "thm:orthogonality-for-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.le_monotone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "prop:translates-of-a-t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.liftTruncLE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "def",
+  "line": 275,
+  "labels": [
+   "thm:truncation-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Triangulated.TStructure.liftTruncLE_ι",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
@@ -46503,13 +51476,105 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Triangulated.TStructure.mem_heart_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Heart.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "def:heart-of-a-t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.minus",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "def",
+  "line": 254,
+  "labels": [
+   "def:bounded-objects-of-a-t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.onBounded",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Induced.lean",
+  "kind": "abbrev",
+  "line": 148,
+  "labels": [
+   "thm:induced-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.onMinus",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Induced.lean",
+  "kind": "abbrev",
+  "line": 145,
+  "labels": [
+   "thm:induced-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.onPlus",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Induced.lean",
+  "kind": "abbrev",
+  "line": 142,
+  "labels": [
+   "thm:induced-t-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.plus",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "def",
+  "line": 257,
+  "labels": [
+   "def:bounded-objects-of-a-t-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Triangulated.TStructure.spectralObject",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/TStructure/SpectralObject.lean",
   "kind": "def",
   "line": 131,
   "labels": [
+   "thm:spectral-object-of-truncations",
    "thm:spectral-sequence-of-a-derived-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.spectralObjectFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/SpectralObject.lean",
+  "kind": "def",
+  "line": 151,
+  "labels": [
+   "thm:spectral-object-of-truncations"
   ],
   "sha256": null,
   "group": 2,
@@ -46529,13 +51594,105 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Triangulated.TStructure.triangleLEGE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "def",
+  "line": 185,
+  "labels": [
+   "thm:truncation-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Triangulated.TStructure.triangleLEGE_distinguished",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
   "kind": "lemma",
   "line": 198,
   "labels": [
+   "thm:truncation-functors",
    "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.triangleLTLTGELT",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "def",
+  "line": 808,
+  "labels": [
+   "thm:composition-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.triangleLTLTGELT_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 812,
+  "labels": [
+   "thm:composition-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.triangle_iso_exists",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "thm:truncation-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.triangle_map_exists",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "thm:truncation-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.triangle_map_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "thm:truncation-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.triangleω₁δ_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/SpectralObject.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "thm:spectral-object-of-truncations"
   ],
   "sha256": null,
   "group": 2,
@@ -46548,7 +51705,60 @@
   "kind": "def",
   "line": 240,
   "labels": [
+   "thm:truncation-functors",
    "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.truncGELTIsoLTGE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "def",
+  "line": 853,
+  "labels": [
+   "thm:composition-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.truncGELTToLTGE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "def",
+  "line": 766,
+  "labels": [
+   "thm:composition-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.truncGELTToLTGE_app_pentagon",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 774,
+  "labels": [
+   "thm:composition-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.truncGELTToLTGE_app_pentagon_uniqueness",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 779,
+  "labels": [
+   "thm:composition-of-truncations"
   ],
   "sha256": null,
   "group": 2,
@@ -46561,6 +51771,7 @@
   "kind": "def",
   "line": 251,
   "labels": [
+   "thm:truncation-functors",
    "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
@@ -46574,6 +51785,7 @@
   "kind": "def",
   "line": 41,
   "labels": [
+   "thm:truncation-functors",
    "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
@@ -46587,6 +51799,7 @@
   "kind": "def",
   "line": 85,
   "labels": [
+   "thm:truncation-functors",
    "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
@@ -46601,8 +51814,22 @@
   "line": 244,
   "labels": [
    "prop:ext-in-low-degrees",
+   "prop:translates-of-a-t-structure",
    "thm:objects-in-the-derived-category",
    "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.ιHeart",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Heart.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:heart-of-a-t-structure"
   ],
   "sha256": null,
   "group": 2,
@@ -46616,6 +51843,318 @@
   "line": 582,
   "labels": [
    "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.ω₁",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/SpectralObject.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "thm:spectral-object-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/TwoSquare.lean",
+  "kind": "abbrev",
+  "line": 49,
+  "labels": [
+   "def:exact-square"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.CostructuredArrowDownwards",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Basic.lean",
+  "kind": "abbrev",
+  "line": 103,
+  "labels": [
+   "def:exact-square"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.GuitartExact",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Basic.lean",
+  "kind": "class",
+  "line": 209,
+  "labels": [
+   "def:exact-square"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.GuitartExact.hComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/HorizontalComposition.lean",
+  "kind": "instance",
+  "line": 88,
+  "labels": [
+   "thm:composition-of-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.GuitartExact.hComp_iff_of_essSurj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/HorizontalComposition.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "thm:composition-of-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.GuitartExact.of_hComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/HorizontalComposition.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "thm:composition-of-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.GuitartExact.of_vComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/VerticalComposition.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "thm:composition-of-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.GuitartExact.prod",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Prod.lean",
+  "kind": "instance",
+  "line": 98,
+  "labels": [
+   "prop:products-of-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.GuitartExact.quotient_of_nonempty_leftHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Quotient.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "prop:exact-squares-and-homotopies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.GuitartExact.quotient_of_nonempty_rightHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Quotient.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:exact-squares-and-homotopies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.GuitartExact.vComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/VerticalComposition.lean",
+  "kind": "instance",
+  "line": 108,
+  "labels": [
+   "thm:composition-of-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.GuitartExact.vComp_iff_of_essSurj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/VerticalComposition.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "thm:composition-of-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.StructuredArrowRightwards",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Basic.lean",
+  "kind": "abbrev",
+  "line": 97,
+  "labels": [
+   "def:exact-square"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.guitartExact_iff_final",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Basic.lean",
+  "kind": "lemma",
+  "line": 242,
+  "labels": [
+   "thm:criteria-for-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.guitartExact_iff_initial",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Basic.lean",
+  "kind": "lemma",
+  "line": 259,
+  "labels": [
+   "thm:criteria-for-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.guitartExact_iff_isConnected_downwards",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Basic.lean",
+  "kind": "lemma",
+  "line": 218,
+  "labels": [
+   "thm:criteria-for-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.guitartExact_iff_isConnected_rightwards",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Basic.lean",
+  "kind": "lemma",
+  "line": 213,
+  "labels": [
+   "thm:criteria-for-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.guitartExact_of_isEquivalence_of_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Basic.lean",
+  "kind": "instance",
+  "line": 273,
+  "labels": [
+   "prop:examples-of-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.guitartExact_of_isEquivalence_of_isIso'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Opposite.lean",
+  "kind": "instance",
+  "line": 111,
+  "labels": [
+   "prop:examples-of-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.guitartExact_op_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Opposite.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "thm:criteria-for-exact-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.isIso_lanBaseChange_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/KanExtension.lean",
+  "kind": "instance",
+  "line": 279,
+  "labels": [
+   "thm:exactness-by-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.lanBaseChange",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/KanExtension.lean",
+  "kind": "def",
+  "line": 260,
+  "labels": [
+   "thm:exactness-by-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.TwoSquare.overPost",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GuitartExact/Over.lean",
+  "kind": "abbrev",
+  "line": 51,
+  "labels": [
+   "prop:examples-of-exact-squares"
   ],
   "sha256": null,
   "group": 2,
@@ -47032,6 +52571,19 @@
   "line": 116,
   "labels": [
    "prop:category-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.areEqualizedByLocalization_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
+  "kind": "lemma",
+  "line": 515,
+  "labels": [
+   "thm:localisation-and-quotient-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -48885,6 +54437,19 @@
   "line": 76,
   "labels": [
    "prop:subterminal-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isTriangulated_of_essSurj_mapComposableArrows_two",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Functor.lean",
+  "kind": "lemma",
+  "line": 326,
+  "labels": [
+   "thm:transfer-of-triangulated-structures"
   ],
   "sha256": null,
   "group": 2,
@@ -68389,6 +73954,7 @@
   "kind": "def",
   "line": 33,
   "labels": [
+   "ex:t-structures",
    "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
@@ -68480,6 +74046,7 @@
   "kind": "lemma",
   "line": 89,
   "labels": [
+   "ex:t-structures",
    "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
@@ -68519,6 +74086,7 @@
   "kind": "lemma",
   "line": 106,
   "labels": [
+   "ex:t-structures",
    "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
@@ -95756,6 +101324,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomRel.FactorsThroughLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Quotient.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "thm:localisation-and-quotient-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomRel.FactorsThroughLocalization.isLocalizedEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Quotient.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "thm:localisation-and-quotient-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomRel.IsCompatibleWithShift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Shift/Quotient.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "thm:induced-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homeomorph",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homeomorph/Defs.lean",
@@ -98117,6 +103724,7 @@
   "kind": "def",
   "line": 281,
   "labels": [
+   "thm:derivability-structures-for-model-categories",
    "thm:homotopy-category-replacements"
   ],
   "sha256": null,
@@ -98338,6 +103946,7 @@
   "kind": "def",
   "line": 282,
   "labels": [
+   "thm:derivability-structures-for-model-categories",
    "thm:homotopy-category-replacements"
   ],
   "sha256": null,
@@ -99621,6 +105230,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomotopyCategory.Plus.isRightDerivabilityStructure",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/DerivabilityStructureInjectives.lean",
+  "kind": "instance",
+  "line": 312,
+  "labels": [
+   "ex:derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HomotopyCategory.Plus.quotient",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean",
@@ -99876,6 +105498,7 @@
   "kind": "lemma",
   "line": 69,
   "labels": [
+   "ex:verdier-quotients",
    "thm:acyclic-complexes-in-the-homotopy-category"
   ],
   "sha256": null,
