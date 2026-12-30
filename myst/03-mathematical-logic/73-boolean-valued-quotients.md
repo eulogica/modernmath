@@ -25,7 +25,7 @@ This page contains:
 - [](#sec-two-valued-names): valuations, and names over the algebra $\{0,1\}$.
 
 On this page $B$ is a complete Boolean algebra, and the conventions of Pages
-{prf:ref}`sec-boolean-valued-names` and {prf:ref}`sec-boolean-values-formulas` are in force. Filters
+[](#sec-boolean-valued-names) and [](#sec-boolean-values-formulas) are in force. Filters
 in $B$, which may be equal to $B$, and prime filters are as in {prf:ref}`def-lattice-filter`. The
 prime filters in $B$ are also called ultrafilters: a proper filter $F$ is prime if and only if for
 every $b\in B$ it contains $b$ or $\neg b$. Indeed, $b\vee\neg b=1\in F$; and if $a\vee b\in F$ and
@@ -297,7 +297,7 @@ shows that over the algebra $\{0,1\}$ the names are the canonical names of the s
 the weights of a name are not allowed to be $0$ (Section 4, p. 157 of {cite}`Vopenka1967`).
 
 The theorem is the analogue of Łoś's theorem on ultraproducts ({prf:ref}`thm-los`); the History of
-Page {prf:ref}`sec-ultraproducts-compactness` treats the origin of that theorem. The word *full*,
+Page [](#sec-ultraproducts-compactness) treats the origin of that theorem. The word *full*,
 and the remark that a sentence whose value is not $0$ is consistent, are taken from Jech (p. 208 of
 {cite}`Jech2003`). Kunen mentions the quotients $V^B/G$ by an ultrafilter that need not be generic,
 and says that they are almost never well-founded (p. 235 of {cite}`Kunen1980`). Hamkins and Seabold
