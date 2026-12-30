@@ -51,10 +51,10 @@
       Hilbert's irreducibility theorem, and field arithmetic.
 12Fxx:
   title: Field extensions
-  topics: algebraic extensions and the Galois correspondence
+  topics: algebraic extensions, the Galois correspondence, and transcendence bases
   description: >-
     Field extensions: minimal polynomials, splitting fields, algebraic closures, separable
-    extensions, and the Galois correspondence.
+    extensions, the Galois correspondence, and transcendence bases.
   about:
     - >-
       An element of an [algebraic extension](12-field-theory/04-algebraic-extensions) has a
@@ -71,6 +71,12 @@
       questions about these fields become questions about a finite group. The pages build on
       each other in this order. Galois groups of infinite extensions are on the page about
       [profinite groups](20-group-theory/03-profinite-groups).
+    - >-
+      An extension that is not algebraic contains elements between which there is no polynomial
+      relation. A maximal set of such elements is a
+      [transcendence basis](12-field-theory/14-transcendence-degree), and the number of its
+      elements, the transcendence degree, measures how far the extension is from an algebraic
+      one.
 12Gxx:
   title: Homological methods (field theory)
   topics: MSC2020 subjects
