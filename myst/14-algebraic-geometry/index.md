@@ -1,5 +1,5 @@
 ---
-description: "Algebraic geometry: the prime spectrum of a commutative ring, the Zariski topology, maps of spectra, and the structure sheaf; elliptic curves given by Weierstrass equations and their group law."
+description: "Algebraic geometry: the prime spectrum of a commutative ring, the Zariski topology, maps of spectra, and the structure sheaf; affine, projective, and complete varieties; elliptic curves given by Weierstrass equations and their group law."
 ---
 
 (sec-about-algebraic-geometry)=
@@ -13,7 +13,8 @@ in it. Permanent tags assigned in this area begin with O.
 
 * [14Axx Foundations of algebraic geometry](https://modernmath.com/msc/14Axx/): the
   prime spectrum of a commutative ring with the Zariski topology, the maps between
-  spectra, and the structure sheaf.
+  spectra, and the structure sheaf; affine, projective, and general algebraic varieties over an
+  algebraically closed field, their products, and complete varieties.
 * [14Bxx Local theory in algebraic geometry](https://modernmath.com/msc/14Bxx/):
   singularities and their deformations, infinitesimal methods, local cohomology, and the
   local structure of morphisms.
@@ -48,8 +49,8 @@ in it. Permanent tags assigned in this area begin with O.
   determinantal varieties, Grassmannians and flag manifolds, homogeneous spaces,
   rational and rationally connected varieties, toric varieties, and character varieties.
 * [14Nxx Projective and enumerative algebraic geometry](https://modernmath.com/msc/14Nxx/):
-  secant varieties, enumerative problems, Schubert calculus, arrangements of linear
-  subspaces, varieties of low degree, and Gromov–Witten invariants.
+  the Segre and Veronese embeddings, products of projective varieties, hypersurface sections,
+  and rational normal curves.
 * [14Pxx Real algebraic and real-analytic geometry](https://modernmath.com/msc/14Pxx/):
   real algebraic, semialgebraic, and semi-analytic sets, Nash functions, and the
   topology of real varieties.
@@ -69,13 +70,16 @@ fractions](#sec-prime-ideals-and-localisation). The topological properties of sp
 in general on the page on [spectral spaces](#sec-spectral-spaces), and sheaves on the page on
 [presheaves and sheaves on a space](#sec-sheaves-on-spaces). Algebraic sets, the zero sets of
 polynomials, and Hilbert's Nullstellensatz are on [a page of the area Commutative
-algebra](#sec-nullstellensatz). The pages on elliptic curves do not use the prime spectrum. They need the
+algebra](#sec-nullstellensatz). The pages on varieties begin with [affine
+varieties](#sec-affine-varieties), rest on these results, and do not use the prime spectrum. They use
+[graded rings](#sec-graded-rings-and-modules) for the projective varieties. The pages on elliptic curves do not use the prime spectrum either. They need the
 page on [separable extensions of fields](#sec-separable-extensions), and the proof of the group law uses
 the [invertible fractional ideals](#sec-dedekind-domains) of an integral domain.
 
 **Conventions.** Rings are commutative and have an identity element $1$, and homomorphisms of
 rings preserve $1$. The zero ring is allowed, and its spectrum is empty. A quasi-compact space is
-called compact, whether it is a Hausdorff space or not.
+called compact, whether it is a Hausdorff space or not. Varieties are sets of points over an algebraically closed field. They can be
+reducible.
 
 ```{toctree}
 :maxdepth: 1
@@ -92,7 +96,8 @@ general Weierstrass equation, which hold in every characteristic, are in the sur
 elliptic curves that Tate published in 1974 (Section 2 of {cite}`Tate1974`). The histories of the pages
 give the details.
 
-The page on the prime spectrum follows the book of Görtz and Wedhorn {cite:p}`GortzWedhorn2020`. The
+The page on the prime spectrum follows the book of Görtz and Wedhorn {cite:p}`GortzWedhorn2020`. The definition of an algebraic
+variety by gluing, with sheaves of functions, is that of Serre {cite:p}`Serre1955`. The
 proof of the group law is that of Angdinata and Xu {cite:p}`AngdinataXu2023`.
 
 % formalisation-note
