@@ -70,7 +70,9 @@
       group and every rank there are only finitely many of them up to isomorphism, by the
       Jordan–Zassenhaus theorem, and an algorithm lists them. Another algorithm decides whether
       one lattice [maps onto](20-group-theory/46-surjections-between-lattices) another one by a
-      homomorphism that commutes with the action of the group.
+      homomorphism that commutes with the action of the group. A positive answer has a short
+      [certificate](20-group-theory/50-certificates-for-lattice-isomorphisms), although every
+      such homomorphism may have entries with very many digits.
     - >-
       This sub-area is also for group rings and their modules, Hecke algebras, integral,
       \(p\)-adic, modular, and projective representations, and the representations of
@@ -139,7 +141,10 @@
       given virtually abelian group, and one can compute how large its
       [images](20-group-theory/48-images-in-virtually-abelian-groups) in such a group can be.
       Under [further conditions](20-group-theory/49-undecidable-constraints-on-epimorphisms) on
-      the homomorphisms these questions can become undecidable.
+      the homomorphisms these questions can become undecidable. The questions that can be
+      decided have a
+      [complexity](20-group-theory/51-complexity-of-epimorphisms): several of them are complete
+      for the class NP.
     - >-
       The [word metric](20-group-theory/16-cayley-graphs) of a finite set of generators makes
       a group a metric space, whose geometry is well defined up to

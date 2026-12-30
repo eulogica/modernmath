@@ -84,14 +84,18 @@
       ordered sets, and orders, representation type, and Auslander–Reiten sequences.
 16Hxx:
   title: Associative algebras and orders
-  topics: MSC2020 subjects
+  topics: orders in semisimple algebras
   description: >-
-    Separable algebras, such as quaternion and Azumaya algebras, and the orders in them: the
-    sub-area 16Hxx of MSC2020 and its subjects.
+    Associative algebras and orders: orders in semisimple algebras over the rational numbers,
+    their discriminants, and the maximal orders.
   about:
     - >-
-      This sub-area is for separable algebras, such as quaternion and Azumaya algebras, and
-      the orders in them.
+      An [order](16-associative-rings/36-orders-in-semisimple-algebras) in a finite-dimensional
+      algebra over the rational numbers is a subring generated, as an abelian group, by a basis
+      of the algebra. The integral group ring of a finite group is an example. The discriminant
+      of an order measures how far the order is from being maximal.
+    - >-
+      This sub-area is also for separable algebras, such as quaternion and Azumaya algebras.
 16Kxx:
   title: Division rings and semisimple Artin rings
   topics: division rings and the Brauer group
@@ -109,7 +113,9 @@
       A [central simple algebra](16-associative-rings/09-central-simple-algebras) over a field
       is a finite-dimensional simple algebra whose centre is this field, and it is a matrix
       algebra over a division algebra. The classes of these algebras form the Brauer group of
-      the field.
+      the field. The [reduced norm](16-associative-rings/35-reduced-norm) extends the
+      determinant of matrices to all these algebras. For the real quaternions it is the sum of
+      the squares of the four coordinates.
 16Lxx:
   title: Local rings and generalizations
   topics: MSC2020 subjects

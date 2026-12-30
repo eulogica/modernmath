@@ -2571,3 +2571,199 @@ ex:dual-lattices:
       discriminant, for the discriminants 4d and d; the dual of the ring of
       integers in (3) is its inverse.
     checked: 2026-12-27
+
+def:prime-counting-function:
+  - decl: [Nat.primeCounting, Nat.prime_nth_prime, "Nat.primeCounting'_nth_eq"]
+    match: definition
+    note: >-
+      Nat.primeCounting n is the number of the prime numbers p ≤ n, for a natural number n. So π(x) is
+      Nat.primeCounting ⌊x⌋₊ for a real number x ≥ 0. The k-th prime number is Nat.nth Nat.Prime (k − 1),
+      because the count starts from 0. The last declaration says that exactly n prime numbers are smaller
+      than Nat.nth Nat.Prime n.
+    checked: 2026-12-29
+
+prop:prime-counting-lower-bound:
+  - decl: [Chebyshev.pi_ge_of_four_le, Chebyshev.pi_ge]
+    match: general
+    note: >-
+      The first declaration says that π(n) ≥ n log 2 / log n for n ≥ 4, which is stronger than the bound of
+      the page. The second one says that π(n) ≥ (n log 2 − log(n + 1)) / log n for all n. For n = 2 and n = 3
+      it gives π(n) > 0, hence π(n) ≥ 1, and this implies the bound of the page. The first inequality of the
+      page is the bound multiplied by log n, after the exponential function has been applied.
+    checked: 2026-12-29
+
+cor:kth-prime-bound:
+  - decl: Nat.isEquivalent_nth_prime
+    source: tauceti
+    match: related
+    note: >-
+      The prime number Nat.nth Nat.Prime n, where the count starts from 0, is asymptotically equal to
+      n log n. This is a consequence of the prime number theorem. It gives the inequality of the page for
+      all large k, without a bound from which on it holds. No declaration with the explicit bound was found.
+    checked: 2026-12-29
+
+cor:prime-avoiding-integer:
+  - decl: Nat.card_primeFactors_mul_log_two_le
+    source: tauceti
+    match: related
+    note: >-
+      The number of the different prime divisors of a natural number n, multiplied by log 2, is at most log n.
+      This is the bound for the number of prime divisors in the proof of (2). No declaration that gives a small
+      prime number outside a finite set, or one that does not divide a given integer, was found.
+    checked: 2026-12-29
+
+def:ramified-real-place:
+  - decl: [TauCeti.QuaternionAlgebra.IsRamifiedAtReal, TauCeti.QuaternionAlgebra.isRamifiedAtReal_iff_isEmpty_algEquiv_matrix]
+    source: tauceti
+    match: partial
+    note: >-
+      Only for quaternion algebras ℍ[F,a,b] given by units a and b of a field F. Ramification at a real
+      place is defined by the real Hilbert symbol of the images of a and b, and the second declaration shows that
+      it holds exactly when the real algebra at that place is not isomorphic to M₂(ℝ), which is the definition
+      used here for degree 2. Central simple algebras of other degrees, the algebras at the primes, and their
+      reduced norms are not covered.
+    checked: 2026-12-29
+  - decl: TauCeti.QuaternionAlgebra.IsTotallyDefinite
+    source: tauceti
+    match: partial
+    note: >-
+      Totally definite quaternion algebras ℍ[K,a,b,c] given by structure constants over a field K: the field is
+      totally real, it has a real embedding, and the algebra becomes the Hamilton quaternions at every real
+      embedding. For a number field the existence of a real embedding follows from total reality, so for the
+      algebras of this form the notion agrees with item (2).
+    checked: 2026-12-29
+
+prop:totally-definite-finite:
+  - decl: QuaternionAlgebra.posDef_normForm_of_neg
+    source: tauceti
+    match: partial
+    note: >-
+      The norm form of a quaternion algebra ℍ[R,a,b] over an ordered commutative ring R is positive definite when
+      a < 0 and b < 0. Over ℚ this is item (1) for the rational quaternion algebras of this form, where the trace
+      from K to ℚ is the identity. Number fields other than ℚ, the bound of item (2), and the finiteness of item (3)
+      are not covered.
+    checked: 2026-12-29
+  - decl: [TauCeti.QuaternionAlgebra.normOne_hurwitzOrder, TauCeti.QuaternionAlgebra.card_units_hurwitzOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      For the Hurwitz order of the rational quaternions, which consists of the quaternions whose four coordinates are
+      all integers or all halves of odd integers, the units are exactly the elements of reduced norm 1, and there are 24 of them. This is item (3) for this one order.
+    checked: 2026-12-29
+
+thm:strong-approximation-norm-one:
+  - decl: NumberField.AdeleRing.dense_range_algebraMap_add_supported
+    source: tauceti
+    match: related
+    note: >-
+      Strong approximation for the additive group of a number field: when a nonempty set of finite places is
+      left out, the field is dense in the remaining adelic points. The group of the elements of reduced norm 1 of a
+      central simple algebra is not covered.
+    checked: 2026-12-29
+
+def:cyclotomic-field:
+  - decl: [IsCyclotomicExtension, CyclotomicField, Complex.isPrimitiveRoot_exp]
+    match: definition
+    note: >-
+      Mathlib defines an extension L of K to be cyclotomic for a set S of positive integers if L contains a primitive
+      n-th root of unity for each n in S and is generated over K by such roots, and CyclotomicField n K is a
+      splitting field of the cyclotomic polynomial. These are abstract fields, not subfields of the complex numbers;
+      Complex.isPrimitiveRoot_exp says that exp(2 pi i / n) is a primitive n-th root of unity in the complex numbers.
+    checked: 2026-12-29
+
+prop:cyclotomic-field-galois:
+  - decl: [Polynomial.cyclotomic.irreducible_rat, IsCyclotomicExtension.Rat.finrank, IsCyclotomicExtension.Rat.galEquivZMod,
+      IsCyclotomicExtension.autEquivPow]
+    match: partial
+    note: >-
+      The declarations give the irreducibility of the cyclotomic polynomial over the rational numbers, the degree
+      phi(n) of an n-th cyclotomic extension of the rational numbers, and the isomorphism of its Galois group with the
+      units of ZMod n that sends sigma to the class a with sigma(zeta) = zeta^a. The integral basis of Z[zeta], the
+      restriction of embeddings of subfields, complex conjugation, and item (5) are not stated in these declarations.
+    checked: 2026-12-29
+
+prop:cyclotomic-roots-of-unity:
+  - decl: [IsCyclotomicExtension.Rat.torsionOrder_eq, IsPrimitiveRoot.exists_pow_or_neg_mul_pow_of_isOfFinOrder]
+    match: partial
+    note: >-
+      The order of the torsion subgroup of the units of an n-th cyclotomic field is n for even n and 2n for odd n; this is
+      the first declaration. The second one says for odd n that every root of unity in the field is zeta^r or -zeta^r with
+      r < n, where zeta is a primitive n-th root of unity. The list of the elements for even n is not stated.
+    checked: 2026-12-29
+
+prop:one-minus-zeta:
+  - decl: [IsPrimitiveRoot.geom_sum_isUnit, IsPrimitiveRoot.associated_sub_one_pow_sub_one_of_coprime,
+      Polynomial.eval_one_cyclotomic_prime_pow, Polynomial.eval_one_cyclotomic_of_not_isPrimePow,
+      IsPrimitiveRoot.isUnit_sub_one_of_not_isPrimePow, Real.mul_le_sin]
+    match: partial
+    note: >-
+      For a primitive n-th root zeta with n at least 2 and j coprime to n, the geometric sum 1 + zeta + ... + zeta^(j-1)
+      is a unit, and zeta - 1 and zeta^j - 1 are associated; this is item (1). The values of the cyclotomic polynomial
+      at 1 for prime powers and for numbers that are not prime powers, and the fact that zeta - 1 is a unit when n is not
+      a prime power, give item (2) except for the product formula. Real.mul_le_sin is the inequality 2x/pi <= sin x for
+      0 <= x <= pi/2 used in item (4). Item (3) and the bound for the logarithm in item (4) are not stated.
+    checked: 2026-12-29
+
+prop:prime-power-cyclotomic:
+  - decl: [IsCyclotomicExtension.Rat.isPrime_span_zeta_sub_one, IsCyclotomicExtension.Rat.absNorm_span_zeta_sub_one,
+      IsCyclotomicExtension.Rat.associated_norm_zeta_sub_one, IsCyclotomicExtension.Rat.map_eq_span_zeta_sub_one_pow,
+      IsCyclotomicExtension.Rat.ncard_primesOver_of_prime_pow, IsCyclotomicExtension.Rat.eq_span_zeta_sub_one_of_liesOver,
+      IsCyclotomicExtension.Rat.ramificationIdx_eq_of_prime_pow, IsCyclotomicExtension.Rat.inertiaDeg_eq_of_prime_pow]
+    match: partial
+    note: >-
+      In a cyclotomic field of prime power order the ideal generated by zeta - 1 is prime of absolute norm p, the norm
+      of zeta - 1 is associated with p, the ideal generated by p is a power of this prime ideal with exponent the degree
+      of the field, and it is the only prime ideal above p, with ramification index the degree and inertia degree 1. The
+      declarations use zeta - 1 instead of 1 - zeta, give the norm only up to sign, and do not give the factorisation
+      p = epsilon (1 - zeta)^N with an explicit unit epsilon of Z[zeta].
+    checked: 2026-12-29
+
+lem:cyclotomic-power-basis-discriminant:
+  - decl: [IsCyclotomicExtension.Rat.discr, IsCyclotomicExtension.Rat.natAbs_discr]
+    match: related
+    note: >-
+      Mathlib computes the discriminant of an n-th cyclotomic field exactly; its absolute value is n^phi(n) divided by
+      the product of p^(phi(n)/(p-1)) over the primes p dividing n. Together with the ring of integers this implies the
+      lemma, but the lemma is used on the page to prove that the ring of integers is Z[zeta].
+    checked: 2026-12-29
+
+thm:cyclotomic-integers:
+  - decl: [IsCyclotomicExtension.Rat.isIntegralClosure_adjoin_singleton, IsPrimitiveRoot.integralPowerBasis]
+    match: partial
+    note: >-
+      For a primitive n-th root zeta in an n-th cyclotomic field K of the rational numbers, Z[zeta] is the integral
+      closure of Z in K, and the powers of zeta give an integral power basis. Item (2) on the subfields and the
+      divisibility of the discriminant are not stated in these declarations.
+    checked: 2026-12-29
+
+def:circular-units:
+  - decl: [TauCeti.cyclotomicNumbers, TauCeti.cyclotomicUnits]
+    source: tauceti
+    match: definition
+    note: >-
+      Tau Ceti defines the circular numbers for an element zeta of a field and a number N as the subgroup of units of the
+      field generated by -1, zeta, and the numbers 1 - zeta^b with 0 < b < N, and the circular units as the integral units
+      whose images are circular numbers. If zeta is a primitive N-th root of unity and generates the field over the
+      rational numbers, the subgroup generated by -1 and zeta is the group of roots of unity of the field, so this is the
+      group of the page.
+    checked: 2026-12-29
+
+cor:small-units-subfields:
+  - decl: TauCeti.map_cyclotomicUnits_eq_closure_cyclotomicRatio
+    source: tauceti
+    match: related
+    note: >-
+      For a primitive p^a-th root zeta, the circular units of K are generated by -1, zeta, and the quotients
+      (zeta^c - 1)/(zeta - 1) with c coprime to p. This is a generating set for the circular units in the prime power
+      case, different from the set U_n of the page; the bounds, the general n, and the norms to subfields are not
+      treated.
+    checked: 2026-12-29
+
+ex:fifth-cyclotomic-units:
+  - decl: [TauCeti.NumberField.FifthCyclotomic.torsionOrder_eq_ten, TauCeti.NumberField.FifthCyclotomic.units_rank_eq_one]
+    source: tauceti
+    match: partial
+    note: >-
+      For a fifth cyclotomic field the group of roots of unity has 10 elements and the unit group has rank 1. The unit
+      (1 + sqrt 5)/2 as a fundamental unit, the circularity of all units, and item (3) are not stated.
+    checked: 2026-12-29

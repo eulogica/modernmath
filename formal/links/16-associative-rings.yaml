@@ -1927,3 +1927,302 @@ thm:normal-form-in-free-products-of-algebras:
       the basis in (3) were found neither in Tau Ceti nor in Mathlib; both follow from
       (1).
     checked: 2026-12-27
+
+lem:scalar-extension-central-simple:
+  - decl: [Algebra.IsCentral.baseChange, TauCeti.isSimpleRing_baseChange_iff, IsSimpleRing.isSquare_finrank, IsSimpleRing.nonempty_algEquiv_matrix_baseChange_of_isSepClosed, TauCeti.Algebra.isSplittingField_of_finrank_eq_deg, TauCeti.Algebra.exists_isSplittingField_finiteDimensional_isSeparable]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2) are covered: extension of scalars along a field extension preserves centrality and simplicity, the dimension is a
+      square, and over a separably closed extension the algebra is a matrix algebra whose size is the square root of the dimension. For item (4)
+      a subfield whose degree over K is the degree of the algebra is a splitting field, and every such algebra has a finite separable splitting
+      field; that a division algebra has a separable maximal subfield is not part of these declarations. Item (3), that every homomorphism
+      into matrices of the right size extends to an isomorphism, is not stated.
+    checked: 2026-12-29
+
+def:degree-and-splitting-field:
+  - decl: [TauCeti.Algebra.deg, TauCeti.Algebra.IsSplittingField, TauCeti.Algebra.isSplittingField_iff_deg]
+    source: tauceti
+    match: definition
+    note: >-
+      The degree is defined for every algebra as the integer square root of the dimension, which is the degree of the page for central simple algebras.
+      A field L splits A if L ⊗ A is isomorphic to a matrix algebra over L of some size, and the last declaration says that this size may be
+      taken to be the degree. The page speaks of homomorphisms from the algebra into matrices over L, which is equivalent by
+      Lemma~\ref{lem:scalar-extension-central-simple}(3).
+    checked: 2026-12-29
+
+thm:reduced-characteristic-polynomial:
+  - decl: [TauCeti.Algebra.algebraMap_reducedTrace, TauCeti.Algebra.trace_mulLeft_eq_deg_mul_reducedTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      Only the coefficient of degree d - 1, the reduced trace: it is an element of K whose image in L is the trace of the matrix of 1 ⊗ a, for every field
+      extension L and every isomorphism of L ⊗ A with a matrix algebra over L, and the trace of the left multiplication is the degree times the
+      reduced trace. The proof there uses the Skolem-Noether theorem and Galois theory over a separable closure.
+    checked: 2026-12-29
+
+def:reduced-characteristic-polynomial:
+  - decl: TauCeti.Algebra.reducedTrace
+    source: tauceti
+    match: partial
+    note: >-
+      The reduced trace, as a K-linear map on a finite-dimensional central simple algebra, defined through a separable closure of K. The reduced
+      characteristic polynomial and the reduced norm of a general central simple algebra are not defined there.
+    checked: 2026-12-29
+
+ex:reduced-norm-quaternion-algebras:
+  - decl: [TauCeti.Algebra.reducedTrace_quaternionAlgebra, QuaternionAlgebra.reducedTrace_apply, QuaternionAlgebra.normForm, QuaternionAlgebra.normForm_apply_coordinates, QuaternionAlgebra.det_apply_eq_normForm_of_algEquiv_matrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The quaternion algebra has three parameters, with i² = c₁ + c₂ i and j² = c₃; the algebra of the page is the case c₂ = 0. The reduced trace is
+      2 x₀ + c₂ x₁, and it agrees with the reduced trace of central simple algebras if 2 is not 0 in K and the algebra is central and simple. The reduced norm is
+      the quadratic form with the value x star(x), given in coordinates, and for an isomorphism of the algebra with 2 × 2 matrices over the
+      same ring it is the determinant. That the algebra is split by a square root of a is not part of these declarations.
+    checked: 2026-12-29
+
+lem:newton-identities:
+  - decl: MvPolynomial.mul_esymm_eq_sum
+    match: related
+    note: >-
+      Newton's identities for the elementary symmetric polynomials and the power sums in finitely many variables over a commutative ring. The page
+      states the same identities for the coefficients of the characteristic polynomial of a matrix and the traces of its powers.
+    checked: 2026-12-29
+
+prop:reduced-norm-properties:
+  - decl: [TauCeti.Algebra.reducedTrace, TauCeti.Algebra.reducedTrace_mul_comm, TauCeti.Algebra.reducedTrace_algebraMap, TauCeti.Algebra.trace_mulLeft_eq_deg_mul_reducedTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) and the formula for the trace of the left multiplication in item (4). The statements on the reduced norm, on the reduced characteristic
+      polynomial, and on the right multiplication are not covered.
+    checked: 2026-12-29
+
+prop:reduced-norm-functoriality:
+  - decl: [TauCeti.Algebra.reducedTrace_algEquiv, TauCeti.Algebra.reducedTrace_op, TauCeti.Algebra.reducedTrace_tmul]
+    source: tauceti
+    match: partial
+    note: >-
+      The reduced trace is invariant under isomorphisms of K-algebras, takes the same values on the opposite algebra, and is compatible with an
+      extension of the ground field. Isomorphisms that are not the identity on K, matrices over a central simple algebra, the reduced
+      norm, and the reduced characteristic polynomial are not covered.
+    checked: 2026-12-29
+
+lem:determinant-restriction-of-scalars:
+  - decl: LinearMap.det_restrictScalars
+    match: partial
+    note: >-
+      The formula for the determinant, for a free module over a commutative ring S that is free as a module over a commutative ring R; this
+      is more general than the case of a finite extension of fields.
+    checked: 2026-12-29
+  - decl: LinearMap.trace_restrictScalars
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the trace, for a free module over a commutative algebra that is free over a commutative ring; again more general than the page.
+    checked: 2026-12-29
+
+prop:reduced-trace-form:
+  - decl: [TauCeti.Algebra.eq_zero_of_forall_reducedTrace_mul_eq_zero, TauCeti.Algebra.reducedTrace_mul_comm, TauCeti.Algebra.trace_mulLeft_eq_deg_mul_reducedTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      The symmetry and the nondegeneracy in item (1), and the formula of item (3). The determinant of the Gram matrix and the form over a smaller field
+      in item (2) are not covered.
+    checked: 2026-12-29
+
+prop:real-reduced-trace-signature:
+  - decl: TauCeti.nonempty_algEquiv_real_or_quaternion
+    source: tauceti
+    match: partial
+    note: >-
+      The case of division algebras in item (1): a finite-dimensional division algebra over the real numbers with centre R is isomorphic to R or to the
+      quaternions. The signature, the sign of the reduced norm, and the compactness are not covered.
+    checked: 2026-12-29
+
+def:sign-changes:
+  - decl: Polynomial.signVariations
+    match: definition
+    note: >-
+      The number of sign changes in the list of the coefficients without the zeros, for polynomials over a linearly ordered semiring; the zero
+      polynomial has the value 0.
+    checked: 2026-12-29
+
+thm:descartes-rule-of-signs:
+  - decl: Polynomial.roots_countP_pos_le_signVariations
+    match: partial
+    note: >-
+      The inequality, for polynomials over a commutative ring with a strict linear order, where the positive zeros are counted with multiplicities. The
+      statement that the difference is even is not covered.
+    checked: 2026-12-29
+
+def:reduced-norm-products:
+  - decl: [TauCeti.Algebra.semisimpleReducedTrace, TauCeti.Algebra.semisimpleReducedTrace_eq_trace_reducedTrace]
+    source: tauceti
+    match: related
+    note: >-
+      The reduced trace of a finite-dimensional semisimple algebra B over a field F of characteristic 0, with values in F. It is the sum over the simple
+      factors of the field trace from the centre of the factor to F, applied to the reduced trace of the factor over its centre; the second
+      declaration says this for a simple algebra. The page takes the reduced trace with values in the centre, for products over arbitrary fields. The reduced norm is not defined there.
+    checked: 2026-12-29
+
+def:separable-algebra:
+  - decl: [TauCeti.Algebra.semisimpleReducedTrace, TauCeti.Algebra.semisimpleReducedTrace_eq_trace_reducedTrace_of_ne_zero, Algebra.regularTraceForm]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the reduced trace over the ground field of a finite-dimensional semisimple algebra, defined through the traces of the left
+      multiplications on the isotypic components, which are divided by the degrees. So it has the meaning of the page only if the degrees are invertible
+      in the field, for example in characteristic zero. For a simple algebra whose degree over its centre is not zero in the field, the second one says that it is
+      the field trace of the reduced trace over the centre. The third one is the bilinear form of the regular trace. The notion of a separable algebra and its
+      components with their centres are not part of these declarations.
+    checked: 2026-12-29
+
+lem:trace-forms-separable-algebra:
+  - decl: [TauCeti.Algebra.trace_mulLeft_eq_idealDeg_mul_semisimpleReducedTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      Only the formula for the regular trace in item (2), for an element of one component and over a field of characteristic zero. The determinant, the
+      nondegeneracy of the form of the reduced trace, and the extension of scalars in item (3) are not covered by this declaration.
+    checked: 2026-12-29
+
+def:order-in-algebra:
+  - decl: [TauCeti.IntegralOrder.IsOrder, TauCeti.IntegralOrder.isOrder_iff_isFullLattice, TauCeti.IntegralOrder.IsMaximalOrder]
+    source: tauceti
+    match: general
+    note: >-
+      The code defines an order as a subalgebra over a commutative ring R that is finitely generated as an R-module and spans the algebra over F. For a
+      principal ideal domain R with field of fractions F this is the definition of the page. A maximal order is a maximal element among the orders. Lattices
+      over an order in a module are not part of these declarations.
+    checked: 2026-12-29
+
+prop:operations-on-orders:
+  - decl: [Submodule.leftOrder, Submodule.leftOrder_isOrder, Subalgebra.leftOrder_toSubmodule, TauCeti.IntegralOrder.isOrder_map_iff, TauCeti.IntegralOrder.isMaximalOrder_map_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The left order of a lattice is an order, for a Noetherian ring R with field of fractions F, the left order of an order is the order itself, and
+      isomorphisms of algebras preserve orders and maximal orders. This covers the parts of items (3) and (4) for left orders and for images. The orders
+      of endomorphisms in item (2), the intersection, the units in item (5), and item (6) are not covered.
+    checked: 2026-12-29
+
+ex:orders-from-lattices:
+  - decl: [TauCeti.IntegralOrder.groupRing_isOrder, TauCeti.IntegralOrder.IsOrder.matrix, TauCeti.IntegralOrder.integralClosure_isOrder_of_etale]
+    source: tauceti
+    match: partial
+    note: >-
+      The group ring of a finite monoid is an order, for every commutative ring R with an algebra F, the matrices over an order form an order, and the
+      integral closure of a suitable Noetherian domain R in an étale algebra over its field of fractions is an order, which contains item (3). The orders of
+      endomorphisms of lattices in item (2) and the orders in item (5) are not covered.
+    checked: 2026-12-29
+
+prop:order-elements-integral:
+  - decl: [TauCeti.IntegralOrder.IsOrder.isIntegral, TauCeti.IntegralOrder.toSubmodule_le_dualSubmodule_regularTraceForm]
+    source: tauceti
+    match: partial
+    note: >-
+      The elements of an order are integral over R, and over an integrally closed domain R the regular traces of products of two elements of a subalgebra of
+      integral elements are in R. The characteristic polynomials on modules and the reduced characteristic polynomial are not covered.
+    checked: 2026-12-29
+  - decl: [TauCeti.IntegralOrder.IsOrder.two_mul_re_add_mul_imI_mem_range, TauCeti.IntegralOrder.IsOrder.normForm_mem_range, TauCeti.IntegralOrder.IsOrder.isUnit_iff_reducedNorm_isUnit]
+    source: tauceti
+    match: partial
+    note: >-
+      These are for quaternion algebras only, over the field of fractions of an integrally closed domain R. The reduced trace and the reduced norm of an
+      element of an order are in R, and the element is a unit of the order if and only if its reduced norm is a unit of R, which are parts of items (2) and
+      (3). Item (4) is not covered.
+    checked: 2026-12-29
+
+def:order-discriminant:
+  - decl: [Algebra.regularDiscr, Algebra.regularDiscr_eq_regularDiscr, Algebra.regularDiscr_eq_discr]
+    source: tauceti
+    match: partial
+    note: >-
+      The code has the regular discriminant of a finite family of elements of an algebra over a commutative ring. It is the same for two bases over the
+      integers, and for a commutative algebra it is the discriminant of Mathlib. The discriminant for the reduced trace is not defined there.
+    checked: 2026-12-29
+
+prop:order-index-discriminant:
+  - decl: [Algebra.regularDiscr_eq_det_toMatrix_comp_sq_mul, Algebra.regularDiscr_ne_zero, TauCeti.IntegralOrder.toSubmodule_le_inv_det_smul_span, TauCeti.IntegralOrder.IsOrder.wellFoundedGT_overorder, TauCeti.IntegralOrder.IsOrder.exists_le_isMaximalOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      Everything is stated for the regular trace. The first declaration is the formula with the square of the determinant for two algebras with bases, one
+      embedded in the other, without the index of groups. The second one says that the regular discriminant is not zero in characteristic zero. The others
+      give a lattice that contains all orders above a given one, the ascending chain condition for these orders, and the existence of a maximal order above a
+      given order, for an integrally closed domain R, which is Noetherian in the last two, if the regular trace form is nondegenerate. The finiteness of the
+      set of orders above a given one over the integers is not covered here for noncommutative algebras.
+    checked: 2026-12-29
+
+ex:matrix-order-discriminant:
+  - decl: [TauCeti.IntegralOrder.isMaximalOrder_bot_matrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The matrices over an integrally closed domain R form a maximal order in the matrices over its field of fractions. The discriminants are not computed.
+    checked: 2026-12-29
+
+ex:hurwitz-quaternion-order:
+  - decl: [TauCeti.QuaternionAlgebra.hurwitzOrder, TauCeti.QuaternionAlgebra.isOrder_hurwitzOrder, TauCeti.QuaternionAlgebra.relIndex_standardOrder_hurwitzOrder, TauCeti.QuaternionAlgebra.le_hurwitzOrder_of_standardOrder_le, TauCeti.QuaternionAlgebra.isMaximalOrder_hurwitzOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      All claims about the two orders are proved in the code, the index, the inclusion of every order above the smaller one, and the maximality, but not the
+      values of the discriminants.
+    checked: 2026-12-29
+
+prop:maximal-order-components:
+  - decl: [TauCeti.IntegralOrder.isMaximalOrder_iff_eq_integralClosure_of_etale]
+    source: tauceti
+    match: partial
+    note: >-
+      For a commutative étale algebra over the field of fractions of a suitable Noetherian domain, a subalgebra is a maximal order if and only if it is
+      the integral closure. This is the first part of item (1). The noncommutative statements are not covered.
+    checked: 2026-12-29
+
+prop:maximal-order-local:
+  - decl: [TauCeti.IntegralOrder.isMaximalOrder_iff_forall_isMaximalAt]
+    source: tauceti
+    match: related
+    note: >-
+      The code treats commutative algebras over the rational numbers, and it uses a condition on the overrings inside the localisation in which p is
+      inverted instead of the completion at p.
+    checked: 2026-12-29
+
+prop:order-reduction-semisimple:
+  - decl: [TauCeti.isSemisimpleRing_of_nondegenerate_regularTraceForm]
+    source: tauceti
+    match: related
+    note: >-
+      An algebra over a field whose regular trace form is nondegenerate is semisimple. This gives the claim of the proposition if p does not divide the regular
+      discriminant. The case of the discriminant for the reduced trace is stronger and is not covered.
+    checked: 2026-12-29
+
+lem:unramified-extensions:
+  - decl: [TauCeti.map_normUnits_unitFiltration]
+    source: tauceti
+    match: partial
+    note: >-
+      For an unramified extension of non-Archimedean local fields, which have a finite residue field, the norm maps the i-th group of the filtration of the
+      units onto the i-th group of the ground field. For i = 0 this is item (4). The other items are not part of this declaration.
+    checked: 2026-12-29
+
+thm:local-maximal-orders:
+  - decl: [TauCeti.IntegralOrder.IsOrder.exists_le_map_innerAut_bot_matrix, TauCeti.IntegralOrder.isMaximalOrder_iff_exists_eq_map_innerAut_bot_matrix]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2) for D = F, for every principal ideal domain R with field of fractions F instead of the valuation ring of a complete field. Matrices
+      over a noncommutative division algebra and item (3) are not covered.
+    checked: 2026-12-29
+
+prop:group-ring-discriminant:
+  - decl: [TauCeti.IntegralOrder.card_smul_mem_groupRingSubalgebra, TauCeti.IntegralOrder.groupRing_not_isMaximalOrder, TauCeti.IntegralOrder.groupRing_int_not_isMaximalOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) is covered for every integrally closed domain, and also the first claim of item (4): the group ring is not a maximal order if the order of the
+      group is a unit of F but not of R, in particular over the integers for a nontrivial finite group. The discriminant in item (1) and item (3) are not
+      covered.
+    checked: 2026-12-29

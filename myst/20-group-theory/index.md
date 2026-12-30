@@ -19,7 +19,7 @@ keep it.
   automorphism groups of countable structures.
 * [20Cxx Representation theory of groups](https://modernmath.com/msc/20Cxx/):
   representations of finite groups and their characters, lattices over
-  finite groups, and the surjections between them.
+  finite groups, the surjections between them, and certificates for their isomorphisms.
 * [20Dxx Abstract finite groups](https://modernmath.com/msc/20Dxx/): finite $p$-groups
   and Sylow's theorems.
 * [20Exx Structure and classification of infinite or finite groups](https://modernmath.com/msc/20Exx/):
@@ -28,7 +28,7 @@ keep it.
 * [20Fxx Special aspects of infinite or finite groups](https://modernmath.com/msc/20Fxx/):
   generators and relations, small cancellation, solvable and nilpotent groups, virtually abelian
   groups, decision problems for finitely presented groups and for homomorphisms onto
-  virtually abelian groups, Coxeter groups, left-orderable groups and their spaces of orders, and geometric group theory
+  virtually abelian groups with their complexity, Coxeter groups, left-orderable groups and their spaces of orders, and geometric group theory
   with Cayley graphs, quasi-isometries, growth, and hyperbolic groups.
 * [20Gxx Linear algebraic groups and related topics](https://modernmath.com/msc/20Gxx/):
   transvections, and the simplicity of the projective special linear groups over fields,
