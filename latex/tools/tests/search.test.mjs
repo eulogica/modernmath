@@ -405,3 +405,13 @@ test("a query that finds something is never changed, and nonsense finds nothing"
   for (const q of ["qqxyzzyqq", "9999999", "the", ""]) assert.equal(S.find(q).query, undefined, q);
   assert.equal(S.find("qqxyzzyqq").length, 0);
 });
+
+test("area links omit the graph and atlas until the first entry exists", () => {
+  const { S } = boot({});
+  const d = { areas: [["x", "Area", "90-XX", "x/"]], entries: [] };
+  const views = () => Array.from(S.links({ type: "a", i: 0, d }), l => l[0]);
+  d.entries.push(["intro", "", "", 0, "", "", "", "", 1], ["other", "", "", 1, "", "", "", "", 0]);
+  assert.deepEqual(views(), ["read", "msc"]);
+  d.entries.push(["first", "", "", 0, "", "", "", "", 0]);
+  assert.deepEqual(views(), ["read", "graph", "msc", "atlas"]);
+});

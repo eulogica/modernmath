@@ -31,7 +31,7 @@ rank of a set is as in {prf:ref}`def-von-neumann-hierarchy`. Neither names nor v
 the order of $P$, and valuations are defined for all subsets $G$ of $P$, whether or not they are
 filters. The names on this page must be distinguished from the Boolean-valued names of
 {prf:ref}`def-boolean-valued-name`, which are functions with values in a complete Boolean algebra;
-Page {prf:ref}`sec-forcing-names-boolean-completion` compares the two.
+Page [](#sec-forcing-names-boolean-completion) compares the two.
 
 (sec-names-subnames)=
 ## Names and subnames

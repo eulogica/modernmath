@@ -16,7 +16,7 @@ keep it.
   categories, functors, natural transformations, equivalences, representable functors
   and the Yoneda lemma, limits and colimits, pullback squares, adjunctions, the adjoint
   functor theorems, comma categories, final functors, ends and coends, Kan extensions,
-  dense functors, special epimorphisms, images, subobjects, conservative functors,
+  exact squares, dense functors, special epimorphisms, images, subobjects, conservative functors,
   separating families, the Karoubi envelope, quotient categories, lifting properties
   with weak factorisation systems, filtered and sifted colimits, the Mittag-Leffler
   condition, flat functors, ind-objects, joins of categories, and category algebras.
@@ -34,8 +34,9 @@ keep it.
 * [18Exx Categorical algebra](https://modernmath.com/msc/18Exx/): additive and abelian
   categories, short complexes and the snake lemma, exact and quasi-abelian categories, regular and Barr-exact categories, the
   left heart of abelian Polish groups, the exact completion of the category of Polish
-  groups, localisation with the calculus of fractions, linear categories, matrices of
-  morphisms, additive envelopes, Freyd categories, constructions of abelian categories,
+  groups, localisation with the calculus of fractions, Bousfield localisation, derived
+  functors as Kan extensions, derivability structures, linear categories, the centre of a
+  category, matrices of morphisms, additive envelopes, Freyd categories, constructions of abelian categories,
   pseudo-elements, simple objects, exact colimits, Grothendieck categories, the
   Gabriel–Popescu theorem, quotients by Serre classes, preradicals, and torsion theories.
 * [18Fxx Categories in geometry and topology](https://modernmath.com/msc/18Fxx/):
@@ -45,11 +46,12 @@ keep it.
   chain complexes and their homology, complexes in an abelian category and the long exact
   cohomology sequence, the normalised chain complexes of simplicial objects, the Dold–Kan
   correspondence, the homotopy category of complexes with its mapping cones,
-  complexes of morphisms, truncations, triangulated categories, derived categories,
-  derived functors, Ext groups, tensor products of complexes, spectral sequences,
+  complexes of morphisms, truncations, triangulated categories with their functors,
+  subcategories, and quotients, homological functors, t-structures with their hearts, derived
+  categories, derived functors, Ext groups, tensor products of complexes, spectral sequences,
   projective and injective objects, left derived functors, and homological dimension.
 * [18Mxx Monoidal categories and operads](https://modernmath.com/msc/18Mxx/): monoidal
-  categories, their adjunctions and duals, braided, symmetric, and Cartesian monoidal
+  categories, their adjunctions, localisations, and duals, braided, symmetric, and Cartesian monoidal
   categories, the Drinfeld centre, additive monoidal categories, graded objects, Day
   convolution, the monoidal category of morphisms, Hopf monoids, and Markov categories.
 * [18Nxx Higher categories and homotopical algebra](https://modernmath.com/msc/18Nxx/):
