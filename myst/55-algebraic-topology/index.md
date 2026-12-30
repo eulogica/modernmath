@@ -1,5 +1,5 @@
 ---
-description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, singular homology, bounded cohomology of spaces, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, the fundamental group of the circle, fibre bundles, and vector bundles."
+description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, singular and simplicial homology, the Euler characteristic, cup products, bounded cohomology of spaces, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, the fundamental group of the circle, fibre bundles, and vector bundles."
 ---
 
 (sec-about-algebraic-topology)=
@@ -14,8 +14,8 @@ in it. Permanent tags assigned in this area begin with X.
 * [55Mxx Classical topics in algebraic topology](https://modernmath.com/msc/55Mxx/): the
   Borsuk–Ulam theorem.
 * [55Nxx Homology and cohomology theories in algebraic topology](https://modernmath.com/msc/55Nxx/):
-  singular homology, the Eilenberg–Steenrod axioms for homology theories, and the bounded
-  cohomology of spaces.
+  singular homology, the Eilenberg–Steenrod axioms for homology theories, the Euler
+  characteristic, cup and cap products, and the bounded cohomology of spaces.
 * [55Pxx Homotopy theory](https://modernmath.com/msc/55Pxx/): homotopy equivalences and
   contractible spaces, H-spaces, infinite loop spaces, and equivariant CW complexes.
 * [55Qxx Homotopy groups](https://modernmath.com/msc/55Qxx/): the fundamental groupoid
@@ -35,9 +35,9 @@ in it. Permanent tags assigned in this area begin with X.
   homotopy categories, the geometric realisation, Kan fibrations and anodyne extensions,
   homotopies of simplicial maps, the fundamental groupoid and the homotopy groups of a Kan
   complex, extra degeneracies and Čech nerves, the homology of simplicial sets, Cartesian
-  closed categories of topological spaces, abstract simplicial complexes, nonsingular
-  simplicial sets and subdivision, semisimplicial and augmented simplicial objects, and the
-  homology of order complexes.
+  closed categories of topological spaces, abstract simplicial complexes and their
+  homology, nonsingular simplicial sets and subdivision, semisimplicial and augmented
+  simplicial objects, and the homology of order complexes.
 
 The page on homotopy groups contains the notions that the
 other pages use. The

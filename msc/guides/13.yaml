@@ -23,10 +23,10 @@
       polynomials.
 13Axx:
   title: General commutative ring theory
-  topics: prime ideals, localisation, and primary decomposition
+  topics: prime ideals, localisation, primary decomposition, and graded rings
   description: >-
     Commutative rings: prime and maximal ideals, the Chinese remainder theorem, local rings,
-    localisation, and primary decomposition.
+    localisation, primary decomposition, and graded rings.
   about:
     - >-
       An ideal of a commutative ring is
@@ -35,33 +35,36 @@
       inverses to chosen elements of the ring. A
       [primary decomposition](13-commutative-algebra/02-primary-decomposition) writes an ideal
       as an intersection of finitely many primary ideals, much as a positive integer is a
-      product of powers of primes.
+      product of powers of primes. In a
+      [graded ring](13-commutative-algebra/16-graded-rings-and-modules), such as a ring of
+      polynomials, every element is a sum of homogeneous elements of different degrees.
     - >-
-      This sub-area is also for graded rings, divisibility, multiplicative ideal theory,
-      methods in characteristic \(p\), invariant theory, and the combinatorics of commutative
-      rings.
+      This sub-area is also for divisibility, multiplicative ideal theory, methods in
+      characteristic \(p\), invariant theory, and the combinatorics of commutative rings.
 13Bxx:
   title: Commutative ring extensions and related topics
-  topics: integral extensions and completion
+  topics: integral extensions, localisation of modules, and completion
   description: >-
-    Extensions of commutative rings: integral elements, integrally closed domains, the prime
-    ideals of integral extensions, and adic completion.
+    Extensions of commutative rings: integral elements, the prime ideals of integral
+    extensions, localisation of modules, and adic completion.
   about:
     - >-
       An element of a commutative ring is
       [integral](13-commutative-algebra/03-integral-extensions) over a subring if it is a root
       of a polynomial with coefficients in the subring and leading coefficient \(1\). The
+      [localisation of a module](13-commutative-algebra/14-localisation-of-modules) consists
+      of fractions, and it preserves exact sequences. The
       [adic completion](13-commutative-algebra/09-adic-completion) of a module replaces it by
       the compatible systems of residues modulo the powers of an ideal.
     - >-
-      This sub-area is also for Galois theory of commutative rings, polynomials, rings of
-      fractions, and étale and flat extensions.
+      This sub-area is also for Galois theory of commutative rings, polynomials, and étale
+      and flat extensions.
 13Cxx:
   title: Theory of modules and ideals in commutative rings
-  topics: Krull dimension, flatness, and torsion
+  topics: Krull dimension, flatness, torsion, and the Picard group
   description: >-
-    Modules and ideals in commutative rings: Krull dimension and the height of prime ideals,
-    faithfully flat modules, and torsion and rank.
+    Modules and ideals in commutative rings: Krull dimension, faithfully flat modules,
+    torsion and rank, locally free modules, and the Picard group.
   about:
     - >-
       The [Krull dimension](13-commutative-algebra/07-krull-dimension-and-height) of a
@@ -70,10 +73,13 @@
       [faithfully flat](13-commutative-algebra/08-faithfully-flat-modules) if tensoring with
       it preserves and reflects exactness. The
       [rank](13-commutative-algebra/11-torsion-and-rank-of-modules) of a module over an
-      integral domain is the largest number of linearly independent elements in it.
+      integral domain is the largest number of linearly independent elements in it. The
+      finitely generated projective modules are the
+      [locally free modules](13-commutative-algebra/17-locally-free-modules) of finite rank,
+      and those of rank one form the Picard group of the ring.
     - >-
-      This sub-area is also for projective, free, and injective modules, Cohen–Macaulay
-      modules, class groups, complete intersections, and module categories.
+      This sub-area is also for injective modules, Cohen–Macaulay modules, class groups of
+      divisors, complete intersections, and module categories.
 13Dxx:
   title: Homological methods in commutative ring theory
   topics: local cohomology and regular sequences
@@ -94,30 +100,34 @@
       categories, deformations, \(K\)-theory, and Hilbert functions.
 13Exx:
   title: Chain conditions, finiteness conditions in commutative ring theory
-  topics: commutative Noetherian and Artinian rings
+  topics: commutative Noetherian and Artinian rings, and modules of finite length
   description: >-
-    Chain conditions in commutative rings: Noetherian rings, their minimal prime ideals,
-    Artinian rings, and Krull's intersection theorem.
+    Chain conditions in commutative rings: Noetherian rings, Artinian rings, Krull's
+    intersection theorem, and modules of finite length.
   about:
     - >-
       A commutative ring is [Noetherian](13-commutative-algebra/04-noetherian-rings) if each
       of its ideals is generated by finitely many elements. The page about these rings treats
       their minimal prime ideals, commutative Artinian rings, and Krull's intersection
-      theorem.
+      theorem. The [length](13-commutative-algebra/15-modules-of-finite-length) of a module is
+      the number of factors in a composition series, and it generalises the dimension of a
+      vector space.
     - >-
       The chain conditions are defined, for modules over any ring, on the page about
       [semisimple modules](16-associative-rings/01-semisimple-modules).
 13Fxx:
   title: Arithmetic rings and other special commutative rings
-  topics: Dedekind domains, principal ideal domains, and the Nullstellensatz
+  topics: Dedekind domains, unique factorisation domains, and the Nullstellensatz
   description: >-
-    Special commutative rings: Dedekind domains, modules over principal ideal domains with the
-    Smith normal form, and Hilbert's Nullstellensatz.
+    Special commutative rings: Dedekind domains, unique factorisation domains, modules over
+    principal ideal domains, and Hilbert's Nullstellensatz.
   about:
     - >-
       In a [Dedekind domain](13-commutative-algebra/05-dedekind-domains) every nonzero ideal
-      is a product of prime ideals, in one way up to their order. A finitely generated module
-      over a
+      is a product of prime ideals, in one way up to their order. In a
+      [unique factorisation domain](13-commutative-algebra/13-unique-factorisation-domains)
+      the same is true for elements, with prime elements as the factors, and polynomial rings
+      over such a domain have this property too. A finitely generated module over a
       [principal ideal domain](13-commutative-algebra/12-modules-over-principal-ideal-domains)
       is a direct sum of modules that are generated by one element. For polynomial rings over
       an algebraically closed field,
@@ -125,9 +135,9 @@
       polynomial which vanishes at all common zeros of given polynomials has a power in the
       ideal that they generate.
     - >-
-      This sub-area is also for Euclidean, factorial, valuation, and excellent rings, power
-      series rings, Witt vectors, cluster algebras, and commutative rings defined by
-      combinatorial data.
+      This sub-area is also for Euclidean, valuation, and excellent rings, power series
+      rings, Witt vectors, cluster algebras, and commutative rings defined by combinatorial
+      data.
 13Gxx:
   title: Integral domains
   topics: MSC2020 subjects

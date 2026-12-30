@@ -556,6 +556,9 @@ $$
 and so $\dim_k\widetilde H_1(P;k)=e-v+c$.
 :::
 
+{prf:ref}`thm-euler-characteristic-order-complex` states (2) with the Euler characteristic of the realisation of the order complex of $(a,b)$,
+which is equal to $\widetilde\chi((a,b))+1$.
+
 The set in (3) can be regarded as a graph with $v$ vertices, $e$ edges, and $c$ components, in which $x$ and $y$ are joined by an edge if
 $x<y$ or $y<x$. Then $e-v+c$ is the number of the edges that remain outside a subgraph that consists of one spanning tree for every
 component.

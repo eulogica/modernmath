@@ -1,5 +1,5 @@
 ---
-description: "Partial differential equations, the area 35-XX of MSC2020 in ModernMath: weak solutions of the Dirichlet problem for elliptic equations of second order, Dirichlet’s principle, the regularity of weak solutions, the Neumann problem, the Fredholm alternative, maximum principles, Hölder continuity, Harnack’s inequality, and Schauder estimates."
+description: "Partial differential equations, the area 35-XX of MSC2020 in ModernMath: weak solutions of the Dirichlet problem for elliptic equations of second order, Dirichlet’s principle, the regularity of weak solutions, the Neumann problem, the Fredholm alternative, maximum principles, Hölder continuity, Harnack’s inequality, Schauder estimates, the eigenvalues of the Laplacian, and the heat equation."
 ---
 
 (sec-about-partial-differential-equations)=
@@ -17,7 +17,7 @@ in it. Permanent tags assigned in this area begin with Z3.
 * [35Bxx Qualitative properties of solutions to partial differential equations](https://modernmath.com/msc/35Bxx/):
   maximum principles for classical and weak solutions, the Aleksandrov–Bakelman–Pucci
   estimate, Harnack's inequality, the Hölder continuity of weak solutions and of their
-  gradients, and Schauder estimates.
+  gradients, Schauder estimates, and maximum principles for parabolic equations.
 * [35Cxx Representations of solutions to partial differential equations](https://modernmath.com/msc/35Cxx/):
   solutions in closed form, self-similar solutions, travelling waves and solitons,
   series, integral representations, and asymptotic expansions.
@@ -38,8 +38,8 @@ in it. Permanent tags assigned in this area begin with Z3.
   boundary regularity of weak solutions, the Fredholm alternative, and the Dirichlet
   problem in Hölder spaces.
 * [35Kxx Parabolic equations and parabolic systems](https://modernmath.com/msc/35Kxx/):
-  the heat equation and its kernel, initial and boundary value problems, and semilinear,
-  quasilinear, degenerate, and reaction–diffusion equations.
+  the heat equation on the whole space and on bounded sets, with the heat kernel, smoothing,
+  and the behaviour for large times.
 * [35Lxx Hyperbolic equations and hyperbolic systems](https://modernmath.com/msc/35Lxx/):
   the wave equation, initial and boundary value problems, conservation laws, shocks, and
   nonlinear hyperbolic equations.
@@ -50,8 +50,8 @@ in it. Permanent tags assigned in this area begin with Z3.
   overdetermined systems of partial differential equations, and
   $\overline\partial$-Neumann problems.
 * [35Pxx Spectral theory and eigenvalue problems for partial differential equations](https://modernmath.com/msc/35Pxx/):
-  eigenvalues and eigenfunctions, their estimates and distribution, scattering, and
-  nonlinear eigenvalue problems.
+  the eigenvalues and eigenfunctions of the Laplacian on bounded sets, the minimum-maximum
+  principle, the first eigenvalue, and nodal domains.
 * [35Qxx Partial differential equations of mathematical physics and other areas of application](https://modernmath.com/msc/35Qxx/):
   the partial differential equations of mathematical physics and of other sciences,
   among them the Navier–Stokes equations, the Boltzmann equation, the Schrödinger

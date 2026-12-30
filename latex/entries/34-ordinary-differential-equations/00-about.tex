@@ -8,17 +8,18 @@ pages in it. Permanent tags assigned in this area begin with Z2.
 
 \begin{itemize}
 \item \href{https://modernmath.com/msc/34Axx/}{34Axx General theory for ordinary differential equations}:
-the Picard--Lindelöf theorem on integral curves of time-dependent vector fields, and
-Grönwall's inequality.
+the Picard--Lindelöf theorem on integral curves of time-dependent vector fields,
+Grönwall's inequality, linear systems, maximal solutions, and the dependence of the
+solutions on their initial values.
 \item \href{https://modernmath.com/msc/34Bxx/}{34Bxx Boundary value problems for ordinary differential equations}:
 linear and nonlinear problems, eigenvalue problems, Sturm--Liouville and Weyl theory,
 Green's functions, and problems on graphs.
 \item \href{https://modernmath.com/msc/34Cxx/}{34Cxx Qualitative theory for ordinary differential equations}:
-singular points and limit cycles, oscillation, periodic solutions, normal forms,
-bifurcation, chaotic systems, averaging, and invariant manifolds.
+linear systems in the plane, their types, and the classification of hyperbolic linear
+flows up to conjugacy.
 \item \href{https://modernmath.com/msc/34Dxx/}{34Dxx Stability theory for ordinary differential equations}:
-asymptotic properties, Lyapunov exponents, dichotomies, perturbations, structural
-stability, and attractors.
+stable and unstable equilibria, basins of attraction, Lyapunov functions, and stability
+by linearisation.
 \item \href{https://modernmath.com/msc/34Exx/}{34Exx Asymptotic theory for ordinary differential equations}:
 asymptotic expansions, perturbations, multiple scales, canard solutions, and turning
 points.
@@ -39,7 +40,7 @@ Riemann--Hilbert problem, and Painlevé equations.
 \item \href{https://modernmath.com/msc/34Nxx/}{34Nxx Dynamic equations on time scales or measure chains}.
 \end{itemize}
 
-\paragraph{Conventions.} On these pages a normed space is a normed space over $\mathbb{R}$, in the sense of Definition~\ref{def:normed-space}, and a Banach space is a complete one. The derivative of a curve is the limit of its difference quotients, as in Definition~\ref{def:integral-curve}. The closed ball of radius $a\ge0$ about a point $x$ is $\{y:\|y-x\|\le a\}$.
+\paragraph{Conventions.} Unless a page says otherwise, a normed space is a normed space over $\mathbb{R}$, in the sense of Definition~\ref{def:normed-space}, and a Banach space is a complete one. The derivative of a curve is the limit of its difference quotients, as in Definition~\ref{def:integral-curve}. The closed ball of radius $a\ge0$ about a point $x$ is $\{y:\|y-x\|\le a\}$.
 
 \history
 
@@ -53,6 +54,10 @@ Gronwall proved in 1919 a lemma on integral inequalities, in order to differenti
 parameter \cite[p.~293]{Gronwall1919}. Page~\ref{sec:gronwall} gives an inequality of this kind for a continuous curve $f$ in a
 real normed space: if $f$ has at every time a right derivative of norm at most $K\|f(t)\|+\varepsilon$, then $\|f(t)\|$ is at most the
 Gr\"onwall bound of Definition~\ref{def:gronwall-bound}.
+
+Page~\ref{sec:linear-differential-systems} treats linear systems. For the determinant of $n$ solutions Liouville gave in 1838 the formula that now bears his name \cite[pp.~342--349]{Liouville1838}. Page~\ref{sec:maximal-solutions} is about the interval on which a solution exists, and
+Page~\ref{sec:dependence-on-initial-values} about its derivatives with respect to the initial value. Pages~\ref{sec:planar-linear-systems} and~\ref{sec:stability-of-equilibria} describe the orbits of linear systems and the solutions near an equilibrium. The method of functions that decrease along the solutions goes back to Lyapunov, and LaSalle stated in 1960 the invariance principle for solutions in a compact set
+\cite[p.~520 and Theorem~1]{LaSalle1960}.
 
 % formalisation-note
 
