@@ -6333,16 +6333,18 @@ prop:half-space-trace-kernel:
     checked: 2026-12-24
 
 prop:surface-measure:
-  - decl: [Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_lt_top, Set.IsLipschitzChartWith.lintegral_frontier_inter_eq, Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_ne_zero]
+  - decl: [Set.IsLipschitzDomain.setIntegral_trace_fderiv_eq_setIntegral_inner_outerNormal, Set.IsLipschitzChart.ae_mem_reducedBoundary_and_outerNormal_eq, Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_lt_top, Set.IsLipschitzChartWith.lintegral_frontier_inter_eq, Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_ne_zero]
     source: tauceti
     match: partial
     note: >-
-      For the normalised Hausdorff measure of dimension n - 1 on the boundary:
-      it is finite on compact sets, it is given in charts by the Jacobian of
-      the parametrisation, and it is positive on the open pieces of the
-      boundary. The divergence formula and the normal are not formalised for
-      Lipschitz domains.
-    checked: 2026-12-24
+      For the normalised Hausdorff measure of dimension n - 1 on the boundary.
+      The first declaration is the divergence formula, for n at least 2, and the
+      second gives the normal in a chart. The others say that the measure is
+      finite on compact sets, that it is given in charts by the Jacobian of the
+      parametrisation, and that it is positive on the open pieces of the
+      boundary. The case n = 1 and the uniqueness of the measure and of the
+      normal are not covered.
+    checked: 2026-12-29
 
 def:surface-measure:
   - decl: [Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_lt_top]

@@ -3583,6 +3583,468 @@ thm:disintegration-along-a-map:
       Item (2) is not among the declarations.
     checked: 2026-12-27
 
+def:steiner-symmetrisation:
+  - decl: TauCeti.steinerSymmetrization
+    source: tauceti
+    match: related
+    note: >-
+      In Tau Ceti the section of the symmetral is the open interval of the same
+      length, which is empty if the section of the set is a null set. On this
+      page it is the closed interval, for every nonempty section. The two sets
+      have the same measure.
+    checked: 2026-12-29
+
+prop:properties-of-steiner-symmetrisation:
+  - decl: [TauCeti.nullMeasurableSet_steinerSymmetrization,
+      TauCeti.volume_steinerSymmetrization,
+      TauCeti.steinerSymmetrization_mono,
+      TauCeti.steinerSymmetrization_vadd_of_inner_eq_zero,
+      TauCeti.preimage_reflection_steinerSymmetrization,
+      TauCeti.steinerSymmetrization_image_linearIsometryEquiv,
+      TauCeti.convex_steinerSymmetrization]
+    source: tauceti
+    match: partial
+    note: >-
+      For the symmetral with open sections: the first two are (1), the next two
+      are (2), then come the two claims of (3), and the last is (5). The second
+      claim of (3) is the case of a reflection. Tau Ceti
+      treats all Lebesgue measurable sets. The items (4) and (6), on the
+      diameter and on compact sets, were not found in Mathlib or Tau Ceti at
+      these commits.
+    checked: 2026-12-29
+
+thm:isodiametric-inequality:
+  - decl: [MeasureTheory.Measure.addHaar_le_ediam_div_two_pow_mul_addHaar_ball,
+      MeasureTheory.Measure.addHaar_le_addHaar_closedBall_diam_div_two]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the inequality for every set and every Haar measure of a
+      Euclidean space, and the second is the form with a ball of the same
+      diameter, for bounded sets. Tau Ceti deduces them from the
+      Brunn–Minkowski inequality.
+    checked: 2026-12-29
+
+prop:equality-in-the-isodiametric-inequality:
+  - decl: [MeasureTheory.Measure.exists_subset_closedBall_diam_div_two_of_addHaar_ge,
+      MeasureTheory.Measure.addHaar_eq_addHaar_closedBall_diam_div_two_iff_exists_ae_eq,
+      MeasureTheory.Measure.addHaar_eq_addHaar_closedBall_diam_div_two_iff_exists_eq]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the inclusion in a ball, which holds there also for sets
+      that are not measurable, the second is the equality up to a null set, and
+      the third is the case of closed sets.
+    checked: 2026-12-29
+
+def:normalised-hausdorff-measure:
+  - decl: MeasureTheory.Measure.euclideanHausdorffMeasure
+    match: partial
+    note: >-
+      Mathlib treats only exponents that are natural numbers d. There the
+      factor is defined as the number for which the measure on Euclidean space
+      of dimension d is Lebesgue measure. The value of the factor was not found
+      in Mathlib at this commit.
+    checked: 2026-12-29
+  - decl: TauCeti.euclideanHausdorffMeasure_eq_smul_hausdorffMeasure
+    source: tauceti
+    match: partial
+    note: >-
+      The measure of Mathlib is the Hausdorff measure times the factor of this
+      page, for natural numbers d and every extended metric space.
+    checked: 2026-12-29
+
+thm:normalised-hausdorff-measure-and-lebesgue-measure:
+  - decl: [EuclideanSpace.volume_eq_smul_hausdorffMeasure,
+      TauCeti.euclideanHausdorffMeasure_eq_smul_hausdorffMeasure]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the equality with Lebesgue measure on Euclidean space, for
+      every set, with the factor of this page. The proof uses the isodiametric
+      inequality. By the second and by the declarations of Mathlib this holds
+      in every inner product space of finite dimension. The equality for a
+      fixed number δ is not among the declarations.
+    checked: 2026-12-29
+  - decl: [EuclideanSpace.euclideanHausdorffMeasure_eq_volume,
+      InnerProductSpace.euclideanHausdorffMeasure_eq_volume]
+    match: related
+    note: >-
+      The multiple of the Hausdorff measure that Mathlib uses agrees with
+      Lebesgue measure by the definition of its factor. The value of the factor,
+      which is the content of the theorem, is named there as a task that is open.
+    checked: 2026-12-29
+
+cor:hausdorff-measure-of-linear-images:
+  - decl: [LinearMap.euclideanHausdorffMeasure_image_eq_normDet_mul_volume,
+      LinearMap.normDet_sq, LinearMap.normDet_sq_eq_det_gram,
+      LinearMap.normDet_eq_zero_iff_ker_ne_bot]
+    match: same
+    note: >-
+      The first is the formula, for every set, with the multiple of the Hausdorff
+      measure that agrees with Lebesgue measure. This is the measure of the page by
+      Theorem~\ref{thm:normalised-hausdorff-measure-and-lebesgue-measure}.
+      LinearMap.normDet is the factor.
+      The other declarations say that its square is the determinant of L*L and
+      of the matrix of the scalar products, and that it is 0 if and only if the
+      map is not injective.
+    checked: 2026-12-29
+
+def:jacobian-of-a-lipschitz-map:
+  - decl: [LinearMap.normDet, LinearMap.normDet_sq]
+    match: partial
+    note: >-
+      The Jacobian of a linear map between inner product spaces over the real
+      or the complex numbers, of finite dimension for the source, and the
+      equation with the determinant of the composition with the adjoint map.
+      The Jacobian of a differentiable map is not a separate definition in
+      Mathlib at this commit.
+    checked: 2026-12-29
+  - decl: [TauCeti.riemannianJacobian, TauCeti.riemannianJacobian_eq_normDet]
+    source: tauceti
+    match: partial
+    note: >-
+      The Jacobian of a map from a Euclidean space to a Riemannian manifold at a
+      point, and the equation with the Jacobian of its derivative.
+    checked: 2026-12-29
+
+prop:properties-of-jacobians:
+  - decl: [LinearMap.normDet_comp, LinearMap.normDet_comp_of_finrank_eq,
+      LinearIsometry.normDet_eq_one, LinearMap.normDet_eq_abs_det,
+      LinearMap.normDet_sq_eq_det_gram, cross_dot_cross]
+    match: partial
+    note: >-
+      The first four are (1): the composition of two linear maps, the case of
+      two spaces of the same dimension, the Jacobian of a linear isometry, and
+      the case of an endomorphism. The last two give the vector product in (5):
+      the square of the Jacobian is the determinant of the matrix of the scalar
+      products, and the square of the length of a vector product is the same
+      number. The Cauchy-Binet formula in (3) was not found in Mathlib at this
+      commit.
+    checked: 2026-12-29
+  - decl: [LinearMap.normDet_comp_le_of_norm_le, ContinuousLinearMap.normDet_le_norm_pow,
+      Matrix.det_mul_transpose_eq_sum_plucker_sq, ContinuousLinearMap.continuous_normDet,
+      LinearMap.normDet_eq_norm_apply_one, ContinuousLinearMap.normDet_normalGraphL]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (2), where the first map is written as the composition of
+      the second one with a linear map of norm at most c. Then come the
+      Cauchy-Binet formula of (3), for the transposed matrix, the continuity in
+      (4), and the first and the third claim of (5). Together with the
+      declarations of Mathlib this is the whole proposition.
+    checked: 2026-12-29
+
+lem:images-of-lipschitz-maps:
+  - decl: [LocallyLipschitzOn.aemeasurable_tsum_fiber_of_isOpen,
+      LocallyLipschitzOn.euclideanHausdorffMeasure_image_eq_zero_of_subset,
+      LipschitzOnWith.euclideanHausdorffMeasure_image_le]
+    source: tauceti
+    match: general
+    note: >-
+      The first, with the weight 1, is (2), for a locally Lipschitz map from an
+      open subset of a Euclidean space to a Riemannian manifold. It also shows
+      that the image is measurable, because this is the set on which the
+      multiplicity is not 0. The other two are the images of null sets and the
+      last estimate of (1), for maps between metric spaces.
+    checked: 2026-12-29
+
+lem:linearisation-of-lipschitz-maps:
+  - decl: exists_partition_approximatesLinearOn_of_hasFDerivWithinAt
+    match: partial
+    note: >-
+      The partition of the set into countably many pieces on which the map is
+      close to a linear map, with an error that may depend on the linear map.
+      The estimates of the lemma are not among the declarations.
+    checked: 2026-12-29
+  - decl: [TauCeti.exists_partition_linear_approximation_of_hasFDerivWithinAt,
+      TauCeti.measurableSet_setOf_differentiableAt_normDet_ne_zero,
+      ContinuousLinearMap.exists_ball_antilipschitzWith_normDet_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the partition into Borel sets with injective linear maps, and
+      the first estimate in the form |f(x) - f(y) - L(x - y)| ≤ δ|L(x - y)|. No
+      Lipschitz condition is needed. The second says that R is a Borel set. The
+      third compares the Jacobians of two linear maps that are close to each
+      other. The second estimate of the lemma itself is not among the
+      declarations.
+    checked: 2026-12-29
+
+lem:area-formula-at-regular-points:
+  - decl: [TauCeti.lintegral_normDet_fderiv_mul_eq_lintegral_tsum_of_injective_fderiv,
+      LocallyLipschitzOn.tsum_fiber_congr_ae_set]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the formula with a weight, for any map that is differentiable
+      with an injective derivative at the points of a Borel set. No Lipschitz
+      condition is needed there. The second gives the step to Lebesgue
+      measurable sets: for a locally Lipschitz map a change of the set by a null
+      set changes the multiplicity only on a null set.
+    checked: 2026-12-29
+
+lem:critical-points-of-lipschitz-maps:
+  - decl: TauCeti.euclideanHausdorffMeasure_image_eq_zero_of_normDet_fderiv_eq_zero
+    source: tauceti
+    match: general
+    note: >-
+      For any map that is differentiable with the Jacobian 0 at the points of a
+      set. No Lipschitz condition is needed.
+    checked: 2026-12-29
+
+thm:area-formula:
+  - decl: [OrthonormalBasis.lintegral_riemannianJacobian_eq_lintegral_encard,
+      OrthonormalBasis.setLIntegral_euclideanHausdorffMeasure_image_of_injOn,
+      TauCeti.riemannianJacobian_eq_normDet]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the formula for a locally Lipschitz map from an open subset
+      of a Euclidean space to a Riemannian manifold, for instance ℝᵐ, and for a
+      Lebesgue measurable set. The second, with the constant function 1, is the case of
+      a map that is injective on the set. By the third the Jacobian is the one
+      of this page.
+    checked: 2026-12-29
+  - decl: [LipschitzWith.lintegral_normDet_fderiv_eq_lintegral_encard,
+      LipschitzWith.lintegral_normDet_fderiv_eq_euclideanHausdorffMeasure_image]
+    source: tauceti
+    match: partial
+    note: >-
+      The two formulas for a map that is Lipschitz on a whole Euclidean space
+      and has its values in a Euclidean space, the second one for Borel sets.
+    checked: 2026-12-29
+  - decl: MeasureTheory.lintegral_image_eq_lintegral_abs_det_fderiv_mul
+    match: related
+    note: >-
+      The change of variables for injective differentiable maps of a real normed
+      space of finite dimension into itself. The area formula for maps into a
+      space of larger dimension was not found in Mathlib at this commit.
+    checked: 2026-12-29
+
+thm:change-of-variables-area-formula:
+  - decl: [OrthonormalBasis.lintegral_riemannianJacobian_mul_eq_lintegral_tsum,
+      OrthonormalBasis.setLIntegral_euclideanHausdorffMeasure_image_of_injOn,
+      TauCeti.riemannianJacobian_eq_normDet,
+      LipschitzWith.integral_normDet_fderiv_mul_eq_integral_tsum,
+      LipschitzWith.ae_summable_fiber, LipschitzWith.integrable_tsum_fiber]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1) for nonnegative functions, for a locally Lipschitz map
+      from an open subset of a Euclidean space to a Riemannian manifold, and with
+      the weight h(f(x)) it is (2). The second is (2) for a map that is injective
+      on the set. By the third the Jacobian is the one of this page. The last
+      three are for a map that is Lipschitz on the whole space and a nonnegative
+      function with a finite integral: the formula, the convergence of the sums,
+      and their integrability. Functions with complex values are not among the
+      declarations.
+    checked: 2026-12-29
+
+cor:length-of-lipschitz-curves:
+  - decl: [ContinuousOn.eVariationOn_eq_lintegral_encard,
+      ContinuousOn.eVariationOn_eq_euclideanHausdorffMeasure_image,
+      AbsolutelyContinuousOnInterval.eVariationOn_eq_lintegral_enorm_deriv]
+    source: tauceti
+    match: general
+    note: >-
+      The first two are the equation of the variation with the integral of the
+      multiplicity, and the case of an injective curve, for continuous curves.
+      The third is the integral of the norm of the derivative, for absolutely
+      continuous curves.
+    checked: 2026-12-29
+
+cor:area-of-graphs:
+  - decl: [LocallyLipschitzOn.euclideanHausdorffMeasure_graph_image,
+      LocallyLipschitzOn.euclideanHausdorffMeasure_graph_image_eq_zero,
+      TauCeti.euclideanHausdorffMeasure_normalGraphEmbedding_image_eq_lintegral_sqrt_one_add_norm_fderiv_sq]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the formula for a locally Lipschitz map on an open set and a
+      Borel subset. By the second the graph over a null set is a null set, which
+      gives all measurable sets. The third is the integrand for p = 1.
+    checked: 2026-12-29
+
+cor:surface-measure-is-hausdorff-measure:
+  - decl: [Set.IsLipschitzDomain.setIntegral_trace_fderiv_eq_setIntegral_inner_outerNormal,
+      Set.IsLipschitzDomain.frontier_inter_ae_eq_reducedBoundary, TauCeti.norm_outerNormal,
+      Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_lt_top,
+      Set.IsLipschitzChartWith.lintegral_frontier_inter_eq,
+      TauCeti.toSphere_volume_eq_comap_euclideanHausdorffMeasure,
+      TauCeti.euclideanHausdorffMeasure_sphere]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four say that the normalised Hausdorff measure on the boundary
+      satisfies the divergence formula with a normal of length 1 almost
+      everywhere, and that it is finite on compact sets. The surface measure is
+      the only measure with these properties, by
+      Proposition~\ref{prop:surface-measure}, so this gives (1). The equality of
+      two measures is not a declaration there. The fifth is the formula in a
+      chart. The last two are (2): the measure on the unit sphere that belongs
+      to Lebesgue measure, and the measure of a sphere of any radius.
+    checked: 2026-12-29
+
+def:coarea-factor:
+  - decl: [LinearMap.normDet, LinearMap.normDet_sq]
+    match: related
+    note: >-
+      The Jacobian of a linear map. The coarea factor is the Jacobian of the
+      adjoint map, and it has no name of its own in Mathlib at this commit.
+    checked: 2026-12-29
+
+prop:properties-of-coarea-factors:
+  - decl: [LinearMap.normDet_comp, LinearMap.normDet_comp_of_finrank_eq,
+      LinearIsometry.normDet_eq_one, LinearMap.normDet_eq_abs_det,
+      LinearMap.normDet_sq_eq_det_gram]
+    match: partial
+    note: >-
+      For the adjoint maps the first four give the composition in (2). By the
+      last one the square of the coarea factor is the determinant of the product
+      of M and its transpose, as in (4).
+    checked: 2026-12-29
+  - decl: [LinearMap.normDet_adjoint_eq_normDet_comp_subtype, LinearMap.normDet_adjoint_eq_zero_iff,
+      ContinuousLinearMap.continuous_normDet_adjoint, ContinuousLinearMap.normDet_adjoint_le_norm_pow,
+      LinearMap.normDet_adjoint, Matrix.det_mul_transpose_eq_sum_plucker_sq,
+      ContinuousLinearMap.normDet_adjoint_eq_norm]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), the claims of (1), the case of spaces of the same dimension in
+      (2), the Cauchy-Binet formula for (4), and the case of a linear functional.
+      Together with the declarations of Mathlib this is the whole proposition.
+    checked: 2026-12-29
+
+prop:coarea-formula-for-linear-maps:
+  - decl: [LinearMap.lintegral_euclideanHausdorffMeasure_inter_preimage_singleton,
+      LinearMap.ae_nullMeasurableSet_restrict_preimage_singleton,
+      LinearMap.aemeasurable_setLIntegral_preimage_singleton,
+      LinearMap.lintegral_setLIntegral_preimage_singleton]
+    source: tauceti
+    match: general
+    note: >-
+      The formula for a measurable set, the measurability of almost every
+      section, and the measurability of the integral over the sections. The
+      last one is the formula for the integral of a nonnegative measurable
+      function.
+    checked: 2026-12-29
+
+lem:eilenberg-inequality:
+  - decl: [LipschitzOnWith.exists_measurable_hausdorffMeasure_inter_preimage_le,
+      LipschitzOnWith.lintegral_hausdorffMeasure_inter_preimage_le,
+      IsCompact.measurable_hausdorffMeasure_inter_preimage]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1), for the Hausdorff measures without a
+      normalisation and maps to a real normed space of finite dimension. The
+      constant there is larger than the one of this page by the factor 2ᵐ. The
+      third is item (2), for every continuous map from a compact set to a
+      Hausdorff space.
+    checked: 2026-12-29
+
+lem:measurability-of-level-sets:
+  - decl: [LocallyLipschitzOn.aemeasurable_euclideanHausdorffMeasure_inter_preimage,
+      LocallyLipschitzOn.ae_nullMeasurableSet_restrict_preimage,
+      LocallyLipschitzOn.ae_euclideanHausdorffMeasure_inter_preimage_eq_zero_of_volume_eq_zero]
+    source: tauceti
+    match: same
+    note: >-
+      The three claims, in this order: the measure of the level sets, the level
+      sets, and null sets.
+    checked: 2026-12-29
+
+lem:coarea-formula-at-regular-points:
+  - decl: MeasureTheory.lintegral_euclideanHausdorffMeasure_inter_preimage_eq_lintegral_normDet_adjoint_fderiv
+    source: tauceti
+    match: general
+    note: >-
+      For any map that is differentiable with a surjective derivative at the
+      points of a measurable set. No Lipschitz condition is needed.
+    checked: 2026-12-29
+
+thm:coarea-formula:
+  - decl: LocallyLipschitzOn.lintegral_euclideanHausdorffMeasure_inter_preimage_eq_lintegral_normDet_adjoint_fderiv
+    source: tauceti
+    match: same
+    note: >-
+      For a locally Lipschitz map on an open subset of a Euclidean space and a
+      measurable subset.
+    checked: 2026-12-29
+
+thm:integration-over-level-sets:
+  - decl: [LocallyLipschitzOn.lintegral_normDet_adjoint_fderiv_mul_eq_lintegral_setLIntegral_fiber,
+      LocallyLipschitzOn.ae_aemeasurable_restrict_preimage,
+      LocallyLipschitzOn.aemeasurable_setLIntegral_euclideanHausdorffMeasure_inter_preimage,
+      LocallyLipschitzOn.integral_normDet_adjoint_fderiv_smul_eq_integral_setIntegral_fiber,
+      LocallyLipschitzOn.ae_integrableOn_fiber,
+      LocallyLipschitzOn.integrable_setIntegral_fiber]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the formula for nonnegative functions. The next two are the
+      measurability of the function on almost every level set and of the inner
+      integral. The last three are the case of an integrable function, with
+      values in a normed space: the formula, the integrability on almost every
+      level set, and the integrability of the inner integral.
+    checked: 2026-12-29
+
+cor:almost-every-level-set:
+  - decl: [LocallyLipschitzOn.ae_euclideanHausdorffMeasure_sdiff_setOf_regular_inter_preimage_eq_zero,
+      LocallyLipschitzOn.integrableOn_normDet_adjoint_fderiv_of_isCompact,
+      LocallyLipschitzOn.ae_euclideanHausdorffMeasure_inter_preimage_lt_top_of_integrableOn,
+      LocallyLipschitzOn.ae_euclideanHausdorffMeasure_inter_preimage_eq_zero_of_volume_eq_zero,
+      LocallyLipschitzOn.lintegral_euclideanHausdorffMeasure_inter_preimage_eq_lintegral_normDet_adjoint_fderiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is item (1). The next two give the finiteness in (2) for one
+      compact set. The fourth is one direction of (3), and the other direction
+      follows from the coarea formula, which is the last declaration.
+    checked: 2026-12-29
+
+cor:coarea-formula-for-distance-functions:
+  - decl: [TauCeti.lintegral_eq_lintegral_Ioi_setLIntegral_sphere,
+      TauCeti.integral_eq_integral_Ioi_setIntegral_sphere,
+      TauCeti.volume_cthickening_sdiff_closure_eq_setLIntegral_euclideanHausdorffMeasure]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the integration over spheres in (1), that is, the case
+      in which A is a point, for nonnegative and for integrable functions. The
+      third is the case of the function 1 for every set A: the volume of the
+      points with 0 < d(x) ≤ r is the integral of the measures of the sets
+      d = t over 0 < t ≤ r, which is (2) in the form of an integral.
+    checked: 2026-12-29
+
+cor:layers-of-lipschitz-functions:
+  - decl: [LocallyLipschitzOn.lintegral_normDet_adjoint_fderiv_mul_eq_lintegral_setLIntegral_fiber,
+      ContinuousLinearMap.normDet_adjoint_eq_norm,
+      MeasureTheory.volume_preimage_inter_setOf_fderiv_ne_zero,
+      MeasureTheory.ae_setLIntegral_inv_enorm_fderiv_eq_ofReal_neg_deriv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the coarea formula with a weight, which gives the formula for
+      nonnegative g, because by the second the coarea factor is the length of
+      the gradient. The third is the case g = 1, for any real function and the
+      points where the derivative is not 0. The last one is the derivative in t
+      for g = 1 and t > 0, if the sets u > t have finite volume and the critical
+      values form a null set. The claims on the integral of a general function g
+      as a function of t are not among the declarations.
+    checked: 2026-12-29
+
+ex:coarea-formula:
+  - decl: Submodule.lintegral_setLIntegral_preimage_orthogonalProjectionOnto
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1) for the integral of a nonnegative measurable function and for
+      the sections by the subspaces that are parallel to a given subspace of any
+      dimension.
+    checked: 2026-12-29
+
 ex:fundamental-domains-of-translations:
   - decl: [ZSpan.fundamentalDomain_measurableSet, ZSpan.exist_unique_vadd_mem_fundamentalDomain, ZSpan.isAddFundamentalDomain, ZSpan.volume_fundamentalDomain, ZLattice.covolume_eq_det, MeasureTheory.isAddHaarMeasure_volume_pi]
     match: same
