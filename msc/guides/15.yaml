@@ -123,7 +123,7 @@
       with integral coefficients have integral solutions.
     - >-
       Every subgroup of the group of integer vectors of a given length has a unique basis in
-      [Hermite normal form](15-linear-algebra/33-hermite-normal-form), whose matrix has the
+      [Hermite normal form](15-linear-algebra/38-hermite-normal-form), whose matrix has the
       shape of a staircase. With this basis one can solve systems of linear equations over the
       integers.
     - >-
