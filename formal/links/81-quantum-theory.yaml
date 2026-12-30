@@ -1,0 +1,414 @@
+# Formalisations of statements of the area Quantum theory (81-XX)
+# (see formal/README.md).
+
+# 01-quantum-states
+
+prop:trace-positive-products:
+  - decl: Matrix.PosSemidef.dotProduct_mulVec_zero_iff
+    match: partial
+    note: >-
+      This is (1), for matrices over a star-ordered ring.
+    checked: 2026-12-29
+  - decl: Matrix.PosSemidef.sum_sum_mul_nonneg
+    source: tauceti
+    match: partial
+    note: >-
+      The sum of the numbers A_ij B_ij is at least 0 for positive semidefinite
+      matrices A and B. For A and the transpose of B, which is positive
+      semidefinite too, the sum is tr(AB), and this is the first claim of (2).
+      That the trace is 0 only if AB = 0 was not found in Mathlib or Tau Ceti
+      at these commits.
+    checked: 2026-12-29
+
+thm:density-operators-functionals:
+  - decl: LinearMap.existsUnique_trace_mul_eq
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for matrices over a commutative semiring. The
+      equivalence in (2) was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+prop:same-pure-state:
+  - decl: [InnerProductSpace.rankOne_self_eq_rankOne_self_iff,
+      Projectivization.rayTransitionProbability_mk,
+      Projectivization.rayTransitionProbability_nonneg,
+      Projectivization.rayTransitionProbability_le_one,
+      Projectivization.rayTransitionProbability_eq_one_iff,
+      Projectivization.rayTransitionProbability_mk_eq_zero_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1), for any two vectors of an inner product space. The
+      others are for the number |⟨v, w⟩|²/(‖v‖²‖w‖²) of the lines of two
+      vectors: it lies between 0 and 1, it is 1 only if the lines are equal,
+      and it is 0 only if the vectors are orthogonal. That this number is the
+      trace in (2) is not part of them.
+    checked: 2026-12-29
+
+thm:extreme-density-operators:
+  - decl: [Matrix.IsHermitian.spectral_theorem,
+      Matrix.PosSemidef.eigenvalues_nonneg,
+      Matrix.IsHermitian.trace_eq_sum_eigenvalues]
+    match: partial
+    note: >-
+      Together these are (2), for a positive semidefinite matrix ρ with the
+      trace 1: the diagonal form in an orthonormal basis of eigenvectors, that
+      the eigenvalues are at least 0, and that their sum is the trace.
+    checked: 2026-12-29
+  - decl: [CStarMatrix.vectorFunctional_mem_stateSpace,
+      CStarMatrix.vectorFunctional_mem_extremePoints_stateSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The two say that the functional given by a unit vector is a state of the
+      algebra of matrices and is pure, which is one half of (4). The converse,
+      and (1) and (3), were not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:ensembles-density-operator:
+  - decl: TauCeti.conjTranspose_mul_self_eq_iff_exists_unitary_mul
+    source: tauceti
+    match: same
+    note: >-
+      The declaration says that AᴴA = BᴴB if and only if B = UA for a unitary
+      matrix U, over the real or complex numbers. For the matrices whose rows
+      are the complex conjugates of the vectors x_i and y_j this is (1), and
+      the u_ji are the conjugates of the entries of U. Part (2) is (1) for the
+      vectors √p_i v_i and √q_j w_j.
+    checked: 2026-12-29
+
+def:pauli-matrices:
+  - decl: [TauCeti.pauli, TauCeti.pauli_apply]
+    source: tauceti
+    match: definition
+    note: >-
+      The declaration is the map that sends r to the matrix with the entries of
+      the definition; the three matrices are its values at the standard basis.
+    checked: 2026-12-29
+
+prop:pauli-matrices:
+  - decl: [TauCeti.pauli_mul_pauli, TauCeti.pauli_mul_self,
+      TauCeti.pauli_mul_sub_mul_pauli, TauCeti.isHermitian_pauli,
+      TauCeti.pauli_injective, TauCeti.exists_pauli_eq_iff,
+      TauCeti.trace_pauli_mul_pauli, TauCeti.det_pauli]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are (1), the next three are (2), and the last one is the
+      determinant in (4) for t = 0. For any t the determinant is found in Tau
+      Ceti only in the study of the quadratic form of signature (3, 1). The
+      expansion in (3) and the eigenvalues in (4) were not found in Mathlib or
+      Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:bloch-ball:
+  - decl: [OnePoint.pauli_sphereCoords, OnePoint.dotProduct_sphereCoords_self,
+      OnePoint.sphereCoords_injective, OnePoint.range_sphereCoords,
+      OnePoint.sphereCoords_antipode]
+    source: tauceti
+    match: partial
+    note: >-
+      These are for the pure states. The lines of ℂ² are given by the points of
+      the Riemann sphere. The first declaration says that the vector r of a
+      line with the projection P satisfies σ(r) = 2P - 1, that is, P = ρ_r. By
+      the next three the map from the lines to the vectors r is a bijection
+      onto the unit sphere. The last one says that the point -1/z̄, whose line is
+      orthogonal to the one of z, has the vector -r. The states with |r| < 1,
+      and the formula for the trace in (3), were not found in Mathlib or Tau
+      Ceti at these commits.
+    checked: 2026-12-29
+
+ex:bloch-vectors:
+  - decl: [OnePoint.sphereCoords_coe, OnePoint.sphereCoords_infty,
+      OnePoint.sphereCoords_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the formula for the Bloch vector, for the line of the vector
+      (z, 1), which is not a unit vector: (2 Re z, -2 Im z, |z|² - 1)/(1 + |z|²).
+      The other two are the poles (0, 0, 1) and (0, 0, -1) of e₁ and e₂.
+    checked: 2026-12-29
+
+thm:rotations-bloch-ball:
+  - decl: [TauCeti.pauliRotation_eq_iff,
+      TauCeti.pauliRotation_mem_specialOrthogonalGroup,
+      TauCeti.pauliRotationHom, TauCeti.pauliRotation_eq_one_iff,
+      TauCeti.SU2.toSO3, TauCeti.SU2.toSO3_eq_one_iff,
+      TauCeti.SU2.toSO3_surjective, TauCeti.SU2.coe_toSO3_torusHom]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (1), the next five are (3), and the last one is the
+      rotation in (2) for the third coordinate axis. The formula in (2) for any
+      axis was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+prop:von-neumann-equation:
+  - decl: [selfAdjoint.expUnitary, Commute.expUnitary_add,
+      hasDerivAt_exp_smul_const']
+    match: partial
+    note: >-
+      These concern the operators U(t) in (1). The first is the unitary element
+      exp(ia) for a self-adjoint a, so that U(t) is its value at -th. The
+      second says that the value at a sum of two commuting elements is the
+      product, and the third that the derivative of t ↦ exp(tx) is x exp(tx),
+      which for x = -ih gives the Schrödinger equation.
+    checked: 2026-12-29
+  - decl: [selfAdjoint.cstarAction, selfAdjoint.cstarAction_apply,
+      selfAdjoint.generator_cstarAction_domain,
+      selfAdjoint.generator_cstarAction, TauCeti.CStarAction.hasDerivAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The equation in (2), for a self-adjoint element K of any C*-algebra with
+      unit: the maps a ↦ exp(itK) a exp(-itK), whose derivative at the time t
+      is the image of i(Ka - aK) under the map of the time t. For K = -h and
+      a = ρ this is ρ(t) and the von Neumann equation, since these maps fix h.
+      The uniqueness in (2), and (3) and (4), were not found in Mathlib or Tau
+      Ceti at these commits.
+    checked: 2026-12-29
+  - decl: [TauCeti.hamiltonianPropagator_const,
+      TauCeti.hamiltonianPropagator_mem_unitary,
+      TauCeti.hamiltonianPropagator_add,
+      TauCeti.hasDerivAt_hamiltonianPropagator,
+      TauCeti.eq_hamiltonianPropagator_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      These concern the operators U(t) in (1), also for a Hamiltonian that
+      depends continuously on the time, and with a time scale T, which is 1
+      here: the exponential for a constant one, that U(t) is unitary, the
+      composition of two of them, and the equation that U satisfies, with the
+      uniqueness of its solutions.
+    checked: 2026-12-29
+
+# 02-quantum-measurements
+
+prop:projective-measurements:
+  - decl: isStarProjection_sum_iff
+    match: partial
+    note: >-
+      A finite sum of projections is a projection if and only if they are
+      pairwise orthogonal, in any star-ordered ring with a proper star. Since
+      the sum of the P_x is I, this gives P_x P_y = 0 in (1). Parts (2) and (3)
+      were not found in Mathlib at this commit.
+    checked: 2026-12-29
+
+# 03-partial-trace
+
+def:partial-trace:
+  - decl: [Matrix.partialTraceRight, Matrix.partialTraceLeft]
+    source: tauceti
+    match: definition
+    note: >-
+      For matrices with rows and columns indexed by pairs, over any additive
+      commutative monoid. The first is the partial trace over the second
+      factor, and the second is the one over the first factor.
+    checked: 2026-12-29
+
+thm:partial-trace-characterisation:
+  - decl: Matrix.ext_iff_trace_mul_right
+    match: partial
+    note: >-
+      Two matrices A and B are equal if AS and BS have the same trace for all S.
+      This gives the uniqueness in (1). The equation in (1) follows from the
+      declarations of Tau Ceti.
+    checked: 2026-12-29
+  - decl: [Matrix.partialTraceRight_add, Matrix.partialTraceRight_smul,
+      Matrix.partialTraceRight_kronecker, Matrix.trace_partialTraceRight,
+      Matrix.partialTraceRight_conjTranspose,
+      Matrix.partialTraceRight_kronecker_one_mul,
+      Matrix.partialTraceRight_mul_kronecker_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are the linearity and the formula in (2), and the others
+      are the first three rules of (3), for matrices. The equation in (1)
+      follows from the first and the third of these rules. The uniqueness in
+      (2) and the last rule of (3) were not found in Mathlib or Tau Ceti at
+      these commits.
+    checked: 2026-12-29
+
+prop:partial-trace-positive:
+  - decl: [Matrix.PosSemidef.trace_eq_zero_iff, Matrix.PosSemidef.kronecker]
+    match: partial
+    note: >-
+      A positive semidefinite matrix with the trace 0 is 0, and the Kronecker
+      product of two positive semidefinite matrices is positive semidefinite.
+      With the declarations of Tau Ceti these give the second and the third
+      claim.
+    checked: 2026-12-29
+  - decl: [Matrix.PosSemidef.partialTraceRight,
+      Matrix.PosSemidef.partialTraceLeft, Matrix.trace_partialTraceRight,
+      Matrix.partialTraceRight_kronecker]
+    source: tauceti
+    match: partial
+    note: >-
+      The partial traces of a positive semidefinite matrix are positive
+      semidefinite, the partial trace has the same trace as the matrix, and the
+      one of A ⊗ B is tr(B)A. With the declarations of Mathlib these give the
+      whole proposition, for matrices.
+    checked: 2026-12-29
+
+prop:iterated-partial-trace:
+  - decl: [Matrix.partialTraceRight_partialTraceLeft_reindex_prodAssoc,
+      TauCeti.QuantumSpin.partialTrace_partialTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the second equation, for matrices. The second one is the
+      first equation for spaces that are tensor products of copies of one
+      space, indexed by the points of finite sets; for three arbitrary spaces
+      it was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:purification:
+  - decl: Matrix.posSemidef_and_rank_le_iff_eq_conjTranspose_mul_self
+    source: tauceti
+    match: partial
+    note: >-
+      A matrix is positive semidefinite of rank at most m if and only if it is
+      AᴴA for a matrix A with m rows. The partial trace over K of the pure
+      state of u is CCᴴ for the matrix C of the coefficients of u, so for
+      A = Cᴴ this is (2). Vectors of the tensor product are not mentioned
+      there.
+    checked: 2026-12-29
+
+thm:uniqueness-of-purifications:
+  - decl: TauCeti.conjTranspose_mul_self_eq_iff_exists_unitary_mul
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration says that AᴴA = BᴴB if and only if B = UA for a unitary
+      matrix U. If Aᴴ and Bᴴ are the matrices of the coefficients of u and u',
+      this is the case K = K'. Spaces K and K' of different dimensions are not
+      part of it.
+    checked: 2026-12-29
+
+prop:spectra-of-reduced-states:
+  - decl: [Matrix.charpoly_mul_comm', Matrix.rank_self_mul_conjTranspose,
+      Matrix.rank_conjTranspose_mul_self]
+    match: partial
+    note: >-
+      If A is the matrix of the coefficients of u, the reduced states are AAᴴ
+      and the transpose of AᴴA. The first declaration says that the
+      characteristic polynomials of AB and BA agree up to a power of the
+      variable, and the other two that AAᴴ and AᴴA have the rank of A. Reduced
+      states are not mentioned there.
+    checked: 2026-12-29
+
+# 04-quantum-channels
+
+prop:channels-and-states:
+  - decl: Matrix.krausTraceDual_trace_preserving_iff_unital
+    source: tauceti
+    match: partial
+    note: >-
+      This is the first claim of (2), for maps that are given by finitely many
+      matrices as in the Kraus representation.
+    checked: 2026-12-29
+  - decl: [CompletelyPositiveMap.comp, CompletelyPositiveMap.comp_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The composition of two completely positive maps between C*-algebras is
+      completely positive; this is the main part of the first claim of (3). The
+      other claims, on the states in (1), the dual map in (2), and tensor
+      products in (3), were not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:choi-channels:
+  - decl: [TauCeti.choiMatrix, TauCeti.choiMatrixAddEquiv,
+      TauCeti.choiMatrix_smul, TauCeti.choiMatrix_krausMapLinearMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are the Choi matrix and the bijection in (1), which is
+      additive and respects multiples, for matrices over a semiring. The last
+      one is the Choi matrix of a map with given Kraus operators, which is used
+      for one half of (2). The criteria in (2) and (3) were not found in
+      Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:kraus-channels:
+  - decl: [Matrix.krausTraceDual, Matrix.krausMap,
+      Matrix.krausTraceDual_trace_preserving_iff,
+      Matrix.trace_krausTraceDual_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the map with the Kraus operators V, the second is the
+      completely positive map that is its dual, the third is the condition in
+      (1) for the trace to be preserved, and the last one is (3). That every
+      channel has Kraus operators, and the least number in (2), were not found
+      in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:kraus-freedom:
+  - decl: [Matrix.krausMap_apply_eq_of_unitary,
+      Matrix.krausMap_apply_eq_of_isometry]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says, for the dual maps, that families related by a unitary
+      matrix give the same map, and the second one allows families of different
+      lengths and an isometry. The converse is not stated there.
+    checked: 2026-12-29
+  - decl: [TauCeti.choiMatrix_injective,
+      TauCeti.conjTranspose_mul_self_eq_iff_exists_unitary_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The two steps for the converse: a linear map is determined by its Choi
+      matrix, and AᴴA = BᴴB if and only if B = UA for a unitary matrix U. The
+      Choi matrices of the two maps have this form, up to complex conjugation,
+      if the rows of A and B are the entries of the V_k and of the W_l. The
+      converse itself was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+# 05-entanglement
+
+cor:schmidt-decomposition-vector:
+  - decl: [Matrix.exists_unitary_conjTranspose_mul_eq_singularValueDiagonal,
+      Matrix.singularValues_eq_of_conjTranspose_mul_eq_rectDiagonal,
+      Matrix.sq_singularValues_eq_eigenvalues₀]
+    source: tauceti
+    match: partial
+    note: >-
+      This is the singular value decomposition of a matrix A, with the
+      uniqueness of the singular values, and that their squares are the
+      eigenvalues of AᴴA and AAᴴ. For the matrix A of the coefficients of u it
+      is the corollary: the x_j are columns of the first unitary matrix, and
+      the y_j are the complex conjugates of columns of the second. Vectors of
+      the tensor product are not mentioned there.
+    checked: 2026-12-29
+
+prop:schmidt-rank-vector:
+  - decl: [Matrix.rank_le_iff_exists_eq_mul,
+      Matrix.exists_unitary_mul_mul_unitary_iff_singularValues_eq,
+      LinearMap.norm_toContinuousLinearMap_eq_singularValues_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      These are used here for the matrix A of the coefficients of u.
+      The first says that A has rank at most r if and only if it is a product
+      with r columns in the first factor, that is, if u is a sum of r vectors
+      x ⊗ y; this is the least number in (1). The second is (3): A and B have
+      the same singular values if and only if B = UAV for unitary U and V. The
+      third is (4), that the greatest singular value is the operator norm, which
+      is the maximum of |⟨Ay, x⟩| over unit vectors. Vectors of the tensor
+      product are not mentioned there.
+    checked: 2026-12-29
+
+prop:maximally-entangled:
+  - decl: [Matrix.vec_bijective, Matrix.star_vec_dotProduct_vec,
+      Matrix.kronecker_mulVec_vec]
+    match: partial
+    note: >-
+      The map vec puts the columns of a matrix S into one vector; this is √n
+      u_S with the two factors exchanged. The first two declarations are (1),
+      that vec is bijective and that the inner product of two such vectors is
+      tr(AᴴB), and the third is (2), that (B ⊗ A) vec X = vec(AXBᵀ). Parts (3)
+      and (4) were not found in Mathlib at this commit.
+    checked: 2026-12-29

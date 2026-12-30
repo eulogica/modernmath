@@ -3,29 +3,48 @@
   title: Quantum theory
   topics: quantum mechanics, quantum information, and quantum fields
   description: >-
-    Quantum theory: quantum information, Schrödinger operators, quantization, quantum field
-    theory, and scattering: the area 81-XX of MSC2020.
+    An introduction to quantum theory: density operators, measurements, quantum channels, and
+    entanglement, for systems with a Hilbert space of finite dimension.
   about:
     - >-
-      This area is for the mathematics of quantum physics: its foundations and quantum
-      information, the equations of quantum mechanics and their operators, groups and algebras
-      in quantum theory, quantization, quantum field theory, scattering, and applications to
-      physical systems.
+      Quantum theory describes a physical system by a Hilbert space. The states of the system
+      are the [density operators](81-quantum-theory/01-quantum-states), and a
+      [measurement](81-quantum-theory/02-quantum-measurements) gives each outcome a
+      probability that depends on the state. The space of a system with two parts is a tensor
+      product. The [partial trace](81-quantum-theory/03-partial-trace) gives the state of each
+      part, and the state of the whole can be
+      [entangled](81-quantum-theory/05-entanglement).
     - >-
-      The operators of quantum mechanics are studied in the area [Operator theory](47-XX),
-      with the [unbounded operators](47-operator-theory/05-unbounded-operators) on Hilbert
-      spaces.
+      The pages so far are about [quantum information](81Pxx), for Hilbert spaces of finite
+      dimension. The area is also for the equations of quantum mechanics and their operators,
+      groups and algebras in quantum theory, quantization, quantum field theory, scattering,
+      and applications to physical systems. Operators on Hilbert spaces are studied in the area
+      [Operator theory](47-XX), with the
+      [unbounded operators](47-operator-theory/05-unbounded-operators), and quantum algorithms
+      in the area [Computer science](68-XX).
 81Pxx:
   title: Foundations, quantum information and its processing, quantum axioms, and philosophy
   topics: quantum information, entanglement, and quantum computation
   description: >-
-    Quantum information, entanglement, and quantum computation: the sub-area 81Pxx of MSC2020
-    and its subjects.
+    Quantum information in finite dimension: density operators and the Bloch ball,
+    measurements, the partial trace, quantum channels, and entanglement.
   about:
     - >-
-      This sub-area is for the foundations of quantum theory and quantum information: quantum
-      logic, measurement, states and entropies, entanglement, quantum channels, quantum
-      computation, error correction, and cryptography.
+      A state of a system is a [density operator](81-quantum-theory/01-quantum-states), a
+      positive operator with the trace 1. For a qubit these operators form a ball in
+      three-dimensional space. A [measurement](81-quantum-theory/02-quantum-measurements) is
+      given by positive operators whose sum is the identity, and in finite dimension Naimark's
+      theorem reduces it to orthogonal projections on a larger space.
+    - >-
+      The [partial trace](81-quantum-theory/03-partial-trace) gives the state of a part of a
+      system. The [quantum channels](81-quantum-theory/04-quantum-channels) are the completely
+      positive maps that preserve the trace. They are the changes of the state of a system that
+      are possible when it interacts with an environment. An
+      [entangled state](81-quantum-theory/05-entanglement) is not a mixture of products of
+      states of the parts, and such states are used for dense coding and teleportation.
+    - >-
+      This sub-area is also for quantum logic, entropies, quantum computation, error correction,
+      and cryptography.
 81Qxx:
   title: General mathematical topics and methods in quantum theory
   topics: MSC2020 subjects

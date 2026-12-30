@@ -953,3 +953,920 @@ ex:vector-fields:
       that are not complete, and the flow exp(tA)x for a general A, are not in these
       declarations.
     checked: 2026-12-25
+
+def:rank-regular-points:
+  - decl: [Manifold.IsSubmersionAt, Manifold.IsSubmersion]
+    match: partial
+    note: >-
+      Submersions of class C^n between manifolds over a nontrivially normed field. They
+      are defined by the local form of Corollary~\ref{cor:local-form-submersion}(c), with
+      an unspecified complement, and not by the derivative. For manifolds of finite
+      dimension without boundary the two definitions agree by that corollary. The rank of
+      a map, regular points, and regular values were not found in Mathlib at this commit.
+    checked: 2026-12-29
+  - decl: [TauCeti.mfderivRank, TauCeti.IsRegularPoint, TauCeti.IsRegularValue]
+    source: tauceti
+    match: definition
+    note: >-
+      The rank is the dimension of the image of the derivative, a point is regular if the
+      derivative there is surjective, and a value is regular if all points of its fibre are.
+      The definitions are for arbitrary maps: where the map is not differentiable, the
+      derivative is 0.
+    checked: 2026-12-29
+
+prop:rank-semicontinuous:
+  - decl: [TauCeti.isOpen_setOf_le_mfderivRank, TauCeti.isOpen_setOf_isRegularPoint, ContMDiffAt.eventually_injective_mfderiv_of_injective]
+    source: tauceti
+    match: partial
+    note: >-
+      For maps of class C^n, n ≥ 1, over a complete nontrivially normed field. The first
+      is (1), and the second is (2) for the regular points. In both the target has finite
+      dimension. The third is (2) for the points with an injective derivative, where the
+      source has finite dimension. Part (3) was not found.
+    checked: 2026-12-29
+
+thm:constant-rank:
+  - decl: ContMDiffOn.exists_openPartialHomeomorph_comp_eq_mfderiv_comp
+    source: tauceti
+    match: partial
+    note: >-
+      For a map of class C^n, n ≥ 1, between manifolds over ℝ or ℂ without boundary, where the
+      target may be modelled on a Banach space: if the rank near a point is at most the rank at
+      the point, there are charts centred at the point and at its image in which the map is its
+      derivative at the point. The normal form of the page follows by a choice of bases of the
+      model spaces, and the charts onto cubes by restriction. These two steps are not in the
+      declaration.
+    checked: 2026-12-29
+
+cor:local-form-submersion:
+  - decl: [ContMDiffOn.isSubmersionAtOfComplement_of_surjective_mfderiv, Manifold.IsSubmersionAtOfComplement.exists_domChart_of_codChart, Manifold.IsSubmersionAt.surjective_mfderiv]
+    source: tauceti
+    match: general
+    note: >-
+      For maps of class C^n, n ≥ 1, between manifolds of finite dimension over ℝ or ℂ, where
+      the source has no boundary (in the second also the target). The first says that (a)
+      implies (c), the second that (c) implies (b), and the third that (c) implies (a). The
+      projection is written as the first component of a linear isomorphism of the model
+      space of the source onto a product of the model space of the target and a complement.
+    checked: 2026-12-29
+
+thm:submersion-local-sections:
+  - decl: IsOpenMap.isQuotientMap
+    match: partial
+    note: >-
+      The second claim of (2): a continuous open surjective map is a quotient map.
+    checked: 2026-12-29
+  - decl: [Manifold.IsSubmersionAt.exists_contMDiffOn_section, TauCeti.isRegularPoint_of_comp_eventuallyEq_id, Manifold.IsSubmersion.isOpenMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the two directions of (1): there is a local section of class C^n
+      through a point at which the map is a submersion, and every point on a
+      differentiable local section is a regular point. The third is the first claim of
+      (2). In the first and the third the source has no boundary, and no countable base is
+      assumed. Part (3) was not found.
+    checked: 2026-12-29
+
+thm:submersion-quotient:
+  - decl: [Manifold.IsSubmersion.contMDiff_comp_iff, Manifold.IsSubmersion.existsUnique_contMDiff_comp_eq, TauCeti.mfderivRank_comp_of_surjective]
+    source: tauceti
+    match: general
+    note: >-
+      For surjective submersions of class C^n between manifolds over a nontrivially normed
+      field, whose source has no boundary, and maps of class C^m with m ≤ n. The first is (1).
+      The second is the existence, the uniqueness, and the smoothness of g in (2). The third
+      says that the ranks of g ∘ π at p and of g at π(p) are equal if the derivative of π at p
+      is surjective.
+    checked: 2026-12-29
+
+cor:submersion-quotient-unique:
+  - decl: [Manifold.IsSubmersion.exists_diffeomorph_comp_eq, ChartedSpace.exists_diffeomorph_apply_eq_self_of_isSubmersion]
+    source: tauceti
+    match: general
+    note: >-
+      The two parts, for submersions of class C^n between manifolds over a nontrivially normed
+      field, whose source has no boundary. In (1) the uniqueness of g is not stated. It holds
+      because the first map is surjective. In (2) the identity is a diffeomorphism between any
+      two topologies and atlases on the set for which the map is a submersion.
+    checked: 2026-12-29
+
+prop:submersion-operations:
+  - decl: Manifold.IsSubmersion.prodMap
+    match: partial
+    note: >-
+      Part (2), for submersions of class C^n between manifolds over a nontrivially normed field.
+    checked: 2026-12-29
+  - decl: [Manifold.IsSubmersion.comp, Manifold.IsSubmersion.of_comp, TauCeti.ManifoldTotalSpace.isSubmersion_proj]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (1), for manifolds of finite dimension over ℝ or ℂ without boundary. The
+      third is (3) for the projection of a fibre bundle of class C^n whose total space has the
+      smooth structure given by the trivialisations.
+    checked: 2026-12-29
+
+ex:submersions:
+  - decl: [Manifold.isSubmersion_fst, Bundle.isSubmersion_proj, TauCeti.ComplexProjectiveSpace.isSubmersion_mk]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the projection of a product onto its first factor in (1). The second is the
+      projection of a smooth vector bundle, which contains the case of the tangent bundle. The
+      third says that the projection of the sphere of dimension 2n + 1 onto the complex
+      projective space of dimension n is a submersion. For n = 1 this is the map of (4) up to a
+      diffeomorphism of the target with the sphere of dimension 2. The other examples are not in
+      these declarations.
+    checked: 2026-12-29
+
+def:submanifold:
+  - decl: Manifold.IsSmoothEmbedding
+    match: partial
+    note: >-
+      Smooth embeddings of class C^n, not subsets with a structure. The image of a smooth
+      embedding is an embedded submanifold as in (1), and every embedded submanifold is
+      the image of its inclusion. The models are arbitrary, also with a boundary. A
+      definition of immersed submanifolds and of the codimension was not found in Mathlib
+      at this commit.
+    checked: 2026-12-29
+  - decl: [Manifold.IsImmersion.tangentRange, Manifold.IsImmersion.finrank_normalSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      For an immersion of class C^n, n ≠ 0. The first is the tangent space in (3), as the
+      image of the derivative. The second says that the dimension of the normal space is
+      the codimension in (2), if the target has finite dimension. A definition of smooth
+      submanifolds as subsets with a structure was not found.
+    checked: 2026-12-29
+  - decl: TauCeti.IsMAnalyticSubmanifold
+    source: tauceti
+    match: related
+    note: >-
+      Analytic submanifolds, as nonempty subsets that are flattened by analytic changes of
+      the coordinates in the preferred charts, over a nontrivially normed field.
+    checked: 2026-12-29
+
+def:adapted-chart:
+  - decl: TauCeti.IsSliceChart
+    source: tauceti
+    match: definition
+    note: >-
+      For a homeomorphism φ between open subsets of topological spaces M and F and any subset S
+      of F: φ carries the part of the set in its domain onto the part of S in its image. The
+      definition here is the case of a chart φ and the subspace S = ℝ^k of F = ℝ^m. The
+      bijection φ_S is not part of the definition.
+    checked: 2026-12-29
+
+thm:adapted-charts:
+  - decl: [TauCeti.exists_contMDiffOn_isSliceChart_of_isEmbedding_of_isImmersionAtOfComplement, TauCeti.exists_isSmoothEmbedding_of_finrankSubspaceCharts]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (a) implies (b), for an embedding of class C^n into a manifold without
+      boundary: near each point of the image there is a chart of class C^n that flattens
+      the image. The second is (b) implies (a), for a manifold of finite dimension without
+      boundary: a subset that is flattened near each of its points onto a subspace of
+      dimension d has the structure of a manifold of dimension d for which the inclusion
+      is an embedding of class C^n.
+    checked: 2026-12-29
+  - decl: [TauCeti.SmoothEmbedding.exists_contMDiffOn_eq_zero, HasStrictFDerivAt.exists_isSliceChart_preimage_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (a) implies (c), for the image of a smooth embedding of class C^n, n
+      ≠ 0, into a manifold of finite dimension over a complete nontrivially normed
+      field: near each point of the image it is the zero set of a map of class C^n that
+      is regular at all points of an open set. The second is (c) implies (b) in a Banach
+      space: near a point at which the derivative is surjective with a complemented
+      kernel, a chart flattens the zero set onto the kernel. The passage to a chart of
+      the manifold is not in the declaration.
+    checked: 2026-12-29
+  - decl: [TauCeti.contDiffOn_linearSliceChart_transition, TauCeti.isManifold_linearSliceChartedSpace, TauCeti.isSmoothEmbedding_subtypeVal_linearSliceChartedSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim, for a family of flattening charts of class C^n whose domains cover
+      the subset: the coordinate changes of their restrictions are of class C^n, the
+      restrictions are an atlas, and with it the inclusion is an embedding of class C^n,
+      if the manifold has no boundary.
+    checked: 2026-12-29
+  - decl: TauCeti.isMAnalyticSubmanifold_iff_locally_eq_zero
+    source: tauceti
+    match: related
+    note: >-
+      The equivalence of (b) and (c) for analytic submanifolds.
+    checked: 2026-12-29
+
+prop:embedded-submanifolds-basic:
+  - decl: [Manifold.IsSmoothEmbedding.of_opens, Manifold.IsSmoothEmbedding.prodMap, Continuous.isClosed_graph, isClosed_diagonal]
+    match: partial
+    note: >-
+      The first is one direction of (1): the inclusion of an open subset is a smooth
+      embedding. The second is (6), for products of smooth embeddings. Both are for class
+      C^n. The last two say that the graph and the diagonal in (5) are closed.
+    checked: 2026-12-29
+  - decl: [TauCeti.isOpenEmbedding_of_isImmersionOfComplement_of_isEmbedding, TauCeti.isLocallyClosed_range_of_isSmoothEmbedding, ContMDiff.isSmoothEmbedding_graph, TauCeti.SmoothEmbedding.diagonal, TauCeti.SmoothEmbedding.mfderiv_diagonal]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the other direction of (1): an embedding with a trivial complement is
+      open. The second is (2): the image of a smooth embedding is locally closed. In both
+      the target has no boundary, and in the first also the source. The others are parts
+      of (5): the map x ↦ (x, f(x)) is a smooth embedding for every map f of class C^n,
+      and so is the diagonal map, for class C^∞ and manifolds without boundary, with the
+      derivative v ↦ (v, v).
+    checked: 2026-12-29
+
+thm:maps-into-submanifolds:
+  - decl: ContMDiff.iff_comp_isImmersion
+    match: partial
+    note: >-
+      The first claim of (2), for immersions of class C^n: a map into the source of an
+      immersion is of class C^n if and only if it is continuous and its composite with the
+      immersion is of class C^n.
+    checked: 2026-12-29
+  - decl: [Manifold.IsSmoothEmbedding.contMDiff_iff_comp, Manifold.IsSmoothEmbedding.exists_diffeomorph_of_range_eq, ChartedSpace.exists_diffeomorph_apply_eq_self]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the second claim of (2): a map into a smoothly embedded manifold is of
+      class C^n if and only if its composite with the embedding is. The second contains
+      the uniqueness in (3) among embedded structures: two smooth embeddings with the same
+      image differ by a diffeomorphism. The third is (4): two atlases on the same
+      topological space for which the same map is an immersion are diffeomorphic by the
+      identity. The uniqueness in (3) among immersed structures with other topologies was
+      not found.
+    checked: 2026-12-29
+
+thm:regular-level-sets:
+  - decl: [TauCeti.exists_constantRankFiber_smoothEmbedding, TauCeti.exists_regularFiber_smoothEmbedding]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1): the fibre of a map that has the constant rank r on an open set
+      that contains it is a manifold of dimension dim M − r with the subspace topology,
+      its inclusion is a smooth embedding, and the image of the tangent space is the
+      kernel of the derivative. The second is (2) in the same form, for real manifolds of
+      finite dimension, where the source has no boundary and q is an interior point of the
+      target. Both hold for class C^n, n ≥ 1, without the Hausdorff property or a
+      countable base. That the fibre is closed is not in these declarations.
+    checked: 2026-12-29
+
+prop:tangent-space-submanifold:
+  - decl: [TauCeti.SmoothEmbedding.tangentRange_eq_ker_mfderiv, Manifold.IsImmersionAt.range_le_range_mfderiv_of_hasMFDerivAt_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the equivalence of (a) and (d), for a smooth embedding of class C^n,
+      n ≠ 0, into a manifold of finite dimension, and a map g that is constant on the
+      image near the point, whose derivative there is surjective, and whose values lie
+      in a space of the dimension of the codimension. The second contains (b) implies
+      (a): if a map c into the source of an immersion is continuous and its composite
+      with the immersion is of class C^n, then the derivative of the composite has its
+      values in the image of the derivative of the immersion. That (a) implies (b), and
+      the condition (c), were not found.
+    checked: 2026-12-29
+
+prop:extension-from-submanifold:
+  - decl: [Manifold.IsSmoothEmbedding.exists_contMDiff_extension_of_isClosed_range, Topology.IsEmbedding.exists_contMDiffSection_extension]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the case of (1) in which the submanifold is closed, with W = M. The second
+      extends sections of a vector bundle along an embedding from a part with a closed image.
+      For the tangent bundle it contains (2) for closed submanifolds. The case of a submanifold
+      that is not closed, and the converse in (3), were not found.
+    checked: 2026-12-29
+
+def:transversality:
+  - decl: [TauCeti.IsTransverseAt, TauCeti.isTransverseAt_iff_range_sup_eq_top, TauCeti.isTransverseAt_iff_notMem_range]
+    source: tauceti
+    match: partial
+    note: >-
+      For two maps into a normed space, at a point of the first source: the images of the two
+      derivatives span the space at every point of the second source with the same value. For
+      the inclusion of a submanifold this is (1). The third is the remark after the definition
+      on small dimensions. The target is a vector space there, and not a manifold.
+    checked: 2026-12-29
+
+thm:transversal-preimages:
+  - decl: isClosed_eq
+    match: partial
+    note: >-
+      The fibre product in (3) is closed: the set on which two continuous maps into a
+      Hausdorff space are equal is closed.
+    checked: 2026-12-29
+  - decl: [TauCeti.exists_isManifold_transverseFiberProduct_isSmoothEmbedding, TauCeti.isSubmersion_snd_transverseFiberProduct, TauCeti.isImmersion_fst_transverseFiberProduct, TauCeti.range_mfderiv_fst_transverseFiberProduct]
+    source: tauceti
+    match: partial
+    note: >-
+      For maps of class C^n, n ≥ 1, between real manifolds of finite dimension without
+      boundary. The first two are (3): the fibre product is a manifold of dimension dim M
+      + dim P − dim N with the subspace topology, its inclusion is a smooth embedding, its
+      tangent spaces are as here, and the projection to P is a submersion if f is. The
+      last two give (1) if g is the inclusion of S: the projection of the fibre product to
+      M is an immersion with the image f⁻¹(S), and the image of its derivative is the
+      preimage of the tangent space of S. That this projection is a topological embedding
+      is not in these declarations.
+    checked: 2026-12-29
+  - decl: [TauCeti.exists_isSliceChart_inter_of_span_tangentConeAt_sup_eq_top, TauCeti.span_tangentConeAt_inter_of_span_tangentConeAt_sup_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) near a common point, for two subsets of a Banach space that are flattened
+      by charts near it onto complemented subspaces. The tangent space is the span of the
+      tangent cone. The codimension of the intersection is not stated.
+    checked: 2026-12-29
+
+ex:matrix-groups-submanifolds:
+  - decl: [TauCeti.gramSym2Deriv_surjective, TauCeti.range_mfderiv_coe_stiefel, TauCeti.isCompact_stiefel, Matrix.isRegularValue_det, Matrix.SpecialLinearGroup.isSmoothEmbedding_subtypeVal, Matrix.SpecialLinearGroup.range_mvfderiv_subtypeVal_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are (1), for orthonormal families in a real inner product space of
+      finite dimension. The other three are (3), over ℝ or ℂ: the values c ≠ 0 of the
+      determinant are regular, the inclusion of SL_n is a smooth embedding, and its
+      tangent space at the identity consists of the matrices of trace 0. The matrices of
+      fixed rank in (4) were not found.
+    checked: 2026-12-29
+  - decl: [Unitary.isSmoothEmbedding_val, TauCeti.Lie.unitsLieAlgebraLieEquiv_symm_mem_lieSubalgebraOfSubgroup_iff_mem_so, Matrix.specialUnitaryGroup.isSmoothEmbedding_val, TauCeti.specialOrthogonalLieAlgebraEquiv, TauCeti.coe_specialOrthogonalLieAlgebraEquiv_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2). The inclusions of O_n and of SO_n in the space of matrices are smooth
+      embeddings: the first and the third for the real matrices, where unitary means
+      orthogonal. The second says that the Lie algebra of O_n consists of the
+      skew-symmetric matrices. The last two say that the derivative of the inclusion of
+      SO_n at the identity is an isomorphism of its Lie algebra onto the skew-symmetric
+      matrices. The dimension n(n − 1)/2 is not stated there.
+    checked: 2026-12-29
+
+ex:not-submanifolds:
+  - decl: [TauCeti.Lie.IrrationalLine.hom_injective, TauCeti.Lie.IrrationalLine.isImmersion_hom, TauCeti.Lie.IrrationalLine.denseRange_hom, TauCeti.Lie.IrrationalLine.not_isClosed_range_hom, TauCeti.Lie.IrrationalLine.not_locallyCompactSpace_subgroup]
+    source: tauceti
+    match: partial
+    note: >-
+      The map γ of (3) on the additive torus (ℝ/ℤ)²: it is injective, an immersion, and
+      its image is dense and not closed. The last one says that the image with the
+      subspace topology is not locally compact. So it is not an embedded submanifold.
+    checked: 2026-12-29
+  - decl: [TauCeti.figureEight, TauCeti.isImmersion_figureEight, TauCeti.figureEight_eq_figureEight_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The curve of (1) up to a linear change of the coordinates: the map t ↦ (sin t, sin t
+      cos t) on ℝ/2πℤ is an immersion, and its only double point is the image of 0 and π.
+      That its image is not an embedded submanifold, and the examples (2), (4), and (5),
+      are not in these declarations.
+    checked: 2026-12-29
+
+def:smooth-vector-bundle:
+  - decl: [ContMDiffVectorBundle, ContMDiffSection]
+    match: definition
+    note: >-
+      Vector bundles of class C^n whose fibre is a normed space over a nontrivially normed
+      field, and their sections of class C^n over the whole base. The atlas is part of the
+      data, the coordinate changes between its elements are of class C^n, and the base may
+      have a boundary. Sections over open subsets and homomorphisms are expressed there by
+      the predicates ContMDiffOn and ContMDiff.
+    checked: 2026-12-29
+  - decl: Bundle.Trivialization.mem_maximalAtlas_contMDiffFiberwiseLinear_iff
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2): a linear local trivialisation belongs to the maximal atlas of class C^n if and
+      only if its coordinate changes with all elements of the given atlas, in both directions,
+      are of class C^n.
+    checked: 2026-12-29
+
+prop:total-space-smooth-vector-bundle:
+  - decl: [Bundle.TotalSpace.isManifold, Bundle.contMDiff_proj, Bundle.Trivialization.contMDiffAt_section_iff, Bundle.contMDiffAt_section_iff]
+    match: partial
+    note: >-
+      The smooth structure on the total space in (2), the smoothness of the projection, and the
+      first claim of (4): a section is of class C^n as a map to the total space if and only if
+      its component in a local trivialisation is. The Hausdorff property and the countable base
+      of the total space, and the uniqueness of the structure, are not in these declarations.
+    checked: 2026-12-29
+  - decl: [Bundle.isSubmersion_proj, Bundle.Trivialization.contMDiffAt_section_iff_of_mem_maximalAtlas, TauCeti.FiberBundle.t2Space_totalSpace, TauCeti.FiberBundle.secondCountableTopology_totalSpace, TauCeti.contMDiff_hom_bundle_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says in (3) that the projection is a submersion. The second is (1) for
+      sections: every element of the maximal atlas can be used to test their smoothness.
+      The next two are the Hausdorff property and the countable base of the total space in
+      (2). The last one is the second claim of (4): a family of linear maps between the
+      fibres is a section of class C^n of the bundle of linear maps if and only if the map
+      of the total spaces is of class C^n.
+    checked: 2026-12-29
+  - decl: [TauCeti.ManifoldTotalSpace.isManifold_fiber, TauCeti.ManifoldTotalSpace.isSmoothEmbedding_coe_fiber, TauCeti.ManifoldTotalSpace.range_mfderiv_coe_fiber]
+    source: tauceti
+    match: partial
+    note: >-
+      The fibres in (3), for the projection of a fibre bundle between real manifolds of
+      finite dimension without boundary: a fibre is a manifold, its inclusion is a smooth
+      embedding, and its tangent spaces are the kernels of the derivative of the
+      projection.
+    checked: 2026-12-29
+
+thm:smooth-vector-bundle-from-trivialisations:
+  - decl: [VectorPrebundle.contMDiffVectorBundle, VectorBundleCore.instContMDiffVectorBundle]
+    match: partial
+    note: >-
+      The existence in (1) and in (2), for class C^n and normed spaces as fibres over a
+      nontrivially normed field. In the first the sets with the bijections are given, and in
+      the second only the coordinate changes. The two uniqueness claims are not in these
+      declarations.
+    checked: 2026-12-29
+  - decl: TauCeti.pointIndexedCoreDiffeomorph
+    source: tauceti
+    match: partial
+    note: >-
+      A special case of the uniqueness in (2), for the cover by the domains of the
+      preferred local trivialisations: a vector bundle is diffeomorphic, over the identity
+      of the base and linearly on the fibres, to the bundle that is constructed from the
+      coordinate changes of these trivialisations. The uniqueness of the isomorphism, and
+      the one of the structure in (1), were not found.
+    checked: 2026-12-29
+
+prop:smooth-sections-frames:
+  - decl: [ContMDiffOn.add_section, ContMDiffOn.smul_section, IsLocalFrameOn, contMDiffOn_iff_localFrameCoeff, IsLocalFrameOn.contMDiffOn_of_coeff]
+    match: partial
+    note: >-
+      The first two are (1): sums of smooth sections and products with smooth functions
+      are smooth. The third is the definition of a smooth frame in (2). The fourth is the
+      last claim of (2) for the frame that belongs to an element of the atlas and a basis
+      of the fibre, and the fifth is one direction of it for an arbitrary smooth frame.
+    checked: 2026-12-29
+  - decl: [IsLocalFrameOn.trivialization_mem_maximalAtlas, Bundle.Trivialization.isLocalFrameOn_symm_of_mem_maximalAtlas, IsLocalFrameOn.contMDiffOn_coeff, IsLocalFrameOn.exists_of_linearIndependent, ContMDiffVectorBundle.exists_trivialization_baseSet_eq_iff_exists_isLocalFrameOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the correspondence in (2) between smooth frames and smooth local
+      trivialisations. The third says that the coefficients of a smooth section in a
+      smooth frame are smooth. The fourth is (4) if the given sections form a basis at the
+      point. The fifth says that there is a smooth local trivialisation over U if and only
+      if there is a smooth frame over U. With U = M this is (3).
+    checked: 2026-12-29
+
+prop:existence-smooth-sections:
+  - decl: [exists_contMDiffMap_one_nhds_of_subset_interior, ContMDiffOn.smul_section_of_tsupport]
+    match: partial
+    note: >-
+      The two steps of (1) for a closed set A and a real vector bundle: there is a smooth
+      function that is 1 near A and 0 outside a given set whose interior contains A, and
+      the product of a section over W with a function whose support lies in W is smooth on
+      M.
+    checked: 2026-12-29
+  - decl: [ContMDiffSection.exists_apply_eq_isCompact_tsupport_subset, ContMDiffSection.exists_eventuallyEq_isCompact_tsupport_subset]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (2). The second is (1) for a compact set A, and there the extension has
+      compact support. They hold for class C^n with n ≤ ∞.
+    checked: 2026-12-29
+
+prop:smooth-bundle-homomorphisms:
+  - decl: [ContMDiff.clm_bundle_apply, ContMDiff.add_section, ContMDiff.smul_section]
+    match: partial
+    note: >-
+      The first is the first claim of (3), for a family of continuous linear maps between
+      the fibres that is a section of class C^n of the bundle of linear maps. The other
+      two, for sections of this bundle, are the second claim of (1).
+    checked: 2026-12-29
+  - decl: [TauCeti.contMDiff_hom_bundle_iff, ContMDiff.clm_bundle_comp, TauCeti.exists_bundleDiffeomorph_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For fibres of finite dimension over a complete nontrivially normed field. By the
+      first a smooth homomorphism is the same as a smooth section of the bundle of linear
+      maps. The second is the composition in (1). The third is (2): a smooth homomorphism
+      that is bijective on every fibre is a diffeomorphism of the total spaces. Together
+      with the declarations in Mathlib these give all parts.
+    checked: 2026-12-29
+
+thm:operations-smooth-vector-bundles:
+  - decl: [Bundle.Prod.contMDiffVectorBundle, ContMDiffVectorBundle.continuousLinearMap, ContMDiffVectorBundle.continuousAlternatingMap, ContMDiffVectorBundle.pullback, ContMDiff.continuousAlternatingMap_bundle_apply]
+    match: partial
+    note: >-
+      The first three are the sums, the bundles of linear maps, and the bundles of alternating
+      maps in (1), and the fourth is the pullback in (2). The last one is one direction of the
+      criterion in (3): the values of a smooth family of alternating maps on smooth sections are
+      smooth. All are for class C^n.
+    checked: 2026-12-29
+  - decl: [ContMDiffVectorBundle.tensorProduct, Bundle.Pullback.contMDiff_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The tensor products in (1). The second says that a map into the total space of f^*E is of
+      class C^n if and only if its two components are. That the total space is a closed embedded
+      submanifold of the product is not in these declarations.
+    checked: 2026-12-29
+  - decl: [TauCeti.contMDiff_hom_bundle_iff, TauCeti.Manifold.contMDiff_continuousMultilinearMap_iff, TauCeti.contMDiffAt_toContinuousMultilinearMap_bundle_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3). The first is the first claim. The second says that a family of
+      multilinear maps is a section of class C^∞ if and only if it maps sections of
+      class C^∞ to sections of class C^∞, for real vector bundles of finite rank over a
+      Hausdorff manifold of finite dimension, and sections over the whole manifold. The
+      third says that a family of alternating maps of k variables is of class C^n if and
+      only if it is as a family of multilinear maps, over fields in which k! is not 0.
+    checked: 2026-12-29
+
+prop:tangent-cotangent-bundle:
+  - decl: [TangentBundle.contMDiffVectorBundle, ContMDiff.contMDiff_tangentMap]
+    match: partial
+    note: >-
+      The first is the first claim of (1): the tangent bundle of a manifold of class
+      C^(n+1) is a vector bundle of class C^n. The second is the main step of (2): the
+      derivative TM → TN of a map of class C^(n+1) is of class C^n.
+    checked: 2026-12-29
+  - decl: [TauCeti.CotangentBundle, ContMDiff.contMDiff_totalSpaceMk_mvfderiv, Bundle.Pullback.contMDiff_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the definition of the cotangent bundle in (3), as the total space of
+      the bundle of the continuous linear functionals on the tangent spaces. The second
+      says that df is a section of class C^n of it if f is of class C^(n+1). The third
+      says that a map into the total space of a pullback is smooth if and only if its two
+      components are. With the derivative TM → TN it gives (2).
+    checked: 2026-12-29
+  - decl: [Riemannian.Tensor.chartLocalFrame, Riemannian.Tensor.mfderivWithin_extChartAt_symm_finBasis_reindex_eq_chartLocalFrame, Riemannian.Tensor.contMDiffOn_chartLocalFrame]
+    source: tauceti
+    match: partial
+    note: >-
+      The coordinate frame in (1), for real manifolds of finite dimension and the
+      preferred charts: its vectors are the images of the basis vectors under the
+      derivative of the inverse of the chart, and it is smooth on the domain of the chart.
+      The dual frame in (3) was not found.
+    checked: 2026-12-29
+
+thm:tensoriality:
+  - decl: [TensorialAt.pointwise, TensorialAt.mkHom, TensorialAt.mkHom_apply]
+    match: partial
+    note: >-
+      Part (1) for k = 1, at one point x: an additive operation on sections that are
+      differentiable at x, and that is compatible with the multiplication by functions
+      which are differentiable at x, depends only on the value of the section at x, and it
+      is given there by a continuous linear map. The file has a version for two arguments.
+    checked: 2026-12-29
+  - decl: [TauCeti.smoothSectionFiberMap, TauCeti.smoothSectionFiberMap_apply, TauCeti.smoothSectionFiberMap_eq_iff, TauCeti.Manifold.contMDiff_hom_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For real vector bundles, where the first has finite rank, over a Hausdorff manifold
+      of finite dimension. The first three are (1) for k = 1, with the uniqueness: a map
+      of the smooth sections that is linear over the smooth functions is given on every
+      fibre by a linear map. The fourth gives the smoothness in (2): a family of linear
+      maps that maps smooth sections to smooth sections is a smooth section of the bundle
+      of linear maps.
+    checked: 2026-12-29
+  - decl: [TensorialAt.mkMultilinear, TensorialAt.mkMultilinear_apply, ContMDiffSection.evalAlternatingEquiv, ContMDiffSection.evalAlternatingEquiv_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (1) at one point for k arguments that are sections of the same
+      bundle. The last two are (3) for real vector bundles of finite rank if E' is the
+      product bundle with the fibre ℝ: the sections of class C^n of the bundle of
+      alternating forms correspond to the alternating maps of sections that are linear
+      over the functions of class C^n. The case of different bundles in (1), and (3) for a
+      general bundle E', were not found.
+    checked: 2026-12-29
+
+def:smooth-subbundle:
+  - decl: TauCeti.HasLocalContMDiffSubbundleFrames
+    source: tauceti
+    match: definition
+    note: >-
+      A family of subspaces of the fibres that has frames of class C^n near every point,
+      which is the criterion in Theorem~\ref{thm:smooth-subbundles}(1). The rank is the
+      number of elements of the index set of the frames. The subspaces may be over a
+      larger field than the one of the manifold, for example complex subspaces over a real
+      manifold.
+    checked: 2026-12-29
+
+thm:smooth-subbundles:
+  - decl: [TauCeti.HasLocalContMDiffSubbundleFrames.contMDiffVectorBundle, TauCeti.HasLocalContMDiffSubbundleFrames.contMDiff_totalSpace_inclusion, TauCeti.isSmoothEmbedding_totalSpace_subbundle, TauCeti.HasLocalContMDiffSubbundleFrames.contMDiff_totalSpace_mk, TauCeti.HasLocalContMDiffSubbundleFrames.contMDiffVectorBundle_quotientPrebundle, TauCeti.HasLocalContMDiffSubbundleFrames.contMDiff_totalSpace_mkQ, TauCeti.HasLocalContMDiffSubbundleFrames.contMDiffAt_totalSpace_iff_exists_mk_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), for class C^n. The first four are the claims on D: the subbundle is a
+      vector bundle with the subspace topology, its inclusion is smooth and a smooth
+      embedding, and a smooth map into E with values in D is smooth as a map into D. The
+      uniqueness of the structure follows from the last of these. The other three are the
+      claims on E/D: it is a vector bundle, the projection is smooth, and a map into E/D
+      is smooth if and only if it has smooth local lifts to E. That D is closed in E is
+      not in these declarations.
+    checked: 2026-12-29
+  - decl: [TauCeti.hasLocalContMDiffSubbundleFrames_ker, TauCeti.hasLocalContMDiffSubbundleFrames_of_contMDiff_totalSpace_range]
+    source: tauceti
+    match: partial
+    note: >-
+      The claims on the kernel and on the image in (3), for class C^n. The isomorphism of
+      E/ker u onto im u is not in these declarations.
+    checked: 2026-12-29
+
+thm:smooth-bundle-metrics:
+  - decl: Bundle.ContMDiffRiemannianMetric
+    match: partial
+    note: >-
+      Only the definition of a smooth metric, for real vector bundles of class C^n, as a
+      family of continuous bilinear forms.
+    checked: 2026-12-29
+  - decl: [TauCeti.nonempty_contMDiffRiemannianMetric, TauCeti.exists_contMDiffRiemannianMetric_inner_eq_of_locallyFinite, ContMDiffAt.gramSchmidtNormed_bundle, TauCeti.exists_isLocalFrameOn_orthonormal, IsContMDiffRiemannianBundle.contMDiff_innerSL, IsContMDiffRiemannianBundle.contMDiff_innerSL_inverse]
+    source: tauceti
+    match: partial
+    note: >-
+      For real vector bundles of class C^n. The first is the first claim of (1), for n ≤
+      ∞ over Hausdorff σ-compact manifolds of finite dimension, and for the tangent
+      bundle it is the last claim of (4). Under the same assumptions the second gives a
+      metric that is equal on a closed set A to a metric given on an open set that
+      contains A. Applied to a closed neighbourhood of A it is the second claim of (1).
+      The third is the smoothness of the Gram–Schmidt process in (2), and the fourth
+      gives orthonormal frames near every point. The last two are (3): the map e ↦ ⟨e,
+      ·⟩ and its inverse are of class C^n. Metrics on complex vector bundles were not
+      found.
+    checked: 2026-12-29
+
+cor:smooth-complements:
+  - decl: [ContMDiff.exists_contMDiff_clm_bundle_rightInverse, TauCeti.exists_fin_spanning_contMDiffSection]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the first claim of (2), for real vector bundles over Hausdorff
+      σ-compact manifolds. The second is the main step of (3) in another form: over a
+      compact manifold finitely many smooth sections span every fibre of a real vector
+      bundle.
+    checked: 2026-12-29
+  - decl: [TauCeti.IsContMDiffDistribution.orthogonal, TauCeti.HasLocalContMDiffSubbundleFrames.exists_bundleDiffeomorph_prod_of_isCompl]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1). The first is the claim that the orthogonal complements form a smooth
+      subbundle, for subbundles of the tangent bundle of a real manifold of finite
+      dimension. The second says that for two complementary smooth subbundles of any
+      vector bundle the map (d, d') ↦ d + d' is a diffeomorphism of the total space of
+      their sum onto E.
+    checked: 2026-12-29
+
+prop:normal-bundle:
+  - decl: [TauCeti.SmoothEmbedding.tangentRangeContMDiffVectorBundle, TauCeti.SmoothEmbedding.normalSpaceContMDiffVectorBundle, TauCeti.SmoothEmbedding.orthogonalNormalBundleDiffeomorph, TauCeti.SmoothEmbedding.normalBundleDiffeomorphOfLevel, Manifold.IsSubmersion.contMDiffVectorBundle_ker_mfderiv]
+    source: tauceti
+    match: partial
+    note: >-
+      For a smooth embedding the first two say that the tangent spaces form a subbundle,
+      and that the normal spaces form a vector bundle; the third compares the normal
+      bundle with the orthogonal complements. The fourth is the last claim of (2), on
+      regular values, and the fifth is the first claim of (3). The normal bundle of a
+      preimage of a submanifold of positive dimension was not found.
+    checked: 2026-12-29
+  - decl: [Bundle.isSmoothEmbedding_zeroSection, TauCeti.Bundle.zeroSectionTangentEquiv, TauCeti.Bundle.range_mfderiv_zeroSection]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (4). The first says that the zero section is a smooth embedding, for class
+      C^n, n ≥ 1, over ℝ or ℂ, for manifolds of finite dimension without boundary. The
+      other two say that the tangent space of the total space at a zero vector is the
+      product of the tangent space of the base and the fibre, and that the image of the
+      derivative of the zero section is the first factor. So the normal space there is
+      the fibre. That these isomorphisms form a smooth isomorphism of z^*NZ with E was
+      not found.
+    checked: 2026-12-29
+
+ex:smooth-vector-bundles:
+  - decl: [TauCeti.exists_linearIndependent_contMDiff_sphere_tangentFrame, TauCeti.exists_eq_zero_of_continuous_section]
+    source: tauceti
+    match: partial
+    note: >-
+      The first contains (1): the unit spheres of dimension 0, 1, 3, and 7 have smooth
+      frames of the tangent bundle. The second is the hairy ball theorem: for even n every
+      continuous section of the tangent bundle of the sphere of dimension n has a zero. So
+      TS² in (2) is not trivial. That the sum of TS^n and a trivial line bundle is trivial
+      was not found.
+    checked: 2026-12-29
+  - decl: [TauCeti.instIsContMDiffMoebiusCore, TauCeti.isEmpty_vectorBundleOrientation_moebiusCore, Projectivization.isContMDiff_twistCore]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the smoothness of the Möbius bundle in (3), and the second says that
+      this bundle has no orientation. So it is not trivial. The third, for k = −1, is the
+      tautological line bundle in (4) with the coordinate changes between the standard
+      charts of the projective space. The claims in (3) on the normal bundle of the zero
+      section, and (5), are not in these declarations.
+    checked: 2026-12-29
+
+def:differential-forms:
+  - decl: ContinuousAlternatingMap
+    match: definition
+    note: >-
+      Mathlib has no definition of its own for forms. It writes a form of degree n on a normed
+      space E with values in F as a map from E to the space of the continuous alternating maps
+      of n variables, as on this page.
+    checked: 2026-12-29
+  - decl: [ContinuousAlternatingMap.wedge, ContinuousAlternatingMap.pairedWedge]
+    source: tauceti
+    match: definition
+    note: >-
+      The product of two real alternating maps, defined by the alternatisation divided by
+      k! l!, which is the product of the page. For forms it is taken at every point.
+    checked: 2026-12-29
+
+prop:forms-coordinates:
+  - decl: Module.Basis.ext_alternating
+    match: partial
+    note: >-
+      The uniqueness in (1) at a point: two alternating maps that agree on all families of
+      distinct basis vectors are equal.
+    checked: 2026-12-29
+  - decl: AlternatingMap.map_col_eq_sum_det_submatrix
+    source: tauceti
+    match: partial
+    note: >-
+      The formula in (1) at a point: the value of an alternating map of k variables at the
+      columns of a matrix is the sum over the sets I with k elements of the minor of the
+      rows in I times the value at the basis vectors e_i with i in I. The minor is the
+      value of dx_I. That the regularity of a form is the one of its coefficients, and the
+      products of the forms dx_I in (3), were not found.
+    checked: 2026-12-29
+  - decl: [ContDiffOn.pairedWedge, DifferentiableAt.pairedWedge, ContinuousAlternatingMap.wedge_add_left, ContinuousAlternatingMap.wedge_add_right, ContinuousAlternatingMap.wedge_smul_left, ContinuousAlternatingMap.wedge_smul_right, ContinuousAlternatingMap.wedge_assoc, ContinuousAlternatingMap.wedge_comm, ContinuousAlternatingMap.wedge_self_of_odd]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2): the first two are the regularity of the product, on normed spaces and for
+      products of the values given by a bilinear map, and the others are the rules at a
+      point.
+    checked: 2026-12-29
+
+def:exterior-derivative:
+  - decl: [extDeriv, extDeriv_apply]
+    match: definition
+    note: >-
+      The same definition for forms on normed spaces over a field with a nontrivial norm, with
+      values in a normed space. If ω is not differentiable at x, the value there is 0.
+    checked: 2026-12-29
+  - decl: [TauCeti.contDiffOn_extDeriv, TauCeti.extDeriv_apply_pair]
+    source: tauceti
+    match: related
+    note: >-
+      The two remarks after the definition: dω is of class C^r if ω is of class C^(r+1), and
+      the formula for one-forms.
+    checked: 2026-12-29
+
+thm:exterior-derivative-rules:
+  - decl: [extDeriv_add, extDeriv_smul, extDeriv_extDeriv_apply, extDeriv_extDeriv]
+    match: partial
+    note: >-
+      The first two are the linearity in (2). The other two are (3) for forms of class C^2 at
+      the point or everywhere, where the page needs only a form that is twice differentiable at
+      the point.
+    checked: 2026-12-29
+  - decl: [TauCeti.extDeriv_pairedWedge, TauCeti.extDeriv_eq_sum_wedgeCovector, TauCeti.extDeriv_function_smul, ContinuousAlternatingMap.extDeriv_const, TauCeti.extDeriv_apply_pair_eq_sum]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the product rule in (2), on normed spaces, with values multiplied by a
+      bilinear map. The second is the first formula in (1), for an orthonormal basis of a
+      Euclidean space. The third is d(aω) = a dω + da ∧ ω for a function a, and the fourth
+      says that constant forms have the exterior derivative 0. Together they give d(a
+      dx_I) = da ∧ dx_I, and by the linearity the second formula in (1). The fifth is this
+      formula for one-forms. The characterisation (4) was not found.
+    checked: 2026-12-29
+
+def:pullback-of-forms:
+  - decl: ContinuousAlternatingMap.compContinuousLinearMap
+    match: definition
+    note: >-
+      The pullback of an alternating map along a continuous linear map. Mathlib writes the
+      pullback of a form ω along f as the map x ↦ (ω (f x)).compContinuousLinearMap (Df(x)),
+      without a definition of its own.
+    checked: 2026-12-29
+
+thm:pullback-of-forms:
+  - decl: [extDeriv_pullback, DifferentiableAt.continuousAlternatingMapCompContinuousLinearMap]
+    match: partial
+    note: >-
+      Item (3) on normed spaces. The first is the formula, for a map of class C^2 at the
+      point. The page asks only that the map is twice differentiable at the point. The
+      second gives the differentiability of the pullback, if ω ∘ f and Df are
+      differentiable at the point.
+    checked: 2026-12-29
+  - decl: [ContinuousAlternatingMap.wedge_compContinuousLinearMap, TauCeti.mpullback_comp_at, TauCeti.RoughForm.mpullback_wedgeFamily, ContDiffAt.differentialForm_pullback, AlternatingMap.compLinearMap_eq_det_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are in (1): the rule for products at a point, and (g ∘ f)^*μ =
+      f^*(g^*μ) at a point for forms on real manifolds, where the pullback is defined as a
+      linear map. The third is the main step of the formula in (2): the pullback of a
+      product of one-forms is the product of the pullbacks. The fourth is the last claim
+      of (2). The fifth is (4) at a point: the composite of a form of top degree with a
+      linear map A is det(A) times the form.
+    checked: 2026-12-29
+
+prop:grad-curl-div:
+  - decl: [triple_product_eq_det, triple_product_permutation]
+    match: partial
+    note: >-
+      The identity det(X, v, w) = (X × v) · w in (1). The first is u · (v × w) = det(u, v,
+      w), and the second is the invariance of this number under cyclic permutations.
+    checked: 2026-12-29
+  - decl: [TauCeti.extDeriv_apply_pair_eq_sum, TauCeti.extDeriv_apply_triple, TauCeti.fderiv_dotProduct_comm_of_eventually_hasFDerivAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is dλ_X = Σ dX_i ∧ dx_i for a differentiable one-form in any finite
+      dimension, which is the second formula in (3) before the coefficients are collected.
+      The second is the exterior derivative of a 2-form at three vectors, from which the
+      third formula in (3) follows. The third says that the derivative of a gradient is
+      symmetric, which is curl(grad f) = 0 in (4). The identification of the forms with
+      vector fields on ℝ³, and the other formulas in (4), were not found.
+    checked: 2026-12-29
+
+def:closed-exact-forms:
+  - decl: [TauCeti.SmoothForm.IsClosed, TauCeti.exactForms]
+    source: tauceti
+    match: definition
+    note: >-
+      For smooth forms on manifolds, the first for values in a normed space and the second
+      for real values. The exact forms are the exterior derivatives of smooth forms, and
+      in degree 0 only the form 0 is exact. The page differs in the regularity: there a
+      closed form is only differentiable, a form is exact if it is the exterior derivative
+      of a form of class C^1, and exact forms are defined only in the degrees k ≥ 1.
+    checked: 2026-12-29
+
+ex:solid-angle-form:
+  - decl: Module.Basis.integral_extDeriv_eq_zero
+    source: tauceti
+    match: related
+    note: >-
+      The step in (2) that the integral of dγ is 0 for a form γ of class C^1 with compact
+      support. The form of the example is not in this declaration.
+    checked: 2026-12-29
+  - decl: [TauCeti.deRhamCohomology.puncturedSpaceEquivSphere, TauCeti.finrank_deRhamCohomology_sphere_self, Orientation.integralTopForm_sphereOrientation_sphereVolumeForm]
+    source: tauceti
+    match: related
+    note: >-
+      For a Euclidean space E of dimension n + 1 the first says that the restriction to
+      the unit sphere is an isomorphism of the de Rham cohomology of E ∖ {0} onto that of
+      the sphere, and the second that the cohomology of the sphere in the degree n ≥ 1 has
+      dimension 1. So there is a closed smooth form of degree n on E ∖ {0} that is not
+      exact. The third is the area 4π of the unit sphere in (3), as the integral of its
+      area form. The form σ was not found.
+    checked: 2026-12-29
+
+thm:poincare-lemma-for-forms:
+  - decl: [TauCeti.poincareHomotopy, StarConvex.contDiffOn_poincareHomotopy, StarConvex.extDeriv_poincareHomotopy_add_poincareHomotopy_extDeriv, StarConvex.poincareHomotopy_extDeriv_eq_sub, StarConvex.extDeriv_poincareHomotopy, StarConvex.exists_contDiffOn_forall_extDeriv_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The operator K and the items (1), (2), and (3), for star-shaped open sets in normed
+      spaces and values in a Banach space. The transfer by a map in (4) is not in these
+      declarations.
+    checked: 2026-12-29
+
+cor:potentials-star-shaped:
+  - decl: [StarConvex.exists_contDiffOn_forall_hasFDerivAt_of_fderiv_dotProduct_comm, StarConvex.extDeriv_poincareHomotopy, TauCeti.poincareHomotopy_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1). The first is the existence of the potential, on ℝⁿ for every n: the
+      condition on the curl is the symmetry of the derivative. The other two give the
+      formula: the operator K, applied to a closed form, is a primitive, and for a
+      one-form it is the integral in (1). The vector potentials in (2) and item (3) were
+      not found.
+    checked: 2026-12-29
+
+thm:exterior-derivative-vector-fields:
+  - decl: [extDeriv_apply_vectorField, extDeriv_apply_vectorField_of_pairwise_commute]
+    match: general
+    note: >-
+      On normed spaces over a field with a nontrivial norm, for forms with values in a normed
+      space. The first is the theorem for k ≥ 1, with the second sum written over the indices
+      i ≤ j and the pairs (i, j + 1). The second one, for vector fields whose brackets vanish
+      at the point, contains the case k = 0.
+    checked: 2026-12-29
+
+ex:computations-with-forms:
+  - decl: TauCeti.extDeriv_pullback_polarCoord_symm_apply
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of (1) for every differentiable one-form ω on the plane: the exterior
+      derivative of its pullback along the polar coordinates is ϱ dω(e₁, e₂) at the two
+      basis vectors.
+    checked: 2026-12-29
+  - decl: TauCeti.AlmostComplexStructure.exists_wedgePow_kahlerForm_apply_ne_zero
+    source: tauceti
+    match: partial
+    note: >-
+      The claim ω ∧ ω ≠ 0 in (2) is the case of dimension 2: on a complex inner product
+      space of dimension n the power with n factors of the form ω(u, v) = Re⟨iu, v⟩ is not
+      0. With the coordinates x₁ + ix₂ and x₃ + ix₄ this is the form ω of the example.
+    checked: 2026-12-29
+  - decl: [TauCeti.mextDeriv_standardContactForm_apply, TauCeti.Examples.ContactVolume.wedge_standardContactForm_wedgePow_mextDerivₗ]
+    source: tauceti
+    match: partial
+    note: >-
+      The first claims of (3), with the coordinates x = x₂, y = x₁, and z = x₃: the form α
+      = dz − x dy has the exterior derivative −dx ∧ dy, and α ∧ dα = −dx ∧ dy ∧ dz. That α
+      is not f dg on any open set is not in these declarations.
+    checked: 2026-12-29

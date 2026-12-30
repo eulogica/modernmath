@@ -1,10 +1,10 @@
 # The reading guides of the area 34-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 34-XX:
   title: Ordinary differential equations
-  topics: existence and uniqueness of solutions
+  topics: existence, linear systems, dependence on initial values, and stability
   description: >-
-    Ordinary differential equations in ModernMath: the Picard–Lindelöf theorem on existence
-    and uniqueness, and Grönwall's inequality.
+    Ordinary differential equations in ModernMath: existence and uniqueness, linear systems,
+    dependence on initial values, and stability.
   about:
     - >-
       An ordinary differential equation prescribes the velocity of a curve at each time and at
@@ -13,12 +13,20 @@
       when there is exactly one solution with a given starting point, and
       [Grönwall's inequality](34-ordinary-differential-equations/02-gronwall) bounds a
       solution whose velocity grows at most linearly with its size.
+    - >-
+      Every solution extends to a
+      [maximal one](34-ordinary-differential-equations/04-maximal-solutions), and it is a
+      [differentiable function of its initial value](34-ordinary-differential-equations/05-dependence-on-initial-values).
+      [Linear systems](34-ordinary-differential-equations/03-linear-differential-systems) are
+      solved by the matrix exponential if their coefficients are constant. Near an equilibrium
+      they show whether the solutions of other equations
+      [stay near it](34-ordinary-differential-equations/07-lyapunov-stability).
 34Axx:
   title: General theory for ordinary differential equations
-  topics: the Picard–Lindelöf theorem and Grönwall's inequality
+  topics: existence, uniqueness, linear systems, and dependence on initial values
   description: >-
-    The general theory of ordinary differential equations: the Picard–Lindelöf theorem on
-    integral curves, and Grönwall's inequality.
+    The general theory of ordinary differential equations: the Picard–Lindelöf theorem,
+    linear systems, maximal solutions, and initial values.
   about:
     - >-
       An [integral curve](34-ordinary-differential-equations/01-picard-lindelof) of a
@@ -27,7 +35,14 @@
       [Grönwall's inequality](34-ordinary-differential-equations/02-gronwall) bounds a curve
       whose derivative grows at most linearly with its norm.
     - >-
-      This sub-area is also for explicit solutions, linear and nonlinear systems, generalized,
+      A [maximal solution](34-ordinary-differential-equations/04-maximal-solutions) that ends
+      after a finite time leaves every compact set. The solutions depend
+      [continuously and differentiably](34-ordinary-differential-equations/05-dependence-on-initial-values)
+      on the initial values and on parameters. The solutions of a
+      [linear system](34-ordinary-differential-equations/03-linear-differential-systems) form
+      a vector space, and variation of constants solves the equation with a forcing term.
+    - >-
+      This sub-area is also for explicit solutions, nonlinear systems, generalized,
       fractional, implicit, discontinuous, and impulsive equations, hybrid systems, inverse
       problems, and differential inclusions.
 34Bxx:
@@ -43,26 +58,37 @@
       functions, and problems on graphs.
 34Cxx:
   title: Qualitative theory for ordinary differential equations
-  topics: limit cycles, oscillation, bifurcation, and invariant manifolds
+  topics: planar linear systems, phase portraits, and conjugacy
   description: >-
-    Limit cycles, oscillation, periodic solutions, bifurcation, and chaos: the sub-area 34Cxx
-    of MSC2020 and its subjects.
+    The qualitative theory of ordinary differential equations: saddles, nodes, foci, and
+    centres, and the classification of linear flows.
   about:
     - >-
-      This sub-area is for the qualitative theory of ordinary differential equations: singular
-      points and limit cycles, oscillation, periodic solutions, normal forms, bifurcation,
-      chaotic systems, averaging, and invariant manifolds.
+      The rest point of a
+      [linear system in the plane](34-ordinary-differential-equations/06-planar-linear-systems)
+      is a saddle, a node, a focus, or a centre, and the trace and the determinant of the
+      matrix determine the type. Two hyperbolic linear flows are conjugate by a homeomorphism
+      if and only if their stable subspaces have the same dimension.
+    - >-
+      This sub-area is also for limit cycles, oscillation, periodic solutions, normal forms,
+      bifurcation, chaotic systems, averaging, and invariant manifolds.
 34Dxx:
   title: Stability theory for ordinary differential equations
-  topics: MSC2020 subjects
+  topics: stable equilibria and Lyapunov functions
   description: >-
-    Stability theory for ordinary differential equations: the sub-area 34Dxx of MSC2020 and
-    its subjects.
+    The stability theory of ordinary differential equations: stable equilibria, Lyapunov
+    functions, and stability by linearisation.
   about:
     - >-
-      This sub-area is for the stability of ordinary differential equations: asymptotic
-      properties, Lyapunov exponents, dichotomies, perturbations, structural stability, and
-      attractors.
+      An equilibrium is
+      [stable](34-ordinary-differential-equations/07-lyapunov-stability) if all solutions that
+      start near it stay near it. A Lyapunov function, which decreases along the solutions,
+      proves the stability and shows which solutions tend to the equilibrium. The eigenvalues
+      of the linearised equation also decide the stability, unless the largest real part is
+      zero.
+    - >-
+      This sub-area is also for Lyapunov exponents, dichotomies, perturbations, structural
+      stability, and attractors.
 34Exx:
   title: Asymptotic theory for ordinary differential equations
   topics: MSC2020 subjects

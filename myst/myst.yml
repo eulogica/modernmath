@@ -165,6 +165,9 @@ project:
     - file: 68-computer-science/index.md
       children:
         - pattern: 68-computer-science/[0-9]*.md
+    - file: 81-quantum-theory/index.md
+      children:
+        - pattern: 81-quantum-theory/[0-9]*.md
     - file: 90-operations-research/index.md
       children:
         - pattern: 90-operations-research/[0-9]*.md
