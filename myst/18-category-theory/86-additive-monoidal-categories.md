@@ -3,13 +3,14 @@
 
 In many monoidal categories the morphisms between two objects form an abelian group or a module, and the tensor product of morphisms is bilinear. Then the tensor product distributes over finite direct sums. More generally, a tensor product that preserves colimits in each variable is compatible with colimits in both variables together.
 
-Modules over a commutative ring, representations of groups, and complexes of abelian groups are examples. The endomorphisms of the unit object form a commutative ring, which acts on all morphisms, and in the category of modules this ring is the ring of scalars. The page also contains a formula for the tensor product of two cokernels, which generalises the formula for the tensor product of two quotients of a ring.
+Modules over a commutative ring, representations of groups, and complexes of abelian groups are examples. The endomorphisms of the unit object form a commutative ring, which acts on all morphisms, and in the category of modules this ring is the ring of scalars. The page also contains a formula for the tensor product of two cokernels, which generalises the formula for the tensor product of two quotients of a ring. An object is flat if the tensor products with it preserve finite limits and finite colimits.
 
 This page contains the following statements.
 
 * {prf:ref}`prop-scalars-of-a-monoidal-category` contains the commutative monoid of endomorphisms of the unit object and its actions.
 * {prf:ref}`def-additive-monoidal-category` introduces preadditive and linear monoidal categories, {prf:ref}`prop-additive-monoidal-categories-basic` contains the distributivity, and {prf:ref}`rem-linear-structures-and-scalars` describes linear structures by scalars.
 * {prf:ref}`thm-tensor-products-of-colimits` is about tensor products of colimits, and {prf:ref}`thm-tensor-products-of-cokernels` is about tensor products of cokernels.
+* {prf:ref}`def-flat-object` and {prf:ref}`prop-flat-objects` treat flat objects.
 * {prf:ref}`ex-additive-monoidal-categories` contains modules, quotients of rings, and representations.
 
 In what follows, $\mathcal C$ is a monoidal category with the structural isomorphisms $\alpha$, $\lambda$, and $\rho$ and with the unit object $I$.
@@ -141,6 +142,35 @@ $$
 The morphism $q_1\otimes1_{X_2}$ is an epimorphism, because it is a cokernel of $f_1\otimes1_{X_2}$. So $h'(1_{Z_1}\otimes f_2)=0$, and there is a unique morphism $h''\colon Z_1\otimes Z_2\to W$ with $h''(1_{Z_1}\otimes q_2)=h'$. It is the unique morphism with $h''(q_1\otimes q_2)=h$, since $q_1\otimes1_{Y_2}$ and $1_{Z_1}\otimes q_2$ are epimorphisms.
 :::
 
+## Flat objects
+
+:::{prf:definition} Flat object
+:label: def-flat-object
+
+Let $\mathcal C$ be a monoidal category. An object $X$ of $\mathcal C$ is *flat* if the functors $X\otimes-$ and $-\otimes X$ from $\mathcal C$ to $\mathcal C$ preserve all finite limits and all finite colimits that exist in $\mathcal C$.
+:::
+
+If $\mathcal C$ is a preadditive monoidal category and an abelian category, then $X$ is flat if and only if both functors are exact ({prf:ref}`def-exact-functor-abelian`). For the category of modules over a commutative ring this is the usual notion ({prf:ref}`def-flat-module`).
+
+:::{prf:proposition} Properties of flat objects
+:label: prop-flat-objects
+
+Let $\mathcal C$ be a monoidal category.
+
+1. The object $I$ is flat. If $X$ and $Y$ are flat, then so is $X\otimes Y$. A retract of a flat object is flat.
+1. Let $\mathcal C$ be a preadditive monoidal category and an abelian category. A finite direct sum is flat if and only if all its summands are flat. If moreover $\mathcal C$ satisfies AB 5) and the functors $X\otimes-$ and $-\otimes X$ preserve filtered colimits for every object $X$, then filtered colimits and small coproducts of flat objects are flat.
+1. Let $\mathcal C$ be as in the first sentence of (2). Suppose that there are a functor $L\colon\mathcal C\to\mathcal C$ with $L(0)=0$ whose values are flat objects, and a natural transformation $L\to1_{\mathcal C}$ whose components are epimorphisms. Then every object $X$ has an exact sequence $\cdots\to L_1(X)\to L_0(X)\to X\to0$ with flat objects $L_n(X)$ that is natural in $X$.
+
+:::
+
+:::{prf:proof}
+(1) The functors $I\otimes-$ and $-\otimes I$ are isomorphic to the identity functor. The functor $(X\otimes Y)\otimes-$ is isomorphic to the composite of $Y\otimes-$ and $X\otimes-$, and similarly for $-\otimes(X\otimes Y)$. Let $X'$ be a retract of $X$, and let $F$ be a finite diagram with a limit $L$ and the projections $L\to F(j)$. For every object $T$ the map $\mathcal C(T,X'\otimes L)\to\lim_j\mathcal C(T,X'\otimes F(j))$ is a retract of the same map for $X$, which is bijective. So it is bijective, and $X'\otimes L$ is a limit of the objects $X'\otimes F(j)$. The same argument applies to colimits and to the functor $-\otimes X'$.
+
+(2) The functor $(X\oplus Y)\otimes-$ is isomorphic to the direct sum of $X\otimes-$ and $Y\otimes-$ by {prf:ref}`prop-additive-monoidal-categories-basic`, and a direct sum of exact functors is exact. The summands are retracts of the direct sum. Let $X$ be a filtered colimit of flat objects $X_j$. The functor $X\otimes-$ is the filtered colimit of the functors $X_j\otimes-$, and so it is exact by AB 5) ({prf:ref}`thm-equivalent-forms-of-ab5`). A small coproduct is the filtered colimit of its finite partial sums.
+
+(3) This is {prf:ref}`thm-functorial-left-resolutions`(1).
+:::
+
 :::{prf:example} Modules and representations
 :label: ex-additive-monoidal-categories
 
@@ -157,4 +187,4 @@ Müger's survey requires that the tensor product of morphisms in an additive or 
 
 % formalisation-note
 
-In Mathlib, preadditive and linear monoidal categories are in `Mathlib/CategoryTheory/Monoidal/Preadditive.lean` and `Mathlib/CategoryTheory/Monoidal/Linear.lean` by Kim Morrison. Tensor products of colimits and of cokernels are in `Mathlib/CategoryTheory/Monoidal/Limits/Colimits.lean` and `Mathlib/CategoryTheory/Monoidal/Limits/Cokernels.lean` by Joël Riou, and the case of a braided category is in `Mathlib/CategoryTheory/Monoidal/Limits/Preserves.lean` by Robin Carlier. The links do not cover {prf:ref}`prop-scalars-of-a-monoidal-category` and {prf:ref}`ex-additive-monoidal-categories`.
+In Mathlib, preadditive and linear monoidal categories are in `Mathlib/CategoryTheory/Monoidal/Preadditive.lean` and `Mathlib/CategoryTheory/Monoidal/Linear.lean` by Kim Morrison. Tensor products of colimits and of cokernels are in `Mathlib/CategoryTheory/Monoidal/Limits/Colimits.lean` and `Mathlib/CategoryTheory/Monoidal/Limits/Cokernels.lean` by Joël Riou, and the case of a braided category is in `Mathlib/CategoryTheory/Monoidal/Limits/Preserves.lean` by Robin Carlier. Flat objects are in `Mathlib/CategoryTheory/Abelian/Flat/Basic.lean`, also by Joël Riou. The links do not cover {prf:ref}`prop-scalars-of-a-monoidal-category`, the second part of {prf:ref}`prop-flat-objects`, and {prf:ref}`ex-additive-monoidal-categories`.

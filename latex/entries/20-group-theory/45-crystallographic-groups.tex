@@ -4,14 +4,14 @@ A crystallographic group is a discrete group of isometries of a Euclidean space 
 group cover the whole space. An example is the group of all isometries of the plane that map the set of the points with integral coordinates onto
 itself. It contains the translations by integral vectors and the rotation by a right angle about the origin.
 
-By Bieberbach's first theorem the translations in a crystallographic group of a space of dimension $n$ form a normal subgroup $L$ that is isomorphic
+By the first Bieberbach theorem the translations in a crystallographic group of a space of dimension $n$ form a normal subgroup $L$ that is isomorphic
 to $\mathbb{Z}^n$, and it contains the translations by $n$ linearly independent vectors. The quotient $G$ by this subgroup is called the point
 group. It is finite, and it acts faithfully on $L$ by orthogonal maps. Conversely, every extension of a finite group by $\mathbb{Z}^n$ with a
 faithful action is isomorphic to a crystallographic group. So crystallographic groups are finitely generated virtually abelian groups that are
 described in geometric terms, and an isomorphism between two of them is always the conjugation by an affine map. A crystallographic group acts
 freely on the Euclidean space if and only if it is torsion-free. Its orbit space is then a compact manifold.
 
-This page contains, as its main results, the three theorems of Bieberbach: the existence of a lattice of translations
+This page contains, as its main results, the three Bieberbach theorems: the existence of a lattice of translations
 (Theorem~\ref{thm:bieberbach-first}), the theorem that isomorphisms are conjugations by affine maps (Theorem~\ref{thm:bieberbach-second}), and the
 finiteness of the number of isomorphism classes in each dimension (Theorem~\ref{thm:bieberbach-third}). The other main results are the
 characterisation of crystallographic groups among all groups (Proposition~\ref{prop:abstract-crystallographic-groups}) and a construction of
@@ -232,7 +232,7 @@ $N\subseteq T$, and thus $N=N\cap T=\{1\}$.
 
 \subsection{The lattice of translations}\label{sec:lattice-of-translations}
 
-The first theorem of Bieberbach says that the translations in a crystallographic group form a lattice. It rests on the fact that the linear part of
+The first Bieberbach theorem says that the translations in a crystallographic group form a lattice. It rests on the fact that the linear part of
 an element of such a group is not close to the identity of $E$, unless it is equal to it.
 
 \begin{lemma}[Isometries that are close to translations]\label{lem:small-linear-parts}
@@ -314,7 +314,7 @@ So $|b_1''|<|b_1'|$, and $m(h_1)\le m(h)\le\frac18(\mu-\nu)$. Hence $(b_1,h_1)$ 
 $|b_1|\le\mu|b|+\frac14(\mu-\nu)|b|\le\bigl(\frac12+\frac18\bigr)|b|<|b|$. This contradicts the choice of $(b,h)$.
 \end{proof}
 
-\begin{theorem}[Bieberbach's first theorem]\label{thm:bieberbach-first}
+\begin{theorem}[First Bieberbach theorem]\label{thm:bieberbach-first}
 \uses{def:crystallographic-group, def:dual-lattice}
 \origin{\cite[p.~333]{Ratcliffe2006} and \cite[p.~411]{AuslanderKuranishi1957}}
 \source{\cite[Theorem~7.5.2, p.~311]{Ratcliffe2006}; \cite[Theorem~1, p.~27]{Vince1997}}
@@ -435,7 +435,7 @@ $hah^{-1}a^{-1}\in F\cap A=\{1\}$. So $h\in C$. Hence $C/F$ is its own centralis
 (3) A torsion-free group has no finite subgroup other than $\{1\}$. So the claim follows from the equivalence of (a) and~(c).
 \end{proof}
 
-\begin{theorem}[Bieberbach's second theorem]\label{thm:bieberbach-second}
+\begin{theorem}[Second Bieberbach theorem]\label{thm:bieberbach-second}
 \uses{def:crystallographic-group, def:affine-map}
 \origin{\cite[p.~333]{Ratcliffe2006}}
 \source{\cite[Theorem~7.5.4 and Corollary~1, p.~318]{Ratcliffe2006}}
@@ -486,7 +486,7 @@ in $\mathbb{R}^2$ are isomorphic groups. The linear part of a similarity that co
 vectors different from $0$ in one lattice onto those in the other one. But $\mathbb{Z}^2$ has four such vectors, and $\mathbb{Z}\times2\mathbb{Z}$
 has two.
 
-\begin{theorem}[Bieberbach's third theorem]\label{thm:bieberbach-third}
+\begin{theorem}[Third Bieberbach theorem]\label{thm:bieberbach-third}
 \uses{def:crystallographic-group, def:affine-map}
 \origin{\cite[pp.~310 and~333]{Ratcliffe2006}}
 \source{\cite[Theorem~7.5.3, p.~315]{Ratcliffe2006} (with another proof); \cite[p.~312]{Ratcliffe2006} (the method of this proof)}

@@ -134,9 +134,9 @@
       if it has an abelian subgroup of finite index.
     - >-
       Some questions about finitely presented groups can be
-      [decided by an algorithm](20-group-theory/44-decision-problems-for-groups), but by a
-      theorem of Adian and Rabin no algorithm decides whether such a group is trivial. One can
-      decide whether a finitely presented group has a
+      [decided by an algorithm](20-group-theory/44-decision-problems-for-groups), but by the
+      Adian–Rabin theorem no algorithm decides whether such a group is trivial. One can decide
+      whether a finitely presented group has a
       [homomorphism onto](20-group-theory/47-epimorphisms-onto-virtually-abelian-groups) a
       given virtually abelian group, and one can compute how large its
       [images](20-group-theory/48-images-in-virtually-abelian-groups) in such a group can be.
@@ -241,7 +241,7 @@
       diagonal, and it maps onto the special linear group modulo every positive integer.
     - >-
       A [crystallographic group](20-group-theory/45-crystallographic-groups) is a discrete group
-      of isometries of a Euclidean space with a compact quotient. By the theorems of Bieberbach
+      of isometries of a Euclidean space with a compact quotient. By the Bieberbach theorems
       its translations form a lattice of finite index, and in every dimension there are only
       finitely many such groups up to isomorphism.
     - >-
