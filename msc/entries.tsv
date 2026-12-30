@@ -269,7 +269,7 @@ stem	primary	secondary	note
 15-linear-algebra/26-stochastic-matrices	15B51	15A15 15B48	permanents (15A15); nonnegative matrices (15B48)
 15-linear-algebra/27-circulant-and-hadamard-matrices	15B34	15B05 05B20	circulant matrices (15B05); combinatorial aspects of matrices (05B20)
 15-linear-algebra/28-totally-unimodular-matrices	15B36	15B48 05C50 90C10	totally nonnegative matrices (15B48); incidence matrices of digraphs (05C50); integer programming (90C10)
-15-linear-algebra/33-hermite-normal-form	15B36	11C20 13P15	integral matrices (11C20); resultants (13P15)
+15-linear-algebra/38-hermite-normal-form	15B36	11C20 13P15	integral matrices (11C20); resultants (13P15)
 16-associative-rings/28-quotient-modules-and-projections	16D10	16D70	direct sums and complements (16D70)
 16-associative-rings/29-invariant-basis-number	16D40	16P40 15A03	noetherian rings (16P40); bases and rank (15A03)
 16-associative-rings/01-semisimple-modules	16D60		
