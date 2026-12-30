@@ -86,7 +86,7 @@
       The [inverse function theorem](26-real-functions/07-inverse-implicit-functions) says
       that a continuously differentiable map is invertible near every point at which its
       derivative is invertible. By
-      [Rademacher's theorem](26-real-functions/16-rademacher-theorem) a Lipschitz map between
+      [Rademacher's theorem](26-real-functions/18-gradients-of-lipschitz-functions) a Lipschitz map between
       spaces of finite dimension has a derivative at almost every point.
     - >-
       Near a point a differentiable map changes volumes by the absolute value of the
