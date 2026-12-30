@@ -39,10 +39,10 @@
       higher dimensions.
 57Mxx:
   title: General low-dimensional topology
-  topics: covering spaces and deck transformations
+  topics: covering spaces and the Seifert–van Kampen theorem
   description: >-
-    Covering spaces: covering maps, the lifting of paths and homotopies, group actions with
-    their orbit spaces, and deck transformations.
+    Covering maps, the lifting of paths, deck transformations, the classification of covering
+    spaces, and the Seifert–van Kampen theorem.
   about:
     - >-
       A map is a [covering map](57-manifolds-and-cell-complexes/01-covering-maps) if every
@@ -54,8 +54,14 @@
       [deck transformations](57-manifolds-and-cell-complexes/03-deck-transformations). The
       pages build on each other in this order.
     - >-
-      This sub-area is also for fundamental groups and presentations, topological methods in
-      group theory, branched coverings, wild embeddings, and geometric structures and group
+      The [Seifert–van Kampen theorem](57-manifolds-and-cell-complexes/10-seifert-van-kampen-theorem)
+      computes the fundamental group of a union of open sets, and with it that of a graph, of
+      a surface, or of any CW complex from its cells of dimension at most two. The connected
+      [covering spaces](57-manifolds-and-cell-complexes/11-classification-of-covering-spaces)
+      of a space with a universal covering space correspond to the subgroups of its fundamental
+      group.
+    - >-
+      This sub-area is also for topological methods in group theory, branched coverings, wild embeddings, and geometric structures and group
       actions in low dimensions.
 57Nxx:
   title: Topological manifolds

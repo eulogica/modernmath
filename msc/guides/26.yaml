@@ -85,14 +85,18 @@
       at a point is the bounded linear map that best approximates the increments of the map.
       The [inverse function theorem](26-real-functions/07-inverse-implicit-functions) says
       that a continuously differentiable map is invertible near every point at which its
-      derivative is invertible.
+      derivative is invertible. By
+      [Rademacher's theorem](26-real-functions/16-rademacher-theorem) a Lipschitz map has
+      a derivative at almost every point.
     - >-
       Near a point a differentiable map changes volumes by the absolute value of the
       determinant of its derivative, which gives the formula for the
       [change of variables](26-real-functions/10-change-of-variables) in integrals. The
       [divergence theorem](26-real-functions/13-divergence-theorem-on-boxes) and the
       [integrals of one-forms along curves](26-real-functions/14-curve-integrals) relate
-      integrals over a region or a curve to values on its boundary.
+      integrals over a region or a curve to values on its boundary. For regions with a smooth
+      boundary, and for surfaces in space, this is done by the theorems on
+      [surface integrals](26-real-functions/17-surface-integrals-divergence-theorem).
     - >-
       This sub-area is also for convexity and bounded variation in several variables, Hölder
       conditions, and the representation of functions by superposition.

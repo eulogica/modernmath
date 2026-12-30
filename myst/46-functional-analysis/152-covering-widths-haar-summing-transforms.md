@@ -1,10 +1,10 @@
 (sec-covering-widths-haar-summing-transforms)=
 # Covering widths of Haar summing transforms
 
-Weighted summing transforms of Haar bases of spaces of functions on the leaves of finite binary trees
-give block bases whose critical ideals are P-ideals covered, up to finite sets, by a bounded number of
-vectors, with bounds that depend neither on the depths of the trees nor on the probabilities of the
-leaves, the weights, or the exponents. One transform needs at most two vectors over the real field and
+One weighted summing transform of each Haar basis on a finite binary tree gives, by
+concatenation in a $c_0$-sum or an $\ell^p$-sum ($1\leq p<\infty$), a block basis whose
+critical ideal is a P-ideal. Each member is covered up to a finite set with a witness
+bound independent of tree depth, leaf probabilities, weights and inner exponents. One transform needs at most two vectors over the real field and
 one over the complex field, and two real vectors are needed already for the supremum norm on uniform
 trees, although another basis of the same spaces with the same critical ideal needs only one. The real
 bound is {prf:ref}`thm-haar-width-two-barrier`, with a quantitative form in
@@ -120,8 +120,8 @@ constant function, and $u_j=h_{v_j}$ for $2\leq j\leq D$.
 
 For $1\leq q\leq\infty$ let $L^q(\mathcal{T},p;\mathbb{F})$ be the space of functions
 $f\colon\Omega\to\mathbb{F}$ with the norm $\|f\|_q=(\sum_\omega p(\omega)|f(\omega)|^q)^{1/q}$ if
-$q<\infty$ and $\|f\|_\infty=\max_\omega|f(\omega)|$, a norm by {prf:ref}`thm-minkowski-sums`
-applied to the numbers $p(\omega)^{1/q}f(\omega)$; here $\|f\|_q^q=\int|f|^q\,dP$ for the probability
+$q<\infty$ and $\|f\|_\infty=\max_\omega|f(\omega)|$. For finite $q$ the triangle inequality follows from {prf:ref}`thm-minkowski-sums`
+applied to the numbers $p(\omega)^{1/q}f(\omega)$. For these exponents $\|f\|_q^q=\int|f|^q\,dP$ for the probability
 measure $P$ on the set of all subsets of $\Omega$ ({prf:ref}`ex-finite-probability-spaces`). A
 *Haar block* with exponent $q$ is such a space with a Haar system and the Haar basis for a
 parent-before-child order of the internal nodes.
@@ -135,8 +135,8 @@ $v_2,\dots,v_D$ be its internal nodes in a parent-before-child order, and let $(
 Haar basis in this order. For $1\leq r\leq D$ let $\pi_r$ be the family of the sets $\Omega_w$ for the
 nodes $w\notin\{v_2,\dots,v_r\}$ whose proper prefixes all lie in $\{v_2,\dots,v_r\}$.
 
-1. $\pi_r$ is a partition of $\Omega$ into $r$ nonempty sets, $\pi_{r+1}$ arises from $\pi_r$ by
-   replacing $\Omega_{v_{r+1}}$ with $\Omega_{v_{r+1}+}$ and $\Omega_{v_{r+1}-}$, and $\pi_D$ consists of
+1. $\pi_r$ is a partition of $\Omega$ into $r$ nonempty sets. For $r<D$, $\pi_{r+1}$ arises from $\pi_r$ by
+   replacing $\Omega_{v_{r+1}}$ with $\Omega_{v_{r+1}+}$ and $\Omega_{v_{r+1}-}$, and the two new cells are disjoint. The partition $\pi_D$ consists of
    the singletons; in particular $D=|\Omega|$.
 2. $(u_1,\dots,u_D)$ is a basis of the space of functions $\Omega\to\mathbb{F}$, with dual
    functionals $u_1^*=m_\varnothing$ and $u_j^*=c_{v_j}$ for $2\leq j\leq D$. Its partial sums
@@ -188,7 +188,7 @@ dimension $r$. If $2\leq j\leq r$ and $\Omega_w\in\pi_r$, then $w$ is not a pref
 $w\notin S_r$ and the proper prefixes of $v_j$ lie in $S_r$; so either $v_j$ is a proper prefix of $w$
 and $\Omega_w$ lies in $\Omega_{v_j+}$ or in $\Omega_{v_j-}$, where $h_{v_j}$ is constant, or $\Omega_w$
 and $\Omega_{v_j}$ are disjoint and $h_{v_j}=0$ on $\Omega_w$. Hence $u_1,\dots,u_r\in W_r$. The
-function $u_{r+1}$ is not constant on the set $\Omega_{v_{r+1}}$ of $\pi_r$, since
+function $u_{r+1}$, when $r<D$, is not constant on the set $\Omega_{v_{r+1}}$ of $\pi_r$, since
 $h_{v_{r+1}}(v_{r+1}{+})\neq h_{v_{r+1}}(v_{r+1}{-})$, so $u_{r+1}\notin W_r$. By induction on $r$, the
 functions $u_1,\dots,u_r$ are linearly independent and span $W_r$, and for $r=D$ they form a basis of
 the space of all functions, which is $W_D$.
@@ -215,7 +215,7 @@ $\|f-Q_rf\|_q\leq\|f\|_q+\|Q_rf\|_q\leq2\|f\|_q$. For $r=0$ both are clear.
 :::{prf:theorem} One vector does not always suffice
 :label: thm-strict-first-covering-width
 
-For $L\geq1$ let $\mathcal{T}_L$ be the finite binary tree of all words of length at most $L$, with the
+For each integer $L\geq1$ let $\mathcal{T}_L$ be the finite binary tree of all words of length at most $L$, with the
 probability $2^{-L}$ at every leaf and the Haar system $h_v=1_{\Omega_{v+}}-1_{\Omega_{v-}}$, let
 $D=2^L$, and let $(u_1,\dots,u_D)$ be its Haar basis in a parent-before-child order, in the real space
 $L^\infty(\mathcal{T}_L,p;\mathbb{R})$. Let $(a_1,\dots,a_D)$ be the weighted summing transform of
@@ -414,9 +414,9 @@ $$
 |g^j(\omega)|\leq\Bigl(\sum_\alpha|f^\alpha(\omega)|^2\Bigr)^{1/2}\leq\sum_\alpha|f^\alpha(\omega)|.
 $$
 
-The norm
-$\|\cdot\|_q$ is monotone in the absolute values of the functions, and by
-{prf:ref}`thm-minkowski-sums` $\|\sum_{\alpha\in I'}|f^\alpha|\|_q\leq\sum_{\alpha\in I'}\|f^\alpha\|_q$
+The norm $\|\cdot\|_q$ is monotone in the absolute values. Taking maxima for $q=\infty$
+and using the weights $p(\omega)^{1/q}$ for finite $q$ in
+{prf:ref}`thm-minkowski-sums` we obtain $\|\sum_{\alpha\in I'}|f^\alpha|\|_q\leq\sum_{\alpha\in I'}\|f^\alpha\|_q$
 for finite sets $I'\subseteq I$; as these functions increase to $\sum_\alpha|f^\alpha|$ at each of the
 finitely many leaves, $\|g^j\|_q\leq\sum_\alpha\|f^\alpha\|_q$. If $\mathbb{F}=\mathbb{C}$, then
 $|h(\omega)|^2=g^1(\omega)^2+g^2(\omega)^2=\sum_\alpha|f^\alpha(\omega)|^2$, so $|h|$ is at most
@@ -512,7 +512,7 @@ $$
 :::
 
 :::{prf:proof}
-Let $\varepsilon$ satisfy $c_s(B)<\varepsilon\leq1/(10(s+1))$, and let $v_1,\dots,v_s$ cover $B$ in
+If $B=\varnothing$, all costs vanish. Otherwise let $\varepsilon$ satisfy $c_s(B)<\varepsilon\leq1/(10(s+1))$, and let $v_1,\dots,v_s$ cover $B$ in
 this sense with $\|v_i\|_q<\varepsilon$. With $B_r$ and $T_r$ as in
 {prf:ref}`lem-haar-remainder-compression`, let $r\in B$; then $r<D$, as $R_D=0$, and for
 $v=v_{r+1}$ and $\beta_r=\|a_r/t_{r+1}\|_q$,
@@ -521,9 +521,9 @@ $$
 1\leq\max_i\|R_rv_i\|_q\leq2\varepsilon+\beta_r\max_i|c_v(v_i)|.
 $$
 
-Let $g^1$, $g^2$, and $h$ be the functions of {prf:ref}`lem-planar-haar-compression` for the family
-$(v_i)$; then $\|g^j\|_q\leq s\varepsilon$ and $\|h\|_q\leq s\varepsilon$, and by (PC) some $j$ has
-$|c_v(g^j)|\geq\max_i|c_v(v_i)|/\sqrt2$, while $|c_v(h)|\geq\max_i|c_v(v_i)|$. As
+Let $g^1$, $g^2$ and, over $\mathbb{C}$, $h$ be the functions of {prf:ref}`lem-planar-haar-compression` for the family
+$(v_i)$; then $\|g^j\|_q\leq s\varepsilon$ and, in the complex case, $\|h\|_q\leq s\varepsilon$, and by (PC) some $j$ has
+$|c_v(g^j)|\geq\max_i|c_v(v_i)|/\sqrt2$, while in the complex case $|c_v(h)|\geq\max_i|c_v(v_i)|$. As
 $\|R_rg\|_q\geq\beta_r|c_v(g)|-\|B_rg\|_q$,
 
 $$
@@ -531,9 +531,10 @@ $$
 =\frac1{\sqrt2}-\varepsilon(\sqrt2+2s)>\frac1{\sqrt2}-\frac15>\frac12,
 $$
 
-since $\varepsilon(\sqrt2+2s)<2(s+1)\varepsilon\leq1/5$ and $1/\sqrt2>7/10$; and
-$\|R_rh\|_q\geq1-2\varepsilon-2s\varepsilon\geq4/5$. So the vectors $2g^1$ and $2g^2$, and the vector
-$2h$ if $\mathbb{F}=\mathbb{C}$, cover $B$, with norms at most $2s\varepsilon$. Letting $\varepsilon$
+since $\varepsilon(\sqrt2+2s)<2(s+1)\varepsilon\leq1/5$ and $1/\sqrt2>7/10$. In the complex case we also have
+$\|R_rh\|_q\geq1-2\varepsilon-2s\varepsilon\geq4/5$. Thus $2g^1,2g^2$ cover $B$ over the reals,
+and $2h$ covers $B$ over the complex field. Each new witness has norm at most
+$2s\varepsilon$. Letting $\varepsilon$
 decrease to $c_s(B)$, which is less than $1/(10(s+1))$, gives (HC).
 :::
 
@@ -589,8 +590,8 @@ Let $1<q_-\leq q_+<\infty$ and $K=\max\{q_+,q_-/(q_--1)\}-1$.
 
 1. If $q_-\leq q\leq q_+$, every Haar basis of a Haar block $L^q(\mathcal{T},p;\mathbb{F})$ has the
    scalar contraction constant $K$.
-2. For every $k$ let $E_k=L^{q_k}(\mathcal{T}_k,p_k;\mathbb{F})$ be a Haar block with
-   $q_-\leq q_k\leq q_+$ and Haar basis $(u_{k,j})_j$, let $n\geq1$, and let $(e_{k,r})_r$ arise from
+2. Fix an integer $n\geq1$ independently of $k$. For every $k$ let $E_k=L^{q_k}(\mathcal{T}_k,p_k;\mathbb{F})$ be a Haar block with
+   $q_-\leq q_k\leq q_+$ and Haar basis $(u_{k,j})_j$, and let $(e_{k,r})_r$ arise from
    $(u_{k,j})_j$ by $n$ successive weighted summing transforms, with arbitrary nonzero weights at
    every stage. Then the conclusions of {prf:ref}`thm-sparse-remainders-width-one` and
    {prf:ref}`cor-lattice-sparse-width-one` hold for the bases $(e_{k,r})$; in particular the
@@ -791,12 +792,12 @@ internal nodes.
    $$
 
    The interaction graph, the augmented graph, and the Haar bag systems of the basis are those of
-   $\mathcal{J}=\{J_r:1\leq r<D\}$.
+   $\mathcal{J}=\{J_r:1\leq r<D\}$. These graphs refer to the chosen windows, which need not be unique.
 :::
 
 By {prf:ref}`lem-haar-remainder-compression`, a weighted summing transform of a Haar basis has Haar
-coefficient remainders with the windows $\{v_{r+1}\}$; its interaction graph is the tree of the internal
-nodes.
+coefficient remainders with the windows $\{v_{r+1}\}$. For $D>1$ its interaction graph is the tree of the internal
+nodes. For $D=1$ the interaction graph is empty.
 
 :::{prf:lemma} Joint compression of Haar coefficients
 :label: lem-haar-gram-compression
@@ -877,7 +878,7 @@ $$
 $$
 
 and
-$\|Tf^\alpha\|_q\leq\sum_l\|Tg^l\|_q$ by {prf:ref}`thm-minkowski-sums`, as $\|\cdot\|_q$ is monotone in the
+$\|Tf^\alpha\|_q\leq\sum_l\|Tg^l\|_q$ by taking maxima for $q=\infty$ and otherwise by {prf:ref}`thm-minkowski-sums`, as $\|\cdot\|_q$ is monotone in the
 absolute values. Finally $|g^l(\omega)|\leq|g(\omega)|=|F(\omega)|\leq\sum_\alpha|f^\alpha(\omega)|$, and
 $\|g^l\|_q\leq\sum_\alpha\|f^\alpha\|_q$ follows as in the proof of
 {prf:ref}`lem-planar-haar-compression`.
@@ -905,8 +906,8 @@ $\{C_v:v\in J\}$ is a clique of $H$, these vectors are as in {prf:ref}`lem-haar-
 :::
 
 The augmented graph contains the labels of the means and of the leaves: a graph on the coefficients
-alone does not record the relations (MR). The Gram dimension of the augmented graph bounds the rank
-needed for every completion of a partial matrix on it, while a Haar bag system needs a bound only for
+alone does not record the relations (MR). For each real partial matrix on the augmented graph that admits a positive semidefinite
+completion, there is such a completion of rank at most the Gram dimension. A Haar bag system needs a bound only for
 the Gram matrices of label vectors, which satisfy the linear relations (MR); the two criteria are
 complementary.
 
@@ -983,7 +984,7 @@ it is $\boldsymbol{\Pi}^0_3$; in the $\ell^p$ case it is $\boldsymbol{\Sigma}^0_
 
 For every $k$ let $E_k=L^{q_k}(\mathcal{T}_k,p_k;\mathbb{F})$ be a Haar block, with $1\leq q_k\leq\infty$,
 whose Haar basis $(u_{k,1},\dots,u_{k,d_k})$ is in the depth-first order $v_{k,2},\dots,v_{k,d_k}$ of the
-internal nodes. Let $d\geq2$, let $M_k$ be invertible upper triangular $d_k\times d_k$ matrices with
+internal nodes. Let $d\geq2$ be an integer, let $M_k$ be invertible upper triangular $d_k\times d_k$ matrices with
 
 $$
 (M_k^{-1})_{ij}=0\qquad\text{whenever }j-i>d,
@@ -1022,13 +1023,13 @@ which is (GR) with the stated windows.
 
 *The depth-first order.* If $\mathcal{T}$ has no internal node, the single bag
 $\{V_\varnothing\}$ is a Haar bag system of rank $1$; let $D\geq2$. For an internal node $v$ let $N_v$
-be the set of the internal nodes of which $v$ is a prefix. A node $c\notin N_v$ is either a proper
+be the set of the internal nodes of which $v$ is a prefix. An internal node $c\notin N_v$ is either a proper
 prefix of $v$, and then precedes all of $N_v$, or it differs from $v$ at the first place where one of
 them has $+$ and the other $-$, and then it precedes all of $N_v$ or follows all of $N_v$. So $N_v$ is a
 set of consecutive internal nodes; it starts with $v$, followed by $N_{v+}$ and then by $N_{v-}$, where
 $N_z=\varnothing$ for a leaf $z$. Let $\ell(v)$ be the last element of $N_v$. Two internal nodes are
 *consecutive* if one immediately follows the other. The consecutive pairs in $N_v$ are those in
-$N_{v+}$ and in $N_{v-}$, the pair of $v$ and its first internal child, and, if both children are
+$N_{v+}$ and in $N_{v-}$, the pair of $v$ and its first internal child if one exists, and, if both children are
 internal, the pair of $\ell(v{+})$ and $v{-}$.
 
 *Bags of rank four.* For an internal node $v$ let $\mathrm{Lab}(v)$ be the set of the labels $V_w$ and
@@ -1101,8 +1102,8 @@ $\mathcal{C}^{\mathbb{C}}_2=\mathcal{C}^{\mathbb{C}}$. For complex weights,
 :::
 
 :::{prf:proof}
-For real functions $f$ and $g$, $\max\{|f|,|g|\}\leq|f+ig|\leq|f|+|g|$ at every leaf, so the norm of
-$E_k^{\mathbb{C}}$ satisfies {eq}`eq-complex-norm` by {prf:ref}`thm-minkowski-sums`, and
+For real functions $f$ and $g$, $\max\{|f|,|g|\}\leq|f+ig|\leq|f|+|g|$ at every leaf. Taking maxima when $q_k=\infty$ and using the finite-sum inequality otherwise, we see that the norm of
+$E_k^{\mathbb{C}}$ satisfies {eq}`eq-complex-norm` (see {prf:ref}`thm-minkowski-sums`), and
 $E_k^{\mathbb{C}}$ with the vectors $e_{k,r}$ is the complexification of
 {prf:ref}`prop-width-calculus`(3). By {prf:ref}`thm-rank-sensitive-haar`(2) the real block
 basis has $\mathcal{C}_4=\mathcal{C}$, and {prf:ref}`prop-width-calculus`(3) gives
@@ -1267,8 +1268,8 @@ the other, or, in the $\ell^p$ case, a nonsummable defect.
 :::
 
 :::{prf:proof}
-The matrices in the proof of {prf:ref}`prop-eight-leaf-cost-gap` have rows of $\ell^1$-norm at most
-$40$, and the same computation, with $R_r=I-AE_rA^{-1}$ for the matrices $A$ and $8A^{-1}$ displayed
+The unscaled remainders $R_4,R_5,R_6,R_7$ in the proof of {prf:ref}`prop-eight-leaf-cost-gap` have maximum row $\ell^1$-norms $24,23,40,26$, respectively, after restoring the omitted zero
+columns and dividing by the indicated factors. The same computation, with $R_r=I-AE_rA^{-1}$ for the matrices $A$ and $8A^{-1}$ displayed
 there, gives rows of $\ell^1$-norm at most $\frac72$, $7$, and $16$ for $R_1$, $R_2$, and $R_3$; as $R_8=0$, $1\leq b_{k,r}\leq40$. The dimensions are bounded, and by {prf:ref}`thm-block-critical-ideals`(2)
 and (3) a set $A\subseteq\Lambda$ lies in the critical ideal if and only if $\sum_{(k,r)\in A}b_{k,r}^{-p}<\infty$,
 respectively if and only if $A$ has only finitely many elements with $b_{k,r}\leq40$; both mean that
@@ -1378,6 +1379,8 @@ which tends to $0$.
 (3) In the $k$th block, apply the transforms one after the other, choosing at the $i$th one, by (2), a
 number $t>1$ such that the remainders change by at most $2^{-i}$ in norm, with the weights $t^j$. After
 $n_k$ transforms the remainders differ from the $R_{k,r}$ by at most $\sum_{i\geq1}2^{-i}=1$.
+For any prescribed $\eta>0$, using $\eta 2^{-i}$ at stage $i$ gives a total change
+of at most $\eta$ in every block.
 :::
 
 :::{prf:corollary} Any numbers of further transforms can keep the first gap
@@ -1438,18 +1441,18 @@ Their proof for clique sums glues Gram representations of the two parts by an or
 (proof of Lemma 2 of {cite}`LaurentVarvitsiotis2014`), as the proof of
 {prf:ref}`lem-rank-bounded-gram-gluing` does along a tree of bags. Ding, Lee, and Peres state, as a special case of a
 continuous-time result of Kallenberg and Sztencel, that for every martingale with values in $L_2$ there is a martingale with values in $\mathbb{R}^2$ with the
-same norms at all times and the same norms of all increments
+same norms at all times and the same norms of successive differences
 (Section 4 and Lemma 4.1 of {cite}`DingLeePeres2013`).
 
-Kwela and Swaczyna showed that for every $\mathrm{Fin}$-Schauder basis of a Banach space and every
-infinite set $E$ of indices there is a basis simple over it whose critical ideal is the ideal generated
+In the case needed here, Kwela and Swaczyna showed that for every $\mathrm{Fin}$-Schauder basis of a Banach space and every
+infinite coinfinite set $E$ of indices there is a system simple over it whose critical ideal is the ideal generated
 by $\mathrm{Fin}$ and $E$ (Theorem 4.1 of {cite}`KwelaSwaczyna2025`), and they use this theorem to obtain the
 ideals isomorphic to $\mathrm{Fin}\oplus\mathcal{P}(\omega)$ as critical ideals
 (Example 1.3 and proof of Theorem 6.5 of {cite}`KwelaSwaczyna2025`). They also gave a basis of $c_0$, simple
 over a $\mathrm{Fin}$-Schauder basis that is not unconditional, for which the sets associated with two
 vectors cover all indices, so that its critical ideal is improper (Example 3.4 of {cite}`KwelaSwaczyna2025`).
 
-The other results of this page are due to Lupini and come from a preprint of 2026, posted on Zenodo,
+The covering-width results on this page are based on a 2026 preprint of Lupini on Zenodo,
 which has not been refereed {cite:p}`LupiniCriticalIdeals2026`. The preprint presents the planar
 compression of {prf:ref}`lem-planar-haar-compression` as an elementary form on finite binary trees,
 on the original finite probability space, of the dimension reduction for martingales with values in a
@@ -1473,4 +1476,6 @@ multipliers into real and imaginary parts, with the constant $4(q^*-1)$
 {prf:ref}`thm-burkholder-haar` for complex martingales, which gives $q^*-1$. In its proof of
 {prf:ref}`lem-haar-gram-compression` the preprint puts every set of $\mathcal{J}$ into a single bag by
 the Helly property of subtrees (proof of Lemma 13.2 of {cite}`LupiniCriticalIdeals2026`); the proof here
-needs only pairs.
+needs only pairs. The preprint states $c_3(B)=1/23$ in Proposition 13.6 of {cite}`LupiniCriticalIdeals2026`.
+Its lower bound at cut $5$ works for any number of witnesses, and padding with zeros
+gives the same upper bound for every $m\geq3$.
