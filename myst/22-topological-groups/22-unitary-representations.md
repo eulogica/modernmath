@@ -21,6 +21,9 @@ $z\mapsto\operatorname{diag}(z^{k_1},\dots,z^{k_n})$ of the circle group on
 $\mathbb{C}^n$. The strong operator topology on $U(H)$ is discussed among the
 examples on the page about [Polish groups](#sec-polish-groups).
 
+For the matrix groups $U(n)$ and $SU(n)$ and their orthogonal and symplectic analogues, see the page on
+[unitary, orthogonal, and symplectic groups](#sec-unitary-orthogonal-and-symplectic-groups).
+
 This page contains:
 
 - {prf:ref}`def-unitary-representation`: unitary representations, irreducibility, and
