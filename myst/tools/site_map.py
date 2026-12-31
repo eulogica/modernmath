@@ -17,7 +17,8 @@ nothing the second time.
     versions).
   * After every statement comes a short block of links, from the \\uses lists of
     the LaTeX sources: what the statement and its proof use, what uses it, its tag
-    and its proof tree.
+    and its proof tree. The block also gives the sources of the statement, from its
+    \\origin line and the lines like it (latex/tools/statement_sources.py).
   * Every figure gets its LaTeX twin's number, and the statements its proof
     illustrates (\\illustrates in the LaTeX source) name it in their links. A
     figure fig-NAME is followed by its interactive version, widgets/NAME.mjs,
@@ -77,6 +78,7 @@ import formal  # noqa: E402  (formal/tools/formal.py)
 import status as result_status  # noqa: E402  (latex/tools/status.py)
 import depgraph  # noqa: E402  (latex/tools/depgraph.py)
 import atlas  # noqa: E402  (latex/tools/atlas.py)
+import statement_sources  # noqa: E402  (latex/tools/statement_sources.py)
 sys.path.insert(0, str(ROOT / "msc" / "tools"))
 import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
 
@@ -246,7 +248,7 @@ class Context:
         """The box after a statement. Its flag shows; the rest, which readers open when
         they want it and programs read in the page as it is, is folded: what the statement
         and its proof use, what uses it, its formalisations and ModernMath's own Lean
-        code, its certificate, and the links to its other views."""
+        code, its certificate, its sources, and the links to its other views."""
         d = self.deps.get(label, {"statement": [], "proof": []})
         rows = []
         if self.listing(d["statement"], label):
@@ -281,11 +283,13 @@ class Context:
             if label in self.tags:
                 row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#certificate)"
             rows.append(row)
+        literature = statement_sources.rows(self.st.get(label, {}).get("text", ""))
+        rows += [f"**{title}** {statement_sources.myst(row)}" for title, row in literature]
         rows.append(" · ".join(last))
         code = self.lean_code(label)
         # The folded part; a block inside it (the Lean code) needs one colon fewer.
         colons = "::::" if code else ":::"
-        fold = [f"{colons}{{dropdown}} {site_map.links_summary(lean or bool(cert))}", ""] \
+        fold = [f"{colons}{{dropdown}} {site_map.links_summary(lean or bool(cert), literature)}", ""] \
             + "\n\n".join(rows).split("\n") + ([""] + code if code else []) + [colons]
         # The flag of a result (latex/tools/status.py): shown as a chip above the fold, and
         # the colour of the box's edge.

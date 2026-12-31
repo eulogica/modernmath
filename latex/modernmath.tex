@@ -13,6 +13,8 @@
 \usepackage{graphicx}
 % The contents of the PDF by area, sub-area and subject of MSC2020, as the menu of the sites.
 \usepackage{msccontents}
+% The works that \origin and the lines like it name (below) go into the bibliography.
+\usepackage{literature}
 % Figures: one SVG file per figure in ../figures, drawn by figures/make_figures.py.
 % build.sh copies them into _figures/ as PDF (for pdflatex) and PNG (for plasTeX);
 % the website then shows the SVG. Figures are numbered within pages.
@@ -33,12 +35,22 @@
 % illustrates. It prints nothing; on both websites their links name the figure.
 \newcommand{\illustrates}[1]{}
 % The literature of a statement or a proof prints nothing where it is given: the text of a
-% page names no works, and the reader finds them in its History and in the references.
+% page names no works. On both websites the box under a statement names its sources
+% (tools/statement_sources.py), and its proof tree what it relies on.
 % \origin{\cite[Theorem~2.1]{Key}; ...}, in a statement: where the statement itself is from.
 % \source{\cite[Lemma~3.2]{Key}; ...}, in a statement or a proof: the results of other works
 % that it relies on, which its proof tree shows.
 \newcommand{\origin}[1]{}
 \newcommand{\source}[1]{}
+% In a statement, with a few words after each work (AGENTS.md, "People, works and links"):
+% \earliest: the earliest source found; \othername: where the notion or the result has another
+% name; \othermeaning: where the name means something else; \otherhypotheses: where the result has
+% other hypotheses; \flawed: where its proof has a gap or a mistake.
+\newcommand{\earliest}[1]{}
+\newcommand{\othername}[1]{}
+\newcommand{\othermeaning}[1]{}
+\newcommand{\otherhypotheses}[1]{}
+\newcommand{\flawed}[1]{}
 % \history, on a line of its own: the History of the page follows, up to its end or to the
 % note on its formalisation. On both websites it is a dropdown at the foot of the page.
 \newcommand{\history}{\par\medskip\noindent\textbf{History.} \nopagebreak}

@@ -68,7 +68,7 @@ of a preprint go into the pages of their topics, with adapted proofs (AGENTS.md,
 
 The text of a page is mathematics. It names people only in the names of mathematical
 objects (Glimm's theorem, a Borel set), cites no work, and links only to other pages of
-modernmath.com. Credits and the literature have a place of their own:
+modernmath.com. Credits and the literature have places of their own:
 
 * the **History** of the page, a dropdown at the foot of the page, tells where its notions
   and results come from: who introduced and proved them, when, and in which works. In the
@@ -79,14 +79,24 @@ modernmath.com. Credits and the literature have a place of their own:
   source files, the date of the last change, and the licence; and the **Bibliography**, the list
   of the works that the page cites, with links to them. Every page uses these two names. The
   build writes them, so do not write either heading in the source of a page;
-* in the LaTeX file, the lines `\origin{...}` and `\source{...}` of a statement or a proof
-  record the exact places in the literature. They print nothing: the flags of the results and
-  the proof trees are read off them.
+* the **sources** of a statement stand in the box under it, whose title is then "Dependencies,
+  links, and sources" or "Dependencies, links, Lean, and sources". For a definition they are the most
+  important places in the literature where it appears, if possible with the earliest, and the places
+  where it has another name or where its name means something else. For a theorem they are the
+  places where it is proved, if possible with the earliest, and those where it has other hypotheses
+  or a flawed proof;
+* the build writes them from lines of the LaTeX file that give the exact places: `\origin{...}`,
+  where the statement is from, `\earliest{...}`, the earliest source found, `\othername{...}`,
+  `\othermeaning{...}`, `\otherhypotheses{...}`, and `\flawed{...}`. The line `\source{...}` of a
+  statement or a proof gives the results of other works that it relies on, for its proof tree. The
+  flags of the results are read off the works that state and prove them. AGENTS.md, "Sources of the
+  statements", says what belongs in each line and what has to be checked first.
 
 [AGENTS.md](AGENTS.md) ("People, works and links") gives the rules in full. To check a page:
 
 ```sh
 python3 latex/tools/house_style.py 54-general-topology/19-t0-t1-spaces
+python3 latex/tools/statement_sources.py 54-general-topology/19-t0-t1-spaces   # what has no source yet
 ```
 
 ### The dropdown under the title of a page
