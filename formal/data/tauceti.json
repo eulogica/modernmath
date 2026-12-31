@@ -6078,6 +6078,14 @@
    "start": 92,
    "kind": "theorem"
   },
+  "Convex.exists_forall_inner_le_and_exists_inner_lt_of_notMem_intrinsicInterior": {
+   "file": "TauCeti/Analysis/Convex/Separation.lean",
+   "module": "TauCeti.Analysis.Convex.Separation",
+   "line": 166,
+   "end": 207,
+   "start": 160,
+   "kind": "theorem"
+  },
   "Convex.exists_lipschitzWith_one_forall_inner_le_zero": {
    "file": "TauCeti/Analysis/InnerProductSpace/Projection/Minimal.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.Projection.Minimal",
@@ -6086,12 +6094,52 @@
    "start": 98,
    "kind": "theorem"
   },
+  "Convex.exists_strongDual_forall_le_and_exists_lt_of_notMem_intrinsicInterior": {
+   "file": "TauCeti/Analysis/Convex/Separation.lean",
+   "module": "TauCeti.Analysis.Convex.Separation",
+   "line": 213,
+   "end": 230,
+   "start": 209,
+   "kind": "theorem"
+  },
+  "Convex.exists_strongDual_ne_zero_forall_le_of_notMem_interior": {
+   "file": "TauCeti/Analysis/Convex/Separation.lean",
+   "module": "TauCeti.Analysis.Convex.Separation",
+   "line": 236,
+   "end": 255,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "Convex.frontier_closure": {
+   "file": "TauCeti/Analysis/Convex/Topology.lean",
+   "module": "TauCeti.Analysis.Convex.Topology",
+   "line": 92,
+   "end": 95,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "Convex.interior_closure": {
+   "file": "TauCeti/Analysis/Convex/Topology.lean",
+   "module": "TauCeti.Analysis.Convex.Topology",
+   "line": 81,
+   "end": 88,
+   "start": 76,
+   "kind": "theorem"
+  },
   "Convex.isClosed_iff_forall_isClosed_inter_closedBall": {
    "file": "TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean",
    "module": "TauCeti.Analysis.Normed.Module.Dual.KreinSmulian",
    "line": 251,
    "end": 276,
    "start": 249,
+   "kind": "theorem"
+  },
+  "Convex.locallyPathConnectedSpace'": {
+   "file": "TauCeti/Analysis/Convex/PathConnected.lean",
+   "module": "TauCeti.Analysis.Convex.PathConnected",
+   "line": 40,
+   "end": 48,
+   "start": 39,
    "kind": "theorem"
   },
   "Convex.recessionCone_eq_asymptoticCone": {
@@ -7828,6 +7876,14 @@
    "line": 60,
    "end": 113,
    "start": 57,
+   "kind": "theorem"
+  },
+  "Finset.isCompact_convexHull_biUnion": {
+   "file": "TauCeti/Analysis/Convex/Topology.lean",
+   "module": "TauCeti.Analysis.Convex.Topology",
+   "line": 261,
+   "end": 270,
+   "start": 259,
    "kind": "theorem"
   },
   "FirstOrder.Language.BoundedFormula.IsDeltaZero": {
@@ -10073,6 +10129,14 @@
    "start": 133,
    "kind": "theorem"
   },
+  "IsCompact.convexHull": {
+   "file": "TauCeti/Analysis/Convex/Caratheodory.lean",
+   "module": "TauCeti.Analysis.Convex.Caratheodory",
+   "line": 44,
+   "end": 93,
+   "start": 42,
+   "kind": "theorem"
+  },
   "IsCompact.convexHull_extremePoints": {
    "file": "TauCeti/Analysis/Convex/MinkowskiCaratheodory.lean",
    "module": "TauCeti.Analysis.Convex.MinkowskiCaratheodory",
@@ -10103,6 +10167,22 @@
    "line": 110,
    "end": 136,
    "start": 106,
+   "kind": "theorem"
+  },
+  "IsCompact.isGreatest_realSupportFunction": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 378,
+   "end": 383,
+   "start": 376,
+   "kind": "theorem"
+  },
+  "IsCompact.isGreatest_widthFunction_sphere": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 188,
+   "end": 217,
+   "start": 186,
    "kind": "theorem"
   },
   "IsCompact.measurable_hausdorffMeasure_inter_preimage": {
@@ -11507,6 +11587,14 @@
    "end": 549,
    "start": 536,
    "kind": "def"
+  },
+  "LinearIsometryEquiv.map_uniformSphereMeasure": {
+   "file": "TauCeti/Probability/Distributions/Uniform/Sphere/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.Uniform.Sphere.Basic",
+   "line": 184,
+   "end": 190,
+   "start": 181,
+   "kind": "theorem"
   },
   "LinearMap.BilinForm.IsAlt.baseChange": {
    "file": "TauCeti/LinearAlgebra/BilinearForm/BaseChange.lean",
@@ -22386,6 +22474,22 @@
    "start": 107,
    "kind": "theorem"
   },
+  "Set.abs_realSupportFunction_sub_le_of_subset_closedBall": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 420,
+   "end": 441,
+   "start": 417,
+   "kind": "theorem"
+  },
+  "Set.convex_setOf_starConvex": {
+   "file": "TauCeti/Analysis/Convex/Star.lean",
+   "module": "TauCeti.Analysis.Convex.Star",
+   "line": 142,
+   "end": 161,
+   "start": 140,
+   "kind": "theorem"
+  },
   "Set.hasC2HolderBoundary_iff": {
    "file": "TauCeti/Analysis/Holder/C2HolderBoundary/Basic.lean",
    "module": "TauCeti.Analysis.Holder.C2HolderBoundary.Basic",
@@ -22434,6 +22538,94 @@
    "start": 193,
    "kind": "theorem"
   },
+  "Set.meanWidth": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 62,
+   "end": 63,
+   "start": 59,
+   "kind": "def"
+  },
+  "Set.meanWidth_add": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 114,
+   "end": 118,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "Set.meanWidth_closedBall": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 165,
+   "end": 171,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "Set.meanWidth_closure": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 106,
+   "end": 107,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "Set.meanWidth_convexHull": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 102,
+   "end": 103,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "Set.meanWidth_eq_two_mul_integral_realSupportFunction": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 81,
+   "end": 91,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "Set.meanWidth_image_affineIsometryEquiv": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 146,
+   "end": 153,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "Set.meanWidth_le_diam": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 156,
+   "end": 162,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "Set.meanWidth_mono": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 126,
+   "end": 129,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "Set.meanWidth_nonneg": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 110,
+   "end": 111,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "Set.meanWidth_smul": {
+   "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+   "module": "TauCeti.Analysis.Convex.MeanWidth",
+   "line": 121,
+   "end": 123,
+   "start": 120,
+   "kind": "theorem"
+  },
   "Set.powersetCard.sign_fin": {
    "file": "TauCeti/Order/Hom/PowersetCard.lean",
    "module": "TauCeti.Order.Hom.PowersetCard",
@@ -22448,6 +22640,54 @@
    "line": 228,
    "end": 258,
    "start": 225,
+   "kind": "theorem"
+  },
+  "Set.realSupportFunction": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 300,
+   "end": 301,
+   "start": 298,
+   "kind": "def"
+  },
+  "Set.realSupportFunction_add_of_bddAbove": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 388,
+   "end": 401,
+   "start": 385,
+   "kind": "theorem"
+  },
+  "Set.realSupportFunction_closedBall": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 463,
+   "end": 483,
+   "start": 461,
+   "kind": "theorem"
+  },
+  "Set.realSupportFunction_image_linearIsometryEquiv": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 456,
+   "end": 459,
+   "start": 454,
+   "kind": "theorem"
+  },
+  "Set.realSupportFunction_neg": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 412,
+   "end": 415,
+   "start": 411,
+   "kind": "theorem"
+  },
+  "Set.realSupportFunction_smul": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 404,
+   "end": 409,
+   "start": 403,
    "kind": "theorem"
   },
   "Set.recessionCone": {
@@ -22528,6 +22768,94 @@
    "line": 255,
    "end": 263,
    "start": 254,
+   "kind": "theorem"
+  },
+  "Set.widthFunction": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 62,
+   "end": 63,
+   "start": 59,
+   "kind": "def"
+  },
+  "Set.widthFunction_add": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 122,
+   "end": 127,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "Set.widthFunction_closure": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 89,
+   "end": 92,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "Set.widthFunction_convexHull": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 83,
+   "end": 86,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "Set.widthFunction_eq_realSupportFunction_sub": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 153,
+   "end": 159,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "Set.widthFunction_image_linearIsometryEquiv": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 147,
+   "end": 150,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "Set.widthFunction_mono": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 114,
+   "end": 119,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "Set.widthFunction_neg": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 70,
+   "end": 72,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "Set.widthFunction_nonneg": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 103,
+   "end": 107,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "Set.widthFunction_smul": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 130,
+   "end": 132,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "Set.widthFunction_vadd": {
+   "file": "TauCeti/Analysis/Convex/Width.lean",
+   "module": "TauCeti.Analysis.Convex.Width",
+   "line": 135,
+   "end": 143,
+   "start": 134,
    "kind": "theorem"
   },
   "Setoid.BorelBireducible": {
@@ -22824,6 +23152,14 @@
    "line": 894,
    "end": 899,
    "start": 892,
+   "kind": "theorem"
+  },
+  "StarConvex.smul_mono": {
+   "file": "TauCeti/Analysis/Convex/Star.lean",
+   "module": "TauCeti.Analysis.Convex.Star",
+   "line": 94,
+   "end": 102,
+   "start": 92,
    "kind": "theorem"
   },
   "StarSubalgebra.closure_nonneg_unitBall_eq_nonneg_unitBall_double_centralizer": {
@@ -40748,6 +41084,14 @@
    "start": 37,
    "kind": "theorem"
   },
+  "TauCeti.Probability.isProbabilityMeasure_uniformSphereMeasure": {
+   "file": "TauCeti/Probability/Distributions/Uniform/Sphere/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.Uniform.Sphere.Basic",
+   "line": 111,
+   "end": 116,
+   "start": 110,
+   "kind": "instance"
+  },
   "TauCeti.Probability.le_renewalCountNat_iff": {
    "file": "TauCeti/Probability/Renewal/Count.lean",
    "module": "TauCeti.Probability.Renewal.Count",
@@ -40874,6 +41218,14 @@
    "line": 108,
    "end": 115,
    "start": 105,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.support_uniformSphereMeasure": {
+   "file": "TauCeti/Probability/Distributions/Uniform/Sphere/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.Uniform.Sphere.Basic",
+   "line": 134,
+   "end": 141,
+   "start": 131,
    "kind": "theorem"
   },
   "TauCeti.Probability.tendstoInDistribution_renewalCountNat_sub_div": {
@@ -48412,6 +48764,14 @@
    "start": 506,
    "kind": "theorem"
   },
+  "TauCeti.ball_add_smul_sub_subset_interior_of_forall_starConvex": {
+   "file": "TauCeti/Analysis/Normed/Module/Convex.lean",
+   "module": "TauCeti.Analysis.Normed.Module.Convex",
+   "line": 87,
+   "end": 116,
+   "start": 84,
+   "kind": "theorem"
+  },
   "TauCeti.banachMazurDist": {
    "file": "TauCeti/Analysis/Normed/Module/BanachMazur.lean",
    "module": "TauCeti.Analysis.Normed.Module.BanachMazur",
@@ -48996,6 +49356,14 @@
    "start": 153,
    "kind": "def"
   },
+  "TauCeti.closedBallHomeomorphOfFinrankEq": {
+   "file": "TauCeti/Analysis/Normed/Module/Ball/Homeomorph.lean",
+   "module": "TauCeti.Analysis.Normed.Module.Ball.Homeomorph",
+   "line": 307,
+   "end": 310,
+   "start": 304,
+   "kind": "def"
+  },
   "TauCeti.closure_finite_support_eq_tendsto_cofinite": {
    "file": "TauCeti/Analysis/Normed/Lp/VanishingAtInfinity.lean",
    "module": "TauCeti.Analysis.Normed.Lp.VanishingAtInfinity",
@@ -49058,6 +49426,14 @@
    "line": 274,
    "end": 276,
    "start": 271,
+   "kind": "theorem"
+  },
+  "TauCeti.coe_convexClosedBallHomeomorph_mem_intrinsicFrontier_iff": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 616,
+   "end": 627,
+   "start": 613,
    "kind": "theorem"
   },
   "TauCeti.coe_hermiteHilbertBasis": {
@@ -49547,6 +49923,14 @@
    "end": 132,
    "start": 120,
    "kind": "theorem"
+  },
+  "TauCeti.convexClosedBallHomeomorph": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 543,
+   "end": 564,
+   "start": 537,
+   "kind": "def"
   },
   "TauCeti.convexOn_logPartition": {
    "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
@@ -51186,6 +51570,14 @@
    "line": 368,
    "end": 379,
    "start": 364,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_homeomorph_image_eq_of_mem_interior": {
+   "file": "TauCeti/Analysis/Convex/Gauge/Rescale.lean",
+   "module": "TauCeti.Analysis.Convex.Gauge.Rescale",
+   "line": 64,
+   "end": 83,
+   "start": 60,
    "kind": "theorem"
   },
   "TauCeti.exists_homogeneous_coordinate_certificate": {
@@ -56739,6 +57131,14 @@
    "start": 81,
    "kind": "theorem"
   },
+  "TauCeti.mem_closure_convexHull_iff_forall_inner_le_supportFunction": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 280,
+   "end": 283,
+   "start": 278,
+   "kind": "theorem"
+  },
   "TauCeti.mem_complexProjectiveZeroLocus_iff_eval_affineChart": {
    "file": "TauCeti/LinearAlgebra/Projectivization/ZeroLocus.lean",
    "module": "TauCeti.LinearAlgebra.Projectivization.ZeroLocus",
@@ -56753,6 +57153,14 @@
    "line": 118,
    "end": 122,
    "start": 115,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_convexHull_insert": {
+   "file": "TauCeti/Analysis/Convex/Join.lean",
+   "module": "TauCeti.Analysis.Convex.Join",
+   "line": 41,
+   "end": 50,
+   "start": 39,
    "kind": "theorem"
   },
   "TauCeti.mem_derivationLieAlgebra": {
@@ -57516,6 +57924,14 @@
    "line": 166,
    "end": 169,
    "start": 162,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_closedBallHomeomorphOfFinrankEq_eq_one_iff": {
+   "file": "TauCeti/Analysis/Normed/Module/Ball/Homeomorph.lean",
+   "module": "TauCeti.Analysis.Normed.Module.Ball.Homeomorph",
+   "line": 322,
+   "end": 326,
+   "start": 321,
    "kind": "theorem"
   },
   "TauCeti.norm_complexDixmierTrace_le_toReal_gauge_logarithmic": {
@@ -60152,6 +60568,78 @@
    "end": 231,
    "start": 218,
    "kind": "lemma"
+  },
+  "TauCeti.supportFunction": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 90,
+   "end": 91,
+   "start": 88,
+   "kind": "def"
+  },
+  "TauCeti.supportFunction_add_le": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 165,
+   "end": 169,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "TauCeti.supportFunction_closure": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 205,
+   "end": 210,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "TauCeti.supportFunction_closure_convexHull": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 215,
+   "end": 218,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "TauCeti.supportFunction_convexHull": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 193,
+   "end": 201,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "TauCeti.supportFunction_eq_supportFunction_iff": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 254,
+   "end": 261,
+   "start": 251,
+   "kind": "theorem"
+  },
+  "TauCeti.supportFunction_singleton": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 137,
+   "end": 138,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "TauCeti.supportFunction_smul": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 172,
+   "end": 176,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "TauCeti.supportFunction_union": {
+   "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+   "module": "TauCeti.Analysis.Convex.SupportFunction",
+   "line": 142,
+   "end": 144,
+   "start": 140,
+   "kind": "theorem"
   },
   "TauCeti.surjective_homotopyGroupMap_cellAttachmentIncl": {
    "file": "TauCeti/AlgebraicTopology/Homotopy/CellAttachment.lean",

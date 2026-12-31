@@ -44105,6 +44105,46 @@
    "start": 37,
    "kind": "theorem"
   },
+  "Convex.closure": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 217,
+   "end": 222,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "Convex.closure_interior_eq_closure_of_nonempty_interior": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 280,
+   "end": 284,
+   "start": 280,
+   "kind": "theorem"
+  },
+  "Convex.closure_subset_image_homothety_interior_of_one_lt": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 391,
+   "end": 401,
+   "start": 387,
+   "kind": "theorem"
+  },
+  "Convex.closure_subset_interior_image_homothety_of_one_lt": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 407,
+   "end": 411,
+   "start": 403,
+   "kind": "theorem"
+  },
+  "Convex.combo_interior_closure_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 121,
+   "end": 125,
+   "start": 121,
+   "kind": "theorem"
+  },
   "Convex.condExp_mem": {
    "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
    "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
@@ -44119,6 +44159,22 @@
    "line": 37,
    "end": 40,
    "start": 36,
+   "kind": "theorem"
+  },
+  "Convex.convexHull_union": {
+   "file": "Mathlib/Analysis/Convex/Join.lean",
+   "module": "Mathlib.Analysis.Convex.Join",
+   "line": 168,
+   "end": 172,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "Convex.convexJoin": {
+   "file": "Mathlib/Analysis/Convex/Join.lean",
+   "module": "Mathlib.Analysis.Convex.Join",
+   "line": 156,
+   "end": 166,
+   "start": 156,
    "kind": "theorem"
   },
   "Convex.exists_forall_hasDerivWithinAt": {
@@ -44174,6 +44230,30 @@
    "line": 220,
    "end": 237,
    "start": 215,
+   "kind": "theorem"
+  },
+  "Convex.interior": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 211,
+   "end": 214,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "Convex.interior_closure_eq_interior_of_nonempty_interior": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 286,
+   "end": 296,
+   "start": 286,
+   "kind": "theorem"
+  },
+  "Convex.isPathConnected": {
+   "file": "Mathlib/Analysis/Convex/PathConnected.lean",
+   "module": "Mathlib.Analysis.Convex.PathConnected",
+   "line": 87,
+   "end": 89,
+   "start": 86,
    "kind": "theorem"
   },
   "Convex.lipschitzOnWith_of_nnNorm_deriv_le": {
@@ -69807,6 +69887,14 @@
    "start": 323,
    "kind": "instance"
   },
+  "IsClosed.convexHull_subset_affineSpan_isVisible": {
+   "file": "Mathlib/Analysis/Convex/Visible.lean",
+   "module": "Mathlib.Analysis.Convex.Visible",
+   "line": 184,
+   "end": 192,
+   "start": 182,
+   "kind": "lemma"
+  },
   "IsClosed.exists_closed_singleton": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -75000,6 +75088,14 @@
    "start": 349,
    "kind": "theorem"
   },
+  "IsOpen.convexHull": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 228,
+   "end": 230,
+   "start": 228,
+   "kind": "theorem"
+  },
   "IsOpen.dense_of_preimage_smul_invariant": {
    "file": "Mathlib/Dynamics/Transitive.lean",
    "module": "Mathlib.Dynamics.Transitive",
@@ -78146,6 +78242,30 @@
    "end": 124,
    "start": 114,
    "kind": "theorem"
+  },
+  "IsVisible": {
+   "file": "Mathlib/Analysis/Convex/Visible.lean",
+   "module": "Mathlib.Analysis.Convex.Visible",
+   "line": 50,
+   "end": 50,
+   "start": 46,
+   "kind": "def"
+  },
+  "IsVisible.mem_convexHull_isVisible": {
+   "file": "Mathlib/Analysis/Convex/Visible.lean",
+   "module": "Mathlib.Analysis.Convex.Visible",
+   "line": 150,
+   "end": 158,
+   "start": 146,
+   "kind": "lemma"
+  },
+  "IsVisible.of_convexHull_of_pos": {
+   "file": "Mathlib/Analysis/Convex/Visible.lean",
+   "module": "Mathlib.Analysis.Convex.Visible",
+   "line": 79,
+   "end": 121,
+   "start": 75,
+   "kind": "lemma"
   },
   "IsWellOrder": {
    "file": "Mathlib/Order/RelClasses.lean",
@@ -134013,6 +134133,14 @@
    "start": 185,
    "kind": "theorem"
   },
+  "Set.Finite.isClosed_convexHull": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 375,
+   "end": 377,
+   "start": 374,
+   "kind": "theorem"
+  },
   "Set.Finite.isCompact": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -134027,6 +134155,14 @@
    "line": 479,
    "end": 485,
    "start": 479,
+   "kind": "theorem"
+  },
+  "Set.Finite.isCompact_convexHull": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 368,
+   "end": 372,
+   "start": 367,
    "kind": "theorem"
   },
   "Set.Finite.isCountablyCompact_biUnion": {
@@ -138219,12 +138355,60 @@
    "start": 490,
    "kind": "lemma"
   },
+  "StarConvex": {
+   "file": "Mathlib/Analysis/Convex/Star.lean",
+   "module": "Mathlib.Analysis.Convex.Star",
+   "line": 69,
+   "end": 71,
+   "start": 67,
+   "kind": "def"
+  },
+  "StarConvex.add": {
+   "file": "Mathlib/Analysis/Convex/Star.lean",
+   "module": "Mathlib.Analysis.Convex.Star",
+   "line": 212,
+   "end": 215,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "StarConvex.affine_image": {
+   "file": "Mathlib/Analysis/Convex/Star.lean",
+   "module": "Mathlib.Analysis.Convex.Star",
+   "line": 341,
+   "end": 345,
+   "start": 340,
+   "kind": "theorem"
+  },
+  "StarConvex.affine_preimage": {
+   "file": "Mathlib/Analysis/Convex/Star.lean",
+   "module": "Mathlib.Analysis.Convex.Star",
+   "line": 334,
+   "end": 338,
+   "start": 333,
+   "kind": "theorem"
+  },
   "StarConvex.contractibleSpace": {
    "file": "Mathlib/Analysis/Convex/Contractible.lean",
    "module": "Mathlib.Analysis.Convex.Contractible",
    "line": 27,
    "end": 34,
    "start": 26,
+   "kind": "theorem"
+  },
+  "StarConvex.prod": {
+   "file": "Mathlib/Analysis/Convex/Star.lean",
+   "module": "Mathlib.Analysis.Convex.Star",
+   "line": 138,
+   "end": 140,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "StarConvex.smul": {
+   "file": "Mathlib/Analysis/Convex/Star.lean",
+   "module": "Mathlib.Analysis.Convex.Star",
+   "line": 268,
+   "end": 269,
+   "start": 268,
    "kind": "theorem"
   },
   "StarModule": {
@@ -158624,6 +158808,14 @@
    "start": 147,
    "kind": "lemma"
   },
+  "closedConvexHull_closure_eq_closedConvexHull": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 337,
+   "end": 341,
+   "start": 336,
+   "kind": "theorem"
+  },
   "closedConvexHull_eq_closure_convexHull": {
    "file": "Mathlib/Analysis/Convex/Topology.lean",
    "module": "Mathlib.Analysis.Convex.Topology",
@@ -160412,6 +160604,14 @@
     ]
    ]
   },
+  "convexHull_insert": {
+   "file": "Mathlib/Analysis/Convex/Join.lean",
+   "module": "Mathlib.Analysis.Convex.Join",
+   "line": 179,
+   "end": 181,
+   "start": 179,
+   "kind": "theorem"
+  },
   "convexHull_min": {
    "file": "Mathlib/Analysis/Convex/Hull.lean",
    "module": "Mathlib.Analysis.Convex.Hull",
@@ -160420,12 +160620,60 @@
    "start": 66,
    "kind": "theorem"
   },
+  "convexHull_union": {
+   "file": "Mathlib/Analysis/Convex/Join.lean",
+   "module": "Mathlib.Analysis.Convex.Join",
+   "line": 174,
+   "end": 177,
+   "start": 174,
+   "kind": "theorem"
+  },
   "convexHull_union_neg_eq_absConvexHull": {
    "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
    "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
    "line": 323,
    "end": 330,
    "start": 322,
+   "kind": "theorem"
+  },
+  "convexJoin": {
+   "file": "Mathlib/Analysis/Convex/Join.lean",
+   "module": "Mathlib.Analysis.Convex.Join",
+   "line": 36,
+   "end": 37,
+   "start": 34,
+   "kind": "def"
+  },
+  "convexJoin_assoc": {
+   "file": "Mathlib/Analysis/Convex/Join.lean",
+   "module": "Mathlib.Analysis.Convex.Join",
+   "line": 137,
+   "end": 141,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "convexJoin_comm": {
+   "file": "Mathlib/Analysis/Convex/Join.lean",
+   "module": "Mathlib.Analysis.Convex.Join",
+   "line": 44,
+   "end": 45,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "convexJoin_empty_right": {
+   "file": "Mathlib/Analysis/Convex/Join.lean",
+   "module": "Mathlib.Analysis.Convex.Join",
+   "line": 60,
+   "end": 60,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "convexJoin_subset_convexHull": {
+   "file": "Mathlib/Analysis/Convex/Join.lean",
+   "module": "Mathlib.Analysis.Convex.Join",
+   "line": 111,
+   "end": 114,
+   "start": 111,
    "kind": "theorem"
   },
   "convexOn_iff_slope_mono_adjacent": {
@@ -162043,6 +162291,14 @@
     "Q1816967"
    ]
   },
+  "exists_convex_convex_compl_subset": {
+   "file": "Mathlib/Analysis/Convex/StoneSeparation.lean",
+   "module": "Mathlib.Analysis.Convex.StoneSeparation",
+   "line": 84,
+   "end": 113,
+   "start": 83,
+   "kind": "theorem"
+  },
   "exists_countable_lowerSemicontinuous_isLUB": {
    "file": "Mathlib/Topology/Semicontinuity/Lindelof.lean",
    "module": "Mathlib.Topology.Semicontinuity.Lindelof",
@@ -162264,6 +162520,22 @@
    "line": 640,
    "end": 642,
    "start": 639,
+   "kind": "theorem"
+  },
+  "exists_homeomorph_image_eq": {
+   "file": "Mathlib/Analysis/Convex/GaugeRescale.lean",
+   "module": "Mathlib.Analysis.Convex.GaugeRescale",
+   "line": 162,
+   "end": 183,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "exists_homeomorph_image_interior_closure_frontier_eq_unitBall": {
+   "file": "Mathlib/Analysis/Convex/GaugeRescale.lean",
+   "module": "Mathlib.Analysis.Convex.GaugeRescale",
+   "line": 193,
+   "end": 199,
+   "start": 189,
    "kind": "theorem"
   },
   "exists_iUnion_eq_closed_subset": {
@@ -163880,6 +164152,14 @@
    "line": 198,
    "end": 213,
    "start": 196,
+   "kind": "theorem"
+  },
+  "geometric_hahn_banach_of_nonempty_interior": {
+   "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Separation",
+   "line": 155,
+   "end": 169,
+   "start": 151,
    "kind": "theorem"
   },
   "geometric_hahn_banach_open": {
@@ -168964,6 +169244,14 @@
    "start": 571,
    "kind": "theorem"
   },
+  "le_gauge_of_subset_closedBall": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 637,
+   "end": 640,
+   "start": 637,
+   "kind": "theorem"
+  },
   "le_gronwallBound_of_liminf_deriv_right_le": {
    "file": "Mathlib/Analysis/ODE/Gronwall.lean",
    "module": "Mathlib.Analysis.ODE.Gronwall",
@@ -171138,6 +171426,14 @@
    "start": 33,
    "kind": "theorem"
   },
+  "mul_gauge_le_norm": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 605,
+   "end": 609,
+   "start": 605,
+   "kind": "theorem"
+  },
   "mul_inf": {
    "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
    "module": "Mathlib.Algebra.Order.Group.Lattice",
@@ -171861,6 +172157,14 @@
    "line": 166,
    "end": 171,
    "start": 166,
+   "kind": "theorem"
+  },
+  "not_disjoint_segment_convexHull_triple": {
+   "file": "Mathlib/Analysis/Convex/StoneSeparation.lean",
+   "module": "Mathlib.Analysis.Convex.StoneSeparation",
+   "line": 37,
+   "end": 81,
+   "start": 34,
    "kind": "theorem"
   },
   "not_injective_of_ordinal": {
@@ -173084,6 +173388,14 @@
    "end": 97,
    "start": 85,
    "kind": "theorem"
+  },
+  "rank_le_card_isVisible": {
+   "file": "Mathlib/Analysis/Convex/Visible.lean",
+   "module": "Mathlib.Analysis.Convex.Visible",
+   "line": 197,
+   "end": 215,
+   "start": 195,
+   "kind": "lemma"
   },
   "rank_le_iff_exists_linearMap": {
    "file": "Mathlib/LinearAlgebra/Dimension/Free.lean",
@@ -174637,6 +174949,22 @@
    "start": 290,
    "kind": "lemma"
   },
+  "starConvex_iInter": {
+   "file": "Mathlib/Analysis/Convex/Star.lean",
+   "module": "Mathlib.Analysis.Convex.Star",
+   "line": 108,
+   "end": 110,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "starConvex_iUnion": {
+   "file": "Mathlib/Analysis/Convex/Star.lean",
+   "module": "Mathlib.Analysis.Convex.Star",
+   "line": 122,
+   "end": 127,
+   "start": 122,
+   "kind": "theorem"
+  },
   "star_left_conjugate_le_conjugate": {
    "file": "Mathlib/Algebra/Order/Star/Basic.lean",
    "module": "Mathlib.Algebra.Order.Star.Basic",
@@ -174859,6 +175187,14 @@
    "line": 52,
    "end": 53,
    "start": 52,
+   "kind": "theorem"
+  },
+  "subset_convexJoin_left": {
+   "file": "Mathlib/Analysis/Convex/Join.lean",
+   "module": "Mathlib.Analysis.Convex.Join",
+   "line": 99,
+   "end": 101,
+   "start": 99,
    "kind": "theorem"
   },
   "subset_interior_iff_mem_nhdsSet": {

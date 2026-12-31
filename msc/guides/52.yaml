@@ -39,7 +39,16 @@
       combination of at most \(d+1\) points of the set. In a space of finite dimension every
       nonempty convex set has a nonempty
       [relative interior](52-convex-and-discrete-geometry/11-relative-interior), its interior
-      in the smallest affine subspace that contains it.
+      in the smallest affine subspace that contains it, and every nonempty compact convex set
+      is [homeomorphic to a closed ball](52-convex-and-discrete-geometry/13-topological-properties-of-convex-sets).
+    - >-
+      Two disjoint convex sets are contained in two
+      [complementary convex sets](52-convex-and-discrete-geometry/14-joins-and-separation-of-convex-sets),
+      and in a space of finite dimension a hyperplane separates them. So a closed convex set is
+      an intersection of half-spaces, and it is determined by its
+      [support function](52-convex-and-discrete-geometry/16-support-functions). A set is
+      [star-shaped](52-convex-and-discrete-geometry/15-star-shaped-sets) if it contains all
+      segments from one of its points to the others.
     - >-
       At a point of a segment the value of a
       [convex function](52-convex-and-discrete-geometry/03-convex-functions) is at most the
@@ -71,6 +80,18 @@
         - entry: 52-convex-and-discrete-geometry/11-relative-interior
           text: Relative interior
           about: The interior of a convex set in its affine span.
+        - entry: 52-convex-and-discrete-geometry/13-topological-properties-of-convex-sets
+          text: Topological properties of convex sets
+          about: Interiors, closures, compact hulls, and homeomorphisms with balls.
+        - entry: 52-convex-and-discrete-geometry/14-joins-and-separation-of-convex-sets
+          text: Joins and separation of convex sets
+          about: Stone's theorem, proper separation, and supporting hyperplanes.
+        - entry: 52-convex-and-discrete-geometry/15-star-shaped-sets
+          text: Star-shaped sets
+          about: The kernel of a set, visible points, and Krasnosel'skii's theorem.
+        - entry: 52-convex-and-discrete-geometry/16-support-functions
+          text: Support functions
+          about: Closed convex sets and their support functions, and the width of a set.
     - heading: Convex functions
       entries:
         - entry: 52-convex-and-discrete-geometry/03-convex-functions

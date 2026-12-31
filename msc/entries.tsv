@@ -960,6 +960,10 @@ stem	primary	secondary	note
 52-convex-and-discrete-geometry/07-convex-functions-of-several-variables	52A41	26B25	convex functions, their gradients and Hessian matrices (26B25)
 52-convex-and-discrete-geometry/08-brunn-minkowski-inequality	52A40	28A75	
 52-convex-and-discrete-geometry/11-relative-interior	52A20	52A07	convex sets in topological vector spaces (52A07)
+52-convex-and-discrete-geometry/13-topological-properties-of-convex-sets	52A07	52A20 46A55	convex sets of finite dimension (52A20); convex hulls of compact sets (46A55)
+52-convex-and-discrete-geometry/14-joins-and-separation-of-convex-sets	52A05	52A20	proper separation in spaces of finite dimension (52A20)
+52-convex-and-discrete-geometry/15-star-shaped-sets	52A30	52A35	the theorem of Krasnosel'skii, by the theorem of Helly (52A35)
+52-convex-and-discrete-geometry/16-support-functions	52A20		support functions, width, and mean width
 52-convex-and-discrete-geometry/06-polyhedra-and-polytopes	52B11	90C05	polyhedra in Euclidean spaces; the vertices of a polyhedron in linear programming (90C05)
 52-convex-and-discrete-geometry/09-characters-of-a-lattice-and-small-vectors	52C07	11H31 11J71	
 52-convex-and-discrete-geometry/10-optimal-metrics-for-integral-lattices	52C07	11H06 11J71	

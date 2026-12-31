@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21787 | 8202 | 0 | 29989 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21829 | 8263 | 0 | 30092 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -5566,17 +5566,27 @@ group.
 | `ContractingWith.fixedPoint_unique'` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Contracting.lean`, line 259 | `prop:contraction-inequalities` | Mathlib |  |
 | `ContractingWith.isFixedPt_fixedPoint_iterate` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Contracting.lean`, line 318 | `cor:contracting-iterate` | Mathlib |  |
 | `ContractingWith.tendsto_iterate_fixedPoint` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Contracting.lean`, line 302 | `thm:banach-fixed-point` | Mathlib |  |
-| `Convex` | Mathlib | def | `Mathlib/Analysis/Convex/Basic.lean`, line 53 | `def:convex-set` | Mathlib |  |
+| `Convex` | Mathlib | def | `Mathlib/Analysis/Convex/Basic.lean`, line 53 | `def:convex-set`, `thm:convexity-of-the-kernel` | Mathlib |  |
 | `Convex.add` | Mathlib | theorem | `Mathlib/Analysis/Convex/Basic.lean`, line 193 | `prop:sum-convex` | Mathlib |  |
 | `Convex.addHaar_frontier` | Mathlib | theorem | `Mathlib/Analysis/Convex/Measure.lean`, line 38 | `prop:boundaries-of-convex-sets` | Mathlib |  |
+| `Convex.closure` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 217 | `prop:interior-and-closure-of-convex-sets` | Mathlib |  |
+| `Convex.closure_interior_eq_closure_of_nonempty_interior` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 280 | `prop:interior-and-closure-of-convex-sets` | Mathlib |  |
+| `Convex.closure_subset_image_homothety_interior_of_one_lt` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 391 | `prop:dilations-about-an-interior-point` | Mathlib |  |
+| `Convex.closure_subset_interior_image_homothety_of_one_lt` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 407 | `prop:dilations-about-an-interior-point` | Mathlib |  |
+| `Convex.combo_interior_closure_mem_interior` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 121 | `thm:segments-into-the-interior` | Mathlib |  |
 | `Convex.condExp_mem` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean`, line 84 | `thm:conditional-jensen` | Mathlib |  |
 | `Convex.contractibleSpace` | Mathlib | theorem | `Mathlib/Analysis/Convex/Contractible.lean`, line 37 | `thm:star-convex-contractible` | Mathlib |  |
+| `Convex.convexHull_union` | Mathlib | theorem | `Mathlib/Analysis/Convex/Join.lean`, line 168 | `thm:convex-hull-of-a-union` | Mathlib |  |
+| `Convex.convexJoin` | Mathlib | theorem | `Mathlib/Analysis/Convex/Join.lean`, line 156 | `prop:properties-of-the-convex-join` | Mathlib |  |
 | `Convex.exists_forall_hasDerivWithinAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 397 | `cor:homotopy-form-of-cauchy-theorem` | Mathlib |  |
 | `Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 380 | `thm:poincare-lemma-for-one-forms` | Mathlib |  |
 | `Convex.exists_forall_hasFDerivWithinAt_of_fderivWithin_symmetric` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 370 | `thm:poincare-lemma-for-one-forms` | Mathlib |  |
 | `Convex.hasFDerivWithinAt_curveIntegral_segment_of_hasFDerivWithinAt_symmetric` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 344 | `thm:poincare-lemma-for-one-forms` | Mathlib |  |
 | `Convex.helly_theorem` | Mathlib | theorem | `Mathlib/Analysis/Convex/Radon.lean`, line 145 | `thm:helly-finite` | Mathlib |  |
 | `Convex.helly_theorem_compact` | Mathlib | theorem | `Mathlib/Analysis/Convex/Radon.lean`, line 220 | `thm:helly-compact` | Mathlib |  |
+| `Convex.interior` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 211 | `prop:interior-and-closure-of-convex-sets` | Mathlib |  |
+| `Convex.interior_closure_eq_interior_of_nonempty_interior` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 286 | `prop:interior-and-closure-of-convex-sets` | Mathlib |  |
+| `Convex.isPathConnected` | Mathlib | theorem | `Mathlib/Analysis/Convex/PathConnected.lean`, line 87 | `prop:convex-sets-locally-path-connected` | Mathlib |  |
 | `Convex.lipschitzOnWith_of_nnNorm_deriv_le` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 759 | `ex:lipschitz-maps` | Mathlib |  |
 | `Convex.lipschitzOnWith_of_nnNorm_fderiv_le` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 518 | `cor:zero-derivative` | Mathlib |  |
 | `Convex.norm_image_sub_le_of_norm_hasFDerivWithin_le'` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 543 | `thm:mean-value-inequality-normed` | Mathlib |  |
@@ -8727,6 +8737,7 @@ group.
 | `IsClopen.union` | Mathlib | theorem | `Mathlib/Topology/Clopen.lean`, line 43 | `prop:open-closed-sets` | Mathlib |  |
 | `IsClosed` | Mathlib | class | `Mathlib/Topology/Defs/Basic.lean`, line 105 | `def:topological-space` | Mathlib |  |
 | `IsClosed.completeSpace_coe` | Mathlib | instance | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 323 | `ex:hilbert-spaces` | Mathlib |  |
+| `IsClosed.convexHull_subset_affineSpan_isVisible` | Mathlib | lemma | `Mathlib/Analysis/Convex/Visible.lean`, line 184 | `thm:number-of-visible-points` | Mathlib |  |
 | `IsClosed.exists_closed_singleton` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 170 | `prop:minimal-closed-sets` | Mathlib |  |
 | `IsClosed.exists_infDist_eq_dist` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffDistance.lean`, line 621 | `prop:minimum-proper-space`, `thm:best-approximation-existence` | Mathlib |  |
 | `IsClosed.exists_minimal_nonempty_closed_subset` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 1218 | `prop:minimal-closed-sets` | Mathlib |  |
@@ -9366,6 +9377,7 @@ group.
 | `IsOpen.baireMeasurableSet` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 103 | `prop:baire-property` | Mathlib |  |
 | `IsOpen.baireSpace` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 127 | `prop:baire-subspaces` | Mathlib |  |
 | `IsOpen.continuousOn_iff` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 349 | `prop:relative-continuity` | Mathlib |  |
+| `IsOpen.convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 228 | `prop:open-and-closed-convex-hulls` | Mathlib |  |
 | `IsOpen.dense_of_preimage_smul_invariant` | Mathlib | theorem | `Mathlib/Dynamics/Transitive.lean`, line 96 | `prop:topologically-transitive` | Mathlib |  |
 | `IsOpen.exists_smul_mem` | Mathlib | theorem | `Mathlib/Dynamics/Minimal.lean`, line 63 | `prop:minimal-action` | Mathlib |  |
 | `IsOpen.iUnion_preimage_smul` | Mathlib | theorem | `Mathlib/Dynamics/Minimal.lean`, line 68 | `prop:minimal-action` | Mathlib |  |
@@ -9753,6 +9765,9 @@ group.
 | `IsUpperSet` | Mathlib | def | `Mathlib/Order/Defs/Unbundled.lean`, line 274 | `def:closed-order`, `def:dense-set-conditions`, `def:set-family` | Mathlib |  |
 | `IsUpperSet.card_inter_le_finset` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean`, line 98 | `thm:kleitman-correlation` | Mathlib |  |
 | `IsUpperSet.le_card_inter_finset` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean`, line 115 | `thm:kleitman-correlation` | Mathlib |  |
+| `IsVisible` | Mathlib | def | `Mathlib/Analysis/Convex/Visible.lean`, line 50 | `def:visibility-past-a-set` | Mathlib |  |
+| `IsVisible.mem_convexHull_isVisible` | Mathlib | lemma | `Mathlib/Analysis/Convex/Visible.lean`, line 150 | `thm:visible-points-of-a-convex-hull` | Mathlib |  |
+| `IsVisible.of_convexHull_of_pos` | Mathlib | lemma | `Mathlib/Analysis/Convex/Visible.lean`, line 79 | `thm:visible-points-of-a-convex-hull` | Mathlib |  |
 | `IsWellOrder` | Mathlib | class | `Mathlib/Order/RelClasses.lean`, line 272 | `def:well-order` | Mathlib |  |
 | `IsZLattice` | Mathlib | class | `Mathlib/Algebra/Module/ZLattice/Basic.lean`, line 434 | `def:canonical-embedding` | Mathlib |  |
 | `Isometry` | Mathlib | def | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 39 | `def:isometric-map` | Mathlib |  |
@@ -16641,8 +16656,10 @@ group.
 | `Set.Finite.isBounded` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 266 | `prop:cobounded-filter` | Mathlib |  |
 | `Set.Finite.isClosed` | Mathlib | lemma | `Mathlib/Topology/Separation/Basic.lean`, line 411 | `prop:t1-spaces` | Mathlib |  |
 | `Set.Finite.isClosed_biUnion` | Mathlib | theorem | `Mathlib/Topology/Basic.lean`, line 185 | `prop:open-closed-sets` | Mathlib |  |
+| `Set.Finite.isClosed_convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 375 | `prop:compact-hulls-of-finite-unions` | Mathlib |  |
 | `Set.Finite.isCompact` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 506 | `prop:compact-sets` | Mathlib |  |
 | `Set.Finite.isCompact_biUnion` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 479 | `prop:compact-sets` | Mathlib |  |
+| `Set.Finite.isCompact_convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 368 | `prop:compact-hulls-of-finite-unions` | Mathlib |  |
 | `Set.Finite.isCountablyCompact_biUnion` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 391 | `prop:countably-compact-sets` | Mathlib |  |
 | `Set.Finite.isGδ` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 56 | `prop:gdelta-t1` | Mathlib |  |
 | `Set.Finite.isGδ_compl` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 41 | `prop:gdelta-t1` | Mathlib |  |
@@ -17161,7 +17178,13 @@ group.
 | `StarAlgEquiv.eq_linearIsometryEquivConjStarAlgEquiv` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/ContinuousAlgEquiv.lean`, line 159 | `cor:automorphisms-compacts` | Mathlib |  |
 | `StarAlgEquiv.norm_map` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 315 | `cor:unique-norm` | Mathlib |  |
 | `StarAlgHom.map_cfc` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unique.lean`, line 492 | `prop:functional-calculus-homomorphisms` | Mathlib |  |
+| `StarConvex` | Mathlib | def | `Mathlib/Analysis/Convex/Star.lean`, line 69 | `def:star-shaped-set` | Mathlib |  |
+| `StarConvex.add` | Mathlib | theorem | `Mathlib/Analysis/Convex/Star.lean`, line 212 | `prop:operations-on-star-shaped-sets` | Mathlib |  |
+| `StarConvex.affine_image` | Mathlib | theorem | `Mathlib/Analysis/Convex/Star.lean`, line 341 | `prop:operations-on-star-shaped-sets` | Mathlib |  |
+| `StarConvex.affine_preimage` | Mathlib | theorem | `Mathlib/Analysis/Convex/Star.lean`, line 334 | `prop:operations-on-star-shaped-sets` | Mathlib |  |
 | `StarConvex.contractibleSpace` | Mathlib | theorem | `Mathlib/Analysis/Convex/Contractible.lean`, line 27 | `thm:star-convex-contractible` | Mathlib |  |
+| `StarConvex.prod` | Mathlib | theorem | `Mathlib/Analysis/Convex/Star.lean`, line 138 | `prop:operations-on-star-shaped-sets` | Mathlib |  |
+| `StarConvex.smul` | Mathlib | theorem | `Mathlib/Analysis/Convex/Star.lean`, line 268 | `prop:operations-on-star-shaped-sets` | Mathlib |  |
 | `StarModule` | Mathlib | class | `Mathlib/Algebra/Star/Basic.lean`, line 421 | `def:banach-algebra` | Mathlib |  |
 | `StarOrderedRing.nonneg_iff_spectrum_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 942 | `prop:positive-spectrum` | Mathlib |  |
 | `StarRing` | Mathlib | class | `Mathlib/Algebra/Star/Basic.lean`, line 293 | `def:banach-algebra` | Mathlib |  |
@@ -19680,7 +19703,8 @@ group.
 | `closedAbsConvexHull` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 156 | `def:balanced-hull` | Mathlib |  |
 | `closedAbsConvexHull_eq_closure_absConvexHull` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 197 | `prop:balanced-hulls` | Mathlib |  |
 | `closedBall_pi'` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Pi.lean`, line 149 | `prop:finite-product-metric` | Mathlib |  |
-| `closedConvexHull_eq_closure_convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 351 | `cor:closed-convex-hull-compact` | Mathlib |  |
+| `closedConvexHull_closure_eq_closedConvexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 337 | `prop:open-and-closed-convex-hulls` | Mathlib |  |
+| `closedConvexHull_eq_closure_convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 351 | `cor:closed-convex-hull-compact`, `prop:open-and-closed-convex-hulls` | Mathlib |  |
 | `closedPoints` | Mathlib | def | `Mathlib/Topology/JacobsonSpace.lean`, line 36 | `def:jacobson-space` | Mathlib |  |
 | `closed_nhdsSet_basis` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 540 | `prop:normal-criteria` | Mathlib |  |
 | `closure` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 127 | `def:interior-closure` | Mathlib |  |
@@ -19901,8 +19925,15 @@ group.
 | `convexHull` | Mathlib | def | `Mathlib/Analysis/Convex/Hull.lean`, line 48 | `def:convex-hull` | Mathlib |  |
 | `convexHull_add` | Mathlib | theorem | `Mathlib/Analysis/Convex/Combination.lean`, line 476 | `prop:operations-on-polyhedra` | Mathlib |  |
 | `convexHull_eq_union` | Mathlib | theorem | `Mathlib/Analysis/Convex/Caratheodory.lean`, line 109 | `thm:caratheodory` | Mathlib |  |
+| `convexHull_insert` | Mathlib | theorem | `Mathlib/Analysis/Convex/Join.lean`, line 179 | `thm:convex-hull-of-a-union` | Mathlib |  |
 | `convexHull_min` | Mathlib | theorem | `Mathlib/Analysis/Convex/Hull.lean`, line 66 | `def:convex-hull` | Mathlib |  |
+| `convexHull_union` | Mathlib | theorem | `Mathlib/Analysis/Convex/Join.lean`, line 174 | `thm:convex-hull-of-a-union` | Mathlib |  |
 | `convexHull_union_neg_eq_absConvexHull` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 323 | `prop:balanced-hulls` | Mathlib |  |
+| `convexJoin` | Mathlib | def | `Mathlib/Analysis/Convex/Join.lean`, line 36 | `def:convex-join` | Mathlib |  |
+| `convexJoin_assoc` | Mathlib | theorem | `Mathlib/Analysis/Convex/Join.lean`, line 137 | `prop:properties-of-the-convex-join` | Mathlib |  |
+| `convexJoin_comm` | Mathlib | theorem | `Mathlib/Analysis/Convex/Join.lean`, line 44 | `prop:properties-of-the-convex-join` | Mathlib |  |
+| `convexJoin_empty_right` | Mathlib | theorem | `Mathlib/Analysis/Convex/Join.lean`, line 60 | `prop:properties-of-the-convex-join` | Mathlib |  |
+| `convexJoin_subset_convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/Join.lean`, line 111 | `prop:properties-of-the-convex-join` | Mathlib |  |
 | `convexOn_iff_slope_mono_adjacent` | Mathlib | theorem | `Mathlib/Analysis/Convex/Slope.lean`, line 136 | `prop:convex-slopes` | Mathlib |  |
 | `convexOn_of_deriv2_nonneg` | Mathlib | theorem | `Mathlib/Analysis/Convex/Deriv.lean`, line 215 | `thm:convex-derivative` | Mathlib |  |
 | `convexOn_univ_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Convex.lean`, line 55 | `ex:convex-functions` | Mathlib |  |
@@ -20101,6 +20132,7 @@ group.
 | `exists_continuous_one_zero_of_isCompact_of_isGδ` | Mathlib | theorem | `Mathlib/Topology/UrysohnsLemma.lean`, line 434 | `thm:urysohn-locally-compact` | Mathlib |  |
 | `exists_continuous_sum_one_of_isOpen_isCompact` | Mathlib | theorem | `Mathlib/Topology/PartitionOfUnity.lean`, line 650 | `thm:partition-of-unity-locally-compact` | Mathlib |  |
 | `exists_continuous_zero_one_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/UrysohnsLemma.lean`, line 323 | `thm:urysohn-lemma` | Mathlib |  |
+| `exists_convex_convex_compl_subset` | Mathlib | theorem | `Mathlib/Analysis/Convex/StoneSeparation.lean`, line 84 | `thm:stone-separation-of-convex-sets` | Mathlib |  |
 | `exists_countable_lowerSemicontinuous_isLUB` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Lindelof.lean`, line 95 | `thm:semicontinuous-countable-subfamily` | Mathlib |  |
 | `exists_countable_union_perfect_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 224 | `thm:cantor-bendixson`, `thm:cantor-bendixson-second-countable` | Mathlib |  |
 | `exists_countable_upperSemicontinuous_isGLB` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Lindelof.lean`, line 58 | `thm:semicontinuous-countable-subfamily` | Mathlib |  |
@@ -20125,6 +20157,8 @@ group.
 | `exists_hasDerivWithinAt_eq_of_gt_of_lt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Darboux.lean`, line 30 | `thm:darboux` | Mathlib |  |
 | `exists_hasDerivWithinAt_eq_of_lt_of_gt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Darboux.lean`, line 66 | `thm:darboux` | Mathlib |  |
 | `exists_hilbertBasis` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/l2Space.lean`, line 640 | `thm:orthonormal-basis-existence` | Mathlib |  |
+| `exists_homeomorph_image_eq` | Mathlib | theorem | `Mathlib/Analysis/Convex/GaugeRescale.lean`, line 162 | `thm:homeomorphisms-of-bounded-convex-sets` | Mathlib |  |
+| `exists_homeomorph_image_interior_closure_frontier_eq_unitBall` | Mathlib | theorem | `Mathlib/Analysis/Convex/GaugeRescale.lean`, line 193 | `cor:compact-convex-sets-are-balls` | Mathlib |  |
 | `exists_iUnion_eq_closed_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 254 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_iUnion_eq_closure_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 245 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_idempotent_in_compact_subsemigroup` | Mathlib | theorem | `Mathlib/Topology/Algebra/Semigroup.lean`, line 81 | `cor:compact-subsemigroup-idempotent`, `cor:idempotent-ultrafilter` | Mathlib |  |
@@ -20319,7 +20353,8 @@ group.
 | `geom_series_eq_inverse` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 478 | `prop:neumann-series` | Mathlib |  |
 | `geom_series_mul_neg` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 451 | `thm:powers-tending-to-zero` | Mathlib |  |
 | `geometric_hahn_banach_closed_compact` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 218 | `thm:separation` | Mathlib |  |
-| `geometric_hahn_banach_compact_closed` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 198 | `thm:locally-convex-separation` | Mathlib |  |
+| `geometric_hahn_banach_compact_closed` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 198 | `prop:strict-separation-of-convex-sets`, `thm:locally-convex-separation` | Mathlib |  |
+| `geometric_hahn_banach_of_nonempty_interior` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 155 | `prop:separation-from-a-set-with-interior-points` | Mathlib |  |
 | `geometric_hahn_banach_open` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 95 | `thm:locally-convex-separation`, `thm:separation` | Mathlib |  |
 | `gradient` | Mathlib | def | `Mathlib/Analysis/Calculus/Gradient/Basic.lean`, line 83 | `def:gradient-on-a-hilbert-space` | Mathlib |  |
 | `gronwallBound` | Mathlib | def | `Mathlib/Analysis/ODE/Gronwall.lean`, line 43 | `def:gronwall-bound` | Mathlib |  |
@@ -20939,6 +20974,7 @@ group.
 | `le_algebraicClosure_iff` | Mathlib | theorem | `Mathlib/FieldTheory/AlgebraicClosure.lean`, line 136 | `prop:relative-algebraic-closure` | Mathlib |  |
 | `le_compl_compl` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 666 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `le_compl_iff_disjoint_right` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 572 | `prop:heyting-adjunction` | Mathlib |  |
+| `le_gauge_of_subset_closedBall` | Mathlib | theorem | `Mathlib/Analysis/Convex/Gauge.lean`, line 637 | `lem:minkowski-functionals-of-bounded-sets` | Mathlib |  |
 | `le_gronwallBound_of_liminf_deriv_right_le` | Mathlib | theorem | `Mathlib/Analysis/ODE/Gronwall.lean`, line 112 | `lem:gronwall-scalar` | Mathlib |  |
 | `le_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 206 | `prop:implication-rules` | Mathlib |  |
 | `le_himp_iff` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 193 | `def:heyting-algebra`, `prop:heyting-adjunction` | Mathlib |  |
@@ -21205,6 +21241,7 @@ group.
 | `mulRothNumber_union_le` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 302 | `prop:roth-number` | Mathlib |  |
 | `mulTSupport` | Mathlib | def | `Mathlib/Topology/Algebra/Support.lean`, line 49 | `def:function-support` | Mathlib |  |
 | `mul_eq_mul_prime_prod` | Mathlib | theorem | `Mathlib/RingTheory/Prime.lean`, line 36 | `prop:irreducible-and-prime-elements` | Mathlib |  |
+| `mul_gauge_le_norm` | Mathlib | theorem | `Mathlib/Analysis/Convex/Gauge.lean`, line 605 | `lem:minkowski-functionals-of-bounded-sets` | Mathlib |  |
 | `mul_inf` | Mathlib | lemma | `Mathlib/Algebra/Order/Group/Lattice.lean`, line 59 | `lem:l-group-distributive` | Mathlib |  |
 | `mul_kstar_le_self` | Mathlib | theorem | `Mathlib/Algebra/Order/Kleene.lean`, line 181 | `prop:language-operations` | Mathlib |  |
 | `mul_lt_mul_of_lt_of_lt` | Mathlib | theorem | `Mathlib/Algebra/Order/Monoid/Unbundled/Basic.lean`, line 148 | `prop:bi-order-properties` | Mathlib |  |
@@ -21294,6 +21331,7 @@ group.
 | `not_acc_iff_exists_descending_chain` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 34 | `prop:accessible-points` | Mathlib |  |
 | `not_differentiableAt_abs_zero` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/Abs.lean`, line 188 | `ex:derivatives` | Mathlib |  |
 | `not_differentiableWithinAt_of_local_left_inverse_hasDerivWithinAt_zero` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/Inverse.lean`, line 166 | `thm:derivative-inverse-function` | Mathlib |  |
+| `not_disjoint_segment_convexHull_triple` | Mathlib | theorem | `Mathlib/Analysis/Convex/StoneSeparation.lean`, line 37 | `lem:segments-between-opposite-edges` | Mathlib |  |
 | `not_injective_of_ordinal` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/Family.lean`, line 213 | `thm:burali-forti` | Mathlib |  |
 | `not_isMeagre_of_isGδ_of_dense` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 292 | `prop:baire-comeagre` | Mathlib |  |
 | `not_isMeagre_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 200 | `prop:baire-space-equivalences` | Mathlib |  |
@@ -21445,6 +21483,7 @@ group.
 | `rank_dual_eq_card_dual_of_aleph0_le_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean`, line 111 | `thm:erdos-kaplansky` | Mathlib |  |
 | `rank_finsupp_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 184 | `ex:vector-space-examples` | Mathlib |  |
 | `rank_fun_infinite` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean`, line 85 | `thm:erdos-kaplansky` | Mathlib |  |
+| `rank_le_card_isVisible` | Mathlib | lemma | `Mathlib/Analysis/Convex/Visible.lean`, line 197 | `thm:number-of-visible-points` | Mathlib |  |
 | `rank_le_iff_exists_linearMap` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 192 | `prop:rank-of-free-modules` | Mathlib |  |
 | `rank_matrix''` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 235 | `prop:rank-of-free-modules` | Mathlib |  |
 | `rank_mul_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 65 | `prop:rank-of-free-modules` | Mathlib |  |
@@ -21636,6 +21675,8 @@ group.
 | `stableUnderSpecialization_iff_exists_sUnion_eq` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 333 | `prop:stable-under-specialisation` | Mathlib |  |
 | `stableUnderSpecialization_sInter` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 294 | `prop:stable-under-specialisation` | Mathlib |  |
 | `stableUnderSpecialization_sUnion` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 290 | `prop:stable-under-specialisation` | Mathlib |  |
+| `starConvex_iInter` | Mathlib | theorem | `Mathlib/Analysis/Convex/Star.lean`, line 108 | `prop:operations-on-star-shaped-sets` | Mathlib |  |
+| `starConvex_iUnion` | Mathlib | theorem | `Mathlib/Analysis/Convex/Star.lean`, line 122 | `prop:operations-on-star-shaped-sets` | Mathlib |  |
 | `star_left_conjugate_le_conjugate` | Mathlib | theorem | `Mathlib/Algebra/Order/Star/Basic.lean`, line 264 | `cor:order-conjugation` | Mathlib |  |
 | `stdOrthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1060 | `prop:cartesian-coordinates`, `prop:finite-orthonormal-bases` | Mathlib |  |
 | `stereoInvFun` | Mathlib | def | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 176 | `thm:one-point-sphere` | Mathlib |  |
@@ -21664,6 +21705,7 @@ group.
 | `sub_smul_dslope` | Mathlib | theorem | `Mathlib/Analysis/Calculus/DSlope.lean`, line 73 | `prop:differentiable-continuous` | Mathlib |  |
 | `subset_closure` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 196 | `prop:closure` | Mathlib |  |
 | `subset_convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/Hull.lean`, line 52 | `def:convex-hull` | Mathlib |  |
+| `subset_convexJoin_left` | Mathlib | theorem | `Mathlib/Analysis/Convex/Join.lean`, line 99 | `prop:properties-of-the-convex-join` | Mathlib |  |
 | `subset_interior_iff_mem_nhdsSet` | Mathlib | theorem | `Mathlib/Topology/NhdsSet.lean`, line 54 | `prop:interior` | Mathlib |  |
 | `subset_nhdsKer` | Mathlib | lemma | `Mathlib/Topology/NhdsKer.lean`, line 44 | `prop:neighbourhood-kernel` | Mathlib |  |
 | `subset_seqClosure` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 79 | `prop:sequential-closure` | Mathlib |  |
@@ -22676,8 +22718,14 @@ group.
 | `ContinuousOn.torusIntegral_prod_sub_inv_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean`, line 168 | `thm:cauchy-formula-polydisc` | Tau Ceti |  |
 | `Convex.concaveOn_volume_real_hyperplaneSection_rpow` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Section.lean`, line 253 | `cor:sections-of-convex-sets` | Tau Ceti |  |
 | `Convex.concaveOn_volume_real_preimage_prodMk_rpow` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Section.lean`, line 94 | `cor:sections-of-convex-sets` | Tau Ceti |  |
+| `Convex.exists_forall_inner_le_and_exists_inner_lt_of_notMem_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Separation.lean`, line 166 | `thm:proper-support` | Tau Ceti |  |
 | `Convex.exists_lipschitzWith_one_forall_inner_le_zero` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 102 | `thm:closed-convex-projection` | Tau Ceti |  |
+| `Convex.exists_strongDual_forall_le_and_exists_lt_of_notMem_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Separation.lean`, line 213 | `thm:proper-support` | Tau Ceti |  |
+| `Convex.exists_strongDual_ne_zero_forall_le_of_notMem_interior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Separation.lean`, line 236 | `cor:supporting-hyperplanes` | Tau Ceti |  |
+| `Convex.frontier_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Topology.lean`, line 92 | `prop:interior-and-closure-of-convex-sets` | Tau Ceti |  |
+| `Convex.interior_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Topology.lean`, line 81 | `prop:interior-and-closure-of-convex-sets` | Tau Ceti |  |
 | `Convex.isClosed_iff_forall_isClosed_inter_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean`, line 251 | `thm:krein-smulian` | Tau Ceti |  |
+| `Convex.locallyPathConnectedSpace'` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/PathConnected.lean`, line 40 | `prop:convex-sets-locally-path-connected` | Tau Ceti |  |
 | `Convex.recessionCone_eq_asymptoticCone` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Recession/Basic.lean`, line 192 | `prop:recession-cone-of-a-polyhedron` | Tau Ceti |  |
 | `Convex.toPointwiseConvergenceCLM_mem_closure_image_iff` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 208 | `cor:wot-sot-convex`, `prop:wot-sot-functionals` | Tau Ceti |  |
 | `Convex.volume_real_smul_add_smul_rpow_eq_iff` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Homothety.lean`, line 230 | `ex:brunn-minkowski` | Tau Ceti |  |
@@ -22895,6 +22943,7 @@ group.
 | `Filter.Tendsto.isBounded_range_of_toWeakSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/WeakSpace/Bounded.lean`, line 87 | `prop:weak-convergence` | Tau Ceti |  |
 | `Finset.centroid_vsub_eq_smul_sum_vsub` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Centroid.lean`, line 33 | `prop:properties-of-centroids` | Tau Ceti |  |
 | `Finset.exists_two_colouring_of_card_nbhd_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/Hypergraph/TwoColouring.lean`, line 60 | `cor:hypergraph-colouring-bounded-degree` | Tau Ceti |  |
+| `Finset.isCompact_convexHull_biUnion` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Topology.lean`, line 261 | `prop:compact-hulls-of-finite-unions` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero` | Tau Ceti | inductive | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 147 | `def:delta-zero-formula` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_embedding` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 278 | `prop:delta-zero-absolute` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_val_comp` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/ZFSet.lean`, line 224 | `prop:delta-zero-absolute` | Tau Ceti |  |
@@ -23175,10 +23224,13 @@ group.
 | `IsCoercive.isMDissipative_formGenerator` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Generation/Form.lean`, line 246 | `thm:coercive-form-semigroup` | Tau Ceti |  |
 | `IsCoercive.mem_graph_formGenerator_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Generation/Form.lean`, line 174 | `thm:coercive-form-semigroup` | Tau Ceti |  |
 | `IsCoercive.mem_range_iff_summable_mul_inner_sq` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/EigenExpansion.lean`, line 135 | `thm:dirichlet-eigenfunction-basis` | Tau Ceti |  |
+| `IsCompact.convexHull` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Caratheodory.lean`, line 44 | `thm:hulls-of-compact-sets-in-finite-dimension` | Tau Ceti |  |
 | `IsCompact.convexHull_extremePoints` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MinkowskiCaratheodory.lean`, line 85 | `cor:polytope-convex-hull-of-vertices` | Tau Ceti |  |
 | `IsCompact.exists_lineMap_mem_intrinsicFrontier` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 89 | `prop:relative-boundary-of-a-compact-convex-set` | Tau Ceti |  |
 | `IsCompact.exists_mapClusterPt_of_comp` | Tau Ceti | theorem | `TauCeti/Topology/MapClusterPt.lean`, line 52 | `thm:continuous-images-of-limit-sets` | Tau Ceti |  |
 | `IsCompact.harnack_inequality` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Harnack/Basic.lean`, line 110 | `thm:harnack-inequality` | Tau Ceti |  |
+| `IsCompact.isGreatest_realSupportFunction` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 378 | `prop:properties-of-support-functions` | Tau Ceti |  |
+| `IsCompact.isGreatest_widthFunction_sphere` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 188 | `thm:greatest-width-is-the-diameter` | Tau Ceti |  |
 | `IsCompact.measurable_hausdorffMeasure_inter_preimage` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Hausdorff.lean`, line 377 | `lem:eilenberg-inequality` | Tau Ceti |  |
 | `IsCompactOperator.existsUnique_forall_apply_eq_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean`, line 176 | `thm:form-fredholm-alternative` | Tau Ceti |  |
 | `IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean`, line 146 | `lem:compact-inclusion-inequality` | Tau Ceti |  |
@@ -23354,6 +23406,7 @@ group.
 | `LinearIndependent.exists_smul_eq` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/DoubleCentralizer.lean`, line 194 | `thm:primitive-structure`, `thm:two-transitive` | Tau Ceti |  |
 | `LinearIsometry.toMatrix_conjTranspose_mul_self` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearIsometry/Matrix.lean`, line 32 | `prop:matrices-of-isometries` | Tau Ceti |  |
 | `LinearIsometryEquiv.lpCongrLeft` | Tau Ceti | def | `TauCeti/Analysis/Normed/Lp/Reindex.lean`, line 540 | `prop:lp-sum-rearrangement` | Tau Ceti |  |
+| `LinearIsometryEquiv.map_uniformSphereMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Uniform/Sphere/Basic.lean`, line 184 | `prop:invariant-probability-measure-on-the-sphere` | Tau Ceti |  |
 | `LinearMap.BilinForm.IsAlt.baseChange` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/BaseChange.lean`, line 251 | `prop:rules-for-tensor-products-of-forms` | Tau Ceti |  |
 | `LinearMap.BilinForm.IsAlt.card_symplecticFamily` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis/Card.lean`, line 273 | `thm:orders-of-symplectic-groups` | Tau Ceti |  |
 | `LinearMap.BilinForm.IsAlt.even_finrank` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean`, line 365 | `thm:alternating-bilinear-forms` | Tau Ceti |  |
@@ -24713,14 +24766,33 @@ group.
 | `Set.IsLipschitzDomain.setIntegral_trace_fderiv_eq_setIntegral_inner_outerNormal` | Tau Ceti | theorem | `TauCeti/Analysis/BoundedVariation/LipschitzDomain/OuterNormal.lean`, line 309 | `cor:surface-measure-is-hausdorff-measure`, `prop:surface-measure`, `thm:divergence-theorem`, `thm:green-theorem-in-the-plane` | Tau Ceti |  |
 | `Set.MapsTo.forwardOrbit_subset_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 87 | `prop:flow-orbits` | Tau Ceti |  |
 | `Set.Subsingleton.isDeltaSystem` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 108 | `prop:delta-system-basic` | Tau Ceti |  |
+| `Set.abs_realSupportFunction_sub_le_of_subset_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 420 | `prop:properties-of-support-functions` | Tau Ceti |  |
+| `Set.convex_setOf_starConvex` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Star.lean`, line 142 | `thm:convexity-of-the-kernel` | Tau Ceti |  |
 | `Set.hasC2HolderBoundary_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Holder/C2HolderBoundary/Basic.lean`, line 52 | `def:boundary-class-ck-alpha` | Tau Ceti |  |
 | `Set.isCentered_empty` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 127 | `prop:linked-centred` | Tau Ceti |  |
 | `Set.isCentered_of_forall_le` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 148 | `prop:linked-centred` | Tau Ceti |  |
 | `Set.isCentered_singleton` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 152 | `prop:linked-centred` | Tau Ceti |  |
 | `Set.isCentered_upperClosure` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 198 | `prop:linked-centred` | Tau Ceti |  |
 | `Set.isLinked_upperClosure` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 194 | `prop:linked-centred` | Tau Ceti |  |
+| `Set.meanWidth` | Tau Ceti | def | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 62 | `def:mean-width` | Tau Ceti |  |
+| `Set.meanWidth_add` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 114 | `thm:properties-of-the-mean-width` | Tau Ceti |  |
+| `Set.meanWidth_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 165 | `thm:properties-of-the-mean-width` | Tau Ceti |  |
+| `Set.meanWidth_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 106 | `thm:properties-of-the-mean-width` | Tau Ceti |  |
+| `Set.meanWidth_convexHull` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 102 | `thm:properties-of-the-mean-width` | Tau Ceti |  |
+| `Set.meanWidth_eq_two_mul_integral_realSupportFunction` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 81 | `thm:properties-of-the-mean-width` | Tau Ceti |  |
+| `Set.meanWidth_image_affineIsometryEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 146 | `thm:properties-of-the-mean-width` | Tau Ceti |  |
+| `Set.meanWidth_le_diam` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 156 | `thm:properties-of-the-mean-width` | Tau Ceti |  |
+| `Set.meanWidth_mono` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 126 | `thm:properties-of-the-mean-width` | Tau Ceti |  |
+| `Set.meanWidth_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 110 | `thm:properties-of-the-mean-width` | Tau Ceti |  |
+| `Set.meanWidth_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MeanWidth.lean`, line 121 | `thm:properties-of-the-mean-width` | Tau Ceti |  |
 | `Set.powersetCard.sign_fin` | Tau Ceti | theorem | `TauCeti/Order/Hom/PowersetCard.lean`, line 403 | `thm:pairing-of-complementary-exterior-powers` | Tau Ceti |  |
 | `Set.powersetCard.sign_mul_sign_compl` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/WedgePairing.lean`, line 228 | `thm:pairing-of-complementary-exterior-powers` | Tau Ceti |  |
+| `Set.realSupportFunction` | Tau Ceti | def | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 300 | `def:support-function` | Tau Ceti |  |
+| `Set.realSupportFunction_add_of_bddAbove` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 388 | `prop:operations-and-support-functions` | Tau Ceti |  |
+| `Set.realSupportFunction_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 463 | `ex:support-functions` | Tau Ceti |  |
+| `Set.realSupportFunction_image_linearIsometryEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 456 | `prop:operations-and-support-functions` | Tau Ceti |  |
+| `Set.realSupportFunction_neg` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 412 | `prop:operations-and-support-functions` | Tau Ceti |  |
+| `Set.realSupportFunction_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 404 | `prop:operations-and-support-functions` | Tau Ceti |  |
 | `Set.recessionCone` | Tau Ceti | def | `TauCeti/Analysis/Convex/Recession/Basic.lean`, line 58 | `prop:recession-cone-of-a-polyhedron` | Tau Ceti |  |
 | `Set.recessionCone_setOf_forall_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Recession/Basic.lean`, line 155 | `prop:recession-cone-of-a-polyhedron` | Tau Ceti |  |
 | `Set.smul_vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 232 | `prop:vaught-algebra` | Tau Ceti |  |
@@ -24731,6 +24803,17 @@ group.
 | `Set.vaughtTransform_iUnion_right` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 135 | `prop:vaught-algebra` | Tau Ceti |  |
 | `Set.vaughtTransform_subset` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 112 | `prop:vaught-algebra` | Tau Ceti |  |
 | `Set.vaughtTransform_univ_eq_self` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 255 | `prop:vaught-invariant` | Tau Ceti |  |
+| `Set.widthFunction` | Tau Ceti | def | `TauCeti/Analysis/Convex/Width.lean`, line 62 | `def:width-of-a-set` | Tau Ceti |  |
+| `Set.widthFunction_add` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 122 | `prop:properties-of-the-width` | Tau Ceti |  |
+| `Set.widthFunction_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 89 | `prop:properties-of-the-width` | Tau Ceti |  |
+| `Set.widthFunction_convexHull` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 83 | `prop:properties-of-the-width` | Tau Ceti |  |
+| `Set.widthFunction_eq_realSupportFunction_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 153 | `prop:properties-of-the-width` | Tau Ceti |  |
+| `Set.widthFunction_image_linearIsometryEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 147 | `prop:properties-of-the-width` | Tau Ceti |  |
+| `Set.widthFunction_mono` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 114 | `prop:properties-of-the-width` | Tau Ceti |  |
+| `Set.widthFunction_neg` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 70 | `prop:properties-of-the-width` | Tau Ceti |  |
+| `Set.widthFunction_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 103 | `prop:properties-of-the-width` | Tau Ceti |  |
+| `Set.widthFunction_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 130 | `prop:properties-of-the-width` | Tau Ceti |  |
+| `Set.widthFunction_vadd` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Width.lean`, line 135 | `prop:properties-of-the-width` | Tau Ceti |  |
 | `Setoid.BorelBireducible` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/BorelReducibility.lean`, line 287 | `def:borel-reduction` | Tau Ceti |  |
 | `Setoid.BorelReducible` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/BorelReducibility.lean`, line 213 | `def:borel-reduction` | Tau Ceti |  |
 | `Setoid.BorelReducible.lift_mk_quotient_le` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/BorelReducibility.lean`, line 259 | `cor:silver-dichotomy` | Tau Ceti |  |
@@ -24768,6 +24851,7 @@ group.
 | `StarConvex.extDeriv_poincareHomotopy` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DifferentialForm/Poincare.lean`, line 852 | `cor:potentials-star-shaped`, `thm:poincare-lemma-for-forms` | Tau Ceti |  |
 | `StarConvex.extDeriv_poincareHomotopy_add_poincareHomotopy_extDeriv` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DifferentialForm/Poincare.lean`, line 841 | `thm:poincare-lemma-for-forms` | Tau Ceti |  |
 | `StarConvex.poincareHomotopy_extDeriv_eq_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DifferentialForm/Poincare.lean`, line 894 | `thm:poincare-lemma-for-forms` | Tau Ceti |  |
+| `StarConvex.smul_mono` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Star.lean`, line 94 | `prop:operations-on-star-shaped-sets` | Tau Ceti |  |
 | `StarSubalgebra.closure_nonneg_unitBall_eq_nonneg_unitBall_double_centralizer` | Tau Ceti | theorem | `TauCeti/Analysis/VonNeumannAlgebra/Kaplansky.lean`, line 227 | `thm:kaplansky-density` | Tau Ceti |  |
 | `StarSubalgebra.closure_selfAdjoint_closedBall_eq_selfAdjoint_closedBall_double_centralizer` | Tau Ceti | theorem | `TauCeti/Analysis/VonNeumannAlgebra/Kaplansky.lean`, line 158 | `thm:kaplansky-density` | Tau Ceti |  |
 | `StarSubalgebra.closure_unitBall_eq_unitBall_double_centralizer` | Tau Ceti | theorem | `TauCeti/Analysis/VonNeumannAlgebra/Kaplansky.lean`, line 467 | `thm:kaplansky-density` | Tau Ceti |  |
@@ -27006,6 +27090,7 @@ group.
 | `TauCeti.Probability.isPoissonRandomMeasure_of_laplaceFunctional` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/LaplaceCharacterization.lean`, line 146 | `thm:integrals-with-respect-to-poisson-random-measures` | Tau Ceti |  |
 | `TauCeti.Probability.isPoissonRandomMeasure_renewalArrivalMeasure_of_expMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Renewal/Exponential/Poisson.lean`, line 54 | `thm:jumps-of-compound-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.isPoissonRandomMeasure_sum` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Superposition/Countable.lean`, line 40 | `thm:existence-of-poisson-random-measures`, `thm:superposition-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.isProbabilityMeasure_uniformSphereMeasure` | Tau Ceti | instance | `TauCeti/Probability/Distributions/Uniform/Sphere/Basic.lean`, line 111 | `prop:invariant-probability-measure-on-the-sphere` | Tau Ceti |  |
 | `TauCeti.Probability.le_renewalCountNat_iff` | Tau Ceti | lemma | `TauCeti/Probability/Renewal/Count.lean`, line 85 | `thm:poisson-process-from-waiting-times` | Tau Ceti |  |
 | `TauCeti.Probability.map_add_right_stdGaussian_eq_withDensity` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Gaussian/Density.lean`, line 388 | `lem:translation-of-a-gaussian-vector` | Tau Ceti |  |
 | `TauCeti.Probability.map_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 207 | `prop:signed-poisson-sums`, `prop:sums-of-compound-poisson-processes` | Tau Ceti |  |
@@ -27022,6 +27107,7 @@ group.
 | `TauCeti.Probability.propagator_self` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Propagator.lean`, line 106 | `def:transition-function` | Tau Ceti |  |
 | `TauCeti.Probability.ruinProb` | Tau Ceti | def | `TauCeti/Probability/Ruin/Basic.lean`, line 119 | `ex:ruin-probability` | Tau Ceti |  |
 | `TauCeti.Probability.ruinProb_le_exp` | Tau Ceti | theorem | `TauCeti/Probability/Ruin/Lundberg.lean`, line 108 | `ex:ruin-probability` | Tau Ceti |  |
+| `TauCeti.Probability.support_uniformSphereMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Uniform/Sphere/Basic.lean`, line 134 | `prop:invariant-probability-measure-on-the-sphere` | Tau Ceti |  |
 | `TauCeti.Probability.tendstoInDistribution_renewalCountNat_sub_div` | Tau Ceti | theorem | `TauCeti/Probability/Renewal/CentralLimitTheorem.lean`, line 369 | `thm:limit-theorems-for-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.withDensity_natCast_poissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Poisson/SizeBias.lean`, line 54 | `lem:poisson-insertion-identity` | Tau Ceti |  |
 | `TauCeti.Probability.wrappedCauchyPDFReal_apply` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/WrappedCauchy/Density.lean`, line 72 | `prop:poisson-kernel-fourier-series` | Tau Ceti |  |
@@ -27964,6 +28050,7 @@ group.
 | `TauCeti.ballPoissonKernel` | Tau Ceti | def | `TauCeti/Analysis/PDE/GreenFunction/Ball.lean`, line 477 | `def:poisson-kernel` | Tau Ceti |  |
 | `TauCeti.ballPoissonKernel_le_of_dist_le_half_of_le_dist` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/BoundaryConcentration.lean`, line 34 | `lem:poisson-kernel` | Tau Ceti |  |
 | `TauCeti.ballPoissonKernel_pos_on_sphere` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Ball.lean`, line 507 | `lem:poisson-kernel` | Tau Ceti |  |
+| `TauCeti.ball_add_smul_sub_subset_interior_of_forall_starConvex` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Convex.lean`, line 87 | `prop:closure-and-interior-of-star-shaped-sets` | Tau Ceti |  |
 | `TauCeti.banachMazurDist` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/BanachMazur.lean`, line 69 | `def:cb-banach-mazur`, `def:lattice-distance` | Tau Ceti |  |
 | `TauCeti.banachMazurDist_comm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/BanachMazur.lean`, line 119 | `prop:level-distances` | Tau Ceti |  |
 | `TauCeti.banachMazurDist_triangle` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/BanachMazur.lean`, line 126 | `prop:level-distances` | Tau Ceti |  |
@@ -28037,6 +28124,7 @@ group.
 | `TauCeti.circulant_eq_inv_dftMatrix_mul_diagonal_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 145 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.classifyingSpaceFundamentalGroupMulEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/ClassifyingSpace/EilenbergMacLane.lean`, line 67 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
 | `TauCeti.closedAddSubgroupPadicIntSubmoduleOrderIso` | Tau Ceti | def | `TauCeti/NumberTheory/Padics/Module.lean`, line 155 | `thm:topology-of-p-adic-numbers` | Tau Ceti |  |
+| `TauCeti.closedBallHomeomorphOfFinrankEq` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Ball/Homeomorph.lean`, line 307 | `cor:compact-convex-sets-are-balls` | Tau Ceti |  |
 | `TauCeti.closure_finite_support_eq_tendsto_cofinite` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Lp/VanishingAtInfinity.lean`, line 49 | `prop:lp-sum-finite-support`, `prop:product-normed-algebras` | Tau Ceti |  |
 | `TauCeti.closure_range_expUnit_eq_connectedComponentOfOne` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/Exponential/IdentityComponent.lean`, line 84 | `thm:unit-group-component` | Tau Ceti |  |
 | `TauCeti.coarsenMapOfValueGroup` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/Coarsen.lean`, line 71 | `thm:convex-subgroups-and-prime-ideals` | Tau Ceti |  |
@@ -28045,6 +28133,7 @@ group.
 | `TauCeti.coeFn_fourier_complexGenerator_phaseGroup` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/PhaseGroup.lean`, line 538 | `ex:multiplication-group` | Tau Ceti |  |
 | `TauCeti.coeFn_fourier_heatSemigroup` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/Fourier.lean`, line 96 | `ex:backward-heat-equation` | Tau Ceti |  |
 | `TauCeti.coeFn_integralOperatorL2` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Operator/Integral/L2.lean`, line 274 | `thm:hilbert-schmidt-integral-operators` | Tau Ceti |  |
+| `TauCeti.coe_convexClosedBallHomeomorph_mem_intrinsicFrontier_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 616 | `cor:compact-convex-sets-are-balls` | Tau Ceti |  |
 | `TauCeti.coe_hermiteHilbertBasis` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Hermite/Function/HilbertBasis.lean`, line 118 | `thm:hermite-polynomials` | Tau Ceti |  |
 | `TauCeti.coe_padicTwoSquareClassRep` | Tau Ceti | theorem | `TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean`, line 420 | `thm:squares-p-adic` | Tau Ceti |  |
 | `TauCeti.coe_soThreeEquiv` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 162 | `ex:cross-product` | Tau Ceti |  |
@@ -28106,6 +28195,7 @@ group.
 | `TauCeti.continuous_heatCauchyPotential` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/CauchyPotential.lean`, line 376 | `thm:heat-equation-continuous-data` | Tau Ceti |  |
 | `TauCeti.continuous_holomorphicCalculusOn` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean`, line 231 | `thm:holomorphic-functional-calculus` | Tau Ceti |  |
 | `TauCeti.continuous_modularCharacter` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ModularCharacter.lean`, line 122 | `thm:modular-function` | Tau Ceti |  |
+| `TauCeti.convexClosedBallHomeomorph` | Tau Ceti | def | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 543 | `cor:compact-convex-sets-are-balls` | Tau Ceti |  |
 | `TauCeti.convexOn_logPartition` | Tau Ceti | theorem | `TauCeti/Statistics/ExponentialFamily/Basic.lean`, line 247 | `ex:convex-functions-of-several-variables` | Tau Ceti |  |
 | `TauCeti.convexOn_of_hasFDerivAt_gradient` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Hessian.lean`, line 114 | `thm:second-order-criterion-for-convexity` | Tau Ceti |  |
 | `TauCeti.convex_epigraph_iInf_prod` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/EpigraphOperations.lean`, line 99 | `prop:operations-on-convex-functions` | Tau Ceti |  |
@@ -28227,7 +28317,7 @@ group.
 | `TauCeti.eq_riemannianVolume_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Volume.lean`, line 120 | `prop:riemannian-manifold-volume` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_forall_localHomologyRestriction_eq_zero` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean`, line 287 | `lem:homology-compact-subset-manifold` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_isBigO_sum_pow_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Asymptotics/TruncatedPowerSeries.lean`, line 189 | `thm:taylor-peano` | Tau Ceti |  |
-| `TauCeti.eq_zero_of_nonneg_of_mem_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 408 | `prop:extension-beyond-relative-interior-points` | Tau Ceti |  |
+| `TauCeti.eq_zero_of_nonneg_of_mem_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 408 | `prop:extension-beyond-relative-interior-points`, `thm:proper-support` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_sum_eval_mul_cexp_eq_zero_of_injOn` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Exp/ExponentialPolynomial.lean`, line 267 | `lem:exponential-polynomials-independent` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 450 | `cor:poisson-regularity` | Tau Ceti |  |
 | `TauCeti.equivalent_binary_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Binary.lean`, line 282 | `ex:quadratic-forms` | Tau Ceti |  |
@@ -28311,6 +28401,7 @@ group.
 | `TauCeti.exists_harmonicOnNhd_continuousOn_halfSpace_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean`, line 479 | `thm:poisson-half-space` | Tau Ceti |  |
 | `TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean`, line 135 | `prop:sobolev-weak-limits` | Tau Ceti |  |
 | `TauCeti.exists_holderWith_iteratedFDeriv_two_newtonianKernel_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Schauder.lean`, line 368 | `prop:newtonian-potential-holder` | Tau Ceti |  |
+| `TauCeti.exists_homeomorph_image_eq_of_mem_interior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Gauge/Rescale.lean`, line 64 | `thm:homeomorphisms-of-bounded-convex-sets` | Tau Ceti |  |
 | `TauCeti.exists_homogeneous_coordinate_certificate` | Tau Ceti | theorem | `TauCeti/RingTheory/MvPolynomial/Homogeneous/ProjectiveNullstellensatz.lean`, line 37 | `thm:homogeneous-nullstellensatz` | Tau Ceti |  |
 | `TauCeti.exists_indecomposable_decomposition` | Tau Ceti | theorem | `TauCeti/RingTheory/KrullSchmidt/Existence.lean`, line 225 | `thm:krull-schmidt` | Tau Ceti |  |
 | `TauCeti.exists_injective_nondegenerate_representation_separable` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/GNS/Separable.lean`, line 80 | `thm:gelfand-naimark` | Tau Ceti |  |
@@ -29003,8 +29094,10 @@ group.
 | `TauCeti.mem_affineTranslationSubgroup_iff` | Tau Ceti | theorem | `TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean`, line 210 | `ex:solvable-groups` | Tau Ceti |  |
 | `TauCeti.mem_bianchiGamma_iff_exists_forall_sub_mem` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Basic.lean`, line 106 | `def:bianchi-congruence-subgroup` | Tau Ceti |  |
 | `TauCeti.mem_bianchi_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Basic.lean`, line 82 | `def:bianchi-group` | Tau Ceti |  |
+| `TauCeti.mem_closure_convexHull_iff_forall_inner_le_supportFunction` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 280 | `thm:closed-convex-sets-and-support-functions` | Tau Ceti |  |
 | `TauCeti.mem_complexProjectiveZeroLocus_iff_eval_affineChart` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/ZeroLocus.lean`, line 171 | `prop:affine-charts` | Tau Ceti |  |
 | `TauCeti.mem_connectedComponentOfOne_iff_exists_prod_exp` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/Exponential/IdentityComponent.lean`, line 118 | `thm:unit-group-component` | Tau Ceti |  |
+| `TauCeti.mem_convexHull_insert` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Join.lean`, line 41 | `thm:convex-hull-of-a-union` | Tau Ceti |  |
 | `TauCeti.mem_derivationLieAlgebra` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Derivation/Basic.lean`, line 136 | `prop:commutator-lie-algebra` | Tau Ceti |  |
 | `TauCeti.mem_domain_heatSemigroup_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/Generator.lean`, line 348 | `prop:heat-semigroup-generator` | Tau Ceti |  |
 | `TauCeti.mem_domain_phaseGroup_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/PhaseGroup.lean`, line 625 | `ex:multiplication-group` | Tau Ceti |  |
@@ -29100,6 +29193,7 @@ group.
 | `TauCeti.norm_apply_eq_minTensorNorm_of_injective` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/MinTensor/ContinuousMap/Basic.lean`, line 363 | `thm:commutative-unique-norm` | Tau Ceti |  |
 | `TauCeti.norm_apply_tmul_of_injective` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/MinTensor/CrossNorm.lean`, line 208 | `thm:min-max` | Tau Ceti |  |
 | `TauCeti.norm_bochnerDualMap` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/BochnerDual.lean`, line 166 | `lem:finite-sum-duality` | Tau Ceti |  |
+| `TauCeti.norm_closedBallHomeomorphOfFinrankEq_eq_one_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Ball/Homeomorph.lean`, line 322 | `cor:compact-convex-sets-are-balls` | Tau Ceti |  |
 | `TauCeti.norm_complexDixmierTrace_le_toReal_gauge_logarithmic` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 591 | `thm:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.norm_deriv_div_one_sub_norm_sq_le` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/SchwarzPick/Derivative.lean`, line 161 | `thm:schwarz-pick` | Tau Ceti |  |
 | `TauCeti.norm_deriv_div_one_sub_norm_sq_unitDiscMoebiusFormula_of_norm_lt_one` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/SchwarzPick/AutomorphismIsometry.lean`, line 84 | `prop:disc-moebius` | Tau Ceti |  |
@@ -29429,6 +29523,15 @@ group.
 | `TauCeti.summable_norm_catalan_mul_pow` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/Catalan.lean`, line 39 | `thm:catalan-generating-function` | Tau Ceti |  |
 | `TauCeti.summable_of_forall_hasSum_strongDual_indicator` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/OrliczPettis.lean`, line 207 | `thm:orlicz-pettis` | Tau Ceti |  |
 | `TauCeti.sup'_le_softMaximum` | Tau Ceti | lemma | `TauCeti/Analysis/SpecialFunctions/Log/SoftMaximum.lean`, line 219 | `ex:convex-functions-of-several-variables` | Tau Ceti |  |
+| `TauCeti.supportFunction` | Tau Ceti | def | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 90 | `def:support-function` | Tau Ceti |  |
+| `TauCeti.supportFunction_add_le` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 165 | `prop:properties-of-support-functions` | Tau Ceti |  |
+| `TauCeti.supportFunction_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 205 | `prop:properties-of-support-functions` | Tau Ceti |  |
+| `TauCeti.supportFunction_closure_convexHull` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 215 | `prop:properties-of-support-functions` | Tau Ceti |  |
+| `TauCeti.supportFunction_convexHull` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 193 | `prop:properties-of-support-functions` | Tau Ceti |  |
+| `TauCeti.supportFunction_eq_supportFunction_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 254 | `thm:closed-convex-sets-and-support-functions` | Tau Ceti |  |
+| `TauCeti.supportFunction_singleton` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 137 | `ex:support-functions` | Tau Ceti |  |
+| `TauCeti.supportFunction_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 172 | `prop:properties-of-support-functions` | Tau Ceti |  |
+| `TauCeti.supportFunction_union` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SupportFunction.lean`, line 142 | `prop:operations-and-support-functions` | Tau Ceti |  |
 | `TauCeti.surjective_homotopyGroupMap_cellAttachmentIncl` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Homotopy/CellAttachment.lean`, line 222 | `thm:fundamental-group-attaching-cells` | Tau Ceti |  |
 | `TauCeti.surjective_homotopyGroupMap_skeletonLT` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Homotopy/Relative/Skeleton.lean`, line 112 | `cor:fundamental-group-skeletons` | Tau Ceti |  |
 | `TauCeti.surjective_inclusionInDoubleDual_iff_forall_exists_norm_apply_eq_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/Reflexive/NormAttaining.lean`, line 135 | `thm:james` | Tau Ceti |  |
