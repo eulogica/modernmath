@@ -23,6 +23,8 @@ A page is cited by a tag of another kind, its code and keyword, as in
 05C35+triangle-removal-lemma, which is computed and not kept in the file
 (page_tags.py); its four-character tag forwards there.
 
+Open branches are compared with each other by tag_preflight.py, before they are merged.
+
 Usage:
     python3 tools/tags.py assign    # give every new \\label a tag (appends)
     python3 tools/tags.py check     # fail if some \\label has no tag, if an
@@ -147,11 +149,13 @@ def ledger_errors(old, new):
     return []
 
 
-def new_tag_errors(old_pairs, pairs, where):
+def new_tag_errors(old_pairs, pairs, where, blocks=None):
     """What is wrong with the tags added since the base, the tags of pairs that old_pairs
     does not have: each must name a label that an entry defines and begin with a block
     of that entry's part (the front matter's: 0), as tags.py assign gives them. They are
-    not published yet, so their lines can be dropped. where: {label: stem}."""
+    not published yet, so their lines can be dropped. where: {label: stem}; blocks: the
+    blocks of the parts, if not those of layout.py here (block_of)."""
+    owned = layout.BLOCK if blocks is None else blocks
     old = {tag for tag, _ in old_pairs}
     errors = []
     for tag, label in pairs:
@@ -162,13 +166,13 @@ def new_tag_errors(old_pairs, pairs, where):
         if stem is None:
             errors.append(f"latex/tags: the new tag {tag} names {label}, which no page "
                           "defines; drop its line")
-        elif part and part not in layout.BLOCK:
+        elif part and part not in owned:
             errors.append(f"latex/tags: the new tag {tag} of {label} is in {part}, which has no "
                           "tag block: it is not in latex/tools/layout.py (PARTS)")
-        elif not tag.startswith(block_of(stem)):
+        elif not tag.startswith(block_of(stem, owned)):
             errors.append(f"latex/tags: the new tag {tag} of {label} is not in the block of "
                           f"{layout.part_of(stem) or 'the front matter'} "
-                          f"({', '.join(block_of(stem))}); drop its line and run tools/tags.py assign")
+                          f"({', '.join(block_of(stem, owned))}); drop its line and run tools/tags.py assign")
     return errors
 
 
@@ -201,9 +205,10 @@ def labels_in_order():
     return out
 
 
-def block_of(stem):
-    """The tag blocks of an entry, as prefixes: its part's, or ("0",) for the front matter."""
-    return layout.BLOCK.get(layout.part_of(stem) or "", ("0",))
+def block_of(stem, blocks=None):
+    """The tag blocks of an entry, as prefixes: its part's, or ("0",) for the front matter.
+    blocks: {part: blocks} of another commit, if not those of layout.py here."""
+    return (layout.BLOCK if blocks is None else blocks).get(layout.part_of(stem) or "", ("0",))
 
 
 def registered_blocks():

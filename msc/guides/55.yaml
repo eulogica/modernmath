@@ -184,6 +184,10 @@
       [Cartesian closed category of spaces](55-algebraic-topology/33-cartesian-closed-categories-of-spaces),
       such as the category of compactly generated spaces.
     - >-
+      The finite chains of a partially ordered set span a simplicial complex, and the
+      [homology of this complex](55-algebraic-topology/40-homology-of-order-complexes) is an
+      invariant of the ordered set.
+    - >-
       This sub-area is also for chain complexes, universal coefficient theorems, the Künneth
       formula, duality, and axiomatic homotopy theory.
   start:

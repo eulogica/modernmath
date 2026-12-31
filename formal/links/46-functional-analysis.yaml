@@ -10181,3 +10181,67 @@ thm:k-zero-finite-dimensional:
       The matrix in (2) is multiplicityMatrix there; by the last declaration its
       entries are the ranks a_lk.
     checked: 2026-12-26
+
+prop:transpose-on-a-group-von-neumann-algebra:
+  - decl: [TauCeti.groupAlgebraToVonNeumannAlgebra, TauCeti.groupAlgebraToVonNeumannAlgebra_injective]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement of (2) for the coefficients ℂ: the homomorphism of algebras from the group ring
+      into the group von Neumann algebra that takes g to the left translation by g, and that it is
+      injective. For a subring k of ℂ it follows by restriction. The transpose, which is (1), is not
+      formalised.
+    checked: 2026-12-29
+
+prop:matrices-over-a-von-neumann-algebra:
+  - decl: [StarSubalgebra.piLpMatrix, StarSubalgebra.mem_centralizer_piLpMatrix_iff,
+      StarSubalgebra.mem_centralizer_centralizer_piLpMatrix_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), for square matrices. The matrices over a star subalgebra S of
+      B(H), indexed by a finite type, act on the l2-sum of copies of H. The
+      second declaration says that an operator commutes with all of them if and
+      only if it is the diagonal operator of an element of the commutant of S,
+      and the third that it lies in the double commutant of the matrix algebra
+      if and only if all its entries lie in the double commutant of S. S need
+      not be a von Neumann algebra, and the scalars are real or complex. When S
+      is its own double commutant, this gives item (2), although the matrix
+      algebra is not stated to be a von Neumann algebra. Rectangular matrices
+      and the criterion of item (1) are not covered.
+    checked: 2026-12-29
+  - decl: [VonNeumannAlgebra.modulus_mem, VonNeumannAlgebra.polarFactor_mem,
+      VonNeumannAlgebra.starProjection_topologicalClosure_range_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      Towards item (3), for a single operator of a von Neumann algebra, that is,
+      for m = n = 1, or for square matrices once the matrix algebra is known to
+      be a von Neumann algebra. The absolute value, the partial isometry of the
+      polar decomposition, and the projection onto the closure of the range
+      belong to the algebra.
+    checked: 2026-12-29
+
+prop:traces-of-matrices-over-a-von-neumann-algebra:
+  - decl: [TauCeti.matrixTrace, TauCeti.IsTrace.isTrace_matrixTrace, TauCeti.IsFaithful.matrixTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      Traces on a C*-algebra are functions from the algebra to [0, ∞] whose
+      values on the positive elements count, and they may be infinite. The code
+      has the sum of the values on the diagonal entries of a square matrix, the
+      theorem that it is a trace again, and that it is faithful if the given
+      trace is. The rule for the products xy and yx of rectangular matrices and
+      the value n at the unit matrix are not covered.
+    checked: 2026-12-29
+
+prop:kernels-of-matrices-over-a-von-neumann-algebra:
+  - decl: VonNeumannAlgebra.starProjection_ker_mem
+    source: tauceti
+    match: partial
+    note: >-
+      For an operator x of a von Neumann algebra M the projection onto the null
+      space of x belongs to M. This is the first assertion of item (1) for
+      m = n = 1. The solutions with entries in the algebra, matrices, and
+      modules are not covered.
+    checked: 2026-12-29

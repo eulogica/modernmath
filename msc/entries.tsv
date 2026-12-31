@@ -171,6 +171,7 @@ stem	primary	secondary	note
 06-order/11-closure-operators	06A15		closure operators on a partial order
 06-order/12-fixed-points	06B23	06A15	fixed points of a monotone map on a complete lattice
 06-order/13-partial-automorphisms-posets	06A06	03C50 05A15	partial automorphisms and finite extensions
+06-order/14-transfer-systems	06A15	18A32 20D30 55P91	
 08-general-algebraic-systems/01-varieties-of-algebras	08B05	08A30 08B20 08B26	congruences and subalgebras (08A30); free algebras (08B20); subdirect products (08B26)
 11-number-theory/01-cauchy-davenport-theorem	11B13	11P70 20D60	sums of sets modulo a prime number (11P70) and products of sets in finite groups (20D60)
 11-number-theory/02-erdos-ginzburg-ziv-theorem	11B50	11B13	it is proved with the theorem on sumsets (11B13)
@@ -292,11 +293,15 @@ stem	primary	secondary	note
 15-linear-algebra/27-circulant-and-hadamard-matrices	15B34	15B05 05B20	circulant matrices (15B05); combinatorial aspects of matrices (05B20)
 15-linear-algebra/28-totally-unimodular-matrices	15B36	15B48 05C50 90C10	totally nonnegative matrices (15B48); incidence matrices of digraphs (05C50); integer programming (90C10)
 16-associative-rings/28-quotient-modules-and-projections	16D10	16D70	direct sums and complements (16D70)
-16-associative-rings/29-invariant-basis-number	16D40	16P40 15A03	noetherian rings (16P40); bases and rank (15A03)
+16-associative-rings/29-invariant-basis-number	16D40	16P40 15A03 20C07	noetherian rings (16P40); bases and rank (15A03); group rings of infinite groups (20C07)
+16-associative-rings/31-flat-modules	16D40	16E30 18G15	Tor over associative rings (16E30); Ext and Tor (18G15)
+16-associative-rings/32-morita-equivalence	16D90	16S50 18E05	
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60
 16-associative-rings/04-regular-rings	16E50		
+16-associative-rings/33-global-dimension	16E10	18G20 16D40 16G10	homological dimension in abelian categories (18G20); projective modules (16D40); representations of Artinian rings (16G10)
+16-associative-rings/34-global-dimension-of-incidence-algebras	16E10	05E45 06A11 16G20 20D30	
 16-associative-rings/05-principal-right-ideals	16E50	06C20	coordinatisation of continuous geometries
 16-associative-rings/06-unit-regular	16E50	16U60 16D70	
 16-associative-rings/23-separative-exchange-rings	16E50	16D70 16U60	
@@ -356,6 +361,7 @@ stem	primary	secondary	note
 18-category-theory/59-sifted-categories	18A30	18A35 18C35	sifted colimits, reflexive coequalisers, commutation with finite products
 18-category-theory/60-flat-functors	18A35	18A25 18A40	flat set-valued functors, representably flat functors, left Kan extensions that preserve finite limits
 18-category-theory/61-ind-objects	18A35	18A25 18A30	completion of a category under filtered colimits; ind-objects as presheaves
+18-category-theory/144-category-algebras	18A25	16E10 16G20 18G20 20C05	
 18-category-theory/38-subgroupoids-and-cores	18B40	20L05	vertex groups, normal subgroupoids, kernels and quotients, core of a category
 18-category-theory/39-free-groupoids	18B40	20L05	free groupoid on a quiver and on a category, reduced paths
 18-category-theory/40-distributive-categories	18B50	18D15	strict initial objects, disjoint coproducts, distributive categories
@@ -467,6 +473,8 @@ stem	primary	secondary	note
 18-category-theory/56-homotopy-coherent-nerve	18N60	18N50 55U40	quasicategories from simplicial categories; the quasicategory of spaces
 18-category-theory/45-lifting-properties	18A32	18N40 55U35	lifting properties and weak factorisation systems; the small object argument of homotopical algebra (18N40)
 19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
+19-k-theory/02-burnside-rings	19A22	20C15 55P91	
+19-k-theory/03-incomplete-mackey-functors	19A22	16E10 18G20 20D30 55P91	
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
 20-group-theory/03-profinite-groups	20E18	22C05 12F10	
@@ -485,6 +493,7 @@ stem	primary	secondary	note
 20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
 20-group-theory/17-growth-of-groups	20F69	20F65 20F05	growth functions, Fekete's lemma, exponential and polynomial growth
 20-group-theory/18-homology-of-groups	20J06	20J05 18G15	bar resolution, low degrees, induced modules, finite groups
+20-group-theory/37-cohomological-dimension	20J05	20E08 20F65 43A07	groups acting on trees (20E08); geometric group theory (20F65); amenable groups (43A07)
 20-group-theory/19-bounded-cohomology-of-groups	20J06	43A07 46M18	relatively injective modules, strong resolutions; amenable groups (43A07)
 20-group-theory/20-l1-homology-of-groups	20J06	43A07 46M18	duality with bounded cohomology, degree one, amenable normal subgroups (43A07)
 20-group-theory/21-quasimorphisms	20J06	20E05 20F12 37E45	free groups (20E05), commutators (20F12), translation numbers (37E45)
@@ -500,6 +509,7 @@ stem	primary	secondary	note
 20-group-theory/33-unitary-orthogonal-and-symplectic-groups	20H20	15A63 11E57	bilinear and Hermitian forms (15A63); classical groups (11E57)
 20-group-theory/29-finite-group-representations	20C05		subrepresentations, regular representations, duality, and averaging
 20-group-theory/30-finite-group-characters	20C15		complex characters and row orthogonality
+20-group-theory/38-flatness-of-group-von-neumann-algebras	20C07	46L10 16D40 20J05 43A07	von Neumann algebras (46L10); flat modules (16D40); homological methods in group theory (20J05); amenable groups (43A07)
 20-group-theory/34-effective-homology-seminorms	20J06	03D78 03D25	computable upper bounds on group homology
 20-group-theory/35-prescribing-group-homology	20J06	20F05 55N10	prescribed homology of finitely presented groups
 20-group-theory/36-universal-embeddings-bounded-cohomology	20J06	20F05 20F65	isometric embeddings in bounded cohomology
@@ -804,6 +814,7 @@ stem	primary	secondary	note
 46-functional-analysis/36-von-neumann-tensor-products	46L10	46L06	
 46-functional-analysis/37-type-i-von-neumann	46L10		
 46-functional-analysis/38-traces-von-neumann	46L10	46L51	
+46-functional-analysis/153-matrices-over-von-neumann-algebras	46L10	16E60 16D40	semihereditary rings (16E60); projective modules (16D40)
 46-functional-analysis/39-factors	46L36	46L10 46L55	
 46-functional-analysis/40-compact-operators	46L05	47B07	
 46-functional-analysis/75-symmetric-operator-ideals	46L52	47B10 46B80 46B20	symmetric ideals of compact operators; under 46L so that it follows Hilbert spaces and compact operators
@@ -1043,6 +1054,7 @@ stem	primary	secondary	note
 55-algebraic-topology/37-simplicial-homology	55U10	55N10 55U15	comparison with singular homology (55N10); chain complexes and acyclic carriers (55U15)
 55-algebraic-topology/38-euler-characteristic	55N10	55M20 57Q05 55R10 06A07	the Lefschetz fixed point theorem (55M20); numbers of cells (57Q05); fibre bundles (55R10); Möbius functions of partially ordered sets (06A07)
 55-algebraic-topology/39-cup-and-cap-products	55N45	55N10 55U25 55R10	singular cohomology (55N10); Künneth formula (55U25); cohomology of fibre bundles (55R10)
+55-algebraic-topology/40-homology-of-order-complexes	55U05	05E45 06A07 55U10	
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)

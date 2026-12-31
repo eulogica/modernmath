@@ -2384,3 +2384,65 @@ ex:small-classical-groups:
       and only if it is the matrix of a unit quaternion. The other statements are not among
       the declarations.
     checked: 2026-12-27
+
+prop:cohomological-dimension-of-finite-groups:
+  - decl: TauCeti.isOfTypeFP_of_invertible
+    source: tauceti
+    match: related
+    note: >-
+      One implication of item (1). For a finite group whose order is invertible in a commutative ring, the code proves that the trivial module has a
+      resolution of finite length by finitely generated projective modules. The proof shows that the trivial module is projective, but the statement
+      does not record the length 0. The converse and items (2) and (3) are not covered.
+    checked: 2026-12-29
+
+prop:cohomological-dimension-of-free-groups:
+  - decl: [TauCeti.isOfTypeFL_of_forall_mem_zpowers, TauCeti.isOfTypeFL_multiplicative_int]
+    source: tauceti
+    match: related
+    note: >-
+      Only for infinite cyclic groups. The code proves that the trivial module over the group ring of an infinite cyclic group has a resolution of finite length by
+      finitely generated free modules. The proof uses the resolution of length 1 given by the augmentation ideal, but the statement does not record the length.
+    checked: 2026-12-29
+
+prop:trees-with-finite-stabilisers:
+  - decl: TauCeti.GTree.isFreeGroup_of_stabilizer_eq_bot
+    source: tauceti
+    match: related
+    note: >-
+      The theorem that a group acting without inversion on a tree with trivial vertex stabilisers is free, from which item (1) follows by restriction to a
+      torsion-free subgroup. Items (2) and (3), on free subgroups of finite index, are not covered.
+    checked: 2026-12-29
+
+lem:augmentation-ideal-of-a-finitely-generated-group:
+  - decl: [TauCeti.MonoidAlgebra.ker_augmentation_eq_span_of_closure_eq_top, TauCeti.MonoidAlgebra.ker_augmentation_eq_span_iff, TauCeti.MonoidAlgebra.ker_augmentation_fg_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For the augmentation ideal as a left ideal, over an arbitrary ring of coefficients, which has to be nontrivial in the second and the third declaration. The second declaration also
+      contains the converse of item (1): if the elements x - 1 with x in a set generate the ideal, then the set generates the group. Right ideals are not covered.
+    checked: 2026-12-29
+
+def:virtually-cyclic-group:
+  - decl: Group.IsVirtuallyCyclic
+    match: definition
+    note: >-
+      The code defines virtually cyclic groups, also for additive groups. Locally virtually cyclic groups are not defined there.
+    checked: 2026-12-29
+
+prop:virtually-cyclic-groups:
+  - decl: [Group.IsVirtuallyCyclic.of_injective, Group.IsVirtuallyCyclic.of_surjective, Group.IsVirtuallyCyclic.exists_isCyclic_and_finiteIndex_and_normal]
+    match: partial
+    note: >-
+      The first two declarations are the first half of item (1), for injective and for surjective homomorphisms. The third one gives a normal cyclic subgroup of finite index in every virtually
+      cyclic group, which for an infinite group is item (4). Locally virtually cyclic groups, finite generation, and amenability are not covered.
+    checked: 2026-12-29
+
+lem:paths-without-backtracking-in-a-tree:
+  - decl: TauCeti.SerreGraph.IsTree.existsUnique_isReduced
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim: any two vertices of a tree are joined by exactly one path without backtracking. The code calls a graph a tree if it is connected and every
+      closed path without backtracking is empty, which is a consequence of the absence of circuits proved in this lemma. The declaration does not contain that the vertices of the path are
+      distinct, nor the assertion on the removal of pairs of edges.
+    checked: 2026-12-29
