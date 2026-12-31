@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21726 | 8063 | 0 | 29789 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21726 | 8066 | 0 | 29792 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -24277,6 +24277,7 @@ group.
 | `PadicInt.toInverseLimit_apply` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/InverseLimit.lean`, line 161 | `thm:p-adic-integers-inverse-limit` | Tau Ceti |  |
 | `Path.index_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ContinuousFamily.lean`, line 93 | `cor:index-homotopy` | Tau Ceti |  |
 | `PiLp.norm_toLp_ofLp_le_card_rpow_mul_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Lp/PiLp/Basic.lean`, line 130 | `prop:finite-lp-comparison` | Tau Ceti |  |
+| `PiNat.flipAt` | Tau Ceti | def | `TauCeti/Topology/Instances/CantorSpace.lean`, line 391 | `lem:bit-flip-difference` | Tau Ceti |  |
 | `PiTensorProduct.ext_sigma_tprod` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/PiTensorProduct/Sigma.lean`, line 118 | `prop:regrouping-tensor-products-of-families` | Tau Ceti |  |
 | `PiTensorProduct.finConsEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/PiTensorProduct/Fin.lean`, line 67 | `thm:universal-property-tensor-product-of-a-family` | Tau Ceti |  |
 | `PiTensorProduct.finConsEquiv_tmul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/PiTensorProduct/Fin.lean`, line 84 | `thm:universal-property-tensor-product-of-a-family` | Tau Ceti |  |
@@ -28045,6 +28046,7 @@ group.
 | `TauCeti.eLpNorm_normed_convolution_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 189 | `prop:bochner-mollification` | Tau Ceti |  |
 | `TauCeti.eNorm_fourierCoeff_le_eLpNorm_one` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/AddCircle.lean`, line 483 | `prop:rules-for-fourier-coefficients` | Tau Ceti |  |
 | `TauCeti.eZero` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 86 | `def:e0` | Tau Ceti |  |
+| `TauCeti.eZero_flipAt` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 104 | `lem:bit-flip-difference` | Tau Ceti |  |
 | `TauCeti.element_annihilator_flat_baseChange` | Tau Ceti | theorem | `TauCeti/RingTheory/Flat/Annihilator.lean`, line 79 | `prop:vanishing-of-pure-tensors` | Tau Ceti |  |
 | `TauCeti.elementarySubgroup_eq_ker_det_of_euclideanDomain` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Elementary/EuclideanDomain.lean`, line 205 | `prop:integral-elementary-matrices` | Tau Ceti |  |
 | `TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 267 | `lem:potential-representation` | Tau Ceti |  |
@@ -28653,6 +28655,7 @@ group.
 | `TauCeti.isMAnalyticSubmanifold_iff_locally_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/AnalyticSubmanifold/DefiningEquations.lean`, line 87 | `thm:adapted-charts` | Tau Ceti |  |
 | `TauCeti.isManifold_linearSliceChartedSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LinearSlice.lean`, line 109 | `thm:adapted-charts` | Tau Ceti |  |
 | `TauCeti.isManifold_regularLevelOn` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/RegularValue/Level/Open.lean`, line 193 | `prop:integrals-over-level-surfaces` | Tau Ceti |  |
+| `TauCeti.isMeagre_or_mem_residual_of_eZero_invariant` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 173 | `lem:e0-invariant-maps` | Tau Ceti |  |
 | `TauCeti.isMoritaEquivalent_iff_exists_progenerator` | Tau Ceti | theorem | `TauCeti/RingTheory/Morita/Progenerator.lean`, line 223 | `thm:morita-theorem` | Tau Ceti |  |
 | `TauCeti.isMostowRigid_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Mostow.lean`, line 47 | `thm:hyperbolic-homotopy-equivalences` | Tau Ceti |  |
 | `TauCeti.isMulTorsionFree_bianchiGamma_of_absNorm` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Torsion.lean`, line 31 | `thm:bianchi-congruence-torsion` | Tau Ceti |  |

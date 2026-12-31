@@ -317376,6 +317376,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "PiNat.flipAt",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/CantorSpace.lean",
+  "kind": "def",
+  "line": 391,
+  "labels": [
+   "lem:bit-flip-difference"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "PiTensorProduct.ext_sigma_tprod",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/PiTensorProduct/Sigma.lean",
@@ -366640,6 +366653,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eZero_flipAt",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "lem:bit-flip-difference"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.element_annihilator_flat_baseChange",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Flat/Annihilator.lean",
@@ -374581,6 +374607,19 @@
   "line": 193,
   "labels": [
    "prop:integrals-over-level-surfaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMeagre_or_mem_residual_of_eZero_invariant",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "lem:e0-invariant-maps"
   ],
   "sha256": null,
   "group": 2,
