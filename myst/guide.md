@@ -170,7 +170,8 @@ Archimedean groups and Hahn's embedding theorem, and ordered and
 lattice-ordered rings.
 
 [General algebraic systems](#sec-about-general-algebraic-systems) treats algebras with
-arbitrary operations: congruences and the isomorphism theorems, subdirect products and
+arbitrary operations: [congruences and the isomorphism theorems](#sec-varieties-of-algebras),
+including the correspondence for quotient algebras; subdirect products and
 subdirectly irreducible algebras, free algebras, varieties, with Birkhoff's theorem that
 they are the classes defined by identities, and the completeness of equational logic.
 
@@ -196,7 +197,7 @@ numbers in arithmetic progressions. Its introduction also lists the folders and 
 Mathlib on the subjects of the area.
 
 [Field theory and polynomials](#sec-about-field-theory) treats the extensions
-of a field, with splitting fields, separable extensions, and the Galois correspondence;
+of a field, with splitting fields, separable extensions, and the [Galois correspondence](#sec-galois-correspondence);
 finite fields; fields with an order or a topology: ordered fields, real closed fields, and
 topological fields, with absolute values and their completions; and fields with a valuation:
 valuation rings, the extensions of a valuation to larger fields, non-Archimedean absolute
@@ -227,7 +228,9 @@ inertia. It also treats tensor products of modules and of algebras over a commut
 tensor, symmetric, exterior, and Clifford algebras.
 
 [Associative rings and algebras](#sec-about-associative-rings) studies rings
-whose multiplication need not be commutative, and their modules. It develops
+whose multiplication need not be commutative, and their modules. It treats the correspondence between
+submodules containing a fixed submodule and submodules of the quotient in
+[quotient modules and projections](#sec-quotient-modules-and-projections). It develops
 the structure of semisimple rings, from Schur's lemma to the Wedderburn–Artin
 theorem; the Jacobson radical, with Nakayama's lemma, the Hopkins–Levitzki
 theorem, Maschke's theorem on group rings, primitive rings, and the Jacobson
