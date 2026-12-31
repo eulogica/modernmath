@@ -17,8 +17,13 @@ that separate the conditions (Example~\ref{ex:rings-with-different-rank-conditio
 (Theorem~\ref{thm:cardinality-of-bases}); the rank of a module over any ring (Definition~\ref{def:rank-of-a-module}), with bounds for
 independent families (Proposition~\ref{prop:independent-and-spanning-families} and Example~\ref{ex:maximal-independent-families}); the rank
 of free modules and of the modules constructed from them (Proposition~\ref{prop:rank-of-free-modules}); spanning families with as many
-elements as the rank (Proposition~\ref{prop:spanning-families-of-rank-many-elements}); and the ranks of submodules and quotients
-(Proposition~\ref{prop:rank-of-submodules-and-quotients}).
+elements as the rank (Proposition~\ref{prop:spanning-families-of-rank-many-elements}); the ranks of submodules and quotients
+(Proposition~\ref{prop:rank-of-submodules-and-quotients}); and the strong rank condition for group rings. The group ring of an amenable
+group inherits this condition from the ring of coefficients (Proposition~\ref{prop:group-rings-of-amenable-groups}), and it fails for all
+other groups when the coefficients are in a field (Theorem~\ref{thm:strong-rank-condition-for-group-rings}). So over a field it
+characterises the amenable groups (Corollary~\ref{cor:amenability-and-the-strong-rank-condition}).
+Theorem~\ref{thm:strong-rank-condition-for-group-rings} is stated without proof; for groups with a free subgroup on two generators a
+short proof is given in Example~\ref{ex:group-rings-with-free-subgroups}.
 
 \paragraph{Conventions.} On this page $R$ is a ring with unit element, which need not be commutative and may be the zero ring. A subring
 contains the unit element of the ring, and homomorphisms of rings preserve unit elements. Modules are \emph{left} modules over $R$ unless
@@ -586,6 +591,117 @@ The inequality in (2) can be strict. Let $K$ be a field and $R=K\times K$, and l
 $(1,0)x=0$ for every $x\in R/N$. So $N$ and $R/N$ have the rank $0$, while $R$ has the rank $1$. The additional hypothesis in (3) cannot be
 omitted either: the $\mathbb{Z}$-module $\mathbb{Z}/6\mathbb{Z}$ has the rank $0$ and is the direct sum of two nonzero submodules.
 
+\subsection{Group rings}\label{sec:strong-rank-condition-of-group-rings}
+
+Let $G$ be a group. The elements of the group ring $RG$ (Definition~\ref{def:group-ring}) are the finite sums $\sum_gr_gg$ with $r_g\in R$
+and $g\in G$, and $rg=gr$ in $RG$ for $r\in R$ and $g\in G$. So $RG$ is free with the basis $G$ both as a left and as a right $R$-module.
+
+\begin{proposition}[Group rings of amenable groups]\label{prop:group-rings-of-amenable-groups}
+\uses{def:rank-conditions, def:group-ring, def:amenable-discrete-group}
+\origin{\cite[Proposition~A, p.~2]{KrophollerLorensen2019} (item (3))}
+Let $R$ be a ring and let $G$ be a group.
+\begin{enumerate}
+\item The map $a=\sum_gr_gg\mapsto a^*=\sum_gr_gg^{-1}$ is an isomorphism of rings from $(RG)^{\mathrm{op}}$ onto the group ring
+  $R^{\mathrm{op}}G$. In particular, if $R$ is commutative, then $(ab)^*=b^*a^*$ for $a,b\in RG$, and $RG$ is isomorphic to
+  $(RG)^{\mathrm{op}}$.
+\item Let $R$ be commutative. For $A=(a_{ij})\in M_{m,n}(RG)$ let $A^*\in M_{n,m}(RG)$ be the matrix with the entry $a_{ji}^*$ in row $i$ and
+  column $j$. Then the linear map $x\mapsto xA$ of left modules, from the rows with $m$ entries in $RG$ to the rows with $n$ entries, is
+  injective if and only if the linear map $y\mapsto A^*y$ of right modules, from the columns with $m$ entries to the columns with $n$
+  entries, is injective. So for given $m$ and $n$ there is an injective linear map $(RG)^m\to(RG)^n$ of left modules if and only if there
+  is one of right modules, and $RG$ satisfies the left strong rank condition if and only if it satisfies the right one.
+\item If $G$ is amenable and $R$ satisfies the left strong rank condition, then $RG$ satisfies the left strong rank condition. The same
+  holds for the right strong rank conditions.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:rank-conditions, def:group-ring, thm:amenable-folner}
+\source{see also \cite[Section~1.3, p.~1420]{Bartholdi2017} (the two involutions in items (1) and~(2), for square matrices over the group
+  ring of a field) and \cite[Theorem~A.1, p.~3196]{Bartholdi2019} (item (3), for group rings over fields that have no zero divisors)}
+(1) The map is additive and bijective. Let $r,s\in R$ and $g,h\in G$. Then $(sh\cdot rg)^*=(sr)\,g^{-1}h^{-1}$. This is the product of
+$(rg)^*=r\,g^{-1}$ and $(sh)^*=s\,h^{-1}$ in $R^{\mathrm{op}}G$, because the product of $r$ and $s$ in $R^{\mathrm{op}}$ is $sr$. So the map
+is an isomorphism of rings from $(RG)^{\mathrm{op}}$ onto $R^{\mathrm{op}}G$.
+
+(2) Since $R$ is commutative, $R^{\mathrm{op}}=R$, and $(ab)^*=b^*a^*$ and $(a^*)^*=a$ for $a,b\in RG$. For a row $x=(x_1,\dots,x_m)$ let
+$x^*$ be the column with the entries $x_1^*,\dots,x_m^*$. The entry $j$ of $A^*x^*$ is $\sum_ia_{ij}^*x_i^*=\bigl(\sum_ix_ia_{ij}\bigr)^*$,
+so $A^*x^*=(xA)^*$. Since $x\mapsto x^*$ is an additive bijection of the rows onto the columns, the map $x\mapsto xA$ has the kernel $0$ if
+and only if $y\mapsto A^*y$ has. The linear maps of right modules from the columns with $m$ entries to the columns with $n$ entries are the
+maps $y\mapsto By$ with $B\in M_{n,m}(RG)$, and $B=A^*$ for $A=B^*$. This gives the other statements.
+
+(3) First let $R$ satisfy the right strong rank condition. Then $R\neq0$, hence $RG\neq0$. Let $m>n$ and $B\in M_{n,m}(RG)$. We show that
+the map $y\mapsto By$ on the columns with $m$ entries is not injective. This holds for $n=0$ because $RG\neq0$. Let $n\geq1$, and let
+$S\subseteq G$ be a finite non-empty set that contains every $g\in G$ with a nonzero coefficient in one of the entries of $B$. By
+Theorem~\ref{thm:amenable-folner} there is a finite non-empty set $F\subseteq G$ with $|sF\mathbin{\triangle}F|<|F|/(n|S|)$ for all
+$s\in S$. The set $SF=\{sf:s\in S,\,f\in F\}$ is contained in the union of $F$ and the sets $sF\setminus F$ with $s\in S$. Hence
+\[
+n|SF|\leq n|F|+n\sum_{s\in S}|sF\setminus F|<(n+1)|F|\leq m|F|.
+\]
+For a finite set $E\subseteq G$ let $P_E$ be the set of the elements $\sum_gr_gg$ of $RG$ with $r_g=0$ for all $g\notin E$. It is a free right
+$R$-module with a basis of $|E|$ elements. The map $y\mapsto By$ is $R$-linear, and it maps the columns with $m$ entries in $P_F$ to columns
+with $n$ entries in $P_{SF}$. These columns form free right $R$-modules with bases of $m|F|$ and of $n|SF|$ elements. Since $m|F|>n|SF|$,
+the map is not injective on the columns with entries in $P_F$.
+
+Now let $R$ satisfy the left strong rank condition. Then $R^{\mathrm{op}}$ satisfies the right one, and so does $R^{\mathrm{op}}G$ by what we
+have proved. By (1) the ring $(RG)^{\mathrm{op}}$ is isomorphic to $R^{\mathrm{op}}G$ and satisfies it as well, and this means that $RG$
+satisfies the left strong rank condition.
+\end{proof}
+
+\begin{example}[Groups with free subgroups]\label{ex:group-rings-with-free-subgroups}
+\uses{def:rank-conditions, def:group-ring}
+\origin{\cite[p.~3, footnote]{KrophollerLorensen2019}}
+Let $K$ be a nonzero commutative ring, and let $G$ be a group with a free subgroup $H$ that has a basis of two elements $a$ and $b$. Then
+\[
+(KG)^2\to KG,\qquad(x,y)\mapsto x(a-1)+y(b-1),
+\]
+is an injective linear map of left modules. So $KG$ satisfies neither the left nor the right strong rank condition. But $KG$ satisfies the
+rank condition and has invariant basis number, as the group ring over $K$ of every group does.
+\end{example}
+
+\begin{proof}
+\uses{prop:homology-free-groups, prop:group-rings-of-amenable-groups, prop:relations-between-the-rank-conditions, thm:commutative-rings-orzech-property}
+Let $T\subseteq G$ be a set with exactly one element in each coset $gH$. Every $x\in KG$ can be written in exactly one way as a finite sum
+$x=\sum_{t\in T}tx_t$ with $x_t\in KH$. Let $x(a-1)+y(b-1)=0$, that is, $\sum_{t\in T}t\bigl(x_t(a-1)+y_t(b-1)\bigr)=0$. The factors
+$x_t(a-1)+y_t(b-1)$ are in $KH$, so all of them are $0$. By Proposition~\ref{prop:homology-free-groups}(1) the family of the two elements
+$a-1$ and $b-1$ is linearly independent in the left module $KH$. So $x_t=y_t=0$ for every $t$, and $x=y=0$. The left strong rank condition
+fails for $KG$ since $2>1$, and the right one fails by Proposition~\ref{prop:group-rings-of-amenable-groups}(2).
+
+For every group $G$ the map $\sum_gr_gg\mapsto\sum_gr_g$ is a homomorphism of rings $KG\to K$, and $K$ satisfies the rank condition by
+Theorem~\ref{thm:commutative-rings-orzech-property}(3). So $KG$ satisfies it and has invariant basis number by
+Proposition~\ref{prop:relations-between-the-rank-conditions}(1) and~(4).
+\end{proof}
+
+\begin{theorem}[Group rings of groups that are not amenable]\label{thm:strong-rank-condition-for-group-rings}
+\uses{def:rank-conditions, def:group-ring, def:amenable-discrete-group}
+\origin{\cite[Theorem~1.1, p.~1419]{Bartholdi2017}}
+\source{\cite[Section~3, p.~1423]{Bartholdi2017}; \cite[Theorem~1.1, p.~3192, with its proof, pp.~3193--3196]{Bartholdi2019}}
+Let $G$ be a group that is not amenable. Then there is an integer $n\geq2$ such that for every field $K$ there are an injective linear map
+$(KG)^n\to(KG)^{n-1}$ of left $KG$-modules and an injective linear map $(KG)^n\to(KG)^{n-1}$ of right $KG$-modules. In particular $KG$
+satisfies neither the left nor the right strong rank condition.
+\end{theorem}
+
+This theorem is stated without proof. It suffices to have the map for the modules on one side, since
+Proposition~\ref{prop:group-rings-of-amenable-groups}(2) then gives a map with the same $n$ for the other side. If $G$ has a free subgroup with
+a basis of two elements, then $n=2$ is possible by Example~\ref{ex:group-rings-with-free-subgroups}. Not every group that is not amenable has
+such a subgroup (see also the History of Page~\ref{sec:amenable-groups}).
+
+\begin{corollary}[Amenability and the strong rank condition]\label{cor:amenability-and-the-strong-rank-condition}
+\uses{def:rank-conditions, def:group-ring, def:amenable-discrete-group}
+\origin{\cite[Theorem~1.1, p.~1419]{Bartholdi2017}; \cite[Theorem~A, p.~2]{KrophollerLorensen2019}}
+For a group $G$ the following conditions are equivalent.
+\begin{enumerate}
+\item[(a)] The group $G$ is amenable.
+\item[(b)] For every field $K$ the ring $KG$ satisfies the left and the right strong rank condition.
+\item[(c)] For some field $K$ the ring $KG$ satisfies the left or the right strong rank condition.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{thm:commutative-rings-orzech-property, prop:group-rings-of-amenable-groups, thm:strong-rank-condition-for-group-rings}
+A field satisfies the strong rank condition on both sides by Theorem~\ref{thm:commutative-rings-orzech-property}(3), so (a) implies (b) by
+Proposition~\ref{prop:group-rings-of-amenable-groups}(3). Condition (b) implies (c), and (c) implies (a) by
+Theorem~\ref{thm:strong-rank-condition-for-group-rings}.
+\end{proof}
+
 \history
 
 Crisp writes that Dieudonné and Everett pointed out in papers of 1942 that the ring of the infinite integral matrices with finitely many
@@ -614,7 +730,20 @@ systems of linear equations \cite[Proposition~1.3, p.~5]{KrophollerLorensen2019}
 Ore domain on the same side \cite[Proposition~1.5, p.~5]{KrophollerLorensen2019}. They prove that a ring which is strongly graded by a group
 $G$ and whose base ring is a domain satisfies the strong rank condition if and only if its base ring does and $G$ is amenable
 \cite[Theorem~A, p.~2]{KrophollerLorensen2019}. For group rings of amenable groups over fields they refer to Ceccherini-Silberstein and
-Coornaert, and for the converse to Bartholdi \cite[pp.~1--2]{KrophollerLorensen2019}.
+Coornaert, and for the converse to Bartholdi \cite[pp.~1--2]{KrophollerLorensen2019}. Proposition~\ref{prop:group-rings-of-amenable-groups}(3)
+is a case of their result on rings graded by amenable groups \cite[Proposition~A, p.~2]{KrophollerLorensen2019}.
+
+The relation between amenability and the strong rank condition came to light in the study of linear cellular automata
+\cite[p.~1]{KrophollerLorensen2019}. Bartholdi showed, in a paper that the journal received in 2016 and
+printed in 2019, that every group that is not amenable has a cellular automaton with Gardens of Eden and without mutually erasable patterns,
+and that this automaton can be linear over a field \cite[Abstract, p.~3191, and Theorem~1.1, p.~3192]{Bartholdi2019}. In a paper of 2017 he stated the result in the
+form of Theorem~\ref{thm:strong-rank-condition-for-group-rings}, with one $n$ for all fields
+\cite[Theorem~1.1, p.~1419, and Section~3, p.~1423]{Bartholdi2017}. There the side of the modules is not named, and
+Proposition~\ref{prop:group-rings-of-amenable-groups}(2) shows that it does not matter. In an appendix to the paper of 2019 Kielak proved
+that a group ring without zero divisors over a field is an Ore domain if and only if the group is amenable, and he attributes the implication
+for amenable groups to Tamari \cite[Theorem~A.1, p.~3196]{Bartholdi2019}. The map in Example~\ref{ex:group-rings-with-free-subgroups} is
+in the paper of Kropholler and Lorensen, who also recall the conjecture that for integral group rings $n=2$ suffices for every group that is
+not amenable \cite[p.~3]{KrophollerLorensen2019}.
 
 The name of the property in Definition~\ref{def:orzech-property} is that of the formalisation. Orzech proved the property for commutative
 rings in 1971, as Djoković and Ribenboim report (\cite[p.~515]{Djokovic1973}; \cite[pp.~19-01 and~19-03]{Ribenboim1971}). Ribenboim adds
@@ -661,4 +790,7 @@ $1$ over the zero ring. Next to the cardinal \texttt{Module.rank} there is the n
 rank is infinite. The implications between the conditions are instances of type classes, some of which have no name. Two links are to Tau
 Ceti (by the Tau Ceti contributors): the descent of the rank condition along a homomorphism of rings is in
 \nolinkurl{TauCeti/LinearAlgebra/InvariantBasisNumber.lean}, and the rank of a direct sum of finitely many free submodules is in
-\nolinkurl{TauCeti/LinearAlgebra/Dimension/DirectSum.lean}.
+\nolinkurl{TauCeti/LinearAlgebra/Dimension/DirectSum.lean}. For group rings only the isomorphism in
+Proposition~\ref{prop:group-rings-of-amenable-groups}(1) was found, in \nolinkurl{Mathlib/Algebra/MonoidAlgebra/Opposite.lean} (by Johannes
+Hölzl, Yury Kudryashov, and Kim Morrison). The relation between amenability and the strong rank condition was not found in Mathlib or in Tau
+Ceti.

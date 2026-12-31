@@ -18,7 +18,8 @@ keep it.
   class equation, primitive permutation groups and the alternating groups, and
   automorphism groups of countable structures.
 * [20Cxx Representation theory of groups](https://modernmath.com/msc/20Cxx/):
-  representations of finite groups and their characters.
+  representations of finite groups and their characters, and flatness of group von Neumann
+  algebras.
 * [20Dxx Abstract finite groups](https://modernmath.com/msc/20Dxx/): finite $p$-groups
   and Sylow's theorems.
 * [20Exx Structure and classification of infinite or finite groups](https://modernmath.com/msc/20Exx/):
@@ -34,8 +35,8 @@ keep it.
   projective linear groups, with their orders over finite fields, and unitary, orthogonal,
   and symplectic groups.
 * [20Jxx Connections of group theory with homological algebra and category theory](https://modernmath.com/msc/20Jxx/):
-  homology and cohomology of groups, bounded cohomology, $\ell^1$-homology,
-  quasimorphisms, and groups with prescribed homology and prescribed seminorms on it.
+  homology and cohomology of groups, cohomological dimension, bounded cohomology,
+  $\ell^1$-homology, quasimorphisms, and groups with prescribed homology and prescribed seminorms on it.
 * [20Kxx Abelian groups](https://modernmath.com/msc/20Kxx/): the classification of
   countable abelian groups, with the Ulm invariants of torsion groups and the types of
   the torsion-free groups of rank one.

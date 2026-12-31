@@ -62,7 +62,9 @@
       [sifted categories](18-category-theory/59-sifted-categories) commute with finite products.
       The [ind-objects](18-category-theory/61-ind-objects) of a category are formal filtered
       colimits of its objects. The [join](18-category-theory/76-joins-of-categories) of two
-      categories describes cones and slice categories by functors.
+      categories describes cones and slice categories by functors. The functors from a finite
+      category to vector spaces are the modules over its
+      [category algebra](18-category-theory/144-category-algebras).
   start:
     - heading: The basic notions
       entries:

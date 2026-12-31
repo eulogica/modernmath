@@ -46,7 +46,7 @@ keep it.
 * [46Lxx Selfadjoint operator algebras ($C^*$-algebras, von Neumann ($W^*$-) algebras, etc.)](https://modernmath.com/msc/46Lxx/):
   C\*-algebras with their functional calculus, positive elements, ideals,
   representations, states, and tensor products, completely positive maps, Hilbert
-  modules, von Neumann algebras with their types and factors, AF algebras, crossed
+  modules, von Neumann algebras with their types, factors, and matrices, AF algebras, crossed
   products, Cartan pairs, derivations and automorphisms with their lengths, and the
   group $K_0$.
 * [46Mxx Methods of category theory in functional analysis](https://modernmath.com/msc/46Mxx/):
