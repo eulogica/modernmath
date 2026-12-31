@@ -202,7 +202,7 @@ def run_browser(mirrors, repeat):
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True, args=[
             "--disable-dev-shm-usage",
-            "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE localhost",
+            "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1, EXCLUDE localhost",
         ])
         try:
             # Warm the shared *server* asset cache, not the measured contexts.
