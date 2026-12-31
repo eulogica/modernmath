@@ -2623,6 +2623,63 @@ thm:cohomology-projective-bundles:
       coefficients.
     checked: 2026-12-29
 
+def:reduced-homology-of-a-partially-ordered-set:
+  - decl: [TauCeti.AbstractSimplicialComplex.orderComplex, TauCeti.orderedSimplicialChainComplex, TauCeti.orderedSimplicialChainComplexAugmentation]
+    source: tauceti
+    match: partial
+    note: >-
+      The order complex of a preordered set, the chain complex of an abstract simplicial complex whose vertices are linearly ordered, in the
+      degrees n ≥ 0 and over any ring, and its augmentation as a chain map to the coefficient ring in degree 0. To apply this to a partially
+      ordered set one has to extend its order to a linear order. There is no term in degree -1, and reduced homology is not defined.
+    checked: 2026-12-29
+
+prop:comparable-monotone-maps:
+  - decl: [CategoryTheory.NatTrans.nerveHomotopy, CategoryTheory.NatTrans.classifyingSpaceHomotopy]
+    source: tauceti
+    match: related
+    note: >-
+      The homotopy between the maps of nerves, and of classifying spaces, that belongs to a natural transformation of functors. For partially
+      ordered sets, regarded as categories, a natural transformation from f to g exists if and only if f(x) ≤ g(x) for all x. The chain
+      homotopy of part (1) and the monotone retractions of part (2) are not stated.
+    checked: 2026-12-29
+
+cor:reduced-homology-of-a-cone:
+  - decl: [CategoryTheory.Limits.IsInitial.contractibleSpace_classifyingSpace, CategoryTheory.Limits.IsTerminal.contractibleSpace_classifyingSpace, TauCeti.CategoryTheory.contractibleSpace_classifyingSpace_of_zigzag]
+    source: tauceti
+    match: related
+    note: >-
+      The classifying space of a category with an initial or a terminal object is contractible, and more generally that of a category whose
+      identity functor is connected with a constant functor by a zigzag of natural transformations. For partially ordered sets these are the
+      topological forms of parts (1) and (2). The code does not state the vanishing of the reduced homology.
+    checked: 2026-12-29
+
+prop:monotone-maps-and-reduced-homology:
+  - decl: [TauCeti.AbstractSimplicialComplex.orderComplexMap, TauCeti.AbstractSimplicialComplex.orderComplexMap_id, TauCeti.AbstractSimplicialComplex.orderComplexMap_comp]
+    source: tauceti
+    match: related
+    note: >-
+      The simplicial map between the order complexes that a monotone map induces, and its compatibility with identities and compositions. The
+      induced maps of the augmented chain complexes and of the reduced homology are not stated.
+    checked: 2026-12-29
+
+prop:reduced-homology-and-the-nerve:
+  - decl: TauCeti.orderComplexRealizationHomeomorph
+    source: tauceti
+    match: related
+    note: >-
+      The homeomorphism between the realisation of the nerve of a partially ordered set and the realisation of its order complex. The
+      comparison with the reduced homology is not stated.
+    checked: 2026-12-29
+
+def:reduced-euler-characteristic-of-a-partially-ordered-set:
+  - decl: IncidenceAlgebra.eulerChar
+    match: related
+    note: >-
+      The value of the Möbius function at the least and the greatest element of a finite partially ordered set that has both. If these two
+      elements are different, this is the reduced Euler characteristic of the set of the other elements, by part (2) of the proposition on
+      the reduced Euler characteristic. The sum over the chains is not stated.
+    checked: 2026-12-29
+
 def:fixed-point-property:
   - decl: [Function.IsFixedPt]
     match: partial

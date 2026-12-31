@@ -9,17 +9,21 @@ Fields, nonzero commutative rings, and nonzero noetherian rings have all these p
 $W\to W$ of a vector space $W$ of infinite dimension: the $E$-modules $E$ and $E^2$ are isomorphic, so the module $E$ has a basis with one
 element and a basis with two elements.
 
-This page contains the three conditions ({prf:ref}`def-rank-conditions`) with equivalent forms in terms of matrices and linear
-equations ({prf:ref}`prop-reformulations-of-the-rank-conditions`) and the implications between them
-({prf:ref}`prop-relations-between-the-rank-conditions`); the Orzech property ({prf:ref}`def-orzech-property`), under which
-surjective endomorphisms of finitely generated modules are bijective ({prf:ref}`prop-consequences-of-the-orzech-property`); the
-theorem that left noetherian rings and commutative rings have this property ({prf:ref}`thm-commutative-rings-orzech-property`); rings
-that separate the conditions ({prf:ref}`ex-rings-with-different-rank-conditions`); the cardinality of bases, also of infinite ones
-({prf:ref}`thm-cardinality-of-bases`); the rank of a module over any ring ({prf:ref}`def-rank-of-a-module`), with bounds for
-independent families ({prf:ref}`prop-independent-and-spanning-families` and {prf:ref}`ex-maximal-independent-families`); the rank
-of free modules and of the modules constructed from them ({prf:ref}`prop-rank-of-free-modules`); spanning families with as many
-elements as the rank ({prf:ref}`prop-spanning-families-of-rank-many-elements`); and the ranks of submodules and quotients
-({prf:ref}`prop-rank-of-submodules-and-quotients`).
+This page contains the three conditions ({prf:ref}`def-rank-conditions`) with equivalent forms in terms of matrices and linear equations
+({prf:ref}`prop-reformulations-of-the-rank-conditions`) and the implications between them
+({prf:ref}`prop-relations-between-the-rank-conditions`); the Orzech property ({prf:ref}`def-orzech-property`), under which surjective
+endomorphisms of finitely generated modules are bijective ({prf:ref}`prop-consequences-of-the-orzech-property`); the theorem that left
+noetherian rings and commutative rings have this property ({prf:ref}`thm-commutative-rings-orzech-property`); rings that separate the
+conditions ({prf:ref}`ex-rings-with-different-rank-conditions`); the cardinality of bases, also of infinite ones
+({prf:ref}`thm-cardinality-of-bases`); the rank of a module over any ring ({prf:ref}`def-rank-of-a-module`), with bounds for independent
+families ({prf:ref}`prop-independent-and-spanning-families` and {prf:ref}`ex-maximal-independent-families`); the rank of free modules and of
+the modules constructed from them ({prf:ref}`prop-rank-of-free-modules`); spanning families with as many elements as the rank
+({prf:ref}`prop-spanning-families-of-rank-many-elements`); the ranks of submodules and quotients
+({prf:ref}`prop-rank-of-submodules-and-quotients`); and the strong rank condition for group rings. The group ring of an amenable group
+inherits this condition from the ring of coefficients ({prf:ref}`prop-group-rings-of-amenable-groups`), and it fails for all other groups
+when the coefficients are in a field ({prf:ref}`thm-strong-rank-condition-for-group-rings`). So over a field it characterises the amenable
+groups ({prf:ref}`cor-amenability-and-the-strong-rank-condition`). {prf:ref}`thm-strong-rank-condition-for-group-rings` is stated without
+proof; for groups with a free subgroup on two generators a short proof is given in {prf:ref}`ex-group-rings-with-free-subgroups`.
 
 **Conventions.** On this page $R$ is a ring with unit element, which need not be commutative and may be the zero ring. A subring
 contains the unit element of the ring, and homomorphisms of rings preserve unit elements. Modules are *left* modules over $R$ unless
@@ -47,12 +51,10 @@ every module is $0$, and every family in it is a basis.
 
 Let $R$ be a ring.
 
-* $R$ has *invariant basis number* if $R^m\cong R^n$ implies $m=n$ for all $m,n\in\mathbb{N}$.
-* $R$ satisfies the *rank condition* if for all $m,n\in\mathbb{N}$ the existence of a surjective linear map $R^n\to R^m$ implies
+- $R$ has *invariant basis number* if $R^m\cong R^n$ implies $m=n$ for all $m,n\in\mathbb{N}$.
+- $R$ satisfies the *rank condition* if for all $m,n\in\mathbb{N}$ the existence of a surjective linear map $R^n\to R^m$ implies $m\leq n$.
+- $R$ satisfies the *left strong rank condition* if for all $m,n\in\mathbb{N}$ the existence of an injective linear map $R^m\to R^n$ implies
   $m\leq n$.
-
-* $R$ satisfies the *left strong rank condition* if for all $m,n\in\mathbb{N}$ the existence of an injective linear map
-  $R^m\to R^n$ implies $m\leq n$.
 
 The zero ring has none of these properties, since its modules $R^0$ and $R^1$ are isomorphic.
 :::
@@ -573,6 +575,114 @@ The inequality in (2) can be strict. Let $K$ be a field and $R=K\times K$, and l
 $(1,0)x=0$ for every $x\in R/N$. So $N$ and $R/N$ have the rank $0$, while $R$ has the rank $1$. The additional hypothesis in (3) cannot be
 omitted either: the $\mathbb{Z}$-module $\mathbb{Z}/6\mathbb{Z}$ has the rank $0$ and is the direct sum of two nonzero submodules.
 
+(sec-strong-rank-condition-of-group-rings)=
+## Group rings
+
+Let $G$ be a group. The elements of the group ring $RG$ ({prf:ref}`def-group-ring`) are the finite sums $\sum_gr_gg$ with $r_g\in R$ and
+$g\in G$, and $rg=gr$ in $RG$ for $r\in R$ and $g\in G$. So $RG$ is free with the basis $G$ both as a left and as a right $R$-module.
+
+:::{prf:proposition} Group rings of amenable groups
+:label: prop-group-rings-of-amenable-groups
+
+Let $R$ be a ring and let $G$ be a group.
+
+1. The map $a=\sum_gr_gg\mapsto a^*=\sum_gr_gg^{-1}$ is an isomorphism of rings from $(RG)^{\mathrm{op}}$ onto the group ring
+   $R^{\mathrm{op}}G$. In particular, if $R$ is commutative, then $(ab)^*=b^*a^*$ for $a,b\in RG$, and $RG$ is isomorphic to
+   $(RG)^{\mathrm{op}}$.
+1. Let $R$ be commutative. For $A=(a_{ij})\in M_{m,n}(RG)$ let $A^*\in M_{n,m}(RG)$ be the matrix with the entry $a_{ji}^*$ in row $i$ and
+   column $j$. Then the linear map $x\mapsto xA$ of left modules, from the rows with $m$ entries in $RG$ to the rows with $n$ entries, is
+   injective if and only if the linear map $y\mapsto A^*y$ of right modules, from the columns with $m$ entries to the columns with $n$
+   entries, is injective. So for given $m$ and $n$ there is an injective linear map $(RG)^m\to(RG)^n$ of left modules if and only if there
+   is one of right modules, and $RG$ satisfies the left strong rank condition if and only if it satisfies the right one.
+1. If $G$ is amenable and $R$ satisfies the left strong rank condition, then $RG$ satisfies the left strong rank condition. The same holds
+   for the right strong rank conditions.
+:::
+
+:::{prf:proof}
+(1) The map is additive and bijective. Let $r,s\in R$ and $g,h\in G$. Then $(sh\cdot rg)^*=(sr)\,g^{-1}h^{-1}$. This is the product of
+$(rg)^*=r\,g^{-1}$ and $(sh)^*=s\,h^{-1}$ in $R^{\mathrm{op}}G$, because the product of $r$ and $s$ in $R^{\mathrm{op}}$ is $sr$. So the map
+is an isomorphism of rings from $(RG)^{\mathrm{op}}$ onto $R^{\mathrm{op}}G$.
+
+(2) Since $R$ is commutative, $R^{\mathrm{op}}=R$, and $(ab)^*=b^*a^*$ and $(a^*)^*=a$ for $a,b\in RG$. For a row $x=(x_1,\dots,x_m)$ let
+$x^*$ be the column with the entries $x_1^*,\dots,x_m^*$. The entry $j$ of $A^*x^*$ is $\sum_ia_{ij}^*x_i^*=\bigl(\sum_ix_ia_{ij}\bigr)^*$,
+so $A^*x^*=(xA)^*$. Since $x\mapsto x^*$ is an additive bijection of the rows onto the columns, the map $x\mapsto xA$ has the kernel $0$ if
+and only if $y\mapsto A^*y$ has. The linear maps of right modules from the columns with $m$ entries to the columns with $n$ entries are the
+maps $y\mapsto By$ with $B\in M_{n,m}(RG)$, and $B=A^*$ for $A=B^*$. This gives the other statements.
+
+(3) First let $R$ satisfy the right strong rank condition. Then $R\neq0$, hence $RG\neq0$. Let $m>n$ and $B\in M_{n,m}(RG)$. We show that
+the map $y\mapsto By$ on the columns with $m$ entries is not injective. This holds for $n=0$ because $RG\neq0$. Let $n\geq1$, and let
+$S\subseteq G$ be a finite non-empty set that contains every $g\in G$ with a nonzero coefficient in one of the entries of $B$. By
+{prf:ref}`thm-amenable-folner` there is a finite non-empty set $F\subseteq G$ with $|sF\mathbin{\triangle}F|<|F|/(n|S|)$ for all $s\in S$.
+The set $SF=\{sf:s\in S,\,f\in F\}$ is contained in the union of $F$ and the sets $sF\setminus F$ with $s\in S$. Hence
+
+$$
+n|SF|\leq n|F|+n\sum_{s\in S}|sF\setminus F|<(n+1)|F|\leq m|F|.
+$$
+
+For a finite set $E\subseteq G$ let $P_E$ be the set of the elements $\sum_gr_gg$ of $RG$ with $r_g=0$ for all $g\notin E$. It is a free
+right $R$-module with a basis of $|E|$ elements. The map $y\mapsto By$ is $R$-linear, and it maps the columns with $m$ entries in $P_F$ to
+columns with $n$ entries in $P_{SF}$. These columns form free right $R$-modules with bases of $m|F|$ and of $n|SF|$ elements. Since
+$m|F|>n|SF|$, the map is not injective on the columns with entries in $P_F$.
+
+Now let $R$ satisfy the left strong rank condition. Then $R^{\mathrm{op}}$ satisfies the right one, and so does $R^{\mathrm{op}}G$ by what
+we have proved. By (1) the ring $(RG)^{\mathrm{op}}$ is isomorphic to $R^{\mathrm{op}}G$ and satisfies it as well, and this means that $RG$
+satisfies the left strong rank condition.
+:::
+
+:::{prf:example} Groups with free subgroups
+:label: ex-group-rings-with-free-subgroups
+
+Let $K$ be a nonzero commutative ring, and let $G$ be a group with a free subgroup $H$ that has a basis of two elements $a$ and $b$. Then
+
+$$
+(KG)^2\to KG,\qquad(x,y)\mapsto x(a-1)+y(b-1),
+$$
+
+is an injective linear map of left modules. So $KG$ satisfies neither the left nor the right strong rank condition. But $KG$ satisfies the
+rank condition and has invariant basis number, as the group ring over $K$ of every group does.
+:::
+
+:::{prf:proof}
+Let $T\subseteq G$ be a set with exactly one element in each coset $gH$. Every $x\in KG$ can be written in exactly one way as a finite sum
+$x=\sum_{t\in T}tx_t$ with $x_t\in KH$. Let $x(a-1)+y(b-1)=0$, that is, $\sum_{t\in T}t\bigl(x_t(a-1)+y_t(b-1)\bigr)=0$. The factors
+$x_t(a-1)+y_t(b-1)$ are in $KH$, so all of them are $0$. By {prf:ref}`prop-homology-free-groups`(1) the family of the two elements $a-1$ and
+$b-1$ is linearly independent in the left module $KH$. So $x_t=y_t=0$ for every $t$, and $x=y=0$. The left strong rank condition fails for
+$KG$ since $2>1$, and the right one fails by {prf:ref}`prop-group-rings-of-amenable-groups`(2).
+
+For every group $G$ the map $\sum_gr_gg\mapsto\sum_gr_g$ is a homomorphism of rings $KG\to K$, and $K$ satisfies the rank condition by
+{prf:ref}`thm-commutative-rings-orzech-property`(3). So $KG$ satisfies it and has invariant basis number by
+{prf:ref}`prop-relations-between-the-rank-conditions`(1) and (4).
+:::
+
+:::{prf:theorem} Group rings of groups that are not amenable
+:label: thm-strong-rank-condition-for-group-rings
+
+Let $G$ be a group that is not amenable. Then there is an integer $n\geq2$ such that for every field $K$ there are an injective linear map
+$(KG)^n\to(KG)^{n-1}$ of left $KG$-modules and an injective linear map $(KG)^n\to(KG)^{n-1}$ of right $KG$-modules. In particular $KG$
+satisfies neither the left nor the right strong rank condition.
+:::
+
+This theorem is stated without proof. It suffices to have the map for the modules on one side, since
+{prf:ref}`prop-group-rings-of-amenable-groups`(2) then gives a map with the same $n$ for the other side. If $G$ has a free subgroup with a
+basis of two elements, then $n=2$ is possible by {prf:ref}`ex-group-rings-with-free-subgroups`. Not every group that is not amenable has
+such a subgroup (see also the History of [](#sec-amenable-groups)).
+
+:::{prf:corollary} Amenability and the strong rank condition
+:label: cor-amenability-and-the-strong-rank-condition
+
+For a group $G$ the following conditions are equivalent.
+
+- (a) The group $G$ is amenable.
+- (b) For every field $K$ the ring $KG$ satisfies the left and the right strong rank condition.
+- (c) For some field $K$ the ring $KG$ satisfies the left or the right strong rank condition.
+:::
+
+:::{prf:proof}
+A field satisfies the strong rank condition on both sides by {prf:ref}`thm-commutative-rings-orzech-property`(3), so (a) implies (b) by
+{prf:ref}`prop-group-rings-of-amenable-groups`(3). Condition (b) implies (c), and (c) implies (a) by
+{prf:ref}`thm-strong-rank-condition-for-group-rings`.
+:::
+
 % history
 
 Crisp writes that Dieudonné and Everett pointed out in papers of 1942 that the ring of the infinite integral matrices with finitely many
@@ -594,31 +704,43 @@ them is infinite (p. 113, footnote 3 of {cite}`Leavitt1962`). Wisbauer derives t
 shows that nonzero commutative rings have invariant basis number (12.18, p. 103 of {cite}`Wisbauer1991`).
 
 Lorensen and Öinert write that Cohn introduced the rank condition in 1966, and that the two strong rank conditions were, as they believe,
-first formulated by Lam in 1999 (p. 2 of {cite}`LorensenOinert2026`). A ring with the rank condition is also said to have unbounded generating
-number, because of the last condition in {prf:ref}`prop-reformulations-of-the-rank-conditions`(2)
-(p. 2 and Proposition 2.2, p. 12 of {cite}`LorensenOinert2024`). Kropholler and Lorensen, who state the strong rank condition as a property of
-systems of linear equations (Proposition 1.3, p. 5 of {cite}`KrophollerLorensen2019`), record that a domain satisfies it if and only if it is an
-Ore domain on the same side (Proposition 1.5, p. 5 of {cite}`KrophollerLorensen2019`). They prove that a ring which is strongly graded by a group
-$G$ and whose base ring is a domain satisfies the strong rank condition if and only if its base ring does and $G$ is amenable
-(Theorem A, p. 2 of {cite}`KrophollerLorensen2019`). For group rings of amenable groups over fields they refer to Ceccherini-Silberstein and
-Coornaert, and for the converse to Bartholdi (pp. 1–2 of {cite}`KrophollerLorensen2019`).
+first formulated by Lam in 1999 (p. 2 of {cite}`LorensenOinert2026`). A ring with the rank condition is also said to have unbounded
+generating number, because of the last condition in {prf:ref}`prop-reformulations-of-the-rank-conditions`(2) (p. 2 and Proposition 2.2, p.
+12 of {cite}`LorensenOinert2024`). Kropholler and Lorensen, who state the strong rank condition as a property of systems of linear equations
+(Proposition 1.3, p. 5 of {cite}`KrophollerLorensen2019`), record that a domain satisfies it if and only if it is an Ore domain on the same
+side (Proposition 1.5, p. 5 of {cite}`KrophollerLorensen2019`). They prove that a ring which is strongly graded by a group $G$ and whose
+base ring is a domain satisfies the strong rank condition if and only if its base ring does and $G$ is amenable (Theorem A, p. 2 of
+{cite}`KrophollerLorensen2019`). For group rings of amenable groups over fields they refer to Ceccherini-Silberstein and Coornaert, and for
+the converse to Bartholdi (pp. 1–2 of {cite}`KrophollerLorensen2019`). {prf:ref}`prop-group-rings-of-amenable-groups`(3) is a case of their
+result on rings graded by amenable groups (Proposition A, p. 2 of {cite}`KrophollerLorensen2019`).
 
-The name of the property in {prf:ref}`def-orzech-property` is that of the formalisation. Orzech proved the property for commutative
-rings in 1971, as Djoković and Ribenboim report ((p. 515 of {cite}`Djokovic1973`); (pp. 19-01 and 19-03 of {cite}`Ribenboim1971`)). Ribenboim adds
-that Vasconcelos and Strooker had proved special cases before (p. 19-01 of {cite}`Ribenboim1971`). Djoković and Ribenboim studied the rings
-with this property, which they call left $\Pi_1$-rings and $(\pi)$-rings. Djoković proved that left noetherian rings have it and that it
-is inherited by direct limits, and he derived the commutative case from this; the proof of the theorem on direct limits that he prints is
-due to Ribenboim (pp. 513–515 of {cite}`Djokovic1973`). He notes that his Corollary 2, which is contained in
-{prf:ref}`prop-spanning-families-of-rank-many-elements`(1), corresponds to a corollary of Orzech (p. 515 of {cite}`Djokovic1973`). The
-proof of {prf:ref}`thm-commutative-rings-orzech-property` follows theirs. Ribenboim also shows that a free module over a $(\pi)$-ring with a
-basis of $m$ elements has no free submodule with a basis of more than $m$ elements, and that $xy=1$ implies $yx=1$ in every ring that is a
+The relation between amenability and the strong rank condition came to light in the study of linear cellular automata (p. 1 of
+{cite}`KrophollerLorensen2019`). Bartholdi showed, in a paper that the journal received in 2016 and printed in 2019, that every group that
+is not amenable has a cellular automaton with Gardens of Eden and without mutually erasable patterns, and that this automaton can be linear
+over a field (Abstract, p. 3191, and Theorem 1.1, p. 3192 of {cite}`Bartholdi2019`). In a paper of 2017 he stated the result in the form of
+{prf:ref}`thm-strong-rank-condition-for-group-rings`, with one $n$ for all fields (Theorem 1.1, p. 1419, and Section 3, p. 1423 of
+{cite}`Bartholdi2017`). There the side of the modules is not named, and {prf:ref}`prop-group-rings-of-amenable-groups`(2) shows that it does
+not matter. In an appendix to the paper of 2019 Kielak proved that a group ring without zero divisors over a field is an Ore domain if and
+only if the group is amenable, and he attributes the implication for amenable groups to Tamari (Theorem A.1, p. 3196 of
+{cite}`Bartholdi2019`). The map in {prf:ref}`ex-group-rings-with-free-subgroups` is in the paper of Kropholler and Lorensen, who also recall
+the conjecture that for integral group rings $n=2$ suffices for every group that is not amenable (p. 3 of {cite}`KrophollerLorensen2019`).
+
+The name of the property in {prf:ref}`def-orzech-property` is that of the formalisation. Orzech proved the property for commutative rings in
+1971, as Djoković and Ribenboim report (p. 515 of {cite}`Djokovic1973`; pp. 19-01 and 19-03 of {cite}`Ribenboim1971`). Ribenboim adds that
+Vasconcelos and Strooker had proved special cases before (p. 19-01 of {cite}`Ribenboim1971`). Djoković and Ribenboim studied the rings with
+this property, which they call left $\Pi_1$-rings and $(\pi)$-rings. Djoković proved that left noetherian rings have it and that it is
+inherited by direct limits, and he derived the commutative case from this; the proof of the theorem on direct limits that he prints is due
+to Ribenboim (pp. 513–515 of {cite}`Djokovic1973`). He notes that his Corollary 2, which is contained in
+{prf:ref}`prop-spanning-families-of-rank-many-elements`(1), corresponds to a corollary of Orzech (p. 515 of {cite}`Djokovic1973`). The proof
+of {prf:ref}`thm-commutative-rings-orzech-property` follows theirs. Ribenboim also shows that a free module over a $(\pi)$-ring with a basis
+of $m$ elements has no free submodule with a basis of more than $m$ elements, and that $xy=1$ implies $yx=1$ in every ring that is a
 finitely generated module over a $(\pi)$-ring ((f) and (h), p. 19-03 of {cite}`Ribenboim1971`). This gives item (4) of
-{prf:ref}`prop-consequences-of-the-orzech-property` and, for the rings of matrices, that $R$ is stably finite. Nahlus calls the rings with the property for left and for
-right modules basic rings, and derives consequences such as items (2) and (3) of
-{prf:ref}`prop-consequences-of-the-orzech-property` (pp. 8–10 of {cite}`Nahlus2016`). The Stacks Project has direct proofs for
-commutative rings that surjective endomorphisms of finitely generated modules are injective and that a linear map from $R^n$ to a module
-with fewer than $n$ generators is not injective (Tags 05G8 and 05WI of {cite}`StacksProject`); it derives from the second statement that
-nonzero commutative rings have invariant basis number (Tag 0FJ7 of {cite}`StacksProject`).
+{prf:ref}`prop-consequences-of-the-orzech-property` and, for the rings of matrices, that $R$ is stably finite. Nahlus calls the rings with
+the property for left and for right modules basic rings, and derives consequences such as items (2) and (3) of
+{prf:ref}`prop-consequences-of-the-orzech-property` (pp. 8–10 of {cite}`Nahlus2016`). The Stacks Project has direct proofs for commutative
+rings that surjective endomorphisms of finitely generated modules are injective and that a linear map from $R^n$ to a module with fewer than
+$n$ generators is not injective (Tags 05G8 and 05WI of {cite}`StacksProject`); it derives from the second statement that nonzero commutative
+rings have invariant basis number (Tag 0FJ7 of {cite}`StacksProject`).
 
 Lazarus studied in 1973 for which modules over a commutative ring all maximal linearly independent families have the same cardinality. He
 proved it for free modules with an infinite basis, with the argument of {prf:ref}`prop-independent-and-spanning-families`(3)
@@ -630,22 +752,22 @@ The papers of Crisp and of Nahlus are preprints that have not been refereed.
 
 % formalisation-note
 
-The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra`, unless another one is named. The
-conditions are in `InvariantBasisNumber.lean` (by Markus Himmel and Kim Morrison), `Matrix/InvariantBasisNumber.lean`
-(by Kim Morrison), and `Matrix/ToLin.lean` (by Johannes Hölzl, Patrick Massot, Casper Putz, and Anne Baanen), and the Orzech
-property is in `Mathlib/RingTheory/OrzechProperty.lean` (by Jz Pan), `Mathlib/RingTheory/Noetherian/Orzech.lean` (by
-Mario Carneiro and Kevin Buzzard), and `Mathlib/RingTheory/FiniteType.lean` (by Johan Commelin). The strong rank condition for
-commutative rings is in `FreeModule/StrongRankCondition.lean` (by Riccardo Brasca). Bases are compared in
-`Basis/Cardinality.lean` (by Johannes Hölzl, Mario Carneiro, Alexander Bentkamp, and Kim Morrison) and
-`Dimension/StrongRankCondition.lean` (by Kim Morrison). The rank is in the other files of `Dimension`:
-`Basic.lean` and `Finite.lean` (by Mario Carneiro, Johannes Hölzl, Sander Dahmen, and Kim Morrison),
-`Constructions.lean` (by the same authors with Chris Hughes and Anne Baanen), `Free.lean` (by Riccardo Brasca), and
-`OrzechProperty.lean` (by Anne Baanen and Junyan Xu), with the rank of modules of linear maps in
-`FreeModule/Finite/Matrix.lean` (by Riccardo Brasca). The basis of a free $S$-module over $R$ is in
-`Mathlib/RingTheory/AlgebraTower.lean` (by Kenny Lau). Mathlib uses left modules, as this page does, and states most of these
-results for semirings. Its rank is the supremum over linearly independent subsets, as in {prf:ref}`def-rank-of-a-module`, and it is
-$1$ over the zero ring. Next to the cardinal `Module.rank` there is the natural number `Module.finrank`, which is $0$ if the
-rank is infinite. The implications between the conditions are instances of type classes, some of which have no name. Two links are to Tau
-Ceti (by the Tau Ceti contributors): the descent of the rank condition along a homomorphism of rings is in
-`TauCeti/LinearAlgebra/InvariantBasisNumber.lean`, and the rank of a direct sum of finitely many free submodules is in
-`TauCeti/LinearAlgebra/Dimension/DirectSum.lean`.
+The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra`, unless another one is named. The conditions
+are in `InvariantBasisNumber.lean` (by Markus Himmel and Kim Morrison), `Matrix/InvariantBasisNumber.lean` (by Kim Morrison), and
+`Matrix/ToLin.lean` (by Johannes Hölzl, Patrick Massot, Casper Putz, and Anne Baanen), and the Orzech property is in
+`Mathlib/RingTheory/OrzechProperty.lean` (by Jz Pan), `Mathlib/RingTheory/Noetherian/Orzech.lean` (by Mario Carneiro and Kevin Buzzard), and
+`Mathlib/RingTheory/FiniteType.lean` (by Johan Commelin). The strong rank condition for commutative rings is in
+`FreeModule/StrongRankCondition.lean` (by Riccardo Brasca). Bases are compared in `Basis/Cardinality.lean` (by Johannes Hölzl, Mario
+Carneiro, Alexander Bentkamp, and Kim Morrison) and `Dimension/StrongRankCondition.lean` (by Kim Morrison). The rank is in the other files
+of `Dimension`: `Basic.lean` and `Finite.lean` (by Mario Carneiro, Johannes Hölzl, Sander Dahmen, and Kim Morrison), `Constructions.lean`
+(by the same authors with Chris Hughes and Anne Baanen), `Free.lean` (by Riccardo Brasca), and `OrzechProperty.lean` (by Anne Baanen and
+Junyan Xu), with the rank of modules of linear maps in `FreeModule/Finite/Matrix.lean` (by Riccardo Brasca). The basis of a free $S$-module
+over $R$ is in `Mathlib/RingTheory/AlgebraTower.lean` (by Kenny Lau). Mathlib uses left modules, as this page does, and states most of these
+results for semirings. Its rank is the supremum over linearly independent subsets, as in {prf:ref}`def-rank-of-a-module`, and it is $1$ over
+the zero ring. Next to the cardinal `Module.rank` there is the natural number `Module.finrank`, which is $0$ if the rank is infinite. The
+implications between the conditions are instances of type classes, some of which have no name. Two links are to Tau Ceti (by the Tau Ceti
+contributors): the descent of the rank condition along a homomorphism of rings is in `TauCeti/LinearAlgebra/InvariantBasisNumber.lean`, and
+the rank of a direct sum of finitely many free submodules is in `TauCeti/LinearAlgebra/Dimension/DirectSum.lean`. For group rings only the
+isomorphism in {prf:ref}`prop-group-rings-of-amenable-groups`(1) was found, in `Mathlib/Algebra/MonoidAlgebra/Opposite.lean` (by Johannes
+Hölzl, Yury Kudryashov, and Kim Morrison). The relation between amenability and the strong rank condition was not found in Mathlib or in Tau
+Ceti.

@@ -701,10 +701,44 @@ way upstream").
   begins with the lines of the base, unchanged and in order, and each tag added
   since lies in the block of its label's area. To resolve a conflict in
   `latex/tags`, take the base's file (`git checkout origin/main -- latex/tags`) and
-  run `tags.py assign`; run `tags.py check --base origin/main` before pushing.
+  run `tags.py assign`; run `tags.py check --base origin/main` before pushing. To
+  change no more of the branch's tags than must change, see "Several open branches" below.
   `tags.py check` also fails unless each area of `layout.PARTS` has its `\input`
   line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, once each
   and in the same order.
+* **Several open branches: tags and labels.** `tags.py check` sees one branch and its base, so
+  two open branches can each pass and still collide. In two ways: they give *one tag to two
+  labels*, or *one label to two items*, perhaps under tags that are all different.
+  `latex/tools/tag_preflight.py` compares them before one is merged. It reads commits only:
+
+  ```sh
+  git fetch origin main formal-data pull/12/head:refs/pr/12 pull/15/head:refs/pr/15
+  python3 latex/tools/tag_preflight.py --base origin/main --certificates origin/formal-data \
+      --sibling '#12' refs/pr/12 --candidate refs/pr/15 --name '#15'
+  ```
+
+  Give the branches in the order in which they are to be merged, and for a branch made from
+  another its parent, as `--candidate-base` or the third word of `--sibling`.
+  - *Who gives tags.* Tags on a branch are **provisional** until it is merged, and so are those
+    that the program forecasts. Merge one branch at a time, and let whoever merges give the tags,
+    on the latest `main`. Never pick a tag by hand, fill a gap in a block or reserve tags in
+    another file: `latex/tags` is the only register.
+  - *A tag that is taken* (`tag-collision`). The branch merged first keeps it. In the merge of
+    the other, `--base origin/main --candidate REF --certificates origin/formal-data
+    --write-ledger latex/tags` writes the lines of `main`, byte for byte, and after them those
+    of the branch that do not collide. Then run `tags.py assign` and
+    `tags.py check --base origin/main`.
+  - *A label that is taken* (`label-conflict`, `independent-definitions`). No new tag mends it:
+    decide first whether the two are one item. If they are, keep one and cite it. If not, rename
+    the label that no published page has, in both versions, in every `\uses` and `\ref`, in
+    `formal/links/` and on its line of `latex/tags`, which keeps its tag; then run
+    `formal/tools/ledger.py`. A published label is never renamed for this.
+  - *A tag in use* (`binding-in-use`). A certificate, or a file of the branch, already names
+    it. Stop, and look at each use. A signed certificate is never edited.
+  - *When the answer expires.* The line `state` is a digest of the base, the branches, their
+    order and the certificates. Just before the merge, fetch and run the program again with
+    `--expect STATE`: it fails if any of them has changed, and then the tags are given anew.
+  - Conflicts in `formal/links/` need the same care: formal/README.md, "Merging the links".
 * **One `\label` per item.** plasTeX keeps only the last label of an item, so a
   `\uses` of another one is lost and the dependency drops out of the proof
   trees. `tags.py check` fails on an item with two labels.

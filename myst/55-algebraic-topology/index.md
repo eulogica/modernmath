@@ -36,8 +36,8 @@ in it. Permanent tags assigned in this area begin with X.
   homotopies of simplicial maps, the fundamental groupoid and the homotopy groups of a Kan
   complex, extra degeneracies and Čech nerves, the homology of simplicial sets, Cartesian
   closed categories of topological spaces, abstract simplicial complexes and their
-  homology, nonsingular simplicial sets and subdivision, and semisimplicial and augmented
-  simplicial objects.
+  homology, nonsingular simplicial sets and subdivision, semisimplicial and augmented
+  simplicial objects, and the homology of order complexes.
 
 The page on homotopy groups contains the notions that the
 other pages use. The
