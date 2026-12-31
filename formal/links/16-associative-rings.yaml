@@ -1927,3 +1927,195 @@ thm:normal-form-in-free-products-of-algebras:
       the basis in (3) were found neither in Tau Ceti nor in Mathlib; both follow from
       (1).
     checked: 2026-12-27
+
+prop:group-rings-of-amenable-groups:
+  - decl: MonoidAlgebra.opRingEquiv
+    match: partial
+    note: >-
+      Only the isomorphism in (1), in the form that the opposite of the monoid ring R[M] is the monoid
+      ring of the opposite monoid over the opposite ring, for a semiring R. For a group G the map
+      g ↦ g⁻¹ identifies the opposite group with G. The statements (2) and (3) on the strong rank
+      condition are not formalised.
+    checked: 2026-12-29
+
+def:tensor-product-over-an-associative-ring:
+  - decl: [TauCeti.BalancedTensorProduct, TauCeti.BalancedTensorProduct.tmul]
+    source: tauceti
+    match: definition
+    note: >-
+      Items (2) and, inside the definition, the balancing relation of (1). The code takes
+      a commutative ring k, and divides the tensor product of M and N over k by the
+      relations xa ⊗ y = x ⊗ ay for a in the ring A. For k = ℤ this is the tensor product
+      of the page. Right A-modules are modules over the opposite ring of A. Bimodules, item
+      (3), are expressed in the code by actions that commute.
+    checked: 2026-12-29
+
+prop:tensor-product-over-an-associative-ring:
+  - decl: [TauCeti.BalancedTensorProduct.liftEquiv, TauCeti.BalancedTensorProduct.map_comp, TauCeti.BalancedTensorProduct.rid, TauCeti.BalancedTensorProduct.lid, TauCeti.BalancedTensorProduct.assoc, Module.Basis.balancedTensorProductEquiv, TauCeti.BalancedTensorProduct.tensorProductEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      For k = ℤ these are the universal property (1), the compatibility with composition
+      in (2), the isomorphisms of (3) for the ring as a module, the associativity (4), the
+      coordinates of (5) for a free right module in the first variable, and the comparison
+      with the tensor product over a commutative ring in (7). Direct sums of arbitrary
+      modules in (5), the right exactness (6), and the opposite ring in (7) are not among
+      these declarations.
+    checked: 2026-12-29
+
+def:flat-module-over-an-associative-ring:
+  - decl: TauCeti.Module.BalancedFlat
+    source: tauceti
+    match: definition
+    note: >-
+      For left modules M over a ring A. The code requires that I ⊗ M → A ⊗ M is injective
+      for every finitely generated right ideal I of A. This is condition (2) of
+      Theorem~\ref{thm:equational-criterion-over-associative-rings} with the sides
+      exchanged, and TauCeti.Module.balancedFlat_tfae proves that it is equivalent to the
+      definition of the page. TauCeti.Module.balancedFlat_iff_flat shows that over a
+      commutative ring it is the flatness of Mathlib.
+    checked: 2026-12-29
+
+prop:flatness-and-tor:
+  - decl: [TauCeti.Module.balancedFlat_tfae, TauCeti.Module.BalancedFlat.isZero_balancedTor_succ]
+    source: tauceti
+    match: partial
+    note: >-
+      For left modules, with the ring and the modules in one universe. The first
+      declaration contains the equivalence of flatness, of the preservation of injective
+      homomorphisms, and of the vanishing of Tor in degree 1. The second one gives the
+      vanishing of Tor in all positive degrees. The exactness (2) in the middle of a
+      sequence is not stated.
+    checked: 2026-12-29
+
+prop:sums-and-summands-of-flat-modules:
+  - decl: [TauCeti.Module.BalancedFlat.directSum_iff, TauCeti.Module.BalancedFlat.of_retract]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for left modules. Items (2) and (3), on projective modules and on
+      semisimple rings, are not among these declarations.
+    checked: 2026-12-29
+
+prop:flat-modules-in-exact-sequences:
+  - decl: TauCeti.Module.balancedFlat_iff_of_exact
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for left modules. The exactness of the tensored sequence in (1) is not
+      stated.
+    checked: 2026-12-29
+
+thm:equational-criterion-over-associative-rings:
+  - decl: [TauCeti.Module.balancedFlat_iff_equational_criterion, TauCeti.Module.balancedFlat_tfae]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1), (2), (3), and (4), for left modules. The first declaration
+      is the equivalence of (2), which is the definition of flatness in the code, and of
+      the criterion (4) with one relation. The second one contains (1) and (3), with the
+      ring and the module in one universe. The form (5) with several relations is not
+      stated.
+    checked: 2026-12-29
+
+cor:finitely-presented-flat-modules:
+  - decl: [TauCeti.ModCat.Flat.projective_of_isFinitelyPresentedFunctor, TauCeti.Module.balancedFlat_lazard_tfae]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which F is free of finite rank, that is, in which M is finitely
+      presented. The first declaration is about modules over an essentially small
+      preadditive category. The second one contains, for a left module M over a ring, that
+      M is flat if and only if every homomorphism from a finitely presented module to M
+      factors through a finite free module. For a finitely presented flat module and its
+      identity map this gives the assertion. The corollary allows a projective module F
+      that is not finitely generated.
+    checked: 2026-12-29
+
+def:flat-dimension:
+  - decl: [TauCeti.ModCat.HasFlatDimensionLT, TauCeti.ModCat.flatDimension]
+    source: tauceti
+    match: definition
+    note: >-
+      For modules over an essentially small preadditive category. The left modules over a
+      ring correspond to the case of one object. The code defines the flat dimension by
+      the vanishing of Tor for cyclic modules in the other variable, and
+      TauCeti.ModCat.hasFlatDimensionLE_tfae shows that this is equivalent to the existence
+      of a flat resolution of length at most n. The zero module has the flat dimension −∞
+      in the code and on the page.
+    checked: 2026-12-29
+
+prop:flat-dimension-and-tor:
+  - decl: [TauCeti.ModCat.hasFlatDimensionLE_tfae, CategoryTheory.ShortComplex.ShortExact.hasFlatDimensionLT_X₃_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For modules over an essentially small preadditive category. The first declaration is
+      the equivalence of (a), (b), and (c) in item (2), and of (d) for the syzygies of
+      projective resolutions instead of flat ones. The second one is the consequence of
+      item (1) for the flat dimensions of L and M. The isomorphism of the groups Tor in (1)
+      is not part of these declarations.
+    checked: 2026-12-29
+
+def:global-dimension-of-a-ring:
+  - decl: [TauCeti.globalDimension, TauCeti.globalDimension_eq_bot_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The code takes left modules, so its global dimension of a ring is the left global dimension of this page. The supremum is taken in WithBot of the
+      extended natural numbers over the modules in a universe v, and the second declaration says that it is the bottom element exactly for the zero ring, if the ring is
+      small in this universe.
+    checked: 2026-12-29
+
+prop:global-dimension-zero:
+  - decl: TauCeti.globalDimension_eq_zero_iff
+    source: tauceti
+    match: same
+    note: >-
+      For the left global dimension. Since a ring is left semisimple if and only if it is right semisimple, this is the same condition.
+    checked: 2026-12-29
+
+ex:global-dimension-of-principal-ideal-domains:
+  - decl: TauCeti.globalDimension_eq_one_of_isDedekindDomain
+    source: tauceti
+    match: general
+    note: >-
+      The code proves that every Dedekind domain that is not a field has global dimension 1. Principal ideal domains are Dedekind domains.
+    checked: 2026-12-29
+
+prop:global-dimension-and-equivalences:
+  - decl: [CategoryTheory.Equivalence.projectiveDimension_functor_obj, CategoryTheory.Equivalence.globalDimension_eq, TauCeti.globalDimension_matrix]
+    source: tauceti
+    match: general
+    note: >-
+      The first two declarations are for equivalences of arbitrary abelian categories, and give the statement for categories of modules. The last one is
+      the assertion on matrix rings, for left modules and any nonempty finite index set.
+    checked: 2026-12-29
+
+prop:global-dimension-and-nilpotent-ideals:
+  - decl: TauCeti.globalDimension_eq_projectiveDimension_quotient_jacobson
+    source: tauceti
+    match: partial
+    note: >-
+      The code proves the displayed formula for left modules over a semiprimary ring, with the Jacobson radical as the ideal; a nilpotent ideal with a
+      semisimple quotient is the Jacobson radical. The assertion on simple modules is not part of the declaration.
+    checked: 2026-12-29
+
+thm:global-dimension-from-tor:
+  - decl: TauCeti.ModCat.hasProjectiveDimensionLE_iff_isZero_tor
+    source: tauceti
+    match: partial
+    note: >-
+      The code proves the first assertion of item (1) for left modules over an essentially small left perfect preadditive category, with one Tor group for each object
+      of the category. A semiprimary ring is the case of a category with one object. Item (2), on the groups Tor of the semisimple quotient with
+      itself, is not part of the declaration.
+    checked: 2026-12-29
+
+cor:left-and-right-global-dimension:
+  - decl: TauCeti.globalDimension_mulOpposite
+    source: tauceti
+    match: related
+    note: >-
+      The code proves the equality of the left and the right global dimension for rings that are left and right Noetherian. Semiprimary rings need not be
+      Noetherian on either side, so neither statement contains the other.
+    checked: 2026-12-29

@@ -396,6 +396,11 @@
       The commutative ones are the algebras \(C_0(X)\) of continuous functions.
       [The enveloping von Neumann algebra](46-functional-analysis/32-w-star-algebras)
       of a C*-algebra connects the two theories.
+    - >-
+      Matrices over a von Neumann algebra form a von Neumann algebra again. It follows that
+      finitely generated submodules of free modules over a von Neumann algebra are
+      projective, and a trace gives them a
+      [dimension](46-functional-analysis/153-matrices-over-von-neumann-algebras).
   start:
     - heading: C*-algebras
       entries:

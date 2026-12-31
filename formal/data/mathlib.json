@@ -61036,6 +61036,38 @@
    "start": 241,
    "kind": "theorem"
   },
+  "Group.IsVirtuallyCyclic": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 47,
+   "end": 48,
+   "start": 45,
+   "kind": "class"
+  },
+  "Group.IsVirtuallyCyclic.exists_isCyclic_and_finiteIndex_and_normal": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 65,
+   "end": 68,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "Group.IsVirtuallyCyclic.of_injective": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 88,
+   "end": 91,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "Group.IsVirtuallyCyclic.of_surjective": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 80,
+   "end": 84,
+   "start": 77,
+   "kind": "theorem"
+  },
   "Group.Presentation": {
    "file": "Mathlib/GroupTheory/Presentation.lean",
    "module": "Mathlib.GroupTheory.Presentation",
@@ -105231,6 +105263,14 @@
    "line": 279,
    "end": 286,
    "start": 270,
+   "kind": "def"
+  },
+  "MonoidAlgebra.opRingEquiv": {
+   "file": "Mathlib/Algebra/MonoidAlgebra/Opposite.lean",
+   "module": "Mathlib.Algebra.MonoidAlgebra.Opposite",
+   "line": 33,
+   "end": 40,
+   "start": 28,
    "kind": "def"
   },
   "MonoidAlgebra.single_mul_single": {

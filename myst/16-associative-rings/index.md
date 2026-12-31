@@ -16,10 +16,11 @@ keep it.
   category theory and of logic.
 * [16Dxx Modules, bimodules and ideals in associative algebras](https://modernmath.com/msc/16Dxx/):
   quotient modules and projections, the invariant basis number, simple and semisimple
-  modules, the Wedderburn–Artin theorem, and the Jacobson density theorem.
+  modules, the Wedderburn–Artin theorem, the Jacobson density theorem, and flat modules.
 * [16Exx Homological methods in associative algebras](https://modernmath.com/msc/16Exx/):
   von Neumann regular rings, the lattice of their principal right ideals with von
-  Neumann's coordinatisation theorem, unit-regular rings, and separative exchange rings.
+  Neumann's coordinatisation theorem, unit-regular rings, separative exchange rings, and
+  projective and global dimension.
 * [16Gxx Representation theory of associative rings and algebras](https://modernmath.com/msc/16Gxx/):
   the representation theory of Artinian rings, quivers, partially ordered sets, and
   orders, representation type, and Auslander–Reiten sequences.
