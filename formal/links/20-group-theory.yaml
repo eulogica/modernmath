@@ -2446,3 +2446,71 @@ lem:paths-without-backtracking-in-a-tree:
       closed path without backtracking is empty, which is a consequence of the absence of circuits proved in this lemma. The declaration does not contain that the vertices of the path are
       distinct, nor the assertion on the removal of pairs of edges.
     checked: 2026-12-29
+
+def:residually-finite:
+  - decl: Group.ResiduallyFinite
+    match: definition
+    note: >-
+      In Mathlib a group is residually finite if the intersection of its normal subgroups of finite index is trivial. This is
+      condition (2) of Proposition~\ref{prop:residually-finite-characterisations}, which is equivalent to the definition here.
+      Mathlib also has the version for additive groups.
+    checked: 2026-12-29
+
+prop:residually-finite-characterisations:
+  - decl: [Group.residuallyFinite_iff_exists_finiteIndexNormalSubgroup, Group.residuallyFinite_iff_exists_finiteIndex,
+      Group.residuallyFinite_iff_forall_finiteIndex, Group.residuallyFinite_of_forall_exists_finite_monoidHom,
+      ProfiniteGrp.ProfiniteCompletion.etaFn_injective_iff_residuallyFinite]
+    match: partial
+    note: >-
+      The equivalence of (1), (2), (3), and (6). The fourth declaration is the implication from (1) to (2), and the converse is
+      given by the quotient map to the finite group G/N. Conditions (4) and (5) are not in these declarations.
+    checked: 2026-12-29
+
+prop:free-groups-residually-finite:
+  - decl: [FreeGroup.instResiduallyFinite, FreeGroup.exists_normal_isPGroup_quotient_notMem]
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence, for a free group on any type. The proof in Lean is different: it uses matrices over the field with p
+      elements and gives, for every prime number p, a finite quotient that is a p-group. The homomorphism to the permutations of
+      n + 1 points is not in the code.
+    checked: 2026-12-29
+
+prop:sln-residually-finite:
+  - decl: [TauCeti.SpecialLinearGroup.principalCongruenceSubgroup, TauCeti.SpecialLinearGroup.etaFn_mem_congruenceKernel_iff_eq_one]
+    source: tauceti
+    match: partial
+    note: >-
+      For the group SL(n, A) over a commutative ring A whose quotients by nonzero ideals are finite, such as the integers. The first
+      declaration is the kernel of the reduction modulo a nonzero ideal, as a normal subgroup of finite index. The second says, for an
+      integral domain A that is not a field, that only the unit matrix is in all these kernels. The groups GL(n, ℤ), the bounds for the
+      index, and the intersection over an arbitrary infinite set of moduli are not in the code.
+    checked: 2026-12-29
+
+lem:homomorphisms-to-a-finite-group:
+  - decl: IsMulFG.finite_monoidHom
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) without the bound: there are finitely many homomorphisms from a finitely generated set with a multiplication and a unit
+      element to a finite one. Every finitely generated group satisfies the hypothesis, with the generators and their inverses.
+    checked: 2026-12-29
+
+thm:residually-finite-hopfian:
+  - decl: Group.ResiduallyFinite.injective_of_surjective
+    source: tauceti
+    match: same
+    note: >-
+      Part (2): a surjective endomorphism of a finitely generated residually finite group is injective. Part (1), for groups that need not be
+      residually finite, is a step of the proof in Lean and is not stated separately.
+    checked: 2026-12-29
+
+cor:hopfian-groups:
+  - decl: FreeGroupBasis.injective_of_surjective_of_card_le
+    source: tauceti
+    match: partial
+    note: >-
+      For free groups: a surjective homomorphism from the free group on a finite set to a group with a basis of at least as many elements is
+      injective. This gives part (2) for free groups and the Hopf property of free groups with finite bases. Abelian groups and groups of
+      matrices are not covered by this declaration.
+    checked: 2026-12-29

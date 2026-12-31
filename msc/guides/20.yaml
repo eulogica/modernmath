@@ -89,21 +89,22 @@
       groups.
 20Exx:
   title: Structure and classification of infinite or finite groups
-  topics: groups acting on trees, and profinite groups
+  topics: groups acting on trees, profinite groups, and residually finite groups
   description: >-
     The structure of groups: Bass–Serre theory of groups acting on trees, free groups and
-    amalgams, and profinite groups.
+    amalgams, profinite groups, and residually finite groups.
   about:
     - >-
       Bass–Serre theory describes a
       [group that acts on a tree](20-group-theory/02-groups-acting-on-trees) by the quotient
       graph and the stabilisers of its vertices and edges. The free groups are the groups that
       act freely on a tree. A [profinite group](20-group-theory/03-profinite-groups) is an
-      inverse limit of finite groups.
+      inverse limit of finite groups. A group is
+      [residually finite](20-group-theory/39-residually-finite-groups) if its elements can be
+      told apart in finite quotients; it then embeds in its profinite completion.
     - >-
       This sub-area is also for free products and HNN extensions, subgroup growth, varieties
-      of groups, extensions and wreath products, residually finite groups, simple groups, and
-      buildings.
+      of groups, extensions and wreath products, simple groups, and buildings.
 20Fxx:
   title: Special aspects of infinite or finite groups
   topics: presentations, ordered groups, and hyperbolic groups
