@@ -56,8 +56,9 @@ in it. Permanent tags assigned in this area begin with M.
   set, and the arithmetic of partitions of integers.
 * [11Rxx Algebraic number theory: global fields](https://modernmath.com/msc/11Rxx/):
   number fields: trace, norm, and discriminant, rings of integers, infinite places, the
-  finiteness of the class number, Dirichlet's unit theorem, and the irreducibility of
-  random polynomials with coefficients $\pm1$.
+  finiteness of the class number, Dirichlet's unit theorem, cyclotomic fields with their
+  circular units, algebras over number fields, and the irreducibility of random polynomials
+  with coefficients $\pm1$.
 * [11Sxx Algebraic number theory: local fields](https://modernmath.com/msc/11Sxx/):
   ramification, extensions, Galois groups and their cohomology, class field theory, zeta
   functions, $K$-theory, and $p$-adic integration.

@@ -1,0 +1,709 @@
+\section{Sharp constants for retractions of ideals}\label{sec:sharp-ideal-retractions}
+
+If the lattice homomorphisms from a Banach lattice into quotients can be lifted with norms that grow by a factor below two, then many of its closed ideals contain the space of null
+sequences as a lattice retract, and there are best possible bounds for the norms of the maps.
+
+For example, let $X$ be a Banach lattice such that every lattice homomorphism from $X$ into a quotient of a Banach lattice has a lift whose norm is at most $\frac32$ times as large, and let $K$ be the kernel of a nonzero lattice homomorphism
+$X\to\mathbb{R}$ that vanishes at all atoms of $X$. Then there are lattice homomorphisms $V\colon c_0\to K$ and $W\colon K\to c_0$ with $WV=\mathrm{id}$ and $\|V\|\,\|W\|<\frac95$, and $\frac95$ cannot be replaced
+by a smaller number. If $K$ is the intersection of infinitely many kernels of lattice homomorphisms $X\to\mathbb{R}$ and not a projection band, then the infimum of the products $\|V\|\,\|W\|$ is at most $2$, and it is equal to $2$ for some $X$ and $K$.
+
+This page contains, as its main results, the best bounds for the retraction constants of the closed ideals of a Banach lattice with a given admissible factor $\lambda<2$, in general, for the ideals that are annihilated by a single
+ray of real lattice homomorphisms, and for the kernels of lattice retractions onto $\ell^1$ (Theorem~\ref{thm:sharp-ideal-constants}), and for ideals that are annihilated by a given number of rays (Corollary~\ref{cor:finite-ray-constants}); and the
+three families of equivalent lattice norms on spaces of continuous functions from which the sharpness follows, with their exact sets of admissible factors, their retraction constants, and their projective distortions
+(Theorems~\ref{thm:cube-projective-norms}, \ref{thm:two-parameter-norms}, and~\ref{thm:open-ray-example}, and Proposition~\ref{prop:two-parameter-factors}).
+
+It also contains the computation of the retraction constants that is common to the three families (Lemma~\ref{lem:cube-ideal-constants}); the compact sets $\Omega_t$ (Definition~\ref{def:threshold-space} and
+Proposition~\ref{prop:threshold-space}), and a retraction of the Hilbert cube onto $\Omega_t$ (Lemma~\ref{lem:threshold-cube-retraction}); the definitions of the norms with two parameters (Definition~\ref{def:two-parameter-norms}) and of the norms with two generating
+functions for every coordinate (Definition~\ref{def:two-generator-norms}); the best choice of the two parameters (Corollary~\ref{cor:best-two-parameter-norms}); and the $\ell^1$-sums of the lattices of the third family
+(Proposition~\ref{prop:open-ray-sums}).
+
+\paragraph{Conventions.} Vector spaces are real, and $\mathbb{N}=\{1,2,\dots\}$. For a compact Hausdorff space $T$, $C(T)$ is the vector lattice of the continuous functions $T\to\mathbb{R}$ with the pointwise order, $\|\cdot\|_\infty$ is the
+maximum norm, a real number also denotes the constant function with this value, and $\mathrm{ev}_x\colon C(T)\to\mathbb{R}$ is the evaluation at $x\in T$. For $f\in C(T)$ the function $f^+$ is $\max\{f,0\}$. The Hilbert cube $[0,1]^{\mathbb{N}}$ and its subsets have the product topology, and a point
+$x=(x_j)_{j\in\mathbb{N}}$ of the cube is \emph{finitely supported} if only finitely many $x_j$ are different from $0$. The lattice norm \emph{generated} by a family of functions is explained in Proposition~\ref{prop:generated-lattice-norms}. Lattice
+quotient maps, $1^+$-projective Banach lattices, and admissible factors are defined in Definitions~\ref{def:lattice-quotient-map} and~\ref{def:projective-banach-lattice}, and the distortion of an equivalent lattice norm and the projective distortion $d(X)$ in
+Definition~\ref{def:projective-distortion}. All Banach lattices that are constructed on this page are separable. For them the admissible factors are the same as the admissible factors for separable Banach lattices, by Lemma~\ref{lem:separable-quotient}(3).
+A character of a Banach lattice $X$ is a nonzero lattice homomorphism $X\to\mathbb{R}$ (Definition~\ref{def:character-ball}). The character hull $H_K$ of a closed ideal $K$ of $X$ is the
+intersection of the kernels of the characters of $X$ that vanish on $K$ (Definition~\ref{def:character-hull}), and $b_A(K)$ is the infimum of the numbers $\|V\|\,\|W\|$ for lattice homomorphisms $V\colon A\to K$ and $W\colon K\to A$ with
+$WV=\mathrm{id}_A$ (Definition~\ref{def:ideal-retraction-constant}). The free Banach lattice $\mathrm{FBL}(\Gamma)$ over a set $\Gamma$, with the free generators $d_\gamma$, consists of continuous functions on
+$\Delta_\Gamma=[-1,1]^\Gamma$ (Proposition~\ref{prop:free-lattice-set}). We write $C_0((0,1])=\{f\in C([0,1]):f(0)=0\}$, with the maximum norm.
+
+\subsection{Ideals of functions on subsets of the Hilbert cube}\label{sec:cube-function-ideals}
+
+All examples on this page are spaces $C(T)$ for compact subsets $T$ of the Hilbert cube. The norm is generated by a constant function $t<1$ and by functions that depend affinely on one coordinate, and the ideal consists of the functions that
+vanish at the points with small coordinates. The following lemma computes the retraction constants of such an ideal and the projective distortion of the lattice. The admissible factors, which depend on the choice of the generating functions, are
+computed for each family separately.
+
+\begin{lemma}[Retraction constants of ideals of functions on a subset of the cube]\label{lem:cube-ideal-constants}
+\uses{prop:generated-lattice-norms, def:ideal-retraction-constant, def:character-hull, def:projective-distortion, def:projective-banach-lattice, def:character-ball, def:vector-lattice-ideal, def:atomless-vector-lattice, def:separable, def:accumulation-point, def:product-topology, def:operator-norm, ex:sequence-spaces, ex:banach-lattices}
+\origin{\cite[Section~5, the text before Theorem~5.1, the second part of the proof of Theorem~6.1, and the proofs of Theorems~5.1 and~7.1]{LupiniIdealRetractions2026}, for the three families of norms on this page; \cite[Proposition~6.1]{LupiniRenormings2026}, for the norms generated by a constant and the coordinate functions}
+Let $T$ be a non-empty closed subset of $[0,1]^{\mathbb{N}}$ in which the finitely supported points of $T$ are dense, and let $u_j\in C(T)$, $u_j(x)=x_j$, be the coordinate functions. Let $0<t<1$ and $0\leq\theta<1$, and let
+\[
+ Z=\{x\in T:x_j\leq\theta\text{ for all }j\in\mathbb{N}\}.
+\]
+Let $\mathcal{G}\subseteq C(T)$ be a set that contains the constant function $t$ and whose other elements are of the form $\alpha+\beta u_j$, where $j\in\mathbb{N}$ and $\alpha,\beta\geq0$ are real numbers with $\alpha+\beta\leq1$ and
+$\alpha+\beta\theta\leq t$. Let $N$ be the lattice norm on $C(T)$ that is generated by $\mathcal{G}$, let $X$ be the Banach lattice $C(T)$ with the norm $N$, and let $K=\{f\in X:f=0\text{ on }Z\}$. Suppose that
+\begin{itemize}
+\item[(a)] $\sup_{g\in\mathcal{G}}g(x)=1$ for every $x\in T\setminus Z$, and
+\item[(b)] there is an injective continuous map $\xi\colon[0,1]\to T$ with $\xi(0)\in Z$ and $\xi(s)\notin Z$ for $0<s\leq1$.
+\end{itemize}
+Then the following statements are true, where $A$ is one of the Banach lattices $c_0$ and $C_0((0,1])$.
+\begin{enumerate}
+\item $\|f\|_\infty\leq N(f)\leq t^{-1}\|f\|_\infty$ for all $f\in C(T)$. The Banach lattice $X$ is separable, and it is atomless if $T$ has no isolated points.
+\item $K$ is a closed ideal of $X$ with $H_K=K$, and it is not a projection band. The characters of $X$ that vanish on $K$ are the functionals $c\,\mathrm{ev}_x$ with $c>0$ and $x\in Z$. For $x\in T\setminus Z$ the norms of $\mathrm{ev}_x$ on $X$ and
+on $K$ are $1$.
+\item If $V\colon A\to K$ and $W\colon K\to A$ are lattice homomorphisms with $WV=\mathrm{id}_A$, then $\|V\|\,\|W\|\geq t^{-1}$. There are such maps with $\|V\|=t^{-1}$ and $\|W\|=1$. So $b_A(K)=t^{-1}$.
+\item Suppose that there is a continuous map $\varrho\colon[0,1]^{\mathbb{N}}\to T$ with $\varrho(x)=x$ for all $x\in T$. Then $C(T)$ with the maximum norm is $1^+$-projective, the distortion of the maximum norm as a norm on $X$ is $t^{-1}$, and
+$d(X)=t^{-1}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{prop:generated-lattice-norms, thm:tychonoff, prop:countable-product-metric, prop:compact-sets, prop:separability-classical, prop:atomless-continuous-functions, cor:real-homomorphisms-continuous-functions, prop:character-ball, lem:character-ideal-extension, prop:lattice-homomorphisms, ex:half-open-interval-c0, thm:compact-to-hausdorff, prop:pasting, thm:compact-normal, thm:tietze-extension, lem:cube-retract, cor:ideal-retraction-distortion}
+(1) The cube $[0,1]^{\mathbb{N}}$ is compact and metrizable (Theorem~\ref{thm:tychonoff} and Proposition~\ref{prop:countable-product-metric}), and so is $T$ (Proposition~\ref{prop:compact-sets}). All functions in $\mathcal{G}$ have values in $[0,1]$. So the inequalities are
+Proposition~\ref{prop:generated-lattice-norms}(1). The norms $N$ and $\|\cdot\|_\infty$ are equivalent, so $X$ is separable by Proposition~\ref{prop:separability-classical}(3). The atoms of $X$ do not depend on the norm, and there are none if $T$ has no isolated points
+(Proposition~\ref{prop:atomless-continuous-functions}(1)).
+
+(2) The set $K$ is an ideal, and it is closed, because the evaluations are continuous. If $x\in T\setminus Z$, then $x_j>\theta$ for some $j$, and the function $(u_j-\theta)^+$ belongs to $K$ and is positive at $x$. By
+Corollary~\ref{cor:real-homomorphisms-continuous-functions} the characters of $X$ are the functionals $c\,\mathrm{ev}_x$ with $c>0$ and $x\in T$. So such a character vanishes on $K$ if and only if $x\in Z$. Hence $H_K=\bigcap_{x\in Z}\ker\mathrm{ev}_x=K$. For
+$x\in T\setminus Z$ the norm of $\mathrm{ev}_x$ on $X$ is $\sup_{g\in\mathcal{G}}g(x)=1$ (Proposition~\ref{prop:generated-lattice-norms}(2)), and the restriction to $K$ has the same norm by Proposition~\ref{prop:character-ball}(4).
+
+Suppose that $K$ is a projection band. Then $1=g+g'$ with $g\in K$ and $g'\in K^\perp$. If $x\in T\setminus Z$, there is $f\in K$ with $f(x)\neq0$, and $|f|\wedge|g'|=0$ implies $g'(x)=0$, so $g(x)=1$. If $x\in Z$, then $g(x)=0$. So $g\circ\xi$ is $0$ at $0$ and
+$1$ on $(0,1]$. This contradicts the continuity of $g\circ\xi$.
+
+(3) \emph{The lower bound for $c_0$.} Let $V\colon c_0\to K$ and $W\colon K\to c_0$ be lattice homomorphisms with $WV=\mathrm{id}$. For $j\in\mathbb{N}$ let $f_j\geq0$ be the image of the $j$-th unit vector of $c_0$ under $V$, and for $g\in K$ let $\chi_j(g)$ be the $j$-th
+term of the sequence $Wg$. Then $\chi_j$ is a lattice homomorphism $K\to\mathbb{R}$ with $\chi_j(f_j)=1$. It extends to a lattice homomorphism $X\to\mathbb{R}$ (Lemma~\ref{lem:character-ideal-extension}(1)). So by (2) there are $c_j>0$ and $z_j\in T$ with
+$\chi_j(g)=c_jg(z_j)$ for all $g\in K$, and $z_j\notin Z$, because $\chi_j\neq0$. The restriction of $\mathrm{ev}_{z_j}$ to $K$ has norm $1$. Hence $c_j=\|\chi_j\|\leq\|W\|$, and
+\begin{equation}\label{eq:cube-ideal-values}
+ f_j(z_j)=\frac1{c_j}\geq\frac1{\|W\|}.
+\end{equation}
+On the other hand $f_j(z_j)\leq\|f_j\|_\infty\leq N(f_j)\leq\|V\|$, so $c_j\geq1/\|V\|$. For $k\in\mathbb{N}$ let $z_{j,k}$ be the $k$-th coordinate of $z_j$. The function $(u_k-\theta)^+$ belongs to $K$, so its image $\bigl(c_j(z_{j,k}-\theta)^+\bigr)_{j\in\mathbb{N}}$ under $W$ belongs to $c_0$. Therefore
+\begin{equation}\label{eq:cube-ideal-limit}
+ \lim_{j\to\infty}(z_{j,k}-\theta)^+=0\qquad(k\in\mathbb{N}).
+\end{equation}
+
+Let $0<\delta<1$. We choose numbers $j_1<j_2<\dots$ and finitely supported points $y_1,y_2,\dots$ of $T$ such that for all $l\in\mathbb{N}$
+\begin{equation}\label{eq:cube-ideal-points}
+ f_{j_l}(y_l)\geq\frac{1-\delta}{\|W\|},\qquad y_{l,k}\leq\theta+\delta\text{ for all }k\in\mathbb{N}\text{ with }y_{i,k}>0\text{ for some }i<l,
+\end{equation}
+where $y_{l,k}$ is the $k$-th coordinate of $y_l$. Suppose that $y_1,\dots,y_{l-1}$ are chosen. The second condition concerns only finitely many indices $k$. By \eqref{eq:cube-ideal-limit} there is $j_l$, larger than the numbers chosen before, such that $z_{j_l,k}<\theta+\delta$ for these $k$. By
+\eqref{eq:cube-ideal-values}, the continuity of $f_{j_l}$, and the density of the finitely supported points, a finitely supported point $y_l\in T$ close to $z_{j_l}$ satisfies \eqref{eq:cube-ideal-points}.
+
+Let $n\in\mathbb{N}$ and $\varphi=\frac1n\sum_{l=1}^n\mathrm{ev}_{y_l}$. This is a positive functional on $X$ with $\varphi(t)=t$. For $k\in\mathbb{N}$, among the numbers $y_{1,k},\dots,y_{n,k}$ the first positive one is at most $1$, and the following ones are at most $\theta+\delta$. So
+$\varphi(u_k)\leq\frac1n+\theta+\delta$. If $g=\alpha+\beta u_k$ is one of the other functions in $\mathcal{G}$, then
+\[
+ \varphi(g)\leq\alpha+\beta\theta+\beta\Bigl(\frac1n+\delta\Bigr)\leq t+\frac1n+\delta .
+\]
+So $\|\varphi\|\leq t+\frac1n+\delta$ by Proposition~\ref{prop:generated-lattice-norms}(2). The function $f=\sum_{l=1}^nf_{j_l}$ is the image under $V$ of an element of norm $1$ of $c_0$, so $N(f)\leq\|V\|$. Since all $f_j$ are nonnegative, $f(y_l)\geq f_{j_l}(y_l)$ for $l\leq n$. Hence
+\[
+ \frac{1-\delta}{\|W\|}\leq\varphi(f)\leq\Bigl(t+\frac1n+\delta\Bigr)\|V\| .
+\]
+For $n\to\infty$ and then $\delta\to0$ we get $1\leq t\,\|V\|\,\|W\|$.
+
+\emph{The lower bound for $C_0((0,1])$.} Let $P\colon C_0((0,1])\to c_0$ and $Q\colon c_0\to C_0((0,1])$ be the contractive lattice homomorphisms with $PQ=\mathrm{id}$ of Example~\ref{ex:half-open-interval-c0}. If $V\colon C_0((0,1])\to K$ and $W\colon K\to C_0((0,1])$ are lattice homomorphisms with
+$WV=\mathrm{id}$, then $(PW)(VQ)=\mathrm{id}$, and so $\|V\|\,\|W\|\geq\|VQ\|\,\|PW\|\geq t^{-1}$.
+
+\emph{Equality.} The map $\xi$ is a homeomorphism onto a closed subset of $T$ (Theorem~\ref{thm:compact-to-hausdorff}(2)), and $\xi([0,1])\cap Z=\{\xi(0)\}$. So the function $a_0$ on the closed set $\xi([0,1])\cup Z$ with $a_0(\xi(s))=s$ for $0\leq s\leq1$ and $a_0=0$ on $Z$ is well defined, and it is continuous by
+Proposition~\ref{prop:pasting}(2). It has a continuous extension $a\colon T\to[0,1]$ (Theorems~\ref{thm:compact-normal} and~\ref{thm:tietze-extension}). For $g\in K$ let $Wg=g\circ\xi$, and for $f\in C_0((0,1])$ let $Vf=f\circ a$. Then $(Wg)(0)=g(\xi(0))=0$, and $Vf$ vanishes on $Z$, since $f(0)=0$. So
+$W\colon K\to C_0((0,1])$ and $V\colon C_0((0,1])\to K$ are lattice homomorphisms, and $WVf=f\circ a\circ\xi=f$. By (1)
+\[
+ \|Wg\|_\infty\leq\|g\|_\infty\leq N(g),\qquad N(Vf)\leq t^{-1}\|f\circ a\|_\infty\leq t^{-1}\|f\|_\infty .
+\]
+So $\|W\|\leq1$ and $\|V\|\leq t^{-1}$. The maps $PW$ and $VQ$ for $c_0$ satisfy the same estimates. By the lower bounds both estimates are equalities in the two cases.
+
+(4) By Lemma~\ref{lem:cube-retract}, applied to the inclusion of $T$ into $[0,1]^{\mathbb{N}}$ and to $\varrho$, the Banach lattice $C(T)$ with the maximum norm is $1^+$-projective. By (1) the distortion of $\|\cdot\|_\infty$ as a norm on $X$ is at most $t^{-1}$. So $d(X)\leq t^{-1}$. By (2) the character
+hull of $K$ is not a projection band. So Corollary~\ref{cor:ideal-retraction-distortion} and (3) give $t^{-1}=b_{c_0}(K)\leq d(X)$. Hence $d(X)=t^{-1}$, and this is also the distortion of the maximum norm.
+\end{proof}
+
+\subsection{An ideal for the general bound}\label{sec:general-ideal-bound}
+
+Let $1\leq\lambda<2$ be an admissible factor of a Banach lattice $X$. By Theorem~\ref{thm:ideal-retraction-bound} we have $b_A(K)\leq\frac1{2-\lambda}$ for $A=c_0$ and $A=C_0((0,1])$ and every closed ideal $K$ of $X$ whose character hull is not a projection band. For every $\lambda$ with $1<\lambda<2$ we construct a Banach lattice and an ideal for which equality holds. We use the set
+$\Omega\subseteq[0,1]^{\mathbb{N}}$, the numbers $m(j)=3\cdot2^j$, and the partially defined function $p$ of Definition~\ref{def:unit-witness-space}. Recall that $p(j)<j$ if $p(j)$ is defined, and that $p(j)$ is not defined for odd $j$. For a point of $\Omega$, a
+positive coordinate $x_j$ needs a coordinate that is equal to $1$. In the following sets $\Omega_t$ only the coordinates that are larger than $t$ need one. For $t=0$ the conditions define the set $\Omega$ itself.
+
+\begin{definition}[The spaces $\Omega_t$ and the Banach lattices $Y_t$]\label{def:threshold-space}
+\uses{def:unit-witness-space, prop:generated-lattice-norms, def:product-topology}
+\origin{\cite[Section~5]{LupiniIdealRetractions2026}}
+Let $0<t<1$. Let $\Omega_t$ be the set of the points $x\in[0,1]^{\mathbb{N}}$ with the following properties for every $j\in\mathbb{N}$.
+\begin{enumerate}
+\item If $x_j>t$, then $x_k=1$ for some $k\leq m(j)$.
+\item If $p(j)$ is defined, then $x_{p(j)}\geq tx_j$.
+\item If $p(j)$ is defined and $x_j>t$, then $x_{p(j)}\geq t$.
+\end{enumerate}
+For each $j$ these conditions are ``$x_j\leq t$ or $\max_{k\leq m(j)}x_k=1$'', ``$x_{p(j)}\geq tx_j$'', and ``$x_j\leq t$ or $x_{p(j)}\geq t$'', and each of them defines a closed subset of the cube. So $\Omega_t$ is closed, and it contains the point $0$.
+
+Let $u_j\in C(\Omega_t)$, $u_j(x)=x_j$, be the coordinate functions, and let
+\[
+ Z_t=\{x\in\Omega_t:x_j\leq t\text{ for all }j\in\mathbb{N}\}.
+\]
+Let $Y_t$ be the vector lattice $C(\Omega_t)$ with the lattice norm that is generated by the constant function $t$ and the coordinate functions $u_1,u_2,\dots$, and let $K_t=\{f\in Y_t:f=0\text{ on }Z_t\}$.
+\end{definition}
+
+The set $Z_t$ has more than one point. It contains all points $x\in[0,t]^{\mathbb{N}}$ that satisfy condition (2), for example the points $se_1$ with $0\leq s\leq t$, where $e_1=(1,0,0,\dots)$.
+
+\begin{proposition}[Points of $\Omega_t$]\label{prop:threshold-space}
+\uses{def:threshold-space, def:unit-witness-space, def:accumulation-point}
+\origin{\cite[Section~5]{LupiniIdealRetractions2026}}
+Let $0<t<1$.
+\begin{enumerate}
+\item The finitely supported points of $\Omega_t$ are dense in $\Omega_t$, and $\Omega_t$ has no isolated points.
+\item For $x\in\Omega$ the point $\kappa(x)$ with the coordinates $t+(1-t)x_j$ belongs to $\Omega_t$. The map $\kappa\colon\Omega\to\Omega_t$ is continuous and injective, and $\kappa(x)\in Z_t$ if and only if $x=0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:threshold-space, def:unit-witness-space}
+(1) Let $x\in\Omega_t$, and let $G\subseteq\mathbb{N}$ be a finite set. We enlarge $G$ to a finite set $G'$ in two steps. If $x$ has a coordinate that is equal to $1$, we add the least index $k_0$ with $x_{k_0}=1$. Then we add, for each index $j$ in the set, the numbers $p(j)$, $p(p(j))$, and so on, as long as they are defined. Since
+$p(j)<j$, these are finitely many numbers. Let $y$ be the point with $y_j=x_j$ for $j\in G'$ and $y_j=0$ for $j\notin G'$. Suppose that $y_j>0$. Then $j\in G'$, and if $p(j)$ is defined, it belongs to $G'$ too. So $y$ has the properties (2) and (3) for this $j$, since $x$ has them. If $y_j>t$, then $x_j>t$, and there is $k\leq m(j)$ with $x_k=1$. Hence $k_0\leq k\leq m(j)$ and
+$y_{k_0}=1$, which is (1). For $y_j=0$ the three conditions are true. So $y\in\Omega_t$, and $y$ agrees with $x$ on $G$. This proves the density.
+
+Let $y\in\Omega_t$ be finitely supported, and let $l$ be an odd number that is larger than all $j$ with $y_j>0$. Let $y'$ be the point that agrees with $y$, except that $y'_l=1$. Then $y'\in\Omega_t$. Indeed, for $j=l$ condition (1) is true with $k=l\leq m(l)$, and $p(l)$ is not defined. For $j\neq l$ we have $y'_j=y_j$, and the conditions
+remain true, because no coordinate has become smaller. If $l$ tends to infinity, then $y'$ converges to $y$, and $y'\neq y$. So $y$ is not isolated. An isolated point of $\Omega_t$ belongs to every dense subset, so it would be finitely supported. Hence there is none.
+
+(2) Let $x\in\Omega$ and $y=\kappa(x)$. All coordinates of $y$ belong to $[t,1]$. So $y_{p(j)}\geq t\geq ty_j$ if $p(j)$ is defined, and (2) and (3) are true. If $y_j>t$, then $x_j>0$, so $x_k=1$ for some $k\leq m(j)$, and $y_k=1$. Hence $y\in\Omega_t$. The map $\kappa$ is continuous and injective. We have $\kappa(x)\in Z_t$ if and only if
+$t+(1-t)x_j\leq t$ for all $j$, that is, $x=0$.
+\end{proof}
+
+The next lemma is the analogue of Lemma~\ref{lem:controlled-cube-retraction} for $\Omega_t$. The two coefficients in the estimate \eqref{eq:threshold-control} belong to $(0,1)$, and their sum is smaller than $2-t$.
+
+\begin{lemma}[A retraction of the Hilbert cube onto $\Omega_t$]\label{lem:threshold-cube-retraction}
+\uses{def:threshold-space, def:unit-witness-space, def:product-topology}
+\origin{\cite[the proof of Theorem~5.1]{LupiniIdealRetractions2026}}
+Let $0<t<1$. There are numbers $\delta_i\in(0,\frac14)$ for $i\in\mathbb{N}$ and continuous maps $y\colon[0,1]^{\mathbb{N}}\to\Omega_t$ and $G\colon[0,1]^{\mathbb{N}}\to(0,1]$ with the following properties, where $y_j(x)$ is the $j$-th coordinate of $y(x)$.
+\begin{enumerate}
+\item $y(x)=x$ and $G(x)=1$ for all $x\in\Omega_t$.
+\item Let $x\in[0,1]^{\mathbb{N}}$ and $j\in\mathbb{N}$. If $p(j)$ is not defined, then $G(x)y_j(x)\leq x_j$. If $p=p(j)$ is defined, then
+\begin{equation}\label{eq:threshold-control}
+ G(x)y_j(x)\leq\bigl(1-(1-\delta_p)t\bigr)x_j+(1-\delta_p)x_p .
+\end{equation}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:controlled-cube-retraction, def:unit-witness-space, def:threshold-space}
+Let $\varepsilon_i=2^{-i-1}$ for $i\in\mathbb{N}$, and let $r\colon[0,1]^{\mathbb{N}}\to\Omega$ and $H\colon[0,1]^{\mathbb{N}}\to(0,1]$ be maps as in Lemma~\ref{lem:controlled-cube-retraction} for this sequence. Let $\eta_j=2^{-j}$ and $\delta_i=\frac12(1-t)\varepsilon_i$, so that $0<\delta_i<\frac14$.
+
+\emph{Definition of the maps.} Let $x\in[0,1]^{\mathbb{N}}$. We define numbers $w_j$ and $D_j$ for $j\in\mathbb{N}$ by recursion. If $p(j)$ is not defined, let $w_j=x_j$ and $D_j=0$. If $p=p(j)$ is defined, let
+\[
+ w_j=\min\Bigl\{x_j,\frac{w_p}t\Bigr\},\qquad D_j=\Bigl(\frac t{\max\{w_p,t/2\}}-1\Bigr)^+ .
+\]
+So $0\leq w_j\leq x_j$ and $0\leq D_j\leq1$, and $D_j=0$ if and only if $w_p\geq t$. Let
+\[
+ \sigma=\sup_{j\in\mathbb{N}}\min\{D_j,\eta_j(w_j-t)^+\},\qquad c_j=\frac{(w_j-t-D_j/\eta_j)^+}{1-t},
+\]
+\[
+ b_j=\min\{t,(1+\sigma)w_j\},
+\]
+let $c=(c_j)_{j\in\mathbb{N}}$, which is a point of $[0,1]^{\mathbb{N}}$, and let
+\[
+ y_j=b_j+(1-b_j)r_j(c),\qquad G=\frac{H(c)}{1+\sigma}.
+\]
+The numbers $w_j$, $D_j$, and $c_j$ are continuous functions of $x$, and each of them depends on finitely many coordinates of $x$. In the definition of $\sigma$ the $j$-th term is at most $\eta_j$, so $\sigma$ is a uniform limit of maxima of finitely many continuous functions. Hence $\sigma$ is a continuous function of $x$ with values in $[0,1]$. So $c$, the numbers $b_j$ and $y_j$, and
+$G$ are continuous functions of $x$, with $0\leq y_j\leq1$ and $0<G\leq1$.
+
+\emph{Two observations.} Suppose that $p=p(j)$ is defined. We claim that
+\begin{equation}\label{eq:threshold-parent}
+ c_j>0\text{ or }c_p>0\text{ or }r_j(c)>0\quad\Longrightarrow\quad(1+\sigma)w_p\geq t,\text{ and so }b_p=t .
+\end{equation}
+Let $c_j>0$. Then $D_j<\eta_j(w_j-t)<1$, so $\sigma\geq\min\{D_j,\eta_j(w_j-t)^+\}=D_j$. From $D_j<1$ we get $w_p>\frac t2$. Hence $1+\sigma\geq1+D_j\geq\frac t{w_p}$. If $c_p>0$, then $w_p>t$. If $r_j(c)>0$, then $H(c)r_j(c)>0$, and one of the numbers $c_j$ and $c_p$ is positive by \eqref{eq:controlled-retraction}. This proves \eqref{eq:threshold-parent}. The
+second observation is
+\begin{equation}\label{eq:threshold-parent-base}
+ b_p\geq tb_j .
+\end{equation}
+Indeed $w_p\geq tw_j$, so $b_p\geq\min\{t,t(1+\sigma)w_j\}=t\min\{1,(1+\sigma)w_j\}\geq tb_j$.
+
+\emph{The point $y$ belongs to $\Omega_t$.} Let $j\in\mathbb{N}$. Suppose first that $r_j(c)=0$. Then $y_j=b_j\leq t$. So the conditions (1) and (3) in Definition~\ref{def:threshold-space} are true for $j$, and (2) follows from $y_p\geq b_p\geq tb_j=ty_j$ if $p=p(j)$ is defined. Now suppose that $r_j(c)>0$. Since $r(c)\in\Omega$, there is $k\leq m(j)$ with $r_k(c)=1$, and then
+$y_k=1$. This is (1). If $p=p(j)$ is defined, then $y_p\geq b_p=t$ by \eqref{eq:threshold-parent}. This implies (2) and (3).
+
+\emph{Points of $\Omega_t$.} Let $x\in\Omega_t$. By condition (2) and induction on $j$ we have $w_j=x_j$ for all $j$. If $x_j>t$, then condition (3) gives $D_j=0$. So all terms in the definition of $\sigma$ are $0$, and $\sigma=0$. Moreover $c_j=(x_j-t)^+/(1-t)$ for all $j$, both for $x_j>t$ and for $x_j\leq t$. If $c_j>0$, then $x_j>t$, so there is
+$k\leq m(j)$ with $x_k=1$ and hence $c_k=1$. So $c\in\Omega$, which implies $r(c)=c$ and $H(c)=1$. Therefore $G=1$. If $x_j\leq t$, then $b_j=x_j$, $c_j=0$, and $y_j=x_j$. If $x_j>t$, then $b_j=t$ and $y_j=t+(1-t)c_j=x_j$. This proves (1).
+
+\emph{The estimates.} Let $x\in[0,1]^{\mathbb{N}}$ and $j\in\mathbb{N}$. We show that
+\begin{align}
+ Gy_j&\leq x_j&&\text{if }p(j)\text{ is not defined},\label{eq:threshold-direct}\\
+ Gy_j&\leq\max\{x_j,(1-\delta_p)x_p\}\quad\text{and}\quad tGy_j\leq x_p&&\text{if }p=p(j)\text{ is defined}.\label{eq:threshold-two-bounds}
+\end{align}
+Suppose first that $r_j(c)=0$. Then $y_j=b_j\leq(1+\sigma)w_j$, so $Gy_j\leq H(c)w_j\leq w_j\leq x_j$. If $p=p(j)$ is defined, then also $tGy_j\leq tw_j\leq w_p\leq x_p$.
+
+Now suppose that $r_j(c)>0$. Since $b_j\leq t$ and $r_j(c)\leq1$, we have $y_j\leq t+(1-t)r_j(c)$, and therefore
+\[
+ Gy_j\leq H(c)y_j\leq t+(1-t)H(c)r_j(c).
+\]
+If $H(c)r_j(c)\leq c_j$, then $c_j>0$, so $(1-t)c_j\leq w_j-t$, and $Gy_j\leq w_j\leq x_j$. By \eqref{eq:controlled-retraction-damped} this is the case if $p(j)$ is not defined. So \eqref{eq:threshold-direct} is proved. Let $p=p(j)$ be defined. If $H(c)r_j(c)>c_j$, then \eqref{eq:controlled-retraction-damped} and
+\eqref{eq:controlled-retraction} show that $c_p>\frac12$ and $H(c)r_j(c)\leq(1-\varepsilon_p)c_p$. Since $c_p>0$, we have $(1-t)c_p\leq w_p-t$. So
+\begin{align*}
+ Gy_j&\leq t+(1-t)c_p-(1-t)\varepsilon_pc_p\leq w_p-\tfrac12(1-t)\varepsilon_p\\
+ &=w_p-\delta_p\leq(1-\delta_p)w_p\leq(1-\delta_p)x_p,
+\end{align*}
+where $w_p\leq1$ was used. This proves the first inequality in \eqref{eq:threshold-two-bounds}. By \eqref{eq:threshold-parent} we have $t\leq(1+\sigma)w_p$, so $tGy_j\leq tG\leq\frac t{1+\sigma}\leq w_p\leq x_p$. This is the second one.
+
+It remains to deduce \eqref{eq:threshold-control}. If $Gy_j\leq x_j$, then
+\[
+ Gy_j=\bigl(1-(1-\delta_p)t\bigr)Gy_j+(1-\delta_p)tGy_j\leq\bigl(1-(1-\delta_p)t\bigr)x_j+(1-\delta_p)x_p
+\]
+by the second inequality in \eqref{eq:threshold-two-bounds}. Otherwise $Gy_j\leq(1-\delta_p)x_p$ by the first one, and \eqref{eq:threshold-control} is true as well.
+\end{proof}
+
+\begin{theorem}[Lattices with least admissible factor $2-t$]\label{thm:cube-projective-norms}
+\uses{def:threshold-space, def:projective-banach-lattice, def:ideal-retraction-constant, def:projective-distortion, def:character-hull, def:vector-lattice-ideal, def:atomless-vector-lattice, def:separable, ex:sequence-spaces}
+\origin{\cite[Theorem~5.1]{LupiniIdealRetractions2026}}
+Let $0<t<1$.
+\begin{enumerate}
+\item The Banach lattice $Y_t$ is separable and atomless. The set $K_t$ is a closed ideal of $Y_t$. It is equal to its character hull, and it is not a projection band.
+\item A real number $\lambda\geq1$ is an admissible factor of $Y_t$ if and only if $\lambda\geq2-t$.
+\item We have
+\[
+ b_{c_0}(K_t)=b_{C_0((0,1])}(K_t)=d(Y_t)=\frac1t .
+\]
+The three infima are attained. For $A=c_0$ and for $A=C_0((0,1])$ there are lattice homomorphisms $V\colon A\to K_t$ and $W\colon K_t\to A$ with $WV=\mathrm{id}_A$, $\|V\|=\frac1t$, and $\|W\|=1$, and the maximum norm is an equivalent $1^+$-projective lattice norm on $Y_t$ with the distortion $\frac1t$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{lem:cube-ideal-constants, prop:threshold-space, prop:unit-witness-space, lem:threshold-cube-retraction, prop:generated-lattice-norms, lem:weighted-homogeneous-functions, prop:free-lattice-set, thm:ideal-retraction-bound, def:lattice-quotient-map}
+(1), (3) We verify the hypotheses of Lemma~\ref{lem:cube-ideal-constants} for $T=\Omega_t$, $\theta=t$, and the set $\mathcal{G}$ of the functions $t$ and $u_j$, $j\in\mathbb{N}$. In the notation of the lemma $\alpha=0$ and $\beta=1$ for $u_j$, so $\alpha+\beta\theta=t$, and $Z=Z_t$. The finitely supported points are dense
+(Proposition~\ref{prop:threshold-space}(1)). If $x\in\Omega_t\setminus Z_t$, then $x_j>t$ for some $j$, so $x_k=1$ for some $k$. This is (a). By Proposition~\ref{prop:unit-witness-space}(3) with $i=1$, $0$ and $1$ in the place of $t$ and $\tau$, there is an injective continuous map $\xi_0\colon[0,1]\to\Omega$ with
+$\xi_0(0)=0$. By Proposition~\ref{prop:threshold-space}(2) the map $\xi=\kappa\circ\xi_0$ has the properties in (b). So (1) and the statements about $b_A(K_t)$ in (3) follow, since $\Omega_t$ has no isolated points. The statements about $d(Y_t)$ follow from part (4) of the lemma and Lemma~\ref{lem:threshold-cube-retraction}.
+
+(2) \emph{A section.} Let $\Gamma=\{0\}\cup\mathbb{N}$, and let $q\colon\mathrm{FBL}(\Gamma)\to Y_t$ be the lattice homomorphism with $qd_0=t$ and $qd_j=u_j$ for $j\in\mathbb{N}$. By Proposition~\ref{prop:generated-lattice-norms}(3)
+\[
+ (qf)(x)=f(t,x_1,x_2,\dots)\qquad(f\in\mathrm{FBL}(\Gamma),\ x\in\Omega_t).
+\]
+Let $\delta_i$, $y$, and $G$ be as in Lemma~\ref{lem:threshold-cube-retraction}. For $z\in\Delta_\Gamma$ with $z_0\neq0$ let $\zeta(z)\in[0,1]^{\mathbb{N}}$ be the point with the coordinates $\zeta_j(z)=\min\{1,t|z_j|/|z_0|\}$. They are continuous functions of $z$, each of them depends on two coordinates of $z$, and they do not change if $z$ is multiplied by a number in $(0,1]$. The map
+$f\mapsto G\cdot(f\circ y)$ is a lattice homomorphism $C(\Omega_t)\to C([0,1]^{\mathbb{N}})$, because $G\geq0$. So by Lemma~\ref{lem:weighted-homogeneous-functions}, after multiplication by $t^{-1}$, the formulas
+\[
+ (Sf)(z)=\frac{|z_0|}t\,G(\zeta(z))\,f\bigl(y(\zeta(z))\bigr)\quad(z_0\neq0),\qquad(Sf)(z)=0\quad(z_0=0)
+\]
+define a lattice homomorphism $S\colon C(\Omega_t)\to\mathrm{FBL}(\Gamma)$. For $x\in\Omega_t$ and $z=(t,x_1,x_2,\dots)$ we have $\zeta(z)=x$, $G(x)=1$, and $y(x)=x$. So $(qSf)(x)=(Sf)(z)=f(x)$, that is, $qS=\mathrm{id}$. Since $G\leq1$, we have $0\leq S(t)\leq|d_0|$. Moreover $\frac{|z_0|}t\zeta_j(z)\leq|z_j|$ for all $j$. So
+Lemma~\ref{lem:threshold-cube-retraction}(2) gives
+\begin{equation}\label{eq:threshold-domination}
+ 0\leq Su_j\leq\bigl(1-(1-\delta_p)t\bigr)|d_j|+(1-\delta_p)|d_p|
+\end{equation}
+if $p=p(j)$ is defined, and $0\leq Su_j\leq|d_j|$ if $p(j)$ is not defined.
+
+\emph{The factor $2-t$ is admissible.} Let $Q\colon E\to F$ be a lattice quotient map and $T\colon Y_t\to F$ a lattice homomorphism. We look for a lift of $T$ of norm at most $(2-t)\|T\|$. We can assume that $\|T\|=1$, since the map $T=0$ has the lift $0$. Let $\varrho_j=\frac14(1-t)\min\{\delta_j,\delta_{p(j)}\}$, where $\delta_{p(j)}$ is omitted if $p(j)$ is not
+defined. The generating functions have norm at most $1$ in $Y_t$, and $Q$ maps the open unit ball of $E$ onto the open unit ball of $F$. So there are $h_0,h_1,h_2,\dots\in E$ with
+\[
+ Qh_0=T(t),\quad\|h_0\|\leq2-t,\qquad Qh_j=Tu_j,\quad\|h_j\|\leq1+\varrho_j\quad(j\in\mathbb{N}).
+\]
+Let $U\colon\mathrm{FBL}(\Gamma)\to E$ be the lattice homomorphism with $Ud_j=h_j$ for all $j\in\Gamma$. Then $QU=Tq$, because both sides agree on the free generators (Proposition~\ref{prop:free-lattice-set}(4)). So $Q(US)=TqS=T$. We have $|US(t)|\leq|h_0|$, so $\|US(t)\|\leq2-t$. If $p(j)$ is not defined, then
+$\|USu_j\|\leq\|h_j\|\leq1+\varrho_j\leq2-t$. If $p=p(j)$ is defined, then the two coefficients in \eqref{eq:threshold-domination} are at most $1$, and their sum is $2-t-(1-t)\delta_p$. Hence
+\[
+ \|USu_j\|\leq2-t-(1-t)\delta_p+\varrho_j+\varrho_p\leq2-t-\tfrac12(1-t)\delta_p<2-t .
+\]
+By Proposition~\ref{prop:generated-lattice-norms}(2) the norm of $US$ is at most $2-t$.
+
+\emph{Smaller factors are not admissible.} Let $1\leq\lambda<2$ be an admissible factor of $Y_t$. By (1), Theorem~\ref{thm:ideal-retraction-bound}, and (3) we have $\frac1t=b_{c_0}(K_t)\leq\frac1{2-\lambda}$. So $\lambda\geq2-t$.
+\end{proof}
+
+Since $t(2-t)=1-(1-t)^2<1$, the projective distortion $\frac1t$ of $Y_t$ is larger than its least admissible factor $2-t$. For $t=\frac12$ these numbers are $2$ and $\frac32$.
+
+\subsection{Norms with two parameters}\label{sec:two-parameter-norms}
+
+We return to the space $\Omega$, so that the ideal consists of the functions that vanish at one point. If the norm on $C(\Omega)$ is generated by a constant $t<1$ and the coordinate functions $u_j$, then the least admissible factor is $\min\{2,\frac1t\}$, and the projective distortion is $\frac1t$
+(Proposition~\ref{prop:unit-witness-factors} and Corollary~\ref{cor:unit-witness-distortion}). If the coordinate functions are replaced by $h+(1-h)u_j$ with $0<h\leq t$, the distortion remains the same. For $t>\frac13$ and suitable $h$ there are smaller admissible factors, as the proof of Corollary~\ref{cor:best-two-parameter-norms} shows.
+
+\begin{definition}[The Banach lattices $X_{t,h}$]\label{def:two-parameter-norms}
+\uses{def:unit-witness-space, prop:unit-witness-space, prop:generated-lattice-norms}
+\origin{\cite[Section~6]{LupiniIdealRetractions2026}}
+Let $0<h\leq t<1$. Let $X_{t,h}$ be the vector lattice $C(\Omega)$ with the lattice norm $N_{t,h}$ that is generated by the constant function $v_0=t$ and the functions
+\[
+ v_j=h+(1-h)u_j\qquad(j\in\mathbb{N}),
+\]
+where $\Omega$ and its coordinate functions $u_j$ are as in Definition~\ref{def:unit-witness-space}. Let $K_{t,h}=\{f\in X_{t,h}:f(0)=0\}$, and let
+\[
+ \Lambda(t,h)=\frac ht+(1-h)+(1-h)^2 .
+\]
+\end{definition}
+
+The number $\Lambda(t,h)$ is larger than $1$, because $\frac ht>h$. We have
+\begin{equation}\label{eq:two-parameter-difference}
+ \Lambda(t,h)-\frac1t=(1-h)\Bigl(2-h-\frac1t\Bigr).
+\end{equation}
+So $\Lambda(t,h)\leq\frac1t$ if and only if $t(2-h)\leq1$.
+
+\begin{theorem}[Norms with two parameters]\label{thm:two-parameter-norms}
+\uses{def:two-parameter-norms, def:projective-banach-lattice, def:ideal-retraction-constant, def:projective-distortion, def:character-hull, def:vector-lattice-ideal, def:atomless-vector-lattice, def:separable, ex:sequence-spaces}
+\origin{\cite[Theorem~6.1]{LupiniIdealRetractions2026}}
+Let $0<h\leq t<1$.
+\begin{enumerate}
+\item The Banach lattice $X_{t,h}$ is separable and atomless. The set $K_{t,h}$ is a closed ideal of $X_{t,h}$. It is equal to its character hull, and it is not a projection band.
+\item We have
+\[
+ b_{c_0}(K_{t,h})=b_{C_0((0,1])}(K_{t,h})=d(X_{t,h})=\frac1t .
+\]
+The three infima are attained. For $A=c_0$ and for $A=C_0((0,1])$ there are lattice homomorphisms $V\colon A\to K_{t,h}$ and $W\colon K_{t,h}\to A$ with $WV=\mathrm{id}_A$, $\|V\|=\frac1t$, and $\|W\|=1$, and the maximum norm is an equivalent $1^+$-projective lattice norm on $X_{t,h}$ with the distortion $\frac1t$.
+\item Every real number $\lambda>\min\bigl\{\frac1t,\Lambda(t,h)\bigr\}$ is an admissible factor of $X_{t,h}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{lem:cube-ideal-constants, prop:unit-witness-space, lem:controlled-cube-retraction, prop:projective-distortion, prop:generated-lattice-norms, lem:weighted-homogeneous-functions, prop:free-lattice-set, prop:free-projective, lem:projective-retract}
+(1), (2) We verify the hypotheses of Lemma~\ref{lem:cube-ideal-constants} for $T=\Omega$, $\theta=0$, and the set of the functions $v_0,v_1,\dots$. In the notation of the lemma $\alpha=h$ and $\beta=1-h$ for $v_j$ with $j\in\mathbb{N}$, so $\alpha+\beta=1$ and $\alpha+\beta\theta=h\leq t$. We have $Z=\{0\}$. If $x\in\Omega$ and $x\neq0$, then
+$x_j=1$ for some $j$ (Proposition~\ref{prop:unit-witness-space}(1)), and $v_j(x)=1$. This is (a). A map as in (b) is given by Proposition~\ref{prop:unit-witness-space}(3) with $i=1$, $0$ and $1$ in the place of $t$ and $\tau$. The finitely supported points are dense in $\Omega$, and $\Omega$ has no isolated points
+(Proposition~\ref{prop:unit-witness-space}(2)). A continuous map as in part (4) of the lemma is the map $r$ of Lemma~\ref{lem:controlled-cube-retraction}. So (1) and (2) follow.
+
+(3) By (2) and Proposition~\ref{prop:projective-distortion}(2) every $\lambda>\frac1t$ is an admissible factor. It remains to consider the numbers $\lambda>\Lambda(t,h)$. Let $r$ and $H$ be maps as in Lemma~\ref{lem:controlled-cube-retraction}, for some sequence $(\varepsilon_i)$. By this lemma
+\begin{equation}\label{eq:two-parameter-control}
+ H(x)r_j(x)\leq\max\{x_j,x_{p(j)}\}\qquad(x\in[0,1]^{\mathbb{N}},\ j\in\mathbb{N}),
+\end{equation}
+where $x_{p(j)}$ is omitted if $p(j)$ is not defined.
+
+\emph{A section.} Let $\Gamma=\{0\}\cup\mathbb{N}$, and let $q\colon\mathrm{FBL}(\Gamma)\to X_{t,h}$ be the lattice homomorphism with $qd_j=v_j$ for all $j\in\Gamma$. By Proposition~\ref{prop:generated-lattice-norms}(3) $(qf)(x)=f\bigl((v_j(x))_{j\in\Gamma}\bigr)$ for $f\in\mathrm{FBL}(\Gamma)$ and $x\in\Omega$, and $\|q\|\leq1$. For $z\in\Delta_\Gamma$ with $z_0\neq0$ let
+$a=a(z)=|z_0|/t$, and let $c(z)\in[0,1]^{\mathbb{N}}$ be the point with the coordinates
+\[
+ c_j(z)=\min\Bigl\{1,\ \frac{(|z_j|-ha)^+}{(1-h)a},\ \frac{|z_{p(j)}|}{ha}\Bigr\},
+\]
+where the last term is omitted if $p(j)$ is not defined. Each $c_j$ is a continuous function of $z$, it depends on at most three coordinates of $z$, and it does not change if $z$ is multiplied by a number in $(0,1]$. The map $g\mapsto H\cdot(g\circ r)$ is a lattice homomorphism $C(\Omega)\to C([0,1]^{\mathbb{N}})$. So by Lemma~\ref{lem:weighted-homogeneous-functions} the formulas
+\[
+ (Sg)(z)=a(z)\,H(c(z))\,g\bigl(r(c(z))\bigr)\quad(z_0\neq0),\qquad(Sg)(z)=0\quad(z_0=0)
+\]
+define a lattice homomorphism $S\colon C(\Omega)\to\mathrm{FBL}(\Gamma)$. Let $x\in\Omega$ and $z=(v_j(x))_{j\in\Gamma}$. Then $a(z)=1$ and $(|z_j|-h)^+/(1-h)=x_j$, and $|z_{p(j)}|\geq h$ if $p(j)$ is defined. So $c(z)=x$, $H(x)=1$, and $r(x)=x$, and hence $(qSg)(x)=(Sg)(z)=g(x)$. So $qS=\mathrm{id}$.
+
+\emph{The norm of $S$.} We have $0\leq Sv_0\leq|d_0|$, so $\|Sv_0\|\leq1<\Lambda(t,h)$. Let $j\in\mathbb{N}$. We show that $\|Sv_j\|\leq\Lambda(t,h)$. Let $z\in\Delta_\Gamma$ with $z_0\neq0$, and let $a$ and $c=c(z)$ be as above. We put $s=(Sv_j)(z)\geq0$ and $D=(s-ha)^+$. Since
+$s=aH(c)\bigl(h+(1-h)r_j(c)\bigr)$, we have $s\leq a$, and \eqref{eq:two-parameter-control} gives, where $c_{p(j)}$ is omitted if $p(j)$ is not defined,
+\begin{equation}\label{eq:two-parameter-value}
+ s\leq ha+(1-h)a\max\{c_j,c_{p(j)}\} .
+\end{equation}
+From $s\leq a$ we get $D\leq(1-h)s$. Indeed, this is true if $D=0$, and otherwise $D=s-ha\leq s-hs$. We distinguish three cases, and we write $p=p(j)$ if $p(j)$ is defined.
+
+Case A: $c_j>0$, and $c_j\geq c_p$ if $p$ is defined. Since $c_j>0$, we have $(1-h)ac_j\leq|z_j|-ha$. So \eqref{eq:two-parameter-value} gives $s\leq|z_j|$, and hence $D\leq(1-h)|z_j|$. If $p$ is defined, then also $D\leq(1-h)ac_j\leq\frac{1-h}h|z_p|$.
+
+Case B: $p$ is defined and $c_p>c_j$. In the same way $(1-h)ac_p\leq|z_p|-ha$, so $s\leq|z_p|$ and $D\leq(1-h)|z_p|$.
+
+Case C: $c_j=0$, and $c_p=0$ if $p$ is defined. Then $s\leq ha$ and $D=0$.
+
+Let $z^1,\dots,z^m$ be a normalised sequence in $\Delta_\Gamma$, that is, $\sum_l|z^l_\gamma|\leq1$ for all $\gamma\in\Gamma$. The points with $z^l_0=0$ do not contribute to $\sum_l(Sv_j)(z^l)$, so we can assume that there are none. Let $s_l$, $D_l$, and $a_l$ be the numbers $s$, $D$, and $a$ for $z^l$, and let $\Sigma_A$ and $\Sigma_B$ be the sums of the numbers
+$D_l$ over the points in case A and in case B. The coordinate $j$ gives $\Sigma_A\leq1-h$. If $p$ is defined, then the coordinate $p$ gives $\frac h{1-h}\Sigma_A+\frac1{1-h}\Sigma_B\leq1$, that is, $h\Sigma_A+\Sigma_B\leq1-h$. Hence
+\[
+ \Sigma_A+\Sigma_B=(h\Sigma_A+\Sigma_B)+(1-h)\Sigma_A\leq(1-h)+(1-h)^2 .
+\]
+If $p$ is not defined, there is no point in case B, and the same estimate is true. The coordinate $0$ gives $\sum_lha_l=\frac ht\sum_l|z^l_0|\leq\frac ht$. Since $s_l\leq ha_l+D_l$, we get
+\[
+ \sum_{l=1}^m(Sv_j)(z^l)\leq\frac ht+(1-h)+(1-h)^2=\Lambda(t,h).
+\]
+So $\|Sv_j\|\leq\Lambda(t,h)$ by the definition of the norm of $\mathrm{FBL}(\Gamma)$ in Proposition~\ref{prop:free-lattice-set}. By Proposition~\ref{prop:generated-lattice-norms}(2) the norm of $S$ on $X_{t,h}$ is at most $\Lambda(t,h)$.
+
+\emph{Conclusion.} Let $\lambda>\Lambda(t,h)$ and $\mu=\lambda/\Lambda(t,h)>1$. The Banach lattice $\mathrm{FBL}(\Gamma)$ is $\mu$-projective (Proposition~\ref{prop:free-projective}(1)). By Lemma~\ref{lem:projective-retract}, applied to $S$ and $q$, every lattice homomorphism $T\colon X_{t,h}\to F$ has a lift of norm at most
+$\mu\|S\|\,\|q\|\,\|T\|\leq\lambda\|T\|$ along every lattice quotient map onto $F$. So $\lambda$ is an admissible factor.
+\end{proof}
+
+\begin{proposition}[The admissible factors of $X_{t,h}$]\label{prop:two-parameter-factors}
+\uses{def:two-parameter-norms, def:projective-banach-lattice}
+\origin{\cite[Proposition~6.2]{LupiniIdealRetractions2026}}
+Let $0<h\leq t<1$ and $\Lambda(t,h)=\frac ht+(1-h)+(1-h)^2$. A real number $\lambda\geq1$ is an admissible factor of $X_{t,h}$ if and only if $\lambda>\min\bigl\{\frac1t,\Lambda(t,h)\bigr\}$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:two-parameter-norms, prop:generated-lattice-norms, prop:free-lattice-set, prop:free-lattice-truncations, lem:free-section-characters, cor:real-homomorphisms-continuous-functions, prop:unit-witness-space, def:unit-witness-space, def:lattice-quotient-map, def:projective-banach-lattice, prop:positive-operators}
+Let $\Lambda=\Lambda(t,h)$ and $\mu=\min\{\frac1t,\Lambda\}$. By Theorem~\ref{thm:two-parameter-norms}(3) it suffices to show that $\mu$ is not an admissible factor. Let $\Gamma=\{0\}\cup\mathbb{N}$ and $I=\mathbb{N}\times\Gamma$, and let $q\colon\mathrm{FBL}(I)\to X_{t,h}$ be the lattice homomorphism with
+$qd_{(n,j)}=v_j$ for all $(n,j)\in I$. So every generating function occurs infinitely often. By Proposition~\ref{prop:generated-lattice-norms}(3) $q$ is a lattice quotient map.
+
+\emph{Step 1: sections of $q$.} Let $S\colon X_{t,h}\to\mathrm{FBL}(I)$ be a lattice homomorphism with $qS=\mathrm{id}$. It is bounded (Proposition~\ref{prop:positive-operators}). We claim that
+\begin{equation}\label{eq:two-parameter-lower}
+ \sup_{j\in\mathbb{N}}\|Sv_j\|\geq\mu .
+\end{equation}
+We use Lemma~\ref{lem:free-section-characters} for $q$, $S$, and the ideal $K=K_{t,h}$, with its notation: $\psi_z(g)=(Sg)(z)$ for bounded functions $z$ on $I$, and $U$ is the set of the $z$ for which $\psi_z$ does not vanish on $K$. For $x\in\Omega$ let $\jmath(x)\in\Delta_I$ be the point with the coordinates $\jmath(x)_{(n,j)}=v_j(x)$. By part (2) of the lemma
+$\psi_{\jmath(x)}=\mathrm{ev}_x$. Let $\beta=\jmath(0)$. So $\beta_{(n,0)}=t$, and $\beta_{(n,j)}=h$ for $j\in\mathbb{N}$, and $\|\beta\|_\infty=t$. If $z\in\Delta_I$ and $\psi_z\neq0$, then $\psi_z=\psi_z(1)\,\mathrm{ev}_x$ for a unique point $x\in\Omega$ and $\psi_z(1)>0$ (Corollary~\ref{cor:real-homomorphisms-continuous-functions}). In this
+case $z\in U$ if and only if $x\neq0$, because for $x\neq0$ there is $j$ with $u_j(x)=1$ and $u_j\in K$. Let
+\[
+ \alpha=\min\Bigl\{1-h,\frac1t-1\Bigr\},\qquad\rho=\frac1t-1-\alpha .
+\]
+Then $\alpha>0$, $\rho\geq0$, $\alpha+h\leq1$, $(1+\alpha)t\leq1$, and $1+\alpha+\rho=\frac1t$. Moreover
+\begin{equation}\label{eq:two-parameter-budget}
+ 1+\alpha+\rho h=\mu .
+\end{equation}
+Indeed, if $t(2-h)\leq1$, then $\alpha=1-h$ and $1+\alpha+\rho h=2-h+\bigl(\frac1t-2+h\bigr)h=\Lambda$, and $\Lambda\leq\frac1t$ by \eqref{eq:two-parameter-difference}. If $t(2-h)>1$, then $\alpha=\frac1t-1$, $\rho=0$, and $1+\alpha=\frac1t<\Lambda$.
+
+Let $0<\eta<1$. Since $\psi_\beta(1)=1$ and $z\mapsto\psi_z(1)$ is continuous on $\Delta_I$, there are a finite set $D_0\subseteq I$ and $\delta>0$ such that $\psi_z(1)>1-\eta$ for all $z$ in the convex set
+\[
+ C=\{z\in\Delta_I:|z_\gamma-\beta_\gamma|<\delta\text{ for }\gamma\in D_0\}.
+\]
+Let $z_0\in C$ be the point that agrees with $\beta$ on $D_0$ and is $0$ on $I\setminus D_0$, and let $a=\psi_{z_0}(1)>1-\eta$.
+
+\emph{The case $z_0\in U$.} Then $\psi_{z_0}=a\,\mathrm{ev}_x$ with $x\neq0$, and there is $j\in\mathbb{N}$ with $x_j=1$, so $v_j(x)=1$. By Proposition~\ref{prop:free-lattice-set}(3) $a=(Sv_j)(z_0)\leq\|Sv_j\|\,\|z_0\|_\infty\leq t\|Sv_j\|$. Hence $\|Sv_j\|\geq\frac{1-\eta}t\geq(1-\eta)\mu$.
+
+\emph{The case $z_0\notin U$.} Then $\psi_{z_0}=a\,\mathrm{ev}_0$. Choose $i\in\mathbb{N}$ such that $(n,i)\notin D_0$ for all $n\in\mathbb{N}$. Since $v_j(e_i)=h$ for $j\in\mathbb{N}$ with $j\neq i$, the point $\jmath(e_i)$ agrees with $\beta$ on $D_0$. So it belongs to $C$, and it belongs to $U$, because
+$\psi_{\jmath(e_i)}=\mathrm{ev}_{e_i}$. The set $U\cap C$ is open in $\Delta_I$. So there is a finite set $D\subseteq I$ with $D_0\subseteq D$ such that the point $z_1$ that agrees with $\jmath(e_i)$ on $D$ and is $0$ on $I\setminus D$ belongs to $U\cap C$. Let $w$ be the exit point of the segment from $z_1$ to $z_0$, in the sense of
+Lemma~\ref{lem:free-section-characters}(4), and let $w_1,w_2,\dots$ be points of the segment before $w$ that converge to $w$. So $w\notin U$ and $w_k\in U$ for all $k$. The points of the segment agree with $\beta$ on $D_0$, they vanish on $I\setminus D$, and their coordinates belong to $[0,1]$, and to $[0,t]$ for the indices of the form $(n,0)$. In particular they
+belong to $C$. So $\psi_w=\psi_w(1)\,\mathrm{ev}_0$ with $\psi_w(1)>0$, and $\psi_{w_k}=a_k\,\mathrm{ev}_{x^k}$ with $a_k>1-\eta$ and $x^k\in\Omega\setminus\{0\}$. For $k\to\infty$ we have $a_k=\psi_{w_k}(1)\to\psi_w(1)>0$ and $a_kx^k_j=\psi_{w_k}(u_j)\to\psi_w(u_j)=0$ for all $j\in\mathbb{N}$, so $x^k_j\to0$. For every $k$ choose $j_k\in\mathbb{N}$ with
+$x^k_{j_k}=1$. A number $j$ can be equal to $j_k$ only for finitely many $k$. So we can fix $k$ such that $(n,j_k)\notin D$ for all $n\in\mathbb{N}$.
+
+We claim that $\alpha w_k$, $\jmath(e_{j_k})$, $\rho z_0$ is a normalised sequence, that is, that for every $\gamma=(n,j)\in I$ the sum of the absolute values of the coordinates at $\gamma$ is at most $1$. If $\gamma\in D$, then $j\neq j_k$, so $\jmath(e_{j_k})_\gamma=\beta_\gamma$. For $\gamma\in D_0$ the sum is therefore $(1+\alpha+\rho)\beta_\gamma=\beta_\gamma/t\leq1$. For
+$\gamma\in D\setminus D_0$ the point $z_0$ does not contribute, and the sum is at most $(1+\alpha)t\leq1$ if $j=0$, and at most $\alpha+h\leq1$ if $j\in\mathbb{N}$. For $\gamma\notin D$ only the second point contributes, and its coordinates are at most $1$.
+
+The function $Sv_{j_k}$ has at these three points the values $\alpha a_kv_{j_k}(x^k)=\alpha a_k$, $v_{j_k}(e_{j_k})=1$, and $\rho av_{j_k}(0)=\rho ah$. So by \eqref{eq:two-parameter-budget}
+\[
+ \|Sv_{j_k}\|\geq1+\alpha a_k+\rho ah\geq1+(1-\eta)(\alpha+\rho h)\geq(1-\eta)\mu .
+\]
+In both cases $\sup_{j\in\mathbb{N}}\|Sv_j\|\geq(1-\eta)\mu$. Since $\eta\in(0,1)$ was arbitrary, \eqref{eq:two-parameter-lower} is proved.
+
+\emph{Step 2: a larger norm on $\mathrm{FBL}(I)$.} The set $I$ is countable, so there is a sequence $(y_l)_{l\in\mathbb{N}}$ of finitely supported points that is dense in $\Delta_I$. For $f\in\mathrm{FBL}(I)$ let
+\[
+ \Phi(f)=\sum_{l=1}^\infty2^{-l}f(y_l),\qquad\|f\|_E=\|f\|+\Phi(|f|).
+\]
+Since $|f(y_l)|\leq\|f\|$, the series converges, and $\|\cdot\|_E$ is an equivalent lattice norm on $\mathrm{FBL}(I)$. Let $E$ be the Banach lattice $\mathrm{FBL}(I)$ with this norm. If $f\geq0$ and $f\neq0$, then $f$ is positive on a non-empty open set, which contains some $y_l$. So $\Phi(f)>0$.
+
+We show that $q\colon E\to X_{t,h}$ is a lattice quotient map. Since $\|qf\|\leq\|f\|\leq\|f\|_E$, it maps the open unit ball into the open unit ball. Let $x\in X_{t,h}$ with $\|x\|<1$. We choose $c$ with $\|x\|<c<1$ and $L\in\mathbb{N}$ with $(1+2^{-L})c<1$, and then $n\in\mathbb{N}$ such that the points $y_1,\dots,y_L$ vanish on $I_n=\{n\}\times\Gamma$. By
+Proposition~\ref{prop:generated-lattice-norms}(3) the lattice homomorphism $\mathrm{FBL}(I_n)\to X_{t,h}$ with $d_{(n,j)}\mapsto v_j$ is a lattice quotient map. With the isometric embedding of $\mathrm{FBL}(I_n)$ into $\mathrm{FBL}(I)$ of Proposition~\ref{prop:free-lattice-truncations}(2) we get an element $f\in\mathrm{FBL}(I)$ with $qf=x$ and $\|f\|<c$ that
+depends only on the coordinates in $I_n$. So $f(y_l)=f(0)=0$ for $l\leq L$, and $\Phi(|f|)\leq\sum_{l>L}2^{-l}\|f\|\leq2^{-L}c$. Hence $\|f\|_E<c+2^{-L}c<1$.
+
+\emph{Step 3: conclusion.} Suppose that $\mu$ is an admissible factor of $X_{t,h}$. Then the identity map of $X_{t,h}$ has a lift $S\colon X_{t,h}\to E$ along $q\colon E\to X_{t,h}$ whose norm is at most $\mu$. For $j\in\mathbb{N}$ we have $N_{t,h}(v_j)\leq1$ and $v_j\geq h=\frac htv_0$, so $Sv_j\geq\frac htSv_0\geq0$ and
+\[
+ \mu\geq\|Sv_j\|_E=\|Sv_j\|+\Phi(Sv_j)\geq\|Sv_j\|+\frac ht\Phi(Sv_0).
+\]
+The map $S$ is also a lattice homomorphism into $\mathrm{FBL}(I)$ with $qS=\mathrm{id}$. So the supremum over $j\in\mathbb{N}$ and \eqref{eq:two-parameter-lower} give $\mu\geq\mu+\frac ht\Phi(Sv_0)$. But $Sv_0\geq0$, and $Sv_0\neq0$, because $qSv_0=v_0\neq0$. So $\Phi(Sv_0)>0$, a contradiction.
+\end{proof}
+
+In the limit case $h=0$ the least admissible factor $\min\{\frac1t,2\}$ exists (Proposition~\ref{prop:unit-witness-factors}). For $h>0$ the infimum $\min\{\frac1t,\Lambda(t,h)\}$ of the admissible factors is not admissible. The reason is that $v_j\geq h$ for all $j$. So for a lattice homomorphism $S$ with $qS=\mathrm{id}$ the elements $Sv_j$ have the common positive lower bound $S(h)$, and the norm can be enlarged at this element.
+
+The next corollary compares the retraction constant $\frac1t$ with the admissible factors. For a given $\lambda<2$ it determines how large $\frac1t$ can be. For example, for $\lambda=\frac32$ the supremum is $2/(3-\sqrt3)=1.577\dots$
+
+\begin{corollary}[The best choice of the two parameters]\label{cor:best-two-parameter-norms}
+\uses{def:two-parameter-norms, def:projective-banach-lattice, def:ideal-retraction-constant, thm:two-parameter-norms}
+\origin{\cite[Section~8]{LupiniIdealRetractions2026}}
+Let $1<\lambda<2$, and let $P_\lambda$ be the set of the pairs $(t,h)$ with $0<h\leq t<1$ such that $\lambda$ is an admissible factor of $X_{t,h}$. Let
+\[
+ s(\lambda)=\frac2{3-\sqrt{4\lambda-3}}\quad\text{for }\lambda\leq\tfrac74,\qquad s(\lambda)=3-2\sqrt{2-\lambda}\quad\text{for }\lambda\geq\tfrac74 .
+\]
+The supremum of the numbers $b_{c_0}(K_{t,h})=\frac1t$ for $(t,h)\in P_\lambda$ is $s(\lambda)$, and it is not attained. We have
+\[
+ \lambda<s(\lambda)<\frac{\lambda^2}{\lambda-(\lambda-1)^2} .
+\]
+\end{corollary}
+
+\begin{proof}
+\uses{prop:two-parameter-factors, thm:two-parameter-norms}
+Let $0<t<1$. We have $\Lambda(t,h)=2+\bigl(\frac1t-3\bigr)h+h^2$. If $t\leq\frac13$, then $\Lambda(t,h)>2$ for $0<h\leq t$. Let $t>\frac13$. As a function of $h\in\mathbb{R}$ the polynomial is strictly decreasing for $h\leq h_t=\frac12\bigl(3-\frac1t\bigr)$ and strictly increasing for $h\geq h_t$, and $h_t>0$. The inequality $h_t\leq t$ is equivalent to
+$2t^2-3t+1\geq0$, that is, to $(1-t)(1-2t)\geq0$, and hence to $t\leq\frac12$. So the least value $M(t)$ of $\Lambda(t,h)$ for $0<h\leq t$ is attained, and
+\begin{align*}
+ M(t)&=2-\tfrac14\Bigl(3-\frac1t\Bigr)^2&&\text{for }\tfrac13<t\leq\tfrac12,\\
+ M(t)&=\Lambda(t,t)=3-3t+t^2&&\text{for }\tfrac12\leq t<1 .
+\end{align*}
+Both formulas define strictly decreasing functions with the value $\frac74$ at $t=\frac12$, and $M(t)$ tends to $2$ for $t\to\frac13$ and to $1$ for $t\to1$. So $M$ is a strictly decreasing continuous bijection of $(\frac13,1)$ onto $(1,2)$. Moreover $M(t)<\frac1t$. For $t\leq\frac12$ this is true because $M(t)<2$, and for $t\geq\frac12$ because $tM(t)=1-(1-t)^3$.
+
+Let $t_\lambda\in(\frac13,1)$ be the number with $M(t_\lambda)=\lambda$. If $\lambda\leq\frac74$, then $t_\lambda\geq\frac12$ and $t_\lambda^2-3t_\lambda+3-\lambda=0$, so $t_\lambda=\frac12(3-\sqrt{4\lambda-3})$. If $\lambda\geq\frac74$, then $3-\frac1{t_\lambda}=2\sqrt{2-\lambda}$. So $\frac1{t_\lambda}=s(\lambda)$ in both cases, and
+$\lambda=M(t_\lambda)<\frac1{t_\lambda}=s(\lambda)$.
+
+Let $(t,h)\in P_\lambda$. By Proposition~\ref{prop:two-parameter-factors} $\lambda>\frac1t$ or $\lambda>\Lambda(t,h)$. In the first case $\frac1t<\lambda<s(\lambda)$. In the second case $t>\frac13$, since $\lambda<2$, and $M(t)\leq\Lambda(t,h)<\lambda=M(t_\lambda)$. So $t>t_\lambda$ and $\frac1t<s(\lambda)$. Conversely, let $t_\lambda<t<1$, and choose
+$h\in(0,t]$ with $\Lambda(t,h)=M(t)$. Then $\Lambda(t,h)<\lambda$, and $(t,h)\in P_\lambda$ by the same proposition. For $t\to t_\lambda$ the numbers $\frac1t$ converge to $s(\lambda)$.
+
+It remains to compare $s(\lambda)$ with $D(\lambda)=\lambda^2/(\lambda-(\lambda-1)^2)$, whose denominator is positive. Let first $\lambda\leq\frac74$ and $w=\sqrt{4\lambda-3}$. Then $1<w\leq2$, $\lambda=\frac14(w^2+3)$, and $s(\lambda)=\frac2{3-w}$. The inequality $s(\lambda)<D(\lambda)$ follows from
+\begin{align*}
+ 16\bigl(\lambda^2(3-w)-2(\lambda-(\lambda-1)^2)\bigr)&=(w^2+3)^2(3-w)-2(11+6w^2-w^4)\\
+ &=(w-1)^2\bigl(w^2(3-w)+w+5\bigr)>0 .
+\end{align*}
+Now let $\lambda\geq\frac74$ and $w=\sqrt{2-\lambda}$. Then $0<w\leq\frac12$, $\lambda=2-w^2$, and $s(\lambda)=3-2w$, and
+\begin{align*}
+ \lambda^2-(3-2w)\bigl(\lambda-(\lambda-1)^2\bigr)&=(2-w^2)^2-(3-2w)(1+w^2-w^4)\\
+ &=1+2w-7w^2+2w^3+4w^4-2w^5 .
+\end{align*}
+Since $2w^3\geq2w^5$ and $7w^2\leq\frac72w$, this is at least $1-\frac32w>0$. So $s(\lambda)<D(\lambda)$.
+\end{proof}
+
+\subsection{Two generating functions for every coordinate}\label{sec:two-generator-norms}
+
+The ideal $K_{t,h}$ is the kernel of one character. For the kernel of a character there is a better bound than $\frac1{2-\lambda}$. If $1<\lambda<2$ is an admissible factor of $X$ and $K$ is the kernel of a character of $X$ that vanishes at all atoms, then
+\[
+ b_A(K)<D(\lambda)=\frac{\lambda^2}{\lambda-(\lambda-1)^2}
+\]
+for $A=c_0$ and $A=C_0((0,1])$, by Corollary~\ref{cor:discrete-ray-bound}(2). By Corollary~\ref{cor:best-two-parameter-norms} the norms with two parameters do not show that this bound is sharp. In the proof for these norms one generating function $v_j$ serves two purposes: it bounds the value of a lift at the coordinate $j$, and the values at the coordinates $i$ with
+$p(i)=j$. With two generating functions, one for each purpose, the bound $D(\lambda)$ is reached in the limit.
+
+\begin{definition}[The Banach lattices $X_a$]\label{def:two-generator-norms}
+\uses{def:unit-witness-space, prop:unit-witness-space, prop:generated-lattice-norms}
+\origin{\cite[Section~7]{LupiniIdealRetractions2026}}
+Let $0<a<1$, and let
+\[
+ t_a=\frac{1+a-a^2}{(1+a)^2},\qquad k_a=\frac{1+2a}{(1+a)^2} .
+\]
+Let $X_a$ be the vector lattice $C(\Omega)$ with the lattice norm $N_a$ that is generated by the constant function $t_a$ and the functions
+\[
+ u_j,\qquad v_j=t_a+(k_a-t_a)u_j\qquad(j\in\mathbb{N}),
+\]
+where $\Omega$ and its coordinate functions $u_j$ are as in Definition~\ref{def:unit-witness-space}. Let $K_a=\{f\in X_a:f(0)=0\}$.
+\end{definition}
+
+The two numbers satisfy
+\begin{equation}\label{eq:two-generator-numbers}
+ 0<t_a<k_a<1,\qquad k_a-t_a=\frac a{1+a},\qquad1-t_a=ak_a .
+\end{equation}
+Indeed $(1+a)^2(k_a-t_a)=a+a^2=a(1+a)$, $(1+a)^2(1-t_a)=a+2a^2=a(1+2a)$, and $(1+a)^2(1-k_a)=a^2$. The functions $v_j$ have values in $[t_a,k_a]$. Moreover, with $\lambda=1+a$,
+\begin{equation}\label{eq:two-generator-ray-constant}
+ \frac1{t_a}=\frac{\lambda^2}{\lambda-(\lambda-1)^2} .
+\end{equation}
+For $a=\frac12$ we have $t_a=\frac59$ and $k_a=\frac89$.
+
+\begin{theorem}[Two generating functions for every coordinate]\label{thm:open-ray-example}
+\uses{def:two-generator-norms, def:projective-banach-lattice, def:ideal-retraction-constant, def:projective-distortion, def:character-hull, def:vector-lattice-ideal, def:atomless-vector-lattice, def:separable, ex:sequence-spaces}
+\origin{\cite[Theorem~7.1]{LupiniIdealRetractions2026}}
+Let $0<a<1$.
+\begin{enumerate}
+\item The Banach lattice $X_a$ is separable and atomless. The set $K_a$ is a closed ideal of $X_a$. It is equal to its character hull, and it is not a projection band.
+\item A real number $\lambda\geq1$ is an admissible factor of $X_a$ if and only if $\lambda>1+a$.
+\item We have
+\[
+ b_{c_0}(K_a)=b_{C_0((0,1])}(K_a)=d(X_a)=\frac1{t_a}=\frac{(1+a)^2}{1+a-a^2} .
+\]
+The three infima are attained. For $A=c_0$ and for $A=C_0((0,1])$ there are lattice homomorphisms $V\colon A\to K_a$ and $W\colon K_a\to A$ with $WV=\mathrm{id}_A$, $\|V\|=\frac1{t_a}$, and $\|W\|=1$, and the maximum norm is an equivalent $1^+$-projective lattice norm on $X_a$ with the distortion $\frac1{t_a}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{lem:cube-ideal-constants, prop:unit-witness-space, lem:controlled-cube-retraction, thm:two-parameter-norms, prop:generated-lattice-norms, lem:weighted-homogeneous-functions, prop:free-lattice-set, prop:free-projective, lem:projective-retract, cor:discrete-ray-bound}
+We write $t=t_a$ and $k=k_a$.
+
+(1), (3) We verify the hypotheses of Lemma~\ref{lem:cube-ideal-constants} for $T=\Omega$, $\theta=0$, and the set of the functions $t$, $u_j$, and $v_j$, $j\in\mathbb{N}$. In the notation of the lemma we have $\alpha=0$ and $\beta=1$ for $u_j$, and $\alpha=t$ and $\beta=k-t$ for $v_j$. So $\alpha+\beta\leq1$ and $\alpha+\beta\theta=\alpha\leq t$. We have $Z=\{0\}$.
+If $x\in\Omega$ and $x\neq0$, then $u_j(x)=1$ for some $j$ (Proposition~\ref{prop:unit-witness-space}(1)). This is (a). As in the proof of Theorem~\ref{thm:two-parameter-norms}, the other hypotheses, and the one in part (4) of the lemma, follow from Proposition~\ref{prop:unit-witness-space}, (2) and (3), and Lemma~\ref{lem:controlled-cube-retraction}.
+
+(2) \emph{A section.} Let $r$ and $H$ be maps as in Lemma~\ref{lem:controlled-cube-retraction}, for some sequence $(\varepsilon_i)$. Let $\Gamma$ consist of the element $0$ and of two different elements $j$ and $j'$ for every $j\in\mathbb{N}$, and let $q\colon\mathrm{FBL}(\Gamma)\to X_a$ be the lattice homomorphism with $qd_0=t$, $qd_j=u_j$, and $qd_{j'}=v_j$. By
+Proposition~\ref{prop:generated-lattice-norms}(3) we have $\|q\|\leq1$, and $(qf)(x)=f(z(x))$ for $f\in\mathrm{FBL}(\Gamma)$ and $x\in\Omega$, where $z(x)$ is the point with the coordinates $t$ at $0$, $x_j$ at $j$, and $v_j(x)$ at $j'$. For $z\in\Delta_\Gamma$ with $z_0\neq0$ let $\varrho=\varrho(z)=|z_0|/t$, and let $c(z)\in[0,1]^{\mathbb{N}}$ be the point with the
+coordinates
+\[
+ c_j(z)=\min\Bigl\{1,\ \frac{|z_j|}\varrho,\ \frac{(|z_{j'}|-t\varrho)^+}{(k-t)\varrho},\ \frac{|z_{p(j)'}|}{t\varrho}\Bigr\},
+\]
+where the last term is omitted if $p(j)$ is not defined. Each $c_j$ is a continuous function of $z$, it depends on at most four coordinates of $z$, and it does not change if $z$ is multiplied by a number in $(0,1]$. So, as in the proof of Theorem~\ref{thm:two-parameter-norms}, Lemma~\ref{lem:weighted-homogeneous-functions} shows that
+\[
+ (Sg)(z)=\varrho(z)\,H(c(z))\,g\bigl(r(c(z))\bigr)\quad(z_0\neq0),\qquad(Sg)(z)=0\quad(z_0=0)
+\]
+defines a lattice homomorphism $S\colon C(\Omega)\to\mathrm{FBL}(\Gamma)$. For $x\in\Omega$ we have $\varrho(z(x))=1$, and the second and the third term in the definition of $c_j(z(x))$ are equal to $x_j$, and the last one is at least $1$, since $v_{p(j)}\geq t$. So $c(z(x))=x$, and $(qSg)(x)=g(x)$. Hence $qS=\mathrm{id}$.
+
+\emph{The norm of $S$.} Let $j\in\mathbb{N}$. We show that $\|Su_j\|\leq1+a$. Let $z\in\Delta_\Gamma$ with $z_0\neq0$, and let $\varrho$ and $c=c(z)$ be as above. Let $s=(Su_j)(z)=\varrho H(c)r_j(c)\geq0$. If $p(j)$ is not defined, then $s\leq\varrho c_j\leq|z_j|$ by \eqref{eq:controlled-retraction-damped}. So $Su_j\leq|d_j|$ and $\|Su_j\|\leq1$. Let
+$p=p(j)$ be defined. By \eqref{eq:controlled-retraction} and \eqref{eq:controlled-retraction-damped} we have $s\leq\varrho\max\{c_j,c_p\}$. We distinguish two cases.
+
+Case A: $c_j\geq c_p$. Then $s\leq\varrho c_j$, so $s\leq|z_j|$ and $ts\leq|z_{p'}|$.
+
+Case B: $c_p>c_j$. Then $s\leq\varrho c_p$. Since $c_p>0$, we have $(k-t)\varrho c_p\leq|z_{p'}|-t\varrho$. With $c_p\leq1$ we get
+\[
+ |z_{p'}|\geq t\varrho+(k-t)\varrho c_p\geq k\varrho c_p\geq ks .
+\]
+
+Let $z^1,\dots,z^m$ be a normalised sequence in $\Delta_\Gamma$, that is, $\sum_l|z^l_\gamma|\leq1$ for all $\gamma\in\Gamma$, where we can assume that $z^l_0\neq0$ for all $l$, since $Su_j$ vanishes at the other points. Let $\Sigma_A$ and $\Sigma_B$ be the sums of the numbers $(Su_j)(z^l)$ over the points in case A and in case B. The coordinates $j$ and $p'$ give
+$\Sigma_A\leq1$ and $t\Sigma_A+k\Sigma_B\leq1$. Since $t<k$ and by \eqref{eq:two-generator-numbers},
+\[
+ \Sigma_A+\Sigma_B\leq\Sigma_A+\frac{1-t\Sigma_A}k=\frac1k+\Bigl(1-\frac tk\Bigr)\Sigma_A\leq1+\frac{1-t}k=1+a .
+\]
+So $\|Su_j\|\leq1+a$ by the definition of the norm of $\mathrm{FBL}(\Gamma)$ in Proposition~\ref{prop:free-lattice-set}. Since $H\leq1$, we have $0\leq S(t)\leq|d_0|$, so $\|S(t)\|\leq1$, and by \eqref{eq:two-generator-numbers}
+\[
+ \|Sv_j\|\leq\|S(t)\|+(k-t)\|Su_j\|\leq1+(k-t)(1+a)=1+a .
+\]
+By Proposition~\ref{prop:generated-lattice-norms}(2) the norm of $S$ on $X_a$ is at most $1+a$.
+
+\emph{The factors $\lambda>1+a$.} Let $\lambda>1+a$ and $\mu=\lambda/(1+a)>1$. The Banach lattice $\mathrm{FBL}(\Gamma)$ is $\mu$-projective (Proposition~\ref{prop:free-projective}(1)). By Lemma~\ref{lem:projective-retract}, applied to $S$ and $q$, every lattice homomorphism $T\colon X_a\to F$ has a lift of norm at most $\mu\|S\|\,\|q\|\,\|T\|\leq\lambda\|T\|$ along every
+lattice quotient map onto $F$. So $\lambda$ is an admissible factor.
+
+\emph{The other factors.} Suppose that a number $\lambda\leq1+a$ is an admissible factor of $X_a$. Then $1+a$ is an admissible factor, and $1<1+a<2$. The ideal $K_a$ is the kernel of the character $\mathrm{ev}_0$, and by (1) it is equal to its character hull and not a projection band. So Corollary~\ref{cor:discrete-ray-bound}(2) gives
+$b_{c_0}(K_a)<D(1+a)$, where $D(\lambda)=\lambda^2/(\lambda-(\lambda-1)^2)$. By (3) and \eqref{eq:two-generator-ray-constant} $b_{c_0}(K_a)=D(1+a)$, a contradiction.
+\end{proof}
+
+\subsection{The best constants}\label{sec:best-retraction-constants}
+
+For more than one ray of characters we use $\ell^1$-sums of copies of $X_a$. The sum over the index set $\mathbb{N}$ has $\ell^1$ as a lattice retract, and it gives the examples for the kernels of lattice retractions onto $\ell^1$ too.
+
+\begin{proposition}[$\ell^1$-sums of the lattices $X_a$]\label{prop:open-ray-sums}
+\uses{def:two-generator-norms, def:lattice-direct-sums, def:projective-banach-lattice, def:projective-distortion, def:ideal-retraction-constant, def:character-hull, def:character-ball, def:vector-lattice-ideal, def:atomless-vector-lattice, def:separable, def:weak-star-topology, ex:sequence-spaces}
+\origin{\cite[the proof of Corollary~9.3]{LupiniIdealRetractions2026}; \cite[Section~8]{LupiniIdealRetractions2026}, for the sum $X_a\oplus_1\ell^1$ in the place of the sum in (4)}
+Let $0<a<1$, let $I$ be a non-empty countable set, and let $X=\bigl(\bigoplus_{i\in I}X_a\bigr)_{\ell^1}$. Let $K$ be the set of the $g=(g_i)_{i\in I}\in X$ with $g_i(0)=0$ for all $i\in I$, and for $i\in I$ let $\chi_i(g)=g_i(0)$.
+\begin{enumerate}
+\item $X$ is separable and atomless. A real number $\lambda\geq1$ is an admissible factor of $X$ if and only if $\lambda>1+a$.
+\item $K$ is a closed ideal of $X$. It is equal to its character hull, and it is not a projection band. The characters of $X$ that vanish on $K$ are the functionals $c\chi_i$ with $c>0$ and $i\in I$. For each $i\in I$ the ray $\{c\chi_i:c>0\}$ is open in the set of these characters, with the weak* topology.
+\item We have
+\[
+ b_{c_0}(K)=b_{C_0((0,1])}(K)=d(X)=\frac{(1+a)^2}{1+a-a^2} .
+\]
+\item Let $I=\mathbb{N}$. The formulas $Bg=\bigl(t_a^{-1}g_i(0)\bigr)_{i\in\mathbb{N}}$ and $Jy=(y_it_a)_{i\in\mathbb{N}}$ define contractive lattice homomorphisms $B\colon X\to\ell^1$ and $J\colon\ell^1\to X$ with $BJ=\mathrm{id}$, and $K$ is the kernel of $B$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:open-ray-example, lem:cube-ideal-constants, prop:generated-lattice-norms, prop:atomless-continuous-functions, prop:principal-ideals, prop:ell-one-fixed-factor, prop:characters-atoms, prop:order-dense-ideals, lem:retraction-constant-sums, thm:ell-one-sums, cor:ideal-retraction-distortion, def:projective-distortion}
+For $i\in I$ let $\iota_i\colon X_a\to X$ be the map that puts a function at the place $i$ and $0$ at the other places. Every $g\in X$ is the sum of the summable family $(\iota_ig_i)_{i\in I}$. By Lemma~\ref{lem:cube-ideal-constants}(2), whose hypotheses were verified in the proof of Theorem~\ref{thm:open-ray-example}, the characters of $X_a$ that
+vanish on $K_a$ are the functionals $c\,\mathrm{ev}_0$ with $c>0$.
+
+(1) Let $M$ be a countable dense subset of $X_a$ that contains $0$. The elements of $X$ with finitely many nonzero coordinates, all of them in $M$, form a countable dense subset. By Proposition~\ref{prop:atomless-continuous-functions}(3) $X$ is atomless, because $X_a$ is atomless. The positive cone of the separable Banach lattice $X_a$ has a quasi-interior point
+(Proposition~\ref{prop:principal-ideals}(4)). So the admissible factors of $X$ are the admissible factors of $X_a$ (Proposition~\ref{prop:ell-one-fixed-factor}(2)), which are given by Theorem~\ref{thm:open-ray-example}(2).
+
+(2) The maps $\chi_i$ are characters of $X$, and $K$ is the intersection of their kernels. So $K$ is a closed ideal, and it is equal to its character hull. Let $\chi$ be a character of $X$ that vanishes on $K$. If $i\neq l$ and $f,g\in X_a$ are nonnegative, then $\iota_if\wedge\iota_lg=0$, so $\chi(\iota_if)=0$ or $\chi(\iota_lg)=0$. Hence there is at most one
+$i\in I$ with $\chi\iota_i\neq0$, and since $\chi(g)=\sum_i\chi(\iota_ig_i)$, there is exactly one, and $\chi(g)=\chi(\iota_ig_i)$ for all $g\in X$. The character $\chi\iota_i$ of $X_a$ vanishes on $K_a$. So it is equal to $c\,\mathrm{ev}_0$ with $c>0$, and $\chi=c\chi_i$. A character $c\chi_l$ is positive at $\iota_i1$ if and only if $l=i$. So the ray of $\chi_i$ is open
+in the set of the characters that vanish on $K$.
+
+Suppose that $K$ is a projection band. For $i\in I$ we write $\iota_i1=g+g'$ with $g\in K$ and $g'\in K^\perp$. If $f\in K_a$, then $\iota_if\in K$, so $|g'|\wedge|\iota_if|=0$ and $|g'_i|\wedge|f|=0$. Hence $g'_i\in K_a^\perp$. Since $X_a$ has no atoms, the kernel $K_a$ of the character $\mathrm{ev}_0$ is order dense in $X_a$ (Proposition~\ref{prop:characters-atoms}), so $K_a^\perp=\{0\}$
+(Proposition~\ref{prop:order-dense-ideals}(1)). Therefore $g'_i=0$ and $1=g_i\in K_a$, a contradiction.
+
+(3) The ideal $K$ is the $\ell^1$-sum of the Banach lattices $K_a$ over the index set $I$. So the first two equalities with $t_a^{-1}=(1+a)^2/(1+a-a^2)$ follow from Lemma~\ref{lem:retraction-constant-sums} and Theorem~\ref{thm:open-ray-example}(3). By (2) and Corollary~\ref{cor:ideal-retraction-distortion} $d(X)\geq b_{c_0}(K)=t_a^{-1}$. For
+$g\in X$ let $N'(g)=\sum_i\|g_i\|_\infty$. By Lemma~\ref{lem:cube-ideal-constants}(1) $N'(g)\leq\|g\|\leq t_a^{-1}N'(g)$. So $N'$ is an equivalent lattice norm on $X$ of distortion at most $t_a^{-1}$, and $X$ with this norm is the $\ell^1$-sum of copies of $C(\Omega)$ with the maximum norm. This is a $1^+$-projective Banach lattice by Theorem~\ref{thm:open-ray-example}(3), and the constant function $1$ is an
+order unit of it. By Theorem~\ref{thm:ell-one-sums}(1) $(X,N')$ is $1^+$-projective. Hence $d(X)\leq t_a^{-1}$.
+
+(4) By Proposition~\ref{prop:generated-lattice-norms}(2) the norm of $\mathrm{ev}_0$ on $X_a$ is the supremum of the values of the generating functions at $0$, which is $t_a$. So $\sum_i|t_a^{-1}g_i(0)|\leq\sum_iN_a(g_i)=\|g\|$, and $B$ is a contractive lattice homomorphism into $\ell^1$. The constant function $t_a$ has norm at most $1$ in $X_a$. So $\|Jy\|\leq\sum_i|y_i|$, and
+$J$ is a contractive lattice homomorphism. The other statements are clear from the formulas.
+\end{proof}
+
+\begin{theorem}[The best bounds for retraction constants]\label{thm:sharp-ideal-constants}
+\uses{def:projective-banach-lattice, def:ideal-retraction-constant, def:character-hull, def:projective-distortion, def:character-ball, def:vector-lattice-ideal, def:atomless-vector-lattice, def:separable, def:unit-witness-space, ex:sequence-spaces}
+\origin{\cite[Theorem~1.1]{LupiniIdealRetractions2026}}
+Let $1<\lambda<2$ and
+\[
+ D(\lambda)=\frac{\lambda^2}{\lambda-(\lambda-1)^2},
+\]
+and let $A$ be one of the Banach lattices $c_0$ and $C_0((0,1])$. Let $\mathcal{P}_\lambda$ be the class of the pairs $(X,K)$, where $X$ is a Banach lattice with the admissible factor $\lambda$ and $K$ is a closed ideal of $X$ whose character hull $H_K$ is not a projection band of $X$.
+\begin{enumerate}
+\item We have $b_A(K)\leq\frac1{2-\lambda}$ for all $(X,K)\in\mathcal{P}_\lambda$. There is a pair $(X,K)\in\mathcal{P}_\lambda$ such that $X$ is separable and atomless, $\lambda$ is the least admissible factor of $X$, $H_K=K$, and
+\[
+ b_{c_0}(K)=b_{C_0((0,1])}(K)=d(X)=\frac1{2-\lambda},
+\]
+and these three infima are attained.
+\item If $(X,K)\in\mathcal{P}_\lambda$ and the characters of $X$ that vanish on $K$ form a single ray $\{c\chi:c>0\}$, then $b_A(K)<D(\lambda)$. For every $\varepsilon>0$ there is an equivalent lattice norm $N$ on $C(\Omega)$, where $\Omega$ is the space of Definition~\ref{def:unit-witness-space}, such that for $X=(C(\Omega),N)$ and $K=\{f\in X:f(0)=0\}$ we have $(X,K)\in\mathcal{P}_\lambda$, the characters of $X$ that vanish on $K$ are the functionals $c\,\mathrm{ev}_0$ with $c>0$, and
+$b_A(K)>D(\lambda)-\varepsilon$.
+\item If $(X,K)\in\mathcal{P}_\lambda$ and $K=\ker B$ for lattice homomorphisms $B\colon X\to\ell^1$ and $J\colon\ell^1\to X$ with $BJ=\mathrm{id}$, then $b_A(K)<D(\lambda)$. For every $\varepsilon>0$ there are a separable atomless Banach lattice $X$ and contractive lattice homomorphisms $B\colon X\to\ell^1$ and $J\colon\ell^1\to X$ with $BJ=\mathrm{id}$ such that $(X,\ker B)\in\mathcal{P}_\lambda$ and
+$b_A(\ker B)>D(\lambda)-\varepsilon$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:ideal-retraction-bound, thm:cube-projective-norms, cor:discrete-ray-bound, thm:open-ray-example, lem:cube-ideal-constants, prop:kernel-ell-one-retraction, prop:open-ray-sums}
+(1) The bound is Theorem~\ref{thm:ideal-retraction-bound}. The other statements are Theorem~\ref{thm:cube-projective-norms} for $t=2-\lambda\in(0,1)$, $X=Y_t$, and $K=K_t$.
+
+(2) The bound is Corollary~\ref{cor:discrete-ray-bound}(1). The function $D$ is continuous on $(1,2)$. So there is $a$ with $0<a<\lambda-1$ and $D(1+a)>D(\lambda)-\varepsilon$. By Theorem~\ref{thm:open-ray-example} the Banach lattice $X_a$ and the ideal $K_a$ of the functions that vanish at $0$ have the required properties. In particular $\lambda$ is an
+admissible factor of $X_a$, since $\lambda>1+a$, and $b_A(K_a)=D(1+a)$ by \eqref{eq:two-generator-ray-constant}. The norm of $X_a$ is equivalent to the maximum norm, and the characters of $X_a$ that vanish on $K_a$ are the functionals $c\,\mathrm{ev}_0$ with $c>0$ (Lemma~\ref{lem:cube-ideal-constants}(1) and~(2), whose hypotheses were verified in the proof of Theorem~\ref{thm:open-ray-example}).
+
+(3) Let $(X,K)\in\mathcal{P}_\lambda$ and $K=\ker B$ with $B$ and $J$ as in the statement. By Proposition~\ref{prop:kernel-ell-one-retraction}(1) we have $H_K=K$. So $K$ is not a projection band, and parts (3) and (4) of the same proposition give $b_A(K)<D(\lambda)$. For the second statement let $a$ be as in (2). By Proposition~\ref{prop:open-ray-sums} for $I=\mathbb{N}$ the
+sum of the copies of $X_a$ and the map $B$ of part (4) have the required properties.
+\end{proof}
+
+So the greatest value of $b_A(K)$ for $(X,K)\in\mathcal{P}_\lambda$ is $\frac1{2-\lambda}$, and in the cases (2) and (3) the supremum is $D(\lambda)$, and it is not attained. The three numbers satisfy $\lambda<D(\lambda)<\frac1{2-\lambda}$, as is shown before Theorem~\ref{thm:open-ray-bound}. For $\lambda=\frac32$ they are $\frac32$, $\frac95$, and $2$. In all examples
+the projective distortion of $X$ is equal to the retraction constant. For $\lambda\geq2$ there is no upper bound for $b_A(K)$ at all, not even in the cases (2) and (3) (Propositions~\ref{prop:unit-witness-factors} and~\ref{prop:unit-witness-kernel}, and Example~\ref{ex:kernels-ell-one}).
+
+In (2) and (3) the strict inequality depends on the hypothesis that $\lambda$ itself is an admissible factor. If only the numbers $\mu>\lambda$ are assumed to be admissible factors of $X$, then $b_A(K)<D(\mu)$ for all $\mu\in(\lambda,2)$, and hence $b_A(K)\leq D(\lambda)$. In (2) equality holds for $X_{\lambda-1}$ and the ideal $K_{\lambda-1}$, by Theorem~\ref{thm:open-ray-example}, and in (3) for the sum of infinitely many copies of $X_{\lambda-1}$, by Proposition~\ref{prop:open-ray-sums}.
+
+\begin{corollary}[A given number of rays]\label{cor:finite-ray-constants}
+\uses{def:projective-banach-lattice, def:ideal-retraction-constant, def:character-hull, def:character-ball, def:weak-star-topology, def:vector-lattice-ideal, def:atomless-vector-lattice, def:separable, ex:sequence-spaces}
+\origin{\cite[Corollary~9.3]{LupiniIdealRetractions2026}}
+Let $1<\lambda<2$ and $D(\lambda)=\lambda^2/(\lambda-(\lambda-1)^2)$, let $A$ be one of the Banach lattices $c_0$ and $C_0((0,1])$, and let $\mathcal{R}$ be a non-empty countable set.
+\begin{enumerate}
+\item Let $X$ be a Banach lattice with the admissible factor $\lambda$, and let $K$ be a closed ideal of $X$ whose character hull is not a projection band. Suppose that the characters of $X$ that vanish on $K$ are the functionals $c\chi_i$ with $c>0$ and $i\in\mathcal{R}$, where the rays $\{c\chi_i:c>0\}$ are pairwise different, and that each of these
+rays is open in the set of these characters, with the weak* topology. Then $b_A(K)<D(\lambda)$. If $\mathcal{R}$ is finite, the condition that the rays are open is always satisfied.
+\item For every $\varepsilon>0$ there are $X$ and $K$ as in (1), with the same set $\mathcal{R}$, such that $X$ is separable and atomless and $b_A(K)>D(\lambda)-\varepsilon$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{cor:discrete-ray-bound, thm:sharp-ideal-constants, prop:open-ray-sums}
+(1) This is Corollary~\ref{cor:discrete-ray-bound}(1).
+
+(2) As in the proof of Theorem~\ref{thm:sharp-ideal-constants}(2) there is $a$ with $0<a<\lambda-1$ and $D(1+a)>D(\lambda)-\varepsilon$. By Proposition~\ref{prop:open-ray-sums}, (1), (2), and (3), the $\ell^1$-sum of copies of $X_a$ over the index set $I=\mathcal{R}$ and its ideal $K$ have the required properties, and $b_A(K)=D(1+a)$.
+\end{proof}
+
+\history
+
+The question of the size of lifts goes back to de Pagter and Wickstead, who introduced projective Banach lattices in a paper of 2015. They worked with lifts whose norms can be bounded by every factor larger than $1$ \cite[Definition~10.1]{DePagterWickstead2015}, and they asked at the end of the paper whether every Banach lattice that has bounded lifts, without this condition on their norms, is isomorphic to one of these
+\cite[Question~12.21, p.~142]{DePagterWickstead2015}. They also proved that $K$ is an absolute neighbourhood retract if $C(K)$ with the maximum norm is $1^+$-projective \cite[Proposition~11.7]{DePagterWickstead2015}. Avil\'es, Mart\'inez-Cervantes, and Rodr\'iguez Abell\'an proved the converse in 2020. They constructed the sections of free quotient maps from a retraction of a neighbourhood in a cube, by multiplication with a homogeneous weight
+\cite[Theorem~1.4 and its proof, pp.~8--10]{AvilesMartinezCervantesRodriguezAbellan2020}. The sections on this page are of this form.
+
+Retractions of ideals onto $c_0$ occur in a preprint of Kania and Niwi\'nski of 2026 that has not been refereed. They proved for every $\sigma$-compact, locally compact Hausdorff space $L$ that is not compact that $C_0(L)$ retracts onto $c_0$ with maps of norm at most $1$ \cite[Proposition~6.4]{KaniaNiwinski2026}, and used this as an obstruction to semiprojectivity.
+
+The results of this page are due to Lupini and come from preprints of 2026 that have not been refereed. The set $\Omega$, the controlled retraction of the Hilbert cube onto it, and the norms on $C(\Omega)$ that are generated by a constant and the coordinate functions occur first in a preprint that answers the question of de Pagter and Wickstead in the negative. It
+contains the lower bound for the product of the norms by averages of evaluations, for these norms, and it shows that no bound for the retraction constants exists for the factor $2$ \cite[Lemma~4.1, Proposition~6.1, and Section~7]{LupiniRenormings2026}. A second preprint determines the best bounds for factors below $2$ \cite[Theorem~1.1]{LupiniIdealRetractions2026}. It
+proves the upper bounds, which are on Page~\ref{sec:ideal-retractions}, and then constructs the lattices $Y_t$, $X_{t,h}$, and $X_a$ \cite[Theorem~5.1, Theorem~6.1, Proposition~6.2, and Theorem~7.1]{LupiniIdealRetractions2026}. The best choice of the two parameters $t$ and $h$, and the kernels of the lattice retractions onto $\ell^1$, are treated in
+\cite[Section~8]{LupiniIdealRetractions2026}, and the ideals that are annihilated by a given number of rays in \cite[Corollary~9.3]{LupiniIdealRetractions2026}.
+
+The proofs follow this preprint with some changes. The computation of the retraction constants, which the preprint carries out for each family of norms, is stated here once as Lemma~\ref{lem:cube-ideal-constants}. For the kernels of the retractions onto $\ell^1$ the preprint uses the sum of $X_a$ and $\ell^1$, which has atoms. Here the sum of infinitely many
+copies of $X_a$ is used, which the preprint considers for infinitely many rays; so the examples in Theorem~\ref{thm:sharp-ideal-constants}(3) are atomless. The inequality $s(\lambda)<D(\lambda)$ in Corollary~\ref{cor:best-two-parameter-norms} is not in the preprint.

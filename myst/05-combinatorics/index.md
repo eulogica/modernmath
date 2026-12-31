@@ -26,8 +26,8 @@ in it. Permanent tags assigned in this area begin with L.
   hypergraphs that need many colours; two-colourings without short linear relations; and infinite graphs, with Kőnig's infinity lemma and ends.
 * [05Dxx Extremal combinatorics](https://modernmath.com/msc/05Dxx/): extremal set theory
   with Sperner's theorem, the Kruskal–Katona theorem, intersecting families, and the
-  Vapnik–Chervonenkis dimension; Ramsey theory with Hindman's theorem and the
-  Hales–Jewett theorem; Hall's marriage theorem, the combinatorial Nullstellensatz, and
+  Vapnik–Chervonenkis dimension; Ramsey theory with Hindman's theorem, the
+  Hales–Jewett theorem, and the Galvin–Prikry theorem; Hall's marriage theorem, the combinatorial Nullstellensatz, and
   the pigeonhole principle.
 * [05Exx Algebraic combinatorics](https://modernmath.com/msc/05Exx/): semistandard Young
   tableaux and the Kostka numbers.

@@ -18,22 +18,25 @@ keep it.
   class equation, primitive permutation groups and the alternating groups, and
   automorphism groups of countable structures.
 * [20Cxx Representation theory of groups](https://modernmath.com/msc/20Cxx/):
-  representations of finite groups and their characters, and flatness of group von Neumann
-  algebras.
+  representations of finite groups and their characters, flatness of group von Neumann
+  algebras, lattices over finite groups, the surjections between them, and certificates for
+  their isomorphisms.
 * [20Dxx Abstract finite groups](https://modernmath.com/msc/20Dxx/): finite $p$-groups
   and Sylow's theorems.
 * [20Exx Structure and classification of infinite or finite groups](https://modernmath.com/msc/20Exx/):
-  groups acting on trees with Bass–Serre theory, and profinite groups.
+  groups acting on trees with Bass–Serre theory, profinite groups, and residually finite
+  and Hopfian groups, and group extensions.
 * [20Fxx Special aspects of infinite or finite groups](https://modernmath.com/msc/20Fxx/):
-  generators and relations, small cancellation, solvable and nilpotent groups, Coxeter
-  groups, left-orderable groups and their spaces of orders, and geometric group theory
+  generators and relations, small cancellation, solvable and nilpotent groups, virtually abelian
+  groups, decision problems for finitely presented groups and for homomorphisms onto
+  virtually abelian groups with their complexity, Coxeter groups, left-orderable groups and their spaces of orders, and geometric group theory
   with Cayley graphs, quasi-isometries, growth, and hyperbolic groups.
 * [20Gxx Linear algebraic groups and related topics](https://modernmath.com/msc/20Gxx/):
   transvections, and the simplicity of the projective special linear groups over fields,
   with its two exceptions.
 * [20Hxx Other groups of matrices](https://modernmath.com/msc/20Hxx/): general, special, and
-  projective linear groups, with their orders over finite fields, and unitary, orthogonal,
-  and symplectic groups.
+  projective linear groups, with their orders over finite fields, and unitary, orthogonal, and symplectic groups, groups of integral matrices, and
+  crystallographic groups.
 * [20Jxx Connections of group theory with homological algebra and category theory](https://modernmath.com/msc/20Jxx/):
   homology and cohomology of groups, cohomological dimension, bounded cohomology,
   $\ell^1$-homology, quasimorphisms, and groups with prescribed homology and prescribed seminorms on it.
