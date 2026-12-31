@@ -1,6 +1,6 @@
 name: Isolated hydration browser experiment 635
 # This workflow belongs only to the research branch; never merge or deploy it.
-# R2: retry once with the loopback IP excluded from the resolver block.
+# R3: observe actual complementary preview text and deliberately fail the shared asset.
 on:
   push:
     branches: [experiment/635-shared-hydration]
