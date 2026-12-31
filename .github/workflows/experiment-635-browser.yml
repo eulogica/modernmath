@@ -1,0 +1,37 @@
+name: Isolated hydration browser experiment 635
+# This workflow belongs only to the research branch; never merge or deploy it.
+on:
+  push:
+    branches: [experiment/635-shared-hydration]
+    paths: ['.github/workflows/experiment-635-browser.yml']
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    if: github.ref == 'refs/heads/experiment/635-shared-hydration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned browser harness dependency
+        run: |
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Static checks and isolated local browser comparison
+        working-directory: myst/tools/experiments/shared_hydration
+        run: |
+          python -m unittest -v
+          python browser_benchmark.py --out "$RUNNER_TEMP/mm635" --repeat 3
+      - name: Record compact benchmark evidence, not site files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mm635-browser-benchmark
+          path: ${{ runner.temp }}/mm635/browser-benchmark.json
+          if-no-files-found: warn
+          retention-days: 1
