@@ -12,6 +12,9 @@ sizes the symplectic group is smaller than the special linear group, but its ele
 commutative ring. If $2$ is a zero divisor in the ring, the matrices $A$ with $A^{\mathsf T}A=1$ can be fewer than the matrices that
 preserve the sum of the squares.
 
+For the role of the complex unitary group in continuous representations on Hilbert spaces, see the page on
+[unitary representations and the unitary dual](#sec-unitary-duals).
+
 This page contains the definitions of the groups of matrices ({prf:ref}`def-classical-groups`) and of the orthogonal group of a
 quadratic form ({prf:ref}`def-orthogonal-group-of-a-quadratic-form`); rules for the elements of these groups, their determinants, and
 the compact groups among them ({prf:ref}`prop-rules-for-classical-groups`); the description of the groups over commutative rings as
