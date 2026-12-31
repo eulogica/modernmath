@@ -55,6 +55,8 @@ MATHS = re.compile(r"(?<!\\)\$((?:\\.|[^$\\])+)\$|\\\((.+?)\\\)", re.S)
 COMMAND = re.compile(r"\\[A-Za-z]+")
 KNOWN = {"\\" + c for c in ("S", "emph", "textit", "c", "v", "u", "H", "r", *site_map.LETTERS)}
 MARKDOWN = re.compile(r"([\\`*_\[\]{}<>$|~^])")
+QUOTES = re.compile(r"``(.+?)''", re.S)      # a pair: the primes of Theorem 3.2'' stay as they are
+DEGREE = re.compile(r"\^\s*(?:\{\s*\\circ\s*\}|\\circ(?![A-Za-z]))")   # of a place such as $1^\circ$
 
 
 # ------------------------------------------------------------------ reading
@@ -81,12 +83,13 @@ def pieces(tex):
             s = re.sub(r"\\S(?![A-Za-z])[\s~]*", "§", part)
             out.append(("words", site_map.plain(f"|{s}|")[1:-1]))
 
+    tex = QUOTES.sub(r"“\1”", tex)
     for m in CITE.finditer(tex):
         words(tex[at:m.start()])
         for i, key in enumerate(k.strip() for k in m.group(2).split(",") if k.strip()):
             if i:
                 out.append(("words", ", "))
-            out.append(("cite", key, site_map.locator(m.group(1))))
+            out.append(("cite", key, site_map.locator(DEGREE.sub("°", m.group(1) or ""))))
         at = m.end()
     words(tex[at:])
     return out

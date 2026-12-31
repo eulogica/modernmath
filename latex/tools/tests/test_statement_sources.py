@@ -50,6 +50,12 @@ class RowsTest(unittest.TestCase):
         self.assertEqual(said[3], "[Wrong], Theorem 9: the case $x=0$ is missing, as [Review], p. 2 says")
         self.assertNotIn("Used", " ".join(said))   # the proof tree shows it
 
+    def test_quotation_marks_and_degrees(self):
+        row = sources.rows(r"\origin{\cite[Section~1, $1^\circ$, ``Lasalle's Principle'']{Book}, "
+                           r"the ``case $x=0$'' of \cite[Theorem~3.2'']{Old}}")[0][1]
+        self.assertEqual(sources.markdown(row), "[Book], Section 1, 1°, “Lasalle’s Principle”, "
+                                                "the “case $x=0$” of [Old], Theorem 3.2’’")
+
     def test_a_statement_without_sources_has_no_row(self):
         self.assertEqual(sources.rows(r"\source{\cite[Lemma~3]{Used}} Every space is a space."), [])
 
