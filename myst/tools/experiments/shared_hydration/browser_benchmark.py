@@ -64,6 +64,7 @@ class Mirror(ThreadingHTTPServer):
         self.lock = lock
         self.failed = set()
         self.asset_locks = {}
+        self.deny_shared = False
         super().__init__(("127.0.0.1", 0), Handler)
 
     @property
@@ -86,6 +87,9 @@ class Handler(BaseHTTPRequestHandler):
                 data = (self.server.root / ROUTES[path]).read_bytes()
                 mime, policy = "text/html; charset=utf-8", "no-cache"
             elif path.startswith("/__mm_experiment__/"):
+                if self.server.deny_shared:
+                    self.send_error(404, "Intentional missing experiment asset")
+                    return
                 if not re.fullmatch(r"/__mm_experiment__/shared-[0-9a-f]{64}\.js", path):
                     raise ValueError("bad experiment path")
                 data = (self.server.root / path.lstrip("/")).read_bytes()
@@ -189,7 +193,16 @@ def interaction(page):
     try:
         search.click(timeout=6000)
         page.wait_for_timeout(500)
-        out["search_input"] = page.locator("input:visible").count() > 0
+        inputs = page.locator("input:visible")
+        out["search_input"] = inputs.count() > 0
+        out["search_query_visible_result"] = None
+        if inputs.count() == 1:
+            inputs.first.fill("profinite group")
+            page.wait_for_timeout(1600)
+            dialog = page.get_by_role("dialog").filter(has=inputs.first)
+            if dialog.count() == 1:
+                out["search_query_visible_result"] = dialog.locator(
+                    'a[href*="/group-theory/profinite-groups"]:visible').count() > 0
         page.keyboard.press("Escape")
     except Exception as exc:
         out["search_input"] = False
@@ -199,6 +212,7 @@ def interaction(page):
 def run_browser(mirrors, repeat):
     from playwright.sync_api import sync_playwright
     result, diagnostics, nojs, ui = [], [], [], []
+    missing_asset = {}
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True, args=[
             "--disable-dev-shm-usage",
@@ -246,12 +260,21 @@ def run_browser(mirrors, repeat):
                     link = pg.locator('article a.hover-link[href^="/topological-groups/subgroups-quotients-products#"]').first
                     try:
                         link.hover(timeout=6000)
-                        pg.wait_for_timeout(800)
-                        out["hover_preview_observed"] = pg.locator('[role="tooltip"]:visible, [data-popper-placement]:visible').count()>0
+                        preview = pg.get_by_role("complementary").filter(has_text="(Inverse limits)").filter(has_text="Definition")
+                        try:
+                            preview.first.wait_for(state="visible",timeout=5000)
+                            preview_text = preview.first.inner_text()
+                            out["hover_preview_observed"] = "inverse system" in preview_text.lower()
+                            out["hover_preview_text_sha256"] = hashlib.sha256(preview_text.encode()).hexdigest()
+                        except Exception as exc:
+                            out["hover_preview_observed"] = False
+                            out["hover_preview_error"] = str(exc)[:200]
+                        before = pg.evaluate("performance.timeOrigin")
                         link.click(timeout=6000)
                         pg.wait_for_url("**/topological-groups/subgroups-quotients-products**",timeout=12000)
                         pg.wait_for_timeout(1200)
                         out["navigation_heading"] = pg.locator("article h1").text_content(timeout=6000)
+                        out["client_side_navigation"] = pg.evaluate("performance.timeOrigin") == before
                     except Exception as exc:
                         out["navigation_error"] = str(exc)[:200]
                     ui.append(out)
@@ -266,9 +289,30 @@ def run_browser(mirrors, repeat):
                         "article_sha256":hashlib.sha256(pg.locator("article").text_content().encode()).hexdigest(),
                         "math":pg.locator("article math").count()})
                 finally: ctx.close()
+            # Deliberate failure of the synchronously loaded shared asset, on
+            # the loopback candidate only. A fresh context avoids a cache hit.
+            mirror = mirrors["experimental"]
+            mirror.deny_shared = True
+            ctx = browser.new_context(service_workers="block")
+            pg = ctx.new_page()
+            errors, failures, shared_status = [], [], []
+            pg.on("pageerror", lambda exc: errors.append(str(exc)[:300]))
+            pg.on("requestfailed", lambda req: failures.append([urlsplit(req.url).path, req.failure]))
+            pg.on("response", lambda res: shared_status.append(res.status) if "/__mm_experiment__/" in res.url else None)
+            try:
+                try:
+                    missing_asset["snapshot"] = visit(pg,mirror.base+PAGES[0])
+                    missing_asset["heading_visible"] = pg.locator("article h1").is_visible()
+                    missing_asset["anchor_present"] = pg.locator("#thm-profinite-characterisation").count() == 1
+                except Exception as exc:
+                    missing_asset["visit_error"] = str(exc)[:300]
+                missing_asset.update(page_errors=errors, request_failures=failures,shared_response_status=shared_status)
+            finally:
+                ctx.close()
+                mirror.deny_shared = False
         finally:
             browser.close()
-    return result, diagnostics, nojs, ui
+    return result, diagnostics, nojs, ui, missing_asset
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -297,8 +341,8 @@ def main():
     threads=[threading.Thread(target=m.serve_forever,daemon=True) for m in mirrors.values()]
     for t in threads:t.start()
     try:
-        rows, diagnostics, nojs, ui=run_browser(mirrors,args.repeat)
-        result.update(browser_executed=True,rows=rows,diagnostics=diagnostics,nojs=nojs,ui=ui)
+        rows, diagnostics, nojs, ui, missing_asset=run_browser(mirrors,args.repeat)
+        result.update(browser_executed=True,rows=rows,diagnostics=diagnostics,nojs=nojs,ui=ui,missing_asset=missing_asset)
         fields=("heading","canonical","description","article_sha256","labels_sha256","math","details")
         parity=[]
         for i in range(args.repeat):
@@ -322,7 +366,7 @@ def main():
             bool(r["shared"]) and all(s["transfer"]==0 for s in r["shared"])
             for r in rows if r["variant"]=="experimental" and r["visit"]>0)
         report.write_text(json.dumps(result,indent=2)+"\n")
-        print(json.dumps({k:result[k] for k in ("summary","core_parity","nojs_parity","warm_cache_observed","ui","mirror_failures")},indent=2))
+        print(json.dumps({k:result[k] for k in ("summary","core_parity","nojs_parity","warm_cache_observed","ui","mirror_failures","missing_asset")},indent=2))
     finally:
         for m in mirrors.values():m.shutdown();m.server_close()
 
