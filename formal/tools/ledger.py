@@ -76,7 +76,7 @@ def imported():
     by_decl = {}
     for label, ls in formal.links().items():
         for l in ls:
-            if l["source"] not in ("mathlib", "tauceti"):
+            if l["source"] not in formal.COUNTING_SOURCES:
                 continue
             for d in l["decls"]:
                 key = (l["source"], d)
@@ -100,7 +100,7 @@ def classify(items, revs):
     """Group 1 or 2 for each declaration, with its review, or why it has none."""
     for it in items:
         it["sha256"] = sha256(it["code"]) if it["code"] else None
-        if it["source"] in ("mathlib", "tauceti"):  # accepted without review
+        if it["source"] in formal.COUNTING_SOURCES:  # accepted without review
             it["group"], it["review"] = 2, NAMES[it["source"]]
             continue
         mine = [r for r in revs if r.get("decl") == it["decl"]

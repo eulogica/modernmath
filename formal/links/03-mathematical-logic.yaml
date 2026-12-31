@@ -6916,9 +6916,9 @@ thm:borel-determinacy:
     source: paperformalizer
     match: general
     note: >-
-      For games with a Borel payoff set on any pruned tree, with moves in
-      any set, countable or not. The code is adapted from Manthe's
-      formalisation of the theorem.
+      The payoff is Borel in the space of branches of a pruned tree.
+      Moves range over an arbitrary type. The proof adapts Manthe's
+      formalisation and uses only Lean's three standard axioms.
     checked: 2026-12-29
 
 thm:wadge-lemma:
@@ -6926,9 +6926,11 @@ thm:wadge-lemma:
     source: paperformalizer
     match: same
     note: >-
-      With A and B exchanged: either B is the preimage of A under a
-      continuous map, or the complement of A is the preimage of B under
-      one. The proof uses Borel determinacy, which the library proves.
+      Apply the lemma with the two sets exchanged. It gives A as a
+      continuous preimage of B, or the complement of B as a continuous
+      preimage of A. Taking complements in the second equality gives B
+      as a preimage of the complement of A. The proof uses Borel
+      determinacy and only Lean's three standard axioms.
     checked: 2026-12-29
 
 thm:wadge-complete:

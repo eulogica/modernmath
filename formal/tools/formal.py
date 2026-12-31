@@ -60,8 +60,8 @@ PROVENANCE = {
     "tauceti": ("Tau Ceti", "imported from Tau Ceti, a library downstream of Mathlib written by "
                 "AI contributors and checked by machine, which ModernMath accepts without review"),
     "paperformalizer": ("PaperFormalizerToolkit", "from PaperFormalizerToolkit, a library with "
-                        "formalisations of research papers, checked by Lean but not reviewed by "
-                        "ModernMath: such a link does not certify a result"),
+                        "formalisations of research papers, some of which assume published theorems. "
+                        "This link does not certify a result or count towards coverage"),
     "modernmath": ("ModernMath", "native to ModernMath: written for the encyclopaedia, in "
                    "formal/lean, and meant, after revision, for Mathlib or for Tau Ceti"),
 }
@@ -557,6 +557,8 @@ class Formal:
         link or None)]. Its provenance; for ModernMath's own code, also its review by a
         person (formal/reviews.yaml) and its way upstream (formal/upstream.yaml)."""
         name, about = PROVENANCE[source]
+        if source == "paperformalizer":
+            name += " (does not certify the result)"
         out = [(f"prov-{source}", name, about, None)]
         if source == "modernmath" and self.native_info(decl):
             out += native_flags(self.native_info(decl))
@@ -574,7 +576,7 @@ class Formal:
         for l in self.links.get(label, []):
             src = self.sources[l["source"]]
             for d in l["decls"]:
-                out.append((d, docs_url(src, d), f'{src["name"]}: {d}'))
+                out.append((d, self.decl_url(l["source"], d), f'{src["name"]}: {d}'))
         return out
 
     def listed(self, decls):

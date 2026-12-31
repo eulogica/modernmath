@@ -54,8 +54,10 @@ paperformalizer:
   # COUNTING_SOURCES): some of its proofs assume published theorems as axioms or hypotheses,
   # and the note of a link says which. It builds on another Mathlib than the one above.
   repository: https://github.com/eulogica/PaperFormalizerToolkit
-  # The commit whose linked declarations Lean's #print axioms has read
-  # (modernmath/formal/axioms/REPORT.md in that repository).
+  # Source locations only. The report at this pin records a different revision
+  # and covers only a subset of the declarations linked by ModernMath. A separate run of
+  # #print axioms at this pin covers the 56 linked at introduction (formal/README.md).
+  axiom_report_commit: 96140d9a32b898f5e01d5fa6dd5d6972c599f55c
   commit: bb588eeb0e0e33dbae9a941716b0f7b05ad21adf
   date: 2026-12-29
   lean: leanprover/lean4:v4.33.0

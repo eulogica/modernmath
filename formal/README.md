@@ -62,8 +62,10 @@ thm:jacobson-density:            # the statement's LaTeX label
 * `statement`: the result is stated in Lean, but the proof is not finished;
 * `related`: a declaration on the same subject that does not formalise the statement.
 
-`same`, `general` and `definition` count as formalised in the proof trees and on
-the coverage table. `partial` counts as partly formalised.
+Only links from Mathlib and Tau Ceti count towards coverage. For these libraries,
+`same`, `general` and `definition` count as formalised and `partial` as partly formalised.
+Only `same` and `general` can certify a result through a link. The area table excludes
+examples and remarks. Its Linked column includes links from every library.
 
 The rules are those of the encyclopaedia (AGENTS.md, "Rules for content"):
 
@@ -388,8 +390,16 @@ names it, which only the editor decides.
 Mathlib nor Tau Ceti has the statement. Some of its proofs assume published theorems, as
 axioms or as hypotheses, so before linking read what its report of axioms
 (`modernmath/formal/axioms/REPORT.md` in that repository) says of the declaration, and name
-in the note every axiom but Lean's three and every theorem that is a hypothesis. Its place
-is read from a checkout at the commit pinned in `sources.yaml`:
+in the note every axiom beyond Lean's three and every theorem that is a hypothesis.
+Check for the exact declaration name in the saved output and compare the reported
+revision with the source pin. An omitted declaration has unknown axiom status unless
+separate output is available. A command in a source file alone gives no output.
+At bb588eeb the report records 96140d9a. Its output names 16 of the 56 declarations
+linked at introduction. A separate run of `#print axioms` at bb588eeb on 31 December 2026
+found only Lean's three standard axioms for all 56. These links supply no roadmap entries
+and certify no results.
+
+Read locations from a checkout at the commit pinned in `sources.yaml`:
 
     git clone https://github.com/eulogica/PaperFormalizerToolkit p
     git -C p checkout <commit in formal/sources.yaml>

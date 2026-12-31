@@ -105,8 +105,7 @@ EXPLORE = [
      "A permanent tag for every definition, theorem, and remark, and a PDF of the "
      "whole work."),
     ("Formalisation", f"{SITE}/latex/formalisation.html", "explore-formalisation.jpg",
-     "The statements linked to the declarations of Mathlib, the Lean library, that "
-     "formalise them."),
+     "Links to Lean declarations and coverage from Mathlib and Tau Ceti."),
 ]
 
 
@@ -205,8 +204,11 @@ class Context:
                 elif info.get("file") and src.get("docs"):
                     text += f" ([source]({formal.source_url(src, info)}))"
                 decls.append(text)
+            provenance = "native" if native else "imported"
+            if l["source"] == "paperformalizer":
+                provenance = "does not certify the result"
             parts.append(f"*{formal.MATCHES[l['match']]}* in {src['name']} "
-                         f"({'native' if native else 'imported'}): {', '.join(decls)}")
+                         f"({provenance}): {', '.join(decls)}")
         row = "**Lean** " + "; ".join(parts)
         if label in self.tags:
             row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#formalisation)"
