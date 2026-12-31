@@ -288,6 +288,7 @@ stem	primary	secondary	note
 15-linear-algebra/35-perron-frobenius-theorem	15B48	15A18 47B65	eigenvalues (15A18); positive operators (47B65)
 15-linear-algebra/27-circulant-and-hadamard-matrices	15B34	15B05 05B20	circulant matrices (15B05); combinatorial aspects of matrices (05B20)
 15-linear-algebra/28-totally-unimodular-matrices	15B36	15B48 05C50 90C10	totally nonnegative matrices (15B48); incidence matrices of digraphs (05C50); integer programming (90C10)
+15-linear-algebra/38-hermite-normal-form	15B36	11C20 13P15	integral matrices (11C20); resultants (13P15)
 16-associative-rings/28-quotient-modules-and-projections	16D10	16D70	direct sums and complements (16D70)
 16-associative-rings/29-invariant-basis-number	16D40	16P40 15A03 20C07	noetherian rings (16P40); bases and rank (15A03); group rings of infinite groups (20C07)
 16-associative-rings/31-flat-modules	16D40	16E30 18G15	Tor over associative rings (16E30); Ext and Tor (18G15)
@@ -475,6 +476,7 @@ stem	primary	secondary	note
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
 20-group-theory/03-profinite-groups	20E18	22C05 12F10	
 20-group-theory/39-residually-finite-groups	20E26	20E18 20F05	profinite completions (20E18); finitely generated groups (20F05)
+20-group-theory/40-group-extensions	20E22	20J06	cohomology of groups (20J06)
 20-group-theory/04-left-orderable-groups	20F60	06F15	one-sided orders are group-theoretic in MSC
 20-group-theory/05-orderability-criteria	20F60	20F05	one-relator groups
 20-group-theory/06-dynamical-realisation	20F60	57S25	actions on the line
@@ -485,6 +487,10 @@ stem	primary	secondary	note
 20-group-theory/11-hyperbolic-groups	20F67	20F65 57K32 53C24	hyperbolic groups, Agol's theorem, Schwartz's pattern rigidity
 20-group-theory/12-acylindrically-hyperbolic-groups	20F67	20F65 20E07	acylindrical hyperbolicity, hyperbolically embedded subgroups, malnormal embeddings
 20-group-theory/13-finitely-generated-groups	20F05	03E15 20F65 20F67 20E08 20F06	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
+20-group-theory/44-decision-problems-for-groups	20F10	20F05 03D40	presentations (20F05); word problems (03D40)
+20-group-theory/47-epimorphisms-onto-virtually-abelian-groups	20F10	20F19 20J06	virtually abelian groups (20F19); cohomology of groups (20J06)
+20-group-theory/48-images-in-virtually-abelian-groups	20F10	20E07 20F19	subgroups (20E07); virtually abelian groups (20F19)
+20-group-theory/49-undecidable-constraints-on-epimorphisms	20F10	03D40 11U05	undecidable problems (03D40); Diophantine equations (11U05)
 20-group-theory/14-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
 20-group-theory/15-generators-and-relations	20F05	20E07 20F24	Schreier's lemma, finite presentability, groups with finitely many commutators
 20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
@@ -498,15 +504,20 @@ stem	primary	secondary	note
 20-group-theory/23-sylow-theorems	20D20	20D15	finite p-groups, Sylow's theorems, the Frattini argument
 20-group-theory/24-solvable-groups	20F16	20D10 20E15 20F14	derived series, composition series, the Jordan-Hölder theorem
 20-group-theory/25-nilpotent-groups	20F18	20D15 20D25 20F14	central series, finite nilpotent groups, the Frattini subgroup
+20-group-theory/41-virtually-abelian-groups	20F19	20E07 20E34	subgroups (20E07); structure theorems (20E34)
 20-group-theory/26-primitive-groups	20B15	20B35 20D06 20B20 20E32	blocks, Iwasawa's criterion, simplicity of the alternating groups
 20-group-theory/27-coxeter-groups	20F55	20F05 20F10	length, exchange property, braid moves, the word problem (20F10), parabolic subgroups
 20-group-theory/28-geometric-representation-of-coxeter-groups	20F55	51F15 20C15	the canonical bilinear form, roots, finite Coxeter groups, reflection groups (51F15)
 20-group-theory/32-projective-special-linear-groups	20G40	20E32 20H20	simple groups (20E32); groups of matrices over fields (20H20)
 20-group-theory/31-general-and-special-linear-groups	20H20	20G40 20G15	linear groups over finite fields (20G40) and over arbitrary fields (20G15)
 20-group-theory/33-unitary-orthogonal-and-symplectic-groups	20H20	15A63 11E57	bilinear and Hermitian forms (15A63); classical groups (11E57)
+20-group-theory/42-integral-matrix-groups	20H05	11F06 20G30	congruence subgroups (11F06); arithmetic groups (20G30)
+20-group-theory/45-crystallographic-groups	20H15	20E22	extensions (20E22)
 20-group-theory/29-finite-group-representations	20C05		subrepresentations, regular representations, duality, and averaging
 20-group-theory/30-finite-group-characters	20C15		complex characters and row orthogonality
 20-group-theory/38-flatness-of-group-von-neumann-algebras	20C07	46L10 16D40 20J05 43A07	von Neumann algebras (46L10); flat modules (16D40); homological methods in group theory (20J05); amenable groups (43A07)
+20-group-theory/43-lattices-over-finite-groups	20C10	20J06 16H20	cohomology (20J06); lattices over orders (16H20)
+20-group-theory/46-surjections-between-lattices	20C10	20H05 11U05	arithmetic groups (20H05); decidability (11U05)
 20-group-theory/34-effective-homology-seminorms	20J06	03D78 03D25	computable upper bounds on group homology
 20-group-theory/35-prescribing-group-homology	20J06	20F05 55N10	prescribed homology of finitely presented groups
 20-group-theory/36-universal-embeddings-bounded-cohomology	20J06	20F05 20F65	isometric embeddings in bounded cohomology

@@ -2514,3 +2514,508 @@ cor:hopfian-groups:
       injective. This gives part (2) for free groups and the Hopf property of free groups with finite bases. Abelian groups and groups of
       matrices are not covered by this declaration.
     checked: 2026-12-29
+
+def:semidirect-product:
+  - decl: SemidirectProduct
+    match: definition
+    note: >-
+      In Mathlib the first factor is a group N, the second a group G, and the action is a homomorphism from G to the automorphism group
+      MulAut N. The multiplication is the same.
+    checked: 2026-12-29
+
+def:group-extension:
+  - decl: [GroupExtension, GroupExtension.Equiv, GroupExtension.Section, GroupExtension.Splitting, GroupExtension.conjAct]
+    match: definition
+    note: >-
+      Mathlib writes the kernel multiplicatively, also if it is abelian. A section is not assumed to be normalised. The last declaration is
+      the action of the middle group on the kernel by conjugation, and the action of the quotient on an abelian kernel is not defined in this file.
+      Splitting of an extension is the statement that the type of splittings is not empty.
+    checked: 2026-12-29
+  - decl: GroupExtension.InducesAction
+    source: tauceti
+    match: definition
+    note: >-
+      The condition that an extension by a commutative group with a given action of the quotient induces this action, as in item (4).
+    checked: 2026-12-29
+
+lem:homomorphisms-between-extensions:
+  - decl: GroupExtension.Equiv.ofMonoidHom
+    match: partial
+    note: >-
+      The last statement of item (1): a homomorphism that is compatible with the inclusions of the kernel and with the projections is an
+      equivalence.
+    checked: 2026-12-29
+  - decl: GroupExtension.surjective_of_comp_inl_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The statement on surjective homomorphisms in item (1), if the map of the quotients is the identity.
+    checked: 2026-12-29
+
+prop:split-extensions:
+  - decl: [SemidirectProduct.toGroupExtension, SemidirectProduct.inr_splitting, GroupExtension.Splitting.semidirectProductToGroupExtensionEquiv]
+    match: partial
+    note: >-
+      Items (1) and (2). The bijection between splittings and complements is not in Mathlib.
+    checked: 2026-12-29
+  - decl: [GroupExtension.Splitting.isComplement'_range, GroupExtension.Splitting.ofBijective, GroupExtension.Splitting.range_ofBijective,
+      GroupExtension.Splitting.eq_of_range_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The parts of item (3): the image of a splitting is a complement, a subgroup that is mapped bijectively onto the quotient is the image of
+      a splitting, and a splitting is determined by its image.
+    checked: 2026-12-29
+
+def:two-cocycle:
+  - decl: [TauCeti.FactorSet, TauCeti.FactorSet.Extension]
+    source: tauceti
+    match: definition
+    note: >-
+      The module is written multiplicatively, and the normalisation is assumed only at the pair (1, 1), which is equivalent by the cocycle
+      identity.
+    checked: 2026-12-29
+
+lem:normalised-cocycles:
+  - decl: [groupCohomology.cocycles₂_map_one_fst, groupCohomology.cocycles₂_map_one_snd]
+    match: partial
+    note: >-
+      Item (1), for modules over a commutative ring with an action of the group.
+    checked: 2026-12-29
+  - decl: [TauCeti.FactorSet.ofIsMulCocycle₂, TauCeti.FactorSet.isMulCoboundary₂_div_ofIsMulCocycle₂]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), written multiplicatively: the same normalisation by the coboundary of a constant function. Item (3) is not stated separately.
+    checked: 2026-12-29
+
+lem:group-of-a-cocycle:
+  - decl: [TauCeti.FactorSet.Extension.instGroup, TauCeti.FactorSet.groupExtension, TauCeti.FactorSet.inducesAction_groupExtension,
+      TauCeti.FactorSet.canonicalSection_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1), (2), and (3) for a normalised cocycle. That the associative law implies the cocycle identity is not stated.
+    checked: 2026-12-29
+
+thm:extensions-second-cohomology:
+  - decl: [TauCeti.GroupExtension.factorSetToGroupExtensionEquiv, TauCeti.GroupExtension.cohomologyClass_factorSet_eq,
+      TauCeti.GroupExtension.nonempty_equiv_iff_cohomologyClass_factorSet_eq, TauCeti.FactorSet.exists_cohomologyClass_eq,
+      TauCeti.FactorSet.nonempty_splitting_iff_cohomologyClass_eq_zero, GroupExtension.Section.factorSetFun_gauge]
+    source: tauceti
+    match: same
+    note: >-
+      Item (1), the independence of the section in item (2), and item (3) with its two halves, that is, the class determines the extension up to
+      equivalence and every class occurs. The fifth declaration is item (4) for the extension that is built from a factor set, and the last one is
+      the formula for the change of the section in item (2). The kernel is written multiplicatively. In the statements on cohomology classes the
+      quotient and the kernel are in the lowest universe.
+    checked: 2026-12-29
+
+prop:splittings-first-cohomology:
+  - decl: [GroupExtension.Splitting.cocycleEquiv, GroupExtension.Splitting.nonabelianH1Equiv]
+    source: tauceti
+    match: general
+    note: >-
+      For an extension with a splitting whose kernel need not be abelian. The splittings correspond to the cocycles, and the classes under
+      conjugation by the kernel to the first cohomology set. The code uses continuous cocycles for a discrete topology on the quotient, which
+      are all cocycles. For an abelian kernel they are the crossed homomorphisms of this page.
+    checked: 2026-12-29
+
+prop:homomorphisms-of-extensions:
+  - decl: [TauCeti.GroupExtension.toFactorSetMapHom, TauCeti.GroupExtension.ofFactorSetComapHom]
+    source: tauceti
+    match: partial
+    note: >-
+      Two existence statements: the homomorphism to the group of the pushed forward factor set over the identity of the quotient, and the
+      homomorphism from the group of the pulled back factor set that is the identity on the kernels. The criterion with cohomology classes and the
+      description of all homomorphisms are not in the code.
+    checked: 2026-12-29
+
+prop:change-of-kernel-and-quotient:
+  - decl: [GroupExtension.pullback, GroupExtension.nonempty_splitting_pullback_iff, GroupExtension.restrict, TauCeti.FactorSet.cohomologyClass_comap,
+      TauCeti.FactorSet.cohomologyClass_map]
+    source: tauceti
+    match: partial
+    note: >-
+      The pull-back as a fibre product, the fact that it splits exactly when the homomorphism lifts, the restriction to a subgroup of the quotient,
+      and the classes of a pulled back and of a pushed forward factor set. The class is computed for factor sets, not for the fibre product. The
+      uniqueness in item (3) and the sum in item (4) are not in the code.
+    checked: 2026-12-29
+  - decl: GroupExtension.liftObstruction_eq_zero_iff
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for central extensions.
+    checked: 2026-12-29
+
+cor:extensions-invertible-order:
+  - decl: "Subgroup.exists_right_complement'_of_coprime"
+    match: partial
+    note: >-
+      The existence of a complement in the theorem of Schur and Zassenhaus: a normal subgroup, abelian or not, whose order is coprime to its index
+      has a complement. This gives the first statement for finite kernels of coprime order. Infinite kernels are not covered.
+    checked: 2026-12-29
+  - decl: "Subgroup.IsComplement'.exists_mem_conj_smul_eq_of_isSolvable"
+    source: tauceti
+    match: partial
+    note: >-
+      The conjugacy of the complements of a solvable normal subgroup whose order is coprime to its index.
+    checked: 2026-12-29
+
+prop:extensions-cyclic-quotient:
+  - decl: GroupExtension.nonempty_splitting_iff_exists_lift_pow_eq_one
+    source: tauceti
+    match: partial
+    note: >-
+      The first equivalence in item (3), for an arbitrary kernel and for finite and infinite cyclic quotients.
+    checked: 2026-12-29
+
+def:virtually-abelian-group:
+  - decl: Group.IsVirtuallyCyclic
+    match: related
+    note: >-
+      The special case in which the subgroup of finite index is cyclic. A group is virtually cyclic if it has a cyclic subgroup of finite
+      index.
+    checked: 2026-12-29
+  - decl: Group.IsVirtuallyNilpotent
+    match: related
+    note: >-
+      The more general property that a group has a nilpotent subgroup of finite index.
+    checked: 2026-12-29
+
+prop:normal-lattice:
+  - decl: Group.IsVirtuallyCyclic.exists_isCyclic_and_finiteIndex_and_normal
+    match: related
+    note: >-
+      For virtually cyclic groups: such a group has a normal cyclic subgroup of finite index. The proof takes the core, as here. The
+      subgroup may have torsion.
+    checked: 2026-12-29
+
+prop:hirsch-rank:
+  - decl: [Group.IsVirtuallyCyclic.of_injective, Group.IsVirtuallyCyclic.of_surjective]
+    match: related
+    note: >-
+      For virtually cyclic groups: subgroups and images of such groups are virtually cyclic. The Hirsch rank does not occur.
+    checked: 2026-12-29
+
+prop:index-of-image:
+  - decl: Subgroup.index_map
+    match: related
+    note: >-
+      The index of the image of a subgroup J under a homomorphism f is the index of the product of J and the kernel of f, multiplied by the
+      index of the range of f. For the projection of H to Q this is the first step of the proof of item (1). In Mathlib an infinite index
+      is 0.
+    checked: 2026-12-29
+
+prop:integral-elementary-matrices:
+  - decl: TauCeti.elementarySubgroup_eq_ker_det_of_euclideanDomain
+    source: tauceti
+    match: partial
+    note: >-
+      Over every Euclidean domain R, the subgroup of GL n R generated by all elementary matrices
+      1 + a Eᵢⱼ (i ≠ j, a in R) is the kernel of the determinant. For R = ℤ this gives item (1),
+      because 1 + a Eᵢⱼ is a power of 1 + Eᵢⱼ. Item (2), on GL n ℤ, is not stated.
+    checked: 2026-12-29
+  - decl: TauCeti.ModularGroup.closure_T_tPrime
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for n = 2: the transvections T = (1 1; 0 1) and T′ = (1 0; 1 1) generate SL(2, ℤ).
+    checked: 2026-12-29
+  - decl: SpecialLinearGroup.SL2Z_generators
+    match: related
+    note: >-
+      SL(2, ℤ) is generated by S = (0 -1; 1 0) and T = (1 1; 0 1). The first of these two generators
+      is not a transvection.
+    checked: 2026-12-29
+
+def:principal-congruence-subgroup:
+  - decl: TauCeti.SpecialLinearGroup.principalCongruenceSubgroup
+    source: tauceti
+    match: definition
+    note: >-
+      The kernel of SL(n, A) → SL(n, A ⧸ I) for a nonzero ideal I of a commutative ring A with finite
+      quotients, as a normal subgroup of finite index. For A = ℤ and I = mℤ with m ≥ 1 it is the
+      principal congruence subgroup of level m in SL(n, ℤ). The groups Γₙ(m) in GL(n, ℤ) are not
+      defined under a name, and the notion of a congruence subgroup is not defined here.
+    checked: 2026-12-29
+  - decl: [CongruenceSubgroup.Gamma, CongruenceSubgroup.IsCongruenceSubgroup]
+    match: definition
+    note: >-
+      The case of SL(2, ℤ). Gamma N is defined for every natural number N, also for N = 0, and a
+      subgroup is a congruence subgroup if it contains Gamma N for some N ≠ 0.
+    checked: 2026-12-29
+
+thm:reduction-special-linear:
+  - decl: Matrix.SpecialLinearGroup.map_intCast_zmod_surjective
+    source: tauceti
+    match: partial
+    note: >-
+      The surjectivity in item (1), for every finite index type n and every natural number d, also
+      for d = 0. The generators of SL(n, ℤ/dℤ) and the image of GL(n, ℤ), items (2) and (3), are not
+      stated.
+    checked: 2026-12-29
+  - decl: Ideal.specialLinearGroup_map_quotientMk_surjective
+    source: tauceti
+    match: partial
+    note: >-
+      The surjectivity in item (1), for the reduction SL(n, R) → SL(n, R ⧸ I) modulo any ideal I of a
+      commutative ring R in which every nonzero prime ideal is maximal.
+    checked: 2026-12-29
+
+cor:congruence-subgroup-index:
+  - decl: Matrix.natCard_SL_zmod_eq_prod_factorization
+    source: tauceti
+    match: partial
+    note: >-
+      The order of SL(n, ℤ/Nℤ), N ≠ 0, is the product over the prime powers pᵏ in the factorisation of N
+      of p^((k − 1)(n² − 1)) times the order of SL(n, ℤ/pℤ). The orders over ℤ/pℤ are not written out,
+      and the groups GL(n, ℤ/Nℤ) and the indices in GL(n, ℤ) do not occur.
+    checked: 2026-12-29
+  - decl: [CongruenceSubgroup.index_Gamma, CongruenceSubgroup.index_Gamma_eq_prod_factorization]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for n = 2: the index of Γ(N) in SL(2, ℤ) is the order of SL(2, ℤ/Nℤ), and for N ≠ 0 it is the
+      product of the numbers p^(3k − 2)(p² − 1) over the prime powers pᵏ in the factorisation of N.
+    checked: 2026-12-29
+
+thm:congruence-subgroups-torsion-free:
+  - decl:
+      - Matrix.GeneralLinearGroup.isMulTorsionFree_ker_map_intCast
+      - Matrix.GeneralLinearGroup.eq_one_of_isOfFinOrder_of_map_intCast_eq_one
+      - Matrix.GeneralLinearGroup.injective_domRestrict_map_intCast
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for every modulus m ≥ 3 and every finite index type n, and the injectivity of the
+      reduction on finite subgroups in item (3). Item (2) on Γₙ(2), and the divisibility of the order
+      of GL(n, ℤ/mℤ) by the order of the finite subgroup, are not stated.
+    checked: 2026-12-29
+  - decl:
+      - Matrix.GeneralLinearGroup.natCard_le_natCard_zmod_three
+      - Matrix.GeneralLinearGroup.not_isMulTorsionFree_ker_map_intCast_two
+    source: tauceti
+    match: related
+    note: >-
+      The two remarks after the theorem: a finite subgroup of GL(n, ℤ) has at most as many elements as
+      GL(n, ℤ/3ℤ), and for n ≥ 1 the kernel of the reduction modulo 2 has an element of finite order
+      other than the identity.
+    checked: 2026-12-29
+
+def:arithmetic-group:
+  - decl: Subgroup.IsArithmetic
+    match: related
+    note: >-
+      Only for subgroups of GL(2, ℝ): such a subgroup is called arithmetic if it is commensurable with the
+      image of SL(2, ℤ). Groups defined by polynomial equations do not occur.
+    checked: 2026-12-29
+  - decl: Subgroup.Commensurable
+    match: related
+    note: >-
+      Two subgroups of a group are commensurable if their intersection has finite index in both. This
+      is the relation between Γ and G_ℤ in item (2).
+    checked: 2026-12-29
+
+def:lattice-over-finite-group:
+  - decl: Submonoid.PowSaturated
+    match: partial
+    note: >-
+      Item (3) only: a submonoid H is saturated if an element g lies in H as soon as some power of g with a positive exponent does. The
+      declaration is for multiplicative notation, and the attribute to_additive derives the additive version AddSubmonoid.NSMulSaturated
+      from it, which for a subgroup of a free abelian group of finite rank is the condition of the page. Lattices over a finite group,
+      extensions, and local isomorphism are not covered.
+    checked: 2026-12-29
+
+lem:saturated-sublattices:
+  - decl: AddSubmonoid.ker_saturated
+    match: partial
+    note: >-
+      Item (5), for a homomorphism from any additive group into a torsion-free additive monoid. The other items, on the rank, the quotient,
+      the saturation, the subspaces, and the action of the group, are not covered.
+    checked: 2026-12-29
+
+prop:averaging-lattices:
+  - decl: [LinearMap.sumOfConjugatesEquivariant, LinearMap.conjugate_i]
+    match: partial
+    note: >-
+      For a finite group G, a commutative ring k, and a k-linear map pi between k[G]-modules, the first declaration is the sum over g of
+      the conjugates of pi by g, as a k[G]-linear map; this is the first claim of item (1), with the conjugate written as g inverse, pi, g.
+      The second says that every conjugate of a retraction of an equivariant map i is again a retraction of i, from which the formula of
+      item (2) for the sum follows. The formula Av(T) = mT for Q-maps, the complements of item (3), and the invariant form of item (4) are
+      not covered.
+    checked: 2026-12-29
+
+prop:lattice-rational-components:
+  - decl: [isotypicComponent, isotypicComponents, sSupIndep_isotypicComponents, sSup_isotypicComponents]
+    match: related
+    note: >-
+      The isotypic components of a module over a ring, and, for a semisimple module, the facts that they are independent and that they
+      span the module. They give the decomposition of a rational vector space with an action of Q into its rational components. Central
+      idempotents, the integrality of m times such an idempotent, and the lattices c_i M are not covered.
+    checked: 2026-12-29
+
+thm:jordan-zassenhaus:
+  - decl: [Submodule.exists_finset_representatives_of_span, TauCeti.exists_finite_module_family_of_rank_le, Representation.Equiv.exists_injective_finite_quotient_range]
+    source: tauceti
+    match: related
+    note: >-
+      Steps of the classical proof of the finiteness theorem, not the theorem. The first declaration reduces the count of lattices over a
+      suborder to an overorder that is finite over the base ring; the second gives finitely many isomorphism classes of modules of bounded
+      dimension over a semisimple algebra; the third gives, for two representations on finitely generated torsion-free abelian groups with
+      equivalent rationalisations, an injective intertwining map with finite cokernel. The finiteness of the number of classes of Q-lattices
+      of rank n, the bounds, and the algorithm are not covered.
+    checked: 2026-12-29
+
+def:problem-for-presentations:
+  - decl: Group.IsFinitelyPresented
+    match: related
+    note: >-
+      The property that a group is isomorphic to the group of a finite presentation. The Lean statement says that there is a surjective homomorphism
+      from a free group on n generators whose kernel is the normal closure of a finite set. Presentations as inputs of algorithms, the word problem,
+      and the epimorphism problem are not defined in Mathlib.
+    checked: 2026-12-29
+
+def:schreier-transversal:
+  - decl: [TauCeti.Schreier.trace, TauCeti.Schreier.rewrite, TauCeti.Schreier.generator]
+    source: tauceti
+    match: partial
+    note: >-
+      The rewriting of words in item (2), for any family of permutations of a set of states instead of the right cosets of a subgroup. The new
+      generators are pairs of a state and a letter, and an inverse letter gives the inverse of the pair that begins at the end point, as here. The
+      last declaration gives the elements of item (3). Transversals that contain the initial segments of their words are not defined there.
+    checked: 2026-12-29
+
+lem:schreier-rewriting:
+  - decl: TauCeti.Schreier.rewrite_append
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement of item (2), for any family of permutations.
+    checked: 2026-12-29
+  - decl: TauCeti.Schreier.lift_rewrite
+    source: tauceti
+    match: partial
+    note: >-
+      The formula of item (3) for the element that corresponds to a rewritten word. The Lean statement holds for any family of permutations of a set
+      and for any choice of one element of a group for every state.
+    checked: 2026-12-29
+
+thm:reidemeister-schreier:
+  - decl: [TauCeti.Schreier.stabilizerEquiv, TauCeti.Schreier.stabilizerHom_rewrite]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for the stabiliser H of a point b in an action of the presented group. The states are the points, and for every point q a word r(q) is
+      given whose inverse maps b to q, so the action is transitive. The word for b must represent 1, but it need not be empty. Every subgroup is such
+      a stabiliser, for the action on its cosets, and the index may be infinite. The second declaration is the last statement of item (1). Items (2)
+      to (5) are not covered.
+    checked: 2026-12-29
+  - decl: PresentedGroup.subgroupPresentationEquiv
+    source: tauceti
+    match: related
+    note: >-
+      A presentation of a subgroup in terms of a given free basis of its inverse image in the free group. The relators are the conjugates of the
+      original relators by the elements of a transversal, written in this basis. The basis is a hypothesis and is not constructed.
+    checked: 2026-12-29
+
+lem:lattice-criteria:
+  - decl: [ZLattice.module_free, ZLattice.rank]
+    match: partial
+    note: >-
+      A lattice is defined there as a discrete additive subgroup that spans the space, in a finite-dimensional normed space over an ordered
+      field with a floor function and a solid norm, such as the real numbers. The theorems say that it is a free abelian group and that its
+      rank is the dimension of the space. The characterisation by bounded distance is not included.
+    checked: 2026-12-29
+  - decl: [Module.Basis.ofZLatticeBasis, Module.Basis.ofZLatticeBasis_span]
+    match: partial
+    note: >-
+      Every basis of the abelian group of a lattice, in the sense of a discrete subgroup that spans the space, is a basis of the vector
+      space, and it generates the lattice.
+    checked: 2026-12-29
+
+prop:finite-orthogonal-lattice:
+  - decl: ContRepresentation.exists_isUnitary_congr_of_finite
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for the real or the complex numbers: every representation of a finite group on an inner product space of finite dimension
+      is conjugate, by a linear automorphism of the space, to a representation that preserves the inner product. Lattices do not occur.
+    checked: 2026-12-29
+
+lem:integral-linear-algebra:
+  - decl: [Matrix.exists_isHermiteDecomposition, Matrix.IsHermiteDecomposition.rank_map_eq]
+    source: tauceti
+    match: related
+    note: >-
+      For every integral matrix A with n columns there are a number k, a matrix H in Hermite normal form with k columns,
+      and a matrix U in GL n ℤ such that A U is H followed by n - k zero columns; the second declaration says that k is
+      the rank of A over every domain of characteristic zero, such as ℚ. This is the existence on which the search in
+      item (2) rests. The algorithms, the bases of kernels, the saturations, the indices, and the intersections of the
+      lemma are not covered.
+    checked: 2026-12-29
+
+lem:relative-surjections:
+  - decl: [LinearMap.sumOfConjugatesEquivariant]
+    match: related
+    note: >-
+      For a finite group G, a commutative ring k, and a k-linear map between k[G]-modules, the sum over G of its
+      conjugates is a k[G]-linear map. With k = ℤ this is the fact that the map w_v of item (2) is a Q-map. The identity
+      relating w_v to m v, the criterion for surjectivity in item (1), and the description of the surjections in item (3)
+      are not covered.
+    checked: 2026-12-29
+
+prop:lifting-epimorphisms:
+  - decl: [GroupExtension.surjective_of_comp_inl_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      One half of the criterion for surjectivity in item (2), for a homomorphism between two extensions of the same group that induces the
+      identity of the quotient: it is surjective if its restriction to the kernels is surjective. The kernels need not be abelian. The converse,
+      the reduction of a homomorphism on G to the lattice M, and the description of all lifts are not in the code.
+    checked: 2026-12-29
+  - decl: [TauCeti.GroupExtension.toFactorSetMapHom, TauCeti.GroupExtension.toFactorSetMapHom_comp_inl,
+      TauCeti.GroupExtension.rightHom_comp_toFactorSetMapHom, TauCeti.FactorSet.cohomologyClass_map]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence of a lift in item (3) for a cocycle beta that is equal to the image of alpha under f: the homomorphism from an extension to
+      the group of the factor set that arises by applying an equivariant map f to a factor set of the extension, its restriction to the kernels,
+      the map that it induces on the quotients, and the fact that the class of the new factor set is the image of the old class. The last
+      declaration is stated for types in the lowest universe.
+    checked: 2026-12-29
+
+cor:epimorphism-finite-index-centre:
+  - decl: [Representation.Coinvariants, Representation.Coinvariants.lift]
+    match: related
+    note: >-
+      The quotient of a representation by the submodule that is generated by the elements gx - x, and the fact that every linear map that is
+      invariant under the group factors through it. For the lattice M this is the group M/S in the notation of item (1), and L is its quotient by
+      the torsion subgroup. The criterion and the algorithm are not in the code.
+    checked: 2026-12-29
+
+lem:rank-in-affine-families:
+  - decl: MvPolynomial.exists_natCast_eval_ne_zero_of_degreeOf_le
+    source: tauceti
+    match: related
+    note: >-
+      The step of item (2) in which a point of the grid is found: a nonzero polynomial over an integral domain of characteristic zero, whose degree in
+      the i-th variable is at most B_i, does not vanish at some point whose coordinates are integers between 0 and B_i. In the lemma it is applied to
+      the product of a minor of the matrix F and one entry of each of the vectors. Ranks of matrices do not occur in the declaration.
+    checked: 2026-12-29
+
+lem:determinant-multiplication:
+  - decl: Matrix.det_fin_two_of
+    match: related
+    note: >-
+      The determinant of a matrix with two rows and two columns over a commutative ring is the difference of the products of the diagonal
+      entries and of the other two entries. The formula in item (1) is this one for the given matrix. The statements on integers are not
+      included.
+    checked: 2026-12-29
+
+prop:finite-index-centre-embedding:
+  - decl: Subgroup.finiteIndex_center
+    match: partial
+    note: >-
+      The implication from (b) to (a). It is proved in Mathlib for a finitely generated group with finitely many commutators.
+    checked: 2026-12-29

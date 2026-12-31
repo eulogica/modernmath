@@ -3098,6 +3098,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddSubmonoid.ker_saturated",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Subgroup/Saturated.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "lem:saturated-sublattices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddTorsor",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Torsor/Defs.lean",
@@ -65023,6 +65036,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CongruenceSubgroup.Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:principal-congruence-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CongruenceSubgroup.IsCongruenceSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean",
+  "kind": "def",
+  "line": 174,
+  "labels": [
+   "def:principal-congruence-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Congruent",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
@@ -99600,7 +99639,8 @@
   "kind": "class",
   "line": 98,
   "labels": [
-   "def:finitely-presented-group"
+   "def:finitely-presented-group",
+   "def:problem-for-presentations"
   ],
   "sha256": null,
   "group": 2,
@@ -99773,6 +99813,7 @@
   "kind": "class",
   "line": 47,
   "labels": [
+   "def:virtually-abelian-group",
    "def:virtually-cyclic-group"
   ],
   "sha256": null,
@@ -99786,6 +99827,7 @@
   "kind": "theorem",
   "line": 65,
   "labels": [
+   "prop:normal-lattice",
    "prop:virtually-cyclic-groups"
   ],
   "sha256": null,
@@ -99799,6 +99841,7 @@
   "kind": "theorem",
   "line": 88,
   "labels": [
+   "prop:hirsch-rank",
    "prop:virtually-cyclic-groups"
   ],
   "sha256": null,
@@ -99812,7 +99855,21 @@
   "kind": "theorem",
   "line": 80,
   "labels": [
+   "prop:hirsch-rank",
    "prop:virtually-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsVirtuallyNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "def",
+  "line": 261,
+  "labels": [
+   "def:virtually-abelian-group"
   ],
   "sha256": null,
   "group": 2,
@@ -100114,6 +100171,97 @@
   "line": 95,
   "labels": [
    "prop:residually-finite-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupExtension",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupExtension/Defs.lean",
+  "kind": "structure",
+  "line": 73,
+  "labels": [
+   "def:group-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupExtension.Equiv",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupExtension/Defs.lean",
+  "kind": "structure",
+  "line": 155,
+  "labels": [
+   "def:group-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupExtension.Equiv.ofMonoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupExtension/Basic.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "lem:homomorphisms-between-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupExtension.Section",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupExtension/Defs.lean",
+  "kind": "structure",
+  "line": 240,
+  "labels": [
+   "def:group-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupExtension.Splitting",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupExtension/Defs.lean",
+  "kind": "structure",
+  "line": 270,
+  "labels": [
+   "def:group-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupExtension.Splitting.semidirectProductToGroupExtensionEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupExtension/Basic.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "prop:split-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupExtension.conjAct",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupExtension/Defs.lean",
+  "kind": "def",
+  "line": 136,
+  "labels": [
+   "def:group-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -133194,6 +133342,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.conjugate_i",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Maschke.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:averaging-lattices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.continuous_of_finiteDimensional",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
@@ -134726,6 +134887,20 @@
   "line": 120,
   "labels": [
    "prop:polar-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.sumOfConjugatesEquivariant",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Maschke.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "lem:relative-surjections",
+   "prop:averaging-lattices"
   ],
   "sha256": null,
   "group": 2,
@@ -141243,6 +141418,19 @@
   "line": 150,
   "labels": [
    "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_fin_two_of",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 841,
+  "labels": [
+   "lem:determinant-multiplication"
   ],
   "sha256": null,
   "group": 2,
@@ -167481,6 +167669,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Basis.ofZLatticeBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+  "kind": "def",
+  "line": 611,
+  "labels": [
+   "lem:lattice-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.ofZLatticeBasis_span",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+  "kind": "theorem",
+  "line": 636,
+  "labels": [
+   "lem:lattice-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Basis.orientation",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Orientation.lean",
@@ -191990,6 +192204,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.exists_mul_add_mul_eq_C_resultant",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 878,
+  "labels": [
+   "prop:resultant-common-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.exists_separable_of_irreducible",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Separable.lean",
@@ -192212,13 +192439,53 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.resultant",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "def:resultant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.resultant_eq_zero_iff",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
   "kind": "lemma",
   "line": 913,
   "labels": [
-   "ex:common-zeros-of-forms"
+   "ex:common-zeros-of-forms",
+   "prop:resultant-common-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_eq_zero_of_lt_lt",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 347,
+  "labels": [
+   "prop:resultant-common-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_map_map",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 137,
+  "labels": [
+   "prop:resultant-common-root"
   ],
   "sha256": null,
   "group": 2,
@@ -192297,6 +192564,19 @@
   "line": 869,
   "labels": [
    "prop:kernels-of-coprime-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.sylvester",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:resultant"
   ],
   "sha256": null,
   "group": 2,
@@ -207781,7 +208061,21 @@
   "kind": "def",
   "line": 59,
   "labels": [
+   "cor:epimorphism-finite-index-centre",
    "def:g-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.Coinvariants.lift",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Coinvariants.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "cor:epimorphism-finite-index-centre"
   ],
   "sha256": null,
   "group": 2,
@@ -214472,6 +214766,45 @@
    "cor:fuglede-putnam-cstar",
    "thm:fuglede-putnam",
    "thm:similar-normal-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemidirectProduct",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SemidirectProduct.lean",
+  "kind": "structure",
+  "line": 50,
+  "labels": [
+   "def:semidirect-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemidirectProduct.inr_splitting",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupExtension/Defs.lean",
+  "kind": "def",
+  "line": 341,
+  "labels": [
+   "prop:split-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemidirectProduct.toGroupExtension",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupExtension/Defs.lean",
+  "kind": "def",
+  "line": 328,
+  "labels": [
+   "prop:split-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -222560,6 +222893,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SpecialLinearGroup.SL2Z_generators",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/FixedDetMatrices.lean",
+  "kind": "lemma",
+  "line": 267,
+  "labels": [
+   "prop:integral-elementary-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SpecialLinearGroup.centerEquivRootsOfUnity",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/SpecialLinearGroup.lean",
@@ -224044,6 +224390,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.Commensurable",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Commensurable.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:arithmetic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.Commensurable.discreteTopology_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean",
@@ -224064,6 +224423,19 @@
   "line": 85,
   "labels": [
    "prop:properly-discontinuous-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.IsArithmetic",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ModularForms/ArithmeticSubgroups.lean",
+  "kind": "class",
+  "line": 126,
+  "labels": [
+   "def:arithmetic-group"
   ],
   "sha256": null,
   "group": 2,
@@ -224460,6 +224832,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.exists_right_complement'_of_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SchurZassenhaus.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "cor:extensions-invertible-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.fg_of_index_ne_zero",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Schreier.lean",
@@ -224467,6 +224852,19 @@
   "line": 166,
   "labels": [
    "cor:finite-index-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.finiteIndex_center",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Commutator/Finite.lean",
+  "kind": "instance",
+  "line": 62,
+  "labels": [
+   "prop:finite-index-centre-embedding"
   ],
   "sha256": null,
   "group": 2,
@@ -224494,6 +224892,19 @@
   "labels": [
    "prop:number-of-conjugates",
    "thm:class-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.index_map",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Index.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "prop:index-of-image"
   ],
   "sha256": null,
   "group": 2,
@@ -228157,6 +228568,19 @@
   "labels": [
    "prop:bi-order-cone",
    "prop:directed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submonoid.PowSaturated",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Subgroup/Saturated.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "def:lattice-over-finite-group"
   ],
   "sha256": null,
   "group": 2,
@@ -251987,6 +252411,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZLattice.module_free",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+  "kind": "theorem",
+  "line": 511,
+  "labels": [
+   "lem:lattice-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZLattice.rank",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+  "kind": "theorem",
+  "line": 524,
+  "labels": [
+   "lem:lattice-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod",
   "source": "mathlib",
   "file": "Mathlib/Data/ZMod/Defs.lean",
@@ -264193,6 +264643,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "groupCohomology.cocycles₂_map_one_fst",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "lem:normalised-cocycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.cocycles₂_map_one_snd",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+  "kind": "theorem",
+  "line": 387,
+  "labels": [
+   "lem:normalised-cocycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "groupCohomology.coindIso",
   "source": "mathlib",
   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Shapiro.lean",
@@ -271502,6 +271978,32 @@
   "line": 51,
   "labels": [
    "def:isometric-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isotypicComponent",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/SimpleModule/Isotypic.lean",
+  "kind": "def",
+  "line": 181,
+  "labels": [
+   "prop:lattice-rational-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isotypicComponents",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/SimpleModule/Isotypic.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "prop:lattice-rational-components"
   ],
   "sha256": null,
   "group": 2,
@@ -279321,6 +279823,32 @@
   "line": 524,
   "labels": [
    "prop:upper-topology-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sSupIndep_isotypicComponents",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/SimpleModule/Isotypic.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "prop:lattice-rational-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sSup_isotypicComponents",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/SimpleModule/Isotypic.lean",
+  "kind": "theorem",
+  "line": 484,
+  "labels": [
+   "prop:lattice-rational-components"
   ],
   "sha256": null,
   "group": 2,
@@ -290161,6 +290689,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CongruenceSubgroup.index_Gamma",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Basic.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "cor:congruence-subgroup-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CongruenceSubgroup.index_Gamma_eq_prod_factorization",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Principal.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "cor:congruence-subgroup-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContDiff.contDiff_hadamardFactor",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/Hadamard/Basic.lean",
@@ -290637,6 +291191,19 @@
   "line": 48,
   "labels": [
    "def:almost-invariant-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContRepresentation.exists_isUnitary_congr_of_finite",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Compact/Finite.lean",
+  "kind": "theorem",
+  "line": 799,
+  "labels": [
+   "prop:finite-orthogonal-lattice"
   ],
   "sha256": null,
   "group": 2,
@@ -295631,6 +296198,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Dioph.beta_dioph",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Dioph/Beta.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:enumerable-sets-diophantine"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "DirichletCharacter.IsPrimitive.gaussianThetaSeries_one_div",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LSeries/ThetaInversion.lean",
@@ -298333,6 +298913,189 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "GroupExtension.InducesAction",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Basic.lean",
+  "kind": "def",
+  "line": 378,
+  "labels": [
+   "def:group-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.Section.factorSetFun_gauge",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Gauge.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:extensions-second-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.Splitting.cocycleEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/NonabelianH1.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "prop:splittings-first-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.Splitting.eq_of_range_eq",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Splitting.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:split-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.Splitting.isComplement'_range",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Splitting.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:split-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.Splitting.nonabelianH1Equiv",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/NonabelianH1.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "prop:splittings-first-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.Splitting.ofBijective",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Splitting.lean",
+  "kind": "def",
+  "line": 152,
+  "labels": [
+   "prop:split-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.Splitting.range_ofBijective",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Splitting.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:split-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.liftObstruction_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/LiftObstruction.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:change-of-kernel-and-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.nonempty_splitting_iff_exists_lift_pow_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Cyclic.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "prop:extensions-cyclic-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.nonempty_splitting_pullback_iff",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Pullback.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:change-of-kernel-and-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.pullback",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Pullback.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "prop:change-of-kernel-and-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.restrict",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Restriction.lean",
+  "kind": "def",
+  "line": 33,
+  "labels": [
+   "prop:change-of-kernel-and-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "GroupExtension.surjective_of_comp_inl_eq",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Basic.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "lem:homomorphisms-between-extensions",
+   "prop:lifting-epimorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "HasDerivAt.wronskian_of_secondOrderLinearEquation",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Wronskian.lean",
@@ -300084,6 +300847,19 @@
   "line": 95,
   "labels": [
    "cor:dimension-and-base-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ideal.specialLinearGroup_map_quotientMk_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Congruence/Reduction.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "thm:reduction-special-linear"
   ],
   "sha256": null,
   "group": 2,
@@ -307101,6 +307877,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.GeneralLinearGroup.eq_one_of_isOfFinOrder_of_map_intCast_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Congruence/Kernel.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:congruence-subgroups-torsion-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.GeneralLinearGroup.exists_toGL_mul_scalar_eq_of_roots",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/SpecialLinear.lean",
@@ -307114,6 +307903,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.GeneralLinearGroup.injective_domRestrict_map_intCast",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Congruence/Kernel.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:congruence-subgroups-torsion-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.GeneralLinearGroup.innerAut_eq_innerAut_iff",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/InnerAut.lean",
@@ -307121,6 +307923,19 @@
   "line": 129,
   "labels": [
    "thm:isomorphisms-of-endomorphism-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.GeneralLinearGroup.isMulTorsionFree_ker_map_intCast",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Congruence/Kernel.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:congruence-subgroups-torsion-free"
   ],
   "sha256": null,
   "group": 2,
@@ -307192,6 +308007,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.GeneralLinearGroup.natCard_le_natCard_zmod_three",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Congruence/Kernel.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:congruence-subgroups-torsion-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.GeneralLinearGroup.not_isMulTorsionFree_ker_map_intCast_two",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Congruence/Kernel.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "thm:congruence-subgroups-torsion-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.IdempotentEquivalent.isMurrayVonNeumannEquivalent",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Projection/ProjectiveModule.lean",
@@ -307225,6 +308066,150 @@
   "line": 194,
   "labels": [
    "thm:betti-numbers-by-reduction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermiteDecomposition.rank_map_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Decomposition.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "lem:integral-linear-algebra",
+   "thm:hermite-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermiteNormalForm",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Basic.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "def:hermite-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermiteNormalForm.det_eq_prod_diag",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Basic.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:integral-linear-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermiteNormalForm.isUpperTriangular",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Basic.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:integral-linear-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermiteNormalForm.linearIndependent_cols",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Basic.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "lem:hermite-normal-form-pivots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermiteNormalForm.rank_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Basic.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "lem:hermite-normal-form-pivots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermiteNormalForm.sigma_mk_hermiteBasis_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Existence.lean",
+  "kind": "theorem",
+  "line": 388,
+  "labels": [
+   "thm:hermite-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermitePivotedBy",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Basic.lean",
+  "kind": "structure",
+  "line": 76,
+  "labels": [
+   "def:hermite-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermitePivotedBy.exists_mulVec_apply_pivot",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Unique.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "lem:hermite-normal-form-pivots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermitePivotedBy.mem_range_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Unique.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "lem:hermite-normal-form-pivots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermitePivotedBy.pivot_dvd_of_mem_range_mulVecLin",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Unique.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "lem:hermite-normal-form-pivots"
   ],
   "sha256": null,
   "group": 2,
@@ -308381,6 +309366,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.SpecialLinearGroup.map_intCast_zmod_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Basic.lean",
+  "kind": "theorem",
+  "line": 831,
+  "labels": [
+   "thm:reduction-special-linear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.SpecialLinearGroup.range_mvfderiv_subtypeVal_one",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Instances/SpecialLinearGroup.lean",
@@ -308864,6 +309862,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.existsUnique_isHermiteNormalForm_range_mulVecLin_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Existence.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "thm:hermite-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.existsUnique_mul_sub_mul_eq_of_isAlgClosed",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Sylvester.lean",
@@ -308923,6 +309934,20 @@
   "line": 51,
   "labels": [
    "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_isHermiteDecomposition",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Existence.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "lem:integral-linear-algebra",
+   "thm:hermite-normal-form"
   ],
   "sha256": null,
   "group": 2,
@@ -309813,6 +310838,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.mem_range_iff_hermite",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Existence.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "prop:integral-linear-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.mem_symplecticGroup_iff_det_eq_one",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/SymplecticMultiplier.lean",
@@ -309911,6 +310949,19 @@
   "line": 75,
   "labels": [
    "prop:properties-of-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.natCard_SL_zmod_eq_prod_factorization",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Card.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "cor:congruence-subgroup-index"
   ],
   "sha256": null,
   "group": 2,
@@ -313408,6 +314459,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MvPolynomial.exists_natCast_eval_ne_zero_of_degreeOf_le",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/MvPolynomial/Funext.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "lem:rank-in-affine-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MvPolynomial.exists_ne_zero_forall_aeval_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/MvPolynomial/CommonZero.lean",
@@ -313572,6 +314636,19 @@
   "labels": [
    "cor:partitions-at-most-k-parts",
    "prop:conjugate-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Nat.exists_beta_eq",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Dioph/Beta.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:enumerable-sets-diophantine"
   ],
   "sha256": null,
   "group": 2,
@@ -316680,6 +317757,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "PresentedGroup.subgroupPresentationEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Presentation/Subgroup.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "thm:reidemeister-schreier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "PrimeSpectrum.connectedSpace_iff_forall_exists_rankAtStalk_eq",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Spectrum/Prime/Rank/Decomposition.lean",
@@ -318238,6 +319328,19 @@
   "line": 198,
   "labels": [
    "prop:group-homology-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Representation.Equiv.exists_injective_finite_quotient_range",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Lattice.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:jordan-zassenhaus"
   ],
   "sha256": null,
   "group": 2,
@@ -321579,6 +322682,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.IsComplement'.exists_mem_conj_smul_eq_of_isSolvable",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Complement/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "cor:extensions-invertible-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.IsCompositionStep",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
@@ -322726,6 +323842,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Submodule.exists_finset_representatives_of_span",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Lattice.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "thm:jordan-zassenhaus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Submodule.exists_infDist_eq_dist_of_finiteDimensional",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/FiniteDimension/InfDist.lean",
@@ -322958,6 +324087,19 @@
   "labels": [
    "prop:annihilators",
    "prop:weak-star-closed-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.mem_iff_hermite",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Existence.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:integral-linear-systems"
   ],
   "sha256": null,
   "group": 2,
@@ -329128,6 +330270,163 @@
   "labels": [
    "prop:exterior-product-rules",
    "thm:pairing-of-complementary-exterior-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Of/FactorSet.lean",
+  "kind": "structure",
+  "line": 120,
+  "labels": [
+   "def:two-cocycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.Extension",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Of/FactorSet.lean",
+  "kind": "structure",
+  "line": 257,
+  "labels": [
+   "def:two-cocycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.Extension.instGroup",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Of/FactorSet.lean",
+  "kind": "instance",
+  "line": 338,
+  "labels": [
+   "lem:group-of-a-cocycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.canonicalSection_mul",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Of/FactorSet.lean",
+  "kind": "theorem",
+  "line": 496,
+  "labels": [
+   "lem:group-of-a-cocycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.cohomologyClass_comap",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Cohomology/Comap.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:change-of-kernel-and-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.cohomologyClass_map",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Cohomology/Map.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "prop:change-of-kernel-and-quotient",
+   "prop:lifting-epimorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.exists_cohomologyClass_eq",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Cohomology.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "thm:extensions-second-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.groupExtension",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Of/FactorSet.lean",
+  "kind": "def",
+  "line": 471,
+  "labels": [
+   "lem:group-of-a-cocycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.inducesAction_groupExtension",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Of/FactorSet.lean",
+  "kind": "theorem",
+  "line": 536,
+  "labels": [
+   "lem:group-of-a-cocycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.isMulCoboundary₂_div_ofIsMulCocycle₂",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Cohomology.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "lem:normalised-cocycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.nonempty_splitting_iff_cohomologyClass_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Cohomology.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "thm:extensions-second-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FactorSet.ofIsMulCocycle₂",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Cohomology.lean",
+  "kind": "def",
+  "line": 246,
+  "labels": [
+   "lem:normalised-cocycles"
   ],
   "sha256": null,
   "group": 2,
@@ -335341,6 +336640,98 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.GroupExtension.cohomologyClass_factorSet_eq",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Cohomology.lean",
+  "kind": "theorem",
+  "line": 374,
+  "labels": [
+   "thm:extensions-second-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GroupExtension.factorSetToGroupExtensionEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/FactorSetOfSection.lean",
+  "kind": "def",
+  "line": 289,
+  "labels": [
+   "thm:extensions-second-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GroupExtension.nonempty_equiv_iff_cohomologyClass_factorSet_eq",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/Cohomology.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "thm:extensions-second-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GroupExtension.ofFactorSetComapHom",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/FactorSetOfSection.lean",
+  "kind": "def",
+  "line": 352,
+  "labels": [
+   "prop:homomorphisms-of-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GroupExtension.rightHom_comp_toFactorSetMapHom",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/FactorSetOfSection.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "prop:lifting-epimorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GroupExtension.toFactorSetMapHom",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/FactorSetOfSection.lean",
+  "kind": "def",
+  "line": 309,
+  "labels": [
+   "prop:homomorphisms-of-extensions",
+   "prop:lifting-epimorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GroupExtension.toFactorSetMapHom_comp_inl",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GroupExtension/FactorSetOfSection.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:lifting-epimorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.GroupScheme.Gm",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicGeometry/GroupScheme/MultiplicativeGroup.lean",
@@ -341290,6 +342681,19 @@
   "line": 94,
   "labels": [
    "thm:balance-of-tor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ModularGroup.closure_T_tPrime",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Modular/Relations.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:integral-elementary-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -351004,6 +352408,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Schreier.generator",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Presentation/Schreier/Rewriting.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "def:schreier-transversal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Schreier.lift_rewrite",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Presentation/Schreier/Rewriting.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "lem:schreier-rewriting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Schreier.rewrite",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Presentation/Schreier/Rewriting.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:schreier-transversal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Schreier.rewrite_append",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Presentation/Schreier/Rewriting.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "lem:schreier-rewriting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Schreier.stabilizerEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Presentation/Schreier/Presentation.lean",
+  "kind": "def",
+  "line": 192,
+  "labels": [
+   "thm:reidemeister-schreier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Schreier.stabilizerHom_rewrite",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Presentation/Schreier/Presentation.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:reidemeister-schreier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Schreier.trace",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Presentation/Schreier/Rewriting.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:schreier-transversal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Semigroups.ContractionSemigroup",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Semigroups/Basic.lean",
@@ -352834,6 +354329,7 @@
   "kind": "def",
   "line": 73,
   "labels": [
+   "def:principal-congruence-subgroup",
    "prop:sln-residually-finite"
   ],
   "sha256": null,
@@ -363197,6 +364693,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.dioph_iff_exists_fin_mvPolynomial",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Dioph/NormalForm.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "def:diophantine-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.direction_affineSpan_setOf_forall_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convex/Polyhedron/Direction.lean",
@@ -363504,6 +365013,19 @@
   "line": 79,
   "labels": [
    "prop:vanishing-of-pure-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.elementarySubgroup_eq_ker_det_of_euclideanDomain",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Elementary/EuclideanDomain.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:integral-elementary-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -364776,6 +366298,19 @@
   "line": 45,
   "labels": [
    "cor:smooth-complements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_finite_module_family_of_rank_le",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Semisimple/BoundedDimension.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "thm:jordan-zassenhaus"
   ],
   "sha256": null,
   "group": 2,
