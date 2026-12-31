@@ -10,7 +10,12 @@ countable if every point has a countable fundamental system of neighbourhoods, a
 second countable if its topology has a countable base
 (Definition~\ref{def:countability-axioms}). The page gives the basic theory of these
 notions (Propositions~\ref{prop:separable-spaces}, \ref{prop:separable-sets},
-\ref{prop:first-countable}, and~\ref{prop:second-countable}).
+\ref{prop:first-countable}, and~\ref{prop:second-countable}). In a separable space every set of
+pairwise disjoint nonempty open sets is countable. This is the countable chain condition
+(Definition~\ref{def:topological-chain-condition}); it passes to continuous images, to open
+subspaces, and to dense subspaces (Proposition~\ref{prop:topological-chain-condition}), and it
+holds in all products of separable spaces (Proposition~\ref{prop:product-chain-condition}), even
+in those that are not separable (Example~\ref{ex:chain-condition-not-separable}).
 
 A set is countable if it is finite or equinumerous with $\mathbb{N}$
 (Definition~\ref{def:cardinality}). Subbases are the sets that generate a topology
@@ -383,6 +388,139 @@ these are second countable by the first statement of (3).
 countable base is countable.
 \end{proof}
 
+In a separable space every family of pairwise disjoint nonempty open sets is countable
+(Proposition~\ref{prop:separable-spaces}(5)). This property is weaker than separability, and
+it passes to all products of separable spaces.
+
+\begin{definition}[Countable chain condition]\label{def:topological-chain-condition}
+\uses{def:topological-space, def:cardinality}
+\origin{\cite[Definition~II.1.7]{Kunen1980}; \cite[1.2, property~(S)]{Marczewski1947};
+  \cite[Problem~1.7.12]{Engelking1989}}
+A topological space $X$ satisfies the \emph{countable chain condition}, or has the
+\emph{Souslin property}, if every set of pairwise disjoint nonempty open subsets of $X$ is
+countable.
+\end{definition}
+
+If $(U_i)_{i\in I}$ is a family of nonempty open sets with $U_i\cap U_j=\emptyset$ for all
+distinct $i,j\in I$, the map $i\mapsto U_i$ is injective. So in a space with the countable
+chain condition the index set $I$ of such a family is countable. The same name is used for
+forcing notions (compare Definition~\ref{def:forcing-chain-conditions}): a nonempty space
+satisfies the countable chain condition if and only if the set of its nonempty open subsets,
+ordered by inclusion, does so as a forcing notion, because two nonempty open sets are
+incompatible there if and only if they are disjoint.
+
+\begin{proposition}[Spaces with the countable chain condition]\label{prop:topological-chain-condition}
+\uses{def:topological-chain-condition, def:topological-basis, def:separable, def:dense, def:continuous-map, def:subspace, def:finer-topology}
+\origin{\cite[1.2, pp.~130--131]{Marczewski1947}; \cite[Lemma~II.1.8]{Kunen1980}}
+Let $X$ be a topological space.
+\begin{enumerate}
+\item If $\mathcal{B}$ is a base of $X$ and every set of pairwise disjoint nonempty members
+  of $\mathcal{B}$ is countable, then $X$ satisfies the countable chain condition.
+\item Separable spaces satisfy the countable chain condition. A discrete space satisfies it
+  if and only if it is countable.
+\item If $X$ satisfies the countable chain condition and $f\colon X\to Y$ is a continuous
+  map with dense image to a topological space $Y$, then $Y$ satisfies it. In particular,
+  continuous images of $X$ satisfy it, and so does every space that contains $X$ as a dense
+  subspace.
+\item If $X$ satisfies the countable chain condition, so do the open subspaces and the dense
+  subspaces of $X$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:countable-sets, prop:separable-spaces, prop:topological-basis, prop:dense, prop:discrete-indiscrete, thm:continuity-criteria}
+We use that a set $\mathcal{U}$ is countable if there is an injective map from $\mathcal{U}$
+to a countable set (Proposition~\ref{prop:countable-sets}).
+
+(1) Let $\mathcal{U}$ be a set of pairwise disjoint nonempty open sets. For every
+$U\in\mathcal{U}$ choose a nonempty set $B_U\in\mathcal{B}$ with $B_U\subseteq U$. The sets
+$B_U$ and $B_V$ are disjoint for $U\ne V$. So the set $\{B_U:U\in\mathcal{U}\}$ is countable,
+and the map $U\mapsto B_U$ is injective.
+
+(2) The first claim is Proposition~\ref{prop:separable-spaces}(5), and countable spaces are
+separable. If $X$ is discrete and satisfies the condition, the set of the open sets $\{x\}$
+with $x\in X$ is countable, and so is $X$.
+
+(3) Let $\mathcal{V}$ be a set of pairwise disjoint nonempty open subsets of $Y$. The sets
+$f^{-1}(V)$ with $V\in\mathcal{V}$ are open and pairwise disjoint, and they are not empty,
+because $f(X)$ is dense. So there are only countably many of them, and the map
+$V\mapsto f^{-1}(V)$ is injective on $\mathcal{V}$. The remaining claims are the cases of a surjective map and of
+an inclusion.
+
+(4) Open subsets of an open subspace are open in $X$, which gives the first claim. Let
+$D\subseteq X$ be dense, and let $\mathcal{V}$ be a set of pairwise disjoint nonempty open
+subsets of the subspace $D$. For every $V\in\mathcal{V}$ choose an open set $W_V\subseteq X$
+with $W_V\cap D=V$. For different $V,V'\in\mathcal{V}$ the open set $W_V\cap W_{V'}$ does not
+meet $D$, because $V\cap V'=\emptyset$, and so it is empty (Proposition~\ref{prop:dense}(1)). So
+the sets $W_V$ are pairwise disjoint and nonempty. There are only countably many of them, and the map $V\mapsto W_V$ is injective.
+\end{proof}
+
+A pseudometric space satisfies the countable chain condition if and only if it is separable
+(Theorem~\ref{thm:separable-metric-spaces}).
+
+\begin{proposition}[Products and the countable chain condition]\label{prop:product-chain-condition}
+\uses{def:topological-chain-condition, def:product-topology, def:separable, def:finer-topology}
+\origin{\cite[Theorem~II.1.9]{Kunen1980}; \cite[Corollary~2.3.18]{Engelking1989};
+  \cite[Theorem~3.3 and~1.2(i)]{Marczewski1947}}
+Let $(X_i)_{i\in I}$ be a family of topological spaces such that the product
+$\prod_{i\in J}X_i$ satisfies the countable chain condition for every finite set
+$J\subseteq I$. Then $\prod_{i\in I}X_i$ satisfies the countable chain condition.
+
+In particular, every product of separable spaces satisfies the countable chain condition.
+For instance, the cubes $[-1,1]^\Gamma$ and $[0,1]^\Gamma$ and the powers $\{0,1\}^\Gamma$ of the
+discrete space $\{0,1\}$ satisfy it for every set $\Gamma$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:basis-constructions, lem:delta-system, prop:product-topology, prop:separable-sets, prop:topological-chain-condition, prop:countable-sets}
+Suppose that $\mathcal{W}$ is an uncountable set of pairwise disjoint nonempty open subsets of
+$X=\prod_{i\in I}X_i$. Then $X$ is not empty, and so no $X_i$ is empty. By
+Proposition~\ref{prop:basis-constructions}(2) there are, for every $W\in\mathcal{W}$, a finite
+set $J_W\subseteq I$ and nonempty open sets $U_{W,j}\subseteq X_j$ for $j\in J_W$ such that
+\[
+U_W=\{x\in X:x_j\in U_{W,j}\text{ for all }j\in J_W\}\subseteq W.
+\]
+By the $\Delta$-system lemma (Lemma~\ref{lem:delta-system}) there are an uncountable set
+$\mathcal{W}'\subseteq\mathcal{W}$ and a finite set $R\subseteq I$ such that
+$J_W\cap J_{W'}=R$ for all distinct $W,W'\in\mathcal{W}'$. In particular $R\subseteq J_W$ for
+every $W\in\mathcal{W}'$. The sets $V_W=\prod_{i\in R}U_{W,i}$ with $W\in\mathcal{W}'$ are
+nonempty and open in the finite product $\prod_{i\in R}X_i$
+(Proposition~\ref{prop:product-topology}(1)), which is a space with one point if $R=\emptyset$. If they were pairwise disjoint, the map $W\mapsto V_W$ would be injective on
+$\mathcal{W}'$, and $\prod_{i\in R}X_i$ would not satisfy the countable chain condition. So
+there are distinct $W,W'\in\mathcal{W}'$ and a point $z\in V_W\cap V_{W'}$.
+
+The sets $R$, $J_W\setminus R$, and $J_{W'}\setminus R$ are pairwise disjoint. So there is a
+point $x\in X$ with $x_i=z_i$ for $i\in R$, with $x_i\in U_{W,i}$ for $i\in J_W\setminus R$, and
+with $x_i\in U_{W',i}$ for $i\in J_{W'}\setminus R$; the other coordinates of $x$ are arbitrary.
+Then $x\in U_W\cap U_{W'}\subseteq W\cap W'$, but $W$ and $W'$ are disjoint. This is a contradiction.
+
+If all $X_i$ are separable, the finite products $\prod_{i\in J}X_i$ are separable
+(Proposition~\ref{prop:separable-sets}(4)), and they satisfy the countable chain condition by
+Proposition~\ref{prop:topological-chain-condition}(2). The spaces $[-1,1]$ and $[0,1]$ are
+separable, because their rational points form a countable dense set
+(Proposition~\ref{prop:countable-sets}(5)), and so is the finite space $\{0,1\}$.
+\end{proof}
+
+\begin{example}[The countable chain condition without separability]\label{ex:chain-condition-not-separable}
+\uses{def:topological-chain-condition, def:separable, def:product-topology, def:subspace, def:cardinality, def:cardinal-operations}
+\origin{\cite[Theorem~3.2]{Marczewski1947}; \cite[Exercise~II.4]{Kunen1980}}
+Let $Z$ be one of the subspaces $\{0,1\}$, $[0,1]$, and $[-1,1]$ of $\mathbb{R}$, and let $\Gamma$ be a set of
+cardinality larger than $2^{\aleph_0}$. Then $Z^\Gamma$ satisfies the countable chain condition,
+but it is not separable.
+\end{example}
+
+\begin{proof}
+\uses{prop:product-chain-condition, prop:product-topology, prop:dense, thm:continuum-cardinality}
+The first claim is contained in Proposition~\ref{prop:product-chain-condition}. Let
+$D\subseteq Z^\Gamma$ be dense, and put $D_\gamma=\{d\in D:d_\gamma>\frac12\}$ for
+$\gamma\in\Gamma$. If $\gamma$ and $\delta$ are different elements of $\Gamma$, the set
+$\{x\in Z^\Gamma:x_\gamma>\frac12,\ x_\delta<\frac12\}$ is open and not empty, so it contains
+a point of $D$. This point belongs to $D_\gamma$ and not to $D_\delta$. Therefore the map
+$\gamma\mapsto D_\gamma$ from $\Gamma$ to the set of the subsets of $D$ is injective. If $D$
+were countable, $\Gamma$ would have at most $2^{\aleph_0}$ elements
+(Theorem~\ref{thm:continuum-cardinality}(1)).
+\end{proof}
+
 \history
 
 Fréchet introduced the separable spaces in 1906, for the abstract sets on which limits or a distance
@@ -398,8 +536,25 @@ Proposition~\ref{prop:separable-sets} contains the elementary fact that countabl
 separable spaces are separable. In 1944 Pondiczery proved that this holds for as many factors as
 there are real numbers \cite{Pondiczery1944}, and Hewitt \cite{Hewitt1946} and Marczewski
 \cite{Marczewski1947} found the theorem again in 1946 and 1947. Marczewski also showed that in every
-product of separable spaces the families of pairwise disjoint nonempty open sets are countable, as
-in Proposition~\ref{prop:separable-spaces} \cite[notes to Section~2.3]{Engelking1989}.
+product of separable spaces the families of pairwise disjoint nonempty open sets are countable
+\cite[notes to Section~2.3]{Engelking1989}, which is part of
+Proposition~\ref{prop:product-chain-condition}.
+
+The paper of 1947 compares four properties of a topological space: to have a countable base, to
+have a countable dense set, that every uncountable set of open sets contains an uncountable set of open sets any two
+of which intersect, and that every set of pairwise disjoint open sets is countable. Each of them implies the
+next, and they are equivalent for metric spaces \cite[1.2, pp.~130--131]{Marczewski1947}. The
+third property passes to products of arbitrarily many spaces
+\cite[Theorem~3.3]{Marczewski1947}, and so all products of separable spaces have the fourth, the
+countable chain condition; for spaces with a countable base Marczewski had proved this in a
+note of 1941 \cite[footnote~24, p.~139]{Marczewski1947} \cite[notes to
+Section~2.3]{Engelking1989}. A product of spaces each of which has two disjoint nonempty open sets is separable only if
+there are at most $2^{\aleph_0}$ factors \cite[Theorem~3.2]{Marczewski1947}, which gives
+Example~\ref{ex:chain-condition-not-separable}. Marczewski did not know whether the product of
+two spaces with the countable chain condition has it again \cite[p.~141]{Marczewski1947}. The
+question cannot be decided from the usual axioms of set theory \cite[p.~50]{Kunen1980}. The
+proof of Proposition~\ref{prop:product-chain-condition} with the $\Delta$-system lemma is that of
+Kunen's book \cite[Theorem~II.1.9]{Kunen1980}.
 
 The text follows the first chapter of Kelley's book \cite{Kelley1975} and Engelking
 \cite[Sections~1.1, 1.3, and~2.3]{Engelking1989}. Engelking's neighbourhoods are open, and Engelking
@@ -412,4 +567,6 @@ The statements are formalised in Mathlib, in the file \texttt{Topology/Bases.lea
 Johannes Hölzl and Mario Carneiro. The decreasing fundamental systems of
 Proposition~\ref{prop:first-countable} are in the file
 \texttt{Order/Filter/CountablyGenerated.lean}, by Gabriel Ebner, Yury Kudryashov, and
-Patrick Massot.
+Patrick Massot. The countable chain condition is not defined there; the file
+\texttt{Topology/Bases.lean} has the theorem that separable spaces satisfy it. The other statements on this condition are not
+formalised in Mathlib or in Tau Ceti.

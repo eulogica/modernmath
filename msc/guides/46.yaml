@@ -106,6 +106,17 @@
       the [type and the cotype](46-functional-analysis/76-type-cotype-k-convexity) of the
       space. In a [Banach lattice](46-functional-analysis/70-banach-lattices) the vectors have
       an order that agrees with the norm.
+    - >-
+      A Banach lattice is [projective](46-functional-analysis/74-projective-banach-lattices) if
+      its homomorphisms into quotients can be lifted. The bound for the norm of the lifts is an
+      invariant of the lattice, which has been computed for
+      [finite](46-functional-analysis/165-projectivity-constants-of-finite-sums) and for
+      [countable sums](46-functional-analysis/166-projectivity-constants-of-countable-sums). It
+      depends on the norm, and one asks which bounds can be reached by an
+      [equivalent norm](46-functional-analysis/172-renormings-and-projectivity-of-banach-lattices).
+      A small bound restricts the
+      [ideals and bands](46-functional-analysis/169-ideals-and-bands-of-projective-banach-lattices)
+      of the lattice.
   start:
     - heading: First notions
       entries:

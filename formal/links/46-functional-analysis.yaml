@@ -10441,3 +10441,337 @@ lem:asymptotically-multiplicative:
       asymptotically multiplicative. The maps of the page take values in a fixed C*-algebra with unit. Parts (1) and (3)
       are not contained in this declaration.
     checked: 2026-12-29
+
+thm:bishop-phelps:
+  - decl: TauCeti.dense_setOf_exists_norm_apply_eq_norm
+    source: tauceti
+    match: same
+    note: >-
+      The assertion that the functionals that attain their norm on the closed unit ball are dense in
+      the dual, for complete normed spaces over ℝ or ℂ. In the code a functional g attains its norm at x if x has norm at
+      most 1 and |g(x)| is the norm of g; multiplication of x by a scalar of absolute value 1 gives
+      g(x) = ‖g‖, and for g ≠ 0 such an x has norm 1. The space {0} is allowed.
+    checked: 2026-12-29
+
+def:absolute-norm:
+  - decl: HasSolidNorm
+    match: partial
+    note: >-
+      A class for a normed abelian group with a lattice structure. It says that |x| ≤ |y| implies ‖x‖ ≤ ‖y‖.
+      For the real functions on a finite index set with the coordinatewise order and a given norm this is
+      the first rule of the page, which is equivalent to the condition that the norm depends only on the
+      moduli of the coordinates. Finitely supported functions on an infinite set, the normalisation, and
+      the dual norm are not in this code.
+    checked: 2026-12-29
+
+prop:absolute-norm-rules:
+  - decl: [Seminorm.IsSymmetricGauge, Seminorm.IsSymmetricGauge.apply_le_of_abs_le, Seminorm.IsSymmetricGauge.map_abs]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for seminorms on the real functions on a finite index set that are invariant under
+      permutations of the coordinates and under changes of the sign of one coordinate. Such a seminorm p
+      satisfies p x ≤ p y if |x| ≤ |y|, and p |x| = p x. The invariance under permutations is not needed
+      on this page.
+    checked: 2026-12-29
+  - decl: [TauCeti.SymmetricGauge.iSup_le_apply, TauCeti.SymmetricGauge.apply_le_sum]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) for symmetric gauges, that is, for functions on the finitely supported nonnegative
+      sequences that are subadditive, positively homogeneous, monotone, invariant under permutations, and
+      equal to 1 at the first unit vector. The value lies between the supremum and the sum of the terms.
+      Dual norms are not in this file.
+    checked: 2026-12-29
+
+def:absolute-sum:
+  - decl: [lp, lp.instNormedSpace, lp.completeSpace]
+    match: partial
+    note: >-
+      The sums of a family of normed groups for the norm with exponent p; for 1 ≤ p < ∞ these are the
+      absolute sums for that norm. For p = ∞ the code has all bounded families, while the absolute sum for
+      the maximum norm is the c_0-sum. Other absolute norms and the coordinatewise order are not treated.
+    checked: 2026-12-29
+
+cor:positive-bishop-phelps:
+  - decl: TauCeti.dense_setOf_exists_norm_apply_eq_norm
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem for Banach spaces from which part (1) is deduced: the functionals that attain their norm
+      on the closed unit ball are dense in the dual. The code has no order, so the positivity of the
+      functional and of the element at which it attains its norm is not covered.
+    checked: 2026-12-29
+
+lem:weight-envelope:
+  - decl: TauCeti.lowerSemicontinuous_iSup_nhds
+    source: tauceti
+    match: partial
+    note: >-
+      A function of the form x ↦ sup of G s over all neighbourhoods s of x, with values in a complete linear
+      order, is lower semicontinuous. If G s is the infimum of w over s, for a function w with values in
+      an order such as [0, ∞], this is the statement of part (1) on the lower envelope. The quotient of w by
+      its lower envelope and the ratio are not in this code.
+    checked: 2026-12-29
+
+lem:weight-upper-bounds:
+  - decl: exists_continuous_forall_mem_convex_of_local_const
+    match: partial
+    note: >-
+      If a convex set t x of a topological real vector space is given for every point x of a normal
+      paracompact space and every point has a neighbourhood on which one constant vector belongs to all
+      sets t y, then there is a continuous function g with g x in t x for all x. For the open intervals
+      from w x / d to the lower envelope of w at x this is the existence of the function g in part (2). The
+      other statements of the lemma are not in this code.
+    checked: 2026-12-29
+
+lem:band-projections:
+  - decl: [IsLprojection.commute, IsLprojection.mul, IsLprojection.join, IsLprojection.Subtype.BooleanAlgebra]
+    match: related
+    note: >-
+      These declarations are about L-projections of a normed space X, that is, idempotents P in a ring that acts
+      faithfully on X, with norm x equal to norm P x plus norm (x - P x) for all x. Two of them commute, their
+      product and P + Q - P Q are L-projections, and they form a Boolean algebra with these operations and the
+      complement 1 - P, as the band projections do in parts (2) and (3). There is no order on X in this code, and band
+      projections do not occur in it. The two notions agree only in special cases, for example for band projections
+      of an AL-space, which are L-projections.
+    checked: 2026-12-29
+
+thm:band-projections-compact:
+  - decl: [CompleteBooleanAlgebra.toCompleteAtomicBooleanAlgebra, CompleteAtomicBooleanAlgebra.toSetOfIsAtom]
+    match: related
+    note: >-
+      The first declaration makes a completely atomic Boolean algebra out of every complete Boolean algebra that is
+      atomic. The second one is the order isomorphism of such an algebra onto the set of all subsets of its set of
+      atoms, which maps an element to the set of the atoms below it, and whose inverse is the supremum. This is the
+      last step in the order isomorphism of part (3). That the Boolean algebra of band projections is complete and
+      atomic, its compactness, and the formula for the suprema are not in this code.
+    checked: 2026-12-29
+
+prop:generated-lattice-norms:
+  - decl:
+      - LatticeOrderedAddCommGroup.solidClosure
+      - LatticeOrderedAddCommGroup.isSolid_solidClosure
+      - LatticeOrderedAddCommGroup.solidClosure_min
+      - gaugeSeminorm
+    match: related
+    note: >-
+      Two of the notions in the construction of the norm in (1). The solid closure of a subset of a lattice
+      ordered group is the smallest solid set that contains it, and a balanced, convex, and absorbent set
+      defines a seminorm, its gauge. That the closed convex solid set generated by a family of functions
+      defines a lattice norm, the formula for the norm of a positive map, and the quotient map from the
+      free Banach lattice are not in this code.
+    checked: 2026-12-30
+
+prop:normal-measures:
+  - decl:
+      - MeasureTheory.VectorMeasure.regularSubmodule.dualEquiv
+      - MeasureTheory.VectorMeasure.regularSubmodule.integral_dualEquiv_symm
+    source: tauceti
+    match: related
+    note: >-
+      The Riesz representation theorem, on which the proposition rests: for a compact Hausdorff space X and
+      scalars ℝ or ℂ, integration is a linear isometry of the space of the scalar measures of regular
+      variation, with the total variation norm, onto the dual of C(X). The order of the two spaces, normal
+      measures, and order continuous functionals are not in this code.
+    checked: 2026-12-29
+
+def:am-space:
+  - decl: [TauCeti.IsOrderUnit, TauCeti.IsOrderUnitNorm]
+    source: tauceti
+    match: partial
+    note: >-
+      Order units, and norms given by an order unit, on a real ordered vector space; the space need not be
+      a lattice. An element e is an order unit if every element lies in [-re, re] for some r > 0. A norm is
+      the order unit norm of e if e has norm 1 and the closed ball with centre 0 and radius r is the order
+      interval [-re, re] for every r ≥ 0. AM-spaces and AL-spaces, weak order units, and quasi-interior
+      points are not in this code.
+    checked: 2026-12-29
+
+prop:principal-ideals:
+  - decl:
+      - TauCeti.IsArchimedeanOrderUnit.orderUnitSeminorm_le_iff
+      - TauCeti.IsArchimedeanOrderUnit.orderUnitSeminorm_eq_zero_iff
+      - TauCeti.IsArchimedeanOrderUnit.normedAddCommGroup
+      - TauCeti.IsArchimedeanOrderUnit.isOrderUnitNorm
+    source: tauceti
+    match: partial
+    note: >-
+      The norm in (1) when u is an order unit of the whole space, for a real ordered vector space that need
+      not be a lattice: an Archimedean order unit u ≠ 0 defines a norm for which the ball of radius r is
+      [-ru, ru]. The completeness, the comparison with a given norm, and parts (2), (3), and (4) are not in
+      this code.
+    checked: 2026-12-29
+
+prop:positive-operators:
+  - decl:
+      - TauCeti.IsOrderUnitNorm.norm_map_le
+      - TauCeti.IsOrderUnitNorm.continuous_of_monotone
+      - TauCeti.IsOrderUnitNorm.opNorm_eq_norm_apply
+    source: tauceti
+    match: partial
+    note: >-
+      Only for an ordered space E with an element e such that a ≤ ‖a‖e for all a, and a space F whose norm
+      is given by an order unit. Then a monotone linear map T from E to F satisfies ‖Ta‖ ≤ ‖Te‖‖a‖, so it
+      is continuous, and its norm is ‖Te‖ if e has norm at most 1. Completeness is not needed there. The
+      statement for all Banach lattices is not in this code.
+    checked: 2026-12-29
+
+lem:additive-extension:
+  - decl:
+      - CompactlySupportedContinuousMap.toRealPositiveLinear
+      - CompactlySupportedContinuousMap.toRealPositiveLinear_apply
+      - CompactlySupportedContinuousMap.eq_toRealPositiveLinear_toReal
+    match: partial
+    note: >-
+      Only for the space E of the continuous real functions with compact support on a topological space, and
+      F = ℝ. The given map on the nonnegative functions is assumed to be linear over the nonnegative real
+      numbers, not only additive. The extension is given by the formula in the lemma. Its uniqueness is not
+      stated.
+    checked: 2026-12-29
+
+thm:riesz-kantorovich:
+  - decl:
+      - TauCeti.RealRMK.posPart
+      - TauCeti.RealRMK.posPart_apply_of_nonneg
+      - TauCeti.RealRMK.posPart_apply_le_of_le
+      - TauCeti.RealRMK.negPart
+      - TauCeti.RealRMK.negPart_apply_of_nonneg
+      - TauCeti.RealRMK.posPart_sub_negPart_apply
+    source: tauceti
+    match: partial
+    note: >-
+      Only for the space E of the continuous real functions with compact support on a topological space, and
+      F = ℝ. For a linear functional that is bounded above on the order intervals [0, f], the code has the
+      positive part with its formula, the statement that it is the least positive functional above the given
+      one, and the decomposition into the positive and the negative part. The vector lattice of the order
+      bounded functionals is not in this code.
+    checked: 2026-12-29
+
+thm:dual-banach-lattice:
+  - decl: TauCeti.le_iff_forall_monotone_dual_le
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement of (4), that the positive continuous functionals determine the order. It is proved
+      for locally convex real ordered vector spaces with a closed positive cone, which need not be lattices.
+      The other statements are not in this code.
+    checked: 2026-12-29
+
+thm:kakutani-am:
+  - decl: [WeakDual.CharacterSpace.continuousMapEval_bijective, WeakDual.CharacterSpace.homeoEval]
+    match: related
+    note: >-
+      The analogue for algebras: a compact Hausdorff space X is homeomorphic to the space of the characters
+      of the algebra C(X) through the evaluations. The theorem here concerns lattice homomorphisms, and the
+      representation of an AM-space with unit is not in Mathlib.
+    checked: 2026-12-29
+  - decl: [TauCeti.isOrderUnitNorm_continuousMap_one, TauCeti.IsOrderUnitNorm.norm_map]
+    source: tauceti
+    match: related
+    note: >-
+      The norm of C(K), for a nonempty compact space K, is given by the order unit 1, and a linear order
+      embedding between spaces with order unit norms that maps unit to unit is isometric. The
+      representation of an AM-space with unit is not in this code.
+    checked: 2026-12-29
+
+cor:real-homomorphisms-continuous-functions:
+  - decl: WeakDual.CharacterSpace.continuousMapEval_bijective
+    match: related
+    note: >-
+      The analogue for algebra homomorphisms: for a compact Hausdorff space X, the characters of the algebra
+      C(X) are the evaluations at the points of X, each at exactly one point. Lattice homomorphisms are not
+      treated.
+    checked: 2026-12-29
+
+prop:atomless-continuous-functions:
+  - decl: PerfectSpace
+    match: related
+    note: >-
+      The condition on K in (1): a topological space is perfect in the sense of this class if every point is an
+      accumulation point of the space, that is, if no point is isolated. Atoms of vector lattices are not in
+      Mathlib.
+    checked: 2026-12-29
+
+lem:seminorm-completion:
+  - decl: [gaugeSeminorm, gauge_le_one_of_mem, mem_closure_of_gauge_le_one]
+    match: partial
+    note: >-
+      Only the seminorm in (2), as the gauge of a set: a balanced convex absorbent set s defines a seminorm,
+      which is at most 1 on s, and every x with gauge at most 1 lies in the closure of s. The set need not be
+      solid, and that the seminorm is a lattice seminorm is not in this code. The completion in (1) and its
+      universal property are not there either.
+    checked: 2026-12-29
+  - decl:
+      - SeparationQuotient.instLattice
+      - SeparationQuotient.instTopologicalLattice
+      - SeparationQuotient.mk_sup
+      - SeparationQuotient.mk_inf
+    source: tauceti
+    match: related
+    note: >-
+      The separation quotient of a topological lattice is a topological lattice, and the quotient map
+      preserves suprema and infima. This is a part of the first step of (1), for the topology that the
+      lattice seminorm defines. The code has no seminorm, no linear structure, and no completion.
+    checked: 2026-12-29
+
+def:lattice-distance:
+  - decl: [TauCeti.banachMazurDist]
+    source: tauceti
+    match: related
+    note: >-
+      The Banach-Mazur distance of two seminormed spaces, the infimum of ‖T‖‖T⁻¹‖ over all continuous
+      linear equivalences T. The definition on this page allows only lattice isomorphisms. The code gives
+      the value 0 to two spaces that are not isomorphic, where the page has the value ∞.
+    checked: 2026-12-29
+
+def:lattice-quotient-map:
+  - decl: [NormedAddGroupHom.IsQuotient, NormedAddGroupHom.IsQuotient.norm_lift, NormedAddGroupHom.isQuotientQuotient]
+    match: partial
+    note: >-
+      Only the condition on the norm, for homomorphisms of seminormed abelian groups, without an order and without
+      completeness. A homomorphism f is a quotient map if it is surjective and the norm of f x is the infimum
+      of the norms of the elements x + m with m in the kernel of f. Then every element of the target has
+      preimages whose norms are arbitrarily close to its own norm, and the canonical map onto the quotient by
+      a subgroup is a quotient map. For bounded linear maps between Banach spaces the condition says that the
+      open unit ball is mapped onto the open unit ball. Lattice homomorphisms do not occur in this code.
+    checked: 2026-12-29
+
+def:absolute-neighbourhood-retract:
+  - decl: [TauCeti.NeighborhoodRetraction, TauCeti.IsEuclideanNeighborhoodRetract]
+    source: tauceti
+    match: related
+    note: >-
+      The first declaration is a retraction of an open subset of a given space E onto a copy of X, for
+      arbitrary topological spaces X and E. The second one says that X has such a retraction for some
+      Euclidean space E. The definition on this page asks for a retraction for every compact Hausdorff space
+      that contains the given compact space, so it also covers compact spaces of infinite dimension.
+    checked: 2026-12-29
+
+lem:metrizable-retracts:
+  - decl: [TauCeti.NeighborhoodRetraction]
+    source: tauceti
+    match: related
+    note: >-
+      Condition (3) says that there is a neighbourhood retraction of K into the Hilbert cube in the sense of
+      this structure. The equivalence with conditions (1) and (2) is not in this code.
+    checked: 2026-12-29
+
+lem:cube-retract:
+  - decl: [TietzeExtension.of_retract, Pi.instTietzeExtension, unitInterval.instTietzeExtension]
+    match: partial
+    note: >-
+      The first statement of the lemma. The class TietzeExtension is the Tietze extension property. The unit
+      interval has it, products of spaces that have it have it, and so do retracts. The statement on spaces L
+      that contain K follows for a normal space L in which K is closed. Absolute neighbourhood retracts and
+      projective Banach lattices are not in this code.
+    checked: 2026-12-29
+
+def:lattice-direct-sums:
+  - decl: [lp, lp.norm_eq_tsum_rpow, lp.instNormedSpace, lp.completeSpace, Prod.norm_mk]
+    match: partial
+    note: >-
+      The normed spaces without the order. For p = 1 the first declaration is the space of the families with
+      a finite sum of norms, with this sum as the norm, and it is complete if all summands are. The last
+      declaration is the maximum norm on a product of two spaces. The coordinatewise order is not treated.
+    checked: 2026-12-29

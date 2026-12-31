@@ -37561,6 +37561,30 @@
    "start": 136,
    "kind": "def"
   },
+  "CompactlySupportedContinuousMap.eq_toRealPositiveLinear_toReal": {
+   "file": "Mathlib/Topology/ContinuousMap/CompactlySupported.lean",
+   "module": "Mathlib.Topology.ContinuousMap.CompactlySupported",
+   "line": 842,
+   "end": 844,
+   "start": 841,
+   "kind": "lemma"
+  },
+  "CompactlySupportedContinuousMap.toRealPositiveLinear": {
+   "file": "Mathlib/Topology/ContinuousMap/CompactlySupported.lean",
+   "module": "Mathlib.Topology.ContinuousMap.CompactlySupported",
+   "line": 816,
+   "end": 836,
+   "start": 815,
+   "kind": "def"
+  },
+  "CompactlySupportedContinuousMap.toRealPositiveLinear_apply": {
+   "file": "Mathlib/Topology/ContinuousMap/CompactlySupported.lean",
+   "module": "Mathlib.Topology.ContinuousMap.CompactlySupported",
+   "line": 838,
+   "end": 839,
+   "start": 838,
+   "kind": "lemma"
+  },
   "CompareReals.bourbakiPkg": {
    "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
    "module": "Mathlib.Topology.UniformSpace.CompareReals",
@@ -37600,6 +37624,22 @@
    "end": 500,
    "start": 496,
    "kind": "class"
+  },
+  "CompleteAtomicBooleanAlgebra.toSetOfIsAtom": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 579,
+   "end": 591,
+   "start": 574,
+   "kind": "def"
+  },
+  "CompleteBooleanAlgebra.toCompleteAtomicBooleanAlgebra": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 436,
+   "end": 440,
+   "start": 432,
+   "kind": "abbrev"
   },
   "CompleteLattice": {
    "file": "Mathlib/Order/CompleteLattice/Defs.lean",
@@ -74222,6 +74262,38 @@
    "start": 92,
    "kind": "theorem"
   },
+  "IsLprojection.Subtype.BooleanAlgebra": {
+   "file": "Mathlib/Analysis/Normed/Module/MStructure.lean",
+   "module": "Mathlib.Analysis.Normed.Module.MStructure",
+   "line": 289,
+   "end": 301,
+   "start": 289,
+   "kind": "instance"
+  },
+  "IsLprojection.commute": {
+   "file": "Mathlib/Analysis/Normed/Module/MStructure.lean",
+   "module": "Mathlib.Analysis.Normed.Module.MStructure",
+   "line": 100,
+   "end": 132,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "IsLprojection.join": {
+   "file": "Mathlib/Analysis/Normed/Module/MStructure.lean",
+   "module": "Mathlib.Analysis.Normed.Module.MStructure",
+   "line": 151,
+   "end": 154,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "IsLprojection.mul": {
+   "file": "Mathlib/Analysis/Normed/Module/MStructure.lean",
+   "module": "Mathlib.Analysis.Normed.Module.MStructure",
+   "line": 134,
+   "end": 149,
+   "start": 134,
+   "kind": "theorem"
+  },
   "IsMIntegralCurve": {
    "file": "Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean",
    "module": "Mathlib.Geometry.Manifold.IntegralCurve.Basic",
@@ -79095,6 +79167,30 @@
    "end": 289,
    "start": 287,
    "kind": "def"
+  },
+  "LatticeOrderedAddCommGroup.isSolid_solidClosure": {
+   "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+   "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+   "line": 294,
+   "end": 295,
+   "start": 294,
+   "kind": "lemma"
+  },
+  "LatticeOrderedAddCommGroup.solidClosure": {
+   "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+   "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+   "line": 292,
+   "end": 292,
+   "start": 291,
+   "kind": "def"
+  },
+  "LatticeOrderedAddCommGroup.solidClosure_min": {
+   "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+   "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+   "line": 297,
+   "end": 298,
+   "start": 297,
+   "kind": "lemma"
   },
   "LaurentSeries.LaurentSeriesRingEquiv": {
    "file": "Mathlib/RingTheory/LaurentSeries.lean",
@@ -109272,6 +109368,30 @@
    "start": 280,
    "kind": "class"
   },
+  "NormedAddGroupHom.IsQuotient": {
+   "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+   "module": "Mathlib.Analysis.Normed.Group.Quotient",
+   "line": 343,
+   "end": 345,
+   "start": 341,
+   "kind": "structure"
+  },
+  "NormedAddGroupHom.IsQuotient.norm_lift": {
+   "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+   "module": "Mathlib.Analysis.Normed.Group.Quotient",
+   "line": 372,
+   "end": 381,
+   "start": 372,
+   "kind": "theorem"
+  },
+  "NormedAddGroupHom.isQuotientQuotient": {
+   "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+   "module": "Mathlib.Analysis.Normed.Group.Quotient",
+   "line": 369,
+   "end": 370,
+   "start": 368,
+   "kind": "theorem"
+  },
   "NormedAddTorsor": {
    "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
    "module": "Mathlib.Analysis.Normed.Group.AddTorsor",
@@ -123852,6 +123972,14 @@
    "end": 1146,
    "start": 1144,
    "kind": "theorem"
+  },
+  "Prod.norm_mk": {
+   "file": "Mathlib/Analysis/Normed/Group/Constructions.lean",
+   "module": "Mathlib.Analysis.Normed.Group.Constructions",
+   "line": 257,
+   "end": 257,
+   "start": 257,
+   "kind": "lemma"
   },
   "Prod.spectrum_eq": {
    "file": "Mathlib/Algebra/Algebra/Spectrum/Pi.lean",
@@ -161624,6 +161752,14 @@
    "start": 527,
    "kind": "lemma"
   },
+  "exists_continuous_forall_mem_convex_of_local_const": {
+   "file": "Mathlib/Analysis/Convex/PartitionOfUnity.lean",
+   "module": "Mathlib.Analysis.Convex.PartitionOfUnity",
+   "line": 71,
+   "end": 75,
+   "start": 66,
+   "kind": "theorem"
+  },
   "exists_continuous_one_zero_of_isCompact": {
    "file": "Mathlib/Topology/UrysohnsLemma.lean",
    "module": "Mathlib.Topology.UrysohnsLemma",
@@ -169378,6 +169514,14 @@
    "start": 275,
    "kind": "lemma"
   },
+  "lp.norm_eq_tsum_rpow": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 461,
+   "end": 465,
+   "start": 461,
+   "kind": "theorem"
+  },
   "lp.norm_holderL_le": {
    "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
    "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
@@ -169975,6 +170119,14 @@
    "line": 192,
    "end": 195,
    "start": 192,
+   "kind": "theorem"
+  },
+  "mem_closure_of_gauge_le_one": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 413,
+   "end": 422,
+   "start": 413,
    "kind": "theorem"
   },
   "mem_codiscrete'": {
@@ -176039,6 +176191,14 @@
    "end": 195,
    "start": 189,
    "kind": "theorem"
+  },
+  "unitInterval.instTietzeExtension": {
+   "file": "Mathlib/Analysis/Complex/Tietze.lean",
+   "module": "Mathlib.Analysis.Complex.Tietze",
+   "line": 98,
+   "end": 100,
+   "start": 98,
+   "kind": "instance"
   },
   "unitary": {
    "file": "Mathlib/Algebra/Star/Unitary.lean",

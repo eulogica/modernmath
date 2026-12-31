@@ -2,7 +2,7 @@
 
 If one removes the isolated points of a space, new isolated points can appear. The Cantor--Bendixson derivatives are obtained when this step is repeated along the ordinals (Definition~\ref{def:cantor-bendixson-derivative}). After some step nothing changes any more, and what is left is the perfect kernel, the largest subset without isolated points
 (Theorem~\ref{thm:perfect-kernel}). In a second countable space this happens after countably many steps, and only countably many points are removed (Theorem~\ref{thm:cantor-bendixson-rank}). This gives a second proof of the existence in the Cantor--Bendixson theorem (Theorem~\ref{thm:cantor-bendixson}). The spaces with an empty perfect kernel are the
-scattered spaces (Definition~\ref{def:scattered-space}).
+scattered spaces (Definition~\ref{def:scattered-space}). Every countable compact Hausdorff space is scattered (Proposition~\ref{prop:countable-compact-scattered}).
 
 No separation axiom is assumed unless it is stated. Accumulation points, preperfect and perfect sets are as on Page~\ref{sec:perfect-sets}, and $A'$ is the derived set of $A$ (Definition~\ref{def:derived-set}).
 
@@ -124,6 +124,30 @@ Let $X$ be a topological space and $A\subseteq X$.
 Theorem~\ref{thm:perfect-cantor}.
 \end{proof}
 
+\begin{proposition}[Countable compact Hausdorff spaces]\label{prop:countable-compact-scattered}
+\uses{def:scattered-space, def:accumulation-point, def:baire-space, def:t0-t1-spaces, def:hausdorff-space, def:compact-space, def:neighbourhood, def:metrizable-space, def:cardinality}
+\origin{\cite[Proposition~8.5.7]{Semadeni1971}}
+Countable sets may be finite.
+\begin{enumerate}
+\item Every nonempty countable $T_1$ space that is a Baire space has an isolated point.
+\item Every countable Hausdorff space in which every point has a compact neighbourhood is scattered. In particular every countable compact Hausdorff space is scattered; moreover, such a space is metrizable.
+\item Let $X$ be a Hausdorff space. Every countable compact subset of $X$ is scattered. If every point of $X$ has a compact neighbourhood, every countable closed subset of $X$ is scattered.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:baire-closed-cover, thm:baire-locally-compact, prop:preperfect-basic, prop:t1-spaces, prop:compact-sets, prop:hausdorff-permanence, prop:hausdorff-hierarchy, thm:compact-metrizable, thm:compact-normal, thm:urysohn-lemma, prop:countable-sets}
+(1) Let $X$ be such a space. The sets $\{x\}$ with $x\in X$ are closed (Proposition~\ref{prop:t1-spaces}(1)), and countably many of them cover $X$. By Theorem~\ref{thm:baire-closed-cover} one of them has nonempty interior, that is, $\{x\}$ is open for some $x\in X$.
+
+(2) Let $X$ be a countable Hausdorff space in which every point has a compact neighbourhood, and suppose that $A\subseteq X$ is a nonempty preperfect set. The closed set $P=\overline{A}$ is perfect by Proposition~\ref{prop:preperfect-basic}(3). So the subspace $P$ is not empty, and it has no isolated points. It is a Hausdorff space (Proposition~\ref{prop:hausdorff-permanence}(1)), and if $N$ is a compact neighbourhood in $X$ of a point $x\in P$, then $N\cap P$ is a compact neighbourhood of $x$ in $P$ (Proposition~\ref{prop:compact-sets}(2)). By Theorem~\ref{thm:baire-locally-compact} the space $P$ is a Baire space. It is countable, and it is a $T_1$ space (Proposition~\ref{prop:hausdorff-hierarchy}), so this contradicts (1).
+
+Let $X$ be a countable compact Hausdorff space. It is normal (Theorem~\ref{thm:compact-normal}), so by Urysohn's lemma (Theorem~\ref{thm:urysohn-lemma}) there is, for any two different points $x,y\in X$, a continuous function $f_{x,y}\colon X\to[0,1]$ with $f_{x,y}(x)=0$ and $f_{x,y}(y)=1$. There are only countably many pairs $(x,y)$ (Proposition~\ref{prop:countable-sets}(3)). So $X$ is metrizable by Theorem~\ref{thm:compact-metrizable}(1).
+
+(3) Whether a set is scattered depends only on the set as a subspace. A compact subset of $X$ is a compact Hausdorff space, so (2) applies to it. If every point of $X$ has a compact neighbourhood, the same holds for every closed subspace, as we saw in the proof of (2), and (2) applies to the countable closed subsets.
+\end{proof}
+
+A compact metrizable space has a countable base (Theorem~\ref{thm:compact-metrizable}(1)). So it is scattered if and only if it is countable, by Propositions~\ref{prop:scattered-sets}(4) and~\ref{prop:countable-compact-scattered}(2). For compact Hausdorff spaces the converse of Proposition~\ref{prop:countable-compact-scattered}(2) fails: the one-point compactification of an uncountable discrete space (Definition~\ref{def:one-point-compactification}) is a compact Hausdorff space (Theorem~\ref{thm:one-point-compactification} and Proposition~\ref{prop:one-point-separation}). It is scattered, because every subset with more than one point contains a point of the discrete space, which is isolated in the compactification.
+
 \begin{example}\label{ex:cantor-bendixson-derivatives}
 \uses{def:cantor-bendixson-derivative, def:perfect-kernel, def:scattered-space, prop:scattered-sets}
 \begin{enumerate}
@@ -151,10 +175,15 @@ every sequence of closed sets that decreases along the ordinals has only countab
 countably many steps, and what is left is the kernel; the points outside of it are countably many, which is also in Cantor's work
 \cite[Chapter~VIII, \S4]{Hausdorff1914}.
 
+In 1920 Mazurkiewicz and Sierpi\'nski classified the countable bounded closed subsets of Euclidean spaces. For an infinite set $P$ of this kind there is exactly one countable ordinal $\alpha$ for which $P^{(\alpha)}$ is finite and not empty, and $P$ is homeomorphic
+to a well-ordered set of type $\omega^\alpha\cdot n+1$, with the topology of its order, where $n$ is the number of points of $P^{(\alpha)}$ \cite[pp.~17--18]{MazurkiewiczSierpinski1920}. For countable compact Hausdorff spaces in general, Proposition~\ref{prop:countable-compact-scattered} is attributed to
+the memoir of Alexandroff and Urysohn of 1929 on compact spaces \cite{AlexandroffUrysohn1929} by Semadeni \cite[notes~8.5.11, p.~150]{Semadeni1971}, who shows that such a space has a countable base, and that it would have a continuous map onto $[0,1]$ if it were not scattered
+\cite[Proposition~8.5.7]{Semadeni1971}. The proof that it is scattered given here uses the Baire category theorem instead.
+
 The terms perfect kernel and Cantor--Bendixson rank and the proof of Theorem~\ref{thm:cantor-bendixson-rank} are those of Kechris, who treats Polish spaces
 \cite[Section~6.C]{Kechris1995}. Engelking has the decomposition of a space into a perfect set and a scattered set as a
 problem \cite[Problem~1.7.10]{Engelking1989}.
 
 % formalisation-note
 
-Definition~\ref{def:cantor-bendixson-derivative}, Proposition~\ref{prop:cantor-bendixson-derivatives}, the perfect kernel, and Theorem~\ref{thm:perfect-kernel} are formalised in Mathlib, in the file \texttt{Topology/CantorBendixson.lean} by Zikang Yu.
+Definition~\ref{def:cantor-bendixson-derivative}, Proposition~\ref{prop:cantor-bendixson-derivatives}, the perfect kernel, and Theorem~\ref{thm:perfect-kernel} are formalised in Mathlib, in the file \texttt{Topology/CantorBendixson.lean} by Zikang Yu. The first item of Proposition~\ref{prop:countable-compact-scattered} is contained in a theorem of the file \texttt{Topology/Baire/Perfect.lean} of Tau Ceti, by the Tau Ceti contributors; scattered spaces are not defined in these libraries.

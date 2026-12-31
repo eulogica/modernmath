@@ -62058,6 +62058,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompactlySupportedContinuousMap.eq_toRealPositiveLinear_toReal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/CompactlySupported.lean",
+  "kind": "lemma",
+  "line": 842,
+  "labels": [
+   "lem:additive-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompactlySupportedContinuousMap.toRealPositiveLinear",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/CompactlySupported.lean",
+  "kind": "def",
+  "line": 816,
+  "labels": [
+   "lem:additive-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompactlySupportedContinuousMap.toRealPositiveLinear_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/CompactlySupported.lean",
+  "kind": "lemma",
+  "line": 838,
+  "labels": [
+   "lem:additive-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CompareReals.bourbakiPkg",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
@@ -62117,6 +62156,32 @@
   "line": 498,
   "labels": [
    "def:complemented-modular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompleteAtomicBooleanAlgebra.toSetOfIsAtom",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Atoms.lean",
+  "kind": "def",
+  "line": 579,
+  "labels": [
+   "thm:band-projections-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompleteBooleanAlgebra.toCompleteAtomicBooleanAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Atoms.lean",
+  "kind": "abbrev",
+  "line": 436,
+  "labels": [
+   "thm:band-projections-compact"
   ],
   "sha256": null,
   "group": 2,
@@ -101637,6 +101702,7 @@
   "kind": "class",
   "line": 47,
   "labels": [
+   "def:absolute-norm",
    "def:banach-lattice"
   ],
   "sha256": null,
@@ -120981,6 +121047,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsLprojection.Subtype.BooleanAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/MStructure.lean",
+  "kind": "instance",
+  "line": 289,
+  "labels": [
+   "lem:band-projections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLprojection.commute",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/MStructure.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "lem:band-projections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLprojection.join",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/MStructure.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "lem:band-projections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLprojection.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/MStructure.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "lem:band-projections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsMIntegralCurve",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean",
@@ -128831,6 +128949,45 @@
   "line": 289,
   "labels": [
    "def:vector-lattice-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LatticeOrderedAddCommGroup.isSolid_solidClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+  "kind": "lemma",
+  "line": 294,
+  "labels": [
+   "prop:generated-lattice-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LatticeOrderedAddCommGroup.solidClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+  "kind": "def",
+  "line": 292,
+  "labels": [
+   "prop:generated-lattice-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LatticeOrderedAddCommGroup.solidClosure_min",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+  "kind": "lemma",
+  "line": 297,
+  "labels": [
+   "prop:generated-lattice-norms"
   ],
   "sha256": null,
   "group": 2,
@@ -177411,6 +177568,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NormedAddGroupHom.IsQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+  "kind": "structure",
+  "line": 343,
+  "labels": [
+   "def:lattice-quotient-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedAddGroupHom.IsQuotient.norm_lift",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "def:lattice-quotient-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedAddGroupHom.isQuotientQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "def:lattice-quotient-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NormedAddTorsor",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
@@ -188294,7 +188490,8 @@
   "kind": "theorem",
   "line": 478,
   "labels": [
-   "prop:separable-spaces"
+   "prop:separable-spaces",
+   "prop:topological-chain-condition"
   ],
   "sha256": null,
   "group": 2,
@@ -189911,7 +190108,8 @@
   "kind": "class",
   "line": 103,
   "labels": [
-   "def:perfect-set"
+   "def:perfect-set",
+   "prop:atomless-continuous-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -190277,6 +190475,7 @@
   "kind": "instance",
   "line": 121,
   "labels": [
+   "lem:cube-retract",
    "prop:tietze-extension-property"
   ],
   "sha256": null,
@@ -200946,6 +201145,19 @@
   "line": 1144,
   "labels": [
    "prop:compact-sets-in-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prod.norm_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/Constructions.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "def:lattice-direct-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -217345,8 +217557,10 @@
   "kind": "theorem",
   "line": 489,
   "labels": [
+   "prop:product-chain-condition",
    "prop:separable-spaces",
-   "prop:smooth-manifold-topology"
+   "prop:smooth-manifold-topology",
+   "prop:topological-chain-condition"
   ],
   "sha256": null,
   "group": 2,
@@ -233219,6 +233433,7 @@
   "kind": "theorem",
   "line": 141,
   "labels": [
+   "lem:cube-retract",
    "prop:tietze-extension-property"
   ],
   "sha256": null,
@@ -247829,7 +248044,9 @@
   "kind": "theorem",
   "line": 406,
   "labels": [
-   "thm:characters-continuous"
+   "cor:real-homomorphisms-continuous-functions",
+   "thm:characters-continuous",
+   "thm:kakutani-am"
   ],
   "sha256": null,
   "group": 2,
@@ -247896,7 +248113,8 @@
   "line": 424,
   "labels": [
    "thm:characters-continuous",
-   "thm:gelfand-duality"
+   "thm:gelfand-duality",
+   "thm:kakutani-am"
   ],
   "sha256": null,
   "group": 2,
@@ -262037,6 +262255,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_continuous_forall_mem_convex_of_local_const",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/PartitionOfUnity.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "lem:weight-upper-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_continuous_one_zero_of_isCompact",
   "source": "mathlib",
   "file": "Mathlib/Topology/UrysohnsLemma.lean",
@@ -264400,6 +264631,8 @@
   "kind": "def",
   "line": 520,
   "labels": [
+   "lem:seminorm-completion",
+   "prop:generated-lattice-norms",
    "prop:minkowski-functionals"
   ],
   "sha256": null,
@@ -264452,6 +264685,7 @@
   "kind": "theorem",
   "line": 199,
   "labels": [
+   "lem:seminorm-completion",
    "prop:minkowski-functionals"
   ],
   "sha256": null,
@@ -273952,7 +274186,9 @@
   "kind": "def",
   "line": 378,
   "labels": [
+   "def:absolute-sum",
    "def:hilbert-sum",
+   "def:lattice-direct-sums",
    "def:lp-sum",
    "def:product-normed-algebras",
    "ex:sequence-spaces"
@@ -273968,6 +274204,8 @@
   "kind": "instance",
   "line": 1364,
   "labels": [
+   "def:absolute-sum",
+   "def:lattice-direct-sums",
    "ex:hilbert-spaces",
    "ex:sequence-spaces",
    "prop:hilbert-sum",
@@ -274197,6 +274435,8 @@
   "kind": "instance",
   "line": 788,
   "labels": [
+   "def:absolute-sum",
+   "def:lattice-direct-sums",
    "ex:sequence-spaces",
    "prop:lp-sum-norm"
   ],
@@ -274346,6 +274586,19 @@
   "labels": [
    "prop:lp-sum-pairing",
    "thm:lp-sum-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lp.norm_eq_tsum_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "def:lattice-direct-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -275314,6 +275567,19 @@
   "line": 192,
   "labels": [
    "prop:continuity-at-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_closure_of_gauge_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 413,
+  "labels": [
+   "lem:seminorm-completion"
   ],
   "sha256": null,
   "group": 2,
@@ -285043,6 +285309,19 @@
   "line": 189,
   "labels": [
    "thm:compact-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "unitInterval.instTietzeExtension",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Tietze.lean",
+  "kind": "instance",
+  "line": 98,
+  "labels": [
+   "lem:cube-retract"
   ],
   "sha256": null,
   "group": 2,
@@ -313837,7 +314116,21 @@
   "kind": "def",
   "line": 241,
   "labels": [
+   "prop:normal-measures",
    "thm:riesz-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.regularSubmodule.integral_dualEquiv_symm",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Dual.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "prop:normal-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -321326,7 +321619,34 @@
   "kind": "structure",
   "line": 679,
   "labels": [
-   "def:unitarily-invariant-norm"
+   "def:unitarily-invariant-norm",
+   "prop:absolute-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Seminorm.IsSymmetricGauge.apply_le_of_abs_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Majorization.lean",
+  "kind": "theorem",
+  "line": 735,
+  "labels": [
+   "prop:absolute-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Seminorm.IsSymmetricGauge.map_abs",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Majorization.lean",
+  "kind": "theorem",
+  "line": 740,
+  "labels": [
+   "prop:absolute-norm-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -321379,6 +321699,58 @@
   "line": 61,
   "labels": [
    "prop:highest-weight-tableau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SeparationQuotient.instLattice",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/SeparationQuotient/Lattice.lean",
+  "kind": "instance",
+  "line": 71,
+  "labels": [
+   "lem:seminorm-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SeparationQuotient.instTopologicalLattice",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/SeparationQuotient/Lattice.lean",
+  "kind": "instance",
+  "line": 80,
+  "labels": [
+   "lem:seminorm-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SeparationQuotient.mk_inf",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/SeparationQuotient/Lattice.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "lem:seminorm-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SeparationQuotient.mk_sup",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/SeparationQuotient/Lattice.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "lem:seminorm-completion"
   ],
   "sha256": null,
   "group": 2,
@@ -340455,6 +340827,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsArchimedeanOrderUnit.isOrderUnitNorm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "prop:principal-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsArchimedeanOrderUnit.normedAddCommGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "abbrev",
+  "line": 223,
+  "labels": [
+   "prop:principal-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsArchimedeanOrderUnit.orderUnitSeminorm_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:principal-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsArchimedeanOrderUnit.orderUnitSeminorm_le_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:principal-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsAsymptoticallyStable",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/LyapunovStability/Basic.lean",
@@ -340879,6 +341303,19 @@
   "line": 38,
   "labels": [
    "def:goldie-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsEuclideanNeighborhoodRetract",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/EuclideanNeighborhoodRetract.lean",
+  "kind": "class",
+  "line": 252,
+  "labels": [
+   "def:absolute-neighbourhood-retract"
   ],
   "sha256": null,
   "group": 2,
@@ -341822,6 +342259,84 @@
   "line": 366,
   "labels": [
    "prop:operator-monotone-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsOrderUnit",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "structure",
+  "line": 107,
+  "labels": [
+   "def:am-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsOrderUnitNorm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "structure",
+  "line": 257,
+  "labels": [
+   "def:am-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsOrderUnitNorm.continuous_of_monotone",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "theorem",
+  "line": 485,
+  "labels": [
+   "prop:positive-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsOrderUnitNorm.norm_map",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "theorem",
+  "line": 417,
+  "labels": [
+   "thm:kakutani-am"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsOrderUnitNorm.norm_map_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "theorem",
+  "line": 466,
+  "labels": [
+   "prop:positive-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsOrderUnitNorm.opNorm_eq_norm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "prop:positive-operators"
   ],
   "sha256": null,
   "group": 2,
@@ -344709,6 +345224,20 @@
   "labels": [
    "cor:dimension-of-polynomial-and-power-series-rings",
    "prop:multiplicity-of-hypersurfaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NeighborhoodRetraction",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/EuclideanNeighborhoodRetract.lean",
+  "kind": "structure",
+  "line": 58,
+  "labels": [
+   "def:absolute-neighbourhood-retract",
+   "lem:metrizable-retracts"
   ],
   "sha256": null,
   "group": 2,
@@ -353221,6 +353750,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.RealRMK.negPart",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "thm:riesz-kantorovich"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RealRMK.negPart_apply_of_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:riesz-kantorovich"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RealRMK.posPart",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+  "kind": "def",
+  "line": 160,
+  "labels": [
+   "thm:riesz-kantorovich"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RealRMK.posPart_apply_le_of_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:riesz-kantorovich"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RealRMK.posPart_apply_of_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "thm:riesz-kantorovich"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RealRMK.posPart_sub_negPart_apply",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "thm:riesz-kantorovich"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.RelationalConfiguration",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/RelationalConfiguration/Basic.lean",
@@ -356652,6 +357259,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SymmetricGauge.apply_le_sum",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/OperatorIdeal/SymmetricGauge/Basic.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:absolute-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SymmetricGauge.enorm_le_opGauge",
   "source": "tauceti",
   "file": "TauCeti/Analysis/OperatorIdeal/Family/SymmetricGauge.lean",
@@ -356685,6 +357305,19 @@
   "line": 203,
   "labels": [
    "thm:gauge-operator-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymmetricGauge.iSup_le_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/OperatorIdeal/SymmetricGauge/Basic.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:absolute-norm-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -363991,7 +364624,8 @@
   "kind": "def",
   "line": 69,
   "labels": [
-   "def:cb-banach-mazur"
+   "def:cb-banach-mazur",
+   "def:lattice-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -366033,6 +366667,20 @@
   "line": 68,
   "labels": [
    "ex:degree-spheres-tori"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.dense_setOf_exists_norm_apply_eq_norm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/Dual/BishopPhelps.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "cor:positive-bishop-phelps",
+   "thm:bishop-phelps"
   ],
   "sha256": null,
   "group": 2,
@@ -374980,6 +375628,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isOrderUnitNorm_continuousMap_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "thm:kakutani-am"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isOutwardPointing_scalarRegularSublevel_iff_mfderiv",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/RegularValue/Scalar/Outward.lean",
@@ -376158,6 +376819,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.le_iff_forall_monotone_dual_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Cone/PositiveDual.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:dual-banach-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.le_setAverage_ball_of_laplacian_nonneg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
@@ -376634,6 +377308,19 @@
   "line": 240,
   "labels": [
    "cor:weyl-group-simply-transitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lowerSemicontinuous_iSup_nhds",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "lem:weight-envelope"
   ],
   "sha256": null,
   "group": 2,
@@ -378631,6 +379318,19 @@
   "line": 142,
   "labels": [
    "ex:log-log-sobolev"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_countable_of_mem_residual",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Baire/Perfect.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:countable-compact-scattered"
   ],
   "sha256": null,
   "group": 2,
