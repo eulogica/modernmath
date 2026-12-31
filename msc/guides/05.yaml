@@ -219,7 +219,8 @@
       [Hindman's theorem](05-combinatorics/02-hindman-theorem) the pattern can be all the
       finite sums of an infinite sequence of positive integers, and by the
       [Hales–Jewett theorem](05-combinatorics/03-hales-jewett-theorem) a combinatorial line of
-      words. The [pigeonhole principle](05-combinatorics/05-pigeonhole-principle) says that,
+      words. By the [Galvin–Prikry theorem](05-combinatorics/62-galvin-prikry-theorem) it can be
+      all the infinite subsets of an infinite set, if the classes are Borel sets. The [pigeonhole principle](05-combinatorics/05-pigeonhole-principle) says that,
       if more objects than boxes are given, one of the boxes contains at least two objects.
   start:
     - heading: Families of sets
@@ -247,6 +248,9 @@
         - entry: 05-combinatorics/02-hindman-theorem
           text: Hindman's theorem
           about: Infinite sequences whose finite sums have one colour.
+        - entry: 05-combinatorics/62-galvin-prikry-theorem
+          text: The Galvin–Prikry theorem
+          about: Borel colourings of the infinite sets of natural numbers.
 05Exx:
   title: Algebraic combinatorics
   topics: semistandard Young tableaux

@@ -109,7 +109,7 @@ only if that of $G/N$ is.
 :label: ex-hausdorff-linear-topologies
 
 The profinite topology of a group is Hausdorff if and only if the group is
-residually finite.
+residually finite ({prf:ref}`def-residually-finite`).
 Countable Hausdorff groups are zero-dimensional and normal as topological
 spaces, while uncountable Hausdorff groups need not be normal: the product
 $\mathbb{Z}^{\aleph_1}$ of discrete groups is not.

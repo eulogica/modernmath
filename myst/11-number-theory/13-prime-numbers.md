@@ -4,25 +4,31 @@
 A prime number is an integer greater than $1$ whose only positive divisors are $1$ and itself. Every positive integer is a product of prime
 numbers in exactly one way, up to the order of the factors. There are infinitely many prime numbers, and by Bertrand's postulate there is
 one among the numbers $n+1,\dots,2n$ for every integer $n\geq1$. The exponent of a prime number $p$ in a factorial or in a binomial
-coefficient can be read off from digits in base $p$, and this is the main tool in the proof of Bertrand's postulate.
+coefficient can be read off from digits in base $p$, and this is the main tool in the proof of Bertrand's postulate. It also shows that for
+every integer $n\geq2$ there are at least $\frac{n\log2}{\log n}-1$ prime numbers up to $n$. Hence for every positive integer with $k$
+binary digits there is a prime number that is at most $(k+1)^2$ and does not divide it.
 
 This page contains the following statements.
 
-* {prf:ref}`def-greatest-common-divisor`: greatest common divisors and coprime integers.
-* {prf:ref}`thm-bezout-identity`: Bézout's identity.
-* {prf:ref}`prop-coprime-divisibility`: divisibility and coprime integers.
-* {prf:ref}`def-prime-number`: prime numbers.
-* {prf:ref}`prop-least-prime-divisor`: the least prime divisor.
-* {prf:ref}`thm-euclid-lemma`: Euclid's lemma.
-* {prf:ref}`thm-infinitely-many-primes`: there are infinitely many prime numbers.
-* {prf:ref}`thm-fundamental-theorem-arithmetic`: the fundamental theorem of arithmetic.
-* {prf:ref}`def-p-adic-valuation`: the $p$-adic valuation of an integer.
-* {prf:ref}`prop-valuation-rules`: divisibility in terms of valuations.
-* {prf:ref}`thm-legendre-formula`: Legendre's formula for factorials.
-* {prf:ref}`thm-kummer-binomial`: Kummer's theorem on binomial coefficients.
-* {prf:ref}`lem-prime-factors-binomial`: bounds for the prime powers in binomial coefficients.
-* {prf:ref}`lem-primorial-bound`: a bound for the product of the prime numbers up to $n$.
-* {prf:ref}`thm-bertrand-postulate`: Bertrand's postulate.
+- {prf:ref}`def-greatest-common-divisor`: greatest common divisors and coprime integers.
+- {prf:ref}`thm-bezout-identity`: Bézout's identity.
+- {prf:ref}`prop-coprime-divisibility`: divisibility and coprime integers.
+- {prf:ref}`def-prime-number`: prime numbers.
+- {prf:ref}`prop-least-prime-divisor`: the least prime divisor.
+- {prf:ref}`thm-euclid-lemma`: Euclid's lemma.
+- {prf:ref}`thm-infinitely-many-primes`: there are infinitely many prime numbers.
+- {prf:ref}`thm-fundamental-theorem-arithmetic`: the fundamental theorem of arithmetic.
+- {prf:ref}`def-p-adic-valuation`: the $p$-adic valuation of an integer.
+- {prf:ref}`prop-valuation-rules`: divisibility in terms of valuations.
+- {prf:ref}`thm-legendre-formula`: Legendre's formula for factorials.
+- {prf:ref}`thm-kummer-binomial`: Kummer's theorem on binomial coefficients.
+- {prf:ref}`lem-prime-factors-binomial`: bounds for the prime powers in binomial coefficients.
+- {prf:ref}`lem-primorial-bound`: a bound for the product of the prime numbers up to $n$.
+- {prf:ref}`thm-bertrand-postulate`: Bertrand's postulate.
+- {prf:ref}`def-prime-counting-function`: the prime-counting function and the $k$-th prime number.
+- {prf:ref}`prop-prime-counting-lower-bound`: a lower bound for the number of prime numbers up to $n$.
+- {prf:ref}`cor-kth-prime-bound`: the $k$-th prime number is at most $k^2$ for $k\geq2$.
+- {prf:ref}`cor-prime-avoiding-integer`: small prime numbers that avoid a finite set, or that do not divide a given integer.
 
 For integers $a$ and $b$ we write $a\mid b$ if $a$ divides $b$, that is, if $b=ac$ for an integer $c$. So every integer divides $0$. If
 $n\geq1$ and $a$ are integers, there are unique integers $q$ and $r$ with $a=qn+r$ and $0\leq r<n$, and we write $r=a\bmod n$. For a real
@@ -314,6 +320,97 @@ This is a contradiction.
 For the last claim take $n=p$. There is a prime number in $p+1,\dots,2p$, and it is not $2p$, because $2p$ is composite.
 :::
 
+:::{prf:definition} Prime-counting function
+:label: def-prime-counting-function
+
+For a real number $x$ let $\pi(x)$ be the number of the prime numbers $p$ with $p\leq x$. The function $\pi$ is the *prime-counting
+function*. By {prf:ref}`thm-infinitely-many-primes` the prime numbers form an infinite sequence $p_1<p_2<p_3<\cdots$. The number $p_k$ is
+the *$k$-th prime number*.
+:::
+
+So $p_1=2$, $p_2=3$, $p_3=5$, $p_4=7$, and $\pi(p_k)=k$ for all $k\geq1$.
+
+:::{prf:proposition} Lower bound for the number of primes
+:label: prop-prime-counting-lower-bound
+
+Let $n\geq2$ be an integer. Then
+
+$$
+2^n\leq n^{\pi(n)+1}.
+$$
+
+So $\pi(n)\log n\geq n\log2-\log n$, that is, $\pi(n)\geq\frac{n\log2}{\log n}-1$. Here $\log$ is the natural logarithm.
+:::
+
+:::{prf:proof}
+Let $M=n^{\pi(n)}$. Since $n\geq2$, the prime number $2$ is counted by $\pi(n)$. So $\pi(n)\geq1$ and $M\geq n\geq2$.
+
+Let $k$ be an integer with $1\leq k\leq n-1$, and let $N=\binom nk$. The integer $N$ divides $n!$, because $n!=N\,k!\,(n-k)!$. So a prime
+divisor of $N$ divides one of the factors $1,\dots,n$ of $n!$ by {prf:ref}`thm-euclid-lemma`(1), and hence it is at most $n$. By
+{prf:ref}`lem-prime-factors-binomial`(1) we have $p^{v_p(N)}\leq n$ for every prime number $p$. Therefore
+
+$$
+N=\prod_{p\leq n}p^{v_p(N)}\leq n^{\pi(n)}=M.
+$$
+
+By the binomial theorem, $2^n$ is the sum of the numbers $\binom nk$ with $0\leq k\leq n$. The terms for $k=0$ and $k=n$ are $1$, and the
+other $n-1$ terms are at most $M$. Since $2\leq M$, we get
+
+$$
+2^n\leq2+(n-1)M\leq nM=n^{\pi(n)+1}.
+$$
+
+The logarithm is increasing, so $n\log2\leq(\pi(n)+1)\log n$. This is the second inequality. The third one follows, because $\log n>0$.
+:::
+
+For $n=100$ the proposition gives $\pi(100)\geq15$. In fact $\pi(100)=25$.
+
+:::{prf:corollary} Bound for the $k$-th prime number
+:label: cor-kth-prime-bound
+
+For every integer $k\geq2$ the $k$-th prime number $p_k$ satisfies $p_k\leq k^2$.
+:::
+
+:::{prf:proof}
+We have $p_2=3\leq4$, $p_3=5\leq9$, and $p_4=7\leq16$. Let $k\geq5$, and suppose that $p_k>k^2$. Then only the $k-1$ numbers
+$p_1,\dots,p_{k-1}$ can be prime numbers up to $k^2$, so $\pi(k^2)\leq k-1$. By {prf:ref}`prop-prime-counting-lower-bound` with $n=k^2$ we
+get
+
+$$
+(2^k)^k=2^{k^2}\leq(k^2)^{\pi(k^2)+1}\leq(k^2)^k,
+$$
+
+and so $2^k\leq k^2$. But $2^k>k^2$ for all $k\geq5$, by induction. Indeed, $2^5=32>25$. If $k\geq5$ and $2^k>k^2$, then
+$2^{k+1}>2k^2>(k+1)^2$, because $2k^2-(k+1)^2=(k-1)^2-2>0$. This is a contradiction.
+:::
+
+:::{prf:corollary} Small primes that do not divide a given integer
+:label: cor-prime-avoiding-integer
+
+Let $k\geq1$ and $L\geq0$ be integers.
+
+1. Let $E$ be a set of at most $k$ prime numbers. Then there is a prime number $p$ that does not belong to $E$, with $L<p\leq(k+L+1)^2$.
+1. Let $N\neq0$ be an integer with $|N|<2^k$. Then there is a prime number $p$ that does not divide $N$, with $L<p\leq(k+L+1)^2$.
+1. For every integer $N\geq1$ there is a prime number $p\leq\bigl(\frac{\log N}{\log2}+2\bigr)^2$ that does not divide $N$.
+:::
+
+:::{prf:proof}
+(1) At most $L$ prime numbers are at most $L$, because they are among the numbers $1,\dots,L$. So the set of the prime numbers that belong
+to $E$ or are at most $L$ has at most $k+L$ elements. Hence one of the first $k+L+1$ prime numbers does not belong to it. We call it $p$.
+Then $p\notin E$ and $p>L$. Since $k+L+1\geq2$, {prf:ref}`cor-kth-prime-bound` gives $p\leq p_{k+L+1}\leq(k+L+1)^2$.
+
+(2) Let $q_1,\dots,q_r$ be the different prime numbers that divide $N$. By {prf:ref}`prop-valuation-rules`(1) and (2) the product $q_1\cdots
+q_r$ divides $|N|$. So $2^r\leq q_1\cdots q_r\leq|N|<2^k$, and therefore $r<k$. Now (1) with $E=\{q_1,\dots,q_r\}$ gives the claim.
+
+(3) Let $k$ be the integer with $k-1\leq\frac{\log N}{\log2}<k$. Then $k\geq1$ and $N<2^k$. By (2) with $L=0$ there is a prime number $p$
+that does not divide $N$, with $p\leq(k+1)^2\leq\bigl(\frac{\log N}{\log2}+2\bigr)^2$.
+:::
+
+A prime number that divides none of finitely many given nonzero integers is one that does not divide their product, so (2) applies to it. An
+integer with $k$ binary digits has an absolute value less than $2^k$. For $L=0$ the prime number $p\leq(k+1)^2$ in (2) has at most
+$\frac{2\log(k+1)}{\log2}+1$ binary digits. So for every nonzero integer $N$ with $k$ binary digits there is a prime number $p$ with at most
+this number of digits such that $N\bmod p\neq0$. Conversely, if $N\bmod p\neq0$ for a prime number $p$, then $N\neq0$.
+
 % history
 
 Prime numbers, greatest common divisors, and coprime numbers are treated in the Elements of
@@ -335,23 +432,42 @@ of the digits, is in the 1808 edition of Legendre's book on the theory of number
 263 of {cite}`Dickson1919`), and in 1852 Kummer determined the exponent of a prime number in a
 binomial coefficient by means of the carries (Chapter IX, pp. 270–271 of {cite}`Dickson1919`).
 
-Bertrand verified for the numbers $n$ with $6<n<6\,000\,000$ that there is a prime number between
-$\frac n2$ and $n-2$, and Chebyshev deduced from his bounds for the products of prime numbers that
-there is one between $x$ and $2x-2$ for all $x>3$ (Chapter XVIII, p. 435 of {cite}`Dickson1919`).
-The proof with the binomial coefficient $\binom{2n}n$ that is given here was found in 1932 by
-Erdős, who sharpened an idea of Landau (pp. 194–198 of {cite}`Erdos1932`). Erdős bounds the
-product of the prime numbers up to $n$ by an iteration instead of {prf:ref}`lem-primorial-bound`,
-and he reaches a contradiction for $n>4000$. Shoup's book contains the lemma, with the proof that
-is given here, and a version of the proof of Bertrand's postulate (Theorems 5.6 and 5.8, pp.
-107–110 of {cite}`Shoup2008`).
+Bertrand verified for the numbers $n$ with $6<n<6\,000\,000$ that there is a prime number between $\frac n2$ and $n-2$ (Chapter XVIII, p.
+435 of {cite}`Dickson1919`), and Chebyshev deduced from his bounds for the products of prime numbers that there is one between $x$ and
+$2x-2$ for all $x>3$ (pp. 366 and 381–382 of {cite}`Chebyshev1852`). The proof with the binomial coefficient $\binom{2n}n$ that is given
+here was found in 1932 by Erdős, who sharpened an idea of Landau (pp. 194–198 of {cite}`Erdos1932`). Erdős bounds the product of the prime
+numbers up to $n$ by an iteration instead of {prf:ref}`lem-primorial-bound`, and he reaches a contradiction for $n>4000$. Shoup's book
+contains the lemma, with the proof that is given here, and a version of the proof of Bertrand's postulate (Theorems 5.6 and 5.8, pp. 107–110
+of {cite}`Shoup2008`).
+
+Chebyshev's bounds are in a memoir that he presented to the Academy of Saint Petersburg in 1850. He enclosed the sum of the logarithms of
+the prime numbers up to $x$ between two explicit functions of $x$ (Section V, p. 379 of {cite}`Chebyshev1852`), and he deduced bounds for
+the number of the prime numbers between two given limits (Section VI, pp. 379–380 of {cite}`Chebyshev1852`). Dickson reports that by this
+investigation $\pi(x)$ lies between $0.921$ and $1.106$ times $\frac x{\log x}$ for all sufficiently large $x$, and that Chebyshev proved
+the following: if the quotient of $\pi(x)$ and $\frac x{\log x}$ has a limit, then the limit is $1$ (Chapter XVIII, p. 439 of
+{cite}`Dickson1919`). That the limit exists is the prime number theorem, which Hadamard and de la Vallée Poussin proved independently
+(Chapter XVIII, p. 439 of {cite}`Dickson1919`) in 1896 (Section 5.6, p. 124 of {cite}`Shoup2008`).
+
+Shoup proves that $\pi(n)\geq\frac{n\log2}{2\log n}$ for all integers $n\geq2$, by means of the prime powers in $\binom{2n}n$ (Theorem 5.4,
+p. 106 of {cite}`Shoup2008`). The proof of {prf:ref}`prop-prime-counting-lower-bound` applies this method to all binomial coefficients
+$\binom nk$. By an exercise in his book the $k$-th prime number has the order of magnitude $k\log k$ (Exercise 5.1, p. 108 of
+{cite}`Shoup2008`). He also uses the size of the product of the prime numbers up to $x$ in order to bound the least prime number that does
+not divide an integer $n$ and modulo which the multiplicative order of $n$ is greater than a given number (Theorem 21.2, pp. 550–551 of
+{cite}`Shoup2008`). A preprint of Lupini, which has not been refereed, uses prime numbers with few digits that do not divide a given integer
+in order to certify that the value of a polynomial is not $0$ (Theorem 11.6, p. 49 of {cite}`LupiniEpimorphism2026`).
 
 % formalisation-note
 
-The results of this page are formalised in Mathlib. The files on prime numbers, such as `Mathlib/Data/Nat/Prime/Basic.lean`,
-`Mathlib/Data/Nat/Prime/Infinite.lean`, and `Mathlib/Data/Nat/Factors.lean`, are by Leonardo de Moura, Jeremy Avigad, and
-Mario Carneiro. Bézout's identity is in `Mathlib/Data/Int/GCD.lean` by Sangwoo Jo, Guy Leroy, Johannes Hölzl, and Mario Carneiro. The
-valuations are the values of the function `Nat.factorization` in `Mathlib/Data/Nat/Factorization/Defs.lean` and
-`Mathlib/Data/Nat/Factorization/Basic.lean` by Stuart Presnell. The theorems on factorials and binomial coefficients are in
-`Mathlib/Data/Nat/Choose/Factorization.lean` by Bolton Bailey, Patrick Stevens, and Thomas Browning. Bertrand's postulate is proved
-in `Mathlib/NumberTheory/Bertrand.lean` by Patrick Stevens and Bolton Bailey, with the bound of {prf:ref}`lem-primorial-bound` from
-`Mathlib/NumberTheory/Primorial.lean` by Patrick Stevens, Yury Kudryashov, and Bhavik Mehta.
+The results of this page are formalised in Mathlib, except for {prf:ref}`cor-kth-prime-bound` and {prf:ref}`cor-prime-avoiding-integer`, for
+which no declaration was found in Mathlib or in Tau Ceti. The files on prime numbers, such as `Mathlib/Data/Nat/Prime/Basic.lean`,
+`Mathlib/Data/Nat/Prime/Infinite.lean`, and `Mathlib/Data/Nat/Factors.lean`, are by Leonardo de Moura, Jeremy Avigad, and Mario Carneiro.
+Bézout's identity is in `Mathlib/Data/Int/GCD.lean` by Sangwoo Jo, Guy Leroy, Johannes Hölzl, and Mario Carneiro. The valuations are the
+values of the function `Nat.factorization` in `Mathlib/Data/Nat/Factorization/Defs.lean` and `Mathlib/Data/Nat/Factorization/Basic.lean` by
+Stuart Presnell. The theorems on factorials and binomial coefficients are in `Mathlib/Data/Nat/Choose/Factorization.lean` by Bolton Bailey,
+Patrick Stevens, and Thomas Browning. Bertrand's postulate is proved in `Mathlib/NumberTheory/Bertrand.lean` by Patrick Stevens and Bolton
+Bailey, with the bound of {prf:ref}`lem-primorial-bound` from `Mathlib/NumberTheory/Primorial.lean` by Patrick Stevens, Yury Kudryashov, and
+Bhavik Mehta. The prime-counting function is defined in `Mathlib/NumberTheory/PrimeCounting.lean` by Bolton Bailey and Ralf Stephan, and
+lower bounds for it are in `Mathlib/NumberTheory/Chebyshev.lean` by Alastair Irving, Terry Tao, and Ruben Van de Velde. Two results that are
+related to the corollaries are in Tau Ceti (by the Tau Ceti contributors), in the folder `TauCeti/NumberTheory`: the $k$-th prime number is
+asymptotically equal to $k\log k$ (`NthPrime.lean`), and an integer $n\geq1$ has at most $\frac{\log n}{\log2}$ different prime divisors
+(`PrimeFactors/Bounds.lean`).
