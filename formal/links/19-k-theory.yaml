@@ -188,3 +188,34 @@ lem:lifting-of-idempotents:
       The ideal is the kernel of a homomorphism of rings, and the idempotent that is
       lifted is an element of its image.
     checked: 2026-12-25
+
+prop:products-of-transitive-g-sets:
+  - decl: [TauCeti.doubleCosetQuotientEquivOrbitRelQuotient, TauCeti.doubleCosetEquivOrbitQuotient]
+    source: tauceti
+    match: partial
+    note: >-
+      The bijections between double cosets and orbits that underlie the two parts, for subgroups of a group that need not be finite: the orbits of a
+      subgroup J on G/Γ, where the double coset ΓgJ corresponds to the orbit of g⁻¹Γ, for part (1), and the orbits of G on G/H × G/K, where HgK
+      corresponds to the orbit of (H, gK), for part (2). The stabilisers, and so the isomorphisms with disjoint unions of transitive sets, are not
+      part of these declarations.
+    checked: 2026-12-29
+
+prop:fixed-points-of-g-sets:
+  - decl: [Sylow.fixedPointsMulLeftCosetsEquivQuotient]
+    match: partial
+    note: >-
+      A bijection between the fixed points of a finite subgroup H on the left cosets of H in a group G and the quotient of the normaliser of H
+      by H. This is the second assertion of part (4), for groups G that need not be finite. The other parts, on G-maps from an orbit and on the
+      fixed points of a second subgroup, are not in the code.
+    checked: 2026-12-29
+
+prop:permutation-representations-and-marks:
+  - decl: [TauCeti.char_ofMulAction, TauCeti.nonempty_equiv_ofMulAction_iff_forall_natCard_fixedBy_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), over every field, with the number of fixed points of an element as an element of the field, and part (2), over every field of
+      characteristic zero and for a group that need not be finite. The condition in the code is that every element g of G has the same number of
+      fixed points on the two finite sets. This is the condition on the cyclic subgroups, because the fixed points of g are those of the subgroup
+      that it generates. Part (3) is not in the code.
+    checked: 2026-12-29

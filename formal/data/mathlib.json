@@ -35465,6 +35465,14 @@
    "start": 141,
    "kind": "abbrev"
   },
+  "ClosureOperator.ofCompletePred": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 281,
+   "end": 285,
+   "start": 279,
+   "kind": "def"
+  },
   "ClosureOperator.setOfPred_isClosed_eq_range_closure": {
    "file": "Mathlib/Order/Closure.lean",
    "module": "Mathlib.Order.Closure",
@@ -61036,6 +61044,38 @@
    "start": 241,
    "kind": "theorem"
   },
+  "Group.IsVirtuallyCyclic": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 47,
+   "end": 48,
+   "start": 45,
+   "kind": "class"
+  },
+  "Group.IsVirtuallyCyclic.exists_isCyclic_and_finiteIndex_and_normal": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 65,
+   "end": 68,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "Group.IsVirtuallyCyclic.of_injective": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 88,
+   "end": 91,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "Group.IsVirtuallyCyclic.of_surjective": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 80,
+   "end": 84,
+   "start": 77,
+   "kind": "theorem"
+  },
   "Group.Presentation": {
    "file": "Mathlib/GroupTheory/Presentation.lean",
    "module": "Mathlib.GroupTheory.Presentation",
@@ -66982,6 +67022,14 @@
    "start": 291,
    "kind": "instance"
   },
+  "IncidenceAlgebra.eulerChar": {
+   "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+   "module": "Mathlib.Combinatorics.Enumerative.IncidenceAlgebra",
+   "line": 393,
+   "end": 393,
+   "start": 392,
+   "kind": "def"
+  },
   "IncidenceAlgebra.eulerChar_orderDual": {
    "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
    "module": "Mathlib.Combinatorics.Enumerative.IncidenceAlgebra",
@@ -72536,6 +72584,14 @@
    "start": 32,
    "kind": "def"
   },
+  "IsIdempotentElem.Corner": {
+   "file": "Mathlib/RingTheory/Idempotents.lean",
+   "module": "Mathlib.RingTheory.Idempotents",
+   "line": 555,
+   "end": 555,
+   "start": 552,
+   "kind": "def"
+  },
   "IsIdempotentElem.finite_spectrum": {
    "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
    "module": "Mathlib.FieldTheory.IsAlgClosed.Spectrum",
@@ -74112,6 +74168,22 @@
    "end": 90,
    "start": 89,
    "kind": "class"
+  },
+  "IsMoritaEquivalent": {
+   "file": "Mathlib/RingTheory/Morita/Basic.lean",
+   "module": "Mathlib.RingTheory.Morita.Basic",
+   "line": 122,
+   "end": 125,
+   "start": 118,
+   "kind": "structure"
+  },
+  "IsMoritaEquivalent.matrix": {
+   "file": "Mathlib/RingTheory/Morita/Matrix.lean",
+   "module": "Mathlib.RingTheory.Morita.Matrix",
+   "line": 219,
+   "end": 221,
+   "start": 219,
+   "kind": "theorem"
   },
   "IsMulFreimanHom.comp": {
    "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
@@ -105034,6 +105106,17 @@
    "start": 153,
    "kind": "lemma"
   },
+  "ModuleCat.matrixEquivalence": {
+   "file": "Mathlib/RingTheory/Morita/Matrix.lean",
+   "module": "Mathlib.RingTheory.Morita.Matrix",
+   "line": 188,
+   "end": 200,
+   "start": 185,
+   "kind": "def",
+   "stacks": [
+    "074D"
+   ]
+  },
   "ModuleCat.monModuleEquivalenceAlgebra": {
    "file": "Mathlib/CategoryTheory/Monoidal/Internal/Module.lean",
    "module": "Mathlib.CategoryTheory.Monoidal.Internal.Module",
@@ -105271,6 +105354,14 @@
    "line": 279,
    "end": 286,
    "start": 270,
+   "kind": "def"
+  },
+  "MonoidAlgebra.opRingEquiv": {
+   "file": "Mathlib/Algebra/MonoidAlgebra/Opposite.lean",
+   "module": "Mathlib.Algebra.MonoidAlgebra.Opposite",
+   "line": 33,
+   "end": 40,
+   "start": 28,
    "kind": "def"
   },
   "MonoidAlgebra.single_mul_single": {
@@ -105639,6 +105730,14 @@
    "end": 72,
    "start": 69,
    "kind": "theorem"
+  },
+  "MoritaEquivalence": {
+   "file": "Mathlib/RingTheory/Morita/Basic.lean",
+   "module": "Mathlib.RingTheory.Morita.Basic",
+   "line": 57,
+   "end": 62,
+   "start": 53,
+   "kind": "structure"
   },
   "MulAction.IsBlock": {
    "file": "Mathlib/GroupTheory/GroupAction/Blocks.lean",
@@ -141033,6 +141132,14 @@
    "end": 684,
    "start": 650,
    "kind": "theorem"
+  },
+  "Sylow.fixedPointsMulLeftCosetsEquivQuotient": {
+   "file": "Mathlib/GroupTheory/Sylow.lean",
+   "module": "Mathlib.GroupTheory.Sylow",
+   "line": 595,
+   "end": 605,
+   "start": 594,
+   "kind": "def"
   },
   "Sylow.isPretransitive_of_finite": {
    "file": "Mathlib/GroupTheory/Sylow.lean",
