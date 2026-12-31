@@ -31,6 +31,9 @@ class SharedHydrationTest(unittest.TestCase):
             out = root/'out'
             asset = (out/result['asset']).read_text()
             self.assertNotIn('</script>',asset)
+            self.assertTrue(result['asset_url'].startswith('/__mm_experiment__/shared-'))
+            for path in paths:
+                self.assertIn('src="'+result['asset_url']+'"', (out/path.name).read_text())
             for row, path, stream in zip(result['rows'], paths, streams):
                 self.assertEqual(row['stream_sha256'],hashlib.sha256(stream.encode()).hexdigest())
                 self.assertIn('<p>unchanged text</p>',(out/path.name).read_text())
