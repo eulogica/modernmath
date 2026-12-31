@@ -610,6 +610,14 @@
    "start": 342,
    "kind": "theorem"
   },
+  "AddCircle.fourierCoeff_eq_intervalIntegral": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 307,
+   "end": 314,
+   "start": 305,
+   "kind": "theorem"
+  },
   "AddCircle.fourierCoeff_fourier": {
    "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
    "module": "Mathlib.Analysis.Fourier.AddCircle",
@@ -67702,6 +67710,22 @@
    "start": 144,
    "kind": "theorem"
   },
+  "InformationTheory.integral_llr_add_sub_measure_univ_nonneg": {
+   "file": "Mathlib/InformationTheory/KullbackLeibler/Basic.lean",
+   "module": "Mathlib.InformationTheory.KullbackLeibler.Basic",
+   "line": 149,
+   "end": 152,
+   "start": 145,
+   "kind": "lemma"
+  },
+  "InformationTheory.klDiv_eq_zero_iff": {
+   "file": "Mathlib/InformationTheory/KullbackLeibler/Basic.lean",
+   "module": "Mathlib.InformationTheory.KullbackLeibler.Basic",
+   "line": 374,
+   "end": 384,
+   "start": 372,
+   "kind": "lemma"
+  },
   "InitialSeg": {
    "file": "Mathlib/Order/InitialSeg.lean",
    "module": "Mathlib.Order.InitialSeg",
@@ -68243,6 +68267,14 @@
    "start": 208,
    "kind": "theorem"
   },
+  "InnerProductSpace.volume_ball": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+   "line": 344,
+   "end": 353,
+   "start": 344,
+   "kind": "theorem"
+  },
   "InnerProductSpace.volume_ball_of_dim_even": {
    "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
    "module": "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
@@ -68290,6 +68322,14 @@
    "end": 46,
    "start": 42,
    "kind": "def"
+  },
+  "Int.Matrix.exists_ne_zero_int_vec_norm_le": {
+   "file": "Mathlib/NumberTheory/SiegelsLemma.lean",
+   "module": "Mathlib.NumberTheory.SiegelsLemma",
+   "line": 156,
+   "end": 176,
+   "start": 156,
+   "kind": "theorem"
   },
   "Int.ModEq": {
    "file": "Mathlib/Data/Int/ModEq.lean",
@@ -76406,6 +76446,14 @@
    "end": 117,
    "start": 111,
    "kind": "theorem"
+  },
+  "IsSaddlePointOn": {
+   "file": "Mathlib/Order/SaddlePoint.lean",
+   "module": "Mathlib.Order.SaddlePoint",
+   "line": 47,
+   "end": 48,
+   "start": 43,
+   "kind": "def"
   },
   "IsSelfAdjoint": {
    "file": "Mathlib/Algebra/Star/SelfAdjoint.lean",
@@ -127115,6 +127163,30 @@
    "start": 632,
    "kind": "theorem"
   },
+  "Real.binEntropy": {
+   "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.BinaryEntropy",
+   "line": 64,
+   "end": 64,
+   "start": 61,
+   "kind": "def"
+  },
+  "Real.binEntropy_eq_log_two": {
+   "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.BinaryEntropy",
+   "line": 163,
+   "end": 164,
+   "start": 163,
+   "kind": "lemma"
+  },
+  "Real.binEntropy_le_log_two": {
+   "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.BinaryEntropy",
+   "line": 158,
+   "end": 161,
+   "start": 158,
+   "kind": "lemma"
+  },
   "Real.circleAverage": {
    "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
    "module": "Mathlib.MeasureTheory.Integral.CircleAverage",
@@ -137748,6 +137820,22 @@
    "end": 85,
    "start": 82,
    "kind": "instance"
+  },
+  "Sion.exists_isSaddlePointOn": {
+   "file": "Mathlib/Topology/Sion.lean",
+   "module": "Mathlib.Topology.Sion",
+   "line": 545,
+   "end": 548,
+   "start": 544,
+   "kind": "theorem"
+  },
+  "Sion.minimax'": {
+   "file": "Mathlib/Topology/Sion.lean",
+   "module": "Mathlib.Topology.Sion",
+   "line": 451,
+   "end": 453,
+   "start": 450,
+   "kind": "theorem"
   },
   "SmoothBumpFunction": {
    "file": "Mathlib/Geometry/Manifold/BumpFunction.lean",
@@ -151043,6 +151131,86 @@
    "start": 32,
    "kind": "def"
   },
+  "UnitAddTorus.hasSum_mFourier_series_of_summable": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 328,
+   "end": 333,
+   "start": 326,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.hasSum_prod_mFourierCoeff": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 300,
+   "end": 305,
+   "start": 298,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.hasSum_sq_mFourierCoeff": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 309,
+   "end": 312,
+   "start": 307,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.mFourierBasis": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 274,
+   "end": 275,
+   "start": 271,
+   "kind": "def"
+  },
+  "UnitAddTorus.mFourierBasis_repr": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 284,
+   "end": 291,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.mFourierCoeff": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 255,
+   "end": 255,
+   "start": 253,
+   "kind": "def"
+  },
+  "UnitAddTorus.mFourierCoeff_eq_integral": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 259,
+   "end": 263,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.orthonormal_mFourier": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 233,
+   "end": 245,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.span_mFourierLp_closure_eq_top": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 226,
+   "end": 230,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.span_mFourier_closure_eq_top": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 141,
+   "end": 145,
+   "start": 140,
+   "kind": "theorem"
+  },
   "Unitary.argSelfAdjoint": {
    "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
@@ -156035,6 +156203,14 @@
    "end": 72,
    "start": 69,
    "kind": "def"
+  },
+  "ZLattice.covolume_div_covolume_eq_relIndex'": {
+   "file": "Mathlib/Algebra/Module/ZLattice/Covolume.lean",
+   "module": "Mathlib.Algebra.Module.ZLattice.Covolume",
+   "line": 170,
+   "end": 183,
+   "start": 166,
+   "kind": "theorem"
   },
   "ZLattice.module_free": {
    "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
@@ -164982,6 +165158,22 @@
    "start": 122,
    "kind": "instance"
   },
+  "instModuleFinite_of_discrete_submodule": {
+   "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+   "module": "Mathlib.Algebra.Module.ZLattice.Basic",
+   "line": 490,
+   "end": 509,
+   "start": 490,
+   "kind": "instance"
+  },
+  "instModuleFree_of_discrete_submodule": {
+   "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+   "module": "Mathlib.Algebra.Module.ZLattice.Basic",
+   "line": 517,
+   "end": 522,
+   "start": 517,
+   "kind": "instance"
+  },
   "instNormalCommutatorClosure": {
    "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
    "module": "Mathlib.Topology.Algebra.Group.TopologicalAbelianization",
@@ -167968,6 +168160,14 @@
    "end": 763,
    "start": 762,
    "kind": "theorem"
+  },
+  "isSaddlePointOn_value": {
+   "file": "Mathlib/Order/SaddlePoint.lean",
+   "module": "Mathlib.Order.SaddlePoint",
+   "line": 103,
+   "end": 123,
+   "start": 102,
+   "kind": "lemma"
   },
   "isSelfAdjoint_iff_isStarNormal_and_quasispectrumRestricts": {
    "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",

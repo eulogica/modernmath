@@ -151,7 +151,13 @@
       graphs.
     - >-
       The edges of a [quiver](05-combinatorics/41-quivers) have a direction, and those of a
-      [hypergraph](05-combinatorics/49-hypergraphs) can have any number of elements. By
+      [hypergraph](05-combinatorics/49-hypergraphs) can have any number of elements. If a finite
+      hypergraph cannot be coloured with a certain large number of colours, then there are
+      [weights](05-combinatorics/63-weights-on-uncolourable-hypergraphs) on its edges and
+      vertices for which a random edge seldom contains a given set of two or more vertices.
+      Some families of elements of an abelian group have a
+      [colouring with two colours](05-combinatorics/64-two-colourings-without-short-relations)
+      such that no short linear relation holds between elements of one colour. By
       [Kőnig's infinity lemma](05-combinatorics/01-koenig-infinity-lemma), an infinite
       connected graph in which every vertex has only finitely many neighbours contains an
       infinite path. For a graph on a standard Borel space one asks how many colours a

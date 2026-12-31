@@ -319,6 +319,14 @@ version of Carathéodory's theorem for cones is attributed there to a paper of C
 1911. Aliprantis and Border deduce the lemma from a separation theorem and from the fact that
 finitely generated cones are closed (Corollary 5.85 of {cite}`AliprantisBorder2006`).
 
+In a paper of 1902 Farkas calls the lemma, for linear forms in finitely many real variables, the
+principle of simple inequalities (Section IV, p. 5 of {cite}`Farkas1902`). He came to it from
+analytical mechanics, whose natural foundation is in his view the principle of virtual
+displacements in the form of an inequality (p. 1 of {cite}`Farkas1902`). The lemma holds more
+generally for finitely many linear forms on a vector space of any dimension, and Dvorak and
+Kolmogorov give an elementary proof by induction on the number of the forms (pp. 3–4 and 25–26
+of {cite}`DvorakKolmogorov2026`).
+
 According to Kaibel, the method of elimination is due to Motzkin, who described it in his thesis
 of 1936, and its idea goes back to work of Fourier in the early nineteenth century (Section 3, p.
 12 of {cite}`Kaibel2011`). An alternative for systems with strict inequalities that is equivalent

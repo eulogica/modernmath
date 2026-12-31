@@ -8,15 +8,15 @@ only the coefficients $-1$, $0$, and $1$ are allowed.
 
 This page contains the following statements.
 
-* {prf:ref}`def-subset-sum`: subset sums.
-* {prf:ref}`prop-subset-sum`: simple properties.
-* {prf:ref}`thm-subset-sums-positive`: the number of subset sums of positive elements.
-* {prf:ref}`def-dissociated-set`: dissociated sets.
-* {prf:ref}`ex-subset-sums`: the first $n$ positive integers and the first $n$ powers of two.
-* {prf:ref}`prop-dissociated-set`: properties of dissociated sets.
-* {prf:ref}`def-one-span`: the $1$-span of a finite set.
-* {prf:ref}`thm-maximal-dissociated-set`: maximal dissociated subsets.
-* {prf:ref}`lem-dissociated-randomisation`: averages over dissociated sets of characters.
+- {prf:ref}`def-subset-sum`: subset sums.
+- {prf:ref}`prop-subset-sum`: simple properties.
+- {prf:ref}`thm-subset-sums-positive`: the number of subset sums of positive elements.
+- {prf:ref}`def-dissociated-set`: dissociated sets.
+- {prf:ref}`ex-subset-sums`: the first $n$ positive integers and the first $n$ powers of two.
+- {prf:ref}`prop-dissociated-set`: properties of dissociated sets.
+- {prf:ref}`def-one-span`: the $1$-span of a finite set.
+- {prf:ref}`thm-maximal-dissociated-set`: maximal dissociated subsets.
+- {prf:ref}`lem-dissociated-randomisation`: averages over dissociated sets of characters.
 
 Abelian groups are written additively. The number of elements of a finite set $A$ is denoted by $|A|$. The sum over the empty set is $0$.
 
@@ -79,6 +79,10 @@ subset sums as $A$. So the assertion follows from (1).
 
 A subset $S$ of an abelian group is called *dissociated* if $\sum_{t\in T}t\neq\sum_{u\in U}u$ for all finite subsets $T\neq U$ of $S$.
 :::
+
+Another name of the dissociated sets is *quasi-independent sets*; compare {prf:ref}`prop-height-independent-sets`(1). It is used in harmonic
+analysis, where the quasi-independent sets of characters are examples of Sidon sets ({prf:ref}`prop-dissociated-sets-are-sidon` on
+[](#sec-sidon-sets-harmonic-analysis)). The word *dissociate* has another meaning there; see {prf:ref}`rem-degrees-of-independence`.
 
 :::{prf:example} Subset sums of integers
 :label: ex-subset-sums

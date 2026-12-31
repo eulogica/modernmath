@@ -158,3 +158,147 @@ prop:hamming-distance-weight:
       index set is finite, and Lean assumes decidable equality in each factor,
       which the page does not assume.
     checked: 2026-12-25
+
+def:shannon-entropy:
+  - decl: [TauCeti.countablePartitionEntropy, TauCeti.conditionalPartitionEntropy]
+    source: tauceti
+    match: definition
+    note: >-
+      The code defines the entropy of a map a from a measure space to any type of labels, as the extended sum of
+      negMulLog of the measures of the fibres, with values in the extended nonnegative reals. The page speaks of
+      a random variable that is concentrated on a countable set. The conditional entropy is defined in
+      the code by the double sum over the pairs of values, which the page derives from its definition as a mean value;
+      conditionalPartitionEntropy_eq_tsum_cond, linked below, connects the two forms. The joint entropy is the
+      entropy of the map with values in the product.
+    checked: 2026-12-29
+  - decl: TauCeti.conditionalPartitionEntropy_eq_tsum_cond
+    source: tauceti
+    match: related
+    note: >-
+      The conditional entropy is the sum over the values of the second map of their measures times the entropy of the first
+      map for the conditional measure. The page takes this as the definition.
+    checked: 2026-12-29
+  - decl: Real.binEntropy
+    match: definition
+    note: >-
+      The function is defined for all real numbers p by the same formula; the page takes p between 0 and 1.
+    checked: 2026-12-29
+
+thm:gibbs-inequality:
+  - decl: [InformationTheory.integral_llr_add_sub_measure_univ_nonneg, InformationTheory.klDiv_eq_zero_iff]
+    match: related
+    note: >-
+      Mathlib states the inequality for two measures, one of them absolutely continuous with respect to the other: the
+      integral of the logarithm of the density, with a correction by the total masses, is nonnegative, and the relative
+      entropy of two finite measures is zero only if the measures are equal. The page compares two mass functions, or two
+      densities with respect to a third measure, and allows infinite values of the entropy on the left side.
+    checked: 2026-12-29
+
+prop:shannon-entropy:
+  - decl: [TauCeti.countablePartitionEntropy_eq_zero_iff, TauCeti.countablePartitionEntropy_le_ofReal_log_card_of_ae, TauCeti.countablePartitionEntropy_uniformOn_univ_id]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1). The code characterises entropy zero, bounds the entropy by the logarithm of the size of a finite set that
+      contains almost all values, and computes it for the uniform law. That equality holds only for the
+      uniform distribution is not part of these declarations.
+    checked: 2026-12-29
+  - decl: [TauCeti.countablePartitionEntropy_pair_eq_add, TauCeti.countablePartitionEntropy_comp_le, TauCeti.countablePartitionEntropy_comp_of_injective]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (2) and (3): the chain rule for two maps, the bound for the composition with a map, and the invariance under an
+      injective map. The page asks for injectivity only on a set that contains almost all values. The version of the chain
+      rule that is conditional on a third map is linked below.
+    checked: 2026-12-29
+  - decl: [TauCeti.conditionalLabelEntropy_pair_eq_add, TauCeti.conditionalLabelEntropy_eq_conditionalPartitionEntropy]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), the second formula: the chain rule for the entropy that is conditional on a map, for maps with values in
+      standard Borel spaces. There the conditional entropy is defined by the conditional distribution; the second declaration
+      says that for maps with countably many values it is the sum that the page uses.
+    checked: 2026-12-29
+  - decl: [TauCeti.conditionalPartitionEntropy_le, TauCeti.conditionalPartitionEntropy_pair_le, TauCeti.conditionalPartitionEntropy_eq_of_indepFun]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4): conditioning does not increase the entropy, also in the presence of a third map, and it does not change the
+      entropy if the two maps are independent. The converse for variables of finite entropy is not in these declarations.
+    checked: 2026-12-29
+  - decl: [TauCeti.countablePartitionEntropy_pair_le_add, TauCeti.conditionalPartitionEntropy_pair_left_le_add, TauCeti.countablePartitionEntropy_pair_of_indepFun, TauCeti.countablePartitionEntropy_pair_eq_add_iff_indepFun]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (5) for two maps: subadditivity, also conditional on a third map, equality for independent maps, and, for maps
+      with finitely many values, the equivalence of equality and independence. The page has any finite number of variables, and it assumes only that the
+      sum of the entropies is finite.
+    checked: 2026-12-29
+  - decl: [Real.binEntropy_le_log_two, Real.binEntropy_eq_log_two]
+    match: partial
+    note: >-
+      The first claim of item (6), for all real numbers p. The bound by p times one plus the logarithm of 1/p is not in
+      these declarations.
+    checked: 2026-12-29
+
+def:differential-entropy:
+  - decl: TauCeti.differentialEntropy
+    source: tauceti
+    match: definition
+    note: >-
+      The code defines the differential entropy of a measure as the negative of its Boltzmann entropy with respect to the
+      canonical measure of the space, with values in the extended reals. It is defined for every measure; for a
+      measure without a density, and also if neither part of the integral is finite, the value is minus infinity. The page restricts itself to random variables with a density in Euclidean
+      space for which the integral is defined.
+    checked: 2026-12-29
+
+def:signed-poisson-sum:
+  - decl: [TauCeti.Probability.compoundPoissonMeasure, ProbabilityTheory.iIndepFun.hasLaw_sum_range_compoundPoissonMeasure]
+    source: tauceti
+    match: related
+    note: >-
+      The code defines the compound Poisson law with a rate r and a jump law mu on an additive monoid, the Poisson
+      mixture of the convolution powers of mu, and shows that it is the law of a sum of independent variables with the law mu
+      whose number of terms is an independent Poisson variable. A signed Poisson sum with only one vector x is the case in which mu gives
+      the mass one half to x and to -x. The code does not form the sum over a finite family of vectors with their own rates.
+    checked: 2026-12-29
+
+prop:signed-poisson-sums:
+  - decl: TauCeti.Probability.bind_poissonMeasure_multinomialMeasure
+    source: tauceti
+    match: related
+    note: >-
+      The splitting behind item (1): a Poisson number of objects that are put independently into finitely many classes with
+      fixed probabilities gives independent Poisson numbers in the classes. The page uses two classes with the probability
+      one half. The code does not state the consequence for sums of vectors with signs.
+    checked: 2026-12-29
+  - decl: [TauCeti.Probability.map_compoundPoissonMeasure, TauCeti.Probability.mgf_compoundPoissonMeasure, TauCeti.Probability.covMatrix_compoundPoissonMeasure]
+    source: tauceti
+    match: related
+    note: >-
+      Items (2), (3), and (4) for compound Poisson laws in place of signed Poisson sums: the image under a measurable
+      homomorphism, the moment generating function of a real homomorphism, where it is finite, and the covariance matrix in a
+      finite-dimensional Euclidean space, which is the rate times the matrix of the second moments of the jump law. For
+      one vector x with the signs of the page these are the formulas of the page. The entropy in item (5) is not in the code.
+    checked: 2026-12-29
+
+lem:poisson-insertion-identity:
+  - decl: TauCeti.Probability.withDensity_natCast_poissonMeasure
+    source: tauceti
+    match: partial
+    note: >-
+      The code states the identity as an equation of measures: the Poisson measure with the parameter r, weighted by the
+      count n, is r times the image of the Poisson measure under n -> n + 1. The parameter 0 is included. Integration of a
+      nonnegative function gives item (1) without the independent variable R. The code does not have R, and it does not
+      state item (2) for real functions.
+    checked: 2026-12-29
+
+lem:translation-of-a-gaussian-vector:
+  - decl: [TauCeti.Probability.map_add_right_stdGaussian_eq_withDensity, TauCeti.Probability.integral_comp_add_right_stdGaussian]
+    source: tauceti
+    match: partial
+    note: >-
+      The code states the formula for the standard Gaussian measure on any finite-dimensional real inner product space, as an
+      equation of measures and for integrals of functions of the Gaussian vector alone. The page also allows an independent
+      second variable R. Item (2) of the page follows from the first declaration, but it is not stated there.
+    checked: 2026-12-29

@@ -200,3 +200,41 @@ cor:weak-equation-affine:
       normed space over ℝ or ℂ, and item (2). The functional ℓ is defined on
       the whole space.
     checked: 2026-12-24
+
+thm:minimax-one-compact-set:
+  - decl: Sion.minimax'
+    match: partial
+    note: >-
+      The set X in which the function is minimised is compact and convex in a real topological vector space, the other set
+      is convex, and the values lie in a complete and densely ordered linear order. The infimum of the suprema is equal to
+      the supremum of the infima. The roles of the two variables are exchanged, and quasi-convexity and quasi-concavity
+      suffice, but the function also has to be upper semicontinuous in the variable in which it is maximised, which the
+      theorem does not assume, and both sets lie in topological vector spaces.
+    checked: 2026-12-29
+
+thm:minimax:
+  - decl: Sion.exists_isSaddlePointOn
+    match: general
+    note: >-
+      Sion's theorem for real functions on compact convex subsets of real topological vector spaces. The first variable is
+      the one in which the function is minimised, so the roles are exchanged, and it suffices that the function is
+      quasi-convex in this variable and quasi-concave in the other one. The equation between the maximum of the minima and
+      the minimum of the maxima follows from the saddle point.
+    checked: 2026-12-29
+  - decl: [IsSaddlePointOn, isSaddlePointOn_value]
+    match: related
+    note: >-
+      The definition of a saddle point (a, b) of f on X × Y by f(a, y) ≤ f(x, b) for all x ∈ X and y ∈ Y, and, for values
+      in a complete linear order, the equality of f(a, b) with both iterated extrema.
+    checked: 2026-12-29
+
+cor:minimax-matrix-games:
+  - decl: TauCeti.exists_statistical_game_saddle_point
+    source: tauceti
+    match: related
+    note: >-
+      Sion's theorem applied to a finite statistical game: a randomised decision rule and a prior distribution on a finite
+      parameter set form a saddle point of the average risk. The set of the first player consists of the risk functions of
+      decision rules and not of the probability vectors of the rows of a matrix. The value of a matrix game and its
+      optimal probability vectors are not stated.
+    checked: 2026-12-29

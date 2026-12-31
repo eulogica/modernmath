@@ -192,10 +192,10 @@
       field are treated in the area [Algebraic geometry](14-XX).
 11Hxx:
   title: Geometry of numbers
-  topics: Minkowski's theorem and dual lattices
+  topics: Minkowski's theorem, dual lattices, and determinants
   description: >-
-    Geometry of numbers: Blichfeldt's theorem and Minkowski's theorem on the points of a
-    lattice in sets of large volume, and the dual of a lattice.
+    Geometry of numbers: Blichfeldt's and Minkowski's theorems on the points of a lattice in
+    sets of large volume, dual lattices, and determinants of subgroups.
   about:
     - >-
       This sub-area is for lattices in Euclidean spaces: their points in convex and other
@@ -213,6 +213,12 @@
       is nondegenerate and has integral values on the lattice, then the dual contains the
       lattice, and the index is the absolute value of the determinant of the Gram matrix of a
       basis of the lattice.
+    - >-
+      The determinant of a lattice in a Euclidean space measures how thinly its points are
+      spread. The
+      [determinants of its subgroups](11-number-theory/38-determinants-of-subgroups-of-lattices)
+      show along which subspaces the points lie densely, and by Minkowski's second theorem the
+      determinant is comparable to the product of the successive minima.
 11Jxx:
   title: Diophantine approximation, transcendental number theory
   topics: Diophantine approximation, irrationality, and transcendence

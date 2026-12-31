@@ -2372,6 +2372,7 @@
   "kind": "def",
   "line": 415,
   "labels": [
+   "thm:parseval-compact-abelian-group",
    "thm:parseval-fourier-series"
   ],
   "sha256": null,
@@ -2385,6 +2386,7 @@
   "kind": "theorem",
   "line": 427,
   "labels": [
+   "thm:parseval-compact-abelian-group",
    "thm:parseval-fourier-series"
   ],
   "sha256": null,
@@ -2398,7 +2400,8 @@
   "kind": "def",
   "line": 302,
   "labels": [
-   "def:fourier-series"
+   "def:fourier-series",
+   "def:fourier-stieltjes-transform"
   ],
   "sha256": null,
   "group": 2,
@@ -2444,6 +2447,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddCircle.fourierCoeff_eq_intervalIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "ex:characters-of-tori"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddCircle.fourierCoeff_fourier",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
@@ -2476,6 +2492,7 @@
   "kind": "theorem",
   "line": 437,
   "labels": [
+   "thm:parseval-compact-abelian-group",
    "thm:parseval-fourier-series"
   ],
   "sha256": null,
@@ -2502,6 +2519,7 @@
   "kind": "theorem",
   "line": 498,
   "labels": [
+   "prop:absolutely-convergent-fourier-series",
    "thm:uniqueness-fourier-coefficients"
   ],
   "sha256": null,
@@ -2515,6 +2533,7 @@
   "kind": "theorem",
   "line": 444,
   "labels": [
+   "thm:parseval-compact-abelian-group",
    "thm:parseval-fourier-series"
   ],
   "sha256": null,
@@ -2801,6 +2820,7 @@
   "kind": "theorem",
   "line": 276,
   "labels": [
+   "lem:orthogonality-of-characters-compact",
    "prop:best-approximation-partial-sums"
   ],
   "sha256": null,
@@ -2827,7 +2847,8 @@
   "kind": "theorem",
   "line": 265,
   "labels": [
-   "thm:density-trigonometric-polynomials"
+   "thm:density-trigonometric-polynomials",
+   "thm:trigonometric-polynomials-dense"
   ],
   "sha256": null,
   "group": 2,
@@ -2840,7 +2861,8 @@
   "kind": "theorem",
   "line": 249,
   "labels": [
-   "thm:density-trigonometric-polynomials"
+   "thm:density-trigonometric-polynomials",
+   "thm:trigonometric-polynomials-dense"
   ],
   "sha256": null,
   "group": 2,
@@ -96213,6 +96235,7 @@
   "kind": "def",
   "line": 217,
   "labels": [
+   "def:fixed-point-property",
    "def:periodic-point"
   ],
   "sha256": null,
@@ -110559,6 +110582,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "InformationTheory.integral_llr_add_sub_measure_univ_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/KullbackLeibler/Basic.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "thm:gibbs-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.klDiv_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/KullbackLeibler/Basic.lean",
+  "kind": "lemma",
+  "line": 374,
+  "labels": [
+   "thm:gibbs-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "InitialSeg",
   "source": "mathlib",
   "file": "Mathlib/Order/InitialSeg.lean",
@@ -111426,6 +111475,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "InnerProductSpace.volume_ball",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "lem:unit-ball-volume-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "InnerProductSpace.volume_ball_of_dim_even",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
@@ -111498,6 +111560,19 @@
   "line": 44,
   "labels": [
    "thm:quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Int.Matrix.exists_ne_zero_int_vec_norm_le",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/SiegelsLemma.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "lem:cube-projection-volume"
   ],
   "sha256": null,
   "group": 2,
@@ -115364,7 +115439,8 @@
   "kind": "theorem",
   "line": 672,
   "labels": [
-   "prop:compact-sets-in-groups"
+   "prop:compact-sets-in-groups",
+   "prop:measurability-of-sums-of-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -122347,6 +122423,7 @@
   "kind": "theorem",
   "line": 98,
   "labels": [
+   "prop:measurability-of-sums-of-sets",
    "prop:translations"
   ],
   "sha256": null,
@@ -122360,6 +122437,7 @@
   "kind": "theorem",
   "line": 124,
   "labels": [
+   "prop:measurability-of-sums-of-sets",
    "prop:translations"
   ],
   "sha256": null,
@@ -124473,6 +124551,19 @@
   "line": 114,
   "labels": [
    "prop:locally-compact-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSaddlePointOn",
+  "source": "mathlib",
+  "file": "Mathlib/Order/SaddlePoint.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "thm:minimax"
   ],
   "sha256": null,
   "group": 2,
@@ -173407,7 +173498,8 @@
   "kind": "def",
   "line": 48,
   "labels": [
-   "def:dissociated-set"
+   "def:dissociated-set",
+   "def:height-independent-set"
   ],
   "sha256": null,
   "group": 2,
@@ -206252,6 +206344,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.binEntropy",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.binEntropy_eq_log_two",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+  "kind": "lemma",
+  "line": 163,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.binEntropy_le_log_two",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.circleAverage",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
@@ -207065,6 +207196,7 @@
   "kind": "theorem",
   "line": 84,
   "labels": [
+   "lem:twisted-moments-uniform",
    "prop:one-minus-zeta"
   ],
   "sha256": null,
@@ -223459,6 +223591,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Sion.exists_isSaddlePointOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sion.lean",
+  "kind": "theorem",
+  "line": 545,
+  "labels": [
+   "thm:minimax"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sion.minimax'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sion.lean",
+  "kind": "theorem",
+  "line": 451,
+  "labels": [
+   "thm:minimax-one-compact-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SmoothBumpFunction",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Manifold/BumpFunction.lean",
@@ -227521,6 +227679,7 @@
   "kind": "theorem",
   "line": 461,
   "labels": [
+   "prop:subgroups-of-a-lattice",
    "thm:smith-normal-form"
   ],
   "sha256": null,
@@ -244963,6 +245122,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UnitAddTorus.hasSum_mFourier_series_of_summable",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:absolutely-convergent-fourier-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UnitAddTorus.hasSum_prod_mFourierCoeff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "thm:parseval-compact-abelian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UnitAddTorus.hasSum_sq_mFourierCoeff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:parseval-compact-abelian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UnitAddTorus.mFourierBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+  "kind": "def",
+  "line": 274,
+  "labels": [
+   "thm:parseval-compact-abelian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UnitAddTorus.mFourierBasis_repr",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "thm:parseval-compact-abelian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UnitAddTorus.mFourierCoeff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+  "kind": "def",
+  "line": 255,
+  "labels": [
+   "def:fourier-stieltjes-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UnitAddTorus.mFourierCoeff_eq_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "ex:characters-of-tori"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UnitAddTorus.orthonormal_mFourier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "lem:orthogonality-of-characters-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UnitAddTorus.span_mFourierLp_closure_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:trigonometric-polynomials-dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UnitAddTorus.span_mFourier_closure_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "thm:trigonometric-polynomials-dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Unitary.argSelfAdjoint",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
@@ -253119,7 +253408,21 @@
   "kind": "def",
   "line": 72,
   "labels": [
-   "def:canonical-embedding"
+   "def:canonical-embedding",
+   "def:determinant-of-a-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZLattice.covolume_div_covolume_eq_relIndex'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/ZLattice/Covolume.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:determinant-of-a-subgroup"
   ],
   "sha256": null,
   "group": 2,
@@ -253145,7 +253448,8 @@
   "kind": "theorem",
   "line": 524,
   "labels": [
-   "lem:lattice-criteria"
+   "lem:lattice-criteria",
+   "prop:subgroups-of-a-lattice"
   ],
   "sha256": null,
   "group": 2,
@@ -267339,6 +267643,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "instModuleFinite_of_discrete_submodule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+  "kind": "instance",
+  "line": 490,
+  "labels": [
+   "prop:subgroups-of-a-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "instModuleFree_of_discrete_submodule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+  "kind": "instance",
+  "line": 517,
+  "labels": [
+   "prop:subgroups-of-a-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "instNormalCommutatorClosure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
@@ -272104,6 +272434,19 @@
   "line": 762,
   "labels": [
    "prop:quotient-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isSaddlePointOn_value",
+  "source": "mathlib",
+  "file": "Mathlib/Order/SaddlePoint.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "thm:minimax"
   ],
   "sha256": null,
   "group": 2,
@@ -286190,6 +286533,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AddChar.dense_span_range_addCharContinuousMap",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/CompactAbelian.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:trigonometric-polynomials-dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddChar.eq_zero_of_forall_integral_addChar_smul_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/CompactAbelian.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "cor:uniqueness-fourier-stieltjes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddChar.exists_continuousLinearMap_forall_apply_eq_circleExp",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/AddChar.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "def:characters-of-a-lattice-radius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddChar.hasSum_addChar_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/CompactAbelian.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "prop:absolutely-convergent-fourier-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddChar.hasSum_addChar_smul_continuousMap",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/CompactAbelian.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:absolutely-convergent-fourier-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddCircle.coe_singularCohomologyPiExteriorPowerEquiv_symm_singularCup",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/AddCircle/Pi.lean",
@@ -295817,6 +296225,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Convex.concaveOn_volume_real_hyperplaneSection_rpow",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Section.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "cor:sections-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Convex.concaveOn_volume_real_preimage_prodMk_rpow",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Section.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "cor:sections-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Convex.exists_lipschitzWith_one_forall_inner_le_zero",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Projection/Minimal.lean",
@@ -295864,6 +296298,19 @@
   "labels": [
    "cor:wot-sot-convex",
    "prop:wot-sot-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Convex.volume_real_smul_add_smul_rpow_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Homothety.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "ex:brunn-minkowski"
   ],
   "sha256": null,
   "group": 2,
@@ -298656,6 +299103,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Finset.exists_two_colouring_of_card_nbhd_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Hypergraph/TwoColouring.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "cor:hypergraph-colouring-bounded-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "FirstOrder.Language.BoundedFormula.IsDeltaZero",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
@@ -300547,6 +301007,19 @@
   "line": 173,
   "labels": [
    "cor:dimension-invariance-smooth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.forall_exists_isFixedPt_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Homeomorph/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "prop:fixed-point-property"
   ],
   "sha256": null,
   "group": 2,
@@ -310638,6 +311111,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.covolume_intLattice_ker_mulVecLin",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Height/Arakelov/IntMatrix.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "cor:determinant-kernel-functional",
+   "prop:determinants-of-relation-lattices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.det_eq_one_iff_of_mul_self_eq_one_fin_two",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Determinant/Involution.lean",
@@ -312860,6 +313347,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matroid.Indep.encard_le_eRk_add_eRk_compl",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Matroid/Intersection.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "thm:matroid-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matroid.delete_eRk_eq",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/Matroid/Minor/Rank.lean",
@@ -312880,6 +313380,19 @@
   "line": 78,
   "labels": [
    "rem:matroid-rank-minors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matroid.exists_indep_encard_eq_eRk_add_eRk_compl",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Matroid/Intersection.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:matroid-partition"
   ],
   "sha256": null,
   "group": 2,
@@ -313003,6 +313516,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.AnalyticSet.image2",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Constructions/Polish/Analytic.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:measurability-of-sums-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.AnalyticSet.nullMeasurableSet",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/MeasurableSpace/Analytic.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:measurability-of-sums-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Conservative.exists_mem_frequently_iterate_mem_of_isOpen",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Conservative.lean",
@@ -313101,6 +313640,32 @@
   "line": 121,
   "labels": [
    "def:usual-hypotheses"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.ext_of_forall_pontryaginMeasureTransform_eq_of_innerRegular",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/Pontryagin/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "cor:uniqueness-fourier-stieltjes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.pontryaginMeasureTransform",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/Pontryagin/Measure.lean",
+  "kind": "def",
+  "line": 30,
+  "labels": [
+   "def:fourier-stieltjes-transform"
   ],
   "sha256": null,
   "group": 2,
@@ -314039,6 +314604,19 @@
   "line": 436,
   "labels": [
    "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.NullMeasurableSet.finrank_pow_mul_volume_ball_mul_volume_pow_le_perimeter_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoundedVariation/Isoperimetric/Basic.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "cor:volumes-of-neighbourhoods"
   ],
   "sha256": null,
   "group": 2,
@@ -319010,6 +319588,7 @@
   "line": 53,
   "labels": [
    "def:compound-poisson-process",
+   "def:signed-poisson-sum",
    "thm:increments-of-compound-poisson-processes"
   ],
   "sha256": null,
@@ -324972,6 +325551,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Submodule.covolume_intLattice",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Height/Arakelov/Subspace/Covolume.lean",
+  "kind": "theorem",
+  "line": 599,
+  "labels": [
+   "prop:determinants-of-sums-and-intersections",
+   "prop:finitely-many-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Submodule.dense_iff_orthogonalBilin_topDualPairing_flip_eq_bot",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Annihilator.lean",
@@ -325058,6 +325651,19 @@
   "line": 212,
   "labels": [
    "thm:gordan-stiemke-tucker"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.finite_subspaceHeight_le",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Height/Arakelov/Subspace/Basic.lean",
+  "kind": "theorem",
+  "line": 446,
+  "labels": [
+   "prop:finitely-many-subgroups"
   ],
   "sha256": null,
   "group": 2,
@@ -325472,6 +326078,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Submodule.subspaceHeight_inf_mul_sup_le",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Height/Arakelov/Subspace/Submodularity.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:determinants-of-sums-and-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Submodule.subtractiveClosure_eq_self_iff",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Module/Submodule/Subtractive.lean",
@@ -325518,6 +326137,19 @@
   "line": 72,
   "labels": [
    "prop:reflexive-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.two_pow_finrank_le_volume_setOf_forall_abs_le_one",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/CubeSlice.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "lem:cube-projection-volume"
   ],
   "sha256": null,
   "group": 2,
@@ -341636,6 +342268,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsInterlacingFamily",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/Interlacing/Family.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "thm:marcus-spielman-srivastava-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsJordanCurve.setIntegral_filledHull_sdiff_trace_fderiv_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/PlaneSeparation/Perimeter.lean",
@@ -351666,6 +352311,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.bind_poissonMeasure_multinomialMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/Multinomial/Poisson.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:signed-poisson-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.charFun_compoundPoissonMeasure",
   "source": "tauceti",
   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean",
@@ -351699,7 +352357,8 @@
   "kind": "def",
   "line": 65,
   "labels": [
-   "def:compound-poisson-process"
+   "def:compound-poisson-process",
+   "def:signed-poisson-sum"
   ],
   "sha256": null,
   "group": 2,
@@ -351778,6 +352437,19 @@
   "line": 125,
   "labels": [
    "thm:waiting-times-of-poisson-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.covMatrix_compoundPoissonMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:signed-poisson-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -351915,6 +352587,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.integral_comp_add_right_stdGaussian",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/Gaussian/Density.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "lem:translation-of-a-gaussian-vector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.integral_id_compoundPoissonMeasure",
   "source": "tauceti",
   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean",
@@ -352045,6 +352730,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.isDependencyDigraph_dependencyNbhd_pi",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/LovaszLocalLemma/VariableModel.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "cor:hypergraph-colouring-bounded-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.isFilteredPoissonProcess_renewalCountNat_of_expMeasure",
   "source": "tauceti",
   "file": "TauCeti/Probability/Renewal/Exponential/Process.lean",
@@ -352163,12 +352861,26 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.map_add_right_stdGaussian_eq_withDensity",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/Gaussian/Density.lean",
+  "kind": "theorem",
+  "line": 388,
+  "labels": [
+   "lem:translation-of-a-gaussian-vector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.map_compoundPoissonMeasure",
   "source": "tauceti",
   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean",
   "kind": "theorem",
   "line": 207,
   "labels": [
+   "prop:signed-poisson-sums",
    "prop:sums-of-compound-poisson-processes"
   ],
   "sha256": null,
@@ -352228,13 +352940,27 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.measure_iInter_compl_pos_of_isDependencyDigraph",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/LovaszLocalLemma/DependencyDigraph.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "cor:hypergraph-colouring-bounded-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.mgf_compoundPoissonMeasure",
   "source": "tauceti",
   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Transforms.lean",
   "kind": "theorem",
   "line": 99,
   "labels": [
-   "prop:martingales-of-compound-poisson-processes"
+   "prop:martingales-of-compound-poisson-processes",
+   "prop:signed-poisson-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -352339,6 +353065,19 @@
   "line": 369,
   "labels": [
    "thm:limit-theorems-for-poisson-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.withDensity_natCast_poissonMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/Poisson/SizeBias.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "lem:poisson-insertion-identity"
   ],
   "sha256": null,
   "group": 2,
@@ -353640,6 +354379,32 @@
   "line": 194,
   "labels": [
    "ex:hurwitz-quaternion-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Real.volume_add_volume_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Real.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:brunn-minkowski"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Real.volume_add_volume_le_of_isCompact",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Real.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:brunn-minkowski"
   ],
   "sha256": null,
   "group": 2,
@@ -357552,6 +358317,19 @@
   "line": 159,
   "labels": [
    "thm:heat-equation-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UnitAddTorus.mFourierCoeff_tsum_smul_mFourier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/Torus/FourierCoeff.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:absolutely-convergent-fourier-series"
   ],
   "sha256": null,
   "group": 2,
@@ -365009,6 +365787,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.brouwerFixedPoint_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:brouwer-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.brouwerFixedPoint_compactConvex",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:brouwer-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.brouwerFixedPoint_compactConvex_continuousOn",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:brouwer-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.brouwerFixedPoint_compactConvex_finiteSpan",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:brouwer-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.brouwerFixedPoint_topCatDisk",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:brouwer-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.capChain_unit",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/Cap/Unit.lean",
@@ -365937,6 +366780,110 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.conditionalLabelEntropy_eq_conditionalPartitionEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/ConditionalLabelEntropy/Countable.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalLabelEntropy_pair_eq_add",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/ConditionalLabelEntropy/ChainRule.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_eq_of_indepFun",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Conditional.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_eq_tsum_cond",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Conditional.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "def:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_le",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_pair_le",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Conditional.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_pair_left_le_add",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Conditional.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.conjTranspose_dftMatrix_mul_dftMatrix",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
@@ -366413,6 +367360,136 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.countablePartitionEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "def:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_comp_le",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_comp_of_injective",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_le_ofReal_log_card_of_ae",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Finite.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_pair_eq_add",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_pair_eq_add_iff_indepFun",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Independence.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_pair_le_add",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_pair_of_indepFun",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_uniformOn_univ_id",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Finite.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:shannon-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.countable_infEquivAt_nat_iff_iso",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/BackAndForth/Karp.lean",
@@ -366667,6 +367744,19 @@
   "line": 68,
   "labels": [
    "ex:degree-spheres-tori"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.denseRange_mul_sub_intCast_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/Kronecker.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:kronecker-approximation-tuples"
   ],
   "sha256": null,
   "group": 2,
@@ -366956,6 +368046,19 @@
   "line": 189,
   "labels": [
    "thm:cauchy-inequalities-polydisc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.differentialEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/DifferentialEntropy/Basic.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:differential-entropy"
   ],
   "sha256": null,
   "group": 2,
@@ -369067,6 +370170,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_isRoot_le_of_isInterlacingFamily",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/Interlacing/Family.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:marcus-spielman-srivastava-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_isSecant_supportDim_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/KrullDimension/Secant.lean",
@@ -369269,6 +370385,20 @@
   "line": 253,
   "labels": [
    "rem:bessel-potential-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_mem_closedBall_prod_eq_zero_of_inner_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/PoincareMiranda.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "cor:zeros-of-maps-on-balls",
+   "thm:poincare-miranda"
   ],
   "sha256": null,
   "group": 2,
@@ -369733,6 +370863,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_statistical_game_saddle_point",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Decision/FiniteGame.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "cor:minimax-matrix-games"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_strictMono_norm_sum_range_le_mul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Bases/WeaklyNull.lean",
@@ -369847,6 +370990,19 @@
   "line": 123,
   "labels": [
    "lem:bundles-over-cubes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_two_coloring_of_card_nbhd_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Hypergraph/TwoColoring.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "cor:hypergraph-colouring-bounded-degree"
   ],
   "sha256": null,
   "group": 2,
@@ -370134,7 +371290,8 @@
   "kind": "def",
   "line": 55,
   "labels": [
-   "def:fejer-kernel"
+   "def:fejer-kernel",
+   "ex:fejer-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -370147,6 +371304,7 @@
   "kind": "theorem",
   "line": 87,
   "labels": [
+   "ex:fejer-kernel",
    "prop:fejer-kernel"
   ],
   "sha256": null,
@@ -370173,6 +371331,7 @@
   "kind": "theorem",
   "line": 64,
   "labels": [
+   "ex:fejer-kernel",
    "prop:fejer-kernel"
   ],
   "sha256": null,
@@ -370457,6 +371616,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.finrank_mul_rpow_pow_mul_le_volume_real_sub",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "cor:volumes-of-neighbourhoods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.finrank_tangentSpace",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/IsManifold/Basic.lean",
@@ -370568,6 +371740,19 @@
   "line": 135,
   "labels": [
    "ex:vector-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.forall_apply_nonpos_iff_exists_sum_smul_add_sum_smul_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Convex/Cone/FiniteDuality.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:farkas-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -370697,7 +371882,8 @@
   "kind": "theorem",
   "line": 332,
   "labels": [
-   "def:fejer-kernel"
+   "def:fejer-kernel",
+   "ex:fejer-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -372294,6 +373480,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasSum_norm_sq_peterWeylCoeff",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Compact/PeterWeyl.lean",
+  "kind": "theorem",
+  "line": 633,
+  "labels": [
+   "thm:parseval-compact-abelian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasSum_of_forall_hasSum_strongDual_indicator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/OrliczPettis.lean",
@@ -373505,6 +374704,7 @@
   "kind": "theorem",
   "line": 363,
   "labels": [
+   "ex:fejer-kernel",
    "prop:fejer-kernel"
   ],
   "sha256": null,
@@ -376584,6 +377784,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.knaster_kuratowski_mazurkiewicz",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/KnasterKuratowskiMazurkiewicz.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:knaster-kuratowski-mazurkiewicz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.kneserStar",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
@@ -376682,6 +377895,32 @@
   "line": 331,
   "labels": [
    "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kronecker_approximation",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/Kronecker.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:kronecker-approximation-tuples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kronecker_approximation_nat",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/Kronecker.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:kronecker-approximation-tuples"
   ],
   "sha256": null,
   "group": 2,
@@ -376956,6 +378195,20 @@
   "line": 196,
   "labels": [
    "thm:weyl-group-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.leraySchauderFixedPoint_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SchauderFixedPoint.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "cor:fixed-point-boundary-condition",
+   "cor:zeros-of-maps-on-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -378318,6 +379571,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mul_volume_rpow_add_mul_volume_rpow_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "cor:brunn-minkowski-multiplicative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mycielski",
   "source": "tauceti",
   "file": "TauCeti/Topology/Baire/Mycielski.lean",
@@ -378493,6 +379759,7 @@
   "kind": "theorem",
   "line": 104,
   "labels": [
+   "ex:fejer-kernel",
    "prop:fejer-kernel"
   ],
   "sha256": null,
@@ -378611,6 +379878,19 @@
   "line": 65,
   "labels": [
    "def:newtonian-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.noRetraction_diskBoundary",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:no-retraction-ball"
   ],
   "sha256": null,
   "group": 2,
@@ -380146,6 +381426,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.perimeter_closure_le_liminf_measure_thickening_sdiff_div",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoundedVariation/MinkowskiContent.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "cor:volumes-of-neighbourhoods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.permCoxeterSystem",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Perm/Coxeter.lean",
@@ -380234,6 +381527,19 @@
   "line": 243,
   "labels": [
    "prop:perron-solution-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.peterWeylBasis",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Compact/PeterWeyl.lean",
+  "kind": "def",
+  "line": 535,
+  "labels": [
+   "thm:parseval-compact-abelian-group"
   ],
   "sha256": null,
   "group": 2,
@@ -382997,7 +384303,8 @@
   "kind": "theorem",
   "line": 167,
   "labels": [
-   "def:fejer-kernel"
+   "def:fejer-kernel",
+   "ex:fejer-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -383377,6 +384684,7 @@
   "kind": "theorem",
   "line": 63,
   "labels": [
+   "cor:riemann-lebesgue-compact-abelian",
    "thm:riemann-lebesgue-lemma"
   ],
   "sha256": null,
@@ -384323,6 +385631,32 @@
   "line": 158,
   "labels": [
    "cor:coarea-formula-for-distance-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.volume_rpow_add_volume_rpow_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:brunn-minkowski"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.volume_rpow_mul_volume_rpow_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "cor:brunn-minkowski-multiplicative"
   ],
   "sha256": null,
   "group": 2,
@@ -390612,6 +391946,136 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ZLattice.IsUnimodular.covolume_comap_orthogonal",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/OrthogonalIntersection.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:determinant-primitive-subgroup-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.covolume_comap_continuousLinearEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/Covolume.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:determinant-of-a-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.covolume_comap_dual_orthogonal",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/OrthogonalIntersection.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:determinant-primitive-subgroup-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.covolume_comap_dual_span",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/Covolume.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "prop:determinant-primitive-subgroup-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.covolume_dual",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/Covolume.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "prop:determinant-primitive-subgroup-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.covolume_map_orthogonalProjectionOnto",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/Projection.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "lem:determinant-kernel-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.covolume_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/Scaling.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:determinant-of-a-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.covolume_sq_eq_det_gram",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/Covolume.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "prop:determinant-of-a-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.discreteTopology_map_orthogonalProjectionOnto",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/Projection.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "lem:determinant-kernel-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.dual_map_orthogonalProjectionOnto",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/Dual.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "prop:determinant-primitive-subgroup-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ZLattice.dual_smul",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Module/ZLattice/Scaling.lean",
@@ -390619,6 +392083,123 @@
   "line": 256,
   "labels": [
    "prop:dual-submodule-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.exists_basis_sum_inl_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/AdaptedBasis.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:primitive-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.exists_linearIndependent_gauge_eq_successiveMin",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/SuccessiveMinima.lean",
+  "kind": "theorem",
+  "line": 402,
+  "labels": [
+   "thm:minkowski-second-theorem-euclidean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.isZLattice_comap_dual_orthogonal",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/OrthogonalIntersection.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:determinant-primitive-subgroup-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.isZLattice_map_orthogonalProjectionOnto",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/Projection.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "lem:determinant-kernel-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.mem_span_image_Iio_of_gauge_lt_successiveMin",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/SuccessiveMinima.lean",
+  "kind": "theorem",
+  "line": 538,
+  "labels": [
+   "thm:minkowski-second-theorem-euclidean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.ncard_closedBall_inter_isBigO",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/Covolume.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "lem:lattice-points-in-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.prod_successiveMin_mul_measureReal_le_two_pow_mul_covolume",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/GeometryOfNumbers/MinkowskiSecond.lean",
+  "kind": "theorem",
+  "line": 659,
+  "labels": [
+   "thm:minkowski-second-theorem-euclidean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.successiveMin",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/SuccessiveMinima.lean",
+  "kind": "def",
+  "line": 112,
+  "labels": [
+   "def:successive-minima-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZLattice.successiveMin_isLeast",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/ZLattice/SuccessiveMinima.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "def:successive-minima-lattice"
   ],
   "sha256": null,
   "group": 2,

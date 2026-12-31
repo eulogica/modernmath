@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21746 | 8098 | 0 | 29844 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21771 | 8192 | 0 | 29963 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -199,18 +199,19 @@ group.
 | `AddCircle.ergodic_add_right` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/AddCircleAdd.lean`, line 35 | `ex:ergodic-maps` | Mathlib |  |
 | `AddCircle.exists_norm_eq_of_isOfFinAddOrder` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 199 | `prop:circle-torsion` | Mathlib |  |
 | `AddCircle.fourier` | Mathlib | def | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 124 | `def:fourier-series` | Mathlib |  |
-| `AddCircle.fourierBasis` | Mathlib | def | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 415 | `thm:parseval-fourier-series` | Mathlib |  |
-| `AddCircle.fourierBasis_repr` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 427 | `thm:parseval-fourier-series` | Mathlib |  |
-| `AddCircle.fourierCoeff` | Mathlib | def | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 302 | `def:fourier-series` | Mathlib |  |
+| `AddCircle.fourierBasis` | Mathlib | def | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 415 | `thm:parseval-compact-abelian-group`, `thm:parseval-fourier-series` | Mathlib |  |
+| `AddCircle.fourierBasis_repr` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 427 | `thm:parseval-compact-abelian-group`, `thm:parseval-fourier-series` | Mathlib |  |
+| `AddCircle.fourierCoeff` | Mathlib | def | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 302 | `def:fourier-series`, `def:fourier-stieltjes-transform` | Mathlib |  |
 | `AddCircle.fourierCoeffOn` | Mathlib | def | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 357 | `def:fourier-series` | Mathlib |  |
 | `AddCircle.fourierCoeff_add` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 324 | `prop:rules-for-fourier-coefficients` | Mathlib |  |
 | `AddCircle.fourierCoeff_const_smul` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 342 | `prop:rules-for-fourier-coefficients` | Mathlib |  |
+| `AddCircle.fourierCoeff_eq_intervalIntegral` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 307 | `ex:characters-of-tori` | Mathlib |  |
 | `AddCircle.fourierCoeff_fourier` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 518 | `prop:rules-for-fourier-coefficients` | Mathlib |  |
 | `AddCircle.fourierCoeff_tsum_fourier_smul` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 658 | `thm:uniqueness-fourier-coefficients` | Mathlib |  |
-| `AddCircle.hasSum_fourier_series_L2` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 437 | `thm:parseval-fourier-series` | Mathlib |  |
+| `AddCircle.hasSum_fourier_series_L2` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 437 | `thm:parseval-compact-abelian-group`, `thm:parseval-fourier-series` | Mathlib |  |
 | `AddCircle.hasSum_fourier_series_apply_of_summable` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 508 | `thm:uniqueness-fourier-coefficients` | Mathlib |  |
-| `AddCircle.hasSum_fourier_series_of_summable` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 498 | `thm:uniqueness-fourier-coefficients` | Mathlib |  |
-| `AddCircle.hasSum_sq_fourierCoeff` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 444 | `thm:parseval-fourier-series` | Mathlib |  |
+| `AddCircle.hasSum_fourier_series_of_summable` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 498 | `prop:absolutely-convergent-fourier-series`, `thm:uniqueness-fourier-coefficients` | Mathlib |  |
+| `AddCircle.hasSum_sq_fourierCoeff` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 444 | `thm:parseval-compact-abelian-group`, `thm:parseval-fourier-series` | Mathlib |  |
 | `AddCircle.homeoIccQuot` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 786 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.homeomorphAddCircle` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 537 | `thm:circle-isomorphism` | Mathlib |  |
 | `AddCircle.homeomorphCircle` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 435 | `thm:circle-isomorphism` | Mathlib |  |
@@ -232,10 +233,10 @@ group.
 | `AddCircle.norm_le_half_period` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 96 | `prop:circle-metric` | Mathlib |  |
 | `AddCircle.nsmul_eq_zero_iff` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 636 | `prop:circle-torsion` | Mathlib |  |
 | `AddCircle.openPartialHomeomorphCoe` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 445 | `thm:circle-topology` | Mathlib |  |
-| `AddCircle.orthonormal_fourier` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 276 | `prop:best-approximation-partial-sums` | Mathlib |  |
+| `AddCircle.orthonormal_fourier` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 276 | `lem:orthogonality-of-characters-compact`, `prop:best-approximation-partial-sums` | Mathlib |  |
 | `AddCircle.pathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Instances/AddCircle/Real.lean`, line 32 | `thm:circle-topology` | Mathlib |  |
-| `AddCircle.span_fourierLp_closure_eq_top` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 265 | `thm:density-trigonometric-polynomials` | Mathlib |  |
-| `AddCircle.span_fourier_closure_eq_top` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 249 | `thm:density-trigonometric-polynomials` | Mathlib |  |
+| `AddCircle.span_fourierLp_closure_eq_top` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 265 | `thm:density-trigonometric-polynomials`, `thm:trigonometric-polynomials-dense` | Mathlib |  |
+| `AddCircle.span_fourier_closure_eq_top` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 249 | `thm:density-trigonometric-polynomials`, `thm:trigonometric-polynomials-dense` | Mathlib |  |
 | `AddCircle.toCircle_add` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 386 | `thm:circle-isomorphism` | Mathlib |  |
 | `AddCircle.volume_of_add_preimage_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/AddCircle.lean`, line 97 | `ex:rotations-of-finite-order` | Mathlib |  |
 | `AddCircle.windingNumber` | Mathlib | def | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 59 | `def:winding-number` | Mathlib |  |
@@ -7377,7 +7378,7 @@ group.
 | `Function.Injective.moduleIsTorsionFree` | Mathlib | lemma | `Mathlib/Algebra/Module/Torsion/Free.lean`, line 57 | `prop:properties-of-torsion-submodules` | Mathlib |  |
 | `Function.Injective.sameRay_map_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 181 | `prop:vectors-on-the-same-ray` | Mathlib |  |
 | `Function.Injective.wellFounded_map_iff` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 87 | `prop:well-founded-constructions` | Mathlib |  |
-| `Function.IsFixedPt` | Mathlib | def | `Mathlib/Logic/Function/Defs.lean`, line 217 | `def:periodic-point` | Mathlib |  |
+| `Function.IsFixedPt` | Mathlib | def | `Mathlib/Logic/Function/Defs.lean`, line 217 | `def:fixed-point-property`, `def:periodic-point` | Mathlib |  |
 | `Function.IsFixedPt.iterate` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Basic.lean`, line 47 | `prop:fixed-points` | Mathlib |  |
 | `Function.IsFixedPt.left_of_comp` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Basic.lean`, line 51 | `prop:fixed-points` | Mathlib |  |
 | `Function.IsPeriodicPt` | Mathlib | def | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 62 | `def:periodic-point` | Mathlib |  |
@@ -8475,6 +8476,8 @@ group.
 | `InformationTheory.IsUniquelyDecodable` | Mathlib | def | `Mathlib/InformationTheory/Coding/UniquelyDecodable.lean`, line 39 | `def:uniquely-decodable` | Mathlib |  |
 | `InformationTheory.IsUniquelyDecodable.epsilon_notMem` | Mathlib | lemma | `Mathlib/InformationTheory/Coding/UniquelyDecodable.lean`, line 52 | `lem:uniquely-decodable-no-empty` | Mathlib |  |
 | `InformationTheory.IsUniquelyDecodable.finsetSum_one_div_card_pow_length_le_one` | Mathlib | theorem | `Mathlib/InformationTheory/Coding/KraftMcMillan.lean`, line 146 | `thm:kraft-mcmillan` | Mathlib |  |
+| `InformationTheory.integral_llr_add_sub_measure_univ_nonneg` | Mathlib | lemma | `Mathlib/InformationTheory/KullbackLeibler/Basic.lean`, line 149 | `thm:gibbs-inequality` | Mathlib |  |
+| `InformationTheory.klDiv_eq_zero_iff` | Mathlib | lemma | `Mathlib/InformationTheory/KullbackLeibler/Basic.lean`, line 374 | `thm:gibbs-inequality` | Mathlib |  |
 | `InitialSeg` | Mathlib | structure | `Mathlib/Order/InitialSeg.lean`, line 56 | `def:well-order` | Mathlib |  |
 | `InitialSeg.eq` | Mathlib | theorem | `Mathlib/Order/InitialSeg.lean`, line 167 | `cor:embedded-well-orders`, `prop:well-order-rigidity`, `thm:comparison-well-orders`, `thm:order-type` | Mathlib |  |
 | `InitialSeg.eq_or_principal` | Mathlib | theorem | `Mathlib/Order/InitialSeg.lean`, line 191 | `prop:well-order-rigidity` | Mathlib |  |
@@ -8541,12 +8544,14 @@ group.
 | `InnerProductSpace.toUniformConvexSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Convex.lean`, line 35 | `ex:uniformly-convex-spaces` | Mathlib |  |
 | `InnerProductSpace.trace_rankOne` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Trace.lean`, line 51 | `cor:spectral-invariants` | Mathlib |  |
 | `InnerProductSpace.unique_continuousLinearMapOfBilin` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Dual.lean`, line 208 | `prop:bounded-sesquilinear-forms` | Mathlib |  |
+| `InnerProductSpace.volume_ball` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean`, line 344 | `lem:unit-ball-volume-bound` | Mathlib |  |
 | `InnerProductSpace.volume_ball_of_dim_even` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean`, line 360 | `cor:volumes-of-balls` | Mathlib |  |
 | `InnerProductSpace.volume_ball_of_dim_odd` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean`, line 372 | `cor:volumes-of-balls` | Mathlib |  |
 | `InnerProductSpaceable.to_uniformConvexSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/OfNorm.lean`, line 235 | `ex:uniformly-convex-spaces` | Mathlib |  |
 | `Inseparable` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 224 | `def:specialisation` | Mathlib |  |
 | `Inseparable.map` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 551 | `prop:specialisation-maps` | Mathlib |  |
 | `Int.IsFundamentalDiscr` | Mathlib | def | `Mathlib/NumberTheory/FundamentalDiscriminant.lean`, line 44 | `thm:quadratic-fields` | Mathlib |  |
+| `Int.Matrix.exists_ne_zero_int_vec_norm_le` | Mathlib | theorem | `Mathlib/NumberTheory/SiegelsLemma.lean`, line 156 | `lem:cube-projection-volume` | Mathlib |  |
 | `Int.ModEq` | Mathlib | def | `Mathlib/Data/Int/ModEq.lean`, line 29 | `def:integers-modulo-n` | Mathlib |  |
 | `Int.ModEq.cancel_left_div_gcd` | Mathlib | theorem | `Mathlib/Data/Int/ModEq.lean`, line 214 | `prop:units-modulo-n` | Mathlib |  |
 | `Int.ModEq.pow_card_sub_one_eq_one` | Mathlib | theorem | `Mathlib/FieldTheory/Finite/Basic.lean`, line 609 | `thm:euler-theorem` | Mathlib |  |
@@ -8842,7 +8847,7 @@ group.
 | `IsCompact.locallyCompactSpace_of_mem_nhds_of_group` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 480 | `prop:one-compact-neighbourhood` | Mathlib |  |
 | `IsCompact.mem_closure_iff_exists_inseparable` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1007 | `prop:compact-sets-r1` | Mathlib |  |
 | `IsCompact.mem_uniformity_of_prod` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 120 | `prop:uniform-continuity-compact`, `prop:uniform-convergence-of-time-maps` | Mathlib |  |
-| `IsCompact.mul` | Mathlib | theorem | `Mathlib/Topology/Algebra/Monoid.lean`, line 672 | `prop:compact-sets-in-groups` | Mathlib |  |
+| `IsCompact.mul` | Mathlib | theorem | `Mathlib/Topology/Algebra/Monoid.lean`, line 672 | `prop:compact-sets-in-groups`, `prop:measurability-of-sums-of-sets` | Mathlib |  |
 | `IsCompact.nhdsKer_iff` | Mathlib | theorem | `Mathlib/Topology/Compactness/NhdsKer.lean`, line 27 | `prop:compact-sets` | Mathlib |  |
 | `IsCompact.nhdsSet_basis_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 125 | `prop:compact-thickenings` | Mathlib |  |
 | `IsCompact.nhdsSet_inter_eq` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 204 | `thm:compact-sets-hausdorff` | Mathlib |  |
@@ -9375,8 +9380,8 @@ group.
 | `IsOpen.locallyPathConnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 187 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `IsOpen.lowerSemicontinuous_indicator` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 125 | `prop:semicontinuous-indicator` | Mathlib |  |
 | `IsOpen.mono` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 229 | `prop:finer-topology` | Mathlib |  |
-| `IsOpen.mul_left` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 98 | `prop:translations` | Mathlib |  |
-| `IsOpen.mul_right` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 124 | `prop:translations` | Mathlib |  |
+| `IsOpen.mul_left` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 98 | `prop:measurability-of-sums-of-sets`, `prop:translations` | Mathlib |  |
+| `IsOpen.mul_right` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 124 | `prop:measurability-of-sums-of-sets`, `prop:translations` | Mathlib |  |
 | `IsOpen.nhdsKer_eq` | Mathlib | lemma | `Mathlib/Topology/NhdsKer.lean`, line 49 | `prop:neighbourhood-kernel` | Mathlib |  |
 | `IsOpen.perfect_closure` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 142 | `prop:perfect-space` | Mathlib |  |
 | `IsOpen.polishSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 321 | `thm:gdelta-polish` | Mathlib |  |
@@ -9538,6 +9543,7 @@ group.
 | `IsRightContinuous.stronglyMeasurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 742 | `prop:measurability-of-almost-continuous-functions` | Mathlib |  |
 | `IsRightUniformGroup` | Mathlib | class | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 81 | `def:group-uniformities` | Mathlib |  |
 | `IsRightUniformGroup.completeSpace_of_weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 114 | `prop:locally-compact-complete` | Mathlib |  |
+| `IsSaddlePointOn` | Mathlib | def | `Mathlib/Order/SaddlePoint.lean`, line 47 | `thm:minimax` | Mathlib |  |
 | `IsSelfAdjoint` | Mathlib | def | `Mathlib/Algebra/Star/SelfAdjoint.lean`, line 54 | `def:cstar-algebra`, `def:self-adjoint-operator`, `def:unbounded-self-adjoint` | Mathlib |  |
 | `IsSelfAdjoint.adjoint_conj` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 378 | `prop:self-adjoint-symmetric` | Mathlib |  |
 | `IsSelfAdjoint.commute_cfc` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean`, line 86 | `prop:functional-calculus-commutation` | Mathlib |  |
@@ -13275,7 +13281,7 @@ group.
 | `MulChar.star_eq_inv` | Mathlib | lemma | `Mathlib/NumberTheory/MulChar/Lemmas.lean`, line 73 | `prop:dirichlet-characters`, `prop:gauss-sum-rules` | Mathlib |  |
 | `MulChar.sum_eq_zero_of_ne_one` | Mathlib | theorem | `Mathlib/NumberTheory/MulChar/Basic.lean`, line 621 | `thm:dirichlet-character-orthogonality` | Mathlib |  |
 | `MulChar.sum_one_eq_card_units` | Mathlib | theorem | `Mathlib/NumberTheory/MulChar/Basic.lean`, line 628 | `thm:dirichlet-character-orthogonality` | Mathlib |  |
-| `MulDissociated` | Mathlib | def | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 48 | `def:dissociated-set` | Mathlib |  |
+| `MulDissociated` | Mathlib | def | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 48 | `def:dissociated-set`, `def:height-independent-set` | Mathlib |  |
 | `MulDissociated.subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 55 | `prop:dissociated-set` | Mathlib |  |
 | `MulEquiv.mulDissociated_preimage` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 83 | `prop:dissociated-set` | Mathlib |  |
 | `MulEquivClass.isMulFreimanIso` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 315 | `prop:freiman-homomorphism` | Mathlib |  |
@@ -15783,6 +15789,9 @@ group.
 | `Real.arith_mean_le_rpow_mean` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalitiesPow.lean`, line 83 | `thm:power-means` | Mathlib |  |
 | `Real.ball_eq_Ioo` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1181 | `ex:metric-spaces` | Mathlib |  |
 | `Real.bijOn_cos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 632 | `lem:cosine-addition` | Mathlib |  |
+| `Real.binEntropy` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`, line 64 | `def:shannon-entropy` | Mathlib |  |
+| `Real.binEntropy_eq_log_two` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`, line 163 | `prop:shannon-entropy` | Mathlib |  |
+| `Real.binEntropy_le_log_two` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`, line 158 | `prop:shannon-entropy` | Mathlib |  |
 | `Real.circleAverage` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 55 | `def:circle-mean` | Mathlib |  |
 | `Real.circleAverage_add` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 350 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.circleAverage_const` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 245 | `prop:rules-for-circle-means` | Mathlib |  |
@@ -15845,7 +15854,7 @@ group.
 | `Real.log_mul` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 135 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.lyapunov_inequality_of_nonneg` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalities.lean`, line 1007 | `thm:power-means` | Mathlib |  |
 | `Real.map_linearMap_volume_pi_eq_smul_volume_pi` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 428 | `thm:linear-images-of-lebesgue-measure` | Mathlib |  |
-| `Real.mul_le_sin` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean`, line 84 | `prop:one-minus-zeta` | Mathlib |  |
+| `Real.mul_le_sin` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean`, line 84 | `lem:twisted-moments-uniform`, `prop:one-minus-zeta` | Mathlib |  |
 | `Real.mul_rpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 476 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.nonemptyOrderRingHom` | Mathlib | instance | `Mathlib/Algebra/Order/Archimedean/Real/Hom.lean`, line 32 | `thm:archimedean-ring` | Mathlib |  |
 | `Real.nonempty_algEquiv_or` | Mathlib | theorem | `Mathlib/Analysis/Complex/Polynomial/Basic.lean`, line 62 | `thm:frobenius` | Mathlib |  |
@@ -17103,6 +17112,8 @@ group.
 | `SimplexCategoryGenRel.toSimplexCategory` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/Basic.lean`, line 251 | `thm:simplex-category-presentation` | Mathlib |  |
 | `SimplyConnectedSpace` | Mathlib | class | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 41 | `def:n-connected-space`, `thm:simply-connected-characterisations` | Mathlib |  |
 | `SimplyConnectedSpace.ofContractible` | Mathlib | instance | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 82 | `prop:simply-connected-permanence` | Mathlib |  |
+| `Sion.exists_isSaddlePointOn` | Mathlib | theorem | `Mathlib/Topology/Sion.lean`, line 545 | `thm:minimax` | Mathlib |  |
+| `Sion.minimax'` | Mathlib | theorem | `Mathlib/Topology/Sion.lean`, line 451 | `thm:minimax-one-compact-set` | Mathlib |  |
 | `SmoothBumpFunction` | Mathlib | structure | `Mathlib/Geometry/Manifold/BumpFunction.lean`, line 69 | `prop:smooth-bump-functions` | Mathlib |  |
 | `SmoothBumpFunction.contMDiff` | Mathlib | theorem | `Mathlib/Geometry/Manifold/BumpFunction.lean`, line 295 | `prop:smooth-bump-functions` | Mathlib |  |
 | `SmoothBumpFunction.contMDiff_smul` | Mathlib | theorem | `Mathlib/Geometry/Manifold/BumpFunction.lean`, line 310 | `prop:smooth-bump-functions` | Mathlib |  |
@@ -17413,7 +17424,7 @@ group.
 | `Submodule.exists_isCompl` | Mathlib | theorem | `Mathlib/LinearAlgebra/Basis/VectorSpace.lean`, line 280 | `cor:linear-complements` | Mathlib |  |
 | `Submodule.exists_mem_and_smul_eq_self_of_fg_of_le_smul` | Mathlib | theorem | `Mathlib/RingTheory/Finiteness/Nakayama.lean`, line 85 | `thm:krull-intersection` | Mathlib |  |
 | `Submodule.exists_norm_eq_iInf_of_complete_subspace` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 237 | `thm:closed-convex-projection` | Mathlib |  |
-| `Submodule.exists_smith_normal_form_of_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 461 | `thm:smith-normal-form` | Mathlib |  |
+| `Submodule.exists_smith_normal_form_of_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 461 | `prop:subgroups-of-a-lattice`, `thm:smith-normal-form` | Mathlib |  |
 | `Submodule.exists_smith_normal_form_of_rank_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 550 | `thm:smith-normal-form` | Mathlib |  |
 | `Submodule.exists_smul_notMem_of_rank_lt` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 201 | `prop:rank-zero-and-torsion` | Mathlib |  |
 | `Submodule.finiteQuotientOfFreeOfRankEq` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean`, line 95 | `thm:integral-bases` | Mathlib |  |
@@ -18745,6 +18756,16 @@ group.
 | `UniqueFactorizationMonoid.of_existsUnique_irreducible_factors` | Mathlib | theorem | `Mathlib/RingTheory/UniqueFactorizationDomain/Basic.lean`, line 416 | `def:unique-factorisation-domain`, `thm:ufd-prime-elements` | Mathlib |  |
 | `UniqueFactorizationMonoid.of_isLocalization` | Mathlib | theorem | `Mathlib/GroupTheory/MonoidLocalization/UniqueFactorization.lean`, line 79 | `thm:nagata-ufd` | Mathlib |  |
 | `UniqueFactorizationMonoid.toGCDMonoid` | Mathlib | def | `Mathlib/RingTheory/UniqueFactorizationDomain/GCDMonoid.lean`, line 34 | `prop:gcd-in-ufds` | Mathlib |  |
+| `UnitAddTorus.hasSum_mFourier_series_of_summable` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircleMulti.lean`, line 328 | `prop:absolutely-convergent-fourier-series` | Mathlib |  |
+| `UnitAddTorus.hasSum_prod_mFourierCoeff` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircleMulti.lean`, line 300 | `thm:parseval-compact-abelian-group` | Mathlib |  |
+| `UnitAddTorus.hasSum_sq_mFourierCoeff` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircleMulti.lean`, line 309 | `thm:parseval-compact-abelian-group` | Mathlib |  |
+| `UnitAddTorus.mFourierBasis` | Mathlib | def | `Mathlib/Analysis/Fourier/AddCircleMulti.lean`, line 274 | `thm:parseval-compact-abelian-group` | Mathlib |  |
+| `UnitAddTorus.mFourierBasis_repr` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircleMulti.lean`, line 284 | `thm:parseval-compact-abelian-group` | Mathlib |  |
+| `UnitAddTorus.mFourierCoeff` | Mathlib | def | `Mathlib/Analysis/Fourier/AddCircleMulti.lean`, line 255 | `def:fourier-stieltjes-transform` | Mathlib |  |
+| `UnitAddTorus.mFourierCoeff_eq_integral` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircleMulti.lean`, line 259 | `ex:characters-of-tori` | Mathlib |  |
+| `UnitAddTorus.orthonormal_mFourier` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircleMulti.lean`, line 233 | `lem:orthogonality-of-characters-compact` | Mathlib |  |
+| `UnitAddTorus.span_mFourierLp_closure_eq_top` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircleMulti.lean`, line 226 | `thm:trigonometric-polynomials-dense` | Mathlib |  |
+| `UnitAddTorus.span_mFourier_closure_eq_top` | Mathlib | theorem | `Mathlib/Analysis/Fourier/AddCircleMulti.lean`, line 141 | `thm:trigonometric-polynomials-dense` | Mathlib |  |
 | `Unitary.argSelfAdjoint` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 124 | `thm:unitary-logarithm` | Mathlib |  |
 | `Unitary.instLocallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 331 | `thm:unitary-paths` | Mathlib |  |
 | `Unitary.isPathConnected_ball` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 317 | `thm:unitary-paths` | Mathlib |  |
@@ -19366,9 +19387,10 @@ group.
 | `ZFSet.vonNeumann_of_isSuccPrelimit` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 127 | `thm:von-neumann-hierarchy` | Mathlib |  |
 | `ZFSet.vonNeumann_subset_vonNeumann_iff` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 98 | `thm:von-neumann-hierarchy` | Mathlib |  |
 | `ZFSet.vonNeumann_zero` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 116 | `thm:von-neumann-hierarchy` | Mathlib |  |
-| `ZLattice.covolume` | Mathlib | def | `Mathlib/Algebra/Module/ZLattice/Covolume.lean`, line 72 | `def:canonical-embedding` | Mathlib |  |
+| `ZLattice.covolume` | Mathlib | def | `Mathlib/Algebra/Module/ZLattice/Covolume.lean`, line 72 | `def:canonical-embedding`, `def:determinant-of-a-subgroup` | Mathlib |  |
+| `ZLattice.covolume_div_covolume_eq_relIndex'` | Mathlib | theorem | `Mathlib/Algebra/Module/ZLattice/Covolume.lean`, line 170 | `prop:determinant-of-a-subgroup` | Mathlib |  |
 | `ZLattice.module_free` | Mathlib | theorem | `Mathlib/Algebra/Module/ZLattice/Basic.lean`, line 511 | `lem:lattice-criteria` | Mathlib |  |
-| `ZLattice.rank` | Mathlib | theorem | `Mathlib/Algebra/Module/ZLattice/Basic.lean`, line 524 | `lem:lattice-criteria` | Mathlib |  |
+| `ZLattice.rank` | Mathlib | theorem | `Mathlib/Algebra/Module/ZLattice/Basic.lean`, line 524 | `lem:lattice-criteria`, `prop:subgroups-of-a-lattice` | Mathlib |  |
 | `ZMod` | Mathlib | def | `Mathlib/Data/ZMod/Defs.lean`, line 138 | `def:integers-modulo-n` | Mathlib |  |
 | `ZMod.Ico_map_valMinAbs_natAbs_eq_Ico_map_id` | Mathlib | theorem | `Mathlib/NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean`, line 36 | `lem:gauss-lemma-residues` | Mathlib |  |
 | `ZMod.card_units_eq_totient` | Mathlib | theorem | `Mathlib/Data/Nat/Totient.lean`, line 113 | `prop:totient-values` | Mathlib |  |
@@ -20453,6 +20475,8 @@ group.
 | `instExtremallyDisconnected` | Mathlib | instance | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 294 | `prop:extremally-disconnected-spaces` | Mathlib |  |
 | `instIsManifoldModelSpace` | Mathlib | instance | `Mathlib/Geometry/Manifold/IsManifold/Basic.lean`, line 803 | `prop:smooth-manifold-constructions` | Mathlib |  |
 | `instLocallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Homotopy/LocallyContractible.lean`, line 123 | `prop:locally-contractible-spaces` | Mathlib |  |
+| `instModuleFinite_of_discrete_submodule` | Mathlib | instance | `Mathlib/Algebra/Module/ZLattice/Basic.lean`, line 490 | `prop:subgroups-of-a-lattice` | Mathlib |  |
+| `instModuleFree_of_discrete_submodule` | Mathlib | instance | `Mathlib/Algebra/Module/ZLattice/Basic.lean`, line 517 | `prop:subgroups-of-a-lattice` | Mathlib |  |
 | `instNormalCommutatorClosure` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean`, line 39 | `def:topological-abelianisation` | Mathlib |  |
 | `instT3Space` | Mathlib | instance | `Mathlib/Topology/Separation/Regular.lean`, line 457 | `prop:separation-axioms` | Mathlib |  |
 | `instTopologicalSpaceProd` | Mathlib | instance | `Mathlib/Topology/Constructions/SumProd.lean`, line 54 | `def:product-topology` | Mathlib |  |
@@ -20817,6 +20841,7 @@ group.
 | `isQuotientCoveringMap_quotientMk_of_properlyDiscontinuousSMul` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 287 | `thm:properly-discontinuous-covering` | Mathlib |  |
 | `isQuotientCoveringMap_zpow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 128 | `ex:quotient-covering-maps` | Mathlib |  |
 | `isQuotientMap_quotient_mk'` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 762 | `prop:quotient-maps` | Mathlib |  |
+| `isSaddlePointOn_value` | Mathlib | lemma | `Mathlib/Order/SaddlePoint.lean`, line 103 | `thm:minimax` | Mathlib |  |
 | `isSelfAdjoint_iff_isStarNormal_and_quasispectrumRestricts` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean`, line 341 | `cor:spectrum-special`, `thm:special-spectrum` | Mathlib |  |
 | `isSemilinearSet_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 113 | `def:semilinear-set` | Mathlib |  |
 | `isSemilinearSet_image_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 203 | `prop:semilinear-basic` | Mathlib |  |
@@ -21891,6 +21916,11 @@ group.
 | `AbstractSimplicialComplex.eulerChar_realization` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/Realization/CWComplex/EulerCharacteristic.lean`, line 146 | `thm:euler-characteristic-cw-complexes` | Tau Ceti |  |
 | `AbstractSimplicialComplex.eventually_exists_isSimplicialApproximation` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialComplex/Subdivision/Iterated/Basic.lean`, line 451 | `thm:simplicial-approximation` | Tau Ceti |  |
 | `AbstractSimplicialComplex.join` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialComplex/Join/Basic.lean`, line 198 | `def:join-of-complexes` | Tau Ceti |  |
+| `AddChar.dense_span_range_addCharContinuousMap` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/CompactAbelian.lean`, line 87 | `thm:trigonometric-polynomials-dense` | Tau Ceti |  |
+| `AddChar.eq_zero_of_forall_integral_addChar_smul_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/CompactAbelian.lean`, line 129 | `cor:uniqueness-fourier-stieltjes` | Tau Ceti |  |
+| `AddChar.exists_continuousLinearMap_forall_apply_eq_circleExp` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/AddChar.lean`, line 34 | `def:characters-of-a-lattice-radius` | Tau Ceti |  |
+| `AddChar.hasSum_addChar_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/CompactAbelian.lean`, line 232 | `prop:absolutely-convergent-fourier-series` | Tau Ceti |  |
+| `AddChar.hasSum_addChar_smul_continuousMap` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/CompactAbelian.lean`, line 188 | `prop:absolutely-convergent-fourier-series` | Tau Ceti |  |
 | `AddCircle.coe_singularCohomologyPiExteriorPowerEquiv_symm_singularCup` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/AddCircle/Pi.lean`, line 325 | `ex:cohomology-rings-tori` | Tau Ceti |  |
 | `AddCircle.finrank_singularCohomology_pi` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/AddCircle/Pi.lean`, line 241 | `ex:cohomology-rings-tori` | Tau Ceti |  |
 | `AddCircle.isAddTorsion_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 694 | `ex:torsion-submodules` | Tau Ceti |  |
@@ -22628,10 +22658,13 @@ group.
 | `ContinuousOn.monotoneOn_of_integral_deriv_mul_nonpos` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/DuBoisReymond.lean`, line 482 | `prop:distributions-interval` | Tau Ceti |  |
 | `ContinuousOn.propagator_ofReal_smul_one` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 410 | `prop:commuting-coefficients-propagator` | Tau Ceti |  |
 | `ContinuousOn.torusIntegral_prod_sub_inv_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean`, line 168 | `thm:cauchy-formula-polydisc` | Tau Ceti |  |
+| `Convex.concaveOn_volume_real_hyperplaneSection_rpow` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Section.lean`, line 253 | `cor:sections-of-convex-sets` | Tau Ceti |  |
+| `Convex.concaveOn_volume_real_preimage_prodMk_rpow` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Section.lean`, line 94 | `cor:sections-of-convex-sets` | Tau Ceti |  |
 | `Convex.exists_lipschitzWith_one_forall_inner_le_zero` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 102 | `thm:closed-convex-projection` | Tau Ceti |  |
 | `Convex.isClosed_iff_forall_isClosed_inter_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean`, line 251 | `thm:krein-smulian` | Tau Ceti |  |
 | `Convex.recessionCone_eq_asymptoticCone` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Recession/Basic.lean`, line 192 | `prop:recession-cone-of-a-polyhedron` | Tau Ceti |  |
 | `Convex.toPointwiseConvergenceCLM_mem_closure_image_iff` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 208 | `cor:wot-sot-convex`, `prop:wot-sot-functionals` | Tau Ceti |  |
+| `Convex.volume_real_smul_add_smul_rpow_eq_iff` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Homothety.lean`, line 230 | `ex:brunn-minkowski` | Tau Ceti |  |
 | `ConvexOn.add_le_of_hasFDerivWithinAt` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Strong.lean`, line 184 | `thm:first-order-criterion-for-convexity` | Tau Ceti |  |
 | `ConvexOn.add_mul_inv_smul_add_smul_le` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Perspective.lean`, line 63 | `prop:operations-on-convex-functions` | Tau Ceti |  |
 | `ConvexOn.fderiv_fderiv_self_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Strong.lean`, line 321 | `thm:second-order-criterion-for-convexity` | Tau Ceti |  |
@@ -22845,6 +22878,7 @@ group.
 | `Filter.HasBasis.isConnected_setOf_mapClusterPt` | Tau Ceti | theorem | `TauCeti/Topology/MapClusterPt.lean`, line 66 | `thm:connected-limit-sets` | Tau Ceti |  |
 | `Filter.Tendsto.isBounded_range_of_toWeakSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/WeakSpace/Bounded.lean`, line 87 | `prop:weak-convergence` | Tau Ceti |  |
 | `Finset.centroid_vsub_eq_smul_sum_vsub` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Centroid.lean`, line 33 | `prop:properties-of-centroids` | Tau Ceti |  |
+| `Finset.exists_two_colouring_of_card_nbhd_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/Hypergraph/TwoColouring.lean`, line 60 | `cor:hypergraph-colouring-bounded-degree` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero` | Tau Ceti | inductive | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 147 | `def:delta-zero-formula` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_embedding` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 278 | `prop:delta-zero-absolute` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_val_comp` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/ZFSet.lean`, line 224 | `prop:delta-zero-absolute` | Tau Ceti |  |
@@ -22990,6 +23024,7 @@ group.
 | `HolderOnWith.clm_inverse_of_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Holder/Inverse.lean`, line 69 | `prop:holder-space-basic` | Tau Ceti |  |
 | `Homeomorph.conjFlow` | Tau Ceti | def | `TauCeti/Dynamics/Flow/Conjugacy.lean`, line 61 | `def:operations-on-flows` | Tau Ceti |  |
 | `Homeomorph.finrank_eq_of_chartedSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/InvarianceOfDomain.lean`, line 173 | `cor:dimension-invariance-smooth` | Tau Ceti |  |
+| `Homeomorph.forall_exists_isFixedPt_iff` | Tau Ceti | theorem | `TauCeti/Topology/Homeomorph/FixedPoint.lean`, line 32 | `prop:fixed-point-property` | Tau Ceti |  |
 | `Homeomorph.isSemiconjugacy_conjFlow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Conjugacy.lean`, line 77 | `prop:semiconjugacies-of-flows` | Tau Ceti |  |
 | `Homeomorph.map_flow_symm` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Conjugacy.lean`, line 89 | `prop:semiconjugacies-of-flows` | Tau Ceti |  |
 | `Homeomorph.pullbackChartedSpace` | Tau Ceti | def | `TauCeti/Geometry/Manifold/PullbackGroupoid.lean`, line 87 | `prop:diffeomorphisms-charts` | Tau Ceti |  |
@@ -23761,6 +23796,7 @@ group.
 | `Matrix.contDiffAt_eigenvalues₀` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/Eigenvalues/Smooth.lean`, line 305 | `thm:simple-eigenvalues-are-holomorphic` | Tau Ceti |  |
 | `Matrix.cornerSingleOneEquiv` | Tau Ceti | def | `TauCeti/RingTheory/Idempotents/Matrix.lean`, line 88 | `ex:full-idempotents` | Tau Ceti |  |
 | `Matrix.covariancePseudoInverse_vecMulVec_self` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/CovariancePseudoInverse.lean`, line 179 | `ex:moore-penrose-inverse` | Tau Ceti |  |
+| `Matrix.covolume_intLattice_ker_mulVecLin` | Tau Ceti | theorem | `TauCeti/NumberTheory/Height/Arakelov/IntMatrix.lean`, line 104 | `cor:determinant-kernel-functional`, `prop:determinants-of-relation-lattices` | Tau Ceti |  |
 | `Matrix.det_eq_one_iff_of_mul_self_eq_one_fin_two` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Determinant/Involution.lean`, line 135 | `ex:small-linear-groups` | Tau Ceti |  |
 | `Matrix.det_exp` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/MatrixExponential.lean`, line 321 | `prop:commuting-coefficients-propagator` | Tau Ceti |  |
 | `Matrix.det_gram_eq_prod_norm_sq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Hadamard.lean`, line 276 | `thm:hadamard-determinant-inequality` | Tau Ceti |  |
@@ -23930,8 +23966,10 @@ group.
 | `Matrix.unitaryGroupOf.frameEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/UnitaryGroup/Form.lean`, line 187 | `prop:isometry-groups-of-standard-forms` | Tau Ceti |  |
 | `Matrix.unitaryGroupOf.ofMatrix` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/UnitaryGroup/Form.lean`, line 290 | `prop:isometry-groups-of-standard-forms` | Tau Ceti |  |
 | `Matrix.unitaryGroupOf_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/UnitaryGroup/Form.lean`, line 157 | `prop:isometry-groups-of-standard-forms` | Tau Ceti |  |
+| `Matroid.Indep.encard_le_eRk_add_eRk_compl` | Tau Ceti | theorem | `TauCeti/Combinatorics/Matroid/Intersection.lean`, line 72 | `thm:matroid-partition` | Tau Ceti |  |
 | `Matroid.delete_eRk_eq` | Tau Ceti | lemma | `TauCeti/Combinatorics/Matroid/Minor/Rank.lean`, line 50 | `rem:matroid-rank-minors` | Tau Ceti |  |
 | `Matroid.eRk_contract_add_eRk` | Tau Ceti | lemma | `TauCeti/Combinatorics/Matroid/Minor/Rank.lean`, line 78 | `rem:matroid-rank-minors` | Tau Ceti |  |
+| `Matroid.exists_indep_encard_eq_eRk_add_eRk_compl` | Tau Ceti | theorem | `TauCeti/Combinatorics/Matroid/Intersection.lean`, line 202 | `thm:matroid-partition` | Tau Ceti |  |
 | `MeasurableSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 51 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.mk_eq_continuum_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 63 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 153 | `thm:vaught` | Tau Ceti |  |
@@ -23941,6 +23979,8 @@ group.
 | `MeasureTheory.Adapted.indep_comap_shift_sub_rightCont` | Tau Ceti | theorem | `TauCeti/Probability/Independence/Filtration.lean`, line 286 | `thm:strong-markov-property-of-feller-processes` | Tau Ceti |  |
 | `MeasureTheory.AnalyticSet.exists_measurable_uniformization` | Tau Ceti | theorem | `TauCeti/MeasureTheory/MeasurableSpace/Uniformization.lean`, line 131 | `thm:jankov-von-neumann` | Tau Ceti |  |
 | `MeasureTheory.AnalyticSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/PerfectSet.lean`, line 101 | `thm:perfect-set-analytic` | Tau Ceti |  |
+| `MeasureTheory.AnalyticSet.image2` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Analytic.lean`, line 120 | `prop:measurability-of-sums-of-sets` | Tau Ceti |  |
+| `MeasureTheory.AnalyticSet.nullMeasurableSet` | Tau Ceti | theorem | `TauCeti/MeasureTheory/MeasurableSpace/Analytic.lean`, line 101 | `prop:measurability-of-sums-of-sets` | Tau Ceti |  |
 | `MeasureTheory.Conservative.exists_mem_frequently_iterate_mem_of_isOpen` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Conservative.lean`, line 54 | `cor:recurrence-under-strictly-positive-measures` | Tau Ceti |  |
 | `MeasureTheory.Filtration.isRightContinuous_nullAugment` | Tau Ceti | instance | `TauCeti/Probability/Process/Filtration/NullAugmentation.lean`, line 163 | `prop:usual-augmentation` | Tau Ceti |  |
 | `MeasureTheory.Filtration.measurableSet_nullAugment_iff` | Tau Ceti | theorem | `TauCeti/Probability/Process/Filtration/NullAugmentation.lean`, line 63 | `prop:usual-augmentation` | Tau Ceti |  |
@@ -23949,6 +23989,8 @@ group.
 | `MeasureTheory.Filtration.nullAugment_le_iff` | Tau Ceti | theorem | `TauCeti/Probability/Process/Filtration/NullAugmentation.lean`, line 85 | `prop:usual-augmentation` | Tau Ceti |  |
 | `MeasureTheory.Filtration.rightCont_natural_le_nullAugment_of_indep_shift` | Tau Ceti | theorem | `TauCeti/Probability/Process/Filtration/Natural.lean`, line 154 | `cor:blumenthal-zero-one-law` | Tau Ceti |  |
 | `MeasureTheory.Filtration.rightCont_nullAugment_apply` | Tau Ceti | theorem | `TauCeti/Probability/Process/Filtration/NullAugmentation.lean`, line 121 | `def:usual-hypotheses` | Tau Ceti |  |
+| `MeasureTheory.FiniteMeasure.ext_of_forall_pontryaginMeasureTransform_eq_of_innerRegular` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Pontryagin/Uniqueness.lean`, line 262 | `cor:uniqueness-fourier-stieltjes` | Tau Ceti |  |
+| `MeasureTheory.FiniteMeasure.pontryaginMeasureTransform` | Tau Ceti | def | `TauCeti/Analysis/Fourier/Pontryagin/Measure.lean`, line 30 | `def:fourier-stieltjes-transform` | Tau Ceti |  |
 | `MeasureTheory.Integrable.ae_eq_of_forall_fourierCoeff_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Uniqueness.lean`, line 95 | `thm:uniqueness-fourier-coefficients` | Tau Ceti |  |
 | `MeasureTheory.Integrable.ae_eq_zero_of_forall_fourierCoeff_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Uniqueness.lean`, line 85 | `thm:uniqueness-fourier-coefficients` | Tau Ceti |  |
 | `MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/IntegrableUniqueness.lean`, line 42 | `thm:fourier-inversion` | Tau Ceti |  |
@@ -24021,6 +24063,7 @@ group.
 | `MeasureTheory.MemLp.ae_convolutionExistsAt` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 444 | `prop:young-convolution` | Tau Ceti |  |
 | `MeasureTheory.MemLp.hasDerivAt_integral_abs_add_mul_rpow` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/AbsRpow.lean`, line 78 | `thm:integral-functionals-lp` | Tau Ceti |  |
 | `MeasureTheory.MemLp.memLp_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 436 | `prop:young-convolution` | Tau Ceti |  |
+| `MeasureTheory.NullMeasurableSet.finrank_pow_mul_volume_ball_mul_volume_pow_le_perimeter_pow` | Tau Ceti | theorem | `TauCeti/Analysis/BoundedVariation/Isoperimetric/Basic.lean`, line 340 | `cor:volumes-of-neighbourhoods` | Tau Ceti |  |
 | `MeasureTheory.StronglyMeasurable.apply_of_forall_of_continuousAt` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/Caratheodory.lean`, line 54 | `prop:superposition-measurable` | Tau Ceti |  |
 | `MeasureTheory.Submartingale.eLpNorm_iSup_ofReal_le` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/MaximalInequality/Lp.lean`, line 450 | `thm:lp-inequality-continuous-time` | Tau Ceti |  |
 | `MeasureTheory.Submartingale.mul_measure_le_iSup_le_integral_posPart` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/MaximalInequality/Event.lean`, line 125 | `thm:maximal-inequalities-continuous-time` | Tau Ceti |  |
@@ -24400,7 +24443,7 @@ group.
 | `ProbabilityTheory.Kernel.Invariant.markovChainLaw_map_eval_of_stationary` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Stationary.lean`, line 41 | `prop:invariant-distributions-and-stationary-processes` | Tau Ceti |  |
 | `ProbabilityTheory.Kernel.markovChainKernel` | Tau Ceti | def | `TauCeti/Probability/Process/MarkovChain.lean`, line 189 | `thm:canonical-markov-processes` | Tau Ceti |  |
 | `ProbabilityTheory.iIndepFun.hasLaw_cond_sum_poissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Multinomial/Poisson.lean`, line 146 | `thm:jump-times-of-poisson-processes-given-their-number` | Tau Ceti |  |
-| `ProbabilityTheory.iIndepFun.hasLaw_sum_range_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/RandomSum.lean`, line 53 | `def:compound-poisson-process`, `thm:increments-of-compound-poisson-processes` | Tau Ceti |  |
+| `ProbabilityTheory.iIndepFun.hasLaw_sum_range_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/RandomSum.lean`, line 53 | `def:compound-poisson-process`, `def:signed-poisson-sum`, `thm:increments-of-compound-poisson-processes` | Tau Ceti |  |
 | `ProjectiveSpectrum.exists_homogeneous_mem_notMem_of_finset` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/FiniteSet.lean`, line 108 | `lem:homogeneous-prime-avoidance` | Tau Ceti |  |
 | `ProjectiveSpectrum.exists_ne_zero_forall_mem_symmetricAlgebra_iff_of_isClosed` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ClosedPoints.lean`, line 54 | `def:quasi-projective-variety` | Tau Ceti |  |
 | `ProjectiveSpectrum.mem_radical_of_zeroLocus_subset` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Basic.lean`, line 564 | `thm:homogeneous-nullstellensatz` | Tau Ceti |  |
@@ -24857,6 +24900,7 @@ group.
 | `Submodule.FG.cone_dual_dual_flip_id` | Tau Ceti | theorem | `TauCeti/Geometry/Convex/Cone/FiniteDuality.lean`, line 82 | `thm:finitely-generated-cones-are-polyhedral` | Tau Ceti |  |
 | `Submodule.IsSubtractive` | Tau Ceti | def | `TauCeti/Algebra/Module/Submodule/Subtractive.lean`, line 34 | `def:semiring-ideal` | Tau Ceti |  |
 | `Submodule.IsSubtractive.zeroIdeal_toRingCon` | Tau Ceti | theorem | `TauCeti/RingTheory/Congruence/Subtractive.lean`, line 76 | `prop:subtractive-kernels` | Tau Ceti |  |
+| `Submodule.covolume_intLattice` | Tau Ceti | theorem | `TauCeti/NumberTheory/Height/Arakelov/Subspace/Covolume.lean`, line 599 | `prop:determinants-of-sums-and-intersections`, `prop:finitely-many-subgroups` | Tau Ceti |  |
 | `Submodule.dense_iff_orthogonalBilin_topDualPairing_flip_eq_bot` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Annihilator.lean`, line 129 | `cor:density-criterion` | Tau Ceti |  |
 | `Submodule.discr_eq_cardQuot_sq_mul_discr` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Discriminant/OfIntegralBasis.lean`, line 178 | `prop:discriminant-index` | Tau Ceti |  |
 | `Submodule.exists_dual_eq_infDist` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Annihilator.lean`, line 89 | `cor:distance-functional` | Tau Ceti |  |
@@ -24864,6 +24908,7 @@ group.
 | `Submodule.exists_infDist_eq_dist_of_finiteDimensional` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/FiniteDimension/InfDist.lean`, line 40 | `lem:riesz-lemma` | Tau Ceti |  |
 | `Submodule.exists_linearIndependent_iInf_ker_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dual/Codimension.lean`, line 138 | `ex:linear-systems-and-affine-subspaces`, `thm:projective-dimension-formula` | Tau Ceti |  |
 | `Submodule.exists_pos_dotProduct_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Convex/Cone/Alternative.lean`, line 212 | `thm:gordan-stiemke-tucker` | Tau Ceti |  |
+| `Submodule.finite_subspaceHeight_le` | Tau Ceti | theorem | `TauCeti/NumberTheory/Height/Arakelov/Subspace/Basic.lean`, line 446 | `prop:finitely-many-subgroups` | Tau Ceti |  |
 | `Submodule.finrank_add_finrank_orthogonalBilin` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SesquilinearForm/Rank.lean`, line 29 | `thm:orthogonal-complements-of-sesquilinear-forms` | Tau Ceti |  |
 | `Submodule.finrank_map₂_tensorProductMk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/TensorProduct.lean`, line 32 | `thm:determinant-and-rank-of-kronecker-products` | Tau Ceti |  |
 | `Submodule.free_of_isPrincipalIdealRing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/PID.lean`, line 56 | `thm:submodules-of-free-modules-over-pid` | Tau Ceti |  |
@@ -24895,10 +24940,12 @@ group.
 | `Submodule.quotientAnnihilatorEquivDual` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Dual/Submodule.lean`, line 109 | `prop:subspace-quotient-duals` | Tau Ceti |  |
 | `Submodule.quotientDualEquivAnnihilator` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Dual/Quotient.lean`, line 38 | `prop:subspace-quotient-duals`, `prop:weak-star-closed-subspaces` | Tau Ceti |  |
 | `Submodule.singularValue_starProjection` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Projection.lean`, line 37 | `ex:approximation-numbers-diagonal` | Tau Ceti |  |
+| `Submodule.subspaceHeight_inf_mul_sup_le` | Tau Ceti | theorem | `TauCeti/NumberTheory/Height/Arakelov/Subspace/Submodularity.lean`, line 152 | `prop:determinants-of-sums-and-intersections` | Tau Ceti |  |
 | `Submodule.subtractiveClosure_eq_self_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Submodule/Subtractive.lean`, line 99 | `prop:subtractive-kernels` | Tau Ceti |  |
 | `Submodule.subtractiveClosure_le_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Submodule/Subtractive.lean`, line 81 | `prop:subtractive-kernels` | Tau Ceti |  |
 | `Submodule.surjective_inclusionInDoubleDual` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/Reflexive/Submodule.lean`, line 49 | `prop:reflexive-permanence` | Tau Ceti |  |
 | `Submodule.surjective_inclusionInDoubleDual_quotient` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/Reflexive/Submodule.lean`, line 72 | `prop:reflexive-permanence` | Tau Ceti |  |
+| `Submodule.two_pow_finrank_le_volume_setOf_forall_abs_le_one` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/CubeSlice.lean`, line 346 | `lem:cube-projection-volume` | Tau Ceti |  |
 | `Subring.exists_le_valuationSubring_notMem_valuation_lt_one` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/LocalSubring.lean`, line 131 | `thm:integral-closure-valuation-rings` | Tau Ceti |  |
 | `Subring.isIntegrallyClosedIn_comap` | Tau Ceti | instance | `TauCeti/RingTheory/IntegralClosure/IntegrallyClosed.lean`, line 267 | `prop:subrings-of-normal-domains` | Tau Ceti |  |
 | `Subring.le_conductor_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/Conductor.lean`, line 125 | `prop:conductor-and-normal-locus` | Tau Ceti |  |
@@ -26132,6 +26179,7 @@ group.
 | `TauCeti.IsInfiniteProjection` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean`, line 56 | `def:finite-projection`, `def:purely-infinite` | Tau Ceti |  |
 | `TauCeti.IsInfiniteProjection.of_star_mul_self_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean`, line 150 | `def:finite-projection` | Tau Ceti |  |
 | `TauCeti.IsIntegrallyClosed.of_faithfullyFlat` | Tau Ceti | theorem | `TauCeti/RingTheory/Flat/IntegrallyClosed.lean`, line 47 | `prop:normality-of-polynomial-rings`, `prop:subrings-of-normal-domains` | Tau Ceti |  |
+| `TauCeti.IsInterlacingFamily` | Tau Ceti | def | `TauCeti/Analysis/Polynomial/Interlacing/Family.lean`, line 107 | `thm:marcus-spielman-srivastava-partition` | Tau Ceti |  |
 | `TauCeti.IsJordanCurve.setIntegral_filledHull_sdiff_trace_fderiv_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/PlaneSeparation/Perimeter.lean`, line 492 | `thm:divergence-theorem` | Tau Ceti |  |
 | `TauCeti.IsKernelCokernelPair` | Tau Ceti | structure | `TauCeti/CategoryTheory/Exact/KernelCokernelPair.lean`, line 113 | `def:exact-structure` | Tau Ceti |  |
 | `TauCeti.IsLeftPerfectRing` | Tau Ceti | class | `TauCeti/RingTheory/Jacobson/LeftPerfect.lean`, line 63 | `thm:semisimple-j-semisimple` | Tau Ceti |  |
@@ -26900,15 +26948,17 @@ group.
 | `TauCeti.Probability.additiveWalk_poissonMeasure_comp` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Poisson.lean`, line 41 | `ex:poisson-and-gaussian-transition-functions` | Tau Ceti |  |
 | `TauCeti.Probability.ae_count_le_add_one_of_hasLaw_sub_poissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Microscopic.lean`, line 108 | `thm:waiting-times-of-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.ae_count_le_add_one_of_small_time` | Tau Ceti | theorem | `TauCeti/Probability/Process/Poisson/Simplicity.lean`, line 105 | `thm:counting-processes-with-stationary-independent-increments` | Tau Ceti |  |
+| `TauCeti.Probability.bind_poissonMeasure_multinomialMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Multinomial/Poisson.lean`, line 76 | `prop:signed-poisson-sums` | Tau Ceti |  |
 | `TauCeti.Probability.charFun_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 262 | `prop:compound-poisson-distributions`, `thm:increments-of-compound-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.charFun_compoundPoissonMeasure_cond` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean`, line 57 | `prop:compound-poisson-distributions` | Tau Ceti |  |
-| `TauCeti.Probability.compoundPoissonMeasure` | Tau Ceti | def | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 65 | `def:compound-poisson-process` | Tau Ceti |  |
+| `TauCeti.Probability.compoundPoissonMeasure` | Tau Ceti | def | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 65 | `def:compound-poisson-process`, `def:signed-poisson-sum` | Tau Ceti |  |
 | `TauCeti.Probability.compoundPoissonMeasure_add_intensity` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean`, line 80 | `prop:compound-poisson-distributions` | Tau Ceti |  |
 | `TauCeti.Probability.compoundPoissonMeasure_conv_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 199 | `prop:compound-poisson-distributions` | Tau Ceti |  |
 | `TauCeti.Probability.compoundPoissonMeasure_eq_sum` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 80 | `def:compound-poisson-process` | Tau Ceti |  |
 | `TauCeti.Probability.continuous_irwinHallPDFReal` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/IrwinHall/PDF.lean`, line 95 | `ex:cardinal-b-splines` | Tau Ceti |  |
 | `TauCeti.Probability.count_increments_iff_iIndepFun_toReal_occurrenceGap` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Interarrival.lean`, line 340 | `thm:waiting-times-of-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.countingPathMeasure_Iic` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/OccurrenceTime/CountingPath.lean`, line 125 | `thm:waiting-times-of-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.covMatrix_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean`, line 237 | `prop:signed-poisson-sums` | Tau Ceti |  |
 | `TauCeti.Probability.covariance_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean`, line 196 | `prop:martingales-of-compound-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.finitePoissonLaw_eq_map_prod_infinitePi` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Finite.lean`, line 58 | `thm:existence-of-poisson-random-measures` | Tau Ceti |  |
 | `TauCeti.Probability.hasLaw_markovChainLaw_iff_isMarkovChain_naturalOfMeasurable` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Filtered/Basic.lean`, line 225 | `thm:existence-of-markov-processes`, `thm:finite-dimensional-distributions-of-markov-processes` | Tau Ceti |  |
@@ -26919,6 +26969,7 @@ group.
 | `TauCeti.Probability.identDistrib_renewalCountNat_of_isFilteredPoissonProcess` | Tau Ceti | theorem | `TauCeti/Probability/Renewal/Exponential/Process.lean`, line 107 | `thm:limit-theorems-for-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.indepFun_renewalExcess_renewalUnusedTail_history_of_expMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Renewal/Exponential/Independence.lean`, line 97 | `ex:interval-between-jumps-around-a-given-time` | Tau Ceti |  |
 | `TauCeti.Probability.integrable_exp_mul_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Transforms.lean`, line 43 | `prop:martingales-of-compound-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.integral_comp_add_right_stdGaussian` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Gaussian/Density.lean`, line 407 | `lem:translation-of-a-gaussian-vector` | Tau Ceti |  |
 | `TauCeti.Probability.integral_id_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean`, line 116 | `prop:martingales-of-compound-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.integral_irwinHallPDFReal` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/IrwinHall/PDF.lean`, line 218 | `ex:cardinal-b-splines` | Tau Ceti |  |
 | `TauCeti.Probability.integral_neg_of_mgf_eq_one` | Tau Ceti | theorem | `TauCeti/Probability/Ruin/AdjustmentCoefficient.lean`, line 56 | `ex:ruin-probability` | Tau Ceti |  |
@@ -26929,6 +26980,7 @@ group.
 | `TauCeti.Probability.irwinHallPDFReal_eq` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/IrwinHall/PDF.lean`, line 67 | `ex:cardinal-b-splines` | Tau Ceti |  |
 | `TauCeti.Probability.irwinHallPDFReal_of_natCast_le` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/IrwinHall/PDF.lean`, line 174 | `ex:cardinal-b-splines` | Tau Ceti |  |
 | `TauCeti.Probability.irwinHallPDFReal_of_nonpos` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/IrwinHall/PDF.lean`, line 77 | `ex:cardinal-b-splines` | Tau Ceti |  |
+| `TauCeti.Probability.isDependencyDigraph_dependencyNbhd_pi` | Tau Ceti | theorem | `TauCeti/Probability/LovaszLocalLemma/VariableModel.lean`, line 117 | `cor:hypergraph-colouring-bounded-degree` | Tau Ceti |  |
 | `TauCeti.Probability.isFilteredPoissonProcess_renewalCountNat_of_expMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Renewal/Exponential/Process.lean`, line 89 | `thm:poisson-process-from-waiting-times` | Tau Ceti |  |
 | `TauCeti.Probability.isMarkovChain_iff_prefix_recursion` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Filtered/Basic.lean`, line 214 | `thm:finite-dimensional-distributions-of-markov-processes` | Tau Ceti |  |
 | `TauCeti.Probability.isMarkovChain_markovChainLaw` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Filtered/Basic.lean`, line 140 | `thm:existence-of-markov-processes` | Tau Ceti |  |
@@ -26938,12 +26990,14 @@ group.
 | `TauCeti.Probability.isPoissonRandomMeasure_renewalArrivalMeasure_of_expMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Renewal/Exponential/Poisson.lean`, line 54 | `thm:jumps-of-compound-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.isPoissonRandomMeasure_sum` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/Poisson/Superposition/Countable.lean`, line 40 | `thm:existence-of-poisson-random-measures`, `thm:superposition-of-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.le_renewalCountNat_iff` | Tau Ceti | lemma | `TauCeti/Probability/Renewal/Count.lean`, line 85 | `thm:poisson-process-from-waiting-times` | Tau Ceti |  |
-| `TauCeti.Probability.map_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 207 | `prop:sums-of-compound-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.map_add_right_stdGaussian_eq_withDensity` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Gaussian/Density.lean`, line 388 | `lem:translation-of-a-gaussian-vector` | Tau Ceti |  |
+| `TauCeti.Probability.map_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Basic.lean`, line 207 | `prop:signed-poisson-sums`, `prop:sums-of-compound-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.map_eval_multinomialMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Multinomial/Marginal.lean`, line 193 | `thm:jump-times-of-poisson-processes-given-their-number` | Tau Ceti |  |
 | `TauCeti.Probability.map_orderStatistics_pi_uniformMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/OrderStatistic/Joint.lean`, line 118 | `thm:jump-times-of-poisson-processes-given-their-number` | Tau Ceti |  |
 | `TauCeti.Probability.measurable_countingPathMeasure` | Tau Ceti | theorem | `TauCeti/Probability/PointProcess/OccurrenceTime/CountingPath.lean`, line 107 | `thm:waiting-times-of-poisson-processes` | Tau Ceti |  |
 | `TauCeti.Probability.measureReal_renewalCountNat_eq_of_expMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Renewal/Exponential/Basic.lean`, line 140 | `thm:poisson-process-from-waiting-times` | Tau Ceti |  |
-| `TauCeti.Probability.mgf_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Transforms.lean`, line 99 | `prop:martingales-of-compound-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.measure_iInter_compl_pos_of_isDependencyDigraph` | Tau Ceti | theorem | `TauCeti/Probability/LovaszLocalLemma/DependencyDigraph.lean`, line 126 | `cor:hypergraph-colouring-bounded-degree` | Tau Ceti |  |
+| `TauCeti.Probability.mgf_compoundPoissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/CompoundPoisson/Transforms.lean`, line 99 | `prop:martingales-of-compound-poisson-processes`, `prop:signed-poisson-sums` | Tau Ceti |  |
 | `TauCeti.Probability.multivariateGaussian_conv_multivariateGaussian` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Gaussian/Sum/Multivariate.lean`, line 33 | `ex:poisson-and-gaussian-transition-functions` | Tau Ceti |  |
 | `TauCeti.Probability.propagator` | Tau Ceti | def | `TauCeti/Probability/MarkovChain/Propagator.lean`, line 97 | `def:transition-function` | Tau Ceti |  |
 | `TauCeti.Probability.propagator_mem_rowStochastic` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Propagator.lean`, line 381 | `def:transition-function` | Tau Ceti |  |
@@ -26952,6 +27006,7 @@ group.
 | `TauCeti.Probability.ruinProb` | Tau Ceti | def | `TauCeti/Probability/Ruin/Basic.lean`, line 119 | `ex:ruin-probability` | Tau Ceti |  |
 | `TauCeti.Probability.ruinProb_le_exp` | Tau Ceti | theorem | `TauCeti/Probability/Ruin/Lundberg.lean`, line 108 | `ex:ruin-probability` | Tau Ceti |  |
 | `TauCeti.Probability.tendstoInDistribution_renewalCountNat_sub_div` | Tau Ceti | theorem | `TauCeti/Probability/Renewal/CentralLimitTheorem.lean`, line 369 | `thm:limit-theorems-for-poisson-processes` | Tau Ceti |  |
+| `TauCeti.Probability.withDensity_natCast_poissonMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Poisson/SizeBias.lean`, line 54 | `lem:poisson-insertion-identity` | Tau Ceti |  |
 | `TauCeti.Probability.wrappedCauchyPDFReal_apply` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/WrappedCauchy/Density.lean`, line 72 | `prop:poisson-kernel-fourier-series` | Tau Ceti |  |
 | `TauCeti.Probability.wrappedCauchyPDFReal_pos` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/WrappedCauchy/Density.lean`, line 206 | `prop:poisson-kernel-fourier-series` | Tau Ceti |  |
 | `TauCeti.Probability.wrappedNormalMeasure_conv_wrappedNormalMeasure` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/WrappedNormal/Basic.lean`, line 155 | `thm:periodic-heat-kernel` | Tau Ceti |  |
@@ -27051,6 +27106,8 @@ group.
 | `TauCeti.QuaternionAlgebra.le_hurwitzOrder_of_standardOrder_le` | Tau Ceti | theorem | `TauCeti/NumberTheory/Quaternion/Order/Hurwitz/Basic.lean`, line 216 | `ex:hurwitz-quaternion-order` | Tau Ceti |  |
 | `TauCeti.QuaternionAlgebra.normOne_hurwitzOrder` | Tau Ceti | theorem | `TauCeti/NumberTheory/Quaternion/Order/Hurwitz/Units.lean`, line 78 | `prop:totally-definite-finite` | Tau Ceti |  |
 | `TauCeti.QuaternionAlgebra.relIndex_standardOrder_hurwitzOrder` | Tau Ceti | theorem | `TauCeti/NumberTheory/Quaternion/Order/Hurwitz/Basic.lean`, line 194 | `ex:hurwitz-quaternion-order` | Tau Ceti |  |
+| `TauCeti.Real.volume_add_volume_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Real.lean`, line 75 | `thm:brunn-minkowski` | Tau Ceti |  |
+| `TauCeti.Real.volume_add_volume_le_of_isCompact` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Real.lean`, line 51 | `thm:brunn-minkowski` | Tau Ceti |  |
 | `TauCeti.RealProjectiveSpace.Infinite.singularCohomologyAlgEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology/Infinite.lean`, line 210 | `thm:cohomology-projective-spaces` | Tau Ceti |  |
 | `TauCeti.RealProjectiveSpace.finrank_modTwoCohomology` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology/Ring.lean`, line 110 | `thm:cohomology-projective-spaces` | Tau Ceti |  |
 | `TauCeti.RealProjectiveSpace.isLocalDiffeomorph_homeomorphProjectivization_comp_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Projectivization/RealSphereCover.lean`, line 39 | `ex:smooth-maps` | Tau Ceti |  |
@@ -27349,6 +27406,7 @@ group.
 | `TauCeti.TwoCellAttachment.surjective_map_incl` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/FundamentalGroup/TwoCellAttachment.lean`, line 621 | `thm:fundamental-group-attaching-cells` | Tau Ceti |  |
 | `TauCeti.UnitAddTorus.heatSemigroup` | Tau Ceti | def | `TauCeti/Analysis/PDE/HeatKernel/Torus.lean`, line 153 | `thm:heat-equation-circle` | Tau Ceti |  |
 | `TauCeti.UnitAddTorus.heatSemigroup_apply` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/Torus.lean`, line 159 | `thm:heat-equation-circle` | Tau Ceti |  |
+| `TauCeti.UnitAddTorus.mFourierCoeff_tsum_smul_mFourier` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Torus/FourierCoeff.lean`, line 176 | `prop:absolutely-convergent-fourier-series` | Tau Ceti |  |
 | `TauCeti.UnitAddTorus.tsum_smul_mFourier_mem_smoothFunctions_of_bounded` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Torus/Smooth.lean`, line 506 | `prop:decay-of-fourier-coefficients` | Tau Ceti |  |
 | `TauCeti.UnitarilyInvariantSeminorm` | Tau Ceti | structure | `TauCeti/Analysis/InnerProductSpace/UnitarilyInvariantSeminorm/Basic.lean`, line 285 | `def:unitarily-invariant-norm` | Tau Ceti |  |
 | `TauCeti.UnitarilyInvariantSeminorm.gauge_ofIsSymmetricGauge` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/UnitarilyInvariantSeminorm/Gauge.lean`, line 249 | `thm:unitarily-invariant-norms` | Tau Ceti |  |
@@ -27919,6 +27977,11 @@ group.
 | `TauCeti.bochnerDualEquivOfAtoms` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/Atom.lean`, line 352 | `lem:finite-sum-duality` | Tau Ceti |  |
 | `TauCeti.boundaryMatrix` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Persistence/BoundaryMatrix.lean`, line 49 | `thm:betti-numbers-by-reduction` | Tau Ceti |  |
 | `TauCeti.braidEquivalent_of_isReduced_wordProd_eq` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Matsumoto.lean`, line 83 | `thm:coxeter-braid-moves` | Tau Ceti |  |
+| `TauCeti.brouwerFixedPoint_closedBall` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean`, line 140 | `thm:brouwer-fixed-point` | Tau Ceti |  |
+| `TauCeti.brouwerFixedPoint_compactConvex` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean`, line 125 | `thm:brouwer-fixed-point` | Tau Ceti |  |
+| `TauCeti.brouwerFixedPoint_compactConvex_continuousOn` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean`, line 165 | `thm:brouwer-fixed-point` | Tau Ceti |  |
+| `TauCeti.brouwerFixedPoint_compactConvex_finiteSpan` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean`, line 150 | `thm:brouwer-fixed-point` | Tau Ceti |  |
+| `TauCeti.brouwerFixedPoint_topCatDisk` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean`, line 89 | `thm:brouwer-fixed-point` | Tau Ceti |  |
 | `TauCeti.capChain_unit` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Cap/Unit.lean`, line 74 | `prop:cap-product-rules` | Tau Ceti |  |
 | `TauCeti.card_classes_alternatingGroupFourClassData` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean`, line 91 | `ex:alternating-group-four` | Tau Ceti |  |
 | `TauCeti.card_cuspOrbit_Gamma_two` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean`, line 125 | `ex:congruence-subgroup-cusps`, `ex:signatures-modular-subgroups` | Tau Ceti |  |
@@ -27990,6 +28053,14 @@ group.
 | `TauCeti.complexProjectiveZeroLocus_mk_insertNth_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/ZeroLocus.lean`, line 159 | `prop:affine-charts` | Tau Ceti |  |
 | `TauCeti.compositionMultiplicity` | Tau Ceti | def | `TauCeti/RingTheory/CompositionSeries/Multiplicity.lean`, line 143 | `def:composition-factors-of-a-module` | Tau Ceti |  |
 | `TauCeti.compositionMultiplicity_eq_jordanHolderMultiplicity` | Tau Ceti | theorem | `TauCeti/RingTheory/CompositionSeries/Multiplicity.lean`, line 221 | `def:composition-factors-of-a-module` | Tau Ceti |  |
+| `TauCeti.conditionalLabelEntropy_eq_conditionalPartitionEntropy` | Tau Ceti | theorem | `TauCeti/InformationTheory/ConditionalLabelEntropy/Countable.lean`, line 62 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.conditionalLabelEntropy_pair_eq_add` | Tau Ceti | theorem | `TauCeti/InformationTheory/ConditionalLabelEntropy/ChainRule.lean`, line 45 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy` | Tau Ceti | def | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 88 | `def:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_eq_of_indepFun` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Conditional.lean`, line 109 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_eq_tsum_cond` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Conditional.lean`, line 72 | `def:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_le` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 376 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_pair_le` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Conditional.lean`, line 156 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_pair_left_le_add` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Conditional.lean`, line 180 | `prop:shannon-entropy` | Tau Ceti |  |
 | `TauCeti.conjTranspose_dftMatrix_mul_dftMatrix` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 217 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
 | `TauCeti.conjTranspose_mul_self_eq_iff_exists_unitary_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/GramFactorization/Uniqueness.lean`, line 55 | `thm:ensembles-density-operator`, `thm:kraus-freedom`, `thm:uniqueness-of-purifications` | Tau Ceti |  |
 | `TauCeti.constantCompositum` | Tau Ceti | def | `TauCeti/FieldTheory/FunctionField/GeometricDegree.lean`, line 130 | `thm:linearly-disjoint-fields` | Tau Ceti |  |
@@ -28026,6 +28097,16 @@ group.
 | `TauCeti.convex_steinerSymmetrization` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean`, line 208 | `prop:properties-of-steiner-symmetrisation` | Tau Ceti |  |
 | `TauCeti.cosh_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 117 | `prop:poincare-disc-formulas` | Tau Ceti |  |
 | `TauCeti.cosh_two_mul_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 145 | `prop:poincare-disc-formulas` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy` | Tau Ceti | def | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 82 | `def:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_comp_le` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 225 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_comp_of_injective` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 137 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 294 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_le_ofReal_log_card_of_ae` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Finite.lean`, line 119 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_pair_eq_add` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 332 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_pair_eq_add_iff_indepFun` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Independence.lean`, line 60 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_pair_le_add` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 407 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_pair_of_indepFun` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 443 | `prop:shannon-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_uniformOn_univ_id` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Finite.lean`, line 198 | `prop:shannon-entropy` | Tau Ceti |  |
 | `TauCeti.countable_infEquivAt_nat_iff_iso` | Tau Ceti | theorem | `TauCeti/ModelTheory/BackAndForth/Karp.lean`, line 397 | `lem:karp` | Tau Ceti |  |
 | `TauCeti.covariantHomBoundary_surjective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Copresentation.lean`, line 62 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.coxeterMatrixOfBase` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Coxeter/Matrix.lean`, line 324 | `thm:weyl-group-coxeter` | Tau Ceti |  |
@@ -28046,6 +28127,7 @@ group.
 | `TauCeti.cyclotomicUnits` | Tau Ceti | def | `TauCeti/NumberTheory/NumberField/Cyclotomic/CircularUnits.lean`, line 284 | `def:circular-units` | Tau Ceti |  |
 | `TauCeti.deRhamCohomology.puncturedSpaceEquivSphere` | Tau Ceti | def | `TauCeti/Geometry/Manifold/DeRham/Punctured.lean`, line 96 | `ex:solid-angle-form` | Tau Ceti |  |
 | `TauCeti.degree_toHomologicalOrientation_zpow_circle` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Shriek/Circle.lean`, line 68 | `ex:degree-spheres-tori` | Tau Ceti |  |
+| `TauCeti.denseRange_mul_sub_intCast_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/Kronecker.lean`, line 68 | `prop:kronecker-approximation-tuples` | Tau Ceti |  |
 | `TauCeti.dense_setOf_exists_norm_apply_eq_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/BishopPhelps.lean`, line 326 | `cor:positive-bishop-phelps`, `thm:bishop-phelps` | Tau Ceti |  |
 | `TauCeti.deriv_deriv_nonneg_of_isLocalMin` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 116 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.derivationEquivSmoothVectorField` | Tau Ceti | def | `TauCeti/Geometry/Manifold/VectorField/Derivation.lean`, line 407 | `thm:vector-fields-derivations` | Tau Ceti |  |
@@ -28068,6 +28150,7 @@ group.
 | `TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Subgradient/Image.lean`, line 295 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
 | `TauCeti.differentiableOn_of_hasLaplace_re_gt` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Basic.lean`, line 564 | `thm:laplace-holomorphic` | Tau Ceti |  |
 | `TauCeti.differentiable_partialDeriv` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/PartialDeriv.lean`, line 189 | `thm:cauchy-inequalities-polydisc` | Tau Ceti |  |
+| `TauCeti.differentialEntropy` | Tau Ceti | def | `TauCeti/InformationTheory/DifferentialEntropy/Basic.lean`, line 45 | `def:differential-entropy` | Tau Ceti |  |
 | `TauCeti.dihedralGroupMulEquiv` | Tau Ceti | def | `TauCeti/GroupTheory/SpecificGroups/Dihedral/Basic.lean`, line 474 | `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.dihedralHomEquiv` | Tau Ceti | def | `TauCeti/GroupTheory/SpecificGroups/Dihedral/Basic.lean`, line 791 | `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.dioph_iff_exists_fin_mvPolynomial` | Tau Ceti | theorem | `TauCeti/NumberTheory/Dioph/NormalForm.lean`, line 87 | `def:diophantine-set` | Tau Ceti |  |
@@ -28229,6 +28312,7 @@ group.
 | `TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 282 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 92 | `thm:direct-method` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 73 | `thm:direct-method` | Tau Ceti |  |
+| `TauCeti.exists_isRoot_le_of_isInterlacingFamily` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/Interlacing/Family.lean`, line 127 | `thm:marcus-spielman-srivastava-partition` | Tau Ceti |  |
 | `TauCeti.exists_isSecant_supportDim_eq_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/KrullDimension/Secant.lean`, line 287 | `thm:dimension-theorem` | Tau Ceti |  |
 | `TauCeti.exists_isSliceChart_inter_of_span_tangentConeAt_sup_eq_top` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/TransverseIntersection.lean`, line 175 | `thm:transversal-preimages` | Tau Ceti |  |
 | `TauCeti.exists_isSmoothEmbedding_of_finrankSubspaceCharts` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LinearSlice.lean`, line 349 | `thm:adapted-charts` | Tau Ceti |  |
@@ -28245,6 +28329,7 @@ group.
 | `TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean`, line 104 | `ex:difference-quotients-l1` | Tau Ceti |  |
 | `TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/ExponentOne.lean`, line 190 | `rem:bessel-potential-exponents` | Tau Ceti |  |
 | `TauCeti.exists_memSobolev_one_top_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Infinity.lean`, line 253 | `rem:bessel-potential-exponents` | Tau Ceti |  |
+| `TauCeti.exists_mem_closedBall_prod_eq_zero_of_inner_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/PoincareMiranda.lean`, line 86 | `cor:zeros-of-maps-on-balls`, `thm:poincare-miranda` | Tau Ceti |  |
 | `TauCeti.exists_mem_elementarySubgroup_eq_mul_diagGL_mulSingle` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/DieudonneDeterminant.lean`, line 500 | `thm:determinant-exact-sequence`, `thm:special-linear-group-transvections` | Tau Ceti |  |
 | `TauCeti.exists_mem_frobeniusFixedSubfield` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 228 | `ex:frobenius-not-closed` | Tau Ceti |  |
 | `TauCeti.exists_mem_integral_norm_sub_sq_le` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Wirtinger.lean`, line 506 | `thm:wirtinger-inequality` | Tau Ceti |  |
@@ -28280,6 +28365,7 @@ group.
 | `TauCeti.exists_setLIntegral_exp_mul_norm_sub_setAverage_ball_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/JohnNirenberg.lean`, line 1034 | `lem:exponential-integrability` | Tau Ceti |  |
 | `TauCeti.exists_smul_eq_of_map_eq_of_map_eq_of_map_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/MarkedLine.lean`, line 436 | `prop:projective-maps`, `thm:projective-linear-group-on-frames` | Tau Ceti |  |
 | `TauCeti.exists_starAlgHom_multiplicityMatrix_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Basic.lean`, line 696 | `thm:finite-dimensional` | Tau Ceti |  |
+| `TauCeti.exists_statistical_game_saddle_point` | Tau Ceti | theorem | `TauCeti/Statistics/Decision/FiniteGame.lean`, line 209 | `cor:minimax-matrix-games` | Tau Ceti |  |
 | `TauCeti.exists_strictMono_norm_sum_range_le_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Bases/WeaklyNull.lean`, line 108 | `thm:basic-sequences-exist` | Tau Ceti |  |
 | `TauCeti.exists_sub_eval_eq_hermite` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/HermiteInterpolation.lean`, line 102 | `thm:hermite-interpolation-error`, `thm:piecewise-polynomial-interpolation` | Tau Ceti |  |
 | `TauCeti.exists_sub_eval_interpolate_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/InterpolationError.lean`, line 42 | `thm:interpolation-error`, `thm:piecewise-polynomial-interpolation` | Tau Ceti |  |
@@ -28289,6 +28375,7 @@ group.
 | `TauCeti.exists_tendsto_atTop_of_setOf_mapClusterPt_subset_of_isTotallyDisconnected` | Tau Ceti | theorem | `TauCeti/Topology/OmegaLimit.lean`, line 84 | `cor:convergence-to-a-totally-disconnected-set` | Tau Ceti |  |
 | `TauCeti.exists_tendsto_sum_smul_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Mazur.lean`, line 97 | `cor:weak-convex-combinations`, `thm:mazur` | Tau Ceti |  |
 | `TauCeti.exists_trivialization_baseSet_eq_univ_of_contractibleSpace` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/Contractible.lean`, line 123 | `lem:bundles-over-cubes` | Tau Ceti |  |
+| `TauCeti.exists_two_coloring_of_card_nbhd_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/Hypergraph/TwoColoring.lean`, line 60 | `cor:hypergraph-colouring-bounded-degree` | Tau Ceti |  |
 | `TauCeti.exists_unit_conj_of_algEquiv` | Tau Ceti | theorem | `TauCeti/Algebra/CentralSimple/SkolemNoether.lean`, line 134 | `thm:skolem-noether` | Tau Ceti |  |
 | `TauCeti.exists_w1p_value_eq_log_log_not_memLp_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 348 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.extDeriv_apply_pair` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DifferentialForm/Basic.lean`, line 98 | `def:exterior-derivative` | Tau Ceti |  |
@@ -28310,10 +28397,10 @@ group.
 | `TauCeti.fderiv_planarGreenKernelDisk_normal` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Poisson.lean`, line 142 | `thm:green-function-ball` | Tau Ceti |  |
 | `TauCeti.fderiv_planarGreenKernelHalfPlane_normal` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/HalfPlane.lean`, line 268 | `thm:green-function-half-space` | Tau Ceti |  |
 | `TauCeti.fderiv_planarNewtonianKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/Basic.lean`, line 205 | `lem:newtonian-kernel` | Tau Ceti |  |
-| `TauCeti.fejerKernel` | Tau Ceti | def | `TauCeti/Analysis/Fourier/Fejer.lean`, line 55 | `def:fejer-kernel` | Tau Ceti |  |
-| `TauCeti.fejerKernel_apply_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 87 | `prop:fejer-kernel` | Tau Ceti |  |
+| `TauCeti.fejerKernel` | Tau Ceti | def | `TauCeti/Analysis/Fourier/Fejer.lean`, line 55 | `def:fejer-kernel`, `ex:fejer-kernel` | Tau Ceti |  |
+| `TauCeti.fejerKernel_apply_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 87 | `ex:fejer-kernel`, `prop:fejer-kernel` | Tau Ceti |  |
 | `TauCeti.fejerKernel_le` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 139 | `prop:fejer-kernel` | Tau Ceti |  |
-| `TauCeti.fejerKernel_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 64 | `prop:fejer-kernel` | Tau Ceti |  |
+| `TauCeti.fejerKernel_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 64 | `ex:fejer-kernel`, `prop:fejer-kernel` | Tau Ceti |  |
 | `TauCeti.figureEight` | Tau Ceti | def | `TauCeti/Geometry/Symplectic/Lagrangian/FigureEight.lean`, line 82 | `ex:immersions-embeddings`, `ex:not-submanifolds` | Tau Ceti |  |
 | `TauCeti.figureEight_eq_figureEight_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Symplectic/Lagrangian/FigureEight.lean`, line 160 | `ex:immersions-embeddings`, `ex:not-submanifolds` | Tau Ceti |  |
 | `TauCeti.finiteDimensional_algebraicClosure` | Tau Ceti | instance | `TauCeti/FieldTheory/AlgebraicClosure.lean`, line 124 | `prop:finitely-generated-field-extensions` | Tau Ceti |  |
@@ -28335,6 +28422,7 @@ group.
 | `TauCeti.finrank_ker_subScalar_neg_I_adjoint_halfLineMomentum` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/LinearPMap/HalfLineMomentum.lean`, line 444 | `ex:momentum-half-line` | Tau Ceti |  |
 | `TauCeti.finrank_map_weightedHomogeneousSubmodule_toricIdeal` | Tau Ceti | theorem | `TauCeti/RingTheory/MvPolynomial/ToricIdeal/HilbertFunction.lean`, line 153 | `ex:veronese-and-segre-rings` | Tau Ceti |  |
 | `TauCeti.finrank_mul_finrank_centralizer_of_isSimpleRing_tensorProduct_mulOpposite` | Tau Ceti | theorem | `TauCeti/Algebra/CentralSimple/Centralizer/Basic.lean`, line 315 | `thm:double-centraliser` | Tau Ceti |  |
+| `TauCeti.finrank_mul_rpow_pow_mul_le_volume_real_sub` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean`, line 260 | `cor:volumes-of-neighbourhoods` | Tau Ceti |  |
 | `TauCeti.finrank_tangentSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IsManifold/Basic.lean`, line 97 | `prop:tangent-space-coordinates` | Tau Ceti |  |
 | `TauCeti.finrank_vectorSpan_lt_of_disjoint_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 267 | `prop:faces-of-a-polyhedron` | Tau Ceti |  |
 | `TauCeti.finsum_finrank_singularHomology_complexBasePair` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Singular.lean`, line 109 | `thm:euler-characteristic-cw-complexes` | Tau Ceti |  |
@@ -28344,6 +28432,7 @@ group.
 | `TauCeti.flowOf_add` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Basic.lean`, line 305 | `thm:maximal-integral-curves` | Tau Ceti |  |
 | `TauCeti.flowOf_const` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/NormedSpace.lean`, line 58 | `ex:vector-fields` | Tau Ceti |  |
 | `TauCeti.flowOf_planarRotation` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/NormedSpace.lean`, line 135 | `ex:vector-fields` | Tau Ceti |  |
+| `TauCeti.forall_apply_nonpos_iff_exists_sum_smul_add_sum_smul_eq` | Tau Ceti | theorem | `TauCeti/Geometry/Convex/Cone/FiniteDuality.lean`, line 106 | `thm:farkas-lemma` | Tau Ceti |  |
 | `TauCeti.forall_isDomain_and_isIntegrallyClosed_iff_satisfiesSerreR_one_and_satisfiesSerreS_two` | Tau Ceti | theorem | `TauCeti/RingTheory/SerreCondition/Normal.lean`, line 232 | `thm:normality-and-height-one-primes` | Tau Ceti |  |
 | `TauCeti.forall_mem_frontier_exists_isBarrier_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 188 | `thm:dirichlet-problem-barriers` | Tau Ceti |  |
 | `TauCeti.forall_mvfderiv_apply_eq_zero_iff_forall_isMIntegralCurveOn` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Monotone.lean`, line 425 | `cor:first-integrals-near-a-regular-point` | Tau Ceti |  |
@@ -28353,7 +28442,7 @@ group.
 | `TauCeti.fourierCoeffOn_iteratedDeriv` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/FourierCoeffOn.lean`, line 243 | `prop:decay-of-fourier-coefficients` | Tau Ceti |  |
 | `TauCeti.fourierCoeff_comp_add_right` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/AddCircle.lean`, line 447 | `prop:rules-for-fourier-coefficients` | Tau Ceti |  |
 | `TauCeti.fourierCoeff_comp_neg` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/AddCircle.lean`, line 437 | `prop:rules-for-fourier-coefficients` | Tau Ceti |  |
-| `TauCeti.fourierCoeff_fejerKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 332 | `def:fejer-kernel` | Tau Ceti |  |
+| `TauCeti.fourierCoeff_fejerKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 332 | `def:fejer-kernel`, `ex:fejer-kernel` | Tau Ceti |  |
 | `TauCeti.fourierCoeff_fourierLp_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/AddCircle.lean`, line 770 | `prop:rules-for-fourier-coefficients` | Tau Ceti |  |
 | `TauCeti.fourierCoeff_star` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/AddCircle.lean`, line 799 | `prop:rules-for-fourier-coefficients` | Tau Ceti |  |
 | `TauCeti.fourierCoeff_sum_fourier_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/AddCircle.lean`, line 501 | `prop:rules-for-fourier-coefficients` | Tau Ceti |  |
@@ -28476,6 +28565,7 @@ group.
 | `TauCeti.hasStrictFDerivAt_of_hasDerivAt_single` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean`, line 267 | `thm:partial-derivatives` | Tau Ceti |  |
 | `TauCeti.hasSum_chebyshevT_expansion` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Parseval.lean`, line 75 | `thm:chebyshev-polynomials-orthogonal` | Tau Ceti |  |
 | `TauCeti.hasSum_holomorphicCalculus_of_hasFPowerSeriesOnBall` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/PowerSeries.lean`, line 90 | `prop:holomorphic-calculus-power-series` | Tau Ceti |  |
+| `TauCeti.hasSum_norm_sq_peterWeylCoeff` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Compact/PeterWeyl.lean`, line 633 | `thm:parseval-compact-abelian-group` | Tau Ceti |  |
 | `TauCeti.hasSum_of_forall_hasSum_strongDual_indicator` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/OrliczPettis.lean`, line 184 | `thm:orlicz-pettis` | Tau Ceti |  |
 | `TauCeti.hasSum_poissonKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Poisson/Series.lean`, line 64 | `prop:poisson-kernel-fourier-series` | Tau Ceti |  |
 | `TauCeti.hasSum_sq_frequency_mul_sq_fourierCoeffOn` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/AbsolutelyContinuous.lean`, line 126 | `prop:decay-of-fourier-coefficients` | Tau Ceti |  |
@@ -28568,7 +28658,7 @@ group.
 | `TauCeti.integral_eq_integral_Ioi_setIntegral_sphere` | Tau Ceti | theorem | `TauCeti/Geometry/Euclidean/Volume/Polar.lean`, line 207 | `cor:coarea-formula-for-distance-functions` | Tau Ceti |  |
 | `TauCeti.integral_fderiv_newtonianKernel_sub_sphere_normal` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Flux.lean`, line 66 | `cor:gauss-law-for-the-flux`, `lem:newtonian-kernel` | Tau Ceti |  |
 | `TauCeti.integral_fderiv_planarNewtonianKernel_sub_circle_normal` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/Flux.lean`, line 94 | `cor:gauss-law-for-the-flux`, `lem:newtonian-kernel` | Tau Ceti |  |
-| `TauCeti.integral_fejerKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 363 | `prop:fejer-kernel` | Tau Ceti |  |
+| `TauCeti.integral_fejerKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 363 | `ex:fejer-kernel`, `prop:fejer-kernel` | Tau Ceti |  |
 | `TauCeti.integral_halfSpacePoissonKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean`, line 169 | `lem:poisson-kernel-half-space` | Tau Ceti |  |
 | `TauCeti.integral_heatKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/Basic.lean`, line 293 | `prop:heat-kernel` | Tau Ceti |  |
 | `TauCeti.integral_heatSemigroup` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/Semigroup.lean`, line 231 | `prop:heat-equation-order-mass` | Tau Ceti |  |
@@ -28804,6 +28894,7 @@ group.
 | `TauCeti.ker_vanKampenWideLift_of_isPathConnected_triple` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Presentation/Cover.lean`, line 138 | `thm:seifert-van-kampen` | Tau Ceti |  |
 | `TauCeti.killingForm_slFinTwoBasis` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 61 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `TauCeti.killingForm_slFinTwo_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 54 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
+| `TauCeti.knaster_kuratowski_mazurkiewicz` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/KnasterKuratowskiMazurkiewicz.lean`, line 79 | `thm:knaster-kuratowski-mazurkiewicz` | Tau Ceti |  |
 | `TauCeti.kneserStar` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean`, line 52 | `thm:erdos-ko-rado` | Tau Ceti |  |
 | `TauCeti.koszulSymmetricCategory` | Tau Ceti | instance | `TauCeti/Algebra/Homology/Monoidal/Braiding.lean`, line 335 | `thm:monoidal-category-of-complexes` | Tau Ceti |  |
 | `TauCeti.kroneckerChar` | Tau Ceti | def | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 544 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
@@ -28812,6 +28903,8 @@ group.
 | `TauCeti.kroneckerChar_natCast` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 579 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.kroneckerSym_eq_jacobiSym` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 132 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.kroneckerSym_mul_sq` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 331 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
+| `TauCeti.kronecker_approximation` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/Kronecker.lean`, line 117 | `prop:kronecker-approximation-tuples` | Tau Ceti |  |
+| `TauCeti.kronecker_approximation_nat` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/Kronecker.lean`, line 138 | `prop:kronecker-approximation-tuples` | Tau Ceti |  |
 | `TauCeti.l1Ball_eq_convexHull` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/L1Ball.lean`, line 97 | `ex:cube-simplex-cross-polytope` | Tau Ceti |  |
 | `TauCeti.laplaceTransform` | Tau Ceti | def | `TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean`, line 72 | `def:laplace-transform-measure` | Tau Ceti |  |
 | `TauCeti.laplaceTransform_conv` | Tau Ceti | theorem | `TauCeti/Analysis/CompletelyMonotone/Laplace/Convolution.lean`, line 58 | `prop:laplace-measure-convolution` | Tau Ceti |  |
@@ -28833,6 +28926,7 @@ group.
 | `TauCeti.length_add_length_add_length_eq_of_exact` | Tau Ceti | theorem | `TauCeti/RingTheory/Length.lean`, line 471 | `prop:additivity-of-length` | Tau Ceti |  |
 | `TauCeti.length_add_length_eq_length_add_length_of_exact` | Tau Ceti | theorem | `TauCeti/RingTheory/Length.lean`, line 419 | `prop:additivity-of-length` | Tau Ceti |  |
 | `TauCeti.length_weylCoxeterSystem_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Coxeter/Presentation.lean`, line 196 | `thm:weyl-group-coxeter` | Tau Ceti |  |
+| `TauCeti.leraySchauderFixedPoint_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SchauderFixedPoint.lean`, line 202 | `cor:fixed-point-boundary-condition`, `cor:zeros-of-maps-on-balls` | Tau Ceti |  |
 | `TauCeti.lie_mem_strictUpperTriangular` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 244 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.lie_slFinTwoBasis_two_one` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 332 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.lie_slFinTwoBasis_two_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 326 | `ex:linear-lie-algebras` | Tau Ceti |  |
@@ -28937,6 +29031,7 @@ group.
 | `TauCeti.mul_card_cuspOrbit_Gamma` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean`, line 97 | `ex:congruence-subgroup-cusps` | Tau Ceti |  |
 | `TauCeti.mul_integral_norm_sq_le_integral_norm_sq_of_integral_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/MixedWirtinger.lean`, line 84 | `thm:wirtinger-inequality` | Tau Ceti |  |
 | `TauCeti.mul_setIntegral_ball_le_mul_integral_toSphere_of_laplacian_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean`, line 547 | `thm:mean-value-property` | Tau Ceti |  |
+| `TauCeti.mul_volume_rpow_add_mul_volume_rpow_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean`, line 155 | `cor:brunn-minkowski-multiplicative` | Tau Ceti |  |
 | `TauCeti.mycielski` | Tau Ceti | theorem | `TauCeti/Topology/Baire/Mycielski.lean`, line 166 | `thm:mycielski` | Tau Ceti |  |
 | `TauCeti.natCard_GL` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Card.lean`, line 96 | `thm:orders-of-linear-groups` | Tau Ceti |  |
 | `TauCeti.natCard_GL_fin_two` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Card.lean`, line 164 | `ex:small-linear-groups` | Tau Ceti |  |
@@ -28950,7 +29045,7 @@ group.
 | `TauCeti.natCard_sl2ZModThreeQuaternionSubgroup` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/ZMod/Three.lean`, line 292 | `thm:commutator-subgroups-linear-groups` | Tau Ceti |  |
 | `TauCeti.natCast_le_lsCupLength_pi_sphere` | Tau Ceti | theorem | `TauCeti/Topology/Homotopy/LusternikSchnirelmann/Sphere.lean`, line 248 | `ex:cohomology-rings-tori` | Tau Ceti |  |
 | `TauCeti.natCast_le_normalizedLSCategory_pi_sphere` | Tau Ceti | theorem | `TauCeti/Topology/Homotopy/LusternikSchnirelmann/Sphere.lean`, line 256 | `ex:cohomology-rings-tori` | Tau Ceti |  |
-| `TauCeti.natCast_mul_fejerKernel_coe` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 104 | `prop:fejer-kernel` | Tau Ceti |  |
+| `TauCeti.natCast_mul_fejerKernel_coe` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 104 | `ex:fejer-kernel`, `prop:fejer-kernel` | Tau Ceti |  |
 | `TauCeti.nat_card_cell_preimage_of_card_fiber` | Tau Ceti | theorem | `TauCeti/Topology/CWComplex/Classical/Covering.lean`, line 504 | `thm:coverings-of-cw-complexes` | Tau Ceti |  |
 | `TauCeti.ncard_carrier_mk_of_trace_eq_two_mul_of_det_eq_mul_self` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/ClassSize.lean`, line 91 | `prop:conjugacy-of-transvections` | Tau Ceti |  |
 | `TauCeti.ncard_inversions_longestElement` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/LongestElement.lean`, line 276 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
@@ -28960,6 +29055,7 @@ group.
 | `TauCeti.ncard_inversions_mul_ofIdx_of_notMem` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Inversions/Exchange.lean`, line 108 | `thm:weyl-group-length` | Tau Ceti |  |
 | `TauCeti.neg_norm_le_logNorm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean`, line 130 | `prop:properties-logarithmic-norm` | Tau Ceti |  |
 | `TauCeti.newtonianKernel` | Tau Ceti | def | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean`, line 65 | `def:newtonian-kernel` | Tau Ceti |  |
+| `TauCeti.noRetraction_diskBoundary` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/BrouwerFixedPoint.lean`, line 71 | `thm:no-retraction-ball` | Tau Ceti |  |
 | `TauCeti.noetherianSpace_polynomialTopology` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/MvPolynomial/Zariski/Basic.lean`, line 375 | `prop:closed-subsets-and-ideals` | Tau Ceti |  |
 | `TauCeti.noise` | Tau Ceti | def | `TauCeti/Analysis/Fourier/BooleanCube/Noise/Basic.lean`, line 141 | `def:noise-operators` | Tau Ceti |  |
 | `TauCeti.noise_eq_sum_walshCoeff` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/BooleanCube/Noise/Basic.lean`, line 156 | `def:noise-operators`, `lem:noise-basic` | Tau Ceti |  |
@@ -29077,6 +29173,7 @@ group.
 | `TauCeti.pauli_mul_pauli` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Pauli.lean`, line 160 | `prop:pauli-matrices` | Tau Ceti |  |
 | `TauCeti.pauli_mul_self` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Pauli.lean`, line 168 | `prop:pauli-matrices` | Tau Ceti |  |
 | `TauCeti.pauli_mul_sub_mul_pauli` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Pauli.lean`, line 181 | `prop:pauli-matrices` | Tau Ceti |  |
+| `TauCeti.perimeter_closure_le_liminf_measure_thickening_sdiff_div` | Tau Ceti | theorem | `TauCeti/Analysis/BoundedVariation/MinkowskiContent.lean`, line 185 | `cor:volumes-of-neighbourhoods` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem` | Tau Ceti | def | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 220 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem_length_eq_card_inversion` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 318 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem_length_revPerm` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/LongestElement.lean`, line 41 | `ex:classical-bases` | Tau Ceti |  |
@@ -29084,6 +29181,7 @@ group.
 | `TauCeti.perronFamily` | Tau Ceti | def | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 146 | `def:perron-solution` | Tau Ceti |  |
 | `TauCeti.perronSolution` | Tau Ceti | def | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 170 | `def:perron-solution` | Tau Ceti |  |
 | `TauCeti.perronSolution_mono` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 243 | `prop:perron-solution-properties` | Tau Ceti |  |
+| `TauCeti.peterWeylBasis` | Tau Ceti | def | `TauCeti/RepresentationTheory/Compact/PeterWeyl.lean`, line 535 | `thm:parseval-compact-abelian-group` | Tau Ceti |  |
 | `TauCeti.phaseGroup` | Tau Ceti | def | `TauCeti/Analysis/Fourier/PhaseGroup.lean`, line 357 | `ex:multiplication-group` | Tau Ceti |  |
 | `TauCeti.pi_div_sin_eq_one_div_add_tsum` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Trigonometric/PartialFraction.lean`, line 213 | `ex:special-sums-fourier-series` | Tau Ceti |  |
 | `TauCeti.planarGreenKernelDisk` | Tau Ceti | def | `TauCeti/Analysis/PDE/GreenFunction/Disk.lean`, line 35 | `thm:green-function-ball` | Tau Ceti |  |
@@ -29294,7 +29392,7 @@ group.
 | `TauCeti.subsingleton_singularHomology_of_isEmpty_homologicalOrientation` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/TopHomology.lean`, line 77 | `thm:fundamental-class` | Tau Ceti |  |
 | `TauCeti.subsingleton_tensorProduct_zmod_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZMod/TensorProduct.lean`, line 60 | `ex:tensor-products-of-cyclic-groups` | Tau Ceti |  |
 | `TauCeti.subsingleton_zmod_tensorProduct_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZMod/TensorProduct.lean`, line 45 | `ex:tensor-products-of-cyclic-groups` | Tau Ceti |  |
-| `TauCeti.sum_Icc_max_sub_abs_mul_fourier` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 167 | `def:fejer-kernel` | Tau Ceti |  |
+| `TauCeti.sum_Icc_max_sub_abs_mul_fourier` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Fejer.lean`, line 167 | `def:fejer-kernel`, `ex:fejer-kernel` | Tau Ceti |  |
 | `TauCeti.sum_add_pow_sub_smul_iterate_dslope` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DSlope/Basic.lean`, line 108 | `thm:newton-form` | Tau Ceti |  |
 | `TauCeti.sum_fderiv_chartFlux_eq_chartVolumeDensity_mul_divergence` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Divergence.lean`, line 171 | `prop:laplace-beltrami-properties` | Tau Ceti |  |
 | `TauCeti.sum_le_sum_take_rowLens_of_diagramKostkaNumber_ne_zero` | Tau Ceti | theorem | `TauCeti/Combinatorics/Young/Kostka.lean`, line 260 | `thm:kostka-dominance` | Tau Ceti |  |
@@ -29323,7 +29421,7 @@ group.
 | `TauCeti.tendsto_convolutionLp_heatKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/Semigroup.lean`, line 84 | `thm:heat-equation-integrable-data` | Tau Ceti |  |
 | `TauCeti.tendsto_dyadicCeilTime` | Tau Ceti | theorem | `TauCeti/Probability/Process/StoppingApproximation.lean`, line 147 | `lem:dyadic-approximation-of-stopping-times` | Tau Ceti |  |
 | `TauCeti.tendsto_eLpNorm_normed_convolution_sub` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 320 | `prop:bochner-mollification` | Tau Ceti |  |
-| `TauCeti.tendsto_fourierCoeff_cofinite` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/RiemannLebesgue.lean`, line 63 | `thm:riemann-lebesgue-lemma` | Tau Ceti |  |
+| `TauCeti.tendsto_fourierCoeff_cofinite` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/RiemannLebesgue.lean`, line 63 | `cor:riemann-lebesgue-compact-abelian`, `thm:riemann-lebesgue-lemma` | Tau Ceti |  |
 | `TauCeti.tendsto_halfSpacePoissonIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean`, line 340 | `thm:poisson-half-space` | Tau Ceti |  |
 | `TauCeti.tendsto_heatKernel_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/ApproximateIdentity.lean`, line 165 | `thm:heat-equation-circle`, `thm:heat-equation-continuous-data` | Tau Ceti |  |
 | `TauCeti.tendsto_hyperbolicDist_div_norm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Density.lean`, line 150 | `prop:poincare-disc-formulas` | Tau Ceti |  |
@@ -29396,6 +29494,8 @@ group.
 | `TauCeti.virtualHakenConjecture_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/VirtualHaken.lean`, line 79 | `thm:virtual-haken` | Tau Ceti |  |
 | `TauCeti.vitaliRel` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/Vitali.lean`, line 76 | `def:e0` | Tau Ceti |  |
 | `TauCeti.volume_cthickening_sdiff_closure_eq_setLIntegral_euclideanHausdorffMeasure` | Tau Ceti | theorem | `TauCeti/Geometry/Euclidean/Volume/SurfaceArea.lean`, line 158 | `cor:coarea-formula-for-distance-functions` | Tau Ceti |  |
+| `TauCeti.volume_rpow_add_volume_rpow_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean`, line 211 | `thm:brunn-minkowski` | Tau Ceti |  |
+| `TauCeti.volume_rpow_mul_volume_rpow_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean`, line 91 | `cor:brunn-minkowski-multiplicative` | Tau Ceti |  |
 | `TauCeti.volume_steinerSymmetrization` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean`, line 294 | `prop:properties-of-steiner-symmetrisation` | Tau Ceti |  |
 | `TauCeti.w1p0Submodule` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/Zero.lean`, line 246 | `def:sobolev-zero-boundary` | Tau Ceti |  |
 | `TauCeti.w1p0Submodule_le_w1pVanishingOnSubmodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean`, line 294 | `prop:sobolev-partial-boundary` | Tau Ceti |  |
@@ -29875,7 +29975,26 @@ group.
 | `WithSeminorms.uniformity_eq_frechetSeminorm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 179 | `thm:locally-convex-metrizable` | Tau Ceti |  |
 | `ZFSet.realize_isOrdinalFormula` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/Ordinal.lean`, line 100 | `ex:delta-zero-formulas` | Tau Ceti |  |
 | `ZFSet.realize_isTransitiveFormula` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/Ordinal.lean`, line 91 | `ex:delta-zero-formulas` | Tau Ceti |  |
+| `ZLattice.IsUnimodular.covolume_comap_orthogonal` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/OrthogonalIntersection.lean`, line 109 | `prop:determinant-primitive-subgroup-dual` | Tau Ceti |  |
+| `ZLattice.covolume_comap_continuousLinearEquiv` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Covolume.lean`, line 123 | `prop:determinant-of-a-subgroup` | Tau Ceti |  |
+| `ZLattice.covolume_comap_dual_orthogonal` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/OrthogonalIntersection.lean`, line 80 | `prop:determinant-primitive-subgroup-dual` | Tau Ceti |  |
+| `ZLattice.covolume_comap_dual_span` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Covolume.lean`, line 315 | `prop:determinant-primitive-subgroup-dual` | Tau Ceti |  |
+| `ZLattice.covolume_dual` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Covolume.lean`, line 299 | `prop:determinant-primitive-subgroup-dual` | Tau Ceti |  |
+| `ZLattice.covolume_map_orthogonalProjectionOnto` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Projection.lean`, line 111 | `lem:determinant-kernel-image` | Tau Ceti |  |
+| `ZLattice.covolume_smul` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Scaling.lean`, line 217 | `prop:determinant-of-a-subgroup` | Tau Ceti |  |
+| `ZLattice.covolume_sq_eq_det_gram` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Covolume.lean`, line 279 | `prop:determinant-of-a-subgroup` | Tau Ceti |  |
+| `ZLattice.discreteTopology_map_orthogonalProjectionOnto` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Projection.lean`, line 90 | `lem:determinant-kernel-image` | Tau Ceti |  |
+| `ZLattice.dual_map_orthogonalProjectionOnto` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Dual.lean`, line 433 | `prop:determinant-primitive-subgroup-dual` | Tau Ceti |  |
 | `ZLattice.dual_smul` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Scaling.lean`, line 256 | `prop:dual-submodule-rules` | Tau Ceti |  |
+| `ZLattice.exists_basis_sum_inl_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/AdaptedBasis.lean`, line 256 | `prop:primitive-subgroups` | Tau Ceti |  |
+| `ZLattice.exists_linearIndependent_gauge_eq_successiveMin` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/SuccessiveMinima.lean`, line 402 | `thm:minkowski-second-theorem-euclidean` | Tau Ceti |  |
+| `ZLattice.isZLattice_comap_dual_orthogonal` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/OrthogonalIntersection.lean`, line 65 | `prop:determinant-primitive-subgroup-dual` | Tau Ceti |  |
+| `ZLattice.isZLattice_map_orthogonalProjectionOnto` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Projection.lean`, line 99 | `lem:determinant-kernel-image` | Tau Ceti |  |
+| `ZLattice.mem_span_image_Iio_of_gauge_lt_successiveMin` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/SuccessiveMinima.lean`, line 538 | `thm:minkowski-second-theorem-euclidean` | Tau Ceti |  |
+| `ZLattice.ncard_closedBall_inter_isBigO` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/Covolume.lean`, line 214 | `lem:lattice-points-in-balls` | Tau Ceti |  |
+| `ZLattice.prod_successiveMin_mul_measureReal_le_two_pow_mul_covolume` | Tau Ceti | theorem | `TauCeti/NumberTheory/GeometryOfNumbers/MinkowskiSecond.lean`, line 659 | `thm:minkowski-second-theorem-euclidean` | Tau Ceti |  |
+| `ZLattice.successiveMin` | Tau Ceti | def | `TauCeti/Algebra/Module/ZLattice/SuccessiveMinima.lean`, line 112 | `def:successive-minima-lattice` | Tau Ceti |  |
+| `ZLattice.successiveMin_isLeast` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZLattice/SuccessiveMinima.lean`, line 443 | `def:successive-minima-lattice` | Tau Ceti |  |
 | `ZMod.exists_abs_le_sqrt_and_intCast_add_mul_eq_zero` | Tau Ceti | theorem | `TauCeti/Data/ZMod/Thue.lean`, line 39 | `lem:thue` | Tau Ceti |  |
 | `ZMod.nonempty_ringEquiv_gcd_lcm` | Tau Ceti | theorem | `TauCeti/Data/ZMod/ChineseRemainder.lean`, line 33 | `ex:computation-of-smith-normal-forms` | Tau Ceti |  |
 | `ZMod.sum_norm_sq_dft` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod.lean`, line 290 | `prop:gauss-sum-rules` | Tau Ceti |  |
