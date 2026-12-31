@@ -1,5 +1,5 @@
 ---
-description: "Order, lattices, and ordered algebraic structures, including the Möbius function of a partially ordered set, Galois connections, closure operators, fixed points of monotone maps on complete lattices, partially ordered and lattice-ordered groups, ordered rings, and lattice-ordered rings."
+description: "Order, lattices, and ordered algebraic structures, including the Möbius function of a partially ordered set, Galois connections, closure operators, transfer systems, fixed points of monotone maps on complete lattices, partially ordered and lattice-ordered groups, ordered rings, and lattice-ordered rings."
 ---
 
 (sec-about-order)=
@@ -14,7 +14,7 @@ keep it.
 
 * [06Axx Ordered sets](https://modernmath.com/msc/06Axx/): the Möbius function of a
   partially ordered set with its incidence algebra, Galois connections, closure
-  operators, and partial automorphisms of finite ordered sets.
+  operators, partial automorphisms of finite ordered sets, and transfer systems.
 * [06Bxx Lattices](https://modernmath.com/msc/06Bxx/): the fixed points of monotone
   self-maps of complete lattices, with the Knaster–Tarski theorem and Kleene's fixed
   point theorem.

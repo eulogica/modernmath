@@ -467,7 +467,7 @@ $\mathbb{Z}/p_i^{k_i}$ of $\mathbb{Z}/n$ are projective modules that are not sta
 (sec-morita-invariance-of-k0)=
 ## Matrix rings and nilpotent ideals
 
-Two rings $R$ and $S$ are *Morita equivalent* if the category of right $R$-modules and the category of right $S$-modules are equivalent.
+Two rings $R$ and $S$ are Morita equivalent ({prf:ref}`def-morita-equivalent-rings`) if the category of right $R$-modules and the category of right $S$-modules are equivalent.
 
 :::{prf:theorem} Morita invariance of $K_0$
 :label: thm-morita-invariance-of-k0

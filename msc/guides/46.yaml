@@ -397,6 +397,11 @@
       [The enveloping von Neumann algebra](46-functional-analysis/32-w-star-algebras)
       of a C*-algebra connects the two theories.
     - >-
+      Matrices over a von Neumann algebra form a von Neumann algebra again. It follows that
+      finitely generated submodules of free modules over a von Neumann algebra are
+      projective, and a trace gives them a
+      [dimension](46-functional-analysis/153-matrices-over-von-neumann-algebras).
+    - >-
       An [operator space](46-functional-analysis/154-operator-spaces) is a linear space of
       operators with the norms of all matrices over it. Its morphisms are the
       [completely bounded maps](46-functional-analysis/140-completely-bounded-maps). C*-algebras
