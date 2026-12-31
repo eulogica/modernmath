@@ -58676,6 +58676,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ClosureOperator.ofCompletePred",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "def",
+  "line": 281,
+  "labels": [
+   "prop:least-admissible-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ClosureOperator.setOfPred_isClosed_eq_range_closure",
   "source": "mathlib",
   "file": "Mathlib/Order/Closure.lean",
@@ -109370,6 +109383,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IncidenceAlgebra.eulerChar",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "def",
+  "line": 393,
+  "labels": [
+   "def:reduced-euler-characteristic-of-a-partially-ordered-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IncidenceAlgebra.eulerChar_orderDual",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
@@ -118235,6 +118261,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsIdempotentElem.Corner",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Idempotents.lean",
+  "kind": "def",
+  "line": 555,
+  "labels": [
+   "def:full-idempotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsIdempotentElem.finite_spectrum",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
@@ -120777,6 +120816,32 @@
   "line": 90,
   "labels": [
    "def:complemented-modular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMoritaEquivalent",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Morita/Basic.lean",
+  "kind": "structure",
+  "line": 122,
+  "labels": [
+   "def:morita-equivalent-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMoritaEquivalent.matrix",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Morita/Matrix.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "ex:full-idempotents"
   ],
   "sha256": null,
   "group": 2,
@@ -170721,6 +170786,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ModuleCat.matrixEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Morita/Matrix.lean",
+  "kind": "def",
+  "line": 188,
+  "labels": [
+   "ex:full-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ModuleCat.monModuleEquivalenceAlgebra",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Monoidal/Internal/Module.lean",
@@ -171692,6 +171770,19 @@
   "line": 69,
   "labels": [
    "prop:heine-borel-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MoritaEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Morita/Basic.lean",
+  "kind": "structure",
+  "line": 57,
+  "labels": [
+   "def:morita-equivalent-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -228717,6 +228808,19 @@
   "line": 653,
   "labels": [
    "thm:sylow-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.fixedPointsMulLeftCosetsEquivQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "def",
+  "line": 595,
+  "labels": [
+   "prop:fixed-points-of-g-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -286922,6 +287026,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.Abelian.globalDimension",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:global-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.globalDimension_def",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "prop:global-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.globalDimension_eq_bot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "def:global-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.globalDimension_eq_iSup_injectiveDimension",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:global-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.globalDimension_le_iff_hasProjectiveDimensionLE",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:global-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.fullyFaithfulKleisliComparison",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Monad/KleisliComparison.lean",
@@ -286974,6 +287143,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.Equivalence.finiteProjectiveModules_inverseImage",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/CartanMap/Morita.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "lem:equivalences-of-module-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Equivalence.finite_functor_obj_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/Equivalence.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "lem:equivalences-of-module-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Equivalence.globalDimension_eq",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
@@ -287007,6 +287202,19 @@
   "line": 113,
   "labels": [
    "prop:global-dimension-and-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Equivalence.projective_functor_obj_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/Equivalence.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "lem:equivalences-of-module-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -287338,6 +287546,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.Limits.IsInitial.contractibleSpace_classifyingSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Category/Homotopy.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "cor:reduced-homology-of-a-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Limits.IsTerminal.contractibleSpace_classifyingSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Category/Homotopy.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "cor:reduced-homology-of-a-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.classifyingSpaceHomotopy",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Category/Homotopy.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "prop:comparable-monotone-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.NatTrans.mapDerivedCategory_comp",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/DerivedCategory/Functoriality.lean",
@@ -287345,6 +287592,19 @@
   "line": 63,
   "labels": [
    "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.nerveHomotopy",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/Nerve/NatTrans.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "prop:comparable-monotone-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -300666,6 +300926,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsIdempotentElem.cornerCounitIso",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Morita/Corner/Basic.lean",
+  "kind": "def",
+  "line": 353,
+  "labels": [
+   "prop:functors-of-a-corner-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIdempotentElem.cornerEquivalence",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Morita/Corner/Basic.lean",
+  "kind": "def",
+  "line": 392,
+  "labels": [
+   "thm:full-idempotents-and-morita-equivalence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIdempotentElem.cornerFunctor",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Morita/Corner/Basic.lean",
+  "kind": "def",
+  "line": 187,
+  "labels": [
+   "prop:functors-of-a-corner-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIdempotentElem.cornerQuotientEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Idempotents/Quotient/Basic.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "prop:ideals-and-full-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIdempotentElem.endSpanSingletonRingEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Idempotents/Hom.lean",
+  "kind": "def",
+  "line": 191,
+  "labels": [
+   "prop:functors-of-a-corner-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsIdempotentElem.exists_isStarProjection_mul_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/DedekindFinite.lean",
@@ -300700,6 +301025,32 @@
   "labels": [
    "thm:principal-right-ideal-lattice",
    "thm:regular-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIdempotentElem.isMoritaEquivalent_corner",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Morita/Corner/Basic.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "thm:full-idempotents-and-morita-equivalence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIdempotentElem.jacobson_corner",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Idempotents/Corner/Jacobson.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:ideals-and-full-idempotents"
   ],
   "sha256": null,
   "group": 2,
@@ -301080,6 +301431,32 @@
   "line": 117,
   "labels": [
    "prop:smooth-manifold-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsMoritaEquivalent.globalDimension_eq",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Morita/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "prop:morita-invariant-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsMoritaEquivalent.nonempty_finiteProjectiveModulesK0Equiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/CartanMap/Morita.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "prop:morita-invariant-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -301590,6 +301967,19 @@
   "line": 34,
   "labels": [
    "thm:domain-orderable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSemisimpleRing.exists_isIdempotentElem_full_corner_ringEquiv_pi_divisionRing",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Semisimple/FullIdempotent.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "ex:morita-classes-of-semisimple-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -307988,6 +308378,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.cornerSingleOneEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Idempotents/Matrix.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "ex:full-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.covariancePseudoInverse_vecMulVec_self",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/CovariancePseudoInverse.lean",
@@ -310086,6 +310489,19 @@
   "line": 201,
   "labels": [
    "prop:symplectic-block-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.twoSidedIdeal_span_single_one_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Idempotents/Matrix.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "ex:full-idempotents"
   ],
   "sha256": null,
   "group": 2,
@@ -322810,6 +323226,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.AbstractSimplicialComplex.orderComplex",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/OrderComplex.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:reduced-homology-of-a-partially-ordered-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AbstractSimplicialComplex.orderComplexMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/OrderComplex.lean",
+  "kind": "def",
+  "line": 126,
+  "labels": [
+   "prop:monotone-maps-and-reduced-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AbstractSimplicialComplex.orderComplexMap_comp",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/OrderComplex.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:monotone-maps-and-reduced-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AbstractSimplicialComplex.orderComplexMap_id",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialComplex/OrderComplex.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:monotone-maps-and-reduced-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.AddCommGroup.existsUnique_invariantFactors",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean",
@@ -325312,6 +325780,97 @@
   "line": 154,
   "labels": [
    "thm:dominant-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CategoryAlgebra",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/CategoryAlgebra.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "def:category-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CategoryAlgebra.moduleCatEquivModCat",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/ModCat/CategoryAlgebra.lean",
+  "kind": "def",
+  "line": 479,
+  "labels": [
+   "thm:modules-over-category-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CategoryAlgebra.moduleCatMulOppositeEquivModCatOp",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/ModCat/CategoryAlgebra.lean",
+  "kind": "def",
+  "line": 517,
+  "labels": [
+   "thm:modules-over-category-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CategoryAlgebra.one_eq_sum",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/CategoryAlgebra.lean",
+  "kind": "theorem",
+  "line": 458,
+  "labels": [
+   "def:category-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CategoryAlgebra.single_mul_single_of_ne",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/CategoryAlgebra.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "def:category-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CategoryAlgebra.single_mul_single_same",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/CategoryAlgebra.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "def:category-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CategoryTheory.contractibleSpace_classifyingSpace_of_zigzag",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Category/Homotopy.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "cor:reduced-homology-of-a-cone"
   ],
   "sha256": null,
   "group": 2,
@@ -340067,6 +340626,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ModCat.Bimod.tensorLeftEquivalence",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/ModCat/Morita.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "thm:equivalences-and-bimodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ModCat.Flat.isZero_tor_succ",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Preadditive/ModCat/Flat/Tor.lean",
@@ -340368,6 +340940,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Module.IsGenerator",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Generator.lean",
+  "kind": "class",
+  "line": 104,
+  "labels": [
+   "def:progenerator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.IsGenerator.iSup_range_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Generator.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "lem:generators-and-trace-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Module.balancedFlat_iff_equational_criterion",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Flat/Balanced/Basic.lean",
@@ -340428,6 +341026,32 @@
   "line": 39,
   "labels": [
    "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.isGenerator_iff_exists_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Generator.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "lem:generators-and-trace-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.isGenerator_iff_iSup_range_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Generator.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "lem:generators-and-trace-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -360225,6 +360849,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.char_ofMulAction",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Induction/Permutation.lean",
+  "kind": "theorem",
+  "line": 484,
+  "labels": [
+   "prop:permutation-representations-and-marks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.charpoly_circulant",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
@@ -362067,6 +362704,32 @@
   "line": 295,
   "labels": [
    "thm:kostka-dominance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.doubleCosetEquivOrbitQuotient",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/DoubleCoset/Orbits.lean",
+  "kind": "def",
+  "line": 203,
+  "labels": [
+   "prop:products-of-transitive-g-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.doubleCosetQuotientEquivOrbitRelQuotient",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/DoubleCoset/Orbits.lean",
+  "kind": "def",
+  "line": 253,
+  "labels": [
+   "prop:products-of-transitive-g-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -370097,6 +370760,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isMoritaEquivalent_iff_exists_progenerator",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Morita/Progenerator.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:morita-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isMostowRigid_iff",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Mostow.lean",
@@ -373414,6 +374090,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.nonempty_equiv_ofMulAction_iff_forall_natCard_fixedBy_eq",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/CharacterTable/FixedPointCount.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:permutation-representations-and-marks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.nonempty_groupCompositionSeries",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
@@ -374444,12 +375133,26 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.orderComplexRealizationHomeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/Realization/OrderComplex.lean",
+  "kind": "def",
+  "line": 267,
+  "labels": [
+   "prop:reduced-homology-and-the-nerve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.orderedSimplicialChainComplex",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/SimplicialComplex/ChainComplex.lean",
   "kind": "def",
   "line": 228,
   "labels": [
+   "def:reduced-homology-of-a-partially-ordered-set",
    "def:simplicial-homology"
   ],
   "sha256": null,
@@ -374463,6 +375166,7 @@
   "kind": "def",
   "line": 421,
   "labels": [
+   "def:reduced-homology-of-a-partially-ordered-set",
    "def:simplicial-homology"
   ],
   "sha256": null,

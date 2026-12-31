@@ -1,34 +1,43 @@
 # The reading guides of the area 19-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 19-XX:
   title: K-theory
-  topics: the Grothendieck group of a ring
+  topics: the Grothendieck group of a ring, Burnside rings, and Mackey functors
   description: >-
-    K-theory in ModernMath: the Grothendieck group K₀ of a ring, made from the isomorphism
-    classes of its finitely generated projective modules.
+    K-theory in ModernMath: the Grothendieck group K₀ of a ring, the Burnside ring of a finite
+    group, and incomplete Mackey functors.
   about:
     - >-
       \(K\)-theory attaches groups to rings, to spaces, and to operator algebras. The first of
       these groups, the [Grothendieck group](19-k-theory/01-grothendieck-group-of-a-ring)
       \(K_0(R)\) of a ring \(R\), is made from the isomorphism classes of the finitely
-      generated projective modules over \(R\), with direct sums as addition.
+      generated projective modules over \(R\), with direct sums as addition. The
+      [Burnside ring](19-k-theory/02-burnside-rings) of a finite group is made in the same way
+      from the finite sets on which the group acts.
     - >-
       The group \(K_0\) of a C*-algebra, built from
       [projections in matrix algebras](46-functional-analysis/142-projections-k-zero), is
       treated in the area [Functional analysis](46-XX).
 19Axx:
   title: Grothendieck groups and K₀
-  topics: the Grothendieck group of a ring
+  topics: the Grothendieck group of a ring, Burnside rings, and Mackey functors
   description: >-
-    Grothendieck groups in ModernMath: the group K₀ of a ring, made from its finitely
-    generated projective modules with direct sums as addition.
+    Grothendieck groups in ModernMath: the group K₀ of a ring, the Burnside ring of a finite
+    group, and incomplete Mackey functors.
   about:
     - >-
       The finitely generated projective modules over a ring \(R\) are the direct summands of
       the modules \(R^n\). Their isomorphism classes can be added by taking direct sums, and
       the [group \(K_0(R)\)](19-k-theory/01-grothendieck-group-of-a-ring) is made from them.
     - >-
+      The finite sets on which a finite group acts can be added and multiplied as well, by
+      disjoint unions and products. Their formal differences form the
+      [Burnside ring](19-k-theory/02-burnside-rings) of the group. A
+      [Mackey functor](19-k-theory/03-incomplete-mackey-functors) assigns modules to the
+      subgroups of the group, with restrictions to smaller subgroups and transfers to larger
+      ones, and it is incomplete if only some of the transfers are there.
+    - >-
       This sub-area is also for the stability and the efficient generation of modules, for
-      Burnside and representation rings, and for \(K_0\) of group rings and orders.
+      representation rings, and for \(K_0\) of group rings and orders.
 19Bxx:
   title: Whitehead groups and K₁
   topics: MSC2020 subjects

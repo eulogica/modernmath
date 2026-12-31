@@ -2119,3 +2119,133 @@ cor:left-and-right-global-dimension:
       The code proves the equality of the left and the right global dimension for rings that are left and right Noetherian. Semiprimary rings need not be
       Noetherian on either side, so neither statement contains the other.
     checked: 2026-12-29
+
+def:morita-equivalent-rings:
+  - decl: [MoritaEquivalence, IsMoritaEquivalent]
+    match: definition
+    note: >-
+      Part (2), for left modules. MoritaEquivalence R A B is an equivalence of the categories of left modules over two algebras A and B over
+      a commutative semiring R whose functor is R-linear, and IsMoritaEquivalent R A B says that there is one. The case R = ℤ is part (1),
+      since every equivalence is additive, and left and right modules give the same notion by Theorem~\ref{thm:morita-theorem}. The modules
+      lie in the universe that contains both rings. Morita invariant properties are not defined.
+    checked: 2026-12-29
+
+lem:equivalences-of-module-categories:
+  - decl: [CategoryTheory.Equivalence.finiteProjectiveModules_inverseImage, CategoryTheory.Equivalence.finite_functor_obj_iff, CategoryTheory.Equivalence.projective_functor_obj_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3), for left modules: an equivalence of the categories of modules over two rings preserves and reflects the finitely generated
+      modules, the projective modules, and hence the finitely generated projective modules. Parts (1) and (2) are not linked.
+    checked: 2026-12-29
+
+def:full-idempotent:
+  - decl: IsIdempotentElem.Corner
+    match: partial
+    note: >-
+      The corner ring eAe of an idempotent e of a ring A, which may lack a unit element; the unit element of the corner ring is e. Mathlib has
+      no name for full idempotents. The condition AeA = A is written TwoSidedIdeal.span {e} = ⊤ in Tau Ceti.
+    checked: 2026-12-29
+
+prop:functors-of-a-corner-ring:
+  - decl: [IsIdempotentElem.cornerFunctor, IsIdempotentElem.cornerCounitIso, IsIdempotentElem.endSpanSingletonRingEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The functor M ↦ eM on left modules; the isomorphism e·Hom(eA, N) ≅ N, with the homomorphisms of left modules over eAe, for every
+      idempotent e, where part (2) has Ae ⊗ N instead of Hom(eA, N); and the form of part (4) for left modules, that the opposite of the
+      endomorphism ring of the left module Ae is eAe. The tensor product Ae ⊗ N and the adjunction of part (3) are not covered.
+    checked: 2026-12-29
+
+thm:full-idempotents-and-morita-equivalence:
+  - decl: [IsIdempotentElem.cornerEquivalence, IsIdempotentElem.isMoritaEquivalent_corner]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), and part (3) for left modules: if e generates the ring A as a two-sided ideal, then M ↦ eM is an equivalence from the
+      left A-modules to the left eAe-modules, linear over every commutative semiring over which A is an algebra. The quasi-inverse is
+      N ↦ Hom(eA, N), with the homomorphisms of left eAe-modules, and not N ↦ Ae ⊗ N. The version for right modules in part (2) and the
+      converse in part (4) are not stated.
+    checked: 2026-12-29
+
+ex:full-idempotents:
+  - decl: [ModuleCat.matrixEquivalence, IsMoritaEquivalent.matrix]
+    match: partial
+    note: >-
+      The Morita equivalence of a ring R and the ring of the matrices over R in part (1), for left modules and for matrices whose rows and
+      columns are indexed by a nonempty finite set. The functors are M ↦ Mⁿ and N ↦ E₁₁N, with any diagonal matrix unit instead of E₁₁.
+    checked: 2026-12-29
+  - decl: [Matrix.twoSidedIdeal_span_single_one_eq_top, Matrix.cornerSingleOneEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The other two assertions of part (1): a diagonal matrix unit generates the matrix ring as a two-sided ideal, and its corner ring is
+      isomorphic to the ring of the coefficients. Parts (2), (3), and (4) are not covered.
+    checked: 2026-12-29
+
+prop:ideals-and-full-idempotents:
+  - decl: [IsIdempotentElem.cornerQuotientEquiv, IsIdempotentElem.jacobson_corner]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism in part (3) between the quotient of eAe by I ∩ eAe and the corner ring of A/I, and part (4), both for every idempotent e,
+      full or not. The bijection between the ideals in part (1) and its compatibility with products in part (2) are not stated.
+    checked: 2026-12-29
+
+def:progenerator:
+  - decl: TauCeti.Module.IsGenerator
+    source: tauceti
+    match: definition
+    note: >-
+      Generators, for left modules over a semiring: there are finitely many linear forms φᵢ on M and elements mᵢ of M with ∑ φᵢ(mᵢ) = 1. By
+      TauCeti.Module.isGenerator_iff_iSup_range_eq_top this means that the trace ideal is the whole ring. Progenerators have no name of
+      their own; they are the modules with the instances Module.Finite, Module.Projective, and Module.IsGenerator.
+    checked: 2026-12-29
+
+lem:generators-and-trace-ideals:
+  - decl: [TauCeti.Module.isGenerator_iff_iSup_range_eq_top, TauCeti.Module.isGenerator_iff_exists_surjective, TauCeti.Module.IsGenerator.iSup_range_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      In part (1), for left modules over a semiring: the equivalence of (a) and (b), and that (a) implies (d). The conditions (c) and (e) and
+      part (2) are not stated in this form.
+    checked: 2026-12-29
+
+thm:equivalences-and-bimodules:
+  - decl: TauCeti.ModCat.Bimod.tensorLeftEquivalence
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for essentially small preadditive categories C and D instead of rings, which are the preadditive categories with one object: if
+      two bimodules satisfy Q ⊗ P ≅ C(-,-) and P ⊗ Q ≅ D(-,-), then the tensor product with P is an equivalence of the categories of modules, and
+      the tensor product with Q is its inverse. Parts (2), (3), and (4) are not stated for the tensor product over a ring.
+    checked: 2026-12-29
+
+thm:morita-theorem:
+  - decl: TauCeti.isMoritaEquivalent_iff_exists_progenerator
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (2) and the version of (3) for left modules, for algebras over a commutative semiring: A and B are Morita
+      equivalent if and only if B is isomorphic to the opposite of the endomorphism algebra of a finitely generated projective generator P of
+      the category of left A-modules. The rings and the modules lie in one universe. The symmetry between left and right modules and the
+      conditions (4) and (5) are not stated.
+    checked: 2026-12-29
+
+prop:morita-invariant-properties:
+  - decl: [IsMoritaEquivalent.globalDimension_eq, IsMoritaEquivalent.nonempty_finiteProjectiveModulesK0Equiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) for left modules: Morita equivalent algebras over a commutative semiring have the same global dimension, and the
+      Grothendieck groups of their finitely generated projective modules are isomorphic. Parts (1) and (2) are not covered.
+    checked: 2026-12-29
+
+ex:morita-classes-of-semisimple-rings:
+  - decl: IsSemisimpleRing.exists_isIdempotentElem_full_corner_ringEquiv_pi_divisionRing
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1): a semisimple ring has an idempotent that generates it as a two-sided ideal and whose corner ring is isomorphic to a finite
+      product of division rings. The uniqueness in part (2) is not stated.
+    checked: 2026-12-29

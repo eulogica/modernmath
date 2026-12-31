@@ -35,8 +35,8 @@
   title: Modules, bimodules and ideals in associative algebras
   topics: semisimple modules and the Wedderburn–Artin theorem
   description: >-
-    Modules over associative rings: simple and semisimple modules, the Wedderburn–Artin
-    theorem, the density theorem, invariant basis number, and flat modules.
+    Modules over associative rings: semisimple modules, the Wedderburn–Artin theorem, the
+    density theorem, bases, flat modules, and Morita equivalence.
   about:
     - >-
       The modules of a ring are its representations. A module is
@@ -57,8 +57,12 @@
       follows from linear relations in the ring. The page defines the tensor product over an
       associative ring, and it shows when a finitely generated flat module is projective.
     - >-
-      This sub-area is also for bimodules, ideals, projective and injective modules,
-      the decomposition of modules into direct sums, and module categories.
+      Two rings are [Morita equivalent](16-associative-rings/32-morita-equivalence) if their
+      categories of modules are equivalent. For example, a ring is Morita equivalent to the
+      rings of square matrices over it.
+    - >-
+      This sub-area is also for ideals, projective and injective modules, and the
+      decomposition of modules into direct sums.
 16Exx:
   title: Homological methods in associative algebras
   topics: von Neumann regular rings and global dimension
@@ -78,7 +82,9 @@
       The [projective dimension](16-associative-rings/33-global-dimension) of a module is the
       least length of a resolution by projective modules, and the global dimension of a ring
       is the supremum of these numbers over all its modules. For a semiprimary ring it can be
-      read off from the simple modules.
+      read off from the simple modules, and for the
+      [incidence algebra](16-associative-rings/34-global-dimension-of-incidence-algebras) of a
+      finite partially ordered set from the homology of the intervals of the set.
     - >-
       This sub-area is also for \(K\)-theory, Tor and Ext,
       derived categories, Hochschild and cyclic homology, and hereditary rings.
