@@ -53,10 +53,10 @@
       their subgroups.
 20Cxx:
   title: Representation theory of groups
-  topics: representations and characters of finite groups
+  topics: representations and characters of finite groups, and modules over group rings
   description: >-
-    Representation theory of finite groups: actions by linear maps, invariant subspaces, and
-    characters, which determine complex representations.
+    Representation theory of groups: representations of finite groups and their characters,
+    and modules over the group rings of infinite groups.
   about:
     - >-
       A [representation](20-group-theory/29-finite-group-representations) of a finite group is
@@ -65,6 +65,10 @@
       finite dimension records the trace of every element, and it determines the
       representation up to equivalence.
     - >-
+      The von Neumann algebra of a group is a module over the group ring. This module is
+      [flat](20-group-theory/38-flatness-of-group-von-neumann-algebras) if and only if every
+      finitely generated subgroup has a cyclic subgroup of finite index.
+    - >-
       A [lattice over a finite group](20-group-theory/43-lattices-over-finite-groups) is a free
       abelian group of finite rank on which the group acts by automorphisms. For every finite
       group and every rank there are only finitely many of them up to isomorphism, by the
@@ -72,7 +76,7 @@
       one lattice [maps onto](20-group-theory/46-surjections-between-lattices) another one by a
       homomorphism that commutes with the action of the group.
     - >-
-      This sub-area is also for group rings and their modules, Hecke algebras, integral,
+      This sub-area is also for other modules over group rings, Hecke algebras, integral,
       \(p\)-adic, modular, and projective representations, and the representations of
       symmetric groups and of finite groups of Lie type.
 20Dxx:
@@ -245,10 +249,10 @@
       [Functions of a complex variable](30-XX).
 20Jxx:
   title: Connections of group theory with homological algebra and category theory
-  topics: group cohomology, bounded cohomology, and quasimorphisms
+  topics: group cohomology, cohomological dimension, and bounded cohomology
   description: >-
-    Homological methods in group theory: homology and cohomology of groups, bounded
-    cohomology, ℓ¹-homology, and quasimorphisms.
+    Homological methods in group theory: homology and cohomology of groups, cohomological
+    dimension, bounded cohomology, ℓ¹-homology, and quasimorphisms.
   about:
     - >-
       The [homology and the cohomology](20-group-theory/18-homology-of-groups) of a group with
@@ -261,6 +265,10 @@
       A [quasimorphism](20-group-theory/21-quasimorphisms) is a real function on a group that
       is a homomorphism up to a bounded error. The pages mentioned so far build on each other
       in this order.
+    - >-
+      The [cohomological dimension](20-group-theory/37-cohomological-dimension) of a group is
+      the length of the shortest resolution of the trivial module by projective modules over
+      the group ring. Over the integers it is at most one exactly for the free groups.
     - >-
       A seminorm on the real homology of a group measures the cost of representing a class by
       cycles. If the group is finitely presented, this cost can be
