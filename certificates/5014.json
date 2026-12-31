@@ -54,7 +54,7 @@
  },
  "toolchain": "leanprover/lean4:v4.37.0-rc1",
  "mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
- "modernmath": "13025226a165e449e05152e5212402bd834873ba",
+ "modernmath": "153bb8fd0bb9d3a0e8395a4f2c9c1d0b32b307de",
  "dependency_lock": {
   "version": "1.3.0",
   "packagesDir": ".lake/packages",
@@ -184,6 +184,6 @@
   "lakeDir": ".lake",
   "fixedToolchain": false
  },
- "run": "https://github.com/eulogica/modernmath/actions/runs/52969466246",
- "issued": "2026-12-31T13:12:10Z"
+ "run": "https://github.com/eulogica/modernmath/actions/runs/52982901961",
+ "issued": "2026-12-31T14:44:22Z"
 }
