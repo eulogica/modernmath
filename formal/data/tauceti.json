@@ -10081,6 +10081,14 @@
    "start": 81,
    "kind": "theorem"
   },
+  "IsCompact.exists_lineMap_mem_intrinsicFrontier": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 89,
+   "end": 123,
+   "start": 87,
+   "kind": "theorem"
+  },
   "IsCompact.exists_mapClusterPt_of_comp": {
    "file": "TauCeti/Topology/MapClusterPt.lean",
    "module": "TauCeti.Topology.MapClusterPt",
@@ -50508,6 +50516,14 @@
    "start": 187,
    "kind": "theorem"
   },
+  "TauCeti.eq_zero_of_nonneg_of_mem_intrinsicInterior": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 408,
+   "end": 415,
+   "start": 406,
+   "kind": "theorem"
+  },
   "TauCeti.eq_zero_of_sum_eval_mul_cexp_eq_zero_of_injOn": {
    "file": "TauCeti/Analysis/SpecialFunctions/Exp/ExponentialPolynomial.lean",
    "module": "TauCeti.Analysis.SpecialFunctions.Exp.ExponentialPolynomial",
@@ -50674,6 +50690,14 @@
    "line": 336,
    "end": 361,
    "start": 333,
+   "kind": "theorem"
+  },
+  "TauCeti.eventually_add_smul_mem_of_mem_intrinsicInterior": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 379,
+   "end": 383,
+   "start": 377,
    "kind": "theorem"
   },
   "TauCeti.eventually_gt_of_deriv_deriv_neg": {
@@ -51461,6 +51485,14 @@
    "line": 253,
    "end": 280,
    "start": 248,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_mem_and_mem_openSegment_of_mem_intrinsicInterior": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 394,
+   "end": 404,
+   "start": 392,
    "kind": "theorem"
   },
   "TauCeti.exists_mem_closedBall_prod_eq_zero_of_inner_nonneg": {
@@ -54272,6 +54304,30 @@
    "start": 137,
    "kind": "theorem"
   },
+  "TauCeti.intrinsicInterior_inter": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 527,
+   "end": 535,
+   "start": 524,
+   "kind": "theorem"
+  },
+  "TauCeti.intrinsicInterior_mono_of_affineSpan_eq": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 152,
+   "end": 155,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "TauCeti.intrinsicInterior_mono_of_inter_intrinsicInterior_nonempty": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 515,
+   "end": 522,
+   "start": 513,
+   "kind": "theorem"
+  },
   "TauCeti.inv_dftMatrix": {
    "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
    "module": "TauCeti.Analysis.Fourier.ZMod.Matrix",
@@ -56777,6 +56833,22 @@
    "line": 182,
    "end": 192,
    "start": 180,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_intrinsicInterior_iff_eventually": {
+   "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Convex.Intrinsic",
+   "line": 179,
+   "end": 185,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_intrinsicInterior_iff_forall_lt": {
+   "file": "TauCeti/Analysis/Convex/Polyhedron/Boundary.lean",
+   "module": "TauCeti.Analysis.Convex.Polyhedron.Boundary",
+   "line": 127,
+   "end": 141,
+   "start": 124,
    "kind": "theorem"
   },
   "TauCeti.mem_lineStabilizer_iff": {
@@ -59951,6 +60023,14 @@
    "line": 294,
    "end": 300,
    "start": 292,
+   "kind": "def"
+  },
+  "TauCeti.strictVoronoiCell": {
+   "file": "TauCeti/Geometry/Euclidean/StrictVoronoi.lean",
+   "module": "TauCeti.Geometry.Euclidean.StrictVoronoi",
+   "line": 43,
+   "end": 44,
+   "start": 41,
    "kind": "def"
   },
   "TauCeti.sub_weylGroup_smul_mem_posRootCone_of_dominantIntegral": {

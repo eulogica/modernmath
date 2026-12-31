@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21771 | 8192 | 0 | 29963 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21787 | 8202 | 0 | 29989 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -5146,6 +5146,8 @@ group.
 | `Continuous.stronglyMeasurable_of_hasCompactMulSupport` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 765 | `prop:measurability-of-almost-continuous-functions` | Mathlib |  |
 | `Continuous.subtype_mk` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 431 | `prop:subspace-maps` | Mathlib |  |
 | `Continuous.uniformContinuous_of_tendsto_cocompact` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 76 | `prop:uniform-continuity-compact` | Mathlib |  |
+| `ContinuousAffineEquiv.intrinsicFrontier_image` | Mathlib | theorem | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 306 | `prop:properties-of-the-relative-interior` | Mathlib |  |
+| `ContinuousAffineEquiv.intrinsicInterior_image` | Mathlib | theorem | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 298 | `prop:properties-of-the-relative-interior` | Mathlib |  |
 | `ContinuousAlternatingMap` | Mathlib | structure | `Mathlib/Topology/Algebra/Module/Alternating/Basic.lean`, line 40 | `def:alternating-map`, `def:differential-forms` | Mathlib |  |
 | `ContinuousAlternatingMap.alternatization_toContinuousMultilinearMap` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Alternating/Basic.lean`, line 668 | `thm:alternatization` | Mathlib |  |
 | `ContinuousAlternatingMap.alternatizeUncurryFin` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean`, line 124 | `prop:alternating-uncurrying` | Mathlib |  |
@@ -5579,6 +5581,7 @@ group.
 | `Convex.lipschitzOnWith_of_nnNorm_fderiv_le` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 518 | `cor:zero-derivative` | Mathlib |  |
 | `Convex.norm_image_sub_le_of_norm_hasFDerivWithin_le'` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 543 | `thm:mean-value-inequality-normed` | Mathlib |  |
 | `Convex.nullMeasurableSet` | Mathlib | theorem | `Mathlib/Analysis/Convex/Measure.lean`, line 89 | `prop:boundaries-of-convex-sets` | Mathlib |  |
+| `Convex.openSegment_intrinsicInterior_intrinsicClosure_subset_intrinsicInterior` | Mathlib | theorem | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 452 | `thm:segments-into-the-relative-interior` | Mathlib |  |
 | `Convex.radon_partition` | Mathlib | theorem | `Mathlib/Analysis/Convex/Radon.lean`, line 48 | `thm:radon` | Mathlib |  |
 | `Convex.set_average_mem` | Mathlib | theorem | `Mathlib/Analysis/Convex/Integral.lean`, line 94 | `prop:bochner-integral-properties` | Mathlib |  |
 | `Convex.sum_mem` | Mathlib | theorem | `Mathlib/Analysis/Convex/Combination.lean`, line 217 | `thm:jensen` | Mathlib |  |
@@ -5720,6 +5723,10 @@ group.
 | `DFA.toNFA_correct` | Mathlib | theorem | `Mathlib/Computability/NFA.lean`, line 347 | `thm:subset-construction` | Mathlib |  |
 | `DFA.union` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 289 | `prop:regular-language-closure` | Mathlib |  |
 | `DedekindCut.continuous_principal` | Mathlib | theorem | `Mathlib/Topology/Order/Completion.lean`, line 44 | `thm:order-completion` | Mathlib |  |
+| `Delone.DeloneSet` | Mathlib | structure | `Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean`, line 66 | `def:delone-set` | Mathlib |  |
+| `Delone.DeloneSet.eq_of_mem_ball` | Mathlib | lemma | `Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean`, line 131 | `prop:properties-of-delone-sets` | Mathlib |  |
+| `Delone.DeloneSet.mapBilipschitz` | Mathlib | def | `Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean`, line 148 | `prop:images-of-delone-sets` | Mathlib |  |
+| `Delone.DeloneSet.mapIsometry` | Mathlib | def | `Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean`, line 186 | `prop:images-of-delone-sets` | Mathlib |  |
 | `DeltaGenerated` | Mathlib | abbrev | `Mathlib/Topology/Category/DeltaGenerated.lean`, line 39 | `thm:generated-spaces-coreflective` | Mathlib |  |
 | `DeltaGenerated.coreflectorAdjunction` | Mathlib | abbrev | `Mathlib/Topology/Category/DeltaGenerated.lean`, line 66 | `thm:generated-spaces-coreflective` | Mathlib |  |
 | `DeltaGeneratedSpace` | Mathlib | abbrev | `Mathlib/Topology/Compactness/DeltaGeneratedSpace.lean`, line 44 | `def:delta-generated-space` | Mathlib |  |
@@ -12616,7 +12623,7 @@ group.
 | `Metric.IsCover.isCompact_closure` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Cover.lean`, line 172 | `prop:nets` | Mathlib |  |
 | `Metric.IsCover.mono` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Cover.lean`, line 59 | `prop:nets` | Mathlib |  |
 | `Metric.IsCover.mono_radius` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Cover.lean`, line 63 | `prop:nets` | Mathlib |  |
-| `Metric.IsCover.of_maximal_isSeparated` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Cover.lean`, line 100 | `prop:maximal-separated-sets` | Mathlib |  |
+| `Metric.IsCover.of_maximal_isSeparated` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Cover.lean`, line 100 | `prop:maximal-separated-sets`, `thm:existence-of-delone-sets` | Mathlib |  |
 | `Metric.IsCover.refl` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Cover.lean`, line 56 | `prop:nets` | Mathlib |  |
 | `Metric.IsCover.singleton_of_ediam_le` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Cover.lean`, line 86 | `prop:nets` | Mathlib |  |
 | `Metric.IsSeparated` | Mathlib | def | `Mathlib/Topology/MetricSpace/MetricSeparated.lean`, line 43 | `def:net-separated` | Mathlib |  |
@@ -16657,6 +16664,7 @@ group.
 | `Set.Intersecting.isUpperSet'` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Intersecting.lean`, line 114 | `prop:intersecting-bound` | Mathlib |  |
 | `Set.Intersecting.is_max_iff_card_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Intersecting.lean`, line 161 | `prop:intersecting-bound` | Mathlib |  |
 | `Set.MapsTo.closure` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 207 | `prop:flow-invariant-sets` | Mathlib |  |
+| `Set.Nonempty.intrinsicInterior` | Mathlib | theorem | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 477 | `thm:existence-of-relative-interior-points` | Mathlib |  |
 | `Set.OrdConnected` | Mathlib | class | `Mathlib/Order/Interval/Set/Defs.lean`, line 91 | `def:order-topology` | Mathlib |  |
 | `Set.OrdConnected.image_hasDerivWithinAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Darboux.lean`, line 76 | `thm:darboux` | Mathlib |  |
 | `Set.PairwiseDisjoint.countable_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 489 | `prop:product-chain-condition`, `prop:separable-spaces`, `prop:smooth-manifold-topology`, `prop:topological-chain-condition` | Mathlib |  |
@@ -19698,6 +19706,7 @@ group.
 | `closure_prod_eq` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 531 | `prop:product-closure` | Mathlib |  |
 | `closure_residualEq` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 77 | `lem:locally-closed-boundary` | Mathlib |  |
 | `closure_sUnion_irreducibleComponents_sdiff_singleton` | Mathlib | theorem | `Mathlib/Topology/Irreducible.lean`, line 361 | `prop:finitely-many-components` | Mathlib |  |
+| `closure_sdiff_intrinsicInterior` | Mathlib | theorem | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 415 | `prop:properties-of-the-relative-interior` | Mathlib |  |
 | `closure_submonoidClosure_eq_closure_subgroupClosure` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/SubmonoidClosure.lean`, line 118 | `prop:powers-compact-groups` | Mathlib |  |
 | `closure_subtype` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 537 | `prop:subspace-closure` | Mathlib |  |
 | `closure_union` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 302 | `prop:closure` | Mathlib |  |
@@ -20516,6 +20525,7 @@ group.
 | `interior_mono` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 84 | `prop:interior` | Mathlib |  |
 | `interior_sUnion_eq_empty_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 147 | `prop:baire-countable` | Mathlib |  |
 | `interior_subset` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 49 | `prop:interior` | Mathlib |  |
+| `interior_subset_intrinsicInterior` | Mathlib | theorem | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 142 | `prop:properties-of-the-relative-interior` | Mathlib |  |
 | `interior_univ` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 95 | `prop:interior` | Mathlib |  |
 | `intermediate_value_univ` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 178 | `thm:intermediate-value-order` | Mathlib |  |
 | `intermediate_value_univ₂` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 74 | `thm:intermediate-value-order` | Mathlib |  |
@@ -20555,6 +20565,11 @@ group.
 | `intervalIntegral.norm_integral_le_abs_integral_norm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 767 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `intervalIntegral.norm_integral_le_of_norm_le_const_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 786 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `intervalIntegral.sub_le_integral_of_hasDeriv_right_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1070 | `lem:increments-bounded-by-integrals` | Mathlib |  |
+| `intrinsicFrontier` | Mathlib | def | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 65 | `def:relative-interior` | Mathlib |  |
+| `intrinsicInterior` | Mathlib | def | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 61 | `def:relative-interior` | Mathlib |  |
+| `intrinsicInterior_nonempty` | Mathlib | theorem | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 490 | `thm:existence-of-relative-interior-points` | Mathlib |  |
+| `intrinsicInterior_prod_eq` | Mathlib | theorem | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 220 | `prop:properties-of-the-relative-interior` | Mathlib |  |
+| `intrinsicInterior_subset` | Mathlib | theorem | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 89 | `prop:properties-of-the-relative-interior` | Mathlib |  |
 | `inv_inf` | Mathlib | lemma | `Mathlib/Algebra/Order/Group/Lattice.lean`, line 83 | `lem:l-group-distributive` | Mathlib |  |
 | `inv_le_inv_iff` | Mathlib | theorem | `Mathlib/Algebra/Order/Group/Unbundled/Basic.lean`, line 228 | `lem:po-inverse` | Mathlib |  |
 | `inv_sup` | Mathlib | lemma | `Mathlib/Algebra/Order/Group/Lattice.lean`, line 81 | `lem:l-group-distributive` | Mathlib |  |
@@ -20602,6 +20617,7 @@ group.
 | `isClosed_iff_derivedSet_subset` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 70 | `prop:derived-sets` | Mathlib |  |
 | `isClosed_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 49 | `prop:closure-filters` | Mathlib |  |
 | `isClosed_induced_iff` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 416 | `prop:initial-topologies`, `prop:subspaces` | Mathlib |  |
+| `isClosed_intrinsicFrontier` | Mathlib | theorem | `Mathlib/Analysis/Convex/Intrinsic.lean`, line 187 | `prop:properties-of-the-relative-interior` | Mathlib |  |
 | `isClosed_isNowhereDense_iff_compl` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 256 | `prop:nowhere-dense` | Mathlib |  |
 | `isClosed_le` | Mathlib | theorem | `Mathlib/Topology/Order/OrderClosed.lean`, line 428 | `prop:comparison-continuous-maps` | Mathlib |  |
 | `isClosed_monotone` | Mathlib | theorem | `Mathlib/Topology/Order/OrderClosed.lean`, line 536 | `prop:comparison-continuous-maps` | Mathlib |  |
@@ -21941,7 +21957,7 @@ group.
 | `AffineEquiv.mul_constVAdd_mul_inv` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 263 | `thm:affine-group` | Tau Ceti |  |
 | `AffineIndependent.exists_continuousAffineMap_eqOn` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Affine/Interpolation.lean`, line 40 | `thm:barycentric-coordinates` | Tau Ceti |  |
 | `AffineIndependent.isExtreme_convexHull` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Extreme.lean`, line 194 | `ex:cube-simplex-cross-polytope` | Tau Ceti |  |
-| `AffineIndependent.mem_intrinsicInterior_convexHull_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/OpenSimplex.lean`, line 84 | `prop:closed-and-open-simplices` | Tau Ceti |  |
+| `AffineIndependent.mem_intrinsicInterior_convexHull_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/OpenSimplex.lean`, line 84 | `prop:closed-and-open-simplices`, `thm:existence-of-relative-interior-points` | Tau Ceti |  |
 | `AffineSubspace.subsingleton_inter_of_disjoint_direction` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Transverse.lean`, line 65 | `thm:two-affine-subspaces` | Tau Ceti |  |
 | `AlgEquiv.abs_apply_of_real` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/RealField.lean`, line 46 | `thm:multiplicative-norms` | Tau Ceti |  |
 | `AlgEquiv.norm_apply_of_complex` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/RealField.lean`, line 53 | `thm:multiplicative-norms` | Tau Ceti |  |
@@ -23160,6 +23176,7 @@ group.
 | `IsCoercive.mem_graph_formGenerator_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Generation/Form.lean`, line 174 | `thm:coercive-form-semigroup` | Tau Ceti |  |
 | `IsCoercive.mem_range_iff_summable_mul_inner_sq` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/EigenExpansion.lean`, line 135 | `thm:dirichlet-eigenfunction-basis` | Tau Ceti |  |
 | `IsCompact.convexHull_extremePoints` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/MinkowskiCaratheodory.lean`, line 85 | `cor:polytope-convex-hull-of-vertices` | Tau Ceti |  |
+| `IsCompact.exists_lineMap_mem_intrinsicFrontier` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 89 | `prop:relative-boundary-of-a-compact-convex-set` | Tau Ceti |  |
 | `IsCompact.exists_mapClusterPt_of_comp` | Tau Ceti | theorem | `TauCeti/Topology/MapClusterPt.lean`, line 52 | `thm:continuous-images-of-limit-sets` | Tau Ceti |  |
 | `IsCompact.harnack_inequality` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Harnack/Basic.lean`, line 110 | `thm:harnack-inequality` | Tau Ceti |  |
 | `IsCompact.measurable_hausdorffMeasure_inter_preimage` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Hausdorff.lean`, line 377 | `lem:eilenberg-inequality` | Tau Ceti |  |
@@ -28210,6 +28227,7 @@ group.
 | `TauCeti.eq_riemannianVolume_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Volume.lean`, line 120 | `prop:riemannian-manifold-volume` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_forall_localHomologyRestriction_eq_zero` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean`, line 287 | `lem:homology-compact-subset-manifold` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_isBigO_sum_pow_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Asymptotics/TruncatedPowerSeries.lean`, line 189 | `thm:taylor-peano` | Tau Ceti |  |
+| `TauCeti.eq_zero_of_nonneg_of_mem_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 408 | `prop:extension-beyond-relative-interior-points` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_sum_eval_mul_cexp_eq_zero_of_injOn` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Exp/ExponentialPolynomial.lean`, line 267 | `lem:exponential-polynomials-independent` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 450 | `cor:poisson-regularity` | Tau Ceti |  |
 | `TauCeti.equivalent_binary_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Binary.lean`, line 282 | `ex:quadratic-forms` | Tau Ceti |  |
@@ -28231,6 +28249,7 @@ group.
 | `TauCeti.eulerChar_torus` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Torus.lean`, line 50 | `ex:euler-characteristics` | Tau Ceti |  |
 | `TauCeti.eulerChar_union_add_eulerChar_inter` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/MayerVietoris.lean`, line 93 | `prop:euler-characteristic-properties` | Tau Ceti |  |
 | `TauCeti.eval_veroneseMonomials_veroneseLinearForm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Veronese.lean`, line 336 | `cor:hypersurface-sections-as-hyperplane-sections` | Tau Ceti |  |
+| `TauCeti.eventually_add_smul_mem_of_mem_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 379 | `prop:extension-beyond-relative-interior-points` | Tau Ceti |  |
 | `TauCeti.eventually_gt_of_deriv_deriv_neg` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 205 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.eventually_isZero_singularHomology_complexBasePair` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Singular.lean`, line 70 | `thm:euler-characteristic-cw-complexes` | Tau Ceti |  |
 | `TauCeti.eventually_lt_of_deriv_deriv_pos` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 197 | `thm:higher-derivative-test` | Tau Ceti |  |
@@ -28329,6 +28348,7 @@ group.
 | `TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean`, line 104 | `ex:difference-quotients-l1` | Tau Ceti |  |
 | `TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/ExponentOne.lean`, line 190 | `rem:bessel-potential-exponents` | Tau Ceti |  |
 | `TauCeti.exists_memSobolev_one_top_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Infinity.lean`, line 253 | `rem:bessel-potential-exponents` | Tau Ceti |  |
+| `TauCeti.exists_mem_and_mem_openSegment_of_mem_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 394 | `cor:characterisation-of-relative-interior-points` | Tau Ceti |  |
 | `TauCeti.exists_mem_closedBall_prod_eq_zero_of_inner_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/PoincareMiranda.lean`, line 86 | `cor:zeros-of-maps-on-balls`, `thm:poincare-miranda` | Tau Ceti |  |
 | `TauCeti.exists_mem_elementarySubgroup_eq_mul_diagGL_mulSingle` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/DieudonneDeterminant.lean`, line 500 | `thm:determinant-exact-sequence`, `thm:special-linear-group-transvections` | Tau Ceti |  |
 | `TauCeti.exists_mem_frobeniusFixedSubfield` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 228 | `ex:frobenius-not-closed` | Tau Ceti |  |
@@ -28424,7 +28444,7 @@ group.
 | `TauCeti.finrank_mul_finrank_centralizer_of_isSimpleRing_tensorProduct_mulOpposite` | Tau Ceti | theorem | `TauCeti/Algebra/CentralSimple/Centralizer/Basic.lean`, line 315 | `thm:double-centraliser` | Tau Ceti |  |
 | `TauCeti.finrank_mul_rpow_pow_mul_le_volume_real_sub` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Basic.lean`, line 260 | `cor:volumes-of-neighbourhoods` | Tau Ceti |  |
 | `TauCeti.finrank_tangentSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IsManifold/Basic.lean`, line 97 | `prop:tangent-space-coordinates` | Tau Ceti |  |
-| `TauCeti.finrank_vectorSpan_lt_of_disjoint_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 267 | `prop:faces-of-a-polyhedron` | Tau Ceti |  |
+| `TauCeti.finrank_vectorSpan_lt_of_disjoint_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 267 | `prop:convex-subsets-and-relative-interior`, `prop:faces-of-a-polyhedron` | Tau Ceti |  |
 | `TauCeti.finsum_finrank_singularHomology_complexBasePair` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Singular.lean`, line 109 | `thm:euler-characteristic-cw-complexes` | Tau Ceti |  |
 | `TauCeti.finsum_finrank_singularHomology_subcomplexPair` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Subcomplex.lean`, line 91 | `thm:euler-characteristic-cw-complexes` | Tau Ceti |  |
 | `TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 157 | `ex:frobenius-not-closed` | Tau Ceti |  |
@@ -28679,6 +28699,9 @@ group.
 | `TauCeti.integral_toSphere_le_integral_toSphere_of_laplacian_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean`, line 498 | `thm:mean-value-property` | Tau Ceti |  |
 | `TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_lt_norm` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean`, line 126 | `prop:potential-sphere-ball` | Tau Ceti |  |
 | `TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_norm_lt` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean`, line 141 | `prop:potential-sphere-ball` | Tau Ceti |  |
+| `TauCeti.intrinsicInterior_inter` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 527 | `thm:relative-interior-of-an-intersection` | Tau Ceti |  |
+| `TauCeti.intrinsicInterior_mono_of_affineSpan_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 152 | `prop:properties-of-the-relative-interior` | Tau Ceti |  |
+| `TauCeti.intrinsicInterior_mono_of_inter_intrinsicInterior_nonempty` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 515 | `prop:convex-subsets-and-relative-interior` | Tau Ceti |  |
 | `TauCeti.inv_dftMatrix` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 232 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.inv_smul_dirichletFace` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean`, line 129 | `prop:dirichlet-faces` | Tau Ceti |  |
 | `TauCeti.inversions` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Inversions/Basic.lean`, line 73 | `thm:weyl-group-length` | Tau Ceti |  |
@@ -28992,6 +29015,8 @@ group.
 | `TauCeti.mem_flowDomain_flowOf_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Basic.lean`, line 320 | `thm:maximal-integral-curves` | Tau Ceti |  |
 | `TauCeti.mem_frobeniusFixedSubfield` | Tau Ceti | theorem | `TauCeti/Algebra/CharP/Frobenius/Fixed.lean`, line 349 | `thm:finite-field-subfields` | Tau Ceti |  |
 | `TauCeti.mem_interior_dirichletDomain_of_forall_dist_lt` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 182 | `thm:kleinian-dirichlet-domain` | Tau Ceti |  |
+| `TauCeti.mem_intrinsicInterior_iff_eventually` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Intrinsic.lean`, line 179 | `def:relative-interior` | Tau Ceti |  |
+| `TauCeti.mem_intrinsicInterior_iff_forall_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Polyhedron/Boundary.lean`, line 127 | `prop:relative-interior-of-a-polyhedron` | Tau Ceti |  |
 | `TauCeti.mem_lineStabilizer_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/LineHyperplane.lean`, line 112 | `prop:projective-action-on-lines` | Tau Ceti |  |
 | `TauCeti.mem_maximalIntegralCurveInterval_maximalIntegralCurve_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Flow.lean`, line 138 | `cor:flow-of-an-autonomous-equation`, `prop:autonomous-solutions-ode` | Tau Ceti |  |
 | `TauCeti.mem_nonUnitalJacobson_iff_forall_nonUnitalAlgHom_apply_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/Character/Basic.lean`, line 94 | `thm:automatic-continuity-characters` | Tau Ceti |  |
@@ -29388,6 +29413,7 @@ group.
 | `TauCeti.stereographic'_mem_maximalAtlas` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/Sphere.lean`, line 391 | `prop:sphere-smooth-structure` | Tau Ceti |  |
 | `TauCeti.strictUpperTriangular` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 199 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.strictUpperTriangularIdeal` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 294 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `TauCeti.strictVoronoiCell` | Tau Ceti | def | `TauCeti/Geometry/Euclidean/StrictVoronoi.lean`, line 43 | `def:voronoi-cell` | Tau Ceti |  |
 | `TauCeti.sub_weylGroup_smul_mem_posRootCone_of_dominantIntegral` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/DominantIntegral.lean`, line 169 | `thm:dominant-vectors` | Tau Ceti |  |
 | `TauCeti.subsingleton_singularHomology_of_isEmpty_homologicalOrientation` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/TopHomology.lean`, line 77 | `thm:fundamental-class` | Tau Ceti |  |
 | `TauCeti.subsingleton_tensorProduct_zmod_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZMod/TensorProduct.lean`, line 60 | `ex:tensor-products-of-cyclic-groups` | Tau Ceti |  |
