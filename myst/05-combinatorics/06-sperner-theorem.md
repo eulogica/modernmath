@@ -358,6 +358,9 @@ the members of an antichain (Theorem, p. 299 of {cite}`Lubell1966`). Frankl and 
 Ahlswede and Zhang published their identity in 1990. They obtained it by counting also the chains that do not meet the
 antichain, and the proof above is theirs (Theorem 1 of {cite}`AhlswedeZhang1990`).
 
+Another result of Sperner from the same year, on labellings of the vertices of a triangulated simplex, is also called Sperner's
+lemma; see also {prf:ref}`lem-sperner-labelling`.
+
 % formalisation-note
 
 The results of this page are formalised in Mathlib, in the folder `Mathlib/Combinatorics/SetFamily`: shadows in the

@@ -21,8 +21,9 @@ in it. Permanent tags assigned in this area begin with P.
   algebras, and the pin and spin groups.
 * [15Bxx Special matrices](https://modernmath.com/msc/15Bxx/): Hermitian and positive
   definite matrices, permutation matrices and stochastic matrices, nonnegative matrices
-  and the Perron–Frobenius theorem, circulant matrices and Hadamard matrices, and totally
-  unimodular and totally nonnegative matrices.
+  and the Perron–Frobenius theorem, circulant matrices and Hadamard matrices, totally
+  unimodular and totally nonnegative matrices, and the Hermite normal form of an integral
+  matrix.
 
 Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on
 [ordinals](#sec-ordinals), and the arithmetic of [infinite cardinals](#sec-cardinal-arithmetic).

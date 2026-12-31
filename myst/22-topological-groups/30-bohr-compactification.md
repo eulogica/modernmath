@@ -101,8 +101,8 @@ Let $G$ be a topological group.
    $$
 
    with this homomorphism as the map $b$, is a Bohr compactification of $G$.
-2. If $b\colon G\to bG$ and $b'\colon G\to b'G$ are Bohr compactifications of $G$, there is exactly one isomorphism of
-   topological groups $h\colon bG\to b'G$ with $h\circ b=b'$.
+1. If $b\colon G\to bG$ and $b'\colon G\to b'G$ are Bohr compactifications of $G$, there is exactly one isomorphism of topological groups
+   $h\colon bG\to b'G$ with $h\circ b=b'$.
 :::
 
 :::{prf:proof}
@@ -148,13 +148,11 @@ For locally compact groups, {prf:ref}`prop-minimally-almost-periodic-criteria`(i
 
 Let $G$ be a topological group with Bohr compactification $b\colon G\to bG$.
 
-1. The kernel of $b$ is the intersection of the kernels of the continuous homomorphisms $G\to U(d)$ with $d\geq1$. So $G$ is
-   maximally almost periodic if and only if $b$ is injective.
-2. The following are equivalent:
-   (a) $G$ is minimally almost periodic;
-   (b) every continuous homomorphism from $G$ to a compact group is trivial;
-   (c) the group $bG$ is trivial.
-3. If $G$ is abelian, then $G$ is minimally almost periodic if and only if every continuous homomorphism from $G$ to $\mathbb{T}$ is
+1. The kernel of $b$ is the intersection of the kernels of the continuous homomorphisms $G\to U(d)$ with $d\geq1$. So $G$ is maximally
+   almost periodic if and only if $b$ is injective.
+1. The following are equivalent: (a) $G$ is minimally almost periodic; (b) every continuous homomorphism from $G$ to a compact group is
+   trivial; (c) the group $bG$ is trivial.
+1. If $G$ is abelian, then $G$ is minimally almost periodic if and only if every continuous homomorphism from $G$ to $\mathbb{T}$ is
    trivial, and maximally almost periodic if and only if these homomorphisms separate the points of $G$.
 :::
 
@@ -177,14 +175,13 @@ $\rho(g)=1$ if and only if $\chi_i(g)=1$ for every $i$. Both statements follow.
 
 Let $G$ be a topological group.
 
-1. If there is a continuous homomorphism with dense image from a minimally almost periodic group to $G$, then $G$ is minimally
-   almost periodic.
-2. If $G$ has a set of minimally almost periodic subgroups whose union generates a dense subgroup of $G$, then $G$ is minimally almost
+1. If there is a continuous homomorphism with dense image from a minimally almost periodic group to $G$, then $G$ is minimally almost
    periodic.
-3. If $G$ is extremely amenable, then it is minimally almost periodic.
-4. If $G$ is connected and there is $n\geq1$ such that $g^n$ is the identity for every $g\in G$, then $G$ is minimally almost
+1. If $G$ has a set of minimally almost periodic subgroups whose union generates a dense subgroup of $G$, then $G$ is minimally almost
    periodic.
-5. If $G$ is minimally almost periodic, and if it is compact or if it is locally compact and abelian, then $G$ is trivial.
+1. If $G$ is extremely amenable, then it is minimally almost periodic.
+1. If $G$ is connected and there is $n\geq1$ such that $g^n$ is the identity for every $g\in G$, then $G$ is minimally almost periodic.
+1. If $G$ is minimally almost periodic, and if it is compact or if it is locally compact and abelian, then $G$ is trivial.
 :::
 
 :::{prf:proof}
@@ -293,6 +290,12 @@ multiples of a positive integer $q$ is a Bohr neighbourhood of $0$, with $\alpha
 $\mathbb{Z}$ is not discrete, because $b(\mathbb{Z})$ is an infinite dense subgroup of a compact group.
 :::
 
+The closures in $b\mathbb{Z}$ of infinite sets of integers can be large or small. The closure of $b(\mathbb{Z})$ is the whole group. On the
+other hand, if $E\subseteq\mathbb{Z}$ is a Sidon set in the sense of harmonic analysis ({prf:ref}`def-sidon-set-harmonic-analysis`), for
+example the set of the powers of $2$ ({prf:ref}`ex-powers-sidon-constant`), then $E$ is closed and discrete in the Bohr topology of
+$\mathbb{Z}$, and the closure of $b(E)$ in $b\mathbb{Z}$ has Haar measure $0$. This is a part of {prf:ref}`thm-bohr-closure-sidon`, whose
+proof rests on a covering theorem for lattices that is stated without proof on [](#sec-characters-of-a-lattice-small-vectors).
+
 % history
 
 Bohr published the theory of almost periodic functions of a real variable in the 1920s, and proved that they are the uniform limits of finite
@@ -311,5 +314,7 @@ the construction by finite-dimensional representations {cite:p}`Bekka2024`.
 
 The proof of {prf:ref}`thm-compact-group-representations` uses integral operators, as the original one does. The description of Bohr
 neighbourhoods of integers is that of Katznelson (Lemma 2.1 of {cite}`Katznelson2001`). The definition of minimally almost periodic groups
-and part of the proof of {prf:ref}`prop-minimally-almost-periodic-criteria` follow a manuscript of Codenotti, Geiß, and Lupini
-of December 2026, which has not been refereed (Appendix A of {cite}`CodenottiGeissLupini2026`).
+and part of the proof of {prf:ref}`prop-minimally-almost-periodic-criteria` follow a manuscript of Codenotti, Geiß, and Lupini of December
+2026, which has not been refereed (Appendix A of {cite}`CodenottiGeissLupini2026`). The theorem on the closures of Sidon sets of integers
+that is mentioned after {prf:ref}`ex-bohr-integers` is from a preprint of Lupini of December 2026, which has not been refereed either
+(Theorem 4.4 of {cite}`LupiniSidon2026`).

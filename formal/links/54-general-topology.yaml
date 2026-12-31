@@ -6765,3 +6765,30 @@ ex:order-topology:
       has an immediate successor and an immediate predecessor, unless it is the greatest or the least
       element, the order topology is discrete.
     checked: 2026-12-23
+
+prop:topological-chain-condition:
+  - decl: [Pairwise.countable_of_isOpen_disjoint, Set.PairwiseDisjoint.countable_of_isOpen]
+    match: partial
+    note: >-
+      The theorems say that in a separable space every family of pairwise disjoint nonempty open sets is countable, the first for
+      a family indexed by a type, the second for a family indexed by a set. This is the first claim of item (2). Mathlib has no
+      name for the countable chain condition, and the other items are not covered.
+    checked: 2026-12-29
+
+prop:product-chain-condition:
+  - decl: Set.PairwiseDisjoint.countable_of_isOpen
+    match: related
+    note: >-
+      The theorem gives the countable chain condition for separable spaces. With the separability of countable products
+      it covers products of countably many separable spaces, but it says nothing about uncountable products.
+    checked: 2026-12-29
+
+prop:countable-compact-scattered:
+  - decl: TauCeti.not_countable_of_mem_residual
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem says that in a nonempty T₁ Baire space without isolated points every comeagre set is uncountable. For the whole
+      space as the comeagre set this is item (1). Scattered spaces are not defined, and items (2) and (3) are not covered. The
+      Baire property of locally compact Hausdorff spaces is the instance BaireSpace.of_t2Space_locallyCompactSpace of Mathlib.
+    checked: 2026-12-29
