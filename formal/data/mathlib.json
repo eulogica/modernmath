@@ -34819,6 +34819,22 @@
    "start": 640,
    "kind": "def"
   },
+  "Chebyshev.pi_ge": {
+   "file": "Mathlib/NumberTheory/Chebyshev.lean",
+   "module": "Mathlib.NumberTheory.Chebyshev",
+   "line": 869,
+   "end": 873,
+   "start": 869,
+   "kind": "theorem"
+  },
+  "Chebyshev.pi_ge_of_four_le": {
+   "file": "Mathlib/NumberTheory/Chebyshev.lean",
+   "module": "Mathlib.NumberTheory.Chebyshev",
+   "line": 880,
+   "end": 887,
+   "start": 880,
+   "kind": "lemma"
+  },
   "Circle.isCoveringMap_exp": {
    "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
@@ -38312,6 +38328,14 @@
    "line": 31,
    "end": 32,
    "start": 31,
+   "kind": "theorem"
+  },
+  "Complex.isPrimitiveRoot_exp": {
+   "file": "Mathlib/RingTheory/RootsOfUnity/Complex.lean",
+   "module": "Mathlib.RingTheory.RootsOfUnity.Complex",
+   "line": 95,
+   "end": 97,
+   "start": 95,
    "kind": "theorem"
   },
   "Complex.isQuotientCoveringMap_npow": {
@@ -45125,6 +45149,14 @@
    "line": 116,
    "end": 117,
    "start": 110,
+   "kind": "def"
+  },
+  "CyclotomicField": {
+   "file": "Mathlib/NumberTheory/Cyclotomic/Basic.lean",
+   "module": "Mathlib.NumberTheory.Cyclotomic.Basic",
+   "line": 657,
+   "end": 658,
+   "start": 654,
    "kind": "def"
   },
   "DFA": {
@@ -71542,6 +71574,142 @@
    "start": 760,
    "kind": "theorem"
   },
+  "IsCyclotomicExtension": {
+   "file": "Mathlib/NumberTheory/Cyclotomic/Basic.lean",
+   "module": "Mathlib.NumberTheory.Cyclotomic.Basic",
+   "line": 76,
+   "end": 83,
+   "start": 72,
+   "kind": "class"
+  },
+  "IsCyclotomicExtension.Rat.absNorm_span_zeta_sub_one": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal",
+   "line": 83,
+   "end": 85,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.adjoin_singleton_eq_top": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic",
+   "line": 761,
+   "end": 790,
+   "start": 761,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.associated_norm_zeta_sub_one": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal",
+   "line": 64,
+   "end": 73,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.discr": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic",
+   "line": 659,
+   "end": 718,
+   "start": 656,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.eq_span_zeta_sub_one_of_liesOver": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal",
+   "line": 153,
+   "end": 159,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.finrank": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic",
+   "line": 47,
+   "end": 48,
+   "start": 47,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.galEquivZMod": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Galois.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Galois",
+   "line": 59,
+   "end": 60,
+   "start": 55,
+   "kind": "abbrev"
+  },
+  "IsCyclotomicExtension.Rat.inertiaDeg_eq_of_prime_pow": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal",
+   "line": 162,
+   "end": 164,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.isIntegralClosure_adjoin_singleton": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic",
+   "line": 794,
+   "end": 803,
+   "start": 794,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.isPrime_span_zeta_sub_one": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal",
+   "line": 59,
+   "end": 62,
+   "start": 59,
+   "kind": "instance"
+  },
+  "IsCyclotomicExtension.Rat.map_eq_span_zeta_sub_one_pow": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal",
+   "line": 110,
+   "end": 126,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.natAbs_discr": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic",
+   "line": 720,
+   "end": 727,
+   "start": 720,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.ncard_primesOver_of_prime_pow": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal",
+   "line": 140,
+   "end": 151,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.ramificationIdx_eq_of_prime_pow": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal",
+   "line": 167,
+   "end": 169,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.Rat.torsionOrder_eq": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic",
+   "line": 902,
+   "end": 935,
+   "start": 898,
+   "kind": "theorem"
+  },
+  "IsCyclotomicExtension.autEquivPow": {
+   "file": "Mathlib/NumberTheory/Cyclotomic/Gal.lean",
+   "module": "Mathlib.NumberTheory.Cyclotomic.Gal",
+   "line": 78,
+   "end": 111,
+   "start": 76,
+   "kind": "def"
+  },
   "IsDedekindDomain": {
    "file": "Mathlib/RingTheory/DedekindDomain/Basic.lean",
    "module": "Mathlib.RingTheory.DedekindDomain.Basic",
@@ -75662,6 +75830,46 @@
    "line": 379,
    "end": 393,
    "start": 378,
+   "kind": "theorem"
+  },
+  "IsPrimitiveRoot.associated_sub_one_pow_sub_one_of_coprime": {
+   "file": "Mathlib/RingTheory/RootsOfUnity/CyclotomicUnits.lean",
+   "module": "Mathlib.RingTheory.RootsOfUnity.CyclotomicUnits",
+   "line": 64,
+   "end": 73,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "IsPrimitiveRoot.exists_pow_or_neg_mul_pow_of_isOfFinOrder": {
+   "file": "Mathlib/NumberTheory/Cyclotomic/PrimitiveRoots.lean",
+   "module": "Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots",
+   "line": 269,
+   "end": 275,
+   "start": 266,
+   "kind": "theorem"
+  },
+  "IsPrimitiveRoot.geom_sum_isUnit": {
+   "file": "Mathlib/RingTheory/RootsOfUnity/CyclotomicUnits.lean",
+   "module": "Mathlib.RingTheory.RootsOfUnity.CyclotomicUnits",
+   "line": 103,
+   "end": 108,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "IsPrimitiveRoot.integralPowerBasis": {
+   "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic",
+   "line": 843,
+   "end": 845,
+   "start": 841,
+   "kind": "def"
+  },
+  "IsPrimitiveRoot.isUnit_sub_one_of_not_isPrimePow": {
+   "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Eval",
+   "line": 349,
+   "end": 353,
+   "start": 348,
    "kind": "theorem"
   },
   "IsPrincipalIdealRing.isDedekindDomain": {
@@ -82003,6 +82211,14 @@
    "start": 244,
    "kind": "theorem"
   },
+  "LinearMap.det_restrictScalars": {
+   "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+   "module": "Mathlib.RingTheory.Norm.Transitivity",
+   "line": 175,
+   "end": 193,
+   "start": 175,
+   "kind": "theorem"
+  },
   "LinearMap.det_smul": {
    "file": "Mathlib/LinearAlgebra/Determinant.lean",
    "module": "Mathlib.LinearAlgebra.Determinant",
@@ -87137,6 +87353,14 @@
    "line": 196,
    "end": 199,
    "start": 196,
+   "kind": "theorem"
+  },
+  "Matrix.eq_zero_of_forall_index_sum_mul_pow_eq_zero": {
+   "file": "Mathlib/LinearAlgebra/Vandermonde.lean",
+   "module": "Mathlib.LinearAlgebra.Vandermonde",
+   "line": 257,
+   "end": 261,
+   "start": 257,
    "kind": "theorem"
   },
   "Matrix.exists_mulVec_eq_zero_iff": {
@@ -106885,6 +107109,14 @@
    "start": 930,
    "kind": "instance"
   },
+  "MvPolynomial.mul_esymm_eq_sum": {
+   "file": "Mathlib/RingTheory/MvPolynomial/Symmetric/NewtonIdentities.lean",
+   "module": "Mathlib.RingTheory.MvPolynomial.Symmetric.NewtonIdentities",
+   "line": 221,
+   "end": 232,
+   "start": 219,
+   "kind": "theorem"
+  },
   "MvPolynomial.ringHom_ext": {
    "file": "Mathlib/Algebra/MvPolynomial/Basic.lean",
    "module": "Mathlib.Algebra.MvPolynomial.Basic",
@@ -106899,6 +107131,14 @@
    "line": 121,
    "end": 133,
    "start": 119,
+   "kind": "lemma"
+  },
+  "MvPolynomial.schwartz_zippel_totalDegree": {
+   "file": "Mathlib/Algebra/MvPolynomial/SchwartzZippel.lean",
+   "module": "Mathlib.Algebra.MvPolynomial.SchwartzZippel",
+   "line": 192,
+   "end": 202,
+   "start": 187,
    "kind": "lemma"
   },
   "MvPolynomial.uniqueFactorizationMonoid": {
@@ -108343,6 +108583,22 @@
    "start": 200,
    "kind": "theorem"
   },
+  "Nat.primeCounting": {
+   "file": "Mathlib/NumberTheory/PrimeCounting.lean",
+   "module": "Mathlib.NumberTheory.PrimeCounting",
+   "line": 57,
+   "end": 58,
+   "start": 53,
+   "kind": "def"
+  },
+  "Nat.primeCounting'_nth_eq": {
+   "file": "Mathlib/NumberTheory/PrimeCounting.lean",
+   "module": "Mathlib.NumberTheory.PrimeCounting",
+   "line": 79,
+   "end": 80,
+   "start": 78,
+   "kind": "theorem"
+  },
   "Nat.primeFactorsList_unique": {
    "file": "Mathlib/Data/Nat/Factors.lean",
    "module": "Mathlib.Data.Nat.Factors",
@@ -108401,6 +108657,14 @@
    "line": 27,
    "end": 36,
    "start": 27,
+   "kind": "theorem"
+  },
+  "Nat.prime_nth_prime": {
+   "file": "Mathlib/NumberTheory/PrimeCounting.lean",
+   "module": "Mathlib.NumberTheory.PrimeCounting",
+   "line": 105,
+   "end": 106,
+   "start": 104,
    "kind": "theorem"
   },
   "Nat.prime_of_mem_primeFactorsList": {
@@ -118368,6 +118632,14 @@
    "start": 89,
    "kind": "def"
   },
+  "Polynomial.cyclotomic.irreducible_rat": {
+   "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Roots",
+   "line": 190,
+   "end": 193,
+   "start": 189,
+   "kind": "theorem"
+  },
   "Polynomial.differentiable": {
    "file": "Mathlib/Analysis/Calculus/Deriv/Polynomial.lean",
    "module": "Mathlib.Analysis.Calculus.Deriv.Polynomial",
@@ -118382,6 +118654,22 @@
    "line": 837,
    "end": 844,
    "start": 837,
+   "kind": "theorem"
+  },
+  "Polynomial.eval_one_cyclotomic_of_not_isPrimePow": {
+   "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Eval",
+   "line": 147,
+   "end": 179,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "Polynomial.eval_one_cyclotomic_prime_pow": {
+   "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Eval",
+   "line": 50,
+   "end": 53,
+   "start": 49,
    "kind": "theorem"
   },
   "Polynomial.existsUnique_hilbertPoly": {
@@ -118638,6 +118926,14 @@
    "end": 316,
    "start": 311,
    "kind": "theorem"
+  },
+  "Polynomial.signVariations": {
+   "file": "Mathlib/Algebra/Polynomial/RuleOfSigns.lean",
+   "module": "Mathlib.Algebra.Polynomial.RuleOfSigns",
+   "line": 49,
+   "end": 49,
+   "start": 47,
+   "kind": "def"
   },
   "Polynomial.sup_ker_aeval_eq_ker_aeval_mul_of_coprime": {
    "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
@@ -127199,6 +127495,14 @@
    "line": 428,
    "end": 438,
    "start": 426,
+   "kind": "theorem"
+  },
+  "Real.mul_le_sin": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+   "line": 84,
+   "end": 88,
+   "start": 79,
    "kind": "theorem"
   },
   "Real.mul_rpow": {
@@ -168528,6 +168832,17 @@
    "start": 279,
    "kind": "theorem"
   },
+  "linearIndependent_monoidHom": {
+   "file": "Mathlib/LinearAlgebra/LinearIndependent/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.LinearIndependent.Basic",
+   "line": 517,
+   "end": 579,
+   "start": 515,
+   "kind": "theorem",
+   "stacks": [
+    "0CKL"
+   ]
+  },
   "linearIndependent_of_ne_zero_of_inner_eq_zero": {
    "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Basic",
@@ -169190,6 +169505,22 @@
    "end": 688,
    "start": 685,
    "kind": "def"
+  },
+  "lucas_primality": {
+   "file": "Mathlib/NumberTheory/LucasPrimality.lean",
+   "module": "Mathlib.NumberTheory.LucasPrimality",
+   "line": 40,
+   "end": 51,
+   "start": 36,
+   "kind": "theorem"
+  },
+  "lucas_primality_iff": {
+   "file": "Mathlib/NumberTheory/LucasPrimality.lean",
+   "module": "Mathlib.NumberTheory.LucasPrimality",
+   "line": 74,
+   "end": 76,
+   "start": 71,
+   "kind": "theorem"
   },
   "mabs_div_sup_mul_mabs_div_inf": {
    "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
@@ -172526,6 +172857,14 @@
    "line": 197,
    "end": 200,
    "start": 195,
+   "kind": "theorem"
+  },
+  "reverse_lucas_primality": {
+   "file": "Mathlib/NumberTheory/LucasPrimality.lean",
+   "module": "Mathlib.NumberTheory.LucasPrimality",
+   "line": 58,
+   "end": 69,
+   "start": 53,
    "kind": "theorem"
   },
   "riemannZeta": {

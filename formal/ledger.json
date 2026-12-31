@@ -57631,6 +57631,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Chebyshev.pi_ge",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Chebyshev.lean",
+  "kind": "theorem",
+  "line": 869,
+  "labels": [
+   "prop:prime-counting-lower-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Chebyshev.pi_ge_of_four_le",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Chebyshev.lean",
+  "kind": "lemma",
+  "line": 880,
+  "labels": [
+   "prop:prime-counting-lower-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Circle.isCoveringMap_exp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
@@ -63226,6 +63252,19 @@
   "line": 31,
   "labels": [
    "ex:inverse-implicit-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.isPrimitiveRoot_exp",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/RootsOfUnity/Complex.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "def:cyclotomic-field"
   ],
   "sha256": null,
   "group": 2,
@@ -74235,6 +74274,19 @@
   "line": 116,
   "labels": [
    "def:curve-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CyclotomicField",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Cyclotomic/Basic.lean",
+  "kind": "def",
+  "line": 657,
+  "labels": [
+   "def:cyclotomic-field"
   ],
   "sha256": null,
   "group": 2,
@@ -116660,6 +116712,228 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCyclotomicExtension",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Cyclotomic/Basic.lean",
+  "kind": "class",
+  "line": 76,
+  "labels": [
+   "def:cyclotomic-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.absNorm_span_zeta_sub_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:prime-power-cyclotomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.adjoin_singleton_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+  "kind": "theorem",
+  "line": 761,
+  "labels": [
+   "lem:cyclotomic-arithmetic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.associated_norm_zeta_sub_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:prime-power-cyclotomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.discr",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+  "kind": "theorem",
+  "line": 659,
+  "labels": [
+   "lem:cyclotomic-power-basis-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.eq_span_zeta_sub_one_of_liesOver",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:prime-power-cyclotomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.finrank",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:cyclotomic-field-galois"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.galEquivZMod",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Galois.lean",
+  "kind": "abbrev",
+  "line": 59,
+  "labels": [
+   "prop:cyclotomic-field-galois"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.inertiaDeg_eq_of_prime_pow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:prime-power-cyclotomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.isIntegralClosure_adjoin_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+  "kind": "theorem",
+  "line": 794,
+  "labels": [
+   "lem:cyclotomic-arithmetic",
+   "thm:cyclotomic-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.isPrime_span_zeta_sub_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+  "kind": "instance",
+  "line": 59,
+  "labels": [
+   "prop:prime-power-cyclotomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.map_eq_span_zeta_sub_one_pow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:prime-power-cyclotomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.natAbs_discr",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+  "kind": "theorem",
+  "line": 720,
+  "labels": [
+   "lem:cyclotomic-power-basis-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.ncard_primesOver_of_prime_pow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:prime-power-cyclotomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.ramificationIdx_eq_of_prime_pow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:prime-power-cyclotomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.Rat.torsionOrder_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+  "kind": "theorem",
+  "line": 902,
+  "labels": [
+   "prop:cyclotomic-roots-of-unity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclotomicExtension.autEquivPow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Cyclotomic/Gal.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "prop:cyclotomic-field-galois"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsDedekindDomain",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/DedekindDomain/Basic.lean",
@@ -123277,6 +123551,71 @@
   "line": 379,
   "labels": [
    "prop:irreducible-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPrimitiveRoot.associated_sub_one_pow_sub_one_of_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/RootsOfUnity/CyclotomicUnits.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:one-minus-zeta"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPrimitiveRoot.exists_pow_or_neg_mul_pow_of_isOfFinOrder",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Cyclotomic/PrimitiveRoots.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "prop:cyclotomic-roots-of-unity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPrimitiveRoot.geom_sum_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/RootsOfUnity/CyclotomicUnits.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:one-minus-zeta"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPrimitiveRoot.integralPowerBasis",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
+  "kind": "def",
+  "line": 843,
+  "labels": [
+   "thm:cyclotomic-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPrimitiveRoot.isUnit_sub_one_of_not_isPrimePow",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "prop:one-minus-zeta"
   ],
   "sha256": null,
   "group": 2,
@@ -133563,6 +133902,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.det_restrictScalars",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "lem:determinant-restriction-of-scalars"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.det_smul",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Determinant.lean",
@@ -141900,6 +142252,19 @@
   "line": 196,
   "labels": [
    "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.eq_zero_of_forall_index_sum_mul_pow_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Vandermonde.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "lem:exponential-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -173719,6 +174084,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MvPolynomial.mul_esymm_eq_sum",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/MvPolynomial/Symmetric/NewtonIdentities.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "lem:newton-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MvPolynomial.ringHom_ext",
   "source": "mathlib",
   "file": "Mathlib/Algebra/MvPolynomial/Basic.lean",
@@ -173741,6 +174119,19 @@
    "cor:dimension-of-polynomial-and-power-series-rings",
    "prop:hilbert-series-of-complete-intersections",
    "thm:dimension-and-transcendence-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.schwartz_zippel_totalDegree",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/MvPolynomial/SchwartzZippel.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "prop:circuit-nonvanishing"
   ],
   "sha256": null,
   "group": 2,
@@ -175948,6 +176339,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.primeCounting",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/PrimeCounting.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:prime-counting-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.primeCounting'_nth_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/PrimeCounting.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "def:prime-counting-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.primeFactorsList_unique",
   "source": "mathlib",
   "file": "Mathlib/Data/Nat/Factors.lean",
@@ -176020,6 +176437,19 @@
   "line": 27,
   "labels": [
    "thm:euclid-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.prime_nth_prime",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/PrimeCounting.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "def:prime-counting-function"
   ],
   "sha256": null,
   "group": 2,
@@ -192152,6 +192582,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.cyclotomic.irreducible_rat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:cyclotomic-field-galois"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.differentiable",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/Deriv/Polynomial.lean",
@@ -192172,6 +192615,32 @@
   "line": 837,
   "labels": [
    "prop:kernels-of-coprime-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.eval_one_cyclotomic_of_not_isPrimePow",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:one-minus-zeta"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.eval_one_cyclotomic_prime_pow",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:one-minus-zeta"
   ],
   "sha256": null,
   "group": 2,
@@ -192524,7 +192993,8 @@
   "kind": "theorem",
   "line": 345,
   "labels": [
-   "lem:descartes-rule-of-signs"
+   "lem:descartes-rule-of-signs",
+   "thm:descartes-rule-of-signs"
   ],
   "sha256": null,
   "group": 2,
@@ -192551,6 +193021,19 @@
   "line": 311,
   "labels": [
    "prop:separable-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.signVariations",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/RuleOfSigns.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:sign-changes"
   ],
   "sha256": null,
   "group": 2,
@@ -206358,6 +206841,19 @@
   "line": 428,
   "labels": [
    "thm:linear-images-of-lebesgue-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.mul_le_sin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:one-minus-zeta"
   ],
   "sha256": null,
   "group": 2,
@@ -241348,6 +241844,7 @@
   "kind": "structure",
   "line": 174,
   "labels": [
+   "def:np-problem",
    "def:polynomial-time-computable"
   ],
   "sha256": null,
@@ -272965,6 +273462,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "linearIndependent_monoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearIndependent/Basic.lean",
+  "kind": "theorem",
+  "line": 517,
+  "labels": [
+   "lem:exponential-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "linearIndependent_of_ne_zero_of_inner_eq_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
@@ -274045,6 +274555,32 @@
   "line": 687,
   "labels": [
    "prop:lp-sum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lucas_primality",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LucasPrimality.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "prop:primality-certificates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lucas_primality_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LucasPrimality.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:primality-certificates"
   ],
   "sha256": null,
   "group": 2,
@@ -279414,6 +279950,19 @@
   "line": 197,
   "labels": [
    "prop:maximal-smooth-atlas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "reverse_lucas_primality",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LucasPrimality.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:primality-certificates"
   ],
   "sha256": null,
   "group": 2,
@@ -285765,6 +286314,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Algebra.IsCentral.baseChange",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Central/BaseChange.lean",
+  "kind": "instance",
+  "line": 84,
+  "labels": [
+   "lem:scalar-extension-central-simple"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Algebra.IsIntegral.of_forall_valuationSubring_eq_top",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Valuation/ZariskiRiemann.lean",
@@ -285772,6 +286334,84 @@
   "line": 117,
   "labels": [
    "prop:fields-with-only-trivial-valuations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Algebra.regularDiscr",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Discriminant/Regular.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:order-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Algebra.regularDiscr_eq_det_toMatrix_comp_sq_mul",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Discriminant/Regular.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:order-index-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Algebra.regularDiscr_eq_discr",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Discriminant/Regular.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "def:order-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Algebra.regularDiscr_eq_regularDiscr",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Discriminant/Regular.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "def:order-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Algebra.regularDiscr_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Discriminant/Regular.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:order-index-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Algebra.regularTraceForm",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Trace/Regular.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:separable-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -303067,7 +303707,21 @@
   "kind": "theorem",
   "line": 135,
   "labels": [
+   "lem:scalar-extension-central-simple",
    "thm:brauer-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSimpleRing.nonempty_algEquiv_matrix_baseChange_of_isSepClosed",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/Degree.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "lem:scalar-extension-central-simple"
   ],
   "sha256": null,
   "group": 2,
@@ -306133,6 +306787,19 @@
   "line": 69,
   "labels": [
    "cor:trace-determinant-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.trace_restrictScalars",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Trace/RestrictScalars.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "lem:determinant-restriction-of-scalars"
   ],
   "sha256": null,
   "group": 2,
@@ -314642,6 +315309,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Nat.card_primeFactors_mul_log_two_le",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/PrimeFactors/Bounds.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "cor:prime-avoiding-integer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Nat.exists_beta_eq",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/Dioph/Beta.lean",
@@ -314649,6 +315329,19 @@
   "line": 107,
   "labels": [
    "thm:enumerable-sets-diophantine"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Nat.isEquivalent_nth_prime",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NthPrime.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "cor:kth-prime-bound"
   ],
   "sha256": null,
   "group": 2,
@@ -315278,6 +315971,19 @@
   "line": 90,
   "labels": [
    "thm:banach-logarithm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.AdeleRing.dense_range_algebraMap_add_supported",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Global/Adeles/StrongApproximation.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:strong-approximation-norm-one"
   ],
   "sha256": null,
   "group": 2,
@@ -319034,6 +319740,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "QuaternionAlgebra.det_apply_eq_normForm_of_algEquiv_matrix",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Quaternion/SpecialLinear.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "ex:reduced-norm-quaternion-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuaternionAlgebra.normForm",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Quaternion/NormForm.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "ex:reduced-norm-quaternion-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuaternionAlgebra.normForm_apply_coordinates",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Quaternion/NormForm.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "ex:reduced-norm-quaternion-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuaternionAlgebra.posDef_normForm_of_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Quaternion/NormForm.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:totally-definite-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuaternionAlgebra.reducedTrace_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Quaternion/ReducedTrace.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "ex:reduced-norm-quaternion-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Quiver.Path.exists_nodup_addWeight_le",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/Quiver/Path/LoopErasure.lean",
@@ -322107,6 +322878,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subalgebra.leftOrder_toSubmodule",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/LeftOrder.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:operations-on-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.Commensurable.isCofiniteKleinian_iff",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
@@ -324053,6 +324837,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Submodule.leftOrder",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/LeftOrder.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "prop:operations-on-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.leftOrder_isOrder",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/LeftOrder.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:operations-on-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Submodule.lintegral_setLIntegral_preimage_orthogonalProjectionOnto",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Coarea/Linear.lean",
@@ -325480,6 +326290,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Algebra.IsSplittingField",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/Splitting.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "def:degree-and-splitting-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.algebraMap_reducedTrace",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/ReducedTrace.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:reduced-characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Algebra.conductor",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Conductor.lean",
@@ -325519,6 +326355,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Algebra.deg",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/Degree.lean",
+  "kind": "def",
+  "line": 161,
+  "labels": [
+   "def:degree-and-splitting-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Algebra.deg_sq",
   "source": "tauceti",
   "file": "TauCeti/Algebra/CentralSimple/Degree.lean",
@@ -325526,6 +326375,32 @@
   "line": 238,
   "labels": [
    "thm:maximal-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.eq_zero_of_forall_reducedTrace_mul_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/ReducedTrace.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:reduced-trace-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.exists_isSplittingField_finiteDimensional_isSeparable",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/FiniteSeparable.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "lem:scalar-extension-central-simple"
   ],
   "sha256": null,
   "group": 2,
@@ -325559,6 +326434,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Algebra.isSplittingField_iff_deg",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/Splitting.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "def:degree-and-splitting-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.isSplittingField_of_finrank_eq_deg",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/Subfield.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "lem:scalar-extension-central-simple"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Algebra.mem_conductor_iff",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Conductor.lean",
@@ -325566,6 +326467,139 @@
   "line": 213,
   "labels": [
    "def:normalisation-and-conductor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.reducedTrace",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/ReducedTrace.lean",
+  "kind": "def",
+  "line": 200,
+  "labels": [
+   "def:reduced-characteristic-polynomial",
+   "prop:reduced-norm-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.reducedTrace_algEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/ReducedTrace.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:reduced-norm-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.reducedTrace_algebraMap",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/ReducedTrace.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "prop:reduced-norm-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.reducedTrace_mul_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/ReducedTrace.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:reduced-norm-properties",
+   "prop:reduced-trace-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.reducedTrace_op",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/ReducedTrace.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:reduced-norm-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.reducedTrace_quaternionAlgebra",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/ReducedTrace.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "ex:reduced-norm-quaternion-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.reducedTrace_tmul",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/ReducedTrace.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:reduced-norm-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.semisimpleReducedTrace",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Semisimple/Trace/Reduced.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "def:reduced-norm-products",
+   "def:separable-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.semisimpleReducedTrace_eq_trace_reducedTrace",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Semisimple/Trace/Reduced.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "def:reduced-norm-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.semisimpleReducedTrace_eq_trace_reducedTrace_of_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Semisimple/Trace/Reduced.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "def:separable-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -325593,6 +326627,34 @@
   "labels": [
    "cor:centrally-finite-tensor",
    "thm:brauer-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.trace_mulLeft_eq_deg_mul_reducedTrace",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/ReducedTrace.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "prop:reduced-norm-properties",
+   "prop:reduced-trace-form",
+   "thm:reduced-characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.trace_mulLeft_eq_idealDeg_mul_semisimpleReducedTrace",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Semisimple/Trace/Reduced.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "lem:trace-forms-separable-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -327755,6 +328817,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Circuit",
+  "source": "tauceti",
+  "file": "TauCeti/Computability/AlgebraicCircuit/Basic.lean",
+  "kind": "abbrev",
+  "line": 81,
+  "labels": [
+   "def:arithmetic-circuit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Circuit.totalDegree_val_le",
+  "source": "tauceti",
+  "file": "TauCeti/Computability/AlgebraicCircuit/Basic.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "lem:circuit-degree-height"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Circuit.val",
+  "source": "tauceti",
+  "file": "TauCeti/Computability/AlgebraicCircuit/Basic.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "def:arithmetic-circuit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.CkHolderSpaceOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Holder/OpenSet/Basic.lean",
@@ -328231,6 +329332,32 @@
   "line": 111,
   "labels": [
    "thm:cohomology-projective-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Computes",
+  "source": "tauceti",
+  "file": "TauCeti/Computability/AlgebraicCircuit/Basic.lean",
+  "kind": "def",
+  "line": 308,
+  "labels": [
+   "def:arithmetic-circuit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Computes.totalDegree_le",
+  "source": "tauceti",
+  "file": "TauCeti/Computability/AlgebraicCircuit/Basic.lean",
+  "kind": "theorem",
+  "line": 507,
+  "labels": [
+   "lem:circuit-degree-height"
   ],
   "sha256": null,
   "group": 2,
@@ -336156,6 +337283,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Gate",
+  "source": "tauceti",
+  "file": "TauCeti/Computability/AlgebraicCircuit/Basic.lean",
+  "kind": "inductive",
+  "line": 70,
+  "labels": [
+   "def:arithmetic-circuit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.GeneralLinear.UpperTriangular.groupScheme",
   "source": "tauceti",
   "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/UpperTriangular/Basic.lean",
@@ -338520,6 +339660,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IntegralOrder.IsMaximalOrder",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Maximal.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:order-in-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.IsOrder",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Basic.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:order-in-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IntegralOrder.IsOrder.colon_integralClosure_ne_bot",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/IntegralOrder/Basic.lean",
@@ -338527,6 +339693,292 @@
   "line": 191,
   "labels": [
    "prop:conductor-and-normal-locus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.IsOrder.exists_le_isMaximalOrder",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Maximal.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:order-index-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.IsOrder.exists_le_map_innerAut_bot_matrix",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Matrix.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:local-maximal-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.IsOrder.isIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Basic.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:order-elements-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.IsOrder.isUnit_iff_reducedNorm_isUnit",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Order/Units.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:order-elements-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.IsOrder.matrix",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Basic.lean",
+  "kind": "theorem",
+  "line": 387,
+  "labels": [
+   "ex:orders-from-lattices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.IsOrder.normForm_mem_range",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:order-elements-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.IsOrder.two_mul_re_add_mul_imI_mem_range",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:order-elements-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.IsOrder.wellFoundedGT_overorder",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Overorder.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:order-index-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.card_smul_mem_groupRingSubalgebra",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Overorder.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:group-ring-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.groupRing_int_not_isMaximalOrder",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Maximal.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "prop:group-ring-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.groupRing_isOrder",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Basic.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "ex:orders-from-lattices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.groupRing_not_isMaximalOrder",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Maximal.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "prop:group-ring-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.integralClosure_isOrder_of_etale",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Etale.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "ex:orders-from-lattices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.isMaximalOrder_bot_matrix",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Matrix.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "ex:matrix-order-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.isMaximalOrder_iff_eq_integralClosure_of_etale",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Etale.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:maximal-order-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.isMaximalOrder_iff_exists_eq_map_innerAut_bot_matrix",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Matrix.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:local-maximal-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.isMaximalOrder_iff_forall_isMaximalAt",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/LocalMaximality.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "prop:maximal-order-local"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.isMaximalOrder_map_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Maximal.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:operations-on-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.isOrder_iff_isFullLattice",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Basic.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "def:order-in-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.isOrder_map_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Basic.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:operations-on-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.toSubmodule_le_dualSubmodule_regularTraceForm",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Basic.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "prop:order-elements-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IntegralOrder.toSubmodule_le_inv_det_smul_span",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Overorder.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:order-index-discriminant"
   ],
   "sha256": null,
   "group": 2,
@@ -343648,6 +345100,32 @@
   "line": 99,
   "labels": [
    "ex:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.FifthCyclotomic.torsionOrder_eq_ten",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/FifthCyclotomic/Invariants.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "ex:fifth-cyclotomic-units"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.FifthCyclotomic.units_rank_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/FifthCyclotomic/Invariants.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "ex:fifth-cyclotomic-units"
   ],
   "sha256": null,
   "group": 2,
@@ -351490,6 +352968,136 @@
   "line": 118,
   "labels": [
    "ex:tensor-products-of-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuaternionAlgebra.IsRamifiedAtReal",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Ramification/Basic.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "def:ramified-real-place"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuaternionAlgebra.IsTotallyDefinite",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Definite.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "def:ramified-real-place"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuaternionAlgebra.card_units_hurwitzOrder",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Order/Hurwitz/Units.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:totally-definite-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuaternionAlgebra.hurwitzOrder",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Order/Hurwitz/Basic.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "ex:hurwitz-quaternion-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuaternionAlgebra.isMaximalOrder_hurwitzOrder",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Order/Hurwitz/Basic.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "ex:hurwitz-quaternion-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuaternionAlgebra.isOrder_hurwitzOrder",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Order/Hurwitz/Basic.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "ex:hurwitz-quaternion-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuaternionAlgebra.isRamifiedAtReal_iff_isEmpty_algEquiv_matrix",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Ramification/Basic.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "def:ramified-real-place"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuaternionAlgebra.le_hurwitzOrder_of_standardOrder_le",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Order/Hurwitz/Basic.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "ex:hurwitz-quaternion-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuaternionAlgebra.normOne_hurwitzOrder",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Order/Hurwitz/Units.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:totally-definite-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuaternionAlgebra.relIndex_standardOrder_hurwitzOrder",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Quaternion/Order/Hurwitz/Basic.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "ex:hurwitz-quaternion-order"
   ],
   "sha256": null,
   "group": 2,
@@ -364366,6 +365974,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.cyclotomicNumbers",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Cyclotomic/CircularUnits.lean",
+  "kind": "def",
+  "line": 159,
+  "labels": [
+   "def:circular-units"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.cyclotomicUnits",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Cyclotomic/CircularUnits.lean",
+  "kind": "def",
+  "line": 284,
+  "labels": [
+   "def:circular-units"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.deRhamCohomology.puncturedSpaceEquivSphere",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/DeRham/Punctured.lean",
@@ -373478,6 +375112,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isSemisimpleRing_of_nondegenerate_regularTraceForm",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Semisimple/Trace/Form.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:order-reduction-semisimple"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isSemisimple_of_iSup_eigenspace_eq_top",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Eigenspace/Semisimple.lean",
@@ -373487,6 +375134,19 @@
    "prop:decomposition-triangularisable",
    "thm:diagonalisable-endomorphisms",
    "thm:semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isSimpleRing_baseChange_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CentralSimple/BaseChange.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "lem:scalar-extension-central-simple"
   ],
   "sha256": null,
   "group": 2,
@@ -375045,6 +376705,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.map_cyclotomicUnits_eq_closure_cyclotomicRatio",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Cyclotomic/CircularUnits.lean",
+  "kind": "theorem",
+  "line": 688,
+  "labels": [
+   "cor:small-units-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.map_normUnits_unitFiltration",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LocalField/Norm/Unramified/Basic.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "lem:unramified-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.matrixTrace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Trace/Matrix/Basic.lean",
@@ -376290,6 +377976,7 @@
   "kind": "theorem",
   "line": 407,
   "labels": [
+   "prop:real-reduced-trace-signature",
    "thm:frobenius"
   ],
   "sha256": null,
