@@ -109,10 +109,12 @@ def experiment(paths, out):
     lo, hi, shared = longest_exact_run(pages)
     sha = hashlib.sha256(shared.encode('utf-8')).hexdigest()
     name = 'shared-'+sha+'.js'
+    asset_url = '/__mm_experiment__/'+name
     key = '__mm_experimental_hydration_'+sha[:16]
     asset = 'window.'+key+'='+js_string(shared)+';\n'
     out.mkdir(parents=True, exist_ok=False)
-    (out / name).write_text(asset, encoding='utf-8', newline='')
+    (out / '__mm_experiment__').mkdir()
+    (out / '__mm_experiment__' / name).write_text(asset, encoding='utf-8', newline='')
     rows = []
     for p in pages:
         a = p['spans'][lo][0]
@@ -121,7 +123,7 @@ def experiment(paths, out):
         assert prefix + shared + suffix == p['stream']
         # Synchronous script deliberately leaves the original enqueue ordering unchanged.
         # Local same-origin asset required; do not use on a production page.
-        script = ('<script src="'+name+'"></script><script>'+MARKER+
+        script = ('<script src="'+asset_url+'"></script><script>'+MARKER+
                   js_string(prefix)+'+window.'+key+'+'+js_string(suffix)+');</script>')
         transformed = p['html'][:p['start']] + script + p['html'][p['end']:]
         # Header and body outside the enqueue stay byte-identical.
@@ -136,7 +138,7 @@ def experiment(paths, out):
                          stream_sha256=hashlib.sha256(p['stream'].encode('utf-8')).hexdigest()))
     raw, compressed = size(asset)
     result = dict(span=[lo,hi], elements=hi-lo, shared_stream_bytes=size(shared)[0],
-                  asset=name, asset_raw=raw, asset_gzip=compressed, rows=rows,
+                  asset="__mm_experiment__/"+name, asset_url=asset_url, asset_raw=raw, asset_gzip=compressed, rows=rows,
                   original_gzip_total=sum(r['original_gzip'] for r in rows),
                   experiment_gzip_total_one_asset=compressed+sum(r['experimental_gzip'] for r in rows),
                   warning='Offline modeled transfer only; no browser timing, cache or rendering validation.')
