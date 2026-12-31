@@ -96,6 +96,7 @@ and only if all these determinants are $1$.
 
 Some surjective ring homomorphisms do give surjective homomorphisms of special linear groups. An example is
 {prf:ref}`prop-bianchi-congruence-index`, which also gives the order of $\operatorname{SL}_2$ over certain finite rings.
+For the reduction of integral matrices of determinant $1$ modulo $m$ see also {prf:ref}`thm-reduction-special-linear`.
 
 (sec-scalars-and-determinants)=
 ## Scalars and determinants

@@ -139,5 +139,10 @@
       are 0, 1, or −1. This explains why many systems of linear equations and inequalities
       with integral coefficients have integral solutions.
     - >-
-      This sub-area is also for Toeplitz, orthogonal, and Boolean matrices, matrices of
-      integers, matrices over special rings, and random matrices.
+      Every subgroup of the group of integer vectors of a given length has a unique basis in
+      [Hermite normal form](15-linear-algebra/38-hermite-normal-form), whose matrix has the
+      shape of a staircase. With this basis one can solve systems of linear equations over the
+      integers.
+    - >-
+      This sub-area is also for Toeplitz, orthogonal, and Boolean matrices, matrices over
+      special rings, and random matrices.
