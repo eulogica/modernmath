@@ -383511,6 +383511,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.sirField",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:sir-model"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sir_conserved",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:sir-solution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sir_finalSize",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "thm:sir-final-size"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sir_fst_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:sir-solution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sir_fst_strictAntiOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:sir-solution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sir_snd_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:sir-solution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.skolemNoether",
   "source": "tauceti",
   "file": "TauCeti/Algebra/CentralSimple/SkolemNoether.lean",

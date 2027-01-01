@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21771 | 8192 | 0 | 29963 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21771 | 8198 | 0 | 29969 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -29332,6 +29332,12 @@ group.
 | `TauCeti.singularHomologyComplSingletonFinrankIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Basic.lean`, line 515 | `prop:local-homology-manifolds` | Tau Ceti |  |
 | `TauCeti.singularValue_le_liminf_singularValue_of_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/ApproximationNumber/StrongConvergence.lean`, line 84 | `cor:singular-values-comparison` | Tau Ceti |  |
 | `TauCeti.sinh_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 102 | `prop:poincare-disc-formulas` | Tau Ceti |  |
+| `TauCeti.sirField` | Tau Ceti | def | `TauCeti/Analysis/ODE/Epidemic/SIR.lean`, line 67 | `def:sir-model` | Tau Ceti |  |
+| `TauCeti.sir_conserved` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Epidemic/SIR.lean`, line 136 | `prop:sir-solution` | Tau Ceti |  |
+| `TauCeti.sir_finalSize` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Epidemic/SIR.lean`, line 245 | `thm:sir-final-size` | Tau Ceti |  |
+| `TauCeti.sir_fst_pos` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Epidemic/SIR.lean`, line 111 | `prop:sir-solution` | Tau Ceti |  |
+| `TauCeti.sir_fst_strictAntiOn` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Epidemic/SIR.lean`, line 151 | `prop:sir-solution` | Tau Ceti |  |
+| `TauCeti.sir_snd_pos` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Epidemic/SIR.lean`, line 117 | `prop:sir-solution` | Tau Ceti |  |
 | `TauCeti.skolemNoether` | Tau Ceti | theorem | `TauCeti/Algebra/CentralSimple/SkolemNoether.lean`, line 102 | `thm:skolem-noether` | Tau Ceti |  |
 | `TauCeti.sl2ZModThreeQuaternionSubgroup` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/ZMod/Three.lean`, line 224 | `thm:commutator-subgroups-linear-groups` | Tau Ceti |  |
 | `TauCeti.sl2ZModThreeQuaternionSubgroup_normal` | Tau Ceti | instance | `TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/ZMod/Three.lean`, line 316 | `thm:commutator-subgroups-linear-groups` | Tau Ceti |  |

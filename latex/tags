@@ -19307,3 +19307,8 @@ ZU00 sec:about-astronomy-astrophysics
 ZV00 sec:about-geophysics
 ZW00 sec:about-biology
 ZX00 sec:about-systems-control
+ZW01 sec:sir-model
+ZW02 def:sir-model
+ZW03 prop:sir-solution
+ZW04 thm:sir-final-size
+ZW05 thm:sir-peak
