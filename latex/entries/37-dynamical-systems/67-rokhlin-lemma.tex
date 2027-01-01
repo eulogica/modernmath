@@ -298,7 +298,6 @@ as in the theorem.
 
 \begin{theorem}[Rokhlin lemma]\label{thm:rokhlin-lemma}
 \uses{def:rokhlin-tower, def:countably-generated, def:measure-preserving-map}
-\earliest{\cite{Rokhlin1948} for the unit interval, according to \cite[p.~1529]{AvilaCandela2016}}
 \origin{\cite[Lemma~2, pp.~71--72]{Halmos1956} for the unit interval; \cite[Theorem~8.1.1 and
   Proposition~8.1.4, pp.~91--93]{Hochman2013} for standard Borel spaces}
 Let $(X,\mathcal{A})$ be a countably separated measurable space, for example a standard Borel space, let $\mu$ be a finite measure on $X$,
@@ -339,8 +338,7 @@ fails for spaces that are not countably separated (Example~\ref{ex:rokhlin-tower
 
 \begin{corollary}[Approximation by periodic maps]\label{cor:approximation-by-periodic-maps}
 \uses{def:rokhlin-tower, def:countably-generated, def:measure-preserving-map}
-\earliest{\cite{Rokhlin1948} for the unit interval, according to \cite[p.~75]{Halmos1956}, which
-  has a proof for the unit interval}
+\origin{\cite[p.~75]{Halmos1956} for the unit interval}
 \otherhypotheses{\cite[Lemma~2, p.~788]{Halmos1944} for the unit interval, with the bound $\frac4n$ and with
   the period $n$ almost everywhere}
 Let $(X,\mathcal{A})$ be a countably separated measurable space, let $\mu$ be a finite measure on $X$, and let $T\colon X\to X$ be bijective
@@ -459,13 +457,16 @@ outside a set of measure at most $\frac4n$ \cite[Lemma~2, p.~788]{Halmos1944}. T
 $\frac1{2n-1}$ for which $b,T(b),\dots,T^{n-1}(b)$ are disjoint; such sets are taken from an earlier paper of the same year
 \cite[(1), p.~787]{Halmos1944}.
 
-The lemma goes back to a note of Rokhlin of 1948 \cite{Rokhlin1948}, which we have not checked and cite after two later articles. The
-subject of the note is that in the sense of category most automorphisms of the unit interval are not mixing
-\cite[pp.~619--620]{Weiss1989Rokhlin}, and the lemma was stated explicitly there for the first time \cite[p.~1529]{AvilaCandela2016}.
-Weiss's article on the work of Rokhlin formulates it for aperiodic invertible maps of the unit interval that preserve Lebesgue measure,
-deduces the approximation by maps of the period $n$ outside a set of measure less than $\frac1n+\varepsilon$, which the note emphasises, and
-says that the note contains no proof of the lemma \cite[pp.~620--621]{Weiss1989Rokhlin}. Halmos's lectures credit the approximation in this
-form to the note as well \cite[p.~75]{Halmos1956}.
+The lemma is stated without a proof in a note of Rokhlin of 1948, whose subject is that in the sense of category most automorphisms of the
+unit interval are not mixing. For an automorphism $T$ that is nowhere periodic, for $n\geq1$, and for $\varepsilon>0$ it gives a measurable
+set that does not meet its images under $T,T^2,\dots,T^{n-1}$ and has a measure greater than $\frac1n-\varepsilon$. As a simple consequence
+the note states that the distance of $T$ from the set of the automorphisms of period $n$ is equal to $\frac1n$, where the distance of two
+maps is the measure of the set on which they differ, and that this sharpens the bound $\frac4n$ of Halmos \cite[pp.~350--351]{Rokhlin1948}.
+Avila and Candela write that the lemma was stated explicitly there for the first time \cite[p.~1529]{AvilaCandela2016}. Weiss's article on
+the work of Rokhlin formulates it for aperiodic invertible maps of the unit interval that preserve Lebesgue measure, deduces the
+approximation by maps of the period $n$ outside a set of measure less than $\frac1n+\varepsilon$, and says that the note contains no proof
+of the lemma \cite[pp.~620--621]{Weiss1989Rokhlin}. Halmos's lectures credit the approximation in this form to the note as well
+\cite[p.~75]{Halmos1956}.
 
 Halmos's lectures of 1956 contain the lemma in the form of disjoint images, for invertible transformations of the unit interval for which
 almost no point is periodic, with a proof whose idea is credited to Ornstein \cite[Lemma~2, pp.~71--72]{Halmos1956}, and deduce the

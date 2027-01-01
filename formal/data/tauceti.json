@@ -4435,7 +4435,7 @@
    "module": "TauCeti.Topology.Algebra.ContinuousAffineMap",
    "line": 53,
    "end": 55,
-   "start": 53,
+   "start": 51,
    "kind": "theorem"
   },
   "ContinuousAlgHom.map_holomorphicCalculus": {
@@ -31815,7 +31815,7 @@
    "file": "TauCeti/Computability/AlgebraicCircuit/Basic.lean",
    "module": "TauCeti.Computability.AlgebraicCircuit.Basic",
    "line": 178,
-   "end": 179,
+   "end": 181,
    "start": 176,
    "kind": "def"
   },
@@ -37815,7 +37815,7 @@
    "file": "TauCeti/GroupTheory/GraphOfGroups/Presentation.lean",
    "module": "TauCeti.GroupTheory.GraphOfGroups.Presentation",
    "line": 120,
-   "end": 121,
+   "end": 122,
    "start": 116,
    "kind": "def"
   },
@@ -45440,7 +45440,7 @@
    "file": "TauCeti/Analysis/OrthogonalPolynomials/Basic.lean",
    "module": "TauCeti.Analysis.OrthogonalPolynomials.Basic",
    "line": 316,
-   "end": 318,
+   "end": 319,
    "start": 309,
    "kind": "def"
   },
