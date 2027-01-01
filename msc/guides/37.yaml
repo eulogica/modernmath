@@ -63,6 +63,59 @@
       [generating partition](37-dynamical-systems/83-generating-partitions) of finite entropy
       is enough to compute it, for example for
       [Bernoulli and Markov shifts](37-dynamical-systems/84-entropy-of-bernoulli-and-markov-shifts).
+      The sets that, together with their complements, give partitions of entropy zero form the
+      [Pinsker sigma-algebra](37-dynamical-systems/132-pinsker-sigma-algebra-and-k-systems);
+      it is trivial for the K-systems, which are mixing.
+    - >-
+      Mixing and entropy also make sense for the actions of groups. An action can be
+      [mixing of every order](37-dynamical-systems/147-mixing-of-all-orders-for-countable-groups),
+      and it has an
+      [entropy](37-dynamical-systems/149-entropy-of-actions-of-amenable-groups) if the group is
+      amenable. Every orthogonal representation of a group comes from a
+      [Gaussian action](37-dynamical-systems/148-gaussian-actions), which moves normally
+      distributed random variables. If a group acts on a first space and the moves of its points
+      carry labels in a second group, then the actions of the second group give extensions of
+      the first action. These are
+      [skew products](37-dynamical-systems/151-label-distributions-of-cocycles) or
+      [extensions over a sparse subrelation](37-dynamical-systems/152-extensions-over-sparse-subrelations).
+      Many such extensions are mixing for all actions of the second group, and yet they
+      determine these actions. It follows that for every infinite countable group the pairs of
+      [conjugate mixing actions](37-dynamical-systems/153-conjugacy-of-mixing-actions) do not
+      form a Borel set, and a similar statement holds for
+      [virtual conjugacy](37-dynamical-systems/154-virtual-conjugacy-and-cancellation).
+    - >-
+      A shift on blocks that are nested on infinitely many levels gives, together with an ergodic
+      map, a [skew product](37-dynamical-systems/136-nested-block-cocycles) that is a
+      K-automorphism of a prescribed entropy, and the ergodic map
+      [can be recovered](37-dynamical-systems/137-recovery-from-kolmogorov-skew-products) from
+      it. So the [K-automorphisms](37-dynamical-systems/138-conjugacy-of-kolmogorov-automorphisms)
+      are as hard to classify as all ergodic maps. They are the invertible extensions of the
+      [exact endomorphisms](37-dynamical-systems/150-exact-endomorphisms), the maps that forget
+      their starting point, and an exact endomorphism is often determined by its
+      [future filtration](37-dynamical-systems/155-future-filtrations-of-exact-endomorphisms),
+      the sequence of the events that can still be decided after 1, 2, 3, and more steps.
+    - >-
+      The invertible measure-preserving maps of a probability space form a
+      [Polish group](37-dynamical-systems/130-automorphism-group-of-a-probability-space), and
+      one can ask
+      [how complicated](37-dynamical-systems/133-borel-classes-of-automorphisms) a class of
+      such maps or an equivalence between them is. New systems are built from known ones as
+      [skew products](37-dynamical-systems/131-cocycles-and-skew-products) by a cocycle and as
+      [special flows](37-dynamical-systems/134-special-flows-and-time-changes), in which every
+      point moves up to a given height and then jumps to its image. The
+      [entropy](37-dynamical-systems/135-entropy-of-induced-maps-and-special-flows) of
+      an induced map or of a special flow is that of the original map, divided by a mean
+      time. Some special flows over a translation of the two-dimensional torus are
+      [mixing](37-dynamical-systems/145-mixing-special-flows-over-torus-translations), although
+      the translation is not.
+    - >-
+      A [circular system](37-dynamical-systems/140-circular-systems) is a shift on sequences
+      that are composed of finite words, stage by stage, with spacers between long runs of
+      repeated words. Such a shift can be attached to a tree of finite sequences in such a way
+      that it is isomorphic to its inverse, and even
+      [Kakutani equivalent](37-dynamical-systems/141-kakutani-equivalence-and-circular-systems)
+      to it, exactly if the tree has an infinite branch. So it is at least as hard to decide
+      whether two maps are isomorphic as whether a tree has an infinite branch.
     - >-
       A continuous map of a nonempty compact Hausdorff space into itself has an
       [invariant probability measure](37-dynamical-systems/54-invariant-measures-of-continuous-maps).
@@ -163,7 +216,10 @@
       For a [subshift](37-dynamical-systems/62-entropy-of-shifts) it is the growth rate of the
       number of words, and for a
       [toral endomorphism](37-dynamical-systems/68-entropy-of-toral-endomorphisms) the sum of
-      the logarithms of the absolute values greater than 1 of the eigenvalues.
+      the logarithms of the absolute values greater than 1 of the eigenvalues. Finite words
+      can also be [attached to a tree](37-dynamical-systems/139-words-with-group-actions-attached-to-a-tree),
+      with groups that act on them, so that a question on the tree becomes one on the shifts
+      whose sequences are composed of the words.
   start:
     - heading: Flows and minimal flows
       entries:
@@ -261,6 +317,16 @@
       [periodic points of the toral endomorphism](37-dynamical-systems/64-periodic-points-of-toral-automorphisms);
       those of an automorphism are the points with rational coordinates.
     - >-
+      A diffeomorphism of a torus that can be deformed to the identity is the return map of a
+      flow on the torus of one dimension more, and this flow comes from a
+      [vector field that is periodic in the time](37-dynamical-systems/143-periodic-fields-and-analytic-suspensions).
+      For a real-analytic diffeomorphism the field can be real-analytic as well. Many circular
+      systems are isomorphic to
+      [real-analytic diffeomorphisms](37-dynamical-systems/142-real-analytic-circular-systems)
+      of the two-dimensional torus that preserve the area. For two classes of real-analytic
+      diffeomorphisms of the five-dimensional torus, the pairs of isomorphic maps
+      [do not form a Borel set](37-dynamical-systems/146-complexity-of-real-analytic-diffeomorphisms).
+    - >-
       This sub-area is also for smooth maps and flows: conjugacy and classification,
       structural stability, homoclinic orbits, transfer operators, smooth ergodic theory,
       attractors, stability, equivariant systems, and actions of other groups.
@@ -290,6 +356,11 @@
       [Anosov flow](37-dynamical-systems/128-anosov-flows). The suspension of a smooth
       diffeomorphism of a compact manifold is an Anosov flow if and only if the diffeomorphism
       is an Anosov diffeomorphism.
+    - >-
+      A hyperbolic automorphism of a torus can also move a second point along a flow, for a time
+      that depends on the first point. In many cases this
+      [skew product](37-dynamical-systems/144-kolmogorov-skew-products-over-toral-automorphisms)
+      is a K-automorphism, although the flow may have entropy zero.
     - >-
       This sub-area is also for invariant manifolds, uniformly, nonuniformly, and partially
       hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.

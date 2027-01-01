@@ -748,7 +748,8 @@ So $\nu_x=\mu_x$ for almost every $x$ by {prf:ref}`thm-laws-of-the-component-mea
 
 The action in (4) is continuous. So the measure $\mu$ has ergodic component measures also by
 {prf:ref}`thm-ergodic-decomposition-for-polish-groups`, although all measurable invariant sets are null or conull for it. That $\beta_r$ is
-ergodic for the permutations that move only finitely many numbers is a case of the Hewitt–Savage zero-one law. The proof above uses only
+ergodic for the permutations that move only finitely many numbers is a case of the Hewitt–Savage zero-one law
+({prf:ref}`thm-hewitt-savage`). The proof above uses only
 permutations of this kind.
 
 % history

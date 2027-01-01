@@ -2396,6 +2396,33 @@ ex:small-classical-groups:
       the declarations.
     checked: 2026-12-27
 
+def:fc-centre:
+  - decl: [Toolkit.Tricks.Topology.relativelyCompactConjugacySubgroup, Toolkit.Tricks.Topology.mem_relativelyCompactConjugacySubgroup_iff]
+    source: paperformalizer
+    match: definition
+    note: >-
+      For a Hausdorff topological group, the subgroup of the elements whose conjugacy class has
+      compact closure. For the discrete topology this is the FC-centre, because the compact subsets
+      of a discrete space are the finite ones. FC-groups are not defined.
+    checked: 2027-01-01
+
+prop:fc-centre:
+  - decl: Subgroup.index_centralizer_eq_ncard
+    match: partial
+    note: >-
+      The first assertion of (1). In Mathlib the index of a subgroup and the number of elements of a
+      set are natural numbers, and they are 0 in the infinite case.
+    checked: 2026-12-29
+  - decl: [Toolkit.Tricks.Topology.relativelyCompactConjugacySubgroup, Toolkit.Tricks.Topology.mem_relativelyCompactConjugacySubgroup_map_iff]
+    source: paperformalizer
+    match: partial
+    note: >-
+      Part (2) without the centre, for a Hausdorff topological group: the elements whose conjugacy
+      class has compact closure form a subgroup, and every automorphism that is a homeomorphism
+      preserves it. For a discrete group these are all automorphisms. The finite index of the
+      centralisers of finite sets, and parts (3) and (4), are not formalised.
+    checked: 2027-01-01
+
 def:serre-graph:
   - decl: [TauCeti.SerreGraph, TauCeti.SerreGraph.Connected, TauCeti.SerreGraph.IsTree, TauCeti.SerreGraph.Aut, TauCeti.SerreGraph.quotient, TauCeti.GTree]
     source: tauceti
@@ -3143,6 +3170,12 @@ prop:finite-index-centre-embedding:
     note: >-
       The implication from (b) to (a). It is proved in Mathlib for a finitely generated group with finitely many commutators.
     checked: 2026-12-29
+  - decl: Toolkit.Tricks.Topology.StructuralSupport.finite_commutator_of_center_finiteIndex
+    source: paperformalizer
+    match: partial
+    note: >-
+      The implication from (a) to (b), which holds without finite generation.
+    checked: 2027-01-01
 
 lem:cyclotomic-arithmetic:
   - decl: [IsCyclotomicExtension.Rat.isIntegralClosure_adjoin_singleton, IsCyclotomicExtension.Rat.adjoin_singleton_eq_top]

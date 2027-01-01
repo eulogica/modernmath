@@ -575,7 +575,8 @@ members. It contains the sets $\{x:x_i\in B\}$ with $i\in I$ and $B\in\mathcal{A
 {prf:ref}`cor-orbits-stabilisers-and-bernoulli-actions`(2) shows that the action is not mixing if the law $\nu$ is not trivial.
 :::
 
-The ergodicity in (4) is the Hewitt–Savage zero-one law: an event that depends on a sequence of independent letters with the same law, and
+The ergodicity in (4) is the Hewitt–Savage zero-one law
+({prf:ref}`thm-hewitt-savage`): an event that depends on a sequence of independent letters with the same law, and
 that does not change when finitely many of the letters are permuted, has the probability $0$ or $1$. For the letters $0$ and $1$ compare
 {prf:ref}`ex-ergodic-components`(4). For a law that is not trivial, the action of $\mathbb{Z}^2$ in (3) and the action in (4) are weakly
 mixing, that is, their diagonal actions on the square of the space are ergodic ({prf:ref}`thm-ergodic-generalised-bernoulli-actions`), but
