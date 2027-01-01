@@ -749,3 +749,309 @@ thm:virtual-haken:
       The theorem is stated in Lean, and not proved. There the covering manifold
       need not be orientable, so the statement in Lean is formally weaker.
     checked: 2026-12-25
+
+# Coverings and fundamental groups of unions (2026-12-29).
+
+thm:van-kampen-groupoid:
+  - decl: [TauCeti.FundamentalGroupoid.glue, TauCeti.FundamentalGroupoid.map_subtypeVal_comp_glue, TauCeti.FundamentalGroupoid.eq_glue]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the functor F, the second says that it extends the functors F_i, and the third
+      that it is the only such functor. The agreement on the intersections is the equality of the functors on
+      the fundamental groupoids of U_i ∩ U_j.
+    checked: 2026-12-29
+  - decl: [TauCeti.isPushout_fundamentalGroupoid, TauCeti.isPushout_fundamentalGroupoidOn, TauCeti.FundamentalGroupoid.isColimitCechCocone]
+    source: tauceti
+    match: related
+    note: >-
+      The theorem as a statement on colimits in the category of groupoids: a pushout for two sets, also for the
+      paths between the points of a set that meets every path component of the two sets and of their intersection,
+      and the colimit over the nonempty finite intersections of the members of an open cover.
+    checked: 2026-12-29
+
+thm:seifert-van-kampen:
+  - decl: [TauCeti.FundamentalGroup.iSup_range_map_subtypeVal_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), without the statement that X is path-connected.
+    checked: 2026-12-29
+  - decl: [TauCeti.existsUnique_vanKampenDesc]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2). The declaration allows homomorphisms to a monoid.
+    checked: 2026-12-29
+  - decl: [TauCeti.vanKampenCoverRelations, TauCeti.ker_vanKampenWideLift_of_isPathConnected_triple, TauCeti.vanKampenCoverQuotientEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3). The first declaration is the normal subgroup N, and the last is the isomorphism.
+    checked: 2026-12-29
+
+cor:seifert-van-kampen-two-sets:
+  - decl: [TauCeti.vanKampenRelations, TauCeti.ker_vanKampenLift, TauCeti.vanKampenQuotientEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), where T is the whole group π₁(U ∩ V, x).
+    checked: 2026-12-29
+  - decl: [TauCeti.isPushout_fundamentalGroup, TauCeti.vanKampenEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3). The first declaration says that the four groups form a pushout, also if the homomorphisms i and
+      j are not injective. The second is the isomorphism with the free product for a simply connected
+      intersection. Part (2), on presentations, and part (4) are not among the declarations linked here.
+    checked: 2026-12-29
+
+cor:simply-connected-unions:
+  - decl: [TauCeti.simplyConnectedSpace_of_interior_union]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for two sets.
+    checked: 2026-12-29
+
+def:wedge-of-spaces:
+  - decl: [TauCeti.WedgeSum]
+    source: tauceti
+    match: definition
+    checked: 2026-12-29
+
+thm:fundamental-group-wedge:
+  - decl: [TauCeti.WedgeSum.fundamentalGroupLift_bijective, TauCeti.WedgeSum.fundamentalGroupMulEquiv, TauCeti.WedgeSum.circleFundamentalGroupMulEquiv, TauCeti.WedgeSum.circleFundamentalGroupMulEquiv_expLoop]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are the first statement, with the same condition on the points x_i. The other two
+      are the statement on circles, and the last gives the element of the basis that belongs to a circle.
+    checked: 2026-12-29
+
+thm:fundamental-group-attaching-cells:
+  - decl: [TauCeti.TwoCellAttachment, TauCeti.TwoCellAttachment.surjective_map_incl]
+    source: tauceti
+    match: partial
+    note: >-
+      The surjectivity in part (2) for n = 2 and for cells that are attached along loops at the point x.
+    checked: 2026-12-29
+  - decl: [TauCeti.surjective_homotopyGroupMap_cellAttachmentIncl, TauCeti.pathConnectedSpace_cellAttachment]
+    source: tauceti
+    match: partial
+    note: >-
+      The surjectivity in part (2) for all n ≥ 2 and arbitrary attaching maps, for a Hausdorff space X. The first
+      declaration is stated for homotopy groups. The second says that Y is path-connected.
+    checked: 2026-12-29
+  - decl: [TauCeti.cellAttachmentFundamentalGroupMulEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism in part (2) for n ≥ 3, for a Hausdorff space X. Part (3) in general was not found in
+      Mathlib or in Tau Ceti at these commits.
+    checked: 2026-12-29
+
+cor:fundamental-group-skeletons:
+  - decl: [TauCeti.surjective_homotopyGroupMap_skeletonLT, TauCeti.injective_homotopyGroupMap_skeletonLT, TauCeti.joined_skeletonLT_iff, HomotopyGroup.bijective_map_iff_bijective_mapOfEq]
+    source: tauceti
+    match: partial
+    note: >-
+      The statements on the homomorphism from π₁(X_n, x) to π₁(X, x), for every relative CW complex in a
+      Hausdorff space. The first declaration is the surjectivity for n ≥ 1 and the second the injectivity for
+      n ≥ 2; both are stated for all homotopy groups. The third says that two points of X_n with n ≥ 1 are joined
+      by a path in X_n if they are joined by a path in X. The last compares the homotopy group of degree 1 with
+      the fundamental group.
+    checked: 2026-12-29
+
+thm:groups-as-fundamental-groups:
+  - decl: [TauCeti.PresentationComplex, TauCeti.PresentationComplex.instCWComplex, TauCeti.PresentationComplex.fundamentalGroupMulEquiv, TauCeti.PresentationComplex.fundamentalGroupMulEquiv_mapOfEq_expLoop]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1). The presentation complex is a wedge of circles with a 2-cell for every relator. The last
+      declaration gives the element that belongs to a generator. The product of the fundamental group in Mathlib
+      is in the opposite order.
+    checked: 2026-12-29
+
+def:semilocally-simply-connected-space:
+  - decl: [TauCeti.SemilocallySimplyConnectedSpace, semilocallySimplyConnectedAt_def]
+    source: tauceti
+    match: definition
+    note: >-
+      The first notion. Relatively simply connected open sets have no name there.
+    checked: 2026-12-29
+
+prop:semilocally-simply-connected-spaces:
+  - decl: [TauCeti.SemilocallySimplyConnectedSpace.of_locallyContractibleSpace, LocallyContractibleSpace.locallyPathConnectedSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2).
+    checked: 2026-12-29
+  - decl: [IsCoveringMap.semilocallySimplyConnectedSpace, TauCeti.SemilocallySimplyConnectedSpace.of_isCoveringMap]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (4). The second declaration is the passage from E to X for a simply connected space E.
+    checked: 2026-12-29
+
+prop:cw-locally-contractible:
+  - decl: [TauCeti.instDeltaGeneratedSpaceOfCWComplexUniv]
+    source: tauceti
+    match: partial
+    note: >-
+      In the last sentence, the statement that a CW complex is locally path-connected. The declaration says that
+      a Hausdorff space with a CW structure is delta-generated, and by an instance of Mathlib such spaces are
+      locally path-connected.
+    checked: 2026-12-29
+
+thm:coverings-and-groupoid-actions:
+  - decl: [TauCeti.CoveringSpace.monodromyFunctor_full, TauCeti.CoveringSpace.monodromyFunctor_faithful, TauCeti.CoveringSpace.exists_monodromyFunctor_iso_of_locallyPathConnectedSpace, TauCeti.CoveringSpace.monodromyEquivalenceOfLocallyPathConnectedSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), and the existence of the covering map in part (2). The covering maps to X and the functors on the
+      fundamental groupoid of X form equivalent categories. The basis of the topology in part (2) is not
+      described.
+    checked: 2026-12-29
+  - decl: [TauCeti.CoveringSpace.fiberActionEquivalence, TauCeti.CoveringSpace.isTransitiveAction_fiberAction_iff_connectedSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3). The first declaration is an equivalence of the category of covering spaces of X with the category
+      of sets with an action of the fundamental group. The actions there are left actions of the group of
+      Mathlib, whose product is in the opposite order, so they are the right actions of the theorem.
+    checked: 2026-12-29
+
+prop:maps-between-coverings:
+  - decl: [IsCoveringMap.of_comp_eq, IsCoveringMap.surjective]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), for a space Y that is locally connected.
+    checked: 2026-12-29
+  - decl: [IsCoveringMap.comp]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) for finite fibres of q.
+    checked: 2026-12-29
+
+thm:universal-covering-space:
+  - decl: [TauCeti.semilocallySimplyConnectedSpace_iff_exists_isCoveringMap_and_simplyConnectedSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement.
+    checked: 2026-12-29
+  - decl: [TauCeti.UniversalCover, TauCeti.UniversalCover.isCoveringMap, TauCeti.UniversalCover.simplyConnectedSpace, TauCeti.UniversalCover.isQuotientCoveringMap, TauCeti.UniversalCover.isOpen_sheet]
+    source: tauceti
+    match: partial
+    note: >-
+      The construction by homotopy classes of paths and the action of the fundamental group. The topology is
+      defined there as a quotient topology on the set of paths. By the last declaration the sets of the basis
+      in the theorem are open. An element of the group acts by a loop that represents its inverse.
+    checked: 2026-12-29
+
+prop:universal-property-of-universal-covering:
+  - decl: [IsCoveringMap.existsUnique_continuousMap_lifts]
+    match: partial
+    note: >-
+      In part (1), the existence and the uniqueness of the map f. It is the lifting theorem for simply connected
+      and locally path-connected spaces. It gives the uniqueness in part (2) as well.
+    checked: 2026-12-29
+  - decl: [IsCoveringMap.of_comp_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      In part (1), the statement that f is a covering map.
+    checked: 2026-12-29
+  - decl: [IsCoveringMap.exists_homeomorph_comp_eq_of_simplyConnectedSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence in part (2).
+    checked: 2026-12-29
+  - decl: [IsCoveringMap.isRegular_iff_normal_range, TauCeti.Deck.IsRegular.isQuotientCoveringMap, TauCeti.Deck.IsRegular.deckFundamentalGroupEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3). By the first declaration a covering map from a simply connected space is regular, by the second X
+      is the orbit space of the group of the deck transformations, and the third is the isomorphism with the
+      fundamental group. It has the opposite group there, since the product of the fundamental group in Mathlib
+      is in the opposite order.
+    checked: 2026-12-29
+
+thm:classification-of-connected-coverings:
+  - decl: [TauCeti.UniversalCover.subgroupCover, TauCeti.UniversalCover.isCoveringMap_subgroupQuotientProj, TauCeti.UniversalCover.range_mapOfEq_subgroupCover, IsCoveringMap.exists_isCoveringMap_comp_eq_iff_range_le, IsCoveringMap.existsUnique_continuousMap_comp_eq_of_range_le, IsCoveringMap.surjective, IsCoveringMap.exists_homeomorph_comp_eq_iff_range_eq, IsCoveringMap.exists_homeomorph_comp_eq_iff_exists_range_eq_map_conj, TauCeti.UniversalCover.existsUnique_subgroup_homeomorph_subgroupQuotient]
+    source: tauceti
+    match: same
+    note: >-
+      The first three declarations are part (1), with the orbit space of the universal covering space, and the
+      next four are part (2). The eighth is part (3). The last says that every connected covering space with a
+      point over x is isomorphic to the orbit space of exactly one subgroup; with part (3) it gives the bijection
+      in the last sentence.
+    checked: 2026-12-29
+
+prop:coverings-with-finitely-many-sheets:
+  - decl: [TauCeti.ConnectedCoverClass.monodromyClass, TauCeti.ConnectedCoverClass.monodromyClass_injective, TauCeti.ConnectedCoverClass.mem_range_monodromyClass_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for connected covering spaces: their isomorphism classes correspond to the conjugacy classes of
+      the homomorphisms with a transitive image.
+    checked: 2026-12-29
+  - decl: [TauCeti.exists_connectedPointedCoverClass_equiv_index]
+    source: tauceti
+    match: related
+    note: >-
+      The isomorphism classes of the connected covering spaces with d sheets and a point over x correspond to the
+      subgroups of index d of the fundamental group. The bounds in part (2) are not contained in it.
+    checked: 2026-12-29
+
+thm:coverings-of-cw-complexes:
+  - decl: [TauCeti.cwComplexPreimage, TauCeti.cellPreimageEquiv, TauCeti.apply_map_cellPreimageEquiv_symm, TauCeti.preimage_skeleton, TauCeti.finite_cwComplexPreimage, TauCeti.nat_card_cell_preimage_of_card_fiber]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2). The cells of E are the pairs of a cell of X and a point over its centre. By the third
+      declaration their characteristic maps are lifts of those of X.
+    checked: 2026-12-29
+  - decl: [TauCeti.smul_openCell_cellPreimage]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) for the group of a quotient covering map.
+    checked: 2026-12-29
+
+cor:coverings-of-graphs:
+  - decl: [Subgroup.isFreeGroupOfIsFreeGroup]
+    match: partial
+    note: >-
+      In part (2), the statement that a subgroup of a free group is free. The proof in Mathlib uses groupoids and
+      spanning trees, and no covering spaces.
+    checked: 2026-12-29
+  - decl: [Subgroup.rank_add_index_eq_index_mul_rank_add_one, Subgroup.rank_sub_one_eq_index_mul_rank_sub_one]
+    source: tauceti
+    match: partial
+    note: >-
+      In part (2), the formula 1 + d(r − 1) for the rank of H.
+    checked: 2026-12-29
+
+ex:coverings-of-circle-and-torus:
+  - decl: [IsCoveringMap.exists_homeomorph_comp_eq_quotientMapOfLE]
+    source: tauceti
+    match: partial
+    note: >-
+      The classification in parts (1) and (2), as a statement on the quotient E/L of a simply connected and
+      locally path-connected commutative topological group E by a discrete subgroup L. Every connected covering
+      space of E/L is E/Λ for a subgroup Λ of L, and its fibres have [L : Λ] points if this index is finite. The
+      circle and the torus are the cases of ℤ in ℝ and of ℤ² in ℝ². The count in part (3) is not contained in it.
+    checked: 2026-12-29
+  - decl: [IsCoveringMap.exists_homeomorph_comp_eq_of_card_fiber_eq]
+    source: tauceti
+    match: related
+    note: >-
+      Over a space with a cyclic fundamental group two path-connected and locally path-connected covering spaces
+      with the same number of sheets are isomorphic.
+    checked: 2026-12-29

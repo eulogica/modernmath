@@ -1,7 +1,7 @@
 (sec-test-functions)=
 # Test functions
 
-A test function on an open subset $\Omega$ of $\mathbb{R}^n$ is an infinitely differentiable function with compact support. Test functions can be localised by multiplication with other test functions, and they can be differentiated arbitrarily often. The space of the test functions on $\Omega$ has a locally convex topology in which a sequence converges if its members vanish outside one compact set and all their derivatives converge uniformly. The continuous linear functionals on this space are the distributions ([](#sec-distributions)).
+A test function on an open subset $\Omega$ of $\mathbb{R}^n$ is an infinitely differentiable function with compact support. Test functions can be localised by multiplication with other test functions, and they can be differentiated arbitrarily often. The space of the test functions on $\Omega$ has a locally convex topology in which a sequence converges if its members vanish outside one compact set and all their derivatives converge uniformly. The continuous linear functionals on this space are the [distributions](#sec-distributions).
 
 The uniform convergence of all derivatives is not enough. Let $\theta\ne0$ be a test function on $\mathbb{R}$. The functions $x\mapsto\theta(x-j)/j$ tend to $0$ uniformly with all their derivatives, but their supports move to infinity, and they do not converge as test functions ({prf:ref}`ex-sequences-test-functions`).
 

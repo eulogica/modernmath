@@ -277,11 +277,11 @@ alignment:
     status: proved
     note: proved in ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean; lake comparator
       checks it against the statement file
-  - source: None
+  - source: thm:fast-growing-domination (tag 93KG)
     lean: ModernMath.ONote.coeffNorm
     module: ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean
     status: defined
-  - source: None
+  - source: thm:fast-growing-domination (tag 93KG)
     lean: ModernMath.ONote.height
     module: ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean
     status: defined

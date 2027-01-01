@@ -33,8 +33,8 @@ in this order of the factors. The unit matrix is $1_I\in M_I(S)$, the transpose 
 have the entries $ca_{ij}$ and $a_{ij}c$. A matrix $A\in M_I(S)$ is invertible if $AB=BA=1_I$ for some $B\in M_I(S)$. The elements of
 $S^J$ are columns with the set of indices $J$, so that $Ax\in S^I$ for $x\in S^J$.
 
-If the elements of $I$ and $J$ are numbered, $M_{I,J}(S)$ becomes the set $M_{m,n}(S)$ of the page Determinants
-([](#sec-determinants)), with $m=|I|$ and $n=|J|$. Another numbering permutes the rows and the columns. This does not change the
+If the elements of $I$ and $J$ are numbered, $M_{I,J}(S)$ becomes the set $M_{m,n}(S)$ of the page
+[](#sec-determinants), with $m=|I|$ and $n=|J|$. Another numbering permutes the rows and the columns. This does not change the
 rank of a matrix over $F$. The determinant and the characteristic polynomial of a matrix in $M_I(R)$ do not change either if the rows and
 the columns are numbered in the same way, since the sign of the permutation occurs twice ({prf:ref}`prop-determinant-rules`(1)). So
 the results on numbered matrices apply. In particular, the determinant of the matrix with no rows and no columns is $1$, and $a^0=1$ for

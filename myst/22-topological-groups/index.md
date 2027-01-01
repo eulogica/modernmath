@@ -23,7 +23,8 @@ keep it.
 * [22Dxx Locally compact groups and their algebras](https://modernmath.com/msc/22Dxx/):
   locally compact groups, the totally disconnected ones with van Dantzig's theorem,
   locally compact Polish groups, unitary representations and the unitary dual, the regular
-  representation and representations that are disjoint from it, and Moore groups with their ranks.
+  representation and representations that are disjoint from it, Moore groups with their ranks,
+  and Kazhdan's property (T).
 * [22Exx Lie groups](https://modernmath.com/msc/22Exx/): structure and Lie algebras,
   representations and analysis, over the real, complex, and local fields and over adèle
   rings, discrete subgroups, and infinite-dimensional Lie groups.

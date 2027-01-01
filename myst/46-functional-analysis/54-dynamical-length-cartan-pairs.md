@@ -13,8 +13,8 @@ C*-algebra, rigidity results for residually topologically principal Weyl groupoi
 under groupoid equivalence, and the answers to two questions on cohomological lengths of
 groupoids ({prf:ref}`rem-la-gcl-open-problems`). It rests on the relative lengths of a
 subalgebra ({prf:ref}`def-la-dlc-relative-lengths`), the phantom scale
-([](#sec-dlc-part-two-input)), and the cocycle–operator-algebra dictionary
-([](#sec-dlc-cohomological-dictionary)) of [](#sec-relative-lengths-cartan-pairs).
+([](#sec-dlc-part-two-input)), and the
+[cocycle–operator-algebra dictionary](#sec-dlc-cohomological-dictionary) of [](#sec-relative-lengths-cartan-pairs).
 
 The cohomological lengths $\ell^1(G;\mathbb{R})$, $\ell^1(G;\mathbb{T})$, and
 $\ell^1_{\mathrm b}(G;\mathbb{R})$ of a groupoid are those of

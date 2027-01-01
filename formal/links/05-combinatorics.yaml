@@ -37,6 +37,28 @@ cor:koenig-inverse-sequences:
       determined by the maps from α (i + 1) to α i, which are the maps p_i of the page.
     checked: 2026-12-22
 
+cor:koenig-finite-sets:
+  - decl: exists_seq_forall_proj_of_forall_finite
+    match: general
+    note: >-
+      The declaration is about maps from α (i + 1) to α i instead of relations. The types α i are
+      nonempty, α 0 is finite, and every element is the image of only finitely many elements. To obtain
+      the corollary choose for every y ∈ Eₙ₊₁ an element pₙ(y) ∈ Eₙ with (pₙ(y), y) ∈ Rₙ, and apply the
+      declaration to the maps pₙ and their compositions.
+    checked: 2026-12-28
+
+prop:koenig-trees:
+  - decl: [exists_seq_covby_of_forall_covby_finite, exists_orderEmbedding_covby_of_forall_covby_finite_of_bot]
+    match: partial
+    note: >-
+      The declarations are about ordered sets, and trees of sequences are not mentioned. Let s ≤ t in T
+      if s is an initial segment of t. Then T is strongly atomic, and the elements that cover s are the
+      sequences in T with one more term. If s is an initial segment of infinitely many elements of T,
+      the first declaration gives a sequence that starts at s and in which every element is covered by
+      the next one. This is the last assertion. The second declaration is the case of the empty
+      sequence, so an infinite tree has an infinite branch. The converse is not stated.
+    checked: 2026-12-28
+
 prop:countable-graph-colouring:
   - decl: SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom
     match: general
@@ -148,6 +170,14 @@ thm:hales-jewett:
       of ι. That it holds in all larger dimensions follows by fixing the additional coordinates, and is
       not part of the declaration.
     checked: 2026-12-23
+  - decl: [Combinatorics.IsHJBound, Combinatorics.exists_isHJBound, Combinatorics.IsHJBound.mono]
+    source: tauceti
+    match: same
+    note: >-
+      The alphabet is Fin k, and the colours are the elements of a finite type κ. IsHJBound k κ n says
+      that every colouring of the words of length n has a monochromatic line. By the second declaration
+      there is such an n, and by the third one all larger numbers have the same property, for k ≥ 1.
+    checked: 2026-12-28
 
 thm:hales-jewett-multidimensional:
   - decl: [Combinatorics.Subspace.exists_mono_in_high_dimension, Combinatorics.Subspace.exists_mono_in_high_dimension_fin]
@@ -175,6 +205,15 @@ thm:van-der-waerden:
       progression of length k, and with it the second part. The first part, on finite intervals, is listed in the
       file as still to be done.
     checked: 2026-12-23
+  - decl: [Combinatorics.IsVdWBound, Combinatorics.exists_isVdWBound]
+    source: tauceti
+    match: partial
+    note: >-
+      This is the first part. IsVdWBound k κ n says that for every colouring of ℕ with the colours κ
+      there are a and d > 0 for which the numbers a, a + d, …, a + (k − 1)d lie in {1, …, n} and have
+      the same colour. This is the assertion for the interval, because a colouring of {1, …, n} can be
+      extended to ℕ. Together with the declaration of Mathlib above this is the whole theorem.
+    checked: 2026-12-28
 
 # 04 Hall's marriage theorem and Rado's selection principle
 
@@ -511,6 +550,17 @@ thm:erdos-ko-rado:
       The declaration is the inequality, for the set X of the natural numbers less than n. The case r = 0 is included. The
       case of equality is not stated.
     checked: 2026-12-23
+  - decl: [TauCeti.card_le_of_isIndepSet_kneserGraph, TauCeti.kneserStar, TauCeti.isIndepSet_kneserStar,
+      TauCeti.card_kneserStar, TauCeti.indepNum_kneserGraph]
+    source: tauceti
+    match: same
+    note: >-
+      The vertices of the Kneser graph are the subsets with k elements of a finite type α, and for k ≥ 1
+      two of them are adjacent if and only if they are disjoint. So its independent sets are the
+      intersecting families. The first declaration is the inequality for 2k ≤ |α|. The next three are
+      the family of the sets that contain a given element: it is intersecting, and it attains the bound
+      for k ≥ 1. By the last one the bound is the independence number of the graph.
+    checked: 2026-12-28
 
 thm:four-functions:
   - decl: four_functions_theorem
@@ -791,6 +841,13 @@ thm:bipartite-odd-cycles:
     note: >-
       The declaration is the equivalence of (1) and (2). Cycles are not mentioned.
     checked: 2026-12-23
+  - decl: SimpleGraph.isBipartite_iff_forall_isCycle_even_length
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration is the equivalence of (1) and (3). Together with the declaration of Mathlib above
+      this is the whole theorem.
+    checked: 2026-12-28
 
 def:adjacency-matrix:
   - decl: SimpleGraph.adjMatrix
@@ -877,6 +934,21 @@ prop:bridge:
       The first two declarations are (1), the third one is (2), and the fourth one is the last assertion.
       The description of the components in (3) is not included.
     checked: 2026-12-23
+  - decl: [Graph.deleteEdgeComponentMap, Graph.deleteEdgeComponentMap_surjective,
+      Graph.IsLink.deleteEdgeComponentMap_eq_iff,
+      Graph.IsLink.isBridge_iff_connectedComponentOf_deleteEdges_ne,
+      Graph.IsBridge.componentCount_deleteEdges, Graph.isBridge_ofSimpleGraph_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are about (3), for multigraphs. The first one is the map that sends a component
+      of G − e to the component of G that contains it. It is surjective. If e joins x and y, the
+      components that it sends to the component of x are the ones that contain x or y, and these two are
+      different if and only if e is a bridge. If G has finitely many components and e is a bridge, then
+      G − e has one more of them. By the last declaration the bridges of a simple graph are the bridges
+      of the corresponding multigraph. It is not stated that the other components of G are components of
+      G − e.
+    checked: 2026-12-28
 
 def:edge-connectivity:
   - decl: [SimpleGraph.IsEdgeReachable, SimpleGraph.IsEdgeConnected, SimpleGraph.isEdgeConnected_iff]
@@ -1060,6 +1132,14 @@ prop:clique-complete-subgraph:
       says that there is no clique with n elements, and G ⊑ H says that there is an injective homomorphism
       from G to H. The inequality of the clique numbers in (3) is not stated.
     checked: 2026-12-23
+  - decl: SimpleGraph.Copy.cliqueNum_le
+    source: tauceti
+    match: partial
+    note: >-
+      This is the inequality of the clique numbers in (3), where a Copy is an injective homomorphism.
+      Only the second graph has to be finite. Together with the declarations of Mathlib above this is
+      the whole proposition.
+    checked: 2026-12-28
 
 prop:clique-number:
   - decl: [SimpleGraph.cliqueNum_ne_zero_of_finite, SimpleGraph.cliqueNum_le_natCard, SimpleGraph.cliqueNum_eq_natCard, SimpleGraph.cliqueNum_bot, SimpleGraph.cliqueFree_two]
@@ -1092,6 +1172,13 @@ prop:vertex-cover-complement:
       The declarations are the first assertion, for a set and for its complement. The equality of the
       numbers is not stated.
     checked: 2026-12-23
+  - decl: SimpleGraph.indepNum_add_vertexCoverNum_eq_enatCard
+    source: tauceti
+    match: partial
+    note: >-
+      This is the equality of the numbers. Together with the declarations of Mathlib above this is the
+      whole proposition.
+    checked: 2026-12-28
 
 prop:vertex-cover-number:
   - decl: [SimpleGraph.vertexCoverNum_eq_zero, SimpleGraph.vertexCoverNum_le_card_sub_one, SimpleGraph.vertexCoverNum_top, SimpleGraph.vertexCoverNum_le_encard_edgeSet, SimpleGraph.IsContained.vertexCoverNum_le_vertexCoverNum]
@@ -1134,6 +1221,13 @@ prop:chromatic-number-bounds:
       The declarations are (1), the first two inequalities in (2), (3), and (4) in this order. The
       inequality with the independence number in (2) is not stated.
     checked: 2026-12-23
+  - decl: SimpleGraph.card_le_chromaticNumber_mul_indepNum
+    source: tauceti
+    match: partial
+    note: >-
+      This is the inequality with the independence number in (2). Together with the declarations of
+      Mathlib above this is the whole proposition.
+    checked: 2026-12-28
 
 prop:small-chromatic-number:
   - decl: [SimpleGraph.chromaticNumber_eq_zero_iff, SimpleGraph.chromaticNumber_eq_one_iff, SimpleGraph.chromaticNumber_le_two_iff_isBipartite, SimpleGraph.isBipartite_iff_exists_isBipartiteWith, SimpleGraph.isBipartite_iff_forall_walk_even_length]
@@ -1200,6 +1294,14 @@ prop:matching-vertices:
       The first two declarations say that the numbers in (1) are even. The formula 2|M| is not stated. The
       last two declarations are (2), and the last one is for finite graphs.
     checked: 2026-12-23
+  - decl: [SimpleGraph.Subgraph.IsMatching.encard_verts, SimpleGraph.Subgraph.IsMatching.ncard_verts]
+    source: tauceti
+    match: partial
+    note: >-
+      This is the formula 2|M| in (1). In the first declaration the numbers belong to ℕ∪{∞}, and M can
+      be infinite. In the second one they are natural numbers, and the size of an infinite set counts as
+      0.
+    checked: 2026-12-28
 
 prop:clique-matching:
   - decl: SimpleGraph.IsClique.even_iff_exists_isMatching
@@ -1776,6 +1878,17 @@ thm:powers-falling-factorials:
       The falling factorial is Nat.descFactorial.
     checked: 2026-12-23
 
+thm:stirling-surjections:
+  - decl: TauCeti.fwdDiff_iter_pow_apply_zero
+    source: tauceti
+    match: partial
+    note: >-
+      By the declaration, k!·S(m, k) is the value at 0 of the k-th iterated difference of the function t
+      ↦ tᵐ on a ring. The declaration fwdDiff_iter_eq_sum_shift of Mathlib writes this value as the
+      alternating sum of the theorem. So the two give the second equality. That k!·S(n, k) is the number
+      of the surjective maps is not stated.
+    checked: 2026-12-28
+
 # 29 Bell numbers
 
 def:bell-number:
@@ -1840,6 +1953,14 @@ thm:catalan-generating-function:
     note: >-
       The declarations are the power series and (1). Mathlib does not contain (2).
     checked: 2026-12-23
+  - decl: [TauCeti.summable_norm_catalan_mul_pow, TauCeti.tsum_catalan_mul_pow_sq_mul_add_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are about (2), for an element q of a normed ring with ‖q‖ < 1/4. The series
+      converges absolutely, and if the ring is complete, its sum c satisfies c²q + 1 = c. The formula
+      with the square root is not stated.
+    checked: 2026-12-28
 
 def:binary-tree:
   - decl: [BinaryTree, BinaryTree.numNodes]
@@ -2472,6 +2593,16 @@ thm:matroid-dual-rank:
       The second declaration is the case in which X is the ground set.
     checked: 2026-12-24
 
+rem:matroid-rank-minors:
+  - decl: [Matroid.delete_eRk_eq, Matroid.eRk_contract_add_eRk]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are the two formulas for the ranks, with values in ℕ∪{∞}. The set X is arbitrary,
+      and in the first one X ∖ C takes the place of X on the right-hand side. The assertions on the
+      bases are not included. The first one is Matroid.delete_isBasis_iff in Mathlib.
+    checked: 2026-12-28
+
 thm:matroid-cardinal-rank:
   - decl: [Matroid.InvariantCardinalRank, Matroid.invariantCardinalRank_of_finitary, Matroid.IsBasis.cardinalMk_eq, Matroid.cRk, Matroid.IsBasis.cardinalMk_eq_cRk, Matroid.cRk_inter_add_cRk_union_le]
     match: same
@@ -2665,6 +2796,17 @@ prop:quiver-path-boundary:
       The two declarations are the two cases.
     checked: 2026-12-24
 
+cor:quiver-path-distinct:
+  - decl: Quiver.Path.exists_nodup_addWeight_le
+    source: tauceti
+    match: general
+    note: >-
+      The arrows have weights in an additive monoid with a compatible preorder, and the closed paths at
+      the vertices of a path p have weights ≥ 0. Then there is a path with the same endpoints as p that
+      has no repeated vertices and at most the weight of p. The corollary is the case in which all
+      weights are 0.
+    checked: 2026-12-28
+
 prop:quiver-path-image:
   - decl: [Prefunctor.mapPath, Prefunctor.mapPath_nil, Prefunctor.mapPath_cons, Prefunctor.mapPath_comp, Prefunctor.mapPath_comp_apply]
     match: same
@@ -2769,6 +2911,16 @@ prop:strong-positive-length:
       The condition (2) is the first declaration. The second one is the implication from (1) to (2), and
       the last two give the other implication.
     checked: 2026-12-24
+
+prop:condensation:
+  - decl: [Quiver.StronglyConnectedComponent.instPartialOrder, Quiver.StronglyConnectedComponent.mk_le_mk]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the partial order. By the second one the component of a is less than or
+      equal to the component of b if and only if there is a path from a to b, so the relation does not
+      depend on the chosen vertices. For an arrow this is the path of length 1.
+    checked: 2026-12-28
 
 # 44 Arborescences
 
@@ -3059,6 +3211,17 @@ prop:bond-bridge:
       The two declarations are (1) and (2).
     checked: 2026-12-24
 
+prop:bond-connected-sides:
+  - decl: [Graph.Connected.isBond_edgeCut_iff, Graph.Reachable.edgeCut_nonempty]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the equivalence, for every set S of vertices. A connected graph has a
+      vertex there, so both sides are false if S is empty or contains all vertices. By the second
+      declaration the edge cut of S is nonempty if a vertex in S and a vertex outside S are joined by a
+      walk.
+    checked: 2026-12-28
+
 # 49 Hypergraphs
 
 def:hypergraph:
@@ -3158,6 +3321,37 @@ prop:incidence-count:
       type of lines. The lines are the indices of the blocks here.
     checked: 2026-12-24
 
+def:block-design:
+  - decl: TauCeti.Design.IsTwoDesign
+    source: tauceti
+    match: partial
+    note: >-
+      This is the case t = 2, under the assumption 2 ≤ k < v. The design is given by a relation between
+      a type of points and a type of blocks, so blocks can be repeated. Designs with other values of t,
+      and so most Steiner systems, are not included.
+    checked: 2026-12-28
+
+cor:design-parameters:
+  - decl: [TauCeti.Design.IsTwoDesign.card_blocks_through_eq_replication,
+      TauCeti.Design.IsTwoDesign.card_blocks_mul, TauCeti.Design.IsTwoDesign.replication_mul_sub_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The number r is defined as λ(v − 1)/(k − 1), and by the first declaration it is the number of the
+      blocks through every point. The other two are the equations. The designs there satisfy k < v, so
+      the case k = v, in which every block contains all points, is not included.
+    checked: 2026-12-28
+
+thm:fisher-inequality:
+  - decl: TauCeti.Design.IsTwoDesign.rank_incMatrix
+    source: tauceti
+    match: general
+    note: >-
+      The declaration says that the incidence matrix of the design, with a row for every point and a
+      column for every block, has the rank v over every field of characteristic 0. The rank is at most
+      the number of the columns, and this is the inequality, which is not stated by itself.
+    checked: 2026-12-28
+
 # 51 Projective planes
 
 def:configuration:
@@ -3239,6 +3433,19 @@ thm:projective-plane-order:
     note: >-
       The declarations are the statements of the theorem in the same order.
     checked: 2026-12-24
+
+prop:projective-plane-design:
+  - decl: [TauCeti.Design.isSymmetricDesign_of_projectivePlane,
+      TauCeti.Design.nonempty_projectivePlane_of_isSymmetricDesign,
+      TauCeti.Design.IsTwoDesign.isSymmetricDesign_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      By the first declaration a finite projective plane of order q is a design with these parameters
+      and has as many lines as points. The second one is the converse for q ≥ 2, under the additional
+      assumption that there are as many blocks as points. By the third one this assumption is satisfied
+      if r = k, which is true for these parameters. That the plane has the order q is not stated.
+    checked: 2026-12-28
 
 thm:projective-plane-field:
   - decl: [Configuration.ofField.mem_iff, Configuration.ofField.eq_or_eq_of_orthogonal, Configuration.ofField.crossProduct_eq_zero_of_dotProduct_eq_zero]
@@ -3361,6 +3568,26 @@ prop:conjugate-partition:
     note: >-
       The declaration is the first statement. Mathlib does not contain the description of the parts.
     checked: 2026-12-24
+  - decl: [Nat.Partition.card_filter_lt_rowLen_conjugate, Nat.Partition.sup_conjugate_parts]
+    source: tauceti
+    match: partial
+    note: >-
+      By the first declaration the part of μ with the index i is the number of the parts of the
+      conjugate of μ that are greater than i. For the conjugate in the place of μ this is the second
+      assertion. The second declaration is the last assertion. Together with the declaration of Mathlib
+      above this is the whole proposition.
+    checked: 2026-12-28
+
+cor:partitions-at-most-k-parts:
+  - decl: [Nat.Partition.card_conjugate_parts, Nat.Partition.sup_conjugate_parts]
+    source: tauceti
+    match: partial
+    note: >-
+      The number of the parts of the conjugate partition is the largest part of the partition, and
+      conversely. So the conjugation, which is an involution by Nat.Partition.conjugate_conjugate in
+      Mathlib, exchanges the two sets of partitions. That they have the same number of elements is not
+      stated.
+    checked: 2026-12-28
 
 # 54 Semistandard Young tableaux
 
@@ -3387,6 +3614,57 @@ prop:highest-weight-tableau:
       The declarations are the first statement. Mathlib does not contain the comparison with the other
       tableaux.
     checked: 2026-12-24
+  - decl: SemistandardYoungTableau.le_entry
+    source: tauceti
+    match: partial
+    note: >-
+      This is the comparison with the other tableaux. Together with the declarations of Mathlib above
+      this is the whole proposition.
+    checked: 2026-12-28
+
+def:kostka-number:
+  - decl: [SemistandardYoungTableau.content, TauCeti.diagramKostkaNumber, TauCeti.StandardYoungTableau]
+    source: tauceti
+    match: definition
+    note: >-
+      The content is a function on ℕ with finite support. The second declaration is the Kostka number
+      for an arbitrary function w from ℕ to ℕ. It is 0 if w is not the content of a tableau of the given
+      shape. Standard tableaux are defined separately, as bijections from the cells to {0, …, |μ| − 1}
+      that increase strictly along the rows and the columns.
+    checked: 2026-12-28
+
+def:dominance-order:
+  - decl: [Nat.Partition.Dominates, TauCeti.DominanceOrder.partitionPartialOrder]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is for partitions of n, which correspond to the Young diagrams with n cells. It
+      compares the sums of the first k parts in decreasing order for all k. In the second declaration,
+      which is the partial order, ν ≤ μ means that μ dominates ν.
+    checked: 2026-12-28
+
+thm:kostka-dominance:
+  - decl: [TauCeti.dominates_of_kostkaNumber_ne_zero,
+      TauCeti.sum_le_sum_take_rowLens_of_diagramKostkaNumber_ne_zero, TauCeti.diagramKostkaNumber_rowLen,
+      SemistandardYoungTableau.eq_highestWeight_of_content_eq_rowLen]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the first assertion, for partitions of n instead of Young diagrams. The
+      second one is the same inequality for a Young diagram and an arbitrary content. The last two are
+      the equality with 1 and the uniqueness of the tableau.
+    checked: 2026-12-28
+
+thm:kostka-symmetric:
+  - decl: [TauCeti.diagramSchurPoly, TauCeti.coeff_diagramSchurPoly, TauCeti.isSymmetric_diagramSchurPoly]
+    source: tauceti
+    match: general
+    note: >-
+      The first declaration is the Schur polynomial of μ in N variables. By the second one its
+      coefficients are the Kostka numbers for the contents α with α(m) = 0 for all m ≥ N, and by the
+      third one it is a symmetric polynomial. Choose N such that both sequences vanish from N on. Then
+      the theorem is the equality of two coefficients of this polynomial over the integers.
+    checked: 2026-12-28
 
 # 55 The combinatorial Nullstellensatz
 
@@ -3474,3 +3752,48 @@ prop:irreducible-matrix-partition:
       there is no set K as on the page. The set of the indices can be infinite. The
       entries are in a linearly ordered ring.
     checked: 2026-12-27
+
+thm:matroid-partition:
+  - decl: [Matroid.Indep.encard_le_eRk_add_eRk_compl, Matroid.exists_indep_encard_eq_eRk_add_eRk_compl]
+    source: tauceti
+    match: related
+    note: >-
+      The declarations are the two parts of the matroid intersection theorem: the largest number of elements of a set that is
+      independent in two matroids, one of them with a finite ground set, is the least value of the sum of the rank of A in the
+      first one and the rank of the complement of A in the second one. The formula in (1) can be deduced from it, but this is
+      not done in the library, and (2) and (3) are not stated there.
+    checked: 2026-12-29
+
+cor:hypergraph-colouring-bounded-degree:
+  - decl: [TauCeti.exists_two_coloring_of_card_nbhd_le, Finset.exists_two_colouring_of_card_nbhd_le]
+    source: tauceti
+    match: related
+    note: >-
+      Both declarations say the same for two colours: if every edge of a finite hypergraph has at least k vertices and meets at most D
+      other edges, and if exp(1) (D + 1) 2 is at most 2^k, then some map from the vertices to a set with two elements takes both values on
+      every edge. The condition is on the number of the edges that meet an edge, and not on the number of the edges at a vertex. The case
+      j = 2 of the corollary follows by a count that is not in the code: replace every edge by a subset with k elements; then an edge
+      meets at most k (d - 1) other edges. The code proves the theorem with the Lovasz local lemma, which the proof on the page does not
+      use. There is no statement for more than two colours.
+    checked: 2026-12-29
+  - decl: [TauCeti.Probability.measure_iInter_compl_pos_of_isDependencyDigraph, TauCeti.Probability.isDependencyDigraph_dependencyNbhd_pi]
+    source: tauceti
+    match: related
+    note: >-
+      The first declaration is the symmetric Lovasz local lemma for finitely many events with a dependency digraph: if every
+      event has at most d neighbours and a probability of at most p, and if exp(1) p (d + 1) is at most 1, then with a positive
+      probability none of the events occurs. The second one says that in a finite product of probability spaces two events may be joined if
+      they use a common coordinate. For the events that single edges are monochromatic this gives a condition of the same kind as the one in
+      the corollary, for any number of colours. The proof on the page does not use the local lemma.
+    checked: 2026-12-29
+
+thm:marcus-spielman-srivastava-partition:
+  - decl: [TauCeti.IsInterlacingFamily, TauCeti.exists_isRoot_le_of_isInterlacingFamily]
+    source: tauceti
+    match: related
+    note: >-
+      Interlacing families of real polynomials, indexed by the assignments of values in finitely many finite types, and the
+      theorem that such a family, if all leading coefficients are positive, has a member all of whose roots are at most some root of the
+      sum of all members. The published proof of the partition theorem applies this fact to the characteristic polynomials of
+      sums of matrices of rank one. The code has neither these characteristic polynomials nor the partition theorem.
+    checked: 2026-12-29

@@ -1,5 +1,5 @@
 ---
-description: "Noncommutative algebra and associative rings, including modules and their rank, radicals, simple algebras, rings of fractions, free products of algebras, group rings, and semirings."
+description: "Noncommutative algebra and associative rings, including modules and their rank, radicals, simple algebras, orders, rings of fractions, free products of algebras, group rings, and semirings."
 ---
 
 (sec-about-associative-rings)=
@@ -16,18 +16,20 @@ keep it.
   category theory and of logic.
 * [16Dxx Modules, bimodules and ideals in associative algebras](https://modernmath.com/msc/16Dxx/):
   quotient modules and projections, the invariant basis number, simple and semisimple
-  modules, the Wedderburn–Artin theorem, and the Jacobson density theorem.
+  modules, the Wedderburn–Artin theorem, the Jacobson density theorem, flat modules, and
+  Morita equivalence.
 * [16Exx Homological methods in associative algebras](https://modernmath.com/msc/16Exx/):
   von Neumann regular rings, the lattice of their principal right ideals with von
-  Neumann's coordinatisation theorem, unit-regular rings, and separative exchange rings.
+  Neumann's coordinatisation theorem, unit-regular rings, separative exchange rings, and
+  projective and global dimension, with that of incidence algebras.
 * [16Gxx Representation theory of associative rings and algebras](https://modernmath.com/msc/16Gxx/):
   the representation theory of Artinian rings, quivers, partially ordered sets, and
   orders, representation type, and Auslander–Reiten sequences.
-* [16Hxx Associative algebras and orders](https://modernmath.com/msc/16Hxx/): separable
-  algebras, such as quaternion and Azumaya algebras, and the orders in them.
+* [16Hxx Associative algebras and orders](https://modernmath.com/msc/16Hxx/): orders in
+  semisimple algebras with their discriminants, and maximal orders.
 * [16Kxx Division rings and semisimple Artin rings](https://modernmath.com/msc/16Kxx/):
   division rings with Wedderburn's little theorem, maximal subfields and the double
-  centraliser theorem, central simple algebras, and the Brauer group.
+  centraliser theorem, central simple algebras, the Brauer group, and the reduced norm.
 * [16Lxx Local rings and generalizations](https://modernmath.com/msc/16Lxx/):
   noncommutative local, semilocal, and perfect rings, and quasi-Frobenius rings.
 * [16Nxx Radicals and radical properties of associative rings](https://modernmath.com/msc/16Nxx/):

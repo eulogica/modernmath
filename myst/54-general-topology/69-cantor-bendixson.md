@@ -1,11 +1,15 @@
 (sec-cantor-bendixson)=
 # Cantor–Bendixson derivatives and scattered spaces
 
-If one removes the isolated points of a space, new isolated points can appear. The Cantor–Bendixson derivatives are obtained when this step is repeated along the ordinals ({prf:ref}`def-cantor-bendixson-derivative`). After some step nothing changes any more, and what is left is the perfect kernel, the largest subset without isolated points
-({prf:ref}`thm-perfect-kernel`). In a second countable space this happens after countably many steps, and only countably many points are removed ({prf:ref}`thm-cantor-bendixson-rank`). This gives a second proof of the existence in the Cantor–Bendixson theorem ({prf:ref}`thm-cantor-bendixson`). The spaces with an empty perfect kernel are the
-scattered spaces ({prf:ref}`def-scattered-space`).
+If one removes the isolated points of a space, new isolated points can appear. The Cantor–Bendixson derivatives are obtained when this step
+is repeated along the ordinals ({prf:ref}`def-cantor-bendixson-derivative`). After some step nothing changes any more, and what is left is
+the perfect kernel, the largest subset without isolated points ({prf:ref}`thm-perfect-kernel`). In a second countable space this happens
+after countably many steps, and only countably many points are removed ({prf:ref}`thm-cantor-bendixson-rank`). This gives a second proof of
+the existence in the Cantor–Bendixson theorem ({prf:ref}`thm-cantor-bendixson`). The spaces with an empty perfect kernel are the scattered
+spaces ({prf:ref}`def-scattered-space`). Every countable compact Hausdorff space is scattered ({prf:ref}`prop-countable-compact-scattered`).
 
-No separation axiom is assumed unless it is stated. Accumulation points, preperfect and perfect sets are as in [](#sec-perfect-sets), and $A'$ is the derived set of $A$ ({prf:ref}`def-derived-set`).
+No separation axiom is assumed unless it is stated. Accumulation points, preperfect and perfect sets are as on [](#sec-perfect-sets), and
+$A'$ is the derived set of $A$ ({prf:ref}`def-derived-set`).
 
 :::{prf:definition} Cantor–Bendixson derivatives
 :label: def-cantor-bendixson-derivative
@@ -26,11 +30,12 @@ The sets $A^{(\alpha)}$ depend only on the subspace $A$, and not on the space $X
 
 Let $X$ be a topological space and $A,B\subseteq X$.
 
-1. If $\alpha\le\beta$, then $A^{(\beta)}\subseteq A^{(\alpha)}$. If $A\subseteq B$, then $A^{(\alpha)}\subseteq B^{(\alpha)}$ for every ordinal $\alpha$.
+1. If $\alpha\le\beta$, then $A^{(\beta)}\subseteq A^{(\alpha)}$. If $A\subseteq B$, then $A^{(\alpha)}\subseteq B^{(\alpha)}$ for every
+   ordinal $\alpha$.
 1. If $A$ is closed, then $A^{(\alpha)}$ is closed and $A^{(\alpha+1)}=\bigl(A^{(\alpha)}\bigr)'$ for every ordinal $\alpha$.
 1. $A$ is preperfect if and only if $A^{(\alpha)}=A$ for every ordinal $\alpha$.
-1. If $A^{(\alpha+1)}=A^{(\alpha)}$, then $A^{(\beta)}=A^{(\alpha)}$ for every $\beta\ge\alpha$. There is an ordinal $\alpha$ with this property.
-
+1. If $A^{(\alpha+1)}=A^{(\alpha)}$, then $A^{(\beta)}=A^{(\alpha)}$ for every $\beta\ge\alpha$. There is an ordinal $\alpha$ with this
+   property.
 :::
 
 :::{prf:proof}
@@ -56,12 +61,11 @@ this property is the *Cantor–Bendixson rank* of $A$.
 
 Let $X$ be a topological space and $A,B\subseteq X$.
 
-1. The perfect kernel $\mathrm{K}(A)$ is the largest preperfect subset of $A$: it is preperfect,
-   and every preperfect subset of $A$ is contained in $\mathrm{K}(A)$.
-1. If $A\subseteq B$, then $\mathrm{K}(A)\subseteq\mathrm{K}(B)$. Moreover
-   $\mathrm{K}(\mathrm{K}(A))=\mathrm{K}(A)$ and $\mathrm{K}(\emptyset)=\emptyset$.
+1. The perfect kernel $\mathrm{K}(A)$ is the largest preperfect subset of $A$: it is preperfect, and every preperfect subset of $A$ is
+   contained in $\mathrm{K}(A)$.
+1. If $A\subseteq B$, then $\mathrm{K}(A)\subseteq\mathrm{K}(B)$. Moreover $\mathrm{K}(\mathrm{K}(A))=\mathrm{K}(A)$ and
+   $\mathrm{K}(\emptyset)=\emptyset$.
 1. If $A$ is closed, $\mathrm{K}(A)$ is the largest perfect subset of $A$.
-
 :::
 
 :::{prf:proof}
@@ -79,8 +83,8 @@ $P\subseteq\mathrm{K}(A)$.
 Let $X$ be a second countable space and $A\subseteq X$.
 
 1. The Cantor–Bendixson rank of $A$ is a countable ordinal, and $A\setminus\mathrm{K}(A)$ is countable.
-1. If $X$ is a Polish space, $\mathrm{K}(X)$ is the perfect set $P$ of {prf:ref}`thm-cantor-bendixson`. So $X$ is countable if and only if $\mathrm{K}(X)=\emptyset$.
-
+1. If $X$ is a Polish space, $\mathrm{K}(X)$ is the perfect set $P$ of {prf:ref}`thm-cantor-bendixson`. So $X$ is countable if and only if
+   $\mathrm{K}(X)=\emptyset$.
 :::
 
 :::{prf:proof}
@@ -106,14 +110,12 @@ A subset $A$ of a topological space $X$ is *scattered* if $\emptyset$ is the onl
 
 Let $X$ be a topological space and $A\subseteq X$.
 
-1. $A$ is scattered if and only if $\mathrm{K}(A)=\emptyset$, and if and only if
-   $A^{(\alpha)}=\emptyset$ for some ordinal $\alpha$.
+1. $A$ is scattered if and only if $\mathrm{K}(A)=\emptyset$, and if and only if $A^{(\alpha)}=\emptyset$ for some ordinal $\alpha$.
 1. Subsets of scattered sets are scattered, and discrete subsets of $X$ are scattered.
-1. There is exactly one pair of disjoint sets $P,S\subseteq X$ with $X=P\cup S$ such that $P$ is
-   perfect and $S$ is scattered, namely $P=\mathrm{K}(X)$ and $S=X\setminus\mathrm{K}(X)$.
-1. If $X$ is second countable, every scattered subset of $X$ is countable. If $X$ is completely
-   metrizable, every countable closed subset of $X$ is scattered.
-
+1. There is exactly one pair of disjoint sets $P,S\subseteq X$ with $X=P\cup S$ such that $P$ is perfect and $S$ is scattered, namely
+   $P=\mathrm{K}(X)$ and $S=X\setminus\mathrm{K}(X)$.
+1. If $X$ is second countable, every scattered subset of $X$ is countable. If $X$ is completely metrizable, every countable closed subset of
+   $X$ is scattered.
 :::
 
 :::{prf:proof}
@@ -128,22 +130,63 @@ Let $X$ be a topological space and $A\subseteq X$.
 {prf:ref}`thm-perfect-cantor`.
 :::
 
+:::{prf:proposition} Countable compact Hausdorff spaces
+:label: prop-countable-compact-scattered
+
+Countable sets may be finite.
+
+1. Every nonempty countable $T_1$ space that is a Baire space has an isolated point.
+1. Every countable Hausdorff space in which every point has a compact neighbourhood is scattered. In particular every countable compact
+   Hausdorff space is scattered; moreover, such a space is metrizable.
+1. Let $X$ be a Hausdorff space. Every countable compact subset of $X$ is scattered. If every point of $X$ has a compact neighbourhood,
+   every countable closed subset of $X$ is scattered.
+:::
+
+:::{prf:proof}
+(1) Let $X$ be such a space. The sets $\{x\}$ with $x\in X$ are closed ({prf:ref}`prop-t1-spaces`(1)), and countably many of them cover $X$.
+By {prf:ref}`thm-baire-closed-cover` one of them has nonempty interior, that is, $\{x\}$ is open for some $x\in X$.
+
+(2) Let $X$ be a countable Hausdorff space in which every point has a compact neighbourhood, and suppose that $A\subseteq X$ is a nonempty
+preperfect set. The closed set $P=\overline{A}$ is perfect by {prf:ref}`prop-preperfect-basic`(3). So the subspace $P$ is not empty, and it
+has no isolated points. It is a Hausdorff space ({prf:ref}`prop-hausdorff-permanence`(1)), and if $N$ is a compact neighbourhood in $X$ of a
+point $x\in P$, then $N\cap P$ is a compact neighbourhood of $x$ in $P$ ({prf:ref}`prop-compact-sets`(2)). By
+{prf:ref}`thm-baire-locally-compact` the space $P$ is a Baire space. It is countable, and it is a $T_1$ space
+({prf:ref}`prop-hausdorff-hierarchy`), so this contradicts (1).
+
+Let $X$ be a countable compact Hausdorff space. It is normal ({prf:ref}`thm-compact-normal`), so by Urysohn's lemma
+({prf:ref}`thm-urysohn-lemma`) there is, for any two different points $x,y\in X$, a continuous function $f_{x,y}\colon X\to[0,1]$ with
+$f_{x,y}(x)=0$ and $f_{x,y}(y)=1$. There are only countably many pairs $(x,y)$ ({prf:ref}`prop-countable-sets`(3)). So $X$ is metrizable by
+{prf:ref}`thm-compact-metrizable`(1).
+
+(3) Whether a set is scattered depends only on the set as a subspace. A compact subset of $X$ is a compact Hausdorff space, so (2) applies
+to it. If every point of $X$ has a compact neighbourhood, the same holds for every closed subspace, as we saw in the proof of (2), and (2)
+applies to the countable closed subsets.
+:::
+
+A compact metrizable space has a countable base ({prf:ref}`thm-compact-metrizable`(1)). So it is scattered if and only if it is countable,
+by {prf:ref}`prop-scattered-sets`(4) and {prf:ref}`prop-countable-compact-scattered`(2). For compact Hausdorff spaces the converse of
+{prf:ref}`prop-countable-compact-scattered`(2) fails: the one-point compactification of an uncountable discrete space
+({prf:ref}`def-one-point-compactification`) is a compact Hausdorff space ({prf:ref}`thm-one-point-compactification` and
+{prf:ref}`prop-one-point-separation`). It is scattered, because every subset with more than one point contains a point of the discrete
+space, which is isolated in the compactification.
+
 :::{prf:example}
 :label: ex-cantor-bendixson-derivatives
 
-1. Let $A=\{0\}\cup\{\frac1n:n\ge1\}\cup\{\frac1n+\frac1m:n,m\ge1\}\subseteq\mathbb{R}$. Then $A^{(1)}=\{0\}\cup\{\frac1n:n\ge1\}$, $A^{(2)}=\{0\}$, and $A^{(3)}=\emptyset$. So $A$ is a scattered compact space of Cantor–Bendixson rank $3$.
-1. The set $\mathbb{Q}\subseteq\mathbb{R}$ is preperfect. So $\mathbb{Q}^{(\alpha)}=\mathbb{Q}$ for all $\alpha$, and the rank is $0$. The countable space $\mathbb{Q}$ is not scattered, and in {prf:ref}`prop-scattered-sets`(4) the condition that the subset is closed cannot be omitted.
+1. Let $A=\{0\}\cup\{\frac1n:n\ge1\}\cup\{\frac1n+\frac1m:n,m\ge1\}\subseteq\mathbb{R}$. Then $A^{(1)}=\{0\}\cup\{\frac1n:n\ge1\}$,
+   $A^{(2)}=\{0\}$, and $A^{(3)}=\emptyset$. So $A$ is a scattered compact space of Cantor–Bendixson rank $3$.
+1. The set $\mathbb{Q}\subseteq\mathbb{R}$ is preperfect. So $\mathbb{Q}^{(\alpha)}=\mathbb{Q}$ for all $\alpha$, and the rank is $0$. The
+   countable space $\mathbb{Q}$ is not scattered, and in {prf:ref}`prop-scattered-sets`(4) the condition that the subset is closed cannot be
+   omitted.
 1. For $A=[0,1]\cup\mathbb{Z}\subseteq\mathbb{R}$ we have $A^{(1)}=[0,1]=\mathrm{K}(A)$, and the rank is $1$.
-
 :::
 
 % history
 
-Cantor iterated the step from a set to its derived set in 1872, finitely many times
-{cite:p}`Cantor1872`, and later along the ordinal numbers. The iterated derived sets were used
-in 1883 in the study of the closed sets, to which the correction by Bendixson
-{cite:p}`Bendixson1883` and Cantor's paper of 1884 {cite:p}`Cantor1884` belong. How the
-Cantor–Bendixson theorem arose in this way is told in [](#sec-perfect-sets).
+Cantor iterated the step from a set to its derived set in 1872, finitely many times {cite:p}`Cantor1872`, and later along the ordinal
+numbers. The iterated derived sets were used in 1883 in the study of the closed sets, to which the correction by Bendixson
+{cite:p}`Bendixson1883` and Cantor's paper of 1884 {cite:p}`Cantor1884` belong. How the Cantor–Bendixson theorem arose in this way is told
+on [](#sec-perfect-sets).
 
 For a set that is not closed, the derived set contains points outside of the set. Cantor
 therefore considered in 1885 the limit points of a set that belong to the set, extended the
@@ -161,6 +204,15 @@ coherences become constant after countably many steps, and what is left is the k
 points outside of it are countably many, which is also in Cantor's work (Chapter VIII, §4 of
 {cite}`Hausdorff1914`).
 
+In 1920 Mazurkiewicz and Sierpiński classified the countable bounded closed subsets of Euclidean spaces. For an infinite set $P$ of this
+kind there is exactly one countable ordinal $\alpha$ for which $P^{(\alpha)}$ is finite and not empty, and $P$ is homeomorphic to a
+well-ordered set of type $\omega^\alpha\cdot n+1$, with the topology of its order, where $n$ is the number of points of $P^{(\alpha)}$ (pp.
+17–18 of {cite}`MazurkiewiczSierpinski1920`). For countable compact Hausdorff spaces in general, {prf:ref}`prop-countable-compact-scattered`
+is attributed to the memoir of Alexandroff and Urysohn of 1929 on compact spaces {cite:p}`AlexandroffUrysohn1929` by Semadeni (notes 8.5.11,
+p. 150 of {cite}`Semadeni1971`), who shows that such a space has a countable base, and that it would have a continuous map onto $[0,1]$ if
+it were not scattered (Proposition 8.5.7 of {cite}`Semadeni1971`). The proof that it is scattered given here uses the Baire category theorem
+instead.
+
 The terms perfect kernel and Cantor–Bendixson rank and the proof of
 {prf:ref}`thm-cantor-bendixson-rank` are those of Kechris, who treats Polish spaces (Section 6.C
 of {cite}`Kechris1995`). Engelking has the decomposition of a space into a perfect set and a
@@ -168,4 +220,7 @@ scattered set as a problem (Problem 1.7.10 of {cite}`Engelking1989`).
 
 % formalisation-note
 
-{prf:ref}`def-cantor-bendixson-derivative`, {prf:ref}`prop-cantor-bendixson-derivatives`, the perfect kernel, and {prf:ref}`thm-perfect-kernel` are formalised in Mathlib, in the file `Topology/CantorBendixson.lean` by Zikang Yu.
+{prf:ref}`def-cantor-bendixson-derivative`, {prf:ref}`prop-cantor-bendixson-derivatives`, the perfect kernel, and
+{prf:ref}`thm-perfect-kernel` are formalised in Mathlib, in the file `Topology/CantorBendixson.lean` by Zikang Yu. The first item of
+{prf:ref}`prop-countable-compact-scattered` is contained in a theorem of the file `Topology/Baire/Perfect.lean` of Tau Ceti, by the Tau Ceti
+contributors; scattered spaces are not defined in these libraries.

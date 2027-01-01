@@ -1,10 +1,10 @@
 # The reading guides of the area 94-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 94-XX:
   title: Information and communication theory, circuits
-  topics: prefix-free codes, the entropy of partitions, and the Hamming distance
+  topics: prefix-free codes, entropy, and the Hamming distance
   description: >-
-    Information theory in ModernMath: prefix-free and uniquely decodable codes, the entropy of
-    partitions, and the Hamming distance of error-correcting codes.
+    Information theory in ModernMath: prefix-free and uniquely decodable codes, Shannon
+    entropy, and the Hamming distance of error-correcting codes.
   about:
     - >-
       A message that is written in code words must be decoded in one way only. In a
@@ -12,16 +12,19 @@
       is a prefix of another one, so that the end of every word is recognised at once. The
       [Hamming distance](94-information-and-communication-theory/02-hamming-distance) of two
       words counts the places at which they differ, and so measures how many errors change one
-      into the other. The
-      [Shannon entropy](94-information-and-communication-theory/03-entropy-of-partitions) of a
-      partition measures the information that is gained by learning in which of its sets a
-      random point lies.
+      into the other.
+    - >-
+      The [Shannon entropy](94-information-and-communication-theory/04-shannon-entropy) of a
+      random variable measures how uncertain its value is. The
+      [entropy of a partition](94-information-and-communication-theory/03-entropy-of-partitions)
+      measures the information that is gained by learning in which of its sets a random point
+      lies.
 94Axx:
   title: Communication, information
-  topics: prefix-free and uniquely decodable codes, and the entropy of partitions
+  topics: prefix-free codes, Shannon entropy, and the entropy of partitions
   description: >-
-    Communication and information in ModernMath: prefix-free and uniquely decodable codes, and
-    the entropy and conditional entropy of partitions.
+    Communication and information in ModernMath: prefix-free and uniquely decodable codes,
+    Shannon entropy, and the entropy and conditional entropy of partitions.
   about:
     - >-
       A [prefix-free code](94-information-and-communication-theory/01-prefix-free-codes) is a
@@ -32,6 +35,14 @@
       of a probability space into countably many sets, or of a random variable with countably
       many values, measures how uncertain the value is; ergodic theory uses it for the
       [entropy of a map](37-dynamical-systems/81-kolmogorov-sinai-entropy).
+    - >-
+      The [Shannon entropy](94-information-and-communication-theory/04-shannon-entropy) of a
+      random variable with countably many values is zero if the value is certain, and among the
+      variables with a given finite number of values it is largest if all values are equally
+      probable. If fixed vectors are added with random signs, each of them as often as an
+      independent Poisson variable says, then the
+      [entropy of the sum](94-information-and-communication-theory/05-entropy-of-signed-poisson-sums)
+      has a lower bound in terms of the linear images of the sum.
     - >-
       This sub-area is also for communication theory, image and signal processing, detection,
       other measures of information, sampling, the coding theorems of Shannon theory, channel

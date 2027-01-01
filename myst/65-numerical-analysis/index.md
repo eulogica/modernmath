@@ -1,5 +1,5 @@
 ---
-description: "Numerical analysis, the area 65-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Numerical analysis, the area 65-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the theory of Bézier curves and B-spline curves with proofs."
 ---
 
 (sec-about-numerical-analysis)=
@@ -18,8 +18,8 @@ in it. Permanent tags assigned in this area begin with ZE.
   Monte Carlo methods, random numbers, stochastic differential equations, particle
   methods, and Markov chains.
 * [65Dxx Numerical approximation and computational geometry (primarily algorithms)](https://modernmath.com/msc/65Dxx/):
-  interpolation, splines, smoothing, computer-aided design, special functions, and
-  numerical differentiation and integration.
+  interpolation, splines, smoothing, Bézier curves and B-spline curves in computer-aided
+  design, special functions, and numerical differentiation and integration.
 * [65Exx Numerical methods in complex analysis (potential theory, etc.)](https://modernmath.com/msc/65Exx/):
   numerical methods in complex analysis, potential theory, and conformal mapping.
 * [65Fxx Numerical linear algebra](https://modernmath.com/msc/65Fxx/): direct and
@@ -58,8 +58,11 @@ in it. Permanent tags assigned in this area begin with ZE.
 * [65Zxx Applications to the sciences](https://modernmath.com/msc/65Zxx/): applications
   of numerical analysis to the sciences.
 
-The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+The theory of splines as functions of one variable, with interpolation and estimates of the error,
+is in the area [Approximations and expansions](#sec-about-approximations-and-expansions).
+
+**Conventions.** Curves are maps from an interval of the real line to $\mathbb{R}^d$, and
+the numbers are exact: rounding errors are considered only where a page says so.
 
 ```{toctree}
 :maxdepth: 1
@@ -67,6 +70,13 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+According to Buss, automobile designers were the first to develop Bézier curves. De Casteljau worked on
+them at Citroën, and Bézier at Renault in the 1960s (p. 155 of {cite}`Buss2003`). The pages on Bézier curves and
+on B-spline curves follow the books of Buss and Agoston on computer graphics {cite:p}`Buss2003`,
+{cite:p}`Agoston2005`. Their histories give the details.
 
 % formalisation-note
 

@@ -10,8 +10,8 @@ cuts in $P$, so that the Boolean completion of $P$ in the sense of $M$ is in gen
 $\operatorname{RO}(P)$.
 
 This page treats the first steps of this comparison. It first shows that the notions for forcing
-notions and for sets of conditions that are used on Pages {prf:ref}`sec-forcing-notions` and
-{prf:ref}`sec-boolean-completions` are given by $\Delta_0$-formulas, so they are absolute for
+notions and for sets of conditions that are used on Pages [](#sec-forcing-notions) and
+[](#sec-boolean-completions) are given by $\Delta_0$-formulas, so they are absolute for
 transitive sets. It then considers chain conditions in the sense of $M$, and it proves that the
 regular cuts in $P$ that belong to $M$ form a Boolean algebra which is an element of $M$ and which
 contains the suprema of all its subsets that belong to $M$.
@@ -25,7 +25,7 @@ This page contains:
 
 Transitive sets are regarded as structures for the language $L_\in$ of set theory, as in
 {prf:ref}`def-language-set-theory`. ZF is the theory whose axioms are the axioms of ZFC that are
-listed on Page {prf:ref}`sec-zfc-sets`, without the axiom of choice. A transitive set $M$ with
+listed on Page [](#sec-zfc-sets), without the axiom of choice. A transitive set $M$ with
 $M\models\mathrm{ZF}$ is called a *transitive model* of ZF. For example, $V_\kappa$ is a transitive
 model of ZF for every inaccessible cardinal $\kappa$ ({prf:ref}`cor-inaccessible-zfc`). If $M$ is
 countable and $P\in M$ is a forcing notion, then the set of the dense subsets of $P$ that belong to

@@ -110,6 +110,16 @@ named declarations that it refers to directly. `tools/lean_data.py` writes them,
 file had the whole lists themselves, which grow with the square of the number of links: for
 12,223 declarations, 155 names in a list on average, where the last steps are about 5.
 
+**Merging the links.** Branches add records at the end of the same files of `links/`. Keeping
+the lines of both sides can lose a field where they meet, such as a `checked` date, and the
+file still parses. After solving such a conflict, before the commit of the merge, compare the
+records themselves:
+
+    python3 formal/tools/links_union.py --ours HEAD --theirs MERGE_HEAD
+
+It names each field that the merge lost or changed, each label or key given twice, and what
+both sides changed in different ways, which an editor decides.
+
 **Joining and cutting.** Do not edit these files by hand, and do not trust git to join them
 line by line: when each side has links that the other has not, the declarations of one side
 lack their dependencies on those of the other. During a merge, settle `links/` first, and then

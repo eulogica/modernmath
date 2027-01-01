@@ -684,7 +684,8 @@ ergodic actions on $(X,\mu)$ at all ({prf:ref}`lem-ergodic-actions-on-atomless-s
 
 A countable group $\Gamma$ has the *relative property (T)* over a subgroup $\Lambda$ if every unitary representation $\pi$ of $\Gamma$ has a
 unit vector that is invariant under $\Lambda$, provided that for every finite set $F\subseteq\Gamma$ and every $\varepsilon>0$ there is a
-unit vector $\xi$ with $\|\pi(g)\xi-\xi\|<\varepsilon$ for all $g\in F$. It has *property (T)* if this holds for $\Lambda=\Gamma$.
+unit vector $\xi$ with $\|\pi(g)\xi-\xi\|<\varepsilon$ for all $g\in F$. For $\Lambda=\Gamma$ this is *property (T)*
+({prf:ref}`def-property-t`).
 
 :::{prf:remark} The number of classes of orbit equivalence
 :label: rem-orbit-equivalence-history

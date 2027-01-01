@@ -299,13 +299,23 @@ def install_spa_routes(site, by_page):
             path.write_text(text[:head] + SPA_ROUTE_TAG + text[head:], encoding="utf-8", newline="\n")
 
 
+def works_listed(site, address):
+    """The keys of the works in the Bibliography of a MyST page, from its data file; None if it has
+    none. The page has an anchor only for the first 15 of a longer list, in the order in which it
+    cites them: the others come with "Show all", so a source added higher up hides one of them."""
+    path = site / (address.strip("/").replace("/", ".") + ".json")
+    if not path.is_file():
+        return None
+    return set(json.loads(path.read_text(encoding="utf-8"))["references"].get("cite", {}).get("order", []))
+
+
 def split_pages(site):
     """Inject explicit fragment routes; reject stale or ambiguous destinations at build time."""
     table = ROOT / "legacy" / "split-pages.tsv"
     if not table.exists():
         return 0
     by_page = defaultdict(dict)
-    counts = {}
+    counts, works = {}, {}
     for line in table.read_text(encoding="utf-8").splitlines():
         if line.startswith("#") or not line.strip():
             continue
@@ -321,8 +331,11 @@ def split_pages(site):
                 path = page_file(site, address)
                 if not path.is_file():
                     raise ValueError(f"Missing split page: {address}")
-                counts[address] = anchor_counts(path)
-        if counts[old][anchor] or counts[new][anchor] != 1:
+                counts[address], works[address] = anchor_counts(path), works_listed(site, address)
+        there, here = counts[old][anchor], counts[new][anchor]
+        if anchor.startswith("cite-") and None not in (works[old], works[new]) and here < 2:
+            there, here = (anchor.removeprefix("cite-") in works[page] for page in (old, new))
+        if there or here != 1:
             raise ValueError(f"Split anchor must be absent at source and unique at destination: {line}")
         by_page[old][anchor] = new
     count = 0

@@ -35,8 +35,8 @@ This page contains the following statements.
 * {prf:ref}`ex-geck-type-a`: the root systems of type $A_n$, and the Lie algebras $\mathfrak{sl}_{n+1}(K)$.
 
 **Conventions.** $K$ is a field of characteristic $0$, which need not be algebraically closed, and integers are regarded as
-elements of $K$. Root systems, coroots, and Cartan integers $\langle\beta,\alpha^\vee\rangle$ are those of the page Root systems and Weyl
-groups ([](#sec-root-systems-weyl-groups)). A base is numbered as $\Delta=\{\alpha_1,\dots,\alpha_n\}$, and the Cartan matrix is
+elements of $K$. Root systems, coroots, and Cartan integers $\langle\beta,\alpha^\vee\rangle$ are those of the page
+[](#sec-root-systems-weyl-groups). A base is numbered as $\Delta=\{\alpha_1,\dots,\alpha_n\}$, and the Cartan matrix is
 $(a_{ij})$ with $a_{ij}=\langle\alpha_i,\alpha_j^\vee\rangle$, as in {prf:ref}`def-root-system-cartan-matrix`. By
 {prf:ref}`prop-root-system-cartan-matrix`(2) its determinant is a positive integer, so the matrix is invertible over $K$. The form
 $B=B_\Phi$ is that of {prf:ref}`thm-root-system-canonical-form`. We use that $B(\alpha,\beta)$ is rational for roots $\alpha$ and

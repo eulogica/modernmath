@@ -152,7 +152,7 @@ SOURCE = re.compile(r"""
       | \\begin\{((?:equation|align|alignat|gather|multline|flalign|eqnarray|displaymath|tikzcd|tikzpicture)\*?)\}
         .*?\\end\{\2\}
       | (?:\b[A-Z][a-z]+(?:~|\ ))?\\(?:eq|[cC]|auto|page|name)?ref\*?\{[^}]*\}
-      | \\(?:label|uses|[a-zA-Z]*cite[a-zA-Z]*|source|origin)\*?(?:\[[^\]]*\])*\{[^}]*\})
+      | \\(?:label|uses|[a-zA-Z]*cite[a-zA-Z]*|source|origin|earliest|othername|othermeaning|otherhypotheses|flawed)\*?(?:\[[^\]]*\])*\{[^}]*\})
   | (?P<open>\\begin\{(?:enumerate|itemize)\}(?:\[[^\]]*\])?)
   | (?P<close>\\end\{(?:enumerate|itemize)\})
   | (?P<item>\\item(?![A-Za-z])(?:\[[^\]]*\])?)

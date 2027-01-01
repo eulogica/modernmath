@@ -157,3 +157,161 @@ ex:convolutions-of-measures:
       This is the equation μ * λ = λ in (2). The left invariant measure λ need
       not be finite there.
     checked: 2026-12-26
+
+def:fourier-stieltjes-transform:
+  - decl: MeasureTheory.FiniteMeasure.pontryaginMeasureTransform
+    source: tauceti
+    match: partial
+    note: >-
+      The transform of a finite positive measure on the group of characters of an additive monoid G with a topology.
+      The code integrates the character itself, and the page integrates its complex conjugate, so that
+      the values are taken at the inverse character. Complex measures, trigonometric polynomials, and the
+      number Delta(P,Q) are not in the code.
+    checked: 2026-12-29
+  - decl: [AddCircle.fourierCoeff, UnitAddTorus.mFourierCoeff]
+    match: partial
+    note: >-
+      The Fourier coefficients of functions on a circle and on a finite power of the unit circle, with the
+      normalised Haar measure. The code allows values in a normed space.
+    checked: 2026-12-29
+
+ex:characters-of-tori:
+  - decl: [AddCircle.fourierCoeff_eq_intervalIntegral, UnitAddTorus.mFourierCoeff_eq_integral]
+    match: partial
+    note: >-
+      The formula in (2) for the Fourier coefficients as integrals over an interval of the length of the circle,
+      and over a unit cube for a finite power of the unit circle. The cube may be translated. That the
+      characters in (1) are all the characters is not among these declarations.
+    checked: 2026-12-29
+
+lem:orthogonality-of-characters-compact:
+  - decl: [AddCircle.orthonormal_fourier, UnitAddTorus.orthonormal_mFourier]
+    match: partial
+    note: Item (2) for a circle and for a finite power of the unit circle.
+    checked: 2026-12-29
+
+thm:trigonometric-polynomials-dense:
+  - decl: AddChar.dense_span_range_addCharContinuousMap
+    source: tauceti
+    match: partial
+    note: >-
+      The density in (1). The code takes a compact topological group and a family of continuous characters,
+      indexed by an additive group, that is assumed to separate the points. That the characters of a compact abelian
+      group separate its points is not part of this declaration. Items (2) and (3) are not there.
+    checked: 2026-12-29
+  - decl: [AddCircle.span_fourier_closure_eq_top, AddCircle.span_fourierLp_closure_eq_top, UnitAddTorus.span_mFourier_closure_eq_top, UnitAddTorus.span_mFourierLp_closure_eq_top]
+    match: partial
+    note: >-
+      The density in (1), and (3) for the Haar measure, for a circle and for a finite power of the unit
+      circle.
+    checked: 2026-12-29
+
+cor:uniqueness-fourier-stieltjes:
+  - decl: MeasureTheory.FiniteMeasure.ext_of_forall_pontryaginMeasureTransform_eq_of_innerRegular
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for finite positive measures that are inner regular, on the Pontryagin dual of a locally compact
+      abelian group. Complex measures are not covered.
+    checked: 2026-12-29
+  - decl: AddChar.eq_zero_of_forall_integral_addChar_smul_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for continuous functions, in the form that a function with vanishing coefficients is zero. The
+      code allows values in a Banach space, takes a family of characters that separates the points, and needs
+      only the coefficients at the characters that respect the quasi-periods of the function. Integrable
+      functions are not covered.
+    checked: 2026-12-29
+
+cor:riemann-lebesgue-compact-abelian:
+  - decl: TauCeti.tendsto_fourierCoeff_cofinite
+    source: tauceti
+    match: partial
+    note: >-
+      The statement for the circle, for functions with values in a normed space. The function need not be
+      integrable, because the integral of a function that is not integrable is 0 in Lean.
+    checked: 2026-12-29
+
+thm:parseval-compact-abelian-group:
+  - decl: [AddCircle.fourierBasis, AddCircle.fourierBasis_repr, AddCircle.hasSum_fourier_series_L2, AddCircle.hasSum_sq_fourierCoeff, UnitAddTorus.mFourierBasis, UnitAddTorus.mFourierBasis_repr, UnitAddTorus.hasSum_sq_mFourierCoeff, UnitAddTorus.hasSum_prod_mFourierCoeff]
+    match: partial
+    note: >-
+      The orthonormal basis and Parseval's identity for a circle and for a finite power of the unit circle.
+      The formula for the coefficients of a product in (4) is not among these declarations.
+    checked: 2026-12-29
+  - decl: [TauCeti.peterWeylBasis, TauCeti.hasSum_norm_sq_peterWeylCoeff]
+    source: tauceti
+    match: related
+    note: >-
+      The orthonormal basis of matrix coefficients of irreducible representations for a compact group, and
+      Parseval's identity for it. For abelian groups the irreducible representations have dimension 1, and
+      the matrix coefficients are the characters, but the code does not state this case.
+    checked: 2026-12-29
+
+prop:absolutely-convergent-fourier-series:
+  - decl: [AddChar.hasSum_addChar_smul_continuousMap, AddChar.hasSum_addChar_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The part of (1) which says that a continuous function with summable Fourier coefficients is the uniform
+      and pointwise sum of its Fourier series, for a compact group and a family of characters that separates the
+      points. The Banach algebra and the other items are not in the code.
+    checked: 2026-12-29
+  - decl: [AddCircle.hasSum_fourier_series_of_summable, UnitAddTorus.hasSum_mFourier_series_of_summable]
+    match: partial
+    note: The same part of (1) for a circle and for a finite power of the unit circle.
+    checked: 2026-12-29
+  - decl: TauCeti.UnitAddTorus.mFourierCoeff_tsum_smul_mFourier
+    source: tauceti
+    match: partial
+    note: >-
+      The part of (1) which gives the Fourier coefficients of an absolutely convergent series of characters, for
+      a finite power of the unit circle.
+    checked: 2026-12-29
+
+ex:fejer-kernel:
+  - decl: [TauCeti.fejerKernel, TauCeti.fejerKernel_nonneg, TauCeti.fejerKernel_apply_zero, TauCeti.sum_Icc_max_sub_abs_mul_fourier, TauCeti.natCast_mul_fejerKernel_coe, TauCeti.fourierCoeff_fejerKernel, TauCeti.integral_fejerKernel]
+    source: tauceti
+    match: partial
+    note: >-
+      All of the example except the upper bound of the kernel by its order. The code is for the circle of any
+      length T, and it allows the order 0, for which the kernel is 0.
+    checked: 2026-12-29
+
+def:height-independent-set:
+  - decl: MulDissociated
+    match: related
+    note: >-
+      The case H = 1 of the definition, in the form that distinct finite subsets have distinct products. Heights
+      greater than 1 are not in the code.
+    checked: 2026-12-29
+
+prop:kronecker-approximation-tuples:
+  - decl: [TauCeti.denseRange_mul_sub_intCast_iff, TauCeti.kronecker_approximation, TauCeti.kronecker_approximation_nat]
+    source: tauceti
+    match: partial
+    note: >-
+      The code is written for real numbers and integers in place of the torus. The first declaration is the
+      equivalence of the linear independence with the density of all integer multiples modulo integers. The
+      last one deduces infinitely many positive multipliers, as in (3), from the linear independence. The
+      averages in (4) are not in the code.
+    checked: 2026-12-29
+
+lem:cube-projection-volume:
+  - decl: Submodule.two_pow_finrank_le_volume_setOf_forall_abs_le_one
+    source: tauceti
+    match: related
+    note: >-
+      Vaaler's theorem: a linear subspace of dimension r meets the cube with coordinates between -1 and 1 in a set
+      of volume at least 2 to the power r. It concerns the slice through the centre, and it is sharper than item (3),
+      which finds some parallel slice of a cube and has a binomial coefficient in the bound. The other items
+      are not in the code.
+    checked: 2026-12-29
+  - decl: Int.Matrix.exists_ne_zero_int_vec_norm_le
+    match: related
+    note: >-
+      Siegel's lemma: a homogeneous system of m linear equations with integer coefficients in n > m unknowns has a
+      nonzero integer solution whose size is bounded in terms of the coefficients. Item (4) also gives a small nonzero
+      integer vector, for any subgroup of the integer vectors, with a bound in terms of its determinant.
+    checked: 2026-12-29

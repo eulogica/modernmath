@@ -5469,3 +5469,737 @@ ex:lipschitz-groups-of-degenerate-forms:
       polar form is nondegenerate, except for the sum of two hyperbolic planes over a field
       with two elements. This exception is the form in (3).
     checked: 2026-12-27
+
+def:power-bounded-matrix:
+  - decl: spectralRadius
+    match: partial
+    note: >-
+      The spectral radius of an element of an algebra over a normed field, with values in [0, ∞].
+      For a complex matrix with at least one row it is the greatest absolute value of an eigenvalue.
+    checked: 2026-12-29
+  - decl: [TauCeti.jordanIndex, TauCeti.Huber.IsPowerBounded]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the index, the multiplicity of μ as a zero of the minimal polynomial,
+      which is 0 if μ is not an eigenvalue. An eigenvalue is semisimple if its index is 1. The
+      second one is the notion of a power-bounded element for a monoid with zero and a topology: for
+      every neighbourhood U of 0 there is a neighbourhood V of 0 with V·aᵏ ⊆ U for all k. For
+      complex matrices this says that the norms of the powers are bounded. Together with the
+      spectral radius of Mathlib these are all notions of the definition.
+    checked: 2026-12-29
+
+lem:index-and-jordan-blocks:
+  - decl: [LinearMap.finrank_maxGenEigenspace_eq, LinearMap.finrank_eigenspace_le]
+    match: related
+    note: >-
+      The multiplicity of λ as a zero of the characteristic polynomial is the dimension of the
+      generalised eigenspace, and the dimension of the eigenspace is at most this number. This is a
+      step in the proof of (2).
+    checked: 2026-12-29
+  - decl: TauCeti.jordanIndex_jordanBlock
+    source: tauceti
+    match: partial
+    note: >-
+      The case of (1) in which the matrix is a single Jordan block: its index is its size.
+    checked: 2026-12-29
+
+lem:norm-close-to-the-spectral-radius:
+  - decl: spectralRadius_le_pow_eNorm_rPow_one_div
+    match: partial
+    note: >-
+      This is (1), for the elements of a complete normed algebra and the exponents k = n + 1. For
+      (2) no declaration was found.
+    checked: 2026-12-29
+
+thm:powers-tending-to-zero:
+  - decl: [summable_geometric_of_norm_lt_one, mul_neg_geom_series, geom_series_mul_neg]
+    match: partial
+    note: >-
+      In a complete normed ring the powers of an element of norm less than 1 are summable, and
+      their sum is the inverse of 1 − x. This is the step from (2) to (3) and the formula for
+      the inverse, for a norm that is given.
+    checked: 2026-12-29
+  - decl: Matrix.isTopologicallyNilpotent_iff_spectralRadius_lt_one
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1) and (4). A topologically nilpotent matrix is one whose powers
+      tend to 0.
+    checked: 2026-12-29
+  - decl: [Matrix.isTopologicallyNilpotent_iff_spectralRadius_map_lt_one,
+      Matrix.exists_norm_pow_mulVec_le_of_aroots]
+    source: tauceti
+    match: related
+    note: >-
+      Versions for real matrices. By the second one, the powers of a real matrix whose complex
+      eigenvalues have absolute values less than r are bounded by a multiple of rᵏ.
+    checked: 2026-12-29
+
+thm:growth-of-matrix-powers:
+  - decl: Module.End.exists_norm_pow_le_of_hasEigenvalue
+    source: tauceti
+    match: related
+    note: >-
+      If all eigenvalues have an absolute value less than s, then ‖Aᵏ‖ ≤ C sᵏ for all k. The upper
+      bound in (2) is sharper, since it has r(A) itself and the exact power of k. The lower bound
+      was not found.
+    checked: 2026-12-29
+
+prop:powers-of-companion-matrices:
+  - decl: [Polynomial.companion, Polynomial.minpoly_companion,
+      Polynomial.hasEigenvalue_toLin'_companion_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The minimal polynomial of the companion matrix of a monic polynomial p is p, and its
+      eigenvalues are the zeros of p. So the index of an eigenvalue is its multiplicity as a zero of
+      p. The statements on the powers are not among the declarations.
+    checked: 2026-12-29
+
+thm:bounded-solutions-of-a-recurrence:
+  - decl: LinearRecurrence.isSolution_iff_exists_eq_sum_eval_mul_pow
+    source: tauceti
+    match: related
+    note: >-
+      Over a field of characteristic 0 the solutions are the sums of P(k)θᵏ over the zeros θ of the
+      characteristic polynomial, where the degree of the polynomial P is less than the multiplicity
+      of θ, if the characteristic polynomial splits and its constant coefficient is not 0. The
+      growth of the solutions can be read off this formula.
+    checked: 2026-12-29
+
+thm:perturbed-recurrences:
+  - decl: discrete_gronwall
+    match: related
+    note: >-
+      The inequality u(k) ≤ (u(0) + Σ b(j)) exp(Σ c(j)) for real numbers u(0), b(k), c(k) ≥ 0 with
+      u(k+1) ≤ (1 + c(k))u(k) + b(k), which is the last step of the proof of (1).
+    checked: 2026-12-29
+  - decl: TauCeti.norm_add_pow_le_mul_one_add_mul_pow
+    source: tauceti
+    match: partial
+    note: >-
+      In a seminormed ring: if ‖cʲ‖ ≤ K for all j ≤ k and ‖b‖ ≤ L, then ‖(c + b)ᵏ‖ ≤ K(1 + KL)ᵏ.
+      For c = A and a fixed matrix B with ‖B‖ ≤ η this gives (1) for the sequences with
+      xₖ₊₁ = (A + B)xₖ, since 1 + Mη ≤ exp(Mη). Other sequences in (1), among them those with errors
+      dₖ, and (2) are not covered.
+    checked: 2026-12-29
+
+thm:schur-triangular-form:
+  - decl: [Matrix.exists_unitary_isUpperTriangular_diag_iff,
+      Matrix.exists_unitary_isUpperTriangular,
+      Matrix.exists_mem_unitaryGroup_star_mul_mul_eq_diagonal,
+      LinearMap.sum_comp_eigenvalueModuli_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1): a tuple is the diagonal of an upper triangular matrix U*AU
+      with U unitary if and only if it lists the zeros of the characteristic polynomial with their
+      multiplicities. The third one says that for a normal matrix some U*AU is diagonal, so that
+      there is an orthonormal basis of eigenvectors, as in (2). The last one is ∑ φ(|λᵢ|) ≤ ∑
+      φ(sᵢ(A)) for an increasing function φ on [0, ∞) for which φ(exp(t)) is convex. For φ(t) = t²
+      this is the inequality in (2). The other implications are not among them.
+    checked: 2026-12-29
+
+thm:min-max-eigenvalues:
+  - decl: LinearMap.IsSymmetric.hasEigenvalue_iSup_of_finiteDimensional
+    match: related
+    note: >-
+      The supremum of the Rayleigh quotient of a symmetric map of a finite-dimensional space
+      different from 0 is an eigenvalue.
+    checked: 2026-12-29
+  - decl: [LinearMap.IsSymmetric.eigenvalues_eq_iSup_iInf_re_inner,
+      LinearMap.IsSymmetric.exists_unit_vector_re_inner_le_eigenvalue,
+      LinearMap.IsSymmetric.exists_submodule_forall_unit_eigenvalue_le_re_inner,
+      LinearMap.IsSymmetric.eigenvalues_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      The first formula, for symmetric maps of a finite-dimensional real or complex inner product
+      space. The next two declarations are its two halves and show that the maximum is attained. The
+      second formula is the first one for −A, since by the last declaration the eigenvalues of −A
+      are the numbers −λₙ, …, −λ₁.
+    checked: 2026-12-29
+
+thm:weyl-eigenvalue-inequalities:
+  - decl: [Matrix.IsHermitian.eigenvalues₀_add_le, Matrix.IsHermitian.le_eigenvalues₀_add,
+      Matrix.IsHermitian.abs_eigenvalues₀_sub_le_norm, LinearMap.IsSymmetric.eigenvalue_mono]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1), (2), the second statement of (3), and (4), with indices that begin
+      with 0. The first three are for Hermitian matrices over ℝ or ℂ, and the last one is for
+      symmetric maps of a finite-dimensional inner product space. The first statement of (3) is the
+      case j = n of (2) and the case j = 1 of (1).
+    checked: 2026-12-29
+
+thm:cauchy-interlacing:
+  - decl: [Matrix.IsHermitian.interlaces_eigenvalues₀_conjTranspose_mul_mul,
+      Matrix.IsHermitian.interlaces_eigenvalues₀_submatrix]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are the statements for V*AV and for principal submatrices.
+    checked: 2026-12-29
+
+cor:low-rank-eigenvalue-interlacing:
+  - decl: [Matrix.IsHermitian.eigenvalues₀_le_of_rank_sub_le, LinearMap.IsSymmetric.eigenvalue_mono]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the second inequality, where the difference of the two Hermitian
+      matrices has rank at most r and need not be positive semidefinite. The last one is the
+      first inequality.
+    checked: 2026-12-29
+
+thm:hoffman-wielandt:
+  - decl: [TauCeti.exists_perm_sum_sq_le_and_le,
+      Matrix.IsHermitian.sum_sq_eigenvalues₀_sub_le_frobenius_norm_sub_sq,
+      LinearMap.IsSymmetric.re_trace_comp_le_sum_eigenvalues_mul_eigenvalues]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), and the second one is the first inequality of (2). The second
+      inequality of (2) is not stated, but it follows from the last declaration, Re tr(TS) ≤ ∑
+      λᵢ(T)λᵢ(S), for T = A and S = −B.
+    checked: 2026-12-29
+
+thm:bauer-fike:
+  - decl: [ContinuousLinearMap.exists_norm_sub_le_cond_mul_norm_of_mem_spectrum,
+      TauCeti.exists_mem_spectrum_norm_sub_le_of_isStarNormal]
+    source: tauceti
+    match: general
+    note: >-
+      The first declaration is for an operator A on a normed space and an isomorphism V from ℓᵖ, 1 ≤
+      p ≤ ∞, onto this space that maps the basis vectors to eigenvectors of A. With the p-norm on
+      the space and V = X it is the first statement. The second one is the last statement for normal
+      elements of a C*-algebra.
+    checked: 2026-12-29
+
+thm:residual-bounds-for-eigenvalues:
+  - decl: [ContinuousLinearMap.exists_norm_sub_mul_norm_le_cond_mul_norm_apply_sub_smul,
+      LinearMap.IsSymmetric.mul_norm_starProjection_orthogonal_le_norm_apply_sub_smul,
+      ContinuousLinearMap.kato_temple]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the bound min |λᵢ − μ| ‖x‖ ≤ ‖V‖ ‖V⁻¹‖ ‖Ax − μx‖ for a basis V of
+      eigenvectors. If A is normal, V can be chosen unitary, and this is (1). The second one, with
+      the invariant subspace ker(A − λ), is (2) for symmetric maps and real μ. The third one is the
+      Kato–Temple bound, which gives (3) for symmetric maps. Items (2) and (3) for normal matrices
+      are not among them.
+    checked: 2026-12-29
+
+thm:simple-eigenvalues-are-holomorphic:
+  - decl: [Matrix.contDiffAt_eigenvalues₀, Matrix.IsHermitian.hasDerivAt_eigenvalues₀_add_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      For families of Hermitian matrices over a real normed space. A simple eigenvalue is as smooth
+      as the family, also in the sense of real analytic functions, and its derivative in the
+      direction B is u*Bu for a unit eigenvector u.
+    checked: 2026-12-29
+  - decl: TauCeti.Polynomial.exists_contDiffAt_isRoot_iff
+    source: tauceti
+    match: partial
+    note: >-
+      A simple zero of a polynomial is a function of class Cⁿ of a parameter if the coefficients
+      are, also for analytic functions over ℂ, and it is the only zero near the given one. For the
+      characteristic polynomial, whose coefficients are polynomials in the entries, (1) follows for
+      all complex matrices. The derivative in (2) is not part of it.
+    checked: 2026-12-29
+
+thm:sums-of-largest-eigenvalues:
+  - decl: [LinearMap.IsSymmetric.isGreatest_sum_re_inner_apply_self,
+      LinearMap.IsSymmetric.sum_re_inner_apply_self_le_sum_eigenvalues,
+      LinearMap.IsSymmetric.sum_re_inner_apply_self_eq_sum_eigenvalues,
+      LinearMap.IsSymmetric.prefixSum_eigenvalues_add_le,
+      LinearMap.IsSymmetric.sum_map_re_inner_apply_self_le_sum_map_eigenvalues]
+    source: tauceti
+    match: same
+    note: >-
+      For symmetric maps of a finite-dimensional real or complex inner product space. The first
+      declaration is (1), the next two are (2) for any orthonormal family or basis in place of the
+      unit vectors, and the last two are the inequalities in (3) and (4). The equality for k = n in
+      (3) is the third declaration for A, B, and A + B.
+    checked: 2026-12-29
+
+thm:eigenvalues-of-congruent-matrices:
+  - decl: Matrix.IsHermitian.signature_congr
+    source: tauceti
+    match: partial
+    note: >-
+      Sylvester's law of inertia: for invertible P the matrices A and PAP* have the same number of
+      positive minus negative eigenvalues. Since they have the same rank, this is the last sentence,
+      with P = S*. The factors θₖ were not found.
+    checked: 2026-12-29
+
+lem:positive-power-of-one-plus-a:
+  - decl: Matrix.IsIrreducible.isPrimitive_one_add
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration says that some power of 1 + A has only positive entries, for matrices over
+      an ordered commutative ring. The exponent n - 1 is not part of it.
+    checked: 2026-12-29
+
+thm:perron-frobenius-irreducible:
+  - decl: [Matrix.IsIrreducible.exists_mulVec_eq_smul, Matrix.spectralRadius_eq_of_mulVec_eq_smul,
+      Matrix.IsIrreducible.exists_vecMul_eq_smul,
+      Matrix.IsIrreducible.rootMultiplicity_charpoly_eq_one,
+      Matrix.IsIrreducible.eq_zero_of_mulVec_eq_smul_of_dotProduct_eq_zero,
+      Matrix.IsIrreducible.exists_pos_eq_smul_of_mulVec_eq_smul,
+      Matrix.IsIrreducible.eq_of_mulVec_eq_smul_of_nonneg,
+      Matrix.IsIrreducible.mulVec_eq_smul_of_smul_le_mulVec]
+    source: tauceti
+    match: same
+    note: >-
+      The first four declarations are (1). The next one says that a complex column z with Az = rz
+      and yᵀz = 0 is 0, which is (2), applied to z − (yᵀz/yᵀx)x. The last three are (3) and (4). In
+      (4) the inequality is rz ≤ Az for an arbitrary real column z, and the other one is that for
+      −z.
+    checked: 2026-12-29
+
+thm:perron-frobenius-nonnegative:
+  - decl: Matrix.spectralRadius_transpose
+    match: partial
+    note: >-
+      A matrix and its transpose have the same spectral radius. So the statement on y is the one on
+      x for the transposed matrix.
+    checked: 2026-12-29
+  - decl: Matrix.exists_mulVec_eq_smul_of_nonneg
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration is the statement on r(A) and x. Together with the link to Mathlib, applied to
+      the transposed matrix, it gives the whole theorem.
+    checked: 2026-12-29
+  - decl: Matrix.spectralRadius_real_eq_of_nonneg
+    source: tauceti
+    match: partial
+    note: >-
+      The spectral radius over ℝ, that is, the largest absolute value of a real eigenvalue, is the
+      spectral radius over ℂ.
+    checked: 2026-12-28
+
+thm:collatz-wielandt-formula:
+  - decl: [Matrix.ofReal_le_spectralRadius_of_smul_le_mulVec, Matrix.norm_le_of_mulVec_le_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1). The second one is the first statement of (2), for the absolute
+      values of all eigenvalues. The strict inequality in (2) and the formulas in (3) are not among
+      the declarations.
+    checked: 2026-12-29
+
+cor:spectral-radius-and-row-sums:
+  - decl: [Matrix.ofReal_le_spectralRadius_of_smul_le_mulVec, Matrix.norm_le_of_mulVec_le_smul,
+      Matrix.spectralRadius_map_le_linfty_opNorm]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations, with s the least and r the greatest quotient (Az)ᵢ/zᵢ, are the two
+      inequalities. The third one is the upper bound by the greatest sum of the absolute values in a
+      row, for every real matrix. The case of equality is not among them.
+    checked: 2026-12-29
+
+thm:monotonicity-of-the-spectral-radius:
+  - decl: [Matrix.spectralRadius_le_spectralRadius_of_norm_le,
+      Matrix.spectralRadius_lt_spectralRadius_of_le_of_ne]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1). The second one is r(C) < r(A) for a matrix C ≥ 0 with C ≤ A and
+      C ≠ A. Applied to |C| and combined with the first one, it is the last sentence of (2). The
+      form of C in the case of equality and (3) are not among the declarations.
+    checked: 2026-12-29
+
+thm:primitive-matrices-and-powers:
+  - decl: [Matrix.IsPrimitive.norm_lt_of_hasEigenvalue, Matrix.IsPrimitive.tendsto_inv_pow_smul_pow]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says that (a) implies (b). The second one is the limit of the powers of
+      a primitive matrix, so (a) also implies (f). The other implications and the rate of
+      convergence are not among the declarations.
+    checked: 2026-12-29
+
+cor:perron-theorem-positive-matrices:
+  - decl: [Matrix.exists_mulVec_eq_smul_of_pos, Matrix.spectralRadius_eq_of_mulVec_eq_smul,
+      Matrix.eq_of_norm_eq_of_mulVec_eq_smul, Matrix.exists_pos_eq_smul_of_mulVec_eq_smul,
+      Matrix.IsIrreducible.rootMultiplicity_charpoly_eq_one,
+      Matrix.IsIrreducible.exists_vecMul_eq_smul, Matrix.IsPrimitive.tendsto_inv_pow_smul_pow]
+    source: tauceti
+    match: same
+    note: >-
+      The first four declarations are the positive eigenvector for the spectral radius, the strict
+      inequality for the other eigenvalues, and the uniqueness of the nonnegative eigenvector. The
+      last three are the simple zero, the row eigenvector, and the limit of the powers. They are for
+      irreducible and for primitive matrices, and a matrix with positive entries is both.
+    checked: 2026-12-29
+
+thm:nonnegative-inverses:
+  - decl: [Matrix.spectralRadius_map_lt_one_iff_isUnit_one_sub_and_inv_nonneg,
+      Matrix.spectralRadius_inv_mul_lt_one_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (a) and (b) for λ = 1. The second one says for A'
+      = M − N with M⁻¹ ≥ 0 and N ≥ 0 that the spectral radius of M⁻¹N is less than 1 if and only if
+      A' is invertible with A'⁻¹ ≥ 0. With M = λ1 and N = A this is the equivalence of (a) and (b)
+      for every λ > 0. The conditions (c) and (d) are not among the declarations.
+    checked: 2026-12-29
+
+prop:nonnegative-off-the-diagonal:
+  - decl: [Matrix.exp_smul_nonneg_iff_isMetzler, Matrix.IsIrreducibleGenerator.exp_smul_apply_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (3). The second one is the last statement of (4), that all entries
+      of exp(tC) are positive for t > 0 if every index leads to every other one. The statements on
+      the eigenvalues are not among the declarations.
+    checked: 2026-12-29
+
+prop:analytic-dependence-of-the-spectral-radius:
+  - decl: TauCeti.Polynomial.contDiffAt_of_eventually_isRoot
+    source: tauceti
+    match: related
+    note: >-
+      A continuous function whose values are zeros of polynomials with real analytic coefficients is
+      real analytic at every point where the zero is simple. With the characteristic polynomials of
+      the matrices A(u) this is the first statement, once it is known that r(A(u)) is continuous.
+    checked: 2026-12-29
+
+# 36-singular-value-decomposition
+
+thm:singular-value-decomposition:
+  - decl: [Matrix.exists_unitary_conjTranspose_mul_eq_singularValueDiagonal,
+      Matrix.singularValues_eq_of_conjTranspose_mul_eq_rectDiagonal]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1), in the form U*AV = S, and (2), for m × n matrices over ℝ or ℂ and
+      with indices that begin with 0. The case of ℝ is (3).
+    checked: 2026-12-29
+
+prop:singular-vectors-and-norms:
+  - decl: [LinearMap.singularValues_adjoint,
+      LinearMap.norm_toContinuousLinearMap_eq_singularValues_zero,
+      Matrix.frobenius_norm_sq_eq_sum_sq_singularValues, Matrix.norm_det_eq_prod_singularValues,
+      LinearMap.minimalStretch_def, LinearMap.minimalStretch_mul_norm_symm]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the statement on the singular values of the adjoint in (2), the two
+      equations in (3), and in (4) the determinant and the norm of the inverse, where the minimal
+      stretch is the least singular value sₙ(A). The bases in (1) and the other singular values of
+      the inverse are not among them.
+    checked: 2026-12-29
+
+thm:uniqueness-of-singular-vectors:
+  - decl: Matrix.exists_unitary_mul_mul_unitary_iff_singularValues_eq
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for matrices of any shape over ℝ or ℂ.
+    checked: 2026-12-29
+
+prop:hermitian-dilation:
+  - decl: [LinearMap.hermitianDilation, LinearMap.isSymmetric_hermitianDilation,
+      LinearMap.hasEigenvalue_hermitianDilation_iff,
+      LinearMap.finrank_eigenspace_hermitianDilation_eq_adjoint_comp_self,
+      LinearMap.hermitianDilation_toLp_rightSingularBasis_leftSingularVector,
+      LinearMap.hermitianDilation_toLp_rightSingularBasis_neg_leftSingularVector]
+    source: tauceti
+    match: partial
+    note: >-
+      The dilation is defined as an operator on E × F for a linear map A : E → F, and it is symmetric.
+      The declarations determine its eigenvalues μ ≠ 0 with their multiplicity, which is the dimension
+      of the eigenspace of A*A for μ², and the eigenvectors made of singular vectors, with both signs.
+      The ordered list of the eigenvalues is not among them.
+    checked: 2026-12-29
+
+thm:von-neumann-trace-inequality:
+  - decl: [LinearMap.sum_antitone_mul_re_inner_le_sum_mul_singularValues,
+      LinearMap.IsSymmetric.re_trace_comp_le_sum_eigenvalues_mul_eigenvalues]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says ∑ wᵢ Re⟨uᵢ, Bvᵢ⟩ ≤ ∑ wᵢ sᵢ(B) for orthonormal families (uᵢ) and (vᵢ)
+      and decreasing weights wᵢ ≥ 0. This is the inequality for the real part of the trace, with the
+      singular value decomposition of one factor written out. The second one is the inequality
+      Re tr(TS) ≤ ∑ λᵢ(T)λᵢ(S) for symmetric operators. The case of equality is not among them.
+    checked: 2026-12-29
+
+def:unitarily-invariant-norm:
+  - decl: [TauCeti.UnitarilyInvariantSeminorm, Seminorm.IsSymmetricGauge]
+    source: tauceti
+    match: definition
+    note: >-
+      The declarations are for seminorms, on the linear maps between two inner product spaces over ℝ
+      or ℂ, and on ℝⁿ. Norms are the seminorms N for which N(A) = 0 only for A = 0.
+    checked: 2026-12-29
+
+thm:unitarily-invariant-norms:
+  - decl: [TauCeti.UnitarilyInvariantSeminorm.map_eq_gauge_singularValues,
+      TauCeti.UnitarilyInvariantSeminorm.ofIsSymmetricGauge,
+      TauCeti.UnitarilyInvariantSeminorm.ofIsSymmetricGauge_gauge,
+      TauCeti.UnitarilyInvariantSeminorm.gauge_ofIsSymmetricGauge,
+      TauCeti.UnitarilyInvariantSeminorm.map_le_of_kyFanSum_le,
+      TauCeti.UnitarilyInvariantSeminorm.map_comp_le_left,
+      TauCeti.UnitarilyInvariantSeminorm.map_comp_le_right]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four declarations are the bijection in (1), for seminorms. The fifth one is the main
+      direction of (2), and the last two are (3) for each factor. The other direction of (2) is clear,
+      since the Ky Fan norms are unitarily invariant. That N is a norm if and only if g is one is not
+      stated.
+    checked: 2026-12-29
+
+thm:lidskii-wielandt:
+  - decl: LinearMap.IsSymmetric.wielandt_minimax
+    source: tauceti
+    match: related
+    note: >-
+      Wielandt's minimax principle for the sums of the eigenvalues with given indices, from which
+      the inequality can be proved. The inequality itself was not found.
+    checked: 2026-12-29
+
+thm:perturbation-of-singular-values:
+  - decl: [LinearMap.abs_singularValues_sub_singularValues_le,
+      ContinuousLinearMap.singularValue_add_index_le,
+      ContinuousLinearMap.singularValue_eq_linearMap_singularValues,
+      Matrix.sum_sq_singularValues_toEuclideanLin_sub_le_frobenius_norm_sub_sq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1), where the second one is on approximation numbers, which
+      are the singular values by the third one. The last one is the last statement of (3), the case
+      of the Frobenius norm. For (2) and for the other norms in (3) no declaration was found.
+    checked: 2026-12-29
+
+thm:best-approximation-by-matrices-of-rank-k:
+  - decl: [Matrix.isLeast_rankApproximation_l2, Matrix.isLeast_rankApproximation_frobenius_sq,
+      Matrix.l2_opNorm_sub_truncSVD, Matrix.frobenius_norm_sub_truncSVD_sq, Matrix.rank_truncSVD_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (2), for the matrix A_k that belongs to the singular vectors chosen
+      there. Item (1) for the other unitarily invariant norms and the uniqueness in (3) are not
+      among them.
+    checked: 2026-12-29
+
+thm:orthogonal-procrustes:
+  - decl: [LinearMap.norm_trace_comp_linearIsometryEquiv_le_kyFanSum,
+      LinearMap.exists_linearIsometryEquiv_trace_comp_eq_kyFanSum,
+      Matrix.frobenius_norm_sub_le_of_posSemidef]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations say that the greatest value of |tr(CQ)| for unitary Q is the sum of
+      the singular values of C. With C = B*A this is the main step of (1). The third one is the
+      inequality in (2) for the Frobenius norm: if U is unitary and U*A is positive semidefinite, as
+      for U = Q₀, then no unitary matrix is nearer to A than U. The other norms in (2) and the value
+      N(S − 1) are not among them.
+    checked: 2026-12-29
+
+thm:wedin-singular-subspaces:
+  - decl: Matrix.mul_max_norm_sinThetaMap_singularSubspace_le
+    source: tauceti
+    match: partial
+    note: >-
+      With the roles of A and B exchanged, this is the bound of (1) by ‖A - B‖. The subspaces there
+      belong to the singular values at least a + d of one matrix and to the singular values greater
+      than a of the other one. The bound by the residuals R and R' in (1) and the inequality (2) are
+      not stated in the declaration.
+    checked: 2026-12-29
+
+thm:reduction-to-bidiagonal-form:
+  - decl: Matrix.unitaryGroupOf.exists_reflection_mulVec_eq_single
+    source: tauceti
+    match: related
+    note: >-
+      This is the step of the proof that a reflection maps a given vector to a multiple of a basis
+      vector. For the bidiagonal form itself no declaration was found.
+    checked: 2026-12-29
+
+# 37-moore-penrose-inverse
+
+thm:penrose-equations:
+  - decl: [LinearMap.IsMoorePenroseInverse, LinearMap.IsMoorePenroseInverse.unique,
+      LinearMap.isMoorePenroseInverse_moorePenroseInverse, LinearMap.isMoorePenroseInverse_iff_eq_moorePenroseInverse]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the existence and the uniqueness, for linear maps between inner product
+      spaces of finite dimension over ℝ or ℂ. The formula for X is the next link.
+    checked: 2026-12-29
+  - decl: LinearMap.moorePenroseInverse_apply
+    source: tauceti
+    match: partial
+    note: >-
+      This is the formula A⁺y = ∑ sᵢ⁻²⟨y, Avᵢ⟩vᵢ, where the terms with sᵢ = 0 are 0. With uᵢ = sᵢ⁻¹Avᵢ it
+      is A⁺ = VS⁺U*, for the basis of right singular vectors that is chosen in the definition. The
+      theorem is for every singular value decomposition.
+    checked: 2026-12-29
+
+def:moore-penrose-inverse:
+  - decl: LinearMap.moorePenroseInverse
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is the formula in terms of the singular values and the right singular vectors, for
+      linear maps between inner product spaces of finite dimension over ℝ or ℂ.
+    checked: 2026-12-29
+
+prop:geometry-of-the-moore-penrose-inverse:
+  - decl: [LinearMap.IsSymmetric.moorePenroseInverse_eq_rangeEquiv_symm_comp,
+      Matrix.toEuclideanLin_mul_covariancePseudoInverse,
+      Matrix.toEuclideanLin_covariancePseudoInverse_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the last statement of (2) for a symmetric map T: T⁺ is the orthogonal
+      projection onto the image of T, followed by the inverse of T on its image. The other two are
+      (1) for a real positive semidefinite matrix. The general case and (3) are not among them.
+    checked: 2026-12-29
+
+prop:rules-for-the-moore-penrose-inverse:
+  - decl: [LinearMap.moorePenroseInverse_moorePenroseInverse, LinearMap.moorePenroseInverse_adjoint,
+      Matrix.commute_covariancePseudoInverse, Matrix.posSemidef_covariancePseudoInverse,
+      Matrix.toEuclideanLin_covariancePseudoInverse]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the first two equations in (1). The next two say for a real
+      positive semidefinite matrix H that H⁺ commutes with H and is positive semidefinite, as in
+      (4), and by the last one the function used there is the Moore–Penrose inverse of such a
+      matrix. (For other matrices it has the value 0.) Items (2) and (3) are not among them.
+    checked: 2026-12-29
+
+prop:full-rank-factorisation:
+  - decl: [LinearMap.moorePenroseInverse_comp_of_injective, LinearMap.comp_moorePenroseInverse_of_surjective]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the last equation in (1) and the last equation in (2).
+    checked: 2026-12-29
+
+thm:linear-systems-and-the-moore-penrose-inverse:
+  - decl: [LinearMap.isLeastSquares_iff_apply_eq_starProjection,
+      LinearMap.IsLeastSquares.isLeastSquares_iff_sub_mem_ker,
+      LinearMap.existsUnique_isLeastSquares_mem_orthogonal_ker,
+      LinearMap.IsLeastSquares.norm_le_of_mem_orthogonal_ker,
+      LinearMap.IsLeastSquares.eq_of_norm_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (2) and (3) without the Moore–Penrose inverse. The norm ‖Ax − b‖ is
+      minimal if and only if Ax is the orthogonal projection of b onto the image of A, the
+      minimisers form a coset of the kernel, exactly one of them is orthogonal to the kernel, and it
+      is the only one of least norm. That it is A⁺b is not stated. Items (1) and (4) are not among
+      the declarations.
+    checked: 2026-12-29
+
+thm:tikhonov-regularisation:
+  - decl: [TauCeti.tikhonov_spec, Matrix.tendsto_inv_sq_add_smul_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (2), for a bounded operator between Hilbert spaces over ℝ or ℂ, with
+      the fact that ε + A*A is invertible. The second one is the limit in (1) for a real positive
+      semidefinite matrix C, where (C² + ε)⁻¹C tends to C⁺ for ε → 0 with ε > 0. The first equation
+      in (1) and the bound ε‖A⁺‖³ are not among them.
+    checked: 2026-12-29
+
+ex:moore-penrose-inverse:
+  - decl: Matrix.covariancePseudoInverse_vecMulVec_self
+    source: tauceti
+    match: partial
+    note: >-
+      This is the formula in (1) for the pseudoinverse of vv* with a real vector v, including v = 0.
+    checked: 2026-12-29
+
+def:hermite-normal-form:
+  - decl: [Matrix.IsHermiteNormalForm, Matrix.IsHermitePivotedBy]
+    source: tauceti
+    match: definition
+    note: >-
+      A matrix with entries in ℤ, rows Fin m and columns Fin k, is in Hermite normal form if there is a strictly
+      increasing map p from the columns to the rows such that each pivot H (p j) j is positive, the entries below it
+      vanish, and the entries to the right of it in its row lie between 0, included, and the pivot, excluded. This is
+      the definition on this page, with rows and columns numbered from 0.
+    checked: 2026-12-29
+
+lem:hermite-normal-form-pivots:
+  - decl: [Matrix.IsHermitePivotedBy.exists_mulVec_apply_pivot, Matrix.IsHermiteNormalForm.linearIndependent_cols,
+      Matrix.IsHermiteNormalForm.rank_eq, Matrix.IsHermitePivotedBy.mem_range_iff,
+      Matrix.IsHermitePivotedBy.pivot_dvd_of_mem_range_mulVecLin]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is item (1) for integral coefficient vectors. The columns are shown to be linearly
+      independent over ℤ, and the rank is that of the column lattice. The pivot rows are characterised as the rows in
+      which some vector of the lattice has its lowest nonzero entry, which is the condition of item (3), and the pivot
+      of a column divides the entry in its row of every lattice vector that vanishes below that row. Item (2), the
+      bases of the groups of vectors vanishing below a given row, is not stated in this form.
+    checked: 2026-12-29
+
+thm:hermite-normal-form:
+  - decl: [Matrix.existsUnique_isHermiteNormalForm_range_mulVecLin_eq, Matrix.exists_isHermiteDecomposition,
+      Matrix.IsHermiteDecomposition.rank_map_eq, Matrix.IsHermiteNormalForm.sigma_mk_hermiteBasis_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is item (1): for every submodule L of ℤ^m there is exactly one pair of a number k and a
+      matrix with k columns in Hermite normal form whose column lattice is L. The second gives, for every integral
+      matrix A, a matrix U in GL n ℤ and a matrix H in Hermite normal form with A U equal to H followed by zero columns.
+      The third says that the number of columns of H is the rank of A over ℚ. The fourth is the uniqueness in item (2), in
+      the form that a matrix in Hermite normal form with the column lattice of A is the Hermite basis of A. That the
+      columns of a matrix in Hermite normal form are independent, and so form a basis of its column lattice, is
+      Matrix.IsHermiteNormalForm.linearIndependent_cols, linked at the lemma on the pivots.
+    checked: 2026-12-29
+
+prop:integral-linear-systems:
+  - decl: [Submodule.mem_iff_hermite, Matrix.mem_range_iff_hermite]
+    source: tauceti
+    match: partial
+    note: >-
+      A vector lies in a sublattice L of ℤ^m, or in the column lattice of A, if and only if it is an integral combination
+      of the columns of the Hermite normal form with unique coefficients. This is the first part of item (1); the
+      recursion for the coefficients, the solutions of A x = b, the basis of the kernel, and the bounds are not stated.
+    checked: 2026-12-29
+  - decl: [Matrix.IsHermiteNormalForm.isUpperTriangular, Matrix.IsHermiteNormalForm.det_eq_prod_diag]
+    source: tauceti
+    match: partial
+    note: >-
+      A square matrix in Hermite normal form is upper triangular, and its determinant is the product of the diagonal
+      entries: the first part of item (3). The index and the minors of A are not treated there.
+    checked: 2026-12-29
+
+def:resultant:
+  - decl: [Polynomial.sylvester, Polynomial.resultant]
+    match: definition
+    note: >-
+      The Sylvester matrix of f and g for the size arguments m and n, numbered from 0: its first m columns are the shifts
+      of the coefficients of g and its last n columns those of f, as on this page. The resultant is its determinant, over
+      a commutative ring; the size arguments are by default the degrees of f and g.
+    checked: 2026-12-29
+
+prop:resultant-common-root:
+  - decl: [Polynomial.exists_mul_add_mul_eq_C_resultant, Polynomial.resultant_map_map,
+      Polynomial.resultant_eq_zero_of_lt_lt]
+    match: partial
+    note: >-
+      The first declaration is item (1): for f and g of degrees at most m and n, with m or n not 0, there are p and q of
+      degrees less than n and m with f p + g q equal to the constant resultant. The second is item (2). The third is item
+      (4) for m and n positive: if the degrees of f and g are smaller than m and n, the resultant is 0. Item (3), which
+      follows from the first two by evaluation, is not stated in this form.
+    checked: 2026-12-29
+  - decl: Polynomial.resultant_eq_zero_iff
+    match: related
+    note: >-
+      Over a field, the resultant for the actual degrees is 0 if and only if f or g is not 0 and f and g are not coprime.
+      This concerns the actual degrees, while item (3) holds for all formal degrees.
+    checked: 2026-12-29

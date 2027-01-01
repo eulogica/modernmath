@@ -144,6 +144,8 @@ $$
 where the terms with $\mu(A_i)=0$ are $0$.
 :::
 
+So the entropy of a partition is the entropy of the map $\xi\colon X\to I$ as a discrete random variable ({prf:ref}`def-shannon-entropy`).
+
 The entropy depends only on the measures of the atoms. So partitions that are equal almost everywhere as maps have the same entropy, and
 atoms of measure $0$ do not matter. The function $-\log\mu(A_i)$ on the atoms $A_i$, whose integral is the entropy, is the information
 function of $\xi$ ({prf:ref}`def-information-function`).

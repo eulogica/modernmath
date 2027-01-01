@@ -75,6 +75,10 @@ jobs:
           esac
           python3 latex/tools/tags.py check --base "$BASE"
 
+      - name: Check that every entry of the .bib files is closed, and no key is defined twice
+        # BibTeX stops at a lost brace too, but only after an hour or more, and never reads the ledger.
+        run: python3 latex/tools/bibliography.py
+
       - name: Check the links to formalisations
         run: |
           python3 formal/tools/check.py

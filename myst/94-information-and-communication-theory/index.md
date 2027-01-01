@@ -11,8 +11,9 @@ their primary codes. Each sub-area below links to its page in the
 [tree of ModernMath](https://modernmath.com/msc/94-XX/), with its subjects and the pages
 in it. Permanent tags assigned in this area begin with ZI.
 
-* [94Axx Communication, information](https://modernmath.com/msc/94Axx/): prefix-free and
-  uniquely decodable codes, and the entropy and the conditional entropy of partitions.
+* [94Axx Communication, information](https://modernmath.com/msc/94Axx/): prefix-free and uniquely
+  decodable codes, Shannon entropy, the entropy and the conditional entropy of partitions, and the
+  entropy of signed Poisson sums.
 * [94Bxx Theory of error-correcting codes and error-detecting codes](https://modernmath.com/msc/94Bxx/):
   the Hamming distance.
 * [94Cxx Circuits, networks](https://modernmath.com/msc/94Cxx/): circuit theory,

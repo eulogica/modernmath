@@ -676,6 +676,16 @@ treated there (Theorems 5.19 and 5.22, pp. 18–21 of {cite}`ConradModulesPID`).
 the book of Clark (Theorem 3.62, p. 72 of {cite}`Clark2025Commutative`), which also characterises the flat modules (Corollary 3.98, p. 86 of {cite}`Clark2025Commutative`), as does the Stacks Project (Tag 0AUW of {cite}`StacksProject`). Another proof of the existence of the
 decomposition into cyclic modules is in (Tag 0ASV of {cite}`StacksProject`).
 
+The book of Blyth, first published in 1977, has the theorem on submodules for free modules of any rank
+(Theorem 18.3, pp. 223–225 of {cite}`Blyth2018`) and, as an exercise, its converse (Exercise 7.8, p. 80 of {cite}`Blyth2018`). It also shows that flat
+and torsion-free modules are the same (Theorem 18.2, p. 223 of {cite}`Blyth2018`), that finitely generated torsion-free modules are free
+(Theorem 18.4, pp. 225–226 of {cite}`Blyth2018`), and that the torsion submodule of a finitely generated module is a direct summand
+(Theorem 18.6, p. 227 of {cite}`Blyth2018`). It has the Smith normal form of a submodule of a free module
+(Theorem 18.10, pp. 232–234 of {cite}`Blyth2018`), and the annihilator of a finitely generated torsion module appears there as the smallest of
+the ideals that are its invariant factors (Theorem 18.15 and Definition 18.6, pp. 239–240 of {cite}`Blyth2018`). Wisbauer characterises the flat
+modules in the same way over every ring without zero divisors in which the finitely generated right ideals are cyclic
+(36.7(2), p. 310 of {cite}`Wisbauer1991`).
+
 The proof that the invariant factors and the elementary divisors are unique uses the dimensions of $p^{k-1}M/p^kM$, as does the proof of
 Knapp for the elementary divisors (Corollary 8.29, pp. 407–408 of {cite}`Knapp2016a`). Conrad uses the same dimensions to show that the
 product of the invariant factors is determined (Theorem 5.7, p. 16 of {cite}`ConradModulesPID`). The book of Knapp proves the structure theorem

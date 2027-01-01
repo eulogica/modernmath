@@ -29,6 +29,22 @@ nonisomorphic separable Banach spaces whose free Banach lattices are isomorphic 
 isomorphisms $U$ for which $\|U\|\,\|U^{-1}\|$ is arbitrarily close to $1$
 ({prf:ref}`thm-nonisomorphic-generators`).
 
+The free Banach lattice $\mathrm{FBL}(\Gamma)$ over a set $\Gamma$ is the free Banach lattice over $\ell^1(\Gamma)$. Its elements are
+continuous functions on the cube $[-1,1]^\Gamma$, and its free generators are the coordinate functions $d_\gamma$
+({prf:ref}`prop-free-lattice-set`). The norm of $f$ is the least sum $\sum_\gamma c_\gamma$ for which $|f|\leq\sum_\gamma
+c_\gamma|d_\gamma|$ with $c_\gamma\geq0$ ({prf:ref}`lem-free-domination`), and every norm bounded upward directed set of positive elements
+has an upper bound whose norm is the supremum of the norms of the elements ({prf:ref}`cor-free-strong-nakano`). The page also describes the
+functions that depend on finitely many coordinates, the order units, the atoms, and the disjoint families
+({prf:ref}`prop-free-lattice-finite`, {prf:ref}`prop-free-order-unit`, {prf:ref}`prop-free-infinite-order-unit`, and
+{prf:ref}`prop-free-disjoint-families`), the maps given by the subsets of $\Gamma$ ({prf:ref}`prop-free-lattice-truncations`), homogeneous
+functions of infinitely many coordinates inside and outside $\mathrm{FBL}(\Gamma)$ ({prf:ref}`lem-weighted-homogeneous-functions` and
+{prf:ref}`ex-free-lattice-not-ideal`), and the positive functionals ({prf:ref}`cor-free-positive-functionals` and
+{prf:ref}`lem-free-finite-moments`). There is a similar formula for the norm with weights on the generators
+({prf:ref}`cor-free-weighted-domination`). The page shows that no closed vector sublattice of $\mathrm{FBL}(\Gamma)$ is lattice isomorphic
+to $\ell^\infty$ ({prf:ref}`prop-free-no-ell-infinity`) and that the fragments of a positive element form a compact set
+({prf:ref}`lem-free-fragments` and {prf:ref}`cor-free-fragments-compact`). {prf:ref}`prop-free-unit-ball` describes the closed unit ball of
+the free Banach lattice over an arbitrary Banach space.
+
 All vector spaces are real. A *contraction* is a linear map of norm at most $1$ between
 normed spaces, and $B_E$ is the closed unit ball of a normed space $E$. We use the spaces $H_n$
 of homogeneous functions and the elements $h(x_1,\dots,x_n)$ of
@@ -96,14 +112,11 @@ $$
  d^\flat(r)=\inf_{t>0}\frac{d(tr)}{t}\qquad(r\in[0,\infty)^n).
 $$
 
-1. $d^\flat$ is increasing, $0\leq d^\flat\leq d$, and $d^\flat(tr)=t\,d^\flat(r)$ for
-   $t\geq0$.
-2. Let $r\neq0$, let $m$ be the smallest nonzero coordinate of $r$, and let
-   $\varepsilon\geq0$. If $s\in[0,\infty)^n$ satisfies $s_i\leq r_i+\varepsilon$ for all $i$, and
-   $s_i=0$ whenever $r_i=0$, then $d^\flat(s)\leq(1+\varepsilon/m)\,d^\flat(r)$.
-3. Let $\alpha=(A,c,d)$ be a convexity implication, $E$ a Banach lattice, $z\in E^n$ a tuple
-   that is admissible for $\alpha$, and $p$ a seminorm on $E$ with $p(c(tz))\leq d(\nu(tz))$ for
-   all $t>0$. Then $p(c(z))\leq d^\flat(\nu(z))$.
+1. $d^\flat$ is increasing, $0\leq d^\flat\leq d$, and $d^\flat(tr)=t\,d^\flat(r)$ for $t\geq0$.
+1. Let $r\neq0$, let $m$ be the smallest nonzero coordinate of $r$, and let $\varepsilon\geq0$. If $s\in[0,\infty)^n$ satisfies $s_i\leq
+   r_i+\varepsilon$ for all $i$, and $s_i=0$ whenever $r_i=0$, then $d^\flat(s)\leq(1+\varepsilon/m)\,d^\flat(r)$.
+1. Let $\alpha=(A,c,d)$ be a convexity implication, $E$ a Banach lattice, $z\in E^n$ a tuple that is admissible for $\alpha$, and $p$ a
+   seminorm on $E$ with $p(c(tz))\leq d(\nu(tz))$ for all $t>0$. Then $p(c(z))\leq d^\flat(\nu(z))$.
 :::
 
 :::{prf:proof}
@@ -224,10 +237,9 @@ $x\in F^n$ a tuple that is admissible for $\alpha$, and $r\in[0,\infty)^n$. Supp
 every $\varepsilon>0$ there are a Banach lattice $E$, a contractive lattice homomorphism
 $T\colon E\to F$, and a tuple $z\in E^n$ with the following properties.
 
-1. $\|Tz_i-x_i\|<\varepsilon$ and $\|z_i\|\leq r_i+\varepsilon$ for all $i$, and $z_i=0$ if
-   $r_i=0$.
-2. $\|T(c(y))\|\leq d^\flat(\nu(y))$ for every tuple $y\in E^n$ that is admissible for
-   $\alpha$ and whose entries belong to a finite-dimensional vector sublattice of $E$.
+1. $\|Tz_i-x_i\|<\varepsilon$ and $\|z_i\|\leq r_i+\varepsilon$ for all $i$, and $z_i=0$ if $r_i=0$.
+1. $\|T(c(y))\|\leq d^\flat(\nu(y))$ for every tuple $y\in E^n$ that is admissible for $\alpha$ and whose entries belong to a
+   finite-dimensional vector sublattice of $E$.
 
 Then $\|c(x)\|\leq d^\flat(r)$.
 :::
@@ -264,17 +276,12 @@ by (2) and {prf:ref}`lem-scaled-bound`(2). Now let $\varepsilon\to0$.
 
 Let $\mathcal{D}$ be a convexity type and $E$ a Banach lattice.
 
-1. Suppose that $\|x\|=\sup_{T\in\mathcal{T}}\|Tx\|$ for all $x\in E$, where $\mathcal{T}$ is
-   a set of contractive lattice homomorphisms of $E$ into $\mathcal{D}$-convex Banach lattices.
-   Then $E$ is $\mathcal{D}$-convex. In particular, closed vector sublattices of
-   $\mathcal{D}$-convex Banach lattices are $\mathcal{D}$-convex, and for $\mathcal{D}$-convex
-   Banach lattices $E_\gamma$ so is the Banach lattice of all bounded families
-   $(x_\gamma)\in\prod_\gamma E_\gamma$ with the norm $\sup_\gamma\|x_\gamma\|$.
-2.  If every finite-dimensional vector sublattice of $E$ is $\mathcal{D}$-convex,
-   then $E$ is $\mathcal{D}$-convex.
-3.  If $E$ is $\mathcal{D}$-convex and $J$ is a closed ideal of $E$, then $E/J$ is
-   $\mathcal{D}$-convex.
-
+1. Suppose that $\|x\|=\sup_{T\in\mathcal{T}}\|Tx\|$ for all $x\in E$, where $\mathcal{T}$ is a set of contractive lattice homomorphisms of
+   $E$ into $\mathcal{D}$-convex Banach lattices. Then $E$ is $\mathcal{D}$-convex. In particular, closed vector sublattices of
+   $\mathcal{D}$-convex Banach lattices are $\mathcal{D}$-convex, and for $\mathcal{D}$-convex Banach lattices $E_\gamma$ so is the Banach
+   lattice of all bounded families $(x_\gamma)\in\prod_\gamma E_\gamma$ with the norm $\sup_\gamma\|x_\gamma\|$.
+1. If every finite-dimensional vector sublattice of $E$ is $\mathcal{D}$-convex, then $E$ is $\mathcal{D}$-convex.
+1. If $E$ is $\mathcal{D}$-convex and $J$ is a closed ideal of $E$, then $E/J$ is $\mathcal{D}$-convex.
 :::
 
 :::{prf:proof}
@@ -315,14 +322,11 @@ $\|c(x)\|\leq(1+\varepsilon)\|c(z)\|\leq(1+\varepsilon)\,d(\nu(x))$.
 A seminorm $p$ on a vector lattice $V$ is a *lattice seminorm* if $|x|\leq|y|$ implies
 $p(x)\leq p(y)$.
 
-1. Let $p$ be a lattice seminorm on $V$. There are a Banach lattice $V_p$ and a lattice
-   homomorphism $\eta\colon V\to V_p$ with dense range such that $\|\eta x\|=p(x)$ for all
-   $x\in V$. If $T\colon V\to F$ is a lattice homomorphism into a Banach lattice and
-   $\|Tx\|\leq p(x)$ for all $x\in V$, there is a unique contractive lattice homomorphism
-   $T'\colon V_p\to F$ with $T=T'\eta$.
-2. Let $E$ be a Banach lattice and $U\subseteq E$ a closed convex solid set that contains
-   $B_E$. Then $p(x)=\inf\{t>0:x\in tU\}$ defines a lattice seminorm on $E$ with $p(x)\leq\|x\|$
-   for all $x\in E$, and $U=\{x\in E:p(x)\leq1\}$.
+1. Let $p$ be a lattice seminorm on $V$. There are a Banach lattice $V_p$ and a lattice homomorphism $\eta\colon V\to V_p$ with dense range
+   such that $\|\eta x\|=p(x)$ for all $x\in V$. If $T\colon V\to F$ is a lattice homomorphism into a Banach lattice and $\|Tx\|\leq p(x)$
+   for all $x\in V$, there is a unique contractive lattice homomorphism $T'\colon V_p\to F$ with $T=T'\eta$.
+1. Let $E$ be a Banach lattice and $U\subseteq E$ a closed convex solid set that contains $B_E$. Then $p(x)=\inf\{t>0:x\in tU\}$ defines a
+   lattice seminorm on $E$ with $p(x)\leq\|x\|$ for all $x\in E$, and $U=\{x\in E:p(x)\leq1\}$.
 
 We call $V_p$ the *completion* of $V$ for $p$.
 :::
@@ -362,31 +366,26 @@ $\eta_E\colon E\to Q_{\mathcal{D}}(E)$. The Banach lattice $Q_{\mathcal{D}}(E)$ 
 *successor* of $E$ for $\mathcal{D}$.
 :::
 
-If $d(\nu(z))=0$, all multiples of $c(z)$ belong to $G$, so $\eta_E(c(z))=0$. The definition
-uses only tuples in $E$ and does not refer to any $\mathcal{D}$-convex Banach lattice. Closed
-solid convex hulls also describe the unit ball of the free $p$-convex lattice over a Banach
-space.
+If $d(\nu(z))=0$, all multiples of $c(z)$ belong to $G$, so $\eta_E(c(z))=0$. The definition uses only tuples in $E$ and does not refer to
+any $\mathcal{D}$-convex Banach lattice. Closed solid convex hulls also describe the unit ball of the free $p$-convex lattice over a Banach
+space. For $p=1$ see {prf:ref}`prop-free-unit-ball`.
 
 :::{prf:proposition}
 :label: prop-convexity-successor
 
 Let $\mathcal{D}$ be a convexity type and $E$ a Banach lattice.
 
-1. The map $\eta_E$ is a contractive lattice homomorphism with dense range, and
-   $\|\eta_E(c(z))\|\leq d^\flat(\nu(z))$ for every $(A,c,d)\in\mathcal{D}$ and every admissible
-   tuple $z$ in $E$.
-2. Let $T$ be a contractive lattice homomorphism of $E$ into a Banach lattice $F$ such that
-   $\|T(c(z))\|\leq d(\nu(z))$ for every $(A,c,d)\in\mathcal{D}$ and every admissible tuple $z$
-   whose entries belong to a finite-dimensional vector sublattice of $E$. Then there is a unique
-   contractive lattice homomorphism $T'\colon Q_{\mathcal{D}}(E)\to F$ with $T=T'\eta_E$. This
-   applies to every contractive lattice homomorphism $T$ into a $\mathcal{D}$-convex Banach
-   lattice.
-3. The map $\eta_E$ is isometric if and only if $E$ is $\mathcal{D}$-convex, and then it is
-   an isometric lattice isomorphism onto $Q_{\mathcal{D}}(E)$.
-4. For every contractive lattice homomorphism $R\colon E\to F$ into a Banach lattice there is
-   a unique contractive lattice homomorphism $Q_{\mathcal{D}}(R)$ of $Q_{\mathcal{D}}(E)$ into
-   $Q_{\mathcal{D}}(F)$ with $Q_{\mathcal{D}}(R)\eta_E=\eta_FR$. So $Q_{\mathcal{D}}$ is a functor,
-   and $Q_{\mathcal{D}}(\eta_E)=\eta_{Q_{\mathcal{D}}(E)}$.
+1. The map $\eta_E$ is a contractive lattice homomorphism with dense range, and $\|\eta_E(c(z))\|\leq d^\flat(\nu(z))$ for every
+   $(A,c,d)\in\mathcal{D}$ and every admissible tuple $z$ in $E$.
+1. Let $T$ be a contractive lattice homomorphism of $E$ into a Banach lattice $F$ such that $\|T(c(z))\|\leq d(\nu(z))$ for every
+   $(A,c,d)\in\mathcal{D}$ and every admissible tuple $z$ whose entries belong to a finite-dimensional vector sublattice of $E$. Then there
+   is a unique contractive lattice homomorphism $T'\colon Q_{\mathcal{D}}(E)\to F$ with $T=T'\eta_E$. This applies to every contractive
+   lattice homomorphism $T$ into a $\mathcal{D}$-convex Banach lattice.
+1. The map $\eta_E$ is isometric if and only if $E$ is $\mathcal{D}$-convex, and then it is an isometric lattice isomorphism onto
+   $Q_{\mathcal{D}}(E)$.
+1. For every contractive lattice homomorphism $R\colon E\to F$ into a Banach lattice there is a unique contractive lattice homomorphism
+   $Q_{\mathcal{D}}(R)$ of $Q_{\mathcal{D}}(E)$ into $Q_{\mathcal{D}}(F)$ with $Q_{\mathcal{D}}(R)\eta_E=\eta_FR$. So $Q_{\mathcal{D}}$ is a
+   functor, and $Q_{\mathcal{D}}(\eta_E)=\eta_{Q_{\mathcal{D}}(E)}$.
 :::
 
 :::{prf:proof}
@@ -516,10 +515,9 @@ $q_k\colon E_0\to E_k$ be the composition of the first $k$ of these maps, and
 $q_\omega\colon E_0\to E_\omega$ the canonical map.
 
 1. The Banach lattice $E_\omega$ is $\mathcal{D}$-convex, and $q_\omega$ has dense range.
-2. For every contractive lattice homomorphism $T$ of $E_0$ into a $\mathcal{D}$-convex Banach
-   lattice $F$ there is a unique contractive lattice homomorphism $T'\colon E_\omega\to F$ with
-   $T=T'q_\omega$.
-3. $\|q_\omega v\|=\inf_{k\geq0}\|q_kv\|$ for every $v\in E_0$.
+1. For every contractive lattice homomorphism $T$ of $E_0$ into a $\mathcal{D}$-convex Banach lattice $F$ there is a unique contractive
+   lattice homomorphism $T'\colon E_\omega\to F$ with $T=T'q_\omega$.
+1. $\|q_\omega v\|=\inf_{k\geq0}\|q_kv\|$ for every $v\in E_0$.
 :::
 
 :::{prf:proof}
@@ -790,10 +788,9 @@ Let $(X,C)$ be a pre-ordered Banach space, $\mathcal{D}$ a convexity type such t
 is $\mathcal{D}$-convex, and $j\colon X\to\mathrm{FBL}_{\mathcal{D}}(X,C)$ the canonical map.
 
 1. $\|jx\|\geq\sup\{|f(x)|:f\in P(X,C)\}$ for $x\in X$, with equality if $x\in C$.
-2. If $C=\{0\}$, then $j$ is isometric.
-3. If $X$ is a Banach lattice and $C=X_+$, then $\frac12\|x\|\leq\|jx\|\leq\|x\|$ for
-   $x\in X$. If moreover $X$ is $\mathcal{D}$-convex, then $j$ is isometric.
-
+1. If $C=\{0\}$, then $j$ is isometric.
+1. If $X$ is a Banach lattice and $C=X_+$, then $\frac12\|x\|\leq\|jx\|\leq\|x\|$ for $x\in X$. If moreover $X$ is $\mathcal{D}$-convex,
+   then $j$ is isometric.
 :::
 
 :::{prf:proof}
@@ -883,6 +880,704 @@ The example does not decide whether infinitely many steps can be necessary
 for the norm of an element $jx$ with $x\in X$.
 :::
 
+(sec-free-lattices-over-sets)=
+## Free Banach lattices over a set
+
+The free Banach lattice over a set $\Gamma$ is generated by elements $d_\gamma$, $\gamma\in\Gamma$, that can be mapped to arbitrary elements
+of the closed unit ball of an arbitrary Banach lattice. It is the free Banach lattice over the Banach space $\ell^1(\Gamma)$, and its
+elements are functions on a cube.
+
+:::{prf:proposition} The free Banach lattice over a set
+:label: prop-free-lattice-set
+
+Let $\Gamma$ be a set, which may be empty, and let $\Delta_\Gamma=[-1,1]^\Gamma$ with the product topology. We call a finite sequence
+$t_1,\dots,t_m$ of points of $\Delta_\Gamma$ *normalised* if $\sum_l|t_l(\gamma)|\leq1$ for every $\gamma\in\Gamma$. For
+$v\colon\Delta_\Gamma\to\mathbb{R}$ let
+
+$$
+ \|v\|=\sup\Bigl\{\sum_{l=1}^m|v(t_l)|:t_1,\dots,t_m\text{ is a normalised sequence in }\Delta_\Gamma\Bigr\}.
+$$
+
+The functions $v$ with $\|v\|<\infty$ form a Banach lattice $\Lambda_\Gamma$ for the pointwise order. Let $d_\gamma(t)=t(\gamma)$ for
+$\gamma\in\Gamma$ and $t\in\Delta_\Gamma$, and let $\mathrm{FBL}(\Gamma)$ be the closed vector sublattice of $\Lambda_\Gamma$ generated by
+the functions $d_\gamma$. In the following statements suprema over the empty set are $0$.
+
+1. There is an isometric lattice isomorphism of the free Banach lattice $\mathrm{FBL}[\ell^1(\Gamma)]=\mathrm{FBL}^{(1)}[\ell^1(\Gamma)]$
+   onto $\mathrm{FBL}(\Gamma)$ that maps $\delta_{e_\gamma}$ to $d_\gamma$ for the unit vectors $e_\gamma$ of $\ell^1(\Gamma)$.
+1. We have $\|d_\gamma\|=1$ for $\gamma\in\Gamma$. If $\Gamma\neq\emptyset$, the elements $h(d_{\gamma_1},\dots,d_{\gamma_m})$, where
+   $m\in\mathbb{N}$, $h\in H_m$, and $\gamma_1,\dots,\gamma_m\in\Gamma$ are distinct, are the functions $t\mapsto
+   h(t(\gamma_1),\dots,t(\gamma_m))$, and they form a dense vector sublattice of $\mathrm{FBL}(\Gamma)$.
+1. Every $f\in\mathrm{FBL}(\Gamma)$ is continuous on $\Delta_\Gamma$ and *positively homogeneous*, that is, $f(st)=sf(t)$ for
+   $t\in\Delta_\Gamma$ and $0\leq s\leq1$. Moreover $|f(t)|\leq\|f\|\sup_\gamma|t(\gamma)|$ for $t\in\Delta_\Gamma$.
+1. Let $(x_\gamma)_{\gamma\in\Gamma}$ be a bounded family in a Banach lattice $F$. There is a unique lattice homomorphism
+   $T\colon\mathrm{FBL}(\Gamma)\to F$ with $Td_\gamma=x_\gamma$ for all $\gamma\in\Gamma$, and $\|T\|=\sup_\gamma\|x_\gamma\|$.
+1. For every point $t\in\Delta_\Gamma$ the evaluation $f\mapsto f(t)$ at $t$ is a lattice homomorphism of $\mathrm{FBL}(\Gamma)$ into
+   $\mathbb{R}$, and its norm is $\sup_\gamma|t(\gamma)|$. Every lattice homomorphism of $\mathrm{FBL}(\Gamma)$ into $\mathbb{R}$ of norm at
+   most $1$ is the evaluation at exactly one point $t\in\Delta_\Gamma$.
+1. For a bounded function $s\colon\Gamma\to\mathbb{R}$ and $f\in\mathrm{FBL}(\Gamma)$ let $f(s)=Cf(C^{-1}s)$, where $C>0$ and
+   $C\geq|s(\gamma)|$ for all $\gamma\in\Gamma$. This number does not depend on $C$, and it is the value of $f$ at $s$ if
+   $s\in\Delta_\Gamma$. The function $f$, extended in this way, is continuous on $[-C,C]^\Gamma$ with the product topology for every $C>0$,
+   and $f(as)=af(s)$ for $a\geq0$. If $s_1,\dots,s_m$ are bounded functions on $\Gamma$ and $C>0$ is such that $\sum_l|s_l(\gamma)|\leq C$
+   for every $\gamma\in\Gamma$, then $\sum_l|f(s_l)|\leq C\|f\|$.
+
+We call $\mathrm{FBL}(\Gamma)$ the *free Banach lattice over the set* $\Gamma$ and the elements $d_\gamma$ its *free generators*. If
+$\Gamma=\emptyset$, then $\mathrm{FBL}(\Gamma)=\{0\}$.
+:::
+
+:::{prf:proof}
+(1) Let $X=\ell^1(\Gamma)$. We apply {prf:ref}`thm-free-p-convex` with $C=\{0\}$ and $p=1$, so that $P(X,C)=B_{X^*}$. For $f\in B_{X^*}$ let
+$t_f(\gamma)=f(e_\gamma)$. Then $t_f\in\Delta_\Gamma$, and $f(x)=\sum_\gamma x_\gamma t_f(\gamma)$ for $x=(x_\gamma)\in X$, because the
+linear span of the unit vectors is dense in $X$. Conversely, for $t\in\Delta_\Gamma$ the formula $f(x)=\sum_\gamma x_\gamma t(\gamma)$
+defines an element of $B_{X^*}$ with $t_f=t$. So $f\mapsto t_f$ is a bijection of $B_{X^*}$ onto $\Delta_\Gamma$. Let $f_1,\dots,f_m\in
+B_{X^*}$ and $t_l=t_{f_l}$. For $x\in X$ we have
+
+$$
+ \sum_l|f_l(x)|\leq\sum_\gamma|x_\gamma|\sum_l|t_l(\gamma)| .
+$$
+
+So $\sum_l|f_l(x)|\leq\|x\|$ for all $x\in X$ if the sequence $t_1,\dots,t_m$ is normalised, and the converse follows with $x=e_\gamma$.
+Hence the bijection identifies the Banach lattice $\Lambda$ of {prf:ref}`thm-free-p-convex` isometrically with $\Lambda_\Gamma$, and the
+function $\delta_x$ with $\sum_\gamma x_\gamma d_\gamma$. This series converges in $\Lambda_\Gamma$, since $\sum_\gamma|x_\gamma|<\infty$
+and $\|d_\gamma\|\leq1$. So the functions $\delta_x$ with $x\in X$ and the functions $d_\gamma=\delta_{e_\gamma}$ generate the same closed
+vector sublattice, and (1) follows from {prf:ref}`thm-free-p-convex`.
+
+(2) The definition gives $\|d_\gamma\|\leq1$, and $d_\gamma(t)=1$ if $t(\gamma)=1$ and $t$ vanishes at the other elements of $\Gamma$. By
+{prf:ref}`thm-homogeneous-calculus`(2), applied to the inclusion of $\mathrm{FBL}(\Gamma)$ in $\Lambda_\Gamma$ and to the evaluations
+$\Lambda_\Gamma\to\mathbb{R}$, the elements $h(d_{\gamma_1},\dots,d_{\gamma_m})$ are the functions in the statement. Let $V$ be the set of
+these functions. Two of them can be written with the same elements $\gamma_1,\dots,\gamma_m$, by {prf:ref}`thm-homogeneous-calculus`(3) with
+coordinate functions $h_i=\pi_{k_i}$, and then the same result shows that $V$ is a vector sublattice. It contains every $d_\gamma$, and its
+closure is a vector sublattice ({prf:ref}`prop-lattice-norm`(4)). So the closure is $\mathrm{FBL}(\Gamma)$.
+
+(3) If $\Gamma=\emptyset$, then $\Delta_\Gamma$ has one point $t$. The sequence that consists of $m$ copies of $t$ is normalised for every
+$m$, so $\|v\|<\infty$ only for $v=0$, and $\mathrm{FBL}(\Gamma)=\{0\}$. Let $\Gamma\neq\emptyset$. The functions in $V$ are continuous and
+positively homogeneous. A single point $t$ is a normalised sequence, so $|v(t)|\leq\|v\|$ for $v\in\Lambda_\Gamma$. Therefore every element
+of $\mathrm{FBL}(\Gamma)$ is a uniform limit of elements of $V$, and it is continuous and positively homogeneous. For $t\in\Delta_\Gamma$
+let $r=\sup_\gamma|t(\gamma)|$. If $r=0$, then $t=0$ and $f(t)=0$. If $r>0$, then $r^{-1}t\in\Delta_\Gamma$ and $|f(t)|=r|f(r^{-1}t)|\leq
+r\|f\|$.
+
+(4) Lattice homomorphisms between Banach lattices are positive, hence bounded ({prf:ref}`prop-positive-operators`). So two of them that
+agree on the elements $d_\gamma$ agree on the closed vector sublattice generated by these elements. This is the uniqueness. Let
+$c=\sup_\gamma\|x_\gamma\|$. If $c=0$, take $T=0$. If $c>0$, then $(y_\gamma)\mapsto c^{-1}\sum_\gamma y_\gamma x_\gamma$ is a contraction
+of $\ell^1(\Gamma)$ into $F$. By (1) and the definition of the free Banach lattice, there is a contractive lattice homomorphism
+$S\colon\mathrm{FBL}(\Gamma)\to F$ with $Sd_\gamma=c^{-1}x_\gamma$. Let $T=cS$. Then $\|T\|\leq c$, and
+$\|T\|\geq\|Td_\gamma\|=\|x_\gamma\|$ for every $\gamma$ by (2).
+
+(5) The evaluation at $t$ is a lattice homomorphism that maps $d_\gamma$ to $t(\gamma)$. By (4) its norm is $\sup_\gamma|t(\gamma)|$. Let
+$\chi\colon\mathrm{FBL}(\Gamma)\to\mathbb{R}$ be a lattice homomorphism with $\|\chi\|\leq1$, and let $t(\gamma)=\chi(d_\gamma)$. Then
+$t\in\Delta_\Gamma$, and $\chi$ is the evaluation at $t$ by the uniqueness in (4). The point $t$ is determined by its coordinates
+$\chi(d_\gamma)$.
+
+(6) If $C'\geq C$, then $C'f(C'^{-1}s)=C'f((C/C')\,C^{-1}s)=Cf(C^{-1}s)$ by (3). So $f(s)$ does not depend on $C$, and $f(as)=af(s)$ follows
+for $a>0$ by the use of $aC$ in place of $C$, and for $a=0$ from $f(0)=0$. The continuity on $[-C,C]^\Gamma$ follows from (3). In the last
+statement the points $C^{-1}s_l$ belong to $\Delta_\Gamma$ and form a normalised sequence. So $\sum_l|f(s_l)|=C\sum_l|f(C^{-1}s_l)|\leq
+C\|f\|$.
+:::
+
+For a function that depends only on finitely many coordinates, continuity and positive homogeneity are enough for membership in
+$\mathrm{FBL}(\Gamma)$.
+
+:::{prf:proposition} Finitely many coordinates
+:label: prop-free-lattice-finite
+
+Let $\Gamma$ be a set. A function $v$ on $\Delta_\Gamma=[-1,1]^\Gamma$ *depends only on the coordinates in* $A\subseteq\Gamma$ if
+$v(t)=v(t')$ for all $t,t'\in\Delta_\Gamma$ that agree on $A$. Let $D\subseteq\Gamma$ be a set with $n\geq1$ elements
+$\gamma_1,\dots,\gamma_n$, and let $f\colon\Delta_\Gamma\to\mathbb{R}$ be a continuous positively homogeneous function that depends only on
+the coordinates in $D$. Let $\|f\|_\infty=\max_{t\in\Delta_\Gamma}|f(t)|$. Then there is exactly one $h\in H_n$ with
+$f=h(d_{\gamma_1},\dots,d_{\gamma_n})$. In particular $f\in\mathrm{FBL}(\Gamma)$. Moreover
+
+$$
+ \|h\|=\|f\|_\infty\leq\|f\|\leq n\|f\|_\infty .
+$$
+
+So if $\Gamma$ has $n\geq1$ elements, then $\mathrm{FBL}(\Gamma)$ consists of all continuous positively homogeneous functions on
+$\Delta_\Gamma$, and it is lattice isomorphic to $H_n$. The constant $n$ is attained: $\|f\|=n\|f\|_\infty$ for
+$f=|d_{\gamma_1}|\vee\dots\vee|d_{\gamma_n}|$.
+:::
+
+:::{prf:proof}
+For $\xi\in[-1,1]^n$ let $t_\xi\in\Delta_\Gamma$ be the point with $t_\xi(\gamma_i)=\xi_i$ for $i\leq n$ and $t_\xi(\gamma)=0$ for
+$\gamma\notin D$. The function $k(\xi)=f(t_\xi)$ is continuous on $[-1,1]^n$, it satisfies $k(s\xi)=sk(\xi)$ for $0\leq s\leq1$, and
+$f(t)=k(t(\gamma_1),\dots,t(\gamma_n))$ for $t\in\Delta_\Gamma$. For $\xi\in\mathbb{R}^n$ let $|\xi|_\infty=\max_i|\xi_i|$, and let
+$h(\xi)=|\xi|_\infty k(|\xi|_\infty^{-1}\xi)$ if $\xi\neq0$ and $h(0)=0$. The function $h$ is positively homogeneous. It is continuous, at
+the point $0$ because $|h(\xi)|\leq|\xi|_\infty\max|k|$. It agrees with $k$ on $[-1,1]^n$, since $k$ is homogeneous. So $h\in H_n$ and
+$f=h(d_{\gamma_1},\dots,d_{\gamma_n})$ by {prf:ref}`prop-free-lattice-set`(2). The values of $h$ on $[-1,1]^n$ are determined by $f$, and
+they determine $h$. By homogeneity the maxima of $|h|$ on $[-1,1]^n$ and on $\{\xi:|\xi|_\infty=1\}$ agree, so $\|h\|=\|f\|_\infty$.
+
+{prf:ref}`prop-free-lattice-set`(3) gives $\|f\|_\infty\leq\|f\|$. Let $t_1,\dots,t_m$ be a normalised sequence. Then
+$|f(t_l)|\leq\|h\|\max_i|t_l(\gamma_i)|$, and so
+
+$$
+ \sum_l|f(t_l)|\leq\|f\|_\infty\sum_l\sum_{i=1}^n|t_l(\gamma_i)|\leq n\|f\|_\infty .
+$$
+
+If $\Gamma=D$, every function on $\Delta_\Gamma$ depends only on the coordinates in $D$, and the elements of $\mathrm{FBL}(\Gamma)$ are
+continuous and positively homogeneous by {prf:ref}`prop-free-lattice-set`(3). So $h\mapsto h(d_{\gamma_1},\dots,d_{\gamma_n})$ is a
+bijection of $H_n$ onto $\mathrm{FBL}(\Gamma)$, and it is a lattice homomorphism by {prf:ref}`thm-homogeneous-calculus`.
+
+For $f=|d_{\gamma_1}|\vee\dots\vee|d_{\gamma_n}|$ we have $\|f\|_\infty=1$. For $i\leq n$ let $u_i$ be the point with $u_i(\gamma_i)=1$ and
+all other coordinates $0$. The sequence $u_1,\dots,u_n$ is normalised, and $\sum_if(u_i)=n$.
+:::
+
+Every subset $A$ of $\Gamma$ gives a projection of $\mathrm{FBL}(\Gamma)$, which replaces the coordinates outside $A$ by $0$.
+
+:::{prf:proposition} Sets of generators and truncations
+:label: prop-free-lattice-truncations
+
+Let $\Gamma$ be a set. For $A\subseteq\Gamma$ and $t\in\Delta_\Gamma$ let $t_A$ be the point of $\Delta_\Gamma$ that agrees with $t$ on $A$
+and vanishes on $\Gamma\setminus A$, and for $f\in\mathrm{FBL}(\Gamma)$ let $(P_Af)(t)=f(t_A)$.
+
+1. $P_A$ is a contractive lattice homomorphism of $\mathrm{FBL}(\Gamma)$ into itself, with $P_Ad_\gamma=d_\gamma$ for $\gamma\in A$ and
+   $P_Ad_\gamma=0$ for $\gamma\in\Gamma\setminus A$. We have $P_AP_B=P_{A\cap B}$ for $A,B\subseteq\Gamma$. The range of $P_A$ is the closed
+   vector sublattice generated by the elements $d_\gamma$ with $\gamma\in A$, and it consists of the $f\in\mathrm{FBL}(\Gamma)$ that depend
+   only on the coordinates in $A$, that is, with $f(t)=f(t')$ for all $t,t'\in\Delta_\Gamma$ that agree on $A$.
+1. For $A\subseteq\Gamma$ and $f\in\mathrm{FBL}(A)$ let $(\iota_Af)(t)=f(t|_A)$ for $t\in\Delta_\Gamma$. Then $\iota_A$ is an isometric
+   lattice isomorphism of $\mathrm{FBL}(A)$ onto the range of $P_A$, and it maps free generators to free generators.
+1. For $f\in\mathrm{FBL}(\Gamma)$ and $\varepsilon>0$ there is a finite set $D\subseteq\Gamma$ with $\|f-P_Af\|\leq\varepsilon$ for all $A$
+   with $D\subseteq A\subseteq\Gamma$.
+1. For every countable set $S\subseteq\mathrm{FBL}(\Gamma)$ there is a countable set $A\subseteq\Gamma$ with $P_Af=f$ for all $f\in S$.
+1. $\mathrm{FBL}(\Gamma)$ is separable if and only if $\Gamma$ is countable.
+:::
+
+:::{prf:proof}
+(1) By {prf:ref}`prop-free-lattice-set`(4) there is a contractive lattice homomorphism $T$ of $\mathrm{FBL}(\Gamma)$ into itself with
+$Td_\gamma=d_\gamma$ for $\gamma\in A$ and $Td_\gamma=0$ for the other $\gamma$. For $t\in\Delta_\Gamma$ the maps $f\mapsto(Tf)(t)$ and
+$f\mapsto f(t_A)$ are real lattice homomorphisms that agree on the generators, so they are equal. Hence $P_A=T$. Since $(t_A)_B=t_{A\cap
+B}$, we have $(P_AP_Bf)(t)=f(t_{A\cap B})$.
+
+By $P_AP_A=P_A$ the range of $P_A$ is the set of the $f$ with $P_Af=f$, which is closed, and it is a vector sublattice
+({prf:ref}`prop-lattice-homomorphisms`) that contains $d_\gamma$ for $\gamma\in A$. So it contains the closed vector sublattice $E_A$
+generated by these elements. Conversely, the set of the $f$ with $P_Af\in E_A$ is a closed vector sublattice that contains all generators
+$d_\gamma$, so $P_A(\mathrm{FBL}(\Gamma))\subseteq E_A$. If $P_Af=f$, then $f(t)=f(t_A)$ depends only on the values of $t$ on $A$. If $f$
+depends only on the coordinates in $A$, then $f(t)=f(t_A)$ for all $t$, because $t$ and $t_A$ agree on $A$.
+
+(2) By {prf:ref}`prop-free-lattice-set`(4) there is a contractive lattice homomorphism $\mathrm{FBL}(A)\to\mathrm{FBL}(\Gamma)$ that maps
+the generator with index $\gamma\in A$ to $d_\gamma$, and as in (1) it is $\iota_A$. Let $f\in\mathrm{FBL}(A)$, let $s_1,\dots,s_m$ be a
+normalised sequence in $\Delta_A$, and let $t_l\in\Delta_\Gamma$ be the point that agrees with $s_l$ on $A$ and vanishes elsewhere. The
+sequence $t_1,\dots,t_m$ is normalised and $(\iota_Af)(t_l)=f(s_l)$. So $\|\iota_Af\|\geq\|f\|$, and $\iota_A$ is isometric. Its range is
+closed, and it is the closed vector sublattice generated by the elements $d_\gamma$ with $\gamma\in A$.
+
+(3) If $\Gamma=\emptyset$, take $D=\emptyset$. Otherwise there is an element $g=h(d_{\gamma_1},\dots,d_{\gamma_m})$ with
+$\|f-g\|\leq\varepsilon/2$ ({prf:ref}`prop-free-lattice-set`(2)). Let $D=\{\gamma_1,\dots,\gamma_m\}$ and $D\subseteq A$. Then $P_Ag=g$, and
+$\|f-P_Af\|\leq\|f-g\|+\|P_A(g-f)\|\leq\varepsilon$.
+
+(4) For $f\in S$ and $k\in\mathbb{N}$ let $D_{f,k}$ be a finite set as in (3) for $\varepsilon=1/k$, and let $A$ be the union of these sets.
+It is countable ({prf:ref}`prop-countable-sets`), and $\|f-P_Af\|\leq1/k$ for all $f\in S$ and $k\in\mathbb{N}$.
+
+(5) If $\Gamma=\emptyset$, then $\mathrm{FBL}(\Gamma)=\{0\}$. Let $\Gamma$ be countable and not empty. For every $m\in\mathbb{N}$ the space
+$H_m$ is separable, because it is isometric to $C(S_m)$ for the compact metric space $S_m$ of {prf:ref}`def-homogeneous-functions`
+({prf:ref}`prop-separability-classical`(3)). Choose a countable dense subset of each $H_m$. The functions
+$h(d_{\gamma_1},\dots,d_{\gamma_m})$ with $m\in\mathbb{N}$, distinct $\gamma_1,\dots,\gamma_m\in\Gamma$, and $h$ in the chosen subset of
+$H_m$ form a countable set. By {prf:ref}`prop-free-lattice-finite`, $\|h(d_{\gamma_1},\dots,d_{\gamma_m})\|\leq m\|h\|$ for $h\in H_m$, so
+this set is dense in the set of all functions of this form, and hence in $\mathrm{FBL}(\Gamma)$. For distinct $\gamma,\gamma'\in\Gamma$ the
+point $t$ with $t(\gamma)=1$, $t(\gamma')=-1$, and all other coordinates $0$ gives
+$\|d_\gamma-d_{\gamma'}\|\geq|d_\gamma(t)-d_{\gamma'}(t)|=2$. So $\mathrm{FBL}(\Gamma)$ is not separable if $\Gamma$ is uncountable
+({prf:ref}`thm-separable-metric-spaces`).
+:::
+
+For infinite $\Gamma$ a continuous positively homogeneous function on $\Delta_\Gamma$ need not belong to $\mathrm{FBL}(\Gamma)$, even if its
+absolute value is at most $|d_\gamma|$ for some $\gamma$.
+
+:::{prf:example}
+:label: ex-free-lattice-not-ideal
+
+On $\Delta_{\mathbb{N}}$ let $f(t)=\min\{|t(1)|,\ \sup_{n\geq2}n^{-1}|t(n)|\}$. This function is positively homogeneous. It is continuous,
+since the functions $\max_{2\leq n\leq N}n^{-1}|t(n)|$ converge uniformly on $\Delta_{\mathbb{N}}$ to the supremum, and $0\leq f\leq|d_1|$.
+*But $f$ does not belong to* $\mathrm{FBL}(\mathbb{N})$. Let $n\in\mathbb{N}$ and $D=\{1,\dots,n\}$. For $k=1,\dots,n$ let $t_k$ be the
+point with $t_k(1)=1/n$, $t_k(n+k)=1$, and all other coordinates $0$. The sequence $t_1,\dots,t_n$ is normalised, $f(t_k)=1/(n+k)$, and
+$f((t_k)_D)=0$. So
+
+$$
+ \sum_{k=1}^n|f(t_k)-f((t_k)_D)|=\sum_{k=1}^n\frac{1}{n+k}\geq\frac12 .
+$$
+
+If $f$ were in $\mathrm{FBL}(\mathbb{N})$, then $\|f-P_Df\|\geq\frac12$ would hold for all these sets $D$, against
+{prf:ref}`prop-free-lattice-truncations`(3). So $\mathrm{FBL}(\mathbb{N})$ is not an ideal of the vector lattice of all continuous
+positively homogeneous functions on $\Delta_{\mathbb{N}}$.
+
+The same holds for every infinite set $\Gamma$. We can suppose that $\mathbb{N}\subseteq\Gamma$. The function $t\mapsto f(t|_{\mathbb{N}})$
+on $\Delta_\Gamma$ depends only on the coordinates in $\mathbb{N}$. If it were in $\mathrm{FBL}(\Gamma)$, then $f$ would be in
+$\mathrm{FBL}(\mathbb{N})$ by {prf:ref}`prop-free-lattice-truncations`(1) and (2).
+:::
+
+For infinite $\Gamma$ the next lemma gives many elements of $\mathrm{FBL}(\Gamma)$ that depend on infinitely many coordinates. For example,
+one can take $I=\Gamma$ and $c_\gamma(t)=\min\{1,|t(\gamma)|/|t(\gamma_0)|\}$.
+
+:::{prf:lemma} Weighted homogeneous functions
+:label: lem-weighted-homogeneous-functions
+
+Let $\Gamma$ be a set, $\gamma_0\in\Gamma$, and $\Delta^0=\{t\in\Delta_\Gamma:t(\gamma_0)\neq0\}$. Let $I$ be a set and $(c_i)_{i\in I}$ a
+family of continuous functions $c_i\colon\Delta^0\to[0,1]$ with the following properties for every $i\in I$: $c_i(st)=c_i(t)$ for
+$t\in\Delta^0$ and $0<s\leq1$, and there is a finite set $D_i\subseteq\Gamma$ such that $c_i(t)=c_i(t')$ for all $t,t'\in\Delta^0$ that
+agree on $D_i$. For $\varphi\in C([0,1]^I)$ let
+
+$$
+ (S\varphi)(t)=|t(\gamma_0)|\,\varphi\bigl((c_i(t))_{i\in I}\bigr)\quad(t\in\Delta^0),\qquad
+ (S\varphi)(t)=0\quad(t\in\Delta_\Gamma\setminus\Delta^0).
+$$
+
+Then $S$ is a contractive lattice homomorphism of $C([0,1]^I)$ into $\mathrm{FBL}(\Gamma)$, with $S1=|d_{\gamma_0}|$ and
+$|S\varphi|\leq\|\varphi\|_\infty|d_{\gamma_0}|$ for every $\varphi$.
+:::
+
+:::{prf:proof}
+The formula gives $S1=|d_{\gamma_0}|$ and $|S\varphi|\leq\|\varphi\|_\infty|d_{\gamma_0}|$. So for every normalised sequence $t_1,\dots,t_m$
+
+$$
+ \sum_l|(S\varphi)(t_l)|\leq\|\varphi\|_\infty\sum_l|t_l(\gamma_0)|\leq\|\varphi\|_\infty .
+$$
+
+Hence $S$ maps $C([0,1]^I)$ into the Banach lattice $\Lambda_\Gamma$ of {prf:ref}`prop-free-lattice-set`, with
+$\|S\varphi\|\leq\|\varphi\|_\infty$. It is linear and preserves the lattice operations, which are pointwise in both spaces. It remains to
+prove that $S\varphi\in\mathrm{FBL}(\Gamma)$.
+
+First suppose that there are a finite set $J\subseteq I$ and a function $\psi$ on $[0,1]^J$ with $\varphi(y)=\psi(y|_J)$ for all
+$y\in[0,1]^I$. Then $S\varphi$ depends only on the coordinates in the finite set $D=\{\gamma_0\}\cup\bigcup_{i\in J}D_i$. It is positively
+homogeneous, because $c_i(st)=c_i(t)$ for $t\in\Delta^0$ and $0<s\leq1$. It is continuous on the open set $\Delta^0$ as a composition of
+continuous maps. It is continuous at a point $t$ with $t(\gamma_0)=0$, because $|(S\varphi)(t')|\leq\|\varphi\|_\infty|t'(\gamma_0)|$ for
+all $t'\in\Delta_\Gamma$. So $S\varphi\in\mathrm{FBL}(\Gamma)$ by {prf:ref}`prop-free-lattice-finite`.
+
+The space $[0,1]^I$ is compact ({prf:ref}`thm-tychonoff`) and Hausdorff. The functions $\varphi\in C([0,1]^I)$ of the kind just considered
+form a vector sublattice that contains the constant function $1$ and separates the points of $[0,1]^I$, so they are dense
+({prf:ref}`lem-lattice-stone-weierstrass`). Since $S$ is continuous and $\mathrm{FBL}(\Gamma)$ is closed in $\Lambda_\Gamma$, the range of
+$S$ is contained in $\mathrm{FBL}(\Gamma)$.
+:::
+
+(sec-free-domination)=
+## Domination by the generators
+
+The norm of $\mathrm{FBL}(\Gamma)$ is a supremum over normalised sequences. It is also a minimum over the combinations of the elements
+$|d_\gamma|$ that dominate a given element. If $c_\gamma\geq0$ for $\gamma\in\Gamma$ and $\sum_\gamma c_\gamma<\infty$, the series
+$\sum_\gamma c_\gamma|d_\gamma|$ converges in $\mathrm{FBL}(\Gamma)$, since $\|d_\gamma\|=1$.
+
+:::{prf:lemma} Domination by the generators
+:label: lem-free-domination
+
+Let $\Gamma$ be a set. A subset $\mathcal{A}$ of an ordered set is *upward directed* if for all $f,f'\in\mathcal{A}$ there is
+$g\in\mathcal{A}$ with $f\leq g$ and $f'\leq g$.
+
+1. Let $\mathcal{A}$ be a nonempty upward directed set of positive elements of $\mathrm{FBL}(\Gamma)$ with
+   $M=\sup_{f\in\mathcal{A}}\|f\|<\infty$. Then there are numbers $c_\gamma\geq0$, $\gamma\in\Gamma$, with $\sum_\gamma c_\gamma\leq M$ and
+   $f\leq\sum_\gamma c_\gamma|d_\gamma|$ for all $f\in\mathcal{A}$.
+1. For every $f\in\mathrm{FBL}(\Gamma)$
+
+   $$
+    \|f\|=\min\Bigl\{\sum_\gamma c_\gamma:c_\gamma\geq0\text{ for }\gamma\in\Gamma,\
+    \sum_\gamma c_\gamma<\infty,\ |f|\leq\sum_\gamma c_\gamma|d_\gamma|\Bigr\}.
+   $$
+:::
+
+:::{prf:proof}
+If $\Gamma=\emptyset$, then $\mathrm{FBL}(\Gamma)=\{0\}$, and the empty sum is $0$. Let $\Gamma\neq\emptyset$.
+
+(1) Let $K$ be the set of the families $c\in[0,M]^\Gamma$ with $\sum_{\gamma\in D}c_\gamma\leq M$ for every finite set $D\subseteq\Gamma$.
+It is a closed subset of the product space $[0,M]^\Gamma$, so it is compact ({prf:ref}`thm-tychonoff`). Let $\Delta'$ be the set of the
+$t\in\Delta_\Gamma$ with $t(\gamma)=0$ for all but finitely many $\gamma$. For $f\in\mathcal{A}$ and $t\in\Delta'$ let
+
+$$
+ K(f,t)=\Bigl\{c\in K:f(t)\leq\sum_\gamma c_\gamma|t(\gamma)|\Bigr\}.
+$$
+
+The sum is finite, so $K(f,t)$ is closed. *We claim that all these sets have a common element* $c$. Then, for every $f\in\mathcal{A}$, the
+inequality $f(t)\leq\sum_\gamma c_\gamma|t(\gamma)|$ holds for $t\in\Delta'$. The set $\Delta'$ is dense in $\Delta_\Gamma$, and both sides
+are continuous functions of $t\in\Delta_\Gamma$, because the series converges uniformly. So the inequality holds on $\Delta_\Gamma$, which
+proves (1).
+
+By compactness it is enough to find a common element of finitely many sets $K(f_1,t_1),\dots,K(f_m,t_m)$. Since $\mathcal{A}$ is upward
+directed, there is $f\in\mathcal{A}$ with $f_k\leq f$ for $k\leq m$, and then $K(f,t_k)\subseteq K(f_k,t_k)$. Let
+$a=(f(t_1),\dots,f(t_m))\in\mathbb{R}^m$. For $c\in K$ let $L(c)=(\sum_\gamma c_\gamma|t_k(\gamma)|)_{k\leq m}$. The map $L$ is continuous,
+and it preserves convex combinations. So $L(K)$ is compact and convex, and the set
+
+$$
+ Q=\{L(c)-y:c\in K,\ y\in[0,\infty)^m\}
+$$
+
+is closed and convex. A common element of the sets $K(f,t_k)$ exists if and only if $a\in Q$. Suppose that $a\notin Q$. By
+{prf:ref}`thm-separation`(2) there is $\beta\in\mathbb{R}^m$ with $\sup_{q\in Q}\sum_k\beta_kq_k<\sum_k\beta_ka_k$. Since $-y\in Q$ for all
+$y\in[0,\infty)^m$, we have $\beta_k\geq0$ for all $k$. Let $\mu=\max_\gamma\sum_k\beta_k|t_k(\gamma)|$, where all but finitely many of the
+numbers under the maximum are $0$, and let $\gamma$ be an element at which it is attained. The family $c\in K$ with $c_\gamma=M$ and all
+other terms $0$ gives $L(c)\in Q$, and so
+
+$$
+ M\mu=\sum_k\beta_kM|t_k(\gamma)|<\sum_k\beta_kf(t_k) .
+$$
+
+If $\mu=0$, then $t_k=0$ whenever $\beta_k>0$, and the right-hand side is $0$, since $f(0)=0$. This is a contradiction. If $\mu>0$, let
+$s_k=\mu^{-1}\beta_kt_k$. Then $\sum_k|s_k(\gamma)|\leq1$ for all $\gamma\in\Gamma$, so the points $s_k$ belong to $\Delta_\Gamma$ and form
+a normalised sequence. By {prf:ref}`prop-free-lattice-set`(6), $f(s_k)=\mu^{-1}\beta_kf(t_k)$. Hence $\sum_kf(s_k)>M\geq\|f\|$, a
+contradiction.
+
+(2) If $|f|\leq\sum_\gamma c_\gamma|d_\gamma|$, then $\|f\|\leq\sum_\gamma c_\gamma\|d_\gamma\|=\sum_\gamma c_\gamma$. By (1) for
+$\mathcal{A}=\{|f|\}$ there is a family with $|f|\leq\sum_\gamma c_\gamma|d_\gamma|$ and $\sum_\gamma c_\gamma\leq\|f\|$.
+:::
+
+The first part of the lemma gives a completeness property of the norm.
+
+:::{prf:definition} The strong Nakano property
+:label: def-strong-nakano
+
+A Banach lattice $E$ has the *strong Nakano property* if every nonempty upward directed set $\mathcal{A}\subseteq E_+$ with
+$\sup_{x\in\mathcal{A}}\|x\|<\infty$ has an upper bound $b\in E$ with $\|b\|=\sup_{x\in\mathcal{A}}\|x\|$. Here $\mathcal{A}$ is *upward
+directed* if for all $x,y\in\mathcal{A}$ there is $z\in\mathcal{A}$ with $x\leq z$ and $y\leq z$.
+:::
+
+The upper bound $b$ need not be a least one. If $\mathcal{A}$ has a supremum $x_0$ in $E$, then $0\leq x_0\leq b$, and so
+$\|x_0\|=\sup_{x\in\mathcal{A}}\|x\|$ in a Banach lattice with the strong Nakano property.
+
+:::{prf:corollary} The strong Nakano property over a set
+:label: cor-free-strong-nakano
+
+For every set $\Gamma$ the Banach lattice $\mathrm{FBL}(\Gamma)$ has the strong Nakano property.
+:::
+
+:::{prf:proof}
+Let $\mathcal{A}$ be as in {prf:ref}`def-strong-nakano`, $M=\sup_{x\in\mathcal{A}}\|x\|$, and let $(c_\gamma)$ be as in
+{prf:ref}`lem-free-domination`(1). Then $b=\sum_\gamma c_\gamma|d_\gamma|$ is an upper bound of $\mathcal{A}$ in $\mathrm{FBL}(\Gamma)$ with
+$\|b\|\leq\sum_\gamma c_\gamma\leq M$. Since $0\leq x\leq b$ for $x\in\mathcal{A}$, we have $\|b\|\geq M$.
+:::
+
+:::{prf:corollary} Positive functionals
+:label: cor-free-positive-functionals
+
+Let $\Gamma$ be a set and $\varphi$ a positive linear functional on $\mathrm{FBL}(\Gamma)$. Then
+
+$$
+ \|\varphi\|=\sup_{\gamma\in\Gamma}\varphi(|d_\gamma|),
+$$
+
+where the supremum is $0$ if $\Gamma=\emptyset$.
+:::
+
+:::{prf:proof}
+The functional is bounded ({prf:ref}`prop-positive-operators`). Let $s$ be the supremum. Since $\|d_\gamma\|=1$, we have $s\leq\|\varphi\|$.
+Let $f\in\mathrm{FBL}(\Gamma)$, and let $(c_\gamma)$ be a family as in {prf:ref}`lem-free-domination`(2) with $\sum_\gamma c_\gamma=\|f\|$.
+Then $|\varphi(f)|\leq\varphi(|f|)\leq\sum_\gamma c_\gamma\varphi(|d_\gamma|)\leq s\|f\|$.
+:::
+
+:::{prf:corollary} Weights on the generators
+:label: cor-free-weighted-domination
+
+Let $\Gamma$ be a set, $0<\alpha\leq\beta<\infty$, and $h_\gamma\in[\alpha,\beta]$ for $\gamma\in\Gamma$. There is exactly one lattice
+homomorphism $D_h$ of $\mathrm{FBL}(\Gamma)$ into itself with $D_hd_\gamma=h_\gamma d_\gamma$ for all $\gamma\in\Gamma$. It is a lattice
+isomorphism of $\mathrm{FBL}(\Gamma)$ onto itself, and $(D_hf)(t)=f((h_\gamma t(\gamma))_{\gamma\in\Gamma})$ for $f\in\mathrm{FBL}(\Gamma)$
+and $t\in\Delta_\Gamma$, where $f$ is extended to the bounded functions on $\Gamma$ as in {prf:ref}`prop-free-lattice-set`(6). For every
+$f\in\mathrm{FBL}(\Gamma)$
+
+$$
+ \|D_hf\|=\min\Bigl\{\sum_\gamma c_\gamma h_\gamma:c_\gamma\geq0\text{ for }\gamma\in\Gamma,\
+ \sum_\gamma c_\gamma<\infty,\ |f|\leq\sum_\gamma c_\gamma|d_\gamma|\Bigr\}.
+$$
+:::
+
+:::{prf:proof}
+{prf:ref}`prop-free-lattice-set`(4) gives the map $D_h$, its uniqueness, and a lattice homomorphism $D'$ with
+$D'd_\gamma=h_\gamma^{-1}d_\gamma$. The maps $D_hD'$ and $D'D_h$ fix the generators, so they are the identity map. Let $t\in\Delta_\Gamma$
+and $s=(h_\gamma t(\gamma))_\gamma$, and let $C\geq\beta$. The maps $f\mapsto(D_hf)(t)$ and $f\mapsto f(s)=Cf(C^{-1}s)$ are real lattice
+homomorphisms with the same value $h_\gamma t(\gamma)$ at $d_\gamma$ for every $\gamma$, so they are equal by the uniqueness in
+{prf:ref}`prop-free-lattice-set`(4).
+
+Let $c_\gamma\geq0$ with $\sum_\gamma c_\gamma<\infty$. Since $D_h$ is a bounded lattice isomorphism, the inequality $|f|\leq\sum_\gamma
+c_\gamma|d_\gamma|$ is equivalent to $|D_hf|\leq\sum_\gamma c_\gamma h_\gamma|d_\gamma|$. The map $(c_\gamma)\mapsto(c_\gamma h_\gamma)$ is
+a bijection of the set of the summable families of nonnegative numbers onto itself. So the formula follows from
+{prf:ref}`lem-free-domination`(2) for $D_hf$.
+:::
+
+A positive functional on $\mathrm{FBL}(\Gamma)$ need not be a finite sum of evaluations. If $\Gamma$ has two elements and
+$\mathrm{FBL}(\Gamma)$ is identified with $H_2$, the integral of $h\in H_2$ over the unit circle is an example. But on finitely many
+elements that depend on finitely many coordinates every positive functional agrees with a finite sum of evaluations at bounded functions on
+$\Gamma$. After multiplication by a positive number this is the next lemma.
+
+:::{prf:lemma} Finite moments
+:label: lem-free-finite-moments
+
+Let $\Gamma$ be a set, $D\subseteq\Gamma$ a finite nonempty set, and $\varphi$ a positive linear functional on $\mathrm{FBL}(\Gamma)$ with
+$\varphi(|d_\gamma|)\leq1$ for $\gamma\in D$. Let $k\geq1$ and $g_1,\dots,g_k\in\mathrm{FBL}(\Gamma)$, and let $P_D$ be the map of
+{prf:ref}`prop-free-lattice-truncations`. There are $r\geq1$ and points $u_1,\dots,u_r\in\Delta_\Gamma$ that vanish on $\Gamma\setminus D$
+such that
+
+$$
+ \sum_{l=1}^r|u_l(\gamma)|=\varphi(|d_\gamma|)\quad(\gamma\in D),\qquad
+ \sum_{l=1}^rg_j(u_l)=\varphi(P_Dg_j)\quad(1\leq j\leq k).
+$$
+
+In particular the sequence $u_1,\dots,u_r$ is normalised. If $f\in\mathrm{FBL}(\Gamma)$ and $g_j=|f|$ for some $j$, then
+$\sum_l|f(u_l)|=\varphi(|P_Df|)$.
+:::
+
+:::{prf:proof}
+Let $S$ be the set of the $y\in\Delta_\Gamma$ that vanish on $\Gamma\setminus D$ and satisfy $\max_{\gamma\in D}|y(\gamma)|=1$. It is
+homeomorphic to the boundary of the cube $[-1,1]^D$, so it is compact. Let $V=\mathbb{R}^D\times\mathbb{R}^k\times\mathbb{R}$, and define a
+continuous map $F\colon S\to V$ by
+
+$$
+ F(y)=\bigl((|y(\gamma)|)_{\gamma\in D},\ (g_1(y),\dots,g_k(y)),\ 1\bigr).
+$$
+
+Let $Q$ be the convex hull of $F(S)$. By {prf:ref}`thm-caratheodory` there is a number $m$ such that every point of $Q$ is a convex
+combination of $m$ points of $F(S)$. So $Q$ is a continuous image of the product of $S^m$ and a simplex, and it is compact. Let
+$Z=\{aq:a\geq0,\ q\in Q\}$. This is a convex cone, since $Q$ is convex. It is closed: if $a_nq_n\to z$ with $a_n\geq0$ and $q_n\in Q$, the
+last coordinates show that $a_n$ converges to a number $a\geq0$, a subsequence of $(q_n)$ converges to a point $q\in Q$, and $z=aq\in Z$.
+
+Let $e=\bigvee_{\gamma\in D}|d_\gamma|$, and let
+
+$$
+ z=\bigl((\varphi(|d_\gamma|))_{\gamma\in D},\ (\varphi(P_Dg_1),\dots,\varphi(P_Dg_k)),\ \varphi(e)\bigr)\in V.
+$$
+
+*We claim that $z\in Z$.* Otherwise {prf:ref}`thm-separation`(2) gives a linear functional $\ell$ on $V$ with $\sup_Z\ell<\ell(z)$. Since
+$Z$ is a cone, $\ell\leq0$ on $Z$, and since $0\in Z$, $\ell(z)>0$. Let $\ell(\xi,\eta,\zeta)=\sum_{\gamma\in
+D}\alpha_\gamma\xi_\gamma+\sum_j\beta_j\eta_j+\kappa\zeta$, and
+
+$$
+ w=\sum_{\gamma\in D}\alpha_\gamma|d_\gamma|+\sum_{j=1}^k\beta_jP_Dg_j+\kappa e\in\mathrm{FBL}(\Gamma).
+$$
+
+For $y\in S$ we have $e(y)=1$ and $(P_Dg_j)(y)=g_j(y)$, so $w(y)=\ell(F(y))\leq0$. The function $w$ is positively homogeneous and depends
+only on the coordinates in $D$. If $t\in\Delta_\Gamma$, then $t_D=ry$ with $0\leq r\leq1$ and $y\in S$, so $w(t)=w(t_D)=rw(y)\leq0$. Hence
+$w\leq0$, and $\varphi(w)\leq0$. But $\varphi(w)=\ell(z)>0$, a contradiction.
+
+So $z=aq$ with $a\geq0$ and $q\in Q$. By {prf:ref}`thm-convex-hull-combinations` there are $r\geq1$, points $y_1,\dots,y_r\in S$, and
+numbers $a_l\geq0$ with $z=\sum_la_lF(y_l)$. For every $l$ there is $\gamma\in D$ with $|y_l(\gamma)|=1$, and so
+$a_l\leq\sum_ia_i|y_i(\gamma)|=\varphi(|d_\gamma|)\leq1$. Hence $u_l=a_ly_l$ belongs to $\Delta_\Gamma$, and $g_j(u_l)=a_lg_j(y_l)$. The
+coordinates of $z$ are the two families of equations. The last statement holds because $P_D|f|=|P_Df|$.
+:::
+
+(sec-free-order-structure)=
+## Order structure of free Banach lattices
+
+:::{prf:proposition} Order units
+:label: prop-free-order-unit
+
+Let $E$ be a real Banach space. The free Banach lattice $\mathrm{FBL}[E]=\mathrm{FBL}^{(1)}[E]$ has an order unit if and only if $E$ has
+finite dimension.
+:::
+
+:::{prf:proof}
+We use the description of $\mathrm{FBL}[E]$ as a space of functions on $B_{E^*}$ in {prf:ref}`thm-free-p-convex`. The functions $h(jx)$ with
+$x\in E^m$ and $h\in H_m$ satisfy $v(sf)=sv(f)$ for $f\in B_{E^*}$ and $0\leq s\leq1$. They are dense, and $|v(f)|\leq\|v\|$ for
+$v\in\mathrm{FBL}[E]$ and $f\in B_{E^*}$, so the same formula holds for all $v\in\mathrm{FBL}[E]$. It follows that $|v(f)|\leq\|v\|\,\|f\|$.
+
+Let $x_1,\dots,x_n$ be a basis of $E$, and let $u=\sum_i|\delta_{x_i}|$. If $n=0$, then $E=\{0\}$ and $\mathrm{FBL}[E]=\{0\}$, and $0$ is an
+order unit. If $n\geq1$, the continuous function $f\mapsto\sum_i|f(x_i)|$ has a minimum $c>0$ on the unit sphere of the finite-dimensional
+space $E^*$, which is compact ({prf:ref}`thm-riesz-compact-ball`). So $u(f)\geq c\|f\|$, and $|v|\leq c^{-1}\|v\|u$ for every
+$v\in\mathrm{FBL}[E]$.
+
+Conversely let $u$ be an order unit of $\mathrm{FBL}[E]$, and suppose that $E$ has infinite dimension. By
+{prf:ref}`prop-principal-ideals`(2) there is $C>0$ with $|v|\leq C\|v\|u$ for all $v\in\mathrm{FBL}[E]$. For $v=\delta_x$ with $x\in B_E$
+this gives $|f(x)|\leq Cu(f)$ for $f\in B_{E^*}$. Hence
+
+$$
+ \|f\|\leq Cu(f)\qquad(f\in B_{E^*}).
+$$
+
+There is an element $v=h(jx)$ with $m\in\mathbb{N}$, $h\in H_m$, and $x=(x_1,\dots,x_m)\in E^m$ such that $\|u-v\|\leq\frac{1}{2C}$. The
+linear span of $x_1,\dots,x_m$ is a closed subspace of $E$ ({prf:ref}`thm-finite-dimensional-norms`), and it is not equal to $E$. So there
+is $f\in E^*$ with $\|f\|=1$ and $f(x_i)=0$ for $i\leq m$ ({prf:ref}`cor-distance-functional`). Then $v(f)=h(0)=0$, and $1\leq Cu(f)\leq
+C\|u-v\|\leq\frac12$, a contradiction.
+:::
+
+:::{prf:proposition} Order units and atoms over a set
+:label: prop-free-infinite-order-unit
+
+Let $\Gamma$ be a set.
+
+1. $\mathrm{FBL}(\Gamma)$ has an order unit if and only if $\Gamma$ is finite.
+1. $\mathrm{FBL}(\Gamma)$ is atomless if and only if $\Gamma$ does not have exactly one element. If $\Gamma=\{\gamma\}$, then
+   $f\mapsto(f(1),f(-1))$ is an isometric lattice isomorphism of $\mathrm{FBL}(\Gamma)$ onto $\mathbb{R}^2$ with the maximum norm, where
+   $\Delta_\Gamma$ is identified with $[-1,1]$. The atoms of $\mathrm{FBL}(\Gamma)$ are in this case the positive multiples of $d_\gamma^+$
+   and of $d_\gamma^-$.
+:::
+
+:::{prf:proof}
+(1) By {prf:ref}`prop-free-lattice-set`(1), $\mathrm{FBL}(\Gamma)$ is lattice isomorphic to $\mathrm{FBL}[\ell^1(\Gamma)]$. The space
+$\ell^1(\Gamma)$ has finite dimension if and only if $\Gamma$ is finite. So (1) follows from {prf:ref}`prop-free-order-unit`.
+
+(2) If $\Gamma=\emptyset$, then $\mathrm{FBL}(\Gamma)=\{0\}$ has no atoms. Let $\Gamma=\{\gamma\}$. An element $f$ of $\mathrm{FBL}(\Gamma)$
+satisfies $f(t)=t^+f(1)+t^-f(-1)$ for $t\in[-1,1]$, so $\|f\|_\infty=\max\{|f(1)|,|f(-1)|\}$, and $\|f\|=\|f\|_\infty$ by
+{prf:ref}`prop-free-lattice-finite` with $n=1$. The map $f\mapsto(f(1),f(-1))$ is a lattice homomorphism, and it maps
+$ad_\gamma^++bd_\gamma^-$ to $(a,b)$. The atoms of $\mathbb{R}^2$ are the positive multiples of the unit vectors.
+
+Now suppose that $\Gamma$ has at least two elements, and let $f\in\mathrm{FBL}(\Gamma)$ with $f\geq0$ and $f\neq0$. There is
+$t\in\Delta_\Gamma$ with $f(t)>0$. Then $t\neq0$, so there is $\gamma\in\Gamma$ with $t(\gamma)\neq0$. Choose $\gamma'\in\Gamma$ with
+$\gamma'\neq\gamma$, and let
+
+$$
+ g=|t(\gamma)d_{\gamma'}-t(\gamma')d_\gamma|\in\mathrm{FBL}(\Gamma).
+$$
+
+Then $0\leq f\wedge g\leq f$ and $(f\wedge g)(t)=0$. For a small number $s\neq0$ of a suitable sign let $t'\in\Delta_\Gamma$ be the point
+with $t'(\gamma')=t(\gamma')+s$ that agrees with $t$ at the other elements of $\Gamma$. Then $g(t')=|t(\gamma)s|>0$, and $f(t')>0$ if $|s|$
+is small enough, since $f$ is continuous. So $f\wedge g\neq0$. Since $f(t)\neq0$ and $(f\wedge g)(t)=0$, the element $f\wedge g$ is not a
+multiple of $f$, and $f$ is not an atom.
+:::
+
+:::{prf:proposition} Disjoint families
+:label: prop-free-disjoint-families
+
+Let $\Gamma$ be a set and $(f_i)_{i\in I}$ a family of nonzero elements of $\mathrm{FBL}(\Gamma)$ with $|f_i|\wedge|f_k|=0$ for $i\neq k$.
+Then $I$ is countable.
+:::
+
+:::{prf:proof}
+The sets $U_i=\{t\in\Delta_\Gamma:f_i(t)\neq0\}$ are open, since the functions $f_i$ are continuous. They are nonempty and pairwise
+disjoint. By {prf:ref}`prop-product-chain-condition` the cube $\Delta_\Gamma$ satisfies the countable chain condition, so $I$ is countable.
+:::
+
+:::{prf:proposition} No copy of $\ell^\infty$
+:label: prop-free-no-ell-infinity
+
+Let $\Gamma$ be a set. There is no lattice homomorphism $U\colon\ell^\infty\to\mathrm{FBL}(\Gamma)$ for which there is a number $c>0$ with
+$\|Ux\|\geq c\|x\|$ for all $x\in\ell^\infty$. Equivalently, no closed vector sublattice of $\mathrm{FBL}(\Gamma)$ is lattice isomorphic to
+$\ell^\infty$.
+:::
+
+:::{prf:proof}
+The two statements are equivalent. If there are $U$ and $c$ as in the first one, then $U$ is bounded ({prf:ref}`prop-positive-operators`),
+and its range is a closed vector sublattice that is lattice isomorphic to $\ell^\infty$ ({prf:ref}`prop-lattice-homomorphisms`). Conversely,
+a lattice isomorphism of $\ell^\infty$ onto a closed vector sublattice has a lattice isomorphism as its inverse, and both are bounded.
+
+Suppose that $U$ and $c$ are as in the statement. Let $e_n$, $n\in\mathbb{N}$, be the unit vectors in $\ell^\infty$. By
+{prf:ref}`prop-free-lattice-truncations`(4) there is a countable set $A\subseteq\Gamma$ with $P_AUe_n=Ue_n$ for all $n$. Let
+$x\in\ell^\infty$ and $n\in\mathbb{N}$. Then $|x|\geq|x_n|e_n$, and $P_AU$ is a lattice homomorphism, so
+
+$$
+ |P_AUx|=P_AU|x|\geq|x_n|P_AUe_n=|x_n|Ue_n\geq0 .
+$$
+
+It follows that $\|P_AUx\|\geq|x_n|\,\|Ue_n\|\geq c|x_n|$ for every $n$. Hence $\|P_AUx\|\geq c\|x\|$ for all $x\in\ell^\infty$. So $P_AU$
+is a homeomorphism of $\ell^\infty$ onto a subspace of the range of $P_A$. This range is isometric to $\mathrm{FBL}(A)$, and it is separable
+({prf:ref}`prop-free-lattice-truncations`(2) and (5)). So $\ell^\infty$ is separable ({prf:ref}`thm-separable-metric-spaces`), against
+{prf:ref}`prop-separability-classical`(1).
+:::
+
+The word *closed* cannot be omitted. If $\gamma$ and $\gamma'$ are distinct elements of $\Gamma$, then $H_2\cong C(S_2)$ and
+{prf:ref}`prop-free-lattice-finite` with $D=\{\gamma,\gamma'\}$ give pairwise disjoint nonzero positive elements $f_n$ of
+$\mathrm{FBL}(\Gamma)$ with $\|f_n\|\leq1$ for $n\in\mathbb{N}$. The map $x\mapsto\sum_n2^{-n}x_nf_n$ of $\ell^\infty$ into
+$\mathrm{FBL}(\Gamma)$ is an injective lattice homomorphism, and its range is a vector sublattice that is not closed.
+
+(sec-free-fragments)=
+## Fragments and the unit ball
+
+Let $E$ be a vector lattice and $x\in E_+$. An element $y\in E$ is a *fragment* of $x$, or a *component* of $x$, if $0\leq y\leq x$ and
+$y\wedge(x-y)=0$. In a vector lattice of functions this means that $y(t)\in\{0,x(t)\}$ at every point $t$. The next lemma shows that every
+continuous positively homogeneous function of this kind belongs to the free lattice, in contrast to {prf:ref}`ex-free-lattice-not-ideal`.
+
+:::{prf:lemma} Fragments in free Banach lattices
+:label: lem-free-fragments
+
+Let $\Gamma$ be a set, $f\in\mathrm{FBL}(\Gamma)$ with $f\geq0$, and $g\colon\Delta_\Gamma\to\mathbb{R}$ a continuous positively homogeneous
+function with $g(t)\in\{0,f(t)\}$ for every $t\in\Delta_\Gamma$. Then $g\in\mathrm{FBL}(\Gamma)$, and
+
+$$
+ \|g-P_Dg\|\leq2\|f-P_Df\|
+$$
+
+for every finite set $D\subseteq\Gamma$, where $P_D$ is the map of {prf:ref}`prop-free-lattice-truncations`.
+:::
+
+:::{prf:proof}
+Let $(P_Dg)(t)=g(t_D)$ for $t\in\Delta_\Gamma$, before we know that $g\in\mathrm{FBL}(\Gamma)$. Let $r=f-P_Df$, that is, $r(t)=f(t)-f(t_D)$.
+*We claim that for every $t\in\Delta_\Gamma$ there is $v\in\Delta_\Gamma$ with $|v(\gamma)|\leq|t(\gamma)|$ for all $\gamma\in\Gamma$ and*
+
+$$
+ |g(t)-g(t_D)|\leq|r(t)|+|r(v)|.
+$$
+
+Let $w_s=(1-s)t_D+st$ for $0\leq s\leq1$. Then $|w_s(\gamma)|\leq|t(\gamma)|$ for all $\gamma$, and $(w_s)_D=t_D$. Suppose first that
+$f(w_s)>0$ for all $s$. The function $s\mapsto g(w_s)/f(w_s)$ is continuous on $[0,1]$ with values in $\{0,1\}$, so it is a constant
+$a\in\{0,1\}$. Hence $g(t)-g(t_D)=a(f(t)-f(t_D))=ar(t)$, and the claim holds with $v=0$. Otherwise $f(w_s)=0$ for some $s$. Let $v=w_s$.
+Then $r(v)=f(v)-f(v_D)=-f(t_D)$, so $f(t_D)=|r(v)|$ and $f(t)=r(t)+f(t_D)\leq|r(t)|+|r(v)|$. Since $0\leq g(t)\leq f(t)$ and $0\leq
+g(t_D)\leq f(t_D)$,
+
+$$
+ |g(t)-g(t_D)|\leq\max\{f(t),f(t_D)\}\leq|r(t)|+|r(v)|.
+$$
+
+Let $t_1,\dots,t_m$ be a normalised sequence in $\Delta_\Gamma$, and let $v_1,\dots,v_m$ be points for $t_1,\dots,t_m$ as in the claim. The
+sequence $v_1,\dots,v_m$ is normalised too. So $\sum_l|g(t_l)-g((t_l)_D)|\leq2\|r\|$, and this is the inequality of the lemma for the norm
+of functions on $\Delta_\Gamma$ in {prf:ref}`prop-free-lattice-set`.
+
+The function $P_Dg$ is continuous and positively homogeneous, and it depends only on the coordinates in the finite set $D$. So it belongs to
+$\mathrm{FBL}(\Gamma)$, by {prf:ref}`prop-free-lattice-finite` if $D\neq\emptyset$, and because $P_\emptyset g=g(0)=0$. By
+{prf:ref}`prop-free-lattice-truncations`(3) the number $\|f-P_Df\|$ is as small as we want for suitable finite sets $D$. Hence $g$ is a
+limit of elements of $\mathrm{FBL}(\Gamma)$ in the Banach lattice $\Lambda_\Gamma$, and $g\in\mathrm{FBL}(\Gamma)$.
+:::
+
+:::{prf:corollary} Compact sets of fragments
+:label: cor-free-fragments-compact
+
+Let $E$ be a Banach lattice that is lattice isomorphic to a closed vector sublattice of $\mathrm{FBL}(\Gamma)$ for some set $\Gamma$. For
+every $x\in E_+$ the set of the fragments of $x$, that is, of the $y\in E$ with $0\leq y\leq x$ and $y\wedge(x-y)=0$, is compact for the
+norm topology of $E$.
+:::
+
+:::{prf:proof}
+A lattice isomorphism between Banach lattices maps fragments to fragments, and it is a homeomorphism, since it and its inverse are bounded
+({prf:ref}`prop-lattice-homomorphisms` and {prf:ref}`prop-positive-operators`). So we can suppose that $E$ is a closed vector sublattice of
+$\mathrm{FBL}(\Gamma)$. Let $f=x$, and let $\mathcal{F}$ be the set of the fragments of $f$ in $E$. Since the lattice operations are
+continuous and the positive cone is closed ({prf:ref}`prop-lattice-norm`), $\mathcal{F}$ is closed in $E$, and so it is complete. By
+{prf:ref}`thm-compact-metric-spaces` it is enough to prove that $\mathcal{F}$ is totally bounded. If $\Gamma=\emptyset$, then $E=\{0\}$. Let
+$\Gamma\neq\emptyset$ and $\varepsilon>0$. By {prf:ref}`prop-free-lattice-truncations`(3) there is a finite set $D\subseteq\Gamma$ with
+$n\geq1$ elements and $\|f-P_Df\|\leq\varepsilon$. Let $\alpha=\varepsilon/n$, let $\Delta^D$ be the set of the points $y\in\Delta_\Gamma$
+that vanish on $\Gamma\setminus D$, and let $K=\{y\in\Delta^D:f(y)\geq\alpha\}$.
+
+We can identify $\Delta^D$ with the cube $[-1,1]^D$. The set $K$ is compact, and $f$ is continuous. So $K$ is covered by finitely many
+convex sets $U_1,\dots,U_q$ that are open in $\Delta^D$ and on which $f>0$. Let $g\in\mathcal{F}$. Then $g(t)\in\{0,f(t)\}$ for every
+$t\in\Delta_\Gamma$. The function $g/f$ is continuous on the convex set $U_i$ with values in $\{0,1\}$, so it is a constant $a_i(g)$ there.
+There are at most $2^q$ sequences $(a_1(g),\dots,a_q(g))$. Let $g,g'\in\mathcal{F}$ have the same sequence. Then $g=g'$ on $K$. For
+$y\in\Delta^D\setminus K$ we have $|g(y)-g'(y)|\leq f(y)<\alpha$. Hence $|(P_Dg-P_Dg')(t)|=|g(t_D)-g'(t_D)|\leq\alpha$ for
+$t\in\Delta_\Gamma$, and {prf:ref}`prop-free-lattice-finite` gives $\|P_Dg-P_Dg'\|\leq n\alpha=\varepsilon$. By
+{prf:ref}`lem-free-fragments`
+
+$$
+ \|g-g'\|\leq\|g-P_Dg\|+\|P_Dg-P_Dg'\|+\|P_Dg'-g'\|\leq5\varepsilon .
+$$
+
+So finitely many elements of $\mathcal{F}$, one for each sequence that occurs, have distance at most $5\varepsilon$ from every element of
+$\mathcal{F}$. Hence $\mathcal{F}$ is totally bounded.
+:::
+
+For example, if a compact Hausdorff space $K$ has infinitely many subsets that are open and closed, then $C(K)$ is not lattice isomorphic to
+a closed vector sublattice of a free Banach lattice $\mathrm{FBL}(\Gamma)$. Indeed the indicator functions of these subsets are fragments of
+the constant function $1$, and they have distance $1$ from each other. In the same way the indicator functions of the subsets of
+$\mathbb{N}$ in $\ell^\infty$ give another proof of {prf:ref}`prop-free-no-ell-infinity`.
+
+The last result describes the closed unit ball of $\mathrm{FBL}[E]$ for every Banach space $E$. For solid sets see
+{prf:ref}`def-vector-lattice-ideal`.
+
+:::{prf:proposition} Unit ball and positive functionals
+:label: prop-free-unit-ball
+
+Let $E$ be a real Banach space, and for $x\in E$ let $\delta_x=j(x)$ for the canonical map $j$ of $E$ into the free Banach lattice
+$\mathrm{FBL}[E]=\mathrm{FBL}^{(1)}[E]$.
+
+1. $\|\varphi\|=\sup\{\varphi(|\delta_x|):x\in E,\ \|x\|\leq1\}$ for every positive linear functional $\varphi$ on $\mathrm{FBL}[E]$.
+1. Let $W$ be the set of the $v\in\mathrm{FBL}[E]$ for which there is $x\in E$ with $\|x\|\leq1$ and $|v|\leq|\delta_x|$. The closed unit
+   ball of $\mathrm{FBL}[E]$ is the closure of the convex hull of $W$. It is the smallest closed convex solid subset of $\mathrm{FBL}[E]$
+   that contains $\delta_x$ for every $x\in E$ with $\|x\|\leq1$.
+:::
+
+:::{prf:proof}
+Let $L=\mathrm{FBL}[E]$.
+
+(1) The functional $\varphi$ is bounded ({prf:ref}`prop-positive-operators`). Let $s$ be the supremum. Then $s\leq\|\varphi\|$, since
+$\|\delta_x\|\leq\|x\|$. The formula $p(v)=\varphi(|v|)$ defines a lattice seminorm on $L$ with $p(v)\leq\|\varphi\|\,\|v\|$. Let
+$\eta\colon L\to L_p$ be the lattice homomorphism into the completion of $L$ for $p$ in {prf:ref}`lem-seminorm-completion`, so that $\|\eta
+v\|=p(v)$ for $v\in L$. For $x\in E$ we have $\|\eta\delta_x\|=\varphi(|\delta_x|)\leq s\|x\|$. If $s=0$, then $\eta\delta_x=0$ for all
+$x\in E$, so $\eta=0$ on the closed vector sublattice generated by the elements $\delta_x$, which is $L$. Then $p=0$ and $\varphi=0$. If
+$s>0$, then $s^{-1}\eta j$ is a contraction of $E$ into $L_p$. So there is a contractive lattice homomorphism $S\colon L\to L_p$ with
+$Sj=s^{-1}\eta j$. The bounded lattice homomorphisms $sS$ and $\eta$ agree on the elements $\delta_x$, so they are equal, and
+$|\varphi(v)|\leq p(v)=\|\eta v\|\leq s\|v\|$ for $v\in L$.
+
+(2) Let $N$ be the closure of the convex hull of $W$. The closed unit ball of $L$ is closed and convex, and it contains $W$, so it contains
+$N$. Suppose that $v\in L\setminus N$ and $\|v\|\leq1$. By {prf:ref}`thm-separation`(2) there are $\psi\in L^*$ and $m\in\mathbb{R}$ with
+$\psi\leq m$ on $N$ and $\psi(v)>m$. If $\|x\|\leq1$ and $|y|\leq|\delta_x|$, then $y\in W$ and $-y\in W$, so $|\psi(y)|\leq m$. By
+{prf:ref}`thm-dual-banach-lattice`, $|\psi|(|\delta_x|)=\sup\{|\psi(y)|:|y|\leq|\delta_x|\}\leq m$. Hence (1), applied to $|\psi|$, gives
+$\|\,|\psi|\,\|\leq m$. So $\psi(v)\leq|\psi|(|v|)\leq m$, a contradiction.
+
+The closed unit ball is solid. A closed convex solid set that contains $\delta_x$ for all $x$ with $\|x\|\leq1$ contains $W$, and so it
+contains $N$.
+:::
+
 (sec-local-free-norm)=
 ## Finite-dimensional subspaces and finitely many implications
 
@@ -970,10 +1665,8 @@ Let $(X,C)$ be a pre-ordered Banach space and $\mathcal{D}$ a convexity type. Th
 equivalent.
 
 1. $j_{\mathcal{D},X}$ is isometric.
-2. $j_{\mathcal{D},F}$ is isometric for every finite-dimensional subspace $F$ of $X$ with the
-   wedge $C\cap F$.
-3. $j_{\Sigma,F}$ is isometric for every finite-dimensional subspace $F$ of $X$ and every
-   finite set $\Sigma\subseteq\mathcal{D}$.
+1. $j_{\mathcal{D},F}$ is isometric for every finite-dimensional subspace $F$ of $X$ with the wedge $C\cap F$.
+1. $j_{\Sigma,F}$ is isometric for every finite-dimensional subspace $F$ of $X$ and every finite set $\Sigma\subseteq\mathcal{D}$.
 
 Moreover, let $h\in H_m$, $x\in X^m$, and $a>0$ with $\|h(j_{\mathcal{D},X}x)\|<a$. Then there
 are a finite-dimensional subspace $F$ with $x\in F^m$, a finite set $\Sigma\subseteq\mathcal{D}$,
@@ -1130,10 +1823,9 @@ $$
  \|sa+tb\|\leq(|s|^q+|t|^q)^{1/q}\qquad(s,t\in\mathbb{R}).
 $$
 
-1. For $x\in X$ we have $\|jx\|=\max_{f\in A_p}|f(x)|=\max_T\|Tx\|$, where $T$ runs over the
-   positive contractions of $X$ into $\ell^p_2$.
-2. The set $A_p$ is convex and weak* compact, and $A_p=-A_p$.
-3. The map $j$ is isometric if and only if $A_p=B_{X^*}$.
+1. For $x\in X$ we have $\|jx\|=\max_{f\in A_p}|f(x)|=\max_T\|Tx\|$, where $T$ runs over the positive contractions of $X$ into $\ell^p_2$.
+1. The set $A_p$ is convex and weak* compact, and $A_p=-A_p$.
+1. The map $j$ is isometric if and only if $A_p=B_{X^*}$.
 :::
 
 :::{prf:proof}
@@ -1197,9 +1889,8 @@ $f_0(x)>\max_{f\in A_p}f(x)=\|jx\|$. So $j$ is not isometric.
 Let $1<p<\infty$ and $1/p+1/q=1$, and let $X$ be a Banach lattice. The following are equivalent.
 
 1. The canonical map $j\colon X\to\mathrm{FBL}^{(p)}(X,X_+)$ is isometric.
-2. For all $u,v\in X^*_+$ with $u\wedge v=0$ the vector sublattice of $X^*$ spanned by $u$
-   and $v$ is $q$-concave with constant $1$.
-3. For all $u,v\in X^*_+$ with $u\wedge v=0$ the function
+1. For all $u,v\in X^*_+$ with $u\wedge v=0$ the vector sublattice of $X^*$ spanned by $u$ and $v$ is $q$-concave with constant $1$.
+1. For all $u,v\in X^*_+$ with $u\wedge v=0$ the function
 
    $$
     H_{u,v}(s,t)=\|s^{1/q}u+t^{1/q}v\|^q\qquad(s,t\geq0)
@@ -1428,10 +2119,9 @@ $1$.
 
 Let $X$ be a Banach lattice.
 
-1. Let $1<p<\infty$ and $\dim X\leq2$. If the canonical map of $X$ into
-   $\mathrm{FBL}^{(p)}(X,X_+)$ is isometric, then $X$ is $p$-convex with constant $1$.
-2. The canonical map of $X$ into $\mathrm{FBL}^{(\infty)}(X,X_+)$ is isometric if and only if
-   $X$ is an AM-space.
+1. Let $1<p<\infty$ and $\dim X\leq2$. If the canonical map of $X$ into $\mathrm{FBL}^{(p)}(X,X_+)$ is isometric, then $X$ is $p$-convex
+   with constant $1$.
+1. The canonical map of $X$ into $\mathrm{FBL}^{(\infty)}(X,X_+)$ is isometric if and only if $X$ is an AM-space.
 :::
 
 :::{prf:proof}
@@ -1830,73 +2520,54 @@ $\mathrm{FBL}^{(p)}[A]$ and $\mathrm{FBL}^{(p)}[B]$ are isometrically lattice is
 
 % history
 
-Free vector lattices are older than free Banach lattices: Baker described them in 1968 as
-lattices of continuous piecewise linear functions on powers of the real line
-{cite:p}`Baker1968`. De Pagter and Wickstead introduced the free Banach lattice over a set in
-2015 (Definition 4.1 of {cite}`DePagterWickstead2015`), and Avilés, Rodríguez, and Tradacete the
-one over a Banach space in 2018, with the norm of {prf:ref}`thm-free-p-convex` for $p=1$ and
-$C=\{0\}$ (Theorem 2.5 of {cite}`AvilesRodriguezTradacete2018`). Troitsky gave short
-constructions of both {cite:p}`Troitsky2019`. In 2022 Jardón-Sánchez, Laustsen, Taylor, Tradacete,
-and Troitsky showed that free lattices exist for classes given by further inequalities (Theorem
-3.3 of {cite}`JardonSanchezEtAl2022`) and found the norm for $p>1$ (Theorems 5.3 and 6.1 of
-{cite}`JardonSanchezEtAl2022`); for the definition by a supremum over a class of Banach lattices
-see Section 2.2 of {cite}`GarciaSanchezEtAl2025`. The setting of this page is that of de Jeu
-and Jiang (Section 3.2 and Definition 5.1 of {cite}`DeJeuJiang2026`), who allow inequalities for
-some tuples only, several consequences of one condition, and pre-ordered Banach spaces, in which
-the wedge can be replaced by its closure (Remark 5.2 of {cite}`DeJeuJiang2026`). They proved
-{prf:ref}`thm-free-p-convex` in the form given here (Theorems 6.3 and 6.9 of
-{cite}`DeJeuJiang2026`) and, if $\mathbb{R}$ is $\mathcal{D}$-convex, the existence of the free
-lattice and the formula with the maximum in {prf:ref}`thm-free-norm` (Proposition 5.6 and Lemma
-5.3 of {cite}`DeJeuJiang2026`). For $1<p<\infty$ the proofs of
-{prf:ref}`lem-norming-lp-homomorphism` in both papers use the factorisation theorem of Maurey
-and Nikishin (the proof of Theorem 6.1 of {cite}`JardonSanchezEtAl2022`; Propositions 3.1 and
-3.3 and the proof of Theorem 3.2 of {cite}`DeJeuJiang2026`); the argument given here is direct.
+Free vector lattices are older than free Banach lattices: Baker described them in 1968 as lattices of continuous piecewise linear functions
+on powers of the real line {cite:p}`Baker1968`. De Pagter and Wickstead introduced the free Banach lattice over a set in 2015 (Definition
+4.1 of {cite}`DePagterWickstead2015`), and Avilés, Rodríguez, and Tradacete the one over a Banach space in 2018, with the norm of
+{prf:ref}`thm-free-p-convex` for $p=1$ and $C=\{0\}$ (Theorem 2.5 of {cite}`AvilesRodriguezTradacete2018`). Troitsky gave short
+constructions of both {cite:p}`Troitsky2019`. In 2022 Jardón-Sánchez, Laustsen, Taylor, Tradacete, and Troitsky showed that free lattices
+exist for classes given by further inequalities (Theorem 3.3 of {cite}`JardonSanchezEtAl2022`) and found the norm for $p>1$ (Theorems 5.3
+and 6.1 of {cite}`JardonSanchezEtAl2022`); for the definition by a supremum over a class of Banach lattices see (Section 2.2 of
+{cite}`GarciaSanchezEtAl2025`). The setting of this page is that of de Jeu and Jiang (Section 3.2 and Definition 5.1 of
+{cite}`DeJeuJiang2026`), who allow inequalities for some tuples only, several consequences of one condition, and pre-ordered Banach spaces,
+in which the wedge can be replaced by its closure (Remark 5.2 of {cite}`DeJeuJiang2026`). They proved {prf:ref}`thm-free-p-convex` in the
+form given here (Theorems 6.3 and 6.9 of {cite}`DeJeuJiang2026`) and, if $\mathbb{R}$ is $\mathcal{D}$-convex, the existence of the free
+lattice and the formula with the maximum in {prf:ref}`thm-free-norm` (Proposition 5.6 and Lemma 5.3 of {cite}`DeJeuJiang2026`). For
+$1<p<\infty$ the proofs of {prf:ref}`lem-norming-lp-homomorphism` in both papers use the factorisation theorem of Maurey and Nikishin (the
+proof of Theorem 6.1 of {cite}`JardonSanchezEtAl2022`), (Propositions 3.1 and 3.3 and the proof of Theorem 3.2 of {cite}`DeJeuJiang2026`);
+the argument given here is direct.
 
-The construction in countably many steps, the formula with the infimum, the reduction to
-finite-dimensional subspaces, and the consequences of these results are from a preprint of Lupini
-of 2026, posted on Zenodo {cite:p}`LupiniFreeNorm2026`. Some of its proofs are replaced here by
-shorter ones, based on {prf:ref}`prop-implication-transfer`, which is the common part of several
-of them. The preprint states {prf:ref}`prop-limits-convexity` and
-{prf:ref}`thm-successor-limits` for sequences, and it proves {prf:ref}`thm-local-free-norm` with
-products. The corresponding map of a Banach space into an ultraproduct of its finite-dimensional
-subspaces was used by Dacunha-Castelle in 1972 (Exemple 1, p. 120 of
-{cite}`DacunhaCastelle1972`), and for quotients of this kind see also Talponen (Section 2.1 of
-{cite}`Talponen2015`). The completion for a lattice norm is in Theorem 4.2 of
-{cite}`AliprantisBurkinshaw2006`. Inductive limits of Banach lattices were studied by Ding and
-de Jeu (Theorem 4.5 and footnote 4 in Section 4.2 of {cite}`DingDeJeu2023`). The general
-principle after {prf:ref}`thm-countable-reflection` is due to Kelly (Propositions 5.2 and 5.3,
-Remark 6.3 of {cite}`Kelly1980`). Part (1) of {prf:ref}`thm-convexity-permanence` is Lemma 3.11
-of {cite}`DeJeuJiang2026`; part (3) was proved under additional assumptions by Jardón-Sánchez
-and coauthors (Lemma 4.7 of {cite}`JardonSanchezEtAl2022`) and by de Jeu and Jiang (Lemma 3.10
-of {cite}`DeJeuJiang2026`), and in general, with part (2), in the preprint (Corollary 3.2 and
-Proposition 3.3 of {cite}`LupiniFreeNorm2026`). That finite-dimensional Banach lattices are
-projective was shown by de Pagter and Wickstead (Definition 10.1 and Theorem 11.1 of
-{cite}`DePagterWickstead2015`). Oikhberg described the unit ball of the free $p$-convex lattices
-by closed solid convex hulls (Proposition 2.4 of {cite}`Oikhberg2024`). For $C=\{0\}$ the
-reduction to finite-dimensional subspaces for these lattices follows from the proof of
-Proposition 5.1 of {cite}`Oikhberg2024` and from Remark 5.4 there. The printed statement is
-$\|f\|_{\mathrm{FBL}^{(p)}[E]}\leq(1+\varepsilon)\|f\|_{\mathrm{FBL}^{(p)}[G]}$ for a
-finite-dimensional subspace $G$ of $E$, which always holds; the proof gives the inequality with
-$E$ and $G$ interchanged. The preprint also shows that $p_1(v_N)=1$ for $\mathcal{D}_\infty$ in
-{prf:ref}`ex-infinitely-many-steps`, and it leaves open whether infinitely many steps can be
-necessary for the norm of an element $jx$ (Example 6.3 of {cite}`LupiniFreeNorm2026`).
+The construction in countably many steps, the formula with the infimum, the reduction to finite-dimensional subspaces, and the consequences
+of these results are from a preprint of Lupini of 2026, posted on Zenodo {cite:p}`LupiniFreeNorm2026`. Some of its proofs are replaced here
+by shorter ones, based on {prf:ref}`prop-implication-transfer`, which is the common part of several of them. The preprint states
+{prf:ref}`prop-limits-convexity` and {prf:ref}`thm-successor-limits` for sequences, and it proves {prf:ref}`thm-local-free-norm` with
+products. The corresponding map of a Banach space into an ultraproduct of its finite-dimensional subspaces was used by Dacunha-Castelle in
+1972 (Exemple 1, p. 120 of {cite}`DacunhaCastelle1972`), and for quotients of this kind see also Talponen (Section 2.1 of
+{cite}`Talponen2015`). The completion for a lattice norm is in (Theorem 4.2 of {cite}`AliprantisBurkinshaw2006`). Inductive limits of Banach
+lattices were studied by Ding and de Jeu (Theorem 4.5 and footnote 4 in Section 4.2 of {cite}`DingDeJeu2023`). The general principle after
+{prf:ref}`thm-countable-reflection` is due to Kelly (Propositions 5.2 and 5.3, Remark 6.3 of {cite}`Kelly1980`). Part (1) of
+{prf:ref}`thm-convexity-permanence` is (Lemma 3.11 of {cite}`DeJeuJiang2026`); part (3) was proved under additional assumptions by
+Jardón-Sánchez and coauthors (Lemma 4.7 of {cite}`JardonSanchezEtAl2022`) and by de Jeu and Jiang (Lemma 3.10 of {cite}`DeJeuJiang2026`),
+and in general, with part (2), in the preprint (Corollary 3.2 and Proposition 3.3 of {cite}`LupiniFreeNorm2026`). That finite-dimensional
+Banach lattices are projective was shown by de Pagter and Wickstead (Definition 10.1 and Theorem 11.1 of {cite}`DePagterWickstead2015`).
+Oikhberg described the unit ball of the free $p$-convex lattices by closed solid convex hulls (Proposition 2.4 of {cite}`Oikhberg2024`). For
+$C=\{0\}$ the reduction to finite-dimensional subspaces for these lattices follows from the proof of (Proposition 5.1 of
+{cite}`Oikhberg2024`) and from Remark 5.4 there. The printed statement is
+$\|f\|_{\mathrm{FBL}^{(p)}[E]}\leq(1+\varepsilon)\|f\|_{\mathrm{FBL}^{(p)}[G]}$ for a finite-dimensional subspace $G$ of $E$, which always
+holds; the proof gives the inequality with $E$ and $G$ interchanged. The preprint also shows that $p_1(v_N)=1$ for $\mathcal{D}_\infty$ in
+{prf:ref}`ex-infinitely-many-steps`, and it leaves open whether infinitely many steps can be necessary for the norm of an element $jx$
+(Example 6.3 of {cite}`LupiniFreeNorm2026`).
 
-De Jeu and Jiang proved {prf:ref}`prop-free-canonical-map` and raised two questions about it:
-for a convenient general criterion for $j$ to be isometric if $C\neq\{0\}$ (remark after
-Corollary 5.11 of {cite}`DeJeuJiang2026`), and whether $X$ is $\mathcal{D}$-convex if $X$ is a
-Banach lattice, $C=X_+$, and $j$ is isometric (Remark 5.15 of {cite}`DeJeuJiang2026`). A second
-preprint of Lupini of 2026 answers the second question in the negative; it contains the results
-of [](#sec-isometric-canonical-maps) {cite:p}`LupiniIsometricMaps2026`. The formula with
-contractions into $\ell^p_2$ in {prf:ref}`thm-exact-dual-criterion` is the case $m=n=1$ of
-Proposition 6.7 of {cite}`DeJeuJiang2026`. {prf:ref}`ex-isometric-with-constant` is in the
-preprint for $p=2$. In place of $F_\varepsilon$ the preprint has another function: a small
-oscillating term, homogeneous of degree $1$ and supported near the centre of the simplex, is
-added to $(t_1^a+t_2^a+t_3^a)^{1/a}$ for some $a<1$ close to $1$ (Lemma 4.1 of
-{cite}`LupiniIsometricMaps2026`). For the duality of convexity and concavity see also
-García-Sánchez (Theorem 4.1 of {cite}`GarciaSanchez2026`). The space of
-{prf:ref}`ex-upper-estimate-not-isometric` was found by García-Sánchez, Leung, Taylor, and
-Tradacete (Example 3.4 of {cite}`GarciaSanchezEtAl2026`); an earlier paper states its property
-without proof (Remark 3.4 of {cite}`GarciaSanchezEtAl2025`).
+De Jeu and Jiang proved {prf:ref}`prop-free-canonical-map` and raised two questions about it: for a convenient general criterion for $j$ to
+be isometric if $C\neq\{0\}$ (remark after Corollary 5.11 of {cite}`DeJeuJiang2026`), and whether $X$ is $\mathcal{D}$-convex if $X$ is a
+Banach lattice, $C=X_+$, and $j$ is isometric (Remark 5.15 of {cite}`DeJeuJiang2026`). A second preprint of Lupini of 2026 answers the
+second question in the negative; it contains the results of [](#sec-isometric-canonical-maps) {cite:p}`LupiniIsometricMaps2026`. The formula
+with contractions into $\ell^p_2$ in {prf:ref}`thm-exact-dual-criterion` is the case $m=n=1$ of (Proposition 6.7 of {cite}`DeJeuJiang2026`).
+{prf:ref}`ex-isometric-with-constant` is in the preprint for $p=2$. In place of $F_\varepsilon$ the preprint has another function: a small
+oscillating term, homogeneous of degree $1$ and supported near the centre of the simplex, is added to $(t_1^a+t_2^a+t_3^a)^{1/a}$ for some
+$a<1$ close to $1$ (Lemma 4.1 of {cite}`LupiniIsometricMaps2026`). For the duality of convexity and concavity see also García-Sánchez
+(Theorem 4.1 of {cite}`GarciaSanchez2026`). The space of {prf:ref}`ex-upper-estimate-not-isometric` was found by García-Sánchez, Leung,
+Taylor, and Tradacete (Example 3.4 of {cite}`GarciaSanchezEtAl2026`); an earlier paper states its property without proof (Remark 3.4 of
+{cite}`GarciaSanchezEtAl2025`).
 
 De Hevia and Tradacete proved in 2023 that a complex Banach space and its conjugate have
 isometrically isomorphic free complex Banach lattices (Proposition 4.1 and Corollary 4.2 of
@@ -1928,3 +2599,50 @@ infinite local unconditional constant {cite:p}`JohnsonLindenstraussSchechtman198
 Junge, Meyer, and Reisner refined this proof to obtain
 {prf:ref}`thm-kalton-peck-local-unconditional` in 2011 (Section 2 and Theorem 1 of
 {cite}`GordonEtAl2011`).
+
+
+The results of [](#sec-free-lattices-over-sets) on the generators, the real lattice homomorphisms, the truncations, and finitely many
+coordinates are due to de Pagter and Wickstead, who represented the free Banach lattice over a set by homogeneous functions on a cube
+(Propositions 4.8, 4.11, 5.3, and 5.8, Theorems 4.7, 5.5, and 8.4 of {cite}`DePagterWickstead2015`). They also found the norm of a positive
+functional, the sets with an order unit, the case without atoms, and the countability of disjoint families (Proposition 4.12, Theorem 8.2,
+and Corollaries 6.4 and 6.6 of {cite}`DePagterWickstead2015`). Avilés, Rodríguez, and Tradacete gave the norm as a supremum over normalised
+sequences and the function of {prf:ref}`ex-free-lattice-not-ideal` (Corollary 2.9 and Example 2.11, pp. 2961–2962 of
+{cite}`AvilesRodriguezTradacete2018`). A remark in the paper of de Pagter and Wickstead says that the free lattice over every nonempty set
+is an ideal in the vector lattice of the continuous homogeneous functions on the cube (the remark after Corollary 5.7 of
+{cite}`DePagterWickstead2015`). This holds for finite sets, and the example shows that it fails for $\mathbb{N}$. Weighted functions as in
+{prf:ref}`lem-weighted-homogeneous-functions` were used by Avilés, Martínez-Cervantes, and Rodríguez Abellán to study projective spaces
+$C(K)$ (Lemma 3.4 and the proof of Theorem 1.4, pp. 8–10 of {cite}`AvilesMartinezCervantesRodriguezAbellan2020`). For disjoint families in
+$\mathrm{FBL}[E]$ Avilés, Plebanek, and Rodríguez Abellán proved a stronger chain condition for every Banach space $E$ (Theorem 1.2, p. 1224
+of {cite}`AvilesPlebanekRodriguezAbellan2018`). That $\mathrm{FBL}^{(p)}[E]$ has an order unit only if $E$ has finite dimension was shown by
+Oikhberg, Taylor, Tradacete, and Troitsky (Proposition 9.1, p. 4461 of the published version of {cite}`OikhbergEtAl2026`), and
+{prf:ref}`prop-free-unit-ball` is a form of the case $p=1$ of the description of the unit ball by Oikhberg (Proposition 2.4 of
+{cite}`Oikhberg2024`).
+
+De Pagter and Wickstead asked whether the norm of a free Banach lattice over a set must have the Fatou property or the Nakano property
+(Question 12.1 of {cite}`DePagterWickstead2015`). Avilés, Rodríguez, and Tradacete defined the strong Nakano property and proved
+{prf:ref}`cor-free-strong-nakano`; they also showed that the norm of $\mathrm{FBL}[L^1([0,1])]$ does not even have the Fatou property
+(Definition 4.1 and Theorems 4.11 and 4.13 of {cite}`AvilesRodriguezTradacete2018`). Their proof uses maximal functions, and it finds the
+upper bound as the absolute value of a sum $\sum_\gamma c_\gamma|d_\gamma|$ with $\sum_\gamma|c_\gamma|<\infty$. Azouzi, Ben Rjeb, and
+Tradacete studied the property in general, proved it for the free $p$-convex Banach lattices over $\ell^1(\Gamma)$ with $1\leq p<\infty$,
+and showed that a weaker form of it, with a universal constant, holds for the free Banach lattices over the Banach spaces of finite
+dimension (Theorems 3.4 and 4.9, pp. 11 and 17 of {cite}`AzouziBenRjebTradacete2025`).
+
+The proof of {prf:ref}`lem-free-domination` by compactness and separation is from two further preprints of Lupini of 2026 (Lemma 2.1 of
+{cite}`LupiniRenormings2026`), (the proof of Proposition 8.6 and Section 10 of {cite}`LupiniAbsoluteSums2026`). The first of them uses the
+argument of {prf:ref}`lem-weighted-homogeneous-functions` for functions on a tree (the proof of Proposition 3.2 of
+{cite}`LupiniRenormings2026`). The second one contains {prf:ref}`cor-free-weighted-domination`, {prf:ref}`lem-free-finite-moments`, and
+{prf:ref}`prop-free-no-ell-infinity` (the proof of Proposition 8.6, the remark after Theorem 8.11, and the proof of Corollary 10.4 of
+{cite}`LupiniAbsoluteSums2026`). {prf:ref}`lem-free-fragments` and {prf:ref}`cor-free-fragments-compact` are from another preprint of Lupini
+of 2026 (Lemma 5.3 of {cite}`LupiniProjectiveStructure2026`), and the first part of the lemma is repeated in a fourth one (Lemma 2.1 of
+{cite}`LupiniIdealRetractions2026`). These four preprints are on Zenodo and have not been refereed. The fragments of a positive element are
+often called its components (Section 1.3, p. 40 of {cite}`AliprantisBurkinshaw2006`).
+
+% formalisation-note
+
+The formalisation links on this page concern background notions only. The file `Mathlib/Analysis/Convex/Gauge.lean` of Mathlib (by Yaël
+Dillies and Bhavik Mehta) has the seminorm of a balanced convex absorbent set, which occurs in the second part of
+{prf:ref}`lem-seminorm-completion`. The file `TauCeti/Topology/Algebra/SeparationQuotient/Lattice.lean` of Tau Ceti (by the Tau Ceti
+contributors) has the lattice operations of the separation quotient of a topological lattice, and
+`TauCeti/Analysis/Normed/Module/BanachMazur.lean`, by the same authors, defines the Banach–Mazur distance of seminormed spaces, of which
+{prf:ref}`def-lattice-distance` is a version for Banach lattices. Convexity types, free Banach lattices, and the strong Nakano property are
+in neither library.

@@ -5349,16 +5349,6 @@ prop:entropy-of-shift-maps-of-groups:
       The case of the group ℤ and of its element 1, whose index is 1.
     checked: 2026-12-28
 
-def:spectral-radius-of-a-matrix:
-  - decl: spectralRadius
-    match: definition
-    note: >-
-      Mathlib defines the spectral radius of an element of an algebra over a normed field 𝕜 as the supremum of ‖k‖
-      over its quasi-spectrum, a number in [0, ∞]. For a complex square matrix and 𝕜 = ℂ the quasi-spectrum consists
-      of the eigenvalues and of 0, so that this number is r(T); it is 0 for an empty index set. For 𝕜 = ℝ only the
-      real eigenvalues of a real matrix count.
-    checked: 2026-12-28
-
 thm:growth-of-powers-of-nonnegative-matrices:
   - decl: [Matrix.expGrowthSup_sum_pow_mulVec_le, Matrix.log_le_expGrowthInf_sum_pow_mulVec]
     source: tauceti
@@ -5376,23 +5366,6 @@ thm:growth-of-powers-of-nonnegative-matrices:
     note: >-
       The equation for the upper limit, with the spectral radius over ℝ, which has the same value by
       Theorem~\ref{thm:perron-frobenius-nonnegative}.
-    checked: 2026-12-28
-
-thm:perron-frobenius-nonnegative:
-  - decl: Matrix.exists_mulVec_eq_smul_of_nonneg
-    source: tauceti
-    match: same
-    note: >-
-      There is a real number r ≥ 0 such that spectralRadius ℂ, for T as a complex matrix, is r, and such that Tv = rv
-      for some v ≠ 0 with nonnegative entries. The index type is nonempty. The last sentence of the theorem follows at
-      once.
-    checked: 2026-12-28
-  - decl: Matrix.spectralRadius_real_eq_of_nonneg
-    source: tauceti
-    match: partial
-    note: >-
-      The spectral radius over ℝ, that is, the largest absolute value of a real eigenvalue, is the spectral radius
-      over ℂ.
     checked: 2026-12-28
 
 cor:positive-eigenvectors:
@@ -9906,27 +9879,6 @@ ex:mean-information:
 
 # 62-entropy-of-shifts
 
-thm:perron-frobenius-for-irreducible-matrices:
-  - decl: [Matrix.IsIrreducible.exists_mulVec_eq_smul, Matrix.spectralRadius_eq_of_mulVec_eq_smul,
-      Matrix.IsIrreducible.exists_eq_smul_of_mulVec_eq_smul,
-      Matrix.IsIrreducible.eq_zero_of_mulVec_eq_smul_of_dotProduct_eq_zero,
-      Matrix.IsIrreducible.eq_of_mulVec_eq_smul_of_nonneg, Matrix.IsIrreducible.pos_of_mulVec_eq_smul,
-      Matrix.IsIrreducible.exists_vecMul_eq_smul, Matrix.IsIrreducible.exists_pos_eq_smul_of_mulVec_eq_smul,
-      Matrix.IsIrreducible.rootMultiplicity_charpoly_eq_one]
-    source: tauceti
-    match: same
-    note: >-
-      Item (1) is the first four declarations: a positive eigenvector v for a positive eigenvalue; this
-      eigenvalue is the spectral radius of the matrix over ℂ; every real eigenvector for it is a multiple of
-      v; and a complex eigenvector z for it is 0 if u · z = 0 for a real vector u with u · v ≠ 0. The fourth
-      one, for z = w - c v with u = v and c = (v · w) / (v · v), says that a complex eigenvector w is a
-      multiple of v. Item (2) is the next two. In item (3) the row u is given by the seventh declaration. It
-      is unique up to a positive factor by the eighth one, for the transposed matrix, which is irreducible
-      by Mathlib's Matrix.IsIrreducible.transpose. Item (4) is the ninth declaration: the eigenvalue of a
-      positive eigenvector has the multiplicity 1 as a root of Mathlib's Matrix.charpoly. Irreducible is
-      Mathlib's Matrix.IsIrreducible.
-    checked: 2026-12-28
-
 # The persistence of periodic points, period doubling, and the fixed-point index (pages 98 and 99, 28 December 2026).
 
 # Persistence of periodic points, and period doubling (pages 98 and 99, 28 December 2026).
@@ -10529,15 +10481,6 @@ thm:limits-of-points-with-short-periods:
     match: same
     note: >-
       The same statement. The conclusion is ϕ t x₀ = x₀ for every real number t.
-    checked: 2026-12-28
-
-def:semilocally-simply-connected-space:
-  - decl: [TauCeti.SemilocallySimplyConnectedSpace, SemilocallySimplyConnectedAt]
-    source: tauceti
-    match: definition
-    note: >-
-      The same definition, as a type class. The second is the condition at one point x. Path.Homotopic is homotopy
-      with fixed end points.
     checked: 2026-12-28
 
 prop:nearby-loops-are-freely-homotopic:

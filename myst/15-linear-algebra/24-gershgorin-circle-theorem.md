@@ -15,7 +15,7 @@ union of discs that is disjoint from the other discs ({prf:ref}`thm-eigenvalues-
 these results are applied ({prf:ref}`ex-gershgorin-discs`), and the determinant and the adjugate of a matrix over an ordered ring whose
 entries off the diagonal are not positive ({prf:ref}`thm-nonpositive-entries-off-the-diagonal`).
 
-**Conventions.** The notation for matrices and determinants is that of the page Determinants ([](#sec-determinants)), and
+**Conventions.** The notation for matrices and determinants is that of the page [](#sec-determinants), and
 $n\geq0$ is an integer. Absolute values on fields are those of {prf:ref}`def-absolute-value`; the field need not be complete, and
 the fields $\mathbb{R}$ and $\mathbb{C}$ have the usual absolute value. An empty sum is $0$, an empty product is $1$, and the maximum of
 an empty set of absolute values is $0$. A *disc* in a field with an absolute value is a set $\{x:|x-c|\leq r\}$ with a real number
@@ -378,7 +378,7 @@ entries off the diagonal are negative and all sums of rows are positive. His pro
 terms are $\geq0$ and one term is the product of these sums (vol. I, Hilfssatz, pp. 316–317 of {cite}`Minkowski1911`). The proof of
 {prf:ref}`thm-nonpositive-entries-off-the-diagonal`(1) follows it. He applied the result to the logarithms of the absolute values of
 units in a number field, for a simple construction of a system of independent units (vol. I, p. 317 of {cite}`Minkowski1911`); compare
-Dirichlet's unit theorem ([](#sec-dirichlet-unit-theorem)). Ostrowski studied in 1937 determinants with entries $\leq0$ off the
+[Dirichlet's unit theorem](#sec-dirichlet-unit-theorem). Ostrowski studied in 1937 determinants with entries $\leq0$ off the
 diagonal, entries $\geq0$ on the diagonal, and principal minors $\geq0$, which he called $M$-determinants. He showed that the minors in
 their adjugates, taken with their signs, are $\geq0$ and that linear equations with such a matrix, a right-hand side $\geq0$, and a
 determinant that is not $0$ have a solution $\geq0$ (p. 69 and Satz II, p. 71 of {cite}`Ostrowski1937`). According to Ostrowski, Besicovitch

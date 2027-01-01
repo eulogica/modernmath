@@ -161,6 +161,18 @@ category of modules over some ring. It allows diagram lemmas in a small abelian
 category to be proved by chasing elements of modules.
 :::
 
+:::{prf:proof}
+Let $\mathcal C$ be a small abelian category. The category
+$\mathcal A=\mathrm{Ind}(\mathcal C^{\mathrm{op}})$ is a Grothendieck category, and the functor
+$\mathcal C^{\mathrm{op}}\to\mathcal A$ is full, faithful, and exact by
+{prf:ref}`thm-ind-objects-of-an-abelian-category`. So $\mathcal C\to\mathcal A^{\mathrm{op}}$ is
+full, faithful, and exact as well. Let $S$ be the set of the images of the objects of $\mathcal C$.
+By {prf:ref}`thm-embedding-into-modules` there are a ring $R$ and an exact and faithful functor
+$H\colon\mathcal A^{\mathrm{op}}\to\mathrm{Mod}(R)$ that is bijective on the morphisms of
+$\mathcal A^{\mathrm{op}}$ that start in an object of $S$. The composite
+$\mathcal C\to\mathcal A^{\mathrm{op}}\to\mathrm{Mod}(R)$ is full, faithful, and exact.
+:::
+
 :::{prf:definition} Grothendieck's axioms
 :label: def-grothendieck-axioms
 

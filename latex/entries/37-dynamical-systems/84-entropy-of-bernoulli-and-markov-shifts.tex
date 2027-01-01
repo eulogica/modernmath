@@ -539,13 +539,13 @@ Theorem~\ref{thm:entropy-by-partitions-in-an-algebra} it follows that $h_m(\sigm
 Let $T$ be an irreducible matrix with entries in $\{0,1\}$. There is a stationary Markov chain in which exactly the transitions that $T$
 allows have positive probability, and in which all allowed words of a given length with the same first and the same last letter have the
 same probability. It is found from the positive eigenvectors, which exist by the Perron--Frobenius theorem
-(Theorem~\ref{thm:perron-frobenius-for-irreducible-matrices}).
+(Theorem~\ref{thm:perron-frobenius-irreducible}).
 
 \begin{proposition}[The Markov chain of an irreducible matrix]\label{prop:markov-chain-of-an-irreducible-matrix}
-\uses{def:irreducible-matrix, def:spectral-radius-of-a-matrix, thm:perron-frobenius-for-irreducible-matrices}
+\uses{def:irreducible-matrix, def:power-bounded-matrix, thm:perron-frobenius-irreducible}
 Let $A$ be a finite nonempty set, let $T=(t_{ab})_{a,b\in A}$ be an irreducible matrix with entries in $\{0,1\}$, and let $\lambda=r(T)$.
 Let $v=(v_a)$ be a vector and $u=(u_a)$ a row, both with positive entries, such that $Tv=\lambda v$, $uT=\lambda u$, and $\sum_au_av_a=1$;
-by Theorem~\ref{thm:perron-frobenius-for-irreducible-matrices} there are such $u$ and $v$. Let
+by Theorem~\ref{thm:perron-frobenius-irreducible}(1) there are such $u$ and $v$. Let
 \[
 \pi_a=u_av_a\qquad\text{and}\qquad p_{ab}=\frac{t_{ab}v_b}{\lambda v_a}\qquad(a,b\in A) .
 \]
@@ -554,14 +554,15 @@ $t_{ab}=1$. The numbers $\pi_a$ and $p_{ab}$ do not depend on the choice of $u$ 
 \end{proposition}
 
 \begin{proof}
-\uses{thm:perron-frobenius-for-irreducible-matrices}
-We have $\lambda>0$ by Theorem~\ref{thm:perron-frobenius-for-irreducible-matrices}(1). So
+\uses{thm:perron-frobenius-irreducible, prop:irreducible-matrix-transpose}
+We have $\lambda>0$ by Theorem~\ref{thm:perron-frobenius-irreducible}(1). So
 \[
 \sum_bp_{ab}=\frac{(Tv)_a}{\lambda v_a}=1\qquad\text{and}\qquad\sum_a\pi_ap_{ab}=\frac1\lambda\sum_au_at_{ab}v_b=\frac{(uT)_bv_b}\lambda=\pi_b .
 \]
 The sum of the numbers $\pi_a$ is $1$ by assumption, and the claims on the signs hold because $\lambda$ and all entries of $u$ and $v$ are
 positive. If $u'$ and $v'$ are another choice, then $u'=cu$ and $v'=dv$ with $c,d>0$ by
-Theorem~\ref{thm:perron-frobenius-for-irreducible-matrices}, and $cd=1$ by the normalisation. The factors cancel in the formulas.
+Theorem~\ref{thm:perron-frobenius-irreducible}(2) for $T$ and for the transposed matrix, which is irreducible
+(Proposition~\ref{prop:irreducible-matrix-transpose}(1)), and $cd=1$ by the normalisation. The factors cancel in the formulas.
 \end{proof}
 
 \begin{definition}[Parry measure]\label{def:parry-measure}
@@ -614,7 +615,7 @@ So $m$ and $\hat m$ are also regarded as measures on $X_T^+$ and on $X_T$. There
 because such a set contains a nonempty set that is described by an admissible word in finitely many successive coordinates.
 
 \begin{theorem}[Entropy of the Parry measure]\label{thm:entropy-of-the-parry-measure}
-\uses{def:parry-measure, def:kolmogorov-sinai-entropy, def:spectral-radius-of-a-matrix}
+\uses{def:parry-measure, def:kolmogorov-sinai-entropy, def:power-bounded-matrix}
 Let $T$ be an irreducible matrix with entries in $\{0,1\}$ and with rows and columns indexed by a finite nonempty set $A$, and let $m$ and
 $\hat m$ be the one-sided and the two-sided Parry measure of $T$. Then
 \[
@@ -624,7 +625,7 @@ h_m(\sigma)=h_{\hat m}(\sigma)=\log r(T) .
 
 \begin{proof}
 \uses{prop:cylinders-of-the-parry-measure, prop:markov-chain-of-an-irreducible-matrix, thm:entropy-of-shift-invariant-measures,
-  thm:perron-frobenius-for-irreducible-matrices}
+  thm:perron-frobenius-irreducible}
 Let $\lambda$, $u$, and $v$ be as in Proposition~\ref{prop:markov-chain-of-an-irreducible-matrix}, and let $c$ be the largest of the numbers
 $|\log(u_av_b)|$ with $a,b\in A$. For $w=(a_0,\dots,a_n)\in A^{n+1}$ let $m(w)$ be the measure of the set of the sequences that begin with
 $w$. If $m(w)>0$, then $-\log m(w)=n\log\lambda-\log(u_{a_0}v_{a_n})$ by Proposition~\ref{prop:cylinders-of-the-parry-measure}. We multiply
@@ -673,7 +674,7 @@ Together with the bound for the invariant measures of subshifts this determines 
 one-sided and on the two-sided topological Markov shift.
 
 \begin{corollary}[Largest entropy on a topological Markov shift]\label{cor:largest-entropy-on-a-topological-markov-shift}
-\uses{def:parry-measure, def:topological-markov-shift, def:kolmogorov-sinai-entropy, def:spectral-radius-of-a-matrix,
+\uses{def:parry-measure, def:topological-markov-shift, def:kolmogorov-sinai-entropy, def:power-bounded-matrix,
   def:invariant-probability-measures}
 Let $T$ be an irreducible matrix with entries in $\{0,1\}$ and with rows and columns indexed by a finite nonempty set. Every Borel
 probability measure $m$ on $X_T^+$ or on $X_T$ that is invariant under the shift satisfies

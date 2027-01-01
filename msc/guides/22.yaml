@@ -133,10 +133,12 @@
       [regular representation](22-topological-groups/33-regular-representation-and-disjointness)
       moves the square-summable functions on the group. Every countably infinite group also has
       a representation whose coefficients tend to 0 at infinity and which has no part in
-      common with the regular one.
+      common with the regular one. In a group with
+      [Kazhdan's property (T)](22-topological-groups/32-property-t) every representation that
+      has almost invariant unit vectors has a nonzero invariant vector.
     - >-
-      This sub-area is also for group algebras, induced representations, duality theorems,
-      rigidity, and Kazhdan's property (T).
+      This sub-area is also for group algebras, induced representations, duality theorems, and
+      rigidity.
   start:
     - heading: Locally compact groups
       entries:
@@ -160,6 +162,9 @@
         - entry: 22-topological-groups/24-ranks-moore-groups
           text: Fell and Pedersen ranks
           about: Two invariants of Moore groups.
+        - entry: 22-topological-groups/32-property-t
+          text: Kazhdan's property (T)
+          about: The definition by almost invariant vectors, Kazhdan pairs, and finite generation.
 22Exx:
   title: Lie groups
   topics: structure, representations, and discrete subgroups of Lie groups

@@ -18,7 +18,7 @@ operations on them ({prf:ref}`prop-operations-on-totally-nonnegative-matrices`) 
 examples ({prf:ref}`prop-vandermonde-and-pascal-matrices-totally-nonnegative`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element, which may be the zero ring. Each statement says what
-else it assumes. The notation for matrices is that of the page Determinants ([](#sec-determinants)). In particular the determinant
+else it assumes. The notation for matrices is that of the page [](#sec-determinants). In particular the determinant
 of the matrix with no rows and no columns is $1$. An integer also stands for the corresponding multiple of the unit element of $R$. For
 arbitrary sets $I$ and $J$ an $I\times J$ matrix over $R$ is a family $A=(a_{ij})_{i\in I,\,j\in J}$ of elements of $R$. Its rows are
 indexed by $I$ and its columns by $J$, and its transpose $A^{\mathsf T}$ is the $J\times I$ matrix with the entry $a_{ij}$ in row $j$ and

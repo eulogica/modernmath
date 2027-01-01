@@ -1,3 +1,7 @@
+---
+description: "The ultrafilters on a set form a compact Hausdorff space, the Stone–Čech compactification of the discrete space on that set."
+---
+
 (sec-ultrafilter-spaces)=
 # Spaces of ultrafilters
 

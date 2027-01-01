@@ -3,8 +3,11 @@
 In the spaces $C(K)$ and $L^p(\mu)$ any two functions have a pointwise maximum, and the norm of
 a function depends only on its absolute value. Banach lattices are the abstract form of this
 situation. This page treats their order structure, positive operators, and the lattice structure
-of the dual, Kakutani's representation of the AM-spaces by continuous functions and the calculus
-of homogeneous functions that it gives, complex Banach lattices, order continuous norms,
+of the dual, the extension of real lattice homomorphisms from ideals
+(Lemma~\ref{lem:character-ideal-extension}), Kakutani's representation of the AM-spaces by
+continuous functions and the calculus of homogeneous functions that it gives, atoms
+(Section~\ref{sec:lattice-atoms}), complex Banach lattices, order continuous norms and their
+description by copies of $\ell^\infty$ (Theorem~\ref{thm:order-continuity-ell-infinity}),
 $p$-convexity and $p$-concavity, and the eigenvectors of positive contractions. Ordered Banach
 spaces that need not be lattices are the subject of Page~\ref{sec:ordered-banach-spaces}.
 
@@ -442,13 +445,78 @@ $E^{**}$ (Proposition~\ref{prop:lattice-norm}(4)).
 
 We regard $E$ as a vector sublattice of $E^{**}$ through $J$.
 
+\begin{lemma}[Extension of real lattice homomorphisms from ideals]\label{lem:character-ideal-extension}
+\uses{def:regular-operator, def:vector-lattice-ideal, def:banach-lattice, def:operator-norm}
+\origin{\cite[Lemma~2.2]{LupiniRenormings2026}}
+\source{\cite[Theorem~1.30, p.~27]{AliprantisBurkinshaw2006}}
+Let $I$ be an ideal of a normed vector lattice $E$, and let $\chi\colon I\to\mathbb{R}$ be a
+bounded lattice homomorphism. For $x\in E_+$ let
+\[
+ \widehat{\chi}(x)=\sup\{\chi(y):y\in I,\ 0\leq y\leq x\}.
+\]
+\begin{enumerate}
+\item The function $\widehat{\chi}$ on $E_+$ is the restriction of a unique linear functional
+$\widehat{\chi}\colon E\to\mathbb{R}$. This functional is a lattice homomorphism that extends
+$\chi$, and $\|\widehat{\chi}\|=\|\chi\|$.
+\item If $\chi\neq0$, then $\widehat{\chi}$ is the only lattice homomorphism $E\to\mathbb{R}$ that
+extends $\chi$. If $y\in I$, $y\geq0$, and $\chi(y)>0$, then $\widehat{\chi}(x)=\chi(x\wedge ny)$
+for all $x\in E_+$ and all $n\in\mathbb{N}$ with $n\chi(y)\geq\widehat{\chi}(x)$.
+\end{enumerate}
+If $E$ is a Banach lattice and $I$ is closed, then every lattice homomorphism $I\to\mathbb{R}$ is
+bounded.
+\end{lemma}
+
+\begin{proof}
+\uses{prop:lattice-homomorphisms, prop:positive-operators, lem:additive-extension, prop:vector-lattice-rules}
+(1) Lattice homomorphisms are positive (Proposition~\ref{prop:lattice-homomorphisms}). For
+$y\in I$ with $0\leq y\leq x$ we have $0\leq\chi(y)\leq\|\chi\|\,\|y\|\leq\|\chi\|\,\|x\|$, so
+$0\leq\widehat{\chi}(x)\leq\|\chi\|\,\|x\|$; and $\widehat{\chi}(x)=\chi(x)$ if $x\in I$ and
+$x\geq0$.
+
+Let $x,z\in E_+$. If $y,w\in I$ with $0\leq y\leq x$ and $0\leq w\leq z$, then
+$0\leq y+w\leq x+z$ and $y+w\in I$, so $\chi(y)+\chi(w)\leq\widehat{\chi}(x+z)$. Hence
+$\widehat{\chi}(x)+\widehat{\chi}(z)\leq\widehat{\chi}(x+z)$. Conversely, let $v\in I$ with
+$0\leq v\leq x+z$. By Proposition~\ref{prop:vector-lattice-rules}(6) we have $v=y+w$ with
+$0\leq y\leq x$ and $0\leq w\leq z$. Since $y$ and $w$ are at most $v$, they belong to $I$, and
+$\chi(v)=\chi(y)+\chi(w)\leq\widehat{\chi}(x)+\widehat{\chi}(z)$. So $\widehat{\chi}$ is additive
+on $E_+$. By Lemma~\ref{lem:additive-extension} it extends to a positive linear functional
+$\widehat{\chi}$ on $E$, and the extension is unique because $E=E_+-E_+$. If $x\in I$, then
+$x^+,x^-\in I$, and $\widehat{\chi}(x)=\chi(x^+)-\chi(x^-)=\chi(x)$. For $x\in E$ we have
+$|\widehat{\chi}(x)|\leq\widehat{\chi}(|x|)\leq\|\chi\|\,\|x\|$. So $\widehat{\chi}$ extends $\chi$
+and has the same norm.
+
+Let $x,z\in E$ with $x\wedge z=0$. If $\widehat{\chi}(x)>0$ and $\widehat{\chi}(z)>0$, there are
+$y,w\in I$ with $0\leq y\leq x$, $0\leq w\leq z$, $\chi(y)>0$, and $\chi(w)>0$. But
+$0\leq y\wedge w\leq x\wedge z=0$, so $\min\{\chi(y),\chi(w)\}=\chi(y\wedge w)=0$, a contradiction.
+So $\min\{\widehat{\chi}(x),\widehat{\chi}(z)\}=0$, and $\widehat{\chi}$ is a lattice homomorphism
+by Proposition~\ref{prop:lattice-homomorphisms}.
+
+(2) Let $\psi\colon E\to\mathbb{R}$ be a lattice homomorphism that extends $\chi$, and let
+$y\in I$ with $y\geq0$ and $\chi(y)>0$. Such a $y$ exists, since $\chi\neq0$ and
+$\chi(z)=\chi(z^+)-\chi(z^-)$ for $z\in I$. Let $x\in E_+$, and let $n\in\mathbb{N}$ with
+$n\chi(y)\geq\psi(x)$. Then $0\leq x\wedge ny\leq ny$, so $x\wedge ny\in I$, and
+\[
+ \chi(x\wedge ny)=\psi(x\wedge ny)=\min\{\psi(x),n\psi(y)\}=\min\{\psi(x),n\chi(y)\}=\psi(x).
+\]
+Since $0\leq x\wedge ny\leq x$, this gives $\psi(x)\leq\widehat{\chi}(x)$. On the other hand
+$\chi(v)=\psi(v)\leq\psi(x)$ for all $v\in I$ with $0\leq v\leq x$, so
+$\widehat{\chi}(x)\leq\psi(x)$. Hence $\psi=\widehat{\chi}$ on $E_+$, and therefore on $E$. In
+particular the formula for $\chi(x\wedge ny)$ holds for $\widehat{\chi}$.
+
+If $E$ is a Banach lattice and $I$ is closed, then $I$ is a Banach lattice, and positive linear
+functionals on it are bounded (Proposition~\ref{prop:positive-operators}).
+\end{proof}
+
+The zero functional can have several extensions: if $K$ is a compact Hausdorff space and $t\in K$, then
+the evaluation $f\mapsto f(t)$ is a lattice homomorphism on $C(K)$ that vanishes on the ideal
+$\{f\in C(K):f(t)=0\}$.
+
 \subsection{AM-spaces and Kakutani's theorem}\label{sec:am-spaces}
 
 \begin{definition}[AM-spaces, AL-spaces, and units]\label{def:am-space}
 \uses{def:banach-lattice, def:vector-lattice-ideal}
 \source{\cite[Definitions~II.7.1 and~II.8.1]{Schaefer1974};
-  \cite[Section~1.a]{LindenstraussTzafriri1979}; \cite[Definition~1.2.12]{MeyerNieberg1991};
-  \cite[Definition~II.7.1]{Schaefer1974}}
+  \cite[Section~1.a]{LindenstraussTzafriri1979}; \cite[Definition~1.2.12]{MeyerNieberg1991}}
 A Banach lattice $E$ is an \emph{AM-space} if $\|x\vee y\|=\max\{\|x\|,\|y\|\}$ for all
 $x,y\in E_+$, and an \emph{AL-space} if $\|x+y\|=\|x\|+\|y\|$ for all $x,y\in E_+$.
 
@@ -576,6 +644,29 @@ and $g\circ\psi\circ\varphi=g$ for all $f\in C(K)$ and $g\in C(L)$, so $\varphi$
 inverse to each other. In particular $K$ is unique up to homeomorphism.
 \end{proof}
 
+\begin{corollary}[Real lattice homomorphisms on spaces of continuous functions]\label{cor:real-homomorphisms-continuous-functions}
+\uses{def:regular-operator, ex:banach-lattices}
+\origin{\cite[Theorem~2.33, pp.~108--109]{AliprantisBurkinshaw2006}}
+Let $K$ be a compact Hausdorff space and $\chi\colon C(K)\to\mathbb{R}$ a nonzero lattice
+homomorphism. Then $\chi(1)>0$, and there is a unique point $t\in K$ with $\chi(f)=\chi(1)f(t)$ for
+every $f\in C(K)$. Conversely, for $c>0$ and $t\in K$ the map $f\mapsto cf(t)$ is a nonzero lattice
+homomorphism $C(K)\to\mathbb{R}$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:kakutani-am, prop:lattice-homomorphisms}
+The last statement holds because the lattice operations of $C(K)$ are pointwise and $c>0$. Let
+$\chi$ be a nonzero lattice homomorphism. It is positive, and $|f|\leq\|f\|1$ for $f\in C(K)$, so
+$|\chi(f)|=\chi(|f|)\leq\|f\|\chi(1)$ by Proposition~\ref{prop:lattice-homomorphisms}. Since
+$\chi\neq0$, it follows that $\chi(1)>0$. Now $\chi(1)^{-1}\chi$ is a lattice homomorphism that maps
+$1$ to $1$. Apply Theorem~\ref{thm:kakutani-am} to it, with the space $C(L)=\mathbb{R}$ for a space
+$L$ with one point: a map $L\to K$ is a point of $K$.
+\end{proof}
+
+The corollary refers to the order of $C(K)$ only. For every complete lattice norm on $C(K)$, all
+lattice homomorphisms $C(K)\to\mathbb{R}$ are bounded (Proposition~\ref{prop:positive-operators}), and
+the nonzero ones are the positive multiples of the evaluations at the points of $K$.
+
 \begin{proposition}[Duality of AM- and AL-spaces]\label{prop:am-al-duality}
 \uses{def:am-space, thm:dual-banach-lattice}
 \source{\cite[Proposition~1.4.7]{MeyerNieberg1991};
@@ -611,6 +702,91 @@ all disjoint $x,y\in E_+$. Then there are a measure space $(\Omega,\mu)$ and an 
 lattice isomorphism of $E$ onto $L^p(\mu)$. In particular, every AL-space is of the form
 $L^1(\mu)$. The theorem is given here without proof.
 \end{theorem}
+
+\subsection{Atoms}\label{sec:lattice-atoms}
+
+\begin{definition}[Atoms and atomless vector lattices]\label{def:atomless-vector-lattice}
+\uses{def:vector-lattice, def:vector-lattice-ideal, prop:vector-lattice-rules}
+\origin{\cite[Exercise~II.7, p.~143]{Schaefer1974};
+  \cite[Section~2.2, Exercise~5, p.~111]{AliprantisBurkinshaw2006}}
+Let $E$ be a vector lattice. An \emph{atom} of $E$ is an element $a\in E_+$ with $a\neq0$ such that
+every $x\in E$ with $0\leq x\leq a$ is a real multiple of $a$. Then $x=ta$ with $0\leq t\leq1$, and
+the principal ideal $E_a$ consists of the real multiples of $a$, since $n^{-1}x^+$ and $n^{-1}x^-$
+belong to $[0,a]$ if $|x|\leq na$. The vector lattice $E$ is \emph{atomless} if it has no atoms.
+\end{definition}
+
+Sometimes the word atom stands for the condition on disjoint elements in the next proposition. In
+an Archimedean vector lattice, and so in every normed vector lattice, the two conditions are
+equivalent.
+
+\begin{proposition}[Atoms and disjoint elements]\label{prop:atoms-disjoint-elements}
+\uses{def:atomless-vector-lattice, def:vector-lattice}
+\origin{\cite[Section~2.2, Exercise~5, p.~111]{AliprantisBurkinshaw2006}}
+Let $E$ be an Archimedean vector lattice and $a\in E_+$ with $a\neq0$. Then $a$ is an atom of $E$ if
+and only if there are no nonzero elements $x,y\in[0,a]$ with $x\wedge y=0$.
+\end{proposition}
+
+\begin{proof}
+\uses{def:atomless-vector-lattice, prop:vector-lattice-rules}
+If $a$ is an atom, then nonzero elements $x,y\in[0,a]$ are of the form $x=sa$ and $y=ta$ with
+$s,t>0$, and $x\wedge y=\min\{s,t\}a\neq0$.
+
+Conversely, suppose that there are no such $x$ and $y$, and let $x\in[0,a]$. Let $t\geq0$ be a real
+number, $u=(x-ta)^+$, and $v=(1+t)^{-1}(ta-x)^+$. Then $0\leq u\leq x\leq a$ and
+$0\leq v\leq(1+t)^{-1}ta\leq a$. Moreover $v\leq(ta-x)^+=(x-ta)^-$, so $u\wedge v=0$ by
+Proposition~\ref{prop:vector-lattice-rules}(1). Hence $u=0$ or $v=0$, that is, $x\leq ta$ or
+$ta\leq x$. Let $s$ be the infimum of the numbers $t\geq0$ with $x\leq ta$; the number $1$ is one of
+them. For every $n\in\mathbb{N}$ we have $x\leq(s+\frac1n)a$, and $(s-\frac1n)a\leq x$, because
+either $s-\frac1n<0$ or $s-\frac1n$ is not one of these numbers. So $n|x-sa|\leq a$ for all
+$n\in\mathbb{N}$. Since $E$ is Archimedean, $|x-sa|\leq0$ and $x=sa$.
+\end{proof}
+
+\begin{proposition}[Atoms of spaces of continuous functions and of sums]\label{prop:atomless-continuous-functions}
+\uses{def:atomless-vector-lattice, def:vector-lattice-ideal, ex:banach-lattices, def:accumulation-point, def:lp-sum}
+\origin{\cite[Section~II.3, Example~2, p.~67]{Schaefer1974}}
+\begin{enumerate}
+\item Let $K$ be a compact Hausdorff space. The atoms of $C(K)$ are the functions that are positive
+at one isolated point of $K$ and $0$ at all other points of $K$. So $C(K)$ is atomless if and only
+if $K$ has no isolated point.
+\item Let $(E_i)_{i\in I}$ be a family of vector lattices, and let $E$ be an ideal of the vector
+lattice $\prod_{i\in I}E_i$, with the coordinatewise order, that contains every family with at most
+one nonzero coordinate. The atoms of $E$ are the families that have exactly one nonzero coordinate
+$a_i$ and for which $a_i$ is an atom of $E_i$. So $E$ is atomless if and only if $E_i$ is atomless
+for every $i\in I$.
+\item Let $(E_i)_{i\in I}$ be a family of Banach lattices. With the coordinatewise order, its
+$c_0$-sum and its $\ell^p$-sum for $1\leq p\leq\infty$ are ideals as in (2). So each of these sums is
+atomless if and only if $E_i$ is atomless for every $i\in I$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:atomless-vector-lattice, thm:compact-normal, thm:urysohn-lemma, prop:lp-sum-rules}
+(1) Let $t$ be an isolated point of $K$ and $c>0$. The function $a$ with $a(t)=c$ and $a(s)=0$ for
+$s\neq t$ is continuous, and every function $f$ with $0\leq f\leq a$ is $c^{-1}f(t)a$. So $a$ is an
+atom. Conversely, let $a$ be an atom of $C(K)$, and choose $t\in K$ with $a(t)>0$. Let $s\in K$ with
+$s\neq t$. The space $K$ is normal (Theorem~\ref{thm:compact-normal}), so by
+Theorem~\ref{thm:urysohn-lemma} there is a continuous function $g\colon K\to[0,1]$ with $g(t)=1$ and
+$g(s)=0$. Then $0\leq ga\leq a$, so $ga=ra$ for some $r\in\mathbb{R}$. At $t$ this gives $r=1$, and
+then at $s$ it gives $a(s)=0$. So $a$ vanishes outside $\{t\}$, and $\{t\}=\{s\in K:a(s)>0\}$ is open.
+
+(2) Let $a=(a_i)$ be an atom of $E$, and choose $i$ with $a_i\neq0$. The family $b$ with $b_i=a_i$
+and $b_j=0$ for $j\neq i$ belongs to $E$, and $0\leq b\leq a$, so $b=ra$ for some $r\in\mathbb{R}$.
+The $i$th coordinate gives $r=1$, so $a=b$. If $y\in E_i$ and $0\leq y\leq a_i$, then the family with
+the $i$th coordinate $y$ and all others $0$ belongs to $[0,a]$, so it is a multiple of $a$, and $y$ is
+a multiple of $a_i$. So $a_i$ is an atom of $E_i$.
+
+Conversely, let $a_i$ be an atom of $E_i$, and let $a$ be the family with the $i$th coordinate $a_i$
+and all others $0$. It belongs to $E$. If $y\in E$ and $0\leq y\leq a$, then $y_j=0$ for $j\neq i$ and
+$y_i=ra_i$ for some $r\in\mathbb{R}$, so $y=ra$. Hence $a$ is an atom of $E$.
+
+(3) These sums are linear subspaces of the product
+(Proposition~\ref{prop:lp-sum-rules}(5)), and they contain the families with at most one nonzero
+coordinate. If $|x_i|\leq|y_i|$ for all $i$, then $\|x_i\|\leq\|y_i\|$ for all $i$, so $x$ belongs to
+each of them that contains $y$.
+\end{proof}
+
+For example, $C([0,1])$ is atomless, and the atoms of $c_0$ and of $\ell^p$ are the elements $te_n$
+with $t>0$ and $n\in\mathbb{N}$.
 
 \subsection{The calculus of homogeneous functions}\label{sec:homogeneous-calculus}
 
@@ -1009,6 +1185,79 @@ Theorem~\ref{thm:dini-normal-cone}.
 
 By Theorem~\ref{thm:order-continuous-norm}(2), a closed vector sublattice of a Banach lattice
 with order continuous norm has order continuous norm.
+
+\begin{theorem}[Order continuous norms and copies of $\ell^\infty$]\label{thm:order-continuity-ell-infinity}
+\uses{def:order-continuous-norm, def:vector-lattice, def:regular-operator, def:vector-lattice-ideal, ex:banach-lattices}
+\origin{\cite[Theorem~4.51, p.~227]{AliprantisBurkinshaw2006}; see also \cite[Corollary~4]{Chen2006}}
+Let $E$ be a $\sigma$-Dedekind complete Banach lattice. The norm of $E$ is order continuous if and
+only if no closed vector sublattice of $E$ is lattice isomorphic to $\ell^\infty$. If the norm of $E$
+is not order continuous, then there are a lattice homomorphism $V\colon\ell^\infty\to E$ and real
+numbers $C\geq\delta>0$ with $\delta\|t\|\leq\|Vt\|\leq C\|t\|$ for all $t\in\ell^\infty$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:order-continuous-norm, prop:vector-lattice-rules, lem:l-group-distributive, lem:additive-extension, prop:lattice-homomorphisms, prop:positive-operators, prop:lattice-norm}
+\source{\cite[Theorem~4.51]{AliprantisBurkinshaw2006}}
+Let the norm of $E$ be order continuous, and suppose that $V\colon\ell^\infty\to F$ is a lattice
+isomorphism onto a closed vector sublattice $F$ of $E$. Then $F$ is a Banach lattice, and the
+positive map $V^{-1}\colon F\to\ell^\infty$ is bounded (Proposition~\ref{prop:positive-operators}).
+The elements $Ve_n$, where $e_n$ are the unit vectors, are pairwise disjoint and lie between $0$ and
+the image of the constant sequence $1$. So $\|Ve_n\|\to0$ by
+Theorem~\ref{thm:order-continuous-norm}(3). But $1=\|e_n\|\leq\|V^{-1}\|\,\|Ve_n\|$ for all $n$, a
+contradiction.
+
+Now suppose that the norm of $E$ is not order continuous. By
+Theorem~\ref{thm:order-continuous-norm}(3) there is an order bounded sequence of pairwise disjoint
+elements of $E_+$ that does not converge to $0$ in norm. After passing to a subsequence we have
+pairwise disjoint $x_1,x_2,\dots$ in $E_+$, an element $x\in E_+$ with $x_n\leq x$ for all $n$, and
+$\delta>0$ with $\|x_n\|\geq\delta$ for all $n$. For $t=(t_n)\in\ell^\infty$ with $t\geq0$ let
+$s_n(t)=t_1x_1+\dots+t_nx_n$. The elements $t_kx_k$ are pairwise disjoint, so by
+Proposition~\ref{prop:vector-lattice-rules}(4) and~(5) and induction
+\[
+ s_n(t)=t_1x_1\vee\dots\vee t_nx_n\leq\|t\|x .
+\]
+The sequence $(s_n(t))_n$ is increasing and order bounded, so it has a supremum $Vt$ in $E$, which is
+also the supremum of the elements $t_kx_k$ with $k\in\mathbb{N}$.
+
+Let $t,t'\geq0$ in $\ell^\infty$. Then $s_n(t+t')=s_n(t)+s_n(t')\leq Vt+Vt'$ for all $n$, so
+$V(t+t')\leq Vt+Vt'$. If $m\leq n$, then $s_m(t)+s_n(t')\leq s_n(t+t')\leq V(t+t')$. Taking the
+supremum first over $n$ and then over $m$ we get $Vt+Vt'\leq V(t+t')$
+(Lemma~\ref{lem:l-group-distributive}). So $V$ is additive on the positive elements of $\ell^\infty$,
+and by Lemma~\ref{lem:additive-extension} it extends to a positive linear map
+$V\colon\ell^\infty\to E$.
+
+Let $t\wedge t'=0$. Then $t_kx_k\wedge t'_lx_l=0$ for all $k,l\in\mathbb{N}$: for $k=l$ one of the
+numbers $t_k,t'_k$ is $0$, and for $k\neq l$ the elements $x_k$ and $x_l$ are disjoint. Two
+applications of Lemma~\ref{lem:l-group-distributive} show that $Vt\wedge Vt'$ is the supremum of these
+elements, so $Vt\wedge Vt'=0$. By Proposition~\ref{prop:lattice-homomorphisms}, $V$ is a lattice
+homomorphism.
+
+For $t\in\ell^\infty$ and $k\in\mathbb{N}$ we have $|t_k|x_k\leq V|t|=|Vt|\leq\|t\|x$, so
+$\delta|t_k|\leq\|Vt\|\leq\|x\|\,\|t\|$. Hence $\delta\|t\|\leq\|Vt\|\leq C\|t\|$ with $C=\|x\|$, and
+$C\geq\|x_1\|\geq\delta$. So $V$ is injective, and its range is complete, hence closed. The range is a
+vector sublattice, and $V$ is a lattice isomorphism of $\ell^\infty$ onto it.
+\end{proof}
+
+\begin{corollary}[Separable Banach lattices]\label{cor:separable-order-continuous-norm}
+\uses{def:order-continuous-norm, def:vector-lattice, def:separable}
+\origin{\cite[Corollary~4.52, p.~228]{AliprantisBurkinshaw2006}}
+Every separable $\sigma$-Dedekind complete Banach lattice has an order continuous norm.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:order-continuity-ell-infinity, prop:separable-spaces, thm:cantor-cardinality}
+Let $E$ be a $\sigma$-Dedekind complete Banach lattice whose norm is not order continuous, and let $V$
+and $\delta$ be as in Theorem~\ref{thm:order-continuity-ell-infinity}. For $A\subseteq\mathbb{N}$ let
+$1_A\in\ell^\infty$ be the characteristic function of $A$. If $A\neq B$, then
+$\|V1_A-V1_B\|\geq\delta\|1_A-1_B\|=\delta$, so the open balls with radius $\delta/2$ about the
+elements $V1_A$ are pairwise disjoint. By Theorem~\ref{thm:cantor-cardinality} there are uncountably
+many of them, so $E$ is not separable (Proposition~\ref{prop:separable-spaces}(5)).
+\end{proof}
+
+In these two results $\sigma$-Dedekind completeness cannot be omitted. The Banach lattice $C([0,1])$ is
+separable (Proposition~\ref{prop:separability-classical}), so by the same argument no closed vector
+sublattice of it is lattice isomorphic to $\ell^\infty$, but its norm is not order
+continuous (see Example~\ref{ex:order-continuity}).
 
 \begin{proposition}[Monotone completeness]\label{prop:monotonically-complete}
 \uses{def:order-continuous-norm, thm:dual-banach-lattice}
@@ -1575,6 +1824,31 @@ Lindenstrauss and Tzafriri \cite{LindenstraussTzafriri1979}, and Schaefer. The t
 characterisations of KB-spaces after Theorem~\ref{thm:kb-space} are in
 \cite[Theorem~4.60]{AliprantisBurkinshaw2006}.
 
+Aliprantis and Burkinshaw attribute Theorem~\ref{thm:order-continuity-ell-infinity} to a paper of
+Lozanovskii and Mekler of 1967 \cite{LozanovskiiMekler1967} and to the paper of Meyer-Nieberg of 1973
+\cite{MeyerNieberg1973}; the proof here is the one in their book
+\cite[Theorem~4.51, pp.~227--228]{AliprantisBurkinshaw2006}, which also contains
+Corollary~\ref{cor:separable-order-continuous-norm}
+\cite[Corollary~4.52, p.~228]{AliprantisBurkinshaw2006}. If a Banach lattice has a closed vector
+sublattice that is lattice isomorphic to $\ell^\infty$, then for every $\varepsilon>0$ there are such
+a sublattice $F$ and a lattice isomorphism $T\colon\ell^\infty\to F$ with
+$\|T\|\,\|T^{-1}\|\leq1+\varepsilon$. This was shown by Chen in 2006 \cite[Theorem~3]{Chen2006}.
+
+In Schaefer's book of 1974 the atoms of an Archimedean vector lattice are the positive elements whose
+principal ideal has dimension one \cite[Exercise~II.7, p.~143]{Schaefer1974}, and the minimal ideals of
+$C(K)$ are described by the isolated points of $K$
+\cite[Section~II.3, Example~2, p.~67]{Schaefer1974}. Aliprantis and Burkinshaw call such elements
+discrete vectors, and they use the word atom for the condition of
+Proposition~\ref{prop:atoms-disjoint-elements}
+\cite[Section~2.2, Exercise~5, p.~111]{AliprantisBurkinshaw2006}. Their book also contains
+Corollary~\ref{cor:real-homomorphisms-continuous-functions}
+\cite[Theorem~2.33]{AliprantisBurkinshaw2006}, and it shows that the formula of
+Lemma~\ref{lem:character-ideal-extension} gives the smallest positive extension of a positive operator
+on an ideal, if there is a positive extension \cite[Theorem~1.30]{AliprantisBurkinshaw2006}. For closed ideals of Banach lattices,
+Lemma~\ref{lem:character-ideal-extension}(1) is in a preprint of Lupini of 2026 on projective Banach
+lattices \cite[Lemma~2.2]{LupiniRenormings2026}, which has not been refereed. The uniqueness in part (2)
+is not stated there.
+
 On eigenvectors of positive maps, the book of Arendt and others of 1986 has a statement similar to
 Lemma~\ref{lem:phase-powers}, with the moduli in place of the elements $\varphi(z)$
 \cite[Lemma~C-III.3.11]{ArendtEtAl1986}, and it shows for bounded semigroups of positive maps on
@@ -1632,8 +1906,20 @@ Kudryashov); \texttt{Mathlib/MeasureTheory/Function/LpOrder.lean} (by R\'emy Deg
 Carneiro, Yury Kudryashov, and Heather Macbeth); and
 \texttt{Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean} (by Kim Morrison and Heather
 Macbeth). Mathlib treats lattice ordered groups, in multiplicative and in additive notation,
-and has no name for vector lattices or Banach lattices. The theorems on operators between
-vector lattices and the representation theorems were not found in either library. The
-$C_0$-semigroups are linked to Tau Ceti, to the files
+and has no name for vector lattices or Banach lattices. The extension of a positive functional
+from the nonnegative functions to all functions, on the space of the continuous functions with
+compact support, is in \nolinkurl{Mathlib/Topology/ContinuousMap/CompactlySupported.lean} (by
+Yoh Tanimoto), and the points of a compact Hausdorff space as the characters of its algebra
+of continuous functions are in \nolinkurl{Mathlib/Topology/ContinuousMap/Ideals.lean} (by Jireh
+Loreaux). Spaces without isolated points are the perfect spaces of
+\nolinkurl{Mathlib/Topology/Perfect.lean} (by Felix Weilacher). The other links point to Tau Ceti: to
+\nolinkurl{TauCeti/Analysis/Normed/Order/OrderUnit.lean} for order units, the norm of an order unit,
+and positive linear maps between spaces with such norms; to
+\nolinkurl{TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean} for the positive part of an
+order bounded functional on the continuous functions with compact support; to
+\nolinkurl{TauCeti/Analysis/Convex/Cone/PositiveDual.lean} for the statement that the positive
+continuous functionals determine the order; and to
 \texttt{TauCeti/Analysis/Semigroups/Basic.lean} and
-\texttt{TauCeti/Analysis/Semigroups/Generator/Basic.lean}.
+\texttt{TauCeti/Analysis/Semigroups/Generator/Basic.lean} for the $C_0$-semigroups. Lattice
+homomorphisms between vector lattices, atoms of vector lattices, the representation theorems, and order
+continuous norms were not found in either library.

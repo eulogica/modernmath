@@ -18,6 +18,11 @@
       are treated in the area [Approximations and expansions](41-XX), and
       [Gaussian elimination](15-linear-algebra/14-gaussian-elimination) in the area
       [Linear and multilinear algebra](15-XX).
+    - >-
+      The first pages of this area are about curves that are described by control points:
+      [Bézier curves](65-numerical-analysis/01-bezier-curves) and
+      [B-spline curves](65-numerical-analysis/02-b-spline-curves). Computer-aided design and
+      computer graphics use them.
 65Axx:
   title: Tables in numerical analysis
   topics: MSC2020 subjects
@@ -48,15 +53,24 @@
       random numbers, stochastic differential equations, particle methods, and Markov chains.
 65Dxx:
   title: Numerical approximation and computational geometry (primarily algorithms)
-  topics: MSC2020 subjects
+  topics: Bézier curves and B-spline curves
   description: >-
-    Numerical approximation and computational geometry (primarily algorithms): the sub-area
-    65Dxx of MSC2020 and its subjects.
+    Numerical approximation and computational geometry: Bézier curves, B-spline curves, and
+    the other subjects of the sub-area 65Dxx of MSC2020.
   about:
     - >-
       This sub-area is for numerical approximation and computational geometry: interpolation,
       splines, smoothing, computer-aided design, special functions, and numerical
       differentiation and integration.
+    - >-
+      A [Bézier curve](65-numerical-analysis/01-bezier-curves) is a polynomial curve given by
+      a sequence of control points, and its points are found by repeated linear interpolation.
+      A [B-spline curve](65-numerical-analysis/02-b-spline-curves) consists of several such
+      pieces that fit together smoothly.
+    - >-
+      Splines as functions, and interpolation by
+      [splines](41-approximations-and-expansions/06-spline-interpolation), are treated in the
+      area [Approximations and expansions](41-XX).
 65Exx:
   title: Numerical methods in complex analysis (potential theory, etc.)
   topics: MSC2020 subjects

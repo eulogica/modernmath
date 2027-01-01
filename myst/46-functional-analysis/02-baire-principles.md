@@ -4,8 +4,8 @@
 Completeness enters the theory of Banach spaces mostly through the Baire
 category theorem ({prf:ref}`thm-baire-category`). It yields the uniform
 boundedness principle and the open mapping theorem, with its consequences the
-inverse mapping and closed graph theorems. These, together with the Hahn–Banach
-theorem ([](#sec-hahn-banach)), are the three basic principles of the
+inverse mapping and closed graph theorems. These, together with the [Hahn–Banach
+theorem](#sec-hahn-banach), are the three basic principles of the
 theory. The second half of the section concerns complemented subspaces, which
 are the closed subspaces that split off as direct summands.
 
