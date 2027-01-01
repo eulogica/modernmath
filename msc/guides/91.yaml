@@ -10,6 +10,9 @@
       This area is for the mathematics of decisions and of society: games with two or more
       players, economic models with preferences, markets, and equilibria, sociology and
       psychology, and actuarial and financial mathematics.
+    - >-
+      [Arrow's impossibility theorem](91-game-theory-economics/01-arrow-theorem)
+      concerns the choice of a collective ranking from the rankings of individual voters.
 91Axx:
   title: Game theory
   topics: games, equilibria, and repeated games
@@ -23,14 +26,20 @@
       games, incomplete information, and combinatorial and algorithmic game theory.
 91Bxx:
   title: Mathematical economics
-  topics: MSC2020 subjects
+  topics: social choice and Arrow's impossibility theorem
   description: >-
-    Mathematical economics: the sub-area 91Bxx of MSC2020 and its subjects.
+    How can a group rank alternatives? Arrow's impossibility theorem relates unanimous
+    comparisons and independence of irrelevant alternatives to dictatorship.
   about:
     - >-
-      This sub-area is for mathematical economics: decision theory and preferences, voting and
-      social choice, utility, markets and auctions, production, general equilibrium, growth,
-      macroeconomic models, and matching.
+      In social choice, a voting rule can turn individual rankings into a collective
+      ranking. [Arrow's impossibility theorem](91-game-theory-economics/01-arrow-theorem)
+      shows why a finite nonempty electorate cannot rank a finite set of at least three alternatives
+      without a dictator if all strict rankings are allowed, the output is a strict
+      ranking, and the rule respects unanimity and independence of irrelevant alternatives.
+    - >-
+      Mathematical economics also covers utility, markets and auctions, production,
+      general equilibrium, growth, macroeconomic models, and matching.
 91Cxx:
   title: "Social and behavioral sciences: general topics"
   topics: MSC2020 subjects

@@ -19295,3 +19295,10 @@ M0BN thm:minkowski-second-theorem-euclidean
 M0BO lem:lattice-points-in-balls
 M0BP sec:examples-of-determinants-of-subgroups
 M0BQ ex:determinants-of-subgroups-of-lattices
+ZH01 sec:arrow-theorem
+ZH02 def:ranking-rule
+ZH03 prop:ranking-comparisons
+ZH04 def:pivotal-voter
+ZH05 lem:pivotal-coordinates
+ZH06 lem:ranking-pivots
+ZH07 thm:arrow-impossibility
