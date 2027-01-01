@@ -384210,6 +384210,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.card_sftAdmissibleWords",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "cor:number-of-admissible-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.card_sftAdmissibleWords_le_mul_languageCount",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",

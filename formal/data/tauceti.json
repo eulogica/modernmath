@@ -57508,6 +57508,14 @@
    "start": 160,
    "kind": "theorem"
   },
+  "TauCeti.card_sftAdmissibleWords": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 265,
+   "end": 270,
+   "start": 263,
+   "kind": "theorem"
+  },
   "TauCeti.card_sftAdmissibleWords_le_mul_languageCount": {
    "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
    "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
