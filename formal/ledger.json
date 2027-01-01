@@ -67058,6 +67058,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousAffineEquiv.intrinsicFrontier_image",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAffineEquiv.intrinsicInterior_image",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousAlternatingMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Alternating/Basic.lean",
@@ -72541,7 +72567,8 @@
   "kind": "def",
   "line": 53,
   "labels": [
-   "def:convex-set"
+   "def:convex-set",
+   "thm:convexity-of-the-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -72574,6 +72601,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:interior-and-closure-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.closure_interior_eq_closure_of_nonempty_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "prop:interior-and-closure-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.closure_subset_image_homothety_interior_of_one_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "prop:dilations-about-an-interior-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.closure_subset_interior_image_homothety_of_one_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "prop:dilations-about-an-interior-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.combo_interior_closure_mem_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:segments-into-the-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.condExp_mem",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
@@ -72594,6 +72686,32 @@
   "line": 37,
   "labels": [
    "thm:star-convex-contractible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.convexHull_union",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Join.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:convex-hull-of-a-union"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.convexJoin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Join.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:properties-of-the-convex-join"
   ],
   "sha256": null,
   "group": 2,
@@ -72678,6 +72796,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.interior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "prop:interior-and-closure-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.interior_closure_eq_interior_of_nonempty_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "prop:interior-and-closure-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.isPathConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/PathConnected.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:convex-sets-locally-path-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.lipschitzOnWith_of_nnNorm_deriv_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
@@ -72724,6 +72881,19 @@
   "line": 89,
   "labels": [
    "prop:boundaries-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.openSegment_intrinsicInterior_intrinsicClosure_subset_intrinsicInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "thm:segments-into-the-relative-interior"
   ],
   "sha256": null,
   "group": 2,
@@ -74569,6 +74739,58 @@
   "line": 44,
   "labels": [
    "thm:order-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Delone.DeloneSet",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean",
+  "kind": "structure",
+  "line": 66,
+  "labels": [
+   "def:delone-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Delone.DeloneSet.eq_of_mem_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:properties-of-delone-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Delone.DeloneSet.mapBilipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean",
+  "kind": "def",
+  "line": 148,
+  "labels": [
+   "prop:images-of-delone-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Delone.DeloneSet.mapIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "prop:images-of-delone-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -113769,6 +113991,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.convexHull_subset_affineSpan_isVisible",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Visible.lean",
+  "kind": "lemma",
+  "line": 184,
+  "labels": [
+   "thm:number-of-visible-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.exists_closed_singleton",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -122143,6 +122378,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpen.convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:open-and-closed-convex-hulls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpen.dense_of_preimage_smul_invariant",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/Transitive.lean",
@@ -127224,6 +127472,45 @@
   "line": 115,
   "labels": [
    "thm:kleitman-correlation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsVisible",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Visible.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:visibility-past-a-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsVisible.mem_convexHull_isVisible",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Visible.lean",
+  "kind": "lemma",
+  "line": 150,
+  "labels": [
+   "thm:visible-points-of-a-convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsVisible.of_convexHull_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Visible.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "thm:visible-points-of-a-convex-hull"
   ],
   "sha256": null,
   "group": 2,
@@ -164801,7 +165088,8 @@
   "kind": "lemma",
   "line": 100,
   "labels": [
-   "prop:maximal-separated-sets"
+   "prop:maximal-separated-sets",
+   "thm:existence-of-delone-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -217358,6 +217646,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.Finite.isClosed_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 375,
+  "labels": [
+   "prop:compact-hulls-of-finite-unions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.Finite.isCompact",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -217378,6 +217679,19 @@
   "line": 479,
   "labels": [
    "prop:compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.isCompact_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:compact-hulls-of-finite-unions"
   ],
   "sha256": null,
   "group": 2,
@@ -217651,6 +217965,19 @@
   "line": 207,
   "labels": [
    "prop:flow-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Nonempty.intrinsicInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 477,
+  "labels": [
+   "thm:existence-of-relative-interior-points"
   ],
   "sha256": null,
   "group": 2,
@@ -224126,6 +224453,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StarConvex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Star.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:star-shaped-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StarConvex.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Star.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "prop:operations-on-star-shaped-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StarConvex.affine_image",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Star.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "prop:operations-on-star-shaped-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StarConvex.affine_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Star.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "prop:operations-on-star-shaped-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StarConvex.contractibleSpace",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Contractible.lean",
@@ -224133,6 +224512,32 @@
   "line": 27,
   "labels": [
    "thm:star-convex-contractible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StarConvex.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Star.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:operations-on-star-shaped-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StarConvex.smul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Star.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:operations-on-star-shaped-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -257138,13 +257543,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "closedConvexHull_closure_eq_closedConvexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "prop:open-and-closed-convex-hulls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "closedConvexHull_eq_closure_convexHull",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Topology.lean",
   "kind": "theorem",
   "line": 351,
   "labels": [
-   "cor:closed-convex-hull-compact"
+   "cor:closed-convex-hull-compact",
+   "prop:open-and-closed-convex-hulls"
   ],
   "sha256": null,
   "group": 2,
@@ -257471,6 +257890,19 @@
   "line": 361,
   "labels": [
    "prop:finitely-many-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "closure_sdiff_intrinsicInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 415,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
   ],
   "sha256": null,
   "group": 2,
@@ -260011,6 +260443,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexHull_insert",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Join.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:convex-hull-of-a-union"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexHull_min",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Hull.lean",
@@ -260024,6 +260469,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexHull_union",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Join.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:convex-hull-of-a-union"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexHull_union_neg_eq_absConvexHull",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
@@ -260031,6 +260489,71 @@
   "line": 323,
   "labels": [
    "prop:balanced-hulls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexJoin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Join.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:convex-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexJoin_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Join.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:properties-of-the-convex-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexJoin_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Join.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:properties-of-the-convex-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexJoin_empty_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Join.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:properties-of-the-convex-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexJoin_subset_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Join.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:properties-of-the-convex-join"
   ],
   "sha256": null,
   "group": 2,
@@ -262624,6 +263147,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_convex_convex_compl_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StoneSeparation.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:stone-separation-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_countable_lowerSemicontinuous_isLUB",
   "source": "mathlib",
   "file": "Mathlib/Topology/Semicontinuity/Lindelof.lean",
@@ -262934,6 +263470,32 @@
   "line": 640,
   "labels": [
    "thm:orthonormal-basis-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_homeomorph_image_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/GaugeRescale.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:homeomorphisms-of-bounded-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_homeomorph_image_interior_closure_frontier_eq_unitBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/GaugeRescale.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "cor:compact-convex-sets-are-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -265488,7 +266050,21 @@
   "kind": "theorem",
   "line": 198,
   "labels": [
+   "prop:strict-separation-of-convex-sets",
    "thm:locally-convex-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "geometric_hahn_banach_of_nonempty_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:separation-from-a-set-with-interior-points"
   ],
   "sha256": null,
   "group": 2,
@@ -268181,6 +268757,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "interior_subset_intrinsicInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "interior_univ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Closure.lean",
@@ -268682,6 +269271,71 @@
   "line": 1070,
   "labels": [
    "lem:increments-bounded-by-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intrinsicFrontier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intrinsicInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intrinsicInterior_nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 490,
+  "labels": [
+   "thm:existence-of-relative-interior-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intrinsicInterior_prod_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intrinsicInterior_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
   ],
   "sha256": null,
   "group": 2,
@@ -269296,6 +269950,19 @@
   "labels": [
    "prop:initial-topologies",
    "prop:subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_intrinsicFrontier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
   ],
   "sha256": null,
   "group": 2,
@@ -273517,6 +274184,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "le_gauge_of_subset_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 637,
+  "labels": [
+   "lem:minkowski-functionals-of-bounded-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "le_gronwallBound_of_liminf_deriv_right_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
@@ -277019,6 +277699,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mul_gauge_le_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 605,
+  "labels": [
+   "lem:minkowski-functionals-of-bounded-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mul_inf",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
@@ -278175,6 +278868,19 @@
   "line": 166,
   "labels": [
    "thm:derivative-inverse-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "not_disjoint_segment_convexHull_triple",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StoneSeparation.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "lem:segments-between-opposite-edges"
   ],
   "sha256": null,
   "group": 2,
@@ -280151,6 +280857,19 @@
   "line": 85,
   "labels": [
    "thm:erdos-kaplansky"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_le_card_isVisible",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Visible.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "thm:number-of-visible-points"
   ],
   "sha256": null,
   "group": 2,
@@ -282666,6 +283385,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "starConvex_iInter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Star.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:operations-on-star-shaped-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "starConvex_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Star.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:operations-on-star-shaped-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "star_left_conjugate_le_conjugate",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Star/Basic.lean",
@@ -283028,6 +283773,19 @@
   "line": 52,
   "labels": [
    "def:convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "subset_convexJoin_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Join.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:properties-of-the-convex-join"
   ],
   "sha256": null,
   "group": 2,
@@ -286864,7 +287622,8 @@
   "kind": "theorem",
   "line": 84,
   "labels": [
-   "prop:closed-and-open-simplices"
+   "prop:closed-and-open-simplices",
+   "thm:existence-of-relative-interior-points"
   ],
   "sha256": null,
   "group": 2,
@@ -296251,6 +297010,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Convex.exists_forall_inner_le_and_exists_inner_lt_of_notMem_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Separation.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:proper-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Convex.exists_lipschitzWith_one_forall_inner_le_zero",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Projection/Minimal.lean",
@@ -296264,6 +297036,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Convex.exists_strongDual_forall_le_and_exists_lt_of_notMem_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Separation.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:proper-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Convex.exists_strongDual_ne_zero_forall_le_of_notMem_interior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Separation.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "cor:supporting-hyperplanes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Convex.frontier_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:interior-and-closure-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Convex.interior_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:interior-and-closure-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Convex.isClosed_iff_forall_isClosed_inter_closedBall",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean",
@@ -296271,6 +297095,19 @@
   "line": 251,
   "labels": [
    "thm:krein-smulian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Convex.locallyPathConnectedSpace'",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/PathConnected.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "prop:convex-sets-locally-path-connected"
   ],
   "sha256": null,
   "group": 2,
@@ -299110,6 +299947,19 @@
   "line": 60,
   "labels": [
    "cor:hypergraph-colouring-bounded-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Finset.isCompact_convexHull_biUnion",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "prop:compact-hulls-of-finite-unions"
   ],
   "sha256": null,
   "group": 2,
@@ -302779,6 +303629,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCompact.convexHull",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Caratheodory.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:hulls-of-compact-sets-in-finite-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompact.convexHull_extremePoints",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convex/MinkowskiCaratheodory.lean",
@@ -302786,6 +303649,19 @@
   "line": 85,
   "labels": [
    "cor:polytope-convex-hull-of-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_lineMap_mem_intrinsicFrontier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:relative-boundary-of-a-compact-convex-set"
   ],
   "sha256": null,
   "group": 2,
@@ -302812,6 +303688,32 @@
   "line": 110,
   "labels": [
    "thm:harnack-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.isGreatest_realSupportFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "prop:properties-of-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.isGreatest_widthFunction_sphere",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "thm:greatest-width-is-the-diameter"
   ],
   "sha256": null,
   "group": 2,
@@ -305104,6 +306006,19 @@
   "line": 540,
   "labels": [
    "prop:lp-sum-rearrangement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearIsometryEquiv.map_uniformSphereMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/Uniform/Sphere/Basic.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:invariant-probability-measure-on-the-sphere"
   ],
   "sha256": null,
   "group": 2,
@@ -322889,6 +323804,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Set.abs_realSupportFunction_sub_le_of_subset_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 420,
+  "labels": [
+   "prop:properties-of-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.convex_setOf_starConvex",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Star.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:convexity-of-the-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Set.hasC2HolderBoundary_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Holder/C2HolderBoundary/Basic.lean",
@@ -322967,6 +323908,149 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Set.meanWidth",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.meanWidth_add",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:properties-of-the-mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.meanWidth_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:properties-of-the-mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.meanWidth_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:properties-of-the-mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.meanWidth_convexHull",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "thm:properties-of-the-mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.meanWidth_eq_two_mul_integral_realSupportFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:properties-of-the-mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.meanWidth_image_affineIsometryEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:properties-of-the-mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.meanWidth_le_diam",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:properties-of-the-mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.meanWidth_mono",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:properties-of-the-mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.meanWidth_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:properties-of-the-mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.meanWidth_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/MeanWidth.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:properties-of-the-mean-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Set.powersetCard.sign_fin",
   "source": "tauceti",
   "file": "TauCeti/Order/Hom/PowersetCard.lean",
@@ -322987,6 +324071,84 @@
   "line": 228,
   "labels": [
    "thm:pairing-of-complementary-exterior-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.realSupportFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "def",
+  "line": 300,
+  "labels": [
+   "def:support-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.realSupportFunction_add_of_bddAbove",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 388,
+  "labels": [
+   "prop:operations-and-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.realSupportFunction_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 463,
+  "labels": [
+   "ex:support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.realSupportFunction_image_linearIsometryEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 456,
+  "labels": [
+   "prop:operations-and-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.realSupportFunction_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "prop:operations-and-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.realSupportFunction_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 404,
+  "labels": [
+   "prop:operations-and-support-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -323117,6 +324279,149 @@
   "line": 255,
   "labels": [
    "prop:vaught-invariant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:width-of-a-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction_add",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:properties-of-the-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:properties-of-the-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction_convexHull",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:properties-of-the-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction_eq_realSupportFunction_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:properties-of-the-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction_image_linearIsometryEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:properties-of-the-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction_mono",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:properties-of-the-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:properties-of-the-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:properties-of-the-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:properties-of-the-width"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.widthFunction_vadd",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Width.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:properties-of-the-width"
   ],
   "sha256": null,
   "group": 2,
@@ -323601,6 +324906,19 @@
   "line": 894,
   "labels": [
    "thm:poincare-lemma-for-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "StarConvex.smul_mono",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Star.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:operations-on-star-shaped-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -352848,6 +354166,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.isProbabilityMeasure_uniformSphereMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/Uniform/Sphere/Basic.lean",
+  "kind": "instance",
+  "line": 111,
+  "labels": [
+   "prop:invariant-probability-measure-on-the-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.le_renewalCountNat_iff",
   "source": "tauceti",
   "file": "TauCeti/Probability/Renewal/Count.lean",
@@ -353052,6 +354383,19 @@
   "line": 108,
   "labels": [
    "ex:ruin-probability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.support_uniformSphereMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/Uniform/Sphere/Basic.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:invariant-probability-measure-on-the-sphere"
   ],
   "sha256": null,
   "group": 2,
@@ -365396,6 +366740,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ball_add_smul_sub_subset_interior_of_forall_starConvex",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/Convex.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:closure-and-interior-of-star-shaped-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.banachMazurDist",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/BanachMazur.lean",
@@ -366350,6 +367707,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.closedBallHomeomorphOfFinrankEq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/Ball/Homeomorph.lean",
+  "kind": "def",
+  "line": 307,
+  "labels": [
+   "cor:compact-convex-sets-are-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.closure_finite_support_eq_tendsto_cofinite",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Lp/VanishingAtInfinity.lean",
@@ -366449,6 +367819,19 @@
   "line": 274,
   "labels": [
    "thm:hilbert-schmidt-integral-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.coe_convexClosedBallHomeomorph_mem_intrinsicFrontier_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 616,
+  "labels": [
+   "cor:compact-convex-sets-are-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -367250,6 +368633,19 @@
   "line": 122,
   "labels": [
    "thm:modular-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.convexClosedBallHomeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "def",
+  "line": 543,
+  "labels": [
+   "cor:compact-convex-sets-are-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -368838,6 +370234,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eq_zero_of_nonneg_of_mem_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:extension-beyond-relative-interior-points",
+   "thm:proper-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eq_zero_of_sum_eval_mul_cexp_eq_zero_of_injOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/SpecialFunctions/Exp/ExponentialPolynomial.lean",
@@ -369107,6 +370517,19 @@
   "line": 336,
   "labels": [
    "cor:hypersurface-sections-as-hyperplane-sections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eventually_add_smul_mem_of_mem_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "prop:extension-beyond-relative-interior-points"
   ],
   "sha256": null,
   "group": 2,
@@ -369910,6 +371333,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_homeomorph_image_eq_of_mem_interior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Gauge/Rescale.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:homeomorphisms-of-bounded-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_homogeneous_coordinate_certificate",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/MvPolynomial/Homogeneous/ProjectiveNullstellensatz.lean",
@@ -370385,6 +371821,19 @@
   "line": 253,
   "labels": [
    "rem:bessel-potential-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_mem_and_mem_openSegment_of_mem_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "cor:characterisation-of-relative-interior-points"
   ],
   "sha256": null,
   "group": 2,
@@ -371648,6 +373097,7 @@
   "kind": "theorem",
   "line": 267,
   "labels": [
+   "prop:convex-subsets-and-relative-interior",
    "prop:faces-of-a-polyhedron"
   ],
   "sha256": null,
@@ -374966,6 +376416,45 @@
   "line": 141,
   "labels": [
    "prop:potential-sphere-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.intrinsicInterior_inter",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 527,
+  "labels": [
+   "thm:relative-interior-of-an-intersection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.intrinsicInterior_mono_of_affineSpan_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.intrinsicInterior_mono_of_inter_intrinsicInterior_nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 515,
+  "labels": [
+   "prop:convex-subsets-and-relative-interior"
   ],
   "sha256": null,
   "group": 2,
@@ -378906,6 +380395,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mem_closure_convexHull_iff_forall_inner_le_supportFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:closed-convex-sets-and-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mem_complexProjectiveZeroLocus_iff_eval_affineChart",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Projectivization/ZeroLocus.lean",
@@ -378926,6 +380428,19 @@
   "line": 118,
   "labels": [
    "thm:unit-group-component"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_convexHull_insert",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Join.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "thm:convex-hull-of-a-union"
   ],
   "sha256": null,
   "group": 2,
@@ -379056,6 +380571,32 @@
   "line": 182,
   "labels": [
    "thm:kleinian-dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_intrinsicInterior_iff_eventually",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "def:relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_intrinsicInterior_iff_forall_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/Boundary.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:relative-interior-of-a-polyhedron"
   ],
   "sha256": null,
   "group": 2,
@@ -380140,6 +381681,19 @@
   "line": 166,
   "labels": [
    "lem:finite-sum-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_closedBallHomeomorphOfFinrankEq_eq_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/Ball/Homeomorph.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "cor:compact-convex-sets-are-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -384245,6 +385799,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.strictVoronoiCell",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Euclidean/StrictVoronoi.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:voronoi-cell"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.sub_weylGroup_smul_mem_posRootCone_of_dominantIntegral",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/DominantIntegral.lean",
@@ -384435,6 +386002,123 @@
   "line": 219,
   "labels": [
    "ex:convex-functions-of-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.supportFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "def:support-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.supportFunction_add_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:properties-of-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.supportFunction_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:properties-of-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.supportFunction_closure_convexHull",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:properties-of-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.supportFunction_convexHull",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:properties-of-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.supportFunction_eq_supportFunction_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:closed-convex-sets-and-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.supportFunction_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "ex:support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.supportFunction_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:properties-of-support-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.supportFunction_union",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SupportFunction.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:operations-and-support-functions"
   ],
   "sha256": null,
   "group": 2,

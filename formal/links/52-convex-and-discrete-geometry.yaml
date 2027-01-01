@@ -814,3 +814,517 @@ lem:twisted-moments-uniform:
       The inequality 2 / π * x ≤ sin x for 0 ≤ x ≤ π / 2, which the proof uses for s = 0. The declaration says nothing about the
       integral F(a, s) or about its bounds.
     checked: 2026-12-29
+
+def:relative-interior:
+  - decl: [intrinsicInterior, intrinsicFrontier]
+    match: general
+    note: >-
+      The intrinsic interior and the intrinsic frontier of a subset of an affine space with a topology, over any ring. Relatively open sets have no name there.
+    checked: 2026-12-31
+  - decl: TauCeti.mem_intrinsicInterior_iff_eventually
+    source: tauceti
+    match: related
+    note: >-
+      The description of the points of the relative interior by neighbourhoods in the ambient space, which the page gives after the definition.
+    checked: 2026-12-31
+
+prop:properties-of-the-relative-interior:
+  - decl: [interior_subset_intrinsicInterior, intrinsicInterior_subset, intrinsicInterior_prod_eq, ContinuousAffineEquiv.intrinsicInterior_image, ContinuousAffineEquiv.intrinsicFrontier_image, closure_sdiff_intrinsicInterior, isClosed_intrinsicFrontier]
+    match: partial
+    note: >-
+      The inclusions of item (2), items (4) and (5), and from item (6) the formula for the relative boundary and that it is closed if the affine span is closed. Item (1), the equality in item (2), and the statements of item (6) on the affine span and on the closure are not in these declarations.
+    checked: 2026-12-31
+  - decl: TauCeti.intrinsicInterior_mono_of_affineSpan_eq
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), over any ring.
+    checked: 2026-12-31
+
+prop:extension-beyond-relative-interior-points:
+  - decl: [TauCeti.eventually_add_smul_mem_of_mem_intrinsicInterior, TauCeti.eq_zero_of_nonneg_of_mem_intrinsicInterior]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is item (1), with a vector of the direction of the affine span in place of x - y, and the second one is item (2).
+    checked: 2026-12-31
+
+thm:segments-into-the-relative-interior:
+  - decl: Convex.openSegment_intrinsicInterior_intrinsicClosure_subset_intrinsicInterior
+    match: general
+    note: >-
+      For a convex set in a topological vector space over a field with a partial order, which needs no topology. The open segment does not contain the end point x, which the page includes for t = 0. The closure in the affine span is the intrinsic closure.
+    checked: 2026-12-31
+
+thm:existence-of-relative-interior-points:
+  - decl: [Set.Nonempty.intrinsicInterior, intrinsicInterior_nonempty]
+    match: partial
+    note: >-
+      The first statement, that a nonempty convex set has relatively interior points. The declarations do not name such points.
+    checked: 2026-12-31
+  - decl: AffineIndependent.mem_intrinsicInterior_convexHull_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The last statement, on the convex hull of affinely independent points, in any real normed space.
+    checked: 2026-12-31
+
+cor:characterisation-of-relative-interior-points:
+  - decl: TauCeti.exists_mem_and_mem_openSegment_of_mem_intrinsicInterior
+    source: tauceti
+    match: partial
+    note: >-
+      The condition is necessary, for any subset of a real topological vector space. The converse is not in this declaration.
+    checked: 2026-12-31
+
+thm:relative-interior-of-an-intersection:
+  - decl: TauCeti.intrinsicInterior_inter
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for convex subsets of a real normed space.
+    checked: 2026-12-31
+
+prop:convex-subsets-and-relative-interior:
+  - decl: TauCeti.intrinsicInterior_mono_of_inter_intrinsicInterior_nonempty
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), in any real normed space, and for subsets D that need not be convex.
+    checked: 2026-12-31
+  - decl: TauCeti.finrank_vectorSpan_lt_of_disjoint_intrinsicInterior
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), under the weaker hypothesis that the relative interiors of D and C are disjoint.
+    checked: 2026-12-31
+
+prop:relative-interior-of-a-polyhedron:
+  - decl: TauCeti.mem_intrinsicInterior_iff_forall_lt
+    source: tauceti
+    match: general
+    note: >-
+      For a set that is given in its affine span by finitely many continuous affine inequalities, in a real topological vector space.
+    checked: 2026-12-31
+
+prop:relative-boundary-of-a-compact-convex-set:
+  - decl: IsCompact.exists_lineMap_mem_intrinsicFrontier
+    source: tauceti
+    match: related
+    note: >-
+      On the ray from a point p of a compact set through another point x of the set there is a point of the relative boundary at x or beyond x. Applied to the two rays on a line it gives the end points a and b of the proposition.
+    checked: 2026-12-31
+
+def:delone-set:
+  - decl: Delone.DeloneSet
+    match: definition
+    note: >-
+      A structure that consists of a subset of a metric space together with a chosen radius of separation and a chosen covering radius. On the page the radii are only required to exist, so a Delone set is a set that underlies such a structure.
+    checked: 2026-12-31
+
+prop:properties-of-delone-sets:
+  - decl: Delone.DeloneSet.eq_of_mem_ball
+    match: partial
+    note: >-
+      Item (1), for open balls in place of closed balls.
+    checked: 2026-12-31
+
+thm:existence-of-delone-sets:
+  - decl: Metric.IsCover.of_maximal_isSeparated
+    match: partial
+    note: >-
+      A maximal ε-separated subset of a set is an ε-net for it. The existence of maximal sets is not in this declaration.
+    checked: 2026-12-31
+
+prop:images-of-delone-sets:
+  - decl: [Delone.DeloneSet.mapBilipschitz, Delone.DeloneSet.mapIsometry]
+    match: same
+    note: >-
+      The image of a Delone set under a bijection with the two Lipschitz conditions, with the same constants. A surjective antilipschitz map of metric spaces is a bijection.
+    checked: 2026-12-31
+
+def:voronoi-cell:
+  - decl: TauCeti.strictVoronoiCell
+    source: tauceti
+    match: related
+    note: >-
+      The strict cells, of the points that are nearer to one centre than to every other centre, for a family of centres in a pseudometric space. The page defines the cells with weak inequalities.
+    checked: 2026-12-31
+
+thm:segments-into-the-interior:
+  - decl: Convex.combo_interior_closure_mem_interior
+    match: general
+    note: >-
+      For a convex set in a topological vector space over a field with a partial order, with the weights a > 0 and b ≥ 0. Over the real numbers a = 1 - t and b = t.
+    checked: 2026-12-31
+
+prop:interior-and-closure-of-convex-sets:
+  - decl: [Convex.interior, Convex.closure, Convex.closure_interior_eq_closure_of_nonempty_interior, Convex.interior_closure_eq_interior_of_nonempty_interior]
+    match: partial
+    note: >-
+      Items (1) and (2), over more general ordered fields. Item (3) is not in these declarations.
+    checked: 2026-12-31
+  - decl: [Convex.interior_closure, Convex.frontier_closure]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), in every Hausdorff real topological vector space of finite dimension.
+    checked: 2026-12-31
+
+prop:dilations-about-an-interior-point:
+  - decl: [Convex.closure_subset_image_homothety_interior_of_one_lt, Convex.closure_subset_interior_image_homothety_of_one_lt]
+    match: partial
+    note: >-
+      The first declaration says that the closure is contained in the dilate of the interior, for a factor greater than 1, which is item (1) for s > 0. The second one is item (2). The union and the intersection of item (3) are not in them.
+    checked: 2026-12-31
+
+prop:open-and-closed-convex-hulls:
+  - decl: [IsOpen.convexHull, closedConvexHull_eq_closure_convexHull, closedConvexHull_closure_eq_closedConvexHull]
+    match: general
+    note: >-
+      Over more general fields with a partial order. The closed convex hull is defined there as the least closed convex set that contains the given set.
+    checked: 2026-12-31
+
+prop:compact-hulls-of-finite-unions:
+  - decl: [Set.Finite.isCompact_convexHull, Set.Finite.isClosed_convexHull]
+    match: partial
+    note: >-
+      Item (2), and the last statement for finite sets, over more general ordered fields.
+    checked: 2026-12-31
+  - decl: Finset.isCompact_convexHull_biUnion
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for finitely many sets whose convex hulls are compact.
+    checked: 2026-12-31
+
+thm:hulls-of-compact-sets-in-finite-dimension:
+  - decl: IsCompact.convexHull
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), over more general ordered fields. Item (2), on bounded sets, is not in this declaration.
+    checked: 2026-12-31
+
+prop:convex-sets-locally-path-connected:
+  - decl: Convex.isPathConnected
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-31
+  - decl: Convex.locallyPathConnectedSpace'
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement of item (2). That the neighbourhoods can be chosen contractible is not in this declaration.
+    checked: 2026-12-31
+
+lem:minkowski-functionals-of-bounded-sets:
+  - decl: [le_gauge_of_subset_closedBall, mul_gauge_le_norm]
+    match: general
+    note: >-
+      The two inequalities, the second one in the form r g(x) ≤ ‖x‖. The sets need not be convex, and for the first inequality the set is only assumed to be absorbent.
+    checked: 2026-12-31
+
+thm:homeomorphisms-of-bounded-convex-sets:
+  - decl: exists_homeomorph_image_eq
+    match: partial
+    note: >-
+      The homeomorphism with the three equations, for von Neumann bounded convex sets with nonempty interiors in a real topological vector space in which points are closed. The values at interior points and on rays are not in the statement.
+    checked: 2026-12-31
+  - decl: TauCeti.exists_homeomorph_image_eq_of_mem_interior
+    source: tauceti
+    match: partial
+    note: >-
+      The homeomorphism with the three equations that carries a given interior point to a given interior point, in the same generality. The statement on rays is not in it.
+    checked: 2026-12-31
+
+cor:compact-convex-sets-are-balls:
+  - decl: exists_homeomorph_image_interior_closure_frontier_eq_unitBall
+    match: related
+    note: >-
+      For a bounded convex set with nonempty interior in a real normed space there is a homeomorphism of the space that maps its interior, closure, and frontier onto the open unit ball, the closed unit ball, and the unit sphere. The corollary follows from this in the affine span of the set.
+    checked: 2026-12-31
+  - decl: [TauCeti.convexClosedBallHomeomorph, TauCeti.coe_convexClosedBallHomeomorph_mem_intrinsicFrontier_iff, TauCeti.closedBallHomeomorphOfFinrankEq, TauCeti.norm_closedBallHomeomorphOfFinrankEq_eq_one_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For a closed bounded convex set C in a real normed space and a point c of its relative interior, the first declaration is a homeomorphism of the closed unit ball of the direction of aff(C) onto C, and the second one says that the unit sphere corresponds to the relative boundary. The last two carry this ball to the closed unit ball of any normed space of the same finite dimension, sphere to sphere. The composite is not stated.
+    checked: 2026-12-31
+
+def:convex-join:
+  - decl: convexJoin
+    match: definition
+    note: >-
+      The union of the segments between points of the two sets, over any semiring with a partial order.
+    checked: 2026-12-31
+
+prop:properties-of-the-convex-join:
+  - decl: [convexJoin_comm, convexJoin_empty_right, subset_convexJoin_left, convexJoin_subset_convexHull, Convex.convexJoin, convexJoin_assoc]
+    match: same
+    note: >-
+      The first four declarations are item (1), over a semiring with a partial order, which must be an ordered semiring for subset_convexJoin_left. The last two are items (2) and (3), over an ordered field.
+    checked: 2026-12-31
+
+thm:convex-hull-of-a-union:
+  - decl: [convexHull_union, Convex.convexHull_union, convexHull_insert]
+    match: partial
+    note: >-
+      The first two declarations are item (1), and the third one is item (2), with the convex join of {x} and the convex hull of the set in place of the union of segments. Item (3) is not in these declarations.
+    checked: 2026-12-31
+  - decl: TauCeti.mem_convexHull_insert
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for single points, also for the empty set, where the convex hull is {x}.
+    checked: 2026-12-31
+
+lem:segments-between-opposite-edges:
+  - decl: not_disjoint_segment_convexHull_triple
+    match: same
+    note: >-
+      Item (1). Item (2) is the case p = q.
+    checked: 2026-12-31
+
+thm:stone-separation-of-convex-sets:
+  - decl: exists_convex_convex_compl_subset
+    match: partial
+    note: >-
+      Item (1), over any ordered field. A hemispace is given as a convex set with a convex complement. Item (2) is not in this declaration.
+    checked: 2026-12-31
+
+thm:proper-support:
+  - decl: [Convex.exists_strongDual_forall_le_and_exists_lt_of_notMem_intrinsicInterior, Convex.exists_forall_inner_le_and_exists_inner_lt_of_notMem_intrinsicInterior]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence of the functional for a point outside the relative interior, in a real Hausdorff topological vector space of finite dimension, and with inner products in a Euclidean space. The converse is not in these declarations.
+    checked: 2026-12-31
+  - decl: TauCeti.eq_zero_of_nonneg_of_mem_intrinsicInterior
+    source: tauceti
+    match: related
+    note: >-
+      The fact from which the converse follows, that an affine function that is nonnegative on a set and vanishes at a relatively interior point vanishes on the set.
+    checked: 2026-12-31
+
+cor:supporting-hyperplanes:
+  - decl: Convex.exists_strongDual_ne_zero_forall_le_of_notMem_interior
+    source: tauceti
+    match: partial
+    note: >-
+      One direction of item (2), for all points outside the interior. Item (1) is not in this declaration.
+    checked: 2026-12-31
+
+prop:separation-from-a-set-with-interior-points:
+  - decl: geometric_hahn_banach_of_nonempty_interior
+    match: partial
+    note: >-
+      The existence of a nonzero continuous linear functional that separates the sets, if the interior of one of them is not empty and does not meet the other one. The declaration does not say that the separation is proper, and the converse is not in it.
+    checked: 2026-12-31
+
+prop:strict-separation-of-convex-sets:
+  - decl: geometric_hahn_banach_compact_closed
+    match: related
+    note: >-
+      The strict separation of a compact and a closed convex set that are disjoint. The proof of the proposition uses the case in which the compact set is {0}.
+    checked: 2026-12-31
+
+def:star-shaped-set:
+  - decl: StarConvex
+    match: definition
+    note: >-
+      The predicate that a set is star-convex at a point, over an ordered semiring. On the page a set is star-shaped if it is so about one of its own points, which excludes the empty set.
+    checked: 2026-12-31
+
+prop:operations-on-star-shaped-sets:
+  - decl: [starConvex_iInter, starConvex_iUnion]
+    match: partial
+    note: >-
+      Item (1), over an ordered semiring, and also for the empty family.
+    checked: 2026-12-31
+  - decl: [StarConvex.affine_image, StarConvex.affine_preimage]
+    match: partial
+    note: >-
+      Item (2), over an ordered ring.
+    checked: 2026-12-31
+  - decl: [StarConvex.prod, StarConvex.add, StarConvex.smul]
+    match: partial
+    note: >-
+      Items (3) and (4), over an ordered semiring, which is commutative for the last declaration.
+    checked: 2026-12-31
+  - decl: StarConvex.smul_mono
+    source: tauceti
+    match: partial
+    note: >-
+      Item (5).
+    checked: 2026-12-31
+
+thm:convexity-of-the-kernel:
+  - decl: Convex
+    match: partial
+    note: >-
+      Item (1). In Mathlib a set is by definition convex if it is star-convex at each of its points.
+    checked: 2026-12-31
+  - decl: Set.convex_setOf_starConvex
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), over a linearly ordered semifield. The points of the set in the declaration need not belong to the star-convex set, which makes a difference only for the empty set.
+    checked: 2026-12-31
+
+def:visibility-past-a-set:
+  - decl: IsVisible
+    match: definition
+    note: >-
+      The same relation, in affine spaces over a field with a linear order.
+    checked: 2026-12-31
+
+thm:visible-points-of-a-convex-hull:
+  - decl: IsVisible.of_convexHull_of_pos
+    match: partial
+    note: >-
+      Item (1), over a linearly ordered field.
+    checked: 2026-12-31
+  - decl: IsVisible.mem_convexHull_isVisible
+    match: partial
+    note: >-
+      Item (2), for real vector spaces.
+    checked: 2026-12-31
+
+thm:number-of-visible-points:
+  - decl: rank_le_card_isVisible
+    match: partial
+    note: >-
+      The inequality for the number of visible points. That the visible points and all points of the set give the same linear span is shown in its proof.
+    checked: 2026-12-31
+  - decl: IsClosed.convexHull_subset_affineSpan_isVisible
+    match: related
+    note: >-
+      The convex hull lies in the affine span of the point x and the visible points of the set.
+    checked: 2026-12-31
+
+def:support-function:
+  - decl: [TauCeti.supportFunction, Set.realSupportFunction]
+    source: tauceti
+    match: definition
+    note: >-
+      The first declaration is the supremum in the extended real numbers for a bilinear pairing of two real vector spaces, with the value −∞ for the empty set. The second one is its real part for the inner product, with the value 0 where the supremum is infinite and for the empty set. The page takes nonempty sets and the values in ℝ ∪ {∞}.
+    checked: 2026-12-31
+
+prop:properties-of-support-functions:
+  - decl: [TauCeti.supportFunction_smul, TauCeti.supportFunction_add_le, TauCeti.supportFunction_convexHull, TauCeti.supportFunction_closure, TauCeti.supportFunction_closure_convexHull]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1), for t > 0, and (2), for a pairing of real vector spaces, with continuous functionals where closures occur.
+    checked: 2026-12-31
+  - decl: [Set.abs_realSupportFunction_sub_le_of_subset_closedBall, IsCompact.isGreatest_realSupportFunction]
+    source: tauceti
+    match: partial
+    note: >-
+      From item (3) that the support function of a subset of the closed ball of radius R about 0 is R-Lipschitz, and item (4), in any real inner product space. That R is the least constant, and that a set with a finite support function is bounded, are not in these declarations.
+    checked: 2026-12-31
+
+thm:closed-convex-sets-and-support-functions:
+  - decl: [TauCeti.mem_closure_convexHull_iff_forall_inner_le_supportFunction, TauCeti.supportFunction_eq_supportFunction_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) in any real Hilbert space, and the statement on equality in item (2) for a pairing that represents the continuous linear functionals of a locally convex space. The statement on inclusions is not in these declarations.
+    checked: 2026-12-31
+
+prop:operations-and-support-functions:
+  - decl: [Set.realSupportFunction_add_of_bddAbove, Set.realSupportFunction_smul, Set.realSupportFunction_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2) for the real support function. For sums the suprema in the given direction are assumed to be finite.
+    checked: 2026-12-31
+  - decl: [Set.realSupportFunction_image_linearIsometryEquiv, TauCeti.supportFunction_union]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) for bijective linear isometries, whose adjoint is the inverse map, and item (4) for the union of two sets.
+    checked: 2026-12-31
+
+ex:support-functions:
+  - decl: [TauCeti.supportFunction_singleton, Set.realSupportFunction_closedBall]
+    source: tauceti
+    match: partial
+    note: >-
+      The support function of one point in item (1), and item (2).
+    checked: 2026-12-31
+
+def:width-of-a-set:
+  - decl: Set.widthFunction
+    source: tauceti
+    match: definition
+    note: >-
+      Defined for every subset of a real inner product space and every vector u, not only for unit vectors, with the real support function.
+    checked: 2026-12-31
+
+prop:properties-of-the-width:
+  - decl: [Set.widthFunction_eq_realSupportFunction_sub, Set.widthFunction_nonneg, Set.widthFunction_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1): the width of a bounded set K is the support function of K − K, it is nonnegative, and it is even.
+    checked: 2026-12-31
+  - decl: [Set.widthFunction_convexHull, Set.widthFunction_closure, Set.widthFunction_mono, Set.widthFunction_add, Set.widthFunction_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), with multiples by real numbers r ≥ 0 only.
+    checked: 2026-12-31
+  - decl: [Set.widthFunction_vadd, Set.widthFunction_image_linearIsometryEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4) for translations and for bijective linear isometries. Items (2) and (5) are not in these declarations.
+    checked: 2026-12-31
+
+thm:greatest-width-is-the-diameter:
+  - decl: IsCompact.isGreatest_widthFunction_sphere
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for compact sets, in any real inner product space that is not zero. The page needs only bounded sets, in finite dimension.
+    checked: 2026-12-31
+
+prop:invariant-probability-measure-on-the-sphere:
+  - decl: [TauCeti.Probability.isProbabilityMeasure_uniformSphereMeasure, TauCeti.Probability.support_uniformSphereMeasure, LinearIsometryEquiv.map_uniformSphereMeasure]
+    source: tauceti
+    match: same
+    note: >-
+      The uniform law on the unit sphere is the normalised surface measure. The second declaration says that its support is the whole sphere, which is the statement on open subsets in item (1). The third one is item (2).
+    checked: 2026-12-31
+
+def:mean-width:
+  - decl: Set.meanWidth
+    source: tauceti
+    match: definition
+    note: >-
+      The integral of the width over the unit sphere for the uniform law, for every subset of a real inner product space of finite dimension. In dimension 0 it is 0.
+    checked: 2026-12-31
+
+thm:properties-of-the-mean-width:
+  - decl: [Set.meanWidth_eq_two_mul_integral_realSupportFunction, Set.meanWidth_convexHull, Set.meanWidth_closure, Set.meanWidth_mono, Set.meanWidth_add, Set.meanWidth_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) to (3), with multiples by real numbers r ≥ 0 only.
+    checked: 2026-12-31
+  - decl: [Set.meanWidth_image_affineIsometryEquiv, Set.meanWidth_closedBall, Set.meanWidth_nonneg, Set.meanWidth_le_diam]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4) for bijective affine isometries, item (5), and the inequalities of item (6). The cases of equality in item (6) are not in these declarations.
+    checked: 2026-12-31
+
+prop:closure-and-interior-of-star-shaped-sets:
+  - decl: TauCeti.ball_add_smul_sub_subset_interior_of_forall_starConvex
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement of item (3), for real seminormed spaces. If s is star-convex about every point of the ball with centre x and radius r, and y is in the closure of s, then the ball with centre x + t(y - x) and radius (1 - t)r lies in the interior of s. The equality of the closures is not stated.
+    checked: 2026-12-31

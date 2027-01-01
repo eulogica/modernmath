@@ -1,5 +1,5 @@
 ---
-description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, Jensen's inequality, convex spaces, linear inequalities, polyhedra, the Brunn–Minkowski inequality, and characters of lattices."
+description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, relative interiors, separation, star-shaped sets, support functions, convex functions, Jensen's inequality, convex spaces, linear inequalities, polyhedra, the Brunn–Minkowski inequality, characters of lattices, and Delone sets."
 ---
 
 (sec-about-convex-and-discrete-geometry)=
@@ -12,8 +12,9 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with W.
 
 * [52Axx General convexity](https://modernmath.com/msc/52Axx/): convex sets and convex
-  hulls, Carathéodory's theorem, Radon's theorem, Helly's theorem, convex functions with
-  Jensen's inequality, convex spaces, in which convex combinations are given without an
+  hulls, Carathéodory's theorem, Radon's theorem, Helly's theorem, relative
+  interiors, the topology of convex sets, separation and Stone's theorem, star-shaped sets,
+  support functions, convex functions with Jensen's inequality, convex spaces, in which convex combinations are given without an
   ambient vector space, systems of linear inequalities with Farkas's lemma, convex
   functions of several variables with their gradients, and the Brunn–Minkowski inequality.
 * [52Bxx Polytopes and polyhedra](https://modernmath.com/msc/52Bxx/): polyhedra and
@@ -21,8 +22,8 @@ in it. Permanent tags assigned in this area begin with W.
   diagrams, lattice polytopes, shellability, dissections and valuations, and isoperimetric
   problems.
 * [52Cxx Discrete geometry](https://modernmath.com/msc/52Cxx/): characters of lattices and
-  the small vectors that represent them, and metrics that are adapted to an integral
-  lattice.
+  the small vectors that represent them, metrics that are adapted to an integral lattice,
+  and Delone sets with their Voronoi cells.
 
 The extreme points of compact convex sets in topological
 vector spaces are on [](#sec-extreme-points). The minimisation of functions on convex sets
@@ -76,4 +77,5 @@ Minkowski's book also contains his theorem on the solutions of systems of linear
 * [**52Cxx**](https://modernmath.com/msc/52Cxx/) Discrete geometry
   * [**52C07**](https://modernmath.com/msc/52C07/) Lattices and convex bodies in $n$ dimensions (aspects of discrete geometry): [`Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean)
   * [**52C22**](https://modernmath.com/msc/52C22/) Tilings in $n$ dimensions (aspects of discrete geometry): [`Mathlib/Combinatorics/Tiling`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Combinatorics/Tiling)
+  * [**52C23**](https://modernmath.com/msc/52C23/) Quasicrystals and aperiodic tilings in discrete geometry: [`Mathlib/Analysis/AperiodicOrder`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/AperiodicOrder)
 % end mathlib
