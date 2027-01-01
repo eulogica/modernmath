@@ -1,3 +1,7 @@
+---
+description: "Boolean-valued names for the elements and subsets of a set: how a name for an element of a set in the ground model can differ from every canonical name."
+---
+
 (sec-boolean-valued-names-for-subsets)=
 # Names for elements and subsets of a set
 
@@ -22,10 +26,10 @@ This page contains:
 - [](#sec-names-sequences): names for sequences, and the distributive law;
 - [](#sec-names-subsets): names for subsets, and an example with a new subset of $\mathbb{N}$.
 
-The conventions of Page {prf:ref}`sec-boolean-valued-names` are in force; in particular $\check{x}$
+The conventions of Page [](#sec-boolean-valued-names) are in force; in particular $\check{x}$
 is the canonical name of a set $x$ ({prf:ref}`def-canonical-name`), and a family $(b_i)_{i\in I}$ in
 $B$ is disjoint if $b_i\wedge b_j=0$ for all $i\neq j$. Forcing notions and completion maps are as
-on Pages {prf:ref}`sec-forcing-notions` and {prf:ref}`sec-boolean-completions`.
+on Pages [](#sec-forcing-notions) and [](#sec-boolean-completions).
 
 (sec-possible-values)=
 ## Possible values
@@ -299,7 +303,7 @@ in the quotient of the Boolean-valued model by an ultrafilter (Section 6, Theore
 That a distributive forcing notion adds no new functions on small sets, and that this property is
 equivalent to a distributive law of the Boolean algebra, is in Jech's book (Theorems 15.6 and 15.38
 of {cite}`Jech2003`); the origin of the distributive laws is treated in the History of Page
-{prf:ref}`sec-forcing-equivalence`. The property of the subsets in {prf:ref}`thm-no-new-subsets` is
+[](#sec-forcing-equivalence). The property of the subsets in {prf:ref}`thm-no-new-subsets` is
 weaker in general than the distributive law. Under the continuum hypothesis, Namba forcing adds no
 new function from $\mathbb{N}$ to $\{0,1\}$, but it adds a new function from $\mathbb{N}$ to
 $\omega_2$, whose values are cofinal in $\omega_2$ (Theorem 28.10 and its proof, pp. 561–563 of

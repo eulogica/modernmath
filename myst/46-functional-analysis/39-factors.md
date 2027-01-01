@@ -1,14 +1,24 @@
 (sec-factors)=
 # Examples of factors
 
-Factors of types II and III are not visible among the algebras of operators
-met in elementary analysis; the first ones to be found came
-from groups acting on measure spaces and from discrete groups. The three basic
-constructions are the group von Neumann algebra of a discrete group, the group
-measure space construction, and infinite tensor products of matrix algebras.
-The hyperfinite factor of type II$_1$ arises from all three, and it is the
-unique hyperfinite, and indeed the unique injective, factor of type II$_1$ on a
-separable Hilbert space.
+Factors of types II and III are not visible among the algebras of operators met in elementary analysis; the first ones to be found came from
+groups acting on measure spaces and from discrete groups. The three basic constructions are the group von Neumann algebra of a discrete
+group, the group measure space construction, and infinite tensor products of matrix algebras. The hyperfinite factor of type II$_1$ arises
+from all three, and it is the unique hyperfinite, and indeed the unique injective, factor of type II$_1$ on a separable Hilbert space. The
+group von Neumann algebra of a free group with two generators is a factor of type II$_1$ that is not hyperfinite.
+
+This page contains, as its main results, the factors of type II$_1$ that come from groups with infinite conjugacy classes
+({prf:ref}`def-group-von-neumann-algebra` and {prf:ref}`thm-icc-factor`); the transpose, an isomorphism of a group von Neumann algebra onto
+its opposite algebra ({prf:ref}`prop-transpose-on-a-group-von-neumann-algebra`), and the inclusion and the conditional expectation that
+belong to a subgroup ({prf:ref}`prop-group-von-neumann-algebra-of-a-subgroup`); the group measure space construction and the types of its
+factors ({prf:ref}`thm-group-measure-space`); infinite tensor products of factors ({prf:ref}`thm-infinite-tensor-factors`); the uniqueness
+of the hyperfinite factor of type II$_1$ ({prf:ref}`thm-hyperfinite-unique`); and the theorem that injective factors are hyperfinite
+({prf:ref}`thm-connes-injective`).
+
+It also contains crossed products by groups of translations ({prf:ref}`ex-group-measure-space-translations`) and property $\Gamma$, which
+distinguishes the factors of free groups from the hyperfinite one ({prf:ref}`def-hyperfinite-vn`). The two propositions on group von Neumann
+algebras, item (4) of {prf:ref}`thm-group-measure-space`, and the example are proved here. The other theorems are stated without proof, with
+their sources.
 
 :::{prf:definition} Group von Neumann algebra
 :label: def-group-von-neumann-algebra
@@ -34,6 +44,150 @@ constant on conjugacy classes, hence a multiple of $\delta_e$. For a countable g
 $G\neq\{e\}$, the algebra $L(G)$ is a factor if and only if $G$ is an
 ICC group, and it is then of type II$_1$.
 :::
+
+For $g\in G$ let $\delta_g\in\ell^2(G)$ be the function with the value $1$ at $g$ and $0$ elsewhere, and let $\tau_G(x)=\langle
+x\delta_e,\delta_e\rangle$ be the tracial state on $L(G)$. The right regular representation $\rho$ of $G$ is given by $(\rho_gf)(h)=f(hg)$.
+So $\lambda_g\delta_h=\delta_{gh}$ and $\rho_g\delta_h=\delta_{hg^{-1}}$, and $L(G)$ is the commutant $\rho(G)'$ by
+{prf:ref}`def-group-von-neumann-algebra`. The next proposition compares multiplication from the left with multiplication from the right.
+
+:::{prf:proposition} Transpose
+:label: prop-transpose-on-a-group-von-neumann-algebra
+
+Let $G$ be a discrete group, and let $c$ be the complex conjugation on $\ell^2(G)$, $(cf)(h)=\overline{f(h)}$. For $x\in L(G)$ let
+$x^{\mathrm t}=cx^*c$.
+
+1. The map $x\mapsto x^{\mathrm t}$ is a linear isometric bijection from $L(G)$ onto $L(G)$. For $x,y\in L(G)$ and $g,h\in G$ we have
+
+   $$
+     \begin{aligned}
+     &(xy)^{\mathrm t}=y^{\mathrm t}x^{\mathrm t},\qquad(x^{\mathrm t})^{\mathrm t}=x,\qquad
+     (x^{\mathrm t})^*=(x^*)^{\mathrm t},\\
+     &\lambda_g^{\mathrm t}=\lambda_{g^{-1}},\qquad
+     \langle x^{\mathrm t}\delta_h,\delta_g\rangle=\langle x\delta_g,\delta_h\rangle.
+     \end{aligned}
+   $$
+
+   So the matrix of $x^{\mathrm t}$ in the basis $(\delta_g)_{g\in G}$ is the transpose of the matrix of $x$, and $\tau_G(x^{\mathrm
+   t})=\tau_G(x)$. In particular $L(G)$ is isomorphic to its opposite algebra.
+1. Let $k$ be a subring of $\mathbb{C}$ that contains $1$. The map $\sum_ga_gg\mapsto\sum_ga_g\lambda_g$ is an injective homomorphism of
+   rings from the group ring $kG$ into $L(G)$. If $kG$ is identified with its image, then
+
+   $$
+     \Bigl(\sum_ga_gg\Bigr)^{\mathrm t}=\sum_ga_gg^{-1},
+   $$
+
+   and the transpose maps $kG$ onto $kG$. For $x\in L(G)$ and $a\in kG$ we have $(xa)^{\mathrm t}=a^{\mathrm t}x^{\mathrm t}$ and
+   $(ax)^{\mathrm t}=x^{\mathrm t}a^{\mathrm t}$. So the transpose exchanges the structures of a left and of a right $kG$-module on $L(G)$.
+:::
+
+:::{prf:proof}
+(1) The map $c$ is conjugate linear and isometric with $c^2=1$ and $\langle cu,cv\rangle=\langle v,u\rangle$. Let $y$ be a bounded operator
+on $\ell^2(G)$. Then $cyc$ is a bounded linear operator with $\|cyc\|=\|y\|$, and for $u,v\in\ell^2(G)$
+
+$$
+\langle cycu,v\rangle=\langle cv,ycu\rangle=\langle y^*cv,cu\rangle=\langle u,cy^*cv\rangle,
+$$
+
+so $(cyc)^*=cy^*c$. The map $y\mapsto cyc$ is conjugate linear and multiplicative, and it is its own inverse. It fixes every $\lambda_g$,
+because $\lambda_g$ commutes with $c$. So it maps the commutant $\lambda(G)'$ onto itself, and then it also maps $L(G)=\lambda(G)''$ onto
+itself. Hence $x\mapsto x^{\mathrm t}$ is a linear isometric bijection from $L(G)$ onto $L(G)$. For $x,y\in L(G)$ we obtain $(xy)^{\mathrm
+t}=cy^*x^*c=(cy^*c)(cx^*c)=y^{\mathrm t}x^{\mathrm t}$ and $(x^{\mathrm t})^*=cxc=(x^*)^{\mathrm t}$, and therefore $(x^{\mathrm
+t})^{\mathrm t}=c(x^{\mathrm t})^*c=x$. Moreover $\lambda_g^{\mathrm t}=c\lambda_{g^{-1}}c=\lambda_{g^{-1}}$. Since $c\delta_g=\delta_g$, we
+have
+
+$$
+\langle x^{\mathrm t}\delta_h,\delta_g\rangle=\langle cx^*\delta_h,c\delta_g\rangle
+=\langle\delta_g,x^*\delta_h\rangle=\langle x\delta_g,\delta_h\rangle,
+$$
+
+and $g=h=e$ gives $\tau_G(x^{\mathrm t})=\tau_G(x)$. So the transpose is a bijective linear map that reverses products and commutes with the
+involution, that is, an isomorphism of $L(G)$ onto its opposite algebra.
+
+(2) The map is a homomorphism of rings since $\lambda_g\lambda_h=\lambda_{gh}$ and $\lambda_e=1$. It is injective, because the operator
+$\sum_ga_g\lambda_g$ takes $\delta_e$ to the function $\sum_ga_g\delta_g$. The other statements follow from (1).
+:::
+
+There are factors of type II$_1$ that are not isomorphic to their opposite algebras (see also
+{prf:ref}`thm-separable-not-self-opposite`(1)). By {prf:ref}`prop-transpose-on-a-group-von-neumann-algebra`(1) such a factor is not
+isomorphic to the group von Neumann algebra of any discrete group.
+
+:::{prf:proposition} Subgroups
+:label: prop-group-von-neumann-algebra-of-a-subgroup
+
+Let $H$ be a subgroup of a discrete group $G$, and let $V\colon\ell^2(H)\to\ell^2(G)$ be the isometry that extends functions by $0$. We
+write $\lambda^H$ and $\lambda^G$ for the two left regular representations.
+
+1. There is an injective unital $*$-homomorphism $\iota\colon L(H)\to L(G)$ with $\iota(\lambda^H_h)=\lambda^G_h$ for all $h\in H$ such
+   that, for $y\in L(H)$, $f\in\ell^2(G)$, and $x\in G$, the function $h\mapsto(\iota(y)f)(hx)$ on $H$ is the image of the function
+   $h\mapsto f(hx)$ under $y$. Its image is the von Neumann algebra generated by the operators $\lambda^G_h$ with $h\in H$, and
+   $\tau_G(\iota(y))=\tau_H(y)$ for $y\in L(H)$.
+1. For $x\in L(G)$ the operator $E(x)=V^*xV$ is in $L(H)$. The map $E\colon L(G)\to L(H)$ is linear and positive. For $x\in L(G)$ and
+   $y,z\in L(H)$ we have $\|E(x)\|\leq\|x\|$ and
+
+   $$
+     E(\iota(y)\,x\,\iota(z))=y\,E(x)\,z,\qquad\tau_H(E(x))=\tau_G(x),
+   $$
+
+   and $E(x^*x)=0$ implies $x=0$. Moreover $E(\lambda^G_g)=\lambda^H_g$ for $g\in H$ and $E(\lambda^G_g)=0$ for $g\in G\setminus H$. So
+   $\iota\circ E$ is a faithful conditional expectation of $L(G)$ onto $\iota(L(H))$, and it preserves the trace $\tau_G$.
+1. We identify $L(H)$ with $\iota(L(H))$. Then $L(G)=L(H)\oplus\ker E$, and both summands are invariant under multiplication from the left
+   and from the right by the elements of $L(H)$. In particular, for every subring $k$ of $\mathbb{C}$ that contains $1$, the algebra $L(H)$
+   is a direct summand of $L(G)$ as a left and as a right module over $kH$.
+:::
+
+:::{prf:proof}
+(1) For $f\in\ell^2(G)$ and $x\in G$ let $f_x\in\ell^2(H)$ be the function $f_x(h)=f(hx)$. Let $X\subseteq G$ be a set with $e\in X$ that
+has exactly one element in each coset $Hx$. Then $W\colon f\mapsto(f_x)_{x\in X}$ is a unitary map from $\ell^2(G)$ onto the direct sum of
+copies of $\ell^2(H)$ indexed by $X$, which is $\ell^2(H)\otimes\ell^2(X)$. For $y\in L(H)$ let $\iota(y)=W^*(y\otimes1)W$, that is,
+$(\iota(y)f)_x=y(f_x)$ for $x\in X$. If $h\in H$, then $f_{hx}=\rho^H_h(f_x)$ for the right regular representation $\rho^H$ of $H$, and $y$
+commutes with $\rho^H_h$. So
+
+$$
+(\iota(y)f)_{hx}=\rho^H_hy(f_x)=y\rho^H_h(f_x)=y(f_{hx})\qquad(x\in X,\ h\in H),
+$$
+
+and $(\iota(y)f)_x=y(f_x)$ holds for all $x\in G$. The map $\iota$ from $L(H)$ to the bounded operators on $\ell^2(G)$ is an injective
+unital $*$-homomorphism. For $h,h'\in H$ and $x\in G$ we have $(\lambda^G_hf)(h'x)=f(h^{-1}h'x)=f_x(h^{-1}h')$, so
+$(\lambda^G_hf)_x=\lambda^H_h(f_x)$, and $\iota(\lambda^H_h)=\lambda^G_h$.
+
+An operator on $\ell^2(H)\otimes\ell^2(X)$ commutes with $\lambda^H_h\otimes1$ for all $h\in H$ if and only if all entries of its matrix
+with respect to the basis of $\ell^2(X)$ are in $\lambda^H(H)'=L(H)'$. By {prf:ref}`prop-amplification-commutant` these operators form the
+algebra $L(H)'\mathbin{\bar\otimes}B(\ell^2(X))$, and its commutant is $L(H)''\otimes1=L(H)\otimes1$. So the von Neumann algebra generated
+by the operators $\lambda^G_h=W^*(\lambda^H_h\otimes1)W$ with $h\in H$ is $W^*(L(H)\otimes1)W=\iota(L(H))$. It is contained in $L(G)$. For
+$f=\delta_e$ and $x=e$ the formula gives $(\iota(y)\delta_e)(e)=(y\delta_e)(e)$, that is, $\tau_G(\iota(y))=\tau_H(y)$.
+
+(2) For $u\in\ell^2(H)$ and $x\in X$ we have $(Vu)_e=u$ and $(Vu)_x=0$ if $x\neq e$. So $\iota(z)Vu$ and $Vzu$ have the same components for
+every $z\in L(H)$, hence $\iota(z)V=Vz$. The adjoint of this equation for $z=y^*$ is $V^*\iota(y)=yV^*$. For $h\in H$ we have
+$\rho^G_hV=V\rho^H_h$, since $gh\in H$ if and only if $g\in H$, and the adjoint of this equation for $h^{-1}$ is $V^*\rho^G_h=\rho^H_hV^*$.
+Let $x\in L(G)$. Since $x$ commutes with $\rho^G_h$,
+
+$$
+E(x)\rho^H_h=V^*x\rho^G_hV=V^*\rho^G_hxV=\rho^H_hE(x)\qquad(h\in H),
+$$
+
+so $E(x)\in\rho^H(H)'=L(H)$. The map $E$ is linear and positive, and $\|E(x)\|\leq\|x\|$ because $V$ is an isometry. We have
+$E(\iota(y)x\iota(z))=V^*\iota(y)x\iota(z)V=yV^*xVz=yE(x)z$, and since $V\delta_e=\delta_e$,
+
+$$
+\tau_H(E(x))=\langle xV\delta_e,V\delta_e\rangle=\tau_G(x).
+$$
+
+If $g\in H$, then $E(\lambda^G_g)=E(\iota(\lambda^H_g))=\lambda^H_gE(1)=\lambda^H_g$. If $g\notin H$, then $gh\notin H$ for all $h\in H$, so
+$V^*\lambda^G_gV\delta_h=V^*\delta_{gh}=0$ and $E(\lambda^G_g)=0$. Let $E(x^*x)=0$. Then $\|xVu\|^2=\langle E(x^*x)u,u\rangle=0$ for every
+$u\in\ell^2(H)$, and in particular $x\delta_e=0$. For $g\in G$ we have $\delta_g=\rho^G_{g^{-1}}\delta_e$, so
+$x\delta_g=\rho^G_{g^{-1}}x\delta_e=0$. Hence $x=0$.
+
+Since $E(\iota(y))=y$ for $y\in L(H)$, the map $\iota\circ E$ is a projection of $L(G)$ onto $\iota(L(H))$. Its norm is $1$, because $\iota$
+is isometric and $\iota(E(1))=1$. It is faithful since $\iota$ is injective, and $\tau_G(\iota(E(x)))=\tau_H(E(x))=\tau_G(x)$.
+
+(3) The map $\iota\circ E$ is idempotent, so $L(G)$ is the direct sum of its image and its kernel, which is $\ker E$. By the first formula
+in (2) the kernel is invariant under multiplication by the elements of $\iota(L(H))$ on both sides. By
+{prf:ref}`prop-transpose-on-a-group-von-neumann-algebra`(2) and $\iota(\lambda^H_h)=\lambda^G_h$ the ring $kH$ is contained in $L(H)$ and
+acts on $L(G)$ as a subring of $kG$.
+:::
+
+For $H=\{e\}$ the map $E$ is the trace $\tau_G$. In general the function $E(x)\delta_e$ on $H$ is the restriction of the function
+$x\delta_e$ on $G$, because $E(x)\delta_e=V^*x\delta_e$.
 
 :::{prf:theorem} Group measure space construction
 :label: thm-group-measure-space
@@ -142,15 +296,10 @@ central sequence of unitaries of trace $0$.
 :::{prf:theorem} Uniqueness of the hyperfinite factor of type II$_1$
 :label: thm-hyperfinite-unique
 
-Every hyperfinite factor of type II$_1$ with separable predual is isomorphic to
-$R$. Every
-factor of type II$_1$ contains a factor of type II$_1$ that is generated by an increasing sequence of factors of
-types
-I$_1$, I$_2$, I$_4$, …, I$_{2^n}$, …, and any two factors of type II$_1$ that are generated by
-such a sequence
-are isomorphic. The factor $R$ has
-property $\Gamma$, whereas the free group factors $L(F_n)$, $2\leq n\leq\infty$,
-do not; hence they are not isomorphic to $R$ and are not hyperfinite.
+Every hyperfinite factor of type II$_1$ with separable predual is isomorphic to $R$. Every factor of type II$_1$ contains a factor of type
+II$_1$ that is generated by an increasing sequence of factors of types I$_1$, I$_2$, I$_4$, …, I$_{2^n}$, …{}, and any two factors of type
+II$_1$ that are generated by such a sequence are isomorphic. The factor $R$ has property $\Gamma$, whereas the free group factors $L(F_n)$,
+$2\leq n\leq\infty$, do not; hence they are not isomorphic to $R$ and are not hyperfinite.
 :::
 
 :::{prf:theorem} Injective factors
@@ -182,22 +331,30 @@ of them. By means of property $\Gamma$ it shows that the factors of free groups 
 Dixmier calls the approximately finite factors of type II$_1$ continuous hyperfinite factors,
 and defines them by the sequence of the types I$_{2^n}$ (III.7.2 of {cite}`Dixmier1981`).
 
-For many years only a few further factors were known. In 1967 Powers found uncountably many of
-type III on a separable space, where three had been known before ({cite}`Powers1967`; III.3.1.7
-of {cite}`Blackadar2006`). Araki and Woods made a systematic study of infinite tensor products
-of factors of type I in the following year {cite:p}`ArakiWoods1968`. McDuff showed in 1969 that
-there are uncountably many factors of type II$_1$, all of them from discrete groups
-({cite}`McDuff1969`; III.3.3.11 of {cite}`Blackadar2006`).
+For many years only a few further factors were known. In 1967 Powers found uncountably many of type III on a separable space, where three
+had been known before {cite:p}`Powers1967`, (III.3.1.7 of {cite}`Blackadar2006`). Araki and Woods made a systematic study of infinite tensor
+products of factors of type I in the following year {cite:p}`ArakiWoods1968`. McDuff showed in 1969 that there are uncountably many factors
+of type II$_1$, all of them from discrete groups {cite:p}`McDuff1969`, (III.3.3.11 of {cite}`Blackadar2006`).
 
-Injective von Neumann algebras were first considered by Hakeda and Tomiyama in 1967, as algebras
-with an extension property ({cite}`HakedaTomiyama1967`; IV.2.2.19 of {cite}`Blackadar2006`).
-Connes proved in 1976 that they are hyperfinite when the predual is separable
-{cite:p}`Connes1976`, and Haagerup gave a much simpler proof in 1985 {cite:p}`Haagerup1985`. The
-text follows Blackadar's book.
+Injective von Neumann algebras were first considered by Hakeda and Tomiyama in 1967, as algebras with an extension property
+{cite:p}`HakedaTomiyama1967`, (IV.2.2.19 of {cite}`Blackadar2006`). Connes proved in 1976 that they are hyperfinite when the predual is
+separable {cite:p}`Connes1976`, and Haagerup gave a much simpler proof in 1985 {cite:p}`Haagerup1985`.
+
+In 1975 Connes found factors that are not isomorphic to their opposites, of type III {cite:p}`Connes1975AntiIsomorphic` and of type II$_1$
+{cite:p}`Connes1975TypeII`, as Phillips and Viola report (pp. 784 and 798 of {cite}`PhillipsViola2013`); see also (III.4.5.1 of
+{cite}`Blackadar2006`). Lück's book has the map $x\mapsto cx^*c$ of {prf:ref}`prop-transpose-on-a-group-von-neumann-algebra` (p. 340 of
+{cite}`Lueck2002`), and the homomorphism of group von Neumann algebras that belongs to an injective homomorphism of groups (Definition 1.23,
+p. 29, and Lemma 1.24, p. 30 of {cite}`Lueck2002`). Houdayer and Raum prove that the algebra of an open subgroup of a locally compact group
+is the range of a normal conditional expectation. They describe this as well known and refer to a theorem of Haagerup of 1978 (p. 10 and
+Proposition 2.9, p. 11 of {cite}`HoudayerRaum2019`). The two propositions are used in a preprint of Lupini of 2026, which has not been
+refereed, on the flatness of group von Neumann algebras over group rings (Section 2 and Lemma 2.2 of {cite}`LupiniFlatness2026`); this is
+the subject of [](#sec-flatness-of-group-von-neumann-algebras).
+
+Apart from these two propositions the text follows Blackadar's book.
 
 % formalisation-note
 
-The von Neumann algebra of a discrete group, its commutant, and its trace are formalised in Tau Ceti
-by the Tau Ceti contributors, in the folder `TauCeti/Analysis/VonNeumannAlgebra/Group`, whose file
-`Factor.lean` characterises the groups that give a factor. The other results on this page were not
-found in Mathlib or in Tau Ceti.
+The von Neumann algebra of a discrete group, its commutant, its trace, and the embedding of the complex group ring are formalised in Tau
+Ceti by the Tau Ceti contributors, in the folder `TauCeti/Analysis/VonNeumannAlgebra/Group`, whose file `Factor.lean` characterises the
+groups that give a factor. The transpose, the conditional expectation onto the algebra of a subgroup, and the other results on this page
+were not found in Mathlib or in Tau Ceti.

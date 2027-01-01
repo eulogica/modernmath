@@ -31,6 +31,9 @@ evolution family $X(t,s)$ is that of {prf:ref}`def-evolution-family`. The classe
 The variational equation is linear with coefficients that depend on the time. The integral curves of such an equation depend linearly on
 their initial values, so its evolution family consists of operators.
 
+That every initial value has exactly one solution is also in {prf:ref}`thm-linear-ode-global-solutions`, and the propagator is that of
+{prf:ref}`def-propagator-linear-ode`.
+
 :::{prf:theorem} Linear equations and their propagators
 :label: thm-linear-time-dependent-equations
 
@@ -168,6 +171,10 @@ class $C^{k-1}$ on $J\times P$. Since $\partial_tg$ is of class $C^{k-1}$ too, $
 
 If the equation for $y(t,p)$ is differentiated formally with respect to $p$, a linear equation for the derivative results. The proof of the
 next theorem shows first that this equation has a solution $W$, and then that $W$ is the derivative.
+
+For equations whose right-hand side is defined on an open set, and whose solutions need not exist for all times, the derivatives with
+respect to the initial values and to a parameter are in {prf:ref}`thm-differentiability-of-the-general-solution` and
+{prf:ref}`cor-sensitivity-equation`. Here a Lipschitz condition gives solutions on the whole interval $J$, which may contain its end points.
 
 :::{prf:theorem} Derivative with respect to parameters
 :label: thm-derivative-with-respect-to-parameters

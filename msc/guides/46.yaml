@@ -106,6 +106,17 @@
       the [type and the cotype](46-functional-analysis/76-type-cotype-k-convexity) of the
       space. In a [Banach lattice](46-functional-analysis/70-banach-lattices) the vectors have
       an order that agrees with the norm.
+    - >-
+      A Banach lattice is [projective](46-functional-analysis/74-projective-banach-lattices) if
+      its homomorphisms into quotients can be lifted. The bound for the norm of the lifts is an
+      invariant of the lattice, which has been computed for
+      [finite](46-functional-analysis/165-projectivity-constants-of-finite-sums) and for
+      [countable sums](46-functional-analysis/166-projectivity-constants-of-countable-sums). It
+      depends on the norm, and one asks which bounds can be reached by an
+      [equivalent norm](46-functional-analysis/172-renormings-and-projectivity-of-banach-lattices).
+      A small bound restricts the
+      [ideals and bands](46-functional-analysis/169-ideals-and-bands-of-projective-banach-lattices)
+      of the lattice.
   start:
     - heading: First notions
       entries:
@@ -396,6 +407,17 @@
       The commutative ones are the algebras \(C_0(X)\) of continuous functions.
       [The enveloping von Neumann algebra](46-functional-analysis/32-w-star-algebras)
       of a C*-algebra connects the two theories.
+    - >-
+      Matrices over a von Neumann algebra form a von Neumann algebra again. It follows that
+      finitely generated submodules of free modules over a von Neumann algebra are
+      projective, and a trace gives them a
+      [dimension](46-functional-analysis/153-matrices-over-von-neumann-algebras).
+    - >-
+      An [operator space](46-functional-analysis/154-operator-spaces) is a linear space of
+      operators with the norms of all matrices over it. Its morphisms are the
+      [completely bounded maps](46-functional-analysis/140-completely-bounded-maps). C*-algebras
+      that are not nuclear, such as those of [free groups](46-functional-analysis/158-free-group-cstar-algebras),
+      are studied with their help.
   start:
     - heading: C*-algebras
       entries:
@@ -425,6 +447,14 @@
         - entry: 46-functional-analysis/39-factors
           text: Examples of factors
           about: Factors from groups and their actions, and the hyperfinite factor of type II₁.
+    - heading: Operator spaces
+      entries:
+        - entry: 46-functional-analysis/154-operator-spaces
+          text: Operator spaces and operator systems
+          about: The definitions, the dual space, and Ruan's characterisation by norms of matrices.
+        - entry: 46-functional-analysis/155-factorisation-of-completely-bounded-maps
+          text: Extension and factorisation of completely bounded maps
+          about: The theorems of Wittstock, Haagerup, and Paulsen.
 46Mxx:
   title: Methods of category theory in functional analysis
   topics: normed chain complexes

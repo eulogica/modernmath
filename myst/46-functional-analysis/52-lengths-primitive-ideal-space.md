@@ -6,8 +6,8 @@ derivations exactly when the distance from $a$ to the centre of $A$ is bounded b
 multiple of the norm of $\operatorname{ad}(a)$, and the best such constant for self-adjoint $a$
 is computed from the primitive ideal space of $A$; thus a topological invariant of the primitive
 ideal space decides whether the inner derivations are norm closed ({prf:ref}`thm-klr-closed` and
-{prf:ref}`thm-somerset-orc`). The derivation length and the automorphism length
-([](#sec-derivation-automorphism-length)) measure, on the scale $\omega_1^{\mathrm{Ph}}$, how
+{prf:ref}`thm-somerset-orc`). The
+[derivation length and the automorphism length](#sec-derivation-automorphism-length) measure, on the scale $\omega_1^{\mathrm{Ph}}$, how
 far the inner derivations and the inner automorphisms are from being closed. The primitive ideal
 space determines both lengths from one upwards. For algebras whose irreducible representations
 are finite-dimensional, the primitive ideal space together with the dimensions of these

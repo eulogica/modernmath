@@ -27,13 +27,13 @@ its relation to $Q\perp(-Q)$ ({prf:ref}`thm-form-on-a-module-and-its-dual`); and
 
 **Conventions.** On this page $R$ is a commutative ring with unit element, $M$, $M'$, $N$, and $N'$ are modules over $R$, and
 $\otimes$ without a subscript is the tensor product over $R$. If no other assumption is stated, a result holds for all such rings and
-modules; so $2$ may be $0$ in $R$. Quadratic forms and their polar forms are as on the page Quadratic forms and Sylvester's law of inertia
-([](#sec-quadratic-forms)); left and right separating, nondegenerate, and perfect bilinear forms are as on the page Sesquilinear and
-reflexive forms, adjoints, and isometries ([](#sec-sesquilinear-forms)), with $\sigma=\mathrm{id}$. The modules $R\otimes N$ and $N$
+modules; so $2$ may be $0$ in $R$. Quadratic forms and their polar forms are as on the page
+[](#sec-quadratic-forms); left and right separating, nondegenerate, and perfect bilinear forms are as on the page
+[](#sec-sesquilinear-forms), with $\sigma=\mathrm{id}$. The modules $R\otimes N$ and $N$
 are identified by $a\otimes y\mapsto ay$, and in the same way $N\otimes R=N$, and $S\otimes R=S$ for an $R$-algebra $S$. In particular
 $R\otimes R=R$, with $a\otimes b=ab$. Projective modules and dual modules are as on
-the pages The Grothendieck group of a ring ([](#sec-grothendieck-group-of-a-ring)) and Algebraic dual spaces
-([](#sec-algebraic-dual-spaces)).
+the pages [](#sec-grothendieck-group-of-a-ring) and
+[](#sec-algebraic-dual-spaces).
 
 (sec-quadratic-maps)=
 ## Quadratic maps and orthogonal sums

@@ -36,13 +36,13 @@ This page contains:
   ideals and covering widths, ideal Schauder bases, critical and compatible ideals, and the
   analyticity of critical ideals for continuous coordinates;
 - [](#sec-isb-borel-bounds): the $\boldsymbol{\Sigma}^0_4$ bound, automatic
-  continuity for analytic ideals, bounded partial sums, and compact witnesses giving the
-  $\boldsymbol{\Sigma}^0_2$ bound;
-- [](#sec-isb-covering-widths): the global width criterion for the P-property and
-  the Baire category of the width levels;
+  continuity for analytic ideals, bounded partial sums, and compact witnesses and compact
+  approximation schemes giving the $\boldsymbol{\Sigma}^0_2$ bound;
+- [](#sec-isb-covering-widths): the global width criterion for the P-property,
+  compression of witnesses, and the Baire category of the width levels;
 - [](#sec-isb-block-bases): finite-dimensional decompositions, $\ell^p$-sums and
-  $c_0$-sums of finite-dimensional spaces, block bases, local covering costs, and the calculus of
-  covering widths;
+  $c_0$-sums of finite-dimensional spaces, block bases, local covering costs, the calculus of
+  covering widths, and the finite-block obstruction in $c_0$-sums;
 - [](#sec-isb-weaker-hypotheses): coordinatewise expansions, Markushevich bases, and
   error ideals of operators that are not partial sums of a basis.
 
@@ -157,8 +157,8 @@ $\mathcal{E}$.
 Every $S_nx$ lies in $V$, so $x\in V$ by {prf:ref}`lem-ideal-limits`(1). The combinations of
 the $a_n$ with coefficients in $\mathbb{Q}$ or $\mathbb{Q}+i\mathbb{Q}$ form a countable dense set.
 
-(3) For $n\geq j$, $a_j^*(\sum_{i\leq n}\beta_ia_i)=\beta_j$, so $a_j^*(x)=\beta_j$ by
-{prf:ref}`lem-ideal-limits`(2). If $\mathcal{I}$ is a proper ideal containing $\mathcal{E}$,
+(3) For $n\geq j$ we have $a_j^*(\sum_{i\leq n}\beta_ia_i)=\beta_j$, so
+{prf:ref}`lem-ideal-limits`(2) gives $a_j^*(x)=\beta_j$. If $\mathcal{I}$ is a proper ideal containing $\mathcal{E}$,
 then $S_nx$ $\mathcal{I}$-converges to $x$, and uniqueness holds by what was just proved; so
 $\mathcal{I}$ is compatible. With (1) this describes the compatible ideals, and shows that
 $\mathcal{E}$ is compatible, hence $\widehat{a}$ an ideal Schauder basis, when $\mathcal{E}$ is
@@ -267,7 +267,7 @@ subspace $D$. For $m\geq1$ and a finite set $E\subseteq\mathbb{N}$ put
 
 $$
 c_m(E)=\inf\Bigl\{\max_{i\leq m}\|x_i\|:x_1,\dots,x_m\in X,\ \max_{i\leq m}\|R_nx_i\|\geq1
-\text{ for every }n\in E\Bigr\},
+\text{ for }n\in E\Bigr\},
 $$
 
 with $\inf\varnothing=\infty$, and for $A\subseteq\mathbb{N}$ and $N\in\mathbb{N}$ put
@@ -348,7 +348,7 @@ Let $X$ and $Y$ be Banach spaces and $R_n\colon X\to Y$ operators eventually nul
 subspace, with proper error ideal $\mathcal{E}(R)$. Then for all $w_1,\dots,w_s\in X^{**}$,
 
 $$
-\liminf_{n\to\infty}\max_{i\leq s}\|R_n^{**}w_i\|<\infty
+\liminf_{n\to\infty}\max_{i\leq s}\|R_n^{**}w_i\|<\infty.
 $$
 :::
 
@@ -415,17 +415,17 @@ critical ideal $\mathcal{P}(\mathbb{N})$, which is Borel.
 :::{prf:proposition} Bounded partial sums
 :label: prop-bounded-partial-sums-classical
 
-Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$
-such that $\sup_n\|S_nx\|<\infty$ for every $x\in X$. Then $S_nx\to x$ for every $x$, the
+Let $X$ be a Banach space, and let $\widehat{a}$ be an ideal Schauder basis of $X$ with continuous
+coordinates such that $\sup_n\|S_nx\|<\infty$ for every $x\in X$. Then $S_nx\to x$ for every $x$, the
 critical ideal is $\mathrm{Fin}$, and $(a_n)$ is a Schauder basis of $X$ with biorthogonal
 functionals $a_n^*$.
 :::
 
 :::{prf:proof}
-The $S_n$ are bounded, so $K=\sup_n\|S_n\|<\infty$ by the uniform boundedness principle
-({prf:ref}`thm-uniform-boundedness`). Let $x\in X$ and $\varepsilon>0$. By
-{prf:ref}`lem-continuous-coordinates`(2) there is $v$ in the span of the $a_j$ with
-$\|x-v\|\leq\varepsilon$, and $S_nv=v$ for all large $n$; for those $n$,
+The $S_n$ are bounded, so the uniform boundedness principle
+({prf:ref}`thm-uniform-boundedness`) gives $K=\sup_n\|S_n\|<\infty$. Let $x\in X$ and
+$\varepsilon>0$. There is $v$ in the span of the $a_j$ with $\|x-v\|\leq\varepsilon$, by
+{prf:ref}`lem-continuous-coordinates`(2), and $S_nv=v$ for all large $n$; for those $n$,
 $\|x-S_nx\|\leq\|x-v\|+\|S_n(v-x)\|\leq(1+K)\varepsilon$. So $S_nx\to x$, every error set is
 finite, and the critical ideal, the error ideal of the remainders
 ({prf:ref}`lem-continuous-coordinates`(1)), is $\mathrm{Fin}$. The vectors $a_n$ are linearly
@@ -505,6 +505,65 @@ is $\boldsymbol{\Sigma}^0_2$. It is proper ({prf:ref}`lem-continuous-coordinates
 $\boldsymbol{\Sigma}^0_2$-complete by {prf:ref}`prop-proper-ideal-not-gdelta`.
 :::
 
+:::{prf:theorem} Compact approximation schemes
+:label: thm-compact-approximation-schemes
+
+Let $X$ be a Banach space and $S_n\colon X\to X$ ($n\geq1$) operators such that $S_ny\to y$ for
+every $y$ in a dense linear subspace $D$ of $X$, and let $\mathcal{E}$ be the error ideal of the
+operators $R_n=I-S_n$, the ideal generated by $\mathrm{Fin}$ and the sets
+$\{n:\|x-S_nx\|\geq\varepsilon\}$ for $x\in X$ and $\varepsilon>0$. Suppose that one of the
+following holds:
+
+1. $X$ is reflexive and every $S_n$ is compact;
+2. $X=Y^*$ for a Banach space $Y$, and the restriction of every $S_n$ to the closed ball of
+   radius $1/2$ is continuous from the weak* topology to the norm topology.
+
+Then $\mathcal{E}$ is $\boldsymbol{\Sigma}^0_2$, whether or not it is proper. No bound on the norms
+of the $S_n$ is assumed, and the $S_n$ need not be projections.
+:::
+
+:::{prf:proof}
+Let $K=\{x\in X:\|x\|\leq1/2\}$, with the weak topology in case (1) and the weak* topology in
+case (2). It is the image of the closed unit ball under $x\mapsto x/2$, a homeomorphism for these
+topologies, so it is compact by {prf:ref}`thm-kakutani`, respectively
+{prf:ref}`thm-banach-alaoglu`. Every $S_n$ is continuous from $K$ to $X$ with its norm. In
+case (2) this is the hypothesis. In case (1) let $L$ be the norm closure of $S_n(K)$, which is
+compact because $S_n$ is compact ({prf:ref}`def-compact-operator`). The weak topology of $X$
+is Hausdorff ({prf:ref}`prop-weak-convergence`) and coarser than the norm topology, so the two
+agree on $L$ ({prf:ref}`thm-compact-to-hausdorff`(3)); and $S_n$ is continuous for the weak
+topologies ({prf:ref}`prop-weak-continuity-operators`). Hence $S_n$ is continuous from $K$ to
+$L$ with its norm.
+
+For $m\geq1$ let $\mathcal{K}_m$ be the family of sets $A\subseteq\mathbb{N}$ for which there are
+$z_1,\dots,z_m\in K$ with $\max_i\|S_nz_i\|\geq1$ for every $n\in A$. The set of the tuples
+$(A,z_1,\dots,z_m)$ in $2^{\mathbb{N}}\times K^m$ with this property is the intersection over $n$ of
+the closed sets $\{n\notin A\}\cup\bigcup_{i\leq m}\{\|S_nz_i\|\geq1\}$, hence closed in a space
+that is compact by {prf:ref}`thm-tychonoff`; its projection $\mathcal{K}_m$ is compact, hence
+closed in $2^{\mathbb{N}}$ ({prf:ref}`thm-compact-sets-hausdorff`(2)). If $A\in\mathcal{K}_m$,
+with $z_i$ as above, then for $n\in A$ some $i$ has
+$\|z_i-S_nz_i\|\geq\|S_nz_i\|-\|z_i\|\geq1/2$; so $A\in\mathcal{E}$.
+
+Conversely let $A\in\mathcal{E}$. By {prf:ref}`lem-global-width-levels`(3) there are $m\geq1$ and
+$x_1,\dots,x_m\in X$ covering $A$; replacing $x_i$ by $2x_i$, there is a finite set $F$ such that
+every $n\in A\setminus F$ has $\|x_i-S_nx_i\|\geq2$ for some $i$. Choose $y_i\in D$ with
+$\|x_i-y_i\|\leq1/2$, put $z_i=x_i-y_i\in K$, and choose $N$ with $\|y_i-S_ny_i\|<1/4$ for
+$n\geq N$ and every $i$. For $n\in A\setminus F$ with $n\geq N$ and $i$ as above,
+
+$$
+\|S_nz_i\|\geq\|z_i-S_nz_i\|-\|z_i\|\geq\|x_i-S_nx_i\|-\|y_i-S_ny_i\|-\tfrac12>2-\tfrac14-\tfrac12>1.
+$$
+
+So $A\setminus(F\cup[1,N))\in\mathcal{K}_m$. Therefore
+
+$$
+\mathcal{E}=\bigcup_{m\geq1}\ \bigcup_{F\subseteq\mathbb{N}\text{ finite}}\{A:A\setminus F\in\mathcal{K}_m\},
+$$
+
+each set on the right being the preimage of the closed set $\mathcal{K}_m$ under the continuous map
+$A\mapsto A\setminus F$. The union is countable, so $\mathcal{E}$ is $\boldsymbol{\Sigma}^0_2$
+({prf:ref}`prop-hierarchy-closure`).
+:::
+
 (sec-isb-covering-widths)=
 ## Covering widths and the P-property
 
@@ -533,9 +592,15 @@ a contradiction.
 
 Conversely, suppose $\mathcal{I}\cap\mathcal{P}(H)\subseteq\mathcal{G}_m$, and let $(A_l)$ be a
 sequence in $\mathcal{I}\cap\mathcal{P}(H)$. The sets $B_j=A_1\cup\dots\cup A_j$ lie in
-$\mathcal{I}\cap\mathcal{P}(H)$, hence in $\mathcal{G}_m$, so $\lim_Nu_m(B_j,N)=0$ for each $j$
-({prf:ref}`lem-tail-costs`(2)). {prf:ref}`lem-tail-costs`(3) gives $N_1<N_2<\cdots$ with
-$A=\bigcup_j(B_j\cap[N_j,N_{j+1}))\in\mathcal{G}_{2m}\subseteq\mathcal{I}$, and $A\subseteq H$.
+$\mathcal{I}\cap\mathcal{P}(H)$, hence in $\mathcal{G}_m$. So $\lim_Nu_m(B_j,N)=0$ for each
+$j$, by part (2) of {prf:ref}`lem-tail-costs`, and part (3) of that lemma gives $N_1<N_2<\cdots$
+with
+
+$$
+A=\bigcup_j\bigl(B_j\cap[N_j,N_{j+1})\bigr)\in\mathcal{G}_{2m}\subseteq\mathcal{I},
+$$
+
+and $A\subseteq H$.
 For each $l$, every element of $A_l\cap[N_l,\infty)$ lies in some $[N_j,N_{j+1})$ with $j\geq l$,
 hence in $B_j\cap[N_j,N_{j+1})\subseteq A$. So $A_l\subseteq^*A$ for every $l$.
 :::
@@ -557,6 +622,45 @@ the remainders, which are operators eventually null on a dense subspace. Apply
 {prf:ref}`thm-global-width-criterion`.
 :::
 
+:::{prf:lemma} Compression with a vanishing bounded part
+:label: lem-abstract-compression
+
+Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$, with
+critical ideal $\mathcal{C}$, and suppose that its remainders are $R_n=B_n+T_n$ with operators
+$B_n,T_n\colon X\to X$ such that $B_nx\to0$ for every $x\in X$. Suppose that there are $m\geq1$,
+$H\geq1$, and $C>0$ such that every finite or infinite sequence $(f^\alpha)$ in $X$ with
+$\sum_\alpha\|f^\alpha\|<\infty$ admits $g^1,\dots,g^m\in X$ with
+
+$$
+\|g^l\|\leq C\sum_\alpha\|f^\alpha\|\quad(l\leq m),\qquad
+\|T_nf^\alpha\|\leq H\sum_{l\leq m}\|T_ng^l\|\quad\text{for all }n\text{ and }\alpha.
+$$
+
+Then $\mathcal{C}=\mathcal{G}_m(\widehat{a})$, and $\mathcal{C}$ is a P-ideal.
+:::
+
+:::{prf:proof}
+Let $A_1,A_2,\dots\in\mathcal{C}$. By {prf:ref}`lem-global-width-levels`(3) each $A_j$ is covered by
+finitely many vectors; enumerate all these witnesses, for all $j$, as $x^1,x^2,\dots$. The linear
+span of the $a_n$ is dense, and the remainders vanish on each $a_j$ for $n\geq j$
+({prf:ref}`lem-continuous-coordinates`(2) and (3)). So there are vectors $d^\alpha$ in this span
+with $\|x^\alpha-d^\alpha\|<2^{-\alpha}$, and integers $N_\alpha$ with $R_nd^\alpha=0$ for
+$n\geq N_\alpha$. The vectors $f^\alpha=x^\alpha-d^\alpha$ satisfy $\sum_\alpha\|f^\alpha\|<\infty$
+and $R_nf^\alpha=R_nx^\alpha$ for $n\geq N_\alpha$; let $g^1,\dots,g^m$ be as in the hypothesis.
+
+Fix $j$. Since $A_j$ has finitely many witnesses and $B_nx\to0$ for every $x$, there is a finite set
+$F_j$ such that for every $n\in A_j\setminus F_j$ some witness $x^\alpha$ of $A_j$ has
+$\|R_nf^\alpha\|=\|R_nx^\alpha\|\geq1$, and $\|B_nf^\beta\|<1/4$ for each witness $x^\beta$ of $A_j$. For such
+$n$ and $\alpha$, $\|T_nf^\alpha\|\geq\|R_nf^\alpha\|-\|B_nf^\alpha\|>3/4$, so some $l$ has
+$\|T_ng^l\|\geq3/(4mH)$. Choose $N$ with $\|B_ng^l\|<1/(2mH)$ for $n\geq N$ and every $l$. Then
+$\|R_ng^l\|\geq\|T_ng^l\|-\|B_ng^l\|\geq1/(4mH)$ for $n\in A_j\setminus F_j$ with $n\geq N$. Thus the
+$m$ vectors $4mHg^l$ cover every $A_j$. The set
+$G=\{n:\max_{l\leq m}\|R_n(4mHg^l)\|\geq1\}$ lies in $\mathcal{G}_m(\widehat{a})\subseteq\mathcal{C}$
+({prf:ref}`lem-continuous-coordinates`(1) and {prf:ref}`lem-global-width-levels`(3)), and
+$A_j\subseteq^*G$ for every $j$. So $\mathcal{C}$ is a P-ideal, and for $A_1=A_2=\dots=A$ this gives
+$A\in\mathcal{G}_m(\widehat{a})$ for every $A\in\mathcal{C}$.
+:::
+
 :::{prf:proposition} Baire category of the width levels
 :label: prop-width-levels-baire
 
@@ -571,8 +675,8 @@ critical ideal $\mathcal{C}$, and write $\mathcal{G}_m=\mathcal{G}_m(\widehat{a}
 :::
 
 :::{prf:proof}
-(1) The space $X$ is separable and the remainders are operators
-({prf:ref}`lem-continuous-coordinates`(2) and (3)), so this is
+(1) The space $X$ is separable and the remainders are operators, by parts (2) and (3) of
+{prf:ref}`lem-continuous-coordinates`. So (1) follows from
 {prf:ref}`lem-critical-ideal-analytic` and {prf:ref}`def-baire-property`.
 
 (2) Suppose that $\mathcal{G}_m$ is $\boldsymbol{\Pi}^0_2$, a countable intersection of open
@@ -606,13 +710,13 @@ $C\in\mathcal{G}_{2m}$ by {prf:ref}`lem-global-width-levels`(1) and (2), and $w\
 :::
 
 (sec-isb-block-bases)=
-## Finite-dimensional decompositions and block bases
+## Finite-dimensional decompositions and blocks
 
 :::{prf:definition} Finite-dimensional decompositions
 :label: def-finite-dimensional-decomposition
 
-A *finite-dimensional decomposition* (FDD) of a Banach space $X$ is a sequence $(X_k)_{k\geq1}$
-of finite-dimensional subspaces such that every $x\in X$ has a unique representation
+Let $X$ be a Banach space. A *finite-dimensional decomposition* (FDD) of $X$ is a sequence
+$(X_k)_{k\geq1}$ of finite-dimensional subspaces such that every $x\in X$ has a unique representation
 $x=\sum_kx_k$, the series converging in norm, with $x_k\in X_k$. The maps $P_k\colon x\mapsto x_k$ are linear, by uniqueness.
 If every $X_k$ is nonzero, ordered bases $(e_{k,1},\dots,e_{k,d_k})$ of the $X_k$, with dual
 functionals $e_{k,r}^*$ on $X_k$, give the *concatenation* $(a_n,a_n^*)$: with $D_0=0$ and
@@ -755,18 +859,19 @@ of $X$ onto a Banach space $Z$, in particular for every equivalent norm on $X$.
 Biorthogonality is clear, and $|a_n^*(x)|\leq\|e_{k_n,r_n}^*\|\|x\|$, linear functionals on a
 finite-dimensional space being bounded ({prf:ref}`thm-finite-dimensional-norms`). If the
 critical ideal is proper, $\widehat{a}$ is an ideal Schauder basis ({prf:ref}`def-ideal-schauder-basis`).
-{prf:ref}`lem-lp-sums-duality`(3) gives a compact topology on the closed unit ball of $X$ for
-which every $a_n^*$ is continuous, so the critical ideal is $\boldsymbol{\Sigma}^0_2$ by
-{prf:ref}`lem-compact-witnesses`(2), and $\boldsymbol{\Sigma}^0_2$-complete by
-{prf:ref}`prop-proper-ideal-not-gdelta`. The last assertion is
+By {prf:ref}`lem-lp-sums-duality`(3) the closed unit ball of $X$ has a compact topology for which
+every $a_n^*$ is continuous. So {prf:ref}`lem-compact-witnesses`(2) shows that the critical ideal
+is $\boldsymbol{\Sigma}^0_2$, and {prf:ref}`prop-proper-ideal-not-gdelta` that it is
+$\boldsymbol{\Sigma}^0_2$-complete. The last assertion of the corollary is
 {prf:ref}`lem-critical-ideal-isomorphism`.
 :::
 
 :::{prf:definition} Block bases
 :label: def-block-basis
 
-Let $(E_k)$ be nonzero finite-dimensional normed spaces over $\mathbb{F}$, each with an ordered basis
-$(e_{k,1},\dots,e_{k,d_k})$ and dual functionals $e_{k,r}^*$, and let $X$ be
+Let $(E_k)$ be a sequence of nonzero finite-dimensional normed spaces over $\mathbb{F}$. For each
+$k$ let $(e_{k,1},\dots,e_{k,d_k})$ be an ordered basis of $E_k$, with dual functionals
+$e_{k,r}^*$, and let $X$ be
 $(\bigoplus_kE_k)_{\ell^p}$ for some $1\leq p<\infty$ or $(\bigoplus_kE_k)_{c_0}$. With $D_0=0$
 and $D_k=d_1+\dots+d_k$, identify $n=D_{k-1}+r$, $1\leq r\leq d_k$, with the pair $(k,r)$, so that
 subsets of $\mathbb{N}$ are subsets of $\Lambda=\{(k,r):1\leq r\leq d_k\}$. The *block basis*
@@ -780,9 +885,13 @@ $A_k=\{r:(k,r)\in A\}$, and the pairs $(k,d_k)$ are the *block endpoints*.
 :label: thm-block-critical-ideals
 
 Let $\widehat{a}$ be a block basis of $X$ as in {prf:ref}`def-block-basis`, with critical
-ideal $\mathcal{C}$, and put $\tau_k(x)=\|(0,\dots,0,x_{k+1},x_{k+2},\dots)\|$ for $x\in X$.
-Then $\|R_{k,r}x_k\|\leq\|R_{(k,r)}x\|\leq\|R_{k,r}x_k\|+\tau_k(x)$, where $R_{(k,r)}$ is the
-remainder of $\widehat{a}$ at $(k,r)$, and $\tau_k(x)\to0$. The system $\widehat{a}$ has
+ideal $\mathcal{C}$, and put $\tau_k(x)=\|(0,\dots,0,x_{k+1},x_{k+2},\dots)\|$ for $x\in X$. Then
+
+$$
+\|R_{k,r}x_k\|\leq\|R_{(k,r)}x\|\leq\|R_{k,r}x_k\|+\tau_k(x),
+$$
+
+where $R_{(k,r)}$ is the remainder of $\widehat{a}$ at $(k,r)$, and $\tau_k(x)\to0$. The system $\widehat{a}$ has
 continuous coordinates and is an ideal Schauder basis, and $\mathcal{C}$ is proper, not tall, and
 generated by $\mathrm{Fin}$ and the local error sets
 $A(x,\varepsilon)=\{(k,r):\|R_{k,r}x_k\|\geq\varepsilon\}$. Moreover:
@@ -877,7 +986,7 @@ $\bigcup_m\mathcal{C}_m$.
 For $k\geq K$, $c_{m,k}(A_k)<1$, so there are feasible $v_{1,k},\dots,v_{m,k}\in E_k$ with
 $\sum_i\|v_{i,k}\|^p\leq c_{m,k}(A_k)+2^{-k}$, respectively
 $\max_i\|v_{i,k}\|\leq c_{m,k}(A_k)+1/k$; put $v_{i,k}=0$ for $k<K$. Then $v_i=(v_{i,k})_k$ lies
-in $X$, since $\sum_kc_{m,k}(A_k)<\infty$ in the $\ell^p$ case and $c_{m,k}(A_k)\to0$ in the
+in $X$, since $\sum_{k\geq K}c_{m,k}(A_k)<\infty$ in the $\ell^p$ case and $c_{m,k}(A_k)\to0$ in the
 $c_0$ case.
 (2)$\Rightarrow$(1): For $k\geq K$ the vectors $(v_i)_k$ are feasible, so
 $\theta_{m,k}(A_k)\leq\sum_i\|(v_i)_k\|^p$, respectively $\leq\max_i\|(v_i)_k\|$; the first is
@@ -973,8 +1082,8 @@ $X=(\bigoplus_kE_k)_{c_0}$, with critical ideal $\mathcal{C}$.
      \max\{\|x\|,\|y\|\}\leq\|x+iy\|\leq\|x\|+\|y\|\qquad(x,y\in E_k);
    $$ (eq-complex-norm)
 
-   for instance with the norm of {prf:ref}`def-complexification`
-   ({prf:ref}`lem-complexification`). The vectors $e_{k,r}=e_{k,r}+i0$ form ordered bases of the
+   by {prf:ref}`lem-complexification`, the norm of {prf:ref}`def-complexification` is one
+   such norm. The vectors $e_{k,r}=e_{k,r}+i0$ form ordered bases of the
    $E_k^{\mathbb{C}}$; let $\widehat{a}^{\mathbb{C}}$ be the resulting block basis in the sum of the
    $E_k^{\mathbb{C}}$ of the same kind, with levels $\mathcal{C}_m^{\mathbb{C}}$ and critical ideal
    $\mathcal{C}^{\mathbb{C}}$. Then $\mathcal{C}_m^{\mathbb{C}}=\mathcal{C}_{2m}$ for every $m$ and
@@ -989,9 +1098,8 @@ $X=(\bigoplus_kE_k)_{c_0}$, with critical ideal $\mathcal{C}$.
 $j$ and $\mathcal{C}=\bigcup_j\mathcal{C}_j$; apply {prf:ref}`lem-global-width-levels`(2)
 and (4).
 
-(2) If $\mathcal{C}$ is not a P-ideal, then $\mathcal{C}_m\neq\mathcal{C}$ for every $m$
-({prf:ref}`prop-block-witness-criterion`), so $\mathcal{C}_m\neq\mathcal{C}_{m+1}$
-by (1). For $A\in\mathcal{C}_{m+1}\setminus\mathcal{C}_m$, $\theta_{m+1,k}(A_k)\to0$, while
+(2) If $\mathcal{C}$ is not a P-ideal, then {prf:ref}`prop-block-witness-criterion` gives
+$\mathcal{C}_m\neq\mathcal{C}$ for every $m$, so $\mathcal{C}_m\neq\mathcal{C}_{m+1}$ by (1). For $A\in\mathcal{C}_{m+1}\setminus\mathcal{C}_m$, $\theta_{m+1,k}(A_k)\to0$, while
 $\theta_{m,k}(A_k)\geq\eta$ along some $k_1<k_2<\cdots$ for some $\eta>0$; take $B_j=A_{k_j}$.
 Conversely, the set with sections $B_j$ in the blocks $k_j$ and empty sections elsewhere lies in
 $\mathcal{C}_{m+1}\setminus\mathcal{C}_m$; as this holds for every $m$, no $\mathcal{C}_m$ equals
@@ -1048,6 +1156,37 @@ so far, select finitely many such blocks until the sum of the chosen $\theta_{m,
 reaches $1$; it is at most $2$, since each term is at most $1$, so the sum of the
 $\theta_{l,k}(B)$ is at most $2^{1-j}$. The union over $j$ of the chosen sections has
 $\sum_k\theta_{l,k}<\infty$ and $\sum_k\theta_{m,k}=\infty$.
+:::
+
+:::{prf:proposition} Finite-block obstruction in a $c_0$-sum
+:label: prop-c0-finite-obstruction
+
+Let $\widehat{a}$ be a block basis in $(\bigoplus_kE_k)_{c_0}$, where the dimensions $d_k$ need not be
+bounded, with critical ideal $\mathcal{C}$.
+
+1. $\mathcal{C}$ is not a P-ideal if and only if for every $m\geq1$ there are $s>m$, $\eta>0$,
+   $k_1<k_2<\cdots$, and $B_j\subseteq\{1,\dots,d_{k_j}\}$ with $\theta_{s,k_j}(B_j)\to0$ and
+   $\theta_{m,k_j}(B_j)\geq\eta$ for every $j$.
+2. $\mathcal{C}$ is a P-ideal if and only if there is $m\geq1$ such that for every $s\geq1$ and
+   $\eta>0$ there are $\delta>0$ and $N$ with $\theta_{m,k}(B)<\eta$ whenever $k\geq N$,
+   $B\subseteq\{1,\dots,d_k\}$, and $\theta_{s,k}(B)<\delta$.
+:::
+
+:::{prf:proof}
+(1) If $\mathcal{C}$ is not a P-ideal, {prf:ref}`prop-width-calculus`(2) gives the condition
+with $s=m+1$. Conversely, given $m$, the set with sections $B_j$ in the blocks $k_j$ and empty
+sections elsewhere lies in $\mathcal{C}_s\setminus\mathcal{C}_m$; so no $\mathcal{C}_m$ equals
+$\mathcal{C}$, and $\mathcal{C}$ is not a P-ideal ({prf:ref}`prop-block-witness-criterion`).
+
+(2) Padding witnesses with zero vectors gives $\theta_{m,k}\leq\theta_{s,k}$ for $s\leq m$, and the
+levels increase with union $\mathcal{C}$ ({prf:ref}`lem-global-local-covering`). So
+$\mathcal{C}=\mathcal{C}_m$ if and only if $\mathcal{C}_s=\mathcal{C}_m$ for every $s>m$, and by
+{prf:ref}`prop-quantitative-width-gap`(1) this holds if and only if the condition of (2) holds
+for $m$. The strict premise with $\delta$ yields the criterion of
+{prf:ref}`prop-quantitative-width-gap`(1) with $\delta/2$. The reverse implication uses the same $\delta$. For $s\leq m$
+the condition holds with $\delta=\eta$ and $N=1$. By
+{prf:ref}`prop-block-witness-criterion`, $\mathcal{C}$ is a P-ideal if and only if
+$\mathcal{C}=\mathcal{C}_m$ for some $m$.
 :::
 
 (sec-isb-weaker-hypotheses)=
@@ -1139,8 +1278,8 @@ hence $\beta_n=1$ for all $n$, contradicting the estimate.
 :::{prf:definition} Markushevich bases
 :label: def-markushevich-basis
 
-A biorthogonal system $(a_n,a_n^*)$ with continuous coordinates in a Banach space $X$ is a
-*Markushevich basis* if the span of the $a_n$ is dense and the $a_n^*$ are total, that is,
+Let $X$ be a Banach space. A biorthogonal system $(a_n,a_n^*)$ in $X$ with continuous coordinates
+is a *Markushevich basis* if the span of the $a_n$ is dense and the $a_n^*$ are total, that is,
 $x=0$ whenever $a_n^*(x)=0$ for every $n$. It is *strong* if
 $x\in\overline{\operatorname{span}}\{a_n:a_n^*(x)\neq0\}$ for every $x\in X$.
 :::
@@ -1165,8 +1304,8 @@ which applies to $\ell^1\subseteq\ell^2$.
 :::
 
 :::{prf:proof}
-Let $\mathcal{I}$ be a proper compatible ideal. The span is dense by
-{prf:ref}`lem-continuous-coordinates`(2). Every $S_nx$ lies in the closed span $V_x$ of
+Let $\mathcal{I}$ be a proper compatible ideal. By {prf:ref}`lem-continuous-coordinates`(2), the
+span is dense. Every $S_nx$ lies in the closed span $V_x$ of
 $\{a_n:a_n^*(x)\neq0\}$, so $x\in V_x$ by {prf:ref}`lem-ideal-limits`(1); if all $a_n^*(x)$
 vanish, $V_x=\{0\}$ and $x=0$.
 
@@ -1193,9 +1332,9 @@ $\boldsymbol{\Sigma}^0_2$ but not a P-ideal.
 :::
 
 :::{prf:proof}
-The nets exist because the unit sphere of $\ell_2^j$ is compact ({prf:ref}`thm-riesz-compact-ball`).
-Finitely supported vectors form a dense subspace ({prf:ref}`lem-lp-sums-duality`(1)), and each
-is killed by all but finitely many $L_n$. Let $W_j$ be the set of indices $n$ of the functionals
+The unit sphere of $\ell_2^j$ is compact by {prf:ref}`thm-riesz-compact-ball`, so the nets
+exist. By part (1) of {prf:ref}`lem-lp-sums-duality`, the finitely supported vectors form a dense
+subspace, and each of them is killed by all but finitely many $L_n$. Let $W_j$ be the set of indices $n$ of the functionals
 $L_{j,k,v}$ with first index $j$. For $1\leq i\leq j$ let $x^{j,i}$ have coordinates
 $x^{j,i}_{j,k}=r_k^{-1}e_i$ for all $k$ and $0$ elsewhere; it lies in $H$ since
 $\sum_kr_k^{-2}<\infty$, and $L_{j,k,v}(x^{j,i})=v_i$. A unit vector $v\in\ell_2^j$ has some

@@ -1,5 +1,5 @@
 ---
-description: "Approximations and expansions: approximation of continuous functions by polynomials, interpolation, best approximation, estimates of the error, peak functions, and the trapezoidal rule."
+description: "Approximations and expansions: approximation of continuous functions by polynomials, interpolation, splines, best approximation, estimates of the error, peak functions, and the trapezoidal rule."
 ---
 
 (sec-about-approximations-and-expansions)=
@@ -12,13 +12,14 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with Z5.
 
 * [41Axx Approximations and expansions](https://modernmath.com/msc/41Axx/):
-  approximation by polynomials, peak functions and approximate identities, and the
-  trapezoidal rule.
+  approximation by polynomials, divided differences and Hermite interpolation, splines, peak functions
+  and approximate identities, and the trapezoidal rule.
 
 That polynomials are dense in the space of the continuous functions on a compact interval is a
 special case of the [Stone–Weierstrass theorem](#sec-stone-weierstrass) of general topology. On
 the page on [Taylor's theorem](#sec-taylor-theorem) in the area [Real
-functions](#sec-about-real-functions) a function is approximated near a point.
+functions](#sec-about-real-functions) a function is approximated near a point. Curves in space
+that consist of polynomial pieces are in the area [Numerical analysis](#sec-about-numerical-analysis).
 
 **Conventions.** Functions are real-valued, and the distance of two continuous functions on a
 compact interval is the maximum of the absolute value of their difference.
@@ -38,7 +39,8 @@ the error tends to zero, and in 1911 Jackson estimated it for periodic functions
 polynomials gives the details.
 
 The page on polynomials follows the book of Powell {cite:p}`Powell1981`, and the page on the
-trapezoidal rule follows the book of Atkinson {cite:p}`Atkinson1989`.
+trapezoidal rule follows the book of Atkinson {cite:p}`Atkinson1989`. The pages on divided differences and on splines use these two books and articles of de Boor
+{cite:p}`deBoor2005`, {cite:p}`deBoor1993`.
 
 % formalisation-note
 

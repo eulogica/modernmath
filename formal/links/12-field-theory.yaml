@@ -1522,3 +1522,173 @@ thm:automorphisms-of-p-adic-numbers:
       trivial or equivalent to the valuation of ℚ_p, and part (2) follows by comparison on ℚ. These
       steps are not stated there, and part (3) was not found.
     checked: 2026-12-26
+
+def:algebraically-independent-elements:
+  - decl: [AlgebraicIndependent, AlgebraicIndepOn, algebraicIndependent_iff_transcendental]
+    match: partial
+    note: >-
+      The definition of algebraic independence, for families in a commutative algebra over a commutative
+      ring, by the injectivity of the same homomorphism of algebras; the second declaration is for the
+      subfamily with indices in a set. The third one says that a family with one element is algebraically
+      independent if and only if the element is transcendental. The second notion of the page, purely
+      transcendental extensions, was not found under a name in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+lem:algebraic-independence-criteria:
+  - decl: [algebraicIndependent_of_finite, AlgebraicIndependent.mono, AlgebraicIndependent.sumElim_iff,
+      AlgebraicIndepOn.insert_iff, IntermediateField.algebraicIndependent_adjoin_iff,
+      IntermediateField.transcendental_adjoin_iff]
+    match: partial
+    note: >-
+      The first two declarations are part (1), for commutative algebras over commutative rings. The third and
+      the fourth one are part (2) with the ring K[S] in place of the field K(S); by the last two this makes no
+      difference. Together with the next item this is the whole lemma.
+    checked: 2026-12-29
+  - decl: TauCeti.algebraicIndependent_iff_forall_transcendental_adjoin
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (3).
+    checked: 2026-12-29
+
+prop:algebraic-dependence:
+  - decl: [AlgebraicIndependent.matroid_closure_eq, IntermediateField.isAlgebraic_adjoin_iff,
+      Matroid.exists_mem_finite_closure_of_mem_closure, IsAlgebraic.adjoin_of_forall_isAlgebraic,
+      Matroid.closure_exchange]
+    match: partial
+    note: >-
+      By the first declaration, the elements that depend algebraically on S are the closure of S in the
+      matroid of the algebraically independent sets, for rings without zero divisors and with the ring K[S] in
+      place of the field K(S); by the second one this makes no difference. The matroid is finitary, so
+      the third declaration is the second claim of part (1). The fourth one is part (2), and the last one,
+      for the closure in any matroid, is part (3). So the whole proposition follows, but parts (1) and (3) are not
+      stated there for algebraic dependence.
+    checked: 2026-12-29
+
+def:transcendence-basis:
+  - decl: [IsTranscendenceBasis, isTranscendenceBasis_iff_algebraicIndependent_isAlgebraic]
+    match: definition
+    note: >-
+      Defined for families in a commutative algebra over a commutative ring, as the maximal algebraically
+      independent families. The second declaration gives the definition of the page, with the ring K[B] in
+      place of the field K(B).
+    checked: 2026-12-29
+
+thm:existence-of-transcendence-bases:
+  - decl: [exists_isTranscendenceBasis_between, exists_isTranscendenceBasis, exists_isTranscendenceBasis_superset,
+      isTranscendenceBasis_iff_maximal, AlgebraicIndependent.matroid_isBase_iff,
+      AlgebraicIndependent.matroid_spanning_iff, Matroid.isBase_iff_minimal_spanning]
+    match: partial
+    note: >-
+      For commutative algebras without zero divisors over a commutative ring, with the ring K[T] in place of
+      the field K(T), which is equivalent. The first three declarations are part (1), and the fourth one
+      describes the transcendence bases as the maximal algebraically independent sets. The last three describe
+      them as the minimal sets T such that L is algebraic over K[T]: they are the bases of a matroid,
+      and these sets T are its spanning sets. So the whole theorem follows, but this description is not one
+      declaration.
+    checked: 2026-12-29
+
+thm:transcendence-degree:
+  - decl: [AlgebraicIndependent.cardinalMk_le_trdeg, Algebra.IsAlgebraic.trdeg_le_cardinalMk,
+      IsTranscendenceBasis.cardinalMk_eq, AlgebraicIndependent.isTranscendenceBasis_of_trdeg_le_of_finite,
+      Algebra.IsAlgebraic.isTranscendenceBasis_of_le_trdeg_of_finite]
+    match: general
+    note: >-
+      For commutative algebras without zero divisors over commutative rings, with the ring K[T] in place of the
+      field K(T), which is equivalent. The first two declarations bound the transcendence degree from both sides,
+      and together they are part (1). The third one is part (2), and the last two are part (3), for families with
+      finitely many members and with the transcendence degree for the number n.
+    checked: 2026-12-29
+
+def:transcendence-degree:
+  - decl: [Algebra.trdeg, IsTranscendenceBasis.cardinalMk_eq_trdeg]
+    match: definition
+    note: >-
+      Defined for a commutative algebra over a commutative ring as the supremum of the cardinalities of the
+      algebraically independent subsets. By the second declaration it is the cardinality of every
+      transcendence basis if there are no zero divisors.
+    checked: 2026-12-29
+
+thm:transcendence-degree-in-towers:
+  - decl: [IsTranscendenceBasis.sumElim_comp, lift_trdeg_add_eq, trdeg_add_eq, trdeg_eq_zero_iff]
+    match: partial
+    note: >-
+      The first declaration is part (1), for families, and the next two are part (2), for towers of
+      commutative rings in which the largest one has no zero divisors and the maps are injective. By the last
+      one an algebra has the transcendence degree 0 if and only if it is algebraic; with part (2) this gives
+      part (3), which is not a declaration of its own.
+    checked: 2026-12-29
+
+prop:transcendence-degree-of-domains:
+  - decl: [exists_isTranscendenceBasis_subset, IsTranscendenceBasis.algebraMap_comp, trdeg_le_of_surjective,
+      trdeg_lt_aleph0_of_finiteType]
+    match: partial
+    note: >-
+      The first declaration gives a transcendence basis inside a set of generators, for an algebra
+      without zero divisors; by the second one it is also a transcendence basis of the field of fractions. The
+      third one is the inequality in part (2), and the last one says that the transcendence degree of a
+      finitely generated algebra is finite.
+    checked: 2026-12-29
+  - decl: [RingHom.injective_iff_ringKrullDim_le_of_surjective, TauCeti.ringKrullDim_eq_toNat_trdeg]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of equality in part (2) for finitely generated algebras: a surjective homomorphism from an
+      integral domain of finite dimension is injective if and only if the dimension of the target is not smaller,
+      and by the second declaration the dimension is the transcendence degree. For other integral domains of
+      finite transcendence degree this was not found.
+    checked: 2026-12-29
+
+prop:finitely-generated-field-extensions:
+  - decl: [trdeg_lt_aleph0, finite_of_isTranscendenceBasis, IsTranscendenceBasis.isAlgebraic_field,
+      Algebra.finite_of_essFiniteType_of_isAlgebraic]
+    match: partial
+    note: >-
+      Together these give part (1): the transcendence degree and all transcendence bases are finite (an instance in
+      the file of the first two declarations covers the finitely generated extensions), the extension is algebraic
+      over K(B), and a finitely generated algebraic extension is finite.
+    checked: 2026-12-29
+  - decl: TauCeti.finiteDimensional_algebraicClosure
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (3). Part (2) was not found.
+    checked: 2026-12-29
+
+def:separating-transcendence-basis:
+  - decl: Algebra.IsSeparablyGenerated
+    match: definition
+    note: >-
+      The class of the separably generated extensions, defined by the existence of a transcendence
+      basis s such that the extension is separable over K(s). This property of s is the first notion of the page; it
+      has no name of its own.
+    checked: 2026-12-29
+
+thm:existence-of-separating-transcendence-bases:
+  - decl: [exists_isTranscendenceBasis_and_isSeparable_of_perfectField,
+      exists_isTranscendenceBasis_and_isSeparable_of_linearIndepOn_pow_of_essFiniteType,
+      exists_isTranscendenceBasis_and_isSeparable_of_linearIndepOn_pow_of_adjoin_eq_top]
+    match: partial
+    note: >-
+      Under the assumptions (a) and (b), the first two declarations give a finite separating transcendence
+      basis, but they do not say that it can be chosen among given generators. By the third one this is
+      possible under the assumption (b) if all generators except one form a transcendence basis.
+    checked: 2026-12-29
+
+cor:finitely-generated-extensions-of-perfect-fields:
+  - decl: [exists_isTranscendenceBasis_and_isSeparable_of_perfectField, Field.exists_primitive_element]
+    match: partial
+    note: >-
+      The two steps of part (1): a finite separating transcendence basis, and one generator for the finite separable
+      extension that remains. Part (2) was not found.
+    checked: 2026-12-29
+
+ex:transcendence-degree:
+  - decl: [TauCeti.IsFractionRing.isTranscendenceBasis_algebraMap_X,
+      TauCeti.IsFractionRing.isSeparablyGenerated_polynomial]
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence of part (3), over any field: t is a transcendence basis of K(t), and K(t)/K is separably
+      generated.
+    checked: 2026-12-29

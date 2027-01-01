@@ -1,5 +1,5 @@
 ---
-description: "Manifolds and cell complexes, the area 57-XX of MSC2020 in ModernMath, with covering maps, the lifting of paths, homotopies, and maps, deck transformations, orientations and fundamental classes, simplicial volume, hyperbolic manifolds, and relative CW complexes."
+description: "Manifolds and cell complexes, the area 57-XX of MSC2020 in ModernMath, with covering maps, the lifting of paths, homotopies, and maps, deck transformations, the classification of covering spaces, the Seifert–van Kampen theorem, orientations and fundamental classes, simplicial volume, hyperbolic manifolds, and relative CW complexes."
 ---
 
 (sec-about-manifolds-and-cell-complexes)=
@@ -14,8 +14,8 @@ in it. Permanent tags assigned in this area begin with ZB.
 * [57Kxx Low-dimensional topology in specific dimensions](https://modernmath.com/msc/57Kxx/):
   the rigidity and the volume of hyperbolic manifolds.
 * [57Mxx General low-dimensional topology](https://modernmath.com/msc/57Mxx/): covering
-  maps, the lifting of paths and homotopies, and group actions with deck
-  transformations.
+  maps, the lifting of paths and homotopies, group actions with deck transformations, the
+  classification of covering spaces, and the Seifert–van Kampen theorem.
 * [57Nxx Topological manifolds](https://modernmath.com/msc/57Nxx/): orientations and
   fundamental classes, simplicial volume, also with a fixed fundamental group, and
   hyperbolic manifolds.

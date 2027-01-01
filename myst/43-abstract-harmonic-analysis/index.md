@@ -1,5 +1,5 @@
 ---
-description: "Abstract harmonic analysis, the area 43-XX of MSC2020 in ModernMath, with invariant means, amenable groups, and the convolution of measures."
+description: "Abstract harmonic analysis, the area 43-XX of MSC2020 in ModernMath, with amenable groups, the convolution of measures, Fourier series on compact abelian groups, and Sidon, Helson, and Kronecker sets."
 ---
 
 (sec-about-abstract-harmonic-analysis)=
@@ -11,8 +11,9 @@ their primary codes. Each sub-area below links to its page in the
 [tree of ModernMath](https://modernmath.com/msc/43-XX/), with its subjects and the pages
 in it. Permanent tags assigned in this area begin with Z7.
 
-* [43Axx Abstract harmonic analysis](https://modernmath.com/msc/43Axx/): invariant means
-  and amenable groups, and the convolution of measures.
+* [43Axx Abstract harmonic analysis](https://modernmath.com/msc/43Axx/): invariant means and amenable
+  groups, the convolution of measures, Fourier series on compact abelian groups, Sidon sets
+  with their Bohr topology and their partitions, and Helson and Kronecker sets.
 
 Amenable groups are also used in other areas.
 [](#sec-amenable-relations), in the area

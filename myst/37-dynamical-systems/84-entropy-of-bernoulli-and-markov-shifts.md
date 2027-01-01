@@ -552,14 +552,14 @@ $h_m(\sigma)\leq K$.
 Let $T$ be an irreducible matrix with entries in $\{0,1\}$. There is a stationary Markov chain in which exactly the transitions that $T$
 allows have positive probability, and in which all allowed words of a given length with the same first and the same last letter have the
 same probability. It is found from the positive eigenvectors, which exist by the Perron–Frobenius theorem
-({prf:ref}`thm-perron-frobenius-for-irreducible-matrices`).
+({prf:ref}`thm-perron-frobenius-irreducible`).
 
 :::{prf:proposition} The Markov chain of an irreducible matrix
 :label: prop-markov-chain-of-an-irreducible-matrix
 
 Let $A$ be a finite nonempty set, let $T=(t_{ab})_{a,b\in A}$ be an irreducible matrix with entries in $\{0,1\}$, and let $\lambda=r(T)$.
 Let $v=(v_a)$ be a vector and $u=(u_a)$ a row, both with positive entries, such that $Tv=\lambda v$, $uT=\lambda u$, and $\sum_au_av_a=1$;
-by {prf:ref}`thm-perron-frobenius-for-irreducible-matrices` there are such $u$ and $v$. Let
+by {prf:ref}`thm-perron-frobenius-irreducible`(1) there are such $u$ and $v$. Let
 
 $$
 \pi_a=u_av_a\qquad\text{and}\qquad p_{ab}=\frac{t_{ab}v_b}{\lambda v_a}\qquad(a,b\in A) .
@@ -570,7 +570,7 @@ $t_{ab}=1$. The numbers $\pi_a$ and $p_{ab}$ do not depend on the choice of $u$ 
 :::
 
 :::{prf:proof}
-We have $\lambda>0$ by {prf:ref}`thm-perron-frobenius-for-irreducible-matrices`(1). So
+We have $\lambda>0$ by {prf:ref}`thm-perron-frobenius-irreducible`(1). So
 
 $$
 \sum_bp_{ab}=\frac{(Tv)_a}{\lambda v_a}=1\qquad\text{and}\qquad\sum_a\pi_ap_{ab}=\frac1\lambda\sum_au_at_{ab}v_b=\frac{(uT)_bv_b}\lambda=\pi_b .
@@ -578,7 +578,8 @@ $$
 
 The sum of the numbers $\pi_a$ is $1$ by assumption, and the claims on the signs hold because $\lambda$ and all entries of $u$ and $v$ are
 positive. If $u'$ and $v'$ are another choice, then $u'=cu$ and $v'=dv$ with $c,d>0$ by
-{prf:ref}`thm-perron-frobenius-for-irreducible-matrices`, and $cd=1$ by the normalisation. The factors cancel in the formulas.
+{prf:ref}`thm-perron-frobenius-irreducible`(2) for $T$ and for the transposed matrix, which is irreducible
+({prf:ref}`prop-irreducible-matrix-transpose`(1)), and $cd=1$ by the normalisation. The factors cancel in the formulas.
 :::
 
 :::{prf:definition} Parry measure

@@ -335,6 +335,8 @@ are zeros of $g$. In the same way all zeros of the characteristic polynomial $h'
 {prf:ref}`prop-characteristic-polynomial`(3) we have $g'h'=\chi_M=gh$, and so $g'=g$ and $h'=h$.
 :::
 
+The next lemma is an upper bound for the powers. Their exact order of growth is given by {prf:ref}`thm-growth-of-matrix-powers`.
+
 :::{prf:lemma} Growth of the powers
 :label: lem-growth-of-powers
 

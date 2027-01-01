@@ -2,7 +2,7 @@
 # The Fourier transform and tempered distributions
 
 The Fourier transform turns derivatives into multiplications with polynomials, and convolutions into products. It is defined by an integral for integrable functions on $\mathbb{R}^n$. It maps the space of the rapidly decreasing smooth functions onto itself, and so it extends by duality to the continuous linear functionals on this space, the tempered distributions. These include
-the functions in $L^p(\mathbb{R}^n)$ for all $p$, and every tempered distribution has derivatives of all orders. So a linear differential operator with constant coefficients becomes the multiplication with a polynomial, and it is one of the operators $m(D)$ that multiply the Fourier transform with a function $m$. The Bessel potential spaces ([](#sec-bessel-potential-spaces))
+the functions in $L^p(\mathbb{R}^n)$ for all $p$, and every tempered distribution has derivatives of all orders. So a linear differential operator with constant coefficients becomes the multiplication with a polynomial, and it is one of the operators $m(D)$ that multiply the Fourier transform with a function $m$. The [Bessel potential spaces](#sec-bessel-potential-spaces)
 are defined by such operators.
 
 This page contains:

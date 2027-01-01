@@ -1,10 +1,10 @@
 # The reading guides of the area 52-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 52-XX:
   title: Convex and discrete geometry
-  topics: convex sets, Helly's theorem, and Jensen's inequality
+  topics: convex sets, polyhedra, and lattices
   description: >-
-    Convex geometry in ModernMath: convex sets and hulls, the theorems of Carathéodory, Radon,
-    and Helly, convex functions, and Jensen's inequality.
+    Convex and discrete geometry in ModernMath: convex sets and functions, linear
+    inequalities, polyhedra, the Brunn–Minkowski inequality, and lattices.
   about:
     - >-
       A subset of a real vector space is
@@ -13,13 +13,20 @@
       [Carathéodory, Radon, and Helly](52-convex-and-discrete-geometry/02-caratheodory-radon-helly)
       describe how convex sets depend on the dimension of the space, and a
       [convex function](52-convex-and-discrete-geometry/03-convex-functions) is one whose
-      graph lies on or below its chords.
+      graph lies on or below its chords. The set of solutions of finitely many linear
+      inequalities is a [polyhedron](52-convex-and-discrete-geometry/06-polyhedra-and-polytopes).
+    - >-
+      Discrete geometry studies, among other things, lattices in Euclidean spaces. Every
+      homomorphism from a lattice to the circle group is given by the inner product with a
+      vector, and one asks for a
+      [small vector](52-convex-and-discrete-geometry/09-characters-of-a-lattice-and-small-vectors)
+      with this property.
 52Axx:
   title: General convexity
-  topics: convex sets, Helly's theorem, and convex functions
+  topics: convex sets, convex functions, and Brunn–Minkowski
   description: >-
     General convexity: convex sets and hulls, the theorems of Carathéodory, Radon, and Helly,
-    and convex functions with Jensen's inequality.
+    convex functions, Farkas's lemma, and the Brunn–Minkowski inequality.
   about:
     - >-
       Intersections of [convex sets](52-convex-and-discrete-geometry/01-convex-sets) are
@@ -33,29 +40,69 @@
       corresponding mean of its values at the end points, and Jensen's inequality extends this
       to other means. A [convex space](52-convex-and-discrete-geometry/04-convex-spaces) is a
       set whose points have such means, with the usual rules for them; no ambient vector space
-      is given, and there may be none. The other three pages build on the page on convex sets.
+      is given, and there may be none. A system of
+      [linear inequalities](52-convex-and-discrete-geometry/05-linear-inequalities-and-farkas-lemma)
+      without solutions has a combination with nonnegative coefficients that is false.
+    - >-
+      The [Brunn–Minkowski inequality](52-convex-and-discrete-geometry/08-brunn-minkowski-inequality)
+      bounds the volume of the set of all sums of a point of one set and a point of another
+      from below by the volumes of the two sets.
     - >-
       This sub-area is also for convex bodies in two, three, and more dimensions, random
       convex sets, the asymptotic theory of convex bodies, mixed volumes, and inequalities.
+  start:
+    - heading: Convex sets
+      entries:
+        - entry: 52-convex-and-discrete-geometry/01-convex-sets
+          text: Convex sets
+          about: Convex sets, convex combinations, and convex hulls.
+        - entry: 52-convex-and-discrete-geometry/02-caratheodory-radon-helly
+          text: Carathéodory's theorem, Radon's theorem, and Helly's theorem
+          about: How convex sets depend on the dimension of the space.
+        - entry: 52-convex-and-discrete-geometry/05-linear-inequalities-and-farkas-lemma
+          text: Linear inequalities
+          about: Elimination of variables, Farkas's lemma, and finitely generated cones.
+    - heading: Convex functions
+      entries:
+        - entry: 52-convex-and-discrete-geometry/03-convex-functions
+          text: Convex functions
+          about: Convex functions on vector spaces, and Jensen's inequality.
+        - entry: 52-convex-and-discrete-geometry/07-convex-functions-of-several-variables
+          text: Convex functions of several variables
+          about: Gradients, Hessian matrices, and strong convexity.
 52Bxx:
   title: Polytopes and polyhedra
-  topics: MSC2020 subjects
+  topics: faces, vertices, and the Minkowski–Weyl theorem
   description: >-
-    Polytopes and polyhedra: the sub-area 52Bxx of MSC2020 and its subjects.
+    Polytopes and polyhedra: faces, vertices, facets, and the Minkowski–Weyl theorem, in the
+    sub-area 52Bxx of MSC2020.
   about:
     - >-
-      This sub-area is for polytopes and polyhedra: faces, symmetries, and diagrams, lattice
-      polytopes, shellability, dissections and valuations, and isoperimetric problems.
+      A [polyhedron](52-convex-and-discrete-geometry/06-polyhedra-and-polytopes) is the set of
+      solutions of finitely many linear inequalities, and a polytope is the convex hull of
+      finitely many points. By the Minkowski–Weyl theorem the polytopes are the bounded
+      polyhedra, and a polytope is the convex hull of its vertices.
+    - >-
+      This sub-area is also for the symmetries and diagrams of polytopes, lattice polytopes,
+      shellability, dissections and valuations, and isoperimetric problems.
 52Cxx:
   title: Discrete geometry
-  topics: MSC2020 subjects
+  topics: characters of lattices and optimal metrics
   description: >-
-    Discrete geometry: the sub-area 52Cxx of MSC2020 and its subjects.
+    Discrete geometry in ModernMath: the characters of a lattice and the small vectors that
+    represent them, and metrics that are adapted to an integral lattice.
   about:
     - >-
-      This sub-area is for discrete geometry: lattices and convex bodies, packings and
-      coverings, tilings and quasicrystals, rigidity, circle packings, arrangements, and
-      oriented matroids.
+      A homomorphism from a lattice in a Euclidean space to the circle group is given by the
+      inner product with a vector of the space, modulo the integers. The determinants of the
+      subgroups of the lattice give a bound for the
+      [least size of such a vector](52-convex-and-discrete-geometry/09-characters-of-a-lattice-and-small-vectors).
+      The bound depends on the inner product, and the page on
+      [optimal metrics](52-convex-and-discrete-geometry/10-optimal-metrics-for-integral-lattices)
+      chooses another one for which these determinants are large.
+    - >-
+      This sub-area is also for lattices and convex bodies, packings and coverings, tilings
+      and quasicrystals, rigidity, circle packings, arrangements, and oriented matroids.
     - >-
       [Tilings](05-combinatorics/52-tiles-and-tilings) in a discrete setting are treated in
       the area [Combinatorics](05-XX), and

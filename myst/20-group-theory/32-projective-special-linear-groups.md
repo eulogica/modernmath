@@ -25,8 +25,8 @@ This page contains:
 **Conventions.** The letter $K$ denotes a field, and $V$ denotes a vector space over $K$, whose dimension can be infinite unless
 the contrary is stated. The dual space of $V$ is $V^*$ ({prf:ref}`def-dual-module`). A *line* of $V$ is a subspace of dimension
 $1$, and a *hyperplane* is the kernel of a linear form $f\neq0$. The groups $\operatorname{GL}$, $\operatorname{SL}$,
-$\operatorname{PGL}$, and $\operatorname{PSL}$ are those of the page General and special linear groups
-([](#sec-general-and-special-linear-groups)). The elements of $K^n$ are columns, with the standard basis $(e_1,\dots,e_n)$. For
+$\operatorname{PGL}$, and $\operatorname{PSL}$ are those of the page
+[](#sec-general-and-special-linear-groups). The elements of $K^n$ are columns, with the standard basis $(e_1,\dots,e_n)$. For
 elements $g$ and $h$ of a group we write $[g,h]=ghg^{-1}h^{-1}$, and $G'$ is the commutator subgroup of a group $G$. A field with $q$
 elements is denoted by $\mathbb{F}_q$.
 

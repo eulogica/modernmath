@@ -30,11 +30,10 @@ It also contains the theorems on limits of periodic points in Hausdorff spaces, 
 rest point (Theorem~\ref{thm:periods-near-a-moving-point}) and the lemma that leads from points to compact sets
 (Lemma~\ref{lem:lower-bounds-on-compact-sets}); a criterion for rest points in compact Hausdorff spaces, by which every flow on a closed
 disc of the plane has one (Corollary~\ref{cor:rest-points-from-fixed-points-of-time-maps}); a flow on a compact $T_1$ space, which shows
-that the Hausdorff axiom is needed in these statements on flows (Example~\ref{ex:short-periods-in-a-compact-t1-space}); semilocally simply
-connected spaces (Definition~\ref{def:semilocally-simply-connected-space}) and the homotopy of nearby loops
-(Proposition~\ref{prop:nearby-loops-are-freely-homotopic}); a lemma on curves in an inner product space whose directions vary little
-(Lemma~\ref{lem:directions-in-a-half-space}); an integral inequality for periodic curves in normed spaces
-(Proposition~\ref{prop:mean-distances-on-a-periodic-curve}); the periods of the flow of a Lipschitz field
+that the Hausdorff axiom is needed in these statements on flows (Example~\ref{ex:short-periods-in-a-compact-t1-space}); the homotopy of
+nearby loops in semilocally simply connected spaces (Proposition~\ref{prop:nearby-loops-are-freely-homotopic}); a lemma on curves in an
+inner product space whose directions vary little (Lemma~\ref{lem:directions-in-a-half-space}); an integral inequality for periodic curves in
+normed spaces (Proposition~\ref{prop:mean-distances-on-a-periodic-curve}); the periods of the flow of a Lipschitz field
 (Corollary~\ref{cor:periods-of-lipschitz-flows}); and examples, which show that the constant $6$ is attained
 (Example~\ref{ex:optimal-constant-in-normed-spaces}) and how periods behave near a limit (Example~\ref{ex:periods-of-nearby-orbits}).
 
@@ -266,17 +265,9 @@ $p_\varphi(\theta)=1$ and an integer $m\geq1$. So item (2) of the theorem is fal
 \subsection{Limits of contractible periodic orbits}\label{sec:lp-contractible}
 
 A periodic orbit is contractible if the map of the circle that runs through it is null-homotopic. This property passes to the limit if loops
-that are close to each other are freely homotopic. They are so in locally path-connected spaces in which all sufficiently small loops can be
-contracted.
-
-\begin{definition}[Semilocally simply connected space]\label{def:semilocally-simply-connected-space}
-\uses{def:path-homotopy, def:neighbourhood}
-\source{see also \cite[p.~63]{Hatcher2002}}
-A topological space $X$ is \emph{semilocally simply connected} if every point $x\in X$ has a neighbourhood $U$ such that every loop at $x$
-whose image is contained in $U$ is homotopic in $X$ to the constant path at $x$.
-\end{definition}
-
-The homotopy may leave the neighbourhood $U$.
+that are close to each other are freely homotopic. They are so in locally path-connected spaces that are semilocally simply connected, which
+means that every point $x$ has a neighbourhood $U$ such that every loop at $x$ in $U$ can be contracted in the whole space
+(Definition~\ref{def:semilocally-simply-connected-space}). The homotopy may leave the neighbourhood $U$.
 
 \begin{proposition}[Nearby loops are freely homotopic]\label{prop:nearby-loops-are-freely-homotopic}
 \uses{def:semilocally-simply-connected-space, def:locally-path-connected-space, def:free-homotopy, def:compact-open-topology,
@@ -713,19 +704,18 @@ Vidal-López are cited in the versions on arXiv.
 The argument by which the limit of periodic points with periods that tend to zero is a rest point is used in Teschl's textbook for the flow
 of a differentiable vector field. With Brouwer's theorem it is shown there that a nonempty compact set that is homeomorphic to a closed
 ball, and is mapped into itself by the flow for positive times, contains a fixed point \cite[Lemma~6.8, p.~195]{Teschl2012}.
-Corollary~\ref{cor:rest-points-from-fixed-points-of-time-maps} is the same argument. The condition on small loops in
-Definition~\ref{def:semilocally-simply-connected-space} is found in Hatcher's textbook, as a necessary condition for the existence of a
-simply connected covering space \cite[p.~63]{Hatcher2002}. The statements on limits of periodic points, on the periods near compact sets, on
-contractible periodic orbits, and on short periods on manifolds follow Tau Ceti, a library for the proof assistant Lean.
+Corollary~\ref{cor:rest-points-from-fixed-points-of-time-maps} is the same argument. The statements on limits of periodic points, on the
+periods near compact sets, on contractible periodic orbits, and on short periods on manifolds follow Tau Ceti, a library for the proof
+assistant Lean.
 
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The limits of periodic points and of contractible
 periodic orbits are in \nolinkurl{Periodic/Limit.lean}, and the lower bounds near points and compact sets are in
-\nolinkurl{PeriodBound.lean}, both in the directory \nolinkurl{TauCeti/Dynamics/Flow}. The definition of semilocally simply connected spaces
-is in \nolinkurl{TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean}. The chains of open sets in the proof of
+\nolinkurl{PeriodBound.lean}, both in the directory \nolinkurl{TauCeti/Dynamics/Flow}. The chains of open sets in the proof of
 Proposition~\ref{prop:nearby-loops-are-freely-homotopic} are in \nolinkurl{TauCeti/Topology/Homotopy/TubeNeighborhood.lean}, and that every
-path in a space as in this proposition has such a chain is in \nolinkurl{On.lean} beside \nolinkurl{Basic.lean}. The free homotopy of nearby
+path in a space as in this proposition has such a chain is in
+\nolinkurl{TauCeti/AlgebraicTopology/SemilocallySimplyConnected/On.lean}. The free homotopy of nearby
 loops is not stated there in general. The case in which one of the two loops is null-homotopic is in \nolinkurl{On.lean}, for loops that
 depend continuously on a parameter. Yorke's theorem is in Tau Ceti for inner product spaces of finite dimension
 (\nolinkurl{TauCeti/Analysis/ODE/Yorke.lean}), and it is proved there by Wirtinger's inequality. This contains

@@ -82,7 +82,7 @@ measures, which is the case of commutative $A$.
 :label: thm-arveson-extension
 
 Let $E$ be an operator system, that is, a self-adjoint subspace containing the
-unit, in a unital C*-subalgebra $A$ of $B(K)$. Every completely positive map
+unit ({prf:ref}`def-operator-system`), in a unital C*-subalgebra $A$ of $B(K)$. Every completely positive map
 $u\colon E\to B(H)$ satisfies $\|u\|=\|u(1)\|$ and extends to a completely
 positive map $\hat u\colon A\to B(H)$ with $\|\hat u\|=\|u(1)\|$.
 :::

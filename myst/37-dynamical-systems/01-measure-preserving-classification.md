@@ -100,7 +100,7 @@ equivalent.
 :::{prf:remark}
 :label: rem-orbit-equivalence-history
 
-A nonamenable group without property (T) has two free ergodic pmp actions that
+A nonamenable group without property (T) ({prf:ref}`def-property-t`) has two free ergodic pmp actions that
 are not orbit equivalent, and a countably infinite group with
 property (T) has $2^{\aleph_0}$ such actions, pairwise not orbit equivalent.
 The free groups $F_n$,

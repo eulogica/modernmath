@@ -12,8 +12,8 @@ series with Fell algebras as subquotients.
 Archbold's upper multiplicity measures how far an irreducible representation is from
 satisfying Fell's condition.
 This page also recalls scattered C*-algebras, the noncommutative analogues of
-scattered compact spaces, and the standard diagonals of AF algebras
-([](#sec-af-algebras)). These classes recur in the computation of the
+scattered compact spaces, and the standard diagonals of
+[AF algebras](#sec-af-algebras). These classes recur in the computation of the
 dynamical spectra of AF and scattered algebras
 ([](#sec-dynamical-spectra-af)).
 
