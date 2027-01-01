@@ -30,7 +30,6 @@ $b\geq(a\vee b)\wedge\neg a$. If $F$ is prime, then $\neg b\in F$ if and only if
 
 \begin{proposition}[Equality modulo a filter]\label{prop:names-modulo-filter}
 \uses{def:boolean-value-formula, def:lattice-filter}
-\source{\cite[(14.11) and~(14.12), p.~208]{Jech2003}; \cite[Section~2, p.~6]{HamkinsSeabold2012}}
 Let $D$ be a class of $B$-names and $F$ a filter in $B$.
 \begin{enumerate}
 \item The relation $\lVert x=y\rVert\in F$ is an equivalence relation on $D$.
@@ -50,8 +49,10 @@ $b\wedge\lVert\varphi[a]\rVert_D=b\wedge\lVert\varphi[a']\rVert_D$ by Theorem~\r
 
 \begin{definition}[Quotient by a filter]\label{def:names-filter-quotient}
 \uses{prop:names-modulo-filter, def:language-set-theory}
-\source{\cite[(14.11) and~(14.12), p.~208]{Jech2003}; \cite[Section~2, p.~6]{HamkinsSeabold2012};
-  \cite[Section~2, Definition~2, pp.~149--150]{Vopenka1967}}
+\earliest{\cite[Section~2, Definition~2, pp.~149--150]{Vopenka1967}, for an ultrafilter and a class with values
+  of membership in $B$, without passing to the classes $[x]_F$}
+\origin{\cite[(14.11) and~(14.12), p.~208]{Jech2003} and \cite[\S2.2.10(2), p.~59]{KusraevKutateladze1999} for
+  an ultrafilter}
 Let $D$ be a set of $B$-names and $F$ a filter in $B$. The \emph{quotient} $D/F$ is the following $L_\in$-structure. Its underlying set is the set of the
 classes $[x]_F=\{y\in D:\lVert x=y\rVert\in F\}$ of the elements $x$ of $D$, and the symbol $\in$ is interpreted by the relation $E$ with
 \[
@@ -68,7 +69,8 @@ with a binary relation.
 
 \begin{definition}[Full set of names]\label{def:full-set-names}
 \uses{def:boolean-value-formula}
-\source{\cite[(14.10), p.~208]{Jech2003}; \cite[Section~1, p.~2]{HamkinsSeabold2012}}
+\origin{\cite[(14.10), p.~208]{Jech2003}, for any class with values in $B$ for $=$ and $\in$ that obey the laws
+  of equality}
 A set $D$ of $B$-names is \emph{full} if for every $L_\in$-formula $\varphi$, every variable $x$, and every assignment $a\colon X\to D$ such that
 the free variables of $\varphi$ belong to $X\cup\{x\}$ there is $d\in D$ with
 \[
@@ -81,8 +83,10 @@ full if and only if all these suprema are maxima. A full set is not empty.
 
 \begin{theorem}[Fullness]\label{thm:fullness-names}
 \uses{def:full-set-names, def:closed-disjoint-mixtures}
-\source{\cite[Lemma~14.19, p.~211]{Jech2003}; \cite[Lemma~2, p.~3]{HamkinsSeabold2012};
-  \cite[Section~2, proof of Metatheorem~1, p.~150]{Vopenka1967}}
+\otherhypotheses{for the first claim of item (1): \cite[Section~2, proof of Metatheorem~1, p.~150]{Vopenka1967}
+  for a class with values of membership in $B$, where equality is defined by membership;
+  \cite[Lemma~14.19, p.~211]{Jech2003} and \cite[Theorem~2.3.10, pp.~66--67]{KusraevKutateladze1999} for the
+  class of all names}
 Let $D$ be a set of $B$-names.
 \begin{enumerate}
 \item If $D$ is closed under disjoint mixtures, then $D$ is full. In particular, $V^B_{\alpha+1}$ is full for every ordinal $\alpha$.
@@ -109,8 +113,10 @@ The same argument shows that $\lVert(\exists x\,\varphi)[a]\rVert_{V^B}$ is atta
 
 \begin{theorem}[Łoś's theorem for names]\label{thm:los-names}
 \uses{def:names-filter-quotient, def:full-set-names, def:satisfaction}
-\source{\cite[Lemma~14.14, p.~208]{Jech2003}; \cite[Lemma~10, p.~6]{HamkinsSeabold2012};
-  \cite[Section~2, Metatheorem~1, p.~150]{Vopenka1967}}
+\origin{\cite[Lemma~14.14, p.~208]{Jech2003} for an ultrafilter, that is, a prime filter in $B$; for an atomic
+  formula the claim is the definition of the quotient}
+\otherhypotheses{\cite[Section~2, Metatheorem~1, p.~150]{Vopenka1967} for an ultrafilter and a class with values
+  of membership in $B$ that is closed under disjoint mixtures, where equality is defined by membership}
 Let $D$ be a set of $B$-names and $F$ a filter in $B$. Let $\varphi$ be an $L_\in$-formula and $a$ an assignment in $D$ whose domain contains the free
 variables of $\varphi$, and let $[a]_F$ be the assignment $x\mapsto[a(x)]_F$ in $D/F$. If $\varphi$ is atomic, or if $D$ is full and $F$ is prime, then
 \[
@@ -135,7 +141,12 @@ the same way, with the set of the names of the least possible rank in place of a
 
 \begin{corollary}[Models from Boolean values]\label{cor:models-from-boolean-values}
 \uses{thm:los-names, def:first-order-theory, def:semantic-consequence}
-\source{\cite[p.~208]{Jech2003}; \cite[Section~2, p.~6]{HamkinsSeabold2012}}
+\origin{\cite[Section~2, p.~6]{HamkinsSeabold2012} for item (1) (a sketch), written for $V^B$ and the axioms of
+  set theory in the place of $D$ and $T$, with the remark that the quotient can be formed in this way for every
+  Boolean-valued model}
+\otherhypotheses{\cite[pp.~207--208]{Jech2003} for item (1), with a weaker conclusion: if all axioms of set
+  theory have the value $1$, then a sentence whose value is not $0$ is consistent with them, by the rules of
+  proof and without a quotient}
 Let $D$ be a full set of $B$-names, let $T$ be the set of the $L_\in$-sentences $\sigma$ with $\lVert\sigma\rVert_D=1$, and let $\varphi$ be an
 $L_\in$-sentence.
 \begin{enumerate}
@@ -175,8 +186,9 @@ full. The larger set $V^B_{\omega+1}$ is full by Theorem~\ref{thm:fullness-names
 
 \begin{definition}[Valuation of a name]\label{def:name-valuation}
 \uses{def:boolean-valued-name, prop:names-induction, thm:transfinite-induction}
-\source{\cite[Definition~14.27, p.~216]{Jech2003}; \cite[p.~5]{HamkinsSeabold2012};
-  \cite[Section~9, Definition~1, p.~168]{Vopenka1967}}
+\earliest{\cite[Section~9, Definition~1, p.~168]{Vopenka1967}, by the same recursion, for a generic ultrafilter,
+  which is called free there}
+\origin{\cite[Definition~14.27, p.~216]{Jech2003}, by the same recursion, for a generic ultrafilter}
 Let $U$ be a subset of $B$. The \emph{valuation} $x^U$ of a $B$-name $x$ at $U$ is the set defined by recursion on the rank of $x$ by
 \[
 x^U=\{t^U:t\in\operatorname{dom}(x),\ x(t)\in U\}.
@@ -185,7 +197,9 @@ x^U=\{t^U:t\in\operatorname{dom}(x),\ x(t)\in U\}.
 
 \begin{proposition}[Rules for valuations]\label{prop:name-valuation-rules}
 \uses{def:name-valuation, def:canonical-name, def:image-name}
-\source{see also \cite[Section~9, Lemma~2, p.~168]{Vopenka1967}}
+\otherhypotheses{\cite[proof of Lemma~14.31, p.~217]{Jech2003} for item (1), for a generic ultrafilter (a
+  sketch); \cite[\S3.2, Lemma~1, p.~459]{Grigorieff1975} for item (2), for an automorphism and a generic
+  ultrafilter, where names are sets of pairs}
 \begin{enumerate}
 \item If $U\subseteq B$ and $1\in U$, then $\check{x}^U=x$ for every set $x$.
 \item Let $f\colon B\to C$ be an injective complete homomorphism of complete Boolean algebras, and let $U\subseteq C$. Then
@@ -209,7 +223,13 @@ $\{t^{f^{-1}(U)}:t\in\operatorname{dom}(x),\ x(t)\in f^{-1}(U)\}=x^{f^{-1}(U)}$.
 
 \begin{theorem}[Two-valued names]\label{thm:two-valued-names}
 \uses{def:name-valuation, def:boolean-value-formula, def:names-filter-quotient, def:canonical-name}
-\source{\cite[Section~4, Lemma~3, Lemma~4, and Metatheorem~3, p.~157]{Vopenka1967}; see also \cite[p.~207]{Jech2003}}
+\origin{\cite[Lemma~14.28 and its proof, p.~216]{Jech2003} for item (1), as the case of the generic ultrafilter
+  $\{1\}$ over the universe of sets; \cite[Theorem~2.2.8(4), pp.~56--57]{KusraevKutateladze1999} for item (2),
+  where $v(x)$ is the only set with this property}
+\otherhypotheses{\cite[\S2.2.9(1), p.~58]{KusraevKutateladze1999} for item (4), for the class of all names and
+  for canonical names in the place of the values of $a$; \cite[Section~9, Metatheorem~1,
+  pp.~168--169]{Vopenka1967} for $=$ and $\in$ in item (1) and for item (4), for the class of all names without
+  the weight $0$, as the case of the generic ultrafilter $\{1\}$ (a sketch)}
 Let $B=\{0,1\}$ with $0\neq1$, and write $v(x)=x^{\{1\}}$ for the valuation of a $B$-name $x$ at $\{1\}$.
 \begin{enumerate}
 \item For all $B$-names $x$ and $y$, $\lVert x=y\rVert=1$ if and only if $v(x)=v(y)$, $\lVert x\in y\rVert=1$ if and only if $v(x)\in v(y)$, and
@@ -250,8 +270,10 @@ begins with the remark that the parameters of the models of set theory construct
 ultrafilter on it \cite[p.~145]{Vopenka1967}. The paper proves the theorem that a formula holds in the quotient if and only if its value
 belongs to the ultrafilter, for every class with values in $B$ that is closed under disjoint mixtures and in which $x\in z$ and $x=y$ imply $y\in z$ with the value $1$; its proof contains the maximum principle
 \cite[Section~2, Definition~3, Definition~4, and Metatheorem~1, p.~150]{Vopenka1967}. It also defines the valuation of a name at an ultrafilter that the paper calls free, and that is
-now called generic \cite[Section~8, Definition~3, p.~166, and Section~9, Definition~1, p.~168]{Vopenka1967}, and shows that over the algebra $\{0,1\}$ the names are
-the canonical names of the sets, because there the weights of a name are not allowed to be $0$ \cite[Section~4, p.~157]{Vopenka1967}.
+now called generic \cite[Section~8, Definition~3, p.~166, and Section~9, Definition~1, p.~168]{Vopenka1967}, and states that over the algebra $\{0,1\}$ the names are
+the canonical names of the sets, because there the weights of a name are not allowed to be $0$ \cite[Section~4, p.~157]{Vopenka1967}. Scott's paper of the
+same year names Vop\v{e}nka for the passage to ordinary models by a homomorphism from the Boolean algebra to $\{0,1\}$, and says that an arbitrary homomorphism
+gives models that are not well-founded \cite[p.~110]{Scott1967BooleanValued}.
 
 The theorem is the analogue of Łoś's theorem on ultraproducts (Theorem~\ref{thm:los}); the History of Page~\ref{sec:ultraproducts-compactness} treats the origin
 of that theorem. The word \emph{full}, and the remark that a sentence whose value is not $0$ is consistent, are taken from Jech \cite[p.~208]{Jech2003}. Kunen mentions

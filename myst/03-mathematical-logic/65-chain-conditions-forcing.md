@@ -252,9 +252,15 @@ with drawing attention to it in set theory and topology (p. 128 of {cite}`Marcze
 paper also has the form for families with repetitions, and shows that the measurable sets of
 positive measure have the second property ((ii) and (iii), pp. 128–129 of {cite}`Marczewski1947`).
 For the nonempty open sets of a topological space, ordered by inclusion, these are the countable
-chain condition of {prf:ref}`def-topological-chain-condition` and the Knaster property. The relation between chain conditions and the
-preservation of cardinals in forcing is basically due to Cohen (Historical Notes to Chapter 15 of
-{cite}`Jech2003`).
+chain condition of {prf:ref}`def-topological-chain-condition` and the Knaster property. The
+relation between chain conditions and the preservation of cardinals in forcing is basically due to
+Cohen (Historical Notes to Chapter 15 of {cite}`Jech2003`). His book of 1966 shows that the
+forcing notion of the finite partial functions that gives many new subsets of $\mathbb{N}$ has
+only countable sets of pairwise incompatible conditions, and derives from this that the cardinals
+are preserved (Lemma 2, p. 131, and Theorem 2, p. 132 of {cite}`Cohen1966`). Kunen and Tall state
+the countable chain condition, the Knaster property, and the property of being $\sigma$-centred
+for partially ordered sets, beside the corresponding properties of topological spaces (pp. 174 and
+180 of {cite}`KunenTall1979`).
 
 It is not decided by the axioms of set theory whether the countable chain condition implies the
 Knaster property. Martin's axiom for $\aleph_1$ dense sets implies that it does (Theorem 16.21 of
