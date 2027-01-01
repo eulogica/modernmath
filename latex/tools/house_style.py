@@ -8,12 +8,14 @@ after the line `\\history` (`% history` in the MyST version), is where people ar
 their works cited; the links to formalisations belong to the note after `% formalisation-note`.
 For every entry, in both versions, this script checks that
 
-* cite: works are cited only in the History, in that note, and in the lines \\origin{...} and
-  \\source{...} of the LaTeX version, which print nothing;
+* cite: works are cited only in the History, in that note, and in the lines of the LaTeX version
+  that give the literature of a statement or a proof, such as \\origin{...} and \\source{...};
+* sources: those lines are in order (statement_sources.faults): their works are in the
+  bibliography, and they say what they have to say;
 * link: every other link of the text goes to modernmath.com;
-* history: the entry has a History, in paragraphs, that cites every work of its \\origin and
-  \\source lines, so that the reader finds them all in the Bibliography of the page. The
-  introduction of an area without entries needs none;
+* history: the entry has a History, in paragraphs, that cites every work of its \\source lines
+  that the sources of no statement of the page name, so that the reader finds them all in the
+  Bibliography of the page. The introduction of an area without entries needs none;
 * title: the title of a statement says what it is about, and is not a name or a place in a book;
 * work: the text speaks of no work, published or not, of no library of formal proofs and of no
   year;
@@ -36,6 +38,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import layout  # noqa: E402
 import site_map  # noqa: E402
+import statement_sources  # noqa: E402
+import status  # noqa: E402
 
 PENDING = set()
 NOTE = "\n% formalisation-note\n"
@@ -47,6 +51,8 @@ LINK_TEX = re.compile(r"\\(?:href|url)\{([^}]*)\}")
 LINK_MYST = re.compile(r"\]\((\w+:[^)\s]*)\)|<(https?:[^>\s]*)>")
 MATHS = re.compile(r"\\\((?:.|\n)*?\\\)|\\\[(?:.|\n)*?\\\]|(?<!\\)\$\$(?:.|\n)*?\$\$|(?<!\\)\$(?:\\.|[^$\\])*\$|"
                    r"\\begin\{(equation|align|gather|multline|tikzcd|array)\*?\}(?:.|\n)*?\\end\{\1\*?\}")
+STATEMENT = re.compile(r"\\begin\{(%s|proof)\}(.*?)\\end\{\1\}" % "|".join(site_map.KINDS), re.S)
+WORKS_KNOWN = status.bib_types()   # the keys of the bibliography
 SILENT = re.compile(r"\\(?:label|uses|proves|illustrates|ref|eqref|includegraphics|input|begin|end)"
                     r"\*?(?:\[[^\]]*\])?\{[^}]*\}")
 
@@ -178,10 +184,11 @@ class Names:
 
     def commas(self, text):
         """The lists "A, B and C" of surnames, without the comma before the last. In "according
-        to A, B and C" the comma may end a clause."""
+        to A, B and C", as in "According to D and A, B and C", the comma may end a clause."""
         for m in self.closing.finditer(text):
             before = self.last.search(text, max(0, m.start() - 60), m.start())
-            if before and not re.search(r"\baccording to\s+$", text[:before.start()][-30:]):
+            if before and not re.search(r"\b[Aa]ccording to\s+(?:[^\s,.;]+\s+and\s+)?$",
+                                        text[:before.start()][-60:]):
                 yield before.start(), text[before.start():m.end()].replace("\u200b", "")
 
     def credits(self, text):
@@ -227,12 +234,19 @@ def check(stem, names):
         found.append((rule, rel, text.count("\n", 0, at) + 1, " ".join(words.split())[:150]))
     body, past, _ = parts(tex, "tex")
     lit = re.sub(r"(?<!\\)%.*", lambda m: " " * len(m.group(0)), body)
-    spans = [(m.start(), site_map.balanced(lit, m.end())[1]) for m in site_map.LITERATURE.finditer(lit)]
-    given = {}
+    spans = [(m.start(), site_map.balanced(lit, m.end())[1], m.group(1))
+             for m in site_map.LITERATURE.finditer(lit)]
+    for m in STATEMENT.finditer(lit):
+        for fault in statement_sources.faults(m.group(1), m.group(2), WORKS_KNOWN):
+            add("sources", tex_rel, lit, m.start(), fault)
+    given, shown = {}, set()   # the works of \\source lines, and those that the page shows
     for m in CITE_TEX.finditer(lit):
         keys = [k.strip() for k in m.group(1).split(",") if k.strip()]
-        if any(a <= m.start() < b for a, b in spans):
+        line = next((name for a, b, name in spans if a <= m.start() < b), None)
+        if line == "source":
             given.update((k, m.start()) for k in keys)
+        elif line:
+            shown.update(keys)
         else:
             add("cite", tex_rel, lit, m.start(), lit[max(0, m.start() - 50):m.end()])
     for m in LINK_TEX.finditer(lit):
@@ -253,7 +267,7 @@ def check(stem, names):
     else:
         cited = {k.strip() for m in CITE_TEX.finditer(past) for k in m.group(1).split(",")}
         twin = {k.strip() for m in CITE_MYST.finditer(m_past) for k in m.group(1).split(",")}
-        for k in sorted(set(given) - cited):
+        for k in sorted(set(given) - shown - cited):
             add("history", tex_rel, lit, given[k], f"{k} is not cited in the History")
         if cited != twin:
             found.append(("history", myst_rel, 0, "the versions of the History cite different works: "
