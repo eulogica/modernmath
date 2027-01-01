@@ -363,7 +363,7 @@ quasi-isometry of connected $4$-regular graphs is universal (Theorems 1.10 and 1
 Definition 4.1 of {cite}`Thomas2008`). Thomas conjectured that quasi-isometry of finitely
 generated groups is universal too, and that virtual isomorphism is strictly Borel reducible to
 it (Conjectures 1.6 and 1.9 of {cite}`Thomas2008`), and left open whether quasi-isometry is
-essentially countable (Section 3 of {cite}`Thomas2008`). He had proved in 2006 that it is not
+essentially countable (Section 3 of {cite}`Thomas2008`). Thomas had proved in 2006 that it is not
 smooth (Theorem 3.6 of {cite}`Thomas2006Cayley`, and Theorem 1.13 of {cite}`Thomas2008`).
 
 The three orange arrows of {numref}`fig-reducibility-map` are theorems of LogicArtificialis from

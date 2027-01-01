@@ -75,7 +75,7 @@ relation (pp. 5–9 of {cite}`Dixmier1960Structures`). Theorems of Glimm of 1961
 $C^*$-algebras {cite:p}`Glimm1961` and of Thoma on discrete groups together show that unitary
 equivalence of the irreducible representations of a countable group is smooth exactly when the
 group is abelian-by-finite; Thomas states them in this form (Theorem 1.1 of
-{cite}`Thomas2015`). Thoma proved his theorem for countable groups in 1964
+{cite}`Thomas2015`). Thoma proved the theorem for countable groups in 1964
 {cite:p}`Thoma1964`, and for all discrete groups in 1968 (p. 190 of {cite}`Thoma1968`).
 
 Building on Thoma's work, Hjorth proved that for all other countable groups classification by

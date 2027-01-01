@@ -87,10 +87,10 @@ Slaman and Steel; its proof was published in 2016, in a joint paper with Marks
 {cite:p}`MarksSlamanSteel2016`. For recursive isomorphism, Dougherty and Kechris proved
 universality on sequences of natural numbers, Andretta, Camerlo, and Hjorth reduced the number of
 values to five in 2001 {cite:p}`AndrettaCamerloHjorth2001`, and Marks to three in 2017 (Theorem
-1.6 of {cite}`Marks2017`); his proof omits a case, which the errata on his web page supply. Marks
-conjectures that with two values it is not universal, and shows that no measure can detect this
-(Theorem 1.7 and Conjecture 1.2 of {cite}`Marks2017`). The case of permutations and equivalence
-relations is in the paper of Andretta, Camerlo, and Hjorth (Proposition 3.8 of
+1.6 of {cite}`Marks2017`); the proof omits a case, which the errata on the web page of the author
+supply. Marks conjectures that with two values it is not universal, and shows that no measure can
+detect this (Theorem 1.7 and Conjecture 1.2 of {cite}`Marks2017`). The case of permutations and
+equivalence relations is in the paper of Andretta, Camerlo, and Hjorth (Proposition 3.8 of
 {cite}`AndrettaCamerloHjorth2001`), that of the other countable structures is due to Camerlo
 {cite:p}`Camerlo2002`, and that of polynomial-time Turing equivalence to Marks
 {cite:p}`Marks2018`. In 2025 Lutz and Siskind proved a part of Martin's conjecture for

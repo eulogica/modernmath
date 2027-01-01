@@ -150,7 +150,7 @@ restricted to the sequences whose $n$-th term is an integer multiple of $\vareps
 sequence $(\varepsilon_n)$ of positive numbers in $\ell^p$ (Lemma 2.2 of
 {cite}`Hjorth2000Banach`). A reduction of $E_{\ell^p}$ itself to its restriction to $\mathbb{X}$
 is in Kanovei's notes of 2006 (Definition 5.4 and Lemma 5.5 of {cite}`KanoveiVaria2006`), which
-are a preprint, and in his book of 2008 (Lemma 6.2.2 of {cite}`Kanovei2008`). In 2006 Oliver
+are a preprint, and in Kanovei's book of 2008 (Lemma 6.2.2 of {cite}`Kanovei2008`). In 2006 Oliver
 reduced $E_{c_0}$ to the equivalence relation of the density ideal by translated clipping
 functions and by rounding to the nearest dyadic rational (Claim 1.7 and Definitions 1.8 and 1.9 of
 {cite}`Oliver2006`).
