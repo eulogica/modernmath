@@ -8,8 +8,12 @@ an orbit is homeomorphic to the corresponding coset space.
 
 \begin{definition}[Polish and Borel $G$-spaces]\label{def:g-space}
 \uses{def:polish-group}
-\source{\cite[Definitions~3.1.1, 3.1.2, and~3.3.1]{Gao2009};
-  \cite[Sections~2.1 and~2.2]{BeckerKechris1996}}
+\earliest{\cite[pp.~38--39]{Effros1965} for Polish $G$-spaces, which are called \emph{polonais
+transformation groups}; \cite[p.~335]{BeckerKechris1993} for Borel $G$-spaces}
+\origin{\cite[\S\S2.1 to~2.3, pp.~13, 14, and~17]{BeckerKechris1996};
+\cite[Definitions~3.1.1, 3.1.2, and~3.3.1, pp.~71 and~81]{Gao2009}}
+\othermeaning{\cite[pp.~327--328]{Mackey1962}: a Borel $G$-space is a space with an action from the
+right of a separable locally compact group, and its Borel structure need not be standard}
 An \emph{action} of a group $G$ on a set $X$ is a map $G\times X\to X$,
 $(g,x)\mapsto g\cdot x$, with $1_G\cdot x=x$ and $g\cdot(h\cdot x)=(gh)\cdot x$.
 If $G$ is a Polish group, a \emph{Polish $G$-space} is a Polish space $X$ with a
@@ -19,8 +23,7 @@ $X$ with an action of $G$ that is a Borel map.
 
 \begin{theorem}\label{thm:separate-continuity}
 \uses{def:g-space, prop:baire-groups}
-\source{\cite[Theorem~3.1.4]{Gao2009}; \cite[Theorem~9.14]{Kechris1995};
-  \cite[Proposition~2.2.1]{BeckerKechris1996}}
+\origin{\cite[Theorem~9.14, p.~62]{Kechris1995}; \cite[Theorem~3.1.4, p.~72]{Gao2009}}
 Let $G$ be a Polish group and $X$ a metrizable space. An action of $G$ on $X$ is
 continuous if and only if it is separately continuous, that is, if
 $x\mapsto g\cdot x$ is continuous for every $g\in G$ and $g\mapsto g\cdot x$ is
@@ -29,8 +32,10 @@ continuous for every $x\in X$.
 
 \begin{definition}[Orbits and stabilisers]\label{def:orbits}
 \uses{def:g-space}
-\source{\cite[Definitions~3.1.6 to~3.1.9 and~3.4.2]{Gao2009};
-  \cite[Section~2.1]{BeckerKechris1996}}
+\earliest{\cite[p.~39]{Effros1965} for orbits, stabilisers, and the map from $G/G_x$ onto the
+orbit}
+\origin{\cite[\S2.1, pp.~13--14]{BeckerKechris1996};
+\cite[Definitions~3.1.6 to~3.1.9 and~3.4.2, pp.~73 and~86]{Gao2009}}
 Let $G$ act on $X$. The \emph{orbit} of $x\in X$ is $G\cdot x=\{g\cdot x:g\in G\}$
 and its \emph{stabiliser} is $G_x=\{g\in G:g\cdot x=x\}$; the map
 $gG_x\mapsto g\cdot x$ is a bijection from $G/G_x$ onto $G\cdot x$, and
@@ -43,8 +48,10 @@ and a \emph{$G$-embedding} is an injective $G$-map.
 
 \begin{example}\label{ex:actions}
 \uses{def:g-space, thm:quotients}
-\source{\cite[Example~3.1.5]{Gao2009}; \cite[Section~7.1]{Hjorth2000};
-  \cite[Exercises~3.1.1 and~3.1.2]{Gao2009}; \cite[Exercise~3.1.3]{Gao2009}}
+\source{\cite[Exercises~3.1.1 and~3.1.2, p.~74]{Gao2009}}
+\origin{\cite[Example~3.1.5, pp.~72--73]{Gao2009} for the actions of a group on itself and for
+groups of isometries and of homeomorphisms; \cite[p.~119]{Hjorth2000} for $G/H$;
+\cite[\S2.4(iii), p.~21]{BeckerKechris1996} for the shift, for Polish $X$}
 Every Polish group acts continuously on itself by left multiplication and by
 conjugation, and, for every closed subgroup $H$,
 on the Polish space $G/H$ by left translation.
@@ -52,13 +59,16 @@ A closed subgroup of $\mathrm{Iso}(X,d)$, or of $H(X)$ for compact $X$, acts
 continuously on $X$. A countable discrete group $G$ acts continuously
 on $X^G$ by the shift, for every topological space $X$. If a Polish group $G$ acts
 continuously on a compact Polish space $X$, then $g\mapsto(x\mapsto g\cdot x)$
-is an isomorphism of $G$ with a subgroup of $H(X)$. For the logic action of $S_\infty$ on spaces of
+is a continuous homomorphism of $G$ into $H(X)$, and it is injective if and only if
+$1_G$ is the only element of $G$ that fixes every point of $X$. For the logic action of $S_\infty$ on spaces of
 countable structures, see also Definition~\ref{def:logic-action}.
 \end{example}
 
 \begin{definition}[The logic action]\label{def:logic-action}
 \uses{def:g-space, ex:s-infinity, def:automorphism-group}
-\source{\cite[Section~3.6]{Gao2009}}
+\earliest{\cite[p.~282]{Vaught1974}, for languages that may also have constants}
+\origin{\cite[p.~337]{BeckerKechris1993}; \cite[\S2.5, p.~22]{BeckerKechris1996};
+\cite[\S3.6, p.~92]{Gao2009}}
 Let $L=\{R_i\}_{i\in I}$ be a countable relational language, $R_i$ an
 $n_i$-ary relation symbol. The space $\mathrm{Mod}(L)$ of $L$-structures with
 universe $\mathbb{N}$ is identified with $\prod_{i\in I}2^{\mathbb{N}^{n_i}}$,
@@ -72,15 +82,18 @@ the isomorphism relation $\cong_L$.
 
 \begin{theorem}[Stabilisers and orbits of Borel actions]\label{thm:miller}
 \uses{def:orbits, thm:pettis, thm:dixmier}
-\source{\cite[Theorem~3.3.2]{Gao2009}; \cite[Theorems~9.17 and~15.14]{Kechris1995};
-  \cite[Proposition~3.1.10]{Gao2009}}
+\earliest{\cite[Theorems~2 and~$2'$, pp.~167--168]{Miller1977}}
+\origin{\cite[Theorem~9.17, pp.~62--63, and Theorem~15.14, p.~93]{Kechris1995};
+\cite[Theorem~3.3.2, pp.~81--82]{Gao2009}}
+\otherhypotheses{\cite[Theorem~1, p.~129]{RyllNardzewski1964} for a transitive action on a metric space, that
+  is, for a single orbit, such that the map $g\mapsto g\cdot x$ is continuous for some point $x$}
 Let $G$ be a Polish group and $X$ a Borel $G$-space. For every $x\in X$ the
 stabiliser $G_x$ is closed and the orbit $G\cdot x$ is Borel.
 \end{theorem}
 
 \begin{proposition}\label{prop:orbit-er-analytic}
 \uses{def:orbits, thm:miller, prop:analytic-projections, thm:lusin-souslin}
-\source{\cite[Section~3.4 and Proposition~3.4.8]{Gao2009}; \cite[Section~3.4]{Gao2009}}
+\origin{\cite[Proposition~3.4.8, p.~88]{Gao2009} for free actions}
 Let $G$ be a Polish group and $X$ a Borel $G$-space. Then $E^X_G$ is an analytic
 subset of $X\times X$, and it is Borel if the action is free. An analytic equivalence
 relation with a class that is not Borel is therefore not the orbit
@@ -98,9 +111,11 @@ theorem (Theorem~\ref{thm:lusin-souslin}).
 
 \begin{theorem}[Effros's theorem]\label{thm:effros}
 \uses{def:orbits, thm:quotients, prop:baire-groups}
-\source{\cite[Theorem~3.2.4]{Gao2009}; \cite[Theorem~2.2.2]{BeckerKechris1996};
-  \cite[Theorem~3.4.4]{Gao2009}; \cite[Theorem~2.2.4]{BeckerKechris1996};
-  \cite[Proposition~3.4.5]{Gao2009}; \cite[Proposition~2.2.5]{BeckerKechris1996}}
+\earliest{\cite[Theorem~2.1 and Lemma~2.5, pp.~39--41]{Effros1965} for the equivalence of (1)
+to~(3), stated for all orbits at once, and for the orbit spaces that are $T_0$}
+\origin{\cite[Theorem~3.2.4, pp.~76--77, and Theorem~3.4.4, pp.~86--87]{Gao2009} for all claims
+but the last; \cite[I, \S8.3, Proposition~8, p.~79]{Bourbaki1989} for the last claim, for the
+quotient of a topological space by an open equivalence relation}
 Let $G$ be a Polish group and $X$ a Polish $G$-space. For $x\in X$ the following
 are equivalent.
 \begin{enumerate}
@@ -115,7 +130,11 @@ $E^X_G$ is closed.
 
 \begin{theorem}[Topological realisation of Borel actions]\label{thm:topological-realisation}
 \uses{def:g-space}
-\source{\cite[Theorem~5.2.1]{BeckerKechris1996}; \cite[Theorem~4.4.6]{Gao2009}}
+\earliest{\cite[Theorem~1.1, p.~335, with a sketch of the proof on pp.~338--339]{BeckerKechris1993}}
+\origin{\cite[Theorem~5.2.1, pp.~58--65]{BeckerKechris1996};
+\cite[Theorem~4.4.6, pp.~110--113]{Gao2009}}
+\otherhypotheses{\cite[Theorem~2 and its corollary, pp.~106--107]{Wagh1988} for the additive group
+of the real numbers}
 Every Borel $G$-space is Borel isomorphic to a Polish $G$-space: if $X$ is a
 Borel $G$-space, there is a Polish topology on $X$ that generates its Borel sets
 and makes the action continuous.
@@ -123,7 +142,11 @@ and makes the action continuous.
 
 \begin{theorem}[Universal Borel actions]\label{thm:universal-g-space}
 \uses{def:orbits}
-\source{\cite[Theorem~2.6.1]{BeckerKechris1996}; \cite[Theorem~3.3.4]{Gao2009}}
+\earliest{\cite[Theorem~2.1, p.~336, with a sketch of the proof on p.~339]{BeckerKechris1993}}
+\origin{\cite[Theorem~2.6.1, pp.~23--25]{BeckerKechris1996};
+\cite[Theorem~3.3.4, pp.~83--84]{Gao2009}}
+\otherhypotheses{\cite[Lemma~2, p.~329]{Mackey1962} for separable locally compact groups, with
+another universal space}
 For every Polish group $G$ there is a universal Borel $G$-space: a Borel
 $G$-space into which every Borel $G$-space has a Borel $G$-embedding. One can take the space
 $F(G)^{\mathbb{N}}$ of sequences of closed subsets of $G$, with the Effros Borel
@@ -132,7 +155,10 @@ structure and the action by translation.
 
 \begin{theorem}\label{thm:logic-action-universal}
 \uses{thm:universal-g-space, def:logic-action}
-\source{\cite[Theorem~3.6.1]{Gao2009}; \cite[proof of Theorem~2.39]{Hjorth2000}}
+\earliest{\cite[Theorem~2.7.1(a), p.~29, and Theorem~2.7.3, pp.~30--31]{BeckerKechris1996}}
+\origin{\cite[Theorem~3.6.1, pp.~92--93]{Gao2009}}
+\otherhypotheses{\cite[Corollary~2.2, p.~337, with a sketch of the proof on
+p.~339]{BeckerKechris1993} for the language with one $n$-ary symbol for each $n$}
 Let $L$ be a countable relational language in which the arities of the symbols
 are unbounded. Then $\mathrm{Mod}(L)$, with the logic action, is a universal Borel
 $S_\infty$-space: every Borel $S_\infty$-space has a Borel $S_\infty$-embedding
@@ -141,7 +167,8 @@ into $\mathrm{Mod}(L)$.
 
 \begin{theorem}[Extension of an action to a larger group]\label{thm:mackey-hjorth}
 \uses{def:g-space, thm:quotients}
-\source{\cite[Theorem~3.5.2]{Gao2009}; \cite[Theorem~3.5.3]{Gao2009}}
+\earliest{\cite[Theorem~2.3.5, pp.~18--20]{BeckerKechris1996}}
+\origin{\cite[Theorems~3.5.1 to~3.5.3, pp.~89--91]{Gao2009}}
 Let $H$ be a Polish group, $G$ a closed subgroup of $H$, and $X$ a Polish
 $G$-space. There is a Polish $H$-space $Y$ that contains $X$ as a closed subset,
 on which the action of $H$ extends that of $G$, and in which every $H$-orbit
@@ -154,8 +181,10 @@ $Y$.
 
 Borel actions were first studied for locally compact groups, in ergodic theory and in the theory of
 unitary representations. Mackey \cite{Mackey1962} and Varadarajan \cite{Varadarajan1963} showed in the
-early 1960s that a second countable locally compact group has a universal Borel action, on a compact
-space; their arguments use Haar measure \cite[Section~2.6]{BeckerKechris1996}. In 1964 Ryll-Nardzewski
+early 1960s that a second countable locally compact group has a universal Borel action; their arguments
+use Haar measure \cite[Section~2.6]{BeckerKechris1996}. Mackey's universal space consists of the functions
+on the group that are square summable on compact sets \cite[p.~329]{Mackey1962}; a compact space can also
+be used \cite[p.~27]{BeckerKechris1996}. In 1964 Ryll-Nardzewski
 proved that the orbits of a continuous action of a Polish group are Borel \cite{RyllNardzewski1964}.
 Miller extended this to Borel actions in 1977: an argument of Mackey with Haar measure, carried out with
 Baire category instead, gives Theorem~\ref{thm:miller} \cite{Miller1977}.
@@ -176,10 +205,12 @@ Miller \cite{Miller1977} and, for locally compact groups, Ramsay \cite{Ramsay198
 whether a Borel action becomes continuous after a change of the topology. This had been known for
 countable groups, and Wagh proved it for the real line in 1988 \cite{Wagh1988}. Becker and Kechris
 proved Theorem~\ref{thm:topological-realisation} for all Polish groups, together with the existence of
-universal actions (Theorem~\ref{thm:universal-g-space}); they announced both in 1993
-\cite{BeckerKechris1993} and gave the proofs in their book \cite{BeckerKechris1996}. The logic action is
-their example of a universal action of $S_\infty$; Hjorth credits to them the embedding of every Polish
-$S_\infty$-space into $\mathrm{Mod}(L)$ for some countable language $L$ \cite[Theorem~2.39]{Hjorth2000}.
+universal actions (Theorem~\ref{thm:universal-g-space}); they sketched the proofs of both in 1993
+\cite[pp.~338--339]{BeckerKechris1993} and gave them in full in their book \cite{BeckerKechris1996}. The
+logic action is their example of a universal action of $S_\infty$: first for a language with a relation
+symbol of each arity \cite[Corollary~2.2]{BeckerKechris1993}, then for all languages with unbounded
+arities, as in Theorem~\ref{thm:logic-action-universal}, by an argument that they credit to Dougherty
+\cite[p.~31]{BeckerKechris1996}.
 Hjorth constructed in 1999 a Polish $G$-space that is universal for continuous $G$-maps
 \cite{Hjorth1999Universal}.
 
