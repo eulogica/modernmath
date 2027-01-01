@@ -954,6 +954,110 @@ ex:vector-fields:
       declarations.
     checked: 2026-12-25
 
+def:smooth-topology-on-diffeomorphisms:
+  - decl: [Diffeomorph.weakWhitneyTopology, Diffeomorph.continuous_weakWhitney_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The topology on the diffeomorphisms of a compact manifold onto another manifold, induced from the weak Whitney
+      topology of the maps of class C^n, for n finite or infinite. It is defined by the derivatives in charts and not
+      by composition with functions, as in item (2); manifolds with boundary are allowed.
+    checked: 2026-12-29
+  - decl: Diffeomorph
+    match: related
+    note: >-
+      The structure of the diffeomorphisms of class C^n between two manifolds, without a topology.
+    checked: 2026-12-29
+
+prop:space-of-smooth-functions-is-polish:
+  - decl: ContMDiffMap.completeSpace_openWeakWhitney
+    source: tauceti
+    match: related
+    note: >-
+      Completeness of the space of the smooth maps from an open subset of a normed space to a complete normed space,
+      for uniform convergence of the derivatives on compact sets. Compact manifolds and separability are not treated.
+    checked: 2026-12-29
+
+thm:diffeomorphisms-form-an-open-set:
+  - decl: [ContMDiffMap.continuous_comp_manifoldWeakWhitney, Diffeomorph.continuous_trans]
+    source: tauceti
+    match: partial
+    note: >-
+      The joint continuity of the composition of maps and of diffeomorphisms of class C^n for the weak Whitney
+      topology, which is item (1). The openness of the set of the diffeomorphisms is not proved there.
+    checked: 2026-12-29
+
+thm:diffeomorphism-group-is-polish:
+  - decl: [Diffeomorph.isTopologicalGroup, Diffeomorph.continuous_symm]
+    source: tauceti
+    match: partial
+    note: >-
+      The diffeomorphisms of a compact Hausdorff manifold form a topological group, and the inversion is continuous.
+      The Polish property and the openness in the space of all smooth maps are not proved there.
+    checked: 2026-12-29
+
+lem:fourier-series-in-the-smooth-topology:
+  - decl: [TauCeti.UnitAddTorus.eventually_derivBound_sub_sum, TauCeti.UnitAddTorus.one_add_norm_pow_mul_norm_mFourierCoeff_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The Fourier series of a smooth complex function on a torus converges to it with all derivatives, along all finite
+      sets of frequencies, and the Fourier coefficients decrease faster than every power. Vector-valued functions and
+      item (3) on real functions are not stated.
+    checked: 2026-12-29
+
+def:isotopy-of-diffeomorphisms:
+  - decl: [TauCeti.MappingClassGroup, TauCeti.MappingClassGroup.mk_eq_mk_iff]
+    source: tauceti
+    match: related
+    note: >-
+      The quotient of the group of the diffeomorphisms that fix the boundary by the path component of the identity.
+      Two diffeomorphisms have the same class if and only if a path joins them. Other subgroups are not treated.
+    checked: 2026-12-29
+  - decl: TauCeti.Diffeotopy
+    source: tauceti
+    match: related
+    note: >-
+      Smooth isotopies that start at the identity, as diffeomorphisms of the product of the unit interval and the
+      manifold that respect the time.
+    checked: 2026-12-29
+
+prop:isotopies-and-isotopy-classes:
+  - decl: [ContMDiff.continuous_diffeomorphWeakWhitney, TauCeti.MappingClassGroup.ker_mk]
+    source: tauceti
+    match: partial
+    note: >-
+      A jointly smooth family of diffeomorphisms is a continuous map to the group, which is the second part of item
+      (1), and the path component of the identity is the kernel of the quotient map, which contains item (2) for the
+      full group of a manifold without boundary. Item (3) on tori is not treated.
+    checked: 2026-12-29
+
+ex:isotopy-classes-of-diffeomorphisms-of-tori:
+  - decl: [AddCircle.straighteningHomotopy, Diffeomorph.exists_diffeotopy_final_eq_or_final_eq_comp_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2): the group of the diffeomorphisms of a circle has a deformation retraction onto the rotations and
+      reflections, by the same linear path of lifts, and every diffeomorphism, or its composite with the reflection,
+      is the end of a smooth isotopy that starts at the identity. That there are exactly two classes is not stated.
+    checked: 2026-12-29
+  - decl: TauCeti.torusTranslationDiffeotopy
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1): the smooth isotopy of translations of a torus from the identity to a given translation.
+    checked: 2026-12-29
+
+prop:flows-of-divergence-free-fields:
+  - decl: [ODE.measurePreserving_nonautonomousSolution, ODE.det_fderiv_nonautonomousSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      Liouville's formula and the invariance of the Haar measure for a differentiable field without divergence on a
+      finite-dimensional vector space that is Lipschitz with a constant independent of the time. This is one direction
+      of item (3) for the lifted flow. The converse, the torus, and the continuity in the field are not treated.
+    checked: 2026-12-29
+
 def:rank-regular-points:
   - decl: [Manifold.IsSubmersionAt, Manifold.IsSubmersion]
     match: partial

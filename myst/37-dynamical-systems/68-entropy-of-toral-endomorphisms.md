@@ -11,16 +11,22 @@ steps form a narrow strip, whose width decreases like $\mu^{-n}$. So the area of
 strips that are needed to cover the torus grows like $\mu^n$.
 
 This page contains, as its main results, the upper bound for the topological entropy of a toral endomorphism by the eigenvalues
-({prf:ref}`thm-spectral-bound-for-the-entropy`) and the theorem that the entropy is equal to this bound
-({prf:ref}`thm-entropy-of-toral-endomorphisms`). It also contains the theory of the Bowen balls of an endomorphism of a group with an
-invariant metric: they are translates of each other ({prf:ref}`prop-bowen-balls-of-endomorphisms`), their measure bounds the numbers of
-points in dynamical nets and covers ({prf:ref}`prop-nets-covers-and-bowen-balls`), and the entropy is the exponential rate at which their
-measure decreases ({prf:ref}`prop-entropy-by-bowen-balls`); a lower bound for the volumes of the Bowen balls of a matrix
+({prf:ref}`thm-spectral-bound-for-the-entropy`), the theorem that the entropy is equal to this bound
+({prf:ref}`thm-entropy-of-toral-endomorphisms`), and the theorem that the entropy of a surjective toral endomorphism for the Haar measure
+has the same value ({prf:ref}`thm-haar-entropy-of-toral-endomorphisms`), so that the Haar measure is a measure of maximal entropy
+({prf:ref}`cor-haar-measure-has-maximal-entropy`).
+
+It also contains the theory of the Bowen balls of an endomorphism of a group with an invariant metric: they are translates of each other
+({prf:ref}`prop-bowen-balls-of-endomorphisms`), their measure bounds the numbers of points in dynamical nets and covers
+({prf:ref}`prop-nets-covers-and-bowen-balls`), and the entropy is the exponential rate at which their measure decreases
+({prf:ref}`prop-entropy-by-bowen-balls`); a lower bound for the volumes of the Bowen balls of a matrix
 ({prf:ref}`lem-lower-bound-for-volumes-of-bowen-balls`) and the exact rate at which they decrease
 ({prf:ref}`lem-volumes-of-bowen-balls-of-matrices`); the comparison of these volumes with the measures of the Bowen balls of the torus
 ({prf:ref}`prop-bowen-balls-of-the-torus`), and their equality for small radii ({prf:ref}`prop-small-bowen-balls-of-the-torus`); the
 positivity of the entropy of ergodic toral endomorphisms, and the relation between the entropy and the number of the periodic points
-({prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`); and examples ({prf:ref}`ex-entropy-of-toral-endomorphisms`).
+({prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`); Goodwyn's inequality for the continuous maps of a torus, which says
+that the entropy for an invariant measure is at most the topological entropy ({prf:ref}`thm-goodwyn-inequality-on-the-torus`); and examples
+({prf:ref}`ex-entropy-of-toral-endomorphisms` and {prf:ref}`ex-maximal-entropy-of-toral-endomorphisms`).
 
 **Conventions.** The notation is that of [](#sec-toral-endomorphisms): the torus $\mathbb{T}^d$ with $d\in\mathbb{N}$, the projection
 $\pi\colon\mathbb{R}^d\to\mathbb{T}^d$, the function $\|u\|$ on $\mathbb{T}^d$ and the maximum norm $\|x\|$ on $\mathbb{R}^d$, the Haar
@@ -30,7 +36,9 @@ matrix, and of an endomorphism of a real vector space of finite dimension, are t
 multiplicities* means that each of them is repeated according to its multiplicity as a zero. Empty products are $1$, and empty sums are $0$.
 The volume $\operatorname{vol}(B)$ of a Borel set $B\subseteq\mathbb{R}^d$ is its Lebesgue measure. The topological entropy $h(T,X)$ of a
 map $T\colon X\to X$, the numbers $\mathrm{cov}_n(T,X,U)$ and $\mathrm{net}_n(T,X,U)$, and the conventions $\log0=-\infty$ and
-$\log\infty=\infty$ are those of [](#sec-topological-entropy).
+$\log\infty=\infty$ are those of [](#sec-topological-entropy). The entropy $H_\mu(\xi)$ of a countable partition $\xi$ is that of
+[](#sec-entropy-of-partitions). For a map $T$ that preserves the probability measure $\mu$, the iterated partitions $\xi^T_n$, the entropy
+$h_\mu(T,\xi)$ with respect to $\xi$, and the entropy $h_\mu(T)$ are those of [](#sec-kolmogorov-sinai-entropy).
 
 (sec-et-bowen-balls)=
 ## Bowen balls of endomorphisms of groups
@@ -318,6 +326,112 @@ If there are eigenvalues of absolute value $1$ that are not roots of unity, the 
 argument does not apply. For every expansive map of a metric space the upper limit of the numbers $\frac1n\log p_n$ is at most the
 topological entropy ({prf:ref}`prop-periodic-points-and-entropy`).
 
+(sec-et-haar-measure)=
+## The entropy for the Haar measure
+
+A toral endomorphism $T_A$ is surjective if and only if $\det A\neq0$ ({prf:ref}`prop-surjective-toral-endomorphisms`), and in this case it
+preserves the Haar measure ({prf:ref}`thm-toral-endomorphisms-and-haar-measure`). So it has an entropy for this measure. An atom of an
+iterated partition is contained in a Bowen ball, if the atoms of the partition are small, and the measures of the Bowen balls are known.
+This gives a lower bound for the entropy. The upper bound is a case of Goodwyn's inequality: the entropy of a continuous map for an
+invariant probability measure is at most its topological entropy. For the maps of a torus the inequality follows from the fact that a small
+ball meets at most $2^d$ cubes of a partition into cubes. This gives the inequality with an error of at most $d\log2$, and the error
+disappears if one applies the estimate to the powers of the map.
+
+:::{prf:theorem} Goodwyn's inequality on the torus
+:label: thm-goodwyn-inequality-on-the-torus
+
+Let $T\colon\mathbb{T}^d\to\mathbb{T}^d$ be a continuous map, and let $\mu$ be a Borel probability measure on $\mathbb{T}^d$ that is
+invariant under $T$. Then $h_\mu(T)\leq h(T,\mathbb{T}^d)$.
+:::
+
+:::{prf:proof}
+*An estimate with an error.* We show that $h_\mu(T)\leq h(T,\mathbb{T}^d)+d\log2$. For $N\geq1$ and $i\in\mathbb{Z}^d$ let
+$W_i=\prod_{j=1}^d(\frac{i_j}N,\frac{i_j+1}N]\subseteq\mathbb{R}^d$. By {prf:ref}`prop-properties-of-the-torus`(3), with $s=0$, the sets
+$\pi(W_i)$ with $0\leq i_j<N$ for all $j$ are pairwise disjoint, and their union is $\mathbb{T}^d$. They are Borel sets, because
+$\mathbb{R}^d$ and the compact metrizable space $\mathbb{T}^d$ are Polish ({prf:ref}`ex-polish-spaces`) and $\pi$ is continuous and
+injective on the Borel set $W_i$ ({prf:ref}`thm-lusin-souslin`). So they are the atoms of a finite partition $\xi_N$ of $\mathbb{T}^d$.
+Every set $\pi(W_i)$ with $i\in\mathbb{Z}^d$ is one of them, because $\pi$ is invariant under the translations by elements of
+$\mathbb{Z}^d$. The diameter of an atom is at most $\frac1N$ ({prf:ref}`prop-properties-of-the-torus`(2)).
+
+Let $r=\frac1{2N}$, and let $v=\pi(x)$ with $x\in\mathbb{R}^d$. If $u\in\mathbb{T}^d$ and $\|u-v\|<r$, then $u-v=\pi(z)$ with
+$\|z\|=\|u-v\|<r$, and so $u=\pi(x+z)$. The $j$th coordinate of $x+z$ is in the open interval $(x_j-r,x_j+r)$. This interval has the length
+$\frac1N$. So it contains at most one of the numbers $\frac kN$ with $k\in\mathbb{Z}$, and it meets at most two of the intervals $(\frac
+kN,\frac{k+1}N]$. Hence the ball with the centre $v$ and the radius $r$ meets at most $2^d$ atoms of $\xi_N$.
+
+Let $U=\{(u,v):\|u-v\|<r\}$, let $n\geq1$, and let $s$ be a finite $(U,n)$-dynamical cover of $\mathbb{T}^d$. Let $y\in s$. If $(u,y)\in
+U^T_n$, then for $0\leq k<n$ the point $T^k(u)$ is in the ball with the centre $T^k(y)$ and the radius $r$, and so $\xi_N(T^k(u))$ is one of
+at most $2^d$ indices. Hence the map $(\xi_N)^T_n$ has at most $2^{dn}$ values on the set of these points $u$. Every point of $\mathbb{T}^d$
+is in such a set for some $y\in s$. So $(\xi_N)^T_n$ has at most $2^{dn}|s|$ nonempty atoms, and by
+{prf:ref}`thm-largest-entropy-of-a-partition`
+
+$$
+\frac1nH_\mu((\xi_N)^T_n)\leq d\log2+\frac1n\log\mathrm{cov}_n(T,\mathbb{T}^d,U) .
+$$
+
+This is also true if there is no finite cover. The left-hand side converges to $h_\mu(T,\xi_N)$
+({prf:ref}`thm-entropy-of-a-partition-as-a-limit`). The relation $U$ is an entourage ({prf:ref}`prop-metric-balls`(5)). So
+$h_\mu(T,\xi_N)\leq d\log2+h(T,\mathbb{T}^d)$ for every $N\geq1$. For $N\to\infty$ the diameters of the atoms of $\xi_N$ tend to $0$
+uniformly, and the left-hand side converges to $h_\mu(T)$ by {prf:ref}`thm-entropy-by-small-partitions`.
+
+*Removal of the error.* Let $m\geq1$. The map $T^m$ is continuous, and it preserves $\mu$
+({prf:ref}`prop-rules-for-measure-preserving-maps`(1)). We have $h_\mu(T^m)=m\,h_\mu(T)$ by {prf:ref}`thm-measure-entropy-of-powers`. The
+space $\mathbb{T}^d$ is compact, and so $T$ is uniformly continuous ({prf:ref}`thm-heine-cantor`(1)). Hence
+$h(T^m,\mathbb{T}^d)=m\,h(T,\mathbb{T}^d)$ by {prf:ref}`thm-entropy-of-iterates`(2). The estimate for $T^m$ now says that $m\,h_\mu(T)\leq
+m\,h(T,\mathbb{T}^d)+d\log2$. Divide by $m$, and let $m\to\infty$.
+:::
+
+:::{prf:theorem} Entropy of toral endomorphisms for the Haar measure
+:label: thm-haar-entropy-of-toral-endomorphisms
+
+Let $A\in M_d(\mathbb{Z})$ with $\det A\neq0$, and let $\mu_1,\dots,\mu_d$ be the eigenvalues of $A$ with multiplicities. The Haar measure
+$\lambda$ is invariant under $T_A$ ({prf:ref}`thm-toral-endomorphisms-and-haar-measure`), and the entropy of $T_A$ for $\lambda$ is
+
+$$
+h_\lambda(T_A)=\sum_{|\mu_i|>1}\log|\mu_i|=h(T_A,\mathbb{T}^d) .
+$$
+:::
+
+:::{prf:proof}
+The second equation is {prf:ref}`thm-entropy-of-toral-endomorphisms`. The map $T_A$ is continuous
+({prf:ref}`prop-rules-for-toral-endomorphisms`(1)) and preserves $\lambda$ ({prf:ref}`thm-toral-endomorphisms-and-haar-measure`), and so
+$h_\lambda(T_A)\leq h(T_A,\mathbb{T}^d)$ by {prf:ref}`thm-goodwyn-inequality-on-the-torus`. It remains to show that $h_\lambda(T_A)\geq\log
+D$, where $D$ is the product of the numbers $|\mu_i|$ with $|\mu_i|>1$, repeated according to their multiplicities, so that $\log D$ is the
+sum in the theorem.
+
+Choose $r>0$ with $r\leq\frac12$ and $\|A\|\,r\leq\frac12$, and a finite partition $\xi$ of $\mathbb{T}^d$ into Borel sets of a diameter
+less than $r$, for example the partition $\xi_N$ in the proof of {prf:ref}`thm-goodwyn-inequality-on-the-torus` with $\frac1N<r$. For
+$n\geq1$ let $B_n$ and $D_n$ be as in {prf:ref}`prop-bowen-balls-of-the-torus`. Let $P$ be an atom of $\xi^{T_A}_n$ with $\lambda(P)>0$, and
+let $x\in P$. If $y\in P$ and $0\leq k<n$, then $T_A^k(x)$ and $T_A^k(y)$ are in the same atom of $\xi$, and so $\|T_A^k(x)-T_A^k(y)\|<r$.
+So $P$ is contained in the set $D_n(x,r)$ of {prf:ref}`prop-bowen-balls-of-endomorphisms` for the metric $\|u-v\|$, which is invariant under
+translations ({prf:ref}`prop-properties-of-the-torus`(2)). By that proposition $\lambda(D_n(x,r))=\lambda(D_n(0,r))=\lambda(D_n)$. By
+{prf:ref}`prop-small-bowen-balls-of-the-torus` and {prf:ref}`lem-volumes-of-bowen-balls-of-matrices` there is a constant $C>0$ that does not
+depend on $n$ and $P$, with
+
+$$
+\lambda(P)\leq\lambda(D_n)=\operatorname{vol}(B_n)\leq C\,D^{-n} .
+$$
+
+So $-\log\lambda(P)\geq n\log D-\log C$ for every atom $P$ of positive measure. The entropy $H_\lambda(\xi^{T_A}_n)$ is the sum of the
+numbers $-\lambda(P)\log\lambda(P)$ over these atoms, and the sum of their measures is $1$. Hence $\frac1nH_\lambda(\xi^{T_A}_n)\geq\log
+D-\frac1n\log C$ for every $n\geq1$. The left-hand side converges to $h_\lambda(T_A,\xi)$ for $n\to\infty$
+({prf:ref}`thm-entropy-of-a-partition-as-a-limit`). So $h_\lambda(T_A)\geq h_\lambda(T_A,\xi)\geq\log D$.
+:::
+
+:::{prf:corollary} The Haar measure has maximal entropy
+:label: cor-haar-measure-has-maximal-entropy
+
+Let $A\in M_d(\mathbb{Z})$ with $\det A\neq0$. The Haar measure $\lambda$ is a measure of maximal entropy of $T_A$, and $h_\mu(T_A)\leq
+h_\lambda(T_A)$ for every Borel probability measure $\mu$ on $\mathbb{T}^d$ that is invariant under $T_A$.
+:::
+
+:::{prf:proof}
+The map $T_A$ is continuous ({prf:ref}`prop-rules-for-toral-endomorphisms`(1)), and $\lambda$ is invariant under $T_A$
+({prf:ref}`thm-toral-endomorphisms-and-haar-measure`). By {prf:ref}`thm-haar-entropy-of-toral-endomorphisms` we have
+$h_\lambda(T_A)=h(T_A,\mathbb{T}^d)$, and by {prf:ref}`thm-goodwyn-inequality-on-the-torus` this is at least $h_\mu(T_A)$.
+:::
+
+There can be other measures of maximal entropy, even if the entropy is positive ({prf:ref}`ex-maximal-entropy-of-toral-endomorphisms`(4)).
+
 (sec-et-examples)=
 ## Examples
 
@@ -352,6 +466,36 @@ the solutions of the equation, and two eigenvalues of absolute value $1$.
 For the doubling map of the circle, the case $m=2$ and $d=1$ of (2), {prf:ref}`thm-entropy-of-the-doubling-map` has a proof by binary
 expansions.
 
+:::{prf:example} Measures of maximal entropy on the torus
+:label: ex-maximal-entropy-of-toral-endomorphisms
+
+1. The entropy of the cat map for the Haar measure is $\log\frac{3+\sqrt5}2$.
+1. Let $m\neq0$ be an integer. The entropy of the map $u\mapsto mu$ of $\mathbb{T}^d$ for the Haar measure is $d\log|m|$.
+1. For the toral automorphism $(u,v)\mapsto(u+v,v)$ of $\mathbb{T}^2$ every invariant Borel probability measure has the entropy $0$ and is a
+   measure of maximal entropy, for example the Haar measure and the point mass at $0$.
+1. Let $f$ be the cat map, let $\lambda_2$ be the Haar measure of $\mathbb{T}^2$, and let $v\in\mathbb{T}$. For the toral automorphism
+   $f\times\mathrm{id}$ of $\mathbb{T}^2\times\mathbb{T}=\mathbb{T}^3$ the product measure $\lambda_2\otimes\delta_v$ is a measure of
+   maximal entropy, and its entropy is $\log\frac{3+\sqrt5}2$.
+:::
+
+:::{prf:proof}
+The determinants of the matrices of the four maps are $1$, $m^d$, $1$, and $1$. So (1) and (2) follow from
+{prf:ref}`thm-haar-entropy-of-toral-endomorphisms` and {prf:ref}`ex-entropy-of-toral-endomorphisms`(1) and (2).
+
+(3) The topological entropy is $0$ by {prf:ref}`ex-entropy-of-toral-endomorphisms`(4). By {prf:ref}`thm-goodwyn-inequality-on-the-torus`
+every invariant Borel probability measure has the entropy $0$. The point $0$ is fixed.
+
+(4) The eigenvalues of the matrix of $T=f\times\mathrm{id}$ are $\frac{3+\sqrt5}2$, $\frac{3-\sqrt5}2$, and $1$ ({prf:ref}`ex-cat-map`). So
+$h(T,\mathbb{T}^3)=\log\frac{3+\sqrt5}2$ by {prf:ref}`thm-entropy-of-toral-endomorphisms`. The product measure is defined on the Borel sets
+of $\mathbb{T}^3$ ({prf:ref}`prop-borel-sets-of-products`(2)). The map $f$ preserves $\lambda_2$, and so $T$ preserves
+$\mu=\lambda_2\otimes\delta_v$ ({prf:ref}`prop-rules-for-finite-products`(3)). By part (4) of the same proposition the projection
+$\mathbb{T}^3\to\mathbb{T}^2$ onto the first factor is a factor map from $T$ with the measure $\mu$ to $f$ with the measure $\lambda_2$. By
+{prf:ref}`thm-measure-entropy-of-factors` and (1) we have $h_\mu(T)\geq h_{\lambda_2}(f)=\log\frac{3+\sqrt5}2$. By
+{prf:ref}`thm-goodwyn-inequality-on-the-torus` the entropy $h_\mu(T)$ is not larger than $h(T,\mathbb{T}^3)$.
+:::
+
+For $d=1$, {prf:ref}`ex-entropy-of-affine-circle-maps` computes the entropy in (2) in another way, by counting arcs and preimages.
+
 % history
 
 The entropy of measure-preserving maps was computed for toral automorphisms before topological entropy was defined. A note of Sinai of 1959
@@ -381,7 +525,19 @@ This contains {prf:ref}`thm-entropy-of-toral-endomorphisms`; the paper calls the
 For surjective endomorphisms of compact metrizable groups it proves that the topological entropy is the entropy for the Haar measure, and it
 credits the case of tori to Berg (Theorem 9 and the following remark, p. 406 of {cite}`Bowen1971`). Berg's thesis, to which it refers, we
 have not seen. The proofs on this page follow Bowen's method. Walters's book has the formula for affine maps of the torus with a surjective
-linear part (Theorem 8.15, p. 203 of {cite}`Walters1982`).
+linear part, for the topological entropy and for the entropy with respect to the Haar measure (Theorem 8.15, p. 203 of {cite}`Walters1982`).
+
+The inequality between the two kinds of entropy was proved by Goodwyn in 1968 {cite:p}`Goodwyn1969`, as Walters reports (p. 187 of
+{cite}`Walters1982`). Bowen's paper of 1971 has a proof for the compact metric spaces of finite covering dimension. It uses partitions for
+which every small ball meets a bounded number of members. This proves the inequality with an error that does not depend on the map, and the
+error is removed by an application to the powers of the map (Proposition 5, pp. 404–405 of {cite}`Bowen1971`). The proof of
+{prf:ref}`thm-goodwyn-inequality-on-the-torus` is this proof for the torus. Walters gives a proof for all compact metric spaces that is due
+to Misiurewicz and removes an error in the same way (Theorem 8.6, pp. 188–189 of {cite}`Walters1982`). The lower bound for the entropy with
+respect to the Haar measure, by the measures of Bowen balls, is that of Bowen (Proposition 7, pp. 405–406 of {cite}`Bowen1971`), which
+Walters gives for the affine transformations of compact metrizable groups (Theorem 8.11, p. 197 of {cite}`Walters1982`). If the entropy of
+such a transformation with respect to the Haar measure is finite, then the Haar measure is the only measure of maximal entropy if and only
+if it is ergodic. Walters's book credits this result to Berg {cite:p}`Berg1969`, to Conze, and to an earlier paper of Walters (p. 194 of
+{cite}`Walters1982`). The papers of Goodwyn and Berg we have not seen.
 
 Walters also shows that the entropy of an expansive toral automorphism is the exponential growth rate of the number of its periodic points,
 and adds that this holds for every ergodic toral automorphism, with a more delicate proof (Theorem 8.18, p. 205 of {cite}`Walters1982`).
@@ -392,13 +548,14 @@ such eigenvalue $\mu$ and every $\varepsilon>0$ there is a constant $C>0$ with $
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, in the directory `TauCeti/Dynamics/TopologicalEntropy` (by the Tau Ceti
-contributors). The file `AdditiveBowen.lean` treats the Bowen balls of an endomorphism of a commutative group with a seminorm, and bounds
-the numbers of points in nets and covers and the entropy from above by the reciprocals of their measures. The file `LinearBowenVolume.lean`
-has the lower bound of {prf:ref}`lem-lower-bound-for-volumes-of-bowen-balls`. The files `ToralEndomorphism.lean` and
-`ToralEndomorphism/Spectral.lean` have the inequality between the volumes on $\mathbb{R}^d$ and the measures on the torus, and the upper
-bound for the entropy by the eigenvalues. The definition of topological entropy by covers and nets is that of Mathlib, in the directory
+The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). In the directory
+`TauCeti/Dynamics/TopologicalEntropy` the file `AdditiveBowen.lean` treats the Bowen balls of an endomorphism of a commutative group with a
+seminorm, and bounds the numbers of points in nets and covers and the entropy from above by the reciprocals of their measures. The file
+`LinearBowenVolume.lean` has the lower bound of {prf:ref}`lem-lower-bound-for-volumes-of-bowen-balls`. The files `ToralEndomorphism.lean`
+and `ToralEndomorphism/Spectral.lean` have the inequality between the volumes on $\mathbb{R}^d$ and the measures on the torus, and the upper
+bound for the entropy by the eigenvalues. The file `TauCeti/Dynamics/Ergodic/MeasureEntropy/Goodwyn.lean` has Goodwyn's inequality for the
+continuous maps of a compact uniform space. The definition of topological entropy by covers and nets is that of Mathlib, in the directory
 `Mathlib/Dynamics/TopologicalEntropy` (by Damien Thomine and Pietro Monticone). These files do not contain the estimates in the other
 direction, that is, the inequality between the measure of a Bowen ball and the number of points in a cover with the same radius, and the
 upper bound for the volumes. So they contain neither the equality of {prf:ref}`thm-entropy-of-toral-endomorphisms` nor the relation with the
-periodic points.
+periodic points, and for the Haar measure they give only the upper bound of {prf:ref}`thm-haar-entropy-of-toral-endomorphisms`.
