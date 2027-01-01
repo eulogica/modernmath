@@ -732,9 +732,12 @@ cardinals, as Sierpiński and Tarski report (p. 292 of {cite}`SierpinskiTarski19
 cardinals of {prf:ref}`def-regular-cardinal`, which are also called strongly inaccessible; the
 definition of Sierpiński and Tarski includes $\aleph_0$ (p. 292 of {cite}`SierpinskiTarski1930`).
 Zermelo linked them with models of the axioms of set theory in which
-every set occurs at some layer of a hierarchy. Tarski discussed both notions of inaccessibility
-in 1938 and proposed an axiom by which there are arbitrarily large inaccessible cardinals
-{cite:p}`Tarski1938`.
+every set occurs at some layer of a hierarchy. Tarski discussed both notions of inaccessibility in
+1938 and proposed an axiom by which there are arbitrarily large inaccessible cardinals
+{cite:p}`Tarski1938`. {prf:ref}`rem-inaccessible-existence` has an older origin: in 1924 Kuratowski
+outlined a proof that the assumption that all cardinals are accessible does not lead to a
+contradiction with the axioms of set theory (p. 146 of {cite}`Kuratowski1924`). Sierpiński reports
+this from a book of Kuratowski and Mostowski (p. 408, note 1 of {cite}`Sierpinski1965`).
 
 {prf:ref}`thm-koenig-cofinality` has its origin in the lecture on the continuum problem that
 König gave in 1904. It contains the inequality $\kappa<\kappa^{\aleph_0}$ for the cardinals

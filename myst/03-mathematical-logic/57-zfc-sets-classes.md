@@ -988,7 +988,8 @@ characterisation was attributed to a paper of Raphael Robinson of 1937 (p. 59 of
 predecessors (nos. 1, 2, and 5, pp. 200–202 of {cite}`vonNeumann1923`), and compared them there
 as in {prf:ref}`prop-ordinals-order-types`(3) (nos. 14 and 15, p. 206 of
 {cite}`vonNeumann1923`). Condition (2) of {prf:ref}`prop-von-neumann-ordinals` was proposed as
-the definition by Bernays, in a letter to Gödel of 1931 (p. 59 of {cite}`Kanamori2012`). An
+the definition by Bernays, in a letter to Gödel of 3 May 1931 (p. 59, note 17 of
+{cite}`Kanamori2012`). An
 axiom of regularity stands in von Neumann's axiomatisation of 1925, in the form that no function on the natural
 numbers yields a descending sequence under membership (Axiom VI.4, p. 239 of
 {cite}`vonNeumann1925`); Skolem had considered a similar principle earlier (p. 71 of
