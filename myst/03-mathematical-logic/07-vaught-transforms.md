@@ -214,30 +214,38 @@ $S_\infty$ through approximations that are indexed by countable ordinals, and ot
 
 % history
 
-Baire introduced the sets of first category in the thesis of 1899 {cite:p}`Baire1899`. That
-every Borel set is equal to an open set up to a set of first category follows easily from the
-definitions, as in {prf:ref}`prop-baire-property`. For the analytic sets it is a theorem of
-Lusin and Sierpiński {cite:p}`LusinSierpinski1923`. Nikodym showed in 1925 that the Souslin
-operation preserves the Baire property, which gives another proof {cite:p}`Nikodym1925`.
-Kuratowski and Ulam studied the category of sets in a product of two spaces in 1932
-{cite:p}`KuratowskiUlam1932`; {prf:ref}`thm-kuratowski-ulam` is the analogue for category of
-Fubini's theorem for measure.
+Baire introduced the sets of first category in the thesis of 1899 (p. 65 of
+{cite}`Baire1899`). That every Borel set is equal to an open set up to a set of first category
+follows easily from the definitions, as in {prf:ref}`prop-baire-property`. Lebesgue proved it in
+1905 for the Borel subsets of a perfect set, in another form: in no interval are the set and its
+complement both everywhere of second category (pp. 186–187 of {cite}`Lebesgue1905`). The two forms
+are equivalent (§11, IV, p. 51 of {cite}`Kuratowski1933`). Lusin announced in 1917 that the
+complement of an analytic set of second category is of first category in some interval (Théorème
+VI, p. 94 of {cite}`Lusin1917`), and he and Sierpiński proved in 1923 that the analytic sets have
+the Baire property (§8, pp. 68–72 of {cite}`LusinSierpinski1923`). Nikodym showed in 1925 that the
+Souslin operation preserves this property, which gives another proof (Théorème, p. 149 of
+{cite}`Nikodym1925`). Kuratowski and Ulam studied the category of sets in a product of two metric
+spaces in 1932. They proved that almost all sections of a set of first category are of first
+category (Corollaire 1, p. 249 of {cite}`KuratowskiUlam1932`), and noted the analogy with measure
+(p. 251 of {cite}`KuratowskiUlam1932`); {prf:ref}`thm-kuratowski-ulam` is the analogue for
+category of Fubini's theorem for measure.
 
-In the theory of definable sets, the quantifier “for comeagre many $y$” was first applied to
-sections of sets in a product. For Borel sets in products, Kechris credits the result that the
-set of the points with meagre section is again Borel to Montgomery and to Novikov (Theorem 16.1
-of {cite}`Kechris1995`). Vaught defined the transforms of {prf:ref}`def-vaught-transform` in
-1974 for an action of a group, with applications to invariant sets and to infinitary logic. They
-gave a new proof of the theorem of Lopez-Escobar on the Borel classes of countable structures,
-now with exact levels of the Borel hierarchy, and of the theorem of Ryll-Nardzewski that orbits
-are Borel {cite:p}`Vaught1974`. Vaught proved both statements of {prf:ref}`thm-vaught`(1), and
-attributed the second one, and in essence the first, to Novikov in the case of a product of two
-intervals. Before that, invariant sets had been obtained from arbitrary ones by taking
-saturations, which need not be Borel.
+In the theory of definable sets, the quantifier “for comeagre many $y$” had been applied to
+sections of sets in a product (p. 271 of {cite}`Vaught1974`). For Borel sets in products, Kechris
+credits the result that the set of the points with meagre section is again Borel to Montgomery and
+to Novikov (Theorem 16.1 of {cite}`Kechris1995`). Vaught defined the transforms of
+{prf:ref}`def-vaught-transform` for an action of a group in a paper of 1974, with applications to
+invariant sets and to infinitary logic. They gave a new proof of the theorem of Lopez-Escobar on
+the Borel classes of countable structures, now with exact levels of the Borel hierarchy, and of
+the theorem of Ryll-Nardzewski {cite:p}`RyllNardzewski1964` that orbits are Borel (p. 270 of
+{cite}`Vaught1974`). Vaught proved both statements of {prf:ref}`thm-vaught`(1), and attributed the
+second one, and in essence the first, to Novikov in the case of a product of two intervals
+(pp. 271 and 276 of {cite}`Vaught1974`). Before that, invariant sets had been obtained from
+arbitrary ones by taking saturations, which need not be Borel (p. 269 of {cite}`Vaught1974`).
 
 Becker and Kechris made the transforms the basis of their work on Polish topologies and Borel
 actions {cite:p}`BeckerKechris1996`. Hjorth used them for the changes of topology in the theory
 of turbulence and for the analysis of the orbits of $S_\infty$ {cite:p}`Hjorth2000`. The text
 follows Section 3.2 of Gao's book {cite:p}`Gao2009`, where in part (4) of
 {prf:ref}`prop-vaught-algebra` an intersection of the sets $V_m$ is printed by mistake for their
-union. The notation is that of Vaught, which Hjorth and Gao keep.
+union (p. 77 of {cite}`Gao2009`). The notation is that of Vaught, which Hjorth and Gao keep.

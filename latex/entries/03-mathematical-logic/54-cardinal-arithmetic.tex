@@ -1,22 +1,23 @@
 \section{Arithmetic of infinite cardinals}\label{sec:cardinal-arithmetic}
 
-The addition and the multiplication of infinite cardinals are simple: an infinite set
-$X$ is equinumerous with $X\times X$, and so the sum and the product of two cardinals,
-one of which is infinite, are the greater of the two. This page enumerates the
-infinite cardinals by the ordinals, as $\aleph_0<\aleph_1<\aleph_2<\cdots$
-(Definition~\ref{def:aleph-numbers} and Proposition~\ref{prop:aleph-numbers}), proves
-the theorem on $X\times X$ (Theorem~\ref{thm:infinite-cardinal-square}), and deduces the
-rules for sums, products, and unions (Theorem~\ref{thm:cardinal-absorption}), for
-cancellation (Proposition~\ref{prop:cardinal-cancellation}), for the complements of
-small sets (Proposition~\ref{prop:small-subsets}), and for divisibility
+By the axiom of choice, every infinite set $X$ is equinumerous with $X\times X$. So the
+addition and the multiplication of infinite cardinals are simple: if at least one of two
+cardinals is infinite, their sum is the greater of the two, and so is their product if
+neither of them is $0$. This page enumerates the infinite cardinals by the ordinals, as
+$\aleph_0<\aleph_1<\aleph_2<\cdots$ (Definition~\ref{def:aleph-numbers} and
+Proposition~\ref{prop:aleph-numbers}), proves the theorem on $X\times X$
+(Theorem~\ref{thm:infinite-cardinal-square}), and deduces the rules for sums, products,
+and unions (Theorem~\ref{thm:cardinal-absorption}), for cancellation
+(Proposition~\ref{prop:cardinal-cancellation}), for the complements of small sets
+(Proposition~\ref{prop:small-subsets}), and for divisibility
 (Proposition~\ref{prop:cardinal-divisibility}). It then computes the number of finite
 sequences and finite subsets of a set (Theorem~\ref{thm:finite-sequences-cardinality})
 and the cardinalities of free algebraic structures
 (Proposition~\ref{prop:free-constructions-cardinality}). Powers with an infinite
 exponent are larger: $\lambda^{\kappa}=2^{\kappa}$ if $2\leq\lambda\leq\kappa$ and
 $\kappa$ is infinite (Proposition~\ref{prop:infinite-cardinal-powers}), with
-applications to sets of functions (Proposition~\ref{prop:function-sets-cardinality})
-and to the set of real numbers (Theorem~\ref{thm:continuum-cardinality} and
+applications to sets of functions (Proposition~\ref{prop:function-sets-cardinality}) and
+to the set of real numbers (Theorem~\ref{thm:continuum-cardinality} and
 Remark~\ref{rem:continuum-hypothesis}). Iterated powers of two give the beth numbers
 (Definition~\ref{def:beth-numbers} and Proposition~\ref{prop:beth-numbers}). The last
 three results bound the cardinality of a set with a countable cover
@@ -27,12 +28,13 @@ operations of ordinal arithmetic
 
 A cardinal is an ordinal that is not equinumerous with a smaller one, and $|X|$ is the
 cardinality of the set $X$ (Definition~\ref{def:cardinality}). The letters
-$\kappa,\lambda,\mu,\nu$ stand for cardinals. Sums, products, and powers of cardinals
-are those of Definition~\ref{def:cardinal-operations}; only
-Proposition~\ref{prop:ordinal-operations-cardinality} speaks of the operations of
-ordinal arithmetic. For sets $X$ and $Y$, $\mathcal{P}(X)$ is the set of all subsets
-of $X$ and ${}^{X}Y$ is the set of all functions from $X$ to $Y$. The proofs use
-freely the laws and the monotonicity of the operations
+$\kappa,\lambda,\mu,\nu$ stand for cardinals, except that $\lambda$ is also a limit
+ordinal in the definitions and the properties of the aleph and the beth numbers. Sums,
+products, and powers of cardinals are those of Definition~\ref{def:cardinal-operations};
+only Proposition~\ref{prop:ordinal-operations-cardinality} speaks of the operations of
+ordinal arithmetic. For sets $X$ and $Y$, $\mathcal{P}(X)$ is the set of all subsets of
+$X$ and ${}^{X}Y$ is the set of all functions from $X$ to $Y$. The proofs use freely the
+laws and the monotonicity of the operations
 (Proposition~\ref{prop:cardinal-operations-laws}) and the computation of the
 cardinalities of unions, products, and sets of functions
 (Proposition~\ref{prop:cardinality-set-operations}), and that $|X|\leq|Y|$ if there is
@@ -44,9 +46,9 @@ an injective function $X\to Y$ or a surjective function $Y\to X$
 \begin{definition}[Aleph numbers]\label{def:aleph-numbers}
 \uses{def:cardinality, def:successor-cardinal, thm:cardinal-comparability,
   thm:transfinite-induction}
-\earliest{\cite[\S6, p.~495]{Cantor1895}, where the sequence of the alephs is announced;
-  \cite[p.~124]{Hausdorff1914} for the definition by recursion}
-\origin{\cite[p.~30]{Jech2003}}
+\earliest{\cite[pp.~63--64, and \S42, pp.~68--69]{Hessenberg1906}, where the index of an aleph is
+  the order type of the set of the smaller alephs}
+\origin{\cite[p.~124]{Hausdorff1914} for the definition by recursion; \cite[p.~30]{Jech2003}}
 For every ordinal $\alpha$ the infinite cardinal $\aleph_\alpha$ is defined by
 recursion:
 \[
@@ -61,8 +63,10 @@ ordinal.
 
 \begin{proposition}\label{prop:aleph-numbers}
 \uses{def:aleph-numbers, def:normal-function}
-\earliest{\cite[\S16, pp.~227--229]{Cantor1897} for item (5)}
-\origin{\cite[pp.~124--125]{Hausdorff1914} for items (1), (2), and (4)}
+\earliest{\cite[\S\S11--13, pp.~579--582]{Cantor1883} for the least uncountable cardinal in
+  item (5), as the cardinality of the second number class}
+\origin{\cite[\S16, pp.~227--229]{Cantor1897} for item (5), with the notation $\aleph_1$;
+  \cite[pp.~124--125]{Hausdorff1914} for items (1), (2), (4), and (5)}
 Let $\alpha$ and $\beta$ be ordinals.
 \begin{enumerate}
 \item If $\alpha<\beta$, then $\aleph_\alpha<\aleph_\beta$. The function
@@ -157,9 +161,12 @@ The second assertion follows, since $|X\times X|=|X|\cdot|X|$.
 
 \begin{theorem}\label{thm:cardinal-absorption}
 \uses{def:cardinal-operations}
-\origin{\cite[pp.~126--129]{Hausdorff1914} for the sums in items (1) and (2) and for item
-  (3); \cite[(3.14), p.~31]{Jech2003} for item (1); \cite[Lemma~5.8]{Jech2003} for item
-  (4)}
+\earliest{\cite[\S77, Theorem~LXVII, p.~108]{Hessenberg1906} for item (1) with both cardinals
+  infinite}
+\origin{\cite[p.~126 and pp.~128--129, Theorem~I]{Hausdorff1914} for the sums in items (1) and
+  (2), and for item (3) in the proof on sums of ordinals; \cite[(3.14), p.~31]{Jech2003} for
+  item (1) with both cardinals infinite; \cite[Lemma~5.8 and p.~53]{Jech2003} for item (4)
+  with $\kappa_i>0$ for every $i\in I$}
 Let $\kappa$ and $\lambda$ be cardinals and $\mu$ an infinite cardinal.
 \begin{enumerate}
 \item If $\kappa$ or $\lambda$ is infinite, then $\kappa+\lambda=\max(\kappa,\lambda)$,
@@ -362,8 +369,8 @@ $\kappa=\pi^{n}$ is finite, then $\pi\leq\pi^{n}$ is finite, so it is a prime nu
 
 \begin{theorem}\label{thm:finite-sequences-cardinality}
 \uses{def:cardinality}
-\origin{\cite[Corollary~A.3.4]{TentZiegler2012} for item (1);
-  \cite[Exercise~5.2]{Jech2003} for item (2)}
+\origin{\cite[Corollary~A.3.4, p.~189]{TentZiegler2012} for item (1)}
+\otherhypotheses{\cite[p.~61]{Hausdorff1914} for item (1) with $X$ finite or countable}
 Let $X$ be a nonempty set.
 \begin{enumerate}
 \item The set $X^{<\omega}=\bigcup_{n\in\mathbb{N}}{}^{n}X$ of the finite sequences of
@@ -404,7 +411,7 @@ element.
 
 \begin{proposition}\label{prop:free-constructions-cardinality}
 \uses{def:cardinality}
-Let $X$ be a set. Rings have an identity element.
+Let $X$ be a set. Rings have an identity element, and the zero ring is one of them.
 \begin{enumerate}
 \item If $X\neq\emptyset$, the free monoid, the free group, and the free abelian group on
   $X$ have cardinality $\max(|X|,\aleph_0)$.
@@ -460,7 +467,10 @@ $|S|\leq|K|\leq\mu=|S|$.
 \uses{def:cardinal-operations, def:weak-cardinal-power}
 \earliest{\cite[p.~151, footnote]{Bernstein1905} for item (2)}
 \origin{\cite[p.~128]{Hausdorff1914} for $\kappa^n=\kappa$; \cite[Lemma~5.6]{Jech2003} for
-  item (2); \cite[Lemma~5.7]{Jech2003} for item (4), with $|A|=\lambda$}
+  item (2)}
+\otherhypotheses{\cite[Lemma~5.7, pp.~51--52]{Jech2003} for item (4): the set of the subsets
+  $A$ with $|A|=\lambda$ has cardinality exactly $|X|^\lambda$, for infinite cardinals
+  $\lambda\leq|X|$}
 Let $\kappa$ be an infinite cardinal and $\lambda$ a cardinal.
 \begin{enumerate}
 \item $\kappa^{n}=\kappa$ for every integer $n\geq1$, and $\kappa^{<\aleph_0}=\kappa$.
@@ -532,11 +542,16 @@ $h(1,x)=f(x)$.
 
 \begin{theorem}[Cardinality of the continuum]\label{thm:continuum-cardinality}
 \uses{def:cardinal-operations, def:aleph-numbers}
-\earliest{\cite[\S2, pp.~260--261]{Cantor1874} for item (2); \cite[p.~245]{Cantor1878} for
-  $\mathfrak{c}\cdot\mathfrak{c}=\mathfrak{c}$, in terms of the points of the line and of
-  the plane}
-\origin{\cite[\S4, p.~488]{Cantor1895} for items (1) and (3);
-  \cite[pp.~62--64]{Hausdorff1914}; \cite[pp.~37--38 and Theorem~4.1]{Jech2003}}
+\earliest{\cite[\S2, pp.~260--261]{Cantor1874} for the uncountability of $\mathbb{R}$ in item
+  (2)}
+\earliest{\cite[p.~245]{Cantor1878} for $\mathfrak{c}\cdot\mathfrak{c}=\mathfrak{c}$ in item
+  (3), in terms of the points of the line and of the plane}
+\origin{\cite[\S4, p.~488]{Cantor1895} for $|[0,1]|=\mathfrak{c}$ and
+  $\mathfrak{c}\cdot\mathfrak{c}=\mathfrak{c}^{\aleph_0}=\mathfrak{c}$;
+  \cite[pp.~62--64]{Hausdorff1914} for the intervals, for $\mathfrak{c}+\mathfrak{c}=\mathfrak{c}$,
+  and for the sequences of natural numbers; \cite[Theorem~4.1 and pp.~37--38]{Jech2003} for
+  $\mathbb{R}$ and $\mathbb{C}$, for item (2), and for the sequences of natural and of real
+  numbers}
 Put $\mathfrak{c}=2^{\aleph_0}$.
 \begin{enumerate}
 \item The sets $\mathbb{R}$, $\mathbb{C}$, and $\mathcal{P}(\mathbb{N})$, and every
@@ -643,19 +658,24 @@ $\kappa\leq\beth_\kappa<\beth_\alpha$.
 \end{proof}
 
 \begin{remark}\label{rem:continuum-hypothesis}
-\uses{thm:continuum-cardinality, prop:beth-numbers, def:aleph-numbers, def:beth-numbers}
-\earliest{\cite[pp.~257--258]{Cantor1878} for the continuum hypothesis;
-  \cite[p.~494]{Hausdorff1908} for its generalisation, as a hypothesis on one regular
+\uses{thm:continuum-cardinality, prop:aleph-numbers, prop:beth-numbers, def:aleph-numbers,
+  def:beth-numbers}
+\earliest{\cite[pp.~257--258]{Cantor1878} for the continuum hypothesis}
+\earliest{\cite[p.~494]{Hausdorff1908} for its generalisation, as a hypothesis on one regular
   cardinal at a time}
 \origin{\cite[pp.~37 and~55]{Jech2003}}
+\source{\cite[Theorems~13.16, 13.18, 13.20, and~14.32]{Jech2003} for the independence of the
+  two hypotheses}
 By Theorem~\ref{thm:continuum-cardinality} and Proposition~\ref{prop:aleph-numbers}(2) the
 cardinality of $\mathbb{R}$ is $\aleph_\alpha$ for some $\alpha\geq1$. The
 \emph{continuum hypothesis} is the statement $2^{\aleph_0}=\aleph_1$, and the \emph{generalised continuum hypothesis} is the statement
-that $2^{\aleph_\alpha}=\aleph_{\alpha+1}$ for every ordinal $\alpha$; it is independent of
-the axioms of set theory ZFC. The generalised continuum hypothesis
-holds if and only if $\beth_\alpha=\aleph_\alpha$ for every $\alpha$. Indeed, if it holds,
-the two functions satisfy the same recursion; and if $\beth_\alpha=\aleph_\alpha$ for every
-$\alpha$, then $2^{\aleph_\alpha}=2^{\beth_\alpha}=\beth_{\alpha+1}=\aleph_{\alpha+1}$.
+that $2^{\aleph_\alpha}=\aleph_{\alpha+1}$ for every ordinal $\alpha$. If the axioms of
+set theory ZFC are consistent, then neither of the two hypotheses can be proved from
+them, and neither can be refuted; the proof of this is left out here. The generalised
+continuum hypothesis holds if and only if $\beth_\alpha=\aleph_\alpha$ for every
+$\alpha$. Indeed, if it holds, the two functions satisfy the same recursion; and if
+$\beth_\alpha=\aleph_\alpha$ for every $\alpha$, then
+$2^{\aleph_\alpha}=2^{\beth_\alpha}=\beth_{\alpha+1}=\aleph_{\alpha+1}$.
 \end{remark}
 
 \subsection{Covers, direct limits, and ordinal operations}\label{sec:cardinality-covers-limits}
@@ -724,9 +744,11 @@ $|X|\leq|X_m|\leq\sigma$.
 
 \begin{proposition}\label{prop:ordinal-operations-cardinality}
 \uses{def:ordinal-arithmetic, def:cardinal-operations}
-\earliest{\cite[p.~109 and \S\S83 and~84, pp.~119--120]{Hessenberg1906} for items (2),
-  (3), and (4)}
-\origin{\cite[p.~117]{Hausdorff1914} for item (1)}
+\earliest{\cite[p.~109 and \S\S83 and~84, pp.~119--120]{Hessenberg1906} for item (2) with
+  $\kappa$ infinite, and for the upper bound in item (3) and the powers in item (4) with
+  $\alpha$ and $\beta$ infinite}
+\origin{\cite[p.~117]{Hausdorff1914} for item (1); \cite[p.~129, Theorem~II]{Hausdorff1914} for
+  item (2) with $\kappa$ infinite, for the least ordinal greater than every $\alpha_i$}
 Let $\alpha$ and $\beta$ be ordinals and let $\kappa$ be a cardinal. In this statement
 $\alpha+\beta$, $\alpha\cdot\beta$, and $\alpha^{\beta}$ are the sum, the product, and the
 power of ordinals, and $|\alpha|+|\beta|$ and $|\alpha|\cdot|\beta|$ are sums and products
@@ -740,11 +762,12 @@ of cardinals.
   $|\alpha^{\beta}|=\max(|\alpha|,|\beta|)$.
 \item If $\kappa$ is infinite and $\alpha,\beta<\kappa$, then $\alpha+\beta<\kappa$,
   $\alpha\cdot\beta<\kappa$, and $\alpha^{\beta}<\kappa$.
-\item Let $\kappa$ be infinite and let $(f_i)_{i\in I}$ be a family of functions from
-  ordinals to ordinals with $|I|\leq\kappa$ and
-  $|f_i(\xi)|\leq\max(\kappa,|\xi|)$ for all $i\in I$ and all ordinals $\xi$. Then the
+\item Let $\kappa$ be infinite, let $I$ be a set with $|I|\leq\kappa$, and let
+  $(i,\xi)\mapsto f_i(\xi)$ be a class function that assigns an ordinal to every
+  $i\in I$ and every ordinal $\xi$, with $|f_i(\xi)|\leq\max(\kappa,|\xi|)$. Then the
   supremum of the ordinals $f_{i_1}(f_{i_2}(\cdots f_{i_n}(\alpha)\cdots))$, for
-  $n\in\mathbb{N}$ and $i_1,\dots,i_n\in I$, has cardinality at most
+  $n\in\mathbb{N}$ and $i_1,\dots,i_n\in I$, where $n=0$ gives $\alpha$, has cardinality
+  at most
   $\max(\kappa,|\alpha|)$.
 \end{enumerate}
 \end{proposition}
@@ -791,36 +814,43 @@ Theorem~\ref{thm:finite-sequences-cardinality}(1) if $I\neq\emptyset$. So (2) ap
 \history
 
 The sequence of the infinite cardinals comes from Cantor's theory of the transfinite ordinals. In
-1883 Cantor collected the ordinals with countably many predecessors in the second number class, and
-showed that its cardinality is the next one after that of the natural numbers; the third class gives
-the following one, and so on \cite{Cantor1883}. The notation with alephs was introduced in the first
-of two articles of 1895 and 1897, which present the arithmetic of the cardinals and of the ordinals
-\cite{Cantor1895}, \cite{Cantor1897}. That $\kappa\cdot\kappa=\kappa$ holds for the cardinality of
-the real numbers is contained in Cantor's result of 1878 on the points of the line and of the plane
-\cite{Cantor1878}. The first published proof of Theorem~\ref{thm:infinite-cardinal-square} for all alephs is
-in Hessenberg's book of 1906 \cite[\S77, Theorem~LXVII, p.~108]{Hessenberg1906}; see \cite[p.~35]{Jech2003}.
-Hessenberg adds that, as Bernstein had told him, Cantor was the first to prove the theorem but had not
-published his proof \cite[p.~109]{Hessenberg1906}. Tarski proved in
-1924 that the statement for all infinite cardinals is equivalent to the axiom of choice, if a
-cardinal is not supposed to be the cardinality of a well-ordered set, and that the same is true of
-the rule $\kappa\cdot\lambda=\kappa+\lambda$ and of some of the rules of cancellation
-\cite{Tarski1924}.
+1883 Cantor collected the ordinals with a countable infinite set of predecessors in the second
+number class, and showed that its cardinality is the next one after that of the natural numbers
+\cite[\S\S11--13, pp.~579--582]{Cantor1883}; the third class gives the following one, and so on
+\cite{Cantor1883}. Two articles of 1895 and 1897 present the arithmetic of the cardinals and of the
+ordinals. The first introduces the notation with alephs and announces the sequence of the alephs
+\cite[\S6, p.~495]{Cantor1895}, and the second shows that $\aleph_1$ is the cardinality of the
+second number class \cite[\S16, pp.~227--229]{Cantor1897}. That $\kappa\cdot\kappa=\kappa$ holds for
+the cardinality of the real numbers is contained in Cantor's result of 1878 on the points of the
+line and of the plane \cite{Cantor1878}. The first published proof of
+Theorem~\ref{thm:infinite-cardinal-square} for all alephs is in Hessenberg's book of 1906
+\cite[\S77, Theorem~LXVII, p.~108]{Hessenberg1906}; see \cite[p.~35]{Jech2003}. Hessenberg adds
+that, as Bernstein had told him, Cantor was the first to prove the theorem but had not published his
+proof \cite[p.~109]{Hessenberg1906}. Tarski proved in 1924 that the axiom of choice is equivalent to
+the statement that every infinite set $X$ is equinumerous with $X\times X$. It is equivalent as well
+to the statement that $X\times Y$ is equinumerous with the disjoint union of $X$ and $Y$ for all
+infinite sets $X$ and $Y$, and to the statement that two infinite sets $X$ and $Y$ are equinumerous
+if $X\times X$ and $Y\times Y$ are \cite[Theorems~1 to~3, pp.~150--152]{Tarski1924}.
 
 The powers with an infinite exponent were studied in connection with the continuum problem.
-Bernstein's dissertation of 1901 contains the formula
+Bernstein's dissertation of 1901 contains, in the printing of 1905, the formula
 $\aleph_n^{\aleph_0}=\aleph_n\cdot2^{\aleph_0}$ for finite $n$ \cite[p.~150]{Bernstein1905}. The
 continuum hypothesis goes back to 1878, when Cantor conjectured that an infinite set of real numbers
 is either countable or equinumerous with the set of all real numbers
 \cite[pp.~257--258]{Cantor1878}. The generalised hypothesis was introduced by Hausdorff in 1908, as
 a hypothesis on one regular cardinal at a time, under the name of Cantor's aleph hypothesis; for the
 cardinal $\aleph_{\alpha+1}$ it says that $2^{\aleph_\alpha}=\aleph_{\alpha+1}$
-\cite[p.~494]{Hausdorff1908}. G\"odel proved in 1938 that it is consistent with the other axioms of
-set theory \cite{Godel1938}, and Cohen proved in 1963, by the method of forcing, that the continuum
-hypothesis cannot be derived from them \cite{Cohen1963}.
+\cite[p.~494]{Hausdorff1908}. G\"odel announced in 1938 that the axiom of choice and the generalised
+continuum hypothesis are consistent with the other axioms of set theory, if these are consistent
+\cite[p.~556]{Godel1938}. Cohen proved in 1963, by the method of forcing, that the continuum
+hypothesis cannot be derived from the axioms of set theory with the axiom of choice, if they are
+consistent; the proof is in two notes \cite{Cohen1963}, \cite[pp.~108--110]{Cohen1964}. Both results
+are proved in Jech's book \cite[Theorems~13.16, 13.18, 13.20, and~14.32]{Jech2003}.
 
 The text follows Chapters~3 to~5 of Jech's book \cite{Jech2003} for the alephs, the powers, and the
-beth numbers. For Theorem~\ref{thm:finite-sequences-cardinality} see also
-\cite[Corollary~A.3.4]{TentZiegler2012}.
+beth numbers. For the finite sequences in Theorem~\ref{thm:finite-sequences-cardinality} see
+\cite[Corollary~A.3.4]{TentZiegler2012}; the statement on the finite subsets is an exercise in
+Jech's book \cite[Exercise~5.2]{Jech2003}.
 
 % formalisation-note
 
