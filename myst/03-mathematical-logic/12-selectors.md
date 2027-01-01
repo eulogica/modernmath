@@ -167,15 +167,17 @@ are equivalent.
 
 The question how well one can choose a point in each section of a set was studied under the name
 uniformisation. Lusin, prompted by a remark of Hadamard, showed in 1930 that a Borel set in the
-plane can be uniformised by a coanalytic set {cite:p}`Lusin1930`, and Sierpiński gave another
-proof in the same year (pp. 136–138 of {cite}`Sierpinski1930Uniformisation`). Lusin had stated
-in 1917, without proof, that analytic sets are Lebesgue measurable (Theorem V, p. 93 of
-{cite}`Lusin1917`). According to the review in the *Jahrbuch über die Fortschritte der
-Mathematik*, Jankov, whose name is printed as Jankoff, proved in 1941 that an analytic set in
-the plane has a uniformisation with the Baire property, of a simple form in terms of analytic
-sets {cite:p}`Jankoff1941`. Von Neumann proved a measurable selection theorem in the paper on
-the reduction theory of rings of operators {cite:p}`vonNeumann1949`. The paper appeared in 1949,
-but the result was obtained before the war (p. 272 of {cite}`Moschovakis1980`).
+plane can be uniformised by a coanalytic set {cite:p}`Lusin1930`, as Sierpiński reports, who gave
+another proof in the same year (pp. 136–138 of {cite}`Sierpinski1930Uniformisation`). Lusin had
+stated in 1917, without proof, that analytic sets are Lebesgue measurable (Theorem V, p. 93 of
+{cite}`Lusin1917`). Jankov, whose name is printed as Jankoff, proved in 1941 that an analytic set
+in the plane has a uniformisation that has the Baire property and is a countable intersection of
+countable unions of differences of two analytic sets (p. 597 of {cite}`Jankoff1941`); it is also
+Lebesgue measurable (p. 598 of {cite}`Jankoff1941`). The paper says that Lusin had already
+uniformised the analytic sets by sets of the $\sigma$-algebra that they generate (p. 597 of
+{cite}`Jankoff1941`). Von Neumann proved a measurable selection theorem in the paper on the
+reduction theory of rings of operators {cite:p}`vonNeumann1949`. The paper appeared in 1949, but
+the result was obtained before the war (p. 272 of {cite}`Moschovakis1980`).
 {prf:ref}`thm-jankov-von-neumann` bears the two names, as in the books of Gao (Theorem 6.4.3 of
 {cite}`Gao2009`) and Hjorth (Theorem 2.54 of {cite}`Hjorth2000`).
 

@@ -441,8 +441,9 @@ that it is equivalent to the existence of an invariant mean \cite[Main Theorem, 
 proved in 1957 that an amenable semigroup is strongly amenable, which is the Reiter condition for functions
 with finite support \cite[Theorem~1, p.~524]{Day1957}. Reiter had used the condition with functions for
 abelian groups since 1952, and proved in 1965 that it is equivalent to the amenability of a locally compact
-group \cite{Reiter1965}. The dates of Day's word and of Reiter's work are taken from the historical survey
-in a paper by Bühler and Kaimanovich \cite[Section~1]{BuhlerKaimanovich2021}.
+group \cite{Reiter1965}. The dates of Day's word and of Day's and Reiter's papers, and what Reiter proved,
+are taken from the historical survey in a paper by Bühler and Kaimanovich \cite[Introduction,
+item~1]{BuhlerKaimanovich2021}.
 
 Zimmer extended amenability to ergodic actions and to ergodic equivalence relations with a measure, by a
 fixed point property for cocycles \cite[Definition~3.1, p.~27]{Zimmer1977}. He showed in the same paper of
@@ -464,24 +465,29 @@ amenable group is hyperfinite, without the removal of a null set \cite[Theorem~6
 Jackson, Kechris, and Louveau explained how the case of an arbitrary measure follows from that of a
 quasi-invariant one \cite[p.~22]{JacksonKechrisLouveau2002}. A definition by families of probability
 measures on the classes that are asymptotically invariant, as in Definition~\ref{def:amenable-er}, was
-studied by Kaimanovich in 1997 \cite{Kaimanovich1997}. Lecture notes of Marks prove directly that this
+studied for relations with a measure by Kaimanovich in 1997 \cite{Kaimanovich1997}, as Kechris reports
+\cite[pp.~81 and~90]{Kechris2024}. Lecture notes of Marks prove directly that this
 condition is equivalent to hyperfiniteness almost everywhere \cite{Marks2026CFW}.
 
 Kechris brought amenability into the descriptive theory of equivalence relations in 1991, in order to answer
-a question of Slaman and Steel on Turing degrees \cite{Kechris1991}. Jackson, Kechris, and Louveau replaced the
-notion in 2002 by one that involves only Borel functions \cite[Section~2.4]{JacksonKechrisLouveau2002}. Whether
-every amenable relation in this sense is hyperfinite was left open there. Their paper also contains
-Theorem~\ref{thm:amenable-er-group} \cite[Propositions~2.5 and~2.14]{JacksonKechrisLouveau2002}. Apart from the part on hyperfiniteness almost everywhere, the text follows
-Section~7.4 of Gao's book \cite{Gao2009}, which chooses the definitions so that the proof that $E_\infty$ is
-not hyperfinite is complete.
+a question of Slaman and Steel on Turing degrees \cite[Section~1, pp.~182--183, and Definition~2.2,
+p.~185]{Kechris1991}. Jackson, Kechris, and Louveau replaced the notion in 2002 by one that involves only
+Borel functions \cite[Section~2.4]{JacksonKechrisLouveau2002}. Whether every amenable relation in this sense
+is hyperfinite was left open there. Their paper also contains Theorem~\ref{thm:amenable-er-group}
+\cite[Propositions~2.5 and~2.14]{JacksonKechrisLouveau2002}. Apart from the part on hyperfiniteness almost
+everywhere, the text follows Section~7.4 of Gao's book \cite{Gao2009}, which chooses the definitions so that
+the proof that $E_\infty$ is not hyperfinite is complete.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, whose definition of amenable groups is for topological groups. For groups with the
-discrete topology the folder \nolinkurl{TauCeti/GroupTheory/Amenable} contains the description by finitely additive measures in
-\nolinkurl{HaarContent.lean}, the equivalence with the Følner condition and with the Reiter condition for functions with finite support in \nolinkurl{DiscreteFoelner.lean} and
-\nolinkurl{Foelner.lean}, and the theorem that free groups with at least two generators are not amenable in \nolinkurl{FreeGroup.lean}. The
-invariance of product measures under the shift is in \nolinkurl{TauCeti/Probability/Ergodic/Bernoulli/Action.lean} (all by the Tau Ceti
-contributors). Amenable and hyperfinite equivalence relations are contained neither in Mathlib nor in Tau Ceti, and so
-Proposition~\ref{prop:reiter-amenable-er} and Theorems~\ref{thm:amenable-er-group} and~\ref{thm:hyperfinite-almost-everywhere} are not
-formalised there.
+The formalisation links on this page point to Tau Ceti, whose definition of amenable groups is for
+topological groups. For groups with the discrete topology the folder
+\nolinkurl{TauCeti/GroupTheory/Amenable} contains the description by finitely additive measures in
+\nolinkurl{HaarContent.lean}, the equivalence with the Følner condition and with the Reiter condition for
+functions with finite support in \nolinkurl{DiscreteFoelner.lean} and \nolinkurl{Foelner.lean}, and the
+theorem that free groups with at least two generators are not amenable in \nolinkurl{FreeGroup.lean}. The
+invariance of product measures under the shift is in
+\nolinkurl{TauCeti/Probability/Ergodic/Bernoulli/Action.lean} (all by the Tau Ceti contributors). Amenable
+and hyperfinite equivalence relations are contained neither in Mathlib nor in Tau Ceti, and so
+Proposition~\ref{prop:reiter-amenable-er} and Theorems~\ref{thm:amenable-er-group}
+and~\ref{thm:hyperfinite-almost-everywhere} are not formalised there.

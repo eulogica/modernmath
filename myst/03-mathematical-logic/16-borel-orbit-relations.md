@@ -94,9 +94,10 @@ $E_{c_0}$ of {prf:ref}`def-ellp`.
 
 % history
 
-Increasing unions of smooth relations were first studied with a measure. They occur in the
-trajectory theory of Vershik, where they are called tame, and are surveyed by Vershik and Fedorov
-{cite:p}`VershikFedorov1987`. {prf:ref}`thm-hypersmooth-countable` is contained in the
+Increasing unions of smooth relations were studied with a measure in the Russian literature,
+where they are called tame. Kechris and Louveau say this (pp. 215 and 219 of
+{cite}`KechrisLouveau1997`), and refer to Vershik and to the paper of Vershik and Fedorov on
+trajectory theory {cite:p}`VershikFedorov1987`. {prf:ref}`thm-hypersmooth-countable` is contained in the
 characterisation of hyperfinite relations by Dougherty, Jackson, and Kechris (Theorem 5.1 of
 {cite}`DJK1994`). The same paper calls increasing unions of smooth relations hypersmooth, and it
 notes that all of them embed into $E_1$ (Section 8, p. 213 of {cite}`DJK1994`). The statements of
@@ -104,20 +105,22 @@ notes that all of them embed into $E_1$ (Section 8, p. 213 of {cite}`DJK1994`). 
 {cite}`KechrisLouveau1997`).
 
 That $E_1$ is not reducible to a countable relation was known earlier in ergodic theory. Kechris
-refers for it to the paper of Feldman, Hahn, and Moore on countable sections, which shows that
+refers for it to the paper of Feldman, Hahn, and Moore on countable sections, which states that
 $E_1$, on an infinite torus with Haar measure, has no countable section for almost all classes
-(Example 6.5, pp. 214–215 of {cite}`FeldmanHahnMoore1978`), to the paper of Feldman and Ramsay
-{cite:p}`FeldmanRamsay1985`, and to arguments by category found by Jackson and by Louveau
-independently (pp. 286–287 of {cite}`Kechris1992`). He proved it for Borel reductions in the
-same paper, from his characterisation of locally compact groups by their actions (Theorem 1.6,
-p. 286, and Section 5, p. 294 of {cite}`Kechris1992`). {prf:ref}`thm-e1-not-countable` is a
-stronger form (Theorem 1.5, p. 221 of {cite}`KechrisLouveau1997`). Kechris and Louveau also
-proved {prf:ref}`thm-e1-orbit` (Theorem 4.2, p. 239 of {cite}`KechrisLouveau1997`). The proof
-with turbulence is due to Hjorth (Theorem 8.2, p. 149 of {cite}`Hjorth2000`), and it is in Gao's
-book (Section 10.6 of {cite}`Gao2009`). Kechris and Louveau also raised versions of the
-converse, one of which asks whether $E_1$ is the only obstacle to a Polish topology on a Borel
-subgroup. Solecki answered this for abelian subgroups in 2009: the subgroup is Polishable, or
-$E_1$ embeds into its coset equivalence relation {cite:p}`Solecki2009`.
+(Example 6.5, pp. 214–215 of {cite}`FeldmanHahnMoore1978`), and to arguments by category found by
+Jackson and by Louveau independently (p. 287 of {cite}`Kechris1992`). The same paper adds that
+Feldman and Ramsay also discuss $E_1$ {cite:p}`FeldmanRamsay1985` (p. 286 of {cite}`Kechris1992`);
+according to its review in zbMATH (Zbl 0605.28009), it deduces the statement on the torus again,
+because the proof of 1978 is said to be incomplete. He proved it for Borel reductions in the same
+paper, from his characterisation of locally compact groups by their actions (Theorem 1.6, p. 286,
+and Section 5, p. 294 of {cite}`Kechris1992`). {prf:ref}`thm-e1-not-countable` is a stronger form
+(Theorem 1.5, p. 221 of {cite}`KechrisLouveau1997`). Kechris and Louveau also proved
+{prf:ref}`thm-e1-orbit` (Theorem 4.2, p. 239 of {cite}`KechrisLouveau1997`). The proof with
+turbulence is due to Hjorth (Theorem 8.2, p. 149 of {cite}`Hjorth2000`), and it is in Gao's book
+(Section 10.6 of {cite}`Gao2009`). Kechris and Louveau also raised versions of the converse, one
+of which asks whether $E_1$ is the only obstacle to a Polish topology on a Borel subgroup. Solecki
+answered this for abelian subgroups in 2009: the subgroup is Polishable, or $E_1$ embeds into its
+coset equivalence relation {cite:p}`Solecki2009`.
 
 {prf:ref}`thm-sami` is due to Sami, who published the main step in 1994 (Proposition 3.7, p. 342
 of {cite}`Sami1994`); Becker and Kechris stated it in the form given here (Theorem 7.1.1, p. 98

@@ -103,27 +103,27 @@ structures.
 
 % history
 
-In 1974 Vaught studied the Borel sets of countable structures that are invariant under
-isomorphism as a case of the invariant sets of a group action {cite:p}`Vaught1974`. The
-comparison of classes of countable structures by Borel maps begins with the paper of Friedman
-and Stanley of 1989 {cite:p}`FriedmanStanley1989`, one of the two papers from which the theory
-of Borel reducibility started, independently of each other; the other is that of Harrington,
-Kechris, and Louveau ({cite}`HKL1990`; p. 61 of {cite}`Friedman2000`). Friedman and Stanley
-wished to measure how complicated a class of structures is, and called an invariant Borel class
-complete when every other such class has a Borel map into it that is well defined and injective
-on isomorphism types. They used without proof that the class of binary relations is complete.
-That graphs can code other structures was known in model theory: Hodges proves it for finite
-signatures, and notes that a paper of Lavrov of 1963 has essentially the same version (Theorem
-5.5.1 and p. 261 of {cite}`Hodges1993`). Friedman and Stanley showed that trees and linear orders are
-complete (Theorems 1 and 3 of {cite}`FriedmanStanley1989`), and that isomorphism on a complete
-class is a complete analytic set (Theorem 4 of {cite}`FriedmanStanley1989`). For groups they
-refer to Mekler, who had coded graphs into nilpotent groups of class $2$ and prime exponent in
-1981, for the purposes of stability theory {cite:p}`Mekler1981`. They stated the completeness of
-the class of fields for every characteristic (Theorem 10 of {cite}`FriedmanStanley1989`), with a
-proof in characteristic $0$; a note added in proof records that the case of prime characteristic
-needs further arguments, and refers to Shapiro {cite:p}`Shapiro1990`. They conjectured that the
-torsion-free abelian groups are Borel complete too, which Paolini and Shelah proved in 2024
-{cite:p}`PaoliniShelah2024`.
+In 1974 Vaught studied the Borel sets of countable structures that are invariant under isomorphism
+as a case of the invariant sets of a group action {cite:p}`Vaught1974`. The comparison of classes
+of countable structures by Borel maps begins with the paper of Friedman and Stanley of 1989
+{cite:p}`FriedmanStanley1989`, one of the two papers from which the theory of Borel reducibility
+started, independently of each other; the other is that of Harrington, Kechris, and Louveau
+({cite}`HKL1990`; p. 61 of {cite}`Friedman2000`). Friedman and Stanley wished to measure how
+complicated a class of structures is, and called an invariant Borel class complete when every
+other such class has a Borel map into it that is well defined and injective on isomorphism types.
+They used without proof that the class of binary relations is complete. That graphs can code other
+structures was known in model theory: Hodges proves it for finite signatures, and notes that a
+paper of Lavrov of 1963 has essentially the same version (Theorem 5.5.1 and p. 261 of
+{cite}`Hodges1993`). Friedman and Stanley showed that trees and linear orders are complete
+(Theorems 1 and 3 of {cite}`FriedmanStanley1989`), and that isomorphism on a complete class is a
+complete analytic set (Theorem 4 of {cite}`FriedmanStanley1989`). For groups they refer to Mekler,
+who had coded graphs into nilpotent groups of class $2$ and prime exponent in 1981, for the
+purposes of stability theory {cite:p}`Mekler1981`. They stated the completeness of the class of
+fields for every characteristic (Theorem 10 of {cite}`FriedmanStanley1989`), with a proof in
+characteristic $0$; a note added in proof records that the case of prime characteristic needs
+further arguments, and refers to Shapiro (p. 913 of {cite}`FriedmanStanley1989`)
+{cite:p}`Shapiro1990`. They conjectured that the torsion-free abelian groups are Borel complete
+too, which Paolini and Shelah proved in 2024 {cite:p}`PaoliniShelah2024`.
 
 The jump also goes back to Friedman and Stanley. They compared the classes of well-founded trees
 of bounded rank by a theorem that they called Cantor's theorem for Borel equivalence relations
@@ -132,8 +132,9 @@ how often each class occurs. The jump of {prf:ref}`def-jump`, which does not cou
 paper of Louveau of 1994, with the statement of {prf:ref}`thm-jump-increases` and with another
 jump operator, for which he proves the analogous theorem in a simpler way (pp. 151 and 154 of
 {cite}`Louveau1994`). The theorem of Friedman and Stanley rests on Friedman's results on Borel
-diagonalisation, which belong to the study of statements of analysis whose proofs need strong
-set-theoretic axioms {cite:p}`Friedman1981`. According to Gao, the original proof uses forcing
+diagonalisation (p. 901 of {cite}`FriedmanStanley1989`). These belong to the study of statements
+about Borel sets whose proofs need strong set-theoretic axioms {cite:p}`Friedman1981`, as Kanamori
+reports (p. 80 of {cite}`Kanamori2012`). According to Gao, the original proof uses forcing
 and Borel determinacy; Gao gives a proof due to Harrington, by Borel determinacy and effective
 descriptive set theory (Section 8.3 of {cite}`Gao2009`).
 

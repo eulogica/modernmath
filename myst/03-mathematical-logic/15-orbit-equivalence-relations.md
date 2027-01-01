@@ -121,7 +121,8 @@ is equivalent (Corollary 1.3, p. 336 of {cite}`BeckerKechris1993`). For tame gro
 conjecture is a consequence of Silver's theorem of 1980 {cite:p}`Silver1980`. Sami proved it for
 abelian Polish groups in 1994 (Corollary 2.2, p. 338 of {cite}`Sami1994`). Solecki treated the
 TSI groups, and Hjorth and Solecki the nilpotent ones, in a joint paper of 1999, which also
-proves the Glimm–Effros dichotomy for them {cite:p}`HjorthSolecki1999`. Becker's theorem,
+proves the Glimm–Effros dichotomy for them {cite:p}`HjorthSolecki1999`, as Becker (pp. 436–437 of
+{cite}`Becker1998`) and Gao (pp. 155 and 220 of {cite}`Gao2009`) report. Becker's theorem,
 published in 1998, covers all CLI groups and contains these cases (Corollaries 5.B.3 and 5.C.6
 of {cite}`Becker1998`). The attributions follow Gao (Sections 6.5 and 9.5 of {cite}`Gao2009`).
 For the locally compact groups the dichotomy goes back to Glimm, and Effros extended it to all

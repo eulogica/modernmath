@@ -384,20 +384,20 @@ the property in (b) for $E=E_\infty$ and this $\mu$.
 
 % history
 
-Von Neumann defined amenable groups in 1929, under the name measurable groups, in order to
-explain why a finitely additive measure on all subsets, invariant under motions, exists on the
-line and in the plane but not in space. The paper traces the paradoxical decomposition of the
-sphere found by Hausdorff to a free group of two generators inside the group of rotations (pp.
-78–84 of {cite}`vonNeumann1929`). This is the origin of {prf:ref}`prop-f2-not-amenable`. The
-word amenable was coined by Day in 1949, and the theory was worked out in a paper of 1950
-{cite:p}`Day1950`. Følner gave the condition with finite sets in 1955, and proved that it is
-equivalent to the existence of an invariant mean (Main Theorem, p. 245 of {cite}`Folner1955`).
-Day proved in 1957 that an amenable semigroup is strongly amenable, which is the Reiter
-condition for functions with finite support (Theorem 1, p. 524 of {cite}`Day1957`). Reiter had
-used the condition with functions for abelian groups since 1952, and proved in 1965 that it is
-equivalent to the amenability of a locally compact group {cite:p}`Reiter1965`. The dates of
-Day's word and of Reiter's work are taken from the historical survey in a paper by Bühler and
-Kaimanovich (Section 1 of {cite}`BuhlerKaimanovich2021`).
+Von Neumann defined amenable groups in 1929, under the name measurable groups, in order to explain
+why a finitely additive measure on all subsets, invariant under motions, exists on the line and in
+the plane but not in space. The paper traces the paradoxical decomposition of the sphere found by
+Hausdorff to a free group of two generators inside the group of rotations (pp. 78–84 of
+{cite}`vonNeumann1929`). This is the origin of {prf:ref}`prop-f2-not-amenable`. The word amenable
+was coined by Day in 1949, and the theory was worked out in a paper of 1950 {cite:p}`Day1950`.
+Følner gave the condition with finite sets in 1955, and proved that it is equivalent to the
+existence of an invariant mean (Main Theorem, p. 245 of {cite}`Folner1955`). Day proved in 1957
+that an amenable semigroup is strongly amenable, which is the Reiter condition for functions with
+finite support (Theorem 1, p. 524 of {cite}`Day1957`). Reiter had used the condition with
+functions for abelian groups since 1952, and proved in 1965 that it is equivalent to the
+amenability of a locally compact group {cite:p}`Reiter1965`. The dates of Day's word and of Day's
+and Reiter's papers, and what Reiter proved, are taken from the historical survey in a paper by
+Bühler and Kaimanovich (Introduction, item 1 of {cite}`BuhlerKaimanovich2021`).
 
 Zimmer extended amenability to ergodic actions and to ergodic equivalence relations with a
 measure, by a fixed point property for cocycles (Definition 3.1, p. 27 of {cite}`Zimmer1977`).
@@ -421,18 +421,20 @@ every action of a countable amenable group is hyperfinite, without the removal o
 (Theorem 6.1, p. 209 of {cite}`DJK1994`). Jackson, Kechris, and Louveau explained how the case
 of an arbitrary measure follows from that of a quasi-invariant one (p. 22 of
 {cite}`JacksonKechrisLouveau2002`). A definition by families of probability measures on the
-classes that are asymptotically invariant, as in {prf:ref}`def-amenable-er`, was studied by
-Kaimanovich in 1997 {cite:p}`Kaimanovich1997`. Lecture notes of Marks prove directly that this
+classes that are asymptotically invariant, as in {prf:ref}`def-amenable-er`, was studied for
+relations with a measure by Kaimanovich in 1997 {cite:p}`Kaimanovich1997`, as Kechris reports
+(pp. 81 and 90 of {cite}`Kechris2024`). Lecture notes of Marks prove directly that this
 condition is equivalent to hyperfiniteness almost everywhere {cite:p}`Marks2026CFW`.
 
 Kechris brought amenability into the descriptive theory of equivalence relations in 1991, in order
-to answer a question of Slaman and Steel on Turing degrees {cite:p}`Kechris1991`. Jackson,
-Kechris, and Louveau replaced the notion in 2002 by one that involves only Borel functions
-(Section 2.4 of {cite}`JacksonKechrisLouveau2002`). Whether every amenable relation in this sense
-is hyperfinite was left open there. Their paper also contains {prf:ref}`thm-amenable-er-group`
-(Propositions 2.5 and 2.14 of {cite}`JacksonKechrisLouveau2002`). Apart from the part on
-hyperfiniteness almost everywhere, the text follows Section 7.4 of Gao's book {cite:p}`Gao2009`,
-which chooses the definitions so that the proof that $E_\infty$ is not hyperfinite is complete.
+to answer a question of Slaman and Steel on Turing degrees (Section 1, pp. 182–183, and Definition
+2.2, p. 185 of {cite}`Kechris1991`). Jackson, Kechris, and Louveau replaced the notion in 2002 by
+one that involves only Borel functions (Section 2.4 of {cite}`JacksonKechrisLouveau2002`). Whether
+every amenable relation in this sense is hyperfinite was left open there. Their paper also
+contains {prf:ref}`thm-amenable-er-group` (Propositions 2.5 and 2.14 of
+{cite}`JacksonKechrisLouveau2002`). Apart from the part on hyperfiniteness almost everywhere, the
+text follows Section 7.4 of Gao's book {cite:p}`Gao2009`, which chooses the definitions so that
+the proof that $E_\infty$ is not hyperfinite is complete.
 
 % formalisation-note
 

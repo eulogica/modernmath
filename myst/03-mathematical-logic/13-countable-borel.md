@@ -138,15 +138,17 @@ that every countable Borel equivalence relation embeds into $E_\infty$, which th
 $E(F_2,2)$ (Proposition 1.8 of {cite}`DJK1994`). Gao attributes to them all the results of the
 section on universal relations (Section 7.3 of {cite}`Gao2009`).
 
-That some countable relations are not hyperfinite was shown earlier for other actions. Feldman
-and Moore deduce it in 1977 from the theory of von Neumann algebras for a free group of
-rotations acting on $SO(3)$ by translations, even if a null set is left out (Proposition 4.5, p.
-302, and p. 310 of {cite}`FeldmanMoore1977`). Slaman and Steel prove it in 1988, in a setting
-where all sets of reals are Lebesgue measurable, for the relations given by groups of
-homeomorphisms of $2^{\mathbb{N}}$ that contain two independent Lipschitz homeomorphisms
-(Theorem 4, p. 52 of {cite}`SlamanSteel1988`). For $E_\infty$, Dougherty, Jackson, and Kechris
-refer to a paper of Kechris of 1991 {cite:p}`Kechris1991`; a proof is in the survey of Jackson,
-Kechris, and Louveau (Corollary 1.8, p. 12 of {cite}`JacksonKechrisLouveau2002`).
+That some countable relations are not hyperfinite was shown earlier for other actions. Feldman and
+Moore deduce it in 1977 from the theory of von Neumann algebras for a free group of rotations
+acting on $SO(3)$ by translations, even if a null set is left out (Proposition 4.5, p. 302, and p.
+310 of {cite}`FeldmanMoore1977`). Slaman and Steel prove it in 1988, in a setting where all sets
+of reals are Lebesgue measurable, for the relations given by groups of homeomorphisms of
+$2^{\mathbb{N}}$ that contain two independent Lipschitz homeomorphisms (Theorem 4, p. 52 of
+{cite}`SlamanSteel1988`). For $E_\infty$, Dougherty, Jackson, and Kechris refer to a paper of
+Kechris of 1991, which shows that the relation is not amenable, in the sense of universally
+measurable means (Definition 2.2, p. 185, and the second proof of Theorem 4.2, p. 191 of
+{cite}`Kechris1991`); a proof is in the survey of Jackson, Kechris, and Louveau (Corollary 1.8, p.
+12 of {cite}`JacksonKechrisLouveau2002`).
 
 For some years only two relations strictly between $E_0$ and $E_\infty$ and not bireducible with
 each other were known. They came from results of Adams in ergodic theory. Whether two countable
