@@ -740,43 +740,66 @@ is built from the multiset ordering.
 
 % history
 
-Well-foundedness was first studied for the membership relation between sets. The rank of a set
-appears in a paper of Mirimanoff on the antinomies of set theory from 1917
-{cite:p}`Mirimanoff1917`. The axiom of regularity, by which the membership relation is
-well-founded, was introduced by von Neumann in 1925 {cite:p}`vonNeumann1925`. Zermelo included
-it in the system of axioms of 1930 in order to exclude sets that begin an infinite descending
-sequence $m\ni m_1\ni m_2\ni\cdots$, and divided the universe of sets into layers numbered by
-ordinals {cite:p}`Zermelo1930`. The principles of induction and recursion for an arbitrary
-well-founded relation were formulated by Montague in 1955 (p. 71 of {cite}`Jech2003`). Proofs
-for relations on a proper class are in Theorems 6.10 and 6.11 of {cite}`Jech2003`. The principle
-of dependent choices, on which {prf:ref}`prop-accessible-points` depends, goes back to Bernays
+In 1917 Mirimanoff, in a paper on the antinomies of set theory, called a set ordinary if every
+descent from the set to one of its elements, from this to one of its own elements, and so on,
+is finite (p. 42 of {cite}`Mirimanoff1917`). He gave every ordinary set a rank, the least
+ordinal larger than the ranks of its elements (p. 51 of {cite}`Mirimanoff1917`). In 1925 von
+Neumann stated an axiom that excludes the infinite descending sequences of sets that are given
+within his system (Axiom VI.4, p. 239 of {cite}`vonNeumann1925`). The axiom of regularity, by
+which every nonempty class has a minimal element for the membership relation, is in his paper
+of 1929, where functions stand in the place of sets (Axiom VI.4, p. 231 of
+{cite}`vonNeumann1929Consistency`; p. 65 of {cite}`Kanamori2012`).
+Zermelo included it in the system of axioms of 1930 in order to exclude sets that begin an
+infinite descending sequence $m\ni m_1\ni m_2\ni\cdots$ (p. 31 of {cite}`Zermelo1930`), and
+divided the universe of sets into layers numbered by ordinals (p. 36 of {cite}`Zermelo1930`). For an arbitrary relation, the notion and
+the name are in a paper of Zermelo from 1935. It shows that a relation is well-founded if and only
+if there is no infinite descending sequence, and divides the set into layers (§1, pp. 136–138 of
+{cite}`Zermelo1935`). Mostowski, who refers to it, used the notion in 1949 (p. 146 of
+{cite}`Mostowski1949`). The principles of induction and
+recursion for an arbitrary well-founded relation were formulated by Montague in 1955
+{cite:p}`Montague1955`, according to p. 71 of {cite}`Jech2003`. Proofs for relations on a
+proper class are in Theorems 6.10 and 6.11 of {cite}`Jech2003`. The principle of dependent
+choices, on which {prf:ref}`prop-accessible-points` depends, goes back to Bernays
 {cite:p}`Bernays1942`.
 
+The transitive closure of a relation is in Frege's *Begriffsschrift* of 1879. There $y$ follows
+$x$ in a series if $y$ has every property that all points related to $x$ have and that passes
+from each point to the points related to it (pp. 60–62 of {cite}`Frege1879`). Frege proved that
+this relation is transitive (p. 71 of {cite}`Frege1879`) and, when every point is related to at
+most one point, a form of {prf:ref}`prop-relation-closures`(6) (pp. 86–87 of
+{cite}`Frege1879`). The chains of Dedekind, from 1888, are the corresponding notion for a map
+of a set into itself (nos. 37 and 44 of {cite}`Dedekind1888`).
+
 The study of confluence began in logic. In 1936 Church and Rosser proved, for the calculus of
-lambda conversion, that two expressions which can be converted into each other can be reduced to
-a common one {cite:p}`ChurchRosser1936`. In a paper of 1942 Newman treated theories in which
-equivalence is defined by combinatorial moves, without reference to a particular calculus
-{cite:p}`Newman1942`. It contains {prf:ref}`lem-newman-diamond` and the special case of
-{prf:ref}`thm-church-rosser` in which $b\to^{=}d$ and $c\to^{=}d$ (Theorem 5.8 and Lemma 5.13 of
-{cite}`DershowitzPlaisted2001`). Huet showed in 1980 that a slightly weaker hypothesis than that
-of the special case suffices, in a study of confluence for the rewriting of terms
-{cite:p}`Huet1980`.
+lambda conversion, that two expressions which can be converted into each other can be reduced
+to a common one (Theorem 1, p. 479 of {cite}`ChurchRosser1936`). In a paper of 1942 Newman
+treated theories in which equivalence is defined by combinatorial moves, without reference to a
+particular calculus {cite:p}`Newman1942`. It contains {prf:ref}`lem-newman-diamond` (Theorem 3,
+p. 226 of {cite}`Newman1942`) and the special case of {prf:ref}`thm-church-rosser` in which
+$b\to^{=}d$ and $c\to^{=}d$ (Theorem 1 and Corollary 1.1, p. 225 of {cite}`Newman1942`). Huet
+showed in 1980 that the slightly weaker hypothesis of {prf:ref}`thm-church-rosser` suffices, in
+a study of confluence for the rewriting of terms (Lemma 2.5, p. 801 of {cite}`Huet1980`). Huet
+remarks that this is also a consequence of a lemma on relations that commute, in a paper of Rosen
+from 1973 ({cite}`Rosen1973`; p. 802 of {cite}`Huet1980`).
 
 The multiset ordering was introduced by Dershowitz and Manna in 1979 as a means to prove that
 programs terminate. They showed that it is well-founded if and only if the given ordering is
-{cite:p}`DershowitzManna1979`. The game of Hercules and the Hydra is due to Kirby and Paris, who
-proved in 1982 that Hercules always wins and that this cannot be proved in Peano arithmetic
-{cite:p}`KirbyParis1982`.
+(pp. 467–468 of {cite}`DershowitzManna1979`). A proof by means of the well-founded part of the
+relation on multisets, as in {prf:ref}`thm-hydra`, is due to Buchholz, according to a note of
+Nipkow from 1998 {cite:p}`Nipkow1998`. The game of Hercules and the Hydra is due to Kirby and
+Paris, who proved in 1982 that every strategy of Hercules wins, and that this statement for the
+recursive strategies cannot be proved in Peano arithmetic (Theorem 2, p. 287 of
+{cite}`KirbyParis1982`).
 
 For well-founded relations and the rank the text follows Jech's book (p. 25, Lemma 2.4 and
 Theorem 2.27 of {cite}`Jech2003`); see also Appendix B, p. 352 of {cite}`Kechris1995` and Lemma
 2.1, p. 17 of {cite}`Wirth2004` for the transitive closure. The notions of
-{prf:ref}`def-confluent-relation` are those of Dershowitz and Plaisted (Definitions 5.2, 5.3, and
-5.12 of {cite}`DershowitzPlaisted2001`). Avigad calls confluence itself the Church–Rosser
+{prf:ref}`def-confluent-relation` are those of Dershowitz and Plaisted (Definitions 5.2, 5.3,
+and 5.12 of {cite}`DershowitzPlaisted2001`). Avigad calls confluence itself the Church–Rosser
 property (Section 13.2 of {cite}`Avigad2023`); for the uniqueness of normal forms compare
 Proposition 13.2.2 of {cite}`Avigad2023`. Dershowitz and Plaisted state {prf:ref}`thm-hydra`(2)
-for orderings (Theorem 4.10 of {cite}`DershowitzPlaisted2001`), and prove the termination of the
-game on trees with an ordering of terms (p. 555 of {cite}`DershowitzPlaisted2001`).
+for orderings (Theorem 4.10 of {cite}`DershowitzPlaisted2001`), and prove the termination of
+the game on trees with an ordering of terms (p. 555 of {cite}`DershowitzPlaisted2001`).
 
 % formalisation-note
 

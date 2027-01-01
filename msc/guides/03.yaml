@@ -248,6 +248,9 @@
         - entry: 03-mathematical-logic/13-countable-borel
           text: Countable Borel equivalence relations
           about: Orbit equivalence relations of countable groups, hyperfinite and universal.
+        - entry: 03-mathematical-logic/92-unions-of-hypersmooth-relations
+          text: Increasing unions of hypersmooth relations
+          about: Hypersmooth relations whose increasing union is not hypersmooth.
         - entry: 03-mathematical-logic/19-countable-structures
           text: Classification by countable structures
           about: Isomorphism of countable structures as an orbit equivalence relation.

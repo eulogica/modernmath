@@ -84,7 +84,7 @@ within a sub-area, put the page after the pages it relies on. If its sub-area
 has no strand yet, add one, in order. If its area has no folder yet, add the area:
 its folders, `part.tex`, an introduction in both versions (in the form that all
 introductions have: "The pages of areas, sub-areas and subjects"), a line in
-`layout.PARTS` with the first free tag block (the first of `ZL`-`ZZ` that `PARTS`
+`layout.PARTS` with the first free tag block (the first of `ZM`-`ZZ` that `PARTS`
 does not give yet; the areas 00, 01 and 97 get none: see "Permanent tags"), and
 its `\input` line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`,
 both in the order of MSC2020. Add the page's line to `msc/entries.tsv`: from it the build
@@ -204,8 +204,10 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
      record. Keep links that pass through the university's proxy out of the repository.
 
    A work counts as **readable** if its full text can be read in one of these places;
-   the page cites the exact place in the version that was read. Unauthorised copies,
-   previews, and works that can only be borrowed do not count.
+   the page cites the exact place in the version that was read. A complete file in
+   Zotero counts wherever it came from, and its source need not be checked. Online,
+   unauthorised copies do not count: do not search for them, download them, or link to
+   them. Previews, and works that can only be borrowed, do not count either.
    A work a page needs but whose full text is not readable (no such copy online or
    through the university, and in Zotero no file, or only a DjVu file, a PDF that Zotero
    has not indexed, or an incomplete scan) goes in `ledger/modernmath.bib`, the single
@@ -264,8 +266,9 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
 
 ## People, works and links
 
-The text of a page is mathematics. People, credits and the literature have a place of
-their own, the page's **History**. `python3 latex/tools/house_style.py [ENTRY ...]` checks
+The text of a page is mathematics. People, credits and the literature have places of
+their own: the page's **History**, and the **sources** in the box under each statement ("Sources
+of the statements", below). `python3 latex/tools/house_style.py [ENTRY ...]` checks
 these rules in both versions, and the build fails when a page breaks one.
 
 1. **People are named only in the names of mathematical objects.** The text (the opening,
@@ -282,21 +285,25 @@ these rules in both versions, and the build fails when a page breaks one.
    `\source` line gives the place. A proof that is left out is said to be left out ("The
    remaining equivalences are given here without proof"), and its `\source` line says where it
    is. Where authors use a word in different ways, the text says
-   which meaning it takes and what the others are, without saying whose they are.
+   which meaning it takes and what the others are, without saying whose they are: the sources of
+   the definition say that.
 3. **The title of a statement says what the statement is about**: its established name
    ("Hopkins–Levitzki theorem") or a short description ("Closed subgroups of Polish groups"),
    never only the name of its authors ("Kechris") or a place in a work ("Theorem 2.1"). A
    statement with neither has no title.
 4. **The literature of a statement or a proof is given in the LaTeX version, in lines that
-   print nothing**, after `\label` and `\uses`:
+   print nothing where they stand**, after `\label` and `\uses`:
    * `\origin{\cite[Theorem~2.1]{Key}; ...}`, in a statement: where the statement itself is
      from;
    * `\source{\cite[Lemma~3.2]{Key}; ...}`, in a statement or a proof: the results of other
-     works that it relies on, or, for a statement given here without proof, where its proof is.
+     works that it relies on, or, for a statement given here without proof, where its proof is;
+   * `\earliest`, `\othername`, `\othermeaning`, `\otherhypotheses`, and `\flawed`, in a
+     statement: see "Sources of the statements".
 
-   They hold only citations, each with its locator, separated by "; " (and "see also" before a
-   mere pointer). The flags of the results, the proof trees, the data of the statements and the
-   roadmaps read them, so give them for every result, exactly.
+   They hold citations, each with its locator, separated by "; " (and "see also" before a
+   mere pointer), and a few words where they are needed. The flags of the results, the proof
+   trees, the data of the statements and the roadmaps read them, so give them for every result,
+   exactly.
 5. **The History** ends the page: in the LaTeX version after a line `\history`, in the MyST
    version after a line `% history`, just before the note on the formalisation if there is one.
    The build shows it, folded, in a dropdown "History" at the foot of the page, right before
@@ -308,10 +315,11 @@ these rules in both versions, and the build fails when a page breaks one.
      result, when, and in what generality; the steps that led to the form given here;
    * credits the original authors, and not only the textbook or the survey that the text
      follows, and names the main contributors to the topic;
-   * cites the works, with locators where they help the reader: every work of an `\origin` or
-     `\source` line of the page is cited in it, so that the reader finds it in the
-     Bibliography of the page, and an original work that is not yet in `references/*.bib` is
-     added (rule 2 of "Rules for content");
+   * cites the works that its story needs, with locators where they help the reader. The works
+     that the sources of a statement name are in the Bibliography of the page without it; a work
+     of a `\source` line that they do not name is cited in the History, so that the reader finds
+     it there. An original work that is not yet in `references/*.bib` is added (rule 2 of "Rules
+     for content");
    * says what the page follows, where the definitions or the terminology of the literature
      differ, and which results come from preprints that have not been refereed;
    * points to statements of ModernMath by their references, as the text does.
@@ -321,8 +329,8 @@ these rules in both versions, and the build fails when a page breaks one.
    "folklore" or "well known" for want of a source.
 6. **Every link of a page goes to another page of modernmath.com**, but for two kinds:
    * links to the literature stand in the list "Bibliography", in the dropdown "References" at
-     the foot of the page. A citation, in the History or in the note on the formalisation,
-     leads to that list: never write the address of a paper on a page;
+     the foot of the page. A citation, in the History, in the note on the formalisation or in the
+     sources of a statement, leads to that list: never write the address of a paper on a page;
    * links to formalisations (Mathlib and other libraries) stand in the dropdown "Dependencies
      and links" of a statement, from `formal/links/`, and in the dropdown "References" at the
      foot of the page, from the note on the formalisation. The list "Mathlib in this area" of the
@@ -337,6 +345,74 @@ these rules in both versions, and the build fails when a page breaks one.
    at its end, is called "Bibliography". The build writes both names: never write either
    heading in the source of a page, and use the two words in this sense when you write about a
    page.
+
+## Sources of the statements
+
+The box under each statement, on both sites, says where the literature has it. Its title names
+what it holds: "Dependencies and links", with "Lean" and "sources" where there are any, as in
+"Dependencies, links, Lean, and sources". The build writes the sources, there and on the tag page
+of the statement (`latex/tools/statement_sources.py`), from lines of the LaTeX version. Never
+write them in the text of a page; the MyST file has no counterpart of these lines.
+
+| Line of the statement | Row of the box | What it gives |
+|---|---|---|
+| `\earliest{...}` | Sources, "earliest source found" | the earliest place found where the definition appears or the result is proved |
+| `\origin{...}` | Sources | the other main places where it does |
+| `\othername{...}` | Other names | where the same notion or result has another name, and which |
+| `\othermeaning{...}` | Other meanings of the name | where the same name means something else, and what |
+| `\otherhypotheses{...}` | Other hypotheses | where the result is proved under other hypotheses or only in a special case, and which |
+| `\flawed{...}` | Flawed or incomplete proofs | where its proof has a gap or a mistake, and which |
+
+```latex
+\begin{theorem}[Title]\label{thm:slug}
+\uses{def:notion}
+\earliest{\cite[Satz~3, p.~88]{Author1921}}
+\origin{\cite[Theorem~2.1]{Book1995}; \cite[Section~4]{Author1970} for item (2)}
+\otherhypotheses{\cite[Theorem~5]{Author1935} for compact spaces only}
+\flawed{\cite[Theorem~1]{Author1919}: the case $x=0$ is not treated (reported in
+  \cite[p.~90]{Author1921}; the result is true)}
+The statement.
+\end{theorem}
+```
+
+1. **Few works, and the right ones.** The earliest source, the work that the page follows, and the
+   standard references: about five in `\earliest` and `\origin` together. The History tells the
+   story; the sources only say where. A work stands in one of the two lines, not in both.
+2. **`\origin` is for the same statement.** An equivalent definition is the same, and the line says
+   in a few words how it is put. A work that has only a part of the statement says which part:
+   "for item (2)". A result under other hypotheses, stronger, weaker, or merely different, goes into
+   `\otherhypotheses`, with what differs. So does a work that has the result only in a special case,
+   for fewer objects than here, such as the base $\omega$ or the countable ordinals, even if it is the
+   earliest. A work that leaves out only a case that is immediate, such as the finite one, stays in
+   `\earliest` or `\origin`, and the line says which case it treats.
+3. **"Earliest source found" is what the search has found, not a claim of priority**: never write
+   "first" for it. Give the place. The work has been read, or a work that has been read reports it
+   and stands beside it: `\earliest{\cite{Old1890}, according to \cite[p.~12]{Survey1980}}`. Look for it
+   for the main definitions and for the theorems that have a name or that the page is about; elsewhere
+   give it where it is known. If it could not be established, leave the line out.
+4. **A flawed proof is a claim about somebody's work.** Say exactly what is missing or wrong, so
+   that the reader can check it, and whether the result is true all the same, and cite the work that
+   reports the fault: a corrigendum, a review, a later paper. A fault that no work reports is
+   recorded only when the editor has approved it in the pull request, and the line then says "noted by
+   ModernMath". Judge the proof, not the author.
+5. **All definitions, theorems, propositions, lemmas, and corollaries** have sources where the
+   literature has them. An example or a remark shows those it gives. A statement without any
+   has no such row and needs no excuse: `python3 latex/tools/statement_sources.py ENTRY` lists the
+   statements of a page or of an area that have none, and those without an earliest source.
+6. **The words of a line are plain**: letters, formulas between dollar signs, `\S`, and `\emph`, but no
+   `\ref`, since three programs write them, each in its own way.
+7. **Nothing rests on the works of the last four lines.** They do not state the result as it stands
+   here, or do not prove it, so the flags, the proof trees, and the roadmaps pass over them. If a work
+   moves there from `\origin` and the result loses its flag, look for a work that proves it.
+8. **The older pages catch up when they are revised.** On many of them the `\source` line of a
+   statement says where the statement is from. The box does not show
+   it, since the line means something else. When you revise such a page, read each of these
+   statements with its proof: the places that the statement is from go into `\origin`, and
+   what it relies on stays. Do not replace one command by the other without reading. New pages follow these rules from
+   the start.
+
+`house_style.py` checks that the works are in the bibliography, that each line has the words it
+needs, and that a flawed proof comes with the work that reports the fault.
 
 ## Pages that readers find
 
@@ -576,7 +652,9 @@ by `latex/tools/status.py`; keep them true by keeping the sources exact:
    published works, since part of it then rests on the preprint. The Stacks Project is
    the exception: it is `@misc`, but the flag passes over it where a published work is
    cited beside it. So cite a published work beside it only if that work states the result.
-   A result that cites the Stacks Project alone is orange.
+   A result that cites the Stacks Project alone is orange. The works of `\othername`,
+   `\othermeaning`, `\otherhypotheses`, and `\flawed` do not count, and those of `\earliest` do
+   ("Sources of the statements").
 2. Enter a preprint or a manuscript (arXiv, Zenodo, a manuscript sent by its
    author) as `@misc` or `@unpublished`, and a published work by its type
    (`@article`, `@book`, `@incollection`, `@inproceedings`). When a preprint is
@@ -601,7 +679,9 @@ belong to the area of their statement's page. Run `python3 formal/tools/check.py
 changing them. Link to Mathlib when it formalises the statement, and otherwise to
 Tau Ceti (`source: tauceti`), a library downstream of Mathlib written by AI
 contributors under human-directed roadmaps; ModernMath's Lean code imports in the
-same order (formal/README.md, "Mathlib first, then Tau Ceti"). The sites do not
+same order (formal/README.md, "Mathlib first, then Tau Ceti"). When neither has it, link to
+PaperFormalizerToolkit (`source: paperformalizer`) if it does; such a link is shown and
+certifies nothing (formal/README.md, "Other libraries"). The sites do not
 reproduce the code of Mathlib, Tau Ceti or any other library: they link to it, at the
 pinned commit, from the locations that `formal/tools/locate.py` reads from a checkout of
 the library; run it again after changing links. The repository keeps no copy of that code
@@ -651,7 +731,8 @@ way upstream").
   proof tree.
 * The works that a statement or a proof comes from follow, in `\origin{...}` (where the
   statement is from) and `\source{...}` (what it relies on), which print nothing ("People,
-  works and links"); no other `\cite` stands before the History. The proof tree shows the
+  works and links"), and in the other lines of "Sources of the statements"; no other `\cite`
+  stands before the History. The proof tree shows the
   results of other works of the `\source` lines with a locator, as in `\cite[Theorem~2.1]{Key}`;
   a citation after "see also" or "compare" counts as a pointer and is left
   out, and so is `\origin`. The same data build the interactive proof tree of the whole
@@ -674,15 +755,15 @@ way upstream").
   second one there. A block, once given, is never given to another area, and the
   blocks `0`-`8` to none: `tags.py check` fails on an area registered twice, on a
   block that is malformed, reserved or given to two areas, and on tags in a block
-  that no area owns (as when an area is given a new block). Only the 15 blocks
-  `ZL`-`ZZ` are free, for the 16 areas of MSC2020 that have none, so they are given
+  that no area owns (as when an area is given a new block). Only the 14 blocks
+  `ZM`-`ZZ` are free, for the 15 areas of MSC2020 that have none, so they are given
   by this rule. The areas 00 (General and overarching topics), 01 (History and
   biography) and 97 (Mathematics education) get no block and no folder: a page is
   placed by its mathematics, so its primary code is never in these three areas,
   though one of their codes can be a secondary code, and what concerns ModernMath as
-  a whole belongs in the front matter. Each of the other 13 (45, 70, 74, 76,
-  78, 80, 81, 82, 83, 85, 86, 92 and 93) gets the first free block, in the order
-  `ZL`, `ZM`, ..., when the area is added with its first page or its introduction,
+  a whole belongs in the front matter. Each of the other 12 (45, 70, 74, 76,
+  78, 80, 82, 83, 85, 86, 92 and 93) gets the first free block, in the order
+  `ZM`, `ZN`, ..., when the area is added with its first page or its introduction,
   and not before. The last two blocks are then left for areas whose block fills
   up. Tags assigned before
   2 December 2026 begin with
@@ -701,10 +782,44 @@ way upstream").
   begins with the lines of the base, unchanged and in order, and each tag added
   since lies in the block of its label's area. To resolve a conflict in
   `latex/tags`, take the base's file (`git checkout origin/main -- latex/tags`) and
-  run `tags.py assign`; run `tags.py check --base origin/main` before pushing.
+  run `tags.py assign`; run `tags.py check --base origin/main` before pushing. To
+  change no more of the branch's tags than must change, see "Several open branches" below.
   `tags.py check` also fails unless each area of `layout.PARTS` has its `\input`
   line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, once each
   and in the same order.
+* **Several open branches: tags and labels.** `tags.py check` sees one branch and its base, so
+  two open branches can each pass and still collide. In two ways: they give *one tag to two
+  labels*, or *one label to two items*, perhaps under tags that are all different.
+  `latex/tools/tag_preflight.py` compares them before one is merged. It reads commits only:
+
+  ```sh
+  git fetch origin main formal-data pull/12/head:refs/pr/12 pull/15/head:refs/pr/15
+  python3 latex/tools/tag_preflight.py --base origin/main --certificates origin/formal-data \
+      --sibling '#12' refs/pr/12 --candidate refs/pr/15 --name '#15'
+  ```
+
+  Give the branches in the order in which they are to be merged, and for a branch made from
+  another its parent, as `--candidate-base` or the third word of `--sibling`.
+  - *Who gives tags.* Tags on a branch are **provisional** until it is merged, and so are those
+    that the program forecasts. Merge one branch at a time, and let whoever merges give the tags,
+    on the latest `main`. Never pick a tag by hand, fill a gap in a block or reserve tags in
+    another file: `latex/tags` is the only register.
+  - *A tag that is taken* (`tag-collision`). The branch merged first keeps it. In the merge of
+    the other, `--base origin/main --candidate REF --certificates origin/formal-data
+    --write-ledger latex/tags` writes the lines of `main`, byte for byte, and after them those
+    of the branch that do not collide. Then run `tags.py assign` and
+    `tags.py check --base origin/main`.
+  - *A label that is taken* (`label-conflict`, `independent-definitions`). No new tag mends it:
+    decide first whether the two are one item. If they are, keep one and cite it. If not, rename
+    the label that no published page has, in both versions, in every `\uses` and `\ref`, in
+    `formal/links/` and on its line of `latex/tags`, which keeps its tag; then run
+    `formal/tools/ledger.py`. A published label is never renamed for this.
+  - *A tag in use* (`binding-in-use`). A certificate, or a file of the branch, already names
+    it. Stop, and look at each use. A signed certificate is never edited.
+  - *When the answer expires.* The line `state` is a digest of the base, the branches, their
+    order and the certificates. Just before the merge, fetch and run the program again with
+    `--expect STATE`: it fails if any of them has changed, and then the tags are given anew.
+  - Conflicts in `formal/links/` need the same care: formal/README.md, "Merging the links".
 * **One `\label` per item.** plasTeX keeps only the last label of an item, so a
   `\uses` of another one is lost and the dependency drops out of the proof
   trees. `tags.py check` fails on an item with two labels.
@@ -741,8 +856,9 @@ way upstream").
 * Cross-references: ``{prf:ref}`thm-ellis` `` for statements, `[](#sec-umf)`
   for sections. Citations stand only in the History and in the note on the formalisation:
   ``{cite:p}`Ellis1960` `` after what the work is cited for, ``(Theorem 2.1 of
-  {cite}`Ellis1960`)`` with a locator. The `\origin` and `\source` lines of the LaTeX version
-  have no counterpart here.
+  {cite}`Ellis1960`)`` with a locator. The `\origin` and `\source` lines of the LaTeX version, and
+  the lines like them, have no counterpart here: the build writes the sources into the box under
+  the statement.
 * Math between `$...$` or `$$...$$`, standard LaTeX only. No LaTeX outside formulas: write
   the letters themselves (Čech and Frédéric, not `\v{C}ech` and `Fr\'ed\'eric`) and the
   references of MyST. Leave a blank line before a display (`$$`) if it has a label, or if one
@@ -770,9 +886,10 @@ way upstream").
   same step labels every proof `proof-<label>` (from its LaTeX twin: the proofs
   of a page come in the same order in both versions) and adds after every
   statement a short block, from the `\uses` lists: the flag of the result, and
-  folded under it (a dropdown titled "Dependencies and links", or "Dependencies, links
-  and Lean"), what the statement and its proof use, what uses it, its formalisations
-  and ModernMath's own Lean code, its certificate, and the links to its tag, proof tree,
+  folded under it (a dropdown titled "Dependencies and links", with "Lean" and "sources" where
+  there are any: `links_summary` in `latex/tools/site_map.py`), what the statement and its proof
+  use, what uses it, its formalisations and ModernMath's own Lean code, its certificate, its
+  sources ("Sources of the statements"), and the links to its tag, proof tree,
   dependency graph and atlas. The folded part stays in the HTML, so that programs read
   it, but readers see it only when they open it. On the LaTeX site `postprocess.py`
   adds the same block, with the same flag above the fold. Its style is in

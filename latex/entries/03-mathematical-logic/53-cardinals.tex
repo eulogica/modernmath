@@ -39,7 +39,15 @@ is $\sup A=\bigcup A$, so $\sup\emptyset=0$.
 \subsection{Comparison of cardinalities}\label{sec:cardinality-comparison}
 
 \begin{theorem}[Schröder--Bernstein theorem]\label{thm:schroeder-bernstein}
-\source{\cite[Theorem~3.2]{Jech2003}}
+\earliest{\cite[pp.~104--106]{Borel1898}, with the proof of Bernstein}
+\origin{\cite[no.~27, p.~272]{Zermelo1908}; \cite[pp.~48--50]{Hausdorff1914};
+  \cite[Theorem~3.2]{Jech2003}}
+\othername{\cite[Theorem~3.2]{Jech2003}: \emph{Cantor--Bernstein theorem};
+  \cite[p.~48]{Hausdorff1914}: \emph{Äquivalenzsatz}}
+\flawed{\cite[pp.~337--341]{Schroeder1898}: two decreasing sequences of sets are formed,
+  and it is assumed without proof that their intersections are equinumerous with the terms
+  of the sequences, which can fail (reported in \cite[pp.~294--295]{Korselt1911}; the
+  theorem is true)}
 Let $X$ and $Y$ be sets and let $f\colon X\to Y$ and $g\colon Y\to X$ be injective
 functions. There is a bijection $h\colon X\to Y$ such that, for every $x\in X$,
 $h(x)=f(x)$ or $x=g(h(x))$. In particular, if $R\subseteq X\times Y$ contains
@@ -69,7 +77,11 @@ second $(x,h(x))=(g(h(x)),h(x))\in R$.
 
 \begin{definition}[Cardinality, cardinal]\label{def:cardinality}
 \uses{def:ordinal, thm:well-ordering, thm:order-type}
-\source{see also \cite[Chapter~3]{Jech2003}}
+\earliest{\cite[p.~242]{Cantor1878} for equinumerous sets;
+  \cite[pp.~385--386]{vonNeumann1928Induktion} for the cardinals as ordinals}
+\origin{\cite[Chapter~3, pp.~27 and~29]{Jech2003}}
+\othermeaning{\cite[\S1, p.~481]{Cantor1895}: a cardinal number is what is left of a set
+  by abstraction from the nature and the order of its elements, and not an ordinal}
 Two sets are \emph{equinumerous} if there is a bijection between them. Every set can
 be well-ordered (Theorem~\ref{thm:well-ordering}) and every well-ordered set is
 isomorphic to an ordinal (Theorem~\ref{thm:order-type}), so every set is
@@ -87,6 +99,7 @@ $\aleph_0$.
 
 \begin{proposition}\label{prop:cardinality-basic}
 \uses{def:cardinality}
+\origin{\cite[pp.~27--29, and p.~48]{Jech2003} for items (1) and (2)}
 Let $X$ and $Y$ be sets.
 \begin{enumerate}
 \item The set $X$ is equinumerous with $|X|$, and $|X|$ is a cardinal. The sets $X$
@@ -148,7 +161,11 @@ linearly ordered.
 
 \begin{theorem}[Comparability of cardinals]\label{thm:cardinal-comparability}
 \uses{def:cardinality, def:supremum-ordinals}
-\source{\cite[Lemma~3.4(ii)]{Jech2003}}
+\earliest{\cite[p.~516]{Zermelo1904} for item (1); \cite[\S42, Theorems~XXXVI and~XXXVIII,
+  pp.~67--68]{Hessenberg1906} for items (2) and (3), for the cardinalities of well-ordered
+  sets}
+\origin{\cite[pp.~122--124 and~138]{Hausdorff1914} for items (1) and (2);
+  \cite[Lemma~3.4(ii)]{Jech2003} for item (3)}
 \begin{enumerate}
 \item For any two sets $X$ and $Y$ there is an injective function $X\to Y$ or an
   injective function $Y\to X$, and exactly one of the relations $|X|<|Y|$,
@@ -183,7 +200,8 @@ least cardinal, that bounds $A$.
 
 \begin{definition}[Sums, products, and powers of cardinals]\label{def:cardinal-operations}
 \uses{def:cardinality}
-\source{\cite[(3.3), p.~28, and pp.~52--53]{Jech2003}}
+\earliest{\cite[\S\S3 and~4, pp.~485--487]{Cantor1895} for two cardinals}
+\origin{\cite[pp.~52--53]{Hausdorff1914}; \cite[(3.3), p.~28, and pp.~52--53]{Jech2003}}
 Let $\kappa$ and $\lambda$ be cardinals and $(\kappa_i)_{i\in I}$ a family of
 cardinals. The \emph{sum}, the \emph{product}, and the \emph{power} of $\kappa$ and
 $\lambda$ are
@@ -205,7 +223,9 @@ ordinals $0$, $1$, and $2$ are cardinals, since no two of them are equinumerous.
 
 \begin{proposition}\label{prop:cardinality-set-operations}
 \uses{def:cardinal-operations}
-\source{\cite[Lemma~5.2]{Jech2003}}
+\origin{\cite[pp.~52--54]{Hausdorff1914} for disjoint unions, products, and powers;
+  \cite[Lemma~3.3, p.~28, and Lemma~5.2]{Jech2003} for $|\mathcal{P}(X)|=2^{|X|}$ and for
+  unions}
 Let $X$ and $Y$ be sets and $(X_i)_{i\in I}$ a family of sets.
 \begin{enumerate}
 \item $|X\cup Y|+|X\cap Y|=|X|+|Y|$. In particular
@@ -263,7 +283,10 @@ $|X|\leq|Y|\cdot\sigma=|Y\times\sigma|\leq|Y\times\kappa|=|Y|\cdot\kappa$.
 
 \begin{proposition}\label{prop:cardinal-operations-laws}
 \uses{def:cardinal-operations}
-\source{\cite[(3.4) to (3.10)]{Jech2003}}
+\earliest{\cite[\S\S3 and~4, pp.~485--487]{Cantor1895} for the laws of two and three
+  cardinals in items (1) and (2)}
+\origin{\cite[pp.~52--55]{Hausdorff1914}; \cite[(3.4) to (3.10)]{Jech2003} for items (1)
+  to (3)}
 Let $\kappa,\lambda,\mu,\kappa',\lambda'$ be cardinals and $(\kappa_i)_{i\in I}$,
 $(\lambda_i)_{i\in I}$ families of cardinals.
 \begin{enumerate}
@@ -354,7 +377,10 @@ Proposition~\ref{prop:cardinality-set-operations}(4) with $X_i=\kappa_i$.
 
 \begin{theorem}[Cantor's theorem]\label{thm:cantor-cardinality}
 \uses{def:cardinal-operations}
-\source{\cite[Theorem~3.1]{Jech2003}}
+\earliest{\cite[p.~77]{Cantor1892}, with functions with two values in the place of the
+  subsets; stated for every set and proved for the interval $[0,1]$}
+\origin{\cite[pp.~107--108]{Borel1898}; \cite[no.~32, p.~276]{Zermelo1908};
+  \cite[Theorem~II, p.~56]{Hausdorff1914}; \cite[Theorem~3.1]{Jech2003}}
 \begin{enumerate}
 \item For every set $X$ there is no surjective function $X\to\mathcal{P}(X)$ and no
   injective function $\mathcal{P}(X)\to X$.
@@ -383,6 +409,7 @@ Proposition~\ref{prop:cardinal-operations-laws}(3).
 
 \begin{corollary}\label{cor:cardinals-unbounded}
 \uses{def:cardinality}
+\origin{\cite[Theorem~III, p.~57]{Hausdorff1914}; \cite[Lemma~3.4]{Jech2003}}
 For every set $A$ of cardinals there is a cardinal $\kappa$ with $\lambda<\kappa$ for
 every $\lambda\in A$. In particular the cardinals do not form a set, and a class of
 cardinals is a set if and only if some cardinal is an upper bound of it.
@@ -401,7 +428,10 @@ bound by the first assertion.
 
 \begin{theorem}[König's theorem]\label{thm:koenig-sum-product}
 \uses{def:cardinal-operations}
-\source{\cite[Theorem~5.10]{Jech2003}}
+\earliest{\cite[no.~33, p.~277]{Zermelo1908}}
+\origin{\cite[Theorem~IV, pp.~57--58]{Hausdorff1914}; \cite[Theorem~5.10]{Jech2003}}
+\otherhypotheses{\cite[pp.~178--179]{Konig1905} for a strictly increasing sequence of
+  infinite cardinals: its sum is smaller than its product}
 Let $(\kappa_i)_{i\in I}$ and $(\lambda_i)_{i\in I}$ be families of cardinals with
 $\kappa_i<\lambda_i$ for every $i\in I$. Then
 \[
@@ -435,7 +465,8 @@ $0<1$.
 
 \begin{definition}[Successor cardinal, limit cardinal]\label{def:successor-cardinal}
 \uses{def:cardinality, thm:cantor-cardinality, thm:cardinal-comparability}
-\source{\cite[p.~30]{Jech2003}}
+\earliest{\cite[\S42, p.~68]{Hessenberg1906} for the cardinalities of well-ordered sets}
+\origin{\cite[pp.~29--30]{Jech2003} for infinite cardinals}
 Let $\kappa$ be a cardinal. By Theorem~\ref{thm:cantor-cardinality} there are
 cardinals greater than $\kappa$; the least of them is the \emph{successor}
 $\kappa^{+}$ of $\kappa$. A cardinal is a \emph{successor cardinal} if it is
@@ -447,13 +478,16 @@ $\kappa<\lambda$ implies $\kappa^{+}\leq\lambda$.
 
 \begin{definition}[Strong limit cardinal]\label{def:strong-limit-cardinal}
 \uses{def:cardinal-operations}
-\source{\cite[p.~58]{Jech2003}}
+\origin{\cite[p.~58]{Jech2003}}
 A cardinal $\lambda$ is a \emph{strong limit cardinal} if $\lambda\neq0$ and
 $2^{\kappa}<\lambda$ for every cardinal $\kappa<\lambda$.
 \end{definition}
 
 \begin{proposition}\label{prop:finite-cardinals}
 \uses{def:cardinality, def:cardinal-operations, def:successor-cardinal}
+\earliest{\cite[nos.~64, 159, and~160]{Dedekind1888} for the second condition in item (2)}
+\origin{\cite[pp.~55--56]{Hausdorff1914} for item (2); \cite[p.~29]{Jech2003} for items
+  (1) and (6)}
 Let $X$ and $Y$ be sets, $n\in\mathbb{N}$, and $\kappa,\lambda$ cardinals.
 \begin{enumerate}
 \item The natural numbers and $\omega$ are cardinals, so $\aleph_0=\omega$. The
@@ -565,7 +599,8 @@ if $\lambda\leq2^{\kappa}$.
 
 \begin{definition}[Weak power]\label{def:weak-cardinal-power}
 \uses{def:cardinal-operations, thm:cardinal-comparability}
-\source{\cite[(5.10), p.~52]{Jech2003}}
+\origin{\cite[(5.10), p.~52]{Jech2003} for limit cardinals $\lambda$, and for successor
+  cardinals by the formula $\kappa^{<\lambda^+}=\kappa^\lambda$}
 For cardinals $\kappa$ and $\lambda$, the \emph{weak power} of $\kappa$ and $\lambda$
 is the cardinal
 \[
@@ -672,7 +707,10 @@ $n\setminus m$ is injective and extends $f$.
 
 \begin{proposition}\label{prop:countable-sets}
 \uses{def:cardinality, def:cardinal-operations}
-\source{\cite[(5.3), p.~48]{Jech2003}}
+\earliest{\cite[p.~243]{Cantor1878} for subsets and unions, without the proof; \cite[\S6,
+  pp.~493--495]{Cantor1895} for the subsets and for item (3)}
+\origin{\cite[pp.~52--55 and~59--61]{Hausdorff1914}; \cite[(5.3), p.~48]{Jech2003} for
+  item (4)}
 Let $X$ be a set.
 \begin{enumerate}
 \item $X$ is countable if and only if $|X|\leq\aleph_0$, if and only if there is an
@@ -720,7 +758,7 @@ onto $\mathbb{Q}$.
 \uses{thm:schroeder-bernstein, def:cardinality, thm:cardinal-comparability,
   prop:cardinality-basic, prop:cardinality-set-operations, prop:finite-cardinals,
   prop:countable-sets, thm:cantor-cardinality}
-\source{\cite[p.~35]{Jech2003}; see also \cite[pp.~47--48]{Jech2003}; \cite[p.~48]{Jech2003}}
+\origin{\cite[p.~35 and pp.~47--48]{Jech2003}}
 The proofs of Theorem~\ref{thm:schroeder-bernstein} and of
 Theorem~\ref{thm:cantor-cardinality}(1) make no use of the axiom of choice.
 
@@ -752,20 +790,25 @@ their sums, products, and powers, and the notation $\aleph_0$ \cite{Cantor1895}.
 Cantor stated there, without a direct proof, that two sets are equinumerous if each of them is
 equinumerous with a subset of the other. Dedekind had found a proof in 1887 and did not publish it.
 The first correct proof in print is that of Bernstein, in Borel's book of 1898
-\cite[p.~103]{Borel1898}. Schröder published a proof in the same year, which turned out to have a
-gap; the theorem is named after Cantor and Bernstein or after Schröder and Bernstein. Banach gave a
-more general form of it in 1924 \cite{Banach1924}, and Knaster showed in 1928 how to obtain such
-results from theorems on monotone functions of sets \cite{Knaster1928}. The proof of
-Theorem~\ref{thm:schroeder-bernstein} in the text is of this last kind.
+\cite[pp.~103--106]{Borel1898}. Schröder published a proof in the same year \cite{Schroeder1898}.
+Korselt found a gap in it: the proof forms two decreasing sequences of sets and takes for granted
+that their intersections are equinumerous with the terms of the sequences, which can fail. Schröder
+agreed in a letter of 1902, and Korselt's note, with another proof, appeared in 1911
+\cite[pp.~294--296]{Korselt1911}. The theorem is named after Cantor and Bernstein or after Schröder
+and Bernstein. Banach gave a more general form of it in 1924 \cite{Banach1924}, and Knaster showed
+in 1928 how to obtain such results from theorems on monotone functions of sets \cite{Knaster1928}.
+The proof of Theorem~\ref{thm:schroeder-bernstein} in the text is of this last kind.
 
 König's theorem comes from an attempt on the continuum problem. In a lecture to the congress in
 Heidelberg in 1904 König proved that the sum of a strictly increasing sequence of cardinals is
 smaller than its product \cite{Konig1905}; Theorem~\ref{thm:koenig-sum-product} is the form for
-arbitrary families. That any two sets are comparable was asserted by Cantor and follows from the
-well-ordering theorem, which Zermelo proved in 1904 \cite{Zermelo1904}. Hartogs showed in 1915 that
-conversely the comparability of all sets implies that every set can be well-ordered
-\cite{Hartogs1915}. The definition of a cardinal as an ordinal rests on that of the ordinals by von
-Neumann \cite{vonNeumann1923}.
+arbitrary families, which Zermelo proved in 1908 \cite[no.~33, p.~277]{Zermelo1908}. That any two
+sets are comparable was asserted by Cantor and follows from the well-ordering theorem, which Zermelo
+proved in 1904 \cite{Zermelo1904}. Hartogs showed in 1915 that conversely the comparability of all
+sets implies that every set can be well-ordered \cite{Hartogs1915}. The definition of a cardinal as
+an ordinal rests on that of the ordinals by von Neumann \cite{vonNeumann1923}, who gave it in 1928,
+with the proof that every set is equinumerous with exactly one cardinal
+\cite[pp.~385--386]{vonNeumann1928Induktion}.
 
 The definitions and most of the results follow Chapters~3 and~5 of Jech's book \cite{Jech2003},
 where Theorem~\ref{thm:schroeder-bernstein} is called the Cantor--Bernstein theorem; the inequality

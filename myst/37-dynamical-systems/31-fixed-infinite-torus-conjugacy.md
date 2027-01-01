@@ -710,7 +710,7 @@ The Banach space $c_0$ of real null sequences, with the supremum norm, is an abe
 % history
 
 Rotations of the circle, and the homeomorphisms of the circle with a dense orbit, were
-classified by Poincaré by means of the rotation number, as Vejnar and Peng recall
+classified by Poincaré by means of the rotation number ({prf:ref}`thm-poincare-classification`), as Vejnar and Peng recall
 {cite:p}`vejnarClassificationComplexityChaotic2026, pengAnticlassificationTheoremMinimal2025`.
 For minimal homeomorphisms of other compact spaces no comparable classification is to be
 expected. Li and Peng proved that conjugacy of all minimal systems on compact metric spaces

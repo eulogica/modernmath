@@ -44,7 +44,9 @@ an injective function $X\to Y$ or a surjective function $Y\to X$
 \begin{definition}[Aleph numbers]\label{def:aleph-numbers}
 \uses{def:cardinality, def:successor-cardinal, thm:cardinal-comparability,
   thm:transfinite-induction}
-\source{\cite[p.~30]{Jech2003}}
+\earliest{\cite[\S6, p.~495]{Cantor1895}, where the sequence of the alephs is announced;
+  \cite[p.~124]{Hausdorff1914} for the definition by recursion}
+\origin{\cite[p.~30]{Jech2003}}
 For every ordinal $\alpha$ the infinite cardinal $\aleph_\alpha$ is defined by
 recursion:
 \[
@@ -59,6 +61,8 @@ ordinal.
 
 \begin{proposition}\label{prop:aleph-numbers}
 \uses{def:aleph-numbers, def:normal-function}
+\earliest{\cite[\S16, pp.~227--229]{Cantor1897} for item (5)}
+\origin{\cite[pp.~124--125]{Hausdorff1914} for items (1), (2), and (4)}
 Let $\alpha$ and $\beta$ be ordinals.
 \begin{enumerate}
 \item If $\alpha<\beta$, then $\aleph_\alpha<\aleph_\beta$. The function
@@ -109,7 +113,8 @@ if and only if $|X|<\aleph_1$. For an ordinal $\beta$ use (4).
 
 \begin{theorem}\label{thm:infinite-cardinal-square}
 \uses{def:cardinal-operations}
-\source{\cite[\S77, Theorem~LXVII, p.~108]{Hessenberg1906}; \cite[Theorem~3.5]{Jech2003}}
+\earliest{\cite[\S77, Theorem~LXVII, p.~108]{Hessenberg1906}}
+\origin{\cite[pp.~127--128]{Hausdorff1914}; \cite[Theorem~3.5]{Jech2003}}
 $\kappa\cdot\kappa=\kappa$ for every infinite cardinal $\kappa$. In other words, every infinite set $X$ is equinumerous
 with $X\times X$.
 \end{theorem}
@@ -152,7 +157,9 @@ The second assertion follows, since $|X\times X|=|X|\cdot|X|$.
 
 \begin{theorem}\label{thm:cardinal-absorption}
 \uses{def:cardinal-operations}
-\source{\cite[(3.14)]{Jech2003}; \cite[Lemma~5.8]{Jech2003}}
+\origin{\cite[pp.~126--129]{Hausdorff1914} for the sums in items (1) and (2) and for item
+  (3); \cite[(3.14), p.~31]{Jech2003} for item (1); \cite[Lemma~5.8]{Jech2003} for item
+  (4)}
 Let $\kappa$ and $\lambda$ be cardinals and $\mu$ an infinite cardinal.
 \begin{enumerate}
 \item If $\kappa$ or $\lambda$ is infinite, then $\kappa+\lambda=\max(\kappa,\lambda)$,
@@ -262,6 +269,8 @@ $\lambda_j\leq\kappa_k\cdot\lambda_j\leq\pi$, so $\max(\sigma,\tau)\leq\pi$.
 
 \begin{proposition}\label{prop:small-subsets}
 \uses{def:cardinality}
+\otherhypotheses{\cite[p.~56]{Hausdorff1914} for item (1), where a finite set is removed
+  from an infinite set, or a countable set from an uncountable set}
 Let $X$ and $Y$ be sets.
 \begin{enumerate}
 \item If $X$ is infinite and $|X\cap Y|<|X|$, then $|X\setminus Y|=|X|$. In particular
@@ -353,7 +362,8 @@ $\kappa=\pi^{n}$ is finite, then $\pi\leq\pi^{n}$ is finite, so it is a prime nu
 
 \begin{theorem}\label{thm:finite-sequences-cardinality}
 \uses{def:cardinality}
-\source{\cite[Corollary~A.3.4]{TentZiegler2012}; \cite[Exercise~5.2]{Jech2003}}
+\origin{\cite[Corollary~A.3.4]{TentZiegler2012} for item (1);
+  \cite[Exercise~5.2]{Jech2003} for item (2)}
 Let $X$ be a nonempty set.
 \begin{enumerate}
 \item The set $X^{<\omega}=\bigcup_{n\in\mathbb{N}}{}^{n}X$ of the finite sequences of
@@ -448,7 +458,9 @@ $|S|\leq|K|\leq\mu=|S|$.
 
 \begin{proposition}[Powers with infinite base or exponent]\label{prop:infinite-cardinal-powers}
 \uses{def:cardinal-operations, def:weak-cardinal-power}
-\source{\cite[Lemma~5.6]{Jech2003}}
+\earliest{\cite[p.~151, footnote]{Bernstein1905} for item (2)}
+\origin{\cite[p.~128]{Hausdorff1914} for $\kappa^n=\kappa$; \cite[Lemma~5.6]{Jech2003} for
+  item (2); \cite[Lemma~5.7]{Jech2003} for item (4), with $|A|=\lambda$}
 Let $\kappa$ be an infinite cardinal and $\lambda$ a cardinal.
 \begin{enumerate}
 \item $\kappa^{n}=\kappa$ for every integer $n\geq1$, and $\kappa^{<\aleph_0}=\kappa$.
@@ -520,7 +532,11 @@ $h(1,x)=f(x)$.
 
 \begin{theorem}[Cardinality of the continuum]\label{thm:continuum-cardinality}
 \uses{def:cardinal-operations, def:aleph-numbers}
-\source{\cite[(4.1), p.~37]{Jech2003}; \cite[Theorem~4.1]{Jech2003}}
+\earliest{\cite[\S2, pp.~260--261]{Cantor1874} for item (2); \cite[p.~245]{Cantor1878} for
+  $\mathfrak{c}\cdot\mathfrak{c}=\mathfrak{c}$, in terms of the points of the line and of
+  the plane}
+\origin{\cite[\S4, p.~488]{Cantor1895} for items (1) and (3);
+  \cite[pp.~62--64]{Hausdorff1914}; \cite[pp.~37--38 and Theorem~4.1]{Jech2003}}
 Put $\mathfrak{c}=2^{\aleph_0}$.
 \begin{enumerate}
 \item The sets $\mathbb{R}$, $\mathbb{C}$, and $\mathcal{P}(\mathbb{N})$, and every
@@ -574,7 +590,7 @@ most $|\mathbb{R}|=\mathfrak{c}$.
 
 \begin{definition}[Beth numbers]\label{def:beth-numbers}
 \uses{def:cardinal-operations, thm:cardinal-comparability, thm:transfinite-induction}
-\source{\cite[p.~55]{Jech2003}}
+\origin{\cite[p.~55]{Jech2003}}
 For every ordinal $\alpha$ the infinite cardinal $\beth_\alpha$ is defined by recursion:
 \[
 \beth_0=\aleph_0,\qquad \beth_{\alpha+1}=2^{\beth_\alpha},\qquad
@@ -628,7 +644,10 @@ $\kappa\leq\beth_\kappa<\beth_\alpha$.
 
 \begin{remark}\label{rem:continuum-hypothesis}
 \uses{thm:continuum-cardinality, prop:beth-numbers, def:aleph-numbers, def:beth-numbers}
-\source{\cite[p.~37]{Jech2003}; \cite[p.~55]{Jech2003}}
+\earliest{\cite[pp.~257--258]{Cantor1878} for the continuum hypothesis;
+  \cite[p.~494]{Hausdorff1908} for its generalisation, as a hypothesis on one regular
+  cardinal at a time}
+\origin{\cite[pp.~37 and~55]{Jech2003}}
 By Theorem~\ref{thm:continuum-cardinality} and Proposition~\ref{prop:aleph-numbers}(2) the
 cardinality of $\mathbb{R}$ is $\aleph_\alpha$ for some $\alpha\geq1$. The
 \emph{continuum hypothesis} is the statement $2^{\aleph_0}=\aleph_1$, and the \emph{generalised continuum hypothesis} is the statement
@@ -705,6 +724,9 @@ $|X|\leq|X_m|\leq\sigma$.
 
 \begin{proposition}\label{prop:ordinal-operations-cardinality}
 \uses{def:ordinal-arithmetic, def:cardinal-operations}
+\earliest{\cite[p.~109 and \S\S83 and~84, pp.~119--120]{Hessenberg1906} for items (2),
+  (3), and (4)}
+\origin{\cite[p.~117]{Hausdorff1914} for item (1)}
 Let $\alpha$ and $\beta$ be ordinals and let $\kappa$ be a cardinal. In this statement
 $\alpha+\beta$, $\alpha\cdot\beta$, and $\alpha^{\beta}$ are the sum, the product, and the
 power of ordinals, and $|\alpha|+|\beta|$ and $|\alpha|\cdot|\beta|$ are sums and products
@@ -786,12 +808,15 @@ the rule $\kappa\cdot\lambda=\kappa+\lambda$ and of some of the rules of cancell
 
 The powers with an infinite exponent were studied in connection with the continuum problem.
 Bernstein's dissertation of 1901 contains the formula
-$\aleph_n^{\aleph_0}=\aleph_n\cdot2^{\aleph_0}$ for finite $n$ \cite{Bernstein1905}. The continuum
-hypothesis goes back to 1878, when Cantor conjectured that an infinite set of real numbers is either
-countable or equinumerous with the set of all real numbers. The generalised hypothesis was
-introduced by Hausdorff in 1908 \cite{Hausdorff1908}. G\"odel proved in 1938 that it is consistent
-with the other axioms of set theory \cite{Godel1938}, and Cohen proved in 1963, by the method of
-forcing, that the continuum hypothesis cannot be derived from them \cite{Cohen1963}.
+$\aleph_n^{\aleph_0}=\aleph_n\cdot2^{\aleph_0}$ for finite $n$ \cite[p.~150]{Bernstein1905}. The
+continuum hypothesis goes back to 1878, when Cantor conjectured that an infinite set of real numbers
+is either countable or equinumerous with the set of all real numbers
+\cite[pp.~257--258]{Cantor1878}. The generalised hypothesis was introduced by Hausdorff in 1908, as
+a hypothesis on one regular cardinal at a time, under the name of Cantor's aleph hypothesis; for the
+cardinal $\aleph_{\alpha+1}$ it says that $2^{\aleph_\alpha}=\aleph_{\alpha+1}$
+\cite[p.~494]{Hausdorff1908}. G\"odel proved in 1938 that it is consistent with the other axioms of
+set theory \cite{Godel1938}, and Cohen proved in 1963, by the method of forcing, that the continuum
+hypothesis cannot be derived from them \cite{Cohen1963}.
 
 The text follows Chapters~3 to~5 of Jech's book \cite{Jech2003} for the alephs, the powers, and the
 beth numbers. For Theorem~\ref{thm:finite-sequences-cardinality} see also

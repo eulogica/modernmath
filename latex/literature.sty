@@ -1,0 +1,16 @@
+% The works that the lines on the literature of the statements name (\origin and the lines like
+% it: modernmath.tex) go into the bibliography. The lines print nothing, and the History of a page
+% need not cite all their works, which BibTeX would then leave out; but both websites name them
+% under the statements ("Sources"), with links to the bibliography.
+% Used only by pdfLaTeX, which writes the bibliography for plasTeX too: plasTeX does not read it.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{literature}[2026/12/31 Works named in the sources of the statements]
+% The line is set in a box that is not used, where \cite writes its keys only.
+\newcommand\lit@works[1]{\begingroup
+  \renewcommand\cite[2][]{\nocite{##2}}%
+  \setbox\z@\hbox{#1}\endgroup}
+\AtBeginDocument{%
+  \let\earliest\lit@works \let\origin\lit@works \let\source\lit@works
+  \let\othername\lit@works \let\othermeaning\lit@works
+  \let\otherhypotheses\lit@works \let\flawed\lit@works}
+\endinput

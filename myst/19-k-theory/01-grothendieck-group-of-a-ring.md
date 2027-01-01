@@ -467,7 +467,7 @@ $\mathbb{Z}/p_i^{k_i}$ of $\mathbb{Z}/n$ are projective modules that are not sta
 (sec-morita-invariance-of-k0)=
 ## Matrix rings and nilpotent ideals
 
-Two rings $R$ and $S$ are *Morita equivalent* if the category of right $R$-modules and the category of right $S$-modules are equivalent.
+Two rings $R$ and $S$ are Morita equivalent ({prf:ref}`def-morita-equivalent-rings`) if the category of right $R$-modules and the category of right $S$-modules are equivalent.
 
 :::{prf:theorem} Morita invariance of $K_0$
 :label: thm-morita-invariance-of-k0
@@ -534,6 +534,8 @@ e=\sum_{k=0}^{m}\binom{2m}{k}x^{2m-k}y^k,\qquad f=\sum_{k=m+1}^{2m}\binom{2m}{k}
 $$
 The element $e$ is a multiple of $x^m$ and $f$ is a multiple of $y^m$, with factors that are polynomials in $x$. So $ef=0$, and $e=e(e+f)=e^2$. The terms of $e$ with $k\geq1$ are multiples of $xy$, so $e-x^{2m}\in I$, and $x^{2m}-x\in I$ because $x^2-x\in I$.
 :::
+
+If $R$ is commutative, then $e$ is unique, and Newton's iteration computes it ({prf:ref}`cor-lifting-of-idempotents`).
 
 :::{prf:theorem} $K_0$ modulo a nilpotent ideal
 :label: thm-k0-modulo-a-nilpotent-ideal

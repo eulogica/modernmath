@@ -6,8 +6,9 @@ Writes into SITE:
   * <area>/<page>.md, beside the page <area>/<page>/ of the MyST site: the page as plain
     Markdown with its maths in TeX; also <area>.md, the introduction of an area, and
     guide.md. They are made from the MyST files. What only a MyST builder understands is
-    written out: each statement opens with its number, name, tag and flag, references are
-    links to the statement they name, citations are keys, with the works at the end.
+    written out: each statement opens with its number, name, tag and flag and ends with its
+    sources (statement_sources.py), references are links to the statement they name,
+    citations are keys, with the works at the end.
     These addresses are as permanent as those of the pages;
   * data/statements.json: every statement of the encyclopaedia, with its tag, its text and
     what it uses. The guide describes it ("Copies for programs", myst/guide.md): a change
@@ -32,6 +33,7 @@ import layout  # noqa: E402
 import page_tags  # noqa: E402
 import search  # noqa: E402
 import site_map  # noqa: E402
+import statement_sources  # noqa: E402
 import status  # noqa: E402
 
 FORMAT = 2  # 1 until 23 December 2026: the numbers of pages were integers
@@ -110,6 +112,7 @@ class Copies:
         self.src, self.flags, self.tags, self.changed = src, flags, tags, changed
         self.equations, self.works = equations, works()
         self.statement = {layout.myst_id(s["label"]): s for s in src["statements"]}
+        self.sources = {s["label"]: statement_sources.rows(s["text"]) for s in src["statements"]}
         self.place = {}   # id of a section or a table -> (its title, its address)
         for stem in layout.stems():
             text = (layout.ROOT / layout.myst_rel(stem)).read_text(encoding="utf-8")
@@ -196,7 +199,11 @@ class Copies:
             if layout.myst_id(label) not in self.statement:
                 return f"**{kind.capitalize()}**{f' ({title})' if title else ''}.\n\n{body.strip()}"
             self.texts[self.statement[layout.myst_id(label)]["label"]] = self.inline(body.strip(), stem, {})
-            return f"{self.head_of(label, title)}\n\n{body.strip()}"
+            literature = self.sources[self.statement[layout.myst_id(label)]["label"]]
+            for _, row in literature:
+                cited.update((p[1], None) for p in row if p[0] == "cite")
+            return "\n\n".join([self.head_of(label, title), body.strip()] + [
+                f"*{what}:* {statement_sources.markdown(row)}" for what, row in literature])
         if name == "figure":
             number, to = self.target(options.get("name", ""), stem)
             alt = " ".join(options.get("alt", "").split())
@@ -297,6 +304,7 @@ class Copies:
                 tag_url=f"{layout.SITE}/latex/tag/{tag}.html" if tag else None,
                 flag=self.flags.get(s["label"]), main=s["label"] in mains,
                 uses=deps["statement"], proof_uses=deps["proof"], cites=s["cites"],
+                sources={what: statement_sources.markdown(row) for what, row in self.sources[s["label"]]} or None,
                 text=self.texts.get(s["label"])))
         return dict(format=FORMAT, about=f"{layout.SITE}/{GUIDE}/#sec-copies-for-programs",
                     licence=layout.LICENCE_URL, credit="ModernMath, edited by LogicArtificialis",

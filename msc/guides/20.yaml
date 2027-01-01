@@ -53,10 +53,10 @@
       their subgroups.
 20Cxx:
   title: Representation theory of groups
-  topics: representations and characters of finite groups
+  topics: representations and characters of finite groups, and modules over group rings
   description: >-
-    Representation theory of finite groups: actions by linear maps, invariant subspaces, and
-    characters, which determine complex representations.
+    Representation theory of groups: representations of finite groups and their characters,
+    and modules over the group rings of infinite groups.
   about:
     - >-
       A [representation](20-group-theory/29-finite-group-representations) of a finite group is
@@ -65,7 +65,20 @@
       finite dimension records the trace of every element, and it determines the
       representation up to equivalence.
     - >-
-      This sub-area is also for group rings and their modules, Hecke algebras, integral,
+      The von Neumann algebra of a group is a module over the group ring. This module is
+      [flat](20-group-theory/38-flatness-of-group-von-neumann-algebras) if and only if every
+      finitely generated subgroup has a cyclic subgroup of finite index.
+    - >-
+      A [lattice over a finite group](20-group-theory/43-lattices-over-finite-groups) is a free
+      abelian group of finite rank on which the group acts by automorphisms. For every finite
+      group and every rank there are only finitely many of them up to isomorphism, by the
+      Jordan–Zassenhaus theorem, and an algorithm lists them. Another algorithm decides whether
+      one lattice [maps onto](20-group-theory/46-surjections-between-lattices) another one by a
+      homomorphism that commutes with the action of the group. A positive answer has a short
+      [certificate](20-group-theory/50-certificates-for-lattice-isomorphisms), although every
+      such homomorphism may have entries with very many digits.
+    - >-
+      This sub-area is also for other modules over group rings, Hecke algebras, integral,
       \(p\)-adic, modular, and projective representations, and the representations of
       symmetric groups and of finite groups of Lie type.
 20Dxx:
@@ -85,21 +98,27 @@
       groups.
 20Exx:
   title: Structure and classification of infinite or finite groups
-  topics: groups acting on trees, and profinite groups
+  topics: groups acting on trees, profinite groups, and residually finite groups
   description: >-
     The structure of groups: Bass–Serre theory of groups acting on trees, free groups and
-    amalgams, and profinite groups.
+    amalgams, profinite groups, and residually finite groups.
   about:
     - >-
       Bass–Serre theory describes a
       [group that acts on a tree](20-group-theory/02-groups-acting-on-trees) by the quotient
       graph and the stabilisers of its vertices and edges. The free groups are the groups that
       act freely on a tree. A [profinite group](20-group-theory/03-profinite-groups) is an
-      inverse limit of finite groups.
+      inverse limit of finite groups. A group is
+      [residually finite](20-group-theory/39-residually-finite-groups) if its elements can be
+      told apart in finite quotients; it then embeds in its profinite completion.
+    - >-
+      A [group extension](20-group-theory/40-group-extensions) of \(Q\) by \(A\) is a group
+      with \(A\) as a normal subgroup and with the quotient \(Q\). If \(A\) is abelian, the
+      extensions with a given action of \(Q\) on \(A\) are classified by the second
+      cohomology group.
     - >-
       This sub-area is also for free products and HNN extensions, subgroup growth, varieties
-      of groups, extensions and wreath products, residually finite groups, simple groups, and
-      buildings.
+      of groups, wreath products, simple groups, and buildings.
 20Fxx:
   title: Special aspects of infinite or finite groups
   topics: presentations, ordered groups, and hyperbolic groups
@@ -115,7 +134,21 @@
       relations follow from the orders of the products of two generators.
       [Solvable](20-group-theory/24-solvable-groups) and
       [nilpotent](20-group-theory/25-nilpotent-groups) groups are built from abelian groups by
-      extensions.
+      extensions. A group is [virtually abelian](20-group-theory/41-virtually-abelian-groups)
+      if it has an abelian subgroup of finite index.
+    - >-
+      Some questions about finitely presented groups can be
+      [decided by an algorithm](20-group-theory/44-decision-problems-for-groups), but by the
+      Adian–Rabin theorem no algorithm decides whether such a group is trivial. One can decide
+      whether a finitely presented group has a
+      [homomorphism onto](20-group-theory/47-epimorphisms-onto-virtually-abelian-groups) a
+      given virtually abelian group, and one can compute how large its
+      [images](20-group-theory/48-images-in-virtually-abelian-groups) in such a group can be.
+      Under [further conditions](20-group-theory/49-undecidable-constraints-on-epimorphisms) on
+      the homomorphisms these questions can become undecidable. The questions that can be
+      decided have a
+      [complexity](20-group-theory/51-complexity-of-epimorphisms): several of them are complete
+      for the class NP.
     - >-
       The [word metric](20-group-theory/16-cayley-graphs) of a finite set of generators makes
       a group a metric space, whose geometry is well defined up to
@@ -207,16 +240,24 @@
       over every commutative ring. The orthogonal group of a nondegenerate quadratic form on a
       space of finite dimension, over a field in which \(2\neq0\), is generated by reflections.
     - >-
-      This sub-area is also for unimodular and congruence subgroups, crystallographic groups,
-      and other matrix groups over fields and rings.
+      The special linear group [over the integers](20-group-theory/42-integral-matrix-groups) is
+      generated by the matrices that differ from the identity matrix in one entry outside the
+      diagonal, and it maps onto the special linear group modulo every positive integer.
+    - >-
+      A [crystallographic group](20-group-theory/45-crystallographic-groups) is a discrete group
+      of isometries of a Euclidean space with a compact quotient. By the Bieberbach theorems
+      its translations form a lattice of finite index, and in every dimension there are only
+      finitely many such groups up to isomorphism.
+    - >-
+      This sub-area is also for other matrix groups over fields and rings.
       [Fuchsian groups](30-complex-variable/03-fuchsian-cusps) are treated in the area
       [Functions of a complex variable](30-XX).
 20Jxx:
   title: Connections of group theory with homological algebra and category theory
-  topics: group cohomology, bounded cohomology, and quasimorphisms
+  topics: group cohomology, cohomological dimension, and bounded cohomology
   description: >-
-    Homological methods in group theory: homology and cohomology of groups, bounded
-    cohomology, ℓ¹-homology, and quasimorphisms.
+    Homological methods in group theory: homology and cohomology of groups, cohomological
+    dimension, bounded cohomology, ℓ¹-homology, and quasimorphisms.
   about:
     - >-
       The [homology and the cohomology](20-group-theory/18-homology-of-groups) of a group with
@@ -229,6 +270,10 @@
       A [quasimorphism](20-group-theory/21-quasimorphisms) is a real function on a group that
       is a homomorphism up to a bounded error. The pages mentioned so far build on each other
       in this order.
+    - >-
+      The [cohomological dimension](20-group-theory/37-cohomological-dimension) of a group is
+      the length of the shortest resolution of the trivial module by projective modules over
+      the group ring. Over the integers it is at most one exactly for the free groups.
     - >-
       A seminorm on the real homology of a group measures the cost of representing a class by
       cycles. If the group is finitely presented, this cost can be

@@ -1,5 +1,5 @@
 ---
-description: "Global analysis, analysis on manifolds, the area 58-XX of MSC2020 in ModernMath, with smooth manifolds, smooth maps, tangent bundles, partitions of unity, embeddings, vector fields, and integral curves."
+description: "Global analysis, analysis on manifolds, the area 58-XX of MSC2020 in ModernMath, with smooth manifolds, smooth maps, tangent bundles, partitions of unity, vector fields, submanifolds, submersions, vector bundles, and differential forms."
 ---
 
 (sec-about-global-analysis)=
@@ -13,16 +13,17 @@ in it. Permanent tags assigned in this area begin with ZC.
 
 * [58Axx General theory of differentiable manifolds](https://modernmath.com/msc/58Axx/):
   smooth manifolds, smooth maps and diffeomorphisms, the tangent bundle, smooth
-  partitions of unity with embeddings of compact manifolds, and vector fields with their
-  integral curves.
+  partitions of unity with embeddings of compact manifolds, vector fields with their
+  integral curves, submanifolds, smooth vector bundles, and differential forms.
 * [58Bxx Infinite-dimensional manifolds](https://modernmath.com/msc/58Bxx/): topology,
   differentiability, and geometric structures, quantum groups, and noncommutative
   geometry.
 * [58Cxx Calculus on manifolds; nonlinear operators](https://modernmath.com/msc/58Cxx/):
-  mappings between manifolds, implicit function theorems, fixed-point theorems,
-  integration, spectral theory, and supermanifolds.
+  submersions and the constant rank theorem, and further mappings between manifolds,
+  implicit function theorems, fixed-point theorems, integration, spectral theory, and
+  supermanifolds.
 * [58Dxx Spaces and manifolds of mappings (including nonlinear versions of 46Exx)](https://modernmath.com/msc/58Dxx/):
-  groups of diffeomorphisms, embeddings and immersions, manifolds of metrics, measures
+  groups of diffeomorphisms of compact manifolds, embeddings and immersions, manifolds of metrics, measures
   on spaces of maps, evolution equations, and moduli problems.
 * [58Exx Variational problems in infinite-dimensional spaces](https://modernmath.com/msc/58Exx/):
   critical point theory, geodesics, minimal surfaces, Yang–Mills functionals, harmonic

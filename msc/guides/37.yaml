@@ -18,17 +18,19 @@
     - >-
       Ergodic theory studies the maps and the group actions that preserve a measure. If the
       measure is finite, almost every point of a set
-      [returns to it](37-dynamical-systems/26-conservative-maps) infinitely often. The actions
-      are [classified](37-dynamical-systems/01-measure-preserving-classification) up to
-      conjugacy and orbit equivalence. The
+      [returns to it](37-dynamical-systems/26-conservative-maps) infinitely often, and the
+      averages of an integrable function along the orbits
+      [converge at almost every point](37-dynamical-systems/40-pointwise-ergodic-theorem). The
+      actions are [classified](37-dynamical-systems/01-measure-preserving-classification) up
+      to conjugacy and orbit equivalence. The
       [topological entropy](37-dynamical-systems/24-topological-entropy) of a map measures the
       exponential growth of the number of orbits that can be told apart.
 37Axx:
   title: Ergodic theory
-  topics: recurrence, ergodic maps, and measure-preserving actions
+  topics: recurrence, ergodic maps, and ergodic theorems
   description: >-
     Ergodic theory: measure-preserving maps, the Poincaré recurrence theorem, ergodic maps,
-    and the classification of measure-preserving actions.
+    ergodic theorems, and measure-preserving actions, and where to start.
   about:
     - >-
       Ergodic theory studies the maps that
@@ -37,16 +39,135 @@
       every point of a set returns to it infinitely often, by the
       [Poincaré recurrence theorem](37-dynamical-systems/26-conservative-maps). A
       measure-preserving map is [ergodic](37-dynamical-systems/27-ergodic-maps) if the space
-      cannot be divided into two invariant sets of positive measure.
+      cannot be divided into two invariant sets of positive measure. For an ergodic map of a
+      probability space the averages of an integrable function along almost every orbit
+      converge to its mean value, by the
+      [pointwise ergodic theorem](37-dynamical-systems/40-pointwise-ergodic-theorem). The
+      [Gauss map](37-dynamical-systems/72-gauss-map) and
+      [toral endomorphisms](37-dynamical-systems/63-toral-endomorphisms) are examples.
     - >-
-      The
-      [classification of measure-preserving actions](37-dynamical-systems/01-measure-preserving-classification)
-      of a group is up to conjugacy or, more coarsely, up to orbit equivalence. Some classes
-      have concrete invariants, and Borel reducibility measures the complexity of the others.
+      A map that preserves a probability measure is [mixing](37-dynamical-systems/69-mixing)
+      if any two events become independent in the limit when one of them is moved by the
+      powers of the map, and [weakly mixing](37-dynamical-systems/78-weak-mixing) if it moves
+      the pairs of points ergodically; the
+      [Bernoulli shifts](37-dynamical-systems/70-bernoulli-shifts), which move sequences of
+      independent letters, are mixing. Maps are compared by
+      [factor maps and isomorphisms](37-dynamical-systems/65-factors-and-isomorphisms) modulo
+      null sets, and by [joinings](37-dynamical-systems/76-joinings). The first return to a
+      set gives an [induced map](37-dynamical-systems/66-return-times-and-induced-maps), and
+      the [Rokhlin lemma](37-dynamical-systems/67-rokhlin-lemma) divides almost the whole
+      space into a tower of disjoint preimages of one set, if almost no point is periodic. The
+      [Kolmogorov–Sinai entropy](37-dynamical-systems/81-kolmogorov-sinai-entropy) of a map is
+      the supremum of the mean information per step that finite partitions of the space give
+      about the orbits; isomorphic maps have the same entropy. One
+      [generating partition](37-dynamical-systems/83-generating-partitions) of finite entropy
+      is enough to compute it, for example for
+      [Bernoulli and Markov shifts](37-dynamical-systems/84-entropy-of-bernoulli-and-markov-shifts).
+      The sets that, together with their complements, give partitions of entropy zero form the
+      [Pinsker sigma-algebra](37-dynamical-systems/132-pinsker-sigma-algebra-and-k-systems);
+      it is trivial for the K-systems, which are mixing.
     - >-
-      This sub-area is also for homogeneous flows, cocycles, mixing, ergodic theorems,
-      entropy, and the relations of ergodic theory with number theory, probability theory, and
-      operator algebras.
+      Mixing and entropy also make sense for the actions of groups. An action can be
+      [mixing of every order](37-dynamical-systems/147-mixing-of-all-orders-for-countable-groups),
+      and it has an
+      [entropy](37-dynamical-systems/149-entropy-of-actions-of-amenable-groups) if the group is
+      amenable. Every orthogonal representation of a group comes from a
+      [Gaussian action](37-dynamical-systems/148-gaussian-actions), which moves normally
+      distributed random variables. If a group acts on a first space and the moves of its points
+      carry labels in a second group, then the actions of the second group give extensions of
+      the first action. These are
+      [skew products](37-dynamical-systems/151-label-distributions-of-cocycles) or
+      [extensions over a sparse subrelation](37-dynamical-systems/152-extensions-over-sparse-subrelations).
+      Many such extensions are mixing for all actions of the second group, and yet they
+      determine these actions. It follows that for every infinite countable group the pairs of
+      [conjugate mixing actions](37-dynamical-systems/153-conjugacy-of-mixing-actions) do not
+      form a Borel set, and a similar statement holds for
+      [virtual conjugacy](37-dynamical-systems/154-virtual-conjugacy-and-cancellation).
+    - >-
+      A shift on blocks that are nested on infinitely many levels gives, together with an ergodic
+      map, a [skew product](37-dynamical-systems/136-nested-block-cocycles) that is a
+      K-automorphism of a prescribed entropy, and the ergodic map
+      [can be recovered](37-dynamical-systems/137-recovery-from-kolmogorov-skew-products) from
+      it. So the [K-automorphisms](37-dynamical-systems/138-conjugacy-of-kolmogorov-automorphisms)
+      are as hard to classify as all ergodic maps. They are the invertible extensions of the
+      [exact endomorphisms](37-dynamical-systems/150-exact-endomorphisms), the maps that forget
+      their starting point, and an exact endomorphism is often determined by its
+      [future filtration](37-dynamical-systems/155-future-filtrations-of-exact-endomorphisms),
+      the sequence of the events that can still be decided after 1, 2, 3, and more steps.
+    - >-
+      The invertible measure-preserving maps of a probability space form a
+      [Polish group](37-dynamical-systems/130-automorphism-group-of-a-probability-space), and
+      one can ask
+      [how complicated](37-dynamical-systems/133-borel-classes-of-automorphisms) a class of
+      such maps or an equivalence between them is. New systems are built from known ones as
+      [skew products](37-dynamical-systems/131-cocycles-and-skew-products) by a cocycle and as
+      [special flows](37-dynamical-systems/134-special-flows-and-time-changes), in which every
+      point moves up to a given height and then jumps to its image. The
+      [entropy](37-dynamical-systems/135-entropy-of-induced-maps-and-special-flows) of
+      an induced map or of a special flow is that of the original map, divided by a mean
+      time. Some special flows over a translation of the two-dimensional torus are
+      [mixing](37-dynamical-systems/145-mixing-special-flows-over-torus-translations), although
+      the translation is not.
+    - >-
+      A [circular system](37-dynamical-systems/140-circular-systems) is a shift on sequences
+      that are composed of finite words, stage by stage, with spacers between long runs of
+      repeated words. Such a shift can be attached to a tree of finite sequences in such a way
+      that it is isomorphic to its inverse, and even
+      [Kakutani equivalent](37-dynamical-systems/141-kakutani-equivalence-and-circular-systems)
+      to it, exactly if the tree has an infinite branch. So it is at least as hard to decide
+      whether two maps are isomorphic as whether a tree has an infinite branch.
+    - >-
+      A continuous map of a nonempty compact Hausdorff space into itself has an
+      [invariant probability measure](37-dynamical-systems/54-invariant-measures-of-continuous-maps).
+      On a standard Borel space every such measure of a map is a mixture of
+      [ergodic measures](37-dynamical-systems/55-ergodic-measures).
+      [Actions of groups](37-dynamical-systems/57-ergodic-group-actions) that preserve a
+      measure have an
+      [ergodic decomposition](37-dynamical-systems/58-ergodic-components-of-actions) if the
+      group is countable or Polish, and they are
+      [classified](37-dynamical-systems/01-measure-preserving-classification) up to conjugacy
+      or orbit equivalence. This sub-area is also for homogeneous flows and the relations of
+      ergodic theory with number theory, probability theory, and operator algebras.
+  start:
+    - heading: Measure-preserving maps
+      entries:
+        - entry: 37-dynamical-systems/25-measure-preserving-maps
+          text: Measure-preserving maps
+          about: The maps of ergodic theory, with the first examples.
+        - entry: 37-dynamical-systems/26-conservative-maps
+          text: Conservative maps and Poincaré recurrence
+          about: Almost every point of a set returns to it.
+        - entry: 37-dynamical-systems/27-ergodic-maps
+          text: Ergodic maps
+          about: The maps whose invariant sets are null or conull.
+    - heading: Ergodic theorems
+      entries:
+        - entry: 37-dynamical-systems/28-birkhoff-sums
+          text: Birkhoff sums and averages
+          about: The sums of the values of a function along an orbit.
+        - entry: 37-dynamical-systems/29-koopman-operator-mean-ergodic-theorem
+          text: The Koopman operator and the mean ergodic theorem
+          about: Convergence in the Lebesgue spaces.
+        - entry: 37-dynamical-systems/40-pointwise-ergodic-theorem
+          text: The pointwise ergodic theorem
+          about: Convergence at almost every point.
+    - heading: Invariant measures and classification
+      entries:
+        - entry: 37-dynamical-systems/54-invariant-measures-of-continuous-maps
+          text: Invariant measures of continuous maps
+          about: They exist on compact spaces, and form a compact convex set.
+        - entry: 37-dynamical-systems/55-ergodic-measures
+          text: Ergodic measures and the ergodic decomposition
+          about: The extreme points among the invariant measures.
+        - entry: 37-dynamical-systems/56-unique-ergodicity
+          text: Unique ergodicity
+          about: One invariant measure, uniform convergence, and equidistribution.
+        - entry: 37-dynamical-systems/57-ergodic-group-actions
+          text: Ergodic group actions
+          about: Translations, dense subgroups, and transitive actions.
+        - entry: 37-dynamical-systems/01-measure-preserving-classification
+          text: Classification of measure-preserving actions
+          about: Up to conjugacy and orbit equivalence.
 37Bxx:
   title: Topological dynamics
   topics: minimal flows, extreme amenability, and entropy
@@ -55,29 +176,50 @@
     correspondence, subshifts, and entropy, and where to start.
   about:
     - >-
-      A [flow](37-dynamical-systems/02-flows) is a continuous action of a topological group on
+      A [flow](37-dynamical-systems/02-flows) of a topological group is a continuous action on
       a compact space, and it is [minimal](37-dynamical-systems/03-minimal-flows) if every
       orbit is dense. Every topological group has a largest flow with a distinguished point of
       dense orbit, its [greatest ambit](37-dynamical-systems/04-greatest-ambit), and in it
-      lies the [universal minimal flow](37-dynamical-systems/05-universal-minimal-flow).
-    - >-
-      For a locally compact group the universal minimal flow is large, since the group acts on
-      it freely, by [Veech's theorem](37-dynamical-systems/07-veech). For other groups it can
-      be a point, and then the group is
-      [extremely amenable](37-dynamical-systems/06-extreme-amenability). By the
-      [Kechris–Pestov–Todorcevic correspondence](37-dynamical-systems/11-kpt), the
+      lies the [universal minimal flow](37-dynamical-systems/05-universal-minimal-flow). A
+      locally compact group acts on it freely, by
+      [Veech's theorem](37-dynamical-systems/07-veech). For other groups it can be a point,
+      and then the group is [extremely amenable](37-dynamical-systems/06-extreme-amenability).
+      By the [Kechris–Pestov–Todorcevic correspondence](37-dynamical-systems/11-kpt), the
       automorphism group of a countable homogeneous structure is extremely amenable exactly
       when its finite substructures have the Ramsey property.
     - >-
-      Other pages treat the [limit sets](37-dynamical-systems/42-omega-limit-sets) of maps and
-      flows, which describe the orbits for large times,
-      [subshifts](37-dynamical-systems/23-subshift-conjugacy), the closed invariant sets of
-      sequences of symbols,
+      The [limit sets](37-dynamical-systems/42-omega-limit-sets) and the
+      [non-wandering points](37-dynamical-systems/47-non-wandering-points) of a map or a flow
+      describe its orbits for large times. A map is
+      [topologically transitive](37-dynamical-systems/48-topological-transitivity) if every
+      nonempty open set meets every other one after some number of steps, and
+      [mixing](37-dynamical-systems/49-topological-mixing) if it does so after every large
+      number of steps. A bijective map of a metric space is
+      [expansive](37-dynamical-systems/50-expansive-maps) if its powers move any two different
+      points apart by a fixed distance, and a map has the
+      [specification property](37-dynamical-systems/51-specification-property) if any finite
+      number of pieces of orbits can be followed closely by one orbit.
+    - >-
+      Other pages treat [subshifts](37-dynamical-systems/43-subshifts), the closed invariant
+      sets of sequences of symbols, those
+      [of finite type](37-dynamical-systems/44-subshifts-of-finite-type), which are given by
+      finitely many forbidden words,
       [strong shift equivalence](37-dynamical-systems/39-strong-shift-equivalence) of
       matrices, continuous [tilings](37-dynamical-systems/37-rectangular-lattice-tilings) of
-      the orbits of lattice actions, sets of
-      [recurrence](37-dynamical-systems/36-bohr-recurrence), and
-      [topological entropy](37-dynamical-systems/24-topological-entropy).
+      the orbits of lattice actions, and sets of
+      [recurrence](37-dynamical-systems/36-bohr-recurrence). The
+      [topological entropy](37-dynamical-systems/24-topological-entropy) of a map is the
+      exponential growth rate of the number of orbit segments that can be told apart. It can
+      be [computed](37-dynamical-systems/59-computing-topological-entropy) by open covers or
+      by metrics, and there are rules for the entropy of
+      [iterates, products, and flows](37-dynamical-systems/60-entropy-of-iterates-products-and-flows).
+      For a [subshift](37-dynamical-systems/62-entropy-of-shifts) it is the growth rate of the
+      number of words, and for a
+      [toral endomorphism](37-dynamical-systems/68-entropy-of-toral-endomorphisms) the sum of
+      the logarithms of the absolute values greater than 1 of the eigenvalues. Finite words
+      can also be [attached to a tree](37-dynamical-systems/139-words-with-group-actions-attached-to-a-tree),
+      with groups that act on them, so that a question on the tree becomes one on the shifts
+      whose sequences are composed of the words.
   start:
     - heading: Flows and minimal flows
       entries:
@@ -107,17 +249,35 @@
         - entry: 37-dynamical-systems/19-ea-catalogue
           text: Extremely amenable groups
           about: A catalogue.
-    - heading: Symbolic dynamics and entropy
+    - heading: Orbits, symbolic dynamics, and entropy
       entries:
+        - entry: 37-dynamical-systems/42-omega-limit-sets
+          text: Omega-limit sets
+          about: Where an orbit goes for large times.
+        - entry: 37-dynamical-systems/48-topological-transitivity
+          text: Topological transitivity
+          about: Open sets that meet after some time, and dense orbits.
+        - entry: 37-dynamical-systems/43-subshifts
+          text: Full shifts and subshifts
+          about: Closed invariant sets of sequences of symbols.
+        - entry: 37-dynamical-systems/44-subshifts-of-finite-type
+          text: Subshifts of finite type
+          about: Finitely many forbidden words, and paths in a finite digraph.
         - entry: 37-dynamical-systems/23-subshift-conjugacy
           text: Topological conjugacy of subshifts
           about: Its complexity as an equivalence relation.
         - entry: 37-dynamical-systems/24-topological-entropy
           text: Topological entropy
           about: The growth of the number of orbits.
+        - entry: 37-dynamical-systems/59-computing-topological-entropy
+          text: Computing topological entropy
+          about: Open covers, spanning sets, and separated sets.
+        - entry: 37-dynamical-systems/62-entropy-of-shifts
+          text: Topological entropy of shifts
+          about: The growth of the number of words, and eigenvalues of nonnegative matrices.
 37Cxx:
   title: "Smooth dynamical systems: general theory"
-  topics: flows, fixed points, and periodic points
+  topics: flows of vector fields, fixed points, and periodic points
   description: >-
     Smooth dynamical systems in ModernMath: flows and semiflows, their orbits and invariant
     sets, and the fixed points and periodic points of maps.
@@ -126,35 +286,114 @@
       A [flow](37-dynamical-systems/41-flows-and-semiflows) on a topological space is a
       continuous action of the times on the space: every time gives a map of the space into
       itself, and the sum of two times gives the composite of their maps. If only the times
-      from zero on are allowed, it is called a semiflow.
+      from zero on are allowed, it is called a semiflow. A
+      [Lipschitz vector field](37-dynamical-systems/101-flow-of-a-lipschitz-vector-field) on a
+      Banach space generates exactly one flow; if the field is continuously differentiable,
+      the derivative of the flow solves the
+      [variational equation](37-dynamical-systems/102-variational-equation), and on a space of
+      finite dimension the flow preserves the
+      [volume](37-dynamical-systems/125-liouvilles-formula-and-volume) if and only if the
+      divergence of the field is zero. The flows of two vector fields
+      [commute](37-dynamical-systems/103-lie-brackets-and-commuting-flows) if and only if
+      their Lie bracket is zero, for complete smooth fields on a manifold and under mild
+      conditions on a Banach space. If a flow brings a point back that is not a rest point,
+      then the point runs through a
+      [periodic orbit](37-dynamical-systems/104-periodic-orbits-of-flows), which is
+      homeomorphic to a circle if the space is Hausdorff; the positive periods of the periodic
+      orbits of a Lipschitz field on a Banach space have a positive
+      [lower bound](37-dynamical-systems/105-limits-of-periodic-orbits) that depends only on
+      the Lipschitz constant.
     - >-
       A point is [periodic](37-dynamical-systems/30-periodic-points) under a map when some
-      iterate of the map returns it to itself, and fixed when the map itself does.
+      iterate of the map returns it to itself, and fixed when the map itself does; it is
+      [preperiodic](37-dynamical-systems/95-preperiodic-points) if its forward orbit is
+      finite, and so leads into a cycle. The iterates of
+      [Newton's map](37-dynamical-systems/96-newton-map) of a real or complex polynomial
+      converge to a simple root from every starting point near it. If 1 is not an eigenvalue
+      of the derivative of the iterate, a periodic point of a continuously differentiable map
+      [persists](37-dynamical-systems/98-persistence-of-periodic-points) under changes of the
+      map that are small together with their first derivatives. For an integer matrix without
+      roots of unity among its eigenvalues, the determinants of the powers count the
+      [periodic points of the toral endomorphism](37-dynamical-systems/64-periodic-points-of-toral-automorphisms);
+      those of an automorphism are the points with rational coordinates.
+    - >-
+      A diffeomorphism of a torus that can be deformed to the identity is the return map of a
+      flow on the torus of one dimension more, and this flow comes from a
+      [vector field that is periodic in the time](37-dynamical-systems/143-periodic-fields-and-analytic-suspensions).
+      For a real-analytic diffeomorphism the field can be real-analytic as well. Many circular
+      systems are isomorphic to
+      [real-analytic diffeomorphisms](37-dynamical-systems/142-real-analytic-circular-systems)
+      of the two-dimensional torus that preserve the area. For two classes of real-analytic
+      diffeomorphisms of the five-dimensional torus, the pairs of isomorphic maps
+      [do not form a Borel set](37-dynamical-systems/146-complexity-of-real-analytic-diffeomorphisms).
     - >-
       This sub-area is also for smooth maps and flows: conjugacy and classification,
       structural stability, homoclinic orbits, transfer operators, smooth ergodic theory,
       attractors, stability, equivariant systems, and actions of other groups.
 37Dxx:
   title: Dynamical systems with hyperbolic behavior
-  topics: MSC2020 subjects
+  topics: hyperbolic sets of diffeomorphisms and flows, Anosov diffeomorphisms, and Anosov flows
   description: >-
-    Dynamical systems with hyperbolic behavior: the sub-area 37Dxx of MSC2020 and its
-    subjects.
+    Hyperbolic sets of diffeomorphisms and flows in ModernMath: stable and unstable subspaces,
+    uniqueness, continuity, closed orbits, Anosov flows, and suspensions.
   about:
     - >-
-      This sub-area is for systems with hyperbolic behaviour: hyperbolic sets, invariant
-      manifolds, uniformly, nonuniformly, and partially hyperbolic systems, thermodynamic
-      formalism, geodesic flows, and strange attractors.
+      A compact invariant set of a diffeomorphism is
+      [hyperbolic](37-dynamical-systems/110-hyperbolic-sets) if the tangent bundle over it
+      splits into two invariant parts, the first contracted exponentially by the iterates of
+      the derivative and the second by the iterates of its inverse, with the same constants at
+      all points. The two parts, called the stable and the unstable subspaces,
+      [depend continuously on the point](37-dynamical-systems/111-hyperbolic-splitting). If
+      the whole of a compact manifold is a hyperbolic set, the map is an Anosov
+      diffeomorphism. The automorphisms of a torus with this property are those whose matrix
+      has no eigenvalue of absolute value 1.
+    - >-
+      For a [flow](37-dynamical-systems/112-hyperbolic-sets-of-flows) the direction of the
+      flow is a third invariant part of the tangent bundle over a hyperbolic set, which
+      contains no rest points. A closed orbit is a hyperbolic set if and only if the
+      derivative along the orbit has the simple eigenvalue 1 and no other eigenvalue of
+      absolute value 1. If the whole of a compact manifold is a hyperbolic set, the flow is an
+      [Anosov flow](37-dynamical-systems/128-anosov-flows). The suspension of a smooth
+      diffeomorphism of a compact manifold is an Anosov flow if and only if the diffeomorphism
+      is an Anosov diffeomorphism.
+    - >-
+      A hyperbolic automorphism of a torus can also move a second point along a flow, for a time
+      that depends on the first point. In many cases this
+      [skew product](37-dynamical-systems/144-kolmogorov-skew-products-over-toral-automorphisms)
+      is a K-automorphism, although the flow may have entropy zero.
+    - >-
+      This sub-area is also for invariant manifolds, uniformly, nonuniformly, and partially
+      hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.
 37Exx:
   title: Low-dimensional dynamical systems
-  topics: MSC2020 subjects
+  topics: rotations of the circle, rotation numbers, twist maps of the annulus, and the doubling map
   description: >-
-    Low-dimensional dynamical systems: the sub-area 37Exx of MSC2020 and its subjects.
+    Low-dimensional dynamics in ModernMath: homeomorphisms of the circle, rotation numbers,
+    the three gap theorem, twist maps of the annulus, and the doubling map.
   about:
     - >-
-      This sub-area is for dynamical systems of low dimension: maps of the interval, the
-      circle, and trees, periodic orbits, renormalization, homeomorphisms and flows of
-      surfaces, twist maps, and rotation numbers.
+      A [rotation of the circle](37-dynamical-systems/45-circle-rotations) moves every point
+      by the same angle. If the angle is a rational multiple of the full turn, every orbit is
+      finite; otherwise every orbit is dense in the circle. By the
+      [three gap theorem](37-dynamical-systems/46-three-gap-theorem) the first points of an
+      orbit, however many are taken, cut the circle into arcs of at most three different
+      lengths. A homeomorphism of the circle that preserves the orientation has a
+      [rotation number](37-dynamical-systems/52-rotation-numbers), the average angle by which
+      it turns the points. To count full turns, one passes to a map of the line that commutes
+      with the translation by 1, and this map has a
+      [translation number](37-dynamical-systems/61-translation-numbers).
+    - >-
+      A [twist map](37-dynamical-systems/115-twist-maps) is a homeomorphism of an annulus that
+      preserves the two ends of the annulus and turns every radial segment to the same side.
+      If it preserves an area, then a simple closed curve that goes around the open annulus
+      and is
+      [invariant under the map](37-dynamical-systems/127-invariant-curves-of-twist-maps) is
+      the graph of a function of the angle, by a theorem of Birkhoff.
+    - >-
+      The [doubling map](37-dynamical-systems/53-doubling-map) sends every point of the circle
+      to the point at twice its angle, and it acts on the binary expansion of the angle by
+      deleting the first digit. This sub-area is also for maps of the interval and of trees,
+      renormalization, and homeomorphisms and flows of surfaces.
 37Fxx:
   title: Dynamical systems over complex numbers
   topics: Julia sets, rational maps, and the Mandelbrot set
@@ -168,14 +407,27 @@
       methods, and Kleinian groups as dynamical systems.
 37Gxx:
   title: Local and nonlocal bifurcation theory for dynamical systems
-  topics: MSC2020 subjects
+  topics: period doubling and the fixed-point index
   description: >-
-    Local and nonlocal bifurcation theory for dynamical systems: the sub-area 37Gxx of MSC2020
-    and its subjects.
+    Bifurcation theory in ModernMath: period doubling at the eigenvalue -1, and the signs and
+    fixed-point indices of the orbits that take part in it.
   about:
     - >-
-      This sub-area is for bifurcation theory for dynamical systems: normal forms,
-      bifurcations of singular points, limit cycles, and attractors, and symmetries.
+      Bifurcation theory studies how the orbits of a dynamical system change when a parameter
+      varies. A nondegenerate fixed point or periodic point of a continuously differentiable
+      map [persists](37-dynamical-systems/98-persistence-of-periodic-points) under changes of
+      the map that are small together with their first derivatives.
+    - >-
+      At a [period doubling](37-dynamical-systems/99-period-doubling) a fixed point keeps
+      existing, and an orbit of period two branches off from it. For a family of real
+      functions of class C³ this happens when the derivative at the fixed point passes through
+      -1 with nonzero speed and a certain combination of the second and third derivatives is
+      not 0. In several dimensions the fixed-point index gives a relation between the signs of
+      the determinants det(1 - Q), if none of them is 0, where Q is the derivative of the
+      second iterate at the fixed point, before and after, and at the new orbit.
+    - >-
+      This sub-area is also for normal forms, bifurcations of singular points, limit cycles,
+      and attractors, and symmetries.
 37Hxx:
   title: Random dynamical systems
   topics: MSC2020 subjects
@@ -241,12 +493,24 @@
       meteorology, biology, numerical analysis, control, and economics.
 37Pxx:
   title: Arithmetic and non-Archimedean dynamical systems
-  topics: MSC2020 subjects
+  topics: homogeneous lifts of rational maps, resultants, and good reduction
   description: >-
-    Arithmetic and non-Archimedean dynamical systems: the sub-area 37Pxx of MSC2020 and its
-    subjects.
+    Arithmetic dynamics: rational maps of the projective line over a field, their homogeneous
+    lifts and resultants, and good reduction modulo a prime number.
   about:
     - >-
-      This sub-area is for arithmetic and non-Archimedean dynamical systems: iteration of
-      rational and analytic maps over number fields, local fields, and finite fields, height
-      functions, periodic points, and Berkovich spaces.
+      A rational map of the projective line over a field has a
+      [homogeneous lift](37-dynamical-systems/97-homogeneous-lifts-of-rational-maps): two
+      homogeneous polynomials of the same degree in two variables whose resultant is not 0.
+      The lift can be iterated without denominators, and over an infinite field the map
+      determines it up to a factor.
+    - >-
+      If the coefficients of a lift lie in a valuation ring and its resultant is a unit, then
+      the map has good reduction: it can be reduced to the residue field, and the reduction
+      commutes with evaluation and iteration. A periodic point then reduces to a periodic
+      point, whose minimal period divides that of the point, and a
+      [preperiodic point](37-dynamical-systems/95-preperiodic-points) reduces to a preperiodic
+      point, which can be periodic even if the point is not.
+    - >-
+      This sub-area is also for the iteration of rational and analytic maps over number
+      fields, local fields, and finite fields, height functions, and Berkovich spaces.

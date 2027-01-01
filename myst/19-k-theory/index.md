@@ -1,5 +1,5 @@
 ---
-description: "K-theory: finitely generated projective modules and the Grothendieck group of a ring, its functoriality, and its values for local and semisimple rings."
+description: "K-theory: finitely generated projective modules and the Grothendieck group of a ring, its functoriality, and its values for local and semisimple rings; Burnside rings; and incomplete Mackey functors."
 ---
 
 (sec-about-k-theory)=
@@ -12,7 +12,8 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with ZK.
 
 * [19Axx Grothendieck groups and $K_0$](https://modernmath.com/msc/19Axx/): the
-  Grothendieck group $K_0$ of a ring.
+  Grothendieck group $K_0$ of a ring, the Burnside ring of a finite group, and incomplete
+  Mackey functors.
 * [19Bxx Whitehead groups and $K_1$](https://modernmath.com/msc/19Bxx/): stable range
   conditions, the stability of linear groups, $K_1$ of group rings and orders, and
   congruence subgroup problems.

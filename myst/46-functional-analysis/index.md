@@ -20,7 +20,8 @@ keep it.
   normed and Banach spaces, dual spaces, weak topologies, and reflexivity, Schauder
   bases and their critical ideals, the classical spaces, the structure of subspaces,
   uniform convexity, type and cotype, Asplund spaces and the Radon–Nikodým property,
-  nonseparable spaces, tensor norms, and Banach lattices.
+  nonseparable spaces, tensor norms, and Banach lattices, with free and projective ones,
+  their sums, ideals, and renormings.
 * [46Cxx Inner product spaces and their generalizations, Hilbert spaces](https://modernmath.com/msc/46Cxx/):
   Hilbert spaces, and finite-dimensional inner product spaces.
 * [46Exx Linear function spaces and their duals](https://modernmath.com/msc/46Exx/):
@@ -44,8 +45,8 @@ keep it.
   general theory, representations, Hilbert algebras, and nonselfadjoint subalgebras.
 * [46Lxx Selfadjoint operator algebras ($C^*$-algebras, von Neumann ($W^*$-) algebras, etc.)](https://modernmath.com/msc/46Lxx/):
   C\*-algebras with their functional calculus, positive elements, ideals,
-  representations, states, and tensor products, completely positive maps, Hilbert
-  modules, von Neumann algebras with their types and factors, AF algebras, crossed
+  representations, states, and tensor products, completely positive and completely
+  bounded maps, operator spaces, Hilbert modules, von Neumann algebras with their types, factors, and matrices, AF algebras, crossed
   products, Cartan pairs, derivations and automorphisms with their lengths, and the
   group $K_0$.
 * [46Mxx Methods of category theory in functional analysis](https://modernmath.com/msc/46Mxx/):

@@ -2,7 +2,7 @@
 # Boolean values of formulas of set theory
 
 In a structure a sentence is either true or false. If the elements of a class $D$ are Boolean-valued
-names (Page {prf:ref}`sec-boolean-valued-names`), a sentence of set theory has a value in the
+names (Page [](#sec-boolean-valued-names)), a sentence of set theory has a value in the
 complete Boolean algebra $B$ instead: the connectives are computed in $B$, and the quantifiers range
 over $D$ and become infima and suprema. The value $1$ takes the place of truth, and the elements of
 $B$ between $0$ and $1$ measure to what extent the sentence holds.
@@ -24,7 +24,7 @@ This page contains:
 Formulas, free and bound variables, and substitutions are as in {prf:ref}`def-first-order-formula`:
 only $\bot$, $\to$, and $\forall$ are basic, and the other connectives and $\exists$ are
 abbreviations. On this page $B$ is a complete Boolean algebra, and the conventions of Page
-{prf:ref}`sec-boolean-valued-names` are in force. If $D$ is a proper class, the value of a formula
+[](#sec-boolean-valued-names) are in force. If $D$ is a proper class, the value of a formula
 is defined by a separate definition for each formula, and a statement about all formulas is a
 scheme, which consists of one statement for each formula.
 

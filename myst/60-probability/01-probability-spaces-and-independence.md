@@ -9,22 +9,19 @@ of their probabilities. For example, if a number $x$ in $[0,1)$ is chosen accord
 Lebesgue measure, its binary digits are independent, and each is $0$ or $1$ with probability
 $\frac12$ ({prf:ref}`ex-binary-digits`).
 
-This page contains probability spaces, random variables, and their distributions
-({prf:ref}`def-probability-space` and {prf:ref}`ex-finite-probability-spaces`);
-the description of the distributions on the real line by distribution functions
-({prf:ref}`prop-distribution-functions`); conditional probabilities, with Bayes's
-theorem ({prf:ref}`def-conditional-probability` and
-{prf:ref}`prop-total-probability-bayes`); independence of events, of $\sigma$-algebras,
-and of random variables ({prf:ref}`def-independence`), which is stronger than
-independence in pairs ({prf:ref}`ex-pairwise-independence`); the criterion for independence
-by $\pi$-systems ({prf:ref}`thm-independent-pi-systems`) with its consequences for events and
-random variables ({prf:ref}`cor-independence-criteria` and
-{prf:ref}`prop-independent-blocks`); tail events ({prf:ref}`def-tail-sigma-algebra`);
-the two parts of the Borel–Cantelli lemma ({prf:ref}`thm-borel-cantelli`); and Kolmogorov's
-zero-one law ({prf:ref}`thm-kolmogorov-zero-one`), with the consequence that a random variable
-that depends only on the tail is almost surely constant
-({prf:ref}`cor-tail-measurable-constant`) and an application to random series
-({prf:ref}`ex-random-series`).
+This page contains probability spaces, random variables, and their distributions ({prf:ref}`def-probability-space` and
+{prf:ref}`ex-finite-probability-spaces`); the description of the distributions on the real line by distribution functions
+({prf:ref}`prop-distribution-functions`); conditional probabilities, with Bayes's theorem ({prf:ref}`def-conditional-probability` and
+{prf:ref}`prop-total-probability-bayes`); independence of events, of $\sigma$-algebras, and of random variables
+({prf:ref}`def-independence`), which is stronger than independence in pairs ({prf:ref}`ex-pairwise-independence`); the criterion for
+independence by $\pi$-systems ({prf:ref}`thm-independent-pi-systems`) with its consequences for events and random variables
+({prf:ref}`cor-independence-criteria` and {prf:ref}`prop-independent-blocks`); tail events ({prf:ref}`def-tail-sigma-algebra`); the two
+parts of the Borel–Cantelli lemma ({prf:ref}`thm-borel-cantelli`); Kolmogorov's zero-one law ({prf:ref}`thm-kolmogorov-zero-one`), with the
+consequence that a random variable that depends only on the tail is almost surely constant ({prf:ref}`cor-tail-measurable-constant`) and an
+application to random series ({prf:ref}`ex-random-series`); exchangeable events, among which are all tail events
+({prf:ref}`def-exchangeable-event` and {prf:ref}`prop-tail-events-are-exchangeable`); and the Hewitt–Savage zero-one law
+({prf:ref}`thm-hewitt-savage`), with a form for sets that depend on a parameter ({prf:ref}`cor-exchangeable-sets-with-a-parameter`) and
+examples ({prf:ref}`ex-exchangeable-events`).
 
 **Conventions.** Measurable spaces, measures, and generated $\sigma$-algebras are those of
 [](#sec-measures-and-extension). For random variables $X$ and $Y$ and a set $B$, the event
@@ -104,8 +101,9 @@ function $F$.
 :::{prf:definition} Conditional probability
 :label: def-conditional-probability
 
-Let $(\Omega,\mathcal{F},P)$ be a probability space and let $B$ be an event with $P(B)>0$. The
-*conditional probability* of an event $A$ given $B$ is
+Let $(\Omega,\mathcal{F},P)$ be a probability space and let $B$ be an event with $P(B)>0$. The *conditional probability* of an event $A$
+given $B$ is
+
 $$
 P(A\mid B)=\frac{P(A\cap B)}{P(B)} .
 $$
@@ -123,8 +121,9 @@ event.
 
 1. $P(A)=\sum_nP(A\mid B_n)P(B_n)$.
 1. If $P(A)>0$, then for every $k$
+
    $$
-   P(B_k\mid A)=\frac{P(A\mid B_k)P(B_k)}{\sum_nP(A\mid B_n)P(B_n)} .
+     P(B_k\mid A)=\frac{P(A\mid B_k)P(B_k)}{\sum_nP(A\mid B_n)P(B_n)} .
    $$
 :::
 
@@ -143,16 +142,16 @@ $A\cap B_n$; this gives (1). In (2) the numerator is $P(A\cap B_k)$, and the den
 Let $(\Omega,\mathcal{F},P)$ be a probability space and $I$ a set.
 
 1. A family $(\mathcal{C}_i)_{i\in I}$ of subsets of $\mathcal{F}$ is *independent* if
+
    $$
-   P\Big(\bigcap_{i\in J}A_i\Big)=\prod_{i\in J}P(A_i)
+     P\Big(\bigcap_{i\in J}A_i\Big)=\prod_{i\in J}P(A_i)
    $$
+
    for every nonempty finite subset $J$ of $I$ and all $A_i\in\mathcal{C}_i$ with $i\in J$.
-1. A family $(A_i)_{i\in I}$ of events is *independent* if the family of the sets
-   $\{A_i\}$ is independent, that is, if $P(\bigcap_{i\in J}A_i)=\prod_{i\in J}P(A_i)$ for every
-   nonempty finite subset $J$ of $I$.
-1. A family $(X_i)_{i\in I}$ of random variables on $\Omega$, with values in measurable spaces
-   that may depend on $i$, is *independent* if the family of the $\sigma$-algebras
-   $\sigma(X_i)$ is independent.
+1. A family $(A_i)_{i\in I}$ of events is *independent* if the family of the sets $\{A_i\}$ is independent, that is, if $P(\bigcap_{i\in
+   J}A_i)=\prod_{i\in J}P(A_i)$ for every nonempty finite subset $J$ of $I$.
+1. A family $(X_i)_{i\in I}$ of random variables on $\Omega$, with values in measurable spaces that may depend on $i$, is *independent* if
+   the family of the $\sigma$-algebras $\sigma(X_i)$ is independent.
 :::
 
 A family is independent if and only if each of its finite subfamilies is, and it remains independent
@@ -179,24 +178,22 @@ $(\sigma(\mathcal{C}_i))_{i\in I}$ is independent.
 :::
 
 :::{prf:proof}
-Independence concerns finite subfamilies only, so let $I=\{1,\dots,n\}$. We can add the set $\Omega$
-to each $\mathcal{C}_i$: it remains a $\pi$-system, the $\sigma$-algebra $\sigma(\mathcal{C}_i)$ does
-not change ({prf:ref}`prop-generated-sigma-algebra`(1)), and the family remains independent, since the sets equal to $\Omega$ can be omitted from
-the intersection and from the product. When $\Omega\in\mathcal{C}_i$ for every $i$, the family is
-independent if and only if, for all $A_1\in\mathcal{C}_1,\dots,A_n\in\mathcal{C}_n$,
+Independence concerns finite subfamilies only, so let $I=\{1,\dots,n\}$. We can add the set $\Omega$ to each $\mathcal{C}_i$: it remains a
+$\pi$-system, the $\sigma$-algebra $\sigma(\mathcal{C}_i)$ does not change ({prf:ref}`prop-generated-sigma-algebra`(1)), and the family
+remains independent, since the sets equal to $\Omega$ can be omitted from the intersection and from the product. When
+$\Omega\in\mathcal{C}_i$ for every $i$, the family is independent if and only if, for all $A_1\in\mathcal{C}_1,\dots,A_n\in\mathcal{C}_n$,
+
 $$
 P(A_1\cap\cdots\cap A_n)=P(A_1)\cdots P(A_n).
 $$
-Fix $A_2\in\mathcal{C}_2,\dots,A_n\in\mathcal{C}_n$, let $D=A_2\cap\cdots\cap A_n$, and let
-$\mathcal{D}$ be the set of the events $A$ with $P(A\cap D)=P(A)P(D)$. It contains $\Omega$. If
-$A\in\mathcal{D}$, then
-$P((\Omega\setminus A)\cap D)=P(D)-P(A\cap D)=P(\Omega\setminus A)P(D)$; and $\mathcal{D}$ is closed
-under unions of disjoint sequences by countable additivity. So $\mathcal{D}$ is a Dynkin system.
-Since $P(D)=P(A_2)\cdots P(A_n)$, it contains $\mathcal{C}_1$, and by {prf:ref}`thm-pi-lambda` it
-contains $\sigma(\mathcal{C}_1)$. Therefore
-$\sigma(\mathcal{C}_1),\mathcal{C}_2,\dots,\mathcal{C}_n$ are independent. They are $\pi$-systems that
-contain $\Omega$, so the same argument applies to the second of them, and after $n$ steps we find that
-$\sigma(\mathcal{C}_1),\dots,\sigma(\mathcal{C}_n)$ are independent.
+
+Fix $A_2\in\mathcal{C}_2,\dots,A_n\in\mathcal{C}_n$, let $D=A_2\cap\cdots\cap A_n$, and let $\mathcal{D}$ be the set of the events $A$ with
+$P(A\cap D)=P(A)P(D)$. It contains $\Omega$. If $A\in\mathcal{D}$, then $P((\Omega\setminus A)\cap D)=P(D)-P(A\cap D)=P(\Omega\setminus
+A)P(D)$; and $\mathcal{D}$ is closed under unions of disjoint sequences by countable additivity. So $\mathcal{D}$ is a Dynkin system. Since
+$P(D)=P(A_2)\cdots P(A_n)$, it contains $\mathcal{C}_1$, and by {prf:ref}`thm-pi-lambda` it contains $\sigma(\mathcal{C}_1)$. Therefore
+$\sigma(\mathcal{C}_1),\mathcal{C}_2,\dots,\mathcal{C}_n$ are independent. They are $\pi$-systems that contain $\Omega$, so the same
+argument applies to the second of them, and after $n$ steps we find that $\sigma(\mathcal{C}_1),\dots,\sigma(\mathcal{C}_n)$ are
+independent.
 :::
 
 :::{prf:corollary} Independence of events and of real random variables
@@ -204,12 +201,12 @@ $\sigma(\mathcal{C}_1),\dots,\sigma(\mathcal{C}_n)$ are independent.
 
 Let $(\Omega,\mathcal{F},P)$ be a probability space.
 
-1. If $(A_i)_{i\in I}$ is an independent family of events, then so is every family
-   $(B_i)_{i\in I}$ in which each $B_i$ is $A_i$ or $\Omega\setminus A_i$.
-1. Real random variables $X_1,\dots,X_n$ on $\Omega$ are independent if and only if, for all
-   $x_1,\dots,x_n\in\mathbb{R}$,
+1. If $(A_i)_{i\in I}$ is an independent family of events, then so is every family $(B_i)_{i\in I}$ in which each $B_i$ is $A_i$ or
+   $\Omega\setminus A_i$.
+1. Real random variables $X_1,\dots,X_n$ on $\Omega$ are independent if and only if, for all $x_1,\dots,x_n\in\mathbb{R}$,
+
    $$
-   P(X_1\leq x_1,\dots,X_n\leq x_n)=P(X_1\leq x_1)\cdots P(X_n\leq x_n).
+     P(X_1\leq x_1,\dots,X_n\leq x_n)=P(X_1\leq x_1)\cdots P(X_n\leq x_n).
    $$
 :::
 
@@ -242,17 +239,17 @@ Let $(\Omega,\mathcal{F},P)$ be a probability space.
 :::
 
 :::{prf:proof}
-(1) Let $\mathcal{C}_k$ be the set of the events $\bigcap_{i\in J}A_i$, where $J$ is a nonempty finite
-subset of $I_k$ and $A_i\in\mathcal{A}_i$. It is a $\pi$-system, because each $\mathcal{A}_i$ is closed
-under intersections of two sets and contains $\Omega$. It contains $\mathcal{A}_i$ for every
-$i\in I_k$ and is contained in $\sigma(\bigcup_{i\in I_k}\mathcal{A}_i)$, so it generates this
-$\sigma$-algebra. Take finitely many distinct $k_1,\dots,k_m$ in $K$ and events
-$C_r=\bigcap_{i\in J_r}A_i$ in $\mathcal{C}_{k_r}$. The sets $J_1,\dots,J_m$ are disjoint, so
+(1) Let $\mathcal{C}_k$ be the set of the events $\bigcap_{i\in J}A_i$, where $J$ is a nonempty finite subset of $I_k$ and
+$A_i\in\mathcal{A}_i$. It is a $\pi$-system, because each $\mathcal{A}_i$ is closed under intersections of two sets and contains $\Omega$.
+It contains $\mathcal{A}_i$ for every $i\in I_k$ and is contained in $\sigma(\bigcup_{i\in I_k}\mathcal{A}_i)$, so it generates this
+$\sigma$-algebra. Take finitely many distinct $k_1,\dots,k_m$ in $K$ and events $C_r=\bigcap_{i\in J_r}A_i$ in $\mathcal{C}_{k_r}$. The sets
+$J_1,\dots,J_m$ are disjoint, so
+
 $$
 P(C_1\cap\cdots\cap C_m)=\prod_{r=1}^m\prod_{i\in J_r}P(A_i)=\prod_{r=1}^mP(C_r).
 $$
-So the family $(\mathcal{C}_k)_{k\in K}$ is independent, and {prf:ref}`thm-independent-pi-systems`
-applies.
+
+So the family $(\mathcal{C}_k)_{k\in K}$ is independent, and {prf:ref}`thm-independent-pi-systems` applies.
 
 (2) We have $\{f_i\circ X_i\in B\}=\{X_i\in f_i^{-1}(B)\}$, so
 $\sigma(f_i\circ X_i)\subseteq\sigma(X_i)$.
@@ -267,17 +264,20 @@ $\sigma(f_i\circ X_i)\subseteq\sigma(X_i)$.
 Let $(\Omega,\mathcal{F},P)$ be a probability space.
 
 1. The *limit superior* of a sequence $A_1,A_2,\dots$ of events is the event
+
    $$
-   \limsup_nA_n=\bigcap_{n\geq1}\bigcup_{m\geq n}A_m .
+     \limsup_nA_n=\bigcap_{n\geq1}\bigcup_{m\geq n}A_m .
    $$
+
    It is the set of the points that are in $A_n$ for infinitely many $n$.
-1. The *tail $\sigma$-algebra* of a sequence $\mathcal{A}_1,\mathcal{A}_2,\dots$ of
-   $\sigma$-algebras contained in $\mathcal{F}$ is
+1. The *tail $\sigma$-algebra* of a sequence $\mathcal{A}_1,\mathcal{A}_2,\dots$ of $\sigma$-algebras contained in $\mathcal{F}$ is
+
    $$
-   \mathcal{T}=\bigcap_{n\geq1}\sigma\Big(\bigcup_{m\geq n}\mathcal{A}_m\Big),
+     \mathcal{T}=\bigcap_{n\geq1}\sigma\Big(\bigcup_{m\geq n}\mathcal{A}_m\Big),
    $$
-   and its members are the *tail events* of the sequence. For a sequence $X_1,X_2,\dots$ of random
-   variables one takes $\mathcal{A}_n=\sigma(X_n)$.
+
+   and its members are the *tail events* of the sequence. For a sequence $X_1,X_2,\dots$ of random variables one takes
+   $\mathcal{A}_n=\sigma(X_n)$.
 :::
 
 If $A_n\in\mathcal{A}_n$ for every $n$, then $\limsup_nA_n$ is a tail event of the sequence
@@ -298,15 +298,16 @@ Let $A_1,A_2,\dots$ be events of a probability space $(\Omega,\mathcal{F},P)$.
 (1) For every $n$ the event $\limsup_kA_k$ is contained in $\bigcup_{m\geq n}A_m$, so
 $P(\limsup_kA_k)\leq\sum_{m\geq n}P(A_m)$, and the right-hand side tends to $0$ as $n\to\infty$.
 
-(2) By {prf:ref}`cor-independence-criteria`(1) the complements of the events $A_n$ are independent.
-As $1-x\leq e^{-x}$ for every real $x$, for $n\leq N$ we have
+(2) By {prf:ref}`cor-independence-criteria`(1) the complements of the events $A_n$ are independent. As $1-x\leq e^{-x}$ for every real $x$,
+for $n\leq N$ we have
+
 $$
 P\Big(\bigcap_{m=n}^N(\Omega\setminus A_m)\Big)=\prod_{m=n}^N(1-P(A_m))
 \leq\exp\Big(-\sum_{m=n}^NP(A_m)\Big),
 $$
-and the right-hand side tends to $0$ as $N\to\infty$. So
-$P(\bigcap_{m\geq n}(\Omega\setminus A_m))=0$ for every $n$. The complement of $\limsup_nA_n$ is the
-union of these null sets over $n$, so it is a null set.
+
+and the right-hand side tends to $0$ as $N\to\infty$. So $P(\bigcap_{m\geq n}(\Omega\setminus A_m))=0$ for every $n$. The complement of
+$\limsup_nA_n$ is the union of these null sets over $n$, so it is a null set.
 :::
 
 Independence is needed in (2): if $A_n=A$ for every $n$, where $0<P(A)<1$, then
@@ -349,20 +350,19 @@ and $P(X<c)=\lim_nF(c-1/n)=0$. So $P(X=c)=F(c)-P(X<c)=1$.
 :::{prf:example} Convergence of random series
 :label: ex-random-series
 
-Let $X_1,X_2,\dots$ be independent real random variables. The probability that the series
-$\sum_nX_n$ converges is $0$ or $1$. To see this, let $\mathcal{G}$ be a $\sigma$-algebra on $\Omega$, and let
-$X$ and $Y$ be real functions on $\Omega$ that are measurable with respect to $\mathcal{G}$. Then $X+Y$ is
-measurable with respect to $\mathcal{G}$. Indeed $\{X+Y<a\}$ is the union of the sets
-$\{X<q\}\cap\{Y<a-q\}$ over the rational numbers $q$, and $\{X+Y\leq a\}$ is the intersection of the sets
-$\{X+Y<a+1/j\}$ with $j\geq1$; so these sets are in $\mathcal{G}$, and this is enough by
-{prf:ref}`prop-generated-sigma-algebra`(2) and {prf:ref}`prop-measurable-maps`(2). For every
-$n$ the convergence of the series does not depend on its first $n-1$ terms, so by Cauchy's criterion the event that it converges is
+Let $X_1,X_2,\dots$ be independent real random variables. The probability that the series $\sum_nX_n$ converges is $0$ or $1$. To see this,
+let $\mathcal{G}$ be a $\sigma$-algebra on $\Omega$, and let $X$ and $Y$ be real functions on $\Omega$ that are measurable with respect to
+$\mathcal{G}$. Then $X+Y$ is measurable with respect to $\mathcal{G}$. Indeed $\{X+Y<a\}$ is the union of the sets $\{X<q\}\cap\{Y<a-q\}$
+over the rational numbers $q$, and $\{X+Y\leq a\}$ is the intersection of the sets $\{X+Y<a+1/j\}$ with $j\geq1$; so these sets are in
+$\mathcal{G}$, and this is enough by {prf:ref}`prop-generated-sigma-algebra`(2) and {prf:ref}`prop-measurable-maps`(2). For every $n$ the
+convergence of the series does not depend on its first $n-1$ terms, so by Cauchy's criterion the event that it converges is
+
 $$
 \bigcap_{k\geq1}\ \bigcup_{M\geq n}\ \bigcap_{N>M}\Big\{\Big|\sum_{m=M+1}^NX_m\Big|\leq\frac1k\Big\},
 $$
-which is in $\mathcal{G}=\sigma(\bigcup_{m\geq n}\sigma(X_m))$, since the finite sums in it are measurable
-with respect to $\mathcal{G}$. So it is a tail event, and
-{prf:ref}`thm-kolmogorov-zero-one` applies.
+
+which is in $\mathcal{G}=\sigma(\bigcup_{m\geq n}\sigma(X_m))$, since the finite sums in it are measurable with respect to $\mathcal{G}$. So
+it is a tail event, and {prf:ref}`thm-kolmogorov-zero-one` applies.
 :::
 
 :::{prf:example} Binary digits
@@ -386,6 +386,183 @@ $d_{km+1},\dots,d_{km+k}$ form $w$. These events are independent by
 {prf:ref}`thm-borel-cantelli`(2) almost surely infinitely many of them occur. As there are countably
 many such $w$, almost every number in $[0,1)$ contains every finite sequence of zeros and ones
 infinitely often among its binary digits.
+:::
+
+(sec-exchangeable-events)=
+## Exchangeable events
+
+Kolmogorov's zero-one law concerns events that do not depend on any finite number of the random variables. A larger class consists of the
+events that do not change if finitely many of the variables are permuted, such as the event that infinitely many partial sums of a sequence
+are equal to $0$. If the variables are independent and have the same distribution, these events have probability $0$ or $1$ as well.
+
+:::{prf:definition} Exchangeable events
+:label: def-exchangeable-event
+
+Let $I$ be a set, let $(S,\mathcal{S})$ be a measurable space, and let $\mathcal{S}^I$ be the product $\sigma$-algebra on the set $S^I$ of
+the families $x=(x_i)_{i\in I}$ in $S$. A *finite permutation* of $I$ is a bijection $\pi\colon I\to I$ with $\pi(i)=i$ for all but finitely
+many $i\in I$. For such $\pi$ and for $x\in S^I$ let $x\circ\pi=(x_{\pi(i)})_{i\in I}$.
+
+1. A set $A\in\mathcal{S}^I$ is *exchangeable*, or *symmetric*, if $\{x\in S^I:x\circ\pi\in A\}=A$ for every finite permutation $\pi$ of
+   $I$.
+1. Let $X=(X_i)_{i\in I}$ be a family of random variables with values in $S$ on a probability space. An event is *exchangeable* for the
+   family $X$ if it has the form $\{X\in A\}$ for an exchangeable set $A\in\mathcal{S}^I$.
+:::
+
+The maps $x\mapsto x\circ\pi$ and $\omega\mapsto X(\omega)=(X_i(\omega))_{i\in I}$ into $S^I$ are measurable, since their coordinates are
+({prf:ref}`prop-maps-into-products`(1)).
+
+:::{prf:proposition} Exchangeable events and tail events
+:label: prop-tail-events-are-exchangeable
+
+Let $(S,\mathcal{S})$ be a measurable space.
+
+1. Let $I$ be a set. The exchangeable sets in $\mathcal{S}^I$ form a $\sigma$-algebra on $S^I$. If $X=(X_i)_{i\in I}$ is a family of random
+   variables with values in $S$ on a probability space $(\Omega,\mathcal{F},P)$, then the events that are exchangeable for $X$ form a
+   $\sigma$-algebra on $\Omega$.
+1. Let $X_1,X_2,\dots$ be random variables with values in $S$ on a probability space. Every tail event of this sequence is exchangeable for
+   it.
+:::
+
+:::{prf:proof}
+(1) For one finite permutation $\pi$ the sets $A\subseteq S^I$ with $\{x:x\circ\pi\in A\}=A$ form a $\sigma$-algebra, because preimages
+commute with complements and unions. The $\sigma$-algebra of the exchangeable sets is the intersection of these $\sigma$-algebras and of
+$\mathcal{S}^I$. The second claim follows from the first one by {prf:ref}`prop-measurable-maps`(3).
+
+(2) Let $I=\{1,2,\dots\}$ and $X=(X_i)_{i\in I}$. For $n\geq1$ let $\mathcal{T}_n$ be the $\sigma$-algebra on $S^I$ that is generated by the
+sets $\{x:x_m\in B\}$ with $m\geq n$ and $B\in\mathcal{S}$. Let $A\in\mathcal{T}_n$, and let $x,y\in S^I$ satisfy $x_m=y_m$ for all $m\geq
+n$. Then $x\in A$ if and only if $y\in A$; indeed the subsets $A$ of $S^I$ for which this holds for all such $x$ and $y$ form a
+$\sigma$-algebra that contains the generators of $\mathcal{T}_n$.
+
+Let $E$ be a tail event. For every $n$ it belongs to $\sigma(\bigcup_{m\geq n}\sigma(X_m))$. By {prf:ref}`prop-measurable-maps`(3) this
+$\sigma$-algebra consists of the events $\{X\in A\}$ with $A\in\mathcal{T}_n$. So for every $n$ there is $A_n\in\mathcal{T}_n$ with
+$E=\{X\in A_n\}$. Let $A=\bigcap_{k\geq1}\bigcup_{n\geq k}A_n$ be the set of the points that lie in $A_n$ for infinitely many $n$. Then
+$A\in\mathcal{S}^I$ and $E=\{X\in A\}$. Let $\pi$ be a finite permutation of $I$. There is $k$ with $\pi(m)=m$ for all $m\geq k$. For $n\geq
+k$ the points $x$ and $x\circ\pi$ have the same coordinates with the indices $m\geq n$, and so $x\in A_n$ if and only if $x\circ\pi\in A_n$.
+Hence $x\in A$ if and only if $x\circ\pi\in A$, and $A$ is exchangeable.
+:::
+
+:::{prf:theorem} Hewitt–Savage zero-one law
+:label: thm-hewitt-savage
+
+Let $I$ be an infinite set, and let $X=(X_i)_{i\in I}$ be an independent family of random variables on a probability space
+$(\Omega,\mathcal{F},P)$ that have values in the same measurable space $(S,\mathcal{S})$ and all have the same distribution. Let
+$A\in\mathcal{S}^I$ be a set such that
+
+$$
+P\big(\{X\in A\}\mathbin{\triangle}\{X\circ\pi\in A\}\big)=0
+$$
+
+for every finite permutation $\pi$ of $I$, where $X\circ\pi=(X_{\pi(i)})_{i\in I}$. Then $P(X\in A)=0$ or $P(X\in A)=1$. In particular
+$P(E)=0$ or $P(E)=1$ for every event $E$ that is exchangeable for $X$.
+:::
+
+:::{prf:proof}
+Let $\mu$ be the common distribution of the $X_i$, and let $\pi$ be a finite permutation of $I$. The family $X\circ\pi$ is independent,
+because for a finite set $J\subseteq I$ the condition for the variables $X_{\pi(i)}$ with $i\in J$ is the condition for the variables $X_i$
+with $i\in\pi(J)$. So by {prf:ref}`thm-independent-variables-and-products`(1) both $X$ and $X\circ\pi$ have the distribution
+$\mu^I=\bigotimes_{i\in I}\mu$.
+
+Let $\varepsilon>0$. The measurable cylinders form an algebra that generates $\mathcal{S}^I$ ({prf:ref}`prop-measurable-cylinders`(1)). So
+by {prf:ref}`thm-approximation-by-generators` there are a finite set $J\subseteq I$, which we may take to be nonempty, and a measurable set
+$B\subseteq S^J$ such that the set $C=\{x\in S^I:(x_i)_{i\in J}\in B\}$ satisfies $\mu^I(A\mathbin{\triangle}C)<\varepsilon$. Since $I$ is
+infinite, there is an injective map $\varphi\colon J\to I\setminus J$. Let $\pi$ be the finite permutation of $I$ that exchanges $i$ and
+$\varphi(i)$ for every $i\in J$ and fixes all other elements of $I$. The event $\{X\in C\}$ depends only on the variables $X_i$ with $i\in
+J$, and the event $\{X\circ\pi\in C\}$ only on those with $i\in\varphi(J)$. As $J$ and $\varphi(J)$ are disjoint, the two events are
+independent by {prf:ref}`prop-independent-blocks`(1). They have the same probability $q=\mu^I(C)$, so their intersection has probability
+$q^2$.
+
+Let $p=P(X\in A)=\mu^I(A)$. Then $|p-q|<\varepsilon$. The event $\{X\in A\}$ differs from $\{X\in C\}$ by an event of probability less than
+$\varepsilon$. Up to a null set it is $\{X\circ\pi\in A\}$, and this event differs from $\{X\circ\pi\in C\}$ by an event of probability
+$\mu^I(A\mathbin{\triangle}C)<\varepsilon$. So $\{X\in A\}$ differs from $\{X\in C\}\cap\{X\circ\pi\in C\}$ by an event of probability less
+than $2\varepsilon$, and $|p-q^2|<2\varepsilon$. Moreover $|q^2-p^2|\leq2|q-p|<2\varepsilon$. Hence $|p-p^2|<4\varepsilon$ for every
+$\varepsilon>0$, so $p=p^2$, and $p$ is $0$ or $1$.
+
+If $E$ is exchangeable for $X$, then $E=\{X\in A\}$ for an exchangeable set $A$. For this set the events $\{X\circ\pi\in A\}$ and $\{X\in
+A\}$ are equal for every finite permutation $\pi$, and the first part applies.
+:::
+
+For a sequence of independent random variables that all have the same distribution, the theorem contains Kolmogorov's zero-one law, by
+{prf:ref}`prop-tail-events-are-exchangeable`(2). In terms of group actions it says that the group of the finite permutations acts
+ergodically on $S^I$ with the product measure; compare {prf:ref}`ex-generalised-bernoulli-actions`(4). If a set also depends on a parameter
+that the permutations do not change, then, up to a null set, it depends on the parameter alone.
+
+:::{prf:corollary} Exchangeable sets with a parameter
+:label: cor-exchangeable-sets-with-a-parameter
+
+Let $I$ be an infinite set, let $(S,\mathcal{S},\mu)$ be a probability space with the product measure $\mu^I=\bigotimes_{i\in I}\mu$ on
+$(S^I,\mathcal{S}^I)$, and let $(Z,\mathcal{Z},\zeta)$ be a $\sigma$-finite measure space. Let $A\in\mathcal{Z}\otimes\mathcal{S}^I$ be a
+set such that, for every finite permutation $\pi$ of $I$,
+
+$$
+(\zeta\otimes\mu^I)\big(A\mathbin{\triangle}\{(z,x)\in Z\times S^I:(z,x\circ\pi)\in A\}\big)=0 .
+$$
+
+Then there is a set $B\in\mathcal{Z}$ with $(\zeta\otimes\mu^I)\big(A\mathbin{\triangle}(B\times S^I)\big)=0$.
+:::
+
+:::{prf:proof}
+For $z\in Z$ let $A_z=\{x\in S^I:(z,x)\in A\}$ be the section of $A$. It belongs to $\mathcal{S}^I$ ({prf:ref}`prop-maps-into-products`(3)).
+For a finite permutation $\pi$ the map $(z,x)\mapsto(z,x\circ\pi)$ is measurable ({prf:ref}`prop-maps-into-products`(1)), and so is the set
+in the hypothesis. The measure $\zeta$ is s-finite ({prf:ref}`prop-s-finite-measures`(1)), so by {prf:ref}`prop-null-sets-in-products`(1) a
+measurable subset of $Z\times S^I$ is a null set of $\zeta\otimes\mu^I$ if and only if almost all its sections are null sets of $\mu^I$.
+
+Suppose first that $I$ is countable. Then there are only countably many finite permutations of $I$, because $I$ has only countably many
+finite subsets. The section at $z$ of the set in the hypothesis is $A_z\mathbin{\triangle}\{x:x\circ\pi\in A_z\}$. So for almost every $z\in
+Z$ this is a null set of $\mu^I$ for every finite permutation $\pi$ of $I$. The coordinates $x\mapsto x_i$ on the probability space
+$(S^I,\mathcal{S}^I,\mu^I)$ form an independent family of random variables with the distribution $\mu$
+({prf:ref}`thm-independent-variables-and-products`(2)). Hence $\mu^I(A_z)\in\{0,1\}$ for almost every $z\in Z$ by
+{prf:ref}`thm-hewitt-savage`. The function $z\mapsto\mu^I(A_z)$ is measurable ({prf:ref}`lem-measures-of-sections`), and so the set
+$B=\{z\in Z:\mu^I(A_z)=1\}$ belongs to $\mathcal{Z}$. The section of $A\mathbin{\triangle}(B\times S^I)$ at $z$ is $S^I\setminus A_z$ for
+$z\in B$, and $A_z$ for $z\notin B$. So it is a null set for almost every $z$, and the claim follows.
+
+Now let $I$ be arbitrary. The space $Z\times S^I$ is a product of measurable spaces, with the elements of $I$ and one further element as
+indices; the two $\sigma$-algebras agree, because a map into $Z\times S^I$ is measurable for either of them if and only if all its
+coordinates are ({prf:ref}`prop-maps-into-products`(1)). By {prf:ref}`prop-measurable-cylinders`(2) there are a countable set $J\subseteq I$
+and a set $A'\in\mathcal{Z}\otimes\mathcal{S}^J$ such that $A=\varrho^{-1}(A')$ for the map $\varrho\colon Z\times S^I\to Z\times S^J$ with
+$\varrho(z,x)=(z,(x_i)_{i\in J})$. We may enlarge $J$, and so we assume that $J$ is infinite. The image of $\mu^I$ under
+$x\mapsto(x_i)_{i\in J}$ is $\mu^J$ ({prf:ref}`prop-rules-for-infinite-products`(2)). Therefore
+$(\zeta\otimes\mu^I)(\varrho^{-1}(E))=(\zeta\otimes\mu^J)(E)$ for every $E\in\mathcal{Z}\otimes\mathcal{S}^J$, because the section of
+$\varrho^{-1}(E)$ at $z$ is the preimage of the section $E_z$. A finite permutation $\pi$ of $J$ extends to a finite permutation $\pi'$ of
+$I$ that fixes the elements of $I\setminus J$, and $\varrho(z,x\circ\pi')=(z,y\circ\pi)$ if $\varrho(z,x)=(z,y)$. So the preimage under
+$\varrho$ of $A'\mathbin{\triangle}\{(z,y):(z,y\circ\pi)\in A'\}$ is $A\mathbin{\triangle}\{(z,x):(z,x\circ\pi')\in A\}$, a null set. By the
+first part, for $J$ and $A'$, there is a set $B\in\mathcal{Z}$ such that $A'\mathbin{\triangle}(B\times S^J)$ is a null set of
+$\zeta\otimes\mu^J$. Its preimage under $\varrho$ is $A\mathbin{\triangle}(B\times S^I)$.
+:::
+
+:::{prf:example} Events that are exchangeable
+:label: ex-exchangeable-events
+
+1. Let $X_1,X_2,\dots$ be independent real random variables with the same distribution, and let $B\subseteq\mathbb{R}$ be a Borel set. The
+   event that $X_1+\dots+X_n\in B$ for infinitely many $n$ is exchangeable for the sequence, and its probability is $0$ or $1$.
+1. Let $\Omega$ be the set of all sequences $(\omega_1,\omega_2,\dots)$ in $\{-1,1\}$, with the product of the measures that give the
+   probability $\frac12$ to $-1$ and to $1$, and let $X_n(\omega)=\omega_n$. The event that $X_1+\dots+X_n=0$ for infinitely many $n$ is
+   exchangeable for the sequence by (1), but it is not a tail event.
+1. The hypothesis in {prf:ref}`thm-hewitt-savage` that all $X_i$ have the same distribution cannot be omitted. Let $X_1$ have the values $0$
+   and $1$, each with probability $\frac12$, and let $X_n=0$ for $n\geq2$. These random variables are independent. The event that $X_n=1$
+   for some $n$ is exchangeable, and it has probability $\frac12$.
+1. The hypothesis that $I$ is infinite cannot be omitted. For $I=\{1,2\}$ let $X_1$ and $X_2$ be the results of two tosses of a fair coin.
+   The event that $X_1=X_2$ is exchangeable, and it has probability $\frac12$.
+:::
+
+:::{prf:proof}
+(1) Let $I=\{1,2,\dots\}$. The set $A_n=\{x\in\mathbb{R}^I:x_1+\dots+x_n\in B\}$ is measurable by
+{prf:ref}`prop-operations-on-measurable-functions`(4), and so is the set $A$ of the points that lie in $A_n$ for infinitely many $n$. Let
+$\pi$ be a finite permutation of $I$, and let $k$ be such that $\pi(m)=m$ for all $m\geq k$. For $n\geq k$ the permutation $\pi$ maps
+$\{1,\dots,n\}$ onto itself, so the sum of the first $n$ coordinates is the same for $x$ and for $x\circ\pi$. So $x\in A_n$ if and only if
+$x\circ\pi\in A_n$. Hence $A$ is exchangeable, and {prf:ref}`thm-hewitt-savage` applies.
+
+(2) The variables are independent and have the same distribution ({prf:ref}`thm-independent-variables-and-products`(2)), so (1) applies.
+Suppose that the event $E$ is a tail event. Then it belongs to the $\sigma$-algebra generated by $X_2,X_3,\dots$. The sets
+$F\subseteq\Omega$ such that $\omega\in F$ if and only if $\omega'\in F$, whenever $\omega$ and $\omega'$ differ only in the first member,
+form a $\sigma$-algebra for which $X_2,X_3,\dots$ are measurable. So $E$ has this property. The partial sums of $\omega=(1,-1,1,-1,1,\dots)$
+are $1,0,1,0,\dots$, so $\omega\in E$. The partial sums of $\omega'=(-1,-1,1,-1,1,\dots)$ are $-1,-2,-1,-2,\dots$, so $\omega'\notin E$.
+This is a contradiction.
+
+(3) For $n\geq2$ the events of $\sigma(X_n)$ are $\varnothing$ and $\Omega$. In the product formula of {prf:ref}`def-independence` both
+sides are $0$ if one of the events is $\varnothing$, and events that are equal to $\Omega$ can be omitted from both sides. So the variables
+are independent. The set $\{x:x_n=1\text{ for some }n\}$ is exchangeable. The event is $\{X_1=1\}$.
+
+(4) The set $\{x\in\{0,1\}^2:x_1=x_2\}$ is exchangeable, and $P(X_1=X_2)=\frac14+\frac14$.
 :::
 
 % history
@@ -421,15 +598,26 @@ if the probability of an event defined by a sequence of random variables does no
 of the first $n$ variables are given, for every $n$, then it is zero or one
 (Appendix, pp. 69–70 of {cite}`Kolmogorov1950`).
 
-The text follows Section 4 of the book of Billingsley {cite:p}`Billingsley1995`, Chapter 4 of the book of
-Williams {cite:p}`Williams1991`, and, for the proof of the zero-one law, Chapter 4 of the book of Kallenberg
-{cite:p}`Kallenberg2021`.
+The zero-one law for exchangeable events is later. Kallenberg attributes it to the paper of Hewitt and Savage of 1955
+{cite:p}`HewittSavage1955`, which also has, for general spaces of values, the theorem of de Finetti on the sequences whose distribution does
+not change under permutations (pp. 855–856, and p. 878 with note 47 of {cite}`Kallenberg2021`). We have not seen this paper. Kallenberg
+states the law for sequences and for exactly invariant sets (Theorem 4.15, p. 91 of {cite}`Kallenberg2021`), and the proof here is his, with
+sets that are invariant up to null sets and with an arbitrary infinite set of indices.
+
+The text follows Section 4 of the book of Billingsley {cite:p}`Billingsley1995`, Chapter 4 of the book of Williams {cite:p}`Williams1991`,
+and, for the proofs of the two zero-one laws, Chapter 4 of the book of Kallenberg {cite:p}`Kallenberg2021`.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, to the files `Independence/Basic.lean` and
-`Independence/ZeroOne.lean` (by Rémy Degenne), `BorelCantelli.lean` (by Kexing Ying),
-`CDF.lean` (by Rémy Degenne), and `ConditionalProbability.lean` (by Rishikesh Vaishnav) of
-the directory `Mathlib/Probability`. Mathlib defines independence for Markov kernels and obtains
-that of events, $\sigma$-algebras, and random variables as a special case. It proves the second part of
-the Borel–Cantelli lemma from a theorem on martingales, and the first part for every measure.
+The formalisation links on this page point to Mathlib and, for exchangeable events, to Tau Ceti. The links to Mathlib point to the files
+`Independence/Basic.lean` and `Independence/ZeroOne.lean` (by Rémy Degenne), `BorelCantelli.lean` (by Kexing Ying), `CDF.lean` (by Rémy
+Degenne), and `ConditionalProbability.lean` (by Rishikesh Vaishnav) of the directory `Mathlib/Probability`. Mathlib defines independence for
+Markov kernels and obtains that of events, $\sigma$-algebras, and random variables as a special case. It proves the second part of the
+Borel–Cantelli lemma from a theorem on martingales, and the first part for every measure.
+
+The links to Tau Ceti (by the Tau Ceti contributors) point to the directory `TauCeti/Probability`. The Hewitt–Savage law and the
+exchangeable sets are in the folder `Exchangeability/PathSpace`, in the files `HewittSavage.lean`, `Exchangeable/Sigma.lean`,
+`Exchangeable/Ergodic.lean`, and `Exchangeable/TailStrict.lean`. The inclusion of the tail events for a sequence of random variables is in
+the folder `DeFinetti`, in the file `ExchangeableSigma/Process.lean`. These files treat sequences, and not families with other sets of
+indices. The Hewitt–Savage law is proved there by the same approximation as on this page. {prf:ref}`cor-exchangeable-sets-with-a-parameter`
+is not there.

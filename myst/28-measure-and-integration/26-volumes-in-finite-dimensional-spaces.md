@@ -383,7 +383,8 @@ the net that meet it. He proved that the total volumes of these two families con
 converges to $0$ (Section 25, pp. 56–60 of {cite}`Minkowski1896`). This holds for all bodies that are star-shaped about a point and whose
 boundary is given by a continuous function, and in particular for the compact convex sets with interior points. Evans and Gariepy obtain
 the formula of {prf:ref}`thm-integration-in-polar-coordinates` for the Euclidean norm, with the Hausdorff measures of the spheres,
-from the coarea formula (Theorem 3.12, p. 140 of {cite}`EvansGariepy2015`).
+from the coarea formula (Theorem 3.12, p. 140 of {cite}`EvansGariepy2015`); see
+{prf:ref}`cor-coarea-formula-for-distance-functions`.
 
 % formalisation-note
 

@@ -21,6 +21,26 @@ Let $E$ and $F$ be equivalence relations on standard Borel spaces $X$ and $Y$.
 \end{enumerate}
 \end{proposition}
 
+\begin{remark}[Increasing unions and subrelations]\label{rem:hypersmooth-increasing-unions}
+\uses{def:e1, def:e0, def:smooth, def:borel-reduction, prop:hypersmooth-closure, cor:union-hyperfinite,
+  lem:countable-index-hypersmooth}
+\origin{\cite[Corollary~1.2]{LupiniHypersmooth2026}; \cite[Lemma~1.3]{LupiniHypersmooth2026}}
+Hypersmooth relations are the unions of increasing sequences of smooth relations,
+but the union of an increasing sequence of hypersmooth relations need not be
+hypersmooth. By Corollary~\ref{cor:union-hyperfinite} there are equivalence
+relations $H_0\subseteq H_1\subseteq H_2\subseteq\cdots$ on $2^{\mathbb{N}}$
+such that every $H_r$ is Borel bireducible with $E_0$, and hence hypersmooth,
+while the Borel equivalence relation $\bigcup_rH_r$ is not hypersmooth. In view
+of Proposition~\ref{prop:hypersmooth-closure}(3), every $H_r$ is Borel reducible
+to $E_1$, and their union is not.
+
+Hypersmoothness passes to some subrelations. Let $F\subseteq G$ be Borel
+equivalence relations on a standard Borel space such that every class of $G$ is
+the union of countably many classes of $F$. If $G$ is hypersmooth, then $F$ is
+hypersmooth (Lemma~\ref{lem:countable-index-hypersmooth}). The condition on the
+classes cannot be omitted: compare Remark~\ref{rem:countable-index-hypothesis}.
+\end{remark}
+
 \begin{theorem}[Countable hypersmooth relations]\label{thm:hypersmooth-countable}
 \uses{def:e1, def:hyperfinite}
 \source{\cite[Theorem~8.1.5]{Gao2009}}
@@ -85,17 +105,18 @@ $E_{c_0}$ of Definition~\ref{def:ellp}.
 Increasing unions of smooth relations were first studied with a measure. They occur in the trajectory theory
 of Vershik, where they are called tame, and are surveyed by Vershik and Fedorov \cite{VershikFedorov1987}.
 Theorem~\ref{thm:hypersmooth-countable} is contained in the characterisation of hyperfinite relations by
-Dougherty, Jackson, and Kechris \cite[Theorem~5.1]{DJK1994}. The name hypersmooth, the relation $E_1$ as a
-universal hypersmooth relation, and the statements of Proposition~\ref{prop:hypersmooth-closure} are in the
-paper of Kechris and Louveau of 1997 \cite[Section~1]{KechrisLouveau1997}.
+Dougherty, Jackson, and Kechris \cite[Theorem~5.1]{DJK1994}. The same paper calls increasing unions of smooth
+relations hypersmooth, and it notes that all of them embed into $E_1$ \cite[Section~8, p.~213]{DJK1994}. The
+statements of Proposition~\ref{prop:hypersmooth-closure} are in the paper of Kechris and Louveau of 1997
+\cite[Section~1]{KechrisLouveau1997}.
 
 That $E_1$ is not reducible to a countable relation was known earlier in ergodic theory. Kechris refers for it
 to the paper of Feldman, Hahn, and Moore on countable sections \cite{FeldmanHahnMoore1978}, to the paper of
 Feldman and Ramsay \cite{FeldmanRamsay1985}, and to arguments by category found by Jackson and by Louveau
 independently \cite[Section~1]{Kechris1992}. Theorem~\ref{thm:e1-not-countable} is a stronger form
 \cite[Theorem~1.5]{KechrisLouveau1997}. Kechris and Louveau also proved Theorem~\ref{thm:e1-orbit}
-\cite[Theorem~4.2]{KechrisLouveau1997}. The proof with turbulence is due to Hjorth, and Gao gives it in
-\cite[Section~10.6]{Gao2009}. Kechris and Louveau also raised versions of the converse, one of which asks whether
+\cite[Theorem~4.2]{KechrisLouveau1997}. The proof with turbulence is due to Hjorth, and it is in Gao's
+book \cite[Section~10.6]{Gao2009}. Kechris and Louveau also raised versions of the converse, one of which asks whether
 $E_1$ is the only obstacle to a Polish topology on a Borel subgroup. Solecki answered this for abelian subgroups
 in 2009: the subgroup is Polishable, or $E_1$ embeds into its coset equivalence relation \cite{Solecki2009}.
 
@@ -104,3 +125,9 @@ Scott analysis, with the bound, is Hjorth's \cite[Corollary~6.55]{Hjorth2000}. B
 Theorem~\ref{thm:borel-orbit-stabilisers} \cite[Theorem~7.1.2]{BeckerKechris1996}. The text follows Chapter~8 of
 Gao's book, where the reducibility order among the coset relations of Polishable subgroups is described as very
 complicated, with many open questions \cite[Section~8.2]{Gao2009}.
+
+Kechris and Louveau stated as a basic open problem whether the union of an increasing sequence of hypersmooth
+relations is hypersmooth \cite[Problem~1.2, p.~219]{KechrisLouveau1997}. The negative answer in
+Remark~\ref{rem:hypersmooth-increasing-unions} is due to Lupini \cite[Corollary~1.2]{LupiniHypersmooth2026}, and
+the statement on subrelations in the same remark is Lemma~1.3 of the same work, a preprint of 25 December 2026
+that has not been refereed.

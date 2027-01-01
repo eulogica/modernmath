@@ -1,5 +1,5 @@
 ---
-description: "Calculus of variations and optimal control, the area 49-XX of MSC2020 in ModernMath: the direct method for the existence of minima, weak lower semicontinuity, integral functionals on Sobolev spaces, and variational inequalities."
+description: "Calculus of variations and optimal control, the area 49-XX of MSC2020 in ModernMath: the direct method for the existence of minima, weak lower semicontinuity, integral functionals on Sobolev spaces, variational inequalities, and the minimax theorem."
 ---
 
 (sec-about-calculus-of-variations)=
@@ -12,7 +12,8 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with Z9.
 
 * [49Jxx Existence theories in calculus of variations and optimal control](https://modernmath.com/msc/49Jxx/):
-  the direct method in the calculus of variations, and variational inequalities.
+  the direct method in the calculus of variations, variational inequalities, and the minimax
+  theorem.
 * [49Kxx Optimality conditions](https://modernmath.com/msc/49Kxx/): the conditions that
   are satisfied at an optimum, for free problems, for optimal control, and for minimax
   problems, and the sensitivity of the solutions.

@@ -146,6 +146,10 @@ least index with $x_i\in t$, then $t\setminus\{x_i\}\subseteq X_{i+1}$, and so $
 homogeneous for $c$.
 :::
 
+If the infinite subsets of a countable set are coloured, and not those with $n$ elements, then an
+infinite homogeneous set exists for every finite Borel colouring, but not for every colouring with two
+colours; see also {prf:ref}`cor-galvin-prikry-colouring` and {prf:ref}`prop-set-not-ramsey`.
+
 (sec-end-homogeneous-sets)=
 ## End-homogeneous sets
 
@@ -401,22 +405,41 @@ uncountable set of countable ordinals has two distinct elements that are related
 not; the relation compares the order of the ordinals with the order of real numbers attached to
 them (pp. 285 and 286 of {cite}`Sierpinski1933`). This is $\aleph_1\not\to(\aleph_1)^2_2$. Jech
 credits $2^\kappa\not\to(\kappa^+)^2_2$ to that paper (Lemma 9.4 and p. 123 of {cite}`Jech2003`).
+Erdős, Hajnal, and Rado credit to it the case $\kappa=\aleph_0$, and report that Kurepa proved the
+relation for every infinite $\kappa$, independently and somewhat later (p. 93 of
+{cite}`ErdosHajnalRado1965`). It is in a paper of Kurepa of 1959 on the cardinality of a graph in
+terms of its chains and antichains (§8.6, pp. 196–197 of {cite}`Kurepa1959`). Erdős and Rado had
+published $\kappa^+\not\to(\kappa^+)^2_2$ for every infinite $\kappa$ in 1953, with a bound for one
+of the two colours that may be smaller, in a part of their paper that assumes the generalized
+continuum hypothesis (p. 437 of {cite}`ErdosRado1953`). They stated the same relation without this
+hypothesis in 1956 (Theorem 7(ii) of {cite}`ErdosRado1956`).
 
 Erdős proved the relation $(2^\kappa)^+\to(\kappa^+)^2_\kappa$ in 1942, in the language of
 complete graphs that are split into subgraphs. He remarked that it is the best possible, because
 the complete graph with $2^\kappa$ points is the union of $\kappa$ graphs without triangles
-(Theorem I and p. 364 of {cite}`Erdos1942`). Erdős and Rado developed a general theory in 1956,
-for order types as well as for cardinals. They deduced the relation for pairs again from a theorem
-that raises the exponent by one, from which the relations for all exponents follow (Theorems 4 and
-39 of {cite}`ErdosRado1956`). According to Jech, the arrow notation was introduced in that paper
-(p. 122 of {cite}`Jech2003`). Jech also reports that Erdős and Rado proved that the relation
+(Theorem I and p. 364 of {cite}`Erdos1942`). Erdős and Rado introduced the arrow notation in 1953,
+for pairs and two colours, as an abbreviation (§3, p. 428 of {cite}`ErdosRado1953`); Hajnal and
+Larson credit its invention to Rado (p. 130 of {cite}`HajnalLarson2010`). They extended it to all
+finite exponents and to any number of colours in 1956, in a general theory for order types as well
+as for cardinals (pp. 429 and 430 of {cite}`ErdosRado1956`). There they deduced the relation for
+pairs again from a theorem that raises the exponent by one, from which the relations for all
+exponents follow (Theorems 4 and 39 of {cite}`ErdosRado1956`). According to Erdős, Hajnal, and
+Rado, Kurepa found relations of this kind independently and at about the same time (p. 93 of
+{cite}`ErdosHajnalRado1965`). His paper of 1959 has the theorem for all exponents, with iterated
+powers, and a proof that also attaches to every point a sequence of earlier points (Theorems 8.4
+and 9.5 of {cite}`Kurepa1959`).
+
+Jech reports that Erdős and Rado proved that the relation
 $(\beth_n)^+\to(\aleph_1)^{n+1}_{\aleph_0}$ is the best possible for every $n$ (p. 111 of
-{cite}`Jech2003`).
+{cite}`Jech2003`). Kurepa, who had it from Erdős, credits to Hajnal a proof of 1959 that the bound
+is the best possible for every exponent (p. 198 of {cite}`Kurepa1959`).
 
 The proof of {prf:ref}`thm-end-homogeneous-sets` is that of Erdős and Rado in the form given to it
 in Tau Ceti. They attach to every point an increasing sequence of points that ends with it, and
 show that the point is determined by the length of the sequence and the colours along it (p. 469
-of {cite}`ErdosRado1956`). Kunen proves $(2^{\aleph_0})^+\to(\aleph_1)^2_{\aleph_0}$ with
+of {cite}`ErdosRado1956`). Hajnal and Larson, who call a colouring of this kind endhomogeneous,
+arrange the points in a tree for the same purpose (Definition 2.1 and Theorem 2.5 of
+{cite}`HajnalLarson2010`). Kunen proves $(2^{\aleph_0})^+\to(\aleph_1)^2_{\aleph_0}$ with
 elementary submodels, and mentions a model-theoretic argument of Simpson of 1970 (Lemma III.8.11
 and p. 238 of {cite}`Kunen2011`). The proof of {prf:ref}`prop-partition-relation-power-fails` is
 that of Jech (Lemmas 9.3 to 9.5 of {cite}`Jech2003`).

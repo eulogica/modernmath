@@ -1,0 +1,487 @@
+{
+ "source": "paperformalizer",
+ "commit": "bb588eeb0e0e33dbae9a941716b0f7b05ad21adf",
+ "note": "Where the declarations linked in formal/links/ are in the source of PaperFormalizerToolkit at this commit, for the links to them; ModernMath copies none of their code.",
+ "declarations": {
+  "GaleStewartGame.Game": {
+   "file": "Toolkit/Foundations/BorelDeterminacy/Game/Games.lean",
+   "module": "Toolkit.Foundations.BorelDeterminacy.Game.Games",
+   "line": 29,
+   "end": 31,
+   "start": 27,
+   "kind": "structure"
+  },
+  "GaleStewartGame.Game.IsDetermined": {
+   "file": "Toolkit/Foundations/BorelDeterminacy/Game/Games.lean",
+   "module": "Toolkit.Foundations.BorelDeterminacy.Game.Games",
+   "line": 141,
+   "end": 141,
+   "start": 140,
+   "kind": "def"
+  },
+  "GaleStewartGame.Strategy": {
+   "file": "Toolkit/Foundations/BorelDeterminacy/Game/Strategies.lean",
+   "module": "Toolkit.Foundations.BorelDeterminacy.Game.Strategies",
+   "line": 135,
+   "end": 135,
+   "start": 134,
+   "kind": "def"
+  },
+  "GaleStewartGame.borel_determinacy": {
+   "file": "Toolkit/Foundations/BorelDeterminacy/Proof/BorelDeterminacy.lean",
+   "module": "Toolkit.Foundations.BorelDeterminacy.Proof.BorelDeterminacy",
+   "line": 184,
+   "end": 189,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsDelta": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelOperations.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelOperations",
+   "line": 24,
+   "end": 24,
+   "start": 23,
+   "kind": "def"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsDelta.preimage": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelOperations.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelOperations",
+   "line": 44,
+   "end": 46,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsPi": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelHierarchy.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelHierarchy",
+   "line": 38,
+   "end": 38,
+   "start": 37,
+   "kind": "def"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsPi.inter_of_pos": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/SoleckiConsequences.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.SoleckiConsequences",
+   "line": 17,
+   "end": 34,
+   "start": 16,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsPi.mono": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelMonotonicity.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelMonotonicity",
+   "line": 97,
+   "end": 101,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsPi.preimage": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelOperations.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelOperations",
+   "line": 40,
+   "end": 42,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsPi.to_sigma_succ": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelMonotonicity.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelMonotonicity",
+   "line": 110,
+   "end": 113,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelHierarchy.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelHierarchy",
+   "line": 31,
+   "end": 35,
+   "start": 29,
+   "kind": "inductive"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.iUnion_countable_of_pos": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/LocalBorelGluing.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.LocalBorelGluing",
+   "line": 74,
+   "end": 88,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.inter_of_pos": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/ExactFractionalIndices.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.ExactFractionalIndices",
+   "line": 16,
+   "end": 36,
+   "start": 16,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.measurable": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelHierarchy.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelHierarchy",
+   "line": 62,
+   "end": 67,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.mono": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelMonotonicity.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelMonotonicity",
+   "line": 48,
+   "end": 63,
+   "start": 47,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.preimage": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelOperations.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelOperations",
+   "line": 31,
+   "end": 38,
+   "start": 30,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.to_pi_succ": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelMonotonicity.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelMonotonicity",
+   "line": 104,
+   "end": 107,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.exists_sigma_not_pi": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/BorelUniversalSet.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.BorelUniversalSet",
+   "line": 133,
+   "end": 140,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.exists_universal_sigma": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/BorelUniversalSet.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.BorelUniversalSet",
+   "line": 77,
+   "end": 128,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.hasCountableRank_of_measurable": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelRankExistence.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelRankExistence",
+   "line": 75,
+   "end": 81,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.CountableStructures.CountableStructuresClassifiability": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/CountableStructureCodes.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.CountableStructureCodes",
+   "line": 28,
+   "end": 30,
+   "start": 26,
+   "kind": "def"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.CountableStructures.LanguageCode": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/CountableLanguageCode.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.CountableLanguageCode",
+   "line": 17,
+   "end": 19,
+   "start": 15,
+   "kind": "abbrev"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.CountableStructures.StructureIsomorphic": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/CountableStructureCodes.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.CountableStructureCodes",
+   "line": 23,
+   "end": 24,
+   "start": 23,
+   "kind": "def"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.CountableStructures.friedmanNCSRel": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/FriedmanHierarchy.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.FriedmanHierarchy",
+   "line": 22,
+   "end": 23,
+   "start": 21,
+   "kind": "def"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.CountableStructures.friedmanSuccessorLevel": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/FriedmanHierarchy.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.FriedmanHierarchy",
+   "line": 38,
+   "end": 68,
+   "start": 38,
+   "kind": "def"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.KechrisWadgeCompleteness": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/KechrisWadgeCompletenessStatement.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.KechrisWadgeCompletenessStatement",
+   "line": 30,
+   "end": 35,
+   "start": 26,
+   "kind": "def"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.WadgePiHard": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/KechrisWadgeCompletenessStatement.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.KechrisWadgeCompletenessStatement",
+   "line": 22,
+   "end": 24,
+   "start": 21,
+   "kind": "def"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.WadgeSigmaHard": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/KechrisWadgeCompletenessStatement.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.KechrisWadgeCompletenessStatement",
+   "line": 17,
+   "end": 19,
+   "start": 16,
+   "kind": "def"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.isClosed_subgroup_of_isGδ": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/GDeltaSubgroup.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.GDeltaSubgroup",
+   "line": 47,
+   "end": 74,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.kechris_wadge_completeness": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Literature/KechrisWadgePublishedInput.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Literature.KechrisWadgePublishedInput",
+   "line": 18,
+   "end": 19,
+   "start": 16,
+   "kind": "lemma"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.wadge_lemma": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/WadgeGame.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.WadgeGame",
+   "line": 147,
+   "end": 161,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "Papers.PedersenFellMooreRanks.AbelianUnitaryDual.characterHomeomorph": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/AbelianUnitaryDual.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.AbelianUnitaryDual",
+   "line": 266,
+   "end": 269,
+   "start": 263,
+   "kind": "def"
+  },
+  "Papers.PedersenFellMooreRanks.AbelianUnitaryDual.irrep_exists_unique_character": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/AbelianUnitaryDual.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.AbelianUnitaryDual",
+   "line": 26,
+   "end": 40,
+   "start": 23,
+   "kind": "lemma"
+  },
+  "Papers.PedersenFellMooreRanks.GroupAlgebra": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/GroupAlgebras.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.GroupAlgebras",
+   "line": 27,
+   "end": 30,
+   "start": 24,
+   "kind": "abbrev"
+  },
+  "Papers.PedersenFellMooreRanks.GroupDual": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/FullGroupCStarTypes.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.FullGroupCStarTypes",
+   "line": 158,
+   "end": 158,
+   "start": 156,
+   "kind": "abbrev"
+  },
+  "Papers.PedersenFellMooreRanks.GroupRepresentationUnitaryEquivalent": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/FullGroupCStarTypes.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.FullGroupCStarTypes",
+   "line": 70,
+   "end": 72,
+   "start": 67,
+   "kind": "def"
+  },
+  "Papers.PedersenFellMooreRanks.IsTypeIGroup": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/GroupAlgebras.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.GroupAlgebras",
+   "line": 104,
+   "end": 104,
+   "start": 102,
+   "kind": "def"
+  },
+  "Papers.PedersenFellMooreRanks.StronglyContinuousUnitaryRepresentation": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/FullGroupCStarTypes.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.FullGroupCStarTypes",
+   "line": 52,
+   "end": 61,
+   "start": 50,
+   "kind": "structure"
+  },
+  "Papers.PedersenFellMooreRanks.StronglyContinuousUnitaryRepresentation.IsIrreducible": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/FullGroupCStarTypes.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.FullGroupCStarTypes",
+   "line": 124,
+   "end": 128,
+   "start": 120,
+   "kind": "def"
+  },
+  "Papers.PedersenFellMooreRanks.blackadar_full_group_representation_classes_equiv_exists": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/FullGroupCStarAlgebra.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.FullGroupCStarAlgebra",
+   "line": 364,
+   "end": 386,
+   "start": 360,
+   "kind": "theorem"
+  },
+  "Papers.PedersenFellMooreRanks.dixmier_coefficient_kernel_weakContainment_source": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/CoefficientKernelWeakContainment.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.CoefficientKernelWeakContainment",
+   "line": 56,
+   "end": 73,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "Papers.PedersenFellMooreRanks.exists_group_representation": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/FullGroupCStarAlgebra.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.FullGroupCStarAlgebra",
+   "line": 324,
+   "end": 358,
+   "start": 322,
+   "kind": "theorem"
+  },
+  "Papers.PedersenFellMooreRanks.groupAlgebraDualEquivalence_exists": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/CitedGroupAlgebras.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.CitedGroupAlgebras",
+   "line": 224,
+   "end": 262,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "Papers.PedersenFellMooreRanks.groupAlgebra_separable": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/GroupRanks.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.GroupRanks",
+   "line": 61,
+   "end": 101,
+   "start": 60,
+   "kind": "lemma"
+  },
+  "Papers.PedersenFellMooreRanks.groupWeaklyContained_iff_mem_closure": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/Restriction.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.Restriction",
+   "line": 85,
+   "end": 155,
+   "start": 83,
+   "kind": "lemma"
+  },
+  "Papers.PedersenFellMooreRanks.integratedForm_intertwines_iff": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/FullGroupCStarAlgebra.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.FullGroupCStarAlgebra",
+   "line": 252,
+   "end": 266,
+   "start": 250,
+   "kind": "theorem"
+  },
+  "Papers.PedersenFellMooreRanks.integratedForm_invariant_iff": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/FullGroupCStarAlgebra.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.FullGroupCStarAlgebra",
+   "line": 270,
+   "end": 280,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "Papers.PedersenFellMooreRanks.isCompact_closure_of_characters_eq_one": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/CharacterAnnihilator.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.CharacterAnnihilator",
+   "line": 211,
+   "end": 319,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "Papers.PedersenFellMooreRanks.isIrreducible_integrated_iff": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/FullGroupCStarAnalyticClaims.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.FullGroupCStarAnalyticClaims",
+   "line": 78,
+   "end": 83,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "Papers.PedersenFellMooreRanks.primitiveKernel_isInducing": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/CitedPrimitiveSpectrumSource.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.CitedPrimitiveSpectrumSource",
+   "line": 51,
+   "end": 69,
+   "start": 49,
+   "kind": "lemma"
+  },
+  "Papers.PedersenFellMooreRanks.restrictionWeakContainment_preserved_by_family": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/Restriction.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.Restriction",
+   "line": 162,
+   "end": 189,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "Papers.PedersenFellMooreRanks.typeIPrimitiveKernelHomeomorph": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/TypeIKernelCharacterization.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.TypeIKernelCharacterization",
+   "line": 34,
+   "end": 40,
+   "start": 28,
+   "kind": "def"
+  },
+  "Papers.PedersenFellMooreRanks.unitaryMultiplicity": {
+   "file": "Papers/PedersenFellMooreRanks/Helpers/InducedCore.lean",
+   "module": "Papers.PedersenFellMooreRanks.Helpers.InducedCore",
+   "line": 76,
+   "end": 78,
+   "start": 73,
+   "kind": "def"
+  },
+  "Toolkit.Tricks.Topology.IsMaximallyAlmostPeriodic": {
+   "file": "Toolkit/Staging/PedersenFellMooreRanksAThmRobertson/MooreGroups.lean",
+   "module": "Toolkit.Staging.PedersenFellMooreRanksAThmRobertson.MooreGroups",
+   "line": 85,
+   "end": 88,
+   "start": 82,
+   "kind": "def"
+  },
+  "Toolkit.Tricks.Topology.StructuralSupport.finite_commutator_of_center_finiteIndex": {
+   "file": "Toolkit/Staging/PedersenFellMooreRanksAThmRobertson/CompactDerivedFiniteExtension.lean",
+   "module": "Toolkit.Staging.PedersenFellMooreRanksAThmRobertson.CompactDerivedFiniteExtension",
+   "line": 22,
+   "end": 47,
+   "start": 22,
+   "kind": "theorem"
+  },
+  "Toolkit.Tricks.Topology.exists_irreducible_unitary_separating": {
+   "file": "Toolkit/Staging/PedersenFellMooreRanksAThmRobertson/MooreGroups.lean",
+   "module": "Toolkit.Staging.PedersenFellMooreRanksAThmRobertson.MooreGroups",
+   "line": 206,
+   "end": 216,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Toolkit.Tricks.Topology.mem_relativelyCompactConjugacySubgroup_iff": {
+   "file": "Toolkit/Staging/PedersenFellMooreRanksAThmRobertson/RelativelyCompactConjugacy.lean",
+   "module": "Toolkit.Staging.PedersenFellMooreRanksAThmRobertson.RelativelyCompactConjugacy",
+   "line": 66,
+   "end": 68,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "Toolkit.Tricks.Topology.mem_relativelyCompactConjugacySubgroup_map_iff": {
+   "file": "Toolkit/Staging/PedersenFellMooreRanksAThmRobertson/RelativelyCompactConjugacy.lean",
+   "module": "Toolkit.Staging.PedersenFellMooreRanksAThmRobertson.RelativelyCompactConjugacy",
+   "line": 86,
+   "end": 92,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "Toolkit.Tricks.Topology.relativelyCompactConjugacySubgroup": {
+   "file": "Toolkit/Staging/PedersenFellMooreRanksAThmRobertson/RelativelyCompactConjugacy.lean",
+   "module": "Toolkit.Staging.PedersenFellMooreRanksAThmRobertson.RelativelyCompactConjugacy",
+   "line": 55,
+   "end": 61,
+   "start": 52,
+   "kind": "def"
+  }
+ }
+}

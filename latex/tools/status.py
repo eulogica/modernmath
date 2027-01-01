@@ -4,7 +4,7 @@
 Every theorem, proposition, lemma and corollary gets one of three flags, shown on both
 sites (next to the statement, on its tag page, in the proof trees and in the map):
 
-  certified  (full green)   certified by a proof assistant: a declaration of a formal
+  certified  (full green)   certified by a proof assistant: a declaration of an accepted
                             library (formal/links/) formalises it as stated or in greater
                             generality, and the library's proofs are machine-checked; or
                             ModernMath's own Lean code proves it, with a certificate;
@@ -14,12 +14,14 @@ sites (next to the statement, on its tag page, in the proof trees and in the map
 
 The flag is read off the sources, so it needs no upkeep of its own:
 
-  1. certified, if the statement's formal links include the match "same" or
+  1. certified, if the statement's Mathlib or Tau Ceti links include the match "same" or
      "general" (formal/README.md), or if it has a certificate that counts: one that
      certifies all its Lean statements, whose Lean files have not changed since it was
      issued, and whose Lean statements a person has reviewed (formal/tools/formal.py,
      read_certificates; LEAN-PLAN.md, "What a certificate is");
-  2. otherwise from the works the statement cites (its optional argument and its text):
+  2. otherwise from the works the statement cites (its optional argument and its text, but
+     not its lines \\othername, \\othermeaning, \\otherhypotheses and \\flawed, whose works do
+     not state it as it stands here, or do not prove it):
      preprint if any of them is a preprint, so that a result is orange as soon as some
      part of it rests on a preprint; published if all of them are published. A work of
      reference online (REFERENCE_WORKS: the Stacks Project) is passed over where a

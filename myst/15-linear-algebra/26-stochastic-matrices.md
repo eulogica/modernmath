@@ -328,11 +328,11 @@ $\sum_jx_j=0$, so there are $j$ and $k$ with $x_j>0$ and $x_k<0$. Since $|x|A=|x
 $\geq0$, and $y_j=2x_j>0$, but $y_k=0$. This contradicts what we have shown. Hence $p=q$.
 :::
 
-For example, the matrix with the rows $(\tfrac23,\tfrac13)$ and $(\tfrac12,\tfrac12)$ has the stationary distribution
-$(\tfrac35,\tfrac25)$ and no other one. For the unit matrix $1_n$ every row with entries $\geq0$ and sum $1$ is a stationary distribution.
-A row stochastic matrix $A$ is doubly stochastic if and only if $(\tfrac1n,\dots,\tfrac1n)$ is a stationary distribution of $A$. For
-$K=\mathbb{R}$ the stationary distributions of $A$ are the invariant probability measures of the corresponding kernel
-({prf:ref}`def-invariant-measure-of-kernel`).
+For example, the matrix with the rows $(\tfrac23,\tfrac13)$ and $(\tfrac12,\tfrac12)$ has the stationary distribution $(\tfrac35,\tfrac25)$
+and no other one. For the unit matrix $1_n$ every row with entries $\geq0$ and sum $1$ is a stationary distribution. A row stochastic matrix
+$A$ is doubly stochastic if and only if $(\tfrac1n,\dots,\tfrac1n)$ is a stationary distribution of $A$. For $K=\mathbb{R}$ the stationary
+distributions of $A$ are the invariant probability measures of the corresponding kernel ({prf:ref}`def-invariant-measure-of-kernel`). The
+spectral radius of a row stochastic matrix over $\mathbb{R}$ with at least one row is $1$ ({prf:ref}`cor-positive-eigenvectors`).
 
 The condition in (2) is that of {prf:ref}`def-irreducible-matrix`. Irreducible matrices, their characterisation by powers, and
 primitive matrices, which have a power with only positive entries, are treated on the page

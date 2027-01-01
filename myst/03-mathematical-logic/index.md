@@ -30,7 +30,8 @@ had a tag keep it.
   conditions, names, and Boolean completions, Boolean-valued models, and the
   $\Delta$-system lemma; and descriptive set theory: actions of Polish groups, standard
   Borel spaces and the Borel hierarchy, the classification of equivalence relations by
-  Borel reducibility, its upper bounds and its form on conull sets, Borel graphings, and
+  Borel reducibility, its upper bounds and its form on conull sets, unions of
+  hypersmooth relations, Borel graphings, and
   ideals on the natural numbers.
 * [03Fxx Proof theory and constructive mathematics](https://modernmath.com/msc/03Fxx/):
   ordinal notations and fundamental sequences, and Presburger arithmetic.

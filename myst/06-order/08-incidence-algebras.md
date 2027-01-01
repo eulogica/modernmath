@@ -316,6 +316,9 @@ Most statements of this page are in its third section, for real functions. Rota 
 a finite partially ordered set with a least element $0$ and a greatest element $1$ (Section 3 of {cite}`Rota1964`). In Mathlib the number
 $\mu(0,1)$ has this name. Stanley relates it to the reduced Euler characteristic of a simplicial complex (Section 3.8 of {cite}`Stanley2012`).
 
+The connection of the Möbius function with homology is on [](#sec-homology-of-order-complexes), and the global
+dimension of incidence algebras is on [](#sec-global-dimension-of-incidence-algebras).
+
 % formalisation-note
 
 Incidence algebras are formalised in Mathlib by Alex J. Best and Yaël Dillies in the file `IncidenceAlgebra.lean` of the folder

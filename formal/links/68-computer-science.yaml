@@ -1,0 +1,57 @@
+
+
+def:np-problem:
+  - decl: Turing.TM2ComputableInPolyTime
+    match: related
+    note: >-
+      Mathlib defines when a function between encoded types is computed in polynomial time by a machine with
+      several stacks, as data that consist of the machine, a polynomial bound for the number of steps, and a
+      proof that the output is reached in time. This corresponds to the computation in polynomial time on which
+      the classes P and NP are built. Mathlib has no class P or NP of decision problems, no verifiers, and no
+      reductions in polynomial time.
+    checked: 2026-12-29
+
+def:arithmetic-circuit:
+  - decl: [TauCeti.Gate, TauCeti.Circuit, TauCeti.Circuit.val, TauCeti.Computes]
+    source: tauceti
+    match: definition
+    note: >-
+      A circuit with s gates over a commutative semiring R in variables from a type V is a family of gates
+      indexed by the positions 0, ..., s − 1, each a variable, a constant of R, or the sum or the product of two
+      earlier gates; Circuit.val gives the polynomial of each position, and Computes f s says that some circuit
+      with s gates has f as the polynomial of one of its positions, not necessarily the last one. There is no subtraction gate; over the
+      rational numbers the constant −1 and a product supply it, at the cost of more gates. The definition has
+      no encoding, no values modulo a prime number, and no Boolean circuits.
+    checked: 2026-12-29
+
+lem:circuit-degree-height:
+  - decl: [TauCeti.Circuit.totalDegree_val_le, TauCeti.Computes.totalDegree_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration bounds the total degree of the polynomial at position k, counted from 0, by 2^k,
+      which is item (1) for circuits without subtraction gates. The second one bounds the total degree of a
+      polynomial computed with s gates by 2^(s − 1). The bounds for the coefficients and the values, and the
+      values modulo a prime number, are not formalised.
+    checked: 2026-12-29
+
+prop:circuit-nonvanishing:
+  - decl: MvPolynomial.schwartz_zippel_totalDegree
+    match: related
+    note: >-
+      For a nonzero polynomial p over an integral domain and a finite set S of the ring, the fraction of the
+      points of S^n at which p vanishes is at most the total degree of p divided by the number of elements of
+      S. With S = {0, ..., D} for a polynomial over the rational numbers of total degree at most D this fraction
+      is smaller than 1; applied to the variables that occur in p, this gives the first sentence of item (1). The
+      detecting prime, the evaluation in polynomial time, and membership in NP are not formalised.
+    checked: 2026-12-29
+
+prop:primality-certificates:
+  - decl: [lucas_primality, reverse_lucas_primality, lucas_primality_iff]
+    match: partial
+    note: >-
+      These declarations give the criterion of item (1) for natural numbers p, with a residue class a modulo p:
+      if a^(p − 1) = 1 and a^((p − 1)/q) ≠ 1 for every prime factor q of p − 1, then p is prime, and conversely
+      every prime number has such a class. The certificates, the bound for their length, and the verifier in
+      polynomial time are not formalised.
+    checked: 2026-12-29

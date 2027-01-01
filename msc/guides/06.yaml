@@ -24,10 +24,10 @@
       multiplication by positive elements preserves.
 06Axx:
   title: Ordered sets
-  topics: Galois connections, closure operators, and Möbius inversion
+  topics: Galois connections, Möbius inversion, and transfer systems
   description: >-
     Ordered sets in ModernMath: the Möbius function of a partially ordered set, Galois
-    connections, and closure operators.
+    connections, closure operators, and transfer systems.
   about:
     - >-
       A [Galois connection](06-order/10-galois-connections) between partially ordered sets is
@@ -43,6 +43,10 @@
       orders, chains, and Zorn's lemma are on the page about
       [ordinals](03-mathematical-logic/52-ordinals), in the area
       [Mathematical logic and foundations](03-XX).
+    - >-
+      A [transfer system](06-order/14-transfer-systems) on a lattice is a second partial order,
+      contained in the first one and stable under restriction to smaller elements. On the
+      lattice of the subgroups of a finite group it says which transfers are available.
 06Bxx:
   title: Lattices
   topics: fixed points on complete lattices

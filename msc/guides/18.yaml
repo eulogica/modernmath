@@ -54,12 +54,17 @@
       Many classes of morphisms are described by a
       [lifting property](18-category-theory/45-lifting-properties), which asks for diagonals
       in commutative squares.
+      [Exact squares](18-category-theory/132-exact-squares) of functors are those that are compatible with
+      pointwise Kan extensions.
     - >-
       Colimits over [filtered categories](18-category-theory/57-filtered-categories) generalise
       increasing unions, and in the category of sets they commute with finite limits. Colimits over
       [sifted categories](18-category-theory/59-sifted-categories) commute with finite products.
       The [ind-objects](18-category-theory/61-ind-objects) of a category are formal filtered
-      colimits of its objects.
+      colimits of its objects. The [join](18-category-theory/76-joins-of-categories) of two
+      categories describes cones and slice categories by functors. The functors from a finite
+      category to vector spaces are the modules over its
+      [category algebra](18-category-theory/144-category-algebras).
   start:
     - heading: The basic notions
       entries:
@@ -103,6 +108,9 @@
         - entry: 18-category-theory/30-kan-extensions
           text: Kan extensions
           about: Extending one functor along another.
+        - entry: 18-category-theory/132-exact-squares
+          text: Exact squares
+          about: Base change for Kan extensions.
         - entry: 18-category-theory/45-lifting-properties
           text: Lifting properties
           about: Weak factorisation systems and the small object argument.
@@ -122,10 +130,10 @@
           about: The completion of a category under filtered colimits.
 18Bxx:
   title: Special categories
-  topics: groupoids, extensive and adhesive categories, and elementary toposes
+  topics: groupoids, extensive and adhesive categories, elementary toposes, and small categories
   description: >-
-    Special categories: groupoids and cores, distributive, extensive, and adhesive categories,
-    subobject classifiers, and elementary toposes.
+    Special categories: groupoids, distributive, extensive, and adhesive categories, subobject
+    classifiers, elementary toposes, and small categories.
   about:
     - >-
       A groupoid is a category in which every morphism is an isomorphism. It has
@@ -142,21 +150,53 @@
       [adhesive category](18-category-theory/42-adhesive-categories) pushouts along
       monomorphisms are.
     - >-
-      A [subobject classifier](18-category-theory/43-subobject-classifiers) plays the part that
-      the set of the two truth values plays for sets. It is one of the conditions in the
-      definition of an elementary topos. This sub-area is also for categories of relations and of
-      automata, and for ordered sets viewed as categories.
+      A [subobject classifier](18-category-theory/43-subobject-classifiers) plays the part that the
+      set of the two truth values plays for sets. It is one of the conditions in the definition of
+      an elementary topos. The [category of small
+      categories](18-category-theory/75-category-of-small-categories) has all small limits and
+      colimits, and functor categories are its exponentials. This sub-area is also for categories of
+      relations and of automata, and for ordered sets viewed as categories.
+  start:
+    - heading: Groupoids
+      entries:
+        - entry: 18-category-theory/38-subgroupoids-and-cores
+          text: Subgroupoids and cores
+          about: Kernels and quotients of groupoids, and the largest groupoid in a category.
+        - entry: 18-category-theory/39-free-groupoids
+          text: Free groupoids
+          about: Reduced paths in a quiver, and the free groupoid on a category.
+    - heading: Categories that resemble the category of sets
+      entries:
+        - entry: 18-category-theory/40-distributive-categories
+          text: Distributive categories
+          about: Products that distribute over coproducts.
+        - entry: 18-category-theory/41-extensive-categories
+          text: Extensive categories
+          about: Coproducts that are compatible with pullbacks.
+        - entry: 18-category-theory/42-adhesive-categories
+          text: Adhesive categories
+          about: Pushouts along monomorphisms, and unions of subobjects.
+        - entry: 18-category-theory/43-subobject-classifiers
+          text: Subobject classifiers
+          about: Objects of truth values, and elementary toposes.
+    - heading: Categories of categories
+      entries:
+        - entry: 18-category-theory/75-category-of-small-categories
+          text: The category of small categories
+          about: Its limits, colimits, and exponentials, and its relation to sets.
 18Cxx:
   title: Categories and theories
-  topics: monads, presentable objects, and accessible categories
+  topics: monads, presentable objects, accessible categories, and monoids and groups in a category
   description: >-
-    Categories and theories in ModernMath: monads and their algebras, presentable objects, and
-    locally presentable and accessible categories.
+    Categories and theories in ModernMath: monads and their algebras, locally presentable and
+    accessible categories, and monoids, groups, and rings in a category.
   about:
     - >-
       A [monad](18-category-theory/10-monads) is an endofunctor of a category with a unit and
       an associative multiplication. Every adjunction induces a monad, and every monad arises
-      from an adjunction.
+      from an adjunction. The
+      [algebras of an endofunctor](18-category-theory/77-algebras-of-an-endofunctor) need no axioms. An initial one, such
+      as that of the natural numbers, gives a principle of induction.
     - >-
       A [presentable object](18-category-theory/62-presentable-objects) of a category is small
       with respect to filtered colimits, as a finitely presented group is among groups. In a
@@ -165,28 +205,107 @@
       [accessible category](18-category-theory/64-accessible-categories), such as that of
       fields, need not have all colimits.
     - >-
-      This sub-area is also for equational and algebraic theories, sketches, structured objects,
-      and the categorical semantics of formal languages.
+      Algebraic structures can be defined on the objects of a category. A
+      [monoid in a monoidal category](18-category-theory/78-monoids-in-monoidal-categories) is a ring, an algebra, a monad, or a
+      topological monoid, according to the category. A
+      [group object](18-category-theory/92-group-objects) needs finite products and is the same as a group
+      structure on a representable functor.
+      This sub-area is also for equational and algebraic theories, sketches, and the categorical
+      semantics of formal languages.
+  start:
+    - heading: Monads and algebras
+      entries:
+        - entry: 18-category-theory/10-monads
+          text: Monads
+          about: Adjunctions, algebras, and the theorem of Beck.
+        - entry: 18-category-theory/77-algebras-of-an-endofunctor
+          text: Algebras of an endofunctor
+          about: Initial algebras, and why their structure is an isomorphism.
+    - heading: Presentable objects
+      entries:
+        - entry: 18-category-theory/62-presentable-objects
+          text: Presentable objects
+          about: Filtered colimits for a regular cardinal.
+        - entry: 18-category-theory/63-locally-presentable-categories
+          text: Locally presentable categories
+          about: Categories generated by a set of small objects.
+        - entry: 18-category-theory/64-accessible-categories
+          text: Accessible categories
+          about: Categories with enough filtered colimits.
+    - heading: Algebraic structures in a category
+      entries:
+        - entry: 18-category-theory/78-monoids-in-monoidal-categories
+          text: Monoids in monoidal categories
+          about: A common definition of rings, algebras, and monads.
+        - entry: 18-category-theory/80-commutative-monoids-in-braided-categories
+          text: Commutative monoids in braided categories
+          about: Tensor products of monoids, and the argument of Eckmann and Hilton.
+        - entry: 18-category-theory/92-group-objects
+          text: Group objects and ring objects
+          about: Groups whose underlying object belongs to any category with finite products.
 18Dxx:
   title: Categorical structures
-  topics: exponentiable morphisms and locally Cartesian closed categories
+  topics: closed, enriched, and fibred categories, and actions of monoidal categories
   description: >-
-    Categorical structures: exponentiable morphisms, dependent products, and locally Cartesian
-    closed categories.
+    Categorical structures: locally Cartesian closed and closed monoidal categories, enriched
+    categories, actions of monoidal categories, and fibred categories.
   about:
     - >-
       In a [locally Cartesian closed category](18-category-theory/44-locally-cartesian-closed-categories)
       there are objects of maps between families of objects, and the pullback along every
-      morphism has a right adjoint, the dependent product.
+      morphism has a right adjoint, the dependent product. In a
+      [closed monoidal category](18-category-theory/82-closed-monoidal-categories) the morphisms between two objects form
+      an object of the category itself, as the homomorphisms between two abelian groups do.
     - >-
-      This sub-area is also for closed, enriched, fibred, and internal categories, actions of
-      monoidal categories, profunctors, and formal category theory.
+      In an [enriched category](18-category-theory/65-enriched-categories) the morphisms between
+      two objects form an object of a monoidal category, such as an abelian group or a distance.
+      The enriched functors between two such categories form an
+      [enriched functor category](18-category-theory/66-enriched-functor-categories), whose
+      objects of morphisms are ends. Many enriched categories come from an
+      [action of a monoidal category](18-category-theory/94-actions-of-monoidal-categories).
+    - >-
+      A [fibred category](18-category-theory/67-fibred-categories) is a family of categories over
+      the objects of a base category that can be pulled back along the morphisms of the base. The
+      [Grothendieck construction](18-category-theory/68-grothendieck-construction) obtains it from
+      a pseudofunctor with values in categories, and every fibred category arises in this way.
+      This sub-area is also for internal categories, profunctors, and formal category theory.
+  start:
+    - heading: Closed categories
+      entries:
+        - entry: 18-category-theory/82-closed-monoidal-categories
+          text: Closed monoidal categories
+          about: Internal homs, and the enrichment of a closed category in itself.
+        - entry: 18-category-theory/44-locally-cartesian-closed-categories
+          text: Locally Cartesian closed categories
+          about: Families of objects and dependent products.
+        - entry: 18-category-theory/83-exponential-ideals
+          text: Exponential ideals
+          about: Reflective subcategories that contain the objects of maps to their objects.
+    - heading: Enriched categories and actions
+      entries:
+        - entry: 18-category-theory/65-enriched-categories
+          text: Enriched categories
+          about: Objects of morphisms in a monoidal category.
+        - entry: 18-category-theory/66-enriched-functor-categories
+          text: Enriched functor categories
+          about: Natural transformations as ends.
+        - entry: 18-category-theory/94-actions-of-monoidal-categories
+          text: Actions of monoidal categories
+          about: Modules over a monoid, and linear functors.
+    - heading: Fibred categories
+      entries:
+        - entry: 18-category-theory/67-fibred-categories
+          text: Fibred categories
+          about: Cartesian morphisms and pullbacks of objects.
+        - entry: 18-category-theory/68-grothendieck-construction
+          text: The Grothendieck construction
+          about: Fibred categories and pseudofunctors.
 18Exx:
   title: Categorical algebra
-  topics: abelian, exact, and regular categories, and localisation
+  topics: abelian, exact, and Grothendieck categories, torsion theories, and localisation
   description: >-
-    Categorical algebra: abelian, exact, quasi-abelian, and regular categories, their left
-    hearts and exact completions, and localisation of categories.
+    Categorical algebra: additive, abelian, exact, and regular categories, Grothendieck
+    categories, quotients by Serre classes, torsion theories, and localisation.
   about:
     - >-
       In an additive category the morphisms between two objects form an abelian group, and
@@ -201,6 +320,30 @@
       [Regular and Barr-exact categories](18-category-theory/14-regular-categories) recapture
       the exactness properties of abelian categories without addition.
     - >-
+      Preadditive categories are rings with several objects. A
+      [linear category](18-category-theory/112-linear-categories) has modules, and morphisms
+      between direct sums are [matrices](18-category-theory/113-matrices-of-morphisms). The
+      [additive envelope](18-category-theory/114-additive-envelopes) adds direct sums to a
+      preadditive category, and the [Freyd category](18-category-theory/115-freyd-categories)
+      adds cokernels.
+    - >-
+      Categories of functors and suitable subcategories of an abelian category
+      [are abelian](18-category-theory/116-constructions-of-abelian-categories). Diagrams in an
+      abelian category can be chased with
+      [pseudo-elements](18-category-theory/117-pseudo-elements), and its
+      [simple objects](18-category-theory/118-simple-objects) are those without proper
+      subobjects. If filtered [colimits are exact](18-category-theory/119-exact-colimits) and
+      there is a generator, then the category is a
+      [Grothendieck category](18-category-theory/120-grothendieck-categories). By the
+      [Gabriel–Popescu theorem](18-category-theory/121-gabriel-popescu-theorem) it is a
+      reflective subcategory of a category of modules.
+    - >-
+      The objects of a [Serre class](18-category-theory/122-serre-classes) become zero in a
+      quotient of the abelian category. A [preradical](18-category-theory/123-preradicals)
+      chooses a subobject of every object, and a
+      [torsion theory](18-category-theory/124-torsion-theories) divides every object into a
+      torsion subobject and a torsion-free quotient.
+    - >-
       The abelian Polish groups form a quasi-abelian category, whose
       [left heart](18-category-theory/15-left-heart-polish) consists of groups with a Polish
       cover, and the category of all Polish groups has an
@@ -209,6 +352,16 @@
       of a category invertible, and a
       [calculus of fractions](18-category-theory/23-calculus-of-fractions) describes the
       arrows that this produces.
+    - >-
+      Localisations are [compatible with composites, products, and
+      adjunctions](18-category-theory/128-operations-on-localisations). In a
+      [Bousfield localisation](18-category-theory/129-local-objects-and-bousfield-localisation) the localised
+      category is the subcategory of the local objects. The
+      [derived functors](18-category-theory/133-derived-functors-as-kan-extensions) of a functor are its Kan
+      extensions along a localisation, and a
+      [derivability structure](18-category-theory/134-derivability-structures) computes them with resolutions.
+      The [centre of a category](18-category-theory/131-the-centre-of-a-category) generalises the centre of a
+      ring.
   start:
     - heading: Abelian and exact categories
       entries:
@@ -221,6 +374,15 @@
         - entry: 18-category-theory/102-snake-lemma
           text: The snake lemma
           about: The snake lemma, the five lemma, and the nine lemma.
+        - entry: 18-category-theory/116-constructions-of-abelian-categories
+          text: Constructions of abelian categories
+          about: Functors, subcategories, and transfer along adjunctions.
+        - entry: 18-category-theory/117-pseudo-elements
+          text: Pseudo-elements
+          about: Diagram chases in an abelian category.
+        - entry: 18-category-theory/118-simple-objects
+          text: Simple objects and objects of finite length
+          about: The lemma of Schur and composition series.
         - entry: 18-category-theory/12-exact-categories
           text: Exact categories
           about: Short exact sequences in additive categories that need not be abelian.
@@ -230,6 +392,43 @@
         - entry: 18-category-theory/14-regular-categories
           text: Regular and exact categories
           about: Exactness without addition.
+    - heading: Linear and additive categories
+      entries:
+        - entry: 18-category-theory/112-linear-categories
+          text: Linear categories and their modules
+          about: Rings with several objects.
+        - entry: 18-category-theory/131-the-centre-of-a-category
+          text: The centre of a category
+          about: Natural endomorphisms of the identity functor.
+        - entry: 18-category-theory/113-matrices-of-morphisms
+          text: Matrices of morphisms
+          about: Direct sums and Gaussian elimination.
+        - entry: 18-category-theory/114-additive-envelopes
+          text: Additive envelopes
+          about: Formal direct sums and direct summands.
+        - entry: 18-category-theory/115-freyd-categories
+          text: Freyd categories
+          about: Formal cokernels and finitely presented functors.
+    - heading: Grothendieck categories and torsion
+      entries:
+        - entry: 18-category-theory/119-exact-colimits
+          text: Exact colimits
+          about: The axioms on infinite direct sums and filtered colimits.
+        - entry: 18-category-theory/120-grothendieck-categories
+          text: Grothendieck categories
+          about: Injective objects, envelopes, and ind-objects.
+        - entry: 18-category-theory/121-gabriel-popescu-theorem
+          text: The Gabriel–Popescu theorem
+          about: Embeddings into categories of modules.
+        - entry: 18-category-theory/122-serre-classes
+          text: Serre classes and quotient categories
+          about: Quotients of abelian categories.
+        - entry: 18-category-theory/123-preradicals
+          text: Preradicals
+          about: Functorial subobjects and their products.
+        - entry: 18-category-theory/124-torsion-theories
+          text: Torsion theories
+          about: Torsion and torsion-free objects.
     - heading: Localisation
       entries:
         - entry: 18-category-theory/22-localisation-of-categories
@@ -238,6 +437,18 @@
         - entry: 18-category-theory/23-calculus-of-fractions
           text: Calculus of fractions
           about: Arrows as fractions with one denominator.
+        - entry: 18-category-theory/128-operations-on-localisations
+          text: Operations on localisations
+          about: Composites, products, adjunctions, and quotient categories.
+        - entry: 18-category-theory/129-local-objects-and-bousfield-localisation
+          text: Local objects and Bousfield localisation
+          about: Localisations with a right adjoint.
+        - entry: 18-category-theory/133-derived-functors-as-kan-extensions
+          text: Derived functors as Kan extensions
+          about: The universal property, composites, and adjunctions.
+        - entry: 18-category-theory/134-derivability-structures
+          text: Derivability structures
+          about: Derived functors by resolutions.
 18Fxx:
   title: Categories in geometry and topology
   topics: sheaves, sites, and Grothendieck toposes
@@ -261,10 +472,10 @@
       frames and locales.
 18Gxx:
   title: Homological algebra in category theory, derived categories and functors
-  topics: chain complexes, the Dold–Kan correspondence, derived categories, and spectral sequences
+  topics: chain complexes, triangulated and derived categories, derived functors, t-structures, and spectral sequences
   description: >-
-    Homological algebra: chain complexes, the Dold–Kan correspondence, triangulated and
-    derived categories, derived functors, Ext groups, and spectral sequences.
+    Homological algebra: chain complexes, triangulated and derived categories, t-structures,
+    derived functors, Ext groups, and spectral sequences.
   about:
     - >-
       In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
@@ -272,8 +483,17 @@
       exact. An exact sequence of
       [complexes in an abelian category](18-category-theory/103-complexes-in-abelian-categories)
       gives a long exact sequence of their cohomology objects. In a [triangulated category](18-category-theory/24-triangulated-categories)
-      distinguished triangles take the place of short exact sequences, and representable
-      functors turn them into long exact sequences.
+      distinguished triangles take the place of short exact sequences, and
+      [homological functors](18-category-theory/137-homological-functors) turn them into long exact sequences.
+    - >-
+      A [triangulated functor](18-category-theory/136-triangulated-functors) preserves the distinguished
+      triangles and [commutes with the shifts](18-category-theory/135-functors-that-commute-with-shifts). The
+      [triangulated subcategories](18-category-theory/138-triangulated-subcategories-and-generators) are the
+      kernels of the [Verdier quotients](18-category-theory/139-verdier-quotients), up to direct summands, and
+      their [orthogonal subcategories](18-category-theory/140-orthogonal-subcategories) describe the quotients
+      that have an adjoint. A [t-structure](18-category-theory/141-t-structures) has truncation functors and an
+      abelian category, its [heart](18-category-theory/142-heart-of-a-t-structure). A
+      [t-exact functor](18-category-theory/143-t-exact-functors-and-spectral-objects) is compatible with both.
     - >-
       The [homotopy category of complexes](18-category-theory/104-homotopy-category-of-complexes)
       identifies homotopic morphisms, and it is triangulated by the mapping cones. Its
@@ -292,11 +512,16 @@
       cohomology of a filtered complex, of a double complex, or of a composite of derived
       functors in successive steps.
     - >-
+      Maps from a [projective object](18-category-theory/125-projective-objects) lift along
+      epimorphisms. Projective resolutions define the
+      [left derived functors](18-category-theory/126-left-derived-functors) of an additive
+      functor, and the length of the shortest resolution of an object is its
+      [projective dimension](18-category-theory/127-homological-dimension).
+    - >-
       A simplicial object of an abelian category has a
       [normalised complex](18-category-theory/46-normalised-chain-complexes), which determines
       it by the [Dold–Kan correspondence](18-category-theory/47-dold-kan-correspondence).
-      This sub-area is also for homological dimension and nonabelian
-      homological algebra.
+      This sub-area is also for nonabelian homological algebra.
   start:
     - heading: Complexes and their cohomology
       entries:
@@ -323,6 +548,35 @@
         - entry: 18-category-theory/105-complexes-of-morphisms
           text: Complexes of morphisms
           about: Morphisms up to homotopy as the cohomology of a complex.
+        - entry: 18-category-theory/135-functors-that-commute-with-shifts
+          text: Functors that commute with shifts
+          about: Commutation isomorphisms and morphisms of degree n.
+        - entry: 18-category-theory/136-triangulated-functors
+          text: Triangulated functors
+          about: Adjoints, opposite categories, and derived functors.
+        - entry: 18-category-theory/137-homological-functors
+          text: Homological functors
+          about: Long exact sequences and weak kernels.
+        - entry: 18-category-theory/138-triangulated-subcategories-and-generators
+          text: Triangulated subcategories and generators
+          about: Thick subcategories and generation in steps.
+        - entry: 18-category-theory/139-verdier-quotients
+          text: Verdier quotients
+          about: Localisation of triangulated categories.
+        - entry: 18-category-theory/140-orthogonal-subcategories
+          text: Orthogonal subcategories
+          about: Quotients with an adjoint and the localisation triangle.
+    - heading: t-structures
+      entries:
+        - entry: 18-category-theory/141-t-structures
+          text: t-structures
+          about: Truncation functors and their composites.
+        - entry: 18-category-theory/142-heart-of-a-t-structure
+          text: The heart of a t-structure
+          about: Abelian subcategories and cohomology.
+        - entry: 18-category-theory/143-t-exact-functors-and-spectral-objects
+          text: t-exact functors and spectral objects
+          about: Functors between hearts and a spectral sequence.
     - heading: Derived categories and derived functors
       entries:
         - entry: 18-category-theory/107-derived-categories
@@ -334,6 +588,17 @@
         - entry: 18-category-theory/109-ext-groups
           text: Ext groups
           about: Extensions, long exact sequences, and computation by resolutions.
+    - heading: Resolutions and dimension
+      entries:
+        - entry: 18-category-theory/125-projective-objects
+          text: Projective and injective objects
+          about: Lifting properties, and behaviour under adjoint functors.
+        - entry: 18-category-theory/126-left-derived-functors
+          text: Resolutions and left derived functors
+          about: The horseshoe lemma and long exact sequences.
+        - entry: 18-category-theory/127-homological-dimension
+          text: Homological dimension
+          about: Projective and global dimension, and hereditary categories.
     - heading: Double complexes and spectral sequences
       entries:
         - entry: 18-category-theory/110-total-complexes
@@ -344,25 +609,99 @@
           about: Convergence, spectral objects, and the main examples.
 18Mxx:
   title: Monoidal categories and operads
-  topics: monoidal categories
+  topics: monoidal, braided, and Cartesian categories, duals, Day convolution, and Hopf monoids
   description: >-
-    Monoidal categories and operads in ModernMath: monoidal categories, with a tensor product,
-    a unit object, and coherent isomorphisms.
+    Monoidal categories in ModernMath: braided, Cartesian, and rigid monoidal categories, Day
+    convolution, Hopf monoids, and Markov categories.
   about:
     - >-
       A [monoidal category](18-category-theory/25-monoidal-categories) has a tensor product
       and a unit object, with coherent isomorphisms that reassociate products and remove
-      units.
+      units. If the left adjoint of an adjunction preserves tensor products, then the right adjoint is
+      [compatible with them](18-category-theory/84-monoidal-adjunctions) in a weaker sense. A
+      [localisation](18-category-theory/130-localisation-of-monoidal-categories) at arrows that are stable under
+      tensor products is again monoidal.
     - >-
-      This sub-area is also for braided, ribbon, and fusion categories, Tannakian categories,
+      A [braiding](18-category-theory/79-braided-monoidal-categories) exchanges the two factors of a tensor product, and a
+      symmetry is a braiding whose square is the identity. The
+      [Drinfeld centre](18-category-theory/81-drinfeld-centre) of a monoidal category is braided. In a
+      [Cartesian monoidal category](18-category-theory/85-cartesian-monoidal-categories) the tensor product is the product,
+      and every object can be copied and discarded in exactly one way.
+    - >-
+      New monoidal categories are made from [graded objects](18-category-theory/87-graded-objects), from
+      functors by [Day convolution](18-category-theory/88-day-convolution), and from
+      [morphisms](18-category-theory/89-pushout-product-of-morphisms) by pushout products.
+      Finite-dimensional vector spaces have [duals](18-category-theory/90-dual-objects), and this notion makes
+      sense in every monoidal category. [Hopf monoids](18-category-theory/91-hopf-monoids) generalise groups
+      and Hopf algebras, and the morphisms of a [Markov category](18-category-theory/93-markov-categories) are maps
+      with random values.
+      This sub-area is also for ribbon and fusion categories, Tannakian categories,
       string diagrams, dagger categories, and operads with their generalizations.
+  start:
+    - heading: Monoidal categories
+      entries:
+        - entry: 18-category-theory/25-monoidal-categories
+          text: Monoidal categories
+          about: Tensor products, unit objects, and coherence.
+        - entry: 18-category-theory/84-monoidal-adjunctions
+          text: Monoidal adjunctions
+          about: Which functors inherit a compatibility with tensor products.
+        - entry: 18-category-theory/85-cartesian-monoidal-categories
+          text: Cartesian monoidal categories
+          about: Products as tensor products.
+        - entry: 18-category-theory/86-additive-monoidal-categories
+          text: Additive monoidal categories
+          about: Tensor products of sums and of cokernels.
+        - entry: 18-category-theory/130-localisation-of-monoidal-categories
+          text: Localisation of monoidal categories
+          about: Tensor products on a localised category.
+    - heading: Braidings
+      entries:
+        - entry: 18-category-theory/79-braided-monoidal-categories
+          text: Braided and symmetric monoidal categories
+          about: Exchanging the factors of a tensor product.
+        - entry: 18-category-theory/81-drinfeld-centre
+          text: The Drinfeld centre
+          about: Objects that commute with all others.
+    - heading: Constructions
+      entries:
+        - entry: 18-category-theory/87-graded-objects
+          text: Graded objects
+          about: Families of objects, and the sign rule.
+        - entry: 18-category-theory/88-day-convolution
+          text: Day convolution
+          about: Tensor products of functors.
+        - entry: 18-category-theory/89-pushout-product-of-morphisms
+          text: The monoidal category of morphisms
+          about: Pushout products and ideals.
+    - heading: Duals, Hopf monoids, and probability
+      entries:
+        - entry: 18-category-theory/90-dual-objects
+          text: Dual objects and rigid categories
+          about: Evaluation and coevaluation.
+        - entry: 18-category-theory/91-hopf-monoids
+          text: Bimonoids and Hopf monoids
+          about: Groups and Hopf algebras in a braided category.
+        - entry: 18-category-theory/93-markov-categories
+          text: Markov categories
+          about: Copying, discarding, and random maps.
 18Nxx:
   title: Higher categories and homotopical algebra
-  topics: model categories, quasicategories, and simplicial categories
+  topics: bicategories, model categories, quasicategories, and simplicial categories
   description: >-
-    Homotopical algebra and higher categories: model categories, Reedy categories,
-    quasicategories, 2-categories, and simplicial categories.
+    Homotopical algebra and higher categories: bicategories, 2-categories, model categories,
+    Reedy categories, quasicategories, and simplicial categories.
   about:
+    - >-
+      A [bicategory](18-category-theory/69-bicategories) has morphisms between its morphisms, and
+      the composition of its 1-morphisms is associative up to isomorphism. The
+      [coherence theorem](18-category-theory/71-coherence-for-bicategories) shows that these
+      isomorphisms can be omitted in calculations. The morphisms between bicategories are the
+      [pseudofunctors](18-category-theory/70-pseudofunctors). Notions of category theory, such as
+      [adjunctions](18-category-theory/72-adjunctions-in-bicategories) and
+      [Kan extensions](18-category-theory/73-kan-extensions-in-bicategories), make sense in every
+      bicategory, for example in those of
+      [spans and of profunctors](18-category-theory/74-spans-and-profunctors).
     - >-
       A [model category](18-category-theory/48-model-categories) is a category with three
       classes of morphisms, the weak equivalences, the cofibrations, and the fibrations. Its
@@ -377,10 +716,29 @@
       [2-category](18-category-theory/55-homotopy-2-category-of-quasicategories). Many of them
       are obtained from [simplicial categories](18-category-theory/54-simplicial-categories) by
       the [homotopy coherent nerve](18-category-theory/56-homotopy-coherent-nerve).
-    - >-
-      This sub-area is also for bicategories, weak \(n\)-categories, localizations, other
+      This sub-area is also for double categories, weak \(n\)-categories, localizations, other
       models of \((\infty,1)\)-categories, and \(\infty\)-operads.
   start:
+    - heading: Bicategories
+      entries:
+        - entry: 18-category-theory/69-bicategories
+          text: Bicategories
+          about: Associators and unitors, and monoidal categories as bicategories.
+        - entry: 18-category-theory/70-pseudofunctors
+          text: Pseudofunctors
+          about: Lax functors, transformations, modifications, and the Yoneda lemma.
+        - entry: 18-category-theory/71-coherence-for-bicategories
+          text: Coherence for bicategories
+          about: Why associators and unitors can be omitted.
+        - entry: 18-category-theory/72-adjunctions-in-bicategories
+          text: Adjunctions in bicategories
+          about: Adjoint equivalences, and the correspondence of mates.
+        - entry: 18-category-theory/73-kan-extensions-in-bicategories
+          text: Kan extensions in bicategories
+          about: Kan extensions and Kan lifts, and their relation to adjunctions.
+        - entry: 18-category-theory/74-spans-and-profunctors
+          text: Spans and profunctors
+          about: Two bicategories that generalise matrices.
     - heading: Model categories
       entries:
         - entry: 18-category-theory/48-model-categories
@@ -395,7 +753,7 @@
         - entry: 18-category-theory/51-reedy-categories
           text: Reedy categories
           about: Induction over the degrees of a diagram.
-    - heading: Quasicategories
+    - heading: Quasicategories and simplicial categories
       entries:
         - entry: 18-category-theory/52-quasicategories
           text: Quasicategories
@@ -406,8 +764,6 @@
         - entry: 18-category-theory/55-homotopy-2-category-of-quasicategories
           text: The homotopy 2-category of quasicategories
           about: 2-categories, and equivalences of quasicategories.
-    - heading: Simplicial categories
-      entries:
         - entry: 18-category-theory/54-simplicial-categories
           text: Simplicial categories
           about: Categories with homotopies of all dimensions between their morphisms.

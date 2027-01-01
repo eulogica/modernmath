@@ -132,6 +132,8 @@ Let $n\ge1$. The inclusion $i\colon S^{n-1}\to\mathbb{R}^n\setminus\{0\}$ is a h
 A subset of a topological space is *simply connected* if it is a simply connected space for the subspace topology.
 :::
 
+Spaces in which all sufficiently small loops can be contracted are the subject of {prf:ref}`def-semilocally-simply-connected-space`.
+
 :::{prf:proposition} Simply connected sets
 :label: prop-simply-connected-sets
 

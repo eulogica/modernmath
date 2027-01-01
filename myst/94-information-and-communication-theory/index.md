@@ -1,5 +1,5 @@
 ---
-description: "Information and communication theory: codes on a finite alphabet, prefix-free and uniquely decodable codes, Kraft's inequality, and the Hamming distance."
+description: "Information and communication theory: codes on a finite alphabet, prefix-free and uniquely decodable codes, Kraft's inequality, Shannon entropy and conditional entropy, and the Hamming distance."
 ---
 
 (sec-about-information-and-communication-theory)=
@@ -11,8 +11,9 @@ their primary codes. Each sub-area below links to its page in the
 [tree of ModernMath](https://modernmath.com/msc/94-XX/), with its subjects and the pages
 in it. Permanent tags assigned in this area begin with ZI.
 
-* [94Axx Communication, information](https://modernmath.com/msc/94Axx/): prefix-free and
-  uniquely decodable codes.
+* [94Axx Communication, information](https://modernmath.com/msc/94Axx/): prefix-free and uniquely
+  decodable codes, Shannon entropy, the entropy and the conditional entropy of partitions, and the
+  entropy of signed Poisson sums.
 * [94Bxx Theory of error-correcting codes and error-detecting codes](https://modernmath.com/msc/94Bxx/):
   the Hamming distance.
 * [94Cxx Circuits, networks](https://modernmath.com/msc/94Cxx/): circuit theory,
@@ -26,6 +27,7 @@ elements of an alphabet, the empty word is allowed, and a code is a set of words
 The Hamming distance is defined for an arbitrary finite product of sets: the index
 set is finite, and the value at each index lies in a set of its own. When the
 distance is compared with a weight, each of those sets is an additive group.
+Logarithms in entropies are natural logarithms.
 
 ```{toctree}
 :maxdepth: 1
@@ -35,6 +37,10 @@ distance is compared with a weight, each of those sets is an additive group.
 ```
 
 % history
+
+Shannon's paper of 1948 defines the entropy of finitely many probabilities and the conditional entropy
+(Section 6, pp. 392–396 of {cite}`Shannon1948`). The page on the [entropy of partitions](#sec-entropy-of-partitions) treats them for
+partitions of a probability space into countably many sets.
 
 In his thesis of 1949 Kraft derived the inequality on the lengths of the words of a finite binary code in which no word begins
 with a shorter one (pp. 20–22 and 26 of {cite}`Kraft1949`). McMillan extended it in 1956 to the uniquely decodable codes

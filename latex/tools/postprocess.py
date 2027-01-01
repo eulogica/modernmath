@@ -58,12 +58,14 @@ from bs4 import BeautifulSoup
 
 import dates
 import area_overview
+import copies
 import layout
 import legacy_pages
 import menu
 import page_tags
 import proof_tree_page
 import site_map
+import statement_sources
 import status as result_status
 from proof_tree_page import by_id
 import depgraph
@@ -236,6 +238,7 @@ img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1e
   border:1px solid;white-space:nowrap;vertical-align:.08em}
 .lean-flag.prov-mathlib{background:#eef3fb;color:#1f4a7a;border-color:#a9c1e0}
 .lean-flag.prov-tauceti{background:#f4effb;color:#4a2f7a;border-color:#c6b4e2}
+.lean-flag.prov-paperformalizer{background:#eef7f2;color:#1f5a3c;border-color:#a8d0ba}
 .lean-flag.prov-modernmath{background:#fbf6ea;color:#6b4a0f;border-color:#dfc68a}
 .lean-flag.review-done{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
 .lean-flag.review-none{background:#fff3e6;color:#8a4b00;border-color:#efbf87}
@@ -297,7 +300,6 @@ ENV_RE = re.compile(r"\\begin\{(definition|theorem|proposition|corollary|lemma|c
                     r"example|remark|proof)\}(.*?)\\end\{\1\}", re.S)
 USES_RE = re.compile(r"\\uses\{([^}]*)\}")
 PROVES_RE = re.compile(r"\\proves\{([^}]*)\}")
-ORIGIN_RE = re.compile(r"\\origin\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\}")
 CITE_RE = re.compile(r"\\cite\[([^\]]*)\]\{([^}]*)\}")
 RESULT_LOCATOR = re.compile(r"\b(Theorems?|Lemmas?|Propositions?|Corollar(?:y|ies)|Facts?|Claims?)\b")
 POINTER_BEFORE = re.compile(r"see also|compare|\bcf\.|fuller|for (?:a|another) (?:different|second)|"
@@ -860,8 +862,9 @@ def result_cites(text):
 
 def source_dependencies():
     """For each statement label: the labels its statement and its proof declare with
-    \\uses, and the results of other works that they rely on (\\source, not \\origin); quoted
-    says that its statement gives where it is from (\\origin)."""
+    \\uses, and the results of other works that they rely on (\\source, and none of the lines
+    that say where the literature has the statement, such as \\origin); quoted says that its
+    statement gives where it is from (\\origin or \\earliest)."""
     deps = {}
     for path in [ROOT / "entries" / f"{stem}.tex" for stem in layout.stems(ROOT)]:
         last = None
@@ -880,8 +883,8 @@ def source_dependencies():
                     continue
                 where, text = "proof", body
             d = deps.setdefault(target, {"statement": [], "proof": [], "cites": [], "quoted": False})
-            d["quoted"] |= "\\origin{" in text
-            text = ORIGIN_RE.sub("", text)
+            d["quoted"] |= bool(site_map.QUOTED.search(text))
+            text = site_map.without_literature(text, statement_sources.ROWS)
             for u in USES_RE.findall(text):
                 for x in u.split(","):
                     x = x.strip()
@@ -1107,6 +1110,23 @@ def main():
             dd = dt.find_next_sibling("dd")
             works[dt.a["name"]] = (i, f'{bibliography}#{dt.a["name"]}', dt.get_text(strip=True),
                                    dd.decode_contents().strip())
+
+    # Where the literature has each statement (statement_sources.py), a row for each kind of
+    # source. A work is named by its authors and its year, as on the MyST site, and leads to the
+    # bibliography; the class of its link puts it into the Bibliography of the page too
+    # (cited_works).
+    fields = copies.works()
+
+    def work_link(key):
+        said = html.escape(statement_sources.author_year(fields.get(key, {})) or key)
+        return f'<span class="cite"><a href="{html.escape(works[key][1])}">{said}</a></span>' if key in works else said
+
+    literature = {s["label"]: [(title, statement_sources.html_text(row, work_link))
+                               for title, row in statement_sources.rows(s["text"])]
+                  for s in sources["statements"]}
+
+    def sources_of(label):
+        return literature.get(label, [])
 
     # Figures: plasTeX shows a PNG copy, with the \\includegraphics command as alt text.
     # Show the SVG instead (from ../figures, drawn by figures/make_figures.py), and give it
@@ -1512,7 +1532,8 @@ def main():
         if label not in LEAN:
             return None
         links = [(f'Lean: {d}', F.decl_url(l["source"], d))
-                 for l in F.links[label] for d in l["decls"]]
+                 for l in F.links[label] if l["source"] in formal.COUNTING_SOURCES
+                 for d in l["decls"]]
         return (LEAN[label], formal.MATCHES[F.status(label)].capitalize(), links)
 
     # Badges on the pages.
@@ -1605,6 +1626,10 @@ def main():
             nodes += frag(formal_section(label))
         if label in CERTS:
             nodes += frag(certificate_section(label))
+        if sources_of(label):
+            nodes += frag("<h2>Sources</h2>" + "".join(
+                f"<p>{row}</p>" if title == "Sources" else f"<p><b>{title}</b> {row}</p>"
+                for title, row in sources_of(label)))
         if it["kind"] not in TREE_SKIP:
             svg = proof_tree_svg(label, items, uses_all, cites, bib, name_of)
             heading = "Proof tree" if it["kind"] not in ("Definition", "Conjecture") else "What it rests on"
@@ -1928,8 +1953,11 @@ def main():
         'in a proof assistant, whose kernel checks every step. Below each such statement a line '
         '<b>Lean</b> names the declarations that formalise it, with links to their documentation '
         'and to their source; the statement\'s tag page says more about them. ModernMath does not '
-        'copy the code of Mathlib or Tau Ceti: it links to it, at the commit named below. A '
-        'result formalised as stated, or in greater generality, is flagged <span class="status-badge '
+        'copy external code. It links to each library at the commit named below. '
+        'Only links to Mathlib and Tau Ceti count towards coverage. The Linked column '
+        'includes all libraries. The area table excludes examples and remarks. '
+        'A result formalised as stated or in greater generality in Mathlib or Tau Ceti '
+        'is flagged <span class="status-badge '
         'st-certified">Certified</span> (<a href="status.html">flags of the results</a>), and has a '
         'full green outline in the proof trees and the dependency graphs by area. A result that '
         'ModernMath\'s own Lean code proves has a <a href="#certificates">certificate</a>.</p>'
@@ -1993,7 +2021,7 @@ def main():
         'was written, and how far a person has reviewed it.</p>' + native_table +
         '<h2>Sources and credits</h2>'
         '<p>The links point to the following works, at the commits named. ModernMath copies '
-        'none of their Lean code: each declaration is linked to its documentation and to its '
+        'none of their Lean code. Each declaration links to its documentation when available and to its '
         'source file, where its copyright notice and authors are.</p>'
         f'<ul>{credits}</ul>'
         f'<p>How the links are kept and checked, and how to add one: '
@@ -2042,12 +2070,14 @@ def main():
         'its sub-area, and colours its outline in the proof trees and the dependency graphs by area:</p>'
         f'<ul>{meaning}</ul>'
         '<p>The flag is read off the sources at every build. A result is certified when one of its '
-        '<a href="formalisation.html">formal links</a> formalises it as stated or in greater '
+        '<a href="formalisation.html">links to Mathlib or Tau Ceti</a> formalises it as stated or in greater '
         'generality, or when ModernMath\'s own Lean code proves it with a '
         '<a href="formalisation.html#certificates">certificate</a> whose Lean statements a person '
         'has reviewed. Otherwise the works its statement cites decide: if any of them is a preprint or '
         'a manuscript, the result is flagged as a preprint, since part of it is not yet published; '
         'if they are all journal articles, books, or chapters of books, it is flagged as published. '
+        'Works that its sources name for another name, another meaning, other hypotheses, or a flawed '
+        'proof do not count. '
         'The Stacks Project, which is only online, is passed over where a published work is cited '
         'beside it, and counts as a preprint where none is. '
         'A result whose statement cites nothing takes the flag of the works its proof cites. A few '
@@ -2104,7 +2134,8 @@ def main():
 
     # The box after every statement on its page, as on the MyST site (block() in
     # myst/tools/site_map.py): the flag of a result, and folded under it what the statement
-    # and its proof use, what uses it, its formalisations and the links to its other views.
+    # and its proof use, what uses it, its formalisations, its sources and the links to its
+    # other views.
     # (Added last, so that tag pages and the proof tree pages, which copy the statements, do
     # not repeat it; the flag was in the heading of the statement for them.)
     place = {s["label"]: i for i, s in enumerate(sources["statements"])}  # in document order
@@ -2159,6 +2190,7 @@ def main():
         cert = label in CERTS and CERTS[label]["current"]
         if cert:
             rows.append(certificate_row(label))
+        rows += [f"<b>{title}</b> {row}" for title, row in sources_of(label)]
         rows.append(" · ".join(last))
         # Folded, as on the MyST site (myst/tools/site_map.py): readers open it when they
         # want it, and programs read it in the page as it is.
@@ -2169,7 +2201,7 @@ def main():
             badge.decompose()
         nav = frag(f'<nav class="dep-links{f" flag-{st}" if st else ""}" '
                    f'aria-label="Links for {html.escape(site_map.untex(name_of(label)))}">{flag}'
-                   f'<details class="mm-fold"><summary>{site_map.links_summary(lean or cert)}</summary>'
+                   f'<details class="mm-fold"><summary>{site_map.links_summary(lean or cert, sources_of(label))}</summary>'
                    '<div class="mm-body">' + "".join(f"<p>{r}</p>" for r in rows) + code
                    + "</div></details></nav>")
         el.insert_after(nav[0])
