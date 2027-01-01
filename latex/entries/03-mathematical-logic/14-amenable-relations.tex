@@ -35,7 +35,11 @@ countable are treated on Page~\ref{sec:amenable-groups}.
 
 \begin{definition}[Amenable groups]\label{def:amenable-group}
 \uses{def:countable-er}
-\source{\cite[Definition~7.4.1]{Gao2009}}
+\earliest{\cite[pp.~78--79]{vonNeumann1929}, for every group}
+\origin{\cite[Definition~7.4.1, p.~168]{Gao2009}; \cite[Definition~0.2, p.~5]{Paterson1988}, for
+  locally compact groups and with means, which are the integrals of these measures (pp.~2--3)}
+\othername{\cite[p.~79]{vonNeumann1929}: \emph{messbare Gruppe} (measurable group);
+  \cite[p.~243]{Folner1955}: $G$ has a \emph{full Banach mean value}}
 A \emph{finitely additive probability measure} on a set $X$ is a map
 $\mu$ from the subsets of $X$ to $[0,1]$ with $\mu(\emptyset)=0$, $\mu(X)=1$, and
 $\mu(A\cup B)=\mu(A)+\mu(B)$ for disjoint $A,B$. A countable group $G$ is
@@ -45,7 +49,14 @@ $\mu(gA)=\mu(A)$ for all $g\in G$ and $A\subseteq G$.
 
 \begin{definition}[The Reiter condition and the Følner condition]\label{def:folner}
 \uses{def:amenable-group}
-\source{\cite[Definition~7.4.2]{Gao2009}}
+\earliest{\cite[condition~(1), p.~245]{Folner1955} for the Følner condition, with right
+  translations and $|F\cap Fg_i|\geq k|F|$ for all $k<1$}
+\earliest{\cite[Definition~2, p.~521]{Day1957} for the Reiter condition, as the existence of a net of
+  such functions with finite support, for semigroups}
+\origin{\cite[Definition~7.4.2, p.~169]{Gao2009}; \cite[pp.~7--8 and~126]{Paterson1988}, for locally
+  compact groups}
+\othername{for the Reiter condition, \cite[Definition~2, p.~521]{Day1957}: \emph{strongly amenable};
+  \cite[p.~126]{Paterson1988}: property $P_1$}
 A countable group $G$ satisfies the \emph{Reiter condition} if for all
 $\varepsilon>0$ and $g_1,\dots,g_n\in G$ there is $f\colon G\to\mathbb{R}_{\geq0}$
 with $\sum_{g\in G}f(g)=1$ and $\sum_{g\in G}|f(g)-f(g_i^{-1}g)|<\varepsilon$ for
@@ -56,7 +67,13 @@ $|g_iF\mathbin{\triangle}F|<\varepsilon|F|$ for $1\leq i\leq n$.
 
 \begin{theorem}\label{thm:reiter-folner-amenable}
 \uses{def:folner}
-\source{\cite[Theorem~7.4.3]{Gao2009}; \cite[Section~7.4]{Gao2009}}
+\earliest{\cite[Main Theorem, p.~245, proved on pp.~245--253]{Folner1955} for the equivalence of the
+  Følner condition with amenability}
+\earliest{\cite[Theorem~1, p.~524]{Day1957} for the equivalence of the Reiter condition with
+  amenability, for semigroups}
+\origin{\cite[Theorem~7.4.3, pp.~169--170]{Gao2009} for the first sentence;
+  \cite[Proposition~0.8, p.~8, and Theorem~4.10, pp.~131--132]{Paterson1988} for both equivalences,
+  for locally compact groups}
 A countable group that satisfies the Reiter condition satisfies the Følner
 condition, and a countable group that satisfies the Følner condition is
 amenable. For countable groups,
@@ -80,14 +97,19 @@ large enough.
 
 \begin{example}\label{ex:amenable-groups}
 \uses{def:amenable-group, def:folner}
-\source{\cite[Exercises~7.4.1, 7.4.3, and~7.4.4]{Gao2009}}
+\earliest{\cite[D, p.~80, and B, pp.~94--95]{vonNeumann1929} for finite groups, and for products as a
+  case of extensions, in terms of amenability}
+\origin{\cite[Example~0.3, p.~5, and Proposition~0.8, p.~8]{Paterson1988} for $\mathbb{Z}$ and for the
+  equivalence of the Reiter condition with amenability}
 Finite groups are amenable, the groups $\mathbb{Z}^n$ satisfy the Reiter
 condition, and the Reiter condition passes to products of two groups.
 \end{example}
 
 \begin{proposition}\label{prop:f2-not-amenable}
 \uses{def:amenable-group}
-\source{\cite[Proposition~7.4.4]{Gao2009}}
+\earliest{\cite[Satz~6, pp.~98--103, with the remark on p.~83]{vonNeumann1929} for every group that
+  has a free subgroup of two generators}
+\origin{\cite[Proposition~7.4.4, p.~170]{Gao2009}; \cite[Example~0.6, p.~6]{Paterson1988}}
 The free group $F_2$ is not amenable.
 \end{proposition}
 
@@ -105,7 +127,15 @@ them sum to at most $1$, a contradiction.
 
 \begin{definition}[Amenable equivalence relations]\label{def:amenable-er}
 \uses{def:countable-er}
-\source{\cite[Definition~7.4.5]{Gao2009}}
+\origin{\cite[Definition~7.4.5, p.~171]{Gao2009}; \cite[Definition~8.2, p.~81, and
+  p.~88]{Kechris2024}}
+\othermeaning{\cite[Definition~3.1, p.~27]{Zimmer1977}: every invariant field of compact convex sets
+  for a cocycle has an invariant section; \cite[Definition~6, p.~437]{ConnesFeldmanWeiss1981}: there
+  is an invariant mean, for a quasi-invariant measure; both notions are equivalent to the one here by
+  \cite[Theorem~8.21, p.~90]{Kechris2024}; \cite[Definition~2.4,
+  p.~21]{JacksonKechrisLouveau2002}: there is a $\mu$-measurable family of means on the classes; this
+  implies the notion here, and the converse is known under the continuum hypothesis
+  \cite[Remark~8.23, p.~91]{Kechris2024}}
 Let $X$ be a standard Borel space, $\mu$ a Borel probability measure on $X$, and
 $E$ a countable Borel equivalence relation on $X$. Then $E$ is
 \emph{$\mu$-amenable} if there are Borel functions $\varphi_n\colon E\to\mathbb{R}_{\geq0}$
@@ -117,7 +147,8 @@ $(x,x')\in E\cap(A\times A)$.
 
 \begin{proposition}[Orbits of amenable groups]\label{prop:reiter-amenable-er}
 \uses{def:amenable-er, def:folner}
-\source{\cite[Proposition~7.4.6]{Gao2009}}
+\earliest{\cite[Proposition~2.13(i), p.~26]{JacksonKechrisLouveau2002}}
+\origin{\cite[Proposition~7.4.6, p.~171]{Gao2009}}
 Let $G$ be a countable group that satisfies the Reiter condition, $X$ a Borel
 $G$-space, and $\mu$ a Borel probability measure on $X$. Then $E^X_G$ is
 $\mu$-amenable.
@@ -145,7 +176,12 @@ holds with $A=X$.
 
 \begin{theorem}[Free actions with an invariant measure]\label{thm:amenable-er-group}
 \uses{def:amenable-er, def:amenable-group}
-\source{\cite[Definition~7.4.7 and Theorem~7.4.8]{Gao2009}}
+\earliest{\cite[Proposition~2.14, pp.~27--28]{JacksonKechrisLouveau2002}, for relations that are
+  amenable at all points, as $E$ is on the set $A$ of the definition}
+\origin{\cite[Theorem~7.4.8, p.~172]{Gao2009}}
+\otherhypotheses{\cite[Proposition~4.3.3, p.~79]{Zimmer1984} for ergodic actions, free or not, that are
+  amenable in the sense of Zimmer; \cite[Proposition~2.5(ii), p.~21]{JacksonKechrisLouveau2002} with
+  measurable families of means on the classes}
 Let $G$ be a countable group acting freely on a standard Borel space $X$ by a
 Borel action, and let $\mu$ be a $G$-invariant Borel probability measure on $X$,
 that is, $\mu(g\cdot S)=\mu(S)$ for all $g\in G$ and Borel $S\subseteq X$. If
@@ -181,7 +217,9 @@ amenable.
 
 \begin{lemma}[The free part of the shift]\label{lem:free-part-full}
 \uses{def:e-infinity}
-\source{\cite[Lemma~7.4.9]{Gao2009}; \cite[Exercise~7.4.5]{Gao2009}}
+\earliest{\cite[Lemma~4.3, p.~928]{AdamsKechris2000} for the measure of the free part}
+\origin{\cite[Lemma~7.4.9, pp.~172--173]{Gao2009} for the same; the invariance of $\mu$ is seen at once
+  on the sets that depend on finitely many coordinates}
 Let $G$ be a countably infinite group acting by shift on $2^G$, and $\mu$ the
 product measure on $2^G$ that gives each coordinate the values $0$ and $1$ with
 probability $1/2$. The free part of the action, the set of points with trivial
@@ -232,7 +270,11 @@ one, and for every Borel function $u\colon E\to[0,\infty]$ the function $x\mapst
 
 \begin{definition}[Quasi-invariant measures and invariant means]\label{def:invariant-mean-er}
 \uses{def:countable-er, thm:lusin-novikov}
-\source{\cite[Definitions~5 and~6, p.~437]{ConnesFeldmanWeiss1981}}
+\earliest{\cite[\S2, p.~291, and Theorem~2(a), p.~293]{FeldmanMoore1977} for (1) and (2)}
+\earliest{\cite[pp.~433--434, and Definitions~5 and~6, p.~437]{ConnesFeldmanWeiss1981} for (3)
+  and (4)}
+\othername{\cite[Theorem~2(a), p.~293]{FeldmanMoore1977}: $m_\nu$ is the \emph{left counting measure}
+  of $\nu$}
 Let $E$ be a countable Borel equivalence relation on a standard Borel space $X$, and let $\nu$ be a Borel probability measure
 on $X$.
 \begin{enumerate}
@@ -264,7 +306,10 @@ The next theorem is stated without proof.
 
 \begin{theorem}[Connes--Feldman--Weiss theorem]\label{thm:connes-feldman-weiss}
 \uses{def:invariant-mean-er, def:countable-er}
-\source{\cite[Theorem~10, p.~444, and the text after Definition~1, p.~434]{ConnesFeldmanWeiss1981}}
+\earliest{\cite[Theorem~10, p.~444, and the text after Definition~1,
+  p.~434]{ConnesFeldmanWeiss1981}; the step from (b) to (a) is called easy there}
+\origin{\cite[Theorem~5.3.42, pp.~135--136]{AnantharamanDelarocheRenault2000}, with hyperfinite
+  relations in place of the automorphism $T$}
 Let $E$ be a countable Borel equivalence relation on a standard Borel space $X$, and let $\nu$ be a Borel probability measure
 on $X$ that is quasi-invariant under $E$. The following are equivalent.
 \begin{enumerate}
@@ -279,7 +324,17 @@ the exceptional null set is a union of classes.
 
 \begin{theorem}[Hyperfiniteness almost everywhere]\label{thm:hyperfinite-almost-everywhere}
 \uses{def:amenable-er, def:hyperfinite, def:countable-er, def:amenable-group, def:g-space, def:orbits}
-\origin{\cite[Theorem~6.1, p.~209]{DJK1994} (item (1), from (a) to (b), and item (2)); \cite[Theorem~6, p.~163]{OrnsteinWeiss1980} (item (2), for nonsingular actions and measures without atoms)}
+\origin{\cite[Proposition~2.13(i), p.~26]{JacksonKechrisLouveau2002} for item (1), from (b) to (a), and
+  for the step from item (1) to item (2);
+  \cite[Proposition~3.1.22, p.~64, and Theorem~5.3.42,
+  pp.~135--136]{AnantharamanDelarocheRenault2000} for item (1), from (a) to (b), for a quasi-invariant
+  measure, to which the general case is reduced in \cite[p.~22]{JacksonKechrisLouveau2002}}
+\otherhypotheses{\cite[Theorem~10, p.~444]{ConnesFeldmanWeiss1981} for item (1), for a
+  quasi-invariant measure, with invariant means, and up to a null set;
+  \cite[Proposition~2.13(ii), p.~27, with Theorem~2.6, p.~22]{JacksonKechrisLouveau2002} for item (1),
+  from (a) to (b), under the continuum hypothesis;
+  \cite[Corollary~18, pp.~447--448]{ConnesFeldmanWeiss1981} for item (2), for ergodic nonsingular
+  actions of amenable locally compact Polish groups}
 Let $X$ be a standard Borel space, and let $\mu$ be a Borel probability measure on $X$.
 \begin{enumerate}
 \item For a countable Borel equivalence relation $E$ on $X$ the following are equivalent.
@@ -377,36 +432,46 @@ So no $E_\infty$-invariant Borel set $A$ with $\mu(A)=1$ has the property in (b)
 \history
 
 Von Neumann defined amenable groups in 1929, under the name measurable groups, in order to explain why a
-finitely additive measure on all subsets, invariant under motions, exists on the line and in the plane but not
-in space. The paper traces the paradoxical decomposition of the sphere found by Hausdorff to a free group of
-two generators inside the group of rotations \cite{vonNeumann1929}. This is the origin of
-Proposition~\ref{prop:f2-not-amenable}. The word amenable was coined by Day in 1949, and the theory was worked
-out in a paper of 1950 \cite{Day1950}. Følner gave the condition with finite sets in 1955 \cite{Folner1955}.
-Reiter had used the condition with functions for abelian groups since 1952, and proved in 1965 that it is
-equivalent to amenability \cite{Reiter1965}. These dates are taken from the historical survey in a paper by
-Bühler and Kaimanovich \cite[Section~1]{BuhlerKaimanovich2021}.
+finitely additive measure on all subsets, invariant under motions, exists on the line and in the plane but
+not in space. The paper traces the paradoxical decomposition of the sphere found by Hausdorff to a free
+group of two generators inside the group of rotations \cite[pp.~78--84]{vonNeumann1929}. This is the origin
+of Proposition~\ref{prop:f2-not-amenable}. The word amenable was coined by Day in 1949, and the theory was
+worked out in a paper of 1950 \cite{Day1950}. Følner gave the condition with finite sets in 1955, and proved
+that it is equivalent to the existence of an invariant mean \cite[Main Theorem, p.~245]{Folner1955}. Day
+proved in 1957 that an amenable semigroup is strongly amenable, which is the Reiter condition for functions
+with finite support \cite[Theorem~1, p.~524]{Day1957}. Reiter had used the condition with functions for
+abelian groups since 1952, and proved in 1965 that it is equivalent to the amenability of a locally compact
+group \cite{Reiter1965}. The dates of Day's word and of Reiter's work are taken from the historical survey
+in a paper by Bühler and Kaimanovich \cite[Section~1]{BuhlerKaimanovich2021}.
 
-Zimmer extended amenability to ergodic actions and to equivalence relations with a measure
-\cite{Zimmer1977}, by a fixed point property for cocycles. Dye conjectured
-that every action of a countable amenable group is orbit equivalent to an action of
-$\mathbb{Z}$, as it is told in the paper of Connes, Feldman, and Weiss \cite[p.~433]{ConnesFeldmanWeiss1981}. Ornstein and Weiss announced in
-1980, with a sketch of the proofs, that this holds for all nonsingular actions on a space without atoms, free or not
-\cite[Theorem~6, p.~163]{OrnsteinWeiss1980}. In 1981 Connes, Feldman, and Weiss defined the amenability of a
-countable equivalence relation with a quasi-invariant measure by invariant means, and proved that such a relation is amenable if and only if it is
-hyperfinite, up to a set of measure zero \cite[Definitions~5 and~6, p.~437, and Theorem~10, p.~444]{ConnesFeldmanWeiss1981}. They note that for
-free actions of discrete amenable groups the hyperfiniteness is a result of Ornstein and Weiss \cite[p.~447]{ConnesFeldmanWeiss1981}.
-Dougherty, Jackson, and Kechris stated the theorem for arbitrary measures and for all Borel actions of countable amenable groups, with an exceptional null set that is
-invariant, as in Theorem~\ref{thm:hyperfinite-almost-everywhere}.
-They recorded the question, with a reference to Weiss, whether the orbit equivalence relation of every action of a countable amenable group is hyperfinite,
-without the removal of a null set \cite[Theorem~6.1, p.~209]{DJK1994}. A definition by families of probability measures on the classes that are
-asymptotically invariant, as in Definition~\ref{def:amenable-er}, was studied by Kaimanovich in 1997
-\cite{Kaimanovich1997}.
+Zimmer extended amenability to ergodic actions and to ergodic equivalence relations with a measure, by a
+fixed point property for cocycles \cite[Definition~3.1, p.~27]{Zimmer1977}. He showed in the same paper of
+1977 that the orbit equivalence relation of an ergodic action is amenable if and only if there is a mean for
+it that is invariant under the group \cite[Proposition~4.1, p.~30]{Zimmer1977}. Dye conjectured that every
+action of a countable amenable group is orbit equivalent to an action of $\mathbb{Z}$, as it is told in the
+paper of Connes, Feldman, and Weiss \cite[p.~433]{ConnesFeldmanWeiss1981}. Ornstein and Weiss announced in
+1980, with some indications about the proofs, that this holds for all nonsingular actions on a space without
+atoms, free or not \cite[Theorem~6, p.~163]{OrnsteinWeiss1980}. In 1981 Connes, Feldman, and Weiss defined
+the amenability of a countable equivalence relation with a quasi-invariant measure by invariant means, and
+proved that such a relation is amenable if and only if it is hyperfinite, up to a set of measure zero
+\cite[Definitions~5 and~6, p.~437, and Theorem~10, p.~444]{ConnesFeldmanWeiss1981}. They note that for free
+actions of discrete amenable groups the hyperfiniteness is a result of Ornstein and Weiss
+\cite[p.~447]{ConnesFeldmanWeiss1981}. Dougherty, Jackson, and Kechris stated the theorem, without a new
+proof, for arbitrary measures and for all Borel actions of countable amenable groups, with an exceptional
+null set that is invariant, as in Theorem~\ref{thm:hyperfinite-almost-everywhere}. They recorded the
+question, with a reference to Weiss, whether the orbit equivalence relation of every action of a countable
+amenable group is hyperfinite, without the removal of a null set \cite[Theorem~6.1, p.~209]{DJK1994}.
+Jackson, Kechris, and Louveau explained how the case of an arbitrary measure follows from that of a
+quasi-invariant one \cite[p.~22]{JacksonKechrisLouveau2002}. A definition by families of probability
+measures on the classes that are asymptotically invariant, as in Definition~\ref{def:amenable-er}, was
+studied by Kaimanovich in 1997 \cite{Kaimanovich1997}. Lecture notes of Marks prove directly that this
+condition is equivalent to hyperfiniteness almost everywhere \cite{Marks2026CFW}.
 
 Kechris brought amenability into the descriptive theory of equivalence relations in 1991, in order to answer
 a question of Slaman and Steel on Turing degrees \cite{Kechris1991}. Jackson, Kechris, and Louveau replaced the
 notion in 2002 by one that involves only Borel functions \cite[Section~2.4]{JacksonKechrisLouveau2002}. Whether
 every amenable relation in this sense is hyperfinite was left open there. Their paper also contains
-Theorem~\ref{thm:amenable-er-group} \cite[Proposition~2.5]{JacksonKechrisLouveau2002}. Apart from the part on hyperfiniteness almost everywhere, the text follows
+Theorem~\ref{thm:amenable-er-group} \cite[Propositions~2.5 and~2.14]{JacksonKechrisLouveau2002}. Apart from the part on hyperfiniteness almost everywhere, the text follows
 Section~7.4 of Gao's book \cite{Gao2009}, which chooses the definitions so that the proof that $E_\infty$ is
 not hyperfinite is complete.
 

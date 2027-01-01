@@ -167,23 +167,37 @@ are equivalent.
 
 The question how well one can choose a point in each section of a set was studied under the name
 uniformisation. Lusin, prompted by a remark of Hadamard, showed in 1930 that a Borel set in the
-plane can be uniformised by a coanalytic set {cite:p}`Lusin1930`. Lusin had proved in 1917 that
-analytic sets are measurable {cite:p}`Lusin1917`. Jankov, whose name is printed as Jankoff,
-proved in 1941 that an analytic set in the plane has a uniformisation with the Baire property,
-of a simple form in terms of analytic sets {cite:p}`Jankoff1941`. Von Neumann proved a
-measurable selection theorem in the paper on the reduction theory of rings of operators
-{cite:p}`vonNeumann1949`. The paper appeared in 1949, but the result was obtained before the war
-(Section 4E of {cite}`Moschovakis1980`). {prf:ref}`thm-jankov-von-neumann` bears the two names,
-as in the books of Gao (Theorem 6.4.3 of {cite}`Gao2009`) and Hjorth (Theorem 2.54 of
-{cite}`Hjorth2000`). In 1965 Kuratowski and Ryll-Nardzewski proved a general theorem on Borel
-selectors for maps whose values are closed sets {cite:p}`KuratowskiRyllNardzewski1965`.
+plane can be uniformised by a coanalytic set {cite:p}`Lusin1930`, and Sierpiński gave another
+proof in the same year (pp. 136–138 of {cite}`Sierpinski1930Uniformisation`). Lusin had stated
+in 1917, without proof, that analytic sets are Lebesgue measurable (Theorem V, p. 93 of
+{cite}`Lusin1917`). According to the review in the *Jahrbuch über die Fortschritte der
+Mathematik*, Jankov, whose name is printed as Jankoff, proved in 1941 that an analytic set in
+the plane has a uniformisation with the Baire property, of a simple form in terms of analytic
+sets {cite:p}`Jankoff1941`. Von Neumann proved a measurable selection theorem in the paper on
+the reduction theory of rings of operators {cite:p}`vonNeumann1949`. The paper appeared in 1949,
+but the result was obtained before the war (p. 272 of {cite}`Moschovakis1980`).
+{prf:ref}`thm-jankov-von-neumann` bears the two names, as in the books of Gao (Theorem 6.4.3 of
+{cite}`Gao2009`) and Hjorth (Theorem 2.54 of {cite}`Hjorth2000`).
+
+For classes that are closed, Ryll-Nardzewski proved in 1964 that a decomposition of a complete
+separable metric space has a Borel transversal if the saturation of every open set is open
+(Lemma, p. 129 of {cite}`RyllNardzewski1964`). Such results were also used in the theory of
+C*-algebras: Effros applied in 1965 a lemma of Dixmier to closed orbits (p. 49 of
+{cite}`Effros1965`), and Arveson proves a variation of a theorem of Dixmier (Theorem 3.4.1, p.
+75 of {cite}`Arveson1976`). In 1965 Kuratowski and Ryll-Nardzewski proved a general theorem on
+Borel selectors for maps whose values are closed sets {cite:p}`KuratowskiRyllNardzewski1965`,
+which is Theorem 5.2.1 in the book of Srivastava (p. 189 of {cite}`Srivastava1998`).
 {prf:ref}`prop-closed-classes-selector` is of this kind, and Srivastava extended the statement
-in 1979 to classes that are $G_\delta$ {cite:p}`Srivastava1979`.
+in 1979 to classes that are $G_\delta$ {cite:p}`Srivastava1979`; a proof is also in the book
+(Theorem 5.9.2, pp. 213–214 of {cite}`Srivastava1998`).
 
 For group actions, special cases of {prf:ref}`cor-burgess-selector` had been known and used in
-the theory of C*-algebras. Burgess proved the general case in 1979, with Vaught transforms
-{cite:p}`Burgess1979`. The abstract form is in a paper by Kechris of 1992 on countable sections,
-where a $\sigma$-ideal on each class takes the place of the group (Theorem 2.4 of
+the theory of C*-algebras; one is a theorem of Effros of 1965 (Theorem 2.9, pp. 47–49 of
+{cite}`Effros1965`). Burgess proved the corollary in 1979 for the invariant Borel subsets of
+Polish $G$-spaces, with Vaught transforms {cite:p}`Burgess1979`. By a later theorem of Becker
+and Kechris every Borel $G$-space is of this form up to isomorphism (Theorem 5.2.1, p. 58 of
+{cite}`BeckerKechris1996`). The abstract form is in a paper by Kechris of 1992 on countable
+sections, where a $\sigma$-ideal on each class takes the place of the group (Theorem 2.4 of
 {cite}`Kechris1992`). The word idealistic was introduced by Kechris and Louveau in 1997 (Section
 4 of {cite}`KechrisLouveau1997`). Their definition also requires the countable chain condition
 for the ideals, which {prf:ref}`def-idealistic` does not.
@@ -191,6 +205,7 @@ for the ideals, which {prf:ref}`def-idealistic` does not.
 {prf:ref}`thm-dense-orbit-e0` is due to Becker and Kechris (Theorem 3.4.5 of
 {cite}`BeckerKechris1996`). The equivalences with universally measurable maps, with measurable
 selectors, and with ergodic measures in {prf:ref}`thm-smooth-characterisations` and
-{prf:ref}`thm-e0-characterisations` were stated by Harrington, Kechris, and Louveau together with
-their dichotomy (Section 1 of {cite}`HKL1990`). The text follows Sections 3.4, 5.4, 6.2, and 6.4
-of Gao's book {cite:p}`Gao2009`.
+{prf:ref}`thm-e0-characterisations` were stated by Harrington, Kechris, and Louveau together
+with their dichotomy, with selectors that are measurable for the smallest $\sigma$-algebra that
+contains the open sets and is closed under the Souslin operation (p. 905 of {cite}`HKL1990`).
+The text follows Sections 3.4, 5.4, 6.2, and 6.4 of Gao's book {cite:p}`Gao2009`.

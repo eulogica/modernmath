@@ -94,31 +94,42 @@ $E_{c_0}$ of {prf:ref}`def-ellp`.
 
 % history
 
-Increasing unions of smooth relations were first studied with a measure. They occur in the trajectory theory of Vershik, where they are
-called tame, and are surveyed by Vershik and Fedorov {cite:p}`VershikFedorov1987`. {prf:ref}`thm-hypersmooth-countable` is contained in the
-characterisation of hyperfinite relations by Dougherty, Jackson, and Kechris (Theorem 5.1 of {cite}`DJK1994`). The same paper calls
-increasing unions of smooth relations hypersmooth, and it notes that all of them embed into $E_1$ (Section 8, p. 213 of {cite}`DJK1994`).
-The statements of {prf:ref}`prop-hypersmooth-closure` are in the paper of Kechris and Louveau of 1997 (Section 1 of
+Increasing unions of smooth relations were first studied with a measure. They occur in the
+trajectory theory of Vershik, where they are called tame, and are surveyed by Vershik and Fedorov
+{cite:p}`VershikFedorov1987`. {prf:ref}`thm-hypersmooth-countable` is contained in the
+characterisation of hyperfinite relations by Dougherty, Jackson, and Kechris (Theorem 5.1 of
+{cite}`DJK1994`). The same paper calls increasing unions of smooth relations hypersmooth, and it
+notes that all of them embed into $E_1$ (Section 8, p. 213 of {cite}`DJK1994`). The statements of
+{prf:ref}`prop-hypersmooth-closure` are in the paper of Kechris and Louveau of 1997 (Section 1 of
 {cite}`KechrisLouveau1997`).
 
-That $E_1$ is not reducible to a countable relation was known earlier in ergodic theory. Kechris refers for it to the paper of Feldman,
-Hahn, and Moore on countable sections {cite:p}`FeldmanHahnMoore1978`, to the paper of Feldman and Ramsay {cite:p}`FeldmanRamsay1985`, and to
-arguments by category found by Jackson and by Louveau independently (Section 1 of {cite}`Kechris1992`). {prf:ref}`thm-e1-not-countable` is a
-stronger form (Theorem 1.5 of {cite}`KechrisLouveau1997`). Kechris and Louveau also proved {prf:ref}`thm-e1-orbit` (Theorem 4.2 of
-{cite}`KechrisLouveau1997`). The proof with turbulence is due to Hjorth, and it is in Gao's book (Section 10.6 of {cite}`Gao2009`). Kechris
-and Louveau also raised versions of the converse, one of which asks whether $E_1$ is the only obstacle to a Polish topology on a Borel
-subgroup. Solecki answered this for abelian subgroups in 2009: the subgroup is Polishable, or $E_1$ embeds into its coset equivalence
-relation {cite:p}`Solecki2009`.
+That $E_1$ is not reducible to a countable relation was known earlier in ergodic theory. Kechris
+refers for it to the paper of Feldman, Hahn, and Moore on countable sections, which shows that
+$E_1$, on an infinite torus with Haar measure, has no countable section for almost all classes
+(Example 6.5, pp. 214–215 of {cite}`FeldmanHahnMoore1978`), to the paper of Feldman and Ramsay
+{cite:p}`FeldmanRamsay1985`, and to arguments by category found by Jackson and by Louveau
+independently (pp. 286–287 of {cite}`Kechris1992`). He proved it for Borel reductions in the
+same paper, from his characterisation of locally compact groups by their actions (Theorem 1.6,
+p. 286, and Section 5, p. 294 of {cite}`Kechris1992`). {prf:ref}`thm-e1-not-countable` is a
+stronger form (Theorem 1.5, p. 221 of {cite}`KechrisLouveau1997`). Kechris and Louveau also
+proved {prf:ref}`thm-e1-orbit` (Theorem 4.2, p. 239 of {cite}`KechrisLouveau1997`). The proof
+with turbulence is due to Hjorth (Theorem 8.2, p. 149 of {cite}`Hjorth2000`), and it is in Gao's
+book (Section 10.6 of {cite}`Gao2009`). Kechris and Louveau also raised versions of the
+converse, one of which asks whether $E_1$ is the only obstacle to a Polish topology on a Borel
+subgroup. Solecki answered this for abelian subgroups in 2009: the subgroup is Polishable, or
+$E_1$ embeds into its coset equivalence relation {cite:p}`Solecki2009`.
 
-{prf:ref}`thm-sami` is due to Sami, who published it in 1994 {cite:p}`Sami1994`. The proof by a
-generalised Scott analysis, with the bound, is Hjorth's (Corollary 6.55 of {cite}`Hjorth2000`).
-Becker and Kechris proved {prf:ref}`thm-borel-orbit-stabilisers` (Theorem 7.1.2 of
-{cite}`BeckerKechris1996`). The text follows Chapter 8 of Gao's book, where the reducibility
-order among the coset relations of Polishable subgroups is described as very complicated, with
-many open questions (Section 8.2 of {cite}`Gao2009`).
+{prf:ref}`thm-sami` is due to Sami, who published the main step in 1994 (Proposition 3.7, p. 342
+of {cite}`Sami1994`); Becker and Kechris stated it in the form given here (Theorem 7.1.1, p. 98
+of {cite}`BeckerKechris1996`). The proof by a generalised Scott analysis, with the bound, is
+Hjorth's (Corollary 6.55, p. 113 of {cite}`Hjorth2000`). Becker and Kechris proved
+{prf:ref}`thm-borel-orbit-stabilisers` (Theorem 7.1.2, p. 98 of {cite}`BeckerKechris1996`). The
+text follows Chapter 8 of Gao's book, where the reducibility order among the coset relations of
+Polishable subgroups is described as very complicated, with many open questions (Section 8.2 of
+{cite}`Gao2009`).
 
-
-Kechris and Louveau stated as a basic open problem whether the union of an increasing sequence of hypersmooth relations is hypersmooth
-(Problem 1.2, p. 219 of {cite}`KechrisLouveau1997`). The negative answer in {prf:ref}`rem-hypersmooth-increasing-unions` is due to Lupini
-(Corollary 1.2 of {cite}`LupiniHypersmooth2026`), and the statement on subrelations in the same remark is Lemma 1.3 of the same work, a
-preprint of 25 December 2026 that has not been refereed.
+Kechris and Louveau stated as a basic open problem whether the union of an increasing sequence of
+hypersmooth relations is hypersmooth (Problem 1.2, p. 219 of {cite}`KechrisLouveau1997`). The
+negative answer in {prf:ref}`rem-hypersmooth-increasing-unions` is due to Lupini (Corollary 1.2 of
+{cite}`LupiniHypersmooth2026`), and the statement on subrelations in the same remark is Lemma 1.3
+of the same work, a preprint of 25 December 2026 that has not been refereed.

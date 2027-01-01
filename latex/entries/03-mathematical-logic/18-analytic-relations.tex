@@ -9,7 +9,9 @@ analytic equivalence relation.
 
 \begin{definition}[Linear orders and well-orders of $\mathbb{N}$]\label{def:lo-wo}
 \uses{def:standard-borel}
-\source{\cite[Section~1.7]{Gao2009}; \cite[Section~9.1]{Gao2009}}
+\origin{\cite[\S27.C, pp.~212--213]{Kechris1995} and \cite[Example~4.2.2,
+  p.~137]{Srivastava1998} for $\mathrm{LO}$ and $\mathrm{WO}$; \cite[\S1.5,
+  pp.~24--25, and \S9.1, p.~201]{Gao2009}}
 $\mathrm{LO}\subseteq2^{\mathbb{N}\times\mathbb{N}}$ is the set of linear
 orders of $\mathbb{N}$, and $\mathrm{WO}\subseteq\mathrm{LO}$ the
 set of well-orders of $\mathbb{N}$. The equivalence
@@ -19,7 +21,13 @@ are not well-orders or if they are isomorphic.
 
 \begin{proposition}[Linear orders, well-orders, and $E_{\omega_1}$]\label{prop:lo-wo}
 \uses{def:lo-wo, def:analytic, def:standard-borel}
-\source{\cite[Section~1.7]{Gao2009}; \cite[Section~9.1]{Gao2009}}
+\origin{\cite[Theorem~27.12, pp.~212--213]{Kechris1995} and \cite[Example~4.2.2,
+  p.~137]{Srivastava1998} for the sets $\mathrm{LO}$ and $\mathrm{WO}$, as completeness of
+  $\mathrm{LO}\setminus\mathrm{WO}$ and of $\mathrm{WO}$; \cite[\S9.1, p.~201]{Gao2009} for
+  the relation $E_{\omega_1}$}
+\otherhypotheses{\cite[pp.~54 and~60--65]{LusinSierpinski1923} for $\mathrm{WO}$, with sets of
+  rational numbers in place of linear orders of $\mathbb{N}$: the set of the real numbers that
+  code a well-ordered set of rational numbers is coanalytic and not analytic}
 The set $\mathrm{LO}$ is Borel, and $\mathrm{WO}$ is coanalytic and not
 analytic. The relation $E_{\omega_1}$ is an
 analytic equivalence relation with $\aleph_1$ classes, one of which,
@@ -29,7 +37,11 @@ perfectly many classes.
 
 \begin{theorem}[Analytic relations as intersections of Borel relations]\label{thm:burgess-union}
 \uses{def:analytic}
-\source{\cite[Theorem~9.1.2]{Gao2009}}
+\earliest{\cite[Corollary~1, p.~133]{Burgess1979Reflection}, from a general principle of
+  reflection}
+\origin{\cite[Theorem~9.1.2, p.~203]{Gao2009}}
+\otherhypotheses{\cite[Claim~6, p.~312]{HarnikMakkai1977} for the relations between countable
+  structures that contain isomorphism, with a sketch of a proof by model theory}
 Let $E$ be an analytic equivalence relation on a standard Borel space $X$. There
 are Borel equivalence relations $E_\alpha$ on $X$, for $\alpha<\omega_1$, such
 that $E=\bigcap_{\alpha<\omega_1}E_\alpha$.
@@ -37,8 +49,9 @@ that $E=\bigcap_{\alpha<\omega_1}E_\alpha$.
 
 \begin{definition}[$\omega_1$-smooth relations]\label{def:omega1-smooth}
 \uses{prop:smooth-separating}
-\source{\cite[Definition~9.1.3]{Gao2009}; \cite[Theorem~9.1.4]{Gao2009};
-  \cite[Theorem]{Burgess1978}}
+\origin{\cite[Theorem, pp.~324--325]{Burgess1978} for the statements on the number of
+  classes; \cite[Definition~9.1.3 and Theorem~9.1.4, pp.~204--205]{Gao2009} for the notion
+  and for families of $\aleph_1$ Borel sets}
 An equivalence relation on a standard Borel space is \emph{$\omega_1$-smooth}
 if it has a separating family of $\aleph_1$ Borel sets. An $\omega_1$-smooth equivalence relation on a
 Polish space has either at most $\aleph_1$ classes or perfectly many classes. More generally, if $\kappa$ is an infinite
@@ -51,8 +64,11 @@ generates an equivalence relation with perfectly many classes.
 
 \begin{theorem}[Burgess's trichotomy theorem]\label{thm:burgess-trichotomy}
 \uses{thm:burgess-union, def:omega1-smooth, prop:perfectly-many-classes, thm:silver}
-\source{\cite[Theorem~9.1.5]{Gao2009}; \cite[Corollary~2]{Burgess1978};
-  \cite[Corollaries~1 and~2]{Burgess1978}}
+\earliest{\cite[Corollaries~1 and~2, p.~325]{Burgess1978}}
+\origin{\cite[Theorem~9.1.5, pp.~205--206]{Gao2009}}
+\otherhypotheses{\cite[Claim~6 and Theorem~7, pp.~312--313]{HarnikMakkai1977} for the
+  relations between countable structures that contain isomorphism, with $2^{\aleph_0}$ classes
+  in place of perfectly many}
 An analytic equivalence relation on a standard Borel space has countably many,
 $\aleph_1$ many, or perfectly many classes. This follows from
 Theorem~\ref{thm:burgess-union},
@@ -62,7 +78,7 @@ families of Borel sets in Definition~\ref{def:omega1-smooth}.
 
 \begin{remark}\label{rem:aleph1-classes}
 \uses{thm:burgess-trichotomy, def:lo-wo, prop:lo-wo}
-\source{\cite[Lemmas~9.2.1 and~9.2.2]{Gao2009}}
+\origin{\cite[Lemmas~9.2.1 and~9.2.2, pp.~207--208]{Gao2009}}
 When an analytic equivalence relation has $\aleph_1$ classes, Borel reducibility
 gives no canonical description of it. An example is given by $E_{\omega_1}$ and the
 relation $F_{\omega_1}$ on $2^{\mathbb{N}}$ that identifies $x$ and $y$ when the
@@ -73,7 +89,10 @@ neither relation is Borel reducible to the other.
 
 \begin{proposition}\label{prop:universal-analytic}
 \uses{def:analytic, def:borel-reduction, def:universal-set}
-\source{\cite[Proposition~9.2.4]{Gao2009}}
+\earliest{\cite[\S3.5, p.~41]{BeckerKechris1996}, with $\mathbb{R}$ in place of $\mathcal{N}$}
+\origin{\cite[Proposition~1.3, pp.~4842--4843]{LouveauRosendal2005}, with $2^{\mathbb{N}}$ in
+  place of $\mathcal{N}$ and with the proof written out for quasi-orders only;
+  \cite[Proposition~9.2.4, pp.~209--210]{Gao2009}}
 There is an analytic equivalence relation $E$ such that $F\leq_BE$ for every
 analytic equivalence relation $F$; in fact every analytic equivalence relation on
 $\mathcal{N}$ is continuously embeddable into $E$.
@@ -93,7 +112,12 @@ $y\mapsto(x,y)$ is a continuous embedding of $F$ into $E$.
 
 \begin{definition}[Standard Borel groups]\label{def:standard-borel-group}
 \uses{def:standard-borel, def:polish-group}
-\source{\cite[Definitions~9.3.1, 9.3.2, and~9.3.5]{Gao2009}; \cite[Lemma~9.3.3]{Gao2009}}
+\earliest{\cite[\S3, p.~174]{Mackey1957Ensembles} for standard Borel groups, which are called
+  \emph{canonical} there}
+\earliest{\cite[p.~286]{Kechris1992} for Polishable groups, which are called \emph{Polish} there}
+\origin{\cite[\S12.F, pp.~80--81]{Kechris1995}; \cite[\S1.6, p.~11]{BeckerKechris1996};
+  \cite[Definitions~9.3.1, 9.3.2, and~9.3.5, and Lemma~9.3.3, pp.~210--212]{Gao2009}}
+\othername{\cite[Definition~4.3.1, p.~54]{Kanovei2008}: \emph{Borel group}}
 A \emph{standard Borel group} is a group with a standard Borel structure in
 which the group operations are Borel; a \emph{Borel action} of a standard Borel
 group $G$ on a standard Borel space $X$ is a Borel map $G\times X\to X$ that is
@@ -106,7 +130,8 @@ $\mathbb{R}^{\mathbb{N}}$, is not Polishable.
 
 \begin{theorem}[Analytic relations as orbit equivalence relations]\label{thm:shelah-borel-groups}
 \uses{def:standard-borel-group}
-\source{\cite[Theorem~9.3.6]{Gao2009}}
+\earliest{\cite[\S6.2, p.~90]{BeckerKechris1996}, as an argument of Shelah}
+\origin{\cite[Theorem~9.3.6, p.~212]{Gao2009}}
 Every analytic equivalence relation on a standard Borel space is the orbit
 equivalence relation of a Borel action of a standard Borel group.
 \end{theorem}
@@ -118,14 +143,19 @@ in 1961 how many countable models a first-order theory can have up to isomorphis
 Morley proved in 1970 that the number is at most $\aleph_1$ or that of the continuum \cite{Morley1970}. Friedman
 raised the question for analytic equivalence relations in general. Burgess answered it in a thesis of 1974, by
 Theorem~\ref{thm:burgess-trichotomy}. Becker and Kechris observe that Morley's theorem is a special case
-\cite[Section~6.1]{BeckerKechris1996}.
+\cite[Section~6.1]{BeckerKechris1996}. The set $\mathrm{WO}$ has an older relative. Lusin and Sierpi\'nski
+showed in 1923 that the real numbers that code a well-ordered set of rational numbers form a coanalytic set
+that is not analytic \cite{LusinSierpinski1923}.
 
 The proof that Burgess published in 1978 is the one outlined here. It uses Silver's theorem, which had not yet
 appeared, and a theorem on the equivalence relation generated by a family of sets, which is the last statement
 of Definition~\ref{def:omega1-smooth} \cite{Burgess1978}. One of its corollaries, on intersections of
 coanalytic equivalence relations, answered a question of Steel, and was also obtained by Harnik and
-Makkai with a method from model theory \cite{HarnikMakkai1977}. Theorem~\ref{thm:burgess-union} is taken there
-from another paper by Burgess, on a reflection phenomenon, which came out in 1979 \cite{Burgess1979Reflection}.
+Makkai with a method from model theory \cite{HarnikMakkai1977}. Their paper, which appeared in 1977, also derives
+Theorem~\ref{thm:burgess-trichotomy} from Silver's theorem for the relations between countable structures.
+Burgess takes Theorem~\ref{thm:burgess-union} from another paper of his, on a reflection phenomenon, which came
+out in 1979 \cite{Burgess1979Reflection}. He records there that Solovay gave a second proof of it, and that
+Silver proposed to draw a general principle from the two proofs.
 
 Theorem~\ref{thm:shelah-borel-groups} is due to Shelah. Becker and Kechris give the argument in order to show
 that the topological Vaught conjecture fails for Borel groups in place of Polish groups

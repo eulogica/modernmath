@@ -9,7 +9,16 @@ quotient $X/E$ is then said to have Borel cardinality at most that of $Y/F$.
 
 \begin{definition}[Reductions and embeddings]\label{def:borel-reduction}
 \uses{def:standard-borel}
-\source{\cite[Definitions~5.1.1--5.1.4]{Gao2009}}
+\earliest{\cite[p.~902]{FriedmanStanley1989} for Borel reducibility, written $\leq_B$ with the two
+  relations as superscripts}
+\earliest{\cite[p.~904]{HKL1990} for embeddings and for continuous maps, written $\leq$ and
+  $\sqsubseteq$}
+\origin{\cite[Definitions~5.1.1--5.1.4, pp.~117--118]{Gao2009}; \cite[Definition~2.21,
+  p.~15]{Hjorth2000}, also for continuous maps}
+\othername{\cite[pp.~33--34]{BeckerKechris1996}: \emph{e.r.-embedding}, for embedding}
+\othermeaning{\cite[Definitions~1 and~2, p.~895]{FriedmanStanley1989}: a \emph{Borel embedding} is
+  there what is here a Borel reduction, between the isomorphism relations on invariant classes of
+  countable structures}
 Let $E$ and $F$ be equivalence relations on standard Borel spaces $X$ and $Y$.
 A \emph{reduction} of $E$ to $F$ is a map $f\colon X\to Y$ such that
 $x_1\mathrel{E}x_2\iff f(x_1)\mathrel{F}f(x_2)$ for all $x_1,x_2\in X$; it is
@@ -22,7 +31,7 @@ $E\leq_BF$ and $F\leq_BE$, and $E<_BF$ if $E\leq_BF$ and $F\not\leq_BE$.
 
 \begin{remark}\label{rem:borel-cardinality}
 \uses{def:borel-reduction}
-\source{\cite{AdamsKechris2000}}
+\origin{\cite[pp.~909--910]{AdamsKechris2000}; \cite[p.~904]{HKL1990} for the injection}
 A reduction of $E$ to $F$ induces an injection of $X/E$ into $Y/F$, so
 $E\leq_BF$ means that there is such an injection with a Borel lifting. This is
 why $\leq_B$ is read as a comparison of the Borel cardinalities of the
@@ -31,7 +40,8 @@ quotients.
 
 \begin{definition}[Identity relations]\label{def:identity-relation}
 \uses{def:borel-reduction}
-\source{\cite[Definition~5.1.10]{Gao2009}}
+\earliest{\cite[p.~904]{HKL1990}, written $\Delta(X)$}
+\origin{\cite[Definition~5.1.10, p.~120]{Gao2009}; \cite[Definition~2.22, p.~15]{Hjorth2000}}
 For a set $X$, $\mathrm{id}(X)=\{(x,y)\in X\times X : x=y\}$ is the identity
 relation on $X$. For $1\leq n\leq\omega$,
 $\mathrm{id}(n)$ denotes the identity relation on a set with $n$ elements.
@@ -39,7 +49,7 @@ $\mathrm{id}(n)$ denotes the identity relation on a set with $n$ elements.
 
 \begin{proposition}\label{prop:perfectly-many-classes}
 \uses{def:identity-relation, thm:isomorphism-theorem}
-\source{\cite[Proposition~5.1.12]{Gao2009}}
+\origin{\cite[Proposition~5.1.12, pp.~120--121]{Gao2009}}
 Let $E$ be an equivalence relation on a Polish space $X$. The following are
 equivalent.
 \begin{enumerate}
@@ -76,7 +86,15 @@ without isolated points: a nonempty perfect set as in (1).
 
 \begin{definition}[Smooth equivalence relations]\label{def:smooth}
 \uses{def:identity-relation, thm:isomorphism-theorem}
-\source{\cite[Definition~5.4.1]{Gao2009}}
+\earliest{\cite[pp.~69--71]{Arveson1976}, put another way: the quotient $X/E$, with the quotient Borel
+  structure, is \emph{countably separated}, that is, countably many invariant Borel sets separate the
+  classes}
+\origin{\cite[p.~903]{HKL1990}, by a countable Borel separating family; \cite[Definition~5.4.1,
+  p.~128]{Gao2009}; \cite[Definition~2.26, p.~16]{Hjorth2000}, with $\mathrm{id}(\mathbb{R})$}
+\othername{\cite[p.~333]{Burgess1979} and \cite[p.~187]{Srivastava1998}: \emph{countably separated};
+  \cite[p.~910]{AdamsKechris2000}: \emph{tame}}
+\othermeaning{\cite[p.~592]{Glimm1961}: a separable C*-algebra has a \emph{smooth dual} if countably
+  many Borel sets separate the points of its dual}
 An equivalence relation $E$ on a standard Borel space is \emph{smooth}, or
 \emph{concretely classifiable}, if $E\leq_B\mathrm{id}(2^{\mathbb{N}})$. By Theorem~\ref{thm:isomorphism-theorem}
 this is the same as $E\leq_B\mathrm{id}(Y)$ for any uncountable Polish space
@@ -86,7 +104,7 @@ equivalence relations are Borel.
 
 \begin{proposition}\label{prop:smooth-separating}
 \uses{def:smooth}
-\source{\cite[Proposition~5.4.4]{Gao2009}}
+\origin{\cite[Proposition~5.4.4, p.~129]{Gao2009}}
 An equivalence relation $E$ on a standard Borel space $X$ is smooth if and
 only if it has a countable Borel \emph{separating family}: Borel sets
 $S_0,S_1,\dots\subseteq X$ such that $x\mathrel{E}y$ if and only if, for every
@@ -102,8 +120,12 @@ $S_n=\{x : \theta(x)(n)=1\}$ form a countable Borel separating family.
 
 \begin{definition}[The equivalence relation $E_0$]\label{def:e0}
 \uses{def:borel-reduction}
-\source{\cite[Definition~6.1.1]{Gao2009}; \cite[Proposition~6.1.2]{Gao2009};
-  \cite[Proposition~6.1.4]{Gao2009}}
+\earliest{\cite[pp.~588 and~594--596]{Glimm1961} for $E_0$, put another way: the cosets of the subgroup
+  of the sequences with finitely many nonzero terms in the compact group $2^{\mathbb{N}}$}
+\origin{\cite[p.~904]{HKL1990} for $E_0$; \cite[Definitions~6.1.1 and~6.1.3, and Propositions~6.1.2
+  and~6.1.4, pp.~133--135]{Gao2009}; \cite[Lemma~5.1.3(iii), p.~64]{Kanovei2008} for the relation on
+  $\mathcal{N}$}
+\othermeaning{\cite[p.~910]{AdamsKechris2000}: $E_0$ is the Vitali relation on $\mathbb{R}$}
 $E_0$ is the relation of eventual agreement on $2^{\mathbb{N}}$:
 $x\mathrel{E_0}y$ if and only if there is $m$ with $x(n)=y(n)$ for all $n\geq m$. It is Borel bireducible with eventual
 agreement on $\mathcal{N}$ and with the
@@ -113,7 +135,11 @@ $x\mathrel{E_v}y\iff x-y\in\mathbb{Q}$.
 
 \begin{definition}[Invariant sets and ergodic measures]\label{def:ergodic}
 \uses{def:borel-reduction}
-\source{\cite[Section~6.1]{Gao2009}}
+\earliest{\cite[p.~78]{Arveson1976} for ergodic measures, when every class is Borel}
+\origin{\cite[p.~36]{BeckerKechris1996}; \cite[p.~904]{HKL1990}, for finite measures, with measurable
+  sets in the place of Borel sets, which comes to the same for Borel $E$}
+\othermeaning{\cite[Definition~6.1.5, p.~135]{Gao2009}: also for nonzero $\sigma$-finite measures;
+  \cite[p.~42]{Effros1965}: for the orbits of a transformation group}
 Let $E$ be an equivalence relation on a standard Borel space $X$. A set
 $A\subseteq X$ is \emph{$E$-invariant} if it is a union of $E$-classes. A Borel
 probability measure $\mu$ on $X$ is \emph{$E$-ergodic} if every $E$-invariant
@@ -123,7 +149,11 @@ has measure $0$.
 
 \begin{proposition}\label{prop:ergodic-not-smooth}
 \uses{def:ergodic, prop:smooth-separating}
-\source{\cite[Proposition~6.1.6]{Gao2009}}
+\earliest{\cite[Theorem~3.4.3, pp.~77--78, and the proposition on p.~79]{Arveson1976}, put another
+  way: if $X/E$ is countably separated, every ergodic measure is concentrated on one class}
+\origin{\cite[p.~904]{HKL1990}; \cite[Proposition~6.1.6, p.~135]{Gao2009}}
+\otherhypotheses{\cite[proof of Theorem~2.6, (7) to~(9), p.~43]{Effros1965}: for the orbits of a
+  continuous action of a Polish group; the condition~C of that theorem is not used in this step}
 If an equivalence relation $E$ on a standard Borel space has an
 $E$-nonatomic, $E$-ergodic Borel probability measure, then $E$ is not smooth.
 \end{proposition}
@@ -141,7 +171,15 @@ contradiction.
 
 \begin{proposition}\label{prop:e0-not-smooth}
 \uses{def:e0, prop:ergodic-not-smooth}
-\source{\cite[Proposition~6.1.7]{Gao2009}}
+\earliest{\cite[Appendix, pp.~69--70]{Kolmogorov1950}, a translation of the book of 1933, for the
+  ergodicity, put another way: if a Borel function of independent random variables does not change when
+  finitely many of them are changed, it vanishes with probability $0$ or $1$}
+\earliest{\cite[p.~596]{Glimm1961} for the last sentence, from a theorem of Mackey that is quoted there,
+  put another way: the quotient of $2^{\mathbb{N}}$ by the subgroup of the sequences with finitely many
+  nonzero terms is not countably separated}
+\origin{\cite[Example~2.1.6, pp.~9--10, and Proposition~2.1.10, p.~11]{Zimmer1984}, with Fourier series;
+  \cite[Proposition~6.1.7, pp.~135--136]{Gao2009}; \cite[Lemma~4.4.3, p.~56, and
+  Proposition~7.2.1(v), p.~87]{Kanovei2008} for the last sentence, by category}
 The product measure on $2^{\mathbb{N}}$, giving each digit the values $0$ and
 $1$ with probability $1/2$, is $E_0$-nonatomic and $E_0$-ergodic. Hence $E_0$
 is not smooth.
@@ -161,14 +199,18 @@ $\mu(A)>1-\varepsilon$. Hence $\mu(A)=1$.
 
 \begin{definition}[Generic ergodicity]\label{def:generically-ergodic}
 \uses{def:ergodic, thm:baire-category}
-\source{\cite[Definition~6.1.8]{Gao2009}}
+\origin{\cite[Definition~6.1.8, p.~136]{Gao2009}}
+\othermeaning{\cite[p.~209]{DJK1994}: only for countable Borel equivalence relations}
 An equivalence relation $E$ on a Polish space is \emph{generically ergodic} if
 every $E$-invariant Borel set is meagre or comeagre.
 \end{definition}
 
 \begin{proposition}[Generically ergodic relations are not smooth]\label{prop:generically-ergodic-not-smooth}
 \uses{def:generically-ergodic, def:smooth}
-\source{\cite[Proposition~6.1.10]{Gao2009}}
+\otherhypotheses{\cite[3.2--3.5, pp.~37--38]{Hjorth2000}: for Polish $G$-spaces with a dense orbit in
+  which every orbit is meagre; \cite[Lemma~13.3.2, pp.~157--158]{Kanovei2008}: the hypothesis is that
+  every invariant Borel map is constant on a comeagre set, up to the target relation}
+\source{\cite[Proposition~6.1.10, p.~136]{Gao2009}}
 Let $E$ be an equivalence relation on a nonempty Polish space $X$. If $E$ is
 generically ergodic and has no comeagre class, then $E$ is not smooth.
 \end{proposition}
@@ -187,7 +229,8 @@ a contradiction.
 
 \begin{theorem}\label{thm:universal-orbit-er}
 \uses{def:borel-reduction, def:orbits, thm:universal-g-space, thm:uspenskij-urysohn, thm:mackey-hjorth}
-\source{\cite[Theorem~5.1.9]{Gao2009}}
+\earliest{\cite[Theorem~3.5.1 and Corollary~3.5.2, pp.~41--42]{BeckerKechris1996}}
+\origin{\cite[Theorem~5.1.9, pp.~119--120]{Gao2009}}
 There is an orbit equivalence relation of a Borel action of a Polish group to
 which every orbit equivalence relation of a Borel action of a Polish group on a
 standard Borel space is Borel reducible. It is
@@ -199,26 +242,38 @@ unique up to $\sim_B$; we denote it by $E_{\mathrm{orb}}$.
 Classification by points of a standard Borel space is an idea from the theory of unitary representations.
 Mackey put a Borel structure on the set of irreducible representations of a separable locally compact group
 in 1957 and singled out the groups for which it is well behaved, which are said to have a smooth dual
-\cite{Mackey1957}. Glimm proved in 1961 that a separable C*-algebra has this property exactly when it is of
-type~I \cite{Glimm1961}. The word smooth of Definition~\ref{def:smooth} comes from there; tame and concretely
-classifiable mean the same.
+\cite{Mackey1957}. Glimm repeats the definitions in a paper of 1961 \cite[pp.~591--592]{Glimm1961}, and
+proves there, as Mackey had conjectured, that a separable C*-algebra has a smooth dual exactly when it is of
+type~I \cite[Theorem~2, p.~592]{Glimm1961}. The word smooth of Definition~\ref{def:smooth} comes from there;
+tame and concretely classifiable mean the same.
 
 The two standard relations that are not smooth are older. Vitali used the cosets of the rational numbers in
 1905 to give a set of real numbers that is not Lebesgue measurable \cite{Vitali1905}, and the relation is
-named after Vitali for this reason. The relation $E_0$ is the prototype of the behaviour that is not smooth
-already in Glimm's paper of 1961 on transformation groups \cite{Glimm1961Transformation}. In the setting
-of that paper, and for the actions of Polish groups studied by Effros in 1965 \cite{Effros1965}, a
-nonatomic ergodic measure exists exactly when the orbit equivalence relation is not smooth; so
-Proposition~\ref{prop:ergodic-not-smooth} has a converse there \cite[Section~1]{HKL1990}.
+named after Vitali for this reason \cite[p.~134]{Gao2009}. The relation $E_0$ is the prototype of the
+behaviour that is not smooth already in the opening paragraph of Glimm's paper of 1961 on transformation
+groups \cite{Glimm1961Transformation}, as Harrington, Kechris, and Louveau note \cite[p.~906]{HKL1990}.
+It is also in Glimm's paper on C*-algebras of the same year, as the cosets of the sequences with finitely
+many nonzero terms in the compact group of all sequences of zeros and ones, and a theorem of Mackey shows
+there that the quotient is not countably separated \cite[pp.~588 and~596]{Glimm1961}.
+In
+the setting of that paper, the actions of second countable locally compact groups, a nonatomic ergodic
+measure exists exactly when the orbit equivalence relation is not smooth. Effros proved the same in 1965 for
+the continuous actions of Polish groups that satisfy a condition on the closures of small pieces of the
+orbits \cite[Theorem~2.6, p.~42]{Effros1965}. So Proposition~\ref{prop:ergodic-not-smooth} has a converse
+there \cite[p.~906]{HKL1990}.
 
 Borel reductions between equivalence relations were introduced at the end of the 1980s, from two sides.
-Friedman and Stanley compared in 1989 the isomorphism relations of classes of countable structures
-\cite{FriedmanStanley1989}. Harrington, Kechris, and Louveau defined reductions and embeddings of arbitrary
-Borel equivalence relations in 1990, and showed that $E_0$ embeds into every one of them that is not smooth
-\cite{HKL1990}. The reading of the order as a comparison of Borel cardinalities is explained by Adams and
-Kechris \cite{AdamsKechris2000}. Theorem~\ref{thm:universal-orbit-er} is due to Becker and Kechris, who
-deduce it from a universal action of the homeomorphism group of the Hilbert cube, by the extension of
-actions from closed subgroups \cite[Section~3.5]{BeckerKechris1996}.
+Friedman and Stanley compared in 1989 the isomorphism relations of classes of countable structures, by maps
+that they call Borel embeddings \cite[p.~895]{FriedmanStanley1989}.
+In the same paper they use the notion for arbitrary equivalence relations, in a form of Cantor's theorem
+for Borel equivalence relations \cite[p.~902]{FriedmanStanley1989}.
+Harrington, Kechris, and Louveau defined
+reductions and embeddings of arbitrary Borel equivalence relations in 1990, and showed that $E_0$ embeds
+into every one of them that is not smooth \cite{HKL1990}. The reading of the order as a comparison of Borel
+cardinalities is explained by Adams and Kechris \cite{AdamsKechris2000}.
+Theorem~\ref{thm:universal-orbit-er} is due to Becker and Kechris, who deduce it from a universal action of
+the homeomorphism group of the Hilbert cube, by the extension of actions from closed subgroups
+\cite[Section~3.5]{BeckerKechris1996}.
 
 The text follows Sections~5.1, 5.4, and~6.1 of Gao's book \cite{Gao2009}. Some authors write $\leq$ for
 $\leq_B$ and $\sqsubseteq$ for $\sqsubseteq_B$, and Becker and Kechris speak of embeddings of equivalence
