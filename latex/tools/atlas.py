@@ -129,6 +129,21 @@ def read_ledger():
         return {}
 
 
+def lean_item(link, decl, ledger, sources, data):
+    """A declaration as the panel lists it: [name, library, match, group of the ledger].
+    The ledger leaves out a library that certifies no result (formal.COUNTING_SOURCES):
+    its group is 0. The address of the code follows for a library without documentation
+    pages, whose declarations the panel cannot address by their names."""
+    source = link["source"]
+    if source != "modernmath" and source not in formal.COUNTING_SOURCES:
+        item = [decl, source, link["match"], 0]
+        info = data.get(source, {}).get("declarations", {}).get(decl)
+        if info and not sources[source].get("docs"):
+            item.append(formal.source_url(sources[source], info))
+        return item
+    return [decl, source, link["match"], ledger.get((source, decl), 2 if source == "mathlib" else 1)]
+
+
 def read_tags():
     """label -> permanent tag (latex/tags)."""
     out = {}
@@ -319,14 +334,14 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
             index[label] = len(st_out)
             st_out.append(label)
     data_st = []
+    sources, lean_data = formal.sources(), formal.data()
     for label in st_out:
         s = st[label]
         n = where[("st", label)]
         lean = []
         for l in links.get(label, []):
             for d in l["decls"]:
-                group = ledger.get((l["source"], d), 2 if l["source"] == "mathlib" else 1)
-                lean.append([d, l["source"], l["match"], group])
+                lean.append(lean_item(l, d, ledger, sources, lean_data))
         item = dict(id=label, k=KABBR.get(s["kind"], "R"), n=s["num"], t=site_map.untex(s["title"]),
                     e=entry_index[s["file"]], x=n["x"], y=n["y"], d=round(sdist[label], 2),
                     w=swork[label], u=[index[u] for u in deps[label] if u in index])
@@ -354,7 +369,7 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
     return dict(
         commit=commit[:7], built=datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         sun=SUN, largest=largest, rings=[round(radius(d), 1) for d in range(11)],
-        sources={k: dict(name=v.get("name", k), docs=v.get("docs", "")) for k, v in formal.sources().items()
+        sources={k: dict(name=v.get("name", k), docs=v.get("docs", "")) for k, v in sources.items()
                  if isinstance(v, dict)},
         msc=dict(sorted(named.items())), areas=area_out, subs=sub_out, entries=entry_out,
         statements=data_st)
@@ -435,7 +450,8 @@ latex/tools/atlas.py (its docstring says how every number is computed). Commit {
              e (page, as an index in entries), g (permanent tag), x, y, d, w, u (the statements it
              uses, as indices),
              f (flag: p published, q preprint, c certified), z (1 formalised, 0.5 in part),
-             lean ([declaration, source, match, group of the ledger]), cert (coverage, reviewed)
+             lean ([declaration, source, match, group of the ledger, and the
+             address of the code if the library has no documentation]), cert (coverage, reviewed)
 
 Distances: 10 log(1 + work) / log(1 + {largest}), {largest} being the largest work of a page.
 """

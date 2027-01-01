@@ -1133,6 +1133,272 @@ prop:circle-cut-points:
       complex numbers of absolute value 1.
     checked: 2026-12-23
 
+def:polish-group:
+  - decl: [IsTopologicalGroup, PolishSpace]
+    match: definition
+    note: >-
+      A Polish group is a group with the two classes IsTopologicalGroup
+      and PolishSpace; Mathlib has no single class for it.
+      IsTopologicalGroup asks that multiplication and inversion be
+      continuous, which is the continuity of (g, h) ↦ gh⁻¹, and
+      PolishSpace asks for a second countable completely metrizable
+      topology, which for metrizable spaces is the same as separable.
+      Compatible and left-invariant metrics are not part of these
+      classes.
+    checked: 2026-12-29
+
+prop:closed-subgroups:
+  - decl: [IsClosed.polishSpace, IsGδ.polishSpace, IsClosed.isGδ]
+    match: partial
+    note: >-
+      The easy implications, for arbitrary subsets: a closed subset of a
+      Polish space is Polish, a Gδ subset of a Polish space is Polish,
+      and a closed subset of a metrizable space is Gδ. That a Polish
+      subgroup is Gδ, and that a Gδ subgroup is closed, are not there.
+    checked: 2026-12-29
+  - decl: TauCeti.isGδ_iff_polishSpace
+    source: tauceti
+    match: partial
+    note: >-
+      The first equivalence, for any subset of a Polish space: it is Gδ
+      if and only if it is Polish in the relative topology. That a Gδ
+      subgroup is closed, which uses the group structure, is not there.
+    checked: 2026-12-29
+  - decl: Papers.ComplexityPolishSubgroups20261115.isClosed_subgroup_of_isGδ
+    source: paperformalizer
+    match: partial
+    note: >-
+      The remaining implication: a Gδ subgroup of a Polish group is
+      closed, proved by the Baire category theorem in the closure of the
+      subgroup. With the equivalence of Gδ and Polish subsets, and the
+      fact that closed subsets are Gδ, it gives the whole proposition.
+    checked: 2026-12-29
+
+def:gex-exact:
+  - decl: TauCeti.CStarAlgebra.IsExact
+    source: tauceti
+    match: partial
+    note: >-
+      Only the first notion, that of an exact C*-algebra. The class asks
+      for exactness at A ⊗min B, for every closed two-sided ideal J of B;
+      injectivity on the left and surjectivity on the right hold for
+      every A. The algebras B range over one fixed universe, and exact
+      groupoids are not defined.
+    checked: 2026-12-29
+
+def:dual-group:
+  - decl: [PontryaginDual, ContinuousMonoidHom.isClosedEmbedding_coe]
+    match: definition
+    note: >-
+      PontryaginDual A is the group of continuous homomorphisms from A to
+      the unit circle, with the compact-open topology, for any
+      topological monoid A; the circle, written multiplicatively, takes
+      the place of ℝ/ℤ (Theorem~\ref{thm:circle-isomorphism}), and an
+      additive group enters as Multiplicative G.
+      ContinuousMonoidHom.isClosedEmbedding_coe gives the last sentence:
+      for discrete A, where every character is continuous, the characters
+      form a closed subset of the product of copies of the circle, with
+      the topology of pointwise convergence.
+    checked: 2026-12-29
+
+prop:dual-group-properties:
+  - decl: [PontryaginDual, ContinuousMonoidHom.isEmbedding_toContinuousMap]
+    match: partial
+    note: >-
+      Instances that follow the definition of PontryaginDual show that
+      the dual is a Hausdorff topological group, discrete for a compact
+      group, compact for a discrete group, and locally compact for a
+      locally compact group; commutativity is not needed. The last two
+      clauses are not stated. For σ-compact G metrizability is one step
+      away, since the dual embeds in the space of continuous maps from G
+      to the circle, which Mathlib shows to be metrizable.
+    checked: 2026-12-29
+  - decl: TauCeti.instPolishSpacePontryaginDual
+    source: tauceti
+    match: partial
+    note: >-
+      The dual of a second countable locally compact group (or monoid) is
+      Polish; it is then metrizable and, being locally compact,
+      σ-compact. A locally compact group is second countable exactly when
+      it is metrizable and σ-compact, so the last two clauses of the
+      proposition, each under one of these hypotheses, are not covered.
+    checked: 2026-12-29
+
+ex:dual-groups:
+  - decl: [TauCeti.circleEquivPontryaginDualInt, TauCeti.fourierPontryaginDualEquiv, ContinuousMonoidHom.existsUnique_circle_eq_zpow, Real.fourierCharContinuousMulEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The unit circle is the dual of ℤ, as a topological group; the dual
+      of ℝ/Tℤ is ℤ, as a group (the dual of a compact group is discrete);
+      every continuous endomorphism of the unit circle is z ↦ zⁿ for a
+      unique integer n; and the dual of ℝ is ℝ, through the characters x
+      ↦ exp(2πixa). The duals of the Prüfer groups and of the p-adic
+      integers are not there.
+    checked: 2026-12-29
+
+thm:characters-separate-points:
+  - decl: CharacterModule.exists_character_apply_ne_zero_of_ne_zero
+    match: partial
+    note: >-
+      The case of a discrete group: for a ≠ 0 in an abelian group A there
+      is a homomorphism c from A to ℚ/ℤ with c(a) ≠ 0, and ℚ/ℤ is a
+      subgroup of ℝ/ℤ. Locally compact groups are not covered.
+    checked: 2026-12-29
+  - decl: [Toolkit.Tricks.Topology.exists_irreducible_unitary_separating, Papers.PedersenFellMooreRanks.AbelianUnitaryDual.irrep_exists_unique_character]
+    source: paperformalizer
+    match: general
+    note: >-
+      The first declaration holds for every locally compact Hausdorff
+      group: each g ≠ 1 is moved by some irreducible strongly continuous
+      unitary representation. By the second, an irreducible unitary
+      representation of a locally compact Hausdorff abelian group acts
+      through a continuous character χ with values in the unit circle, so
+      that χ(g) ≠ 1. The theorem is the combination of the two and is not
+      itself stated.
+    checked: 2026-12-29
+
+cor:compact-discrete-duality:
+  - decl: PontryaginDual
+    match: partial
+    note: >-
+      Instances that follow the definition of PontryaginDual say that the
+      dual of a compact group is discrete and that the dual of a discrete
+      group is compact. The two converses, and the uniqueness of the
+      duality functor, are not there.
+    checked: 2026-12-29
+  - decl: Papers.PedersenFellMooreRanks.isCompact_closure_of_characters_eq_one
+    source: paperformalizer
+    match: partial
+    note: >-
+      In a locally compact Hausdorff abelian group, a set on which all
+      characters of some neighbourhood of the trivial character are equal
+      to 1 has compact closure. If the dual is discrete, the
+      neighbourhood may consist of the trivial character alone and the
+      set may be the whole group, which is therefore compact. That a
+      group with compact dual is discrete, and the uniqueness of the
+      duality functor, are not there.
+    checked: 2026-12-29
+
+def:unitary-representation:
+  - decl: [ContRepresentation.IsUnitary, ContRepresentation.IsTopologicallyIrreducible, TauCeti.StrongUnitary, TauCeti.StrongUnitary.isEmbedding_toWOT, ContRepresentation.IsUnitary.continuous_toStrongUnitaryHom_iff, TauCeti.IrrepClass]
+    source: tauceti
+    match: partial
+    note: >-
+      IsUnitary says that a representation by bounded operators
+      (Mathlib's ContRepresentation, with no continuity in the group
+      variable) preserves inner products, and IsTopologicallyIrreducible
+      is irreducibility as defined here. StrongUnitary is the unitary
+      group with the strong operator topology, which isEmbedding_toWOT
+      shows to be the weak one; by continuous_toStrongUnitaryHom_iff, a
+      homomorphism into it is continuous exactly when all orbit maps g ↦
+      π(g)v are. IrrepClass is the set of classes, under unitary
+      equivalence, of the continuous irreducible unitary representations
+      on the Euclidean spaces 𝕜ⁿ, over 𝕜 = ℝ or ℂ; for 𝕜 = ℂ it is the
+      finite-dimensional part of Ĝ, which is all of Ĝ when G is compact.
+      Unitary equivalence and Ĝ for infinite-dimensional representations,
+      and multiplicities, are not defined.
+    checked: 2026-12-29
+  - decl: [Papers.PedersenFellMooreRanks.StronglyContinuousUnitaryRepresentation, Papers.PedersenFellMooreRanks.StronglyContinuousUnitaryRepresentation.IsIrreducible, Papers.PedersenFellMooreRanks.GroupRepresentationUnitaryEquivalent, Papers.PedersenFellMooreRanks.GroupDual, Papers.PedersenFellMooreRanks.unitaryMultiplicity]
+    source: paperformalizer
+    match: partial
+    note: >-
+      A structure for a strongly continuous unitary representation on a
+      complex Hilbert space, with irreducibility, unitary equivalence,
+      and the set Ĝ of classes of irreducible representations (GroupDual)
+      on Hilbert spaces of a fixed universe. unitaryMultiplicity is the
+      dimension of the space of intertwining operators, finite or ∞; for
+      ρ irreducible and π finite-dimensional this is m(ρ, π) by Schur's
+      lemma. The dimension of a representation and subrepresentations are
+      not among these declarations.
+    checked: 2026-12-29
+
+def:group-cstar-algebra:
+  - decl: [TauCeti.CStarAction.FullCrossedProduct, TauCeti.CStarAction.trivial]
+    source: tauceti
+    match: partial
+    note: >-
+      The full crossed product of a C*-algebra A by a locally compact
+      group, the completion of C_c(G, A) in the supremum of the norms
+      over all covariant representations. For the trivial action on A = ℂ
+      it is C*(G): C_c(G) takes the place of L¹(G), in which it is dense,
+      and the supremum is the same. Separability for second countable G
+      and groups of type I are not there.
+    checked: 2026-12-29
+  - decl: [Papers.PedersenFellMooreRanks.GroupAlgebra, Papers.PedersenFellMooreRanks.groupAlgebra_separable, Papers.PedersenFellMooreRanks.IsTypeIGroup]
+    source: paperformalizer
+    match: partial
+    note: >-
+      GroupAlgebra G is the completion of L¹(G), for a left Haar measure,
+      in the supremum of the norms over the unitary representations on
+      Hilbert spaces in the universe of G, and groupAlgebra_separable
+      proves it separable for second countable G. IsTypeIGroup asks that
+      the image of every irreducible representation of C*(G) contain the
+      compact operators; this differs from
+      Definition~\ref{def:type-i-continuous-trace}, and that the two
+      agree, known for separable algebras, is not part of these
+      declarations.
+    checked: 2026-12-29
+
+thm:unitary-dual:
+  - decl: [NonUnitalStarAlgHom.IsNondegenerate.existsUnique_covariantRepresentation_integratedFull, TauCeti.CStarAction.CovariantRepresentation.comp_integratedFull_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for full crossed products: every nondegenerate
+      representation is the integrated form of a unique covariant pair
+      with nondegenerate coefficient representation, and a bounded
+      operator intertwines two such pairs exactly when it intertwines
+      their integrated forms. For the trivial action on ℂ the crossed
+      product is C*(G) and such a pair is a strongly continuous unitary
+      representation of G on the same space. Items (2) to (5) are not
+      there.
+    checked: 2026-12-29
+  - decl: [Papers.PedersenFellMooreRanks.blackadar_full_group_representation_classes_equiv_exists, Papers.PedersenFellMooreRanks.exists_group_representation, Papers.PedersenFellMooreRanks.integratedForm_intertwines_iff, Papers.PedersenFellMooreRanks.integratedForm_invariant_iff, Papers.PedersenFellMooreRanks.isIrreducible_integrated_iff, Papers.PedersenFellMooreRanks.groupAlgebraDualEquivalence_exists, Papers.PedersenFellMooreRanks.groupWeaklyContained_iff_mem_closure, Papers.PedersenFellMooreRanks.primitiveKernel_isInducing, Papers.PedersenFellMooreRanks.typeIPrimitiveKernelHomeomorph, Papers.PedersenFellMooreRanks.dixmier_coefficient_kernel_weakContainment_source, Papers.PedersenFellMooreRanks.restrictionWeakContainment_preserved_by_family, Papers.PedersenFellMooreRanks.AbelianUnitaryDual.characterHomeomorph]
+    source: paperformalizer
+    match: partial
+    note: >-
+      In the order of the theorem: the first five declarations are item
+      (1), and the next four item (2), where the kernel map is a
+      homeomorphism for every C*-algebra of type I (the image of each
+      irreducible representation contains the compact operators). The
+      topology of the primitive ideal space is defined there as the
+      quotient topology of the dual under the kernel map; it is the
+      Jacobson topology, since the topology of the dual is generated by
+      the sets {π : π(a) ≠ 0}, a ∈ C*(G).
+      dixmier_coefficient_kernel_weakContainment_source is item (3) for
+      arbitrary π and S, restrictionWeakContainment_preserved_by_family
+      is item (4) only for sets S of classes of irreducible
+      representations, and characterHomeomorph is item (5). In (2) to (5)
+      the Hilbert spaces lie in the universe of G.
+    checked: 2026-12-29
+
+thm:compact-group-representations:
+  - decl: TauCeti.exists_isUnitary_apply_ne_one
+    source: tauceti
+    match: general
+    note: >-
+      For g ≠ 1 in a compact Hausdorff group there are n and a continuous
+      unitary representation π on the Euclidean space 𝕜ⁿ, over 𝕜 = ℝ or
+      ℂ, with π(g) ≠ 1. The complex case is the theorem, with unitary
+      operators on ℂⁿ in place of matrices in U(n); n ≥ 1 is not stated,
+      but it follows from π(g) ≠ 1.
+    checked: 2026-12-29
+
+def:minimally-almost-periodic:
+  - decl: Toolkit.Tricks.Topology.IsMaximallyAlmostPeriodic
+    source: paperformalizer
+    match: partial
+    note: >-
+      Only the second notion, in another form: G is maximally almost
+      periodic if it has an injective continuous homomorphism into a
+      compact Hausdorff group (in the universe of G). This is equivalent
+      to the definition given here by
+      Theorem~\ref{thm:compact-group-representations} and, in the other
+      direction, by the product of the groups U(d) over the elements of
+      G. Minimally almost periodic groups are not defined.
+    checked: 2026-12-29
+
 def:almost-invariant-vectors:
   - decl: [ContRepresentation.HasAlmostInvariantVectors, ContRepresentation.hasAlmostInvariantVectors_def]
     source: tauceti
