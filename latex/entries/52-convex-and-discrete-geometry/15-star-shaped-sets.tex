@@ -238,7 +238,7 @@ This contradicts~\eqref{eq:point-in-half-space}. So $[x,y]\subseteq S$ for every
 
 \begin{theorem}[Krasnosel'skii's theorem]\label{thm:krasnoselskii}
 \uses{def:star-shaped-set, def:visibility-within-a-set, def:compact-space}
-\origin{\cite[Section~6, p.~1013]{HansenHerburtMartiniMoszynska2020}}
+\origin{\cite[Theorem~2]{Krasnoselskii1946} (with points of the frontier of $S$); \cite[Section~6, p.~1013]{HansenHerburtMartiniMoszynska2020}}
 Let $d\geq0$, and let $S$ be a nonempty compact subset of $\mathbb{R}^d$. Then $S$ is star-shaped if and only if for any $d+1$ points $x_0,\dots,x_d$ of $S$, not necessarily different, there is a point $y\in S$ such that $x_0,\dots,x_d$ are visible from $y$ within $S$.
 \end{theorem}
 
@@ -281,7 +281,7 @@ But $\ker(S)$ is empty. For, let $c=(a,b)\in S$, and let $n\geq0$ be an integer 
 
 A survey of star-shaped sets by Hansen, Herburt, Martini, and Moszyńska appeared in 2020. According to it the kernel was defined by Brunn, and it states the convexity of the kernel without a proof \cite[Section~4, p.~1005]{HansenHerburtMartiniMoszynska2020}. It treats sets in $\mathbb{R}^d$. The definitions of star-shaped sets, of visibility within a set, and of the kernel on this page extend those of the survey to vector spaces over ordered fields.
 
-Theorem~\ref{thm:krasnoselskii} is due to Krasnosel'skii, in a paper of 1946 \cite[p.~35 and the references]{Borwein1977}. The survey states it in the form given here, and says that its proof relies on Helly's theorem and that the compactness cannot be dropped \cite[Section~6, pp.~1013--1014]{HansenHerburtMartiniMoszynska2020}. For theorems of this type it mentions that the sets whose intersection is the kernel need not be convex, and that this difficulty is usually overcome by representing the kernel as the intersection of their closed convex hulls \cite[Section~6, p.~1013]{HansenHerburtMartiniMoszynska2020}. Theorem~\ref{thm:kernel-as-intersection-of-hulls} is a representation of this kind. Borwein proved in 1977 that the theorems of Helly and Krasnosel'skii are equivalent \cite{Borwein1977}.
+Theorem~\ref{thm:krasnoselskii} is due to Krasnosel'skii, in a paper of 1946 \cite[p.~35 and the references]{Borwein1977}. The hypothesis there is that any $d+1$ points of the frontier of a bounded closed set are visible from a common point of the set, and the conclusion is that all points of the frontier are visible from a common point \cite[Theorem~2]{Krasnoselskii1946}. The survey states it in the form given here, and says that its proof relies on Helly's theorem and that the compactness cannot be dropped \cite[Section~6, pp.~1013--1014]{HansenHerburtMartiniMoszynska2020}. For theorems of this type it mentions that the sets whose intersection is the kernel need not be convex, and that this difficulty is usually overcome by representing the kernel as the intersection of their closed convex hulls \cite[Section~6, p.~1013]{HansenHerburtMartiniMoszynska2020}. Theorem~\ref{thm:kernel-as-intersection-of-hulls} is a representation of this kind. Borwein proved in 1977 that the theorems of Helly and Krasnosel'skii are equivalent \cite{Borwein1977}.
 
 We have not established where Theorem~\ref{thm:visible-points-of-a-convex-hull}, Theorem~\ref{thm:number-of-visible-points}, and Theorem~\ref{thm:kernel-as-intersection-of-hulls} were first stated.
 

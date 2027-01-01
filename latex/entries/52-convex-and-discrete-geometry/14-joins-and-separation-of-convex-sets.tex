@@ -54,7 +54,7 @@ belongs to $A$, because $A$ is convex. If $\lambda=0$, then $p(1-t_1)=q(1-t_2)=0
 
 \begin{theorem}[Convex hull of a union]\label{thm:convex-hull-of-a-union}
 \uses{def:convex-join, def:convex-hull, def:convex-set}
-\origin{\cite[Chapter~II, Section~2, property~7]{Fenchel1953} (the last statement in item (1), for sets in $\mathbb{R}^n$)}
+\origin{\cite[Chapter~II, Section~2, property~7]{Fenchel1953} (the last statement in item (1), for sets in $\mathbb{R}^n$); \cite[Lemma~2.1.6(1)]{Border2019Hulls} (item (3), for real vector spaces)}
 Let $E$ be a vector space over an ordered field $K$.
 \begin{enumerate}
 \item If $A$ and $B$ are nonempty subsets of $E$, then $\operatorname{conv}_K(A\cup B)=\operatorname{join}(\operatorname{conv}_K(A),\operatorname{conv}_K(B))$. In particular the convex hull of the union of two nonempty convex sets is their convex join.
@@ -264,7 +264,7 @@ Fenchel's lectures of 1951, of which notes appeared in 1953, contain several res
 
 Chepoi reports that Kakutani and Tukey proved that two disjoint convex sets of a linear space lie in complementary convex sets, and that Stone proved a similar result for ideals in distributive lattices. Chepoi also reports that Ellis was the first to consider this separation property in abstract convexity spaces, and calls a property of the same kind as the lemma on two segments in a triangle the Pasch axiom: the segments from two vertices of a triangle to points of the opposite sides meet \cite[Sections~1 and~2]{Chepoi2024}. Díaz Millán and Roshchina state the theorem for real vector spaces as a lemma of Stone \cite[Lemma~4.8]{DiazMillanRoshchina2023}. We have not seen the original papers.
 
-Border's notes contain Theorem~\ref{thm:proper-separation-of-convex-sets} and, for points of the set, Theorem~\ref{thm:proper-support}, both in $\mathbb{R}^n$ \cite[Theorems~10 and~11]{Border2016}. The separation of two sets is reduced there, as on this page, to the separation of $0$ from the difference of the sets. The formula for the relative interior of a difference is quoted there from Rockafellar's book of 1970 \cite{Rockafellar1970} \cite[Proposition~18]{Border2016}.
+Theorem~\ref{thm:convex-hull-of-a-union}(3) is, for real vector spaces, a lemma in the notes of Border on convex hulls \cite[Lemma~2.1.6(1)]{Border2019Hulls}. The notes of Border on separation contain Theorem~\ref{thm:proper-separation-of-convex-sets} and, for points of the set, Theorem~\ref{thm:proper-support}, both in $\mathbb{R}^n$ \cite[Theorems~10 and~11]{Border2016}. The separation of two sets is reduced there, as on this page, to the separation of $0$ from the difference of the sets. The formula for the relative interior of a difference is quoted there from Rockafellar's book of 1970 \cite{Rockafellar1970} \cite[Proposition~18]{Border2016}.
 
 Example~\ref{ex:limits-of-separation}(2) is a special case of an example in the paper of Díaz Millán and Roshchina. They take a basis of a space of infinite dimension, with a total order without a greatest element, and the set of the vectors whose last nonzero coordinate is positive \cite[Example~4.3]{DiazMillanRoshchina2023}. They write that the example was published by Klee \cite{Klee1951} and that, according to their referee, it can be attributed to Day.
 

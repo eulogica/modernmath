@@ -989,13 +989,13 @@ prop:compact-hulls-of-finite-unions:
   - decl: [Set.Finite.isCompact_convexHull, Set.Finite.isClosed_convexHull]
     match: partial
     note: >-
-      Item (3), and the last statement for finite sets, over more general ordered fields.
+      Item (2), and the last statement for finite sets, over more general ordered fields.
     checked: 2026-12-31
   - decl: Finset.isCompact_convexHull_biUnion
     source: tauceti
     match: partial
     note: >-
-      Item (2), for finitely many sets whose convex hulls are compact. The description of the hull in item (1) is not in this declaration.
+      Item (1), for finitely many sets whose convex hulls are compact.
     checked: 2026-12-31
 
 thm:hulls-of-compact-sets-in-finite-dimension:

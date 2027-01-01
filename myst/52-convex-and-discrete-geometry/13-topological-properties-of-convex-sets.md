@@ -107,23 +107,20 @@ Let $E$ be a real topological vector space, and let $S\subseteq E$.
 
 Let $E$ be a real topological vector space, let $n\geq0$, and let $C_1,\dots,C_n$ be convex subsets of $E$.
 
-1. If $n\geq1$ and the sets $C_1,\dots,C_n$ are not empty, then $\operatorname{conv}(C_1\cup\dots\cup C_n)$ is the set of the sums $\sum_{j=1}^nt_jx_j$ with $x_j\in C_j$, $t_j\geq0$, and $\sum_{j=1}^nt_j=1$.
-2. If the sets $C_1,\dots,C_n$ are compact, then $\operatorname{conv}(C_1\cup\dots\cup C_n)$ is compact.
-3. The convex hull of a finite subset of $E$ is compact.
+1. If the sets $C_1,\dots,C_n$ are compact, then $\operatorname{conv}(C_1\cup\dots\cup C_n)$ is compact.
+2. The convex hull of a finite subset of $E$ is compact.
 
-If $E$ is a Hausdorff space, the convex hulls in the last two items are also closed.
+If $E$ is a Hausdorff space, these convex hulls are also closed.
 :::
 
 :::{prf:proof}
-(1) Every such sum is a convex combination of points of the union, so it belongs to the convex hull by {prf:ref}`thm-convex-hull-combinations`. Conversely let $x$ belong to the convex hull. By the same theorem $x=\sum_{i\in I}w_iz_i$ with a finite set $I$, convex weights $w_i$, and points $z_i$ of the union. Choose $j(i)$ with $z_i\in C_{j(i)}$ for every $i\in I$. For $1\leq j\leq n$ let $t_j$ be the sum of the weights $w_i$ with $j(i)=j$. If $t_j>0$, let $x_j$ be the sum of the vectors $\frac{w_i}{t_j}z_i$ with $j(i)=j$. It belongs to $C_j$ by {prf:ref}`thm-convex-hull-combinations`, because $C_j$ is convex. If $t_j=0$, let $x_j$ be any point of $C_j$. Then $x=\sum_{j=1}^nt_jx_j$, and $\sum_{j=1}^nt_j=1$.
-
-(2) The empty sets among the $C_j$ do not change the union. If no other sets remain, the convex hull is empty, and so it is compact. Hence we may assume that $n\geq1$ and that all $C_j$ are not empty. The set $\Delta$ of the points $t\in\mathbb{R}^n$ with $t_j\geq0$ for all $j$ and $\sum_jt_j=1$ is closed and bounded, so it is compact by {prf:ref}`thm-heine-borel` (3). The product $\Delta\times C_1\times\dots\times C_n$ is compact by {prf:ref}`thm-tychonoff` (1). By (1) the convex hull is its image under the map
+(1) The empty sets among the $C_j$ do not change the union. If no other sets remain, the convex hull is empty, and so it is compact. Hence we may assume that $n\geq1$ and that all $C_j$ are not empty. The set $\Delta$ of the points $t\in\mathbb{R}^n$ with $t_j\geq0$ for all $j$ and $\sum_jt_j=1$ is closed and bounded, so it is compact by {prf:ref}`thm-heine-borel` (3). The product $\Delta\times C_1\times\dots\times C_n$ is compact by {prf:ref}`thm-tychonoff` (1). By {prf:ref}`thm-convex-hull-of-a-union` (3) the convex hull is its image under the map
 $$
 \mathbb{R}^n\times E^n\to E,\qquad(t,x_1,\dots,x_n)\mapsto\sum_{j=1}^nt_jx_j,
 $$
 which is continuous. So it is compact by {prf:ref}`prop-compact-sets` (3).
 
-(3) This is (2) for sets with one point.
+(2) This is (1) for sets with one point.
 
 If $E$ is a Hausdorff space, its compact subsets are closed by {prf:ref}`thm-compact-sets-hausdorff` (2).
 :::
@@ -256,7 +253,7 @@ For $k=0$ the set $C$ has one point, the closed and the open unit ball of $\math
 
 % history
 
-The functionals that this page uses for its homeomorphisms go back to the distance functions on the space of $n$ dimensions in Minkowski's book of 1896 (Sections 1 and 7, pp. 1–2 and 9 of {cite}`Minkowski1896`). We have not established who first stated the results of this page on interiors, closures, and convex hulls. They are part of the textbook theory. The page follows, for topological vector spaces, the lecture notes of Border on convex hulls (Lemma 2.1.6, Corollary 2.1.7, and Corollary 2.4.4 of {cite}`Border2019Hulls`) and on topological properties of convex sets (Section 5.1 and Proposition 5.3.1 of {cite}`Border2019Topological`). Border states the lemma on segments for points $y$ of $C$, and his proof treats the points of the closure. Gallier's notes contain the lemma for closures and its corollary on interiors and closures in affine spaces of finite dimension, and they credit the proof of the lemma to Valentine (Lemma 3.1 and Corollary 3.2 of {cite}`Gallier2008Convex`).
+The functionals that this page uses for its homeomorphisms go back to the distance functions on the space of $n$ dimensions in Minkowski's book of 1896 (Sections 1 and 7, pp. 1–2 and 9 of {cite}`Minkowski1896`). We have not established who first stated the results of this page on interiors, closures, and convex hulls. They are part of the textbook theory. The page follows, for topological vector spaces, the lecture notes of Border on convex hulls (Lemma 2.1.6, Corollary 2.1.7, and Corollary 2.4.4 of {cite}`Border2019Hulls`) and on topological properties of convex sets (Section 5.1 and Proposition 5.3.1 of {cite}`Border2019Topological`). Border states the lemma on segments for points $y$ of the closure of $C$ (Lemma 5.1.3 of {cite}`Border2019Topological`). Gallier's notes contain the lemma for closures and its corollary on interiors and closures in affine spaces of finite dimension, and they credit the proof of the lemma to Valentine (Lemma 3.1 and Corollary 3.2 of {cite}`Gallier2008Convex`).
 
 The topological classification of convex sets was carried further to infinite dimension. In a paper of 1955 Klee reports that Keller proved that all compact convex subsets of infinite dimension in the Hilbert space are homeomorphic to each other. Keller's paper appeared in 1931 {cite:p}`Keller1931`. Klee proves that every compact convex subset of infinite dimension in a normed space is homeomorphic to the Hilbert cube, and he describes the locally compact closed convex sets up to homeomorphism ((1.3) and (5.8) of {cite}`Klee1955Topological`). So {prf:ref}`cor-compact-convex-sets-are-balls` has a counterpart for compact convex sets of infinite dimension in normed spaces.
 
