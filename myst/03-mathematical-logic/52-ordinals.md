@@ -1,3 +1,6 @@
+---
+description: "An ordinal is the set of all smaller ordinals, and every well-ordered set is isomorphic to exactly one ordinal. Ordinal arithmetic, transfinite induction and recursion, and Zorn's lemma."
+---
 (sec-ordinals)=
 # Ordinals
 
@@ -934,9 +937,9 @@ $\alpha<\omega^\gamma=\omega^\gamma1$ for some $\gamma<\beta$.
 
 By {prf:ref}`prop-omega-arithmetic`(2), $1+\omega=\omega<\omega+1$ and
 $2\omega=\omega<\omega+\omega=\omega2$, so neither the sum nor the product is
-commutative. The product is not distributive over sums on
-the left: $(1+1)\omega=\omega$, while $1\omega+1\omega=\omega2$. The power of a product
-is not the product of the powers:
+commutative. The product does not distribute over a sum in the left factor:
+$(1+1)\omega=\omega$, while $1\omega+1\omega=\omega2$. The power of a product is not the
+product of the powers:
 $(\omega2)^2=\omega(2\omega)2=\omega\omega2=\omega^22<\omega^24=\omega^22^2$. The weak
 inequalities of {prf:ref}`prop-ordinal-arithmetic-laws` cannot be replaced by
 strict ones: $0<1$ and $0+\omega=1+\omega$; $1<2$ and $1\omega=2\omega$; $2<3$ and

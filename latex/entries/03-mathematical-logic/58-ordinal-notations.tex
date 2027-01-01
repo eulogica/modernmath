@@ -38,6 +38,10 @@ $n$-th iterate is $f^n$, so that $f^0(x)=x$ and $f^{n+1}(x)=f(f^n(x))$.
 
 \begin{definition}[Ordinal notation, value, normal form]\label{def:ordinal-notation}
 \uses{def:ordinal, def:ordinal-arithmetic}
+\origin{\cite[Section~3.3.1, p.~33]{Pohlers2009}, with a repeated exponent in place of a
+  coefficient; \cite[Section~4.2.1, p.~159]{SchwichtenbergWainer2012}, as codes that are natural
+  numbers; \cite[Section~2.3 of the author version]{ManoliosVroon2005}, with the natural numbers
+  as notations of their own; all three have only the notations in normal form}
 The \emph{ordinal notations} are the finite expressions that are built by the following
 rules: the symbol $0$ is a notation, and if $e$ and $a$ are notations and $n\geq1$ is a
 natural number, then the triple $\langle e,n,a\rangle$ is a notation. Every notation
@@ -60,7 +64,8 @@ with the values $n$ and $\omega$.
 
 \begin{theorem}[Notations for the ordinals below $\varepsilon_0$]\label{thm:ordinal-notation-values}
 \uses{def:ordinal-notation, def:epsilon-gamma-numbers, thm:cantor-normal-form}
-\source{\cite[Theorem~3.3.17 and Lemma~3.3.18]{Pohlers2009}}
+\origin{\cite[Theorem~3.3.17 and Lemma~3.3.18, p.~34]{Pohlers2009} for item (2), except that the
+  notation is unique, and for item (3), with a repeated exponent in place of a coefficient}
 \begin{enumerate}
 \item Let $a=\langle e_1,n_1,\langle e_2,n_2,\dots\langle e_k,n_k,0\rangle\dots\rangle
   \rangle$ with $k\geq1$. The notation $a$ is in normal form if and only if
@@ -122,6 +127,12 @@ the ordinal $\varepsilon_0$.
 
 \begin{proposition}[Comparison of notations]\label{prop:ordinal-notation-comparison}
 \uses{def:ordinal-notation}
+\earliest{\cite[\S74, pp.~103--105]{Hessenberg1906} for item (1), as the comparison of two ordinals
+  in Cantor normal form by the first coefficients that differ, with coefficients $0$ at the missing
+  exponents}
+\origin{\cite[Theorem~2 of the author version]{ManoliosVroon2005} for items (1) and (2);
+  \cite[Theorem~3.3.17, p.~34]{Pohlers2009} for the decisions in items (2) and (3), with a
+  repeated exponent in place of a coefficient}
 Let $a$ and $b$ be notations in normal form.
 \begin{enumerate}
 \item If $a=0$, then $\operatorname{val}(a)<\operatorname{val}(b)$ if and only if
@@ -170,6 +181,15 @@ $\operatorname{val}(f)<\operatorname{val}(c)$ is decided by (2).
 
 \begin{proposition}[Arithmetic with Cantor normal forms]\label{prop:cantor-normal-form-arithmetic}
 \uses{def:ordinal-arithmetic, thm:ordinal-division}
+\earliest{\cite[\S78, pp.~109--110]{Hessenberg1906} for items (1) and (3)}
+\origin{\cite[Section~XIV.19, Exercises~5 and~7, with solutions, p.~324]{Sierpinski1965} for the
+  first equality in item (4); \cite[Section~XIV.21, Theorem~1, pp.~331--332]{Sierpinski1965} for
+  item (5) if $\alpha$ is a limit ordinal, as the condition that $\gamma$ is at most the last
+  exponent in the Cantor normal form of $\alpha$; for a successor ordinal only $\gamma=0$ occurs}
+\otherhypotheses{\cite[Theorem~7 and Lemmas~9 and~10 of the author version]{ManoliosVroon2005} for
+  item (2) and the second equality in item (4), for ordinals below $\varepsilon_0$;
+  \cite[Section~XIV.19, Exercise~3, with proof, p.~323]{Sierpinski1965} for $k=2$ in the second
+  equality in item (4)}
 Let $\alpha=\omega^\varepsilon n+\rho$ and $\beta=\omega^\varphi m+\sigma$ with ordinals
 $\varepsilon$ and $\varphi$, natural numbers $n,m\geq1$, $\rho<\omega^\varepsilon$, and
 $\sigma<\omega^\varphi$.
@@ -243,6 +263,9 @@ Proposition~\ref{prop:ordinal-division-rules}(3) and (4).
 \begin{definition}[Arithmetic of notations]\label{def:ordinal-notation-arithmetic}
 \uses{def:ordinal-notation, prop:ordinal-notation-comparison,
   thm:ordinal-notation-values}
+\origin{\cite[Figures~3 to~5 and~7 to~10 of the author version]{ManoliosVroon2005} for notations in
+  normal form, with the natural numbers as notations of their own and with another computation of
+  the powers of an infinite ordinal with finite exponents}
 For notations $a$ and $b$ the notations $a+b$, $a-b$, and $a\cdot b$ are defined by recursion
 on the construction, and so is $a^b$ if $a$ and $b$ are in normal form. If $a$ and $b$ are
 in normal form, then so are all notations that occur, see also
@@ -306,6 +329,8 @@ The factors in the last line are multiplied one after the other, from the left.
 \begin{theorem}[Correctness of the arithmetic of notations]\label{thm:ordinal-notation-arithmetic}
 \uses{def:ordinal-notation-arithmetic, def:ordinal-notation, def:ordinal-arithmetic,
   thm:ordinal-division}
+\origin{\cite[Theorems~5, 7, 9, and~19 of the author version]{ManoliosVroon2005}, with the natural
+  numbers as notations of their own}
 Let $a$ and $b$ be notations in normal form. The notations $a+b$, $a-b$, $a\cdot b$, and
 $a^b$ are in normal form. One has
 \[
@@ -400,6 +425,7 @@ $(\omega2+3)^{\omega+2}=\omega^\omega(\omega2+3)(\omega2+3)=
 
 \begin{definition}[Fundamental sequence]\label{def:fundamental-sequence}
 \uses{def:cofinality, def:ordinal}
+\origin{\cite[Definition~VIII.9.22, p.~344]{Odifreddi1999} for limit ordinals}
 Let $\delta$ be an ordinal and let $\operatorname{cf}(\delta)$ be its cofinality. A
 \emph{fundamental sequence} for $\delta$ is a strictly increasing function
 $s\colon\operatorname{cf}(\delta)\to\delta$ whose set of values is cofinal in $\delta$,
@@ -410,6 +436,11 @@ $\xi\leq s(\eta)$.
 \begin{theorem}[Fundamental sequences]\label{thm:fundamental-sequences}
 \uses{def:fundamental-sequence, def:cofinality, def:regular-cardinal, def:normal-function,
   def:supremum-ordinals}
+\earliest{\cite[\S2, Theorem~II, p.~442, and \S3, Theorem~IV, p.~444]{Hausdorff1908} for the
+  existence in item (1) if $\delta$ is a limit ordinal, stated for ordered sets without a last
+  element}
+\origin{\cite[Lemma~3.7(i), pp.~31--32]{Jech2003} for the first equality in item (2), for limit
+  ordinals; \cite[Lemma~3.6, p.~31]{Jech2003} for item (3), for limit ordinals}
 Let $\delta$ be an ordinal.
 \begin{enumerate}
 \item There is a fundamental sequence for $\delta$. The empty function is one for $0$,
@@ -474,8 +505,10 @@ $\operatorname{cf}(\delta)\leq|g(C)|\leq|C|$.
 \begin{definition}[Standard fundamental sequences]\label{def:fundamental-sequence-cantor}
 \uses{thm:cantor-normal-form, def:epsilon-gamma-numbers, prop:epsilon-numbers,
   thm:transfinite-induction}
-\source{\cite[Section~4.2.1]{SchwichtenbergWainer2012};
-  \cite[Definition~10.6.1]{Pohlers2009}}
+\origin{\cite[Section~4.2.1, p.~157]{SchwichtenbergWainer2012};
+  \cite[Definition~10.6.1, p.~232]{Pohlers2009}}
+\othermeaning{\cite[Definition~VIII.7.13, p.~281]{Odifreddi1999}: sequences with
+  $\omega^{\gamma'}i$ in place of $\omega^{\gamma'}(i+1)$}
 For every limit ordinal $\lambda<\varepsilon_0$ and every $i\in\mathbb{N}$ an ordinal
 $\lambda[i]$ is defined by recursion on $\lambda$. Let $\omega^\gamma n$ be the last term of
 the Cantor normal form of $\lambda$ and let $\sigma$ be the ordinal that is obtained from
@@ -526,6 +559,8 @@ $\operatorname{cf}(\lambda)=\aleph_0=\omega$.
 
 \begin{proposition}[Computation with notations]\label{prop:fundamental-sequence-notation}
 \uses{def:ordinal-notation, def:ordinal-notation-arithmetic, def:fundamental-sequence-cantor}
+\origin{\cite[Section~4.2.1, Lemma~(a), pp.~159--160]{SchwichtenbergWainer2012}, for codes of the
+  notations that are natural numbers}
 Let $a=\langle e,n,a'\rangle$ be a notation in normal form, and let $\alpha$ be its value.
 Let $a^-$ be $\langle e,n-1,0\rangle$ if $n\geq2$, and $0$ if $n=1$.
 \begin{enumerate}
@@ -583,6 +618,11 @@ $a=\langle e,n,a'\rangle$ is obtained from the results for $a'$ and $e$.
 \begin{definition}[Fast-growing hierarchy]\label{def:fast-growing-hierarchy}
 \uses{def:fundamental-sequence-cantor, thm:fundamental-sequence-cantor,
   prop:epsilon-numbers, thm:transfinite-induction}
+\origin{\cite[Theorem~VIII.8.10, p.~298]{Odifreddi1999} for the functions $f_n$ with $n<\omega$}
+\othermeaning{\cite[Definition~VIII.9.13, pp.~326--327]{Odifreddi1999}: the functions defined by the
+  same rules with the sequences in which $\omega^{\gamma+1}[i]=\omega^\gamma i$;
+  \cite[Section~4.2.2, p.~161]{SchwichtenbergWainer2012}: the functions $F_\alpha$ with
+  $F_{\alpha+1}(n)=F_\alpha^{n+1}(n)$}
 For every ordinal $\alpha<\varepsilon_0$ a function $f_\alpha\colon\mathbb{N}\to\mathbb{N}$
 is defined by recursion on $\alpha$:
 \[
@@ -599,6 +639,8 @@ Remark~\ref{rem:fast-growing-conventions}.
 
 \begin{proposition}[First functions of the hierarchy]\label{prop:fast-growing-values}
 \uses{def:fast-growing-hierarchy}
+\origin{\cite[Theorem~VIII.8.10, Property~4 in the proof, p.~299]{Odifreddi1999} for $f_1$ and
+  $f_2$}
 For every $n\in\mathbb{N}$, $f_1(n)=2n$, $f_2(n)=2^nn$, and $f_\omega(n)=f_{n+1}(n)$. The
 first values of $f_{\varepsilon_0}$ are $f_{\varepsilon_0}(0)=1$, $f_{\varepsilon_0}(1)=2$,
 and $f_{\varepsilon_0}(2)=2048$.
@@ -614,7 +656,14 @@ $f_{\varepsilon_0}(2)=f_\omega(2)=f_3(2)=f_2(f_2(2))=f_2(8)=2^8\cdot8=2048$.
 
 \begin{theorem}[Growth along the hierarchy]\label{thm:fast-growing-domination}
 \uses{def:fast-growing-hierarchy, thm:cantor-normal-form, thm:ordinal-notation-values}
-\source{\cite[Proposition~VIII.9.14, pp.~327--329]{Odifreddi1999}}
+\otherhypotheses{\cite[Section~4.2.2, pp.~162--163]{SchwichtenbergWainer2012} for the functions
+  $F_\alpha$ with $F_{\alpha+1}(n)=F_\alpha^{n+1}(n)$ and the same fundamental sequences, for
+  $\beta<\varepsilon_0$; \cite[Lemma~3.2, p.~143]{Wainer1970},
+  \cite[Lemma~(4), pp.~66--67]{Schwichtenberg1971}, and
+  \cite[Sections~2.6 and~2.8, pp.~283--286]{KetonenSolovay1981} for other functions and other
+  fundamental sequences, with other bounds that depend only on $\alpha$;
+  \cite[Proposition~VIII.9.14, pp.~327--329]{Odifreddi1999} for other fundamental
+  sequences, for $\beta<\varepsilon_0$, without a bound and without the strict inequality}
 For $\alpha<\varepsilon_0$, define natural numbers $c(\alpha)$ and $h(\alpha)$ by
 recursion on its Cantor normal form: $c(0)=h(0)=0$, and if
 $\alpha=\omega^{\alpha_1}m_1+\dots+\omega^{\alpha_k}m_k>0$ is in Cantor normal form,
@@ -791,27 +840,38 @@ following points.
 \history
 
 The normal form of Theorem~\ref{thm:cantor-normal-form} for countable ordinals, and the numbers
-$\varepsilon$ with $\omega^\varepsilon=\varepsilon$, are due to Cantor \cite{Cantor1897}. Finite
-expressions for the ordinals below $\varepsilon_0$ were used in 1936 by Gentzen, whose consistency
-proof for arithmetic attaches to every derivation a finite decimal fraction from a set that is
-well-ordered in the order type $\varepsilon_0$ \cite{Gentzen1936}. Church and Kleene treated
-effective definitions of ordinals and their functions in 1937 \cite{ChurchKleene1937}. A year later
-Kleene gave a system of notations that reaches far beyond $\varepsilon_0$, in which one can decide
-whether a number is zero, a successor, or a limit, and find its predecessor or a sequence that
-converges to it \cite{Kleene1938}. For $\varepsilon_0$ this is
-Proposition~\ref{prop:fundamental-sequence-notation}.
+$\varepsilon$ with $\omega^\varepsilon=\varepsilon$, are due to Cantor
+\cite[\S19, Theorem~B, p.~237, and \S20, pp.~242--246]{Cantor1897}. The same paper states, for the
+most part without proofs, how countable ordinals in normal form are compared, added, subtracted,
+multiplied, and raised to powers \cite[\S19, pp.~237--238]{Cantor1897}. In 1906 Hessenberg proved
+the rules for the comparison, the sum, and the product of ordinals of every cardinality
+\cite[\S74, pp.~103--105, and \S78, pp.~109--110]{Hessenberg1906}.
+
+Finite expressions for the ordinals below $\varepsilon_0$ were used in 1936 by Gentzen, whose
+consistency proof for arithmetic attaches to every derivation a finite decimal fraction from a set
+that is well-ordered in the order type $\varepsilon_0$ \cite[\S15]{Gentzen1936}, as Buchholz reports
+\cite[pp.~64 and~84]{Buchholz2015}. Church and Kleene treated effective definitions of ordinals and
+their functions in 1937 \cite[pp.~11--14]{ChurchKleene1937}. A year later Kleene gave a system of
+notations that reaches far beyond $\varepsilon_0$, in which one can decide whether a number is zero,
+a successor, or a limit, and find its predecessor or a sequence that converges to it
+\cite[pp.~150--154]{Kleene1938}. For $\varepsilon_0$ this is
+Proposition~\ref{prop:fundamental-sequence-notation}. In 2005 Manolios and Vroon gave algorithms for
+the comparison and the arithmetic of notations for the ordinals below $\varepsilon_0$, with proofs
+that they are correct and with bounds for their running times
+\cite[Sections~4 to~7 of the author version]{ManoliosVroon2005}.
 
 The hierarchy of functions grew out of the classification of recursive functions. Grzegorczyk
 arranged the primitive recursive functions in an increasing sequence of classes in 1953
-\cite{Grzegorczyk1953}. Robbin continued the sequence through the ordinals below $\omega^\omega$ in
-a thesis of 1965, and L\"ob and Wainer extended it in 1970 to all countable ordinals for which
-fundamental sequences are given \cite{LobWainer1970}. In the same year Wainer proved that the
-classes below $\varepsilon_0$ exhaust the ordinal recursive functions \cite{Wainer1970}, and in
-1971 Schwichtenberg compared three constructions of the hierarchy, one of them with the rule
-$f_{\alpha+1}(n)=f_\alpha^n(n)$ \cite{Schwichtenberg1971}. The functions concerned are those that
-Peano arithmetic proves to be total, by a theorem of Kreisel \cite{Schwichtenberg1971}. Ketonen and
-Solovay used a variant of the hierarchy in 1981 to find the growth of a function of Ramsey theory
-whose totality is not provable there \cite{KetonenSolovay1981}.
+\cite[pp.~3 and~29]{Grzegorczyk1953}. Robbin continued the sequence through the ordinals below
+$\omega^\omega$ in a thesis of 1965, and L\"ob and Wainer extended it in 1970 to all countable
+ordinals for which fundamental sequences are given \cite[pp.~39--41]{LobWainer1970}. In the same
+year Wainer proved that the classes below $\varepsilon_0$ exhaust the ordinal recursive functions
+\cite[Theorem~3.8, p.~147]{Wainer1970}, and in 1971 Schwichtenberg compared three constructions of
+the hierarchy, one of them with the rule $f_{\alpha+1}(n)=f_\alpha^n(n)$
+\cite[pp.~62 and~65]{Schwichtenberg1971}. The functions concerned are those that Peano arithmetic
+proves to be total, by a theorem of Kreisel \cite[p.~61]{Schwichtenberg1971}. Ketonen and Solovay
+used a variant of the hierarchy in 1981 to find the growth of a function of Ramsey theory whose
+totality is not provable there \cite[pp.~268--269]{KetonenSolovay1981}.
 
 In slightly different notations, the second and third parts of
 Theorem~\ref{thm:ordinal-notation-values} are in Pohlers's book
