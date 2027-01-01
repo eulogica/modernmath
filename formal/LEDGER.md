@@ -17286,7 +17286,7 @@ group.
 | `Subgroup.isCoatom_iff_index_prime` | Mathlib | theorem | `Mathlib/GroupTheory/Nilpotent.lean`, line 1035 | `thm:normaliser-condition` | Mathlib |  |
 | `Subgroup.isCyclic_iff_discreteTopology` | Mathlib | lemma | `Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean`, line 111 | `thm:archimedean-subgroups` | Mathlib |  |
 | `Subgroup.isFreeGroupOfIsFreeGroup` | Mathlib | instance | `Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean`, line 325 | `cor:coverings-of-graphs`, `thm:schreier` | Mathlib |  |
-| `Subgroup.isMulCommutative_topologicalClosure` | Mathlib | instance | `Mathlib/Algebra/HierarchyDesign.lean`, line 310 | `prop:extension-of-identities` | Mathlib |  |
+| `Subgroup.isMulCommutative_topologicalClosure` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Subgroup.lean`, line 118 | `prop:extension-of-identities` | Mathlib |  |
 | `Subgroup.isNilpotent` | Mathlib | instance | `Mathlib/GroupTheory/Nilpotent.lean`, line 534 | `prop:nilpotent-permanence` | Mathlib |  |
 | `Subgroup.isNilpotent_of_ker_le_center` | Mathlib | theorem | `Mathlib/GroupTheory/Nilpotent.lean`, line 583 | `prop:nilpotent-permanence` | Mathlib |  |
 | `Subgroup.isOpen_mono` | Mathlib | theorem | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 281 | `prop:operations-open-subgroups` | Mathlib |  |

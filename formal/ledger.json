@@ -225873,9 +225873,9 @@
  {
   "decl": "Subgroup.isMulCommutative_topologicalClosure",
   "source": "mathlib",
-  "file": "Mathlib/Algebra/HierarchyDesign.lean",
+  "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
   "kind": "instance",
-  "line": 310,
+  "line": 118,
   "labels": [
    "prop:extension-of-identities"
   ],
