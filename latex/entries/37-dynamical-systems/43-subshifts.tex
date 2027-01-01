@@ -45,7 +45,7 @@ $|E|$.
 
 \begin{definition}[Full shift and shift maps]\label{def:full-shift}
 \uses{def:product-topology}
-\source{see also \cite[Sections~1.1 and~1.2]{CeccheriniSilbersteinCoornaert2010} (for groups and discrete alphabets)}
+\origin{\cite[Sections~1.1 and~1.2]{CeccheriniSilbersteinCoornaert2010} for groups and discrete alphabets}
 Let $M$ be a monoid, and let $A$ be a topological space, called the \emph{alphabet}. The elements of $A$ are called \emph{letters}. The
 \emph{full shift} over $M$ with the alphabet $A$ is the set $A^M$ of all maps $x\colon M\to A$ with the product topology. Its elements are
 called \emph{configurations}. For $g\in M$ the \emph{shift map} $\sigma_g\colon A^M\to A^M$ is given by
@@ -141,7 +141,7 @@ subshift can be given by the patterns that are forbidden in it.
 
 \begin{definition}[Patterns, cylinders, and forbidden patterns]\label{def:pattern}
 \uses{def:full-shift, def:formal-language}
-\source{see also \cite[Sections~1.1 and~1.2, and Exercise~1.23]{CeccheriniSilbersteinCoornaert2010} (for groups)}
+\origin{\cite[Sections~1.1 and~1.2, and Exercise~1.23]{CeccheriniSilbersteinCoornaert2010} for groups}
 Let $M$ be a monoid, and let $A$ be a topological space. A \emph{pattern} over $M$ with letters in $A$ is a map $p\colon U\to A$ on a finite
 set $U\subseteq M$, which is called the \emph{support} of $p$. The \emph{cylinder} of $p$ is the set
 \[
@@ -213,7 +213,8 @@ Proposition~\ref{prop:topological-basis}(1).
 
 \begin{definition}[Subshift]\label{def:subshift-over-monoid}
 \uses{def:full-shift}
-\source{see also \cite[Exercise~1.21]{CeccheriniSilbersteinCoornaert2010} (for groups and discrete alphabets)}
+\origin{\cite[Exercise~1.21]{CeccheriniSilbersteinCoornaert2010} for groups and discrete alphabets}
+\othermeaning{\cite[p.~786]{Smale1967}: the periodic points of a subshift are required to be dense}
 Let $M$ be a monoid, and let $A$ be a topological space. A set $S\subseteq A^M$ is \emph{invariant} if $\sigma_g(S)\subseteq S$ for every
 $g\in M$. A \emph{subshift} over $M$ with the alphabet $A$ is a closed invariant subset of $A^M$. For $M=\mathbb{N}$ it is called
 \emph{one-sided}, and for $M=\mathbb{Z}$ it is called \emph{two-sided}.
@@ -312,8 +313,8 @@ taken as the forbidden ones, and so the language determines the subshift.
 
 \begin{definition}[Language of a set of configurations]\label{def:language-of-subshift}
 \uses{def:pattern}
-\source{see also \cite[Exercise~1.36]{CeccheriniSilbersteinCoornaert2010} (for the words of subshifts over $\mathbb{Z}$);
-  \cite[p.~431]{Marcus2023} (for the words of two-sided sequences over a finite alphabet)}
+\origin{\cite[Exercise~1.36]{CeccheriniSilbersteinCoornaert2010} for the words of subshifts over $\mathbb{Z}$;
+  \cite[p.~431]{Marcus2023} for the words of two-sided sequences over a finite alphabet}
 Let $M$ be a monoid, let $A$ be a topological space, and let $X\subseteq A^M$ be a set. For a finite set $U\subseteq M$ let
 \[
 L_U(X)=\{x|_U:x\in X\}.
@@ -358,6 +359,8 @@ For a one-sided or a two-sided subshift over a finite alphabet the exponential g
 
 \begin{theorem}[Subshifts, languages, and forbidden patterns]\label{thm:subshifts-and-forbidden-patterns}
 \uses{def:subshift-over-monoid, def:pattern, def:language-of-subshift}
+\otherhypotheses{\cite[Exercise~1.23]{CeccheriniSilbersteinCoornaert2010} for groups;
+  \cite[pp.~431--432]{Marcus2023} for two-sided sequences over a finite alphabet}
 Let $M$ be a monoid, let $A$ be a discrete space, and let $X\subseteq A^M$ be a subshift.
 \begin{enumerate}
 \item A pattern over $M$ with letters in $A$ belongs to $L(X)$ if and only if it occurs in some element of $X$.
@@ -394,6 +397,8 @@ described.
 
 \begin{theorem}[Languages of one-sided and two-sided subshifts]\label{thm:languages-of-sequences}
 \uses{def:language-of-subshift, def:subshift-over-monoid, def:formal-language}
+\otherhypotheses{\cite[Exercise~1.36]{CeccheriniSilbersteinCoornaert2010} and \cite[pp.~431--432]{Marcus2023}
+  for two-sided sequences}
 A word $u$ is a \emph{factor} of a word $w$ if $w=vuv'$ for some words $v$ and $v'$. Let $A$ be a discrete space. In (2) and (3) let $L$ be
 a set of words over $A$ that contains every factor of each of its elements.
 \begin{enumerate}
@@ -449,6 +454,7 @@ of the equation send $x$ to the sequence $(x_{c+n+1})_{n\in\mathbb{N}}$.
 
 \begin{theorem}[One-sided and two-sided subshifts]\label{thm:one-sided-and-two-sided-subshifts}
 \uses{def:subshift-over-monoid, def:language-of-subshift, prop:reading-from-a-coordinate, def:compact-space}
+\otherhypotheses{\cite[p.~23]{Brix2024} for finite alphabets, without a proof}
 Let $A$ be a compact space, for example a finite set.
 \begin{enumerate}
 \item Let $X\subseteq A^{\mathbb{Z}}$ be a subshift. The set $\rho_c(X)$ is the same for all $c\in\mathbb{Z}$. It is a subshift
@@ -539,7 +545,7 @@ periodic point of period $k$, and it belongs to $W$.
 
 \begin{example}[Subshifts given by forbidden words]\label{ex:subshifts}
 \uses{def:subshift-over-monoid, def:pattern, prop:forbidden-patterns-define-subshifts, prop:reading-from-a-coordinate}
-\source{see also \cite[p.~431]{Marcus2023} (for (1) and (2))}
+\origin{\cite[p.~431]{Marcus2023} for items (1) and (2)}
 \begin{enumerate}
 \item The \emph{golden mean shift} is the subshift of $\{0,1\}^{\mathbb{Z}}$ with the forbidden word $11$. It consists of the sequences in
   which two terms equal to $1$ are never adjacent.

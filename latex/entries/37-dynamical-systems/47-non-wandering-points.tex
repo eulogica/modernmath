@@ -33,7 +33,10 @@ only where this is said. Compact spaces need not be Hausdorff spaces, and flows 
 
 \begin{definition}[Wandering and non-wandering points]\label{def:non-wandering-point}
 \uses{def:neighbourhood}
-\source{\cite[Section~2, pp.~82--83]{Birkhoff1926} (for flows); \cite[\S~2, p.~350]{BirkhoffSmith1928} (for homeomorphisms of surfaces); \cite[p.~488]{Gottschalk1946} (for continuous maps, with infinitely many $n$)}
+\earliest{\cite[Section~2, pp.~82--83]{Birkhoff1926} for flows}
+\origin{\cite[\S~2, p.~350]{BirkhoffSmith1928} for homeomorphisms of surfaces; \cite[p.~488]{Gottschalk1946}
+  for continuous maps, with infinitely many $n$}
+\othername{\cite[7.13, p.~66]{GottschalkHedlund1955}: regionally recurrent, for non-wandering points}
 Let $X$ be a topological space, and let $f\colon X\to X$ be a map. A point $x\in X$ is \emph{non-wandering} for $f$ if for every
 neighbourhood $U$ of $x$ there is an integer $n\geq1$ with $f^n(U)\cap U\neq\emptyset$. Otherwise $x$ is \emph{wandering}. The set of the
 non-wandering points of $f$ is the \emph{non-wandering set} $\Omega(f)$ of $f$.
@@ -170,6 +173,10 @@ every point is recurrent for a conservative map of a second countable space (The
 
 \begin{theorem}[Recurrence in the absence of wandering points]\label{thm:recurrent-points-are-comeagre}
 \uses{def:non-wandering-point, def:recurrent-point, def:continuous-map, def:countability-axioms, def:metrizable-space, def:baire-space, def:baire-property, def:dense, def:polish-space}
+\otherhypotheses{\cite[Theorem~IV, p.~158]{Hilmy1939} for flows of the real line on complete separable metric
+  spaces; \cite[7.15, 7.16, and~7.20, pp.~66--67]{GottschalkHedlund1955} for groups of homeomorphisms of metric
+  spaces, with recurrence in every direction; \cite[Theorem~1.27 and its proof, p.~38]{Furstenberg1981} for the
+  step from (a) to (c) and compact metric spaces}
 Let $X$ be a Baire space that is second countable or metrizable, for instance a completely metrizable space, and let $f\colon X\to X$ be a
 continuous map. The following are equivalent:
 \begin{enumerate}
@@ -219,6 +226,8 @@ continuous and has no wandering points, then the converse holds as well.
 
 \begin{theorem}[Iterates of maps without wandering points]\label{thm:iterates-of-maps-without-wandering-points}
 \uses{def:non-wandering-point, def:continuous-map}
+\otherhypotheses{\cite[Theorem~1, p.~488]{Gottschalk1946} under a separation axiom; \cite[7.21,
+  p.~67]{GottschalkHedlund1955} for homeomorphisms}
 Let $X$ be a topological space, let $f\colon X\to X$ be a continuous map with $\Omega(f)=X$, and let $k\geq1$ be an integer. Then
 $\Omega(f^k)=X$.
 \end{theorem}
@@ -259,6 +268,8 @@ sets at most once, and so it cannot visit the compact set often.
 
 \begin{theorem}[Visits to compact sets of wandering points]\label{thm:visits-far-from-the-non-wandering-set}
 \uses{def:non-wandering-point, def:compact-space, def:neighbourhood}
+\otherhypotheses{\cite[Section~3, pp.~84--85]{Birkhoff1926} for flows on closed manifolds; \cite[\S~2 and
+  Theorem~1, p.~351]{BirkhoffSmith1928} for homeomorphisms of surfaces}
 Let $X$ be a topological space, and let $f\colon X\to X$ be a map.
 \begin{enumerate}
 \item Let $K\subseteq X$ be a compact set with $K\cap\Omega(f)=\emptyset$. Then there is $N\in\mathbb{N}$ such that for every $x\in X$ at
@@ -290,7 +301,9 @@ the restriction again and again, we arrive at the Birkhoff centre.
 
 \begin{definition}[Birkhoff centre]\label{def:birkhoff-centre}
 \uses{def:non-wandering-point, def:ordinal, def:subspace, prop:non-wandering-set, prop:invariance-of-the-non-wandering-set}
-\source{\cite[Section~4, pp.~86--88]{Birkhoff1926} (for flows); \cite[\S~2, pp.~352--353]{BirkhoffSmith1928} (for homeomorphisms of surfaces); \cite[7.17 and~7.19, pp.~66--67]{GottschalkHedlund1955} (for groups of homeomorphisms)}
+\earliest{\cite[Section~4, pp.~86--88]{Birkhoff1926} for flows}
+\origin{\cite[\S~2, pp.~352--353]{BirkhoffSmith1928} for homeomorphisms of surfaces; \cite[7.17 and~7.19,
+  pp.~66--67]{GottschalkHedlund1955} for groups of homeomorphisms}
 Let $X$ be a topological space, and let $f\colon X\to X$ be a continuous map. For every ordinal $\alpha$ a closed set
 $\Omega_\alpha(f)\subseteq X$ with $f(\Omega_\alpha(f))\subseteq\Omega_\alpha(f)$ is defined by transfinite recursion:
 \[
@@ -309,6 +322,9 @@ centre.
 
 \begin{theorem}[The Birkhoff centre]\label{thm:birkhoff-centre}
 \uses{def:birkhoff-centre, def:recurrent-point, def:countability-axioms, def:metrizable-space, def:polish-space, def:compact-space, def:baire-space, def:subspace, def:interior-closure}
+\otherhypotheses{\cite[Theorem~2, pp.~353--355]{BirkhoffSmith1928} for item (4) and homeomorphisms of
+  surfaces, with recurrence in both directions; \cite[7.16 and~7.20, pp.~66--67]{GottschalkHedlund1955} for item
+  (4) and groups of homeomorphisms of complete metric spaces, with recurrence in every direction}
 Let $X$ be a topological space, and let $f\colon X\to X$ be a continuous map.
 \begin{enumerate}
 \item The set $C=C(f)$ satisfies $\Omega(f|_C)=C$, and it contains every set $A\subseteq X$ with $f(A)\subseteq A$ and $\Omega(f|_A)=A$.
@@ -365,7 +381,9 @@ still near its starting point. So the definition asks for returns after arbitrar
 
 \begin{definition}[Non-wandering points of a flow]\label{def:non-wandering-point-of-a-flow}
 \uses{def:topological-flow, def:neighbourhood}
-\source{\cite[Section~2, pp.~82--83]{Birkhoff1926}; see also \cite[7.12, pp.~65--66, and~7.22, p.~67]{GottschalkHedlund1955}}
+\earliest{\cite[Section~2, pp.~82--83]{Birkhoff1926} for the flows of differential equations on closed
+  manifolds}
+\origin{\cite[7.12, pp.~65--66, and~7.22, p.~67]{GottschalkHedlund1955} for groups of homeomorphisms}
 Let $T$ be one of the monoids $\mathbb{N}$, $\mathbb{Z}$, $[0,\infty)$, and $\mathbb{R}$, and let $\varphi$ be a flow of $T$ on a
 topological space $X$. A point $x\in X$ is \emph{non-wandering} for $\varphi$ if for every neighbourhood $U$ of $x$ and every $s\in T$ there
 is $t\in T$ with $t\geq s$ and $\varphi_t(U)\cap U\neq\emptyset$. The set of these points is the \emph{non-wandering set} $\Omega(\varphi)$
@@ -427,6 +445,7 @@ the flow. If the flow has no wandering points at all, then its time maps have no
 
 \begin{proposition}[Non-wandering points of the time maps]\label{prop:non-wandering-points-of-time-maps}
 \uses{def:non-wandering-point-of-a-flow, def:non-wandering-point, def:hausdorff-space}
+\origin{\cite[7.21, p.~67]{GottschalkHedlund1955} for item (2) and flows of $\mathbb{R}$}
 Let $\varphi$ be a flow of $\mathbb{R}$ or of $[0,\infty)$ on a topological space $X$, and let $t>0$.
 \begin{enumerate}
 \item If $X$ is a Hausdorff space, then $\Omega(\varphi_t)\subseteq\Omega(\varphi)$.

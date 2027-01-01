@@ -45,7 +45,9 @@ Page~\ref{sec:periodic-points} a fixed point has the minimal period $1$.
 
 \begin{definition}[Periods, periodic point, minimal period]\label{def:periods-of-a-flow}
 \uses{def:topological-flow, def:flow-orbit, def:topological-group}
-\source{see also \cite[3.02 and~3.06, p.~20]{GottschalkHedlund1955}; \cite[p.~192]{Teschl2012}}
+\origin{\cite[p.~192]{Teschl2012} for the flow of a vector field}
+\othermeaning{\cite[3.02 and~3.06, p.~20]{GottschalkHedlund1955}: the period of a point is the group of all
+  elements that leave it fixed, and the point is periodic if this group is syndetic}
 Let $\varphi$ be a flow of a topological group $T$, written additively, on a topological space $X$, and let $x\in X$. A \emph{period} of $x$
 is a time $t\in T$ with $\varphi_t(x)=x$. The set of the periods of $x$ is denoted by $P_\varphi(x)$.
 
@@ -344,7 +346,8 @@ before the time $T$. A closed orbit records the orbit together with $T$.
 
 \begin{definition}[Closed orbit, multiplicity, iterate]\label{def:closed-orbit-of-a-flow}
 \uses{def:periods-of-a-flow, def:t0-t1-spaces, prop:group-of-periods, thm:minimal-period-of-a-flow}
-\source{see also \cite[p.~371]{HutchingsLee1999}}
+\origin{\cite[p.~371]{HutchingsLee1999} for the gradient of a Morse function with values in the circle, where
+  closed orbits are maps of the circle up to reparametrisation}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a $T_1$ space $X$. All points of a periodic orbit $C$ of $\varphi$ have the same periods
 (Proposition~\ref{prop:group-of-periods}(3)). They are called the \emph{periods} of $C$, and the common minimal period of the points of $C$
 is the \emph{minimal period} of $C$.

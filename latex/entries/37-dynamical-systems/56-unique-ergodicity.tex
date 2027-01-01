@@ -46,6 +46,8 @@ map of a compact metrizable space has only one such measure, then the averages o
 
 \begin{definition}[Uniquely ergodic, minimal, and strictly ergodic maps]\label{def:uniquely-ergodic-map}
 \uses{def:invariant-probability-measures, def:minimal-action, def:compact-space, def:metrizable-space}
+\origin{\cite[p.~123]{Oxtoby1952} for item (3) and for homeomorphisms of compact metric spaces}
+\othername{\cite[pp.~574--575]{Furstenberg1961}: strictly ergodic, for what is called uniquely ergodic here}
 \begin{enumerate}
 \item A measurable map $T\colon X\to X$ of a measurable space $X$ is \emph{uniquely ergodic} if it has exactly one invariant probability
   measure, that is, if the set $\mathcal{P}_T(X)$ has exactly one element.
@@ -99,7 +101,9 @@ integral of $f$ is $M$ and $m$. So (c) implies $M=m=c$ as well. The condition (c
 
 \begin{theorem}[Unique ergodicity and uniform convergence]\label{thm:unique-ergodicity-and-uniform-convergence}
 \uses{def:uniquely-ergodic-map, def:birkhoff-sum, def:compact-space, def:metrizable-space}
-\source{\cite[Theorem~6.19, pp.~160--161]{Walters1982}}
+\origin{\cite[Theorem~6.19, pp.~160--161]{Walters1982}}
+\otherhypotheses{\cite[(5.1) to~(5.3), pp.~123--124]{Oxtoby1952} and \cite[Theorem~1.1,
+  pp.~575--576]{Furstenberg1961} for homeomorphisms}
 Let $X$ be a nonempty compact metrizable space, and let $T\colon X\to X$ be continuous. Then $T$ is uniquely ergodic if and only if for
 every continuous function $f\colon X\to\mathbb{R}$ the averages $A_nf$ converge uniformly on $X$ to a constant as $n\to\infty$. If $T$ is
 uniquely ergodic and $\mu$ is its invariant probability measure, then this constant is $\int f\,d\mu$.
@@ -126,7 +130,8 @@ Convergence at every point to a constant is also enough, if it holds for every c
 
 \begin{corollary}[Unique ergodicity and generic points]\label{cor:unique-ergodicity-and-generic-points}
 \uses{def:uniquely-ergodic-map, def:generic-point-for-a-measure, def:birkhoff-sum, def:compact-space, def:metrizable-space}
-\source{\cite[Theorem~6.19, pp.~160--161]{Walters1982}}
+\origin{\cite[Theorem~6.19, pp.~160--161]{Walters1982}}
+\otherhypotheses{\cite[Theorem~1.1, pp.~575--576]{Furstenberg1961} for (a) and (b) and homeomorphisms}
 Let $X$ be a nonempty compact metrizable space, and let $T\colon X\to X$ be continuous. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $T$ is uniquely ergodic;
@@ -191,6 +196,9 @@ invariant measure.
 
 \begin{theorem}[Minimality of uniquely ergodic maps]\label{thm:minimality-of-uniquely-ergodic-maps}
 \uses{def:uniquely-ergodic-map, def:locally-finite-measure, def:strictly-positive-measure, def:compact-space, def:metrizable-space}
+\otherhypotheses{\cite[\S~2, Theorem~XVI, pp.~107--108]{KryloffBogoliouboff1937} for the minimality of $S$ and
+  flows; \cite[Proposition~3.6, pp.~63--64]{Furstenberg1981} only for the minimality of $S$; \cite[Theorem~6.17,
+  p.~159]{Walters1982} for item (2) and homeomorphisms}
 Let $T\colon X\to X$ be a continuous and uniquely ergodic map of a compact metrizable space, let $\mu$ be its invariant probability measure,
 and let $S$ be the support of $\mu$.
 \begin{enumerate}
@@ -235,7 +243,8 @@ only one invariant probability measure.
 
 \begin{theorem}[Rotations with dense powers]\label{thm:rotations-with-dense-powers}
 \uses{def:uniquely-ergodic-map, def:topological-group, def:haar-measure, def:compact-space, def:metrizable-space, def:dense}
-\source{\cite[Theorem~10.13, pp.~198--199]{EisnerFarkasHaaseNagel2015}; \cite[Theorem~6.20, p.~162, with Theorem~5.4, p.~122]{Walters1982}}
+\origin{\cite[Theorem~10.13, pp.~198--199]{EisnerFarkasHaaseNagel2015}; \cite[Theorem~6.20, p.~162, with
+  Theorem~5.4, p.~122]{Walters1982}}
 Let $G$ be a compact metrizable topological group, and let $a\in G$ be an element for which the set $\{a^m:m\in\mathbb{Z}\}$ is dense in
 $G$. The map $x\mapsto ax$ of $G$ is uniquely ergodic, and its invariant probability measure is the Haar measure $\lambda_G$ with
 $\lambda_G(G)=1$.
@@ -305,8 +314,8 @@ For the circle $\mathbb{T}$ and an arbitrary starting point compare Example~\ref
 and intervals the theorem has the following form. The convergence is uniform with respect to the point at which the sequence begins.
 
 \begin{corollary}[Equidistribution theorem]\label{cor:equidistribution-in-arcs}
-\origin{\cite[\S~8, p.~222]{Bohl1909} (for $0<\ell<1$)}
-\source{\cite[Proposition~10.21 and Theorem~10.20, pp.~203--205]{EisnerFarkasHaaseNagel2015}}
+\earliest{\cite[\S~8, p.~222]{Bohl1909} for $0<\ell<1$}
+\origin{\cite[Proposition~10.21 and Theorem~10.20, pp.~203--205]{EisnerFarkasHaaseNagel2015}}
 Let $\alpha$ be an irrational number, and let $J\subseteq[0,1)$ be an interval of length $\ell$. For $x\in\mathbb{R}$ and $k\in\mathbb{N}$
 let $x_k=x+k\alpha$. Then
 \[
@@ -338,8 +347,9 @@ ergodicity passes from $S$ to $T$ if the natural invariant measure is ergodic.
 \begin{theorem}[Furstenberg's theorem on group extensions]\label{thm:furstenberg-group-extensions}
 \uses{def:uniquely-ergodic-map, def:ergodic-map, def:haar-measure, def:product-measure, def:topological-group, def:compact-space,
   def:metrizable-space}
-\source{\cite[Proposition~3.10 and the text before it, pp.~66--67]{Furstenberg1981};
-  \cite[Theorem~10.15 and Corollary~10.16, pp.~199--201]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[Proposition~3.10 and the text before it, pp.~66--67]{Furstenberg1981}; \cite[Theorem~10.15 and
+  Corollary~10.16, pp.~199--201]{EisnerFarkasHaaseNagel2015} for compact Hausdorff spaces}
+\otherhypotheses{\cite[proof of Lemma~2.1, pp.~578--579]{Furstenberg1961} for the circle group}
 Let $S\colon Y\to Y$ be a continuous and uniquely ergodic map of a compact metrizable space, and let $\nu$ be its invariant probability
 measure. Let $G$ be a compact metrizable group with the Haar measure $\lambda_G$, $\lambda_G(G)=1$, let $\varphi\colon Y\to G$ be
 continuous, and let $T\colon Y\times G\to Y\times G$ be the map $T(y,g)=(S(y),\varphi(y)g)$.
@@ -383,7 +393,7 @@ irrational rotation the ergodicity can be proved with Fourier coefficients.
 
 \begin{theorem}[Uniquely ergodic maps of the torus]\label{thm:uniquely-ergodic-maps-of-the-torus}
 \uses{def:uniquely-ergodic-map, def:circle-group, def:haar-measure, def:product-measure}
-\source{\cite[Theorem~2.1, p.~581]{Furstenberg1961}}
+\origin{\cite[Theorem~2.1, p.~581]{Furstenberg1961}}
 Let $a\in\mathbb{T}$ be an element of infinite order, let $b\neq0$ be an integer, let $s\in\mathbb{T}$, and let $\lambda$ be the Haar
 measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. The map $T(u,v)=(u+a,v+bu+s)$ of $\mathbb{T}\times\mathbb{T}$ into itself is uniquely
 ergodic, and its invariant probability measure is $\lambda\otimes\lambda$.
@@ -424,6 +434,9 @@ $\alpha$, then the second coordinates of the orbits of the map with $b=2$ and $s
 quadratic polynomials with the leading coefficient $\alpha$ at the natural numbers.
 
 \begin{theorem}[Equidistribution of quadratic polynomials]\label{thm:equidistribution-of-squares}
+\otherhypotheses{\cite[Satz~1 with its supplement, p.~237]{Weyl1914} for the trigonometric sums with
+  polynomials of every degree; \cite[Theorems~3.12 and~3.13, pp.~68--69]{Furstenberg1981} and
+  \cite[Theorem~10.23, pp.~205--206]{EisnerFarkasHaaseNagel2015} for polynomials of every degree}
 Let $\alpha$ be an irrational number, and let $J\subseteq[0,1)$ be an interval of length $\ell$. For $\beta,\gamma\in\mathbb{R}$ and
 $k\in\mathbb{N}$ let $y_k=k^2\alpha+k\beta+\gamma$. Then
 \[

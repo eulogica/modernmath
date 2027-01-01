@@ -35,9 +35,8 @@ and~\ref{def:ergodic-map}. We put $\log0=-\infty$ and $\log^+t=\max(\log t,0)$ f
 
 \begin{definition}[Multiplicative cocycle]\label{def:multiplicative-cocycle}
 \uses{}
-\source{\cite[Definition~2.3, p.~16]{CornfeldSinai1989} (for measurable functions with matrices as values); see also
-  \cite[p.~457]{FurstenbergKesten1960} (products of random matrices); see also \cite[p.~24]{CornfeldSinai1989} (for bijective maps and
-  groups)}
+\origin{\cite[p.~457]{FurstenbergKesten1960} for products of random matrices; \cite[Definition~2.3, p.~16, and
+  p.~24]{CornfeldSinai1989} for matrices, and for bijective maps and groups}
 Let $A\colon X\to M$ be a function. For $n\in\mathbb{N}$ and $x\in X$ let
 \[
 A^{(n)}(x)=A(T^{n-1}(x))\cdots A(T(x))\,A(x),\qquad A^{(0)}(x)=1 .
@@ -282,8 +281,8 @@ If $T$ preserves $\mu$, then the integrals of $\log\|A^{(n)}\|$ form a subadditi
 
 \begin{theorem}[Mean growth rate of a linear cocycle]\label{thm:mean-growth-rate-of-a-linear-cocycle}
 \uses{def:multiplicative-cocycle, def:measure-preserving-map, def:strongly-measurable-map, def:operator-norm, def:integrable-function}
-\origin{\cite[Theorem~1, pp.~457--458]{FurstenbergKesten1960} (for stationary processes of matrices)}
-\source{\cite[Corollary~10.1.1, p.~232]{Walters1982}}
+\earliest{\cite[Theorem~1, pp.~457--458]{FurstenbergKesten1960} for stationary processes of matrices}
+\origin{\cite[Corollary~10.1.1, p.~232]{Walters1982}}
 Let $E$ be a real inner product space of finite dimension, let $\mu$ be a probability measure, let $T$ preserve $\mu$, and let
 $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable with $\int\log^+\|A\|\,d\mu<\infty$. Then
 $\int\log^+\|A^{(n)}\|\,d\mu<\infty$ for every $n\geq1$, and the limit
@@ -317,8 +316,8 @@ If $T$ is ergodic, then the products cannot grow faster than at the mean rate, e
 \begin{theorem}[Upper bound for the growth of a linear cocycle]\label{thm:upper-bound-for-the-growth-of-a-cocycle}
 \uses{thm:mean-growth-rate-of-a-linear-cocycle, def:multiplicative-cocycle, def:ergodic-map, def:strongly-measurable-map, def:operator-norm,
   def:integrable-function, def:almost-everywhere}
-\origin{\cite[Theorem~1, pp.~457--458]{FurstenbergKesten1960} (for stationary processes of matrices)}
-\source{\cite[Corollary~10.1.1, p.~232]{Walters1982}}
+\earliest{\cite[Theorem~1, pp.~457--458]{FurstenbergKesten1960} for stationary processes of matrices}
+\origin{\cite[Corollary~10.1.1, p.~232]{Walters1982}}
 Let $E$ be a real inner product space of finite dimension, let $\mu$ be a probability measure, let $T$ be ergodic for $\mu$, and let
 $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable with $\int\log^+\|A\|\,d\mu<\infty$. Then
 \[
@@ -364,8 +363,8 @@ over are so few that they do not matter in the mean.
 \begin{theorem}[Furstenberg--Kesten theorem]\label{thm:furstenberg-kesten}
 \uses{thm:mean-growth-rate-of-a-linear-cocycle, def:multiplicative-cocycle, def:ergodic-map, def:strongly-measurable-map,
   def:integrable-function, def:operator-norm, def:almost-everywhere}
-\origin{\cite[Theorem~2, p.~460]{FurstenbergKesten1960} (for stationary processes of matrices)}
-\source{\cite[Corollary~10.1.1, p.~232]{Walters1982}}
+\earliest{\cite[Theorem~2, p.~460]{FurstenbergKesten1960} for stationary processes of matrices}
+\origin{\cite[Corollary~10.1.1, p.~232]{Walters1982}}
 Let $E$ be a real inner product space of finite dimension, let $\mu$ be a probability measure, let $T$ be ergodic for $\mu$, and let
 $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable with $\int\log^+\|A\|\,d\mu<\infty$. Then
 \[

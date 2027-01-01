@@ -34,7 +34,10 @@ Flows and ordered topological monoids are as on Page~\ref{sec:flows-and-semiflow
 
 \begin{definition}[Topologically mixing, weakly mixing]\label{def:topological-mixing}
 \uses{def:topologically-transitive-map, def:topological-flow, def:product-topology}
-\source{\cite[9.02, p.~73]{GottschalkHedlund1955} (for groups of homeomorphisms); \cite[Part~II, Section~3, p.~26]{Furstenberg1967} (for weak mixing)}
+\origin{\cite[9.02, p.~73]{GottschalkHedlund1955} for groups of homeomorphisms; \cite[Part~II, Section~3,
+  p.~26]{Furstenberg1967} for weak mixing and maps of compact metric spaces}
+\othername{\cite[Definition~3.1, p.~539]{Hedlund1936}: asymptotically transitive, for geodesic flows;
+  \cite[p.~243]{Hedlund1939}: permanently regionally transitive, for flows}
 Let $X$ be a topological space, and let $f\colon X\to X$ be a map. The map $f$ is \emph{topologically mixing} if for all nonempty open sets
 $U,V\subseteq X$ there is $m\in\mathbb{N}$ with
 \[
@@ -147,6 +150,8 @@ to replace two pairs by one, and so one time serves any finite number of pairs.
 
 \begin{theorem}[Weakly mixing maps]\label{thm:weakly-mixing-maps}
 \uses{def:topological-mixing, def:topologically-transitive-map, def:continuous-map, def:hausdorff-space, def:product-topology, def:dense}
+\otherhypotheses{\cite[Part~II, Proposition~II.3, p.~26]{Furstenberg1967} for item (1) and compact metric
+  spaces; \cite[Theorem~1, pp.~4--5]{Kwietniak2013} for item (2) and compact metric spaces}
 Let $f\colon X\to X$ be a continuous and weakly mixing map of a topological space $X$.
 \begin{enumerate}
 \item Let $r\geq1$, and let $U_1,\dots,U_r$ and $V_1,\dots,V_r$ be nonempty open subsets of $X$. Then there are nonempty open sets
@@ -192,6 +197,7 @@ weakly mixing, but $N_f(\{a\},\{a\})=\{0\}$. Conversely long intervals of transi
 
 \begin{proposition}[Weak mixing and long intervals]\label{prop:weak-mixing-from-long-intervals}
 \uses{def:topological-mixing, def:topologically-transitive-map, def:continuous-map}
+\otherhypotheses{\cite[Theorem~1, pp.~4--5]{Kwietniak2013} for compact metric spaces}
 Let $f\colon X\to X$ be a continuous map of a topological space $X$ such that $N_f(U,V)$ contains arbitrarily long intervals for all
 nonempty open sets $U,V\subseteq X$. Then $f$ is weakly mixing.
 \end{proposition}
@@ -410,6 +416,8 @@ because no power of this matrix has only positive entries.
 
 \begin{example}[Topologically mixing maps]\label{ex:topologically-mixing-maps}
 \uses{def:topological-mixing, def:topologically-transitive-map, def:circle-group, def:circle-rotation, def:full-shift, def:subshift-over-monoid, def:minimal-action, def:topologically-exact-map}
+\origin{\cite[12.24(5), p.~105]{GottschalkHedlund1955} for the two-sided full shift over a finite alphabet;
+  \cite[Section~3, p.~5]{Kwietniak2013} for item (5)}
 \begin{enumerate}
 \item Let $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ be the circle, and let $\pi_1\colon\mathbb{R}\to\mathbb{T}$ be the canonical projection
   (Definition~\ref{def:circle-group}). For every integer $q$ with $|q|\geq2$ the map $u\mapsto qu$ of $\mathbb{T}$ into itself is

@@ -93,6 +93,8 @@ the last inequality.
 
 \begin{proposition}[Entropy by Bowen balls]\label{prop:entropy-by-bowen-balls}
 \uses{prop:nets-covers-and-bowen-balls, def:topological-entropy, prop:metric-balls}
+\otherhypotheses{\cite[Proposition~7, p.~405]{Bowen1971} for measures on metric spaces for which the Bowen
+  balls with different centres have comparable measures}
 Under the hypotheses of Proposition~\ref{prop:nets-covers-and-bowen-balls}, and for the uniformity of the metric $\varrho$
 (Proposition~\ref{prop:metric-balls}(5)), the topological entropy of $T$ is
 \[
@@ -227,7 +229,7 @@ Lemma~\ref{lem:lower-bound-for-volumes-of-bowen-balls} and the inequality of Pro
 
 \begin{theorem}[Spectral bound for the entropy]\label{thm:spectral-bound-for-the-entropy}
 \uses{def:toral-endomorphism, def:topological-entropy, def:eigenvalue}
-\source{\cite[Corollary~16, p.~409]{Bowen1971}}
+\origin{\cite[Corollary~16, p.~409]{Bowen1971}, stated with equality for the endomorphisms of Lie groups}
 Let $A\in M_d(\mathbb{Z})$, and let $\mu_1,\dots,\mu_d$ be the eigenvalues of $A$ with multiplicities. The topological entropy of $T_A$
 satisfies
 \[
@@ -252,7 +254,10 @@ $\sum_{|\mu_i|>1}\log|\mu_i|$.
 
 \begin{theorem}[Entropy of toral endomorphisms]\label{thm:entropy-of-toral-endomorphisms}
 \uses{def:toral-endomorphism, def:topological-entropy, def:eigenvalue}
-\source{\cite[Corollary~16, p.~409]{Bowen1971}}
+\origin{\cite[Corollary~16, p.~409]{Bowen1971}, stated for the endomorphisms of Lie groups}
+\otherhypotheses{\cite[Example~4 and the following remark, p.~316]{AdlerKonheimMcAndrew1965} for automorphisms
+  with real eigenvalues and linearly independent eigenvectors; \cite[Theorem~8.15, p.~203]{Walters1982} for
+  affine maps with a surjective linear part}
 Let $A\in M_d(\mathbb{Z})$, and let $\mu_1,\dots,\mu_d$ be the eigenvalues of $A$ with multiplicities. The topological entropy of $T_A$ is
 \[
 h(T_A,\mathbb{T}^d)=\sum_{|\mu_i|>1}\log|\mu_i| .
@@ -275,6 +280,7 @@ $A$ need not be bounded, as for the map $(u,v)\mapsto(u+v,v)$.
 
 \begin{corollary}[Entropy and periodic points]\label{cor:entropy-and-periodic-points-of-toral-endomorphisms}
 \uses{def:toral-endomorphism, def:topological-entropy, def:periodic-point, def:eigenvalue, def:ergodic-map, def:haar-measure}
+\otherhypotheses{\cite[Theorem~8.18, p.~205]{Walters1982} for item (2) and expansive automorphisms}
 Let $A\in M_d(\mathbb{Z})$.
 \begin{enumerate}
 \item If $d\geq1$ and $T_A$ is ergodic for the Haar measure, then $h(T_A,\mathbb{T}^d)>0$.

@@ -178,6 +178,9 @@ generator.
 
 \begin{theorem}[Entropy of Bernoulli shifts]\label{thm:entropy-of-bernoulli-shifts}
 \uses{def:bernoulli-shift, def:kolmogorov-sinai-entropy}
+\otherhypotheses{\cite[Section~7, p.~396]{Shannon1948} for the entropy of a source with finitely many
+  independent symbols; \cite[\S~3, pp.~863--864]{Kolmogorov1958} for two-sided shifts; \cite[Theorems~4.26
+  and~4.27, pp.~102--103, and p.~22]{Walters1982} for finitely many letters}
 Let $\nu$ be a probability measure on a countable set $A$, and let $p_a=\nu(\{a\})$ for $a\in A$. The one-sided and the two-sided Bernoulli
 shift with the base $(A,\nu)$ have the entropy
 \[
@@ -201,6 +204,7 @@ place of the partition into points.
 
 \begin{theorem}[Entropy of Bernoulli shifts with an arbitrary base]\label{thm:entropy-of-bernoulli-shifts-with-arbitrary-base}
 \uses{def:bernoulli-shift, def:kolmogorov-sinai-entropy, def:entropy-of-a-partition}
+\otherhypotheses{\cite[p.~105]{Walters1982} for the case in which the entropy of a two-sided shift is finite}
 Let $(A,\mathcal{C},\nu)$ be a probability space. The one-sided and the two-sided Bernoulli shift with the base $(A,\nu)$ have the entropy
 \[
 \sup_\eta H_\nu(\eta) ,
@@ -235,6 +239,7 @@ For a standard Borel base the supremum can be written down.
 
 \begin{corollary}[Entropy of Bernoulli shifts with a standard Borel base]\label{cor:entropy-of-bernoulli-shifts-with-a-standard-borel-base}
 \uses{def:bernoulli-shift, def:kolmogorov-sinai-entropy, def:standard-borel}
+\otherhypotheses{\cite[p.~103]{Walters1982} for the base $(0,1]$}
 Let $\nu$ be a probability measure on a standard Borel space $A$, and let $A_0$ be the countable set of the points $a\in A$ with
 $\nu(\{a\})>0$. The one-sided and the two-sided Bernoulli shift with the base $(A,\nu)$ have the entropy
 $-\sum_{a\in A_0}\nu(\{a\})\log\nu(\{a\})$ if $\nu(A_0)=1$, and they have the entropy $\infty$ if $\nu(A_0)<1$.
@@ -268,7 +273,7 @@ the bases in which every measurable set has the measure $0$ or $1$.
 
 \begin{proposition}[Koopman operators of Bernoulli shifts]\label{prop:koopman-operators-of-bernoulli-shifts}
 \uses{def:bernoulli-shift, def:koopman-operator, def:lebesgue-space, def:orthonormal-basis}
-\source{\cite[Theorem~2.11 and the remarks before and after it, pp.~65--66]{Walters1982}}
+\origin{\cite[Theorem~2.11 and the remarks before and after it, pp.~65--66]{Walters1982}}
 Let $(A,\nu)$ and $(B,\varrho)$ be probability spaces for which the Hilbert spaces $L^2(\nu)$ and $L^2(\varrho)$ are separable and have at
 least the dimension $2$. Then the Koopman operators on $L^2(\nu^{\mathbb{Z}})$ and $L^2(\varrho^{\mathbb{Z}})$ of the two-sided Bernoulli
 shifts with these bases are unitarily equivalent.
@@ -323,7 +328,8 @@ The entropy tells Bernoulli shifts apart whose Koopman operators are unitarily e
 
 \begin{corollary}[Bernoulli shifts that are not isomorphic]\label{cor:nonisomorphic-bernoulli-shifts}
 \uses{def:bernoulli-shift, def:kolmogorov-sinai-entropy, def:isomorphism-modulo-null-sets, def:koopman-operator}
-\origin{\cite[\S~3, Theorem~3 and formula~(8), pp.~863--864]{Kolmogorov1958}, with \cite[pp.~754--755]{Kolmogorov1959} (for the invariance)}
+\earliest{\cite[\S~3, Theorem~3 and formula~(8), pp.~863--864]{Kolmogorov1958}, with
+  \cite[pp.~754--755]{Kolmogorov1959} for the invariance}
 For every $h\in(0,\infty]$ there is a two-sided Bernoulli shift $B_h$ with countably many letters and with the entropy $h$. For $h\neq h'$
 the shifts $B_h$ and $B_{h'}$ are not isomorphic modulo null sets, but their Koopman operators on $L^2$ are unitarily equivalent.
 \end{corollary}
@@ -412,6 +418,7 @@ If $m$ is invariant, then the case $n=0$ is the condition.
 
 \begin{definition}[Markov measures]\label{def:markov-measure}
 \uses{prop:markov-chains-and-the-shift, prop:two-sided-extension-of-an-invariant-measure, def:invariant-measure-of-kernel}
+\origin{\cite[p.~22]{Walters1982} for finitely many letters}
 Let $S$ be a nonempty countable set, let $P=(p_{ab})_{a,b\in S}$ be a matrix with $p_{ab}\geq0$ and $\sum_bp_{ab}=1$ for every $a\in S$, and
 let $\pi=(\pi_a)_{a\in S}$ be a \emph{stationary distribution} of $P$, that is, a row with $\pi_a\geq0$, $\sum_a\pi_a=1$, and $\pi P=\pi$.
 The measure $m$ of Proposition~\ref{prop:markov-chains-and-the-shift} is the \emph{one-sided Markov measure} of $(\pi,P)$, and its two-sided
@@ -455,6 +462,9 @@ because the set of the sequences with $x_n=a$ has the measure $\pi_a$, by the in
 
 \begin{theorem}[Entropy of Markov shifts]\label{thm:measure-entropy-of-markov-shifts}
 \uses{def:markov-measure, def:kolmogorov-sinai-entropy}
+\otherhypotheses{\cite[Section~7, p.~396]{Shannon1948} as the definition of the entropy of a source that is
+  described by a Markov process; \cite[Theorems~4.26 and~4.27, pp.~102--103, and p.~22]{Walters1982} for
+  positive $\pi_a$}
 Let $S$ be a finite nonempty set, and let $m$ be the one-sided Markov measure of $(\pi,P)$ on $S^{\mathbb{N}}$. Then
 \[
 h_m(\sigma)=-\sum_{a,b\in S}\pi_ap_{ab}\log p_{ab} .
@@ -543,6 +553,8 @@ same probability. It is found from the positive eigenvectors, which exist by the
 
 \begin{proposition}[The Markov chain of an irreducible matrix]\label{prop:markov-chain-of-an-irreducible-matrix}
 \uses{def:irreducible-matrix, def:power-bounded-matrix, thm:perron-frobenius-irreducible}
+\otherhypotheses{\cite[Theorem~8, p.~400]{Shannon1948} for the transition probabilities and for symbols of
+  different durations}
 Let $A$ be a finite nonempty set, let $T=(t_{ab})_{a,b\in A}$ be an irreducible matrix with entries in $\{0,1\}$, and let $\lambda=r(T)$.
 Let $v=(v_a)$ be a vector and $u=(u_a)$ a row, both with positive entries, such that $Tv=\lambda v$, $uT=\lambda u$, and $\sum_au_av_a=1$;
 by Theorem~\ref{thm:perron-frobenius-irreducible}(1) there are such $u$ and $v$. Let
@@ -567,7 +579,9 @@ Theorem~\ref{thm:perron-frobenius-irreducible}(2) for $T$ and for the transposed
 
 \begin{definition}[Parry measure]\label{def:parry-measure}
 \uses{prop:markov-chain-of-an-irreducible-matrix, def:markov-measure}
-\source{\cite[p.~194]{Walters1982} (for the two-sided one)}
+\earliest{\cite[Theorem~8, p.~400]{Shannon1948} for the transition probabilities, by a system of linear
+  equations}
+\origin{\cite[p.~194]{Walters1982} for the two-sided one}
 Let $A$ be a finite nonempty set, and let $T$ be an irreducible matrix with entries in $\{0,1\}$ and with rows and columns indexed by $A$.
 The \emph{one-sided} and the \emph{two-sided Parry measure} of $T$ are the one-sided and the two-sided Markov measure of the distribution
 $\pi$ and the matrix $P$ of Proposition~\ref{prop:markov-chain-of-an-irreducible-matrix}.
@@ -643,7 +657,7 @@ So the Parry measures are measures of maximal entropy in the following sense.
 \begin{definition}[Measures of maximal entropy]\label{def:measure-of-maximal-entropy}
 \uses{def:kolmogorov-sinai-entropy, def:topological-entropy, def:invariant-probability-measures, thm:compact-uniformity,
   def:metrizable-space}
-\source{\cite[Definition~8.2, p.~191]{Walters1982}}
+\origin{\cite[Definition~8.2, p.~191]{Walters1982}}
 Let $X$ be a compact metrizable space with its uniform structure (Theorem~\ref{thm:compact-uniformity}), and let $f\colon X\to X$ be a
 continuous map. A \emph{measure of maximal entropy} of $f$ is a Borel probability measure $\mu$ on $X$ that is invariant under $f$ and
 satisfies $h_\mu(f)=h(f,X)$.
@@ -655,7 +669,8 @@ are exactly the invariant probability measures whose entropy is as large as poss
 
 \begin{corollary}[The Parry measure has maximal entropy]\label{cor:parry-measure-has-maximal-entropy}
 \uses{def:parry-measure, def:measure-of-maximal-entropy, def:topological-markov-shift}
-\source{\cite[Theorem~8.10, pp.~194--196]{Walters1982}}
+\origin{\cite[Theorem~8.10, pp.~194--196]{Walters1982}}
+\otherhypotheses{\cite[p.~446, with Theorem~19]{Marcus2023} for the edge shifts of irreducible digraphs}
 Let $T=(t_{ab})_{a,b\in A}$ be an irreducible matrix with entries in $\{0,1\}$, for a finite nonempty set $A$. The two-sided Parry measure
 of $T$ is a measure of maximal entropy of the shift on $X_T$.
 \end{corollary}
@@ -700,7 +715,8 @@ at most $\log r(T)$ for every invariant measure, with equality only for the tran
 
 \begin{theorem}[Uniqueness of the measure of maximal entropy]\label{thm:uniqueness-of-the-measure-of-maximal-entropy}
 \uses{def:parry-measure, def:measure-of-maximal-entropy, def:topological-markov-shift}
-\source{\cite[Theorem~8.10, pp.~194--196]{Walters1982}}
+\earliest{\cite{Parry1964}, according to \cite[p.~446, with Theorem~19]{Marcus2023}}
+\origin{\cite[Theorem~8.10, pp.~194--196]{Walters1982}}
 Let $T=(t_{ab})_{a,b\in A}$ be an irreducible matrix with entries in $\{0,1\}$, for a finite nonempty set $A$. The two-sided Parry measure
 of $T$ is the only measure of maximal entropy of the shift on $X_T$.
 \end{theorem}

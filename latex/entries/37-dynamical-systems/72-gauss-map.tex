@@ -43,7 +43,7 @@ Definitions~\ref{def:measure-preserving-map} and~\ref{def:ergodic-map}.
 
 \begin{definition}[Gauss map]\label{def:gauss-map}
 \uses{}
-\source{\cite[p.~24]{Walters1982}; \cite[p.~74]{RyllNardzewski1951} (on the irrational numbers in $(0,1)$); see also
+\origin{\cite[p.~74]{RyllNardzewski1951} on the irrational numbers in $(0,1)$; \cite[p.~24]{Walters1982};
   \cite[p.~319]{Billingsley1995}}
 The \emph{Gauss map} is the map $G\colon[0,1)\to[0,1)$ with
 \[
@@ -129,7 +129,8 @@ same null sets is invariant.
 
 \begin{definition}[Gauss measure]\label{def:gauss-measure}
 \uses{def:measure-with-density, thm:lebesgue-measure}
-\source{\cite[p.~24]{Walters1982}; \cite[p.~321]{Billingsley1995}}
+\earliest{\cite[pp.~371--372]{Gauss1917} for the intervals $[0,x]$, in a letter of 1812}
+\origin{\cite[p.~24]{Walters1982}; \cite[p.~321]{Billingsley1995}}
 The \emph{Gauss measure} is the measure $\gamma$ on the Borel sets of $[0,1)$ with the density $x\mapsto\frac1{(1+x)\log2}$ with respect to
 $\lambda$, that is,
 \[
@@ -180,7 +181,8 @@ So a statement holds for almost every number with respect to $\gamma$ if and onl
 
 \begin{theorem}[Invariance of the Gauss measure]\label{thm:invariance-of-the-gauss-measure}
 \uses{def:gauss-map, def:gauss-measure, def:measure-preserving-map}
-\source{\cite[Theorem~2, p.~76]{RyllNardzewski1951}; \cite[pp.~321--322]{Billingsley1995}}
+\earliest{\cite[p.~84]{Kuzmin1932} as a remark on the densities $\frac a{1+x}$}
+\origin{\cite[Theorem~2, p.~76]{RyllNardzewski1951}; \cite[pp.~321--322]{Billingsley1995}}
 The Gauss map $G$ preserves the Gauss measure $\gamma$.
 \end{theorem}
 
@@ -205,7 +207,8 @@ iterate $G^n$ stretches each of these small sets over the whole interval, and it
 
 \begin{proposition}[Numbers with given first partial quotients]\label{prop:cylinders-of-the-gauss-map}
 \uses{def:gauss-map, def:continued-fraction-expansion, prop:finite-continued-fractions, thm:lebesgue-measure}
-\source{\cite[(24.27)--(24.29), pp.~320--321]{Billingsley1995}}
+\origin{\cite[pp.~366--367]{Khintchine1935Kettenbruch} for item (2); \cite[(24.27)--(24.29),
+  pp.~320--321]{Billingsley1995}}
 Let $J$ be the set of the irrational numbers in $(0,1)$. Let $n\in\mathbb{N}$, let $a_1,\dots,a_n\geq1$ be integers, let $p_{-1}=1$,
 $q_{-1}=0$, $p_0=0$, $q_0=1$, and let $p_k=a_kp_{k-1}+p_{k-2}$ and $q_k=a_kq_{k-1}+q_{k-2}$ for $1\leq k\leq n$. Let $\Delta$ be the set of
 the numbers $x\in J$ whose partial quotients satisfy $a_k(x)=a_k$ for $1\leq k\leq n$.
@@ -253,6 +256,8 @@ $n$ and of the cylinder.
 
 \begin{proposition}[Bounded distortion]\label{prop:distortion-of-the-gauss-map}
 \uses{def:gauss-map, def:continued-fraction-expansion, prop:finite-continued-fractions, def:borel-sets, thm:lebesgue-measure}
+\origin{\cite[pp.~366--367]{Khintchine1935Kettenbruch} as bounds for a density}
+\otherhypotheses{\cite[pp.~319--324]{Billingsley1995} for intervals $B$}
 Let $n\in\mathbb{N}$, let $a_1,\dots,a_n\geq1$ be integers, and let $\Delta$ be the set of the irrational numbers $x\in(0,1)$ whose partial
 quotients satisfy $a_k(x)=a_k$ for $1\leq k\leq n$. For every Borel set $B\subseteq[0,1)$
 \[
@@ -303,9 +308,9 @@ Since $U\cap B=U\setminus E$, the left-hand side is less than $\varepsilon$. As 
 
 \begin{theorem}[Ergodicity of the Gauss map]\label{thm:ergodicity-of-the-gauss-map}
 \uses{def:gauss-map, def:gauss-measure, def:ergodic-map}
-\origin{\cite[Satz~11, p.~421]{Knopp1926} (every invariant set has Lebesgue measure $0$ or $1$); \cite[Theorem~1, p.~75, and Section~4,
-  p.~77]{RyllNardzewski1951}}
-\source{\cite[p.~322]{Billingsley1995}}
+\earliest{\cite[Satz~11, p.~421]{Knopp1926} in the form that every invariant set has Lebesgue measure $0$ or
+  $1$}
+\origin{\cite[Theorem~1, p.~75, and Section~4, p.~77]{RyllNardzewski1951}; \cite[p.~322]{Billingsley1995}}
 The Gauss map $G$ is ergodic for the Gauss measure $\gamma$. So every Borel set $B\subseteq[0,1)$ with $G^{-1}(B)=B$ has Lebesgue measure
 $0$ or $1$.
 \end{theorem}
@@ -348,7 +353,7 @@ The reason is that a set which can be described by the partial quotients from th
 
 \begin{theorem}[Mixing of the Gauss map]\label{thm:mixing-of-the-gauss-map}
 \uses{def:gauss-map, def:gauss-measure, def:mixing-action}
-\source{\cite[Problem~24.9(a), p.~326]{Billingsley1995}}
+\origin{\cite[Problem~24.9(a), p.~326]{Billingsley1995}}
 The Gauss map $G$ is mixing for the Gauss measure $\gamma$, that is, for all Borel sets $A,B\subseteq[0,1)$
 \[
 \gamma\big(A\cap G^{-n}(B)\big)\to\gamma(A)\,\gamma(B)\qquad\text{as }n\to\infty .
@@ -404,8 +409,8 @@ partial quotients is the number $G^n(x)$. The next result says that the law of t
 
 \begin{corollary}[Gauss--Kuzmin theorem]\label{cor:gauss-kuzmin-theorem}
 \uses{def:gauss-map, thm:lebesgue-measure}
-\origin{\cite[p.~89]{Kuzmin1932}}
-\source{\cite[Problem~24.9(b), p.~326]{Billingsley1995}}
+\earliest{\cite[p.~89]{Kuzmin1932}}
+\origin{\cite[pp.~186--188]{Levy1929}; \cite[Problem~24.9(b), p.~326]{Billingsley1995}}
 For every $t\in[0,1]$
 \[
 \lambda\big(\{x\in[0,1):G^n(x)<t\}\big)\to\log_2(1+t)\qquad\text{as }n\to\infty .
@@ -438,8 +443,8 @@ measure.
 
 \begin{theorem}[Frequencies of the partial quotients]\label{thm:frequencies-of-partial-quotients}
 \uses{def:continued-fraction-expansion, prop:finite-continued-fractions, def:almost-everywhere, thm:lebesgue-measure}
-\origin{\cite[no.~7, pp.~190--192]{Levy1929}}
-\source{\cite[p.~322]{Billingsley1995}}
+\earliest{\cite[no.~7, pp.~190--192]{Levy1929}}
+\origin{\cite[pp.~74--78]{RyllNardzewski1951}; \cite[p.~322]{Billingsley1995}}
 For almost every $x\in(0,1)$ the following holds: for every integer $r\geq1$
 \[
 \frac1n\,\big|\{k:1\leq k\leq n,\ a_k(x)=r\}\big|\to\log_2\Big(1+\frac1{r(r+2)}\Big)\qquad\text{as }n\to\infty .
@@ -461,7 +466,8 @@ $9.3$ per cent are equal to $3$.
 
 \begin{theorem}[Khinchin's constant]\label{thm:khinchin-constant}
 \uses{def:continued-fraction-expansion, prop:finite-continued-fractions, def:almost-everywhere, thm:lebesgue-measure}
-\origin{\cite[p.~376]{Khintchine1935Kettenbruch}}
+\earliest{\cite[p.~376]{Khintchine1935Kettenbruch}}
+\origin{\cite[pp.~74--78]{RyllNardzewski1951}}
 For almost every $x\in(0,1)$ the geometric means of the partial quotients converge to a constant,
 \[
 \big(a_1(x)a_2(x)\cdots a_n(x)\big)^{1/n}\to K=\prod_{r=1}^\infty\Big(1+\frac1{r(r+2)}\Big)^{\log_2r}\qquad\text{as }n\to\infty ,
@@ -504,8 +510,10 @@ For $x\in J$ we have $a_k(x)=g(G^{k-1}(x))$, and the claim follows with Proposit
 
 \begin{theorem}[Lévy's constant]\label{thm:levy-constant}
 \uses{def:continued-fraction-expansion, prop:finite-continued-fractions, def:almost-everywhere, thm:lebesgue-measure}
-\origin{\cite[note~5, p.~289]{Levy1936} (the first limit)}
-\source{\cite[(24.34) and~(24.35), pp.~323--324]{Billingsley1995}}
+\earliest{\cite[note~5, p.~289]{Levy1936} for the first limit}
+\origin{\cite[(24.34) and~(24.35), pp.~323--324]{Billingsley1995}}
+\otherhypotheses{\cite[p.~283]{Khintchine1936} for the convergence of $q_n^{1/n}$ to an absolute constant,
+  without its value}
 For almost every $x\in(0,1)$
 \[
 \frac1n\log q_n(x)\to\frac{\pi^2}{12\log2}\qquad\text{and}\qquad
@@ -557,7 +565,7 @@ The Gauss map is induced by a map with only two branches, which takes $r$ steps 
 \begin{example}[The Farey map]\label{ex:farey-map}
 \uses{def:gauss-map, def:gauss-measure, def:measure-with-density, def:measure-preserving-map, def:conservative-map, def:ergodic-map,
   def:return-time-and-induced-map, def:restriction-of-measure, def:image-measure, def:continued-fraction-expansion}
-\source{see also \cite[p.~10]{NicolPetersen2023}}
+\origin{\cite[p.~10]{NicolPetersen2023} for the ergodicity in item (1)}
 The \emph{Farey map} is the map $F\colon[0,1]\to[0,1]$ with
 \[
 F(x)=\frac x{1-x}\quad\text{for }0\leq x\leq\tfrac12,\qquad F(x)=\frac{1-x}x\quad\text{for }\tfrac12<x\leq1 .

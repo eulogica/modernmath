@@ -42,7 +42,8 @@ maps, invariant and almost invariant sets, and conull sets are as in Definition~
 
 \begin{definition}[Koopman operator]\label{def:koopman-operator}
 \uses{def:measure-preserving-map, def:space-of-measurable-functions, def:almost-everywhere}
-\source{\cite[pp.~115--116]{EisnerFarkasHaaseNagel2015}}
+\earliest{\cite[p.~316]{Koopman1931} for flows that preserve a measure with a positive density}
+\origin{\cite[pp.~115--116]{EisnerFarkasHaaseNagel2015}}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ be nonsingular for $\mu$, and let $L^0(\mu)$ be the space of the measurable
 functions $X\to\mathbb{K}$, where functions that are equal almost everywhere are identified. The \emph{Koopman operator} of $T$ is the map
 $U_T\colon L^0(\mu)\to L^0(\mu)$ with $U_Tf=f\circ T$. If $T$ preserves $\mu$, then the linear isometries $f\mapsto f\circ T$ of the spaces
@@ -56,6 +57,7 @@ Propositions~\ref{prop:invariant-measures-and-integrals}(2) and~\ref{prop:integr
 
 \begin{proposition}[Rules for the Koopman operator]\label{prop:rules-for-the-koopman-operator}
 \uses{def:koopman-operator}
+\otherhypotheses{\cite[pp.~317--318]{Koopman1931} for item (1) and flows}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $S,T\colon X\to X$ be nonsingular for $\mu$, and let $f,g\in L^0(\mu)$.
 \begin{enumerate}
 \item The map $U_T$ is linear, and it satisfies $U_T1=1$, $U_T(fg)=(U_Tf)(U_Tg)$, $U_T\overline f=\overline{U_Tf}$, and $U_T|f|=|U_Tf|$. If $f$
@@ -152,6 +154,8 @@ almost everywhere to a set in $\mathcal{I}_T$.
 
 \begin{proposition}[The fixed vectors of the Koopman operator]\label{prop:fixed-space-of-the-koopman-operator}
 \uses{def:koopman-operator, def:invariant-sigma-algebra, def:lebesgue-space}
+\otherhypotheses{\cite[Theorem~8.8 and Remark~8.9, pp.~140--141]{EisnerFarkasHaaseNagel2015} for scalar
+  functions and probability measures}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a measure space $(X,\mathcal{A},\mu)$, let $V$ be a normed space, and let
 $1\leq p\leq\infty$. The set
 \[
@@ -178,7 +182,11 @@ $\mu(X)=0$, and so $\mu(X)<\infty$. Hence the infinite measure of an ergodic map
 
 \begin{theorem}[Mean ergodic theorem for measure-preserving maps]\label{thm:mean-ergodic-theorem-for-maps}
 \uses{def:birkhoff-sum, def:measure-preserving-map, def:lebesgue-space, thm:closed-convex-projection, ex:hilbert-spaces}
-\source{\cite[Mean ergodic theorem, p.~16]{Halmos1956} (for isometries of a complex Hilbert space)}
+\origin{\cite[Theorem~1, pp.~274--275]{Riesz1938} for the convergence, and for all linear operators of a
+  Hilbert space that do not increase the norm; \cite[Mean ergodic theorem, p.~16]{Halmos1956} for isometries of
+  a complex Hilbert space}
+\otherhypotheses{\cite[pp.~72--74]{vonNeumann1932Ergodic} and \cite[pp.~94--98]{Hopf1932TimeAverage} for
+  flows}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a measure space $(X,\mathcal{A},\mu)$, and let $P$ be the orthogonal projection of the
 Hilbert space $L^2(\mu)$ onto the closed subspace of the functions $g$ with $g\circ T=g$ almost everywhere. For every $f\in L^2(\mu)$ we have
 \[
@@ -220,6 +228,9 @@ For complex functions the same follows by taking real and imaginary parts.
 \begin{theorem}[Mean ergodic theorem in Lebesgue spaces]\label{thm:mean-ergodic-theorem-in-lebesgue-spaces}
 \uses{def:birkhoff-sum, def:measure-preserving-map, def:invariant-sigma-algebra, def:conditional-expectation-random-variable,
   def:lebesgue-space, def:bochner-lp}
+\otherhypotheses{\cite[Theorems~2 and~3, pp.~276--277]{Riesz1938} for the convergence of scalar functions on
+  an interval; \cite[Theorem~8.8 and Remark~8.9, pp.~140--141]{EisnerFarkasHaaseNagel2015} for scalar functions
+  and probability measures}
 Let $\mu$ be a finite measure on a measurable space $(X,\mathcal{A})$, let $T\colon X\to X$ preserve $\mu$, let $V$ be a Banach space, let
 $1\leq p<\infty$, and let $f\in L^p(\mu;V)$. Then
 \[
@@ -333,6 +344,8 @@ everywhere (Theorem~\ref{thm:existence-of-conditional-expectations}(1)).
 \begin{theorem}[Ergodicity and averages]\label{thm:ergodicity-and-averages}
 \uses{def:birkhoff-sum, def:ergodic-map, def:invariant-sigma-algebra, def:conditional-expectation-random-variable, def:pi-lambda-systems,
   def:lebesgue-space}
+\origin{\cite[Theorem~8.10 and Remark~8.11(4), pp.~141--143]{EisnerFarkasHaaseNagel2015} for (a), (c), and
+  (d)}
 Let $T\colon X\to X$ preserve a probability measure $\mu$ on a measurable space $(X,\mathcal{A})$, and let $\mathcal{C}$ be a $\pi$-system with
 $\sigma(\mathcal{C})=\mathcal{A}$. The following are equivalent:
 \begin{enumerate}
@@ -373,7 +386,8 @@ Applied to the function $1_A$ and the set $A$ itself, the mean ergodic theorem g
 
 \begin{theorem}[Khintchine's recurrence theorem]\label{thm:khintchine-recurrence}
 \uses{def:measure-preserving-map, def:invariant-sigma-algebra, def:conditional-expectation-random-variable}
-\source{\cite[Proposition~7.3 and Theorem~7.6 with (7.5), pp.~140--141]{EisnerFarkas2025}}
+\origin{\cite[Proposition~7.3 and Theorem~7.6 with (7.5), pp.~140--141]{EisnerFarkas2025}}
+\otherhypotheses{\cite[pp.~177--179]{Khintchine1935} for item (2) and flows}
 Let $T\colon X\to X$ preserve a probability measure $\mu$ on a measurable space $(X,\mathcal{A})$, let $A\in\mathcal{A}$, and let
 $h=\mathbb{E}(1_A\mid\mathcal{I}_T)$.
 \begin{enumerate}
@@ -420,6 +434,8 @@ $f\in L^p(\mu)$ with $f\neq0$ and $f\circ T=cf$ almost everywhere. Every such fu
 
 \begin{proposition}[Eigenfunctions of measure-preserving maps]\label{prop:eigenfunctions-of-measure-preserving-maps}
 \uses{def:eigenfunction-of-a-map, def:orthonormal-basis, def:separable}
+\otherhypotheses{\cite[Proposition~7.18, p.~127]{EisnerFarkasHaaseNagel2015} for items (1) and (2) and
+  probability measures}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a measure space $(X,\mathcal{A},\mu)$, and let $1\leq p\leq\infty$.
 \begin{enumerate}
 \item If $f$ is an eigenfunction of $T$ in $L^p(\mu)$ for $c$, then $|c|=1$ and $|f|\circ T=|f|$ almost everywhere, and $\overline f$ is an
@@ -474,6 +490,10 @@ averages converge to $0$.
 
 \begin{theorem}[Eigenfunctions of ergodic maps]\label{thm:eigenfunctions-of-ergodic-maps}
 \uses{def:eigenfunction-of-a-map, def:ergodic-map}
+\otherhypotheses{\cite[p.~318]{Koopman1931} for item (1) and flows; \cite[Satz~4 and the text after it,
+  pp.~624--625]{vonNeumann1932Operatorenmethode} for flows on spaces of finite measure; \cite[p.~34]{Halmos1956}
+  for invertible maps of spaces of finite measure; \cite[Proposition~7.18, p.~127]{EisnerFarkasHaaseNagel2015}
+  for probability measures}
 Let $T\colon X\to X$ be ergodic for the measure $\mu$ of a measure space $(X,\mathcal{A},\mu)$, let $1\leq p\leq\infty$, and let
 $f\in L^p(\mu)$ be an eigenfunction of $T$ for $c$.
 \begin{enumerate}
@@ -499,7 +519,9 @@ eigenvalues on $L^p(\mu)$. Bounded eigenfunctions may exist in this case.
 
 \begin{theorem}[The group of eigenvalues]\label{thm:group-of-eigenvalues}
 \uses{def:eigenfunction-of-a-map, def:ergodic-map}
-\source{\cite[Proposition~7.18(c), p.~127]{EisnerFarkasHaaseNagel2015} (for $\mu(X)=1$, which is no restriction)}
+\origin{\cite[Proposition~7.18(c), p.~127]{EisnerFarkasHaaseNagel2015} for $\mu(X)=1$}
+\otherhypotheses{\cite[Satz~4 and the text after it, pp.~624--625]{vonNeumann1932Operatorenmethode} for flows;
+  \cite[p.~34]{Halmos1956} for invertible maps}
 Let $\mu$ be a finite measure with $\mu(X)>0$ on a measurable space $(X,\mathcal{A})$, let $T\colon X\to X$ be ergodic for $\mu$, and let
 $1\leq p\leq\infty$. The eigenvalues of $T$ on $L^p(\mu)$ form a subgroup of the multiplicative group of the complex numbers of modulus $1$.
 \end{theorem}
@@ -521,6 +543,7 @@ measure is weakly mixing if and only if all its eigenfunctions are constant almo
 
 \begin{example}[Rotations and multiplications of the circle]\label{ex:eigenvalues-on-the-circle}
 \uses{def:eigenfunction-of-a-map, def:ergodic-map, ex:measure-preserving-maps, def:circle-group, def:haar-measure, def:orthonormal-basis}
+\origin{\cite[p.~26]{Halmos1956} for the ergodicity in item (1)}
 Let $\lambda$ be the Haar measure on $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ with $\lambda(\mathbb{T})=1$, and for $n\in\mathbb{Z}$ let
 $e_n\colon\mathbb{T}\to\mathbb{C}$ be the function that has the value $e^{2\pi inx}$ at the class of $x\in\mathbb{R}$. The functions $e_n$ form an
 orthonormal basis of $L^2(\lambda)$.

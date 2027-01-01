@@ -37,8 +37,8 @@ The number of elements of a finite set $A$ is $|A|$.
 
 \begin{definition}[Preperiodic points, preperiod, eventual period]\label{def:preperiodic-point}
 \uses{def:periodic-point}
-\source{see also \cite[p.~168]{CallSilverman1993} (points of a variety with a finite forward orbit);
-  \cite[Expos\'e~IV, \S~4, p.~29]{DouadyHubbard2007} (for strictly preperiodic points)}
+\origin{\cite[p.~168]{CallSilverman1993} for the points of a variety with a finite forward orbit;
+  \cite[Expos\'e~IV, \S~4, p.~29]{DouadyHubbard2007} for strictly preperiodic points}
 Let $f\colon X\to X$ be a map of a set $X$. A point $x\in X$ is a \emph{preperiodic point} of $f$ if $f^m(x)\in\mathrm{Per}(f)$ for some
 $m\in\mathbb{N}$. The least such $m$ is the \emph{preperiod} of $x$, and the minimal period of $f^m(x)$ for this $m$ is the \emph{eventual
 period} of $x$. The set of the preperiodic points of $f$ is denoted by $\mathrm{PrePer}(f)$. A preperiodic point is \emph{strictly
@@ -194,6 +194,7 @@ Every point is preperiodic under a map of a finite set, and the number of the po
 
 \begin{theorem}[Images of the iterates of a map of a finite set]\label{thm:images-of-iterates-on-finite-sets}
 \uses{def:periodic-point}
+\origin{\cite[Exercises~A and~B, p.~4]{Silverman2010} for the sufficiently high iterates, as an exercise}
 Let $X$ be a finite set with $N$ elements, and let $f\colon X\to X$ be a map. Then $f^n(X)=\mathrm{Per}(f)$ for all $n\geq N$, and
 \[
 \bigcap_{k\in\mathbb{N}}f^k(X)=\mathrm{Per}(f).
@@ -219,6 +220,8 @@ the intersection is $\mathbb{Z}$, and there are no periodic points. If $X$ is fi
 
 \begin{theorem}[Idempotent iterates of a map of a finite set]\label{thm:factorial-iterates-on-finite-sets}
 \uses{def:periodic-point}
+\otherhypotheses{\cite[Proposition~1.2.3, p.~12]{Howie1995} for the elements of a semigroup that have only
+  finitely many powers, and for some idempotent power}
 Let $X$ be a finite set with $N$ elements, let $f\colon X\to X$ be a map, and let $m\geq N$ be an integer.
 \begin{enumerate}
 \item $f^{n!}=f^{m!}$ for all $n\geq m$.
@@ -250,6 +253,7 @@ An element $g$ of a monoid has \emph{finite order} if $g^n=1$ for some $n\geq1$,
 
 \begin{theorem}[Preperiodic points of power maps]\label{thm:preperiodic-points-of-power-maps}
 \uses{def:preperiodic-point}
+\otherhypotheses{\cite[Exercises~A and~B, p.~4]{Silverman2010} for groups, as an exercise}
 Let $M$ be a monoid with left cancellation: if $a,b,c\in M$ and $ab=ac$, then $b=c$. Let $d\geq2$ be an integer. An element $g\in M$ is a
 preperiodic point of the map $x\mapsto x^d$ of $M$ if and only if $g$ has finite order.
 \end{theorem}
@@ -387,6 +391,8 @@ the minimal period $d_i$, and so it belongs to $\mathrm{Per}_{d_ik}(f)$.
 
 \begin{corollary}[Number of periodic orbits]\label{cor:number-of-periodic-orbits}
 \uses{def:periodic-orbit, def:number-theoretic-moebius}
+\otherhypotheses{\cite[Propositions~(4.1) and~(4.2), pp.~764--765]{Smale1967} for diffeomorphisms whose
+  iterates have only finitely many fixed points}
 Let $f\colon X\to X$ be a map of a set $X$, and let $n\geq1$ be such that $\mathrm{Per}_n(f)$ is finite. Then $f$ has only finitely many
 periodic orbits of length $d$ for each divisor $d$ of $n$. If $c_d$ is their number, then
 \[
@@ -423,6 +429,8 @@ In terms of the periodic orbits it is a product, like the Euler product of the R
 
 \begin{theorem}[Product formula for the zeta function]\label{thm:product-formula-for-zeta-functions}
 \uses{def:dynamical-zeta-function, def:periodic-orbit, cor:number-of-periodic-orbits}
+\otherhypotheses{\cite[Theorem~(4.9), p.~766]{Smale1967} for diffeomorphisms with a finite set of
+  non-wandering points}
 Let $f\colon X\to X$ be a map of a set $X$ such that $\mathrm{Per}_n(f)$ is finite for every $n\geq1$. Let $c_n$ be the number of the
 periodic orbits of $f$ of length $n$, which is finite by Corollary~\ref{cor:number-of-periodic-orbits}. Then the zeta function of $f$ is
 \[

@@ -98,6 +98,7 @@ For a standard Borel space $X$ the hypothesis of (2) holds (Proposition~\ref{pro
 
 \begin{theorem}[Closedness and compactness of the set of invariant measures]\label{thm:compactness-of-invariant-probability-measures}
 \uses{def:invariant-probability-measures, def:weak-topology-on-measures, def:perfectly-normal, def:compact-space, def:hausdorff-space}
+\otherhypotheses{\cite[Theorem~6.10, p.~152]{Walters1982} for compact metrizable spaces}
 Let $X$ be a perfectly normal space, for example a metrizable space, and let $T\colon X\to X$ be continuous. Then $\mathcal{P}_T(X)$ is a
 closed subset of $\mathcal{P}(X)$ for the weak topology. If moreover $X$ is a compact Hausdorff space, then $\mathcal{P}_T(X)$ is compact.
 \end{theorem}
@@ -167,6 +168,8 @@ these $n$. The number $n$ can be arbitrarily large and $\varepsilon$ arbitrarily
 
 \begin{theorem}[Limits of orbit averages are invariant]\label{thm:limits-of-orbit-averages}
 \uses{def:invariant-probability-measures, def:weak-topology-on-measures, def:cluster-point, def:perfectly-normal}
+\otherhypotheses{\cite[\S~2, Theorem~I, p.~92]{KryloffBogoliouboff1937} for flows on compact metric spaces;
+  \cite[Theorem~6.9, pp.~151--152]{Walters1982} for compact metrizable spaces}
 Let $X$ be a perfectly normal space, for example a metrizable space, let $T\colon X\to X$ be continuous, and let $\mu_1,\mu_2,\dots$ be
 measures in $\mathcal{P}(X)$. Every cluster point of the sequence $(A_n^{*}\mu_n)_{n\geq1}$ in $\mathcal{P}(X)$ is invariant under $T$.
 \end{theorem}
@@ -214,7 +217,10 @@ if they give the same integral to every continuous function, by the uniqueness i
 
 \begin{theorem}[Krylov--Bogolyubov theorem]\label{thm:krylov-bogolyubov}
 \uses{def:measure-preserving-map, def:regular-measure, def:compact-space, def:hausdorff-space}
-\source{\cite[Theorem~10.2, pp.~192--193]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[Theorem~10.2, pp.~192--193]{EisnerFarkasHaaseNagel2015}}
+\otherhypotheses{\cite[\S~2, Theorem~I, p.~92]{KryloffBogoliouboff1937} for flows on compact metric spaces;
+  \cite[pp.~560--561]{OxtobyUlam1939} for homeomorphisms; \cite[Corollary~6.9.1, pp.~151--152]{Walters1982} for
+  compact metrizable spaces}
 Let $X$ be a nonempty compact Hausdorff space, and let $T\colon X\to X$ be continuous. There is a regular Borel probability measure on $X$
 that is invariant under $T$.
 \end{theorem}
@@ -255,7 +261,10 @@ belongs to the support of $\mu$.
 \begin{theorem}[The set of regular invariant measures]\label{thm:set-of-regular-invariant-measures}
 \uses{def:invariant-probability-measures, def:weak-star-topology, def:compact-space, def:hausdorff-space, def:affine-functions,
   def:positive-functional-compact-support}
-\source{\cite[pp.~191--193]{EisnerFarkasHaaseNagel2015}; \cite[Theorem~6.1, p.~147]{Walters1982} (for the last claim)}
+\origin{\cite[pp.~191--193]{EisnerFarkasHaaseNagel2015}; \cite[Theorem~6.1, p.~147]{Walters1982} for the last
+  claim}
+\otherhypotheses{\cite[pp.~708--709]{KryloffBogoliouboff1936} for the compactness, the convexity, and flows on
+  compact metric spaces}
 Let $X$ be a compact Hausdorff space, and let $T\colon X\to X$ be continuous. The set $\mathcal{P}^{\mathrm{r}}_T(X)$ is a compact convex
 subset of the dual of $C(X,\mathbb{R})$ with the weak* topology. The map that assigns to $\mu$ the functional $f\mapsto\int f\,d\mu$ is a
 bijection from $\mathcal{P}^{\mathrm{r}}_T(X)$ onto the set of the positive linear functionals $I$ on $C(X,\mathbb{R})$ with $I(1)=1$ and
@@ -324,6 +333,7 @@ support.
 
 \begin{proposition}[The support of an invariant measure]\label{prop:support-of-invariant-measures}
 \uses{def:invariant-probability-measures, def:locally-finite-measure, def:regular-measure, def:dense, def:hausdorff-space}
+\origin{\cite[Lemma~10.7, p.~195]{EisnerFarkasHaaseNagel2015} for the last claim of item (2)}
 Let $X$ be a Hausdorff space, let $T\colon X\to X$ be continuous, let $\mu$ be a regular Borel probability measure on $X$ that is invariant
 under $T$, and let $S$ be the support of $\mu$.
 \begin{enumerate}
@@ -386,6 +396,8 @@ obstacle.
 
 \begin{theorem}[Invariant measures on Polish spaces]\label{thm:invariant-measures-on-polish-spaces}
 \uses{def:invariant-probability-measures, def:polish-space, def:compact-space, def:limit-superior}
+\otherhypotheses{\cite[Theorem~1, p.~561]{OxtobyUlam1939} for homeomorphisms; \cite[(7.1) and~(7.2),
+  p.~128]{Oxtoby1952} for homeomorphisms of Borel subsets of complete separable metric spaces}
 Let $X$ be a Polish space, and let $T\colon X\to X$ be continuous. The following are equivalent:
 \begin{enumerate}
 \item[(a)] there is a Borel probability measure on $X$ that is invariant under $T$;

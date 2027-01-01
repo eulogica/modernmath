@@ -43,9 +43,9 @@ Mixing is as in Definition~\ref{def:mixing-action}. A group for which no topolog
 
 \begin{definition}[Bernoulli shifts and Bernoulli actions]\label{def:bernoulli-shift}
 \uses{thm:infinite-product-measures, def:product-sigma-algebra, def:probability-space, def:full-shift}
-\source{\cite[Section~5.1, item~5, pp.~77--78]{EisnerFarkasHaaseNagel2015} (item (1));
-  \cite[Section~2.3.1, pp.~36--38]{KerrLi2016} (Bernoulli actions of countable groups);
-  \cite[p.~687]{KechrisTsankov2008} (generalised Bernoulli actions of countable infinite groups)}
+\origin{\cite[Section~5.1, item~5, pp.~77--78]{EisnerFarkasHaaseNagel2015} for item (1); \cite[Section~2.3.1,
+  pp.~36--38]{KerrLi2016} for the Bernoulli actions of countable groups; \cite[p.~687]{KechrisTsankov2008} for
+  the generalised Bernoulli actions of countable infinite groups}
 \begin{enumerate}
 \item The \emph{one-sided Bernoulli shift} with the base $(A,\nu)$ is the shift $\sigma$ of $A^{\mathbb{N}}$ with the measure
   $\nu^{\mathbb{N}}$, and the \emph{two-sided Bernoulli shift} with this base is the shift $\sigma$ of $A^{\mathbb{Z}}$ with the measure
@@ -166,7 +166,9 @@ Theorem~\ref{thm:mixing-implies-ergodicity} and Corollary~\ref{cor:diagonal-acti
 
 \begin{theorem}[Bernoulli shifts are mixing]\label{thm:bernoulli-shifts-are-mixing}
 \uses{def:bernoulli-shift, def:mixing-action}
-\source{\cite[Proposition~6.20 and the text after it, pp.~106--107]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[Proposition~6.20 and the text after it, pp.~106--107]{EisnerFarkasHaaseNagel2015}}
+\otherhypotheses{\cite[p.~763]{Doob1934} for two-sided shifts and laws on the line; \cite[Theorem~1.30
+  with the remark (7), p.~51]{Walters1982} for finitely many letters}
 For every probability space $(A,\mathcal{A},\nu)$ the one-sided and the two-sided Bernoulli shift with the base $(A,\nu)$ are mixing.
 \end{theorem}
 
@@ -178,7 +180,10 @@ $n\in\mathbb{N}$. So the claim is Theorem~\ref{thm:mixing-of-reindexing-actions}
 
 \begin{corollary}[Bernoulli shifts are ergodic]\label{cor:bernoulli-shifts-are-ergodic}
 \uses{def:bernoulli-shift, def:ergodic-map}
-\source{\cite[Proposition~6.20 and the text before and after it, pp.~106--107]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[Proposition~6.20 and the text before and after it, pp.~106--107]{EisnerFarkasHaaseNagel2015}}
+\otherhypotheses{\cite[pp.~453--454]{Seidel1933} for the two-sided sequences of ten digits with equal
+  probabilities; \cite[Theorem~2, p.~761]{Doob1934} for two-sided shifts and laws on the line;
+  \cite[Theorem~1.12 and the remark (7) after it, pp.~32--33]{Walters1982} for finitely many letters}
 The one-sided and the two-sided Bernoulli shift with an arbitrary base are ergodic.
 \end{corollary}
 
@@ -295,6 +300,8 @@ Theorem~\ref{thm:reindexing-maps-are-mixing-of-every-order}.
 
 \begin{theorem}[Bernoulli actions are mixing]\label{thm:bernoulli-actions-are-mixing}
 \uses{def:bernoulli-shift, def:mixing-action, def:ergodic-action}
+\otherhypotheses{\cite[Section~2.3.1, pp.~36--38]{KerrLi2016} for countable infinite groups and letters in a
+  Polish space}
 The Bernoulli action of a group $\Gamma$ on $A^\Gamma$ is mixing for $\nu^\Gamma$. If $\Gamma$ is infinite, it is ergodic.
 \end{theorem}
 
@@ -314,6 +321,8 @@ For a group that acts on another set the same argument leads to the stabilisers 
 
 \begin{theorem}[Finite stabilisers and mixing]\label{thm:generalised-bernoulli-actions-with-finite-stabilisers}
 \uses{def:bernoulli-shift, def:mixing-action, def:orbits}
+\otherhypotheses{\cite[Propositions~2.1 and~2.3, p.~690]{KechrisTsankov2008} for countable infinite groups and
+  countable sets}
 Let a group $\Gamma$ act on a set $I$ such that all stabilisers are finite. Then the generalised Bernoulli action of $\Gamma$ on $A^I$ is
 mixing for $\nu^I$.
 \end{theorem}
@@ -329,7 +338,8 @@ some element moves the first set off the second one, and for a group this is a c
 
 \begin{lemma}[Neumann's lemma on moving finite sets]\label{lem:moving-finite-sets}
 \uses{def:orbits}
-\source{\cite[Lemma~2.4, pp.~842--843]{PopaVaes2008}; \cite[Lemma~2.2, p.~690]{KechrisTsankov2008} (for countable infinite groups)}
+\origin{\cite[Lemma~2.4, pp.~842--843]{PopaVaes2008}; \cite[Lemma~2.2, p.~690]{KechrisTsankov2008} for
+  countable infinite groups}
 Let a group $\Gamma$ act on a set $I$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] all orbits of $\Gamma$ in $I$ are infinite;
@@ -352,6 +362,8 @@ this orbit is finite.
 
 \begin{theorem}[Ergodic generalised Bernoulli actions]\label{thm:ergodic-generalised-bernoulli-actions}
 \uses{def:bernoulli-shift, def:ergodic-action, def:product-measure}
+\otherhypotheses{\cite[Propositions~2.1 and~2.3, p.~690]{KechrisTsankov2008} for countable infinite groups and
+  countable sets, with the condition that all orbits in $I$ are infinite}
 Let a group $\Gamma$ act on a set $I$ such that for all finite sets $J,L\subseteq I$ there is $g\in\Gamma$ with $gJ\cap L=\varnothing$. Then
 the generalised Bernoulli action of $\Gamma$ on $A^I$ is ergodic for $\nu^I$, and the action $g(x,y)=(gx,gy)$ of $\Gamma$ on $A^I\times A^I$
 is ergodic for $\nu^I\otimes\nu^I$.
@@ -365,6 +377,9 @@ $g\in\Gamma$ with $gL\cap J=\varnothing$, and this is equivalent to $g^{-1}J\cap
 
 \begin{corollary}[Orbits, stabilisers, and generalised Bernoulli actions]\label{cor:orbits-stabilisers-and-bernoulli-actions}
 \uses{def:bernoulli-shift, def:ergodic-action, def:mixing-action, def:orbits, def:product-measure}
+\otherhypotheses{\cite[Propositions~2.1 and~2.3, p.~690]{KechrisTsankov2008} for countable infinite groups,
+  countable sets, and letters in a standard Borel space; \cite[Proposition~2.3, pp.~842--843]{PopaVaes2008} for
+  item (1) and countable infinite groups whose elements different from the identity move infinitely many points}
 Let a group $\Gamma$ act on a set $I$, and suppose that $0<\nu(B)<1$ for some $B\in\mathcal{A}$.
 \begin{enumerate}
 \item The following are equivalent: the generalised Bernoulli action of $\Gamma$ on $A^I$ is ergodic for $\nu^I$; the action
@@ -427,6 +442,7 @@ If the letters of a sequence are combined into blocks of $k$ letters, then the s
 
 \begin{proposition}[Blocks of letters and the powers of a Bernoulli shift]\label{prop:blocks-of-letters}
 \uses{def:bernoulli-shift, thm:infinite-product-measures, def:measure-preserving-map}
+\otherhypotheses{\cite[p.~56]{Halmos1956} for $k=2$ and the two-sided shift}
 Let $N$ be one of the sets $\mathbb{N}$ and $\mathbb{Z}$, let $k\geq1$ be an integer, and let $\Phi\colon(A^k)^N\to A^N$ be the map with
 $\Phi(y)_{kn+j}=(y_n)_j$ for $n\in N$ and $0\leq j<k$. Then $\Phi$ is bijective, $\Phi$ and $\Phi^{-1}$ are measurable,
 $\Phi\circ\sigma=\sigma^k\circ\Phi$, and $\Phi$ takes the measure $(\nu^k)^N$ to $\nu^N$.
@@ -556,6 +572,9 @@ $\frac12(1+q^2)-q=\frac12(1-q)^2$ is positive, since $q<1$. So the numbers $m(E\
 
 \begin{example}[Generalised Bernoulli actions]\label{ex:generalised-bernoulli-actions}
 \uses{def:bernoulli-shift, def:mixing-action, def:ergodic-action, def:orbits}
+\earliest{\cite{HewittSavage1955} for the zero-one law in item (4), according to \cite[note~47,
+  p.~878]{Kallenberg2021}}
+\origin{\cite[Theorem~4.15, p.~91]{Kallenberg2021} for the zero-one law in item (4)}
 \begin{enumerate}
 \item If the law $\nu$ is trivial, for example if $A$ has only one element, then $\nu^I(E)\in\{0,1\}$ for every measurable set
   $E\subseteq A^I$. So every action by reindexing maps is mixing along every filter, and it is ergodic.

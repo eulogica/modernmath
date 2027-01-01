@@ -42,7 +42,13 @@ about open sets and does not involve a measure, and it is not meant on this page
 
 \begin{definition}[Weakly mixing actions, maps, and flows]\label{def:weakly-mixing-action}
 \uses{def:ergodic-action, def:ergodic-map, def:measurable-flow, def:product-measure, def:probability-space}
-\source{\cite[Definition~4.1, p.~79]{Furstenberg1981} (for maps)}
+\earliest{\cite[Theorem~I, p.~256]{KoopmanVonNeumann1932} for flows, by the absence of nonconstant
+  eigenfunctions}
+\origin{\cite[p.~38]{Halmos1956} for bijective maps, and \cite[Definition~9.13,
+  p.~173]{EisnerFarkasHaaseNagel2015} for maps, by the behaviour of the correlations; \cite[Definition~4.1,
+  p.~79]{Furstenberg1981} for maps}
+\othername{\cite{KoopmanVonNeumann1932}, according to \cite[p.~3]{BergelsonGorodnik2004}: systems with
+  continuous spectrum}
 Let $(X,\mathcal{A},\mu)$ be a probability space.
 \begin{enumerate}
 \item Let a semigroup $S$ act on $X$ by measurable maps such that the action preserves $\mu$. The action is \emph{weakly mixing} for $\mu$
@@ -125,6 +131,9 @@ averages over the semigroup.
 
 \begin{theorem}[Characterisations of weak mixing]\label{thm:characterisations-of-weak-mixing}
 \uses{def:weakly-mixing-action, def:mixing-action, def:ultrafilter, def:ergodic-action, def:product-measure}
+\otherhypotheses{\cite[Theorem~2.25, pp.~33--34]{KerrLi2016} for (b) and (d) and discrete groups;
+  \cite[Theorem~4.1, p.~78]{BergelsonRosenblatt1988} for $\sigma$-compact locally compact groups; \cite[p.~9,
+  with Proposition~1.3]{Furstenberg1967} for (a) and (d) and stationary processes}
 Let a nonempty semigroup $S$ act on a probability space $(X,\mathcal{A},\mu)$ such that the action preserves $\mu$. The following are
 equivalent:
 \begin{enumerate}
@@ -201,6 +210,7 @@ $\mathbb{N}$ by the iterates of a map and the filter of the cofinite subsets of 
 
 \begin{corollary}[Products of weakly mixing actions]\label{cor:products-of-weakly-mixing-actions}
 \uses{def:weakly-mixing-action, def:product-measure}
+\otherhypotheses{\cite[Propositions~4.6 and~4.7, p.~83]{Furstenberg1981} for maps and one direction}
 Let a nonempty semigroup $S$ act on two probability spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$ such that the actions preserve
 $\mu$ and $\nu$. The action $s(x,y)=(sx,sy)$ of $S$ on $X\times Y$ is weakly mixing for $\mu\otimes\nu$ if and only if both actions are
 weakly mixing.
@@ -242,6 +252,10 @@ functions on $X$.
 
 \begin{theorem}[Weak mixing and finite-dimensional subspaces]\label{thm:weak-mixing-and-finite-dimensional-subspaces}
 \uses{def:weakly-mixing-action, def:koopman-representation, def:lebesgue-space}
+\otherhypotheses{\cite[Theorem~2.25, pp.~33--34]{KerrLi2016} for discrete groups; \cite{Dye1965} for amenable
+  locally compact groups, according to \cite[Theorem~1.6 and the text before it, p.~5]{BergelsonGorodnik2004};
+  \cite{Moore1966} for locally compact groups that have a countable base and are not compact, according to
+  \cite[Remark~1.7, p.~5]{BergelsonGorodnik2004}}
 Let a semigroup $S$ act on a probability space $(X,\mathcal{A},\mu)$ such that the action preserves $\mu$. The action is weakly mixing if
 and only if every finite-dimensional linear subspace $E$ of the complex Hilbert space $L^2(\mu)$ with $U_s(E)\subseteq E$ for every $s\in S$
 consists of constant functions.
@@ -293,6 +307,8 @@ without nontrivial representations of this kind therefore have the following pro
 
 \begin{corollary}[Ergodic actions of minimally almost periodic groups]\label{cor:ergodic-actions-of-minimally-almost-periodic-groups}
 \uses{def:weakly-mixing-action, def:ergodic-action, def:minimally-almost-periodic, def:koopman-representation}
+\otherhypotheses{\cite[Theorem~3.2, p.~76]{BergelsonRosenblatt1988} for unitary representations without fixed
+  vectors other than $0$; \cite[Remark~2.29, p.~36]{KerrLi2016} for discrete groups, as a remark}
 Let $G$ be a minimally almost periodic topological group that acts on a probability space $(X,\mathcal{A},\mu)$ such that the action is
 ergodic for $\mu$ and the map $g\mapsto\pi(g)f$ from $G$ to $L^2(\mu)$ is continuous for every $f\in L^2(\mu)$. Then the action is weakly
 mixing for $\mu$.
@@ -345,7 +361,8 @@ Commutativity is needed in (2): a finite group can act ergodically without nonco
 
 \begin{corollary}[Eigenvalues of weakly mixing maps]\label{cor:eigenvalues-of-weakly-mixing-maps}
 \uses{def:weakly-mixing-action, def:eigenfunction-of-a-map, def:ergodic-map}
-\source{\cite[Theorems~9.23 and~9.25, pp.~179--181]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[Theorems~9.23 and~9.25, pp.~179--181]{EisnerFarkasHaaseNagel2015}}
+\otherhypotheses{\cite[p.~39]{Halmos1956} for bijective maps}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a probability space $(X,\mathcal{A},\mu)$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $T$ is weakly mixing;
@@ -374,7 +391,9 @@ sets $J\subseteq\mathbb{N}$ with $|J\cap\{0,\dots,n-1\}|/n\to0$ as $n\to\infty$ 
 
 \begin{lemma}[Koopman--von Neumann lemma]\label{lem:koopman-von-neumann}
 \uses{def:density-zero-ideal}
-\source{\cite[Theorem~1.20, pp.~43--44]{Walters1982}}
+\origin{\cite[Theorem~1.20, pp.~43--44]{Walters1982}}
+\otherhypotheses{\cite[pp.~257--259]{KoopmanVonNeumann1932} for functions of the time in place of sequences;
+  \cite[Lemma~9.16, pp.~174--175]{EisnerFarkasHaaseNagel2015} for sequences in Banach spaces}
 Let $a_0,a_1,\dots$ be a bounded sequence of nonnegative real numbers. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $\frac1n\sum_{k=0}^{n-1}a_k\to0$ as $n\to\infty$;
@@ -407,7 +426,8 @@ form a set in $\mathcal{Z}$, but for $n=2^m+1$ the mean $\frac1n\sum_{k=0}^{n-1}
 
 \begin{theorem}[Weakly mixing maps]\label{thm:weak-mixing-of-maps}
 \uses{def:weakly-mixing-action, def:density-zero-ideal}
-\source{\cite[Theorems~1.21 and~1.24, pp.~44 and~46--47]{Walters1982}}
+\origin{\cite[Theorems~1.21 and~1.24, pp.~44 and~46--47]{Walters1982}}
+\otherhypotheses{\cite[pp.~38 and~39]{Halmos1956} for bijective maps}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a probability space $(X,\mathcal{A},\mu)$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $T$ is weakly mixing;
@@ -443,6 +463,9 @@ Theorem~\ref{thm:characterisations-of-weak-mixing}.
 
 \begin{corollary}[Mixing outside a set of density zero]\label{cor:mixing-outside-density-zero}
 \uses{def:weakly-mixing-action, def:mixing-action, def:density-zero-ideal, def:separable, def:lebesgue-space}
+\origin{\cite[Theorem~1.22, p.~45]{Walters1982} for item (2)}
+\otherhypotheses{\cite[Theorem~I, p.~256]{KoopmanVonNeumann1932} for item (2) and flows without nonconstant
+  eigenfunctions}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a probability space $(X,\mathcal{A},\mu)$.
 \begin{enumerate}
 \item The map $T$ is weakly mixing if and only if the action of $\mathbb{N}$ by its iterates is mixing along the filter of the sets whose
@@ -479,7 +502,8 @@ $\mu(A_i)\mu(A_j)$. Hence $|\mu(A\cap T^{-n}(B))-\mu(A)\mu(B)|<5\varepsilon$ for
 
 \begin{proposition}[Powers of weakly mixing maps]\label{prop:powers-of-weakly-mixing-maps}
 \uses{def:weakly-mixing-action}
-\source{\cite[Corollary~9.21, p.~178, and Theorem~9.23, pp.~179--180]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[Corollary~9.21, p.~178, and Theorem~9.23, pp.~179--180]{EisnerFarkasHaaseNagel2015};
+  \cite[Propositions~4.6 and~4.7, p.~83]{Furstenberg1981} for one direction}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a probability space $(X,\mathcal{A},\mu)$, and let $k\geq1$ be an integer. The map $T$ is
 weakly mixing if and only if $T^k$ is weakly mixing.
 \end{proposition}
@@ -595,6 +619,8 @@ is about the single maps of a flow.
 
 \begin{theorem}[Time maps of weakly mixing flows]\label{thm:time-maps-of-weakly-mixing-flows}
 \uses{def:weakly-mixing-action, def:ergodic-map, def:measurable-flow, def:probability-space}
+\earliest{\cite[Theorem~1, p.~206]{Hopf1932Transitivity} for (b), with the convergence of the means of the
+  correlations in place of (a)}
 Let $\varphi$ be a measurable flow on a probability space $(X,\mathcal{A},\mu)$ that preserves $\mu$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] the flow is weakly mixing for $\mu$;
@@ -633,6 +659,8 @@ $\pi\colon\mathbb{R}\to\mathbb{T}$ is the projection, has ergodic time maps for 
 \begin{example}[Weakly mixing actions and actions that are not]\label{ex:weakly-mixing-actions}
 \uses{def:weakly-mixing-action, def:mixing-action, def:bernoulli-shift, def:toral-endomorphism, def:haar-measure,
   def:eigenfunction-of-an-action, def:ergodic-action}
+\origin{\cite[Corollary~9.24, p.~180]{EisnerFarkasHaaseNagel2015} for item (2) and the ergodic rotations of
+  compact groups}
 \begin{enumerate}
 \item The one-sided and the two-sided Bernoulli shifts are weakly mixing, and so is the Bernoulli action of every infinite group. Every
   toral endomorphism that is ergodic for the Haar measure is weakly mixing, for example the map $u\mapsto2u$ of
