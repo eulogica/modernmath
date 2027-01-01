@@ -34747,6 +34747,14 @@
    "start": 253,
    "kind": "lemma"
   },
+  "CharacterModule.exists_character_apply_ne_zero_of_ne_zero": {
+   "file": "Mathlib/Algebra/Module/CharacterModule.lean",
+   "module": "Mathlib.Algebra.Module.CharacterModule",
+   "line": 217,
+   "end": 220,
+   "start": 217,
+   "kind": "lemma"
+  },
   "ChartedSpace": {
    "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
    "module": "Mathlib.Geometry.Manifold.ChartedSpace",
@@ -37575,6 +37583,14 @@
    "line": 842,
    "end": 844,
    "start": 841,
+   "kind": "lemma"
+  },
+  "CompactlySupportedContinuousMap.toNNRealLinear_inj": {
+   "file": "Mathlib/Topology/ContinuousMap/CompactlySupported.lean",
+   "module": "Mathlib.Topology.ContinuousMap.CompactlySupported",
+   "line": 803,
+   "end": 809,
+   "start": 802,
    "kind": "lemma"
   },
   "CompactlySupportedContinuousMap.toRealPositiveLinear": {
@@ -43446,6 +43462,22 @@
    "end": 639,
    "start": 624,
    "kind": "lemma"
+  },
+  "ContinuousMonoidHom.isClosedEmbedding_coe": {
+   "file": "Mathlib/Topology/Algebra/Group/CompactOpen.lean",
+   "module": "Mathlib.Topology.Algebra.Group.CompactOpen",
+   "line": 137,
+   "end": 138,
+   "start": 136,
+   "kind": "lemma"
+  },
+  "ContinuousMonoidHom.isEmbedding_toContinuousMap": {
+   "file": "Mathlib/Topology/Algebra/Group/CompactOpen.lean",
+   "module": "Mathlib.Topology.Algebra.Group.CompactOpen",
+   "line": 41,
+   "end": 43,
+   "start": 40,
+   "kind": "theorem"
   },
   "ContinuousMulEquiv": {
    "file": "Mathlib/Topology/Algebra/ContinuousMonoidHom.lean",
@@ -49346,6 +49378,14 @@
    "end": 250,
    "start": 246,
    "kind": "theorem"
+  },
+  "ErgodicSMul": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/Basic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.Basic",
+   "line": 43,
+   "end": 46,
+   "start": 36,
+   "kind": "class"
   },
   "EuclideanGeometry.Concyclic": {
    "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
@@ -81597,6 +81637,14 @@
    "start": 652,
    "kind": "lemma"
   },
+  "LinearMap.IsIdempotentElem.ker_eq_range_one_sub": {
+   "file": "Mathlib/LinearAlgebra/Projection.lean",
+   "module": "Mathlib.LinearAlgebra.Projection",
+   "line": 714,
+   "end": 716,
+   "start": 714,
+   "kind": "theorem"
+  },
   "LinearMap.IsIdempotentElem.ker_mem_invtSubmodule_iff": {
    "file": "Mathlib/LinearAlgebra/Projection.lean",
    "module": "Mathlib.LinearAlgebra.Projection",
@@ -90658,6 +90706,14 @@
    "start": 84,
    "kind": "class"
   },
+  "MeasurableSMul₂": {
+   "file": "Mathlib/MeasureTheory/Group/Arithmetic.lean",
+   "module": "Mathlib.MeasureTheory.Group.Arithmetic",
+   "line": 463,
+   "end": 465,
+   "start": 460,
+   "kind": "class"
+  },
   "MeasurableSet.analyticSet": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -92908,6 +92964,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.AddMonoidHom.continuous_of_measurable": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/NormedSpace.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.NormedSpace",
+   "line": 81,
+   "end": 85,
+   "start": 79,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.HaveLebesgueDecomposition": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
    "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
@@ -93811,6 +93875,14 @@
    "end": 490,
    "start": 481,
    "kind": "lemma"
+  },
+  "MeasureTheory.Measure.infinitePi_map_piCongrLeft": {
+   "file": "Mathlib/Probability/ProductMeasure.lean",
+   "module": "Mathlib.Probability.ProductMeasure",
+   "line": 494,
+   "end": 504,
+   "start": 492,
+   "kind": "theorem"
   },
   "MeasureTheory.Measure.infinitePi_map_piCurry": {
    "file": "Mathlib/Probability/ProductMeasure.lean",
@@ -98838,6 +98910,14 @@
    "end": 1000,
    "start": 978,
    "kind": "instance"
+  },
+  "MeasureTheory.isAddHaarMeasure_volume_pi": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+   "line": 123,
+   "end": 125,
+   "start": 123,
+   "kind": "theorem"
   },
   "MeasureTheory.isClopenable_iff_measurableSet": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -106235,6 +106315,17 @@
    "start": 53,
    "kind": "structure"
   },
+  "MulAction": {
+   "file": "Mathlib/Algebra/Group/Action/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Action.Defs",
+   "line": 133,
+   "end": 135,
+   "start": 121,
+   "kind": "class",
+   "wikidata": [
+    "Q288465"
+   ]
+  },
   "MulAction.IsBlock": {
    "file": "Mathlib/GroupTheory/GroupAction/Blocks.lean",
    "module": "Mathlib.GroupTheory.GroupAction.Blocks",
@@ -106515,6 +106606,14 @@
    "start": 153,
    "kind": "theorem"
   },
+  "MulAction.orbit": {
+   "file": "Mathlib/GroupTheory/GroupAction/Defs.lean",
+   "module": "Mathlib.GroupTheory.GroupAction.Defs",
+   "line": 48,
+   "end": 49,
+   "start": 46,
+   "kind": "def"
+  },
   "MulAction.orbitEquivQuotientStabilizer": {
    "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
@@ -106544,6 +106643,14 @@
    "line": 177,
    "end": 179,
    "start": 175,
+   "kind": "def"
+  },
+  "MulAction.orbitRel": {
+   "file": "Mathlib/GroupTheory/GroupAction/Defs.lean",
+   "module": "Mathlib.GroupTheory.GroupAction.Defs",
+   "line": 286,
+   "end": 288,
+   "start": 284,
    "kind": "def"
   },
   "MulAction.period": {
@@ -106576,6 +106683,14 @@
    "line": 217,
    "end": 224,
    "start": 204,
+   "kind": "def"
+  },
+  "MulAction.stabilizer": {
+   "file": "Mathlib/GroupTheory/GroupAction/Defs.lean",
+   "module": "Mathlib.GroupTheory.GroupAction.Defs",
+   "line": 514,
+   "end": 516,
+   "start": 510,
    "kind": "def"
   },
   "MulAction.stabilizer_le_aestabilizer": {
@@ -106628,6 +106743,14 @@
    "end": 595,
    "start": 588,
    "kind": "theorem"
+  },
+  "MulActionHom": {
+   "file": "Mathlib/GroupTheory/GroupAction/Hom.lean",
+   "module": "Mathlib.GroupTheory.GroupAction.Hom",
+   "line": 83,
+   "end": 87,
+   "start": 79,
+   "kind": "structure"
   },
   "MulActionHom.End.mulOppositeEquiv": {
    "file": "Mathlib/GroupTheory/GroupAction/Hom.lean",
@@ -118800,6 +118923,14 @@
    "start": 89,
    "kind": "def"
   },
+  "Polynomial.cyclotomic": {
+   "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+   "line": 227,
+   "end": 229,
+   "start": 226,
+   "kind": "def"
+  },
   "Polynomial.cyclotomic.irreducible_rat": {
    "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean",
    "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Roots",
@@ -118915,6 +119046,14 @@
    "start": 59,
    "kind": "theorem"
   },
+  "Polynomial.int_cyclotomic_spec": {
+   "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+   "line": 244,
+   "end": 251,
+   "start": 244,
+   "kind": "theorem"
+  },
   "Polynomial.irreducible_iff_dvd_X_pow_card_pow_sub_X_and_isCoprime'": {
    "file": "Mathlib/FieldTheory/Finite/Extension.lean",
    "module": "Mathlib.FieldTheory.Finite.Extension",
@@ -118973,6 +119112,14 @@
    "start": 111,
    "kind": "theorem"
   },
+  "Polynomial.natDegree_cyclotomic": {
+   "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+   "line": 314,
+   "end": 316,
+   "start": 313,
+   "kind": "theorem"
+  },
   "Polynomial.natDegree_hilbertPoly_of_ne_zero": {
    "file": "Mathlib/RingTheory/Polynomial/HilbertPoly.lean",
    "module": "Mathlib.RingTheory.Polynomial.HilbertPoly",
@@ -119014,6 +119161,14 @@
    "line": 685,
    "end": 692,
    "start": 685,
+   "kind": "theorem"
+  },
+  "Polynomial.prod_cyclotomic_eq_X_pow_sub_one": {
+   "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+   "line": 335,
+   "end": 343,
+   "start": 334,
    "kind": "theorem"
   },
   "Polynomial.resultant": {
@@ -119158,6 +119313,14 @@
    "end": 322,
    "start": 320,
    "kind": "theorem"
+  },
+  "PontryaginDual": {
+   "file": "Mathlib/Topology/Algebra/PontryaginDual.lean",
+   "module": "Mathlib.Topology.Algebra.PontryaginDual",
+   "line": 40,
+   "end": 41,
+   "start": 39,
+   "kind": "def"
   },
   "PosSMulMono": {
    "file": "Mathlib/Algebra/Order/Module/Defs.lean",
@@ -124061,6 +124224,22 @@
    "start": 80,
    "kind": "def"
   },
+  "ProfiniteGrp.ProfiniteCompletion.completion": {
+   "file": "Mathlib/Topology/Algebra/Category/ProfiniteGrp/Completion.lean",
+   "module": "Mathlib.Topology.Algebra.Category.ProfiniteGrp.Completion",
+   "line": 77,
+   "end": 77,
+   "start": 75,
+   "kind": "def"
+  },
+  "ProfiniteGrp.ProfiniteCompletion.denseRange": {
+   "file": "Mathlib/Topology/Algebra/Category/ProfiniteGrp/Completion.lean",
+   "module": "Mathlib.Topology.Algebra.Category.ProfiniteGrp.Completion",
+   "line": 107,
+   "end": 128,
+   "start": 106,
+   "kind": "lemma"
+  },
   "ProfiniteGrp.ProfiniteCompletion.etaFn_injective_iff_residuallyFinite": {
    "file": "Mathlib/Topology/Algebra/Category/ProfiniteGrp/Completion.lean",
    "module": "Mathlib.Topology.Algebra.Category.ProfiniteGrp.Completion",
@@ -124548,6 +124727,14 @@
    "end": 134,
    "start": 130,
    "kind": "theorem"
+  },
+  "ProperCone.positive": {
+   "file": "Mathlib/Analysis/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Basic",
+   "line": 148,
+   "end": 150,
+   "start": 145,
+   "kind": "def"
   },
   "ProperCone.relative_hyperplane_separation": {
    "file": "Mathlib/Analysis/Convex/Cone/InnerDual.lean",
@@ -128711,6 +128898,14 @@
    "start": 349,
    "kind": "def"
   },
+  "Rep.equivalenceModuleMonoidAlgebra": {
+   "file": "Mathlib/RepresentationTheory/Rep/Iso.lean",
+   "module": "Mathlib.RepresentationTheory.Rep.Iso",
+   "line": 157,
+   "end": 161,
+   "start": 156,
+   "kind": "def"
+  },
   "Rep.ind": {
    "file": "Mathlib/RepresentationTheory/Induced.lean",
    "module": "Mathlib.RepresentationTheory.Induced",
@@ -128797,6 +128992,14 @@
    "line": 127,
    "end": 130,
    "start": 125,
+   "kind": "def"
+  },
+  "Representation.asModule": {
+   "file": "Mathlib/RepresentationTheory/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Basic",
+   "line": 142,
+   "end": 142,
+   "start": 136,
    "kind": "def"
   },
   "Representation.averageMap": {
@@ -128911,6 +129114,14 @@
    "start": 74,
    "kind": "def"
   },
+  "Representation.irreducible_iff_isSimpleModule_asModule": {
+   "file": "Mathlib/RepresentationTheory/Irreducible.lean",
+   "module": "Mathlib.RepresentationTheory.Irreducible",
+   "line": 34,
+   "end": 37,
+   "start": 34,
+   "kind": "theorem"
+  },
   "Representation.isIntegral_character": {
    "file": "Mathlib/RepresentationTheory/Character.lean",
    "module": "Mathlib.RepresentationTheory.Character",
@@ -128966,6 +129177,14 @@
    "end": 51,
    "start": 49,
    "kind": "lemma"
+  },
+  "Representation.ofModule": {
+   "file": "Mathlib/RepresentationTheory/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Basic",
+   "line": 204,
+   "end": 205,
+   "start": 199,
+   "kind": "def"
   },
   "Representation.ofMulAction": {
    "file": "Mathlib/RepresentationTheory/Basic.lean",
@@ -156212,6 +156431,14 @@
    "start": 166,
    "kind": "theorem"
   },
+  "ZLattice.covolume_eq_det": {
+   "file": "Mathlib/Algebra/Module/ZLattice/Covolume.lean",
+   "module": "Mathlib.Algebra.Module.ZLattice.Covolume",
+   "line": 125,
+   "end": 132,
+   "start": 125,
+   "kind": "theorem"
+  },
   "ZLattice.module_free": {
    "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
    "module": "Mathlib.Algebra.Module.ZLattice.Basic",
@@ -156628,6 +156855,38 @@
    "line": 151,
    "end": 153,
    "start": 151,
+   "kind": "theorem"
+  },
+  "ZSpan.exist_unique_vadd_mem_fundamentalDomain": {
+   "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+   "module": "Mathlib.Algebra.Module.ZLattice.Basic",
+   "line": 259,
+   "end": 264,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "ZSpan.fundamentalDomain_measurableSet": {
+   "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+   "module": "Mathlib.Algebra.Module.ZLattice.Basic",
+   "line": 338,
+   "end": 348,
+   "start": 337,
+   "kind": "theorem"
+  },
+  "ZSpan.isAddFundamentalDomain": {
+   "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+   "module": "Mathlib.Algebra.Module.ZLattice.Basic",
+   "line": 352,
+   "end": 357,
+   "start": 350,
+   "kind": "theorem"
+  },
+  "ZSpan.volume_fundamentalDomain": {
+   "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+   "module": "Mathlib.Algebra.Module.ZLattice.Basic",
+   "line": 387,
+   "end": 392,
+   "start": 386,
    "kind": "theorem"
   },
   "ZeroAtInftyContinuousMap": {
@@ -165990,6 +166249,14 @@
    "start": 100,
    "kind": "lemma"
   },
+  "isCancelSMul_iff_stabilizer_eq_bot": {
+   "file": "Mathlib/GroupTheory/GroupAction/Basic.lean",
+   "module": "Mathlib.GroupTheory.GroupAction.Basic",
+   "line": 247,
+   "end": 249,
+   "start": 246,
+   "kind": "lemma"
+  },
   "isClopen_connectedComponent": {
    "file": "Mathlib/Topology/Connected/LocallyConnected.lean",
    "module": "Mathlib.Topology.Connected.LocallyConnected",
@@ -170321,14 +170588,6 @@
    "start": 192,
    "kind": "theorem"
   },
-  "mem_closure_of_gauge_le_one": {
-   "file": "Mathlib/Analysis/Convex/Gauge.lean",
-   "module": "Mathlib.Analysis.Convex.Gauge",
-   "line": 413,
-   "end": 422,
-   "start": 413,
-   "kind": "theorem"
-  },
   "mem_codiscrete'": {
    "file": "Mathlib/Topology/DiscreteSubset.lean",
    "module": "Mathlib.Topology.DiscreteSubset",
@@ -171008,6 +171267,14 @@
    "line": 36,
    "end": 55,
    "start": 33,
+   "kind": "theorem"
+  },
+  "mul_gauge_le_norm": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 605,
+   "end": 609,
+   "start": 605,
    "kind": "theorem"
   },
   "mul_inf": {

@@ -1181,3 +1181,40 @@ cor:limit-sets-under-semiconjugacies:
       of a Hausdorff space follows from the link of
       Theorem~\ref{thm:continuous-images-of-limit-sets} to Tau Ceti.
     checked: 2026-12-27
+
+def:pmp-actions:
+  - decl: ErgodicSMul
+    match: partial
+    note: >-
+      Ergodic actions only, for an arbitrary measure. The class contains
+      SMulInvariantMeasure, which says that the action preserves the
+      measure, and asks that every measurable set that is invariant up to
+      null sets is null or co-null. For a countable group this is the
+      same condition as for invariant sets. Free actions, the space of
+      actions, and orbit equivalence are not covered.
+    checked: 2026-12-29
+  - decl: TauCeti.IsIsomorphicModNullSMul
+    source: tauceti
+    match: partial
+    note: >-
+      Conjugate actions only, for actions on two spaces that may differ.
+      There are measure-preserving maps in both directions that are
+      inverse to each other almost everywhere and commute with every
+      element almost everywhere. For a countable group,
+      TauCeti.isIsomorphismModNullSMul_iff_exists_measurableSet replaces
+      this by inverse bijections between invariant co-null sets.
+    checked: 2026-12-29
+
+thm:ornstein:
+  - decl: [TauCeti.IsIsomorphicModNull.measureEntropy_eq, TauCeti.measureEntropy_bernoulliShift_twoSided]
+    source: tauceti
+    match: partial
+    note: >-
+      Only that isomorphic Bernoulli shifts of ℤ have the same entropy.
+      The first declaration proves this for all measure-preserving
+      systems that are isomorphic modulo null sets. The second one says
+      that the entropy of the shift over a countable alphabet is the
+      entropy of the distribution on the alphabet, which can be infinite.
+      The converse, the smoothness, and the claim on sofic groups are not
+      covered.
+    checked: 2026-12-29

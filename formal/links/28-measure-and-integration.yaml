@@ -4044,3 +4044,17 @@ ex:coarea-formula:
       the sections by the subspaces that are parallel to a given subspace of any
       dimension.
     checked: 2026-12-29
+
+ex:fundamental-domains-of-translations:
+  - decl: [ZSpan.fundamentalDomain_measurableSet, ZSpan.exist_unique_vadd_mem_fundamentalDomain, ZSpan.isAddFundamentalDomain, ZSpan.volume_fundamentalDomain, ZLattice.covolume_eq_det, MeasureTheory.isAddHaarMeasure_volume_pi]
+    match: same
+    note: >-
+      ZSpan.fundamentalDomain b is the set P. The first two declarations
+      say that it is a strict fundamental domain, and the third that it
+      is a fundamental domain for every measure. The next two are the
+      value of λ(P) and the covolume of a lattice as the absolute value
+      of the determinant, for the matrix with the rows b₁, …, bₙ. The
+      last one says that λ is a Haar measure of the additive group ℝⁿ, so
+      it is invariant under translations. Here ℝⁿ is the space of the
+      functions ι → ℝ for a finite type ι.
+    checked: 2026-12-29
