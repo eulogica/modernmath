@@ -377,7 +377,8 @@ weaker notions of equivalence, which compare only the generic extensions (p. 279
 {cite}`Kunen2011`). In this weaker sense Kunen's book of 1980 treats the dense embeddings (Theorem
 VII.7.11, pp. 221–222 of {cite}`Kunen1980`). That a forcing notion and its Boolean completion produce the same generic
 extensions is shown in Jech's book (p. 206 of {cite}`Jech2003`). Jech also extends the automorphisms
-of a separative forcing notion to its Boolean completion (p. 221 of {cite}`Jech2003`).
+of a separative forcing notion to its Boolean completion (p. 221 of {cite}`Jech2003`), which
+Grigorieff's paper of 1975 states for every ordered set (§3.3, p. 459 of {cite}`Grigorieff1975`).
 
 Erdős and Tarski introduced in 1943, in a problem about the representation of Boolean algebras by
 fields of sets, the distributive law for fewer than $\kappa$ factors, each of which is the supremum
