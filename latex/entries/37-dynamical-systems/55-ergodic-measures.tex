@@ -41,6 +41,8 @@ proper mixtures of two different ones.
 
 \begin{theorem}[Ergodic measures are the extreme points]\label{thm:ergodic-measures-are-extreme-points}
 \uses{def:ergodic-map, def:invariant-probability-measures, def:extreme-point, prop:set-of-invariant-probability-measures}
+\otherhypotheses{\cite[Theorem~2, p.~1126]{BlumHanson1960} for bijective maps that are measurable in both
+  directions; \cite[Theorem~6.10, pp.~152--153]{Walters1982} for continuous maps of compact metrizable spaces}
 Let $X$ be a measurable space, let $T\colon X\to X$ be a measurable map, and let $\mu\in\mathcal{P}_T(X)$. Then $\mu$ is ergodic for $T$ if
 and only if $\mu$ is an extreme point of the convex set $\mathcal{P}_T(X)$.
 \end{theorem}
@@ -67,6 +69,8 @@ measurable set with one element has positive measure.
 
 \begin{proposition}[Ergodic measures and periodic orbits]\label{prop:ergodic-measures-with-atoms}
 \uses{def:ergodic-map, def:invariant-probability-measures, def:periodic-point}
+\otherhypotheses{\cite[Theorem~6.16, pp.~157--158]{Walters1982} for invariant measures of continuous maps of
+  compact metrizable spaces that are sums of multiples of point masses}
 Let $X$ be a measurable space, let $T\colon X\to X$ be a measurable map, and let $x\in X$.
 \begin{enumerate}
 \item If $x$ is a periodic point with the minimal period $p\geq1$, then the empirical measure
@@ -97,7 +101,8 @@ this set has extreme points, and there are ergodic measures.
 \begin{theorem}[Existence of ergodic measures]\label{thm:existence-of-ergodic-measures}
 \uses{def:ergodic-map, def:invariant-probability-measures, def:extreme-point, def:weak-star-topology, def:compact-space,
   def:hausdorff-space, thm:set-of-regular-invariant-measures}
-\source{\cite[Proposition~10.4 and (10.1), pp.~193--194]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[Proposition~10.4 and (10.1), pp.~193--194]{EisnerFarkasHaaseNagel2015}}
+\otherhypotheses{\cite[Theorem~6.10, pp.~152--153]{Walters1982} for item (1) and compact metrizable spaces}
 Let $X$ be a nonempty compact Hausdorff space, and let $T\colon X\to X$ be continuous.
 \begin{enumerate}
 \item A measure in $\mathcal{P}^{\mathrm{r}}_T(X)$ is ergodic for $T$ if and only if it is an extreme point of
@@ -163,6 +168,8 @@ metrizable space a point is generic for at most one measure (Theorem~\ref{thm:we
 \begin{theorem}[Generic points of ergodic measures]\label{thm:generic-points-of-ergodic-measures}
 \uses{def:generic-point-for-a-measure, def:ergodic-map, def:invariant-probability-measures, def:almost-everywhere, def:metrizable-space,
   def:separable}
+\otherhypotheses{\cite[Theorem~6.14, p.~156]{Walters1982} for continuous maps of compact metrizable spaces;
+  \cite[Proposition~3.7, p.~64]{Furstenberg1981} for one direction and these maps}
 Let $X$ be a separable metrizable space, let $T\colon X\to X$ be measurable for the Borel sets, and let $\mu\in\mathcal{P}_T(X)$. Then $\mu$
 is ergodic for $T$ if and only if almost every point of $X$ for $\mu$ is generic for $\mu$.
 \end{theorem}
@@ -202,6 +209,7 @@ theorem says that $\mu$ is their mixture, and that almost all of them are invari
 \begin{theorem}[Ergodic decomposition]\label{thm:ergodic-decomposition}
 \uses{def:ergodic-map, def:invariant-probability-measures, def:invariant-sigma-algebra, def:regular-conditional-distribution,
   def:conditional-expectation-random-variable, def:standard-borel, def:lebesgue-space, def:almost-everywhere, def:bochner-integral}
+\origin{\cite[Theorem~3.8.1, p.~29]{Hochman2013}}
 Let $X$ be a standard Borel space, let $T\colon X\to X$ be measurable, let $\mu\in\mathcal{P}_T(X)$, and let $x\mapsto\mu_x$ be a regular
 conditional probability of $\mu$ given $\mathcal{I}_T$.
 \begin{enumerate}
@@ -257,6 +265,9 @@ measures of the point.
 \begin{theorem}[One decomposition for all invariant measures]\label{thm:simultaneous-ergodic-decomposition}
 \uses{def:ergodic-map, def:invariant-probability-measures, def:invariant-sigma-algebra, def:regular-conditional-distribution,
   def:measurable-space-of-measures, def:standard-borel}
+\otherhypotheses{\cite[\S~2, Theorems~VII, IX, XI, and XIII, pp.~101--106]{KryloffBogoliouboff1937} for flows
+  on compact metric spaces; \cite[p.~203 and Theorem~4.2, p.~208]{Varadarajan1963} for locally compact groups
+  with a countable base}
 Let $X$ be a standard Borel space, and let $T\colon X\to X$ be a measurable map with $\mathcal{P}_T(X)\neq\varnothing$. Let
 $\mathcal{E}_T(X)$ be the set of the measures in $\mathcal{P}_T(X)$ that are ergodic for $T$.
 \begin{enumerate}
@@ -333,6 +344,9 @@ $\mathcal{P}(X)$ the mixture $\int e\,dm(e)$ is the measure $A\mapsto\int e(A)\,
 \begin{theorem}[Invariant measures are mixtures of ergodic measures]\label{thm:mixtures-of-ergodic-measures}
 \uses{def:ergodic-map, def:invariant-probability-measures, def:integral-of-family-of-measures, def:measurable-space-of-measures,
   def:image-measure, thm:simultaneous-ergodic-decomposition, def:standard-borel}
+\otherhypotheses{\cite[Theorem~4.4, p.~211]{Varadarajan1963} for locally compact groups with a countable base;
+  \cite[Theorem~7, p.~1128]{BlumHanson1960} for bijective maps that are measurable in both directions, under a
+  condition on the invariant null sets}
 Let $X$ be a standard Borel space, and let $T\colon X\to X$ be a measurable map with $\mathcal{P}_T(X)\neq\varnothing$. The map
 \[
 m\mapsto\int e\,dm(e)
@@ -368,6 +382,8 @@ says that the invariant probability measures have the geometry of a simplex.
 \begin{corollary}[The simplex of invariant measures]\label{cor:simplex-of-invariant-measures}
 \uses{def:ergodic-map, def:invariant-probability-measures, def:choquet-simplex, def:extreme-point, thm:barycentre, def:gdelta,
   thm:set-of-regular-invariant-measures, def:metrizable-space, def:compact-space}
+\origin{\cite[Remark~2 after Theorem~6.10, p.~153]{Walters1982} for the unique representation, as a
+  consequence of Choquet's theorem}
 Let $X$ be a nonempty compact metrizable space, and let $T\colon X\to X$ be continuous. The set $\mathcal{P}_T(X)$, with the weak topology,
 is a metrizable Choquet simplex, and its extreme points are the ergodic measures. These form a $G_\delta$ subset of $\mathcal{P}_T(X)$, and
 every $\mu\in\mathcal{P}_T(X)$ is the barycentre of exactly one probability measure on $\mathcal{P}_T(X)$ for which the set of the ergodic

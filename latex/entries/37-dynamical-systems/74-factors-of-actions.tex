@@ -43,8 +43,9 @@ countably separated if there is a sequence of measurable sets such that any two 
 
 \begin{definition}[Factor maps of actions]\label{def:factor-map-of-actions}
 \uses{def:ergodic-action, def:measure-preserving-map, def:almost-everywhere}
-\source{\cite[p.~68]{Kechris2010} (for countable groups that preserve an atomless probability measure on a standard Borel space);
-  \cite[Definition~1.6, p.~6]{KerrLi2016} (for countable groups, with equations at every point of an invariant conull set)}
+\origin{\cite[p.~68]{Kechris2010} for countable groups that preserve an atomless probability measure on a
+  standard Borel space; \cite[Definition~1.6, p.~6]{KerrLi2016} for countable groups, with equations at every
+  point of an invariant conull set}
 Let a semigroup $S$ act by measurable maps on two measure spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$. A \emph{factor map} from
 the action on $X$ to the action on $Y$ is a measure-preserving map $\varphi\colon X\to Y$ such that, for every $s\in S$,
 $\varphi(sx)=s\varphi(x)$ for almost every $x\in X$. If there is one, then the action on $Y$ is a \emph{factor} of the action on $X$, and
@@ -231,6 +232,7 @@ for countable monoids.
 \begin{theorem}[Factors of actions given by sigma-algebras]\label{thm:factors-of-actions-given-by-sigma-algebras}
 \uses{def:factor-map-of-actions, def:ergodic-action, def:sigma-algebra, def:countably-generated, def:standard-borel, def:almost-everywhere,
   def:image-measure}
+\otherhypotheses{\cite[Theorem~1.7, p.~6]{KerrLi2016} for countable groups and standard probability spaces}
 Let $(X,\mathcal{A})$ be a countably generated measurable space, for example a standard Borel space, let $\mu$ be a $\sigma$-finite measure
 on $\mathcal{A}$, and let a countable monoid $S$ act on $X$ such that the action is nonsingular for $\mu$. Let
 $\mathcal{C}\subseteq\mathcal{A}$ be a $\sigma$-algebra on $X$ such that, for all $s\in S$ and $C\in\mathcal{C}$, the set $s^{-1}(C)$ is
@@ -279,8 +281,10 @@ so the following definition uses maps of the whole spaces that are inverse to ea
 
 \begin{definition}[Isomorphic actions]\label{def:isomorphism-of-actions}
 \uses{def:factor-map-of-actions, def:almost-everywhere}
-\source{\cite[Definition~1.4, p.~5]{KerrLi2016} (for countable groups that preserve the measures of standard probability spaces, with a
-  bijection between invariant conull sets)}
+\earliest{\cite[pp.~588--590]{vonNeumann1932Operatorenmethode} for flows on complete and separable metric
+  spaces}
+\origin{\cite[Definition~1.4, p.~5]{KerrLi2016} for countable groups, with a bijection between invariant
+  conull sets}
 Let a semigroup $S$ act by measurable maps on the measure spaces $(X,\mu)$ and $(Y,\nu)$. An \emph{isomorphism modulo null sets} between the
 two actions is a pair that consists of a factor map $\varphi\colon X\to Y$ from the action on $X$ to the action on $Y$ and of a factor map
 $\psi\colon Y\to X$ from the action on $Y$ to the action on $X$ such that $\psi(\varphi(x))=x$ for almost every $x\in X$ and
@@ -311,6 +315,8 @@ almost every $w\in W$. The last claim follows from Proposition~\ref{prop:factors
 
 \begin{theorem}[Isomorphisms of actions on invariant sets]\label{thm:isomorphisms-of-actions-on-invariant-sets}
 \uses{def:isomorphism-of-actions, def:ergodic-action, def:measure-preserving-map}
+\otherhypotheses{\cite[Theorem~2, p.~333]{Mackey1962} for locally compact groups with a countable base and
+  isomorphisms of the algebras of measurable sets}
 Let a countable monoid $S$ act by measurable maps on the measure spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$, let the action on
 $X$ be nonsingular for $\mu$, and let $\varphi\colon X\to Y$ and $\psi\colon Y\to X$ be measure-preserving maps. The following are
 equivalent:
@@ -430,6 +436,7 @@ so if they observe the same sets.
 
 \begin{corollary}[Comparison of factors of an action]\label{cor:comparison-of-factors-of-actions}
 \uses{def:factor-map-of-actions, def:isomorphism-of-actions, def:standard-borel, def:ergodic-action, def:almost-everywhere}
+\otherhypotheses{\cite[p.~35]{HostKra2018} for invertible maps of standard probability spaces}
 Let a semigroup $S$ act on a nonempty measure space $(X,\mathcal{A},\mu)$ such that the action is nonsingular for $\mu$, and for $i=1,2$ let
 $\varphi_i$ be a factor map to an action of $S$ by measurable maps on a measure space $(Y_i,\mathcal{B}_i,\nu_i)$. Let $Y_2$ be a standard
 Borel space.
@@ -474,7 +481,8 @@ measure on $X$ can nevertheless be divided into measures on the fibres.
 
 \begin{definition}[Fibre measures]\label{def:fibre-measures}
 \uses{thm:disintegration-along-a-map, def:transition-kernel, def:standard-borel, def:countably-generated, def:image-measure}
-\source{\cite[Theorem~5.8, p.~108]{Furstenberg1981} (for probability measures on compact metric spaces, by conditional expectations)}
+\origin{\cite[pp.~502--503]{Rokhlin1961} for the measurable partitions of Lebesgue spaces; \cite[Theorem~5.8,
+  p.~108]{Furstenberg1981} for probability measures on compact metric spaces, by conditional expectations}
 Let $X$ be a nonempty standard Borel space with a finite measure $\mu$. Let $Z$ be a countably separated measurable space, for example a
 standard Borel space, let $\pi\colon X\to Z$ be measurable, and let $\varrho=\pi_{*}\mu$. A family $(\mu_z)_{z\in Z}$ of probability
 measures on $X$ is a family of \emph{fibre measures} of $\mu$ over $\pi$ if $z\mapsto\mu_z$ is a kernel from $Z$ to $X$ and
@@ -555,6 +563,8 @@ fibre over $z$ to the fibre over $gz$. If $g$ preserves $\mu$, one expects that 
 
 \begin{theorem}[Equivariance of the fibre measures]\label{thm:equivariance-of-fibre-measures}
 \uses{def:fibre-measures, def:factor-map-of-actions, def:ergodic-action}
+\otherhypotheses{\cite[Proposition~5.9, pp.~108--110]{Furstenberg1981} for commutative groups and probability
+  measures on compact metric spaces}
 Let $\mu$, $\pi\colon X\to Z$, and $\varrho$ be as in Definition~\ref{def:fibre-measures}. Let a group $G$ act by measurable maps on $X$ and
 on $Z$, let the action on $X$ preserve $\mu$, and let $\pi$ be a factor map from the action on $X$ to the action on $Z$, for the measures
 $\mu$ and $\varrho$. For $g\in G$ let $g_{*}\mu_z$ be the image of $\mu_z$ under the map $x\mapsto gx$. Then for every $g\in G$ we have
@@ -589,6 +599,8 @@ the fibre measures.
 
 \begin{theorem}[The fibres of an ergodic extension]\label{thm:fibres-of-ergodic-extensions}
 \uses{def:fibre-measures, def:factor-map-of-actions, def:ergodic-action, def:atom-of-measure}
+\otherhypotheses{\cite[p.~134]{GlasnerHostRudolph1992} for the ergodic joinings of two invertible ergodic
+  maps, as extensions of one of them}
 Let $\mu$, $\pi\colon X\to Z$, and $\varrho$ be as in Definition~\ref{def:fibre-measures}, and let $\mu(X)>0$. Let a group $G$ act by
 measurable maps on $X$ and on $Z$, let the action on $X$ be ergodic for $\mu$, and let $\pi$ be a factor map from the action on $X$ to the
 action on $Z$, for the measures $\mu$ and $\varrho$. Then exactly one of the following holds:

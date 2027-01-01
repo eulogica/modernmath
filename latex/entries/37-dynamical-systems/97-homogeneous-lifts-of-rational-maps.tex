@@ -51,7 +51,9 @@ $\varphi(c)$, where $c$ runs through the coefficients of $F$.
 
 \begin{definition}[Resultant of two binary forms]\label{def:resultant-of-binary-forms}
 \uses{def:determinant}
-\source{see also \cite[Chapter~IV, \S~8, p.~200]{Lang2002} (for polynomials in one variable); \cite[Appendix~A, pp.~39--40]{Milnor1992Quadratic} (for polynomials with given formal degrees over $\mathbb{C}$)}
+\earliest{\cite[pp.~54--55 of the reprint]{Sylvester1840} for polynomials in one variable}
+\origin{\cite[Chapter~IV, \S~8, p.~200]{Lang2002} for polynomials in one variable; \cite[Appendix~A,
+  pp.~39--40]{Milnor1992Quadratic} for polynomials over $\mathbb{C}$ with given formal degrees}
 Let $R$ be a ring, let $m,n\in\mathbb{N}$, and let $F\in V_m(R)$ and $G\in V_n(R)$. The \emph{resultant}
 $\operatorname{Res}_{m,n}(F,G)\in R$ is the determinant of the $R$-linear map
 \[
@@ -160,6 +162,8 @@ Since $c^{m_2}\neq0$ and $R$ is an integral domain, the first formula follows.
 
 \begin{corollary}[Resultants of products of linear forms]\label{cor:resultants-of-products-of-linear-forms}
 \uses{def:resultant-of-binary-forms}
+\otherhypotheses{\cite[Chapter~IV, \S~8, Proposition~8.3 and Corollary~8.4, pp.~200--204]{Lang2002} for
+  polynomials in one variable}
 Let $R$ be a ring, let $m,n\in\mathbb{N}$, and let $a_i,b_i,c_j,d_j\in R$ for $1\leq i\leq m$ and $1\leq j\leq n$. Then
 \[
 \operatorname{Res}_{m,n}\Bigl(\prod_{i=1}^m(a_iX+b_iY),\,\prod_{j=1}^n(c_jX+d_jY)\Bigr)=\prod_{i=1}^m\prod_{j=1}^n(a_id_j-b_ic_j).
@@ -182,6 +186,8 @@ resultant in the degree $m+n-1$.
 
 \begin{theorem}[Multiples of the resultant]\label{thm:multiples-of-the-resultant}
 \uses{def:resultant-of-binary-forms}
+\otherhypotheses{\cite[Chapter~IV, \S~8, Proposition~8.3 and Corollary~8.4, pp.~200--204]{Lang2002} for the
+  resultant itself and polynomials in one variable}
 Let $R$ be a ring, let $m,n\in\mathbb{N}$, and let $F\in V_m(R)$ and $G\in V_n(R)$. For every $H\in V_{m+n-1}(R)$ there are
 $A\in V_{n-1}(R)$ and $B\in V_{m-1}(R)$ with
 \[
@@ -223,6 +229,9 @@ with $c,t_1,\dots,t_{n-e}\in K$, and so $\Phi=cY^e\prod_i(X-t_iY)$. The factor $
 
 \begin{theorem}[Resultants and common zeros]\label{thm:resultants-and-common-zeros}
 \uses{def:resultant-of-binary-forms, def:algebraically-closed}
+\otherhypotheses{\cite[Chapter~IV, \S~8, Proposition~8.3 and Corollary~8.4, pp.~200--204]{Lang2002} for (a)
+  and (c) and polynomials in one variable that are products of linear factors; \cite[Appendix~A,
+  pp.~39--40]{Milnor1992Quadratic} for (a) and (c) and polynomials over $\mathbb{C}$ with given formal degrees}
 Let $K$ be a field, let $m,n\in\mathbb{N}$ be not both $0$, and let $F\in V_m(K)$ and $G\in V_n(K)$. Let $L$ be an algebraically closed
 field that contains $K$. The following are equivalent.
 \begin{enumerate}
@@ -260,7 +269,7 @@ not over an extension of the field. By Theorem~\ref{thm:resultants-and-common-ze
 
 \begin{definition}[Homogeneous lift]\label{def:homogeneous-lift}
 \uses{def:resultant-of-binary-forms}
-\source{see also \cite[p.~632]{BakerRumely2006} (over number fields, for degrees at least $2$)}
+\origin{\cite[p.~632]{BakerRumely2006} over number fields, for degrees at least $2$}
 Let $K$ be a field and $d\in\mathbb{N}$. A \emph{homogeneous lift} of degree $d$ over $K$ is a pair $F=(F_0,F_1)$ of forms in $V_d(K)$ that
 are not both $0$, with
 \[
@@ -329,7 +338,8 @@ through the origin.
 
 \begin{definition}[Rational map of the projective line]\label{def:rational-map-of-the-projective-line}
 \uses{def:homogeneous-lift, prop:properties-of-homogeneous-lifts}
-\source{see also \cite[p.~4]{Silverman2010} (as quotients of polynomials without common factors); \cite[Appendix~B, p.~40]{Milnor1992Quadratic} (over $\mathbb{C}$)}
+\origin{\cite[p.~4]{Silverman2010} as quotients of polynomials without common factors; \cite[Appendix~B,
+  p.~40]{Milnor1992Quadratic} over $\mathbb{C}$}
 Let $K$ be a field and $d\in\mathbb{N}$. A \emph{rational map} of degree $d$ over $K$ is a class $f$ of homogeneous lifts of degree $d$ over
 $K$, where $F$ and $G$ belong to the same class if $G=uF$ for some $u\in K$ with $u\neq0$. The elements of the class are the homogeneous
 lifts of $f$. For every field $L$ that contains $K$ the rational map $f$ induces the map
@@ -473,6 +483,8 @@ estimate comes from the resultant.
 
 \begin{theorem}[Growth of homogeneous lifts]\label{thm:growth-of-homogeneous-lifts}
 \uses{def:homogeneous-lift, def:absolute-value}
+\otherhypotheses{\cite[Lemma~3.1 and Remark~3.2, pp.~632--633]{BakerRumely2006} for number fields and degrees
+  at least $2$}
 Let $K$ be a field with an absolute value $|\cdot|$, and let $F$ be a homogeneous lift of degree $d\geq1$ over $K$. Then there are real
 numbers $c,C>0$ with $c\,\|x\|^d\leq\|F(x)\|\leq C\,\|x\|^d$ for all $x\in K^2$.
 \end{theorem}
@@ -531,7 +543,7 @@ the \emph{reduction map}
 
 \begin{definition}[Good reduction]\label{def:good-reduction}
 \uses{def:rational-map-of-the-projective-line, def:valuation-ring, thm:valuation-of-a-valuation-ring}
-\source{see also \cite[Section~6.1, p.~18]{Silverman2010} (for $\mathbb{Q}$ and a prime number)}
+\origin{\cite[Section~6.1, p.~18]{Silverman2010} for $\mathbb{Q}$ and a prime number}
 Let $R$ be a valuation ring of a field $K$ with residue field $k$, and let $f$ be a rational map of degree $d$ over $K$. A homogeneous lift
 $F$ of $f$ is \emph{normalised} if the family of the coefficients of $F_0$ and $F_1$ is normalised. The rational map $f$ has \emph{good
 reduction} with respect to $R$ if $\operatorname{Res}(F)$ is a unit of $R$ for a normalised homogeneous lift $F$ of $f$. The pair of the
@@ -547,6 +559,8 @@ numbers.
 
 \begin{theorem}[Reduction, evaluation, and composition]\label{thm:good-reduction}
 \uses{def:good-reduction}
+\otherhypotheses{\cite[Proposition~24, p.~19]{Silverman2010} for the values and the iterates of a rational
+  function over $\mathbb{Q}$ and a prime number}
 Let $R$ be a valuation ring of a field $K$ with residue field $k$, let $f$ be a rational map of degree $d$ over $K$, and let $F$ be a
 normalised homogeneous lift of $f$.
 \begin{enumerate}
@@ -580,6 +594,8 @@ So, if $f$ has good reduction, then the reduction map carries the orbits of $f$ 
 
 \begin{corollary}[Reduction of preperiodic points]\label{cor:reduction-of-preperiodic-points}
 \uses{def:good-reduction, def:preperiodic-point}
+\otherhypotheses{\cite[Proposition~24, p.~19]{Silverman2010} for periodic points, $\mathbb{Q}$, and a prime
+  number}
 Let $R$ be a valuation ring of a field $K$, let $f$ be a rational map over $K$ with good reduction, and let $P\in\mathbb{P}^1(K)$ be a
 preperiodic point of $f$ with preperiod $m$ and eventual period $p$. Then $\rho(P)$ is a preperiodic point of $\bar f$. Its preperiod is at
 most $m$, and its eventual period divides $p$. In particular, if $P$ is periodic, then $\rho(P)$ is periodic, and the minimal period of

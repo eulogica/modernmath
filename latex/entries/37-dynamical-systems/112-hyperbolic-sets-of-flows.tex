@@ -190,7 +190,9 @@ points are excluded from the hyperbolic sets of a flow.
 
 \begin{definition}[Hyperbolic set of a flow]\label{def:hyperbolic-set-of-a-flow}
 \uses{def:hyperbolic-splitting-of-a-flow, def:compact-space, def:flow-orbit}
-\origin{\cite[Section~1, p.~431]{Bowen1973}; \cite[Section~1, p.~181]{BowenRuelle1975}; see also \cite[Section~II.5, p.~803]{Smale1967}}
+\earliest{\cite[Section~1, p.~431]{Bowen1973} for compact manifolds}
+\origin{\cite[Section~1, p.~181]{BowenRuelle1975} for compact manifolds; \cite[Section~II.5,
+  p.~803]{Smale1967}}
 Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with a continuous Riemannian metric. A \emph{hyperbolic set} of $\varphi$ is a
 compact invariant set $\Lambda\subseteq M$ that contains no rest point of $\varphi$ and over which $\varphi$ has a hyperbolic splitting.
 \end{definition}
@@ -591,6 +593,7 @@ the exponential estimates, before anything is known about the continuity of the 
 
 \begin{theorem}[Bounded projections]\label{thm:bounded-projections-of-a-flow}
 \uses{def:hyperbolic-set-of-a-flow}
+\origin{\cite[Proposition~5.1.4, p.~225]{FisherHasselblatt2018} for connected manifolds}
 Let $\Lambda$ be a hyperbolic set of a $C^1$ flow $\varphi$ on a smooth manifold $M$ with a continuous Riemannian metric, and let $X$ be the
 generator of $\varphi$. There is a number $D>0$ such that for all $x\in\Lambda$, $s\in E^s_x$, $w\in\mathbb{R}X(x)$, and $u\in E^u_x$ the
 vector $v=s+w+u$ satisfies
@@ -684,6 +687,8 @@ $E^{0u}_x$, and also $E^u_x$ and $E^{0s}_x$.
 \begin{theorem}[Continuity of the splitting of a flow]\label{thm:continuity-of-the-splitting-of-a-flow}
 \uses{def:hyperbolic-set-of-a-flow, def:stable-and-unstable-bundles-of-a-flow, def:vector-bundle-homomorphism, def:pullback-bundle,
   prop:pullback-vector-bundles}
+\origin{\cite[Proposition~5.1.4, p.~225]{FisherHasselblatt2018} for connected manifolds}
+\otherhypotheses{\cite[Theorem~2.1, pp.~113--114]{Pesin1989} for Anosov flows}
 Let $\Lambda$ be a hyperbolic set of a $C^1$ flow $\varphi$ on a smooth manifold $M$ with a continuous Riemannian metric, and let $X$ be the
 generator of $\varphi$.
 \begin{enumerate}
@@ -816,6 +821,8 @@ $\ell^s_x(v)f(x)X(x)$ to be stable for $\psi$.
 
 \begin{theorem}[Hyperbolic sets and time changes]\label{thm:hyperbolic-sets-and-time-changes}
 \uses{def:hyperbolic-set-of-a-flow, prop:time-change-of-a-flow, def:stable-and-unstable-bundles-of-a-flow}
+\origin{\cite[Theorem~5.1.16, pp.~231--232]{FisherHasselblatt2018} for connected manifolds}
+\otherhypotheses{\cite[Proposition~11.4, pp.~183--184]{ParryPollicott1990} for basic sets}
 Let $\Lambda$ be a hyperbolic set of a $C^1$ flow $\varphi$ on a smooth manifold $M$ with a continuous Riemannian metric, and let $X$ be the
 generator of $\varphi$. Let $f\colon M\to(0,\infty)$ be a bounded and continuously differentiable function, let $g=\frac1f$, and let $\psi$
 be the time change of $\varphi$ with the speed $f$.

@@ -38,8 +38,11 @@ property (Proposition~\ref{prop:countably-generated}).
 \begin{definition}[Relatively independent product]\label{def:relatively-independent-product}
 \uses{def:fibre-measures, def:product-measure, def:composition-of-kernels, thm:products-of-kernels, def:standard-borel,
   def:countably-generated, def:image-measure}
-\source{\cite[Definition~5.7, pp.~110--111]{Furstenberg1981} (for probability measures on compact metric spaces);
-  \cite[Chapter~3, Section~5.2, pp.~41--42]{HostKra2018} (for standard probability spaces)}
+\earliest{\cite[pp.~276--277]{FurstenbergKatznelson1978} for the actions of a countable commutative group}
+\origin{\cite[Definition~5.7, pp.~110--111]{Furstenberg1981} for probability measures on compact metric
+  spaces; \cite[Chapter~3, Section~5.2, pp.~41--42]{HostKra2018} for standard probability spaces}
+\othername{\cite[pp.~276--277]{FurstenbergKatznelson1978}: fibre product;
+  \cite[Section~3.1]{delaRue2006Introduction}: relatively independent joining over the common factor}
 Let $X$ and $Y$ be nonempty standard Borel spaces with finite measures $\mu$ and $\nu$. Let $Z$ be a countably separated measurable space,
 for example a standard Borel space, and let $\pi\colon X\to Z$ and $q\colon Y\to Z$ be measurable maps with $\pi_{*}\mu=q_{*}\nu$. Let
 $\varrho$ be this measure on $Z$, and let $(\mu_z)_{z\in Z}$ and $(\nu_z)_{z\in Z}$ be the fibre measures of $\mu$ over $\pi$ and of $\nu$
@@ -361,6 +364,8 @@ shows how far the factor map is from being injective.
 
 \begin{proposition}[The relatively independent square and the diagonal]\label{prop:relative-square-and-diagonal}
 \uses{def:relatively-independent-product, def:fibre-measures, def:factor-map-of-actions, def:ergodic-action, def:almost-everywhere}
+\otherhypotheses{\cite[Lemma~1, p.~134]{GlasnerHostRudolph1992} for item (3) and the ergodic joinings of
+  invertible ergodic maps}
 Let $\mu$, $\pi\colon X\to Z$, and $\varrho$ be as in Definition~\ref{def:fibre-measures}, and let $\mu(X)=1$. Let $\omega=\mu\otimes_Z\mu$
 be the relatively independent square of $\mu$ over $\pi$, and let $\Delta=\{(x,x):x\in X\}$.
 \begin{enumerate}

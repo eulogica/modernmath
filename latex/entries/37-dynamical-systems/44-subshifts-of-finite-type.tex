@@ -45,8 +45,9 @@ denotes an identity matrix.
 
 \begin{definition}[Subshift of finite type]\label{def:subshift-of-finite-type}
 \uses{def:subshift-over-monoid, def:pattern, def:language-of-subshift}
-\source{see also \cite[p.~787]{Smale1967} (for two-sided sequences, and subshifts with dense periodic points);
-  \cite[Exercise~1.24]{CeccheriniSilbersteinCoornaert2010} (for groups)}
+\origin{\cite[Exercise~1.24]{CeccheriniSilbersteinCoornaert2010} for groups, with the name memory set for a
+  window}
+\othermeaning{\cite[pp.~786--787]{Smale1967}: the periodic points of a subshift are required to be dense}
 Let $M$ be a monoid, and let $A$ be a finite nonempty set. A subshift $X\subseteq A^M$ is \emph{of finite type} if there is a finite set $P$
 of patterns over $M$ with letters in $A$ such that $X=X_P$. A \emph{window} of a subshift $X\subseteq A^M$ is a finite set $U\subseteq M$
 with the following property: every $x\in A^M$ with $(\sigma_gx)|_U\in L_U(X)$ for all $g\in M$ belongs to $X$.
@@ -146,8 +147,10 @@ $X_n\supseteq X_{n+1}$ and $\bigcap_nX_n=X_P=X$. By the hypothesis $X=X_n$ for s
 
 \begin{definition}[Topological Markov shifts and admissible words]\label{def:topological-markov-shift}
 \uses{def:full-shift, def:formal-language}
-\source{see also \cite[pp.~9--11]{ParryPollicott1990} (for irreducible matrices over a finite alphabet);
-  \cite[p.~440]{Williams1971Symbol} (for two-sided sequences over a finite alphabet)}
+\origin{\cite[pp.~9--11]{ParryPollicott1990} for irreducible matrices over a finite alphabet;
+  \cite[p.~440]{Williams1971Symbol} for two-sided sequences over a finite alphabet}
+\othername{\cite[Definitions~1, 3, and~7, pp.~55--56]{Parry1964}: intrinsic Markov chain, for the one-sided
+  sequences together with a measure}
 Let $A$ be a nonempty discrete space, and let $T=(t_{ab})_{a,b\in A}$ be a matrix with entries in $\{0,1\}$. The \emph{one-sided} and the
 \emph{two-sided topological Markov shift} with the \emph{transition matrix} $T$ are the sets
 \[
@@ -399,8 +402,8 @@ The numbers of the periodic points of all periods are collected in one power ser
 
 \begin{definition}[Zeta function of a map]\label{def:dynamical-zeta-function}
 \uses{def:periodic-point}
-\source{see also \cite[p.~764]{Smale1967} (for diffeomorphisms); \cite[p.~5 of the Russian translation]{ArtinMazur1965} (for isolated
-  periodic points)}
+\earliest{\cite[p.~5 of the Russian translation]{ArtinMazur1965} for isolated periodic points}
+\origin{\cite[p.~764]{Smale1967} for diffeomorphisms}
 Let $f\colon X\to X$ be a map of a set into itself such that $f$ has only finitely many periodic points of period $n$ for every $n\geq1$,
 and let $|\mathrm{Per}_n(f)|$ be their number. The \emph{zeta function} of $f$ is the formal power series
 \[
@@ -449,6 +452,7 @@ series $h$ and $k$ without constant term. Therefore
 
 \begin{theorem}[Zeta function of a topological Markov shift]\label{thm:zeta-function-of-markov-shifts}
 \uses{def:topological-markov-shift, def:dynamical-zeta-function, def:determinant}
+\earliest{\cite{BowenLanford1970} for two-sided sequences, according to \cite[p.~439]{Williams1971Symbol}}
 Let $A$ be a finite nonempty set, and let $T$ be a matrix with entries in $\{0,1\}$ and with rows and columns indexed by $A$. The zeta
 function of the shift on $X_T$, and also that of the shift on $X_T^+$, is
 \[
@@ -473,6 +477,7 @@ alphabet. In this way every subshift of finite type of sequences becomes a topol
 
 \begin{theorem}[Subshifts of finite type as topological Markov shifts]\label{thm:recoding-by-blocks}
 \uses{def:subshift-of-finite-type, def:topological-markov-shift}
+\otherhypotheses{\cite[p.~434]{Marcus2023} for two-sided sequences}
 Let $A$ be a finite nonempty set, and let $X$ be a subshift of finite type of $A^{\mathbb{N}}$ or of $A^{\mathbb{Z}}$. There are a finite
 nonempty set $B$, a matrix $T$ with entries in $\{0,1\}$ and with rows and columns indexed by $B$, and a homeomorphism $\varphi$ of $X$ onto
 the one-sided shift $X_T^+$ or onto the two-sided shift $X_T$, respectively, such that $\varphi\circ\sigma=\sigma\circ\varphi$.
@@ -500,6 +505,7 @@ only on one term of $y$. By Proposition~\ref{prop:product-continuity}(1) both ma
 
 \begin{corollary}[Periodic points of subshifts of finite type]\label{cor:zeta-functions-of-finite-type}
 \uses{def:subshift-of-finite-type, def:dynamical-zeta-function, def:matrix-trace, def:determinant}
+\origin{\cite[p.~449]{Marcus2023} for item (2) and two-sided sequences}
 Let $A$ be a finite nonempty set, and let $X$ be a subshift of finite type of $A^{\mathbb{N}}$ or of $A^{\mathbb{Z}}$.
 \begin{enumerate}
 \item There is a square matrix $T$ with entries in $\{0,1\}$ such that the shift has $\operatorname{tr}(T^n)$ periodic points of period $n$
@@ -527,6 +533,7 @@ sets are joined by forward orbits.
 
 \begin{theorem}[Transitive topological Markov shifts]\label{thm:transitive-markov-shifts}
 \uses{def:topological-markov-shift, def:irreducible-matrix, def:periodic-point, def:dense}
+\otherhypotheses{\cite[p.~434]{Marcus2023} for the sequences of the edges of a finite digraph}
 Let $A$ be a nonempty discrete space, and let $T$ be a matrix with entries in $\{0,1\}$ and with rows and columns indexed by $A$. Suppose
 that every letter has a successor and a predecessor. The following are equivalent:
 \begin{enumerate}
@@ -577,7 +584,7 @@ irreducible.
 
 \begin{example}[Transition matrices with two letters]\label{ex:markov-shifts}
 \uses{def:topological-markov-shift, def:irreducible-matrix, def:dynamical-zeta-function, ex:subshifts}
-\source{see also \cite[pp.~436--437]{Marcus2023} (for the zeta function in (1))}
+\origin{\cite[pp.~436--437]{Marcus2023} for the zeta function in item (1)}
 Let $A=\{0,1\}$, and let the rows and the columns of the matrices be indexed by $0$ and $1$ in this order. Let $N_n$ be the number of the
 admissible words with $n+1$ letters.
 \begin{enumerate}
@@ -610,7 +617,7 @@ the word of $n+1$ zeros and the word of $n$ zeros followed by $1$.
 
 \begin{example}[The even shift is not of finite type]\label{ex:even-shift}
 \uses{def:subshift-of-finite-type, ex:subshifts, def:continuous-map}
-\source{\cite[Example~6, p.~433, and pp.~433--434]{Marcus2023}}
+\origin{\cite[Example~6, p.~433, and pp.~433--434]{Marcus2023}}
 The even shift of Example~\ref{ex:subshifts}(2) is not of finite type. It is the image of the golden mean shift, which is of finite type,
 under the continuous map $\psi\colon\{0,1\}^{\mathbb{Z}}\to\{0,1\}^{\mathbb{Z}}$ with $\psi(x)_n=1$ if $x_n=x_{n+1}=0$ and with
 $\psi(x)_n=0$ otherwise. This map commutes with the shift.

@@ -157,9 +157,9 @@ language of rotations. The first claim adds that there is nothing between the fi
 
 \begin{theorem}[Orbits are dense or finite]\label{thm:dense-or-finite-orbits}
 \uses{def:circle-rotation, def:dense}
-\origin{\cite[p.~679]{Tchebychef1866} (for the density)}
-\source{\cite[Section~23.1, with Theorems~438 and~439]{HardyWright2008}; see also \cite[\S1]{Kronecker1884} (for the density of the multiples
-  of $u$ by all integers)}
+\earliest{\cite[p.~679]{Tchebychef1866} for the density of the orbit of $0$}
+\origin{\cite[Section~23.1, with Theorems~438 and~439]{HardyWright2008}}
+\otherhypotheses{\cite[\S1]{Kronecker1884} for the density of the multiples of $u$ by all integers}
 Let $p>0$, and let $u\in\mathbb{T}_p$. The forward orbit $\{nu:n\in\mathbb{N}\}$ of $0$ under $R_u$ is dense in $\mathbb{T}_p$ or finite,
 and never both. For every $v\in\mathbb{T}_p$ the forward orbit $\{v+nu:n\in\mathbb{N}\}$ of $v$ is dense if and only if $u$ has infinite
 order, that is, if and only if the rotation $R_u$ is irrational.
@@ -219,7 +219,8 @@ For the return of an orbit to its first point there is an explicit bound, which 
 
 \begin{proposition}[Dirichlet's approximation theorem]\label{prop:dirichlet-returns-of-rotations}
 \uses{def:circle-rotation, prop:circle-metric}
-\source{\cite[Theorem~36]{HardyWright2008}; see also \cite[p.~94]{Dirichlet1842} (with a slightly larger bound)}
+\origin{\cite[Theorem~36]{HardyWright2008}}
+\otherhypotheses{\cite[p.~94]{Dirichlet1842} with a slightly larger bound}
 Let $p>0$, let $u\in\mathbb{T}_p$, and let $N\geq1$ be an integer. Then there is an integer $n$ with $1\leq n\leq N$ and
 \[
 d_p(nu,0)\leq\frac p{N+1}.
@@ -243,7 +244,7 @@ $d(\pi(n\alpha),0)$ is the minimum of the numbers $|n\alpha-m|$ with $m\in\mathb
 Dirichlet's theorem does not tell on which side of its first point the orbit returns. For an irrational rotation both sides occur.
 
 \begin{corollary}[Approximation from below]\label{cor:approximation-from-below}
-\source{\cite[Section~11.3]{HardyWright2008}}
+\origin{\cite[Section~11.3]{HardyWright2008}}
 Let $\alpha$ be an irrational number, and let $\varepsilon>0$. Then there are integers $m$ and $n$ with $n\geq1$ and
 $0<m-n\alpha<\varepsilon$.
 \end{corollary}
@@ -266,6 +267,8 @@ they are inverse to each other.
 
 \begin{theorem}[Conjugate rotations]\label{thm:conjugate-circle-rotations}
 \uses{def:circle-rotation, def:homeomorphism}
+\otherhypotheses{\cite[Theorem~5.19]{Walters1982} for irrational rotations, as a case of the theorem on
+  minimal homeomorphisms with topological discrete spectrum}
 Let $p>0$, and let $u,v\in\mathbb{T}_p$. There is a homeomorphism $h$ of $\mathbb{T}_p$ onto itself with $h\circ R_u=R_v\circ h$ if and only
 if $v=u$ or $v=-u$.
 \end{theorem}

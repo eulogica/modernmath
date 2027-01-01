@@ -54,9 +54,10 @@ one map. These elements need not act by bijective maps, and so invariance is exp
 
 \begin{definition}[Ergodic actions]\label{def:ergodic-action}
 \uses{def:measure-preserving-map, def:almost-everywhere, def:complete-measure, prop:measure-completion}
-\origin{\cite[p.~475]{Seidel1935} (for Fuchsian groups on the circle, with invariant sets);
-  \cite[Definition~12.1.5, p.~195]{MurrayvonNeumann1936} (for countable groups that act essentially freely)}
-\source{\cite[Definition~2.1.1, p.~8]{Zimmer1984} (with invariant sets in place of almost invariant sets)}
+\earliest{\cite[p.~475]{Seidel1935} for Fuchsian groups on the circle, with invariant sets}
+\origin{\cite[Definition~12.1.5, p.~195]{MurrayvonNeumann1936} for countable groups that act essentially
+  freely; \cite[p.~189]{Mackey1966} and \cite[Definition~2.1.1, p.~8]{Zimmer1984} with invariant sets in place
+  of almost invariant sets}
 Let $(X,\mathcal{A},\mu)$ be a measure space, and let $S$ be a semigroup that acts on $X$.
 \begin{enumerate}
 \item The semigroup $S$ acts \emph{by measurable maps} if the map $x\mapsto sx$ is measurable for every $s\in S$. In this case the action
@@ -261,6 +262,8 @@ The ergodic measures can also be found from the set of all invariant measures al
 
 \begin{theorem}[Ergodic measures of an action are the extreme points]\label{thm:ergodic-measures-of-actions-are-extreme-points}
 \uses{def:ergodic-action, def:signed-measure, def:convex-set, def:extreme-point}
+\otherhypotheses{\cite[p.~346]{Varadarajan1962} for countable groups, as well known; \cite[Theorem~25.24(i),
+  p.~575]{Kallenberg2021} for measurable actions of $\mathbb{R}^d$ on standard Borel spaces}
 Let a semigroup $S$ act on a measurable space $X$ by measurable maps, and let $\mu$ be a finite measure on $X$ that is invariant under $S$.
 The measures $\nu$ on $X$ that are invariant under $S$ and satisfy $\nu(X)=\mu(X)$ form a convex subset $K$ of the vector space of the
 finite signed measures on $X$, and $\mu$ is ergodic for $S$ if and only if $\mu$ is an extreme point of $K$.
@@ -329,6 +332,8 @@ concerns groups that need not be countable. It applies to every locally compact 
 \begin{theorem}[Almost invariant functions of measurable groups]\label{thm:almost-invariant-functions-of-measurable-groups}
 \uses{def:ergodic-action, def:measurable-group, def:s-finite-measure, def:countably-generated, def:product-sigma-algebra,
   def:almost-everywhere}
+\otherhypotheses{\cite[Lemma~2.2.16, pp.~21--22]{Zimmer1984} for functions with values in a countably
+  generated Borel space}
 Let $(G,\mathcal{G})$ be a measurable group on which there is an s-finite left invariant measure $\lambda\neq0$. Let $G$ act on a measurable
 space $(X,\mathcal{A})$ such that the map $G\times X\to X$, $(g,x)\mapsto gx$, is measurable, and let $\mu$ be an s-finite measure on
 $\mathcal{A}$. Let $Z$ be a countably separated measurable space, and let $f\colon X\to Z$ be a measurable map such that, for every
@@ -368,6 +373,8 @@ with a value in $Z$. The map $h$ is measurable (Proposition~\ref{prop:measurable
 
 \begin{corollary}[Ergodicity and invariant sets]\label{cor:ergodicity-and-invariant-sets-for-actions}
 \uses{def:ergodic-action, def:measurable-group, def:s-finite-measure, def:product-sigma-algebra}
+\otherhypotheses{\cite[Section~6 and Theorem~3, pp.~333--334]{Mackey1962} for locally compact groups with a
+  countable base and finite measures on standard Borel spaces}
 Let a semigroup $S$ act on a measure space $(X,\mathcal{A},\mu)$ by measurable maps. Suppose that one of the following holds:
 \begin{enumerate}
 \item[(a)] $S$ is countable, and $Ss\cap St\neq\emptyset$ for all $s,t\in S$;
@@ -494,6 +501,8 @@ measure on the space is s-finite. The example shows that the condition on the gr
 
 \begin{theorem}[Transitive actions are ergodic]\label{thm:transitive-actions-are-ergodic}
 \uses{def:ergodic-action, def:measurable-group, def:s-finite-measure, def:orbits, def:product-sigma-algebra, def:almost-everywhere}
+\otherhypotheses{\cite[p.~189]{Mackey1966} for locally compact groups with a countable base and standard Borel
+  spaces, with invariant sets in the definition of ergodicity}
 Let $(G,\mathcal{G})$ be a measurable group on which there is an s-finite left invariant measure $\lambda\neq0$. Let $G$ act on a measurable
 space $(X,\mathcal{A})$ such that the map $G\times X\to X$, $(g,x)\mapsto gx$, is measurable, and let $\mu$ be an s-finite measure on
 $\mathcal{A}$ for which the action is nonsingular. If the complement of some orbit is negligible for $\mu$, then the action is quasi-ergodic
@@ -635,6 +644,8 @@ In particular a dense subgroup has the same almost invariant sets as the whole g
 \begin{theorem}[Dense subgroups act ergodically]\label{thm:dense-subgroups-act-ergodically}
 \uses{def:ergodic-action, def:topological-group, def:regular-measure, def:locally-finite-measure, def:measure, def:hausdorff-space,
   def:borel-sets, def:dense}
+\otherhypotheses{\cite[Lemma~2.2.13, p.~20]{Zimmer1984} for the translations of a locally compact group with a
+  countable base}
 Let $G$ be a topological group that acts continuously on a Hausdorff space $X$, and let $\mu$ be a locally finite, $\sigma$-finite, and
 inner regular Borel measure on $X$. If the action of $G$ is ergodic for $\mu$, then the action of every dense subgroup of $G$ is ergodic for
 $\mu$.
@@ -776,7 +787,8 @@ If the group is compact, a single element can suffice.
 
 \begin{theorem}[Ergodic translations of compact groups]\label{thm:ergodic-translations-of-compact-groups}
 \uses{def:ergodic-map, def:topological-group, def:compact-space, def:haar-measure, def:dense}
-\source{\cite[Theorem~1.9, p.~30]{Walters1982}}
+\origin{\cite[Theorem~1.9, p.~30]{Walters1982}}
+\otherhypotheses{\cite[Theorem~5, pp.~348--349]{HalmosVonNeumann1942} for abelian groups}
 Let $G$ be a compact group with a Haar measure $\lambda$, and let $g\in G$. The translation $x\mapsto gx$ of $G$ is ergodic for $\lambda$ if
 and only if $\{g^n:n\in\mathbb{Z}\}$ is dense in $G$.
 \end{theorem}

@@ -131,6 +131,7 @@ are $\pi(ABx)$ by (1). The last claim follows by induction. (3) Both sides are $
 
 \begin{theorem}[Continuous homomorphisms of tori]\label{thm:continuous-homomorphisms-of-tori}
 \uses{def:toral-endomorphism, def:topological-group}
+\otherhypotheses{\cite[Theorem~0.15, p.~15]{Walters1982} for $m=d$}
 Every continuous homomorphism $\varphi\colon\mathbb{T}^d\to\mathbb{T}^m$ is equal to $T_A$ for exactly one matrix
 $A\in M_{m,d}(\mathbb{Z})$. In particular the continuous endomorphisms of $\mathbb{T}^d$ are the toral endomorphisms.
 \end{theorem}
@@ -176,7 +177,7 @@ $\|(t-t')x\|<1$. So the kernel is infinite.
 
 \begin{proposition}[Surjective toral endomorphisms]\label{prop:surjective-toral-endomorphisms}
 \uses{def:toral-endomorphism, def:determinant}
-\source{\cite[Theorem~0.15(ii), p.~15]{Walters1982}}
+\origin{\cite[Theorem~0.15(ii), p.~15]{Walters1982}}
 Let $A\in M_d(\mathbb{Z})$. The map $T_A$ is surjective if and only if $\det A\neq0$.
 \end{proposition}
 
@@ -193,7 +194,7 @@ If $\det A\neq0$, then every point of $\mathbb{T}^d$ has exactly $|\det A|$ prei
 
 \begin{proposition}[Toral automorphisms]\label{prop:toral-automorphisms}
 \uses{def:toral-endomorphism, def:determinant, def:homeomorphism}
-\source{\cite[Theorem~0.15(iii), p.~15, with its proof]{Walters1982}}
+\origin{\cite[Theorem~0.15(iii), p.~15, with its proof]{Walters1982}}
 Let $A\in M_d(\mathbb{Z})$. The map $T_A$ is bijective if and only if $\det A=1$ or $\det A=-1$. In this case $A^{-1}\in M_d(\mathbb{Z})$,
 and $T_A$ is a homeomorphism with the inverse $T_{A^{-1}}$.
 \end{proposition}
@@ -341,6 +342,9 @@ integrable, they are zero on every infinite orbit, because the sum of the square
 
 \begin{theorem}[Ergodicity and the orbits of the characters]\label{thm:ergodicity-and-orbits-of-characters}
 \uses{def:toral-endomorphism, def:ergodic-map, def:haar-measure}
+\otherhypotheses{\cite[Theorem~1, p.~620]{Halmos1943} for the automorphisms of compact abelian groups;
+  \cite[p.~333]{Rokhlin1949} and \cite[Theorem~1.10, pp.~30--31]{Walters1982} for the surjective endomorphisms
+  of compact abelian groups}
 Let $A\in M_d(\mathbb{Z})$. The toral endomorphism $T_A$ is ergodic for the Haar measure $\lambda$ if and only if for every
 $n\in\mathbb{Z}^d$ with $n\neq0$ the set $\{(A^{\mathsf T})^kn:k\in\mathbb{N}\}$ is infinite.
 \end{theorem}
@@ -407,6 +411,9 @@ The determinant must not be $0$ here. For $A=0$ and $d\geq1$ all these sets are 
 
 \begin{theorem}[Ergodic toral endomorphisms]\label{thm:ergodic-toral-endomorphisms}
 \uses{def:toral-endomorphism, def:ergodic-map, def:eigenvalue, def:determinant, def:haar-measure, def:algebraically-closed}
+\origin{\cite[pp.~339--340]{Rokhlin1949} and \cite[Corollary~1.10.1, pp.~30--31]{Walters1982} for surjective
+  endomorphisms}
+\otherhypotheses{\cite[p.~623]{Halmos1943} for automorphisms}
 Let $A\in M_d(\mathbb{Z})$, and let $K$ be an algebraically closed field of characteristic $0$, for example $\mathbb{C}$. The toral
 endomorphism $T_A$ is ergodic for the Haar measure $\lambda$ if and only if $\det A\neq0$ and no eigenvalue of $A$ in $K$ is a root of
 unity.
@@ -474,6 +481,7 @@ are ergodic for $|n|\geq2$ and not ergodic for $n\in\{-1,0,1\}$. In dimension $2
 
 \begin{proposition}[Ergodic automorphisms of the two-dimensional torus]\label{prop:automorphisms-of-the-two-dimensional-torus}
 \uses{def:toral-endomorphism, def:ergodic-map, def:matrix-trace, def:determinant, def:eigenvalue, def:haar-measure}
+\origin{\cite[pp.~339--340]{Rokhlin1949} for (a) and (c)}
 Let $A\in M_2(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $T_A$ is ergodic for the Haar measure $\lambda$;
@@ -507,6 +515,8 @@ $1$.
 
 \begin{theorem}[Ergodic affine maps of tori]\label{thm:ergodic-affine-maps-of-tori}
 \uses{def:toral-endomorphism, def:ergodic-map, def:characters-of-the-torus, def:eigenvalue, def:determinant, def:haar-measure}
+\otherhypotheses{\cite[Theorem~1.11, pp.~31--32]{Walters1982} for maps with a surjective linear part, with
+  another condition in place of (c)}
 Let $A\in M_d(\mathbb{Z})$ and $b\in\mathbb{T}^d$. The map $F\colon\mathbb{T}^d\to\mathbb{T}^d$, $F(u)=T_A(u)+b$, is ergodic for the Haar
 measure $\lambda$ if and only if the following three conditions hold:
 \begin{enumerate}
@@ -681,7 +691,7 @@ applies, because $\mu\bigl((w_j+C)\mathbin{\triangle}C\bigr)=0$.
 
 \begin{definition}[Cat map]\label{def:cat-map}
 \uses{def:toral-endomorphism}
-\origin{\cite[Example~1.16, pp.~5--6]{ArnoldAvez1968} (with the matrix $\begin{pmatrix}1&1\\1&2\end{pmatrix}$)}
+\origin{\cite[Example~1.16, pp.~5--6]{ArnoldAvez1968} with the two coordinates exchanged}
 The \emph{cat map} is the toral endomorphism $T_P$ of $\mathbb{T}^2$ with
 \[
 P=\begin{pmatrix}2&1\\1&1\end{pmatrix},\qquad\text{that is,}\qquad T_P(u,v)=(2u+v,\ u+v).
@@ -692,6 +702,7 @@ The exchange of the two coordinates turns $T_P$ into the toral endomorphism $(u,
 
 \begin{example}[The cat map]\label{ex:cat-map}
 \uses{def:cat-map, def:ergodic-map, def:haar-measure, def:eigenvalue}
+\origin{\cite[Example~10.1, p.~28]{ArnoldAvez1968} for the ergodicity, by the orbits of the characters}
 The cat map $T_P$ is a toral automorphism with the inverse $(u,v)\mapsto(u-v,\,-u+2v)$. The eigenvalues of $P$ are $\frac{3+\sqrt5}2>1$ and
 $\frac{3-\sqrt5}2<1$. So no eigenvalue has absolute value $1$, and $T_P$ is ergodic for the Haar measure on $\mathbb{T}^2$.
 \end{example}

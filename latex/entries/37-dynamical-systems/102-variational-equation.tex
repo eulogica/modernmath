@@ -175,6 +175,8 @@ points.
 
 \begin{theorem}[Derivative with respect to parameters]\label{thm:derivative-with-respect-to-parameters}
 \uses{def:class-c0k, def:time-dependent-lipschitz-field}
+\otherhypotheses{\cite[pp.~292--296]{Gronwall1919} for systems of finitely many equations whose solutions are
+  known to exist and to be unique}
 Let $P$ be an open subset of a real normed space $Q$. Let $f\colon J\times P\times E\to E$ be of class $C^{0,1}$ as a map of $t\in J$ and
 $(p,y)\in P\times E$, and let $\kappa\colon J\to[0,\infty)$ be a continuous function with $\|f(t,p,y)-f(t,p,z)\|\leq\kappa(t)\|y-z\|$ for
 all $t\in J$, $p\in P$, and $y,z\in E$. Let $s\in J$, and let $\xi\colon P\to E$ be of class $C^1$. For $p\in P$ let
@@ -267,6 +269,10 @@ The initial value is now the only parameter. The derivative with respect to the 
 
 \begin{theorem}[Variational equation]\label{thm:variational-equation}
 \uses{def:evolution-family, def:class-c0k, def:higher-frechet-derivatives, def:operator-norm}
+\otherhypotheses{\cite[pp.~221 and~225]{Bendixson1896} for items (2) and (3) and one equation;
+  \cite[pp.~64--66]{Hadamard1900} for systems of finitely many equations; \cite[pp.~292--296]{Gronwall1919} for
+  systems whose solutions are known to exist and to be unique; \cite[Proposition~1.9, p.~76, and Theorem~1.11,
+  pp.~78--80]{Lang1999} for local flows of fields of class $C^p$}
 Let $1\leq k\leq\infty$, and let $v\colon J\times E\to E$ be a field over $J$ of class $C^{0,k}$ with the evolution family $X$.
 \begin{enumerate}
 \item Every map $X(t,s)\colon E\to E$ is bijective and of class $C^k$, and so is its inverse. For every $s\in J$ the map
@@ -324,6 +330,8 @@ the time.
 
 \begin{theorem}[Derivative of a flow]\label{thm:derivative-of-a-flow}
 \uses{thm:flow-of-a-lipschitz-field, def:higher-frechet-derivatives, def:operator-norm}
+\otherhypotheses{\cite[Theorem~1.11, pp.~78--80]{Lang1999} for items (1) and (2) and local flows;
+  \cite[no.~54, p.~163]{Poincare1892} for item (2), if the derivatives are known to exist}
 Let $1\leq k\leq\infty$, and let $v\colon E\to E$ be a Lipschitz vector field of class $C^k$ with the flow $\varphi$.
 \begin{enumerate}
 \item The map $(t,x)\mapsto\varphi_t(x)$ is of class $C^k$ on $\mathbb{R}\times E$.
@@ -394,6 +402,7 @@ depend smoothly on the starting point, and this follows from the case of $\mathb
 
 \begin{theorem}[Complete vector fields and smooth flows]\label{thm:complete-fields-and-smooth-flows}
 \uses{def:integral-curve-manifold, def:vector-field-manifold, def:smooth-map-manifolds, def:derivative-smooth-map}
+\origin{\cite[Theorem~9.12, pp.~212--214]{Lee2013} for the smoothness of the map $(t,p)\mapsto\theta_t(p)$}
 Let $M$ be a smooth manifold. A \emph{smooth action} of $\mathbb{R}$ on $M$ is a smooth map $\theta\colon\mathbb{R}\times M\to M$,
 $(t,p)\mapsto\theta_t(p)$, with $\theta_0(p)=p$ and $\theta_s(\theta_t(p))=\theta_{s+t}(p)$ for all $s,t\in\mathbb{R}$ and $p\in M$.
 

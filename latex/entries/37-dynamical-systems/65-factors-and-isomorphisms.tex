@@ -64,8 +64,10 @@ forces $X_0=\{1\}$, but $T^{-1}(X_0)=X$.
 
 \begin{definition}[Factor maps]\label{def:factor-map}
 \uses{def:measure-preserving-map, def:almost-everywhere}
-\source{\cite[Definition~12.1, p.~226]{EisnerFarkasHaaseNagel2015} (for maps that preserve probability measures);
-  see also \cite[Definition~2.6, p.~61]{Walters1982}}
+\origin{\cite[Definition~12.1, p.~226]{EisnerFarkasHaaseNagel2015} for maps that preserve probability
+  measures; \cite[Definition~2.6, p.~61]{Walters1982}}
+\othermeaning{\cite[p.~233]{EisnerFarkasHaaseNagel2015}: a factor is given there by a map between the spaces
+  $L^1$, which need not come from a map of points}
 Let $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$ be measure spaces, and let $T\colon X\to X$ and $S\colon Y\to Y$ be measurable maps.
 \begin{enumerate}
 \item A \emph{factor map} from $T$ to $S$ is a measure-preserving map $\varphi\colon X\to Y$ with $\varphi(T(x))=S(\varphi(x))$ for almost
@@ -261,9 +263,10 @@ with $f=h\circ\varphi$. We have $\|h\|_p=\|f\|_p<\infty$, again by Proposition~\
 
 \begin{definition}[Isomorphism modulo null sets]\label{def:isomorphism-modulo-null-sets}
 \uses{def:measure-preserving-map, def:ergodic-map, def:restriction-of-measure, def:induced-sigma-algebras, def:almost-everywhere}
-\origin{\cite[D3, p.~589]{vonNeumann1932Operatorenmethode} (for flows on complete and separable metric spaces)}
-\source{\cite[Definition~2.4, p.~58]{Walters1982} (for maps that preserve probability measures);
-  \cite[p.~336 and p.~346]{HalmosVonNeumann1942} (for measure spaces, and for maps that preserve a measure)}
+\earliest{\cite[D3, p.~589]{vonNeumann1932Operatorenmethode} for flows on complete and separable metric
+  spaces}
+\origin{\cite[p.~336 and p.~346]{HalmosVonNeumann1942}; \cite[Definition~2.4, p.~58]{Walters1982} for maps
+  that preserve probability measures}
 Let $T\colon X\to X$ and $S\colon Y\to Y$ be measurable maps of the measure spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$. An
 \emph{isomorphism modulo null sets} from $T$ to $S$ is a bijection $\varphi\colon X_0\to Y_0$ between conull sets $X_0\in\mathcal{A}$ and
 $Y_0\in\mathcal{B}$ with $T(X_0)\subseteq X_0$ and $S(Y_0)\subseteq Y_0$ such that the following hold:
@@ -316,6 +319,8 @@ $X_0$ is an isomorphism modulo null sets. If $T$ preserves $\mu$, then $\mu(X_0\
 
 \begin{theorem}[Isomorphism by almost inverse maps]\label{thm:isomorphism-by-almost-inverse-maps}
 \uses{def:isomorphism-modulo-null-sets, def:measure-preserving-map, def:almost-everywhere}
+\otherhypotheses{\cite[Exercise~2 of Chapter~12, p.~245]{EisnerFarkasHaaseNagel2015} for maps that preserve
+  probability measures, as an exercise}
 Let $X$ and $Y$ be nonempty, let $T\colon X\to X$ be nonsingular for $\mu$, and let $S\colon Y\to Y$ be measurable. The following are
 equivalent:
 \begin{enumerate}
@@ -500,7 +505,9 @@ sets.
 
 \begin{theorem}[Atomless probability measures on standard Borel spaces]\label{thm:atomless-measures-on-standard-borel-spaces}
 \uses{def:isomorphism-modulo-null-sets, def:standard-borel, def:atom-of-measure, thm:lebesgue-measure, def:probability-space}
-\source{\cite[Theorem~2.1, pp.~53--54]{Walters1982}}
+\origin{\cite[Theorem~2.1, pp.~53--54]{Walters1982}, with a reference for the proof}
+\otherhypotheses{\cite[pp.~338--339]{HalmosVonNeumann1942} for complete and separable metric spaces and
+  measures that are positive on the nonempty open sets}
 Let $X$ be a standard Borel space, and let $\mu$ be an atomless measure on $X$ with $\mu(X)=1$. Then $(X,\mu)$ is isomorphic modulo null
 sets to the interval $[0,1]$ with Lebesgue measure. In particular any two atomless probability measures on standard Borel spaces give
 isomorphic measure spaces.
@@ -537,6 +544,7 @@ following theorem is a converse.
 \begin{theorem}[Factors given by sigma-algebras]\label{thm:factors-given-by-sigma-algebras}
 \uses{def:factor-map, def:sigma-algebra, def:countably-generated, def:standard-borel, def:almost-everywhere, def:image-measure,
   def:measure-preserving-map}
+\otherhypotheses{\cite[pp.~61--62]{Walters1982} for maps of Lebesgue spaces that preserve the measure}
 Let $(X,\mathcal{A})$ be a countably generated measurable space, for example a standard Borel space, let $\mu$ be a $\sigma$-finite measure
 on $X$, and let $T\colon X\to X$ be nonsingular for $\mu$. Let $\mathcal{C}\subseteq\mathcal{A}$ be a $\sigma$-algebra on $X$ such that for
 every $C\in\mathcal{C}$ the set $T^{-1}(C)$ is equal almost everywhere to a set in $\mathcal{C}$. Then there are a standard Borel space $Y$,
@@ -578,6 +586,7 @@ This set is $\varphi^{-1}(B)$, where $B$ is the set of the points $y\in Y$ with 
 
 \begin{theorem}[Comparison of factors]\label{thm:comparison-of-factors}
 \uses{def:factor-map, def:standard-borel, def:almost-everywhere, def:isomorphism-modulo-null-sets, def:measure-preserving-map}
+\otherhypotheses{\cite[pp.~61--62]{Walters1982} for maps of Lebesgue spaces that preserve the measure}
 Let $T\colon X\to X$ be nonsingular for $\mu$, and for $i=1,2$ let $\varphi_i\colon X\to Y_i$ be a factor map from $T$ to a measurable map
 $S_i\colon Y_i\to Y_i$ of a measure space $(Y_i,\mathcal{B}_i,\nu_i)$. Let $Y_2$ be a nonempty standard Borel space.
 \begin{enumerate}

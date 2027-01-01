@@ -137,9 +137,9 @@ the difference is $m>0$.
 
 \begin{definition}[Entropy of a partition]\label{def:entropy-of-a-partition}
 \uses{def:countable-partition, def:probability-space, lem:entropy-function}
-\origin{\cite[Section~6, pp.~392--394]{Shannon1948} (for finitely many probabilities)}
-\source{\cite[Section~1.6, p.~504]{Rokhlin1961} (for measurable partitions of Lebesgue spaces, with logarithms to the base $2$);
-  \cite[Definition~4.6, p.~78]{Walters1982} (for finite partitions)}
+\earliest{\cite[Section~6, pp.~392--394]{Shannon1948} for finitely many probabilities}
+\origin{\cite[Section~1.6, p.~504]{Rokhlin1961} for the measurable partitions of Lebesgue spaces, with
+  logarithms to the base $2$; \cite[Definition~4.6, p.~78]{Walters1982} for finite partitions}
 Let $\mu$ be a probability measure on $X$, and let $\xi=(A_i)_{i\in I}$ be a countable partition of $X$. The \emph{entropy} of $\xi$ is
 \[
 H_\mu(\xi)=\sum_{i\in I}\varphi(\mu(A_i))=-\sum_{i\in I}\mu(A_i)\log\mu(A_i)\in[0,\infty] ,
@@ -167,6 +167,8 @@ is $1$, exactly one of them is then $1$. If $\mu(A_i)=1$, then the other atoms a
 
 \begin{theorem}[Largest entropy of a finite partition]\label{thm:largest-entropy-of-a-partition}
 \uses{def:entropy-of-a-partition, def:almost-everywhere}
+\otherhypotheses{\cite[pp.~394--395]{Shannon1948} for $N$ probabilities; \cite[Corollary~4.2.1,
+  p.~80]{Walters1982} for finite partitions}
 Let $N\geq1$, and let $\xi$ be a countable partition of $X$ such that almost every point of $X$ lies in one of $N$ given atoms of $\xi$.
 Then $H_\mu(\xi)\leq\log N$.
 \end{theorem}
@@ -210,10 +212,10 @@ All three kinds of partitions exist on the interval $[0,1]$ with Lebesgue measur
 
 \begin{definition}[Conditional entropy]\label{def:conditional-entropy-of-a-partition}
 \uses{def:entropy-of-a-partition, def:conditional-expectation-random-variable, def:lebesgue-integral}
-\origin{\cite[Section~6, p.~395]{Shannon1948} (given a partition, for finite partitions); \cite[\S~1, pp.~861--862]{Kolmogorov1958} (given a
-  $\sigma$-algebra, for Lebesgue spaces)}
-\source{\cite[Definition~4.8, p.~84]{Walters1982} (for finite partitions); \cite[Section~1.6, pp.~504--505]{Rokhlin1961} (for measurable
-  partitions of Lebesgue spaces)}
+\earliest{\cite[Section~6, p.~395]{Shannon1948} for finite partitions, given a partition}
+\origin{\cite[\S~1, pp.~861--862]{Kolmogorov1958} for Lebesgue spaces, given a $\sigma$-algebra;
+  \cite[Section~1.6, pp.~504--505]{Rokhlin1961} for the measurable partitions of Lebesgue spaces;
+  \cite[Definition~4.8, p.~84]{Walters1982} for finite partitions}
 Let $\xi=(A_i)_{i\in I}$ be a countable partition of $X$. The \emph{conditional entropy} of $\xi$ given $\mathcal{G}$ is
 \[
 H_\mu(\xi\mid\mathcal{G})=\int\sum_{i\in I}\varphi\big(\mu(A_i\mid\mathcal{G})\big)\,d\mu\in[0,\infty] .
@@ -286,6 +288,9 @@ The more is known, the less uncertainty remains. This follows from the concavity
 
 \begin{theorem}[Conditional entropy decreases]\label{thm:conditional-entropy-decreases}
 \uses{def:conditional-entropy-of-a-partition}
+\otherhypotheses{\cite[pp.~395--396]{Shannon1948} for finitely many probabilities; \cite[\S~1,
+  pp.~861--862]{Kolmogorov1958} and \cite[Section~1.6, pp.~504--505]{Rokhlin1961} for Lebesgue spaces;
+  \cite[Theorems~4.3 and~4.4, pp.~81--83]{Walters1982} for finite partitions, given finite algebras}
 Let $\xi$ be a countable partition of $X$, and let $\mathcal{G}\subseteq\mathcal{H}$. Then
 \[
 H_\mu(\xi\mid\mathcal{H})\leq H_\mu(\xi\mid\mathcal{G})\leq H_\mu(\xi) ,
@@ -342,6 +347,9 @@ has the property that characterises $\mu(B\mid\mathcal{G}\vee\sigma(\xi))$.
 
 \begin{theorem}[Chain rule for the entropy]\label{thm:chain-rule-for-entropy}
 \uses{def:conditional-entropy-of-a-partition}
+\otherhypotheses{\cite[pp.~395--396]{Shannon1948} for finitely many probabilities; \cite[Section~1.6,
+  pp.~504--505]{Rokhlin1961} for Lebesgue spaces and partitions of finite entropy; \cite[Theorems~4.3 and~4.4,
+  pp.~81--83]{Walters1982} for finite partitions, given a finite algebra}
 Let $\xi$ and $\eta$ be countable partitions of $X$. Then
 \[
 H_\mu(\xi\vee\eta\mid\mathcal{G})=H_\mu(\xi\mid\mathcal{G})+H_\mu(\eta\mid\mathcal{G}\vee\sigma(\xi)) .
@@ -390,6 +398,7 @@ $H_\mu(\xi\mid\mathcal{G})=H_\mu(\eta\mid\mathcal{G})$.
 
 \begin{corollary}[Entropy of joins]\label{cor:subadditivity-of-entropy}
 \uses{def:conditional-entropy-of-a-partition}
+\otherhypotheses{\cite[pp.~394--395]{Shannon1948} for the last inequality and finitely many probabilities}
 Let $\xi$ and $\eta$ be countable partitions of $X$. Then
 $H_\mu(\xi\vee\eta\mid\mathcal{G})\leq H_\mu(\xi\mid\mathcal{G})+H_\mu(\eta\mid\mathcal{G})$. In particular
 $H_\mu(\xi\vee\eta)\leq H_\mu(\xi)+H_\mu(\eta)$.
@@ -412,6 +421,8 @@ $\xi$ and $B$ of $\eta$.
 
 \begin{theorem}[Entropy and independence]\label{thm:entropy-and-independence}
 \uses{def:conditional-entropy-of-a-partition, def:independence}
+\otherhypotheses{\cite[Theorems~4.7 and~4.8, pp.~85--86]{Walters1982} for finite partitions;
+  \cite[pp.~37--38]{CornfeldSinai1989Entropy} for the measurable partitions of Lebesgue spaces}
 Let $\xi$ be a countable partition of $X$. If $\xi$ is independent of $\mathcal{G}$, then $H_\mu(\xi\mid\mathcal{G})=H_\mu(\xi)$.
 Conversely, if $H_\mu(\xi)<\infty$ and $H_\mu(\xi\mid\mathcal{G})=H_\mu(\xi)$, then $\xi$ is independent of $\mathcal{G}$.
 \end{theorem}
@@ -457,6 +468,7 @@ The smallest value $0$ occurs if $\mathcal{G}$ determines $\xi$ up to null sets.
 
 \begin{theorem}[Conditional entropy zero]\label{thm:conditional-entropy-zero}
 \uses{def:conditional-entropy-of-a-partition, def:almost-everywhere}
+\otherhypotheses{\cite[Theorems~4.7 and~4.8, pp.~85--86]{Walters1982} for finite partitions}
 Let $\xi$ be a countable partition of $X$. Then $H_\mu(\xi\mid\mathcal{G})=0$ if and only if every atom of $\xi$ is equal almost everywhere
 to a set in $\mathcal{G}$.
 \end{theorem}
@@ -484,6 +496,9 @@ finiteness.
 
 \begin{theorem}[Increasing sigma-algebras]\label{thm:conditional-entropy-along-increasing-sigma-algebras}
 \uses{def:conditional-entropy-of-a-partition, def:filtration}
+\otherhypotheses{\cite[Section~1.6, pp.~504--505]{Rokhlin1961} and \cite[pp.~37--38]{CornfeldSinai1989Entropy}
+  for the measurable partitions of Lebesgue spaces; \cite[Theorems~4.7 and~4.8, pp.~85--86]{Walters1982} for
+  finite partitions}
 Let $\mathcal{G}_1\subseteq\mathcal{G}_2\subseteq\cdots$ be $\sigma$-algebras contained in $\mathcal{A}$, let $\mathcal{G}_\infty$ be the
 $\sigma$-algebra that is generated by their union, and let $\xi$ be a countable partition of $X$ with $H_\mu(\xi)<\infty$. Then the numbers
 $H_\mu(\xi\mid\mathcal{G}_n)$ do not increase with $n$, and
@@ -513,6 +528,8 @@ sequences no condition is needed.
 
 \begin{theorem}[Decreasing sigma-algebras]\label{thm:conditional-entropy-along-decreasing-sigma-algebras}
 \uses{def:conditional-entropy-of-a-partition}
+\otherhypotheses{\cite[pp.~37--38]{CornfeldSinai1989Entropy} for the measurable partitions of Lebesgue spaces;
+  \cite[Theorems~4.7 and~4.8, pp.~85--86]{Walters1982} for finite partitions}
 Let $\mathcal{G}_1\supseteq\mathcal{G}_2\supseteq\cdots$ be $\sigma$-algebras contained in $\mathcal{A}$, let
 $\mathcal{G}_\infty=\bigcap_n\mathcal{G}_n$, and let $\xi$ be a countable partition of $X$. Then the numbers $H_\mu(\xi\mid\mathcal{G}_n)$
 do not decrease with $n$, and
@@ -534,6 +551,8 @@ $H_\mu(\xi\mid\mathcal{G}_\infty)=\int g_\infty\,d\mu\leq\liminf_n\int g_n\,d\mu
 
 \begin{corollary}[Approximation by finite partitions]\label{cor:truncated-partitions}
 \uses{def:conditional-entropy-of-a-partition}
+\otherhypotheses{\cite[Sections~1 and~2, p.~980]{Rokhlin1959} for Lebesgue spaces without atoms, in the form
+  that the finite partitions are dense}
 Let $\xi=(A_i)_{i\in\mathbb{N}}$ be a countable partition of $X$ with $H_\mu(\xi)<\infty$. For $N\in\mathbb{N}$ let $\xi^{(N)}$ be the
 finite partition with the atoms $A_0,\dots,A_{N-1}$ and $\bigcup_{i\geq N}A_i$. Then $\xi^{(N)}\leq\xi$, and $H_\mu(\xi\mid\xi^{(N)})\to0$
 for $N\to\infty$.
@@ -586,6 +605,7 @@ example by partitions of a product space into finite unions of rectangles.
 
 \begin{proposition}[Partitions into sets of an algebra]\label{prop:partitions-in-an-algebra}
 \uses{def:conditional-entropy-of-a-partition, def:almost-everywhere, def:sigma-algebra}
+\otherhypotheses{\cite[Theorem~4.16, pp.~94--95]{Walters1982} for algebras that generate the $\sigma$-algebra}
 Let $\mathcal{R}\subseteq\mathcal{A}$ be an algebra of sets, that is, a set of subsets of $X$ that contains $X$, the complements of its
 members, and the unions of any two of its members. Suppose that every set in $\mathcal{A}$ is equal almost everywhere to a set in
 $\sigma(\mathcal{R})$. Let $\xi$ be a finite partition of $X$, indexed by $I$, and let $\varepsilon>0$. There is a partition $\eta$ of $X$,
@@ -612,6 +632,8 @@ partition.
 
 \begin{theorem}[Entropy for a mixture of two measures]\label{thm:entropy-of-a-mixture-of-two-measures}
 \uses{def:entropy-of-a-partition}
+\otherhypotheses{\cite[proof of Theorem~8.1, p.~183]{Walters1982} for finite partitions and Borel probability
+  measures on compact metric spaces}
 Let $\mu$ and $\nu$ be probability measures on a measurable space $X$, let $0\leq t\leq1$, and let $\xi$ be a countable partition of $X$.
 Then
 \[
@@ -692,8 +714,8 @@ entropies measures how far they are from this.
 
 \begin{definition}[Rokhlin distance]\label{def:rokhlin-distance}
 \uses{def:conditional-entropy-of-a-partition}
-\origin{\cite[Section~2, p.~980]{Rokhlin1959} (for Lebesgue spaces without atoms)}
-\source{\cite[Section~1.7, p.~505]{Rokhlin1961} (for Lebesgue spaces); see also \cite[Theorem~4.5, p.~83]{Walters1982}}
+\earliest{\cite[Section~2, p.~980]{Rokhlin1959} for Lebesgue spaces without atoms}
+\origin{\cite[Section~1.7, p.~505]{Rokhlin1961} for Lebesgue spaces; \cite[Theorem~4.5, p.~83]{Walters1982}}
 Let $\xi$ and $\eta$ be countable partitions of $X$ with finite entropy. Their \emph{Rokhlin distance} is the number
 \[
 d_\mu(\xi,\eta)=H_\mu(\xi\mid\eta)+H_\mu(\eta\mid\xi)\in[0,\infty) .
@@ -702,6 +724,7 @@ d_\mu(\xi,\eta)=H_\mu(\xi\mid\eta)+H_\mu(\eta\mid\xi)\in[0,\infty) .
 
 \begin{proposition}[Properties of the Rokhlin distance]\label{prop:rokhlin-distance}
 \uses{def:rokhlin-distance, def:almost-everywhere}
+\otherhypotheses{\cite[Section~1.7, pp.~505--506]{Rokhlin1961} for items (1) and (3) and Lebesgue spaces}
 Let $\xi$, $\eta$, and $\zeta$ be countable partitions of $X$ with finite entropy.
 \begin{enumerate}
 \item We have $d_\mu(\xi,\eta)=d_\mu(\eta,\xi)$ and $d_\mu(\xi,\zeta)\leq d_\mu(\xi,\eta)+d_\mu(\eta,\zeta)$. We have $d_\mu(\xi,\eta)=0$ if

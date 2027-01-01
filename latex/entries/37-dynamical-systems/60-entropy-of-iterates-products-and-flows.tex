@@ -83,6 +83,9 @@ and the same equation with lower limits.
 
 \begin{theorem}[Power rule for the entropy]\label{thm:entropy-of-iterates}
 \uses{def:topological-entropy}
+\otherhypotheses{\cite[Theorem~2 with its corollary, pp.~311--312]{AdlerKonheimMcAndrew1965} for continuous
+  maps of compact spaces; \cite[Proposition~4, p.~403]{Bowen1971} for item (2), the Bowen entropy, and uniformly
+  continuous maps of metric spaces}
 Let $X$ be a uniform space, let $T\colon X\to X$ be a map, let $F\subseteq X$, and let $k\geq1$.
 \begin{enumerate}
 \item We have $h(T^k,F)\leq k\,h(T,F)$ and $h^-(T^k,F)\leq k\,h^-(T,F)$.
@@ -149,6 +152,8 @@ So a bijective map and its inverse have the same entropy on every set that is ma
 
 \begin{theorem}[Entropy of the inverse]\label{thm:entropy-of-the-inverse}
 \uses{def:topological-entropy}
+\otherhypotheses{\cite[Property~11, p.~310, and Theorem~2 with its corollary,
+  pp.~311--312]{AdlerKonheimMcAndrew1965} for homeomorphisms of compact spaces}
 Let $X$ be a uniform space, let $T\colon X\to X$ be a bijective map, and let $F\subseteq X$ with $T(F)=F$. Then $h(T^{-1},F)=h(T,F)$ and
 $h^-(T^{-1},F)=h^-(T,F)$. In particular $h(T^{-1},X)=h(T,X)$ for every bijective map $T\colon X\to X$, for example for every homeomorphism.
 \end{theorem}
@@ -172,6 +177,8 @@ $h(T,\mathbb{R})=h(T^{-1},\mathbb{R})=+\infty$, because $\mathbb{R}$ is not tota
 
 \begin{corollary}[Entropy of integer powers]\label{cor:entropy-of-integer-powers}
 \uses{def:topological-entropy, def:totally-bounded-uniform}
+\otherhypotheses{\cite[Theorem~2 with its corollary, pp.~311--312]{AdlerKonheimMcAndrew1965} for
+  homeomorphisms of compact spaces}
 Let $X$ be a uniform space, let $T\colon X\to X$ be a bijective and uniformly continuous map, and let $F\subseteq X$ with $T(F)=F$. Then
 $h(T^k,F)=|k|\,h(T,F)$ for every integer $k\neq0$. If $F$ is nonempty and totally bounded, then this holds for $k=0$ as well.
 \end{corollary}
@@ -221,6 +228,15 @@ infinite. If both are finite, it follows from (2) for covers with the least poss
 
 \begin{theorem}[Entropy of products]\label{thm:entropy-of-products}
 \uses{def:topological-entropy, def:initial-uniformity}
+\otherhypotheses{\cite[Theorem~2]{Goodwyn1971} for continuous maps of compact Hausdorff spaces;
+  \cite[Theorem~7.10, pp.~174--176]{Walters1982} for the Bowen entropies of uniformly continuous maps of metric
+  spaces, one of which is compact in the case of equality}
+\flawed{\cite[Theorem~3, p.~312]{AdlerKonheimMcAndrew1965}: one half of the proof uses an equation for the
+  numbers of sets in products of open covers that does not hold in general (reported in
+  \cite[p.~445]{Goodwyn1971}; the result is true); \cite{Bowen1971}, for the Bowen entropies of uniformly
+  continuous maps of metric spaces: the proof uses that upper limits are additive (reported in
+  \cite[p.~635]{Hood1974}; the formula holds if one of the two spaces is compact, by \cite[Theorem~7.10,
+  pp.~174--176, and Remark~16, p.~176]{Walters1982})}
 Let $X$ and $Y$ be uniform spaces, let $S\colon X\to X$ and $T\colon Y\to Y$ be maps, let $S\times T$ be the map $(x,y)\mapsto(S(x),T(y))$
 of $X\times Y$, and let $F\subseteq X$ and $G\subseteq Y$.
 \begin{enumerate}
@@ -307,6 +323,7 @@ contains one that restricts only finitely many coordinates.
 
 \begin{theorem}[Entropy of infinite products]\label{thm:entropy-of-infinite-products}
 \uses{def:topological-entropy, def:initial-uniformity}
+\otherhypotheses{\cite[Theorem~3, p.~450]{Goodwyn1971} for continuous maps of compact Hausdorff spaces}
 Let $(X_i)_{i\in I}$ be a family of nonempty uniform spaces, and let $T_i\colon X_i\to X_i$ be maps. Let $T$ be the map
 $(x_i)_{i\in I}\mapsto(T_i(x_i))_{i\in I}$ of $X=\prod_{i\in I}X_i$. Then
 \[
@@ -377,6 +394,8 @@ but it is mapped into another fibre.
 
 \begin{theorem}[Entropy and fibres]\label{thm:entropy-and-fibres}
 \uses{def:topological-entropy, def:compact-space, def:hausdorff-space, def:continuous-map}
+\otherhypotheses{\cite[Theorem~17, pp.~409--410]{Bowen1971} for compact metric spaces and surjective
+  $\varphi$}
 Let $X$ be a compact uniform space, let $Y$ be a uniform space that is a Hausdorff space, let $S\colon X\to X$ and
 $\varphi\colon X\to Y$ be continuous maps, and let $R\colon Y\to Y$ be a map with $\varphi\circ S=R\circ\varphi$. Then
 \[
@@ -510,6 +529,9 @@ for semiflows.
 
 \begin{theorem}[Entropy of the time maps]\label{thm:entropy-of-time-maps}
 \uses{def:topological-entropy, def:topological-flow, def:compact-space}
+\otherhypotheses{\cite[Proposition~21, p.~413]{Bowen1971} for the Bowen entropy and semiflows on metric spaces
+  that are uniformly equicontinuous on bounded intervals of time; \cite[Corollary~1.4,
+  pp.~345--346]{Dinaburg1971} for flows on compact metric spaces and $F=X$}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a compact uniform space $X$, let $F\subseteq X$, and let $s,t>0$. Then
 \[
 h(\varphi_t,F)=\frac ts\,h(\varphi_s,F)\qquad\text{and}\qquad h^-(\varphi_t,F)=\frac ts\,h^-(\varphi_s,F).
@@ -545,13 +567,16 @@ By Lemma~\ref{lem:compact-sets-of-times}, which holds for semiflows too, this is
 
 \begin{definition}[Entropy of a flow]\label{def:entropy-of-a-flow}
 \uses{def:topological-flow, def:topological-entropy}
-\source{see also \cite[Section~3, Remark, p.~293]{Ohno1980} (for flows on compact metric spaces)}
+\origin{\cite[Section~3, Remark, p.~293]{Ohno1980} for flows on compact metric spaces}
 Let $\varphi$ be a flow of $\mathbb{R}$, or a semiflow, on a uniform space $X$. The \emph{topological entropy} of $\varphi$ is the number
 $h(\varphi)=h(\varphi_1,X)$.
 \end{definition}
 
 \begin{theorem}[Entropy of flows]\label{thm:entropy-of-flows}
 \uses{def:entropy-of-a-flow, def:topological-entropy, def:topological-flow, def:compact-space}
+\otherhypotheses{\cite{Ito1969}, according to \cite[Section~3, Remark, p.~293]{Ohno1980}, which considers
+  compact metric spaces; \cite[Corollary~1.4, pp.~345--346]{Dinaburg1971} for compact metric spaces;
+  \cite[Conjecture~4, p.~318]{AdlerKonheimMcAndrew1965} for rational $t$}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a nonempty compact uniform space $X$. Then $h(\varphi_t,X)=|t|\,h(\varphi)$ for every
 $t\in\mathbb{R}$, where $0\cdot(+\infty)=0$. The same holds for the lower limits: $h^-(\varphi_t,X)=|t|\,h^-(\varphi_1,X)$.
 \end{theorem}
@@ -631,6 +656,7 @@ The equation in (4) holds for $c=0$ too, because then both sides are equal to $U
 
 \begin{theorem}[Entropy of flows in continuous time]\label{thm:entropy-of-flows-in-continuous-time}
 \uses{def:flow-dynamical-entourage, def:topological-entropy, def:entropy-of-a-flow, def:compact-space}
+\otherhypotheses{\cite[Theorem~1.3, pp.~345--346]{Dinaburg1971} for compact metric spaces and $F=X$}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a compact uniform space $X$, and let $F\subseteq X$. For an entourage $U$ and a real number
 $t\geq0$ let $\mathrm{cov}_t(\varphi,F,U)\in\mathbb{N}\cup\{\infty\}$ be the least number of elements of a finite set $G\subseteq X$ such
 that for every $x\in F$ there is $y\in G$ with $(x,y)\in U^\varphi_t$. Then
@@ -677,6 +703,8 @@ on a compact piece of an orbit every time map has the entropy $0$.
 
 \begin{theorem}[Entropy on orbit segments]\label{thm:entropy-of-orbit-segments}
 \uses{def:topological-entropy, def:topological-flow, def:compact-space}
+\otherhypotheses{\cite[Example~1.6, pp.~325--326]{Bowen1972EntropyExpansive} for flows of $\mathbb{R}$ on
+  compact metric spaces}
 Let $\varphi$ be a flow of a commutative topological monoid $T$ on a compact uniform space $X$, let $K\subseteq T$ be nonempty and compact,
 and let $x\in X$ and $t\in T$. Then the entropy of $\varphi_t$ on the set $\{\varphi_u(x):u\in K\}$ is $0$.
 \end{theorem}

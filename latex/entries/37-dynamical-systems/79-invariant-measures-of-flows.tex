@@ -60,6 +60,8 @@ for every $n\geq1$, and $\varphi_{-t}=\varphi_t^{-1}$.
 \begin{theorem}[The set of invariant measures of a flow]\label{thm:set-of-invariant-measures-of-a-flow}
 \uses{def:invariant-measures-of-a-flow, def:weak-topology-on-measures, def:perfectly-normal, def:compact-space, def:hausdorff-space,
   def:convex-set, def:topological-flow}
+\otherhypotheses{\cite[pp.~708--709]{KryloffBogoliouboff1936} for flows of $\mathbb{R}$ on compact metric
+  spaces}
 Let $\varphi$ be a flow of a topological monoid on a perfectly normal space $X$, for example on a metrizable space. The set
 $\mathcal{P}_\varphi(X)$ is convex, and it is a closed subset of $\mathcal{P}(X)$ for the weak topology. If moreover $X$ is a compact
 Hausdorff space, then $\mathcal{P}_\varphi(X)$ is compact.
@@ -138,6 +140,7 @@ all commutative monoids, for example the flows of $\mathbb{R}^k$ and the semiflo
 \begin{theorem}[Invariant measures of commuting maps]\label{thm:invariant-measures-of-commuting-maps}
 \uses{def:invariant-probability-measures, def:regular-measure, def:compact-space, def:hausdorff-space, def:invariant-measures-of-a-flow,
   def:topological-flow}
+\otherhypotheses{\cite[Theorems~10.1 and~10.2, pp.~192--193]{EisnerFarkasHaaseNagel2015} for a single map}
 Let $X$ be a nonempty compact Hausdorff space, and let $\mathcal{S}$ be a set of continuous maps $X\to X$ with $S\circ T=T\circ S$ for all
 $S,T\in\mathcal{S}$. There is a regular Borel probability measure on $X$ that is invariant under every map in $\mathcal{S}$. In particular
 $\mathcal{P}^{\mathrm{r}}_\varphi(X)\neq\varnothing$ for every flow $\varphi$ of a commutative topological monoid on $X$.
@@ -175,6 +178,8 @@ and so the two maps have no common invariant probability measure.
 \begin{theorem}[Ergodic measures of a flow]\label{thm:ergodic-measures-of-flows}
 \uses{def:invariant-measures-of-a-flow, def:ergodic-action, def:extreme-point, def:weak-star-topology, def:compact-space,
   def:hausdorff-space, def:topological-flow}
+\otherhypotheses{\cite[pp.~708--709]{KryloffBogoliouboff1936} for the convexity and the compactness in item
+  (1) and flows of $\mathbb{R}$ on compact metric spaces}
 Let $\varphi$ be a flow of a topological monoid on a compact Hausdorff space $X$.
 \begin{enumerate}
 \item The set $\mathcal{P}^{\mathrm{r}}_\varphi(X)$ is convex, and it is compact for the weak* topology of the dual of $C(X,\mathbb{R})$. A
@@ -209,6 +214,8 @@ The following theorem is the counterpart of Theorem~\ref{thm:unique-ergodicity-a
 
 \begin{theorem}[Unique ergodicity of flows and uniform convergence]\label{thm:unique-ergodicity-of-flows}
 \uses{def:invariant-measures-of-a-flow, def:topological-flow, def:compact-space, def:metrizable-space, def:ergodic-action}
+\otherhypotheses{\cite[\S~2, Theorem~XV, p.~107]{KryloffBogoliouboff1937} for one direction, with convergence
+  at every point; \cite[(5.1) to~(5.3), pp.~123--124]{Oxtoby1952} for homeomorphisms}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a nonempty compact metrizable space $X$. The flow is uniquely ergodic if and only if for every
 continuous function $f\colon X\to\mathbb{R}$ the averages $\frac1T\int_0^Tf(\varphi_t(x))\,dt$ converge, uniformly for $x\in X$, to a
 constant as $T\to\infty$. If the flow is uniquely ergodic and $\mu$ is its invariant probability measure, then this constant is
@@ -289,6 +296,7 @@ On the torus the flows whose orbits are the images of parallel straight lines ca
 
 \begin{definition}[Linear flow]\label{def:linear-flow}
 \uses{def:torus, def:topological-flow, def:measurable-flow}
+\origin{\cite[Satz~5, pp.~319--320]{Weyl1916}; \cite[pp.~629--630]{vonNeumann1932Operatorenmethode}}
 Let $d\geq1$ and $v\in\mathbb{R}^d$. The \emph{linear flow} on $\mathbb{T}^d$ with the \emph{velocity} $v$ is the flow of $\mathbb{R}$ with
 the time maps
 \[
@@ -301,6 +309,8 @@ translations, and so they preserve the Haar measure $\lambda$.
 
 \begin{proposition}[Eigenvalues of a linear flow]\label{prop:eigenvalues-of-linear-flows}
 \uses{def:linear-flow, def:eigenfunction-of-an-action, def:weakly-mixing-action, def:characters-of-the-torus, def:ergodic-map}
+\otherhypotheses{\cite[pp.~629--630]{vonNeumann1932Operatorenmethode} for item (1) and independent components
+  of the velocity}
 Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v\in\mathbb{R}^d$, where $d\geq1$.
 \begin{enumerate}
 \item For $k\in\mathbb{Z}^d$ the character $e_k$ is an eigenfunction for the eigenvalue $2\pi\langle k,v\rangle$. A real number is an
@@ -331,6 +341,10 @@ Theorem~\ref{thm:ergodic-affine-maps-of-tori}.
 
 \begin{theorem}[Kronecker--Weyl theorem for linear flows]\label{thm:kronecker-weyl-theorem-for-linear-flows}
 \uses{def:linear-flow, def:invariant-measures-of-a-flow, def:ergodic-action, def:torus}
+\earliest{\cite[Satz~5, pp.~319--320]{Weyl1916} for the time that the flow spends in a region, under the
+  condition (a)}
+\origin{\cite[p.~98]{Hopf1932TimeAverage} and \cite[pp.~629--630]{vonNeumann1932Operatorenmethode} for the
+  step from (a) to (b)}
 Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v=(v_1,\dots,v_d)$, where $d\geq1$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] the numbers $v_1,\dots,v_d$ are linearly independent over $\mathbb{Q}$;
@@ -377,6 +391,8 @@ segments, so that $\lambda(A)=0$, but the point $u$ spends all the time in $A$.
 
 \begin{corollary}[Kronecker's theorem for linear flows]\label{cor:kronecker-theorem-for-linear-flows}
 \uses{def:linear-flow, def:dense}
+\otherhypotheses{\cite{Kronecker1884} for the multiples of a vector in place of the line, according to
+  \cite[p.~319]{Weyl1916}}
 Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v=(v_1,\dots,v_d)$, where $d\geq1$, and let $u\in\mathbb{T}^d$. The
 orbit $\{\varphi_t(u):t\in\mathbb{R}\}$ is dense in $\mathbb{T}^d$ if and only if the numbers $v_1,\dots,v_d$ are linearly independent over
 $\mathbb{Q}$.

@@ -405,8 +405,10 @@ $M_nf(x)\leq M_{n+1}f(x)=f(x)+M_nf(T(x))$ by (1).
 
 \begin{theorem}[Maximal ergodic theorem]\label{thm:maximal-ergodic-theorem}
 \uses{def:maximal-function, def:measure-preserving-map, def:integrable-function}
-\source{\cite[Theorem, p.~381]{Garsia1965} (the inequality for all sets $E_n$, for positive contractions of $L^1(\mu)$ in place of
-  $f\mapsto f\circ T$)}
+\origin{\cite[Theorem, p.~381]{Garsia1965} for positive contractions of $L^1(\mu)$ in place of $f\mapsto
+  f\circ T$, and for the sets $E_n$}
+\otherhypotheses{\cite[Theorem~2, pp.~165--167]{YosidaKakutani1939} for one-to-one maps;
+  \cite[pp.~224--226]{Riesz1944Ergodique} for Lebesgue measure and for distributions of positive masses}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ preserve $\mu$, and let $f\colon X\to\mathbb{R}$ be integrable. For
 $n\in\mathbb{N}$ let $E_n=\{M_nf>0\}$, and let $E=\bigcup_nE_n$ be the set of the points $x$ with $S_kf(x)>0$ for some $k\geq1$. Then
 \[
@@ -433,6 +435,10 @@ an infinite measure the function $f-a$ is not integrable if $f$ is and $a\neq0$,
 
 \begin{theorem}[Maximal inequality]\label{thm:maximal-inequality}
 \uses{def:maximal-function, def:measure-preserving-map, def:lebesgue-space, def:integrable-function}
+\otherhypotheses{\cite[Theorem~11.11 and Corollary~11.12, pp.~216--217]{EisnerFarkasHaaseNagel2015} for item
+  (1) and nonnegative functions; \cite[Theorem~2, pp.~165--167]{YosidaKakutani1939} for one-to-one maps and
+  integrable functions; \cite[Theorem~IV, pp.~2--3, and pp.~13--14]{Wiener1939} for invertible maps and
+  nonnegative functions, with the integral over the whole space}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ preserve $\mu$, let $f\colon X\to\mathbb{R}$ be measurable, and let
 $a\in\mathbb{R}$. For $N\geq1$ let $E_N$ be the set of the points $x$ with $A_nf(x)>a$ for some $n$ with $1\leq n\leq N$, and let
 $E=\{f^*>a\}=\bigcup_NE_N$.
@@ -474,7 +480,7 @@ measure, so that $\mu(E_N)=\mu(E)=\infty$ and the left sides are $-\infty$.
 
 \begin{corollary}[Weak type inequality for Birkhoff averages]\label{cor:weak-type-inequality-for-birkhoff-averages}
 \uses{def:maximal-function, def:measure-preserving-map, def:lebesgue-space, def:almost-everywhere}
-\source{\cite[Corollary~11.12, p.~217]{EisnerFarkasHaaseNagel2015} (the first inequality, for the nonnegative function $\|f\|$)}
+\origin{\cite[Corollary~11.12, p.~217]{EisnerFarkasHaaseNagel2015} for the first inequality}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ preserve $\mu$, let $V$ be a normed space, let $1\leq p<\infty$, and let
 $f\in L^p(\mu;V)$. Let $\|f\|^*$ be the maximal function of $\|f\|$. Then
 \[
@@ -492,7 +498,10 @@ contained in $\{\|f\|^*>a\}$ for every $a>0$, and so it is a null set.
 
 \begin{theorem}[Dominated ergodic theorem]\label{thm:dominated-ergodic-theorem}
 \uses{def:maximal-function, def:measure-preserving-map, def:lebesgue-space}
-\source{\cite[Chapter~11, Exercise~6, p.~223]{EisnerFarkasHaaseNagel2015} (the second inequality, for the function $\|f\|$ and $p<\infty$)}
+\origin{\cite[Chapter~11, Exercise~6, p.~223]{EisnerFarkasHaaseNagel2015} for the second inequality and
+  $p<\infty$}
+\otherhypotheses{\cite[Theorem~V, p.~3, and pp.~17--18]{Wiener1939} and \cite[Theorem~I,
+  pp.~150--151]{Fukamiya1940} for real functions on spaces of finite measure}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ preserve $\mu$, let $V$ be a normed space, let $1<p\leq\infty$, and let
 $f\in L^p(\mu;V)$. Then
 \[

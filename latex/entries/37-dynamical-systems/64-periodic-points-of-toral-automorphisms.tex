@@ -124,7 +124,7 @@ Every integer is coprime to $\det A$, and Proposition~\ref{prop:orbits-of-points
 
 \begin{theorem}[Periodic points of toral automorphisms]\label{thm:periodic-points-of-toral-automorphisms}
 \uses{def:toral-endomorphism, def:periodic-point, def:determinant}
-\source{\cite[Theorem~5.11, p.~129]{Walters1982}}
+\origin{\cite[Theorem~5.11, p.~129]{Walters1982}, stated for ergodic automorphisms}
 Let $A\in M_d(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$, and let $\det(1-A^n)\neq0$ for every $n\geq1$. A point $u\in\mathbb{T}^d$ is a
 periodic point of $T_A$ if and only if it has finite order.
 \end{theorem}
@@ -212,6 +212,8 @@ $\Lambda^dA=(\det A)$.
 
 \begin{proposition}[The signed zeta function as a rational function]\label{prop:signed-zeta-function}
 \uses{def:signed-zeta-function, prop:minors-exterior-power}
+\otherhypotheses{\cite[Proposition~1]{BaakeLauPaskunas2010} for integer matrices; \cite[Propositions~4.14
+  and~4.15, pp.~768--769]{Smale1967} for hyperbolic matrices in $GL(n,\mathbb{Z})$}
 Let $K$ be a field of characteristic $0$, and let $A\in M_d(K)$. Then
 $\det(1-A^n)=\sum_{k=0}^d(-1)^k\operatorname{tr}\bigl((\Lambda^kA)^n\bigr)$ for every $n\geq1$, and
 \[
@@ -234,7 +236,8 @@ and by Lemma~\ref{lem:traces-of-powers-and-determinant} the factor for $k$ is $\
 \begin{theorem}[Zeta function of a toral endomorphism]\label{thm:zeta-function-of-toral-endomorphisms}
 \uses{def:toral-endomorphism, def:dynamical-zeta-function, def:signed-zeta-function, def:eigenvalue, lem:signs-of-determinants,
   prop:minors-exterior-power}
-\source{\cite[Theorem~1]{BaakeLauPaskunas2010}}
+\origin{\cite[Theorem~1]{BaakeLauPaskunas2010}}
+\otherhypotheses{\cite[Propositions~4.14 and~4.15, pp.~768--769]{Smale1967} for hyperbolic automorphisms}
 Let $A\in M_d(\mathbb{Z})$ be a matrix that has no root of unity as an eigenvalue, and let $\varepsilon,\delta\in\{1,-1\}$ be the signs of
 Lemma~\ref{lem:signs-of-determinants}. The zeta function of $T_A$ is the rational function
 \[
@@ -283,7 +286,7 @@ In (2) the matrix $A$ enters only through the number $\det(1-A)$. If $1$ is an e
 
 \begin{corollary}[Zeta function in dimension two]\label{cor:zeta-function-in-dimension-two}
 \uses{def:toral-endomorphism, def:dynamical-zeta-function, def:matrix-trace, def:eigenvalue}
-\source{\cite[Proposition~1]{BaakeRobertsWeiss2008}}
+\origin{\cite[Proposition~1]{BaakeRobertsWeiss2008}}
 Let $A\in M_2(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$, and let no eigenvalue of $A$ have absolute value $1$. Then
 $\operatorname{tr}A\neq0$. Let $\sigma\in\{1,-1\}$ be the sign of $\operatorname{tr}A$. The zeta function of $T_A$ is
 \[
@@ -435,7 +438,7 @@ Proposition~\ref{prop:expansive-constants}(1).
 
 \begin{theorem}[Hyperbolic toral automorphisms are expansive]\label{thm:hyperbolic-toral-automorphisms-are-expansive}
 \uses{def:hyperbolic-toral-automorphism, def:expansive-action}
-\source{\cite[Section~5.6, Example~(2), p.~143]{Walters1982}}
+\origin{\cite[Theorem~4, p.~319]{Eisenberg1966}; \cite[Section~5.6, Example~(2), pp.~143--144]{Walters1982}}
 Every hyperbolic toral automorphism is expansive.
 \end{theorem}
 

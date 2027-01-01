@@ -38,9 +38,9 @@ all its subsets.
 
 \begin{definition}[Return time and induced map]\label{def:return-time-and-induced-map}
 \uses{}
-\origin{\cite[\S~3, pp.~636--637]{Kakutani1943} (induced maps, for bijective, conservative, and ergodic maps that preserve a
-  $\sigma$-finite measure)}
-\source{see also \cite[p.~33]{Halmos1956} (return times); see also \cite[pp.~103 and~107]{EisnerFarkasHaaseNagel2015}}
+\earliest{\cite[\S~3, pp.~636--637]{Kakutani1943} for the induced maps of bijective, conservative, and ergodic
+  maps}
+\origin{\cite[p.~33]{Halmos1956} for the return times; \cite[pp.~103 and~107]{EisnerFarkasHaaseNagel2015}}
 Let $T\colon X\to X$ be a map of a set, and let $A\subseteq X$. The \emph{return time} of a point $x\in X$ to $A$ is
 \[
 \tau_A(x)=\min\{n\geq1:T^n(x)\in A\},
@@ -94,6 +94,8 @@ $T_A^k(x)=T_A^{k-1}(y)=T^n(x)$.
 
 \begin{proposition}[Inducing in two steps]\label{prop:inducing-in-steps}
 \uses{def:return-time-and-induced-map}
+\otherhypotheses{\cite[Lemma~3, p.~637]{Kakutani1943} for invertible, conservative, and ergodic maps, up to
+  isomorphism}
 Let $T\colon X\to X$ be a map, and let $B\subseteq A\subseteq X$. The map induced by $T_A$ on $B$ is $T_B$, that is, $(T_A)_B(x)=T_B(x)$ for
 every $x\in X$. If $\tau_B(x)<\infty$, and if $k$ is the return time of $x$ to $B$ under $T_A$, then
 \[
@@ -120,6 +122,7 @@ time at which $E$ is reached.
 
 \begin{lemma}[Return times and first visits]\label{lem:return-times-and-first-visits}
 \uses{def:return-time-and-induced-map, def:measure-preserving-map}
+\origin{\cite[Lemma~6.15, p.~102]{EisnerFarkasHaaseNagel2015} for $n\geq1$ and $\mu(X)=1$}
 Let $T\colon X\to X$ preserve $\mu$, let $A,E\in\mathcal{A}$, and for $n\in\mathbb{N}$ let $D_n(A,E)$ be the set of the points $x\in X$ with
 $T^i(x)\notin A$ for $0\leq i<n$ and $T^n(x)\in E$. Then for every $n\in\mathbb{N}$
 \[
@@ -191,7 +194,7 @@ $A\setminus C$, and $\mu'(C)+\mu'(A\setminus C)=\mu'(A)=\mu(A)<\infty$. Hence $\
 
 \begin{corollary}[Induced maps for finite measures]\label{cor:induced-maps-for-finite-measures}
 \uses{def:return-time-and-induced-map, def:measure-preserving-map, def:restriction-of-measure}
-\source{\cite[Theorem~6.23, p.~108]{EisnerFarkasHaaseNagel2015} (for $\mu(X)=1$, which is no restriction)}
+\origin{\cite[Theorem~6.23, p.~108]{EisnerFarkasHaaseNagel2015} for $\mu(X)=1$}
 Let $T\colon X\to X$ preserve the finite measure $\mu$, and let $A\in\mathcal{A}$. Then $T_A$ preserves $\mu|_A$. If $\mu(A)>0$, then $T_A$
 preserves the probability measure $\mu(A)^{-1}\mu|_A$.
 \end{corollary}
@@ -252,7 +255,9 @@ of positive measure is not ergodic, but the map that it induces on a set with on
 
 \begin{corollary}[Induced maps of ergodic maps]\label{cor:induced-maps-of-ergodic-maps}
 \uses{def:return-time-and-induced-map, def:ergodic-map, def:restriction-of-measure}
-\source{\cite[Theorem~6.23, p.~108, and Exercise~7, p.~111]{EisnerFarkasHaaseNagel2015} (for $\mu(X)=1$, which is no restriction)}
+\origin{\cite[Theorem~6.23, p.~108, and Exercise~7, p.~111]{EisnerFarkasHaaseNagel2015} for $\mu(X)=1$}
+\otherhypotheses{\cite[\S~3, pp.~636--637]{Kakutani1943} for invertible and conservative maps, without a
+  proof}
 Let $T\colon X\to X$ be ergodic for the finite measure $\mu$, and let $A\in\mathcal{A}$. Then $T_A$ is ergodic for $\mu|_A$. If $\mu(A)>0$,
 then $T_A$ is ergodic for the probability measure $\mu(A)^{-1}\mu|_A$.
 \end{corollary}
@@ -267,7 +272,7 @@ Theorem~\ref{thm:ergodicity-of-induced-maps}(1) applies. The second claim follow
 
 \begin{theorem}[Kac's formula]\label{thm:kac-formula}
 \uses{def:return-time-and-induced-map, def:measure-preserving-map, def:lebesgue-integral}
-\source{\cite[Theorem~6.16, p.~103]{EisnerFarkasHaaseNagel2015} (for $\mu(X)=1$, which is no restriction)}
+\origin{\cite[Theorem~6.16, p.~103]{EisnerFarkasHaaseNagel2015} for $\mu(X)=1$}
 Let $T\colon X\to X$ preserve the finite measure $\mu$, and let $A\in\mathcal{A}$. Then
 \[
 \int_A\tau_A\,d\mu=\mu\Big(\bigcup_{n\geq0}T^{-n}(A)\Big).
@@ -306,7 +311,9 @@ Theorem~\ref{thm:kac-formula} is conull.
 
 \begin{corollary}[Kac's lemma]\label{cor:kac-lemma}
 \uses{def:return-time-and-induced-map, def:ergodic-map, def:integrable-function, def:almost-everywhere}
-\source{\cite[Corollary~6.22, p.~107]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[Corollary~6.22, p.~107]{EisnerFarkasHaaseNagel2015}; \cite[Theorem~3.3,
+  p.~64]{FrantzikinakisMcCutcheon2023}}
+\otherhypotheses{\cite[Theorem~$2'$, p.~1006]{Kac1947} for one-to-one maps}
 Let $T\colon X\to X$ be ergodic for $\mu$, let $\mu(X)=1$, and let $A\in\mathcal{A}$ with $\mu(A)>0$. Then $\tau_A(x)<\infty$ for almost
 every $x\in A$, the function $\tau_A$ is integrable over $A$, and
 \[
