@@ -418,11 +418,15 @@ The statement.
 3. **"Earliest source found" is what the search has found, not a claim of priority**: never write
    "first" for it. Use `\earliest` for the earliest passage that qualifies under rule 2 and that you
    have read yourself, and give its exact place in the edition cited. A survey qualifies for a proof
-   that it gives itself. If you know an earlier passage only from another work, report it in the
-   History ("Rules for content", rules 1 and 2): `house_style.py` accepts
-   `\earliest{\cite{Old1890}, according to \cite[p.~12]{Survey1980}}`, but do not write it. Look for
-   the earliest source of the main definitions and of the theorems that have a name or that the page
-   is about; elsewhere give it where it is known. If it could not be established, leave the line out.
+   that it gives itself. Look for the earliest source of the main definitions and of the theorems
+   that have a name or that the page is about; elsewhere give it where it is known. If it could not
+   be established, leave the line out.
+
+   **No line gives a work that you know only from another one**, as in
+   `\earliest{\cite{Old1890}, according to \cite[p.~12]{Survey1980}}`: report it in the History
+   ("Rules for content", rules 1 and 2). This holds for all the lines of the table and for
+   `\source`, and `house_style.py` refuses the words "according to" in them. Only `\flawed` may have
+   them, since it also names the work that reports the fault (rule 4).
 4. **A flawed proof is a claim about somebody's work.** Say exactly what is missing or wrong, so
    that the reader can check it, and whether the result is true all the same, and cite the work that
    reports the fault: a corrigendum, a review, a later paper. A fault that no work reports is

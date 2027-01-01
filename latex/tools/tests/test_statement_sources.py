@@ -139,9 +139,34 @@ class FaultsTest(unittest.TestCase):
         self.assertEqual(sources.faults("theorem", example, set(site_map.cite_keys(example))), [])
         self.assertEqual({c for c, _ in sources.lines(example)},
                          {"earliest", "origin", "otherhypotheses", "flawed"})
+
+    def test_a_work_known_only_from_another_one_is_no_source(self):
+        brief = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
         old = r"\earliest{\cite{Old}, according to \cite[p.~12]{Survey}}"
         self.assertIn(old.replace("{Old}", "{Old1890}").replace("{Survey}", "{Survey1980}"), brief)
-        self.assertEqual(self.faults(old), [])
+        for command in site_map.COUNTED + site_map.BESIDE:
+            line = old.replace("earliest", command)
+            kinds = [k for k in ("theorem", "definition", "proof")
+                     if (k != "proof" or command == "source")
+                     and (k != "definition" or command not in sources.NOT_IN_DEFINITIONS)]
+            for text in (line, line.replace("according to", "according\n  to"), line.replace("g to", "g~to"),
+                         line.replace(", according", " for (1).\n  According"),
+                         line.replace(r"\cite{Old},", "a letter to Old,\n "),
+                         line.replace(r"{\cite{Old}", "{\\cite[p.~1]{Book} for (1);\n  \\cite{Old}")):
+                for kind in kinds:
+                    found = self.faults(text, kind)
+                    if command == "flawed":   # it says who reports the fault (rule 4)
+                        self.assertFalse([f for f in found if "according" in f], (text, found))
+                        continue
+                    self.assertEqual(len(found), 1, (kind, text, found))
+                    self.assertTrue(found[0].startswith(f"\\{command}: \"according to\""), found)
+                    self.assertIn("report it in the History", found[0])
+            self.assertFalse([f for f in self.faults(line.replace("according to", "according as"))
+                              if "according" in f])
+        # Outside these lines the words are free, in a statement and in a proof.
+        for kind in ("theorem", "proof"):
+            self.assertEqual(self.faults("\\source{\\cite[Lemma~3]{Used}}\nThere are two cases, "
+                                         "according to the sign of $x$.", kind), [])
 
     def test_a_remark_may_follow_the_works(self):
         for line in (r"\origin{\cite[p.~1]{Book}; \cite[p.~2]{Survey}; both for finite groups}",
