@@ -527,9 +527,9 @@ alternative of Theorem~\ref{thm:solecki-dichotomy} holds.
 
 \begin{definition}[The density-zero ideal]\label{def:density-zero-ideal}
 \uses{def:ideal-countable-set}
-\earliest{\cite[p.~411]{JustKrawczyk1984}}
-\origin{\cite[Definition~1, p.~166]{KiLinton1994}; \cite[p.~9]{Farah2000};
-  \cite[Example~1.3, p.~3]{KwelaSwaczyna2025}}
+\earliest{\cite[p.~574]{Buck1946}}
+\origin{\cite[p.~411]{JustKrawczyk1984}; \cite[Definition~1, p.~166]{KiLinton1994};
+  \cite[p.~9]{Farah2000}; \cite[Example~1.3, p.~3]{KwelaSwaczyna2025}}
 The \emph{density-zero ideal} is
 \[
 \mathcal{Z}=\Bigl\{A\subseteq\mathbb{N}:\lim_{n\to\infty}\frac{|A\cap\{0,1,\dots,n\}|}{n+1}=0\Bigr\},
@@ -541,9 +541,12 @@ the ideal of sets of asymptotic density zero.
 \uses{def:density-zero-ideal, def:ideal-countable-set, def:borel-hierarchy, def:complete-set}
 \earliest{\cite[p.~167 and Theorem~3, p.~169]{KiLinton1994} for the Borel class: $\mathcal{Z}$ is
   $\boldsymbol{\Pi}^0_3$-complete, hence not $\boldsymbol{\Sigma}^0_2$}
-\earliest{\cite[Proposition~3.2, pp.~298--299]{FreedmanSember1981} for a P-ideal, in the form of the
-  additivity property (APO), for the densities of all nonnegative regular matrices}
-\origin{\cite[Lemma~1.2.2, p.~7, with pp.~8--9]{Farah2000} for a P-ideal, by a submeasure}
+\earliest{\cite[Theorem~9 and its Corollary, p.~573]{Buck1946} for a P-ideal: for sets
+  $A_1\subseteq A_2\subseteq\cdots$ there is a set that contains each $A_n$ up to a finite set, and whose
+  upper density is the limit of theirs}
+\origin{\cite[Proposition~3.2, pp.~298--299]{FreedmanSember1981} for a P-ideal, in the form of the
+  additivity property (APO), for the densities of all nonnegative regular matrices;
+  \cite[Lemma~1.2.2, p.~7, with pp.~8--9]{Farah2000} for a P-ideal, by a submeasure}
 The density-zero ideal $\mathcal{Z}$ is a tall P-ideal; it is $\boldsymbol{\Pi}^0_3$ and not
 $\boldsymbol{\Sigma}^0_2$. Hence it is
 $\boldsymbol{\Pi}^0_3$-complete.
@@ -909,24 +912,29 @@ ideal $\mathrm{Fin}^{\omega}$, and the relation $\leq_f$ are defined as in the p
 Just and Krawczyk studied the quotients of $\mathcal{P}(\mathbb{N})$ by the density-zero ideal and by other
 ideals from number theory \cite[pp.~411--412]{JustKrawczyk1984}. Kechris asked whether the density-zero
 ideal is $\boldsymbol{\Pi}^0_3$-complete, and Ki and Linton proved this in 1994 \cite[Theorem~3,
-p.~169]{KiLinton1994}. Freedman and Sember proved in 1981 that the sets of density zero form a P-ideal, for
-the density given by any nonnegative regular matrix; they speak of an additivity property
-\cite[Proposition~3.2, pp.~298--299]{FreedmanSember1981}. Farah obtains the density-zero ideal from the
-lower semicontinuous submeasure of the proof above \cite[Lemma~1.2.2, p.~7, and pp.~8--9]{Farah2000}. Van
-Engelen reports that Lutzer, van Mill, and Pol, and then Calbrix, constructed filters of high Borel
-complexity, and that Zafrany studied the Borel classes of natural ideals \cite[p.~177]{VanEngelen1994}. That
-$\mathrm{Fin}\otimes\mathrm{Fin}$ is not $\boldsymbol{\Pi}^0_4$ also follows from the rank that Debs and
-Saint Raymond attached in 2009 to every analytic filter \cite[Theorems~6.5 and~9.1, pp.~203--204
-and~208]{DebsSaintRaymond2009}. The P$^+$-ideals appear in Grigorieff's paper of 1971, as the ideals that
-are p-points: the paper defines them by partitions and proves that this is the condition on decreasing
-sequences \cite[Definition~1.8 and Proposition~1.9, p.~365]{Grigorieff1971}. That $\boldsymbol{\Sigma}^0_2$
-ideals are P$^+$-ideals is proved, as folklore, in the thesis of Meza-Alc\'antara \cite[Lemma~3.2.4,
-p.~74]{MezaAlcantara2009}, and by Hru\v{s}\'ak, Meza-Alc\'antara, Th\"ummel, and Uzc\'ategui, who think that
-Just and Krawczyk were probably the first to prove it \cite[Lemma~3.3,
-p.~2028]{HrusakMezaThummelUzcategui2017}. What Just and Krawczyk prove is that the quotients of
-$\mathcal{P}(\mathbb{N})$ by these ideals are $\aleph_1$-saturated Boolean algebras \cite[Section~1,
-p.~415]{JustKrawczyk1984}; their Lemma~1.2, applied to $\mathcal{I}\oplus\mathcal{I}$, gives the positive
-pseudointersection \cite[Section~1.2, p.~6]{LupiniCriticalIdeals2026}.
+p.~169]{KiLinton1994}. Buck spoke in 1946 of the ideal of the sets of density zero \cite[p.~574]{Buck1946}.
+That it is a P-ideal follows from a theorem of the same paper: for sets $A_1\subseteq A_2\subseteq\cdots$ of
+positive integers there is a set that contains each $A_n$ up to a finite set, and whose upper density is the
+limit of the upper densities of the $A_n$ \cite[Theorem~9 and its Corollary, p.~573]{Buck1946}. Freedman and
+Sember proved in 1981 that the sets of density zero form a P-ideal also for the density given by any
+nonnegative regular matrix; they speak of an additivity property \cite[Proposition~3.2,
+pp.~298--299]{FreedmanSember1981}. Farah obtains the density-zero ideal from the lower semicontinuous
+submeasure of the proof above \cite[Lemma~1.2.2, p.~7, and pp.~8--9]{Farah2000}. In 1985 Lutzer, van Mill,
+and Pol used filters to construct function spaces of arbitrarily high Borel class \cite[Theorems~2.1
+and~3.1, pp.~122--125]{LutzerVanMillPol1985}. Van Engelen reports that Calbrix then constructed filters of
+high Borel complexity, and that Zafrany studied the Borel classes of natural ideals
+\cite[p.~177]{VanEngelen1994}. That $\mathrm{Fin}\otimes\mathrm{Fin}$ is not $\boldsymbol{\Pi}^0_4$ also
+follows from the rank that Debs and Saint Raymond attached in 2009 to every analytic filter
+\cite[Theorems~6.5 and~9.1, pp.~203--204 and~208]{DebsSaintRaymond2009}. The P$^+$-ideals appear in
+Grigorieff's paper of 1971, as the ideals that are p-points: the paper defines them by partitions and proves
+that this is the condition on decreasing sequences \cite[Definition~1.8 and Proposition~1.9,
+p.~365]{Grigorieff1971}. That $\boldsymbol{\Sigma}^0_2$ ideals are P$^+$-ideals is proved, as folklore, in
+the thesis of Meza-Alc\'antara \cite[Lemma~3.2.4, p.~74]{MezaAlcantara2009}, and by Hru\v{s}\'ak,
+Meza-Alc\'antara, Th\"ummel, and Uzc\'ategui, who think that Just and Krawczyk were probably the first to
+prove it \cite[Lemma~3.3, p.~2028]{HrusakMezaThummelUzcategui2017}. What Just and Krawczyk prove is that the
+quotients of $\mathcal{P}(\mathbb{N})$ by these ideals are $\aleph_1$-saturated Boolean algebras
+\cite[Section~1, p.~415]{JustKrawczyk1984}; their Lemma~1.2, applied to $\mathcal{I}\oplus\mathcal{I}$,
+gives the positive pseudointersection \cite[Section~1.2, p.~6]{LupiniCriticalIdeals2026}.
 
 Farah introduced the degree of pathology of a submeasure in a memoir of 2000 (\cite[p.~21]{Farah2000};
 \cite[p.~942]{MartinezMezaUzcategui2024}); the submeasures of degree~1, the suprema of the measures that

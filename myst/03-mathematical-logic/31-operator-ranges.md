@@ -4531,21 +4531,21 @@ this copy of $\ell^1$.
 
 % history
 
-Which Borel classes the linear subspaces of Banach spaces can have was asked in the early years
-of Studia Mathematica (p. 189 of {cite}`Klee1958`). Mazur and Sternbach proved in 1933 that a
-linear $G_\delta$ subset of a Banach space is closed, and that every infinite-dimensional
-Banach space has a linear subspace which is the intersection of an $F_\sigma$ and a $G_\delta$
-set without being an $F_\sigma$ set {cite:p}`MazurSternbach1933`. Banach reports both results
-in his book, and adds that Mazur and he had found in every such space a linear subspace which
-is an $F_{\sigma\delta}$ but not a $G_{\delta\sigma}$ set (p. 235 of {cite}`Banach1932`). The
-book also contains the criterion for closed ranges of {prf:ref}`lem-cc-closed-image` (Chapter
-III, Theorems 1 and 5, pp. 36 and 41 of {cite}`Banach1932`) and the coefficient space of a
-basis (pp. 110–111 of {cite}`Banach1932`). Klee answered in 1958 the question of Mazur and
-Sternbach whether there are subspaces of arbitrarily high class: in an infinite-dimensional
-separable Banach space there are dense linear subspaces of every additive class that are not of
-the multiplicative class of the same index (Theorem A, p. 189 of {cite}`Klee1958`). According
-to a note added in proof there, Banach had announced an affirmative answer in 1940, and Mazur
-had presented a proof in 1957.
+Which Borel classes the linear subspaces of Banach spaces can have was asked in the early years of
+Studia Mathematica (p. 189 of {cite}`Klee1958`). Mazur and Sternbach proved in 1933 that a linear
+$G_\delta$ subset of a Banach space is closed, and that every infinite-dimensional Banach space
+has a linear subspace which is the intersection of an $F_\sigma$ and a $G_\delta$ set without
+being an $F_\sigma$ set (pp. 48 and 50–51 of {cite}`MazurSternbach1933`). Banach reports both
+results in his book, and adds that Mazur and he had found in every such space a linear subspace
+which is an $F_{\sigma\delta}$ but not a $G_{\delta\sigma}$ set (p. 235 of {cite}`Banach1932`).
+The book also contains the criterion for closed ranges of {prf:ref}`lem-cc-closed-image` (Chapter
+III, Theorems 1 and 5, pp. 36 and 41 of {cite}`Banach1932`) and the coefficient space of a basis
+(pp. 110–111 of {cite}`Banach1932`). Klee answered in 1958 the question of Mazur and Sternbach
+whether there are subspaces of arbitrarily high class: in an infinite-dimensional separable Banach
+space there are dense linear subspaces of every additive class that are not of the multiplicative
+class of the same index (Theorem A, p. 189 of {cite}`Klee1958`). According to a note added in
+proof there, Banach had announced an affirmative answer in 1940, and Mazur had presented a proof
+in 1957.
 
 The images of separable Fréchet spaces, the Fréchet subspaces of this page, were studied by
 Saint Raymond in a paper of 1976, under the name of spaces with a separable model (Definition 1
@@ -4568,7 +4568,12 @@ criterion {eq}`eq-cc-additive-closed-sum` is Remark 1.6(4), p. 42 of {cite}`BDP2
 biduals of Fréchet spaces see p. 38 of {cite}`BDP2000`. They also listed the classes that occur
 in a fixed Banach space (Theorems 2.6–2.8 and Proposition 2.10 of {cite}`BDP2000`), except
 $D(\boldsymbol\Pi^0_{1+\lambda+1})$ with $\lambda$ zero or a limit. The case $\lambda=0$ was
-known to them; the others are their (Question 2.11, p. 47 of {cite}`BDP2000`).
+known to them; the others are Question 2.11, p. 47 of {cite}`BDP2000`.
+{prf:ref}`lem-cc-additive-uniqueness` follows from a theorem that Kindermann and Hofmann credit
+to Barnes and to Embry: for bounded operators $A\colon X\to Y$ and $B\colon X\to Z$ between Banach
+spaces, the range of $B^*$ is contained in that of $A^*$ if and only if there is a constant $C$
+with $\|Bx\|\leq C\|Ax\|$ for all $x$ ({cite}`Embry1973`; see Theorem 7.4(1), p. 13 of
+{cite}`KindermannHofmann2025`).
 
 Ding and Gao, who speak of SB subspaces (Theorem 1.1 of {cite}`DingGao2008`), and Malicki, who
 speaks of Polishable subspaces (Corollary 4 of {cite}`Malicki2008`), came to the subject from
@@ -4617,14 +4622,17 @@ another question of Ding (Question 6.5 of {cite}`Ding2017`). Ma showed that $E_{
 among these relations, and one implication of {prf:ref}`thm-cc-schauder-c0-criterion` is a case of
 Ma's results (Theorems 1.1 and 1.3 of {cite}`Ma2017`); for unconditional bases Ding had obtained
 the theorem from a theorem of James (p. 1479 of {cite}`Ding2017`). The relation
-$E_{\mathrm{conv}}$ is the relation of Ding and Zheng {cite:p}`DingZheng2025`. The space
-$B_\infty$ is that of Ghoussoub and Maurey {cite:p}`GhoussoubMaurey1985` and of their paper with
-Schachermayer {cite:p}`GhoussoubMaureySchachermayer1987`; Banakh recalls its construction and its
-properties from them (pp. 28–30 of {cite}`Banakh2000WeakBalls`). For weak unit balls and the James
-tree space see also Theorem 1.27(3), p. 23 of {cite}`Banakh2000WeakBalls` and Section 3.1 and
-Theorem 3.7 of {cite}`ArgyrosGonzalezMotakis2026`, and for filter bases the paper of Avilés,
-Rosendal, Taylor, and Tradacete (Theorem 1.18 and Remark 3.2 of
-{cite}`AvilesRosendalTaylorTradacete2026`).
+$E_{\mathrm{conv}}$ is the relation of Ding and Zheng {cite:p}`DingZheng2025`. Ghoussoub and
+Maurey constructed the space $JT_\infty$ in 1985, and proved that its predual $B_\infty$ fails the
+point of continuity property ({cite}`GhoussoubMaurey1985`; see Section 4.d.3, p. 227 of
+{cite}`FetterGamboadeBuen1997`). In a paper of 1987 with Schachermayer they proved that $B_\infty$
+has a weaker property, the convex point of continuity property
+({cite}`GhoussoubMaureySchachermayer1987`; see Section 4.d.3, p. 228 of
+{cite}`FetterGamboadeBuen1997`). Banakh recalls the construction and these properties (pp. 28–30
+of {cite}`Banakh2000WeakBalls`). For weak unit balls and the James tree space see also Theorem
+1.27(3), p. 23 of {cite}`Banakh2000WeakBalls` and Section 3.1 and Theorem 3.7 of
+{cite}`ArgyrosGonzalezMotakis2026`, and for filter bases the paper of Avilés, Rosendal, Taylor,
+and Tradacete (Theorem 1.18 and Remark 3.2 of {cite}`AvilesRosendalTaylorTradacete2026`).
 
 [](#sec-cc-adjoint-profiles) rests on theorems of Ostrovskii: the dual of a separable
 nonquasireflexive space has total subspaces of every countable successor order (unnumbered
@@ -4647,7 +4655,8 @@ of Fonf, Lajara, Troyanski, and Zanco (Theorem 2.2, pp. 205–206 of
 {cite}`FonfLajaraTroyanskiZanco2019`), and also of a result of Jiménez-Sevilla, Lajara, and
 Ruiz-Risueño (Corollary 4.11, p. 25 of {cite}`JimenezSevillaLajaraRuizRisueno2026`). James's space
 comes from the example on p. 523 of {cite}`James1950`, and the bounded biorthogonal systems from
-{cite}`OvsepianPelczynski1975`; see Theorem 1.f.4, pp. 44–46 of {cite}`LindenstraussTzafriri1977`.
+Theorem 1, p. 149 of {cite}`OvsepianPelczynski1975`; see also Theorem 1.f.4, pp. 44–46 of
+{cite}`LindenstraussTzafriri1977`.
 
 The results on canonical models as Solecki subspaces, on closed ranges, phantom lengths, nuclear
 operators, the fixed James-space sum, bounded sets, projections, Schauder bases, and adjoint

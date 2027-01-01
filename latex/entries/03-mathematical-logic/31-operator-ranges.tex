@@ -4427,20 +4427,19 @@ this copy of $\ell^1$.
 
 \history
 
-Which Borel classes the linear subspaces of Banach spaces can have was asked in the early years of
-Studia Mathematica \cite[p.~189]{Klee1958}. Mazur and Sternbach proved in 1933 that a linear
-$G_\delta$ subset of a Banach space is closed, and that every infinite-dimensional Banach space has
-a linear subspace which is the intersection of an $F_\sigma$ and a $G_\delta$ set without being an
-$F_\sigma$ set \cite{MazurSternbach1933}. Banach reports both results in his book, and adds that
-Mazur and he had found in every such space a linear subspace which is an $F_{\sigma\delta}$ but not
-a $G_{\delta\sigma}$ set \cite[p.~235]{Banach1932}. The book also contains the criterion for closed
-ranges of Lemma~\ref{lem:cc-closed-image} \cite[Chapter~III, Theorems~1 and~5, pp.~36
-and~41]{Banach1932} and the coefficient space of a basis \cite[pp.~110--111]{Banach1932}. Klee
-answered in 1958 the question of Mazur and Sternbach whether there are subspaces of arbitrarily
-high class: in an infinite-dimensional separable Banach space there are dense linear subspaces of
-every additive class that are not of the multiplicative class of the same index \cite[Theorem~A,
-p.~189]{Klee1958}. According to a note added in proof there, Banach had announced an affirmative
-answer in 1940, and Mazur had presented a proof in 1957.
+Which Borel classes the linear subspaces of Banach spaces can have was asked in the early years of Studia
+Mathematica \cite[p.~189]{Klee1958}. Mazur and Sternbach proved in 1933 that a linear $G_\delta$ subset of a
+Banach space is closed, and that every infinite-dimensional Banach space has a linear subspace which is the
+intersection of an $F_\sigma$ and a $G_\delta$ set without being an $F_\sigma$ set \cite[pp.~48
+and~50--51]{MazurSternbach1933}. Banach reports both results in his book, and adds that Mazur and he had
+found in every such space a linear subspace which is an $F_{\sigma\delta}$ but not a $G_{\delta\sigma}$ set
+\cite[p.~235]{Banach1932}. The book also contains the criterion for closed ranges of
+Lemma~\ref{lem:cc-closed-image} \cite[Chapter~III, Theorems~1 and~5, pp.~36 and~41]{Banach1932} and the
+coefficient space of a basis \cite[pp.~110--111]{Banach1932}. Klee answered in 1958 the question of Mazur
+and Sternbach whether there are subspaces of arbitrarily high class: in an infinite-dimensional separable
+Banach space there are dense linear subspaces of every additive class that are not of the multiplicative
+class of the same index \cite[Theorem~A, p.~189]{Klee1958}. According to a note added in proof there, Banach
+had announced an affirmative answer in 1940, and Mazur had presented a proof in 1957.
 
 The images of separable Fr\'echet spaces, the Fr\'echet subspaces of this page, were studied by Saint
 Raymond in a paper of 1976, under the name of spaces with a separable model \cite[Definition~1 and
@@ -4461,7 +4460,11 @@ closed-sum criterion \eqref{eq:cc-additive-closed-sum} is \cite[Remark~1.6(4), p
 of Fr\'echet spaces see \cite[p.~38]{BDP2000}. They also listed the classes that occur in a fixed Banach
 space \cite[Theorems~2.6--2.8 and Proposition~2.10]{BDP2000}, except $D(\boldsymbol\Pi^0_{1+\lambda+1})$
 with $\lambda$ zero or a limit. The case $\lambda=0$ was known to them; the others are their
-\cite[Question~2.11, p.~47]{BDP2000}.
+\cite[Question~2.11, p.~47]{BDP2000}. Lemma~\ref{lem:cc-additive-uniqueness} follows from a theorem that
+Kindermann and Hofmann credit to Barnes and to Embry: for bounded operators $A\colon X\to Y$ and
+$B\colon X\to Z$ between Banach spaces, the range of $B^*$ is contained in that of $A^*$ if and only if there is
+a constant $C$ with $\|Bx\|\leq C\|Ax\|$ for all $x$ (\cite{Embry1973}; see \cite[Theorem~7.4(1),
+p.~13]{KindermannHofmann2025}).
 
 Ding and Gao, who speak of SB subspaces \cite[Theorem~1.1]{DingGao2008}, and Malicki, who speaks of
 Polishable subspaces \cite[Corollary~4]{Malicki2008}, came to the subject from Polishable subgroups. In
@@ -4506,12 +4509,15 @@ question of Ding \cite[Question~6.5]{Ding2017}. Ma showed that $E_{c_0}$ is mini
 and one implication of Theorem~\ref{thm:cc-schauder-c0-criterion} is a case of Ma's results
 \cite[Theorems~1.1 and~1.3]{Ma2017}; for unconditional bases Ding had obtained the theorem from a theorem of
 James \cite[p.~1479]{Ding2017}. The relation $E_{\mathrm{conv}}$ is the relation of Ding and Zheng
-\cite{DingZheng2025}. The space $B_\infty$ is that of Ghoussoub and Maurey \cite{GhoussoubMaurey1985} and of
-their paper with Schachermayer \cite{GhoussoubMaureySchachermayer1987}; Banakh recalls its construction and
-its properties from them \cite[pp.~28--30]{Banakh2000WeakBalls}. For weak unit balls and the James tree
-space see also \cite[Theorem~1.27(3), p.~23]{Banakh2000WeakBalls} and \cite[Section~3.1 and
-Theorem~3.7]{ArgyrosGonzalezMotakis2026}, and for filter bases the paper of Avil\'es, Rosendal, Taylor, and
-Tradacete \cite[Theorem~1.18 and Remark~3.2]{AvilesRosendalTaylorTradacete2026}.
+\cite{DingZheng2025}. Ghoussoub and Maurey constructed the space $JT_\infty$ in 1985, and proved that its
+predual $B_\infty$ fails the point of continuity property (\cite{GhoussoubMaurey1985}; see
+\cite[Section~4.d.3, p.~227]{FetterGamboadeBuen1997}). In a paper of 1987 with Schachermayer they proved
+that $B_\infty$ has a weaker property, the convex point of continuity property
+(\cite{GhoussoubMaureySchachermayer1987}; see \cite[Section~4.d.3, p.~228]{FetterGamboadeBuen1997}). Banakh
+recalls the construction and these properties \cite[pp.~28--30]{Banakh2000WeakBalls}. For weak unit balls
+and the James tree space see also \cite[Theorem~1.27(3), p.~23]{Banakh2000WeakBalls} and \cite[Section~3.1
+and Theorem~3.7]{ArgyrosGonzalezMotakis2026}, and for filter bases the paper of Avil\'es, Rosendal, Taylor,
+and Tradacete \cite[Theorem~1.18 and Remark~3.2]{AvilesRosendalTaylorTradacete2026}.
 
 Section~\ref{sec:cc-adjoint-profiles} rests on theorems of Ostrovskii: the dual of a separable
 nonquasireflexive space has total subspaces of every countable successor order \cite[unnumbered theorem,
@@ -4531,8 +4537,8 @@ operators for real spaces, with avoidance of given operator ranges
 theorem of Fonf, Lajara, Troyanski, and Zanco \cite[Theorem~2.2,
 pp.~205--206]{FonfLajaraTroyanskiZanco2019}, and also of a result of Jim\'enez-Sevilla, Lajara, and
 Ruiz-Risue\~no \cite[Corollary~4.11, p.~25]{JimenezSevillaLajaraRuizRisueno2026}. James's space comes from
-\cite[Example, p.~523]{James1950}, and the bounded biorthogonal systems from \cite{OvsepianPelczynski1975};
-see \cite[Theorem~1.f.4, pp.~44--46]{LindenstraussTzafriri1977}.
+\cite[Example, p.~523]{James1950}, and the bounded biorthogonal systems from \cite[Theorem~1,
+p.~149]{OvsepianPelczynski1975}; see also \cite[Theorem~1.f.4, pp.~44--46]{LindenstraussTzafriri1977}.
 
 The results on canonical models as Solecki subspaces, on closed ranges, phantom lengths, nuclear operators,
 the fixed James-space sum, bounded sets, projections, Schauder bases, and adjoint ranges come, where no

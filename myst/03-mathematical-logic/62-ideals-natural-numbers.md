@@ -846,13 +846,19 @@ called Polishable.
 Just and Krawczyk studied the quotients of $\mathcal{P}(\mathbb{N})$ by the density-zero ideal and
 by other ideals from number theory (pp. 411–412 of {cite}`JustKrawczyk1984`). Kechris asked
 whether the density-zero ideal is $\boldsymbol{\Pi}^0_3$-complete, and Ki and Linton proved this
-in 1994 (Theorem 3, p. 169 of {cite}`KiLinton1994`). Freedman and Sember proved in 1981 that the
-sets of density zero form a P-ideal, for the density given by any nonnegative regular matrix; they
-speak of an additivity property (Proposition 3.2, pp. 298–299 of {cite}`FreedmanSember1981`).
-Farah obtains the density-zero ideal from the lower semicontinuous submeasure of the proof above
-(Lemma 1.2.2, p. 7, and pp. 8–9 of {cite}`Farah2000`). Van Engelen reports that Lutzer, van Mill,
-and Pol, and then Calbrix, constructed filters of high Borel complexity, and that Zafrany studied
-the Borel classes of natural ideals (p. 177 of {cite}`VanEngelen1994`). That
+in 1994 (Theorem 3, p. 169 of {cite}`KiLinton1994`). Buck spoke in 1946 of the ideal of the sets
+of density zero (p. 574 of {cite}`Buck1946`). That it is a P-ideal follows from a theorem of the
+same paper: for sets $A_1\subseteq A_2\subseteq\cdots$ of positive integers there is a set that
+contains each $A_n$ up to a finite set, and whose upper density is the limit of the upper
+densities of the $A_n$ (Theorem 9 and its Corollary, p. 573 of {cite}`Buck1946`). Freedman and
+Sember proved in 1981 that the sets of density zero form a P-ideal also for the density given by
+any nonnegative regular matrix; they speak of an additivity property (Proposition 3.2, pp. 298–299
+of {cite}`FreedmanSember1981`). Farah obtains the density-zero ideal from the lower semicontinuous
+submeasure of the proof above (Lemma 1.2.2, p. 7, and pp. 8–9 of {cite}`Farah2000`). In 1985
+Lutzer, van Mill, and Pol used filters to construct function spaces of arbitrarily high Borel
+class (Theorems 2.1 and 3.1, pp. 122–125 of {cite}`LutzerVanMillPol1985`). Van Engelen reports
+that Calbrix then constructed filters of high Borel complexity, and that Zafrany studied the Borel
+classes of natural ideals (p. 177 of {cite}`VanEngelen1994`). That
 $\mathrm{Fin}\otimes\mathrm{Fin}$ is not $\boldsymbol{\Pi}^0_4$ also follows from the rank that
 Debs and Saint Raymond attached in 2009 to every analytic filter (Theorems 6.5 and 9.1, pp.
 203–204 and 208 of {cite}`DebsSaintRaymond2009`). The P$^+$-ideals appear in Grigorieff's paper of
