@@ -26,7 +26,7 @@ orthogonality of characters ({prf:ref}`lem-orthogonality-of-characters-compact`)
 ({prf:ref}`def-absolutely-convergent-fourier-series`); functions with nonnegative Fourier coefficients that vanish off a given neighbourhood
 of $0$ ({prf:ref}`lem-positive-definite-bumps`); the Rudin–Shapiro polynomials ({prf:ref}`lem-rudin-shapiro-polynomials`) and continuous
 functions whose Fourier series do not converge absolutely ({prf:ref}`cor-absolute-convergence-proper`); the Fejér kernel
-({prf:ref}`ex-fejer-kernel`) and Fejér's theorem ({prf:ref}`thm-fejer-theorem`); sets without relations of small height
+({prf:ref}`ex-fejer-kernel`) and an estimate for Fejér means of period one ({prf:ref}`thm-fejer-theorem`); sets without relations of small height
 ({prf:ref}`def-height-independent-set`, {prf:ref}`prop-height-independent-sets`, and {prf:ref}`rem-degrees-of-independence`); Riesz products
 along the powers of an integer ({prf:ref}`ex-riesz-products-powers`); and the elements of a compact abelian group whose multiples are dense
 ({prf:ref}`prop-dense-multiples-compact-abelian`).
@@ -578,50 +578,69 @@ $$
 i,i'<H}e((i-i')t)$, and for $|j|<H$ there are $H-|j|$ pairs $(i,i')$ with $i-i'=j$. The coefficients are the Fourier coefficients by
 {prf:ref}`lem-orthogonality-of-characters-compact`(3). For $H=1$ the numbers $\widehat{K_1}(\pm1)=0=1-\frac11$ fit the formula.
 
-(2) The first claim is clear. For $s\notin\mathbb{Z}$ the geometric series gives
+(2) Write $K_N^{(2\pi)}$ for the kernel of {prf:ref}`def-fejer-kernel`. Put $H=N+1$ and $x=2\pi s$ for $s\in\mathbb{R}$.
+Then $e(j(s+\mathbb{Z}))=e^{ijx}$ and $|j|<H$ means $|j|\le N$. Thus (1) gives
 
 $$
-\Bigl|\sum_{j=0}^{H-1}e^{2\pi ijs}\Bigr|=\Bigl|\frac{e^{2\pi iHs}-1}{e^{2\pi is}-1}\Bigr|=\Bigl|\frac{\sin(\pi Hs)}{\sin(\pi s)}\Bigr| .
+K_H(s+\mathbb{Z})=K_N^{(2\pi)}(2\pi s).
 $$
+
+The two formulas in (2) follow from {prf:ref}`prop-fejer-kernel`(1), including the value $H$ at the identity.
 :::
 
-:::{prf:theorem} Fejér's theorem
+:::{prf:theorem} Fejér means of period one
 :label: thm-fejer-theorem
 
-Let $f\colon\mathbb{T}\to\mathbb{C}$ be continuous, and for $H\geq1$ let
+Let $f\colon\mathbb{T}\to\mathbb{C}$ be continuous. For each integer $H\geq1$ let
 
 $$
 \sigma_Hf(t)=\sum_{|j|<H}\Bigl(1-\frac{|j|}H\Bigr)\widehat f(j)e(jt)\qquad(t\in\mathbb{T}),
 $$
 
-which is the arithmetic mean of the partial sums $\sum_{|j|\le n}\widehat f(j)e(jt)$ with $0\le n<H$. Then
-$\sigma_Hf(t)=\int_{\mathbb{T}}f(t-s)K_H(s)\,dm(s)$, where $m$ is the normalised Haar measure of $\mathbb{T}$, and
-$\|\sigma_Hf\|_\infty\le\|f\|_\infty$. If $f$ is real and $a\le f\le b$, then $a\le\sigma_Hf\le b$. For $H\to\infty$ the functions
-$\sigma_Hf$ converge uniformly to $f$.
+the arithmetic mean of the partial sums $\sum_{|j|\le n}\widehat f(j)e(jt)$ for $0\le n<H$. For normalised Haar measure $m$ we have
+
+$$
+\sigma_Hf(t)=\int_{\mathbb{T}}f(t-s)K_H(s)\,dm(s),\qquad
+\|\sigma_Hf\|_\infty\le\|f\|_\infty.
+$$
+
+For every trigonometric polynomial $p(t)=\sum_{|j|\le n}a_je(jt)$ with $n<H$,
+
+$$
+\|\sigma_Hf-f\|_\infty\le 2\|f-p\|_\infty+\frac1H\sum_{|j|\le n}|j|\,|a_j|.
+$$
+
+In particular $\sigma_Hf\to f$ uniformly. If $f$ is real and $a\le f\le b$, then $a\le\sigma_Hf\le b$.
 :::
 
 :::{prf:proof}
-The partial sum with the number $n$ contains the term with the index $j$ if and only if $|j|\le n$, and this holds for $H-|j|$ of the
-numbers $n=0,\dots,H-1$ if $|j|<H$. This is the claim on arithmetic means. The substitution $r=t-s$, which preserves $m$
-({prf:ref}`prop-haar-measure-compact-abelian`(1)), gives
+Each frequency $j$ with $|j|<H$ occurs in $H-|j|$ of the $H$ partial sums. To compare their mean with
+{prf:ref}`def-fejer-kernel`, put $g(x)=f(x/(2\pi)+\mathbb{Z})$. By {prf:ref}`ex-characters-of-tori`(2)
+and {prf:ref}`def-fourier-series`, the change of variable $x=2\pi s$ takes $ds$ to $dx/(2\pi)$
+and gives $\widehat g(j)=\widehat f(j)$.
+Writing $\sigma_N^{(2\pi)}$ for the average of the partial sums through degree $N$, we have for $H=N+1$
 
 $$
-\int f(t-s)e(js)\,dm(s)=\int f(r)e(j(t-r))\,dm(r)=\widehat f(j)e(jt) .
+\sigma_Hf(s+\mathbb{Z})=(\sigma_N^{(2\pi)}g)(2\pi s).
 $$
 
-We multiply by $1-|j|/H$, add, and use {prf:ref}`ex-fejer-kernel`(1). This gives the formula with the kernel. Since $K_H\geq0$ and $\int
-K_H\,dm=1$, the number $\sigma_Hf(t)$ is an average of values of $f$. This gives the two estimates.
+The convolution formula follows from {prf:ref}`prop-fejer-kernel`(3) and {prf:ref}`ex-fejer-kernel`.
+Here $s\mapsto t-s$ preserves $m$ by {prf:ref}`prop-haar-measure-compact-abelian`(1), so the same integral equals
+$\int_{\mathbb{T}}f(s)K_H(t-s)\,dm(s)$. The kernel is nonnegative with integral one, which gives the norm bound.
+The order bounds and uniform convergence are precisely {prf:ref}`thm-fejer-uniform-summability`(1) in these coordinates.
+Parts (2) and (3) of that theorem give convergence in $L^p$ for $1\le p<\infty$ and convergence to the midpoint
+of the one-sided limits for $L^1$ functions wherever both limits exist.
 
-Let $\varepsilon>0$, and let $p=\sum_{|j|\le n}a_je(j\,\cdot\,)$ be a trigonometric polynomial with $\|f-p\|_\infty<\varepsilon$
-({prf:ref}`thm-trigonometric-polynomials-dense`(1)). By {prf:ref}`lem-orthogonality-of-characters-compact`(3) $\widehat p(j)=a_j$ for
-$|j|\le n$ and $\widehat p(j)=0$ for $|j|>n$, and so $\|\sigma_Hp-p\|_\infty\le\sum_{|j|\le n}\frac{|j|}H|a_j|$ for $H>n$, which converges
-to $0$ for $H\to\infty$. Since $\sigma_H$ is linear,
+For the polynomial estimate, {prf:ref}`lem-orthogonality-of-characters-compact`(3) gives
 
 $$
-\|\sigma_Hf-f\|_\infty\le\|\sigma_H(f-p)\|_\infty+\|\sigma_Hp-p\|_\infty+\|p-f\|_\infty\le2\varepsilon+\|\sigma_Hp-p\|_\infty,
+\sigma_Hp(t)-p(t)=-\frac1H\sum_{|j|\le n}|j|a_je(jt).
 $$
 
-and the right side is less than $3\varepsilon$ if $H$ is large.
+Apply the norm bound to $f-p$ and the triangle inequality to
+$\sigma_H(f-p)+(\sigma_Hp-p)+(p-f)$. This also proves uniform convergence directly.
+Choose $p$ by {prf:ref}`thm-trigonometric-polynomials-dense`(1) so that $2\|f-p\|_\infty$ is as small as desired,
+then let $H$ tend to infinity with $p$ fixed.
 :::
 
 (sec-height-independence-riesz-products)=
@@ -878,11 +897,11 @@ of the numbers $b_1,\dots,b_d$ is not $0$, and (1) fails.
 
 % history
 
-Fejér proved in 1904 that the arithmetic means of the partial sums of the Fourier series of a continuous periodic function converge
-uniformly to the function, and more generally that they converge at each point of continuity of an integrable function that becomes infinite
-at only finitely many points (pp. 59–60 of {cite}`Fejer1904`). He wrote the means as integrals against the kernel of
-{prf:ref}`ex-fejer-kernel` and noted that they stay between the bounds of the function, because the kernel is nonnegative and has integral
-one (p. 60 of {cite}`Fejer1904`).
+Fejér considered integrable real functions that become infinite at only finitely many points.
+At a point of continuity or a jump he obtained the mean of the two one-sided limits (p. 59 of {cite}`Fejer1904`).
+For continuous periodic functions he proved uniform convergence. His integral formula gives the order bounds (p. 60 of {cite}`Fejer1904`).
+With $n=H$ and $s=\beta/\pi$, the kernel measure in his integral becomes $K_H(s)\,ds$ with the kernel of
+{prf:ref}`ex-fejer-kernel`. The sign of the shift is immaterial since the kernel is even.
 
 The multiples of a point of a torus are dense if its coordinates satisfy no integral relation. Weyl described this in 1916 as a famous
 approximation theorem of Kronecker {cite:p}`Kronecker1884`, which dates from 1884, and sharpened it: the multiples are uniformly distributed
@@ -934,6 +953,8 @@ Fourier series with summable coefficients. For compact groups with a family of c
 density of the trigonometric polynomials, the uniqueness for continuous functions, and the inversion formula for summable coefficients in
 `TauCeti/Analysis/Fourier/CompactAbelian.lean`. It also has the uniqueness of the transform of finite positive measures
 (`TauCeti/Analysis/Fourier/Pontryagin/Uniqueness.lean`) and the Riemann–Lebesgue lemma for the circle
-(`TauCeti/Analysis/Fourier/RiemannLebesgue.lean`). The Fejér kernel is in `TauCeti/Analysis/Fourier/Fejer.lean`, and Kronecker's theorem is
+(`TauCeti/Analysis/Fourier/RiemannLebesgue.lean`). The Fejér kernel is in `TauCeti/Analysis/Fourier/Fejer.lean`. Its order is $H$ here, or $N+1$ when the last partial sum has degree $N$.
+The linked declarations concern the kernel. They do not prove the approximation estimate or convergence of the means.
+Kronecker's theorem is
 in `TauCeti/NumberTheory/DiophantineApproximation/Kronecker.lean`. The code has no Banach algebra $A(G)$, no Rudin–Shapiro polynomials, no
 independence of height $H$ for $H\geq2$, and no Riesz products.

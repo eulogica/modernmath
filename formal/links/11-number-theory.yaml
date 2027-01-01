@@ -2572,6 +2572,40 @@ ex:dual-lattices:
       integers in (3) is its inverse.
     checked: 2026-12-27
 
+def:littlewood-cyclotomic-part:
+  - decl: [Polynomial.cyclotomic, Polynomial.int_cyclotomic_spec]
+    match: partial
+    note: >-
+      The first notion only. Polynomial.cyclotomic m R is defined over
+      every ring R, with the value 1 for m = 0. The second declaration
+      says that the polynomial over ℤ is monic and that its image over ℂ
+      is the product of the factors x − ζ over the primitive m-th roots
+      of unity ζ. The cyclotomic part of a polynomial has no name in
+      Mathlib.
+    checked: 2026-12-29
+
+thm:littlewood-cyclotomic-polynomials:
+  - decl: [Polynomial.int_cyclotomic_spec, Polynomial.cyclotomic.irreducible_rat, Polynomial.natDegree_cyclotomic, Polynomial.prod_cyclotomic_eq_X_pow_sub_one]
+    match: partial
+    note: >-
+      In this order: the integral polynomial whose image over ℂ is Φ_m,
+      the irreducibility over ℚ, the degree φ(m), and the product
+      formula. The last two hold over every nontrivial ring and over
+      every commutative ring. That Φ_m is reciprocal was not found in
+      Mathlib at this commit, but it is in Tau Ceti.
+    checked: 2026-12-29
+  - decl: Polynomial.reverse_cyclotomic
+    source: tauceti
+    match: partial
+    note: >-
+      Φ_m is reciprocal for m ≠ 1, over every ring: the polynomial with
+      the reversed coefficients is Φ_m itself, so Φ_m(0) = 1 for m ≥ 2,
+      and this is also its monic reversal. The case m = 1 is excluded,
+      because the reversal of x − 1 is −(x − 1);
+      Definition~\ref{def:littlewood-reversal} counts this polynomial as
+      reciprocal.
+    checked: 2026-12-29
+
 def:prime-counting-function:
   - decl: [Nat.primeCounting, Nat.prime_nth_prime, "Nat.primeCounting'_nth_eq"]
     match: definition

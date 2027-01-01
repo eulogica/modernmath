@@ -861,8 +861,9 @@ class Vault:
                 # decl_url: the documentation, or the source of a library without
                 # documentation pages, such as ModernMath's own code.
                 decls = ", ".join(f"[`{x}`]({mm.formal.decl_url(l['source'], x)})" for x in l["decls"])
-                items.append(f"{src['name']} {decls} ({l['match']})")
-            parts.append("**Formalised** " + "; ".join(items))
+                warning = ", does not certify the result" if l["source"] == "paperformalizer" else ""
+                items.append(f"{src['name']} {decls} ({l['match']}{warning})")
+            parts.append("**Lean links** " + "; ".join(items))
         flag = mm.flags.get(label)
         if flag:
             parts.insert(0, f"**Flag** {STATUS_WORD[flag]}")

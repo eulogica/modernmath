@@ -176,6 +176,7 @@ $$
 M=\sum_{j=1}^p\beta_jP_{W_j},\qquad\beta_j=\lambda_j-\lambda_{j+1}>0,\qquad\sum_{j=1}^p\beta_jn_j=\operatorname{tr}M=\sum_H\alpha_H=1 .
 $$
 
+Use volume factor $1$ on a zero-dimensional block and append zeros to each list of singular values as needed.
 For a subspace $W$ of dimension $n\ge1$ and a linear map $\Phi$ defined on $W$, let $\delta_W(\Phi)=\det(Y^{\mathsf T}\Phi^{\mathsf T}\Phi
 Y)^{1/2}$ for a matrix $Y$ whose columns form an orthonormal basis of $W$; it does not depend on $Y$, it is the product of the singular
 values of $\Phi|_W$, and $\delta_W(\Phi'\Phi)=\delta_{\Phi W}(\Phi')\delta_W(\Phi)$ if $\Phi$ is injective on $W$. If $C'\in\mathcal{C}$
@@ -189,7 +190,7 @@ then, since $D/(\mathrm{e}u)>1$, the arithmetic and geometric mean inequality ({
 compression of $A^{-1}C'A^{-1}$ to $W_j$ gives $\operatorname{tr}(P_{W_j}A^{-1}C'A^{-1})\ge n_j\delta_{W_j}(\Phi)^{2/n_j}>n_j$, and
 $\operatorname{tr}(MA^{-1}C'A^{-1})>\sum_j\beta_jn_j=1$, against {eq}`eq-dual-weights`. We construct such a $C'$.
 
-*Step 5: the competitor.* Fix $T\in\mathcal{T}_m$ with $R(TL)=D$; it is injective on $\operatorname{span}L$. For $i\ge0$ let $V_i$ be
+*Step 5: the competitor.* Choose $T\in\mathcal{T}_m$ with $\rho_L(T)=D$. Since $D>0$, the map $T$ is injective on $\operatorname{span}L$ and $R(TL)=D$. For $i\ge0$ let $V_i$ be
 $\operatorname{span}H_j$ for the largest $j$ with $n_j<2^{i+1}$, and $V_i=\{0\}$ if there is no such $j$; let $V_i=\{0\}$ for $i<0$. Let
 $S_i$ be the set of the coordinates $k$ such that $x_k\neq0$ for some $x\in V_i$, so that $S_i=\operatorname{supp}H_j$ and, by
 {eq}`eq-tight-support`, $|S_i|\le u^2\dim V_i<D^22^{i+1}$. The spaces $V_i$ and the sets $S_i$ increase with $i$. Let $E_i$ be the
@@ -254,7 +255,9 @@ $$
 \prod_{i=0}^k\prod_{q=1}^{m_i}\sigma_q(Z_i)=\delta_W(TA^{-1})=\frac{\delta_V(T)}{\delta_V(A)}=\frac{\det TH_j}{\det AH_j}\ge\frac{D^n}{u^n},
 $$
 
-because $\det TH_j\ge R(TL)^n=D^n$ and $\det AH_j=u^n$; in particular every $Z_i$ is invertible. By the arithmetic and geometric mean
+because $\det TH_j\ge R(TL)^n=D^n$ and $\det AH_j=u^n$. Each $Z_i$ is an isomorphism onto its corresponding image increment.
+For $i=k$ this increment is $TV\cap(TV_{k-1})^\perp$, which can be a proper subspace of $E_k$.
+The projection $Q_k$ still acts on the entire space $E_k$. By the arithmetic and geometric mean
 inequality, $\prod_{q\le a_i}\sigma_q(Z_i)\le(h_i/a_i)^{a_i/2}$ with $h_i=\|Z_i\|_{\mathrm{HS}}^2$ if $a_i\ge1$. Since $A^{-1}F_i\subseteq
 V_i$, {prf:ref}`prop-hilbert-schmidt-norm`(3) gives $h_i=\|T_iA^{-1}|_{F_i}\|_{\mathrm{HS}}^2\le|S_i|<D^22^{i+1}$, and $\sum_{i\le
 k}h_i<4D^22^k\le b^2n$. By {eq}`eq-defect-dimension`, $a'=\sum_{i\le k}a_i<8D^22^k/b^8\le2n/b^6$. If $a'\ge1$, the concavity of the
@@ -351,7 +354,7 @@ $h'(s)=\langle\nabla\phi(P(w+sv)),J(w+sv)v\rangle$, while $h$ is continuous and 
 points ({prf:ref}`thm-integration-by-parts-on-an-interval`), with $\varphi'(s)=-s\varphi(s)$, and passage to the limit at $\pm\infty$ give
 $\int h(s)s\varphi(s)\,ds=\int h'(s)\varphi(s)\,ds$. Integrating over $w$ ({prf:ref}`thm-fubini`) gives {eq}`eq-projected-ibp`.
 
-*Step 4: one smoothing step.* Let $p$ be smooth with compact support in $K$, $\int p=1$, and $I(p)<\infty$; let $Y$ have the density $p$ and
+*Step 4: one smoothing step.* Let $p\ge0$ be smooth with compact support in $K$, $\int p=1$, and $I(p)<\infty$; let $Y$ have the density $p$ and
 be independent of $Z$, and let $W=\frac12(PZ+Y)$. Let $\nu$ be the law of $PZ$. By {prf:ref}`thm-tonelli` and the substitution $y=2w-x$, $W$
 has the density $q(w)=2^m\int p(2w-x)\,d\nu(x)$, which is smooth by {prf:ref}`thm-integrals-with-parameter`, and $q(w)=0$ for $w\notin K$,
 since $2w-x\in K$ and $x\in K$ imply $w\in K$. Let $\phi$ be smooth with compact support and $v\in\mathbb{R}^m$, and write $u=(I-J(Z))v$.
@@ -364,7 +367,8 @@ $$
 \end{aligned}
 $$
 
-where $\nabla\log p=\nabla p/p$ on $\{p>0\}$, which contains $Y$ almost surely. Hence
+where $\nabla\log p=\nabla p/p$ on $\{p>0\}$, which contains $Y$ almost surely.
+Set the score to zero elsewhere. Since $p$ is nonnegative, $\nabla p=0$ on its zero set, so $p\nabla\log p=\nabla p$ everywhere with this convention. Hence
 
 $$
 \int\phi\,\partial_vq\,dw=-\mathbb{E}[\partial_v\phi(W)]=\mathbb{E}[\phi(W)\rho],\qquad\rho=-2\langle Z,v\rangle+2\langle\nabla\log p(Y),u\rangle .
@@ -392,8 +396,8 @@ r,W\rangle^2/16}\le\frac12(\frac53+M(p))$; thus $M(q)\le2$ if $M(p)\le2$.
 
 *Step 5: iteration.* By {prf:ref}`prop-smooth-bump-functions`(2) there is a smooth $\beta\ge0$, not identically zero, vanishing outside the
 ball $\{|y|\le1/\sqrt2\}$, which lies in $K$ because $|\langle a_i,y\rangle|\le\sqrt2|y|\le1\le l$. Let $p_0=\beta^2/\int\beta^2$. Then
-$(\partial_vp_0)^2/p_0=4(\partial_v\beta)^2/\int\beta^2$, so $I(p_0)<\infty$, and $M(p_0)\le e^{1/16}\le2$, since $|\langle r,y\rangle|\le1$
-on the ball. Let $p_{k+1}$ be the density $q$ that Step 4 makes from $p_k$. By {eq}`eq-fisher-step` and induction, $I(p_k)\le8+2^{-k}I(p_0)$
+$(\partial_vp_0)^2/p_0=4(\partial_v\beta)^2/\int\beta^2$ on $\{p_0>0\}$, so $I(p_0)<\infty$, and $M(p_0)\le e^{1/16}\le2$, since $|\langle r,y\rangle|\le1$
+on the ball. At each step use a fresh standard Gaussian independent of the current input. Let $p_{k+1}$ be the density $q$ that Step 4 makes from $p_k$. By {eq}`eq-fisher-step` and induction, $I(p_k)\le8+2^{-k}(I(p_0)-8)$
 and $M(p_k)\le2$. Choose $k$ with $2^{-k}I(p_0)\le1$, and let $p=p_k$. This gives (1) and (2).
 
 *Step 6: the square root.* Let $c$ be an upper bound for the second derivatives $|\partial_v\partial_vp|$, $|v|=1$. By
@@ -809,20 +813,24 @@ random point is the nearest point of a convex body to a Gaussian vector, whose d
 {cite}`LetwinReisRothvoss2026`). {prf:ref}`lem-clipped-gaussian` follows this pattern.
 
 A preprint of Lupini of December 2026, which has not been refereed and declares the use of artificial intelligence in developing and
-checking its proofs, introduces the optimised determinant and proves the bound of {prf:ref}`thm-optimised-metric-radius`, with the same
-constant, together with its consequence for one rotation and for one rotation with a phase shift (Section 5.3 and Theorem 5.6 of
-{cite}`LupiniSidon2026`). The metric of {prf:ref}`lem-truncated-metric`, the density of {prf:ref}`lem-clipped-gaussian`, the dyadic tree
-lattices of {prf:ref}`ex-dyadic-tree-lattice`, and the sets of integers of {prf:ref}`prop-optimised-metric-sharp` come from its Sections
-5.3.1, 5.3.2, and 5.3.3 (Sections 5.3.1–5.3.3 of {cite}`LupiniSidon2026`). The probability measures of {prf:ref}`thm-law-on-representatives`
-and their centred form with directional moments, {prf:ref}`thm-centred-law-optimised-metric`, are its Theorem 5.7 and Section 5.4.1 (Theorem
-5.7 and Section 5.4.1 of {cite}`LupiniSidon2026`). These results are due to Lupini.
+checking its proofs, introduces the optimised determinant and proves the bound of {prf:ref}`thm-optimised-metric-radius`, before rounding the constant, together with its consequence for one rotation and for one rotation with a phase shift (Section 5.3 and Theorem 5.6 of
+{cite}`LupiniSidon2026`). The metric of {prf:ref}`lem-truncated-metric`, the dyadic tree lattices of
+{prf:ref}`ex-dyadic-tree-lattice`, and the sets of integers of {prf:ref}`prop-optimised-metric-sharp`
+come from the preprint (Sections 5.3.1 and 5.3.3 of {cite}`LupiniSidon2026`).
+The density of {prf:ref}`lem-clipped-gaussian` combines the energy estimate with the iteration for exponential moments
+and the projection used for directional estimates (Section 5.3.2, proof of Theorem 5.7, and Section 5.4.1 of {cite}`LupiniSidon2026`).
+Theorem 5.7 of the preprint gives the coordinate bounds without prescribing the mean.
+Section 5.4.1 supplies the centring in {prf:ref}`thm-law-on-representatives` and the directional estimates
+of {prf:ref}`thm-centred-law-optimised-metric` (Theorem 5.7 and Section 5.4.1 of {cite}`LupiniSidon2026`).
+These results are due to Lupini.
 
 The proofs on this page follow the preprint with these changes. The preprint proves Theorem 5.6 with a coordinatewise truncation of a
 Gaussian vector in the metric $A$ and passes to the nearest-point projection for the directional moments of Section 5.4.1; here the
 projection is used throughout, and its exponential moments are derived from the Gaussian concentration inequality of
-{prf:ref}`lem-gaussian-concentration` instead of the interpolation argument of the preprint. The density of small Fisher information is
-obtained, as in the proof of Theorem 5.7 of the preprint, by an iteration that keeps the moment bound, rather than by the passage to the
-infimum of its Section 5.3.2. The constant $\sqrt{10}$ of {prf:ref}`lem-weighted-representatives`, and with it the constants of
+{prf:ref}`lem-gaussian-concentration` instead of the interpolation argument of the preprint. Section 5.3.2 of the preprint takes the infimum of the directional information for the radius bound.
+That argument needs only the energy estimate. Section 5.4 starts a fresh iteration to control exponential moments as well.
+Here a single projected Gaussian construction gives both estimates.
+The constant $\sqrt{10}$ of {prf:ref}`lem-weighted-representatives`, and with it the constants of
 {prf:ref}`thm-centred-law-optimised-metric` and {prf:ref}`thm-law-on-representatives`, and the constants of
 {prf:ref}`cor-rotations-optimised-metric` and {prf:ref}`prop-optimised-metric-sharp`, are computed here; the preprint states these results
 with absolute constants. The preprint also states that the sets of integers of the sharpness construction can be taken positive and
@@ -833,9 +841,12 @@ quasi-independent; this is not reproduced.
 Mathlib proves the existence of the nearest point of a complete convex set and its characterisation by the variational inequality, which are
 used for the projection in {prf:ref}`lem-clipped-gaussian`, in `Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean`, and
 Rademacher's theorem, which gives the gradients of the Lipschitz functions on this page almost everywhere, in
-`Mathlib/Analysis/Calculus/Rademacher.lean`. Tau Ceti has, in `TauCeti/InformationTheory/FisherInformation/Basic.lean`, the Fisher
-information $\int|\nabla p|^2/p$ of a positive density, the trace of the quadratic form that {prf:ref}`lem-clipped-gaussian`(1) bounds. It
-proves the Gaussian concentration inequality of {prf:ref}`lem-gaussian-concentration` with the weaker exponent $-2r^2/\pi^2$ in the place of
-$-r^2/2$, in `TauCeti/Probability/Distributions/Gaussian/Concentration.lean`. The indices of the two libraries show no declaration for the
+`Mathlib/Analysis/Calculus/Rademacher.lean`. Tau Ceti has, in `TauCeti/InformationTheory/FisherInformation/Basic.lean`, the scalar Fisher information
+$\int |\nabla p|^2/p$, the trace of the quadratic form in {prf:ref}`lem-clipped-gaussian`(1).
+The trace identity alone gives no dimension-free directional estimate.
+For a $1$-Lipschitz function of a standard Gaussian vector, `TauCeti/Probability/Distributions/Gaussian/Concentration.lean`
+bounds the probability of an absolute deviation of at least $r\ge0$ from the mean by $2\exp(-2r^2/\pi^2)$.
+Applying {prf:ref}`lem-gaussian-concentration` to both signs gives the stronger bound $2\exp(-r^2/2)$.
+The indices of the two libraries show no declaration for the
 least normalised determinant, the optimised determinant, the character radius, or the covering theorem, and the results of this page are not
 formalised.

@@ -406,13 +406,20 @@ function legend() {
     <span class="sw" style="background:var(--sun);box-shadow:0 0 0 1px var(--sun-e)"></span><span>the sun: what is formalised</span>
   </div>`;
 }
+function coveringNames(s) {
+  const links = (s.lean || []).filter(([, src, m, g]) =>
+    g && src !== "modernmath" && ["same", "general", "definition"].includes(m));
+  return links.map(l => esc(l[0])).join(", ") ||
+    (s.cert && s.cert[0] === "full" ? "ModernMath certificate" : "");
+}
 function leanList(s) {
   if (!s.lean) return "";
-  return `<h3>Formalisation</h3><ul>` + s.lean.map(([d, src, m, g]) => {
+  return `<h3>Formalisation</h3><ul>` + s.lean.map(([d, src, m, g, code]) => {
     const info = DATA.sources[src] || {name: src, docs: ""};
-    const url = info.docs ? info.docs.replace("{decl}", encodeURIComponent(d)) : "";
-    const who = src === "mathlib" ? "imported from Mathlib" : GROUP[g];
-    return `<li>${url ? `<a href="${esc(url)}"><code>${esc(d)}</code></a>` : `<code>${esc(d)}</code>`} <span class="note">${esc(info.name)}, ${esc(MATCH[m] || m)}; ${who} (group ${g} of the ledger)</span></li>`;
+    const url = info.docs ? info.docs.replace("{decl}", encodeURIComponent(d)) : code || "";
+    const who = src === "mathlib" ? "imported from Mathlib" :
+      src === "tauceti" ? "accepted without human review by ModernMath" : GROUP[g];
+    return `<li>${url ? `<a href="${esc(url)}"><code>${esc(d)}</code></a>` : `<code>${esc(d)}</code>`} <span class="note">${esc(info.name)}, ${esc(MATCH[m] || m)}; ${g ? `${who} (group ${g} of the ledger)` : "does not certify the result"}</span></li>`;
   }).join("") + `</ul>` + (s.cert ? `<p class="note">Certificate: ${s.cert[0] === "full" ? "in full" : "in part"}${s.cert[1] ? ", reviewed" : ", not yet reviewed"}.</p>` : "");
 }
 function pageLink(href, text) {
@@ -463,8 +470,8 @@ function panel() {
   } else if (v === "sun") {
     const f = ST.map((s, i) => i).filter(i => ST[i].z === 1), half = ST.map((s, i) => i).filter(i => ST[i].z === 0.5);
     h = `<h2>The sun: what is formalised</h2>
-      <p>${f.length} statements of ModernMath are formalised in full, by a declaration of a formal library that matches them or by a certificate of ModernMath's own Lean proofs. Nothing they rest on needs to be formalised for them, so they lie at distance 0, in the direction of their area.</p>
-      <ul>${f.map(i => `<li>${sl(i)}<br><span class="note">${(ST[i].lean || []).map(l => l[0]).map(esc).join(", ")}</span></li>`).join("")}</ul>
+      <p>${f.length} statements of ModernMath are formalised in full, by a matching declaration in Mathlib or Tau Ceti or by a certificate of ModernMath's own Lean proofs. Nothing they rest on needs to be formalised for them, so they lie at distance 0, in the direction of their area.</p>
+      <ul>${f.map(i => `<li>${sl(i)}<br><span class="note">${coveringNames(ST[i])}</span></li>`).join("")}</ul>
       ${half.length ? `<h3>Formalised in part (${half.length})</h3><p class="note">These count a half, and lie outside the sun with the rest.</p><ul class="rows">${half.map(i => `<li>${sl(i)}</li>`).join("")}</ul>` : ""}`;
   } else {
     const ars = AR.map((a, i) => i).sort((x, y) => AR[x].d - AR[y].d);
