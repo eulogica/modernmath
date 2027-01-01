@@ -453,7 +453,9 @@ considers a point that moves uniformly along a straight line in a space whose co
 linear relation with integral coefficients between the components of the velocity, then the share of the time which the point spends in a
 region is, in the limit, the volume of the region (Satz 5, pp. 319–320 of {cite}`Weyl1916`). For the discrete analogue, the multiples of a
 vector, Weyl refers to Kronecker's paper of 1884 {cite:p}`Kronecker1884` for the weaker statement that the points are dense (p. 319 of
-{cite}`Weyl1916`). In 1932 Hopf showed with Fourier series that the linear flow on the torus of dimension $n$ is ergodic if the components
+{cite}`Weyl1916`). Kronecker determines there when the linear equations $\sum_ka_{ik}w_k=\xi_i$ can be solved with integers $w_k$ to any
+given accuracy (§§9–12, pp. 78–102 of the reprint of {cite}`Kronecker1884`); the multiples of a vector $u$ belong to the equations
+$u_iw+w_i=\xi_i$. In 1932 Hopf showed with Fourier series that the linear flow on the torus of dimension $n$ is ergodic if the components
 of the velocity are linearly independent (p. 98 of {cite}`Hopf1932TimeAverage`), and in another note of the same year he gave the linear
 flows on the torus of dimension two with an irrational quotient of the velocities as examples of ergodic flows that are not mixing, a remark
 that he credits to Poincaré (p. 206 of {cite}`Hopf1932Transitivity`). Von Neumann treated the linear flows on the torus of dimension $n$ in

@@ -749,9 +749,8 @@ Bowen's, with entourages in place of distances and with covers in place of separ
 
 For flows on compact spaces the equation $h(\varphi_t)=|t|\,h(\varphi_1)$ was another conjecture of Adler, Konheim, and McAndrew, who knew
 it for rational $t$ (Conjecture 4, p. 318 of {cite}`AdlerKonheimMcAndrew1965`). The corresponding formula for the entropy of measurable
-flows that preserve a probability measure, on a Lebesgue space, is due to Abramov, in 1959 {cite:p}`Abramov1959`, as Ito reports in 1971 (p.
-1 of {cite}`Ito1971`). For the topological entropy the equation was proved by Ito in 1969 {cite:p}`Ito1969`, as Ohno reports in a paper on
-flows on compact metric spaces (Section 3, Remark, p. 293 of {cite}`Ohno1980`). We have not seen Abramov's note and Ito's note of 1969.
+flows that preserve a probability measure, on a Lebesgue space, was proved by Abramov in 1959 (Theorem 2, p. 875 of {cite}`Abramov1959`).
+For the topological entropy Ito proved the equation in 1969, for flows on compact metric spaces (Theorem, pp. 838–839 of {cite}`Ito1969`).
 Dinaburg deduced the equation in 1970 for compact metric spaces of finite dimension from the variational principle, and wrote that Stepin
 had proved it before, without publishing the proof (Corollary 2, p. 21 of {cite}`Dinaburg1970`). In 1971 Dinaburg proved it for flows on all
 compact metric spaces, as a corollary of the formula for the entropy by the distances of orbits during time intervals (Theorem 1.3 and

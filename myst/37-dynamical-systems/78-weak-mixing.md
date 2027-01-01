@@ -728,12 +728,14 @@ property implies the third one, which was apparently not well known, as he write
 In his book of 1981 the ergodicity of the square is the definition (Definition 4.1, p. 79 of {cite}`Furstenberg1981`). The book also shows
 that products and powers of weakly mixing maps are weakly mixing (Propositions 4.6 and 4.7, p. 83 of {cite}`Furstenberg1981`).
 
-For groups there may be no means over large sets, and other conditions take their place. According to the survey of Bergelson and Gorodnik,
-a paper of Dye of 1965 {cite:p}`Dye1965` proved for the actions of an amenable locally compact group that three conditions are equivalent:
-the convergence of the means over Følner sequences, the ergodicity of the diagonal action, and the absence of finite-dimensional
-subrepresentations other than the constant functions (Theorem 1.6 and the text before it, p. 5 of {cite}`BergelsonGorodnik2004`). The survey
-refers to a paper of Moore of 1966 {cite:p}`Moore1966` for the equivalence of the last two conditions for every locally compact group that
-has a countable base and is not compact (Remark 1.7, p. 5 of {cite}`BergelsonGorodnik2004`). We have seen neither of these two papers.
+For groups there may be no means over large sets, and other conditions take their place. A paper of Dye of 1965 treats the continuous
+actions of a topological semigroup that is amenable, which means there that it has a left invariant and a right invariant mean. It proves
+that three conditions are equivalent: for all measurable sets $E$ and $F$ every such mean of the function $s\mapsto|m(E\cap
+s^{-1}(F))-m(E)\,m(F)|$ is $0$; the diagonal action is ergodic; and the constant functions form the only finite-dimensional
+subrepresentation (Corollary 1, pp. 129–130 of {cite}`Dye1965`). The survey of Bergelson and Gorodnik has this theorem for amenable locally
+compact groups, with means over Følner sequences (Theorem 1.6 and the text before it, p. 5 of {cite}`BergelsonGorodnik2004`). Moore defined
+weak mixing in 1966 by the ergodicity of the diagonal action, as is done here, and proved the equivalence of the last two conditions for all
+locally compact groups with a countable base (Proposition 1 and the text before it, pp. 157–158 of {cite}`Moore1966`).
 Bergelson and Rosenblatt defined weak mixing in 1988 for the continuous unitary representations of a $\sigma$-compact locally compact group
 on a separable infinite-dimensional Hilbert space by means of an invariant mean on the weakly almost periodic functions (p. 65, and
 Definition 1.1, p. 66 of {cite}`BergelsonRosenblatt1988`). They proved that it holds if and only if finitely many coefficients can be made
