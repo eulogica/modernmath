@@ -87,8 +87,8 @@ $\wedge$, and $\neg$ (Definition~\ref{def:heyting-homomorphism}).
 
 \begin{definition}[Intuitionistic propositional calculus]\label{def:intuitionistic-calculus}
 \uses{def:propositional-formula}
-\earliest{\cite{Heyting1930}, according to \cite[Section~XI.7, p.~263,
-  footnote~14]{Rasiowa1974}}
+\earliest{\cite[pp.~184--186]{Glivenko1929}, with the thirteen axioms I to IX and A to D and the rules of
+  substitution and modus ponens, which derive the same formulas}
 \origin{\cite[Section~XI.7, pp.~263--264]{Rasiowa1974}, with (A1) to (A8) listed in \cite[Section~X.1]{Rasiowa1974}}
 The \emph{axioms} of the intuitionistic propositional calculus are the formulas of the following
 forms, for all propositional formulas $\alpha$, $\beta$, and $\gamma$:
@@ -219,7 +219,10 @@ $\alpha\vee\beta$, $\alpha\wedge\beta$, and $\neg\alpha$.
 
 \begin{theorem}[Completeness of the intuitionistic propositional calculus]\label{thm:intuitionistic-completeness}
 \uses{def:propositional-formula, def:intuitionistic-calculus, def:propositional-valuation, def:heyting-algebra, thm:open-sets-heyting}
-\earliest{\cite{Tarski1938Topologie}, according to \cite[Theorem~XI.8.2, pp.~265--266, footnote~17]{Rasiowa1974}}
+\earliest{\cite[Satz~4.11, p.~116, Satz~4.24, p.~124, and Zweiter Hauptsatz, p.~126]{Tarski1938Topologie}
+  for the equivalence of (1) and (3), where the points of the spaces are closed; the proof that (1) implies (3)
+  does not need this, and the proof of the converse uses a theorem of Ja\'skowski (Satz~2.18, p.~108) that is
+  cited without proof}
 \origin{\cite[Theorem~XI.8.2, pp.~265--266]{Rasiowa1974};
   \cite[Theorem~3.4.4, pp.~77--78]{Avigad2023} for (1), (2), and (3), with a calculus of natural
   deduction and with derivations from a set of formulas}
@@ -430,7 +433,9 @@ $a\Rightarrow a'=\neg a\vee a'$ in $B$ and in $\{0,1\}$, so $h$ also preserves t
 
 \begin{theorem}[Glivenko's theorem]\label{thm:glivenko}
 \uses{def:intuitionistic-calculus, def:propositional-valuation}
-\earliest{\cite{Glivenko1929}, according to \cite[Theorem~59, p.~492]{Kleene1952}}
+\earliest{\cite[proposition~1, pp.~183--188]{Glivenko1929} for the implication from left to right, with the
+  formulas provable in a classical calculus that is complete (p.~185); the converse follows, since the axioms of
+  the intuitionistic calculus are classical tautologies}
 \origin{\cite[Theorem~59(a1), pp.~492--493]{Kleene1952}, for the formulas derivable in a classical
   calculus; \cite[Exercise~XI.5, p.~274]{Rasiowa1974}; \cite[Corollary~2.7.10]{Avigad2023}, for
   derivations in classical logic from a set of formulas}
@@ -492,15 +497,23 @@ $v(\alpha)=1$ for every $\alpha$ with $\Delta\vdash\alpha$.
 
 \history
 
-Glivenko proved in 1929 that the double
-negation of every classically provable propositional formula is provable in the logic of Brouwer
-\cite{Glivenko1929}, \cite[p.~492]{Kleene1952}, and Heyting published a formal system of intuitionistic
-logic in 1930 \cite{Heyting1930}.
+Glivenko stated in 1929 thirteen axioms for the propositional logic of Brouwer, and proved that the double
+negation of every classically provable propositional formula is provable in this logic
+\cite[pp.~183--188]{Glivenko1929}. The thirteen axioms are valid in every Heyting algebra, and (A1) to (A10) can be
+derived from them, so they give the same derivable formulas as Definition~\ref{def:intuitionistic-calculus}. Two
+of them, $p\to(q\to p)$ and $\neg q\to(q\to p)$, were suggested by Heyting
+\cite[p.~185, first footnote]{Glivenko1929}, who published a formal system of intuitionistic logic in 1930
+\cite{Heyting1930}. Tarski calls this system the first for the intuitionistic calculus
+\cite[p.~133, note~4]{Tarski1938Topologie}.
 
 The interpretation of the formulas by open sets was found in the second half of the 1930s, by Stone
 \cite{Stone1937Lattices} and by Tarski, who showed in 1938 that for many spaces, among them the real line,
 the formulas that always take the whole space as their value are those provable in intuitionistic logic
-\cite{Tarski1938Topologie}. McKinsey and Tarski continued this study in 1946 with the algebras dual to
+\cite[Bemerkung~3.11, p.~114, and Satz~4.24, p.~124]{Tarski1938Topologie}. The proof uses a theorem of
+Ja\'skowski, cited there without proof: a formula is provable if and only if it is valid in each algebra of
+a certain sequence of finite algebras
+\cite[Satz~2.18, p.~108, and p.~134, note~12]{Tarski1938Topologie}. McKinsey and Tarski continued this study
+in 1946 with the algebras dual to
 Heyting algebras \cite{McKinseyTarski1946}. Rasiowa attributes Theorem~\ref{thm:intuitionistic-completeness}
 to Tarski and to McKinsey and Tarski, and the idea of treating the formulas of a formal language as an
 algebra to Lindenbaum and Tarski \cite[p.~265, footnote~17, and p.~172]{Rasiowa1974}. For the decidability of

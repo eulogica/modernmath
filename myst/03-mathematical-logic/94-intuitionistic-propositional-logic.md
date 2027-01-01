@@ -476,15 +476,23 @@ $v(\alpha)=1$ for every $\alpha$ with $\Delta\vdash\alpha$.
 
 % history
 
-Glivenko proved in 1929 that the double
-negation of every classically provable propositional formula is provable in the logic of Brouwer
-{cite:p}`Glivenko1929` (p. 492 of {cite}`Kleene1952`), and Heyting published a formal system of intuitionistic
-logic in 1930 {cite:p}`Heyting1930`.
+Glivenko stated in 1929 thirteen axioms for the propositional logic of Brouwer, and proved that the double
+negation of every classically provable propositional formula is provable in this logic
+(pp. 183–188 of {cite}`Glivenko1929`). The thirteen axioms are valid in every Heyting algebra, and (A1) to (A10) can be
+derived from them, so they give the same derivable formulas as {prf:ref}`def-intuitionistic-calculus`. Two
+of them, $p\to(q\to p)$ and $\neg q\to(q\to p)$, were suggested by Heyting
+(p. 185, first footnote of {cite}`Glivenko1929`), who published a formal system of intuitionistic logic in 1930
+{cite:p}`Heyting1930`. Tarski calls this system the first for the intuitionistic calculus
+(p. 133, note 4 of {cite}`Tarski1938Topologie`).
 
 The interpretation of the formulas by open sets was found in the second half of the 1930s, by Stone
 {cite:p}`Stone1937Lattices` and by Tarski, who showed in 1938 that for many spaces, among them the real line,
 the formulas that always take the whole space as their value are those provable in intuitionistic logic
-{cite:p}`Tarski1938Topologie`. McKinsey and Tarski continued this study in 1946 with the algebras dual to
+(Bemerkung 3.11, p. 114, and Satz 4.24, p. 124 of {cite}`Tarski1938Topologie`). The proof uses a theorem of
+Jaśkowski, cited there without proof: a formula is provable if and only if it is valid in each algebra of
+a certain sequence of finite algebras
+(Satz 2.18, p. 108, and p. 134, note 12 of {cite}`Tarski1938Topologie`). McKinsey and Tarski continued this study
+in 1946 with the algebras dual to
 Heyting algebras {cite:p}`McKinseyTarski1946`. Rasiowa attributes {prf:ref}`thm-intuitionistic-completeness`
 to Tarski and to McKinsey and Tarski, and the idea of treating the formulas of a formal language as an
 algebra to Lindenbaum and Tarski (p. 265, footnote 17, and p. 172 of {cite}`Rasiowa1974`). For the decidability of
