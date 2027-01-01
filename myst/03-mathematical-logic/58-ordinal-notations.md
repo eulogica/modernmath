@@ -1,3 +1,6 @@
+---
+description: "Ordinal notations below ε₀ in Cantor normal form, their comparison and arithmetic, fundamental sequences for limit ordinals, and the fast-growing hierarchy."
+---
 (sec-ordinal-notations)=
 # Ordinal notations and fundamental sequences
 
@@ -769,28 +772,37 @@ following points.
 % history
 
 The normal form of {prf:ref}`thm-cantor-normal-form` for countable ordinals, and the numbers
-$\varepsilon$ with $\omega^\varepsilon=\varepsilon$, are due to Cantor {cite:p}`Cantor1897`.
+$\varepsilon$ with $\omega^\varepsilon=\varepsilon$, are due to Cantor (§19, Theorem B, p. 237,
+and §20, pp. 242–246 of {cite}`Cantor1897`). The same paper states, for the most part without
+proofs, how countable ordinals in normal form are compared, added, subtracted, multiplied, and
+raised to powers (§19, pp. 237–238 of {cite}`Cantor1897`). In 1906 Hessenberg proved the rules
+for the comparison, the sum, and the product of ordinals of every cardinality (§74, pp. 103–105,
+and §78, pp. 109–110 of {cite}`Hessenberg1906`).
+
 Finite expressions for the ordinals below $\varepsilon_0$ were used in 1936 by Gentzen, whose
 consistency proof for arithmetic attaches to every derivation a finite decimal fraction from a
-set that is well-ordered in the order type $\varepsilon_0$ {cite:p}`Gentzen1936`. Church and
-Kleene treated effective definitions of ordinals and their functions in 1937
-{cite:p}`ChurchKleene1937`. A year later Kleene gave a system of notations that reaches far
-beyond $\varepsilon_0$, in which one can decide whether a number is zero, a successor, or a
-limit, and find its predecessor or a sequence that converges to it {cite:p}`Kleene1938`. For
-$\varepsilon_0$ this is {prf:ref}`prop-fundamental-sequence-notation`.
+set that is well-ordered in the order type $\varepsilon_0$ (§15 of {cite}`Gentzen1936`), as
+Buchholz reports (pp. 64 and 84 of {cite}`Buchholz2015`). Church and Kleene treated effective
+definitions of ordinals and their functions in 1937 (pp. 11–14 of {cite}`ChurchKleene1937`). A
+year later Kleene gave a system of notations that reaches far beyond $\varepsilon_0$, in which
+one can decide whether a number is zero, a successor, or a limit, and find its predecessor or a
+sequence that converges to it (pp. 150–154 of {cite}`Kleene1938`). For $\varepsilon_0$ this is {prf:ref}`prop-fundamental-sequence-notation`.
+In 2005 Manolios and Vroon gave algorithms for the comparison and the arithmetic of notations
+for the ordinals below $\varepsilon_0$, with proofs that they are correct and with bounds for
+their running times (Sections 4 to 7 of the author version of {cite}`ManoliosVroon2005`).
 
 The hierarchy of functions grew out of the classification of recursive functions. Grzegorczyk
-arranged the primitive recursive functions in an increasing sequence of classes in 1953
-{cite:p}`Grzegorczyk1953`. Robbin continued the sequence through the ordinals below
+arranged the primitive recursive functions in an increasing sequence of classes in 1953 (pp. 3
+and 29 of {cite}`Grzegorczyk1953`). Robbin continued the sequence through the ordinals below
 $\omega^\omega$ in a thesis of 1965, and Löb and Wainer extended it in 1970 to all countable
-ordinals for which fundamental sequences are given {cite:p}`LobWainer1970`. In the same year
-Wainer proved that the classes below $\varepsilon_0$ exhaust the ordinal recursive functions
-{cite:p}`Wainer1970`, and in 1971 Schwichtenberg compared three constructions of the hierarchy,
-one of them with the rule $f_{\alpha+1}(n)=f_\alpha^n(n)$ {cite:p}`Schwichtenberg1971`. The
-functions concerned are those that Peano arithmetic proves to be total, by a theorem of Kreisel
-{cite:p}`Schwichtenberg1971`. Ketonen and Solovay used a variant of the hierarchy in 1981 to
-find the growth of a function of Ramsey theory whose totality is not provable there
-{cite:p}`KetonenSolovay1981`.
+ordinals for which fundamental sequences are given (pp. 39–41 of {cite}`LobWainer1970`). In the
+same year Wainer proved that the classes below $\varepsilon_0$ exhaust the ordinal recursive
+functions (Theorem 3.8, p. 147 of {cite}`Wainer1970`), and in 1971 Schwichtenberg compared three
+constructions of the hierarchy, one of them with the rule $f_{\alpha+1}(n)=f_\alpha^n(n)$
+(pp. 62 and 65 of {cite}`Schwichtenberg1971`). The functions concerned are those that Peano
+arithmetic proves to be total, by a theorem of Kreisel (p. 61 of {cite}`Schwichtenberg1971`).
+Ketonen and Solovay used a variant of the hierarchy in 1981 to find the growth of a function of
+Ramsey theory whose totality is not provable there (pp. 268–269 of {cite}`KetonenSolovay1981`).
 
 In slightly different notations, the second and third parts of
 {prf:ref}`thm-ordinal-notation-values` are in Pohlers's book (Theorem 3.3.17 and Lemma 3.3.18 of
