@@ -38,6 +38,9 @@ is well-ordered by $\in$. The supremum of an empty set of ordinals is $0$.
 
 \begin{lemma}\label{lem:least-transitive-set}
 \uses{def:ordinal, def:well-founded-relation}
+\origin{\cite[Definition~3.4, Lemma~3.5, and Theorem~4.1, pp.~99--101]{Kunen1980}, with the
+  least transitive set that contains $x$ as a subset in item (2); \cite[Lemma~6.1,
+  pp.~63--64]{Jech2003} for item (2), in the same form}
 \begin{enumerate}
 \item The relation $\in$ is well-founded on every set.
 \item For every set $x$ there is a least transitive set $T_x$ with $x\in T_x$.
@@ -45,7 +48,6 @@ is well-ordered by $\in$. The supremum of an empty set of ordinals is $0$.
 \end{lemma}
 
 \begin{proof}
-\source{see also \cite[Lemma~6.1]{Jech2003}}
 (1) Let $S$ be a nonempty subset of a set. By the axiom of regularity there is $m\in S$ such
 that no element of $S$ is an element of $m$.
 
@@ -58,7 +60,12 @@ $S_n\subseteq T$ for all $n$ by induction, so $T_x\subseteq T$.
 
 \begin{theorem}[Induction on sets]\label{thm:membership-induction}
 \uses{def:well-founded-relation}
-\source{\cite[Theorem~6.4]{Jech2003}}
+\earliest{\cite[p.~231, note~18]{vonNeumann1929Consistency} for the absence of descending
+  sequences in item (2), in terms of functions and without a proof}
+\origin{\cite[p.~31]{Zermelo1930} for item (2), in the presence of atoms; \cite[Theorem~6.4,
+  p.~66, and p.~63]{Jech2003}; \cite[Theorem~7X, p.~206]{Enderton1977} for item (2)}
+\otherhypotheses{\cite[p.~35]{Zermelo1930} for item (1), for classes that contain the atoms and
+  the elements of their elements}
 \begin{enumerate}
 \item Let $C$ be a class such that every set all of whose elements belong to $C$ belongs to
   $C$. The class $C$ contains every set.
@@ -81,6 +88,8 @@ without an $\in$-minimal element, against Lemma~\ref{lem:least-transitive-set}(1
 
 \begin{proposition}[Transitive sets]\label{prop:transitive-sets}
 \uses{def:ordinal}
+\origin{\cite[p.~71, and Exercises~3 to~5, p.~73]{Enderton1977};
+  \cite[Definition~2.9]{Jech2003} for item (1)}
 Let $x$ and $y$ be sets.
 \begin{enumerate}
 \item $x$ is transitive if and only if $\bigcup x\subseteq x$, and if and only if
@@ -108,7 +117,18 @@ with $u\in y$, and $v\in y\subseteq\bigcup x$.
 \begin{definition}[Rank, cumulative hierarchy]\label{def:von-neumann-hierarchy}
 \uses{def:ordinal, lem:least-transitive-set, def:rank-function-relation,
   def:supremum-ordinals, thm:transfinite-induction}
-\source{\cite[p.~64]{Jech2003}}
+\earliest{\cite[\S8, p.~51]{Mirimanoff1917} for the rank, with indecomposable objects of rank
+  $0$; \cite[pp.~236--237]{vonNeumann1929Consistency} for the hierarchy, in terms of functions:
+  a layer consists of $0$, $\{0\}$, and the functions whose arguments and values belong to an
+  earlier layer}
+\origin{\cite[p.~36]{Zermelo1930} for the hierarchy, over a set of atoms;
+  \cite[p.~64]{Jech2003}; \cite[pp.~202 and~204]{Enderton1977}}
+\othername{\cite[Definition~2.1, p.~95]{Kunen1980}: $R(\alpha)$ for $V_\alpha$}
+\othermeaning{\cite[p.~1]{Williams1969}: the set $V_\alpha$ consists of the sets of rank at most
+  $\alpha$, so that the ranks are larger by one; \cite[p.~171]{Jech2003}: a cumulative hierarchy is
+  any sequence of sets with $W_0=\emptyset$ and
+  $W_\alpha\subseteq W_{\alpha+1}\subseteq\mathcal{P}(W_\alpha)$ that has unions at the limit
+  ordinals}
 Let $x$ be a set and $T$ a transitive set with $x\in T$. The \emph{rank} of $x$ is the rank of
 $x$ with respect to the well-founded relation $\in$ on $T$
 (Definition~\ref{def:rank-function-relation}); it is denoted by $\operatorname{rank}(x)$. It
@@ -130,6 +150,10 @@ They form the \emph{cumulative hierarchy}.
 
 \begin{proposition}[Computation of ranks]\label{prop:rank-rules}
 \uses{def:von-neumann-hierarchy, def:supremum-ordinals}
+\origin{\cite[Lemmas~I.9.24 to~I.9.26, pp.~53--54]{Kunen2011} for items (2) and (4) and for the
+  power set; \cite[pp.~204--205, and Exercise~30, p.~207]{Enderton1977} for item (1), the pair,
+  and the power set; \cite[p.~64, and Exercise~6.1, p.~70]{Jech2003} for the first claims of
+  items (2) and (3)}
 Let $x$ and $y$ be sets, $(x_i)_{i\in I}$ a family of sets, and $\alpha$ an ordinal.
 \begin{enumerate}
 \item $\operatorname{rank}(x)\leq\alpha$ if and only if $\operatorname{rank}(y)<\alpha$
@@ -173,6 +197,13 @@ $\operatorname{rank}(x)\leq\operatorname{rank}(\bigcup x)+1$ by (2) and the firs
 
 \begin{theorem}[The cumulative hierarchy]\label{thm:von-neumann-hierarchy}
 \uses{def:von-neumann-hierarchy}
+\earliest{\cite[Theorem~2, p.~237, and Theorem~6, p.~239]{vonNeumann1929Consistency} for the
+  claims that the layers increase and that every set belongs to one of them, in terms of
+  functions}
+\origin{\cite[pp.~36--37]{Zermelo1930} for the claim that every set belongs to a layer, over a
+  set of atoms; \cite[p.~64]{Jech2003}, \cite[Lemmas~2.3 and~2.5, pp.~95--96, and Theorem~4.1,
+  p.~101]{Kunen1980}, and \cite[pp.~202--205, and Exercise~28, p.~207]{Enderton1977} for items
+  (1) to (3)}
 Let $x$ be a set and let $\alpha$ and $\beta$ be ordinals.
 \begin{enumerate}
 \item $x\in V_\alpha$ if and only if $\operatorname{rank}(x)<\alpha$, and
@@ -221,12 +252,26 @@ $V_3=\{\emptyset,\{\emptyset\},\{\{\emptyset\}\},\{\emptyset,\{\emptyset\}\}\}$.
 
 \begin{definition}[Von Neumann ordinal]\label{def:von-neumann-ordinal-set}
 \uses{def:ordinal}
+\earliest{a letter of Bernays to Gödel of 3~May 1931, according to
+  \cite[p.~59, note~17]{Kanamori2012}}
+\origin{\cite[Exercise~8, p.~107]{Kunen1980} and \cite[Exercise~39, p.~208]{Enderton1977}, as a
+  property that characterises the ordinals; \cite[Definition~I.7.3, p.~34, and Exercise~I.7.26,
+  p.~39]{Kunen2011}, where a von Neumann ordinal is a transitive set that is well-ordered by
+  $\in$}
 A \emph{von Neumann ordinal} is a transitive set $x$ such that, for all sets $u$ and $v$
 and every $w\in x$, $u\in v$ and $v\in w$ imply $u\in w$.
 \end{definition}
 
 \begin{proposition}[Characterisations of ordinals]\label{prop:von-neumann-ordinals}
 \uses{def:von-neumann-ordinal-set, def:ordinal}
+\earliest{\cite[\S6, pp.~47--48]{Mirimanoff1917} for (4) as a characterisation of the sets that
+  arise from the well-ordered sets when each element is replaced by the set of the elements before
+  it, with an indecomposable object $e$ in the place of the empty set, and without a proof;
+  \cite[no.~13, p.~205]{vonNeumann1923} for the equivalence of (3) and (5), with the ordinals of (5)
+  in the place of the von Neumann ordinals in (3)}
+\origin{\cite[Theorem~4.2, p.~102, and Exercise~8, p.~107]{Kunen1980},
+  \cite[Exercises~I.7.25 and~I.7.26, pp.~38--39]{Kunen2011}, and \cite[Exercises~37 and~39,
+  p.~208]{Enderton1977} for the equivalence of (2), (4), and (5)}
 For every set $x$ the following conditions are equivalent.
 \begin{enumerate}
 \item $x$ is a von Neumann ordinal.
@@ -271,6 +316,11 @@ Proposition~\ref{prop:ordinals-as-sets}(1).
 
 \begin{proposition}[Ordinals in the hierarchy]\label{prop:ordinals-hierarchy}
 \uses{def:von-neumann-hierarchy, def:von-neumann-ordinal-set}
+\earliest{\cite[pp.~46 and~51]{Mirimanoff1917} for item (1), with an indecomposable object $e$ in
+  the place of the empty set, and without a proof}
+\origin{\cite[p.~36]{Zermelo1930} for item (1), with an atom in the place of the empty set;
+  \cite[Lemma~2.7, p.~96]{Kunen1980}; \cite[pp.~64--65]{Jech2003} for item (1) and for
+  $\alpha\subseteq V_\alpha$; \cite[Exercise~26, p.~207]{Enderton1977} for item (1)}
 Let $\alpha$ be an ordinal.
 \begin{enumerate}
 \item $\operatorname{rank}(\alpha)=\alpha$. So a set $x$ is a von Neumann ordinal if and only if
@@ -297,8 +347,14 @@ that is, $\xi\in\alpha$.
 
 \begin{proposition}[Ordinals and order types]\label{prop:ordinals-order-types}
 \uses{def:von-neumann-ordinal-set, def:von-neumann-hierarchy, def:ordinal, def:cardinality}
-\source{\cite[Theorem~2.12, proof]{Jech2003}; \cite[Corollary~7H and Theorem~7L, pp.~187--191]{Enderton1977};
-  \cite[nos.~14 and~15, p.~206]{vonNeumann1923}}
+\earliest{\cite[\S5, pp.~45--46]{Mirimanoff1917} for item (3), with an indecomposable object $e$
+  in the place of the empty set}
+\origin{\cite[nos.~1 to~5, 14, 15, and~17, pp.~200--207]{vonNeumann1923} for items (1) and
+  (3); \cite[pp.~182 and~187--191]{Enderton1977} for items (1) and (2) and for the first claim of
+  item (3); \cite[Theorem~2.12, proof]{Jech2003} for the isomorphism in item (1)}
+\flawed{\cite[\S5, pp.~45--46]{Mirimanoff1917}: the repeated replacement by which the sets are
+  formed comes to an end only for finite well-ordered sets (reported in
+  \cite[p.~59]{Kanamori2012}; the result is true)}
 Let $W$ and $W'$ be well-ordered sets, and for $w\in W$ let $W_{<w}=\{v\in W:v<w\}$.
 \begin{enumerate}
 \item There is exactly one function $F$ with domain $W$ such that $F(w)=\{F(v):v<w\}$ for every
@@ -340,6 +396,9 @@ classes and the von Neumann ordinals.
 
 \begin{proposition}[Cardinality of $V_\alpha$]\label{prop:hierarchy-cardinality}
 \uses{def:von-neumann-hierarchy, def:beth-numbers, def:cardinality}
+\earliest{\cite[pp.~37--38]{Zermelo1930}, with one atom in the place of the empty set}
+\origin{\cite[Lemmas~2.11 to~2.13, p.~97]{Kunen1980}; \cite[Exercise~6.2, p.~70]{Jech2003} and
+  \cite[Lemma~9J, p.~254]{Enderton1977} for item (2)}
 \begin{enumerate}
 \item For $n\in\mathbb{N}$ the set $V_n$ is finite, $|V_0|=0$, and $|V_{n+1}|=2^{|V_n|}$.
 \item $|V_{\omega+\alpha}|=\beth_\alpha$ for every ordinal $\alpha$. In particular,
@@ -376,7 +435,13 @@ $|V_{\omega+\alpha}|=\beth_\alpha\leq\beth_\lambda$ for $\alpha<\lambda$.
 \subsection{Pairs, functions, and hereditary properties}\label{sec:hereditary-properties}
 
 \begin{definition}[Ordered pair, product, function]\label{def:kuratowski-pair}
-\source{\cite[p.~7]{Jech2003}}
+\earliest{\cite[p.~171]{Kuratowski1921} for the pair; \cite[p.~33]{Hausdorff1914} for a function
+  as a set of ordered pairs}
+\origin{\cite[pp.~7, 10, and~11]{Jech2003}; \cite[pp.~12--14]{Kunen1980};
+  \cite[pp.~36--37]{Enderton1977} for the pair and the product}
+\othermeaning{\cite[p.~32]{Hausdorff1914}: the ordered pair is $\{\{a,1\},\{b,2\}\}$, with two
+  objects $1$ and $2$ that differ from each other and from $a$ and $b$; a definition of Wiener of 1914, according to
+  \cite[p.~36]{Enderton1977}: it is $\{\{\{a\},\emptyset\},\{\{b\}\}\}$}
 The \emph{ordered pair} of the sets $a$ and $b$ is $(a,b)=\{\{a\},\{a,b\}\}$. The \emph{product} $x\times y$ of two sets consists of the pairs $(a,b)$
 with $a\in x$ and $b\in y$. A \emph{function} from $x$ to $y$ is a subset $f$ of
 $x\times y$ such that for every $a\in x$ there is exactly one $b$ with $(a,b)\in f$; this
@@ -385,6 +450,10 @@ $b$ is denoted by $f(a)$.
 
 \begin{proposition}[Pairs and functions as sets]\label{prop:kuratowski-pairs}
 \uses{def:kuratowski-pair}
+\earliest{\cite[Axiom~VI.3, p.~238]{vonNeumann1925} for item (1), without a proof}
+\origin{\cite[Theorem~3A, p.~36, and Corollary~3C, p.~38]{Enderton1977} for item (1) and the
+  product; \cite[pp.~10--11]{Jech2003} for item (2); \cite[Lemma~I.4.12, p.~22, and
+  pp.~27--28]{Kunen2011}}
 \begin{enumerate}
 \item If $(a,b)=(a',b')$, then $a=a'$ and $b=b'$.
 \item For all sets $x$ and $y$, the product $x\times y$ is a set, and so is the
@@ -410,7 +479,7 @@ $f\subseteq x\times y$, which means that $F(a)\in y$ for every $a\in x$.
 \end{proof}
 
 \begin{proposition}[Hereditary properties]\label{prop:hereditary-classes}
-\source{\cite[Corollary~6.6]{Jech2003}}
+\origin{\cite[Corollary~6.6, p.~66]{Jech2003}}
 Let $A$ be a class. There is exactly one class $H$ such that, for every set $x$,
 \[
 x\in H\quad\text{if and only if}\quad x\in A\text{ and }x\subseteq H.
@@ -434,7 +503,9 @@ Theorem~\ref{thm:membership-induction}(1), $H=H'$.
 
 \begin{example}[Hereditarily finite sets]\label{ex:hereditarily-finite-sets}
 \uses{prop:hereditary-classes, thm:von-neumann-hierarchy, prop:hierarchy-cardinality}
-\source{\cite[Exercise~12.9]{Jech2003}}
+\earliest{\cite[p.~44]{Zermelo1930}, over a set of atoms}
+\origin{\cite[Exercise~12.9, p.~171]{Jech2003}; \cite[p.~131]{Kunen1980} and \cite[Exercise~5,
+  p.~256]{Enderton1977}, as the sets with a finite transitive closure}
 A set $x$ belongs to $V_\omega$ if and only if $x$ is finite and $x\subseteq V_\omega$. In the
 notation of Proposition~\ref{prop:hereditary-classes}, $V_\omega$ is the class $H$ for the class
 $A$ of the finite sets; its elements are the \emph{hereditarily finite sets}. Indeed, if $x\in V_\omega$, then $x\in V_{n+1}$ for some
@@ -447,7 +518,12 @@ $n\in\mathbb{N}$, and $x\in V_{n+1}$.
 
 \begin{proposition}[The set $V_\kappa$]\label{prop:inaccessible-hierarchy}
 \uses{def:von-neumann-hierarchy, def:regular-cardinal, def:cardinality}
-\source{\cite[Lemma~12.13]{Jech2003}}
+\earliest{\cite[pp.~37--38]{Zermelo1930}, with one atom in the place of the empty set}
+\origin{\cite[Lemmas~6.3 and~6.4(f), pp.~131--132]{Kunen1980}, where item (2) is proved for the
+  set of the sets whose transitive closure has fewer than $\kappa$ elements, which is equal to
+  $V_\kappa$; \cite[p.~2]{Williams1969}, as well known; \cite[Exercise~6.3, p.~70, and
+  Lemma~12.13, proof]{Jech2003} and \cite[Lemma~9K, p.~255, and Exercise~11,
+  p.~257]{Enderton1977} for item (1)}
 Let $\kappa$ be an inaccessible cardinal.
 \begin{enumerate}
 \item $|V_\alpha|<\kappa$ for every $\alpha<\kappa$, and $|V_\kappa|=\kappa$.
@@ -485,6 +561,11 @@ Proposition~\ref{prop:cofinality-ordinals}(2), and $x\in V_\kappa$.
 
 \begin{definition}[Pre-set]\label{def:pre-set}
 \uses{def:regular-cardinal, def:ordinal, thm:transfinite-induction}
+\earliest{\cite{Aczel1978}, according to \cite[p.~24]{Aczel1986}, in Martin-Löf's type theory,
+  with small types as index sets in the place of the ordinals less than $\kappa$}
+\origin{\cite[\S4.1, p.~540]{Werner1997}, in the calculus of inductive constructions, with the
+  types of a universe as index sets}
+\othername{\cite[p.~23]{Aczel1986}: \emph{iterative set}}
 Let $\kappa$ be an inaccessible cardinal. For every ordinal $\alpha$ let $P_\alpha$ be
 the set of all functions $x$ such that the domain of $x$ is an ordinal less than $\kappa$
 and the values of $x$ belong to $\bigcup_{\beta<\alpha}P_\beta$. This is a definition by
@@ -527,6 +608,10 @@ that there are no infinite branches.
 
 \begin{definition}[Equivalence, membership]\label{def:extensional-equivalence}
 \uses{def:pre-set, lem:pre-sets, thm:well-founded-induction}
+\origin{\cite[p.~24]{Aczel1986}, in Martin-Löf's type theory, for families indexed by small types;
+  \cite[\S4.2, pp.~540--541]{Werner1997}, in the calculus of inductive constructions, for families
+  indexed by the types of a universe}
+\othername{\cite[p.~24]{Aczel1986}: \emph{extensional equality}}
 Let $P$ be the set of the pre-sets over an inaccessible cardinal. The \emph{extensional
 equivalence} $x\equiv y$ between $x,y\in P$ is defined by recursion on $x$
 (Theorem~\ref{thm:well-founded-induction}(2) and Lemma~\ref{lem:pre-sets}(2)):
@@ -592,6 +677,8 @@ $\pi(x)\in\pi(y)$.
 
 \begin{proposition}\label{prop:pre-set-equivalence}
 \uses{def:extensional-equivalence, def:well-founded-relation}
+\otherhypotheses{\cite[\S4.2, p.~541]{Werner1997} for the case $y=y'$ of item (3), without a
+  proof, for families indexed by types}
 Let $P$ be the set of the pre-sets over an inaccessible cardinal.
 \begin{enumerate}
 \item The relation $\equiv$ is an equivalence relation on $P$.
@@ -648,7 +735,10 @@ Proposition~\ref{prop:pre-set-equivalence}(4), so $\varphi=\psi$ by induction
 \begin{theorem}[The axioms in $M_\kappa$]\label{thm:zfc-axioms-model}
 \uses{def:zfc-set-model, def:regular-cardinal, def:kuratowski-pair,
   def:von-neumann-hierarchy}
-\source{\cite[Lemma~12.13]{Jech2003}}
+\earliest{\cite[pp.~39--40]{Zermelo1930} for the sections of a given model of the axioms, over a
+  set of atoms}
+\origin{\cite[Lemma~12.13, p.~167]{Jech2003} and \cite[Theorem~6.6, p.~132]{Kunen1980}, as the
+  statement that $V_\kappa$, to which $M_\kappa$ is isomorphic, is a model of ZFC}
 Let $\kappa$ be an inaccessible cardinal and let $a,b\in M_\kappa$.
 \begin{enumerate}
 \item (Extensionality) If $a$ and $b$ have the same elements, then $a=b$.
@@ -705,7 +795,11 @@ with $|f|\leq|a|<\kappa$. So $f\in V_\kappa$ by (2).
 \begin{corollary}\label{cor:inaccessible-zfc}
 \uses{def:zfc-set-model, def:von-neumann-hierarchy, def:regular-cardinal, def:satisfaction,
   def:first-order-theory}
-\source{\cite[Lemma~12.13]{Jech2003}}
+\earliest{\cite[pp.~30 and~39--40]{Zermelo1930} for the sections of a given model, over a set of
+  atoms, with arbitrary functions in the place of formulas}
+\origin{\cite[Lemma~12.13, p.~167]{Jech2003}, \cite[Theorem~6.6, p.~132]{Kunen1980},
+  \cite[Corollary~II.2.3, p.~110]{Kunen2011}, and \cite[Theorem~9L, p.~255]{Enderton1977} for
+  $V_\kappa$}
 Let $\kappa$ be an inaccessible cardinal. The structures $(M_\kappa,\in)$ and
 $(V_\kappa,\in)$, for the first-order language with one binary relation symbol, are
 models of ZFC.
@@ -732,8 +826,12 @@ so defined, gives the form of replacement in which each $u\in a$ has at most one
   prop:ordinals-hierarchy, prop:rank-rules, thm:membership-induction, def:regular-cardinal,
   prop:cofinality-ordinals, thm:tarski-vaught, prop:cardinality-set-operations,
   prop:cardinality-basic, prop:finite-cardinals, thm:cardinal-absorption, ex:hereditarily-finite-sets}
-\source{\cite[Expos{\'e}~I, appendix, Sections~5--6]{ArtinGrothendieckVerdier1972};
-  \cite[Theorem~12.12]{Jech2003}; \cite[p.~167]{Jech2003}}
+\origin{\cite[Theorem~1, p.~2]{Williams1969} for the universes as the sets $V_\kappa$;
+  \cite[Expos{\'e}~I, appendix, Section~5, and Section~6, Theorem~2 and Corollary~1,
+  pp.~205--206]{ArtinGrothendieckVerdier1972} for the correspondence between the universes of
+  artinian sets and the strongly inaccessible cardinals; \cite[Theorem~12.12, p.~167, and
+  Exercise~12.12, p.~171]{Jech2003} for the last two paragraphs, and \cite[p.~133]{Kunen1980} for the
+  least inaccessible cardinal}
 In Lean's type theory a pre-set consists of a type of a fixed universe and a family of pre-sets
 indexed by this type. The type of pre-sets is an inductive type; this corresponds to
 Lemma~\ref{lem:pre-sets}. The elements of the quotient by extensional equivalence are the sets,
@@ -821,6 +919,10 @@ $V_\kappa$ is a model of ZFC in which there is no inaccessible cardinal.
 
 \begin{definition}[Class over $V_\kappa$]\label{def:class-of-sets}
 \uses{def:von-neumann-hierarchy, def:regular-cardinal}
+\earliest{\cite[p.~31]{Zermelo1930}, where the classes are the subdomains of a model of the axioms,
+  and the sets are its elements}
+\othermeaning{\cite[pp.~5--6]{Jech2003}: a class is given by a formula with sets as parameters, and
+  its members are among all sets}
 Let $\kappa$ be an inaccessible cardinal. A \emph{class} over $V_\kappa$ is a subset $A$
 of $V_\kappa$. It \emph{is a set} over $V_\kappa$ if $A\in V_\kappa$, and it is a
 \emph{proper class} otherwise. For a class $A$ let
@@ -837,6 +939,14 @@ definable by a formula.
 
 \begin{theorem}[Sets and proper classes]\label{thm:classes-over-v-kappa}
 \uses{def:class-of-sets}
+\earliest{\cite[pp.~37--38]{Zermelo1930} for the first equivalence in item (1), with one atom in
+  the place of the empty set}
+\origin{\cite[Exercise~33, p.~207]{Enderton1977} and \cite[Theorem~6.4, p.~66]{Jech2003} for item
+  (4), for every transitive set or class in the place of $V_\kappa$}
+\otherhypotheses{\cite[pp.~8 and~20]{Jech2003} for the proper classes in item (2), in the universe
+  of all sets; \cite[p.~35]{Zermelo1930} for item (4), for classes that contain the atoms and the
+  elements of their elements; \cite[Exercise~3, p.~107]{Kunen1980} for item (4), in the universe of
+  all sets}
 Let $\kappa$ be an inaccessible cardinal and $A$ a class over $V_\kappa$.
 \begin{enumerate}
 \item $A$ is a set if and only if $|A|<\kappa$, and if and only if $A$ is an element of
@@ -974,7 +1084,8 @@ that is, $\pi(l)\in\pi(m)$.
 \begin{remark}[The collapsing theorem]\label{rem:zfc-sets-history}
 \uses{def:von-neumann-hierarchy, thm:membership-induction, thm:pre-set-collapse,
 cor:model-collapse}
-\source{\cite[Theorem~3, p.~147]{Mostowski1949}}
+\earliest{\cite[Theorem~3, p.~147]{Mostowski1949}}
+\origin{\cite[Theorem~6.15, p.~69]{Jech2003}}
 The recursion in Theorem~\ref{thm:pre-set-collapse} is on the relation of being a
 component; the induced membership isomorphism on the extensional quotient
 in Corollary~\ref{cor:model-collapse} is an instance of Mostowski's collapsing theorem. This theorem
@@ -990,27 +1101,43 @@ singletons, and of pairs, separation, power set, union, choice, and infinity \ci
 \cite[p.~61]{Kanamori2012}, pointed out that these axioms do not yield certain large sets. The axiom of replacement fills the gap; its
 history is told by Kanamori \cite{Kanamori2012}. The ordered pair of
 Definition~\ref{def:kuratowski-pair} was defined by Kuratowski in 1921 \cite[p.~171]{Kuratowski1921}.
+In 1914 Hausdorff had remarked that $\{\{a,1\},\{b,2\}\}$ has the properties of the ordered pair if the
+objects $1$ and $2$ differ from each other and from $a$ and $b$, and had described functions as sets of
+ordered pairs
+\cite[pp.~32--33]{Hausdorff1914}; a definition of Wiener is of the same year
+\cite[p.~36]{Enderton1977}.
 
 The picture of the hierarchy goes back to Mirimanoff, who studied in 1917 the sets without an infinite
-descending sequence under membership \cite{Mirimanoff1917}. Mirimanoff described the ranks of these
-sets, and also the sets that are now called von Neumann ordinals, with a characterisation as in
-condition (4) of Proposition~\ref{prop:von-neumann-ordinals} \cite[Section~2]{Kanamori2012}. Von
-Neumann defined the ordinals in 1923 as the sets of their predecessors
+descending sequence under membership \cite[p.~42]{Mirimanoff1917}. Mirimanoff defined the ranks of
+these sets, and showed that those of a given rank, over a given set of indecomposable objects, form a
+set \cite[pp.~51--52]{Mirimanoff1917}. The sets that are now called von Neumann ordinals are there
+too, with an indecomposable object in the place of the empty set, and with a characterisation as in
+condition (4) of Proposition~\ref{prop:von-neumann-ordinals} \cite[pp.~45--47]{Mirimanoff1917}; much
+later this characterisation was attributed to a paper of Raphael Robinson of 1937
+\cite[p.~59]{Kanamori2012}. Von Neumann defined the ordinals in 1923 as the sets of their predecessors
 \cite[nos.~1, 2, and~5, pp.~200--202]{vonNeumann1923}, and compared them there as in
 Proposition~\ref{prop:ordinals-order-types}(3) \cite[nos.~14 and~15, p.~206]{vonNeumann1923}.
-Condition (2) of the same proposition was proposed as the definition by Bernays, in a letter to
-Gödel of 1931 \cite[p.~59]{Kanamori2012}. An axiom of regularity stands in von Neumann's
-axiomatisation of 1925, in the form that no function on the natural numbers yields a descending
-sequence under membership \cite[Axiom~VI.4, p.~239]{vonNeumann1925}; Skolem had considered a similar
-principle earlier \cite[p.~71]{Jech2003}. In 1929 von Neumann defined the sets $V_\alpha$ by
-transfinite recursion, and showed that the axiom of regularity is equivalent to the statement that
-every set belongs to one of them, and that it is consistent with the other axioms if these are
-consistent \cite{vonNeumann1929Consistency}, \cite[Section~3]{Kanamori2012}.
+Condition (2) of Proposition~\ref{prop:von-neumann-ordinals} was proposed as the definition by
+Bernays, in a letter to Gödel of 1931 \cite[p.~59]{Kanamori2012}. An axiom of regularity stands in
+von Neumann's axiomatisation of 1925, in the form that no function on the natural numbers yields a
+descending sequence under membership \cite[Axiom~VI.4, p.~239]{vonNeumann1925}; Skolem had considered a similar
+principle earlier \cite[p.~71]{Jech2003}. In 1929 von Neumann defined a hierarchy by transfinite
+recursion. Its objects are functions, and a layer consists of the functions whose arguments and
+values belong to an earlier layer \cite[pp.~236--237]{vonNeumann1929Consistency}; this is in effect
+the hierarchy of the sets $V_\alpha$ \cite[p.~65]{Kanamori2012}. Von Neumann showed that the axiom of
+regularity holds for the objects in the layers, that it implies conversely that every object belongs
+to a layer, and that it is consistent with the other axioms if these are consistent
+\cite[pp.~238--239]{vonNeumann1929Consistency}.
 
-Zermelo's paper of 1930 is the first in which replacement and regularity stand together among the
-axioms. It determines the models of these axioms, which are built in stages from a set of atoms: the
-number of stages is $\omega$ or an inaccessible cardinal \cite{Zermelo1930},
-\cite[Section~3]{Kanamori2012}. This is the origin of Theorem~\ref{thm:zfc-axioms-model}. That a
+In 1930 Zermelo added replacement and regularity to the axioms of 1908, left out the axiom of
+infinity, and treated choice as a principle of logic \cite[pp.~30--31]{Zermelo1930}. The paper
+determines the models of these axioms, which are built in stages from a set of atoms
+\cite[p.~36]{Zermelo1930}: the number of stages is $\omega$ or an inaccessible cardinal
+\cite[pp.~33--35, 39--40, and~44]{Zermelo1930}, \cite[p.~66]{Kanamori2012}. This is the origin of
+Theorem~\ref{thm:zfc-axioms-model}. If there is only one atom, which takes the place of the empty
+set, then the cardinalities of the stages are those of Propositions~\ref{prop:hierarchy-cardinality}
+and~\ref{prop:inaccessible-hierarchy}, and the sets of the model are its subsets of smaller
+cardinality \cite[pp.~37--38]{Zermelo1930}. That a
 rank $V_\delta$ below an inaccessible cardinal $\kappa$ can be an elementary substructure of
 $V_\kappa$, as in Remark~\ref{rem:zfset-mathlib}, is due to Montague and Vaught
 \cite{MontagueVaught1959}, as Jech records in the notes to Chapter~12 \cite{Jech2003}. Mostowski
@@ -1018,12 +1145,12 @@ proved the collapsing theorem in 1949 \cite[Theorem~3, p.~147]{Mostowski1949}. G
 universes come from the seminar SGA~4, where an appendix by Bourbaki compares them with the strongly
 inaccessible cardinals \cite[Expos{\'e}~I, appendix, Sections~5--6]{ArtinGrothendieckVerdier1972}; the
 cardinals $0$ and $\aleph_0$ are included there. Williams proved in 1969, in Gödel's set theory with
-the axiom of foundation, that they are the sets $V_\kappa$ with $\kappa$ inaccessible
-\cite{Williams1969}.
+the axiom of foundation, that they are the sets $V_\kappa$ with $\kappa$ inaccessible, and recorded
+what was known from the work of Kruse and of Shepherdson \cite[pp.~1--2]{Williams1969}.
 
 The model of sets as trees of types comes from Aczel, who used it in 1978 to interpret a constructive
 set theory in Martin-Löf's type theory \cite{Aczel1978},
-\cite[pp.~17 and~23]{Aczel1986}. Werner adapted the construction in 1997 to
+\cite[pp.~17, 23, and~24]{Aczel1986}. Werner adapted the construction in 1997 to
 the calculus of inductive constructions, on which Coq is based, and interpreted ZFC in it with the
 help of an axiom of choice for types. With the converse interpretation this compares universes of types
 with inaccessible cardinals \cite{Werner1997}. Definitions~\ref{def:pre-set}

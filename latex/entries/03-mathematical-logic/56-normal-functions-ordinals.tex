@@ -48,9 +48,16 @@ $F^0(\alpha)=\alpha$ and $F^{n+1}(\alpha)=F(F^n(\alpha))$.
   function, by iteration}
 \origin{\cite[pp.~114--115]{Hausdorff1914} for one function;
   \cite[Exercise~2.7]{Jech2003} for one function}
-\otherhypotheses{\cite[Theorems~4 and~5, pp.~283--284]{Veblen1908} for functions on an
-  initial ordinal; \cite[Lemmas~3.4.2 and~3.4.4]{Pohlers2009} for functions and closed
-  unbounded sets on a regular uncountable cardinal}
+\otherhypotheses{\cite[Theorems~4 and~5, pp.~283--284]{Veblen1908} for functions on a
+  regular initial ordinal greater than $\omega$; \cite[Lemmas~3.4.2 and~3.4.4]{Pohlers2009}
+  for functions and closed unbounded sets on a regular uncountable cardinal}
+\flawed{\cite[Theorems~4 and~5, pp.~283--284]{Veblen1908}: the two theorems, on the fixed
+  points of a function and on the common elements of closed sets, are stated for every
+  initial ordinal $\delta>\omega$, but they can fail if $\delta$ is singular. For
+  $\delta=\omega_\omega$ the function given by $F(\xi)=\omega+\xi$ for $\xi\leq\omega$ and
+  $F(\xi)=\omega_n+\xi$ for $\omega_{n-1}<\xi\leq\omega_n$ and $n\geq1$ is normal and has no
+  fixed point, and the closed sets $\{\xi<\delta:\xi>\omega_n\}$ with $n<\omega$ have no
+  common element (noted by ModernMath; the theorems are true for regular $\delta$)}
 Let $(F_i)_{i\in I}$ be a family of normal functions indexed by a set $I$. For an
 ordinal $\alpha$ let $N(\alpha)$ be the supremum of the ordinals
 \[
@@ -91,7 +98,7 @@ Proposition~\ref{prop:supremum-ordinals}(1).
 
 \begin{definition}[Derivative of a normal function]\label{def:derivative-normal-function}
 \uses{def:normal-function, def:enumerating-function, thm:normal-function-fixed-points}
-\earliest{\cite[\S2, p.~284]{Veblen1908} for a function on an initial ordinal}
+\earliest{\cite[\S2, p.~284]{Veblen1908} for a function on a regular initial ordinal}
 \origin{\cite[p.~115]{Hausdorff1914} for one function;
   \cite[Definition~3.4.1]{Pohlers2009} for one function}
 \othername{\cite[p.~284]{Veblen1908}: \emph{first derived function};
@@ -108,8 +115,8 @@ the functions $F_i$.
 \begin{proposition}[Values of the derivative]\label{prop:derivative-normal-function}
 \uses{def:derivative-normal-function, thm:normal-function-fixed-points}
 \origin{\cite[p.~115]{Hausdorff1914} for one function}
-\otherhypotheses{\cite[\S2, Corollary~1, p.~284]{Veblen1908} for one function on an
-  initial ordinal}
+\otherhypotheses{\cite[\S2, Corollary~1, p.~284]{Veblen1908} for one function on a
+  regular initial ordinal}
 Let $(F_i)_{i\in I}$ be a family of normal functions indexed by a set $I$, let $D$ be its
 derivative, and for an ordinal $\alpha$ let $N(\alpha)$ be the least common fixed point
 $\beta\geq\alpha$ of the functions $F_i$.
@@ -569,7 +576,8 @@ Proposition~\ref{prop:epsilon-numbers}.
 \begin{definition}[Veblen functions]\label{def:veblen-functions}
 \uses{def:normal-function, def:enumerating-function, def:ordinal-arithmetic,
   thm:normal-function-fixed-points, prop:enumerating-function, thm:transfinite-induction}
-\earliest{\cite[Theorem~6, p.~285]{Veblen1908} for a function $F$ on an initial ordinal}
+\earliest{\cite[Theorem~6, p.~285]{Veblen1908} for a function $F$ on a regular initial
+  ordinal}
 \origin{\cite[Definition~3.4.6]{Pohlers2009} for $F(\beta)=\omega^\beta$}
 Let $F$ be a normal function. A normal function $\varphi^F_\alpha$ is defined for every
 ordinal $\alpha$ by recursion on $\alpha$. The function $\varphi^F_0$ is $F$. For
@@ -596,7 +604,7 @@ applies.
 \begin{proposition}[Properties of the Veblen functions]\label{prop:veblen-functions}
 \uses{def:veblen-functions, def:normal-function, def:derivative-normal-function}
 \otherhypotheses{\cite[Theorem~6 and Corollary~1, p.~285]{Veblen1908} for the derivatives in
-  item (1) and for the normal function in item (4), on an initial ordinal;
+  item (1) and for the normal function in item (4), on a regular initial ordinal;
   \cite[Theorem~3.4.7, Lemma~3.4.8, Theorem~3.4.9, and
   Corollary~3.4.10]{Pohlers2009} for $F(\beta)=\omega^\beta$, without the continuity in
   item (4)}

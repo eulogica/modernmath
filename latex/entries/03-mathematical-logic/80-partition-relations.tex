@@ -30,14 +30,24 @@ elements. A \emph{colouring} of $[X]^n$ is a function $c\colon[X]^n\to C$, where
 elements are called \emph{colours}.
 
 \begin{definition}[Homogeneous set]\label{def:homogeneous-set}
-\source{\cite[Definition~III.8.9]{Kunen2011}}
+\origin{\cite[p.~107]{Jech2003}, in terms of partitions; \cite[Definition~III.8.9]{Kunen2011}}
+\othermeaning{\cite[Definition~1.2, p.~132]{HajnalLarson2010}: a set with fewer than $n$ elements
+  is not homogeneous, since the sets with $n$ elements must take exactly one colour}
 Let $X$ and $C$ be sets, $n\in\mathbb{N}$, and $c\colon[X]^n\to C$. A set $H\subseteq X$ is
 \emph{homogeneous} for $c$ if $c(s)=c(t)$ for all $s,t\in[H]^n$.
 \end{definition}
 
 \begin{definition}[Partition relation]\label{def:partition-relation}
 \uses{def:homogeneous-set, def:cardinality}
-\source{\cite[Definition~III.8.9]{Kunen2011}}
+\earliest{\cite[pp.~429--430 and~435--436]{ErdosRado1956}}
+\origin{\cite[(9.3), p.~109]{Jech2003} for infinite $\kappa$ and $\lambda$;
+  \cite[Definition~III.8.9]{Kunen2011}}
+\othername{\cite[\S3, p.~428]{ErdosRado1953}: \emph{decomposition relation};
+  \cite[p.~98]{ErdosHajnalRado1965}: \emph{ordinary partition relation} and \emph{I-relation}}
+\othermeaning{\cite[(2), p.~430]{ErdosRado1956} for order types, and \cite[Definition~1.3]{HajnalLarson2010}
+  for ordinals: the homogeneous set has a given order type; \cite[\S3, p.~428]{ErdosRado1953} for
+  $n=2$ and two colours, and \cite[(1), p.~429]{ErdosRado1956} for all $n$: the cardinality of
+  the homogeneous set depends on its colour}
 Let $\kappa$, $\lambda$, and $\mu$ be cardinals and $n\in\mathbb{N}$. The \emph{partition relation}
 \[
 \kappa\to(\lambda)^n_\mu
@@ -49,6 +59,9 @@ does not hold, one writes $\kappa\not\to(\lambda)^n_\mu$.
 
 \begin{proposition}[Properties of partition relations]\label{prop:partition-relation-basic}
 \uses{def:homogeneous-set, def:partition-relation}
+\earliest{\cite[Theorem~12, p.~433]{ErdosRado1956} for item (2)}
+\origin{\cite[p.~109]{Jech2003} for item (2), with $\kappa$ and $\lambda$ infinite;
+  \cite[p.~237]{Kunen2011} for item (2), with $\mu'=\mu$}
 Let $\kappa$, $\lambda$, and $\mu$ be cardinals and $n\in\mathbb{N}$.
 \begin{enumerate}
 \item Let $c$ be a colouring of $[X]^n$. Every subset of a homogeneous set for $c$ is homogeneous for
@@ -87,7 +100,10 @@ this is homogeneous by (1).
 
 \begin{proposition}[Pigeonhole principles as partition relations]\label{prop:partition-relation-pigeonhole}
 \uses{def:partition-relation, def:cofinality, def:regular-cardinal, def:successor-cardinal}
-\source{\cite[pp.~237 and~238]{Kunen2011}}
+\earliest{\cite[p.~430]{ErdosRado1956} for items (2) and (3)}
+\origin{\cite[p.~109]{Jech2003} for items (2) and (3); \cite[pp.~237 and~238]{Kunen2011} for item
+  (2) with $\mu=\aleph_0$ and for $\kappa^+$ in item (3); \cite[p.~136]{HajnalLarson2010} for
+  item (2)}
 Let $\kappa$, $\lambda$, and $\mu$ be cardinals.
 \begin{enumerate}
 \item $\kappa\to(\lambda)^1_\mu$ if and only if for all sets $X$ and $C$ with $|X|=\kappa$ and
@@ -116,8 +132,12 @@ constant on $f^{-1}(\{y\})$. Now use (1).
 
 \begin{theorem}[Ramsey's theorem for infinite sets]\label{thm:ramsey-infinite}
 \uses{def:partition-relation}
-\origin{\cite[Theorem~A]{Ramsey1930}}
-\source{\cite[Theorem~9.1]{Jech2003}}
+\earliest{\cite[Theorem~A, p.~264]{Ramsey1930}}
+\origin{\cite[Theorem~9.1]{Jech2003}; \cite[Theorem~2.3]{HajnalLarson2010};
+  \cite[Theorem~2.1]{Halbeisen2012}}
+\otherhypotheses{\cite[pp.~286--287]{Sierpinski1933} for $n=k=2$;
+  \cite[Theorem~I, p.~250]{ErdosRado1950} for any number of colours, where the colouring has one
+  of $2^n$ canonical forms on an infinite subset}
 $\aleph_0\to(\aleph_0)^n_k$ for all positive integers $n$ and $k$: if $X$ is an infinite set and the
 subsets of $X$ with $n$ elements are coloured with $k$ colours, then $X$ has an infinite subset all of
 whose subsets with $n$ elements have the same colour.
@@ -160,6 +180,8 @@ colour does not depend on the greatest element.
 
 \begin{definition}[End-homogeneous set]\label{def:end-homogeneous-set}
 \uses{def:homogeneous-set}
+\origin{\cite[Definition~2.1, p.~134]{HajnalLarson2010}, as a property of the colouring on the
+  set $H$}
 Let $X$ be a linearly ordered set, $n\geq1$ an integer, and $c\colon[X]^{n+1}\to C$. A set $H\subseteq X$
 is \emph{end-homogeneous} for $c$ if
 \[
@@ -187,6 +209,8 @@ element, $x=y$.
 
 \begin{lemma}[From end-homogeneous to homogeneous sets]\label{lem:end-homogeneous-to-homogeneous}
 \uses{def:end-homogeneous-set, def:homogeneous-set}
+\earliest{\cite[p.~470]{ErdosRado1956}, as a step in the proof of Theorem~39}
+\origin{\cite[Lemma~2.2, p.~134]{HajnalLarson2010}}
 Let $X$ be a linearly ordered set, $n\geq1$ an integer, $c\colon[X]^{n+1}\to C$, and $H\subseteq X$ an
 end-homogeneous set for $c$. Let $H'$ be the set of the elements of $H$ that are not the greatest element
 of $H$. There is a colouring $d\colon[H']^n\to C$ with
@@ -209,7 +233,11 @@ $x'$. Then $c(t)=d(t\setminus\{x\})=d(t'\setminus\{x'\})=c(t')$.
 
 \begin{theorem}[Existence of end-homogeneous sets]\label{thm:end-homogeneous-sets}
 \uses{def:end-homogeneous-set, def:well-order, def:successor-cardinal, def:cardinal-operations}
-\source{\cite[Proof of Theorem~39]{ErdosRado1956}}
+\earliest{\cite[proof of Theorem~39, pp.~469--470]{ErdosRado1956}}
+\origin{\cite[Theorem~2.5]{HajnalLarson2010}, with $\lambda^+$ for its $\kappa$}
+\otherhypotheses{\cite[proof of Theorem~I, p.~365]{Erdos1942} for $n=1$, and \cite[proof of
+  Lemma~III.8.11]{Kunen2011} for $n=1$ and $\lambda=\aleph_0$, both for an order found in the
+  proof}
 Let $\lambda$ be an infinite cardinal, $X$ a well-ordered set with $|X|>2^\lambda$, $C$ a set with
 $|C|\leq\lambda$, $n\geq1$ an integer, and $c\colon[X]^{n+1}\to C$. There is a set $H\subseteq X$ with
 $|H|=\lambda^+$ that is end-homogeneous for $c$. For $n=1$ this says that the colour of $\{x,y\}$, for
@@ -273,7 +301,11 @@ Theorem~\ref{thm:cantor-cardinality}. This contradicts $|X|>2^\lambda$.
 
 \begin{definition}[Iterated powers of two]\label{def:iterated-powers-of-two}
 \uses{def:cardinal-operations}
-\source{\cite[Exercise~III.8.13]{Kunen2011}}
+\earliest{\cite[\S8.2, p.~194]{Kurepa1959}, as $2_n\kappa$, for any base in the place of $2$}
+\origin{\cite[p.~18]{Kanamori2010}; \cite[p.~175]{LambieHanson2023};
+  \cite[Exercise~III.8.13]{Kunen2011}}
+\othername{\cite[Exercise~III.8.13]{Kunen2011} and \cite[Definition~2.8]{HajnalLarson2010}:
+  $\exp_n(\kappa)$}
 For a cardinal $\kappa$ the cardinals $\beth_n(\kappa)$, for $n\in\mathbb{N}$, are defined by recursion:
 \[
 \beth_0(\kappa)=\kappa,\qquad\beth_{n+1}(\kappa)=2^{\beth_n(\kappa)}.
@@ -301,8 +333,12 @@ assertion take $\alpha=0$.
 
 \begin{theorem}[Erdős--Rado theorem]\label{thm:erdos-rado}
 \uses{def:partition-relation, def:iterated-powers-of-two, def:successor-cardinal}
-\origin{\cite[Theorem~39]{ErdosRado1956}; \cite[Theorem~I]{Erdos1942}}
-\source{\cite[Theorem~9.6]{Jech2003}; \cite[Exercise~III.8.13]{Kunen2011}}
+\earliest{\cite[Theorem~39(i), pp.~467--468]{ErdosRado1956}, from which it follows by induction on
+  $n$}
+\origin{\cite[Theorem~9.5, p.~198]{Kurepa1959}; \cite[Corollary~2.10]{HajnalLarson2010};
+  \cite[Exercise~9.2]{Jech2003}; \cite[Exercise~III.8.13]{Kunen2011}}
+\otherhypotheses{\cite[Theorem~I, p.~364]{Erdos1942} for $n=1$; \cite[Theorem~9.6]{Jech2003} for
+  $\kappa=\aleph_0$}
 Let $\kappa$ be an infinite cardinal and $n\in\mathbb{N}$. Then
 \[
 \beth_n(\kappa)^+\to(\kappa^+)^{n+1}_\kappa.
@@ -331,6 +367,7 @@ The last assertions are the case $n=1$, for an arbitrary $\kappa$ and for $\kapp
 
 \begin{corollary}[Erdős--Rado theorem for beth numbers]\label{cor:erdos-rado-beth}
 \uses{def:partition-relation, def:beth-numbers, def:successor-cardinal}
+\otherhypotheses{\cite[Theorem~9.6]{Jech2003} for item (1) with $\alpha=0$}
 Let $\alpha$ be an ordinal and $n\in\mathbb{N}$.
 \begin{enumerate}
 \item $(\beth_{\alpha+n})^+\to((\beth_\alpha)^+)^{n+1}_{\beth_\alpha}$.
@@ -353,8 +390,17 @@ of $n$, and Proposition~\ref{prop:partition-relation-basic}(2).
 
 \begin{proposition}[Colourings without large homogeneous sets]\label{prop:partition-relation-power-fails}
 \uses{def:partition-relation, def:successor-cardinal, def:cardinal-operations}
-\origin{\cite[p.~364]{Erdos1942}; \cite{Sierpinski1933}}
-\source{\cite[Lemmas~9.3 and~9.4]{Jech2003}}
+\earliest{\cite[p.~364]{Erdos1942} for item (1), with the proof for $\kappa=\aleph_0$;
+  \cite[(27), p.~437]{ErdosRado1953} for item (3), with a bound for one of the two
+  colours that may be smaller, in a part that assumes the generalized continuum hypothesis,
+  although the proof does not use it; \cite[\S8.6, pp.~196--197]{Kurepa1959} for item (2), where
+  the bound for the monotone sequences is stated without proof}
+\origin{\cite[Theorem~7(ii), p.~432]{ErdosRado1956} for item (3), with the same bound and
+  without that hypothesis; \cite[Lemmas~9.3 and~9.4]{Jech2003} for items (1) and (2)}
+\otherhypotheses{\cite[pp.~285--286]{Sierpinski1933} for $\kappa=\aleph_0$, item (3);
+  \cite[Theorem~30, p.~445]{ErdosRado1956} for $\kappa=\aleph_0$, item (2);
+  \cite[pp.~364--365]{Erdos1942} for the successor cardinals $\kappa$, items (2) and (3), under
+  the generalized continuum hypothesis and without proof}
 Let $\kappa$ be an infinite cardinal.
 \begin{enumerate}
 \item $2^\kappa\not\to(3)^2_\kappa$.
@@ -409,21 +455,38 @@ symmetric relation on the countable ordinals such that every uncountable set of 
 distinct elements that are related and two that are not; the relation compares the order of the ordinals with
 the order of real numbers attached to them \cite[pp.~285 and~286]{Sierpinski1933}. This is
 $\aleph_1\not\to(\aleph_1)^2_2$. Jech credits $2^\kappa\not\to(\kappa^+)^2_2$ to that paper
-\cite[Lemma~9.4 and p.~123]{Jech2003}.
+\cite[Lemma~9.4 and p.~123]{Jech2003}. Erdős, Hajnal, and Rado credit to it the case $\kappa=\aleph_0$,
+and report that Kurepa proved the relation for every infinite $\kappa$, independently and somewhat later
+\cite[p.~93]{ErdosHajnalRado1965}. It is in a paper of Kurepa of 1959 on the cardinality of a graph in
+terms of its chains and antichains \cite[\S8.6, pp.~196--197]{Kurepa1959}. Erdős and Rado had published
+$\kappa^+\not\to(\kappa^+)^2_2$ for every infinite $\kappa$ in 1953, with a bound for one of the two colours
+that may be smaller, in a part of their paper that assumes the generalized continuum hypothesis
+\cite[p.~437]{ErdosRado1953}. They stated the same relation without this hypothesis in 1956
+\cite[Theorem~7(ii)]{ErdosRado1956}.
 
 Erdős proved the relation $(2^\kappa)^+\to(\kappa^+)^2_\kappa$ in 1942, in the language of complete graphs
 that are split into subgraphs. He remarked that it is the best possible, because the complete graph with
 $2^\kappa$ points is the union of $\kappa$ graphs without triangles
-\cite[Theorem~I and p.~364]{Erdos1942}. Erdős and Rado developed a general theory in 1956, for order types
-as well as for cardinals. They deduced the relation for pairs again from a theorem that raises the exponent
-by one, from which the relations for all exponents follow \cite[Theorems~4 and~39]{ErdosRado1956}. According to
-Jech, the arrow notation was introduced in that paper \cite[p.~122]{Jech2003}. Jech also reports that Erdős and
-Rado proved that the relation $(\beth_n)^+\to(\aleph_1)^{n+1}_{\aleph_0}$ is the best possible for every $n$
-\cite[p.~111]{Jech2003}.
+\cite[Theorem~I and p.~364]{Erdos1942}. Erdős and Rado introduced the arrow notation in 1953, for pairs and
+two colours, as an abbreviation \cite[\S3, p.~428]{ErdosRado1953}; Hajnal and Larson credit its invention to Rado
+\cite[p.~130]{HajnalLarson2010}. They extended it to all finite exponents and to any number of colours in 1956,
+in a general theory for order types as well as for cardinals \cite[pp.~429 and~430]{ErdosRado1956}. There they
+deduced the relation for pairs again from a theorem that raises the exponent by one, from which the relations
+for all exponents follow \cite[Theorems~4 and~39]{ErdosRado1956}. According to Erdős, Hajnal, and Rado, Kurepa
+found relations of this kind independently and at about the same time \cite[p.~93]{ErdosHajnalRado1965}. His
+paper of 1959 has the theorem for all exponents, with iterated powers, and a proof that also attaches to every
+point a sequence of earlier points \cite[Theorems~8.4 and~9.5]{Kurepa1959}.
+
+Jech reports that Erdős and Rado proved that the relation
+$(\beth_n)^+\to(\aleph_1)^{n+1}_{\aleph_0}$ is the best possible for every $n$ \cite[p.~111]{Jech2003}.
+Kurepa, who had it from Erdős, credits to Hajnal a proof of 1959 that the bound is the best possible for every
+exponent \cite[p.~198]{Kurepa1959}.
 
 The proof of Theorem~\ref{thm:end-homogeneous-sets} is that of Erdős and Rado in the form given to it in Tau
 Ceti. They attach to every point an increasing sequence of points that ends with it, and show that the point
-is determined by the length of the sequence and the colours along it \cite[p.~469]{ErdosRado1956}. Kunen
+is determined by the length of the sequence and the colours along it \cite[p.~469]{ErdosRado1956}. Hajnal and
+Larson, who call a colouring of this kind endhomogeneous, arrange the points in a tree for the same purpose
+\cite[Definition~2.1 and Theorem~2.5]{HajnalLarson2010}. Kunen
 proves $(2^{\aleph_0})^+\to(\aleph_1)^2_{\aleph_0}$ with elementary submodels, and mentions a model-theoretic
 argument of Simpson of 1970 \cite[Lemma~III.8.11 and p.~238]{Kunen2011}. The proof of
 Proposition~\ref{prop:partition-relation-power-fails} is that of Jech \cite[Lemmas~9.3 to~9.5]{Jech2003}.
