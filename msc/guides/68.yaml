@@ -3,8 +3,8 @@
   title: Computer science
   topics: computation, algorithms, data, and artificial intelligence
   description: >-
-    Computer science: the class NP, quantum query complexity, and computer systems, software,
-    data, artificial intelligence, and algorithms.
+    Computer science: the class NP, quantum query complexity, distances of words, and computer
+    systems, software, data, artificial intelligence, and algorithms.
   about:
     - >-
       Some problems are hard to solve although a proposed solution is easy to check. The class
@@ -17,6 +17,10 @@
       read a superposition of the bits of the input, and the
       [number of queries](68-computer-science/02-quantum-query-complexity) that suffices for
       every Boolean function if a small error is allowed.
+    - >-
+      The [insertion-deletion distance](68-computer-science/04-insertion-deletion-distance) of
+      two words is the least number of letters that have to be deleted from and inserted in
+      one of them to obtain the other.
     - >-
       This area is also for the mathematics of computers and of computation: the organization
       of computer systems, programming languages, data structures and databases, models of
@@ -85,13 +89,18 @@
       are treated in the area [Mathematical logic and foundations](03-XX).
 68Rxx:
   title: Discrete mathematics in relation to computer science
-  topics: MSC2020 subjects
+  topics: distances of words
   description: >-
-    Discrete mathematics in relation to computer science: the sub-area 68Rxx of MSC2020 and
-    its subjects.
+    Combinatorics on words: the insertion-deletion distance and common subsequences, and
+    other discrete mathematics in relation to computer science.
   about:
     - >-
-      This sub-area is for discrete mathematics in relation to computer science:
+      The [insertion-deletion distance](68-computer-science/04-insertion-deletion-distance) of
+      two words counts the letters that are left over when a longest common subsequence is
+      removed from both. It stays large if each letter is replaced by a word of a fixed length,
+      and if the words for different letters are far from each other, also in their long parts.
+    - >-
+      This sub-area is also for other discrete mathematics in relation to computer science:
       combinatorics, satisfiability, graphs, metric embeddings, and combinatorics on words.
 68Txx:
   title: Artificial intelligence
