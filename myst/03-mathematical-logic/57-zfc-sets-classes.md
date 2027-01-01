@@ -973,8 +973,8 @@ The ordered pair of {prf:ref}`def-kuratowski-pair` was defined by Kuratowski in 
 {cite}`Kuratowski1921`). In 1914 Hausdorff had remarked that $\{\{a,1\},\{b,2\}\}$ has the
 properties of the ordered pair if the objects $1$ and $2$ differ from each other and from $a$ and
 $b$, and had described functions as sets of ordered pairs
-(pp. 32–33 of {cite}`Hausdorff1914`); a definition of Wiener is of the same year (p. 36 of
-{cite}`Enderton1977`).
+(pp. 32–33 of {cite}`Hausdorff1914`); a definition of Wiener is of the same year (p. 388 of
+{cite}`Wiener1914`).
 
 The picture of the hierarchy goes back to Mirimanoff, who studied in 1917 the sets without an
 infinite descending sequence under membership (p. 42 of {cite}`Mirimanoff1917`). Mirimanoff
