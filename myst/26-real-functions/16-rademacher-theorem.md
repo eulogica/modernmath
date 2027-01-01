@@ -392,6 +392,9 @@ The map in (2) appears also after {prf:ref}`cor-derivatives-of-functions-of-boun
 For $n\geq2$ the functions in $W^{1,n}(\mathbb{R}^n)$ need not have a continuous representative ({prf:ref}`ex-log-log-sobolev`). So the hypothesis $p>n$ in
 {prf:ref}`thm-differentiability-of-sobolev-functions` cannot be replaced by $p\geq n$.
 
+The product rule and the integration by parts for locally Lipschitz functions, the convergence of the difference quotients in $L^p$, and the
+theorem of Stepanov, which weakens the hypothesis of Rademacher's theorem, are on [](#sec-gradients-of-lipschitz-functions).
+
 % history
 
 The theorem is in a paper of Rademacher of 1919, for functions of two variables (§3, Satz I of
@@ -412,6 +415,14 @@ shows that the function is differentiable at the Lebesgue points of its weak gra
 {prf:ref}`ex-limits-of-rademacher-theorem`(1) is a simple case of a theorem of Zahorski of 1946,
 which describes the sets of the points where a Lipschitz function of one variable has no
 derivative (Theorem 3 of {cite}`Zahorski1946`).
+
+In higher dimensions the corresponding question depends on the dimension of the target. From a theorem of Preiss of 1990 on Lipschitz
+functions on Banach spaces {cite:p}`Preiss1990` it follows that for $n\geq2$ there is a null set in $\mathbb{R}^n$ that contains a point of
+differentiability of every real Lipschitz function on $\mathbb{R}^n$, as Preiss and Speight report (Section 1 of {cite}`PreissSpeight2015`).
+They proved in 2015 that for $n\geq2$ there is even a null set in $\mathbb{R}^n$ that contains a point of differentiability of every
+Lipschitz map $\mathbb{R}^n\to\mathbb{R}^{n-1}$ (Theorem 1.1 of {cite}`PreissSpeight2015`). Together with results that had been announced by
+Alberti, Csörnyei, and Preiss and by Csörnyei and Jones, this gives the complete answer: every null set of $\mathbb{R}^n$ is contained in
+the exceptional set of a Lipschitz map $\mathbb{R}^n\to\mathbb{R}^m$ if and only if $m\geq n$ (Section 1 of {cite}`PreissSpeight2015`).
 
 % formalisation-note
 

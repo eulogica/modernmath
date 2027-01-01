@@ -75,10 +75,11 @@ It is formalised.
 """
 
 
-def a_copy(source=SOURCE):
-    """The Copies of a small encyclopaedia, and SOURCE as Markdown."""
+def a_copy(source=SOURCE, said=""):
+    """The Copies of a small encyclopaedia, and SOURCE as Markdown; said is the LaTeX of its
+    theorem."""
     statement = dict(label="thm:a", kind="theorem", num="46B10.1.1", title="Duals", cites=["Brezis2011"],
-                     text="", section=9, file=STEM)
+                     text=said, section=9, file=STEM)
     src = dict(entries=[dict(file=STEM, n=9, page="46B10.1", title="Dual spaces", label="sec:duality")],
                statements=[statement], deps={"thm:a": dict(statement=[], proof=["def:b"])},
                figures=[], subsections=[], proofs=[])
@@ -159,6 +160,17 @@ class MarkdownCopy(unittest.TestCase):
         self.assertIn("By (4) and [Brezis2011, Davidson2025]", text)
         self.assertIn("After the table.", text)
         self.assertNotIn("Clear", text)
+
+    def test_the_sources_end_the_statement_and_are_in_the_data(self):
+        made, text = a_copy(said="\\origin{\\cite[p.~7]{Davidson2025}}\n\\othername{\\cite{Kelley1975}, as X}\n")
+        self.assertIn("\n\n*Sources:* [Davidson2025], p. 7\n\n*Other names:* [Kelley1975], as X\n", text)
+        # A work that only a source names is among the works cited.
+        self.assertIn("\n- [Kelley1975] John L. Kelley", text.split("## Works cited")[1])
+        with mock.patch.object(copies.search, "main_results", return_value=set()):
+            self.assertEqual(made.data()["statements"][0]["sources"],
+                             {"Sources": "[Davidson2025], p. 7", "Other names": "[Kelley1975], as X"})
+            self.assertIsNone(self.made.data()["statements"][0]["sources"])
+        self.assertNotIn("*Sources:*", self.text)
 
     def test_the_data_number_a_page_by_its_label(self):
         with mock.patch.object(copies.search, "main_results", return_value=set()):

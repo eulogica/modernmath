@@ -1382,3 +1382,94 @@ def:minimally-almost-periodic:
       direction, by the product of the groups U(d) over the elements of
       G. Minimally almost periodic groups are not defined.
     checked: 2026-12-29
+
+def:almost-invariant-vectors:
+  - decl: [ContRepresentation.HasAlmostInvariantVectors, ContRepresentation.hasAlmostInvariantVectors_def]
+    source: tauceti
+    match: partial
+    note: >-
+      Almost invariant vectors for a representation of a group without topology, tested on finite sets. For a unitary representation of a
+      discrete group on a complex Hilbert space this is item (3). The compact sets of a topological group are not considered.
+    checked: 2026-12-29
+
+prop:unitary-representation-constructions:
+  - decl: [ContRepresentation.hilbertSum, ContRepresentation.isUnitary_hilbertSum, ContRepresentation.mem_invariants_hilbertSum_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) without the continuity: the Hilbert sum of a family of unitary representations is unitary, and a vector is invariant
+      exactly when all its components are. For a discrete group this is the whole of item (2).
+    checked: 2026-12-29
+
+def:property-t:
+  - decl: [Subgroup.RelativePropertyT, Subgroup.IsKazhdanPair]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of discrete groups. The code defines relative property (T) and Kazhdan pairs for a subgroup Λ of a group Γ, where the
+      nonzero vector has to be fixed by Λ only. Property (T) and the Kazhdan pairs of Γ are the case Λ = Γ, written ⊤. The sets in a
+      Kazhdan pair are finite, and the Hilbert spaces are taken in one fixed universe.
+    checked: 2026-12-29
+
+prop:kazhdan-pair:
+  - decl: [Subgroup.relativePropertyT_iff_exists_isKazhdanPair, Subgroup.IsKazhdanPair.exists_mem_invariants_norm_sub_lt]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of discrete groups and finite sets, with Λ = ⊤ in the code. The first declaration is item (1), and the second one is
+      the estimate of item (2) in the form with strict inequalities: if every element of the finite set F moves ξ by less than δε, then
+      ξ has distance less than ε from an invariant vector.
+    checked: 2026-12-29
+
+prop:compact-groups-property-t:
+  - decl: [Subgroup.relativePropertyT_top_of_finite, Subgroup.isKazhdanPair_top_univ_one]
+    source: tauceti
+    match: partial
+    note: >-
+      Finite groups have property (T), and (Γ, 1) is a Kazhdan pair for a finite group Γ. The statement here has the better constant √2
+      and holds for all topological groups.
+    checked: 2026-12-29
+
+prop:property-t-quotients:
+  - decl: Subgroup.RelativePropertyT.map
+    source: tauceti
+    match: partial
+    note: >-
+      The case of discrete groups: relative property (T) of a subgroup passes to its image under a homomorphism. For the whole group and
+      a surjective homomorphism this gives property (T) for the second group. Dense images and Kazhdan pairs are not in the declaration.
+    checked: 2026-12-29
+
+thm:amenable-property-t:
+  - decl: Subgroup.not_relativePropertyT_top_of_hasFoelnerSets
+    source: tauceti
+    match: partial
+    note: >-
+      An infinite group with Følner sets does not have property (T). Tau Ceti proves in another file (TauCeti.amenable_iff_hasFoelnerSets) that
+      a discrete group has Følner sets if and only if it is amenable. The declaration is the implication from amenability and property (T) to finiteness.
+    checked: 2026-12-29
+
+cor:property-t-abelianisation:
+  - decl: Subgroup.not_relativePropertyT_top_multiplicative_int
+    source: tauceti
+    match: partial
+    note: >-
+      Only the group of the integers, written multiplicatively, which does not have property (T).
+    checked: 2026-12-29
+
+prop:property-t-finite-index:
+  - decl: Subgroup.relativePropertyT_top_iff_of_finiteIndex
+    source: tauceti
+    match: same
+    note: >-
+      Property (T) is the relative property of the whole group, written ⊤. The Hilbert spaces are in a universe that contains
+      the group.
+    checked: 2026-12-29
+
+thm:sl3-property-t:
+  - decl: TauCeti.relativePropertyT_inl_slTwo
+    source: tauceti
+    match: related
+    note: >-
+      The theorem on SL_n(ℤ) is not proved in Tau Ceti. The declaration says that the semidirect product ℤ² ⋊ SL₂(ℤ) has the relative
+      property (T) for its normal subgroup ℤ², which is a step in proofs of the theorem.
+    checked: 2026-12-29

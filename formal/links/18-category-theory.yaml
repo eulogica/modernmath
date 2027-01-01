@@ -9187,3 +9187,46 @@ thm:spectral-object-of-truncations:
       The spectral object and its naturality. The uniqueness and the
       description of the values are not stated.
     checked: 2026-12-29
+
+def:global-dimension:
+  - decl: [CategoryTheory.Abelian.globalDimension, CategoryTheory.Abelian.globalDimension_eq_bot_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The code defines the global dimension as the supremum of the
+      projective dimensions of the objects, which is the same number by
+      the proposition on the characterisations of the global dimension.
+      Semisimple and hereditary categories are not defined there.
+    checked: 2026-12-29
+
+prop:global-dimension:
+  - decl: [CategoryTheory.Abelian.globalDimension_def, CategoryTheory.Abelian.globalDimension_eq_iSup_injectiveDimension, CategoryTheory.Abelian.globalDimension_le_iff_hasProjectiveDimensionLE]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the two formulas, and the third one
+      is the bound by a natural number n in terms of the projective
+      dimensions of all objects. The statement on short exact sequences
+      is not covered.
+    checked: 2026-12-29
+
+def:category-algebra:
+  - decl: [TauCeti.CategoryAlgebra, TauCeti.CategoryAlgebra.single_mul_single_same, TauCeti.CategoryAlgebra.single_mul_single_of_ne, TauCeti.CategoryAlgebra.one_eq_sum]
+    source: tauceti
+    match: definition
+    note: >-
+      Item (1), for a preadditive category, that is, for k = ℤ. The product is written in the order of the diagram, so the ring in the code is the
+      opposite ring of the one on this page. The code also allows infinitely many objects, where the ring has no unit element, and it has the
+      structure of an algebra over a commutative ring if the category is linear. The algebra of a category without a linear structure, which is item (2),
+      is not defined there; it is obtained by applying the construction to the free linear category CategoryTheory.Free of Mathlib.
+    checked: 2026-12-29
+
+thm:modules-over-category-algebras:
+  - decl: [TauCeti.CategoryAlgebra.moduleCatEquivModCat, TauCeti.CategoryAlgebra.moduleCatMulOppositeEquivModCatOp]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalences in items (1) and (2) for a preadditive category with finitely many objects and additive functors with values in abelian groups. Because the
+      product in the code has the opposite order, contravariant functors are left modules there, and covariant functors are right modules. The other items, and the
+      linearity of the equivalences over a commutative ring, are not covered.
+    checked: 2026-12-29

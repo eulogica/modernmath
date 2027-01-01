@@ -1942,3 +1942,624 @@ rem:representations-modules:
       augmentation map is the counit of kG, as a homomorphism of
       algebras: it sends ag to a for a in k and g in G.
     checked: 2026-12-29
+
+prop:group-rings-of-amenable-groups:
+  - decl: MonoidAlgebra.opRingEquiv
+    match: partial
+    note: >-
+      Only the isomorphism in (1), in the form that the opposite of the monoid ring R[M] is the monoid
+      ring of the opposite monoid over the opposite ring, for a semiring R. For a group G the map
+      g ↦ g⁻¹ identifies the opposite group with G. The statements (2) and (3) on the strong rank
+      condition are not formalised.
+    checked: 2026-12-29
+
+def:tensor-product-over-an-associative-ring:
+  - decl: [TauCeti.BalancedTensorProduct, TauCeti.BalancedTensorProduct.tmul]
+    source: tauceti
+    match: definition
+    note: >-
+      Items (2) and, inside the definition, the balancing relation of (1). The code takes
+      a commutative ring k, and divides the tensor product of M and N over k by the
+      relations xa ⊗ y = x ⊗ ay for a in the ring A. For k = ℤ this is the tensor product
+      of the page. Right A-modules are modules over the opposite ring of A. Bimodules, item
+      (3), are expressed in the code by actions that commute.
+    checked: 2026-12-29
+
+prop:tensor-product-over-an-associative-ring:
+  - decl: [TauCeti.BalancedTensorProduct.liftEquiv, TauCeti.BalancedTensorProduct.map_comp, TauCeti.BalancedTensorProduct.rid, TauCeti.BalancedTensorProduct.lid, TauCeti.BalancedTensorProduct.assoc, Module.Basis.balancedTensorProductEquiv, TauCeti.BalancedTensorProduct.tensorProductEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      For k = ℤ these are the universal property (1), the compatibility with composition
+      in (2), the isomorphisms of (3) for the ring as a module, the associativity (4), the
+      coordinates of (5) for a free right module in the first variable, and the comparison
+      with the tensor product over a commutative ring in (7). Direct sums of arbitrary
+      modules in (5), the right exactness (6), and the opposite ring in (7) are not among
+      these declarations.
+    checked: 2026-12-29
+
+def:flat-module-over-an-associative-ring:
+  - decl: TauCeti.Module.BalancedFlat
+    source: tauceti
+    match: definition
+    note: >-
+      For left modules M over a ring A. The code requires that I ⊗ M → A ⊗ M is injective
+      for every finitely generated right ideal I of A. This is condition (2) of
+      Theorem~\ref{thm:equational-criterion-over-associative-rings} with the sides
+      exchanged, and TauCeti.Module.balancedFlat_tfae proves that it is equivalent to the
+      definition of the page. TauCeti.Module.balancedFlat_iff_flat shows that over a
+      commutative ring it is the flatness of Mathlib.
+    checked: 2026-12-29
+
+prop:flatness-and-tor:
+  - decl: [TauCeti.Module.balancedFlat_tfae, TauCeti.Module.BalancedFlat.isZero_balancedTor_succ]
+    source: tauceti
+    match: partial
+    note: >-
+      For left modules, with the ring and the modules in one universe. The first
+      declaration contains the equivalence of flatness, of the preservation of injective
+      homomorphisms, and of the vanishing of Tor in degree 1. The second one gives the
+      vanishing of Tor in all positive degrees. The exactness (2) in the middle of a
+      sequence is not stated.
+    checked: 2026-12-29
+
+prop:sums-and-summands-of-flat-modules:
+  - decl: [TauCeti.Module.BalancedFlat.directSum_iff, TauCeti.Module.BalancedFlat.of_retract]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for left modules. Items (2) and (3), on projective modules and on
+      semisimple rings, are not among these declarations.
+    checked: 2026-12-29
+
+prop:flat-modules-in-exact-sequences:
+  - decl: TauCeti.Module.balancedFlat_iff_of_exact
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for left modules. The exactness of the tensored sequence in (1) is not
+      stated.
+    checked: 2026-12-29
+
+thm:equational-criterion-over-associative-rings:
+  - decl: [TauCeti.Module.balancedFlat_iff_equational_criterion, TauCeti.Module.balancedFlat_tfae]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1), (2), (3), and (4), for left modules. The first declaration
+      is the equivalence of (2), which is the definition of flatness in the code, and of
+      the criterion (4) with one relation. The second one contains (1) and (3), with the
+      ring and the module in one universe. The form (5) with several relations is not
+      stated.
+    checked: 2026-12-29
+
+cor:finitely-presented-flat-modules:
+  - decl: [TauCeti.ModCat.Flat.projective_of_isFinitelyPresentedFunctor, TauCeti.Module.balancedFlat_lazard_tfae]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which F is free of finite rank, that is, in which M is finitely
+      presented. The first declaration is about modules over an essentially small
+      preadditive category. The second one contains, for a left module M over a ring, that
+      M is flat if and only if every homomorphism from a finitely presented module to M
+      factors through a finite free module. For a finitely presented flat module and its
+      identity map this gives the assertion. The corollary allows a projective module F
+      that is not finitely generated.
+    checked: 2026-12-29
+
+def:flat-dimension:
+  - decl: [TauCeti.ModCat.HasFlatDimensionLT, TauCeti.ModCat.flatDimension]
+    source: tauceti
+    match: definition
+    note: >-
+      For modules over an essentially small preadditive category. The left modules over a
+      ring correspond to the case of one object. The code defines the flat dimension by
+      the vanishing of Tor for cyclic modules in the other variable, and
+      TauCeti.ModCat.hasFlatDimensionLE_tfae shows that this is equivalent to the existence
+      of a flat resolution of length at most n. The zero module has the flat dimension −∞
+      in the code and on the page.
+    checked: 2026-12-29
+
+prop:flat-dimension-and-tor:
+  - decl: [TauCeti.ModCat.hasFlatDimensionLE_tfae, CategoryTheory.ShortComplex.ShortExact.hasFlatDimensionLT_X₃_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For modules over an essentially small preadditive category. The first declaration is
+      the equivalence of (a), (b), and (c) in item (2), and of (d) for the syzygies of
+      projective resolutions instead of flat ones. The second one is the consequence of
+      item (1) for the flat dimensions of L and M. The isomorphism of the groups Tor in (1)
+      is not part of these declarations.
+    checked: 2026-12-29
+
+def:global-dimension-of-a-ring:
+  - decl: [TauCeti.globalDimension, TauCeti.globalDimension_eq_bot_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The code takes left modules, so its global dimension of a ring is the left global dimension of this page. The supremum is taken in WithBot of the
+      extended natural numbers over the modules in a universe v, and the second declaration says that it is the bottom element exactly for the zero ring, if the ring is
+      small in this universe.
+    checked: 2026-12-29
+
+prop:global-dimension-zero:
+  - decl: TauCeti.globalDimension_eq_zero_iff
+    source: tauceti
+    match: same
+    note: >-
+      For the left global dimension. Since a ring is left semisimple if and only if it is right semisimple, this is the same condition.
+    checked: 2026-12-29
+
+ex:global-dimension-of-principal-ideal-domains:
+  - decl: TauCeti.globalDimension_eq_one_of_isDedekindDomain
+    source: tauceti
+    match: general
+    note: >-
+      The code proves that every Dedekind domain that is not a field has global dimension 1. Principal ideal domains are Dedekind domains.
+    checked: 2026-12-29
+
+prop:global-dimension-and-equivalences:
+  - decl: [CategoryTheory.Equivalence.projectiveDimension_functor_obj, CategoryTheory.Equivalence.globalDimension_eq, TauCeti.globalDimension_matrix]
+    source: tauceti
+    match: general
+    note: >-
+      The first two declarations are for equivalences of arbitrary abelian categories, and give the statement for categories of modules. The last one is
+      the assertion on matrix rings, for left modules and any nonempty finite index set.
+    checked: 2026-12-29
+
+prop:global-dimension-and-nilpotent-ideals:
+  - decl: TauCeti.globalDimension_eq_projectiveDimension_quotient_jacobson
+    source: tauceti
+    match: partial
+    note: >-
+      The code proves the displayed formula for left modules over a semiprimary ring, with the Jacobson radical as the ideal; a nilpotent ideal with a
+      semisimple quotient is the Jacobson radical. The assertion on simple modules is not part of the declaration.
+    checked: 2026-12-29
+
+thm:global-dimension-from-tor:
+  - decl: TauCeti.ModCat.hasProjectiveDimensionLE_iff_isZero_tor
+    source: tauceti
+    match: partial
+    note: >-
+      The code proves the first assertion of item (1) for left modules over an essentially small left perfect preadditive category, with one Tor group for each object
+      of the category. A semiprimary ring is the case of a category with one object. Item (2), on the groups Tor of the semisimple quotient with
+      itself, is not part of the declaration.
+    checked: 2026-12-29
+
+cor:left-and-right-global-dimension:
+  - decl: TauCeti.globalDimension_mulOpposite
+    source: tauceti
+    match: related
+    note: >-
+      The code proves the equality of the left and the right global dimension for rings that are left and right Noetherian. Semiprimary rings need not be
+      Noetherian on either side, so neither statement contains the other.
+    checked: 2026-12-29
+
+def:morita-equivalent-rings:
+  - decl: [MoritaEquivalence, IsMoritaEquivalent]
+    match: definition
+    note: >-
+      Part (2), for left modules. MoritaEquivalence R A B is an equivalence of the categories of left modules over two algebras A and B over
+      a commutative semiring R whose functor is R-linear, and IsMoritaEquivalent R A B says that there is one. The case R = ℤ is part (1),
+      since every equivalence is additive, and left and right modules give the same notion by Theorem~\ref{thm:morita-theorem}. The modules
+      lie in the universe that contains both rings. Morita invariant properties are not defined.
+    checked: 2026-12-29
+
+lem:equivalences-of-module-categories:
+  - decl: [CategoryTheory.Equivalence.finiteProjectiveModules_inverseImage, CategoryTheory.Equivalence.finite_functor_obj_iff, CategoryTheory.Equivalence.projective_functor_obj_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3), for left modules: an equivalence of the categories of modules over two rings preserves and reflects the finitely generated
+      modules, the projective modules, and hence the finitely generated projective modules. Parts (1) and (2) are not linked.
+    checked: 2026-12-29
+
+def:full-idempotent:
+  - decl: IsIdempotentElem.Corner
+    match: partial
+    note: >-
+      The corner ring eAe of an idempotent e of a ring A, which may lack a unit element; the unit element of the corner ring is e. Mathlib has
+      no name for full idempotents. The condition AeA = A is written TwoSidedIdeal.span {e} = ⊤ in Tau Ceti.
+    checked: 2026-12-29
+
+prop:functors-of-a-corner-ring:
+  - decl: [IsIdempotentElem.cornerFunctor, IsIdempotentElem.cornerCounitIso, IsIdempotentElem.endSpanSingletonRingEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The functor M ↦ eM on left modules; the isomorphism e·Hom(eA, N) ≅ N, with the homomorphisms of left modules over eAe, for every
+      idempotent e, where part (2) has Ae ⊗ N instead of Hom(eA, N); and the form of part (4) for left modules, that the opposite of the
+      endomorphism ring of the left module Ae is eAe. The tensor product Ae ⊗ N and the adjunction of part (3) are not covered.
+    checked: 2026-12-29
+
+thm:full-idempotents-and-morita-equivalence:
+  - decl: [IsIdempotentElem.cornerEquivalence, IsIdempotentElem.isMoritaEquivalent_corner]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), and part (3) for left modules: if e generates the ring A as a two-sided ideal, then M ↦ eM is an equivalence from the
+      left A-modules to the left eAe-modules, linear over every commutative semiring over which A is an algebra. The quasi-inverse is
+      N ↦ Hom(eA, N), with the homomorphisms of left eAe-modules, and not N ↦ Ae ⊗ N. The version for right modules in part (2) and the
+      converse in part (4) are not stated.
+    checked: 2026-12-29
+
+ex:full-idempotents:
+  - decl: [ModuleCat.matrixEquivalence, IsMoritaEquivalent.matrix]
+    match: partial
+    note: >-
+      The Morita equivalence of a ring R and the ring of the matrices over R in part (1), for left modules and for matrices whose rows and
+      columns are indexed by a nonempty finite set. The functors are M ↦ Mⁿ and N ↦ E₁₁N, with any diagonal matrix unit instead of E₁₁.
+    checked: 2026-12-29
+  - decl: [Matrix.twoSidedIdeal_span_single_one_eq_top, Matrix.cornerSingleOneEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The other two assertions of part (1): a diagonal matrix unit generates the matrix ring as a two-sided ideal, and its corner ring is
+      isomorphic to the ring of the coefficients. Parts (2), (3), and (4) are not covered.
+    checked: 2026-12-29
+
+prop:ideals-and-full-idempotents:
+  - decl: [IsIdempotentElem.cornerQuotientEquiv, IsIdempotentElem.jacobson_corner]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism in part (3) between the quotient of eAe by I ∩ eAe and the corner ring of A/I, and part (4), both for every idempotent e,
+      full or not. The bijection between the ideals in part (1) and its compatibility with products in part (2) are not stated.
+    checked: 2026-12-29
+
+def:progenerator:
+  - decl: TauCeti.Module.IsGenerator
+    source: tauceti
+    match: definition
+    note: >-
+      Generators, for left modules over a semiring: there are finitely many linear forms φᵢ on M and elements mᵢ of M with ∑ φᵢ(mᵢ) = 1. By
+      TauCeti.Module.isGenerator_iff_iSup_range_eq_top this means that the trace ideal is the whole ring. Progenerators have no name of
+      their own; they are the modules with the instances Module.Finite, Module.Projective, and Module.IsGenerator.
+    checked: 2026-12-29
+
+lem:generators-and-trace-ideals:
+  - decl: [TauCeti.Module.isGenerator_iff_iSup_range_eq_top, TauCeti.Module.isGenerator_iff_exists_surjective, TauCeti.Module.IsGenerator.iSup_range_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      In part (1), for left modules over a semiring: the equivalence of (a) and (b), and that (a) implies (d). The conditions (c) and (e) and
+      part (2) are not stated in this form.
+    checked: 2026-12-29
+
+thm:equivalences-and-bimodules:
+  - decl: TauCeti.ModCat.Bimod.tensorLeftEquivalence
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for essentially small preadditive categories C and D instead of rings, which are the preadditive categories with one object: if
+      two bimodules satisfy Q ⊗ P ≅ C(-,-) and P ⊗ Q ≅ D(-,-), then the tensor product with P is an equivalence of the categories of modules, and
+      the tensor product with Q is its inverse. Parts (2), (3), and (4) are not stated for the tensor product over a ring.
+    checked: 2026-12-29
+
+thm:morita-theorem:
+  - decl: TauCeti.isMoritaEquivalent_iff_exists_progenerator
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (2) and the version of (3) for left modules, for algebras over a commutative semiring: A and B are Morita
+      equivalent if and only if B is isomorphic to the opposite of the endomorphism algebra of a finitely generated projective generator P of
+      the category of left A-modules. The rings and the modules lie in one universe. The symmetry between left and right modules and the
+      conditions (4) and (5) are not stated.
+    checked: 2026-12-29
+
+prop:morita-invariant-properties:
+  - decl: [IsMoritaEquivalent.globalDimension_eq, IsMoritaEquivalent.nonempty_finiteProjectiveModulesK0Equiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) for left modules: Morita equivalent algebras over a commutative semiring have the same global dimension, and the
+      Grothendieck groups of their finitely generated projective modules are isomorphic. Parts (1) and (2) are not covered.
+    checked: 2026-12-29
+
+ex:morita-classes-of-semisimple-rings:
+  - decl: IsSemisimpleRing.exists_isIdempotentElem_full_corner_ringEquiv_pi_divisionRing
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1): a semisimple ring has an idempotent that generates it as a two-sided ideal and whose corner ring is isomorphic to a finite
+      product of division rings. The uniqueness in part (2) is not stated.
+    checked: 2026-12-29
+
+lem:scalar-extension-central-simple:
+  - decl: [Algebra.IsCentral.baseChange, TauCeti.isSimpleRing_baseChange_iff, IsSimpleRing.isSquare_finrank, IsSimpleRing.nonempty_algEquiv_matrix_baseChange_of_isSepClosed, TauCeti.Algebra.isSplittingField_of_finrank_eq_deg, TauCeti.Algebra.exists_isSplittingField_finiteDimensional_isSeparable]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2) are covered: extension of scalars along a field extension preserves centrality and simplicity, the dimension is a
+      square, and over a separably closed extension the algebra is a matrix algebra whose size is the square root of the dimension. For item (4)
+      a subfield whose degree over K is the degree of the algebra is a splitting field, and every such algebra has a finite separable splitting
+      field; that a division algebra has a separable maximal subfield is not part of these declarations. Item (3), that every homomorphism
+      into matrices of the right size extends to an isomorphism, is not stated.
+    checked: 2026-12-29
+
+def:degree-and-splitting-field:
+  - decl: [TauCeti.Algebra.deg, TauCeti.Algebra.IsSplittingField, TauCeti.Algebra.isSplittingField_iff_deg]
+    source: tauceti
+    match: definition
+    note: >-
+      The degree is defined for every algebra as the integer square root of the dimension, which is the degree of the page for central simple algebras.
+      A field L splits A if L ⊗ A is isomorphic to a matrix algebra over L of some size, and the last declaration says that this size may be
+      taken to be the degree. The page speaks of homomorphisms from the algebra into matrices over L, which is equivalent by
+      Lemma~\ref{lem:scalar-extension-central-simple}(3).
+    checked: 2026-12-29
+
+thm:reduced-characteristic-polynomial:
+  - decl: [TauCeti.Algebra.algebraMap_reducedTrace, TauCeti.Algebra.trace_mulLeft_eq_deg_mul_reducedTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      Only the coefficient of degree d - 1, the reduced trace: it is an element of K whose image in L is the trace of the matrix of 1 ⊗ a, for every field
+      extension L and every isomorphism of L ⊗ A with a matrix algebra over L, and the trace of the left multiplication is the degree times the
+      reduced trace. The proof there uses the Skolem-Noether theorem and Galois theory over a separable closure.
+    checked: 2026-12-29
+
+def:reduced-characteristic-polynomial:
+  - decl: TauCeti.Algebra.reducedTrace
+    source: tauceti
+    match: partial
+    note: >-
+      The reduced trace, as a K-linear map on a finite-dimensional central simple algebra, defined through a separable closure of K. The reduced
+      characteristic polynomial and the reduced norm of a general central simple algebra are not defined there.
+    checked: 2026-12-29
+
+ex:reduced-norm-quaternion-algebras:
+  - decl: [TauCeti.Algebra.reducedTrace_quaternionAlgebra, QuaternionAlgebra.reducedTrace_apply, QuaternionAlgebra.normForm, QuaternionAlgebra.normForm_apply_coordinates, QuaternionAlgebra.det_apply_eq_normForm_of_algEquiv_matrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The quaternion algebra has three parameters, with i² = c₁ + c₂ i and j² = c₃; the algebra of the page is the case c₂ = 0. The reduced trace is
+      2 x₀ + c₂ x₁, and it agrees with the reduced trace of central simple algebras if 2 is not 0 in K and the algebra is central and simple. The reduced norm is
+      the quadratic form with the value x star(x), given in coordinates, and for an isomorphism of the algebra with 2 × 2 matrices over the
+      same ring it is the determinant. That the algebra is split by a square root of a is not part of these declarations.
+    checked: 2026-12-29
+
+lem:newton-identities:
+  - decl: MvPolynomial.mul_esymm_eq_sum
+    match: related
+    note: >-
+      Newton's identities for the elementary symmetric polynomials and the power sums in finitely many variables over a commutative ring. The page
+      states the same identities for the coefficients of the characteristic polynomial of a matrix and the traces of its powers.
+    checked: 2026-12-29
+
+prop:reduced-norm-properties:
+  - decl: [TauCeti.Algebra.reducedTrace, TauCeti.Algebra.reducedTrace_mul_comm, TauCeti.Algebra.reducedTrace_algebraMap, TauCeti.Algebra.trace_mulLeft_eq_deg_mul_reducedTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) and the formula for the trace of the left multiplication in item (4). The statements on the reduced norm, on the reduced characteristic
+      polynomial, and on the right multiplication are not covered.
+    checked: 2026-12-29
+
+prop:reduced-norm-functoriality:
+  - decl: [TauCeti.Algebra.reducedTrace_algEquiv, TauCeti.Algebra.reducedTrace_op, TauCeti.Algebra.reducedTrace_tmul]
+    source: tauceti
+    match: partial
+    note: >-
+      The reduced trace is invariant under isomorphisms of K-algebras, takes the same values on the opposite algebra, and is compatible with an
+      extension of the ground field. Isomorphisms that are not the identity on K, matrices over a central simple algebra, the reduced
+      norm, and the reduced characteristic polynomial are not covered.
+    checked: 2026-12-29
+
+lem:determinant-restriction-of-scalars:
+  - decl: LinearMap.det_restrictScalars
+    match: partial
+    note: >-
+      The formula for the determinant, for a free module over a commutative ring S that is free as a module over a commutative ring R; this
+      is more general than the case of a finite extension of fields.
+    checked: 2026-12-29
+  - decl: LinearMap.trace_restrictScalars
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the trace, for a free module over a commutative algebra that is free over a commutative ring; again more general than the page.
+    checked: 2026-12-29
+
+prop:reduced-trace-form:
+  - decl: [TauCeti.Algebra.eq_zero_of_forall_reducedTrace_mul_eq_zero, TauCeti.Algebra.reducedTrace_mul_comm, TauCeti.Algebra.trace_mulLeft_eq_deg_mul_reducedTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      The symmetry and the nondegeneracy in item (1), and the formula of item (3). The determinant of the Gram matrix and the form over a smaller field
+      in item (2) are not covered.
+    checked: 2026-12-29
+
+prop:real-reduced-trace-signature:
+  - decl: TauCeti.nonempty_algEquiv_real_or_quaternion
+    source: tauceti
+    match: partial
+    note: >-
+      The case of division algebras in item (1): a finite-dimensional division algebra over the real numbers with centre R is isomorphic to R or to the
+      quaternions. The signature, the sign of the reduced norm, and the compactness are not covered.
+    checked: 2026-12-29
+
+def:sign-changes:
+  - decl: Polynomial.signVariations
+    match: definition
+    note: >-
+      The number of sign changes in the list of the coefficients without the zeros, for polynomials over a linearly ordered semiring; the zero
+      polynomial has the value 0.
+    checked: 2026-12-29
+
+thm:descartes-rule-of-signs:
+  - decl: Polynomial.roots_countP_pos_le_signVariations
+    match: partial
+    note: >-
+      The inequality, for polynomials over a commutative ring with a strict linear order, where the positive zeros are counted with multiplicities. The
+      statement that the difference is even is not covered.
+    checked: 2026-12-29
+
+def:reduced-norm-products:
+  - decl: [TauCeti.Algebra.semisimpleReducedTrace, TauCeti.Algebra.semisimpleReducedTrace_eq_trace_reducedTrace]
+    source: tauceti
+    match: related
+    note: >-
+      The reduced trace of a finite-dimensional semisimple algebra B over a field F of characteristic 0, with values in F. It is the sum over the simple
+      factors of the field trace from the centre of the factor to F, applied to the reduced trace of the factor over its centre; the second
+      declaration says this for a simple algebra. The page takes the reduced trace with values in the centre, for products over arbitrary fields. The reduced norm is not defined there.
+    checked: 2026-12-29
+
+def:separable-algebra:
+  - decl: [TauCeti.Algebra.semisimpleReducedTrace, TauCeti.Algebra.semisimpleReducedTrace_eq_trace_reducedTrace_of_ne_zero, Algebra.regularTraceForm]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the reduced trace over the ground field of a finite-dimensional semisimple algebra, defined through the traces of the left
+      multiplications on the isotypic components, which are divided by the degrees. So it has the meaning of the page only if the degrees are invertible
+      in the field, for example in characteristic zero. For a simple algebra whose degree over its centre is not zero in the field, the second one says that it is
+      the field trace of the reduced trace over the centre. The third one is the bilinear form of the regular trace. The notion of a separable algebra and its
+      components with their centres are not part of these declarations.
+    checked: 2026-12-29
+
+lem:trace-forms-separable-algebra:
+  - decl: [TauCeti.Algebra.trace_mulLeft_eq_idealDeg_mul_semisimpleReducedTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      Only the formula for the regular trace in item (2), for an element of one component and over a field of characteristic zero. The determinant, the
+      nondegeneracy of the form of the reduced trace, and the extension of scalars in item (3) are not covered by this declaration.
+    checked: 2026-12-29
+
+def:order-in-algebra:
+  - decl: [TauCeti.IntegralOrder.IsOrder, TauCeti.IntegralOrder.isOrder_iff_isFullLattice, TauCeti.IntegralOrder.IsMaximalOrder]
+    source: tauceti
+    match: general
+    note: >-
+      The code defines an order as a subalgebra over a commutative ring R that is finitely generated as an R-module and spans the algebra over F. For a
+      principal ideal domain R with field of fractions F this is the definition of the page. A maximal order is a maximal element among the orders. Lattices
+      over an order in a module are not part of these declarations.
+    checked: 2026-12-29
+
+prop:operations-on-orders:
+  - decl: [Submodule.leftOrder, Submodule.leftOrder_isOrder, Subalgebra.leftOrder_toSubmodule, TauCeti.IntegralOrder.isOrder_map_iff, TauCeti.IntegralOrder.isMaximalOrder_map_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The left order of a lattice is an order, for a Noetherian ring R with field of fractions F, the left order of an order is the order itself, and
+      isomorphisms of algebras preserve orders and maximal orders. This covers the parts of items (3) and (4) for left orders and for images. The orders
+      of endomorphisms in item (2), the intersection, the units in item (5), and item (6) are not covered.
+    checked: 2026-12-29
+
+ex:orders-from-lattices:
+  - decl: [TauCeti.IntegralOrder.groupRing_isOrder, TauCeti.IntegralOrder.IsOrder.matrix, TauCeti.IntegralOrder.integralClosure_isOrder_of_etale]
+    source: tauceti
+    match: partial
+    note: >-
+      The group ring of a finite monoid is an order, for every commutative ring R with an algebra F, the matrices over an order form an order, and the
+      integral closure of a suitable Noetherian domain R in an étale algebra over its field of fractions is an order, which contains item (3). The orders of
+      endomorphisms of lattices in item (2) and the orders in item (5) are not covered.
+    checked: 2026-12-29
+
+prop:order-elements-integral:
+  - decl: [TauCeti.IntegralOrder.IsOrder.isIntegral, TauCeti.IntegralOrder.toSubmodule_le_dualSubmodule_regularTraceForm]
+    source: tauceti
+    match: partial
+    note: >-
+      The elements of an order are integral over R, and over an integrally closed domain R the regular traces of products of two elements of a subalgebra of
+      integral elements are in R. The characteristic polynomials on modules and the reduced characteristic polynomial are not covered.
+    checked: 2026-12-29
+  - decl: [TauCeti.IntegralOrder.IsOrder.two_mul_re_add_mul_imI_mem_range, TauCeti.IntegralOrder.IsOrder.normForm_mem_range, TauCeti.IntegralOrder.IsOrder.isUnit_iff_reducedNorm_isUnit]
+    source: tauceti
+    match: partial
+    note: >-
+      These are for quaternion algebras only, over the field of fractions of an integrally closed domain R. The reduced trace and the reduced norm of an
+      element of an order are in R, and the element is a unit of the order if and only if its reduced norm is a unit of R, which are parts of items (2) and
+      (3). Item (4) is not covered.
+    checked: 2026-12-29
+
+def:order-discriminant:
+  - decl: [Algebra.regularDiscr, Algebra.regularDiscr_eq_regularDiscr, Algebra.regularDiscr_eq_discr]
+    source: tauceti
+    match: partial
+    note: >-
+      The code has the regular discriminant of a finite family of elements of an algebra over a commutative ring. It is the same for two bases over the
+      integers, and for a commutative algebra it is the discriminant of Mathlib. The discriminant for the reduced trace is not defined there.
+    checked: 2026-12-29
+
+prop:order-index-discriminant:
+  - decl: [Algebra.regularDiscr_eq_det_toMatrix_comp_sq_mul, Algebra.regularDiscr_ne_zero, TauCeti.IntegralOrder.toSubmodule_le_inv_det_smul_span, TauCeti.IntegralOrder.IsOrder.wellFoundedGT_overorder, TauCeti.IntegralOrder.IsOrder.exists_le_isMaximalOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      Everything is stated for the regular trace. The first declaration is the formula with the square of the determinant for two algebras with bases, one
+      embedded in the other, without the index of groups. The second one says that the regular discriminant is not zero in characteristic zero. The others
+      give a lattice that contains all orders above a given one, the ascending chain condition for these orders, and the existence of a maximal order above a
+      given order, for an integrally closed domain R, which is Noetherian in the last two, if the regular trace form is nondegenerate. The finiteness of the
+      set of orders above a given one over the integers is not covered here for noncommutative algebras.
+    checked: 2026-12-29
+
+ex:matrix-order-discriminant:
+  - decl: [TauCeti.IntegralOrder.isMaximalOrder_bot_matrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The matrices over an integrally closed domain R form a maximal order in the matrices over its field of fractions. The discriminants are not computed.
+    checked: 2026-12-29
+
+ex:hurwitz-quaternion-order:
+  - decl: [TauCeti.QuaternionAlgebra.hurwitzOrder, TauCeti.QuaternionAlgebra.isOrder_hurwitzOrder, TauCeti.QuaternionAlgebra.relIndex_standardOrder_hurwitzOrder, TauCeti.QuaternionAlgebra.le_hurwitzOrder_of_standardOrder_le, TauCeti.QuaternionAlgebra.isMaximalOrder_hurwitzOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      All claims about the two orders are proved in the code, the index, the inclusion of every order above the smaller one, and the maximality, but not the
+      values of the discriminants.
+    checked: 2026-12-29
+
+prop:maximal-order-components:
+  - decl: [TauCeti.IntegralOrder.isMaximalOrder_iff_eq_integralClosure_of_etale]
+    source: tauceti
+    match: partial
+    note: >-
+      For a commutative étale algebra over the field of fractions of a suitable Noetherian domain, a subalgebra is a maximal order if and only if it is
+      the integral closure. This is the first part of item (1). The noncommutative statements are not covered.
+    checked: 2026-12-29
+
+prop:maximal-order-local:
+  - decl: [TauCeti.IntegralOrder.isMaximalOrder_iff_forall_isMaximalAt]
+    source: tauceti
+    match: related
+    note: >-
+      The code treats commutative algebras over the rational numbers, and it uses a condition on the overrings inside the localisation in which p is
+      inverted instead of the completion at p.
+    checked: 2026-12-29
+
+prop:order-reduction-semisimple:
+  - decl: [TauCeti.isSemisimpleRing_of_nondegenerate_regularTraceForm]
+    source: tauceti
+    match: related
+    note: >-
+      An algebra over a field whose regular trace form is nondegenerate is semisimple. This gives the claim of the proposition if p does not divide the regular
+      discriminant. The case of the discriminant for the reduced trace is stronger and is not covered.
+    checked: 2026-12-29
+
+lem:unramified-extensions:
+  - decl: [TauCeti.map_normUnits_unitFiltration]
+    source: tauceti
+    match: partial
+    note: >-
+      For an unramified extension of non-Archimedean local fields, which have a finite residue field, the norm maps the i-th group of the filtration of the
+      units onto the i-th group of the ground field. For i = 0 this is item (4). The other items are not part of this declaration.
+    checked: 2026-12-29
+
+thm:local-maximal-orders:
+  - decl: [TauCeti.IntegralOrder.IsOrder.exists_le_map_innerAut_bot_matrix, TauCeti.IntegralOrder.isMaximalOrder_iff_exists_eq_map_innerAut_bot_matrix]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2) for D = F, for every principal ideal domain R with field of fractions F instead of the valuation ring of a complete field. Matrices
+      over a noncommutative division algebra and item (3) are not covered.
+    checked: 2026-12-29
+
+prop:group-ring-discriminant:
+  - decl: [TauCeti.IntegralOrder.card_smul_mem_groupRingSubalgebra, TauCeti.IntegralOrder.groupRing_not_isMaximalOrder, TauCeti.IntegralOrder.groupRing_int_not_isMaximalOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) is covered for every integrally closed domain, and also the first claim of item (4): the group ring is not a maximal order if the order of the
+      group is a unit of F but not of R, in particular over the integers for a nontrivial finite group. The discriminant in item (1) and item (3) are not
+      covered.
+    checked: 2026-12-29

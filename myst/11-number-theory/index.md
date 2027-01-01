@@ -35,8 +35,8 @@ in it. Permanent tags assigned in this area begin with M.
   fields, and finite fields, their $L$-functions, modular and Shimura varieties, and
   heights.
 * [11Hxx Geometry of numbers](https://modernmath.com/msc/11Hxx/): the points of a
-  lattice in a set of large volume, with Blichfeldt's theorem and Minkowski's theorem, and
-  the dual of a lattice for a bilinear form.
+  lattice in a set of large volume, with Blichfeldt's theorem and Minkowski's theorem, the dual of a lattice for a bilinear form, and the determinants of the
+  subgroups of a lattice.
 * [11Jxx Diophantine approximation, transcendental number theory](https://modernmath.com/msc/11Jxx/):
   the approximation of numbers by rational and by algebraic numbers, continued
   fractions, irrationality, and transcendence, with linear forms in logarithms and
@@ -56,8 +56,9 @@ in it. Permanent tags assigned in this area begin with M.
   set, and the arithmetic of partitions of integers.
 * [11Rxx Algebraic number theory: global fields](https://modernmath.com/msc/11Rxx/):
   number fields: trace, norm, and discriminant, rings of integers, infinite places, the
-  finiteness of the class number, Dirichlet's unit theorem, and the irreducibility of
-  random polynomials with coefficients $\pm1$.
+  finiteness of the class number, Dirichlet's unit theorem, cyclotomic fields with their
+  circular units, algebras over number fields, and the irreducibility of random polynomials
+  with coefficients $\pm1$.
 * [11Sxx Algebraic number theory: local fields](https://modernmath.com/msc/11Sxx/):
   ramification, extensions, Galois groups and their cohomology, class field theory, zeta
   functions, $K$-theory, and $p$-adic integration.

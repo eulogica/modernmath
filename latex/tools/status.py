@@ -19,7 +19,9 @@ The flag is read off the sources, so it needs no upkeep of its own:
      certifies all its Lean statements, whose Lean files have not changed since it was
      issued, and whose Lean statements a person has reviewed (formal/tools/formal.py,
      read_certificates; LEAN-PLAN.md, "What a certificate is");
-  2. otherwise from the works the statement cites (its optional argument and its text):
+  2. otherwise from the works the statement cites (its optional argument and its text, but
+     not its lines \\othername, \\othermeaning, \\otherhypotheses and \\flawed, whose works do
+     not state it as it stands here, or do not prove it):
      preprint if any of them is a preprint, so that a result is orange as soon as some
      part of it rests on a preprint; published if all of them are published. A work of
      reference online (REFERENCE_WORKS: the Stacks Project) is passed over where a

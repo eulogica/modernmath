@@ -19,7 +19,7 @@ keep it.
   exact squares, dense functors, special epimorphisms, images, subobjects, conservative functors,
   separating families, the Karoubi envelope, quotient categories, lifting properties
   with weak factorisation systems, filtered and sifted colimits, the Mittag-Leffler
-  condition, flat functors, ind-objects, and joins of categories.
+  condition, flat functors, ind-objects, joins of categories, and category algebras.
 * [18Bxx Special categories](https://modernmath.com/msc/18Bxx/): subgroupoids and the
   core of a category, free groupoids, distributive, extensive, and adhesive categories,
   subobject classifiers, elementary toposes, and the category of small categories.

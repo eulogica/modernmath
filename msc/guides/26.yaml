@@ -75,10 +75,10 @@
           about: Where monotone functions are differentiable.
 26Bxx:
   title: Functions of several variables
-  topics: the derivative, inverse functions, and change of variables
+  topics: the derivative, inverse functions, and Lipschitz functions
   description: >-
     Functions of several variables: the derivative as a linear map, the inverse function
-    theorem, change of variables, and curve integrals.
+    theorem, change of variables, curve integrals, and Rademacher's theorem.
   about:
     - >-
       The [derivative](26-real-functions/06-frechet-derivative) of a map between normed spaces
@@ -87,7 +87,9 @@
       that a continuously differentiable map is invertible near every point at which its
       derivative is invertible. By
       [Rademacher's theorem](26-real-functions/16-rademacher-theorem) a Lipschitz map has
-      a derivative at almost every point.
+      a derivative at almost every point, and
+      [Stepanov's theorem](26-real-functions/18-gradients-of-lipschitz-functions) needs only
+      that the difference quotients are bounded near the point.
     - >-
       Near a point a differentiable map changes volumes by the absolute value of the
       determinant of its derivative, which gives the formula for the

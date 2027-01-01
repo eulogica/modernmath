@@ -9,7 +9,9 @@ from pathlib import Path
 from unittest import mock
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
+import layout
 import legacy_pages
+import statement_sources
 PAGE = '<html><head><title>Old</title></head><body><p id="kept">x</p></body></html>'
 NEW = '<html><head></head><body><p id="moved">m</p><p id="equation">e</p></body></html>'
 
@@ -241,6 +243,22 @@ for (const [hash, expected] of [
         with self.assertRaisesRegex(ValueError, "unique"):
             self.run_it()
 
+    def test_a_work_below_show_all(self):
+        """The page has anchors for the first 15 works of its Bibliography only; its data name all."""
+        def lists(page, *keys):
+            (self.site / f"area.{page}.json").write_text(
+                json.dumps({"references": {"cite": {"order": keys, "data": {}}}}), encoding="utf-8")
+        self.table.write_text("/area/old/\t/area/new/\tcite-Work\n", encoding="utf-8", newline="\n")
+        lists("old", "Other")
+        lists("new", "Other", "Work")
+        self.assertEqual(self.run_it(), 1)
+        self.assertIn('"cite-Work": "/area/new/"', (self.site / "area/old/index.html").read_text(encoding="utf-8"))
+        for old, new in ((["Work"], ["Work"]), (["Other"], ["Other"]), ([], [])):
+            lists("old", *old)
+            lists("new", *new)
+            with self.assertRaisesRegex(ValueError, "unique"):
+                self.run_it()
+
     def test_missing_file_or_duplicate_rule_fails(self):
         self.table.write_text("/area/old/\t/area/gone/\tmoved\n", encoding="utf-8", newline="\n")
         with self.assertRaisesRegex(ValueError, "Missing split page"):
@@ -249,6 +267,33 @@ for (const [hash, expected] of [
         self.table.write_text(rule * 2, encoding="utf-8", newline="\n")
         with self.assertRaisesRegex(ValueError, "Ambiguous"):
             self.run_it()
+
+class CitationsOfSplitPages(unittest.TestCase):
+    def test_no_work_is_forwarded_from_a_page_that_names_it(self):
+        """The Bibliography of a page has each work that its text or the boxes under its statements
+        name. If a work comes back to a page, its row in split-pages.tsv goes: split_pages() refuses
+        it, but only after both sites are built."""
+        site_map, page = statement_sources.site_map, {}
+        for stem in layout.stems():
+            area, _, name = stem.partition("/")
+            page["/" + "/".join(re.sub(r"^\d+-", "", part) for part in (area, name)) + "/"] = stem
+        named = {}
+        for s in site_map.read(layout.LATEX)["statements"]:
+            for _, row in statement_sources.rows(s["text"]):
+                named.setdefault(s["file"], set()).update(p[1] for p in row if p[0] == "cite")
+        checked = 0
+        for line in (ROOT / "legacy" / "split-pages.tsv").read_text(encoding="utf-8").splitlines():
+            if line.startswith("#") or "\tcite-" not in line:
+                continue
+            old, _, anchor = line.split("\t")
+            stem, key = page[old], anchor.removeprefix("cite-")
+            text = (ROOT / "myst" / f"{stem}.md").read_text(encoding="utf-8")
+            roles = re.findall(r"\{cite(?::\w+)?\}`([^`]*)`", text)
+            self.assertNotIn(key, named.get(stem, set()) | {k.strip() for r in roles for k in re.split("[,;]", r)},
+                             f"{old} names {key} again: delete its row in legacy/split-pages.tsv")
+            checked += 1
+        self.assertTrue(checked)
+
 
 if __name__ == "__main__":
     unittest.main()

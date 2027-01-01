@@ -48,7 +48,11 @@ $\{0,1,\dots,n-1\}$, and $\mathbb{N}$ with $\omega$.
 \subsection{Well-ordered sets}\label{sec:well-ordered-sets}
 
 \begin{definition}[Well-ordered set, initial segment]\label{def:well-order}
-\source{\cite[Definition~2.3]{Jech2003}}
+\earliest{\cite[p.~548]{Cantor1883}, by conditions on the first element and on the element
+  that follows a given element or set}
+\origin{\cite[\S12, p.~207, and Theorems~A and~B, pp.~208--209]{Cantor1897}, where the
+  condition on the nonempty subsets is proved to be equivalent;
+  \cite[Definition~2.3]{Jech2003}}
 A \emph{linear order} on a set $W$ is a binary relation $<$ on $W$ such that $x<x$
 for no $x$, such that $x<y$ and $y<z$ imply $x<z$, and such that $x<y$ or $x=y$ or
 $y<x$ for all $x,y\in W$; $x\leq y$ means $x<y$ or $x=y$. It is a
@@ -68,7 +72,10 @@ segment of $W$.
 
 \begin{proposition}[Rigidity of well-ordered sets]\label{prop:well-order-rigidity}
 \uses{def:well-order}
-\source{\cite[Lemma~2.4]{Jech2003}; \cite[Lemma~2.7]{Jech2003}}
+\earliest{\cite[\S13, Theorems~B, D, E, and~F, pp.~211--213]{Cantor1897} for items (3) to
+  (5)}
+\origin{\cite[Theorems~XX, XXIII, and~XXVI, pp.~53--59]{Hessenberg1906} for items (1),
+  (4), and (5); \cite[Lemma~2.4, Corollary~2.6, and Lemma~2.7]{Jech2003}}
 Let $W$ and $V$ be well-ordered sets.
 \begin{enumerate}
 \item If $f\colon W\to W$ is strictly increasing, then $x\leq f(x)$ for every
@@ -102,7 +109,9 @@ $W_{<x}$ would be isomorphic to its proper initial segment $(W_{<x})_{<y}$, agai
 
 \begin{theorem}[Comparison of well-ordered sets]\label{thm:comparison-well-orders}
 \uses{def:well-order}
-\source{\cite[Theorem~2.8]{Jech2003}}
+\earliest{\cite[\S13, Theorem~N, p.~215]{Cantor1897}}
+\origin{\cite[Theorem~XXIV, pp.~58--60]{Hessenberg1906}; \cite[Theorem~III,
+  p.~105]{Hausdorff1914}, in terms of order types; \cite[Theorem~2.8]{Jech2003}}
 Let $W$ and $V$ be well-ordered sets. Exactly one of the following three statements
 holds: $W\cong V$; $W\cong V_{<y}$ for some $y\in V$;
 $V\cong W_{<x}$ for some $x\in W$. The isomorphism and the element $x$ or $y$ in the
@@ -135,6 +144,7 @@ by Proposition~\ref{prop:well-order-rigidity}(5).
 
 \begin{corollary}\label{cor:embedded-well-orders}
 \uses{def:well-order}
+\earliest{\cite[\S13, Theorem~O, pp.~215--216]{Cantor1897} for the subsets of $W$}
 Let $W$ be a well-ordered set, let $V$ be a linearly ordered set, and let
 $f\colon V\to W$ be strictly increasing. The set $V$ is well-ordered and is
 isomorphic to exactly one initial segment of $W$. In particular every subset of $W$ is
@@ -161,7 +171,15 @@ inclusion map of a subset.
 
 \begin{definition}[Ordinal, order type, successor, limit]\label{def:ordinal}
 \uses{def:well-order}
-\source{\cite[Definitions~2.9 and~2.10]{Jech2003}}
+\earliest{\cite[pp.~45--47]{Mirimanoff1917}, with an indecomposable object $e$ in the
+  place of the empty set}
+\origin{\cite[p.~199 and no.~9, p.~203]{vonNeumann1923}, as a set that is well-ordered by
+  inclusion and in which each element is the set of the elements before it;
+  \cite[Definitions~2.9 and~2.10]{Jech2003}}
+\othername{\cite[p.~226]{Cantor1897}: \emph{numbers of the first kind} and \emph{of the
+  second kind} for the successors and the limits among the countable infinite ordinals}
+\othermeaning{\cite[\S14, p.~216]{Cantor1897}: an ordinal is the order type of a
+  well-ordered set, and not a set; \cite[p.~20]{Jech2003}: $0$ is also a limit ordinal}
 A set $x$ is \emph{transitive} if every element of $x$ is a subset of $x$. An
 \emph{ordinal} is a transitive set that is well-ordered by the relation $\in$. The class of all ordinals is denoted by
 $\mathrm{Ord}$. For ordinals $\alpha$ and $\beta$, $\alpha<\beta$ means
@@ -180,6 +198,8 @@ see also Proposition~\ref{prop:finite-ordinals}.
 
 \begin{proposition}\label{prop:ordinals-as-sets}
 \uses{def:ordinal}
+\earliest{\cite[nos.~10, 11, and~17, pp.~203--207]{vonNeumann1923}}
+\origin{\cite[Lemma~2.11, p.~19, and p.~20]{Jech2003}}
 Let $\alpha$, $\beta$, and $\gamma$ be ordinals.
 \begin{enumerate}
 \item $\alpha\notin\alpha$. Every element $\xi$ of $\alpha$ is an ordinal, and
@@ -227,7 +247,10 @@ Proposition~\ref{prop:well-order-rigidity}(4).
 
 \begin{theorem}[Order types]\label{thm:order-type}
 \uses{def:ordinal}
-\source{\cite[Theorem~2.12]{Jech2003}}
+\earliest{\cite[Theorems~XXXI and~XXXII, p.~65]{Hessenberg1906} for item (1), with
+  ordinals as order types; \cite[no.~17, p.~207]{vonNeumann1923} for item (2)}
+\origin{\cite[no.~12, p.~205]{vonNeumann1923} for item (1); \cite[p.~20 and
+  Theorem~2.12]{Jech2003}}
 \begin{enumerate}
 \item Every nonempty class of ordinals has a least element. Hence every set of
   ordinals is well-ordered by $<$.
@@ -268,6 +291,11 @@ $F(x)=\operatorname{otp}(W_{<x})$ by definition.
 
 \begin{proposition}\label{prop:successor-ordinals}
 \uses{def:ordinal}
+\earliest{\cite[\S40, pp.~65--66]{Hessenberg1906} for items (1) and (3)}
+\origin{\cite[p.~106]{Hausdorff1914} for items (1) and (3); \cite[p.~20 and
+  Exercise~2.2]{Jech2003} for items (1) and (2)}
+\otherhypotheses{\cite[\S15, Theorem~B, p.~221]{Cantor1897} for the successor of a
+  countable infinite ordinal}
 Let $\alpha$ and $\beta$ be ordinals.
 \begin{enumerate}
 \item The successor $\alpha+1$ is an ordinal, and it is the least ordinal greater than
@@ -303,6 +331,10 @@ $\xi\in\beta+1$; so $\alpha=\beta+1$. The third equivalence follows from the fir
 
 \begin{proposition}[Comparison of order types]\label{prop:order-type-comparison}
 \uses{def:well-order, def:ordinal}
+\earliest{\cite[\S13, Theorem~O, pp.~215--216, and \S14, p.~216]{Cantor1897}, with
+  ordinals as order types, so that items (1) and (2) hold by definition}
+\origin{\cite[pp.~103--105]{Hausdorff1914}, with ordinals as order types; \cite[nos.~14
+  and~15, p.~206]{vonNeumann1923} for items (1) and (2)}
 Let $V$ and $W$ be well-ordered sets.
 \begin{enumerate}
 \item $\operatorname{otp}(V)=\operatorname{otp}(W)$ if and only if $V\cong W$.
@@ -336,7 +368,13 @@ inclusions $A\subseteq W$ and $A\subseteq\alpha$.
 
 \begin{theorem}[The ordinals do not form a set]\label{thm:burali-forti}
 \uses{def:ordinal}
-\source{\cite[Chapter~2]{Jech2003}}
+\earliest{a letter of Cantor to Dedekind of 3~August 1899, according to
+  \cite[p.~55]{Kanamori2012}}
+\origin{\cite[\S98, p.~145]{Hessenberg1906}, as an unresolved contradiction;
+  \cite[pp.~44--45]{Mirimanoff1917}; \cite[p.~20]{Jech2003}}
+\otherhypotheses{\cite[no.~32, p.~163, and p.~164]{BuraliForti1897} for the order types of
+  the \emph{perfectly ordered} classes, with the conclusion that these types are not all
+  comparable}
 The class $\mathrm{Ord}$ is not a set. Consequently, if $X$
 is a set, then no function defined on $X$ has every ordinal among its values, and no
 injective class function on $\mathrm{Ord}$ takes all its values in $X$.
@@ -357,6 +395,10 @@ by what has been shown.
 
 \begin{definition}[Supremum, bounded class]\label{def:supremum-ordinals}
 \uses{def:ordinal}
+\earliest{\cite[\S14, Theorem~I, p.~220]{Cantor1897} for increasing sequences, as their
+  limit}
+\origin{\cite[p.~106]{Hausdorff1914} for sets without a greatest element, as their limit;
+  \cite[p.~20]{Jech2003}}
 Let $X$ be a set of ordinals. The \emph{supremum} of $X$ is
 \[
 \sup X=\bigcup X=\{\xi:\xi<\alpha\text{ for some }\alpha\in X\}.
@@ -371,6 +413,9 @@ $\alpha\in C$, and \emph{unbounded} otherwise.
 
 \begin{proposition}[Suprema of ordinals]\label{prop:supremum-ordinals}
 \uses{def:ordinal, def:supremum-ordinals}
+\earliest{\cite[Theorem~XXXIII, pp.~65--66]{Hessenberg1906} for items (2) and (3)}
+\origin{\cite[p.~49]{Mirimanoff1917} for item (6), for the sets that represent the
+  ordinals; \cite[p.~20]{Jech2003} for item (1)}
 Let $X$ be a set of ordinals and let $\alpha$ and $\beta$ be ordinals.
 \begin{enumerate}
 \item $\sup X$ is an ordinal. One has $\beta<\sup X$ if and only if $\beta<\xi$ for
@@ -417,6 +462,8 @@ it is a set. If $C$ is a set, it is bounded by $\sup C$, by (1).
 
 \begin{proposition}[Finite ordinals and $\omega$]\label{prop:finite-ordinals}
 \uses{def:ordinal}
+\earliest{\cite[\S14, p.~220, and \S15, Theorem~A, p.~221]{Cantor1897}}
+\origin{\cite[pp.~104 and~106]{Hausdorff1914}}
 \begin{enumerate}
 \item The order type of $\mathbb{N}$ with its usual order is the least limit ordinal
   $\omega$.
@@ -456,7 +503,13 @@ infinite.
 
 \begin{theorem}[Transfinite induction and recursion]\label{thm:transfinite-induction}
 \uses{def:ordinal}
-\source{\cite[Theorem~2.14]{Jech2003}; \cite[Theorem~2.15]{Jech2003}}
+\earliest{\cite[Theorem~XXI, p.~53]{Hessenberg1906} for item (1), in a well-ordered set;
+  \cite[pp.~207--208]{vonNeumann1923} for item (3), with a sketch of the proof}
+\origin{\cite[p.~113]{Hausdorff1914} for item (1); \cite[Part~III,
+  pp.~386--391]{vonNeumann1928Induktion} for item (3), with the proof in full;
+  \cite[Theorems~2.14 and~2.15]{Jech2003} for items (2) and (3)}
+\otherhypotheses{\cite[\S18, Theorem~A, pp.~231--232]{Cantor1897} for a special recursion
+  of the form in item (4), on the countable ordinals}
 \begin{enumerate}
 \item Let $C$ be a class of ordinals such that, for every ordinal $\alpha$, if
   $\xi\in C$ for every $\xi<\alpha$, then $\alpha\in C$. The class $C$ contains every
@@ -514,6 +567,13 @@ statement follows from (3).
 
 \begin{definition}[Ordinal arithmetic]\label{def:ordinal-arithmetic}
 \uses{def:ordinal, def:supremum-ordinals, thm:transfinite-induction}
+\earliest{\cite[pp.~550--551]{Cantor1883} for the sum and the product, by means of
+  well-ordered sets}
+\origin{\cite[\S14, p.~217, and \S18, pp.~231--233]{Cantor1897}, with powers of countable
+  ordinals only; \cite[pp.~158, 177, and~188]{Jacobsthal1909}, all three by recursion;
+  \cite[Definitions~2.18 to~2.20]{Jech2003}}
+\othermeaning{\cite[p.~551]{Cantor1883}: the factors of a product stand in the opposite
+  order}
 For an ordinal $\alpha$ the \emph{sum} $\alpha+\beta$, the \emph{product}
 $\alpha\beta=\alpha\cdot\beta$, and the \emph{power} $\alpha^\beta$ are defined by
 recursion on $\beta$ (Theorem~\ref{thm:transfinite-induction}(4)). For every ordinal
@@ -536,7 +596,8 @@ ordinal $\gamma$.
 
 \begin{remark}[The base zero]\label{rem:ordinal-power-zero}
 \uses{def:ordinal-arithmetic}
-\source{\cite[Definitions~2.18 and~2.19]{Jech2003}; \cite[Definition~2.20]{Jech2003}}
+\origin{\cite[Definitions~2.18 to~2.20]{Jech2003}, where the supremum is over all
+  $\xi<\lambda$}
 Often the value $\alpha^\lambda$ at a limit ordinal is defined as the limit of $\alpha^\xi$
 for $\xi\to\lambda$, the supremum over all $\xi<\lambda$. For $\alpha\geq1$ this is the
 same, because $\alpha^0=1$ is at most $\alpha^1=\alpha$. For $\alpha=0$ the supremum
@@ -548,7 +609,9 @@ $\alpha^{\beta\gamma}=(\alpha^\beta)^\gamma$ hold for all bases.
 
 \begin{definition}[Normal function]\label{def:normal-function}
 \uses{def:ordinal, def:supremum-ordinals}
-\source{\cite[Definition~2.17]{Jech2003}}
+\earliest{\cite[\S1, p.~281]{Veblen1908} for functions on an ordinal}
+\origin{\cite[p.~114]{Hausdorff1914}; \cite[Definition~2.17]{Jech2003}}
+\othername{\cite[p.~281]{Veblen1908}: \emph{continuous increasing function}}
 A class function $F\colon\mathrm{Ord}\to\mathrm{Ord}$ is \emph{strictly increasing} if
 $\alpha<\beta$ implies $F(\alpha)<F(\beta)$, and \emph{continuous} if
 $F(\lambda)=\sup_{\xi<\lambda}F(\xi)$ for every limit ordinal $\lambda$. It is
@@ -559,6 +622,10 @@ all $\alpha<\beta<\delta$ and all limit ordinals $\lambda<\delta$.
 
 \begin{proposition}[Normal functions]\label{prop:normal-function-basic}
 \uses{def:ordinal, def:supremum-ordinals, def:ordinal-arithmetic, def:normal-function}
+\earliest{\cite[\S1, Examples~1 and~2, p.~281, and Theorem~3, p.~283]{Veblen1908} for item
+  (2) and for the sums and products in item (7)}
+\origin{\cite[pp.~114 and~118]{Hausdorff1914} for items (2) and (7);
+  \cite[p.~23]{Jech2003} for item (7)}
 Let $F$ and $G$ be class functions from $\mathrm{Ord}$ to $\mathrm{Ord}$.
 \begin{enumerate}
 \item If $F(\alpha)<F(\alpha+1)$ for every ordinal $\alpha$ and $F$ is continuous, then
@@ -640,7 +707,13 @@ $\alpha^\beta=\alpha^\beta\cdot1<\alpha^\beta\cdot\alpha=\alpha^{\beta+1}$.
 
 \begin{proposition}[Laws of ordinal arithmetic]\label{prop:ordinal-arithmetic-laws}
 \uses{def:ordinal-arithmetic}
-\source{\cite[Lemma~2.21, Lemma~2.25, and Exercises~2.8 and~2.10]{Jech2003}}
+\earliest{\cite[pp.~550--551]{Cantor1883} for the associative laws of the sum and the
+  product; \cite[\S14, pp.~217--218]{Cantor1897} for the other rules of sums and products}
+\origin{\cite[pp.~158--159, 177--178, and~189--190]{Jacobsthal1909}; \cite[pp.~107--108
+  and~118--119]{Hausdorff1914}; \cite[Lemmas~2.21 and~2.25 and Exercises~2.8
+  and~2.10]{Jech2003}}
+\otherhypotheses{\cite[\S18, Theorems~D and~E, pp.~233--234]{Cantor1897} for the powers of
+  countable ordinals}
 Let $\alpha$, $\beta$, and $\gamma$ be ordinals.
 \begin{enumerate}
 \item $0+\alpha=\alpha+0=\alpha$ and $(\alpha+\beta)+\gamma=\alpha+(\beta+\gamma)$.
@@ -772,7 +845,10 @@ the suprema over $0<\xi<\lambda$ term by term.
 
 \begin{theorem}[Subtraction, division, and logarithm]\label{thm:ordinal-division}
 \uses{def:ordinal-arithmetic}
-\source{\cite[Lemma~2.25]{Jech2003}}
+\earliest{\cite[\S14, (10), p.~218]{Cantor1897} for item (1); \cite[\S4, no.~6, p.~177,
+  and \S5, no.~6, p.~189]{Jacobsthal1909} for items (2) and (3)}
+\origin{\cite[pp.~108--109 and~120]{Hausdorff1914}; \cite[Lemma~2.25]{Jech2003} for items
+  (1) and (2)}
 Let $\alpha$ and $\beta$ be ordinals.
 \begin{enumerate}
 \item If $\alpha\leq\beta$, there is exactly one ordinal $\gamma$ with
@@ -892,6 +968,10 @@ $\beta^\gamma\delta+\rho<\beta^\gamma\delta+\beta^\gamma=\beta^\gamma(\delta+1)\
 
 \begin{proposition}[Arithmetic with finite ordinals and $\omega$]\label{prop:omega-arithmetic}
 \uses{def:ordinal, def:ordinal-arithmetic}
+\earliest{\cite[\S15, Theorem~F, p.~223]{Cantor1897} for $n\omega=\omega$ in item (2)}
+\origin{\cite[pp.~109 and~118]{Hausdorff1914} for item (4) and for the power in item (2)}
+\otherhypotheses{\cite[\S15, Theorem~E, p.~223]{Cantor1897} for $n+\alpha=\alpha$ with
+  $\alpha$ countable and infinite, item (3)}
 \begin{enumerate}
 \item For natural numbers $m$ and $n$ the ordinals $m+n$, $mn$, and $m^n$ are the usual
   sum, product, and power.
@@ -950,7 +1030,7 @@ $\alpha<\omega^\gamma=\omega^\gamma1$ for some $\gamma<\beta$.
 
 \begin{example}\label{ex:ordinal-arithmetic-failures}
 \uses{def:ordinal-arithmetic, prop:ordinal-arithmetic-laws, prop:omega-arithmetic}
-\source{\cite[Chapter~2]{Jech2003}}
+\origin{\cite[p.~23 and Exercises~2.9 and~2.11]{Jech2003}}
 By Proposition~\ref{prop:omega-arithmetic}(2), $1+\omega=\omega<\omega+1$ and
 $2\omega=\omega<\omega+\omega=\omega2$, so neither the sum nor the product is
 commutative. The product is not distributive over sums on
@@ -964,6 +1044,7 @@ $2^\omega=3^\omega=\omega$.
 
 \begin{proposition}[Limit ordinals and arithmetic]\label{prop:limit-ordinal-arithmetic}
 \uses{def:ordinal, def:ordinal-arithmetic}
+\origin{\cite[\S4, no.~11, p.~180]{Jacobsthal1909} for item (2)}
 Let $\alpha$, $\beta$, and $\gamma$ be ordinals.
 \begin{enumerate}
 \item $\alpha+\beta$ is a limit ordinal if and only if $\beta$ is a limit ordinal, or
@@ -1011,7 +1092,8 @@ gives $(\alpha+\beta)(\gamma+1)=\alpha\gamma+\alpha+\beta=\alpha(\gamma+1)+\beta
 
 \begin{definition}[Sum and product of linearly ordered sets]\label{def:sum-product-orders}
 \uses{def:well-order}
-\source{\cite[Definitions~2.22 and~2.23]{Jech2003}}
+\earliest{\cite[\S8, pp.~501--502]{Cantor1895}}
+\origin{\cite[Definitions~2.22 and~2.23]{Jech2003}}
 Let $V$ and $W$ be linearly ordered sets. The \emph{sum} $V\oplus W$ is the disjoint
 union of $V$ and $W$, in which the elements of $V$ and those of $W$ are ordered as
 before and every element of $V$ is smaller than every element of $W$. The
@@ -1021,7 +1103,9 @@ $(v,w)<(v',w')$ if and only if $w<w'$, or $w=w'$ and $v<v'$.
 
 \begin{proposition}[Order types of sums and products]\label{prop:order-type-sum-product}
 \uses{def:ordinal, def:ordinal-arithmetic, def:sum-product-orders}
-\source{\cite[Lemma~2.24]{Jech2003}}
+\origin{\cite[pp.~106--110]{Hausdorff1914}, where sums and products are defined by means
+  of ordered sets and the formulas of the recursion are proved;
+  \cite[Lemma~2.24]{Jech2003}}
 Let $V$ and $W$ be well-ordered sets. The linearly ordered sets $V\oplus W$ and
 $V\otimes W$ are well-ordered, and
 \[
@@ -1055,6 +1139,9 @@ well-ordered.
 
 \begin{proposition}[Ordinals that commute under addition]\label{prop:commuting-ordinals}
 \uses{def:ordinal-arithmetic}
+\earliest{\cite[\S1, Theorem~IV, p.~477]{Jacobsthal1907} for infinite ordinals}
+\otherhypotheses{\cite[\S19, Theorem~I, p.~239]{Cantor1897} for countable infinite
+  ordinals}
 Let $\alpha$ and $\beta$ be ordinals. One has $\alpha+\beta=\beta+\alpha$ if and only if
 there are an ordinal $\gamma$ and natural numbers $m$ and $n$ with $\alpha=\gamma m$ and
 $\beta=\gamma n$.
@@ -1085,6 +1172,8 @@ $\delta=\gamma k$ for some $\gamma$, $m$, and $k$. Hence $\beta=\gamma(m+k)$.
 
 \begin{definition}[Enumerating function]\label{def:enumerating-function}
 \uses{def:ordinal, def:supremum-ordinals, thm:transfinite-induction}
+\earliest{\cite[\S1, p.~281]{Veblen1908} for closed sets of ordinals}
+\origin{\cite[pp.~26--27]{Pohlers2009}}
 Let $C$ be an unbounded class of ordinals. The \emph{enumerating function} of $C$ is the
 class function $F_C$ on $\mathrm{Ord}$ defined by recursion
 (Theorem~\ref{thm:transfinite-induction}(3)): $F_C(\alpha)$ is the least element of $C$
@@ -1095,6 +1184,9 @@ $C$ is \emph{closed} if $\sup X\in C$ for every nonempty set $X\subseteq C$.
 
 \begin{proposition}[Enumeration of a class of ordinals]\label{prop:enumerating-function}
 \uses{def:enumerating-function, def:normal-function}
+\otherhypotheses{\cite[\S1, Theorem~1, p.~281]{Veblen1908} for sets of ordinals below a
+  given ordinal, item (3); \cite[Theorem~3.2.19]{Pohlers2009} for subsets of a regular
+  uncountable cardinal, item (3)}
 Let $C$ and $D$ be unbounded classes of ordinals with enumerating functions $F_C$ and
 $F_D$.
 \begin{enumerate}
@@ -1142,7 +1234,8 @@ $\sup X=F_C(\sup Y)\in C$.
 
 \begin{theorem}[Well-ordering theorem]\label{thm:well-ordering}
 \uses{def:well-order, def:ordinal}
-\source{\cite[Theorem~5.1]{Jech2003}}
+\earliest{\cite[pp.~514--516]{Zermelo1904}}
+\origin{\cite[Chapter~V, \S7, pp.~133--138]{Hausdorff1914}; \cite[Theorem~5.1]{Jech2003}}
 For every set $X$ there is a relation $<$ on $X$ such that $(X,<)$ is a well-ordered
 set. Consequently every set is the image of an ordinal
 under a bijection.
@@ -1167,6 +1260,8 @@ $F^{-1}(x)<F^{-1}(y)$, where $F^{-1}\colon X\to\theta$, is a well-order of $X$.
 \end{proof}
 
 \begin{definition}[Partial order, chain, maximal element]\label{def:chain-partial-order}
+\origin{\cite[Chapter~VI, \S1, p.~139]{Hausdorff1914} for partially ordered sets;
+  \cite[Definitions~2.1 and~2.2, p.~17, and p.~49]{Jech2003}}
 A \emph{partial order} on a set $P$ is a relation $\leq$ on $P$ that is reflexive,
 transitive, and antisymmetric, that is, $x\leq y$ and $y\leq x$ imply $x=y$; $x<y$ means
 $x\leq y$ and $x\neq y$. A \emph{chain} of the partially ordered set $P$ is a subset
@@ -1179,7 +1274,9 @@ partially ordered by inclusion.
 
 \begin{theorem}[Zorn's lemma]\label{thm:zorn-lemma}
 \uses{def:chain-partial-order}
-\source{\cite[Theorem~5.4]{Jech2003}}
+\earliest{\cite[p.~667]{Zorn1935} for item (2), taken as an axiom}
+\origin{\cite[Theorem~5.4]{Jech2003} for item (1)}
+\othername{\cite[p.~667]{Zorn1935}: \emph{maximum principle}}
 \begin{enumerate}
 \item Let $P$ be a partially ordered set in which every nonempty chain has an upper
   bound. For every $x\in P$ there is a maximal element $m$ of $P$ with $x\leq m$.
@@ -1219,6 +1316,7 @@ maximal elements are the minimal elements for inclusion; so (1) applies.
 
 \begin{corollary}[Maximal chains]\label{cor:maximal-chain}
 \uses{def:chain-partial-order}
+\earliest{\cite[Chapter~VI, \S1, pp.~140--141]{Hausdorff1914}}
 Let $P$ be a partially ordered set and let $C$ be a chain of $P$. There is a chain $M$
 of $P$ with $C\subseteq M$ that is not properly contained in any chain of $P$.
 \end{corollary}
@@ -1237,8 +1335,7 @@ it belongs to $\mathcal{F}$ and is equal to $M$.
 
 \begin{remark}[Equivalents of the axiom of choice]\label{rem:ordinals-history}
 \uses{thm:well-ordering, thm:zorn-lemma, cor:maximal-chain}
-\source{\cite[Chapters~2 and~5]{Jech2003};
-  \cite[remark after Theorem~5.1 and Exercise~5.5]{Jech2003}}
+\origin{\cite[p.~48, after Theorem~5.1, and Exercise~5.5]{Jech2003}}
 On the basis of the other axioms of set theory each of the statements of
 Theorem~\ref{thm:well-ordering} and Theorem~\ref{thm:zorn-lemma} is equivalent to the axiom
 of choice.
@@ -1252,22 +1349,30 @@ next number \cite{Cantor1883}. Each of them expresses the type of order of the w
 its predecessors. The theory of well-ordered sets, which includes transfinite induction, is due to
 Cantor \cite[p.~26]{Jech2003}. It was presented in full in 1897: Cantor defined the ordinals as the
 order types of well-ordered sets, compared two well-ordered sets by means of their initial segments,
-and treated sums and products of ordinals and the powers of $\omega$ \cite{Cantor1897}. In the same
-year Burali-Forti derived a contradiction from the comparability of the order types of the
-``perfectly ordered'' classes, a wider notion than that of a well-ordered set
-\cite{BuraliForti1897}. The argument that the ordinals do not form a set
-(Theorem~\ref{thm:burali-forti}) is named after Burali-Forti; Cantor described it in a letter to
-Dedekind in 1899.
+and treated the sums and products of ordinals and the powers of countable ordinals
+\cite{Cantor1897}. Hessenberg's book of 1906 has the theory for ordinals of every cardinality, with
+the theorem that a set of ordinals is well-ordered and is followed by a next ordinal
+\cite[pp.~65--66]{Hessenberg1906}. In 1897 Burali-Forti derived a contradiction from the
+comparability of the order types of the ``perfectly ordered'' classes, a wider notion than that of a
+well-ordered set \cite{BuraliForti1897}. The argument that the ordinals do not form a set
+(Theorem~\ref{thm:burali-forti}) is named after Burali-Forti. Cantor, who had come to it before that
+paper appeared, described it in a letter to Dedekind of 3~August 1899 \cite[p.~55]{Kanamori2012}.
 
 Jacobsthal determined in 1907 the ordinals that commute with a given one under addition,
-multiplication, or exponentiation \cite{Jacobsthal1907}, and in 1909 founded the arithmetic of
-ordinals on transfinite recursion alone, without reference to ordered sets \cite{Jacobsthal1909}.
-Veblen studied the continuous increasing functions of ordinals, which are now called normal
-functions \cite{Veblen1908}. The identification of an ordinal with the set of the smaller ordinals
-is due to Zermelo and von Neumann \cite[p.~26]{Jech2003}. It was published by von Neumann in 1923,
-in order to avoid the notion of an order type, which von Neumann found vague, with the proof that every
-well-ordered set is isomorphic to exactly one ordinal
-\cite[p.~199 and no.~17, p.~207]{vonNeumann1923}.
+multiplication, or exponentiation \cite{Jacobsthal1907}; for the addition of countable ordinals
+Cantor had done so in 1897 \cite[\S19, Theorem~I, p.~239]{Cantor1897}. In 1909 Jacobsthal founded
+the arithmetic of ordinals on transfinite recursion alone, without reference to ordered sets
+\cite{Jacobsthal1909}. Veblen studied the continuous increasing functions of ordinals, which are now
+called normal functions \cite{Veblen1908}. The identification of an ordinal with the set of the
+smaller ordinals is due to Zermelo and von Neumann \cite[p.~26]{Jech2003}. Zermelo had it most
+probably by 1915, in notes that were not published \cite[p.~58]{Kanamori2012}. Mirimanoff described
+in 1917 the same sets, with an indecomposable object in the place of the empty set
+\cite[pp.~45--47]{Mirimanoff1917}. Von Neumann published the identification in 1923, in order to
+avoid the notion of an order type, which von Neumann found vague, with the proof that every
+well-ordered set is isomorphic to exactly one ordinal \cite[p.~199 and no.~17,
+p.~207]{vonNeumann1923}. The same paper states the theorem that justifies definitions by transfinite
+recursion, with a sketch of the proof \cite[pp.~207--208]{vonNeumann1923}; the proof in full
+followed in 1928 \cite[pp.~386--391]{vonNeumann1928Induktion}.
 
 Cantor regarded it as a law of thought that every set can be well-ordered. Zermelo proved it in 1904
 from the axiom of choice, which was formulated there for this purpose \cite{Zermelo1904}. Principles
