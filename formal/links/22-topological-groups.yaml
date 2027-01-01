@@ -1133,6 +1133,75 @@ prop:circle-cut-points:
       complex numbers of absolute value 1.
     checked: 2026-12-23
 
+def:representation-of-the-group-ring:
+  - decl: ContIntertwiningMap
+    match: general
+    note: >-
+      The continuous linear maps that intertwine two continuous representations of a monoid, over any
+      topological ring. For unitary representations of a group these are the intertwiners of (3).
+      Embeddings and the operators of the elements of the group ring are not covered.
+    checked: 2026-12-29
+  - decl: [ContRepresentation.IsUnitary, ContIntertwiningMap.adjoint, ContRepresentation.hilbertSum, ContRepresentation.isUnitary_hilbertSum]
+    source: tauceti
+    match: partial
+    note: >-
+      Unitary representations over the real or complex numbers, the adjoint of an intertwiner, which
+      is an intertwiner in the other direction, and the sum of a family of unitary representations on
+      the Hilbert sum of the spaces. The conjugate representation is not covered.
+    checked: 2026-12-29
+
+prop:mixing-representations:
+  - decl: Matrix.PosSemidef.tendsto_inner_gnsRepresentation_cofinite
+    source: tauceti
+    match: partial
+    note: >-
+      The second assertion of (1) for the representation constructed from a function of positive type:
+      if the function vanishes at infinity, then so do all matrix coefficients. The inner product of
+      the code is linear in the second variable. The other assertions are not covered.
+    checked: 2026-12-29
+
+def:regular-representation:
+  - decl: [MeasureTheory.Measure.leftRegular, MeasureTheory.Measure.isUnitary_leftRegular, MeasureTheory.Measure.rightRegular, MeasureTheory.Measure.isUnitary_rightRegular]
+    source: tauceti
+    match: general
+    note: >-
+      The representations by translations on the Lebesgue spaces of a measure that is invariant under
+      them, for functions with values in a normed space, and their unitarity for the exponent 2. The
+      definition of the page is the case of the counting measure, the exponent 2, and complex values.
+      Multiples are not named in the code.
+    checked: 2026-12-29
+
+prop:rules-for-the-regular-representation:
+  - decl: [MeasureTheory.Measure.leftRegular_countHilbertBasis, MeasureTheory.Measure.rightRegular_countHilbertBasis, MeasureTheory.Measure.commute_leftRegular_rightRegular]
+    source: tauceti
+    match: partial
+    note: >-
+      The formulas for the basis vectors and the commutation of the left and the right translations in
+      (1). The equivalence of the two representations and the parts (2) to (5) are not covered.
+    checked: 2026-12-29
+
+prop:canonical-trace-of-a-group-von-neumann-algebra:
+  - decl: [TauCeti.apply_countHilbertBasis_eq_rightRegular, TauCeti.isTracialState_groupVonNeumannTrace, TauCeti.isNormalFunctional_groupVonNeumannTrace, TauCeti.groupVonNeumannTrace_star_mul_self_eq_zero_iff, TauCeti.norm_apply_one_sq_eq_tsum_groupVonNeumannCoeff]
+    source: tauceti
+    match: partial
+    note: >-
+      For a group with the discrete sigma-algebra and the counting measure: the value of an element of
+      the group von Neumann algebra at a basis vector is a right translate of its value at the basis
+      vector of the identity; the vector state is a normal, faithful, tracial state; and the squares of
+      the coefficients sum to the square of the norm of that vector. The statement on bounded sequences
+      in (1) and the inequalities for projections in (3) are not covered.
+    checked: 2026-12-29
+
+def:induced-representation:
+  - decl: [ContRepresentation.induced, ContRepresentation.isUnitary_induced]
+    source: tauceti
+    match: partial
+    note: >-
+      Only for a subgroup of finite index. The code uses functions on the set of cosets and a cocycle
+      that comes from the choice of representatives, in the place of the functions on the group with a
+      covariance condition.
+    checked: 2026-12-29
+
 def:polish-group:
   - decl: [IsTopologicalGroup, PolishSpace]
     match: definition
