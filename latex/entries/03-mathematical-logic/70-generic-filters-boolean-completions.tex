@@ -31,7 +31,8 @@ Definition~\ref{def:lattice-filter}. The Boolean algebra need not be complete un
 
 \begin{definition}[Generated filter]\label{def:generated-completion-filter}
 \uses{def:boolean-completion-map, def:generic-filter}
-\source{\cite[p.~206]{Jech2003}}
+\origin{\cite[Theorem~VII.7.11, p.~221]{Kunen1980} and \cite[Definition~IV.4.5, p.~271]{Kunen2011}, for an arbitrary dense
+  embedding of forcing notions with a greatest element; \cite[p.~206]{Jech2003}}
 Let $e\colon P\to B$ be a completion map, and let $G$ be a filter on $P$. The set
 \[
 \widehat{G}=\{b\in B:e(p)\leq b\text{ for some }p\in G\}
@@ -62,6 +63,11 @@ $p\in G$.
 
 \begin{proposition}[Recovering the filter]\label{prop:recovering-generic-filter}
 \uses{def:generated-completion-filter, def:separative-forcing}
+\origin{\cite[proof of Lemma~VII.2.20(a), p.~192]{Kunen1980} for the density of $E_p$ in item (1), for an arbitrary set of
+  conditions in the place of $\{p\}$}
+\otherhypotheses{\cite[Lemma~VII.7.10 and Theorem~VII.7.11(b), pp.~221--222]{Kunen1980} and
+  \cite[Lemmas~IV.4.6 and~IV.4.7, pp.~271--272]{Kunen2011} for the last claim, for filters that are generic over a
+  transitive model of set theory}
 \source{see also \cite[p.~206]{Jech2003}}
 Let $e\colon P\to B$ be a completion map, let $G$ be a filter on $P$, and let $p\in P$.
 \begin{enumerate}
@@ -97,12 +103,18 @@ $p\notin G$. The filter $G$ does not meet the dense set $E_p=\{p\}$.
 
 \begin{definition}[Deciding a Boolean element]\label{def:deciding-boolean-element}
 \uses{def:boolean-completion-map}
+\othermeaning{\cite[Theorem~14.7(i)(c), p.~204]{Jech2003}: a condition decides a formula if it forces the formula or its
+  negation, that is, if it decides the Boolean value of the formula in the sense used here}
 Let $e\colon P\to B$ be a completion map, and let $b\in B$. A condition $p\in P$ \emph{decides} $b$ if $e(p)\leq b$ or
 $e(p)\leq\neg b$.
 \end{definition}
 
 \begin{theorem}[Generated ultrafilters]\label{thm:generated-ultrafilter}
 \uses{def:deciding-boolean-element, def:generated-completion-filter, def:lattice-filter}
+\otherhypotheses{\cite[proof of Theorem~14.7(i)(c), p.~215]{Jech2003} for the density in item (1), when $b$ is the
+  Boolean value of a formula; \cite[Theorem~41, pp.~19--20]{HamkinsSeabold2012} for item (3), for an ultrafilter $G$
+  on a separative partially ordered set, with the maximal antichains that are divided into two parts in the place of
+  the elements $b$}
 Let $e\colon P\to B$ be a completion map, and let $G$ be a filter on $P$.
 \begin{enumerate}
 \item For every $b\in B$ the set of the conditions that decide $b$ is a dense lower set in $P$.
@@ -129,6 +141,9 @@ The prime filters in a Boolean algebra are also called its ultrafilters.
 
 \begin{theorem}[Reading an element along a family of conditions]\label{thm:reading-along-conditions}
 \uses{def:generated-completion-filter, def:boolean-completion-map}
+\otherhypotheses{\cite[Lemma~VII.2.20(a), p.~192]{Kunen1980} for the case that $b$ is the supremum of the elements
+  $e(r_j)$, put without the completion, and in item (1) for filters that are generic over a transitive model of set
+  theory}
 Let $e\colon P\to B$ be a completion map, let $b\in B$, and let $(r_j)_{j\in J}$ be a family in $P$. Let $E$ be the set of the
 conditions $q$ such that $q\leq r_j$ for some $j\in J$, or $e(q)\wedge b=0$.
 \begin{enumerate}
@@ -162,6 +177,11 @@ elements of $G$ are compatible.
 \begin{theorem}[Dense sets in the completion]\label{thm:genericity-completion}
 \uses{def:generated-completion-filter, def:generic-filter, def:dense-set-conditions, def:separative-forcing,
   prop:recovering-generic-filter}
+\origin{\cite[proof of Theorem~VII.7.11, p.~222]{Kunen1980} for the density in item (2), for an arbitrary dense
+  embedding of forcing notions; \cite[proof of Theorem~II.3.2, p.~64]{Kunen1980} for the first claim of item (4)}
+\otherhypotheses{\cite[Theorem~VII.7.11, pp.~221--222]{Kunen1980} and \cite[Lemma~IV.4.7, pp.~271--272]{Kunen2011} for
+  item (3), from $G$ to $\widehat{G}$, for filters $G$ that are generic over a transitive model of set theory and the
+  dense sets in the model}
 \source{see also \cite[Lemma~14.13 and p.~206]{Jech2003}}
 Let $e\colon P\to B$ be a completion map, and let $G$ be a filter on $P$. For a set $D\subseteq B$ let
 $D_P=\{p\in P:e(p)\leq d\text{ for some }d\in D\}$.
@@ -221,18 +241,22 @@ $U\subseteq\widehat{G}$, and $\widehat{G}\subseteq U$ by Proposition~\ref{prop:g
 
 \history
 
-In the theory of forcing the filter $G$ is generic over a transitive model $M$ of set theory, which means that it meets
-every dense subset of $P$ that belongs to $M$. Jech remarks that then $G$ and the filter that it generates on the Boolean completion
+In the theory of forcing the filter $G$ is generic over a transitive model $M$ of set theory, which means that it meets every
+dense subset of $P$ that belongs to $M$. Jech remarks that then $G$ and the filter that it generates on the Boolean completion
 of $P$, formed in $M$, are definable from each other, that one of them is generic if and only if the other is, and that they
-produce the same extension of $M$ \cite[p.~206]{Jech2003}. For a filter $G$ that is not assumed to be generic, the genericity
-of $\widehat{G}$ implies that of $G$ if $P$ is separative, but not in general, as Example~\ref{ex:filter-not-recovered} shows. On
-the completion the generic filters are ultrafilters
-\cite[Exercise~14.10]{Jech2003}. The results on this page isolate the combinatorial part of these facts, for a filter that meets
-only the dense sets that are needed.
+produce the same extension of $M$ \cite[p.~206]{Jech2003}. For an arbitrary dense embedding of forcing notions in $M$,
+Kunen proves that the filter generated by a generic filter is generic, that the inverse image of a generic filter is generic,
+and that the extensions are the same \cite[Theorem~VII.7.11]{Kunen1980}, \cite[Lemma~IV.4.7]{Kunen2011}. For a separative ordered set the
+correspondence between the generic filters and the ultrafilters on the completion that are complete in the sense of $M$ is
+mentioned in Grigorieff's paper of 1975 \cite[\S2.2, p.~453]{Grigorieff1975}. For a filter $G$ that is not assumed to be
+generic, the genericity of $\widehat{G}$ implies that of $G$ if $P$ is separative, but not in general, as
+Example~\ref{ex:filter-not-recovered} shows. On the completion the generic filters are ultrafilters
+\cite[Exercise~14.10]{Jech2003}. The results on this page isolate the combinatorial part of these facts, for a filter that
+meets only the dense sets that are needed.
 
-Hamkins and Seabold consider ultrafilters on a separative forcing notion and on its Boolean completion. They characterise those that
-generate an ultrafilter on the completion by a condition on maximal antichains, and show that every incomplete Boolean
-algebra has an ultrafilter that does not generate an ultrafilter on the completion
+Hamkins and Seabold consider ultrafilters on a separative forcing notion and on its Boolean completion. They characterise
+those that generate an ultrafilter on the completion by a condition on maximal antichains, and show that every incomplete
+Boolean algebra has an ultrafilter that does not generate an ultrafilter on the completion
 \cite[Theorems~40 and~41]{HamkinsSeabold2012}.
 
 % formalisation-note

@@ -27,7 +27,14 @@ Page~\ref{sec:forcing-names-boolean-completion} compares the two.
 
 \begin{definition}[Name over a forcing notion]\label{def:forcing-name}
 \uses{def:forcing-notion, def:kuratowski-pair, thm:transfinite-induction}
-\source{\cite[Definitions~VII.2.5 and~VII.2.6]{Kunen1980}; \cite[Definition~IV.2.5]{Kunen2011}}
+\earliest{\cite[\S2.7, p.~455]{Grigorieff1975} for the sets $V^P_\alpha$, where valuations are defined for all
+  sets, so that any set can serve as a name}
+\origin{\cite[Definitions~VII.2.5, VII.2.6, and~VII.2.8, pp.~188--189]{Kunen1980} and
+  \cite[Definition~IV.2.5, p.~247]{Kunen2011}, by a recursion for the property of being a name, without the sets
+  $V^P_\alpha$; \cite[p.~275]{Halbeisen2012}, where stronger conditions are larger}
+\othermeaning{\cite[Definition~14.26, p.~215]{Jech2003}: the $P$-names are the Boolean-valued names for the
+  Boolean completion of $P$;
+  \cite[p.~362]{Shoenfield1971}: every set in the ground model is a name}
 Let $P$ be a forcing notion. The sets $V^P_\alpha$ are defined for all ordinals $\alpha$ by recursion (Theorem~\ref{thm:transfinite-induction}(3)):
 \[
 V^P_\alpha=\bigcup_{\beta<\alpha}\mathcal{P}\bigl(V^P_\beta\times P\bigr).
@@ -45,7 +52,6 @@ condition $p$, and it leads to the tree of the name $\tau$.
 
 \begin{proposition}[Induction on names]\label{prop:forcing-names-induction}
 \uses{def:forcing-name, def:von-neumann-hierarchy}
-\source{see also \cite[p.~188]{Kunen1980}}
 Let $P$ be a forcing notion.
 \begin{enumerate}
 \item If $\alpha\leq\beta$, then $V^P_\alpha\subseteq V^P_\beta$. A set $\sigma$ is a $P$-name if and only if every element of $\sigma$ is a pair $(\tau,p)$ of a
@@ -106,7 +112,10 @@ $\operatorname{cl}(N)=\bigcup_{n\in\mathbb{N}}N_n$.
 
 \begin{definition}[Valuation of a name]\label{def:forcing-name-valuation}
 \uses{def:forcing-name, prop:forcing-names-induction}
-\source{\cite[Definition~VII.2.7]{Kunen1980}; \cite[Definition~IV.2.7]{Kunen2011}}
+\earliest{\cite[Section~4, p.~361]{Shoenfield1971}, by the same recursion, for every set in a countable transitive
+  model and a generic set $G$}
+\origin{\cite[\S2.6, p.~455]{Grigorieff1975}, for a generic set $G$; \cite[Definition~VII.2.7, p.~189]{Kunen1980};
+  \cite[Definition~IV.2.7, p.~247]{Kunen2011}; \cite[p.~275]{Halbeisen2012}}
 Let $P$ be a forcing notion and $G$ a subset of $P$. The \emph{valuation} $\sigma^G$ of a $P$-name $\sigma$ at $G$ is the set defined by recursion on the rank of
 $\sigma$ by
 \[
@@ -116,7 +125,13 @@ $\sigma$ by
 
 \begin{proposition}[Elementary properties of valuations]\label{prop:forcing-name-valuations}
 \uses{def:forcing-name-valuation, def:closed-under-subnames, def:von-neumann-hierarchy}
-\source{\cite[Lemmas~VII.2.14 and~VII.2.15(a)]{Kunen1980}; \cite[Lemma~IV.2.15]{Kunen2011}}
+\origin{\cite[Lemma~VII.2.15(a), p.~191]{Kunen1980} and \cite[Lemma~IV.2.18(1), p.~250]{Kunen2011} for item (2),
+  stated for a filter $G$ and the names in a transitive model, with a proof that holds for every set $G$ and every
+  name}
+\otherhypotheses{\cite[Lemma~VII.2.14, p.~191]{Kunen1980} and \cite[Lemma~IV.2.15, pp.~248--249]{Kunen2011} for
+  item (3), for the names in a transitive model of set theory;
+  \cite[proof of Lemma~7.1, p.~365]{Shoenfield1971} for item (2), for a countable transitive model and a
+  generic set $G$ (a sketch)}
 Let $P$ be a forcing notion and $G\subseteq P$.
 \begin{enumerate}
 \item If $(\tau,p)\in\sigma$ and $p\in G$, then $\tau^G\in\sigma^G$, and every element of $\sigma^G$ is of this form.
@@ -144,7 +159,11 @@ conditions in $P$ is forcing equivalent to $P$ (Proposition~\ref{prop:forcing-eq
 
 \begin{definition}[Canonical name of a set]\label{def:canonical-forcing-name}
 \uses{def:forcing-name, prop:forcing-names-induction, thm:membership-induction}
-\source{\cite[Definition~VII.2.10]{Kunen1980}; \cite[Definition~IV.2.9]{Kunen2011}}
+\earliest{\cite[Section~4, p.~361]{Shoenfield1971}}
+\origin{\cite[Definition~VII.2.10, p.~190]{Kunen1980}; \cite[Definition~IV.2.9, p.~248]{Kunen2011};
+  \cite[p.~276]{Halbeisen2012}}
+\othermeaning{\cite[\S2.3, p.~454]{Grigorieff1975}: the name $\hat{x}$ of $x$ is the set of all pairs
+  $(\hat{y},p)$ with $y\in x$ and $p\in P$, so that no greatest condition is needed}
 Let $P$ be a forcing notion with a condition $1$ such that $p\leq1$ for every $p\in P$. The \emph{canonical $P$-name} $\check{x}$ of a set $x$ is defined by recursion on the rank of $x$:
 \[
 \check{x}=\{(\check{y},1):y\in x\}.
@@ -154,7 +173,10 @@ It is also called the \emph{check name} of $x$.
 
 \begin{theorem}[Valuations of canonical names]\label{thm:canonical-forcing-names}
 \uses{def:canonical-forcing-name, def:forcing-name-valuation, def:closed-under-subnames}
-\source{\cite[Lemma~VII.2.11]{Kunen1980}; \cite[Lemma~IV.2.10]{Kunen2011}}
+\origin{\cite[Lemma~VII.2.11(a), p.~190, and the remark on p.~191]{Kunen1980},
+  \cite[Lemma~IV.2.10(1), p.~248]{Kunen2011}, and \cite[Fact~14.1, p.~276]{Halbeisen2012} for item (1)}
+\otherhypotheses{\cite[Section~4, p.~361]{Shoenfield1971} for item (1), for the sets in a countable transitive model and a
+  generic set $G$ (a sketch)}
 Let $P$ be a forcing notion with a condition $1$ such that $p\leq1$ for every $p\in P$.
 \begin{enumerate}
 \item If $G\subseteq P$ and $1\in G$, in particular if $G$ is a filter on $P$, then $\check{x}^G=x$ for every set $x$.
@@ -175,7 +197,10 @@ $\check{x}^G=\{\check{y}^G:y\in x\}=\{y:y\in x\}=x$, because $1\in G$. The state
 
 \begin{definition}[Canonical name of the filter]\label{def:generic-filter-name}
 \uses{def:canonical-forcing-name}
-\source{\cite[Definition~VII.2.12]{Kunen1980}; \cite[Definition~IV.2.11]{Kunen2011}}
+\earliest{\cite[Section~4, p.~361]{Shoenfield1971}}
+\origin{\cite[\S2.3, p.~454]{Grigorieff1975}, where the name $\hat{x}$ of a set $x$ consists of all pairs
+  $(\hat{y},p)$ with $y\in x$ and $p\in P$; \cite[Definition~VII.2.12, p.~190]{Kunen1980};
+  \cite[Definition~IV.2.11, p.~248]{Kunen2011}; \cite[p.~276]{Halbeisen2012}}
 Let $P$ be a forcing notion with a condition $1$ such that $p\leq1$ for every $p\in P$. The $P$-name
 \[
 \Gamma=\{(\check{p},p):p\in P\}
@@ -185,7 +210,8 @@ is called the \emph{canonical name of the generic filter} on $P$.
 
 \begin{proposition}[Valuation of the name of the filter]\label{prop:generic-filter-name}
 \uses{def:generic-filter-name, def:forcing-name-valuation}
-\source{\cite[Lemma~VII.2.13]{Kunen1980}; \cite[Lemma~IV.2.12]{Kunen2011}}
+\origin{\cite[Lemma~VII.2.13, p.~190]{Kunen1980}, \cite[Lemma~IV.2.12, p.~248]{Kunen2011}, and
+  \cite[Fact~14.2, p.~276]{Halbeisen2012} for item (2)}
 Let $P$ be a forcing notion with a condition $1$ such that $p\leq1$ for every $p\in P$, and let $G\subseteq P$ with $1\in G$.
 \begin{enumerate}
 \item Let $(x_i)_{i\in I}$ be a family of sets and $(p_i)_{i\in I}$ a family in $P$. The valuation at $G$ of the $P$-name
@@ -204,7 +230,11 @@ Let $P$ be a forcing notion with a condition $1$ such that $p\leq1$ for every $p
 \begin{example}[Some names and their valuations]\label{ex:forcing-names}
 \uses{def:forcing-name-valuation, thm:canonical-forcing-names, prop:generic-filter-name, def:finite-partial-functions,
   prop:compatible-partial-functions, prop:dense-partial-functions, prop:filters-conditions}
-\source{\cite[pp.~189--190 and~192, and Lemma~VII.2.17(a)]{Kunen1980}}
+\earliest{\cite[Section~7, p.~366]{Shoenfield1971} for the claims on $g$ and $h$ in item (3)}
+\origin{\cite[pp.~189--190]{Kunen1980} for items (1) and (2); \cite[pp.~192--193]{Kunen1980} for item (3), with a
+  name for $g$ in the place of $c$}
+\otherhypotheses{\cite[Example~14.2, p.~202]{Jech2003} for the claims on $g$ and $h$ in item (3), with the finite
+  $0$--$1$ sequences as conditions}
 \begin{enumerate}
 \item The empty set is a $P$-name, and $\emptyset^G=\emptyset$ for every $G\subseteq P$. For $p\in P$ the valuation of the $P$-name $\{(\emptyset,p)\}$ at $G$ is
   $\{\emptyset\}$ if $p\in G$, and $\emptyset$ if $p\notin G$.
@@ -227,7 +257,8 @@ Let $P$ be a forcing notion with a condition $1$ such that $p\leq1$ for every $p
 
 \begin{definition}[Image of a name over a forcing notion]\label{def:image-forcing-name}
 \uses{def:forcing-name, prop:forcing-names-induction}
-\source{\cite[Definition~VII.7.12]{Kunen1980}}
+\earliest{\cite[\S3.1, p.~458]{Grigorieff1975} for an automorphism of a complete Boolean algebra}
+\origin{\cite[Definition~VII.7.12, p.~222]{Kunen1980}; \cite[Definition~IV.4.3, p.~270]{Kunen2011}}
 Let $P$ and $Q$ be forcing notions and $f\colon P\to Q$ a map. The \emph{image} $f_*(\sigma)$ of a $P$-name $\sigma$ under $f$ is the $Q$-name that is defined by recursion on
 the rank of $\sigma$ by
 \[
@@ -237,7 +268,10 @@ f_*(\sigma)=\{(f_*(\tau),f(p)):(\tau,p)\in\sigma\}.
 
 \begin{theorem}[Images and valuations]\label{thm:image-forcing-names}
 \uses{def:image-forcing-name, def:forcing-name-valuation, def:canonical-forcing-name, def:closed-under-subnames}
-\source{\cite[Lemma~VII.7.13(a)]{Kunen1980}}
+\origin{\cite[Lemma~VII.7.13(a), p.~222]{Kunen1980} and \cite[Lemma~IV.4.4(1), p.~271]{Kunen2011} for item (2)
+  (sketches)}
+\otherhypotheses{\cite[\S3.2, Lemma~1, p.~459]{Grigorieff1975} for item (3), for an automorphism of a complete
+  Boolean algebra and a generic $G$}
 Let $P$ and $Q$ be forcing notions, $f\colon P\to Q$ a map, and $\sigma$ a $P$-name.
 \begin{enumerate}
 \item $(\operatorname{id}_P)_*(\sigma)=\sigma$, and $(g\circ f)_*(\sigma)=g_*(f_*(\sigma))$ for every map $g\colon Q\to R$ to a forcing notion $R$. In particular, if $f$ is
@@ -281,15 +315,20 @@ describes at $f(G)$ the same set as $\sigma$ at $G$.
 Cohen invented forcing in 1963 and used it for the independence proofs of the continuum hypothesis and of the axiom of choice \cite{Cohen1963},
 \cite[Historical Notes to Chapter~14]{Jech2003}. In Cohen's presentation the ground model satisfied the axiom of constructibility, the extension was
 constructed from the generic object as the constructible hierarchy is, and the conditions were thought of as sets of statements, not as elements of an arbitrary ordered set
-\cite[p.~235]{Kunen1980}. Scott and Solovay replaced this by names with values in an arbitrary complete Boolean algebra, whose class is built by iterating
+\cite[p.~235]{Kunen1980}. Cohen also had names for the elements of the extension before the generic
+object is chosen: the paper of 1963 treats the sets of the extension for a while as merely formal symbols \cite[p.~1145]{Cohen1963}, and the book of 1966 gives them
+labels, whose values are defined by recursion \cite[Section~IV.3, pp.~113--114]{Cohen1966}. Scott and Solovay replaced this by names with values in an arbitrary complete Boolean algebra, whose class is built by iterating
 a Boolean-valued power set operation \cite[p.~235]{Kunen1980}. In Vop\v{e}nka's paper of 1967 such names are functions with values in a complete Boolean algebra, and their
 valuation at an ultrafilter is defined by recursion \cite[Section~9, Definition~1, p.~168]{Vopenka1967}. Shoenfield observed that the construction can be carried out directly for an ordered set, without a Boolean algebra
-\cite[p.~235]{Kunen1980}.
+\cite[p.~235]{Kunen1980}. Shoenfield's paper of 1971 defines the valuation of every set of the ground model, the canonical names,
+and the name of the generic set \cite[Section~4, pp.~361--362]{Shoenfield1971}. In Grigorieff's paper of 1975, which refers to Easton for the
+generic extension, the valuation of an arbitrary set at a generic set is defined by the recursion of this page, and the sets $V^P_\alpha$ and the images of names under
+automorphisms occur \cite[\S2.6 and \S2.7, p.~455, and \S3.1, p.~458]{Grigorieff1975}.
 
 The definitions of this page are those of Kunen's books, in which a name is a set of pairs of a name and a condition
 \cite[Definitions~VII.2.5, VII.2.6, VII.2.7, VII.2.10, and~VII.2.12]{Kunen1980}, \cite[Definitions~IV.2.5, IV.2.7, IV.2.9, and~IV.2.11]{Kunen2011}. There $P$ has a
 greatest element, and in the applications it belongs to a transitive model of set theory, and only the names in the model are used; the statements on valuations hold for every subset $G$ of $P$ that contains the greatest element, as Kunen remarks
-\cite[p.~191]{Kunen1980}. The examples are from the same book \cite[pp.~189--192, and Lemma~VII.2.17]{Kunen1980}, and so are the images of names under a map
+\cite[p.~191]{Kunen1980}. The examples are from the same book \cite[pp.~189--193]{Kunen1980}, and so are the images of names under a map
 \cite[Definition~VII.7.12 and Lemma~VII.7.13]{Kunen1980}. Classes of names that are closed under subnames, in the place of the names in a model, follow the
 formalisation in Tau Ceti.
 

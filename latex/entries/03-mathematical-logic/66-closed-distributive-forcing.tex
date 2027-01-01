@@ -31,8 +31,17 @@ and~\ref{def:dense-set-conditions}; the stronger conditions are the smaller ones
 
 \begin{definition}[Closed, distributive forcing notion]\label{def:closed-distributive-forcing}
 \uses{def:dense-set-conditions, def:cardinality, def:ordinal}
-\source{\cite[Definition~IV.7.13]{Kunen2011}; \cite[Definition~VII.6.12]{Kunen1980};
-  \cite[Definitions~15.5 and~15.7]{Jech2003}}
+\earliest{\cite[p.~372]{Shoenfield1971} for item (1)}
+\origin{\cite[Definition~VII.6.12, p.~214]{Kunen1980} for item (1); \cite[Definitions~15.5
+  and~15.7, p.~228]{Jech2003} for items (1) and (2); \cite[Definition~IV.7.13, p.~292]{Kunen2011}
+  for items (1) and (3)}
+\othername{\cite[p.~372]{Shoenfield1971}, \cite[Definition~VII.6.12, p.~214]{Kunen1980}, and
+  \cite[Definition~14.6, p.~215]{Koppelberg1989}: $\kappa$-\emph{closed} for (1);
+  \cite[Exercise~VII.B6, p.~240]{Kunen1980}: $\kappa$-\emph{Baire} for (2)}
+\othermeaning{\cite[Definitions~15.5 and~15.7, p.~228]{Jech2003}: in a $\kappa$-\emph{closed}
+  forcing notion the decreasing families of length $\kappa$ also have a common strengthening, and a
+  $\kappa$-\emph{distributive} one is defined with $\kappa$ sets; \cite[p.~322]{Jech1989}: a
+  complete Boolean algebra is $\lambda$-\emph{closed} if it has a $\lambda$-closed dense subset}
 Let $P$ be a forcing notion and $\kappa$ a cardinal. For an ordinal $\delta$, a family
 $(p_\xi)_{\xi<\delta}$ in $P$ is \emph{decreasing} if $p_\xi\leq p_\eta$ for all $\eta\leq\xi<\delta$; it
 has a \emph{common strengthening} if the set $\{p_\xi:\xi<\delta\}$ has one.
@@ -88,7 +97,8 @@ because the nonempty countable families of sets are, up to repetitions, the sequ
 
 \begin{example}[Partial functions of small size]\label{ex:small-partial-functions-closed}
 \uses{def:closed-distributive-forcing, def:regular-cardinal, prop:regular-singular-cardinals}
-\source{\cite[Lemma~VII.6.13]{Kunen1980}; \cite[Lemma~IV.7.14]{Kunen2011}}
+\earliest{\cite[p.~372]{Shoenfield1971}}
+\origin{\cite[Lemma~VII.6.13, p.~214]{Kunen1980}; \cite[Lemma~IV.7.14, p.~292]{Kunen2011}}
 Let $\kappa$ be a regular cardinal and let $I$ and $J$ be sets. Let $\operatorname{Fn}_\kappa(I,J)$ be the
 set of all functions $p$ whose domain is a subset of $I$ of cardinality less than $\kappa$ and whose range
 is contained in $J$, ordered by $q\leq p$ if and only if $q$ extends $p$. This forcing notion is
@@ -104,7 +114,11 @@ $\kappa=\aleph_0$ this is the forcing notion $\operatorname{Fn}(I,J)$ of the fin
 
 \begin{theorem}[Closed forcing notions are distributive]\label{thm:closed-distributive}
 \uses{def:closed-distributive-forcing}
-\source{\cite[Lemma~15.8]{Jech2003}}
+\earliest{\cite[Lemma~10.5, p.~372]{Shoenfield1971}, for a partially ordered set with a greatest
+  element, and for the dense lower sets of a model of set theory}
+\origin{\cite[Lemma~5, pp.~321--322]{Jech1989}, for each cardinal below $\kappa$, with
+  distributivity expressed by common refinements of maximal antichains; \cite[Lemma~15.8,
+  p.~228]{Jech2003}, for each cardinal below $\kappa$}
 Let $\kappa$ be a cardinal. Every $<\kappa$-closed forcing notion is $<\kappa$-distributive. In particular,
 every countably closed forcing notion is countably distributive.
 \end{theorem}
@@ -127,6 +141,9 @@ case $\kappa=\aleph_1$, by Proposition~\ref{prop:closed-distributive-basic}(2).
 \begin{example}[Forcing notions that are not countably distributive]\label{ex:not-distributive}
 \uses{def:closed-distributive-forcing, def:finite-partial-functions, prop:dense-partial-functions,
   def:forcing-chain-conditions, thm:closed-distributive}
+\otherhypotheses{\cite[Example~14.3, p.~214]{Koppelberg1989} for item (2), for the Boolean
+  completion of $\operatorname{Fn}(I,J)$, where $J$ has at least two elements: a distributive law
+  for countably many factors with two terms fails}
 The following forcing notions are not countably distributive.
 \begin{enumerate}
 \item Let $P$ be the set $\mathbb{N}$ with the order in which $m$ is stronger than $n$ if $m\geq n$. The
@@ -181,6 +198,8 @@ is the case $\kappa=\aleph_1$, by Proposition~\ref{prop:closed-distributive-basi
 
 \begin{corollary}[Closed dense subsets]\label{cor:closed-dense-subset}
 \uses{def:closed-distributive-forcing}
+\otherhypotheses{\cite[Proposition~14.7, pp.~215--216]{Koppelberg1989} for a Boolean algebra and its
+  distributive laws; \cite[Corollary to Lemma~5, p.~322]{Jech1989} for a complete Boolean algebra}
 Let $\kappa$ be a cardinal and $P$ a forcing notion with a dense subset that is $<\kappa$-closed in the
 induced preorder. Then $P$ is $<\kappa$-distributive.
 \end{corollary}

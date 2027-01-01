@@ -289,16 +289,18 @@ notion is not $<\aleph_1$-distributive, by {prf:ref}`thm-distributive-law-comple
 The statements on this page are Boolean-valued forms of well-known facts about generic extensions.
 That a function in an extension by a ccc forcing notion has, in the ground model, countably many
 possible values at each argument is the main step in the proof that such forcing notions preserve
-cardinals. Jech, who calls the theorem on the preservation of cardinals one of the basic tools of
-forcing, shows it within the proof (Theorem 14.34, p. 220 of {cite}`Jech2003`), and Kunen states it
-as a lemma of its own, the approximation lemma (Lemma IV.3.5, p. 264 of {cite}`Kunen2011`). Jech's
-historical notes say that the relation between the chain condition and the preservation of cardinals
-is basically due to Cohen, and credit Solovay with the observation that a forcing notion in which
-all decreasing sequences of length at most $\lambda$ have lower bounds adds no new subsets of
-$\lambda$ (p. 264 of {cite}`Jech2003`). Vopěnka's paper of 1967 characterises in terms of families
-of elements of the Boolean algebra when two cardinals of the ground model have the same cardinality
-in the quotient of the Boolean-valued model by an ultrafilter (Section 6, Theorem 1, pp. 160–161 of
-{cite}`Vopenka1967`).
+cardinals. For the conditions of the first independence proof this is in Cohen's book of 1966, where
+the preservation of cardinals is deduced from it (Lemma 3 and Theorem 2, pp. 131–132 of
+{cite}`Cohen1966`). Jech, who calls the theorem on the preservation of cardinals one of the basic
+tools of forcing, shows it within the proof (Theorem 14.34, p. 220 of {cite}`Jech2003`), and Kunen
+states it as a lemma of its own, the approximation lemma (Lemma IV.3.5, p. 264 of
+{cite}`Kunen2011`). Jech's historical notes say that the relation between the chain condition and
+the preservation of cardinals is basically due to Cohen, and credit Solovay with the observation
+that a forcing notion in which all decreasing sequences of length at most $\lambda$ have lower
+bounds adds no new subsets of $\lambda$ (p. 264 of {cite}`Jech2003`). Vopěnka's paper of 1967
+characterises in terms of families of elements of the Boolean algebra when two cardinals of the
+ground model have the same cardinality in the quotient of the Boolean-valued model by an ultrafilter
+(Section 6, Theorem 1, pp. 160–161 of {cite}`Vopenka1967`).
 
 That a distributive forcing notion adds no new functions on small sets, and that this property is
 equivalent to a distributive law of the Boolean algebra, is in Jech's book (Theorems 15.6 and 15.38

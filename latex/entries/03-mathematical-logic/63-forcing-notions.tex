@@ -32,7 +32,14 @@ that the finite partial functions are ordered by $\supseteq$.
 \subsection{Conditions and compatibility}\label{sec:conditions-compatibility}
 
 \begin{definition}[Forcing notion, compatible conditions]\label{def:forcing-notion}
-\source{\cite[Definitions~III.3.1 and~III.3.3]{Kunen2011}; \cite[Definitions~II.2.1 and~II.2.2]{Kunen1980}}
+\earliest{\cite[pp.~128 and~131]{Cohen1966}, in a model of set theory, with the larger conditions as
+  the stronger ones, and with a map that assigns a set of statements to every condition}
+\origin{\cite[Definitions~II.2.1 and~II.2.2, pp.~52--53]{Kunen1980}; \cite[Definition~III.3.3,
+  p.~172]{Kunen2011} for compatible conditions}
+\othername{\cite[Definition~II.2.1, p.~52]{Kunen1980}: \emph{partial order}}
+\othermeaning{\cite[p.~201]{Jech2003}: a \emph{notion of forcing} is a nonempty partially ordered
+  set; \cite[Definition~III.3.1, p.~172]{Kunen2011}: a \emph{forcing poset} also has a greatest
+  element}
 A \emph{preorder} on a set is a reflexive and transitive relation on it. A \emph{forcing notion} is
 a nonempty set $P$ with a preorder $\leq$. The elements of $P$ are called \emph{conditions}. If
 $q\leq p$, the condition $q$ is \emph{stronger} than $p$, or a \emph{strengthening} of $p$; in this
@@ -43,7 +50,8 @@ conditions is a condition $r$ with $r\leq p$ for every $p\in A$. Two conditions 
 
 \begin{example}[Orders, open sets, and Boolean algebras]\label{ex:forcing-notions}
 \uses{def:forcing-notion, def:topological-space, def:lattice}
-\source{\cite[Chapter~II, Section~2, Examples~1, 3, and~4]{Kunen1980}}
+\source{see also \cite[Chapter~II, Section~2, Examples~1, 3, and~4, p.~53]{Kunen1980};
+  \cite[Definitions~III.3.4 and~III.4.1, pp.~173 and~197]{Kunen2011}}
 Orders, topological spaces, and Boolean algebras give forcing notions.
 \begin{enumerate}
 \item In a nonempty linearly ordered set any two conditions are compatible, since the smaller of
@@ -59,7 +67,10 @@ Orders, topological spaces, and Boolean algebras give forcing notions.
 
 \begin{definition}[Finite partial functions]\label{def:finite-partial-functions}
 \uses{def:forcing-notion}
-\source{\cite[Definition~III.3.6]{Kunen2011}}
+\earliest{\cite[p.~360]{Shoenfield1971}}
+\origin{\cite[Definition~VII.5.1, p.~204]{Kunen1980};
+  \cite[Definition~III.3.6, p.~173]{Kunen2011}; \cite[Definition~4.10, p.~55]{Koppelberg1989};
+  \cite[p.~263]{Halbeisen2012}, with the larger conditions as the stronger ones}
 Let $I$ and $J$ be sets. A \emph{finite partial function} from $I$ to $J$ is a function $p$ whose
 domain $\operatorname{dom}(p)$ is a finite subset of $I$ and whose range $\operatorname{ran}(p)$ is
 a subset of $J$. The set $\operatorname{Fn}(I,J)$ of all finite partial functions from $I$ to $J$ is
@@ -71,7 +82,8 @@ $\operatorname{Fn}(I,J)$.
 
 \begin{proposition}[Compatible finite partial functions]\label{prop:compatible-partial-functions}
 \uses{def:finite-partial-functions}
-\source{\cite[Definition~III.3.6]{Kunen2011}}
+\otherhypotheses{\cite[p.~173]{Kunen2011} for two conditions}
+\source{\cite[Definition~III.3.6, p.~173]{Kunen2011}}
 Let $I$ and $J$ be sets, $n\geq1$, and $p_1,\dots,p_n\in\operatorname{Fn}(I,J)$. The following
 conditions are equivalent.
 \begin{enumerate}
@@ -97,7 +109,17 @@ $p_k$ extends their union.
 
 \begin{definition}[Dense set, lower set]\label{def:dense-set-conditions}
 \uses{def:forcing-notion}
-\source{\cite[Definition~III.3.8]{Kunen2011}; \cite[Definition~III.3.54]{Kunen2011}}
+\earliest{\cite[pp.~360 and~372]{Shoenfield1971} for dense sets and for lower sets}
+\origin{\cite[Definition~II.2.4, p.~53]{Kunen1980} for dense sets; \cite[pp.~201--202]{Jech2003} for
+  dense sets and open dense sets; \cite[Definitions~III.3.8, III.3.53, and~III.3.54, pp.~174
+  and~185]{Kunen2011} for dense sets, lower sets, and the downward closure}
+\othername{\cite[p.~372]{Shoenfield1971}: \emph{section} for a lower set;
+  \cite[pp.~452--453]{Grigorieff1975} and \cite[Definition~III.3.53, p.~185]{Kunen2011}: \emph{open}
+  for a lower set; \cite[Definition~III.3.54, p.~185]{Kunen2011}: \emph{open hull} for the downward
+  closure; \cite[11A, p.~1]{Fremlin1984}: \emph{coinitial} for a dense set, and \emph{cofinal} for
+  the opposite order}
+\othermeaning{\cite[pp.~126--127]{Cohen1966}: a \emph{dense} set also contains every
+  condition that is stronger than one of its elements}
 Let $P$ be a forcing notion. A set $D\subseteq P$ is \emph{dense} if for every $p\in P$ there is
 $d\in D$ with $d\leq p$. A set $D\subseteq P$ is a \emph{lower set} if $q\in D$ whenever $p\in D$ and
 $q\leq p$, and an \emph{upper set} if $q\in D$ whenever $p\in D$ and $p\leq q$. For $A\subseteq P$,
@@ -108,7 +130,7 @@ upper set that contains $A$. Dense lower sets are also called open dense sets.
 
 \begin{proposition}[Dense lower sets]\label{prop:dense-sets-conditions}
 \uses{def:dense-set-conditions, def:preorder-topologies}
-\source{\cite[Definitions~III.3.53 and~III.3.54]{Kunen2011}}
+\source{\cite[Definitions~III.3.53 and~III.3.54, p.~185]{Kunen2011}}
 Let $P$ be a forcing notion.
 \begin{enumerate}
 \item The set $P$ is dense, and so is every subset of $P$ that contains a dense set. If $D$ is dense
@@ -140,7 +162,10 @@ $p$, so it contains an element of $D$.
 
 \begin{proposition}[Dense sets of finite partial functions]\label{prop:dense-partial-functions}
 \uses{def:finite-partial-functions, def:dense-set-conditions}
-\source{\cite[Example~III.3.9]{Kunen2011}; \cite[Lemma~III.3.13]{Kunen2011}}
+\origin{\cite[Example~III.3.9, p.~174]{Kunen2011} for the density of the sets in items (1) and (2),
+  and \cite[proof of Lemma~III.3.13, p.~175]{Kunen2011} for that of the sets in item (3)}
+\otherhypotheses{\cite[proofs of Propositions~13.4 and~13.5, p.~266]{Halbeisen2012} for $I=\omega$
+  and $J=\omega_1$ in items (1) and (2), and for $I=\omega$ and $J=\{0,1\}$ in items (1) and (3)}
 Let $I$ and $J$ be sets, with $J$ nonempty. The following sets are dense lower sets in
 $\operatorname{Fn}(I,J)$.
 \begin{enumerate}
@@ -163,7 +188,12 @@ belongs to the set in (3).
 
 \begin{definition}[Filter, generic filter]\label{def:generic-filter}
 \uses{def:dense-set-conditions}
-\source{\cite[Definition~14.1]{Jech2003}; \cite[Definition~III.3.10]{Kunen2011}}
+\earliest{\cite[p.~360]{Shoenfield1971}, for a partially ordered set with a greatest element, and
+  for the dense sets that belong to a given set}
+\origin{\cite[Definition~14.1, p.~202]{Jech2003}; \cite[Definition~III.3.10, p.~174]{Kunen2011} for
+  filters; \cite[p.~264]{Halbeisen2012} for a set of dense lower sets}
+\othermeaning{\cite[p.~174]{KunenTall1979} and \cite[Definition~II.2.4, p.~53]{Kunen1980}: the empty
+  set is not excluded}
 A \emph{filter} on a forcing notion $P$ is a nonempty upper set $G\subseteq P$ such that for all
 $p,q\in G$ there is $r\in G$ with $r\leq p$ and $r\leq q$. Let $\mathcal{D}$ be a set of dense
 subsets of $P$. A filter $G$ on $P$ is \emph{$\mathcal{D}$-generic} if $G\cap D\neq\emptyset$ for
@@ -172,7 +202,8 @@ every $D\in\mathcal{D}$.
 
 \begin{proposition}[Filters on a forcing notion]\label{prop:filters-conditions}
 \uses{def:generic-filter}
-\source{\cite[Lemmas~III.3.25 and~III.3.55]{Kunen2011}}
+\origin{\cite[Lemma~III.3.25, pp.~178--179]{Kunen2011} for item (2), and \cite[Lemma~III.3.55,
+  p.~185]{Kunen2011} for item (4)}
 Let $P$ be a forcing notion.
 \begin{enumerate}
 \item For every $p\in P$ the set $\{q\in P:p\leq q\}$ is a filter, and it is the least filter that
@@ -206,8 +237,18 @@ Proposition~\ref{prop:dense-sets-conditions}(2).
 
 \begin{theorem}[Rasiowa--Sikorski lemma]\label{thm:rasiowa-sikorski}
 \uses{def:generic-filter}
-\source{\cite[Lemma~14.4]{Jech2003}; \cite[Lemma~III.3.14]{Kunen2011};
-  \cite[Lemma~II.2.6(c)]{Kunen1980}; see also \cite[(iv), p.~197]{RasiowaSikorski1950}}
+\earliest{\cite[Existence Theorem, p.~360]{Shoenfield1971}, for a partially ordered set with a
+  greatest element, which the proof does not need, and for the dense sets that belong to a countable
+  set}
+\origin{\cite[Lemma~II.2.6(c), pp.~54--55]{Kunen1980}, stated for the countable chain condition,
+  which the proof does not use; \cite[Lemma~14.4, p.~203]{Jech2003}; \cite[Lemma~III.3.14,
+  p.~175]{Kunen2011}; \cite[Proposition~13.1, p.~264]{Halbeisen2012} for dense lower sets}
+\othername{\cite[Lemma~III.3.14, p.~175]{Kunen2011}: \emph{Generic Filter Existence Lemma}}
+\otherhypotheses{\cite[(iv), p.~197]{RasiowaSikorski1950} for a Boolean algebra, a prime ideal, and
+  countably many suprema that it preserves; \cite[Lemma~4, p.~119]{Cohen1966} for the finite sets of
+  conditions on a subset of $\mathbb{N}$, and for the statements of a countable model, each of which
+  a suitable sequence of conditions decides; \cite[Theorem~2.21, p.~36]{Koppelberg1989} for an
+  ultrafilter of a Boolean algebra that preserves countably many suprema and infima}
 Let $P$ be a forcing notion, $\mathcal{D}$ a countable set of dense subsets of $P$, and $p\in P$.
 There is a $\mathcal{D}$-generic filter $G$ on $P$ with $p\in G$.
 \end{theorem}
@@ -225,7 +266,10 @@ $D_n$ for every $n$.
 
 \begin{corollary}[Generic functions]\label{cor:generic-function}
 \uses{def:finite-partial-functions}
-\source{\cite[Chapter~II, Section~2, Example~5]{Kunen1980}; \cite[Lemma~III.3.13]{Kunen2011}}
+\otherhypotheses{\cite[p.~366]{Shoenfield1971} for $I=\omega$, $J=\{0,1\}$, and the functions that
+  belong to a countable transitive model of set theory}
+\source{\cite[Chapter~II, Section~2, Example~5, p.~54]{Kunen1980}; \cite[proof of Lemma~III.3.13,
+  p.~175]{Kunen2011}}
 Let $I$ be a countable infinite set, $J$ a countable set with at least two elements,
 $p\in\operatorname{Fn}(I,J)$, and $\mathcal{H}$ a countable set of functions $I\to J$. There is a
 surjective function $f\colon I\to J$ that extends $p$ and does not belong to $\mathcal{H}$. In
@@ -250,7 +294,10 @@ $\mathcal{H}$, and $f$ would not belong to it.
 
 \begin{proposition}[No filter meets every dense set]\label{prop:no-filter-all-dense}
 \uses{def:generic-filter, def:finite-partial-functions}
-\source{\cite[Lemma~VII.2.4]{Kunen1980}}
+\origin{\cite[Lemma~III.3.20, p.~177]{Kunen2011}, without the case of $\operatorname{Fn}(I,J)$,
+  where two values at a new argument give incompatible conditions}
+\otherhypotheses{\cite[Lemma~VII.2.4, p.~187]{Kunen1980} for a filter that belongs to a transitive
+  model of set theory, and for the dense sets in the model}
 Let $P$ be a forcing notion in which every condition has two incompatible strengthenings. For every
 filter $G$ on $P$, the set $P\setminus G$ is a dense lower set. So no filter on $P$ meets every dense
 subset of $P$. This applies to $\operatorname{Fn}(I,J)$ if $I$ is infinite and $J$ has at least two
@@ -271,7 +318,9 @@ Proposition~\ref{prop:compatible-partial-functions}.
 
 \begin{definition}[Dense embedding]\label{def:forcing-dense-embedding}
 \uses{def:dense-set-conditions}
-\source{\cite[Definition~VII.7.7]{Kunen1980}; \cite[Definition~III.3.65]{Kunen2011}}
+\earliest{\cite[Definition~VII.7.7, p.~221]{Kunen1980}}
+\othermeaning{\cite[Definition~III.3.65, p.~189]{Kunen2011}: a \emph{dense embedding} also maps the
+  greatest element to the greatest element}
 Let $P$ and $Q$ be forcing notions. A map $i\colon P\to Q$ is \emph{order-preserving} if $p\leq p'$
 implies $i(p)\leq i(p')$, and it \emph{reflects the order} if $i(p)\leq i(p')$ implies $p\leq p'$,
 for all $p,p'\in P$. It \emph{reflects compatibility} if $p$ and $p'$ are compatible in $P$ whenever
@@ -285,7 +334,9 @@ with one element is a dense embedding.
 
 \begin{proposition}[Dense embeddings]\label{prop:forcing-dense-embeddings}
 \uses{def:forcing-dense-embedding}
-\source{see also \cite[Lemma~III.3.66]{Kunen2011}}
+\origin{\cite[proof of Theorem~VII.7.11, p.~222]{Kunen1980} for item (3)}
+\otherhypotheses{\cite[Lemma~III.3.66, p.~189]{Kunen2011} for item (2) and the inclusion of a subset
+  whose maximal sets of pairwise incompatible conditions remain maximal in $Q$}
 Let $P$ and $Q$ be forcing notions and $i\colon P\to Q$ a map.
 \begin{enumerate}
 \item If $i$ is order-preserving, has dense range, and reflects the order, then $i$ is a dense
@@ -317,19 +368,29 @@ and $i(r)\leq i(s)\leq q$.
 \history
 
 Cohen introduced forcing in 1963 to prove that the continuum hypothesis does not follow from the
-axioms of set theory \cite{Cohen1963}, \cite[Historical Notes to Chapter~14]{Jech2003}. The lemma on
-countably many dense sets is older. Rasiowa and Sikorski proved it in 1950 for Boolean algebras: if
-countably many suprema are given in a Boolean algebra, every element other than the unit belongs to
-a prime ideal that preserves all these suprema \cite[(iv), p.~197]{RasiowaSikorski1950}. They
-deduced this from a category argument in the space of all prime ideals, and used it for a new proof
-of G\"odel's completeness theorem. The statement for dense subsets of an ordered set, proved with a
-descending sequence of conditions, is in the books of Kunen and Jech
-\cite[Lemma~II.2.6(c)]{Kunen1980}, \cite[Lemma~14.4]{Jech2003}, \cite[Lemma~III.3.14]{Kunen2011}.
-Martin's axiom asks for generic filters for all families of fewer than $2^{\aleph_0}$ dense sets, in the
-forcing notions without uncountable sets of pairwise incompatible conditions
-\cite[Definition~II.2.5]{Kunen1980}; Martin formulated it after Solovay and Tennenbaum had proved
-that the existence of a Suslin line cannot be proved in ZFC
-\cite[Historical Notes to Chapter~16]{Jech2003}.
+axioms of set theory \cite{Cohen1963}, \cite[Historical Notes to Chapter~14]{Jech2003}. His
+conditions are finite sets of statements about the sets to be constructed, and these sets are
+obtained from a sequence of conditions that decides every statement \cite[Definitions~5 and~8,
+pp.~1145 and~1147]{Cohen1963}; such a complete sequence exists because the model is countable
+\cite[Lemma~4, p.~119]{Cohen1966}. In Cohen's book of 1966 the conditions form a set with a
+reflexive and transitive relation, and for one new subset of $\mathbb{N}$ the complete sequences are
+characterised by the dense sets of conditions that belong to the model
+\cite[pp.~126--128]{Cohen1966}. Solovay extended forcing to
+arbitrary partially ordered sets of conditions, with dense sets and with L\'evy's notion of a generic
+filter \cite[p.~32]{Kanamori2010}, \cite[p.~361]{Shoenfield1971}. The lemma on countably many dense
+sets is older. Rasiowa and Sikorski proved it in 1950 for Boolean algebras: if countably many
+suprema are given in a Boolean algebra, every element other than the unit belongs to a prime ideal
+that preserves all these suprema \cite[(iv), p.~197]{RasiowaSikorski1950}. They deduced this from a
+category argument in the space of all prime ideals, and used it for a new proof of G\"odel's
+completeness theorem. The statement for dense subsets of an ordered set, proved with a descending
+sequence of conditions, is in Shoenfield's paper of 1971, for the dense sets that belong to a
+countable set \cite[Existence Theorem, p.~360]{Shoenfield1971}, and in the books of Kunen and Jech
+\cite[Lemma~II.2.6(c)]{Kunen1980},
+\cite[Lemma~14.4]{Jech2003}, \cite[Lemma~III.3.14]{Kunen2011}. Martin's axiom asks for generic
+filters for all families of fewer than $2^{\aleph_0}$ dense sets, in the forcing notions without
+uncountable sets of pairwise incompatible conditions \cite[Definition~II.2.5]{Kunen1980}; Martin
+formulated it after Solovay and Tennenbaum had proved that the existence of a Suslin line cannot be
+proved in ZFC \cite[Historical Notes to Chapter~16]{Jech2003}.
 
 The text follows Kunen's book of 2011 for the definitions \cite[Definitions~III.3.1, III.3.3, III.3.6,
 III.3.8, III.3.10, and~III.3.65]{Kunen2011}. There a forcing notion is called a forcing poset, and it

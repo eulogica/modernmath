@@ -22,7 +22,9 @@ Theorem~\ref{thm:rasiowa-sikorski} every condition in $P$ belongs to a filter th
 
 \begin{definition}[Forcing notion in a transitive set]\label{def:forcing-notion-transitive-set}
 \uses{def:forcing-notion, def:kuratowski-pair, def:language-set-theory}
-\source{\cite[p.~187]{Kunen1980}}
+\origin{\cite[p.~186]{Kunen1980} and \cite[Notation~IV.2.1, p.~246]{Kunen2011} for forcing notions with a greatest
+  element}
+\othermeaning{\cite[footnote~2, p.~361]{Shoenfield1971}: the same, for partially ordered sets with a greatest element only}
 Let $M$ be a transitive set. A \emph{forcing notion in $M$} is a forcing notion $P$ such that the set $P$ and the set
 \[
 R_P=\{(p,q)\in P\times P:p\leq q\}
@@ -76,7 +78,9 @@ $p,q\in D$ there is $r\in D$ with $r\leq p$ and $r\leq q$. It is an antichain if
 
 \begin{definition}[Chain condition in a transitive set]\label{def:chain-condition-transitive-set}
 \uses{def:forcing-notion-transitive-set, def:linked-centred, def:kuratowski-pair}
-\source{see also \cite[Definition~VII.6.7, p.~212]{Kunen1980}}
+\origin{\cite[Definition~VII.6.7, p.~212, and Lemma~VII.6.9, p.~213]{Kunen1980}, as the statement that every antichain
+  has cardinality less than $\kappa$, interpreted in a transitive model of set theory, for the cardinals $\kappa$ of
+  the model}
 Let $M$ be a transitive set, $P$ a forcing notion in $M$, and $\kappa\in M$. The forcing notion $P$ satisfies the \emph{$\kappa$-chain condition in $M$} if there are no antichain $A\in M$ in $P$ and injective function $f\colon\kappa\to A$ with $f\in M$.
 \end{definition}
 
@@ -84,7 +88,7 @@ Functions are sets of pairs here, so $f\in M$ is meaningful. If $M$ is a transit
 
 \begin{proposition}[Chain conditions inside and outside]\label{prop:chain-condition-transitive-set}
 \uses{def:chain-condition-transitive-set, def:cardinality, def:forcing-chain-conditions, def:satisfaction}
-\source{for (4), \cite[p.~188]{Kunen1980}}
+\origin{\cite[p.~188]{Kunen1980} for the last sentence of item (4)}
 Let $M$ be a transitive set, $P$ a forcing notion in $M$, and $\kappa\in M$.
 \begin{enumerate}
 \item There is an $L_\in$-formula $\chi(x,y,z)$, which depends neither on $M$ nor on $P$ and $\kappa$, such that $P$ satisfies the $\kappa$-chain condition in $M$ if and only if $M\models\chi(P,R_P,\kappa)$.
@@ -115,6 +119,7 @@ Theorem~\ref{thm:absolute-order-notions}. In the theory of forcing the condition
 
 \begin{proposition}[Definable sets of conditions]\label{prop:definable-sets-conditions}
 \uses{def:forcing-notion-transitive-set, def:satisfaction, def:regular-cut, thm:regular-cuts-boolean}
+\otherhypotheses{\cite[p.~200]{Kunen1980} for item (1), for the set of the conditions that force a given formula}
 \source{see also \cite[p.~187]{Kunen1980}}
 Let $M$ be a transitive model of ZF, and let $P$ be a forcing notion in $M$.
 \begin{enumerate}
@@ -160,6 +165,8 @@ So $\operatorname{RO}^M(P)$ is the set that $M$ takes for the Boolean algebra of
 
 \begin{proposition}[Completeness is not absolute]\label{prop:internal-completion-incomplete}
 \uses{thm:completion-transitive-model, def:linked-centred, def:lattice}
+\origin{\cite[\S20, E), pp.~66--67]{Sikorski1969}, as a case of the theorem that an infinite Boolean algebra with
+  suprema of all sequences has at least $2^{\aleph_0}$ elements; here the algebra is infinite and countable}
 \source{see also \cite[p.~224 and Exercise~VII.F6]{Kunen1980}}
 Let $M$ be a countable transitive model of ZF, and let $P$ be a forcing notion in $M$ that has an infinite antichain. Then the Boolean algebra $\operatorname{RO}^M(P)$ is not complete. In particular $\operatorname{RO}^M(P)\neq\operatorname{RO}(P)$.
 \end{proposition}
