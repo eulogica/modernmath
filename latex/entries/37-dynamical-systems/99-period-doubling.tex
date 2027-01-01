@@ -55,6 +55,9 @@ to fixed points $\xi(\mu)$ of $f_\mu$ (Theorem~\ref{thm:continuation-of-fixed-po
 
 \begin{theorem}[Period doubling in one variable]\label{thm:flip-bifurcation}
 \uses{def:period-doubling, thm:continuation-of-fixed-points, def:higher-frechet-derivatives}
+\otherhypotheses{\cite[pp.~106--107]{Neimark1958} for maps of $n$ variables and a stable fixed point that
+  loses its stability; \cite[Theorem~3, p.~576]{Brunovsky1970} for a residual set of families of diffeomorphisms
+  of surfaces}
 Let $W\subseteq\mathbb{R}^2$ be an open set, $f\colon W\to\mathbb{R}$ a function of class $C^3$, and $(\mu_0,x_0)\in W$ a point with
 $f(\mu_0,x_0)=x_0$ and $\partial_2f(\mu_0,x_0)=-1$. Let $\xi$ be the function of class $C^3$ on a neighbourhood of $\mu_0$ with
 $f(\mu,\xi(\mu))=\xi(\mu)$ and $\xi(\mu_0)=x_0$ that Theorem~\ref{thm:continuation-of-fixed-points} gives, and let
@@ -231,7 +234,8 @@ $\mu^U_A$ for the element of $H_n(U|A)$ that is mapped to $\mu_A$.
 \begin{definition}[Fixed-point index]\label{def:fixed-point-index}
 \uses{def:orientation-manifold, prop:local-homology-manifolds, prop:orientations-coverings, lem:homology-compact-subset-manifold,
   thm:excision, def:relative-homology, def:periodic-point}
-\origin{see also \cite[(10.5.6)]{tomDieck2008} for the local degree; \cite[\S7, pp.~514--515]{Hopf1929}}
+\earliest{\cite[\S~7, p.~514]{Hopf1929} for isolated fixed points, with an additional factor $(-1)^n$}
+\origin{\cite[(10.5.6)--(10.5.8), pp.~258--260]{tomDieck2008} for the local degree}
 Let $E$ be a real normed space of finite dimension $n$, let $U\subseteq E$ be an open set, and let $f\colon U\to E$ be a continuous map
 whose set of fixed points is compact. The \emph{fixed-point index} of $f$ is the integer $i(f)$ defined as follows.
 \begin{enumerate}
@@ -252,6 +256,8 @@ other fixed point. By part (1) of the next theorem it does not depend on the nei
 
 \begin{theorem}[Properties of the fixed-point index]\label{thm:properties-of-the-fixed-point-index}
 \uses{def:fixed-point-index, def:nondegenerate-fixed-point}
+\origin{\cite[(10.5.6)--(10.5.8), pp.~258--260]{tomDieck2008} for the additivity and the nondegenerate fixed
+  points, in terms of the local degree}
 Let $E$ be a real normed space of finite dimension and $U\subseteq E$ an open set.
 \begin{enumerate}
 \item Let $f\colon U\to E$ be a continuous map with a compact set of fixed points, and let $V_1,\dots,V_r$ with $r\geq0$ be pairwise
@@ -387,6 +393,8 @@ keeps at least one fixed point after such a change.
 
 \begin{theorem}[The index of nearby maps]\label{thm:index-of-nearby-maps}
 \uses{def:fixed-point-index}
+\otherhypotheses{\cite[\S~7, Hilfssatz, p.~515]{Hopf1929} for isolated fixed points and maps with finitely
+  many fixed points}
 Let $E$ be a real normed space of finite dimension, let $U\subseteq E$ be an open set, and let $f\colon U\to E$ be a continuous map with a
 compact set of fixed points. Then there are an open set $V$ with compact closure $\overline V\subseteq U$ that contains all fixed points of
 $f$, and $\delta>0$, such that every continuous map $g\colon V\to E$ with
@@ -462,6 +470,8 @@ not depend on $t$.
 
 \begin{theorem}[Signs at a period doubling]\label{thm:signs-at-a-period-doubling}
 \uses{def:period-doubling, def:differentiability-normed-spaces, def:determinant-endomorphism}
+\otherhypotheses{\cite[(4.9), p.~106]{Neimark1958} for the first formula of item (3) and a stable fixed point
+  at which one characteristic root becomes $-1$}
 Let $E$ be a real normed space of finite dimension, and let $\varphi\colon[0,1]\times E\to E$ be a continuous family of maps that undergoes
 a period doubling on an open set $U\subseteq E$, from the fixed point $p_0$ of $\varphi_0$ to the fixed point $p_1$ and the orbit
 $\{q,\varphi_1(q)\}$ of $\varphi_1$.

@@ -27,6 +27,7 @@ Lipschitz, see Page~\ref{sec:time-dependent-vector-fields}.
 
 \begin{definition}[Log-Lipschitz map]\label{def:log-lipschitz-map}
 \uses{def:lipschitz-map, prop:exponential-logarithm-powers}
+\origin{\cite[pp.~VII-1 and~VII-2]{BahouriChemin1994} for vector fields on $\mathbb{R}^d$}
 For $0\leq r\leq1$ let
 \[
 \ell(r)=r(1-\log r)\quad\text{if }r>0,\qquad\ell(0)=0 .
@@ -101,6 +102,7 @@ If $u(a)=0$, the assertion holds for all sufficiently small $r>0$, and $e^{1-\si
 
 \begin{theorem}[Integral curves of log-Lipschitz fields]\label{thm:integral-curves-of-log-lipschitz-fields}
 \uses{def:log-lipschitz-map, def:integral-curve}
+\otherhypotheses{\cite[\S9, pp.~343--345]{Osgood1898} for the uniqueness and one equation}
 Let $C\geq0$, and let $v\colon J\times E\to E$ be a map such that $t\mapsto v(t,x)$ is continuous for every $x\in E$ and $x\mapsto v(t,x)$
 is log-Lipschitz with the constant $C$ for every $t\in J$. Let $s\in J$ and $x\in E$. Then there is exactly one integral curve
 $\gamma\colon J\to E$ of $v$ with $\gamma(s)=x$. Every integral curve of $v$ on an interval $I\subseteq J$ with $s\in I$ that has the value
@@ -164,6 +166,9 @@ they are equal.
 
 \begin{theorem}[Hölder estimate for log-Lipschitz fields]\label{thm:hoelder-estimate-log-lipschitz}
 \uses{thm:integral-curves-of-log-lipschitz-fields, def:log-lipschitz-map}
+\otherhypotheses{\cite[Propriétés~I, III, and~IV, pp.~701 and~712]{Wolibner1933} for the velocity of an
+  incompressible fluid in a plane region; \cite[pp.~VII-1 and~VII-2]{BahouriChemin1994} for $\mathbb{R}^d$,
+  without a proof}
 Let $v$ be a map as in Theorem~\ref{thm:integral-curves-of-log-lipschitz-fields} with the constant $C$ and the evolution family $X$. Let
 $s,t\in J$, let $\sigma=e^{-C|t-s|}$, and let $x,y\in E$ with $\|x-y\|<\exp(1-e^{C|t-s|})$. Then
 \[

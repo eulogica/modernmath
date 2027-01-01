@@ -39,7 +39,11 @@ point runs first along the first piece, then, after a gap, along the second one,
 
 \begin{definition}[Weak and strong specification]\label{def:specification-property}
 \uses{def:metric-space}
-\source{see also \cite[Section~5.3]{ClimenhagaThompson2016} (for families of orbit segments and homeomorphisms of compact metric spaces)}
+\origin{\cite[Section~5.3]{ClimenhagaThompson2016} for families of orbit segments and homeomorphisms of
+  compact metric spaces}
+\othermeaning{\cite[Section~6, Definition~6.1]{ChungLi2015} and
+  \cite[Section~6]{CeccheriniSilbersteinCoornaert2021}: the gaps can be prescribed already in weak
+  specification, and strong specification in the former work also provides periodic points}
 Let $T\colon X\to X$ be a map of a nonempty metric space $X$. An \emph{orbit segment} of $T$ is a pair $(x,n)\in X\times\mathbb{N}$. The
 number $n$ is its \emph{length}. Let $(x_1,n_1),\dots,(x_k,n_k)$ with $k\geq1$ be a list of orbit segments, let
 $g_1,\dots,g_{k-1}\in\mathbb{N}$, and let $\varepsilon>0$. Put
@@ -121,6 +125,7 @@ and $T$ is continuous, then $T(X)$ is closed by Theorem~\ref{thm:compact-to-haus
 
 \begin{theorem}[Strong specification and mixing]\label{thm:strong-specification-and-mixing}
 \uses{def:specification-property, def:topological-mixing}
+\otherhypotheses{\cite[Theorem~5]{KwietniakLackaOprocha2016} for surjective maps of compact metric spaces}
 Let $T\colon X\to X$ be a map of a nonempty metric space with strong specification. For all nonempty open sets $U,V\subseteq X$ there is
 $N\in\mathbb{N}$ such that for every $n\geq N$ there is $y\in U$ with $T^n(y)\in V$. So $T$ is topologically mixing.
 \end{theorem}
@@ -252,6 +257,7 @@ So the number of orbit segments that can be told apart grows exponentially with 
 
 \begin{theorem}[Strong specification and entropy]\label{thm:specification-and-entropy}
 \uses{def:specification-property, def:topological-entropy, prop:metric-balls}
+\otherhypotheses{\cite[Proposition~4.3]{Bowen1971Axiom} for the systems that are called C-dense there}
 Let $T\colon X\to X$ be a map of a metric space $X$ with at least two points, and let $T$ have strong specification. Then the topological
 entropy of $T$ is positive. More exactly, if $a,b\in X$ are different points and if $\tau$ belongs to $\varepsilon=\frac14d(a,b)$ by
 Definition~\ref{def:specification-property}(b), then $h(T,X)\geq\frac{\log2}{\tau+1}$.
@@ -312,6 +318,8 @@ primitive, then there are paths of every sufficiently large length.
 
 \begin{theorem}[Specification of topological Markov shifts]\label{thm:specification-of-markov-shifts}
 \uses{def:specification-property, def:topological-markov-shift, def:irreducible-matrix, def:primitive-matrix}
+\otherhypotheses{\cite[Section~3.1]{ClimenhagaThompson2021} for one direction of each item, stated for
+  transitive and for mixing subshifts of finite type}
 Let $A$ be a finite nonempty set, and let $T$ be a matrix with entries in $\{0,1\}$ and with rows and columns indexed by $A$. Suppose that
 every letter has a successor and a predecessor. Let $X$ be $X_T$ or $X_T^+$, with a metric that induces its topology.
 \begin{enumerate}
@@ -446,8 +454,8 @@ endpoints, so that a segment of length $0$ is a point.
 
 \begin{definition}[Weak and strong specification of a flow]\label{def:specification-of-flows}
 \uses{def:topological-flow, def:metric-space}
-\source{see also \cite[Section~2.3, (2.10) and Definition~2.5]{ClimenhagaThompson2016} (for weak specification, for families of orbit
-  segments and compact metric spaces)}
+\origin{\cite[Section~2.3, (2.10) and Definition~2.5]{ClimenhagaThompson2016} for weak specification and
+  families of orbit segments on compact metric spaces}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a nonempty metric space $X$. An \emph{orbit segment} of $\varphi$ is a pair $(x,\ell)$ with
 $x\in X$ and $\ell\geq0$. The number $\ell$ is its \emph{length}. Let $(x_1,\ell_1),\dots,(x_k,\ell_k)$ with $k\geq1$ be a list of orbit
 segments, let $g_1,\dots,g_{k-1}\geq0$ be real numbers, and let $\varepsilon>0$. Put $s_1=0$ and $s_{i+1}=s_i+\ell_i+g_i$ for $1\leq i<k$. A

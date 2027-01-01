@@ -24,6 +24,7 @@ $\varphi_t$ are of class $C^1$, and $D\varphi_t(x)$ is invertible for all $t\in\
 
 \begin{definition}[Lie bracket of differentiable fields]\label{def:lie-bracket-of-differentiable-fields}
 \uses{def:differentiability-normed-spaces}
+\origin{\cite[Chapter~V, Proposition~1.3, pp.~117--118]{Lang1999} as the formula for the bracket in a chart}
 Let $W\subseteq E$ be open, and let $v,w\colon W\to E$ be differentiable at $x\in W$. The \emph{Lie bracket} of $v$ and $w$ at $x$ is
 \[
 [v,w](x)=Dw(x)\,v(x)-Dv(x)\,w(x) .
@@ -165,6 +166,10 @@ chart.
 
 \begin{theorem}[Commuting flows on manifolds]\label{thm:commuting-flows-on-manifolds}
 \uses{def:lie-bracket-vector-fields, def:integral-curve-manifold, thm:complete-fields-and-smooth-flows}
+\origin{\cite[Theorems~9.42 and~9.44, pp.~231--233]{Lee2013} for item (1)}
+\otherhypotheses{\cite[\S72, Satz~4, p.~259]{LieEngel1888} for item (1) and groups of analytic transformations
+  with one parameter; \cite[Chapter~V, Theorem~1.5, p.~120]{Lang1999} for one direction of item (1) and local
+  flows on Banach manifolds}
 Let $X$ and $Y$ be complete vector fields on a smooth manifold $M$ with the flows $\theta$ and $\eta$.
 \begin{enumerate}
 \item We have $[X,Y]=0$ if and only if $\theta_s\circ\eta_t=\eta_t\circ\theta_s$ for all $s,t\in\mathbb{R}$.

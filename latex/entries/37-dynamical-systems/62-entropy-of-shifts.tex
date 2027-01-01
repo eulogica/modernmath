@@ -153,6 +153,9 @@ of words.
 
 \begin{theorem}[Entropy and numbers of words]\label{thm:entropy-and-numbers-of-words}
 \uses{def:full-shift, def:topological-entropy, def:language-of-subshift}
+\otherhypotheses{\cite[footnote on p.~368, and pp.~369 and~371]{Parry1966} for compact sets that the shift
+  maps onto themselves, without a proof; \cite[Theorem~7.13 and the remarks after it, pp.~177--178]{Walters1982}
+  for closed sets that the shift maps onto themselves}
 Let $A$ be a finite set, and let $F\subseteq A^{\mathbb{N}}$. The topological entropy of the shift on $F$ is
 \[
 h(\sigma,F)=\limsup_{n\to\infty}\frac1n\log|W_n(F)| .
@@ -246,6 +249,8 @@ of sequences of zeros and ones on which the shift has the entropy $\log2$, while
 
 \begin{corollary}[Entropy of proper subshifts]\label{cor:entropy-of-proper-subshifts}
 \uses{def:subshift-over-monoid, def:topological-entropy}
+\otherhypotheses{\cite[p.~442]{Marcus2023} for the proper subshifts of an irreducible two-sided subshift of
+  finite type, without a proof}
 Let $A$ be a finite set, let $M$ be $\mathbb{N}$ or $\mathbb{Z}$, and let $X\subseteq A^M$ be a subshift with $X\neq A^M$. Then
 $h(\sigma,X)<\log|A|$.
 \end{corollary}
@@ -266,6 +271,7 @@ sequence $www\cdots$ for every word $w$ of positive length, and so it has the en
 
 \begin{theorem}[Entropy of full shifts]\label{thm:entropy-of-full-shifts}
 \uses{def:full-shift, def:topological-entropy}
+\otherhypotheses{\cite[Example~3 and Remark, pp.~315--316]{AdlerKonheimMcAndrew1965} for two-sided shifts}
 Let $A$ be a finite set. Then
 \[
 h(\sigma,A^{\mathbb{N}})=h^-(\sigma,A^{\mathbb{N}})=\log|A|\qquad\text{and}\qquad
@@ -362,6 +368,8 @@ nonnegative matrix whose entries are all positive can belong only to the spectra
 
 \begin{corollary}[Positive eigenvectors]\label{cor:positive-eigenvectors}
 \uses{def:matrix-digraph, def:power-bounded-matrix}
+\otherhypotheses{\cite[\S~5, p.~514]{Frobenius1909} for matrices with positive entries;
+  \cite[p.~476]{Frobenius1908} for matrices with positive entries and equal row sums}
 Let $I$ be a finite nonempty set, let $T$ be a nonnegative matrix with rows and columns indexed by $I$, and let $v\in\mathbb{R}^I$ be a
 vector with positive entries and $\mu\in\mathbb{R}$ with $Tv=\mu v$. Then $r(T)=\mu$. In particular, if all rows of $T$ have the same sum
 $\mu$, then $r(T)=\mu$.
@@ -416,6 +424,11 @@ needed.
 
 \begin{theorem}[Entropy of topological Markov shifts]\label{thm:entropy-of-markov-shifts}
 \uses{def:topological-markov-shift, def:topological-entropy, def:power-bounded-matrix}
+\earliest{\cite[Theorem~1, pp.~382--384]{Shannon1948} for the capacity of a discrete noiseless channel with
+  finitely many states, as the logarithm of the largest real root of an equation with a determinant}
+\origin{\cite[Theorem~7.13 and the remarks after it, pp.~177--178]{Walters1982}}
+\otherhypotheses{\cite[Theorem~7, pp.~62--63]{Parry1964} for intrinsic Markov chains that are transitive of
+  order one}
 Let $A$ be a finite nonempty set, and let $T$ be a matrix with entries in $\{0,1\}$ and with rows and columns indexed by $A$. Then
 \[
 h(\sigma,X_T^+)=h^-(\sigma,X_T^+)=h(\sigma,X_T)=h^-(\sigma,X_T)=\log r(T) .
@@ -450,6 +463,8 @@ of a digraph.
 
 \begin{corollary}[Entropy of edge shifts]\label{cor:entropy-of-edge-shifts}
 \uses{def:strong-shift-equivalence, def:topological-entropy, def:power-bounded-matrix}
+\otherhypotheses{\cite[Theorem~2, p.~436]{Marcus2023} for finite digraphs in which edges enter and leave every
+  vertex}
 Let $B$ be a square matrix of finite size whose entries are nonnegative integers. The two-sided edge shift of $B$, which consists of the
 two-sided infinite paths in the digraph with $B_{ij}$ arrows from $i$ to $j$, has the topological entropy $\log r(B)$.
 \end{corollary}
@@ -500,6 +515,7 @@ subshifts of finite type the two numbers are equal.
 
 \begin{theorem}[Entropy and periodic points of subshifts of finite type]\label{thm:entropy-and-periodic-points-of-finite-type}
 \uses{def:subshift-of-finite-type, def:topological-entropy, def:periodic-point}
+\otherhypotheses{\cite[Theorem~4, pp.~436--437]{Marcus2023} for two-sided shifts}
 Let $A$ be a finite nonempty set, and let $X$ be a subshift of finite type of $A^{\mathbb{N}}$ or of $A^{\mathbb{Z}}$. For $n\geq1$ let
 $p_n$ be the number of the sequences $x\in X$ with $\sigma^nx=x$. Then
 \[
@@ -525,7 +541,7 @@ The following examples include a subshift that is not of finite type, and transi
 
 \begin{example}[Golden mean shift, even shift, and other subshifts]\label{ex:entropy-of-subshifts}
 \uses{def:topological-markov-shift, def:topological-entropy, def:power-bounded-matrix, ex:subshifts}
-\source{see also \cite[p.~436]{Marcus2023} (for the two-sided shifts in (1) and (2))}
+\origin{\cite[p.~436]{Marcus2023} for the two-sided shifts in items (1) and (2)}
 The rows and the columns of the matrices are indexed by $0$ and $1$ in this order.
 \begin{enumerate}
 \item For $T=\begin{pmatrix}1&1\\1&0\end{pmatrix}$ the set $X_T$ is the golden mean shift, and
@@ -570,7 +586,7 @@ periodic points, the dense orbits, and the invariant measures of this map are th
 
 \begin{theorem}[Entropy of the doubling map]\label{thm:entropy-of-the-doubling-map}
 \uses{def:circle-group, prop:circle-metric, def:topological-entropy}
-\source{\cite[Corollary~16, p.~409]{Bowen1971}}
+\origin{\cite[Corollary~16, p.~409]{Bowen1971}, stated for the endomorphisms of Lie groups}
 Let $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ carry the metric of Proposition~\ref{prop:circle-metric}. The topological entropy of the map
 $D\colon\mathbb{T}\to\mathbb{T}$, $D(u)=2u$, is $\log2$.
 \end{theorem}

@@ -57,7 +57,10 @@ if a small constant is added to $f$, and this is the reason for the following de
 
 \begin{definition}[Nondegenerate fixed points and periodic points]\label{def:nondegenerate-fixed-point}
 \uses{def:periodic-point, def:differentiability-normed-spaces, def:invertible-operator, def:determinant-endomorphism}
-\origin{see also \cite[p.~105]{Smale1963}; \cite[Section~I.4, pp.~766--767]{Smale1967}}
+\origin{\cite[p.~105]{Smale1963} for the periodic points of diffeomorphisms; \cite[Section~I.4,
+  pp.~766--767]{Smale1967} for the sign of a hyperbolic fixed point}
+\othername{\cite[p.~105]{Smale1963}: transversal periodic point; \cite[Section~I.4, pp.~766--767]{Smale1967}:
+  Lefschetz number, for the sign}
 Let $E$ be a real Banach space and $f\colon E\to E$ a map.
 \begin{enumerate}
 \item A fixed point $x$ of $f$ is \emph{nondegenerate} if $f$ is differentiable at $x$ and the operator $1-Df(x)$ is invertible. Otherwise
@@ -231,6 +234,8 @@ If the maps depend on a parameter, then the fixed point depends on the parameter
 
 \begin{theorem}[Continuation of a nondegenerate fixed point]\label{thm:continuation-of-fixed-points}
 \uses{def:nondegenerate-fixed-point, thm:partial-derivatives, def:higher-frechet-derivatives}
+\otherhypotheses{\cite[\S~9, pp.~88--92]{Poincare1890TroisCorps} for the periodic solutions of a system of
+  differential equations that depends on a parameter, and for holomorphic maps}
 Let $P$ and $E$ be real Banach spaces, let $W\subseteq P\times E$ be an open set, and let $F\colon W\to E$ be a map of class $C^n$ with
 $1\leq n\leq\infty$. Let $(p_0,x_0)\in W$ be a point with $F(p_0,x_0)=x_0$ for which the operator $1-D_2F(p_0,x_0)$ is invertible. Then
 there are open neighbourhoods $U$ of $p_0$ in $P$ and $V$ of $x_0$ in $E$ with $U\times V\subseteq W$, and a map $\xi\colon U\to V$ of class
@@ -379,6 +384,8 @@ as a point of period $k$; for a point that has the periods $j$ and $k$ also has 
 
 \begin{theorem}[Nondegeneracy of periodic points is preserved]\label{thm:nondegeneracy-of-periodic-points-is-preserved}
 \uses{def:nondegenerate-fixed-point, def:maps-close-with-derivatives, def:compact-space}
+\otherhypotheses{\cite[Theorems~5.1 and~5.2, p.~106]{Smale1963} for diffeomorphisms of compact manifolds and
+  hyperbolic periodic points}
 Let $E$ be a real normed space of finite dimension, $K\subseteq E$ a compact set, and $f\colon E\to E$ a map.
 \begin{enumerate}
 \item Let $k\geq1$. Suppose that $f$ is of class $C^1$ near the point $f^j(x)$ for all $x\in K$ and $0\leq j<k$, and let $U$ be a

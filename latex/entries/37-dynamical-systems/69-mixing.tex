@@ -49,9 +49,9 @@ The spaces $L^p(\mu)$ consist of real or of complex functions, and $1_A$ is the 
 \begin{definition}[Mixing actions and mixing maps]\label{def:mixing-action}
 \uses{def:ergodic-action, def:measure-preserving-map, def:probability-space, def:ultrafilter, def:filter-convergence, def:topological-group,
   def:compact-space}
-\origin{\cite[pp.~205--206]{Hopf1932Transitivity} (for flows)}
-\source{\cite[Definition~9.1, p.~162]{EisnerFarkasHaaseNagel2015} (for maps); \cite[Definition~2.11, p.~26]{KerrLi2016} (for countable
-  infinite groups)}
+\earliest{\cite[pp.~205--206]{Hopf1932Transitivity} for flows}
+\origin{\cite[Definition~9.1, p.~162]{EisnerFarkasHaaseNagel2015} for maps; \cite[Definition~2.11,
+  p.~26]{KerrLi2016} for countable infinite groups}
 Let $(X,\mathcal{A},\mu)$ be a probability space.
 \begin{enumerate}
 \item Let $S$ be a semigroup that acts on $X$ by measurable maps such that the action preserves $\mu$, and let $\mathcal{F}$ be a filter on
@@ -219,6 +219,7 @@ $\mu(X\setminus Y)=0$. Since $c_\lambda(X\setminus Y)=c(X\setminus Y)=0$, we hav
 
 \begin{theorem}[Mixing on a generating pi-system]\label{thm:mixing-on-a-generating-pi-system}
 \uses{def:mixing-action, def:pi-lambda-systems, def:sigma-algebra}
+\otherhypotheses{\cite[Theorem~1.17, p.~41]{Walters1982} for maps and semi-algebras}
 Let a semigroup $S$ act on a probability space $(X,\mathcal{A},\mu)$ such that the action preserves $\mu$, let $\mathcal{F}$ be a filter on
 $S$, and let $\mathcal{C}$ be a $\pi$-system with $\sigma(\mathcal{C})=\mathcal{A}$. If $\mu(A\cap s^{-1}(B))$ has the limit $\mu(A)\mu(B)$
 along $\mathcal{F}$ for all $A,B\in\mathcal{C}$, then the action is mixing along $\mathcal{F}$.
@@ -275,6 +276,7 @@ three conditions are equivalent.
 
 \begin{theorem}[Mixing and square integrable functions]\label{thm:mixing-and-square-integrable-functions}
 \uses{def:mixing-action, def:lebesgue-space}
+\otherhypotheses{\cite[pp.~36--37]{Halmos1956} for bijective maps}
 Let a semigroup $S$ act on a probability space $(X,\mathcal{A},\mu)$ such that the action preserves $\mu$, and let $\mathcal{F}$ be a filter
 on $S$. The action is mixing along $\mathcal{F}$ if and only if, for all real functions $f,g\in L^2(\mu)$,
 \[
@@ -326,7 +328,7 @@ tends to $0$ along $\mathcal{F}$.
 
 \begin{corollary}[Mixing maps and single sets]\label{cor:mixing-maps-and-single-sets}
 \uses{def:mixing-action}
-\source{\cite[Theorem~9.4, p.~164]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[Theorem~9.4, p.~164]{EisnerFarkasHaaseNagel2015}}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a probability space $(X,\mathcal{A},\mu)$. The map $T$ is mixing if and only if
 $\mu(A\cap T^{-n}(A))\to\mu(A)^2$ as $n\to\infty$ for every $A\in\mathcal{A}$.
 \end{corollary}
@@ -429,7 +431,7 @@ The square of an ergodic map need not be ergodic. For mixing maps this cannot ha
 
 \begin{proposition}[Powers of mixing maps]\label{prop:powers-of-mixing-maps}
 \uses{def:mixing-action}
-\source{\cite[Proposition~9.7, p.~165]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[Proposition~9.7, p.~165]{EisnerFarkasHaaseNagel2015}}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a probability space $(X,\mathcal{A},\mu)$, and let $k\geq1$ be an integer. The map $T$ is
 mixing if and only if $T^k$ is mixing.
 \end{proposition}
@@ -554,7 +556,10 @@ can ask the same for more than two times that move away from each other.
 
 \begin{definition}[Mixing of higher order for maps]\label{def:mixing-of-higher-order}
 \uses{def:measure-preserving-map, def:probability-space}
-\source{\cite[Unsolved problems, no.~10, pp.~98--99]{Halmos1956} (for bijective maps)}
+\earliest{\cite{Rokhlin1949}, according to \cite[pp.~614--615]{Ryzhikov2026}}
+\origin{\cite[Unsolved problems, no.~10, pp.~98--99]{Halmos1956} for bijective maps}
+\othermeaning{\cite[p.~162]{delaRue2023}: most authors count the sets, so that they call the usual mixing
+  property twofold mixing}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a probability space $(X,\mathcal{A},\mu)$, and let $k\in\mathbb{N}$. The map $T$ is
 \emph{mixing of order} $k$ for $\mu$ if for all $A_0,\dots,A_k\in\mathcal{A}$
 \[
@@ -572,7 +577,7 @@ For a group the times are replaced by elements of the group, and the gaps betwee
 
 \begin{definition}[Mixing of higher order for actions of groups]\label{def:mixing-of-higher-order-for-actions}
 \uses{def:ergodic-action, def:topological-group, def:compact-space, def:probability-space}
-\source{\cite[p.~2]{BergelsonZelada2024} (for countable abelian groups)}
+\origin{\cite[p.~2]{BergelsonZelada2024} for countable abelian groups}
 Let $G$ be a topological group that acts on a probability space $(X,\mathcal{A},\mu)$ by measurable maps such that the action preserves
 $\mu$, and let $k\in\mathbb{N}$. The action is \emph{mixing of order} $k$ for $\mu$ if for all $A_0,\dots,A_k\in\mathcal{A}$ and every
 $\varepsilon>0$ there is a compact set $K\subseteq G$ such that
@@ -728,7 +733,8 @@ of the torus runs through infinitely many characters.
 
 \begin{theorem}[Ergodic toral endomorphisms are mixing]\label{thm:ergodic-toral-endomorphisms-are-mixing}
 \uses{def:toral-endomorphism, def:ergodic-map, def:mixing-action, def:haar-measure}
-\source{\cite[Theorem~1.28, p.~50]{Walters1982} (for the endomorphisms of compact groups)}
+\origin{\cite[Theorem~1.28, p.~50]{Walters1982}, stated for the endomorphisms of compact groups}
+\otherhypotheses{\cite[pp.~53--54]{Halmos1956} for the automorphisms of compact abelian groups}
 Every toral endomorphism that is ergodic for the Haar measure is mixing for the Haar measure.
 \end{theorem}
 
@@ -816,7 +822,8 @@ compact group.
 
 \begin{theorem}[Ledrappier's example]\label{thm:ledrappier-example}
 \uses{def:mixing-of-higher-order-for-actions, def:haar-measure, prop:haar-measure-compact-abelian, def:product-topology, thm:tychonoff}
-\source{\cite[Example~12.2(8), p.~733]{KitchensSchmidt1989}; \cite[Section~1.2]{delaRue2006}}
+\earliest{\cite{Ledrappier1978}, according to \cite[Example~12.2(8), p.~733]{KitchensSchmidt1989}}
+\origin{\cite[Section~1.2]{delaRue2006} with the sketch of a proof}
 Let $X$ be the compact group
 \[
 X=\big\{x\in\mathbb{F}_2^{\mathbb{Z}^2}:x_{a,b}+x_{a+1,b}+x_{a,b+1}=0\text{ for all }(a,b)\in\mathbb{Z}^2\big\},
@@ -860,8 +867,8 @@ That the action is mixing can be seen from the characters of the group $X$.
 
 \begin{theorem}[Ledrappier's example is mixing]\label{thm:ledrappier-example-is-mixing}
 \uses{thm:ledrappier-example, def:mixing-action}
-\source{\cite[Theorem~11.2(4), p.~730, and Example~12.2(8), p.~733]{KitchensSchmidt1989};
-  \cite[Section~1.2]{delaRue2006} (with the sketch of a proof)}
+\origin{\cite[Theorem~11.2(4), p.~730, and Example~12.2(8), p.~733]{KitchensSchmidt1989};
+  \cite[Section~1.2]{delaRue2006} with the sketch of a proof}
 The action of $\mathbb{Z}^2$ on the compact group $X$ of Theorem~\ref{thm:ledrappier-example} is mixing for the Haar measure $\mu$.
 \end{theorem}
 

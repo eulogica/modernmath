@@ -145,6 +145,8 @@ for semiflows.
 
 \begin{corollary}[Rest points from fixed points of the time maps]\label{cor:rest-points-from-fixed-points-of-time-maps}
 \uses{def:topological-flow, def:flow-orbit, def:periodic-point, def:compact-space, def:hausdorff-space}
+\otherhypotheses{\cite[Lemma~6.8, p.~195]{Teschl2012} for the flow of a vector field and a compact set that is
+  homeomorphic to a closed ball}
 Let $\varphi$ be a flow of $\mathbb{R}$ or a semiflow on a compact Hausdorff space $X$. Suppose that for every $\varepsilon>0$ there is a
 time $t$ with $0<t<\varepsilon$ for which the map $\varphi_t$ has a fixed point. Then $\varphi$ has a rest point. In particular every flow
 of $\mathbb{R}$ and every semiflow on the closed unit disc of the plane has a rest point.
@@ -410,6 +412,10 @@ because $\frac{\alpha+\beta}2$ and $\frac{|\alpha-\beta|}2$ are less than $\frac
 
 \begin{theorem}[Yorke's theorem]\label{thm:yorke}
 \uses{def:hilbert-space, def:lipschitz-map, def:derivative}
+\earliest{\cite{LasotaYorke1971} for Hilbert spaces, according to \cite[p.~2]{Ronto2000}}
+\origin{\cite[Theorem~2.2]{RobinsonVidalLopez2013} for Hilbert spaces}
+\otherhypotheses{\cite{Yorke1969} for the space $\mathbb{R}^n$ with the Euclidean norm, according to
+  \cite[p.~2]{Ronto2000}}
 Let $V$ be a real inner product space, let $a<b$ and $K\geq0$ be real numbers, and let $x\colon[a,b]\to V$ be a differentiable curve with
 $x(a)=x(b)$ and $x'(t)=v(x(t))$ for all $t\in[a,b]$, where $v\colon x([a,b])\to V$ is a map that is Lipschitz with the constant $K$. If $x$
 is not constant, then
@@ -462,7 +468,7 @@ two of its velocities takes their place, and it gives a bound with the constant 
 
 \begin{proposition}[Mean distances on a periodic curve]\label{prop:mean-distances-on-a-periodic-curve}
 \uses{def:normed-space, def:derivative, def:integral-between-two-points}
-\source{\cite[Lemma~2.2]{NieuwenhuisRobinsonSteinerberger2014}}
+\origin{\cite[Lemma~2.2]{NieuwenhuisRobinsonSteinerberger2014}}
 Let $E$ be a real normed space, let $T>0$, and let $x\colon\mathbb{R}\to E$ be a continuously differentiable curve with $x(t+T)=x(t)$ for
 all $t\in\mathbb{R}$. Then
 \[
@@ -502,6 +508,8 @@ $\int_0^Th(T-h)\,dh=\frac{T^3}6$, an integration over $h$ gives the assertion.
 
 \begin{theorem}[Periods of Lipschitz fields in normed spaces]\label{thm:periods-in-normed-spaces}
 \uses{def:normed-space, def:lipschitz-map, def:derivative}
+\earliest{\cite{BusenbergFisherMartelli1986} for Banach spaces, according to \cite[Sections~1
+  and~2]{NieuwenhuisRobinsonSteinerberger2014}, which gives the proof}
 Let $E$ be a real normed space, let $a<b$ and $K\geq0$ be real numbers, and let $x\colon[a,b]\to E$ be a differentiable curve with
 $x(a)=x(b)$ and $x'(t)=v(x(t))$ for all $t\in[a,b]$, where $v\colon x([a,b])\to E$ is a map that is Lipschitz with the constant $K$. If $x$
 is not constant, then
@@ -587,7 +595,7 @@ and this is $\frac13h(1-h)$.
 
 \begin{corollary}[Periods of the flow of a Lipschitz field]\label{cor:periods-of-lipschitz-flows}
 \uses{thm:flow-of-a-lipschitz-field, def:periods-of-a-flow, def:flow-orbit, def:lipschitz-map, def:hilbert-space}
-\source{\cite[Section~1]{NieuwenhuisRobinsonSteinerberger2014}}
+\origin{\cite[Section~1]{NieuwenhuisRobinsonSteinerberger2014}}
 Let $v$ be a vector field on a real Banach space $E$ that is Lipschitz with the constant $K$, and let $\varphi$ be its flow. If $x\in E$ is
 a periodic point that is not a rest point, then $K\,p_\varphi(x)\geq6$. If $E$ is a Hilbert space, then $K\,p_\varphi(x)\geq2\pi$.
 \end{corollary}

@@ -42,9 +42,11 @@ subsets.
 
 \begin{definition}[Kakutani tower]\label{def:kakutani-tower}
 \uses{def:measure, def:measurable-map}
-\source{\cite[Definition~4.2, p.~25]{CornfeldSinai1989} (for bijective maps that preserve a probability measure and for integrable $h$, with
-  the normalised measure); \cite[pp.~240--241]{DanilenkoSilva2023} (for nonsingular bijective maps and $\sigma$-finite measures); see also
+\origin{\cite[Definition~4.2, p.~25]{CornfeldSinai1989} for bijective maps and integrable $h$, with the
+  normalised measure; \cite[pp.~240--241]{DanilenkoSilva2023} for nonsingular bijective maps;
   \cite[pp.~24--25]{NicolPetersen2023}}
+\othername{\cite[p.~620]{Weiss1989Rokhlin}: Kakutani's skyscraper, for the tower over a set of positive
+  measure}
 Let $S\colon Y\to Y$ be a measurable map of the measure space $(Y,\mathcal{B},\nu)$, and let $h\colon Y\to\{1,2,\dots\}$ be a measurable
 function. Let
 \[
@@ -284,6 +286,8 @@ over the probability space $A$ with the measure $\mu(A)^{-1}\mu_A$. The conditio
 \begin{theorem}[Bijective maps as Kakutani towers]\label{thm:bijective-maps-as-kakutani-towers}
 \uses{thm:tower-over-the-induced-map, def:kakutani-tower, def:return-time-and-induced-map, def:isomorphism-modulo-null-sets,
   def:conservative-map, def:measure-preserving-map, def:restriction-of-measure, def:almost-everywhere}
+\otherhypotheses{\cite[pp.~240--241]{DanilenkoSilva2023} for nonsingular conservative maps of standard Borel
+  spaces}
 Let $T\colon X\to X$ be bijective, let $T^{-1}$ be measurable, and let $T$ be conservative for the measure $\mu$ on $X$ and preserve $\mu$.
 Let $A\in\mathcal{A}$, and suppose that for almost every $x\in X$ there is $n\in\mathbb{Z}$ with $T^n(x)\in A$. Let $S$, $h$, and $\pi$ be
 as in Theorem~\ref{thm:tower-over-the-induced-map}. Then there are a conull set $Z_0\subseteq A_h$ and a conull set $X_0\in\mathcal{A}$ such
@@ -424,8 +428,8 @@ following weaker sense.
 
 \begin{definition}[Kakutani equivalence]\label{def:kakutani-equivalence}
 \uses{def:return-time-and-induced-map, def:isomorphism-modulo-null-sets, def:ergodic-map, def:restriction-of-measure}
-\source{\cite[Definition~5.1, p.~51]{CornfeldSinai1989Entropy} (for automorphisms of Lebesgue spaces); see also
-  \cite[p.~638]{Kakutani1943} (with measures that are not normalised)}
+\earliest{\cite[p.~638]{Kakutani1943} with measures that are not normalised}
+\origin{\cite[Definition~5.1, p.~51]{CornfeldSinai1989Entropy} for automorphisms of Lebesgue spaces}
 Let $T_1\colon X_1\to X_1$ and $T_2\colon X_2\to X_2$ be bijective maps with measurable inverses that are ergodic for the probability
 measures $\mu_1$ on $X_1$ and $\mu_2$ on $X_2$. They are \emph{Kakutani equivalent} if there are measurable sets $A_1\subseteq X_1$ and
 $A_2\subseteq X_2$ of positive measure such that the restrictions of the induced maps $(T_1)_{A_1}$ to $A_1$ and $(T_2)_{A_2}$ to $A_2$ are
@@ -439,6 +443,7 @@ first set into the second one by an iterate of $T_2$.
 
 \begin{proposition}[Kakutani equivalence is an equivalence relation]\label{prop:kakutani-equivalence-is-an-equivalence-relation}
 \uses{def:kakutani-equivalence}
+\otherhypotheses{\cite[Lemma~6, p.~638]{Kakutani1943} with measures that are not normalised, without a proof}
 Kakutani equivalence is a reflexive, symmetric, and transitive relation between the bijective maps with measurable inverses that are ergodic
 for a probability measure.
 \end{proposition}

@@ -111,9 +111,9 @@ Proposition~\ref{prop:injective-continuous-maps-of-degree-one}, and so is $x\map
 
 \begin{definition}[Twist lifts of a closed strip]\label{def:twist-lift}
 \uses{def:strip-and-annulus, prop:homeomorphisms-induced-on-the-annulus}
-\source{\cite[Section~1, p.~185]{Katok1982} (for the height in $[0,1]$ and the period $1$); see also
-  \cite[Chapter~I, 1.2, p.~5]{Herman1983} (for diffeomorphisms), \cite[\S~2, pp.~40--41]{Fathi1983} (for the annulus with
-  one boundary circle)}
+\origin{\cite[Section~1, p.~185]{Katok1982} for the height in $[0,1]$ and the period $1$; \cite[Chapter~I,
+  1.2, p.~5]{Herman1983} for diffeomorphisms; \cite[\S~2, pp.~40--41]{Fathi1983} for the annulus with one
+  boundary circle}
 Let $\ell>0$, and let $a<b$ be real numbers. A \emph{positive twist lift} of the closed strip $\mathbb{R}\times[a,b]$ with the period $\ell$
 is a homeomorphism $F$ of $\mathbb{R}\times[a,b]$ onto itself with the following properties.
 \begin{enumerate}
@@ -156,7 +156,7 @@ respect to $y$ has no zero. This is the condition in the next definition.
 
 \begin{definition}[Monotone twist maps]\label{def:monotone-twist-map}
 \uses{def:twist-lift-of-an-open-strip, def:differentiability-normed-spaces}
-\source{see also \cite[Chapter~I, 1.2, p.~5]{Herman1983} (with uniform bounds)}
+\origin{\cite[Chapter~I, 1.2, p.~5]{Herman1983} with uniform bounds for the derivatives}
 Let $\ell>0$, and let $J$ be an open interval. A \emph{monotone twist map} of the open strip $\mathbb{R}\times J$ with the period $\ell$ is
 a positive twist lift $F$ of $\mathbb{R}\times J$ with the period $\ell$ such that $F$ and $F^{-1}$ are of class $C^1$ and
 $\partial_yF_1(x,y)>0$ for all $(x,y)\in\mathbb{R}\times J$.
@@ -179,7 +179,7 @@ A map of class $C^1$ can be a positive twist lift although $\partial_yF_1$ vanis
 
 \begin{example}[The standard map]\label{ex:standard-map}
 \uses{def:monotone-twist-map}
-\source{see also \cite[Section~1, p.~301]{Mather1984} (with $k=2\pi\varepsilon$)}
+\origin{\cite[Section~1, p.~301]{Mather1984} with $k=2\pi\varepsilon$}
 Let $\varepsilon\in\mathbb{R}$. The \emph{standard map}
 \[
 S_\varepsilon(x,y)=\bigl(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x)\bigr)
@@ -295,7 +295,7 @@ and for $w<g_x(X)$.
 
 \begin{theorem}[The inverse of a twist lift]\label{thm:inverse-of-a-twist-lift}
 \uses{def:twist-lift}
-\source{\cite[Section~1, p.~185]{Katok1982} (for the height in $[0,1]$ and the period $1$)}
+\origin{\cite[Section~1, p.~185]{Katok1982}, stated for the height in $[0,1]$ and the period $1$}
 Let $F$ be a positive twist lift of the closed strip $\mathbb{R}\times[a,b]$ with the period $\ell$. Then $F^{-1}$ is a negative twist lift
 with the period $\ell$. In particular, for every $x\in\mathbb{R}$ the first coordinate of $F^{-1}(x,y)$ is a strictly decreasing function of
 $y\in[a,b]$.
@@ -311,7 +311,7 @@ $F^{-1}(X,w')$ is less than $x$.
 
 \begin{corollary}[Negative twist lifts]\label{cor:negative-twist-lifts}
 \uses{def:twist-lift}
-\source{\cite[Section~1, p.~185]{Katok1982} (for the height in $[0,1]$ and the period $1$)}
+\origin{\cite[Section~1, p.~185]{Katok1982}, stated for the height in $[0,1]$ and the period $1$}
 A homeomorphism $F$ of the closed strip $\mathbb{R}\times[a,b]$ onto itself is a negative twist lift with the period $\ell$ if and only if
 $F^{-1}$ is a positive twist lift with the period $\ell$.
 \end{corollary}
@@ -428,7 +428,8 @@ the annulus a closed form need not have a primitive, and exactness is the condit
 
 \begin{definition}[Exact maps of the strip]\label{def:exact-map-of-the-strip}
 \uses{def:differentiability-normed-spaces}
-\source{see also \cite[Appendix~33, (A33.1), p.~243]{ArnoldAvez1968}, \cite[Chapter~I, 4.3, p.~27]{Herman1983} (for $g(x,y)=y$)}
+\origin{\cite[Appendix~33, (A33.1), p.~243]{ArnoldAvez1968} for maps of the product of a ball and a torus;
+  \cite[Chapter~I, 4.3, p.~27]{Herman1983} for $g(x,y)=y$}
 Let $\ell>0$, let $J$ be an open interval, and let $g\colon\mathbb{R}\times J\to\mathbb{R}$ be a function. A differentiable map $F$ of
 $\mathbb{R}\times J$ to itself is \emph{exact} for the form $g\,dx$ with the period $\ell$ if there is a function
 $S\colon\mathbb{R}\times J\to\mathbb{R}$ of class $C^1$ with $S(x+\ell,y)=S(x,y)$ for all $(x,y)\in\mathbb{R}\times J$ such that
@@ -666,6 +667,7 @@ $(x,X)\mapsto(x+\ell,X+\ell)$, because $F$ commutes with the deck translation.
 
 \begin{theorem}[The generating function of an exact twist map]\label{thm:generating-function-of-a-twist-map}
 \uses{prop:twist-coordinates, def:exact-map-of-the-strip}
+\otherhypotheses{\cite[pp.~152--153]{Chenciner1985} for $g(x,y)=y$, with the opposite sign}
 Let $J$ be an open interval, let $F$ be a monotone twist map of $\mathbb{R}\times J$ with the period $\ell$ that is exact for $g\,dx$ with
 the period $\ell$, and let $S$ be a function as in Definition~\ref{def:exact-map-of-the-strip}. Let $Q$ and $D$ be as in
 Proposition~\ref{prop:twist-coordinates}, and let $h=S\circ Q^{-1}\colon D\to\mathbb{R}$. Then $h$ is differentiable, and for all
@@ -704,6 +706,7 @@ Let $(x,X)=Q(x,y)$. Then $Q(x+\ell,y)=(x+\ell,F_1(x+\ell,y))=(x+\ell,X+\ell)$. S
 
 \begin{corollary}[Orbits and the generating function]\label{cor:orbits-and-the-generating-function}
 \uses{thm:generating-function-of-a-twist-map}
+\otherhypotheses{\cite[p.~155]{Chenciner1985} for $g(x,y)=y$, with the opposite sign}
 In the situation of Theorem~\ref{thm:generating-function-of-a-twist-map}, suppose that for every $x\in\mathbb{R}$ the function
 $y\mapsto g(x,y)$ is injective on $J$. Let $(x_n)_{n\in\mathbb{Z}}$ be a sequence of real numbers with $(x_n,x_{n+1})\in D$ for all
 $n\in\mathbb{Z}$. Then there is a point $z\in\mathbb{R}\times J$ such that $x_n$ is the first coordinate of $F^n(z)$ for all
@@ -742,7 +745,7 @@ h(x,X)=\frac{(X-x-a)^2}{2c}.
 \begin{example}[The generating function of the standard map]\label{ex:generating-function-of-the-standard-map}
 \uses{ex:exactness-of-the-standard-map, ex:generating-function-of-a-shear, thm:generating-function-of-a-twist-map,
   cor:orbits-and-the-generating-function}
-\source{see also \cite[Section~5, p.~305]{Mather1984} (with the opposite sign)}
+\origin{\cite[Section~5, p.~305]{Mather1984} with the opposite sign}
 Let $g(x,y)=y$, and let $S_\varepsilon$ be the standard map. Then $X=x+y+\varepsilon\sin(2\pi x)$, so that $D=\mathbb{R}^2$ and
 $y+\varepsilon\sin(2\pi x)=X-x$. By Example~\ref{ex:exactness-of-the-standard-map} the generating function is
 \[

@@ -56,8 +56,10 @@ expansive if one measure of closeness serves for all pairs of points.
 
 \begin{definition}[Expansive action, expansive map, expansive constant]\label{def:expansive-action}
 \uses{def:uniform-structure, prop:metric-balls}
-\source{see also \cite[Section~2, p.~314]{Eisenberg1966} (for continuous actions, on uniform spaces, of semigroups with an identity element
-  and a topology); \cite[10.31, p.~86]{GottschalkHedlund1955} (for homeomorphisms of compact metric spaces)}
+\origin{\cite[Section~2, p.~314]{Eisenberg1966} for continuous actions of semigroups with an identity element
+  and a topology; \cite[10.31, p.~86]{GottschalkHedlund1955} for homeomorphisms of compact metric spaces;
+  \cite[p.~1163]{Bryant1960} for homeomorphisms of compact uniform spaces}
+\othername{\cite{Utz1950}: unstable homeomorphism}
 Let a monoid $M$ act on a uniform space $X$. An entourage $U$ of $X$ is \emph{expansive} for the action if for all $x,y\in X$ with $x\neq y$
 there is $m\in M$ with $(mx,my)\notin U$. The action is \emph{expansive} if it has an expansive entourage.
 
@@ -227,6 +229,7 @@ $T^k$ is positively expansive.
 
 \begin{proposition}[Products of expansive actions]\label{prop:products-of-expansive-actions}
 \uses{def:expansive-action, def:initial-uniformity}
+\origin{\cite[p.~315]{Eisenberg1966}, stated for continuous actions}
 Let a monoid $M$ act on nonempty uniform spaces $X_i$ for $i\in I$, and let $M$ act on $X=\prod_{i\in I}X_i$ by
 $m(x_i)_{i\in I}=(mx_i)_{i\in I}$. The action on $X$ is expansive if and only if the action on $X_i$ is expansive for every $i\in I$ and all
 but finitely many of the spaces $X_i$ have exactly one point.
@@ -279,7 +282,7 @@ interval admits no expansive homeomorphism at all.
 
 \begin{proposition}[Homeomorphisms of compact intervals]\label{prop:expansive-homeomorphisms-of-intervals}
 \uses{def:expansive-action, def:homeomorphism}
-\source{\cite[Theorem~2.6, p.~125]{Kato1996}}
+\origin{\cite[Theorem~2.6, p.~125]{Kato1996} for all chainable continua}
 Let $a<b$ be real numbers. No homeomorphism of the interval $[a,b]$ onto itself is expansive.
 \end{proposition}
 
@@ -311,6 +314,7 @@ action is observed. Most of the other results of this section rest on this fact.
 
 \begin{theorem}[Finite windows for expansive actions]\label{thm:finite-windows}
 \uses{def:expansive-action, def:compact-space, def:continuous-map}
+\otherhypotheses{\cite[Section~3]{CeccheriniSilbersteinCoornaert2021} for item (1) and groups}
 Let a monoid $M$ act by continuous maps on a compact space $X$.
 \begin{enumerate}
 \item If the action is expansive, then it has a closed expansive entourage $V$. For every closed expansive entourage $V$ and every entourage
@@ -362,6 +366,7 @@ fundamental system of entourages.
 \begin{theorem}[Metrizability]\label{thm:metrizability-and-expansive-actions}
 \uses{def:expansive-action, def:compact-space, def:continuous-map, def:metrizable-space}
 \origin{\cite[Theorem~1, p.~314]{Eisenberg1966}}
+\otherhypotheses{\cite[corollary to Theorem~1, p.~1164]{Bryant1960} for homeomorphisms}
 Let $X$ be a compact space. If a countable monoid has an expansive action on $X$ by continuous maps, then $X$ is metrizable.
 \end{theorem}
 
@@ -467,7 +472,8 @@ if $x$ and $y$ differ only at $i$, then $\gamma\cdot x$ and $\gamma\cdot y$ are 
 
 \begin{corollary}[Subshifts are expansive]\label{cor:subshifts-are-expansive}
 \uses{def:expansive-action, def:subshift-over-monoid, prop:powers-of-shift-maps, def:initial-uniformity, ex:uniformities}
-\source{\cite[Example~3.3]{CeccheriniSilbersteinCoornaert2021}}
+\origin{\cite[p.~315]{Eisenberg1966}, stated for the full shift over every discrete semigroup with an identity
+  element; \cite[Example~3.3]{CeccheriniSilbersteinCoornaert2021}}
 Let $\Gamma$ be a group, and let $A$ be a set with the discrete uniformity. The action of $\Gamma$ on every subshift $S\subseteq A^\Gamma$
 that is given by $(\gamma\cdot x)(h)=x(\gamma^{-1}h)$ is expansive.
 \end{corollary}
@@ -529,6 +535,7 @@ positively expansive maps are factors of one-sided subshifts in the same way.
 
 \begin{theorem}[Expansive actions are factors of subshifts]\label{thm:expansive-actions-are-factors-of-subshifts}
 \uses{def:expansive-action, def:compact-space, def:continuous-map, def:subshift-over-monoid, prop:powers-of-shift-maps}
+\otherhypotheses{\cite[Theorem~5.24, pp.~142--143]{Walters1982} for homeomorphisms of compact metric spaces}
 Let $X$ be a compact space.
 \begin{enumerate}
 \item Let a group $\Gamma$ act on $X$ by continuous maps, and let the action be expansive. There are a finite set $A$, a subshift
@@ -576,6 +583,8 @@ can be divided into finitely many disjoint closed sets that are small enough.
 \begin{theorem}[Expansive actions on zero-dimensional spaces]\label{thm:zero-dimensional-expansive-actions}
 \uses{def:expansive-action, def:compact-space, def:zero-dimensional-space, def:subshift-over-monoid, prop:powers-of-shift-maps,
   def:homeomorphism, def:continuous-map}
+\otherhypotheses{\cite[p.~180]{BowenWalters1972} for homeomorphisms of compact metric spaces, without a proof;
+  \cite[Section~2]{Meyerovitch2019} for countable groups, without a proof}
 Let $X$ be a compact space.
 \begin{enumerate}
 \item Let a group $\Gamma$ act on $X$ by continuous maps. The space $X$ is zero-dimensional and the action is expansive if and only if there
@@ -657,7 +666,7 @@ time of one of the two points may run at a varying speed.
 
 \begin{definition}[Expansive flow]\label{def:expansive-flow}
 \uses{def:topological-flow, def:metric-space}
-\source{see also \cite[Definition~1, p.~181]{BowenWalters1972} (for compact metric spaces)}
+\earliest{\cite[Definition~1, p.~181]{BowenWalters1972} for compact metric spaces}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a metric space $X$. It is \emph{expansive} if for every $\varepsilon>0$ there is $\delta>0$ with
 the following property: if $x,y\in X$ are points and $s\colon\mathbb{R}\to\mathbb{R}$ is a continuous function with $s(0)=0$ such that
 $d(\varphi_t(x),\varphi_{s(t)}(y))<\delta$ for all $t\in\mathbb{R}$, then $y=\varphi_u(x)$ for some $u\in\mathbb{R}$ with $|u|<\varepsilon$.
@@ -697,6 +706,7 @@ choice of the metric.
 
 \begin{proposition}[Rest points of expansive flows]\label{prop:rest-points-of-expansive-flows}
 \uses{def:expansive-flow, def:flow-orbit, def:accumulation-point, def:compact-space}
+\otherhypotheses{\cite[Lemma~1, p.~181]{BowenWalters1972} for compact metric spaces}
 Let $\varphi$ be an expansive flow of $\mathbb{R}$ on a metric space $X$.
 \begin{enumerate}
 \item Every rest point of $\varphi$ is an isolated point of $X$.

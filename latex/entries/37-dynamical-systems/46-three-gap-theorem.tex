@@ -137,7 +137,7 @@ equal.
 
 \begin{proposition}[Gaps of a finite orbit]\label{prop:gaps-of-finite-orbits}
 \uses{def:orbit-segment, def:gaps-on-the-circle}
-\source{\cite[p.~361]{vanRavenstein1988} (for $N=n$)}
+\origin{\cite[p.~361]{vanRavenstein1988} for $N=n$}
 Let $\alpha=\frac mn$ with coprime integers $m$ and $n\geq1$, and let $N\geq n$ be an integer. Then $S_N(\alpha)$ is the whole forward orbit
 of $0$ under the rotation by $\pi(\alpha)$. It consists of the $n$ points $\pi(\frac kn)$ with $0\leq k<n$, and all its gaps are equal to
 $\frac1n$.
@@ -189,11 +189,11 @@ The lemma, applied again and again, determines which point follows a given one.
 
 \begin{theorem}[The next point on the circle]\label{thm:neighbours-in-the-orbit}
 \uses{def:return-indices}
-\origin{\cite[Theorem~II, pp.~254--255]{Sos1957ContinuedFractions} (for irrational $\alpha$, the indices); \cite[Theorem~I, pp.~128--129, and
-  Section~4, pp.~131--132]{Sos1958} (for irrational $\alpha$); \cite[Theorem, pp.~187--189]{Swierczkowski1958} (for the indices);
-  \cite[Satz~II, p.~111]{Suranyi1958} (for the indices)}
-\source{\cite[Theorem~2.2 and pp.~361--362]{vanRavenstein1988} (for irrational $\alpha$, and for rational $\alpha$ with a denominator greater
-  than $N$; if the denominator is $N$, for the gaps)}
+\earliest{\cite[Theorem~II, pp.~254--255]{Sos1957ContinuedFractions} for irrational $\alpha$ and the indices}
+\origin{\cite[Theorem~I, pp.~128--129, and Section~4, pp.~131--132]{Sos1958} for irrational $\alpha$;
+  \cite[Theorem, pp.~187--189]{Swierczkowski1958} and \cite[Satz~II, p.~111]{Suranyi1958} for the indices;
+  \cite[Theorem~2.2 and pp.~361--362]{vanRavenstein1988} for irrational $\alpha$, and for rational $\alpha$ with
+  a denominator greater than $N$}
 Let $\alpha\in\mathbb{R}$, let $u=\pi(\alpha)$, let $N\geq2$ be an integer such that the points $ku$ with $0\leq k<N$ are different, and let
 $\eta^+$, $\eta^-$, $r$, and $s$ be as in Definition~\ref{def:return-indices}. Then $r+s\geq N$. For $0\leq k<N$ the point that follows $ku$
 in $S_N(\alpha)$, and the gap after $ku$, are
@@ -229,11 +229,12 @@ The intervals $0\leq k<N-r$, $N-r\leq k<s$, and $s\leq k<N$ contain $N-r$, $r+s-
 
 \begin{theorem}[Three gap theorem]\label{thm:three-gap}
 \uses{def:orbit-segment, def:gaps-on-the-circle, def:return-indices}
-\origin{\cite[p.~256]{Sos1957ContinuedFractions} (for irrational $\alpha$); \cite[pp.~127--131]{Sos1958} (for irrational $\alpha$);
-  \cite[Corollary~1, p.~187]{Swierczkowski1958} (for different points); \cite[Section~7, p.~111]{Suranyi1958} (for different points)}
-\source{\cite[p.~22]{KuipersNiederreiter1974} (for all $\alpha$ and $N$, without the values of the lengths);
-  \cite[Theorem~2.2 and pp.~361--362]{vanRavenstein1988} (with the values by (1), p.~361, for irrational $\alpha$, and for rational
-  $\alpha$ with a denominator that is at least $N$)}
+\earliest{\cite[p.~256]{Sos1957ContinuedFractions} for irrational $\alpha$}
+\origin{\cite[pp.~127--131]{Sos1958} for irrational $\alpha$; \cite[Corollary~1, p.~187]{Swierczkowski1958}
+  and \cite[Section~7, p.~111]{Suranyi1958} for different points; \cite[p.~22]{KuipersNiederreiter1974} for all
+  $\alpha$ and $N$, without the values of the lengths}
+\otherhypotheses{\cite[Theorem~2.2 and pp.~361--362]{vanRavenstein1988} for irrational $\alpha$, and for
+  rational $\alpha$ with a denominator that is at least $N$}
 Let $\alpha\in\mathbb{R}$, and let $N\geq1$ be an integer. The gaps of the set $S_N(\alpha)$ of the first $N$ points of the forward orbit of
 $0$ under the rotation by $\pi(\alpha)$ have at most three different lengths. If they have three different lengths, then the greatest one is
 the sum of the other two. More precisely, let $K$ be the number of elements of $S_N(\alpha)$. If $K\geq2$, then every gap is equal to
@@ -253,8 +254,8 @@ numbers $\eta^+$ and $\eta^-$ can be equal.
 
 \begin{proposition}[Number of gaps of each length]\label{prop:number-of-gaps-of-each-length}
 \uses{def:return-indices, def:gaps-on-the-circle}
-\origin{\cite[Section~4, pp.~131--132]{Sos1958} (for irrational $\alpha$)}
-\source{\cite[Theorem~2.2 and pp.~361--362]{vanRavenstein1988}}
+\earliest{\cite[Section~4, pp.~131--132]{Sos1958} for irrational $\alpha$}
+\origin{\cite[Theorem~2.2 and pp.~361--362]{vanRavenstein1988}}
 In the situation of Definition~\ref{def:return-indices} the number $\eta^++\eta^-$ occurs exactly $r+s-N$ times among the gaps of
 $S_N(\alpha)$. If $\eta^+\neq\eta^-$, then $\eta^+$ occurs exactly $N-r$ times, and $\eta^-$ occurs exactly $N-s$ times. If $\eta^+=\eta^-$,
 then this number occurs exactly $2N-r-s$ times.
@@ -344,7 +345,7 @@ The Euclidean algorithm for the numbers $1$ and $\{\alpha\}$ is recorded by the 
 quotients $a_1,a_2,\dots$ count how often the smaller number is subtracted from the greater before the roles change.
 
 \begin{definition}[Continued fraction expansion]\label{def:continued-fraction-expansion}
-\source{\cite[Sections~10.2 and~10.6]{HardyWright2008}}
+\origin{\cite[Sections~10.2 and~10.6]{HardyWright2008}}
 Let $\alpha\in\mathbb{R}$. We define real numbers $\alpha_k$ and integers $a_k$ for $k=0,1,2,\dots$ by
 \[
 \alpha_0=\alpha,\qquad a_k=\lfloor\alpha_k\rfloor,\qquad\alpha_{k+1}=\frac1{\alpha_k-a_k}\quad\text{if }\alpha_k\notin\mathbb{Z}.
@@ -369,8 +370,8 @@ decrease.
 
 \begin{proposition}[Properties of the convergents]\label{prop:convergents-of-continued-fractions}
 \uses{def:continued-fraction-expansion}
-\source{\cite[Theorems~149, 150, 155, 157, 163, 164, and~171, and Sections~10.6 and~10.15]{HardyWright2008};
-  \cite[Lemma~II, p.~463]{Sos1957Approximations} (for the last two equations of (3), for irrational $\alpha$)}
+\origin{\cite[Theorems~149, 150, 155, 157, 163, 164, and~171, and Sections~10.6 and~10.15]{HardyWright2008};
+  \cite[Lemma~II, p.~463]{Sos1957Approximations} for the last two equations of item (3) and irrational $\alpha$}
 Let $\alpha\in\mathbb{R}$, and let $k\geq0$ be an integer for which $a_k$ is defined.
 \begin{enumerate}
 \item We have $p_{k-1}q_k-p_kq_{k-1}=(-1)^k$. So $p_k$ and $q_k$ are coprime, and for all integers $n$ and $m$ there are integers $a$ and
@@ -414,7 +415,7 @@ and (1) for $k+1$.
 
 \begin{proposition}[Finite continued fractions]\label{prop:finite-continued-fractions}
 \uses{def:continued-fraction-expansion}
-\source{\cite[Theorem~161 and Sections~10.6 and~10.9]{HardyWright2008}}
+\origin{\cite[Theorem~161 and Sections~10.6 and~10.9]{HardyWright2008}}
 Let $\alpha\in\mathbb{R}$. The continued fraction expansion of $\alpha$ ends if and only if $\alpha$ is rational.
 \end{proposition}
 
@@ -432,7 +433,7 @@ As long as the orbit has not completed the first turn around the circle, its poi
 
 \begin{proposition}[Gaps during the first turn]\label{prop:gaps-before-the-first-denominator}
 \uses{def:orbit-segment, def:gaps-on-the-circle, def:continued-fraction-expansion}
-\source{\cite[Theorems~2.2 and~3.3, and p.~361]{vanRavenstein1988}}
+\origin{\cite[Theorems~2.2 and~3.3, and p.~361]{vanRavenstein1988}}
 Let $\alpha\in\mathbb{R}$ be not an integer, and let $N$ be an integer with $1\leq N\leq q_1$. Then the points of $S_N(\alpha)$ have the
 representatives $k\{\alpha\}<1$ with $0\leq k<N$. So $N-1$ of the gaps of $S_N(\alpha)$ are equal to $\{\alpha\}$, and the remaining one is
 $1-(N-1)\{\alpha\}$.
@@ -470,8 +471,10 @@ $q_{k-1}\leq q_k\leq N-1$, we have $m\geq0$. Since $q_{k-1}+mq_k<N\leq q_{k+1}=a
 
 \begin{theorem}[Gaps and continued fractions]\label{thm:gaps-and-continued-fractions}
 \uses{def:continued-fraction-expansion, def:return-indices}
-\origin{\cite[Theorem~II and p.~256]{Sos1957ContinuedFractions} (for irrational $\alpha$, the indices and the lengths)}
-\source{\cite[Theorems~2.2 and~3.3, and pp.~361--363]{vanRavenstein1988}; \cite[Section~3]{AlessandriBerthe1998} (for irrational $\alpha$)}
+\earliest{\cite[Theorem~II and p.~256]{Sos1957ContinuedFractions} for irrational $\alpha$, the indices, and
+  the lengths}
+\origin{\cite[Theorems~2.2 and~3.3, and pp.~361--363]{vanRavenstein1988};
+  \cite[Section~3]{AlessandriBerthe1998} for irrational $\alpha$}
 Let $\alpha\in\mathbb{R}$, let $k\geq1$ be an integer for which $a_{k+1}$ is defined, and let $N$ be an integer with $q_k<N\leq q_{k+1}$.
 Let
 \[
@@ -565,8 +568,8 @@ For an irrational number the numbers of points that give only two lengths are no
 
 \begin{theorem}[Numbers of points with two lengths]\label{thm:two-gap-lengths}
 \uses{def:continued-fraction-expansion, def:orbit-segment, def:gaps-on-the-circle}
-\origin{\cite[p.~256]{Sos1957ContinuedFractions} (that these $N$ give two lengths); \cite[Sections~4 and~5, p.~132]{Sos1958}}
-\source{\cite[Section~3]{AlessandriBerthe1998}}
+\earliest{\cite[p.~256]{Sos1957ContinuedFractions} for the statement that these numbers $N$ give two lengths}
+\origin{\cite[Sections~4 and~5, p.~132]{Sos1958}; \cite[Section~3]{AlessandriBerthe1998}}
 Let $\alpha$ be an irrational number, and let $N\geq2$ be an integer. The gaps of $S_N(\alpha)$ have exactly two different lengths if there
 are integers $j\geq0$ and $m$ with $1\leq m\leq a_{j+1}$ and
 \[
@@ -635,8 +638,8 @@ rotation are nearly equal in the sense of Corollary~\ref{cor:golden-rotation-rat
 
 \begin{proposition}[Convergents of the golden ratio]\label{prop:golden-ratio-convergents}
 \uses{def:continued-fraction-expansion}
-\source{\cite[Sections~10.9, 10.13, and~10.14]{HardyWright2008} (for the partial quotients, the convergents, and the irrationality);
-  \cite[p.~189]{Swierczkowski1958} (for the numbers $\delta_k$)}
+\origin{\cite[Sections~10.9, 10.13, and~10.14]{HardyWright2008} for the partial quotients, the convergents,
+  and the irrationality; \cite[p.~189]{Swierczkowski1958} for the numbers $\delta_k$}
 Let $\varphi=\frac{1+\sqrt5}2$, and let $F_0,F_1,F_2,\dots$ be the Fibonacci numbers $0,1,1,2,3,5,\dots$. For $\alpha=\varphi$ and every
 $k\in\mathbb{N}$ we have
 \[
@@ -655,6 +658,7 @@ Proposition~\ref{prop:convergents-of-continued-fractions}(3) $\delta_k=\varphi^{
 
 \begin{theorem}[Gaps of the golden rotation]\label{thm:gaps-of-the-golden-rotation}
 \uses{def:orbit-segment, def:gaps-on-the-circle}
+\origin{\cite[Corollary~2, p.~187]{Swierczkowski1958} for the possible lengths}
 Let $\varphi=\frac{1+\sqrt5}2$, let $F_0,F_1,F_2,\dots$ be the Fibonacci numbers, and let $k\geq2$ and $N$ be integers with
 $F_k<N\leq F_{k+1}$. The gaps of $S_N(\varphi)$ are $\varphi^{-k}$, which occurs $N-F_k$ times; $\varphi^{-(k-1)}$, which occurs $N-F_{k-1}$
 times; and $\varphi^{-(k-2)}$, which occurs $F_{k+1}-N$ times.

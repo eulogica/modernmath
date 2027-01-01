@@ -53,7 +53,7 @@ if they are no longer continuous or injective.
 
 \begin{definition}[Monotone maps of degree one]\label{def:monotone-degree-one-map}
 \uses{def:homeomorphism}
-\source{see also \cite[p.~81]{Ghys1987}, \cite[Definition~2.3]{BucherFrigerioHartnick2016}}
+\origin{\cite[p.~81]{Ghys1987}; \cite[Definition~2.3]{BucherFrigerioHartnick2016}}
 \begin{enumerate}
 \item A \emph{monotone map of degree one} is a nondecreasing map $F\colon\mathbb{R}\to\mathbb{R}$ with $F(x+1)=F(x)+1$ for all
   $x\in\mathbb{R}$. The set of these maps is denoted by $\mathcal{M}$, and the set of the homeomorphisms of $\mathbb{R}$ onto itself that
@@ -164,6 +164,10 @@ The displacement of a map in $\mathcal{M}$ depends in general on the point. Its 
 
 \begin{theorem}[Existence of the translation number]\label{thm:existence-of-the-translation-number}
 \uses{def:monotone-degree-one-map}
+\otherhypotheses{\cite[pp.~230--234]{Poincare1885Courbes} for the returns of the solutions of a differential
+  equation on a torus without closed solutions; \cite[pp.~800--802]{Levi1911} and \cite[pp.~321
+  and~324]{Bohl1916} for the solutions of a differential equation with a function that is periodic in both
+  variables; \cite[pp.~142--143]{Kneser1924} and \cite[p.~143]{VanKampen1935Curve} for homeomorphisms}
 Let $F\in\mathcal{M}$. There is a real number $\tau$ such that
 \[
 \lim_{n\to\infty}\frac{F^n(x)-x}n=\tau\qquad\text{for every }x\in\mathbb{R}.
@@ -185,7 +189,8 @@ Proposition~\ref{prop:rules-for-degree-one-maps}(2). So the limit is the same fo
 
 \begin{definition}[Translation number]\label{def:translation-number}
 \uses{thm:existence-of-the-translation-number}
-\source{see also \cite[p.~349]{Ghys2001} (for elements of $\mathcal{H}$)}
+\earliest{\cite[pp.~142--143]{Kneser1924} for elements of $\mathcal{H}$}
+\origin{\cite[p.~349]{Ghys2001} for elements of $\mathcal{H}$}
 The \emph{translation number} of $F\in\mathcal{M}$ is the number $\tau(F)=\lim_{n\to\infty}\frac1n(F^n(x)-x)$, where $x$ is any real number.
 \end{definition}
 
@@ -266,6 +271,7 @@ Theorem~\ref{thm:existence-of-the-translation-number}.
 
 \begin{proposition}[Bounds for the displacement]\label{prop:displacement-bound}
 \uses{def:translation-number, def:monotone-degree-one-map, thm:existence-of-the-translation-number}
+\otherhypotheses{\cite[Chapter~II, 2.3--2.6, pp.~20--22]{Herman1979} for item (2) and homeomorphisms}
 Let $F\in\mathcal{M}$.
 \begin{enumerate}
 \item For every $x\in\mathbb{R}$ we have $\lceil\tau(F)\rceil-1<F(x)-x<\lfloor\tau(F)\rfloor+1$.
@@ -293,6 +299,8 @@ averages along the orbits.
 
 \begin{theorem}[Invariance under semiconjugacies]\label{thm:semiconjugate-maps-have-equal-translation-numbers}
 \uses{def:translation-number}
+\otherhypotheses{\cite[Chapter~II, 2.10 and~2.11, pp.~20--22]{Herman1979} for homeomorphisms and continuous
+  semiconjugacies}
 Let $F,G,H\in\mathcal{M}$ with $H\circ F=G\circ H$. Then $\tau(F)=\tau(G)$. In particular $\tau(H\circ F\circ H^{-1})=\tau(F)$ for all
 $F\in\mathcal{M}$ and $H\in\mathcal{H}$.
 \end{theorem}
@@ -422,6 +430,7 @@ they are rational. For continuous maps this follows from the fact that then $G-F
 
 \begin{theorem}[Strict comparison at irrational values]\label{thm:strict-comparison-of-translation-numbers}
 \uses{def:translation-number}
+\otherhypotheses{\cite[Chapter~III, 4.1.5, p.~35]{Herman1979} for elements of $\mathcal{H}$}
 Let $F,G\in\mathcal{M}$ be continuous maps with $F(x)<G(x)$ for all $x\in\mathbb{R}$. If one of the numbers $\tau(F)$ and $\tau(G)$ is
 irrational, then $\tau(F)<\tau(G)$.
 \end{theorem}
@@ -454,6 +463,7 @@ $\infty$ without jumps. It passes through every irrational value without a stop,
 
 \begin{theorem}[Translation numbers of the maps $F+t$]\label{thm:translation-numbers-of-translates}
 \uses{def:translation-number}
+\otherhypotheses{\cite[Chapter~III, 2.7, p.~32]{Herman1979} for item (3) and homeomorphisms}
 Let $F\in\mathcal{M}$ be continuous. For $t\in\mathbb{R}$ let $F_t=T_t\circ F$, so that $F_t(x)=F(x)+t$, and let $r(t)=\tau(F_t)$.
 \begin{enumerate}
 \item The function $r\colon\mathbb{R}\to\mathbb{R}$ is continuous and nondecreasing, and $r(t+1)=r(t)+1$ for all $t\in\mathbb{R}$. In
@@ -498,6 +508,7 @@ $T_\alpha$ only for $\alpha=\tau(F)$. For this $\alpha$ there is one.
 
 \begin{theorem}[Semiconjugacy with a translation]\label{thm:semiconjugacy-with-a-translation}
 \uses{def:translation-number}
+\otherhypotheses{\cite[p.~143]{Kneser1924} for item (1) and homeomorphisms}
 Let $F\in\mathcal{M}$, and let $\alpha=\tau(F)$.
 \begin{enumerate}
 \item There is $H\in\mathcal{M}$ with $H(F(x))=H(x)+\alpha$ and $|H(x)-x|\leq1$ for all $x\in\mathbb{R}$.
@@ -586,6 +597,9 @@ The limit superior over the iterates of one map is replaced by a supremum over t
 
 \begin{theorem}[Actions with equal translation numbers]\label{thm:actions-with-equal-translation-numbers}
 \uses{def:translation-number}
+\otherhypotheses{\cite[Proposition~5-4, pp.~95--97]{Ghys1987} for actions on the circle with the same class in
+  the second bounded cohomology; \cite[Corollary~5.2, p.~344]{BucherFrigerioHartnick2016} for two homeomorphisms
+  of the circle}
 Let $\Gamma$ be a group, and let $\Phi$ and $\Psi$ be homomorphisms from $\Gamma$ to the group $\mathcal{H}$ with
 $\tau(\Phi(g))=\tau(\Psi(g))$ for all $g\in\Gamma$. Then there is $H\in\mathcal{M}$ with $H\circ\Phi(g)=\Psi(g)\circ H$ for all
 $g\in\Gamma$. In particular, if $F,G\in\mathcal{H}$ have the same translation number, then there is $H\in\mathcal{M}$ with
@@ -647,7 +661,7 @@ no semiconjugacy from $F$ to $G$.
 \begin{example}[Plateaus and discontinuous maps]\label{ex:translation-numbers}
 \uses{def:translation-number, thm:translation-numbers-of-translates, cor:strict-bounds-for-the-displacement,
   thm:point-moved-by-the-translation-number, thm:continuity-of-the-translation-number, prop:iterates-and-integral-translations}
-\source{see also \cite[p.~358]{Ghys2001} (for the maps in (1))}
+\origin{\cite[p.~358]{Ghys2001} for the maps in item (1)}
 \begin{enumerate}
 \item Let $0\leq k\leq1$, and for $t\in\mathbb{R}$ let $F_t(x)=x+t+\frac k{2\pi}\sin(2\pi x)$. These maps belong to $\mathcal{H}$. We have
   $\tau(F_t)=0$ if and only if $|t|\leq\frac k{2\pi}$. So for $k>0$ the function $t\mapsto\tau(F_t)$ is constant on an interval of the
