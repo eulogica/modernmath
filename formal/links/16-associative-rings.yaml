@@ -1928,6 +1928,21 @@ thm:normal-form-in-free-products-of-algebras:
       (1).
     checked: 2026-12-27
 
+rem:representations-modules:
+  - decl: [Representation.asModule, Representation.ofModule, Rep.equivalenceModuleMonoidAlgebra, Representation.irreducible_iff_isSimpleModule_asModule, Bialgebra.counitAlgHom, MonoidAlgebra.counit_single]
+    match: general
+    note: >-
+      For a monoid G and modules over a commutative ring k, with no
+      condition on the dimension; a representation is a homomorphism from
+      G to the endomorphisms of a module. The first two declarations pass
+      from representations to modules over kG and back, and the third one
+      is the equivalence of the two categories, so that equivalent
+      representations correspond to isomorphic modules. The fourth one is
+      the statement on irreducible representations, over a field. The
+      augmentation map is the counit of kG, as a homomorphism of
+      algebras: it sends ag to a for a in k and g in G.
+    checked: 2026-12-29
+
 prop:group-rings-of-amenable-groups:
   - decl: MonoidAlgebra.opRingEquiv
     match: partial

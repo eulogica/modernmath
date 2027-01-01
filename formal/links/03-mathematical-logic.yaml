@@ -6845,6 +6845,256 @@ thm:trees-with-a-branch-are-complete-analytic:
       draw this conclusion.
     checked: 2026-12-29
 
+def:g-space:
+  - decl: [MulAction, ContinuousSMul, MeasurableSMul₂]
+    match: definition
+    note: >-
+      An action is an instance of MulAction G X. ContinuousSMul G X says
+      that (g, x) ↦ g·x is continuous on G × X, and MeasurableSMul₂ G X
+      that it is measurable: with PolishSpace X the first gives a Polish
+      G-space, and with StandardBorelSpace X the second gives a Borel
+      G-space. Mathlib has no single name for either kind of space.
+    checked: 2026-12-29
+
+def:orbits:
+  - decl: [MulAction.orbit, MulAction.stabilizer, MulAction.orbitEquivQuotientStabilizer, MulAction.orbitEquivQuotientStabilizer_symm_apply, MulAction.stabilizer_smul_eq_stabilizer_map_conj, isCancelSMul_iff_stabilizer_eq_bot, MulAction.orbitRel, MulActionHom]
+    match: definition
+    note: >-
+      orbitRel G X is the orbit equivalence relation: it relates x to y
+      when x lies in the orbit of y. After the orbit and the stabiliser
+      come the bijection of the orbit with G/G_x, whose inverse sends
+      gG_x to g·x, the equality of the stabiliser of g·x with gG_xg⁻¹,
+      and the equivalence of Mathlib's class IsCancelSMul with the
+      triviality of all stabilisers, that is, with a free action. A G-map
+      is a MulActionHom for the identity of G; an injective one has no
+      name of its own.
+    checked: 2026-12-29
+
+prop:analytic-projections:
+  - decl: MeasurableSet.analyticSet_image
+    match: partial
+    note: >-
+      The implications (2) ⇒ (1) and (3) ⇒ (1): the image of a Borel set
+      of a standard Borel space under a Borel map is analytic, here for
+      the projection of X × Y or of X × 𝒩 onto X. The implications from
+      (1), in particular the closed set in X × 𝒩, are not stated.
+    checked: 2026-12-29
+
+def:borel-hierarchy:
+  - decl: [Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsPi, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsDelta]
+    source: paperformalizer
+    match: definition
+    note: >-
+      The declarations say that a subset A of X belongs to Σ⁰_α(X),
+      Π⁰_α(X), or Δ⁰_α(X), for any topological space X. The level α may
+      be any ordinal, not only a countable one, and no set has level 0.
+      For α > 1 a set of class Σ⁰_α is, as here, a countable union of
+      sets A_n of classes Π⁰ of levels α_n with 1 ≤ α_n < α.
+    checked: 2026-12-29
+
+prop:hierarchy-inclusions:
+  - decl: [Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.mono, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.to_pi_succ, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsPi.mono, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsPi.to_sigma_succ, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.hasCountableRank_of_measurable, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.measurable]
+    source: paperformalizer
+    match: partial
+    note: >-
+      The first four give the inclusions of Σ⁰_ξ(X) and Π⁰_ξ(X) in the
+      class Δ⁰ of level ξ+1; the two on monotonicity are stated for
+      pseudometric spaces. The last two, for any topological space with
+      its Borel sets, say that every Borel set is of class Σ⁰_ξ for some
+      countable ξ ≥ 1, and conversely, which is the first equality. The
+      equalities for Π⁰_ξ and Δ⁰_ξ follow from these and are not stated.
+    checked: 2026-12-29
+
+prop:hierarchy-closure:
+  - decl: [Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.preimage, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsPi.preimage, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsDelta.preimage, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.iUnion_countable_of_pos, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsSigma.inter_of_pos, Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsPi.inter_of_pos]
+    source: paperformalizer
+    match: partial
+    note: >-
+      The first three are the continuous preimages for the three classes,
+      and the fourth the countable unions of sets of class Σ⁰_ξ, all for
+      any topological spaces. The last two are the intersections of two
+      sets of class Σ⁰_ξ, in a pseudometric space, and of two sets of
+      class Π⁰_ξ. The unions and the countable intersections for Π⁰_ξ,
+      and the unions, intersections, and complements for Δ⁰_ξ, follow by
+      taking complements and are not stated.
+    checked: 2026-12-29
+
+thm:universal-sets:
+  - decl: Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.exists_universal_sigma
+    source: paperformalizer
+    match: partial
+    note: >-
+      For 1 ≤ ξ < ω₁ and any second countable space X: there is a set of
+      class Σ⁰_ξ in 𝒩 × X of which every set of class Σ⁰_ξ in X is a
+      section, where 𝒩 is the Baire space of sequences of natural
+      numbers. As sections are continuous preimages, this is an
+      𝒩-universal set in the sense of Definition~\ref{def:universal-set},
+      with 𝒩 in place of 2^ℕ. The classes Π⁰_ξ, for which one takes the
+      complement, are not stated.
+    checked: 2026-12-29
+
+thm:hierarchy-proper:
+  - decl: Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.exists_sigma_not_pi
+    source: paperformalizer
+    match: partial
+    note: >-
+      The first assertion for the Baire space X = 𝒩 only: for every 1 ≤ ξ
+      < ω₁ some subset of 𝒩 is of class Σ⁰_ξ and not of class Π⁰_ξ. Other
+      uncountable Polish spaces and the strict inclusions are not stated.
+    checked: 2026-12-29
+
+def:complete-set:
+  - decl: [Papers.ComplexityPolishSubgroups20261115.WadgeSigmaHard, Papers.ComplexityPolishSubgroups20261115.WadgePiHard]
+    source: paperformalizer
+    match: partial
+    note: >-
+      Hardness for the classes Σ⁰_ξ and Π⁰_ξ with ξ countable, not for an
+      arbitrary class Γ: every set of the class in a zero-dimensional
+      Polish space is a continuous preimage of A. Here A is a subset of
+      any topological space, and all spaces are in Lean's universe Type.
+      Complete sets, that is, hard sets that belong to the class, have no
+      name there.
+    checked: 2026-12-29
+
+def:games:
+  - decl: [GaleStewartGame.Game, GaleStewartGame.Strategy, GaleStewartGame.Game.IsDetermined]
+    source: paperformalizer
+    match: definition
+    note: >-
+      A game is given by a tree of permitted plays, on any set of moves,
+      and by a set of infinite plays, for which the first player wins. The
+      game G(A) here is the case of the full tree on the natural numbers.
+      The code is adapted from Manthe's formalisation of Borel
+      determinacy.
+    checked: 2026-12-29
+
+thm:borel-determinacy:
+  - decl: GaleStewartGame.borel_determinacy
+    source: paperformalizer
+    match: general
+    note: >-
+      The payoff is Borel in the space of branches of a pruned tree.
+      Moves range over an arbitrary type. The proof adapts Manthe's
+      formalisation and uses only Lean's three standard axioms.
+    checked: 2026-12-29
+
+thm:wadge-lemma:
+  - decl: Papers.ComplexityPolishSubgroups20261115.wadge_lemma
+    source: paperformalizer
+    match: same
+    note: >-
+      Apply the lemma with the two sets exchanged. It gives A as a
+      continuous preimage of B, or the complement of B as a continuous
+      preimage of A. Taking complements in the second equality gives B
+      as a preimage of the complement of A. The proof uses Borel
+      determinacy and only Lean's three standard axioms.
+    checked: 2026-12-29
+
+thm:wadge-complete:
+  - decl: [Papers.ComplexityPolishSubgroups20261115.kechris_wadge_completeness, Papers.ComplexityPolishSubgroups20261115.KechrisWadgeCompleteness]
+    source: paperformalizer
+    match: same
+    note: >-
+      The first declaration proves the proposition that the second one
+      spells out: the two equivalences for Borel subsets of a
+      zero-dimensional Polish space. The first sentence of the theorem
+      follows, since a complete set is a hard set that belongs to the
+      class, and such a set is Borel. All spaces are in Lean's universe
+      Type, which is no restriction up to homeomorphism.
+    checked: 2026-12-29
+
+def:amenable-group:
+  - decl: [TauCeti.Amenable, TauCeti.amenable_iff_exists_invariantContent]
+    source: tauceti
+    match: definition
+    note: >-
+      TauCeti.Amenable is defined for topological groups, by a left
+      invariant mean on the bounded uniformly continuous functions. The
+      second declaration shows that for a group with the discrete
+      topology, countable or not, this is the condition here. The
+      finitely additive measure is there an AddContent on all subsets of
+      G, with values in [0, ∞] and value 1 on G.
+    checked: 2026-12-29
+
+def:folner:
+  - decl: [TauCeti.HasFoelnerSets, TauCeti.hasFoelnerSets_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The Følner condition only, for any group. HasFoelnerSets G says
+      that Mathlib's filter maxFoelner, for the left translations of G
+      and the counting measure, is nontrivial, and the second declaration
+      shows that this is the condition here, with F nonempty, as the
+      strict inequality requires. The Reiter condition is not defined
+      there; TauCeti.amenable_iff_exists_sum_tsum_abs_sub_lt spells it
+      out for functions of finite support.
+    checked: 2026-12-29
+
+thm:reiter-folner-amenable:
+  - decl: [TauCeti.amenable_iff_exists_finset, TauCeti.amenable_iff_exists_sum_tsum_abs_sub_lt, TauCeti.hasFoelnerSets_of_forall_exists_sum_tsum_abs_sub_lt]
+    source: tauceti
+    match: partial
+    note: >-
+      For any group with the discrete topology, where TauCeti.Amenable is
+      the notion of Definition~\ref{def:amenable-group}. The first
+      declaration is the equivalence of amenability with the Følner
+      condition; the second is its equivalence with the Reiter condition
+      for functions of finite support, and the third passes from this
+      form of the Reiter condition to the Følner condition. That a
+      function of infinite support, which the Reiter condition here
+      allows, may be replaced by one of finite support is not stated.
+    checked: 2026-12-29
+
+prop:f2-not-amenable:
+  - decl: TauCeti.not_amenable_freeGroup
+    source: tauceti
+    match: general
+    note: >-
+      For the free group on any set with at least two elements, with the
+      discrete topology; a set of two elements gives F₂. For a discrete
+      group TauCeti.Amenable is the notion of
+      Definition~\ref{def:amenable-group}, by the declarations linked
+      there.
+    checked: 2026-12-29
+
+lem:free-part-full:
+  - decl: MeasureTheory.Measure.infinitePi_map_piCongrLeft
+    match: partial
+    note: >-
+      The invariance of μ only. Reindexing by a bijection e of the index
+      sets carries a product of probability measures to the product
+      measure on the reindexed product; for e(h) = gh on G and equal
+      factors, this says that the shift by g preserves μ. That the free
+      part has measure 1 is not stated.
+    checked: 2026-12-29
+
+def:classifiable:
+  - decl: [Papers.ComplexityPolishSubgroups20261115.CountableStructures.CountableStructuresClassifiability, Papers.ComplexityPolishSubgroups20261115.CountableStructures.StructureIsomorphic, Papers.ComplexityPolishSubgroups20261115.CountableStructures.LanguageCode]
+    source: paperformalizer
+    match: definition
+    note: >-
+      For a relation E on any measurable space: there are a language L
+      with countably many symbols of each arity and a Borel reduction of
+      E to StructureIsomorphic, the isomorphism of L-structures with
+      universe ℕ, which are the points of the product space LanguageCode
+      L. The language may also have function symbols, while those of
+      Definition~\ref{def:logic-action} are relational; the notion is the
+      same, since a function may be replaced by its graph.
+    checked: 2026-12-29
+
+def:jump:
+  - decl: [Papers.ComplexityPolishSubgroups20261115.CountableStructures.friedmanNCSRel, Papers.ComplexityPolishSubgroups20261115.CountableStructures.friedmanSuccessorLevel]
+    source: paperformalizer
+    match: definition
+    note: >-
+      friedmanNCSRel E x y says that every x_n is E-equivalent to some
+      y_m and every y_m to some x_n, which for an equivalence relation E
+      is the equality of the two sets of classes. friedmanSuccessorLevel
+      puts this relation on X^ℕ with the product σ-algebra and shows that
+      it is an equivalence relation, for X in Lean's universe Type. That
+      E⁺ is Borel and that E ≤_B E⁺ are not part of the declarations.
+    checked: 2026-12-29
+
 thm:enumerable-sets-diophantine:
   - decl: [Dioph.beta_dioph, Nat.exists_beta_eq]
     source: tauceti
