@@ -59505,6 +59505,54 @@
    "start": 100,
    "kind": "theorem"
   },
+  "TauCeti.sirField": {
+   "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+   "module": "TauCeti.Analysis.ODE.Epidemic.SIR",
+   "line": 67,
+   "end": 68,
+   "start": 65,
+   "kind": "def"
+  },
+  "TauCeti.sir_conserved": {
+   "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+   "module": "TauCeti.Analysis.ODE.Epidemic.SIR",
+   "line": 136,
+   "end": 147,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "TauCeti.sir_finalSize": {
+   "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+   "module": "TauCeti.Analysis.ODE.Epidemic.SIR",
+   "line": 245,
+   "end": 283,
+   "start": 241,
+   "kind": "theorem"
+  },
+  "TauCeti.sir_fst_pos": {
+   "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+   "module": "TauCeti.Analysis.ODE.Epidemic.SIR",
+   "line": 111,
+   "end": 114,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.sir_fst_strictAntiOn": {
+   "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+   "module": "TauCeti.Analysis.ODE.Epidemic.SIR",
+   "line": 151,
+   "end": 159,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "TauCeti.sir_snd_pos": {
+   "file": "TauCeti/Analysis/ODE/Epidemic/SIR.lean",
+   "module": "TauCeti.Analysis.ODE.Epidemic.SIR",
+   "line": 117,
+   "end": 120,
+   "start": 116,
+   "kind": "theorem"
+  },
   "TauCeti.skolemNoether": {
    "file": "TauCeti/Algebra/CentralSimple/SkolemNoether.lean",
    "module": "TauCeti.Algebra.CentralSimple.SkolemNoether",

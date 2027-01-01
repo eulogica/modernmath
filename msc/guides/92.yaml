@@ -10,6 +10,9 @@
       This area is for the mathematics of living organisms and of chemistry: physiology and
       medicine, cells and molecules, neural biology, genetics and evolution, populations,
       epidemics, and ecology, and molecular structure.
+    - >-
+      The [SIR model](92-biology/01-sir-model) describes the course of an epidemic
+      in a closed population.
 92Bxx:
   title: Mathematical biology in general
   topics: MSC2020 subjects
@@ -33,13 +36,19 @@
       biology, biochemical kinetics, medical imaging, and epidemiology.
 92Dxx:
   title: Genetics and population dynamics
-  topics: MSC2020 subjects
+  topics: epidemic size and peak in the SIR model
   description: >-
-    Genetics and population dynamics: the sub-area 92Dxx of MSC2020 and its subjects.
+    In the SIR model, when does the infectious fraction reach its maximum, and what
+    fraction of the population escapes infection?
   about:
     - >-
-      This sub-area is for genetics and population dynamics: evolution, protein and DNA
-      sequences, population dynamics, epidemiology, ecology, and animal behaviour.
+      In the [SIR model](92-biology/01-sir-model), the infectious fraction reaches its
+      maximum when the susceptible fraction falls to a threshold set by the transmission
+      and recovery rates. If the susceptible fraction starts at or below that threshold,
+      the maximum occurs at the initial time.
+    - >-
+      This sub-area also covers evolution, protein and DNA sequences, population
+      dynamics, ecology, and animal behaviour.
 92Exx:
   title: Chemistry
   topics: MSC2020 subjects

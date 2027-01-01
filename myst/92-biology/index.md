@@ -18,7 +18,7 @@ in it. Permanent tags assigned in this area begin with ZW.
   molecular and systems biology, biochemical kinetics, medical imaging, and
   epidemiology.
 * [92Dxx Genetics and population dynamics](https://modernmath.com/msc/92Dxx/):
-  evolution, protein and DNA sequences, population dynamics, epidemiology, ecology,
+  evolution, protein and DNA sequences, population dynamics, epidemiology including the final size and peak in the SIR model, ecology,
   and animal behaviour.
 * [92Exx Chemistry](https://modernmath.com/msc/92Exx/):
   molecular structure, and flows and reactions.
@@ -27,9 +27,16 @@ in it. Permanent tags assigned in this area begin with ZW.
 For general questions about ordinary differential equations, see
 [34Axx General theory for ordinary differential equations](https://modernmath.com/msc/34Axx/).
 
+**Conventions.** In the SIR model the three groups are measured as fractions of a closed population.
+
 ```{toctree}
 :maxdepth: 1
 :glob:
 
 [0-9]*
 ```
+
+% history
+
+Yoshida credits Kermack and McKendrick with studying the equation for the recovered
+fraction in the case of no initial recoveries (Remark 2 of {cite}`Yoshida2022SIR`).

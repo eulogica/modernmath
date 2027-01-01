@@ -1,0 +1,48 @@
+def:sir-model:
+  - decl: TauCeti.sirField
+    source: tauceti
+    match: partial
+    note: >-
+      The field gives the equations for S and I with arbitrary real rates. It omits
+      R, the initial conditions, and the normalisation of the total population.
+    checked: 2026-12-31
+prop:sir-solution:
+  - decl: TauCeti.sir_fst_pos
+    source: tauceti
+    match: partial
+    note: >-
+      On a given integral curve on [0,∞), positivity of S at zero implies positivity
+      of S throughout, without sign restrictions on the rates.
+    checked: 2026-12-31
+  - decl: TauCeti.sir_snd_pos
+    source: tauceti
+    match: partial
+    note: >-
+      On a given integral curve on [0,∞), positivity of I at zero implies positivity
+      of I throughout, without sign restrictions on the rates.
+    checked: 2026-12-31
+  - decl: TauCeti.sir_fst_strictAntiOn
+    source: tauceti
+    match: partial
+    note: >-
+      For β positive and both initial coordinates positive, S decreases strictly
+      along a given integral curve on [0,∞). No restriction on γ is needed.
+    checked: 2026-12-31
+  - decl: TauCeti.sir_conserved
+    source: tauceti
+    match: partial
+    note: >-
+      For β nonzero and S initially positive, I + S − (γ/β) log S is constant along
+      a given curve. With R = 1 − S − I and R initially zero this yields the
+      exponential identity for positive γ. Existence and uniqueness are separate.
+    checked: 2026-12-31
+thm:sir-final-size:
+  - decl: TauCeti.sir_finalSize
+    source: tauceti
+    match: partial
+    note: >-
+      For positive rates and positive initial S and I, a given integral curve has
+      I tending to zero and S tending to the unique root u in (0,γ/β) of
+      u − (γ/β) log u = S(0) + I(0) − (γ/β) log S(0). Here u = 1 − r. The page
+      also gives the limit of R and uniqueness for all r in (0,1).
+    checked: 2026-12-31

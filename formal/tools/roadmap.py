@@ -157,6 +157,7 @@ TOPIC = {
     "68Qxx": "cs.CC",
     "90Cxx": "math.OC",
     "81Pxx": "quant-ph",
+    "92Dxx": "math.DS",
     "94Axx": "math.IT",
     "94Bxx": "math.IT",
 }
