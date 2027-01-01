@@ -450,13 +450,16 @@ outside a set of measure at most $\frac4n$ (Lemma 2, p. 788 of {cite}`Halmos1944
 $\frac1{2n-1}$ for which $b,T(b),\dots,T^{n-1}(b)$ are disjoint; such sets are taken from an earlier paper of the same year ((1), p. 787 of
 {cite}`Halmos1944`).
 
-The lemma goes back to a note of Rokhlin of 1948 {cite:p}`Rokhlin1948`, which we have not checked and cite after two later articles. The
-subject of the note is that in the sense of category most automorphisms of the unit interval are not mixing (pp. 619–620 of
-{cite}`Weiss1989Rokhlin`), and the lemma was stated explicitly there for the first time (p. 1529 of {cite}`AvilaCandela2016`). Weiss's
-article on the work of Rokhlin formulates it for aperiodic invertible maps of the unit interval that preserve Lebesgue measure, deduces the
-approximation by maps of the period $n$ outside a set of measure less than $\frac1n+\varepsilon$, which the note emphasises, and says that
-the note contains no proof of the lemma (pp. 620–621 of {cite}`Weiss1989Rokhlin`). Halmos's lectures credit the approximation in this form
-to the note as well (p. 75 of {cite}`Halmos1956`).
+The lemma is stated without a proof in a note of Rokhlin of 1948, whose subject is that in the sense of category most automorphisms of the
+unit interval are not mixing. For an automorphism $T$ that is nowhere periodic, for $n\geq1$, and for $\varepsilon>0$ it gives a measurable
+set that does not meet its images under $T,T^2,\dots,T^{n-1}$ and has a measure greater than $\frac1n-\varepsilon$. As a simple consequence
+the note states that the distance of $T$ from the set of the automorphisms of period $n$ is equal to $\frac1n$, where the distance of two
+maps is the measure of the set on which they differ, and that this sharpens the bound $\frac4n$ of Halmos (pp. 350–351 of
+{cite}`Rokhlin1948`). Avila and Candela write that the lemma was stated explicitly there for the first time (p. 1529 of
+{cite}`AvilaCandela2016`). Weiss's article on the work of Rokhlin formulates it for aperiodic invertible maps of the unit interval that
+preserve Lebesgue measure, deduces the approximation by maps of the period $n$ outside a set of measure less than $\frac1n+\varepsilon$, and
+says that the note contains no proof of the lemma (pp. 620–621 of {cite}`Weiss1989Rokhlin`). Halmos's lectures credit the approximation in
+this form to the note as well (p. 75 of {cite}`Halmos1956`).
 
 Halmos's lectures of 1956 contain the lemma in the form of disjoint images, for invertible transformations of the unit interval for which
 almost no point is periodic, with a proof whose idea is credited to Ornstein (Lemma 2, pp. 71–72 of {cite}`Halmos1956`), and deduce the
