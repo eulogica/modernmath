@@ -74,6 +74,10 @@ $$
 $$
 :::
 
+For linear equations the next theorem is {prf:ref}`thm-liouville-formula-linear`. For equations on an open subset of
+$\mathbb{R}\times\mathbb{R}^n$, whose solutions need not exist for all times, the two theorems of this page are in
+{prf:ref}`thm-liouville-formula-flow`.
+
 :::{prf:theorem} Liouville's formula
 :label: thm-liouville-formula
 

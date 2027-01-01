@@ -31,8 +31,8 @@ It also contains the theorems on limits of periodic points in Hausdorff spaces, 
 point ({prf:ref}`thm-periods-near-a-moving-point`) and the lemma that leads from points to compact sets
 ({prf:ref}`lem-lower-bounds-on-compact-sets`); a criterion for rest points in compact Hausdorff spaces, by which every flow on a closed disc
 of the plane has one ({prf:ref}`cor-rest-points-from-fixed-points-of-time-maps`); a flow on a compact $T_1$ space, which shows that the
-Hausdorff axiom is needed in these statements on flows ({prf:ref}`ex-short-periods-in-a-compact-t1-space`); semilocally simply connected
-spaces ({prf:ref}`def-semilocally-simply-connected-space`) and the homotopy of nearby loops
+Hausdorff axiom is needed in these statements on flows ({prf:ref}`ex-short-periods-in-a-compact-t1-space`); the homotopy of nearby loops in
+semilocally simply connected spaces
 ({prf:ref}`prop-nearby-loops-are-freely-homotopic`); a lemma on curves in an inner product space whose directions vary little
 ({prf:ref}`lem-directions-in-a-half-space`); an integral inequality for periodic curves in normed spaces
 ({prf:ref}`prop-mean-distances-on-a-periodic-curve`); the periods of the flow of a Lipschitz field
@@ -259,17 +259,9 @@ $p_\varphi(\theta)=1$ and an integer $m\geq1$. So item (2) of the theorem is fal
 ## Limits of contractible periodic orbits
 
 A periodic orbit is contractible if the map of the circle that runs through it is null-homotopic. This property passes to the limit if loops
-that are close to each other are freely homotopic. They are so in locally path-connected spaces in which all sufficiently small loops can be
-contracted.
-
-:::{prf:definition} Semilocally simply connected space
-:label: def-semilocally-simply-connected-space
-
-A topological space $X$ is *semilocally simply connected* if every point $x\in X$ has a neighbourhood $U$ such that every loop at $x$ whose
-image is contained in $U$ is homotopic in $X$ to the constant path at $x$.
-:::
-
-The homotopy may leave the neighbourhood $U$.
+that are close to each other are freely homotopic. They are so in locally path-connected spaces that are semilocally simply connected, which
+means that every point $x$ has a neighbourhood $U$ such that every loop at $x$ in $U$ can be contracted in the whole space
+({prf:ref}`def-semilocally-simply-connected-space`). The homotopy may leave the neighbourhood $U$.
 
 :::{prf:proposition} Nearby loops are freely homotopic
 :label: prop-nearby-loops-are-freely-homotopic
@@ -719,19 +711,18 @@ Vidal-López are cited in the versions on arXiv.
 The argument by which the limit of periodic points with periods that tend to zero is a rest point is used in Teschl's textbook for the flow
 of a differentiable vector field. With Brouwer's theorem it is shown there that a nonempty compact set that is homeomorphic to a closed
 ball, and is mapped into itself by the flow for positive times, contains a fixed point (Lemma 6.8, p. 195 of {cite}`Teschl2012`).
-{prf:ref}`cor-rest-points-from-fixed-points-of-time-maps` is the same argument. The condition on small loops in
-{prf:ref}`def-semilocally-simply-connected-space` is found in Hatcher's textbook, as a necessary condition for the existence of a simply
-connected covering space (p. 63 of {cite}`Hatcher2002`). The statements on limits of periodic points, on the periods near compact sets, on
-contractible periodic orbits, and on short periods on manifolds follow Tau Ceti, a library for the proof assistant Lean.
+{prf:ref}`cor-rest-points-from-fixed-points-of-time-maps` is the same argument. The statements on limits of periodic points, on the periods
+near compact sets, on contractible periodic orbits, and on short periods on manifolds follow Tau Ceti, a library for the proof assistant
+Lean.
 
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The limits of periodic points and of contractible
 periodic orbits are in `Periodic/Limit.lean`, and the lower bounds near points and compact sets are in `PeriodBound.lean`, both in the
-directory `TauCeti/Dynamics/Flow`. The definition of semilocally simply connected spaces is in
-`TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean`. The chains of open sets in the proof of
+directory `TauCeti/Dynamics/Flow`. The chains of open sets in the proof of
 {prf:ref}`prop-nearby-loops-are-freely-homotopic` are in `TauCeti/Topology/Homotopy/TubeNeighborhood.lean`, and that every path in a space
-as in this proposition has such a chain is in `On.lean` beside `Basic.lean`. The free homotopy of nearby loops is not stated there in
+as in this proposition has such a chain is in
+`TauCeti/AlgebraicTopology/SemilocallySimplyConnected/On.lean`. The free homotopy of nearby loops is not stated there in
 general. The case in which one of the two loops is null-homotopic is in `On.lean`, for loops that depend continuously on a parameter.
 Yorke's theorem is in Tau Ceti for inner product spaces of finite dimension (`TauCeti/Analysis/ODE/Yorke.lean`), and it is proved there by
 Wirtinger's inequality. This contains {prf:ref}`cor-periods-of-lipschitz-flows` for Hilbert spaces of finite dimension. For other normed

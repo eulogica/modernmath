@@ -10,6 +10,7 @@ This page contains the following statements.
 their relation to the trace class.
 \item Definition~\ref{def:absolutely-summing-operator} and Proposition~\ref{prop:absolutely-summing-operators}: absolutely $p$-summing operators.
 \item Theorem~\ref{thm:pietsch-domination}: Pietsch's domination and factorisation theorem.
+\item Corollary~\ref{cor:dvoretzky-rogers}: the Dvoretzky--Rogers theorem, which says that the identity operator of an infinite-dimensional Banach space is not absolutely summing.
 \item Theorems~\ref{thm:grothendieck-inequality} and~\ref{thm:grothendieck-summing}: Grothendieck's inequality and operators from $L^1$ to a Hilbert space.
 \item Definition~\ref{def:s-numbers} and Theorem~\ref{thm:s-numbers}: $s$-number sequences.
 \item Definition~\ref{def:gelfand-kolmogorov-numbers} and Proposition~\ref{prop:gelfand-kolmogorov-numbers}: Gelfand numbers and Kolmogorov numbers.
@@ -157,6 +158,37 @@ probability measure. For a single vector $x$ the inequality $\Phi(g_x)\leq0$ is 
 of $J(X)$ with the same norm, since $Y$ is complete (compare Proposition~\ref{prop:completion-extension}).
 \end{proof}
 
+\begin{corollary}[Dvoretzky--Rogers theorem]\label{cor:dvoretzky-rogers}
+\uses{def:absolutely-summing-operator, def:unconditional-convergence}
+\source{\cite[Theorem~8.2.14, p.~211]{AlbiacKalton2006}; \cite[Chapter~VI, pp.~59 and~61--62]{Diestel1984}}
+Let $X$ be an infinite-dimensional Banach space over $\mathbb{F}$.
+\begin{enumerate}
+\item The identity operator of $X$ is not absolutely $p$-summing for any $p$ with $1\leq p<\infty$. In particular, it is not absolutely summing.
+\item There is an unconditionally convergent series $\sum_nx_n$ in $X$ with $\sum_n\|x_n\|=\infty$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{prop:absolutely-summing-operators, thm:pietsch-domination, ex:reflexive-spaces, prop:reflexive-permanence, thm:eberlein-smulian, def:weak-topology, prop:weak-convergence, thm:dominated-convergence, thm:compact-metric-spaces, thm:riesz-compact-ball}
+\source{\cite[Chapter~VI, pp.~61--62]{Diestel1984}}
+(1) Suppose that the identity operator of $X$ is absolutely $p$-summing. By Proposition~\ref{prop:absolutely-summing-operators}(4) we may enlarge $p$ and assume that $p>1$. By Theorem~\ref{thm:pietsch-domination} there are $C\geq0$ and a regular Borel
+probability measure $\mu$ on $B_{X^*}$, with the weak* topology, such that
+\[
+\|x\|\leq C\Bigl(\int_{B_{X^*}}|f(x)|^p\,d\mu(f)\Bigr)^{1/p}=C\,\|Jx\|_p\qquad\text{for all }x\in X,
+\]
+where $J\colon X\to L^p(\mu)$ is the operator with $(Jx)(f)=f(x)$ and $\|Jx\|_p\leq\|x\|$. So $J$ is an isomorphism of $X$ onto the subspace $J(X)$ of $L^p(\mu)$. This subspace is complete, and hence closed. The space $L^p(\mu)$ is reflexive because $1<p<\infty$
+(Example~\ref{ex:reflexive-spaces}), and so $X$ is reflexive by Proposition~\ref{prop:reflexive-permanence}.
+
+Let $(x_n)$ be a sequence in $B_X$. By Theorem~\ref{thm:eberlein-smulian} it has a subsequence $(x_{n_k})$ that converges weakly to some $x\in X$, and $\|x\|\leq1$ by Proposition~\ref{prop:weak-convergence}. So the functions $f\mapsto|f(x_{n_k}-x)|^p$ on $B_{X^*}$ tend to $0$ at every point
+$f$, and they are bounded by the constant $2^p$. By the dominated convergence theorem (Theorem~\ref{thm:dominated-convergence}) their integrals with respect to $\mu$ tend to $0$, and the inequality above gives $\|x_{n_k}-x\|\to0$. So every sequence in $B_X$ has a subsequence that converges in norm to a point of $B_X$, and
+$B_X$ is compact (Theorem~\ref{thm:compact-metric-spaces}). By Riesz's theorem (Theorem~\ref{thm:riesz-compact-ball}) $X$ is finite-dimensional, a contradiction.
+
+(2) By (1) the identity operator of $X$ is not absolutely summing. So the claim is Proposition~\ref{prop:absolutely-summing-operators}(5) for this operator.
+\end{proof}
+
+The identity operator of a finite-dimensional space has finite rank, and so it is absolutely $p$-summing for all $p$ (Proposition~\ref{prop:absolutely-summing-operators}(3)). Hence a Banach space is finite-dimensional if and only if every unconditionally convergent series in it converges absolutely. In
+$\ell^2$ the series $\sum_n\frac1ne_n$, where the $e_n$ are the unit vectors, converges unconditionally but not absolutely.
+
 \begin{theorem}[Grothendieck's inequality]\label{thm:grothendieck-inequality}
 \uses{def:hilbert-space}
 \source{\cite[Theorem~8.1.1, p.~196]{AlbiacKalton2006} (for $\mathbb{F}=\mathbb{R}$)}
@@ -298,9 +330,13 @@ Absolutely summing operators go back to Grothendieck. The class of absolutely $p
 Grothendieck \cite[Sections~8.1 and~8.3]{AlbiacKalton2006}. His constant is smaller for complex scalars than for real scalars \cite[p.~198]{AlbiacKalton2006}. Albiac and Kalton prove the inequality for real scalars with Gaussian random variables and truncation \cite[Theorem~8.1.1, pp.~196--198]{AlbiacKalton2006}. The proof on this page is a variant of theirs for both scalar fields, with random signs. Albiac and Kalton also explain the relation to unconditional
 convergence and to the theorem of Dvoretzky and Rogers \cite[Section~8.2]{AlbiacKalton2006}.
 
+In the Scottish Book (Problem~122) Mazur and Orlicz asked whether every infinite-dimensional Banach space contains a series that converges unconditionally but not absolutely. Dvoretzky and Rogers gave the positive answer in 1950 \cite{DvoretzkyRogers1950}; see \cite[5.1, p.~458]{DiestelJarchowPietsch2001}.
+Their proof is geometric and older than the theory of absolutely summing operators \cite[p.~211]{AlbiacKalton2006}. Grothendieck soon found a different proof, and the proof with Pietsch's theorem on this page follows the one that Diestel gives on the model of Grothendieck's ideas \cite[Chapter~VI, pp.~58--62]{Diestel1984}.
+
 The approximation numbers were defined by Pietsch, on the model of approximation theory \cite[3.1, p.~452]{DiestelJarchowPietsch2001}. He also developed the axiomatic theory of $s$-numbers in the 1970s. His original axioms contained a stronger normalisation than that of Definition~\ref{def:s-numbers}; it was weakened later. Schmidt had introduced the singular numbers for Hilbert spaces in 1907, and most of the other numbers were known in the 1960s as widths \cite[Sections~1 and~2]{Ullrich2024}.
 
 % formalisation-note
 
 The links on this page point to Tau Ceti, by the Tau Ceti contributors, to the files in the directory \texttt{TauCeti/Analysis/Normed/Operator}, in particular \texttt{Nuclear.lean} and the directories \texttt{AbsolutelySumming} and \texttt{SNumbers}, and, for Grothendieck's inequality, to the file \texttt{TauCeti/Analysis/Matrix/Grothendieck.lean}. There the norm $\pi_p$ is called \texttt{summingENorm} and has
-values in $[0,\infty]$, and all sequences of numbers begin with the index $0$.
+values in $[0,\infty]$, and all sequences of numbers begin with the index $0$. The Dvoretzky--Rogers theorem was not found in Mathlib or in Tau Ceti; the file
+\texttt{TauCeti/Analysis/InnerProductSpace/DvoretzkyRogers.lean} contains the geometric lemma of the same name, on ellipsoids of maximal volume.

@@ -62,6 +62,10 @@ Let $V$ be a real vector space of finite dimension. A linear bijection $A\colon 
 absolute value $1$.
 :::
 
+A flow $(e^{tA})_{t\in\mathbb{R}}$ with a real square matrix $A$ is called hyperbolic if no eigenvalue of $A$ has the real part $0$
+({prf:ref}`def-hyperbolic-matrix`). This holds if and only if the linear map $e^A$ is hyperbolic, because the eigenvalues of $e^A$ are the
+numbers $e^\lambda$, where $\lambda$ runs through the eigenvalues of $A$, and $|e^\lambda|=e^{\operatorname{Re}\lambda}$.
+
 For example, the matrix with the rows $(2,1)$ and $(1,1)$ has the eigenvalues $\frac{3+\sqrt5}2$ and $\frac{3-\sqrt5}2$, and so it gives a
 hyperbolic linear map of $\mathbb{R}^2$. A rotation of the plane about $0$ is not hyperbolic, because its eigenvalues have absolute value
 $1$. An invertible real square matrix $A$ is hyperbolic in the sense of {prf:ref}`def-hyperbolic-toral-automorphism` if and only if the map

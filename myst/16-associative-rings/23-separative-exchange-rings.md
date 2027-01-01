@@ -1,3 +1,7 @@
+---
+description: "Separative exchange rings and cancellation of finitely generated projective modules. Whether every exchange ring is separative is an open problem."
+---
+
 (sec-separative-exchange-rings)=
 # Separative exchange rings
 

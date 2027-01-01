@@ -3,11 +3,15 @@
   title: Computer science
   topics: computation, algorithms, data, and artificial intelligence
   description: >-
-    Computer science: quantum queries, distances of words, computer systems, software, data,
-    the theory of computing, artificial intelligence, and algorithms.
+    Computer science: the class NP, quantum query complexity, distances of words, and computer
+    systems, software, data, artificial intelligence, and algorithms.
   about:
     - >-
-      How many queries does an algorithm need to compute a Boolean function of its input? The
+      Some problems are hard to solve although a proposed solution is easy to check. The class
+      [NP](68-computer-science/03-nondeterministic-polynomial-time) consists of the problems
+      whose positive answers have short certificates that can be checked quickly.
+    - >-
+      How many queries does an algorithm need to compute a Boolean function of its input? Two
       pages of this area treat the
       [queries of a quantum algorithm](68-computer-science/01-quantum-query-models), which can
       read a superposition of the bits of the input, and the
@@ -57,11 +61,17 @@
       databases, information retrieval, encryption, privacy, and coding.
 68Qxx:
   title: Theory of computing
-  topics: quantum query complexity
+  topics: the class NP and quantum query complexity
   description: >-
-    The theory of computing: quantum query models for Boolean functions, and the number of
-    quantum queries that suffice at small error.
+    The theory of computing: polynomial time, the class NP and its complete problems, and
+    quantum query complexity.
   about:
+    - >-
+      A problem belongs to the class
+      [NP](68-computer-science/03-nondeterministic-polynomial-time) if its positive answers
+      have short certificates that an algorithm checks in polynomial time. For example, a
+      prime number has such a certificate. To every problem in this class one can reduce its
+      complete problems, such as the colouring of a graph with three colours.
     - >-
       A [quantum query](68-computer-science/01-quantum-query-models) reads a bit of the input
       at an index that can itself be in a superposition. For example, one query suffices to
@@ -72,8 +82,8 @@
       below one tenth it exceeds half the number of the input bits by an amount of the order
       of the square root of this number.
     - >-
-      This sub-area is also for circuits, complexity classes, algorithmic information theory,
-      formal languages, semantics, verification, and concurrency.
+      This sub-area is also for circuits, other complexity classes, algorithmic information
+      theory, formal languages, semantics, verification, and concurrency.
     - >-
       [Automata and regular languages](03-mathematical-logic/44-automata-regular-languages)
       are treated in the area [Mathematical logic and foundations](03-XX).

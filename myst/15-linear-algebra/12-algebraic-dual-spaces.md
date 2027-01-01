@@ -17,9 +17,9 @@ infinite-dimensional space ({prf:ref}`thm-erdos-kaplansky`), with its consequenc
 perfect pairings ({prf:ref}`def-perfect-pairing` and {prf:ref}`prop-perfect-pairings`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element, $M$ and $N$ are modules over $R$, and $K$ is a field. A
-basis of a module is a family of elements, as on the page Determinants ([](#sec-determinants)). The dual spaces of this page are
+basis of a module is a family of elements, as on the page [](#sec-determinants). The dual spaces of this page are
 algebraic: no topology is used, and all linear maps to the field are admitted. The space of the continuous linear functionals on a normed
-space is treated on the page Dual spaces and adjoint operators ([](#sec-duality)).
+space is treated on the page [](#sec-duality).
 
 (sec-dual-module-transpose)=
 ## The dual module and the transpose

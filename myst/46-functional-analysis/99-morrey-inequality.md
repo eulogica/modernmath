@@ -1,3 +1,7 @@
+---
+description: "Morrey's inequality: Sobolev functions on n-dimensional space with exponent p > n are Hölder continuous with exponent 1 − n/p, after a change on a null set."
+---
+
 (sec-morrey-inequality)=
 # Morrey's inequality
 
@@ -240,6 +244,9 @@ everywhere.
 
 (3) This follows from (1) and (2).
 :::
+
+A Lipschitz function also has a derivative in the usual sense at almost every point, and it agrees there with the weak gradient; see also
+{prf:ref}`thm-rademacher` and {prf:ref}`thm-pointwise-and-weak-gradient`.
 
 For $n=1$ Morrey's inequality covers all exponents $p>1$. The functions of one variable are continuous for $p=1$ too, and they are characterised by the fundamental theorem of calculus:
 

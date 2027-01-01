@@ -1005,20 +1005,28 @@ order.
 % history
 
 In 1897 Cantor proved that every countable infinite ordinal is in exactly one way a finite sum
-$\omega^{\alpha_0}k_0+\dots+\omega^{\alpha_t}k_t$ with decreasing exponents and positive
-integers $k_i$ {cite:p}`Cantor1897`. This is the case of countable ordinals and of the base
-$\omega$ in {prf:ref}`thm-cantor-normal-form`. The same paper ends with a study of the countable
-solutions of the equation $\omega^\varepsilon=\varepsilon$, which are called
-$\varepsilon$-numbers there.
+$\omega^{\alpha_0}k_0+\dots+\omega^{\alpha_t}k_t$ with decreasing exponents and positive integers
+$k_i$ {cite:p}`Cantor1897`. This is the case of countable ordinals and of the base $\omega$ in
+{prf:ref}`thm-cantor-normal-form`. The same paper ends with a study of the countable solutions of
+the equation $\omega^\varepsilon=\varepsilon$, which are called $\varepsilon$-numbers there.
+Hessenberg's book of 1906 has the normal form to the base $\omega$ for all transfinite ordinals
+(Theorem LXIV, p. 101 of {cite}`Hessenberg1906`), determines the ordinals that are principal for the
+sum and for the product (§§64–67 and 82 of {cite}`Hessenberg1906`), and finds fixed points of
+functions that commute with limits by iteration (§81, p. 115 of {cite}`Hessenberg1906`).
 
 Veblen investigated in 1908 the strictly increasing functions of ordinals that are continuous at
 limits, and extended to them known properties of the transfinite numbers {cite:p}`Veblen1908`.
-The Veblen functions come from this paper, in which the passage from a function to its
-derivative is iterated transfinitely. Jacobsthal showed in 1909 that every ordinal different
-from $0$ is in exactly one way a finite sum, with non-increasing terms, of ordinals that play
-the part of prime numbers for the addition {cite:p}`Jacobsthal1909`. These are the additively
-principal ordinals different from $0$, which are the powers of $\omega$ by
-{prf:ref}`thm-additively-principal`.
+Hausdorff called them normal functions in 1914 (p. 114 of {cite}`Hausdorff1914`), and described the
+powers of an ordinal as sets of sequences with finitely many nonzero terms, ordered
+lexicographically (pp. 155–156 and 171–172 of {cite}`Hausdorff1914`). The Veblen functions come from
+this paper, in which the passage from a function to its derivative is iterated transfinitely.
+Jacobsthal showed in 1909 that every ordinal different from $0$ is in exactly one way a finite sum,
+with non-increasing terms, of ordinals that play the part of prime numbers for the addition (p. 163
+of {cite}`Jacobsthal1909`). These are the additively principal ordinals different from $0$, which
+are the powers of $\omega$ by {prf:ref}`thm-additively-principal`. The same paper studies the
+principal ordinals of every operation that is defined by a recursion of a certain kind (pp. 153–156
+of {cite}`Jacobsthal1909`), and proves the normal form to an arbitrary base (§5, no. 6, p. 189 of
+{cite}`Jacobsthal1909`).
 
 In the 1960s the Veblen functions came into use in proof theory, as a means to denote ordinals
 beyond $\varepsilon_0$. Feferman {cite:p}`Feferman1964` and Schütte {cite:p}`Schuette1965`

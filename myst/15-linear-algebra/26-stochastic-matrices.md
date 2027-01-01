@@ -26,7 +26,7 @@ permutation matrices ({prf:ref}`thm-decomposition-into-permutation-matrices`); a
 ({prf:ref}`thm-birkhoff-von-neumann`).
 
 **Conventions.** The notation for matrices, the group $S_n$ of the permutations of $\{1,\dots,n\}$, and the sign
-$\operatorname{sgn}(\sigma)$ are those of the page Determinants ([](#sec-determinants)). The product $\sigma\tau$ of two
+$\operatorname{sgn}(\sigma)$ are those of the page [](#sec-determinants). The product $\sigma\tau$ of two
 permutations is the composition $j\mapsto\sigma(\tau(j))$. The letter $n$ stands for an integer $\geq0$, and $M_0(R)$ has one element, the
 empty matrix. A *commutative semiring* is a semiring ({prf:ref}`def-semiring`) with commutative multiplication, so $1\neq0$;
 examples are the commutative rings with $1\neq0$. The letter $R$ stands for a commutative semiring, and matrices over $R$ are added and
@@ -102,7 +102,7 @@ So $\sigma\mapsto P_\sigma$ is an injective homomorphism from $S_n$ to the group
 row of $A$ is the row $\sigma(i)$ of $P_\sigma A$, and the $j$-th column of $BP_\sigma$ is the column $\sigma(j)$ of $B$. If $R$ is a
 field, the matrices $P_\sigma$ are those of the permutation representation of $S_n$ on $R^n$
 ({prf:ref}`def-permutation-and-regular-representations`). For $R=\mathbb{C}$ the traces in (3) are the values of its character; the
-case $n=3$ is an example at the beginning of the page Characters of finite groups ([](#sec-finite-group-characters)).
+case $n=3$ is an example at the beginning of the page [](#sec-finite-group-characters).
 
 (sec-permanents)=
 ## Permanents
@@ -335,8 +335,8 @@ distributions of $A$ are the invariant probability measures of the corresponding
 spectral radius of a row stochastic matrix over $\mathbb{R}$ with at least one row is $1$ ({prf:ref}`cor-positive-eigenvectors`).
 
 The condition in (2) is that of {prf:ref}`def-irreducible-matrix`. Irreducible matrices, their characterisation by powers, and
-primitive matrices, which have a power with only positive entries, are treated on the page The digraph of a nonnegative matrix
-([](#sec-digraphs-of-matrices)). That page is written for real matrices, but its statements and proofs are the same for matrices
+primitive matrices, which have a power with only positive entries, are treated on the page
+[](#sec-digraphs-of-matrices). That page is written for real matrices, but its statements and proofs are the same for matrices
 over an ordered field. A stochastic matrix can be irreducible without being primitive: for $n\geq2$ the matrix of the directed cycle in
 {prf:ref}`ex-irreducible-matrices`(1) is a permutation matrix, so it is doubly stochastic. It is irreducible, but all its powers are
 permutation matrices.

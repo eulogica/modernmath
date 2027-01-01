@@ -4,7 +4,7 @@
 The square matrices of a fixed size with entries in a C*-algebra $A$ form a C*-algebra. The norm of a matrix is its norm as an operator on
 the Hilbert module of the columns with entries in $A$. In general there is no formula for it in terms of the entries, but it lies between
 the largest norm and the sum of the norms of the entries. The positive matrices can be described by their entries. This is used in the
-theory of the completely positive maps ([](#sec-completely-positive)).
+theory of the [completely positive maps](#sec-completely-positive).
 
 This page contains the following statements.
 

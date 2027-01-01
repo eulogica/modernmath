@@ -29,6 +29,9 @@ are those of Definition~\ref{def:higher-frechet-derivatives}. Derivatives with r
 The variational equation is linear with coefficients that depend on the time. The integral curves of such an equation depend linearly on
 their initial values, so its evolution family consists of operators.
 
+That every initial value has exactly one solution is also in Theorem~\ref{thm:linear-ode-global-solutions}, and the propagator is that of
+Definition~\ref{def:propagator-linear-ode}.
+
 \begin{theorem}[Linear equations and their propagators]\label{thm:linear-time-dependent-equations}
 \uses{def:evolution-family, def:operator-norm, def:invertible-operator, def:banach-exponential, def:integral-between-two-points}
 Let $A\colon J\to B(E)$ be continuous. Then $(t,x)\mapsto A(t)x$ is a field over $J$ with the Lipschitz rate $t\mapsto\|A(t)\|$. Its
@@ -164,6 +167,11 @@ class $C^{k-1}$ on $J\times P$. Since $\partial_tg$ is of class $C^{k-1}$ too, $
 
 If the equation for $y(t,p)$ is differentiated formally with respect to $p$, a linear equation for the derivative results. The proof of the
 next theorem shows first that this equation has a solution $W$, and then that $W$ is the derivative.
+
+For equations whose right-hand side is defined on an open set, and whose solutions need not exist for all times, the derivatives with
+respect to the initial values and to a parameter are in Theorem~\ref{thm:differentiability-of-the-general-solution} and
+Corollary~\ref{cor:sensitivity-equation}. Here a Lipschitz condition gives solutions on the whole interval $J$, which may contain its end
+points.
 
 \begin{theorem}[Derivative with respect to parameters]\label{thm:derivative-with-respect-to-parameters}
 \uses{def:class-c0k, def:time-dependent-lipschitz-field}

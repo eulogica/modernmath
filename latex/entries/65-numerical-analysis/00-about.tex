@@ -14,8 +14,8 @@ extrapolation, the numerical summation of series, and the Euler--Maclaurin formu
 Monte Carlo methods, random numbers, stochastic differential equations, particle
 methods, and Markov chains.
 \item \href{https://modernmath.com/msc/65Dxx/}{65Dxx Numerical approximation and computational geometry (primarily algorithms)}:
-interpolation, splines, smoothing, computer-aided design, special functions, and
-numerical differentiation and integration.
+interpolation, splines, smoothing, Bézier curves and B-spline curves in computer-aided
+design, special functions, and numerical differentiation and integration.
 \item \href{https://modernmath.com/msc/65Exx/}{65Exx Numerical methods in complex analysis (potential theory, etc.)}:
 numerical methods in complex analysis, potential theory, and conformal mapping.
 \item \href{https://modernmath.com/msc/65Fxx/}{65Fxx Numerical linear algebra}: direct
@@ -55,8 +55,18 @@ complexity.
 applications of numerical analysis to the sciences.
 \end{itemize}
 
-The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+The theory of splines as functions of one variable, with interpolation and estimates of the error,
+is in the area Approximations and expansions (Page~\ref{sec:about-approximations-and-expansions}).
+
+\paragraph{Conventions.} Curves are maps from an interval of the real line to $\mathbb{R}^d$, and
+the numbers are exact: rounding errors are considered only where a page says so.
+
+\history
+
+According to Buss, automobile designers were the first to develop Bézier curves. De Casteljau worked on
+them at Citroën, and Bézier at Renault in the 1960s \cite[p.~155]{Buss2003}. The pages on Bézier curves and
+on B-spline curves follow the books of Buss and Agoston on computer graphics \cite{Buss2003},
+\cite{Agoston2005}. Their histories give the details.
 
 % formalisation-note
 

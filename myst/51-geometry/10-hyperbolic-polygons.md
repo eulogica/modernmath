@@ -94,7 +94,7 @@ $z\mapsto\pm(z-\eta)/(z-\xi)$ has a positive determinant.
 :::
 
 The following map puts the hyperbolic plane into the unit disc in such a way that lines become straight. Its image with the distance
-of $\mathbb{H}$ is the *Klein model* of the hyperbolic plane. Unlike the Poincaré disc ([](#sec-poincare-disc)), the Klein model does
+of $\mathbb{H}$ is the *Klein model* of the hyperbolic plane. Unlike the [Poincaré disc](#sec-poincare-disc), the Klein model does
 not show the angles of the hyperbolic plane as Euclidean angles.
 
 :::{prf:theorem} The Klein model

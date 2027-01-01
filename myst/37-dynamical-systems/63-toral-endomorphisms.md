@@ -233,6 +233,8 @@ The characters of the torus are the products of the functions $x_j\mapsto e^{2\p
 toral endomorphism is again a character, whose index is the image of the old one under the transposed matrix. So the action of the
 endomorphism on functions can be read off from Fourier series.
 
+For $d=1$ these are the Fourier series of the page [](#sec-fourier-series), where the functions have the period $2\pi$.
+
 :::{prf:definition} Characters and Fourier coefficients
 :label: def-characters-of-the-torus
 

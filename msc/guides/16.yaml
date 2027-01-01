@@ -35,8 +35,8 @@
   title: Modules, bimodules and ideals in associative algebras
   topics: semisimple modules and the Wedderburn–Artin theorem
   description: >-
-    Modules over associative rings: simple and semisimple modules, the Wedderburn–Artin
-    theorem, the density theorem, and invariant basis number.
+    Modules over associative rings: semisimple modules, the Wedderburn–Artin theorem, the
+    density theorem, bases, flat modules, and Morita equivalence.
   about:
     - >-
       The modules of a ring are its representations. A module is
@@ -52,14 +52,23 @@
       vector spaces. The [quotient](16-associative-rings/28-quotient-modules-and-projections)
       of a module by a submodule is on a page of its own.
     - >-
-      This sub-area is also for bimodules, ideals, projective, flat, and injective modules,
-      the decomposition of modules into direct sums, and module categories.
+      A module is [flat](16-associative-rings/31-flat-modules) if the tensor product with it
+      preserves injective maps, or, equivalently, if every linear relation in the module
+      follows from linear relations in the ring. The page defines the tensor product over an
+      associative ring, and it shows when a finitely generated flat module is projective.
+    - >-
+      Two rings are [Morita equivalent](16-associative-rings/32-morita-equivalence) if their
+      categories of modules are equivalent. For example, a ring is Morita equivalent to the
+      rings of square matrices over it.
+    - >-
+      This sub-area is also for ideals, projective and injective modules, and the
+      decomposition of modules into direct sums.
 16Exx:
   title: Homological methods in associative algebras
-  topics: von Neumann regular and unit-regular rings
+  topics: von Neumann regular rings and global dimension
   description: >-
-    Homological methods for associative rings in ModernMath: von Neumann regular rings,
-    unit-regular rings, and separative exchange rings.
+    Homological methods for associative rings: von Neumann regular and unit-regular rings,
+    separative exchange rings, and projective and global dimension.
   about:
     - >-
       In a [von Neumann regular ring](16-associative-rings/04-regular-rings) every element has
@@ -70,7 +79,14 @@
       [separative](16-associative-rings/23-separative-exchange-rings) if its finitely
       generated projective modules satisfy a weak form of cancellation.
     - >-
-      This sub-area is also for resolutions, homological dimension, \(K\)-theory, Tor and Ext,
+      The [projective dimension](16-associative-rings/33-global-dimension) of a module is the
+      least length of a resolution by projective modules, and the global dimension of a ring
+      is the supremum of these numbers over all its modules. For a semiprimary ring it can be
+      read off from the simple modules, and for the
+      [incidence algebra](16-associative-rings/34-global-dimension-of-incidence-algebras) of a
+      finite partially ordered set from the homology of the intervals of the set.
+    - >-
+      This sub-area is also for \(K\)-theory, Tor and Ext,
       derived categories, Hochschild and cyclic homology, and hereditary rings.
 16Gxx:
   title: Representation theory of associative rings and algebras
@@ -84,14 +100,18 @@
       ordered sets, and orders, representation type, and Auslander–Reiten sequences.
 16Hxx:
   title: Associative algebras and orders
-  topics: MSC2020 subjects
+  topics: orders in semisimple algebras
   description: >-
-    Separable algebras, such as quaternion and Azumaya algebras, and the orders in them: the
-    sub-area 16Hxx of MSC2020 and its subjects.
+    Associative algebras and orders: orders in semisimple algebras over the rational numbers,
+    their discriminants, and the maximal orders.
   about:
     - >-
-      This sub-area is for separable algebras, such as quaternion and Azumaya algebras, and
-      the orders in them.
+      An [order](16-associative-rings/36-orders-in-semisimple-algebras) in a finite-dimensional
+      algebra over the rational numbers is a subring generated, as an abelian group, by a basis
+      of the algebra. The integral group ring of a finite group is an example. The discriminant
+      of an order measures how far the order is from being maximal.
+    - >-
+      This sub-area is also for separable algebras, such as quaternion and Azumaya algebras.
 16Kxx:
   title: Division rings and semisimple Artin rings
   topics: division rings and the Brauer group
@@ -109,7 +129,9 @@
       A [central simple algebra](16-associative-rings/09-central-simple-algebras) over a field
       is a finite-dimensional simple algebra whose centre is this field, and it is a matrix
       algebra over a division algebra. The classes of these algebras form the Brauer group of
-      the field.
+      the field. The [reduced norm](16-associative-rings/35-reduced-norm) extends the
+      determinant of matrices to all these algebras. For the real quaternions it is the sum of
+      the squares of the four coordinates.
 16Lxx:
   title: Local rings and generalizations
   topics: MSC2020 subjects

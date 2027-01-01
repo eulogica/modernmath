@@ -134,7 +134,7 @@ and $\widehat{\mathbb{Z}}\cong\prod_p\mathbb{J}_p$.
 :::{prf:proposition} Profinite completions
 :label: prop-profinite-completion
 
-If a group $G$ is residually finite, its profinite topology is Hausdorff and
+If a group $G$ is residually finite ({prf:ref}`def-residually-finite`), its profinite topology is Hausdorff and
 the completion of $G$ in this topology is a profinite group. The compact
 topology of a profinite group is coarser than its profinite topology, and the
 two need not coincide.

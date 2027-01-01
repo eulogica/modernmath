@@ -78,6 +78,24 @@ NOTE_REF = re.compile(r"\w+~\\ref\{[^}]+\}")
 PLAIN = "readers see notes as plain text, so write formulas in Unicode, such as 2⁻ᴺ or xₙ₋₁"
 
 
+def located(info):
+    """Whether tools/locate.py found a declaration in its library's source: a record that
+    only the Lean extraction wrote has no file, and the sites could not link to its source."""
+    return info is not None and "file" in info
+
+
+def spelling_problems(links):
+    """Lean names that formal/links/ spells in two ways (`Foo.«structure»` and
+    `Foo.structure`, say): their records are filed under one spelling only."""
+    spelt = {}
+    for ls in links.values():
+        for l in ls:
+            for d in l["decls"]:
+                spelt.setdefault((l["source"], formal.name_parts(d)), set()).add(d)
+    return [f"formal/links: {', '.join(sorted(ways))} are one Lean name of {src}; spell it "
+            "in one way" for (src, _), ways in sorted(spelt.items()) if len(ways) > 1]
+
+
 def raw_tex(note):
     """The raw TeX in a text that the sites show as it is, with the words around it, or None.
     The site check at the end of the build refuses it too, but only half an hour later."""
@@ -159,7 +177,7 @@ def main():
             if sources[l["source"]].get("kind") == "lean":
                 for d in l["decls"]:
                     info = data.get(l["source"], {}).get("declarations", {}).get(d)
-                    if info is None:
+                    if not located(info):
                         problems.append(f"{where}: {d} was not located; run formal/tools/locate.py")
                     elif info.get("exported") is False:
                         problems.append(f"{where}: {d} is private to its file (module system), so "
@@ -168,6 +186,7 @@ def main():
                 for d in l["decls"]:
                     if d not in native_decls:
                         problems.append(f"{where}: {d} is not a declaration of formal/lean/ModernMath")
+    problems += spelling_problems(links)
     problems += upstream_problems(native)
     problems += lean_guards.problems()
     problems += pin_problems(sources)

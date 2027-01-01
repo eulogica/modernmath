@@ -80,7 +80,8 @@ def found(tex=TEX, myst=MYST):
             path = Path(tmp) / rel
             path.parent.mkdir(parents=True)
             path.write_text(text, encoding="utf-8")
-        with mock.patch.object(house_style.layout, "ROOT", Path(tmp)):
+        with mock.patch.object(house_style.layout, "ROOT", Path(tmp)), \
+             mock.patch.object(house_style, "WORKS_KNOWN", {"A", "B", "C", "E"}):
             return [(rule, words) for rule, _, _, words in house_style.check(STEM, NAMES)]
 
 
@@ -110,10 +111,20 @@ class HouseStyleTest(unittest.TestCase):
         self.assertEqual(found(cut), [("history", "no History")])
         self.assertEqual(found(TEX.replace(" \\cite{B};", ";"), MYST.replace(" {cite:p}`B`;", ";")),
                          [("history", "B is not cited in the History")])
+        # The box under the statement names the works of the other lines.
+        for line in ("\\origin{\\cite[Theorem~2.1]{A}; \\cite[p.~1]{E}}",
+                     "\\origin{\\cite[Theorem~2.1]{A}}\n\\otherhypotheses{\\cite[p.~1]{E} for groups}"):
+            self.assertEqual(found(TEX.replace("\\origin{\\cite[Theorem~2.1]{A}}", line)), [])
         self.assertEqual(found(myst=MYST.replace("; see also {cite}`C`", "")),
                          [("history", "the versions of the History cite different works: C")])
         self.assertEqual([r for r, _ in found(TEX.replace("Glimm proved", "\\begin{itemize}\\item Glimm proved"))],
                          ["history"])
+
+    def test_the_sources_of_a_statement_are_in_order(self):
+        self.assertEqual(found(TEX.replace("\\origin{", "\\flawed{\\cite[p.~1]{E}: no proof of (2)}\n\\origin{")),
+                         [("sources", "\\flawed: no work that reports the fault in E")])
+        self.assertEqual(found(TEX.replace("[Theorem~2.1]{A}", "[Theorem~2.1]{Z}")),
+                         [("sources", "\\origin: Z is not in the bibliography")])
 
     def test_a_title_says_what_the_statement_is_about(self):
         for title in ("Becker--Kechris", "Kechris", "Theorem~2.1", "Glimm, Theorem 4"):
@@ -140,7 +151,8 @@ class HouseStyleTest(unittest.TestCase):
                      "sets of Glimm, Effros, Gao or Vaught"):
             self.assertEqual(len(list(people.commas(house_style.words_of(text)))), 1, text)
         for text in ("a lemma of Gao, Becker, and Kechris", "a lemma of Becker and Kechris",
-                     "according to Gao, Becker and Kechris proved it", "for Borel sets, Becker and Kechris prove it"):
+                     "according to Gao, Becker and Kechris proved it",
+                     "According to Vaught and Gao, Becker and Kechris proved it", "for Borel sets, Becker and Kechris prove it"):
             self.assertEqual(list(people.commas(house_style.words_of(text))), [], text)
         self.assertEqual([r for r, _ in found(TEX.replace("a lemma of Gao", "a lemma of Gao, Becker and Kechris"),
                                               MYST.replace("a lemma of Gao", "a lemma of Gao, Becker and Kechris"))],

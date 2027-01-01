@@ -7,7 +7,7 @@ close to a unitary that normalises $B$. In a separable algebra this says that th
 automorphisms and the automorphisms that preserve $B$ generate a group that is closed for the
 uniform topology ({prf:ref}`thm-cp-nc-characterization`). Every Cartan subalgebra of a separable
 unital C*-algebra has the property ({prf:ref}`cor-cp-cartan-nc`); the proof uses the twisted
-groupoid of the Cartan pair ([](#sec-cartan-pairs)). A simple example is the standard diagonal
+groupoid of the [Cartan pair](#sec-cartan-pairs). A simple example is the standard diagonal
 $C(X)\otimes D_m$ of $C(X)\otimes M_m$ ({prf:ref}`prop-cp-split-homogeneous-nc`).
 
 The page measures more generally how a maximal abelian subalgebra sits among the
