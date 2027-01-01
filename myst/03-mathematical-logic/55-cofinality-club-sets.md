@@ -717,12 +717,21 @@ $\alpha>0$ of $S$. This is no more general: $S\setminus\{0\}$ is stationary if $
 
 % history
 
-The regularity of cardinals was investigated by Hausdorff (p. 35 of {cite}`Jech2003`). The
-systematic theory of linearly ordered sets of 1908 uses it, and there Hausdorff considered the
-possibility of a regular limit cardinal greater than $\aleph_0$ {cite:p}`Hausdorff1908`.
-Sierpiński and Tarski {cite:p}`SierpinskiTarski1930` and Zermelo {cite:p}`Zermelo1930` isolated
-in 1930 the inaccessible cardinals of {prf:ref}`def-regular-cardinal`, which are also called
-strongly inaccessible. Zermelo linked them with models of the axioms of set theory in which
+Hessenberg studied the cofinal subsets of a limit ordinal in his book of 1906. He showed that
+those of least order type have the type of an initial ordinal (§45, pp. 73–75 of
+{cite}`Hessenberg1906`), and that the limit of at most $\aleph_\gamma$ ordinals of cardinality at
+most $\aleph_\gamma$ has itself cardinality at most $\aleph_\gamma$, which is the regularity of
+$\aleph_{\gamma+1}$ (pp. 71, 82–83, and 108–109 of {cite}`Hessenberg1906`). Hausdorff's systematic theory of
+linearly ordered sets of 1908 has the word cofinal and the distinction between regular and singular
+initial ordinals and alephs (pp. 440–442 of {cite}`Hausdorff1908`). There Hausdorff proved that a
+linearly ordered set without greatest element is cofinal with exactly one regular initial ordinal,
+and considered the possibility of a regular limit cardinal greater than $\aleph_0$ (pp. 443–444 of
+{cite}`Hausdorff1908`). The word inaccessible was proposed by Kuratowski for the regular limit
+cardinals, as Sierpiński and Tarski report (p. 292 of {cite}`SierpinskiTarski1930`). They themselves
+{cite:p}`SierpinskiTarski1930` and Zermelo {cite:p}`Zermelo1930` isolated in 1930 the inaccessible
+cardinals of {prf:ref}`def-regular-cardinal`, which are also called strongly inaccessible; the
+definition of Sierpiński and Tarski includes $\aleph_0$ (p. 292 of {cite}`SierpinskiTarski1930`).
+Zermelo linked them with models of the axioms of set theory in which
 every set occurs at some layer of a hierarchy. Tarski discussed both notions of inaccessibility
 in 1938 and proposed an axiom by which there are arbitrarily large inaccessible cardinals
 {cite:p}`Tarski1938`.
@@ -732,15 +741,24 @@ König gave in 1904. It contains the inequality $\kappa<\kappa^{\aleph_0}$ for t
 $\kappa=\aleph_{\mu+\omega}$, and with it the result that the cardinality of the real numbers is
 not $\aleph_\omega$ {cite:p}`Konig1905`.
 
+Veblen considered closed sets of ordinals in 1908. He showed that they are the sets of values of the
+continuous increasing functions, and treated the fixed points of these functions and the
+intersections of decreasing families of closed sets (pp. 281–284 of {cite}`Veblen1908`).
+
 Stationary sets are implicit in Mahlo's work of 1911 on large cardinals {cite:p}`Mahlo1911`.
 Alexandroff and Urysohn proved in their memoir on compact spaces, printed in 1929, a theorem on
 regressive functions that is a precursor of Fodor's theorem {cite:p}`AlexandroffUrysohn1929`.
-Generalisations of it were given by Neumer in 1951 {cite:p}`Neumer1951` and by Fodor in 1955
-{cite:p}`Fodor1955`. Bloch defined stationary sets of ordinals in 1953 {cite:p}`Bloch1953`, and
-Fodor proved {prf:ref}`thm-fodor` in 1956 (Satz 2, p. 141 of {cite}`Fodor1956`). For these credits
-see p. 105 of {cite}`Jech2003`. Fodor deduced the theorem from a result on all limit ordinals of
-uncountable cofinality: a regressive function on a stationary set is bounded on a stationary subset
-(Satz 1, p. 141 of {cite}`Fodor1956`).
+Neumer generalised it in 1951: if the complement of a cofinal subset $M$ of a regular initial ordinal
+$\kappa>\omega$ contains no closed cofinal set, then every regressive function on $M$ is constant on
+a subset of $M$ of cardinality $\kappa$ (Satz 2, p. 257 of {cite}`Neumer1951`). Fodor gave another
+generalisation in 1955 {cite:p}`Fodor1955`. Bloch defined stationary sets of countable ordinals in 1953, by means of
+regressive functions, and characterised them by closed sets (p. 266 of {cite}`Bloch1953`); he noted
+that Neumer had already stated a part of his results, for the ordinals less than a regular initial
+ordinal (pp. 267–268 of {cite}`Bloch1953`). Fodor worked with the closed cofinal subsets and the
+stationary subsets of any limit ordinal (p. 140 of {cite}`Fodor1956`) and proved {prf:ref}`thm-fodor` in 1956 (Satz 2, p. 141 of {cite}`Fodor1956`). For
+these credits see p. 105 of {cite}`Jech2003` and p. 139 of {cite}`Fodor1956`. Fodor deduced the
+theorem from a result on all limit ordinals of uncountable cofinality: a regressive function on a
+stationary set is bounded on a stationary subset (Satz 1, p. 141 of {cite}`Fodor1956`).
 
 The text follows Jech's book {cite:p}`Jech2003`, in particular its chapter on closed unbounded
 and stationary sets (Chapter 8 of {cite}`Jech2003`). There the cofinality is defined for limit

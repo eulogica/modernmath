@@ -30,8 +30,12 @@ A family $(A_i)_{i\in I}$ may have repetitions. For $B\subseteq I$, the family $
 \emph{subfamily} of it.
 
 \begin{definition}[$\Delta$-system]\label{def:delta-system}
-\source{\cite[p.~85]{ErdosRado1960}; \cite[Definition~III.2.5]{Kunen2011};
-  \cite[Definition~9.17]{Jech2003}}
+\earliest{\cite[p.~85]{ErdosRado1960}}
+\origin{\cite[Definition~II.1.4]{Kunen1980}; \cite[Definition~III.2.5]{Kunen2011};
+  \cite[Definition~9.17]{Jech2003} for sets of finite sets}
+\othername{\cite[p.~85]{ErdosRado1960}: \emph{kernel} for the root;
+  \cite[Definition~II.1.4]{Kunen1980}: \emph{quasi-disjoint family};
+  \cite[Section~1]{AlweissLovettWuZhang2021}: \emph{sunflower}, with a \emph{kernel}}
 Let $(A_i)_{i\in I}$ be a family of sets and $R$ a set. The family $(A_i)_{i\in I}$ is a
 \emph{$\Delta$-system with root $R$} if $A_i\cap A_j=R$ for all $i,j\in I$ with $i\neq j$. A set
 $\mathcal{A}$ of sets is a $\Delta$-system if the family $(A)_{A\in\mathcal{A}}$ is one.
@@ -40,6 +44,9 @@ $\Delta$-systems are also called \emph{sunflowers}.
 
 \begin{proposition}[Properties of $\Delta$-systems]\label{prop:delta-system-basic}
 \uses{def:delta-system}
+\earliest{\cite[p.~90]{ErdosRado1960} for item (3)}
+\origin{\cite[pp.~166--167]{Kunen2011} for items (2) and (3), and
+  \cite[proof of Lemma~III.3.7, p.~174]{Kunen2011} for item (4)}
 Let $(A_i)_{i\in I}$ be a family of sets and $R$ a set.
 \begin{enumerate}
 \item If $(A_i)_{i\in I}$ is a $\Delta$-system with root $R$, so is each of its subfamilies. A family
@@ -71,7 +78,10 @@ $R=A_i\cap A_j\subseteq A_i$.
 
 \begin{lemma}[Pairwise disjoint subfamilies]\label{lem:disjoint-subfamily}
 \uses{def:regular-cardinal}
-\source{\cite[Lemma~III.2.6]{Kunen2011}}
+\otherhypotheses{\cite[pp.~140--141]{Marczewski1947} for $\kappa=\aleph_1$ and sets with the
+  same number of elements; \cite[Theorem~6, p.~25]{Shanin1948} and \cite[p.~167]{Kunen2011} for
+  sets with the same number of elements; \cite[proof of Lemma~13.2, p.~264]{Halbeisen2012} for
+  $\kappa=\aleph_1$}
 Let $\kappa$ be a regular cardinal and $(A_i)_{i\in I}$ a family of finite sets with
 $|I|\geq\kappa$. Suppose that $|\{i\in I:x\in A_i\}|<\kappa$ for every $x$. There is $B\subseteq I$
 with $|B|=\kappa$ such that the sets $A_i$, $i\in B$, are pairwise disjoint.
@@ -95,8 +105,11 @@ $B=\{i_\xi:\xi<\kappa\}$ has the required properties.
 
 \begin{theorem}[$\Delta$-system lemma for sets of the same size]\label{thm:delta-system-fixed-size}
 \uses{def:delta-system, def:regular-cardinal}
-\origin{\cite[Theorem~2]{Shanin1948}}
-\source{\cite[Lemma~III.2.6 and p.~167]{Kunen2011}; see also \cite[Theorem~I]{ErdosRado1960}}
+\earliest{\cite[Theorem~2, p.~24]{Shanin1948}, for a function whose values are the sets}
+\origin{\cite[Lemma~III.2.6 and p.~167]{Kunen2011}}
+\otherhypotheses{\cite[Theorem~I(ii), p.~86]{ErdosRado1960} for more than $a^b$ sets of
+  cardinality at most $b$, where $a\geq2$ and $b\geq1$ are cardinals that are not both finite,
+  with a $\Delta$-system of more than $a$ sets}
 Let $\kappa$ be a regular cardinal, for example $\aleph_0$, let $n\in\mathbb{N}$, and let
 $(A_i)_{i\in I}$ be a family of sets with exactly $n$ elements, where $|I|\geq\kappa$. There is
 $B\subseteq I$ with $|B|=\kappa$ such that $(A_i)_{i\in B}$ is a $\Delta$-system.
@@ -116,8 +129,14 @@ $A_i$, $i\in B$, are pairwise disjoint, and they form a $\Delta$-system with roo
 
 \begin{theorem}[$\Delta$-system lemma]\label{thm:delta-system-lemma}
 \uses{def:delta-system, def:regular-cardinal}
-\source{\cite[Lemma~III.2.6]{Kunen2011}; \cite[Theorem~II.1.6]{Kunen1980};
-  see also \cite[Theorem~I]{ErdosRado1960}}
+\earliest{\cite{Shanin1946}, according to \cite[Lemma~III.2.6 and p.~171]{Kunen2011}, where it
+  is proved}
+\origin{\cite[Theorem~II.1.6]{Kunen1980}, as a case of a theorem on sets of cardinality
+  less than a given infinite cardinal}
+\otherhypotheses{\cite[Theorem~2, p.~24]{Shanin1948} for sets with the same number of elements,
+  also for $\kappa=\aleph_0$; \cite[Theorem~I(ii), p.~86]{ErdosRado1960} for more than $a^b$ sets
+  of cardinality at most $b$, where $a\geq2$ and $b\geq1$ are cardinals that are not both
+  finite, with a $\Delta$-system of more than $a$ sets}
 Let $\kappa$ be a regular uncountable cardinal and $(A_i)_{i\in I}$ a family of finite sets with
 $|I|\geq\kappa$. There is $B\subseteq I$ with $|B|=\kappa$ such that $(A_i)_{i\in B}$ is a
 $\Delta$-system.
@@ -133,7 +152,9 @@ $(A_i)_{i\in I_n}$.
 
 \begin{lemma}[$\Delta$-system lemma for uncountable families]\label{lem:delta-system}
 \uses{def:delta-system}
-\source{\cite[Theorem~9.18]{Jech2003}; \cite[Theorem~II.1.5]{Kunen1980};
+\earliest{\cite{Shanin1946}, according to \cite[Theorem~9.18 and p.~123]{Jech2003}, where it is
+  proved}
+\origin{\cite[Theorem~II.1.5]{Kunen1980}; \cite[Lemma~13.2]{Halbeisen2012};
   \cite[Propositions~6.6.2 and~6.6.3]{Farah2026}}
 Let $(A_i)_{i\in I}$ be a family of finite sets with an uncountable index set $I$. There are an
 uncountable set $B\subseteq I$, a finite set $R$, and a number $n$ such that $A_i$ has $n$ elements
@@ -157,7 +178,11 @@ finite sets by itself.
 
 \begin{theorem}[$\Delta$-systems and functions]\label{thm:delta-system-agreement}
 \uses{def:delta-system, def:regular-cardinal}
-\source{\cite[Lemma~VII.5.4]{Kunen1980}; \cite[Lemma~14.35]{Jech2003}}
+\otherhypotheses{\cite[proof of Lemma~VII.8.7, p.~231]{Kunen1980} for functions on finite
+  subsets of $\kappa\times\omega$ with $f(\alpha,n)<\alpha$; \cite[proof of
+  Lemma~VII.5.4]{Kunen1980} and \cite[proof of Lemma~14.35]{Jech2003} for $\kappa=\aleph_1$ and
+  values in a countable set; \cite[Proposition~6.6.4]{Farah2026} for $\kappa=\aleph_1$, values in
+  a countable set, and a stationary set of indices}
 Let $\kappa$ be a regular uncountable cardinal, $(A_i)_{i\in I}$ a family of finite sets with
 $|I|\geq\kappa$, and $X=\bigcup_{i\in I}A_i$. For every $x\in X$ let $Y_x$ be a set with
 $|Y_x|<\kappa$, and for every $i\in I$ let $f_i$ be a function with domain $A_i$ such that
@@ -186,7 +211,8 @@ Proposition~\ref{prop:delta-system-basic}(4) applies to the subfamily $(A_i)_{i\
 \begin{example}[The hypotheses of the $\Delta$-system lemma]\label{ex:delta-system-hypotheses}
 \uses{def:delta-system, thm:delta-system-lemma, thm:delta-system-fixed-size, def:regular-cardinal,
   def:cofinality}
-\source{\cite[p.~167 and Exercise~III.2.7]{Kunen2011}}
+\origin{\cite[p.~167 and Exercise~III.2.7]{Kunen2011}}
+\otherhypotheses{\cite[Exercise~II.2, p.~86]{Kunen1980} for $\kappa=\aleph_\omega$, item (2)}
 The hypotheses on $\kappa$ in the $\Delta$-system lemma cannot be dropped.
 \begin{enumerate}
 \item Let $A_n=\{0,\dots,n-1\}$ for $n\in\mathbb{N}$. If $l<m<n$, then $A_l\cap A_m=A_l$ and
@@ -219,6 +245,15 @@ terms of functions whose values are finite sets with the same number of elements
 among those contained in $\kappa$ of the sets \cite[pp.~32 and~33]{Shanin1948}. A more general theorem
 covers all infinite cardinals, also the singular ones \cite[Theorem~1]{Shanin1948}. Shanin uses these
 theorems to study the calibres of products of topological spaces \cite[p.~6]{Shanin1948}.
+
+Marczewski studied products of topological spaces in a paper of 1947, whose main results he had
+presented in Lwów in May 1941 \cite[p.~127]{Marczewski1947}. He proved that a product has property
+(K) if and only if each factor has it; the property says that every uncountable family of open sets that
+are not empty has an uncountable subfamily whose members meet in pairs. The proof does not state a
+lemma on $\Delta$-systems, but it distinguishes the same two cases as that of
+Theorem~\ref{thm:delta-system-fixed-size}, for $\kappa=\aleph_1$: an index belongs to uncountably many of
+the given finite sets of indices, or pairwise disjoint sets are chosen among them by transfinite
+recursion \cite[pp.~128, 130, and~139--141]{Marczewski1947}.
 
 Erd\H{o}s and Rado studied $\Delta$-systems of sets of any cardinality in
 1960, for families that may have repetitions; they call the root the kernel
