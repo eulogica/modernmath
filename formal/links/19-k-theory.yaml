@@ -189,6 +189,28 @@ lem:lifting-of-idempotents:
       lifted is an element of its image.
     checked: 2026-12-25
 
+prop:projective-modules-and-idempotent-matrices:
+  - decl: [LinearMap.IsIdempotentElem.isCompl, LinearMap.IsIdempotentElem.ker_eq_range_one_sub]
+    match: partial
+    note: >-
+      The decomposition in (1), for an idempotent endomorphism p of any
+      module over a ring: the module is the direct sum of the image and
+      the kernel of p, and the kernel is the image of 1 - p. Here p is
+      multiplication by e on the columns, which is linear over the
+      opposite ring.
+    checked: 2026-12-29
+  - decl: [IsIdempotentElem.mem_range_mulVecBilin_iff, IsIdempotentElem.projective_range_mulVecBilin, Matrix.finite_range_mulVecBilin, Module.Finite.exists_linearEquiv_range_mulVecBilin, Matrix.nonempty_linearEquiv_range_mulVecBilin_iff, Matrix.idempotentEquivalent_iff_exists_mul_eq, Matrix.rangeMulVecBilinFromBlocksEquiv, IsIdempotentElem.fromBlocks_zero₁₂_zero₂₁]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1), (2) and (3), except the decomposition of Rⁿ in (1), over
+      any semiring. Right modules are modules over the opposite ring, and
+      eRⁿ is the image of the multiplication by e on the columns. Part
+      (2) is given by the fifth and the sixth declaration together. In
+      part (3) the seventh declaration is the isomorphism, and the last
+      one says that the block sum of e and f is idempotent.
+    checked: 2026-12-29
+
 prop:products-of-transitive-g-sets:
   - decl: [TauCeti.doubleCosetQuotientEquivOrbitRelQuotient, TauCeti.doubleCosetEquivOrbitQuotient]
     source: tauceti
