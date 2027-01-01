@@ -476,13 +476,14 @@ $v(\alpha)=1$ for every $\alpha$ with $\Delta\vdash\alpha$.
 
 % history
 
-Glivenko stated in 1929 thirteen axioms for the propositional logic of Brouwer, and proved that the double
-negation of every classically provable propositional formula is provable in this logic
+Glivenko stated in 1929 thirteen axioms for the propositional logic of Brouwer, nine of them taken from a note
+that the same author published in 1928, and proved that the double negation of every classically provable
+propositional formula is provable in this logic
 (pp. 183–188 of {cite}`Glivenko1929`). The thirteen axioms are valid in every Heyting algebra, and (A1) to (A10) can be
-derived from them, so they give the same derivable formulas as {prf:ref}`def-intuitionistic-calculus`. Two
-of them, $p\to(q\to p)$ and $\neg q\to(q\to p)$, were suggested by Heyting
-(p. 185, first footnote of {cite}`Glivenko1929`), who published a formal system of intuitionistic logic in 1930
-{cite:p}`Heyting1930`. Tarski calls this system the first for the intuitionistic calculus
+derived from them, so they give the same derivable formulas as {prf:ref}`def-intuitionistic-calculus`.
+Glivenko credits Heyting with showing that two of them, $p\to(q\to p)$ and $\neg q\to(q\to p)$, are suitable
+for this logic (p. 185, first footnote of {cite}`Glivenko1929`). Heyting published a formal system of intuitionistic
+logic in 1930 {cite:p}`Heyting1930`. Tarski calls this system the first for the intuitionistic calculus
 (p. 133, note 4 of {cite}`Tarski1938Topologie`).
 
 The interpretation of the formulas by open sets was found in the second half of the 1930s, by Stone
