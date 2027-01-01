@@ -123,6 +123,9 @@ project:
     - file: 44-integral-transforms/index.md
       children:
         - pattern: 44-integral-transforms/[0-9]*.md
+    - file: 45-integral-equations/index.md
+      children:
+        - pattern: 45-integral-equations/[0-9]*.md
     - file: 46-functional-analysis/index.md
       children:
         - pattern: 46-functional-analysis/[0-9]*.md
@@ -165,15 +168,48 @@ project:
     - file: 68-computer-science/index.md
       children:
         - pattern: 68-computer-science/[0-9]*.md
+    - file: 70-particle-mechanics/index.md
+      children:
+        - pattern: 70-particle-mechanics/[0-9]*.md
+    - file: 74-deformable-solids/index.md
+      children:
+        - pattern: 74-deformable-solids/[0-9]*.md
+    - file: 76-fluid-mechanics/index.md
+      children:
+        - pattern: 76-fluid-mechanics/[0-9]*.md
+    - file: 78-optics-electromagnetism/index.md
+      children:
+        - pattern: 78-optics-electromagnetism/[0-9]*.md
+    - file: 80-thermodynamics/index.md
+      children:
+        - pattern: 80-thermodynamics/[0-9]*.md
     - file: 81-quantum-theory/index.md
       children:
         - pattern: 81-quantum-theory/[0-9]*.md
+    - file: 82-statistical-mechanics/index.md
+      children:
+        - pattern: 82-statistical-mechanics/[0-9]*.md
+    - file: 83-relativity/index.md
+      children:
+        - pattern: 83-relativity/[0-9]*.md
+    - file: 85-astronomy-astrophysics/index.md
+      children:
+        - pattern: 85-astronomy-astrophysics/[0-9]*.md
+    - file: 86-geophysics/index.md
+      children:
+        - pattern: 86-geophysics/[0-9]*.md
     - file: 90-operations-research/index.md
       children:
         - pattern: 90-operations-research/[0-9]*.md
     - file: 91-game-theory-economics/index.md
       children:
         - pattern: 91-game-theory-economics/[0-9]*.md
+    - file: 92-biology/index.md
+      children:
+        - pattern: 92-biology/[0-9]*.md
+    - file: 93-systems-control/index.md
+      children:
+        - pattern: 93-systems-control/[0-9]*.md
     - file: 94-information-and-communication-theory/index.md
       children:
         - pattern: 94-information-and-communication-theory/[0-9]*.md

@@ -19295,3 +19295,15 @@ M0BN thm:minkowski-second-theorem-euclidean
 M0BO lem:lattice-points-in-balls
 M0BP sec:examples-of-determinants-of-subgroups
 M0BQ ex:determinants-of-subgroups-of-lattices
+ZM00 sec:about-integral-equations
+ZN00 sec:about-particle-mechanics
+ZO00 sec:about-deformable-solids
+ZP00 sec:about-fluid-mechanics
+ZQ00 sec:about-optics-electromagnetism
+ZR00 sec:about-thermodynamics
+ZS00 sec:about-statistical-mechanics
+ZT00 sec:about-relativity
+ZU00 sec:about-astronomy-astrophysics
+ZV00 sec:about-geophysics
+ZW00 sec:about-biology
+ZX00 sec:about-systems-control
