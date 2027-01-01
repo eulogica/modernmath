@@ -4,8 +4,9 @@
 A cardinal measures the size of a set: two sets have the same cardinality when there is a
 bijection between them. As every set can be well-ordered, every set is in bijection with an
 ordinal, and the cardinality of a set is the least such ordinal. Cardinals are therefore certain
-ordinals, and they are compared as ordinals; the Schröder–Bernstein theorem says that this
-comparison is the one given by injective functions. This page proves that theorem without the
+ordinals, and they are compared as ordinals: a set has an injective function into another if and
+only if its cardinality is at most that of the other. The Schröder–Bernstein theorem says that
+injective functions in both directions give a bijection. This page proves that theorem without the
 axiom of choice ({prf:ref}`thm-schroeder-bernstein`), defines cardinality
 ({prf:ref}`def-cardinality` and {prf:ref}`prop-cardinality-basic`), shows that the cardinals are
 well-ordered ({prf:ref}`thm-cardinal-comparability`), and introduces the sum, the product, and
@@ -77,9 +78,10 @@ $\alpha<\kappa$. Cardinals are compared as ordinals, by $\leq$ and $<$.
 
 A set is *finite* if it is equinumerous with some $n\in\mathbb{N}$, and
 *infinite* otherwise; it is *countable* if it is finite or equinumerous
-with $\mathbb{N}$, and *uncountable* otherwise. A cardinal is finite, infinite,
-countable, or uncountable if it is so as a set. The cardinality of $\mathbb{N}$ is
-$\aleph_0$.
+with $\mathbb{N}$, and *uncountable* otherwise. Elsewhere *countable* sometimes
+means equinumerous with $\mathbb{N}$, and the sets called countable here are then
+called *at most countable*. A cardinal is finite, infinite, countable, or uncountable if
+it is so as a set. The cardinality of $\mathbb{N}$ is $\aleph_0$.
 :::
 
 :::{prf:proposition}
@@ -720,46 +722,53 @@ It is also used to choose a point in each fibre of a surjective function
 ({prf:ref}`prop-cardinality-basic`(2)), to choose a bijection for each member
 of a family of sets ({prf:ref}`prop-cardinality-set-operations`(3) and (4)) and
 in the proof that an infinite set has a countable infinite subset
-({prf:ref}`prop-finite-cardinals`(2)). The countability of a
-countable union of countable sets ({prf:ref}`prop-countable-sets`(4)) cannot be
-proved without the axiom of choice.
+({prf:ref}`prop-finite-cardinals`(2)). The countability of a countable union of
+countable sets ({prf:ref}`prop-countable-sets`(4)) follows already from the axiom of
+choice for countable families of sets. If Zermelo–Fraenkel set theory is consistent,
+it cannot be proved there without some form of the axiom of choice.
 :::
 
 % history
 
 The comparison of infinite sets by means of bijections is the starting point of Cantor's theory
-of sets. Cantor's paper of 1874 contains the proof that the real numbers cannot be enumerated,
-and a proof, due to Dedekind, that the algebraic numbers can {cite:p}`Cantor1874`. In 1878
-Cantor showed that the points of the line and those of a space of $n$ dimensions correspond to
-each other one to one {cite:p}`Cantor1878`. {prf:ref}`thm-cantor-cardinality` is from a short
-paper of 1892, which introduced the diagonal argument and treated, instead of the subsets of a
-set, the functions on it with two values. It states the theorem for every set, and proves it for
-the interval $[0,1]$ (p. 77 of {cite}`Cantor1892`). The calculus of cardinals was set out in
-1895, with their order, their sums, products, and powers, and the notation $\aleph_0$
-{cite:p}`Cantor1895`.
+of sets. Cantor proved in 1874 that the real algebraic numbers can be enumerated and that the real
+numbers cannot {cite:p}`Cantor1874`. In 1878 Cantor showed that the points of the line and those of
+a space of $n$ dimensions correspond to each other one to one {cite:p}`Cantor1878`. The same paper
+states, without a proof, that an infinite subset of a countable set is equinumerous with
+$\mathbb{N}$, and so is the union of a finite or countable family of sets that are equinumerous with
+$\mathbb{N}$ (p. 243 of {cite}`Cantor1878`). The diagonal argument is in a short paper of 1892,
+which uses it to show that for every set there is a set of greater cardinality. It carries the
+argument out for the interval $[0,1]$ and the set of the functions on it with two values, and says
+that the principle extends to the general case (p. 77 of {cite}`Cantor1892`). Borel gave the
+argument for the functions with two values on an arbitrary set ({prf:ref}`thm-cantor-cardinality`)
+in 1898 (pp. 107–108 of {cite}`Borel1898`). The calculus of cardinals was set out in 1895, with
+their order, their sums, products, and powers, and the notation $\aleph_0$ {cite:p}`Cantor1895`.
 
 Cantor stated there, without a direct proof, that two sets are equinumerous if each of them is
-equinumerous with a subset of the other. Dedekind had found a proof in 1887 and did not publish it.
-The first correct proof in print is that of Bernstein, in Borel's book of 1898 (pp. 103–106 of
-{cite}`Borel1898`). Schröder published a proof in the same year {cite:p}`Schroeder1898`. Korselt
-found a gap in it: the proof forms two decreasing sequences of sets and takes for granted that their
-intersections are equinumerous with the terms of the sequences, which can fail. Schröder agreed in a
-letter of 1902, and Korselt's note, with another proof, appeared in 1911 (pp. 294–296 of
-{cite}`Korselt1911`). The theorem is named after Cantor and Bernstein or after Schröder and
-Bernstein. Banach gave a more general form of it in 1924 {cite:p}`Banach1924`, and Knaster showed in
-1928 how to obtain such results from theorems on monotone functions of sets {cite:p}`Knaster1928`.
-The proof of {prf:ref}`thm-schroeder-bernstein` in the text is of this last kind.
+equinumerous with a subset of the other (§2, p. 484 of {cite}`Cantor1895`). Dedekind had found a
+proof in 1887, which appeared in print only in the collected works (p. 1 of {cite}`Sieg2019`).
+Borel's book of 1898 has the proof that Bernstein had given in Cantor's seminar, modified by Borel
+so as to avoid the transfinite numbers (pp. 103–106 of {cite}`Borel1898`). Schröder published a
+proof in the same year {cite:p}`Schroeder1898`. Korselt found a gap in it: the proof forms two
+decreasing sequences of sets and takes for granted that their intersections are equinumerous with
+the terms of the sequences, which can fail. Schröder agreed in a letter of 1902, and Korselt's note,
+with another proof, appeared in 1911 (pp. 294–296 of {cite}`Korselt1911`). The theorem is named
+after Cantor and Bernstein or after Schröder and Bernstein. Banach gave a more general form of it in
+1924 {cite:p}`Banach1924`, and Knaster showed in 1928 how to obtain such results from theorems on
+monotone functions of sets {cite:p}`Knaster1928`. The proof of {prf:ref}`thm-schroeder-bernstein` in
+the text is of this last kind.
 
 König's theorem comes from an attempt on the continuum problem. In a lecture to the congress in
-Heidelberg in 1904 König proved that the sum of a strictly increasing sequence of cardinals is
-smaller than its product {cite:p}`Konig1905`; {prf:ref}`thm-koenig-sum-product` is the form for
-arbitrary families, which Zermelo proved in 1908 (no. 33, p. 277 of {cite}`Zermelo1908`). That any
-two sets are comparable was asserted by Cantor and follows from the well-ordering theorem, which
-Zermelo proved in 1904 {cite:p}`Zermelo1904`. Hartogs showed in 1915 that conversely the
-comparability of all sets implies that every set can be well-ordered {cite:p}`Hartogs1915`. The
-definition of a cardinal as an ordinal rests on that of the ordinals by von Neumann
-{cite:p}`vonNeumann1923`, who gave it in 1928, with the proof that every set is equinumerous with
-exactly one cardinal (pp. 385–386 of {cite}`vonNeumann1928Induktion`).
+Heidelberg in 1904 König proved that the sum of a strictly increasing sequence of infinite cardinals
+is smaller than its product (pp. 178–179 of {cite}`Konig1905`). {prf:ref}`thm-koenig-sum-product` is
+the form for arbitrary families. Zermelo reported having communicated it to the Mathematical
+Society in Göttingen at the end of 1904, and published the proof in 1908 (no. 33, pp. 277–279 of
+{cite}`Zermelo1908`). That any two sets are comparable was asserted by Cantor and follows from the
+well-ordering theorem, which Zermelo proved in 1904 {cite:p}`Zermelo1904`. Hartogs showed in 1915
+that conversely the comparability of all sets implies that every set can be well-ordered
+{cite:p}`Hartogs1915`. The definition of a cardinal as an ordinal rests on that of the ordinals by
+von Neumann {cite:p}`vonNeumann1923`, who gave it in 1928, with the proof that every set is
+equinumerous with exactly one cardinal (pp. 385–386 of {cite}`vonNeumann1928Induktion`).
 
 The definitions and most of the results follow Chapters 3 and 5 of Jech's book
 {cite:p}`Jech2003`, where {prf:ref}`thm-schroeder-bernstein` is called the Cantor–Bernstein
