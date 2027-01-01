@@ -204,8 +204,10 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
      record. Keep links that pass through the university's proxy out of the repository.
 
    A work counts as **readable** if its full text can be read in one of these places;
-   the page cites the exact place in the version that was read. Unauthorised copies,
-   previews, and works that can only be borrowed do not count.
+   the page cites the exact place in the version that was read. A complete file in
+   Zotero counts wherever it came from, and its source need not be checked. Online,
+   unauthorised copies do not count: do not search for them, download them, or link to
+   them. Previews, and works that can only be borrowed, do not count either.
    A work a page needs but whose full text is not readable (no such copy online or
    through the university, and in Zotero no file, or only a DjVu file, a PDF that Zotero
    has not indexed, or an incomplete scan) goes in `ledger/modernmath.bib`, the single
