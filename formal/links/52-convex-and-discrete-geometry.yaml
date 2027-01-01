@@ -814,3 +814,139 @@ lem:twisted-moments-uniform:
       The inequality 2 / π * x ≤ sin x for 0 ≤ x ≤ π / 2, which the proof uses for s = 0. The declaration says nothing about the
       integral F(a, s) or about its bounds.
     checked: 2026-12-29
+
+def:relative-interior:
+  - decl: [intrinsicInterior, intrinsicFrontier]
+    match: general
+    note: >-
+      The intrinsic interior and the intrinsic frontier of a subset of an affine space with a topology, over any ring. Relatively open sets have no name there.
+    checked: 2026-12-31
+  - decl: TauCeti.mem_intrinsicInterior_iff_eventually
+    source: tauceti
+    match: related
+    note: >-
+      The description of the points of the relative interior by neighbourhoods in the ambient space, which the page gives after the definition.
+    checked: 2026-12-31
+
+prop:properties-of-the-relative-interior:
+  - decl: [interior_subset_intrinsicInterior, intrinsicInterior_subset, intrinsicInterior_prod_eq, ContinuousAffineEquiv.intrinsicInterior_image, ContinuousAffineEquiv.intrinsicFrontier_image, closure_sdiff_intrinsicInterior, isClosed_intrinsicFrontier]
+    match: partial
+    note: >-
+      The inclusions of item (2), items (4) and (5), and from item (6) the formula for the relative boundary and that it is closed if the affine span is closed. Item (1), the equality in item (2), and the statements of item (6) on the affine span and on the closure are not in these declarations.
+    checked: 2026-12-31
+  - decl: TauCeti.intrinsicInterior_mono_of_affineSpan_eq
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), over any ring.
+    checked: 2026-12-31
+
+prop:extension-beyond-relative-interior-points:
+  - decl: [TauCeti.eventually_add_smul_mem_of_mem_intrinsicInterior, TauCeti.eq_zero_of_nonneg_of_mem_intrinsicInterior]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is item (1), with a vector of the direction of the affine span in place of x - y, and the second one is item (2).
+    checked: 2026-12-31
+
+thm:segments-into-the-relative-interior:
+  - decl: Convex.openSegment_intrinsicInterior_intrinsicClosure_subset_intrinsicInterior
+    match: general
+    note: >-
+      For a convex set in a topological vector space over a field with a partial order, which needs no topology. The open segment does not contain the end point x, which the page includes for t = 0. The closure in the affine span is the intrinsic closure.
+    checked: 2026-12-31
+
+thm:existence-of-relative-interior-points:
+  - decl: [Set.Nonempty.intrinsicInterior, intrinsicInterior_nonempty]
+    match: partial
+    note: >-
+      The first statement, that a nonempty convex set has relatively interior points. The declarations do not name such points.
+    checked: 2026-12-31
+  - decl: AffineIndependent.mem_intrinsicInterior_convexHull_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The last statement, on the convex hull of affinely independent points, in any real normed space.
+    checked: 2026-12-31
+
+cor:characterisation-of-relative-interior-points:
+  - decl: TauCeti.exists_mem_and_mem_openSegment_of_mem_intrinsicInterior
+    source: tauceti
+    match: partial
+    note: >-
+      The condition is necessary, for any subset of a real topological vector space. The converse is not in this declaration.
+    checked: 2026-12-31
+
+thm:relative-interior-of-an-intersection:
+  - decl: TauCeti.intrinsicInterior_inter
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for convex subsets of a real normed space.
+    checked: 2026-12-31
+
+prop:convex-subsets-and-relative-interior:
+  - decl: TauCeti.intrinsicInterior_mono_of_inter_intrinsicInterior_nonempty
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), in any real normed space, and for subsets D that need not be convex.
+    checked: 2026-12-31
+  - decl: TauCeti.finrank_vectorSpan_lt_of_disjoint_intrinsicInterior
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), under the weaker hypothesis that the relative interiors of D and C are disjoint.
+    checked: 2026-12-31
+
+prop:relative-interior-of-a-polyhedron:
+  - decl: TauCeti.mem_intrinsicInterior_iff_forall_lt
+    source: tauceti
+    match: general
+    note: >-
+      For a set that is given in its affine span by finitely many continuous affine inequalities, in a real topological vector space.
+    checked: 2026-12-31
+
+prop:relative-boundary-of-a-compact-convex-set:
+  - decl: IsCompact.exists_lineMap_mem_intrinsicFrontier
+    source: tauceti
+    match: related
+    note: >-
+      On the ray from a point p of a compact set through another point x of the set there is a point of the relative boundary at x or beyond x. Applied to the two rays on a line it gives the end points a and b of the proposition.
+    checked: 2026-12-31
+
+def:delone-set:
+  - decl: Delone.DeloneSet
+    match: definition
+    note: >-
+      A structure that consists of a subset of a metric space together with a chosen radius of separation and a chosen covering radius. On the page the radii are only required to exist, so a Delone set is a set that underlies such a structure.
+    checked: 2026-12-31
+
+prop:properties-of-delone-sets:
+  - decl: Delone.DeloneSet.eq_of_mem_ball
+    match: partial
+    note: >-
+      Item (1), for open balls in place of closed balls.
+    checked: 2026-12-31
+
+thm:existence-of-delone-sets:
+  - decl: Metric.IsCover.of_maximal_isSeparated
+    match: partial
+    note: >-
+      A maximal ε-separated subset of a set is an ε-net for it. The existence of maximal sets is not in this declaration.
+    checked: 2026-12-31
+
+prop:images-of-delone-sets:
+  - decl: [Delone.DeloneSet.mapBilipschitz, Delone.DeloneSet.mapIsometry]
+    match: same
+    note: >-
+      The image of a Delone set under a bijection with the two Lipschitz conditions, with the same constants. A surjective antilipschitz map of metric spaces is a bijection.
+    checked: 2026-12-31
+
+def:voronoi-cell:
+  - decl: TauCeti.strictVoronoiCell
+    source: tauceti
+    match: related
+    note: >-
+      The strict cells, of the points that are nearer to one centre than to every other centre, for a family of centres in a pseudometric space. The page defines the cells with weak inequalities.
+    checked: 2026-12-31

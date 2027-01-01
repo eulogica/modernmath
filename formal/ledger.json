@@ -67058,6 +67058,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousAffineEquiv.intrinsicFrontier_image",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAffineEquiv.intrinsicInterior_image",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousAlternatingMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Alternating/Basic.lean",
@@ -72730,6 +72756,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.openSegment_intrinsicInterior_intrinsicClosure_subset_intrinsicInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "thm:segments-into-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.radon_partition",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Radon.lean",
@@ -74569,6 +74608,58 @@
   "line": 44,
   "labels": [
    "thm:order-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Delone.DeloneSet",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean",
+  "kind": "structure",
+  "line": 66,
+  "labels": [
+   "def:delone-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Delone.DeloneSet.eq_of_mem_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:properties-of-delone-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Delone.DeloneSet.mapBilipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean",
+  "kind": "def",
+  "line": 148,
+  "labels": [
+   "prop:images-of-delone-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Delone.DeloneSet.mapIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/AperiodicOrder/Delone/Basic.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "prop:images-of-delone-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -164801,7 +164892,8 @@
   "kind": "lemma",
   "line": 100,
   "labels": [
-   "prop:maximal-separated-sets"
+   "prop:maximal-separated-sets",
+   "thm:existence-of-delone-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -217657,6 +217749,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.Nonempty.intrinsicInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 477,
+  "labels": [
+   "thm:existence-of-relative-interior-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.OrdConnected",
   "source": "mathlib",
   "file": "Mathlib/Order/Interval/Set/Defs.lean",
@@ -257477,6 +257582,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "closure_sdiff_intrinsicInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 415,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "closure_submonoidClosure_eq_closure_subgroupClosure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/SubmonoidClosure.lean",
@@ -268181,6 +268299,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "interior_subset_intrinsicInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "interior_univ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Closure.lean",
@@ -268682,6 +268813,71 @@
   "line": 1070,
   "labels": [
    "lem:increments-bounded-by-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intrinsicFrontier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intrinsicInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intrinsicInterior_nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 490,
+  "labels": [
+   "thm:existence-of-relative-interior-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intrinsicInterior_prod_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intrinsicInterior_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
   ],
   "sha256": null,
   "group": 2,
@@ -269296,6 +269492,19 @@
   "labels": [
    "prop:initial-topologies",
    "prop:subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_intrinsicFrontier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
   ],
   "sha256": null,
   "group": 2,
@@ -286864,7 +287073,8 @@
   "kind": "theorem",
   "line": 84,
   "labels": [
-   "prop:closed-and-open-simplices"
+   "prop:closed-and-open-simplices",
+   "thm:existence-of-relative-interior-points"
   ],
   "sha256": null,
   "group": 2,
@@ -302786,6 +302996,19 @@
   "line": 85,
   "labels": [
    "cor:polytope-convex-hull-of-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_lineMap_mem_intrinsicFrontier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:relative-boundary-of-a-compact-convex-set"
   ],
   "sha256": null,
   "group": 2,
@@ -368838,6 +369061,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eq_zero_of_nonneg_of_mem_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:extension-beyond-relative-interior-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eq_zero_of_sum_eval_mul_cexp_eq_zero_of_injOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/SpecialFunctions/Exp/ExponentialPolynomial.lean",
@@ -369107,6 +369343,19 @@
   "line": 336,
   "labels": [
    "cor:hypersurface-sections-as-hyperplane-sections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eventually_add_smul_mem_of_mem_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "prop:extension-beyond-relative-interior-points"
   ],
   "sha256": null,
   "group": 2,
@@ -370391,6 +370640,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_mem_and_mem_openSegment_of_mem_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "cor:characterisation-of-relative-interior-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_mem_closedBall_prod_eq_zero_of_inner_nonneg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/PoincareMiranda.lean",
@@ -371648,6 +371910,7 @@
   "kind": "theorem",
   "line": 267,
   "labels": [
+   "prop:convex-subsets-and-relative-interior",
    "prop:faces-of-a-polyhedron"
   ],
   "sha256": null,
@@ -374966,6 +375229,45 @@
   "line": 141,
   "labels": [
    "prop:potential-sphere-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.intrinsicInterior_inter",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 527,
+  "labels": [
+   "thm:relative-interior-of-an-intersection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.intrinsicInterior_mono_of_affineSpan_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:properties-of-the-relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.intrinsicInterior_mono_of_inter_intrinsicInterior_nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 515,
+  "labels": [
+   "prop:convex-subsets-and-relative-interior"
   ],
   "sha256": null,
   "group": 2,
@@ -379056,6 +379358,32 @@
   "line": 182,
   "labels": [
    "thm:kleinian-dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_intrinsicInterior_iff_eventually",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "def:relative-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_intrinsicInterior_iff_forall_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/Boundary.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:relative-interior-of-a-polyhedron"
   ],
   "sha256": null,
   "group": 2,
@@ -384239,6 +384567,19 @@
   "line": 294,
   "labels": [
    "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.strictVoronoiCell",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Euclidean/StrictVoronoi.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:voronoi-cell"
   ],
   "sha256": null,
   "group": 2,

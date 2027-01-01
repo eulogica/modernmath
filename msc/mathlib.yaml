@@ -1200,6 +1200,8 @@
   - Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean
 52C22:
   - Mathlib/Combinatorics/Tiling
+52C23:
+  - Mathlib/Analysis/AperiodicOrder
 53B05:
   - Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Torsion.lean
   - Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean

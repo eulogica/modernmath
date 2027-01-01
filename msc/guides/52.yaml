@@ -20,7 +20,10 @@
       homomorphism from a lattice to the circle group is given by the inner product with a
       vector, and one asks for a
       [small vector](52-convex-and-discrete-geometry/09-characters-of-a-lattice-and-small-vectors)
-      with this property.
+      with this property. A
+      [Delone set](52-convex-and-discrete-geometry/12-delone-sets) is a set of points that are
+      neither too close to each other nor too far apart, as in a lattice, but it need not have
+      periods.
 52Axx:
   title: General convexity
   topics: convex sets, convex functions, and Brunn–Minkowski
@@ -33,7 +36,10 @@
       convex, so every set has a convex hull, the smallest convex set that contains it. By
       [Carathéodory's theorem](52-convex-and-discrete-geometry/02-caratheodory-radon-helly)
       every point of the convex hull of a set in a space of dimension \(d\) is a convex
-      combination of at most \(d+1\) points of the set.
+      combination of at most \(d+1\) points of the set. In a space of finite dimension every
+      nonempty convex set has a nonempty
+      [relative interior](52-convex-and-discrete-geometry/11-relative-interior), its interior
+      in the smallest affine subspace that contains it.
     - >-
       At a point of a segment the value of a
       [convex function](52-convex-and-discrete-geometry/03-convex-functions) is at most the
@@ -62,6 +68,9 @@
         - entry: 52-convex-and-discrete-geometry/05-linear-inequalities-and-farkas-lemma
           text: Linear inequalities
           about: Elimination of variables, Farkas's lemma, and finitely generated cones.
+        - entry: 52-convex-and-discrete-geometry/11-relative-interior
+          text: Relative interior
+          about: The interior of a convex set in its affine span.
     - heading: Convex functions
       entries:
         - entry: 52-convex-and-discrete-geometry/03-convex-functions
@@ -87,10 +96,10 @@
       shellability, dissections and valuations, and isoperimetric problems.
 52Cxx:
   title: Discrete geometry
-  topics: characters of lattices and optimal metrics
+  topics: lattices and Delone sets
   description: >-
-    Discrete geometry in ModernMath: the characters of a lattice and the small vectors that
-    represent them, and metrics that are adapted to an integral lattice.
+    Discrete geometry in ModernMath: characters of a lattice and the small vectors that
+    represent them, metrics for integral lattices, and Delone sets.
   about:
     - >-
       A homomorphism from a lattice in a Euclidean space to the circle group is given by the
@@ -100,6 +109,11 @@
       The bound depends on the inner product, and the page on
       [optimal metrics](52-convex-and-discrete-geometry/10-optimal-metrics-for-integral-lattices)
       chooses another one for which these determinants are large.
+    - >-
+      The points of a [Delone set](52-convex-and-discrete-geometry/12-delone-sets) have
+      distances with a positive lower bound, and every point of the space is within a fixed
+      distance of the set. Lattices are examples, but there are Delone sets without periods in
+      which only finitely many patterns of each size occur.
     - >-
       This sub-area is also for lattices and convex bodies, packings and coverings, tilings
       and quasicrystals, rigidity, circle packings, arrangements, and oriented matroids.
