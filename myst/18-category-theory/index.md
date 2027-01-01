@@ -16,21 +16,29 @@ keep it.
   categories, functors, natural transformations, equivalences, representable functors
   and the Yoneda lemma, limits and colimits, pullback squares, adjunctions, the adjoint
   functor theorems, comma categories, final functors, ends and coends, Kan extensions,
-  dense functors, special epimorphisms, images, subobjects, conservative functors,
+  exact squares, dense functors, special epimorphisms, images, subobjects, conservative functors,
   separating families, the Karoubi envelope, quotient categories, lifting properties
   with weak factorisation systems, filtered and sifted colimits, the Mittag-Leffler
-  condition, flat functors, and ind-objects.
+  condition, flat functors, ind-objects, joins of categories, and category algebras.
 * [18Bxx Special categories](https://modernmath.com/msc/18Bxx/): subgroupoids and the
   core of a category, free groupoids, distributive, extensive, and adhesive categories,
-  subobject classifiers, and elementary toposes.
+  subobject classifiers, elementary toposes, and the category of small categories.
 * [18Cxx Categories and theories](https://modernmath.com/msc/18Cxx/): monads and their
-  algebras, presentable objects, and locally presentable and accessible categories.
+  algebras, presentable objects, locally presentable and accessible categories, algebras of
+  an endofunctor, and monoids, commutative monoids, group objects, and ring objects in a
+  category.
 * [18Dxx Categorical structures](https://modernmath.com/msc/18Dxx/): exponentiable
-  morphisms and locally Cartesian closed categories.
+  morphisms, locally Cartesian closed categories, closed monoidal categories, exponential
+  ideals, enriched categories and their functor categories, actions of monoidal categories,
+  fibred categories, and the Grothendieck construction.
 * [18Exx Categorical algebra](https://modernmath.com/msc/18Exx/): additive and abelian
   categories, short complexes and the snake lemma, exact and quasi-abelian categories, regular and Barr-exact categories, the
   left heart of abelian Polish groups, the exact completion of the category of Polish
-  groups, and localisation with the calculus of fractions.
+  groups, localisation with the calculus of fractions, Bousfield localisation, derived
+  functors as Kan extensions, derivability structures, linear categories, the centre of a
+  category, matrices of morphisms, additive envelopes, Freyd categories, constructions of abelian categories,
+  pseudo-elements, simple objects, exact colimits, Grothendieck categories, the
+  Gabriel–Popescu theorem, quotients by Serre classes, preradicals, and torsion theories.
 * [18Fxx Categories in geometry and topology](https://modernmath.com/msc/18Fxx/):
   presheaves and sheaves on a space, sheafification, Grothendieck topologies and sites,
   and Grothendieck toposes.
@@ -38,14 +46,19 @@ keep it.
   chain complexes and their homology, complexes in an abelian category and the long exact
   cohomology sequence, the normalised chain complexes of simplicial objects, the Dold–Kan
   correspondence, the homotopy category of complexes with its mapping cones,
-  complexes of morphisms, truncations, triangulated categories, derived categories,
-  derived functors, Ext groups, tensor products of complexes, and spectral sequences.
+  complexes of morphisms, truncations, triangulated categories with their functors,
+  subcategories, and quotients, homological functors, t-structures with their hearts, derived
+  categories, derived functors, Ext groups, tensor products of complexes, spectral sequences,
+  projective and injective objects, left derived functors, and homological dimension.
 * [18Mxx Monoidal categories and operads](https://modernmath.com/msc/18Mxx/): monoidal
-  categories.
+  categories, their adjunctions, localisations, and duals, braided, symmetric, and Cartesian monoidal
+  categories, the Drinfeld centre, additive monoidal categories, graded objects, Day
+  convolution, the monoidal category of morphisms, Hopf monoids, and Markov categories.
 * [18Nxx Higher categories and homotopical algebra](https://modernmath.com/msc/18Nxx/):
-  2-categories and bicategories, weak $n$-categories, model categories, their homotopy
-  categories, Reedy categories, simplicial sets, simplicial categories, quasicategories,
-  localizations, $(\infty,1)$-categories, and $\infty$-operads.
+  2-categories, bicategories with their pseudofunctors, adjunctions, and coherence theorem,
+  spans and profunctors, weak $n$-categories, model categories, their homotopy categories,
+  Reedy categories, simplicial sets, simplicial categories, quasicategories, localizations,
+  $(\infty,1)$-categories, and $\infty$-operads.
 
 [](#sec-quasi-abelian-categories) and [](#sec-regular-categories) are applied to categories of
 topological groups in [](#sec-left-heart-polish) and [](#sec-exact-completion-polish), and in

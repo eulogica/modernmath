@@ -102,6 +102,8 @@ $\int_{[x,y]}\|f'\|\,d\lambda\leq v(y)-v(x)=V(f;[x,y])$. A Lipschitz function sa
 derivative is clear.
 :::
 
+For Lipschitz functions of several variables see also {prf:ref}`thm-rademacher`.
+
 The assumption that $E$ has finite dimension is necessary. The function $f\colon[0,1]\to L^1([0,1])$ with $f(t)=1_{[0,t]}$ satisfies
 $\|f(t)-f(s)\|=|t-s|$, and it is not differentiable at any point. For $s<t$ the difference quotient $\frac1{t-s}1_{(s,t]}$ has norm $1$.
 If one of the numbers $s$ and $t$ is fixed and $t-s\to0$, then these functions converge to $0$ almost everywhere, and so they have no

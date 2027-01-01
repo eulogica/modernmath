@@ -45,7 +45,14 @@ USES = re.compile(r"\\uses\{([^}]*)\}")
 PROVES = re.compile(r"\\proves\{([^}]*)\}")
 FIGURE = re.compile(r"\\begin\{figure\}(.*?)\\end\{figure\}", re.S)
 ILLUSTRATES = re.compile(r"\\illustrates\{([^}]*)\}")
-LITERATURE = re.compile(r"\\(?:origin|source)(?=\{)")
+# The lines that give the literature of a statement or a proof (AGENTS.md, "People, works and
+# links", rule 4). Those of COUNTED say where the statement is from and what it rests on: the
+# flags, the proof trees and the roadmaps read them. Those of BESIDE give works that do not
+# state the result as it stands here, or do not prove it, so nothing may rest on them.
+COUNTED = ("earliest", "origin", "source")
+BESIDE = ("othername", "othermeaning", "otherhypotheses", "flawed")
+LITERATURE = re.compile(r"\\(%s)(?=\{)" % "|".join(COUNTED + BESIDE))
+QUOTED = re.compile(r"\\(?:earliest|origin)\{")   # a statement that says where it is from
 IMAGE = re.compile(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}")
 SUBSECTION = re.compile(r"\\subsection\{")
 NESTED = re.compile(r"\\begin\{")
@@ -57,22 +64,23 @@ def cite_keys(text):
     return list(dict.fromkeys(k.strip() for c in CITE.findall(text) for k in c.split(",") if k.strip()))
 
 
-def without_literature(text):
-    """text without its \\origin{...} and \\source{...}, which print nothing."""
+def without_literature(text, commands=COUNTED + BESIDE):
+    """text without its lines of literature, such as \\origin{...}, which print nothing where
+    they stand; with commands, without the lines of these only."""
     out, at = [], 0
     for m in LITERATURE.finditer(text):
-        if m.start() >= at:
+        if m.start() >= at and m.group(1) in commands:
             out.append(text[at:m.start()])
             at = balanced(text, m.end())[1]
     return "".join(out) + text[at:]
 
 
 def literature(text):
-    """The works that text gives in \\origin{...} and \\source{...}, each with its locator as
-    plain text ("" for none), in order: [(key, "Theorem 2.1")]."""
+    """The works that text gives in the lines of COUNTED, such as \\origin{...}, each with its
+    locator as plain text ("" for none), in order: [(key, "Theorem 2.1")]."""
     out = []
-    for m in LITERATURE.finditer(text):
-        inner = balanced(text, m.end())[0]
+    for m in LITERATURE.finditer(without_literature(text, BESIDE)):
+        inner = balanced(m.string, m.end())[0]
         for c in re.finditer(r"\\cite(?:\[((?:[^\[\]]|\[[^\]]*\])*)\])?\{([^}]*)\}", inner):
             out += [(k.strip(), locator(c.group(1))) for k in c.group(2).split(",") if k.strip()]
     return list(dict.fromkeys(out))
@@ -81,7 +89,7 @@ def literature(text):
 def locator(tex):
     """The locator of a citation, the [...] of \\cite[...]{...}, as plain text:
     "Chapter I, §2, pp. 5–7"."""
-    return plain(re.sub(r"\\S(?![A-Za-z])\s*", "§", " ".join((tex or "").split())))
+    return plain(re.sub(r"\\S(?![A-Za-z])[\s~]*", "§", " ".join((tex or "").split())))
 
 
 def balanced(text, i):
@@ -196,6 +204,9 @@ def plain(tex):
     s = TEXORPDF.sub(r"\1", tex or "")
     s = re.sub(r"~?(?:\\protect\s*)?\\cite[pt]?\*?(?:\[[^\]]*\])*\{[^}]*\}", "", s)
     s = re.sub(r"\\protect\b\s*", "", s)
+    # \'{\i} and \'\i, an accent on the i without its dot: as \'{i}.
+    s = re.sub(r"(\\[`'^\"~=.uv])\s*(?:\{\\([ij])\s*\}|\\([ij])(?![A-Za-z])\s*)",
+               lambda m: f"{m.group(1)}{{{m.group(2) or m.group(3)}}}", s)
     s = re.sub(r"\\([`'^\"~=.]|[vuHcr](?=[{\s]))\s*\{?([A-Za-z])\}?",
                lambda m: unicodedata.normalize("NFC", m.group(2) + ACCENTS[m.group(1)]), s)
     s = re.sub(r"\\(%s)(?![A-Za-z])\s*" % "|".join(LETTERS), lambda m: LETTERS[m.group(1)], s)
@@ -291,8 +302,8 @@ def read(latex_dir):
                 aliases[other] = label
             raw.append((label, "statement", USES.findall(own), section))
             statements.append(dict(label=label, kind=env, num=f"{page[stem]}.{counter}",
-                                   title=plain(title), cited="\\origin{" in own,
-                                   cites=cite_keys(title + body), text=body,
+                                   title=plain(title), cited=bool(QUOTED.search(own)),
+                                   cites=cite_keys(title + without_literature(body, BESIDE)), text=body,
                                    section=section, file=stem,
                                    subsection=subsection_at(m.start())))
     for label, where, found, sec in raw:
@@ -474,8 +485,9 @@ def map_data(src):
                 proofTree="../proof-tree/")
 
 
-def links_summary(lean):
+def links_summary(lean, sources=False):
     """The title of the folded box after each statement, on both sites
     (myst/tools/site_map.py and postprocess.py): what the statement and its proof use,
-    what uses it, its formalisations (lean) and the links to its other views."""
-    return "Dependencies, links, and Lean" if lean else "Dependencies and links"
+    what uses it, its formalisations (lean), where the literature has it (sources, see
+    statement_sources.py) and the links to its other views. It names only what the box holds."""
+    return layout.series(["Dependencies", "links"] + ["Lean"] * bool(lean) + ["sources"] * bool(sources))

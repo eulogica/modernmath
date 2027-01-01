@@ -1,10 +1,10 @@
 # The reading guides of the area 58-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 58-XX:
   title: Global analysis, analysis on manifolds
-  topics: smooth manifolds, tangent bundles, and vector fields
+  topics: smooth manifolds, submanifolds, and differential forms
   description: >-
-    Global analysis in ModernMath: smooth manifolds, smooth maps, the tangent bundle, smooth
-    partitions of unity, and vector fields.
+    Global analysis in ModernMath: smooth manifolds, submanifolds, submersions, vector
+    fields, smooth vector bundles, and differential forms.
   about:
     - >-
       A [smooth manifold](58-global-analysis/01-smooth-manifolds) is a space that is covered
@@ -18,12 +18,20 @@
       [vector field](58-global-analysis/05-vector-fields-integral-curves) assigns to every
       point a tangent vector, and its integral curves have the vectors of the field as their
       velocities.
+    - >-
+      [Submanifolds](58-global-analysis/08-submanifolds) are often given by equations, as the
+      level sets of regular values. The local form of a map whose derivatives have constant
+      rank is on the page on
+      [submersions](58-global-analysis/07-submersions-and-constant-rank). The tangent spaces
+      of a manifold form a [smooth vector bundle](58-global-analysis/09-smooth-vector-bundles).
+      [Differential forms](58-global-analysis/10-differential-forms) on open sets are
+      multiplied, differentiated, and pulled back.
 58Axx:
   title: General theory of differentiable manifolds
-  topics: smooth manifolds, tangent bundles, and vector fields
+  topics: smooth manifolds, submanifolds, and differential forms
   description: >-
-    Smooth manifolds: charts, smooth maps, diffeomorphisms, the tangent bundle, partitions of
-    unity, embeddings, and vector fields.
+    Smooth manifolds: charts, smooth maps, the tangent bundle, partitions of unity, vector
+    fields, submanifolds, vector bundles, and differential forms.
   about:
     - >-
       A [smooth manifold](58-global-analysis/01-smooth-manifolds) of dimension \(n\) is a
@@ -36,11 +44,49 @@
       With [smooth partitions of unity](58-global-analysis/04-smooth-partitions-of-unity)
       every compact smooth manifold can be embedded in a Euclidean space. Through every point
       there is an [integral curve](58-global-analysis/05-vector-fields-integral-curves) of a
-      given vector field. The pages build on each other in this order.
+      given vector field. The level sets of regular values are
+      [submanifolds](58-global-analysis/08-submanifolds).
     - >-
-      This sub-area is also for differential forms, de Rham and Hodge theory, exterior
+      The tangent bundle and the normal bundle of a submanifold are
+      [smooth vector bundles](58-global-analysis/09-smooth-vector-bundles). On an open set in
+      \(\mathbb{R}^n\) a [differential form](58-global-analysis/10-differential-forms)
+      \(\omega\) has an exterior derivative \(d\omega\), and \(d(d\omega)=0\). On a
+      star-shaped set every closed form of positive degree is exact.
+    - >-
+      This sub-area is also for forms on manifolds, de Rham and Hodge theory, exterior
       differential systems, jets, currents, distributions of subspaces, stratified sets, and
       supermanifolds.
+  start:
+    - heading: Manifolds and maps
+      entries:
+        - entry: 58-global-analysis/01-smooth-manifolds
+          text: Smooth manifolds
+          about: Charts, atlases, and examples.
+        - entry: 58-global-analysis/02-smooth-maps-diffeomorphisms
+          text: Smooth maps and diffeomorphisms
+          about: Maps that are smooth in charts.
+        - entry: 58-global-analysis/03-tangent-bundle
+          text: The tangent bundle
+          about: Tangent vectors and derivatives.
+        - entry: 58-global-analysis/04-smooth-partitions-of-unity
+          text: Smooth partitions of unity
+          about: From local to global, and embeddings of compact manifolds.
+    - heading: Submanifolds, bundles, and fields
+      entries:
+        - entry: 58-global-analysis/08-submanifolds
+          text: Submanifolds
+          about: Slice charts, level sets of regular values, and transversality.
+        - entry: 58-global-analysis/09-smooth-vector-bundles
+          text: Smooth vector bundles
+          about: Sections, subbundles, metrics, and normal bundles.
+        - entry: 58-global-analysis/05-vector-fields-integral-curves
+          text: Vector fields and integral curves
+          about: Lie brackets and differential equations on manifolds.
+    - heading: Differential forms
+      entries:
+        - entry: 58-global-analysis/10-differential-forms
+          text: Differential forms
+          about: The exterior derivative, vector calculus, and the Poincaré lemma.
 58Bxx:
   title: Infinite-dimensional manifolds
   topics: MSC2020 subjects
@@ -52,15 +98,20 @@
       geometric structures, quantum groups, and noncommutative geometry.
 58Cxx:
   title: Calculus on manifolds; nonlinear operators
-  topics: MSC2020 subjects
+  topics: submersions and the constant rank theorem
   description: >-
-    Calculus on manifolds; nonlinear operators: the sub-area 58Cxx of MSC2020 and its
-    subjects.
+    Calculus on manifolds: submersions, local sections, the constant rank theorem, and smooth
+    maps on quotients.
   about:
     - >-
-      This sub-area is for calculus on manifolds: mappings between manifolds, implicit
-      function theorems, fixed-point theorems, integration, spectral theory, and
-      supermanifolds.
+      In suitable charts, a smooth map whose derivatives have the same rank at all points is a
+      linear map. The page on
+      [submersions and the constant rank theorem](58-global-analysis/07-submersions-and-constant-rank)
+      proves this. It also shows that a submersion has smooth local sections, and that a
+      surjective submersion determines the smooth structure of its target.
+    - >-
+      This sub-area is also for implicit function theorems, fixed-point theorems, integration,
+      and spectral theory on manifolds, and for supermanifolds.
 58Dxx:
   title: Spaces and manifolds of mappings (including nonlinear versions of 46Exx)
   topics: MSC2020 subjects

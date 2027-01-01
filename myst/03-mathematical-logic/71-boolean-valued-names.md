@@ -12,9 +12,9 @@ A Boolean-valued name, or $B$-name, is a function with values in $B$ whose argum
 $B$-names. The equations $x=y$ and the statements $x\in y$ about $B$-names have values in $B$, and
 these obey the laws of equality and the axiom of extensionality. This page treats names and these
 values, two ways to construct names, the mixing lemma and the maximum principle, and the names of
-the sets themselves. Page {prf:ref}`sec-boolean-values-formulas` extends the values to all the
-formulas of set theory, Page {prf:ref}`sec-boolean-valued-quotients` forms two-valued structures
-from names, and Page {prf:ref}`sec-boolean-valued-names-for-subsets` relates the names for elements of a given set
+the sets themselves. Page [](#sec-boolean-values-formulas) extends the values to all the
+formulas of set theory, Page [](#sec-boolean-valued-quotients) forms two-valued structures
+from names, and Page [](#sec-boolean-valued-names-for-subsets) relates the names for elements of a given set
 to chain conditions and distributive laws.
 
 This page contains:

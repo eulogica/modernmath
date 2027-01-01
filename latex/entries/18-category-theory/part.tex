@@ -11,7 +11,7 @@
 % strand: 17-sheaves-on-spaces 18Fxx Categories in geometry and topology
 % strand: 21-chain-complexes 18Gxx Homological algebra in category theory, derived categories and functors
 % strand: 25-monoidal-categories 18Mxx Monoidal categories and operads
-% strand: 48-model-categories 18Nxx Higher categories and homotopical algebra
+% strand: 69-bicategories 18Nxx Higher categories and homotopical algebra
 
 \input{entries/18-category-theory/00-about}
 \input{entries/18-category-theory/01-categories}
@@ -28,6 +28,8 @@
 \input{entries/18-category-theory/28-connected-categories-final-functors}
 \input{entries/18-category-theory/29-ends-and-coends}
 \input{entries/18-category-theory/30-kan-extensions}
+\input{entries/18-category-theory/132-exact-squares}
+\input{entries/18-category-theory/76-joins-of-categories}
 \input{entries/18-category-theory/31-dense-functors-and-presheaves}
 \input{entries/18-category-theory/32-special-epimorphisms}
 \input{entries/18-category-theory/33-images}
@@ -41,17 +43,30 @@
 \input{entries/18-category-theory/59-sifted-categories}
 \input{entries/18-category-theory/60-flat-functors}
 \input{entries/18-category-theory/61-ind-objects}
+\input{entries/18-category-theory/144-category-algebras}
 \input{entries/18-category-theory/38-subgroupoids-and-cores}
 \input{entries/18-category-theory/39-free-groupoids}
 \input{entries/18-category-theory/40-distributive-categories}
 \input{entries/18-category-theory/41-extensive-categories}
 \input{entries/18-category-theory/42-adhesive-categories}
 \input{entries/18-category-theory/43-subobject-classifiers}
+\input{entries/18-category-theory/75-category-of-small-categories}
 \input{entries/18-category-theory/10-monads}
 \input{entries/18-category-theory/62-presentable-objects}
 \input{entries/18-category-theory/63-locally-presentable-categories}
 \input{entries/18-category-theory/64-accessible-categories}
+\input{entries/18-category-theory/77-algebras-of-an-endofunctor}
+\input{entries/18-category-theory/78-monoids-in-monoidal-categories}
+\input{entries/18-category-theory/80-commutative-monoids-in-braided-categories}
+\input{entries/18-category-theory/92-group-objects}
 \input{entries/18-category-theory/44-locally-cartesian-closed-categories}
+\input{entries/18-category-theory/82-closed-monoidal-categories}
+\input{entries/18-category-theory/83-exponential-ideals}
+\input{entries/18-category-theory/65-enriched-categories}
+\input{entries/18-category-theory/66-enriched-functor-categories}
+\input{entries/18-category-theory/94-actions-of-monoidal-categories}
+\input{entries/18-category-theory/67-fibred-categories}
+\input{entries/18-category-theory/68-grothendieck-construction}
 \input{entries/18-category-theory/11-abelian-categories}
 \input{entries/18-category-theory/12-exact-categories}
 \input{entries/18-category-theory/13-quasi-abelian-categories}
@@ -60,8 +75,26 @@
 \input{entries/18-category-theory/16-exact-completion-polish}
 \input{entries/18-category-theory/22-localisation-of-categories}
 \input{entries/18-category-theory/23-calculus-of-fractions}
+\input{entries/18-category-theory/128-operations-on-localisations}
+\input{entries/18-category-theory/129-local-objects-and-bousfield-localisation}
+\input{entries/18-category-theory/133-derived-functors-as-kan-extensions}
+\input{entries/18-category-theory/134-derivability-structures}
 \input{entries/18-category-theory/101-short-complexes}
 \input{entries/18-category-theory/102-snake-lemma}
+\input{entries/18-category-theory/112-linear-categories}
+\input{entries/18-category-theory/131-the-centre-of-a-category}
+\input{entries/18-category-theory/113-matrices-of-morphisms}
+\input{entries/18-category-theory/114-additive-envelopes}
+\input{entries/18-category-theory/115-freyd-categories}
+\input{entries/18-category-theory/116-constructions-of-abelian-categories}
+\input{entries/18-category-theory/117-pseudo-elements}
+\input{entries/18-category-theory/118-simple-objects}
+\input{entries/18-category-theory/119-exact-colimits}
+\input{entries/18-category-theory/120-grothendieck-categories}
+\input{entries/18-category-theory/121-gabriel-popescu-theorem}
+\input{entries/18-category-theory/122-serre-classes}
+\input{entries/18-category-theory/123-preradicals}
+\input{entries/18-category-theory/124-torsion-theories}
 \input{entries/18-category-theory/17-sheaves-on-spaces}
 \input{entries/18-category-theory/18-sheafification}
 \input{entries/18-category-theory/19-sites}
@@ -79,7 +112,37 @@
 \input{entries/18-category-theory/109-ext-groups}
 \input{entries/18-category-theory/110-total-complexes}
 \input{entries/18-category-theory/111-spectral-sequences}
+\input{entries/18-category-theory/135-functors-that-commute-with-shifts}
+\input{entries/18-category-theory/136-triangulated-functors}
+\input{entries/18-category-theory/137-homological-functors}
+\input{entries/18-category-theory/138-triangulated-subcategories-and-generators}
+\input{entries/18-category-theory/139-verdier-quotients}
+\input{entries/18-category-theory/140-orthogonal-subcategories}
+\input{entries/18-category-theory/141-t-structures}
+\input{entries/18-category-theory/142-heart-of-a-t-structure}
+\input{entries/18-category-theory/143-t-exact-functors-and-spectral-objects}
+\input{entries/18-category-theory/125-projective-objects}
+\input{entries/18-category-theory/126-left-derived-functors}
+\input{entries/18-category-theory/127-homological-dimension}
 \input{entries/18-category-theory/25-monoidal-categories}
+\input{entries/18-category-theory/84-monoidal-adjunctions}
+\input{entries/18-category-theory/79-braided-monoidal-categories}
+\input{entries/18-category-theory/81-drinfeld-centre}
+\input{entries/18-category-theory/85-cartesian-monoidal-categories}
+\input{entries/18-category-theory/86-additive-monoidal-categories}
+\input{entries/18-category-theory/130-localisation-of-monoidal-categories}
+\input{entries/18-category-theory/87-graded-objects}
+\input{entries/18-category-theory/88-day-convolution}
+\input{entries/18-category-theory/89-pushout-product-of-morphisms}
+\input{entries/18-category-theory/90-dual-objects}
+\input{entries/18-category-theory/91-hopf-monoids}
+\input{entries/18-category-theory/93-markov-categories}
+\input{entries/18-category-theory/69-bicategories}
+\input{entries/18-category-theory/70-pseudofunctors}
+\input{entries/18-category-theory/71-coherence-for-bicategories}
+\input{entries/18-category-theory/72-adjunctions-in-bicategories}
+\input{entries/18-category-theory/73-kan-extensions-in-bicategories}
+\input{entries/18-category-theory/74-spans-and-profunctors}
 \input{entries/18-category-theory/48-model-categories}
 \input{entries/18-category-theory/49-homotopies-in-model-categories}
 \input{entries/18-category-theory/50-homotopy-category-of-a-model-category}

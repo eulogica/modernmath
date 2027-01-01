@@ -1,27 +1,22 @@
 (sec-diophantine-sets)=
 # Diophantine sets
 
-A set of natural numbers, or of finite sequences of natural numbers, is Diophantine if
-membership in it can be expressed by the solvability of a polynomial equation with integer
-coefficients, in which the element to be tested is a parameter. Order, divisibility, and
-congruence can be expressed in this way with little effort. For the exponential function this
-is a theorem, which was the last step in the proof that Hilbert's tenth problem has no
-algorithmic solution. The page defines Diophantine sets and functions
-({prf:ref}`def-diophantine-set`), and proves that they are closed under unions,
-intersections, projections, and substitution ({prf:ref}`prop-diophantine-closure`) and
-that the arithmetical operations and relations are Diophantine
-({prf:ref}`prop-diophantine-arithmetic`). {prf:ref}`ex-diophantine-sets` gives some
-sets. The larger part of the page is a complete proof that the relation $m=n^k$ is
-Diophantine ({prf:ref}`thm-matiyasevich-exponentiation`). It is based on the equation of
-Pell $x^2-(a^2-1)y^2=1$, whose solutions are given by two sequences of exponential growth,
-$x_n(a)$ and $y_n(a)$ ({prf:ref}`def-pell-sequences`, {prf:ref}`prop-pell-basic`,
-and {prf:ref}`thm-pell-solutions`). Their congruence and divisibility properties
-({prf:ref}`prop-pell-congruences` and {prf:ref}`lem-pell-index`) make it possible to
-recover the index $n$ from the numbers $x_n(a)$ and $y_n(a)$ by polynomial conditions
-({prf:ref}`thm-pell-index-criterion` and {prf:ref}`cor-pell-diophantine`), and powers
-are obtained from the sequences by a further congruence
-({prf:ref}`thm-power-pell-criterion`). {prf:ref}`rem-enumerable-diophantine` explains the
-connection with enumerable sets and Hilbert's tenth problem.
+A set of natural numbers, or of finite sequences of natural numbers, is Diophantine if membership in it can be expressed by the solvability
+of a polynomial equation with integer coefficients, in which the element to be tested is a parameter. Order, divisibility, and congruence
+can be expressed in this way with little effort. For the exponential function this is a theorem, which was the last step in the proof that
+Hilbert's tenth problem has no algorithmic solution. The page defines Diophantine sets and functions ({prf:ref}`def-diophantine-set`), and
+proves that they are closed under unions, intersections, projections, and substitution ({prf:ref}`prop-diophantine-closure`) and that the
+arithmetical operations and relations are Diophantine ({prf:ref}`prop-diophantine-arithmetic`). {prf:ref}`ex-diophantine-sets` gives some
+sets. The larger part of the page is a complete proof that the relation $m=n^k$ is Diophantine ({prf:ref}`thm-matiyasevich-exponentiation`).
+It is based on the equation of Pell $x^2-(a^2-1)y^2=1$, whose solutions are given by two sequences of exponential growth, $x_n(a)$ and
+$y_n(a)$ ({prf:ref}`def-pell-sequences`, {prf:ref}`prop-pell-basic`, and {prf:ref}`thm-pell-solutions`). Their congruence and divisibility
+properties ({prf:ref}`prop-pell-congruences` and {prf:ref}`lem-pell-index`) make it possible to recover the index $n$ from the numbers
+$x_n(a)$ and $y_n(a)$ by polynomial conditions ({prf:ref}`thm-pell-index-criterion` and {prf:ref}`cor-pell-diophantine`), and powers are
+obtained from the sequences by a further congruence ({prf:ref}`thm-power-pell-criterion`). With a theorem on exponential equations that is
+given without proof, it follows that the Diophantine sets are exactly the enumerable ones ({prf:ref}`thm-enumerable-sets-diophantine`), and
+that there is a polynomial equation with one parameter for which no algorithm decides from the value of the parameter whether the equation
+is solvable in integers ({prf:ref}`cor-one-parameter-equation`). {prf:ref}`rem-enumerable-diophantine` explains the connection with
+Hilbert's tenth problem.
 
 Variables range over the set $\mathbb{N}$ of the natural numbers, which contains $0$, and
 polynomials have integer coefficients. For $x=(x_1,\dots,x_n)\in\mathbb{N}^n$ and
@@ -482,59 +477,127 @@ $m=n^k$ is Diophantine.
 Diophantine, and {prf:ref}`prop-diophantine-closure`(4) applies.
 :::
 
+:::{prf:theorem} Davis–Putnam–Robinson–Matiyasevich theorem
+:label: thm-enumerable-sets-diophantine
+
+Let $n\geq1$. A set $S\subseteq\mathbb{N}^n$ is Diophantine if and only if it is enumerable.
+:::
+
+:::{prf:proof}
+Let $S$ be Diophantine, defined by the polynomial $P(X,Y)$ with $Y=(Y_1,\dots,Y_m)$. We can take $m\geq1$, since $P$ can be regarded as a
+polynomial in more variables. An algorithm can search through all sequences $y\in\mathbb{N}^m$ for a solution of $P(x,y)=0$, and it stops if
+and only if $x\in S$. In detail, let $P=P_1-P_2$, where $P_1$ and $P_2$ are polynomials with coefficients in $\mathbb{N}$, and consider the
+encoded set $\mathbb{N}^m\times\mathbb{N}^n$ ({prf:ref}`def-standard-codings`(1)). The coordinate functions on it are primitive recursive
+({prf:ref}`prop-standard-codings-products`(1)), and so are the functions $(y,x)\mapsto P_1(x,y)$ and $(y,x)\mapsto P_2(x,y)$, which are
+obtained from them and from constants by additions and multiplications ({prf:ref}`prop-primitive-recursive-closure`(2) and
+{prf:ref}`prop-primitive-recursive-encoded`(1)). So the set
+
+$$
+R=\{(y,x)\in\mathbb{N}^m\times\mathbb{N}^n:P_1(x,y)=P_2(x,y)\}
+$$
+
+is primitive recursive ({prf:ref}`prop-primitive-recursive-encoded`(3)), and therefore computable
+({prf:ref}`prop-computable-set-closure`(1)) and enumerable ({prf:ref}`prop-enumerable-set-closure`(2)). Its projection
+$\{x\in\mathbb{N}^n:(y,x)\in R\text{ for some }y\in\mathbb{N}^m\}$ is $S$, which is enumerable by {prf:ref}`cor-enumerable-image`.
+
+Conversely, let $S$ be enumerable. We use the theorem that $S$ is *exponential Diophantine*, that is, defined as in
+{prf:ref}`def-diophantine-set` with an equation in which variables may also occur in exponents. This theorem is given here without proof.
+Precisely, it says that there are $m\in\mathbb{N}$ and functions $E,F\colon\mathbb{N}^{n+m}\to\mathbb{N}$, both obtained from constant
+functions and coordinate functions by finitely many additions, multiplications, and exponentiations, such that, for every
+$x\in\mathbb{N}^n$,
+
+$$
+x\in S\quad\text{if and only if}\quad E(x,y)=F(x,y)\text{ for some }y\in\mathbb{N}^m.
+$$
+
+Often it is stated for positive integers in the place of natural numbers. The form used here follows, if it is applied to the set of the
+sequences $(x_1+1,\dots,x_n+1)$ with $x\in S$, which is enumerable by {prf:ref}`cor-enumerable-image`, and if then every variable $z$ is
+replaced by $z+1$. Constant functions and coordinate functions are Diophantine, and sums and products of Diophantine functions are
+Diophantine, by {prf:ref}`prop-diophantine-arithmetic`(1) and {prf:ref}`prop-diophantine-closure`(4). The same holds for powers, by
+{prf:ref}`thm-matiyasevich-exponentiation`(2). So $E$ and $F$ are Diophantine functions. As the relation $u=v$ between $u,v\in\mathbb{N}$ is
+Diophantine ({prf:ref}`prop-diophantine-arithmetic`(2)), the set $\{(x,y)\in\mathbb{N}^{n+m}:E(x,y)=F(x,y)\}$ is Diophantine by
+{prf:ref}`prop-diophantine-closure`(3), and $S$, its projection, is Diophantine by {prf:ref}`prop-diophantine-closure`(2).
+:::
+
+:::{prf:corollary} A polynomial equation with one parameter
+:label: cor-one-parameter-equation
+
+1. Let $n\geq1$ and let $S\subseteq\mathbb{N}^n$ be enumerable. There are $s\in\mathbb{N}$ and a polynomial
+   $P\in\mathbb{Z}[T_1,\dots,T_n,W_1,\dots,W_s]$ such that, for every $a\in\mathbb{N}^n$,
+
+   $$
+     a\in S\quad\text{if and only if}\quad P(a,w)=0\text{ for some }w\in\mathbb{Z}^s.
+   $$
+1. There are $s\in\mathbb{N}$ and a polynomial $P\in\mathbb{Z}[T,W_1,\dots,W_s]$ such that the set
+
+   $$
+     \{a\in\mathbb{N}:P(a,w)=0\text{ for some }w\in\mathbb{Z}^s\}
+   $$
+
+   is enumerable and not computable.
+:::
+
+:::{prf:proof}
+(1) By {prf:ref}`thm-enumerable-sets-diophantine`, $S$ is Diophantine. Let it be defined, as in {prf:ref}`def-diophantine-set`, by the
+polynomial $Q(T,Y)$ with $T=(T_1,\dots,T_n)$ and $Y=(Y_1,\dots,Y_m)$, so that $a\in S$ if and only if $Q(a,y)=0$ for some
+$y\in\mathbb{N}^m$. Let $s=4m$, and let $P$ be obtained from $Q$ by the substitution of $W_{4i-3}^2+W_{4i-2}^2+W_{4i-1}^2+W_{4i}^2$ for
+$Y_i$, for $i=1,\dots,m$. If $a\in S$ and $Q(a,y)=0$ with $y\in\mathbb{N}^m$, then every $y_i$ is a sum of four squares of integers by
+{prf:ref}`thm-lagrange-four-squares`, so $P(a,w)=0$ for some $w\in\mathbb{Z}^s$. Conversely, if $P(a,w)=0$ with $w\in\mathbb{Z}^s$, then the
+numbers $y_i=w_{4i-3}^2+w_{4i-2}^2+w_{4i-1}^2+w_{4i}^2$ are natural numbers with $Q(a,y)=0$, so $a\in S$.
+
+(2) By {prf:ref}`thm-halting-problem` there is a set $S\subseteq\mathbb{N}$ that is enumerable and not computable. Apply (1) to it, with
+$n=1$.
+:::
+
 :::{prf:remark} Enumerable sets and Hilbert's tenth problem
 :label: rem-enumerable-diophantine
 
-A Diophantine set $S\subseteq\mathbb{N}^n$ is enumerable, since one can search through all
-sequences $y\in\mathbb{N}^m$ for a solution of $P(x,y)=0$. The converse is also true: every
-enumerable set is Diophantine. As
-there are enumerable sets that are not computable
-({prf:ref}`thm-halting-problem`), there is no algorithm that decides for every
-polynomial with integer coefficients whether it has a zero in
-natural numbers, and Hilbert's tenth problem, which asks for such an algorithm for zeros in
-integers, has a negative answer as well: every natural number is a sum of four squares, so the
-solvability of an equation in natural numbers can be expressed as the solvability of
-another one in integers. The proof combines {prf:ref}`thm-matiyasevich-exponentiation`
-with the theorem that every enumerable set is
-exponential Diophantine, that is, defined as in {prf:ref}`def-diophantine-set` with
-equations in which variables may also occur in exponents. For exponentiation to be Diophantine it is enough that some Diophantine relation has exponential
-growth.
+There are enumerable subsets of $\mathbb{N}$ that are not computable ({prf:ref}`thm-halting-problem`), and by
+{prf:ref}`thm-enumerable-sets-diophantine` they are Diophantine. So there is no algorithm that decides for every polynomial with integer
+coefficients whether it has a zero in natural numbers. Hilbert's tenth problem, which asks for such an algorithm for zeros in integers, has
+a negative answer as well: if $P$ is a polynomial as in {prf:ref}`cor-one-parameter-equation`(2), no algorithm decides for every
+$a\in\mathbb{N}$ whether the polynomial $P(a,W_1,\dots,W_s)$ has a zero in integers. The proof of {prf:ref}`thm-enumerable-sets-diophantine`
+uses that exponentiation is Diophantine ({prf:ref}`thm-matiyasevich-exponentiation`). For exponentiation to be Diophantine it is enough that
+some Diophantine relation has exponential growth, that is, that there is a Diophantine set $D\subseteq\mathbb{N}^2$ such that $u\geq1$ and
+$v\leq u^u$ for all $(u,v)\in D$, and such that for every $k\in\mathbb{N}$ there is $(u,v)\in D$ with $v>u^k$.
 :::
 
 % history
 
-In the address to the congress in Paris in 1900 Hilbert asked, as the tenth of a list of
-problems, for a procedure that decides in finitely many steps whether a polynomial equation with
-integer coefficients is solvable in integers {cite:p}`Hilbert1900`. That there is none was
-proved in 1970, in steps due to Davis, Robinson, Putnam, and Matiyasevich. Around 1950 Davis
-conjectured that every enumerable set is Diophantine, and came close to it with a representation
-in which a single bounded universal quantifier is needed besides the existential ones
-{cite:p}`Davis1953`. At the same time Robinson studied the sets that existential formulas define
-in arithmetic, and showed that exponentiation is Diophantine if some Diophantine relation has
-exponential growth {cite:p}`Robinson1952`. In 1961 Davis, Putnam, and Robinson proved that every
-enumerable set is exponential Diophantine {cite:p}`DavisPutnamRobinson1961`. The last step is
-{prf:ref}`thm-matiyasevich-exponentiation`(1), which Matiyasevich announced in 1970
-{cite:p}`Matiyasevich1970` and proved in full in Theorem 2, p. 23 of {cite}`Matijasevic1971`.
-The theorem that the enumerable sets are the Diophantine ones is often named after all four.
+In the address to the congress in Paris in 1900 Hilbert asked, as the tenth of a list of problems, for a procedure that decides in finitely
+many steps whether a polynomial equation with integer coefficients is solvable in integers {cite:p}`Hilbert1900`. That there is none was
+proved in 1970, in steps due to Davis, Robinson, Putnam, and Matiyasevich. Around 1950 Davis conjectured that every enumerable set is
+Diophantine, and came close to it with a representation in which a single bounded universal quantifier is needed besides the existential
+ones {cite:p}`Davis1953`. At the same time Robinson studied the sets that existential formulas define in arithmetic, and showed that
+exponentiation is Diophantine if some Diophantine relation has exponential growth {cite:p}`Robinson1952`. In 1961 Davis, Putnam, and
+Robinson proved that every enumerable set is exponential Diophantine {cite:p}`DavisPutnamRobinson1961`. The last step is
+{prf:ref}`thm-matiyasevich-exponentiation`(1), which Matiyasevich announced in 1970 {cite:p}`Matiyasevich1970` and proved in full in 1971
+(Theorem 2, p. 23 of {cite}`Matijasevic1971`). The theorem that the enumerable sets are the Diophantine ones
+({prf:ref}`thm-enumerable-sets-diophantine`) is often named after all four. The announcement also contains an equation with one parameter
+like those of {prf:ref}`cor-one-parameter-equation`(2), but for solutions in positive integers: there is a polynomial $D$ of degree $5$ with
+integer coefficients such that no algorithm decides from $n$ whether the equation $D(y_1,\dots,y_k)=n$ has a solution (p. 280 of
+{cite}`Matiyasevich1970`).
 
-Matiyasevich lets the variables range over the positive integers. The full proof has a structure
-similar to that of the text. It first shows, with the Fibonacci numbers $\varphi_n$ and the
-solutions of the equations $x^2-mxy+y^2=1$, that the relation $v=\varphi_{2u}$ is Diophantine;
-as this relation has exponential growth, this completes the proof already in the announcement
-(pp. 279 and 282 of {cite}`Matiyasevich1970`). It then shows that the graphs of sequences
-defined by a linear recurrence are Diophantine, and notes that the sequences of the solutions of
-the Pell equation are of this kind (Theorem 3 and p. 26 of {cite}`Matijasevic1971`). An account
-of the whole solution by Davis uses the Pell equation from the beginning {cite:p}`Davis1973`.
-The proof in the text is that of Davis, in the form in which Carneiro formalised it
-{cite:p}`Carneiro2018`.
+Matiyasevich lets the variables range over the positive integers. The full proof has a structure similar to that of the text. It first
+shows, with the Fibonacci numbers $\varphi_n$ and the solutions of the equations $x^2-mxy+y^2=1$, that the relation $v=\varphi_{2u}$ is
+Diophantine; as this relation has exponential growth, this completes the proof already in the announcement (pp. 279 and 282 of
+{cite}`Matiyasevich1970`). It then shows that the graphs of sequences defined by a linear recurrence are Diophantine, and notes that the
+sequences of the solutions of the Pell equation are of this kind (Theorem 3 and p. 26 of {cite}`Matijasevic1971`). An account of the whole
+solution by Davis uses the Pell equation from the beginning {cite:p}`Davis1973`. The proof of {prf:ref}`thm-matiyasevich-exponentiation` in
+the text is that of Davis, in the form in which Carneiro formalised it {cite:p}`Carneiro2018`. Davis's account also contains a complete
+proof of {prf:ref}`thm-enumerable-sets-diophantine`, for positive integers (Theorem 8.1, p. 264 of {cite}`Davis1973`). The text deduces this
+theorem, as Matiyasevich does (pp. 4–5 of {cite}`Matijasevic1971`), from the theorem of 1961 on exponential Diophantine sets (p. 427 of
+{cite}`DavisPutnamRobinson1961`).
 
-The definition of Diophantine sets, and the consequences drawn in
-{prf:ref}`rem-enumerable-diophantine`, are also in Downey's book (Definition 4.3.7 and Theorems
-4.3.9 and 4.3.10 of {cite}`Downey2024`).
+The definition of Diophantine sets, {prf:ref}`thm-enumerable-sets-diophantine`, and the passage from natural numbers to integers by sums of
+four squares are also in Downey's book (Definition 4.3.7 and Theorems 4.3.9 and 4.3.10, pp. 98–99 of {cite}`Downey2024`).
 
 % formalisation-note
 
-The statements on this page are formalised in Mathlib, in the files
-`Mathlib/NumberTheory/Dioph.lean` and `Mathlib/NumberTheory/PellMatiyasevic.lean` (by Mario
-Carneiro). The theorem that every enumerable set is Diophantine is not formalised there; it is
-mentioned as an aim.
+The statements on this page up to {prf:ref}`thm-matiyasevich-exponentiation` are formalised in Mathlib, in the files
+`Mathlib/NumberTheory/Dioph.lean` and `Mathlib/NumberTheory/PellMatiyasevic.lean` (by Mario Carneiro).
+{prf:ref}`thm-enumerable-sets-diophantine` and {prf:ref}`cor-one-parameter-equation` are not formalised there; the solution of Hilbert's
+tenth problem is mentioned as an aim. Tau Ceti shows in `TauCeti/NumberTheory/Dioph/NormalForm.lean` that finitely many auxiliary variables
+suffice in the definition of Mathlib, so that it agrees with {prf:ref}`def-diophantine-set`, and in `TauCeti/NumberTheory/Dioph/Beta.lean`
+that Gödel's function $\beta$ ({prf:ref}`def-goedel-beta-function`), which encodes finite sequences, is Diophantine. This is a step towards
+{prf:ref}`thm-enumerable-sets-diophantine`, which is not in Tau Ceti.

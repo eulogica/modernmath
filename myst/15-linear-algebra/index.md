@@ -1,5 +1,5 @@
 ---
-description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear, sesquilinear, and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, pin and spin groups, symmetric powers, orientations, volume forms, Kronecker products, positive definite, stochastic, circulant, and totally unimodular matrices, and Hadamard matrices."
+description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, power-bounded matrices, the singular value decomposition, the Moore–Penrose inverse, the Jordan–Chevalley decomposition, bilinear, sesquilinear, and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, pin and spin groups, symmetric powers, orientations, volume forms, Kronecker products, positive definite, stochastic, nonnegative, circulant, and totally unimodular matrices, and Hadamard matrices."
 ---
 
 (sec-about-linear-algebra)=
@@ -13,14 +13,17 @@ in it. Permanent tags assigned in this area begin with P.
 
 * [15Axx Basic linear algebra](https://modernmath.com/msc/15Axx/): bases and dimension,
   dual spaces, matrices and their rank, Gaussian elimination, Schur complements,
-  determinants, eigenvalues, Gershgorin's circle theorem, diagonalisation with the
-  Jordan–Chevalley decomposition, bilinear, sesquilinear, and quadratic forms, tensor
-  products of modules, of algebras, and of bilinear and quadratic forms, Kronecker
-  products, the tensor, symmetric, exterior, and Clifford algebras, and the pin and spin
-  groups.
+  determinants, eigenvalues, Gershgorin's circle theorem, inequalities for eigenvalues,
+  power-bounded matrices, the singular value decomposition, the Moore–Penrose inverse,
+  diagonalisation with the Jordan–Chevalley decomposition, bilinear, sesquilinear, and
+  quadratic forms, tensor products of modules, of algebras, and of bilinear and
+  quadratic forms, Kronecker products, the tensor, symmetric, exterior, and Clifford
+  algebras, and the pin and spin groups.
 * [15Bxx Special matrices](https://modernmath.com/msc/15Bxx/): Hermitian and positive
-  definite matrices, permutation matrices and stochastic matrices, circulant matrices
-  and Hadamard matrices, and totally unimodular and totally nonnegative matrices.
+  definite matrices, permutation matrices and stochastic matrices, nonnegative matrices
+  and the Perron–Frobenius theorem, circulant matrices and Hadamard matrices, totally
+  unimodular and totally nonnegative matrices, and the Hermite normal form of an integral
+  matrix.
 
 Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on
 [ordinals](#sec-ordinals), and the arithmetic of [infinite cardinals](#sec-cardinal-arithmetic).

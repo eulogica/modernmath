@@ -44,7 +44,13 @@ $F^0(\alpha)=\alpha$ and $F^{n+1}(\alpha)=F(F^n(\alpha))$.
 
 \begin{theorem}[Fixed points of normal functions]\label{thm:normal-function-fixed-points}
 \uses{def:normal-function, def:supremum-ordinals, def:enumerating-function}
-\source{\cite[Exercise~2.7]{Jech2003}}
+\earliest{\cite[\S81, p.~115]{Hessenberg1906} for the existence of a fixed point of one
+  function, by iteration}
+\origin{\cite[pp.~114--115]{Hausdorff1914} for one function;
+  \cite[Exercise~2.7]{Jech2003} for one function}
+\otherhypotheses{\cite[Theorems~4 and~5, pp.~283--284]{Veblen1908} for functions on an
+  initial ordinal; \cite[Lemmas~3.4.2 and~3.4.4]{Pohlers2009} for functions and closed
+  unbounded sets on a regular uncountable cardinal}
 Let $(F_i)_{i\in I}$ be a family of normal functions indexed by a set $I$. For an
 ordinal $\alpha$ let $N(\alpha)$ be the supremum of the ordinals
 \[
@@ -85,7 +91,12 @@ Proposition~\ref{prop:supremum-ordinals}(1).
 
 \begin{definition}[Derivative of a normal function]\label{def:derivative-normal-function}
 \uses{def:normal-function, def:enumerating-function, thm:normal-function-fixed-points}
-\source{\cite[Definition~3.4.1]{Pohlers2009}}
+\earliest{\cite[\S2, p.~284]{Veblen1908} for a function on an initial ordinal}
+\origin{\cite[p.~115]{Hausdorff1914} for one function;
+  \cite[Definition~3.4.1]{Pohlers2009} for one function}
+\othername{\cite[p.~284]{Veblen1908}: \emph{first derived function};
+  \cite[p.~114]{Hausdorff1914}: \emph{critical numbers} (\emph{kritische Zahlen}) for the
+  fixed points}
 The \emph{derivative} $F'$ of a normal function $F$ is the enumerating function of the
 class $\{\beta:F(\beta)=\beta\}$ of its fixed points, which is unbounded by
 Theorem~\ref{thm:normal-function-fixed-points}(2).
@@ -96,6 +107,9 @@ the functions $F_i$.
 
 \begin{proposition}[Values of the derivative]\label{prop:derivative-normal-function}
 \uses{def:derivative-normal-function, thm:normal-function-fixed-points}
+\origin{\cite[p.~115]{Hausdorff1914} for one function}
+\otherhypotheses{\cite[\S2, Corollary~1, p.~284]{Veblen1908} for one function on an
+  initial ordinal}
 Let $(F_i)_{i\in I}$ be a family of normal functions indexed by a set $I$, let $D$ be its
 derivative, and for an ordinal $\alpha$ let $N(\alpha)$ be the least common fixed point
 $\beta\geq\alpha$ of the functions $F_i$.
@@ -125,6 +139,10 @@ Theorem~\ref{thm:normal-function-fixed-points}(3).
 
 \begin{proposition}\label{prop:fixed-points-sum-product}
 \uses{def:ordinal-arithmetic, def:derivative-normal-function}
+\earliest{\cite[\S81, p.~115]{Hessenberg1906} for the solutions $\alpha\omega$ and
+  $\alpha^\omega$ of the two equations; \cite[\S2, Corollaries~2 and~3,
+  p.~284]{Veblen1908} for the derivatives}
+\origin{\cite[pp.~115--116]{Hausdorff1914}}
 Let $\alpha$, $\beta$, and $\gamma$ be ordinals.
 \begin{enumerate}
 \item $\alpha+\beta=\beta$ if and only if $\alpha\omega\leq\beta$. The derivative of the
@@ -177,7 +195,17 @@ The last statement is the case $\beta=0$, $\gamma=1$.
 
 \begin{definition}[Principal ordinal]\label{def:principal-ordinal}
 \uses{def:ordinal, def:ordinal-arithmetic}
-\source{\cite[Definition~3.3.4 and Exercise~3.3.15]{Pohlers2009}}
+\earliest{\cite[\S64, p.~92]{Hessenberg1906} for the sum, as an ordinal that is equal to
+  each of its remainders}
+\origin{\cite[Definition~3.3.4 and Exercise~3.3.15]{Pohlers2009} for the sum and the
+  product}
+\othername{\cite[p.~92]{Hessenberg1906}: \emph{Hauptzahl} for the sum;
+  \cite[p.~117]{Hessenberg1906}: \emph{delta number} for the product;
+  \cite[p.~282]{Veblen1908}: \emph{self-residual} for the sum;
+  \cite[Exercise~2.13]{Jech2003}: \emph{indecomposable} for the sum}
+\othermeaning{\cite[p.~153]{Jacobsthal1909}: a \emph{Hauptzahl} of an operation is an
+  ordinal $\gamma$ with $\alpha\circ\gamma=\gamma$ for all smaller $\alpha$ from a certain
+  ordinal on}
 Let $\circ$ be a binary operation on ordinals, that is, a class function that assigns an
 ordinal $\alpha\circ\beta$ to every pair $(\alpha,\beta)$ of ordinals. An ordinal
 $\delta$ is \emph{principal} for $\circ$ if $\alpha\circ\beta<\delta$ for all
@@ -191,6 +219,8 @@ multiplicatively indecomposable. Elsewhere the ordinal $0$ is excluded.
 
 \begin{proposition}\label{prop:principal-ordinals}
 \uses{def:principal-ordinal, def:supremum-ordinals, def:normal-function}
+\otherhypotheses{\cite[Theorems~XII and~XIII, p.~155]{Jacobsthal1909} for items (2) and
+  (3), for operations that are defined by a recursion like that of the sum}
 Let $\circ$ be a binary operation on ordinals.
 \begin{enumerate}
 \item $1$ is principal for $\circ$ if and only if $0\circ0=0$.
@@ -220,8 +250,10 @@ and $\delta\leq\alpha\circ\delta$ by Proposition~\ref{prop:normal-function-basic
 
 \begin{theorem}[Additively principal ordinals]\label{thm:additively-principal}
 \uses{def:principal-ordinal, def:ordinal-arithmetic}
-\source{\cite[Exercise~2.13]{Jech2003};
-  see also \cite[Observation~3.3.6 and Exercise~3.3.11]{Pohlers2009}}
+\earliest{\cite[\S\S64--67, pp.~92--96]{Hessenberg1906}}
+\origin{\cite[\S5, no.~10, p.~190]{Jacobsthal1909}; \cite[Observation~3.3.6 and
+  Exercise~3.3.11]{Pohlers2009}}
+\otherhypotheses{\cite[Exercise~2.13]{Jech2003} for limit ordinals $\delta$}
 For an ordinal $\delta\geq1$ the following statements are equivalent.
 \begin{enumerate}
 \item $\delta$ is additively principal, that is, $\alpha+\beta<\delta$ for all
@@ -265,6 +297,7 @@ $\delta$; so (2) holds.
 
 \begin{proposition}\label{prop:additively-principal-rules}
 \uses{def:principal-ordinal, def:ordinal-arithmetic, thm:ordinal-division}
+\earliest{\cite[\S64, p.~93]{Hessenberg1906} for the ordinal $\alpha\delta$ in item (3)}
 Let $\alpha$, $\beta$, $\gamma$, and $\delta$ be ordinals.
 \begin{enumerate}
 \item If $\alpha<\omega^\beta\leq\gamma$, then $\alpha+\gamma=\gamma$.
@@ -310,7 +343,10 @@ $\alpha-\omega^\gamma=\omega^\gamma(n-1)+\rho<\omega^\gamma n\leq\alpha$.
 
 \begin{theorem}[Multiplicatively principal ordinals]\label{thm:multiplicatively-principal}
 \uses{def:principal-ordinal, def:ordinal-arithmetic, thm:ordinal-division}
-\source{\cite[Exercise~3.3.15]{Pohlers2009}}
+\earliest{\cite[\S82, Theorem~LXIX, p.~117]{Hessenberg1906} for infinite ordinals in items
+  (1) and (2)}
+\origin{\cite[pp.~181--182 and~190--191]{Jacobsthal1909} for items (1) and (2);
+  \cite[Exercise~3.3.15]{Pohlers2009} for items (1) and (2)}
 Let $\delta$ be an ordinal.
 \begin{enumerate}
 \item $\delta$ is multiplicatively principal if and only if $\delta\leq2$ or
@@ -371,6 +407,11 @@ Hence
 
 \begin{theorem}[Exponentially principal ordinals]\label{thm:exponentially-principal}
 \uses{def:principal-ordinal, def:ordinal-arithmetic}
+\origin{\cite[\S5, nos.~15 and~16, pp.~192--194]{Jacobsthal1909} for infinite ordinals, by
+  the condition that $\alpha^\delta=\delta$ whenever $2\leq\alpha<\delta$}
+\otherhypotheses{\cite[\S20, Theorems~G and~H, pp.~245--246]{Cantor1897} for the equation
+  $\alpha^\delta=\delta$ with $\alpha$ infinite and countable; \cite[\S83,
+  p.~118]{Hessenberg1906} for the same equation with any infinite $\alpha$}
 Let $\delta$ be an ordinal.
 \begin{enumerate}
 \item $\delta$ is exponentially principal if and only if $\delta\in\{0,2,\omega\}$ or
@@ -416,7 +457,11 @@ shown above.
 
 \begin{theorem}[Cantor normal form]\label{thm:cantor-normal-form}
 \uses{def:ordinal-arithmetic, thm:ordinal-division}
-\source{\cite[Theorem~2.26]{Jech2003}; \cite[Exercise~3.3.13]{Pohlers2009}}
+\earliest{\cite[\S5, no.~6, p.~189]{Jacobsthal1909}}
+\origin{\cite[pp.~120--121]{Hausdorff1914}; \cite[Exercise~3.3.13]{Pohlers2009}}
+\otherhypotheses{\cite[\S19, Theorem~B, p.~237]{Cantor1897} for $\beta=\omega$ and
+  countable $\alpha$; \cite[Theorem~LXIV, p.~101]{Hessenberg1906} and
+  \cite[Theorem~2.26]{Jech2003} for $\beta=\omega$}
 Let $\beta\geq2$ be an ordinal.
 \begin{enumerate}
 \item For every ordinal $\alpha$ there are exactly one $n\in\mathbb{N}$ and exactly one
@@ -468,7 +513,10 @@ $\log_\beta\alpha\leq\alpha$, by Proposition~\ref{prop:ordinal-division-rules}(4
 
 \begin{proposition}[Comparison of Cantor normal forms]\label{prop:cantor-normal-form-comparison}
 \uses{thm:cantor-normal-form}
-\source{see also \cite[Observation~3.3.9]{Pohlers2009}}
+\otherhypotheses{\cite[\S19, p.~238]{Cantor1897} for $\beta=\omega$ and countable
+  ordinals; \cite[\S74, pp.~103--104]{Hessenberg1906} for $\beta=\omega$;
+  \cite[Observation~3.3.9]{Pohlers2009} for $\beta=\omega$, with sums of powers of
+  $\omega$ whose exponents may repeat}
 Let $\beta\geq2$ be an ordinal and let
 \[
 \alpha=\beta^{\gamma_1}\delta_1+\dots+\beta^{\gamma_m}\delta_m,\qquad
@@ -521,7 +569,8 @@ Proposition~\ref{prop:epsilon-numbers}.
 \begin{definition}[Veblen functions]\label{def:veblen-functions}
 \uses{def:normal-function, def:enumerating-function, def:ordinal-arithmetic,
   thm:normal-function-fixed-points, prop:enumerating-function, thm:transfinite-induction}
-\source{\cite[Definition~3.4.6]{Pohlers2009}}
+\earliest{\cite[Theorem~6, p.~285]{Veblen1908} for a function $F$ on an initial ordinal}
+\origin{\cite[Definition~3.4.6]{Pohlers2009} for $F(\beta)=\omega^\beta$}
 Let $F$ be a normal function. A normal function $\varphi^F_\alpha$ is defined for every
 ordinal $\alpha$ by recursion on $\alpha$. The function $\varphi^F_0$ is $F$. For
 $\alpha\geq1$ the function $\varphi^F_\alpha$ is the enumerating function of the class
@@ -546,7 +595,11 @@ applies.
 
 \begin{proposition}[Properties of the Veblen functions]\label{prop:veblen-functions}
 \uses{def:veblen-functions, def:normal-function, def:derivative-normal-function}
-\source{\cite[Theorem~3.4.7, Lemma~3.4.8, Theorem~3.4.9, and Corollary~3.4.10]{Pohlers2009}}
+\otherhypotheses{\cite[Theorem~6 and Corollary~1, p.~285]{Veblen1908} for the derivatives in
+  item (1) and for the normal function in item (4), on an initial ordinal;
+  \cite[Theorem~3.4.7, Lemma~3.4.8, Theorem~3.4.9, and
+  Corollary~3.4.10]{Pohlers2009} for $F(\beta)=\omega^\beta$, without the continuity in
+  item (4)}
 Let $F$ be a normal function and write $\varphi_\alpha$ for $\varphi^F_\alpha$. Let
 $\alpha$, $\alpha'$, $\beta$, $\beta'$, and $\gamma$ be ordinals.
 \begin{enumerate}
@@ -612,7 +665,7 @@ $\varphi_\alpha$.
 
 \begin{theorem}[Normal form with Veblen functions]\label{thm:veblen-normal-form}
 \uses{def:veblen-functions, def:ordinal-arithmetic}
-\source{\cite[Theorem~3.4.11]{Pohlers2009}}
+\origin{\cite[Theorem~3.4.11]{Pohlers2009}}
 Let $\varphi_\alpha$ be the Veblen functions, with $\varphi_0(\beta)=\omega^\beta$.
 \begin{enumerate}
 \item $\alpha<\varphi_\alpha(\alpha)$ for every ordinal $\alpha$, and every value of every
@@ -658,7 +711,10 @@ case.
 
 \begin{definition}[Epsilon numbers, strongly critical ordinals]\label{def:epsilon-gamma-numbers}
 \uses{def:veblen-functions, prop:veblen-functions, def:derivative-normal-function}
-\source{\cite[Chapter~2]{Jech2003}; \cite[Section~3.4.2]{Pohlers2009}}
+\earliest{\cite[\S20, p.~242]{Cantor1897} for the countable epsilon numbers}
+\origin{\cite[\S83, p.~118]{Hessenberg1906} for the epsilon numbers;
+  \cite[p.~24]{Jech2003} for $\varepsilon_0$; \cite[Section~3.4.2,
+  pp.~36--39]{Pohlers2009}}
 Let $\varphi_\alpha$ be the Veblen functions, with $\varphi_0(\beta)=\omega^\beta$. For
 every ordinal $\alpha$ let $\varepsilon_\alpha=\varphi_1(\alpha)$. The ordinals
 $\varepsilon_\alpha$ are the \emph{epsilon numbers}; they are the ordinals $\delta$ with
@@ -673,7 +729,10 @@ with $\varphi_\delta(0)=\delta$, in increasing order. They are called
 
 \begin{proposition}[Epsilon numbers]\label{prop:epsilon-numbers}
 \uses{def:epsilon-gamma-numbers, def:principal-ordinal, def:normal-function}
-\source{\cite[Exercise~2.12]{Jech2003}}
+\earliest{\cite[\S83, pp.~118--119]{Hessenberg1906} for items (1) and (2)}
+\origin{\cite[Exercise~2.12]{Jech2003} for $\varepsilon_0$ in item (2)}
+\otherhypotheses{\cite[\S20, Theorems~A to~F, pp.~242--244]{Cantor1897} for countable
+  ordinals, items (1) and (2)}
 Let $E(\beta)=\omega^\beta$, and let $\alpha$ and $\delta$ be ordinals.
 \begin{enumerate}
 \item The function $\alpha\mapsto\varepsilon_\alpha$ is normal. One has
@@ -707,6 +766,8 @@ $\omega^\delta=\delta$. So $\delta$ is an epsilon number.
 
 \begin{proposition}[The ordinals $\Gamma_\alpha$]\label{prop:gamma-numbers}
 \uses{def:epsilon-gamma-numbers, def:normal-function}
+\origin{\cite[Lemma~3.4.12 and (8.7), p.~153]{Pohlers2009} for the equation in item (1)
+  and for $\Gamma_0$ in item (2)}
 Let $\varphi_\alpha$ be the Veblen functions, let $G(\alpha)=\varphi_\alpha(0)$, and let
 $\alpha$ and $\delta$ be ordinals.
 \begin{enumerate}
@@ -741,7 +802,7 @@ $\Gamma_0\leq\delta$.
 
 \begin{proposition}\label{prop:gamma-numbers-closed}
 \uses{def:epsilon-gamma-numbers}
-\source{\cite[Lemma~3.4.13]{Pohlers2009}}
+\origin{\cite[Lemma~3.4.13]{Pohlers2009}}
 Let $\varphi_\alpha$ be the Veblen functions and let $\delta\geq1$ be an ordinal. One has
 $\delta=\Gamma_\alpha$ for some ordinal $\alpha$ if and only if
 $\varphi_\xi(\eta)<\delta$ for all $\xi,\eta<\delta$.
@@ -764,6 +825,10 @@ $\delta\leq\varphi_\delta(0)$, $\delta$ is one of the ordinals $\Gamma_\alpha$.
 
 \begin{proposition}[Cardinality of the values]\label{prop:veblen-cardinality}
 \uses{def:epsilon-gamma-numbers, def:veblen-functions, def:cardinality}
+\earliest{\cite[\S83, Theorem~LXXII, p.~119]{Hessenberg1906} for the epsilon numbers in
+  item (3): every uncountable cardinal is an epsilon number}
+\origin{\cite[Exercise~3.4.19]{Pohlers2009} for item (3): every uncountable cardinal is
+  strongly critical}
 Let $\varphi_\alpha$ be the Veblen functions, let $\alpha$ and $\beta$ be ordinals, and let
 $\kappa$ be an uncountable cardinal.
 \begin{enumerate}
@@ -822,7 +887,8 @@ $\alpha=0$ is the last statement.
 
 \begin{remark}[Change of the starting function]\label{rem:veblen-indexing}
 \uses{def:veblen-functions, prop:veblen-functions, def:epsilon-gamma-numbers}
-\source{\cite[Definition~3.4.6]{Pohlers2009}; \cite[Definition~VIII.8.25]{Odifreddi1999}}
+\origin{\cite[Definition~3.4.6]{Pohlers2009} and
+  \cite[Definition~VIII.8.25]{Odifreddi1999} for the indexing}
 The indexing is such that $\varphi_0(\beta)=\omega^\beta$ and
 $\varphi_1(\beta)=\varepsilon_\beta$. A change of the starting function shifts the index.
 If $F$ is a normal function and $G=\varphi^F_\beta$, then
@@ -846,7 +912,8 @@ $(\beta,\alpha]=\{\xi:\beta<\xi\leq\alpha\}$.
 
 \begin{proposition}[The order topology of an ordinal]\label{prop:order-topology-ordinals}
 \uses{def:order-topology-ordinals, def:supremum-ordinals, def:enumerating-function}
-\source{\cite[Exercise~3.2.20(a)]{Pohlers2009}}
+\otherhypotheses{\cite[Exercise~3.2.20(a)]{Pohlers2009} for item (4), if $\delta$ is a
+  regular cardinal}
 Let $\delta$ be an ordinal with its order topology, let $A\subseteq\delta$, and let
 $\alpha<\delta$.
 \begin{enumerate}
@@ -908,7 +975,8 @@ $\sup X<\eta$, so $\sup X\in C$ by (4).
 
 \begin{proposition}[Continuity of normal functions]\label{prop:normal-function-continuous}
 \uses{def:order-topology-ordinals, def:normal-function}
-\source{\cite[Exercise~3.2.20(b)]{Pohlers2009}}
+\otherhypotheses{\cite[Exercise~3.2.20(b)]{Pohlers2009} for functions on a closed subset
+  of a regular cardinal with values in the same cardinal}
 Let $\delta$ and $\delta'$ be ordinals and let $F\colon\delta\to\delta'$ be strictly
 increasing. The function $F$ is normal, that is, $F(\lambda)=\sup_{\xi<\lambda}F(\xi)$ for
 every limit ordinal $\lambda<\delta$, if and only if $F$ is continuous for the order
@@ -938,6 +1006,8 @@ $\beta+1<\lambda$, this contradicts $F(\beta+1)\leq\sigma$.
 
 \begin{definition}[Complete lattice, transfinite iteration]\label{def:transfinite-iteration}
 \uses{def:chain-partial-order, thm:transfinite-induction}
+\origin{\cite[Definition~2.1, p.~44]{CousotCousot1979}, by the equations for successor and
+  limit ordinals, which agree with the formula here if $x\leq f(x)$}
 A \emph{complete lattice} is a partially ordered set $L$ in which every subset $A$ has a
 least upper bound $\bigvee A$ and a greatest lower bound $\bigwedge A$. Its least element
 is $\bot=\bigvee\emptyset$ and its greatest element is $\top=\bigwedge\emptyset$. Write
@@ -957,8 +1027,10 @@ a complete lattice on which $f$ is monotone.
 
 \begin{theorem}[Fixed points by transfinite iteration]\label{thm:fixed-points-iteration}
 \uses{def:transfinite-iteration, def:successor-cardinal}
-\source{\cite[Corollary~3.3, p.~47]{CousotCousot1979}; \cite[Exercise~3.4.6]{Avigad2023};
-  \cite[Exercise~1.2.3]{Avigad2023}}
+\earliest{\cite[Theorem~1, p.~286]{Tarski1955} for the existence of a least and a greatest
+  fixed point; \cite[Corollary~3.3, p.~47]{CousotCousot1979} for item (4)}
+\origin{\cite[Exercise~3.4.6]{Avigad2023} for the least and the greatest fixed point;
+  \cite[Exercise~1.2.3]{Avigad2023} for the subsets of a set}
 Let $L$ be a complete lattice, let $f\colon L\to L$ be monotone, let $x\in L$, and let
 $\kappa=|L|^{+}$ be the least cardinal greater than $|L|$.
 \begin{enumerate}
@@ -1029,14 +1101,24 @@ $\omega^{\alpha_0}k_0+\dots+\omega^{\alpha_t}k_t$ with decreasing exponents and 
 $k_i$ \cite{Cantor1897}. This is the case of countable ordinals and of the base $\omega$ in
 Theorem~\ref{thm:cantor-normal-form}. The same paper ends with a study of the countable solutions of
 the equation $\omega^\varepsilon=\varepsilon$, which are called $\varepsilon$-numbers there.
+Hessenberg's book of 1906 has the normal form to the base $\omega$ for all transfinite ordinals
+\cite[Theorem~LXIV, p.~101]{Hessenberg1906}, determines the ordinals that are principal for the sum
+and for the product \cite[\S\S64--67 and~82]{Hessenberg1906}, and finds fixed points of functions
+that commute with limits by iteration \cite[\S81, p.~115]{Hessenberg1906}.
 
 Veblen investigated in 1908 the strictly increasing functions of ordinals that are continuous at
-limits, and extended to them known properties of the transfinite numbers \cite{Veblen1908}. The
-Veblen functions come from this paper, in which the passage from a function to its derivative is
-iterated transfinitely. Jacobsthal showed in 1909 that every ordinal different from $0$ is in
-exactly one way a finite sum, with non-increasing terms, of ordinals that play the part of prime
-numbers for the addition \cite{Jacobsthal1909}. These are the additively principal ordinals
-different from $0$, which are the powers of $\omega$ by Theorem~\ref{thm:additively-principal}.
+limits, and extended to them known properties of the transfinite numbers \cite{Veblen1908}.
+Hausdorff called them normal functions in 1914 \cite[p.~114]{Hausdorff1914}, and described the
+powers of an ordinal as sets of sequences with finitely many nonzero terms, ordered
+lexicographically \cite[pp.~155--156 and~171--172]{Hausdorff1914}. The Veblen functions come from
+this paper, in which the passage from a function to its derivative is iterated transfinitely.
+Jacobsthal showed in 1909 that every ordinal different from $0$ is in exactly one way a finite sum,
+with non-increasing terms, of ordinals that play the part of prime numbers for the addition
+\cite[p.~163]{Jacobsthal1909}. These are the additively principal ordinals different from $0$, which
+are the powers of $\omega$ by Theorem~\ref{thm:additively-principal}. The same paper studies the
+principal ordinals of every operation that is defined by a recursion of a certain kind
+\cite[pp.~153--156]{Jacobsthal1909}, and proves the normal form to an arbitrary base \cite[\S5,
+no.~6, p.~189]{Jacobsthal1909}.
 
 In the 1960s the Veblen functions came into use in proof theory, as a means to denote ordinals
 beyond $\varepsilon_0$. Feferman \cite{Feferman1964} and Schütte \cite{Schuette1965} independently

@@ -762,13 +762,15 @@ $\kappa\cdot\lambda=\kappa+\lambda$ and of some of the rules of cancellation
 
 The powers with an infinite exponent were studied in connection with the continuum problem.
 Bernstein's dissertation of 1901 contains the formula
-$\aleph_n^{\aleph_0}=\aleph_n\cdot2^{\aleph_0}$ for finite $n$ {cite:p}`Bernstein1905`. The
-continuum hypothesis goes back to 1878, when Cantor conjectured that an infinite set of real
-numbers is either countable or equinumerous with the set of all real numbers. The generalised
-hypothesis was introduced by Hausdorff in 1908 {cite:p}`Hausdorff1908`. Gödel proved in 1938
-that it is consistent with the other axioms of set theory {cite:p}`Godel1938`, and Cohen proved
-in 1963, by the method of forcing, that the continuum hypothesis cannot be derived from them
-{cite:p}`Cohen1963`.
+$\aleph_n^{\aleph_0}=\aleph_n\cdot2^{\aleph_0}$ for finite $n$ (p. 150 of {cite}`Bernstein1905`).
+The continuum hypothesis goes back to 1878, when Cantor conjectured that an infinite set of real
+numbers is either countable or equinumerous with the set of all real numbers (pp. 257–258 of
+{cite}`Cantor1878`). The generalised hypothesis was introduced by Hausdorff in 1908, as a hypothesis
+on one regular cardinal at a time, under the name of Cantor's aleph hypothesis; for the cardinal
+$\aleph_{\alpha+1}$ it says that $2^{\aleph_\alpha}=\aleph_{\alpha+1}$ (p. 494 of
+{cite}`Hausdorff1908`). Gödel proved in 1938 that it is consistent with the other axioms of set
+theory {cite:p}`Godel1938`, and Cohen proved in 1963, by the method of forcing, that the continuum
+hypothesis cannot be derived from them {cite:p}`Cohen1963`.
 
 The text follows Chapters 3 to 5 of Jech's book {cite:p}`Jech2003` for the alephs, the powers,
 and the beth numbers. For {prf:ref}`thm-finite-sequences-cardinality` see also Corollary A.3.4

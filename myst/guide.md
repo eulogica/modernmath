@@ -21,7 +21,11 @@ that never changes and is never reused: cite results by tag, not by number. Page
 tags of another kind, described below. On both
 sites, each statement is followed by its flag and a folded box (click
 "Dependencies and links" to open it) with links to what it uses, to what uses it, to
-the Lean declarations that formalise it, to its tag, and to its proof tree. The [search](https://modernmath.com/search/), also in a
+the Lean declarations that formalise it, to its tag, and to its proof tree. Where its
+*sources* are recorded, the title of the box says so, and the box gives the main places in the
+literature where the definition appears or the result is proved, and those where it has another name,
+another meaning, other hypotheses, or a flawed proof. "Earliest source found" means that no
+earlier one is known here, not that there is none. The [search](https://modernmath.com/search/), also in a
 box or the menu of every page, finds statements, pages, areas, and classes of
 MSC2020. Ctrl K or Command K opens it on every page; on this site, it also leads to a
 search of the words of the pages.
@@ -97,8 +101,8 @@ without going through the web pages.
 * **Each page as Markdown.** Replace the last `/` of the address of a page by `.md`:
   <https://modernmath.com/functional-analysis/duality.md> is the page at
   <https://modernmath.com/functional-analysis/duality/>. The maths is in TeX between
-  dollar signs, each statement opens with its number, name, tag, and flag, and the works
-  cited are at the end. The introduction of an area
+  dollar signs, each statement opens with its number, name, tag, and flag and ends with its
+  sources, and the works cited are at the end. The introduction of an area
   (<https://modernmath.com/functional-analysis.md>) lists the copies of its pages, and
   this guide is at <https://modernmath.com/guide.md>. These addresses are as permanent as
   those of the pages themselves.
@@ -117,7 +121,9 @@ without going through the web pages.
   `18A05.1.3`), `name`, `entry` (the `id` of its page), `url`, `tag_url`, `flag`
   (`certified`, `published`, or `preprint`), `main` (whether it is a theorem that no other
   result uses), `uses` and `proof_uses` (the labels of what its statement and its proof rest
-  on), `cites` (the keys of the works it cites), and `text`, the statement in Markdown. What
+  on), `cites` (the keys of the works it is from or relies on), `sources` (the rows of its
+  sources, such as `Sources` and `Other names`, each in Markdown, with the keys of the works in
+  brackets), and `text`, the statement in Markdown. What
   a statement does not have is `null`: definitions, examples, and remarks have no flag.
 
 To cite a page or a statement, give its tag: labels and numbers change when pages are added,
@@ -615,6 +621,14 @@ their densities; and statistical decisions, with the Bayes risk, the minimax ris
 theorem that a decision rule has the smallest mean risk with respect to a prior distribution
 if, for every observation, its decision minimises the mean loss with respect to the posterior
 distribution.
+
+[Quantum theory](#sec-about-quantum-theory) treats the mathematics of quantum information for
+finite-dimensional Hilbert spaces: density operators, which describe the states of a system
+and form a ball in the case of a qubit; measurements, with the uncertainty relation and
+Naimark's theorem; the partial trace, reduced states, and purifications; quantum channels,
+with the theorems on their Choi matrices and Kraus operators; and entanglement, with the
+criteria of Peres and of the Horodeckis for separable states, dense coding, and
+teleportation.
 
 [Information and communication theory,
 circuits](#sec-about-information-and-communication-theory) treats prefix-free and uniquely

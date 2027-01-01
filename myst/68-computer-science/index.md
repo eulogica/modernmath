@@ -1,5 +1,5 @@
 ---
-description: "Computer science, the area 68-XX of MSC2020 in ModernMath: quantum query models and worst-case bounds for Boolean functions."
+description: "Computer science, the area 68-XX of MSC2020 in ModernMath: the class NP and its complete problems, quantum query models, and worst-case bounds for Boolean functions."
 ---
 
 (sec-about-computer-science)=
@@ -19,9 +19,9 @@ in it. Permanent tags assigned in this area begin with ZF.
   engineering.
 * [68Pxx Theory of data](https://modernmath.com/msc/68Pxx/): data structures, searching
   and sorting, databases, information retrieval, encryption, privacy, and coding.
-* [68Qxx Theory of computing](https://modernmath.com/msc/68Qxx/): quantum query models
-  for Boolean functions, with successive and with parallel queries, and the number of
-  queries needed at small error.
+* [68Qxx Theory of computing](https://modernmath.com/msc/68Qxx/): polynomial time, the
+  class NP and its complete problems, quantum query models for Boolean functions, with
+  successive and with parallel queries, and the number of queries needed at small error.
 * [68Rxx Discrete mathematics in relation to computer science](https://modernmath.com/msc/68Rxx/):
   combinatorics, satisfiability, graphs, metric embeddings, and combinatorics on words.
 * [68Txx Artificial intelligence](https://modernmath.com/msc/68Txx/): learning, neural
@@ -46,7 +46,7 @@ in it. Permanent tags assigned in this area begin with ZF.
 
 % history
 
-The two pages follow the unrefereed preprint of Luca Blanchi {cite}`BlanchiQuantum2026`.
+The two pages on quantum queries follow the unrefereed preprint of Luca Blanchi {cite}`BlanchiQuantum2026`.
 
 % formalisation-note
 

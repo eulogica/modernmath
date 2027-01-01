@@ -3,7 +3,8 @@
 Does every infinite-dimensional Banach space contain one of the classical
 spaces $c_0$ or $\ell^p$, an unconditional basic sequence, or a subspace that
 splits as a direct sum? Rosenthal's $\ell^1$ theorem gives a sequential test for
-$\ell^1$, but the other questions have negative answers, through Tsirelson's space
+$\ell^1$, and a space contains a complemented copy of $\ell^1$ exactly when some bounded operator from it to $\ell^1$
+is not compact. The other questions have negative answers, through Tsirelson's space
 and the hereditarily indecomposable spaces. Gowers's dichotomy then explains what can be
 said in general, and it shows that $\ell^2$ is the only space isomorphic to all its subspaces. On this
 page a \emph{subspace} is an infinite-dimensional closed subspace.
@@ -28,6 +29,47 @@ $\ell^1$; the converse fails for separable spaces, as the James tree space shows
 space contains no copy of
 $\ell^1$ if and only if every element of its bidual is the weak* limit of a
 sequence in the space. The last two statements are given here without proof.
+
+\begin{lemma}[Non-compact operators into $\ell^1$]\label{lem:noncompact-operators-ell-one}
+\uses{def:compact-operator, def:complemented-subspace, ex:sequence-spaces}
+\source{\cite[p.~4468]{OikhbergEtAl2026};
+  compare \cite[Chapter~V, Theorem~10, pp.~48--49]{Diestel1984} and \cite[Theorem~4]{BessagaPelczynski1958}}
+Let $X$ be a Banach space, and let $T\colon X\to\ell^1$ be a bounded operator that is not compact. Then $X$ has a
+closed subspace that is isomorphic to $\ell^1$ and complemented in $X$. Conversely, if $X$ has such a subspace, then
+some bounded operator from $X$ to $\ell^1$ is not compact.
+\end{lemma}
+
+\begin{proof}
+\uses{def:compact-operator, def:totally-bounded, cor:compact-closure-complete, thm:bessaga-pelczynski-selection, prop:sequence-space-subspaces, ex:schauder-bases, def:basic-sequence, prop:complemented-projections}
+Let $B_X$ be the closed unit ball of $X$. The closure of $T(B_X)$ is not compact, so $T(B_X)$ is not totally bounded
+(Corollary~\ref{cor:compact-closure-complete}). Hence there is $\delta>0$ such that finitely many balls of radius $\delta$
+never cover $T(B_X)$, and we can choose $x_1,x_2,\dots$ in $B_X$ one after the other with $\|Tx_n-Tx_m\|\geq\delta$ for
+$n\neq m$. For each $k$ the $k$-th coordinates of the vectors $Tx_n$ are bounded by $\|T\|$. By a diagonal argument
+we may pass to a subsequence and assume that they converge as $n\to\infty$, for every $k$. Put $z_n=x_{2n}-x_{2n-1}$. Then
+$\|z_n\|\leq2$, $\|Tz_n\|\geq\delta$, and the $k$-th coordinate of $Tz_n$ tends to $0$ as $n\to\infty$, for every $k$.
+
+The unit vectors form a basis of $\ell^1$ (Example~\ref{ex:schauder-bases}(1)), and their coordinate functionals are the coordinates. By
+Theorem~\ref{thm:bessaga-pelczynski-selection} we may pass to a subsequence once more and assume that $Tz_n=Vu_n$ for all
+$n$, where $V$ is an invertible operator on $\ell^1$ and $(u_n)$ is a block basic sequence of the unit vectors
+(Definition~\ref{def:basic-sequence}). Then $\delta/\|V\|\leq\|u_n\|\leq2\|V^{-1}\|\|T\|$. By Proposition~\ref{prop:sequence-space-subspaces}, applied to the
+normalized block basic sequence of the vectors $u_n/\|u_n\|$, there is a projection $Q_0$ of norm at most $1$ of $\ell^1$ onto the closed linear span of the $u_n$, and
+$\|\sum_na_nu_n\|=\sum_n|a_n|\|u_n\|$ for every $a=(a_n)\in\ell^1$.
+
+Since $\|z_n\|\leq2$, there is a bounded operator $S\colon\ell^1\to X$ with $Sa=\sum_na_nz_n$. It satisfies $TSa=V\bigl(\sum_na_nu_n\bigr)$, and
+\[
+\|T\|\,\|Sa\|\geq\|TSa\|\geq\frac{1}{\|V^{-1}\|}\sum_n|a_n|\|u_n\|\geq\frac{\delta}{\|V\|\,\|V^{-1}\|}\,\|a\|
+\qquad\text{for }a\in\ell^1.
+\]
+So $S$ is an isomorphism of $\ell^1$ onto a closed subspace $Y=S(\ell^1)$ of $X$, and $TS$ is an isomorphism of $\ell^1$ onto a closed subspace
+$W$ of $\ell^1$. The space $W$ contains all the vectors $Vu_n$, and it is contained in their closed linear span. So it is the image under $V$ of the closed linear span of the $u_n$, and $Q=VQ_0V^{-1}$
+is a bounded projection of $\ell^1$ onto $W$. Let $R\colon W\to\ell^1$ be the inverse of $TS\colon\ell^1\to W$, and put
+$P=SRQT$. This is a bounded operator on $X$ with values in $Y$. Since $QTS=TS$, we have $PS=SRTS=S$. So $P$ is the identity on $Y$, and it is
+a projection of $X$ onto $Y$. By Proposition~\ref{prop:complemented-projections} the subspace $Y$ is complemented in $X$.
+
+Conversely, let $Y$ be a closed subspace of $X$, let $U\colon\ell^1\to Y$ be an isomorphism, and let $P$ be a bounded projection of $X$ onto
+$Y$ (Proposition~\ref{prop:complemented-projections}). The operator $T=U^{-1}P$ from $X$ to $\ell^1$ maps the bounded sequence of the vectors $Ue_n$ to the unit
+vectors $e_n$. Since $\|e_n-e_m\|=2$ for $n\neq m$, no subsequence of $(e_n)$ converges, and $T$ is not compact.
+\end{proof}
 
 \begin{theorem}[Tsirelson's space]\label{thm:tsirelson}
 \uses{def:unconditional-basis, def:reflexive}
@@ -123,7 +165,17 @@ consequences for weakly sequentially complete spaces and for spaces with the Sch
 \cite{Dor1975}. James found a separable space with non-separable dual that contains no copy of
 $\ell^1$, the James tree space \cite{James1974Tree}; see \cite[Remark~10.2.3]{AlbiacKalton2006}. Odell
 and Rosenthal described the separable spaces without $\ell^1$ by weak* limits in the bidual
-\cite{OdellRosenthal1975}, \cite[Theorem~10.2.4]{AlbiacKalton2006}. Also in 1974 Tsirelson constructed
+\cite{OdellRosenthal1975}, \cite[Theorem~10.2.4]{AlbiacKalton2006}.
+
+Complemented copies of $\ell^1$ were found earlier. Bessaga and Pe\l{}czy\'nski proved in 1958 that a Banach space has a complemented
+subspace isomorphic to $\ell^1$ if its dual contains a subspace isomorphic to $c_0$ \cite[Theorem~4]{BessagaPelczynski1958}.
+In the proof that Diestel gives, a copy of $c_0$ in the dual defines an operator into $\ell^1$, and the selection principle is
+applied to the images of a bounded sequence \cite[Chapter~V, Theorem~10, pp.~48--49]{Diestel1984}. Oikhberg, Taylor, Tradacete, and
+Troitsky find the complemented copy in the same way from an operator into a space $L^1(\mu)$ that is not weakly
+compact \cite[p.~4468]{OikhbergEtAl2026}. The proof of Lemma~\ref{lem:noncompact-operators-ell-one} is a variant of
+these arguments.
+
+In 1974 Tsirelson constructed
 the first Banach space that contains neither $c_0$ nor any $\ell^p$ \cite{Tsirelson1974}, so that these
 spaces are not the building blocks. Figiel and Johnson then described its dual, which is now called
 Tsirelson's space, and obtained a uniformly convex space with the same property

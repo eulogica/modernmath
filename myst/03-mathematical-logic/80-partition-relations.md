@@ -146,6 +146,10 @@ least index with $x_i\in t$, then $t\setminus\{x_i\}\subseteq X_{i+1}$, and so $
 homogeneous for $c$.
 :::
 
+If the infinite subsets of a countable set are coloured, and not those with $n$ elements, then an
+infinite homogeneous set exists for every finite Borel colouring, but not for every colouring with two
+colours; see also {prf:ref}`cor-galvin-prikry-colouring` and {prf:ref}`prop-set-not-ramsey`.
+
 (sec-end-homogeneous-sets)=
 ## End-homogeneous sets
 

@@ -5746,3 +5746,3487 @@ thm:pure-morphisms:
       (5). The rest of (1), and (2), are instances without names in the
       same file, and they give the other implication of (4).
     checked: 2026-12-28
+
+def:enriched-category:
+  - decl: CategoryTheory.EnrichedCategory
+    match: definition
+    note: >-
+      The composition in Mathlib starts from the tensor product of the
+      hom-objects from x to y and from y to z, in this order. So its
+      enriched categories are those of this page for the monoidal
+      category with the reversed tensor product. The two notions agree
+      for a braided monoidal category, up to the braiding.
+    checked: 2026-12-29
+
+def:enriched-functor:
+  - decl: [CategoryTheory.EnrichedFunctor, CategoryTheory.EnrichedFunctor.comp, CategoryTheory.EnrichedFunctor.id]
+    match: definition
+    note: >-
+      With the order of the tensor product of
+      Definition~\ref{def:enriched-category} in Mathlib.
+    checked: 2026-12-29
+
+prop:enriched-categories-classical:
+  - decl: [CategoryTheory.enrichedCategoryTypeEquivCategory, CategoryTheory.enrichedFunctorTypeEquivFunctor]
+    match: partial
+    note: >-
+      Part (1). For (2), instances without names in the file
+      Bicategory/CatEnriched.lean give the 2-category of a category
+      enriched in Cat. Mathlib defines simplicial categories as
+      categories enriched in simplicial sets, as in (3).
+    checked: 2026-12-29
+
+def:enriched-underlying-category:
+  - decl: [CategoryTheory.ForgetEnrichment, CategoryTheory.ForgetEnrichment.homOf, CategoryTheory.categoryForgetEnrichment, CategoryTheory.EnrichedFunctor.forget]
+    match: definition
+    note: >-
+      The objects, the morphisms, the category, and the underlying
+      functor.
+    checked: 2026-12-29
+
+prop:enriched-hom-functor:
+  - decl: [CategoryTheory.eHomFunctor, CategoryTheory.eHom_whisker_exchange, CategoryTheory.eComp_eHomWhiskerLeft, CategoryTheory.eComp_eHomWhiskerRight, CategoryTheory.eHom_whisker_cancel, CategoryTheory.Iso.eHomCongr]
+    match: partial
+    note: >-
+      The first two declarations are (1), the next two are the first two
+      equations of (2), and the last one is (3). The last equation of
+      (2) is stated for an isomorphism g. All are stated for a category
+      with an enrichment as in
+      Definition~\ref{def:enrichment-of-a-category}. Part (4) is not
+      stated.
+    checked: 2026-12-29
+
+prop:enriched-underlying-category:
+  - decl: [CategoryTheory.categoryForgetEnrichment, CategoryTheory.EnrichedFunctor.forget, CategoryTheory.EnrichedFunctor.forgetComp, CategoryTheory.EnrichedFunctor.forgetId]
+    match: partial
+    note: >-
+      The category axioms of (1), and (2), where the equations between
+      functors are given as natural isomorphisms with identities as
+      components. The last sentence of (3) follows from an instance
+      without a name in the file Bicategory/CatEnriched.lean, as an
+      equivalence of categories. The statement for sets in (3) is not
+      there.
+    checked: 2026-12-29
+
+prop:enriched-change-of-base:
+  - decl: [CategoryTheory.TransportEnrichment, CategoryTheory.TransportEnrichment.eComp_eq, CategoryTheory.TransportEnrichment.eId_eq, CategoryTheory.TransportEnrichment.forgetEnrichmentEquiv]
+    match: partial
+    note: >-
+      The enriched category of (1), by an instance without a name after
+      the first declaration, its composition and its identities, and the
+      last sentence of (3), as an equivalence of categories that is the
+      identity on objects. The enriched functors in (1), then (2), and
+      the first sentence of (3) are not stated.
+    checked: 2026-12-29
+
+def:enriched-natural-transformation:
+  - decl: CategoryTheory.GradedNatTrans
+    match: definition
+    note: >-
+      The components are morphisms from an object A of the Drinfeld
+      centre of V to the hom-objects from Tx to Sx. For the unit object
+      A = I these are the transformations defined here. The declaration
+      EnrichedNatTrans of the same file is a different notion: a natural
+      transformation of the underlying functors.
+    checked: 2026-12-29
+
+thm:enriched-2-category:
+  - decl: CategoryTheory.EnrichedCat.bicategory
+    match: related
+    note: >-
+      The bicategory of enriched categories whose 2-morphisms are all
+      natural transformations of the underlying functors. By (3) it
+      agrees with the 2-category here if the functor of the morphisms
+      from the unit object is faithful.
+    checked: 2026-12-29
+
+prop:enriched-opposite:
+  - decl: [CategoryTheory.EnrichedCategory.opposite, CategoryTheory.forgetEnrichmentOppositeEquivalence]
+    match: same
+    note: >-
+      The last sentence is given as an equivalence of categories that is
+      the identity on objects. A braided monoidal category of Mathlib is
+      defined by the naturality of the braiding and the two hexagon
+      equations, and the equations for the unit object are theorems
+      there.
+    checked: 2026-12-29
+
+def:enrichment-of-a-category:
+  - decl: [CategoryTheory.EnrichedOrdinaryCategory, CategoryTheory.eHomEquiv]
+    match: definition
+    note: >-
+      The class consists of the bijections in the last sentence,
+      compatible with the identities and the composition.
+    checked: 2026-12-29
+
+def:enriched-hom-of-functors:
+  - decl: [CategoryTheory.Enriched.FunctorCategory.HasEnrichedHom, CategoryTheory.Enriched.FunctorCategory.enrichedHom, CategoryTheory.Enriched.FunctorCategory.enrichedHomπ]
+    match: definition
+    note: >-
+      The existence, the object, and the universal wedge.
+    checked: 2026-12-29
+
+thm:enriched-functor-category:
+  - decl: [CategoryTheory.Enriched.FunctorCategory.homEquiv, CategoryTheory.Enriched.FunctorCategory.enrichedOrdinaryCategory, CategoryTheory.Enriched.FunctorCategory.enrichedComp_π, CategoryTheory.Enriched.FunctorCategory.enrichedId_π]
+    match: same
+    note: >-
+      The first declaration is (1), and the second is the enriched
+      category of (2) with the enrichment in (3). The last two say that
+      the evaluations are enriched functors. They determine the
+      composition and the identities, because a morphism to an end is
+      determined by its composites with the projections.
+    checked: 2026-12-29
+
+prop:enriched-functor-category-precomposition:
+  - decl: [CategoryTheory.Enriched.FunctorCategory.precompEnrichedHom, CategoryTheory.Enriched.FunctorCategory.precompEnrichedHom']
+    match: partial
+    note: >-
+      The morphism K* of (1). The second declaration allows functors
+      that are isomorphic to FK and GK. The other statements are not
+      there.
+    checked: 2026-12-29
+
+thm:functor-valued-hom:
+  - decl: [CategoryTheory.Enriched.FunctorCategory.functorEnrichedHom, CategoryTheory.Enriched.FunctorCategory.functorEnrichedCategory, CategoryTheory.Enriched.FunctorCategory.isLimitConeFunctorEnrichedHom, CategoryTheory.Enriched.FunctorCategory.functorEnrichedOrdinaryCategory, CategoryTheory.Enriched.FunctorCategory.functorHomEquiv]
+    match: same
+    note: >-
+      The first two declarations are (1), the third is (2), and the last
+      two are (3).
+    checked: 2026-12-29
+
+def:conical-limit:
+  - decl: [CategoryTheory.Enriched.HasConicalLimit, CategoryTheory.Enriched.HasConicalLimitsOfShape, CategoryTheory.Enriched.HasConicalProduct, CategoryTheory.Enriched.HasConicalPullback, CategoryTheory.Enriched.HasConicalTerminal]
+    match: definition
+    note: >-
+      Mathlib defines the existence of a conical limit, by the existence
+      of a limit in the underlying category that the functors A(x, -)
+      preserve, as in Proposition~\ref{prop:conical-limits-basic}(1).
+    checked: 2026-12-29
+
+prop:conical-limits-basic:
+  - decl: [CategoryTheory.Enriched.HasConicalLimit.of_iso, CategoryTheory.Enriched.HasConicalLimit.of_equiv, CategoryTheory.Enriched.HasConicalLimit.of_equiv_comp]
+    match: partial
+    note: >-
+      Parts (2) and (3). The condition in (1) is the definition in
+      Mathlib.
+    checked: 2026-12-29
+
+def:fibre-of-a-functor:
+  - decl: [CategoryTheory.Functor.Fiber, CategoryTheory.Functor.Fiber.fiberInclusion]
+    match: definition
+    note: >-
+      The category and its inclusion.
+    checked: 2026-12-29
+
+def:cartesian-morphism:
+  - decl: [CategoryTheory.Functor.IsCartesian, CategoryTheory.Functor.IsStronglyCartesian, CategoryTheory.Functor.IsCocartesian, CategoryTheory.Functor.IsStronglyCocartesian]
+    match: definition
+    checked: 2026-12-29
+
+prop:strongly-cartesian-morphisms:
+  - decl: [CategoryTheory.Functor.IsStronglyCartesian.isCartesian_of_isStronglyCartesian, CategoryTheory.Functor.IsCartesian.domainUniqueUpToIso, CategoryTheory.Functor.IsCartesian.of_iso_comp, CategoryTheory.Functor.IsStronglyCartesian.comp, CategoryTheory.Functor.IsStronglyCartesian.of_comp, CategoryTheory.Functor.IsStronglyCartesian.of_isIso, CategoryTheory.Functor.IsStronglyCartesian.isIso_of_base_isIso]
+    match: same
+    note: >-
+      The first three declarations are (1), the next two are (2) and
+      (3), and the last two are (4).
+    checked: 2026-12-29
+
+def:fibred-category:
+  - decl: [CategoryTheory.Functor.IsPreFibered, CategoryTheory.Functor.IsFibered]
+    match: definition
+    note: >-
+      Co-fibred categories are not defined.
+    checked: 2026-12-29
+
+thm:fibred-category-characterisation:
+  - decl: [CategoryTheory.Functor.IsFibered.of_exists_isStronglyCartesian, CategoryTheory.Functor.IsFibered.isStronglyCartesian_of_isCartesian]
+    match: same
+    note: >-
+      The first declaration is the implication from strongly Cartesian
+      lifts to a fibred category. The second says that Cartesian
+      morphisms of a fibred category are strongly Cartesian, which gives
+      the other implication and the last sentence.
+    checked: 2026-12-29
+
+prop:fibred-pullback-functors:
+  - decl: [CategoryTheory.Functor.IsPreFibered.pullbackObj, CategoryTheory.Functor.IsPreFibered.pullbackMap, CategoryTheory.Functor.IsFibered.pullbackPullbackIso, HasFibers.fiber_factorization]
+    match: partial
+    note: >-
+      The first two declarations are a choice of pullbacks, the third is
+      the isomorphism of (2) for one object, and the last one is the
+      factorisation in (4), for a given family of categories that are
+      equivalent to the fibres. The uniqueness in (4), its last
+      sentence, and the pullback functors are not there.
+    checked: 2026-12-29
+
+def:categories-over-a-category:
+  - decl: [CategoryTheory.BasedFunctor, CategoryTheory.BasedNatTrans]
+    match: definition
+    note: >-
+      Morphisms of fibred categories are not defined.
+    checked: 2026-12-29
+
+prop:categories-over-a-category:
+  - decl: [CategoryTheory.BasedCategory.bicategory, CategoryTheory.BasedNatIso.mkNatIso, CategoryTheory.BasedFunctor.isHomLift_iff]
+    match: partial
+    note: >-
+      The first sentence of (1), then (2), and the second sentence of
+      (3) as an equivalence: a morphism lies over f if and only if its
+      image does. The 2-category of fibred categories and the last
+      sentence of (3) are not stated.
+    checked: 2026-12-29
+
+def:grothendieck-construction:
+  - decl: [CategoryTheory.Pseudofunctor.CoGrothendieck, CategoryTheory.Pseudofunctor.CoGrothendieck.Hom, CategoryTheory.Pseudofunctor.CoGrothendieck.category, CategoryTheory.Pseudofunctor.CoGrothendieck.forget]
+    match: definition
+    note: >-
+      The pseudofunctor is defined on the locally discrete bicategory of
+      the opposite of S. The second component of a morphism is the same
+      as here.
+    checked: 2026-12-29
+
+thm:grothendieck-construction-fibred:
+  - decl: [CategoryTheory.Pseudofunctor.CoGrothendieck.category, CategoryTheory.Pseudofunctor.CoGrothendieck.cartesianLift, CategoryTheory.Pseudofunctor.CoGrothendieck.isStronglyCartesian_homCartesianLift, CategoryTheory.Pseudofunctor.CoGrothendieck.ι]
+    match: partial
+    note: >-
+      The category, the strongly Cartesian morphisms, and the functor
+      from F(S). Instances without names in the same file say that the
+      category is fibred and that F(S) is equivalent to the fibre over
+      S. The characterisation of the Cartesian morphisms is not stated.
+    checked: 2026-12-29
+
+prop:grothendieck-construction-transformations:
+  - decl: [CategoryTheory.Pseudofunctor.CoGrothendieck.map, CategoryTheory.Pseudofunctor.CoGrothendieck.map_comp_forget, CategoryTheory.Pseudofunctor.CoGrothendieck.map_id_eq, CategoryTheory.Pseudofunctor.CoGrothendieck.map_comp_eq]
+    match: partial
+    note: >-
+      The functor of (1) over S, and (2). That it preserves Cartesian
+      morphisms, and (3) and (4), are not stated.
+    checked: 2026-12-29
+
+prop:grothendieck-construction-base-change:
+  - decl: [CategoryTheory.Grothendieck.pre, CategoryTheory.Grothendieck.preEquivalence]
+    match: partial
+    note: >-
+      For the covariant construction of
+      Proposition~\ref{prop:covariant-grothendieck-construction} and
+      functors with values in Cat: the functor of (1), and (2). The
+      isomorphism with the pullback is not stated.
+    checked: 2026-12-29
+
+prop:covariant-grothendieck-construction:
+  - decl: [CategoryTheory.Pseudofunctor.Grothendieck, CategoryTheory.Pseudofunctor.Grothendieck.category, CategoryTheory.Pseudofunctor.Grothendieck.forget, CategoryTheory.Pseudofunctor.Grothendieck.map, CategoryTheory.Pseudofunctor.Grothendieck.map_id_eq, CategoryTheory.Pseudofunctor.Grothendieck.map_comp_eq, CategoryTheory.Grothendieck.grothendieckTypeToCat]
+    match: partial
+    note: >-
+      The first three declarations are (1), the next three are (3), and
+      the last one is (4), as an equivalence of categories. Part (2) is
+      not stated. The namespace Grothendieck contains a second
+      construction for functors with values in Cat, to which the last
+      declaration belongs.
+    checked: 2026-12-29
+
+thm:grothendieck-construction-lax-colimit:
+  - decl: [CategoryTheory.Grothendieck.ι, CategoryTheory.Grothendieck.ιNatTrans, CategoryTheory.Grothendieck.functorFrom, CategoryTheory.Grothendieck.ιCompFunctorFrom]
+    match: partial
+    note: >-
+      For functors with values in Cat: the functors and natural
+      transformations ι, the functor E that belongs to a family, and its
+      restriction to the fibres. That every functor arises from exactly
+      one family is not stated.
+    checked: 2026-12-29
+
+def:bicategory:
+  - decl: CategoryTheory.Bicategory
+    match: definition
+    note: >-
+      The composite of a 1-morphism from x to y and one from y to z is
+      written in this order, so the associator is the inverse of the one
+      here. The two unitors are interchanged for the same reason. In
+      place of the operation * the definition contains the compositions
+      of a 2-morphism with a 1-morphism on both sides, and an axiom says
+      that the two ways to compose two 2-morphisms with them agree.
+    checked: 2026-12-29
+
+prop:bicategory-composition-functors:
+  - decl: [CategoryTheory.Bicategory.whiskerLeftIso, CategoryTheory.Bicategory.whiskerRightIso, CategoryTheory.Bicategory.precomposing, CategoryTheory.Bicategory.postcomposing, CategoryTheory.Bicategory.associatorNatIsoLeft, CategoryTheory.Bicategory.associatorNatIsoRight, CategoryTheory.Bicategory.associatorNatIsoMiddle, CategoryTheory.Bicategory.rightUnitorNatIso, CategoryTheory.Bicategory.leftUnitorNatIso, CategoryTheory.Bicategory.whiskerLeft_iff, CategoryTheory.Bicategory.whiskerRight_iff]
+    match: partial
+    note: >-
+      The first two declarations are the last sentence of (1), whose
+      equations belong to the axioms in Mathlib. The next seven are the
+      functors and the natural isomorphisms in (2). The last two are the
+      last sentence of (3). That the functors in (3) are full is not
+      stated.
+    checked: 2026-12-29
+
+thm:bicategory-unit-coherence:
+  - decl: [CategoryTheory.Bicategory.leftUnitor_whiskerRight, CategoryTheory.Bicategory.whiskerLeft_rightUnitor, CategoryTheory.Bicategory.unitors_equal]
+    match: same
+    note: >-
+      The composites are written in the opposite order, so the first two
+      equations here are the second and the first of Mathlib.
+    checked: 2026-12-29
+
+prop:strict-and-locally-discrete-bicategories:
+  - decl: [CategoryTheory.Bicategory.Strict, CategoryTheory.StrictBicategory.category, CategoryTheory.locallyDiscreteBicategory, CategoryTheory.locallyDiscreteBicategory.strict]
+    match: partial
+    note: >-
+      Mathlib defines 2-categories by the condition in (1). The second
+      declaration is the underlying category, and the last two are the
+      2-category of a category in (2). The second sentence of (2) is not
+      stated.
+    checked: 2026-12-29
+
+prop:bicategories-and-monoidal-categories:
+  - decl: [CategoryTheory.EndMonoidal, CategoryTheory.MonoidalSingleObj, CategoryTheory.MonoidalSingleObj.endMonoidalStarFunctorEquivalence]
+    match: partial
+    note: >-
+      The monoidal category of (1), the bicategory with one object of
+      (2), by instances without names after the first two declarations,
+      and the last claim of (2), as an equivalence of categories given
+      by a monoidal functor. The tensor products are written in the
+      order of the composites of Mathlib.
+    checked: 2026-12-29
+
+def:opposite-bicategory:
+  - decl: [Bicategory.Opposite.bicategory, CategoryTheory.Bicategory.prod, CategoryTheory.Bicategory.InducedBicategory, CategoryTheory.Bicategory.InducedBicategory.bicategory]
+    match: definition
+    note: >-
+      Parts (1), (3), and (4). The co-opposite bicategory is not
+      defined.
+    checked: 2026-12-29
+
+prop:bicategory-constructions:
+  - decl: [Bicategory.Opposite.bicategory, CategoryTheory.Bicategory.prod, CategoryTheory.Bicategory.InducedBicategory.bicategory]
+    match: partial
+    note: >-
+      The bicategories in (1), (3), and (4) of the definition. Instances
+      without names say that products and induced bicategories of
+      2-categories are 2-categories.
+    checked: 2026-12-29
+
+ex:bicategories:
+  - decl: [Bimod, Bimod.tensorBimod, Bimod.monBicategory]
+    match: partial
+    note: >-
+      The bicategory of the monoid objects of a monoidal category, whose
+      1-morphisms are the bimodules. For abelian groups the monoid
+      objects are the rings. The 1-morphisms from R to S are bimodules
+      with the left action of R and the right action of S. The last two
+      sentences are not stated.
+    checked: 2026-12-29
+
+def:lax-functor:
+  - decl: [CategoryTheory.LaxFunctor, CategoryTheory.OplaxFunctor]
+    match: definition
+    checked: 2026-12-29
+
+def:pseudofunctor:
+  - decl: [CategoryTheory.Pseudofunctor, CategoryTheory.StrictlyUnitaryPseudofunctor, CategoryTheory.StrictPseudofunctor]
+    match: definition
+    note: >-
+      The last two are defined by the equations for the 1-morphisms and
+      by the condition that the comparison isomorphisms are the
+      identities that belong to these equations.
+    checked: 2026-12-29
+
+prop:lax-functor-special-cases:
+  - decl: [CategoryTheory.Functor.toPseudofunctor, CategoryTheory.StrictPseudofunctor.mk'', CategoryTheory.Pseudofunctor.ObjectProperty.fullsubcategory]
+    match: partial
+    note: >-
+      From (1), the pseudofunctor that a functor gives, and the strict
+      pseudofunctor that a 2-functor gives. The last declaration is (3).
+      Part (2) is not stated.
+    checked: 2026-12-29
+
+prop:composition-of-lax-functors:
+  - decl: [CategoryTheory.LaxFunctor.comp, CategoryTheory.Pseudofunctor.comp, CategoryTheory.StrictlyUnitaryPseudofunctor.comp, CategoryTheory.StrictPseudofunctor.comp, CategoryTheory.StrictlyUnitaryLaxFunctor.comp_assoc, CategoryTheory.StrictlyUnitaryLaxFunctor.id_comp, CategoryTheory.StrictlyUnitaryLaxFunctor.comp_id]
+    match: partial
+    note: >-
+      The composites. That the composition is associative and has
+      neutral elements is stated only for strictly unitary lax functors.
+    checked: 2026-12-29
+
+def:pith:
+  - decl: CategoryTheory.Bicategory.Pith
+    match: definition
+    note: >-
+      The bicategory is an instance without a name in the same file.
+    checked: 2026-12-29
+
+prop:pith-of-a-bicategory:
+  - decl: [CategoryTheory.Bicategory.Pith.inclusion, CategoryTheory.Bicategory.Pseudofunctor.ofLaxFunctorToLocallyGroupoid, CategoryTheory.Bicategory.Pseudofunctor.ofOplaxFunctorToLocallyGroupoid, CategoryTheory.Bicategory.Pith.pseudofunctorToPith]
+    match: partial
+    note: >-
+      The inclusion in (1), then (2), and the pseudofunctor in (3). Its
+      composite with the inclusion is given up to a strong
+      transformation that consists of isomorphisms, and the uniqueness
+      is not stated.
+    checked: 2026-12-29
+
+def:lax-transformation:
+  - decl: [CategoryTheory.Lax.LaxTrans, CategoryTheory.Lax.StrongTrans, CategoryTheory.Lax.OplaxTrans]
+    match: definition
+    note: >-
+      The namespace Oplax contains the corresponding notions for oplax
+      functors, and the namespace Pseudofunctor contains the strong
+      transformations of pseudofunctors.
+    checked: 2026-12-29
+
+def:modification:
+  - decl: CategoryTheory.Lax.LaxTrans.Modification
+    match: definition
+    note: >-
+      Mathlib also has modifications between oplax transformations, and
+      between transformations of oplax functors and of pseudofunctors.
+    checked: 2026-12-29
+
+thm:functor-bicategory:
+  - decl: [CategoryTheory.Lax.LaxTrans.vComp, CategoryTheory.Lax.LaxTrans.Modification.vcomp, CategoryTheory.Lax.LaxTrans.LaxFunctor.bicategory, CategoryTheory.Lax.LaxTrans.isoMk, CategoryTheory.Pseudofunctor.StrongTrans.isoMk]
+    match: partial
+    note: >-
+      The first three declarations are (1) without the last sentence.
+      The last two give one implication of (3), for lax functors and for
+      pseudofunctors. The bicategory of pseudofunctors in (2) is an
+      instance without a name in the file FunctorBicategory/Pseudo.lean.
+    checked: 2026-12-29
+
+def:representable-pseudofunctor:
+  - decl: CategoryTheory.Bicategory.yoneda₀
+    match: definition
+    checked: 2026-12-29
+
+thm:bicategorical-yoneda-lemma:
+  - decl: [CategoryTheory.Bicategory.yoneda₀, CategoryTheory.Bicategory.postcomp₂, CategoryTheory.Bicategory.postcomposing₂, CategoryTheory.Bicategory.yoneda]
+    match: partial
+    note: >-
+      Part (1): the pseudofunctors hₓ, the strong transformations, the
+      modifications, and the pseudofunctor h.
+    checked: 2026-12-29
+
+def:monad-in-a-bicategory:
+  - decl: CategoryTheory.Bicategory.Comonad
+    match: partial
+    note: >-
+      Comonads, as comonoid objects of the monoidal category of the
+      1-morphisms from x to x. Monads in a bicategory are not defined.
+    checked: 2026-12-29
+
+prop:monads-as-lax-functors:
+  - decl: [CategoryTheory.Bicategory.Comonad.ofOplaxFromUnit, CategoryTheory.Bicategory.Comonad.toOplax, CategoryTheory.Bicategory.OplaxTrans.ComonadBicat.mkOfComonad_hom, CategoryTheory.Bicategory.OplaxTrans.ComonadBicat.mkOfComonad_counit, CategoryTheory.Bicategory.OplaxTrans.ComonadBicat.mkOfComonad_comul]
+    match: partial
+    note: >-
+      The first two declarations are the two directions of the
+      correspondence between oplax functors and comonads in (1). The
+      others say that the comonad of the oplax functor of a comonad is
+      the given one. The other composite, the statement for monads, and
+      (2) are not stated.
+    checked: 2026-12-29
+
+def:free-bicategory:
+  - decl: [CategoryTheory.FreeBicategory, CategoryTheory.FreeBicategory.bicategory, CategoryTheory.FreeBicategory.of, CategoryTheory.FreeBicategory.normalize]
+    match: definition
+    note: >-
+      The objects, the bicategory, the inclusion of the quiver, and the
+      underlying path of a 1-morphism, which is the value of the
+      pseudofunctor in the last declaration.
+    checked: 2026-12-29
+
+prop:free-bicategory-universal-property:
+  - decl: CategoryTheory.FreeBicategory.lift
+    match: partial
+    note: >-
+      The pseudofunctor, whose comparison isomorphisms are identities.
+      The uniqueness is not stated.
+    checked: 2026-12-29
+
+thm:free-bicategory-coherence:
+  - decl: [CategoryTheory.FreeBicategory.locally_thin, CategoryTheory.FreeBicategory.normalize, CategoryTheory.FreeBicategory.normalizeEquiv]
+    match: same
+    note: >-
+      The first declaration says that any two 2-morphisms with the same
+      source and target are equal. The second is the pseudofunctor in
+      (2), and the third says that it is an equivalence on the
+      categories of 1-morphisms, which gives the rest of (1).
+    checked: 2026-12-29
+
+thm:bicategory-coherence:
+  - decl: [CategoryTheory.FreeBicategory.lift, CategoryTheory.FreeBicategory.normalizeEquiv, CategoryTheory.FreeBicategory.locally_thin]
+    match: general
+    note: >-
+      The formal composites in a bicategory are the 1-morphisms of a
+      free bicategory, and the 2-morphisms in question are the images of
+      its 2-morphisms under the pseudofunctor of the first declaration.
+      By the second one there is an isomorphism between two 1-morphisms
+      with the same path, and by the third one any two 2-morphisms with
+      the same source and target are equal.
+    checked: 2026-12-29
+
+def:adjunction-in-a-bicategory:
+  - decl: [CategoryTheory.Bicategory.Adjunction, CategoryTheory.Bicategory.Equivalence, CategoryTheory.Bicategory.IsLeftAdjoint, CategoryTheory.Bicategory.IsRightAdjoint]
+    match: definition
+    note: >-
+      The equivalences of Mathlib are the adjoint equivalences here.
+      Their definition asks only for the first triangle identity, which
+      implies the second one.
+    checked: 2026-12-29
+
+prop:adjunctions-in-bicategories-basic:
+  - decl: [CategoryTheory.Adjunction.toCat, CategoryTheory.Adjunction.ofCat, CategoryTheory.Bicategory.Adjunction.id, CategoryTheory.Bicategory.Adjunction.comp, CategoryTheory.Pseudofunctor.mapAdjunction]
+    match: partial
+    note: >-
+      The first two declarations are (1), the next two are (2), and the
+      last one is the first sentence of (4). Part (3), the last sentence
+      of (4), and (5) are not stated.
+    checked: 2026-12-29
+
+prop:adjunction-transposes:
+  - decl: [CategoryTheory.Bicategory.Adjunction.homEquiv₂, CategoryTheory.Bicategory.Adjunction.homEquiv₁]
+    match: partial
+    note: >-
+      The bijections of (1) and (2). The adjunctions between the
+      functors of composition are not stated.
+    checked: 2026-12-29
+
+thm:adjoint-equivalences-in-bicategories:
+  - decl: [CategoryTheory.Bicategory.adjointifyCounit, CategoryTheory.Bicategory.Equivalence.mkOfAdjointifyCounit, CategoryTheory.Bicategory.right_triangle_of_left_triangle, CategoryTheory.Bicategory.Equivalence.adj, CategoryTheory.Bicategory.RetractArrow₁.equivalence]
+    match: partial
+    note: >-
+      The first four declarations are (1) without the uniqueness of ε.
+      The last one is (2), for data with one more compatibility between
+      the given isomorphisms.
+    checked: 2026-12-29
+
+def:mates:
+  - decl: [CategoryTheory.Bicategory.mateEquiv, CategoryTheory.Bicategory.conjugateEquiv, CategoryTheory.mateEquiv, CategoryTheory.conjugateEquiv]
+    match: definition
+    note: >-
+      The first two are bijections for adjunctions in a bicategory, and
+      the last two are the same bijections for functors.
+    checked: 2026-12-29
+
+thm:mates-correspondence:
+  - decl: [CategoryTheory.Bicategory.mateEquiv, CategoryTheory.Bicategory.mateEquiv_apply', CategoryTheory.Bicategory.mateEquiv_symm_apply', CategoryTheory.Bicategory.mateEquiv_eq_iff, CategoryTheory.mateEquiv, CategoryTheory.mateEquiv_counit, CategoryTheory.unit_mateEquiv]
+    match: partial
+    note: >-
+      The first four declarations are for a bicategory: the bijection,
+      the formulas for it and for its inverse, and the statement that
+      the mate is the only 2-morphism that satisfies the second
+      equation. The others are for functors: the bijection and the two
+      equations. That the first equation determines the mate is not
+      stated.
+    checked: 2026-12-29
+
+thm:mates-pasting:
+  - decl: [CategoryTheory.Bicategory.mateEquiv_vcomp, CategoryTheory.Bicategory.mateEquiv_hcomp, CategoryTheory.Bicategory.iterated_mateEquiv_conjugateEquiv, CategoryTheory.mateEquiv_vcomp, CategoryTheory.mateEquiv_hcomp, CategoryTheory.iterated_mateEquiv_conjugateEquiv]
+    match: same
+    note: >-
+      The first three declarations are the three parts for a bicategory,
+      and the last three are the same statements for functors.
+    checked: 2026-12-29
+
+cor:conjugate-2-morphisms:
+  - decl: [CategoryTheory.Bicategory.conjugateEquiv_id, CategoryTheory.Bicategory.conjugateEquiv_comp, CategoryTheory.Bicategory.conjugateEquiv_iso, CategoryTheory.Bicategory.conjugateEquiv_of_iso]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the last two are (2). Part
+      (3) is not stated.
+    checked: 2026-12-29
+
+prop:bicategory-of-adjunctions:
+  - decl: [CategoryTheory.Bicategory.Adj, CategoryTheory.Bicategory.Adj.Hom₂, CategoryTheory.Bicategory.Adj.forget₁, CategoryTheory.Bicategory.Adj.hom₂_ext]
+    match: partial
+    note: >-
+      The bicategory, by an instance without a name in the same file,
+      its 2-morphisms, and the first of the two pseudofunctors. The last
+      declaration says that this pseudofunctor is injective on
+      2-morphisms. The rest of the last sentence is not stated.
+    checked: 2026-12-29
+
+ex:adjunctions-in-bicategories:
+  - decl: [FGModuleCat.exactPairing, FGModuleCat.FGModuleCatCoevaluation_apply_one, FGModuleCat.FGModuleCatEvaluation_apply, ModuleCat.extendRestrictScalarsAdj]
+    match: partial
+    note: >-
+      The first declaration is (1), as a duality in the monoidal
+      category of finite-dimensional vector spaces, with the factors of
+      the tensor products in the other order. The next two are the
+      formulas for the unit and the counit. The last one is the
+      adjunction at the end of (2), for commutative rings. The
+      adjunction of bimodules is not stated.
+    checked: 2026-12-29
+
+def:kan-extension-in-a-bicategory:
+  - decl: [CategoryTheory.Bicategory.LeftExtension, CategoryTheory.Bicategory.LeftExtension.IsKan, CategoryTheory.Bicategory.LeftExtension.IsAbsKan, CategoryTheory.Bicategory.Lan.CommuteWith, CategoryTheory.Bicategory.RightExtension, CategoryTheory.Bicategory.RightExtension.IsKan]
+    match: definition
+    note: >-
+      A left Kan extension is defined as an initial object of the
+      category of left extensions. The fourth declaration says that a
+      1-morphism preserves a chosen left Kan extension.
+    checked: 2026-12-29
+
+def:kan-lift-in-a-bicategory:
+  - decl: [CategoryTheory.Bicategory.LeftLift, CategoryTheory.Bicategory.LeftLift.IsKan, CategoryTheory.Bicategory.LeftLift.IsAbsKan, CategoryTheory.Bicategory.RightLift, CategoryTheory.Bicategory.RightLift.IsKan]
+    match: definition
+    checked: 2026-12-29
+
+prop:kan-extensions-in-bicategories-basic:
+  - decl: [CategoryTheory.Bicategory.LeftExtension.IsKan.uniqueUpToIso, CategoryTheory.Bicategory.LeftExtension.IsKan.ofIso, CategoryTheory.Bicategory.LeftExtension.IsKan.ofIsoKan, CategoryTheory.Bicategory.LeftExtension.IsAbsKan.ofIso, CategoryTheory.Bicategory.LeftExtension.IsAbsKan.ofIsoAbsKan, CategoryTheory.isRightAdjoint_iff_hasInitial_structuredArrow, CategoryTheory.leftAdjointOfStructuredArrowInitials, CategoryTheory.adjunctionOfStructuredArrowInitials]
+    match: partial
+    note: >-
+      The first declaration is (2), and the next four give (3): the
+      second and the fourth for isomorphisms of f and g, the third and
+      the fifth for an isomorphism of h. The last three are (4) for an
+      arbitrary functor in place of the precomposition with f, since a
+      left Kan extension is an initial object of a category of
+      structured arrows. Part (1) is a reformulation of the definition.
+    checked: 2026-12-29
+
+prop:pasting-kan-extensions:
+  - decl: [CategoryTheory.Bicategory.LeftExtension.isKanEquivIsKanPaste, CategoryTheory.Bicategory.LeftExtension.isAbsKanEquivIsAbsKanPaste]
+    match: same
+    checked: 2026-12-29
+
+thm:adjunctions-as-kan-extensions-in-bicategories:
+  - decl: [CategoryTheory.Bicategory.Adjunction.isAbsoluteLeftKan, CategoryTheory.Bicategory.Adjunction.isAbsoluteLeftKanLift, CategoryTheory.Bicategory.LeftExtension.IsKan.adjunction, CategoryTheory.Bicategory.LeftLift.IsKan.adjunction, CategoryTheory.Bicategory.isLeftAdjoint_tfae, CategoryTheory.Bicategory.isRightAdjoint_tfae]
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2) and (3),
+      and the fifth is the last sentence. The last one is the
+      corresponding statement for left Kan lifts.
+    checked: 2026-12-29
+
+prop:left-adjoints-preserve-kan-extensions-in-bicategories:
+  - decl: CategoryTheory.Bicategory.LeftExtension.isKanOfWhiskerLeftAdjoint
+    match: same
+    checked: 2026-12-29
+
+def:span:
+  - decl: [CategoryTheory.Span, CategoryTheory.Span.Hom, CategoryTheory.Span.comp, CategoryTheory.Span.id]
+    match: definition
+    note: >-
+      The conditions on the pullbacks are given by classes of properties
+      of the two classes of morphisms.
+    checked: 2026-12-29
+
+thm:bicategory-of-spans:
+  - decl: [CategoryTheory.Span.SpanBicat, CategoryTheory.Span.SpanBicat.compPullbackCone, CategoryTheory.Span.SpanBicat.isLimitCompPullbackCone, CategoryTheory.Span.SpanBicat.associator, CategoryTheory.Span.SpanBicat.leftUnitor, CategoryTheory.Span.SpanBicat.rightUnitor]
+    match: same
+    note: >-
+      The objects, the pullbacks in the composites, and the associators
+      and unitors with their projections. The bicategory is an instance
+      without a name in the same file.
+    checked: 2026-12-29
+
+thm:bicategory-of-profunctors:
+  - decl: [CategoryTheory.ProfCat.bicategory, CategoryTheory.Profunctor.comp, CategoryTheory.Profunctor.associator, CategoryTheory.Profunctor.leftUnitor, CategoryTheory.Profunctor.rightUnitor]
+    match: same
+    note: >-
+      For categories whose sets of objects and of morphisms are in the
+      same universe. The composite of profunctors is written in the
+      opposite order.
+    checked: 2026-12-29
+
+prop:functors-as-profunctors:
+  - decl: [CategoryTheory.Functor.toProfunctor, CategoryTheory.Functor.toProfunctorRev]
+    match: partial
+    note: >-
+      The definitions of the two profunctors of a functor. The three
+      statements are not there.
+    checked: 2026-12-29
+
+prop:limits-of-small-categories:
+  - decl: [CategoryTheory.Cat.HasLimits.limitCone, CategoryTheory.Cat.HasLimits.limitConeIsLimit, CategoryTheory.Cat.HasLimits.homDiagram, CategoryTheory.Cat.isTerminalOfUniqueOfIsDiscrete, CategoryTheory.Cat.isoDiscretePUnitOfIsTerminal]
+    match: partial
+    note: >-
+      The first two declarations are the limit, whose set of objects is
+      the limit of the sets of objects. The third is the diagram of the
+      sets of morphisms, whose limits are the sets of morphisms of the
+      limit. The last two are (2), where a terminal category is
+      isomorphic to the discrete category with one object. An instance
+      without a name says that the functor of objects preserves limits.
+      For the functor of morphisms this is not stated.
+    checked: 2026-12-29
+
+thm:sets-and-small-categories:
+  - decl: [CategoryTheory.Cat.connectedComponentsTypeToCatAdj, CategoryTheory.Cat.typeToCatObjectsAdj, CategoryTheory.Codiscrete.adj]
+    match: partial
+    note: >-
+      The three adjunctions, from the left to the right. Instances
+      without names in the file Category/Cat.lean say that D is fully
+      faithful. The same statement for the functor Δ, and (2), are not
+      there.
+    checked: 2026-12-29
+
+thm:small-categories-cartesian-closed:
+  - decl: [CategoryTheory.curryingIso, CategoryTheory.Cat.cartesianClosed, CategoryTheory.Cat.ihom_obj, CategoryTheory.flippingIso]
+    match: partial
+    note: >-
+      The first declaration is (1), the next two are (2), and the last
+      one is (3). The naturality of (1) in all three variables is not
+      stated.
+    checked: 2026-12-29
+
+prop:opposite-as-involution:
+  - decl: [CategoryTheory.Cat.opFunctor, CategoryTheory.Cat.opFunctorInvolutive, CategoryTheory.Cat.opEquivalence, CategoryTheory.NatTrans.op, CategoryTheory.Functor.opUnopEquiv, CategoryTheory.Adjunction.op, CategoryTheory.Adjunction.unop]
+    match: partial
+    note: >-
+      The first three declarations are the first sentence, where the
+      functor is its own inverse up to a natural isomorphism. The next
+      two are the rule for natural transformations, as an equivalence of
+      categories, and the last two are the last sentence. The
+      isomorphism of 2-categories is not stated.
+    checked: 2026-12-29
+
+prop:colimits-of-small-categories:
+  - decl: [CategoryTheory.Sigma.sigma, CategoryTheory.Sigma.incl, CategoryTheory.Sigma.desc, CategoryTheory.Sigma.inclDesc, CategoryTheory.Sigma.descUniq]
+    match: partial
+    note: >-
+      The disjoint union in (3) and its universal property, up to
+      natural isomorphisms. An instance without a name in the file
+      Category/Cat/Colimit.lean says that all small colimits exist.
+      Parts (1) and (2) are not stated.
+    checked: 2026-12-29
+
+def:join-of-categories:
+  - decl: [CategoryTheory.Join, CategoryTheory.Join.Hom, CategoryTheory.Join.inclLeft, CategoryTheory.Join.inclRight, CategoryTheory.Join.inclLeftFullyFaithful, CategoryTheory.Join.inclRightFullyFaithful, CategoryTheory.Join.edge, CategoryTheory.Join.edgeTransform]
+    match: definition
+    note: >-
+      The categories with an added terminal or initial object are
+      defined separately, as WithTerminal and WithInitial. They are not
+      compared with the join.
+    checked: 2026-12-29
+
+thm:functors-out-of-a-join:
+  - decl: [CategoryTheory.Join.mkFunctor, CategoryTheory.Join.mkFunctorLeft, CategoryTheory.Join.mkFunctorRight, CategoryTheory.Join.mkFunctor_map_edge, CategoryTheory.Join.isoMkFunctor, CategoryTheory.Join.mkNatTrans, CategoryTheory.Join.eq_mkNatTrans, CategoryTheory.Join.natTrans_ext, CategoryTheory.Join.mkNatIso]
+    match: same
+    note: >-
+      The first five declarations are (1), where the restrictions and
+      the uniqueness are given by natural isomorphisms with identities
+      as components. The next three are the first sentence of (2), and
+      the last one is the second sentence.
+    checked: 2026-12-29
+
+prop:functoriality-of-joins:
+  - decl: [CategoryTheory.Join.mapPair, CategoryTheory.Join.mapPairId, CategoryTheory.Join.mapPairComp, CategoryTheory.Join.mapWhiskerLeft, CategoryTheory.Join.mapWhiskerRight, CategoryTheory.Join.pseudofunctorLeft, CategoryTheory.Join.pseudofunctorRight, CategoryTheory.Join.mapPairEquiv, CategoryTheory.Join.opEquiv]
+    match: partial
+    note: >-
+      The first seven declarations are (1), with pseudofunctors in place
+      of 2-functors. The eighth is one implication of the last sentence
+      of (2), and the last one is the third isomorphism of (3), as an
+      equivalence of categories. The other statements are not there.
+    checked: 2026-12-29
+
+prop:joins-and-cones:
+  - decl: [CategoryTheory.WithTerminal, CategoryTheory.WithInitial, CategoryTheory.WithTerminal.equivComma, CategoryTheory.WithTerminal.liftFromOver]
+    match: partial
+    note: >-
+      For the categories WithTerminal and WithInitial, which are not
+      compared with the join: the third declaration is the first half of
+      (1), as an equivalence of categories, and it has a dual with the
+      name WithInitial.equivComma. The last one is one direction of the
+      last sentence of (3). The other statements are not there.
+    checked: 2026-12-29
+
+prop:joins-and-final-functors:
+  - decl: [CategoryTheory.Join.costructuredArrowEquiv, CategoryTheory.Join.structuredArrowEquiv]
+    match: partial
+    note: >-
+      Part (1), with equivalences of categories. Two instances without
+      names in the same file say in (2) that the inclusion j is final if
+      D is connected and that the inclusion i is initial if C is
+      connected.
+    checked: 2026-12-29
+
+def:algebra-of-an-endofunctor:
+  - decl: [CategoryTheory.Endofunctor.Algebra, CategoryTheory.Endofunctor.Algebra.Hom, CategoryTheory.Endofunctor.Algebra.forget, CategoryTheory.Endofunctor.Coalgebra, CategoryTheory.Endofunctor.Coalgebra.Hom, CategoryTheory.Endofunctor.Coalgebra.forget]
+    match: definition
+    note: >-
+      The structures, their morphisms, and the forgetful functors.
+      Coalgebras are defined directly, and not by the opposite category.
+    checked: 2026-12-29
+
+prop:algebras-of-an-endofunctor-basic:
+  - decl: [CategoryTheory.Endofunctor.Algebra.forget_faithful, CategoryTheory.Endofunctor.Algebra.forget_reflects_iso, CategoryTheory.Endofunctor.Algebra.iso_of_iso, CategoryTheory.Endofunctor.Algebra.epi_of_epi, CategoryTheory.Endofunctor.Algebra.mono_of_mono, CategoryTheory.Endofunctor.Algebra.functorOfNatTrans, CategoryTheory.Endofunctor.Algebra.functorOfNatTransId, CategoryTheory.Endofunctor.Algebra.functorOfNatTransComp, CategoryTheory.Endofunctor.Algebra.equivOfNatIso, CategoryTheory.Endofunctor.Coalgebra.forget_faithful, CategoryTheory.Endofunctor.Coalgebra.forget_reflects_iso, CategoryTheory.Endofunctor.Coalgebra.iso_of_iso, CategoryTheory.Endofunctor.Coalgebra.epi_of_epi, CategoryTheory.Endofunctor.Coalgebra.mono_of_mono, CategoryTheory.Endofunctor.Coalgebra.functorOfNatTrans, CategoryTheory.Endofunctor.Coalgebra.functorOfNatTransId, CategoryTheory.Endofunctor.Coalgebra.functorOfNatTransComp, CategoryTheory.Endofunctor.Coalgebra.equivOfNatIso]
+    match: same
+    note: >-
+      The first nine declarations are for algebras, and the others are
+      the same statements for coalgebras. The equations between functors
+      are given as natural isomorphisms with identities as components.
+    checked: 2026-12-29
+
+thm:lambek-lemma:
+  - decl: [CategoryTheory.Endofunctor.Algebra.Initial.str_isIso, CategoryTheory.Endofunctor.Coalgebra.Terminal.str_isIso]
+    match: same
+    checked: 2026-12-29
+
+thm:algebras-of-adjoint-endofunctors:
+  - decl: [CategoryTheory.Endofunctor.Adjunction.algebraCoalgebraEquiv, CategoryTheory.Endofunctor.Adjunction.Algebra.toCoalgebraOf, CategoryTheory.Endofunctor.Adjunction.Coalgebra.toAlgebraOf]
+    match: same
+    note: >-
+      The isomorphism of categories is given as an equivalence that is
+      the identity on the underlying objects and morphisms. The other
+      two declarations are the functors in the two directions.
+    checked: 2026-12-29
+
+def:monoid-object:
+  - decl: [CategoryTheory.MonObj, CategoryTheory.IsMonHom, CategoryTheory.Mon, CategoryTheory.Mon.forget]
+    match: definition
+    checked: 2026-12-29
+
+def:comonoid-object:
+  - decl: [CategoryTheory.ComonObj, CategoryTheory.IsComonHom, CategoryTheory.Comon, CategoryTheory.Comon.forget, CategoryTheory.Comon.Comon_EquivMon_OpOp]
+    match: definition
+    note: >-
+      Comonoids are defined directly. The last declaration compares them
+      with the monoids in the opposite category, as an equivalence of
+      categories.
+    checked: 2026-12-29
+
+prop:monoid-objects-basic:
+  - decl: [CategoryTheory.Mon.forget_faithful, CategoryTheory.MonObj.ofIso, CategoryTheory.isMonHom_ofIso, CategoryTheory.Mon.trivial, CategoryTheory.Mon.uniqueHomFromTrivial, MonObj.mopEquiv]
+    match: same
+    note: >-
+      The first declaration is a part of (1), and an instance without a
+      name in the same file says that the forgetful functor reflects
+      isomorphisms. The next two are (2), the two after them are (3),
+      and the last one is (4), as an equivalence of categories whose
+      unit and counit are identities.
+    checked: 2026-12-29
+
+thm:monoidal-functors-preserve-monoids:
+  - decl: [CategoryTheory.Functor.monObjObj, CategoryTheory.Functor.mapMon, CategoryTheory.Functor.mapMonNatTrans, CategoryTheory.Functor.mapMonIdIso, CategoryTheory.Functor.mapMonCompIso, CategoryTheory.Functor.mapMonFunctor, CategoryTheory.Functor.Faithful.mapMon, CategoryTheory.Functor.FullyFaithful.mapMon, CategoryTheory.Functor.essImage_mapMon, CategoryTheory.Adjunction.mapMon, CategoryTheory.Equivalence.mapMon]
+    match: partial
+    note: >-
+      The compatibility with the horizontal composition of
+      transformations is not stated. The equations between functors are
+      given as natural isomorphisms with identities as components.
+    checked: 2026-12-29
+
+prop:monoids-as-monoidal-functors:
+  - decl: CategoryTheory.Mon.equivLaxMonoidalFunctorPUnit
+    match: same
+    note: >-
+      The isomorphism of categories is given as an equivalence whose
+      unit and counit are identities on the underlying objects.
+    checked: 2026-12-29
+
+thm:limits-of-monoid-objects:
+  - decl: [CategoryTheory.Mon.limit, CategoryTheory.Mon.limitCone, CategoryTheory.Mon.limitConeIsLimit, CategoryTheory.Mon.limitConeLiftsToLimit]
+    match: same
+    note: >-
+      The monoid on the limit of the underlying objects, its universal
+      property, and the comparison with the limit of the underlying
+      objects. An instance without a name in the same file says that the
+      forgetful functor creates limits.
+    checked: 2026-12-29
+
+prop:monoids-in-functor-categories:
+  - decl: [CategoryTheory.Monoidal.monFunctorCategoryEquivalence, CategoryTheory.Monoidal.comonFunctorCategoryEquivalence]
+    match: same
+    note: >-
+      The isomorphisms of categories are given as equivalences whose
+      unit and counit have identities as components.
+    checked: 2026-12-29
+
+ex:monoid-objects:
+  - decl: [monTypeEquivalenceMon, ModuleCat.monModuleEquivalenceAlgebra, CoalgCat.comonEquivalence, CategoryTheory.Monad.monadMonEquiv]
+    match: partial
+    note: >-
+      The first declaration is the statement on sets, the second and the
+      third are those on algebras and coalgebras over a commutative
+      ring, and the last one is that on monads. All are equivalences of
+      categories.
+    checked: 2026-12-29
+
+def:braided-monoidal-category:
+  - decl: [CategoryTheory.BraidedCategory, CategoryTheory.SymmetricCategory]
+    match: definition
+    checked: 2026-12-29
+
+prop:braiding-equations:
+  - decl: [CategoryTheory.braiding_leftUnitor, CategoryTheory.braiding_rightUnitor, CategoryTheory.BraidedCategory.yang_baxter]
+    match: same
+    checked: 2026-12-29
+
+prop:reversed-braidings:
+  - decl: [CategoryTheory.reverseBraiding, CategoryTheory.SymmetricCategory.reverseBraiding_eq, CategoryTheory.op_braiding, CategoryTheory.MonoidalOpposite.instBraiding, CategoryTheory.MonoidalOpposite.mopFunctor_μ, CategoryTheory.MonoidalOpposite.mopFunctor_ε]
+    match: same
+    note: >-
+      The first two declarations are (1), and the next two are the
+      braidings in (2), where the braiding of the opposite category is
+      an instance without a name. The last two are the comparison maps
+      in (3). In Mathlib the reversed monoidal category has a type of
+      its own, so the functor in (3) is not an identity functor but the
+      functor of an equivalence that does not change the morphisms.
+    checked: 2026-12-29
+
+thm:tensor-product-is-monoidal:
+  - decl: [CategoryTheory.MonoidalCategory.tensorμ, CategoryTheory.MonoidalCategory.tensorMonoidal, CategoryTheory.MonoidalCategory.associator_monoidal, CategoryTheory.MonoidalCategory.leftUnitor_monoidal, CategoryTheory.MonoidalCategory.rightUnitor_monoidal, CategoryTheory.SymmetricCategory.tensorμ_braid_swap]
+    match: partial
+    note: >-
+      The first two declarations are the comparison maps and the first
+      statement. The next three say that the associators and the unitors
+      are monoidal. The last one is the statement for symmetric
+      categories for two equal pairs of objects.
+    checked: 2026-12-29
+
+def:braided-monoidal-functor:
+  - decl: [CategoryTheory.Functor.LaxBraided, CategoryTheory.Functor.Braided]
+    match: definition
+    checked: 2026-12-29
+
+prop:braided-functors:
+  - decl: [CategoryTheory.Functor.LaxBraided.id, CategoryTheory.Functor.LaxBraided.ofNatIso]
+    match: partial
+    note: >-
+      The identity functor in (1), and (2) for lax monoidal functors.
+      The composition in (1) is an instance without a name in the same
+      file. Part (3) is not stated.
+    checked: 2026-12-29
+
+prop:transport-of-braidings:
+  - decl: [CategoryTheory.BraidedCategory.ofFaithful, CategoryTheory.SymmetricCategory.ofFaithful, CategoryTheory.BraidedCategory.ofFullyFaithful, CategoryTheory.SymmetricCategory.ofFullyFaithful, CategoryTheory.Monoidal.Transported.instBraidedCategory, CategoryTheory.Monoidal.Transported.instSymmetricCategory]
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), and the
+      last two are (3). Instances without names in the file
+      Monoidal/Braided/Transport.lean say that the two functors of the
+      equivalence are braided.
+    checked: 2026-12-29
+
+ex:braided-monoidal-categories:
+  - decl: [ModuleCat.MonoidalCategory.symmetricCategory, CategoryTheory.Monoidal.functorCategoryBraided, CategoryTheory.Monoidal.functorCategorySymmetric]
+    match: partial
+    note: >-
+      The symmetric monoidal category of modules over a commutative
+      ring, and the braiding and the symmetry of a category of functors.
+    checked: 2026-12-29
+
+thm:tensor-product-of-monoid-objects:
+  - decl: [CategoryTheory.Mon.tensorObj_one, CategoryTheory.Mon.tensorObj_mul, CategoryTheory.Mon.monMonoidal, CategoryTheory.Mon.forget_μ, CategoryTheory.Mon.forget_ε, CategoryTheory.MonObj.mul_braiding, CategoryTheory.Comon.monoidal, CategoryTheory.Comon.tensorObj_comul]
+    match: partial
+    note: >-
+      The structure on the tensor product, the monoidal category, and
+      the forgetful functor. The symmetry of the category of monoids
+      over a symmetric category, and the statement that the braiding is
+      a homomorphism, are instances without names in the same file. The
+      last two declarations are for comonoids. The symmetry of the
+      category of comonoids over a symmetric category is not there.
+    checked: 2026-12-29
+
+prop:braided-functors-and-monoids:
+  - decl: CategoryTheory.Functor.mapMon
+    match: same
+    note: >-
+      The functor on monoids. The other statements are instances without
+      names in the same file: the comparison maps are homomorphisms for
+      a lax braided functor, and the functor on monoids is lax monoidal,
+      strong monoidal, or braided under the assumptions of the
+      statement.
+    checked: 2026-12-29
+
+def:commutative-monoid-object:
+  - decl: [CategoryTheory.IsCommMonObj, CategoryTheory.CommMon, CategoryTheory.IsCommComonObj, CategoryTheory.CommComon]
+    match: definition
+    checked: 2026-12-29
+
+thm:eckmann-hilton-for-monoids:
+  - decl: CategoryTheory.MonObj.mul_mul_mul_comm
+    match: partial
+    note: >-
+      The equation for a commutative monoid that says that its
+      multiplication is a homomorphism. The other implications and the
+      category of monoids in monoids are not there.
+    checked: 2026-12-29
+
+prop:functors-and-commutative-monoids:
+  - decl: [CategoryTheory.Functor.isCommMonObj_obj, CategoryTheory.Functor.mapCommMon, CategoryTheory.Functor.mapCommMonIdIso, CategoryTheory.Functor.mapCommMonCompIso, CategoryTheory.Functor.mapCommMonNatTrans, CategoryTheory.Functor.mapCommMonFunctor, CategoryTheory.Adjunction.mapCommMon, CategoryTheory.Functor.FullyFaithful.mapCommMon, CategoryTheory.Equivalence.mapCommMon, CategoryTheory.CommMon.equivLaxBraidedFunctorPUnit]
+    match: same
+    note: >-
+      The equations between functors are given as natural isomorphisms
+      with identities as components. The last declaration is the last
+      statement, as an equivalence whose unit and counit are identities
+      on the underlying objects. For an equivalence of categories
+      Mathlib assumes that the inverse functor is braided, which is the
+      condition on G.
+    checked: 2026-12-29
+
+prop:tensor-products-of-commutative-monoids:
+  - decl: CategoryTheory.Monoidal.commMonFunctorCategoryEquivalence
+    match: same
+    note: >-
+      The first part, as an equivalence of categories whose unit and
+      counit have identities as components. The second part is an
+      instance without a name of the class IsCommMonObj in the file
+      Monoidal/Mon.lean.
+    checked: 2026-12-29
+
+ex:commutative-monoid-objects:
+  - decl: commMonTypeEquivalenceCommMon
+    match: partial
+    note: >-
+      The commutative monoids in the category of sets.
+    checked: 2026-12-29
+
+def:half-braiding:
+  - decl: [CategoryTheory.HalfBraiding, CategoryTheory.Center, CategoryTheory.Center.Hom]
+    match: definition
+    checked: 2026-12-29
+
+thm:drinfeld-centre:
+  - decl: [CategoryTheory.Center.tensorObj, CategoryTheory.Center.tensor_β, CategoryTheory.Center.tensorUnit_β, CategoryTheory.Center.braiding, CategoryTheory.Center.braidedCategoryCenter, CategoryTheory.Center.forget, CategoryTheory.Center.forget_μ, CategoryTheory.Center.ext, CategoryTheory.Center.isIso_of_f_isIso]
+    match: same
+    note: >-
+      The monoidal structure of the centre and of the forgetful functor
+      are instances without names in the same file. The declarations are
+      the half-braidings of tensor products and of the unit object, the
+      braiding, and the properties of the forgetful functor.
+    checked: 2026-12-29
+
+prop:braidings-and-the-centre:
+  - decl: [CategoryTheory.Center.ofBraidedObj, CategoryTheory.Center.ofBraided, CategoryTheory.Center.ofBraided_μ_f, CategoryTheory.Center.ofBraided_ε_f]
+    match: partial
+    note: >-
+      The functor from a braided category to its centre, with identities
+      as comparison maps. The other statements are not there.
+    checked: 2026-12-29
+
+def:closed-monoidal-category:
+  - decl: [CategoryTheory.Closed, CategoryTheory.MonoidalClosed, CategoryTheory.ihom, CategoryTheory.ihom.adjunction, CategoryTheory.ihom.ev, CategoryTheory.ihom.coev, CategoryTheory.MonoidalClosed.curry, CategoryTheory.MonoidalClosed.uncurry]
+    match: definition
+    note: >-
+      In Mathlib the internal hom is a right adjoint of the functor that
+      forms the tensor product with Y on the left. So its closed
+      categories are those of this page for the monoidal category with
+      the reversed tensor product. For braided categories the two
+      notions agree.
+    checked: 2026-12-29
+
+prop:internal-hom-basic:
+  - decl: [CategoryTheory.MonoidalClosed.internalHom, CategoryTheory.MonoidalClosed.internalHomAdjunction₂, CategoryTheory.MonoidalClosed.pre, CategoryTheory.MonoidalClosed.curryHomEquiv', CategoryTheory.MonoidalClosed.unitNatIso, CategoryTheory.MonoidalClosed.ihomCurryIso]
+    match: partial
+    note: >-
+      For the other side of the tensor product, as in
+      Definition~\ref{def:closed-monoidal-category}. The first three
+      declarations are the functor in two variables in (1), and the
+      others are bijections and isomorphisms of (2), (3), and (4). The
+      uniqueness in (1) and some of the naturality statements are not
+      there.
+    checked: 2026-12-29
+
+prop:closed-monoidal-categories-and-limits:
+  - decl: [CategoryTheory.ihom.adjunction, CategoryTheory.MonoidalClosed.internalHomAdjunction₂]
+    match: same
+    note: >-
+      The adjunctions from which the statements follow. The other
+      statements are instances without names in the files
+      Monoidal/Closed/Basic.lean and Monoidal/Closed/Braided.lean: the
+      functor that forms the tensor product with an object is a left
+      adjoint, on both sides for a braided category, the internal hom is
+      a right adjoint in its second variable, and for a braided category
+      it preserves limits in its first variable. Mathlib requires right
+      adjoints of the functors X ⊗ −.
+    checked: 2026-12-29
+
+thm:closed-category-self-enriched:
+  - decl: [CategoryTheory.MonoidalClosed.enrichedCategorySelf, CategoryTheory.MonoidalClosed.enrichedOrdinaryCategorySelf, CategoryTheory.MonoidalClosed.id, CategoryTheory.MonoidalClosed.comp, CategoryTheory.MonoidalClosed.assoc]
+    match: partial
+    note: >-
+      The enriched category with its identities and its composition, and
+      the comparison with the given category. The last sentence, on the
+      monoid, is not stated.
+    checked: 2026-12-29
+
+thm:closed-functor-categories:
+  - decl: [CategoryTheory.MonoidalClosed.FunctorCategory.homEquiv, CategoryTheory.MonoidalClosed.FunctorCategory.adj, CategoryTheory.MonoidalClosed.FunctorCategory.monoidalClosed, CategoryTheory.Functor.functorCategoryMonoidalClosed, CategoryTheory.Functor.closedIhom, CategoryTheory.Functor.monoidalClosed]
+    match: same
+    note: >-
+      The first three declarations are (1), with the internal hom given
+      by ends, and the others are (2). For the side of the tensor
+      product see Definition~\ref{def:closed-monoidal-category}.
+    checked: 2026-12-29
+
+prop:transport-of-closed-structures:
+  - decl: [CategoryTheory.MonoidalClosed.ofEquiv, CategoryTheory.ObjectProperty.fullMonoidalClosedSubcategory, CategoryTheory.ObjectProperty.ihom_obj]
+    match: same
+    note: >-
+      The first declaration is (1), where the functor is the left
+      adjoint of an adjunction and is an equivalence. The other two are
+      (2).
+    checked: 2026-12-29
+
+prop:cartesian-closed-zero-object:
+  - decl: [CategoryTheory.uniqueHomsetOfInitialIsoUnit, CategoryTheory.uniqueHomsetOfZero, CategoryTheory.equivPUnit]
+    match: same
+    checked: 2026-12-29
+
+ex:closed-monoidal-categories:
+  - decl: CategoryTheory.Types.tensorProductAdjunction
+    match: partial
+    note: >-
+      The adjunction in (1). An instance without a name in the same file
+      says that the category of sets is closed.
+    checked: 2026-12-29
+
+thm:day-reflection:
+  - decl: CategoryTheory.Monoidal.Reflective.isIso_tfae
+    match: partial
+    note: >-
+      Mathlib assumes that the monoidal category is symmetric.
+    checked: 2026-12-29
+
+thm:reflective-monoidal-subcategories:
+  - decl: [CategoryTheory.Monoidal.Reflective.closed, CategoryTheory.Monoidal.Reflective.monoidalClosed]
+    match: partial
+    note: >-
+      The statement on the internal homs. Mathlib assumes a monoidal
+      structure on the subcategory for which the reflection is a
+      monoidal functor, and does not construct it. It also assumes that
+      the monoidal category is symmetric.
+    checked: 2026-12-29
+
+def:exponential-ideal:
+  - decl: [CategoryTheory.ExponentialIdeal, CategoryTheory.ExponentialIdeal.mk']
+    match: definition
+    checked: 2026-12-29
+
+thm:exponential-ideals:
+  - decl: [CategoryTheory.exponentialIdeal_of_preservesBinaryProducts, CategoryTheory.Limits.PreservesFiniteProducts.of_exponentialIdeal, CategoryTheory.cartesianClosedOfReflective, CategoryTheory.exponentialIdealReflective, CategoryTheory.cartesianClosedFunctorOfLeftAdjointPreservesBinaryProducts]
+    match: same
+    note: >-
+      The last declaration says that the inclusion preserves
+      exponentials.
+    checked: 2026-12-29
+
+thm:frobenius-reciprocity-for-adjunctions:
+  - decl: [CategoryTheory.frobeniusMorphism, CategoryTheory.expComparison, CategoryTheory.frobeniusMorphism_mate, CategoryTheory.frobeniusMorphism_iso_of_expComparison_iso, CategoryTheory.expComparison_iso_of_frobeniusMorphism_iso, CategoryTheory.frobeniusMorphism_iso_of_preserves_binary_products, CategoryTheory.cartesianClosedFunctorOfLeftAdjointPreservesBinaryProducts]
+    match: same
+    checked: 2026-12-29
+
+def:opposite-monoidal-category:
+  - decl: [CategoryTheory.MonoidalOpposite, CategoryTheory.monoidalCategoryOp, CategoryTheory.monoidalCategoryMop]
+    match: definition
+    checked: 2026-12-29
+
+def:oplax-monoidal-functor:
+  - decl: CategoryTheory.Functor.OplaxMonoidal
+    match: definition
+    checked: 2026-12-29
+
+def:monoidal-natural-transformation:
+  - decl: CategoryTheory.NatTrans.IsMonoidal
+    match: definition
+    checked: 2026-12-29
+
+prop:monoidal-natural-transformations:
+  - decl: [CategoryTheory.NatTrans.IsMonoidal.id, CategoryTheory.NatTrans.IsMonoidal.comp, CategoryTheory.NatTrans.IsMonoidal.hcomp, CategoryTheory.Functor.Monoidal.transport, CategoryTheory.Functor.Monoidal.natTransIsMonoidal_of_transport]
+    match: partial
+    note: >-
+      The first three declarations are (1) without the 2-category, and
+      the last two are (3). Part (2) is an instance without a name in
+      the file Monoidal/NaturalTransformation.lean.
+    checked: 2026-12-29
+
+thm:monoidal-adjunctions:
+  - decl: [CategoryTheory.Adjunction.rightAdjointLaxMonoidal, CategoryTheory.Adjunction.leftAdjointOplaxMonoidal, CategoryTheory.Adjunction.laxMonoidalEquivOplaxMonoidal, CategoryTheory.Adjunction.IsMonoidal, CategoryTheory.Adjunction.unit_app_unit_comp_map_η, CategoryTheory.Adjunction.unit_app_tensor_comp_map_δ, CategoryTheory.Adjunction.map_ε_comp_counit_app_unit, CategoryTheory.Adjunction.map_μ_comp_counit_app_tensor]
+    match: same
+    note: >-
+      The first three declarations are the bijection, and the last four
+      are the equations that characterise it. For a strong monoidal left
+      adjoint, two instances without names in the file
+      Monoidal/NaturalTransformation.lean say that the unit and the
+      counit are monoidal.
+    checked: 2026-12-29
+
+prop:monoidal-equivalences:
+  - decl: [CategoryTheory.Equivalence.inverseMonoidal, CategoryTheory.Equivalence.IsMonoidal, CategoryTheory.Monoidal.transport, CategoryTheory.Monoidal.Transported, CategoryTheory.Monoidal.equivalenceTransported]
+    match: same
+    note: >-
+      The first two declarations are (1): the structure on an inverse
+      functor and its compatibility with the unit and the counit. The
+      others are (2), and instances without names in the file
+      Monoidal/Transport.lean say that the two functors are strong
+      monoidal and that the unit and the counit are monoidal.
+    checked: 2026-12-29
+
+prop:constructions-of-monoidal-categories:
+  - decl: [CategoryTheory.ObjectProperty.fullMonoidalSubcategory, CategoryTheory.ObjectProperty.monoidalι, CategoryTheory.Monoidal.functorCategoryMonoidal, CategoryTheory.Monoidal.tensorObj_obj]
+    match: same
+    note: >-
+      The first two declarations are the monoidal structure on a full
+      subcategory and on its inclusion, and the other two are the
+      monoidal structure on a category of functors and its tensor
+      product.
+    checked: 2026-12-29
+
+cor:limits-are-lax-monoidal:
+  - decl: [CategoryTheory.Limits.lim_ε_π, CategoryTheory.Limits.lim_μ_π]
+    match: same
+    note: >-
+      The equations for the comparison maps of the lax monoidal functor,
+      which is an instance without a name in the same file.
+    checked: 2026-12-29
+
+ex:monoidal-adjunctions:
+  - decl: [CategoryTheory.Discrete.monoidal, CategoryTheory.Discrete.monoidalFunctor, CategoryTheory.Skeleton.instMonoid, CategoryTheory.Skeleton.monoidHom, CategoryTheory.Skeleton.mulEquiv]
+    match: partial
+    note: >-
+      A monoid as a monoidal category with only identity morphisms, a
+      homomorphism as a monoidal functor, and the monoid of isomorphism
+      classes of objects.
+    checked: 2026-12-29
+
+def:cartesian-monoidal-category:
+  - decl: [CategoryTheory.SemiCartesianMonoidalCategory, CategoryTheory.CartesianMonoidalCategory]
+    match: definition
+    checked: 2026-12-29
+
+prop:cartesian-monoidal-categories-basic:
+  - decl: [CategoryTheory.CartesianMonoidalCategory.associator_hom_fst, CategoryTheory.CartesianMonoidalCategory.associator_hom_snd_fst, CategoryTheory.CartesianMonoidalCategory.associator_hom_snd_snd, CategoryTheory.CartesianMonoidalCategory.leftUnitor_hom, CategoryTheory.CartesianMonoidalCategory.rightUnitor_hom, CategoryTheory.CartesianMonoidalCategory.braiding_hom_fst, CategoryTheory.CartesianMonoidalCategory.braiding_hom_snd, CategoryTheory.CartesianMonoidalCategory.toSymmetricCategory, CategoryTheory.BraidedCategory.ofCartesianMonoidalCategory]
+    match: partial
+    note: >-
+      All statements are for Cartesian monoidal categories. The first
+      five declarations are (1) and (2), and the others are (3). The
+      uniqueness of the braiding is an instance without a name in the
+      same file. The statements for semicartesian monoidal categories in
+      (1) and (3) are not there.
+    checked: 2026-12-29
+
+thm:functors-of-cartesian-monoidal-categories:
+  - decl: [CategoryTheory.Functor.OplaxMonoidal.ofChosenFiniteProducts, CategoryTheory.Functor.OplaxMonoidal.η_of_cartesianMonoidalCategory, CategoryTheory.Functor.OplaxMonoidal.δ_of_cartesianMonoidalCategory, CategoryTheory.Functor.Monoidal.ofChosenFiniteProducts, CategoryTheory.Functor.Monoidal.nonempty_monoidal_iff_preservesFiniteProducts, CategoryTheory.Functor.Braided.ofChosenFiniteProducts, CategoryTheory.NatTrans.IsMonoidal.of_cartesianMonoidalCategory]
+    match: same
+    note: >-
+      The first three declarations are (1), the next three are (2), and
+      the last one is (3). The uniqueness of the structures is also
+      stated by instances without names in the same file.
+    checked: 2026-12-29
+
+thm:comonoids-in-cartesian-categories:
+  - decl: [CategoryTheory.comul_eq_lift, CategoryTheory.counit_eq_toUnit, CategoryTheory.cartesianComon, CategoryTheory.isoCartesianComon, CategoryTheory.comonEquiv, CategoryTheory.CartesianCopyDiscard.instIsCommComonObjOfCartesian, CategoryTheory.CartesianCopyDiscard.instDeterministic]
+    match: same
+    note: >-
+      The first two declarations are the uniqueness, the third is the
+      existence, and the last two say that the comonoids are
+      cocommutative and that all morphisms are homomorphisms. The
+      isomorphism of categories is given as an equivalence that is the
+      identity on the underlying objects and morphisms.
+    checked: 2026-12-29
+
+prop:constructions-of-cartesian-monoidal-categories:
+  - decl: [CategoryTheory.Over.cartesianMonoidalCategory, CategoryTheory.Over.monObjMkPullbackSnd, CategoryTheory.Functor.cartesianMonoidalCategory, CategoryTheory.CartesianMonoidalCategory.fullSubcategory, CategoryTheory.monoidalOfHasFiniteCoproducts, CategoryTheory.symmetricOfHasFiniteCoproducts]
+    match: same
+    note: >-
+      The first two declarations are (1), where the strong monoidal
+      structure of the base change is an instance without a name in the
+      same file. The next two are (2) and (3), and the last two are (4).
+    checked: 2026-12-29
+
+ex:cartesian-monoidal-categories:
+  - decl: [CategoryTheory.SemilatticeInf.cartesianMonoidalCategory, CategoryTheory.Cat.isLimitProdCone]
+    match: partial
+    note: >-
+      Part (2), and the products of small categories in (1).
+    checked: 2026-12-29
+
+def:additive-monoidal-category:
+  - decl: [CategoryTheory.MonoidalPreadditive, CategoryTheory.MonoidalLinear]
+    match: definition
+    note: >-
+      The first class is the notion of a preadditive monoidal category,
+      by the additivity of the tensor products with an identity
+      morphism, and the second is the linear version.
+    checked: 2026-12-29
+
+prop:additive-monoidal-categories-basic:
+  - decl: [CategoryTheory.tensorLeft_additive, CategoryTheory.tensorRight_additive, CategoryTheory.leftDistributor, CategoryTheory.rightDistributor, CategoryTheory.monoidalPreadditive_of_faithful, CategoryTheory.MonoidalLinear.ofFaithful]
+    match: same
+    note: >-
+      The first four declarations are (1), and the last two are (2).
+    checked: 2026-12-29
+
+thm:tensor-products-of-colimits:
+  - decl: [CategoryTheory.Limits.PreservesColimit₂.of_preservesColimits_in_each_variable, CategoryTheory.Limits.IsColimit.tensor₂, CategoryTheory.Limits.IsColimit.tensor, CategoryTheory.MonoidalCategory.Limits.preservesColimit_of_braided_and_preservesColimit_tensor_left, CategoryTheory.MonoidalCategory.Limits.preservesColimit_of_braided_and_preservesColimit_tensor_right, CategoryTheory.MonoidalCategory.Limits.preservesLimit_of_braided_and_preservesLimit_tensor_left, CategoryTheory.MonoidalCategory.Limits.preservesLimit_of_braided_and_preservesLimit_tensor_right]
+    match: same
+    note: >-
+      The first two declarations are (1), where the first one is stated
+      for an arbitrary functor in two variables that preserves the
+      colimits in each variable. The third is (2), and the others are
+      (3).
+    checked: 2026-12-29
+
+thm:tensor-products-of-cokernels:
+  - decl: [CategoryTheory.Limits.CokernelCofork.tensor, CategoryTheory.Limits.CokernelCofork.isColimitTensor]
+    match: same
+    note: >-
+      The direct sum is given as a coproduct of the two objects.
+    checked: 2026-12-29
+
+def:graded-object:
+  - decl: [CategoryTheory.GradedObject, CategoryTheory.GradedObject.comap, CategoryTheory.GradedObject.HasMap, CategoryTheory.GradedObject.mapObj, CategoryTheory.GradedObject.total, CategoryTheory.GradedObject.single]
+    match: definition
+    checked: 2026-12-29
+
+prop:change-of-grading:
+  - decl: [CategoryTheory.GradedObject.comapEquiv, CategoryTheory.GradedObject.isColimitCofanMapObjComp, CategoryTheory.GradedObject.singleCompEval]
+    match: partial
+    note: >-
+      The first declaration is the last sentence of (1), as an
+      equivalence of categories, the second is the statement on
+      coproducts in (2), and the third is a part of (3). An instance
+      without a name in the file GradedObject.lean says that the functor
+      of total objects is faithful, as in (4). The adjunctions in (1)
+      and (3) are not stated.
+    checked: 2026-12-29
+
+thm:tensor-product-of-graded-objects:
+  - decl: [CategoryTheory.GradedObject.Monoidal.tensorObj, CategoryTheory.GradedObject.Monoidal.associator, CategoryTheory.GradedObject.Monoidal.pentagon, CategoryTheory.GradedObject.monoidalCategory]
+    match: same
+    note: >-
+      The monoid of degrees is written additively. Mathlib assumes the
+      existence of the coproducts that occur and that the tensor
+      products with an object preserve them.
+    checked: 2026-12-29
+
+prop:braiding-of-graded-objects:
+  - decl: [CategoryTheory.GradedObject.Monoidal.braiding, CategoryTheory.GradedObject.braidedCategory, CategoryTheory.GradedObject.symmetricCategory]
+    match: partial
+    note: >-
+      The case in which all χ(a, b) are the identity.
+    checked: 2026-12-29
+
+def:day-convolution:
+  - decl: [CategoryTheory.MonoidalCategory.externalProduct, CategoryTheory.MonoidalCategory.DayConvolution, CategoryTheory.MonoidalCategory.DayConvolutionUnit]
+    match: definition
+    checked: 2026-12-29
+
+prop:day-convolution-basic:
+  - decl: [CategoryTheory.MonoidalCategory.DayFunctor.isoPointwiseLeftKanExtension, CategoryTheory.MonoidalCategory.DayConvolution.corepresentableBy, CategoryTheory.MonoidalCategory.DayFunctor.tensorDesc, CategoryTheory.MonoidalCategory.DayFunctor.unitDesc]
+    match: partial
+    note: >-
+      The first declaration is the formula in (1) by a colimit over a
+      comma category, and the others are the universal properties in
+      (2). The formula by coends and (3) are not stated.
+    checked: 2026-12-29
+
+prop:kan-extensions-and-external-products:
+  - decl: [CategoryTheory.MonoidalCategory.ExternalProduct.isPointwiseLeftKanExtensionExtensionUnitLeft, CategoryTheory.MonoidalCategory.ExternalProduct.isPointwiseLeftKanExtensionExtensionUnitRight]
+    match: general
+    note: >-
+      Mathlib assumes only that the tensor products with the values of G
+      preserve the colimits that define the Kan extension.
+    checked: 2026-12-29
+
+thm:day-convolution-monoidal-category:
+  - decl: [CategoryTheory.MonoidalCategory.monoidalOfHasDayConvolutions, CategoryTheory.MonoidalCategory.DayConvolution.associator, CategoryTheory.MonoidalCategory.DayConvolution.associator_hom_unit_unit, CategoryTheory.MonoidalCategory.DayConvolutionUnit.leftUnitor, CategoryTheory.MonoidalCategory.DayConvolutionUnit.leftUnitor_hom_unit_app, CategoryTheory.MonoidalCategory.DayConvolutionUnit.rightUnitor, CategoryTheory.MonoidalCategory.DayConvolutionUnit.rightUnitor_hom_unit_app, CategoryTheory.MonoidalCategory.DayConvolution.pentagon, CategoryTheory.MonoidalCategory.DayConvolution.triangle, CategoryTheory.MonoidalCategory.DayConvolution.braiding, CategoryTheory.MonoidalCategory.DayConvolution.unit_app_braiding_hom_app, CategoryTheory.MonoidalCategory.DayConvolution.braiding_naturality_left, CategoryTheory.MonoidalCategory.DayConvolution.braiding_naturality_right, CategoryTheory.MonoidalCategory.DayConvolution.hexagon_forward, CategoryTheory.MonoidalCategory.DayConvolution.hexagon_reverse, CategoryTheory.MonoidalCategory.DayConvolution.symmetry]
+    match: partial
+    note: >-
+      The first declaration is the monoidal category, for a category
+      that is equivalent to a full subcategory of the category of
+      functors, and an instance without a name in the file
+      DayFunctor.lean is the case of all functors. The next declarations
+      are the isomorphisms and the equations that characterise them. For
+      the braiding Mathlib gives the isomorphisms, their naturality, the
+      hexagon identities, and the symmetry, but does not combine them to
+      a braided monoidal category.
+    checked: 2026-12-29
+
+thm:day-convolution-closed:
+  - decl: [CategoryTheory.MonoidalCategory.DayConvolutionInternalHom, CategoryTheory.MonoidalCategory.DayConvolutionInternalHom.left_triangle_components, CategoryTheory.MonoidalCategory.DayConvolutionInternalHom.right_triangle_components]
+    match: partial
+    note: >-
+      The functor given by the ends, with the unit and the counit of the
+      adjunction and the triangle identities. The closed monoidal
+      category is not stated. For the side of the tensor product see
+      Definition~\ref{def:closed-monoidal-category}.
+    checked: 2026-12-29
+
+thm:pushout-product-monoidal-category:
+  - decl: [CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.associator, CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.leftUnitor, CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.rightUnitor, CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.pentagon, CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.triangle, CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.braidedCategory, CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.symmetricCategory, CategoryTheory.MonoidalCategory.Arrow.pullbackHom]
+    match: partial
+    note: >-
+      The monoidal category in (1) and (2), for a Cartesian closed
+      category with finite colimits. An instance without a name in the
+      file Monoidal/Arrow.lean says that it is closed with the
+      pullback-hom, as in (4). The comparison with Day convolution and
+      (3) are not there.
+    checked: 2026-12-29
+
+prop:pushout-products-basic:
+  - decl: [CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.isInitialIso, CategoryTheory.MonoidalCategory.Arrow.PushoutProduct.isInitialIso']
+    match: partial
+    note: >-
+      The first two isomorphisms of (1), for a Cartesian closed
+      category.
+    checked: 2026-12-29
+
+def:dual-object:
+  - decl: [CategoryTheory.ExactPairing, CategoryTheory.HasLeftDual, CategoryTheory.HasRightDual, CategoryTheory.LeftRigidCategory, CategoryTheory.RightRigidCategory, CategoryTheory.RigidCategory]
+    match: definition
+    note: >-
+      The names of the two sides are exchanged in Mathlib: there Y is a
+      right dual of X. So a left rigid category of this page is a right
+      rigid category of Mathlib.
+    checked: 2026-12-29
+
+thm:dual-objects-and-adjunctions:
+  - decl: [CategoryTheory.tensorRightHomEquiv, CategoryTheory.tensorLeftHomEquiv, CategoryTheory.tensorRightAdjunction, CategoryTheory.tensorLeftAdjunction, CategoryTheory.monoidalClosedOfLeftRigidCategory]
+    match: partial
+    note: >-
+      The first two declarations are the bijections in (2) and (3) for
+      an exact pairing, the next two are the adjunctions, and the last
+      one is the last sentence. For the side of the tensor product there
+      see Definitions~\ref{def:dual-object}
+      and~\ref{def:closed-monoidal-category}. The implications from (2)
+      and (3) to (1) and the uniqueness of the coevaluation are not
+      stated.
+    checked: 2026-12-29
+
+prop:dual-objects-basic:
+  - decl: [CategoryTheory.rightDualIso, CategoryTheory.leftDualIso, CategoryTheory.exactPairingCongr, CategoryTheory.exactPairingUnit, CategoryTheory.ExactPairing.tensor, CategoryTheory.ExactPairing.ofFullyFaithful, CategoryTheory.leftRigidCategoryOfEquivalence, CategoryTheory.rightRigidCategoryOfEquivalence, CategoryTheory.rigidCategoryOfEquivalence]
+    match: partial
+    note: >-
+      The first three declarations are (1), the next two are (2), the
+      sixth is the last sentence of (3), and the others are (4). The
+      uniqueness in (1) and the first statement of (3) are not there.
+    checked: 2026-12-29
+
+thm:duals-of-morphisms:
+  - decl: [CategoryTheory.rightAdjointMate, CategoryTheory.rightAdjointMate_comp_evaluation, CategoryTheory.coevaluation_comp_rightAdjointMate, CategoryTheory.rightAdjointMate_id, CategoryTheory.comp_rightAdjointMate, CategoryTheory.rightDualFunctor]
+    match: partial
+    note: >-
+      The first three declarations are the morphism in (1) and its two
+      equations, the next two are the equations of (2), and the last one
+      is the functor in (3). The uniqueness in (1), the bijection in
+      (2), and the other properties of the functor are not stated.
+    checked: 2026-12-29
+
+prop:duals-in-braided-categories:
+  - decl: [CategoryTheory.BraidedCategory.exactPairing_swap, CategoryTheory.BraidedCategory.hasLeftDualOfHasRightDual, CategoryTheory.BraidedCategory.rigidCategoryOfRightRigidCategory, CategoryTheory.BraidedCategory.rigidCategoryOfLeftRigidCategory]
+    match: same
+    checked: 2026-12-29
+
+prop:duals-in-functor-categories:
+  - decl: [CategoryTheory.Monoidal.functorHasRightDual, CategoryTheory.Monoidal.functorHasLeftDual, CategoryTheory.Monoidal.rigidFunctorCategory]
+    match: same
+    note: >-
+      For the names of the two sides see
+      Definition~\ref{def:dual-object}.
+    checked: 2026-12-29
+
+ex:dual-objects:
+  - decl: [FGModuleCat.exactPairing, FGModuleCat.rightRigidCategory]
+    match: partial
+    note: >-
+      The last sentence of (1). Mathlib gives the duals on one side.
+    checked: 2026-12-29
+
+prop:convolution-of-morphisms:
+  - decl: [CategoryTheory.Conv, CategoryTheory.Conv.one_eq, CategoryTheory.Conv.mul_eq]
+    match: partial
+    note: >-
+      The unit and the multiplication. The monoid is an instance without
+      a name in the same file. The statements on homomorphisms and on
+      commutativity are not there.
+    checked: 2026-12-29
+
+def:bimonoid-object:
+  - decl: [CategoryTheory.BimonObj, CategoryTheory.IsBimonHom, CategoryTheory.Bimon]
+    match: definition
+    note: >-
+      The category is defined as the category of comonoids in the
+      category of monoids.
+    checked: 2026-12-29
+
+thm:bimonoids-as-comonoids:
+  - decl: [CategoryTheory.Bimon.equivMonComon, CategoryTheory.Bimon.compatibility]
+    match: partial
+    note: >-
+      The first declaration compares the comonoids in monoids with the
+      monoids in comonoids in (2), as an equivalence of categories. The
+      second is the first equation of the definition for a comonoid in
+      monoids. Parts (3) and (4) are not stated.
+    checked: 2026-12-29
+
+def:hopf-monoid:
+  - decl: [CategoryTheory.HopfObj, CategoryTheory.Hopf]
+    match: definition
+    checked: 2026-12-29
+
+thm:antipode-of-a-hopf-monoid:
+  - decl: [CategoryTheory.HopfObj.hom_antipode, CategoryTheory.HopfObj.one_antipode, CategoryTheory.HopfObj.antipode_counit, CategoryTheory.HopfObj.mul_antipode, CategoryTheory.HopfObj.antipode_comul, CategoryTheory.HopfObj.antipode_antipode]
+    match: partial
+    note: >-
+      The first declaration is the last sentence of (1), the next two
+      are (2), and the next two are (3). The last one is (4) for a
+      commutative H. The other statements are not there.
+    checked: 2026-12-29
+
+def:group-object:
+  - decl: [CategoryTheory.GrpObj, CategoryTheory.Grp, CategoryTheory.CommGrp]
+    match: definition
+    checked: 2026-12-29
+
+thm:group-objects-and-representable-functors:
+  - decl: [CategoryTheory.MonObj.ofRepresentableBy, CategoryTheory.MonObj.ofRepresentableBy_yonedaMonObjRepresentableBy, CategoryTheory.Hom.monoid, CategoryTheory.isCommMonObj_iff_isMulCommutative, CategoryTheory.GrpObj.ofInvertible, CategoryTheory.Hom.group, CategoryTheory.GrpObj.toMonObj_injective, CategoryTheory.IsMonHom.monoidHom, CategoryTheory.yonedaMon, CategoryTheory.yonedaMonFullyFaithful, CategoryTheory.essImage_yonedaMon, CategoryTheory.yonedaGrp, CategoryTheory.yonedaGrpFullyFaithful, CategoryTheory.essImage_yonedaGrp]
+    match: same
+    note: >-
+      The first three declarations are (1), the next four are (2), and
+      the others are (3) and (4). The converse in (3) follows from the
+      full faithfulness in (4).
+    checked: 2026-12-29
+
+prop:group-objects-basic:
+  - decl: [CategoryTheory.GrpObj.inv_comp_inv, CategoryTheory.GrpObj.one_inv, CategoryTheory.GrpObj.inv_hom, CategoryTheory.isCommMonObj_iff_commutator_eq_toUnit_η, CategoryTheory.GrpObj.conj_eq_snd_of_isCommMonObj, CategoryTheory.Functor.mapGrp, CategoryTheory.Functor.mapCommGrp, CategoryTheory.Grp.isZero_trivial, CategoryTheory.Grp.limitAux]
+    match: partial
+    note: >-
+      The first three declarations are (1), the next two are in (2), the
+      next two are (3), and the last two are in (4). Instances without
+      names say that the inverse of a commutative group object is a
+      homomorphism, that the forgetful functor creates limits, and that
+      a commutative group object is a group object in the category of
+      group objects, which is one direction of (5).
+    checked: 2026-12-29
+
+prop:actions-of-group-objects:
+  - decl: [CategoryTheory.Hom.mulAction, CategoryTheory.ModObj.comp_smul, CategoryTheory.IsModHom.map_smul, CategoryTheory.ModObj.leftSMul, CategoryTheory.ModObj.isIso_leftSMul_iff]
+    match: partial
+    note: >-
+      The first two declarations are the family of actions in (1), the
+      third is one implication of (2), and the last two are (3). The
+      converses in (1) and (2) are not stated.
+    checked: 2026-12-29
+
+def:normal-subgroup-object:
+  - decl: [CategoryTheory.GrpObj.conj, CategoryTheory.IsMonHom.Normal]
+    match: definition
+    checked: 2026-12-29
+
+thm:normal-subgroup-objects:
+  - decl: [CategoryTheory.IsMonHom.normal_iff_normal_monoidHom, CategoryTheory.IsMonHom.Normal.of_isPullback_η]
+    match: same
+    note: >-
+      The two declarations are (1) and (3). Part (2) is an instance
+      without a name in the same file.
+    checked: 2026-12-29
+
+def:ring-object:
+  - decl: [CategoryTheory.RingObj, CategoryTheory.CommRingObj, CategoryTheory.IsRingHom, CategoryTheory.RingObjCat, CategoryTheory.CommRingObjCat]
+    match: definition
+    checked: 2026-12-29
+
+prop:ring-objects:
+  - decl: [CategoryTheory.Hom.ring, CategoryTheory.Hom.commRing, CategoryTheory.yonedaRing, CategoryTheory.yonedaCommRing]
+    match: same
+    note: >-
+      The rings of morphisms and the functors to the categories of
+      functors with values in rings and in commutative rings.
+    checked: 2026-12-29
+
+ex:group-objects:
+  - decl: [grpTypeEquivalenceGrp, commGrpTypeEquivalenceCommGrp]
+    match: partial
+    note: >-
+      The group objects and the commutative group objects of the
+      category of sets, as equivalences of categories.
+    checked: 2026-12-29
+
+def:markov-category:
+  - decl: [CategoryTheory.CopyDiscardCategory, CategoryTheory.MarkovCategory]
+    match: definition
+    checked: 2026-12-29
+
+prop:markov-categories-basic:
+  - decl: [CategoryTheory.MarkovCategory.eq_discard, CategoryTheory.MarkovCategory.isTerminalUnit]
+    match: partial
+    note: >-
+      One implication of (1): the unit object of a Markov category is
+      terminal. The other statements are not there.
+    checked: 2026-12-29
+
+def:deterministic-morphism:
+  - decl: [CategoryTheory.Deterministic, CategoryTheory.Deterministic.copy_natural, CategoryTheory.Deterministic.discard_natural]
+    match: definition
+    checked: 2026-12-29
+
+thm:deterministic-morphisms:
+  - decl: [CategoryTheory.MorphismProperty.IsStableUnderComonoid, CategoryTheory.MorphismProperty.IsStableUnderBraiding]
+    match: partial
+    note: >-
+      The conditions in (4). An instance without a name in the file
+      CopyDiscardCategory/Widesubcategory.lean says that such a
+      subcategory is a copy-discard category. For (1), instances without
+      names in the file Monoidal/Comon_.lean say that identities,
+      composites, and inverses are homomorphisms of comonoids. The other
+      statements are not there.
+    checked: 2026-12-29
+
+cor:cartesian-markov-categories:
+  - decl: [CategoryTheory.CartesianCopyDiscard.ofCartesianMonoidalCategory, CategoryTheory.CartesianCopyDiscard.instDeterministic]
+    match: partial
+    note: >-
+      The structure on a Cartesian monoidal category, and the statement
+      that every morphism is deterministic. The uniqueness and the
+      converse are not stated.
+    checked: 2026-12-29
+
+def:positive-markov-category:
+  - decl: CategoryTheory.PositiveCategory
+    match: definition
+    note: >-
+      An instance without a name in the same file is
+      Theorem~\ref{thm:positive-markov-categories}(1).
+    checked: 2026-12-29
+
+ex:markov-categories:
+  - decl: [Stoch, SFinKer, ProbabilityTheory.Kernel.isDeterministic_iff_isZeroOneMeasure, ProbabilityTheory.Kernel.comp_parallelComp_comp_copy]
+    match: partial
+    note: >-
+      The category of Markov kernels in (2) is the first declaration.
+      Mathlib constructs it as a subcategory of the category of s-finite
+      kernels, which is the second one, and their structures are
+      instances without names. The third declaration is the last
+      statement of (2), and the fourth is the equation in (3). An
+      instance without a name says that Stoch is positive.
+    checked: 2026-12-29
+
+def:action-of-a-monoidal-category:
+  - decl: [CategoryTheory.MonoidalCategory.MonoidalLeftAction, CategoryTheory.MonoidalCategory.MonoidalRightAction]
+    match: definition
+    note: >-
+      Mathlib also requires the equation of
+      Proposition~\ref{prop:actions-of-monoidal-categories-basic}(1),
+      which follows from the others. Right actions are defined directly.
+    checked: 2026-12-29
+
+prop:actions-of-monoidal-categories-basic:
+  - decl: [CategoryTheory.MonoidalCategory.MonoidalLeftAction.curriedAction, CategoryTheory.MonoidalCategory.MonoidalLeftAction.curriedActionMopMonoidal, CategoryTheory.MonoidalCategory.MonoidalLeftAction.actionOfMonoidalFunctorToEndofunctorMop, CategoryTheory.MonoidalCategory.MonoidalLeftAction.curriedActionActionOfMonoidalFunctorToEndofunctorMopIso, CategoryTheory.MonoidalCategory.MonoidalLeftAction.oppositeLeftAction]
+    match: partial
+    note: >-
+      The first four declarations are (2), where the last one is one of
+      the two compositions of the correspondence. The fifth is (4). The
+      equation in (1) is an axiom in Mathlib, and (3) is not stated.
+    checked: 2026-12-29
+
+def:linear-functor-between-actions:
+  - decl: [CategoryTheory.Functor.LaxLeftLinear, CategoryTheory.Functor.LeftLinear, CategoryTheory.Functor.OplaxLeftLinear]
+    match: definition
+    checked: 2026-12-29
+
+def:module-over-a-monoid-object:
+  - decl: [CategoryTheory.ModObj, CategoryTheory.IsModHom, CategoryTheory.Mod, CategoryTheory.Mod.forget]
+    match: definition
+    checked: 2026-12-29
+
+prop:restriction-of-scalars-monoid-objects:
+  - decl: [CategoryTheory.Mod.scalarRestriction, CategoryTheory.Mod.comap]
+    match: same
+    note: >-
+      The module and the functor in (1). The module over the unit object
+      in (2) is an instance without a name in the same file.
+    checked: 2026-12-29
+
+ex:actions-of-monoidal-categories:
+  - decl: [CategoryTheory.MonoidalCategory.selfLeftAction, CategoryTheory.MonoidalCategory.endofunctorMonoidalCategory.evaluationRightAction, CategoryTheory.Mod.regular]
+    match: partial
+    note: >-
+      The action of a monoidal category on itself, the action of the
+      endofunctors, and a monoid as a module over itself.
+    checked: 2026-12-29
+
+def:flat-object:
+  - decl: CategoryTheory.ObjectProperty.Monoidal.flat
+    match: definition
+    checked: 2026-12-29
+
+prop:flat-objects:
+  - decl: [CategoryTheory.Abelian.HasFunctorialFlatResolution, CategoryTheory.Abelian.HasFunctorialFlatResolution.mk]
+    match: partial
+    note: >-
+      The condition in (3), as the existence of a functorial epimorphism
+      from a flat object. Statement (1) consists of instances without
+      names in the same file, and (2) is not there.
+    checked: 2026-12-29
+
+def:linear-category:
+  - decl: [CategoryTheory.Linear, CategoryTheory.Functor.Linear]
+    match: definition
+    note: >-
+      In Mathlib a linear category is a preadditive category with module
+      structures on the groups of morphisms, for a semiring of scalars.
+      A linear functor is compatible with the scalars, and additivity is
+      the separate condition Functor.Additive.
+    checked: 2026-12-29
+
+prop:linear-structures-and-the-centre:
+  - decl: [CategoryTheory.Linear.toCatCenter, CategoryTheory.Linear.ofRingMorphism]
+    match: partial
+    note: >-
+      The two maps in (2). Mathlib does not state that they are inverse
+      to each other. The ring structure in (1) is the one of the
+      endomorphisms of the identity functor, and its commutativity is an
+      instance without a name.
+    checked: 2026-12-29
+
+prop:linear-functors:
+  - decl: [CategoryTheory.Functor.linear_iff, CategoryTheory.Functor.linear_of_iso, CategoryTheory.Functor.linear_of_full_essSurj_comp, CategoryTheory.Equivalence.inverseLinear, CategoryTheory.Functor.ratLinear, CategoryTheory.Functor.additive_of_iso, CategoryTheory.Functor.additive_of_full_essSurj_comp, CategoryTheory.Equivalence.inverse_additive]
+    match: same
+    note: >-
+      The first declaration is (1), the second is the second half of
+      (2), the next two are (3), and the fifth is (4). The last three
+      are the parts of (2) and (3) on additivity, which is a separate
+      condition in Mathlib. Composites are an instance without a name in
+      the same file.
+    checked: 2026-12-29
+
+prop:additive-adjoint-functors:
+  - decl: [CategoryTheory.Adjunction.right_adjoint_additive, CategoryTheory.Adjunction.left_adjoint_additive, CategoryTheory.Adjunction.homAddEquiv, CategoryTheory.Functor.additive_of_preserves_binary_products]
+    match: partial
+    note: >-
+      The first three declarations are (1) for the integers. Statement
+      (2) follows from the last one.
+    checked: 2026-12-29
+
+thm:functors-that-preserve-kernels:
+  - decl: [CategoryTheory.Functor.preservesBinaryProducts_of_preservesKernels, CategoryTheory.Functor.preservesFiniteLimits_of_preservesKernels, CategoryTheory.Functor.preservesFiniteColimits_of_preservesCokernels, CategoryTheory.Functor.additive_of_preserves_binary_products]
+    match: same
+    note: >-
+      Mathlib requires that the functor preserves the kernels that
+      exist, and it assumes zero objects in both categories for the
+      statement on finite limits.
+    checked: 2026-12-29
+
+prop:constructions-of-linear-categories:
+  - decl: [CategoryTheory.Linear.oppositeCategory, CategoryTheory.Linear.fullSubcategory, CategoryTheory.Functor.fullSubcategoryInclusionLinear, CategoryTheory.functorCategoryLinear, CategoryTheory.Monad.algebraPreadditive, CategoryTheory.Comonad.coalgebraPreadditive, CategoryTheory.Endofunctor.algebraPreadditive, CategoryTheory.Endofunctor.coalgebraPreadditive]
+    match: partial
+    note: >-
+      The first three declarations are (1), and the fourth is (2). The
+      others are (4) for preadditive categories instead of linear ones.
+      Statement (3) is there for preadditive categories, by instances
+      without names in the file Preadditive/Comma.lean.
+    checked: 2026-12-29
+
+thm:free-linear-category:
+  - decl: [CategoryTheory.Free, CategoryTheory.categoryFree, CategoryTheory.Free.embedding, CategoryTheory.Free.lift, CategoryTheory.Free.lift_linear, CategoryTheory.Free.embeddingLiftIso, CategoryTheory.Free.ext, CategoryTheory.Free.liftUnique]
+    match: partial
+    note: >-
+      The first three declarations are the category and the functor. The
+      others are the universal property for categories in the same
+      universes, where uniqueness is stated up to a natural isomorphism.
+      The last sentence of (2) is there only for natural isomorphisms.
+    checked: 2026-12-29
+
+thm:linear-yoneda:
+  - decl: [CategoryTheory.linearYoneda, CategoryTheory.full_linearYoneda, CategoryTheory.faithful_linearYoneda, CategoryTheory.whiskering_linearYoneda]
+    match: partial
+    note: >-
+      The functor in (2), which is full and faithful. Its values are
+      functors to modules on the opposite category. The isomorphism in
+      (1) is not stated for modules, and the linearity and the
+      preservation of limits in (2) are not stated.
+    checked: 2026-12-29
+
+prop:matrices-of-morphisms:
+  - decl: [CategoryTheory.Limits.biproduct.matrix, CategoryTheory.Limits.biproduct.components, CategoryTheory.Limits.biproduct.matrixEquiv, CategoryTheory.Biprod.ofComponents_eq, CategoryTheory.Biprod.ofComponents_comp]
+    match: partial
+    note: >-
+      The bijection in (1) for finite families, and the rule for the
+      composition in (2) for two summands. The rule for longer sums is
+      the composition of matrices in the category of
+      Definition~\ref{def:additive-envelope}.
+    checked: 2026-12-29
+
+thm:recognition-of-direct-sums:
+  - decl: [CategoryTheory.Limits.isBilimitOfTotal, CategoryTheory.Limits.IsBilimit.total, CategoryTheory.Limits.isBilimitOfIsLimit, CategoryTheory.Limits.isBilimitOfIsColimit, CategoryTheory.Limits.BinaryBicone.isBilimitOfKernelInl, CategoryTheory.Limits.BinaryBicone.isBilimitOfCokernelSnd, CategoryTheory.Limits.BinaryBicone.isLimitSndKernelFork, CategoryTheory.Limits.BinaryBicone.isColimitInlCokernelCofork, CategoryTheory.Limits.isBilimitBinaryBiconeOfIsSplitMonoOfCokernel, CategoryTheory.Limits.isBilimitBinaryBiconeOfIsSplitEpiOfKernel]
+    match: same
+    note: >-
+      The first four declarations are (1), the next four are (2), and
+      the last two are (3). In Mathlib a direct sum is a family of
+      injections and projections that is a limit cone and a colimit
+      cone.
+    checked: 2026-12-29
+
+thm:gaussian-elimination:
+  - decl: [CategoryTheory.Biprod.unipotentUpper, CategoryTheory.Biprod.unipotentLower, CategoryTheory.Biprod.gaussian', CategoryTheory.Biprod.gaussian, CategoryTheory.Biprod.isoElim', CategoryTheory.Biprod.isoElim]
+    match: partial
+    note: >-
+      Statement (1), where the formula for the remaining entry is in the
+      definition of the third declaration, and the last sentence of (2).
+      Mathlib does not state that the matrix is invertible if and only
+      if the remaining entry is. Its matrices have the indices in the
+      other order.
+    checked: 2026-12-29
+
+prop:columns-of-invertible-matrices:
+  - decl: [CategoryTheory.Biprod.column_nonzero_of_iso, CategoryTheory.Biproduct.column_nonzero_of_iso']
+    match: partial
+    note: >-
+      The statement on columns for an isomorphism, for two summands and
+      for finite families.
+    checked: 2026-12-29
+
+thm:addition-from-biproducts:
+  - decl: [CategoryTheory.SemiadditiveOfBinaryBiproducts.addCommMonoidHomOfHasBinaryBiproducts, CategoryTheory.SemiadditiveOfBinaryBiproducts.add_eq_right_addition, CategoryTheory.SemiadditiveOfBinaryBiproducts.add_eq_left_addition, CategoryTheory.SemiadditiveOfBinaryBiproducts.add_comp, CategoryTheory.SemiadditiveOfBinaryBiproducts.comp_add, CategoryTheory.subsingleton_preadditive_of_hasBinaryBiproducts]
+    match: partial
+    note: >-
+      The existence of the addition in (1) and its formulas. The last
+      declaration is the uniqueness for structures of a preadditive
+      category. Statement (2) is not in Mathlib.
+    checked: 2026-12-29
+
+thm:commutative-group-objects-and-additive-categories:
+  - decl: [CategoryTheory.Preadditive.toCommGrp, CategoryTheory.Preadditive.commGrpEquivalence]
+    match: partial
+    note: >-
+      The equivalence of an additive category with the category of its
+      commutative group objects in (1). Statement (2) is not there.
+    checked: 2026-12-29
+
+def:additive-envelope:
+  - decl: [CategoryTheory.Mat_, CategoryTheory.Mat_.embedding]
+    match: definition
+    note: >-
+      The objects are families indexed by finite types instead of
+      sequences.
+    checked: 2026-12-29
+
+thm:additive-envelope:
+  - decl: [CategoryTheory.Mat_.hasFiniteBiproducts, CategoryTheory.Mat_.isoBiproductEmbedding]
+    match: partial
+    note: >-
+      The first declaration says that finite direct sums exist, and the
+      second is the first sentence of (2). The preadditive structure and
+      the properties of the embedding are instances without names in the
+      same file. Statement (3) is not there.
+    checked: 2026-12-29
+
+thm:universal-property-of-the-additive-envelope:
+  - decl: [CategoryTheory.Mat_.lift, CategoryTheory.Mat_.embeddingLiftIso, CategoryTheory.Mat_.liftUnique, CategoryTheory.Mat_.ext]
+    match: partial
+    note: >-
+      The extension of a functor to an additive category in the same
+      universes, and its uniqueness up to a natural isomorphism. The
+      equivalence of categories of functors is not stated.
+    checked: 2026-12-29
+
+prop:additive-envelopes-and-functors:
+  - decl: [CategoryTheory.Functor.mapMat_, CategoryTheory.Functor.mapMatId, CategoryTheory.Functor.mapMatComp]
+    match: partial
+    note: >-
+      The functor in (1) and its compatibility with identities and
+      composites. Statement (2) is not there.
+    checked: 2026-12-29
+
+cor:characterisation-of-the-additive-envelope:
+  - decl: CategoryTheory.Mat_.equivalenceSelfOfHasFiniteBiproducts
+    match: partial
+    note: >-
+      One direction of the last sentence, for categories whose morphisms
+      lie in the universe below that of the objects.
+    checked: 2026-12-29
+
+thm:matrices-over-a-ring:
+  - decl: [CategoryTheory.Mat, CategoryTheory.Mat.equivalenceSingleObj]
+    match: partial
+    note: >-
+      The category of matrices and its equivalence with the additive
+      envelope of a ring. Mathlib uses finite types instead of natural
+      numbers, and the opposite ring because of its order of
+      composition, and the equivalence is stated for rings in the lowest
+      universe. The comparison with free modules is not there.
+    checked: 2026-12-29
+
+def:homotopy-of-morphisms-of-arrows:
+  - decl: [CategoryTheory.Arrow.LeftHomotopy, CategoryTheory.Arrow.RightHomotopy, CategoryTheory.Arrow.leftHomotopic, CategoryTheory.Arrow.rightHomotopic]
+    match: definition
+    checked: 2026-12-29
+
+prop:homotopies-of-morphisms-of-arrows:
+  - decl: [CategoryTheory.Arrow.LeftHomotopy.equivSubZero, CategoryTheory.Arrow.RightHomotopy.equivSubZero, CategoryTheory.Arrow.RightHomotopy.add, CategoryTheory.Arrow.RightHomotopy.compLeft, CategoryTheory.Arrow.RightHomotopy.compRight, CategoryTheory.Arrow.leftHomotopy_congruence, CategoryTheory.Arrow.rightHomotopy_congruence]
+    match: same
+    note: >-
+      The declarations on the addition and on composites also exist for
+      left homotopies.
+    checked: 2026-12-29
+
+def:freyd-category:
+  - decl: [CategoryTheory.Preadditive.RightFreyd, CategoryTheory.Preadditive.RightFreyd.quotient, CategoryTheory.Preadditive.RightFreyd.functor]
+    match: definition
+    checked: 2026-12-29
+
+thm:freyd-category-basic:
+  - decl: [CategoryTheory.Preadditive.RightFreyd.quotient_map_eq_iff, CategoryTheory.Preadditive.RightFreyd.epi_of_isIso_right, CategoryTheory.Preadditive.RightFreyd.Candidate.cokernelCofork, CategoryTheory.Preadditive.RightFreyd.Candidate.isColimitCokernelCofork]
+    match: partial
+    note: >-
+      The second declaration is (2), and the last two are (3). The
+      preadditive structure and the properties of the embedding in (1)
+      are instances without names in the same file, and direct sums are
+      not there. Statement (4) is not there.
+    checked: 2026-12-29
+
+def:weak-kernel:
+  - decl: [CategoryTheory.Limits.HasWeakKernel, CategoryTheory.Limits.HasWeakKernels, CategoryTheory.Limits.weakKernel, CategoryTheory.Limits.weakKernel.ι, CategoryTheory.Limits.weakKernel.lift, CategoryTheory.Limits.weakKernel.lift_ι]
+    match: definition
+    note: >-
+      The definition is by weak limits, for categories with zero
+      morphisms. The third declaration chooses a weak kernel, and the
+      last two are its property.
+    checked: 2026-12-29
+
+lem:kernels-in-a-normal-category:
+  - decl: [CategoryTheory.NonPreadditiveAbelian.monoIsKernelOfCokernel, CategoryTheory.NonPreadditiveAbelian.epiIsCokernelOfKernel, CategoryTheory.NormalMonoCategory.hasEqualizers, CategoryTheory.NormalEpiCategory.hasCoequalizers, CategoryTheory.NormalEpiCategory.mono_of_zero_kernel, CategoryTheory.NormalMonoCategory.epi_of_zero_cokernel]
+    match: partial
+    note: >-
+      The first two declarations are (1), the next two are (2), and the
+      last two are the sufficient conditions in (3).
+    checked: 2026-12-29
+
+def:normal-category:
+  - decl: CategoryTheory.NonPreadditiveAbelian
+    match: definition
+    note: >-
+      Mathlib gives no name to a normal category, and this class is used
+      to construct the addition.
+    checked: 2026-12-29
+
+thm:normal-categories-are-abelian:
+  - decl: [CategoryTheory.NonPreadditiveAbelian.preadditive, CategoryTheory.NonPreadditiveAbelian.abelian, CategoryTheory.Abelian.nonPreadditiveAbelian]
+    match: partial
+    note: >-
+      The construction of the addition, the abelian category that it
+      defines, and the converse. The uniqueness of the addition is
+      linked at Theorem~\ref{thm:addition-from-biproducts}.
+    checked: 2026-12-29
+
+prop:criterion-for-abelian-categories:
+  - decl: [CategoryTheory.Abelian.ofCoimageImageComparisonIsIso, CategoryTheory.Abelian.AbelianStruct, CategoryTheory.Abelian.mk', CategoryTheory.Abelian.epiIsCokernelOfKernel, CategoryTheory.Abelian.monoIsKernelOfCokernel]
+    match: same
+    note: >-
+      The second and the third declaration are the sufficiency of (2),
+      and the last two are the necessity of (3). Mathlib defines abelian
+      categories by a condition like (3), and the first declaration is
+      the sufficiency of the definition by coimages and images.
+    checked: 2026-12-29
+
+thm:subobjects-and-quotient-objects:
+  - decl: CategoryTheory.Abelian.subobjectIsoSubobjectOp
+    match: same
+    note: >-
+      The isomorphism of ordered sets. The lattice of subobjects is an
+      instance without a name in the file Subobject/Lattice.lean.
+    checked: 2026-12-29
+
+prop:kernels-in-the-opposite-category:
+  - decl: [CategoryTheory.kernelOpOp, CategoryTheory.cokernelOpOp, CategoryTheory.imageOpOp, CategoryTheory.ShortComplex.exact_op_iff]
+    match: same
+    checked: 2026-12-29
+
+thm:categories-of-functors-are-abelian:
+  - decl: [CategoryTheory.Abelian.functorCategoryAbelian, CategoryTheory.Abelian.FunctorCategory.coimageObjIso, CategoryTheory.Abelian.FunctorCategory.imageObjIso]
+    match: partial
+    note: >-
+      Statement (1) and the pointwise images. Exactness at every object
+      in (2) and the case of additive functors are not there.
+    checked: 2026-12-29
+
+thm:transfer-of-abelian-categories:
+  - decl: [CategoryTheory.abelianOfAdjunction, CategoryTheory.abelianOfEquivalence, CategoryTheory.AbelianOfAdjunction.hasKernels, CategoryTheory.AbelianOfAdjunction.hasCokernels]
+    match: partial
+    note: >-
+      The first declaration is (2) for a functor F to an abelian
+      category with a left exact left adjoint G that preserves zero
+      morphisms, and with any isomorphism from the composite of F and G
+      to the identity. The second is (3). Statement (1) without an
+      adjunction and the exactness of the functors are not there.
+    checked: 2026-12-29
+
+def:pseudo-element:
+  - decl: [CategoryTheory.Abelian.PseudoEqual, CategoryTheory.Abelian.Pseudoelement, CategoryTheory.Abelian.Pseudoelement.pseudoApply]
+    match: definition
+    checked: 2026-12-29
+
+thm:pseudo-elements-and-subobjects:
+  - decl: [CategoryTheory.Abelian.Pseudoelement.setoid, CategoryTheory.Abelian.Pseudoelement.ModuleCat.eq_range_of_pseudoequal]
+    match: partial
+    note: >-
+      The first declaration says that pseudo-equality is an equivalence
+      relation, and the second is one direction of the first sentence
+      for modules.
+    checked: 2026-12-29
+
+thm:rules-for-pseudo-elements:
+  - decl: [CategoryTheory.Abelian.Pseudoelement.eq_zero_iff, CategoryTheory.Abelian.Pseudoelement.pseudo_injective_of_mono, CategoryTheory.Abelian.Pseudoelement.zero_of_map_zero, CategoryTheory.Abelian.Pseudoelement.mono_of_zero_of_map_zero, CategoryTheory.Abelian.Pseudoelement.pseudo_surjective_of_epi, CategoryTheory.Abelian.Pseudoelement.epi_of_pseudo_surjective, CategoryTheory.Abelian.Pseudoelement.pseudo_exact_of_exact, CategoryTheory.Abelian.Pseudoelement.exact_of_pseudo_exact]
+    match: same
+    note: >-
+      The first declaration is (1), the next three are (2), the two
+      after them are (3), and the last two are (4).
+    checked: 2026-12-29
+
+prop:differences-of-pseudo-elements:
+  - decl: CategoryTheory.Abelian.Pseudoelement.sub_of_eq_image
+    match: partial
+    note: >-
+      Mathlib states only the first of the two properties of z.
+    checked: 2026-12-29
+
+prop:pseudo-elements-of-pullbacks:
+  - decl: CategoryTheory.Abelian.Pseudoelement.pseudo_pullback
+    match: same
+    checked: 2026-12-29
+
+def:simple-object:
+  - decl: [CategoryTheory.Simple, CategoryTheory.simple_iff_subobject_isSimpleOrder]
+    match: definition
+    note: >-
+      Mathlib defines simple objects by the condition that a
+      monomorphism to the object is an isomorphism if and only if it is
+      not zero. The second declaration is the comparison with the
+      definition by subobjects.
+    checked: 2026-12-29
+
+prop:characterisations-of-simple-objects:
+  - decl: [CategoryTheory.isIso_of_mono_of_ne_zero, CategoryTheory.isIso_of_epi_of_ne_zero, CategoryTheory.simple_of_cosimple, CategoryTheory.indecomposable_of_simple, CategoryTheory.subobject_simple_iff_isAtom]
+    match: partial
+    note: >-
+      The first three declarations are (1), the fourth is (2), and the
+      last one is the first sentence of (3).
+    checked: 2026-12-29
+
+thm:schurs-lemma-in-abelian-categories:
+  - decl: [CategoryTheory.mono_of_ne_zero_from_simple, CategoryTheory.epi_of_ne_zero_to_simple, CategoryTheory.isIso_of_hom_simple, CategoryTheory.isIso_iff_ne_zero]
+    match: same
+    note: >-
+      The first two declarations are (1), and the others are (2).
+      Statement (3) is an instance without a name in the file
+      Preadditive/Schur.lean.
+    checked: 2026-12-29
+
+cor:schurs-lemma-over-algebraically-closed-fields:
+  - decl: [CategoryTheory.endomorphism_simple_eq_smul_id, CategoryTheory.finrank_endomorphism_simple_eq_one, CategoryTheory.finrank_hom_simple_simple_eq_one_iff, CategoryTheory.finrank_hom_simple_simple_eq_zero_iff, CategoryTheory.finrank_hom_simple_simple]
+    match: same
+    note: >-
+      The declarations on two simple objects assume that the space of
+      morphisms between them has finite dimension as well, and the last
+      one assumes it for all pairs of objects.
+    checked: 2026-12-29
+
+def:hom-orthogonal-family:
+  - decl: CategoryTheory.HomOrthogonal
+    match: definition
+    checked: 2026-12-29
+
+thm:matrices-for-hom-orthogonal-families:
+  - decl: [CategoryTheory.HomOrthogonal.matrixDecomposition, CategoryTheory.HomOrthogonal.matrixDecompositionAddEquiv, CategoryTheory.HomOrthogonal.matrixDecomposition_id, CategoryTheory.HomOrthogonal.matrixDecomposition_comp, CategoryTheory.HomOrthogonal.matrixDecompositionLinearEquiv]
+    match: same
+    note: >-
+      The sums are given by functions from a finite set to the index
+      set, and m(i) is the number of elements in the fibre over i.
+    checked: 2026-12-29
+
+cor:multiplicities-in-hom-orthogonal-families:
+  - decl: CategoryTheory.HomOrthogonal.equiv_of_iso
+    match: partial
+    note: >-
+      The first statement, for rings of endomorphisms with the invariant
+      basis number property. The case of simple objects follows from the
+      instance that says that their rings of endomorphisms are division
+      rings.
+    checked: 2026-12-29
+
+def:noetherian-object:
+  - decl: [CategoryTheory.IsNoetherianObject, CategoryTheory.IsArtinianObject, CategoryTheory.Noetherian, CategoryTheory.Artinian, CategoryTheory.isNoetherianObject_iff_monotone_chain_condition, CategoryTheory.isArtinianObject_iff_antitone_chain_condition]
+    match: definition
+    note: >-
+      Mathlib defines the conditions by the well-foundedness of the
+      order on the subobjects, and the last two declarations are the
+      comparison with chains.
+    checked: 2026-12-29
+
+thm:extensions-of-noetherian-objects:
+  - decl: [CategoryTheory.isNoetherianObject_of_mono, CategoryTheory.isArtinianObject_of_mono]
+    match: partial
+    note: >-
+      Subobjects of Noetherian and of Artinian objects have the same
+      property. The other parts are not there.
+    checked: 2026-12-29
+
+prop:simple-subobjects-of-artinian-objects:
+  - decl: [CategoryTheory.exists_simple_subobject, CategoryTheory.simpleSubobject]
+    match: partial
+    note: >-
+      The statement on Artinian objects.
+    checked: 2026-12-29
+
+def:exact-colimits-of-a-shape:
+  - decl: [CategoryTheory.HasExactColimitsOfShape, CategoryTheory.HasExactLimitsOfShape]
+    match: definition
+    note: >-
+      The definition of exact limits is direct, and not by the opposite
+      category.
+    checked: 2026-12-29
+
+prop:exact-colimits-basic:
+  - decl: [CategoryTheory.hasExactColimitsOfShape_of_preservesMono, CategoryTheory.hasExactColimitsOfShape_of_final, CategoryTheory.hasExactColimitsOfShape_discrete_finite]
+    match: same
+    note: >-
+      The first declaration is (1), the second is (3), and the third is
+      (2).
+    checked: 2026-12-29
+
+thm:equivalent-forms-of-ab5:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.mono_of_isColimit_monoOver, CategoryTheory.IsGrothendieckAbelian.subobjectMk_of_isColimit_eq_iSup]
+    match: partial
+    note: >-
+      For a Grothendieck category, a filtered colimit of subobjects of
+      an object is a subobject, and it is the union of these subobjects.
+      The equivalence of the conditions is not there.
+    checked: 2026-12-29
+
+thm:kernels-of-morphisms-into-filtered-colimits:
+  - decl: CategoryTheory.Limits.IsColimit.mono_ι_app_of_isFiltered
+    match: partial
+    note: >-
+      The first assertion of (2).
+    checked: 2026-12-29
+
+thm:ab5-implies-ab4:
+  - decl: [CategoryTheory.AB4.of_AB5, CategoryTheory.CountableAB4.of_countableAB5]
+    match: partial
+    note: >-
+      The first declaration is (1), and the second is (2). Statement (3)
+      is not there.
+    checked: 2026-12-29
+
+thm:exact-colimits-and-homology:
+  - decl: [CategoryTheory.Limits.colim.exact_mapShortComplex, CategoryTheory.Limits.colim.map_mono', CategoryTheory.Limits.colim.map_epi']
+    match: partial
+    note: >-
+      Statement (1), and the corresponding statements on monomorphisms
+      and epimorphisms.
+    checked: 2026-12-29
+
+thm:exact-colimits-are-universal:
+  - decl: [CategoryTheory.Limits.IsColimit.pullbackOfHasExactColimitsOfShape, CategoryTheory.Limits.IsColimit.pullback_hom_ext, CategoryTheory.Limits.IsColimit.pullback_zero_ext]
+    match: same
+    note: >-
+      The first declaration is (1), and the last one is (2).
+    checked: 2026-12-29
+
+thm:exact-colimits-in-functor-and-sheaf-categories:
+  - decl: [CategoryTheory.Adjunction.hasExactColimitsOfShape, CategoryTheory.Sheaf.hasExactColimitsOfShape, CategoryTheory.Sheaf.ab5ofSize]
+    match: same
+    note: >-
+      The first declaration is (2), and the others are (3). Statement
+      (1) is an instance without a name in the file
+      Abelian/GrothendieckAxioms/FunctorCategory.lean.
+    checked: 2026-12-29
+
+thm:basic-properties-of-grothendieck-categories:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.wellPowered, CategoryTheory.IsGrothendieckAbelian.hasLimits, CategoryTheory.IsGrothendieckAbelian.ab4OfSize, CategoryTheory.IsGrothendieckAbelian.of_equivalence]
+    match: partial
+    note: >-
+      The declarations are the first sentence of (2), and (3), (4), and
+      (5). The definition of a Grothendieck category in Mathlib is by a
+      separator.
+    checked: 2026-12-29
+
+cor:adjoints-between-grothendieck-categories:
+  - decl: CategoryTheory.isLeftAdjoint_of_preservesColimits_of_isSeparating
+    match: partial
+    note: >-
+      The sufficient condition in (1), as the special adjoint functor
+      theorem for a cocomplete category that is well-copowered and has a
+      small separating set. Statement (2) is not there.
+    checked: 2026-12-29
+
+thm:constructions-of-grothendieck-categories:
+  - decl: CategoryTheory.Sheaf.isGrothendieckAbelian_of_essentiallySmall
+    match: partial
+    note: >-
+      Statement (4) for sheaves with values in a Grothendieck category
+      on an essentially small site. The case of a small site is an
+      instance without a name in the same file, and the case of modules
+      over a ring in (3) is one in the file
+      Algebra/Category/ModuleCat/AB.lean.
+    checked: 2026-12-29
+
+thm:ind-objects-of-an-abelian-category:
+  - decl: [CategoryTheory.Limits.isGrothendieckAbelian_ind, CategoryTheory.Ind.yoneda, CategoryTheory.Ind.yoneda.fullyFaithful, CategoryTheory.Ind.isSeparating_range_yoneda, CategoryTheory.Ind.leftExactFunctorEquivalence, AddCommGrpCat.leftExactFunctorForgetEquivalence]
+    match: partial
+    note: >-
+      The first declaration is the first sentence. The next two are the
+      functor from the category to its ind-objects, which is full and
+      faithful, and which preserves limits and finite colimits by
+      instances without names, and the fourth one says that its values
+      form a separating set. The last two compare ind-objects with left
+      exact functors to sets, and these with left exact functors to
+      abelian groups.
+    checked: 2026-12-29
+
+thm:morphisms-into-kappa-filtered-colimits:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.IsPresentable.injectivity₀, CategoryTheory.IsGrothendieckAbelian.IsPresentable.injectivity, CategoryTheory.IsGrothendieckAbelian.IsPresentable.surjectivity, CategoryTheory.IsGrothendieckAbelian.preservesColimit_coyoneda_obj_of_mono]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last two are (2).
+    checked: 2026-12-29
+
+thm:baer-criterion-in-grothendieck-categories:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.generatingMonomorphisms, CategoryTheory.IsGrothendieckAbelian.generatingMonomorphisms_rlp, CategoryTheory.IsGrothendieckAbelian.llp_rlp_monomorphisms]
+    match: general
+    note: >-
+      A morphism has the right lifting property with respect to all
+      monomorphisms if it has this property for the inclusions of the
+      subobjects of a generator. The statement is the case of the
+      morphism from an object to 0.
+    checked: 2026-12-29
+
+thm:functorial-injective-embeddings:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.monoMapFactorizationDataRlp, CategoryTheory.IsGrothendieckAbelian.enoughInjectives]
+    match: partial
+    note: >-
+      The first declaration factors every morphism functorially, and the
+      second states the existence of injective embeddings.
+    checked: 2026-12-29
+
+cor:injective-coseparator:
+  - decl: [CategoryTheory.Abelian.has_injective_coseparator, CategoryTheory.IsGrothendieckAbelian.hasExt]
+    match: partial
+    note: >-
+      The first declaration gives an injective coseparator for a
+      category with limits, enough injective objects, and a separator.
+      The second is the last statement of (2).
+    checked: 2026-12-29
+
+thm:tensor-products-with-an-object:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.tensorObj, CategoryTheory.IsGrothendieckAbelian.tensorObjPreadditiveCoyonedaObjAdjunction]
+    match: partial
+    note: >-
+      The functor and the adjunction, for a Grothendieck category.
+    checked: 2026-12-29
+
+lem:monomorphisms-and-tensor-products-with-a-generator:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.GabrielPopescuAux.kernel_ι_d_comp_d, CategoryTheory.IsGrothendieckAbelian.GabrielPopescuAux.exists_d_comp_eq_d]
+    match: partial
+    note: >-
+      The first declaration contains the main step of the proof, a
+      comparison of two kernels. The second is an extension property for
+      injective objects, which Mathlib uses in place of this lemma.
+    checked: 2026-12-29
+
+thm:gabriel-popescu:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.GabrielPopescu.full, CategoryTheory.IsGrothendieckAbelian.GabrielPopescu.preservesInjectiveObjects, CategoryTheory.IsGrothendieckAbelian.GabrielPopescu.preservesFiniteLimits]
+    match: same
+    note: >-
+      The first declaration says that the functor in (1) is full, and it
+      is faithful because its object is a separator. So the counit of
+      the adjunction is an isomorphism. The second declaration is not a
+      part of the theorem, and the last one is (2).
+    checked: 2026-12-29
+
+cor:injective-objects-and-gabriel-popescu:
+  - decl: CategoryTheory.IsGrothendieckAbelian.GabrielPopescu.preservesInjectiveObjects
+    match: partial
+    note: >-
+      One direction.
+    checked: 2026-12-29
+
+thm:projective-generators-and-modules:
+  - decl: [CategoryTheory.Abelian.preadditiveCoyonedaObj_map_surjective, CategoryTheory.Abelian.full_comp_preadditiveCoyonedaObj]
+    match: partial
+    note: >-
+      Statement (2). The exactness in (1) is linked at
+      Theorem~\ref{thm:projective-objects-in-abelian-categories}.
+    checked: 2026-12-29
+
+thm:embedding-into-modules:
+  - decl: [CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.EmbeddingRing, CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.embedding, CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.faithful_embedding, CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.full_embedding, CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.preservesFiniteLimits_embedding, CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.preservesFiniteColimits_embedding]
+    match: partial
+    note: >-
+      The set of objects is given by a full functor from a nonempty
+      small category, and the composite with the embedding is full. So
+      the bijection is there only for two objects of the set.
+    checked: 2026-12-29
+
+def:serre-class:
+  - decl: [CategoryTheory.ObjectProperty.IsSerreClass, CategoryTheory.ObjectProperty.prop_iff_of_shortExact]
+    match: definition
+    checked: 2026-12-29
+
+prop:properties-of-serre-classes:
+  - decl: CategoryTheory.ObjectProperty.prop_X₂_of_exact
+    match: partial
+    note: >-
+      Statement (1). The inverse image in (3) is an instance without a
+      name in the file Abelian/SerreClass/Basic.lean.
+    checked: 2026-12-29
+
+def:morphisms-modulo-a-serre-class:
+  - decl: [CategoryTheory.ObjectProperty.monoModSerre, CategoryTheory.ObjectProperty.epiModSerre, CategoryTheory.ObjectProperty.isoModSerre]
+    match: definition
+    checked: 2026-12-29
+
+prop:morphisms-modulo-a-serre-class:
+  - decl: [CategoryTheory.ObjectProperty.monoModSerre_iff, CategoryTheory.ObjectProperty.epiModSerre_iff, CategoryTheory.ObjectProperty.isoModSerre_iff, CategoryTheory.ObjectProperty.exists_isoModSerre_comp_eq_zero_iff, CategoryTheory.ObjectProperty.exists_comp_isoModSerre_eq_zero_iff]
+    match: same
+    note: >-
+      The first three declarations unfold the definition, and the last
+      two are (3). The closure under composition, the property for two
+      out of three morphisms, and the stability under pullbacks and
+      pushouts are instances without names in the file
+      Abelian/SerreClass/MorphismProperty.lean.
+    checked: 2026-12-29
+
+thm:quotient-by-a-serre-class:
+  - decl: [CategoryTheory.ObjectProperty.SerreClassLocalization.abelian, CategoryTheory.ObjectProperty.SerreClassLocalization.preservesFiniteLimits, CategoryTheory.ObjectProperty.SerreClassLocalization.preservesFiniteColimits, CategoryTheory.ObjectProperty.SerreClassLocalization.map_eq_zero_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.isZero_obj_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.mono_map_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.epi_map_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.isIso_map_iff]
+    match: same
+    note: >-
+      The first three declarations are (1), the next two are (2), and
+      the last three are (3). The statements are for an arbitrary
+      additive localisation functor to a preadditive category. That the
+      localised category has such an addition is given by instances
+      without names in the file
+      Localization/CalculusOfFractions/Preadditive.lean.
+    checked: 2026-12-29
+
+thm:universal-property-of-the-quotient-category:
+  - decl: [CategoryTheory.ObjectProperty.SerreClassLocalization.preservesFiniteLimits_comp_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.preservesFiniteColimits_comp_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.exactFunctor_comp_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.whiskeringLeft, CategoryTheory.ObjectProperty.SerreClassLocalization.fullyFaithfulWhiskeringLeft, CategoryTheory.ObjectProperty.SerreClassLocalization.essImage_whiskeringLeft]
+    match: partial
+    note: >-
+      The first three declarations are (2), and the others are (1) as a
+      description of the category of exact functors. Statement (3) is
+      not there.
+    checked: 2026-12-29
+
+thm:quotients-and-fully-faithful-adjoints:
+  - decl: [CategoryTheory.Abelian.isLocalization_isoModSerre_kernel_of_leftAdjoint, CategoryTheory.Abelian.isoModSerre_kernel_eq_inverseImage_isomorphisms, CategoryTheory.Abelian.isoModSerre_kernel_eq_isLocal_of_rightAdjoint]
+    match: same
+    note: >-
+      The first declaration says that the exact functor is a
+      localisation at the isomorphisms modulo its kernel.
+    checked: 2026-12-29
+
+def:preradical:
+  - decl: [CategoryTheory.Abelian.Preradical, CategoryTheory.Abelian.Preradical.r, CategoryTheory.Abelian.Preradical.ι, CategoryTheory.Abelian.Preradical.IsIdempotent, CategoryTheory.Abelian.Preradical.isRadical, CategoryTheory.Abelian.Radical]
+    match: definition
+    note: >-
+      Mathlib defines a radical by the colon of the preradical with
+      itself. The comparison with the condition on this page is linked
+      at Theorem~\ref{thm:product-and-colon-of-preradicals}. The two
+      classes of objects are not there.
+    checked: 2026-12-29
+
+def:product-and-colon-of-preradicals:
+  - decl: [CategoryTheory.Abelian.Preradical.colon, CategoryTheory.Abelian.Preradical.isPullback_colon, CategoryTheory.Abelian.Preradical.isPullback_colon_obj, CategoryTheory.Abelian.Preradical.toColon]
+    match: partial
+    note: >-
+      The colon. The product is not defined.
+    checked: 2026-12-29
+
+thm:product-and-colon-of-preradicals:
+  - decl: [CategoryTheory.Abelian.Preradical.isIso_toColon_iff, CategoryTheory.Abelian.Preradical.isRadical_iff_isIso, CategoryTheory.Abelian.Preradical.isRadical_iff_isZero]
+    match: partial
+    note: >-
+      Statement (2) without the part on idempotent preradicals.
+    checked: 2026-12-29
+
+def:torsion-theory:
+  - decl: [CategoryTheory.Abelian.TorsionTheory, CategoryTheory.Abelian.IsTorsionClass, CategoryTheory.Abelian.IsTorsionFreeClass]
+    match: definition
+    checked: 2026-12-29
+
+prop:orthogonal-classes:
+  - decl: [CategoryTheory.Abelian.TorsionTheory.generated_by, CategoryTheory.Abelian.TorsionTheory.cogenerated_by, CategoryTheory.Abelian.TorsionTheory.isTorsionClass, CategoryTheory.Abelian.TorsionTheory.isTorsionFreeClass]
+    match: partial
+    note: >-
+      The torsion theories in (1), and one half of (2) in the last two
+      declarations. The closure properties in (3) are instances without
+      names in the same file.
+    checked: 2026-12-29
+
+thm:characterisation-of-torsion-classes:
+  - decl: [CategoryTheory.Abelian.isTorsionClass_iff_of_wellPowered, CategoryTheory.Abelian.isTorsionFreeClass_iff_of_wellPowered, CategoryTheory.ObjectProperty.leftOrthogonal_rightOrthogonal_eq_self, CategoryTheory.ObjectProperty.rightOrthogonal_cokernel_sSup]
+    match: partial
+    note: >-
+      The first two declarations are the first sentence and its dual,
+      and the third one is the main step of the proof. The last one says
+      that the quotient of an object by its largest torsion subobject is
+      torsion-free. The canonical short exact sequence is not stated.
+    checked: 2026-12-29
+
+def:projective-object:
+  - decl: [CategoryTheory.Projective, CategoryTheory.EnoughProjectives, CategoryTheory.ProjectivePresentation, CategoryTheory.Injective, CategoryTheory.EnoughInjectives, CategoryTheory.InjectivePresentation]
+    match: definition
+    checked: 2026-12-29
+
+thm:characterisations-of-projective-objects:
+  - decl: [CategoryTheory.Projective.projective_iff_preservesEpimorphisms_coyoneda_obj, CategoryTheory.projective_iff_llp_epimorphisms_of_isZero, CategoryTheory.projective_iff_llp_epimorphisms_zero, CategoryTheory.injective_iff_rlp_monomorphisms_of_isZero, CategoryTheory.injective_iff_rlp_monomorphisms_zero]
+    match: partial
+    note: >-
+      The first declaration is (1), and the others are (2) for a zero
+      object, together with the dual statement. Statement (3) is not
+      there.
+    checked: 2026-12-29
+
+thm:projective-objects-in-abelian-categories:
+  - decl: [CategoryTheory.preservesHomology_preadditiveCoyonedaObj_of_projective, CategoryTheory.preservesFiniteColimits_preadditiveCoyonedaObj_of_projective, CategoryTheory.projective_of_preservesFiniteColimits_preadditiveCoyonedaObj, CategoryTheory.preservesHomology_preadditiveYonedaObj_of_injective, CategoryTheory.preservesFiniteColimits_preadditiveYonedaObj_of_injective, CategoryTheory.injective_of_preservesFiniteColimits_preadditiveYonedaObj]
+    match: partial
+    note: >-
+      The equivalence of (1), (2), and (3), and the dual statement.
+      Condition (4) on splitting is not there. The values of the
+      functors are modules over the ring of endomorphisms.
+    checked: 2026-12-29
+
+prop:closure-properties-of-projective-objects:
+  - decl: [CategoryTheory.Retract.projective, CategoryTheory.Projective.iso_iff, CategoryTheory.Projective.zero_projective]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third is the last part
+      of (2) for a zero object. Coproducts are instances without names
+      in the file Preadditive/Projective/Basic.lean.
+    checked: 2026-12-29
+
+thm:projective-objects-and-adjoint-functors:
+  - decl: [CategoryTheory.Functor.preservesProjectiveObjects_of_adjunction_of_preservesEpimorphisms, CategoryTheory.Functor.preservesEpimorphisms_of_adjunction_of_preservesProjectiveObjects, CategoryTheory.Adjunction.projective_of_map_projective, CategoryTheory.Adjunction.mapProjectivePresentation, CategoryTheory.Equivalence.map_projective_iff, CategoryTheory.Equivalence.enoughProjectives_iff, CategoryTheory.Functor.preservesInjectiveObjects_of_adjunction_of_preservesMonomorphisms, CategoryTheory.Functor.preservesMonomorphisms_of_adjunction_of_preservesInjectiveObjects]
+    match: partial
+    note: >-
+      The first two declarations are (1) and (2), the third is (3), and
+      the fourth is a part of (4). The next two are the statement on
+      equivalences. The last two are the dual statements of (1) and (2).
+    checked: 2026-12-29
+
+thm:epimorphisms-with-injective-kernel:
+  - decl: [CategoryTheory.Abelian.epiWithInjectiveKernel, CategoryTheory.Abelian.epiWithInjectiveKernel_iff, CategoryTheory.Abelian.epiWithInjectiveKernel_of_iso, CategoryTheory.Abelian.epiWithInjectiveKernel_iff_of_isZero, CategoryTheory.Abelian.epiWithInjectiveKernel.hasLiftingProperty]
+    match: partial
+    note: >-
+      The equivalence of (1) and (2), the lifting property, and the
+      closure properties for composites and retracts as instances
+      without names.
+    checked: 2026-12-29
+
+def:internally-projective-object:
+  - decl: [CategoryTheory.InternallyProjective, CategoryTheory.isInternallyProjective]
+    match: definition
+    note: >-
+      In Mathlib the internal Hom functor of P is right adjoint to the
+      tensor product with P on the left.
+    checked: 2026-12-29
+
+prop:internally-projective-objects:
+  - decl: CategoryTheory.InternallyProjective.ofRetract
+    match: partial
+    note: >-
+      The statement on retracts in (1).
+    checked: 2026-12-29
+
+def:projective-resolution-of-an-object:
+  - decl: [CategoryTheory.ProjectiveResolution, CategoryTheory.InjectiveResolution]
+    match: definition
+    checked: 2026-12-29
+
+thm:comparison-of-projective-resolutions:
+  - decl: [CategoryTheory.ProjectiveResolution.lift, CategoryTheory.ProjectiveResolution.liftHomotopy, CategoryTheory.ProjectiveResolution.homotopyEquiv, CategoryTheory.InjectiveResolution.desc, CategoryTheory.InjectiveResolution.descHomotopy, CategoryTheory.InjectiveResolution.homotopyEquiv]
+    match: partial
+    note: >-
+      The first three declarations are for projective resolutions, and
+      the others are for injective resolutions. Mathlib assumes in (1)
+      that both complexes are resolutions by projective objects.
+      Statement (2) is there.
+    checked: 2026-12-29
+
+cor:functor-of-projective-resolutions:
+  - decl: [CategoryTheory.projectiveResolutions, CategoryTheory.ProjectiveResolution.iso, CategoryTheory.ProjectiveResolution.iso_hom_naturality, CategoryTheory.ProjectiveResolution.of, CategoryTheory.injectiveResolutions]
+    match: partial
+    note: >-
+      The functor and its comparison with other resolutions. Mathlib
+      does not state that it is fully faithful.
+    checked: 2026-12-29
+
+def:left-derived-functors:
+  - decl: [CategoryTheory.Functor.leftDerived, CategoryTheory.Functor.leftDerivedToHomotopyCategory, CategoryTheory.Functor.fromLeftDerivedZero]
+    match: definition
+    note: >-
+      Acyclic objects are not defined there.
+    checked: 2026-12-29
+
+thm:properties-of-left-derived-functors:
+  - decl: [CategoryTheory.ProjectiveResolution.isoLeftDerivedObj, CategoryTheory.Functor.isZero_leftDerived_obj_projective_succ, CategoryTheory.Functor.leftDerived_map_eq, CategoryTheory.Functor.leftDerivedZeroIsoSelf]
+    match: partial
+    note: >-
+      The second declaration is a part of (1), and the last one is a
+      part of (3). The long exact sequence is not there.
+    checked: 2026-12-29
+
+prop:left-derived-functors-and-natural-transformations:
+  - decl: [CategoryTheory.NatTrans.leftDerived, CategoryTheory.NatTrans.leftDerived_id, CategoryTheory.NatTrans.leftDerived_comp]
+    match: partial
+    note: >-
+      The first sentence of (1).
+    checked: 2026-12-29
+
+def:projective-dimension:
+  - decl: [CategoryTheory.projectiveDimension, CategoryTheory.HasProjectiveDimensionLT, CategoryTheory.HasProjectiveDimensionLE, CategoryTheory.injectiveDimension, CategoryTheory.HasInjectiveDimensionLT, CategoryTheory.HasInjectiveDimensionLE]
+    match: definition
+    checked: 2026-12-29
+
+thm:characterisations-of-projective-dimension:
+  - decl: [CategoryTheory.hasProjectiveDimensionLT_iff, CategoryTheory.projective_iff_hasProjectiveDimensionLT_one, CategoryTheory.projective_iff_subsingleton_ext_one, CategoryTheory.hasProjectiveDimensionLT_of_enoughInjectives]
+    match: partial
+    note: >-
+      The first declaration is the description of the dimension by Ext
+      groups, and the next two are the last sentence. The last one is
+      the implication from (2) to (1) for a category with enough
+      injectives.
+    checked: 2026-12-29
+
+thm:projective-dimension-and-exact-sequences:
+  - decl: [CategoryTheory.ShortComplex.ShortExact.projectiveDimension_X₂_le_sup, CategoryTheory.ShortComplex.ShortExact.projectiveDimension_X₃_le_sup, CategoryTheory.ShortComplex.ShortExact.projectiveDimension_X₁_succ_le_sup, CategoryTheory.ShortComplex.ShortExact.projectiveDimension_X₃_eq_succ_of_not_projective]
+    match: same
+    note: >-
+      The first three declarations are (1), where the third inequality
+      is written with successors, and the last one is (2). The
+      corresponding statements on injective dimensions are in the file
+      Abelian/Injective/Dimension.lean.
+    checked: 2026-12-29
+
+prop:projective-dimension-of-direct-sums:
+  - decl: CategoryTheory.Retract.projectiveDimension_le
+    match: partial
+    note: >-
+      The first sentence. The statement on direct sums of two objects is
+      an instance without a name.
+    checked: 2026-12-29
+
+thm:projective-dimension-and-resolutions:
+  - decl: [CategoryTheory.ObjectProperty.hasFiniteResolutionOfLength, CategoryTheory.ObjectProperty.hasFiniteResolutionOfLength.iff_hasProjectiveDimensionLE]
+    match: partial
+    note: >-
+      The first sentence of (2). Mathlib defines a resolution of finite
+      length by successive short exact sequences.
+    checked: 2026-12-29
+
+thm:global-dimension-and-quotients-of-a-generator:
+  - decl: ModuleCat.hasInjectiveDimensionLT_iff_quotients
+    match: partial
+    note: >-
+      Statement (1) for modules over a ring and the ring as the
+      generator. The global dimension is not defined in Mathlib.
+    checked: 2026-12-29
+
+prop:localisations-and-equivalences:
+  - decl: [CategoryTheory.Functor.IsLocalization.of_equivalence_target, CategoryTheory.Functor.IsLocalization.of_equivalence_source, CategoryTheory.Functor.IsLocalization.op, CategoryTheory.Functor.IsLocalization.unop, CategoryTheory.Functor.IsLocalization.op_iff]
+    match: same
+    note: >-
+      The first declaration is (1), the second is (2), and the others
+      are (3). The version for equivalences of both categories is
+      Functor.IsLocalization.of_equivalences.
+    checked: 2026-12-29
+
+thm:localisation-in-steps:
+  - decl: [CategoryTheory.Functor.IsLocalization.comp, CategoryTheory.Functor.IsLocalization.of_comp]
+    match: same
+    note: >-
+      The declaration for (2) takes the class of all arrows that are
+      isomorphic to an element of the image. By statement (2) for
+      equivalences this is the same localisation.
+    checked: 2026-12-29
+
+thm:localisation-of-products:
+  - decl: [CategoryTheory.Functor.IsLocalization.pi, CategoryTheory.Functor.IsLocalization.prod]
+    match: same
+    note: >-
+      The second declaration is the case of two categories.
+    checked: 2026-12-29
+
+cor:functors-of-two-variables-and-localisation:
+  - decl: [CategoryTheory.MorphismProperty.IsInvertedBy₂, CategoryTheory.Localization.Lifting₂, CategoryTheory.Localization.lift₂, CategoryTheory.Localization.lift₂NatTrans, CategoryTheory.Localization.natTrans₂_ext, CategoryTheory.Localization.lift₃, CategoryTheory.Localization.lift₄]
+    match: partial
+    note: >-
+      The functors are in curried form. The last two declarations are
+      the versions with three and with four variables, and there is no
+      version for an arbitrary number of variables.
+    checked: 2026-12-29
+
+lem:induction-on-arrows-of-a-localisation:
+  - decl: [CategoryTheory.Localization.induction_structuredArrow, CategoryTheory.Localization.homEquiv, CategoryTheory.Localization.homEquiv_comp, CategoryTheory.Localization.homEquiv_map]
+    match: partial
+    note: >-
+      The first declaration is (1). The others are the bijection in (2)
+      and its two properties. Its uniqueness is not stated.
+    checked: 2026-12-29
+
+prop:adjoint-functors-between-localisations:
+  - decl: [CategoryTheory.Adjunction.localization, CategoryTheory.Adjunction.localization_unit_app, CategoryTheory.Adjunction.localization_counit_app]
+    match: partial
+    note: >-
+      The adjunction and the two formulas. Its uniqueness is not stated.
+    checked: 2026-12-29
+
+thm:localisation-by-adjoint-functors:
+  - decl: [CategoryTheory.Adjunction.isLocalization, CategoryTheory.Adjunction.isLocalization', CategoryTheory.Adjunction.isLocalization_leftAdjoint', CategoryTheory.Adjunction.isLocalization_rightAdjoint', CategoryTheory.Adjunction.isLocalization_leftAdjoint, CategoryTheory.Adjunction.isLocalization_rightAdjoint]
+    match: partial
+    note: >-
+      The functor F is a localisation at the class of the arrows that it
+      inverts if G is fully faithful, and the dual statement. The last
+      two declarations are the assertion on other classes of arrows. The
+      converse is not there.
+    checked: 2026-12-29
+
+thm:finite-products-in-localisations:
+  - decl: [CategoryTheory.Localization.hasProductsOfShape, CategoryTheory.Localization.preservesProductsOfShape, CategoryTheory.Localization.hasFiniteProducts, CategoryTheory.Localization.preservesFiniteProducts]
+    match: partial
+    note: >-
+      The statement on products. The dual statement is not there.
+    checked: 2026-12-29
+
+cor:localisation-of-additive-categories:
+  - decl: [CategoryTheory.Localization.preadditive, CategoryTheory.Localization.functor_additive]
+    match: related
+    note: >-
+      In Mathlib the addition on the localised category is constructed
+      from a left calculus of fractions, for a localisation of a
+      preadditive category.
+    checked: 2026-12-29
+
+def:localiser:
+  - decl: [CategoryTheory.LocalizerMorphism, CategoryTheory.LocalizerMorphism.localizedFunctor, CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence]
+    match: definition
+    note: >-
+      The first declaration is a morphism of localisers. A localiser
+      itself has no name in Mathlib.
+    checked: 2026-12-29
+
+prop:localised-equivalences:
+  - decl: [CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.isLocalization, CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.of_isLocalization_of_isLocalization, CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.comp, CategoryTheory.LocalizerMorphism.IsLocalizedEquivalence.of_equivalence, CategoryTheory.LocalizerMorphism.isLocalizedEquivalence_of_unit_of_unit]
+    match: partial
+    note: >-
+      The first two declarations are (2), and the third is the case of
+      (1) for a composite. The fourth is (3). The last one is (4) for
+      one natural transformation from the identity to each of the two
+      composites.
+    checked: 2026-12-29
+
+thm:localisation-and-quotient-categories:
+  - decl: [HomRel.FactorsThroughLocalization, HomRel.FactorsThroughLocalization.isLocalizedEquivalence, CategoryTheory.Quotient.isLocalization_functor, CategoryTheory.Quotient.isLocalization_functor', CategoryTheory.Functor.isLocalization_of_essSurj_of_full_of_exists_cylinders, CategoryTheory.Functor.isLocalization_of_essSurj_of_full_of_exists_pathObjects, CategoryTheory.areEqualizedByLocalization_iff]
+    match: partial
+    note: >-
+      The second declaration is (1) for a class W that contains every
+      arrow that is related to one of its elements. The third and the
+      fourth are (4) for the quotient functor, with cylinders and with
+      path objects. The next two are (4), where every pair of arrows
+      satisfies the same one of the two conditions. Statement (2) is not
+      there. Statement (3) is part of their proofs. The last declaration
+      describes the relation in (1) for an arbitrary localisation.
+    checked: 2026-12-29
+
+def:local-object:
+  - decl: [CategoryTheory.ObjectProperty.isLocal, CategoryTheory.ObjectProperty.isColocal, CategoryTheory.MorphismProperty.isLocal, CategoryTheory.MorphismProperty.isColocal]
+    match: definition
+    note: >-
+      In Mathlib the local equivalences are named after the class of
+      objects, and the local objects after the class of arrows. The
+      orthogonality of an arrow and an object has no name.
+    checked: 2026-12-29
+
+prop:properties-of-local-equivalences:
+  - decl: [CategoryTheory.ObjectProperty.le_isLocal_iff, CategoryTheory.ObjectProperty.le_isLocal_isLocal, CategoryTheory.MorphismProperty.le_isLocal_isLocal, CategoryTheory.ObjectProperty.isLocal_of_isIso, CategoryTheory.ObjectProperty.isLocal_iff_isIso]
+    match: partial
+    note: >-
+      The first three declarations are (1), the fourth is the first
+      sentence of (2), and the last one is (3). The two-out-of-three
+      property in (2), the closure under transfinite compositions in
+      (4), and the closure under limits in (5) are instances without
+      names. The other statements in (4) and (5) are not there.
+    checked: 2026-12-29
+
+thm:local-objects-and-reflective-subcategories:
+  - decl: [CategoryTheory.ObjectProperty.isLocal_iff_isIso_map, CategoryTheory.ObjectProperty.isLocal_adj_unit_app, CategoryTheory.ObjectProperty.isLocal_eq_inverseImage_isomorphisms, CategoryTheory.ObjectProperty.isLocalization_isLocal]
+    match: partial
+    note: >-
+      The first three declarations are (1), and the last one is (2).
+    checked: 2026-12-29
+
+thm:calculus-of-fractions-from-an-adjunction:
+  - decl: [CategoryTheory.Adjunction.hasLeftCalculusOfFractions, CategoryTheory.Adjunction.hasLeftCalculusOfFractions', CategoryTheory.Adjunction.hasRightCalculusOfFractions, CategoryTheory.Adjunction.hasRightCalculusOfFractions']
+    match: same
+    note: >-
+      The first and the third declaration are about a class of arrows
+      that contains the components of the unit or of the counit.
+    checked: 2026-12-29
+
+def:monoidal-class-of-arrows:
+  - decl: CategoryTheory.MorphismProperty.IsMonoidal
+    match: definition
+    checked: 2026-12-29
+
+prop:monoidal-classes-of-arrows:
+  - decl: [CategoryTheory.MorphismProperty.IsMonoidal.mk', CategoryTheory.MorphismProperty.tensorHom_mem]
+    match: partial
+    note: >-
+      Statement (1). The first sentence of (2) is an instance without a
+      name in the file Localization/Monoidal/Basic.lean. Statement (3)
+      is not there.
+    checked: 2026-12-29
+
+thm:localisation-of-a-monoidal-category:
+  - decl: [CategoryTheory.LocalizedMonoidal, CategoryTheory.Localization.Monoidal.toMonoidalCategory, CategoryTheory.Localization.Monoidal.tensorBifunctor, CategoryTheory.Localization.Monoidal.μ, CategoryTheory.Localization.Monoidal.associator, CategoryTheory.Localization.Monoidal.leftUnitor, CategoryTheory.Localization.Monoidal.rightUnitor]
+    match: partial
+    note: >-
+      The monoidal structure is on a copy of the category D, for the
+      functor of two variables that Mathlib constructs and a given
+      isomorphism from the image of the unit object. That it is a
+      monoidal structure and that the localisation functor is strong
+      monoidal are instances without names in the same file. The
+      uniqueness is not stated.
+    checked: 2026-12-29
+
+thm:universal-property-of-monoidal-localisations:
+  - decl: [CategoryTheory.Localization.Monoidal.functorMonoidalOfComp, CategoryTheory.Localization.Monoidal.lifting_isMonoidal]
+    match: partial
+    note: >-
+      The statement on strong monoidal functors in (1). The uniqueness
+      and the other statements are not there.
+    checked: 2026-12-29
+
+thm:localisation-of-braided-categories:
+  - decl: [CategoryTheory.Localization.Monoidal.braidingNatIso, CategoryTheory.Localization.Monoidal.β_hom_app]
+    match: partial
+    note: >-
+      The braiding in (1). The instances without names in the file
+      Localization/Monoidal/Braided.lean say that it is a braiding, that
+      the localisation functor is braided, and that the braiding is a
+      symmetry if the given one is. The uniqueness and (2) are not
+      there.
+    checked: 2026-12-29
+
+def:centre-of-a-category:
+  - decl: [CategoryTheory.CatCenter, CategoryTheory.CatCenter.app, CategoryTheory.CatCenter.naturality]
+    match: definition
+    checked: 2026-12-29
+
+prop:properties-of-the-centre:
+  - decl: [CategoryTheory.CatCenter.smul_eq, CategoryTheory.CatCenter.smul_eq', CategoryTheory.CatCenter.smul_iso_hom_eq, CategoryTheory.CatCenter.smul_iso_inv_eq, CategoryTheory.CatCenter.app_neg_one_zpow]
+    match: partial
+    note: >-
+      The first two declarations are the two formulas for the action in
+      (2). The rules of an action, the composites in (2), the second
+      sentence of (3), and the module structure in (4) are not stated.
+      The next two are the action of the invertible elements on
+      isomorphisms in (3), and the last one belongs to (4). The
+      commutativity in (1) and the structure of a ring are instances
+      without names.
+    checked: 2026-12-29
+
+thm:centre-and-localisation:
+  - decl: [CategoryTheory.CatCenter.ext_of_localization, CategoryTheory.CatCenter.localization, CategoryTheory.CatCenter.localization_app, CategoryTheory.CatCenter.localization_one, CategoryTheory.CatCenter.localization_mul, CategoryTheory.CatCenter.localizationRingHom]
+    match: same
+    note: >-
+      The first declaration is (1), the next four are (2), and the last
+      one is (3).
+    checked: 2026-12-29
+
+thm:linear-structures-on-localisations:
+  - decl: [CategoryTheory.Localization.linear, CategoryTheory.Localization.functor_linear, CategoryTheory.Localization.functor_linear_iff]
+    match: partial
+    note: >-
+      Statement (1) without the uniqueness.
+    checked: 2026-12-29
+
+def:exact-square:
+  - decl: [CategoryTheory.TwoSquare, CategoryTheory.TwoSquare.StructuredArrowRightwards, CategoryTheory.TwoSquare.CostructuredArrowDownwards, CategoryTheory.TwoSquare.GuitartExact]
+    match: definition
+    note: >-
+      The exact squares are named after René Guitart. Mathlib defines
+      them by the condition on initial functors, and the second and the
+      third declaration are two forms of the category of the triples.
+    checked: 2026-12-29
+
+thm:criteria-for-exact-squares:
+  - decl: [CategoryTheory.TwoSquare.guitartExact_iff_isConnected_rightwards, CategoryTheory.TwoSquare.guitartExact_iff_isConnected_downwards, CategoryTheory.TwoSquare.guitartExact_iff_final, CategoryTheory.TwoSquare.guitartExact_iff_initial, CategoryTheory.TwoSquare.guitartExact_op_iff]
+    match: same
+    checked: 2026-12-29
+
+thm:composition-of-exact-squares:
+  - decl: [CategoryTheory.TwoSquare.GuitartExact.vComp, CategoryTheory.TwoSquare.GuitartExact.of_vComp, CategoryTheory.TwoSquare.GuitartExact.vComp_iff_of_essSurj, CategoryTheory.TwoSquare.GuitartExact.hComp, CategoryTheory.TwoSquare.GuitartExact.of_hComp, CategoryTheory.TwoSquare.GuitartExact.hComp_iff_of_essSurj]
+    match: same
+    note: >-
+      The first three declarations are (1), and the others are (2).
+    checked: 2026-12-29
+
+prop:products-of-exact-squares:
+  - decl: CategoryTheory.TwoSquare.GuitartExact.prod
+    match: partial
+    note: >-
+      The product of two squares.
+    checked: 2026-12-29
+
+prop:examples-of-exact-squares:
+  - decl: [CategoryTheory.TwoSquare.guitartExact_of_isEquivalence_of_isIso, CategoryTheory.TwoSquare.guitartExact_of_isEquivalence_of_isIso', CategoryTheory.TwoSquare.overPost]
+    match: partial
+    note: >-
+      The first two declarations are (1). The last one is the square in
+      (4), and its exactness is an instance without a name in the same
+      file.
+    checked: 2026-12-29
+
+prop:exact-squares-and-homotopies:
+  - decl: [CategoryTheory.TwoSquare.GuitartExact.quotient_of_nonempty_leftHomotopy, CategoryTheory.TwoSquare.GuitartExact.quotient_of_nonempty_rightHomotopy]
+    match: partial
+    note: >-
+      The first declaration is the statement for homotopies that are
+      given by a precylinder, and the second one is its dual.
+    checked: 2026-12-29
+
+thm:exact-squares-and-kan-extensions:
+  - decl: [CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension.compTwoSquare, CategoryTheory.Functor.LeftExtension.isPointwiseLeftKanExtensionOfCompTwoSquare, CategoryTheory.Functor.LeftExtension.isPointwiseLeftKanExtensionEquivOfGuitartExact, CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.compTwoSquare, CategoryTheory.Functor.RightExtension.isPointwiseRightKanExtensionOfCompTwoSquare, CategoryTheory.Functor.RightExtension.isPointwiseRightKanExtensionEquivOfGuitartExact]
+    match: same
+    note: >-
+      The first three declarations are (1), and the others are (2).
+    checked: 2026-12-29
+
+thm:exactness-by-base-change:
+  - decl: [CategoryTheory.TwoSquare.lanBaseChange, CategoryTheory.TwoSquare.isIso_lanBaseChange_app]
+    match: partial
+    note: >-
+      The implication from (1) to (2), for functors to an arbitrary
+      category that have pointwise left Kan extensions. The converse is
+      not there.
+    checked: 2026-12-29
+
+def:derived-functor-along-a-localisation:
+  - decl: [CategoryTheory.Functor.IsRightDerivedFunctor, CategoryTheory.Functor.isRightDerivedFunctor_iff_isLeftKanExtension, CategoryTheory.Functor.totalRightDerived, CategoryTheory.Functor.IsLeftDerivedFunctor, CategoryTheory.Functor.isLeftDerivedFunctor_iff_isRightKanExtension, CategoryTheory.Functor.totalLeftDerived]
+    match: definition
+    note: >-
+      In Mathlib the total derived functor is a chosen derived functor
+      of an arbitrary functor. Absolute derived functors have no name.
+    checked: 2026-12-29
+
+prop:basic-properties-of-derived-functors:
+  - decl: [CategoryTheory.Functor.rightDerivedUnique, CategoryTheory.Functor.rightDerivedNatTrans, CategoryTheory.Functor.rightDerivedNatTrans_fac, CategoryTheory.Functor.rightDerivedNatTrans_id, CategoryTheory.Functor.rightDerivedNatTrans_comp, CategoryTheory.Functor.rightDerivedNatIso]
+    match: same
+    note: >-
+      The first declaration is (1), and the others are (2). Statement
+      (3) is an instance without a name in the file
+      Functor/Derived/RightDerived.lean. There are dual declarations for
+      left derived functors.
+    checked: 2026-12-29
+
+thm:derived-functors-of-functors-that-invert:
+  - decl: [CategoryTheory.Functor.isRightDerivedFunctor_of_inverts, CategoryTheory.Functor.isPointwiseLeftKanExtensionOfIsoOfIsLocalization, CategoryTheory.Functor.isRightDerivedFunctor_iff_of_inverts, CategoryTheory.Functor.isLeftDerivedFunctor_of_inverts, CategoryTheory.Functor.isPointwiseRightKanExtensionOfIsoOfIsLocalization, CategoryTheory.Functor.isLeftDerivedFunctor_iff_of_inverts]
+    match: partial
+    note: >-
+      All statements except that the derived functors are absolute.
+    checked: 2026-12-29
+
+prop:pointwise-derived-functors:
+  - decl: [CategoryTheory.Functor.HasPointwiseRightDerivedFunctorAt, CategoryTheory.Functor.hasPointwiseRightDerivedFunctorAt_iff, CategoryTheory.Functor.hasPointwiseRightDerivedFunctorAt_iff_of_mem, CategoryTheory.Functor.hasRightDerivedFunctor_of_hasPointwiseRightDerivedFunctor, CategoryTheory.Functor.isPointwiseLeftKanExtensionOfHasPointwiseRightDerivedFunctor]
+    match: same
+    note: >-
+      The first three declarations are (1), and the others are (2).
+      There are dual declarations for left derived functors.
+    checked: 2026-12-29
+
+thm:composition-of-derived-functors:
+  - decl: [CategoryTheory.Functor.natTransOfIsRightDerivedFunctorComp, CategoryTheory.Functor.comp_natTransOfIsRightDerivedFunctorComp_app, CategoryTheory.Functor.isIso_natTransOfIsRightDerivedFunctorComp_app]
+    match: same
+    checked: 2026-12-29
+
+thm:adjunction-of-derived-functors:
+  - decl: [CategoryTheory.Adjunction.derived, CategoryTheory.Adjunction.derived', CategoryTheory.Adjunction.derivedη_fac_app, CategoryTheory.Adjunction.derivedε_fac_app, CategoryTheory.Functor.leftDerived_ext, CategoryTheory.Functor.rightDerived_ext]
+    match: same
+    note: >-
+      The first four declarations are the adjunction and the equations
+      for its unit and counit. By the last two the equations determine
+      them.
+    checked: 2026-12-29
+
+def:derived-functors-of-two-variables:
+  - decl: [CategoryTheory.Functor.IsLeftDerivedFunctor₂, CategoryTheory.Functor.HasLeftDerivedFunctor₂, CategoryTheory.Functor.leftDerived₂, CategoryTheory.Functor.leftDerived₂Lift, CategoryTheory.Functor.leftDerived₂_ext]
+    match: definition
+    note: >-
+      Only left derived functors, for functors in curried form.
+    checked: 2026-12-29
+
+def:resolutions-for-localisers:
+  - decl: [CategoryTheory.LocalizerMorphism.RightResolution, CategoryTheory.LocalizerMorphism.LeftResolution, CategoryTheory.LocalizerMorphism.RightResolution.Hom, CategoryTheory.LocalizerMorphism.LeftResolution.Hom, CategoryTheory.LocalizerMorphism.HasRightResolutions, CategoryTheory.LocalizerMorphism.arrow]
+    match: definition
+    note: >-
+      In Mathlib a right resolution of an arrow is a right resolution
+      for the morphism of localisers between the categories of arrows,
+      which is the last declaration.
+    checked: 2026-12-29
+
+def:derivability-structure:
+  - decl: [CategoryTheory.LocalizerMorphism.IsRightDerivabilityStructure, CategoryTheory.LocalizerMorphism.IsLeftDerivabilityStructure, CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_iff, CategoryTheory.LocalizerMorphism.isLeftDerivabilityStructure_iff_op]
+    match: definition
+    checked: 2026-12-29
+
+thm:derived-functors-from-derivability-structures:
+  - decl: [CategoryTheory.LocalizerMorphism.hasPointwiseRightDerivedFunctorAt_iff_of_isRightDerivabilityStructure, CategoryTheory.LocalizerMorphism.hasPointwiseRightDerivedFunctor_iff_of_isRightDerivabilityStructure, CategoryTheory.LocalizerMorphism.Derives.hasPointwiseRightDerivedFunctor, CategoryTheory.LocalizerMorphism.Derives.isIso_of_isRightDerivedFunctor, CategoryTheory.LocalizerMorphism.Derives.isRightDerivedFunctor_iff_isIso, CategoryTheory.LocalizerMorphism.rightDerivedFunctorComparison, CategoryTheory.LocalizerMorphism.rightDerivedFunctorComparison_fac]
+    match: partial
+    note: >-
+      The first two declarations are the first two sentences of (1), the
+      next two belong to (2), and the fifth is (3). The last two are the
+      comparison of the derived functors in (1). That it is an
+      isomorphism is an instance without a name in the same file. There
+      are dual declarations for left derivability structures. That the
+      derived functor in (2) is absolute is not there.
+    checked: 2026-12-29
+
+ex:derivability-structures:
+  - decl: HomotopyCategory.Plus.isRightDerivabilityStructure
+    match: partial
+    note: >-
+      The derivability structure in (1). That every functor has a
+      derived functor is an instance without a name in the same file.
+      Part (2) is not there.
+    checked: 2026-12-29
+
+thm:construction-of-derivability-structures:
+  - decl: [CategoryTheory.LocalizerMorphism.IsRightDerivabilityStructure.mk', CategoryTheory.LocalizerMorphism.IsLeftDerivabilityStructure.mk']
+    match: same
+    checked: 2026-12-29
+
+cor:functorial-resolutions-and-derivability:
+  - decl: [CategoryTheory.LocalizerMorphism.isLocalizedEquivalence_of_functorial_right_resolutions, CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_functorial_resolutions]
+    match: same
+    checked: 2026-12-29
+
+prop:operations-on-derivability-structures:
+  - decl: [CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_isLocalizedEquivalence, CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_iff_of_isLocalizedEquivalence, CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_equivalences, CategoryTheory.LocalizerMorphism.isLeftDerivabilityStructure_of_isLocalizedEquivalence]
+    match: partial
+    note: >-
+      Statement (2). Statement (3) for two derivability structures is an
+      instance without a name in the file
+      DerivabilityStructure/Product.lean. Statement (1) is not there.
+    checked: 2026-12-29
+
+thm:derivability-structures-for-model-categories:
+  - decl: [HomotopicalAlgebra.CofibrantObject.localizerMorphism, HomotopicalAlgebra.FibrantObject.localizerMorphism]
+    match: same
+    note: >-
+      The declarations are the two morphisms of localisers. That they
+      are derivability structures is said by instances without names in
+      the files DerivabilityStructureCofibrant.lean and
+      DerivabilityStructureFibrant.lean of the directory
+      Mathlib/AlgebraicTopology/ModelCategory.
+    checked: 2026-12-29
+
+def:functor-commuting-with-shifts:
+  - decl: [CategoryTheory.Functor.CommShift, CategoryTheory.Functor.CommShift.isoZero, CategoryTheory.Functor.CommShift.isoAdd, CategoryTheory.NatTrans.CommShift]
+    match: definition
+    note: >-
+      Mathlib allows shifts by an arbitrary additive monoid.
+    checked: 2026-12-29
+
+prop:operations-on-commutation-structures:
+  - decl: [CategoryTheory.Functor.CommShift.id, CategoryTheory.Functor.CommShift.comp, CategoryTheory.NatTrans.CommShift.comp, CategoryTheory.NatTrans.CommShift.of_iso_inv, CategoryTheory.NatTrans.CommShift.whiskerLeft, CategoryTheory.NatTrans.CommShift.whiskerRight, CategoryTheory.Functor.CommShift.ofIso, CategoryTheory.Functor.CommShift.ofIso_compatibility, CategoryTheory.Functor.CommShift.ofComp, CategoryTheory.Functor.CommShift.ofComp_compatibility, CategoryTheory.Functor.FullyFaithful.hasShift, CategoryTheory.Functor.CommShift.ofHasShiftOfFullyFaithful]
+    match: partial
+    note: >-
+      The first six declarations are (1), the next two are (2), the next
+      two are (3), and the last two are (4). The uniqueness in (2) and
+      (3) is not stated.
+    checked: 2026-12-29
+
+thm:adjoint-functors-and-shifts:
+  - decl: [CategoryTheory.Adjunction.CommShift, CategoryTheory.Adjunction.CommShift.compatibilityCounit_of_compatibilityUnit, CategoryTheory.Adjunction.CommShift.compatibilityUnit_unique_right, CategoryTheory.Adjunction.CommShift.compatibilityUnit_unique_left, CategoryTheory.Adjunction.rightAdjointCommShift, CategoryTheory.Adjunction.commShift_of_leftAdjoint, CategoryTheory.Adjunction.leftAdjointCommShift, CategoryTheory.Adjunction.commShift_of_rightAdjoint, CategoryTheory.Equivalence.CommShift, CategoryTheory.Equivalence.commShiftInverse]
+    match: partial
+    note: >-
+      One direction of (1), statement (2), and the last sentence.
+    checked: 2026-12-29
+
+thm:induced-shifts:
+  - decl: [CategoryTheory.MorphismProperty.IsCompatibleWithShift, CategoryTheory.HasShift.localized, CategoryTheory.Functor.CommShift.localized, CategoryTheory.Functor.commShiftOfLocalization, CategoryTheory.NatTrans.commShift_iso_hom_of_localization, CategoryTheory.NatTrans.CommShift.liftNatTrans, HomRel.IsCompatibleWithShift, CategoryTheory.HasShift.quotient, CategoryTheory.Quotient.functor_commShift, CategoryTheory.Quotient.liftCommShift, CategoryTheory.Quotient.liftCommShift_compatibility, CategoryTheory.Shift.linear_of_localization]
+    match: partial
+    note: >-
+      The existence in (1) and (2) for localisations and for quotient
+      categories, one direction of (3) for localisations, and (4) for
+      localisations. In Mathlib an arrow belongs to W if and only if its
+      shifts do. The uniqueness is not stated.
+    checked: 2026-12-29
+
+thm:derived-functors-and-shifts:
+  - decl: [CategoryTheory.Functor.IsRightDerivedFunctor.commShift, CategoryTheory.Functor.IsRightDerivedFunctor.natTrans_commShift, CategoryTheory.NatTrans.CommShift.of_isRightDerivedFunctor, CategoryTheory.NatTrans.CommShift.rightDerivedNatTrans]
+    match: partial
+    note: >-
+      The existence in (1), and (2), for a class W that is compatible
+      with the shifts. The uniqueness in (1) is not stated.
+    checked: 2026-12-29
+
+prop:shift-on-the-opposite-category:
+  - decl: [CategoryTheory.HasShift.mkShiftCoreOp, CategoryTheory.OppositeShift, CategoryTheory.Functor.commShiftOp, CategoryTheory.NatTrans.commShift_op, CategoryTheory.Pretriangulated.shiftFunctorOpIso, CategoryTheory.Pretriangulated.opShiftFunctorEquivalence, CategoryTheory.Pretriangulated.Opposite.commShiftFunctorOpInt, CategoryTheory.Pretriangulated.Opposite.commShift_natTrans_op_int]
+    match: same
+    note: >-
+      In the first four declarations the shift by n on the opposite
+      category comes from the shift by n. The others have the change of
+      sign.
+    checked: 2026-12-29
+
+def:morphisms-of-degree-n:
+  - decl: [CategoryTheory.ShiftedHom, CategoryTheory.ShiftedHom.comp, CategoryTheory.ShiftedHom.mk₀]
+    match: definition
+    checked: 2026-12-29
+
+prop:composition-of-morphisms-of-degree-n:
+  - decl: [CategoryTheory.ShiftedHom.comp_assoc, CategoryTheory.ShiftedHom.mk₀_id_comp, CategoryTheory.ShiftedHom.comp_mk₀_id, CategoryTheory.ShiftedHom.homEquiv, CategoryTheory.ShiftedHom.mk₀_comp_mk₀, CategoryTheory.ShiftedHom.mk₀_comp, CategoryTheory.ShiftedHom.comp_mk₀, CategoryTheory.ShiftedHom.comp_add, CategoryTheory.ShiftedHom.add_comp, CategoryTheory.ShiftedHom.comp_smul, CategoryTheory.ShiftedHom.smul_comp, CategoryTheory.ShiftedHom.opEquiv, CategoryTheory.ShiftedHom.opEquiv_symm_comp]
+    match: partial
+    note: >-
+      The first seven declarations are (1), the next four are the
+      bilinearity in (2), and the last two are (3). The graded algebra
+      in (2) is not defined.
+    checked: 2026-12-29
+
+prop:functors-and-morphisms-of-degree-n:
+  - decl: [CategoryTheory.ShiftedHom.map, CategoryTheory.ShiftedHom.map_comp, CategoryTheory.ShiftedHom.map_mk₀, CategoryTheory.ShiftedHom.comp_map, CategoryTheory.ShiftedHom.map_naturality]
+    match: same
+    note: >-
+      The second and the third declaration are (1), the fourth is (2),
+      and the last one is (3).
+    checked: 2026-12-29
+
+def:functor-of-two-variables-commuting-with-shifts:
+  - decl: [CategoryTheory.CommShift₂Setup, CategoryTheory.CommShift₂Setup.int, CategoryTheory.Functor.CommShift₂, CategoryTheory.Functor.CommShift₂Int, CategoryTheory.Functor.commShift₂_comm]
+    match: definition
+    note: >-
+      Mathlib allows other rules for the interchange of the two shifts.
+      The sign of this definition is in the second declaration.
+    checked: 2026-12-29
+
+prop:sums-in-pretriangulated-categories:
+  - decl: [CategoryTheory.Pretriangulated.exists_iso_binaryBiproduct_of_distTriang, CategoryTheory.Pretriangulated.binaryBiproductData, CategoryTheory.Pretriangulated.binaryBiproductTriangle_distinguished, CategoryTheory.Pretriangulated.productTriangle_distinguished]
+    match: partial
+    note: >-
+      The first declaration is the second sentence of (1), the second
+      one constructs the biproduct from given arrows r and s, and the
+      third one is the converse. Finite direct sums are an instance
+      without a name. The last declaration is the statement on products
+      in (2). The statement on coproducts and (3) are not there.
+    checked: 2026-12-29
+
+prop:shifts-of-distinguished-triangles:
+  - decl: [CategoryTheory.Pretriangulated.Triangle.shiftFunctor, CategoryTheory.Pretriangulated.Triangle.shiftFunctorZero, CategoryTheory.Pretriangulated.Triangle.shiftFunctorAdd', CategoryTheory.Pretriangulated.rotateRotateRotateIso, CategoryTheory.Pretriangulated.Triangle.shift_distinguished, CategoryTheory.Pretriangulated.Triangle.shift_distinguished_iff]
+    match: same
+    note: >-
+      The first four declarations are (1), and the last two are (2). The
+      shift on the category of triangles is an instance without a name.
+    checked: 2026-12-29
+
+def:triangulated-functor:
+  - decl: [CategoryTheory.Functor.mapTriangle, CategoryTheory.Functor.IsTriangulated]
+    match: definition
+    checked: 2026-12-29
+
+prop:properties-of-triangulated-functors:
+  - decl: [CategoryTheory.Functor.isTriangulated_iff_of_iso, CategoryTheory.Functor.map_distinguished_iff, CategoryTheory.Functor.isTriangulated_iff_comp_right, CategoryTheory.Functor.mem_mapTriangle_essImage_of_distinguished, CategoryTheory.Functor.isTriangulated_of_precomp]
+    match: same
+    note: >-
+      The first declaration is (3), the next two are (4), and the last
+      two are (5). Statements (1) and (2) are instances without names in
+      the same file, where one instance is the preservation of binary
+      products and another one is the additivity.
+    checked: 2026-12-29
+
+thm:adjoints-of-triangulated-functors:
+  - decl: [CategoryTheory.Adjunction.isTriangulated_rightAdjoint, CategoryTheory.Adjunction.isTriangulated_leftAdjoint, CategoryTheory.Adjunction.IsTriangulated, CategoryTheory.Equivalence.IsTriangulated.mk', CategoryTheory.Equivalence.IsTriangulated.mk'']
+    match: same
+    checked: 2026-12-29
+
+thm:transfer-of-triangulated-structures:
+  - decl: [CategoryTheory.IsTriangulated.of_fully_faithful_triangulated_functor, CategoryTheory.isTriangulated_of_essSurj_mapComposableArrows_two, CategoryTheory.Triangulated.Octahedron.map]
+    match: same
+    checked: 2026-12-29
+
+thm:opposite-triangulated-category:
+  - decl: [CategoryTheory.Pretriangulated.triangleOpEquivalence, CategoryTheory.Pretriangulated.Opposite.distinguishedTriangles, CategoryTheory.Pretriangulated.mem_distTriang_op_iff, CategoryTheory.Pretriangulated.op_distinguished, CategoryTheory.Pretriangulated.unop_distinguished, CategoryTheory.Pretriangulated.Opposite.functor_isTriangulated_op, CategoryTheory.Functor.isTriangulated_of_op, CategoryTheory.Functor.op_isTriangulated_iff]
+    match: same
+    note: >-
+      The first five declarations are (1), and the last three are (3).
+      That the opposite category is pretriangulated, and that it is
+      triangulated if the category is, are instances without names in
+      the directory Triangulated/Opposite. The last sentence of (1) is
+      an instance without a name in the file OpOp.lean of this
+      directory.
+    checked: 2026-12-29
+
+prop:extensions-of-triangulated-functors:
+  - decl: [CategoryTheory.Functor.isTriangulated_of_leftExtension, CategoryTheory.Functor.isTriangulated_of_rightExtension, CategoryTheory.LocalizerMorphism.Derives.isTriangulated_of_isRightDerivedFunctor, CategoryTheory.LocalizerMorphism.Derives.isTriangulated_of_isLeftDerivedFunctor]
+    match: same
+    note: >-
+      The first declaration is (1), and the third is (2). The other two
+      are the dual statements.
+    checked: 2026-12-29
+
+def:homological-functor:
+  - decl: CategoryTheory.Functor.IsHomological
+    match: definition
+    note: >-
+      A cohomological functor has no name of its own. It is a
+      homological functor on the opposite category.
+    checked: 2026-12-29
+
+prop:operations-on-homological-functors:
+  - decl: [CategoryTheory.Functor.IsHomological.of_iso, CategoryTheory.Functor.isHomological_of_localization, CategoryTheory.Functor.IsHomological.mk']
+    match: partial
+    note: >-
+      The first declaration is the first sentence of (2), and the second
+      is (4). The third one is a criterion up to isomorphisms of
+      triangles. The additivity in (1) and the composite with a
+      triangulated functor in (3) are instances without names in the
+      same file. The second sentence of (2) and the composite with an
+      exact functor are not there.
+    checked: 2026-12-29
+
+thm:long-exact-sequence-of-a-homological-functor:
+  - decl: [CategoryTheory.Functor.homologySequenceδ, CategoryTheory.Functor.homologySequenceδ_naturality, CategoryTheory.Functor.homologySequence_exact₁, CategoryTheory.Functor.homologySequence_exact₂, CategoryTheory.Functor.homologySequence_exact₃]
+    match: same
+    note: >-
+      Mathlib allows an arbitrary choice of the functors of degree n.
+    checked: 2026-12-29
+
+prop:criteria-from-long-exact-sequences:
+  - decl: [CategoryTheory.Functor.homologySequence_epi_shift_map_mor₁_iff, CategoryTheory.Functor.homologySequence_mono_shift_map_mor₁_iff, CategoryTheory.Functor.homologySequence_epi_shift_map_mor₂_iff, CategoryTheory.Functor.homologySequence_mono_shift_map_mor₂_iff, CategoryTheory.Functor.mem_homologicalKernel_trW_iff]
+    match: same
+    note: >-
+      The first two declarations are (1), and the next two are (2). The
+      last one contains (3).
+    checked: 2026-12-29
+
+thm:representable-functors-are-homological:
+  - decl: [CategoryTheory.Pretriangulated.preadditiveCoyoneda_homologySequenceδ_apply, CategoryTheory.Pretriangulated.preadditiveYoneda_homologySequenceδ_apply, CategoryTheory.Pretriangulated.preadditiveYoneda_map_distinguished]
+    match: same
+    note: >-
+      The first declaration is the connecting map in (1), and the second
+      is the one in (2). That the functors are homological is said by
+      instances without names in the same file.
+    checked: 2026-12-29
+
+prop:weak-kernels-in-triangulated-categories:
+  - decl: [CategoryTheory.Pretriangulated.kernelForkOfDistTriangle, CategoryTheory.Pretriangulated.isWeakLimitKernelForkOfDistTriangle, CategoryTheory.Pretriangulated.Triangle.mor₃_eq_zero_iff_epi₂, CategoryTheory.Pretriangulated.Triangle.mor₃_eq_zero_iff_mono₁]
+    match: partial
+    note: >-
+      The statement on weak kernels in (1), and the equivalence of the
+      first three conditions in (2). The last sentence of the
+      proposition is said by instances without names in the file
+      Triangulated/Pretriangulated.lean. Weak cokernels are not there.
+    checked: 2026-12-29
+
+def:triangulated-subcategory:
+  - decl: [CategoryTheory.ObjectProperty.IsTriangulated, CategoryTheory.ObjectProperty.IsTriangulatedClosed₂, CategoryTheory.ObjectProperty.IsStableUnderRetracts]
+    match: definition
+    note: >-
+      Mathlib does not assume that the subcategory is closed under
+      isomorphisms. A thick subcategory has no name.
+    checked: 2026-12-29
+
+thm:triangulated-structure-of-a-subcategory:
+  - decl: [CategoryTheory.ObjectProperty.ext_of_isTriangulatedClosed₁, CategoryTheory.ObjectProperty.ext_of_isTriangulatedClosed₂, CategoryTheory.ObjectProperty.ext_of_isTriangulatedClosed₃, CategoryTheory.ObjectProperty.isTriangulated_lift]
+    match: same
+    note: >-
+      The first three declarations are (1), and the last one is the main
+      direction of (4). The other direction is the composition with the
+      inclusion. Statements (2) and (3) are instances without names in
+      the same file.
+    checked: 2026-12-29
+
+prop:kernels-are-thick-subcategories:
+  - decl: [CategoryTheory.Functor.homologicalKernel, CategoryTheory.Functor.mem_homologicalKernel_iff]
+    match: partial
+    note: >-
+      The kernel in (2). That it is a triangulated subcategory is an
+      instance without a name in the same file. Statement (1) and the
+      closure under retracts in (2) are not there.
+    checked: 2026-12-29
+
+def:extension-product:
+  - decl: [CategoryTheory.ObjectProperty.extensionProduct, CategoryTheory.ObjectProperty.extensionProduct_iff]
+    match: definition
+    checked: 2026-12-29
+
+thm:extension-product-is-associative:
+  - decl: [CategoryTheory.ObjectProperty.extensionProduct_assoc, CategoryTheory.ObjectProperty.le_extensionProduct_left, CategoryTheory.ObjectProperty.le_extensionProduct_right, CategoryTheory.ObjectProperty.extensionProduct_retractClosure_retractClosure_le]
+    match: partial
+    note: >-
+      The first declaration is (1), the next two are the last sentence
+      of (2), and the last one is (3). The closure under shifts in (2)
+      is an instance without a name. The closure under finite direct
+      sums is not there.
+    checked: 2026-12-29
+
+def:generation-in-steps:
+  - decl: [CategoryTheory.ObjectProperty.triangEnvelopeIter, CategoryTheory.ObjectProperty.triangEnvelope]
+    match: definition
+    note: >-
+      The indices in Mathlib begin with zero, so that they are smaller
+      by one. Mathlib uses sums of two objects and not the empty sum. So
+      the definitions agree for a class that is not empty.
+    checked: 2026-12-29
+
+thm:thick-closure:
+  - decl: [CategoryTheory.ObjectProperty.monotone'_triangEnvelopeIter, CategoryTheory.ObjectProperty.triangEnvelopeIter_add, CategoryTheory.ObjectProperty.triangEnvelope_le_iff]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last one is the second
+      sentence of (2). The first sentence of (2) is said by instances
+      without names in the same file, for a class that is not empty.
+    checked: 2026-12-29
+
+def:classical-and-strong-generators:
+  - decl: [CategoryTheory.ObjectProperty.IsClassicalTriangulatedGenerator, CategoryTheory.ObjectProperty.IsStrongTriangulatedGenerator]
+    match: definition
+    note: >-
+      The definitions agree for a class that is not empty.
+    checked: 2026-12-29
+
+prop:classical-generators-are-strong:
+  - decl: CategoryTheory.ObjectProperty.IsStrongTriangulatedGenerator.isClassicalTriangulatedGenerator
+    match: partial
+    note: >-
+      Statement (1).
+    checked: 2026-12-29
+
+def:arrows-with-cone-in-a-subcategory:
+  - decl: [CategoryTheory.ObjectProperty.trW, CategoryTheory.ObjectProperty.trW_iff, CategoryTheory.MorphismProperty.IsCompatibleWithTriangulation]
+    match: definition
+    checked: 2026-12-29
+
+thm:arrows-with-cone-in-a-subcategory:
+  - decl: [CategoryTheory.ObjectProperty.trW_of_isIso, CategoryTheory.ObjectProperty.trW.shift, CategoryTheory.ObjectProperty.trW.unshift, CategoryTheory.ObjectProperty.trW_iff_of_distinguished', CategoryTheory.ObjectProperty.inverseImage_trW_iff, CategoryTheory.Functor.mem_homologicalKernel_trW_iff]
+    match: partial
+    note: >-
+      The first four declarations are (1), and the last two belong to
+      (2). The statement on direct sums in (1), the composites and the
+      two calculi of fractions in (3), and the compatibility with the
+      triangulation are instances without names in the file
+      Triangulated/Subcategory.lean. The kernel of a triangulated
+      functor and the two-out-of-three property, except for composites,
+      are not there.
+    checked: 2026-12-29
+
+thm:localisation-of-triangulated-categories:
+  - decl: [CategoryTheory.Triangulated.Localization.pretriangulated, CategoryTheory.Triangulated.Localization.isTriangulated_functor, CategoryTheory.Functor.distTriang_iff, CategoryTheory.Triangulated.Localization.isTriangulated, CategoryTheory.Functor.isTriangulated_of_precomp, CategoryTheory.Functor.isHomological_of_localization]
+    match: partial
+    note: >-
+      The first three declarations are (1), where the structure of an
+      additive category and the shift on D are given. The fourth is (2),
+      and the last two are (3).
+    checked: 2026-12-29
+
+thm:properties-of-verdier-quotients:
+  - decl: [CategoryTheory.Localization.lift, CategoryTheory.Functor.commShiftOfLocalization, CategoryTheory.Functor.isTriangulated_of_precomp_iso, CategoryTheory.Localization.liftNatIso, CategoryTheory.Localization.natTrans_ext, CategoryTheory.Functor.isHomological_of_localization]
+    match: partial
+    note: >-
+      For an arbitrary localisation of a triangulated category. The
+      first three declarations are the functor in (3), its commutation
+      structure, and that it is triangulated. The next two are its
+      uniqueness, and the last one belongs to (4). Statements (1) and
+      (2) are not there.
+    checked: 2026-12-29
+
+ex:verdier-quotients:
+  - decl: HomotopyCategory.quasiIso_eq_trW_subcategoryAcyclic
+    match: partial
+    note: >-
+      The class of arrows in (1). That the derived category is the
+      quotient is an instance without a name in the file
+      Algebra/Homology/DerivedCategory/Basic.lean, and the condition in
+      (2) is one in the file Plus.lean in the same directory.
+    checked: 2026-12-29
+
+thm:quotients-of-subcategories:
+  - decl: [CategoryTheory.ObjectProperty.IsVerdierRightLocalizing, CategoryTheory.ObjectProperty.isVerdierRightLocalizing_iff, CategoryTheory.ObjectProperty.IsVerdierRightLocalizing.fullyFaithful, CategoryTheory.ObjectProperty.IsVerdierLeftLocalizing, CategoryTheory.ObjectProperty.isVerdierLeftLocalizing_iff, CategoryTheory.ObjectProperty.IsVerdierLeftLocalizing.fullyFaithful]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third is (2). The
+      other three are the dual statements. Statement (3) is not there.
+    checked: 2026-12-29
+
+def:orthogonal-subcategories:
+  - decl: [CategoryTheory.ObjectProperty.rightOrthogonal, CategoryTheory.ObjectProperty.leftOrthogonal]
+    match: definition
+    checked: 2026-12-29
+
+thm:orthogonals-and-local-objects:
+  - decl: [CategoryTheory.ObjectProperty.isLocal_trW, CategoryTheory.ObjectProperty.isColocal_trW, CategoryTheory.ObjectProperty.rightOrthogonal.map_bijective_of_isTriangulated, CategoryTheory.ObjectProperty.leftOrthogonal.map_bijective_of_isTriangulated]
+    match: same
+    note: >-
+      The first two declarations are (1), and the others are (2).
+    checked: 2026-12-29
+
+thm:orthogonals-are-thick:
+  - decl: [CategoryTheory.ObjectProperty.rightOrthogonal, CategoryTheory.ObjectProperty.leftOrthogonal]
+    match: partial
+    note: >-
+      That the orthogonals are triangulated subcategories is said by
+      instances without names in the file Triangulated/Orthogonal.lean.
+      The retracts and (2) are not there.
+    checked: 2026-12-29
+
+def:t-structure:
+  - decl: CategoryTheory.Triangulated.TStructure
+    match: definition
+    note: >-
+      The definition in Mathlib has the two families of subcategories
+      for all integers.
+    checked: 2026-12-29
+
+prop:translates-of-a-t-structure:
+  - decl: [CategoryTheory.Triangulated.TStructure.isLE_shift_iff, CategoryTheory.Triangulated.TStructure.isGE_shift_iff, CategoryTheory.Triangulated.TStructure.le_monotone, CategoryTheory.Triangulated.TStructure.ge_antitone, CategoryTheory.Triangulated.TStructure.zero_of_isLE_of_isGE, CategoryTheory.Triangulated.TStructure.exists_triangle]
+    match: partial
+    note: >-
+      The first four declarations are (1), the fifth is (2), and the
+      last one is (3). Statement (4) is not there.
+    checked: 2026-12-29
+
+thm:truncation-functors:
+  - decl: [CategoryTheory.Triangulated.TStructure.truncLE, CategoryTheory.Triangulated.TStructure.truncLEι, CategoryTheory.Triangulated.TStructure.liftTruncLE, CategoryTheory.Triangulated.TStructure.truncGE, CategoryTheory.Triangulated.TStructure.truncGEπ, CategoryTheory.Triangulated.TStructure.descTruncGE, CategoryTheory.Triangulated.TStructure.triangleLEGE, CategoryTheory.Triangulated.TStructure.triangleLEGE_distinguished, CategoryTheory.Triangulated.TStructure.triangle_map_exists, CategoryTheory.Triangulated.TStructure.triangle_map_ext, CategoryTheory.Triangulated.TStructure.triangle_iso_exists]
+    match: partial
+    note: >-
+      The first six declarations are the truncation functors and their
+      universal properties, and the next two are the triangle in (2).
+      The last three are the existence of the isomorphism in (3) and the
+      uniqueness of morphisms of such triangles. The adjunctions in (1)
+      and the uniqueness of the arrow in (2) are not stated.
+    checked: 2026-12-29
+
+thm:orthogonality-for-t-structures:
+  - decl: [CategoryTheory.Triangulated.TStructure.isLE_iff_orthogonal, CategoryTheory.Triangulated.TStructure.isLE_iff_isIso_truncLEι_app, CategoryTheory.Triangulated.TStructure.isLE_iff_isZero_truncGT_obj, CategoryTheory.Triangulated.TStructure.isGE_iff_orthogonal, CategoryTheory.Triangulated.TStructure.isGE_iff_isIso_truncGEπ_app, CategoryTheory.Triangulated.TStructure.isGE_iff_isZero_truncLE_obj, CategoryTheory.Triangulated.TStructure.isLE₂, CategoryTheory.Triangulated.TStructure.isGE₂, CategoryTheory.Triangulated.TStructure.isIso₁_truncLE_map_of_isGE, CategoryTheory.Triangulated.TStructure.isIso₂_truncGE_map_of_isLE, CategoryTheory.Triangulated.TStructure.isIso_truncLE_map_iff]
+    match: partial
+    note: >-
+      The first six declarations are (1), the next two are the first
+      sentence of (2), the next two are (3) for triangulated categories,
+      and the last one is (4). The second sentence of (2) is not stated.
+    checked: 2026-12-29
+
+thm:composition-of-truncations:
+  - decl: [CategoryTheory.Triangulated.TStructure.isIso_truncLE_map_truncLEι_app, CategoryTheory.Triangulated.TStructure.isIso_truncGE_map_truncGEπ_app, CategoryTheory.Triangulated.TStructure.truncGELTToLTGE, CategoryTheory.Triangulated.TStructure.truncGELTToLTGE_app_pentagon, CategoryTheory.Triangulated.TStructure.truncGELTToLTGE_app_pentagon_uniqueness, CategoryTheory.Triangulated.TStructure.truncGELTIsoLTGE, CategoryTheory.Triangulated.TStructure.triangleLTLTGELT, CategoryTheory.Triangulated.TStructure.triangleLTLTGELT_distinguished]
+    match: partial
+    note: >-
+      The first two declarations are (1), the next four are the first
+      two sentences of (3), and the last two are the first triangle in
+      (4). Mathlib uses the truncation below a bound instead of the one
+      up to a bound. Statement (2) is said by instances without names in
+      the same file.
+    checked: 2026-12-29
+
+def:bounded-objects-of-a-t-structure:
+  - decl: [CategoryTheory.Triangulated.TStructure.plus, CategoryTheory.Triangulated.TStructure.minus, CategoryTheory.Triangulated.TStructure.bounded]
+    match: definition
+    note: >-
+      Non-degenerate and bounded t-structures have no names.
+    checked: 2026-12-29
+
+ex:t-structures:
+  - decl: [DerivedCategory.TStructure.t, DerivedCategory.isLE_iff, DerivedCategory.isGE_iff]
+    match: partial
+    note: >-
+      The t-structure in (1), with its description by the cohomology.
+      The other statements of (1) and part (2) are not linked.
+    checked: 2026-12-29
+
+def:admissible-arrow:
+  - decl: CategoryTheory.Triangulated.AbelianSubcategory.admissibleMorphism
+    match: definition
+    note: >-
+      Mathlib asks for the condition for all distinguished triangles on
+      the arrow. This is equivalent, because their third objects are
+      isomorphic.
+    checked: 2026-12-29
+
+prop:kernels-of-admissible-arrows:
+  - decl: [CategoryTheory.Triangulated.AbelianSubcategory.isLimitKernelFork, CategoryTheory.Triangulated.AbelianSubcategory.isColimitCokernelCofork, CategoryTheory.Triangulated.AbelianSubcategory.hasKernel_of_admissibleMorphism, CategoryTheory.Triangulated.AbelianSubcategory.hasCokernel_of_admissibleMorphism]
+    match: same
+    checked: 2026-12-29
+
+thm:admissible-abelian-subcategories:
+  - decl: [CategoryTheory.Triangulated.AbelianSubcategory.isLimitKernelForkOfDistTriang, CategoryTheory.Triangulated.AbelianSubcategory.isColimitCokernelCoforkOfDistTriang, CategoryTheory.Triangulated.AbelianSubcategory.abelian, CategoryTheory.Triangulated.AbelianSubcategory.exists_distinguished_triangle_of_epi]
+    match: partial
+    note: >-
+      The first two declarations are the statements on kernels and
+      cokernels in (1), and the last two are the implication from (a) to
+      (b) in (2). The uniqueness of the third arrow and the converse are
+      not there.
+    checked: 2026-12-29
+
+def:heart-of-a-t-structure:
+  - decl: [CategoryTheory.Triangulated.TStructure.heart, CategoryTheory.Triangulated.TStructure.mem_heart_iff, CategoryTheory.Triangulated.TStructure.Heart, CategoryTheory.Triangulated.TStructure.ιHeart]
+    match: definition
+    note: >-
+      The cohomology with values in the heart is not defined.
+    checked: 2026-12-29
+
+def:t-exact-functor:
+  - decl: [CategoryTheory.Functor.LeftTExact, CategoryTheory.Functor.RightTExact, CategoryTheory.Functor.TExact]
+    match: definition
+    checked: 2026-12-29
+
+thm:induced-t-structures:
+  - decl: [CategoryTheory.ObjectProperty.HasInducedTStructure, CategoryTheory.ObjectProperty.tStructure, CategoryTheory.ObjectProperty.HasInducedTStructure.mk', CategoryTheory.ObjectProperty.mem_of_hasInducedTStructure, CategoryTheory.Triangulated.TStructure.onPlus, CategoryTheory.Triangulated.TStructure.onMinus, CategoryTheory.Triangulated.TStructure.onBounded]
+    match: partial
+    note: >-
+      The first four declarations are the equivalence in (1), where the
+      subcategory is stable under all truncation functors, not only
+      under one. The last three are (3) for triangulated categories.
+      Statement (2) is an instance without a name in the same file. The
+      truncation functors and the heart of the subcategory are not
+      there.
+    checked: 2026-12-29
+
+def:spectral-object-in-a-triangulated-category:
+  - decl: [CategoryTheory.Triangulated.SpectralObject, CategoryTheory.Triangulated.SpectralObject.triangle, CategoryTheory.Triangulated.SpectralObject.triangle_distinguished, CategoryTheory.Triangulated.SpectralObject.δ_naturality, CategoryTheory.Triangulated.SpectralObject.Hom]
+    match: definition
+    note: >-
+      Mathlib allows an arbitrary category as index, and takes the
+      objects for its arrows.
+    checked: 2026-12-29
+
+prop:images-of-spectral-objects:
+  - decl: [CategoryTheory.Triangulated.SpectralObject.precomp, CategoryTheory.Triangulated.SpectralObject.mapTriangulatedFunctor, CategoryTheory.Triangulated.SpectralObject.mapHomologicalFunctor]
+    match: same
+    checked: 2026-12-29
+
+thm:spectral-object-of-truncations:
+  - decl: [CategoryTheory.Triangulated.TStructure.spectralObject, CategoryTheory.Triangulated.TStructure.spectralObjectFunctor, CategoryTheory.Triangulated.TStructure.ω₁, CategoryTheory.Triangulated.TStructure.triangleω₁δ_distinguished]
+    match: partial
+    note: >-
+      The spectral object and its naturality. The uniqueness and the
+      description of the values are not stated.
+    checked: 2026-12-29
+
+def:global-dimension:
+  - decl: [CategoryTheory.Abelian.globalDimension, CategoryTheory.Abelian.globalDimension_eq_bot_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The code defines the global dimension as the supremum of the
+      projective dimensions of the objects, which is the same number by
+      the proposition on the characterisations of the global dimension.
+      Semisimple and hereditary categories are not defined there.
+    checked: 2026-12-29
+
+prop:global-dimension:
+  - decl: [CategoryTheory.Abelian.globalDimension_def, CategoryTheory.Abelian.globalDimension_eq_iSup_injectiveDimension, CategoryTheory.Abelian.globalDimension_le_iff_hasProjectiveDimensionLE]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the two formulas, and the third one
+      is the bound by a natural number n in terms of the projective
+      dimensions of all objects. The statement on short exact sequences
+      is not covered.
+    checked: 2026-12-29
+
+def:category-algebra:
+  - decl: [TauCeti.CategoryAlgebra, TauCeti.CategoryAlgebra.single_mul_single_same, TauCeti.CategoryAlgebra.single_mul_single_of_ne, TauCeti.CategoryAlgebra.one_eq_sum]
+    source: tauceti
+    match: definition
+    note: >-
+      Item (1), for a preadditive category, that is, for k = ℤ. The product is written in the order of the diagram, so the ring in the code is the
+      opposite ring of the one on this page. The code also allows infinitely many objects, where the ring has no unit element, and it has the
+      structure of an algebra over a commutative ring if the category is linear. The algebra of a category without a linear structure, which is item (2),
+      is not defined there; it is obtained by applying the construction to the free linear category CategoryTheory.Free of Mathlib.
+    checked: 2026-12-29
+
+thm:modules-over-category-algebras:
+  - decl: [TauCeti.CategoryAlgebra.moduleCatEquivModCat, TauCeti.CategoryAlgebra.moduleCatMulOppositeEquivModCatOp]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalences in items (1) and (2) for a preadditive category with finitely many objects and additive functors with values in abelian groups. Because the
+      product in the code has the opposite order, contravariant functors are left modules there, and covariant functors are right modules. The other items, and the
+      linearity of the equivalences over a commutative ring, are not covered.
+    checked: 2026-12-29

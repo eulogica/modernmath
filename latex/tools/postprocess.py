@@ -58,12 +58,14 @@ from bs4 import BeautifulSoup
 
 import dates
 import area_overview
+import copies
 import layout
 import legacy_pages
 import menu
 import page_tags
 import proof_tree_page
 import site_map
+import statement_sources
 import status as result_status
 from proof_tree_page import by_id
 import depgraph
@@ -297,7 +299,6 @@ ENV_RE = re.compile(r"\\begin\{(definition|theorem|proposition|corollary|lemma|c
                     r"example|remark|proof)\}(.*?)\\end\{\1\}", re.S)
 USES_RE = re.compile(r"\\uses\{([^}]*)\}")
 PROVES_RE = re.compile(r"\\proves\{([^}]*)\}")
-ORIGIN_RE = re.compile(r"\\origin\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\}")
 CITE_RE = re.compile(r"\\cite\[([^\]]*)\]\{([^}]*)\}")
 RESULT_LOCATOR = re.compile(r"\b(Theorems?|Lemmas?|Propositions?|Corollar(?:y|ies)|Facts?|Claims?)\b")
 POINTER_BEFORE = re.compile(r"see also|compare|\bcf\.|fuller|for (?:a|another) (?:different|second)|"
@@ -860,8 +861,9 @@ def result_cites(text):
 
 def source_dependencies():
     """For each statement label: the labels its statement and its proof declare with
-    \\uses, and the results of other works that they rely on (\\source, not \\origin); quoted
-    says that its statement gives where it is from (\\origin)."""
+    \\uses, and the results of other works that they rely on (\\source, and none of the lines
+    that say where the literature has the statement, such as \\origin); quoted says that its
+    statement gives where it is from (\\origin or \\earliest)."""
     deps = {}
     for path in [ROOT / "entries" / f"{stem}.tex" for stem in layout.stems(ROOT)]:
         last = None
@@ -880,8 +882,8 @@ def source_dependencies():
                     continue
                 where, text = "proof", body
             d = deps.setdefault(target, {"statement": [], "proof": [], "cites": [], "quoted": False})
-            d["quoted"] |= "\\origin{" in text
-            text = ORIGIN_RE.sub("", text)
+            d["quoted"] |= bool(site_map.QUOTED.search(text))
+            text = site_map.without_literature(text, statement_sources.ROWS)
             for u in USES_RE.findall(text):
                 for x in u.split(","):
                     x = x.strip()
@@ -1107,6 +1109,23 @@ def main():
             dd = dt.find_next_sibling("dd")
             works[dt.a["name"]] = (i, f'{bibliography}#{dt.a["name"]}', dt.get_text(strip=True),
                                    dd.decode_contents().strip())
+
+    # Where the literature has each statement (statement_sources.py), a row for each kind of
+    # source. A work is named by its authors and its year, as on the MyST site, and leads to the
+    # bibliography; the class of its link puts it into the Bibliography of the page too
+    # (cited_works).
+    fields = copies.works()
+
+    def work_link(key):
+        said = html.escape(statement_sources.author_year(fields.get(key, {})) or key)
+        return f'<span class="cite"><a href="{html.escape(works[key][1])}">{said}</a></span>' if key in works else said
+
+    literature = {s["label"]: [(title, statement_sources.html_text(row, work_link))
+                               for title, row in statement_sources.rows(s["text"])]
+                  for s in sources["statements"]}
+
+    def sources_of(label):
+        return literature.get(label, [])
 
     # Figures: plasTeX shows a PNG copy, with the \\includegraphics command as alt text.
     # Show the SVG instead (from ../figures, drawn by figures/make_figures.py), and give it
@@ -1605,6 +1624,10 @@ def main():
             nodes += frag(formal_section(label))
         if label in CERTS:
             nodes += frag(certificate_section(label))
+        if sources_of(label):
+            nodes += frag("<h2>Sources</h2>" + "".join(
+                f"<p>{row}</p>" if title == "Sources" else f"<p><b>{title}</b> {row}</p>"
+                for title, row in sources_of(label)))
         if it["kind"] not in TREE_SKIP:
             svg = proof_tree_svg(label, items, uses_all, cites, bib, name_of)
             heading = "Proof tree" if it["kind"] not in ("Definition", "Conjecture") else "What it rests on"
@@ -2048,6 +2071,8 @@ def main():
         'has reviewed. Otherwise the works its statement cites decide: if any of them is a preprint or '
         'a manuscript, the result is flagged as a preprint, since part of it is not yet published; '
         'if they are all journal articles, books, or chapters of books, it is flagged as published. '
+        'Works that its sources name for another name, another meaning, other hypotheses, or a flawed '
+        'proof do not count. '
         'The Stacks Project, which is only online, is passed over where a published work is cited '
         'beside it, and counts as a preprint where none is. '
         'A result whose statement cites nothing takes the flag of the works its proof cites. A few '
@@ -2104,7 +2129,8 @@ def main():
 
     # The box after every statement on its page, as on the MyST site (block() in
     # myst/tools/site_map.py): the flag of a result, and folded under it what the statement
-    # and its proof use, what uses it, its formalisations and the links to its other views.
+    # and its proof use, what uses it, its formalisations, its sources and the links to its
+    # other views.
     # (Added last, so that tag pages and the proof tree pages, which copy the statements, do
     # not repeat it; the flag was in the heading of the statement for them.)
     place = {s["label"]: i for i, s in enumerate(sources["statements"])}  # in document order
@@ -2159,6 +2185,7 @@ def main():
         cert = label in CERTS and CERTS[label]["current"]
         if cert:
             rows.append(certificate_row(label))
+        rows += [f"<b>{title}</b> {row}" for title, row in sources_of(label)]
         rows.append(" · ".join(last))
         # Folded, as on the MyST site (myst/tools/site_map.py): readers open it when they
         # want it, and programs read it in the page as it is.
@@ -2169,7 +2196,7 @@ def main():
             badge.decompose()
         nav = frag(f'<nav class="dep-links{f" flag-{st}" if st else ""}" '
                    f'aria-label="Links for {html.escape(site_map.untex(name_of(label)))}">{flag}'
-                   f'<details class="mm-fold"><summary>{site_map.links_summary(lean or cert)}</summary>'
+                   f'<details class="mm-fold"><summary>{site_map.links_summary(lean or cert, sources_of(label))}</summary>'
                    '<div class="mm-body">' + "".join(f"<p>{r}</p>" for r in rows) + code
                    + "</div></details></nav>")
         el.insert_after(nav[0])

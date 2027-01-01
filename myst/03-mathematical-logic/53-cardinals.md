@@ -739,22 +739,27 @@ the interval $[0,1]$ (p. 77 of {cite}`Cantor1892`). The calculus of cardinals wa
 {cite:p}`Cantor1895`.
 
 Cantor stated there, without a direct proof, that two sets are equinumerous if each of them is
-equinumerous with a subset of the other. Dedekind had found a proof in 1887 and did not publish
-it. The first correct proof in print is that of Bernstein, in Borel's book of 1898 (p. 103 of
-{cite}`Borel1898`). Schröder published a proof in the same year, which turned out to have a gap;
-the theorem is named after Cantor and Bernstein or after Schröder and Bernstein. Banach gave a
-more general form of it in 1924 {cite:p}`Banach1924`, and Knaster showed in 1928 how to obtain
-such results from theorems on monotone functions of sets {cite:p}`Knaster1928`. The proof of
-{prf:ref}`thm-schroeder-bernstein` in the text is of this last kind.
+equinumerous with a subset of the other. Dedekind had found a proof in 1887 and did not publish it.
+The first correct proof in print is that of Bernstein, in Borel's book of 1898 (pp. 103–106 of
+{cite}`Borel1898`). Schröder published a proof in the same year {cite:p}`Schroeder1898`. Korselt
+found a gap in it: the proof forms two decreasing sequences of sets and takes for granted that their
+intersections are equinumerous with the terms of the sequences, which can fail. Schröder agreed in a
+letter of 1902, and Korselt's note, with another proof, appeared in 1911 (pp. 294–296 of
+{cite}`Korselt1911`). The theorem is named after Cantor and Bernstein or after Schröder and
+Bernstein. Banach gave a more general form of it in 1924 {cite:p}`Banach1924`, and Knaster showed in
+1928 how to obtain such results from theorems on monotone functions of sets {cite:p}`Knaster1928`.
+The proof of {prf:ref}`thm-schroeder-bernstein` in the text is of this last kind.
 
 König's theorem comes from an attempt on the continuum problem. In a lecture to the congress in
 Heidelberg in 1904 König proved that the sum of a strictly increasing sequence of cardinals is
 smaller than its product {cite:p}`Konig1905`; {prf:ref}`thm-koenig-sum-product` is the form for
-arbitrary families. That any two sets are comparable was asserted by Cantor and follows from the
-well-ordering theorem, which Zermelo proved in 1904 {cite:p}`Zermelo1904`. Hartogs showed in
-1915 that conversely the comparability of all sets implies that every set can be well-ordered
-{cite:p}`Hartogs1915`. The definition of a cardinal as an ordinal rests on that of the ordinals
-by von Neumann {cite:p}`vonNeumann1923`.
+arbitrary families, which Zermelo proved in 1908 (no. 33, p. 277 of {cite}`Zermelo1908`). That any
+two sets are comparable was asserted by Cantor and follows from the well-ordering theorem, which
+Zermelo proved in 1904 {cite:p}`Zermelo1904`. Hartogs showed in 1915 that conversely the
+comparability of all sets implies that every set can be well-ordered {cite:p}`Hartogs1915`. The
+definition of a cardinal as an ordinal rests on that of the ordinals by von Neumann
+{cite:p}`vonNeumann1923`, who gave it in 1928, with the proof that every set is equinumerous with
+exactly one cardinal (pp. 385–386 of {cite}`vonNeumann1928Induktion`).
 
 The definitions and most of the results follow Chapters 3 and 5 of Jech's book
 {cite:p}`Jech2003`, where {prf:ref}`thm-schroeder-bernstein` is called the Cantor–Bernstein

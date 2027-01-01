@@ -1,16 +1,20 @@
 # The reading guides of the area 90-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 90-XX:
   title: Operations research, mathematical programming
-  topics: optimization, networks, scheduling, and programming
+  topics: minima under constraints, and linear programs
   description: >-
-    Operations research and mathematical programming: networks, scheduling, and linear and
-    convex optimization: the area 90-XX of MSC2020.
+    Operations research and mathematical programming in ModernMath: the Karush–Kuhn–Tucker
+    conditions, and linear programs with their duality.
   about:
     - >-
       This area is for the search for the best decision under given conditions. Operations
       research models inventories, transport, queues, production, and schedules, and
       mathematical programming finds the minimum or the maximum of a function under
-      constraints, as in linear, integer, and convex programming.
+      constraints, as in linear, integer, and convex programming. At such a minimum the
+      [Karush–Kuhn–Tucker conditions](90-operations-research/01-karush-kuhn-tucker-conditions)
+      hold if the constraints are not degenerate there, and every
+      [linear program](90-operations-research/02-linear-programming-duality) has a dual
+      program.
     - >-
       [Convex functions](52-convex-and-discrete-geometry/03-convex-functions) are treated in
       the area [Convex and discrete geometry](52-XX).
@@ -27,12 +31,18 @@
       making, marketing, and location problems.
 90Cxx:
   title: Mathematical programming
-  topics: linear, integer, convex, and nonlinear programming
+  topics: Karush–Kuhn–Tucker conditions and linear programs
   description: >-
-    Linear, integer, convex, and nonlinear programming, and duality: the sub-area 90Cxx of
-    MSC2020 and its subjects.
+    Mathematical programming: the Karush–Kuhn–Tucker conditions for minima under constraints,
+    and the duality theorem of linear programming.
   about:
     - >-
-      This sub-area is for mathematical programming: linear, integer, stochastic, quadratic,
-      semidefinite, convex, and nonlinear programming, combinatorial optimization, dynamic
-      programming, optimality conditions, and duality.
+      At a minimum of a function under constraints that are inequalities and equations the
+      [Karush–Kuhn–Tucker conditions](90-operations-research/01-karush-kuhn-tucker-conditions)
+      hold if the constraints are not degenerate there. For convex functions they are also
+      sufficient. If the functions are linear, the multipliers are the solutions of the
+      [dual program](90-operations-research/02-linear-programming-duality), which has the same
+      value as the given one.
+    - >-
+      This sub-area is also for integer, stochastic, quadratic, and semidefinite programming,
+      combinatorial optimization, and dynamic programming.

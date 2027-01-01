@@ -49,6 +49,16 @@
       integrals of all bounded continuous functions converge, and by
       [Prokhorov's theorem](28-measure-and-integration/30-tight-sets-of-measures) tight sets
       of probability measures are relatively compact.
+    - >-
+      The [Hausdorff measures](28-measure-and-integration/25-hausdorff-measures) measure
+      the lengths, areas, and volumes of subsets of a metric space. By the
+      [isodiametric inequality](28-measure-and-integration/36-isodiametric-inequality) a
+      ball has the largest volume among the sets of its diameter, and with the right
+      constant the Hausdorff measure of dimension n on Euclidean space is Lebesgue measure.
+      The [area formula](28-measure-and-integration/37-area-formula) computes the measure of
+      the image of a Lipschitz map as the integral of a Jacobian, and the
+      [coarea formula](28-measure-and-integration/38-coarea-formula) computes an integral by
+      integrals over the level sets of a Lipschitz map.
   start:
     - heading: Measures
       entries:
