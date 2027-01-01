@@ -142,12 +142,16 @@ and this fails for the language of graphs
 
 % history
 
-Languages with infinitely long expressions entered the literature in 1958, with a paper of Scott
-and Tarski on sentential calculus {cite:p}`ScottTarski1958`. Karp's book of 1964 treats the
-infinitary predicate languages, and proves completeness for $L_{\omega_1\omega}$
-{cite:p}`Karp1964`. In the following year Scott published the theorem that every countable
+According to Hodges, the first completely explicit constructions of infinitary languages are
+probably those of Scott and Tarski in 1958 and of Karp in a book of 1964 {cite:p}`Karp1964` (p. 82
+of {cite}`Hodges1993`). Scott and Tarski treat the sentential calculus, with a completeness
+theorem for countably long expressions (Theorem 1, p. 168 of {cite}`ScottTarski1958`), and say
+that this is part of a study of the predicate logic by Karp (p. 165 of {cite}`ScottTarski1958`).
+The completeness theorem for $L_{\omega_1\omega}$ is named after Karp (Note III.4.7, p. 95 of
+{cite}`Barwise1975`). In 1965 Scott published the theorem that every countable
 structure is determined up to isomorphism by one sentence of $L_{\omega_1\omega}$
-{cite:p}`Scott1965`, which is the subject of [](#sec-scott-analysis).
+{cite:p}`Scott1965` (Corollary 16.10, p. 98 of {cite}`Kechris1995`), which is the subject of
+[](#sec-scott-analysis).
 
 {prf:ref}`thm-invariant-borel-classes` comes from the same years. Scott had shown, in
 unpublished work, that it would follow from an interpolation theorem for $L_{\omega_1\omega}$.
@@ -158,22 +162,25 @@ in 1974, which matches the levels of the Borel hierarchy with those of a hierarc
 (Theorem 3.2, Corollary 3.3, and Section 3 of {cite}`Vaught1974`); it also gave the first proof
 of the interpolation theorem from the first separation theorem, as Vaught observes there.
 
-Suzuki studied the orbits of the countable models of complete theories in 1970
-{cite:p}`Suzuki1970`, and D. E. Miller studied invariant Borel classes in the topologies given
-by countable fragments in 1978 {cite:p}`Miller1978`. Hjorth and Kechris credit
-{prf:ref}`thm-miller-suzuki` to both, and part (3) of {prf:ref}`thm-fragment-topology` to
-Miller. In 1996 they deduced from these results the characterisation of smooth isomorphism
-relations in {prf:ref}`thm-smooth-isomorphism` (Proposition 4.2 of {cite}`HjorthKechris1996`),
-with the remark that it is implicit in earlier work. That every Borel action of $S_\infty$ is,
-up to Borel isomorphism, isomorphism on the models of an $L_{\omega_1\omega}$ sentence was
-proved by Becker and Kechris {cite:p}`BeckerKechris1996`.
+For first-order theories, atomic models are in a paper of Vaught of 1961, with the theorem that
+two countable atomic models of a complete theory are isomorphic, which Vaught says that Svenonius
+had proved earlier (Theorem 3.2 of {cite}`Vaught1961`). Suzuki proved in 1970 that, among the
+countable models of a complete first-order theory, the orbit of a prime model is a comeagre
+$G_\delta$ set and every other orbit is meagre (Theorems 2 and 3 of {cite}`Suzuki1970`). D. E.
+Miller studied invariant Borel classes in the topologies given by countable fragments in 1978
+{cite:p}`Miller1978`. Hjorth and Kechris credit {prf:ref}`thm-miller-suzuki` to both, and part (3)
+of {prf:ref}`thm-fragment-topology` to Miller (pp. 236–238 of {cite}`HjorthKechris1996`). In 1996
+they deduced from these results the characterisation of smooth isomorphism relations in
+{prf:ref}`thm-smooth-isomorphism` (Proposition 4.2 of {cite}`HjorthKechris1996`), with the remark
+that it is implicit in earlier work. That every Borel action of $S_\infty$ is, up to Borel
+isomorphism, isomorphism on the models of an $L_{\omega_1\omega}$ sentence was proved by Becker
+and Kechris {cite:p}`BeckerKechris1996`.
 
-Vaught asked in 1961 whether a complete first-order theory in a countable language can be shown,
-without the continuum hypothesis, to have either countably many or continuum many countable
-models {cite:p}`Vaught1961`. Miller proposed the topological form of the conjecture; its history
+Vaught asked in 1961 whether it can be proved, without the continuum hypothesis, that some
+complete first-order theory has exactly $\aleph_1$ countable models up to isomorphism (p. 320 of
+{cite}`Vaught1961`). Miller proposed the topological form of the conjecture; its history
 is told in the book of Becker and Kechris (Sections 6.1 and 6.2 of {cite}`BeckerKechris1996`).
 
-The text follows Chapter 11 of Gao's book {cite:p}`Gao2009`. In the statement of Theorem 11.5.8
-of {cite}`Gao2009`, condition (3) has $\mathrm{Mod}(L)$, a misprint for $\mathrm{Mod}(\varphi)$:
-the proof concerns the models of $\varphi$, as {prf:ref}`rem-smooth-isomorphism-statement`
-explains.
+The text follows Chapter 11 of Gao's book {cite:p}`Gao2009`. In the statement of Theorem 11.5.8 of
+{cite}`Gao2009`, condition (3) has $\mathrm{Mod}(L)$, a misprint for $\mathrm{Mod}(\varphi)$: the
+proof concerns the models of $\varphi$, as {prf:ref}`rem-smooth-isomorphism-statement` explains.
