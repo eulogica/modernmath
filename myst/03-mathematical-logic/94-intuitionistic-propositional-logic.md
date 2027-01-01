@@ -477,8 +477,8 @@ $v(\alpha)=1$ for every $\alpha$ with $\Delta\vdash\alpha$.
 % history
 
 Glivenko stated in 1929 thirteen axioms for the propositional logic of Brouwer, nine of them taken from a note
-that the same author published in 1928, and proved that the double negation of every classically provable
-propositional formula is provable in this logic
+that the same author published in 1928 (p. 225 of {cite}`Glivenko1928`), and proved that the double negation of every
+classically provable propositional formula is provable in this logic
 (pp. 183–188 of {cite}`Glivenko1929`). The thirteen axioms are valid in every Heyting algebra, and (A1) to (A10) can be
 derived from them, so they give the same derivable formulas as {prf:ref}`def-intuitionistic-calculus`.
 Glivenko credits Heyting with showing that two of them, $p\to(q\to p)$ and $\neg q\to(q\to p)$, are suitable
