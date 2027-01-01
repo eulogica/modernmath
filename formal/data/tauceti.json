@@ -52412,6 +52412,22 @@
    "start": 285,
    "kind": "abbrev"
   },
+  "TauCeti.SmoothMappingTorus.congrDiffeotopy": {
+   "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus/Isotopy.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.MappingTorus.Isotopy",
+   "line": 177,
+   "end": 182,
+   "start": 172,
+   "kind": "def"
+  },
+  "TauCeti.SmoothMappingTorus.congrFamily": {
+   "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus/Map.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.MappingTorus.Map",
+   "line": 311,
+   "end": 325,
+   "start": 307,
+   "kind": "def"
+  },
   "TauCeti.SmoothMappingTorus.contMDiff_uncurry_flow": {
    "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
    "module": "TauCeti.Geometry.Manifold.Instances.MappingTorus",
@@ -52474,6 +52490,14 @@
    "line": 387,
    "end": 397,
    "start": 386,
+   "kind": "theorem"
+  },
+  "TauCeti.SmoothMappingTorus.mapFamily_mk": {
+   "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus/Map.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.MappingTorus.Map",
+   "line": 149,
+   "end": 150,
+   "start": 147,
    "kind": "theorem"
   },
   "TauCeti.SmoothMappingTorus.mfderiv_flow_mfderiv_uncurry_mk": {
@@ -59444,6 +59468,14 @@
    "start": 172,
    "kind": "theorem"
   },
+  "TauCeti.contMDiff_eulerianField": {
+   "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+   "module": "TauCeti.Geometry.Manifold.Flow.Eulerian",
+   "line": 188,
+   "end": 207,
+   "start": 185,
+   "kind": "theorem"
+  },
   "TauCeti.contMDiff_globalFlow_uncurry": {
    "file": "TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean",
    "module": "TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow",
@@ -61466,6 +61498,22 @@
    "line": 93,
    "end": 110,
    "start": 90,
+   "kind": "theorem"
+  },
+  "TauCeti.eulerianField": {
+   "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+   "module": "TauCeti.Geometry.Manifold.Flow.Eulerian",
+   "line": 74,
+   "end": 75,
+   "start": 71,
+   "kind": "def"
+  },
+  "TauCeti.eulerianField_eq_of_coe_eq_timeDependentFlowOf": {
+   "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+   "module": "TauCeti.Geometry.Manifold.Flow.Eulerian",
+   "line": 249,
+   "end": 264,
+   "start": 244,
    "kind": "theorem"
   },
   "TauCeti.eval_veroneseMonomials_veroneseLinearForm": {
@@ -74712,6 +74760,22 @@
    "end": 107,
    "start": 100,
    "kind": "def"
+  },
+  "TauCeti.timeDependentFlowOf_add_period": {
+   "file": "TauCeti/Geometry/Manifold/Flow/Periodic.lean",
+   "module": "TauCeti.Geometry.Manifold.Flow.Periodic",
+   "line": 768,
+   "end": 774,
+   "start": 765,
+   "kind": "theorem"
+  },
+  "TauCeti.timeDependentFlowOf_eulerianField": {
+   "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+   "module": "TauCeti.Geometry.Manifold.Flow.Eulerian",
+   "line": 232,
+   "end": 240,
+   "start": 229,
+   "kind": "theorem"
   },
   "TauCeti.timeDependentFlow_add_period": {
    "file": "TauCeti/Dynamics/Flow/Periodic/Basic.lean",
