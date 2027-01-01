@@ -101,6 +101,8 @@ the field does not depend on the time, then $X(t,s)$ depends only on $t-s$, and 
 
 \begin{theorem}[Composition rule and integral equation]\label{thm:evolution-family}
 \uses{def:evolution-family, def:integral-between-two-points}
+\otherhypotheses{\cite[Theorem~9.48, pp.~236--238]{Lee2013} for item (1) and smooth fields on manifolds, where
+  the evolution family need not be defined for all times}
 Let $X$ be the evolution family of a time-dependent Lipschitz vector field $v$ on $E$ over $J$.
 \begin{enumerate}
 \item We have $X(s,s)=\mathrm{id}_E$ and $X(t,s)\circ X(s,r)=X(t,r)$ for all $r,s,t\in J$. So every map $X(t,s)$ is bijective, with the
@@ -240,6 +242,10 @@ that at every point of the set the vector of the field is tangent to the set or 
 
 \begin{theorem}[Nagumo's criterion for Lipschitz fields]\label{thm:nagumo-invariant-closed-sets}
 \uses{def:evolution-family}
+\otherhypotheses{\cite[Satz~1, p.~552]{Nagumo1942} for continuous fields on subsets of
+  $\mathbb{R}\times\mathbb{R}^k$, where some integral curve through each point of the set stays in it for some
+  time; \cite[Définition~2.2 and Théorème~2.1, p.~280]{Bony1969} for fields on open subsets of $\mathbb{R}^n$
+  that are orthogonal to the exterior normals of the set}
 Let $v$ be a time-dependent Lipschitz vector field on $E$ over $J$ with the evolution family $X$, and let $F\subseteq E$ be a nonempty
 closed set. The following are equivalent:
 \begin{enumerate}
@@ -337,6 +343,8 @@ motion for one period, and its iterates give the positions at the times $s+nT$.
 
 \begin{theorem}[Return map of a periodic field]\label{thm:return-map-of-a-periodic-field}
 \uses{def:evolution-family, def:periodic-point}
+\otherhypotheses{\cite[nos.~305 and~307, pp.~175--179]{Poincare1899} for item (3) and two equations, in the
+  direction from periodic solutions to fixed points}
 Let $T>0$, and let $v$ be a time-dependent Lipschitz vector field on $E$ over $\mathbb{R}$ with $v(t+T,x)=v(t,x)$ for all $t\in\mathbb{R}$
 and $x\in E$. Let $X$ be its evolution family, and for $s\in\mathbb{R}$ let $P_s=X(s+T,s)$, the \emph{return map} for the time $s$.
 \begin{enumerate}

@@ -37,8 +37,8 @@ Borel spaces have this property (Proposition~\ref{prop:countably-generated}(3)).
 
 \begin{definition}[Rokhlin towers and aperiodic maps]\label{def:rokhlin-tower}
 \uses{def:measurable-map, def:almost-everywhere, def:periodic-point}
-\source{\cite[p.~109]{EisnerFarkasHaaseNagel2015} (towers);
-  \cite[p.~1529]{AvilaCandela2016} (towers for maps, and aperiodic automorphisms, of standard probability spaces)}
+\origin{\cite[p.~109]{EisnerFarkasHaaseNagel2015} for towers; \cite[p.~1529]{AvilaCandela2016} for standard
+  probability spaces}
 Let $T\colon X\to X$ be a measurable map of the measure space $(X,\mathcal{A},\mu)$, and let $n\geq1$ be an integer.
 \begin{enumerate}
 \item A \emph{Rokhlin tower} of height $n$ for $T$ is a sequence $B,T^{-1}(B),\dots,T^{-(n-1)}(B)$ of pairwise disjoint sets with
@@ -86,6 +86,8 @@ $k\neq l$. Then $T^{n_l}(x)$ lies in $E_k$ and in $E_l$, which is a contradictio
 
 \begin{theorem}[Towers over a set that almost every orbit visits]\label{thm:towers-over-a-visited-set}
 \uses{def:rokhlin-tower, def:measure-preserving-map, def:almost-everywhere}
+\otherhypotheses{\cite[Theorem~6.24, pp.~108--110]{EisnerFarkasHaaseNagel2015} for ergodic maps and
+  probability measures, with the bound $n\,\mu(A)$}
 Let $T\colon X\to X$ preserve $\mu$, let $A\in\mathcal{A}$, and suppose that for almost every $x\in X$ there is $k\in\mathbb{N}$ with
 $T^k(x)\in A$. Then for every integer $n\geq1$ there is a set $B\in\mathcal{A}$ such that $B,T^{-1}(B),\dots,T^{-(n-1)}(B)$ are pairwise
 disjoint and
@@ -128,6 +130,8 @@ $B$ under $(T^{-1})^i$ is $T^i(B)$.
 
 \begin{corollary}[Towers for ergodic maps]\label{cor:towers-for-ergodic-maps}
 \uses{def:rokhlin-tower, def:ergodic-map}
+\otherhypotheses{\cite[Theorem~6.24, pp.~108--110]{EisnerFarkasHaaseNagel2015} for maps that need not be
+  invertible, with preimages in place of images and with the bound $n\,\mu(A)$}
 Let $\mu$ be finite, let $T\colon X\to X$ be bijective with a measurable inverse, let $T$ be ergodic for $\mu$, and let $A\in\mathcal{A}$
 with $\mu(A)>0$. Then for every integer $n\geq1$ there is a set $B\in\mathcal{A}$ such that $B,T(B),\dots,T^{n-1}(B)$ are pairwise disjoint
 and
@@ -172,6 +176,8 @@ $u=(D_1,\dots,D_{N-1})$.
 
 \begin{theorem}[Sets without early returns that meet every orbit]\label{thm:separated-sets-that-meet-every-orbit}
 \uses{def:countably-generated, def:measurable-map}
+\otherhypotheses{\cite[Lemma~2, pp.~416--417]{Weiss1984} for bijective Borel maps of standard Borel spaces
+  without periodic points}
 Let $(X,\mathcal{A})$ be a countably separated measurable space, let $T\colon X\to X$ be bijective with a measurable inverse, and let
 $N\geq1$ be an integer. Then there is a set $A\in\mathcal{A}$ with $A\cap T^{-j}(A)=\varnothing$ for $1\leq j<N$ such that for every
 $x\in X$ with $T^j(x)\neq x$ for $1\leq j<N$ there is $k\in\mathbb{Z}$ with $T^k(x)\in A$.
@@ -260,6 +266,9 @@ visits a given set $A$ of finite measure infinitely often, because $\int_0^1\sum
 
 \begin{theorem}[Rokhlin lemma for maps that need not be bijective]\label{thm:rokhlin-lemma-without-invertibility}
 \uses{def:rokhlin-tower, def:countably-generated, def:conservative-map, def:measure-preserving-map}
+\otherhypotheses{\cite[Theorem~2.5 and Corollary~2.6]{HeinemannSchmitt2000} for surjective maps of separable
+  metric spaces that preserve a Borel probability measure; \cite[Theorem~1.2, p.~1531]{AvilaCandela2016} for
+  free actions of $\mathbb{N}^d$ on atomless standard probability spaces}
 Let $(X,\mathcal{A})$ be a countably separated measurable space, for example a standard Borel space, let $\mu$ be a $\sigma$-finite measure
 on $X$, and let $T\colon X\to X$ preserve $\mu$ and be conservative and aperiodic for $\mu$. Then for every integer $n\geq1$ and every
 $\varepsilon>0$ there is a set $B\in\mathcal{A}$ such that $B,T^{-1}(B),\dots,T^{-(n-1)}(B)$ are pairwise disjoint and
@@ -289,6 +298,9 @@ as in the theorem.
 
 \begin{theorem}[Rokhlin lemma]\label{thm:rokhlin-lemma}
 \uses{def:rokhlin-tower, def:countably-generated, def:measure-preserving-map}
+\earliest{\cite{Rokhlin1948} for the unit interval, according to \cite[p.~1529]{AvilaCandela2016}}
+\origin{\cite[Lemma~2, pp.~71--72]{Halmos1956} for the unit interval; \cite[Theorem~8.1.1 and
+  Proposition~8.1.4, pp.~91--93]{Hochman2013} for standard Borel spaces}
 Let $(X,\mathcal{A})$ be a countably separated measurable space, for example a standard Borel space, let $\mu$ be a finite measure on $X$,
 and let $T\colon X\to X$ be bijective with a measurable inverse, preserve $\mu$, and be aperiodic for $\mu$. Then for every integer $n\geq1$
 and every $\varepsilon>0$ there is a set $B\in\mathcal{A}$ such that $B,T(B),\dots,T^{n-1}(B)$ are pairwise disjoint and
@@ -327,6 +339,10 @@ fails for spaces that are not countably separated (Example~\ref{ex:rokhlin-tower
 
 \begin{corollary}[Approximation by periodic maps]\label{cor:approximation-by-periodic-maps}
 \uses{def:rokhlin-tower, def:countably-generated, def:measure-preserving-map}
+\earliest{\cite{Rokhlin1948} for the unit interval, according to \cite[p.~75]{Halmos1956}, which
+  has a proof for the unit interval}
+\otherhypotheses{\cite[Lemma~2, p.~788]{Halmos1944} for the unit interval, with the bound $\frac4n$ and with
+  the period $n$ almost everywhere}
 Let $(X,\mathcal{A})$ be a countably separated measurable space, let $\mu$ be a finite measure on $X$, and let $T\colon X\to X$ be bijective
 with a measurable inverse, preserve $\mu$, and be aperiodic for $\mu$. Then for every integer $n\geq1$ and every $\varepsilon>0$ there is a
 bijective map $S\colon X\to X$ with a measurable inverse that preserves $\mu$, satisfies $S^n(x)=x$ for every $x\in X$, and is equal to $T$

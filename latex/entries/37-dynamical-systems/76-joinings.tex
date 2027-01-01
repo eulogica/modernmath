@@ -42,8 +42,8 @@ $\mathbb{T}=\mathbb{R}/\mathbb{Z}$, and $\lambda$ is its Haar measure with $\lam
 
 \begin{definition}[Joinings]\label{def:joining}
 \uses{def:ergodic-action, def:image-measure, def:product-sigma-algebra}
-\source{\cite[Definition~1.3]{delaRue2006Introduction} (for invertible maps of standard probability spaces);
-  \cite[p.~40]{HostKra2018} (for invertible maps of standard probability spaces)}
+\origin{\cite[Definition~1.3]{delaRue2006Introduction} and \cite[p.~40]{HostKra2018} for invertible maps of
+  standard probability spaces; \cite[p.~65]{Kechris2010} for countably many actions of a countable group}
 Let a semigroup $S$ act by measurable maps on two measure spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$. A \emph{joining} of the
 two actions is a measure $\omega$ on $X\times Y$ with the following properties:
 \begin{enumerate}
@@ -168,6 +168,8 @@ $\varphi(x)=\varphi'(x)$ for $\mu$-almost every $x$ (Proposition~\ref{prop:image
 \begin{theorem}[Joinings on graphs]\label{thm:joinings-on-graphs}
 \uses{def:joining, cor:graph-joinings, def:factor-map-of-actions, def:isomorphism-of-actions, def:standard-borel, def:ergodic-action,
   def:almost-everywhere}
+\otherhypotheses{\cite[Theorem~2.8]{delaRue2006Introduction} for invertible maps of standard probability
+  spaces}
 Let a semigroup $S$ act by measurable maps on the probability spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$, where $Y$ is a
 standard Borel space, and let $\omega$ be a joining of the two actions. The following are equivalent:
 \begin{enumerate}
@@ -241,8 +243,8 @@ It is called the relatively independent joining of the two actions over their co
 
 \begin{definition}[Disjoint actions]\label{def:disjoint-actions}
 \uses{def:joining, def:ergodic-action, def:product-measure}
-\origin{\cite[Definition~1, p.~4]{Furstenberg1967} (for maps, by common extensions)}
-\source{\cite[Definition~2.1]{delaRue2006Introduction} (for invertible maps of standard probability spaces)}
+\earliest{\cite[Definition~1, p.~4]{Furstenberg1967} for maps, by common extensions}
+\origin{\cite[Definition~2.1]{delaRue2006Introduction} for invertible maps of standard probability spaces}
 Let a semigroup $S$ act by measurable maps on two probability spaces $(X,\mu)$ and $(Y,\nu)$ such that the actions preserve $\mu$ and $\nu$.
 The two actions are \emph{disjoint} if $\mu\otimes\nu$ is their only joining.
 \end{definition}
@@ -255,6 +257,9 @@ trivial one, and it characterises ergodicity.
 
 \begin{theorem}[Ergodicity and disjointness]\label{thm:ergodicity-and-disjointness-from-trivial-actions}
 \uses{def:disjoint-actions, def:ergodic-action}
+\otherhypotheses{\cite[Proposition~2.2]{delaRue2006Introduction} for the step from (a) to (b) and
+  \cite[Theorem~1, p.~153]{delaRue2023} for (a) and (b), both for invertible maps of standard probability
+  spaces}
 Let a semigroup $S$ act by measurable maps on a probability space $(Y,\mathcal{B},\nu)$ such that the action preserves $\nu$. The following
 are equivalent:
 \begin{enumerate}
@@ -290,6 +295,7 @@ common extension of two actions over a common factor. For groups the relatively 
 \begin{theorem}[Factors of disjoint actions]\label{thm:factors-of-disjoint-actions}
 \uses{def:disjoint-actions, def:factor-map-of-actions, def:standard-borel, def:countably-generated, def:ergodic-action,
   ex:counting-point-measures}
+\otherhypotheses{\cite[Propositions~I.1 and I.2, pp.~6--7]{Furstenberg1967} for single maps}
 Let a group $G$ act by measurable maps on standard Borel spaces $X$ and $Y$ and preserve the probability measures $\mu$ and $\nu$, and let
 the two actions be disjoint.
 \begin{enumerate}
@@ -420,6 +426,7 @@ second countable (Proposition~\ref{prop:second-countable}(3)). So $\omega_i\to\o
 
 \begin{theorem}[The space of joinings]\label{thm:space-of-joinings}
 \uses{def:joining, def:standard-borel, def:ergodic-action, def:compact-space, def:metrizable-space, def:induced-coinduced}
+\otherhypotheses{\cite[Section~1.3]{delaRue2006Introduction} for invertible maps}
 Let a semigroup $S$ act by measurable maps on two standard Borel spaces $X$ and $Y$ such that the actions preserve the probability measures
 $\mu$ and $\nu$. Let $\mathcal{J}_S(\mu,\nu)$ carry the coarsest topology for which the functions $\omega\mapsto\omega(A\times B)$ are
 continuous for all measurable sets $A\subseteq X$ and $B\subseteq Y$. Then $\mathcal{J}_S(\mu,\nu)$ is a nonempty compact metrizable space.
@@ -458,6 +465,8 @@ whose Borel sets are the measurable sets. The theorem assumes neither the contin
 
 \begin{theorem}[Ergodic joinings]\label{thm:ergodic-joinings}
 \uses{def:joining, def:ergodic-action, def:extreme-point, def:convex-set, def:signed-measure, def:standard-borel, thm:space-of-joinings}
+\otherhypotheses{\cite[Propositions~1.4 and~1.5]{delaRue2006Introduction} for invertible maps of standard
+  probability spaces}
 Let a semigroup $S$ act by measurable maps on two probability spaces $(X,\mu)$ and $(Y,\nu)$ such that the actions are ergodic for $\mu$ and
 for $\nu$.
 \begin{enumerate}
@@ -497,6 +506,7 @@ standard Borel spaces, almost all ergodic components of a joining of two ergodic
 
 \begin{theorem}[Ergodic components of a joining]\label{thm:ergodic-components-of-joinings}
 \uses{def:joining, def:component-measures, def:ergodic-action, def:standard-borel}
+\otherhypotheses{\cite[Proposition~19, p.~41]{HostKra2018} for invertible maps}
 Let a countable semigroup $S$ act by measurable maps on two standard Borel spaces $X$ and $Y$ such that the actions are ergodic for the
 probability measures $\mu$ and $\nu$. Let $\omega$ be a joining of the two actions, and let $(\omega_w)_{w\in X\times Y}$ be the component
 measures of $\omega$ for $S$. For $\omega$-almost every $w$ the measure $\omega_w$ is an ergodic joining of the two actions.

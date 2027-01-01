@@ -40,6 +40,9 @@ convergence to all functions. The second part is the following lemma.
 
 \begin{lemma}[Functions with convergent averages]\label{lem:closedness-of-convergence-almost-everywhere}
 \uses{def:birkhoff-sum, def:measure-preserving-map, def:lebesgue-space, def:almost-everywhere}
+\otherhypotheses{\cite[Section~11.2, pp.~214--218]{EisnerFarkasHaaseNagel2015} for scalar functions and
+  positive operators that do not increase the norms of $L^1(\mu)$ and $L^\infty(\mu)$, with the name Banach's
+  principle}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a measure space $(X,\mathcal{A},\mu)$, let $V$ be a Banach space, and let $1\leq p<\infty$. The
 set of the functions $f\in L^p(\mu;V)$ for which the sequence $(A_nf(x))_{n\geq1}$ converges for almost every $x\in X$ is a closed linear
 subspace of $L^p(\mu;V)$.
@@ -63,6 +66,9 @@ Since this holds for every $a>0$, we have $\omega_f=0$ almost everywhere.
 
 \begin{theorem}[Convergence of Birkhoff averages almost everywhere]\label{thm:convergence-of-birkhoff-averages-almost-everywhere}
 \uses{def:birkhoff-sum, def:measure-preserving-map, def:lebesgue-space, def:almost-everywhere, def:strongly-measurable-map}
+\otherhypotheses{\cite[Theorem~1, pp.~165--168]{YosidaKakutani1939} for one-to-one maps and integrable real
+  functions; \cite[Theorem~11.4, p.~212, and Section~11.2, pp.~214--218]{EisnerFarkasHaaseNagel2015} for scalar
+  functions and positive operators that do not increase the norms of $L^1(\mu)$ and $L^\infty(\mu)$}
 Let $T\colon X\to X$ preserve the measure $\mu$ of a measure space $(X,\mathcal{A},\mu)$, let $V$ be a Banach space, let $1\leq p<\infty$, and let
 $f\in L^p(\mu;V)$. There is a strongly measurable function $\overline f\colon X\to V$ with $\overline f\circ T=\overline f$ at every point such that
 \[
@@ -121,6 +127,10 @@ $f\in L^p(\mu;V)$ with $1\leq p<\infty$.
 \begin{theorem}[Birkhoff's ergodic theorem]\label{thm:birkhoff-ergodic-theorem}
 \uses{def:birkhoff-sum, def:measure-preserving-map, def:invariant-sigma-algebra, def:conditional-expectation-random-variable,
   def:lebesgue-space, def:almost-everywhere}
+\otherhypotheses{\cite[pp.~656--660]{Birkhoff1931} for flows that preserve a volume on a closed analytic
+  manifold; \cite[pp.~485--488]{Khintchine1933} for flows; \cite[pp.~223--228]{Riesz1944Ergodique} and
+  \cite[pp.~18--21]{Halmos1956} for real functions; \cite[pp.~291--293]{KatznelsonWeiss1982} for real functions
+  and probability measures}
 Let $\mu$ be a finite measure on a measurable space $(X,\mathcal{A})$, let $T\colon X\to X$ preserve $\mu$, let $V$ be a Banach space, and let
 $f\in L^1(\mu;V)$. Then
 \[
@@ -164,6 +174,7 @@ Theorem~\ref{thm:ergodicity-and-averages}.
 
 \begin{corollary}[Frequency of visits]\label{cor:frequency-of-visits}
 \uses{def:ergodic-map, def:almost-everywhere, def:complete-measure}
+\origin{\cite[p.~33]{Halmos1956} for the convergence}
 Let $\mu$ be a finite measure with $\mu(X)>0$ on a measurable space $(X,\mathcal{A})$, let $T\colon X\to X$ be ergodic for $\mu$, and let
 $A\in\mathcal{A}_\mu$. For almost every $x\in X$ we have
 \[
@@ -183,6 +194,8 @@ $1_B$. The last statement follows from the convergence.
 
 \begin{corollary}[Ergodic maps with an infinite invariant measure]\label{cor:birkhoff-averages-for-infinite-measures}
 \uses{def:birkhoff-sum, def:ergodic-map, def:lebesgue-space, def:almost-everywhere}
+\otherhypotheses{\cite[p.~241]{Stepanoff1936} for flows on a manifold and indicator functions;
+  \cite[pp.~31--32]{Halmos1956} for integrable real functions}
 Let $\mu$ be a measure with $\mu(X)=\infty$ on a measurable space $(X,\mathcal{A})$, let $T\colon X\to X$ be ergodic for $\mu$, let $V$ be a Banach
 space, let $1\leq p<\infty$, and let $f\in L^p(\mu;V)$. Then $A_nf(x)\to0$ as $n\to\infty$, for almost every $x\in X$. In particular, if
 $\mu(A)<\infty$ for a set $A\in\mathcal{A}$, then $\frac1n\big|\{k\in\mathbb{N}:k<n,\ T^k(x)\in A\}\big|\to0$ for almost every $x\in X$.
@@ -268,6 +281,8 @@ $n-1-k$ that remains.
 \begin{theorem}[Maker's ergodic theorem]\label{thm:maker-ergodic-theorem}
 \uses{def:measure-preserving-map, def:invariant-sigma-algebra, def:conditional-expectation-random-variable, def:strongly-measurable-map,
   def:almost-everywhere, def:integrable-function}
+\otherhypotheses{\cite[Theorem~1.22]{KulagaPrzymusLemanczyk2023} for ergodic maps of a probability space and
+  scalar functions, with the indices in the reverse order}
 Let $\mu$ be a finite measure on a measurable space $(X,\mathcal{A})$, let $T\colon X\to X$ preserve $\mu$, and let $V$ be a Banach space. Let
 $f,g_0,g_1,g_2,\dots$ be functions from $X$ to $V$ and $G\colon X\to[0,\infty)$ an integrable function such that the functions $g_j$ are almost
 everywhere strongly measurable, $\|g_j\|\leq G$ almost everywhere for every $j\in\mathbb{N}$, and $g_j\to f$ almost everywhere as $j\to\infty$. So
@@ -348,6 +363,9 @@ The same argument applies if the function at the time $k$ is $g_k$.
 \begin{proposition}[Averages of a sequence of functions]\label{prop:averages-of-a-sequence-of-functions}
 \uses{def:measure-preserving-map, def:invariant-sigma-algebra, def:conditional-expectation-random-variable, def:strongly-measurable-map,
   def:almost-everywhere, def:integrable-function}
+\otherhypotheses{\cite[Theorem~1, pp.~27--28]{Maker1940} for complex-valued functions; \cite[Theorem~1,
+  p.~810]{Breiman1957} for ergodic invertible maps of a probability space; \cite[Theorem~1.1]{OBrien2026} for
+  ergodic maps}
 Let $\mu$ be a finite measure on a measurable space $(X,\mathcal{A})$, let $T\colon X\to X$ preserve $\mu$, and let $V$ be a Banach space. Let
 $f,g_0,g_1,g_2,\dots$ be functions from $X$ to $V$ and $G\colon X\to[0,\infty)$ an integrable function such that the functions $g_j$ are almost
 everywhere strongly measurable, $\|g_j\|\leq G$ almost everywhere for every $j\in\mathbb{N}$, and $g_j\to f$ almost everywhere as $j\to\infty$. So
@@ -375,6 +393,7 @@ the right side converges to $\mathbb{E}(D_N\mid\mathcal{I}_T)(x)$ as $n\to\infty
 
 \begin{example}[Digits and rotations]\label{ex:pointwise-ergodic-theorem}
 \uses{def:birkhoff-sum, def:ergodic-map, thm:lebesgue-measure, ex:eigenvalues-on-the-circle, thm:birkhoff-theorem-for-ergodic-maps}
+\origin{\cite[Theorem~11.15, p.~219]{EisnerFarkasHaaseNagel2015} for item (1) and $b=10$}
 \begin{enumerate}
 \item Let $b\geq2$ be an integer, and let $T(x)=bx-\lfloor bx\rfloor$ for $x\in[0,1)$. The map $T$ is ergodic for Lebesgue measure on
   $[0,1)$. For every digit $d\in\{0,\dots,b-1\}$ and almost every $x\in[0,1)$, the relative frequency of $d$ among the first $n$ digits of
@@ -418,6 +437,7 @@ is taken at a high level only, and there it is cancelled by the next value.
 
 \begin{example}[Convergent averages of a function that is not integrable]\label{ex:convergent-averages-of-a-nonintegrable-function}
 \uses{def:birkhoff-sum, def:ergodic-map, def:integrable-function, thm:lebesgue-measure, ex:pointwise-ergodic-theorem}
+\origin{\cite[pp.~29--30 and~32--33]{Halmos1956} for an invertible map $R$, up to the sign of the function}
 Let $\lambda$ be Lebesgue measure on $[0,1)$, and let $R\colon[0,1)\to[0,1)$ be ergodic for $\lambda$, such as the map
 $u\mapsto2u-\lfloor2u\rfloor$ (Example~\ref{ex:pointwise-ergodic-theorem}(1) for $b=2$). Let $a_0=1$, and let $a_{2i-1}=a_{2i}=i^{-3/2}$ for
 every integer $i\geq1$. Let $X=\{(u,j)\in[0,1)\times\mathbb{N}:u<a_j\}$, and let $T\colon X\to X$ be the map with

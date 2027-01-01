@@ -99,7 +99,9 @@ under $x\mapsto(x,x)$, because this map is a factor map from $T$ to $T\times T$,
 
 \begin{theorem}[Entropy of products]\label{thm:measure-entropy-of-products}
 \uses{def:kolmogorov-sinai-entropy, def:product-measure}
-\source{\cite[Theorem~4.23, pp.~99--100]{Walters1982}}
+\origin{\cite[Theorem~4.23, pp.~99--100]{Walters1982}}
+\otherhypotheses{\cite[Section~4, p.~982]{Rokhlin1959} for automorphisms of Lebesgue spaces without atoms,
+  without a proof}
 Let $T\colon X\to X$ and $S\colon Y\to Y$ be measurable maps that preserve the probability measures $\mu$ and $\nu$. Then
 \[
 h_{\mu\otimes\nu}(T\times S)=h_\mu(T)+h_\nu(S) .
@@ -125,6 +127,9 @@ For two probability measures the entropy of a partition is concave and nearly af
 
 \begin{theorem}[The entropy is affine in the measure]\label{thm:entropy-is-affine-in-the-measure}
 \uses{def:kolmogorov-sinai-entropy, def:invariant-probability-measures}
+\otherhypotheses{\cite{Breiman1960} for the shift over a finite alphabet, according to
+  \cite[p.~35]{Jacobs1962}; \cite[Theorem~8.1, p.~183]{Walters1982} for continuous maps of compact metrizable
+  spaces}
 Let $T\colon X\to X$ be a measurable map, let $\mu$ and $\nu$ be invariant probability measures of $T$, let $0\leq t\leq1$, and let
 $\varrho=t\mu+(1-t)\nu$.
 \begin{enumerate}
@@ -165,6 +170,9 @@ by the entropy of a short block for its orbit average. It is useful because the 
 
 \begin{theorem}[Entropy of blocks for orbit averages]\label{thm:entropy-of-orbit-averages}
 \uses{def:entropy-with-respect-to-a-partition, def:invariant-probability-measures}
+\otherhypotheses{\cite[p.~187, and Theorem~8.6, pp.~188--190]{Walters1982} as a step in the proof for
+  continuous maps of compact metric spaces; \cite[pp.~227--228]{KerrLi2016} for continuous actions of amenable
+  groups on compact metrizable spaces}
 Let $T\colon X\to X$ be a measurable map, let $\mu$ be a probability measure on $X$, and let $\xi$ be a finite partition of $X$, indexed by
 a set with $N$ elements. For all integers $n,q\geq1$ and for the orbit average $A_n^{*}\mu=\frac1n\sum_{j=0}^{n-1}T^j_{*}\mu$ we have
 \[
@@ -201,6 +209,10 @@ $A\mapsto\int\kappa(p)(A)\,d\varrho(p)$ (Definition~\ref{def:composition-of-kern
 
 \begin{theorem}[Jacobs' formula for the entropy of a mixture]\label{thm:entropy-of-mixtures}
 \uses{def:kolmogorov-sinai-entropy, def:transition-kernel, def:composition-of-kernels, def:countably-generated, def:almost-everywhere}
+\otherhypotheses{\cite[Section~4, p.~982]{Rokhlin1959} for the components of an automorphism of a Lebesgue
+  space without atoms, without a proof; \cite[Satz~1, p.~40]{Jacobs1962} for the shift over a finite alphabet
+  and the decomposition into ergodic measures; \cite[Theorem~8.4, pp.~186--187]{Walters1982} for this
+  decomposition and continuous maps of compact metrizable spaces}
 Let $(P,\varrho)$ be a probability space, let $X$ be a measurable space, let $T\colon X\to X$ be measurable, and let $\kappa$ be a
 probability kernel from $P$ to $X$ such that $T$ preserves $\kappa(p)$ for almost every $p\in P$. Let $\mu=\kappa\bullet\varrho$, which is
 an invariant probability measure of $T$.
@@ -320,6 +332,8 @@ of ergodic measures.
 \begin{corollary}[Entropy of the ergodic components]\label{cor:entropy-of-ergodic-components}
 \uses{def:kolmogorov-sinai-entropy, thm:ergodic-decomposition, def:standard-borel, def:invariant-sigma-algebra,
   def:regular-conditional-distribution}
+\otherhypotheses{\cite[Satz~1, p.~40]{Jacobs1962} for the shift over a finite alphabet; \cite[Theorem~8.4,
+  pp.~186--187]{Walters1982} for continuous maps of compact metrizable spaces}
 Let $X$ be a standard Borel space, let $T\colon X\to X$ be a measurable map, let $\mu$ be an invariant probability measure of $T$, and let
 $x\mapsto\mu_x$ be a regular conditional probability of $\mu$ given the $\sigma$-algebra $\mathcal{I}_T$ of the invariant sets. Then
 \[

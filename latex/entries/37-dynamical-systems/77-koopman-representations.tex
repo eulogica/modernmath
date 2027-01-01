@@ -39,6 +39,11 @@ $\pi$ also denotes the Koopman representation, with an element of the group as i
 
 \begin{definition}[Koopman representation]\label{def:koopman-representation}
 \uses{def:koopman-operator, def:ergodic-action, def:lebesgue-space}
+\earliest{\cite[p.~316]{Koopman1931} for the operators of a flow}
+\origin{\cite[p.~21]{Zimmer1984} for locally compact groups with a countable base; \cite[p.~66]{Kechris2010}
+  for countable groups}
+\othermeaning{\cite[p.~356]{BekkaHarpe2020}: for actions that preserve only the null sets, the representation
+  with an additional factor from the derivatives of the measures}
 Let a semigroup $S$ act on a measure space $(X,\mathcal{A},\mu)$ such that the action preserves $\mu$. For $s\in S$ let $U_s$ be the Koopman
 operator of the map $x\mapsto sx$, so that
 \[
@@ -247,6 +252,8 @@ self-adjoint operator $A$, which is unbounded in general. For the translations o
 
 \begin{theorem}[Ergodicity and fixed vectors]\label{thm:ergodicity-and-fixed-vectors}
 \uses{def:koopman-representation, def:ergodic-action, def:lebesgue-space}
+\otherhypotheses{\cite[Corollary~2.2.17, p.~22]{Zimmer1984} for $p=2$ and locally compact groups with a
+  countable base}
 Let a semigroup $S$ act on a measure space $(X,\mathcal{A},\mu)$ such that the action preserves $\mu$, let $\mu$ be finite, and let
 $0<p\leq\infty$. The action is ergodic if and only if the constant functions are the only functions $f\in L^p(\mu)$ with $U_sf=f$ for every
 $s\in S$.
@@ -272,6 +279,10 @@ orbit.
 
 \begin{theorem}[Mean ergodic theorem for semigroups of contractions]\label{thm:mean-ergodic-theorem-for-semigroups}
 \uses{def:hilbert-space, def:operator-norm, def:convex-set, thm:closed-convex-projection}
+\otherhypotheses{\cite[pp.~625--627]{Birkhoff1939} for the convergence of averages in a sense that is defined
+  there; \cite[Theorem~6, its corollary, and footnote~14, p.~301]{AlaogluBirkhoff1940} for other Banach spaces,
+  such as $L^p$ with $p>1$; \cite[p.~65, and Remark~1.12, p.~71]{BergelsonRosenblatt1988} for continuous unitary
+  representations}
 Let $\mathcal{S}$ be a nonempty set of linear operators on a Hilbert space $H$ with $\|V\|\leq1$ and $VW\in\mathcal{S}$ for all
 $V,W\in\mathcal{S}$. Let $F$ be the closed subspace of the vectors $h\in H$ with $Vh=h$ for every $V\in\mathcal{S}$, and let $P$ be the
 orthogonal projection onto $F$. For $f\in H$ let $C(f)$ be the closed convex hull of $\{Vf:V\in\mathcal{S}\}$. Then $Pf$ is the only element
@@ -315,6 +326,8 @@ For a flow the averages over time intervals converge, and this gives the followi
 
 \begin{theorem}[Averaged correlations of an ergodic flow]\label{thm:averaged-correlations-of-ergodic-flows}
 \uses{def:measurable-flow, def:probability-space, def:lebesgue-space}
+\otherhypotheses{\cite[formula~(12), p.~98]{Hopf1932TimeAverage} for the time average itself, before the
+  integration against $g$}
 Let $\varphi$ be a measurable flow on a probability space $(X,\mathcal{A},\mu)$ that is ergodic for $\mu$. For all $f,g\in L^2(\mu)$
 \[
 \frac1T\int_0^T\int f(\varphi_t(x))\,\overline{g(x)}\,d\mu(x)\,dt\to\int f\,d\mu\int\overline g\,d\mu\qquad\text{as }T\to\infty .
@@ -379,6 +392,9 @@ function $f_1$ is measurable for $\mathcal{A}_\mu$, it is $0$ only where $f$ is 
 
 \begin{theorem}[Eigenfunctions of ergodic actions]\label{thm:eigenfunctions-of-ergodic-actions}
 \uses{def:eigenfunction-of-an-action, def:ergodic-action, def:lebesgue-space}
+\otherhypotheses{\cite[p.~318]{Koopman1931} for item (1), the products in item (3), and flows; \cite[Satz~4
+  and the text around it, pp.~624--625]{vonNeumann1932Operatorenmethode} for items (2) and (3) and flows on
+  spaces of finite measure}
 Let a semigroup $S$ act on a measure space $(X,\mathcal{A},\mu)$ such that the action is ergodic for $\mu$, and let $f$ be an eigenfunction
 for $\chi$.
 \begin{enumerate}
@@ -450,6 +466,7 @@ time need not be ergodic. The eigenvalues of the flow say for which times this h
 
 \begin{theorem}[Time maps of an ergodic flow]\label{thm:time-maps-of-ergodic-flows}
 \uses{def:measurable-flow, def:eigenfunction-of-an-action, def:ergodic-map, def:probability-space, def:separable}
+\origin{\cite[Theorem~1, p.~116]{PughShub1971} for item (2), stated for actions of $\mathbb{R}^k$}
 Let $\varphi$ be a measurable flow on a probability space $(X,\mathcal{A},\mu)$ that is ergodic for $\mu$.
 \begin{enumerate}
 \item Let $t\in\mathbb{R}$ with $t\neq0$. The time map $\varphi_t$ is ergodic for $\mu$ if and only if the flow has no eigenvalue

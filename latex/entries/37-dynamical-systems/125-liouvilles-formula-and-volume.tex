@@ -72,6 +72,7 @@ Theorem~\ref{thm:liouville-formula-flow}.
 
 \begin{theorem}[Liouville's formula]\label{thm:liouville-formula}
 \uses{def:divergence-of-a-vector-field, def:evolution-family, def:class-c0k, def:integral-between-two-points}
+\earliest{\cite[pp.~347--349]{Liouville1838} for $s=0$}
 Let $v$ be a field over $J$ of class $C^{0,1}$ with the evolution family $X$. For all $s,t\in J$ and $x\in E$ we have
 \[
 \det D(X(t,s))(x)=\exp\int_s^t\operatorname{div}v_\tau(X(\tau,s)x)\,d\tau .
@@ -94,6 +95,8 @@ continuous $A$ and the propagator $U$ the formula is $\det U(t,s)=\exp\int_s^t\o
 
 \begin{theorem}[Volume under the evolution family]\label{thm:volume-under-evolution-maps}
 \uses{def:divergence-of-a-vector-field, def:evolution-family, def:class-c0k, def:haar-measure, def:measure-preserving-map}
+\otherhypotheses{\cite[Proposition~16.33, pp.~424--425]{Lee2013} for item (2) and smooth fields on oriented
+  Riemannian manifolds; \cite[1.8 to~1.10, pp.~3--4]{ArnoldAvez1968} for the flows of Hamiltonian fields}
 Let $v$ be a field over $J$ of class $C^{0,1}$ with the evolution family $X$.
 \begin{enumerate}
 \item For all $s,t\in J$ and every Borel set $B\subseteq E$ we have
@@ -125,6 +128,8 @@ A mass that is distributed with a density is carried along by the maps $X(t,s)$.
 
 \begin{theorem}[Transport of densities]\label{thm:transport-of-densities}
 \uses{def:divergence-of-a-vector-field, def:evolution-family, def:class-c0k, def:measure-with-density, def:image-measure}
+\otherhypotheses{\cite[no.~254, pp.~41--42]{Poincare1899} for fields and densities that do not depend on the
+  time}
 Let $v$ be a field over $J$ of class $C^{0,1}$ with the evolution family $X$. Let $s\in J$, let $\rho_s\colon E\to[0,\infty]$ be measurable,
 and for $t\in J$ and $y\in E$ let
 \[

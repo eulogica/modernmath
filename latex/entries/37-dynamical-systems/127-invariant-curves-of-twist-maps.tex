@@ -40,7 +40,7 @@ height.
 
 \begin{definition}[Rotational invariant curves]\label{def:rotational-invariant-curve}
 \uses{def:strip-and-annulus, def:homeomorphism, def:homotopy}
-\source{see also \cite[Section~1, p.~301]{Mather1984} (for the standard map)}
+\origin{\cite[Section~1, p.~301]{Mather1984} for the standard map}
 Let $\ell>0$, let $Y$ be a topological space, and let $f$ be a map of the annulus $\mathbb{T}_\ell\times Y$ to itself. A \emph{rotational
 invariant curve} of $f$ is a set $C\subseteq\mathbb{T}_\ell\times Y$ with $f(C)=C$ for which there is a homeomorphism of $\mathbb{S}$ onto
 $C$ that is not null-homotopic as a map from $\mathbb{S}$ to $\mathbb{T}_\ell\times Y$.
@@ -143,6 +143,7 @@ rotation number increases by $m$. So the class of $\varrho(\psi)$ modulo $1$ dep
 
 \begin{proposition}[Rules for rotation numbers of invariant graphs]\label{prop:rules-for-rotation-numbers-of-invariant-graphs}
 \uses{def:rotation-number-of-an-invariant-graph, def:twist-lift-of-an-open-strip}
+\otherhypotheses{\cite[Chapter~I, 2.4.1--2.4.4, pp.~10--11]{Herman1983} for item (4) and diffeomorphisms}
 Let $J$ be an open interval, let $F$ be a homeomorphism of $\mathbb{R}\times J$ onto itself that commutes with $T$, and let $\psi$ be an
 invariant graph of $F$.
 \begin{enumerate}
@@ -195,6 +196,9 @@ Two disjoint invariant graphs of a positive twist lift can have the same rationa
 \begin{theorem}[Rotation numbers and an invariant area]\label{thm:rotation-numbers-with-an-invariant-area}
 \uses{def:rotation-number-of-an-invariant-graph, def:twist-lift-of-an-open-strip, prop:homeomorphisms-induced-on-the-annulus,
   def:measure-preserving-map}
+\otherhypotheses{\cite[Section~46, pp.~89--91]{Birkhoff1920} for invariant curves around an elliptic fixed
+  point; \cite[Chapter~I, 2.4.1--2.4.4, pp.~10--11]{Herman1983} for item (1) and diffeomorphisms that preserve
+  Lebesgue measure}
 Let $J$ be an open interval, let $F$ be a positive twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$, and let $f$ be
 the homeomorphism of the annulus $\mathbb{T}_\ell\times J$ that it induces. Suppose that $f$ preserves a measure $\nu$ on the Borel sets of
 the annulus that is finite on compact sets and positive on nonempty open sets. Let $\psi$ and $\psi'$ be two different invariant graphs of
@@ -326,6 +330,10 @@ numbers is irrational cannot be left out in Proposition~\ref{prop:rules-for-rota
 
 \begin{theorem}[Invariant graphs are Lipschitz]\label{thm:invariant-graphs-are-lipschitz}
 \uses{def:invariant-graph, def:monotone-twist-map, def:lipschitz-map}
+\otherhypotheses{\cite[Sections~44 and~48, pp.~85--86 and~92]{Birkhoff1920} for invariant curves around an
+  elliptic fixed point; \cite[Propositions~1 and~2, pp.~186--187]{Katok1982} for closed invariant sets in
+  $\mathbb{T}\times[0,1]$; \cite[Chapter~I, 2.2, pp.~7--9]{Herman1983} for diffeomorphisms that turn the
+  vertical by an angle with a positive lower bound}
 Let $J$ be an open interval, let $F$ be a monotone twist map of $\mathbb{R}\times J$ with the period $\ell$, let $K$ be the first coordinate
 of $F^{-1}$, and let $\psi$ be an invariant graph of $F$. Let $\kappa\geq0$ be a number such that
 \[
@@ -424,6 +432,8 @@ $-1$, a contradiction.
 
 \begin{lemma}[Points accessible from below]\label{lem:points-accessible-from-below}
 \uses{def:connected-space, def:connected-component}
+\otherhypotheses{\cite[pp.~42--46]{Fathi1983} for domains that are homeomorphic to
+  $\mathbb{T}\times[0,\infty)$}
 Let $J$ be an open interval, and let $U\subseteq\mathbb{R}\times J$ be an open set such that $U$ and $K=(\mathbb{R}\times J)\setminus U$ are
 connected. Suppose that there are $c_0,c_1\in J$ such that $U$ contains all points of $\mathbb{R}\times J$ of height less than $c_0$ and no
 point of height at least $c_1$. Let $V$ be the set of the points $(x,y)\in U$ with $(x,t)\in U$ for all $t\in J$ with $t\leq y$. Then $V$ is
@@ -504,6 +514,11 @@ $L_\sigma$ contains the points of $B_z$ that do not belong to $V$, for $z\in\sig
 
 \begin{theorem}[Birkhoff's theorem for invariant domains]\label{thm:invariant-domains-of-twist-maps}
 \uses{def:twist-lift-of-an-open-strip, prop:homeomorphisms-induced-on-the-annulus, def:measure-preserving-map, def:non-wandering-point}
+\otherhypotheses{\cite[p.~41]{Fathi1983} for homeomorphisms of $\mathbb{T}\times[0,\infty)$ and domains of
+  non-wandering points that are homeomorphic to this annulus; \cite[Chapter~I, 3.1, p.~12]{Herman1983} for
+  diffeomorphisms of this annulus that preserve a Radon measure with full support; \cite[Section~2,
+  pp.~302--303]{Mather1984} for diffeomorphisms of $\mathbb{T}\times\mathbb{R}$ that preserve the area;
+  \cite[\S~2, Remark~2, p.~152]{Chenciner1985} for $\mathbb{T}\times[0,1]$}
 Let $J$ be an open interval, let $F$ be a positive or a negative twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$,
 and let $f$ be the homeomorphism of the annulus $\mathbb{T}_\ell\times J$ that it induces. Let $U\subseteq\mathbb{R}\times J$ be an open set
 with $T(U)=U$ and $F(U)=U$ such that $U$ and $(\mathbb{R}\times J)\setminus U$ are connected. Suppose that there are $c_0,c_1\in J$ such
@@ -584,6 +599,7 @@ which is used without proof.
 
 \begin{theorem}[Jordan curve theorem]\label{thm:jordan-curve-theorem}
 \uses{def:homeomorphism, def:connected-component, def:interior-closure}
+\origin{\cite[Theorem~63.4, p.~390]{Munkres2000} for curves in the sphere}
 Let $\Gamma\subseteq\mathbb{C}$ be a set that is homeomorphic to $\mathbb{S}$. Then $\mathbb{C}\setminus\Gamma$ has exactly two connected
 components. One of them is bounded, the other one is unbounded, and $\Gamma$ is the frontier of each of them.
 \end{theorem}
@@ -616,6 +632,10 @@ components of $\mathbb{C}\setminus\Gamma$ (Proposition~\ref{prop:components-clop
 \begin{theorem}[Birkhoff's theorem on invariant curves]\label{thm:birkhoff-invariant-curve-theorem}
 \uses{def:twist-lift-of-an-open-strip, def:monotone-twist-map, def:rotational-invariant-curve, def:invariant-graph,
   def:measure-preserving-map, def:non-wandering-point, def:lipschitz-map}
+\otherhypotheses{\cite[Sections~44 and~48, pp.~85--86 and~92]{Birkhoff1920} for curves around an elliptic
+  fixed point; \cite[Sections~2 and~3, pp.~4--9]{Birkhoff1932Curves} for analytic transformations of a closed
+  annulus that preserve areas; \cite[Chapter~I, 4.2, p.~25]{Herman1983} and \cite[Section~2,
+  pp.~302--303]{Mather1984} for diffeomorphisms of $\mathbb{T}\times\mathbb{R}$ that preserve the area}
 Let $J$ be an open interval, let $F$ be a positive or a negative twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$,
 and let $f$ be the homeomorphism of the annulus $\mathbb{T}_\ell\times J$ that it induces. Suppose that $f$ preserves a measure on the Borel
 sets of the annulus that is finite on compact sets and positive on nonempty open sets, or that every point of the annulus is non-wandering
@@ -677,7 +697,7 @@ curves.
 \begin{example}[The standard map without rotational invariant curves]\label{ex:standard-map-without-invariant-curves}
 \uses{thm:birkhoff-invariant-curve-theorem, ex:standard-map, ex:exactness-of-the-standard-map, ex:generating-function-of-the-standard-map,
   cor:invariant-measure-on-the-annulus, prop:dynamics-on-an-invariant-graph, thm:derivative-monotone, thm:circle-dense-subgroups}
-\source{\cite[Sections~5--7, pp.~305--307]{Mather1984} (for (2))}
+\origin{\cite[Sections~5--7, pp.~305--307]{Mather1984} for item (2)}
 Let $f_\varepsilon$ be the homeomorphism of the annulus $\mathbb{T}_1\times\mathbb{R}$ that is induced by the standard map
 $S_\varepsilon(x,y)=(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x))$.
 \begin{enumerate}

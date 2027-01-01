@@ -40,7 +40,10 @@ Definition~\ref{def:minimal-action}. A point $x$ of a space is isolated if $\{x\
 
 \begin{definition}[Topologically transitive maps and flows]\label{def:topologically-transitive-map}
 \uses{def:minimal-action, def:topological-flow, def:flow-orbit}
-\source{\cite[Chapter~VII, \S~11, p.~205]{Birkhoff1927} (for flows); \cite[9.02, p.~73]{GottschalkHedlund1955} (for groups of homeomorphisms)}
+\earliest{\cite[Chapter~VII, \S~11, p.~205]{Birkhoff1927} for flows}
+\origin{\cite[9.02, p.~73]{GottschalkHedlund1955} for groups of homeomorphisms}
+\othername{\cite[p.~243]{Hedlund1939}: regional transitivity, for flows; \cite[Part~II, Section~3,
+  p.~26]{Furstenberg1967}: ergodic, for maps of compact metric spaces}
 Let $X$ be a topological space, and let $f\colon X\to X$ be a map. For sets $U,V\subseteq X$ let
 \[
 N_f(U,V)=\{n\in\mathbb{N}:f^n(U)\cap V\neq\emptyset\}
@@ -69,6 +72,8 @@ Transitivity says that each of these conditions holds on a dense set.
 
 \begin{theorem}[Points with dense orbits]\label{thm:points-with-dense-orbits}
 \uses{def:minimal-action, def:countability-axioms, def:gdelta, def:baire-property, def:baire-space, def:continuous-map, def:dense}
+\otherhypotheses{\cite[9.19(4) and~(5), p.~77]{GottschalkHedlund1955} for items (1) and (2) and groups of
+  homeomorphisms}
 Let a monoid $M$ act on a second countable space $X$ such that the map $x\mapsto mx$ is continuous for every $m\in M$. Let $D$ be the set of
 the points $x\in X$ whose orbit $Mx$ is dense in $X$.
 \begin{enumerate}
@@ -244,6 +249,7 @@ whole space.
 
 \begin{theorem}[Transitive maps and dense forward orbits]\label{thm:dense-forward-orbits-of-maps}
 \uses{def:topologically-transitive-map, def:limit-set, def:flow-orbit, def:t0-t1-spaces, def:countability-axioms, def:baire-space, def:baire-property, def:continuous-map, def:dense, def:polish-space}
+\otherhypotheses{\cite[Theorem~1.4]{AkinCarlson2012} for Hausdorff spaces without isolated points}
 Let $X$ be a nonempty second countable Baire space, and let $f\colon X\to X$ be a continuous map. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $f$ is topologically transitive, and $f(X)$ is dense in $X$;
@@ -312,6 +318,8 @@ For flows of the integers and of the real line neither isolated points nor the s
 
 \begin{theorem}[Forward transitive flows and dense forward orbits]\label{thm:dense-forward-orbits-of-flows}
 \uses{def:topologically-transitive-map, def:limit-set, def:flow-orbit, def:countability-axioms, def:baire-space, def:baire-property, def:dense}
+\otherhypotheses{\cite[Chapter~VII, \S~11, pp.~205--207]{Birkhoff1927} for the step from (a) to (c) and the
+  flows of differential equations on closed manifolds}
 Let $X$ be a nonempty second countable Baire space, and let $\varphi$ be a flow of $\mathbb{Z}$ or of $\mathbb{R}$ on $X$. The following are
 equivalent:
 \begin{enumerate}
@@ -396,6 +404,8 @@ returns.
 
 \begin{theorem}[Flows with a meagre dense orbit]\label{thm:transitive-flows-with-meagre-orbits}
 \uses{def:topologically-transitive-map, def:flow-orbit, def:hausdorff-space, def:countability-axioms, def:baire-space, def:baire-property, def:dense}
+\otherhypotheses{\cite[9.23, p.~77]{GottschalkHedlund1955} for the last claim and complete separable metric
+  spaces}
 Let $X$ be a Hausdorff space that is a Baire space, and let $\varphi$ be a flow of $\mathbb{R}$ on $X$ with a dense orbit that is meagre in
 $X$. Then $\varphi$ is forward transitive. In particular this holds if $X$ is second countable and not empty, $\varphi$ is topologically
 transitive, and every orbit is meagre in $X$.

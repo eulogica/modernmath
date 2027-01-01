@@ -313,6 +313,9 @@ single map on a larger space.
 \begin{theorem}[Invariant sets of random products]\label{thm:invariant-sets-of-random-products}
 \uses{def:almost-invariant-sigma-algebra, def:ergodic-action, def:ergodic-map, def:measure-preserving-map, thm:infinite-product-measures,
   def:product-measure, def:almost-everywhere}
+\otherhypotheses{\cite[Theorem~3, p.~258]{Kakutani1951} for item (3) and measurable families of bijective
+  maps, with sequences that are indexed by the integers; \cite[pp.~298--301]{RyllNardzewski1954} for measurable
+  families of maps}
 Let a countable semigroup $S$ act on a probability space $(X,\mathcal{A},\mu)$ by maps that preserve $\mu$. Let $p$ be a probability measure
 on $S$ such that the set $\{s\in S:p(\{s\})>0\}$ generates $S$ as a semigroup or, if $S$ is a group, as a group. Let $\Omega=S^{\mathbb{N}}$
 be the space of the sequences $\omega=(\omega_0,\omega_1,\dots)$ in $S$ with the product measure $P=\bigotimes_{n\in\mathbb{N}}p$, and let
@@ -385,6 +388,9 @@ everywhere is null or conull if and only if this holds for every set in $\mathca
 \begin{theorem}[Random ergodic theorem]\label{thm:random-ergodic-theorem}
 \uses{def:almost-invariant-sigma-algebra, def:ergodic-action, thm:infinite-product-measures, def:product-measure, def:lebesgue-space,
   def:conditional-expectation-random-variable, def:almost-everywhere}
+\otherhypotheses{\cite[Theorem~1, p.~249]{Kakutani1951} and \cite[pp.~298--301]{RyllNardzewski1954} for
+  measurable families of maps and scalar functions; \cite{Pitt1942} for finitely many maps, according to
+  \cite[pp.~1--2]{Yoshimoto2013}}
 Let a countable semigroup $S$ act on a probability space $(X,\mathcal{A},\mu)$ by maps that preserve $\mu$. Let $p$ be a probability measure
 on $S$ such that the set $\{s\in S:p(\{s\})>0\}$ generates $S$ as a semigroup or, if $S$ is a group, as a group, and let
 $P=\bigotimes_{n\in\mathbb{N}}p$ be the product measure on $\Omega=S^{\mathbb{N}}$. Let $V$ be a Banach space, and let $f\in L^1(\mu;V)$.
@@ -430,6 +436,9 @@ for the measure $\mu_x$ itself, and this makes $\mu_x$ ergodic.
 
 \begin{theorem}[Ergodic decomposition for countable semigroups]\label{thm:ergodic-decomposition-for-countable-semigroups}
 \uses{def:component-measures, def:ergodic-action}
+\otherhypotheses{\cite[Satz~2, pp.~617--618]{vonNeumann1932Operatorenmethode} for flows on complete separable
+  metric spaces; \cite[Theorems~2 to~4, pp.~347--348]{Varadarajan1962} for countable groups; \cite[Theorem~4.2,
+  p.~208]{Varadarajan1963} for locally compact groups with a countable base}
 Let a countable semigroup $S$ act on a standard Borel space $X$ by measurable maps, let $\mu$ be a probability measure on $X$ that is
 invariant under $S$, and let $(\mu_x)_{x\in X}$ be its component measures. For almost every $x\in X$ the measure $\mu_x$ is invariant under
 $S$ and ergodic for $S$.
@@ -480,6 +489,8 @@ decomposition.
 
 \begin{theorem}[Uniqueness of the ergodic decomposition]\label{thm:uniqueness-of-the-ergodic-decomposition}
 \uses{def:component-measures, def:ergodic-action, def:measurable-space-of-measures, def:integral-of-family-of-measures, def:image-measure}
+\otherhypotheses{\cite[Theorem~4.4, p.~211]{Varadarajan1963} for item (2) and locally compact groups with a
+  countable base}
 Let a countable semigroup $S$ act on a standard Borel space $X$ by measurable maps, let $\mu$ be a probability measure on $X$ that is
 invariant under $S$, and let $(\mu_x)_{x\in X}$ be its component measures. Let $(Z,\pi)$ be a probability space, and let
 $\kappa\colon Z\to\mathcal{P}(X)$ be a measurable map such that $\mu=\int\kappa(z)\,d\pi(z)$ and such that $\kappa(z)$ is ergodic for $S$
@@ -523,6 +534,7 @@ at once.
 
 \begin{theorem}[Simultaneous ergodic decomposition]\label{thm:simultaneous-ergodic-decomposition-for-countable-semigroups}
 \uses{def:component-measures, def:ergodic-action, def:measurable-space-of-measures, def:standard-borel}
+\otherhypotheses{\cite[Theorems~2 to~4, pp.~347--348]{Varadarajan1962} for countable groups}
 Let a countable semigroup $S$ act on a standard Borel space $X$ by measurable maps, and suppose that there is a probability measure on $X$
 that is invariant under $S$. Let $\mathcal{E}_S(X)$ be the set of the probability measures on $X$ that are ergodic for $S$.
 \begin{enumerate}
@@ -610,6 +622,7 @@ standard Borel space $\mathcal{P}(X)$.
 \begin{corollary}[Invariant measures of a countable semigroup as mixtures]\label{cor:mixtures-of-ergodic-measures-for-countable-semigroups}
 \uses{thm:simultaneous-ergodic-decomposition-for-countable-semigroups, def:ergodic-action, def:measurable-space-of-measures,
   def:integral-of-family-of-measures, def:image-measure}
+\otherhypotheses{\cite[Theorems~2 to~4, pp.~347--348]{Varadarajan1962} for countable groups}
 Let $S$, $X$, $\mathcal{E}_S(X)$, and $\varepsilon$ be as in Theorem~\ref{thm:simultaneous-ergodic-decomposition-for-countable-semigroups}.
 The map
 \[
@@ -646,6 +659,9 @@ countable base.
 
 \begin{theorem}[Ergodic decomposition for Polish groups]\label{thm:ergodic-decomposition-for-polish-groups}
 \uses{def:component-measures, def:almost-invariant-sigma-algebra, def:ergodic-action, def:polish-group, def:g-space, def:dense}
+\otherhypotheses{\cite[Theorem~4.2, p.~208]{Varadarajan1963} for item (2) and locally compact groups with a
+  countable base; \cite[Theorem~1.1, pp.~495--496]{GreschonigSchmidt2000} for these groups and measures that are
+  only quasi-invariant}
 Let $G$ be a Polish group, let $X$ be a standard Borel space on which $G$ acts such that the map $G\times X\to X$, $(g,x)\mapsto gx$, is a
 Borel map, and let $\mu$ be a probability measure on $X$ that is invariant under $G$.
 \begin{enumerate}
@@ -684,6 +700,8 @@ shows that almost invariant sets cannot be replaced by invariant sets for all Po
 \begin{example}[Ergodic components]\label{ex:ergodic-components}
 \uses{def:component-measures, def:almost-invariant-sigma-algebra, def:ergodic-action, thm:lebesgue-measure, ex:polish-groups,
   thm:infinite-product-measures}
+\origin{\cite[Sections~1.3.2 and~5.1 of the arXiv version]{Bufetov2014} for item (4), as an example of
+  Kolmogorov}
 \begin{enumerate}
 \item Let every element of a semigroup $S$ act as the identity map on a standard Borel space $X$, and let $\mu\in\mathcal{P}(X)$. Every
   measurable set is invariant, and $\mu_x=\delta_x$ for almost every $x\in X$.

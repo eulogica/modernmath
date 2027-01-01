@@ -36,6 +36,7 @@ smooth, as in Definition~\ref{def:diffeomorphism-manifolds}.
 \begin{definition}[Anosov flow]\label{def:anosov-flow}
 \uses{def:hyperbolic-set-of-a-flow}
 \origin{\cite[Section~II.3, p.~800]{Smale1967}; \cite[pp.~55--56]{ArnoldAvez1968}}
+\othername{\cite[p.~53 and pp.~55--56]{ArnoldAvez1968}: $C$-flow}
 A $C^1$ flow on a compact smooth manifold $M$ with a continuous Riemannian metric is an \emph{Anosov flow} if $M$ is a hyperbolic set of the
 flow.
 \end{definition}
@@ -316,6 +317,8 @@ relates the hyperbolic sets of $f$ and of its suspension.
 \begin{theorem}[Hyperbolic sets of suspensions]\label{thm:hyperbolic-sets-of-suspensions}
 \uses{prop:suspension-of-a-diffeomorphism, def:hyperbolic-set, def:hyperbolic-set-of-a-flow, def:anosov-diffeomorphism, def:anosov-flow,
   prop:mapping-torus-of-a-diffeomorphism}
+\otherhypotheses{\cite[Proposition~3.1, p.~800]{Smale1967} for Anosov diffeomorphisms, without a proof;
+  \cite[Example~13.5, pp.~56--59]{ArnoldAvez1968} for the cat map}
 Let $N$ be a smooth manifold, let $f\colon N\to N$ be a diffeomorphism, and let $\varphi$ be its suspension on $N_f$, where $N$ and $N_f$
 have continuous Riemannian metrics. Let $\Lambda\subseteq N$ be a compact set with $f(\Lambda)=\Lambda$. The set
 $\pi(\Lambda\times\mathbb{R})$ is a hyperbolic set of $\varphi$ if and only if $\Lambda$ is a hyperbolic set of $f$. In this case the stable
@@ -425,6 +428,7 @@ and~\ref{thm:hyperbolic-toral-automorphisms-are-anosov}.
 \uses{def:anosov-flow, cor:suspensions-of-toral-automorphisms, prop:suspension-of-a-diffeomorphism, thm:hyperbolic-sets-of-suspensions,
   def:cat-map, cor:time-changes-of-anosov-flows, prop:mapping-torus-of-a-diffeomorphism, def:local-isometry,
   thm:stable-and-unstable-directions-of-anosov-flows, ex:hyperbolic-sets-of-flows, ex:hyperbolic-sets, prop:invariant-sets-of-a-suspension}
+\origin{\cite[Example~13.5, pp.~56--59]{ArnoldAvez1968} for item (1)}
 \begin{enumerate}
 \item Let $A$ be the matrix with the rows $(2,1)$ and $(1,1)$, let $\lambda=\frac{3-\sqrt5}2$, and let $e_-=(1-\sqrt5,2)$ and
   $e_+=(1+\sqrt5,2)$. Then $Ae_-=\lambda e_-$ and $Ae_+=\lambda^{-1}e_+$. The suspension $\varphi$ of the cat map $T_A$ is an Anosov flow on

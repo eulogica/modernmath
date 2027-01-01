@@ -144,8 +144,8 @@ the point.
 
 \begin{definition}[Hyperbolic set]\label{def:hyperbolic-set}
 \uses{def:hyperbolic-splitting, def:compact-space}
-\origin{\cite[Section~1.6, p.~776]{Smale1967}; \cite[Definition~4.1, p.~25]{Shub1978};
-  see also \cite[Section~2, p.~123]{HirschPalisPughShub1970}}
+\earliest{\cite[Section~1.6, p.~776]{Smale1967}}
+\origin{\cite[Definition~4.1, p.~25]{Shub1978}; \cite[Section~2, p.~123]{HirschPalisPughShub1970}}
 Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric. A \emph{hyperbolic set} of $f$ is a
 compact set $\Lambda\subseteq M$ with $f(\Lambda)=\Lambda$ over which $f$ has a hyperbolic splitting.
 \end{definition}
@@ -163,6 +163,7 @@ third part of the splitting (Definition~\ref{def:hyperbolic-set-of-a-flow}).
 \begin{definition}[Anosov diffeomorphism]\label{def:anosov-diffeomorphism}
 \uses{def:hyperbolic-set}
 \origin{\cite[Section~1.3, p.~759]{Smale1967}; \cite[Definition~13.3, p.~55]{ArnoldAvez1968}; \cite[Definition~4.5, p.~29]{Shub1978}}
+\othername{\cite[p.~53 and Definition~13.3, p.~55]{ArnoldAvez1968}: $C$-diffeomorphism}
 A $C^1$ diffeomorphism $f\colon M\to M$ of a compact smooth manifold with a continuous Riemannian metric is an \emph{Anosov diffeomorphism}
 if $M$ is a hyperbolic set of $f$.
 \end{definition}
@@ -427,6 +428,7 @@ its eigenvalues have a meaning again.
 \begin{definition}[Hyperbolic periodic point]\label{def:hyperbolic-periodic-point}
 \uses{def:hyperbolic-linear-map, def:periodic-point, def:continuously-differentiable-manifolds}
 \origin{\cite[Section~1.2, p.~751]{Smale1967}}
+\othername{\cite[Section~4, p.~105]{Smale1963}: elementary periodic point}
 Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold, and let $p\in M$ be a periodic point of $f$ with the minimal period
 $n\geq1$. The point $p$ is a \emph{hyperbolic periodic point} of $f$ if the linear map $Df^n(p)\colon T_pM\to T_pM$ is hyperbolic. For $n=1$
 it is also called a \emph{hyperbolic fixed point}.
@@ -437,6 +439,7 @@ The map $Df^{kn}(p)$ is the $k$-th power of $Df^n(p)$, and its eigenvalues are t
 
 \begin{theorem}[Hyperbolic periodic orbits]\label{thm:hyperbolic-periodic-orbits}
 \uses{def:hyperbolic-periodic-point, def:hyperbolic-set, thm:hyperbolic-linear-maps}
+\otherhypotheses{\cite[Examples~4.3 and~4.4, pp.~27--28]{Shub1978} for compact manifolds}
 Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric, and let $p\in M$ be a periodic
 point of $f$ with the minimal period $n\geq1$. The orbit $\{p,f(p),\dots,f^{n-1}(p)\}$ is a hyperbolic set of $f$ if and only if $p$ is a
 hyperbolic periodic point of $f$. In this case the stable and the unstable subspaces of the orbit at $p$ are those of the linear map
@@ -494,6 +497,8 @@ gives diffeomorphisms for which the whole manifold is a hyperbolic set.
 \begin{theorem}[Hyperbolic toral automorphisms are Anosov diffeomorphisms]\label{thm:hyperbolic-toral-automorphisms-are-anosov}
 \uses{def:anosov-diffeomorphism, def:hyperbolic-set, def:hyperbolic-toral-automorphism, def:toral-endomorphism, prop:toral-automorphisms,
   thm:hyperbolic-linear-maps, prop:properties-of-the-torus, prop:riemannian-covering-metric, def:local-isometry}
+\otherhypotheses{\cite[Example~4.6, p.~29]{Shub1978} for (a) and (b) and matrices of determinant $1$;
+  \cite[Section~1.3, pp.~758--760]{Smale1967} for the step from (a) to (b), without a proof}
 Let $d\geq1$, and let $\mathbb{T}^d$ have the smooth structure and the Riemannian metric for which the projection
 $\pi\colon\mathbb{R}^d\to\mathbb{T}^d$ is a local isometry for the Euclidean metric of $\mathbb{R}^d$. Let $A\in M_d(\mathbb{Z})$ with
 $\det A=1$ or $\det A=-1$, and let $T_A\colon\mathbb{T}^d\to\mathbb{T}^d$, $\pi(x)\mapsto\pi(Ax)$, be the toral automorphism of $A$. The
