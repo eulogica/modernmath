@@ -77,8 +77,10 @@ Let $G$ be a Polish group.
    of $\mathbb{R}^{\mathbb{N}}$, with their Banach space topologies
    ({prf:ref}`def-ellp`).
 3. More generally, the range of a continuous linear map between separable
-   Fréchet spaces is a Polish subgroup of the target; the Fréchet and Banach
-   subspaces of [](#sec-operator-ranges) are the ranges of such maps.
+   Fréchet spaces is a Polish subgroup of the target ({prf:ref}`prop-cc-polish-subgroup-ranges`).
+   This contains (2), because the inclusion maps of $\ell^p$ and $c_0$ into
+   $\mathbb{R}^{\mathbb{N}}$ are continuous; their ranges are dense and proper, so they are not closed.
+   The Fréchet and Banach subspaces of [](#sec-operator-ranges) are the ranges of such maps.
 4. The intersection of a sequence of Polish subgroups of $G$ is a Polish
    subgroup of $G$, and it is non-Archimedean if all of them are
    (see also {prf:ref}`lem-cc-intersection-polishable`).
@@ -704,46 +706,59 @@ not $\boldsymbol{\Pi}^0_\xi$.
 
 % history
 
-The subject began with linear spaces. In 1933 Mazur and Sternbach studied the Borel classes of
-linear subspaces of Banach spaces {cite:p}`MazurSternbach1933`. Saint Raymond introduced in 1976
-what are here the Polish linear subspaces of Fréchet spaces, with a transfinite sequence of
-canonical approximations, and constructed such subspaces arbitrarily high in the Borel hierarchy
-{cite:p}`SaintRaymond1976`. The general notion of a Polishable group is in the work of Kechris
-and Louveau, published in 1997 {cite:p}`KechrisLouveau1997`, and in the book of Becker and
-Kechris (Section 1.6 of {cite}`BeckerKechris1996`); Farah and Solecki credit it to the former
-(Section 1.2 of {cite}`FarahSolecki2006`).
+The subject began with linear spaces. In 1933 Mazur and Sternbach proved that a linear subspace of a
+Banach space that is a $G_\delta$ set is closed, and found in every infinite-dimensional Banach
+space a linear subspace that is the intersection of an $F_\sigma$ and a $G_\delta$ set and not
+$F_\sigma$ (pp. 48 and 50–51 of {cite}`MazurSternbach1933`). They left open whether there are linear
+subspaces of arbitrarily high Borel class, and Klee showed in 1958 that there are (Theorem A, p.
+189, of {cite}`Klee1958`). Saint Raymond introduced in 1976 what are here the Polish linear
+subspaces of Fréchet spaces, with a transfinite sequence of canonical approximations, and
+constructed such subspaces arbitrarily high in the Borel hierarchy (Théorèmes 21 and 31 of
+{cite}`SaintRaymond1976`). The same paper proves for them {prf:ref}`thm-cc-solecki-minimality` and the
+collapse above limit levels (Corollaire 53 and Théorème 54 of {cite}`SaintRaymond1976`). The general
+notion of a Polishable group is in the book of Becker and Kechris of 1996 (Section 1.6 of
+{cite}`BeckerKechris1996`) and in the work of Kechris and Louveau, published in 1997 (p. 240 of
+{cite}`KechrisLouveau1997`); Farah and Solecki credit it to the latter (Section 1.2, p. 501, of
+{cite}`FarahSolecki2006`).
 
-Solecki extended the canonical approximation from linear spaces to all Polish subgroups, in a
-paper of 1999 from which {prf:ref}`def-cc-solecki-subgroups` comes (Theorem 2.1 and Lemma 2.3 of
+Solecki extended the canonical approximation from linear spaces to all Polish subgroups, in a paper
+of 1999 from which {prf:ref}`def-cc-solecki-subgroups` comes (Theorem 2.1 and Lemma 2.3 of
 {cite}`Solecki1999`). Farah and Solecki studied its length under the name of Polishable rank,
 compared it with the least multiplicative class of the subgroup (Theorem 3.1 of
 {cite}`FarahSolecki2006`), and derived {prf:ref}`prop-cc-fs-reduce` and with it
 {prf:ref}`thm-farah-solecki` (Corollary 3.4 of {cite}`FarahSolecki2006`). For the first Solecki
 subgroup see also Tsankov's paper of the same year (Lemma 4.5 of {cite}`Tsankov2006`).
 {prf:ref}`thm-hjorth-unbounded` is Hjorth's partial answer to a question of Farah and Solecki,
-whether every uncountable Polish group has Polish subgroups that are arbitrarily complicated
-{cite:p}`Hjorth2006`. Solecki proved in 2009 that an abelian Borel subgroup is a Polish subgroup
-unless $E_1$ embeds in its coset relation {cite:p}`Solecki2009`.
+whether every uncountable Polish group has Polish subgroups that are arbitrarily complicated (p. 297
+of {cite}`Hjorth2006`). Solecki proved in 2009 that an abelian Borel subgroup is a Polish subgroup
+unless $E_1$ embeds in its coset relation (Theorem 1.1 of {cite}`Solecki2009`).
 
-Potential classes were introduced by Louveau {cite:p}`Louveau1994`. Hjorth, Kechris, and Louveau
+Potential classes were introduced by Louveau, who proved that the coset relation of an ideal of
+subsets of $\omega$ is potentially in a Wadge class closed under intersections only if the ideal is
+in that class (Definition 1 and Theorem 2 of {cite}`Louveau1994`). Hjorth, Kechris, and Louveau
 showed in 1998 that, from the third level of the hierarchy on, the potential class of the coset
 relation of a Polish subgroup is the class of the subgroup (Propositions 5.1–5.2 of
 {cite}`HKL1998`).
 
 Lupini determined in an article published in 2026 which classes occur for Polish subgroups
-{cite:p}`LupiniJEMS2026`. {prf:ref}`lem-cc-intersection-polishable`,
-{prf:ref}`lem-cc-difference`, {prf:ref}`lem-cc-non-archimedean-solecki`,
-{prf:ref}`lem-cc-characterize-solecki`, and {prf:ref}`lem-cc-characterize-solecki-product` and
-{prf:ref}`thm-cc-solecki-minimality` are in the published article, as are parts (1) and (3) of
-{prf:ref}`thm-cc-polishable-complexity`, the latter without the class $\boldsymbol\Sigma^0_2$.
-The article states the last assertion of {prf:ref}`lem-cc-intersection-polishable` without the
-hypothesis of directedness, which was added in the second arXiv version. The criterion printed
-in the article for a coset relation to be potentially $\boldsymbol\Sigma^0_2$ was
-$H\in D(\boldsymbol\Pi^0_2)(G)$, which is wrong by {prf:ref}`ex-cc-bv`. The correct criterion,
-part (2), and the example are from the Corrigendum {cite:p}`LupiniCorrigendum2026`.
-{prf:ref}`prop-cc-criterion`, for arbitrary Borel subgroups and all levels, is from the second
-arXiv version of 2026 {cite:p}`LupiniPolishSubgroupsArXiv2026`, a corrected and extended form of
-the article. The Corrigendum and this version have not been refereed.
+{cite:p}`LupiniJEMS2026`. {prf:ref}`lem-cc-intersection-polishable`, {prf:ref}`lem-cc-difference`,
+{prf:ref}`lem-cc-non-archimedean-solecki`, {prf:ref}`lem-cc-characterize-solecki`, and
+{prf:ref}`lem-cc-characterize-solecki-product` and {prf:ref}`thm-cc-solecki-minimality` are in the
+published article, as are parts (1) and (3) of {prf:ref}`thm-cc-polishable-complexity`, the latter
+without the class $\boldsymbol\Sigma^0_2$. The article states the last assertion of
+{prf:ref}`lem-cc-intersection-polishable` without the hypothesis of directedness, which was added
+in the second arXiv version. At a limit $\alpha$, the minimality in
+{prf:ref}`thm-cc-solecki-minimality` for the whole class is proved in the Corrigendum (proof of
+Corollary 8, p. 7 of {cite}`LupiniCorrigendum2026`) and in the second arXiv version (Theorem 5.4
+of {cite}`LupiniPolishSubgroupsArXiv2026`). The criterion printed in the article for a coset
+relation to be potentially $\boldsymbol\Sigma^0_2$ was $H\in D(\boldsymbol\Pi^0_2)(G)$, which is
+wrong by {prf:ref}`ex-cc-bv`. The correct criterion, part (2), and the example are from the
+Corrigendum {cite:p}`LupiniCorrigendum2026`. For arbitrary Borel subgroups,
+{prf:ref}`prop-cc-criterion` is in the Corrigendum for the class $\boldsymbol\Sigma^0_2$ and the
+multiplicative classes (Propositions 2 and 6 of {cite}`LupiniCorrigendum2026`), and for all the
+classes in the second arXiv version of 2026 (Proposition 3.1 of
+{cite}`LupiniPolishSubgroupsArXiv2026`), a corrected and extended form of the article. The
+Corrigendum and this version have not been refereed.
 
 The text follows the second arXiv version, which speaks of Polish subgroups where most authors,
 and the published article, speak of Polishable subgroups. General facts on Polish groups are

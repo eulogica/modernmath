@@ -519,11 +519,31 @@ $\boldsymbol{\Pi}^0_3$-complete.
 :::
 
 :::{prf:proof}
-The first sentence is used here without proof. Being $\boldsymbol{\Pi}^0_3$,
-$\mathcal{Z}$ is Borel ({prf:ref}`def-borel-hierarchy`), hence analytic
-({prf:ref}`prop-analytic-closure`), so it is an analytic P-ideal that is not
-$\boldsymbol{\Sigma}^0_2$, and {prf:ref}`cor-analytic-p-ideal-complexity` shows that it
-is $\boldsymbol{\Pi}^0_3$-complete.
+For $A\subseteq\mathbb{N}$ put $d_n(A)=|A\cap\{0,\dots,n\}|/(n+1)$ and $\varphi(A)=\sup_nd_n(A)$.
+Each $d_n$ is monotone and subadditive, has values in $[0,1]$, and depends only on
+$A\cap\{0,\dots,n\}$; so $\varphi$ is a finite lower semicontinuous submeasure. For all $m$ and $n$,
+
+$$
+d_n(A)\leq\frac{m}{n+1}+\varphi(A\setminus\{0,\dots,m-1\}),\qquad
+\varphi(A\setminus\{0,\dots,m-1\})\leq\sup_{k\geq m}d_k(A),
+$$
+
+the second because $d_k(A\setminus\{0,\dots,m-1\})=0$ for $k<m$. Hence
+$\mathcal{Z}=\mathrm{Exh}(\varphi)$, which is an analytic P-ideal by
+{prf:ref}`thm-solecki-analytic-p-ideals` and $\boldsymbol{\Pi}^0_3$ by
+{prf:ref}`cor-analytic-p-ideal-complexity`. It is tall: an infinite set has elements
+$b_0<b_1<\cdots$ with $b_k\geq2^k$, and $d_n(\{b_0,b_1,\dots\})\leq(1+\log_2(n+1))/(n+1)$, which tends
+to $0$.
+
+Suppose that $\mathcal{Z}$ is $\boldsymbol{\Sigma}^0_2$. Then $\mathcal{Z}=\mathrm{Fin}(\psi)$ for a
+lower semicontinuous submeasure $\psi$ ({prf:ref}`thm-mazur-fsigma`). Let $X_k$ be the set of all
+$n$ such that $2^k$ divides $n+1$. Then $d_n(X_k)\leq2^{-k}$, with equality when $2^k$ divides $n+1$.
+So $X_k\notin\mathcal{Z}$, that is, $\psi(X_k)=\infty$, and there is a finite set $F_k\subseteq X_k$
+with $\psi(F_k)\geq k$. Let $F=\bigcup_kF_k$. Then $\psi(F)=\infty$, so $F\notin\mathcal{Z}$. But
+$X_j\subseteq X_k$ for $j\geq k$, so $F\setminus X_k\subseteq F_0\cup\dots\cup F_{k-1}$ is finite, and
+$\limsup_nd_n(F)\leq2^{-k}$. This holds for every $k$, so $F\in\mathcal{Z}$, a contradiction. Hence
+$\mathcal{Z}$ is not $\boldsymbol{\Sigma}^0_2$, and it is $\boldsymbol{\Pi}^0_3$-complete by
+{prf:ref}`cor-analytic-p-ideal-complexity`.
 :::
 
 :::{prf:definition} Nonpathological submeasures
@@ -792,59 +812,105 @@ So $(F_{i,j})$ is a finite-cell $\mathrm{Fin}^{\omega}$-scheme for $\mathcal{I}$
 
 % history
 
-The first theorems on ideals that are Borel or analytic sets concern Baire category. Mathias
-showed in 1975 that every analytic ideal has partitions into finite cells like those of
-{prf:ref}`lem-meagre-hereditary-cells` {cite:p}`Mathias1975`. Jalali-Naini, in an Oxford thesis
-of 1976, and Talagrand, in 1980 {cite:p}`Talagrand1980`, independently characterised all ideals
-with this property: they are the meagre ones, and also those with the Baire property (Corollary
-3.10.2 of {cite}`Farah2000`). The form for families closed under subsets is Farah's, who follows
-their proofs (Theorem 3.10.1(a) and Corollary 3.10.2 of {cite}`Farah2000`).
+The first theorems on ideals that are Borel or analytic sets concern Baire category. A proper ideal
+with the Baire property is meagre: Just and Krawczyk, who prove this, ascribe it to Sierpiński
+(Proposition 4.1, p. 427 of {cite}`JustKrawczyk1984`). Mathias showed in 1975 that no analytic set
+is a rare filter (p. 1095 of {cite}`Mathias1975`); the argument, with a theorem of Silver that the
+paper quotes, also shows that analytic filters are feeble (pp. 1095–1096 of {cite}`Mathias1975`). For
+ideals this says that every analytic ideal has partitions into finite cells like those of
+{prf:ref}`lem-meagre-hereditary-cells`, a theorem that Talagrand credits to Mathias and Baumgartner
+(p. 29 of {cite}`Talagrand1980`), and Farah to Mathias (p. 12 of {cite}`Farah2000`). Jalali-Naini,
+in an Oxford thesis of 1976, and Talagrand, in 1980 (Théorème 21, pp. 28–29 of
+{cite}`Talagrand1980`), independently characterised all ideals with this property: they are the
+meagre ones, and also those with the Baire property (p. 12, and Corollary 3.10.2, p. 92 of
+{cite}`Farah2000`). Farah proved the form for families closed under subsets by similar arguments
+(Theorem 3.10.1(a), p. 91 of {cite}`Farah2000`).
 
-Submeasures entered with Mazur's paper of 1991 on gaps in quotients of
-$\mathcal{P}(\mathbb{N})$, where {prf:ref}`thm-mazur-fsigma` is implicit (Lemma 1.2 of
-{cite}`Mazur1991`; p. 340 of {cite}`Solecki1996`); the proof above uses condition (iii) of the
-lemma. Kechris and Louveau were the first to study the ideals that carry a Polish group topology
+Submeasures entered with Mazur's paper of 1991 on gaps in quotients of $\mathcal{P}(\mathbb{N})$,
+where {prf:ref}`thm-mazur-fsigma` is implicit (Lemma 1.2, p. 104 of {cite}`Mazur1991`; p. 340 of
+{cite}`Solecki1996`); the proof above uses condition (iii) of the lemma. P-ideals appear in the
+paper of Just and Krawczyk of 1984, as the ideals with property $\Delta$ (Definition 0.2, p. 413 of
+{cite}`JustKrawczyk1984`), and Todorcevic studied analytic P-ideals and orthogonal families in 1996
+(pp. 55–56 and 62 of {cite}`Todorcevic1996`). Kechris and Louveau were the first, according to
+Solecki (p. 340 of {cite}`Solecki1996`), to study the ideals that carry a Polish group topology
 {cite:p}`KechrisLouveau1997`. Solecki proved that they are the analytic P-ideals, and that both
-classes come from submeasures ({prf:ref}`thm-solecki-analytic-p-ideals`). Solecki's paper of
-1996 announces this, together with the dichotomy and the bound on the Borel class (Theorems 3.1
-and 3.3, and Corollary 3.4 of {cite}`Solecki1996`); the proofs followed in 1999
-{cite:p}`SoleckiAnalyticIdeals1999`. The submeasures, the ideal $\mathrm{Fin}^{\omega}$, and the
-relation $\leq_f$ are defined as in the paper of 1996 (pp. 339–340 of {cite}`Solecki1996`),
-where the ideals in the first condition are called Polishable. That $\boldsymbol{\Sigma}^0_2$
-ideals are P$^+$-ideals is attributed to Just and Krawczyk {cite:p}`JustKrawczyk1984` by Hrušák,
-Meza-Alcántara, Thümmel, and Uzcátegui (Lemma 3.3 of {cite}`HrusakMezaThummelUzcategui2017`). The
-properties of the density-zero ideal are recalled by Kwela and Swaczyna (Example 1.3 of
-{cite}`KwelaSwaczyna2025`).
+classes come from submeasures ({prf:ref}`thm-solecki-analytic-p-ideals`). Solecki's paper of 1996
+announces this, with a sketch of the proof, together with the dichotomy and the bound on the Borel
+class (Theorems 3.1 and 3.3, and Corollary 3.4, pp. 342–343 of {cite}`Solecki1996`), and it also has
+the statement of {prf:ref}`cor-fsigma-p-ideals` (p. 343 of {cite}`Solecki1996`); the proofs followed
+in 1999 (Theorems 2.1, 3.1, and 3.4, pp. 53–63 of {cite}`SoleckiAnalyticIdeals1999`). The
+submeasures, the ideal $\mathrm{Fin}^{\omega}$, and the relation $\leq_f$ are defined as in the
+paper of 1996 (pp. 339–340 of {cite}`Solecki1996`), where the ideals in the first condition are
+called Polishable.
 
-Farah introduced the degree of pathology of a lower semicontinuous submeasure in his memoir of 2000
-{cite:p}`Farah2000`; the submeasures of degree 1, the suprema of measures, are the nonpathological ones,
-and the $\boldsymbol{\Sigma}^0_2$ ideals that they define are called nonpathological
-(Section 1 and Definition 3.1 of {cite}`MartinezMezaUzcategui2024`). Borodulin-Nadzieja and Farkas called
-an analytic P-ideal nonpathological when it is $\mathrm{Exh}(\varphi)$ for a nonpathological
-submeasure $\varphi$ (Section 4 of {cite}`BorodulinNadziejaFarkas2020`), and they introduced the Farah
-ideals, a class that contains the summable ideals, after an example of Farah of a
-$\boldsymbol{\Sigma}^0_2$ P-ideal that is not summable (Example 2.2 of {cite}`BorodulinNadziejaFarkas2020`).
-Filipów and Tryba study both kinds of nonpathological ideals (Definition 8.3 of {cite}`FilipowTryba2024`);
-they define nonpathological submeasures with finitely additive measures, which gives the same
-notion for lower semicontinuous submeasures (Definition 3.1 and
-Proposition 4.1(7)(a) of {cite}`FilipowTryba2024`). In a preprint of 2024, which has not been refereed, they
-proved that a nonpathological $\boldsymbol{\Sigma}^0_2$ ideal is the intersection of the summable
-ideals that contain it (Theorem 11.2 and Corollary 11.3 of {cite}`FilipowTryba2024`):
+Just and Krawczyk studied the quotients of $\mathcal{P}(\mathbb{N})$ by the density-zero ideal and
+by other ideals from number theory (pp. 411–412 of {cite}`JustKrawczyk1984`). Kechris asked
+whether the density-zero ideal is $\boldsymbol{\Pi}^0_3$-complete, and Ki and Linton proved this
+in 1994 (Theorem 3, p. 169 of {cite}`KiLinton1994`). Freedman and Sember proved in 1981 that the
+sets of density zero form a P-ideal, for the density given by any nonnegative regular matrix; they
+speak of an additivity property (Proposition 3.2, pp. 298–299 of {cite}`FreedmanSember1981`).
+Farah obtains the density-zero ideal from the lower semicontinuous submeasure of the proof above
+(Lemma 1.2.2, p. 7, and pp. 8–9 of {cite}`Farah2000`). Van Engelen reports that Lutzer, van Mill,
+and Pol, and then Calbrix, constructed filters of high Borel complexity, and that Zafrany studied
+the Borel classes of natural ideals (p. 177 of {cite}`VanEngelen1994`). That
+$\mathrm{Fin}\otimes\mathrm{Fin}$ is not $\boldsymbol{\Pi}^0_4$ also follows from the rank that
+Debs and Saint Raymond attached in 2009 to every analytic filter (Theorems 6.5 and 9.1, pp.
+203–204 and 208 of {cite}`DebsSaintRaymond2009`). The P$^+$-ideals appear in Grigorieff's paper of
+1971, as the ideals that are p-points: the paper defines them by partitions and proves that this
+is the condition on decreasing sequences (Definition 1.8 and Proposition 1.9, p. 365 of
+{cite}`Grigorieff1971`). That $\boldsymbol{\Sigma}^0_2$ ideals are P$^+$-ideals is proved, as
+folklore, in the thesis of Meza-Alcántara (Lemma 3.2.4, p. 74 of {cite}`MezaAlcantara2009`), and
+by Hrušák, Meza-Alcántara, Thümmel, and Uzcátegui, who think that Just and Krawczyk were probably
+the first to prove it (Lemma 3.3, p. 2028 of {cite}`HrusakMezaThummelUzcategui2017`). What Just
+and Krawczyk prove is that the quotients of $\mathcal{P}(\mathbb{N})$ by these ideals are
+$\aleph_1$-saturated Boolean algebras (Section 1, p. 415 of {cite}`JustKrawczyk1984`); their Lemma
+1.2, applied to $\mathcal{I}\oplus\mathcal{I}$, gives the positive pseudointersection (Section
+1.2, p. 6 of {cite}`LupiniCriticalIdeals2026`).
+
+Farah introduced the degree of pathology of a submeasure in a memoir of 2000 (p. 21 of
+{cite}`Farah2000`; p. 942 of {cite}`MartinezMezaUzcategui2024`); the submeasures of degree 1, the
+suprema of the measures that they dominate, are the nonpathological ones. The memoir also calls an
+analytic P-ideal nonpathological when it is $\mathrm{Exh}(\varphi)$, and a
+$\boldsymbol{\Sigma}^0_2$ ideal when it is $\mathrm{Fin}(\varphi)$, for a nonpathological lower
+semicontinuous submeasure $\varphi$ (pp. 25 and 53 of {cite}`Farah2000`). Later papers study the
+first notion (Section 4, pp. 10–11 of {cite}`BorodulinNadziejaFarkas2020`), the second (Definition
+3.1, p. 945 of {cite}`MartinezMezaUzcategui2024`), and both (Definition 8.3, p. 17 of
+{cite}`FilipowTryba2024`). Filipów and Tryba define nonpathological submeasures with finitely
+additive measures, which gives the same notion for lower semicontinuous submeasures (Definition
+3.1, p. 4, and Proposition 4.1(7)(a), pp. 7–8 of {cite}`FilipowTryba2024`). The summable ideals
+were introduced by Mathias, according to Farah (p. 8 of {cite}`Farah2000`), and studied by Mazur
+(p. 105 of {cite}`Mazur1991`). Borodulin-Nadzieja and Farkas introduced the Farah ideals, a class
+that contains the summable ideals, after an example of Farah of a $\boldsymbol{\Sigma}^0_2$
+P-ideal that is not summable (Example 2.2, p. 5 of {cite}`BorodulinNadziejaFarkas2020`). In a
+preprint of 2024, which has not been refereed, Filipów and Tryba proved that a nonpathological
+$\boldsymbol{\Sigma}^0_2$ ideal is the intersection of the summable ideals that contain it
+(Theorem 11.2 and Corollary 11.3, pp. 22–23 of {cite}`FilipowTryba2024`):
 {prf:ref}`lem-nonpathological-summable-extension` is this theorem, with its proof, which is also
-in Lupini's preprint (Lemma 7.9 of {cite}`LupiniCriticalIdeals2026`). The text follows that preprint
-for isomorphisms of ideals (Section 1.2 of {cite}`LupiniCriticalIdeals2026`), and the paper of Kwela and
-Swaczyna for direct sums (Section 1.1 of {cite}`KwelaSwaczyna2025`).
+in Lupini's preprint (Lemma 7.9, p. 56 of {cite}`LupiniCriticalIdeals2026`). The text follows that
+preprint for isomorphisms of ideals (Section 1.2, p. 5 of {cite}`LupiniCriticalIdeals2026`), which
+Kechris already defined in this way in 1998 (p. 197 of {cite}`Kechris1998`), and the paper of
+Kwela and Swaczyna for direct sums (Section 1.1, p. 2 of {cite}`KwelaSwaczyna2025`).
 
-Van Engelen described in 1994 the homogeneous Borel spaces of first category that are
-homeomorphic to an ideal {cite:p}`VanEngelen1994`. The list contains
-$\mathbb{Q}\times\mathcal{N}$, which {prf:ref}`cor-ideal-not-rationals-baire` excludes; Lupini
-locates the gap in the argument (Remark 5.24 of {cite}`LupiniCriticalIdeals2026`). That
-corollary, {prf:ref}`thm-ideal-fsigma-gdelta`, and {prf:ref}`lem-finite-cells-p-plus` are due to
-Lupini (Theorem 5.22, Corollary 5.23, and Lemma 5.11 of {cite}`LupiniCriticalIdeals2026`). They
-come from a preprint of 2026, posted on Zenodo, which has not been refereed. The text follows
-this preprint for the terminology (Section 1.2 of {cite}`LupiniCriticalIdeals2026`) and for
+Van Engelen described in 1994 the homogeneous Borel spaces of first category that are homeomorphic
+to an ideal {cite:p}`VanEngelen1994`. The list contains $\mathbb{Q}\times\mathcal{N}$, which
+{prf:ref}`cor-ideal-not-rationals-baire` excludes; Lupini locates the gap in the argument (Remark
+5.24, pp. 37–38 of {cite}`LupiniCriticalIdeals2026`). That corollary,
+{prf:ref}`thm-ideal-fsigma-gdelta`, and {prf:ref}`prop-fsigma-cover-detection` are due to Lupini
+(Theorem 5.22 and Corollary 5.23, pp. 36–37, and Remark 8.10, p. 70 of
+{cite}`LupiniCriticalIdeals2026`). They come from a preprint of 2026, posted on Zenodo, which has
+not been refereed. Balcerzak, Głąb, and Leonetti proved that $\mathrm{Fin}^{\omega}$ is below an
+ideal with the hereditary Baire property, in the Rudin–Blass ordering, if the set of limit points
+of some sequence along the ideal is not closed (Lemma 2.8, p. 8 of
+{cite}`BalcerzakGlabLeonetti2026`); by a theorem of He, Zhang, and Zhang that they quote, this
+happens exactly when the ideal is not a P$^+$-ideal (Theorem 1.3(ii), p. 3 of
+{cite}`BalcerzakGlabLeonetti2026`). Filipów, Kwela, and Leonetti proved that an ideal with the
+hereditary Baire property, and so every analytic ideal, fails to be a P$^+$-ideal if and only if
+$\mathrm{Fin}^{\omega}$ is below it in the Rudin–Blass ordering (Theorem 7.1, pp. 29–32 of
+{cite}`FilipowKwelaLeonetti2026`). {prf:ref}`lem-finite-cells-p-plus` is the form of this theorem
+in Lupini's preprint, with finite cells and another proof (Lemma 5.11, pp. 31–32 of
+{cite}`LupiniCriticalIdeals2026`). The text follows that preprint for the terminology (Sections
+1.2 and 5.3, pp. 5–6 and 31 of {cite}`LupiniCriticalIdeals2026`) and for
 {prf:ref}`prop-fin-fin-complete` and {prf:ref}`prop-proper-ideal-not-gdelta` and
-{prf:ref}`lem-fsigma-p-plus` and {prf:ref}`lem-meagre-hereditary-cells`, which are recalled
-there from earlier work or proved in passing, and for orthogonal ideals and Fréchet ideals
-(Section 8.4 of {cite}`LupiniCriticalIdeals2026`). {prf:ref}`prop-fsigma-cover-detection` is also
-due to Lupini (Remark 8.10 of {cite}`LupiniCriticalIdeals2026`).
+{prf:ref}`lem-fsigma-p-plus` and {prf:ref}`lem-meagre-hereditary-cells`, which are recalled there
+from earlier work or proved in passing, and for orthogonal ideals and Fréchet ideals (Section 8.4,
+p. 67 of {cite}`LupiniCriticalIdeals2026`).
