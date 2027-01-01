@@ -1170,6 +1170,7 @@ stem	primary	secondary	note
 81-quantum-theory/03-partial-trace	81P16	15A69 81P40	operators on tensor products (15A69); correlations of the parts of a system (81P40)
 81-quantum-theory/04-quantum-channels	81P47	46L07 81P45	completely positive maps (46L07); no cloning, reversible channels (81P45)
 81-quantum-theory/05-entanglement	81P40	81P42 81P48	Schmidt decomposition, partial transpose, witnesses (81P42); dense coding, teleportation (81P48)
+91-game-theory-economics/01-arrow-theorem	91B14		Arrow’s impossibility theorem for strict rankings
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/04-shannon-entropy	94A17	60E15	
 94-information-and-communication-theory/05-entropy-of-signed-poisson-sums	94A17	60E15	

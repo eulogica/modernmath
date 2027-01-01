@@ -1,5 +1,5 @@
 ---
-description: "Game theory, economics, finance, and other social and behavioral sciences, the area 91-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Game theory, economics, finance, and other social and behavioral sciences, the area 91-XX of MSC2020 in ModernMath: its sub-areas and subjects."
 ---
 
 (sec-about-game-theory-economics)=
@@ -16,7 +16,7 @@ in it. Permanent tags assigned in this area begin with ZH.
   evolutionary, and differential games, incomplete information, and combinatorial and
   algorithmic game theory.
 * [91Bxx Mathematical economics](https://modernmath.com/msc/91Bxx/): decision theory and
-  preferences, voting and social choice, utility, markets and auctions, production,
+  preferences, voting and social choice, including Arrow's impossibility theorem for strict rankings, utility, markets and auctions, production,
   general equilibrium, growth, macroeconomic models, and matching.
 * [91Cxx Social and behavioral sciences: general topics](https://modernmath.com/msc/91Cxx/):
   measurement, scaling, and clustering.
@@ -30,8 +30,7 @@ in it. Permanent tags assigned in this area begin with ZH.
   insurance, portfolios, financial markets, derivative securities, interest rates,
   credit risk, financial networks, corporate finance, and risk measures.
 
-The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+**Conventions.** In social choice, rankings are strict and every voter ranks all alternatives.
 
 ```{toctree}
 :maxdepth: 1
@@ -39,6 +38,11 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Mossel distinguishes Arrow's formulation with monotonicity and non-imposition
+from the version with unanimity and gives a proof for strict rankings (Section 1, p. 2 and Section 2.3, p. 6 of {cite}`Mossel2009Arrow`).
 
 % formalisation-note
 
