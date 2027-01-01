@@ -68,8 +68,28 @@ One direction of both incomparabilities has a short explanation. For the array s
 
 % history
 
-The comparison manuscript and Lean files in RayjunWang's unreviewed 2026 repository {cite}`WangAboveE12026` give the hierarchy, residual decomposition and benchmark comparisons. The manuscript attributes the reduction of $C_d$ to $B_{d+1}$ to Schneider. The strictness of this particular bound is left open there. Exposition by LogicArtificialis.
+The comparison manuscript and Lean files in Wang's 2026 repository {cite:p}`WangAboveE12026` give
+the hierarchy, residual decomposition, and benchmark comparisons. They are also Theorems 1.4, 1.5,
+and 1.6 of Wang's preprint of 1 December 2026 (pp. 2–3 of {cite}`Wang2026`). Neither work has been
+refereed. Both attribute the reduction of $C_d$ to $B_{d+1}$ to Schneider, whose preprint contains
+it (Lemmas 10.9 and 10.10, pp. 69–71 of {cite}`Schneider2026`). Both leave open whether this
+particular bound is strict (p. 3 of {cite}`Wang2026`).
+
+Clemens and Coskey define the jump $E^{[\Gamma]}$ for every countable group $\Gamma$ (Definition
+1.2, p. 2250015-2 of {cite}`ClemensCoskey2022`). Exposition by LogicArtificialis.
 
 % formalisation-note
 
-The Lean statements cover the [shift hierarchy](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFullShift.lean#L9-L21), [residual decomposition](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFinalBenchmarks.lean#L8-L16) and [benchmark comparisons](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFinalBenchmarks.lean#L18-L29). A [further comparison theorem](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonOtherBenchmarks.lean#L113-L125) includes equivalence modulo null sequences and summable symmetric difference. Mathlib supplies [standard Borel products](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L155-L158). Tau Ceti treats [Borel reductions of equivalence relations](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L213-L219) and their [composition](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L240).
+The Lean statements cover the
+[shift hierarchy](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFullShift.lean#L9-L21),
+[residual decomposition](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFinalBenchmarks.lean#L8-L16)
+and
+[benchmark comparisons](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFinalBenchmarks.lean#L18-L29).
+A
+[further comparison theorem](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonOtherBenchmarks.lean#L113-L125)
+includes equivalence modulo null sequences and summable symmetric difference. Mathlib supplies
+[standard Borel products](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L155-L158).
+Tau Ceti treats
+[Borel reductions of equivalence relations](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L213-L219)
+and their
+[composition](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L240).

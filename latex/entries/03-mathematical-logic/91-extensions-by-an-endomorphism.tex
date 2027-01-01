@@ -33,7 +33,9 @@ identified with the set of its pairs.
 
 \begin{definition}[Endomorphisms and their extensions]\label{def:endomorphism-extension}
 \uses{def:standard-borel}
-\origin{\cite[Section~8, pp.~214--215]{DJK1994}; \cite[Section~7.7, p.~72]{Kechris2024}}
+\earliest{\cite[Section~6, p.~209, and Section~8, pp.~213--215]{DJK1994}, where the two extensions by a map $U$ are
+  written $E_{0,U}$ and $E_U$}
+\origin{\cite[Section~7.7, p.~72]{Kechris2024}}
 Let $E$ be an equivalence relation on a standard Borel space $X$. A \emph{Borel endomorphism} of $E$ is a Borel map $T\colon X\to X$ such
 that $x\mathrel{E}y$ implies $T(x)\mathrel{E}T(y)$ for all $x,y\in X$; one also says that $T$ \emph{preserves} $E$. The
 \emph{equal-iterate extension} $E_0(E,T)$ and the \emph{unequal-iterate extension} $E_t(E,T)$ of $E$ by $T$ are the relations on $X$ given
@@ -51,7 +53,11 @@ is trivial, by the next proposition.
 
 \begin{proposition}[Basic properties of the two extensions]\label{prop:endomorphism-extension-basic}
 \uses{def:endomorphism-extension, def:borel-hierarchy, def:countable-er}
-\origin{\cite[Sections~1.1 and~5]{LupiniHypersmooth2026}}
+\origin{\cite[Section~1.1, pp.~2 and~4]{LupiniHypersmooth2026} for item (4), and, as a sketch, for the transitivity in
+  item (1)}
+\otherhypotheses{\cite[Lemma~2.1, p.~2]{BursicsImolayKocsisLyonsVidnyanszky2026} and \cite[Section~2, p.~4]{Wang2026},
+  where $E$ is equality and several commuting maps stand in place of $T$, for the last sentence of item (1) and the
+  first sentence of item (3)}
 Let $T$ be a Borel endomorphism of an equivalence relation $E$ on a standard Borel space $X$.
 \begin{enumerate}
 \item $E_0(E,T)$ and $E_t(E,T)$ are equivalence relations, and $E\subseteq E_0(E,T)\subseteq E_t(E,T)$. The relation $E_t(E,T)$ is the
@@ -103,7 +109,8 @@ countable-to-one, so $A_{n,m}$ is countable.
 
 \begin{example}[Shifts]\label{ex:shift-extensions}
 \uses{def:endomorphism-extension, def:e0, def:e1}
-\origin{\cite[Section~8, pp.~213--214]{DJK1994}; \cite[Section~1, pp.~219--220]{KechrisLouveau1997}}
+\earliest{\cite[Section~2, p.~200, Section~6, p.~209, and Section~8, pp.~213--214]{DJK1994}}
+\origin{\cite[Section~1, pp.~219--220]{KechrisLouveau1997}}
 Let $Y$ be a standard Borel space and let $S\colon Y^{\mathbb{N}}\to Y^{\mathbb{N}}$ be the shift, $S(x)_i=x_{i+1}$. Then $S^n(x)_i=x_{i+n}$,
 so
 \begin{align*}
@@ -122,7 +129,8 @@ isomorphism, the restriction to a Borel set of such an extension of one relation
 
 \begin{proposition}[Increasing unions and equal iterates]\label{prop:endomorphism-union}
 \uses{def:endomorphism-extension, def:borel-reduction, def:smooth, def:e1, def:hyperfinite}
-\origin{\cite[Section~1.1]{LupiniHypersmooth2026}; \cite[Section~8, p.~215]{DJK1994}}
+\earliest{\cite[Section~8, p.~215]{DJK1994} for item (2), for hyperfinite relations}
+\origin{\cite[Section~1.1, p.~3]{LupiniHypersmooth2026} for both items, for hypersmooth relations}
 Let $X$ be a standard Borel space.
 \begin{enumerate}
 \item Let $T$ be a Borel endomorphism of a Borel equivalence relation $E$ on $X$, and for $n\in\mathbb{N}$ let
@@ -170,7 +178,9 @@ $F$, the relation $F$ is hypersmooth. If the $F_i^k$ are finite Borel equivalenc
 
 \begin{corollary}[Closure under increasing unions]\label{cor:endomorphism-union-closure}
 \uses{def:endomorphism-extension, def:e1, def:hyperfinite}
-\origin{\cite[Section~1.1]{LupiniHypersmooth2026}; \cite[Section~8, p.~215]{DJK1994}}
+\earliest{\cite[Section~8, p.~215]{DJK1994} for one direction of the last sentence: if the relations $E_0(E,T)$ are
+  hyperfinite, then so are the unions}
+\origin{\cite[Section~1.1, p.~3]{LupiniHypersmooth2026} for the equivalence of (1) and (2)}
 The following two statements are equivalent.
 \begin{enumerate}
 \item On every standard Borel space, the union of every increasing sequence of hypersmooth equivalence relations is hypersmooth.
@@ -208,7 +218,11 @@ $F$ in this class. This section shows that Borel subrelations of countable index
 
 \begin{lemma}[Invariant sets and maps of $E_0$]\label{lem:e0-invariant-maps}
 \uses{def:e0, def:ergodic, def:baire-property, def:standard-borel}
-\origin{\cite[Proposition~6.1.9, p.~136]{Gao2009}; \cite[Proposition~10.1.1, p.~224]{Gao2009}}
+\earliest{\cite[Theorem~4, p.~162]{Oxtoby1961} for item (1), as a law for the tail sets in products of Baire spaces}
+\earliest{\cite[Theorem~3.2, p.~37]{Hjorth2000} for item (2), for real functions that are invariant under an action of a Polish group with dense
+  orbits}
+\origin{\cite[Theorems~8.46 and~8.47, p.~55]{Kechris1995} for item (1); \cite[Proposition~10.1.1, p.~224]{Gao2009} for
+  item (2), for actions of Polish groups}
 \begin{enumerate}
 \item Every $E_0$-invariant set $A\subseteq2^{\mathbb{N}}$ with the Baire property is meagre or comeagre.
 \item Let $f\colon2^{\mathbb{N}}\to Y$ be a Borel map to a standard Borel space such that $x\mathrel{E_0}y$ implies $f(x)=f(y)$. Then $f$ is
@@ -235,7 +249,8 @@ For the invariant maps of actions of Polish groups compare Theorem~\ref{thm:inva
 
 \begin{lemma}[Subrelations of countable index of smooth relations]\label{lem:countable-index-smooth}
 \uses{def:smooth}
-\origin{\cite[proof of Lemma~1.3]{LupiniHypersmooth2026}}
+\origin{\cite[proof of Lemma~1.3, p.~4]{LupiniHypersmooth2026}}
+\otherhypotheses{\cite[Proposition~1.2.3, p.~356]{ConleyMiller2017} if all classes of $G$ are countable}
 Let $F\subseteq G$ be Borel equivalence relations on a standard Borel space $X$. If $G$ is smooth, and every class of $G$ is the union of
 countably many classes of $F$, then $F$ is smooth.
 \end{lemma}
@@ -254,7 +269,9 @@ is the union of two meagre sets, $C$ and its complement, which contradicts Theor
 
 \begin{lemma}[Subrelations of countable index of hypersmooth relations]\label{lem:countable-index-hypersmooth}
 \uses{def:e1}
-\origin{\cite[Lemma~1.3]{LupiniHypersmooth2026}}
+\origin{\cite[Lemma~1.3, p.~4]{LupiniHypersmooth2026}}
+\otherhypotheses{\cite[Proposition~5.2(1), p.~208]{DJK1994} if all classes of $G$ are countable, so that hypersmooth
+  means hyperfinite}
 Let $F\subseteq G$ be Borel equivalence relations on a standard Borel space $X$. If $G$ is hypersmooth, and every class of $G$ is the union
 of countably many classes of $F$, then $F$ is hypersmooth.
 \end{lemma}
@@ -270,7 +287,9 @@ countably many classes of $F_n$, and $F_n$ is smooth by Lemma~\ref{lem:countable
 
 \begin{corollary}[Hypersmoothness passes from unequal to equal iterates]\label{cor:unequal-iterates-hypersmooth}
 \uses{def:endomorphism-extension, def:e1}
-\origin{\cite[Section~1.1]{LupiniHypersmooth2026}}
+\origin{\cite[Section~1.1, p.~4]{LupiniHypersmooth2026}}
+\otherhypotheses{\cite[Section~8, p.~215]{DJK1994} if $E$ is hyperfinite, $T$ is countable-to-one, and $E_t(E,T)$ is
+  hyperfinite; then $E_0(E,T)$, which is contained in it, is hyperfinite as well}
 Let $T$ be a Borel endomorphism of a Borel equivalence relation $E$ on a standard Borel space. If $E_t(E,T)$ is hypersmooth, then
 $E_0(E,T)$ is hypersmooth.
 \end{corollary}
@@ -302,7 +321,8 @@ agree from some stage on.
 
 \begin{theorem}[The relation generated by a Borel map]\label{thm:tail-hypersmooth}
 \uses{def:endomorphism-extension, def:e1}
-\origin{\cite[Theorem~8.1, p.~214]{DJK1994}}
+\earliest{\cite[Theorem~8.1, p.~214]{DJK1994} for $E_t(T)$; the case of $E_0(T)$ is called clear there: it is the
+  increasing union of the smooth relations $T^n(x)=T^n(y)$}
 Let $T\colon X\to X$ be a Borel map of a standard Borel space. Then the equivalence relations $E_0(T)$ and $E_t(T)$ are hypersmooth.
 \end{theorem}
 
@@ -377,7 +397,9 @@ increasing sequence of the smooth relations $F_n$.
 
 \begin{corollary}[Countable-to-one maps]\label{cor:tail-hyperfinite}
 \uses{def:endomorphism-extension, def:hyperfinite}
-\origin{\cite[Corollary~8.2, p.~214]{DJK1994}; \cite[Section~7.7, p.~72]{Kechris2024}}
+\earliest{\cite[Section~6, p.~209]{DJK1994} for $E_0(T)$, and \cite[Corollary~8.2, p.~214]{DJK1994} for $E_t(T)$}
+\otherhypotheses{\cite[Corollary~13, p.~445]{ConnesFeldmanWeiss1981} for $E_t(T)$, up to a null set, if $T$ is a
+  nonsingular map of a measure space with countable fibres}
 Let $T\colon X\to X$ be a countable-to-one Borel map of a standard Borel space. Then $E_0(T)$ and $E_t(T)$ are hyperfinite.
 \end{corollary}
 
@@ -390,7 +412,8 @@ relations. They are hypersmooth by Theorem~\ref{thm:tail-hypersmooth}, and hence
 
 \begin{corollary}[Borel degrees of the shifts]\label{cor:tail-shifts}
 \uses{ex:shift-extensions, def:borel-reduction, def:e0, def:e1}
-\origin{\cite[Section~8, p.~214]{DJK1994}; \cite[Corollary~9.3, p.~216]{DJK1994}; \cite[Exercise~6.1.1, p.~137]{Gao2009}}
+\earliest{\cite[Section~6, p.~209, Theorem~7.1, p.~211, and Corollary~8.2, p.~214]{DJK1994} for item (1), where it is
+  taken as known that the two relations are not smooth; \cite[Section~8, p.~214]{DJK1994} for item (2)}
 Let $Y$ be a standard Borel space with at least two points, and let $S$ be the shift on $Y^{\mathbb{N}}$.
 \begin{enumerate}
 \item If $Y$ is countable, then $E_0(S)\sim_BE_t(S)\sim_BE_0$.
@@ -423,7 +446,11 @@ this is a means to show that a relation is not hypersmooth.
 
 \begin{definition}[Cocycles, potentials, and parity]\label{def:parity-cocycle}
 \uses{def:standard-borel}
-\origin{\cite[p.~5]{Wang2026}}
+\earliest{\cite[Definition~7.2, p.~251]{HjorthKechris1996}, with the two factors in the other order}
+\origin{\cite[p.~43]{Kechris2024}, in that order as well; \cite[p.~5]{Wang2026} for parity cocycles}
+\othername{for abelian groups, a cocycle on $E$ that has a potential on $E$ is called a \emph{coboundary} in
+  \cite[Section~5, p.~305]{FeldmanMoore1977}, up to null sets, and in \cite[Definition~4.5,
+  p.~9]{BursicsImolayKocsisLyonsVidnyanszky2026}}
 Let $E$ be a Borel equivalence relation on a standard Borel space $X$, and let $\Gamma$ be a countable group, with the $\sigma$-algebra of
 all its subsets. A \emph{Borel cocycle} on $E$ with values in $\Gamma$ is a Borel map $\delta\colon E\to\Gamma$ such that
 \[
@@ -437,7 +464,12 @@ parity cocycle by reduction modulo $2$.
 
 \begin{lemma}[Potentials on smooth and hypersmooth relations]\label{lem:parity-potentials}
 \uses{def:parity-cocycle, def:smooth, def:e1}
-\origin{\cite[Lemma~2.1, p.~5]{Wang2026}; \cite[Section~6.1]{LupiniHypersmooth2026}}
+\earliest{\cite[Lemma~2.1, p.~5]{Wang2026} for item (3)}
+\otherhypotheses{\cite[Section~6.1, pp.~18--19]{LupiniHypersmooth2026} for item (3), for one cocycle, which belongs to
+  the map $A(x)_n=x_{n+x_n}$ of infinite sets of natural numbers, by an argument that works for every parity cocycle;
+  \cite[Section~11, p.~31]{Wang2026} for items (1) and (2) with a countable abelian group, as a sketch;
+  \cite[Proposition~4.11, pp.~10--11]{BursicsImolayKocsisLyonsVidnyanszky2026} for item (1) with an abelian group, if
+  $F$ has a Borel transversal}
 Let $\delta$ be a Borel cocycle with values in a finite group $\Gamma$ on a Borel equivalence relation $E$ on a standard Borel space $X$.
 \begin{enumerate}
 \item If $F\subseteq E$ is a smooth equivalence relation on $X$, then $\delta$ has a Borel potential on $F$.
@@ -489,7 +521,11 @@ analogue for the extension of a relation by an endomorphism.
 
 \begin{proposition}[Displacement in the unequal-iterate extension]\label{prop:displacement-cocycle}
 \uses{def:endomorphism-extension, def:parity-cocycle, def:e0, def:e1}
-\origin{see also \cite[Lemma~2.3]{BursicsImolayKocsisLyonsVidnyanszky2026}}
+\otherhypotheses{\cite[Lemma~2.3, p.~3]{BursicsImolayKocsisLyonsVidnyanszky2026} and \cite[Section~2, p.~4]{Wang2026}
+  for item (1), for the relation generated by maps that commute freely, with values in $\mathbb{Z}^d$;
+  \cite[Section~3, p.~7]{Wang2026} for item (2), for the relation that two commuting shifts generate;
+  \cite[Section~6.1, pp.~18--19]{LupiniHypersmooth2026} for both items, if $T$ is the shift of the infinite sets of
+  natural numbers, and $x\mathrel{E}y$ means that $A^r(x)=A^r(y)$ for some $r$, where $A(x)_n=x_{n+x_n}$}
 Let $T$ be a Borel endomorphism of a Borel equivalence relation $E$ on a standard Borel space $X$. Suppose that, for all $x\in X$ and all
 $n\neq m$ in $\mathbb{N}$, the points $T^n(x)$ and $T^m(x)$ are not $E$-equivalent.
 \begin{enumerate}
@@ -507,6 +543,8 @@ $n\neq m$ in $\mathbb{N}$, the points $T^n(x)$ and $T^m(x)$ are not $E$-equivale
 
 \begin{proof}
 \uses{lem:parity-potentials, prop:endomorphism-extension-basic, def:parity-cocycle, def:e0}
+\source{\cite[Lemma~2.3, p.~3]{BursicsImolayKocsisLyonsVidnyanszky2026}; \cite[Lemma~2.1, p.~5]{Wang2026};
+  \cite[Section~6.1, pp.~18--19]{LupiniHypersmooth2026}}
 (1) Let $T^n(x)\mathrel{E}T^m(y)$ and $T^{n'}(x)\mathrel{E}T^{m'}(y)$. Apply $T^{m'}$ to the first relation and $T^m$ to the second. This
 gives
 \[
@@ -528,7 +566,8 @@ are iterated extensions, and they show that the unequal-iterate extension of a h
 
 \begin{proposition}[Commuting maps]\label{prop:commuting-maps-extension}
 \uses{def:quadrant-common-future, def:endomorphism-extension}
-\origin{\cite[Section~1.2]{LupiniHypersmooth2026}}
+\origin{\cite[Section~1.2, p.~4]{LupiniHypersmooth2026} for two maps, as a sketch; for more maps the calculation is
+  the same, with exponents in $\mathbb{N}^d$}
 Let $d\geq1$, and let $T_1,\dots,T_{d+1}$ be commuting Borel maps of a standard Borel space $X$ into itself. Let $E$ and $E'$ be the
 common-future relations of $(T_1,\dots,T_d)$ and of $(T_1,\dots,T_{d+1})$. Then $T_{d+1}$ is a Borel endomorphism of $E$, and
 $E'=E_t(E,T_{d+1})$. For $d=1$ one has $E=E_t(T_1)$.
@@ -544,7 +583,9 @@ $x\mathrel{E'}y$. The last assertion is the definition of $E_t(T_1)$.
 
 \begin{example}[Two commuting shifts]\label{ex:commuting-maps-extension}
 \uses{prop:commuting-maps-extension, thm:tail-hypersmooth, thm:planar-antidiagonal-shifts, def:quadrant-common-future, def:endomorphism-extension, def:e1}
-\origin{\cite[Theorem~1.1, p.~2]{Wang2026}; \cite[Section~1.2]{LupiniHypersmooth2026}}
+\earliest{\cite[Theorem~1.1, p.~2, and its proof in Section~3, pp.~6--8]{Wang2026} for the relation that the two maps
+  generate}
+\origin{\cite[Section~1.2, pp.~4--5]{LupiniHypersmooth2026} for the form with an extension}
 There are a hypersmooth equivalence relation $E$ on a Polish space and a continuous endomorphism $T$ of $E$ such that $E_t(E,T)$ is not
 hypersmooth. Let $X$ be the space of the arrays $x_s$ of Theorem~\ref{thm:planar-antidiagonal-shifts}, let $T_1$ and $T_2$ be its coordinate
 shifts, which commute and are continuous, and let $E=E_t(T_1)$ and $T=T_2$. The space $X$ is Polish, since it is homeomorphic to the closed
@@ -558,7 +599,7 @@ potentials to a relation on increasing sequences.
 
 \begin{proposition}[Automorphisms and unequal iterates]\label{prop:automorphism-unequal-iterates}
 \uses{def:endomorphism-extension, def:e1}
-\origin{\cite[Section~5]{LupiniHypersmooth2026}}
+\origin{\cite[Section~5, pp.~17--18]{LupiniHypersmooth2026}}
 There are a Polish space $X$, a hypersmooth equivalence relation $E$ on $X$, and a homeomorphism $V$ of $X$ onto itself such that
 $x\mathrel{E}y$ if and only if $V(x)\mathrel{E}V(y)$ for all $x,y\in X$, and such that $E_0(E,V)=E$ is hypersmooth, but $E_t(E,V)$ is not
 hypersmooth.
@@ -616,46 +657,77 @@ Corollary~\ref{cor:homeomorphism-union}.
 
 \history
 
-In ergodic theory, Connes, Feldman, and Weiss proved in 1981 that the tail relation of a nonsingular endomorphism of a measure space with
-countable fibres is hyperfinite up to a null set, and note that Vershik had stated this theorem \cite[Corollary~13,
-p.~445]{ConnesFeldmanWeiss1981}. They deduce it from a result on extensions: if a hyperfinite relation with countable classes, on a measure
-space, is preserved by a nonsingular countable-to-one map, then its extension at unequal iterates is hyperfinite \cite[Corollary~12,
-pp.~444--445]{ConnesFeldmanWeiss1981}. Dougherty, Jackson, and Kechris introduced hypersmooth relations in the Borel setting in 1994 and
-proved Theorem~\ref{thm:tail-hypersmooth}, with no measure and no condition on the map, and Corollary~\ref{cor:tail-hyperfinite}
-\cite[Theorem~8.1 and Corollary~8.2, p.~214]{DJK1994}. They reduce tail equivalence on sequences of points of Cantor space to $E_1$ by means
-of the least pattern that occurs infinitely often, and the proof on this page arranges their argument so that the smooth relations appear
-directly.
+In ergodic theory, Connes, Feldman, and Weiss proved in 1981 that the tail relation of a nonsingular
+endomorphism of a measure space with countable fibres is hyperfinite up to a null set, and note that Vershik
+had stated this theorem \cite[Corollary~13, p.~445]{ConnesFeldmanWeiss1981}. They deduce it from a result on
+extensions: if a hyperfinite relation with countable classes, on a measure space, is preserved by a
+nonsingular countable-to-one map, then its extension at unequal iterates is hyperfinite \cite[Corollary~12,
+pp.~444--445]{ConnesFeldmanWeiss1981}. Dougherty, Jackson, and Kechris introduced hypersmooth relations in
+the Borel setting in 1994 and proved Theorem~\ref{thm:tail-hypersmooth}, with no measure and no condition on
+the map, and Corollary~\ref{cor:tail-hyperfinite} \cite[Section~6, p.~209, and Theorem~8.1 and
+Corollary~8.2, p.~214]{DJK1994}. They reduce tail equivalence on sequences of points of Cantor space to
+$E_1$ by means of the least pattern that occurs infinitely often, and the proof on this page arranges their
+argument so that the smooth relations appear directly.
 
-The paper of 1994 also contains the extension of a relation by an endomorphism. Its authors asked whether the extension of a hypersmooth
-relation at unequal iterates is always hypersmooth, and whether that of a hyperfinite relation by a countable-to-one map is hyperfinite.
-They showed that a positive answer to the second question would imply that increasing unions of hyperfinite relations are hyperfinite, by
-the construction of Proposition~\ref{prop:endomorphism-union}(2) \cite[pp.~214--215]{DJK1994}. Kechris and Louveau asked in 1997 whether
-increasing unions of hypersmooth relations are hypersmooth \cite[Problem~1.2, p.~219]{KechrisLouveau1997}, and they give the relations
-$E_0(T)$ and $E_t(T)$ as examples of hypersmooth relations \cite[p.~220]{KechrisLouveau1997}. Gao's book of 2009 has as an exercise that
-tail equivalence of binary sequences is not smooth \cite[Exercise~6.1.1, p.~137]{Gao2009}, and it contains the two parts of
-Lemma~\ref{lem:e0-invariant-maps} for groups of homeomorphisms and for Polish group actions \cite[Propositions~6.1.9 and~10.1.1, pp.~136
-and~224]{Gao2009}. The notation $E_0(E,T)$ and $E_t(E,T)$ is that of Kechris's book, where the two questions are stated for both extensions
-\cite[Problem~7.39, p.~72]{Kechris2024}. The question about hyperfinite relations and the question whether increasing unions of hyperfinite
-relations are hyperfinite are listed there as open \cite[Problems~7.24 and~7.39]{Kechris2024}.
+The paper of 1994 also contains the extension of a relation by an endomorphism. Its authors asked whether
+the extension of a hypersmooth relation at unequal iterates is always hypersmooth, and whether that of a
+hyperfinite relation by a countable-to-one map is hyperfinite. They showed that a positive answer to the
+second question would imply that increasing unions of hyperfinite relations are hyperfinite, by the
+construction of Proposition~\ref{prop:endomorphism-union}(2), and that all actions of countable abelian
+groups generate hyperfinite relations, because the relation of a finitely generated one arises by such
+extensions, one generator at a time \cite[pp.~214--215]{DJK1994}. Kechris and Louveau asked in 1997 whether
+increasing unions of hypersmooth relations are hypersmooth \cite[Problem~1.2, p.~219]{KechrisLouveau1997},
+and they give the relations $E_0(T)$ and $E_t(T)$ as examples of hypersmooth relations
+\cite[p.~220]{KechrisLouveau1997}. Gao's book of 2009 has as an exercise that tail equivalence of binary
+sequences is not smooth \cite[Exercise~6.1.1, p.~137]{Gao2009}. The notation $E_0(E,T)$ and $E_t(E,T)$ is
+that of Kechris's book, where the two questions are stated for both extensions \cite[Problem~7.39,
+p.~72]{Kechris2024}. The question about hyperfinite relations and the question whether increasing unions of
+hyperfinite relations are hyperfinite are listed there as open \cite[Problems~7.24 and~7.39]{Kechris2024}.
 
-The hypersmooth questions were answered in the negative in December 2026, in preprints that have not been refereed. Wang
-\cite[Theorem~1.1]{Wang2026} and, independently, Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky
-\cite[Theorem~1.1]{BursicsImolayKocsisLyonsVidnyanszky2026} constructed two commuting maps that generate a relation which is not
-hypersmooth. As in Example~\ref{ex:commuting-maps-extension}, this settles the case of unequal iterates. Lupini treated equal iterates, and
-with them increasing unions \cite{LupiniHypersmooth2026}. The equivalence of the two questions in the form of
-Corollary~\ref{cor:endomorphism-union-closure}, Lemma~\ref{lem:countable-index-hypersmooth} on subrelations of countable index
-\cite[Lemma~1.3]{LupiniHypersmooth2026}, and Proposition~\ref{prop:automorphism-unequal-iterates}, which rests on Wang's construction, are
-taken from Lupini's preprint.
+The two parts of Lemma~\ref{lem:e0-invariant-maps} are cases of general facts. In 1961 Oxtoby proved that,
+in a product of Baire spaces with countable pseudo-bases, a set with the Baire property is meagre or
+comeagre if membership in it does not change when finitely many coordinates are changed \cite[Theorem~4,
+p.~162]{Oxtoby1961}. Kechris's book of 1995 proves this law for sequences of second countable Baire spaces,
+and another one for a Baire space with a group of homeomorphisms that can move every nonempty open set so
+that it meets any other one: an invariant set with the Baire property is then meagre or comeagre
+\cite[Theorems~8.46 and~8.47, p.~55]{Kechris1995}. Hjorth's book of 2000 contains, as a classical theorem,
+that a real function with the Baire property that is invariant under an action of a Polish group with dense
+orbits is constant on a comeagre set \cite[Theorem~3.2, p.~37]{Hjorth2000}. Gao's book has both parts as
+well; for the first one, the step from a dense orbit to the sets with the Baire property is an exercise
+there \cite[Propositions~6.1.9 and~10.1.1, pp.~136 and~224, and Exercise~3.3.2, p.~84]{Gao2009}.
 
-The argument by parity follows Wang, who proved Lemma~\ref{lem:parity-potentials} for the group with two elements by the dichotomy of
-Harrington, Kechris, and Louveau (Theorem~\ref{thm:hkl}) and noted a version for countable abelian groups \cite[Lemma~2.1, p.~5, and
-Section~11, p.~31]{Wang2026}. The proof for an arbitrary finite group is the same. Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky place such
-cocycles in a cohomology theory for Borel equivalence relations, and they define the displacement cocycle of two freely commuting maps, of
-which Proposition~\ref{prop:displacement-cocycle} is a variant \cite[Lemma~2.3 and Section~4]{BursicsImolayKocsisLyonsVidnyanszky2026}.
+The hypersmooth questions were answered in the negative in December 2026, in preprints that have not been
+refereed. Wang \cite[Theorem~1.1]{Wang2026} and, independently, Bursics, Imolay-Kocsis, Lyons, and
+Vidnyánszky \cite[Theorem~1.1]{BursicsImolayKocsisLyonsVidnyanszky2026} constructed two commuting maps that
+generate a relation which is not hypersmooth. As in Example~\ref{ex:commuting-maps-extension}, this settles
+the case of unequal iterates. Lupini treated equal iterates, and with them increasing unions
+\cite{LupiniHypersmooth2026}. The equivalence of the two questions in the form of
+Corollary~\ref{cor:endomorphism-union-closure}, Lemma~\ref{lem:countable-index-hypersmooth} on subrelations
+of countable index \cite[Lemma~1.3]{LupiniHypersmooth2026}, and
+Proposition~\ref{prop:automorphism-unequal-iterates}, which rests on Wang's construction, are taken from
+Lupini's preprint. For relations with countable classes the two lemmas on subrelations are older: Dougherty,
+Jackson, and Kechris note that a Borel subrelation of a hyperfinite relation is hyperfinite
+\cite[Proposition~5.2(1), p.~208]{DJK1994}, and Conley and Miller prove that a Borel subrelation of a smooth
+relation with countable classes is smooth \cite[Proposition~1.2.3, p.~356]{ConleyMiller2017}.
+
+Feldman and Moore studied cocycles on equivalence relations in 1977, for relations with countable classes on
+a measure space and up to null sets, and their coboundaries are the cocycles that have a potential
+\cite[Section~5, pp.~304--305]{FeldmanMoore1977}. Hjorth and Kechris defined the cocycles of an arbitrary
+equivalence relation in 1996 \cite[Definition~7.2, p.~251]{HjorthKechris1996}, with the two factors in the
+other order, as in Kechris's book \cite[p.~43]{Kechris2024}. The argument by parity follows Wang, who proved
+Lemma~\ref{lem:parity-potentials} for the group with two elements by the dichotomy of Harrington, Kechris,
+and Louveau (Theorem~\ref{thm:hkl}) and noted a version for countable abelian groups \cite[Lemma~2.1, p.~5,
+and Section~11, p.~31]{Wang2026}. The proof for an arbitrary finite group is the same. Bursics,
+Imolay-Kocsis, Lyons, and Vidnyánszky place such cocycles in a cohomology theory for Borel equivalence
+relations, and they define the displacement cocycle of two freely commuting maps, of which
+Proposition~\ref{prop:displacement-cocycle} is a variant \cite[Lemma~2.3 and
+Section~4]{BursicsImolayKocsisLyonsVidnyanszky2026}.
 
 % formalisation-note
 
-The formalisation link on this page points to Tau Ceti: the file \nolinkurl{TauCeti/SetTheory/Descriptive/EZero.lean} (by the Tau Ceti
-contributors) proves the first part of Lemma~\ref{lem:e0-invariant-maps}. Smooth equivalence relations are defined in
-\nolinkurl{TauCeti/SetTheory/Descriptive/BorelReducibility.lean}. Hypersmooth relations and the extensions of a relation by an endomorphism
-are treated neither there nor in Mathlib, so the other statements of this page have no links.
+The formalisation link on this page points to Tau Ceti: the file
+\nolinkurl{TauCeti/SetTheory/Descriptive/EZero.lean} (by the Tau Ceti contributors) proves the first part of
+Lemma~\ref{lem:e0-invariant-maps}. Smooth equivalence relations are defined in
+\nolinkurl{TauCeti/SetTheory/Descriptive/BorelReducibility.lean}. Hypersmooth relations and the extensions
+of a relation by an endomorphism are treated neither there nor in Mathlib, so the other statements of this
+page have no links.

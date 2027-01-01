@@ -34,7 +34,14 @@ $T^0$ is the identity.
 
 \begin{definition}[Shift, internal maps, and shift-commuting maps]\label{def:shift-commuting-map}
 \uses{def:cube-infinite-subsets, def:e0}
-\origin{\cite[Examples~8.1 and~8.3, p.~19]{BursicsImolayKocsisLyonsVidnyanszky2026}; \cite[Sections~1.2 and~6.2]{LupiniHypersmooth2026}}
+\earliest{\cite[Example~3.2, p.~10]{KechrisSoleckiTodorcevic1999} for the shift, on strictly increasing sequences}
+\earliest{\cite[Theorem~1.4, p.~228, and Lemma~4.2, pp.~237--240]{TodorcevicVidnyanszky2021} for maps that commute with the shift, between
+  Borel sets of infinite sets, without a definition}
+\origin{\cite[p.~226]{TodorcevicVidnyanszky2021} for the shift on sets;
+  \cite[Section~2.1, p.~2, and Example~3.3, p.~6]{BursicsImolayKocsisLyonsVidnyanszky2026} for maps that commute;
+  \cite[Section~6, p.~18, and Section~6.2, p.~20]{LupiniHypersmooth2026} for items (3) and (4)}
+\othername{maps that commute with the shift are called \emph{shift-invariant} in \cite[Theorem~1.4,
+  p.~228]{TodorcevicVidnyanszky2021}}
 Let $M\subseteq\mathbb{N}$ be infinite.
 \begin{enumerate}
 \item The \emph{shift} $S\colon[M]^\omega\to[M]^\omega$ deletes the least element: $S(x)=x\setminus\{x_0\}$. So $S^a(x)_n=x_{a+n}$ for all
@@ -48,7 +55,8 @@ Let $M\subseteq\mathbb{N}$ be infinite.
 
 \begin{proposition}[The shift and eventual equality]\label{prop:shift-and-eventual-equality}
 \uses{def:shift-commuting-map, def:cube-infinite-subsets, def:endomorphism-extension, def:e0, def:e1, def:borel-hierarchy, def:borel-reduction}
-\origin{\cite[Sections~1.2 and~6]{LupiniHypersmooth2026}}
+\origin{\cite[proof of Theorem~1.4, p.~23]{LupiniHypersmooth2026} for item (3), and
+  \cite[proof of Proposition~1.6, p.~7]{LupiniHypersmooth2026} for item (4), both as sketches}
 Let $M\subseteq\mathbb{N}$ be infinite, with the elements $m_0<m_1<m_2<\cdots$.
 \begin{enumerate}
 \item The shift $S\colon[M]^\omega\to[M]^\omega$ is continuous. If $y\subseteq x$, then $S(y)\subseteq S(x)$, for all $x,y\in[M]^\omega$. If
@@ -95,7 +103,8 @@ before the least element of $V(x)$.
 
 \begin{proposition}[Internal maps that commute with the shift]\label{prop:internal-shift-commuting-maps}
 \uses{def:shift-commuting-map, def:cube-infinite-subsets, def:borel-sets}
-\origin{\cite[Example~8.3, p.~19]{BursicsImolayKocsisLyonsVidnyanszky2026}; \cite[Sections~1.2 and~7]{LupiniHypersmooth2026}}
+\origin{\cite[Section~1.2, p.~6]{LupiniHypersmooth2026} for item (5), and \cite[Section~7,
+  p.~25]{LupiniHypersmooth2026} for the formula in item (2)}
 Let $M\subseteq\mathbb{N}$ be infinite.
 \begin{enumerate}
 \item Let $p\colon[M]^\omega\to\mathbb{N}$ be a Borel map with $p(x)\leq p(S(x))$ for all $x$. Then
@@ -151,7 +160,9 @@ $S^a(y)=S^b(y)$, and $a=b$ by Proposition~\ref{prop:shift-and-eventual-equality}
 
 \begin{example}[Steps given by the elements]\label{ex:successor-jump-map}
 \uses{def:shift-commuting-map, prop:internal-shift-commuting-maps, prop:shift-and-eventual-equality, def:e0, def:endomorphism-extension}
-\origin{\cite[Example~8.1 and Proposition~8.2, p.~19]{BursicsImolayKocsisLyonsVidnyanszky2026}; \cite[Section~1.2]{LupiniHypersmooth2026}}
+\earliest{\cite[Example~3.3, p.~6, and Proposition~8.2, p.~19]{BursicsImolayKocsisLyonsVidnyanszky2026} for the map
+  $A$, and that it commutes with the shift}
+\origin{\cite[Section~1.2, p.~5]{LupiniHypersmooth2026} for the extension to $2^{\mathbb{N}}$}
 Let $\varphi\colon\mathbb{N}\to\mathbb{N}$ be a nondecreasing unbounded function. The function $p(x)=\varphi(x_0)$ on $[\mathbb{N}]^\omega$ is
 continuous, and $p(x)\leq p(S(x))$. So by Proposition~\ref{prop:internal-shift-commuting-maps} the map
 $V\colon[\mathbb{N}]^\omega\to[\mathbb{N}]^\omega$ with
@@ -184,7 +195,10 @@ of the map. If it will, one takes the next element of $y$, and otherwise one tak
 
 \begin{lemma}[Continuous right inverses]\label{lem:jump-sections}
 \uses{def:shift-commuting-map, def:cube-infinite-subsets, def:borel-sets}
-\origin{\cite[Lemma~6.1, end of Section~6.3, and proof of Theorem~1.5 in Section~7]{LupiniHypersmooth2026}}
+\otherhypotheses{\cite[Section~7, p.~25]{LupiniHypersmooth2026} without the parameter $c$, for maps such that
+  $V(x)\subseteq S(x)$ for all $x$ and $x\mapsto\min V(x)$ separates first elements; \cite[Lemma~6.1, p.~19, and
+  Section~6, p.~24]{LupiniHypersmooth2026} for the map $A(x)_n=x_{n+x_n}$, with fibres that have the cardinality of
+  the continuum}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $V\colon[M]^\omega\to[M]^\omega$ be a Borel internal map that commutes with the shift.
 \begin{enumerate}
 \item There are an infinite set $Q\subseteq M$ and a continuous map $L\colon[Q]^\omega\times2^{\mathbb{N}}\to[M]^\omega$ such that
@@ -269,7 +283,8 @@ such a set $N$; the notation for the set is then kept.
 
 \begin{definition}[Differences along the shift]\label{def:shift-difference}
 \uses{def:shift-commuting-map, def:cube-infinite-subsets}
-\origin{\cite[Section~6.2]{LupiniHypersmooth2026}}
+\origin{\cite[Section~6.2, p.~20]{LupiniHypersmooth2026}, where the functions of item (3) are said to distinguish
+  first letters}
 Let $M\subseteq\mathbb{N}$ be infinite.
 \begin{enumerate}
 \item For a map $G\colon[M]^\omega\to\mathcal{P}(\mathbb{N})$ let $\partial G\colon[M]^\omega\to\mathcal{P}(\mathbb{N})$ be the map
@@ -294,7 +309,8 @@ equality, is a finite Borel colouring.
 
 \begin{lemma}[Removing powers of the shift]\label{lem:shift-commuting-thinning}
 \uses{def:shift-commuting-map, def:shift-difference, def:borel-sets}
-\origin{\cite[proof of Theorem~1.5 in Section~7]{LupiniHypersmooth2026}}
+\otherhypotheses{\cite[Section~7, pp.~24--25]{LupiniHypersmooth2026} if $x\setminus V(x)$ is infinite for every $x$;
+  then condition (2) holds}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $V\colon[M]^\omega\to[M]^\omega$ be a Borel internal map that commutes with the shift. There
 are an infinite set $N\subseteq M$, a number $j\in\mathbb{N}$, and a Borel internal map $W\colon[N]^\omega\to[N]^\omega$ that commutes with
 the shift, such that
@@ -367,7 +383,7 @@ the rank of a well-founded tree that is attached to $F$.
 
 \begin{lemma}[Normal form of finite internal maps]\label{lem:internal-normal-form}
 \uses{def:shift-commuting-map, def:shift-difference, def:borel-sets}
-\origin{\cite[Lemma~6.3]{LupiniHypersmooth2026}}
+\origin{\cite[Lemma~6.3, pp.~20--22]{LupiniHypersmooth2026}}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $F\colon[M]^\omega\to\mathcal{P}(\mathbb{N})$ be a Borel internal map all of whose values are
 finite. There are an infinite set $N\subseteq M$ and a Borel internal map $G\colon[N]^\omega\to\mathcal{P}(\mathbb{N})$ with finite values such
 that the map $K$ on $[N]^\omega$ with $K(x)=F(x)\triangle\partial G(x)$ has one of the following two properties.
@@ -500,7 +516,8 @@ $G=g\triangle u\triangle u'$. This proves the claim for $\alpha$.
 
 \begin{lemma}[Equal greatest elements]\label{lem:compare-maxima}
 \uses{def:shift-commuting-map, def:shift-difference, def:e0, def:borel-sets}
-\origin{\cite[Lemma~6.4]{LupiniHypersmooth2026}}
+\origin{\cite[Lemma~6.4, p.~22]{LupiniHypersmooth2026} for the map $A(x)_n=x_{n+x_n}$, and \cite[Section~7,
+  p.~26]{LupiniHypersmooth2026} for the other maps}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $W\colon[M]^\omega\to[M]^\omega$ be a Borel internal map that commutes with the shift, such
 that $x\mapsto\min W(x)$ separates first elements. Let $D,E\colon[M]^\omega\to\mathcal{P}(\mathbb{N})$ be Borel internal maps such that for all
 $x\in[M]^\omega$ the sets $\partial D(x)$ and $\partial E(x)$ are finite and not empty, and such that the functions
@@ -546,7 +563,9 @@ functions of one variable (Lemma~\ref{lem:parity-potentials}), and the Galvin--P
 
 \begin{lemma}[Displacement at equal iterates]\label{lem:shift-displacement}
 \uses{def:shift-commuting-map, def:endomorphism-extension, def:parity-cocycle, def:e1}
-\origin{\cite[Section~6.1]{LupiniHypersmooth2026}}
+\otherhypotheses{\cite[Section~6.1, pp.~18--19, and Section~7, p.~25]{LupiniHypersmooth2026} for the map
+  $A(x)_n=x_{n+x_n}$, and for internal maps such that $V(x)\subseteq S(x)$ for all $x$ and $x\mapsto\min V(x)$
+  separates first elements, by an argument that uses only that the maps commute with the shift}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $V\colon[M]^\omega\to[M]^\omega$ be a Borel map that commutes with the shift.
 \begin{enumerate}
 \item If $x\mathrel{E_0(E_0,V)}y$, then the difference $a-b$ is the same for all $a,b,r\in\mathbb{N}$ with $S^a(V^r(x))=S^b(V^r(y))$. Call it
@@ -582,7 +601,9 @@ $E_0(E_0,V)$ is Borel by Propositions~\ref{prop:endomorphism-extension-basic}(3)
 
 \begin{lemma}[Sets of marks on a hypersmooth relation]\label{lem:shift-marks}
 \uses{def:shift-commuting-map, def:endomorphism-extension, def:e0, def:e1, def:borel-sets}
-\origin{\cite[Lemma~6.2]{LupiniHypersmooth2026}}
+\otherhypotheses{\cite[Lemma~6.2, pp.~19--20]{LupiniHypersmooth2026} for the map $A(x)_n=x_{n+x_n}$, and
+  \cite[Section~7, pp.~25--26]{LupiniHypersmooth2026} for maps such that $V(x)\subseteq S(x)$ for all $x$ and
+  $x\mapsto\min V(x)$ separates first elements}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $V\colon[M]^\omega\to[M]^\omega$ be a Borel internal map that commutes with the shift. Suppose
 that the relation $E_0(E_0,V)$ on $[M]^\omega$ is hypersmooth. Then there are infinite sets $M\supseteq U_0\supseteq U_1\supseteq\cdots$ such that
 $U_i\setminus U_{i+1}$ is finite for every $i$, and Borel internal maps $D_i\colon[U_i]^\omega\to\mathcal{P}(\mathbb{N})$, for $i\in\mathbb{N}$, with
@@ -651,7 +672,10 @@ infinite $L'\subseteq L$. This is a contradiction, since $L'$ and $S(L')$ belong
 \begin{theorem}[Extensions of eventual equality by shift-commuting maps]\label{thm:shift-commuting-maps}
 \uses{def:shift-commuting-map, def:cube-infinite-subsets, def:endomorphism-extension, def:e0, def:e1, def:borel-reduction,
   def:borel-hierarchy}
-\origin{\cite[Theorem~1.5]{LupiniHypersmooth2026}}
+\earliest{\cite[Corollary~5.6, p.~14]{BursicsImolayKocsisLyonsVidnyanszky2026} for $E_t(E_0,V)$ in item (1), as a theorem on internal maps that
+  commute freely, applied to $V$ and the shift}
+\earliest{\cite[Theorem~1.5, p.~6, and its proof in Section~7, pp.~24--27]{LupiniHypersmooth2026} for the other assertions, without the last
+  sentence of item (2), on the cardinality of the classes}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $V\colon[M]^\omega\to[M]^\omega$ be a Borel map that commutes with the shift, such that
 $V(x)\subseteq x$ and $x\setminus V(x)$ is infinite for every $x\in[M]^\omega$. For $r\in\mathbb{N}$ let
 \[
@@ -753,7 +777,10 @@ Proposition~\ref{prop:commuting-maps-extension}.
 
 \begin{corollary}[The map with $A(x)_n=x_{n+x_n}$]\label{cor:successor-jump-extensions}
 \uses{ex:successor-jump-map, def:cube-infinite-subsets, def:endomorphism-extension, def:e0, def:e1, def:borel-reduction, def:borel-hierarchy}
-\origin{\cite[Theorem~1.4 and Section~1.2]{LupiniHypersmooth2026}}
+\earliest{\cite[Corollary~5.6, p.~14, and Proposition~8.2, p.~19]{BursicsImolayKocsisLyonsVidnyanszky2026} for $E_t(E_0,A)$ in item (1), that it is
+  not hypersmooth}
+\earliest{\cite[Theorem~1.4, p.~5, and its proof, p.~23]{LupiniHypersmooth2026} for the other assertions of item (1)}
+\origin{\cite[Section~1.2, p.~5, and Section~6, p.~24]{LupiniHypersmooth2026} for item (2), as a sketch}
 Let $A\colon[\mathbb{N}]^\omega\to[\mathbb{N}]^\omega$ and $\widehat{A}\colon2^{\mathbb{N}}\to2^{\mathbb{N}}$ be the maps of
 Example~\ref{ex:successor-jump-map}.
 \begin{enumerate}
@@ -791,7 +818,8 @@ hypersmooth. That map is open and onto, and the map $\widehat{A}$ is not onto, b
 
 \begin{corollary}[Dichotomy for internal maps]\label{cor:subcube-dichotomy}
 \uses{def:shift-commuting-map, def:cube-infinite-subsets, def:endomorphism-extension, def:e0, def:e1}
-\origin{\cite[Corollary~7.1]{LupiniHypersmooth2026}}
+\origin{\cite[Corollary~7.1, p.~27]{LupiniHypersmooth2026}, without the assertion in item (1) that $V$ is a power of
+  the shift}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $V\colon[M]^\omega\to[M]^\omega$ be a Borel map that commutes with the shift, with
 $V(x)\subseteq x$ for all $x$. Then there is an infinite set $L\subseteq M$ such that exactly one of the following two statements holds.
 \begin{enumerate}
@@ -821,7 +849,7 @@ It holds for maps that commute with the shift, internal or not.
 \begin{proposition}[Hypersmoothness almost everywhere and on $\sigma$-compact sets]\label{prop:shift-commuting-conull}
 \uses{def:shift-commuting-map, def:cube-infinite-subsets, def:endomorphism-extension, def:e0, def:e1, def:probability-space,
   def:sigma-compact}
-\origin{\cite[Proposition~1.6]{LupiniHypersmooth2026}}
+\origin{\cite[Proposition~1.6, p.~7]{LupiniHypersmooth2026}}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $V\colon[M]^\omega\to[M]^\omega$ be a Borel map that commutes with the shift.
 \begin{enumerate}
 \item For every Borel probability measure $\mu$ on $[M]^\omega$ there is a Borel set $Z\subseteq[M]^\omega$ with $\mu(Z)=1$ that is a union of
@@ -878,34 +906,57 @@ Proposition~\ref{prop:union-conull-hypersmooth}.
 
 \history
 
-The questions behind this page are older than its results. Dougherty, Jackson, and Kechris asked in 1994 whether the extension of a hypersmooth
-relation by a Borel endomorphism at unequal iterates is hypersmooth \cite[Section~8, pp.~214--215]{DJK1994}, and Kechris and Louveau asked in 1997 whether
-the union of an increasing sequence of hypersmooth relations is hypersmooth \cite[Problem~1.2, p.~219]{KechrisLouveau1997}. Kechris's book states
-the first question for both extensions \cite[Problem~7.39, p.~72]{Kechris2024}. The main tool of this page, the theorem on Borel colourings of the
-infinite sets of natural numbers, was proved by Galvin and Prikry in 1973 \cite[Theorem~2, p.~195]{GalvinPrikry1973}.
+The questions behind this page are older than its results. Dougherty, Jackson, and Kechris asked in 1994
+whether the extension of a hypersmooth relation by a Borel endomorphism at unequal iterates is hypersmooth
+\cite[Section~8, pp.~214--215]{DJK1994}, and Kechris and Louveau asked in 1997 whether the union of an
+increasing sequence of hypersmooth relations is hypersmooth \cite[Problem~1.2, p.~219]{KechrisLouveau1997}.
+Kechris's book states the first question for both extensions \cite[Problem~7.39, p.~72]{Kechris2024}. The
+main tool of this page, the theorem on Borel colourings of the infinite sets of natural numbers, was proved
+by Galvin and Prikry in 1973 \cite[Theorem~2, p.~195]{GalvinPrikry1973}. It implies that the graph that
+joins each strictly increasing sequence of natural numbers to its shift has no Borel colouring with finitely
+many colours. Kechris, Solecki, and Todorcevic prove this in their paper of 1999. They write that it seems
+to be a folklore result, and that the earliest explicit proof that they found is in a paper of
+Ne\v{s}et\v{r}il and R\"odl of 1985 \cite{NesetrilRodl1985} \cite[Example~3.2,
+p.~10]{KechrisSoleckiTodorcevic1999}.
 
-The answers date from December 2026, and they are contained in preprints that have not been refereed. Wang found two
-commuting maps, on a space of arrays made from infinite sets of natural numbers, that generate a relation which is not hypersmooth
-\cite[Theorem~1.1]{Wang2026}. Independently, Bursics, Imolay-Kocsis, Lyons, and
-Vidnyánszky introduced the map $A$ \cite[Examples~3.3 and~8.1, pp.~6 and~19]{BursicsImolayKocsisLyonsVidnyanszky2026} and considered families of
-commuting internal Borel maps of the space of infinite sets \cite[Sections~5 and~8]{BursicsImolayKocsisLyonsVidnyanszky2026}. They show that $A$ and the shift commute freely, in the sense of
-Proposition~\ref{prop:internal-shift-commuting-maps}(5), and they state the form of all internal maps that commute freely with the shift
-\cite[Proposition~8.2 and Example~8.3, p.~19]{BursicsImolayKocsisLyonsVidnyanszky2026}. By a theorem of theirs, two freely commuting internal Borel maps
-generate a relation that is not hypersmooth \cite[Corollary~5.6, p.~14]{BursicsImolayKocsisLyonsVidnyanszky2026}. If one of the two maps is the
-shift, this is the part of Theorem~\ref{thm:shift-commuting-maps}(1) that concerns unequal iterates. The proofs in both
-preprints use the Galvin--Prikry theorem, and those of Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky also use a cohomology theory for Borel
-equivalence relations.
+Maps that commute with the shift were studied before, under the name of shift-invariant maps. Di Prisco and
+Todorcevic published canonical forms for them in 2006 \cite{DiPriscoTodorcevic2006}. As Vidnyánszky reports
+in the slides of a talk of 2025, they proved that every Borel homomorphism of the graph of the shift into
+itself is given, on the infinite subsets of some infinite set, by a function of finite initial segments
+\cite[p.~34]{Vidnyanszky2025}. Todorcevic and Vidnyánszky used such maps in 2021 to pass from Borel sets to
+closed sets without a change of the Borel chromatic number \cite[Theorem~1.4,
+p.~228]{TodorcevicVidnyanszky2021}.
 
-The results of this page on equal iterates are due to Lupini, in a preprint of 25 December 2026 that has not been refereed \cite{LupiniHypersmooth2026}. It
-contains the case of the map $A$ (Corollary~\ref{cor:successor-jump-extensions}) \cite[Theorem~1.4]{LupiniHypersmooth2026},
-Theorem~\ref{thm:shift-commuting-maps} \cite[Theorem~1.5]{LupiniHypersmooth2026}, Proposition~\ref{prop:shift-commuting-conull}
-\cite[Proposition~1.6]{LupiniHypersmooth2026}, and Corollary~\ref{cor:subcube-dichotomy} \cite[Corollary~7.1]{LupiniHypersmooth2026}, together with
-the lemmas on right inverses, on marks, on the normal form, and on greatest elements \cite[Lemmas~6.1 to~6.4]{LupiniHypersmooth2026}. The passage
-from a hypersmooth relation to sequences of parity bits is Wang's \cite[Lemma~2.1, p.~5]{Wang2026}; compare Lemma~\ref{lem:parity-potentials}.
+The answers date from December 2026, and they are contained in preprints that have not been refereed. Wang
+found two commuting maps, on a space of arrays made from infinite sets of natural numbers, that generate a
+relation which is not hypersmooth \cite[Theorem~1.1]{Wang2026}. Independently, Bursics, Imolay-Kocsis,
+Lyons, and Vidnyánszky introduced the map $A$ \cite[Examples~3.3 and~8.1, pp.~6
+and~19]{BursicsImolayKocsisLyonsVidnyanszky2026} and considered families of commuting internal Borel maps of
+the space of infinite sets \cite[Sections~5 and~8]{BursicsImolayKocsisLyonsVidnyanszky2026}. They show that
+$A$ and the shift commute freely, in the sense of Proposition~\ref{prop:internal-shift-commuting-maps}(5),
+and they state, without a proof, the form of all internal maps that commute freely with the shift
+\cite[Proposition~8.2 and Example~8.3, p.~19]{BursicsImolayKocsisLyonsVidnyanszky2026}. By a theorem of
+theirs, two freely commuting internal Borel maps generate a relation that is not hypersmooth
+\cite[Corollary~5.6, p.~14]{BursicsImolayKocsisLyonsVidnyanszky2026}. If one of the two maps is the shift,
+this is the part of Theorem~\ref{thm:shift-commuting-maps}(1) that concerns unequal iterates. The proofs in
+both preprints use the Galvin--Prikry theorem, and those of Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky
+also use a cohomology theory for Borel equivalence relations.
 
-The preprint proves its theorem first for the map $A$ and then for general maps. The page has one proof for all of them. Two statements go a little
-beyond the preprint, with its arguments: the preprint shows that the map $A$ has fibres with the cardinality of the continuum, which is proved for all
-maps of Theorem~\ref{thm:shift-commuting-maps} in Lemma~\ref{lem:jump-sections}; and in the first case of
-Corollary~\ref{cor:subcube-dichotomy} it states that both extensions are equal to $E_0$, but not that the map is an iterate of the shift on some
-cube. The same preprint contains another example of an increasing union of hypersmooth relations that is not hypersmooth, on Cantor space with a map
-that preserves the fair measure; compare Page~\ref{sec:increasing-unions-of-hypersmooth-equivalence-relations}.
+The results of this page on equal iterates are due to Lupini, in a preprint of 25 December 2026 that has not
+been refereed \cite{LupiniHypersmooth2026}. It contains the case of the map $A$
+(Corollary~\ref{cor:successor-jump-extensions}) \cite[Theorem~1.4]{LupiniHypersmooth2026},
+Theorem~\ref{thm:shift-commuting-maps} \cite[Theorem~1.5]{LupiniHypersmooth2026},
+Proposition~\ref{prop:shift-commuting-conull} \cite[Proposition~1.6]{LupiniHypersmooth2026}, and
+Corollary~\ref{cor:subcube-dichotomy} \cite[Corollary~7.1]{LupiniHypersmooth2026}, together with the lemmas
+on right inverses, on marks, on the normal form, and on greatest elements \cite[Lemmas~6.1
+to~6.4]{LupiniHypersmooth2026}. The passage from a hypersmooth relation to sequences of parity bits is
+Wang's \cite[Lemma~2.1, p.~5]{Wang2026}; compare Lemma~\ref{lem:parity-potentials}.
+
+The preprint proves its theorem first for the map $A$ and then for general maps. The page has one proof for
+all of them. Two statements go a little beyond the preprint, with its arguments: the preprint shows that the
+map $A$ has fibres with the cardinality of the continuum, which is proved for all maps of
+Theorem~\ref{thm:shift-commuting-maps} in Lemma~\ref{lem:jump-sections}; and in the first case of
+Corollary~\ref{cor:subcube-dichotomy} it states that both extensions are equal to $E_0$, but not that the
+map is an iterate of the shift on some cube. The same preprint contains another example of an increasing
+union of hypersmooth relations that is not hypersmooth, on Cantor space with a map that preserves the fair
+measure; compare Page~\ref{sec:increasing-unions-of-hypersmooth-equivalence-relations}.

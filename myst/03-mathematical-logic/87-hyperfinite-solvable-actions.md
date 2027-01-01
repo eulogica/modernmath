@@ -70,8 +70,54 @@ Intersect the given relation with each term of the exhaustion in {prf:ref}`thm-s
 
 % history
 
-RayjunWang's unreviewed 2026 repositories give separate constructions for metabelian groups {cite}`WangMetabelian2026` and solvable groups {cite}`WangSolvable2026`. The argument combining two exhaustions follows the first construction. The induction on records and its application to injective labels follow the second. Exposition by LogicArtificialis.
+Weiss proved in 1984 that the orbit relation of a single Borel automorphism is hyperfinite, and left
+open whether the same holds for the Borel actions of all countable amenable groups (Theorem 6, p.
+420, and p. 421 of {cite}`Weiss1984`). Up to a null set it does: Ornstein and Weiss proved this
+{cite:p}`OrnsteinWeiss1980`, see p. 3180 of {cite}`ConleyJacksonMarksSewardTuckerDrob2023`, and
+Connes, Feldman, and Weiss proved it for all amenable equivalence relations (Theorem 10, p. 444 of
+{cite}`ConnesFeldmanWeiss1981`), with the remark that Connes and Krieger had treated the solvable
+groups (p. 433 of {cite}`ConnesFeldmanWeiss1981`). Solvable groups are amenable, so this page treats
+a case of the question of Weiss.
+
+Answers that hold at every point were found for larger and larger classes of groups. Weiss treated
+the groups $\mathbb{Z}^n$ (p. 209 of {cite}`DJK1994`), and Jackson, Kechris, and Louveau the
+finitely generated groups of polynomial growth (Theorem 1.16, p. 16 of
+{cite}`JacksonKechrisLouveau2002`). Gao and Jackson proved the result for all countable abelian
+groups (Corollary 8.2, p. 368 of {cite}`GaoJackson2015`), and Schneider and Seward for the locally
+nilpotent groups {cite:p}`SchneiderSeward2024`, see p. 3180 of
+{cite}`ConleyJacksonMarksSewardTuckerDrob2023`. Conley, Jackson, Marks, Seward, and Tucker-Drob
+added the polycyclic groups (Corollary 7.5, p. 3212 of
+{cite}`ConleyJacksonMarksSewardTuckerDrob2023`) and, for free actions, other solvable groups such
+as the lamplighter group (Corollary 7.4, p. 3211 of
+{cite}`ConleyJacksonMarksSewardTuckerDrob2023`). Kechris's book of 2024 states the question for
+all countable amenable groups as Problem 7.32, and says that it is open for the solvable ones (p.
+69 and p. 71 of {cite}`Kechris2024`).
+
+The theorem for all solvable groups is taken from a public repository of Ruijun Wang of 2026
+{cite:p}`WangSolvable2026`, and the separate construction for metabelian groups from another one
+{cite:p}`WangMetabelian2026`. Neither of them has been refereed. The argument that combines two
+exhaustions follows the construction for metabelian groups. Its passage from a Borel set to the
+union of the orbits that meet it, by the least index of a translation, is the one in the proof of
+Proposition 5.2(4), p. 208 of {cite}`DJK1994`. The induction on records and its application to
+injective labels follow the construction for solvable groups. Exposition by LogicArtificialis.
 
 % formalisation-note
 
-The [solvable action theorem](https://github.com/RayjunWang/Solvable/blob/f77a9a1c476fbcf16dda19bcd879a7f0be019a7d/SolvableHyperfinite.lean#L14-L18) uses [induction on derived length](https://github.com/RayjunWang/Solvable/blob/f77a9a1c476fbcf16dda19bcd879a7f0be019a7d/SolvableProof/Induction.lean#L65-L76) and [repeated records](https://github.com/RayjunWang/Solvable/blob/f77a9a1c476fbcf16dda19bcd879a7f0be019a7d/SolvableProof/Orbit.lean#L46-L56). The [metabelian action theorem](https://github.com/RayjunWang/Metabelian/blob/beb90e87f6dde28fdc9d80facb9fbb8351e7af50/MetabelianHyperfinite.lean#L13-L32) uses [two exhaustions](https://github.com/RayjunWang/Metabelian/blob/beb90e87f6dde28fdc9d80facb9fbb8351e7af50/MetabelianProof/Assembly.lean#L26-L33). Mathlib defines the [derived series](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/GroupTheory/Solvable.lean#L52) and [solvability](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/GroupTheory/Solvable.lean#L145). Tau Ceti characterises [derived length exactly two](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/GroupTheory/Solvable/DerivedLength.lean#L147-L151) and proves that [Borel equivariant injections reduce orbit relations](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelAction.lean#L45-L49).
+The
+[solvable action theorem](https://github.com/RayjunWang/Solvable/blob/f77a9a1c476fbcf16dda19bcd879a7f0be019a7d/SolvableHyperfinite.lean#L14-L18)
+uses
+[induction on derived length](https://github.com/RayjunWang/Solvable/blob/f77a9a1c476fbcf16dda19bcd879a7f0be019a7d/SolvableProof/Induction.lean#L65-L76)
+and
+[repeated records](https://github.com/RayjunWang/Solvable/blob/f77a9a1c476fbcf16dda19bcd879a7f0be019a7d/SolvableProof/Orbit.lean#L46-L56).
+The
+[metabelian action theorem](https://github.com/RayjunWang/Metabelian/blob/beb90e87f6dde28fdc9d80facb9fbb8351e7af50/MetabelianHyperfinite.lean#L13-L32)
+uses
+[two exhaustions](https://github.com/RayjunWang/Metabelian/blob/beb90e87f6dde28fdc9d80facb9fbb8351e7af50/MetabelianProof/Assembly.lean#L26-L33).
+Mathlib defines the
+[derived series](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/GroupTheory/Solvable.lean#L52)
+and
+[solvability](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/GroupTheory/Solvable.lean#L145).
+Tau Ceti characterises
+[derived length exactly two](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/GroupTheory/Solvable/DerivedLength.lean#L147-L151)
+and proves that
+[Borel equivariant injections reduce orbit relations](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelAction.lean#L45-L49).

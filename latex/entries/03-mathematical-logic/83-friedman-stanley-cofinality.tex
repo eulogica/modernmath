@@ -4,7 +4,14 @@ A single Borel class of countable structures can classify every countable stage 
 
 \begin{definition}[Product limits]\label{def:wang-fs-tower}
 \uses{def:jump, def:identity-relation, def:power}
-\origin{\cite[Hierarchy definitions, tower recursion]{WangFriedmanStanley2026}}
+\earliest{\cite[p.~151]{Louveau1994} for the iterated jumps of equality on Cantor space; the limit
+  stages are not described}
+\origin{\cite[Notations~12.2.5 and~12.2.6, p.~281]{Gao2009} from equality on Baire space, with the product
+  of all earlier stages at a limit, and without a point for the empty set;
+  \cite[\S4, p.~11]{WangFriedmanStanleyPreprint2026};
+  \cite[Hierarchy definitions, tower recursion]{WangFriedmanStanley2026}}
+\othermeaning{\cite[p.~62]{Friedman2000} and \cite[Example~4.2.3, pp.~53--54]{Kanovei2008}: the hierarchy
+  has disjoint unions in place of products at limits}
 Put $J_0$ equal to equality on Cantor space. For $\alpha<\omega_1$ take $J_{\alpha+1}$ to be $J_\alpha^+$ with one extra isolated point forming a class of its own. This point codes the empty set. All other codes are sequences, equivalent when they enumerate the same set of $J_\alpha$-classes. At each nonzero countable limit $\lambda$ fix a strictly increasing sequence $(\lambda_n)$ cofinal in $\lambda$ and put
 \[
  J_\lambda=\prod_{n\in\mathbb N}J_{\lambda_n},
@@ -14,6 +21,12 @@ with coordinatewise equivalence on the product of the code spaces.
 
 \begin{proposition}[Independence of the cofinal sequences]\label{prop:wang-fs-stages}
 \uses{def:wang-fs-tower, def:borel-reduction}
+\otherhypotheses{\cite[\S1.2.2, p.~902]{FriedmanStanley1989} for isomorphism of the well-founded trees of
+  rank at most $\alpha$ in place of $J_\alpha$: a later relation does not reduce to an earlier one;
+  \cite[Corollary~5.11, p.~94]{HKL1998} for equality of the hereditarily countable sets over $\mathbb N$ of
+  rank at most $\alpha$, where a limit stage has all countable sets of elements of lower rank: the strict
+  increase for all $\alpha<\beta$;
+  \cite[Theorem~8.3.6, pp.~192--193]{Gao2009} for the strict increase from $\alpha$ to $\alpha+1$ only}
 Each $J_\alpha$ is a Borel equivalence relation on a standard Borel space. Its Borel degree is independent of the chosen sequences, and $J_\alpha<_B J_\beta$ whenever $\alpha<\beta<\omega_1$.
 \end{proposition}
 
@@ -26,7 +39,11 @@ Compare two systems by induction. At successors use the previous reductions term
 
 \begin{definition}[Bounded trees]\label{def:wang-bounded-trees}
 \uses{lem:wang-ill-founded}
-\origin{\cite[Trees definitions, bounded trees]{WangFriedmanStanley2026}}
+\earliest{\cite[p.~899 and \S1.2.1, p.~901]{FriedmanStanley1989} for trees on the whole of $\mathbb N$ of rank
+  at most $\alpha$, where a tree with one node has rank $1$, with codes for finite trees}
+\origin{\cite[p.~309]{Gao2009} for the trees of rank at most $\alpha$;
+  \cite[p.~5]{WangFriedmanStanleyPreprint2026};
+  \cite[Trees definitions, bounded trees]{WangFriedmanStanley2026}}
 For $0<\alpha<\omega_1$, write $I_\alpha$ for isomorphism of trees in $\mathrm{Tr}$ admitting an assignment of ordinals below $\alpha$ to their nodes that strictly decreases from parent to child. Isomorphisms are bijections preserving and reflecting the child relation. The empty tree is allowed. At $\alpha=1$ the only possibilities are the empty tree and the tree consisting of its root.
 \end{definition}
 
@@ -34,7 +51,15 @@ The domain of $I_\alpha$ is Borel. For each finite string $s$, test whether it i
 
 \begin{lemma}[Three coding results]\label{lem:wang-fs-coding}
 \uses{def:wang-fs-tower, def:wang-bounded-trees, def:wang-upper-bound, ex:s-infinity, def:logic-action}
-\source{\cite[CosetCofinality, ParameterClassGraphCapture, ParameterClassFibers, and TreeClassifiers]{WangFriedmanStanley2026}}
+\origin{\cite[Theorem~4.1, pp.~11--21]{WangFriedmanStanleyPreprint2026} for the first part;
+  \cite[Proposition~3.2, p.~7, and Theorem~3.7, p.~10]{WangFriedmanStanleyPreprint2026} for the second;
+  \cite[Proposition~4.15, pp.~22--23]{WangFriedmanStanleyPreprint2026} for the third;
+  \cite[CosetCofinality, ParameterClassGraphCapture, ParameterClassFibers, and
+  TreeClassifiers]{WangFriedmanStanley2026}}
+\otherhypotheses{\cite[Theorem~1.5, pp.~64--65]{Friedman2000} for the third part, with disjoint unions in
+  place of products at limits: every Borel equivalence relation that is classifiable by countable structures
+  reduces to a stage, and isomorphism of the trees of bounded rank is Borel
+  \cite[\S1.2.1, p.~901]{FriedmanStanley1989}}
 For every countable $\alpha$, $J_\alpha$ reduces to $E_{\pi(G)}$ on $S_\infty$ for some closed subgroup $G$ of $S_\infty$ and continuous injective homomorphism $\pi\colon G\to S_\infty$ with Borel image.
 
 There is one invariant Borel class $\mathcal K$ of structures on $\mathbb N$ in a countable relational language such that every such image coset relation reduces to isomorphism on $\mathcal K$, while isomorphism of simple undirected graphs on $\mathbb N$ does not.
@@ -46,7 +71,8 @@ We use these coding results without proof. The distinction between a closed subg
 
 \begin{theorem}[Cofinality without completeness]\label{thm:wang-fs-cofinality}
 \uses{def:wang-fs-tower, def:wang-bounded-trees, def:borel-complete}
-\origin{\cite[Theorem~1.2]{WangFriedmanStanley2026}}
+\origin{\cite[Theorem~1.2, p.~2, with the proof on p.~23]{WangFriedmanStanleyPreprint2026};
+  \cite[Theorem~1.2]{WangFriedmanStanley2026}}
 Some invariant Borel class of countable relational structures admits Borel reductions to its isomorphism relation from every $J_\alpha$ and every $I_\alpha$ in their respective ranges, yet is not Borel complete.
 \end{theorem}
 
@@ -57,6 +83,8 @@ Use the same $\mathcal K$ throughout Lemma~\ref{lem:wang-fs-coding}. For each st
 
 \begin{corollary}[No bound by a single stage]\label{cor:wang-fs-no-stage}
 \uses{def:wang-fs-tower, thm:wang-fs-cofinality}
+\origin{\cite[Theorem~1.2, p.~2, and Remark~5.2, p.~23]{WangFriedmanStanleyPreprint2026}: the relation is not
+  Borel, and so reduces to no $J_\alpha$}
 The isomorphism relation just obtained is strictly above every $J_\alpha$ and strictly below graph isomorphism.
 \end{corollary}
 
@@ -67,8 +95,48 @@ A reduction back to $J_\alpha$ would put $J_{\alpha+1}$ below $J_\alpha$, contra
 
 \history
 
-Ruijun Wang states the cofinality and the graph obstruction together in the unreviewed source \cite[Theorem~1.2]{WangFriedmanStanley2026}. The exposition is by LogicArtificialis.
+Friedman and Stanley introduced the hierarchy in the form of Definition~\ref{def:wang-bounded-trees}, as
+isomorphism of the well-founded trees of bounded countable rank, and showed that it is strictly increasing
+\cite[p.~899 and \S1.2, pp.~901--902]{FriedmanStanley1989}. They asked whether a class of countable
+structures to which all stages reduce must be Borel complete \cite[p.~899]{FriedmanStanley1989}. Shelah and
+Ulrich repeat the question on p. 2 of the version arXiv:1804.08152v1 of their paper \cite{ShelahUlrich2019}.
+
+Louveau iterates the jump through the countable ordinals, from equality on Cantor space
+\cite[p.~151]{Louveau1994}. At limits Harvey Friedman takes disjoint unions of the earlier stages
+\cite[p.~62]{Friedman2000}, as in Kanovei's book \cite[Example~4.2.3, pp.~53--54]{Kanovei2008}, and Gao
+takes the product of all of them \cite[Notation~12.2.6, p.~281]{Gao2009}. No Borel equivalence relation lies
+above all stages of such a hierarchy: this is a theorem of Harrington, reported by Louveau
+\cite[p.~152]{Louveau1994} and derived from potential classes by Hjorth, Kechris, and Louveau
+\cite[Corollary~5.11, p.~94]{HKL1998}. Friedman proved that every Borel equivalence relation that is
+classifiable by countable structures reduces to one of the stages \cite[Theorem~1.5,
+pp.~64--65]{Friedman2000}, so that, the hierarchy being strict, the isomorphism relation of
+Theorem~\ref{thm:wang-fs-cofinality} cannot be Borel \cite[Remark~5.2,
+p.~23]{WangFriedmanStanleyPreprint2026}.
+
+Ruijun Wang's preprint of 3 November 2026, which has not been refereed, answers the question of Friedman and
+Stanley in the negative: Theorem~\ref{thm:wang-fs-cofinality} is its Theorem 1.2
+\cite[p.~2]{WangFriedmanStanleyPreprint2026}. The three parts of Lemma~\ref{lem:wang-fs-coding} are its
+Theorem 4.1, its Proposition 3.2 with Theorem 3.7, and its Proposition 4.15. The proof in Lean is in a
+repository, which states the cofinality and the graph obstruction together
+\cite[Theorem~1.2]{WangFriedmanStanley2026}. The exposition is by LogicArtificialis.
 
 % formalisation-note
 
-Wang's Lean files give the \href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Definitions/Def_FSCofinalityHierarchy20261102.lean#L97-L113}{tower}, \href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Solutions/CosetCofinality.lean#L7-L15}{coset reduction}, \href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassDefinition.lean#L21-L50}{invariant class}, \href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassGraphCapture.lean#L36-L40}{image reduction}, \href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassFibers.lean#L100-L102}{graph obstruction}, \href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/TreeClassifiers.lean#L127}{tree classifiers}, and \href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Solutions/Main.lean#L7-L29}{combined theorem}. Mathlib proves \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/SetTheory/Cardinal/Cofinality/Ordinal.lean#L125}{countable cofinality for countable nonzero limit ordinals}. Tau Ceti proves \href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L240-L242}{transitivity of reductions}.
+Wang's Lean files give the
+\href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Definitions/Def_FSCofinalityHierarchy20261102.lean#L97-L113}{tower},
+\href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Solutions/CosetCofinality.lean#L7-L15}{coset
+reduction},
+\href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassDefinition.lean#L21-L50}{invariant
+class},
+\href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassGraphCapture.lean#L36-L40}{image
+reduction},
+\href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassFibers.lean#L100-L102}{graph
+obstruction},
+\href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/TreeClassifiers.lean#L127}{tree
+classifiers}, and
+\href{https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Solutions/Main.lean#L7-L29}{combined
+theorem}. Mathlib proves
+\href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/SetTheory/Cardinal/Cofinality/Ordinal.lean#L125}{countable
+cofinality for countable nonzero limit ordinals}. Tau Ceti proves
+\href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L240-L242}{transitivity
+of reductions}.
