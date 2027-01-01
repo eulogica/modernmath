@@ -252,7 +252,7 @@ with drawing attention to it in set theory and topology (p. 128 of {cite}`Marcze
 paper also has the form for families with repetitions, and shows that the measurable sets of
 positive measure have the second property ((ii) and (iii), pp. 128–129 of {cite}`Marczewski1947`).
 For the nonempty open sets of a topological space, ordered by inclusion, these are the countable
-chain condition and the Knaster property. The relation between chain conditions and the
+chain condition of {prf:ref}`def-topological-chain-condition` and the Knaster property. The relation between chain conditions and the
 preservation of cardinals in forcing is basically due to Cohen (Historical Notes to Chapter 15 of
 {cite}`Jech2003`).
 

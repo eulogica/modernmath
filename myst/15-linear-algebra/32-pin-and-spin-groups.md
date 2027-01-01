@@ -24,11 +24,11 @@ group and of the spin group ({prf:ref}`thm-spinor-norm`), with the case of the r
 **Conventions.** The letter $R$ denotes a commutative ring with unit element, possibly the zero ring, and $R^\times$ is its group
 of units. The letter $K$ denotes a field. For a quadratic form $Q$ on a module $M$ the polar form is
 $P_Q(x,y)=Q(x+y)-Q(x)-Q(y)$. The Clifford algebra $\operatorname{Cl}(Q)$ with the relations $x^2=Q(x)$, its even and odd parts
-$\operatorname{Cl}_0(Q)$ and $\operatorname{Cl}_1(Q)$, and the reversal $a\mapsto a^{\mathsf t}$ are as on the page Clifford algebras
-([](#sec-clifford-algebras)). On the present page $M$ always has a finite or infinite basis. Then $R$ and $M$ are contained in
+$\operatorname{Cl}_0(Q)$ and $\operatorname{Cl}_1(Q)$, and the reversal $a\mapsto a^{\mathsf t}$ are as on the page
+[](#sec-clifford-algebras). On the present page $M$ always has a finite or infinite basis. Then $R$ and $M$ are contained in
 $\operatorname{Cl}(Q)$ ({prf:ref}`prop-clifford-exterior-isomorphism`(3)). The orthogonal group $\operatorname{O}(Q)$, the special
-orthogonal group $\operatorname{SO}(Q)$, and the reflections $s_v(x)=x-Q(v)^{-1}P_Q(x,v)\,v$ are as on the page Unitary, orthogonal, and
-symplectic groups ([](#sec-unitary-orthogonal-and-symplectic-groups)). A field in which $2\neq0$ is a field of characteristic
+orthogonal group $\operatorname{SO}(Q)$, and the reflections $s_v(x)=x-Q(v)^{-1}P_Q(x,v)\,v$ are as on the page
+[](#sec-unitary-orthogonal-and-symplectic-groups). A field in which $2\neq0$ is a field of characteristic
 different from $2$.
 
 (sec-lipschitz-groups-definition)=

@@ -24,8 +24,8 @@ abelian group ({prf:ref}`prop-fourier-matrices-of-finite-abelian-groups`) and fr
 ({prf:ref}`thm-paley-construction-of-hadamard-matrices`).
 
 **Conventions.** On this page $S$ is a ring with unit element, commutative or not, which may be zero, and $K$ is a field. Matrices
-with arbitrary finite sets of indices are written as on the page Kronecker products and Hadamard products of matrices
-([](#sec-kronecker-products)): $M_{I,J}(S)$ is the set of the $I\times J$ matrices over $S$, $M_I(S)=M_{I,I}(S)$, $1_I$ is the unit
+with arbitrary finite sets of indices are written as on the page
+[](#sec-kronecker-products): $M_{I,J}(S)$ is the set of the $I\times J$ matrices over $S$, $M_I(S)=M_{I,I}(S)$, $1_I$ is the unit
 matrix, and $A^{\mathsf T}$ is the transpose of $A$. For $c\in S$ the matrices $cA$ and $Ac$ have the entries $ca_{ij}$ and $a_{ij}c$. The
 determinant and the characteristic polynomial $\chi_A$ of a matrix $A\in M_I(S)$ over a commutative ring $S$ are those of the matrix that
 arises when the elements of $I$ are numbered; they do not depend on the numbering. The *order* of a square matrix is the number of its

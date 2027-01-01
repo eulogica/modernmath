@@ -1,3 +1,7 @@
+---
+description: "The incidence algebra and the Möbius function of a partially ordered set, with Möbius inversion, inclusion and exclusion, and the case of divisibility."
+---
+
 (sec-incidence-algebras)=
 # Incidence algebras and Möbius inversion
 
@@ -311,6 +315,9 @@ The systematic use of partially ordered sets in combinatorics began with a paper
 Most statements of this page are in its third section, for real functions. Rota called the number $1+\mu(0,1)$ the Euler characteristic of
 a finite partially ordered set with a least element $0$ and a greatest element $1$ (Section 3 of {cite}`Rota1964`). In Mathlib the number
 $\mu(0,1)$ has this name. Stanley relates it to the reduced Euler characteristic of a simplicial complex (Section 3.8 of {cite}`Stanley2012`).
+
+The connection of the Möbius function with homology is on [](#sec-homology-of-order-complexes), and the global
+dimension of incidence algebras is on [](#sec-global-dimension-of-incidence-algebras).
 
 % formalisation-note
 

@@ -1,7 +1,7 @@
 (sec-operators-sums)=
 # Operators on sums of normed spaces
 
-This page treats the bounded linear and bilinear maps on the sums of a family of normed spaces ([](#sec-sums-normed-spaces)) that
+This page treats the bounded linear and bilinear maps on the [sums of a family of normed spaces](#sec-sums-normed-spaces) that
 are given by maps of the single coordinates. It proves Hölder's inequality for such sums and describes the bounded operators that are
 defined on an $\ell^1$-sum or have values in an $\ell^\infty$-sum.
 

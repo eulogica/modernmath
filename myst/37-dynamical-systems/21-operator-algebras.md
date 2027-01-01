@@ -1947,7 +1947,7 @@ quotient is trivial.
 
 :::{prf:proof}
 Use $K_0(\mathcal{O}_n)=\mathbb{Z}/(n-1)\mathbb{Z}$, $K_0(\mathcal{O}_\infty)=\mathbb{Z}$, and $K_1=0$. Their automorphism groups
-are finite and equal to their own universal minimal flows. Table {eq}`eq-cu-cuntz` lists small cases.
+are finite and equal to their own universal minimal flows. [The table below](#eq-cu-cuntz) lists small cases.
 :::
 
 :::{table} Stable Cuntz algebras and the universal minimal flows of their automorphism groups, from {prf:ref}`cor-cu-k1zero`.

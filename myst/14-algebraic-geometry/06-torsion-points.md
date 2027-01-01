@@ -23,9 +23,11 @@ For every $x_0\in\overline K$ there is a point of $E(\overline K)$ with the firs
 :label: def-torsion-points-elliptic-curve
 
 Let $n\geq1$ be an integer, and let $L$ be an extension field of $K$. We put
+
 $$
 E[n](L)=\{P\in E(L):nP=O\}.
 $$
+
 It is a subgroup of $E(L)$, and its elements are the *$n$-torsion points* of $E$ over $L$. We write $E[n]$ for $E[n](\overline K)$. A *torsion point* is a point that belongs to $E[n](L)$ for some $n\geq1$.
 :::
 

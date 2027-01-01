@@ -85,6 +85,12 @@ isomorphism, the functor $G\mapsto\widehat G$ is the only contravariant functor 
 itself whose composite with itself is naturally isomorphic to the identity functor.
 :::
 
+The dual of a compact Hausdorff abelian group $G$ is the set of the frequencies of the Fourier series on $G$. If the elements of $\widehat
+G$ are composed with the isomorphism $x+\mathbb{Z}\mapsto e^{2\pi ix}$ of $\mathbb{T}$ onto the group of the complex numbers of absolute
+value $1$, they become continuous functions on $G$, and these functions form an orthonormal basis of the Hilbert space $L^2(G)$ for the
+normalised Haar measure ({prf:ref}`thm-parseval-compact-abelian-group`). [](#sec-fourier-series-compact-abelian-groups) is about these
+series and about the Fourier–Stieltjes transforms of measures on $G$.
+
 % history
 
 Pontryagin introduced the character group of a topological group in 1934
@@ -111,13 +117,11 @@ duality from the theory of the Fourier transform {cite:p}`CartanGodement1947`. T
 contributions are sorted out in the notes to Section 24 of the book of Hewitt and Ross
 {cite:p}`HewittRoss1979`.
 
-In 1971 Roeder proved that the duality is the only functorial one {cite:p}`Roeder1971`, which is
-the last assertion of {prf:ref}`cor-compact-discrete-duality`. Prodanov later found this result
-independently, in the wider setting of topological modules, as is recorded in Section 16.2.1 of
-{cite}`AussenhoferDikranjanGiordanoBruno2022`. The theorem of duality also holds for some groups
-that are not locally compact. Kaplan proved in 1948 that it passes to infinite products
-{cite:p}`Kaplan1948`, and Smith in 1952 that it holds for the additive groups of Banach spaces
-{cite:p}`Smith1952`.
+In 1971 Roeder proved that the duality is the only functorial one {cite:p}`Roeder1971`, which is the last assertion of
+{prf:ref}`cor-compact-discrete-duality`. Prodanov later found this result independently, in the wider setting of topological modules
+(Section 16.2.1 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). The theorem of duality also holds for some groups that are not locally
+compact. Kaplan proved in 1948 that it passes to infinite products {cite:p}`Kaplan1948`, and Smith in 1952 that it holds for the additive
+groups of Banach spaces {cite:p}`Smith1952`.
 
 The text follows Chapters 11 and 13 of the book of Außenhofer, Dikranjan, and Giordano Bruno
 {cite:p}`AussenhoferDikranjanGiordanoBruno2022`, where further extensions are surveyed. There

@@ -1,3 +1,7 @@
+---
+description: "A moment generating function that is finite near 0 determines the distribution and its moments. With Markov's inequality it bounds the probability of large values."
+---
+
 (sec-moment-generating-functions)=
 # Moment generating functions and exponential inequalities
 

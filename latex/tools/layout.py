@@ -61,8 +61,8 @@ CODES = "msc/entries.tsv"  # the MSC2020 codes of each page, by its stem
 # 1,296 tags each); an area whose block fills up is given a second one, as a tuple
 # ("Z3", "ZJ"), and tags.py takes the first block of the tuple that has room. The
 # blocks 0-8 belonged to the nine parts that the areas replaced (2 December 2026); the
-# tags they assigned keep naming their items. Blocks 0-Y and Z0-ZK are assigned. The
-# 15 blocks ZL-ZZ are for the 13 areas of MSC2020 still without one, each taking the
+# tags they assigned keep naming their items. Blocks 0-Y and Z0-ZL are assigned. The
+# 14 blocks ZM-ZZ are for the 12 areas of MSC2020 still without one, each taking the
 # first free block when it is added, and then for second blocks; the areas 00, 01 and
 # 97 get none (AGENTS.md, "Permanent tags"). Never reuse an assigned or legacy prefix.
 PARTS = [
@@ -110,6 +110,7 @@ PARTS = [
     ("62-statistics", "Statistics", "ZD"),  # 62-XX, tags ZD...
     ("65-numerical-analysis", "Numerical analysis", "ZE"),  # 65-XX, tags ZE...
     ("68-computer-science", "Computer science", "ZF"),  # 68-XX, tags ZF...
+    ("81-quantum-theory", "Quantum theory", "ZL"),  # 81-XX, tags ZL...
     ("90-operations-research", "Operations research, mathematical programming", "ZG"),  # 90-XX, tags ZG...
     ("91-game-theory-economics", "Game theory, economics, finance, and other social and behavioral sciences", "ZH"),  # 91-XX, tags ZH...
     ("94-information-and-communication-theory", "Information and communication theory, circuits", "ZI"),  # 94-XX, tags ZI...
@@ -175,13 +176,15 @@ def registration_errors(latex_dir=LATEX, myst_dir=MYST):
 
 def stems(latex_dir=LATEX):
     """Every entry file, as a stem, in document order."""
-    latex_dir = Path(latex_dir)
+    return stems_of(lambda name: (Path(latex_dir) / name).read_text(encoding="utf-8"))
+
+
+def stems_of(read):
+    """The same, given what reads a file of latex/ by its name there, as from a commit that
+    is not checked out (tag_preflight.py)."""
     out = []
-    for name in INPUT.findall((latex_dir / MAIN).read_text(encoding="utf-8")):
-        if name.endswith("/part"):
-            out += INPUT.findall((latex_dir / "entries" / f"{name}.tex").read_text(encoding="utf-8"))
-        else:
-            out.append(name)
+    for name in INPUT.findall(read(MAIN)):
+        out += INPUT.findall(read(f"entries/{name}.tex")) if name.endswith("/part") else [name]
     return out
 
 

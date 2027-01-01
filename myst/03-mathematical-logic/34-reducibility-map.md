@@ -1,7 +1,7 @@
 (sec-reducibility-map)=
 # A map of Borel reducibility
 
-The page on benchmark equivalence relations ([](#sec-benchmarks)) places a dozen relations in
+The page on [benchmark equivalence relations](#sec-benchmarks) places a dozen relations in
 the order $\leq_B$. This page draws a larger part of the same order. To the benchmarks it adds
 the identity relations and $E_{\omega_1}$, the isomorphism relations of torsion-free abelian
 groups of rank two and three, Turing equivalence, conjugacy of minimal subshifts, virtual
@@ -12,8 +12,8 @@ arrow of the map is a statement of {prf:ref}`thm-map-reductions`, or, for three 
 of {prf:ref}`thm-map-preprints` and {prf:ref}`thm-map-vi-qi`. Almost all of them follow by
 combining results of earlier pages; the new input is the upper bound for the relations on the
 space of marked groups and the reductions of $E_\infty$, $E_1$, and virtual isomorphism to
-quasi-isometry, which are proved on the page about the classification of finitely generated groups
-([](#sec-fg-groups-classification)).
+quasi-isometry, which are proved on the page about the
+[classification of finitely generated groups](#sec-fg-groups-classification).
 
 :::{prf:definition} Relations of the map
 :label: def-map-relations

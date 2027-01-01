@@ -3215,6 +3215,15 @@ def:diophantine-set:
       page. Poly is the type of the functions given by integer polynomials. Dioph.DiophFn is the
       notion of a Diophantine function.
     checked: 2026-12-17
+  - decl: TauCeti.dioph_iff_exists_fin_mvPolynomial
+    source: tauceti
+    match: definition
+    note: >-
+      A set is Diophantine in the sense of Mathlib if and only if it is defined by a polynomial of
+      the type MvPolynomial with integer coefficients and with finitely many auxiliary variables,
+      which range over the natural numbers. For a finite type of variables the right-hand side is
+      the definition of the page.
+    checked: 2026-12-29
 
 prop:diophantine-closure:
   - decl: [Dioph.inter, Dioph.union, Dioph.ex_dioph, Dioph.dioph_comp, Dioph.diophFn_comp]
@@ -6834,4 +6843,34 @@ thm:trees-with-a-branch-are-complete-analytic:
       which membership of every finite sequence is a closed condition, has ranks that are bounded by a countable
       ordinal. It is another way to see that the set of the well-founded trees is not analytic. The code does not
       draw this conclusion.
+    checked: 2026-12-29
+
+thm:enumerable-sets-diophantine:
+  - decl: [Dioph.beta_dioph, Nat.exists_beta_eq]
+    source: tauceti
+    match: related
+    note: >-
+      Gödel's function beta is Diophantine, and it encodes every finite sequence of natural numbers. This is a step of a proof of the
+      theorem that does not start from exponential Diophantine sets. The theorem itself is neither in Mathlib nor in Tau Ceti.
+    checked: 2026-12-29
+
+lem:e0-invariant-maps:
+  - decl: [TauCeti.isMeagre_or_mem_residual_of_eZero_invariant]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1): a set of Boolean sequences that has the Baire property and is a union of classes of
+      eventual equality is meagre or comeagre. Invariance is stated as the equality of the set with the
+      preimage of its image in the quotient. Part (2), on Borel maps that are constant on the classes, is
+      not a separate declaration.
+    checked: 2026-12-29
+
+lem:bit-flip-difference:
+  - decl: [PiNat.flipAt, TauCeti.eZero_flipAt]
+    source: tauceti
+    match: related
+    note: >-
+      flipAt n is the homeomorphism of the space of Boolean sequences that negates the term with the index
+      n, the map s_n of the statement, and eZero_flipAt says that it does not change the class of eventual
+      equality. The statement on Borel maps with countable fibres and the fair measure is not formalised.
     checked: 2026-12-29

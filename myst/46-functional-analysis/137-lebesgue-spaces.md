@@ -1,3 +1,7 @@
+---
+description: "The Lebesgue spaces Lᵖ of a measure space consist of the functions whose p-th power is integrable. They are complete for every exponent p > 0."
+---
+
 (sec-lebesgue-spaces)=
 # Lebesgue spaces
 

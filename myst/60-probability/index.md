@@ -1,5 +1,5 @@
 ---
-description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, conditional expectations and distributions, transition kernels, Markov chains, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the law of large numbers, the central limit theorem, filtrations, stopping times, martingales, Gaussian processes, and Brownian motion."
+description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, conditional expectations and distributions, transition kernels, Markov chains, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the law of large numbers, the central limit theorem, filtrations, stopping times, martingales, Gaussian processes, Markov processes, Poisson processes, and Brownian motion."
 ---
 
 (sec-about-probability)=
@@ -25,12 +25,13 @@ in it. Permanent tags assigned in this area begin with Y.
 * [60Fxx Limit theorems in probability theory](https://modernmath.com/msc/60Fxx/): the
   strong law of large numbers, and the central limit theorem.
 * [60Gxx Stochastic processes](https://modernmath.com/msc/60Gxx/): filtrations and
-  stopping times, martingales and their convergence, Gaussian processes, and
-  Kolmogorov's continuity theorem.
+  stopping times, martingales in discrete and in continuous time, Gaussian processes,
+  Kolmogorov's continuity theorem, Feller processes, and Poisson processes.
 * [60Hxx Stochastic analysis](https://modernmath.com/msc/60Hxx/): stochastic integrals,
   Malliavin calculus, stochastic differential, integral, and partial differential
   equations, white noise, and numerical methods.
-* [60Jxx Markov processes](https://modernmath.com/msc/60Jxx/): Brownian motion.
+* [60Jxx Markov processes](https://modernmath.com/msc/60Jxx/): transition
+  functions, the Markov property, and Brownian motion.
 * [60Kxx Special processes](https://modernmath.com/msc/60Kxx/): renewal processes,
   queues, interacting particle systems and percolation, processes in random
   environments, and anomalous diffusion.

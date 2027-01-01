@@ -64,6 +64,12 @@ with respect to the bases $(X^{n-1},0),(X^{n-2}Y,0),\dots,(Y^{n-1},0),(0,X^{m-1}
 $X^{m+n-1},X^{m+n-2}Y,\dots,Y^{m+n-1}$.
 :::
 
+This is the resultant of the polynomials $F(t,1)$ and $G(t,1)$ in one variable, for the degrees $m$ and $n$, in the sense of
+{prf:ref}`def-resultant`. In the matrix of that definition the two groups of columns are exchanged, and the rows, and the columns of each
+group, stand in the reverse order. The
+exchange changes the sign of the determinant by the factor $(-1)^{mn}$, and the reversals together do so too. So the two determinants are
+equal.
+
 Both modules have bases with $m+n$ elements, so that the determinant is defined. If $m=n=0$, then it is the determinant of the empty matrix,
 which is $1$. For two quadratic forms the resultant is
 

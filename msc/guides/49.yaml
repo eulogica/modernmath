@@ -1,10 +1,10 @@
 # The reading guides of the area 49-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 49-XX:
   title: Calculus of variations and optimal control; optimization
-  topics: the direct method and variational inequalities
+  topics: the direct method, inequalities, and minimax
   description: >-
     Calculus of variations in ModernMath: the direct method, which proves that functionals
-    have minima, and variational inequalities.
+    have minima, variational inequalities, and the minimax theorem.
   about:
     - >-
       The calculus of variations looks for the functions at which a functional, such as an
@@ -13,12 +13,18 @@
       by taking a sequence of functions along which the values of the functional tend to its
       infimum. A minimiser on a convex set satisfies a
       [variational inequality](49-calculus-of-variations/02-variational-inequalities).
+    - >-
+      For a function of two variables one can ask for a point that is a maximum in the first
+      variable and a minimum in the second. The
+      [minimax theorem](49-calculus-of-variations/03-minimax-theorem) proves that there is one
+      if the function is concave in the first variable and convex in the second, on compact
+      convex sets.
 49Jxx:
   title: Existence theories in calculus of variations and optimal control
-  topics: the direct method and variational inequalities
+  topics: the direct method, inequalities, and minimax
   description: >-
     Existence of minima: the direct method in the calculus of variations, weak lower
-    semicontinuity, and variational inequalities.
+    semicontinuity, variational inequalities, and the minimax theorem.
   about:
     - >-
       The [direct method](49-calculus-of-variations/01-direct-method) takes a sequence along
@@ -27,8 +33,12 @@
       at a minimiser need not vanish; the condition that it satisfies instead is a
       [variational inequality](49-calculus-of-variations/02-variational-inequalities).
     - >-
-      This sub-area is also for the existence of optimal controls, minimax problems, nonsmooth
-      analysis, and set-valued analysis.
+      By the [minimax theorem](49-calculus-of-variations/03-minimax-theorem) a function that is
+      concave in one variable and convex in another has a saddle point on a product of two
+      compact convex sets, if it is semicontinuous in each variable.
+    - >-
+      This sub-area is also for the existence of optimal controls, nonsmooth analysis, and
+      set-valued analysis.
 49Kxx:
   title: Optimality conditions
   topics: MSC2020 subjects

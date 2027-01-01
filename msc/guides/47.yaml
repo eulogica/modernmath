@@ -40,9 +40,15 @@
       [operator monotone](47-operator-theory/07-operator-monotone-functions) if, applied to
       self-adjoint operators, it preserves their order; not every increasing function does.
     - >-
-      This sub-area is also for the spectrum and the numerical range, invariant subspaces,
-      dilations, hypercyclic operators, scattering, perturbation theory, functional calculus,
-      and operator inequalities.
+      The spectrum of an operator has
+      [several parts](47-operator-theory/18-parts-of-the-spectrum): eigenvalues, approximate
+      eigenvalues, and numbers for which the range is not dense. The
+      [holomorphic functional calculus](47-operator-theory/19-holomorphic-functional-calculus)
+      defines \(f(T)\) by an integral around the spectrum, and it splits an operator into parts
+      when the spectrum is not connected.
+    - >-
+      This sub-area is also for the numerical range, invariant subspaces, dilations,
+      hypercyclic operators, scattering, perturbation theory, and operator inequalities.
 47Bxx:
   title: Special classes of linear operators
   topics: compact, Hilbert–Schmidt, and trace-class operators
@@ -65,7 +71,11 @@
       [operator ideals](47-operator-theory/17-operator-ideals-banach-spaces), such as that of
       the nuclear operators. A partially defined, or
       [unbounded](47-operator-theory/05-unbounded-operators), operator is given on a subspace,
-      its domain.
+      its domain. The
+      [spectral theorem](47-operator-theory/20-unbounded-spectral-theorem) describes the
+      self-adjoint operators among them as multiplication operators, and a symmetric operator
+      can have many
+      [self-adjoint extensions](47-operator-theory/21-self-adjoint-extensions) or none.
     - >-
       This sub-area is also for normal and subnormal operators, composition operators,
       Toeplitz and Hankel operators, Jacobi operators, and other particular classes.
@@ -157,12 +167,22 @@
       operators.
 47Hxx:
   title: Nonlinear operators and their properties
-  topics: MSC2020 subjects
+  topics: superposition operators and integral functionals
   description: >-
-    Nonlinear operators and their properties: the sub-area 47Hxx of MSC2020 and its subjects.
+    Nonlinear operators and their properties: superposition operators between Lebesgue and
+    Sobolev spaces, integral functionals, and the subjects of 47Hxx.
   about:
     - >-
-      This sub-area is for nonlinear operators: set-valued, monotone, and accretive operators,
+      A [superposition operator](47-operator-theory/22-superposition-operators) maps a function
+      \(u\) to the function \(x\mapsto f(x,u(x))\), for a given function \(f\) of two variables.
+      From \(L^p\) to \(L^q\), with \(p\) and \(q\) finite, it is continuous as soon as it is
+      defined, and for measures without atoms this is a condition on the growth of \(f\). It is
+      continuously differentiable for \(q<p\) under a growth condition for the derivative of
+      \(f\). For \(q\ge p\) and measures without atoms it is so only if \(f(x,s)\) is affine in
+      \(s\). The page also treats the functionals \(u\mapsto\int F(x,u)\), and the energy
+      functional of the equation \(-\Delta u=f(x,u)\).
+    - >-
+      This sub-area is also for set-valued, monotone, and accretive operators,
       nonexpansive mappings, fixed-point theorems, degree theory, semigroups of nonlinear
       operators, and nonlinear ergodic theorems.
 47Jxx:

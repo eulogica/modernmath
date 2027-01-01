@@ -138,10 +138,10 @@
       laws.
 60Gxx:
   title: Stochastic processes
-  topics: martingales, stopping times, and Gaussian processes
+  topics: martingales, Gaussian processes, and Poisson processes
   description: >-
-    Stochastic processes: filtrations and stopping times, martingales and their convergence,
-    Gaussian processes, and continuity of paths.
+    Stochastic processes: filtrations and stopping times, martingales, continuity of paths,
+    Gaussian processes, Feller processes, and Poisson processes.
   about:
     - >-
       A [filtration](60-probability/16-filtrations-and-stopping-times) describes how the
@@ -149,16 +149,55 @@
       is a random time that is known when it comes. A
       [martingale](60-probability/17-martingales) is a process that is a fair game with
       respect to a filtration, and if its expected absolute values are bounded, it
-      [converges](60-probability/18-convergence-of-martingales) almost surely.
+      [converges](60-probability/18-convergence-of-martingales) almost surely. In
+      [continuous time](60-probability/23-martingales-in-continuous-time) the same holds for
+      martingales with right-continuous paths.
     - >-
       All finite linear combinations of the variables of a
       [Gaussian process](60-probability/19-gaussian-processes) are normally distributed.
       [Kolmogorov's continuity theorem](60-probability/20-kolmogorov-continuity-theorem) gives
-      a condition under which the paths of a process can be chosen continuous.
+      a condition under which the paths of a process can be chosen continuous. A
+      [Poisson process](60-probability/25-poisson-process) counts events that occur at random
+      times, and in a [compound Poisson process](60-probability/26-compound-poisson-processes)
+      every event is a jump of a random height. Both are
+      [Feller processes](60-probability/24-feller-processes), the random motions without memory
+      whose transition probabilities preserve the continuous functions that vanish at infinity.
     - >-
       This sub-area is also for stationary, self-similar, and fractional processes, sums of
-      independent variables and random walks, Lévy processes, point processes, random
+      independent variables and random walks, general Lévy processes and point processes, random
       measures, and random fields.
+  start:
+    - heading: Martingales
+      entries:
+        - entry: 60-probability/16-filtrations-and-stopping-times
+          text: Filtrations and stopping times
+          about: The growth of information, and random times that are known when they come.
+        - entry: 60-probability/17-martingales
+          text: Martingales
+          about: Fair games, and what remains of them at a stopping time.
+        - entry: 60-probability/18-convergence-of-martingales
+          text: Convergence of martingales
+          about: Limits almost surely and in the mean.
+        - entry: 60-probability/23-martingales-in-continuous-time
+          text: Martingales in continuous time
+          about: Right-continuous paths, inequalities, and optional sampling.
+    - heading: Processes in continuous time
+      entries:
+        - entry: 60-probability/19-gaussian-processes
+          text: Gaussian processes
+          about: Processes that are determined by a mean and a covariance function.
+        - entry: 60-probability/20-kolmogorov-continuity-theorem
+          text: Kolmogorov's continuity theorem
+          about: A condition on the increments that gives continuous paths.
+        - entry: 60-probability/25-poisson-process
+          text: Poisson process
+          about: Events at random times, with independent waiting times.
+        - entry: 60-probability/26-compound-poisson-processes
+          text: Compound Poisson processes
+          about: Random jumps at random times, and Poisson random measures.
+        - entry: 60-probability/24-feller-processes
+          text: Feller processes
+          about: Markov processes and the semigroups of operators that belong to them.
 60Hxx:
   title: Stochastic analysis
   topics: MSC2020 subjects
@@ -171,19 +210,26 @@
       numerical methods.
 60Jxx:
   title: Markov processes
-  topics: Brownian motion
+  topics: transition functions, the Markov property, and Brownian motion
   description: >-
-    Markov processes in ModernMath: Brownian motion, its existence, and the properties of its
-    paths.
+    Markov processes: transition functions, the Markov property, the existence of Markov
+    processes, and Brownian motion and the properties of its paths.
   about:
+    - >-
+      A [Markov process](60-probability/22-markov-processes) is a random motion without memory:
+      if its present position is known, the past gives no further information about the future.
+      It is described by a transition function, which gives the probability to go from a point
+      into a set in a given time.
     - >-
       A [Brownian motion](60-probability/21-brownian-motion) is a real process with continuous
       paths whose increments over disjoint intervals of time are independent and normally
-      distributed.
+      distributed. Markov processes whose transition functions preserve the continuous functions
+      that vanish at infinity are treated on the page on
+      [Feller processes](60-probability/24-feller-processes).
     - >-
-      This sub-area is also for Markov chains and Markov processes in discrete and in
-      continuous time, transition functions, potential theory, local times, diffusions,
-      Schramm–Loewner evolution, jump processes, and branching processes.
+      This sub-area is also for Markov chains in discrete and in continuous time, potential
+      theory, local times, diffusions, Schramm–Loewner evolution, jump processes, and branching
+      processes.
 60Kxx:
   title: Special processes
   topics: MSC2020 subjects
