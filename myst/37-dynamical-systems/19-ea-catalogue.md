@@ -224,7 +224,8 @@ $\int F_L(x+a)\,d\mu_k(x)=\int F_L\,d((T_a)_*\mu_k)$, so by
 $L\,W_{1,d}((T_a)_*\mu_k,\mu_k)$, which tends to $0$.
 :::
 
-The following is a variance inequality for functions with bounded differences.
+The following is a variance inequality for functions with bounded differences. An exponential bound for the
+probability of a large deviation is in {prf:ref}`thm-bounded-differences-inequality`.
 
 :::{prf:lemma} Bounded differences
 :label: lem-wlp-bounded-differences
@@ -551,7 +552,7 @@ extreme amenability passes along it.
 :::
 
 The kernel argument of {prf:ref}`prop-ea-normal` turns
-Corollaries {prf:ref}`cor-wlp-ea` and {prf:ref}`cor-wlp-products` into computations of
+{prf:ref}`cor-wlp-ea` and {prf:ref}`cor-wlp-products` into computations of
 universal minimal flows of semidirect products.
 
 :::{prf:lemma}

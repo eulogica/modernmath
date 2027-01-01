@@ -136,31 +136,45 @@ results obtained in this way hold in arbitrary Polish spaces.
 % history
 
 Gale and Stewart studied infinite games of the kind of {prf:ref}`def-games` in 1953. They proved
-that open games are determined, showed with the axiom of choice that some games are not, and
-asked whether all Borel games are {cite:p}`GaleStewart1953`. The answer came by stages through the
-first levels of the hierarchy {cite:p}`Larson2012`. Martin proved
-{prf:ref}`thm-borel-determinacy` in 1974 {cite:p}`Martin1975`. By a result of Friedman of 1971,
-obtained before the theorem itself, such a proof cannot do without the axiom of replacement
-{cite:p}`Friedman1971`.
+that open games are determined (Corollary 7, p. 255, with the proof on p. 261 of
+{cite}`GaleStewart1953`), showed with the axiom of choice that some games are not (Theorem 1, pp.
+250–252 of {cite}`GaleStewart1953`), and asked how far determinacy extends, for instance to the
+Borel sets (Question 3, p. 266 of {cite}`GaleStewart1953`).
+The answer came by stages through the first levels of the hierarchy (p. 364 of
+{cite}`Martin1975`). Martin proved {prf:ref}`thm-borel-determinacy` in 1974
+{cite:p}`Martin1975` (p. 5 of {cite}`Larson2020`). By a result of Friedman of 1971, obtained
+before the theorem itself, such a proof cannot do without the axiom of replacement
+{cite:p}`Friedman1971` (p. 364 of {cite}`Martin1975`).
 
-The Wadge game was considered by Wadge in 1968 (Section 3.5 of {cite}`Larson2012`). The
-reducibility, the lemma ({prf:ref}`thm-wadge-lemma`), and the description of the complete sets
-({prf:ref}`thm-wadge-complete`) are from that work, which became a dissertation at Berkeley with
-the title “Reducibility and determinateness on the Baire space”. For a long time little of it
-was in print. Wadge published a survey of it in 2012 {cite:p}`Wadge2012`, and an early account
-by another hand is that of Van Wesep {cite:p}`VanWesep1978`.
+The Wadge game was considered by Wadge in 1968 (Section 3.5, p. 22 of {cite}`Larson2020`), after a
+seminar of 1967 in which Addison had asked for a simple proof that a certain
+$\boldsymbol{\Sigma}^0_3$ set is not $\boldsymbol{\Pi}^0_3$ (p. 5 of {cite}`Wadge1983`). The
+reducibility, the lemma
+({prf:ref}`thm-wadge-lemma`), and the description of the complete sets
+({prf:ref}`thm-wadge-complete`) are from that work, which became a dissertation at Berkeley in
+1983, with the title “Reducibility and determinateness on the Baire space” (Definition I.A.1,
+p. 33, and Theorems II.A.3 and II.A.4, p. 86 of {cite}`Wadge1983`). For a long time little of it
+was in print (p. 440 of {cite}`Moschovakis1980`). An early account by another hand is that of Van
+Wesep {cite:p}`VanWesep1978` (p. 434 of {cite}`LouveauSaintRaymond1987`); a paper of Wadge, “Early
+investigations of the degrees of Borel sets”, appeared in 2012 {cite:p}`Wadge2012` (p. 2 of
+{cite}`Medini2023`).
 
 For Borel sets the well-foundedness of the order ({prf:ref}`thm-wadge-well-order`) was proved by
-Wadge. Martin, using an idea of Monk, gave the short argument that extends to all sets of reals
-under the axiom of determinacy (Section 3.5 of {cite}`Larson2012`); it is the proof in the book
-of Kechris (Theorem 21.15 of {cite}`Kechris1995`).
+Wadge, who announced it in 1972, when Borel determinacy was still an assumption (pp. 6 and 194 of
+{cite}`Wadge1983`). Martin proved in 1973 that under the axiom of determinacy the order is
+well-founded on all sets of reals (p. 200 of {cite}`Wadge1983`). The short argument in the book of
+Kechris is credited there to Martin and Monk (Theorem 21.15 of {cite}`Kechris1995`); the idea of
+Monk is also mentioned by Larson (Section 3.5, p. 22 of {cite}`Larson2020`).
 
-A result of Hurewicz of 1928 on the analytic sets that are not $\boldsymbol{\Sigma}^0_2$ is an
-earlier theorem of a similar kind {cite:p}`Hurewicz1928`. Louveau and Saint Raymond extended it
-to all Borel classes with closed games in 1987, and drew from this the proof in second order
+Hurewicz proved in 1928 that an analytic set in a compact space that is not
+$\boldsymbol{\Sigma}^0_2$ has a relatively closed subset homeomorphic to the space of the
+irrational numbers (p. 100 of {cite}`Hurewicz1928`), an earlier theorem of a similar kind. Steel
+extended it to all Borel classes (p. 432 of {cite}`LouveauSaintRaymond1987`). Louveau and Saint
+Raymond did so with closed games in 1987, and drew from these games the proof in second order
 arithmetic of {prf:ref}`rem-louveau-saint-raymond` {cite:p}`LouveauSaintRaymond1987`. They
-showed later that second order arithmetic also proves the determinacy of the Wadge games of
-Borel sets {cite:p}`LouveauSaintRaymond1988`.
+announced there (p. 436 of {cite}`LouveauSaintRaymond1987`), and published in 1988 (Theorem 1, pp.
+15–17 of {cite}`LouveauSaintRaymond1988`), a proof in second order arithmetic that the Wadge games of
+Borel sets are determined.
 
 The text follows Sections 20 to 23 of the book of Kechris {cite:p}`Kechris1995`, and the book of
 Gao {cite:p}`Gao2009` for the games. The coarse degrees of {prf:ref}`def-wadge-degrees` are

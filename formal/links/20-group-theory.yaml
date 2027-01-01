@@ -1360,6 +1360,17 @@ ex:translation-number:
       declaration is the estimate that makes the value at zero a quasimorphism. Part (3) is not
       formalised.
     checked: 2026-12-25
+  - decl: [CircleDeg1Lift.isUnit_iff_bijective, CircleDeg1Lift.le_map_map_zero,
+      CircleDeg1Lift.map_map_zero_le, CircleDeg1Lift.tendsto_translation_number₀]
+    match: partial
+    note: >-
+      The first says that the invertible elements of the monoid are the bijective ones, so they form the group
+      of the example. The second is the first inequality in (1): φ(0) + n ≤ φ(ψ(0)), where n is the integer
+      part of ψ(0). In place of the strict upper bound φ(0) + n + 1 the third has φ(ψ(0)) ≤ φ(0) + m, where m is
+      the least integer with ψ(0) ≤ m; both hold for all monotone maps of the monoid in this form, and m ≤ n + 1.
+      The fourth is the formula for τ(φ) in (1): (φ ^ n) 0 / n converges to translationNumber φ, which Mathlib
+      defines as the limit along the powers of 2.
+    checked: 2026-12-27
 
 # Coxeter groups (Mathlib/GroupTheory/Coxeter, 25 December 2026).
 def:coxeter-system:
@@ -2385,6 +2396,146 @@ ex:small-classical-groups:
       the declarations.
     checked: 2026-12-27
 
+def:fc-centre:
+  - decl: [Toolkit.Tricks.Topology.relativelyCompactConjugacySubgroup, Toolkit.Tricks.Topology.mem_relativelyCompactConjugacySubgroup_iff]
+    source: paperformalizer
+    match: definition
+    note: >-
+      For a Hausdorff topological group, the subgroup of the elements whose conjugacy class has
+      compact closure. For the discrete topology this is the FC-centre, because the compact subsets
+      of a discrete space are the finite ones. FC-groups are not defined.
+    checked: 2027-01-01
+
+prop:fc-centre:
+  - decl: Subgroup.index_centralizer_eq_ncard
+    match: partial
+    note: >-
+      The first assertion of (1). In Mathlib the index of a subgroup and the number of elements of a
+      set are natural numbers, and they are 0 in the infinite case.
+    checked: 2026-12-29
+  - decl: [Toolkit.Tricks.Topology.relativelyCompactConjugacySubgroup, Toolkit.Tricks.Topology.mem_relativelyCompactConjugacySubgroup_map_iff]
+    source: paperformalizer
+    match: partial
+    note: >-
+      Part (2) without the centre, for a Hausdorff topological group: the elements whose conjugacy
+      class has compact closure form a subgroup, and every automorphism that is a homeomorphism
+      preserves it. For a discrete group these are all automorphisms. The finite index of the
+      centralisers of finite sets, and parts (3) and (4), are not formalised.
+    checked: 2027-01-01
+
+def:serre-graph:
+  - decl: [TauCeti.SerreGraph, TauCeti.SerreGraph.Connected, TauCeti.SerreGraph.IsTree, TauCeti.SerreGraph.Aut, TauCeti.SerreGraph.quotient, TauCeti.GTree]
+    source: tauceti
+    match: definition
+    note: >-
+      The terminus of an edge is defined as the origin of its reverse. A
+      connected graph is non-empty there, and a tree is a connected graph
+      in which every reduced closed path is empty, which is the same as a
+      connected non-empty graph without circuits. An action is a
+      homomorphism to the group of automorphisms, and the quotient graph
+      is defined for actions without inversion. The last declaration is a
+      tree with such an action. A free action has no name there: it is an
+      action without inversion for which the stabilisers of the vertices
+      are trivial.
+    checked: 2026-12-29
+
+thm:free-action-tree:
+  - decl: [TauCeti.GTree.isFreeGroup_of_stabilizer_eq_bot, TauCeti.GTree.Lifting.equivFreeGroup, TauCeti.GTree.Lifting.equivFreeGroup_symm_of, TauCeti.GTree.Lifting.tgt_dart]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the first sentence, in full. The next two
+      give a basis: for a tree of representatives that is the lift of a
+      maximal tree of the quotient graph, and for an orientation of the
+      quotient graph, it consists of one element g for each edge y of the
+      orientation outside the maximal tree. A lift of y goes from the
+      tree of representatives to its translate by g; the last declaration
+      says where it ends. That these are all the elements g ≠ 1 with an
+      edge from T to gT in the given orientation is not stated.
+    checked: 2026-12-29
+
+def:graph-of-groups:
+  - decl: [TauCeti.GraphOfGroups, TauCeti.GraphOfGroups.π₁Tree, TauCeti.SerreGraph.SpanningTree, TauCeti.GraphOfGroups.π₁Tree.equivPushoutI, TauCeti.GraphOfGroups.π₁Tree.equivHNNExtension]
+    source: tauceti
+    match: definition
+    note: >-
+      An edge and its reverse have one edge group, with a monomorphism
+      into the vertex group at the terminus of each of them. The
+      fundamental group is defined by the relations given here, relative
+      to any set T of edges; a maximal tree is the third declaration. The
+      last two declarations are the cases of a segment, with an
+      amalgamated free product, and of a loop, with an HNN extension.
+    checked: 2026-12-29
+
+thm:bass-serre-tree:
+  - decl: [TauCeti.GraphOfGroups.bassSerreTree, TauCeti.GraphOfGroups.bassSerreQuotientIso, TauCeti.GraphOfGroups.bassSerreVertex_surjective, TauCeti.GraphOfGroups.stabilizer_bassSerreVertex, TauCeti.GraphOfGroups.bassSerreDart_surjective, TauCeti.GraphOfGroups.stabilizer_bassSerreDart, TauCeti.GraphOfGroups.π₁Equiv, TauCeti.GraphOfGroups.π₁Equiv_vertexHom_mapPath_path, TauCeti.GraphOfGroups.π₁Tree.of_injective]
+    source: tauceti
+    match: same
+    note: >-
+      The tree is constructed for the fundamental group of closed paths
+      at a vertex of Y. The declaration π₁Equiv is the isomorphism of
+      this group with the group π₁(G,Y,T) of
+      Definition~\ref{def:graph-of-groups}, for every maximal tree T, and
+      the one after it says that the vertex groups correspond. A vertex
+      of the tree is given by a path p that starts at the base vertex,
+      and an edge by such a path p and an edge of Y that starts where p
+      ends. Their stabilisers are the conjugates by p of the vertex group
+      at the end of p and of the image of the edge group in it. The last
+      declaration is the embedding of the vertex groups.
+    checked: 2026-12-29
+
+thm:structure-group-acting-tree:
+  - decl: [TauCeti.GTree.exists_lifting, TauCeti.GTree.Lifting.graphOfGroups, TauCeti.GTree.Lifting.π₁TreeEquiv, TauCeti.GTree.Lifting.π₁Equiv, TauCeti.GraphOfGroups.π₁Equiv, TauCeti.GTree.Lifting.bassSerreIso, TauCeti.GTree.Lifting.bassSerreHom_mapV_smul, TauCeti.GTree.Lifting.bassSerreHom_mapE_smul]
+    source: tauceti
+    match: same
+    note: >-
+      A lifting consists of a maximal tree of the quotient graph, of
+      lifts of the vertices and edges to X, and of an element of G for
+      each edge y, the image of the generator g_y, which is 1 on the
+      maximal tree; it exists for every maximal tree. The vertex and edge
+      groups are the stabilisers of the lifts. The isomorphism of G with
+      π₁(G,Y,T) is stated for the maximal tree of the lifting, and the
+      two declarations named π₁Equiv give it for the same graph of groups
+      and any other maximal tree. The Bass–Serre tree is that of the
+      fundamental group at a vertex, and the last two declarations say
+      that the isomorphism of trees respects the actions.
+    checked: 2026-12-29
+
+prop:profinite-completion:
+  - decl: [ProfiniteGrp.ProfiniteCompletion.completion, ProfiniteGrp.ProfiniteCompletion.etaFn_injective_iff_residuallyFinite, ProfiniteGrp.ProfiniteCompletion.denseRange]
+    match: partial
+    note: >-
+      The profinite completion is defined as the limit of the finite
+      quotients of G, and it is a profinite group for every G. The map
+      from G to it is injective if and only if G is residually finite,
+      and its image is dense. The profinite topology on G itself is not
+      defined there, and the last sentence, which compares it with the
+      topology of a profinite group, is not covered.
+    checked: 2026-12-29
+
+prop:finitely-presented-kernel:
+  - decl: Group.IsFinitelyPresented.isFinitelyNormallyGenerated_ker
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), in full. Parts (2) and (3), on finite sets of relators
+      and of generators, are not stated.
+    checked: 2026-12-29
+
+prop:finitely-presented-finite-index:
+  - decl: TauCeti.Schreier.stabilizerEquiv
+    source: tauceti
+    match: related
+    note: >-
+      The Reidemeister–Schreier presentation of the stabiliser of a
+      point, for a transitive action of a group given by generators and
+      relators. The generators are the pairs of a point and a generator
+      of the group. For the action of G on the cosets of H, with H of
+      finite index, a finite presentation of G gives a finite
+      presentation of H in this way. The finiteness is not stated, and
+      the converse is not covered.
+    checked: 2026-12-29
+
 prop:cohomological-dimension-of-finite-groups:
   - decl: TauCeti.isOfTypeFP_of_invertible
     source: tauceti
@@ -3019,6 +3170,12 @@ prop:finite-index-centre-embedding:
     note: >-
       The implication from (b) to (a). It is proved in Mathlib for a finitely generated group with finitely many commutators.
     checked: 2026-12-29
+  - decl: Toolkit.Tricks.Topology.StructuralSupport.finite_commutator_of_center_finiteIndex
+    source: paperformalizer
+    match: partial
+    note: >-
+      The implication from (a) to (b), which holds without finite generation.
+    checked: 2027-01-01
 
 lem:cyclotomic-arithmetic:
   - decl: [IsCyclotomicExtension.Rat.isIntegralClosure_adjoin_singleton, IsCyclotomicExtension.Rat.adjoin_singleton_eq_top]

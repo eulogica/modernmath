@@ -798,6 +798,16 @@ ex:infinite-coin-tossing:
       The measure of a point is the product of the measures of its coordinates,
       which gives (1). Item (2) is not in Mathlib.
     checked: 2026-12-26
+  - decl: TauCeti.measurePreserving_binaryExpansion
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2) on the circle ℝ/ℤ in place of the interval. The map sends x to the class of the sum of the
+      numbers x n / 2 ^ (n + 1) in UnitAddCircle, and the image of the product of the uniform measures on Fin 2
+      is the Haar probability measure of the circle. Item (2) follows from it, because the projection from the
+      open interval (0, 1) to the circle is injective and carries Lebesgue measure to this measure, and only two
+      sequences have the sum 0 or 1.
+    checked: 2026-12-27
 
 def:random-subset:
   - decl: [ProbabilityTheory.setBernoulli, ProbabilityTheory.IsSetBernoulli,
@@ -1568,13 +1578,21 @@ thm:uniformly-integrable-martingales:
     checked: 2026-12-27
 
 thm:levy-convergence-theorem:
-  - decl: [MeasureTheory.tendsto_ae_condExp,
-      MeasureTheory.tendsto_eLpNorm_condExp]
+  - decl: [MeasureTheory.tendsto_ae_condExp, MeasureTheory.tendsto_eLpNorm_condExp]
     match: partial
     note: >-
-      The two claims of (1), for real functions. Item (2), for decreasing
-      sequences, is not in Mathlib.
+      The two claims of (1), for real functions. Item (2), for decreasing sequences, is not in Mathlib.
     checked: 2026-12-27
+  - decl: [MeasureTheory.tendsto_ae_condExp_iInf, MeasureTheory.MemLp.tendsto_eLpNorm_condExp,
+      MeasureTheory.MemLp.tendsto_eLpNorm_condExp_iInf]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the convergence almost everywhere in (2), for real functions. The other two are the
+      convergence in the mean in (1) and in (2), for functions in Lᵖ with p < ∞ and with values in a real
+      Banach space; the page has p = 1. The measure may be any finite measure. The convergence almost
+      everywhere for functions with values in a Banach space is not linked.
+    checked: 2026-12-28
 
 cor:levy-zero-one-law:
   - decl: MeasureTheory.Integrable.tendsto_ae_condExp
@@ -1768,6 +1786,65 @@ thm:markov-property-of-brownian-motion:
       This is the independence in (1), with the σ-algebra of the values up to
       the time a. Items (2) and (3) are not in Mathlib.
     checked: 2026-12-27
+
+def:exchangeable-event:
+  - decl: [TauCeti.Probability.exchangeableSigma, TauCeti.Probability.mem_exchangeableSigma_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      This is the σ-algebra of the exchangeable sets of item (1) for the index set ℕ, and the
+      characterisation of its members: measurable sets that are equal to their preimages under
+      x ↦ (x(π n)) for every permutation π of ℕ that moves only finitely many numbers. The events of
+      item (2) are the members of its preimage under the map ω ↦ (X n ω).
+    checked: 2026-12-29
+
+prop:tail-events-are-exchangeable:
+  - decl: [TauCeti.Probability.tailProcess_le_comap_exchangeableSigma,
+      TauCeti.Probability.pathTail_le_exchangeableSigma]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is item (2) for a sequence that is indexed by ℕ, and the second one is its
+      case for the coordinates of the space of all sequences. That the exchangeable sets form a
+      σ-algebra is part of the definition there.
+    checked: 2026-12-29
+
+thm:hewitt-savage:
+  - decl: [TauCeti.Probability.hewittSavage_trivial_of_iIndep,
+      TauCeti.Probability.exists_measurableSet_exchangeableSigma_ae_eq,
+      TauCeti.Probability.exchangeableSigma_trivial_of_infinitePi]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the theorem for the index set ℕ and for exchangeable sets, and the third
+      one is the same for the product measure itself. By the second one a set that is invariant up to
+      null sets is equal almost everywhere to an exchangeable set, so that the two together give the
+      theorem for sequences. Other infinite sets of indices are not treated.
+    checked: 2026-12-29
+
+ex:exchangeable-events:
+  - decl: TauCeti.Probability.pathTail_lt_exchangeableSigma
+    source: tauceti
+    match: related
+    note: >-
+      The declaration says that for sequences in every space with a nontrivial σ-algebra there are
+      exchangeable sets that are not in the tail σ-algebra. Its example is the set of the sequences that
+      visit a given set finitely often and an even number of times, and not the one of item (2).
+    checked: 2026-12-29
+
+thm:bounded-differences-inequality:
+  - decl: [ProbabilityTheory.iIndepFun.hasSubgaussianMGF_of_bounded_differences,
+      ProbabilityTheory.iIndepFun.measureReal_sub_integral_ge_le_of_bounded_differences,
+      ProbabilityTheory.iIndepFun.measureReal_abs_sub_integral_ge_le_of_bounded_differences]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations are the sub-Gaussian bound with the parameter D/4, the first inequality, and
+      the third one. The second inequality is the first one for the function -f. The variables form a family
+      with a finite index set, they need only be measurable almost everywhere, and D may be zero, where the
+      bounds of the probabilities say nothing. The boundedness of the function is
+      TauCeti.abs_sub_le_of_bounded_differences.
+    checked: 2026-12-29
 
 # 22-markov-processes
 
@@ -2426,4 +2503,36 @@ ex:ruin-probability:
       claim, and at these times X_t − ct is such a sum with the terms Yₙ − cWₙ,
       where the Wₙ are the waiting times. By the third one the mean of such a term
       is negative if there is a number ρ as in (1); this is the first claim of (2).
+    checked: 2026-12-29
+
+thm:conditional-independence-criterion:
+  - decl: [TauCeti.Probability.condExp_indicator_sup_eq_of_condIndep, TauCeti.Probability.condIndep_of_indicator_condExp_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the implication from (a) to (b), and the second is the
+      converse, for a finite measure. The conditions (c) and (d) are not
+      covered. The probability space is a standard Borel space, because
+      Mathlib's definition of conditional independence uses a regular
+      conditional probability.
+    checked: 2026-12-29
+
+thm:existence-of-gaussian-processes:
+  - decl: ProbabilityTheory.posSemidef_covariance
+    match: partial
+    note: >-
+      Item (1) for a finite family of square integrable variables: the
+      matrix of the covariances is positive semidefinite. This is the
+      claim for every finite set J. Item (2) was not found in Mathlib at
+      this commit, but it is in Tau Ceti.
+    checked: 2026-12-29
+  - decl: [TauCeti.IsSecondOrderField.posSemidef_covariance, TauCeti.exists_isGaussianProcess_coord, TauCeti.map_eq_of_isGaussianProcess]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), and the other two are (2): the existence, for the
+      coordinates on the space of the functions T → ℝ with a suitable
+      probability measure, and the uniqueness of the law. That the
+      function c is positive semidefinite is stated for the matrix with
+      the entries c(s,t), whose index set T may be infinite.
     checked: 2026-12-29

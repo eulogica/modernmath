@@ -1,43 +1,42 @@
 (sec-cardinal-arithmetic)=
 # Arithmetic of infinite cardinals
 
-The addition and the multiplication of infinite cardinals are simple: an infinite set
-$X$ is equinumerous with $X\times X$, and so the sum and the product of two cardinals,
-one of which is infinite, are the greater of the two. This page enumerates the
-infinite cardinals by the ordinals, as $\aleph_0<\aleph_1<\aleph_2<\cdots$
-({prf:ref}`def-aleph-numbers` and {prf:ref}`prop-aleph-numbers`), proves
-the theorem on $X\times X$ ({prf:ref}`thm-infinite-cardinal-square`), and deduces the
-rules for sums, products, and unions ({prf:ref}`thm-cardinal-absorption`), for
-cancellation ({prf:ref}`prop-cardinal-cancellation`), for the complements of
-small sets ({prf:ref}`prop-small-subsets`), and for divisibility
-({prf:ref}`prop-cardinal-divisibility`). It then computes the number of finite
-sequences and finite subsets of a set ({prf:ref}`thm-finite-sequences-cardinality`)
-and the cardinalities of free algebraic structures
-({prf:ref}`prop-free-constructions-cardinality`). Powers with an infinite
-exponent are larger: $\lambda^{\kappa}=2^{\kappa}$ if $2\leq\lambda\leq\kappa$ and
-$\kappa$ is infinite ({prf:ref}`prop-infinite-cardinal-powers`), with
-applications to sets of functions ({prf:ref}`prop-function-sets-cardinality`)
-and to the set of real numbers ({prf:ref}`thm-continuum-cardinality` and
-{prf:ref}`rem-continuum-hypothesis`). Iterated powers of two give the beth numbers
-({prf:ref}`def-beth-numbers` and {prf:ref}`prop-beth-numbers`). The last
-three results bound the cardinality of a set with a countable cover
-({prf:ref}`prop-countable-cover-cardinality`), of a direct limit
-({prf:ref}`prop-direct-limit-cardinality`), and of the ordinals given by the
-operations of ordinal arithmetic
-({prf:ref}`prop-ordinal-operations-cardinality`).
+By the axiom of choice, every infinite set $X$ is equinumerous with $X\times X$. So the
+addition and the multiplication of infinite cardinals are simple: if at least one of two
+cardinals is infinite, their sum is the greater of the two, and so is their product if
+neither of them is $0$. This page enumerates the infinite cardinals by the ordinals, as
+$\aleph_0<\aleph_1<\aleph_2<\cdots$ ({prf:ref}`def-aleph-numbers` and
+{prf:ref}`prop-aleph-numbers`), proves the theorem on $X\times X$
+({prf:ref}`thm-infinite-cardinal-square`), and deduces the rules for sums, products, and
+unions ({prf:ref}`thm-cardinal-absorption`), for cancellation
+({prf:ref}`prop-cardinal-cancellation`), for the complements of small sets
+({prf:ref}`prop-small-subsets`), and for divisibility
+({prf:ref}`prop-cardinal-divisibility`). It then computes the number of finite sequences
+and finite subsets of a set ({prf:ref}`thm-finite-sequences-cardinality`) and the
+cardinalities of free algebraic structures
+({prf:ref}`prop-free-constructions-cardinality`). Powers with an infinite exponent are
+larger: $\lambda^{\kappa}=2^{\kappa}$ if $2\leq\lambda\leq\kappa$ and $\kappa$ is
+infinite ({prf:ref}`prop-infinite-cardinal-powers`), with applications to sets of
+functions ({prf:ref}`prop-function-sets-cardinality`) and to the set of real numbers
+({prf:ref}`thm-continuum-cardinality` and {prf:ref}`rem-continuum-hypothesis`). Iterated
+powers of two give the beth numbers ({prf:ref}`def-beth-numbers` and
+{prf:ref}`prop-beth-numbers`). The last three results bound the cardinality of a set
+with a countable cover ({prf:ref}`prop-countable-cover-cardinality`), of a direct limit
+({prf:ref}`prop-direct-limit-cardinality`), and of the ordinals given by the operations
+of ordinal arithmetic ({prf:ref}`prop-ordinal-operations-cardinality`).
 
 A cardinal is an ordinal that is not equinumerous with a smaller one, and $|X|$ is the
 cardinality of the set $X$ ({prf:ref}`def-cardinality`). The letters
-$\kappa,\lambda,\mu,\nu$ stand for cardinals. Sums, products, and powers of cardinals
-are those of {prf:ref}`def-cardinal-operations`; only
-{prf:ref}`prop-ordinal-operations-cardinality` speaks of the operations of
-ordinal arithmetic. For sets $X$ and $Y$, $\mathcal{P}(X)$ is the set of all subsets
-of $X$ and ${}^{X}Y$ is the set of all functions from $X$ to $Y$. The proofs use
-freely the laws and the monotonicity of the operations
-({prf:ref}`prop-cardinal-operations-laws`) and the computation of the
-cardinalities of unions, products, and sets of functions
-({prf:ref}`prop-cardinality-set-operations`), and that $|X|\leq|Y|$ if there is
-an injective function $X\to Y$ or a surjective function $Y\to X$
+$\kappa,\lambda,\mu,\nu$ stand for cardinals, except that $\lambda$ is also a limit
+ordinal in the definitions and the properties of the aleph and the beth numbers. Sums,
+products, and powers of cardinals are those of {prf:ref}`def-cardinal-operations`; only
+{prf:ref}`prop-ordinal-operations-cardinality` speaks of the operations of ordinal
+arithmetic. For sets $X$ and $Y$, $\mathcal{P}(X)$ is the set of all subsets of $X$ and
+${}^{X}Y$ is the set of all functions from $X$ to $Y$. The proofs use freely the laws
+and the monotonicity of the operations ({prf:ref}`prop-cardinal-operations-laws`) and
+the computation of the cardinalities of unions, products, and sets of functions
+({prf:ref}`prop-cardinality-set-operations`), and that $|X|\leq|Y|$ if there is an
+injective function $X\to Y$ or a surjective function $Y\to X$
 ({prf:ref}`prop-cardinality-basic`).
 
 (sec-aleph-numbers)=
@@ -385,7 +384,7 @@ element.
 :::{prf:proposition}
 :label: prop-free-constructions-cardinality
 
-Let $X$ be a set. Rings have an identity element.
+Let $X$ be a set. Rings have an identity element, and the zero ring is one of them.
 
 1. If $X\neq\emptyset$, the free monoid, the free group, and the free abelian group on
    $X$ have cardinality $\max(|X|,\aleph_0)$.
@@ -611,11 +610,13 @@ $\kappa\leq\beth_\kappa<\beth_\alpha$.
 By {prf:ref}`thm-continuum-cardinality` and {prf:ref}`prop-aleph-numbers`(2) the
 cardinality of $\mathbb{R}$ is $\aleph_\alpha$ for some $\alpha\geq1$. The
 *continuum hypothesis* is the statement $2^{\aleph_0}=\aleph_1$, and the *generalised continuum hypothesis* is the statement
-that $2^{\aleph_\alpha}=\aleph_{\alpha+1}$ for every ordinal $\alpha$; it is independent of
-the axioms of set theory ZFC. The generalised continuum hypothesis
-holds if and only if $\beth_\alpha=\aleph_\alpha$ for every $\alpha$. Indeed, if it holds,
-the two functions satisfy the same recursion; and if $\beth_\alpha=\aleph_\alpha$ for every
-$\alpha$, then $2^{\aleph_\alpha}=2^{\beth_\alpha}=\beth_{\alpha+1}=\aleph_{\alpha+1}$.
+that $2^{\aleph_\alpha}=\aleph_{\alpha+1}$ for every ordinal $\alpha$. If the axioms of
+set theory ZFC are consistent, then neither of the two hypotheses can be proved from
+them, and neither can be refuted; the proof of this is left out here. The generalised
+continuum hypothesis holds if and only if $\beth_\alpha=\aleph_\alpha$ for every
+$\alpha$. Indeed, if it holds, the two functions satisfy the same recursion; and if
+$\beth_\alpha=\aleph_\alpha$ for every $\alpha$, then
+$2^{\aleph_\alpha}=2^{\beth_\alpha}=\beth_{\alpha+1}=\aleph_{\alpha+1}$.
 :::
 
 (sec-cardinality-covers-limits)=
@@ -698,11 +699,12 @@ of cardinals.
    $|\alpha^{\beta}|=\max(|\alpha|,|\beta|)$.
 1. If $\kappa$ is infinite and $\alpha,\beta<\kappa$, then $\alpha+\beta<\kappa$,
    $\alpha\cdot\beta<\kappa$, and $\alpha^{\beta}<\kappa$.
-1. Let $\kappa$ be infinite and let $(f_i)_{i\in I}$ be a family of functions from
-   ordinals to ordinals with $|I|\leq\kappa$ and
-   $|f_i(\xi)|\leq\max(\kappa,|\xi|)$ for all $i\in I$ and all ordinals $\xi$. Then the
+1. Let $\kappa$ be infinite, let $I$ be a set with $|I|\leq\kappa$, and let
+   $(i,\xi)\mapsto f_i(\xi)$ be a class function that assigns an ordinal to every
+   $i\in I$ and every ordinal $\xi$, with $|f_i(\xi)|\leq\max(\kappa,|\xi|)$. Then the
    supremum of the ordinals $f_{i_1}(f_{i_2}(\cdots f_{i_n}(\alpha)\cdots))$, for
-   $n\in\mathbb{N}$ and $i_1,\dots,i_n\in I$, has cardinality at most
+   $n\in\mathbb{N}$ and $i_1,\dots,i_n\in I$, where $n=0$ gives $\alpha$, has
+   cardinality at most
    $\max(\kappa,|\alpha|)$.
 :::
 
@@ -744,37 +746,44 @@ $\max(|I|,\aleph_0)\leq\kappa\leq\mu$ of these, by
 % history
 
 The sequence of the infinite cardinals comes from Cantor's theory of the transfinite ordinals.
-In 1883 Cantor collected the ordinals with countably many predecessors in the second number
-class, and showed that its cardinality is the next one after that of the natural numbers; the
-third class gives the following one, and so on {cite:p}`Cantor1883`. The notation with alephs was
-introduced in the first of two articles of 1895 and 1897, which present the arithmetic of the
-cardinals and of the ordinals ({cite}`Cantor1895`; {cite}`Cantor1897`). That
+In 1883 Cantor collected the ordinals with a countable infinite set of predecessors in the second
+number class, and showed that its cardinality is the next one after that of the natural numbers
+(§§11–13, pp. 579–582 of {cite}`Cantor1883`); the third class gives the following one, and so on
+{cite:p}`Cantor1883`. Two articles of 1895 and 1897 present the arithmetic of the cardinals and of
+the ordinals. The first introduces the notation with alephs and announces the sequence of the alephs
+(§6, p. 495 of {cite}`Cantor1895`), and the second shows that $\aleph_1$ is the cardinality of the
+second number class (§16, pp. 227–229 of {cite}`Cantor1897`). That
 $\kappa\cdot\kappa=\kappa$ holds for the cardinality of the real numbers is contained in
 Cantor's result of 1878 on the points of the line and of the plane {cite:p}`Cantor1878`. The
 first published proof of {prf:ref}`thm-infinite-cardinal-square` for all alephs is in Hessenberg's
 book of 1906 (§77, Theorem LXVII, p. 108 of {cite}`Hessenberg1906`); see p. 35 of {cite}`Jech2003`.
 Hessenberg adds that, as Bernstein had told him, Cantor was the first to prove the theorem but had
-not published his proof (p. 109 of {cite}`Hessenberg1906`). Tarski proved in 1924 that the
-statement for all infinite cardinals is equivalent to the axiom of choice, if a cardinal is not
-supposed to be the cardinality of a well-ordered set, and that the same is true of the rule
-$\kappa\cdot\lambda=\kappa+\lambda$ and of some of the rules of cancellation
-{cite:p}`Tarski1924`.
+not published his proof (p. 109 of {cite}`Hessenberg1906`). Tarski proved in 1924 that the axiom of
+choice is equivalent to the statement that every infinite set $X$ is equinumerous with $X\times X$.
+It is equivalent as well to the statement that $X\times Y$ is equinumerous with the disjoint union
+of $X$ and $Y$ for all infinite sets $X$ and $Y$, and to the statement that two infinite sets $X$
+and $Y$ are equinumerous if $X\times X$ and $Y\times Y$ are (Theorems 1 to 3, pp. 150–152 of
+{cite}`Tarski1924`).
 
 The powers with an infinite exponent were studied in connection with the continuum problem.
-Bernstein's dissertation of 1901 contains the formula
+Bernstein's dissertation of 1901 contains, in the printing of 1905, the formula
 $\aleph_n^{\aleph_0}=\aleph_n\cdot2^{\aleph_0}$ for finite $n$ (p. 150 of {cite}`Bernstein1905`).
 The continuum hypothesis goes back to 1878, when Cantor conjectured that an infinite set of real
 numbers is either countable or equinumerous with the set of all real numbers (pp. 257–258 of
 {cite}`Cantor1878`). The generalised hypothesis was introduced by Hausdorff in 1908, as a hypothesis
 on one regular cardinal at a time, under the name of Cantor's aleph hypothesis; for the cardinal
 $\aleph_{\alpha+1}$ it says that $2^{\aleph_\alpha}=\aleph_{\alpha+1}$ (p. 494 of
-{cite}`Hausdorff1908`). Gödel proved in 1938 that it is consistent with the other axioms of set
-theory {cite:p}`Godel1938`, and Cohen proved in 1963, by the method of forcing, that the continuum
-hypothesis cannot be derived from them {cite:p}`Cohen1963`.
+{cite}`Hausdorff1908`). Gödel announced in 1938 that the axiom of choice and the generalised
+continuum hypothesis are consistent with the other axioms of set theory, if these are consistent (p.
+556 of {cite}`Godel1938`). Cohen proved in 1963, by the method of forcing, that the continuum
+hypothesis cannot be derived from the axioms of set theory with the axiom of choice, if they are
+consistent; the proof is in two notes ({cite}`Cohen1963`; pp. 108–110 of {cite}`Cohen1964`). Both
+results are proved in Jech's book (Theorems 13.16, 13.18, 13.20, and 14.32 of {cite}`Jech2003`).
 
 The text follows Chapters 3 to 5 of Jech's book {cite:p}`Jech2003` for the alephs, the powers,
-and the beth numbers. For {prf:ref}`thm-finite-sequences-cardinality` see also Corollary A.3.4
-of {cite}`TentZiegler2012`.
+and the beth numbers. For the finite sequences in {prf:ref}`thm-finite-sequences-cardinality` see
+Corollary A.3.4 of {cite}`TentZiegler2012`; the statement on the finite subsets is an exercise in
+Jech's book (Exercise 5.2 of {cite}`Jech2003`).
 
 % formalisation-note
 

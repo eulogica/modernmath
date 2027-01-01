@@ -198,6 +198,10 @@ $$
 {prf:ref}`lem-right-derivative-sign` gives $\varphi(t)\le\varphi(a)=0$. Since $\exp$ is positive and $u$ is nonnegative, $u(t)=0$.
 :::
 
+For the integral curves of a field that is Lipschitz on the whole space, for all times, see
+{prf:ref}`thm-integral-curves-of-time-dependent-fields`. The derivative of the solutions with respect to the initial value is treated in
+{prf:ref}`thm-derivative-with-respect-to-parameters`.
+
 :::{prf:theorem} Lipschitz dependence on the initial value
 :label: thm-picard-flow-lipschitz
 

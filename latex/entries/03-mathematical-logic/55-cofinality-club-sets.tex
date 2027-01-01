@@ -44,7 +44,14 @@ infinite and $\kappa,\lambda<\mu$, then $\kappa\cdot\lambda<\mu$.
 
 \begin{definition}[Cofinal subset, cofinality]\label{def:cofinality}
 \uses{def:cardinality, def:ordinal}
-\source{\cite[p.~31]{Jech2003}}
+\earliest{\cite[\S45, p.~73]{Hessenberg1906} for limit ordinals, as the least order type of a
+  cofinal subset and without a name for it}
+\origin{\cite[\S1, p.~440, and \S3, p.~444]{Hausdorff1908} for linearly ordered sets, as the
+  least ordinal that is the order type of a cofinal subset; \cite[p.~31]{Jech2003} for limit
+  ordinals, with increasing sequences; \cite[Definition~10.30, p.~32]{Kunen1980} for ordinals,
+  with functions; \cite[511B(a), p.~13]{Fremlin2008} for preordered sets, as here}
+\othername{\cite[\S45, p.~73]{Hessenberg1906}: a cofinal subset of a limit ordinal is a
+  \emph{Kern} of it}
 Let $P$ be a preordered set. A subset $A\subseteq P$ is \emph{cofinal} in $P$ if for
 every $x\in P$ there is $a\in A$ with $x\leq a$. The \emph{cofinality}
 $\operatorname{cf}(P)$ of $P$ is the least cardinality of a cofinal subset of $P$. The
@@ -60,6 +67,12 @@ Proposition~\ref{prop:cofinality-orders}(5).
 
 \begin{proposition}\label{prop:cofinality-orders}
 \uses{def:cofinality, def:well-order}
+\earliest{\cite[Theorem~XLI, p.~75]{Hessenberg1906} for limit ordinals in item (5): the cofinal
+  subsets of least order type have the type of an initial ordinal}
+\origin{\cite[Theorems~I, II, and~IV, pp.~440--444]{Hausdorff1908} for items (2), (3), and (5);
+  \cite[\S6, Theorems~I and~II, pp.~129--132]{Hausdorff1914} for the same items;
+  \cite[513B(a), p.~26, and 513E(a) and~(e), pp.~27--28]{Fremlin2008} for the two inequalities
+  in item (1), the first for partially ordered sets}
 Let $P$ and $Q$ be preordered sets and let $K$, $L$, and $W$ be linearly ordered sets.
 \begin{enumerate}
 \item $\operatorname{cf}(P)\leq|P|$; $\operatorname{cf}(P)=0$ if and only if
@@ -132,6 +145,16 @@ $\kappa$ onto $B$, $\operatorname{cf}(\kappa)=\operatorname{cf}(W)=\kappa$.
 
 \begin{proposition}\label{prop:cofinality-ordinals}
 \uses{def:cofinality, def:normal-function, def:ordinal-arithmetic, def:aleph-numbers}
+\earliest{\cite[\S15, Theorem~K, p.~225]{Cantor1897} for the countable limit ordinals in
+  item (1)}
+\origin{\cite[\S2, p.~442]{Hausdorff1908} for $\omega_\alpha$ in item (4);
+  \cite[Exercises~12 and~20, p.~262]{Enderton1977} for item (2) and, at limit ordinals, for item
+  (4); \cite[Lemmas~3.6 and~3.7, pp.~31--32]{Jech2003} for items (1) and (3), for
+  limit ordinals; \cite[Lemma~I.13.10, p.~74]{Kunen2011} for items (1), (3), and $\omega_\alpha$
+  in item (4), for limit ordinals}
+\otherhypotheses{\cite[\S6, Theorem~III, p.~132]{Hausdorff1914} for regular initial ordinals
+  $\alpha$ in item (2); \cite[Lemma~3.9, p.~32]{Jech2003} for infinite cardinals $\alpha$ in
+  item (2)}
 Let $\alpha$ and $\beta$ be ordinals.
 \begin{enumerate}
 \item $\operatorname{cf}(\alpha)\leq|\alpha|\leq\alpha$ and
@@ -206,7 +229,18 @@ ordinal; and $\alpha\cdot0=0$.
 
 \begin{definition}[Regular, singular, and inaccessible cardinals]\label{def:regular-cardinal}
 \uses{def:cofinality, def:strong-limit-cardinal}
-\source{\cite[p.~32]{Jech2003}; \cite[p.~58]{Jech2003}}
+\earliest{\cite[\S2, p.~442]{Hausdorff1908} for regular and singular;
+  \cite[Definition~1 and Theorem~1, pp.~292--293]{SierpinskiTarski1930} for inaccessible, with
+  $\aleph_0$ counted among the inaccessible cardinals}
+\origin{\cite[pp.~32 and~58]{Jech2003}; \cite[Definitions~10.34 and~10.39,
+  pp.~33--34]{Kunen1980}}
+\othername{\cite[Definition~10.39, p.~34]{Kunen1980} and \cite[Definition~I.13.30,
+  p.~78]{Kunen2011}: \emph{strongly inaccessible}}
+\othermeaning{\cite[p.~292]{SierpinskiTarski1930} reports that Kuratowski proposed
+  \emph{inaccessible} for the regular limit cardinals; \cite[p.~316]{ErdosTarski1943}: the same
+  cardinals are \emph{inaccessible} or \emph{weakly inaccessible}, with $\aleph_0$ among them;
+  \cite[\S6, p.~130]{Hausdorff1914}: an ordinal greater than $0$ is \emph{regular} if it is not
+  cofinal with a smaller one, so $1$ is regular}
 An infinite cardinal $\kappa$ is \emph{regular} if $\operatorname{cf}(\kappa)=\kappa$, and
 \emph{singular} if $\operatorname{cf}(\kappa)<\kappa$. A cardinal is
 \emph{inaccessible} if it is uncountable, regular, and a strong limit cardinal.
@@ -214,7 +248,12 @@ An infinite cardinal $\kappa$ is \emph{regular} if $\operatorname{cf}(\kappa)=\k
 
 \begin{theorem}\label{thm:successor-cardinal-regular}
 \uses{def:regular-cardinal, def:successor-cardinal, def:aleph-numbers}
-\source{\cite[Corollary~5.3]{Jech2003}}
+\earliest{\cite[Theorem~XL, p.~71, \S54, pp.~82--83, and \S77, pp.~108--109]{Hessenberg1906}
+  for item (1): the limit of at most $\aleph_\gamma$ ordinals of cardinality at most $\aleph_\gamma$ has
+  cardinality at most $\aleph_\gamma$}
+\origin{\cite[Theorem~III, p.~443]{Hausdorff1908}, \cite[\S5, Theorem~II, p.~129, and \S6,
+  p.~131]{Hausdorff1914}, \cite[Corollary~5.3, p.~49]{Jech2003}, and \cite[Lemma~10.37,
+  p.~33]{Kunen1980} for item (1)}
 \begin{enumerate}
 \item For every infinite cardinal $\kappa$ the cardinal $\kappa^{+}$ is regular. So
   $\aleph_{\alpha+1}$ is regular for every ordinal $\alpha$.
@@ -244,6 +283,12 @@ greater than every member of $A$.
 \begin{proposition}\label{prop:regular-singular-cardinals}
 \uses{def:regular-cardinal, def:aleph-numbers, def:cardinal-operations,
   def:successor-cardinal}
+\earliest{\cite[\S\S2 and~3, pp.~442--444]{Hausdorff1908} for items (1) and (3), from which
+  item (4) follows}
+\origin{\cite[\S6, Theorem~IV, pp.~132--133]{Hausdorff1914} for item (2), with sums of ordinals;
+  \cite[Lemma~3.8, p.~32]{Jech2003} for item (1); \cite[Theorem~I.13.11, p.~74]{Kunen2011} for
+  the unions in item (2); \cite[Chapter~10, Problem~10, p.~52]{KomjathTotik2006} for the sums of
+  cardinals in item (2)}
 \begin{enumerate}
 \item $\aleph_0$ is regular, and $\operatorname{cf}(\alpha)$ is a regular cardinal for
   every limit ordinal $\alpha$.
@@ -288,7 +333,11 @@ $\aleph_\alpha$ for some $\alpha$ (Proposition~\ref{prop:aleph-numbers}(2)).
 
 \begin{proposition}\label{prop:small-unions}
 \uses{def:cofinality, def:regular-cardinal}
-\source{\cite[Lemma~3.10]{Jech2003}}
+\earliest{\cite[\S6, Theorem~IV and the remark after it, pp.~132--133]{Hausdorff1914} for the
+  second sentence, with sums of ordinals in the place of unions}
+\origin{\cite[Theorem~9T, p.~260]{Enderton1977}; \cite[Lemma~3.10, p.~32]{Jech2003};
+  \cite[Theorem~I.13.11, p.~74]{Kunen2011}; \cite[Chapter~10, Problems~9 and~10,
+  p.~52]{KomjathTotik2006}, with sums of cardinals}
 Let $\kappa$ be an infinite cardinal. The cofinality of $\kappa$ is the least cardinal
 $\lambda$ such that $\kappa$ is the union of $\lambda$ sets of cardinality less than
 $\kappa$. So $\kappa$ is singular if and only if it is the union of fewer than $\kappa$
@@ -310,6 +359,12 @@ $\kappa\leq|I|\cdot\mu<\kappa$, a contradiction.
 
 \begin{proposition}\label{prop:inaccessible-cardinals}
 \uses{def:regular-cardinal, def:aleph-numbers, def:beth-numbers, def:successor-cardinal}
+\earliest{\cite[Theorem~2(a), p.~293]{SierpinskiTarski1930} for item (1)}
+\origin{\cite[Lemma~9K(a), p.~255, and Exercises~11 and~15, pp.~257 and~262]{Enderton1977} for
+  item (1) and the beth numbers in item (2); \cite[Lemma~I.13.31, p.~78]{Kunen2011} for
+  $\aleph_\kappa=\beth_\kappa=\kappa$}
+\otherhypotheses{\cite[\S3, p.~443]{Hausdorff1908} and \cite[p.~33]{Jech2003} for
+  $\aleph_\kappa=\kappa$, for every regular limit cardinal $\kappa>\aleph_0$}
 Let $\kappa$ be an inaccessible cardinal.
 \begin{enumerate}
 \item $\kappa$ is a regular limit cardinal.
@@ -340,7 +395,9 @@ Proposition~\ref{prop:beth-numbers}(2).
 
 \begin{remark}\label{rem:inaccessible-existence}
 \uses{def:regular-cardinal, prop:regular-singular-cardinals, prop:limit-cardinals}
-\source{\cite[p.~33]{Jech2003}}
+\origin{\cite[p.~292]{SierpinskiTarski1930}, without proof, for the axiom systems of the time;
+  for the regular limit cardinals it is assumed that the generalised continuum hypothesis is
+  compatible with the axioms; \cite[pp.~33 and~58]{Jech2003}; \cite[p.~34]{Kunen1980}; \cite[p.~79]{Kunen2011}}
 The cardinal $\aleph_0$ is a regular strong limit cardinal, which is why inaccessible
 cardinals are required to be uncountable. The regular uncountable limit cardinals are
 called weakly inaccessible. If ZFC is consistent, the existence of weakly inaccessible
@@ -352,7 +409,14 @@ of inaccessible ones.
 
 \begin{theorem}\label{thm:koenig-cofinality}
 \uses{def:cofinality, def:cardinal-operations}
-\source{\cite[Theorem~3.11]{Jech2003}; \cite[Corollaries~5.12 and~5.13]{Jech2003}}
+\origin{\cite[Theorem~3.11, p.~33, and Corollaries~5.12 and~5.13, pp.~54--55]{Jech2003};
+  \cite[Lemma~10.40 and Corollary~10.41, p.~34]{Kunen1980} for item (1) and for $2^\kappa$ in
+  item (2); \cite[Theorem~I.13.12, p.~75]{Kunen2011} for item (2); \cite[Chapter~10,
+  Problems~20 and~21, p.~53]{KomjathTotik2006}}
+\otherhypotheses{\cite[pp.~178--179]{Konig1905} for the cardinals $\kappa=\aleph_{\mu+\omega}$:
+  $\kappa<\kappa^{\aleph_0}$, so $2^{\aleph_0}\neq\kappa$; \cite[\S5, p.~128]{Hausdorff1914}
+  for $\kappa<\kappa^{\aleph_0}$, where $\kappa$ is the limit of an increasing sequence of
+  infinite cardinals}
 Let $\kappa$ be an infinite cardinal.
 \begin{enumerate}
 \item $\kappa<\kappa^{\operatorname{cf}(\kappa)}$.
@@ -385,6 +449,10 @@ Theorem~\ref{thm:continuum-cardinality}(1).
 
 \begin{proposition}\label{prop:strong-limit-small-subsets}
 \uses{def:cofinality, def:strong-limit-cardinal}
+\otherhypotheses{\cite[Theorem~5.20(iii)(a), p.~57]{Jech2003} for item (2), one size of subsets
+  at a time and with functions in their place: $\kappa^\lambda=\kappa$ if $\lambda$ is infinite,
+  $\lambda<\operatorname{cf}(\kappa)$, and $\mu^\lambda<\kappa$ for every $\mu<\kappa$;
+  \cite[Exercise~5.21, p.~60]{Jech2003} for regular $\kappa$: $\kappa^{<\kappa}=\kappa$}
 Let $\kappa$ be a strong limit cardinal.
 \begin{enumerate}
 \item The set of the subsets of $\kappa$ that are contained in some $\alpha<\kappa$ has
@@ -413,6 +481,12 @@ most $\kappa$ such sets by (1), and the sets with one element are among them.
 
 \begin{theorem}[Infinite pigeonhole principle]\label{thm:infinite-pigeonhole}
 \uses{def:cofinality}
+\earliest{\cite[p.~430]{ErdosRado1956} for items (1) and (2), stated without proof, as partition
+  relations with exponent $1$}
+\origin{\cite[p.~136]{HajnalLarson2010} for item (1), as the relation
+  $\kappa\to(\kappa)^1_\gamma$ for $\gamma<\operatorname{cf}(\kappa)$}
+\otherhypotheses{\cite[p.~187]{Farah2026} for item (1) with $|X|$ regular;
+  \cite[p.~107]{Jech2003} for item (2) with $Y$ finite}
 Let $X$ be an infinite set, $Y$ a set, and $f\colon X\to Y$ a function.
 \begin{enumerate}
 \item If $|Y|<\operatorname{cf}(|X|)$, there is $y\in Y$ with $|f^{-1}(\{y\})|=|X|$. More
@@ -454,6 +528,8 @@ is infinite. But $g^{-1}(\{E\})\subseteq E$ is finite.
 
 \begin{proposition}\label{prop:eventually-constant}
 \uses{def:cofinality}
+\otherhypotheses{\cite[Chapter~20, Problem~20, p.~87]{KomjathTotik2006} for monotone functions
+  $\omega_1\to\mathbb{R}$, although $\mathbb{R}$ has at least $\aleph_1$ elements}
 Let $P$ be a partially ordered set.
 \begin{enumerate}
 \item Let $L$ be a linearly ordered set with $|P|<\operatorname{cf}(L)$, and let
@@ -488,6 +564,10 @@ every $x\geq y$ some $b\geq x$ with $F(b)=p$, and $F(x)=p$ as in (1). Take $a=y$
 
 \begin{proposition}\label{prop:iteration-below-cofinality}
 \uses{def:cofinality}
+\otherhypotheses{\cite[Lemma~6.13, pp.~79--80]{Kunen1980} for a regular cardinal
+  $\delta>\omega$ and fewer than $\delta$ functions of finitely many variables: the ordinals
+  $\gamma<\delta$ that are closed under them form a club; \cite[Exercise~8.2,
+  p.~103]{Jech2003} for one function on a regular uncountable cardinal, in the same form}
 Let $\delta$ be an ordinal with $\operatorname{cf}(\delta)>\omega$ and let
 $(f_i)_{i\in I}$ be a family of functions from $\delta$ to $\delta$ with
 $|I|<\operatorname{cf}(\delta)$. For every $\alpha<\delta$ the supremum of the ordinals
@@ -509,7 +589,20 @@ Proposition~\ref{prop:cofinality-ordinals}(2) applies.
 
 \begin{definition}[Club sets, stationary sets]\label{def:club-stationary}
 \uses{def:cofinality, def:supremum-ordinals}
-\source{\cite[Definition~8.1]{Jech2003}}
+\earliest{\cite[\S1, p.~281]{Veblen1908} for closed sets, with the same notion for the cofinal
+  subsets of $\delta$; \cite[\S1, pp.~255 and~257]{Neumer1951} for regular initial ordinals
+  $\delta>\omega$: the closed sets that are similar to $\delta$, and, without a name, the sets
+  whose complement contains none of these}
+\origin{\cite[p.~266]{Bloch1953} for stationary sets of countable ordinals, defined by regressive
+  functions, with the condition on closed sets as Theorem~I; \cite[p.~140]{Fodor1956} for limit
+  ordinals; \cite[Definition~8.1, p.~91, and p.~99]{Jech2003} for regular uncountable cardinals and for limit ordinals of uncountable
+  cofinality; \cite[Definitions~6.6 and~6.9, pp.~77--78]{Kunen1980} for the same, with clubs in
+  every limit ordinal}
+\othername{\cite[\S1, p.~281]{Veblen1908}: \emph{internally closed} for closed, for a cofinal
+  subset of $\delta$; \cite[\S1, p.~255]{Neumer1951} and \cite[p.~140]{Fodor1956}: \emph{Band} for a
+  club; \cite[Definition~6.6, p.~77]{Kunen1980}: \emph{c.u.b.}}
+\othermeaning{\cite[p.~90]{KomjathTotik2006}: if $\operatorname{cf}(\delta)=\omega$, no subset
+  of $\delta$ is \emph{stationary}}
 Let $\delta$ be an ordinal. A subset $C\subseteq\delta$ is \emph{closed} in $\delta$ if
 $\sup A\in C$ for every nonempty $A\subseteq C$ with $\sup A<\delta$. A \emph{club} in
 $\delta$, or \emph{closed unbounded} set, is a subset of $\delta$ that is closed and
@@ -558,7 +651,9 @@ greater than $\gamma$; let $\beta'$ be the least of them.
 
 \begin{proposition}\label{prop:club-enumeration}
 \uses{def:club-stationary, def:regular-cardinal, def:normal-function}
-\source{\cite[p.~92]{Jech2003}}
+\earliest{\cite[Theorem~1, p.~281]{Veblen1908} for items (2) and (3), for the closed sets of
+  ordinals and the continuous increasing functions on the ordinals less than a given one}
+\origin{\cite[p.~92]{Jech2003} for items (2) and (3), for regular uncountable $\kappa$}
 Let $\kappa$ be a regular cardinal.
 \begin{enumerate}
 \item Every cofinal subset $A$ of $\kappa$ has order type $\kappa$, so there is exactly one
@@ -608,7 +703,20 @@ $\alpha<\kappa$, that is, it is cofinal in $\kappa$; and $e_A=f$ by the uniquene
 
 \begin{theorem}[Intersections of clubs]\label{thm:club-intersection}
 \uses{def:club-stationary, def:regular-cardinal}
-\source{\cite[Theorem~8.3 and Lemma~8.4]{Jech2003}}
+\origin{\cite[Theorem~8.3 and Lemma~8.4, pp.~92--93]{Jech2003}, where item (1) is for regular
+  uncountable cardinals $\delta$; \cite[Lemma~6.8, p.~78, and Lemma~6.14, p.~80]{Kunen1980};
+  \cite[Lemma~III.6.2, p.~217, and Lemma~III.6.12, p.~220]{Kunen2011}; \cite[Chapter~21,
+  Problems~5 and~15(d), pp.~90--91]{KomjathTotik2006}}
+\otherhypotheses{\cite[Theorem~5, p.~284]{Veblen1908} for item (1), for a decreasing family of
+  fewer than $|\delta|$ closed sets, each similar to the regular initial ordinal $\delta>\omega$;
+  \cite[Theorem~6, p.~258]{Neumer1951} for two closed sets in item (1), both similar to an initial
+  ordinal $\delta$ of uncountable cofinality;
+  \cite[pp.~265--266]{Bloch1953} for item (1), for countable families in $\omega_1$}
+\flawed{\cite[Theorem~5, p.~284]{Veblen1908}: the theorem is stated for every initial ordinal
+  $\delta>\omega$, but it can fail if $\delta$ is singular, since fewer than $|\delta|$ ordinals less
+  than $\delta$ need not have an upper bound less than $\delta$. For $\delta=\omega_\omega$ the closed
+  sets $\{\xi<\delta:\xi>\omega_n\}$ with $n<\omega$ have no common element (noted by ModernMath; the
+  theorem is true for regular $\delta$)}
 \begin{enumerate}
 \item Let $\delta$ be an ordinal with $\operatorname{cf}(\delta)>\omega$ and
   $(C_i)_{i\in I}$ a family of clubs in $\delta$ with $|I|<\operatorname{cf}(\delta)$. The
@@ -650,6 +758,14 @@ $\gamma_{m+1}\in C_\alpha$ for every $m\geq n$, so $\sigma\in C_\alpha$. Hence $
 
 \begin{proposition}\label{prop:club-fixed-points}
 \uses{def:club-stationary, def:normal-function}
+\otherhypotheses{\cite[Theorem~4, pp.~283--284]{Veblen1908} for functions on a regular initial
+  ordinal $\delta>\omega$; \cite[\S3, pp.~114--115]{Hausdorff1914} for normal functions on all ordinals;
+  \cite[Exercise~8.1, p.~103]{Jech2003} for regular uncountable cardinals $\delta$}
+\flawed{\cite[Theorem~4, pp.~283--284]{Veblen1908}: the theorem is stated for every initial ordinal
+  $\delta>\omega$, but it can fail if $\delta$ is singular, since the supremum that the proof forms
+  can be $\delta$ itself. For $\delta=\omega_\omega$ the function given by $f(\xi)=\omega+\xi$ for
+  $\xi\leq\omega$ and $f(\xi)=\omega_n+\xi$ for $\omega_{n-1}<\xi\leq\omega_n$ and $n\geq1$ is normal
+  and has no fixed point (noted by ModernMath; the theorem is true for regular $\delta$)}
 Let $\delta$ be an ordinal with $\operatorname{cf}(\delta)>\omega$ and let
 $f\colon\delta\to\delta$ be a normal function. The set $\{\xi<\delta:f(\xi)=\xi\}$ is a club in
 $\delta$. For normal functions on the class of all ordinals compare
@@ -677,6 +793,14 @@ $f(\sigma)=\sup_{n\in\mathbb{N}}f(\gamma_n)=\sup_{n\in\mathbb{N}}\gamma_{n+1}=\s
 
 \begin{proposition}\label{prop:stationary-basics}
 \uses{def:club-stationary}
+\origin{\cite[p.~78]{Kunen1980} for item (4); \cite[Chapter~21, Problem~15(a),
+  p.~90]{KomjathTotik2006} for the first sentence of item (2), for limit ordinals of uncountable
+  cofinality}
+\otherhypotheses{\cite[p.~266]{Bloch1953} for items (3) and (4) in $\omega_1$, with countable
+  unions; \cite[4A1C(b), p.~824]{Fremlin2003Vol4} for item (3), for cardinals $\delta$;
+  \cite[Exercise~8.3, p.~103]{Jech2003} for item (3), for regular uncountable cardinals $\delta$;
+  \cite[Lemma~III.6.7, p.~218]{Kunen2011} for item (4), for regular uncountable cardinals
+  $\delta$ and with a function in the place of the family}
 Let $\delta$ be an ordinal and $S,T\subseteq\delta$.
 \begin{enumerate}
 \item $S$ is not stationary in $\delta$ if and only if there is a club in $\delta$ that is
@@ -713,7 +837,10 @@ Theorem~\ref{thm:club-intersection}(1), and it is disjoint from the union.
 \begin{example}\label{ex:stationary-cofinality}
 \uses{def:club-stationary, def:regular-cardinal, prop:club-enumeration,
   prop:cofinality-ordinals, thm:successor-cardinal-regular}
-\source{\cite[(8.4)]{Jech2003}}
+\earliest{\cite[Theorem~8, proof, p.~260]{Neumer1951} for $\kappa>\omega_1$}
+\origin{\cite[(8.4), p.~94]{Jech2003}; \cite[Lemma~6.10, p.~78]{Kunen1980}, for limit ordinals
+  of cofinality greater than $\lambda$ in the place of $\kappa$; \cite[Lemma~III.6.9,
+  p.~219]{Kunen2011}; \cite[Chapter~21, Problem~8, p.~90]{KomjathTotik2006}}
 Let $\kappa$ be a regular uncountable cardinal and $\lambda<\kappa$ a regular cardinal. The
 set $E_\lambda=\{\alpha<\kappa:\operatorname{cf}(\alpha)=\lambda\}$ is stationary in $\kappa$. Indeed, let $C$ be a club in $\kappa$ and $e\colon\kappa\to\kappa$ the
 strictly increasing function with image $C$, which is normal by
@@ -726,8 +853,15 @@ neither of them contains a club in $\aleph_2$.
 
 \begin{theorem}[Fodor's theorem]\label{thm:fodor}
 \uses{def:club-stationary, def:regular-cardinal}
-\origin{\cite[Satz~2, p.~141]{Fodor1956}}
-\source{\cite[Theorem~8.7]{Jech2003}}
+\earliest{\cite[Theorem~2, p.~141]{Fodor1956}}
+\origin{\cite[Theorem~8.7, p.~93]{Jech2003}; \cite[Lemma~6.15, p.~80]{Kunen1980};
+  \cite[Theorem~1.5, p.~95]{Jech2010}; \cite[Lemma~III.6.14, p.~220]{Kunen2011}}
+\othername{\cite[Lemma~6.15, p.~80]{Kunen1980} and \cite[Lemma~III.6.14, p.~220]{Kunen2011}:
+  \emph{Pressing-Down Lemma}}
+\otherhypotheses{\cite{AlexandroffUrysohn1929}, according to \cite[p.~94]{Jech2010}, for
+  $\kappa=\omega_1$ and the set $S$ of all $\alpha$ with $0<\alpha<\omega_1$: $f$ is constant on
+  an uncountable set; \cite[Theorem~2, p.~257]{Neumer1951}: $f$ is constant on a cofinal subset
+  of $S$}
 Let $\kappa$ be a regular uncountable cardinal, $S$ a stationary subset of $\kappa$, and $f$ a
 function that sends every $\alpha\in S$ to an ordinal $f(\alpha)<\alpha$. There is
 $\gamma<\kappa$ such that $\{\alpha\in S:f(\alpha)=\gamma\}$ is stationary in $\kappa$.
@@ -749,29 +883,52 @@ Proposition~\ref{prop:club-basics}(2) and Proposition~\ref{prop:stationary-basic
 
 \history
 
-The regularity of cardinals was investigated by Hausdorff \cite[p.~35]{Jech2003}. The systematic
-theory of linearly ordered sets of 1908 uses it, and there Hausdorff considered the possibility of a
-regular limit cardinal greater than $\aleph_0$ \cite{Hausdorff1908}. Sierpi\'nski and Tarski
-\cite{SierpinskiTarski1930} and Zermelo \cite{Zermelo1930} isolated in 1930 the inaccessible
-cardinals of Definition~\ref{def:regular-cardinal}, which are also called strongly inaccessible.
-Zermelo linked them with models of the axioms of set theory in which every set occurs at some layer
-of a hierarchy. Tarski discussed both notions of inaccessibility in 1938 and proposed an axiom by
-which there are arbitrarily large inaccessible cardinals \cite{Tarski1938}.
+Hessenberg studied the cofinal subsets of a limit ordinal in his book of 1906. He showed that those
+of least order type have the type of an initial ordinal \cite[\S45, pp.~73--75]{Hessenberg1906},
+and that the limit of at most $\aleph_\gamma$ ordinals of cardinality at most $\aleph_\gamma$ has
+itself cardinality at most $\aleph_\gamma$, which is the regularity of $\aleph_{\gamma+1}$
+\cite[pp.~71, 82--83, and~108--109]{Hessenberg1906}. Hausdorff's systematic theory of linearly ordered sets
+of 1908 has the word cofinal and the distinction between regular and singular initial ordinals and
+alephs \cite[pp.~440--442]{Hausdorff1908}. There Hausdorff proved that a linearly ordered set
+without greatest element is cofinal with exactly one regular initial ordinal, and considered the
+possibility of a regular limit cardinal greater than $\aleph_0$
+\cite[pp.~443--444]{Hausdorff1908}. The word inaccessible was proposed by Kuratowski for the
+regular limit cardinals, as Sierpi\'nski and Tarski report
+\cite[p.~292]{SierpinskiTarski1930}. They themselves \cite{SierpinskiTarski1930} and Zermelo
+\cite{Zermelo1930} isolated in 1930 the inaccessible cardinals of
+Definition~\ref{def:regular-cardinal}, which are also called strongly inaccessible; the definition
+of Sierpi\'nski and Tarski includes $\aleph_0$ \cite[p.~292]{SierpinskiTarski1930}. Zermelo linked
+them with models of the axioms of set theory in which every set occurs at some layer of a
+hierarchy. Tarski discussed both notions of inaccessibility in 1938 and proposed an axiom by which there
+are arbitrarily large inaccessible cardinals \cite{Tarski1938}.
+Remark~\ref{rem:inaccessible-existence} has an older origin: in 1924 Kuratowski outlined a proof
+that the assumption that all cardinals are accessible does not lead to a contradiction with the
+axioms of set theory \cite[p.~146]{Kuratowski1924}. Sierpi\'nski reports this from a book of
+Kuratowski and Mostowski \cite[p.~408, note~1]{Sierpinski1965}.
 
 Theorem~\ref{thm:koenig-cofinality} has its origin in the lecture on the continuum problem that
 König gave in 1904. It contains the inequality $\kappa<\kappa^{\aleph_0}$ for the cardinals
 $\kappa=\aleph_{\mu+\omega}$, and with it the result that the cardinality of the real numbers is not
 $\aleph_\omega$ \cite{Konig1905}.
 
+Veblen considered closed sets of ordinals in 1908. He showed that they are the sets of values of the
+continuous increasing functions, and treated the fixed points of these functions and the
+intersections of decreasing families of closed sets \cite[pp.~281--284]{Veblen1908}.
+
 Stationary sets are implicit in Mahlo's work of 1911 on large cardinals \cite{Mahlo1911}.
 Alexandroff and Urysohn proved in their memoir on compact spaces, printed in 1929, a theorem on
 regressive functions that is a precursor of Fodor's theorem \cite{AlexandroffUrysohn1929}.
-Generalisations of it were given by Neumer in 1951 \cite{Neumer1951} and by Fodor in 1955
-\cite{Fodor1955}. Bloch defined stationary sets of ordinals in 1953 \cite{Bloch1953}, and Fodor
-proved Theorem~\ref{thm:fodor} in 1956 \cite[Satz~2, p.~141]{Fodor1956}. For these credits see
-\cite[p.~105]{Jech2003}. Fodor deduced the theorem from a result on all limit ordinals of uncountable
-cofinality: a regressive function on a stationary set is bounded on a stationary subset
-\cite[Satz~1, p.~141]{Fodor1956}.
+Neumer generalised it in 1951: if the complement of a cofinal subset $M$ of a regular initial ordinal
+$\kappa>\omega$ contains no closed cofinal set, then every regressive function on $M$ is constant on a
+subset of $M$ of cardinality $\kappa$ \cite[Satz~2, p.~257]{Neumer1951}. Fodor gave another generalisation
+in 1955 \cite{Fodor1955}. Bloch defined stationary sets of countable ordinals in 1953, by means of
+regressive functions, and characterised them by closed sets \cite[p.~266]{Bloch1953}; he noted that
+Neumer had already stated a part of his results, for the ordinals less than a regular initial ordinal
+\cite[pp.~267--268]{Bloch1953}. Fodor worked with the closed cofinal subsets and the stationary subsets
+of any limit ordinal \cite[p.~140]{Fodor1956} and proved Theorem~\ref{thm:fodor} in 1956
+\cite[Satz~2, p.~141]{Fodor1956}. For these credits see \cite[p.~105]{Jech2003} and \cite[p.~139]{Fodor1956}. Fodor deduced the theorem from a result on
+all limit ordinals of uncountable cofinality: a regressive function on a stationary set is bounded
+on a stationary subset \cite[Satz~1, p.~141]{Fodor1956}.
 
 The text follows Jech's book \cite{Jech2003}, in particular its chapter on closed unbounded and
 stationary sets \cite[Chapter~8]{Jech2003}. There the cofinality is defined for limit ordinals, by

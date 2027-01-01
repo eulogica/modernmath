@@ -70,12 +70,13 @@ def native():
 
 
 def imported():
-    """The Mathlib and Tau Ceti declarations that formal/links/ links to."""
+    """The Mathlib and Tau Ceti declarations that formal/links/ links to. Those of a library
+    that certifies no result (formal.py, COUNTING_SOURCES) are left out."""
     data = formal.data()
     by_decl = {}
     for label, ls in formal.links().items():
         for l in ls:
-            if l["source"] not in ("mathlib", "tauceti"):
+            if l["source"] not in formal.COUNTING_SOURCES:
                 continue
             for d in l["decls"]:
                 key = (l["source"], d)
@@ -99,7 +100,7 @@ def classify(items, revs):
     """Group 1 or 2 for each declaration, with its review, or why it has none."""
     for it in items:
         it["sha256"] = sha256(it["code"]) if it["code"] else None
-        if it["source"] in ("mathlib", "tauceti"):  # accepted without review
+        if it["source"] in formal.COUNTING_SOURCES:  # accepted without review
             it["group"], it["review"] = 2, NAMES[it["source"]]
             continue
         mine = [r for r in revs if r.get("decl") == it["decl"]
@@ -138,7 +139,8 @@ HEAD = """# Ledger of ModernMath's Lean code
 
 This file is written by `formal/tools/ledger.py`; do not edit it by hand. It sorts every
 declaration of Lean code that ModernMath contains or links to by provenance and human
-review (ModernMath copies no code of Mathlib or Tau Ceti: it links to it):
+review (ModernMath copies no code of Mathlib or Tau Ceti: it links to it). Links to a library
+that certifies no result, such as PaperFormalizerToolkit, are not listed:
 
 1. **Not reviewed by a person:** native to ModernMath (the library in
    `formal/lean/ModernMath`), with no current review in `formal/reviews.yaml`.

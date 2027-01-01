@@ -535,6 +535,8 @@ $$
 The element $e$ is a multiple of $x^m$ and $f$ is a multiple of $y^m$, with factors that are polynomials in $x$. So $ef=0$, and $e=e(e+f)=e^2$. The terms of $e$ with $k\geq1$ are multiples of $xy$, so $e-x^{2m}\in I$, and $x^{2m}-x\in I$ because $x^2-x\in I$.
 :::
 
+If $R$ is commutative, then $e$ is unique, and Newton's iteration computes it ({prf:ref}`cor-lifting-of-idempotents`).
+
 :::{prf:theorem} $K_0$ modulo a nilpotent ideal
 :label: thm-k0-modulo-a-nilpotent-ideal
 

@@ -4,8 +4,8 @@ description: "Normal functions of ordinals and their fixed points, the ordinals 
 (sec-normal-functions)=
 # Normal functions and normal forms of ordinals
 
-A normal function is a strictly increasing function from ordinals to ordinals that is
-continuous at limits, such as $\beta\mapsto\alpha+\beta$ or
+A normal function is a strictly increasing function from the class of all ordinals to
+itself that is continuous at limits, such as $\beta\mapsto\alpha+\beta$ or
 $\beta\mapsto\omega^\beta$. Iterating a normal function $\omega$ times leads from any
 ordinal to a fixed point, the fixed points are enumerated by a normal function again,
 and the process can be repeated transfinitely often. This yields large countable
@@ -40,8 +40,11 @@ sums, products, and powers of ordinals are those of ordinal arithmetic
 ({prf:ref}`def-ordinal-arithmetic`); so $\alpha\beta$ is $\alpha$ repeated
 $\beta$ times. The natural numbers are the finite ordinals. The terms normal function,
 closed class, unbounded class, and enumerating function are those of
-{prf:ref}`def-normal-function`, {prf:ref}`def-enumerating-function`,
-and {prf:ref}`def-supremum-ordinals`. For a function $F$ the $n$-th iterate is $F^n$, so that
+{prf:ref}`def-normal-function`, {prf:ref}`def-enumerating-function`, and
+{prf:ref}`def-supremum-ordinals`. Unless another domain is given, a normal function is
+defined on $\mathrm{Ord}$, and a family $(F_i)_{i\in I}$ of normal functions indexed by
+a set $I$ is given by one class function $(i,\xi)\mapsto F_i(\xi)$ on
+$I\times\mathrm{Ord}$. For a function $F$ the $n$-th iterate is $F^n$, so that
 $F^0(\alpha)=\alpha$ and $F^{n+1}(\alpha)=F(F^n(\alpha))$.
 
 (sec-normal-function-fixed-points)=
@@ -69,7 +72,8 @@ where the case $n=0$ is $\alpha$ itself.
 :::
 
 :::{prf:proof}
-(1) Let $X$ be the set of the ordinals whose supremum is $N(\alpha)$. It contains
+(1) Let $X$ be the class of the ordinals whose supremum is $N(\alpha)$. It is a set by
+replacement, because the finite sequences of elements of $I$ form a set. It contains
 $\alpha$, so $\alpha\leq N(\alpha)$. Let $i\in I$. By
 {prf:ref}`prop-normal-function-basic`(4),
 $F_i(N(\alpha))=\sup F_i(X)$, and $F_i(X)\subseteq X$; so
@@ -145,7 +149,8 @@ Let $\alpha$, $\beta$, and $\gamma$ be ordinals.
 :::
 
 :::{prf:proof}
-The two functions are normal by {prf:ref}`prop-normal-function-basic`(7), and by
+By {prf:ref}`prop-normal-function-basic`(7) the function $\xi\mapsto\alpha+\xi$ is
+normal, and so is $\xi\mapsto\alpha\xi$ if $\alpha\geq1$. By
 {prf:ref}`prop-omega-arithmetic`(2), $1+\omega=\omega$.
 
 (1) If $\beta=\alpha\omega+\delta$, then
@@ -189,7 +194,8 @@ $\alpha,\beta<\delta$. It is *additively*, *multiplicatively*, or
 of ordinals. The ordinal $0$ is principal for every operation.
 
 Ordinals that are principal for the sum or the product are also called additively or
-multiplicatively indecomposable. Elsewhere the ordinal $0$ is excluded.
+multiplicatively indecomposable. Elsewhere the ordinal $0$ is excluded, and the term
+indecomposable for the sum is sometimes kept for the limit ordinals different from $0$.
 :::
 
 :::{prf:proposition}
@@ -533,7 +539,9 @@ $C_\alpha$ if and only if $\gamma\in C_\xi$ and
 $\operatorname{otp}(C_\xi\cap\gamma)=\gamma$ for every $\xi<\alpha$. For every ordinal
 $\delta$ the set $C_\alpha\cap\delta$ is therefore determined by the sets
 $C_\xi\cap\delta$ with $\xi<\alpha$, and {prf:ref}`thm-transfinite-induction`(3)
-applies.
+applies. For $\delta<\delta'$ the intersections with $\delta$ of the sets obtained for
+$\delta'$ satisfy the recursion for $\delta$, so they are the sets obtained for
+$\delta$, and together these sets give the classes $C_\alpha$.
 :::
 
 :::{prf:proposition} Properties of the Veblen functions
@@ -805,14 +813,14 @@ $\alpha=0$ is the last statement.
 :label: rem-veblen-indexing
 
 The indexing is such that $\varphi_0(\beta)=\omega^\beta$ and
-$\varphi_1(\beta)=\varepsilon_\beta$. A change of the starting function shifts the index. If $F$ is a normal
-function and $G=\varphi^F_\beta$, then $\varphi^G_\alpha=\varphi^F_{\beta+\alpha}$ for
-every $\alpha$. Indeed, by induction on
-$\alpha\geq1$, the values of $\varphi^G_\alpha$ are the common fixed points $\gamma$ of the
-functions $\varphi^F_\eta$ with $\beta\leq\eta<\beta+\alpha$, and these satisfy
-$\varphi^F_\eta(\gamma)=\varphi^F_\eta(\varphi^F_\beta(\gamma))=
-\varphi^F_\beta(\gamma)=\gamma$ for $\eta<\beta$ as well. For example, the functions that
-start with $\alpha\mapsto\varepsilon_\alpha$ are the functions $\varphi_{1+\alpha}$.
+$\varphi_1(\beta)=\varepsilon_\beta$. Starting from one of the functions of the sequence
+shifts the index. If $F$ is a normal function and $G=\varphi^F_\beta$, then
+$\varphi^G_\alpha=\varphi^F_{\beta+\alpha}$ for every $\alpha$. Indeed, by induction on
+$\alpha\geq1$, the values of $\varphi^G_\alpha$ are the common fixed points $\gamma$ of
+the functions $\varphi^F_\eta$ with $\beta\leq\eta<\beta+\alpha$, and these satisfy
+$\varphi^F_\eta(\gamma)=\varphi^F_\eta(\varphi^F_\beta(\gamma))= \varphi^F_\beta(\gamma)=\gamma$
+for $\eta<\beta$ as well. For example, the functions that start with
+$\alpha\mapsto\varepsilon_\alpha$ are the functions $\varphi_{1+\alpha}$.
 :::
 
 (sec-ordinals-order-topology)=
@@ -959,8 +967,11 @@ $\kappa=|L|^{+}$ be the least cardinal greater than $|L|$.
 1. The least fixed point of $f$ is $f^{(\kappa)}(\bot)$, and the greatest fixed point of
    $f$ is $f_{(\kappa)}(\top)$.
 
-By duality, the statements (1) to (4) hold for the downward iterates with all inequalities
-reversed. The existence of a least fixed point is called the Knaster–Tarski theorem.
+By duality, the statements (1) to (4) hold for the downward iterates with the
+inequalities between elements of $L$ reversed, with $\bigwedge$ in place of $\bigvee$,
+and with the greatest element in place of the least in (4). The inequalities between
+ordinals are not reversed. The existence of a least fixed point is called the
+Knaster–Tarski theorem.
 :::
 
 :::{prf:proof}
@@ -1008,39 +1019,48 @@ In 1897 Cantor proved that every countable infinite ordinal is in exactly one wa
 $\omega^{\alpha_0}k_0+\dots+\omega^{\alpha_t}k_t$ with decreasing exponents and positive integers
 $k_i$ {cite:p}`Cantor1897`. This is the case of countable ordinals and of the base $\omega$ in
 {prf:ref}`thm-cantor-normal-form`. The same paper ends with a study of the countable solutions of
-the equation $\omega^\varepsilon=\varepsilon$, which are called $\varepsilon$-numbers there.
-Hessenberg's book of 1906 has the normal form to the base $\omega$ for all transfinite ordinals
-(Theorem LXIV, p. 101 of {cite}`Hessenberg1906`), determines the ordinals that are principal for the
-sum and for the product (§§64–67 and 82 of {cite}`Hessenberg1906`), and finds fixed points of
-functions that commute with limits by iteration (§81, p. 115 of {cite}`Hessenberg1906`).
+the equation $\omega^\varepsilon=\varepsilon$, which are called $\varepsilon$-numbers there (§20,
+pp. 242–246 of {cite}`Cantor1897`). Hessenberg's book of 1906 has the normal form to the base
+$\omega$ for all transfinite ordinals (Theorem LXIV, p. 101 of {cite}`Hessenberg1906`), determines
+the ordinals that are principal for the sum and for the product (§§64–67 and 82 of
+{cite}`Hessenberg1906`), and finds fixed points of functions that commute with limits by iteration
+(§81, pp. 114–115 of {cite}`Hessenberg1906`). It also shows that $\omega^\kappa=\kappa$ for every
+uncountable cardinal $\kappa$ (§83, Theorem LXXII, p. 119 of {cite}`Hessenberg1906`). The bound
+$\varepsilon_\alpha<\kappa$ for $\alpha<\kappa$ in {prf:ref}`prop-veblen-cardinality` is a statement
+on the enumeration of these solutions.
 
 Veblen investigated in 1908 the strictly increasing functions of ordinals that are continuous at
-limits, and extended to them known properties of the transfinite numbers {cite:p}`Veblen1908`.
-Hausdorff called them normal functions in 1914 (p. 114 of {cite}`Hausdorff1914`), and described the
-powers of an ordinal as sets of sequences with finitely many nonzero terms, ordered
-lexicographically (pp. 155–156 and 171–172 of {cite}`Hausdorff1914`). The Veblen functions come from
-this paper, in which the passage from a function to its derivative is iterated transfinitely.
-Jacobsthal showed in 1909 that every ordinal different from $0$ is in exactly one way a finite sum,
-with non-increasing terms, of ordinals that play the part of prime numbers for the addition (p. 163
-of {cite}`Jacobsthal1909`). These are the additively principal ordinals different from $0$, which
-are the powers of $\omega$ by {prf:ref}`thm-additively-principal`. The same paper studies the
-principal ordinals of every operation that is defined by a recursion of a certain kind (pp. 153–156
-of {cite}`Jacobsthal1909`), and proves the normal form to an arbitrary base (§5, no. 6, p. 189 of
-{cite}`Jacobsthal1909`).
+limits (§1, p. 281 of {cite}`Veblen1908`). The Veblen functions come from this paper, in which the
+passage from a function to its derivative is iterated transfinitely (§2, pp. 283–285 of
+{cite}`Veblen1908`). The functions are considered there below an initial ordinal, and their
+arguments start from $1$. Jacobsthal showed that every ordinal different from $0$ is in exactly one
+way a finite sum, with non-increasing terms, of ordinals that play the part of prime numbers for the
+addition (p. 163 of {cite}`Jacobsthal1909`). These are the additively principal ordinals different
+from $0$, which are the powers of $\omega$ by {prf:ref}`thm-additively-principal`. The same paper
+studies the principal ordinals of every operation that is defined by a recursion of a certain kind
+(pp. 153–156 of {cite}`Jacobsthal1909`), and proves the normal form to an arbitrary base (§5, no. 6,
+p. 189 of {cite}`Jacobsthal1909`). In 1914 Hausdorff gave normal functions their name (p. 114 of
+{cite}`Hausdorff1914`), and described the powers of an ordinal different from $0$ as sets of
+sequences with finitely many nonzero terms, in which two sequences are compared at the greatest
+index at which they differ (pp. 155–156 and 171–172 of {cite}`Hausdorff1914`).
 
-In the 1960s the Veblen functions came into use in proof theory, as a means to denote ordinals
-beyond $\varepsilon_0$. Feferman {cite:p}`Feferman1964` and Schütte {cite:p}`Schuette1965`
-independently determined the limits of predicative reasoning (p. 5 of {cite}`Pohlers2009`), and
-the ordinal that marks them is $\Gamma_0$ (p. 8 of {cite}`Pohlers2009`).
+The Veblen functions give notations for ordinals beyond $\varepsilon_0$, which are used in proof
+theory. In the 1960s Feferman (Theorem 6.10, p. 23 of {cite}`Feferman1964`) and Schütte (pp. 45–46
+of {cite}`Schuette1965`) found independently that $\Gamma_0$ is the least ordinal that is not
+reached by the transfinite progressions of predicative systems that they studied.
 
-Knaster published in 1928 theorems on monotone functions whose arguments and values are sets,
-and generalised with them a result of Tarski {cite:p}`Knaster1928`. Tarski proved in 1955 that
-the fixed points of a monotone map of a complete lattice into itself form a nonempty complete
-lattice {cite:p}`Tarski1955`. In 1979 Cousot and Cousot gave a constructive proof of Tarski's
-theorem by means of transfinite iterations {cite:p}`CousotCousot1979`. The iterates are defined
-there by the equations of {prf:ref}`thm-fixed-points-iteration`(1) for successor and limit
-ordinals (Definition 2.1, p. 44 of {cite}`CousotCousot1979`), and part (4) of the theorem is a
-corollary (Corollary 3.3, p. 47 of {cite}`CousotCousot1979`).
+Knaster published in 1928 a result found together with Tarski, that every monotone map of the
+subsets of a set to subsets of the same set has a fixed point (Lemma (L), pp. 133–134 of
+{cite}`Knaster1928`). Tarski found the theorem for complete lattices in 1939 and published it with a
+proof in 1955: the fixed points of a monotone map of a complete lattice into itself form a nonempty
+complete lattice (Theorem 1 and note 2, pp. 286–287 of {cite}`Tarski1955`). In 1979 Cousot and
+Cousot gave a constructive proof of Tarski's theorem by means of transfinite iterations
+{cite:p}`CousotCousot1979`. The upward iterates are defined there, for the ordinals smaller than
+$|L|^+$, by the equations of {prf:ref}`thm-fixed-points-iteration`(1) for successor and limit
+ordinals, and the downward ones by the dual equations (Definition 2.1, p. 44 of
+{cite}`CousotCousot1979`). They agree with the iterates $f^{(\alpha)}(x)$ of the text if
+$x\leq f(x)$, and with the iterates $f_{(\alpha)}(x)$ if $f(x)\leq x$. Part (4) of the theorem is a
+corollary there (Corollary 3.3, p. 47 of {cite}`CousotCousot1979`).
 
 The text follows Pohlers's book {cite:p}`Pohlers2009` for derivatives, principal ordinals, and
 the Veblen functions, and Jech's book {cite:p}`Jech2003` for the fixed points of a single normal

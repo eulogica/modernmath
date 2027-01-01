@@ -15,7 +15,23 @@ what it changes: [CC BY 4.0](LICENSE) for the text, the figures and the data, th
 [Apache License 2.0](LICENSE-APACHE) for the programs and the Lean code. Propose only what you may
 publish under it; the [README](README.md) says what each licence covers.
 
-### What becomes public
+## Your first change
+
+1. Find both files of the page with the links to its sources (["Where each page comes
+   from"](#where-each-page-comes-from)). Read the statement, its proof, and the conventions
+   around it. Keep all labels and tags.
+2. Check every new mathematical or historical claim against the passages that you will cite
+   ([AGENTS.md](AGENTS.md), "Sources of the statements").
+3. Edit both texts on one branch. The dependencies (`\uses`) and the sources of the statements
+   stand in the LaTeX file only. For a new page, see also ["The pages of areas, sub-areas and
+   subjects"](#the-pages-of-areas-sub-areas-and-subjects).
+4. Check both versions and the build (["Proposing a change"](#proposing-a-change)). If you added a
+   statement, run the LaTeX build and commit the new tags.
+5. In the pull request, say what changed and why, and name the places that you read. The programs
+   list the statements without a source to help the search: do not add a citation only to
+   shorten the list.
+
+## What becomes public
 
 This repository is public, and so is all that you send to it. Every commit records the name
 and the e-mail address that you have set in Git, and GitHub shows your account beside your
@@ -84,13 +100,21 @@ modernmath.com. Credits and the literature have places of their own:
   important places in the literature where it appears, if possible with the earliest, and the places
   where it has another name or where its name means something else. For a theorem they are the
   places where it is proved, if possible with the earliest, and those where it has other hypotheses,
-  is proved only in a special case, or has a flawed proof;
+  is proved only in a special case, or has a flawed proof. Give them for every definition and
+  result that you add or mathematically revise, where the literature has them, with exact places
+  that you have read;
 * the build writes them from lines of the LaTeX file that give the exact places: `\origin{...}`,
   where the statement is from, `\earliest{...}`, the earliest source found, `\othername{...}`,
   `\othermeaning{...}`, `\otherhypotheses{...}`, and `\flawed{...}`. The line `\source{...}` of a
-  statement or a proof gives the results of other works that it relies on, for its proof tree. The
-  flags of the results are read off the works that state and prove them. AGENTS.md, "Sources of the
-  statements", says what belongs in each line and what has to be checked first.
+  statement or a proof gives the results of other works that it relies on, for its proof tree.
+  AGENTS.md, "Sources of the
+  statements", says what belongs in each line and what has to be checked first. Check the flag of a
+  result against the evidence for the whole result (AGENTS.md, "Flags of the results").
+
+When you add or mathematically revise a definition, a result, or a proof, look for sources. Give the
+exact passages that you have read, in the editions cited, and put the source lines in the LaTeX file
+only. If you find no source, omit the line. A correction of spelling, punctuation, or formatting
+alone needs no new search.
 
 [AGENTS.md](AGENTS.md) ("People, works and links") gives the rules in full. To check a page:
 
@@ -98,47 +122,6 @@ modernmath.com. Credits and the literature have places of their own:
 python3 latex/tools/house_style.py 54-general-topology/19-t0-t1-spaces
 python3 latex/tools/statement_sources.py 54-general-topology/19-t0-t1-spaces   # what has no source yet
 ```
-
-### The dropdown under the title of a page
-
-Right under the title of every page, on both sites, the build puts a folded dropdown,
-**Subjects, graph, tag**. On the MyST site it opens with the label of the page, which is its
-primary MSC2020 code and its number among the pages with that code, as in
-"Page 18A05.1 · subjects, graph, tag"; on the LaTeX site the label is above the title. On the page of
-[partial recursive functions](https://modernmath.com/mathematical-logic/partial-recursive-functions/)
-it opens on:
-
-> [03D20 Recursive functions and relations, subrecursive hierarchies](https://modernmath.com/msc/03D20/)\
-> [03D10 Turing machines and related notions](https://modernmath.com/msc/03D10/)
->
-> *(the dependency graph of the page)*
->
-> Show this page in [the full dependency graph of its area](https://modernmath.com/depgraph/mathematical-logic/#entry=03-mathematical-logic/46-partial-recursive-functions)
-> or [in the atlas](https://modernmath.com/atlas/#entry=03-mathematical-logic/46-partial-recursive-functions).
->
-> To cite this page, use its permanent tag, [03D20+partial-recursive-functions](https://modernmath.com/latex/tag/03D20+partial-recursive-functions.html).
-
-* **The subjects** are the codes of the page, one to a line, the primary code first, then the secondary codes, each
-  with the title of its class in MSC2020 and a link to the page of the class. No word says
-  which is primary and nothing separates them.
-* **The graph** is the dependency graph of the page's area, opened at the page, with no
-  caption. It shows the results of the page and what they rest on: the other pages of the
-  area share one box, which opens into them, and each other area has a box.
-  The line under it links to the page in the full graph of its area and in the atlas.
-  There is no link to the tree of ModernMath.
-* **The tag** is the name by which to cite the page: it leads there for ever, even if the page
-  gets another code.
-
-The introduction of an area, such as
-[functional analysis](https://modernmath.com/functional-analysis/), has the same dropdown
-once the area holds pages: the code of the area, the graph of the area, links to the
-full graph and to the area in the atlas, and the tag of the introduction.
-
-The build writes all of it, so do not write it in the sources. The codes come from the
-page's line in `msc/entries.tsv`: its stem, its primary code, then its secondary codes.
-To change the codes of a page, change that line. A new page needs its line before the
-build passes. [AGENTS.md](AGENTS.md) ("The tree of ModernMath") gives the full
-specification and the programs that write the dropdown.
 
 ### The pages of areas, sub-areas and subjects
 
@@ -173,8 +156,9 @@ specification, with the fields of a guide and the form of an introduction.
 ### Small corrections, in the browser
 
 1. Click the pencil icon, or an "edit" link in the source links of the page.
-2. Make the change on GitHub. Make the same change in the twin file of the
-   other version.
+2. Make the change on GitHub. On the same branch, make the same change in the twin file of
+   the other version, unless you changed only the lines that stand in the LaTeX file alone,
+   such as `\uses` and the sources.
 3. Choose **Propose changes**, then **Create pull request**. Describe what you
    changed and why, with references for any new mathematical or historical claim.
 
@@ -228,9 +212,11 @@ old ones, help them find the right page and understand it.
 
 * **Keep every page under 2 MB.** Google reads only the first 2 MB of a page: what comes
   after cannot be found by a search. A long page is about six times as large on the web
-  as its MyST file, because of the formulas and the links under each statement. Keep the MyST file
-  under 250 KB, and split the page by topic before it reaches 330 KB. The build warns, with
-  the size, when a page passes 2 MB.
+  as its MyST file, because of the formulas and the links under each statement. Aim for a MyST
+  file under 250 KB. If it reaches 250 KB, check the size of the rendered page, and split the
+  page by topic before that reaches 2 MB. What counts is the content: the HTML file is larger,
+  since it repeats the content in the data at its end. The build warns, with the size, when the
+  content of a page passes 2 MB.
 * **Give the page the title a reader would search for**: the usual name of its topic, in
   words rather than symbols, and different from the titles of other pages.
 * **Open with what the topic is.** The first paragraph says it in plain words, with a brief
@@ -257,6 +243,47 @@ The rest is written by the build, so do not add it by hand: the dropdown "Subjec
 tag" under the title, descriptions taken from the opening, dates of the
 last change, the sitemap, the Markdown copies, the data of the
 statements, and the licence.
+
+## The dropdown under the title of a page
+
+Right under the title of every page, on both sites, the build puts a folded dropdown,
+**Subjects, graph, tag**. On the MyST site it opens with the label of the page, which is its
+primary MSC2020 code and its number among the pages with that code, as in
+"Page 18A05.1 · subjects, graph, tag"; on the LaTeX site the label is above the title. On the page of
+[partial recursive functions](https://modernmath.com/mathematical-logic/partial-recursive-functions/)
+it opens on:
+
+> [03D20 Recursive functions and relations, subrecursive hierarchies](https://modernmath.com/msc/03D20/)\
+> [03D10 Turing machines and related notions](https://modernmath.com/msc/03D10/)
+>
+> *(the dependency graph of the page)*
+>
+> Show this page in [the full dependency graph of its area](https://modernmath.com/depgraph/mathematical-logic/#entry=03-mathematical-logic/46-partial-recursive-functions)
+> or [in the atlas](https://modernmath.com/atlas/#entry=03-mathematical-logic/46-partial-recursive-functions).
+>
+> To cite this page, use its permanent tag, [03D20+partial-recursive-functions](https://modernmath.com/latex/tag/03D20+partial-recursive-functions.html).
+
+* **The subjects** are the codes of the page, one to a line, the primary code first, then the secondary codes, each
+  with the title of its class in MSC2020 and a link to the page of the class. No word says
+  which is primary and nothing separates them.
+* **The graph** is the dependency graph of the page's area, opened at the page, with no
+  caption. It shows the results of the page and what they rest on: the other pages of the
+  area share one box, which opens into them, and each other area has a box.
+  The line under it links to the page in the full graph of its area and in the atlas.
+  There is no link to the tree of ModernMath.
+* **The tag** is the name by which to cite the page: it leads there for ever, even if the page
+  gets another code.
+
+The introduction of an area, such as
+[functional analysis](https://modernmath.com/functional-analysis/), has the same dropdown
+once the area holds pages: the code of the area, the graph of the area, links to the
+full graph and to the area in the atlas, and the tag of the introduction.
+
+The build writes all of it, so do not write it in the sources. The codes come from the
+page's line in `msc/entries.tsv`: its stem, its primary code, then its secondary codes.
+To change the codes of a page, change that line. A new page needs its line before the
+build passes. [AGENTS.md](AGENTS.md) ("The tree of ModernMath") gives the full
+specification and the programs that write the dropdown.
 
 ## Comparing revisions
 

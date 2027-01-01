@@ -84,6 +84,20 @@ def located(info):
     return info is not None and "file" in info
 
 
+def toolkit_problems(label, links):
+    """Check observable precedence. A missing upstream theorem needs human review."""
+    if not any(item["source"] == "paperformalizer" for item in links):
+        return []
+    order = {"mathlib": 0, "tauceti": 1, "paperformalizer": 2}
+    ranks = [order[item["source"]] for item in links if item["source"] in order]
+    problems = []
+    if ranks != sorted(ranks):
+        problems.append(f"{label}: order links by Mathlib, Tau Ceti, PaperFormalizerToolkit")
+    if formal.status(links) in formal.FORMALISED:
+        problems.append(f"{label}: a counting library already covers this toolkit target")
+    return problems
+
+
 def spelling_problems(links):
     """Lean names that formal/links/ spells in two ways (`Foo.«structure»` and
     `Foo.structure`, say): their records are filed under one spelling only."""
@@ -154,6 +168,7 @@ def main():
     links = formal.links()
     count = 0
     for label, ls in links.items():
+        problems += toolkit_problems(label, ls)
         if label not in labels:
             problems.append(f"{label}: no such label in latex/entries")
         for l in ls:

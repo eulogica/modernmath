@@ -970,29 +970,46 @@ of singletons, and of pairs, separation, power set, union, choice, and infinity
 Helsinki ({cite}`Skolem1923`; p. 61 of {cite}`Kanamori2012`), pointed out that these axioms do not yield certain large sets.
 The axiom of replacement fills the gap; its history is told by Kanamori {cite:p}`Kanamori2012`.
 The ordered pair of {prf:ref}`def-kuratowski-pair` was defined by Kuratowski in 1921 (p. 171 of
-{cite}`Kuratowski1921`).
+{cite}`Kuratowski1921`). In 1914 Hausdorff had remarked that $\{\{a,1\},\{b,2\}\}$ has the
+properties of the ordered pair if the objects $1$ and $2$ differ from each other and from $a$ and
+$b$, and had described functions as sets of ordered pairs
+(pp. 32–33 of {cite}`Hausdorff1914`); a definition of Wiener is of the same year (p. 36 of
+{cite}`Enderton1977`).
 
 The picture of the hierarchy goes back to Mirimanoff, who studied in 1917 the sets without an
-infinite descending sequence under membership {cite:p}`Mirimanoff1917`. Mirimanoff described the
-ranks of these sets, and also the sets that are now called von Neumann ordinals, with a
-characterisation as in condition (4) of {prf:ref}`prop-von-neumann-ordinals` (Section 2 of
+infinite descending sequence under membership (p. 42 of {cite}`Mirimanoff1917`). Mirimanoff
+defined the ranks of these sets, and showed that those of a given rank, over a given set of
+indecomposable objects, form a set (pp. 51–52 of {cite}`Mirimanoff1917`). The sets that are now
+called von Neumann ordinals are there too, with an indecomposable object in the place of the
+empty set, and with a characterisation as in condition (4) of
+{prf:ref}`prop-von-neumann-ordinals` (pp. 45–47 of {cite}`Mirimanoff1917`); much later this
+characterisation was attributed to a paper of Raphael Robinson of 1937 (p. 59 of
 {cite}`Kanamori2012`). Von Neumann defined the ordinals in 1923 as the sets of their
 predecessors (nos. 1, 2, and 5, pp. 200–202 of {cite}`vonNeumann1923`), and compared them there
 as in {prf:ref}`prop-ordinals-order-types`(3) (nos. 14 and 15, p. 206 of
-{cite}`vonNeumann1923`). Condition (2) of the same proposition was proposed as the definition by
-Bernays, in a letter to Gödel of 1931 (p. 59 of {cite}`Kanamori2012`). An axiom of regularity
-stands in von Neumann's axiomatisation of 1925, in the form that no function on the natural
+{cite}`vonNeumann1923`). Condition (2) of {prf:ref}`prop-von-neumann-ordinals` was proposed as
+the definition by Bernays, in a letter to Gödel of 3 May 1931 (p. 59, note 17 of
+{cite}`Kanamori2012`). An
+axiom of regularity stands in von Neumann's axiomatisation of 1925, in the form that no function on the natural
 numbers yields a descending sequence under membership (Axiom VI.4, p. 239 of
 {cite}`vonNeumann1925`); Skolem had considered a similar principle earlier (p. 71 of
-{cite}`Jech2003`). In 1929 von Neumann defined the sets $V_\alpha$ by transfinite recursion, and
-showed that the axiom of regularity is equivalent to the statement that every set belongs to one
-of them, and that it is consistent with the other axioms if these are consistent
-({cite}`vonNeumann1929Consistency`; Section 3 of {cite}`Kanamori2012`).
+{cite}`Jech2003`). In 1929 von Neumann defined a hierarchy by transfinite recursion. Its objects
+are functions, and a layer consists of the functions whose arguments and values belong to an
+earlier layer (pp. 236–237 of {cite}`vonNeumann1929Consistency`); this is in effect the hierarchy
+of the sets $V_\alpha$ (p. 65 of {cite}`Kanamori2012`). Von Neumann showed that the axiom of
+regularity holds for the objects in the layers, that it implies conversely that every object
+belongs to a layer, and that it is consistent with the other axioms if these are consistent
+(pp. 238–239 of {cite}`vonNeumann1929Consistency`).
 
-Zermelo's paper of 1930 is the first in which replacement and regularity stand together among
-the axioms. It determines the models of these axioms, which are built in stages from a set of
-atoms: the number of stages is $\omega$ or an inaccessible cardinal ({cite}`Zermelo1930`;
-Section 3 of {cite}`Kanamori2012`). This is the origin of {prf:ref}`thm-zfc-axioms-model`. That
+In 1930 Zermelo added replacement and regularity to the axioms of 1908, left out the axiom of
+infinity, and treated choice as a principle of logic (pp. 30–31 of {cite}`Zermelo1930`). The paper
+determines the models of these axioms, which are built in stages from a set of atoms (p. 36 of
+{cite}`Zermelo1930`): the number of stages is $\omega$ or an inaccessible cardinal (pp. 33–35,
+39–40, and 44 of {cite}`Zermelo1930`; p. 66 of {cite}`Kanamori2012`). This is the origin of
+{prf:ref}`thm-zfc-axioms-model`. If there is only one atom, which takes the place of the empty
+set, then the cardinalities of the stages are those of {prf:ref}`prop-hierarchy-cardinality` and
+{prf:ref}`prop-inaccessible-hierarchy`, and the sets of the model are its subsets of smaller
+cardinality (pp. 37–38 of {cite}`Zermelo1930`). That
 a rank $V_\delta$ below an inaccessible cardinal $\kappa$ can be an elementary substructure of
 $V_\kappa$, as in {prf:ref}`rem-zfset-mathlib`, is due to Montague and Vaught
 {cite:p}`MontagueVaught1959`, as Jech records in the notes to Chapter 12 {cite:p}`Jech2003`.
@@ -1001,10 +1018,11 @@ Grothendieck universes come from the seminar SGA 4, where an appendix by Bourbak
 with the strongly inaccessible cardinals (Exposé I, appendix, Sections 5–6 of
 {cite}`ArtinGrothendieckVerdier1972`); the cardinals $0$ and $\aleph_0$ are included there.
 Williams proved in 1969, in Gödel's set theory with the axiom of foundation, that they are the
-sets $V_\kappa$ with $\kappa$ inaccessible {cite:p}`Williams1969`.
+sets $V_\kappa$ with $\kappa$ inaccessible, and recorded what was known from the work of Kruse
+and of Shepherdson (pp. 1–2 of {cite}`Williams1969`).
 
 The model of sets as trees of types comes from Aczel, who used it in 1978 to interpret a
-constructive set theory in Martin-Löf's type theory ({cite}`Aczel1978`; pp. 17 and 23 of
+constructive set theory in Martin-Löf's type theory ({cite}`Aczel1978`; pp. 17, 23, and 24 of
 {cite}`Aczel1986`). Werner adapted the
 construction in 1997 to the calculus of inductive constructions, on which Coq is based, and
 interpreted ZFC in it with the help of an axiom of choice for types. With the converse
