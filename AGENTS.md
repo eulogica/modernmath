@@ -68,9 +68,12 @@ An area owns these files, and only work on that area changes them:
 * `msc/guides/<NN>.yaml`: the guides of the area and of its sub-areas, by the two digits of
   its code ("The pages of areas, sub-areas and subjects").
 
-Shared files change only with care, in a pull request of their own: the front
+The bibliography records, the lines of `msc/entries.tsv`, the guides, the introductions and
+the new tags that a page needs go into the pull request of that page. Any other change to
+the shared files is made with care, in a pull request of its own: the front
 matter (`latex/entries/00-modernmath.tex`, `myst/index.md`), `latex/modernmath.tex`,
-`references/*.bib`, `myst/myst.yml`, `msc/entries.tsv` (one line per page, so two
+the other records of `references/*.bib`, `myst/myst.yml`, the other lines of
+`msc/entries.tsv` (one line per page, so two
 branches can each add their line), the tools and this file. Several sessions can
 work at once, each on its own branch and its own area, without conflicts.
 
@@ -176,18 +179,23 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
 
 ## Rules for content
 
-1. **Never invent mathematics or attributions.** Every theorem attributed to
-   someone must be checked against the original paper (statement, hypotheses,
-   year) and cited with a key from the bibliography. If you cannot check a
-   claim, do not add it; write it in an issue instead. The same holds for every
-   sentence of a History: who introduced a notion, who proved a result first, when and
-   in what generality are claims to check in the original work, in its review at zbMATH
-   or MathSciNet, or in a historical account, which is then cited.
+1. **Never invent mathematics or attributions.** Check a mathematical attribution
+   against the original work, with its statement, its hypotheses and its date, and cite
+   it with a key from the bibliography. A History may also report what a review in
+   MathSciNet or zbMATH, or a historical study, says: who introduced a notion, who proved
+   a result, when and in what generality. Cite that account as your evidence, with the
+   exact passage that you read. If you name a work that you could not read, follow
+   rule 2. Leave out a claim that you cannot check; you can write it in an issue instead.
 2. **Bibliography.** Add a BibTeX entry only after checking it against the
    publisher, MathSciNet, zbMATH or arXiv. Give a DOI only if you confirmed it.
    Put it in `references/shared.bib` when pages of several of the former parts
    cite it, and otherwise in the `.bib` file of the former part whose pages cite
    it (a new subject: `references/shared.bib`); a key is defined in one file only.
+   Every contributor uses the complete copies that they may consult. The order of the
+   search below, the attachments in Zotero and the access of the university are for the
+   maintainers who have that access. In the pull request, name the works that you could
+   not check and the places that you could not try, so that a maintainer can complete the
+   search and the ledger.
    Look for the **full text** of a work in these places, in this order, and stop at
    the first that has it:
    * **Zotero**, through the Zotero connector;
@@ -203,21 +211,25 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
      a page needs, one at a time, as the licence allows, and attach each to its Zotero
      record. Keep links that pass through the university's proxy out of the repository.
 
-   A work counts as **readable** if its full text can be read in one of these places;
-   the page cites the exact place in the version that was read. A complete file in
+   A work counts as **readable** if its full text can be read in one of these places, or
+   in another complete copy that the contributor may consult;
+   the page cites the exact place in the version that was read. A complete and legible copy
+   counts whatever its format, and whether or not Zotero has indexed it. A complete file in
    Zotero counts wherever it came from, and its source need not be checked. Online,
    unauthorised copies do not count: do not search for them, download them, or link to
    them. Previews, and works that can only be borrowed, do not count either.
    A work a page needs but whose full text is not readable (no such copy online or
-   through the university, and in Zotero no file, or only a DjVu file, a PDF that Zotero
-   has not indexed, or an incomplete scan) goes in `ledger/modernmath.bib`, the single
+   through the university, and in Zotero no file, or only an incomplete or illegible
+   one) goes in `ledger/modernmath.bib`, the single
    ledger of missing sources (biblatex, with its status in `keywords` and the Zotero
    records in `annotation`; see the header of the file). If one of the three places
    could not be tried, for instance because nobody was there to sign in, the
    `annotation` says which. A History may cite a work in the ledger only if a work that
    was read reports the claim, and is cited beside it with the exact place; the work then
    has the same key in `references/` and in the ledger. Nothing else cites the keys of the
-   ledger. Remove an entry as soon as its full text is readable.
+   ledger. Remove an entry as soon as its full text is readable. An entry with the
+   status `unreadable` stays until somebody has opened the file: before this rule, that
+   status was also given to DjVu files and to files that Zotero had not indexed.
 3. **Keep the two versions in sync** while both exist: the same page, the same
    statements, the same wording.
 4. Language: British English ("neighbourhood", "colouring", "encyclopaedia"), with the
@@ -302,8 +314,8 @@ these rules in both versions, and the build fails when a page breaks one.
 
    They hold citations, each with its locator, separated by "; " (and "see also" before a
    mere pointer), and a few words where they are needed. The flags of the results, the proof
-   trees, the data of the statements and the roadmaps read them, so give them for every result,
-   exactly.
+   trees, the data of the statements and the roadmaps read them, so they must be exact. "Sources
+   of the statements", rules 5 and 8, says which statements need them.
 5. **The History** ends the page: in the LaTeX version after a line `\history`, in the MyST
    version after a line `% history`, just before the note on the formalisation if there is one.
    The build shows it, folded, in a dropdown "History" at the foot of the page, right before
@@ -377,19 +389,40 @@ The statement.
 
 1. **Few works, and the right ones.** The earliest source, the work that the page follows, and the
    standard references: about five in `\earliest` and `\origin` together. The History tells the
-   story; the sources only say where. A work stands in one of the two lines, not in both.
-2. **`\origin` is for the same statement.** An equivalent definition is the same, and the line says
-   in a few words how it is put. A work that has only a part of the statement says which part:
-   "for item (2)". A result under other hypotheses, stronger, weaker, or merely different, goes into
-   `\otherhypotheses`, with what differs. So does a work that has the result only in a special case,
-   for fewer objects than here, such as the base $\omega$ or the countable ordinals, even if it is the
-   earliest. A work that leaves out only a case that is immediate, such as the finite one, stays in
-   `\earliest` or `\origin`, and the line says which case it treats.
+   story; the sources only say where. Put each passage in the line of the claim that it supports.
+   The same passage stands in only one of these two lines, in `\earliest` if it qualifies. Different
+   passages of one work may stand in different lines, for different claims: say which. For different
+   earliest sources of separate claims, use one `\earliest` command per source, and identify the
+   claim in each command.
+2. **Check the exact claim.** For a *definition*, cite a formulation of the same notion; if it is put
+   in another way, the line says how in a few words. Where the same name means something else, also
+   because it is used for more or for fewer objects, the line is `\othermeaning`. Where the same
+   notion has another name, it is `\othername`, which also says for which objects the name is used
+   if they are not all of them. A definition takes neither `\otherhypotheses` nor `\flawed`.
+
+   For a *result*, cite a proof. A worked solution counts, and so does a sketch that gives the
+   argument and leaves only routine details: say that it is a sketch. An assertion without proof, an
+   axiom, an announcement, and an exercise without a solution, even with a hint, do not count; the
+   History may mention them.
+
+   * A proof of a separate assertion of the statement counts for that assertion: name the item, the
+     sentence, or the direction, as in "for item (2)".
+   * An equivalent formulation counts if the definitions, or an established equivalence, translate it
+     in both directions: give the translation, or cite the equivalence. If our conclusion needs a
+     further argument, say in the History what was proved and what remains.
+   * A proof under other hypotheses, stronger, weaker, or merely different, goes into
+     `\otherhypotheses`, with what differs. So does a proof for fewer objects than here, such as
+     the base $\omega$ or the countable ordinals, even if it is the earliest. A proof that leaves out
+     only a case that follows at once from the definitions or from a short calculation stays in
+     `\earliest` or `\origin`: the line names the case, and says why it follows if that is not plain.
 3. **"Earliest source found" is what the search has found, not a claim of priority**: never write
-   "first" for it. Give the place. The work has been read, or a work that has been read reports it
-   and stands beside it: `\earliest{\cite{Old1890}, according to \cite[p.~12]{Survey1980}}`. Look for it
-   for the main definitions and for the theorems that have a name or that the page is about; elsewhere
-   give it where it is known. If it could not be established, leave the line out.
+   "first" for it. Use `\earliest` for the earliest passage that qualifies under rule 2 and that you
+   have read yourself, and give its exact place in the edition cited. A survey qualifies for a proof
+   that it gives itself. If you know an earlier passage only from another work, report it in the
+   History ("Rules for content", rules 1 and 2): `house_style.py` accepts
+   `\earliest{\cite{Old1890}, according to \cite[p.~12]{Survey1980}}`, but do not write it. Look for
+   the earliest source of the main definitions and of the theorems that have a name or that the page
+   is about; elsewhere give it where it is known. If it could not be established, leave the line out.
 4. **A flawed proof is a claim about somebody's work.** Say exactly what is missing or wrong, so
    that the reader can check it, and whether the result is true all the same, and cite the work that
    reports the fault: a corrigendum, a review, a later paper. A fault that no work reports is
@@ -401,18 +434,23 @@ The statement.
    statements of a page or of an area that have none, and those without an earliest source.
 6. **The words of a line are plain**: letters, formulas between dollar signs, `\S`, and `\emph`, but no
    `\ref`, since three programs write them, each in its own way.
-7. **Nothing rests on the works of the last four lines.** They do not state the result as it stands
-   here, or do not prove it, so the flags, the proof trees, and the roadmaps pass over them. If a work
-   moves there from `\origin` and the result loses its flag, look for a work that proves it.
-8. **The older pages catch up when they are revised.** On many of them the `\source` line of a
-   statement says where the statement is from. The box does not show
-   it, since the line means something else. When you revise such a page, read each of these
-   statements with its proof: the places that the statement is from go into `\origin`, and
-   what it relies on stays. Do not replace one command by the other without reading. New pages follow these rules from
-   the start.
+7. **The last four lines are about names, variants, and faults.** They do not count as proofs of the
+   result, so the flags, the proof trees, and the roadmaps pass over them. A work that proves the
+   result under another name also stands in `\earliest` or `\origin`. If moving a citation leaves a
+   result without a source, look for a work that proves it, and leave the line out if you find none.
+8. **The older statements catch up when they change.** When you add a definition or a result, or
+   change its mathematical content or its proof, check its sources. On many older pages the `\source`
+   line of a statement says where the statement is from. The box does not show
+   it, since the line means something else. Read the statement and its proof before you separate such
+   a line: the places that the statement is from go into `\origin`, and `\source` keeps what it relies
+   on, and the place of a proof that is left out. A correction of spelling, punctuation, or formatting
+   alone needs no new search. Leave unrelated statements for a separate revision. New pages follow
+   these rules from the start.
 
-`house_style.py` checks that the works are in the bibliography, that each line has the words it
-needs, and that a flawed proof comes with the work that reports the fault.
+`house_style.py` checks the form of the lines and the keys of the bibliography; for `\flawed` it only
+looks for a second citation or for "noted by ModernMath". You must check the exact passage, the scope
+of the proof, the line in which the work stands, and the approval of the editor where a report of a
+fault needs it.
 
 ## Pages that readers find
 
@@ -420,9 +458,12 @@ needs, and that a flawed proof comes with the work that reports the fault.
 that every new or changed page follows so that search engines, AI assistants and the
 search of the site lead readers to it. Read it before writing. In short:
 
-* **A page stays under 2 MB on the web**, the part that Google reads: a MyST file under
-  250 KB, split by topic before 330 KB (`wc -c myst/<area>/<entry>.md`; the page is about
-  six times the file). Never add to a page that is over the limit: put the new material
+* **A page stays under 2 MB on the web**, the part that Google reads. Aim for a MyST file under
+  250 KB (`wc -c myst/<area>/<entry>.md`; the page is about six times the file). If the file
+  reaches 250 KB, check the size of the rendered page, and split the page by topic before that
+  reaches 2 MB. What counts is the content: the HTML file is larger, since it repeats the content
+  in the data at its end. `myst/tools/light_pages.py`, which the workflow runs on the site, warns
+  when the content passes 2 MB. Never add to a page that is over the limit: put the new material
   on a page of its own topic. On 24 December 2026 no page is over it, and three are
   close to it, 51, 54, and 73 of `46-functional-analysis` (54 and 73, 56 and 88, and 58
   and 89, are the halves of split pages: see `legacy/split-pages.tsv`).
@@ -642,19 +683,26 @@ run `python3 msc/tools/pages.py _site`, which needs no other step of the build, 
 
 ## Flags of the results
 
-Every theorem, proposition, lemma and corollary is flagged on the sites as
+A theorem, proposition, lemma or corollary can be flagged on the sites as
 *certified* by a proof assistant (full green), *published* in a journal or a book
-(light green) or *only in preprints* (orange). The flags are read off the sources
+(light green) or *only in preprints* (orange); where the sources decide none of
+these, it has no flag. The flags are read off the sources
 by `latex/tools/status.py`; keep them true by keeping the sources exact:
 
-1. Give in the `\origin` or `\source` line of each result the works it comes from. A result
-   whose statement has a preprint there is flagged orange, even if it also cites
-   published works, since part of it then rests on the preprint. The Stacks Project is
-   the exception: it is `@misc`, but the flag passes over it where a published work is
-   cited beside it. So cite a published work beside it only if that work states the result.
-   A result that cites the Stacks Project alone is orange. The works of `\othername`,
-   `\othermeaning`, `\otherhypotheses`, and `\flawed` do not count, and those of `\earliest` do
-   ("Sources of the statements").
+1. Give the works that prove a result in `\earliest` and `\origin`, and in `\source` those that it
+   relies on, or the place of a proof that is left out. Apart from certified results and the
+   decisions of the editor (items 3 and 4), `status.py` reads the works cited in these three lines
+   of the statement, and those cited in its proof only if the statement gives no flag. A preprint
+   among them makes the result orange, even beside published works, since part of it then rests on
+   the preprint. The Stacks Project is the exception: it is `@misc`, and alone it makes the result
+   orange, but the program passes over it where a published work is cited beside it. So cite a
+   published work beside it only if that work proves the result. The works of `\othername`,
+   `\othermeaning`, `\otherhypotheses`, and `\flawed` do not count ("Sources of the statements").
+
+   Then look at the flag. The program cannot read "for item (2)", nor tell a proof from something
+   that the proof relies on: one published work can make the whole result green. If the works cited
+   prove only a part of the result, or only something that it relies on is published, tell the editor
+   in the pull request which parts have no source. Keep the citations exact whatever the flag.
 2. Enter a preprint or a manuscript (arXiv, Zenodo, a manuscript sent by its
    author) as `@misc` or `@unpublished`, and a published work by its type
    (`@article`, `@book`, `@incollection`, `@inproceedings`). When a preprint is
@@ -726,7 +774,8 @@ way upstream").
   slug (`thm:ellis`, not `thm:5-2`).
 * Every statement lists what it depends on with `\uses{label1, label2}` right
   after `\label`, and a proof lists what it uses with its own `\uses` (after
-  `\proves{label}` when it does not follow its statement). These build the
+  `\proves{label}` when it does not follow its statement). Omit the `\uses`
+  line when there are no dependencies. These build the
   dependency graph and, on tag pages, the "Uses / Used by" lists and the
   proof tree.
 * The works that a statement or a proof comes from follow, in `\origin{...}` (where the
@@ -1090,10 +1139,9 @@ way upstream").
 * **Every push to `main` is published** at <https://modernmath.com> (mystmd build
   at the root, each area at `/<area>/`, LaTeX build at `/latex/`, proof tree at
   `/proof-tree/`, dependency graphs and Obsidian vaults at `/depgraph/`, the atlas at
-  `/atlas/`, the search at `/search/`). Until the switch-over in MERGE-PLAN.md, work on the branch
-  `modernmath` or on branches made from it. Work on a branch and
-  open a pull request; the build workflow in `.github/workflows/build.yml` must
-  pass before merging.
+  `/atlas/`, the search at `/search/`). Start a branch from `main`, one for
+  each topic, and open a pull request against `main`; the build workflow in
+  `.github/workflows/build.yml` must pass before merging.
 * Besides building, the workflow fails if a label has no tag or an item has two
   labels, if `latex/tags` changes, moves or drops a line of the base, or if the tag
   blocks or the registration of the areas are wrong (`latex/tools/tags.py check
