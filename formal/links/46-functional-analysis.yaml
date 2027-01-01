@@ -10618,22 +10618,23 @@ prop:positive-operators:
     checked: 2026-12-29
 
 lem:additive-extension:
-  - decl:
-      - CompactlySupportedContinuousMap.toRealPositiveLinear
-      - CompactlySupportedContinuousMap.toRealPositiveLinear_apply
-      - CompactlySupportedContinuousMap.eq_toRealPositiveLinear_toReal
+  - decl: [CompactlySupportedContinuousMap.toRealPositiveLinear, CompactlySupportedContinuousMap.toRealPositiveLinear_apply, CompactlySupportedContinuousMap.eq_toRealPositiveLinear_toReal, CompactlySupportedContinuousMap.toNNRealLinear_inj]
     match: partial
     note: >-
-      Only for the space E of the continuous real functions with compact support on a topological space, and
-      F = ℝ. The given map on the nonnegative functions is assumed to be linear over the nonnegative real
-      numbers, not only additive. The extension is given by the formula in the lemma. Its uniqueness is not
-      stated.
+      The case E = C_c(X, ℝ), for any topological space X, and F = ℝ. A
+      map Λ on the functions with values in [0, ∞) extends to the
+      positive functional f ↦ Λ(f⁺) − Λ(f⁻), and by the last declaration
+      a positive functional is determined by its values on these
+      functions. Λ is assumed to be linear over the nonnegative reals;
+      that additivity is enough, which is part of the lemma, is not in
+      these declarations.
     checked: 2026-12-29
 
 thm:riesz-kantorovich:
   - decl:
       - TauCeti.RealRMK.posPart
       - TauCeti.RealRMK.posPart_apply_of_nonneg
+      - TauCeti.RealRMK.apply_le_posPart_apply
       - TauCeti.RealRMK.posPart_apply_le_of_le
       - TauCeti.RealRMK.negPart
       - TauCeti.RealRMK.negPart_apply_of_nonneg
@@ -10649,6 +10650,17 @@ thm:riesz-kantorovich:
     checked: 2026-12-29
 
 thm:dual-banach-lattice:
+  - decl: [ProperCone.hyperplane_separation_point, ProperCone.positive]
+    match: partial
+    note: >-
+      The first assertion of item (4). For a point outside a closed
+      convex cone C, in a real locally convex space, there is a
+      continuous functional that is nonnegative on C and negative at the
+      point; here C is the cone E₊ (ProperCone.positive), which is closed
+      because the norm is a lattice norm. The dual as a Banach lattice,
+      the formulas for f⁺ and |f|, and the assertions on the order in the
+      other items were not found.
+    checked: 2026-12-29
   - decl: TauCeti.le_iff_forall_monotone_dual_le
     source: tauceti
     match: partial
@@ -10674,6 +10686,18 @@ thm:kakutani-am:
       embedding between spaces with order unit norms that maps unit to unit is isometric. The
       representation of an AM-space with unit is not in this code.
     checked: 2026-12-29
+  - decl: [TauCeti.OrderUnit.stateSpace, TauCeti.IsOrderUnitNorm.isCompact_stateSpace, TauCeti.IsOrderUnitNorm.le_iff_forall_mem_stateSpace, TauCeti.IsOrderUnitNorm.norm_eq_iSup_states]
+    source: tauceti
+    match: related
+    note: >-
+      Not the theorem, but the set B with which its proof here begins. For
+      a real ordered space whose norm is the order-unit norm of u, such as
+      an AM-space E ≠ {0} with unit u, the positive functionals f with
+      f(u) = 1 form a weak* compact set B, and they determine the order
+      and the norm of the space: ‖x‖ is the supremum of |f(x)| over f in
+      B. The representation of E as the lattice C(K) and the assertion on
+      lattice homomorphisms were not found.
+    checked: 2026-12-29
 
 cor:real-homomorphisms-continuous-functions:
   - decl: WeakDual.CharacterSpace.continuousMapEval_bijective
@@ -10694,13 +10718,19 @@ prop:atomless-continuous-functions:
     checked: 2026-12-29
 
 lem:seminorm-completion:
-  - decl: [gaugeSeminorm, gauge_le_one_of_mem, mem_closure_of_gauge_le_one]
+  - decl: [gaugeSeminorm, gauge_le_one_iff_mem_closure, mul_gauge_le_norm, UniformSpace.Completion.toComplₗᵢ, UniformSpace.Completion.denseRange_coe]
     match: partial
     note: >-
-      Only the seminorm in (2), as the gauge of a set: a balanced convex absorbent set s defines a seminorm,
-      which is at most 1 on s, and every x with gauge at most 1 lies in the closure of s. The set need not be
-      solid, and that the seminorm is a lattice seminorm is not in this code. The completion in (1) and its
-      universal property are not there either.
+      Item (2), and the first half of item (1), without the order. The
+      first three declarations are item (2), since a solid set is
+      balanced: the gauge p of U is a seminorm, p(x) ≤ 1 if and only if x
+      is in the closure of U, and p(x) ≤ ‖x‖ (the third one with r = 1).
+      The last two are the completion of a seminormed space and its
+      isometric map with dense range, as in item (1). The extension of T
+      to the completion is not in these declarations, not even for linear
+      maps. That p is a lattice seminorm, the lattice structure of the
+      completion, and the extension of lattice homomorphisms were not
+      found.
     checked: 2026-12-29
   - decl:
       - SeparationQuotient.instLattice

@@ -2123,6 +2123,13 @@ cor:number-of-admissible-words:
       The number is the image in a commutative semiring R, for example in ℕ, and the sum of the entries
       of the power is written as the sum of the entries of its product with the vector of ones.
     checked: 2026-12-27
+  - decl: TauCeti.languageCount_sftOneSided
+    source: tauceti
+    match: related
+    note: >-
+      If every letter has a successor, then the sum of the entries of Tⁿ is the number of the words of length n + 1 of the one-sided
+      topological Markov shift, as the text after the corollary says.
+    checked: 2026-12-28
 
 def:dynamical-zeta-function:
   - decl: [TauCeti.NovikovSeries.orbitZeta, TauCeti.NovikovSeries.hasSum_single_div_orbitLog]
@@ -5414,15 +5421,6 @@ thm:entropy-of-the-doubling-map:
     match: related
     note: >-
       The same value for the entropy with lower limits, which is in the text after the theorem.
-    checked: 2026-12-28
-
-cor:number-of-admissible-words:
-  - decl: TauCeti.languageCount_sftOneSided
-    source: tauceti
-    match: related
-    note: >-
-      If every letter has a successor, then the sum of the entries of Tⁿ is the number of the words of length n + 1 of the one-sided
-      topological Markov shift, as the text after the corollary says.
     checked: 2026-12-28
 
 # 68-entropy-of-toral-endomorphisms
@@ -11425,17 +11423,6 @@ thm:entropy-of-time-maps-of-measurable-flows:
       code.
     checked: 2026-12-29
 
-def:pmp-actions:
-  - decl: [TauCeti.IsIsomorphicModNullSMul]
-    source: tauceti
-    match: partial
-    note: >-
-      The code states only the relation that is called conjugacy here, and in greater generality, for actions of a type M by
-      scalar multiplication on two measurable spaces with measures: there are factor maps in both directions that are inverse to
-      each other almost everywhere. The space of actions with its topology, free ergodic actions as a subspace, and orbit
-      equivalence are not in the code.
-    checked: 2026-12-29
-
 def:spread-tuples:
   - decl: [TauCeti.mixingConfigurations, TauCeti.tendsto_mixingConfigurations_iff]
     source: tauceti
@@ -11737,4 +11724,41 @@ lem:analytic-trivialisation-of-a-mapping-torus:
     note: >-
       Diffeomorphisms that are joined by a smooth isotopy have diffeomorphic mapping tori. The real-analytic case,
       in which the isotopy cannot be constant near its ends, and the condition on the Haar measure are not treated.
+    checked: 2026-12-29
+
+def:pmp-actions:
+  - decl: ErgodicSMul
+    match: partial
+    note: >-
+      Ergodic actions only, for an arbitrary measure. The class contains
+      SMulInvariantMeasure, which says that the action preserves the
+      measure, and asks that every measurable set that is invariant up to
+      null sets is null or co-null. For a countable group this is the
+      same condition as for invariant sets. Free actions, the space of
+      actions, and orbit equivalence are not covered.
+    checked: 2026-12-29
+  - decl: TauCeti.IsIsomorphicModNullSMul
+    source: tauceti
+    match: partial
+    note: >-
+      Conjugate actions only, for actions on two spaces that may differ.
+      There are measure-preserving maps in both directions that are
+      inverse to each other almost everywhere and commute with every
+      element almost everywhere. For a countable group,
+      TauCeti.isIsomorphismModNullSMul_iff_exists_measurableSet replaces
+      this by inverse bijections between invariant co-null sets.
+    checked: 2026-12-29
+
+thm:ornstein:
+  - decl: [TauCeti.IsIsomorphicModNull.measureEntropy_eq, TauCeti.measureEntropy_bernoulliShift_twoSided]
+    source: tauceti
+    match: partial
+    note: >-
+      Only that isomorphic Bernoulli shifts of ℤ have the same entropy.
+      The first declaration proves this for all measure-preserving
+      systems that are isomorphic modulo null sets. The second one says
+      that the entropy of the shift over a countable alphabet is the
+      entropy of the distribution on the alphabet, which can be infinite.
+      The converse, the smoothness, and the claim on sofic groups are not
+      covered.
     checked: 2026-12-29
