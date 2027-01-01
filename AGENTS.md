@@ -358,7 +358,7 @@ write them in the text of a page; the MyST file has no counterpart of these line
 | `\origin{...}` | Sources | the other main places where it does |
 | `\othername{...}` | Other names | where the same notion or result has another name, and which |
 | `\othermeaning{...}` | Other meanings of the name | where the same name means something else, and what |
-| `\otherhypotheses{...}` | Other hypotheses | where the result is proved under other hypotheses, and which |
+| `\otherhypotheses{...}` | Other hypotheses | where the result is proved under other hypotheses or only in a special case, and which |
 | `\flawed{...}` | Flawed or incomplete proofs | where its proof has a gap or a mistake, and which |
 
 ```latex
@@ -379,7 +379,10 @@ The statement.
 2. **`\origin` is for the same statement.** An equivalent definition is the same, and the line says
    in a few words how it is put. A work that has only a part of the statement says which part:
    "for item (2)". A result under other hypotheses, stronger, weaker, or merely different, goes into
-   `\otherhypotheses`, with what differs.
+   `\otherhypotheses`, with what differs. So does a work that has the result only in a special case,
+   for fewer objects than here, such as the base $\omega$ or the countable ordinals, even if it is the
+   earliest. A work that leaves out only a case that is immediate, such as the finite one, stays in
+   `\earliest` or `\origin`, and the line says which case it treats.
 3. **"Earliest source found" is what the search has found, not a claim of priority**: never write
    "first" for it. Give the place. The work has been read, or a work that has been read reports it
    and stands beside it: `\earliest{\cite{Old1890}, according to \cite[p.~12]{Survey1980}}`. Look for it
