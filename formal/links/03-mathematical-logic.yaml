@@ -6845,6 +6845,16 @@ thm:trees-with-a-branch-are-complete-analytic:
       draw this conclusion.
     checked: 2026-12-29
 
+ex:amenable-groups:
+  - decl: [TauCeti.Amenable.of_finite, TauCeti.Amenable.of_commGroup, TauCeti.Amenable.prod]
+    source: tauceti
+    match: partial
+    note: >-
+      Finite groups, all commutative groups, and products of two amenable groups are amenable, for
+      topological groups. For discrete groups TauCeti.amenable_iff_exists_sum_tsum_abs_sub_lt gives
+      the Reiter condition for functions with finite support.
+    checked: 2026-12-29
+
 def:g-space:
   - decl: [MulAction, ContinuousSMul, MeasurableSMul₂]
     match: definition

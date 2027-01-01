@@ -40336,6 +40336,14 @@
    "start": 553,
    "kind": "theorem"
   },
+  "ContIntertwiningMap": {
+   "file": "Mathlib/RepresentationTheory/Continuous/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Continuous.Basic",
+   "line": 97,
+   "end": 99,
+   "start": 95,
+   "kind": "structure"
+  },
   "ContMDiff": {
    "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
    "module": "Mathlib.Geometry.Manifold.ContMDiff.Defs",

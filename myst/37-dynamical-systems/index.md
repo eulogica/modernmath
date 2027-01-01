@@ -20,7 +20,10 @@ keep it.
   weak mixing, the Kolmogorov–Sinai entropy of maps, generating partitions, the entropy
   of Bernoulli and Markov shifts, the Shannon–McMillan–Breiman theorem, the Gauss map,
   multiplicative cocycles, skew products, special flows with their entropy, mixing special
-  flows over translations of a torus, circular systems and their Kakutani equivalence, K-systems, the
+  flows over translations of a torus, circular systems and their Kakutani equivalence, K-systems and
+  their isomorphism, nested-block skew products, exact endomorphisms and their future filtrations, mixing of all orders for
+  actions of countable groups, Gaussian actions, the entropy of actions of amenable groups, cocycles with asymptotically
+  invariant label distributions, extensions over subrelations, conjugacy and virtual conjugacy of mixing actions, the
   group of automorphisms of a probability space and Borel classes in it, ergodic group
   actions, their factors and joinings, and the classification of measure-preserving actions up to conjugacy and orbit equivalence.
 * [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets and

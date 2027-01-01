@@ -560,6 +560,7 @@ stem	primary	secondary	note
 22-topological-groups/20-van-dantzig	22D05		
 22-topological-groups/21-locally-compact	22D05	28C10	
 22-topological-groups/22-unitary-representations	22D10	22D25 22D30	
+22-topological-groups/33-regular-representation-and-disjointness	22D10	22D25 46L10	matrix coefficients (22D25); von Neumann algebras (46L10)
 22-topological-groups/32-property-t	22D55	22D10 20E26	unitary representations (22D10); residually finite groups (20E26)
 22-topological-groups/23-moore-groups	22D10	22D05 22D25 46L05	
 22-topological-groups/24-ranks-moore-groups	22D25	22D10 46L05 46L35	
@@ -703,6 +704,18 @@ stem	primary	secondary	note
 37-dynamical-systems/85-shannon-mcmillan-breiman-theorem	37A35	94A24 60F15	information functions, asymptotic equipartition
 37-dynamical-systems/132-pinsker-sigma-algebra-and-k-systems	37A35	28D20 37A25	entropy in measure theory (28D20); mixing (37A25)
 37-dynamical-systems/135-entropy-of-induced-maps-and-special-flows	37A35	37A10 28D20	flows (37A10); entropy in measure theory (28D20)
+37-dynamical-systems/136-nested-block-cocycles	37A35	37A50	random arrangements of blocks (37A50)
+37-dynamical-systems/137-recovery-from-kolmogorov-skew-products	37A35		
+37-dynamical-systems/138-conjugacy-of-kolmogorov-automorphisms	37A35	03E15	Borel reducibility (03E15)
+37-dynamical-systems/147-mixing-of-all-orders-for-countable-groups	37A25	37A15 37A30	actions of groups (37A15); Koopman representations (37A30)
+37-dynamical-systems/148-gaussian-actions	37A50	60G15 37A25	Gaussian families (60G15); mixing (37A25)
+37-dynamical-systems/149-entropy-of-actions-of-amenable-groups	37A35	28D20 94A17	entropy in measure theory (28D20); Shannon entropy (94A17)
+37-dynamical-systems/150-exact-endomorphisms	37A25	37A05 37A35	measure-preserving maps (37A05); K-automorphisms (37A35)
+37-dynamical-systems/151-label-distributions-of-cocycles	37A20	37A15 37A25	actions of groups (37A15); mixing (37A25)
+37-dynamical-systems/152-extensions-over-sparse-subrelations	37A20	37A15 37A25 22D40	actions of groups (37A15); mixing (37A25); Koopman representations (22D40)
+37-dynamical-systems/153-conjugacy-of-mixing-actions	37A15	03E15 37A25 37A35	Borel reducibility (03E15); mixing (37A25); prescribed entropy (37A35)
+37-dynamical-systems/154-virtual-conjugacy-and-cancellation	37A15	03E15 37A30	Borel reducibility (03E15); Koopman representations (37A30)
+37-dynamical-systems/155-future-filtrations-of-exact-endomorphisms	37A35	37A20 37A40 03E15	tail relations (37A20); change of the measure (37A40); Borel reducibility (03E15)
 37-dynamical-systems/140-circular-systems	37A35	37B10	words and shift spaces (37B10)
 37-dynamical-systems/133-borel-classes-of-automorphisms	37A35	03E15 28D05	descriptive set theory (03E15); measure-preserving transformations (28D05)
 37-dynamical-systems/63-toral-endomorphisms	37A25	28D05 22D40 37D20	measure-preserving transformations (28D05); ergodic theory on groups (22D40); hyperbolic toral automorphisms (37D20)
