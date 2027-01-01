@@ -33,16 +33,22 @@
       foundations of mathematics, and for logic in the philosophy of science.
 03Bxx:
   title: General logic
-  topics: classical and nonclassical logics, and type theory
+  topics: intuitionistic propositional logic and Glivenko's theorem
   description: >-
-    General logic: classical, intuitionistic, modal, and many-valued logics, type theory, the
-    lambda calculus, and the decidability of theories.
+    General logic in ModernMath: intuitionistic propositional logic, its completeness for Heyting
+    algebras, and how it compares with classical logic.
   about:
     - >-
       This sub-area is for the systems of logic themselves: classical propositional and
       first-order logic, higher-order logic, and nonclassical logics, among them intuitionistic,
       modal, temporal, and many-valued logic. It is also for type theory, the lambda calculus,
       the decidability of theories, and the mechanisation of proofs.
+    - >-
+      [Intuitionistic propositional logic](03-mathematical-logic/94-intuitionistic-propositional-logic)
+      has the connectives of classical propositional logic, but not the law of excluded middle. The
+      formulas that can be derived in it are those that are valid in all
+      [Heyting algebras](03-mathematical-logic/61-heyting-algebras), and a formula is a classical
+      tautology exactly when its double negation can be derived.
     - >-
       The formulas of first-order logic, and what it means that a formula holds in a structure,
       are on the page [First-order formulas and theories](03-mathematical-logic/36-first-order-formulas),

@@ -94,7 +94,7 @@ LEAN = ROOT / "formal" / "lean"
 # proving the roadmap's main results would be listed (TauCetiRoadmap's README, "Give it
 # an arXiv topic"). A new strand needs a line here; the tool stops without one.
 TOPIC = {
-    "03Cxx": "math.LO", "03Dxx": "math.LO", "03Exx": "math.LO", "03Fxx": "math.LO",
+    "03Bxx": "math.LO", "03Cxx": "math.LO", "03Dxx": "math.LO", "03Exx": "math.LO", "03Fxx": "math.LO",
     "03Gxx": "math.LO", "03Hxx": "math.LO",
     "05Axx": "math.CO", "05Bxx": "math.CO", "05Cxx": "math.CO", "05Dxx": "math.CO",
     "05Exx": "math.CO",
