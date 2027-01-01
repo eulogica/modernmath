@@ -616,9 +616,9 @@ moves infinitely many points. They call the lemma folklore, and they prove it wi
 done here (Proposition 2.3 and Lemma 2.4, pp. 842–843 of {cite}`PopaVaes2008`). For the Bernoulli actions of countable infinite groups on
 families of elements of a Polish space, Kerr and Li prove mixing with cylinder sets (Section 2.3.1, pp. 36–38 of {cite}`KerrLi2016`).
 
-The zero-one law in {prf:ref}`ex-generalised-bernoulli-actions`(4) is from a paper of Hewitt and Savage of 1955 {cite:p}`HewittSavage1955`,
-according to Kallenberg, whose book proves it for letters in an arbitrary measurable space (Theorem 4.15, p. 91, and note 47, p. 878 of
-{cite}`Kallenberg2021`). We have not seen the paper.
+The zero-one law in {prf:ref}`ex-generalised-bernoulli-actions`(4) is from a paper of Hewitt and Savage of 1955, which also has direct
+proofs by Halmos and by Doob (Theorem 11.3, pp. 493–494 of {cite}`HewittSavage1955`). Kallenberg's book proves it for letters in an
+arbitrary measurable space (Theorem 4.15, p. 91 of {cite}`Kallenberg2021`).
 
 % formalisation-note
 

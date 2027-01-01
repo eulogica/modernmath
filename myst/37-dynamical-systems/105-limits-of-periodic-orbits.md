@@ -678,24 +678,23 @@ holds because $e^{it/\sqrt{|z|}}=1$ if and only if $t\in2\pi\sqrt{|z|}\,\mathbb{
 
 % history
 
-The lower bounds for the periods of Lipschitz fields go back to a paper of Yorke of 1969. We have not seen this paper, nor those of Lasota,
-Busenberg, Fisher, and Martelli that are named below, and report on them after works that quote them. For the Euclidean norm on
-$\mathbb{R}^n$ Yorke proved that the period $T$ of a periodic solution of $x'=f(x)$ that is not constant satisfies $TL\geq2\pi$, if $f$ is
-Lipschitz with the constant $L$ {cite:p}`Yorke1969`. A paper of Ronto of 2000 states this theorem, and adds that Yorke refers to an
-unpublished result of Sibuya with the bound $TL\geq2$, and that he shows with the equation of the linear oscillator that $2\pi$ is the best
-constant (p. 2 of {cite}`Ronto2000`). In 1971 Lasota and Yorke extended the theorem to Hilbert spaces {cite:p}`LasotaYorke1971`, as Ronto
-(p. 2 of {cite}`Ronto2000`) and Nieuwenhuis, Robinson, and Steinerberger (Section 1 of {cite}`NieuwenhuisRobinsonSteinerberger2014`) report.
+The lower bounds for the periods of Lipschitz fields go back to a paper of Yorke of 1969. For the Euclidean norm on $\mathbb{R}^n$ Yorke
+proved that the period $T$ of a periodic solution of $x'=f(x)$ that is not constant satisfies $TL\geq2\pi$, if $f$ is Lipschitz with the
+constant $L$ (pp. 509–511 of {cite}`Yorke1969`). The paper refers to an unpublished result of Sibuya with the bound $TL\geq2$, and shows
+with the equation of the linear oscillator that $2\pi$ is the best constant (p. 509 of {cite}`Yorke1969`). In 1971 Lasota and Yorke extended
+the theorem to Hilbert spaces. They refer to the proof of 1969 and add that a Lipschitz map of an interval into a Hilbert space is
+differentiable almost everywhere (Theorem 1, pp. 83–84, and Appendix, pp. 90–91 of {cite}`LasotaYorke1971`).
 
-For arbitrary Banach spaces Lasota and Yorke obtained the bound $TL\geq4$. The constant $4$ was improved to $\frac92$ by Busenberg and
-Martelli, in a paper that appeared in 1987 {cite:p}`BusenbergMartelli1987`, and to $6$ by Busenberg, Fisher, and Martelli in 1986
-{cite:p}`BusenbergFisherMartelli1986`. The paper of 1986 also contains a second proof for Hilbert spaces, by means of Wirtinger's
-inequality. In 1989 the same three authors gave an example of a differential equation on a periodic orbit of period $1$ in the space $L^1$
-of the unit square, with the Lipschitz constant $6$ {cite:p}`BusenbergFisherMartelli1989`. All this is reported by Nieuwenhuis, Robinson,
-and Steinerberger (Section 1 of {cite}`NieuwenhuisRobinsonSteinerberger2014`). The proof with Wirtinger's inequality is written out in a
-paper of Robinson and Vidal-López of 2013 (Theorem 2.2 of {cite}`RobinsonVidalLopez2013`), who credit the extension to Hilbert spaces to the
-paper of 1986 and do not mention Lasota and Yorke (Section 1 of {cite}`RobinsonVidalLopez2013`). The orbit in
-{prf:ref}`ex-optimal-constant-in-normed-spaces` has the same space, the same period, and the same constant as the example of 1989. Whether
-the two agree is not known to us.
+For arbitrary Banach spaces Lasota and Yorke obtained the bound $TL\geq4$ (Theorem 4, pp. 87–89 of {cite}`LasotaYorke1971`). The constant
+$4$ was improved to $\frac92$ by Busenberg and Martelli, in a paper that appeared in 1987 (p. 359 of {cite}`BusenbergMartelli1987`), and to
+$6$ by Busenberg, Fisher, and Martelli in 1986 (Theorem 1, p. 377 of {cite}`BusenbergFisherMartelli1986`). The paper of 1986 also contains a
+second proof for Hilbert spaces, by means of Wirtinger's inequality (Theorem 2, p. 377 of {cite}`BusenbergFisherMartelli1986`). In 1989 the
+same three authors stated the theorem for normed spaces (Theorem 1.3, p. 8 of {cite}`BusenbergFisherMartelli1989`), and gave an example of a
+differential equation on a periodic orbit of period $1$ with the Lipschitz constant $6$, in a space of periodic functions with the norm of
+$L^1$ on the unit square (p. 12 of {cite}`BusenbergFisherMartelli1989`). The orbit in {prf:ref}`ex-optimal-constant-in-normed-spaces` is
+this one. The proof with Wirtinger's inequality is also in a paper of Robinson and Vidal-López of 2013 (Theorem 2.2 of
+{cite}`RobinsonVidalLopez2013`), who credit the extension to Hilbert spaces to the paper of 1986 and do not mention Lasota and Yorke
+(Section 1 of {cite}`RobinsonVidalLopez2013`).
 
 In a preprint of 2025 Parker and Goluskin report that Yorke's argument uses Fenchel's theorem, by which the total curvature of a smooth
 closed curve is at least $2\pi$, and a bound for the curvature by the Lipschitz constant (pp. 1–2 of {cite}`ParkerGoluskin2025`). The proof
