@@ -25,7 +25,7 @@ def validate(lane):
                 print(f"::group::{name} ({elapsed:.1f}s, exit {result.returncode})", flush=True)
                 shutil.copyfileobj(log, sys.stdout.buffer)
                 sys.stdout.buffer.flush()
-                print("\\n::endgroup::", flush=True)
+                print("\n::endgroup::", flush=True)
         if result.returncode:
             success = False
     return success
