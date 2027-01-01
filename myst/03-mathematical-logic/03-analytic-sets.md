@@ -145,20 +145,25 @@ are both of this kind ({prf:ref}`thm-souslin`) {cite:p}`Souslin1917`. It was the
 publication of Souslin, who died of typhus in 1919, at the age of 25 (Section 2.5 of
 {cite}`Kanamori2012Cantor`).
 
-Lusin added in a companion note that these sets are Lebesgue measurable, and credited to Souslin
-the theorem that an uncountable one contains a perfect set ({prf:ref}`thm-perfect-set-analytic`)
-{cite:p}`Lusin1917`. The first published proof of {prf:ref}`thm-souslin` is in a joint paper of
-Lusin and Sierpiński of 1918 {cite:p}`LusinSierpinski1918`, and another followed in 1923
-{cite:p}`LusinSierpinski1923`. Lusin's memoir of 1927 contains the separation theorem in the
-general form of {prf:ref}`thm-lusin-separation`, and shows that Lebesgue's assertions on
-implicitly defined functions were true although their proof was not {cite:p}`Lusin1927`. The use
-of separation to prove that a function with a Borel graph is Borel, as in
-{prf:ref}`thm-borel-graph`, belongs to the same circle of ideas; see the historical remarks of
+Lusin added in a companion note that these sets are Lebesgue measurable, and credited to Souslin the
+theorem that an uncountable one contains a perfect set ({prf:ref}`thm-perfect-set-analytic`)
+{cite:p}`Lusin1917`. According to Moschovakis, the first published proof of {prf:ref}`thm-souslin`
+is in a joint paper of Lusin and Sierpiński of 1918 {cite:p}`LusinSierpinski1918`; see p. 114 of
+{cite}`Moschovakis1980`. Another followed in 1923, in a paper that describes an analytic set of
+numbers and proves that it is not Borel (pp. 58–68 of {cite}`LusinSierpinski1923`); the proof
+already separates two disjoint analytic sets (pp. 58–60 of {cite}`LusinSierpinski1923`). Lusin's memoir
+of 1927 states this as a theorem, in the general form of {prf:ref}`thm-lusin-separation`, and
+shows that Lebesgue's assertions on implicitly defined functions were true although their proof was
+not {cite:p}`Lusin1927`. These works treat sets of points of Euclidean spaces; Kuratowski's
+textbook of 1933
+has the theorems for all complete separable metric spaces (§§34 and 35, pp. 234–254 of
+{cite}`Kuratowski1933`). The use of separation to prove that a function with a Borel graph is Borel,
+as in {prf:ref}`thm-borel-graph`, belongs to the same circle of ideas; see the historical remarks of
 Moschovakis (Section 2I of {cite}`Moschovakis1980`). Blackwell studied countably generated
 $\sigma$-algebras of Borel sets in 1956 {cite:p}`Blackwell1956`. The theorem on unions of atoms
-mentioned in {prf:ref}`thm-borel-surjection` is called Blackwell's theorem by Cohn, whose proof
-the text adapts (Theorem 8.6.7 of {cite}`Cohn2013`), and the Blackwell–Mackey theorem by
-Srivastava (Theorem 4.5.7 of {cite}`Srivastava1998`).
+mentioned in {prf:ref}`thm-borel-surjection` is called Blackwell's theorem by Cohn, whose proof the
+text adapts (Theorem 8.6.7 of {cite}`Cohn2013`), and the Blackwell–Mackey theorem by Srivastava
+(Theorem 4.5.7 of {cite}`Srivastava1998`).
 
 The sets were first called sets (A) or Souslin sets. The name analytic set was traced by Lusin
 to Lebesgue's memoir, where an example of a non-Borel set turned out to be analytic (Section 2.5
