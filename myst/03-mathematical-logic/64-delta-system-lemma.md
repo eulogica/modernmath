@@ -211,6 +211,15 @@ set of the largest possible size among those contained in $\kappa$ of the sets (
 (Theorem 1 of {cite}`Shanin1948`). Shanin uses these theorems to study the calibres of products of
 topological spaces (p. 6 of {cite}`Shanin1948`).
 
+Marczewski studied products of topological spaces in a paper of 1947, whose main results he had
+presented in Lwów in May 1941 (p. 127 of {cite}`Marczewski1947`). He proved that a product has
+property (K) if and only if each factor has it; the property says that every uncountable family of
+open sets that are not empty has an uncountable subfamily whose members meet in pairs. The proof
+does not state a lemma on $\Delta$-systems, but it distinguishes the same two cases as that of
+{prf:ref}`thm-delta-system-fixed-size`, for $\kappa=\aleph_1$: an index belongs to uncountably many
+of the given finite sets of indices, or pairwise disjoint sets are chosen among them by
+transfinite recursion (pp. 128, 130, and 139–141 of {cite}`Marczewski1947`).
+
 Erdős and Rado studied $\Delta$-systems of sets of any cardinality in 1960, for families that may
 have repetitions; they call the root the kernel (p. 85 of {cite}`ErdosRado1960`). They proved that
 for cardinals $a\geq2$ and $b\geq1$, not both finite, every family of more than $a^b$ sets of

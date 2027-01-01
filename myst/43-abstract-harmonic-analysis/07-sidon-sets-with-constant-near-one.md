@@ -551,7 +551,7 @@ with $R(TL)\geq D$.
 (1) The first inequality holds by the definition of $R(TL)$, because $TG$ is a subgroup of $TL$ of rank $r$
 ({prf:ref}`prop-determinant-of-a-subgroup`(3)). Let $S=\operatorname{supp}G$, let $u_1,\dots,u_r$ be an orthonormal basis of
 $\operatorname{span}G\subseteq\mathbb{R}^S$, and extend it to an orthonormal basis $u_1,\dots,u_s$ of $\mathbb{R}^S$
-({prf:ref}`prop-finite-orthonormal-bases`(3)). Let $b_j=\sum_ip_{ij}u_i$ be a basis of $G$, let $P=(p_{ij})$, and let $Q=(\langle
+({prf:ref}`prop-finite-orthonormal-bases`(3)). Let $b_j=\sum_{i=1}^r p_{ij}u_i$ ($1\le j\le r$) be a basis of $G$, let $P=(p_{ij})$, and let $Q=(\langle
 Tu_i,Tu_j\rangle)_{1\le i,j\le r}$. Then $\det G=|\det P|$, and the matrix $(\langle Tb_i,Tb_j\rangle)$ is $P^{\mathsf T}QP$
 ({prf:ref}`prop-gram-matrix`(2)), so that $\det TG=\sqrt{\det Q}\,\det G$. The matrix $Q$ is positive semidefinite
 ({prf:ref}`thm-characterisations-of-positive-semidefinite-matrices`), and its determinant is positive. By
@@ -1026,6 +1026,8 @@ Lupini's preprint gives another proof (Theorem 2.1 of {cite}`LupiniSidon2026`).
 Some details differ from the preprint. There the bound for the real-part deficit in {prf:ref}`thm-several-rotations`(3) has the constant
 $a/(2\sqrt{\xi/8})$, which is smaller by the factor $\sqrt2$, and the consequence for arbitrary lattices in
 {prf:ref}`prop-two-colour-lattice-estimate` is formulated for the lattices $T(L[J_i])$ and the number $D/2$ (Theorem 5.1 and the remark
-after its proof of {cite}`LupiniSidon2026`). The proof of {prf:ref}`prop-several-rotations-optimal` uses there the covering theorem in place
+after its proof of {cite}`LupiniSidon2026`). For every partition, $T(L[J_i])$ is a subgroup of $TL$, so its least normalised determinant is already at least $D$.
+The stronger conclusion here concerns $L[J_i]$ in the original metric. The trace estimate excludes $s<2r$ at the threshold $D/\sqrt2$.
+The proof of {prf:ref}`prop-several-rotations-optimal` uses there the covering theorem in place
 of {prf:ref}`thm-character-radius-shortest-vector`, and {prf:ref}`lem-relation-lattice-metric` is derived there from the compactness of a
 set of probability laws.

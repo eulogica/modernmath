@@ -256,6 +256,8 @@ Let $p\colon E\to B$ be a real vector bundle whose fibre $F$ is a Banach space.
 (2) This follows from (1) and {prf:ref}`thm-existence-riemannian-metric`.
 :::
 
+Two families of complementary subspaces of the fibres of a real vector bundle of finite rank depend continuously on the point if and only if both form closed sets ({prf:ref}`thm-complementary-families-of-subspaces` and {prf:ref}`prop-local-bases-of-complementary-families`).
+
 ## Examples
 
 :::{prf:example} Constructions with tangent bundles and line bundles

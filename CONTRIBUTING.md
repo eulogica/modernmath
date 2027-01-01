@@ -84,7 +84,8 @@ modernmath.com. Credits and the literature have places of their own:
   important places in the literature where it appears, if possible with the earliest, and the places
   where it has another name or where its name means something else. For a theorem they are the
   places where it is proved, if possible with the earliest, and those where it has other hypotheses,
-  is proved only in a special case, or has a flawed proof;
+  is proved only in a special case, or has a flawed proof. Give them for every definition and
+  result that you add or revise, where the literature has them, with exact places that you have read;
 * the build writes them from lines of the LaTeX file that give the exact places: `\origin{...}`,
   where the statement is from, `\earliest{...}`, the earliest source found, `\othername{...}`,
   `\othermeaning{...}`, `\otherhypotheses{...}`, and `\flawed{...}`. The line `\source{...}` of a

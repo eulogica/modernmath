@@ -238,6 +238,7 @@ img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1e
   border:1px solid;white-space:nowrap;vertical-align:.08em}
 .lean-flag.prov-mathlib{background:#eef3fb;color:#1f4a7a;border-color:#a9c1e0}
 .lean-flag.prov-tauceti{background:#f4effb;color:#4a2f7a;border-color:#c6b4e2}
+.lean-flag.prov-paperformalizer{background:#eef7f2;color:#1f5a3c;border-color:#a8d0ba}
 .lean-flag.prov-modernmath{background:#fbf6ea;color:#6b4a0f;border-color:#dfc68a}
 .lean-flag.review-done{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
 .lean-flag.review-none{background:#fff3e6;color:#8a4b00;border-color:#efbf87}
@@ -1531,7 +1532,8 @@ def main():
         if label not in LEAN:
             return None
         links = [(f'Lean: {d}', F.decl_url(l["source"], d))
-                 for l in F.links[label] for d in l["decls"]]
+                 for l in F.links[label] if l["source"] in formal.COUNTING_SOURCES
+                 for d in l["decls"]]
         return (LEAN[label], formal.MATCHES[F.status(label)].capitalize(), links)
 
     # Badges on the pages.
@@ -1951,8 +1953,11 @@ def main():
         'in a proof assistant, whose kernel checks every step. Below each such statement a line '
         '<b>Lean</b> names the declarations that formalise it, with links to their documentation '
         'and to their source; the statement\'s tag page says more about them. ModernMath does not '
-        'copy the code of Mathlib or Tau Ceti: it links to it, at the commit named below. A '
-        'result formalised as stated, or in greater generality, is flagged <span class="status-badge '
+        'copy external code. It links to each library at the commit named below. '
+        'Only links to Mathlib and Tau Ceti count towards coverage. The Linked column '
+        'includes all libraries. The area table excludes examples and remarks. '
+        'A result formalised as stated or in greater generality in Mathlib or Tau Ceti '
+        'is flagged <span class="status-badge '
         'st-certified">Certified</span> (<a href="status.html">flags of the results</a>), and has a '
         'full green outline in the proof trees and the dependency graphs by area. A result that '
         'ModernMath\'s own Lean code proves has a <a href="#certificates">certificate</a>.</p>'
@@ -2016,7 +2021,7 @@ def main():
         'was written, and how far a person has reviewed it.</p>' + native_table +
         '<h2>Sources and credits</h2>'
         '<p>The links point to the following works, at the commits named. ModernMath copies '
-        'none of their Lean code: each declaration is linked to its documentation and to its '
+        'none of their Lean code. Each declaration links to its documentation when available and to its '
         'source file, where its copyright notice and authors are.</p>'
         f'<ul>{credits}</ul>'
         f'<p>How the links are kept and checked, and how to add one: '
@@ -2065,7 +2070,7 @@ def main():
         'its sub-area, and colours its outline in the proof trees and the dependency graphs by area:</p>'
         f'<ul>{meaning}</ul>'
         '<p>The flag is read off the sources at every build. A result is certified when one of its '
-        '<a href="formalisation.html">formal links</a> formalises it as stated or in greater '
+        '<a href="formalisation.html">links to Mathlib or Tau Ceti</a> formalises it as stated or in greater '
         'generality, or when ModernMath\'s own Lean code proves it with a '
         '<a href="formalisation.html#certificates">certificate</a> whose Lean statements a person '
         'has reviewed. Otherwise the works its statement cites decide: if any of them is a preprint or '
