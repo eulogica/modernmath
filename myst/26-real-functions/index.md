@@ -26,7 +26,7 @@ in it. Permanent tags assigned in this area begin with R.
   for trigonometric functions, polynomials, derivatives, integral operators, sums,
   series, and integrals.
 * [26Exx Miscellaneous topics in real functions](https://modernmath.com/msc/26Exx/):
-  real-analytic, smooth, and set-valued functions, calculus in infinite dimensions,
+  real-analytic functions on tori, smooth and set-valued functions, calculus in infinite dimensions,
   non-Archimedean, nonstandard, and constructive analysis, means, and time scales.
 
 [The connected sets of real numbers](#sec-connected-spaces),

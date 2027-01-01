@@ -4696,6 +4696,30 @@
    "start": 116,
    "kind": "def"
   },
+  "AnalyticOnNhd.add": {
+   "file": "Mathlib/Analysis/Analytic/Constructions.lean",
+   "module": "Mathlib.Analysis.Analytic.Constructions",
+   "line": 123,
+   "end": 125,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.comp": {
+   "file": "Mathlib/Analysis/Analytic/Composition.lean",
+   "module": "Mathlib.Analysis.Analytic.Composition",
+   "line": 893,
+   "end": 896,
+   "start": 892,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.div": {
+   "file": "Mathlib/Analysis/Analytic/Constructions.lean",
+   "module": "Mathlib.Analysis.Analytic.Constructions",
+   "line": 1141,
+   "end": 1144,
+   "start": 1139,
+   "kind": "theorem"
+  },
   "AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq": {
    "file": "Mathlib/Analysis/Analytic/Uniqueness.lean",
    "module": "Mathlib.Analysis.Analytic.Uniqueness",
@@ -4752,6 +4776,22 @@
    "start": 270,
    "kind": "lemma"
   },
+  "AnalyticOnNhd.fderiv": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Analytic",
+   "line": 278,
+   "end": 280,
+   "start": 274,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.inv": {
+   "file": "Mathlib/Analysis/Analytic/Constructions.lean",
+   "module": "Mathlib.Analysis.Analytic.Constructions",
+   "line": 1045,
+   "end": 1048,
+   "start": 1043,
+   "kind": "theorem"
+  },
   "AnalyticOnNhd.is_constant_or_isOpen": {
    "file": "Mathlib/Analysis/Complex/OpenMapping.lean",
    "module": "Mathlib.Analysis.Complex.OpenMapping",
@@ -4766,6 +4806,30 @@
      "Open mapping theorem (complex analysis)"
     ]
    ]
+  },
+  "AnalyticOnNhd.iteratedFDeriv": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Analytic",
+   "line": 286,
+   "end": 297,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.mul": {
+   "file": "Mathlib/Analysis/Analytic/Constructions.lean",
+   "module": "Mathlib.Analysis.Analytic.Constructions",
+   "line": 663,
+   "end": 666,
+   "start": 661,
+   "kind": "lemma"
+  },
+  "AnalyticOnNhd.sub": {
+   "file": "Mathlib/Analysis/Analytic/Constructions.lean",
+   "module": "Mathlib.Analysis.Analytic.Constructions",
+   "line": 204,
+   "end": 206,
+   "start": 203,
+   "kind": "theorem"
   },
   "AntilipschitzWith": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -96414,6 +96478,14 @@
    "start": 39,
    "kind": "def"
   },
+  "MeasureTheory.MeasuredSets.continuous_measure": {
+   "file": "Mathlib/MeasureTheory/Measure/MeasuredSets.lean",
+   "module": "Mathlib.MeasureTheory.Measure.MeasuredSets",
+   "line": 62,
+   "end": 65,
+   "start": 62,
+   "kind": "lemma"
+  },
   "MeasureTheory.MeasuredSets.dist_def": {
    "file": "Mathlib/MeasureTheory/Measure/MeasuredSets.lean",
    "module": "Mathlib.MeasureTheory.Measure.MeasuredSets",
@@ -100862,6 +100934,14 @@
    "end": 292,
    "start": 283,
    "kind": "def"
+  },
+  "MeasureTheory.map_withDensity_abs_det_fderiv_eq_addHaar": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 1130,
+   "end": 1146,
+   "start": 1127,
+   "kind": "theorem"
   },
   "MeasureTheory.martingalePart": {
    "file": "Mathlib/Probability/Martingale/Centering.lean",
