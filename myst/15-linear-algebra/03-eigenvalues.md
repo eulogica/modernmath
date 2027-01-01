@@ -41,6 +41,8 @@ $\operatorname{tr}(P^{-1}AP)=\operatorname{tr}A$ for $A\in M_n(R)$ and every inv
 Both traces are equal to $\sum_{i=1}^m\sum_{j=1}^na_{ij}b_{ji}$. For the second statement apply this to $P^{-1}A$ and $P$.
 :::
 
+For the derivative of the determinant of a curve of endomorphisms see {prf:ref}`lem-derivative-of-the-determinant`.
+
 :::{prf:definition} Characteristic polynomial
 :label: def-characteristic-polynomial-endomorphism
 

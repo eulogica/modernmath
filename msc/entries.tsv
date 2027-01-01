@@ -670,6 +670,35 @@ stem	primary	secondary	note
 37-dynamical-systems/25-measure-preserving-maps	37A05	28D05 28A35	measure-preserving transformations (28D05); products of measures (28A35)
 37-dynamical-systems/26-conservative-maps	37A40	37A05 37B20	measure-preserving maps (37A05); recurrent points of maps of topological spaces (37B20)
 37-dynamical-systems/27-ergodic-maps	37A25	37A05 37A40 28D05	measure-preserving maps (37A05); nonsingular maps (37A40)
+37-dynamical-systems/28-birkhoff-sums	37A30	28D05	measure-preserving transformations (28D05)
+37-dynamical-systems/29-koopman-operator-mean-ergodic-theorem	37A30	47A35 28D05	ergodic theory of linear operators (47A35)
+37-dynamical-systems/40-pointwise-ergodic-theorem	37A30	28D05 37A05	measure-preserving transformations (28D05)
+37-dynamical-systems/65-factors-and-isomorphisms	37A35	37A05 28D05	measure-preserving maps (37A05); measure-preserving transformations (28D05)
+37-dynamical-systems/66-return-times-and-induced-maps	37A05	28D05 37A40	measure-preserving transformations (28D05); conservative maps (37A40)
+37-dynamical-systems/67-rokhlin-lemma	37A05	28D05 03E15	measure-preserving transformations (28D05); separated sets for Borel maps (03E15)
+37-dynamical-systems/71-kakutani-towers	37A05	28D05 37A20	measure-preserving transformations (28D05); Kakutani equivalence (37A20)
+37-dynamical-systems/72-gauss-map	37A05	11K50 11J70 37A25 37E05	metric theory of continued fractions (11K50); continued fractions (11J70); mixing (37A25); maps of the interval (37E05)
+37-dynamical-systems/73-multiplicative-cocycles	37A20	37H15 37A30	multiplicative ergodic theory and Lyapunov exponents (37H15); ergodic theorems (37A30)
+37-dynamical-systems/54-invariant-measures-of-continuous-maps	37A05	37B02 28A33	topological dynamics (37B02); spaces of measures (28A33)
+37-dynamical-systems/55-ergodic-measures	37A25	37A05 46A55 28D05	invariant measures (37A05); simplices of measures (46A55); measure-preserving transformations (28D05)
+37-dynamical-systems/56-unique-ergodicity	37A30	37B05 11K06 37E10	minimality (37B05); uniform distribution modulo one (11K06); rotations of the circle (37E10)
+37-dynamical-systems/57-ergodic-group-actions	37A15	22D40 28D15 22F10	ergodic theory on groups (22D40); general groups of measure-preserving transformations (28D15); measurable group actions (22F10)
+37-dynamical-systems/58-ergodic-components-of-actions	37A15	28D15 28A50 37A50	general groups of measure-preserving transformations (28D15); disintegration of measures (28A50); random products (37A50)
+37-dynamical-systems/74-factors-of-actions	37A15	28D15 28A50	general groups of measure-preserving transformations (28D15); disintegration of measures (28A50)
+37-dynamical-systems/75-relatively-independent-products	37A15	28A50 60A10	disintegration of measures (28A50); conditional independence (60A10)
+37-dynamical-systems/76-joinings	37A15	37A25 46A55	ergodicity (37A25); compact convex sets and their extreme points (46A55)
+37-dynamical-systems/77-koopman-representations	37A15	37A30 47D03 22D40	ergodic theorems and spectral theory (37A30); groups of linear operators (47D03); ergodic theory on groups (22D40)
+37-dynamical-systems/78-weak-mixing	37A25	37A15 37A30 37A10	actions of groups (37A15); eigenvalues and spectral theory (37A30); flows (37A10)
+37-dynamical-systems/79-invariant-measures-of-flows	37A10	37C10 37C40	dynamics induced by flows and semiflows (37C10); invariant measures (37C40)
+37-dynamical-systems/81-kolmogorov-sinai-entropy	37A35	28D20	entropy in measure theory (28D20)
+37-dynamical-systems/82-entropy-of-products-and-mixtures	37A35	37A05 28D20	ergodic components (37A05); entropy in measure theory (28D20)
+37-dynamical-systems/83-generating-partitions	37A35	28D20	generators, Kolmogorov-Sinai theorem, entropy of shift-invariant measures
+37-dynamical-systems/84-entropy-of-bernoulli-and-markov-shifts	37A35	37B10 28D20 60J10	Bernoulli shifts, Markov measures, Parry measure
+37-dynamical-systems/85-shannon-mcmillan-breiman-theorem	37A35	94A24 60F15	information functions, asymptotic equipartition
+37-dynamical-systems/63-toral-endomorphisms	37A25	28D05 22D40 37D20	measure-preserving transformations (28D05); ergodic theory on groups (22D40); hyperbolic toral automorphisms (37D20)
+37-dynamical-systems/69-mixing	37A25	37A15 28D05 22D40	general groups of measure-preserving transformations and dynamical systems (37A15); measure-preserving transformations (28D05); endomorphisms and automorphisms of compact groups (22D40)
+37-dynamical-systems/70-bernoulli-shifts	37A25	37A50 37A15 28D05 60G10	independent letters (37A50); Bernoulli actions of groups (37A15); measure-preserving transformations (28D05); stationary sequences (60G10)
+37-dynamical-systems/64-periodic-points-of-toral-automorphisms	37C25	37C30 37B05 37D20	zeta functions (37C30); expansive maps (37B05); hyperbolic toral automorphisms (37D20)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
 37-dynamical-systems/02-flows	37B05	54H15	
@@ -693,6 +722,17 @@ stem	primary	secondary	note
 37-dynamical-systems/20-maps-and-transformations	37B05	22A05	
 37-dynamical-systems/21-operator-algebras	37B05	46L40 43A07 46L05 46L80 46L35	
 37-dynamical-systems/22-inductive-limits	37B05	22E65 22C05	
+37-dynamical-systems/43-subshifts	37B10	54H15	actions of groups and semigroups on topological spaces (54H15)
+37-dynamical-systems/44-subshifts-of-finite-type	37B10	15B48 05C20 37C30	nonnegative matrices (15B48); directed graphs (05C20); zeta functions (37C30)
+37-dynamical-systems/47-non-wandering-points	37B20	37A05 37B02 37C10	strictly positive invariant measures (37A05); non-wandering sets and the Birkhoff centre (37B02); flows (37C10)
+37-dynamical-systems/48-topological-transitivity	37B02	37B05 37C10 54H15	transitive and minimal maps (37B05); flows (37C10); actions of monoids and groups (54H15)
+37-dynamical-systems/49-topological-mixing	37B02	37B05 37B10 37C10	transitive maps (37B05); topological Markov shifts and spacing shifts (37B10); flows (37C10)
+37-dynamical-systems/50-expansive-maps	37B05	37B10 37C10 54E15	subshifts and factors of subshifts (37B10); expansive flows (37C10); actions on uniform spaces (54E15)
+37-dynamical-systems/51-specification-property	37B65	37B05 37B10 37B40 37C10	isometries and transitivity (37B05); topological Markov shifts (37B10); positive topological entropy (37B40); specification of flows (37C10)
+37-dynamical-systems/59-computing-topological-entropy	37B40	37B05 54E15	expansive and equicontinuous maps (37B05); entropy in uniform spaces (54E15)
+37-dynamical-systems/60-entropy-of-iterates-products-and-flows	37B40	37C10 54E15	entropy of flows (37C10); entropy in uniform spaces (54E15)
+37-dynamical-systems/62-entropy-of-shifts	37B40	37B10 15B48 37E10	subshifts and subshifts of finite type (37B10); powers of nonnegative matrices and the Perron-Frobenius theorem (15B48); the doubling map of the circle (37E10)
+37-dynamical-systems/68-entropy-of-toral-endomorphisms	37B40	22D40 37C25 37D20	Bowen balls of endomorphisms of groups (22D40); the number of periodic points (37C25); hyperbolic toral automorphisms (37D20)
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
 37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
 37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus
@@ -703,9 +743,33 @@ stem	primary	secondary	note
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/41-flows-and-semiflows	37C10	37B02 54H15 37C15	flows of topological monoids (37B02); continuous actions (54H15); conjugacies and parallelisable flows (37C15)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+37-dynamical-systems/95-preperiodic-points	37C25	37C30 20M20	zeta functions and numbers of periodic orbits (37C30); idempotent powers in the semigroup of all maps of a finite set, compare the index and the period of an element of a semigroup (20M20)
+37-dynamical-systems/96-newton-map	37C25	13B25 65H04 13J15	values and roots of polynomials over commutative rings (13B25); Newton's method for roots of polynomials (65H04); lifting of roots along nilpotent ideals (13J15)
+37-dynamical-systems/97-homogeneous-lifts-of-rational-maps	37P05	13P15 11S82 37F10	resultants of binary forms (13P15); valuation rings, growth for absolute values, and good reduction (11S82); iteration of rational maps (37F10)
+37-dynamical-systems/98-persistence-of-periodic-points	37C25	37C20 58C30 26B10	openness of the condition that all periodic points of bounded period are nondegenerate, and generic hyperbolicity by local perturbations (37C20); fixed points of maps of Banach spaces (58C30); implicit function theorem, continuation of zeros (26B10)
+37-dynamical-systems/104-periodic-orbits-of-flows	37C27	37C10	flows on topological spaces (37C10)
+37-dynamical-systems/105-limits-of-periodic-orbits	37C27	37C10 34C25	flows and their time maps (37C10); periods of the periodic solutions of ordinary differential equations (34C25)
+37-dynamical-systems/115-twist-maps	37E40	37J11 70H15	symplectic maps (37J11); generating functions of canonical transformations (70H15)
+37-dynamical-systems/127-invariant-curves-of-twist-maps	37E40	37E45 37E30	rotation numbers (37E45); homeomorphisms of the annulus (37E30)
+37-dynamical-systems/99-period-doubling	37G15	37C25 55M20	numbers of periodic points of nearby maps (37C25); the fixed-point index, defined by homology (55M20)
+37-dynamical-systems/110-hyperbolic-sets	37D05	37D20	Anosov diffeomorphisms (37D20)
+37-dynamical-systems/111-hyperbolic-splitting	37D05	37D20	Anosov diffeomorphisms (37D20)
+37-dynamical-systems/100-time-dependent-vector-fields	37C60	34A12 34C25	initial value problems and continuous dependence (34A12); periodic solutions (34C25)
+37-dynamical-systems/101-flow-of-a-lipschitz-vector-field	37C10	34A12 34C40	existence and uniqueness of integral curves (34A12); equations and systems on manifolds (34C40)
+37-dynamical-systems/102-variational-equation	37C10	34A30 34D10	linear equations and systems (34A30); dependence on parameters and perturbations (34D10)
+37-dynamical-systems/103-lie-brackets-and-commuting-flows	37C10	58A30 17B66	vector distributions and commuting fields (58A30); Lie algebras of vector fields (17B66)
+37-dynamical-systems/126-log-lipschitz-vector-fields	37C60	34A12 26A16	uniqueness without a Lipschitz condition (34A12); moduli of continuity (26A16)
+37-dynamical-systems/125-liouvilles-formula-and-volume	37C10	37A05 35Q49	measure-preserving transformations (37A05); transport equations (35Q49)
+37-dynamical-systems/45-circle-rotations	37E10	37B05 11J04	minimal maps (37B05); approximation of irrational numbers by rational numbers (11J04)
+37-dynamical-systems/46-three-gap-theorem	37E10	11J70 11K06 11B39	continued fractions (11J70); distribution of sequences modulo 1 (11K06); Fibonacci numbers (11B39)
+37-dynamical-systems/61-translation-numbers	37E45	37E10 37C25	maps of the circle (37E10); points that an iterate moves by an integer, which are the lifts of periodic points (37C25)
+37-dynamical-systems/52-rotation-numbers	37E45	37E10 37C25 37A05	maps of the circle (37E10); periodic points (37C25); invariant measures (37A05)
+37-dynamical-systems/53-doubling-map	37E10	37B10 37A05 11A63 11K16	symbolic dynamics (37B10); invariant measures (37A05); binary expansions (11A63); normal numbers (11K16)
 37-dynamical-systems/37-rectangular-lattice-tilings	37B10	03E15 52C22	continuous equivariant tilings
 37-dynamical-systems/38-asymptotic-dimension-monoids	37B02	03E15 20M30 51F30	dimension bounds for commutative actions
 37-dynamical-systems/39-strong-shift-equivalence	37B10	15B48 03D15	deciding strong shift equivalence
+37-dynamical-systems/112-hyperbolic-sets-of-flows	37D05	37D20 37C10	hyperbolic sets of flows (37D05), Anosov flows (37D20), flows (37C10)
+37-dynamical-systems/128-anosov-flows	37D20	37D05 37C10	Anosov flows (37D20)
 39-difference-and-functional-equations/01-linear-recurrences	39A06		linear recurrence sequences
 40-sequences-series-summability/01-summable-families	40A05		sums of families in a topological commutative monoid
 40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series
@@ -1174,3 +1238,4 @@ stem	primary	secondary	note
 94-information-and-communication-theory/04-shannon-entropy	94A17	60E15	
 94-information-and-communication-theory/05-entropy-of-signed-poisson-sums	94A17	60E15	
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance
+94-information-and-communication-theory/03-entropy-of-partitions	94A17	37A35 28D20	entropy of partitions, for the entropy of maps (37A35, 28D20)

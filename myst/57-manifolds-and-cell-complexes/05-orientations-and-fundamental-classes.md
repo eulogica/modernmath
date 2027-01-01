@@ -143,7 +143,7 @@ $$
 in $H_n(N;\mathbb{Z})$.
 :::
 
-The same equation holds for the real fundamental classes. If one of the two orientations is replaced by its opposite, the degree changes its sign. If $M=N$, the degree is defined with the same orientation on both sides, and it does not depend on it.
+The same equation holds for the real fundamental classes. If one of the two orientations is replaced by its opposite, the degree changes its sign. If $M=N$, the degree is defined with the same orientation on both sides, and it does not depend on it. The fixed-point index of a map of a finite-dimensional vector space is a local form of the degree ({prf:ref}`def-fixed-point-index`).
 
 :::{prf:proposition} Properties of the degree
 :label: prop-degree-manifolds

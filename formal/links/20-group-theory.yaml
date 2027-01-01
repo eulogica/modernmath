@@ -1360,6 +1360,17 @@ ex:translation-number:
       declaration is the estimate that makes the value at zero a quasimorphism. Part (3) is not
       formalised.
     checked: 2026-12-25
+  - decl: [CircleDeg1Lift.isUnit_iff_bijective, CircleDeg1Lift.le_map_map_zero,
+      CircleDeg1Lift.map_map_zero_le, CircleDeg1Lift.tendsto_translation_number₀]
+    match: partial
+    note: >-
+      The first says that the invertible elements of the monoid are the bijective ones, so they form the group
+      of the example. The second is the first inequality in (1): φ(0) + n ≤ φ(ψ(0)), where n is the integer
+      part of ψ(0). In place of the strict upper bound φ(0) + n + 1 the third has φ(ψ(0)) ≤ φ(0) + m, where m is
+      the least integer with ψ(0) ≤ m; both hold for all monotone maps of the monoid in this form, and m ≤ n + 1.
+      The fourth is the formula for τ(φ) in (1): (φ ^ n) 0 / n converges to translationNumber φ, which Mathlib
+      defines as the limit along the powers of 2.
+    checked: 2026-12-27
 
 # Coxeter groups (Mathlib/GroupTheory/Coxeter, 25 December 2026).
 def:coxeter-system:

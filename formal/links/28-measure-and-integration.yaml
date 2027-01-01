@@ -3582,6 +3582,18 @@ thm:disintegration-along-a-map:
       For the identity map of X and the map h these are the three claims of (1).
       Item (2) is not among the declarations.
     checked: 2026-12-27
+  - decl: [TauCeti.ae_ae_factorDisintegration, TauCeti.ae_eq_factorDisintegration]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), for the kernel factorDisintegration h μ, which is Mathlib's condDistrib id h μ and which by
+      the first link satisfies the condition in (1). The first declaration says that its measures live on the
+      fibres. The second says that every finite kernel η whose measures live on the fibres for almost every z,
+      and whose composition with ν is μ, is equal to it almost everywhere, so that η satisfies the condition
+      in (1) as well. The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable;
+      by Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
 
 def:steiner-symmetrisation:
   - decl: TauCeti.steinerSymmetrization

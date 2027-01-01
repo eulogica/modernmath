@@ -5774,6 +5774,13 @@ thm:perron-frobenius-nonnegative:
       The declaration is the statement on r(A) and x. Together with the link to Mathlib, applied to
       the transposed matrix, it gives the whole theorem.
     checked: 2026-12-29
+  - decl: Matrix.spectralRadius_real_eq_of_nonneg
+    source: tauceti
+    match: partial
+    note: >-
+      The spectral radius over ℝ, that is, the largest absolute value of a real eigenvalue, is the
+      spectral radius over ℂ.
+    checked: 2026-12-28
 
 thm:collatz-wielandt-formula:
   - decl: [Matrix.ofReal_le_spectralRadius_of_smul_le_mulVec, Matrix.norm_le_of_mulVec_le_smul]
