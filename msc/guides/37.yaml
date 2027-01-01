@@ -67,6 +67,34 @@
       [Pinsker sigma-algebra](37-dynamical-systems/132-pinsker-sigma-algebra-and-k-systems);
       it is trivial for the K-systems, which are mixing.
     - >-
+      Mixing and entropy also make sense for the actions of groups. An action can be
+      [mixing of every order](37-dynamical-systems/147-mixing-of-all-orders-for-countable-groups),
+      and it has an
+      [entropy](37-dynamical-systems/149-entropy-of-actions-of-amenable-groups) if the group is
+      amenable. Every orthogonal representation of a group comes from a
+      [Gaussian action](37-dynamical-systems/148-gaussian-actions), which moves normally
+      distributed random variables. If a group acts on a first space and the moves of its points
+      carry labels in a second group, then the actions of the second group give extensions of
+      the first action. These are
+      [skew products](37-dynamical-systems/151-label-distributions-of-cocycles) or
+      [extensions over a sparse subrelation](37-dynamical-systems/152-extensions-over-sparse-subrelations).
+      Many such extensions are mixing for all actions of the second group, and yet they
+      determine these actions. It follows that for every infinite countable group the pairs of
+      [conjugate mixing actions](37-dynamical-systems/153-conjugacy-of-mixing-actions) do not
+      form a Borel set, and a similar statement holds for
+      [virtual conjugacy](37-dynamical-systems/154-virtual-conjugacy-and-cancellation).
+    - >-
+      A shift on blocks that are nested on infinitely many levels gives, together with an ergodic
+      map, a [skew product](37-dynamical-systems/136-nested-block-cocycles) that is a
+      K-automorphism of a prescribed entropy, and the ergodic map
+      [can be recovered](37-dynamical-systems/137-recovery-from-kolmogorov-skew-products) from
+      it. So the [K-automorphisms](37-dynamical-systems/138-conjugacy-of-kolmogorov-automorphisms)
+      are as hard to classify as all ergodic maps. They are the invertible extensions of the
+      [exact endomorphisms](37-dynamical-systems/150-exact-endomorphisms), the maps that forget
+      their starting point, and an exact endomorphism is often determined by its
+      [future filtration](37-dynamical-systems/155-future-filtrations-of-exact-endomorphisms),
+      the sequence of the events that can still be decided after 1, 2, 3, and more steps.
+    - >-
       The invertible measure-preserving maps of a probability space form a
       [Polish group](37-dynamical-systems/130-automorphism-group-of-a-probability-space), and
       one can ask
