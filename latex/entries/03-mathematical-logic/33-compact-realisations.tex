@@ -15,6 +15,9 @@ sequences of rationals reduce $E_{\ell^p}$ continuously to $E_{\ell^\infty}$, an
 the reduction is strict (Proposition~\ref{prop:ellp-below-ell-infinity}).
 
 \begin{lemma}[Increments of clipping functions]\label{lem:clipping-increments}
+\otherhypotheses{\cite[proof of Lemma~3]{Matrai2009} for $d\leq1$, with $2^{-p}$ in place
+  of $2^{1-p}$; \cite[proof of Lemma~6.2.2, p.~75]{Kanovei2008} for $s$ and $t$ in the same
+  interval $[j,j+1)$ or in two neighbouring ones}
 For $j\in\mathbb{Z}$ let $h_j\colon\mathbb{R}\to[0,1]$ be given by
 $h_j(t)=\min(1,\max(0,t-j))$. Let $1\leq p<\infty$, let $s\leq t$ be real numbers,
 let $d=t-s$, and let $a_j=h_j(t)-h_j(s)$ for $j\in\mathbb{Z}$. Then $a_j$ is the
@@ -42,7 +45,12 @@ $r\mapsto r^p$ is convex on $[0,\infty)$, so
 
 \begin{proposition}[Compact realisations of $E_{\ell^p}$]\label{prop:ellp-compact-realisation}
 \uses{def:ell-infinity, def:borel-reduction, prop:ellp-not-ksigma, lem:clipping-increments}
-\source{\cite[Lemma~3]{Matrai2009}; \cite[Remark~3.3]{Ding2011}}
+\origin{\cite[Lemma~6.2.2, pp.~74--75]{Kanovei2008} for the Borel bireducibility in items
+  (1) and (2); \cite[Lemma~3]{Matrai2009} for the Borel bireducibility in item (1), where
+  the proof bounds the increments from below only for differences at most $1$}
+\otherhypotheses{\cite[Lemma~2.2, p.~397]{Hjorth2000Banach} for the set of all sequences
+  whose $n$-th term is an integer multiple of $2^{-n}$, which is not compact, in place of
+  $\mathbb{X}$}
 Let $1\leq p<\infty$, let $\mathbb{X}=\prod_n\{k/2^n:0\leq k\leq2^n\}$, a
 compact subset of $[0,1]^{\mathbb{N}}$, and write $E\restriction Y$ for the
 restriction of an equivalence relation $E$ to $Y\times Y$.
@@ -105,7 +113,7 @@ $K_\sigma$.
 
 \begin{proposition}[Reduction to $E_{\ell^\infty}$]\label{prop:ellp-below-ell-infinity}
 \uses{def:ell-infinity, def:borel-reduction, thm:dougherty-hjorth}
-\source{\cite[Lemma~5.2]{Gao2006}; \cite[p.~80]{Gao2006}}
+\earliest{\cite[Lemma~5.2, pp.~79--80]{Gao2006}}
 For $1\leq p<\infty$, $E_{\ell^p}\leq_BE_{\ell^\infty}$ by a continuous
 reduction, and $E_{\ell^p}<_BE_{\ell^\infty}$.
 \end{proposition}
@@ -133,27 +141,28 @@ $E_{\ell^p}$, contrary to Theorem~\ref{thm:dougherty-hjorth}.
 \history
 
 The equivalence relations $E_{\ell^p}$ were compared by Dougherty and Hjorth in 1999
-\cite{DoughertyHjorth1999}. To show that $E_{\ell^q}$ is not Borel reducible to $E_{\ell^p}$ for
-$p<q$, they restrict a hypothetical reduction to the dyadic grid $\mathbb{X}$ of
-Proposition~\ref{prop:ellp-compact-realisation} \cite[Theorem~2.2]{DoughertyHjorth1999}. A
-reduction of $E_{\ell^p}$ itself to its restriction to $\mathbb{X}$ is in Kanovei's notes of 2006
-\cite[Definition~5.4 and Lemma~5.5]{KanoveiVaria2006}, which are a preprint. In the same year
-Oliver reduced $E_{c_0}$ to the equivalence relation of the density ideal by translated clipping
-functions and by rounding to the nearest dyadic rational
-\cite[Claim~1.7 and Definitions~1.8 and~1.9]{Oliver2006}.
+\cite{DoughertyHjorth1999}. To show that $E_{\ell^q}$ is not Borel reducible to $E_{\ell^p}$ for $p<q$, they
+restrict a hypothetical reduction to the dyadic grid $\mathbb{X}$ of
+Proposition~\ref{prop:ellp-compact-realisation} \cite[Theorem~2.2]{DoughertyHjorth1999}. Hjorth proved in
+2000 that $E_{\ell^p}$ does not change, up to Borel bireducibility, when it is restricted to the sequences
+whose $n$-th term is an integer multiple of $\varepsilon_n$, for a sequence $(\varepsilon_n)$ of positive
+numbers in $\ell^p$ \cite[Lemma~2.2]{Hjorth2000Banach}. A reduction of $E_{\ell^p}$ itself to its
+restriction to $\mathbb{X}$ is in Kanovei's notes of 2006 \cite[Definition~5.4 and
+Lemma~5.5]{KanoveiVaria2006}, which are a preprint, and in his book of 2008 \cite[Lemma~6.2.2]{Kanovei2008}.
+In 2006 Oliver reduced $E_{c_0}$ to the equivalence relation of the density ideal by translated clipping
+functions and by rounding to the nearest dyadic rational \cite[Claim~1.7 and Definitions~1.8
+and~1.9]{Oliver2006}.
 
 M\'atrai studied in 2009 the relations on $[0,1]^{\mathbb{N}}$ given by the convergence of
-$\sum_nf(|x_n-y_n|)$ for a function $f$, and used the functions $h_j$ of
-Lemma~\ref{lem:clipping-increments} to show that $E_{\ell^p}$ and its restriction to
-$[0,1]^{\mathbb{N}}$ are Borel bireducible \cite[Lemma~3]{Matrai2009}. That proof bounds the
-increments from below only for differences at most $1$; the reduction also needs the bound for
-larger differences, which the lemma gives. The passage from the cube to the grid is a case of a
-remark of Ding from 2011: for a compact metric space $K$, the relation $\sum_nd(x_n,y_n)^p<\infty$
-on $K^{\mathbb{N}}$ does not change, up to Borel bireducibility, when $K$ is replaced coordinate by
-coordinate by finite sets $F_0\subseteq F_1\subseteq\cdots$ with dense union
-\cite[Remark~3.3]{Ding2011}.
+$\sum_nf(|x_n-y_n|)$ for a function $f$, and used the functions $h_j$ of Lemma~\ref{lem:clipping-increments}
+to show that $E_{\ell^p}$ and its restriction to $[0,1]^{\mathbb{N}}$ are Borel bireducible
+\cite[Lemma~3]{Matrai2009}. That proof bounds the increments from below only for differences at most $1$;
+the reduction also needs the bound for larger differences, which the lemma gives. The passage from the cube
+to the grid is a case of a remark that Ding made in 2011, without a proof: for a compact metric space $K$,
+the relation $\sum_nd(x_n,y_n)^p<\infty$ on $K^{\mathbb{N}}$ does not change, up to Borel bireducibility,
+when $K$ is replaced coordinate by coordinate by finite sets $F_0\subseteq F_1\subseteq\cdots$ with dense
+union \cite[Remark~3.3]{Ding2011}.
 
 The continuous reduction of $E_{\ell^p}$ to $E_{\ell^\infty}$ is in Gao's survey of 2006
-\cite[Lemma~5.2]{Gao2006}, which notes that Casevitz knew the case $p=1$ \cite[p.~80]{Gao2006}.
-That it is strict follows from the theorem of Dougherty and Hjorth
-(Theorem~\ref{thm:dougherty-hjorth}).
+\cite[Lemma~5.2]{Gao2006}, which notes that Casevitz knew the case $p=1$ \cite[p.~80]{Gao2006}. That it is
+strict follows from the theorem of Dougherty and Hjorth (Theorem~\ref{thm:dougherty-hjorth}).

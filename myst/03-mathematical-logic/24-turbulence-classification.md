@@ -17,8 +17,8 @@ are equivalent.
 1.  Every orbit is meagre, for comeagre many $x\in X$ the orbit of $x$ is dense, and for
    comeagre many $x,y\in X$ and all basic open $U\ni x$ in $X$ and $V\ni1_G$ in $G$ the
    closure of the local orbit $O(x,U,V)$ meets the orbit of $y$.
-1. $E^X_G$ is generically ${=^+}$-ergodic.
-1. For every countable language $L$, $E^X_G$ is generically
+1. $E^X_G$ is properly generically ${=^+}$-ergodic.
+1. For every countable language $L$, $E^X_G$ is properly generically
    ${\cong_L}$-ergodic.
 1. Every orbit is meagre, and for comeagre many $x\in X$ the orbit of $x$ is
    dense and, for all basic open $U\ni x$ in $X$ and $V\ni1_G$ in $G$, the local
@@ -107,39 +107,49 @@ $\omega_1$, or $E_0\sqsubseteq_cE^X_G$.
 
 % history
 
-The results of this page belong to the theory of turbulence that Hjorth developed in the
-second half of the 1990s and published in the book of 2000 {cite:p}`Hjorth2000`. Condition (1)
-of {prf:ref}`thm-generic-turbulence-equivalences` is Hjorth's definition of a generically
-turbulent action (Definition 3.20 of {cite}`Hjorth2000`), and the GE groups of
-{prf:ref}`thm-ge-turbulence-dichotomy` were defined there too (Definition 6.36 and Theorem 6.40
-of {cite}`Hjorth2000`). Kechris gave an exposition of the theory in lectures of 1997, published
-in 2002 (Sections 7–13 of {cite}`Kechris2002`).
+The results of this page belong to the theory of turbulence that Hjorth developed in the second
+half of the 1990s and published with proofs in the book of 2000 {cite:p}`Hjorth2000`; a survey of
+1997 had announced the turbulence theorem and versions of the dichotomies of this page (Section 8,
+p. 337, of {cite}`HjorthKechris1997`). Condition (1) of
+{prf:ref}`thm-generic-turbulence-equivalences` is Hjorth's definition of a generically turbulent
+action (Definition 3.20 of {cite}`Hjorth2000`), and the GE groups of
+{prf:ref}`thm-ge-turbulence-dichotomy` were defined there too (Definition 6.36 and Theorem 6.40 of
+{cite}`Hjorth2000`). Kechris gave an exposition of the theory in lectures of 1997, published in
+2002 (Sections 7–13 of {cite}`Kechris2002`).
 
 For one locally compact group, {prf:ref}`thm-products-locally-compact` follows from a theorem of
-Kechris of 1992: every Borel action of such a group has a Borel section that meets each orbit in
-a nonempty countable set, so that the orbit equivalence relation is reducible to a countable one
-{cite:p}`Kechris1992`. Products are due to Hjorth (Corollary 7.43 of {cite}`Hjorth2000`). The
-unitary group was treated by Kechris and Sofronidis, in a paper that appeared in 2001
-{cite:p}`KechrisSofronidis2001` and is quoted in Hjorth's book (Theorem 3.27 of
+Kechris of 1992: every Borel action of such a group has a Borel section that meets each orbit in a
+nonempty countable set, so that the orbit equivalence relation is reducible to a countable one
+(Theorem 1.1 and Corollary 1.3 of {cite}`Kechris1992`). Products are due to Hjorth (Corollary 7.43
+of {cite}`Hjorth2000`). The unitary group was treated by Kechris and Sofronidis, in a paper that
+appeared in 2001 {cite:p}`KechrisSofronidis2001` and is quoted in Hjorth's book (Theorem 3.27 of
 {cite}`Hjorth2000`); there it is recalled that Choksi and Nadkarni had shown before that the
-orbits are meagre and that some orbit is dense.
+orbits are meagre and that some orbit is dense, and proofs are in a book of Nadkarni (Proposition
+8.23 and Theorem 8.25 of {cite}`Nadkarni2020`).
 
 The dichotomies in the last remark have an older model, the theorem of Harrington, Kechris, and
-Louveau on $E_0$ and the Borel equivalence relations {cite:p}`HKL1990`. Hjorth and Kechris
-proved a version for analytic equivalence relations in 1995, with reductions to bounded subsets
-of $\omega_1$ {cite:p}`HjorthKechris1995`; Hjorth credits the case of orbit equivalence
-relations to them and to Becker (Corollary 9.6 of {cite}`Hjorth2000`), and obtains it by the
-method that yields the dichotomy for turbulence (Theorems 9.5 and 9.7 of {cite}`Hjorth2000`).
-See also Becker's paper of 1998 {cite:p}`Becker1998`.
+Louveau on $E_0$ and the Borel equivalence relations {cite:p}`HKL1990`. In 1995 Hjorth and
+Kechris proved a version with reductions to bounded subsets of $\omega_1$
+{cite:p}`HjorthKechris1995`: for the orbit equivalence relations of Polish groups (Theorem 2.1 of
+{cite}`HjorthKechris1995`), which Becker had obtained independently, and, under a hypothesis on
+sharps, for all analytic equivalence relations (Theorem 1 of {cite}`HjorthKechris1995`). Hjorth
+recovers the case of orbit equivalence relations (Corollary 9.6 of {cite}`Hjorth2000`), and
+obtains it by the method that yields the dichotomy for turbulence (Theorems 9.5 and 9.7 of
+{cite}`Hjorth2000`). See also Becker's paper of 1998 {cite:p}`Becker1998`.
 
-Hjorth and Kechris asked in 1997 whether the turbulent relations have a finite basis
-{cite:p}`HjorthKechris1997`. Part (1) of {prf:ref}`thm-no-basis-turbulence` is due to Hjorth.
-Oliver disproved Hjorth's conjecture that $E_{c_0}$ is minimal turbulent, by reducing to it a
-large family of incomparable relations {cite:p}`Oliver2006`. Farah answered the question in the
-negative in 2001, and showed that a basis has the cardinality of the continuum (Theorem 1.2 of
-{cite}`Farah2001Basis1`); the relation without a minimal turbulent one below it is from the
-second part of the same work {cite:p}`Farah2001Basis2`.
+Hjorth and Kechris thought it possible in 1997 that the turbulent relations have a finite basis,
+and conjectured that $E_{c_0}$, or the relation of the summable ideal, which is equivalent to
+$E_{\ell^1}$, is reducible to each of them (Conjecture 7, p. 338, of {cite}`HjorthKechris1997`).
+Part (1) of {prf:ref}`thm-no-basis-turbulence` is due to Hjorth, who obtained it in 1996 and
+published it in 2000 (Theorem 5.3 and Corollary 6.3 of {cite}`Hjorth2000Banach`). Oliver disproved
+Hjorth's conjecture that $E_{c_0}$ is minimal turbulent, and with it the conjecture of 1997, by
+reducing to $E_{c_0}$ a large family of incomparable relations; Hjorth's book quotes the result
+(Theorem 3.34 of {cite}`Hjorth2000`), which Oliver published in 2006 (Theorem 2.3, p. 2424, of
+{cite}`Oliver2006`). Farah showed in 2001 that there is no finite basis, and that a basis has the
+cardinality of the continuum (Theorem 1.2 of {cite}`Farah2001Basis1`); the relation without a
+minimal turbulent one below it is from the second part of the same work (Corollary 5.7 of
+{cite}`Farah2001Basis2`).
 
 The text follows Hjorth's book. The requirement in {prf:ref}`def-minimal-turbulent` that $E^X_G$
-be turbulent is missing from Hjorth's definition (Definition 3.31 of {cite}`Hjorth2000`), but
-the name and Farah's theorem presuppose it.
+be turbulent is missing from Hjorth's definition (Definition 3.31 of {cite}`Hjorth2000`), but the
+name and Farah's theorem presuppose it.

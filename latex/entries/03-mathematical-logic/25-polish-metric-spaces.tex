@@ -15,7 +15,12 @@ star-convex with the same centre.
 
 \begin{definition}[The Urysohn space]\label{def:urysohn-space}
 \uses{def:polish-space, thm:uspenskij-urysohn}
-\source{\cite[Section~1.2, Theorem~1.2.5, and Exercises~1.2.7--1.2.9]{Gao2009}}
+\earliest{\cite[pp.~803--806]{Urysohn1925Universel}, where homogeneity is stated in the form that
+  an isometry of the space onto itself carries one of two congruent finite sets onto the other}
+\origin{\cite[p.~365]{ClemensGaoKechris2001}; \cite[p.~9]{GaoKechris2003};
+  \cite[pp.~9 and 12--13]{Gao2009}, where $\mathbb{U}$ is constructed as a completion and the
+  stated properties are exercises; \cite[pp.~181--182]{Uspenskij1990} for the isometry group}
+\othername{\cite[p.~80]{Gromov1999}: the \emph{Uryson space} $U_\infty$}
 A Polish metric space is \emph{universal} if every Polish metric space embeds
 isometrically into it, and \emph{ultrahomogeneous} if every isometry between
 finite subsets extends to an isometry of the whole space. The \emph{Urysohn
@@ -27,6 +32,11 @@ isometry group $\mathrm{Iso}(\mathbb{U})$ is a universal Polish group
 
 \begin{definition}[Codes of Polish metric spaces]\label{def:metric-codes}
 \uses{def:urysohn-space, def:effros-borel}
+\earliest{\cite[Definition~4.19, p.~72]{Hjorth2000} for the pseudometrics on $\mathbb{N}$}
+\earliest{\cite[p.~362]{ClemensGaoKechris2001} for the closed subsets of $\mathbb{U}$}
+\origin{\cite[Definition~2, p.~1197]{Clemens2012} for the pseudometrics; \cite[p.~9]{GaoKechris2003}
+  for the closed subsets; \cite[pp.~324--325]{Gao2009} for both, with metrics on $\mathbb{N}$ in place
+  of pseudometrics, so that only the infinite spaces have a matrix as code}
 Let $\mathcal{X}\subseteq[0,\infty)^{\mathbb{N}\times\mathbb{N}}$ consist of the
 pseudometrics $r=(r_{i,j})$, where $r_{i,i}=0$, $r_{i,j}=r_{j,i}$, and
 $r_{i,j}\leq r_{i,k}+r_{k,j}$ for all $i,j,k$. These are closed conditions in the
@@ -46,6 +56,8 @@ $\mathcal{X}$ and using $\emptyset$ in $F(\mathbb{U})$.
 
 \begin{proposition}\label{prop:metric-coding-reductions}
 \uses{def:metric-codes, def:borel-reduction}
+\otherhypotheses{\cite[Theorem~14.1.1, pp.~326--327]{Gao2009} for the step from the matrices to the
+  closed subsets of $\mathbb{U}$, for metrics on $\mathbb{N}$, and so for infinite spaces}
 The pseudometric coding and the Effros Borel coding are Borel bireducible
 for isometry. The reductions send every code to a code of an isometric space.
 \end{proposition}
@@ -84,20 +96,28 @@ isometric to $X_r$. The two maps extend by matching the two empty-space codes.
 
 \begin{theorem}[Isometry of compact metric spaces]\label{thm:gromov-compact}
 \uses{def:metric-codes, def:smooth}
-\source{\cite[Theorem~14.2.1]{Gao2009}; \cite[Theorem~3.9]{ClemensGaoKechris2001}}
+\earliest{\cite[pp.~94--95]{Gromov1999}, in the form that the sets of the matrices of distances
+  between $r$ points, for all $r$, determine a compact space up to isometry; the Borel
+  structure is not mentioned}
+\origin{\cite[Theorem~14.2.1, pp.~330--331]{Gao2009}; \cite[\S4.4, p.~74]{Hjorth2000}, a sketch by the
+  Gromov--Hausdorff distance; \cite[Theorem~8.1, pp.~183--184]{RosendalZielinski2018} for compact
+  metric structures, of which the spaces are the case without relations}
 Isometry of compact metric spaces is smooth.
 \end{theorem}
 
 \begin{theorem}\label{thm:graphs-below-isometry}
 \uses{def:metric-codes, thm:graphs-complete}
-\source{\cite[Theorem~14.2.2]{Gao2009}}
+\earliest{\cite[Proposition~4.2, p.~24]{GaoKechris2003}, by way of connected graphs with the path metric}
+\origin{\cite[Theorem~14.2.2, pp.~331--332]{Gao2009}}
 Isomorphism of countable graphs is Borel reducible to isometry of Polish metric
 spaces; in particular, isometry of Polish metric spaces is not smooth.
 \end{theorem}
 
 \begin{theorem}[Isometry as an orbit equivalence relation]\label{thm:isometry-orbit}
 \uses{prop:metric-coding-reductions, def:orbits}
-\source{\cite[Lemma~2.2]{GaoKechris2003}}
+\earliest{\cite[p.~365]{ClemensGaoKechris2001}, a sketch}
+\origin{\cite[Lemma~2.2, p.~11]{GaoKechris2003}, where the proof of the lemma is left out as a routine
+  calculation; \cite[Theorem~14.2.3, pp.~332--333]{Gao2009}, where only the infinite spaces have codes}
 Let $E_I$ be the orbit equivalence relation of the action of
 $\mathrm{Iso}(\mathbb{U})$ on $F(\mathbb{U})$. Then ${\cong_i}\leq_BE_I$: isometry of
 Polish metric spaces is Borel reducible to an orbit equivalence relation of a
@@ -107,9 +127,10 @@ $F(\mathbb{U})$ and sends the empty set to itself.
 
 \begin{theorem}[Universality of isometry]\label{thm:clemens-gao-kechris}
 \uses{thm:isometry-orbit, thm:universal-orbit-er}
-\source{\cite[Theorem~2.1]{GaoKechris2003}; \cite[Theorem~2.1]{ClemensGaoKechris2001};
-  \cite[Corollaries~14.3.5 and~14.3.6]{Gao2009}; \cite[Section~2]{ClemensGaoKechris2001};
-  \cite[Section~14.3]{Gao2009}}
+\earliest{\cite[Theorem~2.1, pp.~364--367]{ClemensGaoKechris2001}, a sketch of two proofs}
+\origin{\cite[Theorem~2.1 and Corollary~2.8, pp.~9--18]{GaoKechris2003};
+  \cite[Theorem~7, pp.~1198--1202]{Clemens2012} for the first sentence;
+  \cite[Theorem~14.3.4 and Corollaries~14.3.5 and~14.3.6, pp.~334--338]{Gao2009}}
 For every Polish group $G$ and Borel $G$-space $X$, $E^X_G\leq_B{\cong_i}$.
 Consequently $E_I$ is a universal orbit
 equivalence relation, and isometry of Polish metric spaces is Borel bireducible
@@ -118,9 +139,10 @@ with the universal orbit equivalence relation $E_{\mathrm{orb}}$.
 
 \begin{remark}\label{rem:metric-subclasses}
 \uses{thm:clemens-gao-kechris, thm:graphs-complete, thm:e-infinity-universal}
-\source{\cite[Section~3]{ClemensGaoKechris2001};
-  \cite[Theorems~3.1 and~3.10]{ClemensGaoKechris2001};
-  \cite[Theorem~3.2]{ClemensGaoKechris2001}; \cite[Theorem~3.11]{ClemensGaoKechris2001}}
+\earliest{\cite[Theorem~4.4, pp.~25--27]{GaoKechris2003} for ultrametric spaces}
+\earliest{\cite[Theorem~4.3, pp.~24--25]{GaoKechris2003} for zero-dimensional locally compact spaces}
+\earliest{\cite[Corollary~19, p.~1203]{Clemens2012} for zero-dimensional spaces}
+\earliest{\cite[Theorem~7.1, pp.~56--60]{GaoKechris2003} for connected locally compact spaces}
 On smaller classes of Polish metric spaces the complexity of isometry can be lower. Isometry of
 ultrametric Polish spaces, and isometry of zero-dimensional locally compact Polish
 metric spaces, are Borel bireducible with isomorphism of countable graphs; isometry of
@@ -134,7 +156,11 @@ with $E_\infty$.
 
 \begin{definition}[Other classifications of metric spaces]\label{def:metric-equivalences}
 \uses{def:metric-codes}
-\source{\cite[Definition~14.4.1]{Gao2009}; \cite[Exercise~14.4.1]{Gao2009}}
+\origin{\cite[Definition~14.4.1, p.~339]{Gao2009}; \cite[p.~4855]{LouveauRosendal2005} for isometric
+  biembeddability, which is said there without a proof to be analytic;
+  \cite[pp.~326 and~336]{FerencziLouveauRosendal2009} for the proofs that Lipschitz isomorphism and uniform
+  homeomorphism are analytic}
+\source{\cite[Exercise~14.4.1]{Gao2009}}
 Metric spaces $X$ and $Y$ are \emph{homeomorphic}, \emph{uniformly
 homeomorphic}, or \emph{Lipschitz isomorphic} if there is a bijection $f\colon X\to Y$
 such that $f$ and $f^{-1}$ are continuous, uniformly continuous, or Lipschitz, and
@@ -145,8 +171,11 @@ analytic equivalence relations.
 
 \begin{proposition}\label{prop:homeomorphism-compact}
 \uses{def:metric-equivalences, prop:metric-coding-reductions, def:jump, def:analytic}
-\source{\cite[Proposition~14.4.2]{Gao2009}; \cite[Proposition~14.4.3]{Gao2009};
-  \cite[Proposition~14.4.4]{Gao2009}}
+\earliest{\cite[p.~72 and Lemma~4.20, pp.~72--73]{Hjorth2000} for the two claims that $\approx_c$ is
+  analytic and that the set of the codes of compact spaces is Borel, with distances at most $1$}
+\origin{\cite[Propositions~14.4.2 to~14.4.4, pp.~340--343]{Gao2009} for the three claims of the first
+  paragraph; \cite[Theorem~1, pp.~499--502]{CamerloGao2001} for ${=^+}\leq_B{\approx_c}$, as isomorphism of countable
+  graphs is there even reduced to homeomorphism of zero-dimensional compact spaces}
 Let $\approx$ be homeomorphism of Polish metric spaces and $\approx_c$ its
 restriction to compact metric spaces. Then $\approx$ is $\boldsymbol{\Sigma}^1_2$, $\approx_c$ is analytic, and $=^+\leq_B\approx_c$.
 
@@ -165,7 +194,10 @@ sequence.
 
 \begin{theorem}[Homeomorphism of compact metric spaces]\label{thm:zielinski-compact-homeomorphism}
 \uses{prop:homeomorphism-compact, thm:universal-orbit-er}
-\source{\cite[Theorem~1 and the preliminaries]{Zielinski2016}}
+\earliest{\cite[Theorem~1, pp.~637--644]{Zielinski2016}}
+\origin{\cite[Propositions~2.1 and~4.1, pp.~169 and 175--176]{RosendalZielinski2018} for the upper
+  reduction, and for a lower reduction to compact spaces with closed relations that does without
+  Choquet simplices}
 On $K(Q)$, homeomorphism of compact metric spaces is Borel bireducible with
 $E_{\mathrm{orb}}$, the universal orbit equivalence relation of Polish group
 actions.
@@ -191,8 +223,10 @@ orbit model by adjoining one fixed point to that model's domain.
 
 \begin{theorem}[Homeomorphism of continua]\label{thm:chang-gao-continua}
 \uses{thm:zielinski-compact-homeomorphism}
-\source{\cite[Theorem~1.1]{ChangGao2017}; \cite[Theorems~3.1, 4.3, and~4.4]{ChangGao2017};
-  \cite[Theorem~37.11]{Kechris1995}}
+\earliest{\cite[Theorem~1.1, p.~1330, and Theorems~4.3 and~4.4, pp.~1337--1341]{ChangGao2017}}
+\origin{\cite[Theorem~6, pp.~737--738]{KrupskiVejnar2020}, with values that are absolute retracts;
+  \cite[Theorem~37.11, p.~317]{Kechris1995} for the path-connected compact subsets of
+  $\mathbb{R}^3$, which do not form a Borel set}
 Homeomorphism of continua, the nonempty connected compact metric spaces, is
 Borel bireducible with $E_{\mathrm{orb}}$. The lower reduction can be chosen with
 path-connected values.
@@ -239,7 +273,6 @@ condition on the embeddings.
 
 \begin{lemma}\label{lem:star-convex-borel}
 \uses{def:star-convex-continua}
-\source{\cite[p.~1270]{Ciesla2019}}
 The star-convex members of $K(Q)$ form a closed subset of $K(Q)$, and the locally
 star-convex continua in $Q$ form an $F_{\sigma\delta}$ subset of $K(Q)$.
 \end{lemma}
@@ -597,7 +630,6 @@ of the hyperspaces, $\Phi$ is continuous.
 
 \begin{theorem}[Homeomorphism of locally star-convex continua]\label{thm:ciesla-locally-star-convex-continua}
 \uses{def:star-convex-continua, lem:star-convex-borel, def:borel-reduction, thm:universal-orbit-er}
-\source{\cite[Theorem~3, p.~1270]{Ciesla2019}}
 On the $F_{\sigma\delta}$ set of locally star-convex continua in $Q$, homeomorphism is
 Borel bireducible with the universal orbit equivalence relation $E_{\mathrm{orb}}$ of
 Polish group actions.
@@ -670,7 +702,10 @@ Proposition~\ref{prop:star-convex-coding}.
 
 \begin{theorem}[Homeomorphism of locally connected continua]\label{thm:ciesla-locally-connected-continua}
 \uses{prop:homeomorphism-compact, def:borel-reduction, thm:universal-orbit-er}
-\source{\cite[p.~1270]{Ciesla2019}; \cite[Problem~2, p.~1270]{Ciesla2019}}
+\earliest{\cite[\S4, V, pp.~269--270]{Kuratowski1931} for the class $F_{\sigma\delta}$, for the Peano continua in
+  any compact metric space, which are the locally connected ones}
+\origin{\cite[Theorem~6, pp.~737--738]{KrupskiVejnar2020} for the lower reduction, with values that
+  are absolute retracts}
 The locally connected continua in $Q$ form an $F_{\sigma\delta}$ subset of $K(Q)$,
 on which homeomorphism is Borel bireducible with $E_{\mathrm{orb}}$.
 \end{theorem}
@@ -688,40 +723,64 @@ Theorem~\ref{thm:zielinski-compact-homeomorphism}.
 
 \history
 
-The space of Definition~\ref{def:urysohn-space} was constructed by Urysohn, whose full account appeared in
-1927 \cite{Urysohn1927}. That isometry of compact metric spaces is smooth is credited by Clemens, Gao, and
-Kechris to Gromov's book on metric structures \cite{Gromov1999}; they state it as concrete classifiability
-\cite[Theorem~3.9]{ClemensGaoKechris2001}. Vershik remarked in 1998 that isometry of all Polish metric
-spaces is not smooth \cite{Vershik1998}, and this remark led to the determination of its exact complexity.
+The space of Definition~\ref{def:urysohn-space} was constructed by Urysohn in a note of 1925, which shows,
+with short indications of the proofs, that it is universal, that isometries of the whole space carry
+congruent finite subsets onto one another, and that these properties determine it
+\cite[pp.~803--806]{Urysohn1925Universel}. A longer paper followed in 1927 (\cite{Urysohn1927}; see
+\cite[pp.~181--182]{Uspenskij1990}). Gao credits the coding of Polish metric spaces by matrices of distances
+to Vershik \cite[p.~324]{Gao2009}. Hjorth's book of 2000 allows the distance $0$, so that finite spaces have
+codes too \cite[Definition~4.19]{Hjorth2000}. The coding by closed subsets of $\mathbb{U}$ is in the paper
+of Clemens, Gao, and Kechris of 2001 \cite[p.~362]{ClemensGaoKechris2001}.
 
-Theorem~\ref{thm:clemens-gao-kechris} was announced in 2001 by Clemens, Gao, and Kechris
-\cite[Theorem~2.1]{ClemensGaoKechris2001}. Gao and Kechris proved both reductions
+That isometry of compact metric spaces is smooth is credited by Clemens, Gao, and Kechris to Gromov's book
+on metric structures; they state it as concrete classifiability \cite[Theorem~3.9]{ClemensGaoKechris2001}.
+Gromov proves that two compact metric spaces are isometric if, for every $r$, the same matrices occur as the
+distances between $r$ points of each \cite[pp.~94--95]{Gromov1999}. Hjorth sketched another proof, by the
+Gromov--Hausdorff distance \cite[Section~4.4]{Hjorth2000}. Vershik remarked in 1998 that isometry of all
+Polish metric spaces is not smooth (\cite{Vershik1998}; see \cite[p.~361]{ClemensGaoKechris2001}), and this
+remark led to the determination of its exact complexity.
+
+Theorem~\ref{thm:clemens-gao-kechris} was announced in 2001 by Clemens, Gao, and Kechris, with sketches of two
+proofs \cite[Theorem~2.1]{ClemensGaoKechris2001}. Gao and Kechris proved both reductions in a memoir of 2003
 \cite[Lemma~2.2 and Theorem~2.1]{GaoKechris2003}. Clemens proved independently, by another method, that
 every orbit equivalence relation is reducible to isometry; the proof is in a thesis of 2001 and was
 published in 2012 \cite{Clemens2012}, and it is the one in Gao's book \cite[Section~14.3]{Gao2009}.
 Of the results in Remark~\ref{rem:metric-subclasses}, the two on ultrametric and on zero-dimensional
 locally compact spaces are due to Gao and Kechris, the one on all zero-dimensional spaces to Clemens, and
-the one on connected locally compact spaces to Hjorth \cite[Section~3]{ClemensGaoKechris2001}.
+the one on connected locally compact spaces to Hjorth \cite[Section~3]{ClemensGaoKechris2001}. Their proofs
+are in the memoir \cite[Theorems~4.3, 4.4, and~7.1]{GaoKechris2003} and, for all zero-dimensional spaces, in the
+paper of Clemens \cite[Corollary~19]{Clemens2012}.
 
-For homeomorphism, Gao attributes the bound $\boldsymbol{\Sigma}^1_2$ to Ferenczi, Louveau, and Rosendal, and
-the proof given in the book to Kechris \cite[Section~14.4]{Gao2009}. Kechris and Solecki found the upper bound for
-compact spaces, by means of $Z$-sets in the Hilbert cube, and Hjorth proved that the relation is strictly
-above isomorphism of countable graphs \cite[Exercises~4.21 and~4.22]{Hjorth2000}. Its exact complexity was asked for by
-Gao and Kechris \cite[Problem~10.3]{GaoKechris2003}. Zielinski answered the question in 2016
+For homeomorphism, Gao attributes the bound $\boldsymbol{\Sigma}^1_2$ to Ferenczi, Louveau, and Rosendal,
+and the proof given in the book to Kechris \cite[Section~14.4]{Gao2009}. Isometric biembeddability was
+treated by Louveau and Rosendal in 2005 \cite[p.~4855]{LouveauRosendal2005}, and Lipschitz isomorphism and
+uniform homeomorphism by Ferenczi, Louveau, and Rosendal in 2009 \cite[pp.~326
+and~336]{FerencziLouveauRosendal2009}. That homeomorphism of compact metric spaces is analytic is proved in
+Hjorth's book \cite[Lemma~4.20]{Hjorth2000}. Camerlo and Gao proved in 2001 that isomorphism of countable
+graphs is reducible to its restriction to zero-dimensional spaces \cite[p.~502]{CamerloGao2001}. Kechris and
+Solecki found the upper bound for compact spaces, by means of $Z$-sets in the Hilbert cube, and Hjorth
+proved that the relation is strictly above isomorphism of countable graphs \cite[Exercises~4.21
+and~4.22]{Hjorth2000}. Its exact complexity was asked for by Gao and Kechris
+\cite[Problem~10.3]{GaoKechris2003}. Zielinski answered the question in 2016
 \cite[Theorem~1]{Zielinski2016}, starting from a result of Sabok on affine homeomorphism of Choquet
-simplices \cite{Sabok2016}. Chang and Gao treated continua in 2017 \cite{ChangGao2017}. The theorem of
-Ajtai and Becker used in Theorem~\ref{thm:chang-gao-continua} is in Kechris's book
+simplices \cite{Sabok2016}. Rosendal and Zielinski showed in 2018 how to start without simplices
+\cite[Proposition~4.1]{RosendalZielinski2018}. Chang and Gao treated continua in 2017 \cite{ChangGao2017}.
+The theorem of Ajtai and Becker used in Theorem~\ref{thm:chang-gao-continua} is in Kechris's book
 \cite[Theorem~37.11]{Kechris1995}.
 
-Chang and Gao asked for the complexity on locally connected continua, a class that Kuratowski had shown to
-be $F_{\sigma\delta}$. Cie\'sla answered the question in 2019, and stated also the result on locally star-convex
-continua, as completeness among orbit equivalence relations \cite[p.~1270]{Ciesla2019}. The published
-argument uses the cones of Remark~\ref{rem:ciesla-cones}. By that remark the continua constructed in
-\cite[Proposition~11, p.~1275]{Ciesla2019} are not locally star-convex in the given embedding. The proof of
-that proposition also applies \cite[Proposition~7, p.~1273]{Ciesla2019}, which requires a homeomorphism that
-is affine on every base, and does not supply one that is affine on the distinguished copy of $Q$.
+Chang and Gao asked for the complexity on locally connected continua. Kuratowski had proved in 1931 that
+these form an $F_{\sigma\delta}$ set, a theorem that is credited there to Mazurkiewicz
+\cite[pp.~269--270]{Kuratowski1931}. Cie\'sla answered the question in 2019, and stated also the result on
+locally star-convex continua, as completeness among orbit equivalence relations \cite[p.~1270]{Ciesla2019}.
+The published argument uses the cones of Remark~\ref{rem:ciesla-cones}. By that remark the continua
+constructed in \cite[Proposition~11, p.~1275]{Ciesla2019} are not locally star-convex in the given
+embedding. The proof of that proposition also applies \cite[Proposition~7, p.~1273]{Ciesla2019}, which
+requires a homeomorphism that is affine on every base, and does not supply one that is affine on the
+distinguished copy of $Q$. Krupski and Vejnar gave a different argument in 2020: they reduced homeomorphism
+of compact metrizable spaces to homeomorphism of absolute retracts, which are locally connected continua
+\cite[Theorem~6]{KrupskiVejnar2020}.
 
 The proofs of Theorems~\ref{thm:ciesla-locally-star-convex-continua}
 and~\ref{thm:ciesla-locally-connected-continua} given here do not use these two propositions. The hypograph
-spaces and all the proofs from Lemma~\ref{lem:star-convex-borel} on were written for this encyclopaedia,
-and rest on Zielinski's theorem. Otherwise the text follows Gao's book.
+spaces and all the proofs from Lemma~\ref{lem:star-convex-borel} on were written for this encyclopaedia, and
+rest on Zielinski's theorem. Otherwise the text follows Gao's book.

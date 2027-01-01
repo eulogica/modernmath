@@ -341,7 +341,12 @@ $E_0$ directly above equality of real numbers among the Borel equivalence relati
 on the pages to which the proof of {prf:ref}`thm-map-reductions` refers. The arrow to
 conjugacy of Cantor minimal systems is due to Kaya (Theorems 1 and 2 of
 {cite}`Kaya2017Pointed`), and the strictness of the arrow to isometry of zero-dimensional Polish
-metric spaces to Clemens (Section 3 of {cite}`ClemensGaoKechris2001`).
+metric spaces to Clemens, whose result was announced in 2001 (Theorem 3.2 of
+{cite}`ClemensGaoKechris2001`) and published with a proof in 2012 (Corollary 19 of
+{cite}`Clemens2012`). The chain of the isomorphism relations of torsion-free abelian groups of
+rank two and three in item (2) is due to Thomas (Theorem 1.4 and Corollary 1.5 of
+{cite}`Thomas2002RankTwo`, and Theorems 1.2 and 1.3 and Corollary 5.3 of {cite}`Thomas2003JAMS`)
+and to Hjorth and Thomas (Theorem 1.1 and Corollary 1.2 of {cite}`HjorthThomas2006`).
 
 The space of marked groups was introduced by Grigorchuk in 1984 {cite:p}`Grigorchuk1984`, and
 studied by Champetier in 2000 {cite:p}`Champetier2000`. Isomorphism of finitely generated groups
@@ -351,23 +356,23 @@ more complicated, by reducing $E_1$ to it (Theorems 1.4 and 1.5 of {cite}`Thomas
 same paper conjectures that isomorphism is strictly Borel reducible to quasi-isometry, and asks
 the same for virtual isomorphism (Conjecture 1.6 and Question 1.7 of {cite}`Thomas2003BLMS`). In
 a second paper, of 2008, Thomas showed that the three relations are $K_\sigma$ equivalence
-relations on the space of marked groups (Sections 2 and 3, with Theorem 3.2 of
+relations on the space of marked groups (Theorems 3.1, 3.2, and 6.4 of
 {cite}`Thomas2008`), and that virtual isomorphism is not a universal one (Theorems 1.11 and 6.11
 of {cite}`Thomas2008`). It follows there from results of Rosendal {cite:p}`Rosendal2005` that
 quasi-isometry of connected $4$-regular graphs is universal (Theorems 1.10 and 1.12, and
 Definition 4.1 of {cite}`Thomas2008`). Thomas conjectured that quasi-isometry of finitely
 generated groups is universal too, and that virtual isomorphism is strictly Borel reducible to
 it (Conjectures 1.6 and 1.9 of {cite}`Thomas2008`), and left open whether quasi-isometry is
-essentially countable (Section 3 of {cite}`Thomas2008`). That it is not smooth had been known to
-Thomas before (Theorem 1.13 of {cite}`Thomas2008`).
+essentially countable (Section 3 of {cite}`Thomas2008`). He had proved in 2006 that it is not
+smooth (Theorem 3.6 of {cite}`Thomas2006Cayley`, and Theorem 1.13 of {cite}`Thomas2008`).
 
 The three orange arrows of {numref}`fig-reducibility-map` are theorems of LogicArtificialis from
 two preprints on Zenodo of 2026, which have not been refereed. The first preprint reduces
-$E_\infty$ and $E_1$ to quasi-isometry. It confirms the conjecture on isomorphism, and shows
-that quasi-isometry is not essentially countable (Theorems 1.1 and 1.2 of
+$E_\infty$ and $E_1$ to quasi-isometry. It confirms the conjecture on isomorphism, and shows that
+quasi-isometry is not essentially countable (Theorems 1.1 and 1.2 of
 {cite}`LupiniQuasiIsometry2026`). The second reduces virtual isomorphism to quasi-isometry
-(Theorem C of {cite}`LupiniQIKsigma2026`) and shows that quasi-isometry is a universal
-$K_\sigma$ equivalence relation (Theorem A and Corollary B of {cite}`LupiniQIKsigma2026`); this
-proves the two conjectures of 2008. The proofs are in [](#sec-fg-groups-classification). The
-relation $E_{K_\sigma}$ is defined by Thomas on the product of the sets $\{1,\dots,n\}$, and in
-the text on that of the sets $\{0,\dots,n-1\}$.
+(Theorem C of {cite}`LupiniQIKsigma2026`) and shows that quasi-isometry is a universal $K_\sigma$
+equivalence relation (Theorem A and Corollary B of {cite}`LupiniQIKsigma2026`); this proves the
+two conjectures of 2008. The proofs are in [](#sec-fg-groups-classification). The relation
+$E_{K_\sigma}$ is defined by Thomas on the product of the sets $\{1,\dots,n\}$, and in the text on
+that of the sets $\{0,\dots,n-1\}$.

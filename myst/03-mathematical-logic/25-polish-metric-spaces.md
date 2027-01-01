@@ -699,45 +699,70 @@ locally connected continua in $K(Q)$ with the upper reduction of
 
 % history
 
-The space of {prf:ref}`def-urysohn-space` was constructed by Urysohn, whose full account
-appeared in 1927 {cite:p}`Urysohn1927`. That isometry of compact metric spaces is smooth is
-credited by Clemens, Gao, and Kechris to Gromov's book on metric structures {cite:p}`Gromov1999`;
-they state it as concrete classifiability (Theorem 3.9 of {cite}`ClemensGaoKechris2001`).
-Vershik remarked in 1998 that isometry of all Polish metric spaces is not smooth
-{cite:p}`Vershik1998`, and this remark led to the determination of its exact complexity.
+The space of {prf:ref}`def-urysohn-space` was constructed by Urysohn in a note of 1925, which
+shows, with short indications of the proofs, that it is universal, that isometries of the whole
+space carry congruent finite subsets onto one another, and that these properties determine it (pp.
+803–806 of {cite}`Urysohn1925Universel`). A longer paper followed in 1927 ({cite}`Urysohn1927`;
+see pp. 181–182 of {cite}`Uspenskij1990`). Gao credits the coding of Polish metric spaces by
+matrices of distances to Vershik (p. 324 of {cite}`Gao2009`). Hjorth's book of 2000 allows the
+distance $0$, so that finite spaces have codes too (Definition 4.19 of {cite}`Hjorth2000`). The
+coding by closed subsets of $\mathbb{U}$ is in the paper of Clemens, Gao, and Kechris of 2001 (p.
+362 of {cite}`ClemensGaoKechris2001`).
 
-{prf:ref}`thm-clemens-gao-kechris` was announced in 2001 by Clemens, Gao, and Kechris (Theorem
-2.1 of {cite}`ClemensGaoKechris2001`). Gao and Kechris proved both reductions (Lemma 2.2 and
-Theorem 2.1 of {cite}`GaoKechris2003`). Clemens proved independently, by another method, that
-every orbit equivalence relation is reducible to isometry; the proof is in a thesis of 2001 and
-was published in 2012 {cite:p}`Clemens2012`, and it is the one in Gao's book (Section 14.3 of
-{cite}`Gao2009`). Of the results in {prf:ref}`rem-metric-subclasses`, the two on ultrametric and
-on zero-dimensional locally compact spaces are due to Gao and Kechris, the one on all
-zero-dimensional spaces to Clemens, and the one on connected locally compact spaces to Hjorth
-(Section 3 of {cite}`ClemensGaoKechris2001`).
+That isometry of compact metric spaces is smooth is credited by Clemens, Gao, and Kechris to
+Gromov's book on metric structures; they state it as concrete classifiability (Theorem 3.9 of
+{cite}`ClemensGaoKechris2001`). Gromov proves that two compact metric spaces are isometric if,
+for every $r$, the same matrices occur as the distances between $r$ points of each (pp. 94–95 of
+{cite}`Gromov1999`). Hjorth sketched another proof, by the Gromov–Hausdorff distance (Section
+4.4 of {cite}`Hjorth2000`). Vershik remarked in 1998 that isometry of all Polish metric spaces
+is not smooth ({cite}`Vershik1998`; see p. 361 of {cite}`ClemensGaoKechris2001`), and this
+remark led to the determination of its exact complexity.
+
+{prf:ref}`thm-clemens-gao-kechris` was announced in 2001 by Clemens, Gao, and Kechris, with
+sketches of two proofs (Theorem 2.1 of {cite}`ClemensGaoKechris2001`). Gao and Kechris proved
+both reductions in a memoir of 2003 (Lemma 2.2 and Theorem 2.1 of {cite}`GaoKechris2003`).
+Clemens proved independently, by another method, that every orbit equivalence relation is
+reducible to isometry; the proof is in a thesis of 2001 and was published in 2012
+{cite:p}`Clemens2012`, and it is the one in Gao's book (Section 14.3 of {cite}`Gao2009`). Of the
+results in {prf:ref}`rem-metric-subclasses`, the two on ultrametric and on zero-dimensional
+locally compact spaces are due to Gao and Kechris, the one on all zero-dimensional spaces to
+Clemens, and the one on connected locally compact spaces to Hjorth (Section 3 of
+{cite}`ClemensGaoKechris2001`). Their proofs are in the memoir (Theorems 4.3, 4.4, and 7.1 of
+{cite}`GaoKechris2003`) and, for all zero-dimensional spaces, in the paper of Clemens (Corollary
+19 of {cite}`Clemens2012`).
 
 For homeomorphism, Gao attributes the bound $\boldsymbol{\Sigma}^1_2$ to Ferenczi, Louveau, and
-Rosendal, and the proof given in the book to Kechris (Section 14.4 of {cite}`Gao2009`). Kechris
-and Solecki found the upper bound for compact spaces, by means of $Z$-sets in the Hilbert cube,
-and Hjorth proved that the relation is strictly above isomorphism of countable graphs (Exercises
-4.21 and 4.22 of {cite}`Hjorth2000`). Its exact complexity was asked for by Gao and Kechris
-(Problem 10.3 of {cite}`GaoKechris2003`). Zielinski answered the question in 2016 (Theorem 1 of
-{cite}`Zielinski2016`), starting from a result of Sabok on affine homeomorphism of Choquet
-simplices {cite:p}`Sabok2016`. Chang and Gao treated continua in 2017 {cite:p}`ChangGao2017`.
-The theorem of Ajtai and Becker used in {prf:ref}`thm-chang-gao-continua` is in Kechris's book
-(Theorem 37.11 of {cite}`Kechris1995`).
+Rosendal, and the proof given in the book to Kechris (Section 14.4 of {cite}`Gao2009`).
+Isometric biembeddability was treated by Louveau and Rosendal in 2005 (p. 4855 of
+{cite}`LouveauRosendal2005`), and Lipschitz isomorphism and uniform homeomorphism by Ferenczi,
+Louveau, and Rosendal in 2009 (pp. 326 and 336 of {cite}`FerencziLouveauRosendal2009`). That
+homeomorphism of compact metric spaces is analytic is proved in Hjorth's book (Lemma 4.20 of
+{cite}`Hjorth2000`). Camerlo and Gao proved in 2001 that isomorphism of countable graphs is
+reducible to its restriction to zero-dimensional spaces (p. 502 of {cite}`CamerloGao2001`).
+Kechris and Solecki found the upper bound for compact spaces, by means of $Z$-sets in the
+Hilbert cube, and Hjorth proved that the relation is strictly above isomorphism of countable
+graphs (Exercises 4.21 and 4.22 of {cite}`Hjorth2000`). Its exact complexity was asked for by
+Gao and Kechris (Problem 10.3 of {cite}`GaoKechris2003`). Zielinski answered the question in
+2016 (Theorem 1 of {cite}`Zielinski2016`), starting from a result of Sabok on affine
+homeomorphism of Choquet simplices {cite:p}`Sabok2016`. Rosendal and Zielinski showed in 2018
+how to start without simplices (Proposition 4.1 of {cite}`RosendalZielinski2018`). Chang and Gao
+treated continua in 2017 {cite:p}`ChangGao2017`. The theorem of Ajtai and Becker used in
+{prf:ref}`thm-chang-gao-continua` is in Kechris's book (Theorem 37.11 of {cite}`Kechris1995`).
 
-Chang and Gao asked for the complexity on locally connected continua, a class that Kuratowski
-had shown to be $F_{\sigma\delta}$. Cieśla answered the question in 2019, and stated also the
-result on locally star-convex continua, as completeness among orbit equivalence relations (p.
-1270 of {cite}`Ciesla2019`). The published argument uses the cones of
-{prf:ref}`rem-ciesla-cones`. By that remark the continua constructed in Proposition 11, p. 1275
-of {cite}`Ciesla2019` are not locally star-convex in the given embedding. The proof of that
-proposition also applies (Proposition 7, p. 1273 of {cite}`Ciesla2019`), which requires a
-homeomorphism that is affine on every base, and does not supply one that is affine on the
-distinguished copy of $Q$.
+Chang and Gao asked for the complexity on locally connected continua. Kuratowski had proved in
+1931 that these form an $F_{\sigma\delta}$ set, a theorem that is credited there to Mazurkiewicz
+(pp. 269–270 of {cite}`Kuratowski1931`). Cieśla answered the question in 2019, and stated also the
+result on locally star-convex continua, as completeness among orbit equivalence relations (p. 1270
+of {cite}`Ciesla2019`). The published argument uses the cones of {prf:ref}`rem-ciesla-cones`. By
+that remark the continua constructed in Proposition 11, p. 1275 of {cite}`Ciesla2019` are not
+locally star-convex in the given embedding. The proof of that proposition also applies Proposition
+7, p. 1273 of {cite}`Ciesla2019`, which requires a homeomorphism that is affine on every base, and
+does not supply one that is affine on the distinguished copy of $Q$. Krupski and Vejnar gave a
+different argument in 2020: they reduced homeomorphism of compact metrizable spaces to
+homeomorphism of absolute retracts, which are locally connected continua (Theorem 6 of
+{cite}`KrupskiVejnar2020`).
 
 The proofs of {prf:ref}`thm-ciesla-locally-star-convex-continua` and
-{prf:ref}`thm-ciesla-locally-connected-continua` given here do not use these two propositions.
-The hypograph spaces and all the proofs from {prf:ref}`lem-star-convex-borel` on were written
-for this encyclopaedia, and rest on Zielinski's theorem. Otherwise the text follows Gao's book.
+{prf:ref}`thm-ciesla-locally-connected-continua` given here do not use these two propositions. The
+hypograph spaces and all the proofs from {prf:ref}`lem-star-convex-borel` on were written for this
+encyclopaedia, and rest on Zielinski's theorem. Otherwise the text follows Gao's book.

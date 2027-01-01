@@ -46,7 +46,7 @@ $\mathrm{Hom}^+([0,1])$.
 
 The countable structure assigned to $\pi\in\mathrm{Hom}^+([0,1])$ in the proof of
 {prf:ref}`thm-interval-homeomorphisms` is built from the maximal open intervals
-on which $\pi$ lies above, or below, the identity, and the fixed points of $\pi$,
+on which $\pi$ lies above, lies below, or coincides with the identity,
 ordered as in $[0,1]$. The reduction of
 isomorphism of countable structures to $\approx$ goes through the theorem that countable linear orders are Borel complete
 ({prf:ref}`thm-friedman-stanley-complete`).
@@ -85,28 +85,38 @@ by Stone duality is homeomorphism of zero-dimensional compact metrizable spaces.
 
 % history
 
+Banach's book of 1932 has the homeomorphisms of a compact metric space onto itself among the
+examples of complete metric groups, with the sum of the two suprema as the distance (p. 229 of
+{cite}`Banach1932`). For the topology of this group Arens referred in 1946 to a paper of
+Birkhoff of 1934 ({cite}`Birkhoff1934Transformation`; see p. 480 of {cite}`Arens1946Topology`).
+That Banach's distance is complete is proved in van Mill's book of 1989 (Proposition 1.3.10 of
+{cite}`vanMill1989`), and Kechris's book of 1995 has the group among the examples of Polish
+groups (p. 60 of {cite}`Kechris1995`).
+
 The results on the interval and on the square are in the fourth chapter of Hjorth's book of 2000
 {cite:p}`Hjorth2000`. Hjorth describes the classification of the homeomorphisms of the interval
-by countable structures as essentially folklore, and names no earlier source. The lower bound in
-{prf:ref}`thm-interval-homeomorphisms` rests on the theorem of Friedman and Stanley of 1989 that
-isomorphism of countable linear orders is Borel complete {cite:p}`FriedmanStanley1989`.
+by countable structures as essentially folklore (p. 59 of {cite}`Hjorth2000`), and names no
+earlier source. The lower bound in {prf:ref}`thm-interval-homeomorphisms` rests on the theorem
+of Friedman and Stanley of 1989 that isomorphism of countable linear orders is Borel complete
+(Theorem 1.1.4 of {cite}`FriedmanStanley1989`).
 
-Hjorth believed the non-classification theorem for the square to be new (Theorem 4.17 of
+Hjorth believed the non-classification theorem for the square to be new (p. 59 of
+{cite}`Hjorth2000`), and writes that its proof was inspired by a construction of Gao (p. 71 of
 {cite}`Hjorth2000`). It is one of the applications of turbulence, a notion introduced by Hjorth;
 the turbulent action used in the proof is the translation action of
-{prf:ref}`lem-sublinear-sequences`. The second part of {prf:ref}`thm-square-homeomorphisms`
-shows that conjugacy on the square is strictly more complicated than isomorphism of countable
+{prf:ref}`lem-sublinear-sequences`. The second part of {prf:ref}`thm-square-homeomorphisms` shows
+that conjugacy on the square is strictly more complicated than isomorphism of countable
 structures.
 
 Camerlo and Gao proved in 2001 that isomorphism of countable Boolean algebras is Borel complete,
-and derived from it the same for conjugacy of the homeomorphisms of the Cantor space
-{cite:p}`CamerloGao2001`. Hjorth's book already mentions the result (Section 4.4 of
+and derived from it the same for conjugacy of the homeomorphisms of the Cantor space (Theorem 5
+of {cite}`CamerloGao2001`). Hjorth's book already mentions the result (Section 4.4 of
 {cite}`Hjorth2000`).
 
 Bruin and Vejnar took up the subject for maps that need not be invertible. They proved in 2023
 that conjugacy of continuous maps of the interval into itself is Borel bireducible with the
 universal orbit equivalence relation of actions of $S_\infty$, and that conjugacy of the
 homeomorphisms of the Hilbert cube is Borel bireducible with the universal orbit equivalence
-relation of all Polish groups {cite:p}`BruinVejnar2023`.
+relation of all Polish groups (Theorems 3.16 and 4.10 of {cite}`BruinVejnar2023`).
 
 The text follows Hjorth's book.

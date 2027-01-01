@@ -144,12 +144,16 @@ $E_{\ell^p}$, contrary to {prf:ref}`thm-dougherty-hjorth`.
 The equivalence relations $E_{\ell^p}$ were compared by Dougherty and Hjorth in 1999
 {cite:p}`DoughertyHjorth1999`. To show that $E_{\ell^q}$ is not Borel reducible to $E_{\ell^p}$
 for $p<q$, they restrict a hypothetical reduction to the dyadic grid $\mathbb{X}$ of
-{prf:ref}`prop-ellp-compact-realisation` (Theorem 2.2 of {cite}`DoughertyHjorth1999`). A
-reduction of $E_{\ell^p}$ itself to its restriction to $\mathbb{X}$ is in Kanovei's notes of
-2006 (Definition 5.4 and Lemma 5.5 of {cite}`KanoveiVaria2006`), which are a preprint. In the
-same year Oliver reduced $E_{c_0}$ to the equivalence relation of the density ideal by
-translated clipping functions and by rounding to the nearest dyadic rational (Claim 1.7 and
-Definitions 1.8 and 1.9 of {cite}`Oliver2006`).
+{prf:ref}`prop-ellp-compact-realisation` (Theorem 2.2 of {cite}`DoughertyHjorth1999`). Hjorth
+proved in 2000 that $E_{\ell^p}$ does not change, up to Borel bireducibility, when it is
+restricted to the sequences whose $n$-th term is an integer multiple of $\varepsilon_n$, for a
+sequence $(\varepsilon_n)$ of positive numbers in $\ell^p$ (Lemma 2.2 of
+{cite}`Hjorth2000Banach`). A reduction of $E_{\ell^p}$ itself to its restriction to $\mathbb{X}$
+is in Kanovei's notes of 2006 (Definition 5.4 and Lemma 5.5 of {cite}`KanoveiVaria2006`), which
+are a preprint, and in his book of 2008 (Lemma 6.2.2 of {cite}`Kanovei2008`). In 2006 Oliver
+reduced $E_{c_0}$ to the equivalence relation of the density ideal by translated clipping
+functions and by rounding to the nearest dyadic rational (Claim 1.7 and Definitions 1.8 and 1.9 of
+{cite}`Oliver2006`).
 
 Mátrai studied in 2009 the relations on $[0,1]^{\mathbb{N}}$ given by the convergence of
 $\sum_nf(|x_n-y_n|)$ for a function $f$, and used the functions $h_j$ of
@@ -157,12 +161,12 @@ $\sum_nf(|x_n-y_n|)$ for a function $f$, and used the functions $h_j$ of
 $[0,1]^{\mathbb{N}}$ are Borel bireducible (Lemma 3 of {cite}`Matrai2009`). That proof bounds
 the increments from below only for differences at most $1$; the reduction also needs the bound
 for larger differences, which the lemma gives. The passage from the cube to the grid is a case
-of a remark of Ding from 2011: for a compact metric space $K$, the relation
+of a remark that Ding made in 2011, without a proof: for a compact metric space $K$, the relation
 $\sum_nd(x_n,y_n)^p<\infty$ on $K^{\mathbb{N}}$ does not change, up to Borel bireducibility,
 when $K$ is replaced coordinate by coordinate by finite sets $F_0\subseteq F_1\subseteq\cdots$
 with dense union (Remark 3.3 of {cite}`Ding2011`).
 
 The continuous reduction of $E_{\ell^p}$ to $E_{\ell^\infty}$ is in Gao's survey of 2006 (Lemma
-5.2 of {cite}`Gao2006`), which notes that Casevitz knew the case $p=1$ (p. 80 of
-{cite}`Gao2006`). That it is strict follows from the theorem of Dougherty and Hjorth
+5.2 of {cite}`Gao2006`), which notes that Casevitz knew the case $p=1$ (p. 80 of {cite}`Gao2006`).
+That it is strict follows from the theorem of Dougherty and Hjorth
 ({prf:ref}`thm-dougherty-hjorth`).
