@@ -732,21 +732,21 @@ Clemens, and the one on connected locally compact spaces to Hjorth (Section 3 of
 19 of {cite}`Clemens2012`).
 
 For homeomorphism, Gao attributes the bound $\boldsymbol{\Sigma}^1_2$ to Ferenczi, Louveau, and
-Rosendal, and the proof given in the book to Kechris (Section 14.4 of {cite}`Gao2009`).
-Isometric biembeddability was treated by Louveau and Rosendal in 2005 (p. 4855 of
+Rosendal, and the proof given in the book to Kechris (Section 14.4 of {cite}`Gao2009`). Isometric
+biembeddability was treated by Louveau and Rosendal in 2005 (p. 4855 of
 {cite}`LouveauRosendal2005`), and Lipschitz isomorphism and uniform homeomorphism by Ferenczi,
 Louveau, and Rosendal in 2009 (pp. 326 and 336 of {cite}`FerencziLouveauRosendal2009`). That
 homeomorphism of compact metric spaces is analytic is proved in Hjorth's book (Lemma 4.20 of
 {cite}`Hjorth2000`). Camerlo and Gao proved in 2001 that isomorphism of countable graphs is
 reducible to its restriction to zero-dimensional spaces (p. 502 of {cite}`CamerloGao2001`).
-Kechris and Solecki found the upper bound for compact spaces, by means of $Z$-sets in the
-Hilbert cube, and Hjorth proved that the relation is strictly above isomorphism of countable
-graphs (Exercises 4.21 and 4.22 of {cite}`Hjorth2000`). Its exact complexity was asked for by
-Gao and Kechris (Problem 10.3 of {cite}`GaoKechris2003`). Zielinski answered the question in
-2016 (Theorem 1 of {cite}`Zielinski2016`), starting from a result of Sabok on affine
-homeomorphism of Choquet simplices {cite:p}`Sabok2016`. Rosendal and Zielinski showed in 2018
-how to start without simplices (Proposition 4.1 of {cite}`RosendalZielinski2018`). Chang and Gao
-treated continua in 2017 {cite:p}`ChangGao2017`. The theorem of Ajtai and Becker used in
+Kechris and Solecki found the upper bound for compact spaces, by means of $Z$-sets in the Hilbert
+cube, and Hjorth proved that the relation is strictly above isomorphism of countable graphs
+(Exercises 4.21 and 4.22 of {cite}`Hjorth2000`). Its exact complexity was asked for by Gao and
+Kechris (Problem 10.3 of {cite}`GaoKechris2003`). Zielinski answered the question in 2016 (Theorem
+1 of {cite}`Zielinski2016`), starting from a result of Sabok on affine homeomorphism of Choquet
+simplices (Theorem 1.4, p. 836 of {cite}`Sabok2016`). Rosendal and Zielinski showed in 2018 how to
+start without simplices (Proposition 4.1 of {cite}`RosendalZielinski2018`). Chang and Gao treated
+continua in 2017 {cite:p}`ChangGao2017`. The theorem of Ajtai and Becker used in
 {prf:ref}`thm-chang-gao-continua` is in Kechris's book (Theorem 37.11 of {cite}`Kechris1995`).
 
 Chang and Gao asked for the complexity on locally connected continua. Kuratowski had proved in

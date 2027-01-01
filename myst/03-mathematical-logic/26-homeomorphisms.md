@@ -87,11 +87,12 @@ by Stone duality is homeomorphism of zero-dimensional compact metrizable spaces.
 
 Banach's book of 1932 has the homeomorphisms of a compact metric space onto itself among the
 examples of complete metric groups, with the sum of the two suprema as the distance (p. 229 of
-{cite}`Banach1932`). For the topology of this group Arens referred in 1946 to a paper of
-Birkhoff of 1934 ({cite}`Birkhoff1934Transformation`; see p. 480 of {cite}`Arens1946Topology`).
-That Banach's distance is complete is proved in van Mill's book of 1989 (Proposition 1.3.10 of
-{cite}`vanMill1989`), and Kechris's book of 1995 has the group among the examples of Polish
-groups (p. 60 of {cite}`Kechris1995`).
+{cite}`Banach1932`). In 1934 Birkhoff took the supremum of the distances of the images alone as
+the distance, and proved that the group is separable (Theorem 23, pp. 872–873 of
+{cite}`Birkhoff1934Transformation`); Arens referred to this paper in 1946 for the topology of the
+group (p. 480 of {cite}`Arens1946Topology`). That Banach's distance is complete is proved in van
+Mill's book of 1989 (Proposition 1.3.10 of {cite}`vanMill1989`), and Kechris's book of 1995 has
+the group among the examples of Polish groups (p. 60 of {cite}`Kechris1995`).
 
 The results on the interval and on the square are in the fourth chapter of Hjorth's book of 2000
 {cite:p}`Hjorth2000`. Hjorth describes the classification of the homeomorphisms of the interval

@@ -202,6 +202,6 @@ arbitrary Polish $S_\infty$-spaces, as in {prf:ref}`thm-hjorth-scott` (Section 6
 
 The text follows Chapter 12 of Gao's book {cite:p}`Gao2009`, with the bound of Nadel from the
 original paper. Other definitions of the Scott rank are in use; Montalbán proposed one in 2015
-that is tied to the complexity of the Scott sentences of the structure {cite:p}`Montalban2015`,
-and uses it in a book of 2026 (Definition 2.3.4, p. 23, and Theorem 2.4.3, p. 27 of
-{cite}`Montalban2026`).
+that is tied to the complexity of the Scott sentences of the structure (Theorem 1.1 and Definition
+1.2 of {cite}`Montalban2015`), and uses it in a book of 2026 (Definition 2.3.4, p. 23, and Theorem
+2.4.3, p. 27 of {cite}`Montalban2026`).

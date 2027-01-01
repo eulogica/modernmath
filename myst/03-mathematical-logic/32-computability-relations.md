@@ -64,15 +64,15 @@ The following countable Borel equivalence relations are universal.
 
 % history
 
-Turing reducibility and its degrees come from papers of Turing {cite:p}`Turing1939` and Post
-{cite:p}`Post1944`; Kleene and Post studied the partial order of all degrees in 1954
-{cite:p}`KleenePost1954`. Recursive isomorphism of sets of natural numbers is in Post's paper of
-1944 (p. 292 of {cite}`Post1944`), and in Myhill's paper of 1955 on creative sets
-{cite:p}`Myhill1955`. The link of the degrees with countable Borel equivalence relations was made
-by way of Martin's conjecture, a statement on the functions on degrees that was printed in a list
-of problems in 1978 and grew out of a question of Sacks on Post's problem (Section 1 of
-{cite}`MarksSlamanSteel2016`). Work on it led Slaman and Steel, in 1988, to the theorem that
-Turing equivalence is not hyperfinite (Section 3, Theorem 4, and its Corollary of
+Turing reducibility and its degrees come from papers of Turing (Section 4, pp. 172–173 of
+{cite}`Turing1939`) and Post (p. 289 of {cite}`Post1944`); Kleene and Post studied the partial
+order of all degrees in 1954 {cite:p}`KleenePost1954`. Recursive isomorphism of sets of natural
+numbers is in Post's paper of 1944 (p. 292 of {cite}`Post1944`), and in Myhill's paper of 1955 on
+creative sets {cite:p}`Myhill1955`. The link of the degrees with countable Borel equivalence
+relations was made by way of Martin's conjecture, a statement on the functions on degrees that was
+printed in a list of problems in 1978 and grew out of a question of Sacks on Post's problem
+(Section 1 of {cite}`MarksSlamanSteel2016`). Work on it led Slaman and Steel, in 1988, to the
+theorem that Turing equivalence is not hyperfinite (Section 3, Theorem 4, and its Corollary of
 {cite}`SlamanSteel1988`). Kechris brought the methods of amenability to a question of theirs on
 linear orders of the degrees in 1991, and proved there that Turing equivalence is not amenable
 (Theorem 4.2 of {cite}`Kechris1991`).
@@ -91,9 +91,10 @@ values to five in 2001 {cite:p}`AndrettaCamerloHjorth2001`, and Marks to three i
 supply. Marks conjectures that with two values it is not universal, and shows that no measure can
 detect this (Theorem 1.7 and Conjecture 1.2 of {cite}`Marks2017`). The case of permutations and
 equivalence relations is in the paper of Andretta, Camerlo, and Hjorth (Proposition 3.8 of
-{cite}`AndrettaCamerloHjorth2001`), that of the other countable structures is due to Camerlo
-{cite:p}`Camerlo2002`, and that of polynomial-time Turing equivalence to Marks
-{cite:p}`Marks2018`. In 2025 Lutz and Siskind proved a part of Martin's conjecture for
+{cite}`AndrettaCamerloHjorth2001`). Kechris credits that of trees, groups, Boolean algebras,
+fields, and linear orders to Camerlo ({cite}`Camerlo2002`; see Theorem 11.9, p. 112 of
+{cite}`Kechris2024`), and that of polynomial-time Turing equivalence to Marks (Theorem 1.1 of
+{cite}`Marks2018`). In 2025 Lutz and Siskind proved a part of Martin's conjecture for
 order-preserving functions, and deduced that Turing reducibility is not universal among the
 countable Borel quasi-orders (Section 4.4 of {cite}`LutzSiskind2025`).
 
