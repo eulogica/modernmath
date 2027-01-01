@@ -63,6 +63,21 @@
       [generating partition](37-dynamical-systems/83-generating-partitions) of finite entropy
       is enough to compute it, for example for
       [Bernoulli and Markov shifts](37-dynamical-systems/84-entropy-of-bernoulli-and-markov-shifts).
+      The sets that, together with their complements, give partitions of entropy zero form the
+      [Pinsker sigma-algebra](37-dynamical-systems/132-pinsker-sigma-algebra-and-k-systems);
+      it is trivial for the K-systems, which are mixing.
+    - >-
+      The invertible measure-preserving maps of a probability space form a
+      [Polish group](37-dynamical-systems/130-automorphism-group-of-a-probability-space), and
+      one can ask
+      [how complicated](37-dynamical-systems/133-borel-classes-of-automorphisms) a class of
+      such maps or an equivalence between them is. New systems are built from known ones as
+      [skew products](37-dynamical-systems/131-cocycles-and-skew-products) by a cocycle and as
+      [special flows](37-dynamical-systems/134-special-flows-and-time-changes), in which every
+      point moves up to a given height and then jumps to its image. The
+      [entropy](37-dynamical-systems/135-entropy-of-induced-maps-and-special-flows) of
+      an induced map or of a special flow is that of the original map, divided by a mean
+      time.
     - >-
       A continuous map of a nonempty compact Hausdorff space into itself has an
       [invariant probability measure](37-dynamical-systems/54-invariant-measures-of-continuous-maps).

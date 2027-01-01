@@ -11247,6 +11247,186 @@ thm:hyperbolic-sets-of-suspensions:
       images at π(x, r + n) are those at (fⁿ(x), r) of the vectors (Dfⁿ(x)v, ρ). The theorem itself was not
       found in Tau Ceti.
     checked: 2026-12-28
+
+thm:goodwyn-inequality-on-the-torus:
+  - decl: TauCeti.measureEntropy_le_coverEntropy
+    source: tauceti
+    match: general
+    note: >-
+      The inequality for every continuous map T of a compact uniform space and every weakly regular Borel
+      probability measure that is invariant under T, with the topological entropy coverEntropy T univ. Every
+      finite Borel measure on the torus, which is a metrizable space, is weakly regular.
+    checked: 2026-12-29
+
+thm:haar-entropy-of-toral-endomorphisms:
+  - decl: [TauCeti.measureEntropy_le_coverEntropy, TauCeti.coverEntropy_toralEndomorphism_le_sum_log_norm_aroots]
+    source: tauceti
+    match: partial
+    note: >-
+      Together the two theorems give the upper bound for the entropy with respect to every invariant weakly regular
+      Borel probability measure, by the sum of log ‖z‖ over the complex roots z of the characteristic polynomial
+      with 1 < ‖z‖, counted with multiplicity. The lower bound for the Haar measure is not in the code.
+    checked: 2026-12-29
+
+cor:haar-measure-has-maximal-entropy:
+  - decl: TauCeti.measureEntropy_le_coverEntropy
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality between the entropy with respect to an invariant measure and the topological entropy. That
+      equality holds for the Haar measure is not in the code.
+    checked: 2026-12-29
+
+def:measure-algebra-of-a-probability-space:
+  - decl: [MeasureTheory.MeasuredSets, MeasureTheory.MeasuredSets.edist_def]
+    match: related
+    note: >-
+      The type of the measurable sets of a measure space with the extended pseudometric that is the measure of the
+      symmetric difference. The sets are not identified when they are equal almost everywhere, and the measure need
+      not be finite. There are no homomorphisms and no generating families in this file.
+    checked: 2026-12-29
+  - decl: TauCeti.IsMeasureAlgebraHom
+    source: tauceti
+    match: related
+    note: >-
+      A map that takes the measurable sets of finite measure of one space to measurable sets of another space, such
+      that the measure of the intersection of two images is the measure of the intersection. Such a map represents a
+      Boolean homomorphism that preserves the measure. The classes modulo null sets are not formed.
+    checked: 2026-12-29
+
+prop:properties-of-the-measure-algebra:
+  - decl: [MeasureTheory.MeasuredSets.continuous_measure, MeasureTheory.exists_measure_symmDiff_lt_of_generateFrom_isSetRing]
+    match: partial
+    note: >-
+      The measure is a continuous function on the space of the measurable sets, a part of item (1), and the members
+      of a generating ring of sets are dense for a finite measure, which is used in the proof of item (6). Both are
+      stated for measurable sets, not for classes.
+    checked: 2026-12-29
+  - decl: [TauCeti.IsMeasureAlgebraHom.ae_eq_iff, TauCeti.IsMeasureAlgebraHom.inter_ae_eq, TauCeti.IsMeasureAlgebraHom.union_ae_eq]
+    source: tauceti
+    match: related
+    note: >-
+      Maps between measurable sets that preserve the measures of the intersections respect equality almost
+      everywhere, intersections, and unions of two sets, up to null sets. This is close to the argument for isometries
+      in the theorem on automorphisms and the measure algebra. Countable unions and closed images are not treated.
+    checked: 2026-12-29
+
+prop:weak-topology-on-automorphisms:
+  - decl: [TauCeti.lpKoopman, TauCeti.isUnitary_lpKoopman]
+    source: tauceti
+    match: related
+    note: >-
+      For an action of a group on the points of a measure space by measure-preserving maps, the operators
+      f(x) to f(g⁻¹x) on Lp form a representation, which is unitary for p = 2. The group of all automorphisms modulo
+      null sets and its weak topology are not in the code.
+    checked: 2026-12-29
+
+prop:homeomorphisms-as-automorphisms:
+  - decl: TauCeti.continuous_lpKoopman_apply
+    source: tauceti
+    match: related
+    note: >-
+      For a continuous action of a topological group that preserves a locally finite measure with an inner regularity
+      property, the orbit maps on Lp are continuous for p < ∞. For p = 1 and indicator functions this gives item (1)
+      for actions of groups. The code does not speak of the automorphism group.
+    checked: 2026-12-29
+
+def:cocycle-of-a-function:
+  - decl: TauCeti.cocycle
+    source: tauceti
+    match: partial
+    note: >-
+      The value cocycle A T n x is the function of the page for the natural number n, with A for f and T for S.
+      The code allows any map T and values in any monoid. It does not define the values for negative
+      exponents, which need a bijection and a group.
+    checked: 2026-12-29
+
+prop:cocycles-of-one-automorphism:
+  - decl: TauCeti.cocycle_add
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for natural numbers m and n, for any map and values in a monoid. The integers, the measurable
+      cocycles of an automorphism in (2), and cohomologous functions in (3) are not in the code.
+    checked: 2026-12-29
+
+prop:skew-product-preserves-the-measure:
+  - decl: MeasureTheory.MeasurePreserving.skew_product
+    match: partial
+    note: >-
+      The part of (1) which says that the map of one group element preserves the product measure. The code is
+      about one map of two arbitrary products whose first component preserves the measures and whose second
+      component takes the measure of the fibre to a given measure for almost every first coordinate. There
+      is no group and no cocycle in it.
+    checked: 2026-12-29
+
+def:pinsker-sigma-algebra:
+  - decl: [TauCeti.pinsker, TauCeti.measurableSet_pinsker_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The sigma-algebra is defined as the one generated by the measurable sets whose partition into the set and its complement has the
+      entropy rate zero, for every map and every measure. The second declaration shows that it consists of these sets if the map preserves
+      a probability measure. Completely positive entropy is not defined there.
+    checked: 2026-12-29
+
+prop:properties-of-the-pinsker-sigma-algebra:
+  - decl: [TauCeti.measurableSet_pinsker_iff, TauCeti.partitionEntropyRate_eq_zero_of_measurable_pinsker,
+      TauCeti.measurable_pinsker_of_partitionEntropyRate_eq_zero, TauCeti.comap_pinsker_le,
+      TauCeti.pinsker_eq_of_measureEntropy_eq_zero, TauCeti.IsFactorMap.comap_le_pinsker_of_measureEntropy_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      These are item (1), that the sets of entropy zero form a sigma-algebra; the two directions of item (2), one of them for finite
+      partitions only; that the preimage of a set of the Pinsker sigma-algebra belongs to it; and one direction of items (5) and (6). The
+      powers of the map and the equality for invertible maps are not included.
+    checked: 2026-12-29
+
+thm:pinsker-factor:
+  - decl: [TauCeti.isFactorMap_id_pinsker_trim, TauCeti.measureEntropy_pinsker_trim,
+      TauCeti.IsFactorMap.comap_le_pinsker_of_measureEntropy_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The factor is the same map on the same set with the Pinsker sigma-algebra. It has the entropy zero, and the Pinsker sigma-algebra
+      contains the preimages of the sets of every factor of entropy zero. A model on a standard Borel space and its uniqueness are not
+      included.
+    checked: 2026-12-29
+
+def:kolmogorov-automorphism:
+  - decl: [TauCeti.IsKSigmaAlgebra, TauCeti.IsKSystem]
+    source: tauceti
+    match: definition
+    note: >-
+      The map is a bijection. That it and its inverse are measurable and that it preserves the measure are not part of the definition but
+      hypotheses of the theorems. The measure is arbitrary, and the sets of the remote future are null sets or complements of null sets.
+    checked: 2026-12-29
+
+thm:bernoulli-shifts-are-kolmogorov:
+  - decl: TauCeti.isKSystem_shiftEquiv_one_infinitePi_const
+    source: tauceti
+    match: same
+    checked: 2026-12-29
+
+thm:kolmogorov-automorphisms-are-mixing:
+  - decl: TauCeti.IsKSystem.isMixingOfOrder
+    source: tauceti
+    match: same
+    note: >-
+      The measure is a probability measure or zero. The times are the partial sums of the gaps, and the limit is along the product of the
+      filters at infinity.
+    checked: 2026-12-29
+
+thm:entropy-of-time-maps-of-measurable-flows:
+  - decl: [TauCeti.measureEntropy_iterate, TauCeti.measureEntropy_symm]
+    source: tauceti
+    match: related
+    note: >-
+      The entropy of the iterates of a map that preserves a probability measure, and of the inverse of an invertible one. Applied to the
+      time map of the flow for the time 1, they give the case of an integer t. The case of a real number t, and flows, are not in the
+      code.
+    checked: 2026-12-29
+
 def:pmp-actions:
   - decl: ErgodicSMul
     match: partial

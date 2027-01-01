@@ -6808,6 +6808,43 @@ thm:completion-transitive-model:
       three are (3), and the last two are (4).
     checked: 2026-12-26
 
+def:space-of-trees:
+  - decl: [Descriptive.tree]
+    match: partial
+    note: >-
+      Descriptive.tree A is the complete sublattice of Set (List A) of the sets that are closed under initial
+      segments. The code has no topology on this set.
+    checked: 2026-12-29
+  - decl: [Descriptive.Tree.IsWellFounded, Descriptive.Tree.isWellFounded_iff_body_eq_empty,
+      Descriptive.Tree.not_isWellFounded_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The well-founded trees are defined by the well-foundedness of the relation between a node and its immediate
+      extensions, and the theorems say that a tree is well-founded if and only if it has no infinite branch. The
+      code has neither the topology on the set of trees nor the trees of unbounded height.
+    checked: 2026-12-29
+
+thm:trees-with-a-branch-are-complete-analytic:
+  - decl: [MeasureTheory.exists_tree_of_analyticSet_cantor, Descriptive.Tree.body_initialSegmentTree]
+    source: tauceti
+    match: related
+    note: >-
+      Every analytic subset A of the Cantor space has a tree T on Bool × ℕ such that x belongs to A if and only if
+      T has a branch whose first components are x. The body of the tree of the initial segments of the points of a
+      set is the closure of this set. These are the steps of the proof of (1). The section of the tree at x as a
+      continuous map into the space of trees, and completeness, are not in the code.
+    checked: 2026-12-29
+  - decl: [MeasureTheory.AnalyticSet.exists_treeRank_lt_omega_one]
+    source: tauceti
+    match: related
+    note: >-
+      A family of well-founded trees on a countable set that is indexed by the points of an analytic set, and for
+      which membership of every finite sequence is a closed condition, has ranks that are bounded by a countable
+      ordinal. It is another way to see that the set of the well-founded trees is not analytic. The code does not
+      draw this conclusion.
+    checked: 2026-12-29
+
 def:g-space:
   - decl: [MulAction, ContinuousSMul, MeasurableSMul₂]
     match: definition
