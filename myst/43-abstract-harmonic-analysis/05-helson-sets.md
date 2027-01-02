@@ -835,10 +835,15 @@ which Hartman and Ryll-Nardzewski had obtained independently (Proposition 2, p. 
 Varopoulos proved in 1970 that the union of two compact Helson sets is a Helson set if one of them is metrizable, and others removed this
 condition soon afterwards, as Graham and Hare report {cite:p}`Varopoulos1970`, (Section 10.5, p. 185 of {cite}`GrahamHare2013`). Herz wrote
 in 1972 that the proof of Varopoulos was extremely complicated. He gave a simpler one, for all Helson sets, which generalises an idea that
-Drury had used in 1970 to prove that the union of two Sidon sets is a Sidon set {cite:p}`Drury1970`, and he bounded the Helson constant of
-the union by an explicit function of the two Helson constants (p. 205 and Corollary, p. 207 of {cite}`Herz1972`). The proof of his general
-form of Drury's lemma approximates a family of characters by a family that takes finitely many values, and then forms a correlation in the
-parameter of the family (Drury's Lemma, pp. 211–213 of {cite}`Herz1972`).
+Drury had used in 1970 to prove that the union of two Sidon sets is a Sidon set (pp. 162–163 of {cite}`Drury1970`), and he bounded the
+Helson constant of the union by an explicit function of the two Helson constants (p. 205 and Corollary, p. 207 of {cite}`Herz1972`). The
+proof of his general form of Drury's lemma approximates a family of characters by a family that takes finitely many values, and then forms a
+correlation in the parameter of the family (Drury's Lemma, pp. 211–213 of {cite}`Herz1972`). The correlation is already in Drury's note. For
+a finite Sidon set $E$ and every family $\omega$ of signs on $E$, Drury takes a measure $\mu_\omega$ whose transform has the values $\omega$
+on $E$, with a common bound for the norms. He replaces $\mu_\omega$ by the average of the measures $\mu_{\omega\lambda}*\mu_\lambda$ over
+all families $\lambda$ of signs on $E$. The transform of the new measure still has the values $\omega$ on $E$, and at every character it is
+a function of $\omega$ whose Fourier coefficients have a sum of absolute values with a bound that does not depend on the character (Lemma,
+p. 162 of {cite}`Drury1970`).
 
 Lupini's preprint of 2026, which has not been refereed, contains {prf:ref}`lem-splitting-close-transforms`,
 {prf:ref}`lem-transfer-close-transforms`, and the third part of {prf:ref}`thm-helson-many-measures` (Theorem 4.1 and Lemmas 4.2 and 4.3 of

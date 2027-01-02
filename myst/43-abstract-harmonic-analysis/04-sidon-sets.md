@@ -1177,8 +1177,14 @@ arithmetic properties of the sets for which such norms are controlled (p. 112 of
 {prf:ref}`cor-sidon-sets-in-progressions` is a consequence that Graham and Hare derive from the bound for the $L^p$ norms (Corollary 6.3.13,
 p. 106 of {cite}`GrahamHare2013`). Hartman and Ryll-Nardzewski introduced the interpolation sets of {prf:ref}`def-interpolation-set` in 1964
 {cite:p}`HartmanRyllNardzewski1964`, as sets on which every bounded function extends to an almost periodic function (pp. 49–50 of
-{cite}`GrahamHare2013`). Drury proved in 1970 that the union of two Sidon sets is a Sidon set {cite:p}`Drury1970`, with a method that uses
-Riesz products (pp. 102 and 112 of {cite}`GrahamHare2013`).
+{cite}`GrahamHare2013`). Drury proved in 1970 that the union of two Sidon sets is a Sidon set, with a constant that depends only on the
+constants of the two sets (Corollary, p. 162 of {cite}`Drury1970`). He deduced this from a theorem on a single Sidon set $E$ of characters
+of a compact abelian group $G$. It says that for every $\varepsilon$ with $0<\varepsilon\leq1$ there is a regular complex Borel measure
+$\mu$ on $G$ such that $\widehat\mu=1$ on $E$, $|\widehat\mu|\leq\varepsilon$ outside of $E$, and $\|\mu\|\leq4C(E)^4/\varepsilon$. The
+proof takes an average of convolutions with Riesz products (Theorem, pp. 162–163 of {cite}`Drury1970`). Drury adds that the corollary was
+already known in certain cases, and refers to the note of Malliavin-Brameret and Malliavin of 1967 (p. 162 and note 3, p. 163 of
+{cite}`Drury1970`) {cite:p}`MalliavinBrameretMalliavin1967`. Graham and Hare report that his proof was the first one of the union theorem
+(pp. 102 and 112 of {cite}`GrahamHare2013`).
 
 Pisier announced in 1983 that a set of characters that does not contain $1$ is a Sidon set if and only if each of its finite subsets has a
 quasi-independent subset of proportional size (Theorem 2, p. 89 of {cite}`Pisier1983`). Bourgain gave another proof in 1985, and added the

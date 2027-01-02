@@ -208,6 +208,7 @@ A generalised limit satisfies $|\omega(a)|\leq\sup_n|a_n|$ and $\omega(a)=\omega
 \begin{lemma}[Existence of dilation-invariant generalised limits]\label{lem:dilation-invariant-limit}
 \uses{def:generalised-limit}
 \source{\cite[Theorem~4.3]{CareySukochev2006}}
+\otherhypotheses{\cite[Lemma~2, p.~1107]{Dixmier1966}, for the invariance under $D_2$ only}
 There is a dilation-invariant generalised limit.
 \end{lemma}
 
@@ -239,7 +240,8 @@ Let $m\to\infty$ to get $\omega(a-D_ka)\leq0$. With $-a$ in place of $a$ we get 
 
 \begin{definition}[Dixmier trace of a positive operator]\label{def:dixmier-trace}
 \uses{def:logarithmic-ideal, def:generalised-limit, def:positive-operator}
-\source{\cite[Section~5.1]{CareySukochev2006}}
+\earliest{\cite[Sections~4 and~5, pp.~1107--1108]{Dixmier1966}, for separable $H$, with more general numbers in place of $\log(1+N)$, and for the generalised limits that are invariant under $D_2$}
+\origin{\cite[Section~5.1]{CareySukochev2006}}
 Let $\omega$ be a dilation-invariant generalised limit, and let $T\in\mathcal{L}^{(1,\infty)}(H)$ be positive. The \emph{Dixmier trace} of $T$ for $\omega$ is the number
 \[
 \operatorname{Tr}_\omega T=\omega\Bigl(\Bigl(\frac{\|T\|_{(N)}}{\log(1+N)}\Bigr)_{N\geq1}\Bigr)\geq0.
@@ -248,7 +250,8 @@ Let $\omega$ be a dilation-invariant generalised limit, and let $T\in\mathcal{L}
 
 \begin{theorem}[Dixmier trace]\label{thm:dixmier-trace}
 \uses{def:dixmier-trace, def:trace-class-operator}
-\source{\cite[Section~5.1]{CareySukochev2006}}
+\earliest{\cite[Sections~5 and~6, p.~1108]{Dixmier1966} for item (1) and separable $H$, from which the general case follows, since the ranges of $S$ and $T$ lie in a separable closed subspace}
+\origin{\cite[Section~5.1]{CareySukochev2006} for items (1) to (3)}
 Let $H$ be a complex Hilbert space and $\omega$ a dilation-invariant generalised limit.
 \begin{enumerate}
 \item If $S,T\in\mathcal{L}^{(1,\infty)}(H)$ are positive, then $\operatorname{Tr}_\omega(S+T)=\operatorname{Tr}_\omega S+\operatorname{Tr}_\omega T$.
@@ -311,9 +314,17 @@ Von Neumann showed that every unitarily invariant norm of matrices is a symmetri
 largest singular values in 1951, and also the dominance theorem for all unitarily invariant norms of matrices \cite[Section~3]{Moslehian2012}. The Schatten classes, also called Schatten--von Neumann classes, are named after Schatten,
 who worked with von Neumann \cite[1.21, p.~447]{DiestelJarchowPietsch2001}. Weidmann treats the classes for all $p>0$ and for operators between two Hilbert spaces \cite[Section~7.1]{Weidmann1980}.
 
-Dixmier constructed his trace in a note of 1966. It answers in the negative the question whether the algebra of all operators on a Hilbert space has a unique non-trivial trace. The trace became important through the work of Connes, who related it to
-the residues of zeta functions and used it as an integral in non-commutative geometry \cite[Section~1]{CareySukochev2006}. Dixmier assumed that $\omega$ is also invariant under translations. Carey and Sukochev work, as this page
-does, with invariance under dilations alone, and they prove the additivity and the trace property in this way \cite[Section~5.1]{CareySukochev2006}.
+Dixmier constructed his trace in a note of 1966. There a trace is a positive, additive, homogeneous, and unitarily invariant function on the positive operators, with values in $[0,\infty]$. The normal
+traces are the multiples of the usual one. The note answers in the negative an old question, whether every trace is a multiple of the usual one on the set of the operators at which it is finite
+\cite[p.~1107]{Dixmier1966}. Dixmier takes an increasing sequence of positive numbers $a_n$ that tends to $\infty$, such that the increments decrease and $a_{2n}/a_n$ tends to $1$, and the positive
+compact operators $T$ on a separable Hilbert space for which the quotients $\|T\|_{(n)}/a_n$ are bounded. The trace of $T$ is a generalised limit of these quotients. Apart from the properties of a
+generalised limit he uses only that the limit does not change when every term of a sequence is repeated twice, and his proof of the additivity is the one given here \cite[pp.~1107--1108]{Dixmier1966}.
+The quotients by the logarithm were suggested to him by Aronszajn \cite[note~3, p.~1108]{Dixmier1966}. The trace became important through the work of Connes, who related it to the residues of zeta
+functions and used it as an integral in non-commutative geometry \cite[Section~1]{CareySukochev2006}.
+
+Dixmier obtained his generalised limit from a mean for the bounded functions on the real line that is invariant under all maps $x\mapsto ax+b$ with $a\neq0$ \cite[p.~1107]{Dixmier1966}. Carey and
+Sukochev write that he assumed invariance under dilations and translations; in the note this is a property of the mean. They work, as this page does, with invariance under dilations alone, and
+they prove the additivity and the trace property in this way \cite[Section~5.1]{CareySukochev2006}.
 
 % formalisation-note
 
