@@ -78,7 +78,13 @@ $$
    \tilde A^{a_1\dots a_k}_{b_1\dots b_l}=\sum_{i_1,\dots,i_k}\sum_{j_1,\dots,j_l}p_{a_1i_1}\cdots p_{a_ki_k}\,q_{j_1b_1}\cdots q_{j_lb_l}\,A^{i_1\dots i_k}_{j_1\dots j_l}.
    $$
 1. The contraction $C^r_sA$ does not depend on the basis. Its components are the sums over $a$ of $A^{i_1\dots a\dots i_{k-1}}_{j_1\dots a\dots j_{l-1}}$, with $a$ at the place $r$ above and at the place $s$ below. The components of $A\otimes B$ for $B\in T^{k',l'}(V)$ are the products of a component of $A$ and a component of $B$.
-1. Let $\alpha_1,\dots,\alpha_k\in V^*$ and $v_1,\dots,v_l\in V$. The number $A(\alpha_1,\dots,\alpha_k,v_1,\dots,v_l)$ arises from the tensor $A\otimes v_1\otimes\dots\otimes v_l\otimes\alpha_1\otimes\dots\otimes\alpha_k$ of type $(k+l,l+k)$ by $k+l$ contractions.
+1. Let $\alpha_1,\dots,\alpha_k\in V^*$ and $v_1,\dots,v_l\in V$. The tensor
+
+   $$
+   A\otimes v_1\otimes\dots\otimes v_l\otimes\alpha_1\otimes\dots\otimes\alpha_k
+   $$
+
+   has the type $(k+l,l+k)$, and $k+l$ contractions take it to the number $A(\alpha_1,\dots,\alpha_k,v_1,\dots,v_l)$.
 :::
 
 :::{prf:proof}
@@ -130,7 +136,13 @@ Let $M$ be a smooth manifold of dimension $n$, and let $k,l\ge0$.
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`prop-tangent-cotangent-bundle`(3) we have $dy_a=\sum_i\frac{\partial y_a}{\partial x_i}dx_i$ and $dx_j=\sum_b\frac{\partial x_j}{\partial y_b}dy_b$. The second equation says that $dx_j\bigl(\frac\partial{\partial y_b}\bigr)=\frac{\partial x_j}{\partial y_b}$, so $\frac\partial{\partial y_b}=\sum_j\frac{\partial x_j}{\partial y_b}\frac\partial{\partial x_j}$. Now use {prf:ref}`prop-components-of-a-tensor`(2).
+(1) By {prf:ref}`prop-tangent-cotangent-bundle`(3) we have
+
+$$
+dy_a=\sum_i\frac{\partial y_a}{\partial x_i}\,dx_i,\qquad dx_j=\sum_b\frac{\partial x_j}{\partial y_b}\,dy_b .
+$$
+
+The second equation says that $dx_j\bigl(\frac\partial{\partial y_b}\bigr)=\frac{\partial x_j}{\partial y_b}$, so $\frac\partial{\partial y_b}=\sum_j\frac{\partial x_j}{\partial y_b}\frac\partial{\partial x_j}$. Now use {prf:ref}`prop-components-of-a-tensor`(2).
 
 (2) Let $\psi$ be a chart on $U$ and $p\in U$. Near $p$ there is a chart in which the components of the tensor field are smooth. By (1), applied to the restrictions of the two charts to a common domain, its components in $\psi$ are smooth near $p$.
 
@@ -493,12 +505,16 @@ introduced the name soon afterwards, and he explained the operator by dragging a
 field (pp. 297–298 of {cite}`Trautman2009`). The papers of Ślebodziński and van Dantzig were not
 available for this page. Kolář, Michor, and Slovák define the Lie derivative for sections of all
 vector bundles that are functors on manifolds and local diffeomorphisms, and they prove the rules
-of this page in this generality (6.14–6.20, pp. 57–60 of {cite}`KolarMichorSlovak1993`).
+of this page in this generality (6.14–6.20, pp. 57–60 of {cite}`KolarMichorSlovak1993`). For
+covariant tensor fields Lee leaves to the reader the proofs of a criterion for smoothness and of
+the rules for products and pullbacks (Propositions 12.19, 12.22, and 12.25, pp. 317–320 of
+{cite}`Lee2013`). That the Lie derivative is determined by its rules is for such fields an
+exercise in his book (Problem 12-12 of {cite}`Lee2013`).
 
 Ricci and Levi-Civita ascribe to Killing, in a paper of 1892, the equations that an infinitesimal
 motion without deformation satisfies, and they write them with covariant derivatives (p. 173 of
 {cite}`RicciLeviCivita1900`). The computation of the Killing fields of Euclidean space on this
-page is that of Petersen (p. 314 of {cite}`Petersen2016`).
+page is that of Petersen (p. 52 of {cite}`Petersen2016`).
 
 Lee proves that the integral of a one-form along curves depends only on the ends of the curve if
 and only if the one-form is exact (Theorem 11.42 of {cite}`Lee2013`). Kriegl and Michor state the
@@ -508,6 +524,5 @@ property was written for the page.
 
 % formalisation-note
 
-Mathlib proves that a map of sections that is linear over the functions is determined at every point by a linear map, and the same for two arguments, in `Mathlib/Geometry/Manifold/VectorBundle/Tensoriality.lean` by Patrick Massot, Michael Rothgang, and Heather Macbeth. In Tau Ceti, by the Tau Ceti contributors, covariant tensor fields are the sections of the bundle in
-`TauCeti/Geometry/Manifold/VectorBundle/ContinuousMultilinearMap.lean`. Curve integrals of one-forms are in `TauCeti/Geometry/Manifold/DifferentialForm/Integration/Path.lean` and `Monodromy.lean`, Killing fields in the folder `TauCeti/Geometry/Manifold/Riemannian/Killing`, and the tautological one-form in
-`TauCeti/Geometry/Symplectic/Cotangent/Bundle/Liouville.lean`. The Lie derivative along a flow was found there only for differential forms and vector fields. Tensor fields of mixed type, their contractions, and the uniqueness of the Lie derivative were not found in the two libraries.
+Mathlib proves that a map of sections that is linear over the functions is determined at every point by a linear map, and the same for two arguments, in the file `Tensoriality.lean` of the folder `Mathlib/Geometry/Manifold/VectorBundle`, by Patrick Massot, Michael Rothgang, and Heather Macbeth. In Tau Ceti, by the Tau Ceti contributors, covariant tensor fields are the sections of the bundle in
+`TauCeti/Geometry/Manifold/VectorBundle/ContinuousMultilinearMap.lean`. For Killing fields there is the folder `TauCeti/Geometry/Manifold/Riemannian/Killing`. Curve integrals of one-forms are in `Path.lean` and `Monodromy.lean` in the folder `TauCeti/Geometry/Manifold/DifferentialForm/Integration`. The tautological one-form is in the file `Liouville.lean` of the folder `TauCeti/Geometry/Symplectic/Cotangent/Bundle`. The Lie derivative along a flow was found there only for differential forms and vector fields. Tensor fields of mixed type, their contractions, and the uniqueness of the Lie derivative were not found in the two libraries.

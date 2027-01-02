@@ -45519,6 +45519,14 @@
    "start": 406,
    "kind": "class"
   },
+  "CovariantDerivative.ContMDiffCovariantDerivative.finiteAffineCombination": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 472,
+   "end": 479,
+   "start": 471,
+   "kind": "lemma"
+  },
   "CovariantDerivative.IsLeviCivitaConnection": {
    "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
    "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
@@ -72311,6 +72319,14 @@
    "line": 188,
    "end": 197,
    "start": 186,
+   "kind": "lemma"
+  },
+  "IsCovariantDerivativeOn.difference_apply": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 346,
+   "end": 350,
+   "start": 345,
    "kind": "lemma"
   },
   "IsCoveringMap": {

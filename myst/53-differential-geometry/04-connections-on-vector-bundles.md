@@ -279,7 +279,7 @@ continuously differentiable since in a frame the components of the sections $\ep
 the case $s=\sigma\circ c$.
 :::
 
-For a piecewise continuously differentiable curve $c\colon[a,b]\to M$ let $P^c\colon E_{c(a)}\to E_{c(b)}$ be the composition of the parallel transports along the pieces. By the rule for the composition it does not depend on the subdivision of $[a,b]$. A continuous section along $c$ is
+Let $c\colon[a,b]\to M$ be a piecewise continuously differentiable curve, and let $P^c\colon E_{c(a)}\to E_{c(b)}$ be the composition of the parallel transports along the pieces. By the rule for the composition it does not depend on the subdivision of $[a,b]$. A continuous section along $c$ is
 *parallel* if it is parallel on each of the pieces. By (2) the parallel transport does not depend on the parametrisation of the curve. Along the reversed curve it is the inverse map.
 
 (sec-curvature-of-connections)=
@@ -579,7 +579,13 @@ $$
 
 for $f\in C^\infty(M)$. So $T$ is a two-form with values in $TM$ ({prf:ref}`thm-tensoriality`(3)). The formula follows from $[\partial_i,\partial_j]=0$.
 
-(2) In the frame $e$ the $i$-th component of $\nabla_XY$ is $X(\theta_i(Y))+\sum_jA_{ij}(X)\theta_j(Y)$. So
+(2) In the frame $e$ the vector field $\nabla_XY$ has the $i$-th component
+
+$$
+X(\theta_i(Y))+\sum_jA_{ij}(X)\theta_j(Y).
+$$
+
+So
 
 $$
 \begin{aligned}
@@ -614,7 +620,9 @@ We subtract the same formula with $t$ and $u$ exchanged, and the claim follows f
 :::{prf:theorem} Levi-Civita connections of manifolds and submanifolds
 :label: thm-levi-civita-connection-of-a-submanifold
 
-1. Let $(M,g)$ be a Riemannian manifold. The Levi-Civita connection of $M$ in {prf:ref}`def-riemannian-manifold-curvature` is the only torsion-free connection on $TM$ that is compatible with $g$. Its curvature is the curvature tensor of $M$ in that definition.
+Let $(M,g)$ be a Riemannian manifold.
+
+1. The Levi-Civita connection of $M$ in {prf:ref}`def-riemannian-manifold-curvature` is the only torsion-free connection on $TM$ that is compatible with $g$. Its curvature is the curvature tensor of $M$ in that definition.
 1. Let $S$ be an embedded submanifold of $M$ with the inclusion $\iota\colon S\to M$ and the metric induced by $g$. Let $\nabla$ be the Levi-Civita connection of $M$, and for $p\in S$ let $\pi_p\colon T_pM\to T_pS$ be the orthogonal projection. The Levi-Civita connection of $S$ is
 
    $$
@@ -741,7 +749,7 @@ Marle describes the next steps: Weyl used a connection in a less general setting
 Élie Cartan introduced affine connections on manifolds and defined their curvature and their
 torsion (Section 1 of {cite}`Marle2007`). Lee ascribes the structure equations in
 {prf:ref}`prop-curvature-is-a-two-form`(2) and {prf:ref}`prop-rules-for-the-torsion`(2) to Élie
-Cartan (pp. 113 and 222 of {cite}`Lee2018`). The papers of Weyl and Cartan were not available for
+Cartan (pp. 113 and 222 of {cite}`Lee2018`). The paper of Cartan of 1923 was not available for
 this page.
 
 In a talk of 1950 Ehresmann defined connections in fibre bundles by a field of subspaces that are
@@ -756,19 +764,21 @@ Koszul's lectures of 1960 define a derivation law in a module over a commutative
 rules in {prf:ref}`def-connection-on-a-vector-bundle`, with the sections of a vector bundle as the
 main case. They contain the curvature, the torsion, both Bianchi identities, and the Levi-Civita
 connection in this algebraic form (Sections 1.2–1.12 of {cite}`Koszul1960`), and they derive the
-rules from a connection on a principal bundle (Section 5.6 of {cite}`Koszul1960`). Lee uses the
-same definition and mentions the name Koszul connection (p. 89 of {cite}`Lee2018`). Milnor and
-Stasheff define a connection as a map from the sections of a complex vector bundle to the
-one-forms with values in the bundle (Appendix C of {cite}`MilnorStasheff1974`), and so does
+rules from a connection on a principal bundle (Section 5.6 of {cite}`Koszul1960`). For principal
+bundles they also prove that a connection is flat if and only if near every point it has a section
+along which the connection form is zero, and that over a simply connected base such a section
+exists on the whole base (Section 3.6, Theorems 5 and 6, pp. 43–45 of {cite}`Koszul1960`). Lee
+uses the same definition and mentions the name Koszul connection (p. 89 of {cite}`Lee2018`).
+Milnor and Stasheff define a connection as a map from the sections of a complex vector bundle to
+the one-forms with values in the bundle (Appendix C of {cite}`MilnorStasheff1974`), and so does
 Husemoller (Chapter 19, Section 2 of {cite}`Husemoller1994`). Kolář, Michor, and Slovák begin with
 subspaces of the tangent spaces of the total space, as Ehresmann does, and obtain the covariant
 derivative from them (11.11 and 11.12, p. 110 of {cite}`KolarMichorSlovak1993`). Do Carmo treats
-the tangent bundle (Chapter 2 of {cite}`DoCarmo1992`).
+the tangent bundle (Chapter 2 of {cite}`DoCarmo1992`), and his curvature has the opposite sign
+(Chapter 4, Definition 2.1, p. 89 of {cite}`DoCarmo1992`).
 
 % formalisation-note
 
-Mathlib defines covariant derivatives on vector bundles in `Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean` by Patrick Massot, Michael Rothgang, and Heather Macbeth. The files `Torsion.lean`, `Metric.lean`, and `LeviCivita.lean` in the same folder contain the torsion,
-compatible connections, and the existence and uniqueness of the Levi-Civita connection. Tau Ceti, by the Tau Ceti contributors, continues this in the folder
-`TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative`. It contains the existence of connections, the induced connections, and the derivative along curves in the tangent bundle. The subfolder `Curvature` contains the curvature, both Bianchi identities, and the local parallel frames of flat connections.
+Covariant derivatives on vector bundles were added to Mathlib by Patrick Massot, Michael Rothgang, and Heather Macbeth. They are in the folder `Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative`. The definition is in `Basic.lean`, the torsion in `Torsion.lean`, compatible connections in `Metric.lean`, and the existence and uniqueness of the Levi-Civita connection in `LeviCivita.lean`. This is continued in Tau Ceti, by the Tau Ceti contributors, in the folder `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative`. It contains the existence of connections, the induced connections, and the derivative along maps, for all real bundles. The subfolder `Curvature` contains the curvature, both Bianchi identities, and the local parallel frames of flat connections.
 
-Parallel transport along an arbitrary curve was not found in the two libraries. Tau Ceti has parallel fields along geodesics. The dependence of the parallel transport on the homotopy class, for flat connections, was not found either.
+Parallel transport along an arbitrary curve was not found in the two libraries. For connections that are compatible with a metric, Tau Ceti has the uniqueness of parallel fields along any curve, and it has parallel fields along geodesics. The dependence of the parallel transport on the homotopy class, for flat connections, was not found either.

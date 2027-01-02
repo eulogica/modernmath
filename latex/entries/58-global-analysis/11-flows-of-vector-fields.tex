@@ -178,7 +178,7 @@ For two vector fields $X$ and $Y$ with the flows $\theta$ and $\eta$ we say that
 \begin{theorem}[Commuting vector fields and their flows]\label{thm:commuting-vector-fields-and-flows}
 \uses{def:lie-bracket-vector-fields, def:flow-of-a-vector-field, thm:flow-of-a-vector-field, def:derivative-smooth-map}
 \origin{\cite[Theorems~9.42 and~9.44, pp.~231--233]{Lee2013}; \cite[Chapter~5, Lemma~13, pp.~157--158]{Spivak1999}}
-\otherhypotheses{\cite[\S72, Satz~4, p.~259]{LieEngel1888} for groups of analytic transformations with one parameter}
+\otherhypotheses{\cite[\S73, Satz~4, p.~259]{LieEngel1888} for groups of analytic transformations with one parameter}
 Let $X$ and $Y$ be vector fields on a smooth manifold $M$ with the flows $\theta$ and $\eta$. The following are equivalent.
 \begin{enumerate}
 \item[(a)] $[X,Y]=0$.
@@ -214,7 +214,7 @@ Let $X_1,\dots,X_k$ be vector fields on a smooth manifold $M$ of dimension $n$ w
 \[
 X_i|_U=\frac\partial{\partial x_i}\qquad\text{for }i=1,\dots,k.
 \]
-\item Let $S$ be an embedded submanifold of $M$ of dimension $n-k$ such that $p\in S$ and $T_pM$ is the direct sum of $T_pS$ and the span of $(X_1)_p,\dots,(X_k)_p$. Then the chart in (1) can be chosen such that moreover $S\cap U=\{q\in U:x_1(q)=\dots=x_k(q)=0\}$.
+\item Let $S$ be an embedded submanifold of $M$ of dimension $n-k$ such that $p\in S$ and the span of $(X_1)_p,\dots,(X_k)_p$ is a complement of $T_pS$ in $T_pM$. Then the chart in (1) can be chosen such that moreover $S\cap U=\{q\in U:x_1(q)=\dots=x_k(q)=0\}$.
 \end{enumerate}
 \end{theorem}
 
@@ -244,8 +244,8 @@ Conversely, coordinate vector fields commute, by Proposition~\ref{prop:lie-brack
 
 \begin{corollary}[Straightening of a vector field]\label{cor:straightening-on-manifolds}
 \uses{def:vector-field-manifold, def:smooth-atlas, prop:tangent-space-coordinates, def:submanifold}
-\earliest{\cite[\S11, Theorem~6, p.~49]{LieEngel1888} for (1) and groups of analytic transformations with one parameter}
 \origin{\cite[Theorem~9.22, pp.~220--221]{Lee2013}; \cite[Chapter~5, Theorem~7, pp.~148--149]{Spivak1999}; \cite[Chapter~IV, Proposition~2.13, pp.~95--96]{Lang1999}}
+\otherhypotheses{\cite[\S11, Theorem~6, p.~49]{LieEngel1888} for (1) and groups of analytic transformations with one parameter}
 Let $X$ be a vector field on a smooth manifold $M$, and let $p\in M$ with $X_p\ne0$.
 \begin{enumerate}
 \item There is a chart $\varphi=(x_1,\dots,x_n)$ of $M$ at $p$ with $\varphi(p)=0$ and $X=\partial/\partial x_1$ on its domain $U$. So a smooth curve $c\colon J\to U$ is an integral curve of $X$ if and only if $t\mapsto x_1(c(t))-t$ and $t\mapsto x_i(c(t))$ for $i\ge2$ are constant.
@@ -379,13 +379,12 @@ Both sides are defined, but they are different. This does not contradict Theorem
 Lie and Engel study families of analytic transformations $x'=f(x,t)$ with one parameter that satisfy a rule of composition, which they call one-term groups. They assign an infinitesimal transformation to such a group, and they prove that every one-term group that contains the identity becomes a group of translations $y_n'=y_n+t$ if suitable new variables are introduced
 \cite[\S11, Theorem~6, p.~49]{LieEngel1888}. This is the straightening of a vector field near a point where it is not zero. Before them Jacobi had treated systems of vector fields whose brackets are zero. Samelson describes his method: one takes a small surface that is transversal to the vectors at a point and lets the flows of the fields act on it
 \cite[p.~525]{Samelson2001}. The proof of Theorem~\ref{thm:commuting-fields-are-coordinate-fields} uses this idea, in the form in which Spivak \cite[Chapter~5, Theorem~14]{Spivak1999} and Lee \cite[Theorem~9.46]{Lee2013} present it. Lie and Engel also show that two one-term groups commute if and only if the bracket of their infinitesimal transformations is zero
-\cite[\S72, Satz~4, p.~259]{LieEngel1888}.
+\cite[\S73, Satz~4, p.~259]{LieEngel1888}.
 
 The smoothness of the flow on its whole domain is proved by Lang for manifolds modelled on Banach spaces \cite[Chapter~IV, Theorem~2.6]{Lang1999} and by Lee \cite[Theorem~9.12]{Lee2013}. Both first treat small times with the theorem on the dependence of solutions on the initial value and then pass to all times with the group law, as on this page. The Lie derivative along a flow was introduced for all kinds of tensor fields at once. Its history is told on
 Page~\ref{sec:tensor-fields}.
 
-Lang states that the flows $\alpha$ and $\beta$ of two vector fields with bracket zero satisfy $\alpha_t\circ\beta_s=\beta_s\circ\alpha_t$ in the sense that the two sides have the same domain \cite[Chapter~V, Theorem~1.5, p.~120]{Lang1999}, and Kriegl and Michor state the equation wherever both sides are defined \cite[32.17]{KrieglMichor1997}. Lee instead requires that one of the two sides is defined for all pairs of times in a product of two
-intervals that contain $0$ \cite[Theorem~9.44]{Lee2013}. Example~\ref{ex:commuting-fields-with-incomplete-flows}, which was computed for this page, shows that for vector fields that are not complete a condition of this kind is needed.
+Lang states that the flows $\alpha$ and $\beta$ of two vector fields with bracket zero satisfy $\alpha_t\circ\beta_s=\beta_s\circ\alpha_t$ in the sense that the two sides have the same domain \cite[Chapter~V, Theorem~1.5, p.~120]{Lang1999}, and Kriegl and Michor state the equation wherever both sides are defined \cite[32.17]{KrieglMichor1997}. Lee remarks that both sides can be defined and different \cite[p.~232]{Lee2013}, and he gives an example on $\mathbb{R}^3$ without the third coordinate axis as an exercise \cite[Problem~9-19]{Lee2013}. In his theorem he requires that one of the two sides is defined for all pairs of times in a product of two intervals that contain $0$ \cite[Theorem~9.44]{Lee2013}. Example~\ref{ex:commuting-fields-with-incomplete-flows}, which was computed for this page, shows that for vector fields that are not complete a condition of this kind is needed.
 
 Prasolov proves that on a connected manifold every point is taken to every other by a diffeomorphism that is isotopic to the identity \cite[pp.~223--224]{Prasolov2006}. Kriegl and Michor prove the theorem for finitely many points and for several groups of diffeomorphisms, among them those that preserve a volume or a symplectic form, and they refer to a book of Milnor of 1965 for the group of all diffeomorphisms with compact support
 \cite[43.20, pp.~472--473]{KrieglMichor1997}. That book was not available for this page. The observation that the flow of one vector field suffices for two points was found in the formal proof that is named below.
@@ -393,5 +392,4 @@ Prasolov proves that on a connected manifold every point is taken to every other
 % formalisation-note
 
 Mathlib has integral curves but no flow of a vector field on a manifold at this commit. The theory of this page is formalised in Tau Ceti by the Tau Ceti contributors, in the folder \nolinkurl{TauCeti/Geometry/Manifold/Flow}: the domain, the smoothness, and the group law of the flow in \nolinkurl{Basic.lean}, related vector fields in \nolinkurl{Related.lean} and \nolinkurl{Diffeomorph.lean}, the charts for commuting vector fields in \nolinkurl{Straightening.lean}, and
-time-dependent vector fields in \nolinkurl{TimeDependent.lean} and \nolinkurl{Eulerian.lean}. The theorem on moving points is in \nolinkurl{TauCeti/Geometry/Diffeomorphism/Diffeotopy/Homogeneity.lean} and \nolinkurl{Configuration.lean}. The Lie derivative of a vector field along a flow and the commutation of flows were found there only for globally Lipschitz vector fields on a Banach space, in
-\nolinkurl{TauCeti/Dynamics/Flow/LieBracket.lean}, and not for manifolds.
+time-dependent vector fields in \nolinkurl{TimeDependent.lean} and \nolinkurl{Eulerian.lean}. The theorem on moving points is in \nolinkurl{TauCeti/Geometry/Diffeomorphism/Diffeotopy/Homogeneity.lean} and \nolinkurl{Configuration.lean}. The Lie derivative of a vector field along a flow was found there only for globally Lipschitz vector fields on a Banach space, in \nolinkurl{TauCeti/Dynamics/Flow/LieBracket.lean}. The commutation of flows is proved there for the same fields. On manifolds it is proved for Hamiltonian vector fields, in the file \nolinkurl{CommutingFlow.lean} of the folder \nolinkurl{TauCeti/Geometry/Symplectic/Hamiltonian}.

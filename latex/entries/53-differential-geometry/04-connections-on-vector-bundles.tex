@@ -42,7 +42,7 @@ $\operatorname{End}E$ we mean the bundle $\mathcal{L}(E,E)$ of the endomorphisms
 
 \begin{definition}[Connection on a vector bundle]\label{def:connection-on-a-vector-bundle}
 \uses{def:smooth-vector-bundle, prop:smooth-sections-frames, def:vector-field-manifold, def:levi-civita-connection}
-\earliest{\cite[\S6, pp.~56--57]{Christoffel1869} (the covariant derivative of a covariant tensor field for the Levi-Civita connection, by components); \cite[Section~1.2, Definition~2]{Koszul1960} (by the same rules, for modules over an algebra)}
+\earliest{\cite[Section~1.2, Definition~2]{Koszul1960} (by the same rules, for modules over an algebra)}
 \origin{\cite[pp.~88--89]{Lee2018}; \cite[11.11 and~11.12, p.~110]{KolarMichorSlovak1993}; \cite[Chapter~19, Definition~2.1, p.~284, and Remark~6.3, p.~292]{Husemoller1994}; \cite[Appendix~C]{MilnorStasheff1974}}
 \othername{\cite[p.~89]{Lee2018}: \emph{Koszul connection}}
 \othername{\cite[Section~1.2, Definition~2]{Koszul1960}: \emph{derivation law}, for modules over an algebra}
@@ -62,7 +62,8 @@ above is the one of Definition~\ref{def:levi-civita-connection}.
 \begin{proposition}[Local form of a connection]\label{prop:local-form-of-a-connection}
 \uses{def:connection-on-a-vector-bundle, prop:smooth-sections-frames, prop:vector-field-components, def:differential-forms-on-a-manifold}
 \earliest{\cite[Section~1.2, Theorem~1]{Koszul1960} (the last assertion of (2), for free modules)}
-\origin{\cite[Lemma~4.1, Propositions~4.3 and~4.5--4.7, pp.~89--92]{Lee2018} (for (3) in the tangent bundle); \cite[Chapter~19, Section~2, pp.~284--285]{Husemoller1994} (for (2) and~(3)); \cite[Appendix~C, Lemma~C.1]{MilnorStasheff1974} (for (2))}
+\origin{\cite[Lemma~4.1 and Propositions~4.3 and~4.5, pp.~89--91]{Lee2018} (for (1)); \cite[Chapter~19, Section~2, pp.~284--285]{Husemoller1994} (for (2) and~(3)); \cite[Appendix~C, Lemma~C.1]{MilnorStasheff1974} (for (2))}
+\otherhypotheses{\cite[Proposition~4.6, pp.~91--92]{Lee2018} for the formula in (2) and the tangent bundle}
 Let $\nabla$ be a connection on $E$.
 \begin{enumerate}
 \item Let $p\in M$ and $v\in T_pM$, and let $s$ be a smooth section of $E$ over an open neighbourhood of $p$. There is exactly one vector $\nabla_vs\in E_p$ with the following property. If $X\in\mathfrak{X}(M)$ has the value $v$ at $p$, and if $\tilde s\in\Gamma(E)$ is equal to
@@ -112,7 +113,8 @@ Therefore $gA'=dg+Ag$.
 \begin{theorem}[Existence of connections]\label{thm:existence-of-connections}
 \uses{def:connection-on-a-vector-bundle, prop:local-form-of-a-connection, thm:operations-smooth-vector-bundles}
 \earliest{\cite[Section~1.2]{Koszul1960} (item (3), for modules over an algebra)}
-\origin{\cite[Propositions~4.12 and~4.13, Theorem~4.14, pp.~93--95]{Lee2018} (for the tangent bundle); \cite[Appendix~C, Lemma~C.2]{MilnorStasheff1974} (for (2), for complex bundles)}
+\origin{\cite[Appendix~C, Lemma~C.2]{MilnorStasheff1974} (for (2), for complex bundles; the same proof holds for real ones)}
+\otherhypotheses{\cite[Propositions~4.12 and~4.13, pp.~93--95]{Lee2018} for the tangent bundle}
 \begin{enumerate}
 \item Let $\nabla^1,\dots,\nabla^m$ be connections on $E$, and let $f_1,\dots,f_m\in C^\infty(M,\mathbb{K})$ with $f_1+\dots+f_m=1$. Then $(X,s)\mapsto f_1\nabla^1_Xs+\dots+f_m\nabla^m_Xs$ is a connection on $E$.
 \item Every smooth vector bundle has a connection.
@@ -138,7 +140,8 @@ every $X$ exactly one $B(X)\in\Gamma(\operatorname{End}E)$ with $\nabla'_Xs-\nab
 \begin{proposition}[Induced connections]\label{prop:induced-connections}
 \uses{def:connection-on-a-vector-bundle, prop:local-form-of-a-connection, thm:operations-smooth-vector-bundles}
 \earliest{\cite[Section~1.3]{Koszul1960} (the connections in (1) to~(3), for modules over an algebra)}
-\origin{\cite[Proposition~4.15, pp.~95--96]{Lee2018} (for (2) and~(3), for tensor products of the tangent bundle and its dual); \cite[Appendix~C, Lemma~C.3]{MilnorStasheff1974} (for (4))}
+\origin{\cite[Appendix~C, Lemma~C.3]{MilnorStasheff1974} (for (4))}
+\otherhypotheses{\cite[Proposition~4.15, pp.~95--96]{Lee2018} for (2) and~(3) and tensor products of the tangent bundle and its dual}
 Let $E$ and $E'$ be smooth vector bundles over $M$ with connections, which are both denoted by $\nabla$.
 \begin{enumerate}
 \item The map $(X,(s,s'))\mapsto(\nabla_Xs,\nabla_Xs')$ is a connection on $E\oplus E'$.
@@ -192,7 +195,7 @@ cover of $c(J)$, since a change of the frame multiplies the components by a matr
 
 \begin{theorem}[Covariant derivative along a curve]\label{thm:covariant-derivative-along-a-curve}
 \uses{def:connection-on-a-vector-bundle, prop:local-form-of-a-connection, def:continuously-differentiable-manifolds}
-\origin{\cite[Theorem~4.24, pp.~101--102]{Lee2018}; \cite[Chapter~2, Proposition~2.2, pp.~50--51]{DoCarmo1992} (both for the tangent bundle and smooth curves)}
+\otherhypotheses{\cite[Theorem~4.24, pp.~101--102]{Lee2018} and \cite[Chapter~2, Proposition~2.2, pp.~50--51]{DoCarmo1992} for the tangent bundle and smooth curves; \cite[11.12, pp.~110--111]{KolarMichorSlovak1993} for the rules in~(1) and~(3) and smooth sections along smooth maps}
 Let $\nabla$ be a connection on $E$ and $c\colon J\to M$ a continuously differentiable curve.
 \begin{enumerate}
 \item There is exactly one map $D_t$ from the set of the continuously differentiable sections of $E$ along $c$ to the set of the continuous sections along $c$ with the following properties.
@@ -228,8 +231,7 @@ If $J$ is open and $c$ is smooth, then $D_ts=(c^*\nabla)_{\partial_t}s$ for smoo
 
 \begin{theorem}[Parallel transport]\label{thm:parallel-transport}
 \uses{thm:covariant-derivative-along-a-curve, def:continuously-differentiable-manifolds}
-\earliest{\cite[Sections~2 and~3]{LeviCivita1917} (the differential equation and the existence in~(1), for unit vectors in the tangent bundle of a Riemannian metric)}
-\origin{\cite[Theorem~4.32, Corollary~4.33, and Theorem~4.34, pp.~107--110]{Lee2018}; \cite[Chapter~2, Proposition~2.6, pp.~52--53]{DoCarmo1992} (for the tangent bundle); \cite[Theorem~9.8, p.~80]{KolarMichorSlovak1993} (for fibre bundles)}
+\otherhypotheses{\cite[Sections~2 and~3]{LeviCivita1917} for the differential equation and the existence in~(1) and unit vectors in the tangent bundle of a Riemannian metric; \cite[Theorem~4.32, Corollary~4.33, and Theorem~4.34, pp.~107--110]{Lee2018} and \cite[Chapter~2, Proposition~2.6, pp.~52--53]{DoCarmo1992} for the tangent bundle; \cite[Theorem~9.8, p.~80]{KolarMichorSlovak1993} for fibre bundles}
 Let $\nabla$ be a connection on $E$. A section $s$ along a continuously differentiable curve $c\colon J\to M$ is \emph{parallel} if it is continuously differentiable and $D_ts=0$.
 \begin{enumerate}
 \item For $t_0\in J$ and $w\in E_{c(t_0)}$ there is exactly one parallel section $s$ along $c$ with $s(t_0)=w$. For $t\in J$ the map
@@ -265,7 +267,7 @@ continuously differentiable since in a frame the components of the sections $\ep
 the case $s=\sigma\circ c$.
 \end{proof}
 
-For a piecewise continuously differentiable curve $c\colon[a,b]\to M$ let $P^c\colon E_{c(a)}\to E_{c(b)}$ be the composition of the parallel transports along the pieces. By the rule for the composition it does not depend on the subdivision of $[a,b]$. A continuous section along $c$ is
+Let $c\colon[a,b]\to M$ be a piecewise continuously differentiable curve, and let $P^c\colon E_{c(a)}\to E_{c(b)}$ be the composition of the parallel transports along the pieces. By the rule for the composition it does not depend on the subdivision of $[a,b]$. A continuous section along $c$ is
 \emph{parallel} if it is parallel on each of the pieces. By~(2) the parallel transport does not depend on the parametrisation of the curve. Along the reversed curve it is the inverse map.
 
 \subsection{Curvature}\label{sec:curvature-of-connections}
@@ -274,6 +276,7 @@ For a piecewise continuously differentiable curve $c\colon[a,b]\to M$ let $P^c\c
 \uses{def:connection-on-a-vector-bundle, def:lie-bracket-vector-fields, def:riemann-curvature-tensor}
 \earliest{\cite[Section~1.9, Definition~4]{Koszul1960} (the curvature, for modules over an algebra)}
 \origin{\cite[11.12, p.~111]{KolarMichorSlovak1993}; \cite[Chapter~19, Theorem~2.2, p.~284]{Husemoller1994} (as the square of the connection on forms with values in $E$); \cite[p.~196]{Lee2018} (for the Levi-Civita connection)}
+\othermeaning{\cite[Chapter~4, Definition~2.1, p.~89]{DoCarmo1992} defines the curvature with the opposite sign}
 Let $\nabla$ be a connection on $E$. For $X,Y\in\mathfrak{X}(M)$ and $s\in\Gamma(E)$ let
 \[
 R(X,Y)s=\nabla_X\nabla_Ys-\nabla_Y\nabla_Xs-\nabla_{[X,Y]}s .
@@ -286,7 +289,7 @@ A product connection is flat, since $XYs-YXs=[X,Y]s$ for functions $s$.
 \begin{proposition}[Curvature as a two-form]\label{prop:curvature-is-a-two-form}
 \uses{def:curvature-of-a-connection, prop:local-form-of-a-connection, prop:induced-connections, def:differential-forms-on-a-manifold, thm:exterior-derivative-on-manifolds}
 \earliest{\cite[Sections~1.9 and~1.10]{Koszul1960} (for modules over an algebra: item (1), and the curvature of a sum $\nabla+B$, which contains the first formula in~(2))}
-\origin{\cite[11.12, p.~111]{KolarMichorSlovak1993} (for (1), and for~(3) without a proof); \cite[Chapter~19, Theorem~2.2, pp.~284--285]{Husemoller1994} (for (1) and~(2)); \cite[Appendix~C, Lemma~C.5]{MilnorStasheff1974} (for (1))}
+\origin{\cite[11.12, p.~111, and~37.15(2), pp.~326--327]{KolarMichorSlovak1993} (for (1), and for~(3)); \cite[Chapter~19, Theorem~2.2, pp.~284--285]{Husemoller1994} (for (1) and~(2), where the transpose $\theta$ of $A$ is used and the equation is $K=d\theta-\theta\wedge\theta$); \cite[Appendix~C, Lemma~C.5]{MilnorStasheff1974} (for (1))}
 Let $\nabla$ be a connection on $E$ with curvature $R$.
 \begin{enumerate}
 \item There is exactly one form in $\Omega^2(M,\operatorname{End}E)$, which is also denoted by $R$, such that $(R(X,Y)s)(p)=R_p(X(p),Y(p))s(p)$ for all $X,Y\in\mathfrak{X}(M)$, $s\in\Gamma(E)$, and $p\in M$.
@@ -345,7 +348,8 @@ The sum of the two terms in the middle is symmetric in $X$ and $Y$. So $R'(X,Y)(
 \begin{proposition}[Second Bianchi identity]\label{prop:second-bianchi-identity}
 \uses{def:curvature-of-a-connection, prop:curvature-is-a-two-form, prop:induced-connections}
 \earliest{\cite[Section~1.9, Lemma~6]{Koszul1960} (the first equation, for modules over an algebra)}
-\origin{\cite[Chapter~19, Section~3, pp.~285--286]{Husemoller1994} (for the curvature matrix); \cite[Proposition~7.13, p.~204]{Lee2018} (for the Levi-Civita connection)}
+\origin{\cite[Chapter~19, Proposition~3.6, p.~287]{Husemoller1994} (for the curvature matrix, with the transposed matrices $\theta$ and $K=d\theta-\theta\wedge\theta$)}
+\otherhypotheses{\cite[Proposition~7.13, p.~204]{Lee2018} for the Levi-Civita connection}
 \othername{\cite[Proposition~7.13, p.~204]{Lee2018}: \emph{differential Bianchi identity}}
 Let $\nabla$ be a connection on $E$ with curvature $R$. For $X,Y,Z\in\mathfrak{X}(M)$ we have
 \[
@@ -369,7 +373,7 @@ $X(F(Y,Z))+A(X)F(Y,Z)-F(Y,Z)A(X)$. So by Theorem~\ref{thm:exterior-derivative-on
 
 \begin{theorem}[Flat connections]\label{thm:flat-connections}
 \uses{def:curvature-of-a-connection, thm:parallel-transport, prop:smooth-sections-frames, def:path-homotopy, def:n-connected-space}
-\origin{\cite[Lemma~7.8, pp.~199--200]{Lee2018} (for the implication from (a) to (c) in the tangent bundle)}
+\otherhypotheses{\cite[Section~3.6, Theorems~5 and~6, pp.~43--45]{Koszul1960} for the equivalence in~(1) and for~(3) and principal bundles; \cite[Lemma~7.8, pp.~199--200]{Lee2018} for the implication from (a) to (c) and the tangent bundle}
 Let $\nabla$ be a connection on $E$.
 \begin{enumerate}
 \item The following are equivalent.
@@ -384,7 +388,7 @@ Let $\nabla$ be a connection on $E$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:overdetermined-systems, prop:curvature-is-a-two-form, prop:local-form-of-a-connection, prop:derivative-zero-manifolds, def:covering-map, prop:lifts-of-homotopic-maps, thm:uniqueness-of-lifts, prop:smooth-manifold-constructions}
+\uses{thm:overdetermined-systems, prop:curvature-is-a-two-form, prop:local-form-of-a-connection, thm:covariant-derivative-along-a-curve, prop:derivative-zero-manifolds, def:covering-map, prop:lifts-of-homotopic-maps, thm:uniqueness-of-lifts, prop:smooth-manifold-constructions}
 (1) Suppose that~(a) holds, and let $p\in M$. If $\dim M=0$, every section is parallel. Let $n=\dim M\ge1$. A chart maps an open neighbourhood $U$ of $p$ over which $E$ has a smooth frame $e$ onto an open set $V\subseteq\mathbb{R}^n$. We identify $U$ with $V$ and write $A=\sum_iA_i\,dx_i$ with smooth matrices $A_i$. By
 Proposition~\ref{prop:local-form-of-a-connection}(2) the section $\sum_jy_je_j$ is parallel if and only if the vector $y$ of its components is a solution of the system
 \[
@@ -433,8 +437,8 @@ X\langle s,s'\rangle=\langle\nabla_Xs,s'\rangle+\langle s,\nabla_Xs'\rangle\qqua
 
 \begin{proposition}[Properties of metric connections]\label{prop:metric-connections}
 \uses{def:connection-compatible-with-a-metric, prop:local-form-of-a-connection, thm:parallel-transport, prop:curvature-is-a-two-form, def:smooth-subbundle}
-\earliest{\cite[\S5, p.~54]{Christoffel1869} (item (3) for the Levi-Civita connection, by components); \cite[Section~6]{LeviCivita1917} (that parallel transport for the Levi-Civita connection preserves lengths and angles)}
-\origin{\cite[Proposition~5.5, pp.~118--119]{Lee2018} (for (1), for the tangent bundle); \cite[Appendix~C, Lemma~C.8]{MilnorStasheff1974} (for the implication from (a) to (b))}
+\origin{\cite[Appendix~C, Lemma~C.8]{MilnorStasheff1974} (for the implication from (a) to (b))}
+\otherhypotheses{\cite[\S5, p.~54]{Christoffel1869} for (3) and the Levi-Civita connection, by components; \cite[Section~6]{LeviCivita1917} for the fact that parallel transport for the Levi-Civita connection preserves lengths and angles; \cite[Proposition~5.5, pp.~118--119]{Lee2018} for (1) and the tangent bundle}
 Let $\langle\cdot,\cdot\rangle$ be a smooth metric on $E$.
 \begin{enumerate}
 \item For a connection $\nabla$ on $E$ the following are equivalent.
@@ -504,8 +508,8 @@ The connection is \emph{torsion-free} if $T=0$.
 
 \begin{proposition}[Torsion, structure equation, and first Bianchi identity]\label{prop:rules-for-the-torsion}
 \uses{def:torsion-of-a-connection, prop:local-form-of-a-connection, def:curvature-of-a-connection, prop:induced-connections, prop:curvature-is-a-two-form, def:differential-forms-on-a-manifold, thm:exterior-derivative-on-manifolds}
-\earliest{\cite[\S5, p.~55]{Christoffel1869} (the last equation in (3) for the Levi-Civita connection, by components); \cite[Section~1.11]{Koszul1960} (the first equation in (3))}
-\origin{\cite[Chapter~4, Proposition~2.4]{DoCarmo1992}; \cite[Proposition~7.12, p.~202]{Lee2018} (both for the last equation in (3)); \cite[Lemma~6.2, p.~154]{Lee2018} (for (4)) (all for the Levi-Civita connection)}
+\earliest{\cite[Section~1.11]{Koszul1960} (the first equation in (3))}
+\otherhypotheses{\cite[\S5, p.~55]{Christoffel1869}, \cite[Chapter~4, Proposition~2.4]{DoCarmo1992}, and \cite[Proposition~7.12, p.~202]{Lee2018} for the last equation in (3) and the Levi-Civita connection; \cite[Lemma~6.2, p.~154]{Lee2018} for (4) and the Levi-Civita connection}
 Let $\nabla$ be a connection on $TM$ with curvature $R$ and torsion $T$.
 \begin{enumerate}
 \item The torsion is a two-form with values in $TM$. In a chart $T(\partial_i,\partial_j)=\sum_k(\Gamma^k_{ij}-\Gamma^k_{ji})\partial_k$. So $\nabla$ is torsion-free if and only if the Christoffel symbols in the charts of an atlas satisfy $\Gamma^k_{ij}=\Gamma^k_{ji}$.
@@ -533,7 +537,11 @@ T(X,fY)=(Xf)Y+f\,\nabla_XY-f\,\nabla_YX-(Xf)Y-f[X,Y]=f\,T(X,Y)
 \]
 for $f\in C^\infty(M)$. So $T$ is a two-form with values in $TM$ (Theorem~\ref{thm:tensoriality}(3)). The formula follows from $[\partial_i,\partial_j]=0$.
 
-(2) In the frame $e$ the $i$-th component of $\nabla_XY$ is $X(\theta_i(Y))+\sum_jA_{ij}(X)\theta_j(Y)$. So
+(2) In the frame $e$ the vector field $\nabla_XY$ has the $i$-th component
+\[
+X(\theta_i(Y))+\sum_jA_{ij}(X)\theta_j(Y).
+\]
+So
 \begin{align*}
 T_i(X,Y)={}&X(\theta_i(Y))-Y(\theta_i(X))-\theta_i([X,Y])\\
 &+\sum_j\bigl(A_{ij}(X)\theta_j(Y)-A_{ij}(Y)\theta_j(X)\bigr),
@@ -557,10 +565,12 @@ We subtract the same formula with $t$ and $u$ exchanged, and the claim follows f
 
 \begin{theorem}[Levi-Civita connections of manifolds and submanifolds]\label{thm:levi-civita-connection-of-a-submanifold}
 \uses{def:connection-compatible-with-a-metric, def:torsion-of-a-connection, def:riemannian-manifold-curvature, def:submanifold, prop:induced-connections, prop:metric-connections, prop:normal-bundle}
-\earliest{\cite[Section~2]{LeviCivita1917} (parallel directions on a submanifold of a Euclidean space are defined by the condition in the last sentence); \cite[Section~1.12, Theorem~4]{Koszul1960} (that exactly one torsion-free connection is compatible with a given metric)}
+\earliest{\cite[Section~1.12, Theorem~4]{Koszul1960} (that exactly one torsion-free connection is compatible with a given metric)}
 \origin{\cite[Theorem~5.10 and Proposition~5.12, pp.~122--125]{Lee2018} (for (1), and for~(2) in a Euclidean space); \cite[Theorem~8.2, p.~228]{Lee2018} (for (2))}
+\otherhypotheses{\cite[Section~2]{LeviCivita1917} for parallel directions on a submanifold of a Euclidean space, which are defined by the condition in the last sentence}
+Let $(M,g)$ be a Riemannian manifold.
 \begin{enumerate}
-\item Let $(M,g)$ be a Riemannian manifold. The Levi-Civita connection of $M$ in Definition~\ref{def:riemannian-manifold-curvature} is the only torsion-free connection on $TM$ that is compatible with $g$. Its curvature is the curvature tensor of $M$ in that definition.
+\item The Levi-Civita connection of $M$ in Definition~\ref{def:riemannian-manifold-curvature} is the only torsion-free connection on $TM$ that is compatible with $g$. Its curvature is the curvature tensor of $M$ in that definition.
 \item Let $S$ be an embedded submanifold of $M$ with the inclusion $\iota\colon S\to M$ and the metric induced by $g$. Let $\nabla$ be the Levi-Civita connection of $M$, and for $p\in S$ let $\pi_p\colon T_pM\to T_pS$ be the orthogonal projection. The Levi-Civita connection of $S$ is
   \[
   (X,Y)\mapsto\pi\bigl((\iota^*\nabla)_XY\bigr)\qquad(X,Y\in\mathfrak{X}(S)),
@@ -654,18 +664,16 @@ In 1917 Levi-Civita defined parallel directions along a curve. He considers a Ri
 contain the ambient space \cite[Section~3]{LeviCivita1917}, and shows that parallel transport preserves angles \cite[Section~6]{LeviCivita1917}. The English translation of the paper \cite{LeviCivita1917} was used here.
 
 Marle describes the next steps: Weyl used a connection in a less general setting, and around 1923 Élie Cartan introduced affine connections on manifolds and defined their curvature and their torsion \cite[Section~1]{Marle2007}. Lee ascribes the structure equations in Propositions~\ref{prop:curvature-is-a-two-form}(2)
-and~\ref{prop:rules-for-the-torsion}(2) to Élie Cartan \cite[pp.~113 and~222]{Lee2018}. The papers of Weyl and Cartan were not available for this page.
+and~\ref{prop:rules-for-the-torsion}(2) to Élie Cartan \cite[pp.~113 and~222]{Lee2018}. The paper of Cartan of 1923 was not available for this page.
 
 In a talk of 1950 Ehresmann defined connections in fibre bundles by a field of subspaces that are complementary to the tangent spaces of the fibres, with the condition that curves in the base can be lifted \cite[no.~3, p.~157]{Ehresmann1952}. He calls a connection integrable if this field is completely integrable. He states that such a connection gives a homomorphism
 from the fundamental group of the base to a group of transformations of the fibre, and that the bundle is determined by this homomorphism \cite[no.~3, p.~158]{Ehresmann1952}. For vector bundles this is the situation of Theorem~\ref{thm:flat-connections}(2).
 
-Koszul's lectures of 1960 define a derivation law in a module over a commutative algebra by the rules in Definition~\ref{def:connection-on-a-vector-bundle}, with the sections of a vector bundle as the main case. They contain the curvature, the torsion, both Bianchi identities, and the Levi-Civita connection in this algebraic form \cite[Sections~1.2--1.12]{Koszul1960}, and they derive the rules from a connection on a principal bundle \cite[Section~5.6]{Koszul1960}. Lee uses the same definition and mentions the name Koszul connection \cite[p.~89]{Lee2018}. Milnor and Stasheff define a connection as a map from the sections of a complex vector bundle to the one-forms with values in the bundle \cite[Appendix~C]{MilnorStasheff1974}, and so does
-Husemoller \cite[Chapter~19, Section~2]{Husemoller1994}. Kolář, Michor, and Slovák begin with subspaces of the tangent spaces of the total space, as Ehresmann does, and obtain the covariant derivative from them \cite[11.11 and~11.12, p.~110]{KolarMichorSlovak1993}. Do Carmo treats the tangent bundle \cite[Chapter~2]{DoCarmo1992}.
+Koszul's lectures of 1960 define a derivation law in a module over a commutative algebra by the rules in Definition~\ref{def:connection-on-a-vector-bundle}, with the sections of a vector bundle as the main case. They contain the curvature, the torsion, both Bianchi identities, and the Levi-Civita connection in this algebraic form \cite[Sections~1.2--1.12]{Koszul1960}, and they derive the rules from a connection on a principal bundle \cite[Section~5.6]{Koszul1960}. For principal bundles they also prove that a connection is flat if and only if near every point it has a section along which the connection form is zero, and that over a simply connected base such a section exists on the whole base \cite[Section~3.6, Theorems~5 and~6, pp.~43--45]{Koszul1960}. Lee uses the same definition and mentions the name Koszul connection \cite[p.~89]{Lee2018}. Milnor and Stasheff define a connection as a map from the sections of a complex vector bundle to the one-forms with values in the bundle \cite[Appendix~C]{MilnorStasheff1974}, and so does
+Husemoller \cite[Chapter~19, Section~2]{Husemoller1994}. Kolář, Michor, and Slovák begin with subspaces of the tangent spaces of the total space, as Ehresmann does, and obtain the covariant derivative from them \cite[11.11 and~11.12, p.~110]{KolarMichorSlovak1993}. Do Carmo treats the tangent bundle \cite[Chapter~2]{DoCarmo1992}, and his curvature has the opposite sign \cite[Chapter~4, Definition~2.1, p.~89]{DoCarmo1992}.
 
 % formalisation-note
 
-Mathlib defines covariant derivatives on vector bundles in \nolinkurl{Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean} by Patrick Massot, Michael Rothgang, and Heather Macbeth. The files \nolinkurl{Torsion.lean}, \nolinkurl{Metric.lean}, and \nolinkurl{LeviCivita.lean} in the same folder contain the torsion,
-compatible connections, and the existence and uniqueness of the Levi-Civita connection. Tau Ceti, by the Tau Ceti contributors, continues this in the folder
-\nolinkurl{TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative}. It contains the existence of connections, the induced connections, and the derivative along curves in the tangent bundle. The subfolder \nolinkurl{Curvature} contains the curvature, both Bianchi identities, and the local parallel frames of flat connections.
+Covariant derivatives on vector bundles were added to Mathlib by Patrick Massot, Michael Rothgang, and Heather Macbeth. They are in the folder \nolinkurl{Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative}. The definition is in \nolinkurl{Basic.lean}, the torsion in \nolinkurl{Torsion.lean}, compatible connections in \nolinkurl{Metric.lean}, and the existence and uniqueness of the Levi-Civita connection in \nolinkurl{LeviCivita.lean}. This is continued in Tau Ceti, by the Tau Ceti contributors, in the folder \nolinkurl{TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative}. It contains the existence of connections, the induced connections, and the derivative along maps, for all real bundles. The subfolder \nolinkurl{Curvature} contains the curvature, both Bianchi identities, and the local parallel frames of flat connections.
 
-Parallel transport along an arbitrary curve was not found in the two libraries. Tau Ceti has parallel fields along geodesics. The dependence of the parallel transport on the homotopy class, for flat connections, was not found either.
+Parallel transport along an arbitrary curve was not found in the two libraries. For connections that are compatible with a metric, Tau Ceti has the uniqueness of parallel fields along any curve, and it has parallel fields along geodesics. The dependence of the parallel transport on the homotopy class, for flat connections, was not found either.

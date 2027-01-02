@@ -521,11 +521,13 @@ thm:hyperbolic-metric-conformal-class:
 
 def:connection-on-a-vector-bundle:
   - decl: [CovariantDerivative, CovariantDerivative.ContMDiffCovariantDerivative]
-    match: definition
+    match: partial
     note: >-
-      A covariant derivative is a map from all sections to sections of the bundle of linear
+      For real vector bundles: the bundle and the manifold have the same field of scalars. A
+      covariant derivative is a map from all sections to sections of the bundle of linear
       maps, with the rules at the points where the sections are differentiable. The second
-      declaration says that it maps smooth sections to smooth sections.
+      declaration says that it maps smooth sections to smooth sections. A connection on a
+      complex bundle is in addition linear over ℂ, and this is not in the declarations.
     checked: 2027-01-02
 
 prop:local-form-of-a-connection:
@@ -534,19 +536,22 @@ prop:local-form-of-a-connection:
     note: >-
       In (1): the value at a point depends only on the section near the point.
     checked: 2027-01-02
-  - decl: [IsLocalFrameOn.connectionForm, IsLocalFrameOn.coeff_covariantDerivative_eq_add_sum, IsLocalFrameOn.connectionForm_eq_sum_coeff_smul]
+  - decl: [IsLocalFrameOn.connectionForm, IsLocalFrameOn.coeff_covariantDerivative_eq_add_sum, IsLocalFrameOn.connectionForm_eq_sum_coeff_smul, TauCeti.Manifold.isCovariantDerivativeOn_frameCovariantDerivative, TauCeti.Manifold.christoffelSymbol, TauCeti.Manifold.covariantDerivative_localFrame_eq_sum_christoffelSymbol]
     source: tauceti
     match: partial
     note: >-
-      In (2) the connection matrix and the formula for the components, and (3), for real
-      vector bundles. The construction of a connection from a matrix is not included.
+      For real vector bundles. In (2): the connection matrix and the formula for the
+      components. Then (3). The fourth declaration is the connection for which the frame of a
+      local trivialisation is parallel. With IsCovariantDerivativeOn.add_one_form of Mathlib
+      it gives a connection for every matrix. The last two are the Christoffel symbols.
     checked: 2027-01-02
 
 thm:existence-of-connections:
-  - decl: [CovariantDerivative.finiteAffineCombination, CovariantDerivative.addOneForm, CovariantDerivative.difference]
+  - decl: [CovariantDerivative.finiteAffineCombination, CovariantDerivative.ContMDiffCovariantDerivative.finiteAffineCombination, CovariantDerivative.addOneForm, CovariantDerivative.difference, IsCovariantDerivativeOn.difference_apply]
     match: partial
     note: >-
-      Item (1), and (3) with the one-form as the difference of two connections.
+      Item (1), and (3) with the one-form as the difference of two connections, for real
+      vector bundles. That the one-form is smooth is not in these statements.
     checked: 2027-01-02
   - decl: CovariantDerivative.exists_contMDiffCovariantDerivative
     source: tauceti
@@ -560,26 +565,38 @@ prop:induced-connections:
     source: tauceti
     match: partial
     note: >-
-      The connections in (2), (3), and (4) with their rules, and the uniqueness in (2) and
-      (3). Direct sums and the matrix of the pullback are not included.
+      For real bundles: the connections in (2), (3), and (4) with their rules, and the
+      uniqueness in (2) and (3). The matrix of the pullback is not included.
     checked: 2027-01-02
-
-thm:covariant-derivative-along-a-curve:
-  - decl: [CovariantDerivative.alongCurve, CovariantDerivative.alongCurve_add, CovariantDerivative.alongCurve_smul, CovariantDerivative.alongCurve_comp]
+  - decl: [TauCeti.sectionProdMap, TauCeti.sectionProdMap_add, ContMDiffCovariantDerivativeOn.sectionProdMap]
     source: tauceti
     match: partial
     note: >-
-      For the tangent bundle: the derivative along a curve, defined by the Christoffel
-      symbols, the rules (a) in (1), and (3). The uniqueness is not included.
+      The map in (1) on the sections of a direct sum of real bundles, its additivity, and its
+      smoothness. The rule for products with functions is not a separate statement.
+    checked: 2027-01-02
+
+thm:covariant-derivative-along-a-curve:
+  - decl: [CovariantDerivative.alongMap, CovariantDerivative.alongMap_apply, CovariantDerivative.alongMap_add, CovariantDerivative.alongMap_smul, CovariantDerivative.alongMap_pullback, CovariantDerivative.alongMap_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      For real vector bundles and sections along a map N → M. A curve is the case N = ℝ. The
+      derivative is defined by the formula in the trivialisation at the point, which is the
+      second declaration and a case of (2). The next two are the rules (a), the fifth is the
+      rule (b), and the last is (3). The uniqueness in (1) is not included.
     checked: 2027-01-02
 
 thm:parallel-transport:
-  - decl: TauCeti.Manifold.IsGeodesicCurveOn.exists_parallel
+  - decl: [TauCeti.Manifold.IsGeodesicCurveOn.exists_parallel, CovariantDerivative.IsMetricCompatible.eq_of_alongCurve_eq_zero]
     source: tauceti
-    match: related
+    match: partial
     note: >-
-      The existence of a parallel field with a given value, for the tangent bundle and along
-      a geodesic only.
+      Two parts of (1) for the tangent bundle: a parallel field with a given value exists along
+      a geodesic of a Riemannian manifold, and for a connection that is compatible with the
+      metric two parallel fields along a differentiable curve are equal if they agree at one
+      point. The existence along other curves, (2), and (3) were not found in Mathlib or Tau
+      Ceti at these commits.
     checked: 2027-01-02
 
 def:curvature-of-a-connection:
@@ -587,7 +604,8 @@ def:curvature-of-a-connection:
     source: tauceti
     match: definition
     note: >-
-      The first declaration is the formula, and the second is the trilinear map at a point.
+      The first declaration is the formula, and the second is the trilinear map at a point, for
+      smooth connections on real bundles. The connection is flat if this map is 0.
     checked: 2027-01-02
 
 prop:curvature-is-a-two-form:
@@ -596,42 +614,63 @@ prop:curvature-is-a-two-form:
     match: partial
     note: >-
       Item (1), the formula for the curvature matrix in (2) for real bundles, (3) for the
-      tangent bundle, and (4). The change of the frame is not included.
+      tangent bundle, and (4).
+    checked: 2027-01-02
+  - decl: [TauCeti.connectionCurvature, TauCeti.gaugeAction, TauCeti.connectionCurvature_gaugeAction]
+    source: tauceti
+    match: partial
+    note: >-
+      The last equation in (2), for a matrix of one-forms on an open subset of a normed space,
+      with real or complex entries. The gauge action with O = g⁻¹ is the change of the
+      connection matrix in Proposition~\ref{prop:local-form-of-a-connection}(3).
     checked: 2027-01-02
 
 prop:second-bianchi-identity:
-  - decl: [CovariantDerivative.curvatureOperator_commutator_cyclic_eq_zero, CovariantDerivative.covariantDerivative_curvatureOperator_cyclic_eq_zero]
+  - decl: [CovariantDerivative.curvatureOperator_commutator_cyclic_eq_zero, CovariantDerivative.exteriorCovariantDerivativeTwo_curvatureForm, CovariantDerivative.covariantDerivative_curvatureOperator_cyclic_eq_zero]
     source: tauceti
     match: partial
     note: >-
-      The first declaration is the identity for vector fields. The second is the version
-      with a torsion-free connection on the tangent bundle in place of the brackets. The
-      equation for the curvature matrix is not included.
+      For real bundles. The first declaration is the identity for vector fields. The second is
+      the same identity as an equation for the exterior derivative of R that belongs to the
+      connection. The third is the version with a torsion-free connection on the tangent
+      bundle in place of the brackets.
+    checked: 2027-01-02
+  - decl: [TauCeti.connectionCurvature, TauCeti.connectionCovariantDerivative, TauCeti.connectionCurvature_bianchi]
+    source: tauceti
+    match: partial
+    note: >-
+      The equation for the curvature matrix, for a matrix of one-forms on an open subset of a
+      normed space, with real or complex entries. It is written as the sum of D_u F(v, w) over
+      the cyclic permutations, where D_u B = ∂_u B + [A(u), B].
     checked: 2027-01-02
 
 thm:flat-connections:
-  - decl: [CovariantDerivative.exists_isLocalFrameOn_parallel, CovariantDerivative.eventually_curvatureTensor_eq_zero_iff_forall_exists_parallel]
+  - decl: [CovariantDerivative.forall_curvatureTensor_eq_zero_iff_exists_isLocalFrameOn_parallel, CovariantDerivative.exists_contMDiff_apply_eq_and_eventually_cov_eq_zero, CovariantDerivative.curvatureTensor_eq_zero_of_forall_exists_parallel]
     source: tauceti
     match: partial
     note: >-
-      Item (1) near a point, for real bundles. Items (2) and (3) are not included.
+      Item (1) for real bundles on manifolds without boundary. The first declaration is the
+      equivalence of (a) and (b) on every open set. The second gives (c) from (a), and the
+      third gives (a) from (c). Items (2) and (3) are not included.
     checked: 2027-01-02
 
 def:connection-compatible-with-a-metric:
   - decl: [CovariantDerivative.IsMetricCompatible, CovariantDerivative.isMetricCompatible_iff]
-    match: definition
+    match: partial
     note: >-
-      For real bundles with a metric.
+      For real bundles with a metric. Hermitian metrics on complex bundles are not included.
     checked: 2027-01-02
 
 prop:metric-connections:
-  - decl: [IsLocalFrameOn.connectionForm_add_connectionForm_swap, CovariantDerivative.exists_contMDiffCovariantDerivative_isMetricCompatible, CovariantDerivative.IsMetricCompatible.inner_curvatureTensor_eq_neg, CovariantDerivative.IsMetricCompatible.projected]
+  - decl: [IsLocalFrameOn.connectionForm_add_connectionForm_swap, CovariantDerivative.IsMetricCompatible.inner_eq_of_alongCurve_eq_zero, CovariantDerivative.exists_contMDiffCovariantDerivative_isMetricCompatible, CovariantDerivative.IsMetricCompatible.addOneForm_iff, CovariantDerivative.IsMetricCompatible.inner_curvatureTensor_eq_neg, CovariantDerivative.projected_apply_of_apply_eq_self, CovariantDerivative.ContMDiffCovariantDerivative.projected, CovariantDerivative.IsMetricCompatible.projected]
     source: tauceti
     match: partial
     note: >-
-      For real bundles: the step from (a) to (b) in (1), the existence in (2), item (3), and
-      the compatibility in (4). The last declaration treats the projection of the connection
-      to a subbundle and to its complement together, as a connection on the whole bundle.
+      For real bundles. In (1): the step from (a) to (b), and for the tangent bundle the fact
+      behind the step from (a) to (c) that parallel fields along a curve have constant inner
+      products. The next two are (2), and the fifth is (3). The last three are (4), where the
+      projection of the connection to a subbundle and to its complement is treated as one
+      connection on the whole bundle. The steps back to (a) in (1) are not included.
     checked: 2027-01-02
 
 def:torsion-of-a-connection:
@@ -641,13 +680,22 @@ def:torsion-of-a-connection:
       The torsion is defined as a bilinear map on the tangent spaces, and the second
       declaration is the formula.
     checked: 2027-01-02
+  - decl: [CovariantDerivative.IsTorsionFree, CovariantDerivative.isTorsionFree_iff_torsion_eq_zero]
+    source: tauceti
+    match: definition
+    note: >-
+      Torsion-free connections.
+    checked: 2027-01-02
 
 prop:rules-for-the-torsion:
-  - decl: [CovariantDerivative.curvatureTensor_cyclic_eq_zero, CovariantDerivative.alongMap_mfderiv_sub_alongMap_mfderiv]
+  - decl: [TauCeti.Manifold.christoffelSymbol_comm, CovariantDerivative.exteriorCovDerivOne_tangentIdentity_apply, CovariantDerivative.curvatureTensor_cyclic_eq_zero, CovariantDerivative.alongMap_mfderiv_sub_alongMap_mfderiv]
     source: tauceti
     match: partial
     note: >-
-      The last equation in (3), and (4) for torsion-free connections.
+      In (1): the Christoffel symbols of a torsion-free connection are symmetric. The second
+      declaration is (2) without a frame: the torsion is the exterior derivative, for the
+      connection, of the identity map of the tangent bundle as a one-form. Then the last
+      equation in (3), and (4) for torsion-free connections.
     checked: 2027-01-02
 
 thm:levi-civita-connection-of-a-submanifold:
@@ -657,13 +705,14 @@ thm:levi-civita-connection-of-a-submanifold:
       Item (1): existence and uniqueness of a torsion-free connection that is compatible with
       the metric.
     checked: 2027-01-02
-  - decl: CovariantDerivative.IsLeviCivitaConnection.inner_apply_eq_inner_mvfderiv
+  - decl: [TauCeti.mfderiv_covariantDerivative_eq_starProjection_alongMap, CovariantDerivative.IsLeviCivitaConnection.inner_apply_eq_inner_alongMap, CovariantDerivative.IsLeviCivitaConnection.inner_apply_eq_inner_mvfderiv, CovariantDerivative.IsLeviCivitaConnection.inner_alongCurve_eq_inner]
     source: tauceti
     match: partial
     note: >-
-      The formula for submanifolds of a Euclidean space, for maps to a real inner product
-      space whose derivatives preserve inner products. Submanifolds of other Riemannian
-      manifolds and parallel fields are not included.
+      The first two declarations are (2), for any map between Riemannian manifolds that is
+      twice continuously differentiable and whose derivatives preserve inner products. The
+      last two are the formula for submanifolds of a Euclidean space and the formula for
+      fields along a curve, which gives the criterion for parallel fields.
     checked: 2027-01-02
 
 ex:parallel-transport-on-the-sphere:
@@ -672,4 +721,14 @@ ex:parallel-transport-on-the-sphere:
     match: partial
     note: >-
       The formula for the curvature in (2).
+    checked: 2027-01-02
+ex:flat-connections-on-the-circle:
+  - decl: [TauCeti.thetaLeafSections, TauCeti.thetaLeafHolonomy, TauCeti.thetaLeafHolonomy_mul_apply_zero, TauCeti.thetaLeafHolonomy_eq_one_iff, TauCeti.thetaLeafSections_eq_bot_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Example (1) for r = 1 and 𝕂 = ℂ with purely imaginary B, as the restriction of a line
+      bundle on a torus to a circle. In the case k = 1 and α = 0 the connection has B = ip: the
+      parallel transport once around the circle is exp(−2πip), and there is a parallel section
+      that is not zero if and only if p is an integer. Examples (2) and (3) are not included.
     checked: 2027-01-02

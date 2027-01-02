@@ -80,7 +80,8 @@ find a vector field $Y'$ that is $j$-related to $Y$. By Proposition~\ref{prop:re
 \begin{theorem}[Frobenius' theorem]\label{thm:frobenius-integrability}
 \uses{def:distribution-of-planes}
 \earliest{\cite[\S2, pp.~343--349]{Deahna1840} (for one-forms: a system that expresses the differentials of $n-k$ variables by those of the other $k$ variables is integrable if and only if its variations vanish)}
-\origin{\cite[\S\S1--3, pp.~257--262]{Clebsch1866} (that a complete system of $k$ equations in $n$ variables has $n-k$ independent solutions); \cite[Chapter~III, \S VII, Theorem~1, pp.~88--91]{Chevalley1946} (for analytic distributions); \cite[Theorem~19.12, pp.~497--498]{Lee2013}; \cite[Chapter~6, Theorem~5, pp.~192--193]{Spivak1999}; \cite[3.22 and~3.25, pp.~27--29]{KolarMichorSlovak1993}}
+\origin{\cite[\S\S1--3, pp.~257--262]{Clebsch1866} (that a complete system of $k$ equations in $n$ variables has $n-k$ independent solutions); \cite[Theorem~19.12, pp.~497--498]{Lee2013}; \cite[Chapter~6, Theorem~5, pp.~192--193]{Spivak1999}; \cite[3.22 and~3.25, pp.~27--29]{KolarMichorSlovak1993}}
+\otherhypotheses{\cite[Chapter~III, \S VII, Theorem~1, pp.~88--91]{Chevalley1946} for analytic distributions}
 Let $D$ be a distribution of rank $k$ on a smooth manifold $M$. The following are equivalent.
 \begin{enumerate}
 \item[(a)] The distribution $D$ is involutive.
@@ -90,11 +91,11 @@ Let $D$ be a distribution of rank $k$ on a smooth manifold $M$. The following ar
 \end{theorem}
 
 \begin{proof}
-\uses{def:distribution-of-planes, prop:tests-for-involutive-distributions, prop:smooth-sections-frames, prop:related-vector-fields, thm:commuting-fields-are-coordinate-fields}
+\uses{def:distribution-of-planes, prop:tests-for-involutive-distributions, prop:smooth-sections-frames, prop:inversion-differentiable, prop:related-vector-fields, thm:commuting-fields-are-coordinate-fields}
 (c) implies (b), because the plaques of a flat chart are integral manifolds. (b) implies (a) by Proposition~\ref{prop:tests-for-involutive-distributions}(4).
 
 Let $D$ be involutive, and let $p\in M$. Choose a chart $(y_1,\dots,y_n)$ at $p$. We can number the coordinates so that $D_p$ and the span of $\frac\partial{\partial y_{k+1}}\big|_p,\dots,\frac\partial{\partial y_n}\big|_p$ have the intersection $0$. Let $\pi=(y_1,\dots,y_k)$, a smooth map from the domain of the chart to $\mathbb{R}^k$. The kernel of $d\pi_q$ is the span of $\frac\partial{\partial y_{k+1}}\big|_q,\dots,\frac\partial{\partial y_n}\big|_q$. So $d\pi_p\colon D_p\to\mathbb{R}^k$ is an isomorphism. Let $Z_1,\dots,Z_k$ be a smooth frame of $D$
-near $p$. The matrix $A(q)$ with the columns $d\pi_q(Z_j)$ depends smoothly on $q$ and is invertible at $p$, so it is invertible on an open neighbourhood $V$ of $p$, and its inverse is smooth. Hence there is a smooth frame $Y_1,\dots,Y_k$ of $D$ over $V$ with $d\pi(Y_i)=e_i$, namely $Y_i=\sum_j(A^{-1})_{ji}Z_j$. This means that $Y_i$ is $\pi$-related to the constant vector field $e_i$ on $\mathbb{R}^k$. By Proposition~\ref{prop:related-vector-fields}(2) the bracket $[Y_i,Y_j]$ is $\pi$-related to $[e_i,e_j]=0$. So
+near $p$. The matrix $A(q)$ with the columns $d\pi_q(Z_j)$ depends smoothly on $q$ and is invertible at $p$, so it is invertible on an open neighbourhood $V$ of $p$, and its inverse is smooth by Proposition~\ref{prop:inversion-differentiable}. Hence there is a smooth frame $Y_1,\dots,Y_k$ of $D$ over $V$ with $d\pi(Y_i)=e_i$, namely $Y_i=\sum_j(A^{-1})_{ji}Z_j$. This means that $Y_i$ is $\pi$-related to the constant vector field $e_i$ on $\mathbb{R}^k$. By Proposition~\ref{prop:related-vector-fields}(2) the bracket $[Y_i,Y_j]$ is $\pi$-related to $[e_i,e_j]=0$. So
 $d\pi([Y_i,Y_j])=0$. Since $[Y_i,Y_j]$ is in $D$ and $d\pi_q$ is injective on $D_q$ for $q\in V$, we obtain $[Y_i,Y_j]=0$.
 
 By Theorem~\ref{thm:commuting-fields-are-coordinate-fields}(1) there is a chart $\psi=(x_1,\dots,x_n)$ at $p$ with $\psi(p)=0$ and $Y_i=\frac\partial{\partial x_i}$ for $i\le k$. Let $r>0$ be so small that the image of $\psi$ contains $(-r,r)^n$. The restriction of $\frac1r\psi$ to $\psi^{-1}((-r,r)^n)$ is a flat chart.
@@ -102,8 +103,9 @@ By Theorem~\ref{thm:commuting-fields-are-coordinate-fields}(1) there is a chart 
 
 \begin{corollary}[First integrals of a distribution]\label{cor:first-integrals-of-a-distribution}
 \uses{def:distribution-of-planes, prop:tangent-cotangent-bundle}
-\earliest{\cite[\S3, pp.~260--262]{Clebsch1866} (the existence of the functions for an involutive distribution)}
-\origin{\cite[Chapter~5, \S24, Theorem~12, p.~91]{LieEngel1888} (the existence of the functions, for analytic coefficients); \cite[Chapter~7, Corollary~15, pp.~216--217]{Spivak1999}}
+\earliest{\cite[\S2, pp.~344--347]{Deahna1840} (the existence of the functions, as the constants of the general solution)}
+\origin{\cite[\S3, pp.~260--262]{Clebsch1866} (the existence of the functions); \cite[Chapter~7, Corollary~15, pp.~216--217]{Spivak1999}}
+\otherhypotheses{\cite[Chapter~5, \S24, Theorem~12, p.~91]{LieEngel1888} for the existence of the functions and analytic coefficients}
 Let $D$ be a distribution of rank $k$ on $M$, and let $m=n-k$.
 \begin{enumerate}
 \item The distribution $D$ is involutive if and only if every point of $M$ has an open neighbourhood $U$ with functions $f_1,\dots,f_m\in C^\infty(U)$ such that for all $q\in U$ the linear forms $(df_1)_q,\dots,(df_m)_q$ are linearly independent and $D_q$ is the intersection of their kernels.
@@ -119,6 +121,8 @@ The functions $f_1,\dots,f_m$ are called \emph{first integrals} of $D$.
 (2) We use the chart from the proof of (1) and restrict it to the inverse image $W$ of an open cube on which $h$ is defined. There $\frac{\partial h}{\partial x_i}=0$ for $i\le k$, so $h$ depends only on $(x_{k+1},\dots,x_n)=(f_1,\dots,f_m)$.
 \end{proof}
 
+For a distribution on an open subset of $\mathbb{R}^n$ that is spanned by one vector field without zeros, the existence of first integrals is Corollary~\ref{cor:first-integrals-near-a-regular-point}.
+
 \subsection{Systems of differential equations}\label{sec:overdetermined-systems}
 
 Let $k\ge1$ and $m\ge0$, let $U\subseteq\mathbb{R}^k\times\mathbb{R}^m$ be open, and let $F_1,\dots,F_k\colon U\to\mathbb{R}^m$ be smooth maps. We write the points of $U$ as $(x,y)$. Let $\partial_jF_i$ be the partial derivative with respect to $x_j$, and let $\partial_yF_i(x,y)\in\mathbb{R}^{m\times m}$ be the derivative with respect to $y$. A \emph{solution} of the system
@@ -130,8 +134,8 @@ on an open set $V\subseteq\mathbb{R}^k$ is a smooth map $u\colon V\to\mathbb{R}^
 \begin{theorem}[Systems that prescribe all partial derivatives]\label{thm:overdetermined-systems}
 \uses{def:smooth-map-manifolds}
 \earliest{\cite[\S2, pp.~343--349]{Deahna1840} (item (1))}
-\origin{\cite[Chapter~6, Theorem~1, pp.~187--189]{Spivak1999}; \cite[Proposition~19.29, pp.~512--513]{Lee2013} (the existence of solutions)}
-Let $F_1,\dots,F_k\colon U\to\mathbb{R}^m$ be as above.
+\origin{\cite[Chapter~6, Theorem~1, pp.~187--189]{Spivak1999} (that (b) implies (a), and (2))}
+Let $k\ge1$ and $m\ge0$, let $U\subseteq\mathbb{R}^k\times\mathbb{R}^m$ be open, and let $F_1,\dots,F_k\colon U\to\mathbb{R}^m$ be smooth maps. Solutions of the system $\partial_iu(x)=F_i(x,u(x))$, $i=1,\dots,k$, are defined as above.
 \begin{enumerate}
 \item The following are equivalent.
   \begin{enumerate}
@@ -143,7 +147,7 @@ Let $F_1,\dots,F_k\colon U\to\mathbb{R}^m$ be as above.
 \end{theorem}
 
 \begin{proof}
-\uses{def:distribution-of-planes, prop:tests-for-involutive-distributions, thm:frobenius-integrability, prop:lie-bracket-vector-fields, thm:inverse-function-manifolds, thm:ode-uniqueness, thm:smooth-subbundles}
+\uses{def:distribution-of-planes, prop:tests-for-involutive-distributions, thm:frobenius-integrability, prop:lie-bracket-vector-fields, thm:inverse-function-manifolds, thm:uniqueness-locally-lipschitz-ode, thm:smooth-subbundles}
 (1) On $U$ let $X_i=(e_i,F_i)$ for $1\le i\le k$. These vector fields are a frame of a distribution $D$ of rank $k$. By Proposition~\ref{prop:lie-bracket-vector-fields}(2)
 \[
 [X_i,X_j]=\bigl(0,\ \partial_iF_j+(\partial_yF_j)F_i-\partial_jF_i-(\partial_yF_i)F_j\bigr).
@@ -155,7 +159,7 @@ Assume (a). If $u$ is a solution on $V$, then its graph $\{(x,u(x)):x\in V\}$ is
 Assume (b). By Theorem~\ref{thm:frobenius-integrability} there is an embedded integral manifold $S$ of $D$ with $(x_0,y_0)\in S$. Let $\pi\colon S\to\mathbb{R}^k$ be the map $(x,y)\mapsto x$. Its derivative at $(x_0,y_0)$ takes $X_i(x_0,y_0)$ to $e_i$, so it is an isomorphism. By Theorem~\ref{thm:inverse-function-manifolds} the restriction of $\pi$ to an open neighbourhood $S'$ of $(x_0,y_0)$ in $S$ is a diffeomorphism onto an open set $V$. Its inverse has the form $x\mapsto(x,u(x))$ with a smooth map $u$, and $u(x_0)=y_0$. The vector $(e_i,\partial_iu(x))$ is tangent to
 $S$ at $(x,u(x))$. So it is an element of $D_{(x,u(x))}$ with the first component $e_i$, and hence it is $(e_i,F_i(x,u(x)))$. So $u$ is a solution.
 
-(2) Let $u$ and $v$ be solutions on $V$. The set of the points at which they agree is closed in $V$. Let $u(x_1)=v(x_1)$, and let $x$ be a point of an open ball in $V$ with the centre $x_1$. For $t\in[0,1]$ let $w(t)=u(x_1+t(x-x_1))$. Then $w$ is a solution of the ordinary differential equation $w'(t)=\sum_i(x-x_1)_iF_i(x_1+t(x-x_1),w(t))$, and so is the corresponding map for $v$, with the same value at $t=0$. By Theorem~\ref{thm:ode-uniqueness} they are equal, so $u(x)=v(x)$. Hence the set is open. Since $V$ is connected, it is empty or equal to $V$.
+(2) Let $u$ and $v$ be solutions on $V$. The set of the points at which they agree is closed in $V$. Let $u(x_1)=v(x_1)$, and let $x$ be a point of an open ball in $V$ with the centre $x_1$. For $t\in[0,1]$ let $w(t)=u(x_1+t(x-x_1))$. Then $w$ is a solution of the ordinary differential equation $w'(t)=\sum_i(x-x_1)_iF_i(x_1+t(x-x_1),w(t))$, and so is the corresponding map for $v$, with the same value at $t=0$. The right side is a smooth function of $(t,w)$ on the open set of all $(t,w)\in\mathbb{R}\times\mathbb{R}^m$ with $(x_1+t(x-x_1),w)\in U$, so it is locally Lipschitz in $w$. By Theorem~\ref{thm:uniqueness-locally-lipschitz-ode} the two solutions are equal, so $u(x)=v(x)$. Hence the set is open. Since $V$ is connected, it is empty or equal to $V$.
 \end{proof}
 
 \subsection{One-forms and integrating factors}\label{sec:frobenius-theorem-for-one-forms}
@@ -165,7 +169,7 @@ We formulate the condition for one-forms on open subsets of $\mathbb{R}^n$, with
 \begin{theorem}[Frobenius' theorem for one-forms]\label{thm:frobenius-for-one-forms}
 \uses{def:distribution-of-planes, def:differential-forms, def:exterior-derivative}
 \earliest{\cite[nos.~101 and~102, pp.~99--100]{Cartan1922} (that the conditions in (b) and in~(d) are necessary and sufficient for the system $\omega_1=\dots=\omega_m=0$ to be completely integrable)}
-\origin{\cite[Theorem~19.7 and Proposition~19.8, pp.~494--496]{Lee2013}; \cite[Chapter~7, Proposition~14 and Corollary~15, pp.~215--217]{Spivak1999}}
+\origin{\cite[Theorem~19.7, pp.~494--495]{Lee2013} (that (a) and~(b) are equivalent); \cite[Chapter~7, Proposition~14 and Corollary~15, pp.~215--217]{Spivak1999}}
 Let $U\subseteq\mathbb{R}^n$ be open, and let $\omega_1,\dots,\omega_m$ be one-forms on $U$ that are linearly independent at every point. The subspaces
 \[
 D_p=\{v\in\mathbb{R}^n:\omega_1(p)(v)=\dots=\omega_m(p)(v)=0\}
@@ -223,8 +227,8 @@ $\partial_ih\ne0$, and there $f=\omega(e_i)/\partial_ih$. So $f$ is smooth.
 
 \begin{theorem}[Leaves]\label{thm:leaves-of-a-distribution}
 \uses{def:distribution-of-planes, def:continuously-differentiable-manifolds}
-\earliest{\cite[Chapter~III, \S VIII, Theorem~2, p.~94, with \S IX]{Chevalley1946} (items (2) and~(3), for analytic distributions)}
 \origin{\cite[Theorems~19.17 and~19.21 and Lemma~19.22, pp.~500--504]{Lee2013}; \cite[Chapter~6, Theorems~6 and~7, pp.~194--197]{Spivak1999}; \cite[3.19, 3.20, and~3.22, pp.~25--27]{KolarMichorSlovak1993}}
+\otherhypotheses{\cite[Chapter~III, \S VIII, Theorem~2, p.~94, with \S IX]{Chevalley1946} for (2) and~(3) and analytic distributions}
 Let $D$ be an involutive distribution of rank $k$ on a smooth manifold $M$. The \emph{leaf} of a point $p\in M$ is the set $L_p$ of the end points of the piecewise continuously differentiable curves $\gamma$ in $M$ that begin at $p$ and satisfy $\gamma'(t)\in D_{\gamma(t)}$ for all $t$, where one-sided derivatives are used at the break points.
 \begin{enumerate}
 \item The leaves form a partition of $M$.
@@ -299,6 +303,7 @@ manifold $L$, because its derivative on $L$ is $0$. So $L$ is a connected subset
 
 \begin{example}[Distributions that are not involutive]\label{ex:distributions-that-are-not-involutive}
 \uses{prop:tests-for-involutive-distributions, thm:frobenius-for-one-forms, thm:overdetermined-systems}
+The first example is a distribution, and the second is a system of differential equations.
 \begin{enumerate}
 \item \emph{A contact form.} On $\mathbb{R}^3$ let $\omega=dz-y\,dx$. The kernels are spanned by $X=(1,0,y)$ and $Y=(0,1,0)$, and $[X,Y]=(0,0,-1)$ is not in the kernel at any point. So no point belongs to an integral manifold, by Proposition~\ref{prop:tests-for-involutive-distributions}(4). In terms of forms, $d\omega=dx\wedge dy$ and $\omega\wedge d\omega=dx\wedge dy\wedge dz$ has no zeros. Curves with velocities in the kernels are easy to find: if $x$ and $z$ are smooth functions of $t$ with $x'(t)\neq0$, then $y=z'/x'$ gives such a curve.
 \item \emph{A system with one solution.} Let $u$ be a solution of $\partial_xu=u$, $\partial_yu=xu$ on an open subset of $\mathbb{R}^2$. Then $\partial_y\partial_xu=\partial_yu=xu$ and $\partial_x\partial_yu=u+x\,\partial_xu=u+xu$. So $u=0$. There are solutions with the initial value $u(x_0,y_0)=0$, but with no other initial value.
@@ -311,15 +316,14 @@ The theorem grew out of the study of differential equations $\omega_1=\dots=\ome
 variations of the equations vanish, and he computes these conditions \cite[\S2, pp.~343--349]{Deahna1840}. They are the equations in Theorem~\ref{thm:overdetermined-systems}(1)(b). In 1866 Clebsch studies systems $X_1f=\dots=X_kf=0$. He calls a system complete if all brackets of the $X_i$ are linear combinations of the $X_i$. He shows that linear
 combinations of the equations of a complete system form again a complete system, and that one can choose them in such a way that all brackets are zero, which is a case that Jacobi had treated \cite[\S\S1--3, pp.~257--262]{Clebsch1866}.
 
-Samelson describes the further history. In his long paper of 1877 Frobenius reviewed the earlier work and gave his own proof, with the bilinear form that is now called the exterior derivative of a one-form. He noted that Deahna had proved the theorem already in 1840, and Samelson concludes that the theorem is Deahna's
+Samelson describes the further history. He is not certain that Clebsch succeeded in the reduction of the general case to that of Jacobi \cite[p.~525]{Samelson2001}. In his long paper of 1877 Frobenius reviewed the earlier work and gave his own proof, with the bilinear form that is now called the exterior derivative of a one-form. He noted that Deahna had proved the theorem already in 1840, and Samelson concludes that the theorem is Deahna's
 \cite[pp.~524--525]{Samelson2001}. The paper of Frobenius was not available for this page. Élie Cartan gives the theorem of Frobenius in his book of 1922, with the conditions in Theorem~\ref{thm:frobenius-for-one-forms}(b) and~(d) and with a proof by induction on the number of variables \cite[nos.~101 and~102, pp.~99--100]{Cartan1922}.
 
 Lie and Engel prove for analytic coefficients that a complete system of $q$ linear equations $X_1f=\dots=X_qf=0$ in $n$ variables has $n-q$ independent solutions \cite[Chapter~5, \S24, Theorem~12]{LieEngel1888}. Chevalley calls a field of planes a distribution and gives the theorem its geometric form with integral manifolds. He also constructs the maximal integral manifolds and shows that they have a countable base \cite[Chapter~III, \S\S VI--IX, pp.~86--96]{Chevalley1946}. The proof on this page reduces the theorem to commuting vector fields, as Clebsch does, and follows the books of Spivak
 \cite[Chapter~6, Theorem~5]{Spivak1999} and Lee \cite[Theorem~19.12]{Lee2013}. Kolář, Michor, and Slovák treat distributions whose dimension may vary, for which the condition on brackets is not sufficient \cite[3.18--3.25, pp.~24--29]{KolarMichorSlovak1993}.
 
-Spivak states the theorem on systems of differential equations for one initial value and leaves the necessity of the condition to the reader \cite[Chapter~6, Theorem~1, p.~187]{Spivak1999}. Example~\ref{ex:distributions-that-are-not-involutive}(2), which was computed for this page, shows that solutions with all initial values near the given one are needed for it.
+Spivak states the theorem on systems of differential equations for one initial value and leaves the necessity of the condition to the reader \cite[Chapter~6, Theorem~1, p.~187]{Spivak1999}. Lee has the existence of solutions as an exercise \cite[Proposition~19.29, pp.~512--513]{Lee2013}. Example~\ref{ex:distributions-that-are-not-involutive}(2), which was computed for this page, shows that solutions with all initial values near the given one are needed for it.
 
 % formalisation-note
 
-Mathlib has no distributions of planes at this commit. The theory is formalised in Tau Ceti by the Tau Ceti contributors. Involutive distributions are in \nolinkurl{TauCeti/Geometry/Manifold/Distribution.lean}, flat charts in \nolinkurl{FlatChart.lean} in the folder \nolinkurl{TauCeti/Geometry/Manifold/Distribution}, and integral manifolds and leaves in its subfolder \nolinkurl{IntegralManifold}. The condition for one-forms is in
-\nolinkurl{Annihilator.lean} in the same folder. Systems of differential equations are treated in \nolinkurl{TauCeti/Analysis/ODE/Frobenius.lean}. First integrals, integrating factors, and the description of the leaves of vector fields and submersions were not found in the two libraries.
+Mathlib has no distributions of planes at this commit. The theory is formalised in Tau Ceti by the Tau Ceti contributors. Involutive distributions are in \nolinkurl{TauCeti/Geometry/Manifold/Distribution.lean}, and the folder \nolinkurl{Distribution} next to this file contains flat charts in \nolinkurl{FlatChart.lean}, the condition for one-forms in \nolinkurl{Annihilator.lean}, the algebra of the first integrals in \nolinkurl{BasicFunctions.lean}, and integral manifolds and leaves in the subfolder \nolinkurl{IntegralManifold}. Systems of differential equations are treated in \nolinkurl{TauCeti/Analysis/ODE/Frobenius.lean}. Foliations are in the folder \nolinkurl{TauCeti/Geometry/Manifold/Foliation}, where \nolinkurl{Flow.lean} shows that the flow of a tangent vector field moves points within the leaves. Integrating factors, the functions $H$ in Corollary~\ref{cor:first-integrals-of-a-distribution}(2), and the description of the leaves of submersions were not found in the two libraries.

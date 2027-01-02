@@ -90,7 +90,7 @@ Let $D$ be a distribution of rank $k$ on a smooth manifold $M$. The following ar
 (c) implies (b), because the plaques of a flat chart are integral manifolds. (b) implies (a) by {prf:ref}`prop-tests-for-involutive-distributions`(4).
 
 Let $D$ be involutive, and let $p\in M$. Choose a chart $(y_1,\dots,y_n)$ at $p$. We can number the coordinates so that $D_p$ and the span of $\frac\partial{\partial y_{k+1}}\big|_p,\dots,\frac\partial{\partial y_n}\big|_p$ have the intersection $0$. Let $\pi=(y_1,\dots,y_k)$, a smooth map from the domain of the chart to $\mathbb{R}^k$. The kernel of $d\pi_q$ is the span of $\frac\partial{\partial y_{k+1}}\big|_q,\dots,\frac\partial{\partial y_n}\big|_q$. So $d\pi_p\colon D_p\to\mathbb{R}^k$ is an isomorphism. Let $Z_1,\dots,Z_k$ be a smooth frame of $D$
-near $p$. The matrix $A(q)$ with the columns $d\pi_q(Z_j)$ depends smoothly on $q$ and is invertible at $p$, so it is invertible on an open neighbourhood $V$ of $p$, and its inverse is smooth. Hence there is a smooth frame $Y_1,\dots,Y_k$ of $D$ over $V$ with $d\pi(Y_i)=e_i$, namely $Y_i=\sum_j(A^{-1})_{ji}Z_j$. This means that $Y_i$ is $\pi$-related to the constant vector field $e_i$ on $\mathbb{R}^k$. By {prf:ref}`prop-related-vector-fields`(2) the bracket $[Y_i,Y_j]$ is $\pi$-related to $[e_i,e_j]=0$. So
+near $p$. The matrix $A(q)$ with the columns $d\pi_q(Z_j)$ depends smoothly on $q$ and is invertible at $p$, so it is invertible on an open neighbourhood $V$ of $p$, and its inverse is smooth by {prf:ref}`prop-inversion-differentiable`. Hence there is a smooth frame $Y_1,\dots,Y_k$ of $D$ over $V$ with $d\pi(Y_i)=e_i$, namely $Y_i=\sum_j(A^{-1})_{ji}Z_j$. This means that $Y_i$ is $\pi$-related to the constant vector field $e_i$ on $\mathbb{R}^k$. By {prf:ref}`prop-related-vector-fields`(2) the bracket $[Y_i,Y_j]$ is $\pi$-related to $[e_i,e_j]=0$. So
 $d\pi([Y_i,Y_j])=0$. Since $[Y_i,Y_j]$ is in $D$ and $d\pi_q$ is injective on $D_q$ for $q\in V$, we obtain $[Y_i,Y_j]=0$.
 
 By {prf:ref}`thm-commuting-fields-are-coordinate-fields`(1) there is a chart $\psi=(x_1,\dots,x_n)$ at $p$ with $\psi(p)=0$ and $Y_i=\frac\partial{\partial x_i}$ for $i\le k$. Let $r>0$ be so small that the image of $\psi$ contains $(-r,r)^n$. The restriction of $\frac1r\psi$ to $\psi^{-1}((-r,r)^n)$ is a flat chart.
@@ -113,6 +113,8 @@ The functions $f_1,\dots,f_m$ are called *first integrals* of $D$.
 (2) We use the chart from the proof of (1) and restrict it to the inverse image $W$ of an open cube on which $h$ is defined. There $\frac{\partial h}{\partial x_i}=0$ for $i\le k$, so $h$ depends only on $(x_{k+1},\dots,x_n)=(f_1,\dots,f_m)$.
 :::
 
+For a distribution on an open subset of $\mathbb{R}^n$ that is spanned by one vector field without zeros, the existence of first integrals is {prf:ref}`cor-first-integrals-near-a-regular-point`.
+
 (sec-overdetermined-systems)=
 ## Systems of differential equations
 
@@ -127,7 +129,7 @@ on an open set $V\subseteq\mathbb{R}^k$ is a smooth map $u\colon V\to\mathbb{R}^
 :::{prf:theorem} Systems that prescribe all partial derivatives
 :label: thm-overdetermined-systems
 
-Let $F_1,\dots,F_k\colon U\to\mathbb{R}^m$ be as above.
+Let $k\ge1$ and $m\ge0$, let $U\subseteq\mathbb{R}^k\times\mathbb{R}^m$ be open, and let $F_1,\dots,F_k\colon U\to\mathbb{R}^m$ be smooth maps. Solutions of the system $\partial_iu(x)=F_i(x,u(x))$, $i=1,\dots,k$, are defined as above.
 
 1. The following are equivalent.
 
@@ -151,7 +153,7 @@ Assume (a). If $u$ is a solution on $V$, then its graph $\{(x,u(x)):x\in V\}$ is
 Assume (b). By {prf:ref}`thm-frobenius-integrability` there is an embedded integral manifold $S$ of $D$ with $(x_0,y_0)\in S$. Let $\pi\colon S\to\mathbb{R}^k$ be the map $(x,y)\mapsto x$. Its derivative at $(x_0,y_0)$ takes $X_i(x_0,y_0)$ to $e_i$, so it is an isomorphism. By {prf:ref}`thm-inverse-function-manifolds` the restriction of $\pi$ to an open neighbourhood $S'$ of $(x_0,y_0)$ in $S$ is a diffeomorphism onto an open set $V$. Its inverse has the form $x\mapsto(x,u(x))$ with a smooth map $u$, and $u(x_0)=y_0$. The vector $(e_i,\partial_iu(x))$ is tangent to
 $S$ at $(x,u(x))$. So it is an element of $D_{(x,u(x))}$ with the first component $e_i$, and hence it is $(e_i,F_i(x,u(x)))$. So $u$ is a solution.
 
-(2) Let $u$ and $v$ be solutions on $V$. The set of the points at which they agree is closed in $V$. Let $u(x_1)=v(x_1)$, and let $x$ be a point of an open ball in $V$ with the centre $x_1$. For $t\in[0,1]$ let $w(t)=u(x_1+t(x-x_1))$. Then $w$ is a solution of the ordinary differential equation $w'(t)=\sum_i(x-x_1)_iF_i(x_1+t(x-x_1),w(t))$, and so is the corresponding map for $v$, with the same value at $t=0$. By {prf:ref}`thm-ode-uniqueness` they are equal, so $u(x)=v(x)$. Hence the set is open. Since $V$ is connected, it is empty or equal to $V$.
+(2) Let $u$ and $v$ be solutions on $V$. The set of the points at which they agree is closed in $V$. Let $u(x_1)=v(x_1)$, and let $x$ be a point of an open ball in $V$ with the centre $x_1$. For $t\in[0,1]$ let $w(t)=u(x_1+t(x-x_1))$. Then $w$ is a solution of the ordinary differential equation $w'(t)=\sum_i(x-x_1)_iF_i(x_1+t(x-x_1),w(t))$, and so is the corresponding map for $v$, with the same value at $t=0$. The right side is a smooth function of $(t,w)$ on the open set of all $(t,w)\in\mathbb{R}\times\mathbb{R}^m$ with $(x_1+t(x-x_1),w)\in U$, so it is locally Lipschitz in $w$. By {prf:ref}`thm-uniqueness-locally-lipschitz-ode` the two solutions are equal, so $u(x)=v(x)$. Hence the set is open. Since $V$ is connected, it is empty or equal to $V$.
 :::
 
 (sec-frobenius-theorem-for-one-forms)=
@@ -293,6 +295,8 @@ manifold $L$, because its derivative on $L$ is $0$. So $L$ is a connected subset
 :::{prf:example} Distributions that are not involutive
 :label: ex-distributions-that-are-not-involutive
 
+The first example is a distribution, and the second is a system of differential equations.
+
 1. *A contact form.* On $\mathbb{R}^3$ let $\omega=dz-y\,dx$. The kernels are spanned by $X=(1,0,y)$ and $Y=(0,1,0)$, and $[X,Y]=(0,0,-1)$ is not in the kernel at any point. So no point belongs to an integral manifold, by {prf:ref}`prop-tests-for-involutive-distributions`(4). In terms of forms, $d\omega=dx\wedge dy$ and $\omega\wedge d\omega=dx\wedge dy\wedge dz$ has no zeros. Curves with velocities in the kernels are easy to find: if $x$ and $z$ are smooth functions of $t$ with $x'(t)\neq0$, then $y=z'/x'$ gives such a curve.
 1. *A system with one solution.* Let $u$ be a solution of $\partial_xu=u$, $\partial_yu=xu$ on an open subset of $\mathbb{R}^2$. Then $\partial_y\partial_xu=\partial_yu=xu$ and $\partial_x\partial_yu=u+x\,\partial_xu=u+xu$. So $u=0$. There are solutions with the initial value $u(x_0,y_0)=0$, but with no other initial value.
 :::
@@ -311,13 +315,15 @@ of a complete system form again a complete system, and that one can choose them 
 all brackets are zero, which is a case that Jacobi had treated (§§1–3, pp. 257–262 of
 {cite}`Clebsch1866`).
 
-Samelson describes the further history. In his long paper of 1877 Frobenius reviewed the earlier
-work and gave his own proof, with the bilinear form that is now called the exterior derivative of
-a one-form. He noted that Deahna had proved the theorem already in 1840, and Samelson concludes
-that the theorem is Deahna's (pp. 524–525 of {cite}`Samelson2001`). The paper of Frobenius was not
-available for this page. Élie Cartan gives the theorem of Frobenius in his book of 1922, with the
-conditions in {prf:ref}`thm-frobenius-for-one-forms`(b) and (d) and with a proof by induction on
-the number of variables (nos. 101 and 102, pp. 99–100 of {cite}`Cartan1922`).
+Samelson describes the further history. He is not certain that Clebsch succeeded in the reduction
+of the general case to that of Jacobi (p. 525 of {cite}`Samelson2001`). In his long paper of 1877
+Frobenius reviewed the earlier work and gave his own proof, with the bilinear form that is now
+called the exterior derivative of a one-form. He noted that Deahna had proved the theorem already
+in 1840, and Samelson concludes that the theorem is Deahna's (pp. 524–525 of
+{cite}`Samelson2001`). The paper of Frobenius was not available for this page. Élie Cartan gives
+the theorem of Frobenius in his book of 1922, with the conditions in
+{prf:ref}`thm-frobenius-for-one-forms`(b) and (d) and with a proof by induction on the number of
+variables (nos. 101 and 102, pp. 99–100 of {cite}`Cartan1922`).
 
 Lie and Engel prove for analytic coefficients that a complete system of $q$ linear equations
 $X_1f=\dots=X_qf=0$ in $n$ variables has $n-q$ independent solutions (Chapter 5, §24, Theorem 12
@@ -332,10 +338,10 @@ which the condition on brackets is not sufficient (3.18–3.25, pp. 24–29 of
 
 Spivak states the theorem on systems of differential equations for one initial value and leaves
 the necessity of the condition to the reader (Chapter 6, Theorem 1, p. 187 of {cite}`Spivak1999`).
-{prf:ref}`ex-distributions-that-are-not-involutive`(2), which was computed for this page, shows
-that solutions with all initial values near the given one are needed for it.
+Lee has the existence of solutions as an exercise (Proposition 19.29, pp. 512–513 of
+{cite}`Lee2013`). {prf:ref}`ex-distributions-that-are-not-involutive`(2), which was computed for
+this page, shows that solutions with all initial values near the given one are needed for it.
 
 % formalisation-note
 
-Mathlib has no distributions of planes at this commit. The theory is formalised in Tau Ceti by the Tau Ceti contributors. Involutive distributions are in `TauCeti/Geometry/Manifold/Distribution.lean`, flat charts in `FlatChart.lean` in the folder `TauCeti/Geometry/Manifold/Distribution`, and integral manifolds and leaves in its subfolder `IntegralManifold`. The condition for one-forms is in
-`Annihilator.lean` in the same folder. Systems of differential equations are treated in `TauCeti/Analysis/ODE/Frobenius.lean`. First integrals, integrating factors, and the description of the leaves of vector fields and submersions were not found in the two libraries.
+Mathlib has no distributions of planes at this commit. The theory is formalised in Tau Ceti by the Tau Ceti contributors. Involutive distributions are in `TauCeti/Geometry/Manifold/Distribution.lean`, and the folder `Distribution` next to this file contains flat charts in `FlatChart.lean`, the condition for one-forms in `Annihilator.lean`, the algebra of the first integrals in `BasicFunctions.lean`, and integral manifolds and leaves in the subfolder `IntegralManifold`. Systems of differential equations are treated in `TauCeti/Analysis/ODE/Frobenius.lean`. Foliations are in the folder `TauCeti/Geometry/Manifold/Foliation`, where `Flow.lean` shows that the flow of a tangent vector field moves points within the leaves. Integrating factors, the functions $H$ in {prf:ref}`cor-first-integrals-of-a-distribution`(2), and the description of the leaves of submersions were not found in the two libraries.

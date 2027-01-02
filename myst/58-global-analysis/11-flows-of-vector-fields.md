@@ -227,7 +227,7 @@ Let $X_1,\dots,X_k$ be vector fields on a smooth manifold $M$ of dimension $n$ w
    $$
    X_i|_U=\frac\partial{\partial x_i}\qquad\text{for }i=1,\dots,k.
    $$
-1. Let $S$ be an embedded submanifold of $M$ of dimension $n-k$ such that $p\in S$ and $T_pM$ is the direct sum of $T_pS$ and the span of $(X_1)_p,\dots,(X_k)_p$. Then the chart in (1) can be chosen such that moreover $S\cap U=\{q\in U:x_1(q)=\dots=x_k(q)=0\}$.
+1. Let $S$ be an embedded submanifold of $M$ of dimension $n-k$ such that $p\in S$ and the span of $(X_1)_p,\dots,(X_k)_p$ is a complement of $T_pS$ in $T_pM$. Then the chart in (1) can be chosen such that moreover $S\cap U=\{q\in U:x_1(q)=\dots=x_k(q)=0\}$.
 :::
 
 :::{prf:proof}
@@ -407,7 +407,7 @@ the vectors at a point and lets the flows of the fields act on it (p. 525 of
 {cite}`Samelson2001`). The proof of {prf:ref}`thm-commuting-fields-are-coordinate-fields` uses
 this idea, in the form in which Spivak (Chapter 5, Theorem 14 of {cite}`Spivak1999`) and Lee
 (Theorem 9.46 of {cite}`Lee2013`) present it. Lie and Engel also show that two one-term groups
-commute if and only if the bracket of their infinitesimal transformations is zero (§72, Satz 4, p.
+commute if and only if the bracket of their infinitesimal transformations is zero (§73, Satz 4, p.
 259 of {cite}`LieEngel1888`).
 
 The smoothness of the flow on its whole domain is proved by Lang for manifolds modelled on Banach
@@ -420,11 +420,13 @@ was introduced for all kinds of tensor fields at once. Its history is told on
 Lang states that the flows $\alpha$ and $\beta$ of two vector fields with bracket zero satisfy
 $\alpha_t\circ\beta_s=\beta_s\circ\alpha_t$ in the sense that the two sides have the same domain
 (Chapter V, Theorem 1.5, p. 120 of {cite}`Lang1999`), and Kriegl and Michor state the equation
-wherever both sides are defined (32.17 of {cite}`KrieglMichor1997`). Lee instead requires that one
-of the two sides is defined for all pairs of times in a product of two intervals that contain $0$
-(Theorem 9.44 of {cite}`Lee2013`). {prf:ref}`ex-commuting-fields-with-incomplete-flows`, which was
-computed for this page, shows that for vector fields that are not complete a condition of this
-kind is needed.
+wherever both sides are defined (32.17 of {cite}`KrieglMichor1997`). Lee remarks that both sides
+can be defined and different (p. 232 of {cite}`Lee2013`), and he gives an example on
+$\mathbb{R}^3$ without the third coordinate axis as an exercise (Problem 9-19 of {cite}`Lee2013`).
+In his theorem he requires that one of the two sides is defined for all pairs of times in a
+product of two intervals that contain $0$ (Theorem 9.44 of {cite}`Lee2013`).
+{prf:ref}`ex-commuting-fields-with-incomplete-flows`, which was computed for this page, shows that
+for vector fields that are not complete a condition of this kind is needed.
 
 Prasolov proves that on a connected manifold every point is taken to every other by a
 diffeomorphism that is isotopic to the identity (pp. 223–224 of {cite}`Prasolov2006`). Kriegl and
@@ -438,5 +440,4 @@ below.
 % formalisation-note
 
 Mathlib has integral curves but no flow of a vector field on a manifold at this commit. The theory of this page is formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Geometry/Manifold/Flow`: the domain, the smoothness, and the group law of the flow in `Basic.lean`, related vector fields in `Related.lean` and `Diffeomorph.lean`, the charts for commuting vector fields in `Straightening.lean`, and
-time-dependent vector fields in `TimeDependent.lean` and `Eulerian.lean`. The theorem on moving points is in `TauCeti/Geometry/Diffeomorphism/Diffeotopy/Homogeneity.lean` and `Configuration.lean`. The Lie derivative of a vector field along a flow and the commutation of flows were found there only for globally Lipschitz vector fields on a Banach space, in
-`TauCeti/Dynamics/Flow/LieBracket.lean`, and not for manifolds.
+time-dependent vector fields in `TimeDependent.lean` and `Eulerian.lean`. The theorem on moving points is in `TauCeti/Geometry/Diffeomorphism/Diffeotopy/Homogeneity.lean` and `Configuration.lean`. The Lie derivative of a vector field along a flow was found there only for globally Lipschitz vector fields on a Banach space, in `TauCeti/Dynamics/Flow/LieBracket.lean`. The commutation of flows is proved there for the same fields. On manifolds it is proved for Hamiltonian vector fields, in the file `CommutingFlow.lean` of the folder `TauCeti/Geometry/Symplectic/Hamiltonian`.

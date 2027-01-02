@@ -101,8 +101,8 @@ It remains to show that the results are smooth. For pullbacks this is {prf:ref}`
 
    $$
    \begin{aligned}
-   d\omega(X_0,\dots,X_k)={}&\sum_{i=0}^k(-1)^iX_i\bigl(\omega(X_0,\dots,\widehat{X_i},\dots,X_k)\bigr)\\
-   &+\sum_{i<j}(-1)^{i+j}\,\omega\bigl([X_i,X_j],X_0,\dots,\widehat{X_i},\dots,\widehat{X_j},\dots,X_k\bigr).
+   &d\omega(X_0,\dots,X_k)=\sum_{i=0}^k(-1)^iX_i\bigl(\omega(X_0,\dots,\widehat{X_i},\dots,X_k)\bigr)\\
+   &\quad+\sum_{i<j}(-1)^{i+j}\,\omega\bigl([X_i,X_j],X_0,\dots,\widehat{X_i},\dots,\widehat{X_j},\dots,X_k\bigr).
    \end{aligned}
    $$
 1. For all $q\ge0$ let $\delta\colon\Omega^q(M)\to\Omega^{q+1}(M)$ be maps that are linear over $\mathbb{R}$. If $\delta f=df$ and $\delta(\delta f)=0$ for all $f\in C^\infty(M)$, and if $\delta(\alpha\wedge\beta)=\delta\alpha\wedge\beta+(-1)^q\alpha\wedge\delta\beta$ for all $\alpha\in\Omega^q(M)$ and all forms $\beta$, then $\delta=d$.
@@ -230,6 +230,8 @@ The map $f$ *preserves* the orientations if these forms belong to the orientatio
 :::{prf:proposition} Orientations, forms without zeros, and atlases
 :label: prop-orientations-of-smooth-manifolds
 
+Let $M$ be a smooth manifold of dimension $n$.
+
 1. A form $\omega\in\Omega^n(M)$ without zeros defines the orientation $p\mapsto[\omega_p]$ of $M$. Every orientation of $M$ has this form. Two forms $\omega$ and $\omega'$ without zeros define the same orientation if and only if $\omega'=g\omega$ with a smooth function $g>0$. In particular $M$ is orientable if and only if there is an $n$-form without zeros on $M$.
 1. Let $n\ge1$. If $M$ is oriented, then every point of $M$ has a positive chart, and the transition maps $\tau$ between positive charts satisfy $\det D\tau>0$. Conversely, if $M$ has an atlas whose transition maps all satisfy $\det D\tau>0$, then there is exactly one orientation of $M$ for which the charts of the atlas are positive.
 1. Let $M$ be connected and not empty. If $o$ is an orientation of $M$, then $o$ and $-o$ are different, and $M$ has no other orientation.
@@ -355,7 +357,7 @@ Let $D$ be a domain with smooth boundary in $M$.
 
 (2) Let $(x_1,\dots,x_n)=\varphi$ be a boundary chart at $p$. By (1) and {prf:ref}`prop-tangent-space-submanifold` the space $T_p(\partial D)$ is the kernel of $dx_1$ at $p$. If $dx_1(v)>0$, then $v\notin T_p(\partial D)$, and the curve $c(t)=\varphi^{-1}(\varphi(p)+t\,d\varphi_p(v))$ for small $|t|$ has the property, because $x_1(c(t))=t\,dx_1(v)$. Conversely, let $c$ be a curve with the property. Then $x_1(c(t))\le0$ for $t\le0$ and $x_1(c(t))>0$ for small $t>0$. So the derivative $dx_1(v)$ of $x_1\circ c$ at $0$ is at least $0$. It is not $0$, since $v\notin T_p(\partial D)$. The condition on $c$ does not mention the chart.
 
-For the vector field let $(U_i)_{i\in J}$ be the domains of boundary charts $(x_1^i,\dots,x_n^i)$ that cover $\partial D$, and let $(f_i)_{i\in J}$ be a smooth partition of unity on $\partial D$ in $M$ that is subordinate to $(U_i)$. Let $V=\sum_if_i\frac\partial{\partial x_1^i}$. At $p\in\partial D$ let $(y_1,\dots,y_n)$ be a boundary chart. Then $dy_1(V_p)=\sum_if_i(p)\,dy_1\bigl(\frac\partial{\partial x_1^i}\big|_p\bigr)$. The numbers $dy_1\bigl(\frac\partial{\partial x_1^i}\big|_p\bigr)$ with $p\in U_i$ are positive by the first part, and the coefficients $f_i(p)\ge0$ have the sum $1$. So $dy_1(V_p)>0$.
+For the vector field we choose boundary charts $(x_1^i,\dots,x_n^i)$ for $i\in J$ whose domains $U_i$ cover $\partial D$. Let $(f_i)_{i\in J}$ be a smooth partition of unity on $\partial D$ in $M$ that is subordinate to $(U_i)$. Let $V=\sum_if_i\frac\partial{\partial x_1^i}$. At $p\in\partial D$ let $(y_1,\dots,y_n)$ be a boundary chart. Then $dy_1(V_p)=\sum_if_i(p)\,dy_1\bigl(\frac\partial{\partial x_1^i}\big|_p\bigr)$. The numbers $dy_1\bigl(\frac\partial{\partial x_1^i}\big|_p\bigr)$ with $p\in U_i$ are positive by the first part, and the coefficients $f_i(p)\ge0$ have the sum $1$. So $dy_1(V_p)>0$.
 
 (3) The set $D_f$ is closed. If $f(p)<0$, then $p$ has the property (a). Let $f(p)=0$. Then $p$ is a regular point of $f\colon M\to\mathbb{R}$, and by {prf:ref}`cor-local-form-submersion` there is a chart $(x_1,\dots,x_n)$ at $p$ on an open set $U$ with $x_1=f|_U$. This is a boundary chart. So $D_f$ is a domain with smooth boundary. The points with $f(p)<0$ are interior points, so they do not belong to $\partial D_f$ by (1). The last assertion holds because $dx_1=df$ on $U$.
 
@@ -474,7 +476,7 @@ We have $d\mu=0$, so $L_X\mu=d(\iota_X\mu)$ by {prf:ref}`thm-cartan-formula`(2).
 
 (3) By {prf:ref}`cor-tensor-fields-invariant-under-a-flow` the first condition is equivalent to $L_X\mu=0$.
 
-(4) Let $p\in\partial D$ and $v_2,\dots,v_n\in T_p(\partial D)$. The vector $F(p)-\langle F(p),\nu(p)\rangle\nu(p)$ belongs to $T_p(\partial D)$, which has dimension $n-1$. So
+(4) Let $p\in\partial D$ and $v_2,\dots,v_n\in T_p(\partial D)$. The difference of $F(p)$ and $\langle F(p),\nu(p)\rangle\,\nu(p)$ belongs to $T_p(\partial D)$, which has dimension $n-1$. So
 
 $$
 (\iota_F\mu)(v_2,\dots,v_n)=\det(F(p),v_2,\dots,v_n)=\langle F(p),\nu(p)\rangle\det(\nu(p),v_2,\dots,v_n).
@@ -574,13 +576,19 @@ regular domains. The argument with an orientation form in the proof of
 16-4, p. 435 of {cite}`Lee2013`). Lee computes the integral of
 {prf:ref}`ex-forms-on-spheres-and-projective-spaces` with the volume form of the sphere (Problem
 16-9 of {cite}`Lee2013`), and he obtains the orientability of the projective spaces from covering
-maps (Example 15.37 of {cite}`Lee2013`). The sign of the symplectic form of the cotangent bundle
-is that of Lee (Proposition 22.11 of {cite}`Lee2013`).
+maps (Example 15.37 of {cite}`Lee2013`) and an exercise on the map $x\mapsto-x$ of the sphere
+(Problem 15-3 of {cite}`Lee2013`). The sign of the symplectic form of the cotangent bundle is that
+of Lee (Proposition 22.11 of {cite}`Lee2013`).
 
 % formalisation-note
 
-Mathlib contains differential forms on normed spaces, and no differential forms on manifolds were found in it. In Tau Ceti, by the Tau Ceti contributors, forms on manifolds with boundary or corners are in the folder
-`TauCeti/Geometry/Manifold/DifferentialForm`. The exterior derivative is in `ExtDeriv.lean`, its rules are in `Squared.lean`, `Naturality.lean`, `VectorField.lean`, and `Wedge/Leibniz.lean`, and Cartan's formula is in `LieDeriv.lean`. Orientations are in the folder `TauCeti/Geometry/Manifold/Orientation`, and the boundary orientation is in
-`TauCeti/Geometry/Manifold/Boundary/InducedOrientation.lean`. The integral of a form and the theorem of Stokes for manifolds with boundary are in the subfolder `Integration`, in the files `TopForm.lean` and `Stokes.lean`. The symplectic form of the cotangent bundle is in `TauCeti/Geometry/Symplectic/Cotangent/Bundle/Liouville.lean`.
+Mathlib contains differential forms on normed spaces. For manifolds it has the smooth bundle of alternating maps, whose sections are the differential forms, in the file `ContinuousAlternatingMap.lean` of the folder `Mathlib/Geometry/Manifold/VectorBundle`, but no exterior derivative of such sections was found in it. In Tau Ceti, by the Tau Ceti contributors, forms on manifolds with boundary or corners are in the folder
+`TauCeti/Geometry/Manifold/DifferentialForm`. The exterior derivative is in `ExtDeriv.lean`. Its rules are in the files `Squared.lean`, `Naturality.lean`, and `VectorField.lean` and, for products, in `Wedge/Leibniz.lean`. Cartan's formula is in `LieDeriv.lean`. Orientations are in the folder `Orientation` of `TauCeti/Geometry/Manifold`, and the orientation of the boundary is in `Boundary/InducedOrientation.lean` there. The integral of a form and the theorem of Stokes for manifolds with boundary are in the subfolder `Integration`, in the files `TopForm.lean` and `Stokes.lean`. The symplectic form of the cotangent bundle is in the file `Liouville.lean` of the folder `TauCeti/Geometry/Symplectic/Cotangent/Bundle`.
 
-The characterisation of the exterior derivative by its rules, items (4) to (6) of {prf:ref}`thm-cartan-formula`, integrals over Borel sets, and {prf:ref}`thm-no-smooth-retraction-onto-the-boundary` were not found in the two libraries. In Tau Ceti domains appear as manifolds with boundary, and not as subsets of a manifold.
+The following were not found in the two libraries: the characterisation of the exterior derivative
+by its rules, the product rule for $L_X$, items (4) and (5) of {prf:ref}`thm-cartan-formula`, and
+integrals over Borel sets as a separate notion. Item (6) of that theorem is there as a consequence
+of the homotopy invariance of de Rham cohomology. Of
+{prf:ref}`thm-no-smooth-retraction-onto-the-boundary` only the case of a ball was found, for
+continuous maps. In Tau Ceti domains appear as manifolds with boundary, and only the sets on which
+a function is at most equal to a regular value are treated as subsets of a manifold.

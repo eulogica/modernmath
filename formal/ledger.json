@@ -11085,6 +11085,7 @@
   "kind": "def",
   "line": 52,
   "labels": [
+   "prop:components-of-a-tensor",
    "prop:multilinear-maps-on-bases"
   ],
   "sha256": null,
@@ -11098,6 +11099,7 @@
   "kind": "theorem",
   "line": 71,
   "labels": [
+   "prop:components-of-a-tensor",
    "prop:multilinear-maps-on-bases"
   ],
   "sha256": null,
@@ -74913,6 +74915,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CovariantDerivative.ContMDiffCovariantDerivative.finiteAffineCombination",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+  "kind": "lemma",
+  "line": 472,
+  "labels": [
+   "thm:existence-of-connections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CovariantDerivative.IsLeviCivitaConnection",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
@@ -117957,6 +117972,19 @@
   "line": 188,
   "labels": [
    "prop:local-form-of-a-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCovariantDerivativeOn.difference_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+  "kind": "lemma",
+  "line": 346,
+  "labels": [
+   "thm:existence-of-connections"
   ],
   "sha256": null,
   "group": 2,
@@ -291662,6 +291690,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AddCircle.pathIntegral_timeForm_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/AddCircle.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "ex:tensor-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddCircle.range_nsmul_coe_rat",
   "source": "tauceti",
   "file": "TauCeti/Algebra/AddCircle.lean",
@@ -291722,6 +291763,32 @@
   "line": 348,
   "labels": [
    "prop:signed-zeta-function-in-dimension-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.timeForm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/AddCircle.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "ex:tensor-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.timeForm_notMem_exactForms",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DeRham/AddCircle.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "ex:tensor-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -297689,6 +297756,7 @@
   "kind": "theorem",
   "line": 102,
   "labels": [
+   "cor:first-integrals-of-a-distribution",
    "prop:leaves-of-vector-fields-and-submersions"
   ],
   "sha256": null,
@@ -297742,6 +297810,19 @@
   "line": 140,
   "labels": [
    "thm:smooth-bundle-metrics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContMDiffCovariantDerivativeOn.sectionProdMap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CauchyRiemann/Constructions.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "prop:induced-connections"
   ],
   "sha256": null,
   "group": 2,
@@ -297871,6 +297952,8 @@
   "kind": "def",
   "line": 956,
   "labels": [
+   "prop:forms-on-manifolds-in-charts",
+   "thm:tensor-fields-as-multilinear-maps",
    "thm:tensoriality"
   ],
   "sha256": null,
@@ -302575,6 +302658,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CovariantDerivative.ContMDiffCovariantDerivative.projected",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Projected.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "prop:metric-connections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CovariantDerivative.HasConstantSectionalCurvature",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Sectional/Basic.lean",
@@ -302615,6 +302711,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CovariantDerivative.IsLeviCivitaConnection.inner_alongCurve_eq_inner",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongCurve/Immersion.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:levi-civita-connection-of-a-submanifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.IsLeviCivitaConnection.inner_apply_eq_inner_alongMap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Immersion/InducedConnection.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "thm:levi-civita-connection-of-a-submanifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CovariantDerivative.IsLeviCivitaConnection.inner_apply_eq_inner_mvfderiv",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Immersion.lean",
@@ -302622,6 +302744,32 @@
   "line": 65,
   "labels": [
    "thm:levi-civita-connection-of-a-submanifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.IsMetricCompatible.addOneForm_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Metric/Affine.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:metric-connections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.IsMetricCompatible.eq_of_alongCurve_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongCurve/Metric.lean",
+  "kind": "theorem",
+  "line": 578,
+  "labels": [
+   "thm:parallel-transport"
   ],
   "sha256": null,
   "group": 2,
@@ -302649,6 +302797,19 @@
   "line": 102,
   "labels": [
    "prop:curvature-tensor-symmetries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.IsMetricCompatible.inner_eq_of_alongCurve_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongCurve/Metric.lean",
+  "kind": "theorem",
+  "line": 554,
+  "labels": [
+   "prop:metric-connections"
   ],
   "sha256": null,
   "group": 2,
@@ -302694,11 +302855,24 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "CovariantDerivative.alongCurve",
+  "decl": "CovariantDerivative.IsTorsionFree",
   "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongCurve/Basic.lean",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Torsion.lean",
   "kind": "def",
-  "line": 184,
+  "line": 42,
+  "labels": [
+   "def:torsion-of-a-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.alongMap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongMap/Basic.lean",
+  "kind": "def",
+  "line": 61,
   "labels": [
    "thm:covariant-derivative-along-a-curve"
   ],
@@ -302707,37 +302881,11 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "CovariantDerivative.alongCurve_add",
+  "decl": "CovariantDerivative.alongMap_add",
   "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongCurve/Basic.lean",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongMap/Basic.lean",
   "kind": "theorem",
-  "line": 226,
-  "labels": [
-   "thm:covariant-derivative-along-a-curve"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "CovariantDerivative.alongCurve_comp",
-  "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongCurve/Basic.lean",
-  "kind": "theorem",
-  "line": 524,
-  "labels": [
-   "thm:covariant-derivative-along-a-curve"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "CovariantDerivative.alongCurve_smul",
-  "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongCurve/Basic.lean",
-  "kind": "theorem",
-  "line": 292,
+  "line": 83,
   "labels": [
    "thm:covariant-derivative-along-a-curve"
   ],
@@ -302759,6 +302907,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CovariantDerivative.alongMap_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongMap/Basic.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:covariant-derivative-along-a-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.alongMap_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongMap/Basic.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:covariant-derivative-along-a-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CovariantDerivative.alongMap_mfderiv_sub_alongMap_mfderiv",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongMap/Torsion.lean",
@@ -302766,6 +302940,32 @@
   "line": 82,
   "labels": [
    "prop:rules-for-the-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.alongMap_pullback",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongMap/Basic.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "thm:covariant-derivative-along-a-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.alongMap_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/AlongMap/Basic.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:covariant-derivative-along-a-curve"
   ],
   "sha256": null,
   "group": 2,
@@ -302906,6 +303106,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CovariantDerivative.curvatureTensor_eq_zero_of_forall_exists_parallel",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Flat.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:flat-connections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CovariantDerivative.curvatureTensor_hom_apply",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Hom.lean",
@@ -302926,19 +303139,6 @@
   "line": 402,
   "labels": [
    "prop:induced-connections"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "CovariantDerivative.eventually_curvatureTensor_eq_zero_iff_forall_exists_parallel",
-  "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Flat.lean",
-  "kind": "theorem",
-  "line": 452,
-  "labels": [
-   "thm:flat-connections"
   ],
   "sha256": null,
   "group": 2,
@@ -302971,11 +303171,50 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "CovariantDerivative.exists_isLocalFrameOn_parallel",
+  "decl": "CovariantDerivative.exists_contMDiff_apply_eq_and_eventually_cov_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Flat.lean",
   "kind": "theorem",
-  "line": 421,
+  "line": 400,
+  "labels": [
+   "thm:flat-connections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.exteriorCovDerivOne_tangentIdentity_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Exterior/One.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "prop:rules-for-the-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.exteriorCovariantDerivativeTwo_curvatureForm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Exterior/Two.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "prop:second-bianchi-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.forall_curvatureTensor_eq_zero_iff_exists_isLocalFrameOn_parallel",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Flat.lean",
+  "kind": "theorem",
+  "line": 483,
   "labels": [
    "thm:flat-connections"
   ],
@@ -303017,6 +303256,32 @@
   "line": 194,
   "labels": [
    "prop:induced-connections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.isTorsionFree_iff_torsion_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Torsion.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "def:torsion-of-a-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.projected_apply_of_apply_eq_self",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Projected.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:metric-connections"
   ],
   "sha256": null,
   "group": 2,
@@ -304059,6 +304324,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Diffeomorph.cotangent",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Diffeomorph/Cotangent.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "prop:tautological-one-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Diffeomorph.exists_diffeotopy_final_eq_or_final_eq_comp_neg",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Diffeomorphism/Diffeotopy/AddCircle.lean",
@@ -304118,6 +304396,19 @@
   "line": 118,
   "labels": [
    "prop:flows-of-related-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Diffeomorph.mpullback_cotangent_liouvilleForm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Cotangent/Bundle/Lift.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:tautological-one-form"
   ],
   "sha256": null,
   "group": 2,
@@ -307210,6 +307501,7 @@
   "kind": "theorem",
   "line": 136,
   "labels": [
+   "prop:local-flows-and-generators",
    "prop:smooth-global-flows",
    "thm:complete-fields-and-smooth-flows"
   ],
@@ -313798,6 +314090,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsLocalDiffeomorphAt.isOrientationPreservingAt_or_isOrientationReversingAt",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/Preserving.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsLocalDiffeomorphOn.contMDiffOn_invFunOn",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/LocalDiffeomorph/Injective.lean",
@@ -314236,6 +314541,19 @@
   "line": 132,
   "labels": [
    "thm:method-of-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsPreconnected.isOrientationPreservingAt_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/Pullback.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
   ],
   "sha256": null,
   "group": 2,
@@ -344640,19 +344958,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.CotangentBundle.mpullback_liouvilleForm_apply_of_proj_apply_eq",
-  "source": "tauceti",
-  "file": "TauCeti/Geometry/Symplectic/Cotangent/Bundle/Liouville.lean",
-  "kind": "theorem",
-  "line": 240,
-  "labels": [
-   "prop:tautological-one-form"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.CotangentBundle.symplecticForm",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Symplectic/Cotangent/Bundle/Liouville.lean",
@@ -345065,6 +345370,19 @@
   "line": 102,
   "labels": [
    "def:isotopy-of-diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Diffeotopy.mpullback_final_sub_mem_exactForms",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DeRham/Diffeotopy.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:cartan-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -346045,6 +346363,19 @@
   "line": 247,
   "labels": [
    "ex:aubin-lions-hypotheses"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.CommutingFlow.not_forall_flowOf_flowOf_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Geometry/Symplectic/CommutingFlow.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "ex:commuting-fields-with-incomplete-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -347319,6 +347650,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Foliation.IsFoliationChart",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Foliation/Chart.lean",
+  "kind": "structure",
+  "line": 86,
+  "labels": [
+   "def:distribution-of-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Foliation.SameLeaf",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Foliation/Leaf.lean",
@@ -347332,6 +347676,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Foliation.flowOf_mem_leaf",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Foliation/Flow.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:leaves-of-vector-fields-and-submersions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Foliation.leaf",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Foliation/Leaf.lean",
@@ -347339,6 +347696,19 @@
   "line": 101,
   "labels": [
    "thm:leaves-of-a-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Foliation.leaf_ofSubmodule",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Foliation/Leaf.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "ex:involutive-distributions"
   ],
   "sha256": null,
   "group": 2,
@@ -357249,8 +357619,7 @@
   "kind": "def",
   "line": 77,
   "labels": [
-   "def:integral-curve-manifold",
-   "thm:flow-of-a-vector-field"
+   "def:integral-curve-manifold"
   ],
   "sha256": null,
   "group": 2,
@@ -359309,6 +359678,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsIntegralManifold.exists_diffeomorph_of_range_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Overlap.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:leaves-of-a-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIntegralManifold.isOpen_preimage_image",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Overlap.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:leaves-of-a-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsIntegrallyClosed.of_faithfullyFlat",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Flat/IntegrallyClosed.lean",
@@ -359388,25 +359783,13 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.IsInvolutiveDistribution.exists_diffeomorph_leaf_of_maximal",
-  "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean",
-  "kind": "theorem",
-  "line": 430,
-  "labels": [
-   "thm:leaves-of-a-distribution"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.IsInvolutiveDistribution.exists_flatChart",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Distribution/FlatChart.lean",
   "kind": "theorem",
   "line": 201,
   "labels": [
+   "cor:first-integrals-of-a-distribution",
    "thm:frobenius-integrability"
   ],
   "sha256": null,
@@ -359458,6 +359841,19 @@
   "file": "TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean",
   "kind": "theorem",
   "line": 321,
+  "labels": [
+   "thm:leaves-of-a-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsInvolutiveDistribution.range_subset_leaf_of_isHorizontalMap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean",
+  "kind": "theorem",
+  "line": 278,
   "labels": [
    "thm:leaves-of-a-distribution"
   ],
@@ -360960,6 +361356,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsOrientedAtlas.orientation",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/Atlas.lean",
+  "kind": "def",
+  "line": 175,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsOrientedAtlas.orientation_spec",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/Atlas.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsOutwardPointing",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Boundary/Orientation.lean",
@@ -361321,6 +361743,19 @@
   "line": 174,
   "labels": [
    "def:adapted-chart"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsSmoothForm.integrableTopForm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/Regularity.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:integral-of-a-form"
   ],
   "sha256": null,
   "group": 2,
@@ -362408,11 +362843,37 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.Manifold.IsKillingField.norm_variationField_eq",
+  "decl": "TauCeti.Manifold.IsKillingField.add",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Killing/Basic.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:killing-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.IsKillingField.const_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Killing/Basic.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:killing-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.IsKillingField.inner_mfderiv_flowOf",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Killing/Flow.lean",
   "kind": "theorem",
-  "line": 68,
+  "line": 148,
   "labels": [
    "prop:killing-fields"
   ],
@@ -362426,6 +362887,19 @@
   "file": "TauCeti/Geometry/Manifold/Orientation/Basic.lean",
   "kind": "def",
   "line": 41,
+  "labels": [
+   "def:orientation-of-a-smooth-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.Orientation.IsOrientationPreservingAt",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/Preserving.lean",
+  "kind": "def",
+  "line": 86,
   "labels": [
    "def:orientation-of-a-smooth-manifold"
   ],
@@ -362454,6 +362928,84 @@
   "line": 86,
   "labels": [
    "ex:euler-characteristics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.Orientation.exists_ofTopForm_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/TopForm/Existence.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.Orientation.neg",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/Basic.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "def:orientation-of-a-smooth-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.Orientation.neg_ne_self",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/Basic.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.Orientation.ofTopForm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/TopForm.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.Orientation.ofTopForm_eq_of_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/TopForm.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.Orientation.pullback",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/Pullback.lean",
+  "kind": "def",
+  "line": 167,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
   ],
   "sha256": null,
   "group": 2,
@@ -362577,6 +363129,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Manifold.christoffelSymbol",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LocalFrame.lean",
+  "kind": "def",
+  "line": 647,
+  "labels": [
+   "prop:local-form-of-a-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.christoffelSymbol_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Coordinate/Frame.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:rules-for-the-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Manifold.conformalConnectionTensor_exp_two_mul_apply",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Conformal.lean",
@@ -362597,6 +363175,19 @@
   "line": 90,
   "labels": [
    "thm:tangent-bundle-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.contMDiffOn_continuousMultilinearMap_of_localFrame",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/ContinuousMultilinearMap/LocalFrame.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:bundle-of-tensors"
   ],
   "sha256": null,
   "group": 2,
@@ -362650,6 +363241,19 @@
   "line": 409,
   "labels": [
    "prop:hyperbolic-levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.covariantDerivative_localFrame_eq_sum_christoffelSymbol",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LocalFrame.lean",
+  "kind": "theorem",
+  "line": 664,
+  "labels": [
+   "prop:local-form-of-a-connection"
   ],
   "sha256": null,
   "group": 2,
@@ -362855,11 +363459,37 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Manifold.isCovariantDerivativeOn_frameCovariantDerivative",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LocalFrame.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:local-form-of-a-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Manifold.isKillingField_of_eventually_norm_mfderiv_flowOf",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Killing/Converse.lean",
   "kind": "theorem",
   "line": 125,
+  "labels": [
+   "prop:killing-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.isKillingField_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Killing/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
   "labels": [
    "prop:killing-fields"
   ],
@@ -374377,6 +375007,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.RealProjectiveSpace.nonempty_homologicalOrientation_projectivization_iff",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cellular/RealProjective/Orientation.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "ex:forms-on-spheres-and-projective-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.RealProjectiveSpace.not_orientable_projectivization_of_even",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cellular/RealProjective/Orientation.lean",
@@ -375764,6 +376407,32 @@
   "line": 197,
   "labels": [
    "def:differential-forms-on-a-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RoughForm.interior_smul_field",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Interior.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "prop:forms-on-manifolds-in-charts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RoughForm.interior_swap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Interior.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "prop:forms-on-manifolds-in-charts"
   ],
   "sha256": null,
   "group": 2,
@@ -378079,6 +378748,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SmoothForm.eq_zero_of_finrank_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Smooth.lean",
+  "kind": "theorem",
+  "line": 856,
+  "labels": [
+   "prop:forms-on-manifolds-in-charts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SmoothForm.mextDeriv_apply_vectorField",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/DifferentialForm/VectorField.lean",
@@ -378112,6 +378794,33 @@
   "line": 51,
   "labels": [
    "thm:cartan-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothForm.mlieDerivForm_eq_mextDeriv_interior",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/LieDeriv.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "thm:rules-for-lie-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothForm.mlieDerivForm_mem_smoothBundleForms",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/LieDeriv.lean",
+  "kind": "theorem",
+  "line": 417,
+  "labels": [
+   "thm:cartan-formula",
+   "thm:rules-for-lie-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -378405,11 +379114,50 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.SmoothTwoForm.IsHamiltonianVectorField.unique",
+  "decl": "TauCeti.SmoothTwoForm.IsNondegenerate.contMDiff_hamiltonianVectorField",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Manifold.lean",
   "kind": "theorem",
-  "line": 252,
+  "line": 597,
+  "labels": [
+   "prop:symplectic-form-on-the-cotangent-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsNondegenerate.isHamiltonianVectorField_iff_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Manifold.lean",
+  "kind": "theorem",
+  "line": 590,
+  "labels": [
+   "prop:symplectic-form-on-the-cotangent-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsNondegenerate.volumeForm_apply_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Manifold/Volume.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:symplectic-form-on-the-cotangent-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsNondegenerate.volumeOrientation",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Manifold/Volume.lean",
+  "kind": "def",
+  "line": 166,
   "labels": [
    "prop:symplectic-form-on-the-cotangent-bundle"
   ],
@@ -378425,6 +379173,32 @@
   "line": 556,
   "labels": [
    "thm:commuting-flows-on-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsSymplectic.flowOf_flowOf_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CommutingFlow.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "thm:commuting-vector-fields-and-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.wedgePow_eq_factorial_smul_volumeForm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Manifold/Volume.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:symplectic-form-on-the-cotangent-bundle"
   ],
   "sha256": null,
   "group": 2,
@@ -387395,6 +388169,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.basicFunctions",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Distribution/BasicFunctions.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "cor:first-integrals-of-a-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.besselKernel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
@@ -387829,6 +388616,19 @@
   "file": "TauCeti/Geometry/Manifold/Boundary/InducedOrientation.lean",
   "kind": "def",
   "line": 123,
+  "labels": [
+   "prop:boundary-of-a-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.boundaryOrientation_scalarRegularSublevel_spec",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/RegularValue/Scalar/Orientation.lean",
+  "kind": "theorem",
+  "line": 196,
   "labels": [
    "prop:boundary-of-a-domain"
   ],
@@ -388317,6 +389117,19 @@
   "line": 59,
   "labels": [
    "def:riemannian-volume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.chartVolumeDensity_mul_divergence",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Divergence.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:divergence-for-a-volume-form"
   ],
   "sha256": null,
   "group": 2,
@@ -389559,6 +390372,59 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.connectionCovariantDerivative",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/YangMills/GaugeIdentities.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "prop:second-bianchi-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.connectionCurvature",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/YangMills/GaugeIdentities.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "prop:curvature-is-a-two-form",
+   "prop:second-bianchi-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.connectionCurvature_bianchi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/YangMills/GaugeIdentities.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "prop:second-bianchi-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.connectionCurvature_gaugeAction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/YangMills/GaugeIdentities.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "prop:curvature-is-a-two-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.constantCompositum",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/GeometricDegree.lean",
@@ -389811,11 +390677,11 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.contMDiffOn_timeDependentFlowOf",
+  "decl": "TauCeti.contMDiffOn_timeDependentFlowOn",
   "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent.lean",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
   "kind": "theorem",
-  "line": 576,
+  "line": 269,
   "labels": [
    "thm:flow-of-a-time-dependent-field"
   ],
@@ -391337,6 +392203,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.deRhamCohomology.map_eq_of_homotopy",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DeRham/HomotopyInvariance.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "thm:cartan-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.deRhamCohomology.puncturedSpaceEquivSphere",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/DeRham/Punctured.lean",
@@ -391856,6 +392735,19 @@
   "line": 181,
   "labels": [
    "thm:evolution-maps-bi-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.distributionLeviForm_apply_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Distribution/Levi.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "prop:tests-for-involutive-distributions"
   ],
   "sha256": null,
   "group": 2,
@@ -393288,7 +394180,8 @@
   "kind": "theorem",
   "line": 155,
   "labels": [
-   "cor:commutation-near-a-point"
+   "cor:commutation-near-a-point",
+   "thm:commuting-vector-fields-and-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -393407,7 +394300,8 @@
   "kind": "def",
   "line": 109,
   "labels": [
-   "def:closed-exact-forms"
+   "def:closed-exact-forms",
+   "def:curve-integral-on-a-manifold"
   ],
   "sha256": null,
   "group": 2,
@@ -396833,6 +397727,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.flowOf_dilation",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "ex:flows-and-straightening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.flowOf_eq_self_of_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Flow/RestPoint.lean",
@@ -396865,7 +397772,21 @@
   "kind": "theorem",
   "line": 135,
   "labels": [
+   "ex:flows-and-straightening",
    "ex:vector-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.flowOf_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:flow-of-a-vector-field"
   ],
   "sha256": null,
   "group": 2,
@@ -396931,6 +397852,19 @@
   "line": 188,
   "labels": [
    "thm:dirichlet-problem-barriers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.forall_mpullback_flowOf_apply_eq_self_iff_of_mlieDerivForm_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Flow.lean",
+  "kind": "theorem",
+  "line": 409,
+  "labels": [
+   "prop:divergence-for-a-volume-form"
   ],
   "sha256": null,
   "group": 2,
@@ -397192,6 +398126,19 @@
   "line": 215,
   "labels": [
    "thm:stirling-surjections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.gaugeAction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/YangMills/GaugeIdentities.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "prop:curvature-is-a-two-form"
   ],
   "sha256": null,
   "group": 2,
@@ -397568,6 +398515,7 @@
   "kind": "theorem",
   "line": 57,
   "labels": [
+   "prop:local-flows-and-generators",
    "thm:complete-fields-and-smooth-flows"
   ],
   "sha256": null,
@@ -398513,6 +399461,7 @@
   "kind": "theorem",
   "line": 314,
   "labels": [
+   "cor:tensor-fields-invariant-under-a-flow",
    "def:lie-derivative-of-a-tensor-field"
   ],
   "sha256": null,
@@ -398862,11 +399811,11 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.hasMFDerivAt_timeDependentFlowOf",
+  "decl": "TauCeti.hasMFDerivAt_timeDependentFlowOn",
   "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent.lean",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
   "kind": "theorem",
-  "line": 380,
+  "line": 300,
   "labels": [
    "thm:flow-of-a-time-dependent-field"
   ],
@@ -400262,6 +401211,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integralTopForm_add",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/Regularity.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:integral-of-a-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integralTopForm_eq_chartIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/TopForm.lean",
+  "kind": "theorem",
+  "line": 692,
+  "labels": [
+   "thm:integral-of-a-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integralTopForm_eq_sum_disjointed_chart_integrals",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/TopForm.lean",
+  "kind": "theorem",
+  "line": 524,
+  "labels": [
+   "thm:integral-of-a-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integralTopForm_eq_zero_of_mem_exactForms",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DeRham/PoincarePairing/Basic.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "cor:consequences-of-stokes-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.integralTopForm_mextDeriv",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/Stokes.lean",
@@ -400289,11 +401290,51 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integralTopForm_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/TopForm.lean",
+  "kind": "theorem",
+  "line": 581,
+  "labels": [
+   "thm:integral-of-a-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.integralTopForm_ofTopForm_pos",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/Positivity.lean",
   "kind": "theorem",
   "line": 218,
+  "labels": [
+   "cor:consequences-of-stokes-theorem",
+   "thm:integral-of-a-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integralTopForm_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/Positivity.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "thm:integral-of-a-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integralTopForm_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/TopForm.lean",
+  "kind": "theorem",
+  "line": 624,
   "labels": [
    "thm:integral-of-a-form"
   ],
@@ -400385,6 +401426,19 @@
   "file": "TauCeti/Geometry/Manifold/Riemannian/DivergenceTheorem/Boundary.lean",
   "kind": "theorem",
   "line": 335,
+  "labels": [
+   "prop:divergence-for-a-volume-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integral_divergence_eq_integralTopForm_boundaryRestriction",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeForm/Divergence/Stokes.lean",
+  "kind": "theorem",
+  "line": 62,
   "labels": [
    "prop:divergence-for-a-volume-form"
   ],
@@ -401477,12 +402531,26 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isCompleteVectorField_dilation",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "ex:flows-and-straightening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isCompleteVectorField_generator",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Generator/GlobalFlow.lean",
   "kind": "theorem",
   "line": 33,
   "labels": [
+   "prop:local-flows-and-generators",
    "prop:smooth-global-flows",
    "thm:complete-fields-and-smooth-flows"
   ],
@@ -401498,6 +402566,19 @@
   "line": 135,
   "labels": [
    "def:integral-curve-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isCompleteVectorField_iff_maximalIntegralCurveInterval",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Complete.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:flow-of-a-vector-field"
   ],
   "sha256": null,
   "group": 2,
@@ -401543,6 +402624,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isCompleteVectorField_planarRotation",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "ex:flows-and-straightening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isCompleteVectorField_timeDependentSuspensionField",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/Complete.lean",
@@ -401576,6 +402670,19 @@
   "line": 212,
   "labels": [
    "ex:rooms-and-passages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isContMDiffDistribution_span_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Distribution.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:leaves-of-vector-fields-and-submersions"
   ],
   "sha256": null,
   "group": 2,
@@ -402342,6 +403449,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isInvolutiveDistribution_const",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Distribution.lean",
+  "kind": "theorem",
+  "line": 481,
+  "labels": [
+   "ex:involutive-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isInvolutiveDistribution_graphDistribution_iff_forall_exists",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Distribution/Graph.lean",
@@ -402349,6 +403469,19 @@
   "line": 259,
   "labels": [
    "thm:overdetermined-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isInvolutiveDistribution_iff_distributionLeviForm_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Distribution/Levi.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "prop:tests-for-involutive-distributions"
   ],
   "sha256": null,
   "group": 2,
@@ -402779,6 +403912,19 @@
   "line": 177,
   "labels": [
    "prop:twist-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isLocalDiffeomorph_globalFlow_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/FlowOut.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "cor:straightening-on-manifolds"
   ],
   "sha256": null,
   "group": 2,
@@ -403350,11 +404496,11 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.isOpen_timeDependentFlowDomain",
+  "decl": "TauCeti.isOpen_timeDependentFlowDomainOn",
   "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent.lean",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
   "kind": "theorem",
-  "line": 520,
+  "line": 260,
   "labels": [
    "thm:flow-of-a-time-dependent-field"
   ],
@@ -403493,12 +404639,39 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isOrientedAtlas_setOf_isOrientationPreservingAt",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/Atlas.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isOutwardPointing_iff_mvfderiv_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Boundary/Orientation.lean",
+  "kind": "theorem",
+  "line": 558,
+  "labels": [
+   "prop:boundary-of-a-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isOutwardPointing_scalarRegularSublevel_iff_mfderiv",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/RegularValue/Scalar/Outward.lean",
   "kind": "theorem",
   "line": 103,
   "labels": [
+   "prop:boundary-of-a-domain",
    "prop:unit-normal-fields"
   ],
   "sha256": null,
@@ -407196,6 +408369,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mem_closedForms_of_finrank_le",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DeRham/Basic.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "cor:consequences-of-stokes-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mem_complexProjectiveZeroLocus_iff_eval_affineChart",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Projectivization/ZeroLocus.lean",
@@ -407287,6 +408473,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mem_exactForms_one_iff_forall_loop_pathIntegral_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DeRham/PathIntegral.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:curve-integrals-on-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mem_extremePoints_polyhedron_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convex/Polyhedron/Extreme.lean",
@@ -407334,6 +408533,19 @@
   "labels": [
    "thm:flow-of-a-vector-field",
    "thm:maximal-integral-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_flowDomain_of_mem_timeDependentFlowDomain_const",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/Related.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:flow-of-a-vector-field"
   ],
   "sha256": null,
   "group": 2,
@@ -407604,11 +408816,24 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.mem_timeDependentFlowDomain_of_hasMFDerivAt",
+  "decl": "TauCeti.mem_timeDependentFlowDomainOn_of_hasMFDerivAt",
   "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent.lean",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
   "kind": "theorem",
-  "line": 242,
+  "line": 241,
+  "labels": [
+   "thm:flow-of-a-time-dependent-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_timeDependentFlowDomainOn_self",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
+  "kind": "theorem",
+  "line": 292,
   "labels": [
    "thm:flow-of-a-time-dependent-field"
   ],
@@ -407749,6 +408974,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mextDeriv_interior_riemannianVolumeForm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeForm/Divergence/Basic.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:divergence-for-a-volume-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mextDeriv_ofFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/ExtDeriv.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "thm:exterior-derivative-on-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mextDeriv_standardContactForm_apply",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Contact/Standard.lean",
@@ -407767,6 +409018,19 @@
   "file": "TauCeti/Geometry/Manifold/DifferentialForm/Wedge/Leibniz.lean",
   "kind": "theorem",
   "line": 150,
+  "labels": [
+   "thm:exterior-derivative-on-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mextDerivₗ",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Regularity.lean",
+  "kind": "def",
+  "line": 584,
   "labels": [
    "thm:exterior-derivative-on-manifolds"
   ],
@@ -407808,6 +409072,19 @@
   "line": 98,
   "labels": [
    "prop:tangent-bundle-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mfderiv_covariantDerivative_eq_starProjection_alongMap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Immersion/InducedConnection.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:levi-civita-connection-of-a-submanifold"
   ],
   "sha256": null,
   "group": 2,
@@ -408039,6 +409316,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mlieBracket_sum_smul_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Distribution.lean",
+  "kind": "theorem",
+  "line": 511,
+  "labels": [
+   "prop:tests-for-involutive-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mlieDerivForm",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/DifferentialForm/LieDeriv.lean",
@@ -408053,13 +409343,54 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mlieDerivForm_add",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/LieDeriv.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:rules-for-lie-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mlieDerivForm_add_left",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/LieDeriv.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "thm:lie-derivative-is-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mlieDerivForm_apply_vectorField",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/DifferentialForm/LieDeriv.lean",
   "kind": "theorem",
   "line": 243,
   "labels": [
-   "thm:cartan-formula"
+   "thm:cartan-formula",
+   "thm:rules-for-lie-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mlieDerivForm_eq_interior_mextDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/LieDeriv.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "thm:cartan-formula",
+   "thm:rules-for-lie-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -408073,6 +409404,19 @@
   "line": 334,
   "labels": [
    "thm:cartan-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mlieDerivForm_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/LieDeriv.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:rules-for-lie-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -408163,7 +409507,21 @@
   "kind": "def",
   "line": 247,
   "labels": [
-   "def:differential-forms-on-a-manifold"
+   "def:differential-forms-on-a-manifold",
+   "def:pullback-of-a-tensor-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mpullback_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Pullback/Basic.lean",
+  "kind": "theorem",
+  "line": 453,
+  "labels": [
+   "prop:rules-for-pullbacks-of-tensor-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -408177,6 +409535,45 @@
   "line": 438,
   "labels": [
    "thm:pullback-of-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mpullback_flowOf_apply_eq_exp_integral_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Flow.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "cor:tensor-fields-invariant-under-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mpullback_id",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Pullback/Basic.lean",
+  "kind": "theorem",
+  "line": 413,
+  "labels": [
+   "prop:rules-for-pullbacks-of-tensor-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mpullback_interior",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DifferentialForm/Interior.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:forms-on-manifolds-in-charts"
   ],
   "sha256": null,
   "group": 2,
@@ -408805,7 +410202,8 @@
   "kind": "theorem",
   "line": 71,
   "labels": [
-   "thm:no-retraction-ball"
+   "thm:no-retraction-ball",
+   "thm:no-smooth-retraction-onto-the-boundary"
   ],
   "sha256": null,
   "group": 2,
@@ -410578,19 +411976,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.orientable_iff_exists_atlas",
-  "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/Orientation/Atlas.lean",
-  "kind": "theorem",
-  "line": 428,
-  "labels": [
-   "prop:orientations-of-smooth-manifolds"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.orientable_iff_exists_smoothForm_ne_zero",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Orientation/TopForm/Existence.lean",
@@ -410611,6 +411996,19 @@
   "line": 421,
   "labels": [
    "ex:forms-on-spheres-and-projective-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.orientation_isOrientedAtlas_setOf_isOrientationPreservingAt",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Orientation/Atlas.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "prop:orientations-of-smooth-manifolds"
   ],
   "sha256": null,
   "group": 2,
@@ -410990,6 +412388,19 @@
   "file": "TauCeti/Geometry/Manifold/DifferentialForm/Integration/Path.lean",
   "kind": "theorem",
   "line": 381,
+  "labels": [
+   "thm:curve-integrals-on-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pathIntegral_eq_of_forall_pathIntegral_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DeRham/PathIntegral.lean",
+  "kind": "theorem",
+  "line": 75,
   "labels": [
    "thm:curve-integrals-on-manifolds"
   ],
@@ -413123,6 +414534,32 @@
   "line": 92,
   "labels": [
    "thm:scott"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sectionProdMap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CauchyRiemann/Constructions.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "prop:induced-connections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sectionProdMap_add",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CauchyRiemann/Constructions.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:induced-connections"
   ],
   "sha256": null,
   "group": 2,
@@ -415761,6 +417198,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.thetaLeafHolonomy",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/ThetaLine/BohrSommerfeld.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "ex:flat-connections-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.thetaLeafHolonomy_eq_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/ThetaLine/BohrSommerfeld.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "ex:flat-connections-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.thetaLeafHolonomy_mul_apply_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/ThetaLine/BohrSommerfeld.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "ex:flat-connections-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.thetaLeafSections",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/ThetaLine/BohrSommerfeld.lean",
+  "kind": "def",
+  "line": 149,
+  "labels": [
+   "ex:flat-connections-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.thetaLeafSections_eq_bot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/ThetaLine/BohrSommerfeld.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "ex:flat-connections-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.thickPart",
   "source": "tauceti",
   "file": "TauCeti/Topology/MetricSpace/ThickPart.lean",
@@ -415814,24 +417316,11 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.timeDependentFlowDomain",
+  "decl": "TauCeti.timeDependentFlowDomainOn",
   "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent.lean",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
   "kind": "def",
-  "line": 175,
-  "labels": [
-   "thm:flow-of-a-time-dependent-field"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.timeDependentFlowOf",
-  "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent.lean",
-  "kind": "def",
-  "line": 182,
+  "line": 79,
   "labels": [
    "thm:flow-of-a-time-dependent-field"
   ],
@@ -415853,6 +417342,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.timeDependentFlowOf_const_eq_flowOf_of_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 530,
+  "labels": [
+   "thm:flow-of-a-vector-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.timeDependentFlowOf_eulerianField",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
@@ -415867,13 +417369,66 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.timeDependentFlowOf_trans_of_mem",
+  "decl": "TauCeti.timeDependentFlowOn",
   "source": "tauceti",
-  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent.lean",
-  "kind": "theorem",
-  "line": 440,
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
+  "kind": "def",
+  "line": 84,
   "labels": [
    "thm:flow-of-a-time-dependent-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlowOn_eq_of_hasMFDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "thm:flow-of-a-time-dependent-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlowOn_symm_of_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "thm:flow-of-a-time-dependent-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlowOn_trans_of_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "thm:flow-of-a-time-dependent-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlowPartialDiffeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/LocalDiffeomorph.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "thm:flow-of-a-time-dependent-field",
+   "thm:flow-of-a-vector-field"
   ],
   "sha256": null,
   "group": 2,
@@ -415977,6 +417532,19 @@
   "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent.lean",
   "kind": "def",
   "line": 113,
+  "labels": [
+   "def:time-dependent-vector-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentSuspensionFieldOn",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/TimeDependent/TimeSlab.lean",
+  "kind": "def",
+  "line": 63,
   "labels": [
    "def:time-dependent-vector-field"
   ],
@@ -417930,6 +419498,7 @@
   "kind": "def",
   "line": 280,
   "labels": [
+   "thm:tensor-fields-as-multilinear-maps",
    "thm:tensoriality"
   ],
   "sha256": null,
@@ -417943,6 +419512,7 @@
   "kind": "theorem",
   "line": 327,
   "labels": [
+   "thm:tensor-fields-as-multilinear-maps",
    "thm:tensoriality"
   ],
   "sha256": null,
