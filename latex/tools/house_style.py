@@ -110,6 +110,7 @@ NAMED = {
     "Eberlein and Corson compacta": "the names of two classes of compact spaces",
     "Schrödinger and Dirac operators": "the names of two classes of differential operators",
     "Frattini argument": "the name of a method in group theory; the word after the name also means a proof",
+    "Abel method": "the name of a method of summability; the word after the name is also one for writings",
     "Low in the Borel hierarchy": "the adjective, which is also the surname of an author",
     "Bell state": "the name of each of four states of two qubits; the word after the name is also a verb",
     "Werner state": "the name of each member of a family of states of two systems; the word after the name is also a verb",
