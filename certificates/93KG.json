@@ -67,16 +67,16 @@
  },
  "reviewed": false,
  "sources": {
-  "formal/lean/ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean": "653c6b3dff23c61889aa9a07470ce1de9f24391056d16aa1b5329b4de0c3dee5",
-  "formal/lean/ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean": "82243f3b0c34bf80c373aba64238f81ee89d577ed21c3803f5ee1b8219817917",
-  "formal/lean/comparator/03-mathematical-logic/58-ordinal-notations.json": "03977d2e9cd3a7769f86435b3091a8d9948342927ae3c69abe80b0093b35ab30",
   "formal/lean/ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean": "f646db96054c67760663bbef4c527eb95eb6b8a47449dcc0b2443ff528bb5d9f",
   "formal/lean/ModernMath/Defs/MathematicalLogic/BorelReducibility.lean": "ffe281a45d02c9220e405e5d847ac4b87e28c06913506d1aa1393e4eb1356e12",
-  "formal/lean/ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean": "6f73e87f86a90b824c0b6f951511218a55457742eb5b1cc10f9cfa48266ff4aa"
+  "formal/lean/ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean": "6f73e87f86a90b824c0b6f951511218a55457742eb5b1cc10f9cfa48266ff4aa",
+  "formal/lean/ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean": "82243f3b0c34bf80c373aba64238f81ee89d577ed21c3803f5ee1b8219817917",
+  "formal/lean/ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean": "653c6b3dff23c61889aa9a07470ce1de9f24391056d16aa1b5329b4de0c3dee5",
+  "formal/lean/comparator/03-mathematical-logic/58-ordinal-notations.json": "03977d2e9cd3a7769f86435b3091a8d9948342927ae3c69abe80b0093b35ab30"
  },
  "toolchain": "leanprover/lean4:v4.37.0-rc1",
  "mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
- "modernmath": "57cfd00af57a571d649d8844b22b77d75d5287a0",
+ "modernmath": "175801ddd293e67b44fd914fcd2c74dac177dd54",
  "dependency_lock": {
   "version": "1.3.0",
   "packagesDir": ".lake/packages",
@@ -206,6 +206,6 @@
   "lakeDir": ".lake",
   "fixedToolchain": false
  },
- "run": "https://github.com/eulogica/modernmath/actions/runs/53251140232",
- "issued": "2027-01-02T05:06:56Z"
+ "run": "https://github.com/eulogica/modernmath/actions/runs/53280598746",
+ "issued": "2027-01-02T09:58:58Z"
 }
