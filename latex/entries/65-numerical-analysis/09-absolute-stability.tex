@@ -24,8 +24,8 @@ $(x_n)_{n\ge0}$ that satisfies the equations of the method for all $n\ge0$. We r
 
 \begin{definition}[Stability function and region of absolute stability]\label{def:stability-function-and-region}
 \uses{def:runge-kutta-method, def:linear-multistep-method, def:root-condition}
-\origin{\cite[Section~11.8.4, pp.~516--517]{QuarteroniSaccoSaleri2000} (Runge--Kutta methods)}
-\othermeaning{the set of all $z$ for which all numerical solutions of the test equation tend to $0$: \cite[(11.26), p.~480]{QuarteroniSaccoSaleri2000}, \cite[(6.8.52), pp.~406--407]{Atkinson1989}, and \cite[Definitions~6.3 and~6.5, pp.~80--81]{GriffithsHigham2010}}
+\origin{\cite[(11.77), p.~516]{QuarteroniSaccoSaleri2000} (the stability function); \cite[Remark~11.3, pp.~501--502]{QuarteroniSaccoSaleri2000} (the region, as the set for which the numerical solutions are bounded)}
+\othermeaning{the set of all $z$ for which all numerical solutions of the test equation tend to $0$: \cite[(11.26), p.~480, and p.~516]{QuarteroniSaccoSaleri2000}, \cite[(6.8.52), pp.~406--407]{Atkinson1989}, and \cite[Definitions~6.3 and~6.5, pp.~80--81]{GriffithsHigham2010}}
 \begin{enumerate}
 \item The \emph{stability function} of a Runge--Kutta method is the function
 \[
@@ -57,7 +57,7 @@ Let $\lambda\in\mathbb{C}$, and let $z=h\lambda$. Consider the equation $x'=\lam
 
 \begin{proposition}[Form of the stability function]\label{prop:form-of-the-stability-function}
 \uses{def:stability-function-and-region, def:order-of-a-runge-kutta-method}
-\origin{\cite[p.~517]{QuarteroniSaccoSaleri2000} (part (1), stated without proof); \cite[(10.4) and~(10.5), p.~137]{GriffithsHigham2010} (part (3), for explicit methods with $p=s$)}
+\origin{\cite[(10.4) and~(10.5), p.~137]{GriffithsHigham2010} (part (3), for explicit methods with $p=s$)}
 Consider a Runge--Kutta method with $s$ stages.
 \begin{enumerate}
 \item If $\det(1-zA)\ne0$, then
@@ -149,7 +149,8 @@ For nonlinear equations, and also for a single equation such as $x'=-50\,(x-\cos
 
 \begin{definition}[A-stability and L-stability]\label{def:a-stability}
 \uses{def:stability-function-and-region}
-\origin{\cite[Definition~6.14, p.~88]{GriffithsHigham2010} (A-stability); \cite[pp.~481 and~499--500]{QuarteroniSaccoSaleri2000} (A-stability, and A($\alpha$)-stability under the name $\theta$-stability)}
+\origin{\cite[Definition~6.14, p.~88]{GriffithsHigham2010} (A-stability); \cite[pp.~481 and~499--500]{QuarteroniSaccoSaleri2000} (A-stability, and A($\alpha$)-stability under the name $\theta$-stability); both with the condition that the
+numerical solutions tend to $0$, which gives the same methods among the Runge--Kutta methods of order at least $1$ and among the multistep methods without a common zero of $\rho$ and $\sigma$}
 Let a Runge--Kutta method or a linear multistep method with the region of absolute stability $S$ be given.
 \begin{enumerate}
 \item The method is \emph{A-stable} if $z\in S$ for all $z\in\mathbb{C}$ with $\operatorname{Re}z<0$.
@@ -216,7 +217,6 @@ $\rho(1)=\rho'(1)=0$ by Theorem~\ref{thm:order-conditions-for-multistep-methods}
 
 \begin{theorem}[Second Dahlquist barrier]\label{thm:second-dahlquist-barrier}
 \uses{def:a-stability, def:order-of-a-multistep-method, def:zero-stability-and-convergence}
-\source{\cite[Theorem~6.15, p.~89]{GriffithsHigham2010} and \cite[Property~11.2, p.~500]{QuarteroniSaccoSaleri2000} (without proofs)}
 Let a linear multistep method be zero-stable and A-stable, and let it have order at least $1$.
 \begin{enumerate}
 \item The method is implicit, and its order is at most $2$.
@@ -302,7 +302,6 @@ Let $\varphi(t)=\|x(t)-y(t)\|^2$. Then $\varphi'=2\langle f(t,x)-f(t,y),x-y\rang
 
 \begin{theorem}[Implicit Euler method and implicit midpoint method]\label{thm:implicit-euler-and-midpoint-for-dissipative-equations}
 \uses{def:one-sided-lipschitz-condition, prop:implicit-euler-and-trapezoidal-methods}
-\origin{\cite[Exercise~8.9, p.~119]{GriffithsHigham2010} (the solution of the implicit equation in (1), for $E=\mathbb{R}$, as an exercise)}
 Let $E$ be a real Hilbert space. Let $f\colon[t_0,T]\times E\to E$ be continuous, Lipschitz in the second variable with some constant $L$, and let $f$ satisfy the one-sided Lipschitz condition with the constant $m$. Let $h>0$ and $t_0\le t\le T-h$.
 \begin{enumerate}
 \item If $hm<1$, then for every $y\in E$ there is exactly one $z\in E$ with $z=y+h\,f(t+h,z)$, the next value of the implicit Euler method. If $z'$ belongs to $y'$, then
@@ -360,7 +359,7 @@ So two numerical solutions of a dissipative equation do not move away from each 
 
 \begin{theorem}[Algebraic stability]\label{thm:algebraic-stability}
 \uses{def:b-stability-and-algebraic-stability, def:a-stability}
-\source{\cite[Theorem~2.1, p.~3]{Dekker1982} (the equivalence of BN-stability and algebraic stability, without proof); \cite[Lemma~4.1, pp.~5--6]{Dekker1982} (the identity (1), within the proof, and an estimate that contains the first claim of (2))}
+\otherhypotheses{\cite[Lemma~4.1, pp.~5--6]{Dekker1982} for $\mathbb{R}^N$ with an inner product: item (1), within the proof, and the first claim of (2), as a case of its estimate}
 Consider a Runge--Kutta method with $s$ stages and the numbers $m_{ij}$ of Definition~\ref{def:b-stability-and-algebraic-stability}.
 \begin{enumerate}
 \item Let $E$ be a real inner product space, let $d,v_1,\dots,v_s\in E$ and $h\in\mathbb{R}$, and let $Y_i=d+h\sum_ja_{ij}v_j$ and $w=d+h\sum_ib_iv_i$. Then
@@ -400,7 +399,7 @@ For $\varepsilon\to0$ we get $\sum_ib_i\operatorname{Re}\zeta_i\le0$. With $\zet
 
 \begin{theorem}[Gauss methods and Radau IIA methods]\label{thm:stability-of-gauss-and-radau-methods}
 \uses{def:b-stability-and-algebraic-stability, def:a-stability, cor:gauss-radau-lobatto-methods}
-\origin{\cite[Proposition~3.1, pp.~8--9]{DujardinLacroixViolet2023} (the A-stability of the Gauss methods)}
+\origin{\cite[Proposition~3.1, pp.~8--9]{DujardinLacroixViolet2023} (the A-stability of the Gauss methods: a sketch, after Wright)}
 Let $s\ge1$.
 \begin{enumerate}
 \item The Gauss method with $s$ stages is algebraically stable, with $M=0$. We have $\det(1-zA)\ne0$ and $|R(z)|\le1$ for all $z$ with $\operatorname{Re}z\le0$, and $|R(iy)|=1$ for all real $y$. So the method is B-stable and A-stable, but not L-stable.
@@ -454,6 +453,9 @@ So A-stable Runge--Kutta methods exist for every order, in contrast to multistep
 Atkinson attributes the theorem that an A-stable multistep method has at most the order $2$ to a paper of Dahlquist from 1963 \cite[p.~409]{Atkinson1989}. He gives no proof, and neither do Quarteroni, Sacco, and Saleri, nor Griffiths and Higham
 \cite[Property~11.2, p.~500]{QuarteroniSaccoSaleri2000} \cite[Theorem~6.15, p.~89]{GriffithsHigham2010}.
 
+Quarteroni, Sacco, and Saleri state the formula with the two determinants in Proposition~\ref{prop:form-of-the-stability-function}(1) without a proof \cite[p.~517]{QuarteroniSaccoSaleri2000}. In the book of Griffiths and Higham the equation of the implicit Euler method
+for a scalar equation with a one-sided Lipschitz condition is the subject of an exercise \cite[Exercise~8.9, p.~119]{GriffithsHigham2010}.
+
 Dujardin and Lacroix-Violet write that Dahlquist introduced A-stability and that Butcher introduced B-stability. They prove the A-stability of the Gauss methods with an argument of Wright from 1970, and they refer to Ehle's work of 1968 for this result \cite[Sections~1 and~3.3]{DujardinLacroixViolet2023}.
 
 The equivalence of BN-stability and algebraic stability is a theorem of Burrage and Butcher from 1979, as Dekker reports \cite[Theorem~2.1]{Dekker1982}. He mentions an extension of Hundsdorfer and Spijker to methods for which some of the numbers $c_i$ are equal. He also shows that the method Radau IIA with two stages is algebraically
@@ -461,5 +463,6 @@ stable \cite[Example~4.2]{Dekker1982}.
 
 % formalisation-note
 
-The matrix $M$, algebraic stability, the identity in Theorem~\ref{thm:algebraic-stability}(1), the equivalence of BN-stability on $\mathbb{C}$ and algebraic stability, and the uniqueness of the stages under a one-sided Lipschitz condition are in the folder \nolinkurl{RungeKutta} of \nolinkurl{TauCeti/Analysis/ODE}, by the Tau Ceti contributors. No declaration was found for the region of absolute
-stability, for A-stability and L-stability, for the second barrier, or for the stability of the Gauss and Radau methods.
+The matrix $M$, algebraic stability, the identity in Theorem~\ref{thm:algebraic-stability}(1), the equivalence of BN-stability on $\mathbb{C}$ and algebraic stability, and the uniqueness of the stages under a one-sided Lipschitz condition are in the folder \nolinkurl{RungeKutta} of \nolinkurl{TauCeti/Analysis/ODE}. The algebraic stability of the Gauss method with one stage and of the
+Radau IIA methods with one and two stages is in \nolinkurl{TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean}. These files are by the Tau Ceti contributors. Mathlib contains the matrix determinant lemma, which gives the formula in
+Proposition~\ref{prop:form-of-the-stability-function}(1). No declaration was found for the region of absolute stability, for A-stability and L-stability, for the second barrier, or for the stability of the Gauss and Radau methods with an arbitrary number of stages.

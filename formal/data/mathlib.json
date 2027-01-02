@@ -163597,6 +163597,14 @@
    "start": 78,
    "kind": "theorem"
   },
+  "discrete_gronwall_prod_general": {
+   "file": "Mathlib/Analysis/ODE/DiscreteGronwall.lean",
+   "module": "Mathlib.Analysis.ODE.DiscreteGronwall",
+   "line": 51,
+   "end": 70,
+   "start": 49,
+   "kind": "theorem"
+  },
   "disjoin_le": {
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",

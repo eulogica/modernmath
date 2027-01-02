@@ -143675,6 +143675,7 @@
   "kind": "theorem",
   "line": 426,
   "labels": [
+   "prop:form-of-the-stability-function",
    "thm:matrix-determinant-lemma"
   ],
   "sha256": null,
@@ -265370,6 +265371,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "discrete_gronwall_prod_general",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/DiscreteGronwall.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "lem:discrete-gronwall-steps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "disjoin_le",
   "source": "mathlib",
   "file": "Mathlib/Computability/Reduce.lean",
@@ -297350,6 +297364,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContDiffAt.iteratedFDeriv_comp_perm_of_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/IteratedFDeriv/SymmetricFinite.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "lem:symmetry-of-higher-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContDiffMapSupportedIn.instCompleteSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Distribution/TestFunction/Frechet.lean",
@@ -314449,7 +314476,8 @@
   "kind": "theorem",
   "line": 73,
   "labels": [
-   "prop:interpolatory-quadrature"
+   "prop:interpolatory-quadrature",
+   "prop:newton-cotes-formulas"
   ],
   "sha256": null,
   "group": 2,
@@ -326381,6 +326409,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.ProbabilityMeasure.tendsto_of_tendsto_integral_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Moments/WeakConvergence.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:convergence-of-gaussian-quadrature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.QuasiMeasurePreserving.ae_isUnit_cocycle",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Cocycle/Measure.lean",
@@ -330812,6 +330853,32 @@
   "line": 46,
   "labels": [
    "prop:wot-sot-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.integral_eval_rootMeasure_T",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Arcsine.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "thm:gauss-chebyshev-quadrature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.tendsto_integral_rootMeasure_T",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Arcsine.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "thm:convergence-of-gaussian-quadrature"
   ],
   "sha256": null,
   "group": 2,
@@ -341554,6 +341621,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ButcherTableau.anStabilityFunction_eq_of_forall_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/RungeKutta/ANStability.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:numerical-solutions-of-the-test-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ButcherTableau.continuous_increment_of_isExplicit",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/RungeKutta/Basic.lean",
@@ -341585,6 +341665,19 @@
   "file": "TauCeti/Analysis/ODE/RungeKutta/Basic.lean",
   "kind": "theorem",
   "line": 202,
+  "labels": [
+   "prop:runge-kutta-stages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ButcherTableau.explicitLipschitzConst_le_of_sum_abs_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/RungeKutta/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 113,
   "labels": [
    "prop:runge-kutta-stages"
   ],
@@ -341625,6 +341718,7 @@
   "kind": "theorem",
   "line": 296,
   "labels": [
+   "cor:runge-kutta-order-conditions",
    "prop:bounds-for-the-order-of-runge-kutta-methods"
   ],
   "sha256": null,
@@ -341742,7 +341836,8 @@
   "kind": "theorem",
   "line": 157,
   "labels": [
-   "thm:algebraic-stability"
+   "thm:algebraic-stability",
+   "thm:implicit-euler-and-midpoint-for-dissipative-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -341762,6 +341857,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ButcherTableau.one_sub_mul_diagonal_inv_mulVec_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/RungeKutta/ANStability.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:numerical-solutions-of-the-test-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ButcherTree",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
@@ -341775,11 +341883,128 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ButcherTree.density",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+  "kind": "def",
+  "line": 255,
+  "labels": [
+   "def:rooted-trees-and-elementary-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ButcherTree.density_node",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+  "kind": "theorem",
+  "line": 396,
+  "labels": [
+   "def:rooted-trees-and-elementary-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ButcherTree.node",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+  "kind": "def",
+  "line": 337,
+  "labels": [
+   "def:rooted-trees-and-elementary-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ButcherTree.order",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+  "kind": "def",
+  "line": 252,
+  "labels": [
+   "def:rooted-trees-and-elementary-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ButcherTree.order_node",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "def:rooted-trees-and-elementary-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ButcherTree.stageWeight_out_node",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/RungeKutta/ElementaryWeights.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "def:rooted-trees-and-elementary-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ButcherTree.symmetry",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+  "kind": "def",
+  "line": 258,
+  "labels": [
+   "def:rooted-trees-and-elementary-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ButcherTree.symmetry_node",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+  "kind": "theorem",
+  "line": 403,
+  "labels": [
+   "def:rooted-trees-and-elementary-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ButcherTree.weight",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/RungeKutta/ElementaryWeights.lean",
   "kind": "def",
   "line": 122,
+  "labels": [
+   "def:rooted-trees-and-elementary-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ButcherTree.weight_node",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/RungeKutta/ElementaryWeights.lean",
+  "kind": "theorem",
+  "line": 162,
   "labels": [
    "def:rooted-trees-and-elementary-weights"
   ],
@@ -345692,6 +345917,112 @@
   "line": 247,
   "labels": [
    "ex:aubin-lions-hypotheses"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ButcherTableau.implicitEuler",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "cor:gauss-radau-lobatto-methods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ButcherTableau.implicitEuler_isAlgebraicallyStable",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:implicit-euler-and-midpoint-for-dissipative-equations",
+   "thm:stability-of-gauss-and-radau-methods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ButcherTableau.implicitMidpoint",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "cor:gauss-radau-lobatto-methods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ButcherTableau.implicitMidpoint_algStabMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:stability-of-gauss-and-radau-methods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ButcherTableau.implicitMidpoint_isAlgebraicallyStable",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:implicit-euler-and-midpoint-for-dissipative-equations",
+   "thm:stability-of-gauss-and-radau-methods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ButcherTableau.radauIIA",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+  "kind": "def",
+  "line": 77,
+  "labels": [
+   "cor:gauss-radau-lobatto-methods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ButcherTableau.radauIIA_isAlgebraicallyStable",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:stability-of-gauss-and-radau-methods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ButcherTableau.trapezoid",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "cor:gauss-radau-lobatto-methods"
   ],
   "sha256": null,
   "group": 2,
@@ -361806,6 +362137,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.LinearMultistepMethod.residual",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/LinearMultistep/Basic.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:linear-multistep-method"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.LinearMultistepMethod.rho",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/LinearMultistep/Basic.lean",
@@ -365498,50 +365842,11 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.OrderedTree.density",
-  "source": "tauceti",
-  "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
-  "kind": "def",
-  "line": 86,
-  "labels": [
-   "def:rooted-trees-and-elementary-weights"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.OrderedTree.order",
-  "source": "tauceti",
-  "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
-  "kind": "def",
-  "line": 82,
-  "labels": [
-   "def:rooted-trees-and-elementary-weights"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.OrderedTree.stageWeight",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/RungeKutta/ElementaryWeights.lean",
   "kind": "def",
   "line": 65,
-  "labels": [
-   "def:rooted-trees-and-elementary-weights"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.OrderedTree.symmetry",
-  "source": "tauceti",
-  "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
-  "kind": "def",
-  "line": 177,
   "labels": [
    "def:rooted-trees-and-elementary-weights"
   ],
@@ -392430,6 +392735,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eulerPolygon_mem_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/OneStep/EulerPolygon.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "thm:peano-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eulerianField",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
@@ -393294,6 +393612,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_forall_explicitEuler_error_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/RungeKutta/ExplicitEuler.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "thm:euler-method"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_forall_mem_Ioo_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt_and_mem",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/UniformTime.lean",
@@ -393314,6 +393645,19 @@
   "line": 82,
   "labels": [
    "prop:consistency-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_forall_norm_sub_oneStepSeq_le_of_consistent",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/OneStep/Consistency.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:convergence-of-runge-kutta-methods"
   ],
   "sha256": null,
   "group": 2,
@@ -408257,6 +408601,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.norm_oneStepSeq_sub_oneStepSeq_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/OneStep/Stability.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "thm:convergence-of-one-step-methods",
+   "thm:convergence-of-runge-kutta-methods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.norm_outerNormal",
   "source": "tauceti",
   "file": "TauCeti/Analysis/BoundedVariation/ReducedBoundary/Basic.lean",
@@ -408342,6 +408700,7 @@
   "kind": "theorem",
   "line": 190,
   "labels": [
+   "prop:rounding-errors-in-one-step-methods",
    "thm:convergence-of-one-step-methods"
   ],
   "sha256": null,
@@ -408421,6 +408780,45 @@
   "line": 81,
   "labels": [
    "thm:baillon-haddad"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_sub_sub_smul_add_le_of_lipschitzOnWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Taylor/LipschitzDeriv.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "prop:implicit-euler-and-trapezoidal-methods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_sub_sub_smul_apply_add_half_le_of_lipschitzOnWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Taylor/LipschitzDeriv.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "thm:error-of-the-midpoint-and-simpson-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_sub_sub_smul_le_of_lipschitzOnWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Taylor/LipschitzDeriv.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:implicit-euler-and-trapezoidal-methods"
   ],
   "sha256": null,
   "group": 2,

@@ -3982,6 +3982,14 @@
    "start": 85,
    "kind": "theorem"
   },
+  "ContDiffAt.iteratedFDeriv_comp_perm_of_le": {
+   "file": "TauCeti/Analysis/Calculus/IteratedFDeriv/SymmetricFinite.lean",
+   "module": "TauCeti.Analysis.Calculus.IteratedFDeriv.SymmetricFinite",
+   "line": 163,
+   "end": 166,
+   "start": 160,
+   "kind": "theorem"
+  },
   "ContDiffMapSupportedIn.instCompleteSpace": {
    "file": "TauCeti/Analysis/Distribution/TestFunction/Frechet.lean",
    "module": "TauCeti.Analysis.Distribution.TestFunction.Frechet",
@@ -21724,6 +21732,14 @@
    "start": 335,
    "kind": "theorem"
   },
+  "MeasureTheory.ProbabilityMeasure.tendsto_of_tendsto_integral_pow": {
+   "file": "TauCeti/Probability/Moments/WeakConvergence.lean",
+   "module": "TauCeti.Probability.Moments.WeakConvergence",
+   "line": 226,
+   "end": 233,
+   "start": 223,
+   "kind": "theorem"
+  },
   "MeasureTheory.QuasiMeasurePreserving.ae_isUnit_cocycle": {
    "file": "TauCeti/Dynamics/Cocycle/Measure.lean",
    "module": "TauCeti.Dynamics.Cocycle.Measure",
@@ -24424,6 +24440,22 @@
    "line": 46,
    "end": 74,
    "start": 43,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.integral_eval_rootMeasure_T": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Arcsine.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Arcsine",
+   "line": 70,
+   "end": 96,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.tendsto_integral_rootMeasure_T": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Arcsine.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Arcsine",
+   "line": 171,
+   "end": 183,
+   "start": 168,
    "kind": "theorem"
   },
   "Polynomial.Monic.exists_countP_roots_mem_ball_eq_rootMultiplicity": {
@@ -31003,6 +31035,14 @@
    "start": 82,
    "kind": "def"
   },
+  "TauCeti.ButcherTableau.anStabilityFunction_eq_of_forall_eq": {
+   "file": "TauCeti/Analysis/ODE/RungeKutta/ANStability.lean",
+   "module": "TauCeti.Analysis.ODE.RungeKutta.ANStability",
+   "line": 134,
+   "end": 141,
+   "start": 132,
+   "kind": "theorem"
+  },
   "TauCeti.ButcherTableau.continuous_increment_of_isExplicit": {
    "file": "TauCeti/Analysis/ODE/RungeKutta/Basic.lean",
    "module": "TauCeti.Analysis.ODE.RungeKutta.Basic",
@@ -31025,6 +31065,14 @@
    "line": 202,
    "end": 204,
    "start": 200,
+   "kind": "theorem"
+  },
+  "TauCeti.ButcherTableau.explicitLipschitzConst_le_of_sum_abs_le": {
+   "file": "TauCeti/Analysis/ODE/RungeKutta/Lipschitz.lean",
+   "module": "TauCeti.Analysis.ODE.RungeKutta.Lipschitz",
+   "line": 113,
+   "end": 121,
+   "start": 111,
    "kind": "theorem"
   },
   "TauCeti.ButcherTableau.forall_increment_zero_right_eq_iff": {
@@ -31131,6 +31179,14 @@
    "start": 230,
    "kind": "theorem"
   },
+  "TauCeti.ButcherTableau.one_sub_mul_diagonal_inv_mulVec_apply": {
+   "file": "TauCeti/Analysis/ODE/RungeKutta/ANStability.lean",
+   "module": "TauCeti.Analysis.ODE.RungeKutta.ANStability",
+   "line": 124,
+   "end": 130,
+   "start": 122,
+   "kind": "theorem"
+  },
   "TauCeti.ButcherTree": {
    "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
    "module": "TauCeti.Combinatorics.ButcherTree.Basic",
@@ -31139,6 +31195,70 @@
    "start": 135,
    "kind": "def"
   },
+  "TauCeti.ButcherTree.density": {
+   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+   "module": "TauCeti.Combinatorics.ButcherTree.Basic",
+   "line": 255,
+   "end": 255,
+   "start": 254,
+   "kind": "def"
+  },
+  "TauCeti.ButcherTree.density_node": {
+   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+   "module": "TauCeti.Combinatorics.ButcherTree.Basic",
+   "line": 396,
+   "end": 399,
+   "start": 395,
+   "kind": "theorem"
+  },
+  "TauCeti.ButcherTree.node": {
+   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+   "module": "TauCeti.Combinatorics.ButcherTree.Basic",
+   "line": 337,
+   "end": 338,
+   "start": 336,
+   "kind": "def"
+  },
+  "TauCeti.ButcherTree.order": {
+   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+   "module": "TauCeti.Combinatorics.ButcherTree.Basic",
+   "line": 252,
+   "end": 252,
+   "start": 251,
+   "kind": "def"
+  },
+  "TauCeti.ButcherTree.order_node": {
+   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+   "module": "TauCeti.Combinatorics.ButcherTree.Basic",
+   "line": 391,
+   "end": 393,
+   "start": 390,
+   "kind": "theorem"
+  },
+  "TauCeti.ButcherTree.stageWeight_out_node": {
+   "file": "TauCeti/Analysis/ODE/RungeKutta/ElementaryWeights.lean",
+   "module": "TauCeti.Analysis.ODE.RungeKutta.ElementaryWeights",
+   "line": 150,
+   "end": 157,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "TauCeti.ButcherTree.symmetry": {
+   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+   "module": "TauCeti.Combinatorics.ButcherTree.Basic",
+   "line": 258,
+   "end": 258,
+   "start": 257,
+   "kind": "def"
+  },
+  "TauCeti.ButcherTree.symmetry_node": {
+   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
+   "module": "TauCeti.Combinatorics.ButcherTree.Basic",
+   "line": 403,
+   "end": 406,
+   "start": 401,
+   "kind": "theorem"
+  },
   "TauCeti.ButcherTree.weight": {
    "file": "TauCeti/Analysis/ODE/RungeKutta/ElementaryWeights.lean",
    "module": "TauCeti.Analysis.ODE.RungeKutta.ElementaryWeights",
@@ -31146,6 +31266,14 @@
    "end": 122,
    "start": 120,
    "kind": "def"
+  },
+  "TauCeti.ButcherTree.weight_node": {
+   "file": "TauCeti/Analysis/ODE/RungeKutta/ElementaryWeights.lean",
+   "module": "TauCeti.Analysis.ODE.RungeKutta.ElementaryWeights",
+   "line": 162,
+   "end": 165,
+   "start": 159,
+   "kind": "theorem"
   },
   "TauCeti.CARAlgebra": {
    "file": "TauCeti/Analysis/CStarAlgebra/CARAlgebra.lean",
@@ -33538,6 +33666,70 @@
    "end": 262,
    "start": 244,
    "kind": "theorem"
+  },
+  "TauCeti.Examples.ButcherTableau.implicitEuler": {
+   "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+   "module": "TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability",
+   "line": 41,
+   "end": 41,
+   "start": 40,
+   "kind": "def"
+  },
+  "TauCeti.Examples.ButcherTableau.implicitEuler_isAlgebraicallyStable": {
+   "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+   "module": "TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability",
+   "line": 50,
+   "end": 55,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.ButcherTableau.implicitMidpoint": {
+   "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+   "module": "TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability",
+   "line": 58,
+   "end": 58,
+   "start": 57,
+   "kind": "def"
+  },
+  "TauCeti.Examples.ButcherTableau.implicitMidpoint_algStabMatrix": {
+   "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+   "module": "TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability",
+   "line": 61,
+   "end": 64,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.ButcherTableau.implicitMidpoint_isAlgebraicallyStable": {
+   "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+   "module": "TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability",
+   "line": 67,
+   "end": 71,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.ButcherTableau.radauIIA": {
+   "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+   "module": "TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability",
+   "line": 77,
+   "end": 78,
+   "start": 75,
+   "kind": "def"
+  },
+  "TauCeti.Examples.ButcherTableau.radauIIA_isAlgebraicallyStable": {
+   "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+   "module": "TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability",
+   "line": 89,
+   "end": 97,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.ButcherTableau.trapezoid": {
+   "file": "TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean",
+   "module": "TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability",
+   "line": 102,
+   "end": 102,
+   "start": 101,
+   "kind": "def"
   },
   "TauCeti.Examples.ContactVolume.wedge_standardContactForm_wedgePow_mextDerivₗ": {
    "file": "TauCeti/Examples/Geometry/Contact/Volume.lean",
@@ -43406,6 +43598,14 @@
    "start": 93,
    "kind": "theorem"
   },
+  "TauCeti.LinearMultistepMethod.residual": {
+   "file": "TauCeti/Analysis/ODE/LinearMultistep/Basic.lean",
+   "module": "TauCeti.Analysis.ODE.LinearMultistep.Basic",
+   "line": 104,
+   "end": 107,
+   "start": 102,
+   "kind": "def"
+  },
   "TauCeti.LinearMultistepMethod.rho": {
    "file": "TauCeti/Analysis/ODE/LinearMultistep/Basic.lean",
    "module": "TauCeti.Analysis.ODE.LinearMultistep.Basic",
@@ -45668,36 +45868,12 @@
    "start": 301,
    "kind": "def"
   },
-  "TauCeti.OrderedTree.density": {
-   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
-   "module": "TauCeti.Combinatorics.ButcherTree.Basic",
-   "line": 86,
-   "end": 87,
-   "start": 85,
-   "kind": "def"
-  },
-  "TauCeti.OrderedTree.order": {
-   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
-   "module": "TauCeti.Combinatorics.ButcherTree.Basic",
-   "line": 82,
-   "end": 83,
-   "start": 81,
-   "kind": "def"
-  },
   "TauCeti.OrderedTree.stageWeight": {
    "file": "TauCeti/Analysis/ODE/RungeKutta/ElementaryWeights.lean",
    "module": "TauCeti.Analysis.ODE.RungeKutta.ElementaryWeights",
    "line": 65,
    "end": 66,
    "start": 63,
-   "kind": "def"
-  },
-  "TauCeti.OrderedTree.symmetry": {
-   "file": "TauCeti/Combinatorics/ButcherTree/Basic.lean",
-   "module": "TauCeti.Combinatorics.ButcherTree.Basic",
-   "line": 177,
-   "end": 179,
-   "start": 174,
    "kind": "def"
   },
   "TauCeti.Orthogonal.groupScheme": {
@@ -62116,6 +62292,14 @@
    "start": 90,
    "kind": "theorem"
   },
+  "TauCeti.eulerPolygon_mem_closedBall": {
+   "file": "TauCeti/Analysis/ODE/OneStep/EulerPolygon.lean",
+   "module": "TauCeti.Analysis.ODE.OneStep.EulerPolygon",
+   "line": 169,
+   "end": 200,
+   "start": 165,
+   "kind": "theorem"
+  },
   "TauCeti.eulerianField": {
    "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
    "module": "TauCeti.Geometry.Manifold.Flow.Eulerian",
@@ -62644,6 +62828,14 @@
    "start": 307,
    "kind": "theorem"
   },
+  "TauCeti.exists_forall_explicitEuler_error_le": {
+   "file": "TauCeti/Analysis/ODE/RungeKutta/ExplicitEuler.lean",
+   "module": "TauCeti.Analysis.ODE.RungeKutta.ExplicitEuler",
+   "line": 158,
+   "end": 169,
+   "start": 156,
+   "kind": "theorem"
+  },
   "TauCeti.exists_forall_mem_Ioo_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt_and_mem": {
    "file": "TauCeti/Analysis/ODE/UniformTime.lean",
    "module": "TauCeti.Analysis.ODE.UniformTime",
@@ -62658,6 +62850,14 @@
    "line": 82,
    "end": 104,
    "start": 77,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_forall_norm_sub_oneStepSeq_le_of_consistent": {
+   "file": "TauCeti/Analysis/ODE/OneStep/Consistency.lean",
+   "module": "TauCeti.Analysis.ODE.OneStep.Consistency",
+   "line": 149,
+   "end": 163,
+   "start": 139,
    "kind": "theorem"
   },
   "TauCeti.exists_forall_norm_sub_oneStepSeq_le_of_forall_norm_oneStepDefect_le": {
@@ -71790,6 +71990,14 @@
    "start": 180,
    "kind": "theorem"
   },
+  "TauCeti.norm_oneStepSeq_sub_oneStepSeq_le": {
+   "file": "TauCeti/Analysis/ODE/OneStep/Stability.lean",
+   "module": "TauCeti.Analysis.ODE.OneStep.Stability",
+   "line": 222,
+   "end": 232,
+   "start": 219,
+   "kind": "theorem"
+  },
   "TauCeti.norm_outerNormal": {
    "file": "TauCeti/Analysis/BoundedVariation/ReducedBoundary/Basic.lean",
    "module": "TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic",
@@ -71892,6 +72100,30 @@
    "line": 81,
    "end": 124,
    "start": 78,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_sub_sub_smul_add_le_of_lipschitzOnWith": {
+   "file": "TauCeti/Analysis/Calculus/Taylor/LipschitzDeriv.lean",
+   "module": "TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv",
+   "line": 174,
+   "end": 202,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_sub_sub_smul_apply_add_half_le_of_lipschitzOnWith": {
+   "file": "TauCeti/Analysis/Calculus/Taylor/LipschitzDeriv.lean",
+   "module": "TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv",
+   "line": 207,
+   "end": 229,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_sub_sub_smul_le_of_lipschitzOnWith": {
+   "file": "TauCeti/Analysis/Calculus/Taylor/LipschitzDeriv.lean",
+   "module": "TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv",
+   "line": 78,
+   "end": 87,
+   "start": 75,
    "kind": "theorem"
   },
   "TauCeti.norm_sub_taylorWithinEval_Icc_le": {

@@ -493,6 +493,12 @@ paper of Dahlquist from 1963 (p. 409 of {cite}`Atkinson1989`). He gives no proof
 Quarteroni, Sacco, and Saleri, nor Griffiths and Higham (Property 11.2, p. 500 of
 {cite}`QuarteroniSaccoSaleri2000`) (Theorem 6.15, p. 89 of {cite}`GriffithsHigham2010`).
 
+Quarteroni, Sacco, and Saleri state the formula with the two determinants in
+{prf:ref}`prop-form-of-the-stability-function`(1) without a proof (p. 517 of
+{cite}`QuarteroniSaccoSaleri2000`). In the book of Griffiths and Higham the equation of the
+implicit Euler method for a scalar equation with a one-sided Lipschitz condition is the subject of
+an exercise (Exercise 8.9, p. 119 of {cite}`GriffithsHigham2010`).
+
 Dujardin and Lacroix-Violet write that Dahlquist introduced A-stability and that Butcher
 introduced B-stability. They prove the A-stability of the Gauss methods with an argument of Wright
 from 1970, and they refer to Ehle's work of 1968 for this result (Sections 1 and 3.3 of
@@ -506,5 +512,6 @@ that the method Radau IIA with two stages is algebraically stable (Example 4.2 o
 
 % formalisation-note
 
-The matrix $M$, algebraic stability, the identity in {prf:ref}`thm-algebraic-stability`(1), the equivalence of BN-stability on $\mathbb{C}$ and algebraic stability, and the uniqueness of the stages under a one-sided Lipschitz condition are in the folder `RungeKutta` of `TauCeti/Analysis/ODE`, by the Tau Ceti contributors. No declaration was found for the region of absolute
-stability, for A-stability and L-stability, for the second barrier, or for the stability of the Gauss and Radau methods.
+The matrix $M$, algebraic stability, the identity in {prf:ref}`thm-algebraic-stability`(1), the equivalence of BN-stability on $\mathbb{C}$ and algebraic stability, and the uniqueness of the stages under a one-sided Lipschitz condition are in the folder `RungeKutta` of `TauCeti/Analysis/ODE`. The algebraic stability of the Gauss method with one stage and of the
+Radau IIA methods with one and two stages is in `TauCeti/Examples/Analysis/ODE/RungeKutta/AlgebraicStability.lean`. These files are by the Tau Ceti contributors. Mathlib contains the matrix determinant lemma, which gives the formula in
+{prf:ref}`prop-form-of-the-stability-function`(1). No declaration was found for the region of absolute stability, for A-stability and L-stability, for the second barrier, or for the stability of the Gauss and Radau methods with an arbitrary number of stages.

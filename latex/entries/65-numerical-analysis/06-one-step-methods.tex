@@ -68,7 +68,7 @@ $t_0\le t\le T-h$.
 
 \begin{proposition}[Criterion for consistency]\label{prop:consistency-criterion}
 \uses{def:consistency-and-order}
-\origin{\cite[(11.13), p.~474]{QuarteroniSaccoSaleri2000} (the sufficiency)}
+\otherhypotheses{\cite[(11.13), p.~474]{QuarteroniSaccoSaleri2000} for scalar equations and equal steps: a sketch of the sufficiency}
 Let $F$ be the restriction of a continuous map, also denoted by $F$, on the set of all $(t,y,h)$ with $y\in E$, $0\le h\le h_*$, and $t_0\le t\le T-h$. The method $F$
 is consistent for a solution $x$ of $x'=f(t,x)$ if and only if $F(t,x(t),0)=f(t,x(t))$ for all $t\in[t_0,T]$.
 \end{proposition}
@@ -88,7 +88,7 @@ all $t<T$, and by continuity also for $t=T$.
 
 \begin{lemma}[Discrete Gr\"onwall inequality]\label{lem:discrete-gronwall-steps}
 \uses{def:gronwall-bound}
-\origin{\cite[Theorem~6.3, (6.2.24), pp.~346--347]{Atkinson1989} (within the proof for Euler's method with equal steps)}
+\otherhypotheses{\cite[(6.2.20)--(6.2.22), p.~347]{Atkinson1989} for equal steps, within the proof for Euler's method}
 Let $L,\delta\ge0$, let $h_0,\dots,h_{N-1}\ge0$, and let $s_n=h_0+\dots+h_{n-1}$ for $0\le n\le N$. Let $e_0,\dots,e_N$ be real numbers with $e_0\ge0$ and
 \[
 e_{n+1}\le(1+h_nL)\,e_n+h_n\delta\qquad(0\le n<N).
@@ -108,7 +108,7 @@ Since $e_0=g(0)$, the claim follows by induction.
 
 \begin{theorem}[Stability and convergence of one-step methods]\label{thm:convergence-of-one-step-methods}
 \uses{def:one-step-method, def:consistency-and-order, def:gronwall-bound}
-\origin{\cite[Theorems~11.1 and~11.2, pp.~476--477]{QuarteroniSaccoSaleri2000} (equal steps, with other constants)}
+\otherhypotheses{\cite[Theorems~11.1 and~11.2, pp.~476--477]{QuarteroniSaccoSaleri2000} for scalar equations and equal steps, with other constants}
 Let $F$ be a one-step method that is Lipschitz in $y$ with the constant $L$, and let $x_0,\dots,x_N$ be the points that it gives for a grid with the mesh $H\le h_*$.
 \begin{enumerate}
 \item (Stability.) Let $\delta\ge0$, and let $y_0,\dots,y_N\in E$ with $y_{n+1}=y_n+h_n\bigl(F(t_n,y_n,h_n)+\delta_n\bigr)$ and $\|\delta_n\|\le\delta$ for $0\le n<N$. Then
@@ -171,7 +171,7 @@ $\tau_*\to0$ for $H\to0$.
 
 \begin{proposition}[Rounding errors]\label{prop:rounding-errors-in-one-step-methods}
 \uses{thm:convergence-of-one-step-methods}
-\origin{\cite[(6.2.30)--(6.2.33), pp.~349--350]{Atkinson1989} (Euler's method)}
+\otherhypotheses{\cite[(6.2.30)--(6.2.33), pp.~349--350]{Atkinson1989} for Euler's method and scalar equations}
 Let $F$ be a one-step method that is Lipschitz in $y$ with the constant $L$, let $x$ be a solution of $x'=f(t,x)$, and let $\|\tau(t,h)\|\le Ch^p$ for $0<h\le h_*$ and $t_0\le t\le T-h$, where
 $C>0$ and $p\ge1$. Let $\varepsilon>0$, and let an equidistant grid with the step $h\le h_*$ be given. Let $y_0=x(t_0)$, and let $y_0,\dots,y_N\in E$ satisfy
 \[
@@ -195,8 +195,7 @@ magnitude $\sqrt\varepsilon$, and so has the error that can be reached.
 
 \begin{theorem}[Error of Euler's method]\label{thm:euler-method}
 \uses{def:consistency-and-order, def:gronwall-bound}
-\origin{\cite[Theorem~6.3, pp.~346--347]{Atkinson1989} (equal steps, scalar equations); \cite[(11.22), pp.~478--479]{QuarteroniSaccoSaleri2000} (equal steps, scalar
-equations)}
+\otherhypotheses{\cite[Theorem~6.3, pp.~346--347]{Atkinson1989} and \cite[(11.22), pp.~478--479]{QuarteroniSaccoSaleri2000} for scalar equations and equal steps: item (2)}
 Let $f$ be Lipschitz in $y$ with the constant $L$, and let $x$ be a solution of $x'=f(t,x)$ on $[t_0,T]$. For a grid with the mesh $H$ let $x_0=x(t_0)$ and
 \[
 x_{n+1}=x_n+h_n\,f(t_n,x_n)\qquad(0\le n<N).
@@ -240,7 +239,7 @@ u(t)=u(t_n)+(t-t_n)\,f(t_n,u(t_n))\qquad(t_n\le t\le t_{n+1},\ 0\le n<N).
 \]
 
 \begin{theorem}[Peano's existence theorem]\label{thm:peano-existence}
-\origin{\cite[Theorem~2.19, p.~56]{Teschl2012} (items (1) and (2))}
+\origin{\cite[Theorem~2.19, with the argument on pp.~54--56]{Teschl2012} (the existence of a solution; items (1) and (2) for grids with equal steps)}
 Let $E$ be finite-dimensional, let $y_0\in E$ and $a,b>0$, let $B$ be the closed ball with the centre $y_0$ and the radius $b$, and let
 $f\colon[t_0,t_0+a]\times B\to E$ be continuous with $\|f\|\le M$, where $M>0$. Let $\alpha=\min\bigl(a,\frac bM\bigr)$ and $J=[t_0,t_0+\alpha]$.
 \begin{enumerate}
@@ -275,7 +274,7 @@ uniformly to a solution with the value $y_0$ at $t_0$. This is $x$, a contradict
 \end{proof}
 
 Without a Lipschitz condition there can be several solutions. For $E=\mathbb{R}$, $f(t,y)=2\sqrt{|y|}$, and $y_0=0$ all Euler polygons are $0$, but $x(t)=(t-t_0)^2$ is also a solution. So
-not every solution is a limit of Euler polygons. For Lipschitz right-hand sides, existence and uniqueness are proved in Theorem~\ref{thm:picard-lindelof}.
+not every solution is a limit of Euler polygons. For Lipschitz right-hand sides, existence is proved in Theorem~\ref{thm:picard-lindelof} and uniqueness in Theorem~\ref{thm:ode-uniqueness}.
 
 \subsection{Two implicit methods}\label{sec:implicit-euler}
 
@@ -283,8 +282,7 @@ In the following two methods the new value $x_{n+1}$ is the solution of an equat
 
 \begin{proposition}[Implicit Euler method and trapezoidal method]\label{prop:implicit-euler-and-trapezoidal-methods}
 \uses{def:one-step-method, def:consistency-and-order, thm:convergence-of-one-step-methods}
-\origin{\cite[Section~6.5, (6.5.1)--(6.5.6), pp.~366--368]{Atkinson1989} (the trapezoidal method: its local error, and the solution of the equation by iteration);
-\cite[(11.8) and~(11.9), p.~473]{QuarteroniSaccoSaleri2000} (the methods)}
+\otherhypotheses{\cite[Section~6.5, (6.5.1)--(6.5.6), pp.~366--368]{Atkinson1989} for the trapezoidal method and scalar equations: the local error, and the solution of the equation by iteration}
 Let $f$ be Lipschitz in $y$ with the constant $L$. Consider the equations
 \[
 z=y+h\,f(t+h,z),\qquad z=y+\frac h2\bigl(f(t,y)+f(t+h,z)\bigr)
@@ -330,7 +328,7 @@ Example~\ref{ex:euler-method}(3).
 
 \begin{theorem}[Asymptotic error of Euler's method]\label{thm:asymptotic-error-of-euler-method}
 \uses{thm:euler-method}
-\origin{\cite[Theorem~6.4, pp.~352--354]{Atkinson1989} (scalar equations with bounded derivatives)}
+\otherhypotheses{\cite[Theorem~6.4, pp.~352--354]{Atkinson1989} for scalar equations with bounded derivatives}
 Let $J\subseteq\mathbb{R}$ be an open interval with $[t_0,T]\subseteq J$, let $f\colon J\times E\to E$ be of class $C^2$ and Lipschitz in $y$, and let $x$ be a solution of $x'=f(t,x)$ on $[t_0,T]$. Let $A(t)$ be the
 derivative of the map $y\mapsto f(t,y)$ at the point $x(t)$, and let $e\colon[t_0,T]\to E$ be the solution of the linear equation
 \[
@@ -385,16 +383,19 @@ $e-(1.2)^5=0.2300$. The extrapolated value for $h=\frac15$ is $2\,(1.1)^{10}-(1.
 Runge's paper of 1895 on the numerical solution of differential equations begins with Euler's method, for which it refers to a book of Euler, and it names Cauchy for the proof that the
 method converges \cite[p.~167]{Runge1895}. It then derives methods of higher order.
 
-Theorem~\ref{thm:peano-existence} is called Peano's theorem in the textbooks. Teschl proves it with Euler polygons \cite[Theorem~2.19, p.~56]{Teschl2012}. Hubbard and West use the convergence of
+Theorem~\ref{thm:peano-existence} is called Peano's theorem in the textbooks. Teschl proves it with Euler polygons for equal steps \cite[Theorem~2.19, pp.~54--56]{Teschl2012}. Hubbard and West use the convergence of
 the Euler polygons for Lipschitz right-hand sides to prove the existence of solutions \cite[Theorems~4.5.5 and~4.5.6, pp.~177--179]{HubbardWest1991}.
 
-The terms consistency, stability, and convergence are those of the textbooks of Atkinson \cite[Sections~6.2 and~6.5]{Atkinson1989} and of Quarteroni, Sacco, and Saleri
+The terms consistency, stability, and convergence are those of the textbooks of Atkinson \cite[Sections~6.2, 6.3, 6.5, and~6.10]{Atkinson1989} and of Quarteroni, Sacco, and Saleri
 \cite[Sections~11.2 and~11.3]{QuarteroniSaccoSaleri2000}, who treat scalar equations and equal steps. Atkinson also analyses the effect of rounding errors on Euler's method and gives the main term of its error.
+Quarteroni, Sacco, and Saleri define the two implicit methods of Proposition~\ref{prop:implicit-euler-and-trapezoidal-methods}, and they also call the trapezoidal method the Crank--Nicolson method
+\cite[(11.8) and~(11.9), p.~473]{QuarteroniSaccoSaleri2000}.
 
 % formalisation-note
 
 One-step methods, the discrete Gr\"onwall inequality for them, their stability, their consistency, and their convergence are in the folder \nolinkurl{TauCeti/Analysis/ODE/OneStep} and in the file
-\nolinkurl{TauCeti/Analysis/ODE/Gronwall/Discrete.lean}, for grids with arbitrary steps. Euler's method and its error are in \nolinkurl{TauCeti/Analysis/ODE/RungeKutta/ExplicitEuler.lean}, and the convergence
-of the Euler polygons for a Lipschitz right-hand side is in \nolinkurl{TauCeti/Analysis/ODE/OneStep/EulerPolygon.lean}. These files are by the Tau Ceti contributors. Mathlib has another discrete
-Gr\"onwall inequality in \nolinkurl{Mathlib/Analysis/ODE/DiscreteGronwall.lean}. No declaration was found for Peano's existence theorem for differential equations, for the trapezoidal method, or for the
-main term of the error.
+\nolinkurl{TauCeti/Analysis/ODE/Gronwall/Discrete.lean}, for grids with arbitrary steps. Euler's method and its error are in \nolinkurl{TauCeti/Analysis/ODE/RungeKutta/ExplicitEuler.lean}, and the first part of
+Theorem~\ref{thm:peano-existence} and the convergence of the Euler polygons for a Lipschitz right-hand side are in \nolinkurl{TauCeti/Analysis/ODE/OneStep/EulerPolygon.lean}. The estimates behind the local errors of the
+implicit Euler method and of the trapezoidal method are in \nolinkurl{TauCeti/Analysis/Calculus/Taylor/LipschitzDeriv.lean}. These files are by the Tau Ceti contributors. Mathlib has other discrete
+Gr\"onwall inequalities in \nolinkurl{Mathlib/Analysis/ODE/DiscreteGronwall.lean}. No declaration was found for the existence of a solution for a continuous right-hand side, for the solvability, the order, and the
+convergence of the trapezoidal method, or for the main term of the error of Euler's method.

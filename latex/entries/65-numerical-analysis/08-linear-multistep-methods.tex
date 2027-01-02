@@ -1,6 +1,6 @@
 \section{Linear multistep methods}\label{sec:linear-multistep-methods}
 
-A linear multistep method computes the next approximate value of a solution of a differential equation from several earlier values and slopes, always with the same coefficients. So each step needs only one new slope. But errors of earlier
+A linear multistep method computes the next approximate value of a solution of a differential equation from several earlier values and slopes, always with the same coefficients. So an explicit method needs only one new slope in each step. An implicit method also needs the solution of an equation for the next value. But errors of earlier
 steps can grow in such a recursion, and not every method with a small error in a single step converges.
 
 For example, the methods
@@ -47,8 +47,7 @@ For $k=1$ and $\rho=\zeta-1$ the polynomial $\sigma=1$ gives Euler's method, $\s
 
 \begin{proposition}[Equation for the next value]\label{prop:solvability-of-implicit-multistep-methods}
 \uses{def:linear-multistep-method}
-\earliest{\cite[p.~39]{Dahlquist1956} (the existence and uniqueness)}
-\origin{\cite[(11.67) and~(11.68), p.~503]{QuarteroniSaccoSaleri2000}}
+\otherhypotheses{\cite[(11.67) and~(11.68), p.~503]{QuarteroniSaccoSaleri2000} for scalar equations: the convergence of the iteration, by its theorem on fixed-point iterations}
 Let $h|\beta_k|L<1$. Let $x_n,\dots,x_{n+k-1}$ be points of $E$, and let
 \[
 w=-\sum_{j<k}\alpha_jx_{n+j}+h\sum_{j<k}\beta_jf(t_{n+j},x_{n+j}).
@@ -80,7 +79,7 @@ If $x$ is a solution of $x'=f(t,x)$, then the values $x(t_n),\dots,x(t_{n+k})$ s
 
 \begin{theorem}[Conditions for the order]\label{thm:order-conditions-for-multistep-methods}
 \uses{def:order-of-a-multistep-method}
-\earliest{\cite[(1.7) and~(1.8), p.~34]{Dahlquist1956} (the equations for the coefficients); \cite[Lemma, p.~50]{Dahlquist1956} (the condition with the logarithm, in another variable)}
+\earliest{\cite[(1.7) and~(1.8), p.~34]{Dahlquist1956} (the equations for the coefficients); \cite[(2.15), p.~48]{Dahlquist1956} (the condition with the logarithm)}
 \origin{\cite[Theorem~6.5, pp.~358--359]{Atkinson1989}; \cite[Theorem~11.3, pp.~493--494]{QuarteroniSaccoSaleri2000}}
 Let $c_0=\sum_j\alpha_j$ and, for $q\ge1$,
 \[
@@ -173,7 +172,7 @@ $|\zeta|\le1$ and that the zeros with $|\zeta|=1$ are simple.
 
 \begin{lemma}[Recurrences that satisfy the root condition]\label{lem:stability-of-multistep-recurrences}
 \uses{def:root-condition}
-\origin{\cite[pp.~43--46]{Dahlquist1956} (within the proof of Theorem~1); \cite[Theorem~11.4, pp.~496--497]{QuarteroniSaccoSaleri2000} (within the proof)}
+\otherhypotheses{\cite[Theorem~1, pp.~44--46]{Dahlquist1956} for $E=\mathbb{R}^d$ and \cite[Theorem~11.4, pp.~496--498]{QuarteroniSaccoSaleri2000} for $E=\mathbb{R}$, both within the proof of the theorem}
 Let $k\ge1$, and let $\rho=\sum_{j=0}^k\alpha_j\zeta^j$ be a monic real polynomial of degree $k$ that satisfies the root condition. There is $M\ge1$ that depends only on $\rho$ with the following property. Let $\Lambda,\delta\ge0$ with $2M\Lambda h\le1$, let $N\ge k$, and let $e_0,\dots,e_N\in E$ satisfy
 \[
 \Bigl\|\sum_{j=0}^k\alpha_je_{n+j}\Bigr\|\le h\,\Bigl(\Lambda\max_{m\le n+k}\|e_m\|+\delta\Bigr)\qquad(0\le n\le N-k).
@@ -202,12 +201,13 @@ By induction $a_n\le A(1+\eta)^{n-1}\le A\,e^{\eta N}$, because $A+\eta\sum_{l=1
 
 \begin{theorem}[Zero-stability and the root condition]\label{thm:zero-stability-and-the-root-condition}
 \uses{def:zero-stability-and-convergence, def:root-condition}
-\origin{\cite[Theorem~11.4, pp.~496--497]{QuarteroniSaccoSaleri2000}; \cite[Theorem~1, pp.~43--46]{Dahlquist1956} (with convergence in place of zero-stability)}
+\origin{\cite[Theorem~11.4, pp.~496--498]{QuarteroniSaccoSaleri2000} (stated for consistent methods; the proof does not use this)}
+\otherhypotheses{\cite[Theorem~1, pp.~43--46]{Dahlquist1956} for convergence in place of zero-stability, if $\rho$ and $\sigma$ have no common factor}
 A linear multistep method is zero-stable if and only if its first characteristic polynomial $\rho$ satisfies the root condition.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:stability-of-multistep-recurrences, thm:bounded-solutions-of-a-recurrence}
+\uses{def:zero-stability-and-convergence, lem:stability-of-multistep-recurrences, thm:bounded-solutions-of-a-recurrence}
 Let $\rho$ satisfy the root condition, and let $f$ be given, with the Lipschitz constant $L$. In the situation of Definition~\ref{def:zero-stability-and-convergence}(1) let $e_n=y_n-z_n$. Then
 \[
 \sum_j\alpha_je_{n+j}=h\,(d_n-d_n')+h\sum_j\beta_j\bigl(f(t_{n+j},y_{n+j})-f(t_{n+j},z_{n+j})\bigr).
@@ -222,8 +222,9 @@ For a one-step method in this class, $\rho=\zeta-1$, and the root condition hold
 
 \begin{theorem}[Convergence of multistep methods]\label{thm:convergence-of-multistep-methods}
 \uses{def:zero-stability-and-convergence, def:order-of-a-multistep-method}
-\earliest{\cite[pp.~40--41, and Theorem~1, pp.~43--46]{Dahlquist1956}}
-\origin{\cite[Theorem~11.5 and Corollary~11.1, pp.~498--499]{QuarteroniSaccoSaleri2000}; \cite[Theorem~6.6, p.~360]{Atkinson1989} (the error estimate, if $\alpha_j\le0$ for $j<k$)}
+\origin{\cite[Theorem~11.5 and Corollary~11.1, pp.~498--499]{QuarteroniSaccoSaleri2000} (in (1), that a consistent method is convergent if and only if it is zero-stable; (2) for scalar equations)}
+\otherhypotheses{\cite[pp.~40--41, and Theorem~1, pp.~43--46]{Dahlquist1956} for $E=\mathbb{R}^d$, if $\rho$ and $\sigma$ have no common factor and $f$ has continuous derivatives of order $2$ near the solution, where the
+convergence also allows small perturbations of every step; \cite[Theorem~6.6, p.~360]{Atkinson1989} for item (2), if $\alpha_j\le0$ for $j<k$}
 \begin{enumerate}
 \item A linear multistep method is convergent if and only if it is consistent and zero-stable.
 \item Let a linear multistep method be zero-stable and of order at least $p$. Let $f$ be as in the conventions, and let $x$ be a solution of $x'=f(t,x)$ on $[t_0,T]$ of class $C^{p+1}$. There are $C\ge0$ and $h_0>0$ such that for $h\le h_0$ and all start values the points $x_0,\dots,x_N$ of the method satisfy
@@ -407,7 +408,6 @@ and for $k=1$ the formula is the implicit Euler method. The backward differentia
 
 \begin{proposition}[Predictor and corrector]\label{prop:predictor-corrector-methods}
 \uses{def:linear-multistep-method, def:order-of-a-multistep-method, def:zero-stability-and-convergence, thm:order-conditions-for-multistep-methods}
-\origin{\cite[Property~11.3, p.~506]{QuarteroniSaccoSaleri2000} (the orders, without proof)}
 Let $(\alpha_j,\beta_j)$ be a zero-stable linear multistep method with $k$ steps and order at least $p\ge1$, the \emph{corrector}. Let $(\alpha^*_j,\beta^*_j)$ be an explicit linear multistep method with $k$ steps, the \emph{predictor}. Consider the recursion
 \[
 \begin{aligned}
@@ -462,7 +462,7 @@ A method with $k$ steps has $2k+1$ free coefficients, and the order $2k$ can be 
 
 \begin{theorem}[First Dahlquist barrier]\label{thm:first-dahlquist-barrier}
 \uses{def:order-of-a-multistep-method, def:zero-stability-and-convergence}
-\earliest{\cite[Theorems~4a, 4b, and~5, pp.~51--52]{Dahlquist1956}}
+\earliest{\cite[Theorems~4a, 4b, and~5, pp.~51--52]{Dahlquist1956} (if $\rho$ and $\sigma$ have no common factor; otherwise the monic greatest common divisor can be divided out of both, because the order and $\beta_k$ stay the same and $k$ decreases)}
 Let a linear multistep method with $k$ steps be zero-stable and have order at least $p\ge1$.
 \begin{enumerate}
 \item If $k$ is odd, then $p\le k+1$. If $k$ is even, then $p\le k+2$.
@@ -523,6 +523,7 @@ which integrates $f$ with Simpson's rule. Here $\rho=\zeta^2-1$ and $c_5=-\frac1
 
 \begin{example}[An unstable method]\label{ex:unstable-multistep-method}
 \uses{def:zero-stability-and-convergence, def:order-of-a-multistep-method, thm:order-conditions-for-multistep-methods}
+\earliest{\cite[pp.~37--38]{Dahlquist1956} (the numerical results for $x'=x$ and $h=0.1$, with rounded values)}
 The explicit method $x_{n+2}+4x_{n+1}-5x_n=h\,(4f_{n+1}+2f_n)$ has $\rho=\zeta^2+4\zeta-5=(\zeta-1)(\zeta+5)$ and $\sigma=4\zeta+2$. The sums in Theorem~\ref{thm:order-conditions-for-multistep-methods} are
 \[
 \begin{aligned}
@@ -536,7 +537,7 @@ step, and a smaller step makes the result at a fixed time worse. This explains t
 
 \begin{example}[The midpoint method]\label{ex:weakly-stable-midpoint-method}
 \uses{def:zero-stability-and-convergence, thm:convergence-of-multistep-methods}
-\origin{\cite[pp.~37--38]{Dahlquist1956} (an equation $y'=y$ with another method); \cite[Section~6.4, pp.~361--366]{Atkinson1989}}
+\origin{\cite[Section~6.4, pp.~361--366]{Atkinson1989}}
 The midpoint method $x_{n+2}=x_n+2h\,f(t_{n+1},x_{n+1})$ has $\rho=\zeta^2-1$, which satisfies the root condition. So it converges with the order $2$. For the equation $x'=-x$ with $x(0)=1$ the recurrence is $x_{n+2}+2h\,x_{n+1}-x_n=0$, and its solutions are
 \[
 x_n=A\,\zeta_1^n+B\,\zeta_2^n,\qquad\zeta_1=-h+\sqrt{1+h^2},\quad\zeta_2=-h-\sqrt{1+h^2}.
@@ -553,10 +554,11 @@ This does not contradict the convergence for $h\to0$ on a fixed interval. The me
 \history
 
 Dahlquist's paper of 1956 contains the general theory of linear multistep methods: the conditions for the order, the root condition, and the theorem that they are necessary and sufficient for convergence \cite[pp.~40--46]{Dahlquist1956}. It also contains the bounds of Theorem~\ref{thm:first-dahlquist-barrier} \cite[Theorems~4 and~5]{Dahlquist1956}. Dahlquist
-shows moreover that the order $2k$ can be attained for every $k$ if the root condition is dropped \cite[Theorem~2, p.~47]{Dahlquist1956}.
+shows moreover that the order $2k$ can be attained for every $k$ if the root condition is dropped \cite[Theorem~2, p.~47]{Dahlquist1956}. For the existence and uniqueness of the next value of an implicit method he refers to a book of Collatz \cite[p.~39]{Dahlquist1956}.
 
 The terms of this page are those of the textbooks. Atkinson treats the convergence for non-positive coefficients $\alpha_0,\dots,\alpha_{k-1}$ first and then the general theory for the equation $x'=\lambda x$ \cite[Sections~6.3 and~6.8]{Atkinson1989}. Quarteroni, Sacco, and Saleri prove the equivalence of zero-stability and the root condition and quote the barrier without a
-proof \cite[Theorem~11.4 and Property~11.1]{QuarteroniSaccoSaleri2000}. They state that the backward differentiation formulas are zero-stable only for at most six steps, and refer to Cryer \cite[p.~492]{QuarteroniSaccoSaleri2000}.
+proof \cite[Theorem~11.4 and Property~11.1]{QuarteroniSaccoSaleri2000}. They state that the backward differentiation formulas are zero-stable only for at most six steps, and refer to Cryer \cite[p.~492]{QuarteroniSaccoSaleri2000}. They also
+state the orders of the methods with a predictor and a corrector without a proof \cite[Property~11.3, p.~506]{QuarteroniSaccoSaleri2000}.
 
 % formalisation-note
 

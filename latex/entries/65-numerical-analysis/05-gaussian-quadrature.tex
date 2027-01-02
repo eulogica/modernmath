@@ -54,7 +54,8 @@ So for all given nodes there is exactly one interpolatory formula.
 
 \begin{proposition}[Degree of exactness and orthogonality]\label{prop:interpolatory-quadrature}
 \uses{def:quadrature-formula}
-\origin{\cite[Theorem~1.45, pp.~21--22]{Gautschi2004}; \cite[Theorem~10.1 and Corollary~10.1, pp.~420--421]{QuarteroniSaccoSaleri2000} (item (3), and the sufficiency in item (2), for a weight)}
+\origin{\cite[Theorem~1.45, pp.~21--22]{Gautschi2004}}
+\otherhypotheses{\cite[Theorem~10.1 and Corollary~10.1, pp.~420--421]{QuarteroniSaccoSaleri2000} for a measure with a weight: item (3), and the sufficiency in item (2)}
 Let $Q$ be a quadrature formula with the nodes $x_1,\dots,x_n$, and let $\omega(x)=(x-x_1)\dotsm(x-x_n)$.
 \begin{enumerate}
 \item $Q$ is interpolatory for $\mu$ if and only if its degree of exactness is at least $n-1$. Then $Q(f)=\int p\,d\mu$ for every function $f$ that is
@@ -89,12 +90,14 @@ The trapezoidal sums $T_N(f)$ and their error are the subject of Page~\ref{sec:t
 
 \begin{definition}[Newton--Cotes formulas, midpoint rule, and Simpson's rule]\label{def:newton-cotes-formulas}
 \uses{def:quadrature-formula, def:trapezoidal-sum}
-\origin{\cite[(5.1.13) and~(5.1.15), pp.~256--257, (5.2.2), pp.~263--264, and (5.2.18), p.~269]{Atkinson1989};
+\origin{\cite[(5.1.13) and~(5.1.16), pp.~256--257, (5.2.2), pp.~263--264, and (5.2.18), p.~269]{Atkinson1989};
 \cite[Section~9.2, pp.~373--377, and Section~9.3, pp.~378--379]{QuarteroniSaccoSaleri2000}}
+\othermeaning{\cite[p.~269]{Atkinson1989} and \cite[Section~9.3, pp.~378--379]{QuarteroniSaccoSaleri2000}: the formulas of item (1) are called closed, and the name is also used for the open
+formulas, which do not use the end points, such as the midpoint rule}
 Let $a<b$ be real numbers.
 \begin{enumerate}
 \item Let $m\ge1$. The \emph{Newton--Cotes formula} with $m+1$ nodes on $[a,b]$ is the interpolatory quadrature formula for the Lebesgue measure on
-$[a,b]$ with the nodes $a+\frac im(b-a)$ for $0\le i\le m$.
+$[a,b]$ with the nodes $a+\frac im(b-a)$ for $0\le i\le m$. It is also called the \emph{closed} Newton--Cotes formula, because it uses the end points.
 \item Let $N\ge1$ be an integer, let $h=\frac{b-a}N$, and let $x_k=a+kh$ for $0\le k\le N$. For a function $f$ on $[a,b]$ the \emph{composite midpoint
 rule} and the \emph{composite Simpson rule} with $N$ parts are
 \[
@@ -112,7 +115,7 @@ S_1(f)=\frac{b-a}6\Bigl(f(a)+4f\Bigl(\frac{a+b}2\Bigr)+f(b)\Bigr).
 
 \begin{proposition}[Newton--Cotes formulas]\label{prop:newton-cotes-formulas}
 \uses{def:newton-cotes-formulas}
-\origin{\cite[Theorem~9.2, pp.~380--381, and Tables~9.2 and~9.6, pp.~380 and~383]{QuarteroniSaccoSaleri2000} (item (2) with an error formula, for even $m$, and the weights);
+\origin{\cite[Theorem~9.2, pp.~380--381, and Tables~9.2 and~9.6, pp.~379 and~383]{QuarteroniSaccoSaleri2000} (item (2) with an error formula, for even $m$, and the weights);
 \cite[Theorem~5.1, pp.~264--265]{Atkinson1989} (item (2) with an error formula, for even $m$)}
 Let $m\ge1$.
 \begin{enumerate}
@@ -167,7 +170,7 @@ $\frac13T_N(f)$, and those at the midpoints give $\frac23M_N(f)$. The last formu
 
 \begin{theorem}[Errors of the midpoint rule and of Simpson's rule]\label{thm:error-of-the-midpoint-and-simpson-rules}
 \uses{def:newton-cotes-formulas}
-\origin{\cite[Section~9.2.1, (9.6) and~(9.8), pp.~373--374]{QuarteroniSaccoSaleri2000} (item (1)); \cite[(5.1.14) and~(5.1.16), pp.~256--257]{Atkinson1989} (item (2))}
+\origin{\cite[Section~9.2.1, (9.6) and~(9.8), pp.~373--374]{QuarteroniSaccoSaleri2000} (item (1)); \cite[(5.1.15), p.~257, and (5.1.17), p.~258]{Atkinson1989} (item (2))}
 Let $f\colon[a,b]\to\mathbb{R}$, let $N\ge1$, and let $h=\frac{b-a}N$.
 \begin{enumerate}
 \item If $f$ is of class $C^2$, then there is $\eta\in[a,b]$ with
@@ -215,9 +218,10 @@ derivative is nearly constant the midpoint rule has half of this error, with the
 
 \begin{theorem}[Gaussian quadrature]\label{thm:gaussian-quadrature}
 \uses{def:quadrature-formula, def:orthogonal-polynomials, thm:existence-orthogonal-polynomials}
-\earliest{\cite[Sections~4 and~5, pp.~415--416]{Stieltjes1884} (for a weight on a bounded interval: the formula and the sign of the weights)}
-\origin{\cite[Theorems~3.4.1 and~3.4.2, pp.~47--48]{Szego1939}; \cite[Theorem~5.3, pp.~272--276]{Atkinson1989} (for a weight);
-\cite[Theorems~1.45 and~1.46, pp.~21--23]{Gautschi2004}}
+\earliest{\cite[Theorems~3.4.1 and~3.4.2, pp.~46--48]{Szego1939}}
+\origin{\cite[Theorems~1.45 and~1.46, pp.~21--23]{Gautschi2004}}
+\otherhypotheses{\cite[Sections~4 and~5, pp.~415--416]{Stieltjes1884} for a weight on a bounded interval: the formula and the sign of the weights;
+\cite[Theorem~5.3, pp.~272--276]{Atkinson1989} for a weight}
 Let $n\ge1$. There is exactly one quadrature formula $G_n$ with $n$ nodes whose degree of exactness for $\mu$ is $2n-1$. It is called the
 \emph{Gaussian quadrature formula} with $n$ nodes for $\mu$. Its nodes $x_1,\dots,x_n$ are the zeros of the orthogonal polynomial $p_n$. They are interior
 points of $I$. Its weights are
@@ -249,8 +253,8 @@ called the \emph{Gauss--Legendre formula}.
 
 \begin{theorem}[Error of Gaussian quadrature]\label{thm:error-of-gaussian-quadrature}
 \uses{thm:gaussian-quadrature}
-\origin{\cite[Corollary to Theorem~1.48, p.~24]{Gautschi2004} (item (1)); \cite[Theorem~5.3, pp.~272--274, and (5.3.28), p.~276]{Atkinson1989}
-(for a weight)}
+\origin{\cite[Corollary to Theorem~1.48, p.~24]{Gautschi2004} (item (1)); \cite[(5.3.28), p.~276, and (5.3.30), p.~277]{Atkinson1989} (item (2))}
+\otherhypotheses{\cite[Theorem~5.3, pp.~272--274]{Atkinson1989} for a weight: item (1)}
 \begin{enumerate}
 \item Let $[a,b]$ be a compact interval with $I\subseteq[a,b]$, and let $f\colon[a,b]\to\mathbb{R}$ be of class $C^{2n}$. Then there is $\eta\in[a,b]$ with
 \[
@@ -288,8 +292,9 @@ most $m$ (Definition~\ref{def:best-approximation} and Theorem~\ref{thm:best-appr
 
 \begin{theorem}[Convergence for continuous functions]\label{thm:convergence-of-gaussian-quadrature}
 \uses{thm:gaussian-quadrature, def:best-approximation}
-\earliest{\cite[Section~6, pp.~420--421]{Stieltjes1884} (item (2), for bounded integrable functions)}
-\origin{\cite[Theorem~5.4, pp.~277--278]{Atkinson1989} (items (1) and (2)); \cite[Theorem~15.2.3, p.~342]{Szego1939} (item (2))}
+\earliest{\cite[Theorem~15.2.3, p.~342]{Szego1939} (item (2), also for functions that are integrable in the sense of Riemann and Stieltjes)}
+\otherhypotheses{\cite[Section~6, pp.~420--421]{Stieltjes1884} for the Lebesgue measure on $[-1,1]$, and \cite[Section~8, pp.~424--426]{Stieltjes1884} for a weight whose integral over every
+subinterval is positive: item (2), for bounded integrable functions; \cite[Theorem~5.4, pp.~277--278]{Atkinson1989} for a weight: item (2), and item (1) for the Gaussian formulas}
 Let $[a,b]$ be a compact interval with $I\subseteq[a,b]$, and let $f\colon[a,b]\to\mathbb{R}$ be continuous.
 \begin{enumerate}
 \item Let $Q$ be a quadrature formula with nodes in $[a,b]$, with weights $w_i\ge0$, and with degree of exactness at least $m\ge0$ for $\mu$. Then
@@ -321,7 +326,7 @@ So for functions of class $C^k$ on $[-1,1]$ the error is at most a constant time
 
 \begin{proposition}[Gaussian quadrature from the Jacobi matrix]\label{prop:gaussian-quadrature-jacobi-matrix}
 \uses{thm:gaussian-quadrature, prop:jacobi-matrix-orthogonal-polynomials}
-\origin{\cite[Theorem~3.1 with its Corollary, p.~153]{Gautschi2004}}
+\origin{\cite[Theorem~3.1, p.~153]{Gautschi2004}}
 Let $n\ge1$, and let $J_n$ be the symmetric matrix of Proposition~\ref{prop:jacobi-matrix-orthogonal-polynomials}, with the entries
 $a_0,\dots,a_{n-1}$ on the diagonal and $\sqrt{b_1},\dots,\sqrt{b_{n-1}}$ next to it. The nodes of $G_n$ are the eigenvalues of $J_n$. If
 $v=(v_1,\dots,v_n)^{\mathsf T}\in\mathbb{R}^n$ is an eigenvector for the node $x_i$ with $v_1^2+\dots+v_n^2=1$, then the weight is $w_i=\mu(\mathbb{R})\,v_1^2$.
@@ -342,7 +347,7 @@ Let $n\ge1$, and let $x_i=\cos\frac{(2i-1)\pi}{2n}$ for $1\le i\le n$. For every
 \[
 \int_{-1}^1\frac{f(x)}{\sqrt{1-x^2}}\,dx=\frac\pi n\sum_{i=1}^nf(x_i).
 \]
-So the sum on the right is the Gaussian quadrature formula for the weight $(1-x^2)^{-1/2}$ on $(-1,1)$. All its weights are equal.
+So the sum on the right, with the nodes in the opposite order, is the Gaussian quadrature formula for the weight $(1-x^2)^{-1/2}$ on $(-1,1)$. All its weights are equal.
 \end{theorem}
 
 \begin{proof}
@@ -421,8 +426,9 @@ rule also uses three values, and its error is $-\frac1{90}e^\eta$.
 \history
 
 Gauss's formula for the integral over an interval is older than its theory for general weights, which Heine presented in his treatise on spherical harmonics. Stieltjes names this treatise as the
-source of the first part of his paper of 1884 \cite[p.~410]{Stieltjes1884}. He considered a weight on a bounded interval, showed that the weights of the formula are positive, and asked a question that according to him had not been treated before:
-whether the formulas approximate the integral as closely as one likes. He proved this for every bounded integrable function \cite[Sections~5 and~6, pp.~416--421]{Stieltjes1884}. Gautschi attributes the positivity of
+source of the first part of his paper of 1884 \cite[p.~410]{Stieltjes1884}. He considered a weight on a bounded interval, showed that the weights of the formula are positive \cite[Section~5, p.~416]{Stieltjes1884}, and asked a question that according to him had not been treated before:
+whether the formulas approximate the integral as closely as one likes \cite[p.~409]{Stieltjes1884}. He answered it, for bounded integrable functions, for Gauss's own formula and for the weights whose integral over every
+subinterval is positive \cite[Sections~6 and~8, pp.~420--426]{Stieltjes1884}. Szeg\H{o} has the convergence for an arbitrary distribution on a bounded interval \cite[Theorem~15.2.3, p.~342]{Szego1939}. Gautschi attributes the positivity of
 the weights to Stieltjes, and the derivation of the formula from Hermite interpolation to Markov \cite[pp.~23--24]{Gautschi2004}.
 
 The theory is part of the book of Szeg\H{o} on orthogonal polynomials \cite{Szego1939}, and the textbook of Atkinson treats it together with the trapezoidal rule, Simpson's rule, and the Newton--Cotes formulas
@@ -435,6 +441,7 @@ of a symmetric matrix, and its variants for the formulas with prescribed end poi
 The composite Simpson rule, its exactness for the polynomials of degree at most $3$, and the formula for its error are in
 \nolinkurl{TauCeti/MeasureTheory/Integral/IntervalIntegral/SimpsonRule.lean}. The exactness of the interpolatory formula with $n$ nodes on an interval for the
 polynomials of degree less than $n$ is in \nolinkurl{TauCeti/Analysis/Polynomial/Integral.lean}, and a formula for the error of an arbitrary quadrature formula on an
-interval is in the file \nolinkurl{PeanoKernel.lean} next to the one on Simpson's rule. These files are by the Tau Ceti contributors. Mathlib has the
-Gauss--Chebyshev formula in the file \nolinkurl{ChebyshevGauss.lean} of its folder on the Chebyshev polynomials. No declaration was found for the Gaussian formula of a general measure, for
-the Newton--Cotes formulas with more than three nodes, or for the formulas with prescribed end points.
+interval is in the file \nolinkurl{PeanoKernel.lean} next to the one on Simpson's rule. The bound for the error of the midpoint rule is in \nolinkurl{TauCeti/Analysis/Calculus/Taylor/LipschitzDeriv.lean}, and the
+convergence of the Gaussian formulas for the weight $(1-x^2)^{-1/2}$ and continuous functions is in the file \nolinkurl{Arcsine.lean} of the folder on the Chebyshev polynomials. These files are by the Tau Ceti
+contributors. Mathlib has the Gauss--Chebyshev formula in the file \nolinkurl{ChebyshevGauss.lean} of its folder on the Chebyshev polynomials. No declaration was found for the Gaussian formula of a general measure, for
+the weights of the Newton--Cotes formulas with more than three nodes, or for the formulas with prescribed end points.

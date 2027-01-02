@@ -18,7 +18,8 @@ This page contains:
 * Runge–Kutta methods, the existence of their stages, and their order ({prf:ref}`def-runge-kutta-method`, {prf:ref}`prop-runge-kutta-stages`,
   {prf:ref}`lem-local-runge-kutta-stages`, {prf:ref}`def-order-of-a-runge-kutta-method`, and {prf:ref}`prop-bounds-for-the-order-of-runge-kutta-methods`), and the
   reduction to autonomous equations ({prf:ref}`thm-reduction-to-autonomous-equations`);
-* the conditions for the order: rooted trees ({prf:ref}`def-rooted-trees-and-elementary-weights`), the expansions of the exact solution and of the approximate one
+* the conditions for the order: rooted trees ({prf:ref}`def-rooted-trees-and-elementary-weights`), elementary differentials ({prf:ref}`lem-symmetry-of-higher-derivatives` and
+  {prf:ref}`def-elementary-differentials`), the expansions of the exact solution and of the approximate one
   ({prf:ref}`thm-expansion-in-rooted-trees`), the theorem on order and trees ({prf:ref}`thm-order-and-rooted-trees`), and the eight conditions for order $4$
   ({prf:ref}`cor-runge-kutta-order-conditions`);
 * convergence ({prf:ref}`thm-convergence-of-runge-kutta-methods`);
@@ -136,7 +137,8 @@ Here $x$ is the solution of $x'=f(t,x)$ with $x(t_0)=x_0$ on an interval around 
 property.
 :::
 
-The solution exists and is unique near $t_0$ by {prf:ref}`thm-picard-lindelof` and {prf:ref}`thm-ode-uniqueness`. {prf:ref}`thm-order-and-rooted-trees` shows that it suffices to consider the spaces $\mathbb{R}^n$ with $n\le p$.
+The solution exists and is unique near $t_0$ by {prf:ref}`thm-maximal-solution-ode`, because a map of class $C^1$ is locally Lipschitz in the state. If the row sum condition holds, then it suffices to consider the spaces $\mathbb{R}^n$ with $n\le p$, by
+{prf:ref}`thm-order-and-rooted-trees`.
 
 :::{prf:proposition} Bounds for the order
 :label: prop-bounds-for-the-order-of-runge-kutta-methods
@@ -205,13 +207,38 @@ So $|\bullet|=\gamma(\bullet)=\sigma(\bullet)=w_i(\bullet)=1$ and $w(\bullet)=\s
 The density is the product, over all vertices $v$, of the number of vertices of the part of $\tau$ that consists of $v$ and everything above it. For example, the tree $\tau=[\bullet,[\bullet]]$ has $4$ vertices, and $\gamma(\tau)=4\cdot1\cdot2\cdot1=8$.
 If the row sum condition holds, then $\sum_ja_{ij}w_j(\bullet)=c_i$, so every child that is a leaf contributes a factor $c_i$. For this tree $w(\tau)=\sum_{i,j}b_ic_ia_{ij}c_j$.
 
-Let $U\subseteq E$ be open, and let $f\colon U\to E$ be of class $C^p$ with $p\ge1$. The derivative $D^mf(y)$ is an $m$-linear map for $m\le p$ ({prf:ref}`def-frechet-derivative`), and it is symmetric: for $m\ge2$ it does not change if the
-first two arguments are exchanged, by {prf:ref}`thm-symmetric-second-derivative` for $D^{m-2}f$, and by induction it does not change if the last $m-1$ arguments are permuted. The *elementary differential* of a rooted tree
-$\tau=[\tau_1,\dots,\tau_m]$ with $|\tau|\le p$ is the map $f_\tau\colon U\to E$ with
+The derivatives of a map at a point are multilinear maps. In the next definition the order of their arguments must not matter.
+
+:::{prf:lemma} Symmetry of the higher derivatives
+:label: lem-symmetry-of-higher-derivatives
+
+Let $X$ and $Y$ be real normed spaces, let $U\subseteq X$ be open, let $m\ge2$, and let $f\colon U\to Y$ be of class $C^m$. For every $y\in U$ the $m$-linear map $D^mf(y)$ of {prf:ref}`def-frechet-derivative` is symmetric: the value
+$D^mf(y)(v_1,\dots,v_m)$ does not change if the vectors $v_1,\dots,v_m\in X$ are permuted.
+:::
+
+:::{prf:proof}
+We use induction on $m$. Let $m\ge2$, and if $m\ge3$, suppose that the claim holds for $m-1$. The map $g=D^{m-2}f$ is of class $C^2$, and $D^mf(y)(v_1,\dots,v_m)$ is the value of $D^2g(y)(v_1,v_2)$ at $(v_3,\dots,v_m)$. So $v_1$ and $v_2$ can be exchanged, by
+{prf:ref}`thm-symmetric-second-derivative`(2). For $m=2$ this is the claim. For $m\ge3$ we have
+
+$$
+D^mf(y)(v_1,\dots,v_m)=\lim_{t\to0}\frac1t\bigl(D^{m-1}f(y+tv_1)-D^{m-1}f(y)\bigr)(v_2,\dots,v_m)
+$$
+
+by {prf:ref}`prop-frechet-derivative-rules`(1), and by the inductive hypothesis the right-hand side does not change if $v_2,\dots,v_m$ are permuted. These permutations and the exchange of the first two arguments generate all permutations, because the transposition of $1$ and
+$k\ge3$ is the product $(2\,k)(1\,2)(2\,k)$.
+:::
+
+:::{prf:definition} Elementary differentials
+:label: def-elementary-differentials
+
+Let $U\subseteq E$ be open, and let $f\colon U\to E$ be of class $C^p$ with $p\ge1$. The *elementary differential* of $f$ for a rooted tree $\tau=[\tau_1,\dots,\tau_m]$ with $|\tau|\le p$ is the map $f_\tau\colon U\to E$ that is defined recursively by
 
 $$
 f_\tau(y)=D^mf(y)\bigl(f_{\tau_1}(y),\dots,f_{\tau_m}(y)\bigr),\qquad f_\bullet=f .
 $$
+
+It does not depend on the order of $\tau_1,\dots,\tau_m$, by {prf:ref}`lem-symmetry-of-higher-derivatives`.
+:::
 
 For example, $f_{[\bullet]}(y)=Df(y)f(y)$ is the second derivative of a solution $x$ of $x'=f(x)$ at a time where $x$ has the value $y$.
 
@@ -263,7 +290,7 @@ D^mf(y)(\delta,\dots,\delta)=\sum_{(\tau_1,\dots,\tau_m)}\Bigl(\prod_{k=1}^m\fra
 $$
 
 where the sum runs over all $m$-tuples of trees with at most $q$ vertices. The tuples with $|\tau_1|+\dots+|\tau_m|>q$ contribute $O(h^{q+1})$. The other tuples give the trees $\tau=[\tau_1,\dots,\tau_m]$ with $|\tau|\le q+1$, and all these trees occur, with $m\le q$.
-If $m_1,\dots,m_r$ are the multiplicities of the different trees among the $\tau_k$, then $\tau$ comes from $\frac{m!}{m_1!\dotsm m_r!}$ tuples. So the coefficient of $f_\tau(y)$ in $f(u)$ is
+If $m_1,\dots,m_r$ are the multiplicities of the different trees among the $\tau_k$, then $\tau$ comes from $\frac{m!}{m_1!\dotsm m_r!}$ tuples, and by {prf:ref}`lem-symmetry-of-higher-derivatives` all of them give the same vector $f_\tau(y)$. So the coefficient of $f_\tau(y)$ in $f(u)$ is
 
 $$
 \frac1{m!}\cdot\frac{m!}{m_1!\dotsm m_r!}\prod_{k=1}^m\frac{h^{|\tau_k|}\alpha(\tau_k)}{\sigma(\tau_k)}=\frac{h^{|\tau|-1}\alpha'(\tau)}{\sigma(\tau)} .
@@ -612,7 +639,10 @@ sufficient (Theorem 3 of {cite}`Bornemann2002`).
 
 Mitsui and Sugiura attribute the simplifying assumptions and
 {prf:ref}`thm-simplifying-assumptions` to Butcher, and they use $B(s)$ and $C(s)$ as the
-definition of a collocation method (Section 2 of {cite}`MitsuiSugiura1988`).
+definition of a collocation method (Section 2 of {cite}`MitsuiSugiura1988`). Quarteroni, Sacco,
+and Saleri describe the methods of Gauss, Radau, and Lobatto type with their coefficients for few
+stages, and they state the orders without proofs (Section 11.8.3, pp. 514–516 of
+{cite}`QuarteroniSaccoSaleri2000`).
 
 An explicit method of order $p\ge5$ needs more than $p$ stages. Atkinson and Quarteroni, Sacco,
 and Saleri give tables for small orders, without proofs, and refer to Butcher (Table 6.23, p. 424
@@ -621,5 +651,5 @@ of {cite}`Atkinson1989`) (Property 11.4, pp. 510–511 of {cite}`QuarteroniSacco
 % formalisation-note
 
 Runge–Kutta methods are in the folder `RungeKutta` of `TauCeti/Analysis/ODE`: tableaux and stages, the Lipschitz condition and the error bound for explicit methods, the order and its reduction to autonomous equations, the elementary weights, the conditions $B$ and $C$, and collocation. The rooted trees with their densities and symmetries are in
-the file `Basic.lean` of the folder `TauCeti/Combinatorics/ButcherTree`. These files are by the Tau Ceti contributors. No declaration was found for the theorem that connects the order with the elementary weights, for the condition $D$, for the orders of the classical method and of the Gauss methods, or for the order of
+the file `Basic.lean` of the folder `TauCeti/Combinatorics/ButcherTree`, and the symmetry of the higher derivatives is in the file `SymmetricFinite.lean` of the folder `TauCeti/Analysis/Calculus/IteratedFDeriv`. These files are by the Tau Ceti contributors. No declaration was found for the theorem that connects the order with the elementary weights, for the condition $D$, for the orders of the classical method and of the Gauss methods, or for the order of
 collocation methods in terms of their quadrature formulas.

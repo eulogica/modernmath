@@ -99,7 +99,7 @@ The trapezoidal sums $T_N(f)$ and their error are the subject of [](#sec-trapezo
 Let $a<b$ be real numbers.
 
 1. Let $m\ge1$. The *Newton–Cotes formula* with $m+1$ nodes on $[a,b]$ is the interpolatory quadrature formula for the Lebesgue measure on
-   $[a,b]$ with the nodes $a+\frac im(b-a)$ for $0\le i\le m$.
+   $[a,b]$ with the nodes $a+\frac im(b-a)$ for $0\le i\le m$. It is also called the *closed* Newton–Cotes formula, because it uses the end points.
 1. Let $N\ge1$ be an integer, let $h=\frac{b-a}N$, and let $x_k=a+kh$ for $0\le k\le N$. For a function $f$ on $[a,b]$ the *composite midpoint
    rule* and the *composite Simpson rule* with $N$ parts are
 
@@ -366,7 +366,7 @@ $$
 \int_{-1}^1\frac{f(x)}{\sqrt{1-x^2}}\,dx=\frac\pi n\sum_{i=1}^nf(x_i).
 $$
 
-So the sum on the right is the Gaussian quadrature formula for the weight $(1-x^2)^{-1/2}$ on $(-1,1)$. All its weights are equal.
+So the sum on the right, with the nodes in the opposite order, is the Gaussian quadrature formula for the weight $(1-x^2)^{-1/2}$ on $(-1,1)$. All its weights are equal.
 :::
 
 :::{prf:proof}
@@ -450,12 +450,15 @@ $P_0=1$, $P_1=x$, $P_2=\frac12(3x^2-1)$, and $P_3=\frac12(5x^3-3x)$.
 Gauss's formula for the integral over an interval is older than its theory for general weights,
 which Heine presented in his treatise on spherical harmonics. Stieltjes names this treatise as the
 source of the first part of his paper of 1884 (p. 410 of {cite}`Stieltjes1884`). He considered a
-weight on a bounded interval, showed that the weights of the formula are positive, and asked a
-question that according to him had not been treated before: whether the formulas approximate the
-integral as closely as one likes. He proved this for every bounded integrable function (Sections 5
-and 6, pp. 416–421 of {cite}`Stieltjes1884`). Gautschi attributes the positivity of the weights to
-Stieltjes, and the derivation of the formula from Hermite interpolation to Markov (pp. 23–24 of
-{cite}`Gautschi2004`).
+weight on a bounded interval, showed that the weights of the formula are positive (Section 5, p.
+416 of {cite}`Stieltjes1884`), and asked a question that according to him had not been treated
+before: whether the formulas approximate the integral as closely as one likes (p. 409 of
+{cite}`Stieltjes1884`). He answered it, for bounded integrable functions, for Gauss's own formula
+and for the weights whose integral over every subinterval is positive (Sections 6 and 8, pp.
+420–426 of {cite}`Stieltjes1884`). Szegő has the convergence for an arbitrary distribution on a
+bounded interval (Theorem 15.2.3, p. 342 of {cite}`Szego1939`). Gautschi attributes the positivity
+of the weights to Stieltjes, and the derivation of the formula from Hermite interpolation to
+Markov (pp. 23–24 of {cite}`Gautschi2004`).
 
 The theory is part of the book of Szegő on orthogonal polynomials {cite:p}`Szego1939`, and the
 textbook of Atkinson treats it together with the trapezoidal rule, Simpson's rule, and the
@@ -472,6 +475,7 @@ are in the book of Gautschi (Section 3.1 of {cite}`Gautschi2004`).
 The composite Simpson rule, its exactness for the polynomials of degree at most $3$, and the formula for its error are in
 `TauCeti/MeasureTheory/Integral/IntervalIntegral/SimpsonRule.lean`. The exactness of the interpolatory formula with $n$ nodes on an interval for the
 polynomials of degree less than $n$ is in `TauCeti/Analysis/Polynomial/Integral.lean`, and a formula for the error of an arbitrary quadrature formula on an
-interval is in the file `PeanoKernel.lean` next to the one on Simpson's rule. These files are by the Tau Ceti contributors. Mathlib has the
-Gauss–Chebyshev formula in the file `ChebyshevGauss.lean` of its folder on the Chebyshev polynomials. No declaration was found for the Gaussian formula of a general measure, for
-the Newton–Cotes formulas with more than three nodes, or for the formulas with prescribed end points.
+interval is in the file `PeanoKernel.lean` next to the one on Simpson's rule. The bound for the error of the midpoint rule is in `TauCeti/Analysis/Calculus/Taylor/LipschitzDeriv.lean`, and the
+convergence of the Gaussian formulas for the weight $(1-x^2)^{-1/2}$ and continuous functions is in the file `Arcsine.lean` of the folder on the Chebyshev polynomials. These files are by the Tau Ceti
+contributors. Mathlib has the Gauss–Chebyshev formula in the file `ChebyshevGauss.lean` of its folder on the Chebyshev polynomials. No declaration was found for the Gaussian formula of a general measure, for
+the weights of the Newton–Cotes formulas with more than three nodes, or for the formulas with prescribed end points.

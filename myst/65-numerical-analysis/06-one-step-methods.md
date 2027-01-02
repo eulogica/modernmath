@@ -300,7 +300,7 @@ uniformly to a solution with the value $y_0$ at $t_0$. This is $x$, a contradict
 :::
 
 Without a Lipschitz condition there can be several solutions. For $E=\mathbb{R}$, $f(t,y)=2\sqrt{|y|}$, and $y_0=0$ all Euler polygons are $0$, but $x(t)=(t-t_0)^2$ is also a solution. So
-not every solution is a limit of Euler polygons. For Lipschitz right-hand sides, existence and uniqueness are proved in {prf:ref}`thm-picard-lindelof`.
+not every solution is a limit of Euler polygons. For Lipschitz right-hand sides, existence is proved in {prf:ref}`thm-picard-lindelof` and uniqueness in {prf:ref}`thm-ode-uniqueness`.
 
 (sec-implicit-euler)=
 ## Two implicit methods
@@ -426,19 +426,23 @@ method, for which it refers to a book of Euler, and it names Cauchy for the proo
 converges (p. 167 of {cite}`Runge1895`). It then derives methods of higher order.
 
 {prf:ref}`thm-peano-existence` is called Peano's theorem in the textbooks. Teschl proves it with
-Euler polygons (Theorem 2.19, p. 56 of {cite}`Teschl2012`). Hubbard and West use the convergence
-of the Euler polygons for Lipschitz right-hand sides to prove the existence of solutions (Theorems
-4.5.5 and 4.5.6, pp. 177–179 of {cite}`HubbardWest1991`).
+Euler polygons for equal steps (Theorem 2.19, pp. 54–56 of {cite}`Teschl2012`). Hubbard and West
+use the convergence of the Euler polygons for Lipschitz right-hand sides to prove the existence of
+solutions (Theorems 4.5.5 and 4.5.6, pp. 177–179 of {cite}`HubbardWest1991`).
 
 The terms consistency, stability, and convergence are those of the textbooks of Atkinson (Sections
-6.2 and 6.5 of {cite}`Atkinson1989`) and of Quarteroni, Sacco, and Saleri (Sections 11.2 and 11.3
-of {cite}`QuarteroniSaccoSaleri2000`), who treat scalar equations and equal steps. Atkinson also
-analyses the effect of rounding errors on Euler's method and gives the main term of its error.
+6.2, 6.3, 6.5, and 6.10 of {cite}`Atkinson1989`) and of Quarteroni, Sacco, and Saleri (Sections
+11.2 and 11.3 of {cite}`QuarteroniSaccoSaleri2000`), who treat scalar equations and equal steps.
+Atkinson also analyses the effect of rounding errors on Euler's method and gives the main term of
+its error. Quarteroni, Sacco, and Saleri define the two implicit methods of
+{prf:ref}`prop-implicit-euler-and-trapezoidal-methods`, and they also call the trapezoidal method
+the Crank–Nicolson method ((11.8) and (11.9), p. 473 of {cite}`QuarteroniSaccoSaleri2000`).
 
 % formalisation-note
 
 One-step methods, the discrete Grönwall inequality for them, their stability, their consistency, and their convergence are in the folder `TauCeti/Analysis/ODE/OneStep` and in the file
-`TauCeti/Analysis/ODE/Gronwall/Discrete.lean`, for grids with arbitrary steps. Euler's method and its error are in `TauCeti/Analysis/ODE/RungeKutta/ExplicitEuler.lean`, and the convergence
-of the Euler polygons for a Lipschitz right-hand side is in `TauCeti/Analysis/ODE/OneStep/EulerPolygon.lean`. These files are by the Tau Ceti contributors. Mathlib has another discrete
-Grönwall inequality in `Mathlib/Analysis/ODE/DiscreteGronwall.lean`. No declaration was found for Peano's existence theorem for differential equations, for the trapezoidal method, or for the
-main term of the error.
+`TauCeti/Analysis/ODE/Gronwall/Discrete.lean`, for grids with arbitrary steps. Euler's method and its error are in `TauCeti/Analysis/ODE/RungeKutta/ExplicitEuler.lean`, and the first part of
+{prf:ref}`thm-peano-existence` and the convergence of the Euler polygons for a Lipschitz right-hand side are in `TauCeti/Analysis/ODE/OneStep/EulerPolygon.lean`. The estimates behind the local errors of the
+implicit Euler method and of the trapezoidal method are in `TauCeti/Analysis/Calculus/Taylor/LipschitzDeriv.lean`. These files are by the Tau Ceti contributors. Mathlib has other discrete
+Grönwall inequalities in `Mathlib/Analysis/ODE/DiscreteGronwall.lean`. No declaration was found for the existence of a solution for a continuous right-hand side, for the solvability, the order, and the
+convergence of the trapezoidal method, or for the main term of the error of Euler's method.

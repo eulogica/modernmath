@@ -1,7 +1,7 @@
 (sec-linear-multistep-methods)=
 # Linear multistep methods
 
-A linear multistep method computes the next approximate value of a solution of a differential equation from several earlier values and slopes, always with the same coefficients. So each step needs only one new slope. But errors of earlier
+A linear multistep method computes the next approximate value of a solution of a differential equation from several earlier values and slopes, always with the same coefficients. So an explicit method needs only one new slope in each step. An implicit method also needs the solution of an equation for the next value. But errors of earlier
 steps can grow in such a recursion, and not every method with a small error in a single step converges.
 
 For example, the methods
@@ -637,7 +637,8 @@ for the order, the root condition, and the theorem that they are necessary and s
 convergence (pp. 40–46 of {cite}`Dahlquist1956`). It also contains the bounds of
 {prf:ref}`thm-first-dahlquist-barrier` (Theorems 4 and 5 of {cite}`Dahlquist1956`). Dahlquist
 shows moreover that the order $2k$ can be attained for every $k$ if the root condition is dropped
-(Theorem 2, p. 47 of {cite}`Dahlquist1956`).
+(Theorem 2, p. 47 of {cite}`Dahlquist1956`). For the existence and uniqueness of the next value of
+an implicit method he refers to a book of Collatz (p. 39 of {cite}`Dahlquist1956`).
 
 The terms of this page are those of the textbooks. Atkinson treats the convergence for
 non-positive coefficients $\alpha_0,\dots,\alpha_{k-1}$ first and then the general theory for the
@@ -645,7 +646,9 @@ equation $x'=\lambda x$ (Sections 6.3 and 6.8 of {cite}`Atkinson1989`). Quartero
 Saleri prove the equivalence of zero-stability and the root condition and quote the barrier
 without a proof (Theorem 11.4 and Property 11.1 of {cite}`QuarteroniSaccoSaleri2000`). They state
 that the backward differentiation formulas are zero-stable only for at most six steps, and refer
-to Cryer (p. 492 of {cite}`QuarteroniSaccoSaleri2000`).
+to Cryer (p. 492 of {cite}`QuarteroniSaccoSaleri2000`). They also state the orders of the methods
+with a predictor and a corrector without a proof (Property 11.3, p. 506 of
+{cite}`QuarteroniSaccoSaleri2000`).
 
 % formalisation-note
 

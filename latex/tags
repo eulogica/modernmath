@@ -22078,3 +22078,5 @@ ZE3R sec:algebraic-stability
 ZE3S def:b-stability-and-algebraic-stability
 ZE3T thm:algebraic-stability
 ZE3U thm:stability-of-gauss-and-radau-methods
+ZE3V lem:symmetry-of-higher-derivatives
+ZE3W def:elementary-differentials

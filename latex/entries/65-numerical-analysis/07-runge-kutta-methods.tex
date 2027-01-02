@@ -15,7 +15,8 @@ This page contains:
 \item Runge--Kutta methods, the existence of their stages, and their order (Definition~\ref{def:runge-kutta-method}, Proposition~\ref{prop:runge-kutta-stages},
 Lemma~\ref{lem:local-runge-kutta-stages}, Definition~\ref{def:order-of-a-runge-kutta-method}, and Proposition~\ref{prop:bounds-for-the-order-of-runge-kutta-methods}), and the
 reduction to autonomous equations (Theorem~\ref{thm:reduction-to-autonomous-equations});
-\item the conditions for the order: rooted trees (Definition~\ref{def:rooted-trees-and-elementary-weights}), the expansions of the exact solution and of the approximate one
+\item the conditions for the order: rooted trees (Definition~\ref{def:rooted-trees-and-elementary-weights}), elementary differentials (Lemma~\ref{lem:symmetry-of-higher-derivatives} and
+Definition~\ref{def:elementary-differentials}), the expansions of the exact solution and of the approximate one
 (Theorem~\ref{thm:expansion-in-rooted-trees}), the theorem on order and trees (Theorem~\ref{thm:order-and-rooted-trees}), and the eight conditions for order $4$
 (Corollary~\ref{cor:runge-kutta-order-conditions});
 \item convergence (Theorem~\ref{thm:convergence-of-runge-kutta-methods});
@@ -52,7 +53,7 @@ In an explicit method $X_1=y$, and each stage is computed from the earlier ones.
 
 \begin{proposition}[Existence of the stages]\label{prop:runge-kutta-stages}
 \uses{def:runge-kutta-method, def:consistency-and-order}
-\origin{\cite[(6.10.25)--(6.10.27), p.~425]{Atkinson1989} (the Lipschitz condition for an explicit method with two stages)}
+\otherhypotheses{\cite[(6.10.25)--(6.10.27), p.~425]{Atkinson1989} for explicit methods with two stages and scalar equations: the Lipschitz condition}
 Let $0\le c_i\le1$ for all $i$, and let $f\colon[t_0,T]\times E\to E$ be continuous and Lipschitz in $y$ with the constant $L$. Let $a=\max_i\sum_j|a_{ij}|$ and $\beta=\sum_i|b_i|$.
 \begin{enumerate}
 \item If $haL<1$, then there is exactly one family of stages at $(t,y)$ with the step $h$ for all $y\in E$ and $t_0\le t\le T-h$, and $F$ is Lipschitz in $y$ with the constant $\beta L/(1-haL)$ for this
@@ -115,7 +116,7 @@ $\|X_i-X_i'\|\le2\|y-y'\|$. So the claim holds with $L=\max\bigl(aM,2M\sum_i|b_i
 By the last claim in (1), another choice of $r$ gives the same stages for all sufficiently small $h$.
 
 \begin{definition}[Order of a Runge--Kutta method]\label{def:order-of-a-runge-kutta-method}
-\uses{def:runge-kutta-method, lem:local-runge-kutta-stages}
+\uses{def:runge-kutta-method, lem:local-runge-kutta-stages, thm:maximal-solution-ode}
 \origin{\cite[Section~2, p.~2]{Bornemann2002} (for $\mathbb{R}^d$); \cite[p.~510]{QuarteroniSaccoSaleri2000}}
 Let $p\ge1$ be an integer. A Runge--Kutta method has \emph{order at least} $p$ if for every real Banach space $E$, every open set $W\subseteq\mathbb{R}\times E$, every map $f\colon W\to E$ of class $C^\infty$, and every point
 $(t_0,x_0)\in W$
@@ -126,7 +127,8 @@ Here $x$ is the solution of $x'=f(t,x)$ with $x(t_0)=x_0$ on an interval around 
 property.
 \end{definition}
 
-The solution exists and is unique near $t_0$ by Theorems~\ref{thm:picard-lindelof} and~\ref{thm:ode-uniqueness}. Theorem~\ref{thm:order-and-rooted-trees} shows that it suffices to consider the spaces $\mathbb{R}^n$ with $n\le p$.
+The solution exists and is unique near $t_0$ by Theorem~\ref{thm:maximal-solution-ode}, because a map of class $C^1$ is locally Lipschitz in the state. If the row sum condition holds, then it suffices to consider the spaces $\mathbb{R}^n$ with $n\le p$, by
+Theorem~\ref{thm:order-and-rooted-trees}.
 
 \begin{proposition}[Bounds for the order]\label{prop:bounds-for-the-order-of-runge-kutta-methods}
 \uses{def:order-of-a-runge-kutta-method}
@@ -194,17 +196,40 @@ So $|\bullet|=\gamma(\bullet)=\sigma(\bullet)=w_i(\bullet)=1$ and $w(\bullet)=\s
 The density is the product, over all vertices $v$, of the number of vertices of the part of $\tau$ that consists of $v$ and everything above it. For example, the tree $\tau=[\bullet,[\bullet]]$ has $4$ vertices, and $\gamma(\tau)=4\cdot1\cdot2\cdot1=8$.
 If the row sum condition holds, then $\sum_ja_{ij}w_j(\bullet)=c_i$, so every child that is a leaf contributes a factor $c_i$. For this tree $w(\tau)=\sum_{i,j}b_ic_ia_{ij}c_j$.
 
-Let $U\subseteq E$ be open, and let $f\colon U\to E$ be of class $C^p$ with $p\ge1$. The derivative $D^mf(y)$ is an $m$-linear map for $m\le p$ (Definition~\ref{def:frechet-derivative}), and it is symmetric: for $m\ge2$ it does not change if the
-first two arguments are exchanged, by Theorem~\ref{thm:symmetric-second-derivative} for $D^{m-2}f$, and by induction it does not change if the last $m-1$ arguments are permuted. The \emph{elementary differential} of a rooted tree
-$\tau=[\tau_1,\dots,\tau_m]$ with $|\tau|\le p$ is the map $f_\tau\colon U\to E$ with
+The derivatives of a map at a point are multilinear maps. In the next definition the order of their arguments must not matter.
+
+\begin{lemma}[Symmetry of the higher derivatives]\label{lem:symmetry-of-higher-derivatives}
+\uses{def:frechet-derivative, def:higher-frechet-derivatives}
+Let $X$ and $Y$ be real normed spaces, let $U\subseteq X$ be open, let $m\ge2$, and let $f\colon U\to Y$ be of class $C^m$. For every $y\in U$ the $m$-linear map $D^mf(y)$ of Definition~\ref{def:frechet-derivative} is symmetric: the value
+$D^mf(y)(v_1,\dots,v_m)$ does not change if the vectors $v_1,\dots,v_m\in X$ are permuted.
+\end{lemma}
+
+\begin{proof}
+\uses{thm:symmetric-second-derivative, prop:frechet-derivative-rules}
+We use induction on $m$. Let $m\ge2$, and if $m\ge3$, suppose that the claim holds for $m-1$. The map $g=D^{m-2}f$ is of class $C^2$, and $D^mf(y)(v_1,\dots,v_m)$ is the value of $D^2g(y)(v_1,v_2)$ at $(v_3,\dots,v_m)$. So $v_1$ and $v_2$ can be exchanged, by
+Theorem~\ref{thm:symmetric-second-derivative}(2). For $m=2$ this is the claim. For $m\ge3$ we have
+\[
+D^mf(y)(v_1,\dots,v_m)=\lim_{t\to0}\frac1t\bigl(D^{m-1}f(y+tv_1)-D^{m-1}f(y)\bigr)(v_2,\dots,v_m)
+\]
+by Proposition~\ref{prop:frechet-derivative-rules}(1), and by the inductive hypothesis the right-hand side does not change if $v_2,\dots,v_m$ are permuted. These permutations and the exchange of the first two arguments generate all permutations, because the transposition of $1$ and
+$k\ge3$ is the product $(2\,k)(1\,2)(2\,k)$.
+\end{proof}
+
+\begin{definition}[Elementary differentials]\label{def:elementary-differentials}
+\uses{def:rooted-trees-and-elementary-weights, def:frechet-derivative, lem:symmetry-of-higher-derivatives}
+\origin{\cite[Section~3, (3), pp.~2--3]{Bornemann2002} (for $\mathbb{R}^d$)}
+Let $U\subseteq E$ be open, and let $f\colon U\to E$ be of class $C^p$ with $p\ge1$. The \emph{elementary differential} of $f$ for a rooted tree $\tau=[\tau_1,\dots,\tau_m]$ with $|\tau|\le p$ is the map $f_\tau\colon U\to E$ that is defined recursively by
 \[
 f_\tau(y)=D^mf(y)\bigl(f_{\tau_1}(y),\dots,f_{\tau_m}(y)\bigr),\qquad f_\bullet=f .
 \]
+It does not depend on the order of $\tau_1,\dots,\tau_m$, by Lemma~\ref{lem:symmetry-of-higher-derivatives}.
+\end{definition}
+
 For example, $f_{[\bullet]}(y)=Df(y)f(y)$ is the second derivative of a solution $x$ of $x'=f(x)$ at a time where $x$ has the value $y$.
 
 \begin{theorem}[Expansions in rooted trees]\label{thm:expansion-in-rooted-trees}
-\uses{def:rooted-trees-and-elementary-weights, lem:local-runge-kutta-stages, def:frechet-derivative}
-\origin{\cite[Lemmas~1 and~2, pp.~3--5]{Bornemann2002} (for one point of $\mathbb{R}^d$)}
+\uses{def:rooted-trees-and-elementary-weights, def:elementary-differentials, lem:local-runge-kutta-stages}
+\otherhypotheses{\cite[Lemmas~1 and~2, pp.~3--5]{Bornemann2002} for one point of $\mathbb{R}^d$ in place of a compact set}
 Let $U\subseteq E$ be open, let $f\colon U\to E$ be of class $C^p$ with $p\ge1$, and let $K\subseteq U$ be compact. Let a Runge--Kutta method be given. There are $h_0>0$ and $C\ge0$ such that the following holds for all $y\in K$ and $0<h\le h_0$, where the sums
 run over all rooted trees with at most $p$ vertices.
 \begin{enumerate}
@@ -220,7 +245,7 @@ run over all rooted trees with at most $p$ vertices.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:taylor-bound, lem:local-runge-kutta-stages, thm:chain-rule-normed}
+\uses{thm:taylor-bound, lem:local-runge-kutta-stages, thm:chain-rule-normed, def:elementary-differentials, lem:symmetry-of-higher-derivatives}
 As in the proof of Lemma~\ref{lem:local-runge-kutta-stages} there are $\rho>0$ and $M\ge0$ such that $u\in U$ and $\|D^mf(u)\|\le M$ for $0\le m\le p$ whenever $\|u-y\|\le\rho$ for some $y\in K$. So the vectors $f_\tau(y)$ with $|\tau|\le p$ are bounded for $y\in K$.
 In this proof the constants in $O(h^k)$ do not depend on $y\in K$, and they hold for $0<h\le h_0$, where $h_0$ is chosen small enough.
 
@@ -241,7 +266,7 @@ For $m\ge1$ we can replace $v$ by $\delta$ in all $m$ arguments, one after the o
 D^mf(y)(\delta,\dots,\delta)=\sum_{(\tau_1,\dots,\tau_m)}\Bigl(\prod_{k=1}^m\frac{h^{|\tau_k|}\alpha(\tau_k)}{\sigma(\tau_k)}\Bigr)D^mf(y)\bigl(f_{\tau_1}(y),\dots,f_{\tau_m}(y)\bigr),
 \]
 where the sum runs over all $m$-tuples of trees with at most $q$ vertices. The tuples with $|\tau_1|+\dots+|\tau_m|>q$ contribute $O(h^{q+1})$. The other tuples give the trees $\tau=[\tau_1,\dots,\tau_m]$ with $|\tau|\le q+1$, and all these trees occur, with $m\le q$.
-If $m_1,\dots,m_r$ are the multiplicities of the different trees among the $\tau_k$, then $\tau$ comes from $\frac{m!}{m_1!\dotsm m_r!}$ tuples. So the coefficient of $f_\tau(y)$ in $f(u)$ is
+If $m_1,\dots,m_r$ are the multiplicities of the different trees among the $\tau_k$, then $\tau$ comes from $\frac{m!}{m_1!\dotsm m_r!}$ tuples, and by Lemma~\ref{lem:symmetry-of-higher-derivatives} all of them give the same vector $f_\tau(y)$. So the coefficient of $f_\tau(y)$ in $f(u)$ is
 \[
 \frac1{m!}\cdot\frac{m!}{m_1!\dotsm m_r!}\prod_{k=1}^m\frac{h^{|\tau_k|}\alpha(\tau_k)}{\sigma(\tau_k)}=\frac{h^{|\tau|-1}\alpha'(\tau)}{\sigma(\tau)} .
 \]
@@ -271,7 +296,7 @@ because $\prod_k\alpha_j(\tau_k)=w_j([\tau_1,\dots,\tau_m])$. If $q+1<p$, we ins
 
 \begin{theorem}[Order and rooted trees]\label{thm:order-and-rooted-trees}
 \uses{def:order-of-a-runge-kutta-method, def:rooted-trees-and-elementary-weights}
-\origin{\cite[Theorem~3, p.~5]{Bornemann2002} (that the condition on the trees is sufficient)}
+\otherhypotheses{\cite[Theorem~3, p.~5]{Bornemann2002} for equations in $\mathbb{R}^d$: that the condition on the trees is sufficient}
 Let a Runge--Kutta method satisfy the row sum condition, and let $p\ge1$. The following are equivalent.
 \begin{enumerate}
 \item The method has order at least $p$.
@@ -321,7 +346,7 @@ The number of conditions grows fast: there are $9$, $20$, and $48$ rooted trees 
 
 \begin{theorem}[Convergence of Runge--Kutta methods]\label{thm:convergence-of-runge-kutta-methods}
 \uses{def:order-of-a-runge-kutta-method, prop:runge-kutta-stages, lem:local-runge-kutta-stages}
-\origin{\cite[Theorem~6.9, p.~426]{Atkinson1989} (scalar equations and an increment function that is Lipschitz)}
+\otherhypotheses{\cite[Theorem~6.9, p.~426]{Atkinson1989} for scalar equations, equal steps, and an increment function that is Lipschitz}
 \begin{enumerate}
 \item Let $\sum_ib_i=1$ and $0\le c_i\le1$ for all $i$, let $f\colon[t_0,T]\times E\to E$ be continuous and Lipschitz in $y$, and let $x$ be a solution of $x'=f(t,x)$ on $[t_0,T]$. Let $x_0,\dots,x_N$ be the points that the method gives for a grid with the mesh $H$ on $[t_0,T]$.
 Then $\max_n\|x(t_n)-x_n\|\to0$ for $H\to0$ and $x_0\to x(t_0)$.
@@ -353,8 +378,8 @@ $e^{L(T-t_0)}\|x(t_0)-x_0\|+C_1H^p\,G(0,L,1,T-t_0)$.
 
 \begin{proposition}[Explicit methods with two stages]\label{prop:explicit-methods-with-two-stages}
 \uses{def:order-of-a-runge-kutta-method}
-\earliest{\cite[(2) and~(3), pp.~168--169]{Runge1895} (the two methods in (2) for scalar equations)}
-\origin{\cite[(6.10.10)--(6.10.15), pp.~421--422]{Atkinson1989}; \cite[Section~11.8.1, pp.~511--512]{QuarteroniSaccoSaleri2000}}
+\otherhypotheses{for scalar equations: \cite[(2) and~(3), pp.~168--169]{Runge1895}, the two methods in (2); \cite[(6.10.10)--(6.10.15), pp.~421--422]{Atkinson1989} and
+\cite[Section~11.8.1, pp.~511--512]{QuarteroniSaccoSaleri2000}, item (1)}
 Consider an explicit method with two stages that satisfies the row sum condition. So $c_1=0$ and $a_{21}=c_2$.
 \begin{enumerate}
 \item The method has order $2$ if and only if $c_2\ne0$, $b_2=\frac1{2c_2}$, and $b_1=1-b_2$. The order is never larger than $2$.
@@ -376,7 +401,7 @@ By Corollary~\ref{cor:runge-kutta-order-conditions} the order is at least $2$ if
 
 \begin{theorem}[Classical Runge--Kutta method]\label{thm:classical-runge-kutta-method}
 \uses{def:order-of-a-runge-kutta-method, def:newton-cotes-formulas}
-\othername{\cite[(6.10.21), p.~423]{Atkinson1989}: the classical RK method}
+\othername{\cite[(6.10.21), p.~423, and p.~430]{Atkinson1989}: the classical RK method}
 The explicit method with four stages
 \[
 \begin{aligned}
@@ -506,7 +531,6 @@ So the order of a collocation method is the number that one would expect from th
 
 \begin{corollary}[Gauss, Radau, and Lobatto methods]\label{cor:gauss-radau-lobatto-methods}
 \uses{thm:collocation-methods, thm:gaussian-quadrature, thm:gauss-radau-lobatto-quadrature}
-\origin{\cite[Section~11.8.3, pp.~514--516]{QuarteroniSaccoSaleri2000} (the methods and their orders, without proofs)}
 Consider quadrature formulas with $s$ nodes for the integral $\int_0^1g(\theta)\,d\theta$.
 \begin{enumerate}
 \item The collocation method whose nodes are those of the Gaussian formula has order $2s$. It is called the \emph{Gauss method} with $s$ stages.
@@ -548,11 +572,12 @@ McLachlan, Modin, Munthe-Kaas, and Verdier tell the history of the trees \cite[S
 method, and with it the conditions for the order in general. Bornemann gives a short recursive proof that these conditions are sufficient \cite[Theorem~3]{Bornemann2002}.
 
 Mitsui and Sugiura attribute the simplifying assumptions and Theorem~\ref{thm:simplifying-assumptions} to Butcher, and they use $B(s)$ and $C(s)$ as the definition of a collocation method \cite[Section~2]{MitsuiSugiura1988}.
+Quarteroni, Sacco, and Saleri describe the methods of Gauss, Radau, and Lobatto type with their coefficients for few stages, and they state the orders without proofs \cite[Section~11.8.3, pp.~514--516]{QuarteroniSaccoSaleri2000}.
 
 An explicit method of order $p\ge5$ needs more than $p$ stages. Atkinson and Quarteroni, Sacco, and Saleri give tables for small orders, without proofs, and refer to Butcher \cite[Table~6.23, p.~424]{Atkinson1989} \cite[Property~11.4, pp.~510--511]{QuarteroniSaccoSaleri2000}.
 
 % formalisation-note
 
 Runge--Kutta methods are in the folder \nolinkurl{RungeKutta} of \nolinkurl{TauCeti/Analysis/ODE}: tableaux and stages, the Lipschitz condition and the error bound for explicit methods, the order and its reduction to autonomous equations, the elementary weights, the conditions $B$ and $C$, and collocation. The rooted trees with their densities and symmetries are in
-the file \nolinkurl{Basic.lean} of the folder \nolinkurl{TauCeti/Combinatorics/ButcherTree}. These files are by the Tau Ceti contributors. No declaration was found for the theorem that connects the order with the elementary weights, for the condition $D$, for the orders of the classical method and of the Gauss methods, or for the order of
+the file \nolinkurl{Basic.lean} of the folder \nolinkurl{TauCeti/Combinatorics/ButcherTree}, and the symmetry of the higher derivatives is in the file \nolinkurl{SymmetricFinite.lean} of the folder \nolinkurl{TauCeti/Analysis/Calculus/IteratedFDeriv}. These files are by the Tau Ceti contributors. No declaration was found for the theorem that connects the order with the elementary weights, for the condition $D$, for the orders of the classical method and of the Gauss methods, or for the order of
 collocation methods in terms of their quadrature formulas.
