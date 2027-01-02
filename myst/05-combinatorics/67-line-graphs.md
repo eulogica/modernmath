@@ -393,12 +393,13 @@ connected graph. More precisely, he showed that for finite graphs the isomorphis
 graphs come from isomorphisms of the graphs, with four exceptions. Jung published a short proof in
 1966 that also applies to infinite graphs (pp. 270–271 of {cite}`Jung1966`). The characterisation
 of line graphs in {prf:ref}`thm-clique-partitions-line-graph` was given by Krausz in 1943 (Theorem
-I, p. 76 of {cite}`Krausz1943`), in a paper with a new proof of Whitney's theorem. Later van Rooij
-and Wilf found a characterisation by means of triangles, and Beineke one by means of forbidden
-induced subgraphs, in 1970 (Section 1 of {cite}`Stanic2025`). Beineke's list has nine graphs: a
-graph is a line graph if and only if none of them is isomorphic to an induced subgraph. The two
-graphs in {prf:ref}`prop-induced-subgraphs-line-graph` belong to the list (Theorem 1.1 and Figure
-1 of {cite}`AndersonBernshteyn2024`).
+I, p. 76 of {cite}`Krausz1943`). He derives a new proof of Whitney's theorem from it (Theorem II,
+pp. 77–84 of {cite}`Krausz1943`), and he remarks that line graphs are also useful for the study of
+Hamiltonian cycles. Later van Rooij and Wilf found a characterisation by means of triangles, and
+Beineke one by means of forbidden induced subgraphs, in 1970 (Section 1 of {cite}`Stanic2025`).
+Beineke's list has nine graphs: a graph is a line graph if and only if none of them is isomorphic
+to an induced subgraph. The two graphs in {prf:ref}`prop-induced-subgraphs-line-graph` belong to
+the list (Theorem 1.1 and Figure 1 of {cite}`AndersonBernshteyn2024`).
 
 {prf:ref}`thm-hamiltonian-line-graph` is due to Harary and Nash-Williams (Chapter 1, Proposition
 5.32 of {cite}`HandbookCombinatorics1995`). The chromatic index of a finite bipartite graph is
