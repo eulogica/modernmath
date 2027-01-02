@@ -1061,4 +1061,7 @@ of an inaccessible cardinal ({prf:ref}`rem-zfset-mathlib`). Not in Mathlib are t
 transitive set in {prf:ref}`lem-least-transitive-set`, the uniqueness in
 {prf:ref}`prop-ordinals-order-types`(1), part (2) of {prf:ref}`prop-inaccessible-hierarchy`, the
 isomorphisms with $V_\kappa$ and with $V_\omega$, and the satisfaction of the axioms as
-first-order sentences.
+first-order sentences. Tau Ceti (by the Tau Ceti contributors) states the axioms of ZFC as
+first-order sentences and proves that the type `ZFSet` is a model of them, in
+`TauCeti/ModelTheory/SetTheory/ZFC.lean` and `ZFSet.lean`; there too, a universe of types takes
+the place of the inaccessible cardinal in {prf:ref}`cor-inaccessible-zfc`.
