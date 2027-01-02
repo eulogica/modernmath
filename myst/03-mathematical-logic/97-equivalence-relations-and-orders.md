@@ -427,7 +427,7 @@ description of the natural numbers by a map of a set to itself (nos. 59, 80, 96,
 Partially ordered sets are defined in Hausdorff's book of 1914, where the ordered sets are the
 special case without incomparable elements (Chapter VI, §1, pp. 139–140 of {cite}`Hausdorff1914`).
 Birkhoff proved in his book on lattices that every finite set of elements of a partially ordered
-set has minimal and maximal members (Chapter I, Theorem 4, p. 8 of {cite}`Birkhoff1948`). That
+set has minimal and maximal members (Chapter I, Theorem 4, p. 7 of {cite}`Birkhoff1948`). That
 every partial order can be extended to a total order, also on an infinite set, is a theorem of
 Szpilrajn of 1930 ({cite}`Szpilrajn1930`; p. 44 of {cite}`Birkhoff1948`).
 

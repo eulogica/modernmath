@@ -7144,12 +7144,13 @@ lem:bit-flip-difference:
 # Maps, equivalence relations, and orders (page 97, 2 January 2027).
 
 def:injective-surjective-map:
-  - decl: [Set.image, Set.preimage, Function.Bijective]
+  - decl: [Set.image, Set.range, Set.preimage, Function.Bijective]
     match: definition
     note: >-
-      Image, preimage, and bijective maps. The other notions are in the core library of Lean:
-      Function.Injective, Function.Surjective, and the one-sided inverses, where Function.LeftInverse g f
-      says that g is a left inverse of f, and Function.RightInverse g f that it is a right inverse of f.
+      The image of a set, the image of the map, the preimage, and bijective maps. The fibre over y is the
+      preimage of {y}. The other notions are in the core library of Lean: Function.Injective,
+      Function.Surjective, and the one-sided inverses, where Function.LeftInverse g f says that g is a left
+      inverse of f, and Function.RightInverse g f that it is a right inverse of f.
     checked: 2027-01-02
 
 prop:images-and-preimages:
@@ -7192,14 +7193,17 @@ prop:one-sided-inverses-of-maps:
     checked: 2027-01-02
 
 def:equivalence-relation:
-  - decl: [Setoid.classes, Setoid.mem_classes]
+  - decl: [Setoid.classes, Setoid.mem_classes, Partition.IsRepFun]
     match: definition
     note: >-
-      An equivalence relation on a type is a Setoid, and its quotient set is the type Quotient. Both are in
-      the core library of Lean, where the quotient set is not a set of subsets. Setoid.classes is the set of
-      the equivalence classes as subsets, which is the quotient set of the definition. The relation is
-      written on the left: the class of y is the set of all x with x ∼ y, and this is the same set by
-      symmetry.
+      An equivalence relation on a type is a Setoid, its quotient set is the type Quotient, and the projection
+      is Quotient.mk. These are in the core library of Lean, where the quotient set is not a set of subsets.
+      Setoid.classes is the set of the equivalence classes as subsets, which is the quotient set of the
+      definition. The relation is written on the left: the class of y is the set of all x with x ∼ y, and
+      this is the same set by symmetry. The last declaration says that a map f chooses a representative in
+      every set of a partition: x and f(x) lie in the same set, and f(x) = f(y) if x and y do. For the
+      partition into the classes, the values of such a map are a set of representatives, and every set of
+      representatives arises in this way.
     checked: 2027-01-02
 
 thm:equivalence-relations-partitions:
@@ -7223,6 +7227,7 @@ thm:equivalence-relations-partitions:
 thm:map-factorisation:
   - decl:
       - Setoid.ker
+      - Setoid.classes_ker_subset_fiber_set
       - Setoid.liftEquiv
       - Setoid.lift_unique
       - Set.range_quotient_lift
@@ -7231,33 +7236,66 @@ thm:map-factorisation:
       - Setoid.eqvGen_le
     match: same
     note: >-
-      Setoid.ker f is the relation of part (1). The next four declarations are part (2): the maps on the
-      quotient set correspond to the maps on X that are constant on the classes, the map on the quotient is
-      unique, it has the same image, and it is injective if and only if the relation is the kernel of f.
+      Setoid.ker f is the relation of part (1). By the second declaration its classes are fibres of f, and the
+      fibre over f(x) is the class of x by definition. The next four declarations are part (2): the maps on
+      the quotient set correspond to the maps on X that are constant on the classes, the map on the quotient
+      is unique, it has the same image, and it is injective if and only if the relation is the kernel of f.
       Setoid.quotientKerEquivRange is part (3). The last declaration says that the equivalence closure of a
       relation R is contained in every equivalence relation that contains R. For the kernel of f this is
       part (4).
     checked: 2027-01-02
 
 prop:operations-on-quotient-set:
-  - decl: [Con, Con.hasMul, Con.semigroup, Con.commSemigroup, Con.mulOneClass, Con.group]
+  - decl:
+      - Con
+      - Con.hasMul
+      - Con.coe_mul
+      - Con.ker
+      - Con.ker_rel
+      - Con.semigroup
+      - Con.commMagma
+      - Con.mulOneClass
+      - Con.group
     match: partial
     note: >-
-      A Con is an equivalence relation that is compatible with a multiplication, as in part (1). The other
-      declarations give the operation on the quotient set and part (2), for semigroups, commutative
-      semigroups, sets with an operation and an identity element, and groups. In part (1), the statement
-      that the condition is necessary and its form with one factor at a time were not found as declarations.
-      In part (2), inverses are only treated for groups.
+      A Con is an equivalence relation that is compatible with a multiplication, as in part (1). The next two
+      declarations are the operation on the quotient set and its formula on classes. Con.ker says that for a
+      map f that respects products the relation f(x) = f(y) is compatible with the multiplication. For the
+      projection to the quotient set this shows that the condition of part (1) is necessary. Its form with
+      one factor at a time was not found in Mathlib at this commit. The last four declarations are part (2),
+      for associative operations, commutative operations, operations with an identity element, and groups.
+      Inverses are only treated for groups.
+    checked: 2027-01-02
+
+ex:equivalence-relations:
+  - decl:
+      - Int.modEq_iff_dvd
+      - Int.ModEq.add
+      - Int.ModEq.mul
+      - Int.existsUnique_equiv
+      - Nat.card_zmod
+      - div_eq_div_iff
+      - Projectivization.mk_eq_mk_iff'
+    match: partial
+    note: >-
+      The first five declarations are about part (1): x and y are congruent modulo n if and only if n divides
+      y − x, congruences can be added and multiplied, every integer is congruent to a number z with
+      0 ≤ z < n, and ℤ/nℤ has n elements. The sixth one is the criterion a/b = c/d if and only if ad = cb of
+      part (2), in every field. The last one is about part (3): two vectors other than 0 give the same point
+      of the projective space if and only if one is a multiple of the other. Parts (4) and (5) are not
+      covered.
     checked: 2027-01-02
 
 def:total-order-supremum:
-  - decl: [IsLeast, IsLUB, LinearExtension]
+  - decl: [LinearOrder, Relation.SymmGen, IsLeast, IsLUB, LinearExtension]
     match: definition
     note: >-
-      Least elements and suprema of a subset, as properties of an element. Greatest elements and infima are
-      the dual notions IsGreatest and IsGLB, which Mathlib derives from them. LinearExtension is the type of
-      a partially ordered set with a linear extension of its order, which is chosen with the axiom of
-      choice. Total orders are the class LinearOrder.
+      Total orders are the class LinearOrder. Relation.SymmGen, applied to ≤, says that two elements are
+      comparable. IsLeast and IsLUB are least elements and suprema of a subset, as properties of an element.
+      Greatest elements and infima are the dual notions IsGreatest and IsGLB, which Mathlib derives from
+      them. LinearExtension is the type of a partially ordered set with one linear extension of its order,
+      which is chosen with the axiom of choice. For a linear extension in general there is no name: it is a
+      total order that contains the given order.
     checked: 2027-01-02
 
 prop:greatest-and-maximal-elements:
@@ -7270,30 +7308,43 @@ prop:greatest-and-maximal-elements:
     checked: 2027-01-02
 
 thm:finite-partial-orders:
-  - decl: [Finset.exists_le_maximal, extend_partialOrder]
+  - decl:
+      - Finset.exists_le_maximal
+      - extend_partialOrder
+      - toLinearExtension
+      - Fintype.orderIsoFinOfCardEq
     match: partial
     note: >-
       The first declaration is part (1) for maximal elements of a finite subset of a partially ordered set,
       which may be infinite. The statement on minimal elements is the dual one. The second declaration is
       the last sentence of part (3), for every partially ordered set, not only for finite ones: its order is
-      contained in a total order. The list of part (3) then consists of the elements in this order. Part
-      (2), that the only maximal element of a finite partially ordered set is its greatest element, was not
-      found.
+      contained in a total order. The third one is the identity map from P to P with such a total order. The
+      last one numbers the elements of a finite totally ordered set in increasing order, and for this total
+      order it gives the list of part (3). Part (2), that the only maximal element of a finite partially
+      ordered set is its greatest element, was not found in Mathlib at this commit. It follows from the first
+      declaration.
     checked: 2027-01-02
 
 thm:induction-principles:
   - decl:
       - WellFounded.wellFounded_iff_has_min
+      - SuccOrder.limitRecOn
+      - orderIsoNatOfLinearSuccPredArch
       - Nat.strong_induction_on
       - Nat.isLeast_find
       - BddAbove.exists_isGreatest_of_nonempty
     match: partial
     note: >-
       The first declaration is the equivalence of (b) and (c) for every relation on a type: a relation is
-      well founded if and only if every nonempty subset has a minimal element. The next two are (b) and (c)
-      for the natural numbers, where (a) is the principle of induction that belongs to the definition of
-      this type. The last one gives the greatest element of a nonempty set of natural numbers with an upper
-      bound. That each of (b) and (c) implies (a) in an ordered set with successors was not found.
+      well founded if and only if every nonempty subset has a minimal element. The second one is the
+      induction in a well-founded partially ordered set with successors. It has one case for minimal
+      elements, one for successors, and one for the other elements. In the set N of the theorem the third
+      case is empty, and so (b) and (c) imply (a). That (a) implies (b) and (c) was not found as a
+      declaration. By the third one, a totally ordered set with a least and without a greatest element, with
+      successors and predecessors, in which one comes from each element to every larger one in finitely many
+      steps, is isomorphic to ℕ. The next two are (b) and (c) for the natural numbers, where (a) is the
+      principle of induction that belongs to the definition of this type. The last one gives the greatest
+      element of a nonempty set of natural numbers with an upper bound.
     checked: 2027-01-02
 
 thm:recursion-natural-numbers:
@@ -7307,9 +7358,9 @@ thm:recursion-natural-numbers:
 
 ex:recursion:
   - decl: [Nat.factorial, Function.iterate_add, Nat.fib]
-    match: related
+    match: partial
     note: >-
       The factorials of part (1), the rule for the iterates of a map in part (2), and the sequence of part
       (3). Nat.fib is defined as in part (3), by the iterates of the map that sends (x, y) to (y, x + y),
-      applied to (0, 1). The estimate for its values was not compared.
+      applied to (0, 1). The estimate uₙ < 2ⁿ was not found in Mathlib at this commit.
     checked: 2027-01-02

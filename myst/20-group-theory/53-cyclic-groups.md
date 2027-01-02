@@ -326,8 +326,9 @@ $U_4\cap U_6=U_2$, and $U_4$ and $U_6$ generate $U_{12}$, since $12$ is the leas
 
 % history
 
-The order of a permutation is computed in Jordan's treatise of 1870 (no. 29 of
-{cite}`Jordan1870`). Burnside's book of 1897 treats the powers of one permutation and the cyclic
+In a note of 1845 Cauchy defines the order of a permutation and computes it from the lengths of its
+cycles, and he considers the group of its powers (pp. 284, 287–288, and 291 of
+{cite}`Cauchy1845`). Burnside's book of 1897 treats the powers of one permutation and the cyclic
 groups, under the name of cyclical groups (§§8, 9, and 22 of {cite}`Burnside1897`). Burnside also
 proves that every group of prime order is cyclic (§22, p. 26 of {cite}`Burnside1897`). Many facts
 on finite cyclic groups have an older form in the theory of numbers, as statements about the
@@ -348,5 +349,6 @@ Jensen. In Mathlib the order of an element is a natural number, which is $0$ for
 for infinite orders at the same time. For example, the index of $\langle g^i\rangle$ in $\langle g\rangle$ is the greatest common divisor of $i$
 and the order of $g$.
 
-The automorphisms of an infinite cyclic group are in Tau Ceti, by the Tau Ceti contributors. Condition (c) of
+For the group $\mathbb{Z}$ the two automorphisms are in Mathlib. The form of this statement for every infinite cyclic group and the least exponent in
+{prf:ref}`thm-subgroups-of-cyclic-groups`(1) are in Tau Ceti, by the Tau Ceti contributors. Condition (c) of
 {prf:ref}`thm-cyclic-group-criterion` was not found in Mathlib or in Tau Ceti.

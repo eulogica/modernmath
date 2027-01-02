@@ -155,6 +155,8 @@ $1$, so at the end there are at least $n-r$ blocks. Every $\tau_j$ maps every bl
 $\sigma$ is contained in one block, and $c(\sigma)\geq n-r$. The sign of $\sigma$ is $(-1)^r$, so $r$ and $n-c(\sigma)$ are both even or both odd by (2).
 :::
 
+By (2) the transpositions generate $S_n$. In the same way the cycles of length $3$ generate $A_n$, by {prf:ref}`prop-alternating-generators`(1).
+
 :::{prf:theorem} Conjugate permutations
 :label: thm-conjugate-permutations
 
@@ -333,12 +335,15 @@ subgroups of $S_4$ are $\{1\}$, $V$, $A_4$, and $S_4$.
 
 % history
 
-In a note of 1845 Cauchy writes a permutation as a product of circular permutations without common
-letters. He obtains the order as the least common multiple of the orders of these factors, and he
-states the number of permutations with given numbers of cycles of each length (pp. 288–289 of
-{cite}`Cauchy1845`). Jordan's treatise of 1870 contains the order, the theorem that two
-permutations of the same cycle type are conjugate, and the number of permutations that commute
-with a given one (nos. 24, 29, and 33 of {cite}`Jordan1870`).
+In a note of September 1845 Cauchy writes a permutation as a product of circular permutations
+without common letters. He obtains the order as the least common multiple of the orders of these
+factors, and he states the number of permutations with given numbers of cycles of each length
+(pp. 286–289 of {cite}`Cauchy1845`). In two further notes of the same autumn he proves that the
+permutations with the same cycle type as $P$ are the products $RPR^{-1}$ (§II, pp. 347–349 of
+{cite}`Cauchy1845Proprietes`), and he proves the number of permutations of a given type and
+determines the number of permutations that commute with a given one (pp. 422–424 and 427 of
+{cite}`Cauchy1845Equations`). Jordan's treatise of 1870 contains these results and the
+representation of permutations by transpositions (nos. 24–33 and 76–79 of {cite}`Jordan1870`).
 
 Cayley calls it an important theorem that in the group of permutations that belongs to a group of
 order $n$ all cycles of an element have the same length (p. 174 of {cite}`Cayley1878`). Burnside
@@ -346,7 +351,7 @@ proves that every finite group can be represented in this way, and he refers to 
 1882 (§20 of {cite}`Burnside1897`; {cite}`Dyck1882`).
 
 Frobenius determines in 1901 which conjugacy classes of even permutations are divided in the
-alternating group. He uses this for the characters of these groups (§1, pp. 303–304 of
+alternating group. He uses this for the characters of these groups (pp. 303–304 of
 {cite}`Frobenius1901`).
 
 The results of this page are in the textbooks of Artin (Sections 1.5 and 7.5 of
@@ -363,6 +368,7 @@ order, the sign, and conjugacy by Thomas Browning. Antoine Chambert-Loir formali
 centraliser, and the condition of {prf:ref}`prop-classes-in-alternating-groups`(2) for the centraliser of an even permutation. In Mathlib
 the cycle type consists only of the lengths that are at least $2$, and a second definition adds the fixed elements.
 
-The number of conjugacy classes, the least number of transpositions whose product is a given permutation, the cycle types in
-{prf:ref}`thm-cayley-theorem`(2), the conjugacy classes of $A_5$, and the isomorphism $S_4/V\cong S_3$ are in Tau Ceti, by the Tau Ceti
-contributors. That a conjugacy class of $S_n$ is divided into two classes of $A_n$ was not found as a general theorem in Mathlib or in Tau Ceti.
+The formula for the conjugate of a cycle in {prf:ref}`thm-conjugate-permutations`(1), the number of conjugacy classes of $S_n$, the least number of
+transpositions whose product is a given permutation, the cycle types in {prf:ref}`thm-cayley-theorem`(2), the numbers of elements of the conjugacy
+classes of $S_4$, $A_4$, and $A_5$, and the isomorphism $S_4/V\cong S_3$ are in Tau Ceti, by the Tau Ceti contributors. That a conjugacy class of
+$S_n$ is divided into two classes of $A_n$ was not found as a general theorem in Mathlib or in Tau Ceti.

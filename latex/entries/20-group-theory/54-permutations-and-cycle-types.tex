@@ -37,8 +37,9 @@ Definition~\ref{def:conjugacy-class}.
 
 \begin{definition}[Symmetric group, support, cycle]\label{def:cycle-of-a-permutation}
 \uses{def:injective-surjective-map, def:subgroup}
-\earliest{\cite[nos.~24 and~76]{Jordan1870} for cycles and transpositions}
-\origin{\cite[\S9, pp.~6--7, and \S11, p.~9]{Burnside1897}; \cite[pp.~116--118]{Rotman2015}; \cite[Chapter~I, \S5, no.~7, p.~A~I.60]{Bourbaki1970Algebre}; \cite[Section~1.5, pp.~24--25]{Artin2011}}
+\earliest{\cite[p.~285]{Cauchy1845} for cycles}
+\origin{\cite[nos.~24 and~76]{Jordan1870} for cycles and transpositions; \cite[\S4, pp.~2--3, and \S11, p.~9]{Burnside1897};
+  \cite[pp.~116--118]{Rotman2015}; \cite[Chapter~I, \S5, no.~7, pp.~A~I.59--60]{Bourbaki1970Algebre}; \cite[Section~1.5, pp.~24--25]{Artin2011}}
 Let $X$ be a set. The \emph{symmetric group} $\operatorname{Sym}(X)$ is the group of all bijections from $X$ to $X$, which are called
 \emph{permutations} of $X$, with the composition of maps. The \emph{support} of $\sigma\in\operatorname{Sym}(X)$ is the set
 $\{x\in X:\sigma(x)\neq x\}$. Two permutations are \emph{disjoint} if their supports have no common element.
@@ -52,7 +53,7 @@ The inverse of a permutation is a permutation by Proposition~\ref{prop:one-sided
 with any of its elements: $(x_1\,x_2\,\dots\,x_k)=(x_2\,\dots\,x_k\,x_1)$. So a cycle of length $k$ can be written in $k$ ways.
 
 \begin{proposition}[Disjoint permutations]\label{prop:disjoint-permutations}
-\uses{def:cycle-of-a-permutation}
+\uses{def:cycle-of-a-permutation, def:cyclic-group}
 \origin{\cite[Proposition~A-4.1, p.~118]{Rotman2015} for the first claim of item (1)}
 Let $X$ be a set.
 \begin{enumerate}
@@ -112,10 +113,11 @@ many elements.
 
 \begin{definition}[Cycle type]\label{def:cycle-type}
 \uses{thm:disjoint-cycle-decomposition, def:integer-partition}
-\earliest{\cite[no.~33]{Jordan1870} for permutations of the same cycle type}
-\origin{\cite[\S10, p.~7]{Burnside1897}; \cite[Section~1.3, p.~29]{Stanley2012}; \cite[p.~120]{Rotman2015}}
-\othername{\cite[\S10, p.~7]{Burnside1897}: \emph{similar} substitutions, for permutations of the same cycle type;
-  \cite[p.~120]{Rotman2015}: \emph{cycle structure}}
+\earliest{\cite[p.~288]{Cauchy1845} for permutations of the same cycle type}
+\origin{\cite[no.~33]{Jordan1870} and \cite[\S10, p.~7]{Burnside1897} for permutations of the same cycle type;
+  \cite[Section~1.3, p.~30]{Stanley2012}; \cite[p.~120]{Rotman2015}}
+\othername{\cite[p.~288]{Cauchy1845}: \emph{semblables}, for permutations of the same cycle type; \cite[\S10, p.~7]{Burnside1897}: \emph{similar}
+  substitutions, for the same; \cite[p.~120]{Rotman2015}: \emph{cycle structure}}
 Let $\sigma$ be a permutation of a finite set $X$ with $n\geq1$ elements. We regard every fixed element of $\sigma$ as a cycle of length $1$. Then every
 element of $X$ lies in exactly one cycle of $\sigma$. For $i\geq1$ let $m_i(\sigma)$ be the number of cycles of length $i$ of $\sigma$. The
 \emph{cycle type} of $\sigma$ is the sequence $(m_1(\sigma),\dots,m_n(\sigma))$. We have $\sum_{i=1}^nim_i(\sigma)=n$, so a cycle type is the
@@ -126,9 +128,9 @@ It is also usual to give the cycle type by the list of the lengths in decreasing
 type $3,2,1$, with $m_1=m_2=m_3=1$ and $c=3$, and the identity in $S_6$ has the type $1,1,1,1,1,1$ with $c=6$.
 
 \begin{proposition}[Order of a permutation]\label{prop:order-of-a-permutation}
-\uses{def:cycle-type, def:cyclic-group}
-\earliest{\cite[p.~288]{Cauchy1845}}
-\origin{\cite[no.~29]{Jordan1870}; \cite[\S9, p.~7]{Burnside1897}; \cite[Proposition~A-4.24, p.~134]{Rotman2015}; \cite[Corollary~1.22, pp.~16--17]{Knapp2016a}}
+\uses{def:cycle-type, def:cyclic-group, def:greatest-common-divisor}
+\earliest{\cite[pp.~287--288]{Cauchy1845}}
+\origin{\cite[no.~29]{Jordan1870}; \cite[\S9, p.~7]{Burnside1897}; \cite[Proposition~A-4.24, p.~134]{Rotman2015}}
 The order of a permutation of a finite set is the least common multiple of the lengths of its cycles.
 \end{proposition}
 
@@ -141,9 +143,9 @@ all $i$, that is, if and only if $k$ is a multiple of $\operatorname{lcm}(k_1,\d
 
 \begin{proposition}[Sign and transpositions]\label{prop:sign-from-cycle-type}
 \uses{def:cycle-type, def:alternating-group}
-\earliest{\cite[nos.~76--81]{Jordan1870} for the products of transpositions and the two kinds of permutations}
+\earliest{\cite[nos.~76--79]{Jordan1870} for the products of transpositions and the two kinds of permutations}
 \origin{\cite[\S11, pp.~9--10]{Burnside1897}; \cite[Proposition~A-4.8, p.~123, and pp.~125--126]{Rotman2015}; \cite[Chapter~I, \S5, no.~7, Proposition~8 and Th{\'e}or{\`e}me~2,
-  pp.~A~I.60--61]{Bourbaki1970Algebre}}
+  pp.~A~I.60--62]{Bourbaki1970Algebre}; \cite[Corollary~1.22, pp.~16--17]{Knapp2016a} for the products of transpositions in items (1) and~(2)}
 Let $\sigma\in S_n$ with $n\geq1$.
 \begin{enumerate}
 \item We have $(x_1\,x_2\,\dots\,x_k)=(x_1\,x_2)(x_2\,x_3)\cdots(x_{k-1}\,x_k)$. So a cycle of length $k$ is a product of $k-1$ transpositions, and its
@@ -170,10 +172,13 @@ $1$, so at the end there are at least $n-r$ blocks. Every $\tau_j$ maps every bl
 $\sigma$ is contained in one block, and $c(\sigma)\geq n-r$. The sign of $\sigma$ is $(-1)^r$, so $r$ and $n-c(\sigma)$ are both even or both odd by (2).
 \end{proof}
 
+By (2) the transpositions generate $S_n$. In the same way the cycles of length $3$ generate $A_n$, by Proposition~\ref{prop:alternating-generators}(1).
+
 \begin{theorem}[Conjugate permutations]\label{thm:conjugate-permutations}
 \uses{def:cycle-type, def:conjugacy-class}
-\earliest{\cite[no.~33]{Jordan1870}}
-\origin{\cite[\S10, p.~7, and \S106, p.~144]{Burnside1897}; \cite[Lemma~A-4.5 and Theorem~A-4.7, pp.~120--122]{Rotman2015}; \cite[Lemma~4.41 and Proposition~4.42, p.~167]{Knapp2016a};
+\earliest{\cite[\S II, pp.~347--349]{Cauchy1845Proprietes}}
+\origin{\cite[nos.~32--33]{Jordan1870}; \cite[\S10, p.~7, and \S106, p.~144]{Burnside1897};
+  \cite[Lemma~A-4.5 and Theorem~A-4.7, pp.~120--122]{Rotman2015}; \cite[Lemma~4.41 and Proposition~4.42, p.~167]{Knapp2016a};
   \cite[Proposition~7.5.1, pp.~200--201]{Artin2011}}
 Let $X$ be a set, and let $\sigma\in\operatorname{Sym}(X)$.
 \begin{enumerate}
@@ -206,8 +211,8 @@ first cycle of $\varrho'$ can be written in three ways and the second one in two
 
 \begin{proposition}[Number of permutations of a given type]\label{prop:number-of-permutations-of-a-type}
 \uses{def:cycle-type, def:conjugacy-class}
-\earliest{\cite[no.~33]{Jordan1870} for the order of the centraliser}
-\origin{\cite[Proposition~1.3.2, pp.~29--30]{Stanley2012}}
+\earliest{\cite[pp.~422--424 and~427]{Cauchy1845Equations}}
+\origin{\cite[no.~33]{Jordan1870} for the order of the centraliser; \cite[Proposition~1.3.2, p.~30]{Stanley2012} for the number of permutations}
 Let $n\geq1$, and let $m_1,\dots,m_n\in\mathbb{N}$ with $\sum_{i=1}^nim_i=n$. Let $z=\prod_{i=1}^ni^{m_i}m_i!$. There are exactly
 \[
 \frac{n!}{z}=\frac{n!}{1^{m_1}m_1!\,2^{m_2}m_2!\cdots n^{m_n}m_n!}
@@ -232,7 +237,7 @@ $S_n$.
 
 \begin{proposition}[Generators of the symmetric group]\label{prop:generators-of-symmetric-groups}
 \uses{def:cycle-of-a-permutation, prop:generated-subgroup}
-\earliest{\cite[\S11, pp.~9--10]{Burnside1897} for the transpositions in item (1)}
+\earliest{\cite[\S11, p.~9]{Burnside1897} for item (1)}
 \origin{\cite[Chapter~I, \S5, no.~7, Propositions~8 and~9, pp.~A~I.60--61]{Bourbaki1970Algebre} for item (2)}
 Let $n\geq2$. The group $S_n$ is generated by each of the following sets:
 \begin{enumerate}
@@ -261,7 +266,7 @@ $\{2,4\}$, and it does not contain $(1\,2)$.
 
 \begin{proposition}[Conjugacy classes of the alternating group]\label{prop:classes-in-alternating-groups}
 \uses{def:cycle-type, def:alternating-group, def:conjugacy-class}
-\earliest{\cite[\S1, pp.~303--304]{Frobenius1901}}
+\earliest{\cite[pp.~303--304]{Frobenius1901}}
 Let $n\geq2$, let $\varrho\in A_n$, and let $K$ be the conjugacy class of $\varrho$ in $S_n$.
 \begin{enumerate}
 \item If $\varrho$ commutes with an odd permutation, then $K$ is a conjugacy class of $A_n$. Otherwise $K$ is the union of two conjugacy classes of $A_n$, and each of
@@ -271,8 +276,8 @@ Let $n\geq2$, let $\varrho\in A_n$, and let $K$ be the conjugacy class of $\varr
 \end{proposition}
 
 \begin{proof}
-\uses{prop:sign-from-cycle-type, thm:conjugate-permutations, prop:number-of-permutations-of-a-type, prop:number-of-conjugates, thm:lagrange,
-  thm:homomorphism-theorem-groups}
+\uses{prop:disjoint-permutations, prop:sign-from-cycle-type, thm:conjugate-permutations, prop:number-of-permutations-of-a-type,
+  prop:number-of-conjugates, thm:lagrange, thm:homomorphism-theorem-groups}
 (1) Since $A_n$ is normal in $S_n$, $K\subseteq A_n$. Let $C$ be the centraliser of $\varrho$ in $S_n$. The centraliser in $A_n$ is $C\cap A_n$. By
 Proposition~\ref{prop:number-of-conjugates}(1) and Theorem~\ref{thm:lagrange}(1), $|K|=n!/|C|$, and the conjugacy class of $\varrho$ in $A_n$ has
 $\frac{n!}2/|C\cap A_n|$ elements. If $C$ contains an odd permutation, then the sign maps $C$ onto $\{1,-1\}$ with the kernel $C\cap A_n$, and
@@ -293,7 +298,7 @@ $\operatorname{sgn}(\sigma)^{|C|}=1$. Since $|C|$ is odd, $\sigma$ is even.
 \end{proof}
 
 \begin{theorem}[Cayley's theorem]\label{thm:cayley-theorem}
-\uses{def:group-homomorphism, def:cycle-of-a-permutation}
+\uses{def:group-homomorphism, def:cycle-of-a-permutation, def:cyclic-group, def:cycle-type}
 \earliest{\cite[\S20, pp.~22--24]{Burnside1897} for finite groups}
 \origin{\cite[1.6.8, p.~36]{Robinson1996}; \cite[Chapter~II, Corollary~4.6, p.~90]{Hungerford1980}}
 Let $G$ be a group. For $g\in G$ let $\lambda_g\colon G\to G$ be the map with $\lambda_g(x)=gx$.
@@ -306,7 +311,7 @@ Let $G$ be a group. For $g\in G$ let $\lambda_g\colon G\to G$ be the map with $\
 \end{theorem}
 
 \begin{proof}
-\uses{prop:homomorphism-properties, prop:one-sided-inverses-of-maps, thm:disjoint-cycle-decomposition, def:cyclic-group}
+\uses{prop:homomorphism-properties, prop:one-sided-inverses-of-maps, thm:disjoint-cycle-decomposition}
 (1) We have $\lambda_g(\lambda_h(x))=ghx=\lambda_{gh}(x)$. So $\lambda_{g^{-1}}$ is the inverse of $\lambda_g$, and $\lambda_g$ is a permutation by
 Proposition~\ref{prop:one-sided-inverses-of-maps}(3). The same equation says that $g\mapsto\lambda_g$ is a homomorphism. If $\lambda_g=1$, then $g=\lambda_g(1)=1$. So the
 homomorphism is injective, and it is an isomorphism to its image, by Proposition~\ref{prop:homomorphism-properties}. If $G$ has $n$ elements, then a bijection from
@@ -366,17 +371,19 @@ subgroups of $S_4$ are $\{1\}$, $V$, $A_4$, and $S_4$.
 
 \history
 
-In a note of 1845 Cauchy writes a permutation as a product of circular permutations without common letters. He obtains the order as the least common multiple of the
-orders of these factors, and he states the number of permutations with given numbers of cycles of each length \cite[pp.~288--289]{Cauchy1845}. Jordan's treatise of
-1870 contains the order, the theorem that two permutations of the same cycle type are conjugate, and the number of permutations that
-commute with a given one \cite[nos.~24, 29, and~33]{Jordan1870}.
+In a note of September 1845 Cauchy writes a permutation as a product of circular permutations without common letters. He obtains the order as the least common
+multiple of the orders of these factors, and he states the number of permutations with given numbers of cycles of each length
+\cite[pp.~286--289]{Cauchy1845}. In two further notes of the same autumn he proves that the permutations with the same cycle type as $P$ are the products
+$RPR^{-1}$ \cite[\S II, pp.~347--349]{Cauchy1845Proprietes}, and he proves the number of permutations of a given type and determines the number of
+permutations that commute with a given one \cite[pp.~422--424 and~427]{Cauchy1845Equations}. Jordan's treatise of 1870 contains these results and the
+representation of permutations by transpositions \cite[nos.~24--33 and~76--79]{Jordan1870}.
 
 Cayley calls it an important theorem that in the group of permutations that belongs to a group of order $n$ all cycles of an element have the same length
 \cite[p.~174]{Cayley1878}. Burnside proves that every finite group can be represented in this way, and he refers to a paper of Dyck of 1882
 \cite[\S20]{Burnside1897}, \cite{Dyck1882}.
 
 Frobenius determines in 1901 which conjugacy classes of even permutations are divided in the alternating group. He uses this for the
-characters of these groups \cite[\S1, pp.~303--304]{Frobenius1901}.
+characters of these groups \cite[pp.~303--304]{Frobenius1901}.
 
 The results of this page are in the textbooks of Artin \cite[Sections~1.5 and~7.5]{Artin2011}, Hungerford \cite[Chapters~I and~II]{Hungerford1980}, Knapp
 \cite[Chapters~I and~IV]{Knapp2016a}, Robinson \cite[Section~1.6]{Robinson1996}, and Rotman \cite[Chapter~A-4]{Rotman2015}, and in the algebra of Bourbaki
@@ -390,6 +397,7 @@ order, the sign, and conjugacy by Thomas Browning. Antoine Chambert-Loir formali
 centraliser, and the condition of Proposition~\ref{prop:classes-in-alternating-groups}(2) for the centraliser of an even permutation. In Mathlib
 the cycle type consists only of the lengths that are at least $2$, and a second definition adds the fixed elements.
 
-The number of conjugacy classes, the least number of transpositions whose product is a given permutation, the cycle types in
-Theorem~\ref{thm:cayley-theorem}(2), the conjugacy classes of $A_5$, and the isomorphism $S_4/V\cong S_3$ are in Tau Ceti, by the Tau Ceti
-contributors. That a conjugacy class of $S_n$ is divided into two classes of $A_n$ was not found as a general theorem in Mathlib or in Tau Ceti.
+The formula for the conjugate of a cycle in Theorem~\ref{thm:conjugate-permutations}(1), the number of conjugacy classes of $S_n$, the least number
+of transpositions whose product is a given permutation, the cycle types in Theorem~\ref{thm:cayley-theorem}(2), the numbers of elements of the
+conjugacy classes of $S_4$, $A_4$, and $A_5$, and the isomorphism $S_4/V\cong S_3$ are in Tau Ceti, by the Tau Ceti contributors. That a conjugacy
+class of $S_n$ is divided into two classes of $A_n$ was not found as a general theorem in Mathlib or in Tau Ceti.

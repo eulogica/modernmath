@@ -64349,6 +64349,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.mem_rootsOfUnity",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/RootsOfUnity/Complex.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "ex:roots-of-unity-and-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.norm_deriv_le_div_of_mapsTo_ball",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
@@ -65536,11 +65549,24 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Con.commSemigroup",
+  "decl": "Con.coe_mul",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Congruence/Defs.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:operations-on-quotient-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Con.commMagma",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Congruence/Defs.lean",
   "kind": "instance",
-  "line": 610,
+  "line": 604,
   "labels": [
    "prop:operations-on-quotient-set"
   ],
@@ -65567,6 +65593,32 @@
   "file": "Mathlib/GroupTheory/Congruence/Defs.lean",
   "kind": "instance",
   "line": 285,
+  "labels": [
+   "prop:operations-on-quotient-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Con.ker",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Congruence/Hom.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "prop:operations-on-quotient-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Con.ker_rel",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Congruence/Hom.lean",
+  "kind": "theorem",
+  "line": 67,
   "labels": [
    "prop:operations-on-quotient-set"
   ],
@@ -82017,19 +82069,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Equiv.Perm.apply_mem_support",
-  "source": "mathlib",
-  "file": "Mathlib/GroupTheory/Perm/Support/Finset/Basic.lean",
-  "kind": "theorem",
-  "line": 91,
-  "labels": [
-   "prop:disjoint-permutations"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "Equiv.Perm.card_of_cycleType",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Perm/Centralizer.lean",
@@ -82160,6 +82199,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Equiv.Perm.eq_on_support_mem_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/Support/Finset/Basic.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:disjoint-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Equiv.Perm.isConj_iff_cycleType_eq",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Perm/Cycle/Type.lean",
@@ -82167,6 +82219,32 @@
   "line": 292,
   "labels": [
    "thm:conjugate-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.isCyclic_iff_card_le_two",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Finite/Perm.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "ex:groups-that-are-not-cyclic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.isMulCommutative_iff_card_le_two",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Finite/Perm.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "ex:groups-that-are-not-cyclic"
   ],
   "sha256": null,
   "group": 2,
@@ -82291,6 +82369,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Equiv.Perm.set_support_apply_mem",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/Support/Basic.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "prop:disjoint-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Equiv.Perm.sign",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Perm/Sign.lean",
@@ -82396,6 +82487,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Equiv.Perm.support_prod_of_pairwise_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/Support/Finset/Basic.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:disjoint-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Equiv.derangementsCongr",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Derangements/Basic.lean",
@@ -82468,6 +82572,19 @@
   "line": 660,
   "labels": [
    "prop:rules-for-circle-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.permCongr_eq_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/End.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "thm:conjugate-permutations"
   ],
   "sha256": null,
   "group": 2,
@@ -89661,6 +89778,19 @@
   "line": 359,
   "labels": [
    "prop:weighted-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.orderIsoFinOfCardEq",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Finset/Sort.lean",
+  "kind": "def",
+  "line": 348,
+  "labels": [
+   "thm:finite-partial-orders"
   ],
   "sha256": null,
   "group": 2,
@@ -102470,6 +102600,7 @@
   "kind": "theorem",
   "line": 268,
   "labels": [
+   "cor:groups-of-prime-order",
    "prop:composition-series-existence",
    "thm:solvable-composition-factors"
   ],
@@ -113961,6 +114092,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Int.ModEq.add",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Int/ModEq.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "ex:equivalence-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Int.ModEq.cancel_left_div_gcd",
   "source": "mathlib",
   "file": "Mathlib/Data/Int/ModEq.lean",
@@ -113974,6 +114118,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Int.ModEq.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Int/ModEq.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "ex:equivalence-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Int.ModEq.pow_card_sub_one_eq_one",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Finite/Basic.lean",
@@ -113981,6 +114138,19 @@
   "line": 609,
   "labels": [
    "thm:euler-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Int.addEquiv_eq_refl_or_neg",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/ArchimedeanDensely.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "thm:automorphisms-of-cyclic-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -114033,6 +114203,19 @@
   "line": 190,
   "labels": [
    "thm:erdos-ginzburg-ziv"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Int.existsUnique_equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Int/ModEq.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "ex:equivalence-relations"
   ],
   "sha256": null,
   "group": 2,
@@ -114124,7 +114307,8 @@
   "kind": "theorem",
   "line": 104,
   "labels": [
-   "def:integers-modulo-n"
+   "def:integers-modulo-n",
+   "ex:equivalence-relations"
   ],
   "sha256": null,
   "group": 2,
@@ -128275,11 +128459,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "IsSimpleGroup.prime_card",
+  "decl": "IsSimpleGroup.of_isSimpleOrder",
   "source": "mathlib",
-  "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+  "file": "Mathlib/GroupTheory/Subgroup/Simple.lean",
   "kind": "theorem",
-  "line": 239,
+  "line": 75,
   "labels": [
    "cor:groups-of-prime-order"
   ],
@@ -138513,6 +138697,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Defs/LinearOrder.lean",
+  "kind": "class",
+  "line": 60,
+  "labels": [
+   "def:total-order-supremum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearOrder.bot_topologicalSpace_eq_preorderTopology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/Discrete.lean",
@@ -140280,6 +140477,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "List.formPerm_apply_getElem",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/List.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "def:cycle-of-a-permutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.formPerm_apply_of_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/List.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "def:cycle-of-a-permutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "List.formPerm_cons_cons",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Perm/List.lean",
@@ -140287,6 +140510,45 @@
   "line": 66,
   "labels": [
    "prop:sign-from-cycle-type"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.formPerm_pow_apply_getElem",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/List.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "prop:disjoint-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.formPerm_pow_length_eq_one_of_nodup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/List.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "prop:disjoint-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.isCycle_formPerm",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/Cycle/Concrete.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "def:cycle-of-a-permutation"
   ],
   "sha256": null,
   "group": 2,
@@ -175591,6 +175853,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MonoidHom.ker_fst",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+  "kind": "lemma",
+  "line": 816,
+  "labels": [
+   "prop:direct-product-of-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonoidHom.ker_le_comap",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Group/Subgroup/Ker.lean",
@@ -175598,6 +175873,19 @@
   "line": 288,
   "labels": [
    "prop:homomorphism-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.ker_snd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+  "kind": "lemma",
+  "line": 819,
+  "labels": [
+   "prop:direct-product-of-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -175663,6 +175951,21 @@
   "line": 142,
   "labels": [
    "prop:direct-product-of-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.normal_ker",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Ker.lean",
+  "kind": "instance",
+  "line": 369,
+  "labels": [
+   "prop:direct-product-of-groups",
+   "prop:normal-subgroups",
+   "thm:quotient-group"
   ],
   "sha256": null,
   "group": 2,
@@ -179603,6 +179906,19 @@
   "line": 224,
   "labels": [
    "prop:divisor-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.card_zmod",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Cardinal/Finite.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "ex:equivalence-relations"
   ],
   "sha256": null,
   "group": 2,
@@ -192349,6 +192665,19 @@
   "line": 48,
   "labels": [
    "thm:po-positive-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Partition.IsRepFun",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Partition/Basic.lean",
+  "kind": "structure",
+  "line": 438,
+  "labels": [
+   "def:equivalence-relation"
   ],
   "sha256": null,
   "group": 2,
@@ -206172,7 +206501,8 @@
   "kind": "theorem",
   "line": 117,
   "labels": [
-   "def:projective-space"
+   "def:projective-space",
+   "ex:equivalence-relations"
   ],
   "sha256": null,
   "group": 2,
@@ -208901,6 +209231,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "QuotientGroup.eq_class_eq_leftCoset",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coset/Basic.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuotientGroup.injective_lift_iff",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
+  "kind": "lemma",
+  "line": 283,
+  "labels": [
+   "thm:quotient-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuotientGroup.instContinuousConstSMul",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
@@ -209109,11 +209465,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "QuotientGroup.lift_mk'",
+  "decl": "QuotientGroup.lift_comp_mk'",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
   "kind": "theorem",
-  "line": 257,
+  "line": 262,
   "labels": [
    "thm:quotient-group"
   ],
@@ -209181,6 +209537,19 @@
   "line": 306,
   "labels": [
    "thm:isomorphism-theorems-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuotientGroup.quotientKerEquivOfSurjective",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/QuotientGroup/Basic.lean",
+  "kind": "def",
+  "line": 159,
+  "labels": [
+   "prop:direct-product-of-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -212964,7 +213333,8 @@
   "kind": "def",
   "line": 399,
   "labels": [
-   "def:relation-closures"
+   "def:relation-closures",
+   "def:total-order-supremum"
   ],
   "sha256": null,
   "group": 2,
@@ -223078,6 +223448,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.range",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Set/Operations.lean",
+  "kind": "def",
+  "line": 169,
+  "labels": [
+   "def:injective-surjective-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.range_quotient_lift",
   "source": "mathlib",
   "file": "Mathlib/Data/Set/Image.lean",
@@ -223241,6 +223624,19 @@
   "line": 61,
   "labels": [
    "def:equivalence-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Setoid.classes_ker_subset_fiber_set",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Setoid/Partition.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:map-factorisation"
   ],
   "sha256": null,
   "group": 2,
@@ -230704,6 +231100,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.closure_toSubmonoid_of_isOfFinOrder",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+  "kind": "lemma",
+  "line": 867,
+  "labels": [
+   "prop:subgroup-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.coe_iInf",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
@@ -231528,6 +231937,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.normal_iff_map_conj_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+  "kind": "theorem",
+  "line": 438,
+  "labels": [
+   "prop:normal-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.normal_inf_normal",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
@@ -231629,6 +232051,19 @@
   "line": 479,
   "labels": [
    "prop:subgroup-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.orderIsoCon",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
+  "kind": "def",
+  "line": 223,
+  "labels": [
+   "thm:quotient-group"
   ],
   "sha256": null,
   "group": 2,
@@ -231778,6 +232213,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.set_mul_normal_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:normal-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.sq_mem_of_index_two",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Index.lean",
@@ -231889,6 +232337,32 @@
   "line": 300,
   "labels": [
    "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.zpowers_eq_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/ZPowers/Basic.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:powers-of-an-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.zpowers_isMulCommutative",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/ZPowers/Basic.lean",
+  "kind": "instance",
+  "line": 119,
+  "labels": [
+   "prop:powers-of-an-element"
   ],
   "sha256": null,
   "group": 2,
@@ -234879,6 +235353,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submonoid.exists_list_of_mem_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Submonoid/Membership.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "prop:generated-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submonoid.isOpen_units",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Units.lean",
@@ -235368,6 +235855,19 @@
   "line": 50,
   "labels": [
    "prop:order-topology-ordinals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SuccOrder.limitRecOn",
+  "source": "mathlib",
+  "file": "Mathlib/Order/SuccPred/Limit.lean",
+  "kind": "def",
+  "line": 726,
+  "labels": [
+   "thm:induction-principles"
   ],
   "sha256": null,
   "group": 2,
@@ -261035,8 +261535,22 @@
   "kind": "theorem",
   "line": 115,
   "labels": [
+   "ex:subgroups-of-symmetric-group-three",
    "thm:alternating-group-simple",
    "thm:jordan-primitive-cycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.isConj_of",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:classes-in-alternating-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -261062,6 +261576,7 @@
   "kind": "theorem",
   "line": 200,
   "labels": [
+   "ex:types-in-small-symmetric-groups",
    "thm:alternating-group-simple"
   ],
   "sha256": null,
@@ -261147,6 +261662,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "alternatingGroup.normal",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating.lean",
+  "kind": "instance",
+  "line": 167,
+  "labels": [
+   "ex:subgroups-of-symmetric-group-three"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "alternatingGroup.normal_kleinFour",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
@@ -261154,6 +261682,19 @@
   "line": 150,
   "labels": [
    "ex:alternating-group-four"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup_eq_sign_ker",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "ex:subgroups-of-symmetric-group-three"
   ],
   "sha256": null,
   "group": 2,
@@ -263705,6 +264246,19 @@
   "line": 251,
   "labels": [
    "prop:closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "closure_of_isSwap_of_isPretransitive",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/ClosureSwap.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:generators-of-symmetric-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -267810,6 +268364,19 @@
   "line": 101,
   "labels": [
    "prop:euclidean-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "div_eq_div_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/GroupWithZero/Units/Basic.lean",
+  "kind": "lemma",
+  "line": 472,
+  "labels": [
+   "ex:equivalence-relations"
   ],
   "sha256": null,
   "group": 2,
@@ -276800,6 +277367,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isCyclic_of_isCoatom_subsingleton",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "cor:groups-of-prime-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isCyclic_of_prime_card",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic/Subgroup.lean",
@@ -285006,6 +285586,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "not_isCyclic_of_denselyOrdered",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "ex:groups-that-are-not-cyclic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "not_isCyclic_prod_of_infinite_nontrivial",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
@@ -285577,6 +286170,19 @@
   "line": 45,
   "labels": [
    "def:order-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "orderIsoNatOfLinearSuccPredArch",
+  "source": "mathlib",
+  "file": "Mathlib/Order/SuccPred/LinearLocallyFinite.lean",
+  "kind": "def",
+  "line": 378,
+  "labels": [
+   "thm:induction-principles"
   ],
   "sha256": null,
   "group": 2,
@@ -289913,19 +290519,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "subgroupOfIdempotent",
-  "source": "mathlib",
-  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
-  "kind": "def",
-  "line": 1324,
-  "labels": [
-   "prop:subgroup-criterion"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "subset_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Closure.lean",
@@ -291354,6 +291947,19 @@
   "line": 195,
   "labels": [
    "prop:progression-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "toLinearExtension",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Extension/Linear.lean",
+  "kind": "def",
+  "line": 94,
+  "labels": [
+   "thm:finite-partial-orders"
   ],
   "sha256": null,
   "group": 2,
@@ -307738,6 +308344,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Equiv.Perm.orbitCount_eq_card_parts_partition",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Perm/OrbitCount/Basic.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "def:cycle-type"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Equiv.Perm.sign_eq_neg_one_pow_card_sub_orbitCount",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Perm/OrbitCount/Basic.lean",
@@ -321234,6 +321853,19 @@
   "line": 70,
   "labels": [
    "prop:log-lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "List.formPerm_map_equiv",
+  "source": "tauceti",
+  "file": "TauCeti/Data/List/Rotate.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:conjugate-permutations"
   ],
   "sha256": null,
   "group": 2,
@@ -335736,6 +336368,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Rat.exists_forall_mem_zmultiples_inv_natCast",
+  "source": "tauceti",
+  "file": "TauCeti/Data/Rat/ZMultiples.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "ex:groups-that-are-not-cyclic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Real.abs_convErr",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
@@ -339749,6 +340394,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.IsComplement'.prodMulEquiv_apply",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Complement/Prod.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:direct-product-of-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.IsCompositionStep",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
@@ -340426,6 +341084,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.isLeast_pow_mem_index",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/SpecificGroups/Cyclic/Index.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "thm:subgroups-of-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.isTorsionFreeKleinian_conjAct_smul_iff",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
@@ -340851,6 +341522,19 @@
   "line": 104,
   "labels": [
    "prop:cusps-finite-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.zpow_mem_iff_index_dvd",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/SpecificGroups/Cyclic/Index.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:subgroups-of-cyclic-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -389231,11 +389915,50 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.card_alternatingGroup_fin_three",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Perm/FinThree/Basic.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "ex:subgroups-of-symmetric-group-three"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.card_classFinset_alternatingGroupFiveClassData",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Five.lean",
   "kind": "theorem",
   "line": 436,
+  "labels": [
+   "ex:types-in-small-symmetric-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_classFinset_alternatingGroupFourClassData",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "ex:types-in-small-symmetric-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_classFinset_symmetricGroupFourClassData",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/SymmetricFour.lean",
+  "kind": "theorem",
+  "line": 75,
   "labels": [
    "ex:types-in-small-symmetric-groups"
   ],
@@ -389317,6 +390040,32 @@
   "line": 94,
   "labels": [
    "thm:erdos-ko-rado"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_mul_mul_card_inf",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/DoubleCoset/Finite.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:isomorphism-theorems-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_partition_parts_div_zPart_fin",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Symmetric/ClassSize.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "prop:number-of-permutations-of-a-type"
   ],
   "sha256": null,
   "group": 2,
@@ -390065,6 +390814,19 @@
   "line": 263,
   "labels": [
    "ex:matrix-groups-submanifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.coe_stabilizer_perm_fin_three",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Perm/FinThree/Basic.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "ex:subgroups-of-symmetric-group-three"
   ],
   "sha256": null,
   "group": 2,
@@ -409282,6 +410044,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.nat_card_centralizer_eq_zPart",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Symmetric/ClassSize.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:number-of-permutations-of-a-type"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.nat_card_fixedPoints_iterate_catMapUnit_smul",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/CatMap.lean",
@@ -410800,6 +411575,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.not_normal_stabilizer_perm_fin_three",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Perm/FinThree/Basic.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "ex:subgroups-of-symmetric-group-three"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.nuclearGauge",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
@@ -410924,6 +411712,19 @@
   "line": 78,
   "labels": [
    "ex:alternating-group-four"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.numClasses_symmetricGroupFourClassData",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/SymmetricFour.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "ex:types-in-small-symmetric-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -415032,6 +415833,19 @@
   "line": 195,
   "labels": [
    "thm:dominant-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stabilizer_perm_fin_three_injective",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Perm/FinThree/Basic.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "ex:subgroups-of-symmetric-group-three"
   ],
   "sha256": null,
   "group": 2,

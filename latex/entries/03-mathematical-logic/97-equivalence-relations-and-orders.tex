@@ -58,7 +58,8 @@ $f\circ g=\operatorname{id}_Y$. It is an \emph{inverse} of $f$ if it is both.
 \begin{proposition}[Images and preimages]\label{prop:images-and-preimages}
 \uses{def:injective-surjective-map}
 \earliest{\cite[nos.~23, 24, 29, and~31]{Dedekind1888} for the images in item (2) and for composites of injective maps in item (4)}
-\origin{\cite[Theorem~3K, p.~50]{Enderton1977} for item (2); \cite[Appendix, Section~A1, pp.~598--599]{Knapp2016a} for items (1) and~(2)}
+\origin{\cite[Theorem~3K and Corollary~3L, pp.~50--51]{Enderton1977} for items (1) and~(2);
+  \cite[Appendix, Section~A1, pp.~598--599]{Knapp2016a} for items (1) and~(2)}
 Let $f\colon X\to Y$ and $g\colon Y\to Z$ be maps, and let $I$ be a nonempty set.
 \begin{enumerate}
 \item For $B\subseteq Y$ and $B_i\subseteq Y$ with $i\in I$ we have $f^{-1}\bigl(\bigcup_iB_i\bigr)=\bigcup_if^{-1}(B_i)$,
@@ -154,7 +155,8 @@ $X$ itself, provided that $X$ is not empty.
 
 \begin{theorem}[Equivalence relations and partitions]\label{thm:equivalence-relations-partitions}
 \uses{def:equivalence-relation, def:set-partition}
-\origin{\cite[Chapter~2, Theorems~4.7 and~4.9, p.~31]{HrbacekJech1999}; \cite[Lemma~3N and Theorem~3P, pp.~57--58]{Enderton1977};
+\origin{\cite[Chapter~2, Theorems~4.7 and~4.9, p.~31]{HrbacekJech1999} for item (1) and the relation of a partition;
+  \cite[Lemma~3N and Theorem~3P, pp.~57--58]{Enderton1977} for item (1);
   \cite[Proposition~2.7.4 and Lemma~2.7.6, pp.~53--54]{Artin2011}}
 Let $X$ be a set.
 \begin{enumerate}
@@ -180,8 +182,8 @@ maps are inverse to each other, and both are bijective by Proposition~\ref{prop:
 
 \begin{theorem}[Maps on a quotient set]\label{thm:map-factorisation}
 \uses{def:equivalence-relation, def:injective-surjective-map, def:relation-closures}
-\origin{\cite[Theorem~3Q, pp.~60--61]{Enderton1977} for the existence and the uniqueness in item (2), for maps from a set to itself;
-  \cite[Section~2.7, p.~55]{Artin2011} for items (1) and~(3)}
+\origin{\cite[Theorem~3Q, pp.~60--61]{Enderton1977} for the existence in item (2), for the composite of a map from a set to itself with
+  the projection; \cite[Section~2.7, p.~55]{Artin2011} for items (1) and~(3)}
 Let $f\colon X\to Y$ be a map.
 \begin{enumerate}
 \item The relation $\sim_f$ on $X$ with $x\sim_fx'$ if and only if $f(x)=f(x')$ is an equivalence relation. Its classes are the nonempty
@@ -276,7 +278,7 @@ ordered set one has to distinguish the elements that have nothing above them fro
 \begin{definition}[Total order, greatest element, supremum]\label{def:total-order-supremum}
 \uses{def:chain-partial-order}
 \origin{\cite[Chapter~2, Definitions~5.7, 5.9, 5.11, and~5.14, pp.~34--35]{HrbacekJech1999};
-  \cite[Chapter~I, Section~6, pp.~7--8]{Birkhoff1948} for greatest and least elements;
+  \cite[Chapter~I, Section~6, p.~7]{Birkhoff1948} for greatest and least elements;
   \cite[Section~3.5, p.~295]{Stanley2012} for linear extensions of finite sets}
 \othername{\cite[Chapter~2, Definition~5.9, p.~34]{HrbacekJech1999}: \emph{linear} ordering, for a total order;
   \cite[Section~3.5, p.~295]{Stanley2012}: \emph{topological sorting}, for a linear extension}
@@ -296,7 +298,7 @@ with minimal elements, and suprema with infima. So it is enough to prove one hal
 
 \begin{proposition}[Greatest elements and maximal elements]\label{prop:greatest-and-maximal-elements}
 \uses{def:total-order-supremum}
-\origin{\cite[Chapter~I, Section~6, pp.~7--8]{Birkhoff1948} for the first two claims of item (1)}
+\origin{\cite[Chapter~I, Section~6, p.~7, and Theorem~5, p.~10]{Birkhoff1948} for the uniqueness in item (1) and for item (2)}
 Let $P$ be a partially ordered set, and let $A\subseteq P$.
 \begin{enumerate}
 \item The set $A$ has at most one greatest element. If $a$ is the greatest element of $A$, then $a$ is the only maximal element of $A$, and
@@ -324,7 +326,7 @@ element that is comparable only with itself. This element is the only maximal el
 
 \begin{theorem}[Finite partially ordered sets]\label{thm:finite-partial-orders}
 \uses{def:total-order-supremum}
-\origin{\cite[Chapter~I, Theorem~4, p.~8]{Birkhoff1948} for the existence of a maximal element in item (1)}
+\origin{\cite[Chapter~I, Theorem~4, p.~7]{Birkhoff1948} for the existence of a maximal element in item (1)}
 Let $P$ be a finite partially ordered set.
 \begin{enumerate}
 \item For every $x\in P$ there are a maximal element $m$ and a minimal element $m'$ of $P$ with $m'\leq x\leq m$. In particular, if $P$ is not
@@ -405,7 +407,7 @@ for every relation in which each nonempty set has a minimal element.
 
 \begin{theorem}[Definition by recursion]\label{thm:recursion-natural-numbers}
 \earliest{\cite[no.~126]{Dedekind1888}, for a map $g$ that does not depend on $n$}
-\origin{\cite[Chapter~3, Section~3, pp.~47--49]{HrbacekJech1999}; \cite[pp.~73--75]{Enderton1977}}
+\origin{\cite[Chapter~3, Section~3, pp.~47--49]{HrbacekJech1999}; \cite[pp.~73--75]{Enderton1977} for a map $g$ that does not depend on $n$}
 Let $X$ be a set, let $a\in X$, and let $g\colon\mathbb{N}\times X\to X$ be a map. There is exactly one map $f\colon\mathbb{N}\to X$ with
 \[
 f(0)=a\qquad\text{and}\qquad f(n+1)=g(n,f(n))\quad\text{for all }n\in\mathbb{N}.
@@ -451,7 +453,7 @@ by induction, from a description of the natural numbers by a map of a set to its
 
 Partially ordered sets are defined in Hausdorff's book of 1914, where the ordered sets are the special case without incomparable elements
 \cite[Chapter~VI, \S1, pp.~139--140]{Hausdorff1914}. Birkhoff proved in his book on lattices that every finite set of elements of a partially
-ordered set has minimal and maximal members \cite[Chapter~I, Theorem~4, p.~8]{Birkhoff1948}. That every partial order can be extended to a
+ordered set has minimal and maximal members \cite[Chapter~I, Theorem~4, p.~7]{Birkhoff1948}. That every partial order can be extended to a
 total order, also on an infinite set, is a theorem of Szpilrajn of 1930 \cite{Szpilrajn1930}, \cite[p.~44]{Birkhoff1948}.
 
 Maps, equivalence relations, orders, and definitions by recursion are treated in the textbooks of set theory of Enderton

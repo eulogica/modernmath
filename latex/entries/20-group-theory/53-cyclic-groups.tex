@@ -34,9 +34,9 @@ divides $n$, and $\varphi(n)$ for Euler's totient function (Definition~\ref{def:
 
 \begin{definition}[Powers, order of an element, cyclic group]\label{def:cyclic-group}
 \uses{def:subgroup, prop:generated-subgroup}
-\earliest{\cite[\S8, pp.~5--6, and \S22, pp.~25--26]{Burnside1897} for finite groups}
-\origin{\cite[Section~1.3, pp.~9 and~12]{Robinson1996}; \cite[Chapter~I, \S4, no.~10, Definition~15, p.~A~I.47]{Bourbaki1970Algebre};
-  \cite[Section~2.4, p.~46]{Artin2011}}
+\earliest{\cite[pp.~284 and~291]{Cauchy1845} for the order of a permutation of a finite set and the group of its powers}
+\origin{\cite[\S22, p.~25]{Burnside1897} for finite groups; \cite[Section~1.3, pp.~9 and~12]{Robinson1996};
+  \cite[Chapter~I, \S4, no.~10, Definition~15, p.~A~I.47]{Bourbaki1970Algebre}; \cite[Section~2.4, p.~46]{Artin2011}}
 \othername{\cite[Chapter~I, \S4, no.~10, Definition~15, p.~A~I.47]{Bourbaki1970Algebre}: \emph{monog{\`e}ne}, for cyclic groups that may be
   infinite, and \emph{cyclique}, for finite ones}
 Let $g$ be an element of a group $G$. Its \emph{powers} are defined by $g^0=1$, $g^{n+1}=g^ng$, and $g^{-n}=(g^{-1})^n$ for $n\in\mathbb{N}$. The
@@ -46,9 +46,9 @@ is \emph{cyclic} if there is an element $g\in C$ with $C=\langle g\rangle$. Such
 
 \begin{proposition}[Rules for powers and orders]\label{prop:powers-of-an-element}
 \uses{def:cyclic-group, def:greatest-common-divisor}
-\earliest{\cite[\S8, pp.~5--6]{Burnside1897} for permutations and item (3)}
-\origin{\cite[1.3.8, pp.~12--13]{Robinson1996}; \cite[Chapter~I, Theorem~3.4, pp.~35--36]{Hungerford1980};
-  \cite[Propositions~A-4.23 and~A-4.35, pp.~134 and~142]{Rotman2015} for item (3)}
+\earliest{\cite[\S8, pp.~5--6]{Burnside1897} for permutations and the first claims of item (3)}
+\origin{\cite[1.3.8, pp.~12--13]{Robinson1996}; \cite[Chapter~I, Theorem~3.4, pp.~35--36]{Hungerford1980}, where the order of $g^k$ is
+  given only for $k\mid n$; \cite[Propositions~A-4.23 and~A-4.35, pp.~134 and~142]{Rotman2015} for item (3)}
 Let $g$ be an element of a group, and let $k,l\in\mathbb{Z}$.
 \begin{enumerate}
 \item We have $g^{k+l}=g^kg^l$ and $(g^k)^l=g^{kl}$. So $\langle g\rangle=\{g^k:k\in\mathbb{Z}\}$, and this group is commutative.
@@ -59,7 +59,7 @@ Let $g$ be an element of a group, and let $k,l\in\mathbb{Z}$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:generated-subgroup, prop:coprime-divisibility, thm:lagrange}
+\uses{prop:generated-subgroup, prop:coprime-divisibility}
 (1) First, $g^{k+1}=g^kg$ for all $k\in\mathbb{Z}$. For $k\geq0$ this is the definition. For $k=-m$ with $m\geq1$ we have
 $g^kg=(g^{-1})^{m-1}g^{-1}g=(g^{-1})^{m-1}=g^{k+1}$. Replacing $k$ by $k-1$ we obtain $g^{k-1}=g^kg^{-1}$. The equation
 $g^{k+l}=g^kg^l$ holds for $l=0$. By the two rules just proved, if it holds for $l$, then it holds for $l+1$ and for $l-1$. So it holds for all
@@ -84,7 +84,8 @@ $|G|$, and $g^{|G|}=1$, by Theorem~\ref{thm:lagrange}.
 \begin{theorem}[Classification of cyclic groups]\label{thm:classification-of-cyclic-groups}
 \uses{def:cyclic-group, def:group-homomorphism}
 \origin{\cite[Chapter~I, \S4, no.~10, Proposition~18, p.~A~I.47]{Bourbaki1970Algebre};
-  \cite[Chapter~I, Theorem~3.2, p.~35]{Hungerford1980}; \cite[Example~A-4.74, pp.~163--164]{Rotman2015} for finite groups}
+  \cite[Chapter~I, Theorem~3.2, p.~35]{Hungerford1980}; \cite[Proposition~4.3, p.~126]{Knapp2016a};
+  \cite[Example~A-4.74, pp.~163--164]{Rotman2015} for finite groups}
 Let $C=\langle g\rangle$ be a cyclic group. If $C$ is infinite, then $k\mapsto g^k$ is an isomorphism from $\mathbb{Z}$ to $C$. If $C$ has $n$
 elements, then the map that sends the class of $k$ modulo $n$ to $g^k$ is well defined, and it is an isomorphism from
 $\mathbb{Z}/n\mathbb{Z}$ to $C$. In particular two cyclic groups are isomorphic if and only if they have the same order.
@@ -101,7 +102,8 @@ follows, because isomorphic groups have the same number of elements.
 \begin{corollary}[Groups of prime order]\label{cor:groups-of-prime-order}
 \uses{def:cyclic-group, def:prime-number}
 \earliest{\cite[\S22, p.~26]{Burnside1897} for item (1)}
-\origin{\cite[Corollary~2.8.11, pp.~57--58]{Artin2011} for item (1); \cite[1.3.6, p.~11]{Robinson1996} for item (1)}
+\origin{\cite[Corollary~2.8.11, p.~58]{Artin2011} for item (1); \cite[Corollary~4.9, p.~130]{Knapp2016a} for item (1);
+  \cite[1.3.10, pp.~13--14]{Robinson1996} for item (2)}
 Let $G$ be a group with more than one element.
 \begin{enumerate}
 \item If $|G|$ is a prime number, then $G$ is cyclic, and every element $g\neq1$ is a generator of $G$.
@@ -123,8 +125,8 @@ $1<e<n$, a contradiction. So $n=|G|$ is a prime number.
 
 \begin{theorem}[Subgroups of cyclic groups]\label{thm:subgroups-of-cyclic-groups}
 \uses{def:cyclic-group, prop:cosets}
-\origin{\cite[1.3.9, p.~13]{Robinson1996}; \cite[Theorem~4.7, p.~130]{Knapp2016a}; \cite[Lemma~A-4.89, pp.~169--170]{Rotman2015} for items (1)
-  and~(3); \cite[Theorem~2.3.3, p.~44]{Artin2011} for the subgroups of $\mathbb{Z}$}
+\origin{\cite[1.3.9, p.~13]{Robinson1996}; \cite[Proposition~4.4, p.~126]{Knapp2016a} for item (1);
+  \cite[Lemma~A-4.89, pp.~169--170]{Rotman2015} for items (1) and~(3); \cite[Theorem~2.3.3, p.~44]{Artin2011} for the subgroups of $\mathbb{Z}$}
 Let $C=\langle g\rangle$ be a cyclic group.
 \begin{enumerate}
 \item Every subgroup $H$ of $C$ is cyclic. If $H\neq\{1\}$, then $H=\langle g^m\rangle$ for the least integer $m\geq1$ with $g^m\in H$.
@@ -181,7 +183,7 @@ $m=\pm1$.
 The formula for $n$ in item (2) is also proved by arithmetic, in Proposition~\ref{prop:totient-values}(4).
 
 \begin{proposition}[Order of a product]\label{prop:order-of-commuting-product}
-\uses{def:cyclic-group}
+\uses{def:cyclic-group, def:greatest-common-divisor}
 \origin{\cite[Proposition~A-4.86, p.~169]{Rotman2015} for the second claim of item (1)}
 Let $G$ be a group.
 \begin{enumerate}
@@ -223,7 +225,8 @@ Let $G$ be a finite group with $n$ elements. The following conditions are equiva
 \end{theorem}
 
 \begin{proof}
-\uses{thm:subgroups-of-cyclic-groups, prop:generators-of-cyclic-groups, prop:powers-of-an-element, thm:lagrange}
+\uses{thm:subgroups-of-cyclic-groups, prop:generators-of-cyclic-groups, prop:powers-of-an-element, thm:lagrange,
+  def:greatest-common-divisor, def:euler-totient}
 Let (a) hold, and let $d\geq1$. If $x^d=1$, then the order of $x$ divides $d$ and $n$, so it divides $c=\gcd(d,n)$, and $x^c=1$. By
 Theorem~\ref{thm:subgroups-of-cyclic-groups}(3) there are exactly $c$ elements with $x^c=1$, and $c\leq d$.
 
@@ -245,9 +248,8 @@ Theorem~\ref{thm:finite-multiplicative-subgroups}. For example, the nonzero clas
 $3^4=4$, $3^5=5$ of the class of $3$.
 
 \begin{proposition}[Products of cyclic groups]\label{prop:products-of-cyclic-groups}
-\uses{def:cyclic-group, prop:direct-product-of-groups}
-\origin{\cite[Proposition~2.11.3, p.~64]{Artin2011} for item (1) with coprime orders;
-  \cite[Theorem~A-4.84, p.~168]{Rotman2015} for item (1) with coprime orders}
+\uses{def:cyclic-group, prop:direct-product-of-groups, def:greatest-common-divisor}
+\origin{\cite[Theorem~A-4.84, p.~168]{Rotman2015} for item (1) with coprime orders}
 Let $C=\langle g\rangle$ and $D=\langle h\rangle$ be cyclic groups.
 \begin{enumerate}
 \item Let $C$ and $D$ be finite with $m$ and $n$ elements. The order of $(g,h)$ in $C\times D$ is $\operatorname{lcm}(m,n)$. The group $C\times D$ is
@@ -271,7 +273,7 @@ $\mathbb{Z}/2\mathbb{Z}\times\mathbb{Z}/2\mathbb{Z}$. For coprime $m$ and $n$ th
 $\mathbb{Z}/m\mathbb{Z}\times\mathbb{Z}/n\mathbb{Z}$ is the Chinese remainder theorem, Theorem~\ref{thm:chinese-remainder-integers}.
 
 \begin{theorem}[Homomorphisms and automorphisms of cyclic groups]\label{thm:automorphisms-of-cyclic-groups}
-\uses{def:cyclic-group, def:group-homomorphism, def:integers-modulo-n}
+\uses{def:cyclic-group, def:group-homomorphism, def:integers-modulo-n, def:greatest-common-divisor, def:euler-totient}
 \origin{\cite[1.5.5, p.~27]{Robinson1996} for the automorphisms}
 Let $C=\langle g\rangle$ be a cyclic group.
 \begin{enumerate}
@@ -357,7 +359,8 @@ $U_4\cap U_6=U_2$, and $U_4$ and $U_6$ generate $U_{12}$, since $12$ is the leas
 
 \history
 
-The order of a permutation is computed in Jordan's treatise of 1870 \cite[no.~29]{Jordan1870}. Burnside's book of 1897 treats the powers of
+In a note of 1845 Cauchy defines the order of a permutation and computes it from the lengths of its cycles, and he considers the group of its powers
+\cite[pp.~284, 287--288, and~291]{Cauchy1845}. Burnside's book of 1897 treats the powers of
 one permutation and the cyclic groups, under the name of cyclical groups \cite[\S\S8, 9, and~22]{Burnside1897}. Burnside also proves that every group of prime order is cyclic
 \cite[\S22, p.~26]{Burnside1897}. Many facts on finite cyclic groups have an older form in the theory of numbers, as statements about the
 powers of an integer modulo a prime number. In this form Gauss used the numbers of elements of given order, as in the proof of
@@ -375,5 +378,6 @@ Jensen. In Mathlib the order of an element is a natural number, which is $0$ for
 for infinite orders at the same time. For example, the index of $\langle g^i\rangle$ in $\langle g\rangle$ is the greatest common divisor of $i$
 and the order of $g$.
 
-The automorphisms of an infinite cyclic group are in Tau Ceti, by the Tau Ceti contributors. Condition (c) of
+For the group $\mathbb{Z}$ the two automorphisms are in Mathlib. The form of this statement for every infinite cyclic group and the least exponent in
+Theorem~\ref{thm:subgroups-of-cyclic-groups}(1) are in Tau Ceti, by the Tau Ceti contributors. Condition (c) of
 Theorem~\ref{thm:cyclic-group-criterion} was not found in Mathlib or in Tau Ceti.
