@@ -62,8 +62,8 @@ keep it.
 * [37Hxx Random dynamical systems](https://modernmath.com/msc/37Hxx/): generation,
   random iteration, Lyapunov exponents, bifurcation, and stability.
 * [37Jxx Dynamical aspects of finite-dimensional Hamiltonian and Lagrangian systems](https://modernmath.com/msc/37Jxx/):
-  symplectic maps, fixed and periodic points, bifurcation, stability, complete
-  integrability and obstructions to it, and relations with algebra and geometry.
+  Hamilton's equations, Poisson brackets and first integrals, and canonical
+  transformations.
 * [37Kxx Dynamical system aspects of infinite-dimensional Hamiltonian and Lagrangian systems](https://modernmath.com/msc/37Kxx/):
   integrable hierarchies, inverse scattering, solitons, and relations with algebraic
   geometry and Lie algebras.

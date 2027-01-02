@@ -11762,3 +11762,248 @@ thm:ornstein:
       The converse, the smoothness, and the claim on sofic groups are not
       covered.
     checked: 2026-12-29
+
+def:hamiltonian-system:
+  - decl: [TauCeti.SymplecticForm.hamiltonianVectorField, TauCeti.stdSymplecticForm_hamiltonianVectorField]
+    source: tauceti
+    match: definition
+    note: >-
+      The vector field of a function H on a finite-dimensional space V with a
+      symplectic form ω is the solution u of ω(u, v) = DH(x)v for all v. For the
+      standard form on V × V, where V is an inner product space, the second
+      declaration says that it is (∇_p H, −∇_q H). H is a function on the whole
+      space; a Hamiltonian that depends on the time is treated as the family H t
+      (TauCeti.SymplecticForm.timeDependentHamiltonianSuspension).
+    checked: 2027-01-02
+
+ex:oscillator-in-phase-space:
+  - decl: [TauCeti.oscillatorHamiltonian, TauCeti.stdSymplecticForm_hamiltonianVectorField_oscillatorHamiltonian, TauCeti.hasDerivAt_oscillatorActionAngle]
+    source: tauceti
+    match: partial
+    note: >-
+      The Hamiltonian p²/(2m) + mν²q²/2 and its vector field (p/m, −mν²q), and the
+      solutions in the form (√(2I/(mν)) sin(θ + νt), √(2mνI) cos(θ + νt)). The
+      orbits, the areas, and item (2) are not in these declarations.
+    checked: 2027-01-02
+
+thm:legendre-transform:
+  - decl: [LowerSemicontinuous.isGreatest_legendreTransformToReal, StrictConvexOn.contDiff_legendreTransformToReal_of_superlinear,
+      StrictConvexOn.leftInverse_gradient_legendreTransformToReal_of_superlinear, StrictConvexOn.rightInverse_gradient_legendreTransformToReal_of_superlinear]
+    source: tauceti
+    match: partial
+    note: >-
+      The transform is the supremum of ⟪p, q⟫ − h(p) over the whole space. For a
+      strictly convex function h on a finite-dimensional inner product space with
+      h(p)/|p| → ∞ the supremum is attained, the transform is of class C¹, and if
+      h is differentiable, the gradients of h and of its transform are inverse to
+      each other. This covers (1), up to the second derivatives, and (4) for
+      D = ℝⁿ. Functions on open subsets that are not convex are not covered.
+    checked: 2027-01-02
+
+thm:from-lagrange-to-hamilton:
+  - decl: [TauCeti.hasFDerivAt_legendreHamiltonian, TauCeti.timeFDeriv_uncurry_legendreHamiltonian,
+      TauCeti.hasDerivAt_timeDependent_linearLegendreMap_iff, TauCeti.eulerLagrange_of_hasDerivAt_hamiltonianVectorField]
+    source: tauceti
+    match: partial
+    note: >-
+      For L : ℝ → E × E → ℝ, with momenta in the dual of a normed space E, and a
+      given differentiable map w with ∂_v L(t, q, w(t, q, p)) = p. The first two
+      are the derivatives of H(t, q, p) = p(w) − L(t, q, w) in (1). The third is
+      the equivalence of the Euler–Lagrange equations and Hamilton's equations at
+      one time, for L that may depend on the time. The fourth goes from a
+      solution of Hamilton's equations to one of the Euler–Lagrange equations if L
+      does not depend on the time. That w exists and is of class C¹, and the
+      classes of H and of the solutions, are not in these declarations.
+    checked: 2027-01-02
+
+thm:hamiltons-principle:
+  - decl: [TauCeti.isActionStationary_iff_eulerLagrange, TauCeti.hasDerivAt_lagrangianAction]
+    source: tauceti
+    match: partial
+    note: >-
+      Only item (1), and for curves and Lagrangians of class C²: the derivative of
+      the action vanishes for all variations of class Cⁿ, 2 ≤ n ≤ ∞, with fixed
+      end points if and only if the Euler–Lagrange equations hold in the open
+      interval. The second declaration is the derivative of the action. Item (2)
+      was not found.
+    checked: 2027-01-02
+
+prop:conservation-of-the-hamiltonian:
+  - decl: [TauCeti.SymplecticForm.hasDerivAt_apply_of_hasDerivAt_hamiltonianVectorField_self, TauCeti.SymplecticForm.apply_eq_of_hasDerivWithinAt_hamiltonianVectorField]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), at every time at which H is differentiable in all variables, and
+      the first claim of (2), for a solution on any preconnected set of times.
+      The claim on compact level sets is not in these declarations.
+    checked: 2027-01-02
+
+def:poisson-bracket:
+  - decl: [TauCeti.SymplecticForm.poissonBracket, TauCeti.stdSymplecticForm_poissonBracket]
+    source: tauceti
+    match: definition
+    note: >-
+      {F, G} = ω(X_F, X_G) for functions on a finite-dimensional space with a
+      symplectic form. For the standard form on V × V this is
+      ⟪∇_q F, ∇_p G⟫ − ⟪∇_p F, ∇_q G⟫, with the sign of this page.
+    checked: 2027-01-02
+
+prop:rules-for-the-poisson-bracket:
+  - decl: [TauCeti.SymplecticForm.neg_poissonBracket, TauCeti.SymplecticForm.poissonBracket_eq_fderiv, TauCeti.stdSymplecticForm_poissonBracket_inner_fst_inner_snd,
+      TauCeti.SmoothTwoForm.IsNondegenerate.poissonBracket_jacobi, TauCeti.SmoothTwoForm.IsNondegenerate.hamiltonianVectorField_poissonBracket]
+    source: tauceti
+    match: partial
+    note: >-
+      {G, F} = −{F, G}, {F, G} = DF X_G, and {q, p} = 1. The last two are the
+      Jacobi identity (4) and the formula (5), for functions of class C² on a
+      manifold with a closed nondegenerate two-form. The linked declarations do
+      not contain the product rule.
+    checked: 2027-01-02
+
+thm:first-integrals-and-poisson-brackets:
+  - decl: [TauCeti.SymplecticForm.hasDerivAt_apply_of_hasDerivAt_hamiltonianVectorField, TauCeti.SymplecticForm.forall_apply_timeDependentHamiltonianFlow_eq_iff,
+      TauCeti.SmoothTwoForm.IsNondegenerate.isFirstIntegral_poissonBracket, TauCeti.SmoothTwoForm.isFirstIntegral_comm,
+      TauCeti.SmoothTwoForm.IsNondegenerate.isFirstIntegral_iff_forall_isMIntegralCurveOn,
+      TauCeti.SmoothTwoForm.IsNondegenerate.mlieBracket_hamiltonianVectorField_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The derivative of F along a solution in (1), and the characterisation of the
+      first integrals that depend on the time if the Hamiltonian system is
+      globally Lipschitz. The other declarations are for functions that do not
+      depend on the time, on a manifold with a closed nondegenerate two-form:
+      Poisson's theorem (2), and item (3). Poisson's theorem for functions that
+      depend on the time is not in them.
+    checked: 2027-01-02
+
+ex:angular-momentum-and-brackets:
+  - decl: [TauCeti.poissonBracket_dotProduct_cotangentAngularMomentum, TauCeti.stdSymplecticForm_poissonBracket_angularMomentum_centralForceHamiltonian]
+    source: tauceti
+    match: partial
+    note: >-
+      The brackets {ξ·ℓ, η·ℓ} = (ξ × η)·ℓ for ℓ = q × p, which contain those of
+      (1), and that the components of the angular momentum commute with the
+      Hamiltonian |p|²/(2m) + V(|q|), at the points where V is differentiable. The
+      plane of the motion and the areas are not in these declarations.
+    checked: 2027-01-02
+
+thm:noether-for-lagrangians:
+  - decl: [TauCeti.noetherCharge, TauCeti.lagrangianVariation, TauCeti.noetherCharge_eq_of_eulerLagrange]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for solutions on an open interval and with the condition only
+      along the solution. The field ξ and the function B may depend on the time.
+      Item (2), for a Lagrangian that is invariant under a flow, is not in these
+      declarations.
+    checked: 2027-01-02
+
+thm:liouville-and-recurrence-for-hamiltonian-systems:
+  - decl: [TauCeti.SymplecticForm.apply_fderiv_timeDependentHamiltonianFlow, TauCeti.SmoothTwoForm.IsSymplectic.ae_frequently_iterate_globalFlowDiffeomorph_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      The first: the derivatives of the flow of a Hamiltonian of class C² whose
+      system is globally Lipschitz preserve the symplectic form; that their
+      determinant is 1 is not stated there. The second is the recurrence of almost
+      all points at the times that are multiples of a fixed number, for a smooth
+      Hamiltonian with a complete flow on a symplectic manifold of finite volume.
+      Invariant subsets are not considered.
+    checked: 2027-01-02
+
+thm:equilibria-of-hamiltonian-systems:
+  - decl: [TauCeti.SymplecticForm.hamiltonianVectorField_eq_zero_iff, TauCeti.SymplecticForm.eventually_forall_mem_of_strictLocalMin]
+    source: tauceti
+    match: partial
+    note: >-
+      The equilibria are the critical points of H, and a strict local minimum of H
+      is stable: for every neighbourhood U the solutions that start near the
+      equilibrium stay in U as long as they exist. The other claims are not in
+      these declarations.
+    checked: 2027-01-02
+
+def:hamiltonian-matrix:
+  - decl: LieAlgebra.Symplectic.sp
+    match: definition
+    note: >-
+      The Lie algebra of the matrices A with Aᵀ J + J A = 0 over a commutative
+      ring, defined as the skew-adjoint matrices with respect to J. Mathlib's J
+      is −J in the notation of the page, which gives the same matrices.
+    checked: 2027-01-02
+
+prop:hamiltonian-matrices:
+  - decl: [Matrix.forall_exp_smul_mem_symplecticGroup_iff_mem_sp, SymplecticGroup.charpolyRev_eq_charpoly]
+    source: tauceti
+    match: partial
+    note: >-
+      The matrices exp(tA) are symplectic for all t if and only if A is
+      Hamiltonian, which is the last claim of (2), and the symmetry of the
+      characteristic polynomial of a symplectic matrix in (3). The other claims
+      are not in these declarations.
+    checked: 2027-01-02
+
+def:canonical-transformation:
+  - decl: TauCeti.SmoothTwoForm.IsSymplecticMap
+    source: tauceti
+    match: definition
+    note: >-
+      A map between manifolds with smooth two-forms that pulls the second form
+      back to the first one, for open subsets of ℝ²ⁿ and the standard form the
+      symplectic maps of the page. Injectivity is not part of it, and the map is
+      not supposed to be of class C¹. At a point where a map is not differentiable
+      its derivative is 0 in Mathlib, so that a symplectic map of open subsets of
+      ℝ²ⁿ is differentiable.
+    checked: 2027-01-02
+
+thm:criteria-for-canonical-transformations:
+  - decl: TauCeti.SmoothTwoForm.IsSymplecticMap.poissonBracket_comp
+    source: tauceti
+    match: partial
+    note: >-
+      Only that (a) implies (b), for maps between manifolds with invertible
+      derivatives.
+    checked: 2027-01-02
+
+thm:transformation-of-hamiltons-equations:
+  - decl: [TauCeti.SmoothTwoForm.IsSymplecticMap.mfderiv_hamiltonianVectorField_comp, TauCeti.SmoothTwoForm.IsSymplecticMap.isMIntegralCurveOn_comp_hamiltonianVectorField]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula in (1) and that Ψ carries solutions for K ∘ Ψ to solutions for K,
+      on manifolds with two-forms. Item (2) was not found.
+    checked: 2027-01-02
+
+thm:hamiltonian-flows-are-canonical:
+  - decl: TauCeti.SymplecticForm.apply_fderiv_timeDependentHamiltonianFlow
+    source: tauceti
+    match: partial
+    note: >-
+      Only item (1), for a Hamiltonian of class C² in all variables on ℝ × V whose
+      system is globally Lipschitz.
+    checked: 2027-01-02
+
+thm:generating-functions:
+  - decl: [TauCeti.cotangentGeneratedMap, TauCeti.eventually_strongDualCotangentSymplecticForm_fderiv_cotangentGeneratedMap,
+      TauCeti.eventually_cotangentLiouvilleForm_sub_cotangentGeneratedMap, TauCeti.CotangentSecondKindRelated,
+      TauCeti.eventually_cotangentSecondKindRelated_cotangentPartialLegendre]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions S(q, Q) of class C² on a product of Banach spaces with an
+      invertible mixed derivative, as in (4) without the time: near the point the
+      generated map preserves the symplectic form, and p dq − P dQ = dS. The last
+      two are the relation p = ∂_q F, Q = ∂_P F of (1) and its derivation from a
+      function S(q, Q) by a partial Legendre transform. The converse (2) and the
+      dependence on the time are not in these declarations.
+    checked: 2027-01-02
+
+ex:canonical-transformations:
+  - decl: [TauCeti.stdSymplecticForm_fderiv_polarCanonical, TauCeti.stdSymplecticForm_fderiv_oscillatorActionAngle, TauCeti.oscillatorHamiltonian_oscillatorActionAngle]
+    source: tauceti
+    match: partial
+    note: >-
+      The polar coordinates in (2) and the action and angle variables of the
+      oscillator in (4) preserve the symplectic form, and the Hamiltonian of the
+      oscillator is ωI. The point transformations (1) and the rotating coordinates
+      (3) are not in these declarations.
+    checked: 2027-01-02

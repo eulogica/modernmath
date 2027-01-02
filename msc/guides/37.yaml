@@ -440,15 +440,23 @@
       exponents, bifurcation, and stability.
 37Jxx:
   title: Dynamical aspects of finite-dimensional Hamiltonian and Lagrangian systems
-  topics: Hamiltonian systems, integrability, and symplectic maps
+    topics: Hamilton's equations and canonical transformations
   description: >-
-    Hamiltonian systems, symplectic maps, and complete integrability: the sub-area 37Jxx of
-    MSC2020 and its subjects.
+    Hamilton's equations, the Legendre transform, Poisson brackets, first integrals, and
+    canonical transformations in ModernMath.
   about:
     - >-
-      This sub-area is for Hamiltonian and Lagrangian systems of finite dimension: symplectic
-      maps, fixed and periodic points, bifurcation, stability, complete integrability and
-      obstructions to it, and relations with algebra and geometry.
+      A [Hamiltonian system](37-dynamical-systems/156-hamiltonian-systems) is a system of
+      differential equations for positions and momenta that is given by the partial
+      derivatives of one function. The equations of motion of classical mechanics are of
+      this kind. The page derives them from Lagrange's equations and from a variational
+      principle, and it treats first integrals, Poisson brackets, the preservation of
+      volume, and the stability of equilibria.
+    - >-
+      A [canonical transformation](37-dynamical-systems/158-canonical-transformations) is a
+      change of variables that preserves the form of Hamilton's equations. The page
+      contains generating functions and the solution of the equations by the
+      Hamilton–Jacobi equation.
 37Kxx:
   title: Dynamical system aspects of infinite-dimensional Hamiltonian and Lagrangian systems
   topics: MSC2020 subjects
