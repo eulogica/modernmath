@@ -126,6 +126,7 @@ stem	primary	secondary	note
 05-combinatorics/62-galvin-prikry-theorem	05D10	03E15 54H05	descriptive set theory (03E15, 54H05)
 05-combinatorics/04-hall-marriage-theorem	05D15	05C70 05C15 05C63	matchings in bipartite graphs (05C70); the De Bruijn-Erdős theorem on colourings of infinite graphs (05C15, 05C63)
 05-combinatorics/05-pigeonhole-principle	05D99		
+05-combinatorics/69-ramsey-numbers	05D10	05C55 05D40	generalised Ramsey theory of graphs (05C55), the probabilistic method (05D40)
 05-combinatorics/06-sperner-theorem	05D05	06A07	antichains and maximal chains of subsets of a finite set (06A07)
 05-combinatorics/07-kruskal-katona-theorem	05D05	06A07	the colexicographic order (06A07)
 05-combinatorics/08-intersecting-families	05D05	05A20 06D99	correlation inequalities (05A20); the four functions theorem for distributive lattices (06D99)
@@ -138,9 +139,13 @@ stem	primary	secondary	note
 05-combinatorics/13-eulerian-trails	05C45		
 05-combinatorics/14-trees-and-forests	05C05		
 05-combinatorics/15-distance-in-graphs	05C12	05C38	the girth and the diameter (05C38)
+05-combinatorics/65-vertex-connectivity	05C40	05C38	paths between two vertices and cycles through given vertices (05C38)
 05-combinatorics/16-cliques-and-independent-sets	05C69		
+05-combinatorics/66-hamiltonian-graphs	05C45	05C38 05C07	paths and cycles (05C38), conditions on the degrees (05C07)
 05-combinatorics/17-graph-colourings	05C15	05C38	the chromatic number of paths and cycles (05C38)
+05-combinatorics/68-greedy-colouring	05C15	90C10	colouring as an integer program (90C10)
 05-combinatorics/18-matchings-and-tutte-theorem	05C70	05C38	alternating cycles (05C38)
+05-combinatorics/67-line-graphs	05C76	05C45 05C50	Hamiltonian cycles (05C45), eigenvalues (05C50)
 05-combinatorics/19-turan-theorem	05C35	05C07	a bound for the minimum degree (05C07)
 05-combinatorics/20-andrasfai-erdos-sos-theorem	05C35	05C15	colourings of graphs of large minimum degree (05C15)
 05-combinatorics/21-erdos-stone-theorem	05C35	05C15	the chromatic number and the Turán density (05C15)
