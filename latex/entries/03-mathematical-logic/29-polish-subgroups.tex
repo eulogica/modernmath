@@ -12,11 +12,19 @@ Page~\ref{sec:complexity-classes}.
 
 \begin{definition}[Polish subgroups]\label{def:cc-polish-subgroup}
 \uses{def:polish-group, def:borel-sets, def:g-space, def:orbits}
-\source{\cite[Section~2]{LupiniPolishSubgroupsArXiv2026};
-  see also \cite[Section~2.2]{BeckerKechris1996}; \cite[Section~1.6]{BeckerKechris1996};
-  \cite[Section~1.2]{FarahSolecki2006}; \cite{LupiniPolishSubgroupsArXiv2026};
-  \cite[Corollary~9.15]{Kechris1995}; \cite[Corollary~15.2]{Kechris1995};
-  \cite[Theorem~2.4.1]{Gao2009}}
+\earliest{\cite[Section~1.6, p.~11]{BeckerKechris1996}, for standard Borel groups and for Borel
+  subgroups of Polish groups}
+\origin{\cite[p.~240]{KechrisLouveau1997}, for standard Borel groups;
+  \cite[Section~1.2, p.~500]{FarahSolecki2006}; \cite[Section~2, p.~2199]{LupiniJEMS2026};
+  \cite[Section~2, p.~8]{LupiniPolishSubgroupsArXiv2026}; for the coset equivalence relation,
+  \cite[formulas~(1.2) and~(1.3), p.~572]{Solecki2009}}
+\othername{\cite[Section~1.6, p.~11]{BeckerKechris1996}, \cite[p.~240]{KechrisLouveau1997},
+  \cite[Section~1.2, p.~500]{FarahSolecki2006}, \cite[p.~572]{Solecki2009}, and
+  \cite[Section~2, p.~2199]{LupiniJEMS2026}: \emph{Polishable} group or subgroup;
+  \cite[D\'efinition~1, p.~211, and Proposition~7, p.~214]{SaintRaymond1976}: a space with a
+  \emph{separable model}, for a linear subspace of a Fr\'echet space}
+\source{\cite[Section~2.2]{BeckerKechris1996}; \cite[Corollary~9.15]{Kechris1995};
+  \cite[Corollary~15.2]{Kechris1995}}
 Let $G$ be a Polish group. A subgroup $H$ of $G$ is a \emph{Polish subgroup} of
 $G$ if it is Borel in $G$ and there is a Polish group topology on $H$ whose
 open sets are Borel in $G$. Such a topology is unique
@@ -34,7 +42,11 @@ on $G$, which makes $G$ a Polish $H$-space. Polish subgroups are usually called
 
 \begin{proposition}[Ranges of continuous homomorphisms]\label{prop:cc-polish-subgroup-ranges}
 \uses{def:cc-polish-subgroup, thm:automatic-continuity, thm:quotients, thm:lusin-souslin, cor:borel-subspace-standard}
-\source{\cite[Section~2]{LupiniPolishSubgroupsArXiv2026}}
+\earliest{\cite[Section~1.6, p.~11]{BeckerKechris1996}, a short derivation from its Section~1.2}
+\origin{\cite[Section~1.2, pp.~500--501]{FarahSolecki2006}, a sketch;
+  \cite[Section~2, pp.~2199--2200]{LupiniJEMS2026}}
+\otherhypotheses{\cite[Corollaire~3, p.~211, Proposition~4, p.~212, and Proposition~7,
+  p.~214]{SaintRaymond1976} for images of separable Fr\'echet spaces under continuous linear maps}
 Let $G$ be a Polish group and $H$ a subgroup of $G$. Then $H$ is a Polish
 subgroup of $G$ if and only if there are a Polish group $K$ and a continuous
 homomorphism $\varphi\colon K\to G$ with $\varphi(K)=H$. A Polish group
@@ -71,7 +83,12 @@ in $G$.
 \end{proof}
 
 \begin{example}\label{ex:cc-polish-subgroups}
-\uses{def:cc-polish-subgroup, prop:closed-subgroups, def:ellp, def:cc-frechet-banach}
+\uses{def:cc-polish-subgroup, prop:closed-subgroups, def:ellp, def:cc-frechet-banach, prop:cc-polish-subgroup-ranges}
+\origin{for item (1), \cite[Proposition~1.2.1, p.~4]{BeckerKechris1996} and
+  \cite[Proposition~2.2.1, p.~45]{Gao2009}; for item (3), \cite[Corollaire~3, p.~211,
+  Proposition~4, p.~212, and Proposition~7, p.~214]{SaintRaymond1976}, and item (2) is its case of the
+  inclusion maps of $\ell^p$ and $c_0$ into $\mathbb{R}^{\mathbb{N}}$; for item (4),
+  \cite[Lemma~2.1, p.~2200]{LupiniJEMS2026}}
 Let $G$ be a Polish group.
 \begin{enumerate}
 \item Closed subgroups of $G$ are Polish subgroups, with the subspace topology
@@ -81,8 +98,11 @@ subspace topology is closed; a Polish subgroup in general is not.
 of $\mathbb{R}^{\mathbb{N}}$, with their Banach space topologies
 (Definition~\ref{def:ellp}).
 \item More generally, the range of a continuous linear map between separable
-Fr\'echet spaces is a Polish subgroup of the target; the Fr\'echet and Banach
-subspaces of Page~\ref{sec:operator-ranges} are the ranges of such maps.
+Fr\'echet spaces is a Polish subgroup of the target
+(Proposition~\ref{prop:cc-polish-subgroup-ranges}). This contains (2), because the inclusion maps of
+$\ell^p$ and $c_0$ into $\mathbb{R}^{\mathbb{N}}$ are continuous; their ranges are dense and proper, so
+they are not closed. The Fr\'echet and Banach subspaces of Page~\ref{sec:operator-ranges} are the ranges
+of such maps.
 \item The intersection of a sequence of Polish subgroups of $G$ is a Polish
 subgroup of $G$, and it is non-Archimedean if all of them are
 (see also Lemma~\ref{lem:cc-intersection-polishable}).
@@ -130,7 +150,10 @@ space. The inclusion map is continuous in each case.
 
 \begin{lemma}\label{lem:cc-intersection-polishable}
 \uses{def:cc-polish-subgroup}
-\origin{\cite[Lemma~2.1]{LupiniPolishSubgroupsArXiv2026}}
+\origin{\cite[Lemma~2.1, p.~2200]{LupiniJEMS2026}}
+\otherhypotheses{\cite[p.~234, in the proof of Th\'eor\`eme~31]{SaintRaymond1976} for the limit
+  stages of the sequence of Fr\'echet spaces of that paper; \cite[Lemma~2.3, item~(i), p.~577]{Solecki2009} for
+  the limit stages of the Solecki subgroups}
 Suppose that $G$ is a Polish group.
 Let $\left( G_{n}\right) _{n\in \omega }$ be a sequence of Polish
 subgroups of $G$. Then $G_{\omega }:=\bigcap_{n\in \omega }G_{n}$ is a
@@ -176,8 +199,10 @@ Every nonempty basic open set in $G_\omega$ therefore meets $A$.
 
 \begin{definition}[Complexity classes]\label{def:cc-complexity-class}
 \uses{def:borel-hierarchy}
-\source{\cite[Subsection~1.1]{LupiniPolishSubgroupsArXiv2026}; \cite[Section~22.E]{Kechris1995};
-  \cite[Section~11.B]{Kechris1995}}
+\origin{for the differences, \cite[Section~22.E, p.~175]{Kechris1995}, written
+  $D_2(\boldsymbol{\Sigma}^0_\xi)$, and \cite[p.~70]{HKL1998}; for the complexity class,
+  \cite[Section~3, p.~2200]{LupiniJEMS2026}}
+\source{\cite[Section~11.B]{Kechris1995}}
 Let $X$ be a Polish space and $1\leq\xi<\omega_1$. The class
 $D(\boldsymbol{\Pi}^0_\xi)(X)$ consists of the differences $A\setminus B$ of
 two $\boldsymbol{\Pi}^0_\xi$ subsets of $X$, that is, of the intersections of
@@ -192,8 +217,10 @@ Page~\ref{sec:complexity-classes} concerns nonopen subgroups.
 
 \begin{definition}[Potential complexity]\label{def:cc-potential-complexity}
 \uses{def:cc-complexity-class, def:standard-borel}
-\source{\cite[Definition~1, p.~152]{Louveau1994}; see also \cite[p.~65]{HKL1998};
-  \cite[Lemma~12.5.4]{Gao2009}; \cite[Theorem~13.11]{Kechris1995}}
+\earliest{\cite[Definition~1, p.~152]{Louveau1994}, for Wadge classes, with a finer Polish topology}
+\origin{\cite[p.~65]{HKL1998}; \cite[Definition~12.5.1, p.~292]{Gao2009}, for the classes
+  $\boldsymbol{\Sigma}^0_\xi$ and $\boldsymbol{\Pi}^0_\xi$; \cite[Section~3, p.~2200]{LupiniJEMS2026}}
+\source{\cite[Theorem~13.11]{Kechris1995}}
 Let $\Gamma$ be a class of sets in Polish spaces closed under continuous
 preimages, such as one of the classes $\boldsymbol{\Sigma}^0_\xi$,
 $\boldsymbol{\Pi}^0_\xi$, or $D(\boldsymbol{\Pi}^0_\xi)$ of
@@ -246,7 +273,13 @@ inverse images under $f$ of a countable open basis of $Y$ open. Then $f$ is cont
 and $E=(f\times f)^{-1}(F)$ belongs to $\Gamma$.
 
 \begin{proposition}\label{prop:cc-criterion}
-\origin{\cite[Proposition~3.1]{LupiniPolishSubgroupsArXiv2026}}
+\earliest{for $\boldsymbol{\Sigma}^0_2$ and for the multiplicative classes, \cite[Proposition~2, p.~4,
+  and Proposition~6, p.~6]{LupiniCorrigendum2026}}
+\origin{\cite[Proposition~3.1, p.~10]{LupiniPolishSubgroupsArXiv2026}}
+\otherhypotheses{\cite[Theorem~2, pp.~152--153]{Louveau1994} for the ideals of subsets of $\omega$ as
+  subgroups of the Cantor group, stated for the dual filters, and all Wadge classes closed under
+  intersections; \cite[Propositions~5.1 and~5.2, pp.~88--89]{HKL1998} for Polish subgroups and
+  $\alpha\geq 3$}
 Let $K$ be a Borel subgroup of a Polish group $P$, let
 $1\leq\alpha<\omega_1$, and let
 \[
@@ -310,7 +343,7 @@ reduces to membership in one of the two classes involved.
 
 \begin{lemma}\label{lem:cc-difference}
 \uses{def:cc-polish-subgroup, def:borel-hierarchy}
-\origin{\cite[Lemma~3.2]{LupiniPolishSubgroupsArXiv2026}}
+\origin{\cite[Lemma~3.2, p.~2201]{LupiniJEMS2026}}
 Suppose that $G$ is a Polish group, and $H$ is a
 Polish subgroup of $G$. Let $1\leq\alpha<\omega_1$. If $H$ is $\check{D}(\boldsymbol{\Pi }_{\alpha }^{0})$, then $H$ is either $\boldsymbol{
 \Pi }_{\alpha }^{0}$ or $\boldsymbol{\Sigma }_{\alpha }^{0}$.
@@ -330,7 +363,12 @@ following form.
 
 \begin{theorem}\label{thm:cc-polishable-complexity}
 \uses{def:cc-potential-complexity}
-\origin{\cite[Theorem~3.3]{LupiniPolishSubgroupsArXiv2026}}
+\earliest{for item (1), and for item (3) without $\boldsymbol{\Sigma}^0_2$,
+  \cite[Theorem~3.3, pp.~2201--2202]{LupiniJEMS2026}; for item (2), \cite[Amended Theorem~3.3, p.~2,
+  and Proposition~2, p.~4]{LupiniCorrigendum2026}}
+\origin{\cite[Theorem~3.3, p.~11]{LupiniPolishSubgroupsArXiv2026}}
+\otherhypotheses{\cite[Theorem~2, pp.~152--153]{Louveau1994} for the Polishable ideals of subsets of
+  $\omega$; \cite[Propositions~5.1 and~5.2, pp.~88--89]{HKL1998} for $\alpha\geq 3$}
 Let $G$ be a Polish group, let $H$ be a Polish subgroup of $G$, and
 let $E_H^G$ be its coset equivalence relation.
 \begin{enumerate}
@@ -372,8 +410,13 @@ because it is used repeatedly below.
 
 \begin{theorem}[Potential complexity of coset relations]\label{thm:cc-potential-coset}
 \uses{def:cc-potential-complexity, def:cc-polish-subgroup, def:cc-complexity-class}
-\source{\cite[Proposition~3.1]{LupiniPolishSubgroupsArXiv2026};
-  \cite[Propositions~5.1--5.2]{HKL1998}}
+\earliest{for Polish subgroups, without $\boldsymbol{\Sigma}^0_2$,
+  \cite[Theorem~3.3, pp.~2201--2202]{LupiniJEMS2026}; for $\boldsymbol{\Sigma}^0_2$ and, for Borel
+  subgroups, the multiplicative classes, \cite[Proposition~2, p.~4, and Proposition~6,
+  p.~6]{LupiniCorrigendum2026}}
+\origin{\cite[Proposition~3.1, p.~10]{LupiniPolishSubgroupsArXiv2026}}
+\otherhypotheses{\cite[Theorem~2, pp.~152--153]{Louveau1994} for the ideals of subsets of $\omega$;
+  \cite[Propositions~5.1 and~5.2, pp.~88--89]{HKL1998} for Polish subgroups and $\xi\geq 3$}
 Let $G$ be a Polish group and $H$ a Polish subgroup of $G$. For every
 $1\leq\xi<\omega_1$ and every
 $\Gamma\in\{\boldsymbol{\Sigma}^0_\xi,\boldsymbol{\Pi}^0_\xi,
@@ -395,7 +438,11 @@ $E_H^G$ is even potentially $\boldsymbol{\Pi}^0_2$ only when $H$ is closed
 (Theorem~\ref{thm:cc-polishable-complexity}(1)).
 
 \begin{example}\label{ex:cc-bv}
-\origin{\cite[Example~3.4]{LupiniPolishSubgroupsArXiv2026}}
+\earliest{\cite[Example~3, pp.~4--5]{LupiniCorrigendum2026}}
+\origin{\cite[Example~3.4, pp.~11--12]{LupiniPolishSubgroupsArXiv2026}}
+\otherhypotheses{\cite[\S4, pp.~50--51]{MazurSternbach1933} for a linear subspace of an
+  infinite-dimensional Banach space that is complete in a finer norm, the intersection of an
+  $F_\sigma$ and a $G_\delta$ set, and not $F_\sigma$; without the coset relation}
 There is a Polish subgroup $H\leq\mathbb R^{\mathbb N}$ with
 $H\in D(\boldsymbol{\Pi}^0_2)(\mathbb R^{\mathbb N})$ for which $E_H^{\mathbb R^{\mathbb N}}$ is not
 potentially $\boldsymbol{\Sigma}^0_2$.
@@ -452,10 +499,15 @@ Theorem~\ref{thm:cc-polishable-complexity}(2) proves the assertion.
 
 \begin{definition}[Solecki subgroups and Solecki rank]\label{def:cc-solecki-subgroups}
 \uses{def:cc-polish-subgroup, def:borel-hierarchy}
-\source{\cite[Lemma~2.3]{Solecki1999}; \cite[Theorem~2.1]{Solecki1999};
-  \cite[Section~4]{LupiniPolishSubgroupsArXiv2026}; \cite{Solecki2009,FarahSolecki2006};
-  see also \cite[Lemma~4.5]{Tsankov2006}; \cite[Section~3]{FarahSolecki2006};
-  \cite[Section~2.1]{Solecki1999}}
+\earliest{\cite[Theorem~2.1, p.~350, and Lemma~2.3, pp.~351--353]{Solecki1999}}
+\origin{\cite[Section~1.2, p.~501, and formulas~(3.1) and~(3.2), pp.~508--509]{FarahSolecki2006};
+  \cite[Section~2.1, pp.~574--575]{Solecki2009}, by conditions that determine the sequence;
+  \cite[Section~4, pp.~2202--2203]{LupiniJEMS2026}}
+\othername{\cite[Section~1.2, p.~501]{FarahSolecki2006}: $\operatorname{pol}(H,G)$, and p.~502
+  \emph{Polishable rank}, for the Solecki rank; \cite[Section~2.1, p.~575]{Solecki2009}:
+  \emph{canonical approximation}, for the sequence; \cite[D\'efinition~34, p.~235, and
+  D\'efinition~18, p.~220]{SaintRaymond1976}: \emph{model of order} $\alpha$ and \emph{degree}, for
+  linear subspaces of Fr\'echet spaces}
 Let $H$ be a Polish subgroup of a Polish group $G$. Then $G$ has
 a smallest $\boldsymbol{\Pi}^0_3$ subgroup containing $H$, denoted
 $s_1^H(G)$; explicitly,
@@ -512,7 +564,9 @@ Polish subgroups. It is given here without proof.
 
 \begin{proposition}[Collapse above limit levels]\label{prop:cc-fs-reduce}
 \uses{def:cc-solecki-subgroups}
-\origin{\cite[Corollary~3.4]{FarahSolecki2006}}
+\earliest{\cite[Corollary~3.4, p.~511]{FarahSolecki2006}}
+\otherhypotheses{\cite[Th\'eor\`eme~54, p.~249]{SaintRaymond1976} for linear subspaces of
+  Fr\'echet spaces}
 Suppose that $G$ is a Polish group, and $H$ is
 a Polish subgroup of $G$. If $\lambda <\omega _{1}$ is either zero or a
 limit ordinal, and $H$ is $\boldsymbol{\Pi }_{1+\lambda +1}^{0}$ in $G$,
@@ -520,7 +574,11 @@ then $H$ is $\boldsymbol{\Pi }_{1+\lambda }^{0}$ in $G$.
 \end{proposition}
 
 \begin{lemma}\label{lem:cc-non-archimedean-solecki}
-\origin{\cite[Lemma~4.1]{LupiniPolishSubgroupsArXiv2026}}
+\earliest{for the first assertion, \cite[Claim~2, p.~352]{Solecki1999}, for the closures of
+  neighbourhoods $V_n$ with $V_n^{-1}=V_n$ and $V_{n+1}^3\subseteq V_n$ that form a basis at the
+  identity of $H$, such as a decreasing sequence of open subgroups}
+\origin{for the first assertion, \cite[Lemma~4.5, p.~277]{Tsankov2006}, with an arbitrary basis at the
+  identity of $H$; \cite[Lemma~4.1, pp.~2202--2203]{LupiniJEMS2026}}
 Suppose that $G$ is a Polish group, and 
 $H$ is a non-Archimedean Polish subgroup of $G$. Then a neighbourhood
 basis of the identity in $s_{1}^{H}(G)$ consists of the sets of the form $\overline{W}^{G}\cap s_{1}^{H}(G)$ where $W$ is an open subgroup of $H$. In
@@ -539,7 +597,8 @@ The next lemma recognises $s_1^N(G)$ among the Polish subgroups that contain $N$
 
 \begin{lemma}\label{lem:cc-characterize-solecki}
 \uses{def:cc-solecki-subgroups}
-\origin{\cite[Lemma~4.2]{LupiniPolishSubgroupsArXiv2026}}
+\origin{\cite[Lemma~4.2, p.~2203]{LupiniJEMS2026}}
+\otherhypotheses{\cite[Lemma~2.3, pp.~351--353]{Solecki1999} for $H=s_1^N(G)$}
 Suppose that $G$ is a Polish group, and
 that $N$ is a Polish subgroup of $G$. Let $H$ be a Polish subgroup
 of $G$ such that:
@@ -613,7 +672,7 @@ induces the subspace topology inherited from $G$. Using Lemma \ref{lem:cc-charac
 describe the Solecki subgroups of products, as follows.
 
 \begin{lemma}\label{lem:cc-characterize-solecki-product}
-\origin{\cite[Lemma~4.3]{LupiniPolishSubgroupsArXiv2026}}
+\origin{\cite[Lemma~4.3, p.~2204]{LupiniJEMS2026}}
 Suppose that, for every $n\in 
 \omega$, $G_{n}$ is a Polish group, and $N_{n}$ is a Polish
 subgroup. Define $G=\prod_{n\in \omega }G_{n}$ and $N=\prod_{n\in \omega
@@ -654,7 +713,13 @@ follows from Lemma \ref{lem:cc-characterize-solecki}.
 
 \begin{theorem}[Minimality of the Solecki subgroups]\label{thm:cc-solecki-minimality}
 \uses{def:cc-solecki-subgroups}
-\source{\cite[Theorem~5.4]{LupiniPolishSubgroupsArXiv2026}}
+\origin{\cite[Theorem~5.4, p.~2205]{LupiniJEMS2026}, at a limit $\alpha$ for minimality among the
+  $\boldsymbol\Pi^0_{1+\alpha}$ subgroups; \cite[proof of Corollary~8, p.~7]{LupiniCorrigendum2026} for
+  minimality at every $\alpha$; \cite[Theorem~5.4, p.~15]{LupiniPolishSubgroupsArXiv2026}}
+\otherhypotheses{\cite[Corollaire~53, pp.~248--249]{SaintRaymond1976} for linear subspaces of
+  Fr\'echet spaces; \cite[Lemma~2.3, pp.~351--353]{Solecki1999} for $\alpha=1$, where
+  a $\boldsymbol{\Pi}^0_3$ set that contains $H$ is shown to be comeagre in $s_1^H(G)$;
+  \cite[Theorem~4.16, pp.~22--23]{Lupini2024Heart} for abelian groups, a sketch}
 Let $H$ be a Polish subgroup of a Polish group $G$ and let $\alpha<\omega_1$.
 Then $s_\alpha^H(G)$ is the smallest
 $\boldsymbol{\Pi}^0_{1+\alpha+1}$ subgroup of $G$ containing $H$.
@@ -667,7 +732,11 @@ This is Theorem~\ref{thm:cc-characterize-solecki}.
 
 \begin{theorem}[Polish subgroups just above a limit level]\label{thm:farah-solecki}
 \uses{def:cc-polish-subgroup, def:borel-hierarchy}
-\source{\cite[Corollary~3.4]{FarahSolecki2006}}
+\earliest{\cite[Corollary~3.4, p.~511]{FarahSolecki2006}}
+\earliest{for the last sentence, \cite[Proposition~1.2.1, p.~4]{BeckerKechris1996}}
+\otherhypotheses{\cite[Th\'eor\`eme~54, p.~249]{SaintRaymond1976} for linear subspaces of
+  Fr\'echet spaces; for the last sentence, \cite[\S3, p.~50]{MazurSternbach1933}, for linear
+  subspaces of Banach spaces}
 Let $H$ be a Polish subgroup of a Polish group $G$, and let $\lambda<\omega_1$
 be zero or a limit ordinal. If $H\in\boldsymbol{\Pi}^0_{1+\lambda+1}(G)$, then
 $H\in\boldsymbol{\Pi}^0_{1+\lambda}(G)$.
@@ -676,7 +745,10 @@ In particular, a $G_\delta$ Polish subgroup is closed.
 
 \begin{theorem}[Polish subgroups of unbounded complexity]\label{thm:hjorth-unbounded}
 \uses{def:cc-polish-subgroup, def:borel-hierarchy}
-\origin{\cite{Hjorth2006}}
+\earliest{\cite[Corollary~3.5, p.~306, with Lemmas~3.2 and~3.3, pp.~299--305]{Hjorth2006}}
+\otherhypotheses{\cite[Th\'eor\`eme~21, pp.~221--226, and Th\'eor\`eme~54, p.~249]{SaintRaymond1976}
+  for the Banach space $c_0$; \cite[Lemma~5.6, pp.~91--93]{HKL1998} for the Cantor group
+  $\mathbb{Z}_2^{\mathbb{N}}$}
 Every uncountable abelian Polish group has Polish subgroups of unbounded
 Borel complexity: for every $\xi<\omega_1$ it has a Polish subgroup that is
 not $\boldsymbol{\Pi}^0_\xi$.
@@ -684,13 +756,19 @@ not $\boldsymbol{\Pi}^0_\xi$.
 
 \history
 
-The subject began with linear spaces. In 1933 Mazur and Sternbach studied the Borel classes of linear
-subspaces of Banach spaces \cite{MazurSternbach1933}. Saint Raymond introduced in 1976 what are here the
-Polish linear subspaces of Fr\'echet spaces, with a transfinite sequence of canonical approximations, and
-constructed such subspaces arbitrarily high in the Borel hierarchy \cite{SaintRaymond1976}. The general
-notion of a Polishable group is in the work of Kechris and Louveau, published in 1997
-\cite{KechrisLouveau1997}, and in the book of Becker and Kechris \cite[Section~1.6]{BeckerKechris1996};
-Farah and Solecki credit it to the former \cite[Section~1.2]{FarahSolecki2006}.
+The subject began with linear spaces. In 1933 Mazur and Sternbach proved that a linear subspace of a Banach
+space that is a $G_\delta$ set is closed, and found in every infinite-dimensional Banach space a linear
+subspace that is the intersection of an $F_\sigma$ and a $G_\delta$ set and not $F_\sigma$ \cite[pp.~48 and
+50--51]{MazurSternbach1933}. They left open whether there are linear subspaces of arbitrarily high Borel
+class, and Klee showed in 1958 that there are \cite[Theorem~A, p.~189]{Klee1958}. Saint Raymond introduced
+in 1976 what are here the Polish linear subspaces of Fr\'echet spaces, with a transfinite sequence of
+canonical approximations, and constructed such subspaces arbitrarily high in the Borel hierarchy
+\cite[Th\'eor\`emes~21 and~31]{SaintRaymond1976}. The same paper proves for them
+Theorem~\ref{thm:cc-solecki-minimality} and the collapse above limit levels \cite[Corollaire~53 and
+Th\'eor\`eme~54]{SaintRaymond1976}. The general notion of a Polishable group is in the book of Becker and
+Kechris of 1996 \cite[Section~1.6]{BeckerKechris1996} and in the work of Kechris and Louveau, published in
+1997 \cite[p.~240]{KechrisLouveau1997}; Farah and Solecki credit it to the latter \cite[Section~1.2,
+p.~501]{FarahSolecki2006}.
 
 Solecki extended the canonical approximation from linear spaces to all Polish subgroups, in a paper of 1999
 from which Definition~\ref{def:cc-solecki-subgroups} comes \cite[Theorem~2.1 and Lemma~2.3]{Solecki1999}.
@@ -700,26 +778,32 @@ Proposition~\ref{prop:cc-fs-reduce} and with it Theorem~\ref{thm:farah-solecki}
 \cite[Corollary~3.4]{FarahSolecki2006}. For the first Solecki subgroup see also Tsankov's paper of the same
 year \cite[Lemma~4.5]{Tsankov2006}. Theorem~\ref{thm:hjorth-unbounded} is Hjorth's partial answer to a
 question of Farah and Solecki, whether every uncountable Polish group has Polish subgroups that are
-arbitrarily complicated \cite{Hjorth2006}. Solecki proved in 2009 that an abelian Borel subgroup is a Polish
-subgroup unless $E_1$ embeds in its coset relation \cite{Solecki2009}.
+arbitrarily complicated \cite[p.~297]{Hjorth2006}. Solecki proved in 2009 that an abelian Borel subgroup is a
+Polish subgroup unless $E_1$ embeds in its coset relation \cite[Theorem~1.1]{Solecki2009}.
 
-Potential classes were introduced by Louveau \cite{Louveau1994}. Hjorth, Kechris, and Louveau showed in 1998
-that, from the third level of the hierarchy on, the potential class of the coset relation of a Polish
-subgroup is the class of the subgroup \cite[Propositions~5.1--5.2]{HKL1998}.
+Potential classes were introduced by Louveau, who proved that the coset relation of an ideal of subsets of
+$\omega$ is potentially in a Wadge class closed under intersections only if the ideal is in that class
+\cite[Definition~1 and Theorem~2]{Louveau1994}. Hjorth, Kechris, and Louveau showed in 1998 that, from the
+third level of the hierarchy on, the potential class of the coset relation of a Polish subgroup is the class
+of the subgroup \cite[Propositions~5.1--5.2]{HKL1998}.
 
 Lupini determined in an article published in 2026 which classes occur for Polish subgroups
 \cite{LupiniJEMS2026}. Lemmas~\ref{lem:cc-intersection-polishable}, \ref{lem:cc-difference},
 \ref{lem:cc-non-archimedean-solecki}, \ref{lem:cc-characterize-solecki},
 and~\ref{lem:cc-characterize-solecki-product} and Theorem~\ref{thm:cc-solecki-minimality} are in the
-published article, as are parts~(1) and~(3) of Theorem~\ref{thm:cc-polishable-complexity}, the latter without
-the class $\boldsymbol\Sigma^0_2$. The article states the last assertion of
+published article, as are parts~(1) and~(3) of Theorem~\ref{thm:cc-polishable-complexity}, the latter
+without the class $\boldsymbol\Sigma^0_2$. The article states the last assertion of
 Lemma~\ref{lem:cc-intersection-polishable} without the hypothesis of directedness, which was added in the
-second arXiv version. The criterion printed in the article for a coset relation to be potentially
-$\boldsymbol\Sigma^0_2$ was $H\in D(\boldsymbol\Pi^0_2)(G)$, which is wrong by Example~\ref{ex:cc-bv}. The
-correct criterion, part~(2), and the example are from the Corrigendum \cite{LupiniCorrigendum2026}.
-Proposition~\ref{prop:cc-criterion}, for arbitrary Borel subgroups and all levels, is from the second arXiv
-version of 2026 \cite{LupiniPolishSubgroupsArXiv2026}, a corrected and extended form of the article. The Corrigendum
-and this version have not been refereed.
+second arXiv version. At a limit $\alpha$, the minimality in Theorem~\ref{thm:cc-solecki-minimality} for the
+whole class is proved in the Corrigendum \cite[proof of Corollary~8, p.~7]{LupiniCorrigendum2026} and in the
+second arXiv version \cite[Theorem~5.4]{LupiniPolishSubgroupsArXiv2026}. The criterion printed in the
+article for a coset relation to be potentially $\boldsymbol\Sigma^0_2$ was $H\in D(\boldsymbol\Pi^0_2)(G)$,
+which is wrong by Example~\ref{ex:cc-bv}. The correct criterion, part~(2), and the example are from the
+Corrigendum \cite{LupiniCorrigendum2026}. For arbitrary Borel subgroups, Proposition~\ref{prop:cc-criterion}
+is in the Corrigendum for the class $\boldsymbol\Sigma^0_2$ and the multiplicative classes
+\cite[Propositions~2 and~6]{LupiniCorrigendum2026}, and for all the classes in the second arXiv version of
+2026 \cite[Proposition~3.1]{LupiniPolishSubgroupsArXiv2026}, a corrected and extended form of the article.
+The Corrigendum and this version have not been refereed.
 
 The text follows the second arXiv version, which speaks of Polish subgroups where most authors, and the
 published article, speak of Polishable subgroups. General facts on Polish groups are taken from the books of
