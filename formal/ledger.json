@@ -112285,13 +112285,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "InformationTheory.klDiv",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/KullbackLeibler/Basic.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:relative-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "InformationTheory.klDiv_eq_zero_iff",
   "source": "mathlib",
   "file": "Mathlib/InformationTheory/KullbackLeibler/Basic.lean",
   "kind": "lemma",
   "line": 374,
   "labels": [
+   "prop:relative-entropy",
    "thm:gibbs-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.toReal_klDiv_of_measure_eq",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/KullbackLeibler/Basic.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "def:relative-entropy"
   ],
   "sha256": null,
   "group": 2,
@@ -203019,7 +203046,8 @@
   "kind": "lemma",
   "line": 136,
   "labels": [
-   "thm:law-of-total-variance"
+   "thm:law-of-total-variance",
+   "thm:regression-function"
   ],
   "sha256": null,
   "group": 2,
@@ -203731,6 +203759,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.setIntegral_condVar",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CondVar.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "thm:regression-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.strong_law_Lp",
   "source": "mathlib",
   "file": "Mathlib/Probability/StrongLaw.lean",
@@ -203790,7 +203831,8 @@
   "kind": "theorem",
   "line": 134,
   "labels": [
-   "thm:central-limit-theorem"
+   "thm:central-limit-theorem",
+   "thm:limits-of-sample-mean-and-variance"
   ],
   "sha256": null,
   "group": 2,
@@ -331799,6 +331841,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ProbabilityTheory.HasLaw.ae_pos_residualSumSquares_gaussianSample",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:normal-samples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.HasLaw.indepFun_finiteMean_residualSumSquares_gaussianSample",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:normal-samples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.HasLaw.indepFun_finiteMean_residuals_gaussianSample",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:normal-samples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.HasLaw.residualSumSquares_div_gaussianSample",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "thm:normal-samples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.HasLaw.standardized_finiteMean_gaussianSample",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:normal-samples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.HasLaw.studentizedMean_gaussianSample",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:normal-samples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ProbabilityTheory.IndepFun.hasLaw_add_compoundPoissonMeasure_cond",
   "source": "tauceti",
   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean",
@@ -353044,6 +353164,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HasDensity",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Experiments/Density.lean",
+  "kind": "structure",
+  "line": 91,
+  "labels": [
+   "def:statistical-model"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasFoelnerSets",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Amenable/Foelner.lean",
@@ -356447,6 +356580,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsCompleteStatistic",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Completeness/Basic.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:complete-statistic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsCompleteStatistic.ae_eq_integral_kernel_of_isUnbiasedEstimator",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/RaoBlackwell.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:lehmann-scheffe"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsCompleteVectorField",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Flow/Complete.lean",
@@ -359252,6 +359411,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsMinimalExponentialFamily",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "def:exponential-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMinimalExponentialFamily.eq_of_isMaxOn",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/MaximumLikelihood.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "thm:maximum-likelihood-in-exponential-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMinimalExponentialFamily.fderiv_fderiv_logPartition_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/LogPartition.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:derivatives-of-the-log-partition-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMinimalExponentialFamily.logPartition_midpoint_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "prop:log-partition-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMinimumVarianceUnbiasedEstimator",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Unbiased.lean",
+  "kind": "def",
+  "line": 111,
+  "labels": [
+   "def:umvu-estimator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMinimumVarianceUnbiasedEstimator.ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Unbiased.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:covariance-criterion-umvu"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsMixingOfOrder",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/MixingOfOrder.lean",
@@ -360361,6 +360598,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsSufficientStatistic",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Sufficiency/Basic.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "def:sufficient-statistic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsSufficientStatistic.exists_condExp_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Sufficiency/Basic.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "lem:conditional-expectation-given-a-sufficient-statistic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsSufficientStatistic.exists_factorization",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Sufficiency/Factorization.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:fisher-neyman-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsSystemOfParameters",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/LocalRing/SystemOfParameters.lean",
@@ -360602,6 +360878,19 @@
   "line": 211,
   "labels": [
    "def:uniformly-smooth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsUnbiasedEstimator",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Unbiased.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:bias-and-mean-squared-error"
   ],
   "sha256": null,
   "group": 2,
@@ -365205,6 +365494,58 @@
   "line": 82,
   "labels": [
    "thm:three-term-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PACBayes.empiricalRisk",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/PACBayes/Risk.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "def:empirical-risk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PACBayes.hasSubgaussianMGF_empiricalRisk_sub_risk",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/PACBayes/Hoeffding.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "thm:finite-classes-of-predictors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PACBayes.integral_empiricalRisk",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/PACBayes/Risk.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "def:empirical-risk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PACBayes.risk",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/PACBayes/Risk.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:risk-of-a-predictor"
   ],
   "sha256": null,
   "group": 2,
@@ -370498,6 +370839,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.chiSquaredMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/ChiSquared/Basic.lean",
+  "kind": "def",
+  "line": 210,
+  "labels": [
+   "def:chi-squared-and-student-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.chiSquaredMeasure_eq_gammaMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/ChiSquared/Basic.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:densities-of-chi-squared-and-student"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.chiSquaredMeasure_eq_withDensity",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/ChiSquared/Basic.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:densities-of-chi-squared-and-student"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.coeFn_koopmanMarkov",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/KoopmanMarkov.lean",
@@ -370839,6 +371219,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.hasLaw_studentT_of_gaussian_chiSquared",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/StudentT/ChiSquared.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "def:chi-squared-and-student-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.hasSum_wrappedCauchyPDFReal_coe",
   "source": "tauceti",
   "file": "TauCeti/Probability/Distributions/WrappedCauchy/Density.lean",
@@ -370872,6 +371265,19 @@
   "line": 230,
   "labels": [
    "thm:hewitt-savage"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.iIndepFun.hasLaw_sum_sq_gaussian",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/Gaussian/ChiSquared.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "def:chi-squared-and-student-distributions"
   ],
   "sha256": null,
   "group": 2,
@@ -370930,6 +371336,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.integrable_id_studentTMeasure_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/StudentT/Moments.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:densities-of-chi-squared-and-student"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.integrable_sq_studentTMeasure_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/StudentT/Moments.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "prop:densities-of-chi-squared-and-student"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.integral_comp_add_right_stdGaussian",
   "source": "tauceti",
   "file": "TauCeti/Probability/Distributions/Gaussian/Density.lean",
@@ -370943,6 +371375,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.integral_id_chiSquaredMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/ChiSquared/Basic.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "prop:densities-of-chi-squared-and-student"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.integral_id_compoundPoissonMeasure",
   "source": "tauceti",
   "file": "TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean",
@@ -370950,6 +371395,19 @@
   "line": 116,
   "labels": [
    "prop:martingales-of-compound-poisson-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.integral_id_studentTMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/StudentT/Moments.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:densities-of-chi-squared-and-student"
   ],
   "sha256": null,
   "group": 2,
@@ -371351,6 +371809,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.map_div_sqrt_chiSquaredMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/StudentT/ChiSquared.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:densities-of-chi-squared-and-student"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.map_eval_multinomialMeasure",
   "source": "tauceti",
   "file": "TauCeti/Probability/Distributions/Multinomial/Marginal.lean",
@@ -371703,6 +372174,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.studentTMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/StudentT/Basic.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "def:chi-squared-and-student-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.studentTMeasure_one",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/StudentT/Basic.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "prop:densities-of-chi-squared-and-student"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.tailProcess_le_comap_exchangeableSigma",
   "source": "tauceti",
   "file": "TauCeti/Probability/DeFinetti/ExchangeableSigma/Process.lean",
@@ -371736,6 +372233,32 @@
   "line": 134,
   "labels": [
    "thm:mean-ergodic-theorem-conditional-expectation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.variance_id_chiSquaredMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/ChiSquared/Basic.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:densities-of-chi-squared-and-student"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.variance_id_studentTMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/StudentT/Moments.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "prop:densities-of-chi-squared-and-student"
   ],
   "sha256": null,
   "group": 2,
@@ -385329,6 +385852,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ae_eq_of_isCompleteStatistic_of_isUnbiasedEstimator",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/RaoBlackwell.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "thm:lehmann-scheffe"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ae_eq_of_naturalExtensionProjection_comp",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Universal.lean",
@@ -385840,6 +386376,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.analyticOnNhd_integral_exponentialFamilyMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Mean/Basic.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:mean-parametrisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.analyticOnNhd_invFunOn_integral_exponentialFamilyMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Mean/Parametrization.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "thm:mean-parametrisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.analyticOnNhd_logPartition",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/LogPartition.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:derivatives-of-the-log-partition-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.analyticSet_graph_iff_measurable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
@@ -386115,6 +386690,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.bayesClassifier",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/Risk/BayesClassifier.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "thm:bayes-classifier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.bayesRisk_le_nnRisk_le",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/NearestNeighbor/CoverHart.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:cover-hart"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.besselKernel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
@@ -386265,6 +386866,19 @@
   "line": 322,
   "labels": [
    "thm:cayley-transform-disc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.bijOn_integral_exponentialFamilyMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Mean/Parametrization.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:mean-parametrisation"
   ],
   "sha256": null,
   "group": 2,
@@ -387227,6 +387841,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.classificationError",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/Risk/Basic.lean",
+  "kind": "def",
+  "line": 174,
+  "labels": [
+   "def:risk-of-a-predictor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.classificationError_bayesClassifier",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/Risk/BayesClassifier.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:bayes-classifier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.classificationError_bayesClassifier_le",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/Risk/BayesClassifier.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:bayes-classifier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.classificationError_bayesClassifier_sub_bayesClassifier_le",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/Risk/BayesClassifier.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "thm:bayes-classifier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.classificationError_sub_bayesClassifier",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/Risk/BayesClassifier.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:bayes-classifier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.classifyingSpaceFundamentalGroupMulEquiv",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/EilenbergMacLane.lean",
@@ -388052,6 +388731,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.condSurrogateRisk",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/Risk/Calibration.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "thm:calibration-of-convex-surrogates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.conditionalLabelEntropy_eq_conditionalPartitionEntropy",
   "source": "tauceti",
   "file": "TauCeti/InformationTheory/ConditionalLabelEntropy/Countable.lean",
@@ -388748,7 +389440,8 @@
   "kind": "theorem",
   "line": 247,
   "labels": [
-   "ex:convex-functions-of-several-variables"
+   "ex:convex-functions-of-several-variables",
+   "prop:log-partition-function"
   ],
   "sha256": null,
   "group": 2,
@@ -388775,6 +389468,19 @@
   "line": 99,
   "labels": [
    "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.convex_naturalParameterSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:log-partition-function"
   ],
   "sha256": null,
   "group": 2,
@@ -390945,6 +391651,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.empiricalError",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/Risk/Basic.lean",
+  "kind": "def",
+  "line": 303,
+  "labels": [
+   "def:empirical-risk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Poincare/Potential.lean",
@@ -392864,6 +393583,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_integral_exponentialFamilyMeasure_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Mean/Parametrization.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:mean-parametrisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_isBarrier_iff_of_inter_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
@@ -393118,6 +393850,19 @@
   "line": 126,
   "labels": [
    "thm:transversal-preimages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isMaxOn_logLikelihood_iff_mem_interior_convexHull_support",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/MaximumLikelihood.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "thm:maximum-likelihood-in-exponential-families"
   ],
   "sha256": null,
   "group": 2,
@@ -394079,6 +394824,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_rao_blackwell_estimator",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/RaoBlackwell.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:rao-blackwell"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_regularFiber_smoothEmbedding",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/RegularValue/ManifoldLevel.lean",
@@ -394325,6 +395083,19 @@
   "line": 348,
   "labels": [
    "ex:log-log-sobolev"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exponentialFamilyMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+  "kind": "def",
+  "line": 76,
+  "labels": [
+   "def:exponential-family"
   ],
   "sha256": null,
   "group": 2,
@@ -394632,6 +395403,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.fderiv_fderiv_logPartition_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/LogPartition.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:derivatives-of-the-log-partition-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.fderiv_flowOfLipschitz_apply_of_forall_lieBracket_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
@@ -394800,6 +395584,19 @@
   "line": 124,
   "labels": [
    "prop:finitely-generated-field-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.finiteMean",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/FiniteMean.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:sample-mean-and-variance"
   ],
   "sha256": null,
   "group": 2,
@@ -395127,6 +395924,32 @@
   "line": 91,
   "labels": [
    "thm:euler-characteristic-cw-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.fisherInformation",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Information.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "def:fisher-information"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.fisherInformationMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Information.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "def:fisher-information"
   ],
   "sha256": null,
   "group": 2,
@@ -397068,6 +397891,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasFDerivAt_logPartition",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/LogPartition.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:derivatives-of-the-log-partition-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasFDerivAt_softMaximum",
   "source": "tauceti",
   "file": "TauCeti/Analysis/SpecialFunctions/Log/SoftMaximum.lean",
@@ -398782,6 +399618,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integral_exponentialFamilyMeasure_mem_interior_convexHull_support",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Mean/Parametrization.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:mean-parametrisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.integral_fderiv_newtonianKernel_sub_sphere_normal",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Flux.lean",
@@ -398818,6 +399667,19 @@
   "labels": [
    "ex:fejer-kernel",
    "prop:fejer-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integral_finiteMean_pi",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Moments/Sample/Mean.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:moments-of-sample-variance"
   ],
   "sha256": null,
   "group": 2,
@@ -398980,6 +399842,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integral_likelihoodScore_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Information.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:rules-for-fisher-information"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.integral_measureOrbitAverage_bounded",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
@@ -398987,6 +399862,19 @@
   "line": 76,
   "labels": [
    "prop:orbit-averages-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integral_mul_likelihoodScore_eq_deriv",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Information.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "thm:information-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -399104,6 +399992,19 @@
   "line": 152,
   "labels": [
    "prop:poisson-kernel-fourier-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integral_sampleVariance",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Moments/Sample/Variance.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:moments-of-sample-variance"
   ],
   "sha256": null,
   "group": 2,
@@ -399808,6 +400709,19 @@
   "line": 74,
   "labels": [
    "ex:smooth-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isCompleteStatistic_exponentialFamilyMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Completeness.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:completeness-of-exponential-families"
   ],
   "sha256": null,
   "group": 2,
@@ -401200,6 +402114,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isMaxOn_logLikelihood_iff_integral_exponentialFamilyMeasure_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/MaximumLikelihood.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "thm:maximum-likelihood-in-exponential-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isMeagre_or_mem_residual_of_eZero_invariant",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
@@ -401207,6 +402134,32 @@
   "line": 173,
   "labels": [
    "lem:e0-invariant-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMinimumVarianceUnbiasedEstimator_iff_covariance_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Unbiased.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:covariance-criterion-umvu"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMinimumVarianceUnbiasedEstimator_of_isCompleteStatistic",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/RaoBlackwell.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:lehmann-scheffe"
   ],
   "sha256": null,
   "group": 2,
@@ -402114,6 +403067,58 @@
   "line": 204,
   "labels": [
    "thm:transversal-preimages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isSufficientStatistic_id",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Sufficiency/Basic.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "ex:sufficient-and-complete-statistics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isSufficientStatistic_iff_exists_condExp_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Sufficiency/Basic.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "def:sufficient-statistic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isSufficientStatistic_iff_exists_factorization",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Sufficiency/Factorization.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "thm:fisher-neyman-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isSufficientStatistic_of_exists_factorization",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Sufficiency/Factorization.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:fisher-neyman-factorisation"
   ],
   "sha256": null,
   "group": 2,
@@ -403404,6 +404409,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.le_add_two_mul_add_of_isApproxMin",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/Risk/Basic.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "prop:approximation-and-estimation-error",
+   "thm:finite-classes-of-predictors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.le_average_toSphere_of_laplacian_nonneg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
@@ -403659,6 +404678,19 @@
   "line": 175,
   "labels": [
    "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.likelihoodScore",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Information.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "def:fisher-information"
   ],
   "sha256": null,
   "group": 2,
@@ -404091,6 +405123,19 @@
   "line": 204,
   "labels": [
    "prop:properties-logarithmic-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.logPartition",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:exponential-family"
   ],
   "sha256": null,
   "group": 2,
@@ -405297,6 +406342,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measure_max_abs_gt_le",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Concentration/SubgaussianTail.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:finite-classes-of-predictors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.memBMO_log_norm",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
@@ -405317,6 +406375,19 @@
   "line": 293,
   "labels": [
    "thm:bessel-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.memLp_exponentialFamilyMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Moments.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:derivatives-of-the-log-partition-function"
   ],
   "sha256": null,
   "group": 2,
@@ -406723,6 +407794,19 @@
   "line": 71,
   "labels": [
    "def:natural-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.naturalParameterSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:exponential-family"
   ],
   "sha256": null,
   "group": 2,
@@ -409647,6 +410731,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.posSemidef_fisherInformationMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Information.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:rules-for-fisher-information"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.positiveReturnTime",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
@@ -410874,6 +411971,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.sampleVariance",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/FiniteMean.lean",
+  "kind": "def",
+  "line": 110,
+  "labels": [
+   "def:sample-mean-and-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sampleVariance_eq_mul_finiteMean_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/FiniteMean.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:sums-of-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.satisfiesSerreS_two_of_forall_isIntegrallyClosed",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/SerreCondition/Normal.lean",
@@ -411406,6 +412529,19 @@
   "line": 78,
   "labels": [
    "prop:markov-shifts-are-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sign_of_isMinOn_condSurrogateRisk",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Learning/Risk/Calibration.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:calibration-of-convex-surrogates"
   ],
   "sha256": null,
   "group": 2,
@@ -412314,6 +413450,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.sq_deriv_le_variance_mul_fisherInformation",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Information.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:information-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sq_deriv_le_variance_mul_fisherInformation_of_memLp",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/Information.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "thm:information-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.sq_sqrt_sub_sqrt_le_mul_log_sub_mul_log_sub",
   "source": "tauceti",
   "file": "TauCeti/Analysis/SpecialFunctions/Log/MulLog.lean",
@@ -412771,6 +413933,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.sum_sub_finiteMean",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/FiniteMean.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:sums-of-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sum_sub_finiteMean_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/FiniteMean.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:sums-of-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.sum_walshCoeff_mul_walsh",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/BooleanCube/Walsh.lean",
@@ -413014,6 +414202,45 @@
   "line": 127,
   "labels": [
    "prop:poincare-disc-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendstoInDistribution_second_order_delta_method",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Asymptotic/Euclidean/SecondOrderDeltaMethod.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:delta-method"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendstoInDistribution_sq_smul_sub_of_fderiv_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Asymptotic/Euclidean/SecondOrderDeltaMethod.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:delta-method"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendstoInMeasure_of_isMinContrast",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Estimation/MinContrast.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:consistency-of-maximum-likelihood"
   ],
   "sha256": null,
   "group": 2,
@@ -413265,6 +414492,19 @@
   "line": 320,
   "labels": [
    "prop:bochner-mollification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_finiteMean_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/StrongLaw.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:limits-of-sample-mean-and-variance"
   ],
   "sha256": null,
   "group": 2,
@@ -413665,6 +414905,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.tendsto_sampleVariance_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Moments/Sample/Variance.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:limits-of-sample-mean-and-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.tendsto_schattenGauge_comp_of_tendsto_apply",
   "source": "tauceti",
   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Density.lean",
@@ -413948,6 +415201,20 @@
   "line": 288,
   "labels": [
    "thm:rieffel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.toReal_klDiv_tilted_right",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/KullbackLeibler/Tilted.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:relative-entropy-in-exponential-families",
+   "thm:maximum-entropy"
   ],
   "sha256": null,
   "group": 2,
@@ -414658,6 +415925,19 @@
   "line": 54,
   "labels": [
    "cor:seifert-van-kampen-two-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.variance_finiteMean_pi",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Moments/Sample/Mean.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "thm:moments-of-sample-variance"
   ],
   "sha256": null,
   "group": 2,

@@ -376,4 +376,8 @@ of neural networks (Sections 4.2, 4.3, and 5.2 of {cite}`BishopBishop2024`).
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti.
+The formalisation links on this page point to Tau Ceti, except for the regression function, for which there is a link to the conditional variance in the file `Mathlib/Probability/CondVar.lean` of Mathlib (by Yaël Dillies). In Tau
+Ceti the files on classification with two classes are in the directory `TauCeti/Statistics/Learning`: `Risk/Basic.lean` and `NearestNeighbor/CoverHart.lean` (by Claude),
+`Risk/BayesClassifier.lean` (by Codex), and `Risk/Calibration.lean` (by the Tau Ceti contributors). The risk for a general loss function and the sub-Gaussian bound for the empirical risk are in the files
+`Risk.lean` and `Hoeffding.lean` of the directory `TauCeti/Statistics/PACBayes` (by Claude), and the bound for the maximum of finitely many sub-Gaussian variables is in
+`TauCeti/Probability/Concentration/SubgaussianTail.lean` (by Codex).

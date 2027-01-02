@@ -71,6 +71,7 @@ The families in (1)--(4) are regular and minimal.
 \end{example}
 
 \begin{proof}
+\uses{thm:multivariate-normal-distributions, thm:tonelli}
 (1) and (2) follow from the definitions. For (3) we have $\int_0^\infty x^{a-1}e^{\theta x}\,dx=\Gamma(a)(-\theta)^{-a}$ for $a>0$ and $\theta<0$, and the integral is $\infty$ for the other pairs of real numbers: near $0$ if $a\leq0$, and near
 $\infty$ if $a>0$ and $\theta\geq0$.
 
@@ -325,7 +326,7 @@ D(P_\theta\|P_\eta)=A(\eta)-A(\theta)-\nabla A(\theta)\cdot(\eta-\theta) .
 By Proposition~\ref{prop:relative-entropy}(2) $D(P_\theta\|P_\eta)$ is the expectation of $\log\frac{p_\theta}{p_\eta}=(\theta-\eta)\cdot T-A(\theta)+A(\eta)$ with respect to $P_\theta$, and $\mathbb{E}_\theta(T)=\nabla A(\theta)$.
 \end{proof}
 
-So the relative entropy is the distance at $\eta$ between the graph of the convex function $A$ and its tangent hyperplane at $\theta$.
+So the relative entropy is the vertical distance at the point $\eta$ between the graph of the convex function $A$ and its tangent hyperplane at $\theta$.
 
 Let $p$ be the density of a probability measure $P$ on $X$ with respect to $\nu$. If the integral exists in $[-\infty,\infty]$, then we call
 \[
@@ -404,7 +405,7 @@ Here $c(\chi',\kappa')$ is finite for almost every $x$ with respect to the distr
 \end{proposition}
 
 \begin{proof}
-\uses{thm:bayes-formula-for-densities, thm:fatou}
+\uses{thm:bayes-formula-for-densities, thm:tonelli}
 The function $A$ is measurable on $N$, because $\theta\mapsto\int e^{\theta\cdot T}\,d\nu$ is measurable by Tonelli's theorem. By Theorem~\ref{thm:bayes-formula-for-densities}, applied to the model of the sample, the posterior distribution has with respect to
 $\pi_{\chi,\kappa}$ the density $\theta\mapsto e^{\theta\cdot\sum_iT(x_i)-nA(\theta)}/m(x)$, where $0<m(x)<\infty$ for almost every $x$. So it has with respect to Lebesgue measure the density $e^{\chi'\cdot\theta-\kappa'A(\theta)}/(m(x)\,c(\chi,\kappa))$. Its integral
 is $1$, and therefore $m(x)\,c(\chi,\kappa)=c(\chi',\kappa')$.
@@ -431,4 +432,7 @@ Wainwright and Jordan's survey of 2008 presents exponential families with the co
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti and to Mathlib.
+The formalisation links on this page point to Tau Ceti, to files by the Tau Ceti contributors. Exponential families are in the directory \nolinkurl{TauCeti/Statistics/ExponentialFamily}: the definitions and the convexity of the log-partition
+function in \nolinkurl{Basic.lean}, its derivatives in \nolinkurl{LogPartition.lean} and \nolinkurl{Moments.lean}, and the completeness, the parametrisation by the mean, and maximum likelihood estimation in \nolinkurl{Completeness.lean}, in the
+subdirectory \nolinkurl{Mean}, and in \nolinkurl{MaximumLikelihood.lean}. The formula for the relative entropy of a tilted measure is in \nolinkurl{TauCeti/InformationTheory/KullbackLeibler/Tilted.lean}. These files use the tilted measures of
+\nolinkurl{Mathlib/MeasureTheory/Measure/Tilted.lean} (by R\'emy Degenne).

@@ -195,7 +195,7 @@ $$
 \ell_x(\theta)+\log w(\theta),
 $$
 the log-likelihood with a penalty $-\log w(\theta)$ for parameters with a small prior density. If $w$ is constant, then it is a maximum likelihood estimate. Let
-$\Theta=\mathbb{R}^d$, let $\pi=N(0,s1)$ with $s>0$, and let $\rho$ be Lebesgue measure. Then the penalty is $\frac{|\theta|^2}{2s}$ up to a constant. For example, for a sample
+$\Theta=\mathbb{R}^d$, let $\pi=N(0,sI)$ with $s>0$ and the identity matrix $I$, and let $\rho$ be Lebesgue measure. Then the penalty is $\frac{|\theta|^2}{2s}$ up to a constant. For example, for a sample
 from $N(m,v)$ with a known variance $v>0$ and the prior distribution $N(0,s)$ for $m$, one minimises $\frac n{2v}(\bar x-m)^2+\frac{m^2}{2s}$. So the estimate of $m$ is
 $\frac{ns}{ns+v}\,\bar x$, which is closer to $0$ than the maximum likelihood estimate $\bar x$.
 
@@ -479,4 +479,6 @@ a posteriori estimates are introduced as a form of regularisation (Section 2.6.2
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti and to Mathlib.
+The formalisation links on this page point to Mathlib for the relative entropy, which is defined in the file `Mathlib/InformationTheory/KullbackLeibler/Basic.lean` (by Rémy Degenne and Lorenzo Luccioli), and to Tau Ceti. There the
+delta method of the second order is in `TauCeti/Statistics/Asymptotic/Euclidean/SecondOrderDeltaMethod.lean` (by the Tau Ceti contributors), and the consistency of minimum contrast estimators is in
+`TauCeti/Statistics/Estimation/MinContrast.lean` (by Claude).

@@ -604,4 +604,7 @@ definition of the Fisher information follows.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti and to Mathlib.
+The formalisation links on this page point to Tau Ceti, to files in the directory `TauCeti/Statistics`. Sufficient statistics and the factorisation theorem are in the files `Basic.lean` and `Factorization.lean` of its
+subdirectory `Sufficiency`, and the theorems of Rao–Blackwell and Lehmann–Scheffé are in `Estimation/RaoBlackwell.lean`, all by the Tau Ceti contributors. Complete statistics are in
+`Completeness/Basic.lean`, unbiased estimators in `Estimation/Unbiased.lean`, and the information inequality is in `Estimation/Information.lean` (by Claude). In Tau Ceti a statistic is sufficient if a single Markov
+kernel gives the conditional distributions for all parameters. For standard Borel spaces this is equivalent to {prf:ref}`def-sufficient-statistic`.

@@ -68737,12 +68737,28 @@
    "start": 145,
    "kind": "lemma"
   },
+  "InformationTheory.klDiv": {
+   "file": "Mathlib/InformationTheory/KullbackLeibler/Basic.lean",
+   "module": "Mathlib.InformationTheory.KullbackLeibler.Basic",
+   "line": 58,
+   "end": 61,
+   "start": 57,
+   "kind": "def"
+  },
   "InformationTheory.klDiv_eq_zero_iff": {
    "file": "Mathlib/InformationTheory/KullbackLeibler/Basic.lean",
    "module": "Mathlib.InformationTheory.KullbackLeibler.Basic",
    "line": 374,
    "end": 384,
    "start": 372,
+   "kind": "lemma"
+  },
+  "InformationTheory.toReal_klDiv_of_measure_eq": {
+   "file": "Mathlib/InformationTheory/KullbackLeibler/Basic.lean",
+   "module": "Mathlib.InformationTheory.KullbackLeibler.Basic",
+   "line": 161,
+   "end": 165,
+   "start": 159,
    "kind": "lemma"
   },
   "InitialSeg": {
@@ -125486,6 +125502,14 @@
    "line": 123,
    "end": 125,
    "start": 122,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.setIntegral_condVar": {
+   "file": "Mathlib/Probability/CondVar.lean",
+   "module": "Mathlib.Probability.CondVar",
+   "line": 101,
+   "end": 104,
+   "start": 99,
    "kind": "lemma"
   },
   "ProbabilityTheory.strong_law_Lp": {

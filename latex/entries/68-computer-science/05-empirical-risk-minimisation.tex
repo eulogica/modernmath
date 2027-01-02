@@ -368,4 +368,8 @@ The book of Bishop and Bishop treats the squared loss, the regression function, 
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti.
+The formalisation links on this page point to Tau Ceti, except for the regression function, for which there is a link to the conditional variance in the file \nolinkurl{Mathlib/Probability/CondVar.lean} of Mathlib (by Yaël Dillies). In Tau
+Ceti the files on classification with two classes are in the directory \nolinkurl{TauCeti/Statistics/Learning}: \nolinkurl{Risk/Basic.lean} and \nolinkurl{NearestNeighbor/CoverHart.lean} (by Claude),
+\nolinkurl{Risk/BayesClassifier.lean} (by Codex), and \nolinkurl{Risk/Calibration.lean} (by the Tau Ceti contributors). The risk for a general loss function and the sub-Gaussian bound for the empirical risk are in the files
+\nolinkurl{Risk.lean} and \nolinkurl{Hoeffding.lean} of the directory \nolinkurl{TauCeti/Statistics/PACBayes} (by Claude), and the bound for the maximum of finitely many sub-Gaussian variables is in
+\nolinkurl{TauCeti/Probability/Concentration/SubgaussianTail.lean} (by Codex).

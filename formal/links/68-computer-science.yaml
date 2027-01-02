@@ -55,3 +55,93 @@ prop:primality-certificates:
       every prime number has such a class. The certificates, the bound for their length, and the verifier in
       polynomial time are not formalised.
     checked: 2026-12-29
+
+# 05-empirical-risk-minimisation
+
+def:risk-of-a-predictor:
+  - decl: [TauCeti.PACBayes.risk,
+      TauCeti.classificationError]
+    source: tauceti
+    match: definition
+    note: >-
+      The first one is the risk ∫ ℓ(θ, z) dP(z) for a loss function of a parameter θ and an
+      observation z. The second one is the probability of an error of a classifier with two classes.
+      The Bayes risk is not defined.
+    checked: 2027-01-02
+
+thm:regression-function:
+  - decl: [ProbabilityTheory.setIntegral_condVar,
+      ProbabilityTheory.integral_condVar_add_variance_condExp]
+    match: partial
+    note: >-
+      Only the case of the constant function f = E(Y): the variance of Y is the expectation of the
+      conditional variance, that is, of the square of Y − E(Y | X), plus the variance of E(Y | X).
+    checked: 2027-01-02
+
+thm:bayes-classifier:
+  - decl: [TauCeti.bayesClassifier,
+      TauCeti.classificationError_bayesClassifier,
+      TauCeti.classificationError_bayesClassifier_le,
+      TauCeti.classificationError_sub_bayesClassifier,
+      TauCeti.classificationError_bayesClassifier_sub_bayesClassifier_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The parts (2) and (3), and for two classes the value of the Bayes risk in (1). The case of
+      several classes and the description of all Bayes predictors are missing.
+    checked: 2027-01-02
+
+def:empirical-risk:
+  - decl: [TauCeti.PACBayes.empiricalRisk,
+      TauCeti.PACBayes.integral_empiricalRisk,
+      TauCeti.empiricalError]
+    source: tauceti
+    match: definition
+    note: >-
+      The empirical risk for a loss function of a parameter and an observation, its expectation, and
+      the proportion of errors of a classifier with two classes. Empirical risk minimisers are not
+      defined.
+    checked: 2027-01-02
+
+prop:approximation-and-estimation-error:
+  - decl: TauCeti.le_add_two_mul_add_of_isApproxMin
+    source: tauceti
+    match: same
+    note: >-
+      Stated for two real functions R and Rₙ on a set with |Rₙ − R| ≤ D: if Rₙ(t₀) ≤ Rₙ(t) + ε for
+      all t, then R(t₀) ≤ R(t) + 2D + ε for all t. The infimum over t gives the inequality of this
+      page after the subtraction of R*.
+    checked: 2027-01-02
+
+thm:finite-classes-of-predictors:
+  - decl: [TauCeti.PACBayes.hasSubgaussianMGF_empiricalRisk_sub_risk,
+      TauCeti.measure_max_abs_gt_le,
+      TauCeti.le_add_two_mul_add_of_isApproxMin]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two together give the first inequality of (1): the difference Rₙ(f) − R(f) is
+      sub-Gaussian with the variance proxy 1/(4n), and the second one bounds the largest absolute
+      value of finitely many such variables. With the third one the second inequality follows. The
+      theorem is not stated in this form, and (2) and (3) are missing.
+    checked: 2027-01-02
+
+thm:calibration-of-convex-surrogates:
+  - decl: [TauCeti.condSurrogateRisk,
+      TauCeti.sign_of_isMinOn_condSurrogateRisk]
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence of (1), for the function Φ(u) = φ(−u) with Φ′(0) > 0. The parts (2) and (3)
+      are missing.
+    checked: 2027-01-02
+
+thm:cover-hart:
+  - decl: TauCeti.bayesRisk_le_nnRisk_le
+    source: tauceti
+    match: partial
+    note: >-
+      Only the inequalities between R* and R_∞ for two classes, as inequalities for the integrals of
+      min(η, 1 − η) and 2η(1 − η). The convergence of the probabilities of an error to R_∞, and the
+      case of several classes, are missing.
+    checked: 2027-01-02

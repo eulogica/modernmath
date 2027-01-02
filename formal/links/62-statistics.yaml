@@ -95,3 +95,374 @@ ex:testing-two-hypotheses:
       These are (1), with the densities of the two distributions with respect to
       the distribution of the observations. The other items are not in Mathlib.
     checked: 2026-12-27
+
+# 02-sample-mean-and-sample-variance
+
+def:sample-mean-and-variance:
+  - decl: [TauCeti.finiteMean,
+      TauCeti.sampleVariance]
+    source: tauceti
+    match: definition
+    note: >-
+      The mean of a finite family of vectors over a field, and the sample variance of a finite
+      family of elements of a field, with the factor 1/(n − 1). Empirical moments of higher order
+      are not defined.
+    checked: 2027-01-02
+
+prop:sums-of-squares:
+  - decl: [TauCeti.sum_sub_finiteMean,
+      TauCeti.sum_sub_finiteMean_sq,
+      TauCeti.sampleVariance_eq_mul_finiteMean_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The two equations of (1), and the first equation of (2), which is stated for the sample
+      variance. The second equation of (2), and the parts (3) and (4), are missing.
+    checked: 2027-01-02
+
+thm:moments-of-sample-variance:
+  - decl: [TauCeti.integral_finiteMean_pi,
+      TauCeti.variance_finiteMean_pi,
+      TauCeti.integral_sampleVariance]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (1) for a sample, as statements on a product measure. The last one is the
+      first equation of (2) for pairwise independent variables with the same expectation and the
+      same variance. Part (3) is missing, and so is the last sentence on uncorrelated variables.
+    checked: 2027-01-02
+
+thm:limits-of-sample-mean-and-variance:
+  - decl: ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub
+    match: partial
+    note: >-
+      The first limit of (2), the central limit theorem.
+    checked: 2027-01-02
+  - decl: [TauCeti.tendsto_finiteMean_ae,
+      TauCeti.tendsto_sampleVariance_ae]
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence of (1), for pairwise independent variables. The convergence of the
+      empirical central moments, the limit of the studentised mean in (2), and part (3) are missing.
+    checked: 2027-01-02
+
+def:chi-squared-and-student-distributions:
+  - decl: [TauCeti.Probability.chiSquaredMeasure,
+      TauCeti.Probability.iIndepFun.hasLaw_sum_sq_gaussian,
+      TauCeti.Probability.studentTMeasure,
+      TauCeti.Probability.hasLaw_studentT_of_gaussian_chiSquared]
+    source: tauceti
+    match: definition
+    note: >-
+      Tau Ceti defines both distributions by their densities, for every positive real number of
+      degrees of freedom. The second and the fourth declaration say that these are the distributions
+      of the definition on this page.
+    checked: 2027-01-02
+
+prop:densities-of-chi-squared-and-student:
+  - decl: [TauCeti.Probability.chiSquaredMeasure_eq_gammaMeasure,
+      TauCeti.Probability.chiSquaredMeasure_eq_withDensity,
+      TauCeti.Probability.integral_id_chiSquaredMeasure,
+      TauCeti.Probability.variance_id_chiSquaredMeasure,
+      TauCeti.Probability.map_div_sqrt_chiSquaredMeasure,
+      TauCeti.Probability.studentTMeasure_one,
+      TauCeti.Probability.integrable_id_studentTMeasure_iff,
+      TauCeti.Probability.integral_id_studentTMeasure,
+      TauCeti.Probability.integrable_sq_studentTMeasure_iff,
+      TauCeti.Probability.variance_id_studentTMeasure]
+    source: tauceti
+    match: partial
+    note: >-
+      The parts (1), (2), and (3), for every positive real number of degrees of freedom. Part (4),
+      the limit for k → ∞, is missing.
+    checked: 2027-01-02
+
+thm:normal-samples:
+  - decl: [ProbabilityTheory.HasLaw.indepFun_finiteMean_residuals_gaussianSample,
+      ProbabilityTheory.HasLaw.indepFun_finiteMean_residualSumSquares_gaussianSample,
+      ProbabilityTheory.HasLaw.standardized_finiteMean_gaussianSample,
+      ProbabilityTheory.HasLaw.residualSumSquares_div_gaussianSample,
+      ProbabilityTheory.HasLaw.ae_pos_residualSumSquares_gaussianSample,
+      ProbabilityTheory.HasLaw.studentizedMean_gaussianSample]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are (1), where the distribution of the sample mean is stated for the
+      standardised mean √n (X̄ − m)/σ. The fourth is (2), and the last two are (3). The sample is a
+      random vector with the distribution ∏ N(m, v), and residualSumSquares is the sum of the
+      squares (Xᵢ − X̄)².
+    checked: 2027-01-02
+
+# 03-point-estimation
+
+def:statistical-model:
+  - decl: TauCeti.HasDensity
+    source: tauceti
+    match: related
+    note: >-
+      The structure HasDensity P μ f says that the measure P has the real density f with respect to
+      μ. Together with a family θ ↦ P θ it expresses (4). A structure for statistical models is not
+      defined; the declarations on this page take the family of measures as a variable.
+    checked: 2027-01-02
+
+def:bias-and-mean-squared-error:
+  - decl: TauCeti.IsUnbiasedEstimator
+    source: tauceti
+    match: definition
+    note: >-
+      The definition of an unbiased estimator of a real function of the parameter. The bias and the
+      mean squared error have no names.
+    checked: 2027-01-02
+
+def:sufficient-statistic:
+  - decl: [TauCeti.IsSufficientStatistic,
+      TauCeti.isSufficientStatistic_iff_exists_condExp_ae_eq]
+    source: tauceti
+    match: definition
+    note: >-
+      In Tau Ceti a statistic T is sufficient if there is one Markov kernel that gives for every θ
+      the conditional distribution given T. By the second declaration this is equivalent for a
+      standard Borel space X to the existence of common conditional expectations of all bounded
+      measurable functions. For other spaces X the condition of this page is the weaker one.
+    checked: 2027-01-02
+
+lem:conditional-expectation-given-a-sufficient-statistic:
+  - decl: TauCeti.IsSufficientStatistic.exists_condExp_ae_eq
+    source: tauceti
+    match: partial
+    note: >-
+      For functions with values in a Banach space. The hypothesis is sufficiency in the sense of a
+      common Markov kernel, which is stronger than the one on this page if X is not a standard Borel
+      space.
+    checked: 2027-01-02
+
+thm:fisher-neyman-factorisation:
+  - decl: [TauCeti.IsSufficientStatistic.exists_factorization,
+      TauCeti.isSufficientStatistic_of_exists_factorization,
+      TauCeti.isSufficientStatistic_iff_exists_factorization]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence for a standard Borel space X and an s-finite measure μ. Sufficiency is defined
+      by a common Markov kernel, and so the implication from (a) to (b) has a stronger hypothesis
+      for other spaces X.
+    checked: 2027-01-02
+
+def:complete-statistic:
+  - decl: TauCeti.IsCompleteStatistic
+    source: tauceti
+    match: definition
+    checked: 2027-01-02
+
+ex:sufficient-and-complete-statistics:
+  - decl: TauCeti.isSufficientStatistic_id
+    source: tauceti
+    match: partial
+    note: >-
+      Only the first claim of (5): the whole observation is sufficient for every model.
+    checked: 2027-01-02
+
+thm:rao-blackwell:
+  - decl: TauCeti.exists_rao_blackwell_estimator
+    source: tauceti
+    match: partial
+    note: >-
+      There is a function of the sufficient statistic with the same expectations as U, whose risk is
+      at most the risk of U for every convex loss function with an integrable loss of U. This
+      contains the inequalities of (1) and (2). The case of equality is missing, and sufficiency is
+      defined by a common Markov kernel.
+    checked: 2027-01-02
+
+def:umvu-estimator:
+  - decl: TauCeti.IsMinimumVarianceUnbiasedEstimator
+    source: tauceti
+    match: definition
+    checked: 2027-01-02
+
+prop:covariance-criterion-umvu:
+  - decl: [TauCeti.isMinimumVarianceUnbiasedEstimator_iff_covariance_eq_zero,
+      TauCeti.IsMinimumVarianceUnbiasedEstimator.ae_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The parts (1) and (2). Part (3) on linear combinations is missing.
+    checked: 2027-01-02
+
+thm:lehmann-scheffe:
+  - decl: [TauCeti.ae_eq_of_isCompleteStatistic_of_isUnbiasedEstimator,
+      TauCeti.IsCompleteStatistic.ae_eq_integral_kernel_of_isUnbiasedEstimator,
+      TauCeti.isMinimumVarianceUnbiasedEstimator_of_isCompleteStatistic]
+    source: tauceti
+    match: partial
+    note: >-
+      The uniqueness in (1), the first equation of (2), where the conditional expectation is the
+      integral with respect to the common Markov kernel, and (3). The case of equality in (2) is
+      missing, and sufficiency is defined by a common Markov kernel.
+    checked: 2027-01-02
+
+def:fisher-information:
+  - decl: [TauCeti.likelihoodScore,
+      TauCeti.fisherInformation,
+      TauCeti.fisherInformationMatrix]
+    source: tauceti
+    match: definition
+    note: >-
+      The score and the Fisher information for a real parameter, and the matrix of the integrals of
+      sⱼ sₖ for a family of scores sⱼ. Regularity is not a definition but appears in the hypotheses
+      of the theorems.
+    checked: 2027-01-02
+
+prop:rules-for-fisher-information:
+  - decl: [TauCeti.integral_likelihoodScore_eq_zero,
+      TauCeti.posSemidef_fisherInformationMatrix]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), the first claim for a real parameter. The parts (2), (3), and (4) are missing.
+    checked: 2027-01-02
+
+thm:information-inequality:
+  - decl: [TauCeti.integral_mul_likelihoodScore_eq_deriv,
+      TauCeti.sq_deriv_le_variance_mul_fisherInformation_of_memLp,
+      TauCeti.sq_deriv_le_variance_mul_fisherInformation]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality of (2), as m′(θ)² ≤ Var(T) · I(θ). Part (1) for several parameters, the cases
+      of equality, and part (3) are missing.
+    checked: 2027-01-02
+
+# 04-maximum-likelihood
+
+def:relative-entropy:
+  - decl: [InformationTheory.klDiv,
+      InformationTheory.toReal_klDiv_of_measure_eq]
+    match: definition
+    note: >-
+      Mathlib defines the divergence for any two measures, with values in [0, ∞] and with the
+      additional term ν(X) − μ(X), which is 0 for probability measures. The second declaration is
+      the formula with the logarithm of the density for two measures of the same total mass.
+    checked: 2027-01-02
+
+prop:relative-entropy:
+  - decl: InformationTheory.klDiv_eq_zero_iff
+    match: partial
+    note: >-
+      The case of equality in (1), for finite measures. That the divergence is not negative is part
+      of its type in Mathlib. Part (2) is missing.
+    checked: 2027-01-02
+
+thm:consistency-of-maximum-likelihood:
+  - decl: TauCeti.tendstoInMeasure_of_isMinContrast
+    source: tauceti
+    match: related
+    note: >-
+      A theorem on minimum contrast estimators with values in a compact set: they converge in
+      probability to θ₀ if the contrast functions satisfy a lower bound at every other point and are
+      equicontinuous in probability. The log-likelihood divided by −n is such a contrast function.
+      The theorem on this page has other hypotheses and gives almost sure convergence.
+    checked: 2027-01-02
+
+thm:delta-method:
+  - decl: [TauCeti.tendstoInDistribution_sq_smul_sub_of_fderiv_eq_zero,
+      TauCeti.tendstoInDistribution_second_order_delta_method]
+    source: tauceti
+    match: partial
+    note: >-
+      The limit of (2), in the first declaration for any rates rₙ → ∞, and in the second one for rₙ
+      = √n. The function may have values in a space of several dimensions. Part (1) and the last
+      sentence of (2) are missing.
+    checked: 2027-01-02
+
+# 05-exponential-families
+
+def:exponential-family:
+  - decl: [TauCeti.naturalParameterSpace,
+      TauCeti.logPartition,
+      TauCeti.exponentialFamilyMeasure,
+      TauCeti.IsMinimalExponentialFamily]
+    source: tauceti
+    match: definition
+    note: >-
+      The statistic has values in a real inner product space. The measure P_θ is defined as the
+      measure ν tilted by the function θ·T.
+    checked: 2027-01-02
+
+prop:log-partition-function:
+  - decl: [TauCeti.convex_naturalParameterSpace,
+      TauCeti.convexOn_logPartition,
+      TauCeti.IsMinimalExponentialFamily.logPartition_midpoint_lt]
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence of (1), and for a minimal family the strict inequality of convexity at the
+      midpoint. The case of equality in (1), the other implications in (2), and (3) are missing.
+    checked: 2027-01-02
+
+thm:derivatives-of-the-log-partition-function:
+  - decl: [TauCeti.memLp_exponentialFamilyMeasure,
+      TauCeti.analyticOnNhd_logPartition,
+      TauCeti.hasFDerivAt_logPartition,
+      TauCeti.fderiv_fderiv_logPartition_apply,
+      TauCeti.IsMinimalExponentialFamily.fderiv_fderiv_logPartition_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are (1), where the first one says that T is in Lᵖ for every finite p. The last
+      one is (2). Part (3) on the Fisher information is missing.
+    checked: 2027-01-02
+
+thm:completeness-of-exponential-families:
+  - decl: TauCeti.isCompleteStatistic_exponentialFamilyMeasure
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2). Part (1), the sufficiency, is missing.
+    checked: 2027-01-02
+
+thm:mean-parametrisation:
+  - decl: [TauCeti.bijOn_integral_exponentialFamilyMeasure,
+      TauCeti.integral_exponentialFamilyMeasure_mem_interior_convexHull_support,
+      TauCeti.exists_integral_exponentialFamilyMeasure_eq,
+      TauCeti.analyticOnNhd_integral_exponentialFamilyMeasure,
+      TauCeti.analyticOnNhd_invFunOn_integral_exponentialFamilyMeasure]
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem for the identity map T of a space ℝᵈ with a measure ν. The image is described as
+      the interior of the convex hull of the support of ν, which is the interior of the convex
+      support. The general case follows by passing to the image of ν under T.
+    checked: 2027-01-02
+
+thm:maximum-likelihood-in-exponential-families:
+  - decl: [TauCeti.isMaxOn_logLikelihood_iff_integral_exponentialFamilyMeasure_eq,
+      TauCeti.exists_isMaxOn_logLikelihood_iff_mem_interior_convexHull_support,
+      TauCeti.IsMinimalExponentialFamily.eq_of_isMaxOn]
+    source: tauceti
+    match: partial
+    note: >-
+      Statements on the maximum points of the function θ ↦ θ·t − A(θ). The first one is (1). The
+      second one is the criterion for existence in (2), for the identity map T of ℝᵈ, and the third
+      one is the uniqueness. The formula for the log-likelihood function of a sample is missing.
+    checked: 2027-01-02
+
+prop:relative-entropy-in-exponential-families:
+  - decl: TauCeti.toReal_klDiv_tilted_right
+    source: tauceti
+    match: related
+    note: >-
+      The formula D(μ‖ν_f) = D(μ‖ν) − ∫ f dμ + log ∫ exp(f) dν for the measure ν_f that is ν tilted
+      by f. For μ = ν = P_θ and f = (η − θ)·T it gives the proposition.
+    checked: 2027-01-02
+
+thm:maximum-entropy:
+  - decl: TauCeti.toReal_klDiv_tilted_right
+    source: tauceti
+    match: partial
+    note: >-
+      The formula D(μ‖ν_f) = D(μ‖ν) − ∫ f dμ + log ∫ exp(f) dν for the measure ν_f that is ν tilted
+      by f. For f = θ·T it is the first equation of (1) for a probability measure ν and a measure P
+      with finite D(P‖ν), because then h_ν(P) = −D(P‖ν). The conclusion about the maximum and part
+      (2) are missing.
+    checked: 2027-01-02

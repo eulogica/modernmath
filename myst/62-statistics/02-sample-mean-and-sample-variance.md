@@ -472,4 +472,8 @@ finitely many numbers, with the case of equality {cite:p}`Wilkins1944`.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti and to Mathlib.
+The formalisation links on this page point to Tau Ceti, except for the central limit theorem, which is in the file `Mathlib/Probability/CentralLimitTheorem.lean` of Mathlib (by Thomas Zhu, Etienne Marion, and Ivo Malinowski). In Tau Ceti
+the mean and the sample variance of finitely many numbers are defined in `TauCeti/Analysis/Convex/FiniteMean.lean`. Their expectations and limits are in the files `Mean.lean` and `Variance.lean` of the directory
+`TauCeti/Probability/Moments/Sample` and in `TauCeti/Probability/StrongLaw.lean`, all by the Tau Ceti contributors. The chi-squared distributions and the Student distributions are in the directory
+`TauCeti/Probability/Distributions`, and samples from normal distributions are in `TauCeti/Statistics/GaussianSample/Basic.lean` (by Claude and Codex). Skewness and kurtosis
+were not found in the two libraries at these commits.

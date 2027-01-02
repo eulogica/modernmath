@@ -321,7 +321,7 @@ $$
 By {prf:ref}`prop-relative-entropy`(2) $D(P_\theta\|P_\eta)$ is the expectation of $\log\frac{p_\theta}{p_\eta}=(\theta-\eta)\cdot T-A(\theta)+A(\eta)$ with respect to $P_\theta$, and $\mathbb{E}_\theta(T)=\nabla A(\theta)$.
 :::
 
-So the relative entropy is the distance at $\eta$ between the graph of the convex function $A$ and its tangent hyperplane at $\theta$.
+So the relative entropy is the vertical distance at the point $\eta$ between the graph of the convex function $A$ and its tangent hyperplane at $\theta$.
 
 Let $p$ be the density of a probability measure $P$ on $X$ with respect to $\nu$. If the integral exists in $[-\infty,\infty]$, then we call
 $$
@@ -435,4 +435,7 @@ distributions are in the book of Robert and Casella (Note 1.6.1 of {cite}`Robert
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti and to Mathlib.
+The formalisation links on this page point to Tau Ceti, to files by the Tau Ceti contributors. Exponential families are in the directory `TauCeti/Statistics/ExponentialFamily`: the definitions and the convexity of the log-partition
+function in `Basic.lean`, its derivatives in `LogPartition.lean` and `Moments.lean`, and the completeness, the parametrisation by the mean, and maximum likelihood estimation in `Completeness.lean`, in the
+subdirectory `Mean`, and in `MaximumLikelihood.lean`. The formula for the relative entropy of a tilted measure is in `TauCeti/InformationTheory/KullbackLeibler/Tilted.lean`. These files use the tilted measures of
+`Mathlib/MeasureTheory/Measure/Tilted.lean` (by Rémy Degenne).

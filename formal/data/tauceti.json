@@ -25034,6 +25034,54 @@
    "start": 353,
    "kind": "theorem"
   },
+  "ProbabilityTheory.HasLaw.ae_pos_residualSumSquares_gaussianSample": {
+   "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+   "module": "TauCeti.Statistics.GaussianSample.Basic",
+   "line": 180,
+   "end": 189,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasLaw.indepFun_finiteMean_residualSumSquares_gaussianSample": {
+   "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+   "module": "TauCeti.Statistics.GaussianSample.Basic",
+   "line": 153,
+   "end": 157,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasLaw.indepFun_finiteMean_residuals_gaussianSample": {
+   "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+   "module": "TauCeti.Statistics.GaussianSample.Basic",
+   "line": 131,
+   "end": 150,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasLaw.residualSumSquares_div_gaussianSample": {
+   "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+   "module": "TauCeti.Statistics.GaussianSample.Basic",
+   "line": 161,
+   "end": 176,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasLaw.standardized_finiteMean_gaussianSample": {
+   "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+   "module": "TauCeti.Statistics.GaussianSample.Basic",
+   "line": 193,
+   "end": 219,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasLaw.studentizedMean_gaussianSample": {
+   "file": "TauCeti/Statistics/GaussianSample/Basic.lean",
+   "module": "TauCeti.Statistics.GaussianSample.Basic",
+   "line": 223,
+   "end": 244,
+   "start": 221,
+   "kind": "theorem"
+  },
   "ProbabilityTheory.IndepFun.hasLaw_add_compoundPoissonMeasure_cond": {
    "file": "TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean",
    "module": "TauCeti.Probability.Distributions.CompoundPoisson.Intensity",
@@ -38043,6 +38091,14 @@
    "start": 76,
    "kind": "def"
   },
+  "TauCeti.HasDensity": {
+   "file": "TauCeti/Statistics/Experiments/Density.lean",
+   "module": "TauCeti.Statistics.Experiments.Density",
+   "line": 91,
+   "end": 97,
+   "start": 89,
+   "kind": "structure"
+  },
   "TauCeti.HasFoelnerSets": {
    "file": "TauCeti/GroupTheory/Amenable/Foelner.lean",
    "module": "TauCeti.GroupTheory.Amenable.Foelner",
@@ -40131,6 +40187,22 @@
    "start": 34,
    "kind": "def"
   },
+  "TauCeti.IsCompleteStatistic": {
+   "file": "TauCeti/Statistics/Completeness/Basic.lean",
+   "module": "TauCeti.Statistics.Completeness.Basic",
+   "line": 54,
+   "end": 56,
+   "start": 51,
+   "kind": "def"
+  },
+  "TauCeti.IsCompleteStatistic.ae_eq_integral_kernel_of_isUnbiasedEstimator": {
+   "file": "TauCeti/Statistics/Estimation/RaoBlackwell.lean",
+   "module": "TauCeti.Statistics.Estimation.RaoBlackwell",
+   "line": 111,
+   "end": 118,
+   "start": 107,
+   "kind": "theorem"
+  },
   "TauCeti.IsCompleteVectorField": {
    "file": "TauCeti/Geometry/Manifold/Flow/Complete.lean",
    "module": "TauCeti.Geometry.Manifold.Flow.Complete",
@@ -41846,6 +41918,54 @@
    "start": 40,
    "kind": "def"
   },
+  "TauCeti.IsMinimalExponentialFamily": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Basic",
+   "line": 123,
+   "end": 124,
+   "start": 121,
+   "kind": "def"
+  },
+  "TauCeti.IsMinimalExponentialFamily.eq_of_isMaxOn": {
+   "file": "TauCeti/Statistics/ExponentialFamily/MaximumLikelihood.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.MaximumLikelihood",
+   "line": 290,
+   "end": 302,
+   "start": 287,
+   "kind": "theorem"
+  },
+  "TauCeti.IsMinimalExponentialFamily.fderiv_fderiv_logPartition_pos": {
+   "file": "TauCeti/Statistics/ExponentialFamily/LogPartition.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.LogPartition",
+   "line": 233,
+   "end": 249,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "TauCeti.IsMinimalExponentialFamily.logPartition_midpoint_lt": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Basic",
+   "line": 232,
+   "end": 243,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "TauCeti.IsMinimumVarianceUnbiasedEstimator": {
+   "file": "TauCeti/Statistics/Estimation/Unbiased.lean",
+   "module": "TauCeti.Statistics.Estimation.Unbiased",
+   "line": 111,
+   "end": 113,
+   "start": 108,
+   "kind": "def"
+  },
+  "TauCeti.IsMinimumVarianceUnbiasedEstimator.ae_eq": {
+   "file": "TauCeti/Statistics/Estimation/Unbiased.lean",
+   "module": "TauCeti.Statistics.Estimation.Unbiased",
+   "line": 181,
+   "end": 193,
+   "start": 180,
+   "kind": "theorem"
+  },
   "TauCeti.IsMixingOfOrder": {
    "file": "TauCeti/Dynamics/Ergodic/MixingOfOrder.lean",
    "module": "TauCeti.Dynamics.Ergodic.MixingOfOrder",
@@ -42526,6 +42646,30 @@
    "start": 41,
    "kind": "def"
   },
+  "TauCeti.IsSufficientStatistic": {
+   "file": "TauCeti/Statistics/Sufficiency/Basic.lean",
+   "module": "TauCeti.Statistics.Sufficiency.Basic",
+   "line": 86,
+   "end": 88,
+   "start": 83,
+   "kind": "def"
+  },
+  "TauCeti.IsSufficientStatistic.exists_condExp_ae_eq": {
+   "file": "TauCeti/Statistics/Sufficiency/Basic.lean",
+   "module": "TauCeti.Statistics.Sufficiency.Basic",
+   "line": 382,
+   "end": 390,
+   "start": 379,
+   "kind": "theorem"
+  },
+  "TauCeti.IsSufficientStatistic.exists_factorization": {
+   "file": "TauCeti/Statistics/Sufficiency/Factorization.lean",
+   "module": "TauCeti.Statistics.Sufficiency.Factorization",
+   "line": 58,
+   "end": 82,
+   "start": 55,
+   "kind": "theorem"
+  },
   "TauCeti.IsSystemOfParameters": {
    "file": "TauCeti/RingTheory/LocalRing/SystemOfParameters.lean",
    "module": "TauCeti.RingTheory.LocalRing.SystemOfParameters",
@@ -42677,6 +42821,14 @@
    "end": 224,
    "start": 210,
    "kind": "theorem"
+  },
+  "TauCeti.IsUnbiasedEstimator": {
+   "file": "TauCeti/Statistics/Estimation/Unbiased.lean",
+   "module": "TauCeti.Statistics.Estimation.Unbiased",
+   "line": 61,
+   "end": 62,
+   "start": 59,
+   "kind": "def"
   },
   "TauCeti.IsVirtuallyFibered": {
    "file": "TauCeti/Topology/VirtuallyFibered.lean",
@@ -45498,6 +45650,38 @@
    "line": 82,
    "end": 83,
    "start": 80,
+   "kind": "def"
+  },
+  "TauCeti.PACBayes.empiricalRisk": {
+   "file": "TauCeti/Statistics/PACBayes/Risk.lean",
+   "module": "TauCeti.Statistics.PACBayes.Risk",
+   "line": 53,
+   "end": 54,
+   "start": 51,
+   "kind": "def"
+  },
+  "TauCeti.PACBayes.hasSubgaussianMGF_empiricalRisk_sub_risk": {
+   "file": "TauCeti/Statistics/PACBayes/Hoeffding.lean",
+   "module": "TauCeti.Statistics.PACBayes.Hoeffding",
+   "line": 54,
+   "end": 84,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "TauCeti.PACBayes.integral_empiricalRisk": {
+   "file": "TauCeti/Statistics/PACBayes/Risk.lean",
+   "module": "TauCeti.Statistics.PACBayes.Risk",
+   "line": 154,
+   "end": 160,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "TauCeti.PACBayes.risk": {
+   "file": "TauCeti/Statistics/PACBayes/Risk.lean",
+   "module": "TauCeti.Statistics.PACBayes.Risk",
+   "line": 48,
+   "end": 49,
+   "start": 46,
    "kind": "def"
   },
   "TauCeti.PDE.CaccioppoliAbove": {
@@ -48740,6 +48924,30 @@
    "start": 55,
    "kind": "theorem"
   },
+  "TauCeti.Probability.chiSquaredMeasure": {
+   "file": "TauCeti/Probability/Distributions/ChiSquared/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.ChiSquared.Basic",
+   "line": 210,
+   "end": 211,
+   "start": 208,
+   "kind": "def"
+  },
+  "TauCeti.Probability.chiSquaredMeasure_eq_gammaMeasure": {
+   "file": "TauCeti/Probability/Distributions/ChiSquared/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.ChiSquared.Basic",
+   "line": 214,
+   "end": 216,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.chiSquaredMeasure_eq_withDensity": {
+   "file": "TauCeti/Probability/Distributions/ChiSquared/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.ChiSquared.Basic",
+   "line": 274,
+   "end": 277,
+   "start": 272,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.coeFn_koopmanMarkov": {
    "file": "TauCeti/Probability/Ergodic/KoopmanMarkov.lean",
    "module": "TauCeti.Probability.Ergodic.KoopmanMarkov",
@@ -48948,6 +49156,14 @@
    "start": 174,
    "kind": "theorem"
   },
+  "TauCeti.Probability.hasLaw_studentT_of_gaussian_chiSquared": {
+   "file": "TauCeti/Probability/Distributions/StudentT/ChiSquared.lean",
+   "module": "TauCeti.Probability.Distributions.StudentT.ChiSquared",
+   "line": 192,
+   "end": 204,
+   "start": 190,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.hasSum_wrappedCauchyPDFReal_coe": {
    "file": "TauCeti/Probability/Distributions/WrappedCauchy/Density.lean",
    "module": "TauCeti.Probability.Distributions.WrappedCauchy.Density",
@@ -48970,6 +49186,14 @@
    "line": 230,
    "end": 245,
    "start": 221,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.iIndepFun.hasLaw_sum_sq_gaussian": {
+   "file": "TauCeti/Probability/Distributions/Gaussian/ChiSquared.lean",
+   "module": "TauCeti.Probability.Distributions.Gaussian.ChiSquared",
+   "line": 201,
+   "end": 213,
+   "start": 198,
    "kind": "theorem"
   },
   "TauCeti.Probability.iSup_comap_shift_iterate_apply_zero": {
@@ -49004,6 +49228,22 @@
    "start": 41,
    "kind": "theorem"
   },
+  "TauCeti.Probability.integrable_id_studentTMeasure_iff": {
+   "file": "TauCeti/Probability/Distributions/StudentT/Moments.lean",
+   "module": "TauCeti.Probability.Distributions.StudentT.Moments",
+   "line": 175,
+   "end": 178,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.integrable_sq_studentTMeasure_iff": {
+   "file": "TauCeti/Probability/Distributions/StudentT/Moments.lean",
+   "module": "TauCeti.Probability.Distributions.StudentT.Moments",
+   "line": 317,
+   "end": 319,
+   "start": 315,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.integral_comp_add_right_stdGaussian": {
    "file": "TauCeti/Probability/Distributions/Gaussian/Density.lean",
    "module": "TauCeti.Probability.Distributions.Gaussian.Density",
@@ -49012,12 +49252,28 @@
    "start": 402,
    "kind": "theorem"
   },
+  "TauCeti.Probability.integral_id_chiSquaredMeasure": {
+   "file": "TauCeti/Probability/Distributions/ChiSquared/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.ChiSquared.Basic",
+   "line": 345,
+   "end": 350,
+   "start": 342,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.integral_id_compoundPoissonMeasure": {
    "file": "TauCeti/Probability/Distributions/CompoundPoisson/Moments.lean",
    "module": "TauCeti.Probability.Distributions.CompoundPoisson.Moments",
    "line": 116,
    "end": 137,
    "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.integral_id_studentTMeasure": {
+   "file": "TauCeti/Probability/Distributions/StudentT/Moments.lean",
+   "module": "TauCeti.Probability.Distributions.StudentT.Moments",
+   "line": 183,
+   "end": 191,
+   "start": 180,
    "kind": "theorem"
   },
   "TauCeti.Probability.integral_irwinHallPDFReal": {
@@ -49260,6 +49516,14 @@
    "start": 205,
    "kind": "theorem"
   },
+  "TauCeti.Probability.map_div_sqrt_chiSquaredMeasure": {
+   "file": "TauCeti/Probability/Distributions/StudentT/ChiSquared.lean",
+   "module": "TauCeti.Probability.Distributions.StudentT.ChiSquared",
+   "line": 175,
+   "end": 186,
+   "start": 172,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.map_eval_multinomialMeasure": {
    "file": "TauCeti/Probability/Distributions/Multinomial/Marginal.lean",
    "module": "TauCeti.Probability.Distributions.Multinomial.Marginal",
@@ -49476,6 +49740,22 @@
    "start": 107,
    "kind": "theorem"
   },
+  "TauCeti.Probability.studentTMeasure": {
+   "file": "TauCeti/Probability/Distributions/StudentT/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.StudentT.Basic",
+   "line": 184,
+   "end": 185,
+   "start": 177,
+   "kind": "def"
+  },
+  "TauCeti.Probability.studentTMeasure_one": {
+   "file": "TauCeti/Probability/Distributions/StudentT/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.StudentT.Basic",
+   "line": 319,
+   "end": 323,
+   "start": 318,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.tailProcess_le_comap_exchangeableSigma": {
    "file": "TauCeti/Probability/DeFinetti/ExchangeableSigma/Process.lean",
    "module": "TauCeti.Probability.DeFinetti.ExchangeableSigma.Process",
@@ -49498,6 +49778,22 @@
    "line": 134,
    "end": 153,
    "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.variance_id_chiSquaredMeasure": {
+   "file": "TauCeti/Probability/Distributions/ChiSquared/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.ChiSquared.Basic",
+   "line": 355,
+   "end": 361,
+   "start": 352,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.variance_id_studentTMeasure": {
+   "file": "TauCeti/Probability/Distributions/StudentT/Moments.lean",
+   "module": "TauCeti.Probability.Distributions.StudentT.Moments",
+   "line": 330,
+   "end": 341,
+   "start": 328,
    "kind": "theorem"
   },
   "TauCeti.Probability.weakMixingSMul_arrowAction_infinitePi_const": {
@@ -57796,6 +58092,14 @@
    "start": 120,
    "kind": "theorem"
   },
+  "TauCeti.ae_eq_of_isCompleteStatistic_of_isUnbiasedEstimator": {
+   "file": "TauCeti/Statistics/Estimation/RaoBlackwell.lean",
+   "module": "TauCeti.Statistics.Estimation.RaoBlackwell",
+   "line": 99,
+   "end": 105,
+   "start": 97,
+   "kind": "theorem"
+  },
   "TauCeti.ae_eq_of_naturalExtensionProjection_comp": {
    "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Universal.lean",
    "module": "TauCeti.Dynamics.Ergodic.NaturalExtension.Universal",
@@ -58108,6 +58412,30 @@
    "start": 431,
    "kind": "theorem"
   },
+  "TauCeti.analyticOnNhd_integral_exponentialFamilyMeasure": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Mean/Basic.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Mean.Basic",
+   "line": 42,
+   "end": 51,
+   "start": 41,
+   "kind": "theorem"
+  },
+  "TauCeti.analyticOnNhd_invFunOn_integral_exponentialFamilyMeasure": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Mean/Parametrization.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Mean.Parametrization",
+   "line": 99,
+   "end": 117,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.analyticOnNhd_logPartition": {
+   "file": "TauCeti/Statistics/ExponentialFamily/LogPartition.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.LogPartition",
+   "line": 62,
+   "end": 73,
+   "start": 61,
+   "kind": "theorem"
+  },
   "TauCeti.analyticSet_graph_iff_measurable": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Graph",
@@ -58276,6 +58604,22 @@
    "start": 124,
    "kind": "theorem"
   },
+  "TauCeti.bayesClassifier": {
+   "file": "TauCeti/Statistics/Learning/Risk/BayesClassifier.lean",
+   "module": "TauCeti.Statistics.Learning.Risk.BayesClassifier",
+   "line": 37,
+   "end": 38,
+   "start": 36,
+   "kind": "def"
+  },
+  "TauCeti.bayesRisk_le_nnRisk_le": {
+   "file": "TauCeti/Statistics/Learning/NearestNeighbor/CoverHart.lean",
+   "module": "TauCeti.Statistics.Learning.NearestNeighbor.CoverHart",
+   "line": 59,
+   "end": 115,
+   "start": 54,
+   "kind": "theorem"
+  },
   "TauCeti.besselKernel": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
    "module": "TauCeti.Analysis.Sobolev.BesselPotential.Kernel",
@@ -58370,6 +58714,14 @@
    "line": 322,
    "end": 330,
    "start": 320,
+   "kind": "theorem"
+  },
+  "TauCeti.bijOn_integral_exponentialFamilyMeasure": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Mean/Parametrization.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Mean.Parametrization",
+   "line": 84,
+   "end": 93,
+   "start": 81,
    "kind": "theorem"
   },
   "TauCeti.bijOn_sub_I_div_add_I_upperHalfPlaneSet": {
@@ -58956,6 +59308,46 @@
    "start": 143,
    "kind": "theorem"
   },
+  "TauCeti.classificationError": {
+   "file": "TauCeti/Statistics/Learning/Risk/Basic.lean",
+   "module": "TauCeti.Statistics.Learning.Risk.Basic",
+   "line": 174,
+   "end": 175,
+   "start": 170,
+   "kind": "def"
+  },
+  "TauCeti.classificationError_bayesClassifier": {
+   "file": "TauCeti/Statistics/Learning/Risk/BayesClassifier.lean",
+   "module": "TauCeti.Statistics.Learning.Risk.BayesClassifier",
+   "line": 81,
+   "end": 92,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "TauCeti.classificationError_bayesClassifier_le": {
+   "file": "TauCeti/Statistics/Learning/Risk/BayesClassifier.lean",
+   "module": "TauCeti.Statistics.Learning.Risk.BayesClassifier",
+   "line": 124,
+   "end": 152,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "TauCeti.classificationError_bayesClassifier_sub_bayesClassifier_le": {
+   "file": "TauCeti/Statistics/Learning/Risk/BayesClassifier.lean",
+   "module": "TauCeti.Statistics.Learning.Risk.BayesClassifier",
+   "line": 158,
+   "end": 184,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "TauCeti.classificationError_sub_bayesClassifier": {
+   "file": "TauCeti/Statistics/Learning/Risk/BayesClassifier.lean",
+   "module": "TauCeti.Statistics.Learning.Risk.BayesClassifier",
+   "line": 96,
+   "end": 119,
+   "start": 94,
+   "kind": "theorem"
+  },
   "TauCeti.classifyingSpaceFundamentalGroupMulEquiv": {
    "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/EilenbergMacLane.lean",
    "module": "TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane",
@@ -59460,6 +59852,14 @@
    "start": 95,
    "kind": "theorem"
   },
+  "TauCeti.condSurrogateRisk": {
+   "file": "TauCeti/Statistics/Learning/Risk/Calibration.lean",
+   "module": "TauCeti.Statistics.Learning.Risk.Calibration",
+   "line": 67,
+   "end": 67,
+   "start": 65,
+   "kind": "def"
+  },
   "TauCeti.conditionalLabelEntropy_eq_conditionalPartitionEntropy": {
    "file": "TauCeti/InformationTheory/ConditionalLabelEntropy/Countable.lean",
    "module": "TauCeti.InformationTheory.ConditionalLabelEntropy.Countable",
@@ -59898,6 +60298,14 @@
    "line": 99,
    "end": 116,
    "start": 97,
+   "kind": "theorem"
+  },
+  "TauCeti.convex_naturalParameterSpace": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Basic",
+   "line": 137,
+   "end": 150,
+   "start": 136,
    "kind": "theorem"
   },
   "TauCeti.convex_setOf_isJoiningSMul": {
@@ -61220,6 +61628,14 @@
    "start": 202,
    "kind": "theorem"
   },
+  "TauCeti.empiricalError": {
+   "file": "TauCeti/Statistics/Learning/Risk/Basic.lean",
+   "module": "TauCeti.Statistics.Learning.Risk.Basic",
+   "line": 303,
+   "end": 304,
+   "start": 300,
+   "kind": "def"
+  },
   "TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow": {
    "file": "TauCeti/Analysis/Sobolev/Poincare/Potential.lean",
    "module": "TauCeti.Analysis.Sobolev.Poincare.Potential",
@@ -62388,6 +62804,14 @@
    "start": 77,
    "kind": "theorem"
   },
+  "TauCeti.exists_integral_exponentialFamilyMeasure_eq": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Mean/Parametrization.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Mean.Parametrization",
+   "line": 74,
+   "end": 79,
+   "start": 70,
+   "kind": "theorem"
+  },
   "TauCeti.exists_isBarrier_iff_of_inter_eq": {
    "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
    "module": "TauCeti.Analysis.PDE.Perron.Regular",
@@ -62546,6 +62970,14 @@
    "line": 126,
    "end": 189,
    "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isMaxOn_logLikelihood_iff_mem_interior_convexHull_support": {
+   "file": "TauCeti/Statistics/ExponentialFamily/MaximumLikelihood.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.MaximumLikelihood",
+   "line": 239,
+   "end": 247,
+   "start": 234,
    "kind": "theorem"
   },
   "TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel": {
@@ -63135,6 +63567,14 @@
    "start": 89,
    "kind": "theorem"
   },
+  "TauCeti.exists_rao_blackwell_estimator": {
+   "file": "TauCeti/Statistics/Estimation/RaoBlackwell.lean",
+   "module": "TauCeti.Statistics.Estimation.RaoBlackwell",
+   "line": 81,
+   "end": 95,
+   "start": 75,
+   "kind": "theorem"
+  },
   "TauCeti.exists_regularFiber_smoothEmbedding": {
    "file": "TauCeti/Geometry/Manifold/RegularValue/ManifoldLevel.lean",
    "module": "TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel",
@@ -63286,6 +63726,14 @@
    "end": 369,
    "start": 343,
    "kind": "theorem"
+  },
+  "TauCeti.exponentialFamilyMeasure": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Basic",
+   "line": 76,
+   "end": 77,
+   "start": 75,
+   "kind": "def"
   },
   "TauCeti.extDeriv_apply_pair": {
    "file": "TauCeti/Analysis/Calculus/DifferentialForm/Basic.lean",
@@ -63471,6 +63919,14 @@
    "start": 91,
    "kind": "theorem"
   },
+  "TauCeti.fderiv_fderiv_logPartition_apply": {
+   "file": "TauCeti/Statistics/ExponentialFamily/LogPartition.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.LogPartition",
+   "line": 181,
+   "end": 229,
+   "start": 179,
+   "kind": "theorem"
+  },
   "TauCeti.fderiv_flowOfLipschitz_apply_of_forall_lieBracket_eq_zero": {
    "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
    "module": "TauCeti.Dynamics.Flow.LieBracket",
@@ -63574,6 +64030,14 @@
    "end": 141,
    "start": 122,
    "kind": "instance"
+  },
+  "TauCeti.finiteMean": {
+   "file": "TauCeti/Analysis/Convex/FiniteMean.lean",
+   "module": "TauCeti.Analysis.Convex.FiniteMean",
+   "line": 73,
+   "end": 74,
+   "start": 71,
+   "kind": "def"
   },
   "TauCeti.finiteRingKrullDim_of_finiteType": {
    "file": "TauCeti/RingTheory/KrullDimension/FiniteType.lean",
@@ -63774,6 +64238,22 @@
    "end": 101,
    "start": 88,
    "kind": "theorem"
+  },
+  "TauCeti.fisherInformation": {
+   "file": "TauCeti/Statistics/Estimation/Information.lean",
+   "module": "TauCeti.Statistics.Estimation.Information",
+   "line": 102,
+   "end": 103,
+   "start": 100,
+   "kind": "def"
+  },
+  "TauCeti.fisherInformationMatrix": {
+   "file": "TauCeti/Statistics/Estimation/Information.lean",
+   "module": "TauCeti.Statistics.Estimation.Information",
+   "line": 115,
+   "end": 117,
+   "start": 114,
+   "kind": "def"
   },
   "TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic": {
    "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
@@ -64965,6 +65445,14 @@
    "start": 599,
    "kind": "theorem"
   },
+  "TauCeti.hasFDerivAt_logPartition": {
+   "file": "TauCeti/Statistics/ExponentialFamily/LogPartition.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.LogPartition",
+   "line": 92,
+   "end": 100,
+   "start": 91,
+   "kind": "theorem"
+  },
   "TauCeti.hasFDerivAt_softMaximum": {
    "file": "TauCeti/Analysis/SpecialFunctions/Log/SoftMaximum.lean",
    "module": "TauCeti.Analysis.SpecialFunctions.Log.SoftMaximum",
@@ -66016,6 +66504,14 @@
    "start": 51,
    "kind": "theorem"
   },
+  "TauCeti.integral_exponentialFamilyMeasure_mem_interior_convexHull_support": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Mean/Parametrization.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Mean.Parametrization",
+   "line": 63,
+   "end": 68,
+   "start": 60,
+   "kind": "theorem"
+  },
   "TauCeti.integral_fderiv_newtonianKernel_sub_sphere_normal": {
    "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Flux.lean",
    "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Flux",
@@ -66038,6 +66534,14 @@
    "line": 363,
    "end": 369,
    "start": 362,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_finiteMean_pi": {
+   "file": "TauCeti/Probability/Moments/Sample/Mean.lean",
+   "module": "TauCeti.Probability.Moments.Sample.Mean",
+   "line": 228,
+   "end": 236,
+   "start": 226,
    "kind": "theorem"
   },
   "TauCeti.integral_halfSpacePoissonKernel": {
@@ -66136,12 +66640,28 @@
    "start": 310,
    "kind": "theorem"
   },
+  "TauCeti.integral_likelihoodScore_eq_zero": {
+   "file": "TauCeti/Statistics/Estimation/Information.lean",
+   "module": "TauCeti.Statistics.Estimation.Information",
+   "line": 207,
+   "end": 215,
+   "start": 205,
+   "kind": "theorem"
+  },
   "TauCeti.integral_measureOrbitAverage_bounded": {
    "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
    "module": "TauCeti.Dynamics.Ergodic.MeasureOrbitAverage",
    "line": 76,
    "end": 88,
    "start": 74,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_mul_likelihoodScore_eq_deriv": {
+   "file": "TauCeti/Statistics/Estimation/Information.lean",
+   "module": "TauCeti.Statistics.Estimation.Information",
+   "line": 219,
+   "end": 229,
+   "start": 217,
    "kind": "theorem"
   },
   "TauCeti.integral_mul_relativeIndependentJoining": {
@@ -66214,6 +66734,14 @@
    "line": 152,
    "end": 156,
    "start": 150,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_sampleVariance": {
+   "file": "TauCeti/Probability/Moments/Sample/Variance.lean",
+   "module": "TauCeti.Probability.Moments.Sample.Variance",
+   "line": 59,
+   "end": 86,
+   "start": 56,
    "kind": "theorem"
   },
   "TauCeti.integral_smul_inv_smul_sub_eq": {
@@ -66646,6 +67174,14 @@
    "line": 74,
    "end": 80,
    "start": 72,
+   "kind": "theorem"
+  },
+  "TauCeti.isCompleteStatistic_exponentialFamilyMeasure": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Completeness.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Completeness",
+   "line": 62,
+   "end": 95,
+   "start": 57,
    "kind": "theorem"
   },
   "TauCeti.isCompleteVectorField_const": {
@@ -67499,12 +68035,36 @@
    "start": 190,
    "kind": "theorem"
   },
+  "TauCeti.isMaxOn_logLikelihood_iff_integral_exponentialFamilyMeasure_eq": {
+   "file": "TauCeti/Statistics/ExponentialFamily/MaximumLikelihood.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.MaximumLikelihood",
+   "line": 273,
+   "end": 285,
+   "start": 269,
+   "kind": "theorem"
+  },
   "TauCeti.isMeagre_or_mem_residual_of_eZero_invariant": {
    "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
    "module": "TauCeti.SetTheory.Descriptive.EZero",
    "line": 173,
    "end": 192,
    "start": 171,
+   "kind": "theorem"
+  },
+  "TauCeti.isMinimumVarianceUnbiasedEstimator_iff_covariance_eq_zero": {
+   "file": "TauCeti/Statistics/Estimation/Unbiased.lean",
+   "module": "TauCeti.Statistics.Estimation.Unbiased",
+   "line": 166,
+   "end": 178,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "TauCeti.isMinimumVarianceUnbiasedEstimator_of_isCompleteStatistic": {
+   "file": "TauCeti/Statistics/Estimation/RaoBlackwell.lean",
+   "module": "TauCeti.Statistics.Estimation.RaoBlackwell",
+   "line": 126,
+   "end": 135,
+   "start": 120,
    "kind": "theorem"
   },
   "TauCeti.isMixingOfOrderSMul_iff_preimage": {
@@ -68057,6 +68617,38 @@
    "line": 204,
    "end": 217,
    "start": 202,
+   "kind": "theorem"
+  },
+  "TauCeti.isSufficientStatistic_id": {
+   "file": "TauCeti/Statistics/Sufficiency/Basic.lean",
+   "module": "TauCeti.Statistics.Sufficiency.Basic",
+   "line": 145,
+   "end": 149,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "TauCeti.isSufficientStatistic_iff_exists_condExp_ae_eq": {
+   "file": "TauCeti/Statistics/Sufficiency/Basic.lean",
+   "module": "TauCeti.Statistics.Sufficiency.Basic",
+   "line": 452,
+   "end": 463,
+   "start": 448,
+   "kind": "theorem"
+  },
+  "TauCeti.isSufficientStatistic_iff_exists_factorization": {
+   "file": "TauCeti/Statistics/Sufficiency/Factorization.lean",
+   "module": "TauCeti.Statistics.Sufficiency.Factorization",
+   "line": 129,
+   "end": 138,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "TauCeti.isSufficientStatistic_of_exists_factorization": {
+   "file": "TauCeti/Statistics/Sufficiency/Factorization.lean",
+   "module": "TauCeti.Statistics.Sufficiency.Factorization",
+   "line": 87,
+   "end": 122,
+   "start": 84,
    "kind": "theorem"
   },
   "TauCeti.isSymm_agreeOn": {
@@ -68843,6 +69435,14 @@
    "start": 66,
    "kind": "theorem"
   },
+  "TauCeti.le_add_two_mul_add_of_isApproxMin": {
+   "file": "TauCeti/Statistics/Learning/Risk/Basic.lean",
+   "module": "TauCeti.Statistics.Learning.Risk.Basic",
+   "line": 412,
+   "end": 417,
+   "start": 407,
+   "kind": "theorem"
+  },
   "TauCeti.le_average_toSphere_of_laplacian_nonneg": {
    "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic",
@@ -69002,6 +69602,14 @@
    "end": 177,
    "start": 173,
    "kind": "theorem"
+  },
+  "TauCeti.likelihoodScore": {
+   "file": "TauCeti/Statistics/Estimation/Information.lean",
+   "module": "TauCeti.Statistics.Estimation.Information",
+   "line": 84,
+   "end": 85,
+   "start": 83,
+   "kind": "def"
   },
   "TauCeti.liminf_birkhoffAverage_apply_eq_liminf_birkhoffAverage": {
    "file": "TauCeti/Dynamics/BirkhoffSum/Limsup.lean",
@@ -69266,6 +69874,14 @@
    "end": 206,
    "start": 203,
    "kind": "theorem"
+  },
+  "TauCeti.logPartition": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Basic",
+   "line": 63,
+   "end": 64,
+   "start": 62,
+   "kind": "def"
   },
   "TauCeti.longestElement": {
    "file": "TauCeti/LinearAlgebra/RootSystem/LongestElement.lean",
@@ -69987,6 +70603,14 @@
    "start": 173,
    "kind": "theorem"
   },
+  "TauCeti.measure_max_abs_gt_le": {
+   "file": "TauCeti/Probability/Concentration/SubgaussianTail.lean",
+   "module": "TauCeti.Probability.Concentration.SubgaussianTail",
+   "line": 128,
+   "end": 151,
+   "start": 123,
+   "kind": "theorem"
+  },
   "TauCeti.memBMO_log_norm": {
    "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
    "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log",
@@ -70001,6 +70625,14 @@
    "line": 293,
    "end": 336,
    "start": 290,
+   "kind": "theorem"
+  },
+  "TauCeti.memLp_exponentialFamilyMeasure": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Moments.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Moments",
+   "line": 147,
+   "end": 163,
+   "start": 146,
    "kind": "theorem"
   },
   "TauCeti.memLp_fderiv_logLogInterior": {
@@ -70860,6 +71492,14 @@
    "line": 71,
    "end": 72,
    "start": 70,
+   "kind": "def"
+  },
+  "TauCeti.naturalParameterSpace": {
+   "file": "TauCeti/Statistics/ExponentialFamily/Basic.lean",
+   "module": "TauCeti.Statistics.ExponentialFamily.Basic",
+   "line": 56,
+   "end": 57,
+   "start": 55,
    "kind": "def"
   },
   "TauCeti.ncard_carrier_mk_of_trace_eq_two_mul_of_det_eq_mul_self": {
@@ -72646,6 +73286,14 @@
    "start": 1045,
    "kind": "theorem"
   },
+  "TauCeti.posSemidef_fisherInformationMatrix": {
+   "file": "TauCeti/Statistics/Estimation/Information.lean",
+   "module": "TauCeti.Statistics.Estimation.Information",
+   "line": 144,
+   "end": 147,
+   "start": 143,
+   "kind": "theorem"
+  },
   "TauCeti.positiveReturnTime": {
    "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
    "module": "TauCeti.Dynamics.Ergodic.ReturnTime",
@@ -73390,6 +74038,22 @@
    "start": 87,
    "kind": "theorem"
   },
+  "TauCeti.sampleVariance": {
+   "file": "TauCeti/Analysis/Convex/FiniteMean.lean",
+   "module": "TauCeti.Analysis.Convex.FiniteMean",
+   "line": 110,
+   "end": 111,
+   "start": 108,
+   "kind": "def"
+  },
+  "TauCeti.sampleVariance_eq_mul_finiteMean_sub": {
+   "file": "TauCeti/Analysis/Convex/FiniteMean.lean",
+   "module": "TauCeti.Analysis.Convex.FiniteMean",
+   "line": 193,
+   "end": 200,
+   "start": 191,
+   "kind": "theorem"
+  },
   "TauCeti.satisfiesSerreS_two_of_forall_isIntegrallyClosed": {
    "file": "TauCeti/RingTheory/SerreCondition/Normal.lean",
    "module": "TauCeti.RingTheory.SerreCondition.Normal",
@@ -73719,6 +74383,14 @@
    "line": 78,
    "end": 80,
    "start": 76,
+   "kind": "theorem"
+  },
+  "TauCeti.sign_of_isMinOn_condSurrogateRisk": {
+   "file": "TauCeti/Statistics/Learning/Risk/Calibration.lean",
+   "module": "TauCeti.Statistics.Learning.Risk.Calibration",
+   "line": 174,
+   "end": 180,
+   "start": 169,
    "kind": "theorem"
   },
   "TauCeti.signedHermitianHomAdjoint": {
@@ -74273,6 +74945,22 @@
    "start": 269,
    "kind": "theorem"
   },
+  "TauCeti.sq_deriv_le_variance_mul_fisherInformation": {
+   "file": "TauCeti/Statistics/Estimation/Information.lean",
+   "module": "TauCeti.Statistics.Estimation.Information",
+   "line": 262,
+   "end": 270,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "TauCeti.sq_deriv_le_variance_mul_fisherInformation_of_memLp": {
+   "file": "TauCeti/Statistics/Estimation/Information.lean",
+   "module": "TauCeti.Statistics.Estimation.Information",
+   "line": 236,
+   "end": 252,
+   "start": 231,
+   "kind": "theorem"
+  },
   "TauCeti.sq_sqrt_sub_sqrt_le_mul_log_sub_mul_log_sub": {
    "file": "TauCeti/Analysis/SpecialFunctions/Log/MulLog.lean",
    "module": "TauCeti.Analysis.SpecialFunctions.Log.MulLog",
@@ -74553,6 +75241,22 @@
    "start": 98,
    "kind": "theorem"
   },
+  "TauCeti.sum_sub_finiteMean": {
+   "file": "TauCeti/Analysis/Convex/FiniteMean.lean",
+   "module": "TauCeti.Analysis.Convex.FiniteMean",
+   "line": 149,
+   "end": 150,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "TauCeti.sum_sub_finiteMean_sq": {
+   "file": "TauCeti/Analysis/Convex/FiniteMean.lean",
+   "module": "TauCeti.Analysis.Convex.FiniteMean",
+   "line": 156,
+   "end": 161,
+   "start": 152,
+   "kind": "theorem"
+  },
   "TauCeti.sum_walshCoeff_mul_walsh": {
    "file": "TauCeti/Analysis/Fourier/BooleanCube/Walsh.lean",
    "module": "TauCeti.Analysis.Fourier.BooleanCube.Walsh",
@@ -74705,6 +75409,30 @@
    "start": 123,
    "kind": "theorem"
   },
+  "TauCeti.tendstoInDistribution_second_order_delta_method": {
+   "file": "TauCeti/Statistics/Asymptotic/Euclidean/SecondOrderDeltaMethod.lean",
+   "module": "TauCeti.Statistics.Asymptotic.Euclidean.SecondOrderDeltaMethod",
+   "line": 89,
+   "end": 100,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.tendstoInDistribution_sq_smul_sub_of_fderiv_eq_zero": {
+   "file": "TauCeti/Statistics/Asymptotic/Euclidean/SecondOrderDeltaMethod.lean",
+   "module": "TauCeti.Statistics.Asymptotic.Euclidean.SecondOrderDeltaMethod",
+   "line": 63,
+   "end": 84,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "TauCeti.tendstoInMeasure_of_isMinContrast": {
+   "file": "TauCeti/Statistics/Estimation/MinContrast.lean",
+   "module": "TauCeti.Statistics.Estimation.MinContrast",
+   "line": 50,
+   "end": 98,
+   "start": 43,
+   "kind": "theorem"
+  },
   "TauCeti.tendstoLocallyUniformlyOn_iSup_of_monotone": {
    "file": "TauCeti/Analysis/PDE/Harnack/Convergence.lean",
    "module": "TauCeti.Analysis.PDE.Harnack.Convergence",
@@ -74855,6 +75583,14 @@
    "line": 320,
    "end": 328,
    "start": 316,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_finiteMean_ae": {
+   "file": "TauCeti/Probability/StrongLaw.lean",
+   "module": "TauCeti.Probability.StrongLaw",
+   "line": 109,
+   "end": 117,
+   "start": 105,
    "kind": "theorem"
   },
   "TauCeti.tendsto_fourierCoeff_cofinite": {
@@ -75097,6 +75833,14 @@
    "start": 552,
    "kind": "theorem"
   },
+  "TauCeti.tendsto_sampleVariance_ae": {
+   "file": "TauCeti/Probability/Moments/Sample/Variance.lean",
+   "module": "TauCeti.Probability.Moments.Sample.Variance",
+   "line": 91,
+   "end": 116,
+   "start": 88,
+   "kind": "theorem"
+  },
   "TauCeti.tendsto_schattenGauge_comp_of_tendsto_apply": {
    "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Density.lean",
    "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density",
@@ -75271,6 +76015,14 @@
    "line": 288,
    "end": 298,
    "start": 285,
+   "kind": "theorem"
+  },
+  "TauCeti.toReal_klDiv_tilted_right": {
+   "file": "TauCeti/InformationTheory/KullbackLeibler/Tilted.lean",
+   "module": "TauCeti.InformationTheory.KullbackLeibler.Tilted",
+   "line": 147,
+   "end": 156,
+   "start": 143,
    "kind": "theorem"
   },
   "TauCeti.toSphere_volume_eq_comap_euclideanHausdorffMeasure": {
@@ -75704,6 +76456,14 @@
    "end": 60,
    "start": 52,
    "kind": "def"
+  },
+  "TauCeti.variance_finiteMean_pi": {
+   "file": "TauCeti/Probability/Moments/Sample/Mean.lean",
+   "module": "TauCeti.Probability.Moments.Sample.Mean",
+   "line": 241,
+   "end": 252,
+   "start": 239,
+   "kind": "theorem"
   },
   "TauCeti.vectorFieldDerivation": {
    "file": "TauCeti/Geometry/Manifold/VectorField/Derivation.lean",
