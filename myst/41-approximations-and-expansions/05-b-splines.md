@@ -389,7 +389,9 @@ The basis theorem is in a paper of Curry and Schoenberg of 1966, according to Po
 (pp. 322–323 of {cite}`Powell1981`; {cite}`CurrySchoenberg1966`). De Boor's survey of divided differences names earlier papers of Popoviciu, Tchakaloff, and Favard of the years 1933 to 1940 in which these kernels appear
 (p. 62 of {cite}`deBoor2005`). The letter B stands for “basis”, according to Agoston, who refers to Schoenberg (p. 408 of {cite}`Agoston2005`).
 
-The recurrence was proposed for computations by de Boor and by Cox in papers of 1972 (p. 322 of {cite}`Powell1981`; {cite}`deBoor1972`; {cite}`Cox1972`). In an article of 1993 de Boor takes it as the definition, and he deduces the other
+The recurrence was proposed for computations by de Boor and by Cox in papers of 1972 (p. 322 of {cite}`Powell1981`; {cite}`deBoor1972`; {cite}`Cox1972`). In a book of 1978 de Boor defines the B-splines by divided differences, deduces the recurrence from the
+Leibniz rule, and remarks that it could also serve as the definition (p. 108 and pp. 130–131 of {cite}`deBoor1978`). The book proves the basis theorem for knots with multiplicities (Theorem IX.1, pp. 113–117 of {cite}`deBoor1978`), and it states the bound for the
+sign changes with references for the proof (Corollary XI.4, p. 157 of {cite}`deBoor1978`). In an article of 1993 de Boor takes it as the definition, and he deduces the other
 properties from an identity of Marsden (Sections 2 to 6 of {cite}`deBoor1993`; {cite}`Marsden1970`). With divided differences as the definition, the recurrence follows from the Leibniz rule, as in an exercise of Powell's book (Exercise 19.7 of {cite}`Powell1981`). The books of
 Powell, of Buss, and of Agoston have the theory with proofs or as a tool for computer graphics (Chapters 19 to 22 of {cite}`Powell1981`; Chapter VIII of {cite}`Buss2003`; Section 11.5 of {cite}`Agoston2005`).
 

@@ -21,7 +21,7 @@ empty product is $1$.
 \subsection{Interpolation with multiplicities}\label{sec:interpolation-with-multiplicities}
 
 \begin{definition}[Hermite interpolation]\label{def:hermite-interpolation}
-\origin{\cite[(3.6.16), p.~163]{Atkinson1989}; \cite[(8), p.~48]{deBoor2005}}
+\origin{\cite[Definition~I.2, p.~7]{deBoor1978}; \cite[(3.6.16), p.~163]{Atkinson1989}; \cite[(8), p.~48]{deBoor2005}}
 Let $T=(t_0,\dots,t_n)$ be a finite sequence of points of $I$, which are called the \emph{nodes}. The nodes need not be different. The \emph{multiplicity} $m(z)$ of a node $z$ is the number of the indices $i$ with
 $t_i=z$. A function $f\colon I\to\mathbb{R}$ is \emph{admissible} for $T$ if it is $m(z)-1$ times differentiable at every node $z$.
 
@@ -67,7 +67,7 @@ Corollary~\ref{cor:injective-surjective}.
 
 \begin{definition}[Divided difference]\label{def:divided-difference}
 \uses{def:hermite-interpolation, thm:hermite-interpolation}
-\origin{\cite[Definition~37, p.~59]{deBoor2005}}
+\origin{\cite[Definition~I.1, p.~4]{deBoor1978}; \cite[Definition~37, p.~59]{deBoor2005}}
 Let $T=(t_0,\dots,t_n)$ be a sequence of nodes in $I$, and let $f\colon I\to\mathbb{R}$ be admissible for $T$. The \emph{divided difference} $f[t_0,\dots,t_n]$ is the coefficient of $x^n$ in the polynomial in $\mathcal P_n$ that interpolates
 $f$ at $T$. The number $n$ is its \emph{order}.
 \end{definition}
@@ -101,7 +101,7 @@ So $f[t]=f(t)$, and $f[s,t]=\frac{f(t)-f(s)}{t-s}$ for $s\ne t$.
 
 \begin{theorem}[Newton form of the interpolating polynomial]\label{thm:newton-form}
 \uses{def:divided-difference}
-\origin{\cite[Theorems~5.2 and~5.5]{Powell1981}; \cite[(3.2.9), p.~140, and (3.2.11), p.~143]{Atkinson1989} (for different nodes);
+\origin{\cite[pp.~4--5]{deBoor1978} (for the first formula); \cite[Theorems~5.2 and~5.5]{Powell1981}; \cite[(3.2.9), p.~140, and (3.2.11), p.~143]{Atkinson1989} (for different nodes);
   see also \cite[(1), p.~47, and (16), p.~50]{deBoor2005}}
 Let $T=(t_0,\dots,t_n)$ be a sequence of nodes in $I$, and let $f\colon I\to\mathbb{R}$ be admissible for $T$. The polynomial in $\mathcal P_n$ that interpolates $f$ at $T$ is
 \[
@@ -223,7 +223,7 @@ For nodes that are different from each other this is Theorem~\ref{thm:interpolat
 
 \begin{theorem}[Leibniz rule for divided differences]\label{thm:divided-difference-leibniz}
 \uses{def:divided-difference}
-\origin{\cite[Corollary~28, p.~55]{deBoor2005}; see also \cite[Exercise~5.9]{Powell1981}}
+\origin{\cite[Chapter~I, (iv), pp.~5--6]{deBoor1978}; \cite[Corollary~28, p.~55]{deBoor2005}; see also \cite[Exercise~5.9]{Powell1981}}
 Let $(t_0,\dots,t_n)$ be a sequence of nodes in $I$, and let $f$ and $g$ be admissible for it. Then
 \[
 (fg)[t_0,\dots,t_n]=\sum_{k=0}^nf[t_0,\dots,t_k]\;g[t_k,\dots,t_n].

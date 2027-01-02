@@ -403,12 +403,16 @@ because $f(x)=\frac1{2i}\bigl(\frac1{x-i}-\frac1{x+i}\bigr)$ implies $|f^{(4)}(x
 % history
 
 The conditions for interpolation in {prf:ref}`thm-schoenberg-whitney` are due to Schoenberg and Whitney, according to Powell (p. 322 of {cite}`Powell1981`; {cite}`SchoenbergWhitney1953`). Powell proves the theorem for simple knots (Theorem 19.4 of {cite}`Powell1981`), and a draft of a book by Lyche and Mørken has a proof
-for knots with multiplicities (Theorem 10.6 of {cite}`LycheMorken2026`).
+for knots with multiplicities (Theorem 10.6 of {cite}`LycheMorken2026`). De Boor states it for knots with multiplicities, refers to a paper of 1976 for an elementary proof, and remarks that the original theorem is about truncated powers and not about
+B-splines (Theorem XIII.1, p. 200 of {cite}`deBoor1978`).
 
-The minimal property of the cubic splines is due to Holladay, and Schoenberg generalised it to natural splines of higher degree, according to Powell (p. 323 of {cite}`Powell1981`; {cite}`Holladay1957`). The books of Atkinson and Powell have proofs
-(p. 170 of {cite}`Atkinson1989`; Section 23.2 of {cite}`Powell1981`).
+The minimal property of the cubic splines is due to Holladay, and Schoenberg generalised it to natural splines of higher degree, according to Powell (p. 323 of {cite}`Powell1981`; {cite}`Holladay1957`). The books of de Boor, Atkinson, and Powell have proofs
+(pp. 64–67 of {cite}`deBoor1978`; p. 170 of {cite}`Atkinson1989`; Section 23.2 of {cite}`Powell1981`). De Boor also proves that the second derivative of the complete spline is the best approximation of $f''$ in the mean square by continuous functions that are
+linear between the nodes, which is part (2) of {prf:ref}`thm-cubic-spline-minimal-property` (Corollary 2, p. 67 of {cite}`deBoor1978`).
 
-Atkinson states the error bound with the constant $\frac5{384}$, and further bounds for the derivatives, and refers to a book of de Boor of 1978 for proofs (Theorem 3.4 of {cite}`Atkinson1989`). For equal distances the constant was found by Hall and by Schultz, according to Powell, who also computes the
+Atkinson states the error bound with the constant $\frac5{384}$, and further bounds for the derivatives, and refers to a book of de Boor of 1978 for proofs (Theorem 3.4 of {cite}`Atkinson1989`). That book proves the bound with $\frac1{16}$ in place of $\frac5{384}$. It attributes
+the constant $\frac5{384}$ to a paper of Hall of 1968, and the proof that this constant is the best possible one to a paper of Hall and Meyer of 1976, and it has the proof of the bound as an exercise with hints
+(Corollary 3 and (6), p. 68, and Problem 2, p. 70 of {cite}`deBoor1978`). For equal distances the constant was found by Hall and by Schultz, according to Powell, who also computes the
 spline for the nodes at the integers and its norm (p. 323 and pp. 216–218 of {cite}`Powell1981`). According to Powell, Marsden showed that the interpolation operator of cubic splines is unbounded
 for unevenly spaced points (p. 321 of {cite}`Powell1981`). The bound of {prf:ref}`thm-cubic-spline-convergence` depends on the ratio $\rho$ of the distances.
 
