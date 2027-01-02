@@ -1308,6 +1308,10 @@ stem	primary	secondary	note
 60-probability/29-multidimensional-brownian-motion	60J65	60G15 60J25	covariance and independence of the coordinates (60G15); transition function and strong Markov property (60J25)
 60-probability/22-markov-processes	60J25	60J35	transition functions (60J35)
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
+62-statistics/02-sample-mean-and-sample-variance	62E15	60E05 62F10	exact distributions of the mean and the variance of a sample (62E15); the chi-squared and the Student distributions (60E05); unbiased estimation of the variance (62F10)
+62-statistics/03-point-estimation	62F10	62B05	point estimation (62F10); sufficient statistics (62B05)
+62-statistics/04-maximum-likelihood	62F12	62F10 62E20	asymptotic properties of estimators (62F12); point estimation (62F10); asymptotic distributions (62E20)
+62-statistics/05-exponential-families	62F10	62E10 62B05 94A17	estimation in exponential families (62F10); characterisation and structure of distributions (62E10); sufficient statistics (62B05); maximum entropy (94A17)
 65-numerical-analysis/01-bezier-curves	65D17	41A10	computer-aided design; the Bernstein basis of the polynomials (41A10)
 65-numerical-analysis/02-b-spline-curves	65D17	41A15 65D07	computer-aided design; spline functions (41A15); numerical computation with splines, subdivision (65D07)
 65-numerical-analysis/05-gaussian-quadrature	65D32	41A55 42C05	quadrature formulas and the Newton–Cotes formulas; approximate quadratures (41A55); orthogonal polynomials (42C05)
@@ -1318,6 +1322,7 @@ stem	primary	secondary	note
 68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 68-computer-science/03-nondeterministic-polynomial-time	68Q15	68Q17 03D15	complete problems (68Q17); hierarchies of computability and definability (03D15)
+68-computer-science/05-empirical-risk-minimisation	68Q32	62H30	learning from a sample by minimising the empirical risk (68Q32); classification (62H30)
 68-computer-science/04-insertion-deletion-distance	68R15	05A05	words and matchings (05A05)
 90-operations-research/01-karush-kuhn-tucker-conditions	90C46	90C30	optimality conditions with multipliers; nonlinear programs (90C30)
 90-operations-research/02-linear-programming-duality	90C05	90C46	linear programs; duality and complementary slackness (90C46)

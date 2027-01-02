@@ -3,8 +3,8 @@
   title: Computer science
   topics: computation, algorithms, data, and artificial intelligence
   description: >-
-    Computer science: the class NP, quantum query complexity, distances of words, and computer
-    systems, software, data, artificial intelligence, and algorithms.
+    Computer science: the class NP, quantum query complexity, learning from a sample,
+    distances of words, computer systems, software, data, and algorithms.
   about:
     - >-
       Some problems are hard to solve although a proposed solution is easy to check. The class
@@ -17,6 +17,10 @@
       read a superposition of the bits of the input, and the
       [number of queries](68-computer-science/02-quantum-query-complexity) that suffices for
       every Boolean function if a small error is allowed.
+    - >-
+      A predictor learned from examples should also be good on new data. The page on
+      [empirical risk minimisation](68-computer-science/05-empirical-risk-minimisation)
+      compares the mean loss on the examples with the mean loss on new data.
     - >-
       The [insertion-deletion distance](68-computer-science/04-insertion-deletion-distance) of
       two words is the least number of letters that have to be deleted from and inserted in
@@ -61,10 +65,10 @@
       databases, information retrieval, encryption, privacy, and coding.
 68Qxx:
   title: Theory of computing
-  topics: the class NP and quantum query complexity
+  topics: the class NP, quantum query complexity, and learning from a sample
   description: >-
-    The theory of computing: polynomial time, the class NP and its complete problems, and
-    quantum query complexity.
+    The theory of computing: polynomial time, the class NP and its complete problems, quantum
+    query complexity, and empirical risk minimisation.
   about:
     - >-
       A problem belongs to the class
@@ -81,6 +85,11 @@
       compute any one Boolean function depends on the error that is allowed. At a fixed error
       below one tenth it exceeds half the number of the input bits by an amount of the order
       of the square root of this number.
+    - >-
+      [Empirical risk minimisation](68-computer-science/05-empirical-risk-minimisation)
+      chooses from a set of predictors one with the smallest mean loss on a sample. For a
+      finite set of predictors its loss on new data is close to the smallest possible one if
+      the sample is large. Without a restriction on the predictors there is no such guarantee.
     - >-
       This sub-area is also for circuits, other complexity classes, algorithmic information
       theory, formal languages, semantics, verification, and concurrency.
