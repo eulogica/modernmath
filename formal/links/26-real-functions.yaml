@@ -2046,3 +2046,163 @@ thm:stokes-theorem-for-surfaces:
       manifold with boundary. The formulation with the curl of a vector field and
       with the surface measure was not found in Tau Ceti at this commit.
     checked: 2026-12-29
+
+# 19-riemann-stieltjes-integral
+
+def:riemann-stieltjes-integral:
+  - decl: [BoxIntegral.HasIntegral, BoxIntegral.Integrable, BoxIntegral.integral,
+      BoxIntegral.IntegrationParams.Riemann]
+    match: partial
+    note: >-
+      The limit of the sums over the tagged partitions of a box in ℝⁿ, for an
+      additive function of boxes. This is the integral here in dimension one, if
+      the additive function has the value g(d) − g(c) on the interval (c, d], and
+      for the Riemann parameters, which mean that the mesh tends to 0 and that
+      every tag lies in its closed interval. The function g and its increments do
+      not occur in the declarations. The third declaration has the value 0 if f is
+      not integrable.
+    checked: 2027-01-02
+
+ex:first-riemann-stieltjes-integrals:
+  - decl: BoxIntegral.hasIntegral_const
+    match: partial
+    note: >-
+      Item (1), for the integral over a box with respect to an additive function
+      of boxes: the integral of a constant k is the value of the additive function
+      on the box, multiplied by k.
+    checked: 2027-01-02
+
+prop:rules-for-riemann-stieltjes-integrals:
+  - decl: [BoxIntegral.Integrable.add, BoxIntegral.integral_add,
+      BoxIntegral.Integrable.smul, BoxIntegral.integral_smul,
+      BoxIntegral.Integrable.to_subbox, BoxIntegral.Integrable.toBoxAdditive]
+    match: partial
+    note: >-
+      For the integral over a box in ℝⁿ with respect to an additive function of
+      boxes, which in dimension one contains the integral of
+      Definition~\ref{def:riemann-stieltjes-integral}. The first four are the
+      linearity in f in (1). The last two are item (2): an integrable function is
+      integrable on every smaller box, and its integral is an additive function
+      of the box. The linearity in g and item (3) are not among the declarations.
+    checked: 2027-01-02
+
+thm:existence-of-the-riemann-stieltjes-integral:
+  - decl: [BoundedVariationOn.tendsto_sum_tagged_sub,
+      MeasureTheory.VectorMeasure.norm_sum_sub_setIntegral_Ioc_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the convergence of the sums for a function g of bounded
+      variation that is continuous from the right, with values in Banach
+      spaces. The limit is an integral with respect to the vector measure of g.
+      The second is the estimate of the error, for a general vector measure and
+      with the oscillation of f on the intervals of the partition. Functions g
+      that are not continuous from the right are not treated.
+    checked: 2027-01-02
+
+thm:integration-by-parts-for-riemann-stieltjes-integrals:
+  - decl: BoundedVariationOn.setIntegral_Icc_leftLim_vectorMeasure_eq_sub
+    match: partial
+    note: >-
+      The formula for two functions of bounded variation and for the integrals
+      with respect to their vector measures, where one function is replaced by
+      its left limits and the other by its right limits. If f is continuous, and
+      if f and g are extended by their values at a and b, this is the formula of
+      the theorem for the integrals with respect to the measures. In the theorem
+      only one of the integrals is assumed to exist.
+    checked: 2027-01-02
+  - decl: BoundedVariationOn.setIntegral_Ioc_vectorMeasureIcc_eq_sub
+    source: tauceti
+    match: partial
+    note: >-
+      The case of two continuous functions of bounded variation, for integrals
+      with respect to their vector measures.
+    checked: 2027-01-02
+
+prop:riemann-stieltjes-integral-for-absolutely-continuous-integrators:
+  - decl: [TauCeti.tendsto_dyadicSum_intervalIntegral,
+      TauCeti.youngIntegral_eq_intervalIntegral_of_hasDerivAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim for the dyadic partitions of [a, b] with the left end points
+      as tags: if f is continuous, and if g is continuous and has in (a, b) a
+      derivative that extends to a continuous function on [a, b], then the sums
+      converge to the integral of f g′. The second declaration is the same
+      equality for the Young integral, which is the limit of these sums.
+      Absolutely continuous functions g are not treated.
+    checked: 2027-01-02
+
+thm:riemann-stieltjes-and-lebesgue-stieltjes-integrals:
+  - decl: BoundedVariationOn.tendsto_sum_tagged_sub
+    source: tauceti
+    match: partial
+    note: >-
+      This is the last claim of (1), for a function g that is continuous from
+      the right at all points of the interval. The functions may have values in
+      Banach spaces.
+    checked: 2027-01-02
+
+prop:indefinite-riemann-stieltjes-integral:
+  - decl: MeasureTheory.VectorMeasure.variation_WithDensity_le
+    match: related
+    note: >-
+      The estimate of (1) for measures: the variation of the vector measure with
+      the density f with respect to μ is at most the measure with the density |f|
+      with respect to the variation of μ.
+    checked: 2027-01-02
+  - decl: [BoundedVariationOn.continuousOn_Icc_primitive_Ioc_vectorMeasure,
+      BoundedVariationOn.tendstoUniformlyOn_sum_tagged_min_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the continuity in (2), for a function g that is continuous at
+      the points of (a, b]. The second says that the sums converge to the
+      integral uniformly in the upper limit, which is not stated in the
+      proposition. Items (1) and (3) are not among these two declarations.
+    checked: 2027-01-02
+
+prop:sums-of-products-of-increments:
+  - decl: [BoundedVariationOn.sum_dist_mul_dist_le,
+      UniformContinuousOn.tendsto_sum_dist_mul_dist_of_boundedVariationOn,
+      UniformContinuousOn.tendsto_sum_sub_mul_sub_of_boundedVariationOn]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the estimate, with a bound of the increments of f in the place
+      of the modulus of continuity, and the second is the convergence to 0. The
+      functions have values in pseudometric spaces. The third is the convergence
+      for real functions without the absolute values; for f = g it is the last
+      claim.
+    checked: 2027-01-02
+
+lem:uniform-linear-approximation-on-compact-sets:
+  - decl: LocallyLipschitzOn.exists_lipschitzOnWith_of_compact
+    match: partial
+    note: >-
+      Item (2) for functions between metric spaces that are locally Lipschitz on
+      a compact set. A continuously differentiable function on an open set is
+      locally Lipschitz there.
+    checked: 2027-01-02
+  - decl: [Convex.exists_pos_norm_image_sub_sub_fderivWithin_le_of_isCompact,
+      Convex.locallyLipschitzOn_inter_of_contDiffOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is item (1), for functions between normed spaces, if the convex
+      set there is the whole space; only the point x has to lie in K. The second
+      says that a continuously differentiable function on an open set is locally
+      Lipschitz, which gives item (2) with the declaration of Mathlib.
+    checked: 2027-01-02
+
+thm:chain-rule-for-continuous-functions-of-bounded-variation:
+  - decl: BoundedVariationOn.setIntegral_deriv_comp_vectorMeasureIcc
+    source: tauceti
+    match: partial
+    note: >-
+      The formula of item (1) for one function g, which means for d = 1, and for
+      the integral with respect to the vector measure of g. The function F has to
+      be continuously differentiable only on the image of g. That F ∘ g is of
+      bounded variation is not in the declaration. Several functions and the
+      additional variable t of (2) are not treated.
+    checked: 2027-01-02

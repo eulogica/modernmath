@@ -25,13 +25,14 @@ in it. Permanent tags assigned in this area begin with Y.
 * [60Fxx Limit theorems in probability theory](https://modernmath.com/msc/60Fxx/): the
   strong law of large numbers, and the central limit theorem.
 * [60Gxx Stochastic processes](https://modernmath.com/msc/60Gxx/): filtrations and
-  stopping times, martingales in discrete and in continuous time, Gaussian processes,
-  Kolmogorov's continuity theorem, Feller processes, and Poisson processes.
-* [60Hxx Stochastic analysis](https://modernmath.com/msc/60Hxx/): stochastic integrals,
-  Malliavin calculus, stochastic differential, integral, and partial differential
-  equations, white noise, and numerical methods.
+  stopping times, martingales in discrete and in continuous time, local martingales and
+  their quadratic variation, Gaussian processes, Kolmogorov's continuity theorem, Feller
+  processes, and Poisson processes.
+* [60Hxx Stochastic analysis](https://modernmath.com/msc/60Hxx/): the Itô integral
+  with respect to a Brownian motion, and Itô processes.
 * [60Jxx Markov processes](https://modernmath.com/msc/60Jxx/): transition
-  functions, the Markov property, and Brownian motion.
+  functions, the Markov property, and Brownian motion on the line and in several
+  dimensions.
 * [60Kxx Special processes](https://modernmath.com/msc/60Kxx/): renewal processes,
   queues, interacting particle systems and percolation, processes in random
   environments, and anomalous diffusion.

@@ -169,6 +169,9 @@ class HouseStyleTest(unittest.TestCase):
         self.assertEqual([r for r, _ in found(TEX.replace("a lemma of Gao", "a lemma of Gao, Becker and Kechris"),
                                               MYST.replace("a lemma of Gao", "a lemma of Gao, Becker and Kechris"))],
                          ["comma", "comma"])
+        # a title of MSC2020 is quoted as it is
+        quoted = "\n% begin mathlib (msc/tools/mathlib.py)\nIntegrals of Gao, Becker and Kechris type\n% end mathlib\n"
+        self.assertEqual(found(TEX + quoted, MYST + quoted), [])
 
     def test_the_tools_write_lists_with_the_serial_comma(self):
         for items, said in (([], ""), (["A"], "A"), (["A", "B"], "A and B"), (["A", "B", "C"], "A, B, and C")):
