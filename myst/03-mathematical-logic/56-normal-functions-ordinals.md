@@ -53,7 +53,9 @@ $F^0(\alpha)=\alpha$ and $F^{n+1}(\alpha)=F(F^n(\alpha))$.
 :::{prf:theorem} Fixed points of normal functions
 :label: thm-normal-function-fixed-points
 
-Let $(F_i)_{i\in I}$ be a family of normal functions indexed by a set $I$. For an
+Let $I$ be a set and let $(F_i)_{i\in I}$ be a family of normal functions
+$F_i\colon\mathrm{Ord}\to\mathrm{Ord}$, given by one class function
+$(i,\xi)\mapsto F_i(\xi)$ on $I\times\mathrm{Ord}$. For an
 ordinal $\alpha$ let $N(\alpha)$ be the supremum of the ordinals
 $$
 F_{i_1}(F_{i_2}(\cdots F_{i_n}(\alpha)\cdots)),\qquad
@@ -76,7 +78,7 @@ where the case $n=0$ is $\alpha$ itself.
 replacement, because the finite sequences of elements of $I$ form a set. It contains
 $\alpha$, so $\alpha\leq N(\alpha)$. Let $i\in I$. By
 {prf:ref}`prop-normal-function-basic`(4),
-$F_i(N(\alpha))=\sup F_i(X)$, and $F_i(X)\subseteq X$; so
+$F_i(N(\alpha))=\sup_{\xi\in X}F_i(\xi)$, and $F_i(\xi)\in X$ for every $\xi\in X$; so
 $F_i(N(\alpha))\leq N(\alpha)$, and the reverse inequality is
 {prf:ref}`prop-normal-function-basic`(2). Let $\beta\geq\alpha$ be a common fixed
 point. If $\xi\leq\beta$, then $F_i(\xi)\leq F_i(\beta)=\beta$. By induction on $n$ it
@@ -84,7 +86,7 @@ follows that every element of $X$ is at most $\beta$, and $N(\alpha)\leq\beta$.
 
 (2) By (1), $N(\alpha+1)$ is a common fixed point greater than $\alpha$, for every
 $\alpha$; so the class is unbounded. If $X$ is a nonempty set of common fixed points,
-then $F_i(\sup X)=\sup F_i(X)=\sup X$ for every $i\in I$ by
+then $F_i(\sup X)=\sup_{\xi\in X}F_i(\xi)=\sup X$ for every $i\in I$ by
 {prf:ref}`prop-normal-function-basic`(4).
 
 (3) The first statement is the definition, and the second is
@@ -94,12 +96,13 @@ then $F_i(\sup X)=\sup F_i(X)=\sup X$ for every $i\in I$ by
 :::{prf:definition} Derivative of a normal function
 :label: def-derivative-normal-function
 
-The *derivative* $F'$ of a normal function $F$ is the enumerating function of the
+The *derivative* $F'$ of a normal function $F\colon\mathrm{Ord}\to\mathrm{Ord}$ is the enumerating function of the
 class $\{\beta:F(\beta)=\beta\}$ of its fixed points, which is unbounded by
 {prf:ref}`thm-normal-function-fixed-points`(2).
-More generally, the *derivative* of a family $(F_i)_{i\in I}$ of normal functions
-indexed by a set is the enumerating function of the class of the common fixed points of
-the functions $F_i$.
+More generally, let $(F_i)_{i\in I}$ be a family of normal functions on $\mathrm{Ord}$
+indexed by a set $I$ and given by one class function $(i,\xi)\mapsto F_i(\xi)$ on
+$I\times\mathrm{Ord}$. The *derivative* of the family is the enumerating function of
+the class of the common fixed points of the functions $F_i$.
 :::
 
 :::{prf:proposition} Values of the derivative
@@ -476,8 +479,13 @@ be in Cantor normal form to the base $\beta$. One has $\alpha<\alpha'$ if and on
 of the following two conditions holds.
 
 1. $m<n$, and $\gamma_i=\gamma'_i$ and $\delta_i=\delta'_i$ for $i=1,\dots,m$.
-1. There is $i\leq\min(m,n)$ with $\gamma_j=\gamma'_j$ and $\delta_j=\delta'_j$ for all
-   $j<i$, and with $\gamma_i<\gamma'_i$, or $\gamma_i=\gamma'_i$ and $\delta_i<\delta'_i$.
+1. There is $i\leq\min(m,n)$ such that $\gamma_j=\gamma'_j$ and $\delta_j=\delta'_j$ for
+   all $j<i$, and such that either $\gamma_i<\gamma'_i$, or $\gamma_i=\gamma'_i$ and
+   $\delta_i<\delta'_i$.
+
+In other words, the lists of the pairs $(\gamma_i,\delta_i)$ are compared from the left. A
+proper initial segment of a list is smaller. If neither list is an initial segment of the
+other, their first unequal pairs are compared, by exponent first and then by coefficient.
 
 :::
 
@@ -601,7 +609,7 @@ limit ordinal and $\sigma=\sup_{\eta<\lambda}\varphi_\eta(0)$. Then
 $\sigma\leq\varphi_\lambda(0)$. Let $\xi<\lambda$. The ordinal $\sigma$ is also the
 supremum of the nonempty set $X=\{\varphi_\eta(0):\xi<\eta<\lambda\}$, whose elements are
 fixed points of $\varphi_\xi$ by (2), and
-$\varphi_\xi(\sigma)=\sup\varphi_\xi(X)=\sup X=\sigma$ by
+$\varphi_\xi(\sigma)=\sup_{\zeta\in X}\varphi_\xi(\zeta)=\sup X=\sigma$ by
 {prf:ref}`prop-normal-function-basic`(4). As this holds for every $\xi<\lambda$,
 $\sigma$ is a value of $\varphi_\lambda$, so $\varphi_\lambda(0)\leq\sigma$. Hence the
 function is continuous. The inequalities follow from

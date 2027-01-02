@@ -14,9 +14,9 @@ unions ({prf:ref}`thm-cardinal-absorption`), for cancellation
 ({prf:ref}`prop-cardinal-divisibility`). It then computes the number of finite sequences
 and finite subsets of a set ({prf:ref}`thm-finite-sequences-cardinality`) and the
 cardinalities of free algebraic structures
-({prf:ref}`prop-free-constructions-cardinality`). Powers with an infinite exponent are
-larger: $\lambda^{\kappa}=2^{\kappa}$ if $2\leq\lambda\leq\kappa$ and $\kappa$ is
-infinite ({prf:ref}`prop-infinite-cardinal-powers`), with applications to sets of
+({prf:ref}`prop-free-constructions-cardinality`). Powers with an infinite exponent can be
+larger: if $\kappa$ is infinite and $2\leq\lambda\leq\kappa$, then
+$\lambda^{\kappa}=2^{\kappa}>\kappa$ ({prf:ref}`prop-infinite-cardinal-powers`), with applications to sets of
 functions ({prf:ref}`prop-function-sets-cardinality`) and to the set of real numbers
 ({prf:ref}`thm-continuum-cardinality` and {prf:ref}`rem-continuum-hypothesis`). Iterated
 powers of two give the beth numbers ({prf:ref}`def-beth-numbers` and
@@ -143,7 +143,9 @@ belongs to $\delta\times\delta$. Hence $\kappa\leq|\delta\times\delta|=
 $|\delta|\cdot|\delta|=|\delta|<\kappa$ by the choice of $\kappa$. In both cases
 $|\delta|\cdot|\delta|<\kappa$, a contradiction.
 
-The second assertion follows, since $|X\times X|=|X|\cdot|X|$.
+The second assertion follows. By the well-ordering theorem an infinite set $X$ is equinumerous
+with an infinite cardinal $\kappa$ ({prf:ref}`def-cardinality`), so $X\times X$ is
+equinumerous with $\kappa\times\kappa$, and hence with $\kappa$ and with $X$.
 :::
 
 :::{prf:theorem}
@@ -655,8 +657,8 @@ $\{m\in\mathbb{N}:m\geq n\}$.
 :::{prf:proposition}
 :label: prop-direct-limit-cardinality
 
-Let $(I,\leq)$ be a directed set, that is, a preordered set in which any two elements have
-an upper bound. Let $(X_i)_{i\in I}$ be a family of sets and, for $i\leq j$, let
+Let $(I,\leq)$ be a preordered set, possibly empty, in which any two elements have a common
+upper bound. Let $(X_i)_{i\in I}$ be a family of sets and, for $i\leq j$, let
 $f_{ij}\colon X_i\to X_j$ be functions with $f_{ii}=\mathrm{id}$ and
 $f_{jk}\circ f_{ij}=f_{ik}$ for $i\leq j\leq k$. Let $X$ be the direct limit: the quotient
 of $\{(i,x):i\in I,\ x\in X_i\}$ by the relation that identifies $(i,x)$ and $(j,y)$ if
@@ -671,6 +673,11 @@ the function that sends $x$ to the class of $(i,x)$.
 :::
 
 :::{prf:proof}
+The relation that identifies pairs is transitive. Let $(i,x)$ be identified with $(j,y)$ by
+means of $k$, and $(j,y)$ with $(h,z)$ by means of $\ell$, and let $m$ be a common upper bound
+of $k$ and $\ell$. Then $f_{im}(x)=f_{km}(f_{ik}(x))=f_{km}(f_{jk}(y))=f_{jm}(y)$, and in the same
+way $f_{jm}(y)=f_{hm}(z)$.
+
 (1) The set $X$ is an image of the set of pairs, whose cardinality is the sum, and it is
 the union of the sets $f_i(X_i)$. So both assertions follow, the second from
 {prf:ref}`thm-cardinal-absorption`(3).
@@ -678,7 +685,8 @@ the union of the sets $f_i(X_i)$. So both assertions follow, the second from
 (2) Put $\sigma=\sup_{i\in I}|X_i|$. As the functions $f_i$ are injective, $|X_i|\leq|X|$
 for every $i$, so $\sigma\leq|X|$. If $\sigma$ is infinite, then $|X|\leq\sigma$ by (1).
 If $\sigma$ is finite, so is $I$. If $I=\emptyset$, then $X=\emptyset$ and $\sigma=0$.
-Otherwise the finite set $I$ has an upper bound $m\in I$, since $I$ is directed. Every pair
+Otherwise the finite set $I$ has an upper bound $m\in I$, since any two elements have one.
+Every pair
 $(i,x)$ is identified with $(m,f_{im}(x))$, so $f_m$ is surjective and
 $|X|\leq|X_m|\leq\sigma$.
 :::
