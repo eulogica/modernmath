@@ -4,7 +4,7 @@
 Separable C*-algebras can be coded by the points of a standard Borel space,
 and their isomorphism becomes an analytic equivalence relation that can be
 compared with the benchmarks of Borel reducibility. AF algebras are classified
-by countable structures, their dimension groups. Simple nuclear C*-algebras are
+by countable structures, their scaled dimension groups. Simple nuclear C*-algebras are
 not, yet isomorphism of all separable C*-algebras is the orbit equivalence
 relation of a Polish group action, and it is as complicated as such a relation
 can be. Similar questions have been answered for von Neumann factors and for
@@ -23,12 +23,16 @@ relations, parametrised by the closed subsets of the Urysohn space.
 :label: thm-af-borel-complete
 
 Isomorphism of commutative AF algebras is Borel complete; hence it is a complete analytic set, and not
-Borel. So are isomorphism of AF algebras and isomorphism of dimension groups. Conversely, the classification of AF
-algebras by their ordered $K_0$-groups ({prf:ref}`thm-elliott-af`), together
+Borel. So are isomorphism of AF algebras and isomorphism of scaled dimension groups
+({prf:ref}`def-dimension-group`). Conversely, the classification of AF
+algebras by their scaled dimension groups $(K_0(A),K_0(A)_+,\Gamma(A))$ ({prf:ref}`thm-elliott-af`), together
 with the Borel computability of $K$-theory, shows that AF algebras are classifiable
 by countable structures. Thus isomorphism of AF
 algebras is Borel bireducible with isomorphism of countable graphs.
 :::
+
+The scale $\Gamma(A)$ cannot be left out. The algebras $\mathbb{C}$ and $M_2(\mathbb{C})$ have the same ordered group
+$(\mathbb{Z},\mathbb{N})$, and their scales are $\{0,1\}$ and $\{0,1,2\}$.
 
 :::{prf:theorem} Isomorphism of simple nuclear C*-algebras
 :label: thm-nuclear-turbulent
