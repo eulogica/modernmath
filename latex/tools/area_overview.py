@@ -6,11 +6,16 @@ statements, as declared with \\uses in the statements and in their proofs, and i
 the more often they do.
 
 Not every arrow is drawn, or nothing could be read: only those of at least LEAST uses, and
-for each area its strongest link, so that every area with a link has an arrow. The table under
-the drawing (dependency_table) has all of them: without it, two areas with no arrow between them
-would seem to be independent. Raise LEAST when the drawing gets crowded. The time that Graphviz takes depends on the number of areas,
+for each area its strongest link, so that every area with a link has an arrow. Raise LEAST
+when the drawing gets crowded. The time that Graphviz takes depends on the number of areas,
 not on that of the statements: the graph of all the statements, which stood on this page
 before, took it six minutes at 7,777 statements and was too wide to read.
+
+So the drawing loses links on purpose, and with them paths and cycles: from A -> B and C -> A
+with 30 uses each and B -> C with one, it leaves out B -> C and shows no cycle. The page says
+so, and the table under the drawing (dependency_table) has every pair of uses_across. The
+choice of the arrows (arrows) decides what is drawn and what the last column of the table says,
+never which rows the table has.
 """
 import collections
 import html
@@ -91,9 +96,14 @@ def dependency_table(uses, drawn, base=".."):
 
 
 def page(src, svg):
-    """The text of /latex/graph.html around the drawing `svg`, with the table of all the links."""
+    """The text of /latex/graph.html around the drawing `svg`, with the table of all the links.
+    The links to the table, past it and back to the drawing move the focus of the keyboard: their
+    targets can hold it (tabindex)."""
     uses = uses_across(src)
     drawn = arrows(uses)
+    shows = f"The graph shows every link between the areas ({count(len(uses), 'link')})." if len(drawn) == len(uses) else (
+        f"The graph shows {len(drawn):,} of the {count(len(uses), 'link')} between the areas. It can hide paths and "
+        "cycles, and two areas with no arrow between them can still use each other.")
     return (
         '<h1>Dependency graph of the areas</h1>'
         '<p>Each box is an area of ModernMath, with the number of its statements. An arrow from one '
@@ -103,20 +113,22 @@ def page(src, svg):
         'to see how often the one area uses the other.</p>'
         '<p>All the statements are in the '
         f'<a href="{layout.SITE}/depgraph/">dependency graphs by area</a> and in the '
-        f'<a href="{layout.SITE}/proof-tree/">interactive proof tree</a> of the whole encyclopaedia. '
+        f'<a href="{layout.SITE}/proof-tree/">interactive proof tree</a> of the whole encyclopaedia, '
+        f'whose data can be <a href="{layout.SITE}/proof-tree/graph.json">downloaded as JSON</a>. '
         'The tag page of a statement shows its own proof tree: all that it rests on, with the results '
         'of other works that are cited there with a precise locator.</p>'
-        f'<p>To keep the graph readable, an arrow is drawn from {LEAST} uses upwards, and for each area at '
-        f'least its strongest link: {len(drawn):,} of the {count(len(uses), "link")}. Two areas with no arrow '
-        'between them can still use each other: <a href="#area-dependencies">the table below the graph</a> '
-        'has every link. Areas that hold no statement yet are left out.</p>'
+        f'<p class="area-notice"><strong>{shows}</strong> <a href="#area-dependencies">The table below the '
+        f'graph</a> has every link. An arrow is drawn from {LEAST} uses upwards, and for each area at least for '
+        'its strongest link, in either direction (of equally strong ones, the first in the order of the areas). '
+        'Areas that hold no statement yet are left out.</p>'
         '<div class="graph-wrap areas" id="area-graph" role="region" aria-label="Graph of the areas" '
         f'tabindex="0">{svg}</div>'
-        '<h2 id="area-dependencies">All the links between the areas</h2>'
+        '<h2 id="area-dependencies" tabindex="-1">All the links between the areas</h2>'
         '<p>A statement that uses another in its text and in its proof counts once. Two areas can use each '
         'other, directly or through further areas, without any circular proof: the links are between '
-        'different statements. <a href="#area-graph">Back to the graph</a>.</p>'
-        + dependency_table(uses, drawn))
+        'different statements. <a href="#after-area-links">Skip the table</a></p>'
+        + dependency_table(uses, drawn) +
+        '<p id="after-area-links" tabindex="-1"><a href="#area-graph">Back to the graph</a></p>')
 
 
 def interactive(src):
