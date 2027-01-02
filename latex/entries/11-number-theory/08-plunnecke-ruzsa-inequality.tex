@@ -103,6 +103,7 @@ We multiply by $|A|$ and use the hypothesis of the induction and the assumption 
 
 \begin{theorem}[Triangle inequality for sums]\label{thm:ruzsa-triangle-inequality-sums}
 \uses{def:sumset}
+\earliest{\cite[(4.6), p.~287]{Ruzsa1996}, deduced from a theorem that is quoted there without a proof}
 \origin{\cite[Corollary~7.3.6]{Zhao2023}}
 Let $A$, $B$, and $C$ be finite subsets of an abelian group. Then
 \[
@@ -151,7 +152,9 @@ consists of the elements $-x$ with $x\in mB-nB$, so it has $|mB-nB|$ elements, a
 
 \begin{corollary}[Small doubling and small difference sets]\label{cor:doubling-and-difference}
 \uses{def:doubling-constant, def:sumset}
+\earliest{\cite[Theorem~4.1, (4.2), pp.~286--287]{Ruzsa1996} for item (2), deduced from a theorem that is quoted there without a proof}
 \origin{\cite[Section~2.2]{Breuillard2016}; \cite[Theorem~7.3.1]{Zhao2023}}
+\otherhypotheses{\cite[Theorem~4.1, (4.1), pp.~286--287]{Ruzsa1996}: item (1) for subsets of an abelian group}
 Let $A$ be a nonempty finite subset of a group.
 \begin{enumerate}
 \item We have $\delta(A)\leq\sigma(A)^2$.
@@ -179,17 +182,22 @@ version of the inequality for sums, and writes that Ruzsa gave a simpler
 version of the proof in 1989 and extended the inequality from sums to differences. Zhao calls the proof of Petridis a surprising
 breakthrough \cite[Remark~7.3.2]{Zhao2023}. Petridis writes that Ruzsa rediscovered the theorem of Plünnecke, and that he combined it with
 his triangle inequality. He also writes that Tao had found a purely combinatorial proof with slightly worse bounds before
-\cite[Section~1]{Petridis2012}. We have not seen the papers of Ruzsa on this inequality. Lemma~\ref{lem:plunnecke-petridis}, which is due to
-Petridis, holds in all groups. He uses it also for results on product sets in groups that are not abelian
-\cite[Theorems~1.6 and~1.7]{Petridis2012}. Tao
-gives another proof of it, which rests on the inequality of Lemma~\ref{lem:hamidoune-connectivity}~(1) \cite[Theorem~4.1]{Tao2013}.
+\cite[Section~1]{Petridis2012}. In a survey of 1996 Ruzsa quotes the theorem of Plünnecke and a version for sums with different summands
+from the paper of 1989 \cite[Theorems~2.1, 2.3, and~2.4, pp.~283--284]{Ruzsa1996}, and deduces
+Theorem~\ref{thm:ruzsa-triangle-inequality-sums} from the latter \cite[(4.6), p.~287]{Ruzsa1996}. We have not seen the paper of 1989.
+Lemma~\ref{lem:plunnecke-petridis}, which is due to Petridis, holds in all groups. He uses it also for results on product sets in groups
+that are not abelian \cite[Theorems~1.6 and~1.7]{Petridis2012}. Tao gives another proof of it, which rests on the inequality of
+Lemma~\ref{lem:hamidoune-connectivity}~(1) \cite[Theorem~4.1]{Tao2013}.
 
 Tao says that the triangle inequality was first established by Ruzsa in the commutative case, and that the argument extends easily to all
-groups \cite[Remark~3.3]{Tao2008}. The name comes from the function $d(A,B)=\log\bigl(|AB^{-1}|/\sqrt{|A|\,|B|}\bigr)$, which is called the
-Ruzsa distance. The first inequality of Theorem~\ref{thm:ruzsa-triangle-inequality} says that $d(A,C)\leq d(A,B)+d(B,C)$. The Ruzsa
+groups \cite[Remark~3.3]{Tao2008}. Ruzsa's survey of 1996 states it for commutative groups and refers for the proof to an earlier paper,
+which we have not seen \cite[Theorem~4.2, p.~287]{Ruzsa1996}. The name comes from the function
+$d(A,B)=\log\bigl(|AB^{-1}|/\sqrt{|A|\,|B|}\bigr)$, which is called the Ruzsa distance. The first inequality of
+Theorem~\ref{thm:ruzsa-triangle-inequality} says that $d(A,C)\leq d(A,B)+d(B,C)$. The Ruzsa
 distance is
 not a metric, because $d(A,A)$ is not $0$ in general \cite[Remark~7.2.3]{Zhao2023}. Breuillard uses it for the first part of
-Corollary~\ref{cor:doubling-and-difference} \cite[Section~2.2]{Breuillard2016}.
+Corollary~\ref{cor:doubling-and-difference} \cite[Section~2.2]{Breuillard2016}. For commutative groups the first two parts are in Ruzsa's
+survey, which says that Freiman and Pigaev had compared the two numbers before \cite[p.~286, with Theorem~4.1]{Ruzsa1996}.
 
 A subgroup $H$ satisfies $HH=H$. Tointon explains that a set of small doubling has an approximate version of this property, and that by
 Theorem~\ref{thm:plunnecke-ruzsa} the sets $mA$ have it too, if the group is abelian \cite[Section~3]{Tointon2020}.

@@ -572,12 +572,20 @@ double integrals in a paper of 1760–61 on the propagation of sound (p. 38 of {
 Green's essay of 1828 contains the second identity of {prf:ref}`cor-green-identities` for
 functions on a solid body. The proof is an integration by parts in the direction of each
 coordinate axis, and it goes through the first identity (Article 3, pp. 23–26 of
-{cite}`Green1828`).
+{cite}`Green1828`). Katz's history of these theorems reports that Ostrogradsky stated and proved
+the divergence theorem in a paper that was presented in Paris in 1826 and remained unpublished,
+and that a later version appeared in St Petersburg in 1831. By the same history the formulas of
+Gauss are special cases, Poisson published the theorem in 1829, and Green did not draw it from the
+identity (pp. 147–149 of {cite}`Katz1979`). The theorem in the plane that is named after Green is
+not in the essay. Katz finds it in a note of Cauchy of 1846, without a proof, and with a proof in
+the dissertation of Riemann of 1851 (p. 149 of {cite}`Katz1979`).
 
 The proof of the theorem on the curl was a question in the examination paper that Stokes set for
 the Smith's Prize in February 1854 (p. 320 of {cite}`Stokes1905`). A note of the editor
 says that Maxwell traced the theorem to this paper, and that Lord Kelvin had stated it in a letter
-of 1850 (pp. 320–321 of {cite}`Stokes1905`). Kellogg's book of 1929 contains proofs of the divergence theorem for bodies
+of 1850 (pp. 320–321 of {cite}`Stokes1905`). Katz writes that the first published proof seems to
+be that of Hankel of 1861, for a surface that is given by a function $x_3=g(x_1,x_2)$ (p. 150 of
+{cite}`Katz1979`). Kellogg's book of 1929 contains proofs of the divergence theorem for bodies
 whose surface consists of finitely many smooth pieces and of Stokes' theorem for surfaces of this
 kind (Chapter IV, pp. 85–121 of {cite}`Kellogg1929`). Rudin deduces the theorems of Green and
 Stokes and the divergence theorem from the general theorem of Stokes for differential forms on

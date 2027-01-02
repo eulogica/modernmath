@@ -1026,12 +1026,16 @@ Let $G$ be a finite group, and let $k$ be a field in which the order of $G$ is i
 
 % history
 
-The axioms of Mackey functors were first formulated in the early 1970s by Dress {cite:p}`Dress1973` and by Green {cite:p}`Green1971`, as
-Webb reports in his survey (Section 1 of {cite}`Webb2000`). Earlier notions were the Frobenius functors of representation theory and
-Bredon's coefficient systems from 1967 {cite:p}`Bredon1967`, (p. 513 of {cite}`BarnesHillKedziorek2026`). The approach by functors on a
-category that is constructed from the finite $G$-sets is due to Lindner {cite:p}`Lindner1976`, (Section 2 of {cite}`Webb2000`). The orbit
-category, whose contravariant functors are the coefficient systems, is described for compact Lie groups in the book of tom Dieck of 1987
-(Chapter I, (10.1), p. 72 of {cite}`tomDieck1987`).
+The axioms of Mackey functors were first formulated in the early 1970s by Dress and by Green, as Webb reports in his survey (Section 1 of
+{cite}`Webb2000`). Green's paper of 1971 has the families of modules for the subgroups of $G$ with restrictions, transfers, and
+conjugations. They are called $G$-functors there, and the modules are algebras, whose multiplication may be zero (Section 1.3, pp. 43–44
+of {cite}`Green1971`). Dress gave the definition by a pair of functors on the finite $G$-sets in 1973, under the name of Mackey functor
+(Section 2, p. 193, and Section 4, p. 201 of {cite}`Dress1973`). The same paper shows that the two notions agree (Proposition 5.1, p. 209
+of {cite}`Dress1973`), which is the case of the complete transfer system in {prf:ref}`prop-mackey-functors-in-terms-of-subgroups`. Earlier
+notions were the Frobenius functors of representation theory and Bredon's coefficient systems from 1967 {cite:p}`Bredon1967`, (p. 513 of
+{cite}`BarnesHillKedziorek2026`). The approach by functors on a category that is constructed from the finite $G$-sets is due to Lindner
+{cite:p}`Lindner1976`, (Section 2 of {cite}`Webb2000`). The orbit category, whose contravariant functors are the coefficient systems, is
+described for compact Lie groups in the book of tom Dieck of 1987 (Chapter I, (10.1), p. 72 of {cite}`tomDieck1987`).
 
 Thévenaz and Webb proved in 1990 that every Mackey functor for $G$ over a field is a direct sum of simple Mackey functors if the order of
 $G$ is invertible in the field (Theorem 9.1 of {cite}`ThevenazWebb1990`). The same paper contains the example of the fixed points of a

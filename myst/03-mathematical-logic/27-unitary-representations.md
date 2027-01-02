@@ -66,8 +66,11 @@ by countable structures
 Hjorth calls the representation theory of infinite groups the area in which the division into
 smooth and non-smooth classification problems received perhaps its first clear formulation
 (Section 1.1 of {cite}`Hjorth2000`). The quotient Borel structure on the set of irreducible
-representations up to unitary equivalence is named after Mackey, who introduced it in 1957
-({cite}`Mackey1957`; see p. 51 of {cite}`Effros1965`). In 1960 Dixmier gave the representations
+representations up to unitary equivalence is named after Mackey, who introduced it in 1957, for
+separable Banach $*$-algebras and for separable locally compact groups (pp. 149 and 154 of
+{cite}`Mackey1957`; p. 51 of {cite}`Effros1965`). The paper proves that the structure for a group
+is the one that comes from its algebra of integrable functions (Theorem 9.1 and its corollary, p.
+155 of {cite}`Mackey1957`). In 1960 Dixmier gave the representations
 of a separable $C^*$-algebra on a fixed separable Hilbert space the topology of pointwise
 convergence, and showed that they and the irreducible ones among them form Polish spaces, on
 which the unitary group acts by homeomorphisms with unitary equivalence as its orbit equivalence

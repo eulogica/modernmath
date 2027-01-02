@@ -87,9 +87,10 @@ equivalent to the topological Vaught conjecture for $S_\infty$
 \uses{def:infinitary-logic}
 \earliest{\cite[\S1, p.~15]{Morley1970} for countable fragments, which are called \emph{regular}
   sets of formulas there}
-\earliest{\cite[\S1.1, p.~336]{Sami1994} for the topology $t_F$}
-\origin{\cite[Chapter~III, Definition~2.1, p.~84]{Barwise1975} for fragments, also in
-  languages with function symbols and with conjunctions of arbitrary sets;
+\earliest{\cite[\S3, p.~196]{Miller1978} for the topology $t_F$}
+\origin{\cite[Chapter~III, Definition~2.1, p.~84]{Barwise1975} for fragments, also in languages
+  with function symbols and with conjunctions of arbitrary sets; \cite[\S1.1, p.~336]{Sami1994}
+  for the topology;
   \cite[Definitions~11.2.3 and~11.2.4, p.~253, Definition~11.3.1, pp.~256--257, and
   Definition~11.4.3, p.~264]{Gao2009}}
 \othermeaning{\cite[p.~336]{Sami1994}: a \emph{fragment} contains the atomic formulas and is closed
@@ -109,9 +110,12 @@ formulas, so $t_F$ is finer than it.
 
 \begin{theorem}\label{thm:fragment-topology}
 \uses{def:fragment, lem:join-polish-topologies}
-\earliest{\cite[\S1.1, p.~336, and \S4.2, pp.~345--346]{Sami1994} for the claim of item~(1) that
-  $t_F$ is Polish, also for more general fragments}
-\origin{\cite[Theorems~11.4.1 and~11.4.2, and Corollary~11.4.4, pp.~263--265]{Gao2009}}
+\earliest{\cite[\S3, p.~196]{Miller1978} for item~(1), and \cite[\S3, p.~197]{Miller1978} for
+  items~(2) and~(3), as immediate observations, where item~(2) is put another way: the closure of
+  the isomorphism class of $M$ is the set of the models of $\mathrm{Th}_F(M)$}
+\origin{\cite[\S1.1, p.~336, and \S4.2, pp.~345--346]{Sami1994} for the claim of item~(1) that
+  $t_F$ is Polish, also for more general fragments; \cite[Theorems~11.4.1 and~11.4.2, and
+  Corollary~11.4.4, pp.~263--265]{Gao2009}}
 Let $F$ be a countable fragment of $L_{\omega_1\omega}$.
 \begin{enumerate}
 \item The sets $\mathrm{Mod}(\varphi,a)$, $\varphi\in F$, form a clopen base of
@@ -140,6 +144,9 @@ $F$-atomic models of the same complete $F$-theory are isomorphic.
 
 \begin{theorem}[Atomic models and $G_\delta$ isomorphism classes]\label{thm:miller-suzuki}
 \uses{def:atomic-model, thm:fragment-topology, thm:effros}
+\earliest{\cite[Proposition~3.1, p.~197]{Miller1978} for the claim that $M$ is $F$-atomic if its
+  class is $G_\delta$, with the remark that the arguments of Suzuki give the converse for every
+  $F$}
 \origin{\cite[Theorem~11.5.7, pp.~269--271]{Gao2009}}
 \otherhypotheses{\cite[Theorems~2 and~3, pp.~91--92]{Suzuki1970} for the first-order formulas in
   place of $F$, in the form that in the space of the models of a complete theory the orbit of a
@@ -199,10 +206,14 @@ countable atomic models of a complete theory are isomorphic, which Vaught says t
 earlier \cite[Theorem~3.2]{Vaught1961}. Suzuki proved in 1970 that, among the countable models of a complete
 first-order theory, the orbit of a prime model is a comeagre $G_\delta$ set and every other orbit is meagre
 \cite[Theorems~2 and~3]{Suzuki1970}. D.~E.~Miller studied invariant Borel classes in the topologies given by
-countable fragments in 1978 \cite{Miller1978}. Hjorth and Kechris credit Theorem~\ref{thm:miller-suzuki} to
-both, and part~(3) of Theorem~\ref{thm:fragment-topology} to Miller \cite[pp.~236--238]{HjorthKechris1996}.
-In 1996 they deduced from these results the characterisation of smooth isomorphism relations in
-Theorem~\ref{thm:smooth-isomorphism} \cite[Proposition~4.2]{HjorthKechris1996}, with the remark that it is
+countable fragments in 1978. The paper shows that these topologies are Polish, and has
+Theorem~\ref{thm:fragment-topology}(3) \cite[pp.~196--197, (23)]{Miller1978}. It proves that the models
+whose isomorphism class is $G_\delta$ are atomic, and observes that the arguments of Suzuki work for every
+countable fragment \cite[Proposition~3.1, p.~197]{Miller1978}. Hjorth and Kechris credit
+Theorem~\ref{thm:miller-suzuki} to both, and part~(3) of Theorem~\ref{thm:fragment-topology} to Miller
+\cite[pp.~236--238]{HjorthKechris1996}. In 1996 they deduced from these results the characterisation of
+smooth isomorphism relations in Theorem~\ref{thm:smooth-isomorphism}
+\cite[Proposition~4.2]{HjorthKechris1996}, with the remark that it is
 implicit in earlier work. That every Borel action of $S_\infty$ is, up to Borel isomorphism, isomorphism on
 the models of an $L_{\omega_1\omega}$ sentence was proved by Becker and Kechris \cite{BeckerKechris1996}.
 

@@ -189,8 +189,10 @@ C*-algebras: Effros applied in 1965 a lemma of Dixmier to closed orbits (p. 49 o
 75 of {cite}`Arveson1976`). In 1965 Kuratowski and Ryll-Nardzewski proved a general theorem on
 Borel selectors for maps whose values are closed sets {cite:p}`KuratowskiRyllNardzewski1965`,
 which is Theorem 5.2.1 in the book of Srivastava (p. 189 of {cite}`Srivastava1998`).
-{prf:ref}`prop-closed-classes-selector` is of this kind, and Srivastava extended the statement
-in 1979 to classes that are $G_\delta$ {cite:p}`Srivastava1979`; a proof is also in the book
+{prf:ref}`prop-closed-classes-selector` is of this kind, and Srivastava extended the statement in
+1979 to classes that are $G_\delta$ (Theorem 5.1, p. 291 of {cite}`Srivastava1979`). This answered
+a question of Kallman and Mauldin, who had proved it for classes that are both $F_\sigma$ and
+$G_\delta$ (pp. 283 and 291 of {cite}`Srivastava1979`); a proof is also in the book
 (Theorem 5.9.2, pp. 213–214 of {cite}`Srivastava1998`).
 
 For group actions, special cases of {prf:ref}`cor-burgess-selector` had been known and used in

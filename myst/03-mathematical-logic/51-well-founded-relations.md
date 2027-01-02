@@ -776,11 +776,13 @@ to a common one (Theorem 1, p. 479 of {cite}`ChurchRosser1936`). In a paper of 1
 treated theories in which equivalence is defined by combinatorial moves, without reference to a
 particular calculus {cite:p}`Newman1942`. It contains {prf:ref}`lem-newman-diamond` (Theorem 3,
 p. 226 of {cite}`Newman1942`) and the special case of {prf:ref}`thm-church-rosser` in which
-$b\to^{=}d$ and $c\to^{=}d$ (Theorem 1 and Corollary 1.1, p. 225 of {cite}`Newman1942`). Huet
-showed in 1980 that the slightly weaker hypothesis of {prf:ref}`thm-church-rosser` suffices, in
-a study of confluence for the rewriting of terms (Lemma 2.5, p. 801 of {cite}`Huet1980`). Huet
-remarks that this is also a consequence of a lemma on relations that commute, in a paper of Rosen
-from 1973 ({cite}`Rosen1973`; p. 802 of {cite}`Huet1980`).
+$b\to^{=}d$ and $c\to^{=}d$ (Theorem 1 and Corollary 1.1, p. 225 of {cite}`Newman1942`). That
+the slightly weaker hypothesis of {prf:ref}`thm-church-rosser` suffices is contained in a lemma
+on two relations that commute, in a paper of Rosen from 1973 (Lemma 3.6, pp. 164–166 of
+{cite}`Rosen1973`). Rosen writes that the lemma was also found, independently, by Hindley (p.
+166 of {cite}`Rosen1973`). Huet stated and proved it for one relation in 1980, in a study of
+confluence for the rewriting of terms (Lemma 2.5, p. 801 of {cite}`Huet1980`), and remarks that
+it is a consequence of the lemma of Rosen (p. 802 of {cite}`Huet1980`).
 
 The multiset ordering was introduced by Dershowitz and Manna in 1979 as a means to prove that
 programs terminate. They showed that it is well-founded if and only if the given ordering is
