@@ -1238,10 +1238,13 @@ way upstream").
   `latex/tools/area_overview.py`: a box for each area that holds statements, which opens
   its graph at `/depgraph/<area>/`, and an arrow from an area to one that uses its
   statements, if it does so at least 25 times (`LEAST`) or if this is the strongest link of
-  one of the two. Most links have no arrow, so a missing one does not show that two areas are
-  independent: the table under the drawing has every link, how often it is used and whether
-  its arrow is shown. The page does not draw the statements themselves: Graphviz needed six
-  minutes for 7,777 of them, more with every page, and the drawing was too wide to read.
+  one of the two. Most links have no arrow, **on purpose**, so the drawing also hides paths
+  and cycles, and a missing arrow does not show that two areas are independent. The table
+  under it, plain HTML that needs no script, must therefore always have every pair of areas
+  of `uses_across`, once, with its number of uses: the choice of the arrows (`arrows`)
+  decides what is drawn and what the column "Arrow shown" says, never which rows the table
+  has. The page does not draw the statements themselves: Graphviz needed six minutes for
+  7,777 of them, more with every page, and the drawing was too wide to read.
 * The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the
   `\uses` lists, the flags, the formal links and, when they are there, the ledger
   (`formal/ledger.json`) and the certificates. Each statement lies farther from the

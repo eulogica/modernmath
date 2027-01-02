@@ -192,6 +192,9 @@ read from the <code>uses</code> lists of the LaTeX sources and rebuilt on every 
 implied by other links are removed, and a statement's own dependencies are told apart from
 those of its proof.{vault} The <a href="../atlas/">atlas</a> draws the statements of every
 area on one map.</p>
+<p>How often one area uses another is in the <a href="../latex/graph.html#area-dependencies">table
+of all the links between the areas</a>, under the simplified <a href="../latex/graph.html">dependency
+graph of the areas</a>.</p>
 <p>Around a statement, the graph of its area shows both what it rests on and what rests on it,
 within the area. The proof tree of a statement looks only down, but goes all the way: it is the
 part of the dependency graph that lies below the statement, followed into every area, with the

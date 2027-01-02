@@ -117,8 +117,10 @@ h1>.tag-badge{display:table;margin:.7em 0 .2em;font-size:.4em;white-space:normal
 .graph-wrap svg{display:block;margin:auto;max-width:none;height:auto}
 /* The graph of the areas shrinks to the width of the page while it can be read, then scrolls. */
 .graph-wrap.areas svg{max-width:100%;min-width:60em}
-/* The table of all the links between the areas, under their graph. */
-.area-links{overflow:auto;max-height:80vh;border:1px solid #e3e3e3}
+.area-notice{background:#fdf6e3;border-left:4px solid #9a6700;padding:.6em .9em}
+/* The table of all the links between the areas, under their graph. The padding keeps a link that
+   takes the focus from under the row of headers. */
+.area-links{overflow:auto;max-height:80vh;scroll-padding-top:5em;border:1px solid #e3e3e3}
 .area-links table{border-collapse:collapse;width:100%;margin:0;font-size:.95em}
 .area-links caption{text-align:left;padding:.5em .6em}
 .area-links th,.area-links td{text-align:left;vertical-align:top;font-size:1em;font-weight:400;padding:.35em .6em;border-bottom:1px solid #e3e3e3}
@@ -126,6 +128,7 @@ h1>.tag-badge{display:table;margin:.7em 0 .2em;font-size:.4em;white-space:normal
 .area-links thead th:nth-child(3),.area-links td:nth-child(3){text-align:right;font-variant-numeric:tabular-nums}
 @media (max-width:480px){.area-links table{font-size:.85em}.area-links th,.area-links td{padding:.35em .3em}}
 .graph-wrap:focus-visible,.area-links:focus-visible{outline:3px solid #2e4a6b;outline-offset:2px}
+.graph-wrap.areas a:focus-visible,.area-links a:focus-visible{outline:2px solid #2e4a6b;outline-offset:2px}
 @media print{.area-links{max-height:none;overflow:visible}}
 div.content-wrapper.wide{max-width:100%}
 .graph-legend span{display:inline-block;margin-right:1.2em}
