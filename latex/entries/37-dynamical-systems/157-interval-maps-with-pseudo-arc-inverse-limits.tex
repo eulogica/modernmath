@@ -169,6 +169,7 @@ There are crooked maps that are $0$-attracted. They arise from a map whose graph
 \begin{theorem}[Crooked maps below the diagonal]\label{thm:crooked-map-below-diagonal}
 \uses{def:crooked-interval-map, def:map-below-diagonal}
 \earliest{\cite[Lemmas~1 and~2, pp.~421--425]{Henderson1964} for item (1), as the existence of a continuous map $f$ with $f(x)\le x^2$ for all $x$ whose inverse limit is the pseudo-arc}
+\flawed{\cite[Theorem, p.~421]{Henderson1964}: the map is asserted to be infinitely differentiable on $[0,1]$, by a reference to methods that round off corners. This is impossible. Let $f\colon[0,1]\to[0,1]$ be a continuously differentiable map with $f(x)\le x$ for all $x$, and let $m$ be its largest fixed point. If $m=0$, then the inverse limit is a point. If $m>0$, then $f'(m)\ge1$, so that $f$ is injective on an interval $[r,m]$ with $r<m$, and the inverse limit contains an arc. So it is not a pseudo-arc (noted by ModernMath; the result is true for a continuous map)}
 \begin{enumerate}
 \item There is a crooked $0$-attracted interval map.
 \item Let $0<c<1$, and let $g\colon[0,c]\to[0,1)$ be a continuous map with $g(0)=0$ and $g(x)<x$ for $0<x\le c$. There is a crooked $0$-attracted interval map $f$ with $f(x)=g(x)$ for $0\le x\le c$ such that for every $r\in(c,1)$ the interval $[c,r]$ is a union of finitely many intervals on which $f$ is affine. In particular there is such a map with $f(x)=x/2$ for $0\le x\le\frac12$.
@@ -675,6 +676,7 @@ Let $\Phi\colon\mathbb{R}^2\to\mathbb{R}^2$ be a homeomorphism. A \emph{global a
 \earliest{\cite[pp.~524--525]{BargeMartin1990} (as a sketch)}
 \origin{see also \cite[Theorem~3.1(a) and Section~4.1]{BoylandCarvalhoHall2013}, for the interior of a disc, with the weaker condition that the $\omega$-limit sets of its points lie in the attractor}
 \otherhypotheses{\cite[Theorem~B, p.~24, with a sketch of the proof on pp.~38--39]{Misiurewicz1985} for the map $t\mapsto1-|2t-1|$, with an attractor that attracts a neighbourhood, and not necessarily every compact set; \cite[Theorem~A, p.~2, with the proof on pp.~2--22]{Szczechla1989} for the piecewise monotone maps for which no nondegenerate interval is mapped injectively by all iterates, and whose turning points have finite orbits and are never mapped to turning points, with a continuously differentiable diffeomorphism and an attractor in the same weaker sense, on which the map need not be topologically transitive (a quasiattractor there)}
+\flawed{\cite[pp.~524--525]{BargeMartin1990}: the proof uses the composite of a homeomorphism $h$ of a square $B_3$, which is prescribed only on the interval $I$ and outside a smaller square $B_2$, and of a map $G_1$ whose iterates send every interior point of $B_3$ into $I$. The iterates of the composite need not do so: for every such $G_1$ one can choose $h$ such that the composite has a fixed point in the interior of $B_3$ outside $I$ (noted by ModernMath; the result is true, and the proof is correct if $G_1$ maps $B_2$ onto $I$, and not onto the square $B_1$ as in its condition (5))}
 For every interval map $f$ the shift $\sigma_f\colon X_f\to X_f$ has a planar realisation.
 \end{theorem}
 
