@@ -192,16 +192,16 @@
       The homeomorphisms of a compact metrizable space form a Polish group. For the
       [pseudo-arc](22-topological-groups/34-homeomorphism-group-of-the-pseudo-arc) this group
       has no closed normal subgroups other than the trivial one and itself, and
-      [two elements](22-topological-groups/35-generators-of-the-homeomorphism-group-of-the-pseudo-arc)
+      [two elements](22-topological-groups/35-generators-of-the-pseudo-arc-homeomorphism-group)
       generate a dense subgroup. The
       [stabiliser of a point](22-topological-groups/36-point-stabilisers-of-the-pseudo-arc)
       acts on the subcontinua that contain the point, and this action gives all increasing
       homeomorphisms of an interval. The stabiliser has many
-      [normal subgroups](22-topological-groups/37-normal-subgroups-of-point-stabilisers-of-the-pseudo-arc)
+      [normal subgroups](22-topological-groups/37-normal-subgroups-of-pseudo-arc-point-stabilisers)
       that are not closed, which also appear as groups of
       [germs](22-topological-groups/38-germs-of-homeomorphisms-of-the-pseudo-arc). As an
       abstract group it
-      [determines](22-topological-groups/39-reconstruction-of-the-pseudo-arc-from-point-stabilisers)
+      [determines](22-topological-groups/39-reconstruction-of-the-pseudo-arc)
       the pseudo-arc and the point.
     - >-
       This sub-area is for actions of groups and pseudogroups, measurable actions, homogeneous
