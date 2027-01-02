@@ -136,7 +136,9 @@ stem	primary	secondary	note
 05-combinatorics/13-eulerian-trails	05C45		
 05-combinatorics/14-trees-and-forests	05C05		
 05-combinatorics/15-distance-in-graphs	05C12	05C38	the girth and the diameter (05C38)
+05-combinatorics/65-vertex-connectivity	05C40	05C38	paths between two vertices and cycles through given vertices (05C38)
 05-combinatorics/16-cliques-and-independent-sets	05C69		
+05-combinatorics/66-hamiltonian-graphs	05C45	05C38 05C07	paths and cycles (05C38), conditions on the degrees (05C07)
 05-combinatorics/17-graph-colourings	05C15	05C38	the chromatic number of paths and cycles (05C38)
 05-combinatorics/18-matchings-and-tutte-theorem	05C70	05C38	alternating cycles (05C38)
 05-combinatorics/19-turan-theorem	05C35	05C07	a bound for the minimum degree (05C07)
