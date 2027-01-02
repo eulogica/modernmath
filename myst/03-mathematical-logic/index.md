@@ -15,7 +15,8 @@ had a tag keep it.
 * [03Axx Philosophical aspects of logic and foundations](https://modernmath.com/msc/03Axx/):
   the philosophical and critical aspects of logic and foundations, and logic in the
   philosophy of science.
-* [03Bxx General logic](https://modernmath.com/msc/03Bxx/): intuitionistic
+* [03Bxx General logic](https://modernmath.com/msc/03Bxx/): classical
+  propositional logic with its completeness and compactness theorems, and intuitionistic
   propositional logic, its completeness for Heyting algebras, its decidability, and its relation to
   classical propositional logic.
 * [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): first-order structures and

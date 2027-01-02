@@ -4,6 +4,7 @@
 # and a note on the choice. Every entry has exactly one line, in document order;
 # msc/tools/msc.py check fails otherwise. Codes are five-character subjects of MSC2020.
 stem	primary	secondary	note
+03-mathematical-logic/98-propositional-logic	03B05	03F03 06E30	Derivations (03F03); functions of truth values (06E30)
 03-mathematical-logic/94-intuitionistic-propositional-logic	03B20	03G25 06D20	
 03-mathematical-logic/35-first-order-structures	03C07	03C05 08A05	
 03-mathematical-logic/36-first-order-formulas	03C07	03B10	
@@ -236,9 +237,11 @@ stem	primary	secondary	note
 12-field-theory/12-p-adic-numbers	12J25	11S80	arithmetic of the field of p-adic numbers (11S80)
 12-field-theory/13-henselian-rings	12J10	13J15 11S05 12J25	Henselian local rings (13J15); equations over the p-adic numbers (11S05)
 12-field-theory/14-transcendence-degree	12F20		
+13-commutative-algebra/22-commutative-rings-and-quotient-rings	13A15	13B02	quadratic extensions of a ring (13B02)
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
 13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
 13-commutative-algebra/16-graded-rings-and-modules	13A02	13A30 13E05	Rees algebras and associated graded rings (13A30); Noetherian graded rings (13E05)
+13-commutative-algebra/23-polynomials-in-one-variable	13B25	12E05 12D10	polynomials over fields (12E05); zeros of real polynomials (12D10)
 13-commutative-algebra/03-integral-extensions	13B21	13B22	integral closure (13B22)
 13-commutative-algebra/19-normal-domains	13B22	13F05 13G05	discrete valuation rings and Krull domains (13F05); integral domains (13G05)
 13-commutative-algebra/09-adic-completion	13B35		adic completion of rings and modules
@@ -253,6 +256,7 @@ stem	primary	secondary	note
 13-commutative-algebra/101-local-cohomology	13D45	13C15 18G15	power torsion, regular sequences (13C15), and Ext modules (18G15)
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/15-modules-of-finite-length	13E10	16D60 16P20 16D70	simple modules (16D60); chain conditions for modules (16P20); direct sum decompositions (16D70)
+13-commutative-algebra/24-euclidean-domains	13F07	11A05 11R11 11D09	the Euclidean algorithm (11A05); quadratic integers (11R11); Pythagorean triples and prime numbers as norms (11D09)
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/13-unique-factorisation-domains	13F15	13A05	divisibility and greatest common divisors (13A05)
 13-commutative-algebra/12-modules-over-principal-ideal-domains	13F10	13C10 15A21 20K25	projective and free modules (13C10); canonical forms (15A21); direct sums of abelian groups (20K25)
@@ -279,6 +283,7 @@ stem	primary	secondary	note
 15-linear-algebra/24-gershgorin-circle-theorem	15A42	15A18 15B48	eigenvalues (15A18); matrices with a positivity condition (15B48)
 15-linear-algebra/29-hessenberg-matrices-and-determinants	15A15	15A18 65F40 68W30	characteristic polynomials (15A18); numerical computation of determinants (65F40); algebraic algorithms (68W30)
 15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
+15-linear-algebra/42-cyclic-vectors-and-jordan-forms	15A21	15A20 15A27	Jordan forms (15A20); endomorphisms that commute with a given one (15A27)
 15-linear-algebra/33-power-bounded-matrices	15A60	39A06 65F35	linear recurrences (39A06); norms and condition numbers in numerical linear algebra (65F35)
 15-linear-algebra/34-eigenvalue-inequalities	15A42	15A18	eigenvalues (15A18)
 15-linear-algebra/36-singular-value-decomposition	15A18	15A23 65F55	matrix factorisations (15A23); low-rank approximation and singular value decomposition in numerical linear algebra (65F55)

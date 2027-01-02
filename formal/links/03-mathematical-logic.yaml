@@ -7378,3 +7378,172 @@ ex:recursion:
       (3). Nat.fib is defined as in part (3), by the iterates of the map that sends (x, y) to (y, x + y),
       applied to (0, 1). The estimate uₙ < 2ⁿ was not found in Mathlib at this commit.
     checked: 2027-01-02
+
+
+# 98-propositional-logic
+
+def:formulas-over-a-set-of-variables:
+  - decl: TauCeti.Propositional.PropForm
+    match: partial
+    source: tauceti
+    note: >-
+      Formulas over an arbitrary type of variables, as an inductive type, with the connectives ¬,
+      ∧, and ∨ and with two constants for true and false. There is no connective →, and no
+      sequence of symbols, so that unique reading is part of the definition.
+    checked: 2027-01-02
+
+def:truth-assignment:
+  - decl: [TauCeti.Propositional.PropForm.eval, TauCeti.Propositional.PropForm.Satisfiable,
+      TauCeti.Propositional.PropForm.Equivalent, TauCeti.Propositional.Entails]
+    match: partial
+    source: tauceti
+    note: >-
+      The value of a formula at a truth assignment with values in Bool, satisfiable formulas, and
+      equivalent formulas, for the formulas with the connectives ¬, ∧, and ∨ and two constants.
+      Consequences are defined only for clauses, by the last declaration.
+    checked: 2027-01-02
+  - decl: [FirstOrder.Language.BoundedFormula.PropRealize,
+      FirstOrder.Language.BoundedFormula.IsTautology]
+    match: related
+    source: tauceti
+    note: >-
+      Truth assignments and tautologies for first-order formulas, in which the atomic formulas and
+      the formulas that begin with a quantifier play the part of the variables.
+    checked: 2027-01-02
+  - decl: [Sat.Fmla, Sat.Valuation, Sat.Valuation.satisfies_fmla, Sat.Fmla.proof]
+    match: related
+    note: >-
+      Formulas in conjunctive normal form, as lists of clauses, with the variables numbered by the
+      natural numbers, and valuations with values in Prop. By the last declaration a clause is a
+      consequence of a formula if every valuation that satisfies the formula satisfies the clause.
+      They serve a tactic that reads the certificates of satisfiability solvers.
+    checked: 2027-01-02
+
+prop:truth-tables:
+  - decl: [TauCeti.Propositional.PropForm.eval_congr,
+      TauCeti.Propositional.entails_iff_not_satisfiable_union]
+    match: partial
+    source: tauceti
+    note: >-
+      The first declaration is the first sentence of (1), for the formulas with the connectives ¬,
+      ∧, and ∨ and two constants. The second is (2) for a set of clauses and a clause C, where the
+      negation of C is replaced by the negations of the literals of C.
+    checked: 2027-01-02
+  - decl: FirstOrder.Language.Theory.models_iff_not_satisfiable
+    match: related
+    note: >-
+      The statement (2) in first-order logic: a sentence φ holds in all models of the theory T if
+      and only if T together with ¬φ has no model.
+    checked: 2027-01-02
+
+prop:laws-of-propositional-logic:
+  - decl: [FirstOrder.Language.BoundedFormula.iff_not_not,
+      FirstOrder.Language.BoundedFormula.imp_iff_not_sup,
+      FirstOrder.Language.BoundedFormula.sup_iff_not_inf_not,
+      FirstOrder.Language.BoundedFormula.inf_iff_not_sup_not,
+      FirstOrder.Language.Theory.Iff.not, FirstOrder.Language.Theory.Iff.imp]
+    match: related
+    note: >-
+      Laws for first-order formulas that are equivalent modulo a theory. The first four are φ ≡
+      ¬¬φ, φ→ψ ≡ ¬φ∨ψ, φ∨ψ ≡ ¬(¬φ∧¬ψ), and φ∧ψ ≡ ¬(¬φ∨¬ψ), as in (2), and the last two are the
+      first sentence of (3) for ¬ and →.
+    checked: 2027-01-02
+  - decl: [compl_compl, Set.compl_inter, Set.compl_union, Set.inter_union_distrib_left,
+      Set.union_inter_distrib_left]
+    match: related
+    note: >-
+      The law of the double complement, the laws of De Morgan, and the distributive laws for the
+      subsets of a set. Applied to the sets M(α) of (1), they give the laws of (2) without →. The
+      Boolean algebra in (4) was not found in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [FirstOrder.Language.Theory.Iff.inf, FirstOrder.Language.Theory.Iff.sup]
+    match: related
+    source: tauceti
+    note: >-
+      The first sentence of (3) for ∧ and ∨, again for first-order formulas modulo a theory.
+    checked: 2027-01-02
+
+thm:truth-functions-and-normal-forms:
+  - decl: [TauCeti.Propositional.PropForm.equivalent_nnf, TauCeti.Propositional.PropForm.isNNF_nnf]
+    match: related
+    source: tauceti
+    note: >-
+      Every formula is equivalent to one in which ¬ stands only in front of variables. This is the
+      first step of the computation of normal forms by the laws; the disjunctive and the
+      conjunctive normal form are not treated.
+    checked: 2027-01-02
+
+thm:complete-sets-of-connectives:
+  - decl: [FirstOrder.Language.BoundedFormula.IsQF.induction_on_inf_not,
+      FirstOrder.Language.BoundedFormula.IsQF.induction_on_sup_not]
+    match: related
+    note: >-
+      The idea of (1) for ∧ and for ∨, for first-order formulas without quantifiers and as a
+      principle of induction. Let a property hold for ⊥ and the atomic formulas, let it pass to ¬φ
+      and to φ∧ψ (or to ¬φ and to φ∨ψ), and let equivalent formulas either both have it or both not
+      have it. Then all formulas without quantifiers have it. The statements (2) and (3) were not
+      found in Mathlib at this commit.
+    checked: 2027-01-02
+
+def:natural-deduction:
+  - decl: TauCeti.SequentCalculus.LKDerivation
+    match: related
+    source: tauceti
+    note: >-
+      Another calculus: derivations in Gentzen's sequent calculus for first-order logic. A sequent
+      has finite sets of formulas on both sides, and there are rules for ⊥, →, and the quantifier
+      ∀; the other connectives are abbreviations. Natural deduction was not found in Mathlib or Tau
+      Ceti at these commits.
+    checked: 2027-01-02
+
+thm:soundness-of-propositional-logic:
+  - decl: [TauCeti.SequentCalculus.LKDerivation.sound, TauCeti.Propositional.Derivable.entails]
+    match: related
+    source: tauceti
+    note: >-
+      Soundness of two other calculi. The first declaration is for a sequent calculus of
+      first-order logic: where all formulas on the left side of a derivable sequent are true, one
+      on the right side is true. The second is for the resolution rule: a clause derivable from a
+      set of clauses is a consequence of it. The calculus of the page was not found in Mathlib or
+      Tau Ceti at these commits.
+    checked: 2027-01-02
+
+lem:maximal-consistent-sets-of-formulas:
+  - decl: [FirstOrder.Language.Theory.IsMaximal, FirstOrder.Language.completeTheory.isMaximal,
+      FirstOrder.Language.Theory.CompleteType.setOfPred_subset_eq_empty_iff]
+    match: related
+    note: >-
+      The same notions in first-order logic, with satisfiable in place of consistent. A theory is
+      maximal if it is satisfiable and contains every sentence or its negation. The theory of a
+      structure is maximal, as Δ_v is in (2). By the last declaration a set of sentences is
+      contained in a maximal one, together with a given theory T, if and only if it is satisfiable
+      together with T; compare (1).
+    checked: 2027-01-02
+
+thm:compactness-of-propositional-logic:
+  - decl: [TauCeti.Propositional.satisfiable_iff_forall_finset,
+      TauCeti.Propositional.entails_iff_exists_finset]
+    match: partial
+    source: tauceti
+    note: >-
+      Both parts for sets of clauses, that is, of disjunctions of literals, over an arbitrary type
+      of variables, and for a clause as the consequence. The proof uses the compact space of truth
+      assignments, as the second proof on the page does. Since every formula is equivalent to a
+      conjunction of clauses, part (1) follows for all formulas.
+    checked: 2027-01-02
+  - decl: [FirstOrder.Language.Theory.isSatisfiable_iff_isFinitelySatisfiable,
+      FirstOrder.Language.Theory.models_iff_finset_models]
+    match: related
+    note: >-
+      The compactness theorem of first-order logic. The propositional theorem is the case of a
+      language with relation symbols of arity 0 only and of sentences without quantifiers and
+      equations; this translation was not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+cor:extension-to-a-total-order:
+  - decl: extend_partialOrder
+    match: same
+    note: >-
+      The proof uses Zorn's lemma, not the compactness theorem. The last sentence, on total orders
+      of an arbitrary set, is the case of the relation of equality.
+    checked: 2027-01-02
