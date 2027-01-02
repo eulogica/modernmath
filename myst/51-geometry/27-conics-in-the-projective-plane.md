@@ -746,7 +746,7 @@ with the sign $+$ for $e<1$ and the sign $-$ for $e>1$ in both cases. So $F$ is 
 The focal distances of an ellipse and of a hyperbola are treated in the third book of the *Conics* of Apollonius, in the propositions 51
 and 52, which are Proposition 73 of Heath's edition (p. 118 of {cite}`ApolloniusHeath1896`). According to the introduction of this edition,
 the names parabola, ellipse, and hyperbola are attributed to Apollonius (p. lxxix of {cite}`ApolloniusHeath1896`), and a lemma of Pappus on
-the *Surface-loci* of Euclid contains {prf:ref}`thm-foci-of-conics`(4) (pp. xxxvii–xxxviii of {cite}`ApolloniusHeath1896`).
+the *Surface-loci* of Euclid contains {prf:ref}`thm-foci-of-conics`(4) (pp. xxxvi–xxxviii of {cite}`ApolloniusHeath1896`).
 
 Veblen and Young date Pascal's theorem to 1640 and Brianchon's theorem to 1806 (Section 41, p. 111 of {cite}`VeblenYoung1910`). Steiner's
 book of 1832 defines a conic as a plane section of a circular cone. It proves for the circle that two of its points are the centres of

@@ -614,10 +614,10 @@ independently, and that the English name is due to Clifford, in 1878 (p. 130 of 
 Von Staudt avoided measurement in his book of 1847. He defined harmonic points by the complete quadrangle, proved that the fourth point does
 not depend on the quadrangle, and called a relation between two lines projective if it takes harmonic points to harmonic points (Nos. 93,
 96, and 103, pp. 43–49 of {cite}`Staudt1847`). He then stated that such a relation of a line to itself that fixes three points fixes every
-point (No. 106, p. 51 of {cite}`Staudt1847`). This is the statement on real projective lines in {prf:ref}`thm-von-staudt-harmonic`. The form
-for other fields, with an automorphism of the field, is in the books of Artin and of Berger (Theorem 2.25, pp. 84–85 of {cite}`Artin1957`)
-(Proposition 6.4.10, p. 130 of {cite}`BergerM1987`). Artin treats the points of an affine line over a skew field, where antiautomorphisms
-occur as well.
+point (No. 106, pp. 50–51 of {cite}`Staudt1847`). This is the statement on real projective lines in {prf:ref}`thm-von-staudt-harmonic`. The
+form for other fields, with an automorphism of the field, is in the books of Artin and of Berger (Theorem 2.25, pp. 84–85 of
+{cite}`Artin1957`) (Proposition 6.4.10, p. 130 of {cite}`BergerM1987`). Artin treats the points of an affine line over a skew field, where
+antiautomorphisms occur as well.
 
 Veblen and Young use perspectivities. In their book a projectivity is defined as a composition of perspectivities, and the theorem that it
 is determined by the images of three points is derived from an axiom (Sections 22, 23, and 35, pp. 56–59 and 95 of

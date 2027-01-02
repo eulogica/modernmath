@@ -515,7 +515,7 @@ that the dual of the theorem of Desargues in the plane is its converse (Section 
 treats the cross-ratio of four hyperplanes of a pencil (Section 6.5, pp. 130–132 of {cite}`BergerM1987`).
 
 Von Staudt considered the polarities of a plane in his book of 1847. He defined conjugate points, and the triangles of which every vertex is
-the pole of the opposite side (Nos. 235 to 239, pp. 132–134 of {cite}`Staudt1847`). Veblen and Young define a correlation of a plane by
+the pole of the opposite side (Nos. 235 to 239, pp. 131–134 of {cite}`Staudt1847`). Veblen and Young define a correlation of a plane by
 means of projectivities, describe it by a matrix, and show that a correlation that exchanges the vertices of a triangle with the opposite
 sides is a polarity (Sections 93 and 94, pp. 262–266 of {cite}`VeblenYoung1910`). In real space Möbius described in 1833 a duality in which
 every point lies in the plane that belongs to it. He found the form of its equation, and he studied the lines that belong to themselves
