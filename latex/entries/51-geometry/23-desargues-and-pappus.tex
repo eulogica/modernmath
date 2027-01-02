@@ -75,8 +75,7 @@ side, and that a vertex of one triangle lies on a side of the other. The two tri
 \uses{def:triangles-in-perspective, def:projective-space, def:projective-subspace}
 \earliest{\cite[Theorem~1, p.~41]{VeblenYoung1910} (from axioms that hold in the spaces of dimension at least $3$, and every plane over $K$
   is contained in such a space)}
-\origin{\cite[Theorem~8, pp.~38--39]{GruenbergWeir1977} (by this calculation); \cite[Proposition~1.4, pp.~4--5]{Cameron2015} (over skew
-  fields)}
+\origin{\cite[Theorem~8, pp.~38--39]{GruenbergWeir1977} (by this calculation)}
 \otherhypotheses{\cite[No.~90, p.~41]{Staudt1847} (in real geometry, with points at infinity); \cite[p.~100]{Artin1957} (in the plane, over
   skew fields)}
 Let $V$ be a left vector space over the skew field $D$. If two triangles in $\mathbb{P}(V)$ with the properties in
@@ -85,6 +84,7 @@ Definition~\ref{def:triangles-in-perspective} are in perspective from a point, t
 
 \begin{proof}
 \uses{def:triangles-in-perspective, def:projective-subspace, thm:projective-subspaces-and-linear-subspaces, thm:veblen-young-axiom}
+\source{see also \cite[Proposition~1.4, pp.~4--5]{Cameron2015} (over skew fields)}
 Let $ABC$ and $A'B'C'$ be the triangles and $O$ the point, and let $o\neq0$ be a vector in $O$. Since $O$ lies on $AA'$, we have $O\subseteq
 A+A'$. So there are vectors $a\in A$ and $a'\in A'$ with $o=a-a'$, where one of them can be $0$. In the same way there are $b\in B$, $b'\in
 B'$, $c\in C$, and $c'\in C'$ with
@@ -183,8 +183,8 @@ $(A',B',C')$ are permuted cyclically. So $BC'$ and $B'C$ meet in $P=[p]$, and $C
 points are collinear.
 \end{proof}
 
-If one of the six points is equal to $O$, or if two of the points on one line are equal, then some of the lines can be equal or not defined,
-and where all of them are defined and different, the statement is trivial. Therefore these positions are excluded.
+If one of the six points is equal to $O$, or if two of the points on one line are equal, then the two lines of a pair can be equal or not
+defined, and where the two lines of every pair are defined and different, the statement is trivial. Therefore these positions are excluded.
 
 \begin{theorem}[The theorem of Pappus and the commutative law]\label{thm:pappus-and-commutativity}
 \uses{thm:pappus, def:projective-space}
@@ -283,7 +283,6 @@ has at least three points (Proposition~\ref{prop:projective-plane-conditions}).
 \begin{proposition}[Planes of a projective geometry]\label{prop:planes-of-a-projective-geometry}
 \uses{def:projective-geometry, def:projective-plane}
 \earliest{\cite[Theorems~4 to~7, pp.~17--20]{VeblenYoung1910}}
-\origin{\cite[Lemma~3.5, p.~33]{Cameron2015} (part of item (1))}
 Let $\mathcal{P}$ be a projective geometry.
 \begin{enumerate}
 \item Let $\pi$ be the plane through the point $a$ and the line $m$. If two different points are in $\pi$, then the line through them is
@@ -296,6 +295,7 @@ Let $\mathcal{P}$ be a projective geometry.
 
 \begin{proof}
 \uses{def:projective-geometry, def:projective-plane, prop:projective-plane-conditions}
+\source{see also \cite[Lemma~3.5, p.~33]{Cameron2015} (part of item (1))}
 We write (i), (ii), and (iii) for the three conditions in Definition~\ref{def:projective-geometry}. By (i) two different lines have at most
 one common point.
 
@@ -338,7 +338,6 @@ points that are not collinear, and so all common points are on the line through 
 \begin{theorem}[Theorem of Desargues in space]\label{thm:desargues-in-space}
 \uses{def:projective-geometry, def:triangles-in-perspective}
 \earliest{\cite[Theorem~1, p.~41]{VeblenYoung1910}}
-\origin{\cite[Proposition~1.4, pp.~4--5]{Cameron2015} (the same argument, in projective spaces over skew fields)}
 \otherhypotheses{\cite[No.~90, p.~41]{Staudt1847} (in real space, with its points at infinity)}
 Let $\mathcal{P}$ be a projective geometry whose points do not all lie in one plane. If two triangles in $\mathcal{P}$ with the properties
 in Definition~\ref{def:triangles-in-perspective} are in perspective from a point, then they are in perspective from a line.
@@ -346,6 +345,7 @@ in Definition~\ref{def:triangles-in-perspective} are in perspective from a point
 
 \begin{proof}
 \uses{def:projective-geometry, def:triangles-in-perspective, prop:planes-of-a-projective-geometry}
+\source{see also \cite[Proposition~1.4, pp.~4--5]{Cameron2015} (the same argument, in projective spaces over skew fields)}
 Let $ABC$ and $A'B'C'$ be the triangles and $O$ the point. We use Proposition~\ref{prop:planes-of-a-projective-geometry} without further
 mention. In particular two different lines in a plane meet, and a line that contains two points of a plane is contained in it. The lines
 $AA'$, $BB'$, and $CC'$ are different from each other, as was shown after Definition~\ref{def:triangles-in-perspective}.
@@ -481,14 +481,22 @@ Z_{10}$, the point $Z$ is on the line $Z_{01}Z_{10}$, and it is a common point o
 
 \begin{theorem}[Hessenberg's theorem]\label{thm:hessenberg}
 \uses{def:desarguesian-and-pappian-planes, def:triangles-in-perspective}
-\origin{\cite[Theorem~2.3, p.~22]{Cameron2015} (a sketch, for the general position); \cite[p.~179]{DeVogelaere2019} (a sketch of the two
-  cases); \cite[Theorems~21.2.1 and~21.5.1, pp.~344--347 and~356]{Banakh2026} (the first sentence)}
+\earliest{\cite[Sections~5 and~6, pp.~166--170]{Hessenberg1905} (the first sentence, if the point is not a vertex; the exception that he
+  mentions for planes with three points on every line does not occur)}
+\origin{\cite[pp.~217--219]{KusakLeonczuk1991} (the first sentence, if the point is not a vertex; the proof is in the library of the program
+  Mizar)}
+\otherhypotheses{\cite[Theorem~1, pp.~92 and~94--97]{Pshyk2025} (for affine planes and three lines through one point)}
+\flawed{\cite[Section~4, pp.~165--166]{Hessenberg1905}: in the proof for affine planes, with triangles $A_1A_2A_3$ and $B_1B_2B_3$ in
+  perspective from $O$, the case that the parallel to $OA_2$ through $A_1$ contains $B_3$ is not treated (reported in \cite[pp.~92
+  and~97]{Pshyk2025}; the result is true)}
 Every Pappian projective plane is Desarguesian. In such a plane it is also true that two triangles with the properties in
 Definition~\ref{def:triangles-in-perspective} that are in perspective from a line are in perspective from a point.
 \end{theorem}
 
 \begin{proof}
 \uses{def:desarguesian-and-pappian-planes, def:triangles-in-perspective, prop:dual-of-a-pappian-plane}
+\source{see also \cite[Theorem~2.3, p.~22]{Cameron2015} (a sketch, for the general position); \cite[p.~179]{DeVogelaere2019} (a sketch of
+  the two cases); \cite[Theorems~21.2.1 and~21.5.1, pp.~344--347 and~356]{Banakh2026} (the first sentence)}
 Let $a_1b_1c_1$ and $a_2b_2c_2$ be triangles with the properties in Definition~\ref{def:triangles-in-perspective}, where $a_1$ corresponds
 to $a_2$, and so on. Let $p$, $q$, and $r$ be the common points of $b_1c_1$ and $b_2c_2$, of $c_1a_1$ and $c_2a_2$, and of $a_1b_1$ and
 $a_2b_2$. If $\{x,y,z\}=\{a,b,c\}$ and $\{i,j\}=\{1,2\}$, we write $E(x,i)$ for the statement that $x_i$ is on the side $y_jz_j$ of the
@@ -629,17 +637,26 @@ According to its summary in zbMATH, a paper of Bamberg and Penttila gives a geom
 \cite{BambergPenttila2015} (Zbl~1316.12001).
 
 Hessenberg deduced the theorem of Desargues from that of Pappus in 1905. He gave a proof for the affine plane that uses the theorem of
-Pappus three times, and in which one position of the points is excluded by the order of the points on a line. Then he gave a proof for the
-projective plane. There he shows that a composition of two perspectivities between three lines through one point is a perspectivity
-\cite[Sections~4 to~7, pp.~165--172]{Hessenberg1905}. Pedoe, as quoted by Bruen, writes that Pickert lists eight defective versions of the
-theorem, and that two of these proofs are by Hessenberg himself \cite[p.~3]{Bruen2023}. De~Vogelaere divides the proof into two cases, and
-leaves the reduction to them as an exercise. In the first case there are, after a permutation of the letters, a vertex of one triangle and a
-vertex of the other one, with different letters, such that neither of them is on the corresponding side of the other triangle. He attributes
-this case to Hessenberg. In the second case all vertices of one triangle are on the sides of the other one. He attributes this case and the
-reduction to a paper of Cronheim of 1953 \cite[p.~179]{DeVogelaere2019}, which was not consulted for this page \cite{Cronheim1953}. Banakh
-gives a proof for affine spaces that follows the one of Hessenberg and fills in the details \cite[p.~344]{Banakh2026}. Step~2 of the proof
-of Theorem~\ref{thm:hessenberg} is the argument in the book of Cameron, with three applications of the theorem of Pappus, which he gives for
-the general position \cite[Theorem~2.3, p.~22]{Cameron2015}. The special positions in Steps~1 and~3 to~5 were worked out for this page.
+Pappus three times \cite[Section~4, pp.~165--166]{Hessenberg1905}. Pshyk reports that a case is missing in it, and gives a complete proof
+for three lines through one point of an affine plane. If the corresponding vertices on these lines are $a$ and $a'$, $b$ and $b'$, and $c$
+and $c'$, then the missing case is that the parallel to $bb'$ through $a$ contains $c'$ \cite[pp.~92 and~94--97]{Pshyk2025}. For the
+projective plane Hessenberg shows that the composition of two perspectivities between three lines through one point is a perspectivity. He
+makes an exception for a plane in which every line has three points, if the centres of the two perspectivities and the common point of the
+three lines are collinear \cite[Sections~5 to~7, pp.~166--172]{Hessenberg1905}. This does not occur, because in such a plane one centre is
+on the third line and the other one is on the first line. Pedoe, as quoted by Bruen, writes that Pickert lists eight defective versions of
+the theorem, and that two of these proofs are by Hessenberg himself \cite[p.~3]{Bruen2023}. The quotation does not say which proofs are
+meant.
+
+De~Vogelaere divides the proof into two cases, and leaves the reduction to them as an exercise. In the first case there are, after a
+permutation of the letters, a vertex of one triangle and a vertex of the other one, with different letters, such that neither of them is on
+the corresponding side of the other triangle. He attributes this case to Hessenberg. In the second case all vertices of one triangle are on
+the sides of the other one. He attributes this case and the reduction to a paper of Cronheim of 1953 \cite[p.~179]{DeVogelaere2019}, which
+was not consulted for this page \cite{Cronheim1953}. According to Pshyk, that paper contains a complete proof for projective planes
+\cite[p.~92]{Pshyk2025}. Kusak and Leo\'nczuk published a proof for projective planes and spaces that was checked by the program Mizar
+\cite[pp.~217--219]{KusakLeonczuk1991}. Banakh gives a proof for affine spaces that follows the one of Hessenberg and fills in the details
+\cite[p.~344]{Banakh2026}. Step~2 of the proof of Theorem~\ref{thm:hessenberg} is the argument in the book of Cameron, with three
+applications of the theorem of Pappus, which he gives for the general position \cite[Theorem~2.3, p.~22]{Cameron2015}. The special positions
+in Steps~1 and~3 to~5 were worked out for this page.
 
 The calculations with vectors for Theorems~\ref{thm:desargues}, \ref{thm:desargues-converse}, and~\ref{thm:pappus} follow the book of
 Gruenberg and Weir \cite[Sections~2.4 and~2.7, pp.~22--26 and~38--41]{GruenbergWeir1977}. The theorem of Pappus is also in the textbook of

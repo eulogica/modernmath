@@ -197,8 +197,8 @@ $(A',B',C')$ are permuted cyclically. So $BC'$ and $B'C$ meet in $P=[p]$, and $C
 points are collinear.
 :::
 
-If one of the six points is equal to $O$, or if two of the points on one line are equal, then some of the lines can be equal or not defined,
-and where all of them are defined and different, the statement is trivial. Therefore these positions are excluded.
+If one of the six points is equal to $O$, or if two of the points on one line are equal, then the two lines of a pair can be equal or not
+defined, and where the two lines of every pair are defined and different, the statement is trivial. Therefore these positions are excluded.
 
 :::{prf:theorem} The theorem of Pappus and the commutative law
 :label: thm-pappus-and-commutativity
@@ -645,18 +645,26 @@ affine planes that is synthetic except for the last step, where facts on cycloto
 ({cite}`BambergPenttila2015`; Zbl 1316.12001).
 
 Hessenberg deduced the theorem of Desargues from that of Pappus in 1905. He gave a proof for the affine plane that uses the theorem of
-Pappus three times, and in which one position of the points is excluded by the order of the points on a line. Then he gave a proof for the
-projective plane. There he shows that a composition of two perspectivities between three lines through one point is a perspectivity
-(Sections 4 to 7, pp. 165–172 of {cite}`Hessenberg1905`). Pedoe, as quoted by Bruen, writes that Pickert lists eight defective versions of
-the theorem, and that two of these proofs are by Hessenberg himself (p. 3 of {cite}`Bruen2023`). De Vogelaere divides the proof into two
-cases, and leaves the reduction to them as an exercise. In the first case there are, after a permutation of the letters, a vertex of one
-triangle and a vertex of the other one, with different letters, such that neither of them is on the corresponding side of the other
-triangle. He attributes this case to Hessenberg. In the second case all vertices of one triangle are on the sides of the other one. He
-attributes this case and the reduction to a paper of Cronheim of 1953 (p. 179 of {cite}`DeVogelaere2019`), which was not consulted for this
-page ({cite}`Cronheim1953`). Banakh gives a proof for affine spaces that follows the one of Hessenberg and fills in the details (p. 344 of
-{cite}`Banakh2026`). Step 2 of the proof of {prf:ref}`thm-hessenberg` is the argument in the book of Cameron, with three applications of the
-theorem of Pappus, which he gives for the general position (Theorem 2.3, p. 22 of {cite}`Cameron2015`). The special positions in Steps 1 and
-3 to 5 were worked out for this page.
+Pappus three times (Section 4, pp. 165–166 of {cite}`Hessenberg1905`). Pshyk reports that a case is missing in it, and gives a complete
+proof for three lines through one point of an affine plane. If the corresponding vertices on these lines are $a$ and $a'$, $b$ and $b'$, and
+$c$ and $c'$, then the missing case is that the parallel to $bb'$ through $a$ contains $c'$ (pp. 92 and 94–97 of {cite}`Pshyk2025`). For the
+projective plane Hessenberg shows that the composition of two perspectivities between three lines through one point is a perspectivity. He
+makes an exception for a plane in which every line has three points, if the centres of the two perspectivities and the common point of the
+three lines are collinear (Sections 5 to 7, pp. 166–172 of {cite}`Hessenberg1905`). This does not occur, because in such a plane one centre
+is on the third line and the other one is on the first line. Pedoe, as quoted by Bruen, writes that Pickert lists eight defective versions
+of the theorem, and that two of these proofs are by Hessenberg himself (p. 3 of {cite}`Bruen2023`). The quotation does not say which proofs
+are meant.
+
+De Vogelaere divides the proof into two cases, and leaves the reduction to them as an exercise. In the first case there are, after a
+permutation of the letters, a vertex of one triangle and a vertex of the other one, with different letters, such that neither of them is on
+the corresponding side of the other triangle. He attributes this case to Hessenberg. In the second case all vertices of one triangle are on
+the sides of the other one. He attributes this case and the reduction to a paper of Cronheim of 1953 (p. 179 of {cite}`DeVogelaere2019`),
+which was not consulted for this page ({cite}`Cronheim1953`). According to Pshyk, that paper contains a complete proof for projective planes
+(p. 92 of {cite}`Pshyk2025`). Kusak and Leończuk published a proof for projective planes and spaces that was checked by the program Mizar
+(pp. 217–219 of {cite}`KusakLeonczuk1991`). Banakh gives a proof for affine spaces that follows the one of Hessenberg and fills in the
+details (p. 344 of {cite}`Banakh2026`). Step 2 of the proof of {prf:ref}`thm-hessenberg` is the argument in the book of Cameron, with three
+applications of the theorem of Pappus, which he gives for the general position (Theorem 2.3, p. 22 of {cite}`Cameron2015`). The special
+positions in Steps 1 and 3 to 5 were worked out for this page.
 
 The calculations with vectors for {prf:ref}`thm-desargues`, {prf:ref}`thm-desargues-converse`, and {prf:ref}`thm-pappus` follow the book of
 Gruenberg and Weir (Sections 2.4 and 2.7, pp. 22–26 and 38–41 of {cite}`GruenbergWeir1977`). The theorem of Pappus is also in the textbook
