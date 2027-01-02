@@ -173,5 +173,25 @@ class EncyclopaediaTest(unittest.TestCase):
         self.assertEqual(len(table.select('tbody th[scope="row"]')), len(table.select("tbody tr")))
 
 
+class InteractiveTest(unittest.TestCase):
+    """The page in the place of the plugin's graph of all the statements."""
+    def setUp(self):
+        self.page = BeautifulSoup(area_overview.interactive(SMALL), "html.parser")
+
+    def test_it_leads_to_each_view_and_to_the_graph_of_each_area_with_statements(self):
+        links = [a["href"] for a in self.page.select("a")]
+        self.assertEqual(links, ["../proof-tree/", "../depgraph/", "../atlas/", "graph.html",
+                                 depgraph.area_url(LOGIC, ".."), depgraph.area_url(SETS, "..")])
+        self.assertIn("4 statements", self.page.p.get_text())
+
+    def test_it_draws_nothing_in_the_browser(self):
+        self.assertEqual(self.page.select("script, svg"), [])
+
+    def test_postprocess_does_not_keep_the_page_of_the_plugin(self):
+        source = (ROOT / "latex" / "tools" / "postprocess.py").read_text(encoding="utf-8")
+        self.assertIn("area_overview.interactive(sources)", source)
+        self.assertNotIn("dg.read_text", source)
+
+
 if __name__ == "__main__":
     unittest.main()

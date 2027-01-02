@@ -784,16 +784,24 @@ be surjective, and give a short proof, whose basic idea they trace back to Boyle
 {cite}`CovenKeane2006`). The proof on this page has the same two steps: closeness at finitely many positive times implies closeness at the
 time before them, and a finite cover then bounds the number of points.
 
-According to Bowen and Walters, symbolic dynamics was brought into the subject by papers of Reddy {cite:p}`Reddy1968` and of Keynes and
-Robertson {cite:p}`KeynesRobertson1969`, which we have not seen, and it was proved there that every expansive homeomorphism of a compact
-metric space is a quotient of a subshift; they add that it is conjugate to a subshift if the space is zero-dimensional (p. 180 of
-{cite}`BowenWalters1972`). Walters's book proves the first statement (Theorem 5.24, pp. 142–143 of {cite}`Walters1982`), and it
-characterises the expansive homeomorphisms of compact metric spaces by finite open covers that are called generators. It credits the notion
-of a generator to Keynes and Robertson, and the characterisation to Reddy and to Keynes and Robertson (Definition 5.10, p. 137, and Theorem
-5.22, p. 139 of {cite}`Walters1982`). The book also remarks that finite products of expansive homeomorphisms are expansive and that infinite
-ones are not, and it gives examples of expansive homeomorphisms with factors that are not expansive (pp. 140–142 of {cite}`Walters1982`).
-For countable groups Meyerovitch calls it well known that every expansive action on a totally disconnected compact metrizable space is
-isomorphic to a subshift (Section 2 of {cite}`Meyerovitch2019`).
+According to Bowen and Walters, symbolic dynamics was brought into the subject by papers of Reddy and of Keynes and Robertson (p. 180 of
+{cite}`BowenWalters1972`). Reddy proved in 1968 that a homeomorphism $T$ of a compact metric space is expansive if and only if there is a
+finite open cover of the space such that for every sequence $(U_n)_{n\in\mathbb{Z}}$ of sets of the cover there is at most one point $x$ for
+which $T^n(x)$ belongs to the closure of $U_n$ for all $n$ (Theorem, pp. 91–92 of {cite}`Reddy1968`). The sequences for which there is such
+a point form a subshift, and $T$ is a quotient of it. If the space is zero-dimensional, then $T$ is expansive if and only if it is conjugate
+to a subshift (Corollary, p. 92 of {cite}`Reddy1968`). Keynes and Robertson called such covers generators in 1969 (Definition 2.4, p. 52 of
+{cite}`KeynesRobertson1969`), and proved that a homeomorphism of a compact Hausdorff space has a generator if and only if it is expansive
+(Theorem 3.2, p. 55 of {cite}`KeynesRobertson1969`). They also treated the actions of an arbitrary discrete group on compact Hausdorff
+spaces: every expansive action is a quotient of a subshift over the group, and it is isomorphic to a subshift if the space is
+zero-dimensional (Theorem 4.3, p. 57 of {cite}`KeynesRobertson1969`). They credit the second statement to unpublished work of Gottschalk (p.
+57 of {cite}`KeynesRobertson1969`), and they note that both statements hold for positively expansive continuous maps, with one-sided
+sequences (p. 58 of {cite}`KeynesRobertson1969`). Walters's book proves for compact metric spaces that the expansive homeomorphisms are
+those that have a generator, which it credits to Reddy and to Keynes and Robertson (Definition 5.10, p. 137, and Theorem 5.22, p. 139 of
+{cite}`Walters1982`), and that they are quotients of subshifts (Theorem 5.24, pp. 142–143 of {cite}`Walters1982`). The book also remarks
+that finite products of expansive homeomorphisms are expansive and that infinite ones are not, and it gives examples of expansive
+homeomorphisms with factors that are not expansive (pp. 140–142 of {cite}`Walters1982`). For countable groups Meyerovitch calls it well
+known that every expansive action on a totally disconnected compact metrizable space is isomorphic to a subshift (Section 2 of
+{cite}`Meyerovitch2019`).
 
 Bowen and Walters introduced expansive flows in 1972, for compact metric spaces (Definition 1, p. 181 of {cite}`BowenWalters1972`). They
 explain why the condition for homeomorphisms cannot be taken over, prove that the rest points of an expansive flow are isolated (Lemma 1, p.
