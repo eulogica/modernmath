@@ -12,10 +12,10 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with E; items that already had a tag
 keep it.
 
-* [20Axx Foundations](https://modernmath.com/msc/20Axx/): axioms and elementary
-  properties of groups, and relations with logic.
-* [20Bxx Permutation groups](https://modernmath.com/msc/20Bxx/): group actions with the
-  class equation, primitive permutation groups and the alternating groups, and
+* [20Axx Foundations](https://modernmath.com/msc/20Axx/): subgroups, cosets,
+  quotient groups, and the isomorphism theorems.
+* [20Bxx Permutation groups](https://modernmath.com/msc/20Bxx/): permutations and their
+  cycle types, group actions with the class equation, primitive permutation groups and the alternating groups, and
   automorphism groups of countable structures.
 * [20Cxx Representation theory of groups](https://modernmath.com/msc/20Cxx/):
   representations of finite groups and their characters, flatness of group von Neumann
@@ -40,7 +40,7 @@ keep it.
 * [20Jxx Connections of group theory with homological algebra and category theory](https://modernmath.com/msc/20Jxx/):
   homology and cohomology of groups, cohomological dimension, bounded cohomology,
   $\ell^1$-homology, quasimorphisms, and groups with prescribed homology and prescribed seminorms on it.
-* [20Kxx Abelian groups](https://modernmath.com/msc/20Kxx/): the classification of
+* [20Kxx Abelian groups](https://modernmath.com/msc/20Kxx/): cyclic groups, and the classification of
   countable abelian groups, with the Ulm invariants of torsion groups and the types of
   the torsion-free groups of rank one.
 * [20Lxx Groupoids (i.e. small categories in which all morphisms are isomorphisms)](https://modernmath.com/msc/20Lxx/).
@@ -71,7 +71,7 @@ pages on classification rest on the
 [classification by countable structures](#sec-countable-structures) of the area
 [Mathematical logic and foundations](#sec-about-mathematical-logic).
 
-**Conventions.** In [](#sec-group-actions), [](#sec-sylow-theorems), [](#sec-solvable-groups), [](#sec-nilpotent-groups),
+**Conventions.** In [](#sec-subgroups-and-quotient-groups), [](#sec-cyclic-groups), [](#sec-permutations-and-cycle-types), [](#sec-group-actions), [](#sec-sylow-theorems), [](#sec-solvable-groups), [](#sec-nilpotent-groups),
 and [](#sec-primitive-groups), groups are written multiplicatively, with identity $1$, and they may be infinite unless a statement
 says that they are finite. They act from the left, and permutations are composed from right to left. Commutators are
 $[g,h]=ghg^{-1}h^{-1}$. On the pages about orders, groups are written

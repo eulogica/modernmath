@@ -6039,6 +6039,14 @@
    "start": 40,
    "kind": "def"
   },
+  "BddAbove.exists_isGreatest_of_nonempty": {
+   "file": "Mathlib/Order/SuccPred/Archimedean.lean",
+   "module": "Mathlib.Order.SuccPred.Archimedean",
+   "line": 231,
+   "end": 252,
+   "start": 230,
+   "kind": "lemma"
+  },
   "Behrend.bound_aux": {
    "file": "Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean",
    "module": "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
@@ -37695,6 +37703,14 @@
    "start": 196,
    "kind": "theorem"
   },
+  "Commute.exists_orderOf_eq_lcm": {
+   "file": "Mathlib/GroupTheory/Exponent.lean",
+   "module": "Mathlib.GroupTheory.Exponent",
+   "line": 294,
+   "end": 301,
+   "start": 289,
+   "kind": "theorem"
+  },
   "Commute.expUnitary": {
    "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Exponential",
@@ -37742,6 +37758,14 @@
    "end": 441,
    "start": 431,
    "kind": "lemma"
+  },
+  "Commute.orderOf_mul_dvd_lcm": {
+   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+   "module": "Mathlib.GroupTheory.OrderOfElement",
+   "line": 449,
+   "end": 452,
+   "start": 448,
+   "kind": "theorem"
   },
   "Commute.orderOf_mul_eq_mul_orderOf_of_coprime": {
    "file": "Mathlib/GroupTheory/OrderOfElement.lean",
@@ -38552,6 +38576,22 @@
    "line": 86,
    "end": 103,
    "start": 82,
+   "kind": "theorem"
+  },
+  "Complex.card_primitiveRoots": {
+   "file": "Mathlib/RingTheory/RootsOfUnity/Complex.lean",
+   "module": "Mathlib.RingTheory.RootsOfUnity.Complex",
+   "line": 135,
+   "end": 138,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "Complex.card_rootsOfUnity": {
+   "file": "Mathlib/RingTheory/RootsOfUnity/Complex.lean",
+   "module": "Mathlib.RingTheory.RootsOfUnity.Complex",
+   "line": 132,
+   "end": 133,
+   "start": 132,
    "kind": "theorem"
   },
   "Complex.circleIntegral_eq_of_differentiable_on_annulus_off_countable": {
@@ -39674,6 +39714,54 @@
    "end": 484,
    "start": 482,
    "kind": "theorem"
+  },
+  "Con": {
+   "file": "Mathlib/GroupTheory/Congruence/Defs.lean",
+   "module": "Mathlib.GroupTheory.Congruence.Defs",
+   "line": 69,
+   "end": 71,
+   "start": 66,
+   "kind": "structure"
+  },
+  "Con.commSemigroup": {
+   "file": "Mathlib/GroupTheory/Congruence/Defs.lean",
+   "module": "Mathlib.GroupTheory.Congruence.Defs",
+   "line": 610,
+   "end": 611,
+   "start": 607,
+   "kind": "instance"
+  },
+  "Con.group": {
+   "file": "Mathlib/GroupTheory/Congruence/Defs.lean",
+   "module": "Mathlib.GroupTheory.Congruence.Defs",
+   "line": 694,
+   "end": 696,
+   "start": 691,
+   "kind": "instance"
+  },
+  "Con.hasMul": {
+   "file": "Mathlib/GroupTheory/Congruence/Defs.lean",
+   "module": "Mathlib.GroupTheory.Congruence.Defs",
+   "line": 285,
+   "end": 286,
+   "start": 281,
+   "kind": "instance"
+  },
+  "Con.mulOneClass": {
+   "file": "Mathlib/GroupTheory/Congruence/Defs.lean",
+   "module": "Mathlib.GroupTheory.Congruence.Defs",
+   "line": 576,
+   "end": 578,
+   "start": 573,
+   "kind": "instance"
+  },
+  "Con.semigroup": {
+   "file": "Mathlib/GroupTheory/Congruence/Defs.lean",
+   "module": "Mathlib.GroupTheory.Congruence.Defs",
+   "line": 598,
+   "end": 599,
+   "start": 595,
+   "kind": "instance"
   },
   "ConcaveOn": {
    "file": "Mathlib/Analysis/Convex/Function.lean",
@@ -49721,6 +49809,70 @@
    "start": 176,
    "kind": "def"
   },
+  "Equiv.Perm.Disjoint": {
+   "file": "Mathlib/GroupTheory/Perm/Support/Disjoint.lean",
+   "module": "Mathlib.GroupTheory.Perm.Support.Disjoint",
+   "line": 32,
+   "end": 33,
+   "start": 30,
+   "kind": "def"
+  },
+  "Equiv.Perm.Disjoint.commute": {
+   "file": "Mathlib/GroupTheory/Perm/Support/Disjoint.lean",
+   "module": "Mathlib.GroupTheory.Perm.Support.Disjoint",
+   "line": 48,
+   "end": 56,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.Disjoint.mul_eq_one_iff": {
+   "file": "Mathlib/GroupTheory/Perm/Support/Disjoint.lean",
+   "module": "Mathlib.GroupTheory.Perm.Support.Disjoint",
+   "line": 128,
+   "end": 130,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.Disjoint.pow_disjoint_pow": {
+   "file": "Mathlib/GroupTheory/Perm/Support/Disjoint.lean",
+   "module": "Mathlib.GroupTheory.Perm.Support.Disjoint",
+   "line": 137,
+   "end": 139,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.IsCycle": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Basic.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Basic",
+   "line": 230,
+   "end": 231,
+   "start": 228,
+   "kind": "def"
+  },
+  "Equiv.Perm.IsCycle.orderOf": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Basic.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Basic",
+   "line": 362,
+   "end": 364,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.IsCycle.sign": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Basic.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Basic",
+   "line": 433,
+   "end": 451,
+   "start": 433,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.IsSwap": {
+   "file": "Mathlib/Algebra/Group/End.lean",
+   "module": "Mathlib.Algebra.Group.End",
+   "line": 630,
+   "end": 631,
+   "start": 629,
+   "kind": "def"
+  },
   "Equiv.Perm.ModSumCongr": {
    "file": "Mathlib/LinearAlgebra/Alternating/DomCoprod.lean",
    "module": "Mathlib.LinearAlgebra.Alternating.DomCoprod",
@@ -49745,12 +49897,44 @@
    "start": 85,
    "kind": "theorem"
   },
+  "Equiv.Perm.apply_mem_support": {
+   "file": "Mathlib/GroupTheory/Perm/Support/Finset/Basic.lean",
+   "module": "Mathlib.GroupTheory.Perm.Support.Finset.Basic",
+   "line": 91,
+   "end": 92,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.card_of_cycleType": {
+   "file": "Mathlib/GroupTheory/Perm/Centralizer.lean",
+   "module": "Mathlib.GroupTheory.Perm.Centralizer",
+   "line": 699,
+   "end": 713,
+   "start": 698,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.centralizer_le_alternating_iff": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/Centralizer.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.Centralizer",
+   "line": 217,
+   "end": 245,
+   "start": 215,
+   "kind": "theorem"
+  },
   "Equiv.Perm.closure_cycleType_eq_two_two_eq_alternatingGroup": {
    "file": "Mathlib/GroupTheory/SpecificGroups/Alternating.lean",
    "module": "Mathlib.GroupTheory.SpecificGroups.Alternating",
    "line": 239,
    "end": 259,
    "start": 238,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.closure_cycle_adjacent_swap": {
+   "file": "Mathlib/GroupTheory/Perm/Closure.lean",
+   "module": "Mathlib.GroupTheory.Perm.Closure",
+   "line": 45,
+   "end": 94,
+   "start": 45,
    "kind": "theorem"
   },
   "Equiv.Perm.closure_isSwap": {
@@ -49769,6 +49953,46 @@
    "start": 205,
    "kind": "theorem"
   },
+  "Equiv.Perm.cycleFactorsFinset_eq_finset": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Factors.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Factors",
+   "line": 510,
+   "end": 517,
+   "start": 510,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.cycleFactorsFinset_noncommProd": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Factors.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Factors",
+   "line": 536,
+   "end": 540,
+   "start": 535,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.cycleFactorsFinset_pairwise_disjoint": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Factors.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Factors",
+   "line": 519,
+   "end": 521,
+   "start": 519,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.cycleType": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Type.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Type",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "def"
+  },
+  "Equiv.Perm.isConj_iff_cycleType_eq": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Type.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Type",
+   "line": 292,
+   "end": 295,
+   "start": 292,
+   "kind": "theorem"
+  },
   "Equiv.Perm.isMultiplyPretransitive": {
    "file": "Mathlib/GroupTheory/GroupAction/MultipleTransitivity.lean",
    "module": "Mathlib.GroupTheory.GroupAction.MultipleTransitivity",
@@ -49785,12 +50009,52 @@
    "start": 220,
    "kind": "theorem"
   },
+  "Equiv.Perm.lcm_cycleType": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Type.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Type",
+   "line": 176,
+   "end": 180,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.mclosure_swap_castSucc_succ": {
+   "file": "Mathlib/GroupTheory/Perm/Sign.lean",
+   "module": "Mathlib.GroupTheory.Perm.Sign",
+   "line": 125,
+   "end": 140,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.nat_card_centralizer": {
+   "file": "Mathlib/GroupTheory/Perm/Centralizer.lean",
+   "module": "Mathlib.GroupTheory.Perm.Centralizer",
+   "line": 642,
+   "end": 647,
+   "start": 641,
+   "kind": "theorem"
+  },
   "Equiv.Perm.not_isSolvable": {
    "file": "Mathlib/GroupTheory/Solvable.lean",
    "module": "Mathlib.GroupTheory.Solvable",
    "line": 360,
    "end": 367,
    "start": 360,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.partition": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Type.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Type",
+   "line": 566,
+   "end": 574,
+   "start": 565,
+   "kind": "def"
+  },
+  "Equiv.Perm.partition_eq_of_isConj": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Type.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Type",
+   "line": 587,
+   "end": 592,
+   "start": 587,
    "kind": "theorem"
   },
   "Equiv.Perm.permMatrix": {
@@ -49825,6 +50089,22 @@
    "start": 292,
    "kind": "theorem"
   },
+  "Equiv.Perm.sign_of_cycleType": {
+   "file": "Mathlib/GroupTheory/Perm/Cycle/Type.lean",
+   "module": "Mathlib.GroupTheory.Perm.Cycle.Type",
+   "line": 166,
+   "end": 173,
+   "start": 166,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.sign_prod_list_swap": {
+   "file": "Mathlib/GroupTheory/Perm/Sign.lean",
+   "module": "Mathlib.GroupTheory.Perm.Sign",
+   "line": 410,
+   "end": 417,
+   "start": 410,
+   "kind": "theorem"
+  },
   "Equiv.Perm.subgroupOfMulAction": {
    "file": "Mathlib/GroupTheory/Perm/Subgroup.lean",
    "module": "Mathlib.GroupTheory.Perm.Subgroup",
@@ -49850,6 +50130,14 @@
    "end": 403,
    "start": 367,
    "kind": "theorem"
+  },
+  "Equiv.Perm.support": {
+   "file": "Mathlib/GroupTheory/Perm/Support/Finset/Basic.lean",
+   "module": "Mathlib.GroupTheory.Perm.Support.Finset.Basic",
+   "line": 35,
+   "end": 35,
+   "start": 34,
+   "kind": "def"
   },
   "Equiv.derangementsCongr": {
    "file": "Mathlib/Combinatorics/Derangements/Basic.lean",
@@ -49905,6 +50193,14 @@
    "line": 94,
    "end": 97,
    "start": 93,
+   "kind": "theorem"
+  },
+  "Equiv.symm_trans_apply": {
+   "file": "Mathlib/Logic/Equiv/Defs.lean",
+   "module": "Mathlib.Logic.Equiv.Defs",
+   "line": 271,
+   "end": 272,
+   "start": 271,
    "kind": "theorem"
   },
   "Equiv.toUniformEquivOfIsUniformInducing": {
@@ -52337,6 +52633,14 @@
    "start": 454,
    "kind": "lemma"
   },
+  "Finite.injective_iff_surjective": {
+   "file": "Mathlib/Data/Fintype/Card.lean",
+   "module": "Mathlib.Data.Fintype.Card",
+   "line": 335,
+   "end": 339,
+   "start": 335,
+   "kind": "theorem"
+  },
   "Finite.instDiscreteTopology": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -53320,6 +53624,14 @@
      "Erdős–Ko–Rado theorem"
     ]
    ]
+  },
+  "Finset.exists_le_maximal": {
+   "file": "Mathlib/Order/Preorder/Finite.lean",
+   "module": "Mathlib.Order.Preorder.Finite",
+   "line": 56,
+   "end": 60,
+   "start": 55,
+   "kind": "lemma"
   },
   "Finset.exists_shatters_of_dualFamily_shatters": {
    "file": "Mathlib/Combinatorics/SetFamily/DualVC.lean",
@@ -59374,6 +59686,14 @@
    "start": 189,
    "kind": "theorem"
   },
+  "Function.Bijective": {
+   "file": "Mathlib/Logic/Function/Defs.lean",
+   "module": "Mathlib.Logic.Function.Defs",
+   "line": 166,
+   "end": 167,
+   "start": 165,
+   "kind": "def"
+  },
   "Function.Commute.minimalPeriod_of_comp_dvd_lcm": {
    "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Defs",
@@ -59538,6 +59858,14 @@
    "start": 56,
    "kind": "lemma"
   },
+  "Function.Injective.of_comp": {
+   "file": "Mathlib/Logic/Function/Basic.lean",
+   "module": "Mathlib.Logic.Function.Basic",
+   "line": 205,
+   "end": 206,
+   "start": 205,
+   "kind": "theorem"
+  },
   "Function.Injective.sameRay_map_iff": {
    "file": "Mathlib/LinearAlgebra/Ray.lean",
    "module": "Mathlib.LinearAlgebra.Ray",
@@ -59688,6 +60016,14 @@
    "line": 114,
    "end": 120,
    "start": 114,
+   "kind": "theorem"
+  },
+  "Function.LeftInverse.eq_rightInverse": {
+   "file": "Mathlib/Logic/Function/Basic.lean",
+   "module": "Mathlib.Logic.Function.Basic",
+   "line": 482,
+   "end": 486,
+   "start": 482,
    "kind": "theorem"
   },
   "Function.LeftInverse.isClosedEmbedding": {
@@ -59869,6 +60205,14 @@
    "start": 670,
    "kind": "theorem"
   },
+  "Function.Surjective.of_comp": {
+   "file": "Mathlib/Logic/Function/Basic.lean",
+   "module": "Mathlib.Logic.Function.Basic",
+   "line": 254,
+   "end": 256,
+   "start": 254,
+   "kind": "theorem"
+  },
   "Function.bUnion_ptsOfPeriod": {
    "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Defs",
@@ -59899,6 +60243,14 @@
    "line": 191,
    "end": 196,
    "start": 191,
+   "kind": "theorem"
+  },
+  "Function.bijective_iff_has_inverse": {
+   "file": "Mathlib/Logic/Function/Basic.lean",
+   "module": "Mathlib.Logic.Function.Basic",
+   "line": 591,
+   "end": 593,
+   "start": 591,
    "kind": "theorem"
   },
   "Function.cantor_injective": {
@@ -60001,6 +60353,14 @@
    "start": 311,
    "kind": "theorem"
   },
+  "Function.injective_iff_hasLeftInverse": {
+   "file": "Mathlib/Logic/Function/Basic.lean",
+   "module": "Mathlib.Logic.Function.Basic",
+   "line": 558,
+   "end": 559,
+   "start": 558,
+   "kind": "theorem"
+  },
   "Function.injective_iff_iterate_factorial_card_eq_id": {
    "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
@@ -60047,6 +60407,14 @@
    "line": 217,
    "end": 225,
    "start": 217,
+   "kind": "theorem"
+  },
+  "Function.iterate_add": {
+   "file": "Mathlib/Logic/Function/Iterate.lean",
+   "module": "Mathlib.Logic.Function.Iterate",
+   "line": 71,
+   "end": 73,
+   "start": 71,
    "kind": "theorem"
   },
   "Function.iterate_injOn_Iio_minimalPeriod": {
@@ -60575,6 +60943,14 @@
    "line": 940,
    "end": 951,
    "start": 940,
+   "kind": "theorem"
+  },
+  "Function.surjective_iff_hasRightInverse": {
+   "file": "Mathlib/Logic/Function/Basic.lean",
+   "module": "Mathlib.Logic.Function.Basic",
+   "line": 588,
+   "end": 589,
+   "start": 588,
    "kind": "theorem"
   },
   "FundamentalGroup": {
@@ -61921,6 +62297,38 @@
    "start": 733,
    "kind": "theorem"
   },
+  "Group": {
+   "file": "Mathlib/Algebra/Group/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Defs",
+   "line": 33,
+   "end": 34,
+   "start": 25,
+   "kind": "class"
+  },
+  "Group.Abelianization": {
+   "file": "Mathlib/GroupTheory/Abelianization/Defs.lean",
+   "module": "Mathlib.GroupTheory.Abelianization.Defs",
+   "line": 47,
+   "end": 48,
+   "start": 44,
+   "kind": "def"
+  },
+  "Group.Abelianization.lift": {
+   "file": "Mathlib/GroupTheory/Abelianization/Defs.lean",
+   "module": "Mathlib.GroupTheory.Abelianization.Defs",
+   "line": 101,
+   "end": 104,
+   "start": 96,
+   "kind": "def"
+  },
+  "Group.Abelianization.lift_unique": {
+   "file": "Mathlib/GroupTheory/Abelianization/Defs.lean",
+   "module": "Mathlib.GroupTheory.Abelianization.Defs",
+   "line": 116,
+   "end": 120,
+   "start": 115,
+   "kind": "theorem"
+  },
   "Group.FG": {
    "file": "Mathlib/GroupTheory/Finiteness.lean",
    "module": "Mathlib.GroupTheory.Finiteness",
@@ -62213,6 +62621,14 @@
    "line": 783,
    "end": 785,
    "start": 782,
+   "kind": "theorem"
+  },
+  "Group.isCyclic_prod_iff": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 939,
+   "end": 957,
+   "start": 935,
    "kind": "theorem"
   },
   "Group.isNilpotent_of_finite_tfae": {
@@ -72641,6 +73057,25 @@
    "start": 160,
    "kind": "class"
   },
+  "IsCyclic": {
+   "file": "Mathlib/Algebra/Group/DivInvMonoid.lean",
+   "module": "Mathlib.Algebra.Group.DivInvMonoid",
+   "line": 193,
+   "end": 194,
+   "start": 191,
+   "kind": "class",
+   "wikidata": [
+    "Q245462"
+   ]
+  },
+  "IsCyclic.card_mulAut": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 727,
+   "end": 730,
+   "start": 727,
+   "kind": "theorem"
+  },
   "IsCyclic.card_orderOf_eq_totient": {
    "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
    "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
@@ -72665,12 +73100,52 @@
    "start": 741,
    "kind": "theorem"
   },
+  "IsCyclic.card_pow_eq_one_le": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic/Subgroup.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup",
+   "line": 225,
+   "end": 254,
+   "start": 224,
+   "kind": "theorem"
+  },
   "IsCyclic.index_powMonoidHom_range": {
    "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
    "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
    "line": 761,
    "end": 763,
    "start": 760,
+   "kind": "theorem"
+  },
+  "IsCyclic.mulAutMulEquiv": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 720,
+   "end": 724,
+   "start": 718,
+   "kind": "def"
+  },
+  "IsCyclic.subgroup_eq_iff_card_eq": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 1006,
+   "end": 1009,
+   "start": 1002,
+   "kind": "theorem"
+  },
+  "IsCyclic.subgroup_eq_iff_index_eq": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 997,
+   "end": 1000,
+   "start": 995,
+   "kind": "theorem"
+  },
+  "IsCyclic.subgroup_le_iff_card_dvd": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 985,
+   "end": 993,
+   "start": 982,
    "kind": "theorem"
   },
   "IsCyclotomicExtension": {
@@ -74145,6 +74620,22 @@
    "start": 60,
    "kind": "class"
   },
+  "IsKleinFour": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/KleinFour.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.KleinFour",
+   "line": 56,
+   "end": 58,
+   "start": 54,
+   "kind": "class"
+  },
+  "IsKleinFour.nonempty_mulEquiv": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/KleinFour.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.KleinFour",
+   "line": 167,
+   "end": 171,
+   "start": 165,
+   "kind": "lemma"
+  },
   "IsKleinFour.not_isCyclic": {
    "file": "Mathlib/GroupTheory/SpecificGroups/KleinFour.lean",
    "module": "Mathlib.GroupTheory.SpecificGroups.KleinFour",
@@ -74168,6 +74659,14 @@
    "end": 144,
    "start": 113,
    "kind": "instance"
+  },
+  "IsLUB": {
+   "file": "Mathlib/Order/Bounds/Defs.lean",
+   "module": "Mathlib.Order.Bounds.Defs",
+   "line": 54,
+   "end": 55,
+   "start": 51,
+   "kind": "def"
   },
   "IsLUB.exists_seq_monotone_tendsto": {
    "file": "Mathlib/Topology/Order/IsLUB.lean",
@@ -74209,6 +74708,14 @@
    "start": 105,
    "kind": "theorem"
   },
+  "IsLUB.unique": {
+   "file": "Mathlib/Order/Bounds/Basic.lean",
+   "module": "Mathlib.Order.Bounds.Basic",
+   "line": 887,
+   "end": 888,
+   "start": 886,
+   "kind": "theorem"
+  },
   "IsLasker": {
    "file": "Mathlib/RingTheory/Lasker.lean",
    "module": "Mathlib.RingTheory.Lasker",
@@ -74216,6 +74723,38 @@
    "end": 39,
    "start": 36,
    "kind": "def"
+  },
+  "IsLeast": {
+   "file": "Mathlib/Order/Bounds/Defs.lean",
+   "module": "Mathlib.Order.Bounds.Defs",
+   "line": 48,
+   "end": 49,
+   "start": 45,
+   "kind": "def"
+  },
+  "IsLeast.isGLB": {
+   "file": "Mathlib/Order/Bounds/Basic.lean",
+   "module": "Mathlib.Order.Bounds.Basic",
+   "line": 269,
+   "end": 270,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "IsLeast.minimal_iff": {
+   "file": "Mathlib/Order/Minimal.lean",
+   "module": "Mathlib.Order.Minimal",
+   "line": 417,
+   "end": 418,
+   "start": 416,
+   "kind": "theorem"
+  },
+  "IsLeast.unique": {
+   "file": "Mathlib/Order/Bounds/Basic.lean",
+   "module": "Mathlib.Order.Bounds.Basic",
+   "line": 879,
+   "end": 880,
+   "start": 878,
+   "kind": "theorem"
   },
   "IsLeftUniformGroup": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -75919,6 +76458,14 @@
    "end": 222,
    "start": 216,
    "kind": "lemma"
+  },
+  "IsOfFinOrder": {
+   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+   "module": "Mathlib.GroupTheory.OrderOfElement",
+   "line": 67,
+   "end": 68,
+   "start": 63,
+   "kind": "def"
   },
   "IsOpen": {
    "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -78165,6 +78712,14 @@
    "line": 315,
    "end": 326,
    "start": 314,
+   "kind": "theorem"
+  },
+  "IsSimpleGroup.prime_card": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 239,
+   "end": 256,
+   "start": 238,
    "kind": "theorem"
   },
   "IsSimpleModule": {
@@ -81726,6 +82281,14 @@
    "line": 222,
    "end": 223,
    "start": 221,
+   "kind": "def"
+  },
+  "LinearExtension": {
+   "file": "Mathlib/Order/Extension/Linear.lean",
+   "module": "Mathlib.Order.Extension.Linear",
+   "line": 79,
+   "end": 80,
+   "start": 78,
    "kind": "def"
   },
   "LinearIndepOn": {
@@ -85523,6 +86086,22 @@
    "line": 793,
    "end": 795,
    "start": 790,
+   "kind": "theorem"
+  },
+  "List.formPerm": {
+   "file": "Mathlib/GroupTheory/Perm/List.lean",
+   "module": "Mathlib.GroupTheory.Perm.List",
+   "line": 54,
+   "end": 55,
+   "start": 49,
+   "kind": "def"
+  },
+  "List.formPerm_cons_cons": {
+   "file": "Mathlib/GroupTheory/Perm/List.lean",
+   "module": "Mathlib.GroupTheory.Perm.List",
+   "line": 66,
+   "end": 68,
+   "start": 65,
    "kind": "theorem"
   },
   "List.map_length_splitWrtComposition": {
@@ -107073,6 +107652,14 @@
    "start": 96,
    "kind": "theorem"
   },
+  "Monoid.exponent_eq_iSup_orderOf": {
+   "file": "Mathlib/GroupTheory/Exponent.lean",
+   "module": "Mathlib.GroupTheory.Exponent",
+   "line": 481,
+   "end": 496,
+   "start": 480,
+   "kind": "theorem"
+  },
   "Monoid.le_minOrder_iff_forall_subgroup": {
    "file": "Mathlib/GroupTheory/Order/Min.lean",
    "module": "Mathlib.GroupTheory.Order.Min",
@@ -107112,6 +107699,14 @@
    "end": 68,
    "start": 66,
    "kind": "lemma"
+  },
+  "Monoid.pow_exponent_eq_one": {
+   "file": "Mathlib/GroupTheory/Exponent.lean",
+   "module": "Mathlib.GroupTheory.Exponent",
+   "line": 151,
+   "end": 156,
+   "start": 150,
+   "kind": "theorem"
   },
   "MonoidAlgebra": {
    "file": "Mathlib/Algebra/MonoidAlgebra/Defs.lean",
@@ -107256,6 +107851,25 @@
    "start": 544,
    "kind": "lemma"
   },
+  "MonoidHom": {
+   "file": "Mathlib/Algebra/Group/Hom/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Hom.Defs",
+   "line": 367,
+   "end": 368,
+   "start": 358,
+   "kind": "structure",
+   "wikidata": [
+    "Q868169"
+   ]
+  },
+  "MonoidHom.comp": {
+   "file": "Mathlib/Algebra/Group/Hom/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Hom.Defs",
+   "line": 796,
+   "end": 800,
+   "start": 793,
+   "kind": "def"
+  },
   "MonoidHom.domRestrict_surjective": {
    "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
    "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
@@ -107264,12 +107878,36 @@
    "start": 101,
    "kind": "theorem"
   },
+  "MonoidHom.eq_iff": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Ker.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Ker",
+   "line": 269,
+   "end": 272,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "MonoidHom.eq_iff_eq_on_generator": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 821,
+   "end": 825,
+   "start": 817,
+   "kind": "lemma"
+  },
   "MonoidHom.ergodic_of_dense_iUnion_preimage_one": {
    "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
    "module": "Mathlib.Dynamics.Ergodic.Action.OfMinimal",
    "line": 259,
    "end": 263,
    "start": 251,
+   "kind": "theorem"
+  },
+  "MonoidHom.isMulCommutative_of_isCyclic_of_ker_le_center": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 181,
+   "end": 199,
+   "start": 176,
    "kind": "theorem"
   },
   "MonoidHom.isOpenMap_of_sigmaCompact": {
@@ -107336,6 +107974,38 @@
    "start": 83,
    "kind": "lemma"
   },
+  "MonoidHom.ker": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Ker.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Ker",
+   "line": 239,
+   "end": 244,
+   "start": 234,
+   "kind": "def"
+  },
+  "MonoidHom.ker_eq_bot_iff": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Ker.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Ker",
+   "line": 324,
+   "end": 326,
+   "start": 323,
+   "kind": "theorem"
+  },
+  "MonoidHom.ker_le_comap": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Ker.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Ker",
+   "line": 288,
+   "end": 289,
+   "start": 287,
+   "kind": "theorem"
+  },
+  "MonoidHom.map_cyclic": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic/Basic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic",
+   "line": 83,
+   "end": 89,
+   "start": 82,
+   "kind": "theorem"
+  },
   "MonoidHom.measurePreserving": {
    "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
    "module": "Mathlib.MeasureTheory.Measure.Haar.Unique",
@@ -107343,6 +108013,38 @@
    "end": 969,
    "start": 945,
    "kind": "theorem"
+  },
+  "MonoidHom.noncommCoprod": {
+   "file": "Mathlib/GroupTheory/NoncommCoprod.lean",
+   "module": "Mathlib.GroupTheory.NoncommCoprod",
+   "line": 86,
+   "end": 89,
+   "start": 77,
+   "kind": "def"
+  },
+  "MonoidHom.noncommCoprod_injective": {
+   "file": "Mathlib/GroupTheory/NoncommCoprod.lean",
+   "module": "Mathlib.GroupTheory.NoncommCoprod",
+   "line": 127,
+   "end": 140,
+   "start": 127,
+   "kind": "lemma"
+  },
+  "MonoidHom.noncommCoprod_range": {
+   "file": "Mathlib/GroupTheory/NoncommCoprod.lean",
+   "module": "Mathlib.GroupTheory.NoncommCoprod",
+   "line": 142,
+   "end": 153,
+   "start": 142,
+   "kind": "lemma"
+  },
+  "MonoidHom.range": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Ker.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Ker",
+   "line": 67,
+   "end": 68,
+   "start": 65,
+   "kind": "def"
   },
   "MonoidHom.transferCenterPow": {
    "file": "Mathlib/GroupTheory/Transfer.lean",
@@ -108124,6 +108826,14 @@
    "start": 504,
    "kind": "theorem"
   },
+  "MulAut": {
+   "file": "Mathlib/Algebra/Group/End.lean",
+   "module": "Mathlib.Algebra.Group.End",
+   "line": 699,
+   "end": 700,
+   "start": 697,
+   "kind": "abbrev"
+  },
   "MulChar.IsQuadratic": {
    "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
    "module": "Mathlib.NumberTheory.MulChar.Basic",
@@ -108220,6 +108930,14 @@
    "start": 55,
    "kind": "lemma"
   },
+  "MulEquiv": {
+   "file": "Mathlib/Algebra/Group/Equiv/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Equiv.Defs",
+   "line": 74,
+   "end": 74,
+   "start": 72,
+   "kind": "structure"
+  },
   "MulEquiv.mulDissociated_preimage": {
    "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
    "module": "Mathlib.Combinatorics.Additive.Dissociation",
@@ -108227,6 +108945,14 @@
    "end": 86,
    "start": 83,
    "kind": "lemma"
+  },
+  "MulEquiv.symm": {
+   "file": "Mathlib/Algebra/Group/Equiv/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Equiv.Defs",
+   "line": 285,
+   "end": 286,
+   "start": 283,
+   "kind": "def"
   },
   "MulEquivClass.isMulFreimanIso": {
    "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
@@ -109882,6 +110608,17 @@
    "start": 221,
    "kind": "theorem"
   },
+  "Nat.factorial": {
+   "file": "Mathlib/Data/Nat/Factorial/Basic.lean",
+   "module": "Mathlib.Data.Nat.Factorial.Basic",
+   "line": 37,
+   "end": 39,
+   "start": 35,
+   "kind": "def",
+   "wikidata": [
+    "Q120976"
+   ]
+  },
   "Nat.factorization": {
    "file": "Mathlib/Data/Nat/Factorization/Defs.lean",
    "module": "Mathlib.Data.Nat.Factorization.Defs",
@@ -109962,6 +110699,14 @@
    "start": 153,
    "kind": "theorem"
   },
+  "Nat.fib": {
+   "file": "Mathlib/Data/Nat/Fib/Basic.lean",
+   "module": "Mathlib.Data.Nat.Fib.Basic",
+   "line": 56,
+   "end": 57,
+   "start": 49,
+   "kind": "def"
+  },
   "Nat.forall_exists_prime_gt_and_zmodEq": {
    "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
    "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
@@ -110029,6 +110774,14 @@
    "end": 53,
    "start": 51,
    "kind": "theorem"
+  },
+  "Nat.isLeast_find": {
+   "file": "Mathlib/Order/Nat.lean",
+   "module": "Mathlib.Order.Nat",
+   "line": 40,
+   "end": 42,
+   "start": 39,
+   "kind": "lemma"
   },
   "Nat.isLinearSet_iff_exists_matrix": {
    "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Basic.lean",
@@ -110298,6 +111051,22 @@
    "start": 71,
    "kind": "theorem"
   },
+  "Nat.rec_add_one": {
+   "file": "Mathlib/Data/Nat/Init.lean",
+   "module": "Mathlib.Data.Nat.Init",
+   "line": 121,
+   "end": 122,
+   "start": 121,
+   "kind": "lemma"
+  },
+  "Nat.rec_zero": {
+   "file": "Mathlib/Data/Nat/Init.lean",
+   "module": "Mathlib.Data.Nat.Init",
+   "line": 117,
+   "end": 118,
+   "start": 116,
+   "kind": "lemma"
+  },
   "Nat.rfind": {
    "file": "Mathlib/Computability/Partrec.lean",
    "module": "Mathlib.Computability.Partrec",
@@ -110424,6 +111193,14 @@
    "line": 169,
    "end": 175,
    "start": 169,
+   "kind": "theorem"
+  },
+  "Nat.strong_induction_on": {
+   "file": "Mathlib/Data/Nat/Init.lean",
+   "module": "Mathlib.Data.Nat.Init",
+   "line": 261,
+   "end": 263,
+   "start": 260,
    "kind": "theorem"
   },
   "Nat.sub_one_mul_factorization_factorial": {
@@ -125696,6 +126473,14 @@
    "start": 29,
    "kind": "instance"
   },
+  "Prod.instGroup": {
+   "file": "Mathlib/Algebra/Group/Prod.lean",
+   "module": "Mathlib.Algebra.Group.Prod",
+   "line": 135,
+   "end": 136,
+   "start": 134,
+   "kind": "instance"
+  },
   "Prod.instHeytingAlgebra": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -125766,6 +126551,14 @@
    "line": 257,
    "end": 257,
    "start": 257,
+   "kind": "lemma"
+  },
+  "Prod.orderOf_mk": {
+   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+   "module": "Mathlib.GroupTheory.OrderOfElement",
+   "line": 1415,
+   "end": 1416,
+   "start": 1414,
    "kind": "lemma"
   },
   "Prod.spectrum_eq": {
@@ -127872,6 +128665,22 @@
    "start": 689,
    "kind": "instance"
   },
+  "QuotientGroup.Quotient.group": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Defs",
+   "line": 72,
+   "end": 73,
+   "start": 71,
+   "kind": "instance"
+  },
+  "QuotientGroup.comapMk'OrderIso": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Basic.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Basic",
+   "line": 381,
+   "end": 387,
+   "start": 377,
+   "kind": "def"
+  },
   "QuotientGroup.completeSpace_left'": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
@@ -127984,6 +128793,78 @@
    "start": 105,
    "kind": "theorem"
   },
+  "QuotientGroup.ker_lift": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Defs",
+   "line": 277,
+   "end": 280,
+   "start": 276,
+   "kind": "theorem"
+  },
+  "QuotientGroup.ker_mk'": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Defs",
+   "line": 142,
+   "end": 143,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "QuotientGroup.leftRel": {
+   "file": "Mathlib/GroupTheory/Coset/Defs.lean",
+   "module": "Mathlib.GroupTheory.Coset.Defs",
+   "line": 66,
+   "end": 67,
+   "start": 61,
+   "kind": "def"
+  },
+  "QuotientGroup.leftRel_apply": {
+   "file": "Mathlib/GroupTheory/Coset/Defs.lean",
+   "module": "Mathlib.GroupTheory.Coset.Defs",
+   "line": 71,
+   "end": 77,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "QuotientGroup.lift": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Defs",
+   "line": 249,
+   "end": 250,
+   "start": 245,
+   "kind": "def"
+  },
+  "QuotientGroup.lift_mk'": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Defs",
+   "line": 257,
+   "end": 258,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "QuotientGroup.mk'": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Defs",
+   "line": 88,
+   "end": 89,
+   "start": 86,
+   "kind": "def"
+  },
+  "QuotientGroup.mk'_surjective": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Defs",
+   "line": 100,
+   "end": 101,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "QuotientGroup.monoidHom_ext": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Defs.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Defs",
+   "line": 116,
+   "end": 117,
+   "start": 108,
+   "kind": "theorem"
+  },
   "QuotientGroup.nhds_eq": {
    "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
    "module": "Mathlib.Topology.Algebra.Group.Quotient",
@@ -127991,6 +128872,69 @@
    "end": 129,
    "start": 125,
    "kind": "theorem"
+  },
+  "QuotientGroup.quotientInfEquivProdNormalQuotient": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Basic.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Basic",
+   "line": 306,
+   "end": 308,
+   "start": 302,
+   "kind": "def",
+   "lists": [
+    [
+     "1000",
+     "Q1065966",
+     "Isomorphism theorem"
+    ]
+   ]
+  },
+  "QuotientGroup.quotientKerEquivRange": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Basic.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Basic",
+   "line": 134,
+   "end": 135,
+   "start": 130,
+   "kind": "def",
+   "lists": [
+    [
+     "1000",
+     "Q1065966",
+     "Isomorphism theorem"
+    ],
+    [
+     "1000",
+     "Q1187646",
+     "Fundamental theorem on homomorphisms"
+    ]
+   ]
+  },
+  "QuotientGroup.quotientQuotientEquivQuotient": {
+   "file": "Mathlib/GroupTheory/QuotientGroup/Basic.lean",
+   "module": "Mathlib.GroupTheory.QuotientGroup.Basic",
+   "line": 345,
+   "end": 349,
+   "start": 342,
+   "kind": "def",
+   "lists": [
+    [
+     "1000",
+     "Q1065966",
+     "Isomorphism theorem"
+    ],
+    [
+     "1000",
+     "Q3527189",
+     "Lattice theorem"
+    ]
+   ]
+  },
+  "QuotientGroup.quotientRightRelEquivQuotientLeftRel": {
+   "file": "Mathlib/GroupTheory/Coset/Defs.lean",
+   "module": "Mathlib.GroupTheory.Coset.Defs",
+   "line": 130,
+   "end": 150,
+   "start": 128,
+   "kind": "def"
   },
   "QuotientGroup.t1Space_iff": {
    "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
@@ -136016,6 +136960,14 @@
    "start": 229,
    "kind": "theorem"
   },
+  "Set.InjOn.image_iInter_eq": {
+   "file": "Mathlib/Data/Set/Lattice/Image.lean",
+   "module": "Mathlib.Data.Set.Lattice.Image",
+   "line": 215,
+   "end": 227,
+   "start": 215,
+   "kind": "theorem"
+  },
   "Set.Intersecting": {
    "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
    "module": "Mathlib.Combinatorics.SetFamily.Intersecting",
@@ -136383,6 +137335,38 @@
    "start": 98,
    "kind": "lemma"
   },
+  "Set.image": {
+   "file": "Mathlib/Data/Set/Defs.lean",
+   "module": "Mathlib.Data.Set.Defs",
+   "line": 261,
+   "end": 261,
+   "start": 259,
+   "kind": "def"
+  },
+  "Set.image_iInter_subset": {
+   "file": "Mathlib/Data/Set/Lattice/Image.lean",
+   "module": "Mathlib.Data.Set.Lattice.Image",
+   "line": 160,
+   "end": 161,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "Set.image_iUnion": {
+   "file": "Mathlib/Data/Set/Lattice/Image.lean",
+   "module": "Mathlib.Data.Set.Lattice.Image",
+   "line": 314,
+   "end": 316,
+   "start": 314,
+   "kind": "theorem"
+  },
+  "Set.image_preimage_eq_inter_range": {
+   "file": "Mathlib/Data/Set/Image.lean",
+   "module": "Mathlib.Data.Set.Image",
+   "line": 706,
+   "end": 707,
+   "start": 706,
+   "kind": "theorem"
+  },
   "Set.isClosed_centralizer": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -136455,6 +137439,54 @@
    "start": 215,
    "kind": "theorem"
   },
+  "Set.preimage": {
+   "file": "Mathlib/Data/Set/Operations.lean",
+   "module": "Mathlib.Data.Set.Operations",
+   "line": 131,
+   "end": 131,
+   "start": 128,
+   "kind": "def"
+  },
+  "Set.preimage_compl": {
+   "file": "Mathlib/Data/Set/Image.lean",
+   "module": "Mathlib.Data.Set.Image",
+   "line": 81,
+   "end": 82,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "Set.preimage_iInter": {
+   "file": "Mathlib/Data/Set/Lattice/Image.lean",
+   "module": "Mathlib.Data.Set.Lattice.Image",
+   "line": 406,
+   "end": 407,
+   "start": 406,
+   "kind": "theorem"
+  },
+  "Set.preimage_iUnion": {
+   "file": "Mathlib/Data/Set/Lattice/Image.lean",
+   "module": "Mathlib.Data.Set.Lattice.Image",
+   "line": 391,
+   "end": 392,
+   "start": 390,
+   "kind": "theorem"
+  },
+  "Set.preimage_image_eq": {
+   "file": "Mathlib/Data/Set/Image.lean",
+   "module": "Mathlib.Data.Set.Image",
+   "line": 435,
+   "end": 436,
+   "start": 434,
+   "kind": "theorem"
+  },
+  "Set.range_quotient_lift": {
+   "file": "Mathlib/Data/Set/Image.lean",
+   "module": "Mathlib.Data.Set.Image",
+   "line": 858,
+   "end": 860,
+   "start": 857,
+   "kind": "theorem"
+  },
   "Set.ruzsa_covering_mul": {
    "file": "Mathlib/Combinatorics/Additive/RuzsaCovering.lean",
    "module": "Mathlib.Combinatorics.Additive.RuzsaCovering",
@@ -136470,6 +137502,14 @@
    "end": 159,
    "start": 127,
    "kind": "instance"
+  },
+  "Set.subset_preimage_image": {
+   "file": "Mathlib/Data/Set/Image.lean",
+   "module": "Mathlib.Data.Set.Image",
+   "line": 428,
+   "end": 429,
+   "start": 428,
+   "kind": "theorem"
   },
   "Set.termDefinable_empty_withConstants_iff": {
    "file": "Mathlib/ModelTheory/Definability.lean",
@@ -136526,6 +137566,118 @@
    "end": 98,
    "start": 97,
    "kind": "def"
+  },
+  "Setoid.Partition.orderIso": {
+   "file": "Mathlib/Order/Setoid/Partition.lean",
+   "module": "Mathlib.Order.Setoid.Partition",
+   "line": 274,
+   "end": 283,
+   "start": 272,
+   "kind": "def"
+  },
+  "Setoid.classes": {
+   "file": "Mathlib/Order/Setoid/Partition.lean",
+   "module": "Mathlib.Order.Setoid.Partition",
+   "line": 61,
+   "end": 62,
+   "start": 60,
+   "kind": "def"
+  },
+  "Setoid.classes_mkClasses": {
+   "file": "Mathlib/Order/Setoid/Partition.lean",
+   "module": "Mathlib.Order.Setoid.Partition",
+   "line": 233,
+   "end": 240,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "Setoid.eq_of_mem_classes": {
+   "file": "Mathlib/Order/Setoid/Partition.lean",
+   "module": "Mathlib.Order.Setoid.Partition",
+   "line": 107,
+   "end": 109,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "Setoid.eqvGen_le": {
+   "file": "Mathlib/Order/Setoid/Basic.lean",
+   "module": "Mathlib.Order.Setoid.Basic",
+   "line": 321,
+   "end": 322,
+   "start": 319,
+   "kind": "theorem"
+  },
+  "Setoid.isPartition_classes": {
+   "file": "Mathlib/Order/Setoid/Partition.lean",
+   "module": "Mathlib.Order.Setoid.Partition",
+   "line": 201,
+   "end": 202,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "Setoid.ker": {
+   "file": "Mathlib/Order/Setoid/Basic.lean",
+   "module": "Mathlib.Order.Setoid.Basic",
+   "line": 80,
+   "end": 81,
+   "start": 78,
+   "kind": "def"
+  },
+  "Setoid.liftEquiv": {
+   "file": "Mathlib/Order/Setoid/Basic.lean",
+   "module": "Mathlib.Order.Setoid.Basic",
+   "line": 352,
+   "end": 355,
+   "start": 350,
+   "kind": "def"
+  },
+  "Setoid.lift_injective_iff_ker_eq_of_le": {
+   "file": "Mathlib/Order/Setoid/Basic.lean",
+   "module": "Mathlib.Order.Setoid.Basic",
+   "line": 385,
+   "end": 387,
+   "start": 385,
+   "kind": "theorem"
+  },
+  "Setoid.lift_unique": {
+   "file": "Mathlib/Order/Setoid/Basic.lean",
+   "module": "Mathlib.Order.Setoid.Basic",
+   "line": 358,
+   "end": 361,
+   "start": 357,
+   "kind": "theorem"
+  },
+  "Setoid.mem_classes": {
+   "file": "Mathlib/Order/Setoid/Partition.lean",
+   "module": "Mathlib.Order.Setoid.Partition",
+   "line": 64,
+   "end": 65,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "Setoid.mkClasses_classes": {
+   "file": "Mathlib/Order/Setoid/Partition.lean",
+   "module": "Mathlib.Order.Setoid.Partition",
+   "line": 154,
+   "end": 157,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "Setoid.quotientKerEquivRange": {
+   "file": "Mathlib/Order/Setoid/Basic.lean",
+   "module": "Mathlib.Order.Setoid.Basic",
+   "line": 402,
+   "end": 403,
+   "start": 400,
+   "kind": "def"
+  },
+  "Setoid.rel_iff_exists_classes": {
+   "file": "Mathlib/Order/Setoid/Partition.lean",
+   "module": "Mathlib.Order.Setoid.Partition",
+   "line": 86,
+   "end": 89,
+   "start": 86,
+   "kind": "theorem"
   },
   "SheafOfModules.forgetPreservesLimitsOfSize": {
    "file": "Mathlib/Algebra/Category/ModuleCat/Sheaf/Limits.lean",
@@ -140793,6 +141945,14 @@
    "start": 76,
    "kind": "lemma"
   },
+  "Subgroup": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Defs",
+   "line": 299,
+   "end": 301,
+   "start": 297,
+   "kind": "structure"
+  },
   "Subgroup.Commensurable": {
    "file": "Mathlib/GroupTheory/Commensurable.lean",
    "module": "Mathlib.GroupTheory.Commensurable",
@@ -140865,6 +142025,30 @@
    "start": 167,
    "kind": "lemma"
   },
+  "Subgroup.Normal": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Defs",
+   "line": 604,
+   "end": 606,
+   "start": 603,
+   "kind": "class"
+  },
+  "Subgroup.Normal.comap": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Basic",
+   "line": 988,
+   "end": 989,
+   "start": 987,
+   "kind": "theorem"
+  },
+  "Subgroup.Normal.map": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Basic",
+   "line": 835,
+   "end": 839,
+   "start": 834,
+   "kind": "theorem"
+  },
   "Subgroup.Normal.quotient_commutative_iff_commutator_le": {
    "file": "Mathlib/GroupTheory/Commutator/Basic.lean",
    "module": "Mathlib.GroupTheory.Commutator.Basic",
@@ -140921,6 +142105,14 @@
    "start": 124,
    "kind": "theorem"
   },
+  "Subgroup.card_mul_eq_card_subgroup_mul_card_quotient": {
+   "file": "Mathlib/GroupTheory/Coset/Card.lean",
+   "module": "Mathlib.GroupTheory.Coset.Card",
+   "line": 64,
+   "end": 70,
+   "start": 63,
+   "kind": "lemma"
+  },
   "Subgroup.card_mul_index": {
    "file": "Mathlib/GroupTheory/Index.lean",
    "module": "Mathlib.GroupTheory.Index",
@@ -140968,6 +142160,22 @@
    "start": 31,
    "kind": "def"
   },
+  "Subgroup.closure": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
+   "line": 330,
+   "end": 331,
+   "start": 328,
+   "kind": "def"
+  },
+  "Subgroup.closure_le": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
+   "line": 356,
+   "end": 357,
+   "start": 353,
+   "kind": "theorem"
+  },
   "Subgroup.closure_mul_image_eq": {
    "file": "Mathlib/GroupTheory/Schreier.lean",
    "module": "Mathlib.GroupTheory.Schreier",
@@ -140993,6 +142201,38 @@
    "line": 68,
    "end": 89,
    "start": 67,
+   "kind": "theorem"
+  },
+  "Subgroup.closure_toSubmonoid": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Pointwise",
+   "line": 113,
+   "end": 121,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "Subgroup.coe_iInf": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
+   "line": 257,
+   "end": 258,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "Subgroup.comap": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Map.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Map",
+   "line": 73,
+   "end": 76,
+   "start": 69,
+   "kind": "def"
+  },
+  "Subgroup.commute_of_normal_of_disjoint": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Basic",
+   "line": 1109,
+   "end": 1121,
+   "start": 1107,
    "kind": "theorem"
   },
   "Subgroup.connectedComponentOfOne": {
@@ -141075,6 +142315,14 @@
    "start": 69,
    "kind": "lemma"
   },
+  "Subgroup.eq_bot_or_eq_top_of_prime_card": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic/Subgroup.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup",
+   "line": 91,
+   "end": 95,
+   "start": 90,
+   "kind": "theorem"
+  },
   "Subgroup.exists_finiteIndex_of_leftCoset_cover": {
    "file": "Mathlib/GroupTheory/CosetCover.lean",
    "module": "Mathlib.GroupTheory.CosetCover",
@@ -141097,6 +142345,14 @@
    "line": 277,
    "end": 292,
    "start": 274,
+   "kind": "theorem"
+  },
+  "Subgroup.exists_zpowers_eq_of_zpowers_eq_top": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 492,
+   "end": 497,
+   "start": 488,
    "kind": "theorem"
   },
   "Subgroup.fg_of_index_ne_zero": {
@@ -141123,12 +142379,31 @@
    "start": 333,
    "kind": "def"
   },
+  "Subgroup.index": {
+   "file": "Mathlib/GroupTheory/Index.lean",
+   "module": "Mathlib.GroupTheory.Index",
+   "line": 56,
+   "end": 57,
+   "start": 53,
+   "kind": "def",
+   "wikidata": [
+    "Q1464168"
+   ]
+  },
   "Subgroup.index_centralizer_eq_ncard": {
    "file": "Mathlib/GroupTheory/Index.lean",
    "module": "Mathlib.GroupTheory.Index",
    "line": 963,
    "end": 966,
    "start": 962,
+   "kind": "theorem"
+  },
+  "Subgroup.index_ker": {
+   "file": "Mathlib/GroupTheory/Index.lean",
+   "module": "Mathlib.GroupTheory.Index",
+   "line": 286,
+   "end": 287,
+   "start": 285,
    "kind": "theorem"
   },
   "Subgroup.index_map": {
@@ -141145,6 +142420,14 @@
    "line": 93,
    "end": 96,
    "start": 92,
+   "kind": "theorem"
+  },
+  "Subgroup.index_zpowers_zpow": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 457,
+   "end": 459,
+   "start": 453,
    "kind": "theorem"
   },
   "Subgroup.isClosed_of_discreteTopology": {
@@ -141178,6 +142461,14 @@
    "end": 1040,
    "start": 1033,
    "kind": "theorem"
+  },
+  "Subgroup.isCyclic": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic/Subgroup.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup",
+   "line": 178,
+   "end": 196,
+   "start": 177,
+   "kind": "instance"
   },
   "Subgroup.isCyclic_iff_discreteTopology": {
    "file": "Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean",
@@ -141330,6 +142621,14 @@
    "start": 515,
    "kind": "theorem"
   },
+  "Subgroup.map": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Map.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Map",
+   "line": 113,
+   "end": 118,
+   "start": 109,
+   "kind": "def"
+  },
   "Subgroup.map_derivedSeries_eq": {
    "file": "Mathlib/GroupTheory/Solvable.lean",
    "module": "Mathlib.GroupTheory.Solvable",
@@ -141344,6 +142643,22 @@
    "line": 93,
    "end": 97,
    "start": 92,
+   "kind": "theorem"
+  },
+  "Subgroup.mem_zpowers_iff": {
+   "file": "Mathlib/Algebra/Group/Subgroup/ZPowers/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.ZPowers.Basic",
+   "line": 58,
+   "end": 59,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "Subgroup.mul_normal": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Pointwise",
+   "line": 309,
+   "end": 310,
+   "start": 306,
    "kind": "theorem"
   },
   "Subgroup.nilpotencyClass_le": {
@@ -141410,6 +142725,14 @@
    "start": 739,
    "kind": "theorem"
   },
+  "Subgroup.normal_inf_normal": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Basic",
+   "line": 1089,
+   "end": 1090,
+   "start": 1088,
+   "kind": "instance"
+  },
   "Subgroup.normal_le_normalCore": {
    "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
    "module": "Mathlib.Algebra.Group.Subgroup.Basic",
@@ -141457,6 +142780,14 @@
    "end": 201,
    "start": 198,
    "kind": "theorem"
+  },
+  "Subgroup.ofDiv": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Defs",
+   "line": 479,
+   "end": 488,
+   "start": 477,
+   "kind": "def"
   },
   "Subgroup.properlyDiscontinuousSMul_iff_of_isFiniteRelIndex": {
    "file": "Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean",
@@ -141522,6 +142853,22 @@
    "start": 171,
    "kind": "theorem"
   },
+  "Subgroup.relIndex_map_map": {
+   "file": "Mathlib/GroupTheory/Index.lean",
+   "module": "Mathlib.GroupTheory.Index",
+   "line": 99,
+   "end": 101,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "Subgroup.relIndex_mul_card": {
+   "file": "Mathlib/GroupTheory/Index.lean",
+   "module": "Mathlib.GroupTheory.Index",
+   "line": 365,
+   "end": 366,
+   "start": 364,
+   "kind": "theorem"
+  },
   "Subgroup.relIndex_mul_index": {
    "file": "Mathlib/GroupTheory/Index.lean",
    "module": "Mathlib.GroupTheory.Index",
@@ -141529,6 +142876,30 @@
    "end": 108,
    "start": 105,
    "kind": "theorem"
+  },
+  "Subgroup.sq_mem_of_index_two": {
+   "file": "Mathlib/GroupTheory/Index.lean",
+   "module": "Mathlib.GroupTheory.Index",
+   "line": 254,
+   "end": 255,
+   "start": 253,
+   "kind": "theorem"
+  },
+  "Subgroup.sup_eq_closure_mul": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Pointwise",
+   "line": 258,
+   "end": 262,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "Subgroup.sup_normal": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Pointwise",
+   "line": 377,
+   "end": 382,
+   "start": 376,
+   "kind": "instance"
   },
   "Subgroup.tendsto_coe_cofinite_of_isDiscrete": {
    "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -141576,6 +142947,14 @@
    "line": 300,
    "end": 304,
    "start": 299,
+   "kind": "theorem"
+  },
+  "SubgroupClass.subset_union": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Defs",
+   "line": 183,
+   "end": 190,
+   "start": 182,
    "kind": "theorem"
   },
   "Submodule": {
@@ -159559,6 +160938,14 @@
    "start": 193,
    "kind": "theorem"
   },
+  "alternatingGroup.kleinFour": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour",
+   "line": 65,
+   "end": 66,
+   "start": 62,
+   "kind": "def"
+  },
   "alternatingGroup.kleinFour_card_of_card_eq_four": {
    "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
    "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour",
@@ -159573,6 +160960,14 @@
    "line": 191,
    "end": 230,
    "start": 191,
+   "kind": "theorem"
+  },
+  "alternatingGroup.kleinFour_isKleinFour": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour",
+   "line": 186,
+   "end": 189,
+   "start": 186,
    "kind": "theorem"
   },
   "alternatingGroup.normal_kleinFour": {
@@ -165458,6 +166853,21 @@
    "start": 40,
    "kind": "def"
   },
+  "extend_partialOrder": {
+   "file": "Mathlib/Order/Extension/Linear.lean",
+   "module": "Mathlib.Order.Extension.Linear",
+   "line": 28,
+   "end": 76,
+   "start": 27,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q869647",
+     "Szpilrajn extension theorem"
+    ]
+   ]
+  },
   "exteriorPower.alternatingMapLinearEquiv": {
    "file": "Mathlib/LinearAlgebra/ExteriorPower/Basic.lean",
    "module": "Mathlib.LinearAlgebra.ExteriorPower.Basic",
@@ -167554,6 +168964,14 @@
    "start": 284,
    "kind": "lemma"
   },
+  "injective_zpow_iff_not_isOfFinOrder": {
+   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+   "module": "Mathlib.GroupTheory.OrderOfElement",
+   "line": 1081,
+   "end": 1086,
+   "start": 1080,
+   "kind": "theorem"
+  },
   "inner_eq_sum_norm_sq_div_four": {
    "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Basic",
@@ -167806,6 +169224,14 @@
    "end": 781,
    "start": 780,
    "kind": "instance"
+  },
+  "intEquivOfZPowersEqTop": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 653,
+   "end": 655,
+   "start": 650,
+   "kind": "def"
   },
   "integrableOn_exp_neg_smul_of_isBigO_exp": {
    "file": "Mathlib/MeasureTheory/Integral/ExpDecay.lean",
@@ -169397,6 +170823,17 @@
    "start": 86,
    "kind": "theorem"
   },
+  "isCyclic_of_card_pow_eq_one_le": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 144,
+   "end": 150,
+   "start": 142,
+   "kind": "theorem",
+   "stacks": [
+    "09HX"
+   ]
+  },
   "isCyclic_of_injective_ringHom": {
    "file": "Mathlib/RingTheory/IntegralDomain.lean",
    "module": "Mathlib.RingTheory.IntegralDomain",
@@ -169855,6 +171292,14 @@
    "start": 101,
    "kind": "theorem"
   },
+  "isLUB_iff_le_iff": {
+   "file": "Mathlib/Order/Bounds/Basic.lean",
+   "module": "Mathlib.Order.Bounds.Basic",
+   "line": 302,
+   "end": 303,
+   "start": 301,
+   "kind": "theorem"
+  },
   "isLUB_inv'": {
    "file": "Mathlib/Algebra/Order/Group/Pointwise/Bounds.lean",
    "module": "Mathlib.Algebra.Order.Group.Pointwise.Bounds",
@@ -170085,6 +171530,14 @@
    "line": 85,
    "end": 88,
    "start": 85,
+   "kind": "theorem"
+  },
+  "isMulCommutative_of_isCyclic_quotient_center_self": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 218,
+   "end": 220,
+   "start": 215,
    "kind": "theorem"
   },
   "isMulFreimanHom_const": {
@@ -171573,6 +173026,14 @@
    "start": 161,
    "kind": "theorem"
   },
+  "leftCoset_eq_iff": {
+   "file": "Mathlib/GroupTheory/Coset/Basic.lean",
+   "module": "Mathlib.GroupTheory.Coset.Basic",
+   "line": 195,
+   "end": 206,
+   "start": 194,
+   "kind": "theorem"
+  },
   "legendreSym": {
    "file": "Mathlib/NumberTheory/LegendreSymbol/Basic.lean",
    "module": "Mathlib.NumberTheory.LegendreSymbol.Basic",
@@ -172598,6 +174059,14 @@
    "start": 191,
    "kind": "theorem"
   },
+  "map_inv": {
+   "file": "Mathlib/Algebra/Group/Hom/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Hom.Defs",
+   "line": 448,
+   "end": 450,
+   "start": 444,
+   "kind": "theorem"
+  },
   "map_mul_left_nhds_one": {
    "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
    "module": "Mathlib.Topology.Algebra.Group.Neighborhood",
@@ -173197,6 +174666,14 @@
    "start": 763,
    "kind": "theorem"
   },
+  "mem_zpowers_zpow_iff": {
+   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+   "module": "Mathlib.GroupTheory.OrderOfElement",
+   "line": 1102,
+   "end": 1105,
+   "start": 1101,
+   "kind": "theorem"
+  },
   "memℓp_gen_iff": {
    "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
    "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
@@ -173412,6 +174889,14 @@
    "start": 44,
    "kind": "lemma"
   },
+  "minimal_iff_isLeast": {
+   "file": "Mathlib/Order/Bounds/Basic.lean",
+   "module": "Mathlib.Order.Bounds.Basic",
+   "line": 809,
+   "end": 811,
+   "start": 808,
+   "kind": "theorem"
+  },
   "minimal_nonempty_closed_eq_singleton": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -173613,6 +175098,14 @@
    "end": 64,
    "start": 61,
    "kind": "lemma"
+  },
+  "mulEquivOfCyclicCardEq": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 612,
+   "end": 614,
+   "start": 610,
+   "kind": "def"
   },
   "mulRothNumber": {
    "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
@@ -174395,6 +175888,14 @@
    "start": 524,
    "kind": "theorem"
   },
+  "normal_iff_eq_cosets": {
+   "file": "Mathlib/GroupTheory/Coset/Basic.lean",
+   "module": "Mathlib.GroupTheory.Coset.Basic",
+   "line": 191,
+   "end": 192,
+   "start": 190,
+   "kind": "theorem"
+  },
   "not_acc_iff_exists_descending_chain": {
    "file": "Mathlib/Order/WellFounded.lean",
    "module": "Mathlib.Order.WellFounded",
@@ -174425,6 +175926,22 @@
    "line": 213,
    "end": 214,
    "start": 213,
+   "kind": "theorem"
+  },
+  "not_isCyclic_iff_exponent_eq_prime": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 373,
+   "end": 395,
+   "start": 370,
+   "kind": "lemma"
+  },
+  "not_isCyclic_prod_of_infinite_nontrivial": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 930,
+   "end": 933,
+   "start": 929,
    "kind": "theorem"
   },
   "not_isMeagre_of_isGδ_of_dense": {
@@ -174809,6 +176326,14 @@
    "start": 278,
    "kind": "theorem"
   },
+  "orderOf_dvd_iff_zpow_eq_one": {
+   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+   "module": "Mathlib.GroupTheory.OrderOfElement",
+   "line": 764,
+   "end": 768,
+   "start": 763,
+   "kind": "theorem"
+  },
   "orderOf_dvd_natCard": {
    "file": "Mathlib/GroupTheory/OrderOfElement.lean",
    "module": "Mathlib.GroupTheory.OrderOfElement",
@@ -174823,6 +176348,14 @@
    "line": 1008,
    "end": 1009,
    "start": 1003,
+   "kind": "theorem"
+  },
+  "orderOf_zpow'": {
+   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+   "module": "Mathlib.GroupTheory.OrderOfElement",
+   "line": 1066,
+   "end": 1068,
+   "start": 1065,
    "kind": "theorem"
   },
   "orderTopology_of_ordConnected": {
@@ -177433,6 +178966,14 @@
    "start": 72,
    "kind": "theorem"
   },
+  "subgroupOfIdempotent": {
+   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+   "module": "Mathlib.GroupTheory.OrderOfElement",
+   "line": 1324,
+   "end": 1330,
+   "start": 1322,
+   "kind": "def"
+  },
   "subset_closure": {
    "file": "Mathlib/Topology/Closure.lean",
    "module": "Mathlib.Topology.Closure",
@@ -179383,6 +180924,14 @@
    "start": 205,
    "kind": "theorem"
   },
+  "zmodMulEquivOfGenerator": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 573,
+   "end": 574,
+   "start": 568,
+   "kind": "def"
+  },
   "zorn_le_nonempty": {
    "file": "Mathlib/Order/Zorn.lean",
    "module": "Mathlib.Order.Zorn",
@@ -179413,6 +180962,38 @@
    "line": 161,
    "end": 164,
    "start": 161,
+   "kind": "theorem"
+  },
+  "zpow_add": {
+   "file": "Mathlib/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Basic",
+   "line": 824,
+   "end": 828,
+   "start": 823,
+   "kind": "lemma"
+  },
+  "zpow_eq_zpow_iff_modEq": {
+   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+   "module": "Mathlib.GroupTheory.OrderOfElement",
+   "line": 1076,
+   "end": 1078,
+   "start": 1075,
+   "kind": "theorem"
+  },
+  "zpow_mul": {
+   "file": "Mathlib/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Basic",
+   "line": 481,
+   "end": 494,
+   "start": 481,
+   "kind": "lemma"
+  },
+  "zpowers_eq_top_of_prime_card": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic/Subgroup.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup",
+   "line": 99,
+   "end": 103,
+   "start": 97,
    "kind": "theorem"
   },
   "εNFA": {

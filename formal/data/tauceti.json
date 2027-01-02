@@ -8806,6 +8806,22 @@
    "start": 112,
    "kind": "theorem"
   },
+  "Equiv.Perm.isLeast_card_sub_orbitCount": {
+   "file": "TauCeti/GroupTheory/Perm/SwapFactors.lean",
+   "module": "TauCeti.GroupTheory.Perm.SwapFactors",
+   "line": 650,
+   "end": 658,
+   "start": 648,
+   "kind": "theorem"
+  },
+  "Equiv.Perm.sign_eq_neg_one_pow_card_sub_orbitCount": {
+   "file": "TauCeti/GroupTheory/Perm/OrbitCount/Basic.lean",
+   "module": "TauCeti.GroupTheory.Perm.OrbitCount.Basic",
+   "line": 307,
+   "end": 315,
+   "start": 305,
+   "kind": "theorem"
+  },
   "Equiv.coverEntropyInf_symm_univ": {
    "file": "TauCeti/Dynamics/TopologicalEntropy/Inverse.lean",
    "module": "TauCeti.Dynamics.TopologicalEntropy.Inverse",
@@ -22522,6 +22538,14 @@
    "start": 49,
    "kind": "instance"
   },
+  "MulAction.cycleType_toPerm_self": {
+   "file": "TauCeti/GroupTheory/GroupAction/Orbit/CycleType.lean",
+   "module": "TauCeti.GroupTheory.GroupAction.Orbit.CycleType",
+   "line": 114,
+   "end": 118,
+   "start": 110,
+   "kind": "theorem"
+  },
   "MulAction.exists_bounded_iterate_transitions": {
    "file": "TauCeti/Dynamics/Transitions.lean",
    "module": "TauCeti.Dynamics.Transitions",
@@ -22560,6 +22584,14 @@
    "line": 78,
    "end": 81,
    "start": 74,
+   "kind": "theorem"
+  },
+  "MulAction.fullCycleType_toPerm_eq_replicate": {
+   "file": "TauCeti/GroupTheory/GroupAction/Orbit/CycleType.lean",
+   "module": "TauCeti.GroupTheory.GroupAction.Orbit.CycleType",
+   "line": 70,
+   "end": 91,
+   "start": 65,
    "kind": "theorem"
   },
   "MulAction.isGδ_setOf_dense_orbit": {
@@ -22616,6 +22648,14 @@
    "line": 126,
    "end": 132,
    "start": 122,
+   "kind": "theorem"
+  },
+  "MulAut.eq_one_or_apply_eq_inv_of_mulEquiv_int": {
+   "file": "TauCeti/GroupTheory/Automorphism/InfiniteCyclic.lean",
+   "module": "TauCeti.GroupTheory.Automorphism.InfiniteCyclic",
+   "line": 30,
+   "end": 36,
+   "start": 28,
    "kind": "theorem"
   },
   "MulChar.gauss_zmod": {
@@ -28322,6 +28362,14 @@
    "start": 161,
    "kind": "theorem"
   },
+  "Subgroup.IsComplement'.prodMulEquiv": {
+   "file": "TauCeti/GroupTheory/Complement/Prod.lean",
+   "module": "TauCeti.GroupTheory.Complement.Prod",
+   "line": 181,
+   "end": 188,
+   "start": 179,
+   "kind": "def"
+  },
   "Subgroup.IsCompositionStep": {
    "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
    "module": "TauCeti.GroupTheory.CompositionSeries.Basic",
@@ -28552,6 +28600,14 @@
    "line": 116,
    "end": 125,
    "start": 113,
+   "kind": "theorem"
+  },
+  "Subgroup.fin_three_cases": {
+   "file": "TauCeti/GroupTheory/Perm/FinThree/Subgroup.lean",
+   "module": "TauCeti.GroupTheory.Perm.FinThree.Subgroup",
+   "line": 27,
+   "end": 53,
+   "start": 26,
    "kind": "theorem"
   },
   "Subgroup.freeLocus_nonempty": {
@@ -58596,12 +58652,28 @@
    "start": 73,
    "kind": "lemma"
   },
+  "TauCeti.card_classFinset_alternatingGroupFiveClassData": {
+   "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Five.lean",
+   "module": "TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Alternating.Five",
+   "line": 436,
+   "end": 483,
+   "start": 434,
+   "kind": "theorem"
+  },
   "TauCeti.card_classes_alternatingGroupFourClassData": {
    "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
    "module": "TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Alternating.Four",
    "line": 91,
    "end": 94,
    "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.card_conjClasses_perm": {
+   "file": "TauCeti/RepresentationTheory/Symmetric/Partitions.lean",
+   "module": "TauCeti.RepresentationTheory.Symmetric.Partitions",
+   "line": 166,
+   "end": 168,
+   "start": 164,
    "kind": "theorem"
   },
   "TauCeti.card_cuspOrbit_Gamma_two": {
@@ -68587,6 +68659,14 @@
    "start": 282,
    "kind": "theorem"
   },
+  "TauCeti.ker_symmetricGroupFourMatchingHom": {
+   "file": "TauCeti/GroupTheory/Perm/FinFour/Matching.lean",
+   "module": "TauCeti.GroupTheory.Perm.FinFour.Matching",
+   "line": 257,
+   "end": 271,
+   "start": 255,
+   "kind": "theorem"
+  },
   "TauCeti.ker_vanKampenLift": {
    "file": "TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Presentation/Basic.lean",
    "module": "TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Presentation.Basic",
@@ -71462,6 +71542,14 @@
    "start": 75,
    "kind": "theorem"
   },
+  "TauCeti.normal_map_subtype_kleinFour": {
+   "file": "TauCeti/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+   "module": "TauCeti.GroupTheory.SpecificGroups.Alternating.KleinFour",
+   "line": 83,
+   "end": 92,
+   "start": 81,
+   "kind": "instance"
+  },
   "TauCeti.normal_normalClosure_of_isAlgClosed": {
    "file": "TauCeti/FieldTheory/Normal/Closure.lean",
    "module": "TauCeti.FieldTheory.Normal.Closure",
@@ -71798,6 +71886,14 @@
    "start": 113,
    "kind": "instance"
   },
+  "TauCeti.numClasses_alternatingGroupFiveClassData": {
+   "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Five.lean",
+   "module": "TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Alternating.Five",
+   "line": 344,
+   "end": 346,
+   "start": 342,
+   "kind": "theorem"
+  },
   "TauCeti.numClasses_alternatingGroupFourClassData": {
    "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
    "module": "TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Alternating.Four",
@@ -71988,6 +72084,14 @@
    "line": 51,
    "end": 54,
    "start": 48,
+   "kind": "def"
+  },
+  "TauCeti.orbitCount": {
+   "file": "TauCeti/GroupTheory/Perm/OrbitCount/Basic.lean",
+   "module": "TauCeti.GroupTheory.Perm.OrbitCount.Basic",
+   "line": 120,
+   "end": 121,
+   "start": 115,
    "kind": "def"
   },
   "TauCeti.orbitLabel": {
@@ -72261,6 +72365,14 @@
    "end": 207,
    "start": 196,
    "kind": "theorem"
+  },
+  "TauCeti.partitionEquivPermConjClasses": {
+   "file": "TauCeti/RepresentationTheory/Symmetric/Partitions.lean",
+   "module": "TauCeti.RepresentationTheory.Symmetric.Partitions",
+   "line": 105,
+   "end": 108,
+   "start": 103,
+   "kind": "def"
   },
   "TauCeti.pathConnectedSpace_cellAttachment": {
    "file": "TauCeti/AlgebraicTopology/Homotopy/CellAttachment.lean",
@@ -74688,6 +74800,30 @@
    "end": 167,
    "start": 161,
    "kind": "theorem"
+  },
+  "TauCeti.symmetricGroupFourMatchingHom": {
+   "file": "TauCeti/GroupTheory/Perm/FinFour/Matching.lean",
+   "module": "TauCeti.GroupTheory.Perm.FinFour.Matching",
+   "line": 162,
+   "end": 169,
+   "start": 159,
+   "kind": "def"
+  },
+  "TauCeti.symmetricGroupFourMatchingHom_surjective": {
+   "file": "TauCeti/GroupTheory/Perm/FinFour/Matching.lean",
+   "module": "TauCeti.GroupTheory.Perm.FinFour.Matching",
+   "line": 242,
+   "end": 245,
+   "start": 241,
+   "kind": "theorem"
+  },
+  "TauCeti.symmetricGroupFourQuotientMatchingEquiv": {
+   "file": "TauCeti/GroupTheory/Perm/FinFour/Matching.lean",
+   "module": "TauCeti.GroupTheory.Perm.FinFour.Matching",
+   "line": 275,
+   "end": 277,
+   "start": 273,
+   "kind": "def"
   },
   "TauCeti.t2Space_doubleGlueData_iff": {
    "file": "TauCeti/Topology/Category/TopCat/GlueData/Double.lean",

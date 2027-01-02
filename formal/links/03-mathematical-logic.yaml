@@ -7140,3 +7140,176 @@ lem:bit-flip-difference:
       n, the map s_n of the statement, and eZero_flipAt says that it does not change the class of eventual
       equality. The statement on Borel maps with countable fibres and the fair measure is not formalised.
     checked: 2026-12-29
+
+# Maps, equivalence relations, and orders (page 97, 2 January 2027).
+
+def:injective-surjective-map:
+  - decl: [Set.image, Set.preimage, Function.Bijective]
+    match: definition
+    note: >-
+      Image, preimage, and bijective maps. The other notions are in the core library of Lean:
+      Function.Injective, Function.Surjective, and the one-sided inverses, where Function.LeftInverse g f
+      says that g is a left inverse of f, and Function.RightInverse g f that it is a right inverse of f.
+    checked: 2027-01-02
+
+prop:images-and-preimages:
+  - decl:
+      - Set.preimage_iUnion
+      - Set.preimage_iInter
+      - Set.preimage_compl
+      - Set.image_iUnion
+      - Set.image_iInter_subset
+      - Set.InjOn.image_iInter_eq
+      - Set.subset_preimage_image
+      - Set.image_preimage_eq_inter_range
+      - Set.preimage_image_eq
+      - Function.Injective.of_comp
+      - Function.Surjective.of_comp
+    match: same
+    note: >-
+      The first three declarations are part (1), the next three are part (2), and the three after them are
+      part (3). For unions, for preimages, and for the inclusion in part (2) the index set may be empty. For
+      the equality in part (2) the map only has to be injective on the union of the sets. The last two
+      declarations are the second half of part (4). Its first half, for composites of injective or of
+      surjective maps, is in the core library of Lean as Function.Injective.comp and
+      Function.Surjective.comp.
+    checked: 2027-01-02
+
+prop:one-sided-inverses-of-maps:
+  - decl:
+      - Function.injective_iff_hasLeftInverse
+      - Function.surjective_iff_hasRightInverse
+      - Function.LeftInverse.eq_rightInverse
+      - Function.bijective_iff_has_inverse
+      - Equiv.symm_trans_apply
+      - Finite.injective_iff_surjective
+    match: same
+    note: >-
+      The first two declarations are parts (1) and (2), and part (1) has the hypothesis that X is not empty.
+      The third one is the equality g = h in part (3), and it gives the uniqueness of the inverse. The
+      fourth one is the existence of an inverse of a bijective map, and the fifth one the formula for the
+      inverse of a composite, for the type of bijections Equiv. The last one is part (4).
+    checked: 2027-01-02
+
+def:equivalence-relation:
+  - decl: [Setoid.classes, Setoid.mem_classes]
+    match: definition
+    note: >-
+      An equivalence relation on a type is a Setoid, and its quotient set is the type Quotient. Both are in
+      the core library of Lean, where the quotient set is not a set of subsets. Setoid.classes is the set of
+      the equivalence classes as subsets, which is the quotient set of the definition. The relation is
+      written on the left: the class of y is the set of all x with x ∼ y, and this is the same set by
+      symmetry.
+    checked: 2027-01-02
+
+thm:equivalence-relations-partitions:
+  - decl:
+      - Setoid.rel_iff_exists_classes
+      - Setoid.eq_of_mem_classes
+      - Setoid.isPartition_classes
+      - Setoid.mkClasses_classes
+      - Setoid.classes_mkClasses
+      - Setoid.Partition.orderIso
+    match: same
+    note: >-
+      The first two declarations give the three equivalent conditions of part (1): x ∼ y holds if and only
+      if some class contains both elements, and two classes with a common element are equal. The third one
+      says that the classes form a partition, which for Mathlib is a set of nonempty subsets such that every
+      element lies in exactly one of them. The next two say that the two maps of part (2) are inverse to
+      each other. The last one is the bijection, and it also respects the orders: a finer relation has a
+      finer partition.
+    checked: 2027-01-02
+
+thm:map-factorisation:
+  - decl:
+      - Setoid.ker
+      - Setoid.liftEquiv
+      - Setoid.lift_unique
+      - Set.range_quotient_lift
+      - Setoid.lift_injective_iff_ker_eq_of_le
+      - Setoid.quotientKerEquivRange
+      - Setoid.eqvGen_le
+    match: same
+    note: >-
+      Setoid.ker f is the relation of part (1). The next four declarations are part (2): the maps on the
+      quotient set correspond to the maps on X that are constant on the classes, the map on the quotient is
+      unique, it has the same image, and it is injective if and only if the relation is the kernel of f.
+      Setoid.quotientKerEquivRange is part (3). The last declaration says that the equivalence closure of a
+      relation R is contained in every equivalence relation that contains R. For the kernel of f this is
+      part (4).
+    checked: 2027-01-02
+
+prop:operations-on-quotient-set:
+  - decl: [Con, Con.hasMul, Con.semigroup, Con.commSemigroup, Con.mulOneClass, Con.group]
+    match: partial
+    note: >-
+      A Con is an equivalence relation that is compatible with a multiplication, as in part (1). The other
+      declarations give the operation on the quotient set and part (2), for semigroups, commutative
+      semigroups, sets with an operation and an identity element, and groups. In part (1), the statement
+      that the condition is necessary and its form with one factor at a time were not found as declarations.
+      In part (2), inverses are only treated for groups.
+    checked: 2027-01-02
+
+def:total-order-supremum:
+  - decl: [IsLeast, IsLUB, LinearExtension]
+    match: definition
+    note: >-
+      Least elements and suprema of a subset, as properties of an element. Greatest elements and infima are
+      the dual notions IsGreatest and IsGLB, which Mathlib derives from them. LinearExtension is the type of
+      a partially ordered set with a linear extension of its order, which is chosen with the axiom of
+      choice. Total orders are the class LinearOrder.
+    checked: 2027-01-02
+
+prop:greatest-and-maximal-elements:
+  - decl: [IsLeast.unique, IsLeast.minimal_iff, IsLeast.isGLB, minimal_iff_isLeast, IsLUB.unique, isLUB_iff_le_iff]
+    match: same
+    note: >-
+      The first three declarations are part (1) for the opposite order: a least element is unique, it is the
+      only minimal element, and it is the infimum. Mathlib derives the statements on greatest elements from
+      them by duality. The fourth one is part (2), also for the opposite order. The last two are part (3).
+    checked: 2027-01-02
+
+thm:finite-partial-orders:
+  - decl: [Finset.exists_le_maximal, extend_partialOrder]
+    match: partial
+    note: >-
+      The first declaration is part (1) for maximal elements of a finite subset of a partially ordered set,
+      which may be infinite. The statement on minimal elements is the dual one. The second declaration is
+      the last sentence of part (3), for every partially ordered set, not only for finite ones: its order is
+      contained in a total order. The list of part (3) then consists of the elements in this order. Part
+      (2), that the only maximal element of a finite partially ordered set is its greatest element, was not
+      found.
+    checked: 2027-01-02
+
+thm:induction-principles:
+  - decl:
+      - WellFounded.wellFounded_iff_has_min
+      - Nat.strong_induction_on
+      - Nat.isLeast_find
+      - BddAbove.exists_isGreatest_of_nonempty
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (b) and (c) for every relation on a type: a relation is
+      well founded if and only if every nonempty subset has a minimal element. The next two are (b) and (c)
+      for the natural numbers, where (a) is the principle of induction that belongs to the definition of
+      this type. The last one gives the greatest element of a nonempty set of natural numbers with an upper
+      bound. That each of (b) and (c) implies (a) in an ordered set with successors was not found.
+    checked: 2027-01-02
+
+thm:recursion-natural-numbers:
+  - decl: [Nat.rec_zero, Nat.rec_add_one]
+    match: partial
+    note: >-
+      The map f is Nat.rec, the recursor of the type of the natural numbers, which belongs to the definition
+      of this type in Lean. The two declarations are its two equations. They hold by definition, and X may
+      depend on n. The uniqueness of f is not a separate declaration. It follows by induction.
+    checked: 2027-01-02
+
+ex:recursion:
+  - decl: [Nat.factorial, Function.iterate_add, Nat.fib]
+    match: related
+    note: >-
+      The factorials of part (1), the rule for the iterates of a map in part (2), and the sequence of part
+      (3). Nat.fib is defined as in part (3), by the iterates of the map that sends (x, y) to (y, x + y),
+      applied to (0, 1). The estimate for its values was not compared.
+    checked: 2027-01-02
