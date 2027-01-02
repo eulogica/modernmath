@@ -421129,6 +421129,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ZFSet.model_zfc",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/ZFSet.lean",
+  "kind": "instance",
+  "line": 94,
+  "labels": [
+   "cor:inaccessible-zfc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ZFSet.realize_isOrdinalFormula",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
