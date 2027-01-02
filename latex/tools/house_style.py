@@ -107,6 +107,7 @@ NAMED = {
     "Euler method": "the same, in the implicit Euler method",
     "Runge--Kutta method": "the name of a class of methods for differential equations",
     "Runge–Kutta method": "the same, in the MyST version",
+    "Milne's method": "the name of a linear multistep method",
     "Gauss method": "the name of an implicit Runge--Kutta method for each number of stages",
     "Gauss, Radau, and Lobatto": "the names of three classes of Runge--Kutta methods",
     "right Ore": "a domain is right Ore",

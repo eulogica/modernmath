@@ -284,3 +284,31 @@ thm:collocation-methods:
       The definition of the collocation method, and (2). The collocation polynomial in (1) and the
       order in (3) are not part of these declarations.
     checked: 2027-01-02
+
+# 08-linear-multistep-methods
+
+def:linear-multistep-method:
+  - decl: [TauCeti.LinearMultistepMethod, TauCeti.LinearMultistepMethod.rho, TauCeti.LinearMultistepMethod.sigma, TauCeti.LinearMultistepMethod.IsExplicit]
+    source: tauceti
+    match: definition
+    note: The declaration does not require that the coefficient αₖ is 1.
+    checked: 2027-01-02
+
+def:order-of-a-multistep-method:
+  - decl: [TauCeti.LinearMultistepMethod.defect, TauCeti.LinearMultistepMethod.OrderConditions, TauCeti.LinearMultistepMethod.IsConsistent]
+    source: tauceti
+    match: related
+    note: >-
+      The expression ℒₕx(t) is the declaration defect. In the library the order is defined by the
+      equations for the coefficients, and on this page by the size of ℒₕx(t).
+    checked: 2027-01-02
+
+thm:order-conditions-for-multistep-methods:
+  - decl: [TauCeti.LinearMultistepMethod.orderConditions_iff_forall_natDegree_le, TauCeti.LinearMultistepMethod.norm_defect_le, TauCeti.LinearMultistepMethod.isConsistent_iff_orderConditions_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (2) and (3) with step 1, the bound for ℒₕx(t) with the same constant K,
+      and the last claim. The condition with the logarithm, the definition of the order by smooth
+      functions, and the formula with the error constant are not covered.
+    checked: 2027-01-02
