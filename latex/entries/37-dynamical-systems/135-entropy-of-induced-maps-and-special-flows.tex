@@ -214,6 +214,7 @@ and this is \eqref{eq:entropies-given-the-futures}.
   def:ergodic-map}
 \origin{\cite[p.~39]{CornfeldSinai1989Entropy} (for ergodic automorphisms of Lebesgue spaces);
   \cite[Theorem~11.3.36, p.~573]{FisherHasselblatt2018} (for bijective maps that need not be ergodic)}
+\otherhypotheses{\cite[Theorem~2, p.~650]{Abramov1959Induced} for automorphisms of Lebesgue spaces}
 Let $A\in\mathcal{A}$ be a set such that for almost every $x\in X$ there is $n\in\mathbb{N}$ with $T^n(x)\in A$. Then $\mu(A)>0$, and
 \[
 h_\mu(T)=\mu(A)\,h_{\overline\mu_A}(T_A) .
@@ -452,6 +453,7 @@ of time.
 \uses{def:entropy-of-a-measurable-flow, def:kolmogorov-sinai-entropy}
 \origin{\cite[Theorem, p.~4]{Ito1971}}
 \source{see also \cite[Theorem~2.1, p.~39]{CornfeldSinai1989Entropy}; see also \cite[Corollary~4.1.10, p.~193]{FisherHasselblatt2018}}
+\otherhypotheses{\cite[Theorem~2, p.~875]{Abramov1959} for Lebesgue spaces}
 Let $\varphi$ be a measurable flow on a probability space $(X,\mu)$ that preserves $\mu$. Then
 \[
 h_\mu(\varphi_t)=|t|\,h_\mu(\varphi)\qquad(t\in\mathbb{R}) .
@@ -533,6 +535,7 @@ number grows more slowly than $n$.
 \begin{proposition}[Skew products with rotations of a circle]\label{prop:entropy-of-circle-extensions}
 \uses{def:kolmogorov-sinai-entropy, def:product-measure, def:circle-group, def:haar-measure}
 \origin{\cite[Proposition~11.3.32, p.~571]{FisherHasselblatt2018} (for a bijective map $S$)}
+\otherhypotheses{\cite[Lemma, pp.~873--874]{Abramov1959} for automorphisms of Lebesgue spaces and $\tau=1$}
 Let $S\colon Y\to Y$ be a measurable map that preserves a probability measure $\nu$ on $Y$. Let $\tau>0$, let $\lambda_\tau$ be the Haar
 probability measure of $K=\mathbb{R}/\tau\mathbb{Z}$, and let $c\colon Y\to K$ be measurable. The map
 \[
@@ -620,6 +623,8 @@ the base to the next one is $\int f\,d\nu$.
 \uses{def:special-flow, def:entropy-of-a-measurable-flow, def:kolmogorov-sinai-entropy, prop:special-flows-are-measurable-flows}
 \origin{\cite[Theorem~2.1, p.~39]{CornfeldSinai1989Entropy} (for ergodic automorphisms);
   \cite[Theorem~4.1.4, p.~191]{FisherHasselblatt2018} (for functions with a positive lower bound)}
+\otherhypotheses{\cite[Theorem~1, pp.~874--875]{Abramov1959} for automorphisms of Lebesgue spaces and functions
+  with a positive lower bound}
 Let $S$ be a measurable automorphism of a measurable space $Y$ that preserves the probability measure $\nu$, and let
 $f\colon Y\to(0,\infty)$ be measurable with $\int f\,d\nu<\infty$. Then
 \[
@@ -825,19 +830,25 @@ $\psi_t(w)=w+\pi(tv)$.
 
 \history
 
-The two formulas go back to two notes of Abramov of 1959, the first on induced transformations, which are called derived automorphisms there
-\cite{Abramov1959Induced}, and the second on flows \cite{Abramov1959}. We have not seen the notes, and we follow the reports of others. The
-survey of Cornfeld and Sinai states the relation $h(T_E)=\mu(E)^{-1}h(T)$ for ergodic automorphisms of Lebesgue spaces and for sets $E$ of
-positive measure, says that it is known as Abramov's formula, and adds the corresponding formula for towers
-\cite[p.~39]{CornfeldSinai1989Entropy}. It defines the entropy of a flow as that of its time map for the time $1$, and it attributes to
-Abramov the theorem on the entropies of the time maps and on the entropy of the special flow over an ergodic automorphism
-\cite[Definition~2.3 and Theorem~2.1, p.~39]{CornfeldSinai1989Entropy}.
+The two formulas were proved by Abramov in two notes of 1959, for automorphisms of Lebesgue spaces. The first note is on induced
+transformations, which are called derived automorphisms there. It proves the relation $h(T)=\mu(E)\,h(T_E)$ for every measurable set $E$
+such that the sets $T^n(E)$ with $n\geq0$ cover the space \cite[Theorem~2, p.~650]{Abramov1959Induced}. Abramov writes that Rokhlin, under
+whose guidance the note was written, had stated the formula as a conjecture \cite[p.~647]{Abramov1959Induced}. The second note proves the
+formula for the special flow over an automorphism, under a function with a positive lower bound \cite[Theorem~1, pp.~874--875]{Abramov1959},
+and adds that the lower bound can be avoided without new ideas \cite[p.~875]{Abramov1959}. The proof applies the first note to the map that
+a time map of the flow induces on a strip above the base, and it uses a lemma on skew products with rotations of a circle \cite[Lemma,
+pp.~873--874]{Abramov1959}. The representation of measurable flows by special flows then gives the equation $h(\varphi_t)=|t|\,h(\varphi_1)$
+for every measurable flow \cite[Theorem~2, p.~875]{Abramov1959}. Kolmogorov had asked whether the entropies of the time maps for two times
+are in the ratio of the times also if this ratio is irrational \cite[p.~873]{Abramov1959}. The survey of Cornfeld and Sinai states the
+relation $h(T_E)=\mu(E)^{-1}h(T)$ for ergodic automorphisms of Lebesgue spaces and for sets $E$ of positive measure, says that it is known
+as Abramov's formula, and adds the corresponding formula for towers \cite[p.~39]{CornfeldSinai1989Entropy}. It defines the entropy of a flow
+as that of its time map for the time $1$, and it attributes to Abramov the theorem on the entropies of the time maps and on the entropy of
+the special flow over an ergodic automorphism \cite[Definition~2.3 and Theorem~2.1, p.~39]{CornfeldSinai1989Entropy}.
 
-Ito reports in 1971 that Abramov proved the equation $h(\varphi_t)=|t|\,h(\varphi_1)$ for measurable flows on Lebesgue spaces by means of the
-representation of flows and of the formulas for the entropy of derived automorphisms and of skew products \cite[p.~1]{Ito1971}. His own proof
-needs neither. It compares the partitions that belong to two times, one of them small, and it works on every probability space for flows such
-that $\mu(\varphi_t(A)\mathbin{\triangle}A)\to0$ as $t\to0$ for every measurable set $A$. Ito adds that Maruyama had pointed out that this
-continuity can take the place of the measurability of the flow, and that the paper is chiefly due to work of Pinsker
+In 1971 Ito gave a proof of the equation for the time maps that needs neither the representation of flows nor the formulas for induced maps
+and for skew products. It compares the partitions that belong to two times, one of them small, and it works on every probability space for
+flows such that $\mu(\varphi_t(A)\mathbin{\triangle}A)\to0$ as $t\to0$ for every measurable set $A$. Ito adds that Maruyama had pointed out
+that this continuity can take the place of the measurability of the flow, and that the paper is chiefly due to work of Pinsker
 \cite[pp.~1--4]{Ito1971}. The proof of Theorem~\ref{thm:entropy-of-time-maps-of-measurable-flows} is of the same kind.
 
 The lecture notes of Fisher and Hasselblatt on hyperbolic flows, of 2018, prove the formula for induced maps for bijective maps and for sets
