@@ -18,7 +18,7 @@ every number comes from what the two sites already compute.
 
 The distance of a statement from the sun is the work that remains before it is
 formalised. A statement counts 0 if it is formalised (a formal link that matches it
-in full, or a certificate in full), 0.5 if it is formalised in part (a partial link,
+in full, or a fully reviewed certificate with complete page coverage), 0.5 if it is formalised in part (a partial link,
 a statement without proof, a certificate in part) and 1 otherwise. Its remaining work
 is its own count plus the counts of the definitions and results it rests on, directly
 or through others, following the \\uses lists of statements and of proofs but not
@@ -112,7 +112,7 @@ def read_certificates(folder=None):
     """label -> (coverage, reviewed) from the certificates certify.py writes that are
     current: authenticated at this build, not stale and consistent with the repository
     (formal.read_certificates; its default folder when folder is None)."""
-    return {label: (c.get("coverage", "part"), c["reviewed"])
+    return {label: ("full" if c["counts"] else "part", c["reviewed"])
             for label, c in formal.read_certificates(folder).items() if c["current"]}
 
 

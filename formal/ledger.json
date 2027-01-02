@@ -72,7 +72,7 @@
   "source": "modernmath",
   "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
-  "line": 42,
+  "line": 43,
   "labels": [
    "thm:uniform-boundedness"
   ],
@@ -85,11 +85,28 @@
   }
  },
  {
+  "decl": "ModernMath.uniform_boundedness_isMeagre",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:uniform-boundedness"
+  ],
+  "sha256": "ccf6062977107e5019968260f66c11b45376e5f2d067f764f99b396e65d01af1",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
   "decl": "ModernMath.open_mapping",
   "source": "modernmath",
   "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
-  "line": 49,
+  "line": 82,
   "labels": [
    "thm:open-mapping"
   ],
@@ -106,7 +123,7 @@
   "source": "modernmath",
   "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
-  "line": 60,
+  "line": 93,
   "labels": [
    "cor:inverse-mapping"
   ],
@@ -123,7 +140,7 @@
   "source": "modernmath",
   "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
-  "line": 67,
+  "line": 100,
   "labels": [
    "thm:closed-graph"
   ],
@@ -140,7 +157,7 @@
   "source": "modernmath",
   "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
-  "line": 74,
+  "line": 107,
   "labels": [
    "thm:closed-graph"
   ],
@@ -221095,6 +221112,19 @@
   "line": 438,
   "labels": [
    "prop:equicontinuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.countable_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Set/Countable.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:countable-sets"
   ],
   "sha256": null,
   "group": 2,

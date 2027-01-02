@@ -30,7 +30,9 @@ The flag is read off the sources, so it needs no upkeep of its own:
   4. a result with no source at all, a short consequence proved here, gets no flag:
      `python3 latex/tools/status.py` lists these, so that a source can be added;
   5. the editor can set the flag of a result where the works it cites do not decide it,
-     in references/status.yaml, with the reason (label: {status: ..., reason: ...}).
+     in references/status.yaml, with the reason (label: {status: ..., reason: ...}). The
+     status "none" takes away a flag that would mislead; "certified" is accepted only for
+     a result that is certified by 1.
 
 Whether a work is published or a preprint is its entry type in references/*.bib: an
 article, book, chapter (incollection, inbook) or paper in proceedings is published; a
@@ -59,6 +61,7 @@ PREPRINT_TYPES = {"misc", "unpublished", "online", "preprint"}
 REFERENCE_WORKS = {"StacksProject"}
 CERTIFIED_MATCHES = {"same", "general"}
 ORDER = ("certified", "published", "preprint")
+NO_FLAG = "none"
 NAME = {"certified": "Certified", "published": "Published", "preprint": "Preprint"}
 LONG = {"certified": "Certified by a proof assistant",
         "published": "Published in the literature",
@@ -129,9 +132,13 @@ def classify(src=None, links=None, types=None):
         if status is None:
             status = kind_of(proof_cites.get(label, []), types)
         out[label] = status
-    for label, (status, _) in overrides().items():
+    for label, (status, reason) in overrides().items():
+        if not isinstance(reason, str) or not reason.strip():
+            raise ValueError(f"{label}: a status override needs a reason")
+        if status == "certified" and out.get(label) != "certified":
+            raise ValueError(f"{label}: a status override cannot supply formal evidence")
         if label in out:
-            out[label] = status
+            out[label] = None if status == NO_FLAG else status
     return out
 
 
@@ -152,7 +159,7 @@ def main():
                  "(use article, book, incollection, inproceedings, misc or unpublished): "
                  + ", ".join(f"{k} (@{types[k]})" for k in odd))
     labels = {s["label"] for s in src["statements"] if s["kind"] in RESULTS}
-    bad = [f"{l} ({v[0]})" for l, v in overrides().items() if l not in labels or v[0] not in ORDER]
+    bad = [f"{l} ({v[0]})" for l, v in overrides().items() if l not in labels or v[0] not in (*ORDER, NO_FLAG)]
     if bad:
         sys.exit(f"{OVERRIDES.name}: not a result, or not a status: " + ", ".join(bad))
     status = classify(src, types=types)
@@ -165,7 +172,7 @@ def main():
                   + f"{sum(status[l] is None for l in row):>9}")
     print(f"{"all":<46}" + "".join(f"{sum(v == k for v in status.values()):>11}" for k in ORDER)
           + f"{sum(v is None for v in status.values()):>9}")
-    loose = sorted(l for l, v in status.items() if v is None)
+    loose = sorted(l for l, v in status.items() if v is None and l not in overrides())
     if loose:
         print("Results with no source, hence no flag:", ", ".join(loose))
 

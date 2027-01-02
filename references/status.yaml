@@ -2,7 +2,7 @@
 # its flag (latex/tools/status.py explains how flags are read off the sources):
 #
 #   label:
-#     status: certified | published | preprint
+#     status: published | preprint | none (no flag, where the computed one would mislead)
 #     reason: why, in a sentence (shown on the result's tag page)
 #
 # Leave a result out to keep the flag read off its sources.
