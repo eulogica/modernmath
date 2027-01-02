@@ -8,8 +8,8 @@ the two crossings and the piece of the segment between them form a closed curve,
 crosses the segment in points that move in one direction. In three dimensions, and on the torus, this is false.
 
 The theorem shows that there are periodic solutions: one only has to find a bounded region without equilibria that no solution leaves. The
-van der Pol equation $x''-\mu(1-x^2)x'+x=0$ is a model of an electric circuit that oscillates by itself. It has exactly one periodic
-solution other than $0$ up to translations of the time, and all solutions except $0$ approach it.
+van der Pol equation $x''-\mu(1-x^2)x'+x=0$ with $\mu>0$ is a model of an electric circuit that oscillates by itself. It has exactly one
+periodic solution other than $0$ up to translations of the time, and all solutions except $0$ approach it.
 
 This page contains the following statements.
 \begin{itemize}
@@ -60,8 +60,8 @@ a transversal. Every transversal is contained in the set of the inner points of 
 
 \begin{lemma}[Crossings near a point]\label{lem:crossings-of-a-transversal}
 \uses{def:transversal-segment}
-\origin{\cite[Section~10.2, pp.~219--220]{HirschSmaleDevaney2004} (item (2)); \cite[Theorem~I and no.~6, pp.~9--11]{Bendixson1901} (item
-  (2) for the normal of an orbit)}
+\origin{\cite[Section~10.2, pp.~219--220]{HirschSmaleDevaney2004} (item (2))}
+\otherhypotheses{\cite[Theorem~I and no.~6, pp.~9--11]{Bendixson1901} (item (2) for the normal of an orbit)}
 Let $\Sigma$ be a transversal.
 \begin{enumerate}
 \item A compact interval in $J(z)$ contains only finitely many crossing times of $z\in O$.
@@ -87,8 +87,8 @@ continuously on $z$. Since $z_0$ is an inner point, $\varphi_{\tau(z)}(z)\in\Sig
 
 \begin{lemma}[Crossings are monotone]\label{lem:monotone-crossings}
 \uses{def:transversal-segment}
-\origin{\cite[pp.~261--263]{Poincare1882Courbes} (for polynomial equations); \cite[Theorem~II, pp.~12--14]{Bendixson1901};
-  \cite[Section~10.4, p.~223]{HirschSmaleDevaney2004}; \cite[Lemma~7.9]{Teschl2012}}
+\origin{\cite[Theorem~II, pp.~12--14]{Bendixson1901}; \cite[Section~10.4, p.~223]{HirschSmaleDevaney2004}; \cite[Lemma~7.9]{Teschl2012}}
+\otherhypotheses{\cite[Theorem~XI, p.~254, and Theorem~XIV, p.~257]{Poincare1882Courbes} (for polynomial equations)}
 Let $\Sigma$ be a transversal and $z\in O$.
 \begin{enumerate}
 \item If the orbit of $z$ is closed, then it meets $\Sigma$ in at most one point.
@@ -179,14 +179,15 @@ large $n$ the orbit of $y_n$ contains a point of $\Sigma$ by Lemma~\ref{lem:cros
 
 \begin{theorem}[Poincaré--Bendixson theorem]\label{thm:poincare-bendixson}
 \uses{def:limit-set, cor:flow-of-an-autonomous-equation}
-\earliest{\cite[Chapter~VI, pp.~261--263]{Poincare1882Courbes} (for polynomial equations)}
-\origin{\cite[Theorem~II, pp.~11--14]{Bendixson1901}; \cite[Section~10.5, p.~225]{HirschSmaleDevaney2004}; \cite[Lemma~7.13]{Teschl2012};
-  \cite[Theorem~14.1.1, pp.~452--453]{KatokHasselblatt1995} (also on the projective plane)}
+\earliest{\cite[Theorem~II, pp.~11--14]{Bendixson1901}}
+\origin{\cite[Section~10.5, p.~225]{HirschSmaleDevaney2004}; \cite[Lemma~7.13]{Teschl2012}; \cite[Theorem~14.1.1,
+  pp.~452--453]{KatokHasselblatt1995} (also on the projective plane)}
+\otherhypotheses{\cite[Chapter~VI, pp.~261--263]{Poincare1882Courbes} (for polynomial equations)}
 Suppose that the forward orbit of $z\in O$ is contained in a compact subset of $O$, and that $\omega(z)$ contains no equilibrium. Then
-$\omega(z)$ is a closed orbit $\Gamma$. Either $\Gamma$ is the orbit of $z$, or $z$ does not belong to $\Gamma$ and the solution
-$\varphi_t(z)$ approaches $\Gamma$ in the form of a spiral: the distance of $\varphi_t(z)$ from $\Gamma$ tends to $0$ as $t\to\infty$, and
-for every transversal with an inner point $p\in\Gamma$ the solution crosses it at infinitely many times $t_1<t_2<\cdots$ after the time
-$0$, and the crossing points are strictly monotone and tend to $p$.
+$\omega(z)$ is a closed orbit $\Gamma$, that is, the orbit of a periodic solution that is not constant. Either $\Gamma$ is the orbit of
+$z$, or $z$ does not belong to $\Gamma$ and the solution $\varphi_t(z)$ approaches $\Gamma$ in the form of a spiral: the distance of
+$\varphi_t(z)$ from $\Gamma$ tends to $0$ as $t\to\infty$, and for every transversal with an inner point $p\in\Gamma$ the solution crosses
+it at infinitely many times $t_1<t_2<\cdots$ after the time $0$, and the crossing points are strictly monotone and tend to $p$.
 \end{theorem}
 
 \begin{proof}
@@ -206,8 +207,8 @@ all crossing points after the time $0$ is strictly monotone, and so it tends to 
 
 \begin{theorem}[Limit sets in the plane]\label{thm:limit-sets-in-the-plane}
 \uses{def:limit-set, def:homoclinic-and-heteroclinic-orbits}
-\earliest{\cite[Theorem~IV, pp.~17--18]{Bendixson1901} (for one equilibrium)}
 \origin{\cite[Theorem~7.16]{Teschl2012}}
+\otherhypotheses{\cite[Theorem~IV, pp.~17--18]{Bendixson1901} (for one equilibrium)}
 Suppose that the forward orbit of $z\in O$ is contained in a compact subset of $O$, and that $\omega(z)$ contains only finitely many
 equilibria. Then exactly one of the following statements holds.
 \begin{enumerate}
@@ -219,7 +220,8 @@ equilibria. Then exactly one of the following statements holds.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:limit-sets-and-transversals, lem:crossings-of-a-transversal, prop:autonomous-solutions-ode, prop:connected-subsets}
+\uses{thm:poincare-bendixson, prop:limit-sets-and-transversals, lem:crossings-of-a-transversal, prop:autonomous-solutions-ode,
+  prop:connected-subsets}
 The three statements exclude each other. If all points of $\omega(z)$ are equilibria, then $\omega(z)$ is finite, nonempty, and connected.
 So it has one point, and (1) holds by Proposition~\ref{prop:limit-sets-and-transversals}(1).
 
@@ -239,7 +241,8 @@ along the solutions. So $L$ is still invariant, and the solutions near $L$ appro
 
 \begin{corollary}[Regions that no solution leaves]\label{cor:trapping-regions}
 \uses{def:stability-of-equilibria}
-\origin{\cite[Section~10.6, Corollary~2, p.~229]{HirschSmaleDevaney2004} (item (1)); \cite[Lemma~2.1]{Khalil2002} (without a full proof)}
+\origin{\cite[Section~10.6, Corollary~2, p.~229]{HirschSmaleDevaney2004} (item (1)); \cite[Lemma~2.1]{Khalil2002} (item (2), with a sketch
+  of the proof)}
 Let $K\subseteq O$ be compact, nonempty, and forward invariant.
 \begin{enumerate}
 \item If $K$ contains no equilibrium, then $K$ contains a closed orbit.
@@ -264,9 +267,9 @@ would have to increase at the time at which the solution leaves.
 
 \begin{theorem}[Equilibria inside closed orbits]\label{thm:equilibria-inside-closed-orbits}
 \uses{thm:jordan-curve-theorem, def:stability-of-equilibria}
-\earliest{\cite[Theorem~XV, pp.~264--267]{Poincare1882Courbes} (for limit cycles of polynomial equations)}
-\origin{\cite[Theorem~III, pp.~16--17]{Bendixson1901}; \cite[Section~10.6, Corollary~4, pp.~229--230]{HirschSmaleDevaney2004};
-  \cite[Lemma~7.17]{Teschl2012}}
+\earliest{\cite[Theorem~III, pp.~16--17]{Bendixson1901}}
+\origin{\cite[Section~10.6, Corollary~4, pp.~229--230]{HirschSmaleDevaney2004}; \cite[Lemma~7.17]{Teschl2012}}
+\otherhypotheses{\cite[Theorem~XV, pp.~264--268]{Poincare1882Courbes} (for limit cycles of polynomial equations)}
 Let $\Gamma$ be a closed orbit with $\operatorname{int}\Gamma\subseteq O$. Then $\operatorname{int}\Gamma$ contains an equilibrium.
 \end{theorem}
 
@@ -295,8 +298,9 @@ because by Lemma~\ref{lem:monotone-crossings}(2) the crossing points, in the ord
 
 \begin{theorem}[Bendixson--Dulac criterion]\label{thm:bendixson-dulac-criterion}
 \uses{thm:jordan-curve-theorem, def:divergence-of-a-vector-field}
-\earliest{\cite[no.~53, p.~78]{Bendixson1901} (item (2) for $\varrho=1$)}
-\origin{\cite[Lemma~2.2]{Khalil2002} (item (2) for $\varrho=1$)}
+\otherhypotheses{\cite[no.~53, p.~78]{Bendixson1901} (item (2) for $\varrho=1$ and polynomial fields, if the zeros of the divergence form no
+  curve); \cite[Lemma~2.2]{Khalil2002} (item (2) for $\varrho=1$; the proof is for a divergence without zeros);
+  \cite[Section~1.1]{GasullGiacomini2013} (items (2) and (3) for sets with smooth boundary, if the zeros of the divergence form a null set)}
 Let $\varrho\colon O\to\mathbb{R}$ be of class $C^1$.
 \begin{enumerate}
 \item If $K\subseteq O$ is compact and invariant, then $\int_K\operatorname{div}(\varrho f)\,d\lambda=0$ for the Lebesgue measure
@@ -336,7 +340,10 @@ contains a nonempty open set, and we obtain a contradiction as in (2). The last 
 \end{proof}
 
 By (1) the condition in (2) also excludes other invariant compact sets with interior points, for example the region inside a homoclinic
-orbit together with this orbit and its equilibrium.
+orbit together with this orbit and its equilibrium. It does not suffice in (2) that the divergence is nonnegative and not identically $0$.
+Let $h(r)=0$ for $0\le r\le1$ and $h(r)=(r-1)^2$ for $r>1$. The field $f(x,y)=(-y,x)+h(r)(x,y)$ with $r=\sqrt{x^2+y^2}$ is of class $C^1$
+on $\mathbb{R}^2$. Its divergence $2h(r)+rh'(r)$ is $0$ for $r\le1$ and positive for $r>1$, and the circles with the radius $r\le1$ about
+$(0,0)$ are closed orbits.
 
 \begin{theorem}[Return map and stability]\label{thm:stability-of-planar-closed-orbits}
 \uses{def:transversal-segment, def:divergence-of-a-vector-field}
@@ -409,7 +416,8 @@ $\mu=1$, since the divergence of the field is $0$.
 
 \begin{theorem}[Liénard's equation]\label{thm:lienard-equation}
 \uses{def:limit-set, cor:flow-of-an-autonomous-equation}
-\origin{\cite[Theorem~7.8]{Teschl2012}; \cite[Section~12.3, pp.~262--269]{HirschSmaleDevaney2004} (for $F(x)=x^3-x$)}
+\origin{\cite[Theorem~7.8]{Teschl2012}}
+\otherhypotheses{\cite[Section~12.3, pp.~262--269]{HirschSmaleDevaney2004} (for $F(x)=x^3-x$)}
 Let $F\colon\mathbb{R}\to\mathbb{R}$ be an odd function of class $C^1$, and let $a>0$ be such that $F<0$ on $(0,a)$, $F>0$ on $(a,\infty)$,
 and $F$ is nondecreasing on $[a,\infty)$. The system
 \begin{equation}\label{eq:lienard-system}
@@ -529,7 +537,7 @@ and its derivative at $r_0=1$ is $-\frac12\cdot(-2)e^{-4\pi}=e^{-4\pi}$, in agre
 \end{proof}
 
 \begin{example}[Predator-prey equations with limited growth]\label{ex:predator-prey-with-limited-growth}
-\uses{thm:bendixson-dulac-criterion}
+\uses{ex:predator-prey-equations}
 Let $\alpha$, $\beta$, $\gamma$, $\delta$, and $\kappa$ be positive numbers. The system
 \[
 x'=x(\alpha-\kappa x-\beta y),\qquad y'=y(\delta x-\gamma)
@@ -555,22 +563,24 @@ divides the half-orbits into classes. Those that do not come to a node or a focu
 points that move in one direction. Their limit belongs to a closed curve, which he calls a limit cycle
 \cite[pp.~261--263]{Poincare1882Courbes}. In his general account such a curve may pass through a saddle. He also proves that there is at
 least one focus or node inside and outside every limit cycle \cite[Theorem~XV]{Poincare1882Courbes}, and he treats an equation that has the
-unit circle as a limit cycle \cite[p.~278]{Poincare1882Courbes}.
+unit circle as a limit cycle \cite[pp.~278--279]{Poincare1882Courbes}.
 
 Bendixson assumed in 1901 only that $X$ and $Y$ have continuous derivatives. He proved that a solution that stays in a bounded region and
 does not approach an equilibrium is closed or approaches a closed orbit \cite[Theorem~II]{Bendixson1901}, that there is an equilibrium
 inside every closed orbit \cite[Theorem~III]{Bendixson1901}, and he described the limit sets that contain one equilibrium
-\cite[Theorem~IV]{Bendixson1901}. At the end of his memoir there is the criterion with the divergence of the field
-\cite[no.~53]{Bendixson1901}. His proof of the theorem on equilibria compares the areas inside the closed orbits. The proof above uses
-Zorn's lemma in the place of the areas.
+\cite[Theorem~IV]{Bendixson1901}. At the end of his memoir there is the criterion with the divergence of the field, for polynomials $X$ and
+$Y$ and under the condition that the points at which the divergence is $0$ do not form a real curve \cite[no.~53]{Bendixson1901}. Gasull and
+Giacomini prove the criterion with a function $\varrho$, also for open sets with holes, for which it bounds the number of the closed orbits
+\cite[Section~1.1]{GasullGiacomini2013}. Their article is cited here in the version on arXiv. Bendixson's proof of the theorem on equilibria
+compares the areas inside the closed orbits. The proof above uses Zorn's lemma in the place of the areas.
 
 Textbooks that give the proof with transversals are those of Hirsch, Smale, and Devaney \cite[Chapter~10]{HirschSmaleDevaney2004} and of
 Teschl \cite[Section~7.3]{Teschl2012}. Teschl has also the theorem on limit sets with finitely many equilibria, the formula for the
 derivative of the return map \cite[Lemma~12.6]{Teschl2012}, and the theorem on Liénard's equation \cite[Theorem~7.8]{Teschl2012}. His book
 is cited here in the preliminary version that he has posted. Katok and Hasselblatt prove the theorem for flows on open subsets of the
 sphere and of the projective plane \cite[Theorem~14.1.1]{KatokHasselblatt1995}. Khalil states the corollary on regions with one unstable
-equilibrium and explains it with a closed curve around the equilibrium \cite[Lemma~2.1]{Khalil2002}, and proves Bendixson's criterion
-\cite[Lemma~2.2]{Khalil2002}.
+equilibrium and explains it with a closed curve around the equilibrium \cite[Lemma~2.1]{Khalil2002}, and proves Bendixson's criterion for a
+divergence without zeros \cite[Lemma~2.2]{Khalil2002}.
 
 The equation of van der Pol and Liénard's theorem come from the theory of electric circuits. Both books cited for
 Theorem~\ref{thm:lienard-equation} derive the system~\eqref{eq:lienard-system} from a circuit with a nonlinear resistor.
@@ -579,5 +589,6 @@ Theorem~\ref{thm:lienard-equation} derive the system~\eqref{eq:lienard-system} f
 
 The linked results are formalised in Tau Ceti by the Tau Ceti contributors. They concern vector fields on manifolds. The time at which an
 orbit meets a transverse section is in the file \nolinkurl{Geometry/Manifold/Flow/HittingTime.lean}, and the derivative of the return map
-of a closed orbit in the files \nolinkurl{ReturnDerivative.lean} and \nolinkurl{Monodromy.lean} of the same folder. Formal versions of the
+of a closed orbit in the files \nolinkurl{ReturnDerivative.lean} and \nolinkurl{Monodromy.lean} of the same folder. That the limit set of a
+bounded half-orbit is nonempty, compact, and connected is in the file \nolinkurl{Topology/OmegaLimit.lean}. Formal versions of the
 Poincaré--Bendixson theorem, of the Bendixson--Dulac criterion, and of the theorem on Liénard's equation were not found.

@@ -134,7 +134,8 @@ $n=1$ the canonical transformations are the injective maps of class $C^1$ that p
 Let $U\subseteq\mathbb{R}^{2n}$ be open, and let $\Psi=(Q,P)\colon U\to\mathbb{R}^{2n}$ be a map of class $C^1$ with the components
 $Q_1,\dots,Q_n,P_1,\dots,P_n$. The following are equivalent.
 
-- (a) The map $\Psi$ is symplectic, that is, $\Omega(D\Psi(z)u,D\Psi(z)v)=\Omega(u,v)$ for all $z\in U$ and $u,v\in\mathbb{R}^{2n}$.
+- (a) The map $\Psi$ is symplectic, that is, $\Omega(D\Psi(z)u,D\Psi(z)v)=\Omega(u,v)$ for all $z\in U$ and $u,v\in\mathbb{R}^{2n}$, where
+  $\Omega(u,v)=u^{\mathsf T}Jv$.
 - (b) We have $\{F\circ\Psi,G\circ\Psi\}=\{F,G\}\circ\Psi$ on $U$ for all differentiable functions $F,G\colon\mathbb{R}^{2n}\to\mathbb{R}$.
 - (c) We have $\{Q_i,Q_j\}=\{P_i,P_j\}=0$ and $\{Q_i,P_j\}=\delta_{ij}$ on $U$ for all $i$ and $j$.
 
@@ -747,7 +748,10 @@ initial and final positions. He shows that its derivatives give the initial and 
 differential equations, one for the final and one for the initial positions (arts. 4 and 6 of {cite}`Hamilton1835`). Jacobi shows in his
 lectures that the second equation arises from the first one by the exchange of the initial and the final values, and that every solution of
 the first one with $n$ arbitrary constants, apart from an additive one, gives solutions of the canonical equations by differentiation
-(Lectures 19 and 20, pp. 143–160 of {cite}`Jacobi1866`).
+(Lectures 19 and 20, pp. 143–160 of {cite}`Jacobi1866`). Before them Poisson had proved, in a memoir printed in 1818, that certain
+expressions in the derivatives of the positions and the momenta with respect to two constants of integration do not depend on the time
+(§ I, nos. 1–3 of {cite}`Poisson1816`). They are now called Lagrange brackets, and this is {prf:ref}`thm-hamiltonian-flows-are-canonical`(1)
+for the equations of mechanics.
 
 Cartan based the theory in 1922 on the form $\sum p_i\,\delta q_i-H\,\delta t$. He reports that Poincaré had considered closed curves of
 simultaneous states, and he admits states at different times. He proves that the canonical equations are the only ones for which the
@@ -756,14 +760,16 @@ Jacobi's theorem (Chapter I, §§ 4–15 of {cite}`CartanE1922`). The argument i
 directions in this way.
 
 Arnold and Avez define canonical maps by the invariance of $\oint p\,dq$ and derive from it the invariance of the form $dp\wedge dq$ and
-the existence of a generating function (Appendix 32 of {cite}`ArnoldAvez1968`). Lee, and Katok and Hasselblatt, treat symplectic maps and
-Hamiltonian flows on manifolds (Chapter 22 of {cite}`Lee2013`; Section 5.5 of {cite}`KatokHasselblatt1995`). In the book of Teta a
-transformation is canonical if it carries every Hamiltonian system to a Hamiltonian system. It is completely canonical if moreover it does
-not depend on the time and the Hamiltonian is only expressed in the new variables (Definition 1.3 of {cite}`Teta2018`).
-{prf:ref}`thm-transformation-of-hamiltons-equations`(2) shows how far the two notions differ. Teschl obtains the generating functions from
-the variational principle (Section 8.4 of {cite}`Teschl2012`). His book is cited in the preliminary version that its author has posted.
-Hamiltonian matrices, whose definition does not mention mechanics, have an extensive theory of their own, which Mehl surveys together with
-that of other matrices with a structure ({cite}`Mehl2015`).
+the existence of a generating function (Appendix 32 of {cite}`ArnoldAvez1968`). With the theorem on the integral invariant, which they use
+without a proof, they show that the map by which the orbits return to a surface of section is canonical (Appendix 31, pp. 230–232 of
+{cite}`ArnoldAvez1968`). Lee, and Katok and Hasselblatt, treat symplectic maps and Hamiltonian flows on manifolds (Chapter 22 of
+{cite}`Lee2013`; Section 5.5 of {cite}`KatokHasselblatt1995`). In the book of Teta a transformation is canonical if it carries every
+Hamiltonian system to a Hamiltonian system. It is completely canonical if moreover it does not depend on the time and the Hamiltonian is
+only expressed in the new variables (Definition 1.3 of {cite}`Teta2018`). {prf:ref}`thm-transformation-of-hamiltons-equations`(2) shows how
+far the two notions differ. Teschl obtains the generating functions from the variational principle (Section 8.4 of {cite}`Teschl2012`). His
+book is cited in the preliminary version that its author has posted. Hamiltonian matrices, whose definition does not mention mechanics,
+have an extensive theory of their own, which Mehl surveys together with that of other matrices with a structure. He derives the symmetry of
+the eigenvalues from a canonical form ({cite}`Mehl2015`).
 
 % formalisation-note
 
@@ -772,5 +778,6 @@ the files `LinearAlgebra/SymplecticGroup.lean` and `Algebra/Lie/Classical.lean` 
 the Tau Ceti contributors, has the characteristic polynomial of symplectic matrices in `LinearAlgebra/Matrix/Charpoly/Symplectic.lean`,
 canonical transformations in `Geometry/Symplectic/Hamiltonian/CanonicalTransformation.lean`, the flow of a Hamiltonian that depends on the
 time in `TimeDependent.lean` in the same folder, and generating functions in the folder `Geometry/Symplectic/Cotangent/GeneratingFunction`.
-In these files the momenta are elements of the dual space, and the functions of the form $S(q,Q)$ are used first. The integral invariant
-along curves of states at different times, and complete solutions of the Hamilton–Jacobi equation, were not found.
+In these files the momenta are elements of the dual space, and the functions of the form $S(q,Q)$ are used first. Families of maps that
+depend on the time, with their Hamiltonians, are in the folder `Geometry/Symplectic/Flux`. The integral invariant along curves of states at
+different times, and complete solutions of the Hamilton–Jacobi equation, were not found.

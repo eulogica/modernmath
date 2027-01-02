@@ -7,9 +7,9 @@ Along a solution the function $V$ decreases, and the speed of the decrease is $|
 that it has left, and there are no oscillations. A bounded solution can only approach critical points of $V$. In this sense gradient
 systems are the opposite of Hamiltonian systems (Page~\ref{sec:hamiltonian-systems}), which keep their energy.
 
-One expects that a bounded solution tends to one critical point, and that the stable equilibria are the minima of $V$. Both are true for
-most functions, for example if the critical points are isolated, but there are smooth functions for which they are false. The Łojasiewicz
-inequality is a condition on $V$ that makes them true.
+One expects that a bounded solution tends to one critical point, and that the stable equilibria are the minima of $V$. Both are true if the
+critical points are isolated, but there are smooth functions for which they are false. The Łojasiewicz inequality is a condition on $V$ that
+makes them true.
 
 This page contains the following statements.
 \begin{itemize}
@@ -177,7 +177,8 @@ Theorem~\ref{thm:stability-by-linearisation}.
 
 \begin{theorem}[Stability of critical points]\label{thm:stability-of-critical-points}
 \uses{def:gradient-system, def:stability-of-equilibria}
-\origin{\cite[Section~4]{AbsilKurdyka2006}; \cite[Section~9.3, p.~205]{HirschSmaleDevaney2004} (one direction of item (2))}
+\origin{\cite[Section~4]{AbsilKurdyka2006} (items (1) and (2)); \cite[Section~9.3, p.~205]{HirschSmaleDevaney2004} (one direction of item
+  (2))}
 Let $a\in O$ be a critical point of $V$.
 \begin{enumerate}
 \item If $a$ is a strict local minimum of $V$, then $a$ is stable.
@@ -237,12 +238,14 @@ solution with the initial value $(0,y_k)$ is $y(t)=y_k$, $x(t)=\log(1+w(y_k)t)$,
 tend to $(0,0)$. So $(0,0)$ is unstable.
 \end{proof}
 
-By Theorem~\ref{thm:stability-of-critical-points}(3) the critical points near the given one are essential in these examples. For real
-analytic functions the stable critical points are the local minima, see Corollary~\ref{cor:stable-if-and-only-if-minimum}.
+By Theorem~\ref{thm:stability-of-critical-points}(2) and~(3) the critical points near the given one are essential in these examples. For
+real analytic functions the stable critical points are the local minima, see Corollary~\ref{cor:stable-if-and-only-if-minimum}.
 
 \begin{theorem}[Basins of the minima]\label{thm:basins-of-minima}
 \uses{def:gradient-system, def:stability-of-equilibria}
-\origin{\cite[Section~9.3, p.~360]{KatokHasselblatt1995} (item (2), in the proof of a theorem on twist maps)}
+\origin{\cite[Proposition~9.1.2, pp.~337--338]{KatokHasselblatt1995} (item (2), with a sketch of the proof, for a bounded open set such that
+  $V$ is larger on its boundary than on a path in it between the two minima); \cite[Section~9.3, p.~360]{KatokHasselblatt1995} (item (2), in
+  the proof of a theorem on twist maps)}
 Let $V\colon\mathbb{R}^n\to\mathbb{R}$ be a function of class $C^2$ with $V(x)\to\infty$ as $|x|\to\infty$, and suppose that all critical
 points of $V$ are isolated.
 \begin{enumerate}
@@ -337,8 +340,8 @@ exponent $\theta$ if there are $C>0$ and $r>0$ with
 
 If the inequality holds with the exponent $\theta$, then it holds with every larger exponent below $1$, for a smaller $r$. It implies that
 near $a$ all critical points of $V$ have the value $V(a)$. Every real analytic function satisfies the inequality at each of its critical
-points. The proof of this fact uses the geometry of the zero sets of analytic functions, and it is not given here. The function $v$ in
-Example~\ref{ex:minima-and-stability} does not satisfy the inequality at $0$ for any exponent.
+points (see the History). The proof of this fact uses the geometry of the zero sets of analytic functions, and it is not given here. The
+function $v$ in Example~\ref{ex:minima-and-stability} does not satisfy the inequality at $0$ for any exponent.
 
 \begin{proposition}[Nondegenerate critical points]\label{prop:lojasiewicz-at-nondegenerate-points}
 \uses{def:lojasiewicz-inequality}
@@ -419,7 +422,7 @@ exponent $-(1-\theta)/(2\theta-1)=-\frac12$ in (3) cannot be improved.
 
 \begin{corollary}[Stable points and minima]\label{cor:stable-if-and-only-if-minimum}
 \uses{def:lojasiewicz-inequality, def:stability-of-equilibria}
-\origin{\cite[Theorem~3]{AbsilKurdyka2006} (for real analytic functions)}
+\otherhypotheses{\cite[Theorem~3]{AbsilKurdyka2006} (for real analytic functions)}
 Let $a\in O$ be a critical point of $V$ at which $V$ satisfies the Łojasiewicz inequality. Then $a$ is a stable equilibrium of the gradient
 system of $V$ if and only if $a$ is a local minimum of $V$. In this case all solutions that start near $a$ tend to critical points with the
 value $V(a)$.
@@ -504,8 +507,8 @@ all $t\in\mathbb{R}$, and $x(t)\to0$ as $t\to-\infty$.
 \end{proof}
 
 For $x_0=\frac12$, $y_0=1$ the formula gives $x(1)=\frac{e/2}{\sqrt{(3+e^2)/4}}=\frac e{\sqrt{3+e^2}}\approx0.843$ and $y(1)\approx0.368$.
-The same potential in $x$ gives Duffing's equation $x''=x-x^3$ of Example~\ref{ex:duffing-equation}. There the solutions oscillate about
-the minima, and here they tend to them.
+The same potential in $x$ gives Duffing's equation $x''=x-x^3$ of Example~\ref{ex:duffing-equation}. There the solutions near the minima
+oscillate about them, and here they tend to them.
 
 \begin{example}[Least squares]\label{ex:least-squares-gradient}
 \uses{thm:gradient-systems-of-convex-functions}
@@ -534,18 +537,21 @@ too. Hence for $y\in M$ we have $|y-x_0|^2=|y-x_\infty|^2+|x_\infty-x_0|^2$, and
 The facts in Theorem~\ref{thm:descent-along-gradient-systems} and Theorem~\ref{thm:limit-sets-of-gradient-systems} are in many textbooks.
 Hirsch, Smale, and Devaney treat gradient systems in $\mathbb{R}^n$ as an example for Lyapunov functions
 \cite[Section~9.3]{HirschSmaleDevaney2004}. Katok and Hasselblatt treat them on compact Riemannian manifolds, where they use the field
-$\nabla V$ \cite[Section~1.6]{KatokHasselblatt1995}. They use the argument of Theorem~\ref{thm:basins-of-minima} to find a second periodic
-orbit of a twist map \cite[p.~360]{KatokHasselblatt1995}. Haraux and Jendoubi study the question of convergence, also for equations of the
-second order and in infinite dimensions \cite{HarauxJendoubi2015}. Their result for nondegenerate critical points is also in infinite
-dimensions \cite[Proposition~11.2.1]{HarauxJendoubi2015}.
+$\nabla V$ \cite[Section~1.6]{KatokHasselblatt1995}. The critical point between two minima is the mountain pass of their Proposition 9.1.2
+\cite[pp.~337--338]{KatokHasselblatt1995}, and they use the argument to find a second periodic orbit of a twist map
+\cite[p.~360]{KatokHasselblatt1995}. Haraux and Jendoubi study the question of convergence, also for equations of the second order and in
+infinite dimensions \cite{HarauxJendoubi2015}. Their result for nondegenerate critical points is also in infinite dimensions
+\cite[Proposition~11.2.1]{HarauxJendoubi2015}.
 
 That a bounded solution need not have a limit was conjectured by Curry, and proved by Palis and de Melo, according to Haraux and Jendoubi
 \cite[Remark~7.3.2]{HarauxJendoubi2015}. The function in Example~\ref{ex:gradient-orbit-without-limit} is in their book, also with a factor
-like $\chi$ \cite[Theorem~10.1.1 and p.~103]{HarauxJendoubi2015}. For real analytic functions Łojasiewicz proved that every solution with a
-limit point has a finite length. Kurdyka, Mostowski, and Parusiński give his argument, which is the proof of
-Theorem~\ref{thm:lojasiewicz-convergence}(1) and (2), and prove that the secants from the limit to the solution have a limit direction
-\cite{KurdykaMostowskiParusinski2000}. This had been conjectured by Thom. Haraux and Jendoubi give the speed of the convergence
-\cite[Theorem~10.1.6]{HarauxJendoubi2015}. They write the inequality with $1-\theta$ in the place of $\theta$.
+like $\chi$ \cite[Theorem~10.1.1 and p.~103]{HarauxJendoubi2015}. That real analytic functions satisfy the inequality of
+Definition~\ref{def:lojasiewicz-inequality} is a theorem of Łojasiewicz. Haraux and Jendoubi state it without a proof
+\cite[Theorem~10.1.3]{HarauxJendoubi2015}, and Absil and Kurdyka refer to three proofs \cite[Lemma~4]{AbsilKurdyka2006}. Łojasiewicz also
+proved that for such a function every solution with a limit point has a finite length. Kurdyka, Mostowski, and Parusiński give his
+argument, which is the proof of Theorem~\ref{thm:lojasiewicz-convergence}(1) and (2), and prove that the secants from the limit to the
+solution have a limit direction \cite{KurdykaMostowskiParusinski2000}. This had been conjectured by Thom. Haraux and Jendoubi give the
+speed of the convergence \cite[Theorem~10.1.6]{HarauxJendoubi2015}. They write the inequality with $1-\theta$ in the place of $\theta$.
 
 Absil and Kurdyka compare the minima of a function with the stable points of its gradient system \cite{AbsilKurdyka2006}. They prove that
 for real analytic functions these are the same points, and give functions of class $C^\infty$ for which both implications fail. They also
@@ -559,5 +565,7 @@ The linked results are formalised in Tau Ceti, by the Tau Ceti contributors, exc
 them are in the folder \nolinkurl{Analysis/Calculus/Morse}, which prepares Morse theory: the decrease along the solutions in
 \nolinkurl{GradientFlow.lean}, the convergence in \nolinkurl{Convergence.lean}, and the Łojasiewicz inequality in
 \nolinkurl{Linearization.lean}, \nolinkurl{Lojasiewicz.lean}, and \nolinkurl{ExponentialConvergence.lean}. The functions are on a complete
-real inner product space, which can have infinite dimension. Theorem~\ref{thm:stability-of-critical-points},
-Corollary~\ref{cor:stable-if-and-only-if-minimum}, and the examples were not found there.
+real inner product space, which can have infinite dimension. Results for functions on manifolds are in the folder
+\nolinkurl{Geometry/Manifold/Morse}, and the solutions of $x'=x-x^3$ with $|x|\le1$ in the folder
+\nolinkurl{Analysis/Calculus/Morse/IntervalBase}. Theorem~\ref{thm:stability-of-critical-points}, the converse in
+Corollary~\ref{cor:stable-if-and-only-if-minimum}, and the examples with functions that are not analytic were not found there.

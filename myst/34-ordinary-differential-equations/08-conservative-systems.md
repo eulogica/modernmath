@@ -198,9 +198,10 @@ In this case the period does not depend on the energy. For other potentials the 
 :label: thm-limits-of-the-period
 
 1. Let $p\in I$ be a point with $V'(p)=0$ and $V''(p)=\omega^2$, where $\omega>0$. There are $\varepsilon>0$ and an open interval
-   $I_p\subseteq I$ about $p$ such that for every $E\in(V(p),V(p)+\varepsilon)$ the equation $V(x)=E$ has exactly two solutions $a(E)<b(E)$
-   in $I_p$. They satisfy $a(E)<p<b(E)$ and the conditions of {prf:ref}`thm-oscillations-between-turning-points`(1), and they tend to $p$
-   as $E\to V(p)$. For the period $T(E)$ of the corresponding oscillation
+   $I_p\subseteq I$ about $p$ such that $V(x)<V(p)+\varepsilon$ for all $x\in I_p$, and such that for every $E\in(V(p),V(p)+\varepsilon)$
+   the equation $V(x)=E$ has exactly two solutions $a(E)<b(E)$ in $I_p$. They satisfy $a(E)<p<b(E)$ and the conditions of
+   {prf:ref}`thm-oscillations-between-turning-points`(1), and they tend to $p$ as $E\to V(p)$. For the period $T(E)$ of the corresponding
+   oscillation
 
    $$
    \lim_{E\to V(p)}T(E)=\frac{2\pi}\omega.
@@ -229,6 +230,8 @@ $A_0>0$ be such that $\xi$ is defined on $(-A_0,A_0)$, let $I_p=\xi((-A_0,A_0))$
 $$
 V(\xi(s))=V(p)+\tfrac12s^2\qquad\text{for }|s|<A_0 .
 $$
+
+So $V<V(p)+\varepsilon$ on $I_p$.
 
 Let $E=V(p)+\frac12A^2$ with $0<A<A_0$. The solutions of $V(x)=E$ in $I_p$ are $a(E)=\xi(-A)$ and $b(E)=\xi(A)$, and $V<E$ between them.
 Since $V'=uu'$ is not $0$ there, the conditions are satisfied. As $E\to V(p)$, $A$ tends to $0$ and both points tend to $p$. In the
@@ -266,9 +269,17 @@ Let $p$, $\omega$, $\varepsilon$, $I_p$, and $T(E)$ be as in {prf:ref}`thm-limit
 :::
 
 :::{prf:proof}
-(1) We use the function $\xi\colon(-A_0,A_0)\to I_p$ from the proof of {prf:ref}`thm-limits-of-the-period`, where
-$\varepsilon=\frac12A_0^2$. Let $w(s)=\xi(s)-\xi(-s)$ for $0\le s<A_0$. For $E=V(p)+\frac12A^2$ we have $b(E)-a(E)=w(A)$. So the condition
-on $b(E)-a(E)$ is that $w(A)=\frac{2A}\omega$ for all $A\in(0,A_0)$. By {eq}`eq-period-in-the-normal-coordinate`
+(1) Let $A_0=\sqrt{2\varepsilon}$. We first show that {eq}`eq-square-root-of-the-potential` defines a bijection $u$ of $I_p$ onto
+$(-A_0,A_0)$ of class $C^1$ with $u'>0$. Let $x\in I_p$ with $x\ne p$. Then $V(x)>V(p)$. Otherwise by the intermediate value theorem every
+value that is slightly greater than $V(p)$ would be taken twice on the same side of $p$, because $V$ has a strict local minimum at $p$. So
+$x$ is one of the points $a(E)$ and $b(E)$ for $E=V(x)$, and $V'(x)\ne0$. Hence $V'(x)$ has the sign of $x-p$, and as in the proof of
+{prf:ref}`thm-limits-of-the-period` the function $u$ is of class $C^1$ with $u'>0$. Its values belong to $(-A_0,A_0)$, and for
+$0<A<A_0$ the values $-A$ and $A$ are taken at the points $a(E)$ and $b(E)$ for $E=V(p)+\frac12A^2$. So the inverse function
+$\xi\colon(-A_0,A_0)\to I_p$ is of class $C^1$ with $\xi'(0)=\frac1\omega$, and {eq}`eq-period-in-the-normal-coordinate` holds for it with
+the same proof.
+
+Let $w(s)=\xi(s)-\xi(-s)$ for $0\le s<A_0$. For $E=V(p)+\frac12A^2$ we have $b(E)-a(E)=w(A)$. So the condition on $b(E)-a(E)$ is that
+$w(A)=\frac{2A}\omega$ for all $A\in(0,A_0)$. By {eq}`eq-period-in-the-normal-coordinate`
 
 $$
 T(E)=2\int_0^A\frac{w'(s)}{\sqrt{A^2-s^2}}\,ds .
@@ -314,7 +325,8 @@ with an energy in $(0,2)$ have the period $2\pi$.
 The equilibria of the system $x'=y$, $y'=-V'(x)$ are the points $(p,0)$ with $V'(p)=0$. Let $(p,0)$ be an equilibrium.
 
 1. If $V$ has a strict local minimum at $p$, then $(p,0)$ is stable. If moreover $V'\ne0$ on $I'\setminus\{p\}$ for a neighbourhood $I'$ of
-   $p$, then $(p,0)$ has a neighbourhood $N$ such that the orbit of every point of $N\setminus\{(p,0)\}$ is closed.
+   $p$, then $(p,0)$ has a neighbourhood $N$ such that the orbit of every point of $N\setminus\{(p,0)\}$ is closed, that is, the orbit of a
+   periodic solution that is not constant.
 1. If $V'\ne0$ on $I'\setminus\{p\}$ for a neighbourhood $I'$ of $p$, and $V$ has no local minimum at $p$, then $(p,0)$ is unstable.
 1. Let $V''(p)<0$ and $\lambda=\sqrt{-V''(p)}$. The derivative of the vector field at $(p,0)$ has the eigenvalues $\pm\lambda$, so that the
    linearised system is a saddle, and $(p,0)$ is unstable. There are $\delta>0$ and a function $\sigma$ of class $C^1$ on
@@ -571,12 +583,12 @@ friction has no closed and no homoclinic orbits, and a heteroclinic orbit leads 
 Let $\omega>0$. The angle $\theta$ of a pendulum to the downward vertical satisfies $\theta''=-\omega^2\sin\theta$, where $\omega^2=g/\ell$
 for the length $\ell$ and the gravitational acceleration $g$. The potential is $V(\theta)=-\omega^2\cos\theta$, and the energy is
 $E=\frac12\theta'^2-\omega^2\cos\theta\ge-\omega^2$. All solutions are defined on $\mathbb{R}$. If $\theta$ is a solution, then so is
-$\theta+2k\pi$ for $k\in\mathbb{Z}$.
+$\theta+2m\pi$ for $m\in\mathbb{Z}$.
 
-1. The equilibria are the points $(k\pi,0)$. For even $k$ they have the energy $-\omega^2$ and are stable. For odd $k$ they have the energy
-   $\omega^2$ and are unstable.
-1. Let $-\omega^2<E<\omega^2$, and let $0<\alpha<\pi$ with $E=-\omega^2\cos\alpha$. Up to the addition of $2k\pi$ the pendulum oscillates
-   between $-\alpha$ and $\alpha$. The period is
+1. The equilibria are the points $(m\pi,0)$ with $m\in\mathbb{Z}$. For even $m$ they have the energy $-\omega^2$ and are stable. For odd $m$
+   they have the energy $\omega^2$ and are unstable.
+1. Let $-\omega^2<E<\omega^2$, and let $0<\alpha<\pi$ with $E=-\omega^2\cos\alpha$. Up to the addition of $2m\pi$ with $m\in\mathbb{Z}$ the
+   pendulum oscillates between $-\alpha$ and $\alpha$. The period is
 
    $$
    T(\alpha)=\frac4\omega\int_0^{\pi/2}\frac{d\varphi}{\sqrt{1-k^2\sin^2\varphi}}\qquad\text{with }k=\sin\frac\alpha2 .
@@ -584,8 +596,8 @@ $\theta+2k\pi$ for $k\in\mathbb{Z}$.
 
    It is a strictly increasing function of $\alpha$, and it tends to $\frac{2\pi}\omega$ as $\alpha\to0$ and to $\infty$ as $\alpha\to\pi$.
    Moreover $T(\alpha)=\frac{2\pi}\omega\bigl(1+\frac{\alpha^2}{16}+O(\alpha^4)\bigr)$.
-1. Let $E=\omega^2$. Up to the addition of $2k\pi$, a translation of the time, and a change of the sign, the solutions that are not
-   constant are
+1. Let $E=\omega^2$. Up to the addition of $2m\pi$ with $m\in\mathbb{Z}$, a translation of the time, and a change of the sign, the
+   solutions that are not constant are
 
    $$
    \theta(t)=4\arctan(e^{\omega t})-\pi,\qquad\theta'(t)=\frac{2\omega}{\cosh\omega t} .
@@ -600,10 +612,10 @@ $\theta+2k\pi$ for $k\in\mathbb{Z}$.
 :::
 
 :::{prf:proof}
-Since $V$ is bounded below, all solutions are defined on $\mathbb{R}$. The claims on the sum $\theta+2k\pi$ and (1) follow from the
-equation and from {prf:ref}`thm-equilibria-of-conservative-equations`, because $V''(k\pi)=(-1)^k\omega^2$.
+Since $V$ is bounded below, all solutions are defined on $\mathbb{R}$. The claims on the sum $\theta+2m\pi$ and (1) follow from the
+equation and from {prf:ref}`thm-equilibria-of-conservative-equations`, because $V''(m\pi)=(-1)^m\omega^2$.
 
-(2) The set of the $\theta$ with $V(\theta)\le E$ is the union of the intervals $[2k\pi-\alpha,2k\pi+\alpha]$, and
+(2) The set of the $\theta$ with $V(\theta)\le E$ is the union of the intervals $[2m\pi-\alpha,2m\pi+\alpha]$ with $m\in\mathbb{Z}$, and
 $V'(\pm\alpha)=\pm\omega^2\sin\alpha\ne0$. So {prf:ref}`thm-oscillations-between-turning-points` applies. Since
 $\cos\theta=1-2\sin^2\frac\theta2$,
 
@@ -731,6 +743,8 @@ friction, and they show that it fails if the friction is too weak at small veloc
 The linked results are formalised in Tau Ceti by the Tau Ceti contributors. The motion in a central field, whose distance from the centre
 satisfies a conservative equation with one degree of freedom, is in the folder `Geometry/Symplectic/Hamiltonian/CentralForce`: the time as
 an integral is in its file `TurningPoint.lean`, and the oscillation between two turning points in `Oscillation.lean`. The pendulum is
-treated with the elliptic functions of Jacobi in the file `Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean`. The points whose orbits
-tend to given points are in the file `Dynamics/Flow/Stable.lean`. Formal versions of the theorems on isochronous potentials and on
-friction, and of the predator-prey equations, were not found.
+treated with the elliptic functions of Jacobi in the file `Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean`. The orbits that connect
+two given points for a flow are in the files `Stable.lean` and `ConnectingOrbit.lean` of the folder `Dynamics/Flow`, and for an equation
+$x'=f(x)$ on the line in `Analysis/ODE/Heteroclinic.lean`. {prf:ref}`thm-planar-hamiltonian-systems`(1) is a case of theorems on commuting
+functions on symplectic manifolds in the folder `Geometry/Symplectic/Hamiltonian/Liouville`, if the solutions exist for all times. Formal
+versions of the theorems on isochronous potentials and on friction, and of the predator-prey equations, were not found.

@@ -8,9 +8,9 @@ Along a solution the function $V$ decreases, and the speed of the decrease is $|
 that it has left, and there are no oscillations. A bounded solution can only approach critical points of $V$. In this sense gradient
 systems are the opposite of Hamiltonian systems ([](#sec-hamiltonian-systems)), which keep their energy.
 
-One expects that a bounded solution tends to one critical point, and that the stable equilibria are the minima of $V$. Both are true for
-most functions, for example if the critical points are isolated, but there are smooth functions for which they are false. The Łojasiewicz
-inequality is a condition on $V$ that makes them true.
+One expects that a bounded solution tends to one critical point, and that the stable equilibria are the minima of $V$. Both are true if the
+critical points are isolated, but there are smooth functions for which they are false. The Łojasiewicz inequality is a condition on $V$ that
+makes them true.
 
 This page contains the following statements.
 
@@ -225,8 +225,8 @@ solution with the initial value $(0,y_k)$ is $y(t)=y_k$, $x(t)=\log(1+w(y_k)t)$,
 tend to $(0,0)$. So $(0,0)$ is unstable.
 :::
 
-By {prf:ref}`thm-stability-of-critical-points`(3) the critical points near the given one are essential in these examples. For real analytic
-functions the stable critical points are the local minima, see {prf:ref}`cor-stable-if-and-only-if-minimum`.
+By {prf:ref}`thm-stability-of-critical-points`(2) and (3) the critical points near the given one are essential in these examples. For real
+analytic functions the stable critical points are the local minima, see {prf:ref}`cor-stable-if-and-only-if-minimum`.
 
 :::{prf:theorem} Basins of the minima
 :label: thm-basins-of-minima
@@ -327,8 +327,8 @@ $$ (eq-lojasiewicz-inequality)
 
 If the inequality holds with the exponent $\theta$, then it holds with every larger exponent below $1$, for a smaller $r$. It implies that
 near $a$ all critical points of $V$ have the value $V(a)$. Every real analytic function satisfies the inequality at each of its critical
-points. The proof of this fact uses the geometry of the zero sets of analytic functions, and it is not given here. The function $v$ in
-{prf:ref}`ex-minima-and-stability` does not satisfy the inequality at $0$ for any exponent.
+points (see the History). The proof of this fact uses the geometry of the zero sets of analytic functions, and it is not given here. The
+function $v$ in {prf:ref}`ex-minima-and-stability` does not satisfy the inequality at $0$ for any exponent.
 
 :::{prf:proposition} Nondegenerate critical points
 :label: prop-lojasiewicz-at-nondegenerate-points
@@ -508,8 +508,8 @@ all $t\in\mathbb{R}$, and $x(t)\to0$ as $t\to-\infty$.
 :::
 
 For $x_0=\frac12$, $y_0=1$ the formula gives $x(1)=\frac{e/2}{\sqrt{(3+e^2)/4}}=\frac e{\sqrt{3+e^2}}\approx0.843$ and $y(1)\approx0.368$.
-The same potential in $x$ gives Duffing's equation $x''=x-x^3$ of {prf:ref}`ex-duffing-equation`. There the solutions oscillate about the
-minima, and here they tend to them.
+The same potential in $x$ gives Duffing's equation $x''=x-x^3$ of {prf:ref}`ex-duffing-equation`. There the solutions near the minima
+oscillate about them, and here they tend to them.
 
 :::{prf:example} Least squares
 :label: ex-least-squares-gradient
@@ -540,18 +540,21 @@ too. Hence for $y\in M$ we have $|y-x_0|^2=|y-x_\infty|^2+|x_\infty-x_0|^2$, and
 The facts in {prf:ref}`thm-descent-along-gradient-systems` and {prf:ref}`thm-limit-sets-of-gradient-systems` are in many textbooks. Hirsch,
 Smale, and Devaney treat gradient systems in $\mathbb{R}^n$ as an example for Lyapunov functions (Section 9.3 of
 {cite}`HirschSmaleDevaney2004`). Katok and Hasselblatt treat them on compact Riemannian manifolds, where they use the field $\nabla V$
-(Section 1.6 of {cite}`KatokHasselblatt1995`). They use the argument of {prf:ref}`thm-basins-of-minima` to find a second periodic orbit of
-a twist map (p. 360 of {cite}`KatokHasselblatt1995`). Haraux and Jendoubi study the question of convergence, also for equations of the
-second order and in infinite dimensions ({cite}`HarauxJendoubi2015`). Their result for nondegenerate critical points is also in infinite
-dimensions (Proposition 11.2.1 of {cite}`HarauxJendoubi2015`).
+(Section 1.6 of {cite}`KatokHasselblatt1995`). The critical point between two minima is the mountain pass of their Proposition 9.1.2 (pp.
+337–338 of {cite}`KatokHasselblatt1995`), and they use the argument to find a second periodic orbit of a twist map (p. 360 of
+{cite}`KatokHasselblatt1995`). Haraux and Jendoubi study the question of convergence, also for equations of the second order and in
+infinite dimensions ({cite}`HarauxJendoubi2015`). Their result for nondegenerate critical points is also in infinite dimensions
+(Proposition 11.2.1 of {cite}`HarauxJendoubi2015`).
 
 That a bounded solution need not have a limit was conjectured by Curry, and proved by Palis and de Melo, according to Haraux and Jendoubi
 (Remark 7.3.2 of {cite}`HarauxJendoubi2015`). The function in {prf:ref}`ex-gradient-orbit-without-limit` is in their book, also with a
-factor like $\chi$ (Theorem 10.1.1 and p. 103 of {cite}`HarauxJendoubi2015`). For real analytic functions Łojasiewicz proved that every
-solution with a limit point has a finite length. Kurdyka, Mostowski, and Parusiński give his argument, which is the proof of
-{prf:ref}`thm-lojasiewicz-convergence`(1) and (2), and prove that the secants from the limit to the solution have a limit direction
-({cite}`KurdykaMostowskiParusinski2000`). This had been conjectured by Thom. Haraux and Jendoubi give the speed of the convergence (Theorem
-10.1.6 of {cite}`HarauxJendoubi2015`). They write the inequality with $1-\theta$ in the place of $\theta$.
+factor like $\chi$ (Theorem 10.1.1 and p. 103 of {cite}`HarauxJendoubi2015`). That real analytic functions satisfy the inequality of
+{prf:ref}`def-lojasiewicz-inequality` is a theorem of Łojasiewicz. Haraux and Jendoubi state it without a proof (Theorem 10.1.3 of
+{cite}`HarauxJendoubi2015`), and Absil and Kurdyka refer to three proofs (Lemma 4 of {cite}`AbsilKurdyka2006`). Łojasiewicz also proved
+that for such a function every solution with a limit point has a finite length. Kurdyka, Mostowski, and Parusiński give his argument, which
+is the proof of {prf:ref}`thm-lojasiewicz-convergence`(1) and (2), and prove that the secants from the limit to the solution have a limit
+direction ({cite}`KurdykaMostowskiParusinski2000`). This had been conjectured by Thom. Haraux and Jendoubi give the speed of the
+convergence (Theorem 10.1.6 of {cite}`HarauxJendoubi2015`). They write the inequality with $1-\theta$ in the place of $\theta$.
 
 Absil and Kurdyka compare the minima of a function with the stable points of its gradient system ({cite}`AbsilKurdyka2006`). They prove
 that for real analytic functions these are the same points, and give functions of class $C^\infty$ for which both implications fail. They
@@ -564,5 +567,7 @@ textbook of Hirsch and Smale can be misunderstood here. The later book of Hirsch
 The linked results are formalised in Tau Ceti, by the Tau Ceti contributors, except for the Poincaré lemma, which is in Mathlib. Most of
 them are in the folder `Analysis/Calculus/Morse`, which prepares Morse theory: the decrease along the solutions in `GradientFlow.lean`, the
 convergence in `Convergence.lean`, and the Łojasiewicz inequality in `Linearization.lean`, `Lojasiewicz.lean`, and
-`ExponentialConvergence.lean`. The functions are on a complete real inner product space, which can have infinite dimension.
-{prf:ref}`thm-stability-of-critical-points`, {prf:ref}`cor-stable-if-and-only-if-minimum`, and the examples were not found there.
+`ExponentialConvergence.lean`. The functions are on a complete real inner product space, which can have infinite dimension. Results for
+functions on manifolds are in the folder `Geometry/Manifold/Morse`, and the solutions of $x'=x-x^3$ with $|x|\le1$ in the folder
+`Analysis/Calculus/Morse/IntervalBase`. {prf:ref}`thm-stability-of-critical-points`, the converse in
+{prf:ref}`cor-stable-if-and-only-if-minimum`, and the examples with functions that are not analytic were not found there.

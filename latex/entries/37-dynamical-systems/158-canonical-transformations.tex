@@ -49,7 +49,8 @@ linear system $z'=Az$ with a Hamiltonian matrix $A$ is the Hamiltonian system of
 
 \begin{proposition}[Hamiltonian matrices]\label{prop:hamiltonian-matrices}
 \uses{def:hamiltonian-matrix, def:classical-groups, def:characteristic-polynomial-endomorphism, def:stability-of-equilibria}
-\origin{\cite[Proposition~5.5.6, pp.~220--221]{KatokHasselblatt1995} (the eigenvalues of symplectic matrices)}
+\origin{\cite[Proposition~5.5.6, pp.~220--221]{KatokHasselblatt1995} (item (3), for symplectic matrices);
+  \cite[the part on Hamiltonian matrices]{Mehl2015} (item (3), for Hamiltonian matrices, derived in one sentence from a canonical form)}
 \begin{enumerate}
 \item A matrix $A\in M_{2n}(\mathbb{R})$ is Hamiltonian if and only if $A=JS$ for a symmetric matrix $S$, and if and only if
   \[
@@ -129,12 +130,13 @@ canonical. For $n=1$ the canonical transformations are the injective maps of cla
 
 \begin{theorem}[Criteria for canonical transformations]\label{thm:criteria-for-canonical-transformations}
 \uses{def:canonical-transformation, def:poisson-bracket, def:closed-one-form, def:curve-integral}
-\origin{\cite[Appendix~32, pp.~235--236]{ArnoldAvez1968} (the equivalence of (a), (d), and (e)); \cite[Proposition~1.5]{Teta2018} (the
-  equivalence of (a) and (c), proved for $n=1$)}
+\origin{\cite[Appendix~32, pp.~235--236]{ArnoldAvez1968} (the equivalence of (a), (d), and (e))}
+\otherhypotheses{\cite[Proposition~1.5]{Teta2018} (the equivalence of (a) and (c), proved for $n=1$)}
 Let $U\subseteq\mathbb{R}^{2n}$ be open, and let $\Psi=(Q,P)\colon U\to\mathbb{R}^{2n}$ be a map of class $C^1$ with the components
 $Q_1,\dots,Q_n,P_1,\dots,P_n$. The following are equivalent.
 \begin{enumerate}
-\item[(a)] The map $\Psi$ is symplectic, that is, $\Omega(D\Psi(z)u,D\Psi(z)v)=\Omega(u,v)$ for all $z\in U$ and $u,v\in\mathbb{R}^{2n}$.
+\item[(a)] The map $\Psi$ is symplectic, that is, $\Omega(D\Psi(z)u,D\Psi(z)v)=\Omega(u,v)$ for all $z\in U$ and $u,v\in\mathbb{R}^{2n}$,
+  where $\Omega(u,v)=u^{\mathsf T}Jv$.
 \item[(b)] We have $\{F\circ\Psi,G\circ\Psi\}=\{F,G\}\circ\Psi$ on $U$ for all differentiable functions
   $F,G\colon\mathbb{R}^{2n}\to\mathbb{R}$.
 \item[(c)] We have $\{Q_i,Q_j\}=\{P_i,P_j\}=0$ and $\{Q_i,P_j\}=\delta_{ij}$ on $U$ for all $i$ and $j$.
@@ -240,8 +242,11 @@ transformation up to such a change of the scale.
 
 \begin{theorem}[Hamiltonian flows are canonical]\label{thm:hamiltonian-flows-are-canonical}
 \uses{def:canonical-transformation, def:hamiltonian-system, def:general-solution-ode, def:curve-integral}
-\earliest{\cite[art.~4, equation~(23.)]{Hamilton1835} (the formula in (2), for systems of points)}
-\origin{\cite[Proposition~5.5.12, pp.~223--224]{KatokHasselblatt1995} (item (1), for autonomous systems on manifolds);
+\origin{\cite[Chapter~I, \S\S~3--5, pp.~4--7]{CartanE1922} (item (1), in the equivalent form that the integral of $p\cdot dq$ along closed
+  paths does not change)}
+\otherhypotheses{\cite[\S~I, nos.~1--3]{Poisson1816} (item (1) for the equations of mechanics, in the form that the expressions now called
+  Lagrange brackets do not depend on the time); \cite[art.~4, equation~(23.)]{Hamilton1835} (the formula in (2), for systems of points);
+  \cite[Proposition~5.5.12, pp.~223--224]{KatokHasselblatt1995} (item (1), for autonomous systems on manifolds);
   \cite[Proposition~22.17]{Lee2013} (items (1) and (3), for autonomous systems on manifolds)}
 \begin{enumerate}
 \item Let $H\colon W\to\mathbb{R}$ be a Hamiltonian on an open set $W\subseteq\mathbb{R}\times\mathbb{R}^{2n}$, and let $\Phi$ be the
@@ -288,7 +293,8 @@ continuous on $I\times U$.
 
 \begin{theorem}[Time-dependent canonical transformations]\label{thm:time-dependent-canonical-transformations}
 \uses{def:canonical-transformation, def:hamiltonian-system}
-\origin{\cite[Chapter~I, \S~14, pp.~14--15]{CartanE1922} (by means of the integral invariant); \cite[Proposition~1.6]{Teta2018}}
+\origin{\cite[Chapter~I, \S~14, pp.~14--15]{CartanE1922} (by means of the integral invariant); \cite[Proposition~1.6]{Teta2018} (the
+  equations for $K$ in item (2), if $p\cdot dq-H\,dt$ and $P\cdot dQ-K\,dt$ differ by the derivative of a function)}
 Let $W,W'\subseteq\mathbb{R}\times\mathbb{R}^{2n}$ be open, and let $\Psi\colon W\to\mathbb{R}^{2n}$ be a map of class $C^2$ such that
 $(t,z)\mapsto(t,\Psi(t,z))$ is a bijection from $W$ onto $W'$ and $z\mapsto\Psi(t,z)$ is symplectic for every $t$.
 \begin{enumerate}
@@ -332,8 +338,8 @@ $w'(t)-X_K(t,w(t))=D_z\Psi(t,z(t))\bigl(z'(t)-X_H(t,z(t))\bigr)$. The matrix $D_
 
 \begin{theorem}[Poincaré--Cartan integral invariant]\label{thm:poincare-cartan-integral-invariant}
 \uses{def:hamiltonian-system, def:curve-integral, def:general-solution-ode}
-\earliest{\cite[Chapter~I, \S\S~3--5 and~9--11, pp.~4--7 and~10--13]{CartanE1922}}
-\origin{\cite[Appendix~31, pp.~230--232]{ArnoldAvez1968} (the kernel in item (1), and item (2))}
+\earliest{\cite[Chapter~I, \S\S~3--5 and~9--11, pp.~4--7 and~10--13]{CartanE1922} (he says that the last sentence of item (2), for states at
+  one time, is due to Poincaré)}
 Let $W\subseteq\mathbb{R}\times\mathbb{R}^{2n}$ be open, and let $H\colon W\to\mathbb{R}$ be of class $C^2$. Let
 $\vartheta_H=p\cdot dq-H\,dt$, which is a one-form on $W$, and for $x\in W$ and $w,w'\in\mathbb{R}\times\mathbb{R}^{2n}$ let
 \[
@@ -515,8 +521,8 @@ it is the derivative of $S(q,Q)$ in the situation of (4).
 
 \begin{theorem}[Hamilton's principal function]\label{thm:hamilton-principal-function}
 \uses{def:hamiltonian-system, def:general-solution-ode, thm:generating-functions}
-\earliest{\cite[arts.~4 and~6]{Hamilton1835} (for systems of points)}
 \origin{\cite[Lecture~19, pp.~143--148]{Jacobi1866}}
+\otherhypotheses{\cite[arts.~4 and~6]{Hamilton1835} (for systems of points)}
 Let $H\colon W\to\mathbb{R}$ be a function of class $C^2$ on an open set $W\subseteq\mathbb{R}\times\mathbb{R}^{2n}$, let $s\in\mathbb{R}$,
 and write $\Phi(t,s,(q_0,p_0))=(\hat q(t,q_0,p_0),\hat p(t,q_0,p_0))$ for the general solution of Hamilton's equations. Let
 $(t_*,q_{0*},p_{0*})$ be a point at which the matrix $D_{p_0}\hat q$ is invertible, and let $q_*=\hat q(t_*,q_{0*},p_{0*})$. Near
@@ -659,7 +665,7 @@ only on the new momenta. So $\alpha$ is constant, and the new positions are line
 \end{example}
 
 \begin{example}[The oscillator by the Hamilton--Jacobi equation]\label{ex:oscillator-by-hamilton-jacobi}
-\uses{thm:jacobi-complete-solutions}
+\uses{thm:jacobi-complete-solutions, ex:oscillator-in-phase-space}
 For $H=\frac{p^2}{2m}+\frac{m\omega^2q^2}2$ with $m,\omega>0$ we look for a complete solution $S(t,q,E)=w(q,E)-Et$ with the parameter
 $\alpha=E>0$. The equation is
 \[
@@ -685,7 +691,10 @@ initial and final positions. He shows that its derivatives give the initial and 
 differential equations, one for the final and one for the initial positions \cite[arts.~4 and~6]{Hamilton1835}. Jacobi shows in his
 lectures that the second equation arises from the first one by the exchange of the initial and the final values, and that every solution of
 the first one with $n$ arbitrary constants, apart from an additive one, gives solutions of the canonical equations by differentiation
-\cite[Lectures~19 and~20, pp.~143--160]{Jacobi1866}.
+\cite[Lectures~19 and~20, pp.~143--160]{Jacobi1866}. Before them Poisson had proved, in a memoir printed in 1818, that certain expressions
+in the derivatives of the positions and the momenta with respect to two constants of integration do not depend on the time
+\cite[\S~I, nos.~1--3]{Poisson1816}. They are now called Lagrange brackets, and this is
+Theorem~\ref{thm:hamiltonian-flows-are-canonical}(1) for the equations of mechanics.
 
 Cartan based the theory in 1922 on the form $\sum p_i\,\delta q_i-H\,\delta t$. He reports that Poincaré had considered closed curves of
 simultaneous states, and he admits states at different times. He proves that the canonical equations are the only ones for which the
@@ -694,14 +703,16 @@ Jacobi's theorem \cite[Chapter~I, \S\S~4--15]{CartanE1922}. The argument in the 
 directions in this way.
 
 Arnold and Avez define canonical maps by the invariance of $\oint p\,dq$ and derive from it the invariance of the form $dp\wedge dq$ and
-the existence of a generating function \cite[Appendix~32]{ArnoldAvez1968}. Lee, and Katok and Hasselblatt, treat symplectic maps and
-Hamiltonian flows on manifolds \cite[Chapter~22]{Lee2013}, \cite[Section~5.5]{KatokHasselblatt1995}. In the book of Teta a transformation
-is canonical if it carries every Hamiltonian system to a Hamiltonian system. It is completely canonical if moreover it does not depend on
-the time and the Hamiltonian is only expressed in the new variables \cite[Definition~1.3]{Teta2018}.
-Theorem~\ref{thm:transformation-of-hamiltons-equations}(2) shows how far the two notions differ. Teschl obtains the generating functions
-from the variational principle \cite[Section~8.4]{Teschl2012}. His book is cited in the preliminary version that its author has posted.
-Hamiltonian matrices, whose definition does not mention mechanics, have an extensive theory of their own, which Mehl surveys together with
-that of other matrices with a structure \cite{Mehl2015}.
+the existence of a generating function \cite[Appendix~32]{ArnoldAvez1968}. With the theorem on the integral invariant, which they use
+without a proof, they show that the map by which the orbits return to a surface of section is canonical
+\cite[Appendix~31, pp.~230--232]{ArnoldAvez1968}. Lee, and Katok and Hasselblatt, treat symplectic maps and Hamiltonian flows on manifolds
+\cite[Chapter~22]{Lee2013}, \cite[Section~5.5]{KatokHasselblatt1995}. In the book of Teta a transformation is canonical if it carries every
+Hamiltonian system to a Hamiltonian system. It is completely canonical if moreover it does not depend on the time and the Hamiltonian is
+only expressed in the new variables \cite[Definition~1.3]{Teta2018}. Theorem~\ref{thm:transformation-of-hamiltons-equations}(2) shows how
+far the two notions differ. Teschl obtains the generating functions from the variational principle \cite[Section~8.4]{Teschl2012}. His book
+is cited in the preliminary version that its author has posted. Hamiltonian matrices, whose definition does not mention mechanics, have an
+extensive theory of their own, which Mehl surveys together with that of other matrices with a structure. He derives the symmetry of the
+eigenvalues from a canonical form \cite{Mehl2015}.
 
 % formalisation-note
 
@@ -712,5 +723,6 @@ of $J$. Tau Ceti, by the Tau Ceti contributors, has the characteristic polynomia
 \nolinkurl{Geometry/Symplectic/Hamiltonian/CanonicalTransformation.lean}, the flow of a Hamiltonian that depends on the time in
 \nolinkurl{TimeDependent.lean} in the same folder, and generating functions in the folder
 \nolinkurl{Geometry/Symplectic/Cotangent/GeneratingFunction}. In these files the momenta are elements of the dual space, and the functions
-of the form $S(q,Q)$ are used first. The integral invariant along curves of states at different times, and complete solutions of the
+of the form $S(q,Q)$ are used first. Families of maps that depend on the time, with their Hamiltonians, are in the folder
+\nolinkurl{Geometry/Symplectic/Flux}. The integral invariant along curves of states at different times, and complete solutions of the
 Hamilton--Jacobi equation, were not found.

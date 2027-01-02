@@ -9,8 +9,8 @@ the two crossings and the piece of the segment between them form a closed curve,
 crosses the segment in points that move in one direction. In three dimensions, and on the torus, this is false.
 
 The theorem shows that there are periodic solutions: one only has to find a bounded region without equilibria that no solution leaves. The
-van der Pol equation $x''-\mu(1-x^2)x'+x=0$ is a model of an electric circuit that oscillates by itself. It has exactly one periodic
-solution other than $0$ up to translations of the time, and all solutions except $0$ approach it.
+van der Pol equation $x''-\mu(1-x^2)x'+x=0$ with $\mu>0$ is a model of an electric circuit that oscillates by itself. It has exactly one
+periodic solution other than $0$ up to translations of the time, and all solutions except $0$ approach it.
 
 This page contains the following statements.
 
@@ -172,10 +172,10 @@ large $n$ the orbit of $y_n$ contains a point of $\Sigma$ by {prf:ref}`lem-cross
 :label: thm-poincare-bendixson
 
 Suppose that the forward orbit of $z\in O$ is contained in a compact subset of $O$, and that $\omega(z)$ contains no equilibrium. Then
-$\omega(z)$ is a closed orbit $\Gamma$. Either $\Gamma$ is the orbit of $z$, or $z$ does not belong to $\Gamma$ and the solution
-$\varphi_t(z)$ approaches $\Gamma$ in the form of a spiral: the distance of $\varphi_t(z)$ from $\Gamma$ tends to $0$ as $t\to\infty$, and
-for every transversal with an inner point $p\in\Gamma$ the solution crosses it at infinitely many times $t_1<t_2<\cdots$ after the time
-$0$, and the crossing points are strictly monotone and tend to $p$.
+$\omega(z)$ is a closed orbit $\Gamma$, that is, the orbit of a periodic solution that is not constant. Either $\Gamma$ is the orbit of
+$z$, or $z$ does not belong to $\Gamma$ and the solution $\varphi_t(z)$ approaches $\Gamma$ in the form of a spiral: the distance of
+$\varphi_t(z)$ from $\Gamma$ tends to $0$ as $t\to\infty$, and for every transversal with an inner point $p\in\Gamma$ the solution crosses
+it at infinitely many times $t_1<t_2<\cdots$ after the time $0$, and the crossing points are strictly monotone and tend to $p$.
 :::
 
 :::{prf:proof}
@@ -313,7 +313,10 @@ contains a nonempty open set, and we obtain a contradiction as in (2). The last 
 :::
 
 By (1) the condition in (2) also excludes other invariant compact sets with interior points, for example the region inside a homoclinic
-orbit together with this orbit and its equilibrium.
+orbit together with this orbit and its equilibrium. It does not suffice in (2) that the divergence is nonnegative and not identically $0$.
+Let $h(r)=0$ for $0\le r\le1$ and $h(r)=(r-1)^2$ for $r>1$. The field $f(x,y)=(-y,x)+h(r)(x,y)$ with $r=\sqrt{x^2+y^2}$ is of class $C^1$
+on $\mathbb{R}^2$. Its divergence $2h(r)+rh'(r)$ is $0$ for $r\le1$ and positive for $r>1$, and the circles with the radius $r\le1$ about
+$(0,0)$ are closed orbits.
 
 :::{prf:theorem} Return map and stability
 :label: thm-stability-of-planar-closed-orbits
@@ -551,14 +554,16 @@ divides the half-orbits into classes. Those that do not come to a node or a focu
 points that move in one direction. Their limit belongs to a closed curve, which he calls a limit cycle (pp. 261–263 of
 {cite}`Poincare1882Courbes`). In his general account such a curve may pass through a saddle. He also proves that there is at least one
 focus or node inside and outside every limit cycle (Theorem XV of {cite}`Poincare1882Courbes`), and he treats an equation that has the unit
-circle as a limit cycle (p. 278 of {cite}`Poincare1882Courbes`).
+circle as a limit cycle (pp. 278–279 of {cite}`Poincare1882Courbes`).
 
 Bendixson assumed in 1901 only that $X$ and $Y$ have continuous derivatives. He proved that a solution that stays in a bounded region and
 does not approach an equilibrium is closed or approaches a closed orbit (Theorem II of {cite}`Bendixson1901`), that there is an equilibrium
 inside every closed orbit (Theorem III of {cite}`Bendixson1901`), and he described the limit sets that contain one equilibrium (Theorem IV
-of {cite}`Bendixson1901`). At the end of his memoir there is the criterion with the divergence of the field (no. 53 of
-{cite}`Bendixson1901`). His proof of the theorem on equilibria compares the areas inside the closed orbits. The proof above uses Zorn's
-lemma in the place of the areas.
+of {cite}`Bendixson1901`). At the end of his memoir there is the criterion with the divergence of the field, for polynomials $X$ and $Y$ and
+under the condition that the points at which the divergence is $0$ do not form a real curve (no. 53 of {cite}`Bendixson1901`). Gasull and
+Giacomini prove the criterion with a function $\varrho$, also for open sets with holes, for which it bounds the number of the closed orbits
+(Section 1.1 of {cite}`GasullGiacomini2013`). Their article is cited here in the version on arXiv. Bendixson's proof of the theorem on
+equilibria compares the areas inside the closed orbits. The proof above uses Zorn's lemma in the place of the areas.
 
 Textbooks that give the proof with transversals are those of Hirsch, Smale, and Devaney (Chapter 10 of {cite}`HirschSmaleDevaney2004`) and
 of Teschl (Section 7.3 of {cite}`Teschl2012`). Teschl has also the theorem on limit sets with finitely many equilibria, the formula for the
@@ -566,7 +571,7 @@ derivative of the return map (Lemma 12.6 of {cite}`Teschl2012`), and the theorem
 His book is cited here in the preliminary version that he has posted. Katok and Hasselblatt prove the theorem for flows on open subsets of
 the sphere and of the projective plane (Theorem 14.1.1 of {cite}`KatokHasselblatt1995`). Khalil states the corollary on regions with one
 unstable equilibrium and explains it with a closed curve around the equilibrium (Lemma 2.1 of {cite}`Khalil2002`), and proves Bendixson's
-criterion (Lemma 2.2 of {cite}`Khalil2002`).
+criterion for a divergence without zeros (Lemma 2.2 of {cite}`Khalil2002`).
 
 The equation of van der Pol and Liénard's theorem come from the theory of electric circuits. Both books cited for
 {prf:ref}`thm-lienard-equation` derive the system {eq}`eq-lienard-system` from a circuit with a nonlinear resistor.
@@ -575,5 +580,6 @@ The equation of van der Pol and Liénard's theorem come from the theory of elect
 
 The linked results are formalised in Tau Ceti by the Tau Ceti contributors. They concern vector fields on manifolds. The time at which an
 orbit meets a transverse section is in the file `Geometry/Manifold/Flow/HittingTime.lean`, and the derivative of the return map of a closed
-orbit in the files `ReturnDerivative.lean` and `Monodromy.lean` of the same folder. Formal versions of the Poincaré–Bendixson theorem, of
-the Bendixson–Dulac criterion, and of the theorem on Liénard's equation were not found.
+orbit in the files `ReturnDerivative.lean` and `Monodromy.lean` of the same folder. That the limit set of a bounded half-orbit is nonempty,
+compact, and connected is in the file `Topology/OmegaLimit.lean`. Formal versions of the Poincaré–Bendixson theorem, of the Bendixson–Dulac
+criterion, and of the theorem on Liénard's equation were not found.

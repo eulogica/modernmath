@@ -384,7 +384,8 @@ Let $F,G,K\colon U\to\mathbb{R}$ be differentiable.
 1. The coordinates satisfy $\{q_i,q_j\}=\{p_i,p_j\}=0$ and $\{q_i,p_j\}=\delta_{ij}$, where $\delta_{ij}$ is $1$ for $i=j$ and $0$ for
    $i\ne j$. Moreover $\{q_i,F\}=\frac{\partial F}{\partial p_i}$ and $\{p_i,F\}=-\frac{\partial F}{\partial q_i}$. So Hamilton's equations
    are $q_i'=\{q_i,H\}$ and $p_i'=\{p_i,H\}$.
-1. Let $F$ and $G$ be of class $C^2$. Then $\{F,G\}=DF\,X_G=\Omega(X_F,X_G)$.
+1. Let $F$ and $G$ be of class $C^2$. Then $\{F,G\}=DF\,X_G=\Omega(X_F,X_G)$ for the standard symplectic form
+   $\Omega(u,v)=u^{\mathsf T}Jv$.
 1. Let $F$, $G$, and $K$ be of class $C^2$. Then the *Jacobi identity*
 
    $$
@@ -434,13 +435,11 @@ $$
 $$
 :::
 
-A function $F\colon W\to\mathbb{R}$ is a *first integral*, or a *constant of the motion*, of Hamilton's equations if $t\mapsto F(t,z(t))$
-is constant for every solution $z$.
-
 :::{prf:theorem} First integrals and Poisson brackets
 :label: thm-first-integrals-and-poisson-brackets
 
-Let $H\colon W\to\mathbb{R}$ be a Hamiltonian.
+Let $H\colon W\to\mathbb{R}$ be a Hamiltonian. A function $F\colon W\to\mathbb{R}$ is a *first integral*, or a *constant of the motion*,
+of Hamilton's equations if $t\mapsto F(t,z(t))$ is constant for every solution $z$.
 
 1. Let $F\colon W\to\mathbb{R}$ be of class $C^1$. For every solution $z$ of Hamilton's equations
 
@@ -578,6 +577,9 @@ Let $S=\{H\le c\}$ be compact. Every level set $\{H=c'\}$ with $c'\le c$ is a cl
 conditions by {prf:ref}`prop-conservation-of-the-hamiltonian`(2).
 :::
 
+For an autonomous Hamiltonian on $\mathbb{R}^{2n}$ with bounded second derivatives item (1) is also {prf:ref}`ex-volume-of-flows`(2), where
+the Hamiltonian field has the same sign as here.
+
 :::{prf:theorem} Equilibria of Hamiltonian systems
 :label: thm-equilibria-of-hamiltonian-systems
 
@@ -618,20 +620,24 @@ Hamilton introduced the function that now bears his name in an essay of 1835. Fo
 the difference $H=F-U$ of a function $F$ of the momenta and the force function $U$, and the equations of motion take the form of
 {prf:ref}`def-hamiltonian-system` (art. 3 of {cite}`Hamilton1835`). The essay obtains them from the equations of motion in general
 coordinates, which it attributes to Lagrange (art. 2 of {cite}`Hamilton1835`), and it derives that $H$ is constant along the motion (art. 6
-of {cite}`Hamilton1835`). Jacobi explained these equations and Hamilton's principle in his lectures on dynamics, which Clebsch published
-in 1866. He says there that Poisson had introduced the momenta as new variables in a memoir on the variation of the constants, and that he
+of {cite}`Hamilton1835`). Hamilton also says there, without a calculation, that the equations in Lagrange's form follow if the variation of
+his integral vanishes for fixed times and fixed end positions (art. 4 of {cite}`Hamilton1835`). Jacobi explained the equations and this
+principle in his lectures on dynamics, which Clebsch published in 1866, and he says that Hamilton was the first to start from the
+principle. He also says that Poisson had introduced the momenta as new variables in a memoir on the variation of the constants, and that he
 had not noticed that the right-hand sides are the derivatives of one function (Lectures 8 and 9, pp. 58–71 of {cite}`Jacobi1866`). Cartan
 derived the canonical equations in 1922 from a variational problem for curves in the phase space whose positions are fixed at the end
-points (Chapter I, § 16 of {cite}`CartanE1922`). In the book of Teta the values of the momenta are fixed there as well (Proposition 1.2 of
+points (Chapter II, § 16 of {cite}`CartanE1922`). In the book of Teta the values of the momenta are fixed there as well (Proposition 1.2 of
 {cite}`Teta2018`). Evans treats the Lagrangian form for curves that minimise the action, and the Legendre transform for convex functions
 that need not be differentiable (Section 3.3 of {cite}`Evans2010`). Rockafellar shows for which convex functions the Legendre transform,
 computed by means of the inverse map of the gradient, is such a supremum and is a one-to-one correspondence (Section 26 of
 {cite}`Rockafellar1970`).
 
-Poisson showed in a memoir printed in 1818 that his bracket of two constants of integration does not depend on the time (§ I of
-{cite}`Poisson1816`). Jacobi says in his lectures that he had found the theorem himself and then noticed that it had been known for thirty
-years, but only as an auxiliary result of the theory of perturbations. He emphasises that it gives in general a third integral from two
-known ones (Lecture 34, pp. 268–270 of {cite}`Jacobi1866`). The identity for three functions is in his treatise on partial differential
+In a memoir printed in 1818 Poisson says that he had proved in an earlier memoir, by a proof that he calls very complicated, that his
+bracket of two constants of integration does not depend on the time. He states this again, and he proves the corresponding fact for the
+expressions that are now called Lagrange brackets (§ I, nos. 1–3 of {cite}`Poisson1816`). The earlier memoir, which he had read in 1809,
+was not seen for this page. Jacobi says in his lectures that he had found the theorem himself and then noticed that it had been known for
+thirty years, but only as an auxiliary result of the theory of perturbations. He emphasises that it gives in general a third integral from
+two known ones (Lecture 34, pp. 268–270 of {cite}`Jacobi1866`). The identity for three functions is in his treatise on partial differential
 equations of the first order, which was printed after his death (§ 26 of {cite}`Jacobi1862`). The proof of the identity in the text
 computes with Hessian matrices. Katok and Hasselblatt argue instead that the sum contains no second derivatives (Proposition 5.5.17 of
 {cite}`KatokHasselblatt1995`). They and Lee treat Hamiltonian systems on symplectic manifolds (Chapter 22 of {cite}`Lee2013`).
@@ -658,6 +664,7 @@ The linked results are formalised in Tau Ceti by the Tau Ceti contributors. Symp
 brackets on finite-dimensional spaces are in the folder `Geometry/Symplectic/Hamiltonian`, and for the standard form, with the signs of
 this page, in its file `Standard.lean`. The files `EulerLagrange.lean`, `LagrangianAction.lean`, and `Noether.lean` treat Lagrangians on a
 normed space, where the momenta are elements of the dual space, and `Bracket.lean` has the Jacobi identity for functions on manifolds with
-a closed nondegenerate two-form. The Legendre transform as a supremum, for strictly convex functions that grow faster than the norm, is in
-`Analysis/Convex/Superlinear.lean`. The recurrence for Hamiltonian flows is in `Geometry/Symplectic/Manifold/Recurrence.lean`. Hamilton's
-principle for curves in the phase space, as in {prf:ref}`thm-hamiltons-principle`(2), was not found.
+a closed nondegenerate two-form. The stability of a strict minimum of the Hamiltonian is in `Stability.lean`. The Legendre transform as a
+supremum, for strictly convex functions that grow faster than the norm, is in `Analysis/Convex/Superlinear.lean`. The recurrence for
+Hamiltonian flows is in `Geometry/Symplectic/Manifold/Recurrence.lean`. Hamilton's principle for curves in the phase space, as in
+{prf:ref}`thm-hamiltons-principle`(2), was not found.

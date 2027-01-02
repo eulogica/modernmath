@@ -4,10 +4,11 @@ Many differential equations contain a parameter, such as a temperature, a load, 
 number or in the stability of the equilibria when the parameter passes through a certain value.
 
 If the derivative of the vector field at an equilibrium is invertible, then the equilibrium moves with the parameter, and there are no
-others near it. So the number of the equilibria can change only near an equilibrium whose linear part has the eigenvalue $0$. In the
+others near it. So the number of the equilibria near a given equilibrium can change only if its linear part has the eigenvalue $0$. In the
 simplest cases two equilibria meet and vanish (fold), two equilibria cross and exchange their stability (transcritical bifurcation), or one
 equilibrium splits into three (pitchfork). If a pair of eigenvalues crosses the imaginary axis away from $0$, then the equilibrium remains,
-but its stability can change, and small closed orbits appear. This is the Hopf bifurcation.
+but its stability can change, and small closed orbits appear. This is the Hopf bifurcation. It is proved here for two equations. For $n$
+equations see the History.
 
 This page contains the following statements.
 \begin{itemize}
@@ -48,13 +49,13 @@ has no neighbourhood $U\times J$ such that $Z\cap(U\times J)$ is the graph of a 
 \end{definition}
 
 If $f(0,a)=0$ for all $a\in I$, then $(0,a_0)$ is a bifurcation point if and only if every neighbourhood of $(0,a_0)$ contains a point
-$(x,a)\in Z$ with $x\ne0$. At a bifurcation value in this sense the set of the equilibria changes. The word bifurcation is also used when
-only the stability changes, as in Subsection~\ref{sec:hopf-bifurcation}. A picture of the set $Z$, in which the stable and the unstable
-equilibria are drawn differently, is called a \emph{bifurcation diagram}.
+$(x,a)\in Z$ with $x\ne0$. The word bifurcation is also used when only the stability changes, as in
+Subsection~\ref{sec:hopf-bifurcation}. A picture of the set $Z$, in which the stable and the unstable equilibria are drawn differently, is
+called a \emph{bifurcation diagram}.
 
 \begin{proposition}[Persistence]\label{prop:persistence-of-equilibria}
 \uses{def:bifurcation-of-equilibria}
-\origin{\cite[Section~8.5, p.~176]{HirschSmaleDevaney2004} (item (1) for $n=1$)}
+\otherhypotheses{\cite[Section~8.5, p.~176]{HirschSmaleDevaney2004} (item (1) for $n=1$)}
 Let $f(x_0,a_0)=0$, and let the matrix $A=D_xf(x_0,a_0)$ be invertible.
 \begin{enumerate}
 \item The point $(x_0,a_0)$ is not a bifurcation point. Near $(x_0,a_0)$ the set $Z$ is the graph $\{(\xi(a),a)\}$ of a function $\xi$ of
@@ -271,8 +272,8 @@ $\psi(w)=1$.
 
 \begin{theorem}[Lyapunov--Schmidt reduction]\label{thm:lyapunov-schmidt-reduction}
 \uses{def:complemented-subspace, prop:finite-complemented, def:higher-frechet-derivatives}
-\origin{\cite[Section~3.3, Lemma~3.3.1, pp.~26--27]{AmbrosettiArcoya2011} (for the equation $Lu+H(u)=\lambda u$ in a Hilbert space, with a
-  kernel of any dimension)}
+\otherhypotheses{\cite[Section~3.3, Lemma~3.3.1, pp.~26--27]{AmbrosettiArcoya2011} (for the equation $Lu+H(u)=\lambda u$ in a Hilbert space,
+  with a kernel of any dimension)}
 \begin{enumerate}
 \item There are $\varepsilon>0$, an open neighbourhood $N\subseteq\Omega$ of $(0,0)$, and a map
   $\eta\colon(-\varepsilon,\varepsilon)^2\to X_1$ of class $C^k$ with $\eta(0,0)=0$ and the following property. Let
@@ -353,8 +354,8 @@ Theorem~\ref{thm:stability-by-linearisation}.
 
 \begin{theorem}[Bifurcation from a simple eigenvalue]\label{thm:bifurcation-from-a-simple-eigenvalue}
 \uses{def:bifurcation-of-equilibria, def:higher-frechet-derivatives}
-\origin{\cite[Theorem~6.1.2, pp.~62--63]{AmbrosettiArcoya2011} (for the equation $Lu+H(u)=\lambda u$ with a compact operator $L$ in a
-  Hilbert space)}
+\otherhypotheses{\cite[Theorem~6.1.2, pp.~62--63]{AmbrosettiArcoya2011} (for the equation $Lu+H(u)=\lambda u$ with a compact operator $L$
+  in a Hilbert space)}
 Let $k\ge2$, let $F(0,a)=0$ for all $a$ near $0$, and let $M=\partial_aD_xF(0,0)$. Suppose that~\eqref{eq:simple-kernel} holds and that
 $Mv\notin\operatorname{ran}L$. Then there are $\varepsilon>0$, a neighbourhood $N$ of $(0,0)$, and functions
 $\varphi\colon(-\varepsilon,\varepsilon)\to\mathbb{R}$ and $\tau\colon(-\varepsilon,\varepsilon)\to X_1$ of class $C^{k-1}$ with
@@ -484,8 +485,8 @@ This gives the formula.
 
 \begin{theorem}[Stability of a weak focus]\label{thm:stability-of-a-weak-focus}
 \uses{def:first-lyapunov-coefficient, def:stability-of-equilibria}
-\earliest{\cite[Section~40, pp.~357--365]{Liapounoff1907} (for analytic systems, with any number of further eigenvalues that have negative
-  real parts)}
+\otherhypotheses{\cite[Section~40, pp.~357--365]{Liapounoff1907} (for analytic systems, with any number of further eigenvalues that have
+  negative real parts)}
 Let $\ell$ be the first Lyapunov coefficient of the equilibrium $0$ of~\eqref{eq:weak-focus}.
 \begin{enumerate}
 \item There is a real polynomial $W$ in $x$ and $y$ of degree at most $4$ with $W=x^2+y^2+\text{(terms of degree $3$ and $4$)}$ whose
@@ -538,10 +539,11 @@ is unstable.
 
 Now let the equation depend on a parameter, and let a pair of eigenvalues cross the imaginary axis.
 
-\begin{theorem}[Hopf bifurcation]\label{thm:hopf-bifurcation}
+\begin{theorem}[Hopf bifurcation in the plane]\label{thm:hopf-bifurcation}
 \uses{def:first-lyapunov-coefficient, prop:persistence-of-equilibria, thm:stability-of-planar-closed-orbits}
-\earliest{\cite[Theorem in Section~1]{Hopf1942} (for analytic systems of $n$ equations; read in an English translation)}
 \origin{\cite[Theorem~3.1, pp.~65--81]{MarsdenMcCracken1976}}
+\otherhypotheses{\cite[Theorem in Section~1]{Hopf1942} (for analytic systems of $n$ equations; read in the English translation by Howard and
+  Kopell, \cite[Section~5, pp.~163--193]{MarsdenMcCracken1976}, where the theorem is on p.~165)}
 Let $n=2$, let $f$ be of class $C^4$, let $f(x_0,a_0)=0$, and let $D_xf(x_0,a_0)$ have the eigenvalues $\pm i\omega$ with $\omega>0$. Let
 $\xi(a)$ be the equilibrium near $x_0$ for $a$ near $a_0$, let $\alpha(a)\pm i\beta(a)$ be the eigenvalues of $D_xf(\xi(a),a)$ with
 $\beta(a_0)=\omega$, and suppose that
@@ -701,8 +703,8 @@ $\ell=-\frac34<0$.
 \end{proof}
 
 In (3) the theorem gives $b=2+\frac32r^2+o(r^2)$. The orbit is approximately the circle with the radius $r$ in the coordinates $u_1$,
-$u_2$, and $x-1=u_1+u_2$. For $b=2.02$ we have $r\approx0.115$ and $\sqrt2\,r\approx0.16$. So $x$ oscillates approximately between $0.84$
-and $1.16$.
+$u_2$, and $x-1=u_1+u_2$. For $b=2.02$ we have $r\approx0.115$ and $\sqrt2\,r\approx0.16$. So in this first approximation $x$ oscillates
+between $0.84$ and $1.16$.
 
 \history
 
@@ -714,12 +716,20 @@ then the analytic system has a family of periodic solutions near the equilibrium
 Hopf considered in 1942 analytic systems of $n$ equations with a pair of eigenvalues that crosses the imaginary axis. He proved that there
 is a family of small periodic solutions. If the equilibrium is stable before the crossing, then they are in general stable if they exist
 after it, and unstable if they exist before it \cite[Sections~1 and~5]{Hopf1942}. He writes that he has not met the problem with this
-hypothesis in the literature, but that the methods had been developed by Poincaré. Marsden and McCracken call the theorem in the plane
-essentially due to Andronov (1930) and Hopf, and say that it was suggested in the work of Poincaré \cite[p.~65]{MarsdenMcCracken1976}.
-Their proof, which follows Ruelle and Takens, applies the implicit function theorem to the displacement along a half-line, as the proof
-above does. They compute the third derivative of the displacement with integrals, and obtain the formula in
-Lemma~\ref{lem:formula-for-the-first-lyapunov-coefficient} \cite[Section~4]{MarsdenMcCracken1976}. The proof above takes it from the
-polynomial $W$.
+hypothesis in the literature, but that the methods had been developed by Poincaré. The paper is cited here in the translation by Howard and
+Kopell, which is Section 5 of the book of Marsden and McCracken. In his introduction Hopf also describes, without proof, the case in which
+one real eigenvalue passes through $0$ with a nonzero speed. Then other equilibria branch off. In general they exist on both sides of the
+critical value of the parameter and exchange their stability with the given equilibrium, as in
+Theorem~\ref{thm:transcritical-bifurcation}. If a certain coefficient is $0$ and the next one is not, they exist on one side only, two for
+every parameter, and both are stable or both are unstable, as in Theorem~\ref{thm:pitchfork-bifurcation}
+\cite[pp.~168--169 of the translation]{Hopf1942}.
+
+Marsden and McCracken call the theorem in the plane essentially due to Andronov (1930) and Hopf, and say that it was suggested in the work
+of Poincaré \cite[p.~65]{MarsdenMcCracken1976}. Their proof, which follows Ruelle and Takens, applies the implicit function theorem to the
+displacement along a half-line, as the proof above does. They reduce the case of $n$ equations to the plane by means of a centre manifold,
+which is an invariant surface \cite[Theorem~3.15, pp.~81--82]{MarsdenMcCracken1976}. They compute the third derivative of the displacement
+with integrals, and obtain the formula in Lemma~\ref{lem:formula-for-the-first-lyapunov-coefficient}
+\cite[Section~4]{MarsdenMcCracken1976}. The proof above takes it from the polynomial $W$.
 
 Ambrosetti and Arcoya write that the method of Theorem~\ref{thm:lyapunov-schmidt-reduction} goes back to Lyapunov and Schmidt. They explain
 it for the equation $Lu+H(u)=\lambda u$ in a Hilbert space \cite[Section~3.3]{AmbrosettiArcoya2011}, and they prove with it that a simple
@@ -729,8 +739,8 @@ changes for a more general equation.
 For equations in one variable, Hirsch, Smale, and Devaney prove that the number of the equilibria changes from two to zero at a fold, and
 they treat the pitchfork and the Hopf bifurcation in examples \cite[Section~8.5]{HirschSmaleDevaney2004}. Khalil describes the same
 bifurcations by their normal forms and explains which of them are dangerous in applications \cite[Section~2.7]{Khalil2002}. The lecture
-notes of Berglund contain the general conditions for the transcritical and the pitchfork bifurcation, and a proof of the Hopf bifurcation
-in the plane by means of a normal form \cite[Sections~3.2.1 and~3.2.2]{Berglund2001}.
+notes of Berglund contain the stability of the two equilibria at a fold, the general conditions for the transcritical and the pitchfork
+bifurcation, and a proof of the Hopf bifurcation in the plane by means of a normal form \cite[Sections~3.2.1 and~3.2.2]{Berglund2001}.
 
 % formalisation-note
 

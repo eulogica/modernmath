@@ -75,7 +75,7 @@ closed curve, which he called a limit cycle (pp. 261–263 of {cite}`Poincare188
 named after both (Theorem II of {cite}`Bendixson1901`). It is on the page [The Poincaré–Bendixson theorem](#sec-poincare-bendixson-theorem), and the page
 [Conservative systems with one degree of freedom](#sec-conservative-systems-with-one-degree-of-freedom) treats the systems in the plane that have an energy. Hopf proved in 1942
 that a family of periodic solutions starts at an equilibrium when two conjugate eigenvalues cross the imaginary axis (Section 1 of {cite}`Hopf1942`).
-This theorem is on the page [Bifurcations of equilibria](#sec-bifurcations-of-equilibria).
+The case of two equations is on the page [Bifurcations of equilibria](#sec-bifurcations-of-equilibria).
 
 % formalisation-note
 
