@@ -480,6 +480,20 @@ def note_html(note, ref):
     return "".join(out)
 
 
+def lean_dependencies_html(rows):
+    """The statements whose formalisations the linked declarations rest on in Lean, folded and
+    under a title of their own, so that nobody takes them for the dependencies of the statement
+    or for a proof of it: a partial link may bring many. rows has (address, name, whether the
+    text rests on the statement too)."""
+    other = sum(not here for _, _, here in rows)
+    links = ", ".join(f'<a href="{html.escape(to)}">{html.escape(name)}</a>'
+                      + ("" if here else " (not used here)") for to, name, here in rows)
+    return ('<details class="mm-fold lean-deps"><summary>Dependencies of the linked Lean declarations '
+            f'({len(rows)})</summary><p>In Lean, the declarations above rest on the formalisations of '
+            f'{links}.' + (' The text here does not rest on those marked "not used here".' if other else "")
+            + "</p></details>")
+
+
 def flags_html(flags):
     """Flags (Formal.flags, native_flags) as badges, each explained in its title."""
     out = []

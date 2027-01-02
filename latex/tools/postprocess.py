@@ -1391,9 +1391,8 @@ def main():
                 mine = rests_on_all(label)
                 labels = sorted({u for u in uses if u in items and u != label}, key=lambda x: items[x]["tag"])
                 if labels:
-                    body.append("<p>In Lean, its proof rests on the formalisations of " + ", ".join(
-                        f'<a href="tag/{items[u]["tag"]}.html">{html.escape(name_of(u))}</a>'
-                        + ("" if u in mine else " (not used here)") for u in labels) + ".</p>")
+                    body.append(formal.lean_dependencies_html(
+                        [(f'tag/{items[u]["tag"]}.html', name_of(u), u in mine) for u in labels]))
             against = ("ModernMath's own code" if src.get("kind") == "native"
                        else f'{html.escape(src["name"])} at commit {commit[:7]}')
             body.append(f'<p class="checked">Link checked on {html.escape(l["checked"])} against '
@@ -1592,6 +1591,9 @@ def main():
                 line += f' {html.escape(status_reasons[label])}'
             line += ' <a href="status.html">How results are flagged</a>.'
             nodes += frag(f'<p class="status-line">{line}</p>')
+        elif status_reasons.get(label):
+            nodes += frag(f'<p class="status-line">This result has no flag. {html.escape(status_reasons[label])} '
+                          '<a href="status.html">How results are flagged</a>.</p>')
         nodes.append(block)
         if label in locs:
             path, line = locs[label]
@@ -2051,8 +2053,8 @@ def main():
                       f'{html.escape(result_status.HELP[k])}.</li>' for k in result_status.ORDER)
     nodes = frag(
         '<h1>Flags of the results</h1>'
-        '<p>Every theorem, proposition, lemma, and corollary carries a flag that says what evidence '
-        'there is for it. The flag stands next to the statement, on its tag page, and in the map of '
+        '<p>A theorem, proposition, lemma, or corollary may carry a flag that says what evidence is '
+        'recorded here for it. The flag stands next to the statement, on its tag page, and in the map of '
         'its sub-area, and colours its outline in the proof trees and the dependency graphs by area:</p>'
         f'<ul>{meaning}</ul>'
         '<p>The flag is read off the sources at every build. A result is certified when one of its '
@@ -2066,11 +2068,12 @@ def main():
         'proof do not count. '
         'The Stacks Project, which is only online, is passed over where a published work is cited '
         'beside it, and counts as a preprint where none is. '
-        'A result whose statement cites nothing takes the flag of the works its proof cites. A few '
-        'short consequences proved here and attributed to no work have no flag. When a preprint is '
+        'A result whose statement cites nothing takes the flag of the works its proof cites. Some '
+        'results have no flag, such as the short consequences proved here and attributed to no work. '
+        'A formalisation note says which parts or special cases a linked declaration covers. When a preprint is '
         'published, its bibliography entry becomes a journal article, and the results that rest on '
         'it change flag at the next build. The editor can set the flag of a result whose sources do '
-        f'not decide it, with the reason (<a href="{REPO}/blob/{BRANCH}/references/status.yaml">'
+        f'not decide it, or take away a flag that would mislead, with the reason (<a href="{REPO}/blob/{BRANCH}/references/status.yaml">'
         'references/status.yaml</a>); its tag page then gives the reason.</p>'
         '<h2>By area</h2>'
         '<table class="tag-index status-table"><thead><tr><th>Area</th><th>Results</th>'
@@ -2078,7 +2081,7 @@ def main():
         + '<th>No flag</th></tr></thead><tbody>' + "".join(rows) + '</tbody></table>'
         '<h2>The results, flag by flag</h2>'
         + "".join(flag_list(k, result_status.LONG[k]) for k in result_status.ORDER)
-        + flag_list(None, "No flag: consequences proved here, attributed to no work")
+        + flag_list(None, "No flag, such as the consequences proved here and attributed to no work")
         + f'<p>How the flags are computed: <a href="{REPO}/blob/{BRANCH}/latex/tools/status.py">'
         'latex/tools/status.py</a>.</p>')
     set_main(soup, nodes, "Flags of the results")

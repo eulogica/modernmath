@@ -23,6 +23,9 @@ left to the reader.
     "Under these hypotheses", "With the notation" not followed by a reference, ...), so
     that it is not unambiguous on its own. A statement may adopt the notation of a
     place it names ("With the notation of Page~\\ref{...}").
+  * remarks: a remark that refers to a statement that its \\uses does not list, by the rule of
+    "uses". A remark has no proof, so what it asserts on the strength of a result is seen
+    only here; it is counted apart, since many remarks only point to other places.
   * gap: a result (theorem, proposition, lemma, corollary) with no proof, no citation
     in its header or statement, and no link to a formal library.
   * sourced: a result with no proof that cites the literature or is linked to a formal
@@ -150,12 +153,13 @@ def check(latex_dir):
                     add(stem, "uses", target, f"the proof refers to {r}, not in its \\uses")
             continue
         label = canon(i["label"]) if i["label"] else None
-        if i["kind"] in CHECKED and label:
+        if i["kind"] in CHECKED + ("remark",) and label:
             listed = {canon(u) for u in i["uses"]}
             for r in dict.fromkeys(i["refs"]):
                 r = canon(r)
                 if r in st and r != label and r not in listed:
-                    add(stem, "uses", label, f"refers to {r}, not in its \\uses")
+                    add(stem, "remarks" if i["kind"] == "remark" else "uses", label,
+                        f"refers to {r}, not in its \\uses")
         if i["kind"] in RESULTS + ("definition",) and label:
             text = i["text"]
             m = CONTEXT_START.search(text) or CONTEXT_ANY.search(text)
@@ -228,7 +232,7 @@ def cycles(graph):
     return out
 
 
-CHECKS = ("uses", "context", "gap", "sourced", "theory", "scope words", "cycles")
+CHECKS = ("uses", "remarks", "context", "gap", "sourced", "theory", "scope words", "cycles")
 
 
 def main():
@@ -271,8 +275,8 @@ def main():
                 print(f'    {f["check"]:12} {f["label"] or "":45} {f["detail"]}')
     print("\n" + f'{"all pages":52} {sum(n_st.get(s, 0) for s in stems):5} '
           + " ".join(f"{totals[k]:11}" for k in CHECKS))
-    clean = [s for s in stems if not any(counts.get(s, {}).get(k) for k in CHECKS if k != "sourced")]
-    print(f"\n{len(clean)} of {len(stems)} pages have no finding other than sourced results.")
+    clean = [s for s in stems if not any(counts.get(s, {}).get(k) for k in CHECKS if k not in ("sourced", "remarks"))]
+    print(f"\n{len(clean)} of {len(stems)} pages have no finding other than sourced results and remarks.")
 
 
 if __name__ == "__main__":
