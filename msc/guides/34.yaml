@@ -25,8 +25,8 @@
   title: General theory for ordinary differential equations
   topics: existence, uniqueness, linear systems, and equations solved by integration
   description: >-
-    The general theory of ordinary differential equations: existence and uniqueness, linear
-    systems, maximal solutions, equations solved by integration, and where to start.
+    Ordinary differential equations: existence and uniqueness, linear systems, maximal
+    solutions, and equations solved by integration, with a guide to the pages.
   about:
     - >-
       An [integral curve](34-ordinary-differential-equations/01-picard-lindelof) of a

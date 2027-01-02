@@ -14,9 +14,9 @@ in it. Permanent tags assigned in this area begin with Z9.
 * [49Jxx Existence theories in calculus of variations and optimal control](https://modernmath.com/msc/49Jxx/):
   the direct method in the calculus of variations, variational inequalities, and the minimax
   theorem.
-* [49Kxx Optimality conditions](https://modernmath.com/msc/49Kxx/): the conditions that
-  are satisfied at an optimum, for free problems, for optimal control, and for minimax
-  problems, and the sensitivity of the solutions.
+* [49Kxx Optimality conditions](https://modernmath.com/msc/49Kxx/): the Euler–Lagrange
+  equation, with its boundary conditions and multipliers, and the conditions that are
+  satisfied at an optimum in optimal control and in minimax problems.
 * [49Lxx Hamilton-Jacobi theories](https://modernmath.com/msc/49Lxx/): Hamilton–Jacobi
   equations in optimal control and differential games, dynamic programming, and
   viscosity solutions.

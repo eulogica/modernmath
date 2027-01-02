@@ -6950,6 +6950,22 @@
    "start": 209,
    "kind": "theorem"
   },
+  "ContinuousOn.eqOn_zero_Icc_of_integral_smul_eq_zero": {
+   "file": "TauCeti/Analysis/Distribution/DuBoisReymond.lean",
+   "module": "TauCeti.Analysis.Distribution.DuBoisReymond",
+   "line": 529,
+   "end": 540,
+   "start": 526,
+   "kind": "theorem"
+  },
+  "ContinuousOn.exists_eqOn_const_Ioo_of_integral_deriv_smul_eq_zero": {
+   "file": "TauCeti/Analysis/Distribution/DuBoisReymond.lean",
+   "module": "TauCeti.Analysis.Distribution.DuBoisReymond",
+   "line": 382,
+   "end": 388,
+   "start": 379,
+   "kind": "theorem"
+  },
   "ContinuousOn.index_eq_of_isPreconnected": {
    "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
    "module": "TauCeti.Analysis.Fredholm.ContinuousFamily",
@@ -39995,6 +40011,14 @@
    "start": 150,
    "kind": "theorem"
   },
+  "TauCeti.IsActionStationary": {
+   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/LagrangianAction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction",
+   "line": 437,
+   "end": 444,
+   "start": 432,
+   "kind": "structure"
+  },
   "TauCeti.IsAdicComplete.existsUnique_eval_eq_zero_of_dvd_pow": {
    "file": "TauCeti/RingTheory/AdicCompletion/Newton.lean",
    "module": "TauCeti.RingTheory.AdicCompletion.Newton",
@@ -42460,6 +42484,14 @@
    "line": 171,
    "end": 186,
    "start": 168,
+   "kind": "theorem"
+  },
+  "TauCeti.IsQuadraticActionMinimizerOn.contDiffOn": {
+   "file": "TauCeti/Analysis/Calculus/Variational/QuadraticAction/Minimizer.lean",
+   "module": "TauCeti.Analysis.Calculus.Variational.QuadraticAction.Minimizer",
+   "line": 425,
+   "end": 446,
+   "start": 423,
    "kind": "theorem"
   },
   "TauCeti.IsRegularPoint": {
@@ -61268,6 +61300,14 @@
    "start": 202,
    "kind": "theorem"
   },
+  "TauCeti.energy_eq_of_eulerLagrange": {
+   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/EulerLagrange.lean",
+   "module": "TauCeti.Geometry.Symplectic.Hamiltonian.EulerLagrange",
+   "line": 235,
+   "end": 252,
+   "start": 232,
+   "kind": "theorem"
+  },
   "TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow": {
    "file": "TauCeti/Analysis/Sobolev/Poincare/Potential.lean",
    "module": "TauCeti.Analysis.Sobolev.Poincare.Potential",
@@ -61826,6 +61866,14 @@
    "line": 93,
    "end": 110,
    "start": 90,
+   "kind": "theorem"
+  },
+  "TauCeti.eulerLagrange_iff_of_comp": {
+   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/EulerLagrange/Covariance.lean",
+   "module": "TauCeti.Geometry.Symplectic.Hamiltonian.EulerLagrange.Covariance",
+   "line": 190,
+   "end": 228,
+   "start": 183,
    "kind": "theorem"
   },
   "TauCeti.eulerianField": {
@@ -64909,6 +64957,14 @@
    "start": 254,
    "kind": "theorem"
   },
+  "TauCeti.hasDerivAt_energy_of_eulerLagrange": {
+   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/EulerLagrange.lean",
+   "module": "TauCeti.Geometry.Symplectic.Hamiltonian.EulerLagrange",
+   "line": 222,
+   "end": 230,
+   "start": 218,
+   "kind": "theorem"
+  },
   "TauCeti.hasDerivAt_fderiv_flowOfLipschitz": {
    "file": "TauCeti/Dynamics/Flow/Variational.lean",
    "module": "TauCeti.Dynamics.Flow.Variational",
@@ -64979,6 +65035,14 @@
    "line": 147,
    "end": 149,
    "start": 145,
+   "kind": "theorem"
+  },
+  "TauCeti.hasDerivAt_lagrangianAction": {
+   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/LagrangianAction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction",
+   "line": 233,
+   "end": 278,
+   "start": 228,
    "kind": "theorem"
   },
   "TauCeti.hasDerivAt_logisticSolution": {
@@ -66438,6 +66502,14 @@
    "line": 83,
    "end": 85,
    "start": 82,
+   "kind": "theorem"
+  },
+  "TauCeti.isActionStationary_iff_eulerLagrange": {
+   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/LagrangianAction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction",
+   "line": 534,
+   "end": 550,
+   "start": 529,
    "kind": "theorem"
   },
   "TauCeti.isAddTorsion_iff_subsingleton_rat_tensorProduct": {
@@ -68835,6 +68907,14 @@
    "start": 95,
    "kind": "theorem"
   },
+  "TauCeti.lagrangianAction": {
+   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/LagrangianAction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction",
+   "line": 122,
+   "end": 123,
+   "start": 120,
+   "kind": "def"
+  },
   "TauCeti.languageCount": {
    "file": "TauCeti/Dynamics/SymbolicDynamics/Language.lean",
    "module": "TauCeti.Dynamics.SymbolicDynamics.Language",
@@ -71076,6 +71156,14 @@
    "line": 71,
    "end": 85,
    "start": 67,
+   "kind": "theorem"
+  },
+  "TauCeti.noetherCharge_eq_of_eulerLagrange": {
+   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Noether.lean",
+   "module": "TauCeti.Geometry.Symplectic.Hamiltonian.Noether",
+   "line": 171,
+   "end": 186,
+   "start": 167,
    "kind": "theorem"
   },
   "TauCeti.noetherianSpace_polynomialTopology": {

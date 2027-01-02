@@ -1026,6 +1026,7 @@ stem	primary	secondary	note
 49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
 49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
 49-calculus-of-variations/03-minimax-theorem	49J35	52A41 91A05 90C47	convex functions (52A41); games with two players (91A05)
+49-calculus-of-variations/04-euler-lagrange-equation	49K05	49K10 49K21	functions of several variables (49K10); integral constraints and constraints at every point (49K21)
 51-geometry/01-hyperbolic-plane	51M10	30F45	the upper half-plane model and its distance (30F45)
 51-geometry/02-isometries-hyperbolic-plane	51M10	51N30 22F30	the action of PGL(2,R) on the upper half-plane (51N30, 22F30)
 51-geometry/03-geodesics-hyperbolic-plane	51M10	51M09 53C22	lines, parallels, half-planes and reflections (51M09); geodesics (53C22)

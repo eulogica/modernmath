@@ -238,3 +238,85 @@ cor:minimax-matrix-games:
       decision rules and not of the probability vectors of the rows of a matrix. The value of a matrix game and its
       optimal probability vectors are not stated.
     checked: 2026-12-29
+
+# 04-euler-lagrange-equation
+
+def:variational-integral:
+  - decl: [TauCeti.lagrangianAction, TauCeti.IsActionStationary]
+    source: tauceti
+    match: related
+    note: >-
+      The first is the variational integral, for a Lagrangian L(t, (q, v)) on a real normed space. The
+      second says that the action has derivative 0 along all C^n variations with fixed ends; for n ≥ 2 and a
+      Lagrangian of class C² this is the notion of an extremal of class C^n.
+    checked: 2027-01-02
+
+prop:first-variation-of-a-variational-integral:
+  - decl: [TauCeti.hasDerivAt_lagrangianAction]
+    source: tauceti
+    match: partial
+    note: >-
+      The derivative of the action along a family of curves of class C², at the parameter 0. This is the
+      directional derivative in item (1). That the integral is continuously differentiable on a space of
+      functions, and items (2) and (3), are not part of it.
+    checked: 2027-01-02
+
+lem:du-bois-reymond:
+  - decl: [IsOpen.ae_eq_zero_of_integral_contDiff_smul_eq_zero]
+    match: partial
+    note: >-
+      The first statement in item (3), for locally integrable functions on an open set of a finite-dimensional
+      space.
+    checked: 2027-01-02
+  - decl: [ContinuousOn.eqOn_zero_Icc_of_integral_smul_eq_zero, ContinuousOn.exists_eqOn_const_Ioo_of_integral_deriv_smul_eq_zero, MeasureTheory.LocallyIntegrableOn.exists_ae_eq_const_Ioo_of_integral_deriv_smul_eq_zero]
+    source: tauceti
+    match: general
+    note: >-
+      In order, item (1), item (2), and the second statement in item (3), for functions with values in a
+      Banach space. In the second the function is constant on the open interval, and by continuity on
+      the closed one. The first statement in item (3) is the theorem of Mathlib.
+    checked: 2027-01-02
+
+thm:euler-lagrange-equation:
+  - decl: [TauCeti.isActionStationary_iff_eulerLagrange]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (a) and (c) in item (1), for curves of class C^n with n ≥ 2, a Lagrangian of class
+      C², and the equation on the open interval. Extremals of class C¹, the integrated equation (b), and
+      items (3) and (4) are not part of it.
+    checked: 2027-01-02
+
+thm:regularity-of-extremals:
+  - decl: [TauCeti.IsQuadraticActionMinimizerOn.contDiffOn]
+    source: tauceti
+    match: related
+    note: >-
+      For quadratic Lagrangians with an invertible kinetic operator: a minimiser whose position is only the
+      integral of its velocity is of class C^n, if the coefficients are of class C^(n+1).
+    checked: 2027-01-02
+
+thm:first-integrals-of-euler-lagrange:
+  - decl: [TauCeti.hasDerivAt_energy_of_eulerLagrange, TauCeti.energy_eq_of_eulerLagrange]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), for the energy v · ∂L/∂v − L, which is −E. The velocity is differentiable at the times
+      considered. Items (3) and (4) are not part of it.
+    checked: 2027-01-02
+  - decl: [TauCeti.noetherCharge_eq_of_eulerLagrange]
+    source: tauceti
+    match: related
+    note: >-
+      The theorem of Noether for a symmetry that is a vector field. For a constant vector field it gives
+      item (1).
+    checked: 2027-01-02
+
+prop:euler-lagrange-change-of-coordinates:
+  - decl: [TauCeti.eulerLagrange_iff_of_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), for a change of coordinates that does not depend on t, and for the Euler–Lagrange equation at
+      one time.
+    checked: 2027-01-02
