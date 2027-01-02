@@ -371,27 +371,33 @@ $B$-name $x$. The rank of $f_*(x)$ is that of $x$, by induction on $x$ with the 
 
 % history
 
-Jech credits the hierarchy of the formulas of set theory that begins with the $\Delta_0$-formulas to
-a work of Lévy from 1965 (p. 200 of {cite}`Jech2003`). Vopěnka's paper of 1967 contains the
-$\Delta_0$-formulas under the name of absolute formulas, and shows that they have the same meaning
-in every transitive class (Metadefinition 2, p. 147, and Metatheorem 2, p. 148 of
-{cite}`Vopenka1967`). Jech's book has the example of the ordinals and many more (Lemma 12.10 of
-{cite}`Jech2003`).
+The hierarchy of the formulas of set theory that begins with the $\Delta_0$-formulas is from a work
+of Lévy that was received in 1961 and appeared in 1965 ({cite}`Levy1965Hierarchy`; p. 200 of
+{cite}`Jech2003`). Lévy calls the $\Delta_0$-formulas restricted formulas (Definition 1, p. 6 of
+{cite}`Levy1965Hierarchy`), gives such formulas for inclusion, transitive sets, ordinals, and other
+notions (Lemma 9, pp. 15–16 of {cite}`Levy1965Hierarchy`), and proves that they have the same
+meaning in a transitive set and in the universe of sets (Lemma 34, pp. 51–52 of
+{cite}`Levy1965Hierarchy`). Vopěnka's paper of 1967 contains the $\Delta_0$-formulas under the name
+of absolute formulas, and states that they have the same meaning in every transitive class
+(Metadefinition 2, p. 147, and Metatheorem 2, p. 148 of {cite}`Vopenka1967`). Jech's book has the
+example of the ordinals and many more (Lemma 12.10 of {cite}`Jech2003`).
 
 By Jech's account it was Solovay who observed that the forcing relation of Cohen {cite:p}`Cohen1963`
 assigns Boolean values to formulas, and Scott formulated the theory of Boolean-valued models in 1967
-after this observation (p. 224 of {cite}`Jech2003`). Independently of this, Vopěnka defines the
-value of a formula for an arbitrary class with Boolean values of membership, which the paper calls a
-sheaf of binary relations (Section 2, Metadefinition 1, p. 149 of {cite}`Vopenka1967`), and proves
-the extensionality for names (Section 3, Metatheorem 1, p. 152 of {cite}`Vopenka1967`). The paper
-also shows that the value of an absolute formula at names over a complete subalgebra does not change
-when it is computed in the larger algebra (Section 4, Metatheorem 1 and Theorem 1, pp. 155–156 of
-{cite}`Vopenka1967`).
+after this observation (p. 224 of {cite}`Jech2003`); Scott's paper confirms this, and dates the
+observation to September 1965 (pp. 108–109 of {cite}`Scott1967BooleanValued`). Independently of
+this, Vopěnka defines the value of a formula for an arbitrary class with Boolean values of
+membership, which the paper calls a sheaf of binary relations (Section 2, Metadefinition 1, p. 149
+of {cite}`Vopenka1967`), and proves the extensionality for names (Section 3, Metatheorem 1, p. 152
+of {cite}`Vopenka1967`). The paper also shows that the value of an absolute formula at names over a
+complete subalgebra does not change when it is computed in the larger algebra (Section 4,
+Metatheorem 1 and Theorem 1, pp. 155–156 of {cite}`Vopenka1967`).
 
-Jech and Hamkins and Seabold define the values for the class of all names (pp. 206–207 of
-{cite}`Jech2003`; pp. 2–3 of {cite}`HamkinsSeabold2012`). The second paper also considers the class
+Jech defines the values for any Boolean-valued model (pp. 206–207 of {cite}`Jech2003`). Hamkins and
+Seabold do so for any first-order language, and then take the class of all names (p. 2 of
+{cite}`HamkinsSeabold2012`). Their paper also considers the class
 of the canonical names, over which all values are $0$ or $1$ and give the truth in the universe of
-sets (Lemma 4 and p. 4 of {cite}`HamkinsSeabold2012`). The statements for an arbitrary class $D$
+sets (Lemma 4 and pp. 4–5 of {cite}`HamkinsSeabold2012`). The statements for an arbitrary class $D$
 follow the formalisation in Tau Ceti. Jech uses the invariance under automorphisms to construct a
 model of the Zermelo–Fraenkel axioms in which the axiom of choice fails (pp. 221–223 of
 {cite}`Jech2003`).

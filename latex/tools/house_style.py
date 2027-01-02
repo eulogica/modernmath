@@ -11,7 +11,8 @@ For every entry, in both versions, this script checks that
 * cite: works are cited only in the History, in that note, and in the lines of the LaTeX version
   that give the literature of a statement or a proof, such as \\origin{...} and \\source{...};
 * sources: those lines are in order (statement_sources.faults): their works are in the
-  bibliography, and they say what they have to say;
+  bibliography, they say what they have to say, and none but \\flawed gives a work "according to"
+  another one;
 * link: every other link of the text goes to modernmath.com;
 * history: the entry has a History, in paragraphs, that cites every work of its \\source lines
   that the sources of no statement of the page name, so that the reader finds them all in the

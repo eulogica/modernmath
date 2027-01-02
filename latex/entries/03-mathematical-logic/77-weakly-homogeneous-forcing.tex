@@ -21,7 +21,13 @@ Definition~\ref{def:boolean-value-formula}.
 
 \begin{definition}[Weakly homogeneous forcing notion]\label{def:weakly-homogeneous-forcing}
 \uses{def:forcing-notion}
-\source{\cite[Definition~IV.4.14, p.~275]{Kunen2011}; \cite[Exercise~VII.E1, p.~245]{Kunen1980}}
+\earliest{\cite[p.~368]{Shoenfield1971}}
+\origin{\cite[Exercise~VII.E1, pp.~244--245]{Kunen1980}; \cite[Definition~IV.4.14,
+  p.~275]{Kunen2011}, where the orbit of every condition is predense}
+\othername{\cite[p.~368]{Shoenfield1971} and \cite[\S3.7, p.~461]{Grigorieff1975}: \emph{homogeneous};
+  \cite[Exercise~VII.E1, pp.~244--245]{Kunen1980}: \emph{almost homogeneous}}
+\othermeaning{\cite[Definition~2.1, pp.~683--684]{StepanekRubin1989}: a Boolean algebra $B$ is
+  \emph{weakly homogeneous} if the forcing notion $B\setminus\{0\}$ is}
 A forcing notion $P$ is \emph{weakly homogeneous} if for all $p,q\in P$ there is an automorphism $f$ of $P$ such that $f(p)$ and $q$ are compatible. Such forcing notions are also called \emph{almost homogeneous}.
 \end{definition}
 
@@ -44,7 +50,10 @@ Let $P$ be a forcing notion.
 
 \begin{proposition}[Finite partial functions]\label{prop:partial-functions-homogeneous}
 \uses{def:weakly-homogeneous-forcing, def:finite-partial-functions}
-\source{\cite[p.~275]{Kunen2011}; \cite[Exercise~VII.E2]{Kunen1980}}
+\earliest{\cite[p.~368]{Shoenfield1971} for an infinite set $I$, by permutations of $I$}
+\origin{\cite[p.~275]{Kunen2011} for an infinite set $I$, as a sketch, by permutations of $I$ and
+  $J$}
+\source{see also \cite[Exercise~VII.E2, p.~245]{Kunen1980}}
 For all sets $I$ and $J$ the forcing notion $\operatorname{Fn}(I,J)$ is weakly homogeneous.
 \end{proposition}
 
@@ -60,7 +69,10 @@ Proposition~\ref{prop:compatible-partial-functions}.
 
 \begin{theorem}[Weak homogeneity in the completion]\label{thm:weak-homogeneity-completion}
 \uses{def:weakly-homogeneous-forcing, def:boolean-completion-map, thm:induced-completion-isomorphism}
-\source{see also \cite[Theorem~IV.4.15, p.~275]{Kunen2011}}
+\otherhypotheses{\cite[Lemma~2.5, p.~685]{StepanekRubin1989} for $P=B\setminus\{0\}$, where $B$ is a
+  complete Boolean algebra}
+\source{see also \cite[Theorem~IV.4.15, p.~275]{Kunen2011}; \cite[\S\S3.7 and~3.8,
+  p.~461]{Grigorieff1975}}
 The forcing notion $P$ is weakly homogeneous if and only if $0$ and $1$ are the only elements $b\in B$ with $\bar{f}(b)=b$ for every $f\in\operatorname{Aut}(P)$.
 \end{theorem}
 
@@ -78,7 +90,14 @@ Proposition~\ref{prop:weakly-homogeneous-orbits}(1).
 
 \begin{theorem}[Automorphisms and values]\label{thm:automorphisms-forcing-values}
 \uses{def:image-forcing-name, def:translated-forcing-name, def:boolean-value-formula, thm:induced-completion-isomorphism}
-\source{\cite[Lemma~14.37 and (14.38), p.~221]{Jech2003}; see also \cite[Lemma~VII.7.13(c)]{Kunen1980}}
+\origin{\cite[Lemma~14.37 and (14.38), p.~221]{Jech2003} for the class $V^B$ and an automorphism of
+  $B$, and then for an automorphism of a separative forcing notion $P$}
+\otherhypotheses{\cite[Lemma, p.~137]{Cohen1966} for the permutations of $\omega$ and the conditions
+  of a model in which the axiom of choice fails; \cite[Theorem~2.8,
+  pp.~331--332]{Feferman1964Forcing} for the formulas of number theory with generic subsets of
+  $\omega$, and for the exchange of membership and non-membership at an arithmetically definable set
+  of places; \cite[Lemma~VII.7.13(c), pp.~222--223]{Kunen1980} for the second claim, for dense
+  embeddings, and for the forcing relation over a countable transitive model}
 Let $f$ be an automorphism of $P$. Let $N$ be a class of $P$-names such that $f_*$ maps $N$ onto $N$, for example the class $V^P$ of all $P$-names, and let $\widehat{N}=\{\widehat{\sigma}:\sigma\in N\}$. Let $\varphi(x_1,\dots,x_n)$ be a formula, and let $\sigma_1,\dots,\sigma_n\in N$. Then
 \[
 \bigl\lVert\varphi\bigl(\widehat{f_*(\sigma_1)},\dots,\widehat{f_*(\sigma_n)}\bigr)\bigr\rVert_{\widehat{N}}=\bar{f}\bigl(\lVert\varphi(\widehat{\sigma_1},\dots,\widehat{\sigma_n})\rVert_{\widehat{N}}\bigr).
@@ -99,7 +118,14 @@ every $b\in B$. This gives the second statement. The map $f_*$ is a bijection fr
 
 \begin{theorem}[Zero-one law]\label{thm:zero-one-law-forcing}
 \uses{def:weakly-homogeneous-forcing, def:boolean-value-formula, def:image-name}
-\source{see also \cite[Theorem~IV.4.15, p.~275]{Kunen2011}; \cite[Exercise~VII.E1, p.~245]{Kunen1980}}
+\otherhypotheses{\cite[Theorem~4.13, p.~344]{Feferman1964Forcing} for the finite conditions on a
+  sequence of subsets of $\omega$ and a sentence that does not mention these sets: it is true in the
+  model that these sets generate if and only if the empty condition forces its double negation;
+  \cite[Lemma~9.2, p.~368]{Shoenfield1971} for a partially ordered set with a greatest element, and
+  for names that have the same value for a generic filter and for its images under the automorphisms;
+  \cite[Theorem~IV.4.15, p.~275]{Kunen2011} for sentences without parameters; all three for the
+  forcing relation over a countable model}
+\source{see also \cite[Exercise~VII.E1, pp.~244--245]{Kunen1980}}
 Let $P$ be weakly homogeneous. Let $D$ be a class of $B$-names with $\bar{f}_*(x)\in D$ for every $x\in D$ and every $f\in\operatorname{Aut}(P)$. Let $\varphi(x_1,\dots,x_n)$ be a formula, and let $d_1,\dots,d_n\in D$ be such that
 $\lVert\bar{f}_*(d_i)=d_i\rVert=1$ for every $f\in\operatorname{Aut}(P)$ and every $i\leq n$. Then $\lVert\varphi(d_1,\dots,d_n)\rVert_D$ is $0$ or $1$.
 \end{theorem}
@@ -116,7 +142,10 @@ So the value is fixed by all automorphisms $\bar{f}$, and it is $0$ or $1$ by Th
 
 \begin{corollary}[Zero-one law for special parameters]\label{cor:zero-one-law-parameters}
 \uses{def:weakly-homogeneous-forcing, def:boolean-value-formula, def:canonical-name, def:image-forcing-name, def:translated-forcing-name}
-\source{for (1), \cite[Exercise~VII.E1, p.~245]{Kunen1980}, and for sentences \cite[Theorem~IV.4.15, p.~275]{Kunen2011}}
+\otherhypotheses{for item (1) and the forcing relation over a countable transitive model,
+  \cite[Lemma~9.2, p.~368]{Shoenfield1971} for a partially ordered set with a greatest element, and
+  \cite[Theorem~IV.4.15, p.~275]{Kunen2011} for sentences without parameters}
+\source{for (1), see also \cite[Exercise~VII.E1, pp.~244--245]{Kunen1980}}
 Let $P$ be weakly homogeneous, and let $\varphi(x_1,\dots,x_n)$ be a formula.
 \begin{enumerate}
 \item For all sets $a_1,\dots,a_n$ the value $\lVert\varphi(\check{a}_1,\dots,\check{a}_n)\rVert_{V^B}$ is $0$ or $1$.
@@ -164,10 +193,21 @@ Let $Q=\operatorname{Fn}(\mathbb{N},\{0,1\})$, let $a\notin Q$, and let $P=Q\cup
 
 \history
 
-Kunen's first book has the zero-one law as an exercise, for formulas with canonical names as parameters, and calls the forcing notions almost homogeneous \cite[Exercise~VII.E1]{Kunen1980}. His second book contains the notion under the name used here, the
-theorem for sentences without parameters, and the example of two forcing notions side by side as an exercise \cite[Definition~IV.4.14, Theorem~IV.4.15, and Exercise~IV.4.16]{Kunen2011}. The action of the automorphisms on names and values is used in Jech's book to prove
-Cohen's theorem that the axiom of choice does not follow from the axioms of ZF \cite[Lemma~14.37 and Theorem~14.36]{Jech2003}. Vop\v{e}nka studied the effect of homomorphisms of Boolean algebras on Boolean values \cite[Section~4]{Vopenka1967}. The zero-one law for a
-class of names that is mapped into itself by the automorphisms follows the formalisation in Tau Ceti.
+Cohen used symmetries of the conditions in his proof that the axiom of choice does not follow from the axioms of ZF. Permutations of $\mathbb{N}$ act on the
+conditions and on the statements, and a condition forces a statement if and only if its image forces the image of the statement \cite[pp.~136--138]{Cohen1966}.
+Feferman proved with similar transformations, in a paper of 1964, that a sentence that does not mention the generic sets is true in the model generated by a generic
+sequence of subsets of $\mathbb{N}$ if and only if the empty condition forces its double negation; he adds that L\'evy found the same result independently at
+about the same time \cite[Theorem~4.13 and footnote~6, p.~344]{Feferman1964Forcing}. Scott observed that the symmetry arguments become arguments with
+automorphisms in Boolean-valued models \cite[p.~109]{Scott1967BooleanValued}. Shoenfield's paper of 1971 has weakly homogeneous ordered sets, under the name homogeneous, and
+the zero-one law for all of them \cite[p.~368 and Lemma~9.2]{Shoenfield1971}; Grigorieff used the same name in 1975 \cite[\S3.7, p.~461]{Grigorieff1975}. \v{S}t\v{e}p\'anek and Rubin prove
+that a complete Boolean algebra has the corresponding property if and only if its automorphisms have no common fixed elements other than $0$ and $1$
+\cite[Lemma~2.5, p.~685]{StepanekRubin1989}.
+
+Kunen's first book has the zero-one law as an exercise, for formulas with canonical names as parameters, and calls the forcing notions almost homogeneous
+\cite[Exercise~VII.E1]{Kunen1980}. His second book contains the notion under the name used here, the theorem for sentences without parameters, and the example
+of two forcing notions side by side as an exercise \cite[Definition~IV.4.14, Theorem~IV.4.15, and Exercise~IV.4.16]{Kunen2011}. The action of the automorphisms
+on names and values is used in Jech's book to prove Cohen's theorem that the axiom of choice does not follow from the axioms of ZF \cite[Lemma~14.37 and
+Theorem~14.36]{Jech2003}. The zero-one law for a class of names that is mapped into itself by the automorphisms follows the formalisation in Tau Ceti.
 
 % formalisation-note
 

@@ -115,17 +115,21 @@ particular locally compact, Polish groups satisfy it as well, by Silver's theore
 % history
 
 The topological Vaught conjecture is due to Miller, who stated it for continuous actions, after
-the conjecture of Vaught on the number of countable models of a first-order theory (Section 6.2
-of {cite}`BeckerKechris1996`). Becker and Kechris showed that the form for Borel actions is
-equivalent {cite:p}`BeckerKechris1993`. For tame groups the conjecture is a consequence of
-Silver's theorem of 1980 {cite:p}`Silver1980`. Sami proved it for abelian Polish groups in 1994
-{cite:p}`Sami1994`. Solecki treated the TSI groups, and Hjorth and Solecki the nilpotent ones,
-in a joint paper of 1999, which also proves the Glimm–Effros dichotomy for them
-{cite:p}`HjorthSolecki1999`. Becker's theorem, published in 1998, covers all CLI groups and
-contains these cases {cite:p}`Becker1998`. The attributions follow Gao (Sections 6.5 and 9.5 of
-{cite}`Gao2009`). The class of GE groups was isolated by Hjorth in the book of 2000
-{cite:p}`Hjorth2000`, which is followed here in {prf:ref}`def-ge-group` and
-{prf:ref}`thm-ge-groups`.
+the conjecture of Vaught on the number of countable models of a first-order theory (Section 6.2,
+p. 88 of {cite}`BeckerKechris1996`). Becker and Kechris showed that the form for Borel actions
+is equivalent (Corollary 1.3, p. 336 of {cite}`BeckerKechris1993`). For tame groups the
+conjecture is a consequence of Silver's theorem of 1980 {cite:p}`Silver1980`. Sami proved it for
+abelian Polish groups in 1994 (Corollary 2.2, p. 338 of {cite}`Sami1994`). Solecki treated the
+TSI groups, and Hjorth and Solecki the nilpotent ones, in a joint paper of 1999, which also
+proves the Glimm–Effros dichotomy for them {cite:p}`HjorthSolecki1999`, as Becker (pp. 436–437 of
+{cite}`Becker1998`) and Gao (pp. 155 and 220 of {cite}`Gao2009`) report. Becker's theorem,
+published in 1998, covers all CLI groups and contains these cases (Corollaries 5.B.3 and 5.C.6
+of {cite}`Becker1998`). The attributions follow Gao (Sections 6.5 and 9.5 of {cite}`Gao2009`).
+For the locally compact groups the dichotomy goes back to Glimm, and Effros extended it to all
+Polish groups whose orbit equivalence relation is $F_\sigma$, as Becker reports (pp. 398 and 431
+of {cite}`Becker1998`). The class of GE groups was isolated by Hjorth in the book of 2000
+(Definition 6.36, p. 107 of {cite}`Hjorth2000`), which is followed here in
+{prf:ref}`def-ge-group` and {prf:ref}`thm-ge-groups`.
 
 Around 1980 Sami asked whether the orbit equivalence relations of abelian Polish groups are
 always Borel. The answer is negative, by {prf:ref}`thm-solecki`, which Solecki published in 1995
@@ -133,14 +137,16 @@ always Borel. The answer is negative, by {prf:ref}`thm-solecki`, which Solecki p
 (Section 7.4 of {cite}`BeckerKechris1996`).
 
 Feldman, Hahn, and Moore showed in 1978 that an action of a locally compact group with a
-quasi-invariant measure has a countable section that meets almost every orbit
-{cite:p}`FeldmanHahnMoore1978`. Kechris removed the measure in 1992 and obtained
-{prf:ref}`thm-kechris` {cite:p}`Kechris1992`. Kechris also conjectured the converse, as Hjorth
-reports (Section 7.1 of {cite}`Hjorth2000`). Thompson proved in 2006 the partial converse in
-{prf:ref}`rem-thompson` {cite:p}`Thompson2006`, for which the text follows the introduction of a
-paper by Malicki (Section 1 of {cite}`Malicki2011`). The converse was proved for the closed
-subgroups of isometry groups of locally compact metric spaces, among them all non-archimedean
-Polish groups, by Kechris, Malicki, Panagiotopoulos, and Zielinski
-{cite:p}`KechrisMalickiPanagiotopoulosZielinski2022`. The characterisation of compact groups in
-{prf:ref}`prop-lc-orbits` is due to Solecki, and answered a question of Kechris
-{cite:p}`Solecki2000Actions`.
+quasi-invariant measure has a countable section that meets almost every orbit (Theorem 2.8, p.
+192 of {cite}`FeldmanHahnMoore1978`). Kechris removed the measure in 1992 and obtained
+{prf:ref}`thm-kechris` (Theorem 1.1, p. 283 of {cite}`Kechris1992`). Kechris also conjectured
+the converse, as Hjorth reports (p. 126 of {cite}`Hjorth2000`). Thompson proved in 2006 the
+partial converse in {prf:ref}`rem-thompson` (Corollary 1.3, p. 1109 of {cite}`Thompson2006`),
+for which the text follows the introduction of a paper by Malicki (Section 1 of
+{cite}`Malicki2011`). The converse was proved for the closed subgroups of isometry groups of
+locally compact metric spaces, among them all non-archimedean Polish groups, by Kechris,
+Malicki, Panagiotopoulos, and Zielinski {cite:p}`KechrisMalickiPanagiotopoulosZielinski2022`.
+That a compact group acts smoothly is in Zimmer's book of 1984 (Corollary 2.1.13, p. 12 of
+{cite}`Zimmer1984`), and Solecki calls it folklore (p. 1882 of {cite}`Solecki2000Actions`). The
+characterisation of compact groups in {prf:ref}`prop-lc-orbits` is due to Solecki, and answered
+a question of Kechris (Theorem 1.1, p. 1882 of {cite}`Solecki2000Actions`).

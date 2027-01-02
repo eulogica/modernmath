@@ -47,8 +47,7 @@ about open sets and does not involve a measure, and it is not meant on this page
 \origin{\cite[p.~38]{Halmos1956} for bijective maps, and \cite[Definition~9.13,
   p.~173]{EisnerFarkasHaaseNagel2015} for maps, by the behaviour of the correlations; \cite[Definition~4.1,
   p.~79]{Furstenberg1981} for maps}
-\othername{\cite{KoopmanVonNeumann1932}, according to \cite[p.~3]{BergelsonGorodnik2004}: systems with
-  continuous spectrum}
+\othername{\cite[p.~255]{KoopmanVonNeumann1932}, in the title: \emph{dynamical systems of continuous spectra}}
 Let $(X,\mathcal{A},\mu)$ be a probability space.
 \begin{enumerate}
 \item Let a semigroup $S$ act on $X$ by measurable maps such that the action preserves $\mu$. The action is \emph{weakly mixing} for $\mu$
@@ -252,10 +251,9 @@ functions on $X$.
 
 \begin{theorem}[Weak mixing and finite-dimensional subspaces]\label{thm:weak-mixing-and-finite-dimensional-subspaces}
 \uses{def:weakly-mixing-action, def:koopman-representation, def:lebesgue-space}
-\otherhypotheses{\cite[Theorem~2.25, pp.~33--34]{KerrLi2016} for discrete groups; \cite{Dye1965} for amenable
-  locally compact groups, according to \cite[Theorem~1.6 and the text before it, p.~5]{BergelsonGorodnik2004};
-  \cite{Moore1966} for locally compact groups that have a countable base and are not compact, according to
-  \cite[Remark~1.7, p.~5]{BergelsonGorodnik2004}}
+\otherhypotheses{\cite[Theorem~2.25, pp.~33--34]{KerrLi2016} for discrete groups; \cite[Corollary~1,
+  pp.~129--130]{Dye1965} for continuous actions of amenable topological semigroups; \cite[Proposition~1,
+  pp.~157--158]{Moore1966} for locally compact groups with a countable base}
 Let a semigroup $S$ act on a probability space $(X,\mathcal{A},\mu)$ such that the action preserves $\mu$. The action is weakly mixing if
 and only if every finite-dimensional linear subspace $E$ of the complex Hilbert space $L^2(\mu)$ with $U_s(E)\subseteq E$ for every $s\in S$
 consists of constant functions.
@@ -761,12 +759,14 @@ property implies the third one, which was apparently not well known, as he write
 book of 1981 the ergodicity of the square is the definition \cite[Definition~4.1, p.~79]{Furstenberg1981}. The book also shows that products
 and powers of weakly mixing maps are weakly mixing \cite[Propositions~4.6 and~4.7, p.~83]{Furstenberg1981}.
 
-For groups there may be no means over large sets, and other conditions take their place. According to the survey of Bergelson and Gorodnik,
-a paper of Dye of 1965 \cite{Dye1965} proved for the actions of an amenable locally compact group that three conditions are equivalent: the
-convergence of the means over Følner sequences, the ergodicity of the diagonal action, and the absence of finite-dimensional
-subrepresentations other than the constant functions \cite[Theorem~1.6 and the text before it, p.~5]{BergelsonGorodnik2004}. The survey
-refers to a paper of Moore of 1966 \cite{Moore1966} for the equivalence of the last two conditions for every locally compact group that has
-a countable base and is not compact \cite[Remark~1.7, p.~5]{BergelsonGorodnik2004}. We have seen neither of these two papers. Bergelson and
+For groups there may be no means over large sets, and other conditions take their place. A paper of Dye of 1965 treats the continuous
+actions of a topological semigroup that is amenable, which means there that it has a left invariant and a right invariant mean. It proves
+that three conditions are equivalent: for all measurable sets $E$ and $F$ every such mean of the function $s\mapsto|m(E\cap
+s^{-1}(F))-m(E)\,m(F)|$ is $0$; the diagonal action is ergodic; and the constant functions form the only finite-dimensional
+subrepresentation \cite[Corollary~1, pp.~129--130]{Dye1965}. The survey of Bergelson and Gorodnik has this theorem for amenable locally
+compact groups, with means over Følner sequences \cite[Theorem~1.6 and the text before it, p.~5]{BergelsonGorodnik2004}. Moore defined weak
+mixing in 1966 by the ergodicity of the diagonal action, as is done here, and proved the equivalence of the last two conditions for all
+locally compact groups with a countable base \cite[Proposition~1 and the text before it, pp.~157--158]{Moore1966}. Bergelson and
 Rosenblatt defined weak mixing in 1988 for the continuous unitary representations of a $\sigma$-compact locally compact group on a separable
 infinite-dimensional Hilbert space by means of an invariant mean on the weakly almost periodic functions
 \cite[p.~65, and Definition~1.1, p.~66]{BergelsonRosenblatt1988}. They proved that it holds if and only if finitely many coefficients can be

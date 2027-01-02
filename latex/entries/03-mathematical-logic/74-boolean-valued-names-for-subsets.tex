@@ -27,12 +27,22 @@ are as on Pages~\ref{sec:forcing-notions} and~\ref{sec:boolean-completions}.
 
 \begin{definition}[Possible value of a name]\label{def:possible-value}
 \uses{def:canonical-name, def:boolean-value-atomic}
-\source{see also \cite[Lemma~IV.3.5, p.~264]{Kunen2011}; \cite[proof of Theorem~14.34, p.~220]{Jech2003}}
+\earliest{\cite[proof of Lemma~3, p.~132]{Cohen1966}, for the values $f(c)$ of a function $f$ in the extension, in
+  terms of forcing, without an element $b$, and with labels of sets in the place of sets: a label $c'$ counts if
+  some condition forces that it is the first label with $f(c)=c'$}
+\origin{\cite[Section~6, proofs of Theorem~1 and Lemma~5, p.~161]{Vopenka1967} for the values of a one-to-one
+  function $f$ between cardinals, in terms of Boolean values, where $b$ is the value of the formula that says this
+  of $f$; \cite[proof of Lemma~10.2, p.~371]{Shoenfield1971}, where the name \emph{possible value} occurs,
+  \cite[proof of Lemma~VII.5.5, p.~206]{Kunen1980}, and \cite[proof of Theorem~14.34, p.~220]{Jech2003}, for the
+  values of a function, in terms of forcing}
 Let $\tau$ be a $B$-name and $b\in B$. A set $z$ is a \emph{possible value} of $\tau$ below $b$ if $b\wedge\lVert\tau=\check{z}\rVert\neq0$.
 \end{definition}
 
 \begin{proposition}[Possible values of a name for an element]\label{prop:possible-values}
 \uses{def:possible-value}
+\origin{\cite[proof of Theorem~16, p.~8]{HamkinsSeabold2012} for item (2) (a sketch), if $b$ is the value that
+  $\tau$ is equal to some canonical name; for smaller $b$ one takes the meets with $b$}
+\otherhypotheses{\cite[\S3.1.1(1), p.~90]{KusraevKutateladze1999} for item (2) with $b=1$}
 Let $x$ be a set, $\tau$ a $B$-name, and $b\in B$ with $b\leq\lVert\tau\in\check{x}\rVert$. Let $Y$ be the class of the possible values of $\tau$ below $b$.
 \begin{enumerate}
 \item $Y$ is a subset of $x$.
@@ -57,7 +67,8 @@ Conversely, every disjoint family in $B$ is given in this way by a name.
 
 \begin{proposition}[Mixtures of canonical names]\label{prop:mixtures-canonical-names}
 \uses{def:name-from-family, def:canonical-name, def:closed-disjoint-mixtures}
-\source{\cite[Section~1, p.~3]{HamkinsSeabold2012}}
+\otherhypotheses{\cite[\S2.3.7, p.~64]{KusraevKutateladze1999} for $b=1$, and for any names $x_i$ with
+  $\lVert x_i=x_j\rVert=0$ for $i\neq j$ in the place of the canonical names}
 Let $(z_i)_{i\in I}$ be a family of sets with $z_i\neq z_j$ for all $i\neq j$, let $(b_i)_{i\in I}$ be a disjoint family in $B$, and let $b=\bigvee_{i\in I}b_i$. Let $\tau$ be the
 mixture of the canonical names $\check{z}_i$ with the coefficients $b_i$. Then $b\wedge\lVert\tau=\check{z}_i\rVert=b_i$ for every $i\in I$. In particular,
 $b\leq\lVert\tau\in\check{Z}\rVert$ for the set $Z=\{z_i:i\in I\}$.
@@ -74,7 +85,13 @@ $b_j\wedge\lVert\tau=\check{z}_i\rVert$ over all $j\in I$. The last statement fo
 
 \begin{theorem}[Bounds for the possible values]\label{thm:possible-values-bounds}
 \uses{def:possible-value, def:cardinality, def:regular-cardinal}
-\source{see also \cite[Lemma~IV.3.5, p.~264, and Lemma~IV.7.8, p.~291]{Kunen2011}; \cite[proof of Theorem~14.34, p.~220, and Theorem~15.3, p.~227]{Jech2003}}
+\otherhypotheses{for the values of functions in a generic extension: \cite[Lemma~3 and proof of Theorem~2,
+  pp.~131--132]{Cohen1966} for countably many possible values and the conditions used there; \cite[Lemma~10.2 and
+  its proof, p.~371]{Shoenfield1971} and \cite[proof of Theorem~15.3, p.~227]{Jech2003} for the $\kappa$-chain
+  condition and regular $\kappa$; \cite[Lemma~IV.7.8, p.~291]{Kunen2011} for the $\kappa$-chain condition and a
+  single argument; \cite[Lemma~VII.5.5, p.~206]{Kunen1980} for the countable chain condition and a single
+  argument; in terms of Boolean values: \cite[Section~6, Lemma~5 and its proof, pp.~161--162]{Vopenka1967} for the
+  values of a one-to-one map between two cardinals and of its inverse}
 Let $x$ be a set, $b\in B$, and $(\tau_i)_{i\in I}$ a family of $B$-names with $b\leq\lVert\tau_i\in\check{x}\rVert$ for every $i\in I$. Let $Y_i$ be the set of the possible values
 of $\tau_i$ below $b$, and $Y=\bigcup_{i\in I}Y_i$. Then $Y\subseteq x$, and $b\leq\lVert\tau_i\in\check{Y}\rVert$ for every $i\in I$.
 \begin{enumerate}
@@ -98,7 +115,12 @@ which contradicts Proposition~\ref{prop:small-unions}. In (2) the claim follows 
 
 \begin{corollary}[Possible values for a forcing notion]\label{cor:possible-values-forcing}
 \uses{def:boolean-completion-map, def:canonical-name, def:forcing-chain-conditions}
-\source{see also \cite[Lemma~IV.3.5, p.~264, and Lemma~IV.7.8, p.~291]{Kunen2011}; \cite[proof of Theorem~14.34, p.~220, and Theorem~15.3, p.~227]{Jech2003}}
+\otherhypotheses{for the values of a function in a generic extension: \cite[Lemma~3, pp.~131--132]{Cohen1966}
+  for the conditions used there; \cite[Lemma~VII.5.5, p.~206]{Kunen1980} and
+  \cite[Lemma~IV.3.5, pp.~264--265]{Kunen2011} for the countable chain condition;
+  \cite[Lemma~IV.7.8, p.~291]{Kunen2011} and \cite[proof of Theorem~15.3, p.~227]{Jech2003} for the
+  $\kappa$-chain condition;
+  \cite[Lemma~10.2 and its proof, p.~371]{Shoenfield1971} for the $\kappa$-chain condition and regular $\kappa$}
 Let $e\colon P\to B$ be a completion map from a forcing notion $P$, and let $\kappa$ be a cardinal such that every antichain in $P$ has cardinality less than
 $\kappa$. Let $x$ be a set, $\tau$ a $B$-name, and $p\in P$ with $e(p)\leq\lVert\tau\in\check{x}\rVert$. Then there is a set $Y\subseteq x$ with $|Y|<\kappa$ such that every
 strengthening of $p$ has a strengthening $r$ with $e(r)\leq\lVert\tau=\check{z}\rVert$ for some $z\in Y$.
@@ -120,7 +142,9 @@ says when it can be replaced by true elements of the product.
 
 \begin{theorem}[Distributive law and names for sequences]\label{thm:distributive-law-names}
 \uses{def:distributive-law, def:canonical-name, def:boolean-value-atomic}
-\source{see also \cite[Theorem~15.38, p.~246]{Jech2003}}
+\otherhypotheses{\cite[Theorem~15.38, p.~246]{Jech2003} for functions from $\kappa$ to a cardinal $\lambda$ in a
+  generic extension (a sketch, which refers to an exercise for one direction);
+  \cite[Theorem~15.6, p.~228]{Jech2003} for the direction from item (1)}
 Let $\kappa$ be a cardinal. The following statements are equivalent.
 \begin{enumerate}
 \item $B$ satisfies the $<\kappa$-distributive law.
@@ -159,7 +183,11 @@ This proves~(1).
 
 \begin{corollary}[Conditions that decide a sequence]\label{cor:deciding-sequences}
 \uses{def:closed-distributive-forcing, def:boolean-completion-map, def:canonical-name}
-\source{see also \cite[Theorem~15.6, p.~228]{Jech2003}}
+\otherhypotheses{for functions in a generic extension: \cite[proof of Theorem~15.6, p.~228]{Jech2003} for
+  $\kappa$-distributive forcing notions, functions on $\kappa$, and a single set in the place of the sets $x_i$;
+  \cite[Theorem~VII.6.14, pp.~214--215]{Kunen1980} for $\lambda$-closed forcing notions;
+  \cite[Lemma~IV.6.9, pp.~286--287]{Kunen2011} for sequences of length $\omega$;
+  \cite[Lemma~10.6, pp.~372--373]{Shoenfield1971} for $\kappa$-closed forcing notions}
 Let $\kappa$ be a cardinal, $P$ a $<\kappa$-distributive forcing notion, and $e\colon P\to B$ a completion map. Let $I$ be a set with $|I|<\kappa$, let
 $(x_i)_{i\in I}$ be a family of sets and $(\tau_i)_{i\in I}$ a family of $B$-names, and let $p\in P$ with $e(p)\leq\lVert\tau_i\in\check{x}_i\rVert$ for every $i\in I$. Then every
 strengthening of $p$ has a strengthening $r$ for which there is $f\in\prod_{i\in I}x_i$ with
@@ -179,7 +207,11 @@ Theorem~\ref{thm:boolean-completion-operations}(4).
 
 \begin{theorem}[No new subsets of small sets]\label{thm:no-new-subsets}
 \uses{def:distributive-law, def:canonical-name, def:boolean-value-atomic}
-\source{see also \cite[Theorem~15.6, p.~228]{Jech2003}}
+\otherhypotheses{\cite[Theorem~15.6, p.~228]{Jech2003} for the subsets of $\kappa$ in a generic extension by a
+  $\kappa$-distributive forcing notion;
+  \cite[Section~7, Theorem~1, pp.~162--163]{Vopenka1967} for the quotient by an ultrafilter, under a weaker
+  condition on $B$ that is also necessary; \cite[Lemma~10.6, pp.~372--373]{Shoenfield1971} for $\kappa$-closed
+  forcing notions}
 Let $\kappa$ be a cardinal, let $B$ satisfy the $<\kappa$-distributive law, and let $a$ be a set with $|a|<\kappa$. Then for every $B$-name $\tau$
 \[
 \lVert\tau\subseteq\check{a}\rVert=\bigvee_{z\subseteq a}\lVert\tau=\check{z}\rVert .
@@ -216,6 +248,9 @@ $\lVert\tau\subseteq\check{a}\rVert\wedge c_z\leq\lVert\tau\subseteq\check{z}\rV
 \begin{example}[A new subset of $\mathbb{N}$]\label{ex:new-subset-integers}
 \uses{thm:no-new-subsets, prop:names-from-families, thm:canonical-names, thm:boolean-equality-laws, ex:regular-open-completion,
   thm:distributive-law-completion, cor:regular-open-sets, thm:regular-elements-frame}
+\otherhypotheses{\cite[Example~14.2, p.~202]{Jech2003} and \cite[pp.~192--193]{Kunen1980} for the subset of
+  $\mathbb{N}$, or its characteristic function, that a generic filter on the finite $0$--$1$ sequences or on
+  $\operatorname{Fn}(\mathbb{N},\{0,1\})$ gives}
 Let $B$ be the complete Boolean algebra of the regular open subsets of the space $X=\{0,1\}^{\mathbb{N}}$. For $n\in\mathbb{N}$ let $u_n=\{x\in X:x(n)=1\}$. This
 set is open and closed, so $u_n\in B$, and $\neg u_n=\{x\in X:x(n)=0\}$. Let $\tau$ be the $B$-name with the domain $\{\check{n}:n\in\mathbb{N}\}$ and
 $\tau(\check{n})=u_n$. Then $\lVert\tau\subseteq\check{\mathbb{N}}\rVert=1$, since $\lVert\check{n}\in\check{\mathbb{N}}\rVert=1$ for every $n$. By
@@ -233,7 +268,9 @@ Theorem~\ref{thm:distributive-law-completion}(1).
 \history
 
 The statements on this page are Boolean-valued forms of well-known facts about generic extensions. That a function in an extension by a ccc forcing notion has, in the ground model,
-countably many possible values at each argument is the main step in the proof that such forcing notions preserve cardinals. Jech, who calls the theorem on the preservation of cardinals one of the
+countably many possible values at each argument is the main step in the proof that such forcing notions preserve cardinals. For the conditions of the first
+independence proof this is in Cohen's book of 1966, where the preservation of cardinals is deduced from it
+\cite[Lemma~3 and Theorem~2, pp.~131--132]{Cohen1966}. Jech, who calls the theorem on the preservation of cardinals one of the
 basic tools of forcing, shows it within the proof \cite[Theorem~14.34, p.~220]{Jech2003}, and Kunen states it as a lemma of its own, the approximation lemma
 \cite[Lemma~IV.3.5, p.~264]{Kunen2011}. Jech's historical notes say that the relation between the chain condition and the preservation of cardinals is basically due to
 Cohen, and credit Solovay with the observation that a forcing notion in which all decreasing sequences of length at most $\lambda$ have lower bounds adds no new

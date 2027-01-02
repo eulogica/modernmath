@@ -1381,12 +1381,18 @@ that smooth functions on them can be approximated by real-analytic functions. Kr
 
 Leslie {cite:p}`Leslie1967` gave the group of the diffeomorphisms of a manifold a differentiable structure in 1967. Kriegl and Michor report
 that his treatment, and others of that kind, needed inverse function theorems that were made for the purpose (introduction to Chapter IX, p.
-430 of {cite}`KrieglMichor1997`). Ebin and Marsden {cite:p}`EbinMarsden1970` studied groups of diffeomorphisms in connection with the motion
-of an incompressible fluid. To them Kriegl and Michor credit the theorem that, on a compact orientable manifold with a volume form of total
-mass $1$, the group of the diffeomorphisms that preserve the orientation is the product of the group of those that preserve the volume form
-and of the space of all volume forms of total mass $1$ (Theorem 43.7, p. 459 of {cite}`KrieglMichor1997`). The proof given there integrates
-a vector field that depends on the time, which is found with the theorem of Hodge. On a torus the triangular map takes the place of this
-step on this page.
+430 of {cite}`KrieglMichor1997`). Ebin and Marsden studied groups of diffeomorphisms in connection with the motion of an incompressible
+fluid. They proved that, on a compact orientable manifold without boundary with a smooth volume element, the group of the diffeomorphisms
+that preserve the orientation is the product of the group of those that preserve the volume element and of the convex space of all volume
+elements with the same total volume. So the second group is a deformation retract of the first (Theorem 5.1, p. 115 of
+{cite}`EbinMarsden1970`). They extended this to manifolds with boundary (Theorem 8.6, p. 126 of {cite}`EbinMarsden1970`). The decomposition
+is a diffeomorphism for a structure that is defined by Sobolev spaces; they report that Omori {cite:p}`Omori1970` had proved that it is a
+homeomorphism (p. 103 of {cite}`EbinMarsden1970`). We have not seen Omori's paper. The proof of Ebin and Marsden uses the method by which
+Moser {cite:p}`Moser1965` had shown that the diffeomorphisms act transitively on these volume elements, as they say (p. 115 of
+{cite}`EbinMarsden1970`): it integrates a vector field that depends on the time. Kriegl and Michor prove the decomposition, for a compact
+orientable manifold with a volume form of total mass $1$, in their calculus for infinite-dimensional spaces, where the vector field is found
+with the theorem of Hodge (Theorem 43.7, p. 459 of {cite}`KrieglMichor1997`). On a torus the triangular map takes the place of this step on
+this page.
 
 The monograph of Kriegl and Michor also contains the theorem that the diffeomorphisms of a smooth manifold form a Lie group in a calculus
 for infinite-dimensional spaces, whose exponential map is the flow at time $1$ (Theorem 43.1, pp. 454–455 of {cite}`KrieglMichor1997`), and

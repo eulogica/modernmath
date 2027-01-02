@@ -10,7 +10,9 @@ $\boldsymbol{\Sigma}^0_3$ equivalence relation.
 
 \begin{definition}[$K_\sigma$ equivalence relations]\label{def:ell-infinity}
 \uses{def:ellp, def:borel-hierarchy, def:e0, def:e-infinity, def:e1}
-\source{\cite[p.~194]{Gao2009}; \cite[Section~8.4]{Gao2009}; \cite[Exercise~8.4.3]{Gao2009}}
+\origin{\cite[Theorem~17 and Definition~18, pp.~1333--1334]{Rosendal2005} for $K_\sigma$
+  relations and for $E_{\ell^\infty}$; \cite[p.~194]{Gao2009}}
+\source{\cite[Exercise~8.4.3]{Gao2009}}
 An equivalence relation on a Polish space $X$ is $K_\sigma$ if it is a
 countable union of compact subsets of $X\times X$. Then $X$ is
 $\sigma$-compact, since the diagonal $\{(x,x):x\in X\}$ is a closed subset of
@@ -25,8 +27,12 @@ $(2^{\mathbb{N}})^{\mathbb{N}}$ are $K_\sigma$.
 
 \begin{theorem}[A universal $K_\sigma$ equivalence relation]\label{thm:rosendal}
 \uses{def:ell-infinity}
-\source{\cite[Theorem~8.4.2]{Gao2009};
-  \cite[Definition~18 and Proposition~19]{Rosendal2005}; \cite[Lemma~8.4.1]{Gao2009}}
+\earliest{\cite[Theorem~17 and Proposition~19, pp.~1333--1335]{Rosendal2005} for the
+  relations $E_{\ell^\infty}$ and $E_{K_\sigma}$, by way of another universal $K_\sigma$
+  relation}
+\origin{\cite[Theorem~8.4.2, p.~195]{Gao2009} and \cite[Theorem~6.6.1, p.~83]{Kanovei2008}
+  for the first sentence; \cite[Lemma~8.4.1, p.~194]{Gao2009} for
+  $E_0\leq_BE_{\ell^p}$}
 Every $K_\sigma$ equivalence relation on a Polish space is Borel reducible to
 $E_{\ell^\infty}$. Moreover $E_{\ell^\infty}$ is
 Borel bireducible with the relation $E_{K_\sigma}$ on the compact space
@@ -59,7 +65,8 @@ Page~\ref{sec:compact-realisations}.
 
 \begin{corollary}\label{cor:ell-infinity-not-orbit}
 \uses{thm:rosendal, thm:e1-orbit, def:ellp}
-\source{\cite[Section~8.4]{Gao2009}}
+\origin{\cite[p.~196]{Gao2009} for the claims on Borel reductions;
+  \cite[Lemma~9.3.3, pp.~210--211]{Gao2009} for the subgroup $\ell^\infty$}
 $E_1\leq_BE_{\ell^\infty}$, so $E_{\ell^\infty}$ is not Borel reducible to the
 orbit equivalence relation of any Borel action of a Polish group, and
 $\ell^\infty$ is not a Polishable subgroup of $\mathbb{R}^{\mathbb{N}}$. For $1\leq p<\infty$, on the other hand,
@@ -78,7 +85,9 @@ since $\ell^p$ is a Polishable subgroup of $\mathbb{R}^{\mathbb{N}}$
 
 \begin{definition}[Countable powers]\label{def:power}
 \uses{def:borel-reduction}
-\source{\cite[Definition~8.5.1]{Gao2009}; \cite[Section~8.5]{Gao2009}}
+\origin{\cite[\S4.2, (o3), p.~53]{Kanovei2008}, as a product of countably many relations;
+  \cite[Definition~8.5.1, p.~196]{Gao2009}}
+\source{\cite[p.~197]{Gao2009}}
 The \emph{power} of an equivalence relation $E$ on a standard Borel space $X$ is
 the equivalence relation $E^{\mathbb{N}}$ on $X^{\mathbb{N}}$ given by
 $(x_n)\mathrel{E^{\mathbb{N}}}(y_n)\iff x_n\mathrel{E}y_n$ for all $n$. Then $E\leq_BE^{\mathbb{N}}$, $E\leq_BF$
@@ -93,7 +102,15 @@ relation.
 
 \begin{theorem}\label{thm:e0-power-not-sigma3}
 \uses{def:power, def:e0, def:complete-set}
-\source{\cite[Theorem~8.5.2]{Gao2009}}
+\earliest{\cite[Theorem~2, pp.~152--153]{Louveau1994}, within a more general theorem: if
+  $\mathcal{F}$ is a filter on a countable set, and the relation
+  $\{n:x(n)=y(n)\}\in\mathcal{F}$ is Borel reducible to a $\boldsymbol{\Sigma}^0_3$ relation,
+  then $\mathcal{F}$ is $\boldsymbol{\Sigma}^0_3$. For $E_0^{\mathbb{N}}$, $\mathcal{F}$ is the
+  filter of the subsets of $\mathbb{N}\times\mathbb{N}$ all of whose vertical sections are
+  cofinite, which is not $\boldsymbol{\Sigma}^0_3$}
+\origin{\cite[Theorem~8.5.2, pp.~197--198]{Gao2009}}
+\otherhypotheses{\cite[Lemma~6.1.1, p.~73]{Kanovei2008} for the relation $E_{\ell^\infty}$
+  only, instead of all $\boldsymbol{\Sigma}^0_3$ relations}
 $E_0^{\mathbb{N}}$ is not Borel reducible to any $\boldsymbol{\Sigma}^0_3$
 equivalence relation on a Polish space. Hence
 the same holds for $E^{\mathbb{N}}$ whenever $E_0\leq_BE$.
@@ -107,7 +124,10 @@ $\boldsymbol{\Sigma}^0_3$ relation would give one of $E_0^{\mathbb{N}}$.
 
 \begin{definition}[Measure equivalence]\label{def:measure-equivalence}
 \uses{def:borel-hierarchy}
-\source{\cite[Section~8.5]{Gao2009}}
+\earliest{\cite[\S2, pp.~214--215]{Kakutani1948}, for the probability measures on any
+  $\sigma$-algebra of sets}
+\origin{\cite[\S17.A, pp.~104--105]{Kechris1995}, for the measures on any measurable space;
+  \cite[pp.~199--200]{Gao2009}}
 Let $M$ be the Polish space of Borel probability measures on $2^{\mathbb{N}}$.
 For $\mu,\nu\in M$, $\mu\ll\nu$ if $\nu(A)=0$ implies $\mu(A)=0$ for every Borel
 set $A$, and $\mu\equiv_m\nu$ if $\mu\ll\nu$ and $\nu\ll\mu$. The relation
@@ -117,8 +137,10 @@ $\equiv_m$ is a $\boldsymbol{\Pi}^0_3$ equivalence relation.
 
 \begin{proposition}\label{prop:pi03-reductions}
 \uses{def:power, def:measure-equivalence, def:jump, def:ellp}
-\source{\cite[Lemma~8.5.3]{Gao2009}; \cite[Exercise~8.5.2]{Gao2009};
-  \cite[Lemma~8.5.4]{Gao2009}; \cite[Lemma~8.5.5]{Gao2009}; \cite[Exercise~8.5.4]{Gao2009}}
+\origin{\cite[Lemma~6.1.2, p.~74]{Kanovei2008} for item (2) and for
+  $E_0^{\mathbb{N}}\leq_BE_{c_0}$ in item (1); \cite[Lemmas~8.5.3 to~8.5.5,
+  pp.~198--200]{Gao2009} for the same and for item (3), the last with a sketch of the proof}
+\source{\cite[Exercises~8.5.2 and~8.5.4]{Gao2009}}
 The following reductions hold among $\boldsymbol{\Pi}^0_3$ equivalence
 relations.
 \begin{enumerate}
@@ -142,6 +164,10 @@ the sequences enumerate the same set.
 
 \begin{remark}\label{rem:measure-equivalence}
 \uses{def:measure-equivalence, thm:e1-orbit, thm:dougherty-hjorth}
+\origin{\cite[proof of Theorem~2.1, pp.~1463--1464]{KechrisSofronidis2001} for
+  $E_{\ell^2}\leq_B{\equiv_m}$, with the sequences in $[0,1]^{\mathbb{N}}$;
+  \cite[Theorem~7.1, pp.~29--38]{HjorthKechris2001} for the relations below
+  $E_0^{\mathbb{N}}$}
 \source{\cite[Section~8.5]{Gao2009}}
 Three further facts are given here without proof. The spectral theorem makes $\equiv_m$ Borel
 bireducible with the orbit equivalence relation of the conjugation action of
@@ -156,21 +182,25 @@ Borel reducible to $E_0$ or Borel bireducible with $E_0^{\mathbb{N}}$.
 
 \history
 
-Kakutani determined in 1948 when two infinite product measures are equivalent \cite{Kakutani1948}. This
-is the source of the reduction of $E_{\ell^2}$ to $\equiv_m$ in
-Remark~\ref{rem:measure-equivalence}, for which Gao refers to the paper of Kechris and Sofronidis of 2001
-\cite{KechrisSofronidis2001}. That paper studies unitary and self-adjoint operators up to unitary equivalence.
+Kakutani determined in 1948 when two infinite product measures are equivalent \cite{Kakutani1948}. This is
+the source of the reduction of $E_{\ell^2}$ to $\equiv_m$ in Remark~\ref{rem:measure-equivalence}, for which
+Gao refers to the paper of Kechris and Sofronidis of 2001 \cite{KechrisSofronidis2001}. That paper studies
+unitary and self-adjoint operators up to unitary equivalence.
 
-Dougherty and Hjorth compared the relations $E_{\ell^p}$ in 1999 \cite{DoughertyHjorth1999}. Rosendal proved in
-2005 that $E_{K_\sigma}$, and hence $E_{\ell^\infty}$, is universal for the $K_\sigma$ relations
-\cite[Definition~18 and Proposition~19]{Rosendal2005}. The Lipschitz isomorphism of compact metric spaces is
-another complete $K_\sigma$ relation in that paper. Complete relations in this class were also studied by
-Louveau and Rosendal \cite{LouveauRosendal2005}. In 2009 Gao recorded as open whether $E_{\ell^\infty}$ is
-universal for all $F_\sigma$ relations \cite[Section~8.4]{Gao2009}. Theorem~\ref{thm:wang-no-upper-bound} gives a negative answer.
+Dougherty and Hjorth compared the relations $E_{\ell^p}$ in 1999 \cite{DoughertyHjorth1999}. Rosendal proved
+in 2005 that $E_{K_\sigma}$, and hence $E_{\ell^\infty}$, is universal for the $K_\sigma$ relations
+\cite[Definition~18 and Proposition~19]{Rosendal2005}. He starts from another universal relation in this
+class, which he attributes to Kechris and to Louveau and Rosendal \cite[Theorem~17]{Rosendal2005}; the paper
+of Louveau and Rosendal of the same year also describes one \cite[Proposition~2.2]{LouveauRosendal2005}. The
+Lipschitz isomorphism of compact metric spaces is another complete $K_\sigma$ relation in Rosendal's paper.
+In 2009 Gao recorded as open whether $E_{\ell^\infty}$ is universal for all $F_\sigma$ relations
+\cite[Section~8.4]{Gao2009}. Theorem~\ref{thm:wang-no-upper-bound} gives a negative answer.
 
-The relation $E_0^{\mathbb{N}}$ is written $E_3$ by Hjorth and Kechris. Up to an identification it is the relation
-of an ideal of sets of pairs of natural numbers, and Solecki proved in 1996 that it is reducible to the relation
-of every Polishable ideal that is not $F_\sigma$ \cite{Solecki1996}. Hjorth and Kechris announced in 1997 a
-dichotomy for the relations below it \cite{HjorthKechris1997}, and published the proof in 2001
-\cite{HjorthKechris2001}: such a relation is reducible to $E_0$ or bireducible with $E_0^{\mathbb{N}}$. The text
-follows Sections~8.4 and~8.5 of Gao's book \cite{Gao2009}.
+The relation $E_0^{\mathbb{N}}$ is written $E_3$ by Hjorth and Kechris. Up to an identification it is the
+relation of an ideal of sets of pairs of natural numbers, and Solecki proved in 1996 that it is reducible to
+the relation of every Polishable ideal that is not $F_\sigma$ \cite{Solecki1996}. Hjorth and Kechris
+announced in 1997 a dichotomy for the relations below it \cite{HjorthKechris1997}, and published the proof
+in 2001 \cite{HjorthKechris2001}: such a relation is reducible to $E_0$ or bireducible with
+$E_0^{\mathbb{N}}$. Theorem~\ref{thm:e0-power-not-sigma3} is contained in a theorem of Louveau of 1994 on
+the relations defined by filters \cite[Theorem~2]{Louveau1994}. The text follows Sections~8.4 and~8.5 of
+Gao's book \cite{Gao2009}.

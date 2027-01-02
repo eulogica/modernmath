@@ -33,7 +33,12 @@ $\operatorname{RO}(P)$ with the canonical map $e_P$ is the Boolean completion of
 
 \begin{definition}[Forcing equivalent]\label{def:forcing-equivalent}
 \uses{def:regular-cut, thm:regular-cuts-boolean}
-\source{\cite[Definition~IV.4.25 and Lemma~IV.4.26]{Kunen2011}}
+\origin{\cite[Definition~IV.4.25 and Lemma~IV.4.26, p.~278]{Kunen2011}, where $P$ and $Q$ have dense
+  embeddings into a third forcing notion, which is stated to be equivalent}
+\othername{\cite[Definition~IV.4.25, p.~278]{Kunen2011}: \emph{strongly forcing equivalent}}
+\othermeaning{\cite[p.~279]{Kunen2011}: in a weaker sense, two forcing notions are equivalent if
+  they give the same generic extensions, as a sum of isomorphic forcing notions and one of its terms
+  do}
 Two forcing notions $P$ and $Q$ are \emph{forcing equivalent} if the Boolean algebras $\operatorname{RO}(P)$ and
 $\operatorname{RO}(Q)$ are isomorphic.
 \end{definition}
@@ -65,7 +70,9 @@ $p\in P$ with $e(p)\leq\varphi^{-1}(c)$, that is, $\varphi(e(p))\leq c$.
 
 \begin{theorem}[Characterisations of forcing equivalence]\label{thm:forcing-equivalence-characterisations}
 \uses{def:forcing-equivalent, def:boolean-completion-map, def:forcing-dense-embedding}
-\source{\cite[Lemma~IV.4.26]{Kunen2011}}
+\otherhypotheses{\cite[p.~57]{Koppelberg1989} for two complete Boolean algebras with isomorphic
+  dense subsets, which are isomorphic}
+\source{\cite[Lemma~IV.4.26, p.~278]{Kunen2011}}
 Let $P$ and $Q$ be forcing notions. The following conditions are equivalent.
 \begin{enumerate}
 \item $P$ and $Q$ are forcing equivalent.
@@ -92,7 +99,12 @@ because $B\cong\operatorname{RO}(P)$ and $C\cong\operatorname{RO}(Q)$ by the sam
 
 \begin{proposition}[Examples of forcing equivalence]\label{prop:forcing-equivalence-examples}
 \uses{def:forcing-equivalent, def:boolean-completion-map, def:forcing-dense-embedding, prop:separative-quotient}
-\source{see also \cite[Lemma~IV.4.26]{Kunen2011}}
+\origin{\cite[Lemma~14.11 and Corollary~14.12, pp.~205--206]{Jech2003} for the separative quotient
+  of a partially ordered set in item (4), as a sketch: the Boolean completion of $P$ is obtained
+  from that of the quotient}
+\otherhypotheses{\cite[p.~56]{Koppelberg1989} for item (3), for a dense subset of a complete Boolean
+  algebra}
+\source{see also \cite[Lemma~IV.4.26, p.~278]{Kunen2011}}
 Let $P$ and $Q$ be forcing notions.
 \begin{enumerate}
 \item If there is a dense embedding $P\to Q$, then $P$ and $Q$ are forcing equivalent. In particular, isomorphic
@@ -127,7 +139,10 @@ stronger than $1$, $P$ is dense in $P\cup\{1\}$, and (1) applies.
 
 \begin{corollary}[Complete Boolean algebras as forcing notions]\label{cor:forcing-equivalence-boolean-algebras}
 \uses{def:forcing-equivalent, def:lattice, ex:forcing-notions}
-\source{see also \cite[Lemma~IV.4.26]{Kunen2011}}
+\origin{\cite[Theorems~4.13 and~4.14, pp.~56--57]{Koppelberg1989}, where a complete Boolean algebra
+  $B$ is the completion of $B\setminus\{0\}$; \cite[Theorem~14.10 and Corollary~14.12,
+  pp.~205--206]{Jech2003} for the last claim}
+\source{see also \cite[Lemma~IV.4.26, p.~278]{Kunen2011}}
 Let $B$ and $C$ be complete Boolean algebras in which $0\neq1$. The forcing notions $B\setminus\{0\}$ and
 $C\setminus\{0\}$ are forcing equivalent if and only if $B$ and $C$ are isomorphic. So every forcing notion is
 forcing equivalent to $B\setminus\{0\}$ for a complete Boolean algebra $B$, which is unique up to isomorphism.
@@ -144,6 +159,8 @@ Proposition~\ref{prop:forcing-equivalence-examples}(3).
 
 \begin{example}[Finite partial functions and open sets]\label{ex:forcing-equivalence-open-sets}
 \uses{thm:forcing-equivalence-characterisations, ex:regular-open-completion}
+\otherhypotheses{\cite[Example~14.3, p.~214]{Koppelberg1989} for items (1) and (2), an infinite set
+  $I$, and a set $J$ with at least two elements, as a sketch}
 Let $I$ and $J$ be sets with $J\neq\emptyset$, and give $J^I$ the product topology for the discrete topology on $J$.
 The following forcing notions are forcing equivalent, because each of them has the complete Boolean algebra of the
 regular open subsets of $J^I$ as a Boolean completion, by Example~\ref{ex:regular-open-completion}:
@@ -158,7 +175,9 @@ regular open subsets of $J^I$ as a Boolean completion, by Example~\ref{ex:regula
 
 \begin{theorem}[Induced isomorphisms]\label{thm:induced-completion-isomorphism}
 \uses{def:boolean-completion-map, def:forcing-dense-embedding, def:separative-forcing}
-\source{see also \cite[p.~221]{Jech2003}}
+\otherhypotheses{\cite[Theorem~4.14, pp.~56--57]{Koppelberg1989} for item (1) and two completions of
+  the same ordered set; the general case follows, since $e'\circ f$ makes $C$ a completion of $P$}
+\source{see also \cite[p.~221]{Jech2003}; \cite[\S3.3, p.~459]{Grigorieff1975}}
 Let $f\colon P\to Q$ be a dense embedding of forcing notions, and let $B$ with the map $e$ be a Boolean completion of
 $P$ and $C$ with the map $e'$ a Boolean completion of $Q$.
 \begin{enumerate}
@@ -193,7 +212,8 @@ Proposition~\ref{prop:boolean-completion-map-order}(4), and if $P$ is moreover p
 
 \begin{proposition}[Forcing notions with the two-element completion]\label{prop:trivial-forcing}
 \uses{def:forcing-notion, def:boolean-completion-map, def:forcing-equivalent}
-\source{see also \cite[p.~200]{Kunen2011}}
+\source{see also \cite[pp.~63--64]{Kunen1980}; \cite[p.~59]{Koppelberg1989};
+  \cite[p.~200]{Kunen2011}}
 Let $P$ be a forcing notion with a Boolean completion $B$. The following conditions are equivalent.
 \begin{enumerate}
 \item Any two conditions in $P$ are compatible.
@@ -224,6 +244,8 @@ set $\mathbb{N}$ in which larger numbers are stronger.
 
 \begin{theorem}[Chain conditions and Boolean completions]\label{thm:chain-conditions-completion}
 \uses{def:forcing-chain-conditions, def:boolean-completion-map, def:forcing-equivalent}
+\origin{\cite[proof of Theorem~II.3.2, p.~64]{Kunen1980} and \cite[proof of Theorem~III.4.7,
+  p.~199]{Kunen2011} for the countable chain condition in item (1), from $P$ to $B\setminus\{0\}$}
 Let $P$ be a forcing notion.
 \begin{enumerate}
 \item Let $P\to B$ be a completion map to a Boolean algebra $B$. Then $P$ satisfies the countable chain condition if and
@@ -247,7 +269,16 @@ four properties as $R$.
 
 \begin{definition}[Distributive law]\label{def:distributive-law}
 \uses{def:lattice, def:cardinality}
-\source{\cite[(7.28), p.~85]{Jech2003}; see also \cite[Problem~1, pp.~326--327]{ErdosTarski1943}}
+\earliest{\cite[Definition~14.1(b), p.~213]{Koppelberg1989}, for Boolean algebras and $\kappa$
+  factors, as $(\kappa,\infty)$-\emph{distributive}}
+\origin{\cite[(7.28), p.~85]{Jech2003}, for complete Boolean algebras and $\kappa$ factors, as
+  $\kappa$-\emph{distributive}}
+\othermeaning{\cite[Problem~1, pp.~326--327]{ErdosTarski1943}: an $\mathfrak{n}$-\emph{distributive}
+  Boolean algebra satisfies the law for fewer than $\mathfrak{n}$ factors with fewer than
+  $\mathfrak{n}$ terms each; \cite[Definition~1.1, p.~983]{Pierce1957}: in an
+  $\alpha$-\emph{distributive} one both bounds are at most $\alpha$; \cite[Definition~2.1,
+  p.~233]{SmithTarski1957}: an $(\alpha,\beta)$-\emph{distributive} one has $\alpha$ factors with
+  $\beta$ terms each}
 Let $B$ be a complete lattice and $\kappa$ a cardinal. $B$ satisfies the \emph{$<\kappa$-distributive law} if for every
 set $I$ with $|I|<\kappa$ and every family $(S_i)_{i\in I}$ of subsets of $B$
 \[
@@ -257,6 +288,14 @@ set $I$ with $|I|<\kappa$ and every family $(S_i)_{i\in I}$ of subsets of $B$
 
 \begin{proposition}[Basic facts on distributive laws]\label{prop:distributive-law-basic}
 \uses{def:distributive-law}
+\earliest{\cite[(11), pp.~41--42]{Hausdorff1914} for item (4)}
+\origin{\cite[Proposition~14.4, p.~214]{Koppelberg1989} for item (4), for an algebra of sets that
+  contains the unions and the intersections of fewer than $\mu$ of its elements, where $\mu$ is
+  larger than the numbers of factors and of terms}
+\otherhypotheses{for item (1) in a Boolean algebra, \cite[p.~233 and proof of Theorem~2.2,
+  p.~234]{SmithTarski1957}, \cite[Remark~14.2, p.~213]{Koppelberg1989}, and \cite[proof of
+  Lemma~7.16, pp.~85--86]{Jech2003}; for item (2), \cite[Theorem~2.3, pp.~234--235]{SmithTarski1957}
+  for a Boolean algebra, with bounds for the numbers of factors and of terms}
 \source{see also \cite[p.~49 and p.~122]{GivantHalmos2009}}
 Let $B$ be a complete lattice and $\kappa$ a cardinal.
 \begin{enumerate}
@@ -291,7 +330,13 @@ Choose $f(i)\in S_i$ with $x\in f(i)$. Then $x\in\bigcap_{i\in I}f(i)$. With (1)
 
 \begin{theorem}[Distributive forcing notions and the distributive law]\label{thm:distributive-law-completion}
 \uses{def:closed-distributive-forcing, def:distributive-law, def:boolean-completion-map, def:separative-forcing}
-\source{see also \cite[Lemma~7.16]{Jech2003}}
+\origin{\cite[Lemma~7.16, pp.~85--86]{Jech2003} for item (3), for each cardinal $\lambda<\kappa$:
+  the law for $\lambda$ factors, and the intersections of $\lambda$ sets}
+\otherhypotheses{\cite[Proposition~14.7, pp.~215--216]{Koppelberg1989} for item (1) and a dense
+  subset $P$ of $B$ that is $<\kappa$-closed; \cite[Proposition~3.2, p.~984]{Pierce1957} for item
+  (3), with at most $\alpha$ factors that have at most $\alpha$ terms each, and with common
+  refinements of coverings in the place of dense sets}
+\source{see also \cite[p.~228]{Jech2003}}
 Let $B$ be a Boolean completion of a forcing notion $P$, and let $\kappa$ be a cardinal.
 \begin{enumerate}
 \item If $P$ is $<\kappa$-distributive, then $B$ satisfies the $<\kappa$-distributive law.
@@ -361,24 +406,29 @@ Corollary~\ref{cor:distributive-forcing-equivalence}.
 
 The definition of forcing equivalence by isomorphic completions agrees with that in Kunen's book of 2011, where two
 forcing notions are called strongly forcing equivalent if both have dense embeddings into a third
-\cite[Definition~IV.4.25]{Kunen2011}. Kunen shows that this holds if and only if the completions are isomorphic, and that
-it follows from the existence of dense embeddings of a common forcing notion into both
-\cite[Lemma~IV.4.26]{Kunen2011}. Under the axiom $\diamondsuit$ the converse of the last implication fails for two dense
-subsets of a Suslin tree \cite[Exercise~IV.4.27]{Kunen2011}. There are also weaker notions of equivalence, which compare
-only the generic extensions \cite[p.~279]{Kunen2011}. That a forcing notion and its
-Boolean completion produce the same generic extensions is shown in Jech's book \cite[p.~206]{Jech2003}.
-Jech also extends the automorphisms of a separative forcing notion to its Boolean completion \cite[p.~221]{Jech2003}.
+\cite[Definition~IV.4.25]{Kunen2011}. Kunen states, as easy consequences of the definition of the completion, that this
+holds if and only if the completions are isomorphic, and that it follows from the existence of dense embeddings of a
+common forcing notion into both \cite[Lemma~IV.4.26]{Kunen2011}. Under the axiom $\diamondsuit$ the converse of the last
+implication fails for two dense subsets of a Suslin tree \cite[Exercise~IV.4.27]{Kunen2011}. There are also weaker
+notions of equivalence, which compare only the generic extensions \cite[p.~279]{Kunen2011}. In this weaker sense
+Kunen's book of 1980 treats the dense embeddings \cite[Theorem~VII.7.11, pp.~221--222]{Kunen1980}. That a forcing notion and
+its Boolean completion produce the same generic extensions is shown in Jech's book \cite[p.~206]{Jech2003}. Jech also
+extends the automorphisms of a separative forcing notion to its Boolean completion \cite[p.~221]{Jech2003}, which
+Grigorieff's paper of 1975 states for every ordered set \cite[\S3.3, p.~459]{Grigorieff1975}.
 
 Erd\H{o}s and Tarski introduced in 1943, in a problem about the representation of Boolean algebras by fields of sets,
 the distributive law for fewer than $\kappa$ factors, each of which is the supremum of fewer than $\kappa$ elements
-\cite[Problem~1, pp.~326--327]{ErdosTarski1943}, and Pierce credits the notion to them
-\cite[footnote~1]{Pierce1957}. In Definition~\ref{def:distributive-law}, as in Jech's book, the sets $S_i$ can be
-arbitrarily large, so the law is formally stronger. The law for any number of factors is called complete distributivity in the book of
-Givant and Halmos, where the algebra of all subsets of a set is an example \cite[p.~49 and p.~122]{GivantHalmos2009}.
-Pierce characterised the law for at most $\alpha$ factors with at most $\alpha$ terms each by common refinements of
-coverings of the unit element with at most $\alpha$ elements \cite[Proposition~3.2]{Pierce1957}. Jech proves that a complete Boolean algebra satisfies the law for $\kappa$ factors if
-and only if the intersection of any $\kappa$ open dense subsets is open and dense \cite[Lemma~7.16]{Jech2003}. This is
-Theorem~\ref{thm:distributive-law-completion}(3), up to the bound for the number of factors.
+\cite[Problem~1, pp.~326--327]{ErdosTarski1943}, and Pierce credits the notion to them \cite[footnote~1,
+p.~983]{Pierce1957}. Smith and Tarski studied in 1957 the law for $\alpha$ factors with $\beta$ terms each
+\cite[Definition~2.1, p.~233]{SmithTarski1957}. In Definition~\ref{def:distributive-law}, as in Jech's book, the sets
+$S_i$ can be arbitrarily large, so the law is formally stronger. For unions and intersections of sets, with any number
+of factors, the law is in Hausdorff's book of 1914 \cite[(11), pp.~41--42]{Hausdorff1914}. The law for any number of
+factors is called complete distributivity in the book of Givant and Halmos, where the algebra of all subsets of a set is
+an example \cite[p.~49 and p.~122]{GivantHalmos2009}. Pierce characterised the law for at most $\alpha$ factors with at
+most $\alpha$ terms each by common refinements of coverings of the unit element with at most $\alpha$ elements
+\cite[Proposition~3.2]{Pierce1957}. Jech proves that a complete Boolean algebra satisfies the law for $\kappa$ factors
+if and only if the intersection of any $\kappa$ open dense subsets is open and dense \cite[Lemma~7.16]{Jech2003}. This
+is Theorem~\ref{thm:distributive-law-completion}(3), up to the bound for the number of factors.
 
 % formalisation-note
 

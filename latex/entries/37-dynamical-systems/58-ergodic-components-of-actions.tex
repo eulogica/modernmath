@@ -389,8 +389,8 @@ everywhere is null or conull if and only if this holds for every set in $\mathca
 \uses{def:almost-invariant-sigma-algebra, def:ergodic-action, thm:infinite-product-measures, def:product-measure, def:lebesgue-space,
   def:conditional-expectation-random-variable, def:almost-everywhere}
 \otherhypotheses{\cite[Theorem~1, p.~249]{Kakutani1951} and \cite[pp.~298--301]{RyllNardzewski1954} for
-  measurable families of maps and scalar functions; \cite{Pitt1942} for finitely many maps, according to
-  \cite[pp.~1--2]{Yoshimoto2013}}
+  measurable families of maps and scalar functions; \cite[Theorem~8, pp.~342--343]{Pitt1942} for two bijective
+  maps, scalar functions, and the existence of the limit}
 Let a countable semigroup $S$ act on a probability space $(X,\mathcal{A},\mu)$ by maps that preserve $\mu$. Let $p$ be a probability measure
 on $S$ such that the set $\{s\in S:p(\{s\})>0\}$ generates $S$ as a semigroup or, if $S$ is a group, as a group, and let
 $P=\bigotimes_{n\in\mathbb{N}}p$ be the product measure on $\Omega=S^{\mathbb{N}}$. Let $V$ be a Banach space, and let $f\in L^1(\mu;V)$.
@@ -817,14 +817,18 @@ derivatives \cite[Theorem~1.5, pp.~497--498]{GreschonigSchmidt2000}. They sketch
 countable dense subgroup \cite[p.~496, and Proposition~5.1 and Theorem~5.2, pp.~511--512]{GreschonigSchmidt2000}. The proof of
 Theorem~\ref{thm:ergodic-decomposition-for-polish-groups} makes the same reduction.
 
-According to Yoshimoto, Pitt proved the first random ergodic theorem in 1942, for finitely many measure-preserving maps, and Ulam and von
-Neumann found it independently \cite[pp.~1--2]{Yoshimoto2013}. They announced it in 1945 in an abstract, and their proof was not published
-\cite[p.~247]{Kakutani1951}. We have seen neither the paper of Pitt \cite{Pitt1942} nor the abstract \cite{UlamvonNeumann1945}. Kakutani's
-paper of 1951 has a measurable family of bijective maps that preserve a probability measure, and a probability measure on the set of the
-parameters. It proves that for almost every sequence of parameters the averages of a function in $L^p$, with $p\geq1$, along the random
-products converge almost everywhere and in $L^p$ \cite[Theorem~1, p.~249]{Kakutani1951}. The proof applies the ergodic theorems to one map
-of a product space, which is the analogue of the map $T$ of Theorem~\ref{thm:invariant-sets-of-random-products} for sequences that are
-indexed by the integers \cite[pp.~248--250]{Kakutani1951}. The family is called ergodic if every measurable set that almost every map of the
+According to Yoshimoto, Pitt proved the first random ergodic theorem in 1942, and Ulam and von Neumann found it independently
+\cite[pp.~1--2]{Yoshimoto2013}. In Pitt's theorem one of two bijective maps that preserve a finite measure is applied at each step, and the
+choices are independent, with fixed probabilities. For almost every sequence of choices the averages of an integrable function converge
+almost everywhere, and also in $L^p$ if the function is in $L^p$ \cite[Theorem~8, pp.~342--343]{Pitt1942}; the theorem does not say what the
+limit is. Pitt adds that the proof applies, with trivial changes, to a random choice from a set of maps that carries a measure
+\cite[p.~342]{Pitt1942}. Ulam and von Neumann announced the theorem in 1945 in an abstract, which we have not seen
+\cite{UlamvonNeumann1945}, and their proof was not published \cite[p.~247]{Kakutani1951}. Kakutani's paper of 1951 has a measurable family
+of bijective maps that preserve a probability measure, and a probability measure on the set of the parameters. It proves that for almost
+every sequence of parameters the averages of a function in $L^p$, with $p\geq1$, along the random products converge almost everywhere and in
+$L^p$ \cite[Theorem~1, p.~249]{Kakutani1951}. The proof applies the ergodic theorems to one map of a product space, which is the analogue of
+the map $T$ of Theorem~\ref{thm:invariant-sets-of-random-products} for sequences that are indexed by the integers
+\cite[pp.~248--250]{Kakutani1951}. The family is called ergodic if every measurable set that almost every map of the
 family changes only by a null set is null or conull, and Kakutani proves that this holds if and only if the map of the product space is
 ergodic \cite[p.~250 and Theorem~3, p.~258]{Kakutani1951}.
 

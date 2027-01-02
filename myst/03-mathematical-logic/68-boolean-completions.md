@@ -655,14 +655,19 @@ Jech credits the existence of the completion of a Boolean algebra
 to $\mathfrak{a}''$, where $\mathfrak{a}'$ is the ideal of the elements that are disjoint from all
 elements of the ideal $\mathfrak{a}$. The normal ideals form a Boolean algebra with sums and
 products of arbitrary families, and the normal ideals of this new Boolean algebra are all principal
-(Theorem 29 of {cite}`Stone1936Representations`). In 1937 Stone showed that they correspond to the
-regular open sets of the space that represents the algebra (Theorem 5 of {cite}`Stone1937`). In the
-same year MacNeille extended to partially ordered sets the method by which Dedekind had constructed
-the real numbers from the rational numbers (p. 219 of {cite}`GivantHalmos2009`). He proved that the
-extension of a Boolean algebra by cuts is a complete Boolean algebra, and that every partially
-ordered set can be extended to a complete Boolean algebra (Theorems 11.13 and 13.19 of
-{cite}`MacNeille1937`). Givant and Halmos credit the existence of the completion of a Boolean
-algebra to MacNeille and, independently, to Tarski (p. 215 of {cite}`GivantHalmos2009`).
+(Theorem 29 of {cite}`Stone1936Representations`). The principal ideals of the given algebra form a
+subalgebra of the algebra of its normal ideals, and this subalgebra is isomorphic to the given
+algebra (Theorem 31 of {cite}`Stone1936Representations`). In 1937 Stone showed that the normal
+ideals correspond to the regular open sets of the space that represents the algebra (Theorem 5 of
+{cite}`Stone1937`). In the same year MacNeille extended to partially ordered sets the method by
+which Dedekind had constructed the real numbers from the rational numbers (p. 219 of
+{cite}`GivantHalmos2009`). He proved that the extension of a Boolean algebra by cuts is a complete
+Boolean algebra, and that every partially ordered set can be extended to a complete Boolean algebra
+(Theorems 11.13 and 13.19 of {cite}`MacNeille1937`). Givant and Halmos credit the existence of the
+completion of a Boolean algebra to MacNeille and, independently, to Tarski (p. 215 of
+{cite}`GivantHalmos2009`). Sikorski proved in 1950 that the minimal extensions of a Boolean algebra
+are the complete Boolean algebras that contain a copy of it as a dense subalgebra, and that they are
+all isomorphic; for this he refers to MacNeille (Theorem 3.6, p. 36 of {cite}`Sikorski1950`).
 
 Complete Boolean algebras came into the theory of forcing after Solovay had observed that the
 forcing relation can be viewed as an assignment of Boolean values to formulas. The Boolean-valued
@@ -675,13 +680,29 @@ algebras and for separative partially ordered sets (Theorems 7.13 and 14.10 of {
 the general case follows there by way of the separative quotient (Lemma 14.11 and Corollary 14.12 of
 {cite}`Jech2003`). Kunen uses the regular open sets of the topology in which the open sets are the
 lower sets of the forcing notion (Lemma II.3.3 of {cite}`Kunen1980`; Lemma III.4.8 of
-{cite}`Kunen2011`). By {prf:ref}`prop-pseudocomplement-lower-sets` these are the same sets. Both
-authors define separative forcing notions for partially ordered sets only (Definition 14.8 of
-{cite}`Jech2003`; Definition III.4.10 of {cite}`Kunen2011`). For the completion of a Boolean
-algebra, Givant and Halmos credit to Tarski the theorem that it is atomic if and only if the given
-algebra is atomic (Chapter 25, Exercise 3 of {cite}`GivantHalmos2009`). Erdős and Tarski studied the
-cardinalities of the sets of pairwise disjoint elements of a Boolean algebra in 1943
-{cite:p}`ErdosTarski1943`.
+{cite}`Kunen2011`). By {prf:ref}`prop-pseudocomplement-lower-sets` these are the same sets.
+Grigorieff's paper of 1975 recalls, without proofs, that the separative ordered sets are those that
+are isomorphic to a dense subset of a complete Boolean algebra, which is unique up to isomorphism
+and can be taken to consist of the regular open sets, and it contains the separative quotient (§2.2,
+p. 453 of {cite}`Grigorieff1975`). Koppelberg proves the existence of the completion, also by
+regular open sets, and its uniqueness for all partially ordered sets (Theorems 4.13 and 4.14 of
+{cite}`Koppelberg1989`). Jech and Kunen define separative forcing notions for partially ordered sets
+only (Definition 14.8 of {cite}`Jech2003`; Definition III.4.10 of {cite}`Kunen2011`). Fremlin works
+with preordered sets, as this page does; his book contains the separative preordered sets and the
+isomorphism of {prf:ref}`thm-boolean-completion-unique`(2) (511B(k), p. 14, and 514S, p. 47 of
+{cite}`Fremlin2008`).
+
+The atoms of a Boolean algebra are in Peirce's paper of 1880, where an individual is a term that is
+not $0$ and that contains no term smaller than itself but $0$ (p. 43 of {cite}`Peirce1880`).
+Schröder uses the same word in his lectures of 1891, and proves that Peirce's definition is equivalent
+to two others (§47, pp. 320–328 of {cite}`Schroeder1891`). Tarski's paper of 1935 refers to
+Schröder, speaks of atom elements, and proves that a complete Boolean algebra is atomic if and only
+if every element is the sum of the atoms below it (pp. 191–194 of {cite}`Tarski1935Boole`). For the
+completion of a Boolean algebra, Givant and Halmos credit to Tarski the theorem that it is atomic if
+and only if the given algebra is atomic (Chapter 25, Exercise 3 of {cite}`GivantHalmos2009`). Erdős
+and Tarski studied in 1943 the cardinalities of the sets of pairwise disjoint elements of a
+partially ordered set, which are the antichains of this page (pp. 316–317 of
+{cite}`ErdosTarski1943`).
 
 % formalisation-note
 
