@@ -586,6 +586,13 @@ the dual of the exterior algebra (Section 2, (2.2), p. 69 of {cite}`Koszul1950`)
 multiplication (Section 2, p. 71 of {cite}`Koszul1950`). He obtains the formula in {prf:ref}`prop-contraction-of-alternating-maps`(3)
 from the expansion of a determinant, and he concludes that the contraction with a vector is an antiderivation (Section 2, p. 72 of {cite}`Koszul1950`).
 
+In a textbook of 1971, Warner works with finite-dimensional real vector spaces. Two identifications of the exterior algebra of the dual
+space with the alternating forms give two products of a form of $p$ variables and a form of $q$ variables. One is the sum over the shuffles
+in {prf:ref}`def-product-of-alternating-maps`, and the other one is the sum over all permutations, divided by $(p+q)!$
+(2.10(b), p. 60 of {cite}`Warner1971`). The book uses only the first one, because it avoids such factors. The contraction is again defined as the
+transpose of a multiplication, and the proof that the contraction with a vector is an antiderivation uses the expansion of a determinant
+(2.11 and Proposition 2.12, pp. 61–62 of {cite}`Warner1971`).
+
 Loomis and Sternberg treat multilinear forms on finite-dimensional real vector spaces. They divide the alternatisation of a form of $n$
 variables by $n!$, which gives a projection $\Omega$ onto the alternating forms (Chapter 7, Theorem 5.1, p. 310 of {cite}`LoomisSternberg1990`),
 and they find a basis of the space of the alternating forms (Chapter 7, Theorem 5.2 with its proof, p. 311 of {cite}`LoomisSternberg1990`). They

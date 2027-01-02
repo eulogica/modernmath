@@ -70,7 +70,7 @@ $y_0,\dots,y_n$ there is exactly one spline of degree $k$ on $[a,b]$ with these 
 \subsection{Cubic splines}\label{sec:cubic-splines}
 
 \begin{definition}[Interpolating cubic splines]\label{def:cubic-spline-interpolant}
-\origin{\cite[pp.~166--171, and Problem~38, p.~192]{Atkinson1989} and \cite[Section~18.3]{Powell1981} (for items (1), (2), and (4))}
+\origin{\cite[pp.~53--56]{deBoor1978}, \cite[pp.~166--171, and Problem~38, p.~192]{Atkinson1989}, and \cite[Section~18.3]{Powell1981} (for items (1), (2), and (4))}
 Let $y_0,\dots,y_n$ be real numbers. A \emph{cubic spline with the nodes} $x_0,\dots,x_n$ is a function $s\colon[a,b]\to\mathbb{R}$ of class $C^2$ that is equal to a polynomial of degree at most $3$ on every interval $[x_i,x_{i+1}]$. It
 \emph{interpolates} the values $y_i$ if $s(x_i)=y_i$ for $0\le i\le n$. An interpolating cubic spline is called
 \begin{enumerate}
@@ -83,7 +83,7 @@ Let $y_0,\dots,y_n$ be real numbers. A \emph{cubic spline with the nodes} $x_0,\
 
 \begin{proposition}[Slopes of a cubic spline]\label{prop:cubic-spline-slopes}
 \uses{def:cubic-spline-interpolant, ex:cubic-hermite-interpolation}
-\origin{\cite[(18.11), p.~216]{Powell1981} (for the equations in (2))}
+\origin{\cite[Chapter~IV, (9), p.~54]{deBoor1978} and \cite[(18.11), p.~216]{Powell1981} (for the equations in (2))}
 Let $y_0,\dots,y_n$ and $\sigma_0,\dots,\sigma_n$ be real numbers. Let $u\colon[a,b]\to\mathbb{R}$ be the function of class $C^1$ that is a polynomial of degree at most $3$ on every interval $[x_i,x_{i+1}]$, with $u(x_i)=y_i$ and $u'(x_i)=\sigma_i$ for all $i$. Let
 $q_i=\frac1{h_{i-1}}+\frac1{h_i}$ for $1\le i\le n-1$.
 \begin{enumerate}
@@ -115,7 +115,7 @@ This gives~(2). For~(3) let $|e_i|$ be the maximum. If $1\le i\le n-1$, then $2q
 
 \begin{theorem}[Existence and uniqueness of interpolating cubic splines]\label{thm:cubic-spline-interpolation}
 \uses{def:cubic-spline-interpolant}
-\origin{\cite[pp.~167--171, and Problem~38, p.~192]{Atkinson1989} and \cite[Sections~18.2 and~18.3]{Powell1981} (for items (1), (2), and (4))}
+\origin{\cite[pp.~53--54]{deBoor1978} (for item (1)); \cite[pp.~167--171, and Problem~38, p.~192]{Atkinson1989} and \cite[Sections~18.2 and~18.3]{Powell1981} (for items (1), (2), and (4))}
 Let $y_0,\dots,y_n$ be real numbers.
 \begin{enumerate}
 \item For all $\alpha,\beta\in\mathbb{R}$ there is exactly one complete cubic spline with the slopes $\alpha$ and $\beta$ that interpolates the values $y_i$.
@@ -174,7 +174,7 @@ recurrence needs $m-1$ multiplications and $m-1$ subtractions.
 
 \begin{theorem}[Minimal property of cubic splines]\label{thm:cubic-spline-minimal-property}
 \uses{def:cubic-spline-interpolant}
-\origin{\cite[(3.7.25)--(3.7.27), p.~170]{Atkinson1989} (item (1), for complete splines); \cite[Theorem~23.2, p.~287]{Powell1981} (item (1), for natural splines)}
+\origin{\cite[Theorem~V.1 with Corollaries~1 and~2, pp.~66--67]{deBoor1978} (both items, for complete splines); \cite[(3.7.25)--(3.7.27), p.~170]{Atkinson1989} (item (1), for complete splines); \cite[Theorem~23.2, p.~287]{Powell1981} (item (1), for natural splines)}
 Let $f\colon[a,b]\to\mathbb{R}$ be of class $C^2$, and let $s$ be a cubic spline with the nodes $x_0,\dots,x_n$ that interpolates the values $f(x_i)$. Suppose that $s$ is complete with the slopes $f'(a)$ and $f'(b)$, or that $s$ is natural, or that $s$ is periodic and
 $f'(a)=f'(b)$.
 \begin{enumerate}
@@ -413,12 +413,16 @@ because $f(x)=\frac1{2i}\bigl(\frac1{x-i}-\frac1{x+i}\bigr)$ implies $|f^{(4)}(x
 \history
 
 The conditions for interpolation in Theorem~\ref{thm:schoenberg-whitney} are due to Schoenberg and Whitney, according to Powell \cite[p.~322]{Powell1981}, \cite{SchoenbergWhitney1953}. Powell proves the theorem for simple knots \cite[Theorem~19.4]{Powell1981}, and a draft of a book by Lyche and Mørken has a proof
-for knots with multiplicities \cite[Theorem~10.6]{LycheMorken2026}.
+for knots with multiplicities \cite[Theorem~10.6]{LycheMorken2026}. De Boor states it for knots with multiplicities, refers to a paper of 1976 for an elementary proof, and remarks that the original theorem is about truncated powers and not about
+B-splines \cite[Theorem~XIII.1, p.~200]{deBoor1978}.
 
-The minimal property of the cubic splines is due to Holladay, and Schoenberg generalised it to natural splines of higher degree, according to Powell \cite[p.~323]{Powell1981}, \cite{Holladay1957}. The books of Atkinson and Powell have proofs
-\cite[p.~170]{Atkinson1989}, \cite[Section~23.2]{Powell1981}.
+The minimal property of the cubic splines is due to Holladay, and Schoenberg generalised it to natural splines of higher degree, according to Powell \cite[p.~323]{Powell1981}, \cite{Holladay1957}. The books of de Boor, Atkinson, and Powell have proofs
+\cite[pp.~64--67]{deBoor1978}, \cite[p.~170]{Atkinson1989}, \cite[Section~23.2]{Powell1981}. De Boor also proves that the second derivative of the complete spline is the best approximation of $f''$ in the mean square by continuous functions that are
+linear between the nodes, which is part~(2) of Theorem~\ref{thm:cubic-spline-minimal-property} \cite[Corollary~2, p.~67]{deBoor1978}.
 
-Atkinson states the error bound with the constant $\frac5{384}$, and further bounds for the derivatives, and refers to a book of de Boor of 1978 for proofs \cite[Theorem~3.4]{Atkinson1989}. For equal distances the constant was found by Hall and by Schultz, according to Powell, who also computes the
+Atkinson states the error bound with the constant $\frac5{384}$, and further bounds for the derivatives, and refers to a book of de Boor of 1978 for proofs \cite[Theorem~3.4]{Atkinson1989}. That book proves the bound with $\frac1{16}$ in place of $\frac5{384}$. It attributes
+the constant $\frac5{384}$ to a paper of Hall of 1968, and the proof that this constant is the best possible one to a paper of Hall and Meyer of 1976, and it has the proof of the bound as an exercise with hints
+\cite[Corollary~3 and~(6), p.~68, and Problem~2, p.~70]{deBoor1978}. For equal distances the constant was found by Hall and by Schultz, according to Powell, who also computes the
 spline for the nodes at the integers and its norm \cite[p.~323 and pp.~216--218]{Powell1981}. According to Powell, Marsden showed that the interpolation operator of cubic splines is unbounded
 for unevenly spaced points \cite[p.~321]{Powell1981}. The bound of Theorem~\ref{thm:cubic-spline-convergence} depends on the ratio $\rho$ of the distances.
 

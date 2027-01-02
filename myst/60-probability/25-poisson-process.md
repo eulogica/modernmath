@@ -643,7 +643,10 @@ increments follow Billingsley (Section 23 of {cite}`Billingsley1995`) and Durret
 {prf:ref}`thm-poisson-process-from-waiting-times`(1), from which this page derives both the independence of the increments and the uniform
 distribution of the jump times, shortens these proofs. Kallenberg obtains the exponential waiting times from the general theory of Markov
 processes with jumps (Theorem 13.6, pp. 281–282 of {cite}`Kallenberg2021`), and Last and Penrose treat Poisson processes on general spaces
-from the beginning {cite:p}`LastPenrose2018`.
+from the beginning {cite:p}`LastPenrose2018`. Shreve, in a book on mathematical finance, takes the exponential waiting times as the
+definition, and gives an outline of the proof that the increments are independent and have Poisson distributions (Section 11.2, pp. 463–466
+of {cite}`Shreve2004`). The martingales in {prf:ref}`prop-martingales-of-poisson-processes`(2) with a real number $z>0$ serve there as
+densities for a change of measure, which changes the rate of the process (Section 11.6.1, pp. 493–494 of {cite}`Shreve2004`).
 
 % formalisation-note
 

@@ -60,7 +60,8 @@ All truncated powers whose knots lie to the left of a point contribute to the va
 \subsection{B-splines}\label{sec:b-splines-definition}
 
 \begin{definition}[B-splines]\label{def:b-spline}
-\origin{\cite[(2.1) and~(2.4)]{deBoor1993}; \cite[Section~VIII.2, pp.~205--206]{Buss2003}}
+\origin{\cite[Definition~IX.1, p.~108, and Chapter~X, (4) and~(5), p.~131]{deBoor1978} (by divided differences, with a proof of the
+  recurrence); \cite[(2.1) and~(2.4)]{deBoor1993}; \cite[Section~VIII.2, pp.~205--206]{Buss2003}}
 A \emph{knot sequence} is a family $t=(t_i)_{i\in\mathbb{Z}}$ of real numbers with $t_i\le t_{i+1}$ for all $i$, with $t_i\to\infty$ as $i\to\infty$, and with $t_i\to-\infty$ as $i\to-\infty$. The \emph{B-splines} for $t$ are the functions
 $N_{i,k}\colon\mathbb{R}\to\mathbb{R}$, for $i\in\mathbb{Z}$ and $k\ge0$, that are defined by $N_{i,0}(x)=1$ if $t_i\le x<t_{i+1}$, $N_{i,0}(x)=0$ otherwise, and
 \[
@@ -139,7 +140,7 @@ We compare the coefficients of $y^k$ and of $y^{k-1}$ in Theorem~\ref{thm:marsde
 
 \begin{theorem}[Curry--Schoenberg theorem]\label{thm:curry-schoenberg}
 \uses{def:b-spline, def:spline}
-\origin{\cite[Theorems~5 and~6]{deBoor1993}; \cite[Theorem~19.2]{Powell1981} (for simple knots)}
+\origin{\cite[Theorem~IX.1, pp.~113--117]{deBoor1978}; \cite[Theorems~5 and~6]{deBoor1993}; \cite[Theorem~19.2]{Powell1981} (for simple knots)}
 Let $n\ge k$, and let $t_0\le t_1\le\dots\le t_{n+k+1}$ be real numbers with
 \[
 a=t_k<t_{k+1},\qquad t_n<t_{n+1}=b,
@@ -223,7 +224,7 @@ Corollary~\ref{cor:b-spline-partition-of-unity}. The claim follows from Theorem~
 
 \begin{theorem}[B-splines as divided differences and as kernels]\label{thm:b-splines-as-divided-differences}
 \uses{def:b-spline, def:divided-difference}
-\origin{\cite[(5.8)]{deBoor1993} (item (1)); \cite[(19.31), p.~236, and Theorem~22.3]{Powell1981} (for different knots); \cite[(46)--(48), p.~62]{deBoor2005} (item (2))}
+\origin{\cite[p.~108 and pp.~130--131]{deBoor1978} and \cite[(5.8)]{deBoor1993} (item (1)); \cite[(19.31), p.~236, and Theorem~22.3]{Powell1981} (for different knots); \cite[(46)--(48), p.~62]{deBoor2005} (item (2))}
 Let $\alpha=t_i$ and $\beta=t_{i+k+1}$ be the first and the last knot of $N_{i,k}$, and let $\alpha<\beta$.
 \begin{enumerate}
 \item For $x\in\mathbb{R}$ let $g_x(y)=(y-x)^k$ if $y>x$, and $g_x(y)=0$ if $y\le x$. If $x$ is not one of the numbers $t_i,\dots,t_{i+k+1}$, then
@@ -310,7 +311,7 @@ $(\beta-z)\,g[U\setminus\alpha]=\frac{\beta-z}{\beta-t_{i+1}}N'_{i+1,k}(x)=(1-\o
 \end{proof}
 
 \begin{definition}[Number of sign changes]\label{def:number-of-sign-changes}
-\origin{\cite[Section~13]{deBoor1993}}
+\origin{\cite[p.~157]{deBoor1978}; \cite[Section~13]{deBoor1993}}
 For real numbers $v_1,\dots,v_r$ let $S^-(v_1,\dots,v_r)$ be the number of the pairs of neighbours with different signs in the sequence that remains if all zeros are left out. For a family $(c_i)$ whose index set is a set of integers, and for a function
 $s\colon X\to\mathbb{R}$ on a set $X\subseteq\mathbb{R}$, let $S^-(c)$ and $S^-(s)$ be the suprema of the numbers $S^-(c_{i_1},\dots,c_{i_r})$ with $i_1<\dots<i_r$ and of the numbers $S^-(s(x_1),\dots,s(x_r))$ with $x_1<\dots<x_r$ in $X$. They
 are integers or $\infty$, and they are called the \emph{number of sign changes} of $c$ and of $s$.
@@ -402,7 +403,9 @@ The basis theorem is in a paper of Curry and Schoenberg of 1966, according to Po
 \cite[pp.~322--323]{Powell1981}, \cite{CurrySchoenberg1966}. De Boor's survey of divided differences names earlier papers of Popoviciu, Tchakaloff, and Favard of the years 1933 to 1940 in which these kernels appear
 \cite[p.~62]{deBoor2005}. The letter B stands for ``basis'', according to Agoston, who refers to Schoenberg \cite[p.~408]{Agoston2005}.
 
-The recurrence was proposed for computations by de Boor and by Cox in papers of 1972 \cite[p.~322]{Powell1981}, \cite{deBoor1972}, \cite{Cox1972}. In an article of 1993 de Boor takes it as the definition, and he deduces the other
+The recurrence was proposed for computations by de Boor and by Cox in papers of 1972 \cite[p.~322]{Powell1981}, \cite{deBoor1972}, \cite{Cox1972}. In a book of 1978 de Boor defines the B-splines by divided differences, deduces the recurrence from the
+Leibniz rule, and remarks that it could also serve as the definition \cite[p.~108 and pp.~130--131]{deBoor1978}. The book proves the basis theorem for knots with multiplicities \cite[Theorem~IX.1, pp.~113--117]{deBoor1978}, and it states the bound for the
+sign changes with references for the proof \cite[Corollary~XI.4, p.~157]{deBoor1978}. In an article of 1993 de Boor takes it as the definition, and he deduces the other
 properties from an identity of Marsden \cite[Sections~2 to~6]{deBoor1993}, \cite{Marsden1970}. With divided differences as the definition, the recurrence follows from the Leibniz rule, as in an exercise of Powell's book \cite[Exercise~19.7]{Powell1981}. The books of
 Powell, of Buss, and of Agoston have the theory with proofs or as a tool for computer graphics \cite[Chapters~19 to~22]{Powell1981}, \cite[Chapter~VIII]{Buss2003}, \cite[Section~11.5]{Agoston2005}.
 

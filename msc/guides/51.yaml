@@ -100,13 +100,18 @@
       [General topology](54-XX).
 51Gxx:
   title: Ordered geometries (ordered incidence structures, etc.)
-  topics: MSC2020 subjects
+  topics: betweenness, sides of a subspace, and Pasch's axiom
   description: >-
-    Ordered geometries and ordered incidence structures: the sub-area 51Gxx of MSC2020 and its
-    subjects.
+    Ordered geometry: points between two points, the two sides of an affine subspace, and
+    Pasch's axiom on lines that cross a triangle.
   about:
     - >-
-      This sub-area is for ordered geometries and ordered incidence structures.
+      In an affine space over an ordered field one can say that a point is
+      [between](51-geometry/23-betweenness-and-sides-of-subspaces) two others. A line in
+      a plane then has two sides. By Pasch's axiom, a line that enters a triangle through one side
+      and avoids the vertices leaves it through another side.
+    - >-
+      This sub-area is also for other ordered incidence structures.
 51Hxx:
   title: Topological geometry
   topics: MSC2020 subjects
@@ -157,7 +162,10 @@
       of [triangles](51-geometry/14-euclidean-triangles) with the laws of cosines and sines,
       [circles and spheres](51-geometry/15-euclidean-spheres), the
       [centres of a triangle](51-geometry/16-triangle-centres) with the Euler line, and
-      [inversion](51-geometry/17-inversion-ptolemy) with Ptolemy's theorem.
+      [inversion](51-geometry/17-inversion-ptolemy) with Ptolemy's theorem. The
+      [volume of a simplex](51-geometry/24-volumes-of-simplices-and-tangent-spheres) is
+      computed from a height and the opposite facet, or from the lengths of the edges, as in
+      Heron's formula for triangles.
     - >-
       The pages about the [hyperbolic plane](51-geometry/01-hyperbolic-plane) use the upper
       half-plane, whose [isometries](51-geometry/02-isometries-hyperbolic-plane) are Möbius
@@ -187,6 +195,9 @@
         - entry: 51-geometry/17-inversion-ptolemy
           text: Inversion
           about: Ptolemy's theorem.
+        - entry: 51-geometry/24-volumes-of-simplices-and-tangent-spheres
+          text: Volumes of simplices
+          about: Heron's formula, and the inscribed and exscribed spheres.
     - heading: The hyperbolic plane
       entries:
         - entry: 51-geometry/01-hyperbolic-plane

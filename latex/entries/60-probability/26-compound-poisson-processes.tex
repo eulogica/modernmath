@@ -144,6 +144,8 @@ the increments over successive intervals. So it determines the finite-dimensiona
 \begin{proposition}[Moments and martingales]\label{prop:martingales-of-compound-poisson-processes}
 \uses{def:compound-poisson-process, def:martingale, def:variance-covariance, thm:increments-of-compound-poisson-processes}
 \source{\cite[Theorem~3.7.3, pp.~177--178]{Durrett2019} (the mean and the variance)}
+\otherhypotheses{\cite[p.~469 and Theorem~11.3.1, p.~470]{Shreve2004} for item (1), and \cite[(11.3.2), pp.~470--471]{Shreve2004} for the
+  formula in item (3), both for real jumps}
 Let $X$ be a compound Poisson process with the rate $\lambda$ and the jump distribution $\nu$, and let $(\mathcal{F}_t)$ be the filtration
 of Theorem~\ref{thm:increments-of-compound-poisson-processes}. Let $u\in\mathbb{R}^d$.
 \begin{enumerate}
@@ -524,6 +526,8 @@ is the meaning of the Lévy measure.
 \uses{def:compound-poisson-process, thm:characterisation-of-compound-poisson-processes}
 \source{\cite[Theorem~5.2, p.~39]{LastPenrose2018} (for the random measure of the jumps); see also \cite[Theorem~5.8 and Corollary~5.9,
   pp.~43--44]{LastPenrose2018} (for marks with countably many values, and for the thinning)}
+\otherhypotheses{\cite[Theorem~11.3.3 and Corollary~11.3.4, pp.~471--473]{Shreve2004} for real jumps with finitely many heights, with an
+  outline of the proof}
 Let $X$ be a compound Poisson process with the Lévy measure $\Pi$, and let $B_1,B_2,\dots$ be a finite or infinite sequence of disjoint
 Borel sets with the union $\mathbb{R}^d_*$. Let $X^i_t$ be the sum of the heights of those jumps of $X$ in $(0,t]$ whose heights lie in
 $B_i$. Then, up to null sets, $X^1,X^2,\dots$ are independent compound Poisson processes, the Lévy measure of $X^i$ is
@@ -643,7 +647,10 @@ The formula for the characteristic function and the uniqueness of the Lévy meas
 measure \cite[Lemma~7.1, pp.~147--148]{Kallenberg2021}. He derives the characterisation by stationary independent increments from the theory
 of Markov processes with jumps \cite[Corollary~13.8, p.~283]{Kallenberg2021}. The proof on this page is direct: it observes the process at
 the multiples of $2^{-n}$. Durrett computes the mean and the variance and gives the compound Poisson distributions as an example of
-infinitely divisible distributions \cite[Theorem~3.7.3, pp.~177--178, and Example~3.9.5, p.~194]{Durrett2019}. The part on random measures
+infinitely divisible distributions \cite[Theorem~3.7.3, pp.~177--178, and Example~3.9.5, p.~194]{Durrett2019}. Shreve studies the processes
+with real jumps as models for prices, proves that the process is a martingale after its mean is subtracted, and computes the
+moment-generating function. The book uses this function to outline a proof that a process with finitely many heights of jumps splits into
+independent Poisson processes, one for each height \cite[Section~11.3, pp.~468--473]{Shreve2004}. The part on random measures
 follows Last and Penrose \cite[Chapters~3 and~5]{LastPenrose2018}. They use the name compound Poisson process in a wider sense, for random
 measures on general spaces \cite[p.~153]{LastPenrose2018}.
 

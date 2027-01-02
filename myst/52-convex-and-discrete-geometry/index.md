@@ -17,16 +17,17 @@ in it. Permanent tags assigned in this area begin with W.
   ambient vector space, systems of linear inequalities with Farkas's lemma, convex
   functions of several variables with their gradients, the Brunn–Minkowski inequality,
   convex cones with their dual cones, faces, and tensor products, strictly convex sets and
-  norms, convex bodies with the Hausdorff distance, ample sets, and the affine minorants
-  and conjugates of convex functions.
+  norms, convex bodies with the Hausdorff distance, ample sets, the affine minorants
+  and conjugates of convex functions, quasiconvex functions with Sion's minimax theorem,
+  and convex spaces with a metric.
 * [52Bxx Polytopes and polyhedra](https://modernmath.com/msc/52Bxx/): polyhedra and
   polytopes with their faces, vertices, and facets. The sub-area is also for symmetries and
   diagrams, lattice polytopes, shellability, dissections and valuations, and isoperimetric
   problems.
 * [52Cxx Discrete geometry](https://modernmath.com/msc/52Cxx/): characters of lattices and
   the small vectors that represent them, and metrics that are adapted to an integral
-  lattice; and convexly independent points, with the Erdős–Szekeres theorem on convex
-  polygons.
+  lattice; convexly independent points, with the Erdős–Szekeres theorem on convex
+  polygons; and unit-distance embeddings of graphs.
 
 The extreme points of compact convex sets in topological
 vector spaces are on [](#sec-extreme-points). The minimisation of functions on convex sets

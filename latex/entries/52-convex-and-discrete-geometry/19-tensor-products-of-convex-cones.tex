@@ -38,7 +38,7 @@ C\otimes_{\max}D=\{z\in V\otimes W:(f\otimes g)(z)\ge0\text{ for all }f\in C^*\t
 
 \begin{proposition}[Cones between the two tensor products]\label{prop:minimal-and-maximal-tensor-product}
 \uses{def:tensor-products-of-convex-cones, def:conical-hull}
-\origin{\cite[Theorem~3.3 and Corollary~3.4, p.~196]{Barker1976} (for the inclusion in item (1) and closed, salient, and generating cones in spaces of finite dimension over $\mathbb{R}$; the computation is the same for all cones)}
+\otherhypotheses{\cite[Theorem~3.3 and Corollary~3.4, p.~196]{Barker1976} for the inclusion in item (1) and closed, salient, and generating cones in spaces of finite dimension over $\mathbb{R}$}
 \begin{enumerate}
 \item The set $C\otimes_{\min}D$ is the conical hull of $\{x\otimes y:x\in C,\ y\in D\}$, the set $C\otimes_{\max}D$ is a convex cone, and $C\otimes_{\min}D\subseteq C\otimes_{\max}D$.
 \item A convex cone $P$ in $V\otimes W$ satisfies $C\otimes_{\min}D\subseteq P\subseteq C\otimes_{\max}D$ if and only if $x\otimes y\in P$ for all $x\in C$ and $y\in D$, and $(f\otimes g)(z)\ge0$ for all $f\in C^*$, $g\in D^*$, and $z\in P$.
@@ -61,7 +61,7 @@ since $f(x)g(y)\ge0$ for $f\in C^*$ and $g\in D^*$, and so it contains $C\otimes
 
 \begin{proposition}[Tensor products of maps between cones]\label{prop:tensor-products-of-positive-maps}
 \uses{def:tensor-products-of-convex-cones, prop:tensor-product-of-maps}
-\origin{\cite[Proposition~3.2(a) and~(b), p.~24]{vanDobbenDeBruyn2022} (for the minimal tensor product and $K=\mathbb{R}$)}
+\otherhypotheses{\cite[Proposition~3.2(a) and~(b), p.~24]{vanDobbenDeBruyn2022} for the minimal tensor product and $K=\mathbb{R}$}
 Let $C'$ and $D'$ be convex cones in vector spaces $V'$ and $W'$ over $K$, and let $S\colon V\to V'$ and $T\colon W\to W'$ be linear maps with $S(C)\subseteq C'$ and $T(D)\subseteq D'$. Then
 \[
 (S\otimes T)(C\otimes_{\min}D)\subseteq C'\otimes_{\min}D',\qquad(S\otimes T)(C\otimes_{\max}D)\subseteq C'\otimes_{\max}D'.
@@ -80,7 +80,8 @@ Let $V$ and $W$ have finite dimension. By Proposition~\ref{prop:dual-of-tensor-p
 
 \begin{proposition}[Duality of the two tensor products]\label{prop:duality-of-tensor-products-of-cones}
 \uses{def:tensor-products-of-convex-cones, def:dual-cone, prop:dual-of-tensor-product}
-\origin{\cite[Section~2.2]{AubrunLamiPalazuelosPlavala2021} (for closed, salient, and generating cones over $\mathbb{R}$); \cite[Theorem~1, pp.~281--282]{Tam1977} (for item (3), closed, salient, and generating cones, and $D=C^*$, where the closure is not needed); \cite[Corollary~6.13(b), pp.~67--68]{vanDobbenDeBruyn2022} (for item (3), where the closure is not needed)}
+\origin{\cite[Corollary~6.13(b), pp.~67--68]{vanDobbenDeBruyn2022} (for item (3), where the closure is not needed)}
+\otherhypotheses{\cite[Section~2.2]{AubrunLamiPalazuelosPlavala2021} for closed, salient, and generating cones over $\mathbb{R}$; \cite[Theorem~1, pp.~281--282]{Tam1977} for item (3), closed, salient, and generating cones, and $D=C^*$, where the closure is not needed}
 Let $V$ and $W$ have finite dimension.
 \begin{enumerate}
 \item We have $C\otimes_{\max}D=(C^*\otimes_{\min}D^*)^*$.
@@ -125,7 +126,7 @@ $g(u_z(f))=(f\otimes g)(z)$.
 
 \begin{proposition}[The maximal tensor product and linear maps]\label{prop:maximal-tensor-product-and-positive-maps}
 \uses{def:tensor-products-of-convex-cones, prop:tensor-product-of-maps, prop:tensor-product-isomorphisms}
-\origin{\cite[Section~2.3.1]{AubrunLamiPalazuelosPlavala2021} (for closed, salient, and generating cones in spaces of finite dimension over $\mathbb{R}$)}
+\otherhypotheses{\cite[Section~2.3.1]{AubrunLamiPalazuelosPlavala2021} for closed, salient, and generating cones in spaces of finite dimension over $\mathbb{R}$}
 \begin{enumerate}
 \item A tensor $z\in V\otimes W$ belongs to $C\otimes_{\max}D$ if and only if $u_z(C^*)\subseteq D^{**}$.
 \item If $V$ has finite dimension, then $z\mapsto u_z$ is an isomorphism from $V\otimes W$ to the space of all linear maps from $V^*$ to $W$. It maps $C\otimes_{\max}D$ onto the set of all linear maps $u$ with $u(C^*)\subseteq D^{**}$.
@@ -140,8 +141,7 @@ Conversely, for $z=x\otimes y$ we have $\sum_ie_i\otimes u_z(e_i^*)=\sum_ie_i^*(
 
 \begin{theorem}[Tensor products with a simplicial cone]\label{thm:tensor-products-with-a-simplicial-cone}
 \uses{def:tensor-products-of-convex-cones, def:simplicial-cone}
-\earliest{\cite[Proposition~3.6, pp.~196--197]{Barker1976} (for the last assertion and closed, salient, and generating cones in spaces of finite dimension over $\mathbb{R}$; the proof uses of $D$ only that $D^{**}=D$)}
-\origin{\cite[proof of the easy direction in Theorem~A]{AubrunLamiPalazuelosPlavala2021} (for closed, salient, and generating cones $D$ in spaces of finite dimension over $\mathbb{R}$)}
+\otherhypotheses{\cite[Proposition~3.6, pp.~196--197]{Barker1976} for the last assertion and closed, salient, and generating cones in spaces of finite dimension over $\mathbb{R}$; \cite[proof of the easy direction in Theorem~A]{AubrunLamiPalazuelosPlavala2021} for closed, salient, and generating cones $D$ in spaces of finite dimension over $\mathbb{R}$}
 Let $V$ have finite dimension, let $B$ be a basis of $V$, and let $C=\operatorname{cone}(B)$. Every tensor $z\in V\otimes W$ has a unique expression $z=\sum_{b\in B}b\otimes y_b$ with $y_b\in W$.
 \begin{enumerate}
 \item We have $z\in C\otimes_{\min}D$ if and only if $y_b\in D$ for all $b\in B$.

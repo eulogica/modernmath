@@ -618,6 +618,17 @@ prop:convex-slopes:
       for strictly convex functions. The inequalities in (3) are cases of (4), and (2) is contained in
       (3) and in (4).
     checked: 2026-12-25
+  - decl: [ConvexOn.slope_mono_adjacent, convexOn_of_slope_mono_adjacent, ConvexOn.slope_mono, StrictConvexOn.slope_strict_mono_adjacent, strictConvexOn_of_slope_strict_mono_adjacent]
+    match: related
+    note: >-
+      The two implications between (1) and (2) as separate theorems, for convex and
+      for strictly convex functions, and (4) with the function slope.
+    checked: 2027-01-02
+  - decl: [concaveOn_iff_slope_anti_adjacent, strictConcaveOn_iff_slope_strict_anti_adjacent, ConcaveOn.slope_anti_adjacent, concaveOn_of_slope_anti_adjacent, ConcaveOn.slope_anti, StrictConcaveOn.slope_anti_adjacent, strictConcaveOn_of_slope_strict_anti_adjacent, StrictConcaveOn.secant_strict_mono]
+    match: related
+    note: >-
+      The versions for concave and for strictly concave functions.
+    checked: 2027-01-02
 
 thm:convex-one-sided-derivatives:
   - decl: [ConvexOn.hasDerivWithinAt_leftDeriv_of_mem_interior, ConvexOn.hasDerivWithinAt_rightDeriv_of_mem_interior, ConvexOn.leftDeriv_eq_sSup_slope_of_mem_interior, ConvexOn.rightDeriv_eq_sInf_slope_of_mem_interior, ConvexOn.leftDeriv_le_rightDeriv_of_mem_interior]
@@ -650,6 +661,12 @@ thm:convex-one-sided-derivatives:
       only one subgradient there, and the second declaration covers the points with two subgradients in
       the same way.
     checked: 2026-12-25
+  - decl: [ConvexOn.le_slope_of_hasDerivWithinAt_Ioi, ConvexOn.slope_le_of_hasDerivWithinAt_Iio, ConvexOn.rightDeriv_le_slope, ConvexOn.slope_le_leftDeriv, StrictConvexOn.lt_slope_of_hasDerivWithinAt_Ioi, StrictConvexOn.slope_lt_of_hasDerivWithinAt_Iio]
+    match: related
+    note: >-
+      The inequalities of (2) at any point of the set at which the one-sided
+      derivative exists, for example at an end point of the interval.
+    checked: 2027-01-02
 
 prop:support-lines:
   - decl: [ConvexOn.leftDeriv_eq_sSup_slope_of_mem_interior, ConvexOn.rightDeriv_eq_sInf_slope_of_mem_interior, ConvexOn.slope_le_leftDeriv_of_mem_interior, ConvexOn.rightDeriv_le_slope_of_mem_interior]
@@ -666,6 +683,12 @@ prop:support-lines:
       item (1) for m = 0. The first declaration holds for convex functions on convex subsets of real
       topological vector spaces.
     checked: 2026-12-25
+  - decl: [IsMinOn.of_isLocalMin_of_convex_univ, IsMaxOn.of_isLocalMaxOn_of_concaveOn, IsMaxOn.of_isLocalMax_of_convex_univ]
+    match: related
+    note: >-
+      The first statement in (3) for functions on the whole space and for concave
+      functions.
+    checked: 2027-01-02
 
 thm:convex-derivative:
   - decl: [MonotoneOn.convexOn_of_deriv, ConvexOn.monotoneOn_deriv, StrictMonoOn.strictConvexOn_of_deriv, StrictConvexOn.strictMonoOn_deriv]
@@ -688,6 +711,24 @@ thm:convex-derivative:
       second declaration, and the derivative of an increasing function is nonnegative by the third
       one.
     checked: 2026-12-25
+  - decl: [convexOn_of_hasDerivWithinAt2_nonneg, convexOn_of_deriv2_nonneg', convexOn_univ_of_deriv2_nonneg, strictConvexOn_univ_of_deriv2_pos, Monotone.convexOn_univ_of_deriv, StrictMono.strictConvexOn_univ_of_deriv, ConvexOn.monotoneOn_derivWithin, StrictConvexOn.strictMonoOn_derivWithin]
+    match: related
+    note: >-
+      Versions of the criteria with other assumptions on the derivatives and for
+      functions on the whole line, and the monotonicity of the derivative within the
+      set.
+    checked: 2027-01-02
+  - decl: [ConvexOn.deriv_le_slope, ConvexOn.slope_le_deriv, StrictConvexOn.lt_slope_of_hasDerivAt, StrictConvexOn.slope_lt_of_hasDerivAt]
+    match: related
+    note: >-
+      The tangents and the slopes, with the derivative as a function and for
+      strictly convex functions.
+    checked: 2027-01-02
+  - decl: [AntitoneOn.concaveOn_of_deriv, StrictAntiOn.strictConcaveOn_of_deriv, concaveOn_of_deriv2_nonpos, strictConcaveOn_of_deriv2_neg, ConcaveOn.antitoneOn_deriv]
+    match: related
+    note: >-
+      The versions for concave functions.
+    checked: 2027-01-02
 
 prop:convex-elementary-functions:
   - decl: [strictConvexOn_exp, Real.add_one_lt_exp, strictConcaveOn_log_Ioi, strictConvexOn_rpow, Real.strictConcaveOn_rpow]
@@ -696,6 +737,49 @@ prop:convex-elementary-functions:
       All claims except the case p < 0 of item (3), for which Mathlib has the integer exponents
       (strictConvexOn_zpow).
     checked: 2026-12-25
+  - decl: [convexOn_exp, Real.concaveOn_rpow, NNReal.strictConcaveOn_rpow, NNReal.concaveOn_rpow, convexOn_pow, Even.convexOn_pow, convexOn_zpow, strictConvexOn_pow, strictConvexOn_zpow]
+    match: related
+    note: >-
+      The functions without the strict inequality and on the nonnegative real
+      numbers, and the powers with integer exponents. The even powers are convex on
+      the whole ordered field, and the powers with integer exponents are convex on
+      its positive elements.
+    checked: 2027-01-02
+
+prop:bernoulli-inequality:
+  - decl: [one_add_mul_self_lt_rpow_one_add, one_add_mul_self_le_rpow_one_add, rpow_one_add_lt_one_add_mul_self, rpow_one_add_le_one_add_mul_self]
+    match: partial
+    note: >-
+      The items (1) and (2), with the strict inequalities for u ≠ 0. The case of
+      negative exponents (3) was not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+prop:products-of-convex-functions:
+  - decl: [ConvexOn.mul, ConcaveOn.mul, ConvexOn.pow]
+    match: general
+    note: >-
+      The three items, for functions on a convex subset of a module over a linearly
+      ordered commutative ring, with values in such a ring. The page is the case of
+      the real numbers for both. The condition on the two functions is that they vary together, or in
+      opposite directions.
+    checked: 2027-01-02
+  - decl: [ConvexOn.smul', ConcaveOn.smul']
+    match: related
+    note: >-
+      The product of a function with values in the field and a function with values
+      in an ordered module.
+    checked: 2027-01-02
+
+prop:gluing-convex-functions:
+  - decl: [convexOn_univ_piecewise_Iic_of_antitoneOn_Iic_monotoneOn_Ici, convexOn_univ_piecewise_Ici_of_monotoneOn_Ici_antitoneOn_Iic, concaveOn_univ_piecewise_Iic_of_monotoneOn_Iic_antitoneOn_Ici, concaveOn_univ_piecewise_Ici_of_antitoneOn_Ici_monotoneOn_Iic]
+    match: partial
+    note: >-
+      The case of a function that is decreasing and convex up to e, and increasing and
+      convex from e on, and the concave version, each with the value at e taken from
+      either of the two functions. The function is defined on a whole linearly ordered
+      module, and its values lie in an ordered module. That the inequality at e is
+      necessary and sufficient was not found in Mathlib at this commit.
+    checked: 2027-01-02
 
 thm:jensen:
   - decl: [Convex.sum_mem, ConvexOn.map_sum_le, ConcaveOn.le_map_sum]
@@ -2046,3 +2130,64 @@ thm:stokes-theorem-for-surfaces:
       manifold with boundary. The formulation with the curl of a vector field and
       with the surface measure was not found in Tau Ceti at this commit.
     checked: 2026-12-29
+
+# 19-jensens-inequality-for-integrals
+thm:jensen-for-integrals:
+  - decl: [ConvexOn.map_average_le, ConvexOn.map_integral_le, ConvexOn.map_set_average_le, StrictConvexOn.ae_eq_const_or_map_average_lt]
+    match: partial
+    note: >-
+      The inequality in (1) and the case of equality in (2), for a function that is
+      convex and continuous on a closed convex subset of a Banach space, if the
+      composition is integrable. So intervals that are not closed, and compositions
+      whose integral is infinite, are not covered. The version with a weight in (3)
+      is not in this list.
+    checked: 2027-01-02
+  - decl: [ConcaveOn.le_map_average, ConcaveOn.le_map_integral, ConcaveOn.le_map_set_average, StrictConcaveOn.ae_eq_const_or_lt_map_average]
+    match: related
+    note: >-
+      The opposite inequalities for concave functions.
+    checked: 2027-01-02
+
+thm:jensen-in-banach-spaces:
+  - decl: [Convex.average_mem, ConvexOn.map_average_le, ConvexOn.average_mem_epigraph, ConvexOn.map_integral_le, ConvexOn.map_set_average_le, ConvexOn.set_average_mem_epigraph]
+    match: partial
+    note: >-
+      The function is assumed to be continuous on the closed convex set and not only
+      lower semicontinuous. The last three are for probability measures and for the
+      mean over a subset.
+    checked: 2027-01-02
+  - decl: [ConcaveOn.average_mem_hypograph, ConcaveOn.set_average_mem_hypograph]
+    match: related
+    note: >-
+      The version for concave functions: the pair of the two means is in the
+      hypograph.
+    checked: 2027-01-02
+
+lem:means-over-complementary-sets:
+  - decl: ae_eq_const_or_exists_average_ne_compl
+    match: same
+    note: >-
+      For a finite measure; the measure 0 is allowed, and then the function is equal
+      to its mean almost everywhere.
+    checked: 2027-01-02
+
+thm:strict-jensen-inequality:
+  - decl: [Convex.average_mem_interior_of_set, StrictConvex.ae_eq_const_or_average_mem_interior, StrictConvexOn.ae_eq_const_or_map_average_lt]
+    match: partial
+    note: >-
+      The three items. In (3) the function is assumed to be continuous on the closed
+      convex set and not only lower semicontinuous.
+    checked: 2027-01-02
+  - decl: StrictConcaveOn.ae_eq_const_or_lt_map_average
+    match: related
+    note: >-
+      The version of (3) for strictly concave functions.
+    checked: 2027-01-02
+
+cor:means-in-strictly-convex-spaces:
+  - decl: [ae_eq_const_or_norm_integral_lt_of_norm_le_const, ae_eq_const_or_norm_average_lt_of_norm_le_const, ae_eq_const_or_norm_setIntegral_lt_of_norm_le_const]
+    match: same
+    note: >-
+      The inequality for the integral, and its versions for the mean and for the
+      integral over a subset.
+    checked: 2027-01-02

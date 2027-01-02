@@ -57,8 +57,9 @@ keep it.
   equations, probability theory, numerical analysis, quantum and statistical physics,
   and biology.
 * [46Sxx Other (nonclassical) types of functional analysis](https://modernmath.com/msc/46Sxx/):
-  quaternionic, non-Archimedean, nonstandard, constructive, and fuzzy functional
-  analysis, and analysis on superspaces.
+  gauges of sets in vector spaces over fields with an absolute value. The sub-area is also
+  for quaternionic, nonstandard, constructive, and fuzzy functional analysis, and for
+  analysis on superspaces.
 * [46Txx Nonlinear functional analysis](https://modernmath.com/msc/46Txx/):
   infinite-dimensional manifolds and manifolds of mappings, measures and integrals on
   manifolds, and differentiable and holomorphic maps.

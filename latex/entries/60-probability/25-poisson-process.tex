@@ -311,6 +311,8 @@ increments this leads to the Poisson process without any assumption about the di
 \begin{proposition}[Martingales of a Poisson process]\label{prop:martingales-of-poisson-processes}
 \uses{def:poisson-process, def:martingale}
 \source{\cite[Theorem~15.17, p.~337]{Kallenberg2021} (item (1), as a part of a more general theorem)}
+\otherhypotheses{\cite[Theorem~11.2.4, pp.~467--468]{Shreve2004} for the process $N_t-\lambda t$ and the natural filtration, and
+  \cite[Lemma~11.6.1, pp.~493--494]{Shreve2004} for item (2) with real $z>0$}
 Let $N$ be a Poisson process with the rate $\lambda\geq0$ with respect to $(\mathcal{F}_t)$. The following processes are right-continuous
 martingales with respect to $(\mathcal{F}_t)$:
 \begin{enumerate}
@@ -609,7 +611,11 @@ increments follow Billingsley \cite[Section~23]{Billingsley1995} and Durrett \ci
 Theorem~\ref{thm:poisson-process-from-waiting-times}(1), from which this page derives both the independence of the increments and the
 uniform distribution of the jump times, shortens these proofs. Kallenberg obtains the exponential waiting times from the general theory of
 Markov processes with jumps \cite[Theorem~13.6, pp.~281--282]{Kallenberg2021}, and Last and Penrose treat Poisson processes on general
-spaces from the beginning \cite{LastPenrose2018}.
+spaces from the beginning \cite{LastPenrose2018}. Shreve, in a book on mathematical finance, takes the exponential waiting times as the
+definition, and gives an outline of the proof that the increments are independent and have Poisson distributions
+\cite[Section~11.2, pp.~463--466]{Shreve2004}. The martingales in Proposition~\ref{prop:martingales-of-poisson-processes}(2) with a real
+number $z>0$ serve there as densities for a change of measure, which changes the rate of the process \cite[Section~11.6.1,
+pp.~493--494]{Shreve2004}.
 
 % formalisation-note
 

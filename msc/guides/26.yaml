@@ -114,13 +114,19 @@
       properties, and the location of zeros.
 26Dxx:
   title: Inequalities in real analysis
-  topics: MSC2020 subjects
+  topics: Jensen's inequality for integrals
   description: >-
-    Inequalities in real analysis: the sub-area 26Dxx of MSC2020 and its subjects.
+    Inequalities in real analysis: Jensen's inequality for integrals, with the cases of equality,
+    and where to find the inequalities for sums.
   about:
     - >-
-      This sub-area is for inequalities in real analysis: inequalities for trigonometric
-      functions, polynomials, derivatives, integral operators, sums, series, and integrals.
+      The value of a convex function at the mean of a function is at most the mean of its values.
+      This is [Jensen's inequality](26-real-functions/19-jensens-inequality-for-integrals), which
+      holds also for functions with values in a Banach space. The inequalities for finite sums are on
+      the page on [convex functions](26-real-functions/05-convex-functions).
+    - >-
+      This sub-area is also for inequalities for trigonometric functions, polynomials,
+      derivatives, integral operators, and series.
 26Exx:
   title: Miscellaneous topics in real functions
   topics: real-analytic functions

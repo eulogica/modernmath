@@ -33,7 +33,7 @@ A \emph{face} of $C$ is a convex cone $F\subseteq C$ with the property that $x\i
 
 \begin{proposition}[Descriptions of faces]\label{prop:characterisations-of-faces}
 \uses{def:face-of-a-convex-cone, def:convex-set}
-\origin{\cite[Propositions~A.1 and~A.2, p.~84]{vanDobbenDeBruyn2022} (for $K=\mathbb{R}$; the equivalence of (4), (5), and a form of (6), and the last assertion); \cite[Lemma~1.41, p.~37]{AliprantisTourky2007} (for the last assertion, $K=\mathbb{R}$, and salient $C$)}
+\otherhypotheses{\cite[Propositions~A.1 and~A.2, p.~84]{vanDobbenDeBruyn2022} for $K=\mathbb{R}$, the equivalence of (4), (5), and a form of (6), and the last assertion; \cite[Lemma~1.41, p.~37]{AliprantisTourky2007} for $K=\mathbb{R}$, salient $C$, and the last assertion}
 For a convex cone $F\subseteq C$ the following are equivalent.
 \begin{enumerate}
 \item The cone $F$ is a face of $C$.
@@ -80,7 +80,7 @@ nonnegative.
 
 \begin{proposition}[The lineality space is the least face]\label{prop:lineality-space-as-a-face}
 \uses{def:face-of-a-convex-cone, def:lineality-space}
-\origin{\cite[p.~84]{vanDobbenDeBruyn2022} (for item (1) and $K=\mathbb{R}$)}
+\otherhypotheses{\cite[p.~84]{vanDobbenDeBruyn2022} for item (1) and $K=\mathbb{R}$}
 \begin{enumerate}
 \item The lineality space $\operatorname{lin}(C)$ is a face of $C$, and it is contained in every face of $C$.
 \item If $F$ is a face of $C$, then $\operatorname{lin}(F)=\operatorname{lin}(C)$.
@@ -100,8 +100,7 @@ $x\in\operatorname{lin}(C)$, then $x+(-x)=0\in F$ with $x,-x\in C$, so $x\in F$.
 
 \begin{theorem}[The lattice of faces]\label{thm:lattice-of-faces}
 \uses{def:face-of-a-convex-cone, def:conical-hull, def:lineality-space, def:lattice}
-\earliest{\cite[p.~164]{Rockafellar1970} (for the first assertion and the infimum in item (1), for the faces of a convex set in $\mathbb{R}^n$, where the empty set counts as a face)}
-\earliest{\cite[Lemma~2.8, p.~73]{Barker1973} (for item (2) and a set $S$ with one element; the cones there are closed, salient, and generating in real vector spaces of finite dimension, which the proof does not use)}
+\otherhypotheses{\cite[p.~164]{Rockafellar1970} for the first assertion, the infimum in item (1), and the faces of a convex set in $\mathbb{R}^n$, where the empty set counts as a face; \cite[Lemma~2.8, p.~73]{Barker1973} for item (2), a set $S$ with one element, and closed, salient, and generating cones in real vector spaces of finite dimension}
 The faces of $C$, ordered by inclusion, form a complete lattice.
 \begin{enumerate}
 \item The infimum of a nonempty family of faces is its intersection. The greatest face is $C$, and the least face is $\operatorname{lin}(C)$.
@@ -127,7 +126,7 @@ smallest face that contains their union $S$. Since the $F_i$ are closed under mu
 
 \begin{proposition}[Faces and linear maps]\label{prop:faces-and-linear-maps}
 \uses{def:face-of-a-convex-cone, def:lineality-space}
-\origin{\cite[Proposition~A.3, pp.~84--85]{vanDobbenDeBruyn2022} (for the first assertion of item (1) and $K=\mathbb{R}$)}
+\otherhypotheses{\cite[Proposition~A.3, pp.~84--85]{vanDobbenDeBruyn2022} for the first assertion of item (1) and $K=\mathbb{R}$}
 Let $f\colon V\to W$ be a linear map.
 \begin{enumerate}
 \item Let $D$ be a convex cone in $W$ and let $G\subseteq D$ be a convex cone. If $G$ is a face of $D$, then $f^{-1}(G)$ is a face of $f^{-1}(D)$. If $f$ is surjective, the converse holds too.
@@ -172,7 +171,7 @@ An \emph{extreme ray} of $C$ is a face of $C$ of the form $\{ax:a\ge0\}$ with $x
 
 \begin{proposition}[Properties of extreme rays]\label{prop:extreme-rays}
 \uses{def:extreme-ray, def:conical-hull}
-\origin{\cite[Lemma~1.43, pp.~37--38, and Lemma~3.11, p.~123]{AliprantisTourky2007} (for items (1) and (3), salient $C$, and $K=\mathbb{R}$)}
+\otherhypotheses{\cite[Lemma~1.43, pp.~37--38, and Lemma~3.11, p.~123]{AliprantisTourky2007} for items (1) and (3), salient $C$, and $K=\mathbb{R}$}
 \begin{enumerate}
 \item Let $x\in C$ with $x\ne0$. Then $x$ generates an extreme ray of $C$ if and only if for every $y\in C$ with $y\le_Cx$ there is $a\in K$ with $0\le a\le1$ and $y=ax$.
 \item If $C$ has an extreme ray, then $C$ is salient.
@@ -222,7 +221,7 @@ The convex cone $C$ is \emph{simplicial} if $C=\operatorname{cone}(B)$ for a fin
 
 \begin{theorem}[Faces of a simplicial cone]\label{thm:faces-of-simplicial-cones}
 \uses{def:simplicial-cone, def:face-of-a-convex-cone, def:extreme-ray}
-\origin{\cite[Lemma~3.14, p.~124, and Lemma~3.16, p.~125]{AliprantisTourky2007} (for item (3), the second assertion of item (1), and $K=\mathbb{R}$; the set $B$ may be infinite)}
+\otherhypotheses{\cite[Lemma~3.14, p.~124, and Lemma~3.16, p.~125]{AliprantisTourky2007} for item (3), the second assertion of item (1), and $K=\mathbb{R}$, where the set $B$ may be infinite}
 Let $B$ be a finite linearly independent subset of $V$ and $C=\operatorname{cone}(B)$.
 \begin{enumerate}
 \item Every element of $C$ has a unique expression $\sum_{b\in B}a_bb$, and the coefficients $a_b$ are nonnegative. The cone $C$ is salient, and it is generating if and only if $B$ is a basis of $V$.

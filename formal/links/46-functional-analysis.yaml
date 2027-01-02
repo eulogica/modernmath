@@ -7207,6 +7207,12 @@ prop:bochner-integral-properties:
       items (3), (4), and (5). The uniqueness in item (1) and the absolute
       convergence of the series in item (4) are not part of these statements.
     checked: 2026-12-25
+  - decl: [Convex.integral_mem, Convex.average_mem, Convex.set_average_mem_closure]
+    match: related
+    note: >-
+      The versions of item (3) for probability measures, for the mean over the whole
+      space, and for a convex set that need not be closed, with its closure.
+    checked: 2027-01-02
 
 thm:bochner-closed-operators:
   - decl: [LinearPMap.integral_mem_domain, LinearPMap.apply_integral, LinearPMap.integral_mem_graph]
@@ -10805,3 +10811,48 @@ def:lattice-direct-sums:
       a finite sum of norms, with this sum as the norm, and it is complete if all summands are. The last
       declaration is the maximum norm on a product of two spaces. The coordinatewise order is not treated.
     checked: 2026-12-29
+
+# 177-gauges-over-fields-with-an-absolute-value
+def:gauge-over-a-valued-field:
+  - decl: egauge
+    match: definition
+    note: >-
+      The scalars form a set with an extended norm that acts on the space. For a
+      field with an absolute value this is the gauge of the page.
+    checked: 2027-01-02
+
+prop:rules-for-gauges:
+  - decl: [egauge_anti, egauge_union, le_egauge_inter, Set.MapsTo.egauge_le, egauge_zero_right, egauge_smul_left, egauge_smul_right]
+    match: same
+    note: >-
+      The items (1), (2), and (3).
+    checked: 2027-01-02
+  - decl: [mem_smul_of_egauge_lt, mem_of_egauge_lt_one, egauge_le_one, egauge_eq_zero_iff, egauge_univ]
+    match: same
+    note: >-
+      The items (4) and (5). The condition in (5) is stated as a frequent event in
+      the neighbourhoods of 0.
+    checked: 2027-01-02
+
+prop:gauges-of-products-and-sums:
+  - decl: [egauge_prod_mk, egauge_univ_pi, egauge_pi, egauge_add_add_le]
+    match: same
+    note: >-
+      The first three are (1), for two factors, for finitely many factors, and for a
+      subset given by conditions on finitely many of any number of coordinates, if
+      the absolute value is not trivial. The last one is (2).
+    checked: 2027-01-02
+
+prop:gauges-of-balls:
+  - decl: [Seminorm.div_le_egauge_closedBall, Seminorm.div_le_egauge_ball, Seminorm.egauge_ball_le_of_one_lt_norm, Seminorm.le_egauge_unitClosedBall, Seminorm.le_egauge_unitBall, Seminorm.egauge_unitBall_le_of_one_lt_norm]
+    match: partial
+    note: >-
+      The items (1) and (2), with special versions for the unit ball. In (2) the
+      radius may be 0 if the seminorm of x is not 0. Item (3) was not found in
+      Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [div_le_egauge_closedBall, div_le_egauge_ball, egauge_ball_le_of_one_lt_norm]
+    match: partial
+    note: >-
+      The same statements for the balls of a norm.
+    checked: 2027-01-02
