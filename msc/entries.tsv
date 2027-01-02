@@ -1253,6 +1253,7 @@ stem	primary	secondary	note
 60-probability/25-poisson-process	60G55	60G51 60J27	processes with independent increments (60G51); Markov processes on discrete state spaces (60J27)
 60-probability/26-compound-poisson-processes	60G51	60G55 60E07	Poisson random measures (60G55); infinitely divisible distributions (60E07)
 60-probability/21-brownian-motion	60J65	60G15 60G17	Gaussian processes (60G15); properties of the paths (60G17)
+60-probability/29-multidimensional-brownian-motion	60J65	60G15 60J25	covariance and independence of the coordinates (60G15); transition function and strong Markov property (60J25)
 60-probability/22-markov-processes	60J25	60J35	transition functions (60J35)
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
 65-numerical-analysis/01-bezier-curves	65D17	41A10	computer-aided design; the Bernstein basis of the polynomials (41A10)

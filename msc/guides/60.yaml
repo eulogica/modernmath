@@ -238,7 +238,9 @@
     - >-
       A [Brownian motion](60-probability/21-brownian-motion) is a real process with continuous
       paths whose increments over disjoint intervals of time are independent and normally
-      distributed. Markov processes whose transition functions preserve the continuous functions
+      distributed. A [Brownian motion in several
+      dimensions](60-probability/29-multidimensional-brownian-motion) has independent Brownian
+      motions as its coordinates, and it is connected with the heat equation. Markov processes whose transition functions preserve the continuous functions
       that vanish at infinity are treated on the page on
       [Feller processes](60-probability/24-feller-processes).
     - >-

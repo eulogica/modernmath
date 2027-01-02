@@ -32,7 +32,8 @@ in it. Permanent tags assigned in this area begin with Y.
   Malliavin calculus, stochastic differential, integral, and partial differential
   equations, white noise, and numerical methods.
 * [60Jxx Markov processes](https://modernmath.com/msc/60Jxx/): transition
-  functions, the Markov property, and Brownian motion.
+  functions, the Markov property, and Brownian motion on the line and in several
+  dimensions.
 * [60Kxx Special processes](https://modernmath.com/msc/60Kxx/): renewal processes,
   queues, interacting particle systems and percolation, processes in random
   environments, and anomalous diffusion.
