@@ -94567,6 +94567,7 @@
   "line": 101,
   "labels": [
    "thm:compactness-first-order",
+   "thm:compactness-of-propositional-logic",
    "thm:complete-extension",
    "thm:types-realised"
   ],
@@ -94673,7 +94674,8 @@
   "kind": "theorem",
   "line": 369,
   "labels": [
-   "cor:compactness-consequence"
+   "cor:compactness-consequence",
+   "thm:compactness-of-propositional-logic"
   ],
   "sha256": null,
   "group": 2,
@@ -220118,6 +220120,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Sat.Fmla",
+  "source": "mathlib",
+  "file": "Mathlib/Tactic/Sat/FromLRAT.lean",
+  "kind": "abbrev",
+  "line": 84,
+  "labels": [
+   "def:truth-assignment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sat.Valuation",
+  "source": "mathlib",
+  "file": "Mathlib/Tactic/Sat/FromLRAT.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:truth-assignment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sat.Valuation.satisfies_fmla",
+  "source": "mathlib",
+  "file": "Mathlib/Tactic/Sat/FromLRAT.lean",
+  "kind": "structure",
+  "line": 122,
+  "labels": [
+   "def:truth-assignment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Sbtw",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Between.lean",
@@ -222755,6 +222796,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.compl_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Order/BooleanAlgebra/Set.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:laws-of-propositional-logic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.compl_union",
+  "source": "mathlib",
+  "file": "Mathlib/Order/BooleanAlgebra/Set.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:laws-of-propositional-logic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.countable_empty",
   "source": "mathlib",
   "file": "Mathlib/Data/Set/Countable.lean",
@@ -222990,6 +223057,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.inter_union_distrib_left",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Set/Basic.lean",
+  "kind": "theorem",
+  "line": 890,
+  "labels": [
+   "prop:laws-of-propositional-logic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.isClosed_centralizer",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -223153,6 +223233,19 @@
   "line": 656,
   "labels": [
    "def:term-definable-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.union_inter_distrib_left",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Set/Basic.lean",
+  "kind": "theorem",
+  "line": 896,
+  "labels": [
+   "prop:laws-of-propositional-logic"
   ],
   "sha256": null,
   "group": 2,
@@ -270052,6 +270145,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "extend_partialOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Extension/Linear.lean",
+  "kind": "theorem",
+  "line": 28,
+  "labels": [
+   "cor:extension-to-a-total-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exteriorPower.alternatingMapLinearEquiv",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/ExteriorPower/Basic.lean",
@@ -307687,6 +307793,32 @@
   "line": 224,
   "labels": [
    "prop:delta-zero-absolute"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.IsTautology",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/Tautology.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "def:truth-assignment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.PropRealize",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/Tautology.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:truth-assignment"
   ],
   "sha256": null,
   "group": 2,
@@ -374591,6 +374723,123 @@
   "labels": [
    "prop:projective-action-on-lines",
    "thm:projective-linear-group-on-frames"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Propositional.PropForm",
+  "source": "tauceti",
+  "file": "TauCeti/Logic/Propositional/Formula.lean",
+  "kind": "inductive",
+  "line": 71,
+  "labels": [
+   "def:formulas-over-a-set-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Propositional.PropForm.Equivalent",
+  "source": "tauceti",
+  "file": "TauCeti/Logic/Propositional/Formula.lean",
+  "kind": "def",
+  "line": 167,
+  "labels": [
+   "def:truth-assignment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Propositional.PropForm.Satisfiable",
+  "source": "tauceti",
+  "file": "TauCeti/Logic/Propositional/Formula.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "def:truth-assignment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Propositional.PropForm.equivalent_nnf",
+  "source": "tauceti",
+  "file": "TauCeti/Logic/Propositional/Formula.lean",
+  "kind": "theorem",
+  "line": 615,
+  "labels": [
+   "thm:truth-functions-and-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Propositional.PropForm.eval",
+  "source": "tauceti",
+  "file": "TauCeti/Logic/Propositional/Formula.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "def:truth-assignment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Propositional.PropForm.eval_congr",
+  "source": "tauceti",
+  "file": "TauCeti/Logic/Propositional/Formula.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "prop:truth-tables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Propositional.PropForm.isNNF_nnf",
+  "source": "tauceti",
+  "file": "TauCeti/Logic/Propositional/Formula.lean",
+  "kind": "theorem",
+  "line": 619,
+  "labels": [
+   "thm:truth-functions-and-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Propositional.entails_iff_exists_finset",
+  "source": "tauceti",
+  "file": "TauCeti/Logic/Propositional/Compactness.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:compactness-of-propositional-logic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Propositional.satisfiable_iff_forall_finset",
+  "source": "tauceti",
+  "file": "TauCeti/Logic/Propositional/Compactness.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:compactness-of-propositional-logic"
   ],
   "sha256": null,
   "group": 2,

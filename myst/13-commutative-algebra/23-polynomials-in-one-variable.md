@@ -29,7 +29,7 @@ This page contains the following statements.
 * {prf:ref}`prop-zeros-of-real-polynomials`: zeros and irreducible factors of real polynomials.
 * {prf:ref}`ex-polynomials-what-can-fail`: what can fail over other rings.
 
-**Conventions.** On this page $A$ is a commutative ring with an identity element, and $K$ is a field. Zero divisors, units, and integral
+**Conventions.** On this page $A$ is a commutative ring with an identity element $1\neq0$, and $K$ is a field. Zero divisors, units, and integral
 domains are those of {prf:ref}`def-units-zero-divisors-and-fields`; in particular $0$ is not called a zero divisor. For a ring $B$, an
 element of $B$, and an integer $n$, the multiple by $n$ is taken in $B$, and $n\neq0$ in $B$ means that $n\cdot1_B\neq0$. We use the
 symbol $-\infty$ with $-\infty<n$ and $-\infty+n=-\infty+(-\infty)=-\infty$ for every integer $n$.
@@ -400,13 +400,13 @@ $f=(X-z)^mg$ with $g(z)\neq0$, then $f=(X-\overline z)^m\,\overline g$, and $\ov
 
 % history
 
-The number of the zeros was first studied for congruences. Gauss proved in 1801 that a congruence
-of degree $m$ modulo a prime number has at most $m$ solutions (Art. 43 of {cite}`Gauss1801`). In
-his dissertation of 1799 he had treated the factorisation of real polynomials into factors of
-degree $1$ and $2$ (Articles 2 and 4, pp. 4 and 6–7 of {cite}`Gauss1799`). Dickson's book of 1901
-uses Lagrange's interpolation formula to show that every permutation of a finite field with $q$
-elements is given by a polynomial of degree less than $q$, and that this polynomial is unique (§§
-77 and 78, p. 55 of {cite}`Dickson1901`).
+The bound for the number of the zeros is older than abstract fields. Gauss proved in 1801 that a
+congruence of degree $m$ modulo a prime number has at most $m$ solutions (Art. 43 of
+{cite}`Gauss1801`). In his dissertation of 1799 he had treated the factorisation of real
+polynomials into factors of degree $1$ and $2$ (Articles 2 and 4, pp. 4 and 6–7 of
+{cite}`Gauss1799`). Dickson's book of 1901 uses Lagrange's interpolation formula to show that
+every permutation of a finite field with $q$ elements is given by a polynomial of degree less than
+$q$, and that this polynomial is unique (§§ 77 and 78, p. 55 of {cite}`Dickson1901`).
 
 In his paper of 1910 on the theory of fields Steinitz introduces a polynomial as an expression
 that is determined by its coefficients, and not as a function. He proves that the degrees are

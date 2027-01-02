@@ -14,7 +14,7 @@ In this basis $A$ has the matrix
 $$
 M=\begin{pmatrix}0&0&2\\1&0&-5\\0&1&4\end{pmatrix},
 $$
-because $A^3v=4A^2v-5Av+2v$. The last column of $M$ consists of the coefficients of the characteristic polynomial, except the first one, with the opposite sign. The matrix $B$ has no cyclic vector: since $(B-1)(B-2)=0$, the column $B^2v$ is a linear combination of $v$ and $Bv$ for every $v$. The matrix
+because $A^3v=4A^2v-5Av+2v$. The last column of $M$ consists of the coefficients of the characteristic polynomial, without the leading one and with the opposite sign. The matrix $B$ has no cyclic vector: since $(B-1)(B-2)=0$, the column $B^2v$ is a linear combination of $v$ and $Bv$ for every $v$. The matrix
 $A-1$ has the rank $2$, and $B-1$ has the rank $1$. This also shows that $A$ and $B$ are not similar. For the eigenvalue $1$ there is $3-2=1$ Jordan block in the first case, and there are $3-1=2$ Jordan blocks in the second case.
 
 This page contains the following statements.

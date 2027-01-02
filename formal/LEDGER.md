@@ -27,7 +27,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 94 | 94 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22250 | 10084 | 0 | 32334 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22258 | 10095 | 0 | 32353 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -7248,7 +7248,7 @@ group.
 | `FirstOrder.Language.Theory.isSatisfiable_directed_union_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 121 | `cor:compactness-unions` | Mathlib |  |
 | `FirstOrder.Language.Theory.isSatisfiable_empty` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 82 | `prop:satisfiable-theories` | Mathlib |  |
 | `FirstOrder.Language.Theory.isSatisfiable_iUnion_iff_isSatisfiable_iUnion_finset` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 176 | `cor:compactness-unions` | Mathlib |  |
-| `FirstOrder.Language.Theory.isSatisfiable_iff_isFinitelySatisfiable` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 101 | `thm:compactness-first-order`, `thm:complete-extension`, `thm:types-realised` | Mathlib |  |
+| `FirstOrder.Language.Theory.isSatisfiable_iff_isFinitelySatisfiable` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 101 | `thm:compactness-first-order`, `thm:compactness-of-propositional-logic`, `thm:complete-extension`, `thm:types-realised` | Mathlib |  |
 | `FirstOrder.Language.Theory.isSatisfiable_onTheory_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 89 | `prop:satisfaction-expansion` | Mathlib |  |
 | `FirstOrder.Language.Theory.isSatisfiable_union_distinctConstantsTheory_of_card_le` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 129 | `lem:distinct-constants` | Mathlib |  |
 | `FirstOrder.Language.Theory.isSatisfiable_union_distinctConstantsTheory_of_infinite` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 147 | `lem:distinct-constants` | Mathlib |  |
@@ -7256,7 +7256,7 @@ group.
 | `FirstOrder.Language.Theory.model_union_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Semantics.lean`, line 764 | `prop:models-of-theories` | Mathlib |  |
 | `FirstOrder.Language.Theory.models_formula_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 287 | `def:semantic-consequence` | Mathlib |  |
 | `FirstOrder.Language.Theory.models_formula_iff_onTheory_models_equivSentence` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 325 | `prop:satisfaction-expansion` | Mathlib |  |
-| `FirstOrder.Language.Theory.models_iff_finset_models` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 369 | `cor:compactness-consequence` | Mathlib |  |
+| `FirstOrder.Language.Theory.models_iff_finset_models` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 369 | `cor:compactness-consequence`, `thm:compactness-of-propositional-logic` | Mathlib |  |
 | `FirstOrder.Language.Theory.models_iff_not_satisfiable` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 297 | `prop:satisfiable-theories` | Mathlib |  |
 | `FirstOrder.Language.Theory.models_of_models_theory` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 360 | `prop:satisfiable-theories` | Mathlib |  |
 | `FirstOrder.Language.Theory.models_sentence_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Satisfiability.lean`, line 291 | `def:semantic-consequence` | Mathlib |  |
@@ -16838,6 +16838,9 @@ group.
 | `SameRay.nonneg_smul_right` | Mathlib | lemma | `Mathlib/LinearAlgebra/Ray.lean`, line 158 | `prop:vectors-on-the-same-ray` | Mathlib |  |
 | `SameRay.sum_left` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 222 | `prop:vectors-on-the-same-ray` | Mathlib |  |
 | `SameRay.trans` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 122 | `prop:vectors-on-the-same-ray` | Mathlib |  |
+| `Sat.Fmla` | Mathlib | abbrev | `Mathlib/Tactic/Sat/FromLRAT.lean`, line 84 | `def:truth-assignment` | Mathlib |  |
+| `Sat.Valuation` | Mathlib | def | `Mathlib/Tactic/Sat/FromLRAT.lean`, line 104 | `def:truth-assignment` | Mathlib |  |
+| `Sat.Valuation.satisfies_fmla` | Mathlib | structure | `Mathlib/Tactic/Sat/FromLRAT.lean`, line 122 | `def:truth-assignment` | Mathlib |  |
 | `Sbtw` | Mathlib | def | `Mathlib/Analysis/Convex/Between.lean`, line 139 | `def:euclidean-lines` | Mathlib |  |
 | `SchauderBasis` | Mathlib | abbrev | `Mathlib/Analysis/Normed/Module/Bases.lean`, line 120 | `def:schauder-basis` | Mathlib |  |
 | `SchauderBasis.exists_norm_proj_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Bases.lean`, line 331 | `prop:basis-constant` | Mathlib |  |
@@ -17040,6 +17043,8 @@ group.
 | `Set.UniformEquicontinuous` | Mathlib | abbrev | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 145 | `def:equicontinuous` | Mathlib |  |
 | `Set.UniformEquicontinuous.closure` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 872 | `thm:equicontinuous-closure` | Mathlib |  |
 | `Set.UniformEquicontinuous.mono` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 438 | `prop:equicontinuity` | Mathlib |  |
+| `Set.compl_inter` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Set.lean`, line 121 | `prop:laws-of-propositional-logic` | Mathlib |  |
+| `Set.compl_union` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Set.lean`, line 118 | `prop:laws-of-propositional-logic` | Mathlib |  |
 | `Set.countable_empty` | Mathlib | theorem | `Mathlib/Data/Set/Countable.lean`, line 155 | `prop:countable-sets` | Mathlib |  |
 | `Set.countable_iUnion` | Mathlib | theorem | `Mathlib/Data/Set/Countable.lean`, line 212 | `prop:countable-sets` | Mathlib |  |
 | `Set.countable_iff_exists_injective` | Mathlib | theorem | `Mathlib/Data/Set/Countable.lean`, line 58 | `prop:countable-sets` | Mathlib |  |
@@ -17058,6 +17063,7 @@ group.
 | `Set.exposedPoints` | Mathlib | def | `Mathlib/Analysis/Convex/Exposed.lean`, line 178 | `def:face-of-a-polyhedron` | Mathlib |  |
 | `Set.extremePoints` | Mathlib | def | `Mathlib/Analysis/Convex/Extreme.lean`, line 70 | `def:extreme-point` | Mathlib |  |
 | `Set.extremePoints_Icc` | Mathlib | lemma | `Mathlib/Analysis/Convex/Strict/Extreme.lean`, line 98 | `ex:cube-simplex-cross-polytope` | Mathlib |  |
+| `Set.inter_union_distrib_left` | Mathlib | theorem | `Mathlib/Data/Set/Basic.lean`, line 890 | `prop:laws-of-propositional-logic` | Mathlib |  |
 | `Set.isClosed_centralizer` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 34 | `prop:extension-of-identities` | Mathlib |  |
 | `Set.isCompact_sigma` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 1114 | `prop:compact-sums` | Mathlib |  |
 | `Set.liftCover` | Mathlib | def | `Mathlib/Data/Set/UnionLift.lean`, line 157 | `prop:smooth-maps-operations` | Mathlib |  |
@@ -17071,6 +17077,7 @@ group.
 | `Set.separableSpace` | Mathlib | instance | `Mathlib/Topology/Order/Separable.lean`, line 129 | `thm:order-topology-countability` | Mathlib |  |
 | `Set.termDefinable_empty_withConstants_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 615 | `prop:term-definable-functions` | Mathlib |  |
 | `Set.termDefinable₁_iff_exists_term` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 656 | `def:term-definable-function` | Mathlib |  |
+| `Set.union_inter_distrib_left` | Mathlib | theorem | `Mathlib/Data/Set/Basic.lean`, line 896 | `prop:laws-of-propositional-logic` | Mathlib |  |
 | `SetLike.IsHomogeneousElem` | Mathlib | def | `Mathlib/Algebra/GradedMonoid.lean`, line 644 | `def:graded-ring` | Mathlib |  |
 | `SetRel.IsSymm` | Mathlib | abbrev | `Mathlib/Basic/Rel.lean`, line 445 | `def:entourage-base` | Mathlib |  |
 | `SetRel.ball` | Mathlib | def | `Mathlib/Basic/Rel.lean`, line 358 | `def:entourage-base` | Mathlib |  |
@@ -20652,6 +20659,7 @@ group.
 | `ext_inner_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 98 | `prop:quadratic-form` | Mathlib |  |
 | `ext_inner_right` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 329 | `lem:hilbert-adjoint-existence` | Mathlib |  |
 | `extendFrom` | Mathlib | def | `Mathlib/Topology/ExtendFrom.lean`, line 43 | `thm:extension-by-continuity` | Mathlib |  |
+| `extend_partialOrder` | Mathlib | theorem | `Mathlib/Order/Extension/Linear.lean`, line 28 | `cor:extension-to-a-total-order` | Mathlib |  |
 | `exteriorPower.alternatingMapLinearEquiv` | Mathlib | def | `Mathlib/LinearAlgebra/ExteriorPower/Basic.lean`, line 212 | `thm:exterior-algebra-of-the-dual-and-alternating-forms`, `thm:exterior-algebra-universal-property` | Mathlib |  |
 | `exteriorPower.alternatingMapLinearEquiv_apply_ιMulti` | Mathlib | lemma | `Mathlib/LinearAlgebra/ExteriorPower/Basic.lean`, line 228 | `thm:exterior-algebra-universal-property` | Mathlib |  |
 | `exteriorPower.baseChangeEquiv` | Mathlib | def | `Mathlib/LinearAlgebra/ExteriorPower/BaseChange.lean`, line 109 | `prop:exterior-algebra-direct-sum` | Mathlib |  |
@@ -23527,6 +23535,8 @@ group.
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero` | Tau Ceti | inductive | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 147 | `def:delta-zero-formula` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_embedding` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 278 | `prop:delta-zero-absolute` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_val_comp` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/ZFSet.lean`, line 224 | `prop:delta-zero-absolute` | Tau Ceti |  |
+| `FirstOrder.Language.BoundedFormula.IsTautology` | Tau Ceti | def | `TauCeti/ModelTheory/Tautology.lean`, line 157 | `def:truth-assignment` | Tau Ceti |  |
+| `FirstOrder.Language.BoundedFormula.PropRealize` | Tau Ceti | def | `TauCeti/ModelTheory/Tautology.lean`, line 74 | `def:truth-assignment` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.allMem` | Tau Ceti | def | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 72 | `def:delta-zero-formula` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.exMem` | Tau Ceti | def | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 78 | `def:delta-zero-formula` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.exMem_def` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 88 | `def:delta-zero-formula` | Tau Ceti |  |
@@ -28638,6 +28648,15 @@ group.
 | `TauCeti.ProjectiveTensor.image_mapL_ball` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/TensorProduct/Quotient.lean`, line 112 | `prop:projective-tensor-operators` | Tau Ceti |  |
 | `TauCeti.ProjectiveTensor.liftIsometry` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/TensorProduct/ProjectiveSeminorm.lean`, line 412 | `cor:projective-tensor-dual` | Tau Ceti |  |
 | `TauCeti.Projectivization.forall_smul_eq_iff_exists_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Action.lean`, line 86 | `prop:projective-action-on-lines`, `thm:projective-linear-group-on-frames` | Tau Ceti |  |
+| `TauCeti.Propositional.PropForm` | Tau Ceti | inductive | `TauCeti/Logic/Propositional/Formula.lean`, line 71 | `def:formulas-over-a-set-of-variables` | Tau Ceti |  |
+| `TauCeti.Propositional.PropForm.Equivalent` | Tau Ceti | def | `TauCeti/Logic/Propositional/Formula.lean`, line 167 | `def:truth-assignment` | Tau Ceti |  |
+| `TauCeti.Propositional.PropForm.Satisfiable` | Tau Ceti | def | `TauCeti/Logic/Propositional/Formula.lean`, line 164 | `def:truth-assignment` | Tau Ceti |  |
+| `TauCeti.Propositional.PropForm.equivalent_nnf` | Tau Ceti | theorem | `TauCeti/Logic/Propositional/Formula.lean`, line 615 | `thm:truth-functions-and-normal-forms` | Tau Ceti |  |
+| `TauCeti.Propositional.PropForm.eval` | Tau Ceti | def | `TauCeti/Logic/Propositional/Formula.lean`, line 93 | `def:truth-assignment` | Tau Ceti |  |
+| `TauCeti.Propositional.PropForm.eval_congr` | Tau Ceti | theorem | `TauCeti/Logic/Propositional/Formula.lean`, line 297 | `prop:truth-tables` | Tau Ceti |  |
+| `TauCeti.Propositional.PropForm.isNNF_nnf` | Tau Ceti | theorem | `TauCeti/Logic/Propositional/Formula.lean`, line 619 | `thm:truth-functions-and-normal-forms` | Tau Ceti |  |
+| `TauCeti.Propositional.entails_iff_exists_finset` | Tau Ceti | theorem | `TauCeti/Logic/Propositional/Compactness.lean`, line 91 | `thm:compactness-of-propositional-logic` | Tau Ceti |  |
+| `TauCeti.Propositional.satisfiable_iff_forall_finset` | Tau Ceti | theorem | `TauCeti/Logic/Propositional/Compactness.lean`, line 65 | `thm:compactness-of-propositional-logic` | Tau Ceti |  |
 | `TauCeti.PuncturedAffineSpace.not_isAffine_puncturedPlane` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/Cohomology/PuncturedPlane.lean`, line 193 | `ex:affine-varieties`, `ex:projective-varieties` | Tau Ceti |  |
 | `TauCeti.QuadraticForm.polarBilin_weightedSumSquares` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Standard.lean`, line 61 | `ex:quadratic-forms` | Tau Ceti |  |
 | `TauCeti.QuadraticMap.closure_reflectionOrthogonal_eq_top` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/CartanDieudonne/SpecialOrthogonal.lean`, line 112 | `thm:cartan-dieudonne` | Tau Ceti |  |

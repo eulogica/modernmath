@@ -471,7 +471,7 @@ $2-i$ are zero divisors, because $(2+i)(2-i)=5$. For $p=2$ the class of $1+i$ is
 1. The ring of the continuous functions $f\colon[0,1]\to\mathbb{R}$ has zero divisors. The functions $f(t)=\max(t-\frac12,0)$ and
    $g(t)=\max(\frac12-t,0)$ are nonzero, and $fg=0$. The function $h(t)=t$ is neither a unit nor a zero divisor: it is zero at $0$, and if $hf=0$, then
    $f(t)=0$ for $t>0$ and so $f(0)=0$ because $f$ is continuous. An idempotent element takes only the values $0$ and $1$. So it is constant by
-   the intermediate value theorem, and by {prf:ref}`prop-idempotents-and-products` the ring is not a product of two nonzero rings.
+   the intermediate value theorem ({prf:ref}`thm-intermediate-value-order`), and by {prf:ref}`prop-idempotents-and-products` the ring is not a product of two nonzero rings.
 :::
 
 % history

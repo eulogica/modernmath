@@ -135695,6 +135695,30 @@
    "start": 120,
    "kind": "theorem"
   },
+  "Sat.Fmla": {
+   "file": "Mathlib/Tactic/Sat/FromLRAT.lean",
+   "module": "Mathlib.Tactic.Sat.FromLRAT",
+   "line": 84,
+   "end": 84,
+   "start": 83,
+   "kind": "abbrev"
+  },
+  "Sat.Valuation": {
+   "file": "Mathlib/Tactic/Sat/FromLRAT.lean",
+   "module": "Mathlib.Tactic.Sat.FromLRAT",
+   "line": 104,
+   "end": 104,
+   "start": 103,
+   "kind": "def"
+  },
+  "Sat.Valuation.satisfies_fmla": {
+   "file": "Mathlib/Tactic/Sat/FromLRAT.lean",
+   "module": "Mathlib.Tactic.Sat.FromLRAT",
+   "line": 122,
+   "end": 123,
+   "start": 120,
+   "kind": "structure"
+  },
   "Sbtw": {
    "file": "Mathlib/Analysis/Convex/Between.lean",
    "module": "Mathlib.Analysis.Convex.Between",
@@ -137318,6 +137342,22 @@
    "start": 438,
    "kind": "theorem"
   },
+  "Set.compl_inter": {
+   "file": "Mathlib/Order/BooleanAlgebra/Set.lean",
+   "module": "Mathlib.Order.BooleanAlgebra.Set",
+   "line": 121,
+   "end": 122,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "Set.compl_union": {
+   "file": "Mathlib/Order/BooleanAlgebra/Set.lean",
+   "module": "Mathlib.Order.BooleanAlgebra.Set",
+   "line": 118,
+   "end": 119,
+   "start": 118,
+   "kind": "theorem"
+  },
   "Set.countable_empty": {
    "file": "Mathlib/Data/Set/Countable.lean",
    "module": "Mathlib.Data.Set.Countable",
@@ -137462,6 +137502,14 @@
    "start": 98,
    "kind": "lemma"
   },
+  "Set.inter_union_distrib_left": {
+   "file": "Mathlib/Data/Set/Basic.lean",
+   "module": "Mathlib.Data.Set.Basic",
+   "line": 890,
+   "end": 891,
+   "start": 890,
+   "kind": "theorem"
+  },
   "Set.isClosed_centralizer": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -137564,6 +137612,14 @@
    "line": 656,
    "end": 661,
    "start": 656,
+   "kind": "theorem"
+  },
+  "Set.union_inter_distrib_left": {
+   "file": "Mathlib/Data/Set/Basic.lean",
+   "module": "Mathlib.Data.Set.Basic",
+   "line": 896,
+   "end": 897,
+   "start": 896,
    "kind": "theorem"
   },
   "SetLike.IsHomogeneousElem": {
@@ -166619,6 +166675,21 @@
    "end": 44,
    "start": 40,
    "kind": "def"
+  },
+  "extend_partialOrder": {
+   "file": "Mathlib/Order/Extension/Linear.lean",
+   "module": "Mathlib.Order.Extension.Linear",
+   "line": 28,
+   "end": 76,
+   "start": 27,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q869647",
+     "Szpilrajn extension theorem"
+    ]
+   ]
   },
   "exteriorPower.alternatingMapLinearEquiv": {
    "file": "Mathlib/LinearAlgebra/ExteriorPower/Basic.lean",

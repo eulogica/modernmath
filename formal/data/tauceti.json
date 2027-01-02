@@ -9166,6 +9166,22 @@
    "start": 220,
    "kind": "theorem"
   },
+  "FirstOrder.Language.BoundedFormula.IsTautology": {
+   "file": "TauCeti/ModelTheory/Tautology.lean",
+   "module": "TauCeti.ModelTheory.Tautology",
+   "line": 157,
+   "end": 158,
+   "start": 155,
+   "kind": "def"
+  },
+  "FirstOrder.Language.BoundedFormula.PropRealize": {
+   "file": "TauCeti/ModelTheory/Tautology.lean",
+   "module": "TauCeti.ModelTheory.Tautology",
+   "line": 74,
+   "end": 80,
+   "start": 71,
+   "kind": "def"
+  },
   "FirstOrder.Language.BoundedFormula.allMem": {
    "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
    "module": "TauCeti.ModelTheory.SetTheory.DeltaZero",
@@ -50082,6 +50098,78 @@
    "line": 86,
    "end": 99,
    "start": 84,
+   "kind": "theorem"
+  },
+  "TauCeti.Propositional.PropForm": {
+   "file": "TauCeti/Logic/Propositional/Formula.lean",
+   "module": "TauCeti.Logic.Propositional.Formula",
+   "line": 71,
+   "end": 84,
+   "start": 69,
+   "kind": "inductive"
+  },
+  "TauCeti.Propositional.PropForm.Equivalent": {
+   "file": "TauCeti/Logic/Propositional/Formula.lean",
+   "module": "TauCeti.Logic.Propositional.Formula",
+   "line": 167,
+   "end": 167,
+   "start": 166,
+   "kind": "def"
+  },
+  "TauCeti.Propositional.PropForm.Satisfiable": {
+   "file": "TauCeti/Logic/Propositional/Formula.lean",
+   "module": "TauCeti.Logic.Propositional.Formula",
+   "line": 164,
+   "end": 164,
+   "start": 163,
+   "kind": "def"
+  },
+  "TauCeti.Propositional.PropForm.equivalent_nnf": {
+   "file": "TauCeti/Logic/Propositional/Formula.lean",
+   "module": "TauCeti.Logic.Propositional.Formula",
+   "line": 615,
+   "end": 615,
+   "start": 614,
+   "kind": "theorem"
+  },
+  "TauCeti.Propositional.PropForm.eval": {
+   "file": "TauCeti/Logic/Propositional/Formula.lean",
+   "module": "TauCeti.Logic.Propositional.Formula",
+   "line": 93,
+   "end": 99,
+   "start": 92,
+   "kind": "def"
+  },
+  "TauCeti.Propositional.PropForm.eval_congr": {
+   "file": "TauCeti/Logic/Propositional/Formula.lean",
+   "module": "TauCeti.Logic.Propositional.Formula",
+   "line": 297,
+   "end": 305,
+   "start": 295,
+   "kind": "theorem"
+  },
+  "TauCeti.Propositional.PropForm.isNNF_nnf": {
+   "file": "TauCeti/Logic/Propositional/Formula.lean",
+   "module": "TauCeti.Logic.Propositional.Formula",
+   "line": 619,
+   "end": 619,
+   "start": 617,
+   "kind": "theorem"
+  },
+  "TauCeti.Propositional.entails_iff_exists_finset": {
+   "file": "TauCeti/Logic/Propositional/Compactness.lean",
+   "module": "TauCeti.Logic.Propositional.Compactness",
+   "line": 91,
+   "end": 105,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "TauCeti.Propositional.satisfiable_iff_forall_finset": {
+   "file": "TauCeti/Logic/Propositional/Compactness.lean",
+   "module": "TauCeti.Logic.Propositional.Compactness",
+   "line": 65,
+   "end": 81,
+   "start": 63,
    "kind": "theorem"
   },
   "TauCeti.PuncturedAffineSpace.not_isAffine_puncturedPlane": {

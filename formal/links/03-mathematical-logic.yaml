@@ -7140,3 +7140,97 @@ lem:bit-flip-difference:
       n, the map s_n of the statement, and eZero_flipAt says that it does not change the class of eventual
       equality. The statement on Borel maps with countable fibres and the fair measure is not formalised.
     checked: 2026-12-29
+
+# 98-propositional-logic
+
+def:formulas-over-a-set-of-variables:
+  - decl: TauCeti.Propositional.PropForm
+    match: partial
+    source: tauceti
+    note: >-
+      Formulas over an arbitrary type of variables, as an inductive type, with the connectives ¬,
+      ∧, and ∨ and with two constants for true and false. There is no connective →, and no
+      sequence of symbols, so that unique reading is part of the definition.
+    checked: 2027-01-02
+
+def:truth-assignment:
+  - decl: [TauCeti.Propositional.PropForm.eval, TauCeti.Propositional.PropForm.Satisfiable,
+      TauCeti.Propositional.PropForm.Equivalent]
+    match: partial
+    source: tauceti
+    note: >-
+      The value of a formula at a truth assignment with values in Bool, satisfiable formulas, and
+      equivalent formulas, for the formulas with the connectives ¬, ∧, and ∨ and two constants.
+      Consequences are defined only for clauses.
+    checked: 2027-01-02
+  - decl: [FirstOrder.Language.BoundedFormula.PropRealize,
+      FirstOrder.Language.BoundedFormula.IsTautology]
+    match: related
+    source: tauceti
+    note: >-
+      Truth assignments and tautologies for first-order formulas, in which the atomic formulas and
+      the formulas that begin with a quantifier play the part of the variables.
+    checked: 2027-01-02
+  - decl: [Sat.Fmla, Sat.Valuation, Sat.Valuation.satisfies_fmla]
+    match: related
+    note: >-
+      Formulas in conjunctive normal form, as lists of clauses, with the variables numbered by the
+      natural numbers, and valuations with values in Prop. They serve a tactic that reads the
+      certificates of satisfiability solvers.
+    checked: 2027-01-02
+
+prop:truth-tables:
+  - decl: TauCeti.Propositional.PropForm.eval_congr
+    match: partial
+    source: tauceti
+    note: >-
+      The first sentence of (1), for the formulas with the connectives ¬, ∧, and ∨ and two
+      constants.
+    checked: 2027-01-02
+
+prop:laws-of-propositional-logic:
+  - decl: [Set.compl_inter, Set.compl_union, Set.inter_union_distrib_left,
+      Set.union_inter_distrib_left]
+    match: related
+    note: >-
+      The laws of De Morgan and the distributive laws for subsets of a set. By (1), applied to
+      sets of truth assignments, they give the laws of (2).
+    checked: 2027-01-02
+
+thm:truth-functions-and-normal-forms:
+  - decl: [TauCeti.Propositional.PropForm.equivalent_nnf, TauCeti.Propositional.PropForm.isNNF_nnf]
+    match: related
+    source: tauceti
+    note: >-
+      Every formula is equivalent to one in which ¬ stands only in front of variables. This is the
+      first step of the computation of normal forms by the laws; the disjunctive and the
+      conjunctive normal form are not treated.
+    checked: 2027-01-02
+
+thm:compactness-of-propositional-logic:
+  - decl: [TauCeti.Propositional.satisfiable_iff_forall_finset,
+      TauCeti.Propositional.entails_iff_exists_finset]
+    match: partial
+    source: tauceti
+    note: >-
+      Both parts for sets of clauses, that is, of disjunctions of literals, over an arbitrary type
+      of variables, and for a clause as the consequence. The proof uses the compact space of truth
+      assignments, as the second proof on the page does. Since every formula is equivalent to a
+      conjunction of clauses, part (1) follows for all formulas.
+    checked: 2027-01-02
+  - decl: [FirstOrder.Language.Theory.isSatisfiable_iff_isFinitelySatisfiable,
+      FirstOrder.Language.Theory.models_iff_finset_models]
+    match: related
+    note: >-
+      The compactness theorem of first-order logic. The propositional theorem is the case of a
+      language with relation symbols of arity 0 only and of sentences without quantifiers and
+      equations; this translation is not in Mathlib.
+    checked: 2027-01-02
+
+cor:extension-to-a-total-order:
+  - decl: extend_partialOrder
+    match: same
+    note: >-
+      The proof uses Zorn's lemma, not the compactness theorem. The last sentence, on total orders
+      of an arbitrary set, is the case of the relation of equality.
+    checked: 2027-01-02

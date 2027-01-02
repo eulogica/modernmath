@@ -4,6 +4,7 @@
 # and a note on the choice. Every entry has exactly one line, in document order;
 # msc/tools/msc.py check fails otherwise. Codes are five-character subjects of MSC2020.
 stem	primary	secondary	note
+03-mathematical-logic/98-propositional-logic	03B05	03F03 06E30	Derivations (03F03); functions of truth values (06E30)
 03-mathematical-logic/94-intuitionistic-propositional-logic	03B20	03G25 06D20	
 03-mathematical-logic/35-first-order-structures	03C07	03C05 08A05	
 03-mathematical-logic/36-first-order-formulas	03C07	03B10	
