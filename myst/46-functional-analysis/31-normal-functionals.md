@@ -40,6 +40,11 @@ operator topology, and the two coincide on bounded sets. The $\sigma$-strong
 topology is finer than the $\sigma$-weak topology.
 :::
 
+Hilbert–Schmidt operators and trace-class operators between two Hilbert spaces, real or complex, are
+the subject of [](#sec-hilbert-schmidt-operators) and [](#sec-trace-class-operators). There the trace norm is the
+sum of the singular values. For a complex Hilbert space $H$ it is equal to the trace of $|S|$
+({prf:ref}`thm-positive-trace-class`(2)), so the two definitions agree.
+
 :::{prf:proposition} The $\sigma$-strong topology and compact operators
 :label: prop-sigma-strong-compact
 
