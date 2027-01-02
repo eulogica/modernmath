@@ -184,3 +184,111 @@ ex:hilbert-matrix:
       The shifted Legendre polynomial is (-1)^k p_k, with the formula for the coefficients and the formula with the k-th
       derivative. The Hilbert matrix and the integrals are not treated there.
     checked: 2027-01-02
+
+# 04-power-iteration
+thm:convergence-of-the-power-method:
+  - decl: [Module.End.exists_norm_inv_pow_smul_pow_apply_sub_le, Module.End.exists_tendsto_inv_pow_smul_pow_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      For an endomorphism T of a finite-dimensional complex normed space with a semisimple eigenvalue λ ≠ 0 and a number r
+      with |μ| < r |λ| for all other eigenvalues μ, the vectors λ⁻ᵏ Tᵏ v converge to the component u of v in the eigenspace
+      with an error of at most C rᵏ, and u ≠ 0 exactly if v is not in the sum of the other generalised eigenspaces. The
+      theorem of this page has the factor k^(m−1) (ρ/|λ|)ᵏ and the bound for the numbers μ_k in addition.
+    checked: 2027-01-02
+
+thm:power-method-for-normal-matrices:
+  - decl: [LinearMap.norm_starProjection_mul_norm_pow_apply_sub_le, ContinuousLinearMap.sq_norm_mul_norm_rayleigh_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Both are for a linear map T of a finite-dimensional inner product space over ℝ or ℂ with an orthonormal basis of
+      eigenvectors. The first is the inequality for the tangents, multiplied by the denominators. The second is the
+      inequality |ϱ(x) − λ| ≤ c sin² θ for the Rayleigh quotient ϱ(x), if c is a bound for the distances of λ from the other
+      eigenvalues. For c = |λ| + ρ this is the first bound for μ_k. The last inequality is not stated.
+    checked: 2027-01-02
+
+thm:inverse-iteration:
+  - decl: ContinuousLinearMap.sub_mul_norm_starProjection_mul_norm_inverse_apply_sub_le
+    source: tauceti
+    match: partial
+    note: >-
+      One step of inverse iteration for a map with an orthonormal basis of eigenvectors: the tangent is multiplied by at
+      most |λ − σ| / (δ − |λ − σ|), where σ is the shift and δ is at most the distance of λ from the other eigenvalues. The
+      factor of (2) is |λ − σ| / d, where d is the distance of σ from the other eigenvalues, and d ≥ δ − |λ − σ|. The items
+      (1) and (3) are not part of the declaration.
+    checked: 2027-01-02
+
+thm:rayleigh-quotient-iteration:
+  - decl: [ContinuousLinearMap.sq_norm_mul_norm_rayleigh_sub_le, LinearMap.sub_mul_norm_starProjection_mul_norm_sub_le_of_sub_smul_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the bound |μ_k − λ| ≤ D sin² θ_k for a map with an orthonormal basis of eigenvectors. The
+      second bounds the tangent after a step (T − σ) y = x by |λ − σ| / (δ − |λ − σ|) times the tangent before it. With
+      σ = μ_k the two give the step of the proof. The iteration and its order of convergence are not stated.
+    checked: 2027-01-02
+
+thm:subspace-iteration:
+  - decl: [Module.End.exists_projectionGap_map_pow_dominantSubspace_le, Module.End.exists_projectionGap_map_pow_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is item (1) with a bound C rᵏ: α > 0 separates the absolute values of the eigenvalues, the
+      dominant subspace belongs to those with |μ| ≥ α, and |μ| < r α is supposed for the others. So r > |λ_{p+1}/λ_p| is
+      possible in the place of the power of k. The second bounds the distance by a constant times the product of the norms of
+      the powers of the two restrictions, as in the proof. The items (2), (3), and (4) are not part of these declarations.
+    checked: 2027-01-02
+  - decl: Submodule.projectionGap_eq_directedProjectionGap_of_finrank_eq
+    source: tauceti
+    match: related
+    note: >-
+      For two subspaces U and V of the same finite dimension ‖P_U − P_V‖ = ‖(1 − P_V) P_U‖. This is the first step of the
+      proof.
+    checked: 2027-01-02
+
+def:qr-algorithm:
+  - decl: [TauCeti.IsShiftedQRIteration, TauCeti.IsQRIteration]
+    source: tauceti
+    match: definition
+    note: >-
+      The first structure says that sequences of matrices B, Q, R belong to a QR algorithm for A with the shifts s, for an
+      arbitrary choice of the QR factorisations. The second is the case without shifts. Both are for matrices over a
+      commutative star ring (the second over a star semiring), with a finite index set.
+    checked: 2027-01-02
+
+prop:accumulated-factors-of-the-qr-algorithm:
+  - decl: [TauCeti.IsShiftedQRIteration.accumulatedQ_mem_unitary, TauCeti.IsShiftedQRIteration.eq_conjTranspose_mul_mul, TauCeti.IsShiftedQRIteration.accumulatedR_sub_smul_one_eq_mul, TauCeti.IsShiftedQRIteration.isUpperTriangular_accumulatedR, TauCeti.IsQRIteration.pow_eq_accumulatedQ_mul_accumulatedR]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1), and the last three are (2). Item (3) on the last column is not part of them.
+    checked: 2027-01-02
+
+prop:reduction-to-hessenberg-form:
+  - decl: [Matrix.IsUpperHessenberg, Matrix.Hessenberg.Similarity, Matrix.Hessenberg.Similarity.charpoly_eq]
+    match: related
+    note: >-
+      The predicate for upper Hessenberg matrices, and a structure that consists of a permutation σ, a lower triangular matrix
+      L with a diagonal without zeros, and an upper Hessenberg matrix H with A_σ L = L H, where A_σ is A with permuted rows and
+      columns. Then A and H have the same characteristic polynomial. The transformation is not unitary, and the existence of H
+      is not stated.
+    checked: 2027-01-02
+
+prop:deflation:
+  - decl: [Matrix.charpoly_fromBlocks_zero₂₁, Matrix.det_add_replicateCol_mul_replicateRow]
+    match: related
+    note: >-
+      The characteristic polynomial of a block triangular matrix is the product of those of the diagonal blocks. This is used
+      in (1) and (2). The second declaration is the formula det(A + u vᵀ) = det A · (1 + vᵀ A⁻¹ u) for an invertible matrix A,
+      from which (1) also follows.
+    checked: 2027-01-02
+
+ex:ranking-of-pages:
+  - decl: Matrix.hasSum_pow_smul_of_mem_rowStochastic
+    source: tauceti
+    match: related
+    note: >-
+      For a real row stochastic matrix P and |c| < 1 the series of the matrices cᵏ Pᵏ converges to (1 − c P)⁻¹. So the row π
+      in (1) is (1 − α) w (1 − α S)⁻¹.
+    checked: 2027-01-02

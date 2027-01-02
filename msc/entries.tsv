@@ -1258,6 +1258,7 @@ stem	primary	secondary	note
 65-numerical-analysis/01-bezier-curves	65D17	41A10	computer-aided design; the Bernstein basis of the polynomials (41A10)
 65-numerical-analysis/02-b-spline-curves	65D17	41A15 65D07	computer-aided design; spline functions (41A15); numerical computation with splines, subdivision (65D07)
 65-numerical-analysis/03-condition-number	65F35	15A12 15A60	conditioning of matrices (15A12); norms of matrices (15A60)
+65-numerical-analysis/04-power-iteration	65F15	15A18	computation of eigenvalues and eigenvectors; eigenvalues of matrices (15A18)
 68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 68-computer-science/03-nondeterministic-polynomial-time	68Q15	68Q17 03D15	complete problems (68Q17); hierarchies of computability and definability (03D15)

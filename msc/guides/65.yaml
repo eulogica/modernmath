@@ -23,6 +23,11 @@
       [Bézier curves](65-numerical-analysis/01-bezier-curves) and
       [B-spline curves](65-numerical-analysis/02-b-spline-curves). Computer-aided design and
       computer graphics use them.
+    - >-
+      Two pages are about computations with matrices: the
+      [condition number](65-numerical-analysis/03-condition-number) measures how much errors
+      can grow, and the [QR algorithm](65-numerical-analysis/04-power-iteration) computes
+      eigenvalues.
 65Axx:
   title: Tables in numerical analysis
   topics: MSC2020 subjects
@@ -83,14 +88,27 @@
       conformal mapping.
 65Fxx:
   title: Numerical linear algebra
-  topics: linear systems, eigenvalues, and matrix functions
+  topics: condition numbers, and the computation of eigenvalues
   description: >-
-    Numerical linear algebra: the sub-area 65Fxx of MSC2020 and its subjects.
+    Numerical linear algebra: condition numbers, rounding errors, the power method, and the QR
+    algorithm for eigenvalues.
   about:
     - >-
-      This sub-area is for numerical linear algebra: direct and iterative methods for linear
-      systems, eigenvalues, orthogonalization, conditioning, sparse and low-rank matrices, and
-      matrix functions.
+      The [condition number](65-numerical-analysis/03-condition-number) of an invertible matrix
+      says how much the solution of a system of linear equations can change if the matrix or the
+      right-hand side changes a little. The
+      [power method and the QR algorithm](65-numerical-analysis/04-power-iteration) compute
+      eigenvalues and eigenvectors by repeated multiplication.
+    - >-
+      The matrix factorisations of the direct methods are in the area
+      [Linear and multilinear algebra](15-XX): the
+      [LU factorisation](15-linear-algebra/39-lu-factorisation), which is Gaussian elimination,
+      and the [QR factorisation](15-linear-algebra/40-qr-factorisation), which solves least
+      squares problems. The classical iterative methods for linear systems are on the page on
+      [M-matrices](15-linear-algebra/41-m-matrices).
+    - >-
+      This sub-area is also for sparse and low-rank matrices, Krylov subspaces, and matrix
+      functions.
 65Gxx:
   title: Error analysis and interval analysis
   topics: MSC2020 subjects
