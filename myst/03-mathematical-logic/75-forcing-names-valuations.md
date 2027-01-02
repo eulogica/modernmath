@@ -330,12 +330,21 @@ and of the axiom of choice ({cite}`Cohen1963`; Historical Notes to Chapter 14 of
 In Cohen's presentation the ground model satisfied the axiom of constructibility, the extension was
 constructed from the generic object as the constructible hierarchy is, and the conditions were
 thought of as sets of statements, not as elements of an arbitrary ordered set (p. 235 of
-{cite}`Kunen1980`). Scott and Solovay replaced this by names with values in an arbitrary complete
-Boolean algebra, whose class is built by iterating a Boolean-valued power set operation (p. 235 of
-{cite}`Kunen1980`). In Vopěnka's paper of 1967 such names are functions with values in a complete
-Boolean algebra, and their valuation at an ultrafilter is defined by recursion (Section 9,
-Definition 1, p. 168 of {cite}`Vopenka1967`). Shoenfield observed that the construction can be
-carried out directly for an ordered set, without a Boolean algebra (p. 235 of {cite}`Kunen1980`).
+{cite}`Kunen1980`). Cohen also had names for the elements of the extension before the generic object
+is chosen: the paper of 1963 treats the sets of the extension for a while as merely formal symbols
+(p. 1145 of {cite}`Cohen1963`), and the book of 1966 gives them labels, whose values are defined by
+recursion (Section IV.3, pp. 113–114 of {cite}`Cohen1966`). Scott and Solovay replaced this by names
+with values in an arbitrary complete Boolean algebra, whose class is built by iterating a
+Boolean-valued power set operation (p. 235 of {cite}`Kunen1980`). In Vopěnka's paper of 1967 such
+names are functions with values in a complete Boolean algebra, and their valuation at an ultrafilter
+is defined by recursion (Section 9, Definition 1, p. 168 of {cite}`Vopenka1967`). Shoenfield
+observed that the construction can be carried out directly for an ordered set, without a Boolean
+algebra (p. 235 of {cite}`Kunen1980`). Shoenfield's paper of 1971 defines the valuation of every set
+of the ground model, the canonical names, and the name of the generic set (Section 4, pp. 361–362 of
+{cite}`Shoenfield1971`). In Grigorieff's paper of 1975, which refers to Easton for the
+generic extension, the valuation of an arbitrary set at a generic set is defined by the recursion of
+this page, and the sets $V^P_\alpha$ and the images of names under automorphisms occur (§2.6 and
+§2.7, p. 455, and §3.1, p. 458 of {cite}`Grigorieff1975`).
 
 The definitions of this page are those of Kunen's books, in which a name is a set of pairs of a name
 and a condition (Definitions VII.2.5, VII.2.6, VII.2.7, VII.2.10, and VII.2.12 of {cite}`Kunen1980`;
@@ -343,9 +352,9 @@ Definitions IV.2.5, IV.2.7, IV.2.9, and IV.2.11 of {cite}`Kunen2011`). There $P$
 element, and in the applications it belongs to a transitive model of set theory, and only the names
 in the model are used; the statements on valuations hold for every subset $G$ of $P$ that contains
 the greatest element, as Kunen remarks (p. 191 of {cite}`Kunen1980`). The examples are from the same
-book (pp. 189–192, and Lemma VII.2.17 of {cite}`Kunen1980`), and so are the images of names under a
-map (Definition VII.7.12 and Lemma VII.7.13 of {cite}`Kunen1980`). Classes of names that are closed
-under subnames, in the place of the names in a model, follow the formalisation in Tau Ceti.
+book (pp. 189–193 of {cite}`Kunen1980`), and so are the images of names under a map (Definition
+VII.7.12 and Lemma VII.7.13 of {cite}`Kunen1980`). Classes of names that are closed under subnames,
+in the place of the names in a model, follow the formalisation in Tau Ceti.
 
 % formalisation-note
 

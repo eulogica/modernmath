@@ -117,30 +117,35 @@ Polish $S_\infty$-space $Y$, and the theorem that $E_1$ is not reducible to an o
 % history
 
 Glimm in 1961 {cite:p}`Glimm1961Transformation` and Effros in 1965 {cite:p}`Effros1965`
-determined when the orbit space of an action has a well-behaved Borel structure, and Harrington,
-Kechris, and Louveau extended their dichotomy to all Borel equivalence relations in 1990
-{cite:p}`HKL1990`. Hjorth remarks that the results on invariant maps in
+determined when the orbit space of an action has a well-behaved Borel structure, as Harrington,
+Kechris, and Louveau report in the paper of 1990 that extends their dichotomy to all Borel
+equivalence relations (p. 906 of {cite}`HKL1990`). Hjorth remarks that the results on invariant maps in
 {prf:ref}`thm-invariant-maps-constant` and {prf:ref}`lem-dense-orbits-gdelta` are implicit in
 classical papers, such as that of Glimm, and appeared independently in several places (Section
 3.4.1 of {cite}`Hjorth2000`).
 
-Generic $F$-ergodicity was defined by Hjorth, as a tool for the theory of turbulence. The aim
-was to find, for classification by countable structures, a parallel to the classical results on
+Generic $F$-ergodicity was defined by Hjorth, as a tool for the theory of turbulence. The aim was
+to find, for classification by countable structures, a parallel to the classical results on
 classification by points of a Polish space (Definition 3.6 and Section 3.4.1 of
-{cite}`Hjorth2000`). The theory dates from the middle of the 1990s, and the book of 2000 is its
-first publication. Hjorth records that Friedman had an earlier, unpublished argument for one
-example, the density ideal (Section 3.4.2 of {cite}`Hjorth2000`); Friedman published it in 2000
-{cite:p}`Friedman2000`. Kechris and Sofronidis established generic ergodicity with respect to
-the actions of $S_\infty$ for the unitary and the self-adjoint operators up to unitary
-equivalence {cite:p}`KechrisSofronidis2001`.
+{cite}`Hjorth2000`). The theory dates from the middle of the 1990s. A survey of Hjorth and
+Kechris of 1997 states the theorem on turbulent actions (Theorem 8.1, p. 337 of
+{cite}`HjorthKechris1997`), and the proofs are in Hjorth's book of 2000. For one example, the
+density ideal, Friedman and Stanley had announced in 1989 that the equivalence relation of its
+cosets does not admit classification by countable structures (p. 896 of
+{cite}`FriedmanStanley1989`), as Hjorth records (Section 3.4.2 of {cite}`Hjorth2000`); Friedman
+published a proof in 2000 (Section 2 of {cite}`Friedman2000`). Kechris and Sofronidis established
+generic ergodicity with respect to the actions of $S_\infty$ for the unitary and the self-adjoint
+operators up to unitary equivalence {cite:p}`KechrisSofronidis2001`.
 
 Kechris and Louveau proved in 1997 that $E_1$ is not Borel reducible to an orbit equivalence
 relation of a Polish group (Theorem 4.2 of {cite}`KechrisLouveau1997`). The proof by generic
-homomorphisms, to which {prf:ref}`rem-generic-ergodicity-uses` refers, is due to Hjorth and is
-given by Gao (Section 10.6 of {cite}`Gao2009`).
+homomorphisms, to which {prf:ref}`rem-generic-ergodicity-uses` refers, is due to Hjorth (Theorem
+8.2, pp. 149–151 of {cite}`Hjorth2000`), and is given by Gao too (Section 10.6 of
+{cite}`Gao2009`).
 
-The text follows Section 3.1 of Hjorth's book {cite:p}`Hjorth2000` and Section 10.1 of Gao's
-book {cite:p}`Gao2009`. Hjorth calls an action properly generically ergodic when every orbit is
-dense and meagre; Gao asks that the orbit equivalence relation be generically ergodic with
-meagre classes. The definition of generic $F$-ergodicity with homomorphisms that are defined on
-a comeagre set is Gao's; in Hjorth's definition they are defined everywhere.
+The text follows Section 3.1 of Hjorth's book {cite:p}`Hjorth2000` and Section 10.1 of Gao's book
+{cite:p}`Gao2009`. Hjorth calls an action properly generically ergodic when every orbit is dense
+and meagre; Gao asks that the orbit equivalence relation be generically ergodic with meagre
+classes. The definition of generic $F$-ergodicity with homomorphisms that are defined on a
+comeagre set is Gao's; in the definitions of Hjorth and of Kechris (Definition 12.1 of
+{cite}`Kechris2002`) they are defined everywhere.

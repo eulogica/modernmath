@@ -109,19 +109,24 @@ Borel equivalence relations. The proof uses Zimmer's superrigidity theorem.
 % history
 
 Sets with countable sections were studied by Lusin in connection with implicit functions that
-take countably many values. Lusin's book of 1930 shows that such a function splits into
-countably many single-valued functions in the classification of Baire (Chapter IV of
-{cite}`Lusin1930Lecons`). Novikov, whose name is printed as Novikoff, proved in 1931 that a
-Borel set in the plane with countable sections has a Borel projection and a Borel uniformisation
-{cite:p}`Novikoff1931`. {prf:ref}`thm-lusin-novikov` is stated in this form by Kechris (Theorem
+take countably many values. His book of 1930 treats Borel sets in finite products of the space
+of irrational numbers: if the sections are countable, the projection is a Borel set (p. 178 of
+{cite}`Lusin1930Lecons`), and the set splits into countably many graphs of Borel functions, one
+of which can be taken over the whole projection (pp. 240–245 of {cite}`Lusin1930Lecons`).
+Novikov, whose name is printed as Novikoff, gave in 1931 another proof that a Borel set in the
+plane with countable sections has a Borel projection and a Borel uniformisation (pp. 12–15 of
+{cite}`Novikoff1931`). {prf:ref}`thm-lusin-novikov` is stated in this form by Kechris (Theorem
 18.10 of {cite}`Kechris1995`).
 
 Countable relations come from ergodic theory. Dye classified the orbits of measure preserving
-automorphisms in 1959 and 1963, and introduced hyperfiniteness for the actions of countable
-groups ({cite}`Dye1959`; {cite}`Dye1963`). Feldman and Moore gave up the group and took as the
-object of study a Borel equivalence relation with countable classes.
-{prf:ref}`thm-feldman-moore`, from 1977, shows that nothing is lost: a group can always be found
-(Theorem 1 of {cite}`FeldmanMoore1977`).
+automorphisms in 1959 and 1963 ({cite}`Dye1959`; {cite}`Dye1963`). He called a group of
+automorphisms approximately finite if any finitely many of its elements can be approximated by
+the elements of a finite group with orbits inside the same orbits (Definition 5.1, p. 142 of
+{cite}`Dye1959`). Feldman and Moore gave up the group and took as the object of study a Borel
+equivalence relation with countable classes. {prf:ref}`thm-feldman-moore`, from 1977, shows that
+nothing is lost: a group can always be found (Theorem 1 of {cite}`FeldmanMoore1977`). They
+define the hyperfinite relations by increasing unions, up to a null set, and say that this is
+the property of Dye (Proposition 4.1, p. 301 of {cite}`FeldmanMoore1977`).
 
 The Borel theory, with no measure given in advance, began with Weiss, whose paper of 1984
 contains much of the equivalence of hyperfiniteness with the action of one automorphism
@@ -132,6 +137,18 @@ hyperfinite relations that are not smooth are bi-embeddable (Theorem 1 of {cite}
 that every countable Borel equivalence relation embeds into $E_\infty$, which they write
 $E(F_2,2)$ (Proposition 1.8 of {cite}`DJK1994`). Gao attributes to them all the results of the
 section on universal relations (Section 7.3 of {cite}`Gao2009`).
+
+That some countable relations are not hyperfinite was shown earlier for other actions. Feldman and
+Moore deduce it in 1977 from the theory of von Neumann algebras for a free group of rotations
+acting on $SO(3)$ by translations, even if a null set is left out (Proposition 4.5, p. 302, and p.
+310 of {cite}`FeldmanMoore1977`). Slaman and Steel prove it in 1988, in a setting where all sets
+of reals are Lebesgue measurable, for the relations given by groups of homeomorphisms of
+$2^{\mathbb{N}}$ that contain two independent Lipschitz homeomorphisms (Theorem 4, p. 52 of
+{cite}`SlamanSteel1988`). For $E_\infty$, Dougherty, Jackson, and Kechris refer to a paper of
+Kechris of 1991, which shows that the relation is not amenable, in the sense of universally
+measurable means (Definition 2.2, p. 185, and the second proof of Theorem 4.2, p. 191 of
+{cite}`Kechris1991`); a proof is in the survey of Jackson, Kechris, and Louveau (Corollary 1.8, p.
+12 of {cite}`JacksonKechrisLouveau2002`).
 
 For some years only two relations strictly between $E_0$ and $E_\infty$ and not bireducible with
 each other were known. They came from results of Adams in ergodic theory. Whether two countable

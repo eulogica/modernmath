@@ -619,12 +619,12 @@ of $H$ onto its image, which is a Heyting subalgebra of $\mathcal{O}(X)$.
 :::{prf:remark} Intuitionistic logic
 :label: rem-heyting-logic
 
-Heyting algebras characterise
-intuitionistic logic algebraically. They are dual to the Brouwerian
-algebras. An instance of the connection with logic is Glivenko's theorem, given here without proof: a formula
-$\alpha$ of the intuitionistic propositional calculus is semantically valid, that is, takes
-the value $1$ under every valuation in the two-element Boolean algebra, if and only if
-$\neg\neg\alpha$ is derivable in that calculus.
+Heyting algebras characterise intuitionistic logic algebraically: a propositional formula is derivable
+in the intuitionistic propositional calculus if and only if it takes the value $1$ under every valuation
+in every Heyting algebra ({prf:ref}`thm-intuitionistic-completeness`). They are dual to the Brouwerian
+algebras. Another instance of the connection with logic is Glivenko's theorem
+({prf:ref}`thm-glivenko`): a propositional formula $\alpha$ takes the value $1$ under every valuation in
+the two-element Boolean algebra if and only if $\neg\neg\alpha$ is derivable in that calculus.
 :::
 
 % history
@@ -632,7 +632,7 @@ $\neg\neg\alpha$ is derivable in that calculus.
 The algebras are named after Heyting, who published a formal system of intuitionistic logic in
 1930 {cite:p}`Heyting1930`. Glivenko had already shown in 1929 that the double negation of every
 classically provable formula is provable in intuitionistic propositional logic
-{cite:p}`Glivenko1929`. This is the theorem in {prf:ref}`rem-heyting-logic`.
+{cite:p}`Glivenko1929`. This is {prf:ref}`thm-glivenko`.
 
 The connection with ordered sets and with topology was found in the second half of the 1930s.
 Stone extended the representation of Boolean algebras to distributive lattices in 1937, with
@@ -675,7 +675,7 @@ and {prf:ref}`prop-pseudocomplement-rules` are taken from this book, except the 
 $0\Rightarrow b$, for monotonicity, and for the double negation. The representation theorem is
 Theorem IV.6.7, p. 65 of {cite}`Rasiowa1974`, which also shows that the space is compact and
 $T_0$, and derives the result from Theorem IV.3.1, pp. 57–58 of {cite}`Rasiowa1974`. The
-algebraic characterisation of intuitionistic logic is the subject of Chapter X of
+algebraic characterisation of intuitionistic logic is the subject of Chapter XI of
 {cite}`Rasiowa1974`.
 
 % formalisation-note

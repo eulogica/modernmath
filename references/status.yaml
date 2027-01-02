@@ -18,6 +18,12 @@
 "lem:hypograph-recovery":
   status: preprint
   reason: Proved in this entry, after an unpublished manuscript; no published source is cited.
+"lem:star-convex-borel":
+  status: preprint
+  reason: Proved in this entry; the published work on the subject only asserts it.
+"thm:ciesla-locally-star-convex-continua":
+  status: preprint
+  reason: Proved in this entry, after an unpublished manuscript; the published proof has the gaps described in the history.
 "prop:star-convex-coding":
   status: preprint
   reason: Proved in this entry, after an unpublished manuscript; no published source is cited.

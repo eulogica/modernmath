@@ -7,7 +7,21 @@ contains new sets.
 
 \begin{definition}[Borel hierarchy]\label{def:borel-hierarchy}
 \uses{def:borel-sets}
-\source{\cite[Section~11.B]{Kechris1995}}
+\earliest{\cite[pp.~156--157 and~161]{Lebesgue1905}, for sets of points of Euclidean spaces and
+through the functions of Baire: a set is $F$ \emph{de classe} $\alpha$ if it is the set of zeros
+of a function of class $\alpha$, but of no function of a lower class, and a set \emph{de rang}
+$\alpha$ is the intersection of a sequence of sets $F$ of classes below $\alpha$. So the sets
+$F$ of class at most $\alpha$ form $\boldsymbol{\Pi}^0_{\alpha+1}$, and the sets of rank at most
+$\alpha$ form $\boldsymbol{\Pi}^0_\alpha$}
+\origin{\cite[p.~431]{Hausdorff1916}, for Euclidean spaces, by recursion from the open sets, with
+unions for the classes of odd index and intersections for those of even index;
+\cite[pp.~307--308]{Hausdorff1919}, for metric spaces, through classes of functions;
+\cite[\S11.B, p.~68]{Kechris1995}}
+\othername{\cite[\S30.II to~IV, pp.~345--347]{Kuratowski1966}: \emph{additive},
+\emph{multiplicative}, and \emph{ambiguous class} $\alpha$, for
+$\boldsymbol{\Sigma}^0_{1+\alpha}$, $\boldsymbol{\Pi}^0_{1+\alpha}$, and
+$\boldsymbol{\Delta}^0_{1+\alpha}$; \cite[\S3.6, p.~116]{Srivastava1998}: the same names, with the
+numbering of this page}
 Let $X$ be a metrizable space and $\omega_1$ the first uncountable ordinal. For
 $1\leq\xi<\omega_1$ define by transfinite recursion
 \[
@@ -24,7 +38,9 @@ $\boldsymbol{\Delta}^0_\xi(X)=\boldsymbol{\Sigma}^0_\xi(X)\cap\boldsymbol{\Pi}^0
 
 \begin{example}\label{ex:borel-hierarchy-low}
 \uses{def:borel-hierarchy}
-\source{\cite[Section~11.B]{Kechris1995}}
+\earliest{\cite[p.~308]{Hausdorff1919}, for metric spaces}
+\origin{\cite[\S11.B, p.~69]{Kechris1995}; \cite[\S3.6, pp.~115--116]{Srivastava1998}}
+\otherhypotheses{\cite[pp.~430--431]{Hausdorff1916} for Euclidean spaces}
 $\boldsymbol{\Sigma}^0_1$ and $\boldsymbol{\Pi}^0_1$ are the open and the
 closed sets, and $\boldsymbol{\Delta}^0_1$ the clopen sets;
 $\boldsymbol{\Sigma}^0_2$ consists of the $F_\sigma$ sets,
@@ -35,7 +51,13 @@ $F_{\sigma\delta}$ sets.
 
 \begin{proposition}\label{prop:hierarchy-inclusions}
 \uses{def:borel-hierarchy}
-\source{\cite[Section~11.B]{Kechris1995}}
+\source{\cite[\S11.B, p.~69]{Kechris1995}}
+\earliest{\cite[pp.~300, 307, and~308]{Hausdorff1919} for the first inclusion, through classes of
+  functions}
+\origin{\cite[\S26, III, p.~161]{Kuratowski1933} for the first inclusion, a sketch by induction;
+  \cite[Proposition~3.6.1, pp.~116--117]{Srivastava1998}}
+\otherhypotheses{\cite[pp.~159--165]{Lebesgue1905} for Euclidean spaces, through classes of
+functions; \cite[pp.~431--432]{Hausdorff1916} for Euclidean spaces, a sketch}
 Let $X$ be a metrizable space and $1\leq\xi<\omega_1$. Then
 $\boldsymbol{\Sigma}^0_\xi(X)\cup\boldsymbol{\Pi}^0_\xi(X)\subseteq\boldsymbol{\Delta}^0_{\xi+1}(X)$,
 and
@@ -48,7 +70,13 @@ and
 
 \begin{proposition}\label{prop:hierarchy-closure}
 \uses{def:borel-hierarchy}
-\source{\cite[Proposition~22.1]{Kechris1995}}
+\earliest{\cite[pp.~302, 307, and~308]{Hausdorff1919} for unions and intersections, through classes of
+  functions; \cite[no.~1, p.~276]{Kuratowski1931Fonctions} for continuous preimages, a sketch: the
+  continuous functions are the functions of class $0$}
+\origin{\cite[Proposition~22.1, p.~167]{Kechris1995}, a sketch by induction on $\xi$}
+\otherhypotheses{\cite[pp.~159 and~162]{Lebesgue1905} for unions and intersections in Euclidean spaces,
+through classes of functions; \cite[p.~432]{Hausdorff1916} for finite unions and intersections in
+Euclidean spaces, a sketch}
 For each $\xi\geq1$, the classes $\boldsymbol{\Sigma}^0_\xi$,
 $\boldsymbol{\Pi}^0_\xi$, and $\boldsymbol{\Delta}^0_\xi$ are closed under
 finite intersections, finite unions, and continuous preimages. Moreover,
@@ -59,7 +87,12 @@ $\boldsymbol{\Delta}^0_\xi$ under complements.
 
 \begin{definition}[Universal sets]\label{def:universal-set}
 \uses{def:borel-hierarchy}
-\source{\cite[Definition~22.2]{Kechris1995}}
+\earliest{\cite[p.~95]{Lusin1925Diagonale}, for the analytic sets of the line, with the line as
+$Y$: \emph{ensemble analytique universel}}
+\origin{\cite[\S1D, p.~35]{Moschovakis1980}, for product spaces;
+\cite[Definition~22.2, p.~167]{Kechris1995}}
+\othermeaning{\cite[\S8.2, p.~253]{Cohn2013}: the set $U$ need not belong to the class, and $Y$ is
+the space $\mathbb{N}^{\mathbb{N}}$}
 Let $\Gamma$ be a class of sets, such as $\boldsymbol{\Sigma}^0_\xi$, and
 $\Gamma(X)$ the sets in $\Gamma$ that are subsets of $X$. A set
 $U\subseteq Y\times X$ is \emph{$Y$-universal} for $\Gamma(X)$ if
@@ -69,7 +102,13 @@ $U_y=\{x : (y,x)\in U\}$.
 
 \begin{theorem}\label{thm:universal-sets}
 \uses{def:universal-set, prop:hierarchy-closure}
-\source{\cite[Theorem~22.3]{Kechris1995}}
+\earliest{\cite[\S26, XIII, pp.~172--174]{Kuratowski1933}, with the irrational numbers in the place of
+  $2^{\mathbb{N}}$; a note says that the Cantor set serves as well}
+\origin{\cite[Theorem~22.3, p.~168]{Kechris1995}}
+\otherhypotheses{\cite[pp.~208--212]{Lebesgue1905} for functions in the place of sets: for each
+countable ordinal $\alpha$, a function $f(t,x)$, not defined everywhere, that has every function of class at most
+$\alpha$ on $(0,1)$ among its sections; \cite[Theorem~3.6.6, pp.~118--119]{Srivastava1998} with
+$\mathbb{N}^{\mathbb{N}}$ in the place of $2^{\mathbb{N}}$}
 Let $X$ be a separable metrizable space and $\xi\geq1$. There is a
 $2^{\mathbb{N}}$-universal set for $\boldsymbol{\Sigma}^0_\xi(X)$, and
 similarly for $\boldsymbol{\Pi}^0_\xi(X)$.
@@ -77,7 +116,11 @@ similarly for $\boldsymbol{\Pi}^0_\xi(X)$.
 
 \begin{theorem}\label{thm:hierarchy-proper}
 \uses{thm:universal-sets, cor:uncountable-polish, prop:hierarchy-inclusions, prop:hierarchy-closure}
-\source{\cite[Theorem~22.4]{Kechris1995}}
+\origin{\cite[Theorem~22.4, p.~168]{Kechris1995}; \cite[Corollary~3.6.8, p.~120]{Srivastava1998}}
+\otherhypotheses{\cite[pp.~205--212]{Lebesgue1905} for functions of real variables: for each
+countable ordinal $\alpha$, a function of class $\alpha$ and of no lower class; a note on
+pp.~162--163 draws the conclusion for sets, for limit ordinals; \cite[\S26, XIV, p.~175]{Kuratowski1933} for the space
+of the irrational numbers}
 Let $X$ be an uncountable Polish space. For each $1\leq\xi<\omega_1$,
 $\boldsymbol{\Sigma}^0_\xi(X)\neq\boldsymbol{\Pi}^0_\xi(X)$. Therefore
 $\boldsymbol{\Delta}^0_\xi(X)\subsetneq\boldsymbol{\Sigma}^0_\xi(X)\subsetneq\boldsymbol{\Delta}^0_{\xi+1}(X)$,
@@ -112,8 +155,13 @@ stage exhausts the hierarchy, by enumerating the functions of each class and app
 argument. This is the origin of Theorem~\ref{thm:hierarchy-proper} and of its proof
 \cite[Section~2.3]{Kanamori2012Cantor}.
 
-Definition~\ref{def:borel-hierarchy}, which starts from the open sets and alternates countable unions with
-complements, goes back to a paper of Hausdorff of 1919 \cite{Hausdorff1919}. Universal sets, as in
+A recursion that starts from the open sets and does not use functions, as in
+Definition~\ref{def:borel-hierarchy}, is in a paper of Hausdorff of 1916. It is written for Euclidean
+spaces, and the classes consist in turn of unions and of intersections of sets of lower classes
+\cite[p.~431]{Hausdorff1916}. In 1919 Hausdorff treated all metric spaces, again through classes of functions
+\cite[pp.~307--308]{Hausdorff1919}. Kuratowski noted in 1931 that the preimage of a set of class $\beta$ under a
+function of class $\alpha$ has the class $\alpha+\beta$ \cite[no.~1, p.~276]{Kuratowski1931Fonctions}, and his textbook of
+1933 defines the classes of sets in metric spaces directly \cite[\S26, II and~III, pp.~160--161]{Kuratowski1933}. Universal sets, as in
 Definition~\ref{def:universal-set}, were defined by Lusin in 1925 for the analytic sets
 \cite{Lusin1925Diagonale}; Lusin credited them to Lebesgue, whose memoir has parametrisations of families
 of functions instead of sets in a product \cite[Section~1H]{Moschovakis1980}.

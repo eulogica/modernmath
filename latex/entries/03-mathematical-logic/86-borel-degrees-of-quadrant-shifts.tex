@@ -6,8 +6,10 @@ Write $B_d=S_d(2)$, $I_d=S_d(\mathbb N)$ and $C_d=S_d(2^{\mathbb N})$ as in Defi
 
 \begin{theorem}[Alphabet and dimension]\label{thm:quadrant-shift-hierarchy}
 \uses{def:quadrant-common-future, def:borel-reduction, def:e1}
-\origin{\cite[ComparisonFullShift, lines~9--21]{WangAboveE12026}}
-\source{\cite[FullShiftEndpoint and ParametricReading]{WangAboveE12026}}
+\origin{\cite[Theorem~1.4, p.~2, with the proofs on pp.~9--18 and~25--26]{Wang2026};
+  \cite[ComparisonFullShift, lines~9--21, with FullShiftEndpoint and ParametricReading]{WangAboveE12026};
+  \cite[Lemmas~10.9 and~10.10, pp.~69--71]{Schneider2026} for $C_d\leq_BB_{d+1}$, the first lemma with a
+  sketch of the proof}
 For every $d\geq2$,
 \[
  B_d<_B I_d<_B C_d\leq_B B_{d+1}.
@@ -19,7 +21,8 @@ For the first two forward reductions apply an injection of alphabets at each sit
 
 \begin{definition}[Residual arrays]\label{def:residual-quadrant-array}
 \uses{def:quadrant-common-future}
-\origin{\cite[QuadrantComparisons, lines~90--133]{WangAboveE12026}}
+\origin{\cite[pp.~3 and~21]{Wang2026}, with hyperplanes in place of the vectors $c$ on p.~3;
+  \cite[QuadrantComparisons, lines~90--133]{WangAboveE12026}}
 Write $R_D$ for $B_D$ restricted to free arrays $x$ satisfying the following condition. For each $c\in\mathbb Z^D$ with both a positive and a negative entry, and each nonzero $h\in\mathbb Z^D$ with $c\cdot h=0$, there exists $m\in\mathbb Z$ such that for every $n\in\mathbb N$ there is $u\in\mathbb N^D$ with
 \[
  \min_i u_i\geq n,\qquad c\cdot u=m,\qquad x(u+h^+)\ne x(u+h^-).
@@ -31,8 +34,10 @@ The order of quantifiers matters. The affine level $m$ may depend on the displac
 
 \begin{theorem}[Decomposition of the binary degree]\label{thm:quadrant-residual-decomposition}
 \uses{def:residual-quadrant-array, def:borel-reduction, def:e1}
-\origin{\cite[ComparisonFinalBenchmarks, lines~8--16]{WangAboveE12026}}
-\source{\cite[ComparisonEndpoints and ComparisonPlanarObservations]{WangAboveE12026}}
+\origin{\cite[Theorem~1.5, p.~3, with Lemma~7.4, p.~21, Theorem~8.2, pp.~22--23, Theorems~9.3 and~9.4,
+  pp.~25--27, and Theorem~11.2, pp.~33--34]{Wang2026};
+  \cite[ComparisonFinalBenchmarks, lines~8--16, with ComparisonEndpoints and
+  ComparisonPlanarObservations]{WangAboveE12026}}
 For $d\geq2$ and $D=d+1$, writing $\sqcup$ for disjoint sum and $\times$ for coordinatewise product, one has
 \[
  B_D\sim_B C_d\sqcup R_D,\qquad I_d\not\leq_B R_D,\qquad
@@ -43,6 +48,7 @@ Also $C_d\times E_1\leq_B B_D$ and $C_2\times E_1\sim_B C_2$.
 
 \begin{corollary}[The remaining comparison]\label{cor:residual-quadrant-comparison}
 \uses{thm:quadrant-shift-hierarchy, thm:quadrant-residual-decomposition}
+\origin{\cite[pp.~2--3]{Wang2026}}
 For $d\geq2$, $B_d<_B B_{d+1}$ and $I_d<_B B_{d+1}$. Moreover $C_d<_B B_{d+1}$ holds if and only if $C_d$ and $R_{d+1}$ are Borel incomparable.
 \end{corollary}
 
@@ -53,14 +59,17 @@ The first two strict inequalities follow by transitivity from Theorem~\ref{thm:q
 
 \begin{definition}[Bernoulli jump]\label{def:quadrant-bernoulli-jump}
 \uses{def:borel-reduction}
-\origin{\cite[QuadrantComparisons, lines~78--80]{WangAboveE12026}}
+\earliest{\cite[Definition~1.2, p.~2250015-2]{ClemensCoskey2022} for every countable group}
+\origin{\cite[Section~2, p.~4]{Wang2026}; \cite[QuadrantComparisons, lines~78--80]{WangAboveE12026}}
+\othername{\cite[Definition~1.2, p.~2250015-2]{ClemensCoskey2022}: $\Gamma$-jump, for the jump given by
+  a countable group $\Gamma$}
 For a Borel equivalence relation $E$ on $X$ and a countable abelian group $H$, its \emph{Bernoulli jump} $E^{[H]}$ on $X^H$ relates $x,y$ if some $c\in H$ satisfies $x(g+c)\mathrel E y(g)$ for every $g\in H$.
 \end{definition}
 
 \begin{theorem}[Comparisons with benchmark relations]\label{thm:quadrant-benchmarks}
 \uses{thm:planar-antidiagonal-shifts, def:quadrant-bernoulli-jump, def:jump, def:e1, def:e0, def:power, def:ell-infinity}
-\origin{\cite[ComparisonFinalBenchmarks, lines~18--29]{WangAboveE12026}}
-\source{\cite[ComparisonEndpoints]{WangAboveE12026}}
+\origin{\cite[Theorem~1.6, p.~3, with Theorems~10.1 and~10.2, pp.~27--30, and Theorem~11.3, p.~34]{Wang2026};
+  \cite[ComparisonFinalBenchmarks, lines~18--29, with ComparisonEndpoints]{WangAboveE12026}}
 Let $R$ be the planar relation of Theorem~\ref{thm:planar-antidiagonal-shifts}, one of $I_d,C_d$ for $d\geq2$, or $B_d$ for $d\geq3$. Each of these shifts may also be restricted to its free part. Then $E_1<_B R$, and $R$ is Borel incomparable with each of $E_0^{\mathbb N}$ and $E_1^{\mathbb N}$.
 
 For any $d\geq2$ commuting Borel selfmaps of a standard Borel space their common-future relation lies strictly below each of $E_1^{[\mathbb Z^{d-1}]}$, $E_1^+$ and bounded difference on real sequences. In dimension three one also has $B_3<_B E_1^{[\mathbb Z]}$.
@@ -70,8 +79,29 @@ One direction of both incomparabilities has a short explanation. For the array s
 
 \history
 
-The comparison manuscript and Lean files in RayjunWang's unreviewed 2026 repository \cite{WangAboveE12026} give the hierarchy, residual decomposition and benchmark comparisons. The manuscript attributes the reduction of $C_d$ to $B_{d+1}$ to Schneider. The strictness of this particular bound is left open there. Exposition by LogicArtificialis.
+The comparison manuscript and Lean files in Wang's 2026 repository \cite{WangAboveE12026} give the
+hierarchy, residual decomposition, and benchmark comparisons. They are also Theorems 1.4, 1.5, and 1.6 of
+Wang's preprint of 1 December 2026 \cite[pp.~2--3]{Wang2026}. Neither work has been refereed. Both attribute
+the reduction of $C_d$ to $B_{d+1}$ to Schneider, whose preprint contains it \cite[Lemmas~10.9 and~10.10,
+pp.~69--71]{Schneider2026}. Both leave open whether this particular bound is strict \cite[p.~3]{Wang2026}.
+
+Clemens and Coskey define the jump $E^{[\Gamma]}$ for every countable group $\Gamma$ \cite[Definition~1.2,
+p.~2250015-2]{ClemensCoskey2022}. Exposition by LogicArtificialis.
 
 % formalisation-note
 
-The Lean statements cover the \href{https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFullShift.lean#L9-L21}{shift hierarchy}, \href{https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFinalBenchmarks.lean#L8-L16}{residual decomposition} and \href{https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFinalBenchmarks.lean#L18-L29}{benchmark comparisons}. A \href{https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonOtherBenchmarks.lean#L113-L125}{further comparison theorem} includes equivalence modulo null sequences and summable symmetric difference. Mathlib supplies \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L155-L158}{standard Borel products}. Tau Ceti treats \href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L213-L219}{Borel reductions of equivalence relations} and their \href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L240}{composition}.
+The Lean statements cover the
+\href{https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFullShift.lean#L9-L21}{shift
+hierarchy},
+\href{https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFinalBenchmarks.lean#L8-L16}{residual
+decomposition} and
+\href{https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonFinalBenchmarks.lean#L18-L29}{benchmark
+comparisons}. A
+\href{https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/ComparisonOtherBenchmarks.lean#L113-L125}{further
+comparison theorem} includes equivalence modulo null sequences and summable symmetric difference. Mathlib
+supplies
+\href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L155-L158}{standard
+Borel products}. Tau Ceti treats
+\href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L213-L219}{Borel
+reductions of equivalence relations} and their
+\href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L240}{composition}.

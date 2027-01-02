@@ -235,25 +235,53 @@ future. For $x=y$ freeness forces $b=b'$ and $v=v'$, hence $a=a'$. The code ther
 
 % history
 
-Theorems A and B in the 2026 repository of Wang {cite:p}`WangAboveE12026` address a question of Grebík and Higgins about commuting maps and
-a conjecture of Schneider on binary shifts. The parity argument follows the accompanying manuscript. The Lean proof instead chooses
-representatives on a closed space of increasing sequences after restricting the alphabet. The source is unreviewed. Exposition by
-LogicArtificialis.
+Theorems A and B in the 2026 repository of Wang {cite:p}`WangAboveE12026` address a question of
+Grebík and Higgins about commuting maps (Question 6.2 of {cite}`GrebikHiggins2026`) and a
+conjecture of Schneider on binary shifts, with a more general one on commuting maps (Conjectures
+1.1 and 1.2, pp. 1–2 of {cite}`Schneider2026`). The arrays $x_s$ of
+{prf:ref}`thm-planar-antidiagonal-shifts` are an example of Schneider, who asked whether the
+relation of the two shifts on them is hypersmooth (Example 7.13, p. 43 of {cite}`Schneider2026`).
+For a single Borel map Dougherty, Jackson, and Kechris proved that the common-future relation,
+which they call tail equivalence, is hypersmooth (Theorem 8.1, p. 214 of {cite}`DJK1994`). Shinko,
+Weilacher, and Yu treat the relations of actions of commutative monoids, and record the question
+whether they are always hypersmooth (p. 2 of {cite}`ShinkoWeilacherYu2026`). The parity argument
+follows the manuscript in Wang's repository. The Lean proof instead chooses representatives on a
+closed space of increasing sequences after restricting the alphabet. The files of the repository
+were uploaded on 28 November 2026 and have not been refereed. Exposition by LogicArtificialis.
 
-Both theorems are also in Wang's preprint of 1 December 2026, which has not been refereed: {prf:ref}`thm-planar-antidiagonal-shifts` is its
-Theorem 1.1, and {prf:ref}`thm-free-binary-quadrant` is its Theorem 1.2 (p. 2 of {cite}`Wang2026`). There the parity argument is stated for
-every Borel cocycle on a hypersmooth relation with values in the group with two elements (Lemma 2.1, p. 5 of {cite}`Wang2026`), and it is
-applied to the second coordinate of the displacement, as in {prf:ref}`rem-displacement-parity-cocycle`. A version for countable abelian
-groups, which covers the other moduli in this remark, is noted there as well (Section 11, p. 31 of {cite}`Wang2026`).
-{prf:ref}`lem-quadrant-overlap-fusion` isolates the construction in the proof of Theorem 1.1 of the preprint (Section 3, pp. 7–8 of
-{cite}`Wang2026`). There the two lists of words with the same bit are found on a closed walk of odd length in a product of graphs whose
-edges are the overlaps (Lemma 2.3, p. 6 of {cite}`Wang2026`). In the proof given here an induction on the length of the words takes the
-place of these walks.
+Both theorems are also in Wang's preprint of 1 December 2026, which has not been refereed:
+{prf:ref}`thm-planar-antidiagonal-shifts` is its Theorem 1.1, and
+{prf:ref}`thm-free-binary-quadrant` is its Theorem 1.2 (p. 2 of {cite}`Wang2026`). There the
+parity argument is stated for every Borel cocycle on a hypersmooth relation with values in the
+group with two elements (Lemma 2.1, p. 5 of {cite}`Wang2026`), and it is applied to the second
+coordinate of the displacement, as in {prf:ref}`rem-displacement-parity-cocycle`. A version for
+countable abelian groups, which covers the other moduli in this remark, is noted there as well
+(Section 11, p. 31 of {cite}`Wang2026`). {prf:ref}`lem-quadrant-overlap-fusion` isolates the
+construction in the proof of Theorem 1.1 of the preprint (Section 3, pp. 7–8 of {cite}`Wang2026`).
+There the two lists of words with the same bit are found on a closed walk of odd length in a
+product of graphs whose edges are the overlaps (Lemma 2.3, p. 6 of {cite}`Wang2026`). In the proof
+given here an induction on the length of the words takes the place of these walks.
 
-Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky independently found commuting Borel maps whose generated relation is not hypersmooth, by a
-different method, in a preprint of 2 December 2026 that has not been refereed either (Theorem 1.1, p. 1 of
-{cite}`BursicsImolayKocsisLyonsVidnyanszky2026`).
+Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky independently found commuting Borel maps whose
+generated relation is not hypersmooth, by a different method, in a preprint of 2 December 2026
+that has not been refereed either (Theorem 1.1, p. 1 of
+{cite}`BursicsImolayKocsisLyonsVidnyanszky2026`). The last sentence of
+{prf:ref}`thm-planar-antidiagonal-shifts` is a case of their result on freely commuting Borel maps
+on the space of the infinite subsets of $\mathbb N$ (Corollary 5.6, p. 14 of
+{cite}`BursicsImolayKocsisLyonsVidnyanszky2026`). Its proof uses that the maps send each set to a
+subset of it.
 
 % formalisation-note
 
-The Lean project contains the [overlap lemma](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/HypersmoothProof/PlanarFusion.lean#L10-L14), the [restricted parity argument](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/HypersmoothProof/PlanarParity.lean#L108-L114), [Theorem A](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/TheoremA.lean#L8-L16) and [Theorem B](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/TheoremB.lean#L8-L10). Background includes [countable products of standard Borel spaces](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L155-L158) in Mathlib and [smooth equivalence relations](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L345) in Tau Ceti.
+The Lean project contains the
+[overlap lemma](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/HypersmoothProof/PlanarFusion.lean#L10-L14),
+the
+[restricted parity argument](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/HypersmoothProof/PlanarParity.lean#L108-L114),
+[Theorem A](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/TheoremA.lean#L8-L16)
+and
+[Theorem B](https://github.com/RayjunWang/AboveE1/blob/debc5542529c921213e2445eb5dd9cf26d687148/Solutions/TheoremB.lean#L8-L10).
+Background includes
+[countable products of standard Borel spaces](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L155-L158)
+in Mathlib and
+[smooth equivalence relations](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L345)
+in Tau Ceti.

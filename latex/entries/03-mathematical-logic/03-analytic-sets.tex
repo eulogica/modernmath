@@ -36,7 +36,14 @@ projection of a closed set. The last description allows arguments with finite se
 
 \begin{definition}[Analytic and coanalytic sets]\label{def:analytic}
 \uses{def:polish-space, def:borel-sets}
-\source{\cite[Definition~14.1]{Kechris1995}; \cite[Exercise~14.6]{Kechris1995}}
+\earliest{\cite[pp.~88--89 and~91]{Souslin1917}, for sets of points of Euclidean spaces: the sets
+that the operation now named after Souslin gives from systems of closed intervals}
+\origin{\cite[pp.~92--93]{Lusin1917}: the sets of values of the functions on the irrational numbers of
+$[0,1]$ that are continuous there; \cite[\S38.I, p.~453]{Kuratowski1966}, with continuous images of
+Borel sets; \cite[Definitions~14.1, 14.5, and~14.10, pp.~85--87]{Kechris1995}}
+\othername{\cite[p.~89]{Souslin1917}: \emph{ensembles} (A);
+\cite[\S38.I, p.~453]{Kuratowski1966}: A sets, and CA sets for the coanalytic sets}
+\othermeaning{\cite[p.~165]{Lebesgue1905}: a name proposed for the Borel sets}
 Let $X$ be a Polish space. A set $A\subseteq X$ is \emph{analytic} if there are
 a Polish space $Y$ and a continuous map $f\colon Y\to X$ with $f(Y)=A$. The class of analytic subsets of $X$ is
 denoted by $\boldsymbol{\Sigma}^1_1(X)$. A set is \emph{coanalytic} if its
@@ -49,7 +56,12 @@ Borel spaces under Borel maps into $X$.
 
 \begin{proposition}\label{prop:analytic-projections}
 \uses{def:analytic}
-\source{\cite[Exercise~14.3]{Kechris1995}}
+\earliest{\cite[\S34, IV, pp.~240--241]{Kuratowski1933}}
+\origin{\cite[Proposition~4.1.1, p.~128]{Srivastava1998};
+\cite[Proposition~8.2.9, p.~251]{Cohn2013}}
+\otherhypotheses{\cite[pp.~90--91]{Souslin1917} for the step from (1) to (2), and
+  \cite[nos.~24 and~36, pp.~24, 43, and~44]{Lusin1927} for the equivalence of (1) and (2), for sets
+  of points of Euclidean spaces}
 Let $X$ be a Polish space and $A\subseteq X$. The following are equivalent.
 \begin{enumerate}
 \item $A$ is analytic.
@@ -62,7 +74,12 @@ Let $X$ be a Polish space and $A\subseteq X$. The following are equivalent.
 
 \begin{proposition}\label{prop:analytic-closure}
 \uses{def:analytic}
-\source{\cite[Proposition~14.4]{Kechris1995}; \cite[Section~14.A]{Kechris1995}}
+\earliest{\cite[\S33, II, Corollaire~3, p.~232, and \S34, III, pp.~236--240]{Kuratowski1933}}
+\origin{\cite[Theorem~13.7, p.~83, and Proposition~14.4, p.~86]{Kechris1995};
+\cite[Proposition~4.1.2, p.~129]{Srivastava1998};
+\cite[Propositions~8.2.2 to~8.2.6, pp.~248--250]{Cohn2013}}
+\otherhypotheses{\cite[nos.~34 and~35, pp.~38--42]{Lusin1927} for unions, intersections, and
+Borel sets in Euclidean spaces}
 Let $X,Y$ be Polish spaces. Countable unions and countable intersections of
 analytic subsets of $X$ are analytic. If $f\colon X\to Y$ is Borel and
 $A\subseteq X$, $B\subseteq Y$ are analytic, then $f(A)$ and $f^{-1}(B)$ are
@@ -71,7 +88,9 @@ analytic. Every Borel set is analytic.
 
 \begin{theorem}[Analytic sets that are not Borel]\label{thm:analytic-not-borel}
 \uses{def:analytic, cor:uncountable-polish}
-\source{\cite[Theorem~14.2]{Kechris1995}}
+\origin{\cite[Theorem~14.2, p.~85]{Kechris1995}; \cite[Theorem~4.1.5, p.~130]{Srivastava1998}}
+\otherhypotheses{\cite[pp.~64--68]{LusinSierpinski1923} for the line;
+\cite[\S38.VI, p.~460]{Kuratowski1966} for the space of the irrational numbers}
 Let $X$ be an uncountable Polish space. Then there is an analytic subset of
 $X$ that is not Borel, that is, $\mathbf{B}(X)\subsetneq\boldsymbol{\Sigma}^1_1(X)$.
 \end{theorem}
@@ -83,7 +102,14 @@ the Borel maps between standard Borel spaces.
 
 \begin{theorem}[Lusin separation theorem]\label{thm:lusin-separation}
 \uses{def:analytic, def:standard-borel}
-\source{\cite[Theorem~14.7]{Kechris1995}}
+\earliest{\cite[\S35, III, pp.~249--251]{Kuratowski1933}}
+\origin{\cite[Theorem~14.7, p.~87]{Kechris1995}; \cite[Theorem~4.4.1, pp.~147--148]{Srivastava1998};
+\cite[Theorem~8.3.1, pp.~257--258]{Cohn2013}}
+\otherhypotheses{\cite[pp.~58--60]{LusinSierpinski1923} and
+\cite[nos.~42 to~44, pp.~51--55]{Lusin1927} for sets of points of Euclidean spaces}
+\flawed{\cite[p.~60]{LusinSierpinski1923}: Cantor's theorem on decreasing sequences of closed sets is applied to sets
+  that are not assumed to be bounded (noted by ModernMath; the result is true, since the proof works in each closed
+  unit cube, and countably many of these cover the space)}
 Let $X$ be a standard Borel space and $A,B\subseteq X$ disjoint analytic sets.
 Then there is a Borel set $C\subseteq X$ separating $A$ from $B$, that is,
 $A\subseteq C$ and $C\cap B=\emptyset$.
@@ -91,7 +117,13 @@ $A\subseteq C$ and $C\cap B=\emptyset$.
 
 \begin{theorem}[Souslin's theorem]\label{thm:souslin}
 \uses{thm:lusin-separation, prop:analytic-closure}
-\source{\cite[Theorem~14.11]{Kechris1995}}
+\earliest{\cite[\S35, III, Corollaire~1, p.~251]{Kuratowski1933}}
+\origin{\cite[Theorem~14.11, p.~88]{Kechris1995}; \cite[Theorem~4.4.3, p.~148]{Srivastava1998};
+\cite[Corollary~8.3.3, p.~258]{Cohn2013}}
+\otherhypotheses{\cite[p.~60]{LusinSierpinski1923} and \cite[p.~55]{Lusin1927} for sets of points
+of Euclidean spaces}
+\flawed{\cite[p.~60]{LusinSierpinski1923}: the proof uses the separation of two disjoint sets, where Cantor's theorem
+  is applied to closed sets that are not assumed to be bounded (noted by ModernMath; the result is true)}
 Let $X$ be a standard Borel space. Then
 $\mathbf{B}(X)=\boldsymbol{\Delta}^1_1(X)$: a subset of $X$ is Borel if and
 only if it is both analytic and coanalytic.
@@ -106,7 +138,12 @@ $A\subseteq C$ and $C\cap(X\setminus A)=\emptyset$, so $A=C$.
 
 \begin{theorem}\label{thm:borel-graph}
 \uses{thm:souslin, prop:analytic-projections}
-\source{\cite[Theorem~14.12]{Kechris1995}}
+\earliest{\cite[\S35, V, 1 to~3, pp.~253--254]{Kuratowski1933} for the step from an analytic graph to a
+  Borel function and for the last claim}
+\origin{\cite[Theorem~14.12, p.~88]{Kechris1995}; \cite[Theorem~4.5.2, p.~150]{Srivastava1998};
+\cite[Proposition~8.3.4, p.~258]{Cohn2013}}
+\otherhypotheses{\cite[nos.~52 and~53, pp.~62--63]{Lusin1927} for functions of real variables with
+a Borel graph}
 Let $X,Y$ be standard Borel spaces and $f\colon X\to Y$. The following are
 equivalent: $f$ is Borel; the graph of $f$ is Borel; the graph of $f$ is
 analytic. In particular, every Borel bijection between standard Borel spaces
@@ -123,7 +160,15 @@ analytic, so $f^{-1}(A)$ is Borel by Theorem~\ref{thm:souslin}.
 
 \begin{theorem}[Borel maps onto countably separated spaces]\label{thm:borel-surjection}
 \uses{def:standard-borel, def:countably-generated}
-\source{\cite[Theorem~8.6.7]{Cohn2013}; \cite[Theorem~4.5.7]{Srivastava1998}}
+\earliest{\cite[Theorem~3, p.~3]{Blackwell1956} for the last claim}
+\origin{\cite[Theorem~8.6.7, pp.~272--273]{Cohn2013} for the last claim, and
+\cite[Corollary~8.6.9, p.~273]{Cohn2013} for the fact behind item (1) for surjective $f$: each
+countable family in $\mathcal{T}$ that separates the points of $Z$ generates $\mathcal{T}$;
+\cite[Theorem~4.5.7, p.~154]{Srivastava1998} for the last claim}
+\othername{\cite[Theorem~4.5.7, p.~154]{Srivastava1998}: \emph{Blackwell--Mackey theorem}, for the
+last claim}
+\otherhypotheses{\cite[Corollary~4 and Theorem~4(a), p.~4]{Blackwell1956} for items (1) and (2),
+for maps into separable metric spaces}
 Let $X$ be a standard Borel space, let $(Z,\mathcal{T})$ be a measurable space, and let
 $f\colon X\to Z$ be a measurable map such that $f(X)$, with the $\sigma$-algebra
 $\mathcal{T}|f(X)=\{T\cap f(X):T\in\mathcal{T}\}$, is countably separated.
@@ -160,7 +205,10 @@ measurable sets $B\subseteq W$.
 
 \begin{theorem}[Perfect set theorem for analytic sets]\label{thm:perfect-set-analytic}
 \uses{def:analytic, thm:perfect-set-borel}
-\source{\cite[Exercise~14.13]{Kechris1995}}
+\earliest{\cite[\S32, V, Corollaire~1, pp.~227--229, and \S35, I, p.~246]{Kuratowski1933}}
+\origin{\cite[Theorem~4.3.5, p.~142]{Srivastava1998}}
+\otherhypotheses{\cite[no.~25, pp.~24--25]{Lusin1927} for sets of points of Euclidean spaces, with
+a perfect set in the place of the copy of $2^{\mathbb{N}}$}
 Let $X$ be a Polish space and $A\subseteq X$ an analytic set. Either $A$ is
 countable or $A$ contains a homeomorphic copy of $2^{\mathbb{N}}$.
 \end{theorem}
@@ -312,7 +360,6 @@ $\mathrm{Tr}_\infty$ of the trees of unbounded height takes the place of $\mathr
 
 \begin{corollary}[Trees of unbounded height]\label{cor:trees-of-unbounded-height-with-a-branch}
 \uses{def:space-of-trees, prop:properties-of-the-space-of-trees, def:complete-set, def:borel-sets}
-\origin{\cite[Theorem~4, p.~1538]{ForemanRudolphWeiss2011} (completeness for Borel maps, without a proof)}
 There is a continuous map $\Phi\colon\mathrm{Tr}\to\mathrm{Tr}_\infty$ such that a tree $T$ on $\mathbb{N}$ is ill-founded if and
 only if $\Phi(T)$ is ill-founded. The set $\mathrm{IF}$ is a $\boldsymbol{\Sigma}^1_1$-complete subset of the Polish space
 $\mathrm{Tr}_\infty$, and it is not a Borel subset of $\mathrm{Tr}_\infty$.
@@ -345,6 +392,8 @@ descriptive set theory.
 
 \begin{theorem}[Borel maps and complete analytic sets]\label{thm:borel-maps-and-complete-analytic-sets}
 \uses{def:complete-set, def:analytic, def:zero-dimensional-space, def:borel-sets}
+\earliest{\cite[Theorem, pp.~1811--1813]{Kechris1997}, put for the coanalytic sets, that is, for the
+  complements}
 \source{\cite[Theorem, p.~1811, and Remark~(i), p.~1813]{Kechris1997}}
 Let $Y$ be a Polish space, and let $C\subseteq Y$. Suppose that for every zero-dimensional Polish space $X$ and every analytic
 set $B\subseteq X$ there is a Borel map $f\colon X\to Y$ with $f^{-1}(C)=B$. Then $C$ is $\boldsymbol{\Sigma}^1_1$-hard. If $C$ is
@@ -383,18 +432,23 @@ shows that they include the projections of the Borel sets, and announces that so
 of this kind (Theorem~\ref{thm:souslin}) \cite{Souslin1917}. It was the only publication of Souslin, who died of typhus
 in 1919, at the age of 25 \cite[Section~2.5]{Kanamori2012Cantor}.
 
-Lusin added in a companion note that these sets are Lebesgue measurable, and credited to Souslin the
-theorem that an uncountable one contains a perfect set (Theorem~\ref{thm:perfect-set-analytic})
-\cite{Lusin1917}. The first published proof of Theorem~\ref{thm:souslin} is in a joint paper of Lusin and
-Sierpi\'nski of 1918 \cite{LusinSierpinski1918}, and another followed in 1923
-\cite{LusinSierpinski1923}. Lusin's memoir of 1927 contains the separation theorem in the general form of
-Theorem~\ref{thm:lusin-separation}, and shows that Lebesgue's assertions on implicitly defined functions
-were true although their proof was not \cite{Lusin1927}. The use of separation to prove that a function
-with a Borel graph is Borel, as in Theorem~\ref{thm:borel-graph}, belongs to the same circle of ideas; see
-the historical remarks of Moschovakis \cite[Section~2I]{Moschovakis1980}. Blackwell studied
-countably generated $\sigma$-algebras of Borel sets in 1956 \cite{Blackwell1956}. The theorem on unions of atoms
-mentioned in Theorem~\ref{thm:borel-surjection} is called Blackwell's theorem by Cohn, whose proof the text
-adapts \cite[Theorem~8.6.7]{Cohn2013}, and the Blackwell--Mackey theorem by Srivastava \cite[Theorem~4.5.7]{Srivastava1998}.
+Lusin added in a companion note that these sets are Lebesgue measurable, and credited to Souslin the theorem
+that an uncountable one contains a perfect set (Theorem~\ref{thm:perfect-set-analytic}) \cite{Lusin1917}.
+According to Moschovakis, the first published proof of Theorem~\ref{thm:souslin} is in a joint paper of Lusin
+and Sierpi\'nski of 1918 \cite{LusinSierpinski1918}; see \cite[p.~114]{Moschovakis1980}. Another followed in
+1923, in a paper that describes an analytic set of numbers and proves that it is not Borel
+\cite[pp.~58--68]{LusinSierpinski1923}; the proof already separates two disjoint analytic sets
+\cite[pp.~58--60]{LusinSierpinski1923}. Lusin's memoir of 1927 states this as a theorem, in the general
+form of Theorem~\ref{thm:lusin-separation}, and shows that Lebesgue's assertions on implicitly defined
+functions were true although their proof was not \cite{Lusin1927}. These works treat sets of points of
+Euclidean spaces; Kuratowski's textbook of 1933 has the theorems for all complete separable metric
+spaces \cite[\S\S34 and~35, pp.~234--254]{Kuratowski1933}. The use of separation to prove that a function with a Borel graph
+is Borel, as in Theorem~\ref{thm:borel-graph}, belongs to the same circle of ideas; see the historical remarks
+of Moschovakis \cite[Section~2I]{Moschovakis1980}. Blackwell studied countably generated $\sigma$-algebras of
+Borel sets in 1956 \cite{Blackwell1956}. The theorem on unions of atoms mentioned in
+Theorem~\ref{thm:borel-surjection} is called Blackwell's theorem by Cohn, whose proof the text adapts
+\cite[Theorem~8.6.7]{Cohn2013}, and the Blackwell--Mackey theorem by Srivastava
+\cite[Theorem~4.5.7]{Srivastava1998}.
 
 The sets were first called sets (A) or Souslin sets. The name analytic set was traced by Lusin to
 Lebesgue's memoir, where an example of a non-Borel set turned out to be analytic

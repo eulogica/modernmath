@@ -143,7 +143,8 @@ transported from $N_\beta$.
 :::{prf:lemma} Closed ranges
 :label: lem-cc-closed-image
 
-Let $T\colon X\to Y$ be an injective operator between Fréchet spaces. Then $TX$
+Let $T\colon X\to Y$ be an injective operator between separable Fréchet spaces. Then
+$TX$
 is closed in $Y$ if and only if $T$ is an isomorphism of $X$ onto $TX$. If $TX$ is
 dense in $Y$ and $TX\in\boldsymbol\Pi^0_2(Y)$, then $TX=Y$.
 :::
@@ -3881,13 +3882,15 @@ $A$ as a subset of $\mathbb R^{\mathbb N}$, not the complexity of $\mathcal F$.
 
 For a Schauder basis $(x_n)$ of a Banach space $X$, the equivalence relation
 $E(X,(x_n))$ on $\mathbb R^{\mathbb N}$ is $a\mathrel{E(X,(x_n))}b$ if and only if
-$a-b\in A_X$. For a Schauder decomposition $(X_n)_{n\in\mathbb N}$ of a
-separable Banach space $X$, with partial-sum projections $P_m$, the equivalence
-relation $E_{(X_n)}$ on the Polish space $\prod_nX_n$ is $a\mathrel{E_{(X_n)}}b$ if and
-only if $\sum_n(a_n-b_n)$ converges in $X$; a
+$a-b\in A_X$. A *Schauder decomposition* of a separable Banach space $X$ is a sequence
+$(X_n)_{n\in\mathbb N}$ of closed subspaces, possibly zero, such that every $x\in X$ has a unique
+expansion $x=\sum_nx_n$ with $x_n\in X_n$, convergent in norm; its partial-sum projections $P_m$
+are uniformly bounded. The equivalence relation $E_{(X_n)}$ on the Polish space $\prod_nX_n$ is
+$a\mathrel{E_{(X_n)}}b$ if and only if $\sum_n(a_n-b_n)$ converges in $X$; a
 *successive block sequence* of the decomposition consists of nonzero vectors
-$w_j\in\sum_{n\in I_j}X_n$ for successive finite intervals $I_j$ of $\mathbb N$. These
-are the *Schauder equivalence relations*; two of them are *compatible* if
+$w_j\in\sum_{n\in I_j}X_n$ for successive finite intervals $I_j$ of $\mathbb N$. The relations
+$E(X,(x_n))$, and the relations $E_{(X_n)}$ of the decompositions with infinitely many nonzero
+summands, are the *Schauder equivalence relations*; two of them are *compatible* if
 some Schauder equivalence relation is Borel reducible to both. For a Banach space $X$,
 let $c(X)$ be the space of norm convergent sequences in $X^{\mathbb N}$, and let
 $E_{\mathrm{conv}}(X)$ be the coset relation of $c(X)$ on $X^{\mathbb N}$.
@@ -4035,9 +4038,14 @@ $E(X,(x_n))$ is not compatible with $E_{c_0}$.
 :::
 
 :::{prf:proof}
-The relation $E_{c_0}$ is minimal among the Schauder equivalence
-relations: a Schauder relation Borel reducible to $E_{c_0}$ is bireducible with it. This is
-used here without proof. So
+The relation $E_{c_0}$ is minimal among the Schauder equivalence relations: a Schauder relation
+Borel reducible to $E_{c_0}$ is bireducible with it. For the relation of a basis this is used here
+without proof. Let $(X_n)$ be a Schauder decomposition with infinitely many nonzero summands and
+$E_{(X_n)}\leq_BE_{c_0}$. Choose $n_0<n_1<\cdots$ and unit vectors $y_k\in X_{n_k}$, and let $Y$ be
+their closed span. As the partial-sum projections are uniformly bounded, $(y_k)$ is a Schauder
+basis of $Y$, and the continuous map that sends $a\in\mathbb R^{\mathbb N}$ to the sequence with
+$a_ky_k$ at the place $n_k$ and $0$ at the other places reduces $E(Y,(y_k))$ to $E_{(X_n)}$. So
+$E(Y,(y_k))\leq_BE_{c_0}$, and $E_{c_0}\leq_BE(Y,(y_k))\leq_BE_{(X_n)}$ by the case of a basis. So
 $E(X,(x_n))$ and $E_{c_0}$ have a common Schauder lower bound exactly when
 $E_{c_0}\leq_BE(X,(x_n))$, and {prf:ref}`thm-cc-schauder-c0-criterion` applies. A
 hereditarily indecomposable space contains no copy of $c_0$, which is the direct sum
@@ -4523,14 +4531,21 @@ this copy of $\ell^1$.
 
 % history
 
-Which Borel classes the linear subspaces of Banach spaces can have was asked in the early years
-of Studia Mathematica. Mazur and Sternbach proved in 1933 that a linear $G_\delta$ subset of a
-Banach space is closed, and that every infinite-dimensional Banach space has a linear subspace
-which is the intersection of an $F_\sigma$ and a $G_\delta$ set without being an $F_\sigma$ set
-{cite:p}`MazurSternbach1933`. Klee answered in 1958 their question whether there are subspaces
-of arbitrarily high class: in an infinite-dimensional separable Banach space there are dense
-linear subspaces of every additive class that are not of the multiplicative class of the same
-index {cite:p}`Klee1958`.
+Which Borel classes the linear subspaces of Banach spaces can have was asked in the early years of
+Studia Mathematica (p. 189 of {cite}`Klee1958`). Mazur and Sternbach proved in 1933 that a linear
+$G_\delta$ subset of a Banach space is closed, and that every infinite-dimensional Banach space
+has a linear subspace which is the intersection of an $F_\sigma$ and a $G_\delta$ set without
+being an $F_\sigma$ set (pp. 48 and 50–51 of {cite}`MazurSternbach1933`). Banach reports both
+results in his book, and adds that Mazur and he had found in every such space a linear subspace
+which is an $F_{\sigma\delta}$ but not a $G_{\delta\sigma}$ set (p. 235 of {cite}`Banach1932`).
+The book also contains the criterion for closed ranges of {prf:ref}`lem-cc-closed-image` (Chapter
+III, Theorems 1 and 5, pp. 36 and 41 of {cite}`Banach1932`) and the coefficient space of a basis
+(pp. 110–111 of {cite}`Banach1932`). Klee answered in 1958 the question of Mazur and Sternbach
+whether there are subspaces of arbitrarily high class: in an infinite-dimensional separable Banach
+space there are dense linear subspaces of every additive class that are not of the multiplicative
+class of the same index (Theorem A, p. 189 of {cite}`Klee1958`). According to a note added in
+proof there, Banach had announced an affirmative answer in 1940, and Mazur had presented a proof
+in 1957.
 
 The images of separable Fréchet spaces, the Fréchet subspaces of this page, were studied by
 Saint Raymond in a paper of 1976, under the name of spaces with a separable model (Definition 1
@@ -4553,92 +4568,119 @@ criterion {eq}`eq-cc-additive-closed-sum` is Remark 1.6(4), p. 42 of {cite}`BDP2
 biduals of Fréchet spaces see p. 38 of {cite}`BDP2000`. They also listed the classes that occur
 in a fixed Banach space (Theorems 2.6–2.8 and Proposition 2.10 of {cite}`BDP2000`), except
 $D(\boldsymbol\Pi^0_{1+\lambda+1})$ with $\lambda$ zero or a limit. The case $\lambda=0$ was
-known to them; the others are their (Question 2.11, p. 47 of {cite}`BDP2000`).
+known to them; the others are Question 2.11, p. 47 of {cite}`BDP2000`.
+{prf:ref}`lem-cc-additive-uniqueness` follows from a theorem that Kindermann and Hofmann credit
+to Barnes and to Embry: for bounded operators $A\colon X\to Y$ and $B\colon X\to Z$ between Banach
+spaces, the range of $B^*$ is contained in that of $A^*$ if and only if there is a constant $C$
+with $\|Bx\|\leq C\|Ax\|$ for all $x$ ({cite}`Embry1973`; see Theorem 7.4(1), p. 13 of
+{cite}`KindermannHofmann2025`).
 
 Ding and Gao, who speak of SB subspaces (Theorem 1.1 of {cite}`DingGao2008`), and Malicki, who
 speaks of Polishable subspaces (Corollary 4 of {cite}`Malicki2008`), came to the subject from
-Polishable subgroups. In papers received early in 2007 they proved that every
-infinite-dimensional separable Banach space has Banach subspaces of arbitrarily high Borel
-class. Malicki asked whether the images of a single Banach space can have unbounded complexity
-in a given one, and whether for some space all nontrivial Polishable subspaces have class above
-a given $\alpha$ (p. 322 of {cite}`Malicki2008`); both answers are contained in Theorems 2.6 and
-2.7 of {cite}`BDP2000` ({prf:ref}`rem-cc-malicki-questions`). Lupini classified the complexity
-classes of all Fréchet and Banach subspaces along with those of Polish subgroups. The text
-follows the corrected and extended version of Lupini's paper
-{cite:p}`LupiniPolishSubgroupsArXiv2026`, which answers Question 2.11
-({prf:ref}`thm-cc-bdp-question`), as already its Corrigendum did (Section 7.5 of
-{cite}`LupiniCorrigendum2026`); for nuclear operators see Theorem B(4), Sections 4.1 and 4.5 of
-{cite}`LupiniOperatorImages2026`. The problem list of Banakh, Cauty, and Zarichnyi of 2007 states
-that all these classes contain operator images (p. 615 of {cite}`BanakhCautyZarichnyi2007`), but
-{cite:p}`BDP2000`, which it cites, gives no construction for the classes of that question.
+Polishable subgroups. In papers received early in 2007 they proved that every infinite-dimensional
+separable Banach space has Banach subspaces of arbitrarily high Borel class. Malicki asked whether
+the images of a single Banach space can have unbounded complexity in a given one, and whether for
+some space all nontrivial Polishable subspaces have class above a given $\alpha$ (p. 322 of
+{cite}`Malicki2008`); both answers are contained in Theorems 2.6 and 2.7 of {cite}`BDP2000`
+({prf:ref}`rem-cc-malicki-questions`). Lupini classified the complexity classes of all Fréchet and
+Banach subspaces along with those of Polish subgroups {cite:p}`LupiniJEMS2026`. The text follows
+the corrected and extended version of Lupini's paper {cite:p}`LupiniPolishSubgroupsArXiv2026`,
+which answers Question 2.11 ({prf:ref}`thm-cc-bdp-question`), as already its Corrigendum did
+(Section 7.5 of {cite}`LupiniCorrigendum2026`); for nuclear operators see Theorem B(4), Sections
+4.1 and 4.5 of {cite}`LupiniOperatorImages2026`. The problem list of Banakh, Cauty, and Zarichnyi
+of 2007 states that all these classes contain operator images (p. 615 of
+{cite}`BanakhCautyZarichnyi2007`), but {cite:p}`BDP2000`, which it cites, gives no construction
+for the classes of that question.
 
 The additive classes of {prf:ref}`thm-cc-successor-additive` are those of Theorem 2.7 of
-{cite}`BDP2000`. For $n\geq2$ the proof there uses Case 2 of the proof of Theorem 1.10, pp.
-43–44 of {cite}`BDP2000`, where a derived set is said to be norm closed and the identity of
+{cite}`BDP2000`. For $n\geq2$ the proof there uses Case 2 of the proof of Theorem 1.10, pp. 43–44
+of {cite}`BDP2000`, where a derived set is said to be norm closed and the identity of
 {prf:ref}`rem-cc-additive-bdp`(2) is used; the step (3) of that remark concerns (Theorem 2.6, p.
 46 of {cite}`BDP2000`). Lupini showed that the first claim fails in every instance
 ({prf:ref}`prop-cc-case2-never`), and proved the theorem by quotient norms and saturated fibres
 (Theorem 12.1 of {cite}`LupiniPolishSubgroupsArXiv2026`; Section 6 of
-{cite}`LupiniOperatorImages2026`). This does not recover (Theorem 1.10(2) of {cite}`BDP2000`)
-when only the bidual is separable. The theorem answers a question of Hjorth, Kechris, and Louveau
-({prf:ref}`cor-cc-hkl-question`). In a paper received in December 1996 they found the potential
-classes for closed subgroups of $S_\infty$, and showed that from the third level on the
-potential class of a coset relation is the class of the subgroup (Theorem 1 and Proposition 5.1,
-pp. 65 and 88 of {cite}`HKL1998`). For general Polish groups, they remarked, very little was
-known about the potential Wadge classes, not even whether $\boldsymbol\Sigma^0_3$ occurs (p. 68
-of {cite}`HKL1998`).
+{cite}`LupiniOperatorImages2026`). At the double successor indices this does not recover Theorem
+1.10(2) of {cite}`BDP2000` when only the bidual is separable. The theorem answers a question of
+Hjorth, Kechris, and Louveau ({prf:ref}`cor-cc-hkl-question`). In a paper received in December
+1996 they found the potential classes for closed subgroups of $S_\infty$, and showed that from the
+third level on the potential class of a coset relation is the class of the subgroup (Theorem 1 and
+Proposition 5.1, pp. 66 and 88 of {cite}`HKL1998`). For general Polish groups, they remarked, very
+little was known about the potential Wadge classes, not even whether $\boldsymbol\Sigma^0_3$
+occurs (p. 68 of {cite}`HKL1998`).
 
-Ding introduced the equivalence relation of a Schauder basis in a preprint of 2015 (Question 7.3
-of {cite}`Ding2015`; Definition 2.2 of {cite}`Ding2017`), and asked whether a
-$\boldsymbol\Delta^0_3$ coefficient space is always a difference of two $\boldsymbol\Sigma^0_2$
-sets (Question 6.3(I), p. 1479 of {cite}`Ding2017`), and whether
+Ding introduced the equivalence relations of Schauder bases and of Schauder decompositions in a
+preprint of 2015 (Definitions 2.1 and 2.2, pp. 4–5 of {cite}`Ding2015`; Definitions 2.1 and 2.2,
+pp. 1461–1462 of {cite}`Ding2017`), and asked there (Question 7.3, p. 29 of {cite}`Ding2015`)
+whether a $\boldsymbol\Delta^0_3$ coefficient space is always a difference of two
+$\boldsymbol\Sigma^0_2$ sets (Question 6.3(I), p. 1479 of {cite}`Ding2017`), and whether
 $\boldsymbol\Pi^0_3$-completeness gives a reduction of $E_{c_0}$ (Question 6.3, p. 1479 of
-{cite}`Ding2017`). The first answer is positive, by Theorem 1.3, with $\alpha=1$ of
-{cite}`BDP2000`; Lupini states it in p. 2198 of {cite}`LupiniJEMS2026` and returns to it in
+{cite}`Ding2017`). The first answer is positive, by Theorem 1.3, with $\alpha=1$, of
+{cite}`BDP2000`; Lupini states it on p. 2198 of {cite}`LupiniJEMS2026` and returns to it in
 Theorem A(i), Section 5.4, Proposition 5.6 of {cite}`LupiniOperatorImages2026`. The second is
 negative ({prf:ref}`thm-cc-ding-ii`). {prf:ref}`cor-cc-schauder-c0-compatible` settles a case of
 another question of Ding (Question 6.5 of {cite}`Ding2017`). Ma showed that $E_{c_0}$ is minimal
-among these relations, and one implication of {prf:ref}`thm-cc-schauder-c0-criterion` is a case
-of Ma's results (Theorems 1.1 and 1.3 of {cite}`Ma2017`); $E_{\mathrm{conv}}$ is the relation of
-Ding and Zheng {cite:p}`DingZheng2025`. The space $B_\infty$ is that of Ghoussoub and Maurey
-{cite:p}`GhoussoubMaurey1985` and of their paper with Schachermayer
-{cite:p}`GhoussoubMaureySchachermayer1987`. For weak unit balls and the James tree space see
-also Theorem 1.27(3) and Section 2.II of {cite}`Banakh2000WeakBalls` and Section 3.1 and Theorem
-3.7 of {cite}`ArgyrosGonzalezMotakis2026`, and for filter bases the paper of Avilés, Rosendal,
-Taylor, and Tradacete (Theorem 1.18 and Remark 3.2 of {cite}`AvilesRosendalTaylorTradacete2026`).
+among these relations, and one implication of {prf:ref}`thm-cc-schauder-c0-criterion` is a case of
+Ma's results (Theorems 1.1 and 1.3 of {cite}`Ma2017`); for unconditional bases Ding had obtained
+the theorem from a theorem of James (p. 1479 of {cite}`Ding2017`). The relation
+$E_{\mathrm{conv}}$ is the relation of Ding and Zheng {cite:p}`DingZheng2025`. Ghoussoub and
+Maurey constructed the space $JT_\infty$ in 1985, and proved that its predual $B_\infty$ fails the
+point of continuity property ({cite}`GhoussoubMaurey1985`; see Section 4.d.3, p. 227 of
+{cite}`FetterGamboadeBuen1997`). In a paper of 1987 with Schachermayer they proved that $B_\infty$
+has a weaker property, the convex point of continuity property
+({cite}`GhoussoubMaureySchachermayer1987`; see Section 4.d.3, p. 228 of
+{cite}`FetterGamboadeBuen1997`). Banakh recalls the construction and these properties (pp. 28–30
+of {cite}`Banakh2000WeakBalls`). For weak unit balls and the James tree space see also Theorem
+1.27(3), p. 23 of {cite}`Banakh2000WeakBalls` and Section 3.1 and Theorem 3.7 of
+{cite}`ArgyrosGonzalezMotakis2026`, and for filter bases the paper of Avilés, Rosendal, Taylor,
+and Tradacete (Theorem 1.18 and Remark 3.2 of {cite}`AvilesRosendalTaylorTradacete2026`).
 
 [](#sec-cc-adjoint-profiles) rests on theorems of Ostrovskii: the dual of a separable
-nonquasireflexive space has total subspaces of every countable order (unnumbered theorem,
-English translation p. 1 of {cite}`Ostrovskii1987`; Theorem 2.3 and Remark 2.4(b) of
+nonquasireflexive space has total subspaces of every countable successor order (unnumbered
+theorem, English translation p. 1 of {cite}`Ostrovskii1987`; Theorem 2.3 and Remark 2.4(b) of
 {cite}`Ostrovskii2001`) (for complex scalars see Proposition 4.1 of
-{cite}`GarciaKalendaMaestre2010`), also with nowhere norming derived sets
-{cite:p}`Ostrovskii1993`. The method of polynomial moments of
-{prf:ref}`prop-cc-entire-kernel-profile` is Ostrovskii's as well (Theorem 1 of
-{cite}`Ostrovskii1994`; Proposition 3.6 of {cite}`Ostrovskii2001`). Jiménez-Sevilla and Lajara
-proved a realisation theorem by nuclear operators for real spaces, with avoidance of given
-operator ranges (Theorem 3.1 of {cite}`JimenezSevillaLajara2023`);
-{prf:ref}`cor-cc-simultaneous-avoidance` uses Corollary 4.11 of
-{cite}`JimenezSevillaLajaraRuizRisueno2026b`. James's space comes from Example, p. 523 of
-{cite}`James1950`, and the biorthogonal systems from {cite}`OvsepianPelczynski1975`.
+{cite}`GarciaKalendaMaestre2010`), also with nowhere norming derived sets (Theorem, p. 218 of
+{cite}`Ostrovskii1993`). Banakh, Dobrowolski, and Plichko realised subspaces of these orders by
+compact operators on the given space (Proposition 2.4 and Theorem 2.6, pp. 45–46 of
+{cite}`BDP2000`), which together with Théorème 38, pp. 237–238 of {cite}`SaintRaymond1976` gives
+{prf:ref}`cor-cc-nuclear-successor-ranks`. The step from a subspace to a separable one in
+{prf:ref}`lem-cc-separable-dual-model` is in the proof of a theorem of Banakh, Dobrowolski, and
+Plichko (Claim A, pp. 45–46 of {cite}`BDP2000`) and in Ostrovskii's survey, where it is called
+folklore (Lemma 3.3 of {cite}`Ostrovskii2001`). The method of
+{prf:ref}`prop-cc-entire-kernel-profile`, with functionals given by analytic functions, is
+Ostrovskii's as well (Theorem 1 of {cite}`Ostrovskii1994`; Proposition 3.6 of
+{cite}`Ostrovskii2001`). Jiménez-Sevilla and Lajara proved a realisation theorem by nuclear
+operators for real spaces, with avoidance of given operator ranges (Theorem 3.1 of
+{cite}`JimenezSevillaLajara2023`); {prf:ref}`cor-cc-simultaneous-avoidance` is a case of a theorem
+of Fonf, Lajara, Troyanski, and Zanco (Theorem 2.2, pp. 205–206 of
+{cite}`FonfLajaraTroyanskiZanco2019`), and also of a result of Jiménez-Sevilla, Lajara, and
+Ruiz-Risueño (Corollary 4.11, p. 25 of {cite}`JimenezSevillaLajaraRuizRisueno2026`). James's space
+comes from the example on p. 523 of {cite}`James1950`, and the bounded biorthogonal systems from
+Theorem 1, p. 149 of {cite}`OvsepianPelczynski1975`; see also Theorem 1.f.4, pp. 44–46 of
+{cite}`LindenstraussTzafriri1977`.
 
 The results on canonical models as Solecki subspaces, on closed ranges, phantom lengths, nuclear
 operators, the fixed James-space sum, bounded sets, projections, Schauder bases, and adjoint
-ranges come from a preprint of Lupini on Zenodo {cite:p}`LupiniOperatorImages2026`. The bounded
-sets concern (Question 1.9 of {cite}`BDP2000`), answered there for $\alpha=0$, and the
-projections (Problems 1007 and 1008 of {cite}`BanakhCautyZarichnyi2007`); for these see also the
-paper of Fonf, Lajara, Troyanski, and Zanco {cite:p}`FonfLajaraTroyanskiZanco2019`. Every
-infinite-dimensional separable Banach space has the image of a nuclear operator in
+ranges come, where no older source is named, from a preprint of Lupini on Zenodo
+{cite:p}`LupiniOperatorImages2026`. The bounded sets concern Question 1.9 of {cite}`BDP2000`,
+answered there for $\alpha=0$, and the projections Problems 1007 and 1008 of
+{cite}`BanakhCautyZarichnyi2007`; for the real space $\ell^2$ the decomposition of
+{prf:ref}`prop-cc-projections` follows from a result of Fonf, Lajara, Troyanski, and Zanco
+(Corollary 2.6, pp. 207–209 of {cite}`FonfLajaraTroyanskiZanco2019`). Every infinite-dimensional
+separable Banach space has the image of a nuclear operator in
 $\boldsymbol\Sigma^0_3\setminus\boldsymbol\Pi^0_3$ (Corollary 4.2 of
-{cite}`LupiniOperatorImages2026`); whether two operator images in this class must be
-homeomorphic is Question 3.8 of {cite}`BDP2000`. [](#sec-cc-banach-cover) is from a preprint of
+{cite}`LupiniOperatorImages2026`); whether two operator images in this class must be homeomorphic
+is Question 3.8 of {cite}`BDP2000`. [](#sec-cc-banach-cover) is from a preprint of
 LogicArtificialis on Zenodo {cite:p}`LupiniFell2026`, and uses Lupini's description of the left
 heart (Theorem 6.14 of {cite}`Lupini2024Heart`) and Lupini's results on phantom Banach spaces
-(Proposition 10.1 and Lemma 10.7 of {cite}`LupiniJEMS2026`). Quotients of Banach spaces by
-Banach subspaces were studied by Waelbroeck {cite:p}`Waelbroeck1982a, Waelbroeck1982b`; for
-their category see also {cite}`Wegner2017` and {cite}`CabelloSanchezNavarroGarmendia2023`. The
-Bartle–Graves theorem is from a paper of 1952 {cite:p}`BartleGraves1952`, its homogeneous form
-from Theorem 1.3 of {cite}`deJeuMesserschmidt2014`. For descriptive set theory the text refers
-to the book of Kechris {cite:p}`Kechris1995`, and for locally convex spaces to the book of
-Osborne (Proposition 3.33 and Corollary 3.36 of {cite}`Osborne2014`); the uniqueness of a
-Fréchet topology is in Corollary 4.38 and Example 5, p. 117 of {cite}`Osborne2014`. The arXiv
-version of Lupini's paper, the Corrigendum, and the two preprints have not been refereed.
+(Proposition 10.1, p. 2221, and Lemma 10.7 of {cite}`LupiniJEMS2026`). Quotients of Banach spaces
+by Banach subspaces were studied by Waelbroeck {cite:p}`Waelbroeck1982a, Waelbroeck1982b`, who
+called them Banach quotients (Definition 1, p. 554 of {cite}`Waelbroeck1982a`); for their category
+see also {cite}`Wegner2017` and {cite}`CabelloSanchezNavarroGarmendia2023`. The Bartle–Graves
+theorem is from a paper of 1952 (Theorem 4, pp. 404–407 of {cite}`BartleGraves1952`). Michael
+proved its homogeneous form in 1956 (Proposition 7.2, pp. 375–376 of {cite}`Michael1956`); the
+proof here starts from Theorem 1.3, p. 46 of {cite}`deJeuMesserschmidt2014`, where the maps are
+defined on closed cones. For descriptive set theory the text refers to the book of Kechris
+{cite:p}`Kechris1995`, and for locally convex spaces to the book of Osborne (Proposition 3.33 and
+Corollary 3.36 of {cite}`Osborne2014`); the uniqueness of a Fréchet topology is in Corollary 4.38
+and Example 5, p. 117 of {cite}`Osborne2014`. The arXiv version of Lupini's paper, the
+Corrigendum, and the two preprints have not been refereed.

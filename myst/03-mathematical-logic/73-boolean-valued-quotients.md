@@ -293,8 +293,11 @@ $x=y$ imply $y\in z$ with the value $1$; its proof contains the maximum principl
 Definition 3, Definition 4, and Metatheorem 1, p. 150 of {cite}`Vopenka1967`). It also defines the
 valuation of a name at an ultrafilter that the paper calls free, and that is now called generic
 (Section 8, Definition 3, p. 166, and Section 9, Definition 1, p. 168 of {cite}`Vopenka1967`), and
-shows that over the algebra $\{0,1\}$ the names are the canonical names of the sets, because there
-the weights of a name are not allowed to be $0$ (Section 4, p. 157 of {cite}`Vopenka1967`).
+states that over the algebra $\{0,1\}$ the names are the canonical names of the sets, because there
+the weights of a name are not allowed to be $0$ (Section 4, p. 157 of {cite}`Vopenka1967`). Scott's
+paper of the same year names Vopěnka for the passage to ordinary models by a homomorphism from the
+Boolean algebra to $\{0,1\}$, and says that an arbitrary homomorphism gives models that are not
+well-founded (p. 110 of {cite}`Scott1967BooleanValued`).
 
 The theorem is the analogue of Łoś's theorem on ultraproducts ({prf:ref}`thm-los`); the History of
 Page [](#sec-ultraproducts-compactness) treats the origin of that theorem. The word *full*,

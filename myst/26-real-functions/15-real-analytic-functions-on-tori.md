@@ -1079,13 +1079,16 @@ $x_1(1+v(x_2,r))+\int_0^{x_1}u(s,r)\,ds$.
 % history
 
 The map that is given by the successive conditional distribution functions was introduced by Rosenblatt {cite:p}`Rosenblatt1952` for
-purposes of statistics and, independently, by Knothe {cite:p}`Knothe1957` for an extension of the Brunn–Minkowski inequality. This is the
-account of Carlier, Galichon, and Santambrogio (pp. 1–2 of the arXiv version of {cite}`CarlierGalichonSantambrogio2010`), who describe the
-map between two probability measures on $\mathbb{R}^d$, name it after both authors, and show that it is a limit of optimal transport maps
-for degenerating quadratic costs. The question whether every positive density with the right total mass is the Jacobian determinant of a
-diffeomorphism was answered by Moser {cite:p}`Moser1965` for smooth densities on compact manifolds without boundary, as Dacorogna and Moser
-(p. 2 of {cite}`DacorognaMoser1990`) report. They treated domains with a boundary, with an improved regularity of the solution. They also
-gave an elementary construction, which solves an ordinary differential equation in one coordinate after the other (Section IV of
+purposes of statistics and, independently, by Knothe {cite:p}`Knothe1957` for an extension of the Brunn–Minkowski inequality, as Carlier,
+Galichon, and Santambrogio report (pp. 1–2 of the arXiv version of {cite}`CarlierGalichonSantambrogio2010`). Knothe maps a convex body to
+another one, where both carry weights with the same total mass: planes perpendicular to the last coordinate axis that cut off the same mass
+correspond to each other, and the same is then done in the sections, for one coordinate after the other. So the matrix of the derivative is
+triangular (Section 1, pp. 40–41 of {cite}`Knothe1957`). Carlier, Galichon, and Santambrogio describe the map between two probability
+measures on $\mathbb{R}^d$, name it after both authors, and show that it is a limit of optimal transport maps for degenerating quadratic
+costs. The question whether every positive density with the right total mass is the Jacobian determinant of a diffeomorphism was answered by
+Moser {cite:p}`Moser1965` for smooth densities on compact manifolds without boundary, as Dacorogna and Moser (p. 2 of
+{cite}`DacorognaMoser1990`) report. They treated domains with a boundary, with an improved regularity of the solution. They also gave an
+elementary construction, which solves an ordinary differential equation in one coordinate after the other (Section IV of
 {cite}`DacorognaMoser1990`), and they compare it with the separation of variables.
 
 The theory of real-analytic functions of several variables is the subject of the monograph of Krantz and Parks {cite:p}`KrantzParks2002`.

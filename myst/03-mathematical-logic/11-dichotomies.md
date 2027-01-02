@@ -131,14 +131,17 @@ and $(\mathrm{id}(2^{\mathbb{N}}),E_0)$.
 
 The two dichotomies come from different fields. The one on $E_0$ began with Glimm, who treated
 in 1961 the actions of second countable locally compact groups, after work on the type I problem
-for C*-algebras {cite:p}`Glimm1961Transformation`. Effros extended the results to Polish groups
-whose orbit equivalence relation is $F_\sigma$, in 1965 {cite:p}`Effros1965` and in a later
-paper {cite:p}`Effros1981`. Their statements are in terms of ergodic measures, of selectors, and
-of the topology of the orbits. The embedding of $E_0$, as in {prf:ref}`cor-effros-dichotomy`, is
-present in their proofs and was made explicit afterwards (Section 1 of {cite}`HKL1990`).
+for C*-algebras {cite:p}`Glimm1961Transformation`. Effros extended the results to continuous
+actions of Polish groups, in 1965 under a condition on the action by which every orbit is
+$F_\sigma$ (Theorem 2.6 and Lemma 2.7, p. 42 of {cite}`Effros1965`), and in a later paper
+{cite:p}`Effros1981`. Harrington, Kechris, and Louveau describe these results, with the
+condition that the orbit equivalence relation is $F_\sigma$ (p. 906 of {cite}`HKL1990`). The
+statements of Glimm and Effros are in terms of ergodic measures, of selectors, and of the
+topology of the orbits. The embedding of $E_0$, as in {prf:ref}`cor-effros-dichotomy`, is
+present in their proofs and was made explicit afterwards (p. 906 of {cite}`HKL1990`).
 
-The other dichotomy comes from set theory. Friedman asked whether a Borel equivalence relation
-can have uncountably many classes but no perfect set of inequivalent points, and Silver proved
+The other dichotomy comes from set theory. Friedman asked whether a Borel equivalence relation can
+have uncountably many classes but no perfect set of inequivalent points, and Silver proved
 {prf:ref}`thm-silver`, in work submitted in 1977 and published in 1980 {cite:p}`Silver1980`. It
 extends the perfect set theorem for analytic sets ({prf:ref}`thm-perfect-set-analytic`).
 Harrington gave a shorter proof with effective descriptive set theory
@@ -147,13 +150,19 @@ Louveau to {prf:ref}`thm-hkl` in 1990, for all Borel equivalence relations, with
 statement. Between the results of Effros and theirs there were cases of the dichotomy in ergodic
 theory, for the orbits of one automorphism, and an unpublished one for $F_\sigma$ relations by
 Dougherty, Jackson, and Kechris; an account is in the introduction of {cite}`HKL1990`. B. D.
-Miller described in 2012 another approach to such dichotomies, through chromatic numbers of
-graphs {cite:p}`MillerBD2012`.
+Miller described in 2012 another approach to such dichotomies, through chromatic numbers of graphs
+{cite:p}`MillerBD2012`.
 
 Hypersmooth relations had been studied in a measure theoretic context in the Russian literature,
-under the name tame equivalence relations. Kechris and Louveau proved
-{prf:ref}`thm-kechris-louveau` and {prf:ref}`thm-nodes` in 1997, and observed the consequence in
-{prf:ref}`rem-no-more-dichotomies` {cite:p}`KechrisLouveau1997`. Tame now usually means smooth,
-as in the paper of Adams and Kechris {cite:p}`AdamsKechris2000`, from which the form of
-{prf:ref}`cor-silver-dichotomy` and {prf:ref}`cor-e0-successor` is taken. The rest follows
-Chapters 5, 6, and 8 of Gao's book {cite:p}`Gao2009`.
+under the name tame equivalence relations. Dougherty, Jackson, and Kechris used the word
+hypersmooth in 1994, and announced the dichotomy for these relations as a recent result of Kechris
+and Louveau (p. 213 of {cite}`DJK1994`). Kechris and Louveau proved {prf:ref}`thm-kechris-louveau`
+and {prf:ref}`thm-nodes` in 1997, and observed the consequence in
+{prf:ref}`rem-no-more-dichotomies` {cite:p}`KechrisLouveau1997`. The proof of {prf:ref}`thm-nodes`
+uses an unpublished theorem of Harrington: no Borel equivalence relation is an upper bound for all
+those that are induced by Borel actions of Polish groups (Theorem 5.2, p. 241 of
+{cite}`KechrisLouveau1997`). Hjorth published a proof of it in 1998 (Theorem 5.5, p. 681 of
+{cite}`Hjorth1998Absoluteness`). Tame now usually means smooth, as in the paper of Adams and
+Kechris {cite:p}`AdamsKechris2000`, from which the form of {prf:ref}`cor-silver-dichotomy` and
+{prf:ref}`cor-e0-successor` is taken. The rest follows Chapters 5, 6, and 8 of Gao's book
+{cite:p}`Gao2009`.

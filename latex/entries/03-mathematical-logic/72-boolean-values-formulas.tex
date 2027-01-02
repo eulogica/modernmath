@@ -29,7 +29,8 @@ statement for each formula.
 
 \begin{definition}[Language of set theory]\label{def:language-set-theory}
 \uses{def:first-order-language, def:first-order-structure}
-\source{\cite[pp.~4--5]{Jech2003}}
+\origin{\cite[pp.~2--3]{Kunen1980}; \cite[pp.~4--5, and p.~162 for the structures]{Jech2003}}
+\othername{\cite[p.~4]{Levy1965Hierarchy}: basic language}
 The \emph{language of set theory} $L_\in$ is the first-order language whose only symbol is the relation symbol $\in$ of
 arity $2$. One writes $x\in y$ for the atomic formula $\in(x,y)$. Every set $S$ is regarded as an $L_\in$-structure, with the
 interpretation $\{(u,v)\in S\times S:u\in v\}$ of the symbol $\in$.
@@ -40,7 +41,11 @@ and $y$.
 
 \begin{definition}[Bounded quantifiers, $\Delta_0$-formula]\label{def:delta-zero-formula}
 \uses{def:language-set-theory, def:first-order-formula}
-\source{\cite[Definition~12.8, p.~163]{Jech2003}}
+\earliest{\cite[Definition~1(a) and~(b), p.~6]{Levy1965Hierarchy}}
+\origin{\cite[Definition~12.8, p.~163]{Jech2003}; \cite[Definition~IV.3.5, p.~118]{Kunen1980};
+  \cite[Definition~I.16.1, p.~95]{Kunen2011}, also for languages with more symbols than $\in$}
+\othername{\cite[Definition~1(b), p.~6]{Levy1965Hierarchy}: restricted formula;
+  \cite[Metadefinition~2, p.~147]{Vopenka1967}: absolute formula}
 Let $x$ and $y$ be different variables, and let $\varphi$ be an $L_\in$-formula. The \emph{bounded quantifiers} are the abbreviations
 \[
 \forall x\in y\;\varphi:\ \forall x\,(x\in y\to\varphi)\qquad\text{and}\qquad\exists x\in y\;\varphi:\ \neg\,\forall x\in y\;\neg\varphi .
@@ -54,7 +59,11 @@ $L_\in$-structure, $\exists x\in y\;\varphi$ holds under the same assignments as
 
 \begin{proposition}[Absoluteness of $\Delta_0$-formulas]\label{prop:delta-zero-absolute}
 \uses{def:language-set-theory, def:delta-zero-formula, def:satisfaction, def:substructure}
-\source{\cite[Lemma~12.9, pp.~163--164]{Jech2003}}
+\origin{\cite[Lemma~I.16.2, pp.~95--96]{Kunen2011} for the last claim, also for languages with more symbols than
+  $\in$}
+\otherhypotheses{\cite[Lemma~34, pp.~51--52]{Levy1965Hierarchy} for a transitive set and the universe of sets in
+  the place of $T$; \cite[Lemma~12.9, pp.~163--164]{Jech2003} for a transitive class and the universe of sets;
+  \cite[Lemma~IV.3.4 and Corollary~IV.3.6, pp.~118--119]{Kunen1980} for transitive classes}
 Let $N$ be an $L_\in$-structure, in which the symbol $\in$ is interpreted by the relation $E$, and let $M$ be a substructure of
 $N$ such that $u\in M$ whenever $u\mathrel{E}v$ for some $v\in M$. Let $\varphi$ be a $\Delta_0$-formula and $a$ an assignment in $M$
 whose domain contains the free variables of $\varphi$. Then $M\models\varphi[a]$ if and only if $N\models\varphi[a]$.
@@ -79,7 +88,8 @@ set that contains them.
 
 \begin{example}[Properties given by $\Delta_0$-formulas]\label{ex:delta-zero-formulas}
 \uses{def:delta-zero-formula, prop:delta-zero-absolute, prop:von-neumann-ordinals}
-\source{\cite[Lemma~12.10, p.~164]{Jech2003}}
+\earliest{\cite[Lemma~9(a), (b), (g), (h), and~(l), pp.~15--16]{Levy1965Hierarchy}}
+\origin{\cite[Lemma~12.10, p.~164]{Jech2003}}
 The following $\Delta_0$-formulas are true of exactly those sets that have the property.
 \begin{enumerate}
 \item $x\subseteq y$: $\forall u\in x\;u\in y$. The set $x$ is empty: $\forall u\in x\;\bot$.
@@ -96,8 +106,13 @@ element of $z$ in $S$ is equal to $x$ or $y$. As all elements of $z$ belong to $
 
 \begin{definition}[Boolean value of a formula]\label{def:boolean-value-formula}
 \uses{def:boolean-value-atomic, def:language-set-theory, def:first-order-formula, def:satisfaction}
-\source{\cite[pp.~206--207]{Jech2003}; \cite[Section~1, p.~2]{HamkinsSeabold2012};
-  \cite[Section~2, Metadefinition~1, p.~149]{Vopenka1967}}
+\earliest{\cite[Section~2, Metadefinition~1, p.~149]{Vopenka1967}, for a class with values of membership in $B$,
+  where $x=y$ abbreviates the formula that $x$ and $y$ have the same elements}
+\origin{\cite[pp.~206--207]{Jech2003} for any class with values for $=$ and $\in$ that obey the laws of equality,
+  and \cite[\S2.1.6 and \S2.1.7, pp.~45--47]{KusraevKutateladze1999} for the class of all names, where the values
+  for the other connectives and for $\exists$ are part of the definition}
+\othermeaning{\cite[Definition~VII.7.14, p.~224]{Kunen1980} and \cite[Definition~IV.4.18, p.~276]{Kunen2011}:
+  the truth value of a statement about names is the supremum of the conditions that force it}
 Let $D$ be a class of $B$-names. An \emph{assignment} in $D$ is a map $a\colon X\to D$ from a set $X$ of variables to $D$. For a variable $x$
 and $d\in D$, $a(x/d)\colon X\cup\{x\}\to D$ is the assignment that sends $x$ to $d$ and agrees with $a$ on $X\setminus\{x\}$. The \emph{Boolean value}
 $\lVert\varphi[a]\rVert_D\in B$ of an $L_\in$-formula $\varphi$ whose free variables belong to $X$ is defined by recursion on $\varphi$:
@@ -120,7 +135,6 @@ $\exists x\,\exists y\;x\in y$ has the value $0$, and for $D=V^B$ it has the val
 
 \begin{proposition}[Rules for the values of formulas]\label{prop:boolean-value-connectives}
 \uses{def:boolean-value-formula}
-\source{\cite[p.~207]{Jech2003}; see also \cite[Section~1, p.~2]{HamkinsSeabold2012}}
 Let $D$ be a class of $B$-names, $a\colon X\to D$ an assignment, and $\varphi$ and $\psi$ $L_\in$-formulas.
 \begin{enumerate}
 \item If the free variables of $\varphi$ belong to $X$, then $\lVert\varphi[a]\rVert_D$ depends only on the restriction of $a$ to the set of the free variables
@@ -157,8 +171,8 @@ $\exists x\,\varphi$.
 
 \begin{theorem}[Extensionality of the values]\label{thm:boolean-value-extensionality}
 \uses{def:boolean-value-formula}
-\source{\cite[p.~207]{Jech2003}; \cite[Section~3, Metatheorem~1, p.~152]{Vopenka1967};
-  \cite[Section~1, p.~2]{HamkinsSeabold2012}}
+\otherhypotheses{for the class of all names: \cite[Section~3, Metatheorem~1, p.~152]{Vopenka1967} and
+  \cite[Theorem~2.1.8(7), pp.~47--49]{KusraevKutateladze1999} (both sketches)}
 Let $D$ be a class of $B$-names, let $\varphi$ be an $L_\in$-formula, and let $a$ and $a'$ be assignments in $D$ whose domains contain the free
 variables of $\varphi$. If $b\in B$ satisfies $b\leq\lVert a(x)=a'(x)\rVert$ for every free variable $x$ of $\varphi$, then
 \[
@@ -202,6 +216,9 @@ because $\lVert c=c\rVert=1$.
 
 \begin{proposition}[Change of the class of names]\label{prop:change-names-class}
 \uses{def:boolean-value-formula}
+\otherhypotheses{\cite[Section~4, Metatheorem~2 and Corollary, pp.~156--157]{Vopenka1967} for the class $D$ of
+  the names over a complete subalgebra of $B$, and the class of the $B$-names $y$ with
+  $\bigvee_{d\in D}\lVert y=d\rVert=1$}
 Let $D$ and $D'$ be classes of $B$-names such that for every $d\in D$ there is $d'\in D'$ with $\lVert d=d'\rVert=1$, and for every $d'\in D'$ there is
 $d\in D$ with $\lVert d=d'\rVert=1$. Let $\varphi$ be an $L_\in$-formula, and let $a\colon X\to D$ and $a'\colon X\to D'$ be assignments such that $X$ contains the
 free variables of $\varphi$ and $\lVert a(x)=a'(x)\rVert=1$ for every $x\in X$. Then $\lVert\varphi[a]\rVert_D=\lVert\varphi[a']\rVert_{D'}$.
@@ -218,7 +235,7 @@ $\lVert d=d'\rVert=1$. So the values over which the two infima are taken form th
 
 \begin{proposition}[Values of bounded quantifiers]\label{prop:bounded-quantifiers-values}
 \uses{def:boolean-value-formula, def:delta-zero-formula, def:canonical-name}
-\source{\cite[(14.21), p.~212]{Jech2003}; \cite[Exercise~14.12, p.~224]{Jech2003}}
+\otherhypotheses{\cite[\S2.1.9, pp.~49--50]{KusraevKutateladze1999} for item (2), for the class of all names}
 Let $D$ be a class of $B$-names, $a\colon X\to D$ an assignment, $x$ and $y$ different variables with $y\in X$, and $\varphi$ an $L_\in$-formula whose free
 variables belong to $X\cup\{x\}$. Let $c=a(y)$, and write $\varphi(d)$ for $\lVert\varphi[a(x/d)]\rVert_D$.
 \begin{enumerate}
@@ -246,7 +263,11 @@ complements.
 
 \begin{theorem}[Values at canonical names]\label{thm:formulas-canonical-names}
 \uses{def:boolean-value-formula, def:canonical-name, def:delta-zero-formula, def:satisfaction}
-\source{\cite[Lemma~14.21, p.~212]{Jech2003}; \cite[Lemma~4, p.~4]{HamkinsSeabold2012}}
+\otherhypotheses{for the universe of sets in the place of $S$: \cite[Lemma~4 and the text after Lemma~6,
+  pp.~4--5]{HamkinsSeabold2012} for item (1), where the passage from $V^B$ to the class of canonical names is a
+  sketch; and, with the class of all names in the place of $D$, \cite[Lemma~14.21, p.~212]{Jech2003} (a sketch,
+  which relies on exercises) and \cite[\S2.2.9(2), p.~58]{KusraevKutateladze1999} for item (2), and
+  \cite[\S2.2.9(1), p.~58]{KusraevKutateladze1999} for all formulas if $B=\{0,1\}$}
 Let $S$ be a set, let $a\colon X\to S$ be an assignment, and let $\check{a}$ be the assignment $x\mapsto a(x)\check{\ }$ in the set
 $\check{S}=\{\check{s}:s\in S\}$ of $B$-names. Let $\varphi$ be an $L_\in$-formula whose free variables belong to $X$.
 \begin{enumerate}
@@ -276,7 +297,10 @@ ordinal. The set $\alpha+1$ is transitive, so $\lVert\varphi(\check{\alpha})\rVe
 
 \begin{theorem}[Values under complete homomorphisms]\label{thm:image-names-formulas}
 \uses{def:boolean-value-formula, def:image-name}
-\source{see also \cite[Lemma~14.37, p.~221]{Jech2003}}
+\otherhypotheses{\cite[Theorem~2.2.3(2), pp.~53--55]{KusraevKutateladze1999} for the classes of all names over
+  $B$ and over $C$, if $f$ is surjective or $\varphi$ is a $\Delta_0$-formula;
+  \cite[Section~4, Metatheorem~1 and Theorem~1, pp.~155--156]{Vopenka1967} for $\Delta_0$-formulas and the
+  inclusion of a complete subalgebra; \cite[Lemma~14.37, p.~221]{Jech2003} for an automorphism and all names}
 Let $f\colon B\to C$ be a complete homomorphism of complete Boolean algebras, $D$ a class of $B$-names, and $f_*(D)=\{f_*(d):d\in D\}$. Let
 $\varphi$ be an $L_\in$-formula and $a$ an assignment in $D$ whose domain contains the free variables of $\varphi$. Then
 \[
@@ -297,7 +321,12 @@ because $f$ preserves infima.
 
 \begin{corollary}[Automorphisms]\label{cor:automorphisms-values}
 \uses{def:boolean-value-formula, def:image-name, def:canonical-name}
-\source{\cite[Lemma~14.37, p.~221]{Jech2003}}
+\origin{\cite[Lemma~14.37, p.~221]{Jech2003}, and
+  \cite[Theorem~2.2.2(2) and Theorem~2.2.3(2), pp.~51--55]{KusraevKutateladze1999}, where $f$ can be any
+  surjective complete homomorphism: for item (1) with $D=V^B$}
+\otherhypotheses{for the last claim of item (2), for a weakly homogeneous forcing notion in a countable transitive model:
+  \cite[Lemma~9.2, p.~368]{Shoenfield1971} for names that the automorphisms fix, and
+  \cite[Theorem~IV.4.15, p.~275]{Kunen2011} for sentences}
 Let $f$ be an automorphism of $B$, and let $D$ be $V^B$ or $V^B_\alpha$ for an ordinal $\alpha$. Let $\varphi(x_1,\dots,x_n)$ be an $L_\in$-formula.
 \begin{enumerate}
 \item The map $f_*$ is a bijection from $D$ to itself, and
@@ -319,22 +348,26 @@ Theorem~\ref{thm:image-names-formulas} applies with $f_*(D)=D$.
 
 \history
 
-Jech credits the hierarchy of the formulas of set theory that begins with the $\Delta_0$-formulas to a work of L\'evy from 1965
-\cite[p.~200]{Jech2003}. Vop\v{e}nka's paper of 1967 contains the $\Delta_0$-formulas under the name of
-absolute formulas, and shows that they have the same meaning in every transitive class
+The hierarchy of the formulas of set theory that begins with the $\Delta_0$-formulas is from a work of L\'evy that was received in 1961 and
+appeared in 1965 \cite{Levy1965Hierarchy}, \cite[p.~200]{Jech2003}. L\'evy calls the $\Delta_0$-formulas restricted formulas
+\cite[Definition~1, p.~6]{Levy1965Hierarchy}, gives such formulas for inclusion, transitive sets, ordinals, and other notions
+\cite[Lemma~9, pp.~15--16]{Levy1965Hierarchy}, and proves that they have the same meaning in a transitive set and in the universe of sets
+\cite[Lemma~34, pp.~51--52]{Levy1965Hierarchy}. Vop\v{e}nka's paper of 1967 contains the $\Delta_0$-formulas under the name of
+absolute formulas, and states that they have the same meaning in every transitive class
 \cite[Metadefinition~2, p.~147, and Metatheorem~2, p.~148]{Vopenka1967}. Jech's book has the example of the ordinals and many more
 \cite[Lemma~12.10]{Jech2003}.
 
 By Jech's account it was Solovay who observed that the forcing relation of Cohen \cite{Cohen1963} assigns Boolean values to formulas, and Scott formulated the
-theory of Boolean-valued models in 1967 after this observation \cite[p.~224]{Jech2003}. Independently of this, Vop\v{e}nka defines the value of a formula for an
+theory of Boolean-valued models in 1967 after this observation \cite[p.~224]{Jech2003}; Scott's paper confirms this, and dates
+the observation to September 1965 \cite[pp.~108--109]{Scott1967BooleanValued}. Independently of this, Vop\v{e}nka defines the value of a formula for an
 arbitrary class with Boolean values of membership, which the paper calls a sheaf of binary relations
 \cite[Section~2, Metadefinition~1, p.~149]{Vopenka1967}, and proves the extensionality for names
 \cite[Section~3, Metatheorem~1, p.~152]{Vopenka1967}. The paper also shows that the value of an absolute formula at names over a complete subalgebra does not change when
 it is computed in the larger algebra \cite[Section~4, Metatheorem~1 and Theorem~1, pp.~155--156]{Vopenka1967}.
 
-Jech and Hamkins and Seabold define the values for the class of all names \cite[pp.~206--207]{Jech2003}, \cite[pp.~2--3]{HamkinsSeabold2012}.
-The second paper also considers the class of the canonical names, over which all values are $0$ or $1$ and give the truth in the universe of sets
-\cite[Lemma~4 and p.~4]{HamkinsSeabold2012}. The statements for an arbitrary class $D$ follow the formalisation in Tau Ceti. Jech uses the
+Jech defines the values for any Boolean-valued model \cite[pp.~206--207]{Jech2003}. Hamkins and Seabold do so for any
+first-order language, and then take the class of all names \cite[p.~2]{HamkinsSeabold2012}. Their paper also considers the class of the
+canonical names, over which all values are $0$ or $1$ and give the truth in the universe of sets \cite[Lemma~4 and pp.~4--5]{HamkinsSeabold2012}. The statements for an arbitrary class $D$ follow the formalisation in Tau Ceti. Jech uses the
 invariance under automorphisms to construct a model of the Zermelo--Fraenkel axioms in which the axiom of choice fails \cite[pp.~221--223]{Jech2003}.
 
 % formalisation-note

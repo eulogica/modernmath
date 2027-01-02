@@ -127,9 +127,8 @@ For two probability measures the entropy of a partition is concave and nearly af
 
 \begin{theorem}[The entropy is affine in the measure]\label{thm:entropy-is-affine-in-the-measure}
 \uses{def:kolmogorov-sinai-entropy, def:invariant-probability-measures}
-\otherhypotheses{\cite{Breiman1960} for the shift over a finite alphabet, according to
-  \cite[p.~35]{Jacobs1962}; \cite[Theorem~8.1, p.~183]{Walters1982} for continuous maps of compact metrizable
-  spaces}
+\otherhypotheses{\cite[Theorem~4, p.~249]{Breiman1960} for the shift over a finite alphabet;
+  \cite[Theorem~8.1, p.~183]{Walters1982} for continuous maps of compact metrizable spaces}
 Let $T\colon X\to X$ be a measurable map, let $\mu$ and $\nu$ be invariant probability measures of $T$, let $0\leq t\leq1$, and let
 $\varrho=t\mu+(1-t)\nu$.
 \begin{enumerate}
@@ -391,11 +390,12 @@ the formula for the direct product of two automorphisms, and the statement that 
 components if a measurable partition decomposes the automorphism into components, which may be ergodic or not
 \cite[Section~4, p.~982]{Rokhlin1959}.
 
-For the shift on the two-sided sequences over a finite alphabet the same question came from information theory. Jacobs reports that Breiman
-showed in 1960 \cite{Breiman1960} that the mean entropy is a linear and upper semicontinuous function of the invariant probability measure,
-and that a paper of Parthasarathy \cite{Parthasarathy1961} proves that it is the mean value of the entropies of ergodic measures, also with
-the theory of Kryloff and Bogoliouboff, but with ideas that differ in the details from Jacobs' own \cite[p.~35]{Jacobs1962}. We have not
-seen these two papers. In the form of Jacobs, published in 1962, the mean entropy of an invariant probability measure $p$ is the integral
+For the shift on the two-sided sequences over a finite alphabet the same question came from information theory. Breiman showed in 1960 that
+the mean entropy is a linear function of the invariant probability measure \cite[Theorem~4, p.~249]{Breiman1960}, and that it is upper
+semicontinuous, also for the outputs of channels with finite memory \cite[Theorem~5, p.~249]{Breiman1960}. Parthasarathy proved in 1961 that
+it is the mean value of the entropies of ergodic measures, with the theory of Kryloff and Bogoliouboff \cite[Theorem~3.1,
+p.~302]{Parthasarathy1961}. Jacobs used this theory too, and wrote that the ideas of the two proofs differ in the details
+\cite[p.~35]{Jacobs1962}. In the form of Jacobs, published in 1962, the mean entropy of an invariant probability measure $p$ is the integral
 over the sequences $\omega$, with respect to $p$, of the entropies of ergodic measures $m_\omega$, which are given by the averages along the
 orbit of $\omega$ \cite[Satz~1, p.~40]{Jacobs1962}. The proof uses the linearity and the upper semicontinuity, and it computes the integral
 with finite partitions of the space on which the integrand is nearly constant \cite[Lemma, p.~38]{Jacobs1962}. Such partitions also occur in

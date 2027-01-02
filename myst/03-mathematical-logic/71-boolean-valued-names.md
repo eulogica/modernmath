@@ -514,16 +514,22 @@ forcing relation assigns a value in a complete Boolean algebra to every formula,
 formulated the version of forcing based on this in 1967, and that Vopěnka, in a series of papers
 that began in 1964, used the open sets of a topological space as conditions and arrived at
 essentially the same version (p. 224 of {cite}`Jech2003`). Kunen gives a similar account of the work
-of Scott and Solovay (Section VII.9, p. 235 of {cite}`Kunen1980`).
+of Scott and Solovay (Section VII.9, p. 235 of {cite}`Kunen1980`). Scott's own account, in the paper
+of 1967, says that Solovay pointed out in September 1965 that the definition of forcing can be
+viewed as a way of assigning Boolean values to formulas, and that by November 1965 Solovay had
+noticed that a Boolean-valued form of the power set construction leads to models of set theory (pp.
+108–109 of {cite}`Scott1967BooleanValued`). The paper adjoins random real numbers and functions of
+them, with values in the algebra of a probability space, and explains that any complete Boolean
+algebra can take the place of this algebra (pp. 96, 102, and 110 of {cite}`Scott1967BooleanValued`).
 
 Vopěnka's paper of 1967 defines the names as functions with nonzero values in $B$, by the same
 recursion as here, and the value of membership and equality by recursion on the ranks (Section 3,
-pp. 151–152 of {cite}`Vopenka1967`). It proves the laws of equality, the mixing lemma for disjoint
-coefficients, and a part of the statements on canonical names. A family of Boolean values that has
-all disjoint mixtures is called a complete sheaf there; in the terms of this page, $V^B$ is one. A
-remark at the end of the paper says that the author heard in September 1966 that Scott had obtained
-independence results with complete Boolean algebras, and did not know whether the approaches were
-similar.
+pp. 151–152 of {cite}`Vopenka1967`). It proves the laws of equality and the mixing lemma for
+disjoint coefficients, and states a part of the facts on canonical names without a proof. A family
+of Boolean values that has all disjoint mixtures is called a complete sheaf there; in the terms of
+this page, $V^B$ is one. A remark at the end of the paper says that the author heard in September
+1966 that Scott had obtained independence results with complete Boolean algebras, and did not know
+whether the approaches were similar.
 
 The definitions and the numbering of the ranks on this page follow Jech (pp. 209–212 of
 {cite}`Jech2003`). Other authors take a name to be a set of pairs, in which an element can have

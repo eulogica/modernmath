@@ -6,13 +6,17 @@ We give the obstruction by trees (Theorem~\ref{thm:wang-no-upper-bound}) and the
 
 \begin{definition}[Upper bound]\label{def:wang-upper-bound}
 \uses{def:borel-reduction, def:borel-hierarchy, def:polish-group}
-\origin{\cite[Theorem~1]{WangNoUniversalBorelClass2026}}
+\origin{\cite[Definition~5.1.7, p.~119]{Gao2009} for the universal relations of a class;
+  \cite[\S\S2.2 and~2.4, pp.~3--4]{WangNoBorelBound2026} for upper bounds and for $E_H$;
+  \cite[Theorem~1]{WangNoUniversalBorelClass2026}}
+\othermeaning{\cite[p.~3]{WangNoUniversalFSigmaPreprint2026}: a \emph{universal} relation for a class
+  need not belong to the class}
 An \emph{upper bound} for a family of equivalence relations is an equivalence relation $F$ to which every member Borel reduces. It is \emph{universal} for that family if it also belongs to it. We call $F$ Borel or $F_\sigma$ according to its graph. For a subgroup $H$ of a Polish group $G$ write $x\mathrel{E_H}y$ if $x^{-1}y\in H$. This is equality of left cosets. If $H$ is $F_\sigma$, so is $E_H$, by continuity of $(x,y)\mapsto x^{-1}y$.
 \end{definition}
 
 \begin{lemma}[Trees with a branch]\label{lem:wang-ill-founded}
 \uses{def:borel-sets}
-\origin{\cite[IllFoundedNonBorel, final theorem]{WangNoUniversalBorelClass2026}}
+\origin{\cite[Theorem~27.1, p.~209]{Kechris1995} in a stronger form: the set is complete analytic}
 Let $\mathrm{Tr}$ be the space of subsets of $\mathbb N^{<\mathbb N}$ closed under initial segments, with the product topology on their indicators. The set $\mathrm{IF}$ of trees containing every initial segment of some infinite sequence is not Borel.
 \end{lemma}
 
@@ -23,13 +27,15 @@ The space $\mathrm{Tr}$ is closed since failure of the initial segment condition
 
 \begin{lemma}[Transfer by category]\label{lem:wang-category-transfer}
 \uses{def:wang-upper-bound, def:standard-borel}
-\source{\cite[CategoryTransferFinal, category transfer]{WangNoUniversalBorelClass2026}}
+\origin{\cite[Lemma~3.1, pp.~4--5]{WangNoBorelBound2026};
+  \cite[CategoryTransferFinal, category transfer]{WangNoUniversalBorelClass2026}}
 Let $P$ be standard Borel, let $G,A_0,A_1,\ldots$ be Polish groups, and let $h_n(p,\cdot)\colon A_n\to G$ be continuous homomorphisms, Borel jointly in both variables. Write $H_p$ for the subgroup generated algebraically by their images. For a Borel map $z\colon P\to G$ put $M=\{p:z(p)\in H_p\}$. If one Borel equivalence relation on a Polish space bounds all $E_{H_p}$ for $p\notin M$, then $M$ is Borel.
 \end{lemma}
 
 \begin{lemma}[A family of subgroups]\label{lem:wang-tree-family}
 \uses{lem:wang-ill-founded, lem:wang-category-transfer}
-\source{\cite[Construction and ConstructionFamily]{WangNoUniversalBorelClass2026}}
+\origin{\cite[Lemma~4.1, pp.~5--6, and \S5, pp.~6--7]{WangNoBorelBound2026};
+  \cite[Construction and ConstructionFamily]{WangNoUniversalBorelClass2026}}
 There are data as in Lemma~\ref{lem:wang-category-transfer} with $P=\mathrm{Tr}$, $z$ constant, $M=\mathrm{IF}$, and $H_T$ an $F_\sigma$ subgroup whenever $T\notin\mathrm{IF}$.
 \end{lemma}
 
@@ -37,7 +43,8 @@ We use these two lemmas without proof. The first is a uniformity result. It make
 
 \begin{theorem}[No Borel upper bound]\label{thm:wang-no-upper-bound}
 \uses{def:wang-upper-bound}
-\origin{\cite[Theorem~1]{WangNoUniversalBorelClass2026}}
+\origin{\cite[Theorem~1.1, p.~2, with the proof on p.~7]{WangNoBorelBound2026};
+  \cite[Theorem~1]{WangNoUniversalBorelClass2026}}
 The $F_\sigma$ equivalence relations on Polish spaces have no Borel upper bound on a Polish space.
 \end{theorem}
 
@@ -58,7 +65,8 @@ Put the targets on disjoint open components with no equivalences between compone
 
 \begin{theorem}[Hilbert space obstruction]\label{thm:wang-hilbert-obstruction}
 \uses{def:wang-upper-bound, def:baire-property}
-\source{\cite[Theorem~1.1]{WangNoUniversalFSigma2026}}
+\origin{\cite[Theorem~1.1, p.~2, with the proof on pp.~5--17]{WangNoUniversalFSigmaPreprint2026};
+  \cite[Theorem~1.1]{WangNoUniversalFSigma2026}}
 For each $F_\sigma$ equivalence relation $F$ on a Polish space, some $F_\sigma$ real linear subspace $H$ of real $\ell^2$ has the property that no reduction of $E_H$ to $F$ is Baire measurable, meaning that inverse images of open sets have the Baire property. Here $\ell^2$ has its norm topology.
 \end{theorem}
 
@@ -66,6 +74,11 @@ We use this theorem without proof. Its argument assigns a countable bound to an 
 
 \begin{corollary}[The role of compactness]\label{cor:wang-compact-domains}
 \uses{def:wang-upper-bound, def:ell-infinity, thm:wang-hilbert-obstruction}
+\earliest{\cite[Theorem~17 and Proposition~19, pp.~1333--1335]{Rosendal2005} for the first sentence, put
+  as the completeness of bounded difference among the $K_\sigma$ relations}
+\origin{\cite[Theorem~8.4.2, p.~195]{Gao2009} for the first sentence, in the same form;
+  \cite[Corollary~8.1, p.~17]{WangNoUniversalFSigmaPreprint2026} for the second sentence, for bounded
+  difference itself}
 Bounded difference is an upper bound for $F_\sigma$ equivalence relations on $\sigma$-compact Polish spaces. A coset relation as in Theorem~\ref{thm:wang-hilbert-obstruction} can fail to reduce to any such relation.
 \end{corollary}
 
@@ -76,8 +89,41 @@ Intersect each closed piece of the graph with each square of an increasing compa
 
 \history
 
-Ruijun Wang's two unreviewed sources give the Hilbert space obstruction \cite[Theorem~1.1]{WangNoUniversalFSigma2026} and the result for arbitrary Borel targets \cite[Theorem~1]{WangNoUniversalBorelClass2026}. The exposition is by LogicArtificialis.
+Rosendal proved that bounded difference is bireducible with a complete $K_\sigma$ equivalence relation
+\cite[Theorem~17 and Proposition~19, pp.~1333--1335]{Rosendal2005}, and asked whether every $F_\sigma$
+equivalence relation reduces to it \cite[Problem~28, p.~1340]{Rosendal2005}. The completeness is credited
+there to Kechris and to Louveau and Rosendal. Gao proves directly that every $K_\sigma$ equivalence relation
+reduces to bounded difference \cite[Theorem~8.4.2, p.~195]{Gao2009}, and records the question
+\cite[p.~196]{Gao2009}.
+
+Ruijun Wang's preprint of 22 October 2026, which has not been refereed, answers the question in the
+negative: Theorem~\ref{thm:wang-hilbert-obstruction} is its Theorem 1.1
+\cite[p.~2]{WangNoUniversalFSigmaPreprint2026}, and it concludes that bounded difference is not an upper
+bound for all $F_\sigma$ relations \cite[Corollary~8.1, p.~17]{WangNoUniversalFSigmaPreprint2026}. Wang's
+preprint of 2 November 2026, not refereed either, treats arbitrary Borel targets:
+Theorem~\ref{thm:wang-no-upper-bound} is its Theorem 1.1 \cite[p.~2]{WangNoBorelBound2026}, and
+Lemma~\ref{lem:wang-category-transfer} and Lemma~\ref{lem:wang-tree-family} are its Lemmas 3.1 and 4.1. The
+proofs in Lean are in two repositories of Wang, one for the Hilbert space obstruction
+\cite[Theorem~1.1]{WangNoUniversalFSigma2026} and one for Borel targets
+\cite[Theorem~1]{WangNoUniversalBorelClass2026}.
+
+Lemma~\ref{lem:wang-ill-founded} is classical. In Kechris's book the set of the trees with a branch is shown
+to be complete analytic \cite[Theorem~27.1, p.~209]{Kechris1995}. The exposition is by LogicArtificialis.
 
 % formalisation-note
 
-Wang's Lean proofs cover the \href{https://github.com/RayjunWang/NoUniversalFSigma/blob/1f6ad34a59f59d690e77ffeb40c6613f0985e2d5/NoUniversalFSigma/Theorem1_1.lean#L15-L41}{Hilbert space obstruction}, \href{https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/CategoryTransferFinal.lean#L14-L29}{category transfer}, \href{https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/ConstructionFamily.lean#L55-L77}{membership test}, \href{https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/Construction.lean#L138-L151}{subgroup complexity}, and \href{https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/Main.lean#L24-L54}{absence of a Borel upper bound}. Mathlib defines \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L84}{standard Borel spaces} and Tau Ceti defines \href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L213-L214}{Borel reducibility}.
+Wang's Lean proofs cover the
+\href{https://github.com/RayjunWang/NoUniversalFSigma/blob/1f6ad34a59f59d690e77ffeb40c6613f0985e2d5/NoUniversalFSigma/Theorem1_1.lean#L15-L41}{Hilbert
+space obstruction},
+\href{https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/CategoryTransferFinal.lean#L14-L29}{category
+transfer},
+\href{https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/ConstructionFamily.lean#L55-L77}{membership
+test},
+\href{https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/Construction.lean#L138-L151}{subgroup
+complexity}, and
+\href{https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/Main.lean#L24-L54}{absence
+of a Borel upper bound}. Mathlib defines
+\href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L84}{standard
+Borel spaces} and Tau Ceti defines
+\href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L213-L214}{Borel
+reducibility}.

@@ -45,8 +45,35 @@ In particular one can now choose thresholds continuously and monotonically in Tu
 
 % history
 
-Ruijun Wang's unreviewed research draft of 20 December 2026 {cite}`WangResearchNotes2026` addresses Question 2 of Lutz and Siskind. Its main statement assumes that the map preserves Turing degrees. The extension to ideals on page 2 removes that assumption. In ZF the draft uses a real coding all Borel bit tests. The argument here uses the usual choice conventions of ModernMath. The cone hypothesis is assumed throughout. Exposition by LogicArtificialis.
+Lutz and Siskind call a function that preserves Turing equivalence and satisfies the hypothesis of
+{prf:ref}`thm-splitting-game-cone` measure-preserving (Definition 1.7, p. 322 of
+{cite}`LutzSiskind2025`). Martin had proved, under the axiom of determinacy, that on a cone the
+values of such a function compute their arguments, if they are also computable from them (Theorem
+2.8, p. 330 of {cite}`LutzSiskind2025`). Lutz and Siskind removed the last condition, as part 1 of
+Martin's conjecture predicts, again under the axiom of determinacy, with uniformisation or with
+dependent choice for the reals (Theorems 3.4 and 3.7, pp. 333–334 of {cite}`LutzSiskind2025`). For
+Borel functions their proof needs the determinacy of coanalytic games (p. 335 of
+{cite}`LutzSiskind2025`), but for the Borel functions that preserve the order $\leq_T$ they proved
+the conclusion in ZF, by means of an idea of Kihara (p. 344 and Theorem 4.13, p. 348 of
+{cite}`LutzSiskind2025`). They asked whether ZF proves it for all Borel measure-preserving functions
+(Question 2, p. 365 of {cite}`LutzSiskind2025`). Under determinacy and uniformisation they also
+treated functions that need not preserve Turing equivalence, and functions whose values are Turing
+ideals (Theorems 6.4 and 6.7, pp. 362–363 of {cite}`LutzSiskind2025`).
+
+Ruijun Wang's research draft of 20 December 2026 {cite:p}`WangResearchNotes2026`, which has not been
+refereed, addresses this question, and the page follows it. Its main statement assumes that the map
+preserves Turing degrees. The extension to ideals on page 2 removes that assumption. In ZF the draft
+uses a real coding all Borel bit tests. The argument here uses the usual choice conventions of
+ModernMath. Lutz and Siskind use a related game, in which one player offers two incompatible pairs
+of strings and the other chooses one of them, to show that a Borel function with uncountable range
+is injective and continuous on a perfect set; the result itself is due to Carroy (Theorem 4.12, pp.
+346–348 of {cite}`LutzSiskind2025`). Exposition by LogicArtificialis.
 
 % formalisation-note
 
-The game is on page 1, and the decoding and the argument for ideals are on page 2, of the draft on the splitting game in Wang's collection {cite:p}`WangResearchNotes2026`. Mathlib defines [Turing reducibility and equivalence](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Computability/TuringDegree.lean#L45-L52). Tau Ceti proves that the [Turing join represents the supremum of degrees](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Computability/TuringDegree.lean#L475-L478). No Lean proof of this splitting argument was located.
+The game is on page 1, and the decoding and the argument for ideals are on page 2, of the draft on
+the splitting game in Wang's collection {cite:p}`WangResearchNotes2026`. Mathlib defines
+[Turing reducibility and equivalence](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Computability/TuringDegree.lean#L45-L52).
+Tau Ceti proves that the
+[Turing join represents the supremum of degrees](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Computability/TuringDegree.lean#L475-L478).
+No Lean proof of this splitting argument was located.

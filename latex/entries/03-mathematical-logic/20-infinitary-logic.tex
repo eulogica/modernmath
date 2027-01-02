@@ -10,8 +10,10 @@ structures, in which properties of isomorphism classes become topological.
 
 \begin{definition}[Infinitary logic]\label{def:infinitary-logic}
 \uses{def:logic-action}
-\source{\cite[Definition~11.2.1]{Gao2009}; \cite[Section~11.2]{Gao2009};
-  \cite[Definition~11.3.1]{Gao2009}; \cite[Lemma~11.3.3]{Gao2009}}
+\earliest{\cite[\S2, pp.~255--256]{LopezEscobar1965}, with $\omega_1$ variables, and with
+  $\bigvee$ and $\exists$ defined by $\bigwedge$, $\forall$, and $\neg$}
+\origin{\cite[Definitions~11.2.1 and~11.3.1, and Lemma~11.3.3, pp.~252--258]{Gao2009};
+  \cite[\S16.C, pp.~96--97]{Kechris1995}, for formulas with finitely many free variables}
 Let $L$ be a countable relational language. The formulas of $L_{\omega_1\omega}$
 are built from the atomic formulas of $L$ by negation, quantification over a
 single variable, and conjunctions $\bigwedge\Phi$ and disjunctions
@@ -25,7 +27,11 @@ sentence $\varphi$, $\mathrm{Mod}(\varphi)=\{M\in\mathrm{Mod}(L) : M\models\varp
 
 \begin{definition}[Invariant Borel classes]\label{def:invariant-borel-class}
 \uses{def:infinitary-logic}
-\source{\cite[Definition~11.3.4]{Gao2009}; \cite[Notation~11.3.7]{Gao2009}}
+\earliest{\cite[\S3, pp.~282--283]{Vaught1974} for invariant Borel sets of structures}
+\origin{\cite[Definition~11.3.4, p.~258, and Notation~11.3.7, p.~260]{Gao2009};
+  \cite[\S1(B), p.~230]{HjorthKechris1996} for $\cong_\varphi$}
+\othermeaning{\cite[\S5, p.~268]{LopezEscobar1965}: invariant Borel sets of structures with one
+  binary and one ternary relation only}
 An \emph{invariant Borel class} of countable $L$-structures is an
 $S_\infty$-invariant Borel subset of $\mathrm{Mod}(L)$. For an $L_{\omega_1\omega}$ sentence
 $\varphi$, $\cong_\varphi$ denotes isomorphism on $\mathrm{Mod}(\varphi)$,
@@ -34,9 +40,12 @@ the orbit equivalence relation of the restriction of the logic action.
 
 \begin{theorem}[Lopez-Escobar theorem]\label{thm:invariant-borel-classes}
 \uses{def:invariant-borel-class, thm:vaught, def:infinitary-logic}
-\source{\cite[Theorem~11.3.6]{Gao2009}; \cite[Lemma~11.3.5]{Gao2009};
-  \cite[Section~5 and Theorem~5.3]{LopezEscobar1965};
-  \cite[Theorem~3.2, Corollary~3.3, and Section~3]{Vaught1974}}
+\earliest{\cite[Theorem~5.3, pp.~269--270]{LopezEscobar1965} for the analogue for functions,
+  from binary to ternary relations on $\mathbb{N}$}
+\earliest{\cite[Lemma~3.1, Theorem~3.2, and Corollary~3.3, pp.~284--285]{Vaught1974} for the
+  sets and their levels}
+\origin{\cite[Lemma~11.3.5 and Theorem~11.3.6, pp.~258--260]{Gao2009} and
+  \cite[Theorem~16.8, pp.~97--98]{Kechris1995} for the sets, without the levels}
 A set $C\subseteq\mathrm{Mod}(L)$ is an invariant Borel class if and only if
 $C=\mathrm{Mod}(\varphi)$ for some $L_{\omega_1\omega}$ sentence $\varphi$. The proof expresses the Vaught transforms of
 Borel subsets of $\mathrm{Mod}(L)$ by $L_{\omega_1\omega}$ formulas. It also matches the invariant
@@ -47,7 +56,10 @@ analogue for invariant Borel functions.
 
 \begin{theorem}\label{thm:s-infinity-spaces-sentences}
 \uses{thm:invariant-borel-classes, thm:logic-action-universal, thm:orbit-reductions-faithful}
-\source{\cite[Theorem~11.3.8]{Gao2009}; \cite[Theorem~11.3.9]{Gao2009}}
+\earliest{\cite[Theorem~2.7.3, pp.~30--31]{BeckerKechris1996} for the first sentence, in another
+  form: every Borel $S_\infty$-space can be embedded into $\mathrm{Mod}(L)$, if $L$ has
+  symbols of unbounded arity}
+\origin{\cite[Theorems~11.3.8 and~11.3.9, p.~261]{Gao2009}}
 For every Borel $S_\infty$-space $X$ there are a countable relational language
 $L$ and an $L_{\omega_1\omega}$ sentence $\varphi$ such that $E^X_{S_\infty}$ is
 Borel isomorphic to $\cong_\varphi$. If moreover
@@ -59,7 +71,8 @@ $E^Y_G\sim_B{\cong_\sigma}$.
 
 \begin{remark}\label{rem:vaught-conjecture}
 \uses{thm:s-infinity-spaces-sentences, def:tvc}
-\source{\cite[Section~11.3]{Gao2009}}
+\origin{\cite[\S6.1, pp.~83--84, and Theorem~6.2.7, pp.~94--95]{BeckerKechris1996};
+  \cite[\S11.3, pp.~261--262]{Gao2009}}
 The \emph{Vaught conjecture} states that a complete first-order theory in a
 countable language has either countably many or perfectly many non-isomorphic
 countable models, and the \emph{$L_{\omega_1\omega}$-Vaught conjecture} that
@@ -72,9 +85,16 @@ equivalent to the topological Vaught conjecture for $S_\infty$
 
 \begin{definition}[Fragments and their topologies]\label{def:fragment}
 \uses{def:infinitary-logic}
-\source{\cite[Definition~11.2.3]{Gao2009}; \cite[Definition~11.2.4]{Gao2009};
-  \cite[Definition~11.4.3]{Gao2009}; \cite[Definition~11.3.1]{Gao2009};
-  \cite[Section~11.3]{Gao2009}}
+\earliest{\cite[\S1, p.~15]{Morley1970} for countable fragments, which are called \emph{regular}
+  sets of formulas there}
+\earliest{\cite[\S1.1, p.~336]{Sami1994} for the topology $t_F$}
+\origin{\cite[Chapter~III, Definition~2.1, p.~84]{Barwise1975} for fragments, also in
+  languages with function symbols and with conjunctions of arbitrary sets;
+  \cite[Definitions~11.2.3 and~11.2.4, p.~253, Definition~11.3.1, pp.~256--257, and
+  Definition~11.4.3, p.~264]{Gao2009}}
+\othermeaning{\cite[p.~336]{Sami1994}: a \emph{fragment} contains the atomic formulas and is closed
+  under subformulas, negation, and change of variables, but need not be closed under
+  quantification or finite conjunctions}
 A \emph{fragment} is a set $F$ of $L_{\omega_1\omega}$ formulas that contains the
 first-order formulas and is closed under subformulas, negation, finite
 conjunctions and disjunctions, quantification, and change of variables. The \emph{$F$-theory} $\mathrm{Th}_F(M)$ of
@@ -89,8 +109,9 @@ formulas, so $t_F$ is finer than it.
 
 \begin{theorem}\label{thm:fragment-topology}
 \uses{def:fragment, lem:join-polish-topologies}
-\source{\cite[Theorem~11.4.1]{Gao2009}; \cite[Theorem~11.4.2]{Gao2009};
-  \cite[Corollary~11.4.4]{Gao2009}}
+\earliest{\cite[\S1.1, p.~336, and \S4.2, pp.~345--346]{Sami1994} for the claim of item~(1) that
+  $t_F$ is Polish, also for more general fragments}
+\origin{\cite[Theorems~11.4.1 and~11.4.2, and Corollary~11.4.4, pp.~263--265]{Gao2009}}
 Let $F$ be a countable fragment of $L_{\omega_1\omega}$.
 \begin{enumerate}
 \item The sets $\mathrm{Mod}(\varphi,a)$, $\varphi\in F$, form a clopen base of
@@ -104,8 +125,9 @@ Let $F$ be a countable fragment of $L_{\omega_1\omega}$.
 
 \begin{definition}[Atomic models]\label{def:atomic-model}
 \uses{def:fragment}
-\source{\cite[Definitions~11.5.1, 11.5.2, and~11.5.5]{Gao2009};
-  \cite[Theorem~11.5.6]{Gao2009}}
+\origin{\cite[Definitions~11.5.1 and~11.5.2, p.~267, and Definition~11.5.5, p.~268]{Gao2009}}
+\source{\cite[Theorem~11.5.6, p.~268]{Gao2009}}
+\othermeaning{\cite[\S3, p.~309]{Vaught1961}: atomic models of complete first-order theories only}
 Let $F$ be a countable fragment and $T=\mathrm{Th}_F(M)$. The \emph{$F$-type} of
 a tuple $a$ in $M$ is the set of formulas of $F$ that $a$ satisfies in $M$; an
 $F$-type $\Phi$ of $T$ is \emph{principal} if it is contained in a complete
@@ -118,7 +140,10 @@ $F$-atomic models of the same complete $F$-theory are isomorphic.
 
 \begin{theorem}[Atomic models and $G_\delta$ isomorphism classes]\label{thm:miller-suzuki}
 \uses{def:atomic-model, thm:fragment-topology, thm:effros}
-\source{\cite[Theorem~11.5.7]{Gao2009}}
+\origin{\cite[Theorem~11.5.7, pp.~269--271]{Gao2009}}
+\otherhypotheses{\cite[Theorems~2 and~3, pp.~91--92]{Suzuki1970} for the first-order formulas in
+  place of $F$, in the form that in the space of the models of a complete theory the orbit of a
+  prime model is a comeagre $G_\delta$ set and every other orbit is meagre}
 Let $F$ be a countable fragment of $L_{\omega_1\omega}$ and $M\in\mathrm{Mod}(L)$.
 Then $M$ is $F$-atomic if and only if its isomorphism class is $G_\delta$ in
 $t_F$.
@@ -126,7 +151,8 @@ $t_F$.
 
 \begin{theorem}\label{thm:smooth-isomorphism}
 \uses{thm:miller-suzuki, thm:fragment-topology, def:smooth, thm:smooth-characterisations}
-\source{\cite[Theorem~11.5.8]{Gao2009}}
+\earliest{\cite[Proposition~4.2, pp.~237--238]{HjorthKechris1996}}
+\origin{\cite[Theorem~11.5.8, p.~271]{Gao2009}}
 Let $\varphi$ be an $L_{\omega_1\omega}$ sentence. The following are equivalent.
 \begin{enumerate}
 \item $\cong_\varphi$ is smooth.
@@ -139,7 +165,7 @@ Let $\varphi$ be an $L_{\omega_1\omega}$ sentence. The following are equivalent.
 
 \begin{remark}\label{rem:smooth-isomorphism-statement}
 \uses{thm:smooth-isomorphism, thm:miller-suzuki, thm:complete-analytic}
-\source{\cite[proof of Theorem~11.5.8]{Gao2009}}
+\source{\cite[proof of Theorem~11.5.8, p.~271]{Gao2009}}
 Condition (3) of Theorem~\ref{thm:smooth-isomorphism} concerns only the models of $\varphi$,
 through Theorem~\ref{thm:miller-suzuki} applied to the topology $t_F$ on
 $\mathrm{Mod}(\varphi)$. With $\mathrm{Mod}(L)$ in place of $\mathrm{Mod}(\varphi)$, condition (3)
@@ -150,11 +176,14 @@ and this fails for the language of graphs
 
 \history
 
-Languages with infinitely long expressions entered the literature in 1958, with a paper of Scott and
-Tarski on sentential calculus \cite{ScottTarski1958}. Karp's book of 1964 treats the infinitary predicate
-languages, and proves completeness for $L_{\omega_1\omega}$ \cite{Karp1964}. In the following year Scott
-published the theorem that every countable structure is determined up to isomorphism by one sentence of
-$L_{\omega_1\omega}$ \cite{Scott1965}, which is the subject of Page~\ref{sec:scott-analysis}.
+According to Hodges, the first completely explicit constructions of infinitary languages are probably those
+of Scott and Tarski in 1958 and of Karp in a book of 1964 \cite{Karp1964}, \cite[p.~82]{Hodges1993}. Scott
+and Tarski treat the sentential calculus, with a completeness theorem for countably long expressions
+\cite[Theorem~1, p.~168]{ScottTarski1958}, and say that this is part of a study of the predicate logic by
+Karp \cite[p.~165]{ScottTarski1958}. The completeness theorem for $L_{\omega_1\omega}$ is named after Karp
+\cite[Note~III.4.7, p.~95]{Barwise1975}. In 1965 Scott published the theorem that every countable structure
+is determined up to isomorphism by one sentence of $L_{\omega_1\omega}$ \cite{Scott1965},
+\cite[Corollary~16.10, p.~98]{Kechris1995}, which is the subject of Page~\ref{sec:scott-analysis}.
 
 Theorem~\ref{thm:invariant-borel-classes} comes from the same years. Scott had shown, in unpublished work,
 that it would follow from an interpolation theorem for $L_{\omega_1\omega}$. Lopez-Escobar proved the
@@ -165,21 +194,23 @@ in 1974, which matches the levels of the Borel hierarchy with those of a hierarc
 \cite[Theorem~3.2, Corollary~3.3, and Section~3]{Vaught1974}; it also gave the first proof of the
 interpolation theorem from the first separation theorem, as Vaught observes there.
 
-Suzuki studied the orbits of the countable models of complete theories in 1970 \cite{Suzuki1970}, and
-D.~E.~Miller studied invariant Borel classes in the topologies given by countable fragments in 1978
-\cite{Miller1978}. Hjorth and Kechris credit Theorem~\ref{thm:miller-suzuki} to both, and part~(3) of
-Theorem~\ref{thm:fragment-topology} to Miller. In 1996 they deduced from these results the
-characterisation of smooth isomorphism relations in Theorem~\ref{thm:smooth-isomorphism}
-\cite[Proposition~4.2]{HjorthKechris1996}, with the remark that it is implicit in earlier work. That every
-Borel action of $S_\infty$ is, up to Borel isomorphism, isomorphism on the models of an
-$L_{\omega_1\omega}$ sentence was proved by Becker and Kechris \cite{BeckerKechris1996}.
+For first-order theories, atomic models are in a paper of Vaught of 1961, with the theorem that two
+countable atomic models of a complete theory are isomorphic, which Vaught says that Svenonius had proved
+earlier \cite[Theorem~3.2]{Vaught1961}. Suzuki proved in 1970 that, among the countable models of a complete
+first-order theory, the orbit of a prime model is a comeagre $G_\delta$ set and every other orbit is meagre
+\cite[Theorems~2 and~3]{Suzuki1970}. D.~E.~Miller studied invariant Borel classes in the topologies given by
+countable fragments in 1978 \cite{Miller1978}. Hjorth and Kechris credit Theorem~\ref{thm:miller-suzuki} to
+both, and part~(3) of Theorem~\ref{thm:fragment-topology} to Miller \cite[pp.~236--238]{HjorthKechris1996}.
+In 1996 they deduced from these results the characterisation of smooth isomorphism relations in
+Theorem~\ref{thm:smooth-isomorphism} \cite[Proposition~4.2]{HjorthKechris1996}, with the remark that it is
+implicit in earlier work. That every Borel action of $S_\infty$ is, up to Borel isomorphism, isomorphism on
+the models of an $L_{\omega_1\omega}$ sentence was proved by Becker and Kechris \cite{BeckerKechris1996}.
 
-Vaught asked in 1961 whether a complete first-order theory in a countable language can be shown, without
-the continuum hypothesis, to have either countably many or continuum many countable models
-\cite{Vaught1961}. Miller proposed the topological form of the conjecture; its history is told in the
+Vaught asked in 1961 whether it can be proved, without the continuum hypothesis, that some complete
+first-order theory has exactly $\aleph_1$ countable models up to isomorphism
+\cite[p.~320]{Vaught1961}. Miller proposed the topological form of the conjecture; its history is told in the
 book of Becker and Kechris \cite[Sections~6.1 and~6.2]{BeckerKechris1996}.
 
 The text follows Chapter~11 of Gao's book \cite{Gao2009}. In the statement of
-\cite[Theorem~11.5.8]{Gao2009}, condition (3) has $\mathrm{Mod}(L)$, a misprint for
-$\mathrm{Mod}(\varphi)$: the proof concerns the models of $\varphi$, as
-Remark~\ref{rem:smooth-isomorphism-statement} explains.
+\cite[Theorem~11.5.8]{Gao2009}, condition (3) has $\mathrm{Mod}(L)$, a misprint for $\mathrm{Mod}(\varphi)$:
+the proof concerns the models of $\varphi$, as Remark~\ref{rem:smooth-isomorphism-statement} explains.

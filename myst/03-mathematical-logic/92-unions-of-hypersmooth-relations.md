@@ -828,43 +828,65 @@ hypersmooth relation by such a map is hypersmooth. The extension at unequal iter
 
 % history
 
-In 1994 Dougherty, Jackson, and Kechris asked whether the union of an increasing sequence of hyperfinite equivalence relations is
-hyperfinite (p. 194 and Section 5, p. 208 of {cite}`DJK1994`). They recall that the answer is positive up to a null set of any given
-measure. In the same paper they ask whether the extension of a hypersmooth relation by a Borel endomorphism at unequal iterates is
-hypersmooth, and they write the union of an increasing sequence of hyperfinite relations as a restriction of an extension at equal iterates
-(Section 8, pp. 214–215 of {cite}`DJK1994`). In 1997 Kechris and Louveau proved the dichotomy of {prf:ref}`thm-kechris-louveau` (Theorem 1,
-p. 216 of {cite}`KechrisLouveau1997`), and they stated as a basic open problem whether the union of an increasing sequence of hypersmooth
-relations is hypersmooth (Problem 1.2, p. 219 of {cite}`KechrisLouveau1997`). Kechris's book on countable Borel equivalence relations has
-the problem on endomorphisms for both extensions, and it lists the problem on unions of hyperfinite relations as open (Problems 7.24 and
-7.39 of {cite}`Kechris2024`).
+In 1994 Dougherty, Jackson, and Kechris asked whether the union of an increasing sequence of
+hyperfinite equivalence relations is hyperfinite (p. 194 and Section 5, p. 208 of
+{cite}`DJK1994`). They recall that the answer is positive up to a null set of any given measure.
+In the same paper they ask whether the extension of a hypersmooth relation by a Borel endomorphism
+at unequal iterates is hypersmooth, and they write the union of an increasing sequence of
+hyperfinite relations as a restriction of an extension at equal iterates (Section 8, pp. 214–215
+of {cite}`DJK1994`). In 1997 Kechris and Louveau proved the dichotomy of
+{prf:ref}`thm-kechris-louveau` (Theorem 1, p. 216 of {cite}`KechrisLouveau1997`), and they stated
+as a basic open problem whether the union of an increasing sequence of hypersmooth relations is
+hypersmooth (Problem 1.2, p. 219 of {cite}`KechrisLouveau1997`). Kechris's book on countable Borel
+equivalence relations has the problem on endomorphisms for both extensions, and it lists the
+problem on unions of hyperfinite relations as open (Problems 7.24 and 7.39 of
+{cite}`Kechris2024`).
 
-The answers for hypersmooth relations date from December 2026, and they are contained in preprints that have not been refereed. Wang
-(Theorem 1.1 of {cite}`Wang2026`) and, independently, Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky (Theorem 1.1 of
-{cite}`BursicsImolayKocsisLyonsVidnyanszky2026`) constructed commuting maps that generate relations which are not hypersmooth, and this
-settles the question about unequal iterates (compare {prf:ref}`ex-commuting-maps-extension`). The latter authors also define the ranks of
-{prf:ref}`rem-union-hypersmooth-rank`, for all countable ordinals in place of $n$ (Section 2.2, p. 3 of
-{cite}`BursicsImolayKocsisLyonsVidnyanszky2026`).
+The answers for hypersmooth relations date from December 2026, and they are contained in preprints
+that have not been refereed. Wang (Theorem 1.1 of {cite}`Wang2026`) and, independently, Bursics,
+Imolay-Kocsis, Lyons, and Vidnyánszky (Theorem 1.1 of
+{cite}`BursicsImolayKocsisLyonsVidnyanszky2026`) constructed commuting maps that generate
+relations which are not hypersmooth, and this settles the question about unequal iterates (compare
+{prf:ref}`ex-commuting-maps-extension`). The latter authors also define the ranks of
+{prf:ref}`rem-union-hypersmooth-rank`, for all countable ordinals in place of $n$ (Section 2.2, p.
+3 of {cite}`BursicsImolayKocsisLyonsVidnyanszky2026`).
 
-The negative answer to the question of Kechris and Louveau is due to Lupini, in a preprint of 25 December 2026
-{cite:p}`LupiniHypersmooth2026`. All results of this page are taken from it: the transport map, {prf:ref}`thm-union-not-hypersmooth`, and
-{prf:ref}`cor-union-hyperfinite` (Theorem 1.1 and Corollary 1.2 of {cite}`LupiniHypersmooth2026`), the lemma on trajectories (Lemma 2.1 of
-{cite}`LupiniHypersmooth2026`), the lemma on countable-to-one maps (Lemma 4.1 of {cite}`LupiniHypersmooth2026`), and
-{prf:ref}`prop-union-conull-hypersmooth` and {prf:ref}`prop-union-above-e1` and {prf:ref}`cor-homeomorphism-union` (Propositions 4.2 and 4.3
-and Corollary 5.1 of {cite}`LupiniHypersmooth2026`). The preprint marks the control rows with their dates, so that its argument applies
-directly to both extensions, and it uses trajectories of maps with even values. The proof on this page needs no marks, because it obtains
-the result for unequal iterates from that for equal iterates by {prf:ref}`cor-unequal-iterates-hypersmooth`. The same preprint has a second
-example, on the space of infinite sets of natural numbers; compare [](#sec-shift-commuting-maps-of-infinite-sets-of-integers).
+The negative answer to the question of Kechris and Louveau is due to Lupini, in a preprint of 25
+December 2026 {cite:p}`LupiniHypersmooth2026`. All results of this page are taken from it: the
+transport map, {prf:ref}`thm-union-not-hypersmooth`, and {prf:ref}`cor-union-hyperfinite` (Theorem
+1.1 and Corollary 1.2 of {cite}`LupiniHypersmooth2026`), the lemma on trajectories (Lemma 2.1 of
+{cite}`LupiniHypersmooth2026`), the lemma on countable-to-one maps (Lemma 4.1 of
+{cite}`LupiniHypersmooth2026`), and {prf:ref}`prop-union-conull-hypersmooth` and
+{prf:ref}`prop-union-above-e1` and {prf:ref}`cor-homeomorphism-union` (Propositions 4.2 and 4.3
+and Corollary 5.1 of {cite}`LupiniHypersmooth2026`). That the topology of
+{prf:ref}`lem-prefix-topology-baire` makes the space of arrays a Baire space was known. According
+to Telgársky, White proved in papers of 1974 and 1975 {cite:p}`White1975` that arbitrary box
+products of weakly $\alpha$-favourable spaces are weakly $\alpha$-favourable, and hence Baire
+spaces (pp. 234–235 of {cite}`Telgarsky1987`); the spaces of the rows are complete metric spaces,
+and so they belong to this class. Fleissner and Kunen noted in 1978 that the usual argument of
+completeness applies to box products of complete spaces (Section 1, p. 230 of
+{cite}`FleissnerKunen1978`). The preprint marks the control rows with their dates, so that its
+argument applies directly to both extensions, and it uses trajectories of maps with even values.
+The proof on this page needs no marks, because it obtains the result for unequal iterates from
+that for equal iterates by {prf:ref}`cor-unequal-iterates-hypersmooth`. The same preprint has a
+second example, on the space of infinite sets of natural numbers; compare
+[](#sec-shift-commuting-maps-of-infinite-sets-of-integers).
 
-Schneider proved, in a preprint of November 2026, that a Borel equivalence relation which contains $E_1$ and each of whose classes consists
-of finitely many classes of $E_1$ is hypersmooth (Theorem 3.9, p. 15 of {cite}`Schneider2026`). {prf:ref}`prop-union-above-e1`(2) shows that
-this fails for countably many classes. In view of {prf:ref}`prop-union-conull-hypersmooth`, Lupini asks whether, for a given Borel
-probability measure, the union of an increasing sequence of hypersmooth relations is always hypersmooth on a Borel set of measure one
-(Section 4 of {cite}`LupiniHypersmooth2026`).
+Schneider proved, in a preprint of November 2026, that a Borel equivalence relation which contains
+$E_1$ and each of whose classes consists of finitely many classes of $E_1$ is hypersmooth (Theorem
+3.9, p. 15 of {cite}`Schneider2026`). {prf:ref}`prop-union-above-e1`(2) shows that this fails for
+countably many classes. In view of {prf:ref}`prop-union-conull-hypersmooth`, Lupini asks whether,
+for a given Borel probability measure, the union of an increasing sequence of hypersmooth
+relations is always hypersmooth on a Borel set of measure one (Section 4 of
+{cite}`LupiniHypersmooth2026`).
 
 % formalisation-note
 
-The formalisation link on this page points to Tau Ceti: the file `TauCeti/Topology/Instances/CantorSpace.lean` (by the Tau Ceti
-contributors) defines the homeomorphism of Cantor space that changes one term of a sequence, and `TauCeti/SetTheory/Descriptive/EZero.lean`
-shows that it moves every sequence within its class of $E_0$. The link does not cover the statement of {prf:ref}`lem-bit-flip-difference`.
-Hypersmooth relations, the extensions of a relation by an endomorphism, and the transport map are treated neither there nor in Mathlib. The
-Lean project that is described on [](#sec-quadrant-shifts) concerns the relations of commuting shifts, and not the extensions of this page.
+The formalisation link on this page points to Tau Ceti: the file
+`TauCeti/Topology/Instances/CantorSpace.lean` (by the Tau Ceti contributors) defines the
+homeomorphism of Cantor space that changes one term of a sequence, and
+`TauCeti/SetTheory/Descriptive/EZero.lean` shows that it moves every sequence within its class of
+$E_0$. The link does not cover the statement of {prf:ref}`lem-bit-flip-difference`. Hypersmooth
+relations, the extensions of a relation by an endomorphism, and the transport map are treated
+neither there nor in Mathlib. The Lean project that is described on [](#sec-quadrant-shifts)
+concerns the relations of commuting shifts, and not the extensions of this page.

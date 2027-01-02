@@ -121,8 +121,8 @@ transformations is not Borel ({prf:ref}`thm-conjugacy-not-borel`).
 
 The first benchmarks came from two dichotomies. Silver proved in 1980 that a coanalytic
 equivalence relation has either countably many classes or at least as many as
-$\mathrm{id}(2^{\mathbb{N}})$ {cite:p}`Silver1980`, and Harrington, Kechris, and Louveau proved
-in 1990 that $E_0$ is reducible to every Borel equivalence relation that is not smooth
+$\mathrm{id}(2^{\mathbb{N}})$ {cite:p}`Silver1980`, and Harrington, Kechris, and Louveau proved in
+1990 that $E_0$ is reducible to every Borel equivalence relation that is not smooth
 {cite:p}`HKL1990`. In the meantime Friedman and Stanley had introduced the jump and compared
 classes of countable structures, among which isomorphism of countable graphs is the most
 complicated {cite:p}`FriedmanStanley1989`. The universal countable relation $E_\infty$ and the
@@ -131,13 +131,15 @@ theorem that a countable hypersmooth relation is hyperfinite, used in
 1994 {cite:p}`DJK1994`. The relation $E_{\mathrm{orb}}$ is due to Becker and Kechris
 {cite:p}`BeckerKechris1996`.
 
-That $E_1$ is not reducible to an orbit equivalence relation is a theorem of Kechris and Louveau
-of 1997 {cite:p}`KechrisLouveau1997`; see also Theorem 10.6.1 of {cite}`Gao2009`. Dougherty and
-Hjorth proved in 1999 that the relations $E_{\ell^p}$ increase strictly with $p$
+Kechris proved in 1992 that $E_1$ is not reducible to a countable Borel equivalence relation; the
+paper says that this had been known in some form in ergodic theory, and that Jackson and Louveau
+had proved it independently, by Baire category (p. 287 of {cite}`Kechris1992`). That $E_1$ is not
+reducible to an orbit equivalence relation is a theorem of Kechris and Louveau of 1997
+{cite:p}`KechrisLouveau1997`; see also Theorem 10.6.1 of {cite}`Gao2009`. Dougherty and Hjorth
+proved in 1999 that the relations $E_{\ell^p}$ increase strictly with $p$
 {cite:p}`DoughertyHjorth1999`. Their position relative to isomorphism of countable structures is
 an application of Hjorth's theory of turbulence {cite:p}`Hjorth2000`. Rosendal showed that
-$E_{\ell^\infty}$ is the most complicated $K_\sigma$ equivalence relation
-{cite:p}`Rosendal2005`.
+$E_{\ell^\infty}$ is the most complicated $K_\sigma$ equivalence relation {cite:p}`Rosendal2005`.
 
 Louveau and Veličković showed in 1994 that the order $\leq_B$ is complicated, by embedding in it
 the inclusion of sets of natural numbers modulo finite sets {cite:p}`LouveauVelickovic1994`.
@@ -145,8 +147,8 @@ Adams and Kechris showed in 2000, by the ergodic theory of linear algebraic grou
 countable Borel equivalence relations alone are already as complicated as the inclusion of Borel
 sets of reals {cite:p}`AdamsKechris2000`.
 
-The text gathers results that are proved on earlier pages, where their history is told. The
-choice of the benchmarks is close to that of Gao, whose book ends with a chapter on them. The
-remark that the order is not linear above $E_0$ and is far from understood is made there
-(Section 15.2 of {cite}`Gao2009`), with a roadmap of the Borel reductions known at the time
-(Figure 15.1 of {cite}`Gao2009`).
+The text gathers results that are proved on earlier pages, where their history is told. The choice
+of the benchmarks is close to that of Gao, whose book ends with a chapter on them. The remark that
+the order is not linear above $E_0$ and is far from understood is made there (Section 15.2 of
+{cite}`Gao2009`), with a roadmap of the Borel reductions known at the time (Figure 15.1 of
+{cite}`Gao2009`).

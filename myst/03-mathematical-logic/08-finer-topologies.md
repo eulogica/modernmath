@@ -179,33 +179,48 @@ open, hence Polish, $G$-space.
 % history
 
 That every Borel set becomes clopen in a finer Polish topology with the same Borel sets
-({prf:ref}`thm-clopen-topology`) belongs to the classical theory. In another form it says that a
-Borel set is the injective continuous image of a closed set of irrational numbers, which Lusin
-announced in 1917 {cite:p}`Lusin1917`; Kuratowski derived a version with Borel classes from the
-theorem on generalised homeomorphisms in 1934 {cite:p}`Kuratowski1934`. The set-theoretic
-argument with topologies used here is that of the book of Kechris (Section 13 of
-{cite}`Kechris1995`).
+({prf:ref}`thm-clopen-topology`) belongs to the classical theory (p. 335 of
+{cite}`BeckerKechris1993`). In another form it says that a Borel set is the injective continuous
+image of a closed set of irrational numbers (Theorem 13.7, p. 83 of {cite}`Kechris1995`). Lusin
+announced this in 1917, in terms of systems of intervals (Théorème IV, p. 93 of
+{cite}`Lusin1917`). Lusin proved in his book of 1930 that every uncountable Borel set of irrational
+numbers is, up to a countable set, the injective continuous image of the space of irrational numbers
+(Théorème, p. 114 of {cite}`Lusin1930Lecons`). Kuratowski proved a version with Borel classes in his
+book of 1933 (§33, I and II, pp. 229–231 of {cite}`Kuratowski1933`), and a more precise one in 1934,
+for continuous bijections whose inverses have a given class: a Polish space is the image under such
+a bijection
+of another one, in which a given Borel set becomes clopen (Théorème 2, p. 217 of
+{cite}`Kuratowski1934`). The set-theoretic argument with topologies used here is that of the book
+of Kechris (Section 13 of {cite}`Kechris1995`).
 
-The strong Choquet game and {prf:ref}`thm-choquet` come from Choquet's lectures on analysis,
-published in 1969 {cite:p}`Choquet1969`. The game is a relative of the older game of Banach and
-Mazur, which characterises Baire category. The two halves of
+The strong Choquet game is one of the games that Choquet introduced in connection with Baire
+category (p. 909 of {cite}`HKL1990`). {prf:ref}`thm-choquet` is credited to him in the books of
+Kechris (Theorem 8.18 of {cite}`Kechris1995`) and of Gao (Theorem 4.1.4 of {cite}`Gao2009`).
+Becker and Kechris call his criterion unpublished (p. 339 of {cite}`BeckerKechris1993`); the
+lectures on analysis that he published in 1969 {cite:p}`Choquet1969` contain similar results, with
+another notion of strategy (p. 60 of {cite}`BeckerKechris1996`). The game is a relative of the
+older game of Banach and Mazur, which characterises the meagre sets (Theorem 8.33, p. 51 of
+{cite}`Kechris1995`). The two halves of
 {prf:ref}`thm-analytic-choquet-topology`, on topologies in which analytic sets are open, are in
 the book of Kechris, who credits the second half to Becker (Theorem 25.18 and Exercise 25.19 of
 {cite}`Kechris1995`).
 
 In the presence of an action the new topology must respect the group. This was known for
-countable groups. Sami proved it for the actions of $S_\infty$ of the kind of the logic action,
-with sharp control of the Borel classes {cite:p}`Sami1994`. Becker and Kechris proved
-{prf:ref}`cor-invariant-borel-open` for all Polish groups; the result was announced in 1993
-{cite:p}`BeckerKechris1993` and is in their book, together with a bound by Louveau on the
-classes of the new open sets and the question whether it can be improved (Section 5.1 of
-{cite}`BeckerKechris1996`). Hjorth answered it in 1999 with
-{prf:ref}`thm-hjorth-finer-topology`, which keeps the new open sets in the class of the given
-one {cite:p}`Hjorth1999Sharper`.
+countable groups (p. 55 of {cite}`BeckerKechris1996`). Sami proved it for the continuous actions
+of $S_\infty$ and of its closed subgroups, such as the logic action, with sharp control of the
+Borel classes (Lemma 4.3, pp. 346–347 of {cite}`Sami1994`; p. 57 of {cite}`BeckerKechris1996`).
+Becker and Kechris proved {prf:ref}`cor-invariant-borel-open` for all Polish groups; the result
+was announced in 1993, with a sketch of the proof (Theorem 1.2, p. 335 of
+{cite}`BeckerKechris1993`), and is in their book, together with a bound by Louveau on the classes
+of the new open sets and the question whether it can be improved (Theorem 5.1.8 and Question
+5.1.9, p. 57 of {cite}`BeckerKechris1996`). Hjorth answered it in 1999 with
+{prf:ref}`thm-hjorth-finer-topology`, which keeps the new open sets in the class of the given one
+(Theorem 2.2, p. 276 of {cite}`Hjorth1999Sharper`).
 
 The text follows Chapter 4 of Gao's book {cite:p}`Gao2009`, which deduces the theorem of Becker
-and Kechris from that of Hjorth. The original proof was different. The two corollaries on
-actions are also in the book of Hjorth (Section 7.3 of {cite}`Hjorth2000`).
+and Kechris from that of Hjorth. The original proof was different (p. 108 of {cite}`Gao2009`).
+{prf:ref}`cor-invariant-borel-open` is also in the
+book of Hjorth (Theorem 7.38, p. 138 of {cite}`Hjorth2000`).
 
 % formalisation-note
 

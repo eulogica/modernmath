@@ -384,45 +384,68 @@ the property in (b) for $E=E_\infty$ and this $\mu$.
 
 % history
 
-Von Neumann defined amenable groups in 1929, under the name measurable groups, in order to
-explain why a finitely additive measure on all subsets, invariant under motions, exists on the
-line and in the plane but not in space. The paper traces the paradoxical decomposition of the
-sphere found by Hausdorff to a free group of two generators inside the group of rotations
-{cite:p}`vonNeumann1929`. This is the origin of {prf:ref}`prop-f2-not-amenable`. The word
-amenable was coined by Day in 1949, and the theory was worked out in a paper of 1950
-{cite:p}`Day1950`. Følner gave the condition with finite sets in 1955 {cite:p}`Folner1955`.
-Reiter had used the condition with functions for abelian groups since 1952, and proved in 1965
-that it is equivalent to amenability {cite:p}`Reiter1965`. These dates are taken from the
-historical survey in a paper by Bühler and Kaimanovich (Section 1 of
-{cite}`BuhlerKaimanovich2021`).
+Von Neumann defined amenable groups in 1929, under the name measurable groups, in order to explain
+why a finitely additive measure on all subsets, invariant under motions, exists on the line and in
+the plane but not in space. The paper traces the paradoxical decomposition of the sphere found by
+Hausdorff to a free group of two generators inside the group of rotations (pp. 78–84 of
+{cite}`vonNeumann1929`). This is the origin of {prf:ref}`prop-f2-not-amenable`. The word amenable
+was coined by Day in 1949, and the theory was worked out in a paper of 1950 {cite:p}`Day1950`.
+Følner gave the condition with finite sets in 1955, and proved that it is equivalent to the
+existence of an invariant mean (Main Theorem, p. 245 of {cite}`Folner1955`). Day proved in 1957
+that an amenable semigroup is strongly amenable, which is the Reiter condition for functions with
+finite support (Theorem 1, p. 524 of {cite}`Day1957`). Reiter had used the condition with
+functions for abelian groups since 1952, and proved in 1965 that it is equivalent to the
+amenability of a locally compact group {cite:p}`Reiter1965`. The dates of Day's word and of Day's
+and Reiter's papers, and what Reiter proved, are taken from the historical survey in a paper by
+Bühler and Kaimanovich (Introduction, item 1 of {cite}`BuhlerKaimanovich2021`).
 
-Zimmer extended amenability to ergodic actions and to equivalence relations with a measure {cite:p}`Zimmer1977`, by a fixed point property
-for cocycles. Dye conjectured that every action of a countable amenable group is orbit equivalent to an action of $\mathbb{Z}$, as it is
-told in the paper of Connes, Feldman, and Weiss (p. 433 of {cite}`ConnesFeldmanWeiss1981`). Ornstein and Weiss announced in 1980, with a
-sketch of the proofs, that this holds for all nonsingular actions on a space without atoms, free or not (Theorem 6, p. 163 of
-{cite}`OrnsteinWeiss1980`). In 1981 Connes, Feldman, and Weiss defined the amenability of a countable equivalence relation with a
-quasi-invariant measure by invariant means, and proved that such a relation is amenable if and only if it is hyperfinite, up to a set of
-measure zero (Definitions 5 and 6, p. 437, and Theorem 10, p. 444 of {cite}`ConnesFeldmanWeiss1981`). They note that for free actions of
-discrete amenable groups the hyperfiniteness is a result of Ornstein and Weiss (p. 447 of {cite}`ConnesFeldmanWeiss1981`). Dougherty,
-Jackson, and Kechris stated the theorem for arbitrary measures and for all Borel actions of countable amenable groups, with an exceptional
-null set that is invariant, as in {prf:ref}`thm-hyperfinite-almost-everywhere`. They recorded the question, with a reference to Weiss,
-whether the orbit equivalence relation of every action of a countable amenable group is hyperfinite, without the removal of a null set
-(Theorem 6.1, p. 209 of {cite}`DJK1994`). A definition by families of probability measures on the classes that are asymptotically invariant,
-as in {prf:ref}`def-amenable-er`, was studied by Kaimanovich in 1997 {cite:p}`Kaimanovich1997`.
+Zimmer extended amenability to ergodic actions and to ergodic equivalence relations with a
+measure, by a fixed point property for cocycles (Definition 3.1, p. 27 of {cite}`Zimmer1977`).
+He showed in the same paper of 1977 that the orbit equivalence relation of an ergodic action is
+amenable if and only if there is a mean for it that is invariant under the group (Proposition
+4.1, p. 30 of {cite}`Zimmer1977`). Dye conjectured that every action of a countable amenable
+group is orbit equivalent to an action of $\mathbb{Z}$, as it is told in the paper of Connes,
+Feldman, and Weiss (p. 433 of {cite}`ConnesFeldmanWeiss1981`). Ornstein and Weiss announced in
+1980, with some indications about the proofs, that this holds for all nonsingular actions on a
+space without atoms, free or not (Theorem 6, p. 163 of {cite}`OrnsteinWeiss1980`). In 1981
+Connes, Feldman, and Weiss defined the amenability of a countable equivalence relation with a
+quasi-invariant measure by invariant means, and proved that such a relation is amenable if and
+only if it is hyperfinite, up to a set of measure zero (Definitions 5 and 6, p. 437, and Theorem
+10, p. 444 of {cite}`ConnesFeldmanWeiss1981`). They note that for free actions of discrete
+amenable groups the hyperfiniteness is a result of Ornstein and Weiss (p. 447 of
+{cite}`ConnesFeldmanWeiss1981`). Dougherty, Jackson, and Kechris stated the theorem, without a
+new proof, for arbitrary measures and for all Borel actions of countable amenable groups, with
+an exceptional null set that is invariant, as in {prf:ref}`thm-hyperfinite-almost-everywhere`.
+They recorded the question, with a reference to Weiss, whether the orbit equivalence relation of
+every action of a countable amenable group is hyperfinite, without the removal of a null set
+(Theorem 6.1, p. 209 of {cite}`DJK1994`). Jackson, Kechris, and Louveau explained how the case
+of an arbitrary measure follows from that of a quasi-invariant one (p. 22 of
+{cite}`JacksonKechrisLouveau2002`). A definition by families of probability measures on the
+classes that are asymptotically invariant, as in {prf:ref}`def-amenable-er`, was studied for
+relations with a measure by Kaimanovich in 1997 {cite:p}`Kaimanovich1997`, as Kechris reports
+(pp. 81 and 90 of {cite}`Kechris2024`). Lecture notes of Marks prove directly that this
+condition is equivalent to hyperfiniteness almost everywhere {cite:p}`Marks2026CFW`.
 
-Kechris brought amenability into the descriptive theory of equivalence relations in 1991, in order to answer a question of Slaman and Steel
-on Turing degrees {cite:p}`Kechris1991`. Jackson, Kechris, and Louveau replaced the notion in 2002 by one that involves only Borel functions
-(Section 2.4 of {cite}`JacksonKechrisLouveau2002`). Whether every amenable relation in this sense is hyperfinite was left open there. Their
-paper also contains {prf:ref}`thm-amenable-er-group` (Proposition 2.5 of {cite}`JacksonKechrisLouveau2002`). Apart from the part on
-hyperfiniteness almost everywhere, the text follows Section 7.4 of Gao's book {cite:p}`Gao2009`, which chooses the definitions so that the
-proof that $E_\infty$ is not hyperfinite is complete.
+Kechris brought amenability into the descriptive theory of equivalence relations in 1991, in order
+to answer a question of Slaman and Steel on Turing degrees (Section 1, pp. 182–183, and Definition
+2.2, p. 185 of {cite}`Kechris1991`). Jackson, Kechris, and Louveau replaced the notion in 2002 by
+one that involves only Borel functions (Section 2.4 of {cite}`JacksonKechrisLouveau2002`). Whether
+every amenable relation in this sense is hyperfinite was left open there. Their paper also
+contains {prf:ref}`thm-amenable-er-group` (Propositions 2.5 and 2.14 of
+{cite}`JacksonKechrisLouveau2002`). Apart from the part on hyperfiniteness almost everywhere, the
+text follows Section 7.4 of Gao's book {cite:p}`Gao2009`, which chooses the definitions so that
+the proof that $E_\infty$ is not hyperfinite is complete.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, whose definition of amenable groups is for topological groups. For groups with the
-discrete topology the folder `TauCeti/GroupTheory/Amenable` contains the description by finitely additive measures in `HaarContent.lean`,
-the equivalence with the Følner condition and with the Reiter condition for functions with finite support in `DiscreteFoelner.lean` and
-`Foelner.lean`, and the theorem that free groups with at least two generators are not amenable in `FreeGroup.lean`. The invariance of
-product measures under the shift is in `TauCeti/Probability/Ergodic/Bernoulli/Action.lean` (all by the Tau Ceti contributors). Amenable and
-hyperfinite equivalence relations are contained neither in Mathlib nor in Tau Ceti, and so {prf:ref}`prop-reiter-amenable-er` and
-{prf:ref}`thm-amenable-er-group` and {prf:ref}`thm-hyperfinite-almost-everywhere` are not formalised there.
+The formalisation links on this page point to Tau Ceti, whose definition of amenable groups is for
+topological groups. For groups with the discrete topology the folder
+`TauCeti/GroupTheory/Amenable` contains the description by finitely additive measures in
+`HaarContent.lean`, the equivalence with the Følner condition and with the Reiter condition for
+functions with finite support in `DiscreteFoelner.lean` and `Foelner.lean`, and the theorem that
+free groups with at least two generators are not amenable in `FreeGroup.lean`. The invariance of
+product measures under the shift is in `TauCeti/Probability/Ergodic/Bernoulli/Action.lean` (all by
+the Tau Ceti contributors). Amenable and hyperfinite equivalence relations are contained neither
+in Mathlib nor in Tau Ceti, and so {prf:ref}`prop-reiter-amenable-er` and
+{prf:ref}`thm-amenable-er-group` and {prf:ref}`thm-hyperfinite-almost-everywhere` are not
+formalised there.

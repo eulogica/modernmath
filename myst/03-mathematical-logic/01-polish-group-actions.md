@@ -49,7 +49,8 @@ A closed subgroup of $\mathrm{Iso}(X,d)$, or of $H(X)$ for compact $X$, acts
 continuously on $X$. A countable discrete group $G$ acts continuously
 on $X^G$ by the shift, for every topological space $X$. If a Polish group $G$ acts
 continuously on a compact Polish space $X$, then $g\mapsto(x\mapsto g\cdot x)$
-is an isomorphism of $G$ with a subgroup of $H(X)$. For the logic action of $S_\infty$ on spaces of
+is a continuous homomorphism of $G$ into $H(X)$, and it is injective if and only if
+$1_G$ is the only element of $G$ that fixes every point of $X$. For the logic action of $S_\infty$ on spaces of
 countable structures, see also {prf:ref}`def-logic-action`.
 :::
 
@@ -146,36 +147,41 @@ $Y$.
 % history
 
 Borel actions were first studied for locally compact groups, in ergodic theory and in the theory
-of unitary representations. Mackey {cite:p}`Mackey1962` and Varadarajan
-{cite:p}`Varadarajan1963` showed in the early 1960s that a second countable locally compact
-group has a universal Borel action, on a compact space; their arguments use Haar measure
-(Section 2.6 of {cite}`BeckerKechris1996`). In 1964 Ryll-Nardzewski proved that the orbits of a
+of unitary representations. Mackey (Lemma 2, p. 329 of {cite}`Mackey1962`) and Varadarajan
+{cite:p}`Varadarajan1963` showed in the early 1960s that a second countable locally compact group
+has a universal Borel action; their arguments use Haar measure (p. 27 of
+{cite}`BeckerKechris1996`). Mackey's universal space consists of the functions on the group that
+are square summable on compact sets (p. 329 of {cite}`Mackey1962`); a compact space can also be
+used (p. 27 of {cite}`BeckerKechris1996`). In 1964 Ryll-Nardzewski proved that the orbits of a
 continuous action of a Polish group are Borel {cite:p}`RyllNardzewski1964`. Miller extended this
-to Borel actions in 1977: an argument of Mackey with Haar measure, carried out with Baire
-category instead, gives {prf:ref}`thm-miller` {cite:p}`Miller1977`.
+to Borel actions in 1977: an argument of Mackey with Haar measure, carried out with Baire category
+instead, gives {prf:ref}`thm-miller` {cite:p}`Miller1977`.
 
-Glimm proved in 1961 that several conditions of regularity on the orbits and on the orbit space
-of a second countable locally compact transformation group are equivalent
-{cite:p}`Glimm1961Transformation`. In 1965 Effros carried many of these results over to Polish
-groups acting on Polish spaces, again with category in the place of local compactness, and
-applied them to the representations of C*-algebras {cite:p}`Effros1965`. {prf:ref}`thm-effros`
-comes from that paper; the criterion for a Hausdorff orbit space is Proposition 2.2.5 of
-{cite}`BeckerKechris1996`. Vaught's paper of 1974 on invariant sets treats the isomorphism
-relation on countable structures as the orbit equivalence relation of the group $S_\infty$,
-acting as in {prf:ref}`def-logic-action` {cite:p}`Vaught1974`. For the continuity of separately
-continuous operations, as in {prf:ref}`thm-separate-continuity`, compare Montgomery's theorem of
-1936 on the multiplication of a group with a complete separable metric {cite:p}`Montgomery1936`.
+Glimm proved in 1961 that several conditions of regularity on the orbits and on the orbit space of
+a second countable locally compact transformation group are equivalent
+({cite}`Glimm1961Transformation`; see p. 38 of {cite}`Effros1965`). In 1965 Effros carried many of
+these results over to Polish groups acting on Polish spaces, again with category in the place of
+local compactness, and applied them to the representations of C*-algebras {cite:p}`Effros1965`.
+{prf:ref}`thm-effros` comes from that paper; the criterion for a Hausdorff orbit space is
+Proposition 2.2.5 of {cite}`BeckerKechris1996`. Vaught's paper of 1974 on invariant sets treats
+the isomorphism relation on countable structures as the orbit equivalence relation of the group
+$S_\infty$, acting as in {prf:ref}`def-logic-action` {cite:p}`Vaught1974`. For the continuity of
+separately continuous operations, as in {prf:ref}`thm-separate-continuity`, compare Montgomery's
+theorem of 1936 on the multiplication of a group with a complete metric (Theorem 1, p. 879 of
+{cite}`Montgomery1936`).
 
-Miller {cite:p}`Miller1977` and, for locally compact groups, Ramsay {cite:p}`Ramsay1985` raised
-the question whether a Borel action becomes continuous after a change of the topology. This had
-been known for countable groups, and Wagh proved it for the real line in 1988
-{cite:p}`Wagh1988`. Becker and Kechris proved {prf:ref}`thm-topological-realisation` for all
-Polish groups, together with the existence of universal actions
-({prf:ref}`thm-universal-g-space`); they announced both in 1993 {cite:p}`BeckerKechris1993` and
-gave the proofs in their book {cite:p}`BeckerKechris1996`. The logic action is their example of
-a universal action of $S_\infty$; Hjorth credits to them the embedding of every Polish
-$S_\infty$-space into $\mathrm{Mod}(L)$ for some countable language $L$ (Theorem 2.39 of
-{cite}`Hjorth2000`). Hjorth constructed in 1999 a Polish $G$-space that is universal for
+Miller (pp. 169–170 of {cite}`Miller1977`) and, for locally compact groups, Ramsay
+({cite}`Ramsay1985`; see p. ix of {cite}`BeckerKechris1996`) raised the question whether a Borel
+action becomes continuous after a change of the topology. This had been
+known for countable groups, and Wagh proved it for the real line in 1988 {cite:p}`Wagh1988`. Becker
+and Kechris proved {prf:ref}`thm-topological-realisation` for all Polish groups, together with the
+existence of universal actions ({prf:ref}`thm-universal-g-space`); they sketched the proofs of both
+in 1993 (pp. 338–339 of {cite}`BeckerKechris1993`) and gave them in full in their book
+{cite:p}`BeckerKechris1996`. The logic action is their example of a universal action of $S_\infty$:
+first for a language with a relation symbol of each arity (Corollary 2.2 of
+{cite}`BeckerKechris1993`), then for all languages with unbounded arities, as in
+{prf:ref}`thm-logic-action-universal`, by an argument that they credit to Dougherty (p. 31 of
+{cite}`BeckerKechris1996`). Hjorth constructed in 1999 a Polish $G$-space that is universal for
 continuous $G$-maps {cite:p}`Hjorth1999Universal`.
 
 Mackey associated in 1966 with every ergodic action of a closed subgroup an ergodic action of

@@ -1,0 +1,545 @@
+\section{Intuitionistic propositional logic}\label{sec:intuitionistic-propositional-logic}
+
+Intuitionistic propositional logic is the logic of the connectives ``implies'', ``or'', ``and'',
+and ``not'' without the law of excluded middle and the law of double negation. Its formulas are
+those of classical propositional logic, but it derives fewer of them: neither $p\vee\neg p$ nor
+$\neg\neg p\to p$ is derivable for a propositional variable $p$. Its algebras are the Heyting
+algebras, as the Boolean algebras are those of classical logic: a formula is derivable exactly
+when it takes the value $1$ in every Heyting algebra, whatever values its variables are given. In
+particular the variables may stand for open subsets of a topological space, with $\vee$ and $\wedge$
+for union and intersection and $\neg$ for the interior of the complement. If $p$ stands for the
+open half-line $(0,\infty)$ in the real line, then $p\vee\neg p$ stands for
+$\mathbb{R}\setminus\{0\}$, which is not the whole line, and so $p\vee\neg p$ is not derivable.
+
+This page defines formulas and their values in a Heyting algebra
+(Definitions~\ref{def:propositional-formula} and~\ref{def:propositional-valuation}) and a calculus
+with ten axiom schemes and the rule of modus ponens (Definition~\ref{def:intuitionistic-calculus}),
+for which it proves the deduction theorem (Theorem~\ref{thm:intuitionistic-deduction-theorem}). The
+formulas up to provable equivalence form a Heyting algebra
+(Theorem~\ref{thm:lindenbaum-heyting-algebra}). It follows that the derivable formulas are those
+valid in all Heyting algebras, in the algebras of open sets of all topological spaces, or in all
+finite Heyting algebras (Theorem~\ref{thm:intuitionistic-completeness}), so that derivability can be
+decided by an algorithm (Corollary~\ref{cor:intuitionistic-decidable}), while the excluded middle and
+the law of double negation are not derivable (Example~\ref{ex:excluded-middle}). A disjunction is
+derivable only if one of its two members is (Theorem~\ref{thm:intuitionistic-disjunction-property}),
+and hence no single finite Heyting algebra is enough to test derivability
+(Corollary~\ref{cor:no-finite-characteristic-algebra}). Finally, Glivenko's theorem compares the two
+logics: a formula is a classical tautology if and only if its double negation is derivable in the
+intuitionistic calculus (Theorem~\ref{thm:glivenko}). The completeness of the classical calculus is a
+consequence (Corollary~\ref{cor:classical-propositional-completeness}).
+
+Heyting algebras, their implication $\Rightarrow$, and their pseudocomplement $\neg$ are as in
+Definition~\ref{def:heyting-algebra}; the least and the greatest element are $0$ and $1$. The arrow
+$\to$ is a symbol of formulas and $\Rightarrow$ an operation on elements of an algebra, while
+$\vee$, $\wedge$, and $\neg$ are used for both. The two-element chain $\{0,1\}$ is a Boolean algebra,
+and hence a Heyting algebra (Proposition~\ref{prop:heyting-examples}). For a topological space $X$,
+$\mathcal{O}(X)$ is the Heyting algebra of its open subsets (Theorem~\ref{thm:open-sets-heyting}).
+
+\subsection{Formulas, values, and derivations}\label{sec:intuitionistic-formulas-derivations}
+
+\begin{definition}[Propositional formula]\label{def:propositional-formula}
+\origin{\cite[Section~XI.7, pp.~263--264]{Rasiowa1974}}
+Fix a countably infinite set, whose elements are called \emph{propositional variables}. The
+\emph{propositional formulas} are the expressions built from the variables with the connectives
+$\to$, $\vee$, $\wedge$, and $\neg$: every variable is a formula, and if $\alpha$ and $\beta$ are
+formulas, then so are $(\alpha\to\beta)$, $(\alpha\vee\beta)$, $(\alpha\wedge\beta)$, and
+$\neg\alpha$. Outer brackets are left out. The \emph{subformulas} of a formula are defined by
+recursion: the only subformula of a variable is the variable itself; the subformulas of
+$\alpha\to\beta$, $\alpha\vee\beta$, and $\alpha\wedge\beta$ are the formula itself and the
+subformulas of $\alpha$ and of $\beta$; and those of $\neg\alpha$ are $\neg\alpha$ and the
+subformulas of $\alpha$.
+\end{definition}
+
+\begin{definition}[Valuation, valid formula, classical tautology]\label{def:propositional-valuation}
+\uses{def:propositional-formula, def:heyting-algebra, prop:heyting-examples}
+\origin{\cite[Section~XI.8, p.~265]{Rasiowa1974}; \cite[Section~XIII.2, pp.~314--315]{Rasiowa1974}
+  for the two-element Boolean algebra}
+\othername{\cite[Section~XI.8, p.~265]{Rasiowa1974}, where a formula valid in every Heyting algebra is
+  called intuitionistically valid;
+  \cite[Section~XIII.2, pp.~314--315]{Rasiowa1974}, where a classical tautology is called a
+  semantically valid formula}
+A \emph{valuation} in a Heyting algebra $H$ is a map $v$ from the set of propositional variables to
+$H$. It extends to all propositional formulas by recursion:
+\[
+v(\alpha\to\beta)=v(\alpha)\Rightarrow v(\beta),\quad
+v(\alpha\vee\beta)=v(\alpha)\vee v(\beta),\quad
+v(\alpha\wedge\beta)=v(\alpha)\wedge v(\beta),\quad
+v(\neg\alpha)=\neg v(\alpha).
+\]
+A formula $\alpha$ is \emph{valid} in $H$ if $v(\alpha)=1$ for every valuation $v$ in $H$. A
+\emph{classical tautology} is a formula that is valid in the two-element Heyting algebra $\{0,1\}$.
+\end{definition}
+
+\begin{lemma}[Valuations and homomorphisms]\label{lem:valuation-homomorphism}
+\uses{def:propositional-valuation, def:heyting-homomorphism}
+\origin{\cite[Theorem~VIII.3.2, p.~176]{Rasiowa1974}}
+Let $f\colon H\to K$ be a homomorphism of Heyting algebras and let $v$ be a valuation in $H$. The
+valuation $f\circ v$ in $K$, defined on the variables, satisfies $(f\circ v)(\alpha)=f(v(\alpha))$ for
+every propositional formula $\alpha$.
+\end{lemma}
+
+\begin{proof}
+\uses{def:propositional-formula, def:propositional-valuation, def:heyting-homomorphism}
+This holds for the variables, and it passes from $\alpha$ and $\beta$ to $\alpha\to\beta$,
+$\alpha\vee\beta$, $\alpha\wedge\beta$, and $\neg\alpha$, since $f$ preserves $\Rightarrow$, $\vee$,
+$\wedge$, and $\neg$ (Definition~\ref{def:heyting-homomorphism}).
+\end{proof}
+
+\begin{definition}[Intuitionistic propositional calculus]\label{def:intuitionistic-calculus}
+\uses{def:propositional-formula}
+\earliest{\cite[pp.~184--186]{Glivenko1929}, with the thirteen axioms I to IX and A to D and the rules of
+  substitution and modus ponens, which derive the same formulas}
+\origin{\cite[Section~XI.7, pp.~263--264]{Rasiowa1974}, with (A1) to (A8) listed in \cite[Section~X.1]{Rasiowa1974}}
+The \emph{axioms} of the intuitionistic propositional calculus are the formulas of the following
+forms, for all propositional formulas $\alpha$, $\beta$, and $\gamma$:
+\[
+\begin{array}{ll}
+\text{(A1)} & \alpha\to(\beta\to\alpha),\\
+\text{(A2)} & (\alpha\to(\beta\to\gamma))\to((\alpha\to\beta)\to(\alpha\to\gamma)),\\
+\text{(A3)} & \alpha\to(\alpha\vee\beta),\\
+\text{(A4)} & \beta\to(\alpha\vee\beta),\\
+\text{(A5)} & (\alpha\to\gamma)\to((\beta\to\gamma)\to((\alpha\vee\beta)\to\gamma)),\\
+\text{(A6)} & (\alpha\wedge\beta)\to\alpha,\\
+\text{(A7)} & (\alpha\wedge\beta)\to\beta,\\
+\text{(A8)} & (\alpha\to\beta)\to((\alpha\to\gamma)\to(\alpha\to(\beta\wedge\gamma))),\\
+\text{(A9)} & (\alpha\to\neg\beta)\to(\beta\to\neg\alpha),\\
+\text{(A10)} & \neg(\alpha\to\alpha)\to\beta.
+\end{array}
+\]
+Let $\Gamma$ be a set of propositional formulas. A \emph{derivation} from $\Gamma$ is a finite
+sequence of formulas each of which is an axiom, or an element of $\Gamma$, or a formula $\beta$ that
+follows in the sequence two formulas $\alpha$ and $\alpha\to\beta$, in either order; the last
+possibility is the rule of \emph{modus ponens}. A formula $\alpha$ is \emph{derivable} from $\Gamma$,
+written $\Gamma\vdash\alpha$, if it is the last formula of a derivation from $\Gamma$. It is
+\emph{derivable}, written $\vdash\alpha$, if it is derivable from the empty set.
+\end{definition}
+
+\begin{theorem}[Deduction theorem]\label{thm:intuitionistic-deduction-theorem}
+\uses{def:intuitionistic-calculus}
+\origin{\cite[Section~XI.9, p.~270]{Rasiowa1974}}
+Let $\Gamma$ be a set of propositional formulas and let $\alpha$ and $\beta$ be propositional
+formulas. Then $\Gamma\cup\{\alpha\}\vdash\beta$ if and only if $\Gamma\vdash\alpha\to\beta$.
+\end{theorem}
+
+\begin{proof}
+\uses{def:intuitionistic-calculus}
+If $\Gamma\vdash\alpha\to\beta$, then modus ponens with $\alpha$ gives
+$\Gamma\cup\{\alpha\}\vdash\beta$.
+
+For the converse, we first show that $\vdash\alpha\to\alpha$. By (A1),
+$\alpha\to((\alpha\to\alpha)\to\alpha)$ and $\alpha\to(\alpha\to\alpha)$ are axioms, and by (A2) so is
+\[
+(\alpha\to((\alpha\to\alpha)\to\alpha))\to((\alpha\to(\alpha\to\alpha))\to(\alpha\to\alpha)).
+\]
+Two applications of modus ponens give $\alpha\to\alpha$.
+
+Let $\beta_1,\dots,\beta_n$ be a derivation from $\Gamma\cup\{\alpha\}$ with $\beta_n=\beta$. We show
+by induction on $i$ that $\Gamma\vdash\alpha\to\beta_i$. If $\beta_i$ is an axiom or an element of
+$\Gamma$, this follows by modus ponens from $\beta_i$ and the axiom $\beta_i\to(\alpha\to\beta_i)$. If
+$\beta_i=\alpha$, it was just proved. Otherwise there are $j,k<i$ with
+$\beta_k=\beta_j\to\beta_i$. By the induction hypothesis $\Gamma\vdash\alpha\to\beta_j$ and
+$\Gamma\vdash\alpha\to(\beta_j\to\beta_i)$, and two applications of modus ponens to the axiom
+$(\alpha\to(\beta_j\to\beta_i))\to((\alpha\to\beta_j)\to(\alpha\to\beta_i))$ give
+$\Gamma\vdash\alpha\to\beta_i$.
+\end{proof}
+
+\subsection{The algebra of formulas and completeness}\label{sec:intuitionistic-completeness}
+
+\begin{theorem}[Lindenbaum algebra]\label{thm:lindenbaum-heyting-algebra}
+\uses{def:intuitionistic-calculus, def:heyting-algebra, def:propositional-valuation}
+\origin{\cite[Theorem~XI.8.1, p.~265]{Rasiowa1974}}
+\othername{\cite[Section~3.4]{Avigad2023}, where it is called the Tarski--Lindenbaum algebra}
+For propositional formulas $\alpha$ and $\beta$ write $\alpha\preceq\beta$ if
+$\vdash\alpha\to\beta$.
+\begin{enumerate}
+\item The relation $\preceq$ is reflexive and transitive. Hence the relation ``$\alpha\preceq\beta$ and
+  $\beta\preceq\alpha$'' is an equivalence relation, and the set $L$ of its classes $[\alpha]$ is
+  partially ordered by $[\alpha]\leq[\beta]$ if $\alpha\preceq\beta$.
+\item The partially ordered set $L$ is a Heyting algebra, in which
+  \[
+  [\alpha]\vee[\beta]=[\alpha\vee\beta],\quad
+  [\alpha]\wedge[\beta]=[\alpha\wedge\beta],\quad
+  [\alpha]\Rightarrow[\beta]=[\alpha\to\beta],\quad
+  \neg[\alpha]=[\neg\alpha].
+  \]
+\item A formula $\alpha$ is derivable if and only if $[\alpha]=1$.
+\item The valuation $c$ in $L$ with $c(p)=[p]$ for every variable $p$ satisfies $c(\alpha)=[\alpha]$ for
+  every propositional formula $\alpha$.
+\end{enumerate}
+The Heyting algebra $L$ is called the \emph{Lindenbaum algebra} of the calculus.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:intuitionistic-deduction-theorem, def:intuitionistic-calculus, prop:heyting-adjunction, def:propositional-valuation}
+By the deduction theorem (Theorem~\ref{thm:intuitionistic-deduction-theorem}), $\alpha\preceq\beta$ if
+and only if $\{\alpha\}\vdash\beta$.
+
+(1) Clearly $\{\alpha\}\vdash\alpha$. If $\{\alpha\}\vdash\beta$ and $\vdash\beta\to\gamma$, then
+$\{\alpha\}\vdash\gamma$ by modus ponens. So $\preceq$ is reflexive and transitive, and the rest
+follows.
+
+(2) \emph{Join.} By (A3) and (A4), $[\alpha\vee\beta]$ lies above $[\alpha]$ and $[\beta]$. If
+$\vdash\alpha\to\gamma$ and $\vdash\beta\to\gamma$, then (A5) and modus ponens give
+$\vdash(\alpha\vee\beta)\to\gamma$. So $[\alpha\vee\beta]$ is the join of $[\alpha]$ and $[\beta]$.
+
+\emph{Meet.} By (A6) and (A7), $[\alpha\wedge\beta]$ lies below $[\alpha]$ and $[\beta]$. If
+$\vdash\gamma\to\alpha$ and $\vdash\gamma\to\beta$, then (A8) and modus ponens give
+$\vdash\gamma\to(\alpha\wedge\beta)$. So $[\alpha\wedge\beta]$ is the meet of $[\alpha]$ and
+$[\beta]$.
+
+\emph{Least element.} Fix a formula $\tau$ of the form $\delta\to\delta$. By (A10),
+$\vdash\neg\tau\to\beta$ for every $\beta$, so $0=[\neg\tau]$ is the least element of $L$.
+
+\emph{Implication.} We show that $[\gamma]\leq[\alpha\to\beta]$ if and only if
+$[\gamma]\wedge[\alpha]\leq[\beta]$. Suppose that $\vdash\gamma\to(\alpha\to\beta)$. From
+$\gamma\wedge\alpha$ one derives $\gamma$ and $\alpha$ by (A6) and (A7), and then $\beta$ by modus
+ponens twice, so $\vdash(\gamma\wedge\alpha)\to\beta$. Suppose conversely that
+$\vdash(\gamma\wedge\alpha)\to\beta$. The formula $\tau$ is derivable, by
+Theorem~\ref{thm:intuitionistic-deduction-theorem}. From $\gamma$ and $\alpha$ one derives
+$\tau\to\gamma$ and $\tau\to\alpha$ by (A1), then $\tau\to(\gamma\wedge\alpha)$ by (A8), then
+$\gamma\wedge\alpha$ and $\beta$ by modus ponens. So $\{\gamma,\alpha\}\vdash\beta$, and two
+applications of Theorem~\ref{thm:intuitionistic-deduction-theorem} give
+$\vdash\gamma\to(\alpha\to\beta)$. So $[\alpha\to\beta]$ is the largest element of $L$ whose
+meet with $[\alpha]$ lies below $[\beta]$. Thus $L$ is a Heyting algebra with
+$[\alpha]\Rightarrow[\beta]=[\alpha\to\beta]$.
+
+\emph{Pseudocomplement.} By definition $\neg[\alpha]=[\alpha]\Rightarrow0=[\alpha\to\neg\tau]$. From
+$\neg\alpha$ one derives $\tau\to\neg\alpha$ by (A1), and then $\alpha\to\neg\tau$ by the instance
+$(\tau\to\neg\alpha)\to(\alpha\to\neg\tau)$ of (A9). From $\alpha\to\neg\tau$ one derives
+$\tau\to\neg\alpha$ by the instance $(\alpha\to\neg\tau)\to(\tau\to\neg\alpha)$ of (A9), and then
+$\neg\alpha$, since $\tau$ is derivable. So $[\alpha\to\neg\tau]=[\neg\alpha]$.
+
+(3) By Proposition~\ref{prop:heyting-adjunction}(2), $1=[\alpha]\Rightarrow[\alpha]$ for every $\alpha$,
+so $1=[\tau]$. If $\vdash\alpha$, then $\vdash\tau\to\alpha$ by (A1), so $1\leq[\alpha]$. If
+$[\alpha]=1$, then $\vdash\tau\to\alpha$, and $\vdash\alpha$ since $\tau$ is derivable.
+
+(4) This holds for the variables, and by (2) it passes from $\alpha$ and $\beta$ to $\alpha\to\beta$,
+$\alpha\vee\beta$, $\alpha\wedge\beta$, and $\neg\alpha$.
+\end{proof}
+
+\begin{theorem}[Completeness of the intuitionistic propositional calculus]\label{thm:intuitionistic-completeness}
+\uses{def:propositional-formula, def:intuitionistic-calculus, def:propositional-valuation, def:heyting-algebra, thm:open-sets-heyting}
+\earliest{\cite[Satz~4.11, p.~116, Satz~4.24, p.~124, and Zweiter Hauptsatz, p.~126]{Tarski1938Topologie}
+  for the equivalence of (1) and (3), where the points of the spaces are closed; the proof that (1) implies (3)
+  does not need this, and the proof of the converse uses a theorem of Ja\'skowski (Satz~2.18, p.~108) that is
+  cited without proof}
+\origin{\cite[Theorem~XI.8.2, pp.~265--266]{Rasiowa1974};
+  \cite[Theorem~3.4.4, pp.~77--78]{Avigad2023} for (1), (2), and (3), with a calculus of natural
+  deduction and with derivations from a set of formulas}
+For every propositional formula $\alpha$ the following are equivalent:
+\begin{enumerate}
+\item $\alpha$ is derivable in the intuitionistic propositional calculus;
+\item $\alpha$ is valid in every Heyting algebra;
+\item $\alpha$ is valid in the Heyting algebra $\mathcal{O}(X)$ for every topological space $X$;
+\item $\alpha$ is valid in every Heyting algebra with at most $2^{2^n}$ elements, where $n$ is the
+  number of subformulas of $\alpha$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:lindenbaum-heyting-algebra, lem:valuation-homomorphism, thm:heyting-representation, cor:finite-distributive-heyting, prop:heyting-adjunction, prop:implication-rules, prop:pseudocomplement-rules, def:propositional-formula, def:intuitionistic-calculus, def:propositional-valuation, def:heyting-algebra, def:heyting-homomorphism, def:lattice}
+(1) implies (2). Let $v$ be a valuation in a Heyting algebra $H$. In this part of the proof
+$\alpha$, $\beta$, and $\gamma$ are arbitrary formulas, and $a=v(\alpha)$, $b=v(\beta)$, and $c=v(\gamma)$. By Proposition~\ref{prop:heyting-adjunction}(2), $v(\alpha\to\beta)=1$
+if and only if $a\leq b$. So every axiom has the value $1$:
+\begin{itemize}
+\item (A1) $a\leq b\Rightarrow a$ by Proposition~\ref{prop:implication-rules}(1).
+\item (A2) It is enough that
+  $(a\Rightarrow(b\Rightarrow c))\wedge(a\Rightarrow b)\wedge a\leq c$. By
+  Proposition~\ref{prop:heyting-adjunction}(1), $(a\Rightarrow(b\Rightarrow c))\wedge a\leq b\Rightarrow c$
+  and $(a\Rightarrow b)\wedge a\leq b$, and $(b\Rightarrow c)\wedge b\leq c$.
+\item (A3), (A4), (A6), and (A7) hold since $a,b\leq a\vee b$ and $a\wedge b\leq a,b$.
+\item (A5) and (A8) It is enough that
+  $(a\Rightarrow c)\wedge(b\Rightarrow c)\leq(a\vee b)\Rightarrow c$ and
+  $(a\Rightarrow b)\wedge(a\Rightarrow c)\leq a\Rightarrow(b\wedge c)$, and equality holds in both by
+  Proposition~\ref{prop:implication-rules}(3).
+\item (A9) It is enough that $(a\Rightarrow\neg b)\wedge b\wedge a=0$, since $x\leq\neg a$ if and only
+  if $x\wedge a=0$. This holds since
+  $(a\Rightarrow\neg b)\wedge a\wedge b\leq\neg b\wedge b=0$, by
+  Propositions~\ref{prop:heyting-adjunction}(1) and~\ref{prop:pseudocomplement-rules}(1).
+\item (A10) $\neg(a\Rightarrow a)=\neg1=0\leq b$ by Propositions~\ref{prop:heyting-adjunction}(2)
+  and~\ref{prop:pseudocomplement-rules}(1).
+\end{itemize}
+If $v(\alpha)=1$ and $v(\alpha\to\beta)=1$, then $1=v(\alpha)\leq v(\beta)$, so $v(\beta)=1$. By
+induction along a derivation, every derivable formula has the value $1$.
+
+(2) implies (3) and (4), which are special cases.
+
+(3) implies (2). Let $v$ be a valuation in a Heyting algebra $H$. By
+Theorem~\ref{thm:heyting-representation} there are a topological space $X$ and an embedding
+$h\colon H\to\mathcal{O}(X)$ of Heyting algebras. By Lemma~\ref{lem:valuation-homomorphism},
+$h(v(\alpha))=(h\circ v)(\alpha)=X=h(1)$, and $h$ is injective, so $v(\alpha)=1$.
+
+(2) implies (1). By Theorem~\ref{thm:lindenbaum-heyting-algebra}(4), the valuation $c$ in the Lindenbaum
+algebra $L$ gives $[\alpha]=c(\alpha)=1$, so $\alpha$ is derivable by
+Theorem~\ref{thm:lindenbaum-heyting-algebra}(3).
+
+(4) implies (2). Suppose that there is a valuation $v$ in a Heyting algebra $H$ with $v(\alpha)\neq1$.
+Let $S$ be the set of the values $v(\beta)$ of the subformulas $\beta$ of $\alpha$; it has at most $n$
+elements. For $T\subseteq S$ let $m_T$ be the meet of the elements of $T$, with $m_\emptyset=1$, and
+let $D$ be the set of the joins of the sets of elements $m_T$, with the join of the empty set equal
+to $0$. There are at most $2^n$ elements $m_T$, so $D$ has at most $2^{2^n}$ elements. It contains
+$S$, $0$, and $1$; it is closed under joins; and since $m_T\wedge m_{T'}=m_{T\cup T'}$, the
+distributive law shows that it is closed under meets. So $D$ is a finite distributive lattice with the
+order, the joins, and the meets of $H$, and by Corollary~\ref{cor:finite-distributive-heyting} it is a
+Heyting algebra. Write $\Rightarrow_D$ and $\neg_D$ for its implication and its pseudocomplement, which
+need not be those of $H$. If, however, $a,b\in D$ and $a\Rightarrow b\in D$, then
+$a\Rightarrow b$ is the largest $x\in H$ with $x\wedge a\leq b$, and therefore also the largest
+$x\in D$ with this property, so $a\Rightarrow_Db=a\Rightarrow b$. In particular, with $b=0$,
+$\neg_Da=\neg a$ if $\neg a\in D$.
+
+Let $w$ be the valuation in $D$ with $w(p)=v(p)$ if the variable $p$ is a subformula of $\alpha$, and
+$w(p)=0$ otherwise. Then $w(\beta)=v(\beta)$ for every subformula $\beta$ of $\alpha$, by induction on
+$\beta$. This is clear for variables. If it holds for $\beta$ and $\gamma$ and $\beta\to\gamma$ is a
+subformula of $\alpha$, then $v(\beta)\Rightarrow v(\gamma)=v(\beta\to\gamma)\in S\subseteq D$, so
+$w(\beta\to\gamma)=v(\beta)\Rightarrow_Dv(\gamma)=v(\beta\to\gamma)$; the case of $\neg\beta$ is the
+same, and those of $\beta\vee\gamma$ and $\beta\wedge\gamma$ hold because $D$ has the joins and the
+meets of $H$. So $w(\alpha)=v(\alpha)\neq1$, and $\alpha$ is not valid in the Heyting algebra $D$, which
+has at most $2^{2^n}$ elements.
+\end{proof}
+
+\begin{corollary}[Decidability]\label{cor:intuitionistic-decidable}
+\uses{def:intuitionistic-calculus}
+\origin{\cite[Theorem~XI.8.3, p.~266]{Rasiowa1974}}
+There is an algorithm that decides, for every propositional formula, whether it is derivable in the
+intuitionistic propositional calculus.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:intuitionistic-completeness, lem:valuation-homomorphism, def:propositional-valuation, def:heyting-algebra}
+Let $\alpha$ be a formula with $n$ subformulas. Whether $\alpha$ is valid in a Heyting algebra does not
+change when the algebra is replaced by an isomorphic one (Lemma~\ref{lem:valuation-homomorphism}). So by
+Theorem~\ref{thm:intuitionistic-completeness}, $\alpha$ is derivable if and only if it is valid in every
+Heyting algebra whose underlying set is $\{1,\dots,m\}$ for some $m$ with $1\leq m\leq2^{2^n}$. There are finitely many
+partial orders on these sets, and for each of them one can check whether it makes the set a Heyting
+algebra and compute the operations, which are determined by the order. The value of $\alpha$ depends only on the values of the finitely many
+variables that occur in it, so it remains to compute finitely many values.
+\end{proof}
+
+\begin{example}[Excluded middle and double negation]\label{ex:excluded-middle}
+\uses{thm:intuitionistic-completeness, ex:heyting-not-boolean, thm:open-sets-heyting, def:propositional-valuation, prop:heyting-examples, thm:boolean-heyting, prop:heyting-adjunction, prop:implication-rules}
+\origin{\cite[Section~XI.7, pp.~264--265]{Rasiowa1974} for the excluded middle;
+  \cite[Exercise~XI.1, p.~274]{Rasiowa1974} for both}
+Let $p$ be a propositional variable. The formulas $p\vee\neg p$ and $\neg\neg p\to p$ are classical
+tautologies, since $x\vee\neg x=1$ and $\neg\neg x=x$ for $x\in\{0,1\}$. Neither is derivable in the
+intuitionistic propositional calculus. In the Heyting algebra $\mathcal{O}(\mathbb{R})$, a valuation
+$v$ with $v(p)=(0,\infty)$ has
+\[
+v(p\vee\neg p)=(0,\infty)\cup(-\infty,0)=\mathbb{R}\setminus\{0\},
+\]
+and a valuation $w$ with $w(p)=\mathbb{R}\setminus\{0\}$ has $w(\neg\neg p)=\mathbb{R}$, as computed in
+Example~\ref{ex:heyting-not-boolean}, and so
+\[
+w(\neg\neg p\to p)=\mathbb{R}\Rightarrow(\mathbb{R}\setminus\{0\})=\mathbb{R}\setminus\{0\}.
+\]
+Neither value is the greatest element $\mathbb{R}$, so by
+Theorem~\ref{thm:intuitionistic-completeness} the two formulas are not derivable. The chain
+$\{0,h,1\}$ with $0<h<1$ shows the same: if $v(p)=h$, then $v(\neg p)=0$ and
+$v(\neg\neg p)=1$, so that both formulas have the value $h$.
+\end{example}
+
+\begin{remark}[Completeness for a single space]\label{rem:completeness-euclidean-space}
+\uses{thm:intuitionistic-completeness, thm:open-sets-heyting, cor:no-finite-characteristic-algebra}
+\source{\cite[condition~(vi) after Theorem~XI.8.2, p.~266]{Rasiowa1974}}
+In condition (3) of Theorem~\ref{thm:intuitionistic-completeness} one space is enough: for every
+$d\geq1$, a propositional formula is derivable in the intuitionistic propositional calculus if and only
+if it is valid in $\mathcal{O}(\mathbb{R}^d)$. This is given here without proof. By contrast, no finite
+Heyting algebra is enough (Corollary~\ref{cor:no-finite-characteristic-algebra}).
+\end{remark}
+
+\subsection{The disjunction property}\label{sec:intuitionistic-disjunction-property}
+
+\begin{theorem}[Disjunction property]\label{thm:intuitionistic-disjunction-property}
+\uses{def:intuitionistic-calculus}
+\origin{\cite[Theorem~XI.8.6, p.~267]{Rasiowa1974}; \cite[Theorem~7.2.1]{Avigad2023}}
+Let $\alpha$ and $\beta$ be propositional formulas. If $\alpha\vee\beta$ is derivable in the
+intuitionistic propositional calculus, then $\alpha$ is derivable or $\beta$ is derivable.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:lindenbaum-heyting-algebra, thm:intuitionistic-completeness, lem:valuation-homomorphism, def:heyting-algebra, def:heyting-homomorphism, prop:heyting-adjunction, prop:implication-rules}
+Let $H$ be a Heyting algebra with greatest element $1$, and let $H^+=H\cup\{\omega\}$, where
+$\omega\notin H$ is a new element that lies above every element of $H$. Then $H^+$ is a lattice, in
+which $H$ has its old joins and meets, $\omega\vee a=\omega$, and $\omega\wedge a=a$ for $a\in H^+$. It
+is a Heyting algebra with the implication
+\[
+a\Rightarrow^+b=
+\begin{cases}
+\omega&\text{if }a\leq b,\\
+a\Rightarrow b&\text{if }a,b\in H\text{ and }a\not\leq b,\\
+b&\text{if }a=\omega\text{ and }b\in H.
+\end{cases}
+\]
+Indeed, let $c\in H^+$; we check that $c\leq a\Rightarrow^+b$ if and only if $c\wedge a\leq b$. In the
+first case both always hold. In the second case this is the definition of $a\Rightarrow b$ if $c\in H$,
+and for $c=\omega$ both fail, since $a\Rightarrow b\in H$ and $\omega\wedge a=a\not\leq b$. In the third
+case $c\wedge\omega=c$.
+
+Let $\pi\colon H^+\to H$ be the map with $\pi(\omega)=1$ and $\pi(a)=a$ for $a\in H$. It is a
+homomorphism of Heyting algebras. It preserves $0$, joins, and meets, since $1\vee a=1$ and
+$1\wedge a=a$ for $a\in H$. It preserves the implication: if $a\leq b$, then $\pi(a)\leq\pi(b)$, so
+$\pi(a)\Rightarrow\pi(b)=1=\pi(\omega)$ by Proposition~\ref{prop:heyting-adjunction}(2); the second case
+is clear; and in the third case $\pi(\omega)\Rightarrow\pi(b)=1\Rightarrow b=b$ by
+Proposition~\ref{prop:implication-rules}(2).
+
+Now let $H=L$ be the Lindenbaum algebra, and let $u$ be the valuation in $L^+$ with $u(p)=[p]\in L$ for
+every variable $p$. Then $\pi\circ u$ is the valuation $c$ of
+Theorem~\ref{thm:lindenbaum-heyting-algebra}(4), so
+$\pi(u(\gamma))=c(\gamma)=[\gamma]$ for every formula $\gamma$, by
+Lemma~\ref{lem:valuation-homomorphism}. Suppose that $\alpha\vee\beta$ is derivable. By
+Theorem~\ref{thm:intuitionistic-completeness}, $u(\alpha)\vee u(\beta)=\omega$, the greatest element of
+$L^+$. The join of two elements of $L$ belongs to $L$, so $u(\alpha)=\omega$ or $u(\beta)=\omega$. In the
+first case $[\alpha]=\pi(\omega)=1$, and $\alpha$ is derivable by
+Theorem~\ref{thm:lindenbaum-heyting-algebra}(3); in the second case $\beta$ is derivable in the same way.
+\end{proof}
+
+\begin{corollary}[No finite algebra is enough]\label{cor:no-finite-characteristic-algebra}
+\uses{def:intuitionistic-calculus, def:propositional-valuation}
+\origin{\cite[Exercise~XI.2, p.~274]{Rasiowa1974}}
+For every finite Heyting algebra $H$ there is a propositional formula that is valid in $H$ but not
+derivable in the intuitionistic propositional calculus.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:intuitionistic-disjunction-property, thm:intuitionistic-completeness, prop:heyting-adjunction}
+Let $m$ be the number of elements of $H$, and let $p_0,\dots,p_m$ be different variables. Let $\alpha$ be
+the disjunction, bracketed in any way, of the formulas $p_i\to p_j$ with $0\leq i,j\leq m$ and
+$i\neq j$. For every valuation $v$ in $H$ there are $i\neq j$ with $v(p_i)=v(p_j)$, so that
+$v(p_i\to p_j)=1$ by Proposition~\ref{prop:heyting-adjunction}(2), and $v(\alpha)=1$. So $\alpha$ is
+valid in $H$.
+
+Suppose that $\alpha$ is derivable. By Theorem~\ref{thm:intuitionistic-disjunction-property}, applied
+repeatedly, $p_i\to p_j$ is derivable for some $i\neq j$. But a valuation in $\{0,1\}$ with $v(p_i)=1$ and
+$v(p_j)=0$ has $v(p_i\to p_j)=0$, which contradicts Theorem~\ref{thm:intuitionistic-completeness}.
+\end{proof}
+
+\subsection{Comparison with classical logic}\label{sec:intuitionistic-classical-comparison}
+
+\begin{lemma}[Two-valued homomorphisms of Boolean algebras]\label{lem:boolean-two-valued-homomorphism}
+\uses{def:lattice, def:heyting-homomorphism, prop:heyting-examples}
+Let $B$ be a Boolean algebra and let $b\in B$ with $b\neq1$. There is a homomorphism of Heyting algebras
+$h\colon B\to\{0,1\}$ with $h(b)=0$.
+\end{lemma}
+
+\begin{proof}
+\uses{lem:prime-filter, def:lattice-filter, prop:heyting-examples, prop:pseudocomplement-rules, thm:boolean-heyting}
+Since $1\not\leq b$, Lemma~\ref{lem:prime-filter} gives a prime filter $P$ in $B$ with $1\in P$ and
+$b\notin P$. Let $h(a)=1$ if $a\in P$ and $h(a)=0$ otherwise; then $h(b)=0$. A filter contains $a\wedge a'$ if
+and only if it contains $a$ and $a'$, and a prime filter contains $a\vee a'$ if and only if it contains $a$ or
+$a'$, so $h$ is a lattice homomorphism, and $h(1)=1$. As $P$ is proper and closed upwards, $0\notin P$, so
+$h(0)=0$. Since $a\vee\neg a=1\in P$ and $a\wedge\neg a=0\notin P$, exactly one of $a$ and $\neg a$ belongs to
+$P$, so $h(\neg a)=\neg h(a)$. By Theorem~\ref{thm:boolean-heyting},
+$a\Rightarrow a'=\neg a\vee a'$ in $B$ and in $\{0,1\}$, so $h$ also preserves the implication.
+\end{proof}
+
+\begin{theorem}[Glivenko's theorem]\label{thm:glivenko}
+\uses{def:intuitionistic-calculus, def:propositional-valuation}
+\earliest{\cite[proposition~1, pp.~183--188]{Glivenko1929} for the implication from left to right, with the
+  formulas provable in a classical calculus that is complete (p.~185); the proof takes four formulas from
+  \cite[pp.~226--227]{Glivenko1928}, and all four can be derived from the thirteen axioms of 1929; the converse
+  follows, since the axioms of the intuitionistic calculus are classical tautologies}
+\origin{\cite[Theorem~59(a1), pp.~492--493]{Kleene1952}, for the formulas derivable in a classical
+  calculus; \cite[Exercise~XI.5, p.~274]{Rasiowa1974}; \cite[Corollary~2.7.10]{Avigad2023}, for
+  derivations in classical logic from a set of formulas}
+A propositional formula $\alpha$ is a classical tautology if and only if $\neg\neg\alpha$ is derivable
+in the intuitionistic propositional calculus.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:intuitionistic-completeness, thm:lindenbaum-heyting-algebra, def:regular-element, thm:regular-boolean, lem:boolean-two-valued-homomorphism, lem:valuation-homomorphism, thm:boolean-heyting}
+Suppose that $\neg\neg\alpha$ is derivable, and let $v$ be a valuation in $\{0,1\}$. By
+Theorem~\ref{thm:intuitionistic-completeness}, $\neg\neg v(\alpha)=1$, and $\neg\neg x=x$ in the Boolean
+algebra $\{0,1\}$ by Theorem~\ref{thm:boolean-heyting}, so $v(\alpha)=1$.
+
+Conversely, suppose that $\neg\neg\alpha$ is not derivable. Let $L$ be the Lindenbaum algebra and let
+$r\colon L\to\mathrm{Reg}(L)$, $r(a)=\neg\neg a$, be the homomorphism onto the Boolean algebra of the
+regular elements of $L$ (Theorem~\ref{thm:regular-boolean}). By
+Theorem~\ref{thm:lindenbaum-heyting-algebra}, $r([\alpha])=\neg\neg[\alpha]=[\neg\neg\alpha]\neq1$. So by
+Lemma~\ref{lem:boolean-two-valued-homomorphism} there is a homomorphism of Heyting algebras
+$h\colon\mathrm{Reg}(L)\to\{0,1\}$ with $h(r([\alpha]))=0$. With the valuation $c$ of
+Theorem~\ref{thm:lindenbaum-heyting-algebra}(4), $h\circ r\circ c$ is a valuation in $\{0,1\}$, and by
+Lemma~\ref{lem:valuation-homomorphism} its value at $\alpha$ is $h(r(c(\alpha)))=h(r([\alpha]))=0$. So
+$\alpha$ is not a classical tautology.
+\end{proof}
+
+\begin{corollary}[Negated formulas]\label{cor:glivenko-negations}
+\uses{def:intuitionistic-calculus, def:propositional-valuation}
+\origin{\cite[Exercise~XI.6, p.~275]{Rasiowa1974}}
+Let $\alpha$ be a propositional formula. Then $\neg\alpha$ is a classical tautology if and only if it is
+derivable in the intuitionistic propositional calculus.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:glivenko, thm:lindenbaum-heyting-algebra, prop:pseudocomplement-rules}
+By Theorem~\ref{thm:glivenko}, $\neg\alpha$ is a classical tautology if and only if $\neg\neg\neg\alpha$ is
+derivable. By Theorem~\ref{thm:lindenbaum-heyting-algebra} and
+Proposition~\ref{prop:pseudocomplement-rules}(2),
+$[\neg\neg\neg\alpha]=\neg\neg\neg[\alpha]=\neg[\alpha]=[\neg\alpha]$, so $\neg\neg\neg\alpha$ is derivable if and
+only if $\neg\alpha$ is.
+\end{proof}
+
+\begin{corollary}[Completeness of the classical propositional calculus]\label{cor:classical-propositional-completeness}
+\uses{def:intuitionistic-calculus, def:propositional-valuation}
+\origin{\cite[Theorem~XIII.2.2, p.~315]{Rasiowa1974}; \cite[Section~29, Theorem~10, p.~132]{Kleene1952}}
+A propositional formula is a classical tautology if and only if it is derivable, in the sense of
+Definition~\ref{def:intuitionistic-calculus}, from the set of all formulas $\neg\neg\beta\to\beta$, where
+$\beta$ is a propositional formula.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:glivenko, thm:intuitionistic-completeness, thm:boolean-heyting, prop:heyting-adjunction}
+Let $\Delta$ be the set of the formulas $\neg\neg\beta\to\beta$. If $\alpha$ is a classical tautology, then
+$\vdash\neg\neg\alpha$ by Theorem~\ref{thm:glivenko}, and modus ponens with $\neg\neg\alpha\to\alpha$ gives
+$\Delta\vdash\alpha$. Conversely, let $v$ be a valuation in $\{0,1\}$. The axioms of the calculus have the
+value $1$ by Theorem~\ref{thm:intuitionistic-completeness}, and so have the elements of $\Delta$, since
+$\neg\neg x=x$ for $x\in\{0,1\}$ by Theorem~\ref{thm:boolean-heyting}. If $v(\beta)=1$ and
+$v(\beta\to\gamma)=1$, then $v(\gamma)=1$ by Proposition~\ref{prop:heyting-adjunction}(2). So
+$v(\alpha)=1$ for every $\alpha$ with $\Delta\vdash\alpha$.
+\end{proof}
+
+\history
+
+Glivenko stated in 1929 thirteen axioms for the propositional logic of Brouwer, nine of them taken from a note
+that the same author published in 1928 \cite[p.~225]{Glivenko1928}, and proved that the double negation of every
+classically provable propositional formula is provable in this logic
+\cite[pp.~183--188]{Glivenko1929}. The thirteen axioms are valid in every Heyting algebra, and (A1) to (A10) can be
+derived from them, so they give the same derivable formulas as Definition~\ref{def:intuitionistic-calculus}.
+Glivenko credits Heyting with showing that two of them, $p\to(q\to p)$ and $\neg q\to(q\to p)$, are suitable
+for this logic \cite[p.~185, first footnote]{Glivenko1929}. Heyting published a formal system of intuitionistic
+logic in 1930 \cite{Heyting1930}. Tarski calls this system the first for the intuitionistic calculus
+\cite[p.~133, note~4]{Tarski1938Topologie}.
+
+The interpretation of the formulas by open sets was found in the second half of the 1930s, by Stone
+\cite{Stone1937Lattices} and by Tarski, who showed in 1938 that for many spaces, among them the real line,
+the formulas that always take the whole space as their value are those provable in intuitionistic logic
+\cite[Bemerkung~3.11, p.~114, and Satz~4.24, p.~124]{Tarski1938Topologie}. The proof uses a theorem of
+Ja\'skowski, cited there without proof: a formula is provable if and only if it is valid in each algebra of
+a certain sequence of finite algebras
+\cite[Satz~2.18, p.~108, and p.~134, note~12]{Tarski1938Topologie}. McKinsey and Tarski continued this study
+in 1946 with the algebras dual to
+Heyting algebras \cite{McKinseyTarski1946}. Rasiowa attributes Theorem~\ref{thm:intuitionistic-completeness}
+to Tarski and to McKinsey and Tarski, and the idea of treating the formulas of a formal language as an
+algebra to Lindenbaum and Tarski \cite[p.~265, footnote~17, and p.~172]{Rasiowa1974}. For the decidability of
+the calculus Rasiowa names Ja\'skowski, and adds that it also follows from the work of Gentzen
+\cite[p.~266, footnote~19]{Rasiowa1974}. That no finite algebra characterises the calculus is due to G\"odel
+\cite[pp.~274--275, footnote~24]{Rasiowa1974}, who also announced the disjunction property without proof; it
+follows from the work of Gentzen, and an algebraic proof by Rasiowa and Sikorski is a modification of one by
+McKinsey and Tarski
+\cite[p.~267, footnote~21]{Rasiowa1974}.
+
+The axioms are those of Rasiowa's book \cite[Section~XI.7]{Rasiowa1974}, which credits Mostowski with the
+observation that (A1) to (A10) axiomatise the calculus \cite[p.~264, footnote~15]{Rasiowa1974}. The book
+leaves to the reader the proofs of the implication from (4) to (1) in
+Theorem~\ref{thm:intuitionistic-completeness}, of the disjunction property, for which it refers to an analogous
+proof, and of Glivenko's theorem; they are written out here. Kleene derives Glivenko's theorem by
+induction on the length of a classical derivation
+\cite[pp.~492--493]{Kleene1952}. Avigad's book treats the same logic with natural deduction, and proves its
+completeness for Heyting algebras and topological spaces through Kripke models
+\cite[Section~3.4]{Avigad2023}.
+
+% formalisation-note
+
+Mathlib has the Heyting algebras, the open sets of a topological space, and the regular elements on which
+this page rests, with the links given on the page on Heyting algebras (Page~\ref{sec:heyting-algebras}). It has
+no intuitionistic propositional calculus with valuations in Heyting algebras, so the results of this page are not
+linked to it. Its tactic \texttt{itauto}, in \texttt{Mathlib/Tactic/ITauto.lean} (by Mario Carneiro), proves
+intuitionistic tautologies of Lean's own logic.

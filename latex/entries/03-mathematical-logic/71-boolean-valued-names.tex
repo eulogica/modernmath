@@ -36,7 +36,12 @@ $\Rightarrow$.
 
 \begin{definition}[Boolean-valued name]\label{def:boolean-valued-name}
 \uses{def:lattice, def:kuratowski-pair, thm:transfinite-induction}
-\source{\cite[(14.15), p.~209]{Jech2003}}
+\earliest{\cite[Section~3, Definitions~1 and~2, p.~151]{Vopenka1967}, where the value $0$ is not allowed and the
+  recursion begins with $\{\emptyset\}$}
+\origin{\cite[(14.15), p.~209]{Jech2003}; \cite[\S2.1.2, p.~43]{KusraevKutateladze1999}}
+\othername{\cite[Definition~IV.4.22, p.~277]{Kunen2011}: boolean $\mathbb{B}$-name}
+\othermeaning{\cite[Section~1, p.~2]{HamkinsSeabold2012}: a $B$-name is a set of pairs of a $B$-name and an
+  element of $B$, in which an element can have several weights}
 Let $B$ be a complete Boolean algebra. The sets $V^B_\alpha$ are defined for all ordinals $\alpha$ by recursion
 (Theorem~\ref{thm:transfinite-induction}(3)): $V^B_\alpha$ is the set of the functions $x$ with values in $B$ such that
 $\operatorname{dom}(x)\subseteq V^B_\beta$ for some $\beta<\alpha$. A \emph{Boolean-valued name}, or \emph{$B$-name}, is an element of
@@ -54,6 +59,8 @@ functions $\{(\emptyset,b)\}$ with $b\in B$.
 
 \begin{proposition}[Induction on names]\label{prop:names-induction}
 \uses{def:boolean-valued-name, def:supremum-ordinals}
+\origin{\cite[\S2.1.3, p.~43]{KusraevKutateladze1999} for item (3), from the induction on well-founded
+  relations}
 \begin{enumerate}
 \item If $\alpha\leq\beta$, then $V^B_\alpha\subseteq V^B_\beta$. A function with values in $B$ is a $B$-name if and only if all the
   elements of its domain are $B$-names.
@@ -82,7 +89,13 @@ $\mathcal{C}$: by (2) the elements of its domain have smaller ranks.
 
 \begin{definition}[Boolean values of equality, membership, and inclusion]\label{def:boolean-value-atomic}
 \uses{def:boolean-valued-name, prop:names-induction, thm:boolean-heyting, thm:transfinite-induction}
-\source{\cite[(14.16), p.~209]{Jech2003}}
+\earliest{\cite[Section~3, Metadefinition~1 and Definition~3, p.~151]{Vopenka1967}, where the value of $x=y$ is
+  formed with the values $\lVert s\in x\rVert$ for all names $s$ of smaller rank in the place of the weights
+  $x(s)$}
+\origin{\cite[(14.16), p.~209]{Jech2003}, by a recursion for the three values together;
+  \cite[\S2.1.4, pp.~43--44]{KusraevKutateladze1999}}
+\othermeaning{\cite[pp.~206--207]{Jech2003}: a Boolean-valued model is any class with values in $B$ for $=$ and $\in$
+  that obey the laws of equality}
 The \emph{Boolean value} $\lVert x=y\rVert\in B$ of the equality of two $B$-names $x$ and $y$ is defined by recursion on the
 larger of the ordinals $\rho(x)$ and $\rho(y)$:
 \[
@@ -104,6 +117,8 @@ The recursion is possible because the elements of the domain of a name have smal
 
 \begin{example}[Weights and values]\label{ex:weights-values}
 \uses{def:boolean-value-atomic}
+\origin{\cite[\S2.3.2, p.~61, and \S2.3.6, pp.~63--64]{KusraevKutateladze1999} for item (1), as a case of the
+  values of the name that arises from a name when every weight is replaced by its meet with $b$}
 \begin{enumerate}
 \item The formula for $\lVert\emptyset=\emptyset\rVert$ has only empty infima, so $\lVert\emptyset=\emptyset\rVert=1$. Let $b\in B$, and let
   $u=\{(\emptyset,1)\}$ and $v=\{(\emptyset,b)\}$. Then $\lVert\emptyset\in v\rVert=b\wedge\lVert\emptyset=\emptyset\rVert=b$, and
@@ -117,7 +132,8 @@ The recursion is possible because the elements of the domain of a name have smal
 
 \begin{proposition}[Rules for Boolean values]\label{prop:boolean-values-rules}
 \uses{def:boolean-value-atomic}
-\source{for (3), \cite[Lemma~14.15, pp.~209--210]{Jech2003}}
+\origin{\cite[Lemma~14.15, pp.~209--210]{Jech2003} for item (3);
+  \cite[Theorem~2.1.8(1)--(3), pp.~47--48]{KusraevKutateladze1999} for item (3) and the symmetry in item (1)}
 Let $x$ and $y$ be $B$-names.
 \begin{enumerate}
 \item $\lVert x=y\rVert=\lVert y=x\rVert$, and $\lVert x=y\rVert=\lVert x\subseteq y\rVert\wedge\lVert y\subseteq x\rVert$.
@@ -148,7 +164,9 @@ $\neg(a\Rightarrow b)=a\wedge\neg b$. So (4) follows from (1).
 
 \begin{theorem}[Laws of equality]\label{thm:boolean-equality-laws}
 \uses{def:boolean-value-atomic}
-\source{\cite[Lemma~14.16, p.~210]{Jech2003}; \cite[Section~3, Lemma~1, pp.~151--152]{Vopenka1967}}
+\earliest{\cite[Section~3, Lemma~1, pp.~151--152]{Vopenka1967} for items (1)--(3)}
+\origin{\cite[Lemma~14.16, p.~210]{Jech2003} and
+  \cite[Theorem~2.1.8(4)--(6), pp.~47--49]{KusraevKutateladze1999} for items (1)--(3)}
 Let $x$, $y$, and $z$ be $B$-names.
 \begin{enumerate}
 \item $\lVert x=y\rVert\wedge\lVert y=z\rVert\leq\lVert x=z\rVert$.
@@ -203,7 +221,12 @@ $\lVert x'\subseteq y\rVert=\lVert x'\subseteq y'\rVert$.
 
 \begin{theorem}[Extensionality]\label{thm:boolean-extensionality}
 \uses{def:boolean-value-atomic}
-\source{\cite[Lemma~14.17, p.~211]{Jech2003}}
+\earliest{\cite[Section~3, Metatheorem~2, pp.~152--153]{Vopenka1967} for item (2), put as follows: the value of
+  the formula that $x$ and $y$ have the same elements is the same over the names of smaller rank and over all
+  names}
+\origin{\cite[\S2.4.2, p.~67]{KusraevKutateladze1999} for item (2), put as a statement on the value of
+  $\forall z\,(z\in x\leftrightarrow z\in y)$, and for item (1) with $D=V^B$; \cite[Lemma~14.16(iii), p.~210, and
+  Lemma~14.17, p.~211]{Jech2003} for item (2), put in the same way}
 Let $x$ and $y$ be $B$-names.
 \begin{enumerate}
 \item If $D$ is a class of $B$-names with $\operatorname{dom}(x)\subseteq D$, then
@@ -231,7 +254,11 @@ $b\wedge\lVert z\in x\rVert\leq\lVert z\in y\rVert$ and $b\wedge\lVert z\in y\rV
 
 \begin{definition}[Name given by a family]\label{def:name-from-family}
 \uses{def:boolean-valued-name, prop:names-induction}
-\source{\cite[proof of Lemma~14.18, p.~211]{Jech2003}; \cite[Section~3, Lemma~2, p.~153]{Vopenka1967}}
+\earliest{\cite[Section~3, Lemma~2, p.~153]{Vopenka1967} for the name given by a family, with one coefficient for
+  each name, and \cite[Section~3, proof of Theorem~1, p.~153]{Vopenka1967} for the mixture with disjoint
+  coefficients}
+\origin{\cite[proof of Lemma~14.18, p.~211]{Jech2003} and \cite[\S2.3.1, p.~61]{KusraevKutateladze1999} for the
+  mixture with disjoint coefficients}
 Let $(x_i)_{i\in I}$ be a family of $B$-names and $(b_i)_{i\in I}$ a family in $B$, both indexed by a set $I$. The $B$-name \emph{given by
 the family} $(x_i,b_i)_{i\in I}$ is the function $z$ with the domain $\{x_i:i\in I\}$ and
 \[
@@ -249,7 +276,10 @@ $t\in\operatorname{dom}(x_i)$.
 
 \begin{proposition}[Values at names given by families]\label{prop:names-from-families}
 \uses{def:name-from-family, def:boolean-value-atomic}
-\source{\cite[Section~3, Lemma~2, p.~153]{Vopenka1967}}
+\earliest{\cite[Section~3, Lemma~2, p.~153]{Vopenka1967} for the first formula of item (1), with one coefficient
+  for each name}
+\otherhypotheses{\cite[\S2.3.2, p.~61]{KusraevKutateladze1999} for the first formula of item (2), with a single
+  name and a single coefficient}
 Let $(x_i)_{i\in I}$ be a family of $B$-names, $(b_i)_{i\in I}$ a family in $B$, and $y$ a $B$-name.
 \begin{enumerate}
 \item If $z$ is the name given by the family $(x_i,b_i)_{i\in I}$, then
@@ -274,8 +304,12 @@ from Proposition~\ref{prop:names-induction}(2).
 
 \begin{theorem}[Mixing lemma]\label{thm:mixing-lemma}
 \uses{def:name-from-family, def:boolean-value-atomic}
-\source{\cite[Lemma~14.18, p.~211]{Jech2003}; \cite[Section~3, Theorem~1, p.~153]{Vopenka1967};
-  \cite[Lemma~1, p.~3]{HamkinsSeabold2012}}
+\earliest{\cite[Section~3, Theorem~1, p.~153]{Vopenka1967} for the last claim of item (1), with disjoint
+  coefficients, where the last step is left to the reader}
+\origin{\cite[Lemma~14.18, p.~211]{Jech2003} for the last claim of item (1);
+  \cite[Theorem~2.3.3, p.~62]{KusraevKutateladze1999} for the same claim, and for item (2) if the supremum of
+  the coefficients is $1$}
+\otherhypotheses{\cite[Lemma~VII.8.1, p.~226]{Kunen1980} for names over a forcing notion and an antichain in it}
 Let $(x_i)_{i\in I}$ be a family of $B$-names and $(b_i)_{i\in I}$ a family in $B$, and let $x$ be the mixture of the names $x_i$ with
 the coefficients $b_i$.
 \begin{enumerate}
@@ -306,7 +340,9 @@ $i\in I$.
 
 \begin{definition}[Disjoint mixtures]\label{def:closed-disjoint-mixtures}
 \uses{def:boolean-value-atomic}
-\source{\cite[Section~2, Definition~4, p.~150]{Vopenka1967}}
+\earliest{\cite[Section~2, Definition~4, p.~150]{Vopenka1967}, for a class with values of membership in $B$}
+\othername{\cite[Section~2, Definition~4, p.~150]{Vopenka1967}: complete sheaf;
+  \cite[p.~60]{KusraevKutateladze1999}: complete}
 A family $(b_i)_{i\in I}$ in $B$ is \emph{disjoint} if $b_i\wedge b_j=0$ for all $i\neq j$. A class $D$ of $B$-names is \emph{closed under
 disjoint mixtures} if for every disjoint family $(b_i)_{i\in I}$ in $B$, indexed by a set $I$, and every family $(x_i)_{i\in I}$ in $D$
 there is $x\in D$ with $b_i\leq\lVert x=x_i\rVert$ for every $i\in I$.
@@ -316,8 +352,19 @@ Such a class is not empty, as the empty family shows.
 
 \begin{theorem}[Maximum principle]\label{thm:maximum-principle}
 \uses{def:closed-disjoint-mixtures}
-\source{\cite[Lemma~14.19, p.~211]{Jech2003}; \cite[Section~2, proof of Metatheorem~1, p.~150]{Vopenka1967};
-  see also \cite[Theorem~IV.7.1]{Kunen2011}}
+\earliest{\cite[Section~3, Theorem~1, p.~153]{Vopenka1967} for $V^B$ in item (1), where the last step is left to
+  the reader}
+\origin{\cite[Lemma~14.18, p.~211]{Jech2003} and \cite[Theorem~2.3.3, p.~62]{KusraevKutateladze1999} for $V^B$
+  in item (1)}
+\othername{\cite[p.~226]{Kunen1980} and \cite[Theorem~IV.7.1, p.~288]{Kunen2011}: maximal principle;
+  \cite[Lemma~14.19, p.~211]{Jech2003}: $V^B$ is full}
+\otherhypotheses{for item (2), when $\varphi$ is given by a formula of set theory: \cite[Section~2, proof of
+  Metatheorem~1, p.~150]{Vopenka1967} for a class with values of membership in $B$ that is closed under disjoint
+  mixtures, where equality is defined by membership, and \cite[Lemma~14.19, p.~211]{Jech2003} and
+  \cite[Theorem~2.3.10, pp.~66--67]{KusraevKutateladze1999} for $V^B$; \cite[Theorem~VII.8.2, pp.~226--227]{Kunen1980}
+  and \cite[Theorem~IV.7.1, pp.~288--289]{Kunen2011} for forcing over a countable transitive model;
+  \cite[pp.~103--105]{Scott1967BooleanValued} for random real numbers and functions of them, with values in the
+  algebra of a probability space (a sketch)}
 \begin{enumerate}
 \item The class $V^B$ and the sets $V^B_{\alpha+1}$, for all ordinals $\alpha$, are closed under disjoint mixtures.
 \item Let $D$ be a class of $B$-names that is closed under disjoint mixtures, and let $\varphi(x)\in B$ be defined for the elements
@@ -344,6 +391,8 @@ Then $c\leq\lVert y_c=x\rVert\wedge\varphi(y_c)\leq\varphi(x)$ for every $c\in W
 
 \begin{corollary}[Names for elements]\label{cor:witness-membership}
 \uses{def:boolean-value-atomic}
+\origin{\cite[\S2.1.9, pp.~49--50, and Theorem~2.3.10, pp.~66--67]{KusraevKutateladze1999}, as the case of a
+  formula that is always true in the values of bounded quantifiers and in the maximum principle}
 Let $z$ be a $B$-name. Then $\bigvee_{y\in V^B}\lVert y\in z\rVert=\bigvee_{t\in\operatorname{dom}(z)}z(t)$, and there is a $B$-name $x$ such that $\lVert x\in z\rVert$
 is equal to this supremum.
 \end{corollary}
@@ -359,15 +408,18 @@ Theorem~\ref{thm:boolean-equality-laws}(3).
 
 \begin{definition}[Canonical name]\label{def:canonical-name}
 \uses{def:boolean-valued-name, thm:membership-induction, thm:transfinite-induction, def:von-neumann-hierarchy}
-\source{\cite[Definition~14.20, pp.~211--212]{Jech2003}; \cite[Section~1, p.~3]{HamkinsSeabold2012}}
+\earliest{\cite[Section~4, Definition~3, p.~157]{Vopenka1967}}
+\origin{\cite[Definition~14.20, pp.~211--212]{Jech2003}; \cite[\S2.2.7, p.~56]{KusraevKutateladze1999}}
+\othername{\cite[\S2.2.7, p.~56]{KusraevKutateladze1999}: standard name}
 The \emph{canonical name} $\check{x}$ of a set $x$ is defined by recursion on the rank of $x$: it is the $B$-name with the domain
 $\{\check{y}:y\in x\}$ and all weights equal to $1$. It is also called the \emph{check name} of $x$.
 \end{definition}
 
 \begin{theorem}[Values at canonical names]\label{thm:canonical-names}
 \uses{def:canonical-name, def:boolean-value-atomic}
-\source{\cite[Lemma~14.21, p.~212]{Jech2003}; \cite[Exercise~14.13, p.~224]{Jech2003}; see also
-  \cite[Section~4, Definition~3 and Lemma~4, p.~157]{Vopenka1967}}
+\origin{\cite[\S2.2.7 and Theorem~2.2.8(1) and~(2), pp.~56--57]{KusraevKutateladze1999} for the first formula of
+  item (1), and for $=$ and $\in$ in item (2); \cite[\S3.1.1, proof of~(1), p.~90]{KusraevKutateladze1999} for
+  item (3)}
 Let $x$ and $y$ be sets, and let $\tau$ be a $B$-name.
 \begin{enumerate}
 \item $\lVert\tau\in\check{x}\rVert=\bigvee_{z\in x}\lVert\tau=\check{z}\rVert$ and $\lVert\check{x}\subseteq\tau\rVert=\bigwedge_{z\in x}\lVert\check{z}\in\tau\rVert$.
@@ -409,7 +461,7 @@ $\lVert y=\check{n}\rVert\neq0$ for at most one $n$, and $\lVert y\in z\rVert<1$
 
 \begin{definition}[Image of a name]\label{def:image-name}
 \uses{def:name-from-family, def:lattice, def:heyting-homomorphism, prop:names-induction, thm:transfinite-induction}
-\source{\cite[(14.36), p.~221]{Jech2003}}
+\origin{\cite[\S2.2.1, p.~51]{KusraevKutateladze1999}; \cite[(14.36), p.~221]{Jech2003} for an automorphism}
 Let $B$ and $C$ be complete Boolean algebras. A homomorphism $f\colon B\to C$ of Boolean algebras is \emph{complete} if
 $f(\bigvee S)=\bigvee f(S)$ for every $S\subseteq B$; as $f$ preserves complements, it then also preserves all infima. The
 \emph{image} $f_*(x)$ of a $B$-name $x$ under $f$ is defined by recursion on the rank: it is the $C$-name given by the family
@@ -419,8 +471,11 @@ $\bigvee\{f(x(t)):t\in\operatorname{dom}(x),\ f_*(t)=s\}$.
 
 \begin{theorem}[Values at images of names]\label{thm:image-names}
 \uses{def:image-name, def:boolean-value-atomic, def:canonical-name}
-\source{see also \cite[(14.36) and Lemma~14.37, p.~221]{Jech2003};
-  \cite[Section~4, Theorem~1, p.~155]{Vopenka1967}}
+\origin{\cite[Theorem~2.2.2(3), pp.~51--53]{KusraevKutateladze1999} for $=$ and $\in$ in item (1);
+  \cite[Theorem~2.2.8(5), pp.~56--58]{KusraevKutateladze1999} for item (2);
+  \cite[Theorem~2.2.2(1), pp.~51--52]{KusraevKutateladze1999} for the composition in item (3)}
+\otherhypotheses{for item (1): \cite[Section~4, Metatheorem~1 and Theorem~1, pp.~155--156]{Vopenka1967} for the
+  inclusion of a complete subalgebra; \cite[Lemma~14.37, p.~221]{Jech2003} for an automorphism}
 Let $f\colon B\to C$ be a complete homomorphism of complete Boolean algebras, and let $x$ and $y$ be $B$-names.
 \begin{enumerate}
 \item $\lVert f_*(x)=f_*(y)\rVert=f(\lVert x=y\rVert)$, $\lVert f_*(x)\in f_*(y)\rVert=f(\lVert x\in y\rVert)$, and
@@ -461,11 +516,15 @@ other axioms of set theory \cite{Cohen1963}, \cite[p.~224]{Jech2003}. The use of
 observed that the forcing relation assigns a value in a complete Boolean algebra to every formula, that Scott
 formulated the version of forcing based on this in 1967, and that Vop\v{e}nka, in a series of papers that began in 1964, used the open sets of a
 topological space as conditions and arrived at essentially the same version \cite[p.~224]{Jech2003}. Kunen gives a similar account of the work of Scott and Solovay
-\cite[Section~VII.9, p.~235]{Kunen1980}.
+\cite[Section~VII.9, p.~235]{Kunen1980}. Scott's own account, in the paper of 1967, says that Solovay pointed out in September 1965 that
+the definition of forcing can be viewed as a way of assigning Boolean values to formulas, and that by November 1965 Solovay had noticed that a
+Boolean-valued form of the power set construction leads to models of set theory \cite[pp.~108--109]{Scott1967BooleanValued}. The paper adjoins random real
+numbers and functions of them, with values in the algebra of a probability space, and explains that any complete Boolean algebra can take the place
+of this algebra \cite[pp.~96, 102, and~110]{Scott1967BooleanValued}.
 
 Vop\v{e}nka's paper of 1967 defines the names as functions with nonzero values in $B$, by the same recursion as here, and the value of membership and
-equality by recursion on the ranks \cite[Section~3, pp.~151--152]{Vopenka1967}. It proves the laws of equality, the mixing lemma for disjoint
-coefficients, and a part of the statements on canonical names. A family of Boolean values that has all disjoint mixtures is called
+equality by recursion on the ranks \cite[Section~3, pp.~151--152]{Vopenka1967}. It proves the laws of equality and the mixing lemma for disjoint
+coefficients, and states a part of the facts on canonical names without a proof. A family of Boolean values that has all disjoint mixtures is called
 a complete sheaf there; in the terms of this page, $V^B$ is one. A remark at the end of the paper says that the author heard in September 1966 that Scott had
 obtained independence results with complete Boolean algebras, and did not know whether the approaches were similar.
 
