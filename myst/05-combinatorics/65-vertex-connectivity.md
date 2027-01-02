@@ -136,18 +136,18 @@ an element of $D$. So again $U\setminus\{x\}$ is connected.
 :::{prf:theorem} Block graph
 :label: thm-block-graph
 
-Let $G$ be a connected graph. The *block graph* of $G$ is the bipartite graph whose vertices are the blocks and the
-cut vertices of $G$, and in which a cut vertex $v$ and a block $B$ are adjacent if $v\in B$. It is a tree. If $G$ has a cut
-vertex, then at least two blocks of $G$ contain exactly one cut vertex.
+Let $G$ be a connected graph. The *block graph* of $G$ is the bipartite graph whose vertices are the blocks and
+the cut vertices of $G$, and in which a cut vertex $v$ and a block $B$ are adjacent if $v\in B$. It is a tree. If $G$
+has a cut vertex, then at least two blocks of $G$ contain exactly one cut vertex.
 :::
 
 :::{prf:proof}
 Let $T$ be the block graph. First we show that $T$ is connected. It has a vertex, because $G$ has a block. Every cut
 vertex is adjacent in $T$ to a block. So let $B$ and $B'$ be blocks, and let $(x_0,\dots,x_n)$ be a path in $G$ with
-$x_0\in B$ and $x_n\in B'$. Let $B_0=B$ and $B_{n+1}=B'$. For $1\leq i\leq n$ let $B_i$ be the block that contains the ends
-of the edge $x_{i-1}x_i$. For $0\leq i\leq n$ the blocks $B_i$ and $B_{i+1}$ both contain $x_i$. If they are different,
-$x_i$ is a cut vertex by {prf:ref}`prop-blocks`, and it is adjacent to both of them in $T$. So $B$ and $B'$ are
-joined in $T$.
+$x_0\in B$ and $x_n\in B'$. Let $B_0=B$ and $B_{n+1}=B'$. For $1\leq i\leq n$ let $B_i$ be the block that contains the
+ends of the edge $x_{i-1}x_i$. For $0\leq i\leq n$ the blocks $B_i$ and $B_{i+1}$ both contain $x_i$. If they are
+different, $x_i$ is a cut vertex by {prf:ref}`prop-blocks`, and it is adjacent to both of them in $T$. So $B$
+and $B'$ are joined in $T$.
 
 Suppose that $T$ has a cycle. It passes alternately through cut vertices and blocks. So for some $m\geq2$ there are
 different cut vertices $v_1,\dots,v_m$ and different blocks $B_1,\dots,B_m$ with $v_i\in B_{i-1}\cap B_i$ for
@@ -209,13 +209,13 @@ $$
 \lambda(G)\geq|U|\,|W|\geq|U|+|W|-1\geq\kappa(G),
 $$
 
-where the second inequality holds because $(|U|-1)(|W|-1)\geq0$, and the third one because $G$ has more than $\kappa(G)$
-vertices. Otherwise there are $u\in U$ and $w\in W$ that are not adjacent. Let $S$ be the set of the neighbours of $u$ in
-$W$ and of the vertices in $U\setminus\{u\}$ that have a neighbour in $W$. We assign to every $s\in S\cap W$ the edge
-$us$, and to every $s\in S\cap U$ an edge with one end $s$ and the other end in $W$. These edges are pairwise different,
-and they belong to $F$. So $|S|\leq\lambda(G)$. A path from $u$ to $w$ contains an edge $xy$ with $x\in U$ and $y\in W$. If
-$x=u$, then $y\in S$, and otherwise $x\in S$. We have $u,w\notin S$. So $S$ separates $u$ from $w$, and $G$ is not
-$(|S|+1)$-connected. Hence $\kappa(G)\leq|S|\leq\lambda(G)$.
+where the second inequality holds because $(|U|-1)(|W|-1)\geq0$, and the third one because $G$ has more than
+$\kappa(G)$ vertices. Otherwise there are $u\in U$ and $w\in W$ that are not adjacent. Let $S$ be the set of the
+neighbours of $u$ in $W$ and of the vertices in $U\setminus\{u\}$ that have a neighbour in $W$. We assign to every
+$s\in S\cap W$ the edge $us$, and to every $s\in S\cap U$ an edge with one end $s$ and the other end in $W$. These
+edges are pairwise different, and they belong to $F$. So $|S|\leq\lambda(G)$. A path from $u$ to $w$ contains an edge
+$xy$ with $x\in U$ and $y\in W$. If $x=u$, then $y\in S$, and otherwise $x\in S$. We have $u,w\notin S$. So $S$
+separates $u$ from $w$, and $G$ is not $(|S|+1)$-connected. Hence $\kappa(G)\leq|S|\leq\lambda(G)$.
 
 (2) Let $G$ be complete with $n$ vertices. If we remove fewer than $n$ vertices, a complete graph with at least one vertex
 remains, and it is connected. So $G$ is $k$-connected if and only if $k<n$, and $\kappa(G)=n-1$. Since $\delta(G)=n-1$, we
@@ -232,12 +232,12 @@ Moreover $\delta(G)=m$, and the assertion follows from (1).
 (4) Let $k=\kappa(G)$. We may assume that $k\geq1$. The graph $G-v$ has at least $k$ vertices. If $S$ is a set of fewer
 than $k-1$ vertices of $G-v$, then $(G-v)-S=G-(S\cup\{v\})$ is connected. So $G-v$ is $(k-1)$-connected.
 
-Let $e=vw$ be an edge, and let $S$ be a set of fewer than $k-1$ vertices. If $S$ contains $v$ or $w$, then $(G-e)-S=G-S$ is
-connected. Otherwise $(G-e)-S=(G-S)-e$. Suppose that it is not connected. Then $e$ is a bridge of the connected graph
-$G-S$, and by {prf:ref}`prop-bridge` the graph $(G-S)-e$ has two components, one of which contains $v$ and the
-other one $w$. Since $G-S$ has more than two vertices, it has a vertex $x$ different from $v$ and $w$. By symmetry we may
-assume that $x$ belongs to the component of $v$. Then the set $S\cup\{v\}$ separates $x$ from $w$ in $G$, and it has fewer
-than $k$ elements. This is a contradiction. So $G-e$ is $(k-1)$-connected.
+Let $e=vw$ be an edge, and let $S$ be a set of fewer than $k-1$ vertices. If $S$ contains $v$ or $w$, then
+$(G-e)-S=G-S$ is connected. Otherwise $(G-e)-S=(G-S)-e$. Suppose that it is not connected. Then $e$ is a bridge of the
+connected graph $G-S$, and by {prf:ref}`prop-bridge` the graph $(G-S)-e$ has two components, one of which
+contains $v$ and the other one $w$. Since $G-S$ has more than two vertices, it has a vertex $x$ different from $v$ and
+$w$. By symmetry we may assume that $x$ belongs to the component of $v$. Then the set $S\cup\{v\}$ separates $x$ from
+$w$ in $G$, and it has fewer than $k$ elements. This is a contradiction. So $G-e$ is $(k-1)$-connected.
 
 If $H$ is $k$-connected, then $G$ has more than $k$ vertices, and for every set $S$ of fewer than $k$ vertices the graph
 $G-S$ has the connected spanning subgraph $H-S$. So $G-S$ is connected by {prf:ref}`prop-graph-components`.
@@ -251,8 +251,8 @@ vertex.
 :::{prf:example} Prescribed connectivity
 :label: ex-prescribed-connectivity
 
-Let $1\leq\kappa\leq\lambda\leq\delta$ be integers. There is a graph $G$ with $\kappa(G)=\kappa$, $\lambda(G)=\lambda$, and
-$\delta(G)=\delta$.
+Let $1\leq\kappa\leq\lambda\leq\delta$ be integers. There is a graph $G$ with $\kappa(G)=\kappa$,
+$\lambda(G)=\lambda$, and $\delta(G)=\delta$.
 
 Let $A=\{a_0,\dots,a_\delta\}$ and $B=\{b_0,\dots,b_\delta\}$ be disjoint sets with $\delta+1$ elements. In $G$ any two
 different vertices in $A$ are adjacent, and any two different vertices in $B$. Moreover $G$ has the edges $a_ib_i$ for
@@ -260,11 +260,12 @@ $1\leq i\leq\kappa$ and $a_1b_j$ for $\kappa<j\leq\lambda$. These are $\lambda$ 
 
 Every vertex has degree at least $\delta$, and $a_0$ has degree $\delta$. So $\delta(G)=\delta$.
 
-If we remove the $\lambda$ edges between $A$ and $B$, the graph is not connected any more. Conversely, let $F$ be a set of
-edges such that $G-F$ is not connected. By {prf:ref}`prop-connected-boundary` there is a set $U$ of vertices with
-$\emptyset\neq U\neq V(G)$ such that $F$ contains all the edges between $U$ and $V(G)\setminus U$. If $U$ contains some but
-not all the elements of $A$, say $i$ of them, then $F$ has at least $i(\delta+1-i)\geq\delta\geq\lambda$ elements. The same
-holds for $B$. Otherwise $U=A$ or $U=B$, and $F$ has at least $\lambda$ elements. So $\lambda(G)=\lambda$.
+If we remove the $\lambda$ edges between $A$ and $B$, the graph is not connected any more. Conversely, let $F$ be a
+set of edges such that $G-F$ is not connected. By {prf:ref}`prop-connected-boundary` there is a set $U$ of
+vertices with $\emptyset\neq U\neq V(G)$ such that $F$ contains all the edges between $U$ and $V(G)\setminus U$. If
+$U$ contains some but not all the elements of $A$, say $i$ of them, then $F$ has at least
+$i(\delta+1-i)\geq\delta\geq\lambda$ elements. The same holds for $B$. Otherwise $U=A$ or $U=B$, and $F$ has at least
+$\lambda$ elements. So $\lambda(G)=\lambda$.
 
 The set $\{a_1,\dots,a_\kappa\}$ separates $a_0$ from $b_0$. Let $S$ be a set of fewer than $\kappa$ vertices. There is an
 index $i$ with $1\leq i\leq\kappa$ and $a_i,b_i\notin S$. Any two vertices in $A\setminus S$ are adjacent or equal, and so
@@ -305,45 +306,45 @@ separates $A$ from $B$ is equal to the greatest number of pairwise disjoint path
 :::
 
 :::{prf:proof}
-Let $k$ be the least number of elements of a set that separates $A$ from $B$. If $S$ separates $A$ from $B$, then $S$ has an
-element in every path from $A$ to $B$, and for disjoint paths these elements are different. So there are at most $k$
-pairwise disjoint paths. We show by induction on the number of edges that there are $k$ pairwise disjoint paths from $A$ to
-$B$.
+Let $k$ be the least number of elements of a set that separates $A$ from $B$. If $S$ separates $A$ from $B$, then $S$
+has an element in every path from $A$ to $B$, and for disjoint paths these elements are different. So there are at
+most $k$ pairwise disjoint paths. We show by induction on the number of edges that there are $k$ pairwise disjoint
+paths from $A$ to $B$.
 
 If $G$ has no edge, every path has length $0$, and $A\cap B$ is the smallest set that separates $A$ from $B$. So $|A\cap
 B|=k$, and the elements of $A\cap B$ give $k$ disjoint paths.
 
 Let $e$ be an edge, and let $G'=G-e$. If every set that separates $A$ from $B$ in $G'$ has at least $k$ elements, the
 assertion follows from the induction hypothesis for $G'$. So we may assume that there is a set $S$ with $|S|<k$ that
-separates $A$ from $B$ in $G'$. Since $S$ does not separate $A$ from $B$ in $G$, there is a path $P$ from $A$ to $B$ in $G$
-that contains no element of $S$, and $e$ is an edge of $P$. Let $e=xy$, where $P$ passes through $x$ before $y$. In
-particular $x,y\notin S$. Let
+separates $A$ from $B$ in $G'$. Since $S$ does not separate $A$ from $B$ in $G$, there is a path $P$ from $A$ to $B$
+in $G$ that contains no element of $S$, and $e$ is an edge of $P$. Let $e=xy$, where $P$ passes through $x$ before
+$y$. In particular $x,y\notin S$. Let
 
 $$
 X=S\cup\{x\},\qquad Y=S\cup\{y\}.
 $$
 
-Every path from $A$ to $B$ in $G$ that contains no element of $S$ has the edge $e$. So $X$ and $Y$ separate $A$ from $B$ in
-$G$, and they have at least $k$ elements. Hence $|S|=k-1$ and $|X|=|Y|=k$.
+Every path from $A$ to $B$ in $G$ that contains no element of $S$ has the edge $e$. So $X$ and $Y$ separate $A$ from
+$B$ in $G$, and they have at least $k$ elements. Hence $|S|=k-1$ and $|X|=|Y|=k$.
 
-We claim that a set $T$ that separates $A$ from $X$ in $G'$ separates $A$ from $B$ in $G$. Let $Q$ be a path from $A$ to
-$B$ in $G$, and let $z$ be the first vertex of $Q$ in $X$. Let $Q_1$ be the part of $Q$ up to $z$. If $e$ is not an edge of
-$Q_1$, then $Q_1$ is a path from $A$ to $X$ in $G'$, and it contains an element of $T$. Suppose that $e$ is an edge of
-$Q_1$. Then $x$ is a vertex of $Q_1$, so $z=x$, and $y$ is the vertex of $Q$ before $x$. The part of $Q$ up to $y$ and the
-part of $P$ that starts at $y$ do not have the edge $e$ and contain no element of $S$. They form a walk from $A$ to $B$ in
-$G'$ that avoids $S$. This is a contradiction, since $S$ separates $A$ from $B$ in $G'$.
+We claim that a set $T$ that separates $A$ from $X$ in $G'$ separates $A$ from $B$ in $G$. Let $Q$ be a path from $A$
+to $B$ in $G$, and let $z$ be the first vertex of $Q$ in $X$. Let $Q_1$ be the part of $Q$ up to $z$. If $e$ is not an
+edge of $Q_1$, then $Q_1$ is a path from $A$ to $X$ in $G'$, and it contains an element of $T$. Suppose that $e$ is an
+edge of $Q_1$. Then $x$ is a vertex of $Q_1$, so $z=x$, and $y$ is the vertex of $Q$ before $x$. The part of $Q$ up to
+$y$ and the part of $P$ that starts at $y$ do not have the edge $e$ and contain no element of $S$. They form a walk
+from $A$ to $B$ in $G'$ that avoids $S$. This is a contradiction, since $S$ separates $A$ from $B$ in $G'$.
 
-It follows that $|T|\geq k$ for every such $T$. By the induction hypothesis there are $k$ pairwise disjoint paths from $A$
-to $X$ in $G'$. Since $|X|=k$, every element of $X$ is the end of exactly one of them. We denote by $P_z$ the path that ends
-in $z\in X$. It contains no element of $X$ other than $z$, because this element would also be a vertex of another one of the
-paths. If we reverse all paths and exchange the roles of $A$ and $B$ and of $x$ and $y$, we see in the same way that there
-are pairwise disjoint paths $Q_z$ in $G'$ for $z\in Y$, where $Q_z$ starts in $z$, ends in $B$, and contains no element of
-$Y$ other than $z$.
+It follows that $|T|\geq k$ for every such $T$. By the induction hypothesis there are $k$ pairwise disjoint paths from
+$A$ to $X$ in $G'$. Since $|X|=k$, every element of $X$ is the end of exactly one of them. We denote by $P_z$ the path
+that ends in $z\in X$. It contains no element of $X$ other than $z$, because this element would also be a vertex of
+another one of the paths. If we reverse all paths and exchange the roles of $A$ and $B$ and of $x$ and $y$, we see in
+the same way that there are pairwise disjoint paths $Q_z$ in $G'$ for $z\in Y$, where $Q_z$ starts in $z$, ends in
+$B$, and contains no element of $Y$ other than $z$.
 
-Let $u$ be a common vertex of $P_z$ and $Q_w$, where $z\in X$ and $w\in Y$. If $u\notin S$, then the part of $P_z$ up to $u$
-contains no element of $S$, since $z$ is the only vertex of $P_z$ in $X$ and it is the last one. In the same way the part
-of $Q_w$ that starts at $u$ contains no element of $S$. Together they form a walk from $A$ to $B$ in $G'$ that avoids $S$,
-a contradiction. So $u\in S$, and then $u=z$ and $u=w$.
+Let $u$ be a common vertex of $P_z$ and $Q_w$, where $z\in X$ and $w\in Y$. If $u\notin S$, then the part of $P_z$ up
+to $u$ contains no element of $S$, since $z$ is the only vertex of $P_z$ in $X$ and it is the last one. In the same
+way the part of $Q_w$ that starts at $u$ contains no element of $S$. Together they form a walk from $A$ to $B$ in $G'$
+that avoids $S$, a contradiction. So $u\in S$, and then $u=z$ and $u=w$.
 
 Therefore $P_z$ and $Q_z$ form a path from $A$ to $B$ for every $z\in S$, and $P_x$, the edge $e$, and $Q_y$ form another
 one. These $k$ paths are pairwise disjoint.
@@ -357,43 +358,45 @@ Let $a$ and $b$ be different vertices of a graph $G$.
 1. If $a$ and $b$ are not adjacent, the least number of elements of a set of vertices that separates $a$ from $b$ is
    equal to the greatest number of paths from $a$ to $b$ no two of which have a common inner vertex.
 1. The least number of elements of a set $F$ of edges such that $a$ and $b$ are not joined in $G-F$ is equal to the
-   greatest number of paths from $a$ to $b$ no two of which have a common edge. So $a$ and $b$ are $k$-edge-connected if and
-   only if there are $k$ such paths.
+   greatest number of paths from $a$ to $b$ no two of which have a common edge. So $a$ and $b$ are $k$-edge-connected
+   if and only if there are $k$ such paths.
 :::
 
 :::{prf:proof}
-(1) We apply {prf:ref}`thm-menger` to the graph $G-\{a,b\}$ and to the sets $N(a)$ and $N(b)$. Since $a$ and $b$ are
-different and not adjacent, every path from $a$ to $b$ has at least one inner vertex, and its inner vertices form a path from
-$N(a)$ to $N(b)$ in $G-\{a,b\}$. Conversely, we obtain a path from $a$ to $b$ from every path from $N(a)$ to $N(b)$ in
-$G-\{a,b\}$ if we add $a$ and $b$. So a set of vertices other than $a$ and $b$ separates $a$ from $b$ in $G$ if and only if
-it separates $N(a)$ from $N(b)$ in $G-\{a,b\}$, and the two kinds of families of paths correspond to each other.
+(1) We apply {prf:ref}`thm-menger` to the graph $G-\{a,b\}$ and to the sets $N(a)$ and $N(b)$. Since $a$ and $b$
+are different and not adjacent, every path from $a$ to $b$ has at least one inner vertex, and its inner vertices form
+a path from $N(a)$ to $N(b)$ in $G-\{a,b\}$. Conversely, we obtain a path from $a$ to $b$ from every path from $N(a)$
+to $N(b)$ in $G-\{a,b\}$ if we add $a$ and $b$. So a set of vertices other than $a$ and $b$ separates $a$ from $b$ in
+$G$ if and only if it separates $N(a)$ from $N(b)$ in $G-\{a,b\}$, and the two kinds of families of paths correspond
+to each other.
 
 (2) Let $H$ be the graph whose vertices are the edges of $G$, and in which two different edges are adjacent if they have a
 common end. Let $A$ be the set of the edges at $a$, and let $B$ be the set of the edges at $b$. We apply
 {prf:ref}`thm-menger` to $H$, $A$, and $B$.
 
-Let $e_1,\dots,e_n$ be the edges of a path from $a$ to $b$ in $G$, in this order. Then $(e_1,\dots,e_n)$ is a path from $A$
-to $B$ in $H$. Conversely, let $(e_1,\dots,e_n)$ be a path from $A$ to $B$ in $H$. All the ends of the edges
-$e_1,\dots,e_n$ are joined in the subgraph of $G$ with these edges, since consecutive edges have a common end. So there is
-a path from $a$ to $b$ in $G$ all of whose edges belong to $\{e_1,\dots,e_n\}$. Hence a set $F$ of edges of $G$ separates
-$A$ from $B$ in $H$ if and only if every path from $a$ to $b$ in $G$ has an edge in $F$, that is, if $a$ and $b$ are not
-joined in $G-F$. Moreover there are $m$ disjoint paths from $A$ to $B$ in $H$ if and only if there are $m$ paths from $a$ to
-$b$ in $G$ no two of which have a common edge. This gives the first assertion. The second one follows from it, because $a$
-and $b$ are $k$-edge-connected if and only if every set $F$ as above has at least $k$ elements.
+Let $e_1,\dots,e_n$ be the edges of a path from $a$ to $b$ in $G$, in this order. Then $(e_1,\dots,e_n)$ is a path
+from $A$ to $B$ in $H$. Conversely, let $(e_1,\dots,e_n)$ be a path from $A$ to $B$ in $H$. All the ends of the edges
+$e_1,\dots,e_n$ are joined in the subgraph of $G$ with these edges, since consecutive edges have a common end. So
+there is a path from $a$ to $b$ in $G$ all of whose edges belong to $\{e_1,\dots,e_n\}$. Hence a set $F$ of edges of
+$G$ separates $A$ from $B$ in $H$ if and only if every path from $a$ to $b$ in $G$ has an edge in $F$, that is, if $a$
+and $b$ are not joined in $G-F$. Moreover there are $m$ disjoint paths from $A$ to $B$ in $H$ if and only if there are
+$m$ paths from $a$ to $b$ in $G$ no two of which have a common edge. This gives the first assertion. The second one
+follows from it, because $a$ and $b$ are $k$-edge-connected if and only if every set $F$ as above has at least $k$
+elements.
 :::
 
-If $a$ and $b$ are adjacent, no set of vertices separates them. The greatest number of paths without common inner vertices is then
-one more than the greatest number of such paths in $G-ab$.
+If $a$ and $b$ are adjacent, no set of vertices separates them. The greatest number of paths without common inner
+vertices is then one more than the greatest number of such paths in $G-ab$.
 
 :::{prf:theorem} Menger's theorem for $k$-connected graphs
 :label: thm-menger-global
 
 Let $G$ be a graph with at least two vertices, and let $k\geq1$.
 
-1. The graph $G$ is $k$-connected if and only if for any two different vertices $a$ and $b$ there are $k$ different paths
-   from $a$ to $b$ no two of which have a common inner vertex.
-1. The graph $G$ is $k$-edge-connected if and only if for any two different vertices $a$ and $b$ there are $k$ paths from
-   $a$ to $b$ no two of which have a common edge.
+1. The graph $G$ is $k$-connected if and only if for any two different vertices $a$ and $b$ there are $k$ different
+   paths from $a$ to $b$ no two of which have a common inner vertex.
+1. The graph $G$ is $k$-edge-connected if and only if for any two different vertices $a$ and $b$ there are $k$
+   paths from $a$ to $b$ no two of which have a common edge.
 :::
 
 :::{prf:proof}
@@ -403,15 +406,16 @@ different inner vertices. So $G$ has at least $2+(k-1)=k+1$ vertices. Let $S$ be
 $a,b\notin S$ are different, at least one of the $k$ paths from $a$ to $b$ contains no element of $S$. So $G-S$ is
 connected.
 
-Conversely, let $G$ be $k$-connected, and let $a\neq b$ be vertices. A set that separates $a$ from $b$ has at least $k$
-elements. So the assertion follows from {prf:ref}`cor-menger-paths` if $a$ and $b$ are not adjacent. Let $a$ and $b$ be
-adjacent, and let $G'=G-ab$. It suffices to find $k-1$ paths from $a$ to $b$ in $G'$ without common inner vertices, because
-$(a,b)$ is another path in $G$. Suppose that there are no such paths. By {prf:ref}`cor-menger-paths` there is a set $S$
-with at most $k-2$ elements that separates $a$ from $b$ in $G'$. Since $G$ has more than $k$ vertices, there is a vertex $v$
-outside $S\cup\{a,b\}$. In $G'-S$ it is not joined to both $a$ and $b$. By symmetry we may assume that it is not joined to
-$a$. A path from $v$ to $a$ in $G$ that does not contain $b$ does not have the edge $ab$, so it is a path in $G'$ and contains
-an element of $S$. Hence $S\cup\{b\}$ separates $v$ from $a$ in $G$. This set has at most $k-1$ elements, which contradicts
-the assumption that $G$ is $k$-connected.
+Conversely, let $G$ be $k$-connected, and let $a\neq b$ be vertices. A set that separates $a$ from $b$ has at least
+$k$ elements. So the assertion follows from {prf:ref}`cor-menger-paths` if $a$ and $b$ are not adjacent. Let $a$
+and $b$ be adjacent, and let $G'=G-ab$. It suffices to find $k-1$ paths from $a$ to $b$ in $G'$ without common inner
+vertices, because $(a,b)$ is another path in $G$. Suppose that there are no such paths. By
+{prf:ref}`cor-menger-paths` there is a set $S$ with at most $k-2$ elements that separates $a$ from $b$ in $G'$.
+Since $G$ has more than $k$ vertices, there is a vertex $v$ outside $S\cup\{a,b\}$. In $G'-S$ it is not joined to both
+$a$ and $b$. By symmetry we may assume that it is not joined to $a$. A path from $v$ to $a$ in $G$ that does not
+contain $b$ does not have the edge $ab$, so it is a path in $G'$ and contains an element of $S$. Hence $S\cup\{b\}$
+separates $v$ from $a$ in $G$. This set has at most $k-1$ elements, which contradicts the assumption that $G$ is
+$k$-connected.
 
 (2) This is {prf:ref}`cor-menger-paths`(2), applied to all pairs of different vertices.
 :::
@@ -421,22 +425,22 @@ the assumption that $G$ is $k$-connected.
 
 Let $k\geq1$, and let $G$ be a $k$-connected graph.
 
-1. Let $A$ and $B$ be sets of at least $k$ vertices. There are $k$ pairwise disjoint paths from $A$ to $B$ such that the
-   first vertex of each path is its only vertex in $A$ and the last one is its only vertex in $B$.
+1. Let $A$ and $B$ be sets of at least $k$ vertices. There are $k$ pairwise disjoint paths from $A$ to $B$ such
+   that the first vertex of each path is its only vertex in $A$ and the last one is its only vertex in $B$.
 1. Let $v$ be a vertex, and let $B$ be a set of at least $k$ vertices with $v\notin B$. There are $k$ paths from $v$ to
    $B$ such that $v$ is the only common vertex of any two of them and the last vertex of each path is its only vertex in
    $B$.
 :::
 
 :::{prf:proof}
-(1) Let $S$ be a set of fewer than $k$ vertices. There are $a\in A\setminus S$ and $b\in B\setminus S$, and they are joined in
-$G-S$. So $S$ does not separate $A$ from $B$. By {prf:ref}`thm-menger` there are $k$ disjoint paths from $A$ to $B$. We
-end each of them at its first vertex in $B$, and then we let it start at its last vertex in $A$.
+(1) Let $S$ be a set of fewer than $k$ vertices. There are $a\in A\setminus S$ and $b\in B\setminus S$, and they are
+joined in $G-S$. So $S$ does not separate $A$ from $B$. By {prf:ref}`thm-menger` there are $k$ disjoint paths from
+$A$ to $B$. We end each of them at its first vertex in $B$, and then we let it start at its last vertex in $A$.
 
-(2) Let $S$ be a set of fewer than $k$ vertices of $G-v$. There is an element $b\in B\setminus S$, and it is joined to $v$ in
-$G-S$ by a path. If we omit $v$ from this path, we obtain a path from $N(v)$ to $B$ in $G-v$ that avoids $S$. So $S$ does not
-separate $N(v)$ from $B$ in $G-v$. By {prf:ref}`thm-menger` there are $k$ disjoint paths from $N(v)$ to $B$ in $G-v$. We
-end each of them at its first vertex in $B$, and we add $v$ at the beginning.
+(2) Let $S$ be a set of fewer than $k$ vertices of $G-v$. There is an element $b\in B\setminus S$, and it is joined to
+$v$ in $G-S$ by a path. If we omit $v$ from this path, we obtain a path from $N(v)$ to $B$ in $G-v$ that avoids $S$.
+So $S$ does not separate $N(v)$ from $B$ in $G-v$. By {prf:ref}`thm-menger` there are $k$ disjoint paths from
+$N(v)$ to $B$ in $G-v$. We end each of them at its first vertex in $B$, and we add $v$ at the beginning.
 :::
 
 :::{prf:theorem} Cycles through given vertices
@@ -448,30 +452,32 @@ set of the vertices of a cycle.
 :::
 
 :::{prf:proof}
-By {prf:ref}`thm-connectivity-inequalities` we have $\delta(G)\geq k\geq2$. So the connected graph $G$ has no vertex of
-degree $1$ and more than two vertices, and by {prf:ref}`prop-tree-leaves` it is not a tree. Hence it has a cycle. We
-choose a cycle $C$ that contains as many elements of $X$ as possible. Suppose that there is an $x\in X$ that is not a vertex
-of $C$. Let $Y$ be the set of the elements of $X$ that are vertices of $C$. Then $|Y|\leq k-1$.
+By {prf:ref}`thm-connectivity-inequalities` we have $\delta(G)\geq k\geq2$. So the connected graph $G$ has no
+vertex of degree $1$ and more than two vertices, and by {prf:ref}`prop-tree-leaves` it is not a tree. Hence it
+has a cycle. We choose a cycle $C$ that contains as many elements of $X$ as possible. Suppose that there is an
+$x\in X$ that is not a vertex of $C$. Let $Y$ be the set of the elements of $X$ that are vertices of $C$. Then
+$|Y|\leq k-1$.
 
-Suppose first that $C$ has fewer than $k$ vertices. Let $\ell$ be their number. The graph $G$ is $\ell$-connected, and by
-{prf:ref}`cor-fan`(2) there are $\ell$ paths from $x$ to the vertices of $C$, with different ends, that have only $x$ in
-common and only their last vertices in $C$. So every vertex of $C$ is the end of one of these paths. Let $c$ and $c'$ be
-consecutive vertices of $C$. We replace the edge $cc'$ of $C$ by the path from $c$ to $x$ and the path from $x$ to $c'$. This
-gives a cycle that contains $x$ and all the vertices of $C$, which contradicts the choice of $C$.
+Suppose first that $C$ has fewer than $k$ vertices. Let $\ell$ be their number. The graph $G$ is $\ell$-connected, and
+by {prf:ref}`cor-fan`(2) there are $\ell$ paths from $x$ to the vertices of $C$, with different ends, that have
+only $x$ in common and only their last vertices in $C$. So every vertex of $C$ is the end of one of these paths. Let
+$c$ and $c'$ be consecutive vertices of $C$. We replace the edge $cc'$ of $C$ by the path from $c$ to $x$ and the path
+from $x$ to $c'$. This gives a cycle that contains $x$ and all the vertices of $C$, which contradicts the choice of
+$C$.
 
-Suppose now that $C$ has at least $k$ vertices. By {prf:ref}`cor-fan`(2) there are $k$ paths from $x$ to vertices of
-$C$, with different ends, that have only $x$ in common and only their last vertices in $C$. Let $D$ be the set of these last
-vertices. It has $k$ elements. We claim that there are different elements $c$ and $c'$ of $D$ such that one of the two parts
-of $C$ between $c$ and $c'$ has no inner vertex in $Y$. If $Y=\emptyset$, this holds for any two elements of $D$. If
-$Y\neq\emptyset$, we go around $C$ in one direction and assign to each vertex of $C$ the last element of $Y$ that we have
-met, which is the vertex itself if it belongs to $Y$. Since $|D|>|Y|$, two different elements of $D$ are assigned to the same
-$y\in Y$, and the part of $C$ from the first to the second of them has no inner vertex in $Y$. This proves the claim. We
-replace this part of $C$ by the path from $c$ to $x$ and the path from $x$ to $c'$. The result is a cycle that contains $x$
-and all the elements of $Y$. This contradicts the choice of $C$.
+Suppose now that $C$ has at least $k$ vertices. By {prf:ref}`cor-fan`(2) there are $k$ paths from $x$ to vertices
+of $C$, with different ends, that have only $x$ in common and only their last vertices in $C$. Let $D$ be the set of
+these last vertices. It has $k$ elements. We claim that there are different elements $c$ and $c'$ of $D$ such that one
+of the two parts of $C$ between $c$ and $c'$ has no inner vertex in $Y$. If $Y=\emptyset$, this holds for any two
+elements of $D$. If $Y\neq\emptyset$, we go around $C$ in one direction and assign to each vertex of $C$ the last
+element of $Y$ that we have met, which is the vertex itself if it belongs to $Y$. Since $|D|>|Y|$, two different
+elements of $D$ are assigned to the same $y\in Y$, and the part of $C$ from the first to the second of them has no
+inner vertex in $Y$. This proves the claim. We replace this part of $C$ by the path from $c$ to $x$ and the path from
+$x$ to $c'$. The result is a cycle that contains $x$ and all the elements of $Y$. This contradicts the choice of $C$.
 
-For the last assertion let $G$ be a complete bipartite graph whose classes have $k$ and $k+1$ elements. It is $k$-connected
-by {prf:ref}`thm-connectivity-inequalities`. A cycle passes alternately through the two classes, so it contains at most
-$k$ vertices of each class. Hence no cycle contains all $k+1$ elements of the larger class.
+For the last assertion let $G$ be a complete bipartite graph whose classes have $k$ and $k+1$ elements. It is
+$k$-connected by {prf:ref}`thm-connectivity-inequalities`. A cycle passes alternately through the two classes, so
+it contains at most $k$ vertices of each class. Hence no cycle contains all $k+1$ elements of the larger class.
 :::
 
 :::{prf:theorem} $2$-connected graphs
@@ -482,43 +488,45 @@ For a graph $G$ with at least three vertices the following are equivalent.
 1. $G$ is $2$-connected.
 1. For any two vertices of $G$ there is a cycle that contains both of them.
 1. $G$ has no isolated vertex, and for any two edges of $G$ there is a cycle that has both of them as edges.
-1. There are subgraphs $G_0,\dots,G_m$ of $G$ with $G_m=G$ such that $G_0$ consists of the vertices and edges of a cycle,
-   and for $1\leq i\leq m$ the graph $G_i$ arises from $G_{i-1}$ by adding the vertices and the edges of a path of positive
-   length whose ends are two different vertices of $G_{i-1}$ and whose inner vertices and edges do not belong to $G_{i-1}$.
+1. There are subgraphs $G_0,\dots,G_m$ of $G$ with $G_m=G$ such that $G_0$ consists of the vertices and edges of a
+   cycle, and for $1\leq i\leq m$ the graph $G_i$ arises from $G_{i-1}$ by adding the vertices and the edges of a path
+   of positive length whose ends are two different vertices of $G_{i-1}$ and whose inner vertices and edges do not
+   belong to $G_{i-1}$.
 :::
 
 :::{prf:proof}
 (1) implies (2) by {prf:ref}`thm-cycles-through-vertices` for $k=2$.
 
-(2) implies (1). Two different vertices on a cycle are joined, and they are still joined if we remove another vertex of $G$.
-So $G$ is connected, and $G-x$ is connected for every vertex $x$.
+(2) implies (1). Two different vertices on a cycle are joined, and they are still joined if we remove another vertex
+of $G$. So $G$ is connected, and $G-x$ is connected for every vertex $x$.
 
-(1) implies (3). Since $G$ is connected and has at least three vertices, it has no isolated vertex and at least two edges. So
-it suffices to consider two different edges $e=ab$ and $f=cd$. By {prf:ref}`cor-fan`(1) there are two disjoint paths
-from $\{a,b\}$ to $\{c,d\}$. We may assume that the first one, $P$, goes from $a$ to $c$, and the second one, $Q$, from $b$
-to $d$. Since $P$ contains neither $b$ nor $d$, and $Q$ contains neither $a$ nor $c$, neither $e$ nor $f$ is an edge of $P$ or
-of $Q$. If $P$ and $Q$ both had length $0$, we would have $e=f$. So we obtain a cycle from $P$, $f$, the reverse of $Q$, and
-$e$.
+(1) implies (3). Since $G$ is connected and has at least three vertices, it has no isolated vertex and at least two
+edges. So it suffices to consider two different edges $e=ab$ and $f=cd$. By {prf:ref}`cor-fan`(1) there are two
+disjoint paths from $\{a,b\}$ to $\{c,d\}$. We may assume that the first one, $P$, goes from $a$ to $c$, and the
+second one, $Q$, from $b$ to $d$. Since $P$ contains neither $b$ nor $d$, and $Q$ contains neither $a$ nor $c$,
+neither $e$ nor $f$ is an edge of $P$ or of $Q$. If $P$ and $Q$ both had length $0$, we would have $e=f$. So we obtain
+a cycle from $P$, $f$, the reverse of $Q$, and $e$.
 
-(3) implies (2). Let $a$ and $b$ be different vertices. They are not isolated. So there are an edge $e$ at $a$ and an edge $f$
-at $b$. If $e\neq f$, a cycle with the edges $e$ and $f$ contains $a$ and $b$. If $e=f=ab$, let $c$ be a third vertex. There is
-an edge at $c$, and a cycle that has this edge and the edge $ab$ contains $a$ and $b$.
+(3) implies (2). Let $a$ and $b$ be different vertices. They are not isolated. So there are an edge $e$ at $a$ and an
+edge $f$ at $b$. If $e\neq f$, a cycle with the edges $e$ and $f$ contains $a$ and $b$. If $e=f=ab$, let $c$ be a
+third vertex. There is an edge at $c$, and a cycle that has this edge and the edge $ab$ contains $a$ and $b$.
 
 (1) implies (4). As in the proof of {prf:ref}`thm-cycles-through-vertices` the graph $G$ has a cycle. So there are
-subgraphs $G_0,\dots,G_m$ with the properties in (4) except perhaps $G_m=G$. We choose them such that $H=G_m$ has as many edges
-as possible. If $v$ and $w$ are vertices of $H$ and $vw$ is an edge of $G$, then $vw$ is an edge of $H$, since otherwise we
-could add the path $(v,w)$. So if $H\neq G$, then $V(H)\neq V(G)$. Since $G$ is connected, there is an edge $vw$ of $G$ with
-$v\in V(H)$ and $w\notin V(H)$. The graph $G-v$ is connected. So it has a path from $w$ to an element of
-$V(H)\setminus\{v\}$, and we end it at its first vertex in $V(H)$. If we add $v$ at the beginning, we obtain a path whose ends
-are two different vertices of $H$ and whose inner vertices and edges do not belong to $H$. So we could add it to $H$, a
-contradiction.
+subgraphs $G_0,\dots,G_m$ with the properties in (4) except perhaps $G_m=G$. We choose them such that $H=G_m$ has as
+many edges as possible. If $v$ and $w$ are vertices of $H$ and $vw$ is an edge of $G$, then $vw$ is an edge of $H$,
+since otherwise we could add the path $(v,w)$. So if $H\neq G$, then $V(H)\neq V(G)$. Since $G$ is connected, there is
+an edge $vw$ of $G$ with $v\in V(H)$ and $w\notin V(H)$. The graph $G-v$ is connected. So it has a path from $w$ to an
+element of $V(H)\setminus\{v\}$, and we end it at its first vertex in $V(H)$. If we add $v$ at the beginning, we
+obtain a path whose ends are two different vertices of $H$ and whose inner vertices and edges do not belong to $H$. So
+we could add it to $H$, a contradiction.
 
-(4) implies (1). The vertices and edges of a cycle form a $2$-connected graph, because the other vertices of the cycle form a
-path if we remove one. Let $H$ be a $2$-connected graph, and let $H'$ arise from $H$ by adding a path $P$ from $u$ to $w$ as in
-(4). Then $H'$ is connected. Let $x$ be a vertex of $H'$. If $x$ is an inner vertex of $P$, the graph $H$ is connected, and the
-vertices of $P$ other than $x$ form two paths, one of which contains $u$ and the other one $w$. If $x$ is not an inner vertex of
-$P$, the graph $H-x$ is connected, and the vertices of $P$ other than $x$ form a path that contains $u$ or $w$. In both cases
-$H'-x$ is connected by {prf:ref}`prop-connected-union`. So $H'$ is $2$-connected. By induction $G$ is $2$-connected.
+(4) implies (1). The vertices and edges of a cycle form a $2$-connected graph, because the other vertices of the cycle
+form a path if we remove one. Let $H$ be a $2$-connected graph, and let $H'$ arise from $H$ by adding a path $P$ from
+$u$ to $w$ as in (4). Then $H'$ is connected. Let $x$ be a vertex of $H'$. If $x$ is an inner vertex of $P$, the graph
+$H$ is connected, and the vertices of $P$ other than $x$ form two paths, one of which contains $u$ and the other one
+$w$. If $x$ is not an inner vertex of $P$, the graph $H-x$ is connected, and the vertices of $P$ other than $x$ form a
+path that contains $u$ or $w$. In both cases $H'-x$ is connected by {prf:ref}`prop-connected-union`. So $H'$ is
+$2$-connected. By induction $G$ is $2$-connected.
 :::
 
 :::{prf:proposition} Harary graphs
@@ -529,40 +537,43 @@ $\lceil kn/2\rceil$. The least number of edges of a $1$-connected graph with $n\
 :::
 
 :::{prf:proof}
-For $k=1$ the assertion follows from {prf:ref}`cor-connected-number-of-edges`, and the trees with $n$ vertices have
-$n-1$ edges. Let $k\geq2$. If $G$ is $k$-connected, then $\delta(G)\geq k$ by
-{prf:ref}`thm-connectivity-inequalities`, and $2|E(G)|\geq kn$ by {prf:ref}`thm-degree-sum`. It remains to construct a
-$k$-connected graph with $n$ vertices and $\lceil kn/2\rceil$ edges. Let $r\geq1$ be the integer with $k=2r$ or $k=2r+1$. The
-vertices are the elements of $\mathbb{Z}/n\mathbb{Z}$, which we imagine on a circle. Let $G_0$ be the graph in which $i$ is
-adjacent to $i\pm1,\dots,i\pm r$ for every $i$. Since $2r\leq k<n$, these are $2r$ different elements, and $G_0$ has $rn$ edges.
+For $k=1$ the assertion follows from {prf:ref}`cor-connected-number-of-edges`, and the trees with $n$ vertices
+have $n-1$ edges. Let $k\geq2$. If $G$ is $k$-connected, then $\delta(G)\geq k$ by
+{prf:ref}`thm-connectivity-inequalities`, and $2|E(G)|\geq kn$ by {prf:ref}`thm-degree-sum`. It remains to
+construct a $k$-connected graph with $n$ vertices and $\lceil kn/2\rceil$ edges. Let $r\geq1$ be the integer with
+$k=2r$ or $k=2r+1$. The vertices are the elements of $\mathbb{Z}/n\mathbb{Z}$, which we imagine on a circle. Let $G_0$
+be the graph in which $i$ is adjacent to $i\pm1,\dots,i\pm r$ for every $i$. Since $2r\leq k<n$, these are $2r$
+different elements, and $G_0$ has $rn$ edges.
 
-*Separating sets of $G_0$.* Let $S$ be a set of vertices, and let $a$ and $b$ be different vertices outside $S$. There are
-two arcs of the circle from $a$ to $b$. Suppose that one of them does not contain $r$ consecutive elements of $S$. We go from
-$a$ to $b$ along this arc and omit the elements of $S$. Each step leads from a vertex to another one at a distance of at most
-$r$ on the circle, and so to an adjacent one. Hence $a$ and $b$ are joined in $G_0-S$. So if $S$ separates $a$ from $b$, then
-both arcs contain $r$ consecutive elements of $S$, and $|S|\geq2r$.
+*Separating sets of $G_0$.* Let $S$ be a set of vertices, and let $a$ and $b$ be different vertices outside $S$.
+There are two arcs of the circle from $a$ to $b$. Suppose that one of them does not contain $r$ consecutive elements
+of $S$. We go from $a$ to $b$ along this arc and omit the elements of $S$. Each step leads from a vertex to another
+one at a distance of at most $r$ on the circle, and so to an adjacent one. Hence $a$ and $b$ are joined in $G_0-S$. So
+if $S$ separates $a$ from $b$, then both arcs contain $r$ consecutive elements of $S$, and $|S|\geq2r$.
 
 *Even $k$.* Let $k=2r$. Then $G_0$ has $kn/2$ edges, and it is $k$-connected by what we have just shown.
 
-*Odd $k$.* Let $k=2r+1$, and let $m=\lfloor n/2\rfloor$. We add edges to $G_0$. If $n=2m$, we add the edges between $i$ and
-$i+m$ for all $i$. These are $m$ edges, and the new graph $G$ has $rn+n/2=kn/2$ edges. If $n=2m+1$, we add the edges between $i$
-and $i+m$ for $i=0,1,\dots,m$. These are $m+1$ edges, and every element of $\mathbb{Z}/n\mathbb{Z}$ is an end of at least one of
-them. The new graph $G$ has $rn+(n+1)/2=(kn+1)/2=\lceil kn/2\rceil$ edges. Since $n\geq2r+2$, we have $m>r$, so that the new
-edges do not belong to $G_0$. In both cases every vertex $i$ is an end of a new edge whose other end is $i+m$ or $i+n-m$.
+*Odd $k$.* Let $k=2r+1$, and let $m=\lfloor n/2\rfloor$. We add edges to $G_0$. If $n=2m$, we add the edges
+between $i$ and $i+m$ for all $i$. These are $m$ edges, and the new graph $G$ has $rn+n/2=kn/2$ edges. If $n=2m+1$, we
+add the edges between $i$ and $i+m$ for $i=0,1,\dots,m$. These are $m+1$ edges, and every element of
+$\mathbb{Z}/n\mathbb{Z}$ is an end of at least one of them. The new graph $G$ has
+$rn+(n+1)/2=(kn+1)/2=\lceil kn/2\rceil$ edges. Since $n\geq2r+2$, we have $m>r$, so that the new edges do not belong
+to $G_0$. In both cases every vertex $i$ is an end of a new edge whose other end is $i+m$ or $i+n-m$.
 
-Let $S$ be a set of fewer than $k$ vertices, that is, $|S|\leq2r$. If $G_0-S$ is connected, then so is $G-S$. Otherwise $S$
-separates two vertices $a$ and $b$ in $G_0$. So each of the two arcs from $a$ to $b$ contains $r$ consecutive elements of $S$,
-and $S$ has no other elements. Hence the vertices outside $S$ form two nonempty arcs $I$ and $J$, and between them there are on
-both sides $r$ elements of $S$. Each of $I$ and $J$ is connected in $G_0-S$, because $r\geq1$. Let $s=|I|\leq|J|$. Then
-$2s\leq n-2r$, and so $s\leq m-r$. Numbering the vertices anew along the circle we may write
+Let $S$ be a set of fewer than $k$ vertices, that is, $|S|\leq2r$. If $G_0-S$ is connected, then so is $G-S$.
+Otherwise $S$ separates two vertices $a$ and $b$ in $G_0$. So each of the two arcs from $a$ to $b$ contains $r$
+consecutive elements of $S$, and $S$ has no other elements. Hence the vertices outside $S$ form two nonempty arcs $I$
+and $J$, and between them there are on both sides $r$ elements of $S$. Each of $I$ and $J$ is connected in $G_0-S$,
+because $r\geq1$. Let $s=|I|\leq|J|$. Then $2s\leq n-2r$, and so $s\leq m-r$. Numbering the vertices anew along the
+circle we may write
 
 $$
 I=\{c,c+1,\dots,c+s-1\},\qquad J=\{c+s+r,\dots,c+n-r-1\}.
 $$
 
-Let $i=c+t$ be an element of $I$, where $0\leq t\leq s-1\leq m-r-1$. It is an end of a new edge whose other end is $c+t+m'$
-with $m'=m$ or $m'=n-m$. Here $t+m'\geq m\geq s+r$ and $t+m'\leq(m-r-1)+(n-m)=n-r-1$. So the other end belongs to $J$. Hence
-$G-S$ is connected. Since $n>k$, the graph $G$ is $k$-connected.
+Let $i=c+t$ be an element of $I$, where $0\leq t\leq s-1\leq m-r-1$. It is an end of a new edge whose other end is
+$c+t+m'$ with $m'=m$ or $m'=n-m$. Here $t+m'\geq m\geq s+r$ and $t+m'\leq(m-r-1)+(n-m)=n-r-1$. So the other end
+belongs to $J$. Hence $G-S$ is connected. Since $n>k$, the graph $G$ is $k$-connected.
 :::
 
 % history
@@ -590,7 +601,7 @@ known as Harary graphs.
 Most results of this page are formalised in Tau Ceti, by the Tau Ceti contributors, in the folder
 `TauCeti/Combinatorics/SimpleGraph/Connectivity`: cut vertices, blocks, and the block graph in the files
 `CutVertex.lean`, `Block.lean`, and `BlockCut/Forest.lean`, the connectivity in
-`VertexConnectivity.lean`, Menger's theorem in `Menger.lean`, fans in `Fan.lean`, cycles through given
-vertices in `PrescribedCycle.lean` and `CommonCycle.lean`, and the construction of $2$-connected graphs in
-`Ear/Open.lean`. The theorem on paths without common edges is proved in
+`VertexConnectivity.lean`, Menger's theorem in `Menger.lean`, fans in `Fan.lean`, cycles through
+given vertices in `PrescribedCycle.lean` and `CommonCycle.lean`, and the construction of $2$-connected
+graphs in `Ear/Open.lean`. The theorem on paths without common edges is proved in
 `TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean`, also for graphs with multiple edges.

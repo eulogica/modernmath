@@ -141,6 +141,7 @@ stem	primary	secondary	note
 05-combinatorics/66-hamiltonian-graphs	05C45	05C38 05C07	paths and cycles (05C38), conditions on the degrees (05C07)
 05-combinatorics/17-graph-colourings	05C15	05C38	the chromatic number of paths and cycles (05C38)
 05-combinatorics/18-matchings-and-tutte-theorem	05C70	05C38	alternating cycles (05C38)
+05-combinatorics/67-line-graphs	05C76	05C45 05C50	Hamiltonian cycles (05C45), eigenvalues (05C50)
 05-combinatorics/19-turan-theorem	05C35	05C07	a bound for the minimum degree (05C07)
 05-combinatorics/20-andrasfai-erdos-sos-theorem	05C35	05C15	colourings of graphs of large minimum degree (05C15)
 05-combinatorics/21-erdos-stone-theorem	05C35	05C15	the chromatic number and the Turán density (05C15)
