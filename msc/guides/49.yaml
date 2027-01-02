@@ -1,14 +1,16 @@
 # The reading guides of the area 49-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 49-XX:
   title: Calculus of variations and optimal control; optimization
-  topics: the direct method, inequalities, and minimax
+  topics: the Euler–Lagrange equation, the direct method, and minimax
   description: >-
-    Calculus of variations in ModernMath: the direct method, which proves that functionals
-    have minima, variational inequalities, and the minimax theorem.
+    Calculus of variations in ModernMath: the Euler–Lagrange equation, the direct method for
+    the existence of minima, and the minimax theorem.
   about:
     - >-
       The calculus of variations looks for the functions at which a functional, such as an
-      energy or a length, is smallest. The
+      energy or a length, is smallest. If the functional is an integral, such a function
+      satisfies a differential equation, the
+      [Euler–Lagrange equation](49-calculus-of-variations/04-euler-lagrange-equation). The
       [direct method](49-calculus-of-variations/01-direct-method) proves that a minimum exists
       by taking a sequence of functions along which the values of the functional tend to its
       infimum. A minimiser on a convex set satisfies a
@@ -41,13 +43,20 @@
       set-valued analysis.
 49Kxx:
   title: Optimality conditions
-  topics: MSC2020 subjects
+  topics: the Euler–Lagrange equation
   description: >-
-    Optimality conditions: the sub-area 49Kxx of MSC2020 and its subjects.
+    Optimality conditions: the Euler–Lagrange equation of the calculus of variations, with
+    examples, natural boundary conditions, and multipliers for constraints.
   about:
     - >-
-      This sub-area is for the conditions that are satisfied at an optimum, for free problems,
-      for optimal control, and for minimax problems, and the sensitivity of the solutions.
+      A function at which the integral of f(t, u, u′) is smallest satisfies the
+      [Euler–Lagrange equation](49-calculus-of-variations/04-euler-lagrange-equation), a
+      differential equation of the second order. The page has the shortest curves, the
+      surfaces of revolution of least area, and the greatest area under a graph of given
+      length as examples.
+    - >-
+      This sub-area is also for the conditions that are satisfied at an optimum in optimal
+      control and in minimax problems, and for the sensitivity of the solutions.
 49Lxx:
   title: Hamilton-Jacobi theories
   topics: MSC2020 subjects

@@ -115,6 +115,7 @@ NAMED = {
     "Frattini argument": "the name of a method in group theory; the word after the name also means a proof",
     "Cesàro method": "the name of a method of summability; the word after the name is also one for writings",
     "Cesàro and Abel means": "the names of two kinds of means of a series; the word after the names is also a verb",
+    "Abel method": "the name of a method of summability; the word after the name is also one for writings",
     "Low in the Borel hierarchy": "the adjective, which is also the surname of an author",
     "Bell state": "the name of each of four states of two qubits; the word after the name is also a verb",
     "Werner state": "the name of each member of a family of states of two systems; the word after the name is also a verb",

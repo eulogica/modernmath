@@ -606,6 +606,7 @@ stem	primary	secondary	note
 26-real-functions/23-riemann-integral	26A42	28A25 26A06	comparison with the Lebesgue integral (28A25); one-variable calculus (26A06)
 26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
 26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
+26-real-functions/24-extrema-of-functions-of-several-variables	26B05	26B10 90C46	extrema under constraints by means of the implicit function theorem (26B10); optimality conditions (90C46)
 26-real-functions/10-change-of-variables	26B15	28A75 26B10	the measure of the image of a map (28A75); Jacobians (26B10)
 26-real-functions/16-rademacher-theorem	26B05	26A16 46E35	Lipschitz functions (26A16); weak derivatives and Sobolev spaces (46E35)
 26-real-functions/18-gradients-of-lipschitz-functions	26B05	26A16 46E35	Lipschitz functions (26A16); difference quotients in spaces of integrable functions (46E35)
@@ -676,6 +677,7 @@ stem	primary	secondary	note
 34-ordinary-differential-equations/03-linear-differential-systems	34A30	34A12 15A16	linear systems (34A30) with global solutions for every initial value (34A12); the exponential of a matrix (15A16)
 34-ordinary-differential-equations/04-maximal-solutions	34A12	34A34 34A40	the maximal solution of an initial value problem (34A12) for nonlinear equations (34A34); comparison with scalar equations (34A40)
 34-ordinary-differential-equations/05-dependence-on-initial-values	34A12	37C10	continuity and differentiability of solutions in the initial values and parameters (34A12); flows of vector fields (37C10)
+34-ordinary-differential-equations/11-differential-equations-solved-by-integration	34A05	34A30 34A34	linear equations (34A30); separable and other nonlinear equations of the first order (34A34)
 34-ordinary-differential-equations/06-planar-linear-systems	34C05	34A30	types and phase portraits of planar systems (34C05) for linear equations (34A30)
 34-ordinary-differential-equations/07-lyapunov-stability	34D20	37B25 93D05	stability of solutions (34D20); Lyapunov functions (37B25, 93D05)
 35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
@@ -833,6 +835,7 @@ stem	primary	secondary	note
 40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series
 40-sequences-series-summability/03-p-series	40A05		the p-series and the harmonic series
 40-sequences-series-summability/04-convergence-tests-for-series	40A05	26A06	one-variable calculus (26A06)
+40-sequences-series-summability/05-sequences-and-series-of-functions	40A30	26A24 26E05 40A05	derivatives of limits (26A24); real power series (26E05); convergence of series (40A05)
 41-approximations-and-expansions/01-approximation-by-polynomials	41A10	41A36 41A50	approximation by positive operators (41A36); best approximation, Chebyshev systems (41A50)
 41-approximations-and-expansions/02-peak-functions	41A35	28A25 41A10	integrals with respect to a measure (28A25); approximation by polynomials (41A10)
 41-approximations-and-expansions/03-trapezoidal-rule	41A55	65D30 26D15	numerical integration (65D30); inequalities for integrals (26D15)
@@ -1055,6 +1058,7 @@ stem	primary	secondary	note
 49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
 49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
 49-calculus-of-variations/03-minimax-theorem	49J35	52A41 91A05 90C47	convex functions (52A41); games with two players (91A05)
+49-calculus-of-variations/04-euler-lagrange-equation	49K05	49K10 49K21	functions of several variables (49K10); integral constraints and constraints at every point (49K21)
 51-geometry/01-hyperbolic-plane	51M10	30F45	the upper half-plane model and its distance (30F45)
 51-geometry/02-isometries-hyperbolic-plane	51M10	51N30 22F30	the action of PGL(2,R) on the upper half-plane (51N30, 22F30)
 51-geometry/03-geodesics-hyperbolic-plane	51M10	51M09 53C22	lines, parallels, half-planes and reflections (51M09); geodesics (53C22)

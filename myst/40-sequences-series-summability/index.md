@@ -1,5 +1,5 @@
 ---
-description: "Sequences, series, and summability, the area 40-XX of MSC2020: summable families, geometric series, Cauchy's condensation test, the p-series, and convergence tests for series."
+description: "Sequences, series, and summability, the area 40-XX of MSC2020: summable families, geometric series, the p-series, convergence tests, and series of functions."
 ---
 
 (sec-about-sequences-series-summability)=
@@ -13,7 +13,8 @@ in it. Permanent tags assigned in this area begin with U.
 
 * [40Axx Convergence and divergence of infinite limiting processes](https://modernmath.com/msc/40Axx/):
   summable families in commutative topological monoids, geometric series, the
-  $p$-series, and the convergence tests for series of real numbers.
+  $p$-series, the convergence tests for series of real numbers, and sequences and
+  series of functions with their limits, derivatives, and integrals.
 * [40Bxx Multiple sequences and series](https://modernmath.com/msc/40Bxx/).
 * [40Cxx General summability methods](https://modernmath.com/msc/40Cxx/): matrix,
   integral, and function-theoretic methods.

@@ -757,3 +757,63 @@ thm:stability-by-linearisation:
       no eigenvalue is on the imaginary axis. The converse in (1), and (2) with
       eigenvalues on the imaginary axis, were not found.
     checked: 2026-12-29
+
+# 11-differential-equations-solved-by-integration
+
+thm:linear-equation-of-first-order:
+  - decl: [TauCeti.propagator_smul_one_apply_one, TauCeti.propagator_apply_add_integral_eq, TauCeti.eq_propagator_apply_add_integral]
+    source: tauceti
+    match: general
+    note: >-
+      For the integral equation on a compact interval, with integrable a and b. By the first declaration the
+      propagator of x' = a(t)x from s to t is the multiplication by exp(∫ a) over [s, t]. So by the second the
+      formula gives a solution, and by the third it is the only one. For continuous a and b the
+      solutions of the integral equation are those of the differential equation, and one takes a compact
+      interval in I that contains t₀ and t.
+    checked: 2027-01-02
+  - decl: [TauCeti.eq_exp_integral_smul_of_hasDerivWithinAt_smul, TauCeti.hasDerivAt_mul_exp_add_integral_exp_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      For the differential equation itself. The first is the solution for b = 0 on any interval, with a real
+      continuous coefficient and values in a real normed space. The second says that the formula gives a
+      solution if a is a real constant and b is real and continuous on ℝ.
+    checked: 2027-01-02
+
+thm:autonomous-equations-on-the-line:
+  - decl: [TauCeti.exists_isIntegralCurve_tendsto_of_pos, TauCeti.exists_eq_comp_add_of_isIntegralCurve_of_tendsto]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of (1) and (2) in which p and q belong to J. The right-hand side is Lipschitz on [p, q], zero
+      at the ends, and positive between them. Then there is a solution on ℝ with values in (p, q) that is
+      strictly increasing and tends to p and to q, and it is unique up to a translation of the time. The
+      formulas for the time, the other cases, and item (3) are not part of it.
+    checked: 2027-01-02
+
+ex:model-equations-of-first-order:
+  - decl: [TauCeti.eq_exp_smul_of_hasDerivWithinAt_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1): the solutions of v' = c v on a compact interval.
+    checked: 2027-01-02
+
+thm:exact-differential-equations:
+  - decl: [Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric]
+    match: partial
+    note: >-
+      The converse in item (2) without the formula for F: on an open convex set of a normed space, a
+      differentiable one-form whose derivative is symmetric is the derivative of a function. A product of two
+      open intervals is such a set, and the symmetry is ∂₂P = ∂₁Q.
+    checked: 2027-01-02
+
+prop:euler-differential-equation:
+  - decl: [TauCeti.deriv_deriv_comp_exp, TauCeti.sq_mul_deriv_deriv_comp_log]
+    source: tauceti
+    match: partial
+    note: >-
+      The substitution of item (1) for the order n = 2 and real functions: for y(s) = x(eˢ) the second
+      derivative is eˢ x'(eˢ) + e²ˢ x''(eˢ), and conversely t² times the second derivative of y(log t) is
+      y''(log t) - y'(log t). Higher orders and item (2) are not part of it.
+    checked: 2027-01-02

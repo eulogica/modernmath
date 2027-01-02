@@ -13,8 +13,8 @@ in it. Permanent tags assigned in this area begin with Z2.
 
 * [34Axx General theory for ordinary differential equations](https://modernmath.com/msc/34Axx/):
   the Picard–Lindelöf theorem on integral curves of time-dependent vector fields,
-  Grönwall's inequality, linear systems, maximal solutions, and the dependence of the
-  solutions on their initial values.
+  Grönwall's inequality, linear systems, maximal solutions, the dependence of the
+  solutions on their initial values, and equations that are solved by integration.
 * [34Bxx Boundary value problems for ordinary differential equations](https://modernmath.com/msc/34Bxx/):
   linear and nonlinear problems, eigenvalue problems, Sturm–Liouville and Weyl theory,
   Green's functions, and problems on graphs.

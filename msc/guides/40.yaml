@@ -1,10 +1,10 @@
 # The reading guides of the area 40-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 40-XX:
   title: Sequences, series, summability
-  topics: summable families and series
+  topics: summable families, series, and series of functions
   description: >-
-    Sequences and series in ModernMath: summable families in topological monoids, geometric
-    series, the p-series, and convergence tests.
+    Sequences and series in ModernMath: summable families, geometric series, the p-series,
+    convergence tests, and sequences and series of functions.
   about:
     - >-
       A series is a limit of its partial sums. More generally, a
@@ -15,12 +15,17 @@
       which others are compared, and the
       [convergence tests](40-sequences-series-summability/04-convergence-tests-for-series)
       decide from the terms of a series whether it converges.
+    - >-
+      If the terms are functions, the sum is a function too. For
+      [sequences and series of functions](40-sequences-series-summability/05-sequences-and-series-of-functions)
+      one asks whether the limit is continuous, and whether it can be integrated and
+      differentiated term by term.
 40Axx:
   title: Convergence and divergence of infinite limiting processes
-  topics: summable families, the p-series, and convergence tests
+  topics: summable families, the p-series, convergence tests, and series of functions
   description: >-
-    Convergence of series: summable families in topological monoids, geometric series, the
-    p-series, and the tests for series of real numbers.
+    Convergence of series: summable families, geometric series, the p-series, the tests for
+    series of real numbers, and sequences and series of functions.
   about:
     - >-
       A family of elements of a commutative monoid with a topology is
@@ -37,8 +42,15 @@
       Apart from the integral test and some examples, it needs only the limits of
       [sequences of real numbers](26-real-functions/20-sequences-of-real-numbers).
     - >-
-      This sub-area is also for the convergence of integrals, continued fractions, infinite
-      products, and series of functions, and for ideal and statistical convergence.
+      A sequence of functions converges
+      [uniformly](40-sequences-series-summability/05-sequences-and-series-of-functions) if the
+      distance to the limit is small at all points at the same time. Then continuous functions
+      have a continuous limit, and the integral of the limit is the limit of the integrals. A
+      power series converges uniformly on every smaller interval around its centre, and it can
+      be differentiated term by term inside its interval of convergence.
+    - >-
+      This sub-area is also for the convergence of integrals, continued fractions, and infinite
+      products, and for ideal and statistical convergence.
 40Bxx:
   title: Multiple sequences and series
   topics: MSC2020 subjects
