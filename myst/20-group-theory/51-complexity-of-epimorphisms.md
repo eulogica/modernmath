@@ -626,7 +626,8 @@ and only if $q\in P$ and $T^{-1}(a-x(q))$ is integral, which is tested as in (1)
 Let $\psi'$ be a homomorphism, let $\psi=\iota\circ\psi'$, and let $\psi'(x_i)=(y'_i,q'_i)$, so that
 $\psi(x_i)=(Ty'_i+x(\nu(q'_i)),\nu(q'_i))$. The condition $(1,(2,\nu,p))$ holds if and only if $\nu(q'_i)=p_i$ for all $i$; assume this. For
 a word $w$ we have $\psi(w)=\iota(\psi'(w))\in J(P,T,x)$. Since $\iota$ is injective, $\psi(w)=g$ holds for $g\in J(P,T,x)$ if and only if
-$\psi'(w)=\iota^{-1}(g)$, and it fails for $g\notin J(P,T,x)$; the same holds for the inequations with “$\neq$”. Since
+$\psi'(w)=\iota^{-1}(g)$, and it fails for $g\notin J(P,T,x)$. For $g\in J(P,T,x)$ the inequation is equivalent to
+$\psi'(w)\neq\iota^{-1}(g)$. For $g\notin J(P,T,x)$ it holds automatically. Since
 $T(y'+uz)+x=Ty'+x+uTz$, the residues modulo $u$ of $Ty'_j+x(p_j)$ are determined by those of $y'_j$, so $(\omega,R_u(\psi))\in\mathcal{W}$
 if and only if $((1,\omega,u,T,x,\nu,p),R_u(\psi'))\in\mathcal{W}_\iota$. Finally $P_C(y(\psi))=P_{C_\iota}(y(\psi'))$. So $\psi'$ satisfies
 $\mathcal{S}_J$ if and only if the projections are $p$ and $\psi$ satisfies $\mathcal{S}$.
@@ -1033,6 +1034,12 @@ reductions of $\operatorname{msa}$, and by {prf:ref}`thm-krentel-complete`(1) an
 functions are hard for $\mathsf{FP}^{\mathsf{NP}}$.
 :::
 
+The same index reductions work with explicit finite quotient tables and a joint test. Use reduction modulo each of the first
+$n+3$ primes, all at most $(n+3)^2$ by {prf:ref}`cor-kth-prime-bound`. Trial division and writing the individual cyclic tables take polynomial time.
+From the residues compute the representative $r$ modulo their product $M$ in $[0,M-1]$ by the Chinese remainder theorem and
+apply the same test to $r$. This is a fixed polynomial-time predicate with the formula as input. Since $M\geq 2^{n+3}$,
+every accepted representative is positive and less than $M/2$, so its least possible absolute lift is itself.
+
 For a fixed projection to the finite quotient and without conditions the largest rank is found by integral linear algebra and a greedy
 search.
 
@@ -1211,7 +1218,7 @@ $(a,k)^l$ is $kl$ and $(a,0)^l=(la,0)$.
 In $H''$ the commutator subgroup $H''_1$ lies in $\mathcal{O}\times\{0\}$, because $H''/(\mathcal{O}\times\{0\})\cong\mathbb{Z}$ is abelian,
 and it contains $(0,1)(a,0)(0,1)^{-1}(a,0)^{-1}=((\zeta-1)a,0)$ for all $a$. Since $5=\prod_{i=1}^4(1-\zeta^i)$ and
 $1-\zeta^i=(1-\zeta)(1+\zeta+\dots+\zeta^{i-1})$, we have $5\mathcal{O}\subseteq(\zeta-1)\mathcal{O}$. Hence $\mathcal{O}\times\{0\}$ is the
-set of the elements $x$ with $x^l\in H''_1$ for some $l\geq1$: for $(a,0)$ take $l=5$, and for $k\neq0$ no power of $(a,k)$ lies in
+set of the elements $x$ with $x^l\in H''_1$ for some $l\geq1$: for $(a,0)$ take $l=5$, and for $k\neq0$ no positive power of $(a,k)$ lies in
 $\mathcal{O}\times\{0\}$. So every automorphism of $H''$ maps $\mathcal{O}\times\{0\}$ onto itself.
 
 The automorphism $F''(a,k)=(\varepsilon^{j_m}a,k)$ of $H''$ gives $\psi=\Phi^{-1}\circ F''\circ\Phi\circ\theta$ with
@@ -1221,7 +1228,8 @@ automorphism of $H''$, so $F''(a,0)=(f(a),0)$ for an additive bijection $f$ of $
 that $f(\zeta a)=\zeta f(a)$. For $i\leq4$ we have $\Phi(\theta(a_{i,0}))=(\zeta^{i-1},0)$, so
 $\psi(a_{i,0})=\Phi^{-1}(f(\zeta^{i-1}),0)=(f(\zeta^{i-1}),0,1)$. The residue condition says that the coordinates of $f(1)$ are congruent to
 $c_m$ modulo $3^m$, so $A_f\equiv T_m\pmod{3^m}$, and {prf:ref}`thm-lattice-isomorphism-height` gives an entry of absolute value at least
-$\varepsilon^{j_m}/4$ among the first four entries of the vectors $y(\psi)_i$ with $i\leq4$.
+$\varepsilon^{j_m}/4$ among the first four coordinates of one of the blocks of $y(\psi)$ numbered $1,3,5,7$,
+since $a_{i,0}$ is generator $2i-1$.
 :::
 
 % history

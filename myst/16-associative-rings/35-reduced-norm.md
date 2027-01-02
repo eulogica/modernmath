@@ -942,7 +942,9 @@ the computation of the signature of a quadratic form from the characteristic pol
 p. 41, and Proposition 8.40, p. 262 of {cite}`BasuPollackRoy2003`). {prf:ref}`lem-newton-identities` is a form for matrices of Newton's
 formulas between symmetric functions and power sums, which the book of Macdonald attributes to Newton (pp. 23–24 of {cite}`Macdonald1995`).
 
-In 1931 Hasse studied division algebras over $p$-adic fields {cite:p}`Hasse1931`. According to Roquette he extended the valuation $v$ of the
+Hasse studies the valuation and the norm in a division algebra over a $p$-adic field
+(p. 500, note 10, and Sätze 7, 10–13, 22 and 31, pp. 500–511 of {cite}`Hasse1931`).
+According to Roquette he extended the valuation $v$ of the
 centre to a division algebra of dimension $n^2$ by the formula $\tfrac1nv(\operatorname{Nrd}(x))$, just as Hensel had done for commutative
 extensions with the usual norm, and he used this extension to find the structure of these algebras (Section 6.1 of {cite}`Roquette2005`).
 

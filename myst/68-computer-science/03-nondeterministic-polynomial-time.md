@@ -895,7 +895,8 @@ polynomial in $m$.
 
 In 1965 Edmonds contrasted algorithms whose difficulty increases only algebraically with the size of the problem with those of exponential
 order, and observed that many problems seemed to have only algorithms of the second kind {cite:p}`Edmonds1965`, as quoted in (Section 1.6.4,
-p. 28 of {cite}`AroraBarak2009`). In 1971 Cook defined NP-completeness and proved that satisfiability is NP-complete {cite:p}`Cook1971`, (p.
+p. 28 of {cite}`AroraBarak2009`). In 1971 Cook proved that every language in NP reduces in polynomial time to the problem of recognising
+tautologies in disjunctive normal form {cite:p}`Cook1971`, (p.
 62 of {cite}`AroraBarak2009`); his reductions were computations in polynomial time with an oracle for the second set (Exercise 2.14, p. 65
 of {cite}`AroraBarak2009`). Levin defined the notion independently, with the emphasis on search problems, in a paper of 1973 (p. 62 of
 {cite}`AroraBarak2009`).
@@ -908,9 +909,10 @@ p. 88 of {cite}`Karp1972`), defined NP by existential quantification over certif
 with at most three literals in each clause, the clique problem, and the chromatic number problem, in which the number of colours is part of
 the input (Main Theorem, pp. 94–95 of {cite}`Karp1972`).
 
-Pratt showed in 1975 that the prime numbers form a set in NP, by certificates of the kind of {prf:ref}`prop-primality-certificates`: they
-are the proofs in a system with one axiom and two rules, in which every prime number $p$ has a proof of $\lceil4\log_2p\rceil$ lines
-(summary of {cite}`Pratt1975`), (Exercise 2.5, p. 64 of {cite}`AroraBarak2009`). In 1976 Garey, Johnson, and Stockmeyer reduced
+Pratt proved that the primes belong to NP. In his proof system every prime $p$ has a proof of at most
+$\lceil4\log_2p\rceil$ lines (Theorems 1 and 2, pp. 216–217, and p. 219 of {cite}`Pratt1975`). The certificate format and the bounds in
+{prf:ref}`prop-primality-certificates` are proved here. See also (Exercise 2.5, p. 64 of {cite}`AroraBarak2009`).
+In 1976 Garey, Johnson, and Stockmeyer reduced
 satisfiability with at most three literals in each clause to $3$-colourability (Theorem 2.1, p. 248 of {cite}`GareyJohnsonStockmeyer1976`);
 before, only colourability with a number of colours that is part of the input had been known to be NP-complete (p. 247 of
 {cite}`GareyJohnsonStockmeyer1976`). They also reduced $3$-colourability to $3$-colourability of planar graphs (Theorem 2.2, p. 249 of

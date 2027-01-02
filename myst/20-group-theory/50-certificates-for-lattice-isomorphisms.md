@@ -599,7 +599,7 @@ equivariant, and (A) and (B) of {prf:ref}`lem-component-gluing`(2) are the admis
 instance is positive.
 
 *Completeness.* Let $f$ be an isomorphism with $A_f\equiv T\pmod u$, with the restrictions $f_i\colon L_i\to P_i$, which are bijective by
-{prf:ref}`lem-component-gluing`(1). We describe a certificate that the verifier accepts and show that its length is small.
+{prf:ref}`lem-component-gluing`(1). We describe a certificate that the verifier accepts and show that its length is polynomially bounded in $b$.
 
 (C1) By {prf:ref}`thm-maschke` and {prf:ref}`thm-group-algebra-structure`, $Z(\mathbb{Q}Q)$ is a product of fields; let $c_1,\dots,c_h$ be
 the unit elements of the factors. They satisfy (V1) with the maps $\psi_i$ of {prf:ref}`lem-centre-embeddings`(3), $h\leq k\leq m$, and
@@ -608,14 +608,14 @@ $\psi_i(\hat C_l)$ are small by {prf:ref}`lem-centre-embeddings`(3). The bases o
 actions, and the integers $\operatorname{disc}^{\mathrm{reg}}(\Lambda_i)$ are computed in polynomial time from the instance and (C1), so
 their sizes are small ({prf:ref}`lem-polynomial-time-closure`(1)).
 
-(C2) The integral matrices $X$ with $X\rho_{L_i}(q)=\rho_{P_i}(q)X$ form a group with a basis $X_1,\dots,X_w$, $w\leq n_i^2$, computed in
-polynomial time, so with small entries. The polynomial $\det(\sum_ly_lX_l)\in\mathbb{Z}[y_1,\dots,y_w]$ has degree at most $n_i$ in each
+(C2) Put $n_{L_i}=\operatorname{rank}L_i$. The integral matrices $X$ with $X\rho_{L_i}(q)=\rho_{P_i}(q)X$ form a group with a basis $X_1,\dots,X_w$, $w\leq n_{L_i}^2$, computed in
+polynomial time, so with small entries. The polynomial $\det(\sum_ly_lX_l)\in\mathbb{Z}[y_1,\dots,y_w]$ has degree at most $n_{L_i}$ in each
 variable, and it is not zero, since $f_i$ is an integral combination of the $X_l$ with determinant $\pm1$. By
-{prf:ref}`lem-polynomial-vanishing-grid` it does not vanish at some $y\in\{0,\dots,n_i\}^w$; let $F^0_i=\sum_ly_lX_l$. Its entries and
-$D_i\leq n_i!\max(\text{entries})^{n_i}$ are small. Let $g_i=(F^0_i)^{-1}f_i\in B_i^\times$. Then
+{prf:ref}`lem-polynomial-vanishing-grid` it does not vanish at some $y\in\{0,\dots,n_{L_i}\}^w$; let $F^0_i=\sum_ly_lX_l$. Its entries and
+$D_i\leq n_{L_i}!\bigl(\max_{a,b}|(F^0_i)_{ab}|\bigr)^{n_{L_i}}$ are small. Let $g_i=(F^0_i)^{-1}f_i\in B_i^\times$. Then
 $D_ig_i=\pm\operatorname{adj}(F^0_i)f_i\in\Lambda_i$ and $g_i^{-1}=f_i^{-1}F^0_i\in\Lambda_i$, so $g_i$ is a unit of
 $\mathbb{Z}_{(p)}\Lambda_i$ for $p\nmid D_i$. The determinant of $g_i$ as a $\mathbb{Q}$-linear map is $\pm D_i^{-1}$, and it equals
-$\operatorname{N}_{K_i/\mathbb{Q}}(\operatorname{Nrd}g_i)^{c}$ with the integer $c=n_i/(d_is_i)\geq1$
+$\operatorname{N}_{K_i/\mathbb{Q}}(\operatorname{Nrd}g_i)^{c}$ with the integer $c=n_{L_i}/(d_is_i)\geq1$
 ({prf:ref}`prop-reduced-norm-isogeny`(2)); so $D_i^{-1}\leq|\operatorname{N}_{K_i/\mathbb{Q}}(\operatorname{Nrd}g_i)|\leq1$.
 
 (C5, units and balancing) Let the pairs be $(\varepsilon_{iu},\varepsilon_{iu}^{-1})$, $u\in U_e$, with $\varepsilon_{iu}$ as in
@@ -682,7 +682,11 @@ F^0_i\rho(z_{p,i})g_{0,i}-(f_p)_i=F^0_i\rho(z_{p,i}-\eta)g_{0,i}+\bigl(f_i-(f_p)
 $$
 
 maps $L_i$ into $p^{k_p}\mathbb{Z}_{(p)}P_i$, by the computation in the proof of {prf:ref}`lem-component-routes`(2) and since $J_p\geq k_p$.
-So the verifier accepts this certificate, and its length is small.
+So the verifier accepts this certificate, and its length is polynomially bounded in $b$. Indeed,
+$\Pi\leq u m^3 (\prod_i D_i)(\prod_{p\in S}p)^{2n+2}$ by the formula for $J_p$.
+Thus $\log_2\Pi$ and every $\log_2 H_i$ are polynomially bounded, including when $S$ is empty and $H_i=1$.
+There are at most $m$ components, at most $e-1$ unit pairs per component and polynomially many primes, so the individual
+bit bounds give a polynomial total.
 :::
 
 (sec-lattice-isomorphism-detecting-prime)=
@@ -717,7 +721,8 @@ $\det X=1$ is a product $E_{a_1b_1}(t_1)\cdots E_{a_{L_d}b_{L_d}}(t_{L_d})$ with
 :::{prf:proof}
 Left multiplication by $E_{ab}(t)$ adds $t$ times row $b$ to row $a$, and $E_{ab}(t)^{-1}=E_{ab}(-t)$. We show by induction on $d$ that for
 a field $R$ every $X$ with $\det X=1$ is reduced to $1$ by left multiplications by $E_{a_lb_l}(t_l)$ along a fixed sequence of $L_d$
-positions; then $X$ is the product of the inverses in the reversed order. For $d=1$ there is nothing to do. Let $d\geq2$. The first column
+positions; if the successive operations are $U_1,\dots,U_{L_d}$, then $U_{L_d}\cdots U_1X=1$ and
+$X=U_1^{-1}\cdots U_{L_d}^{-1}$. For $d=1$ there is nothing to do. Let $d\geq2$. The first column
 of $X$ is not zero. Step 1, positions $(j,1)$ for $j=2,\dots,d$: if $X_{j1}=0$ for all $j\geq2$, add row $1$ to row $2$; otherwise use
 $t=0$. Now some $X_{j_01}\neq0$ with $j_0\geq2$. Step 2, positions $(1,j)$ for $j=2,\dots,d$: add $(1-X_{11})/X_{j_01}$ times row $j_0$ to
 row $1$, and $0$ times the others; now $X_{11}=1$. Step 3, positions $(j,1)$ for $j=2,\dots,d$: subtract $X_{j1}$ times row $1$ from row
@@ -804,7 +809,7 @@ with a certificate for $x'$, whose size is polynomial in $b$ and $\log p$.
 variables is not zero and has degree at most $D$ ({prf:ref}`lem-circuit-degree-height`(1)), so {prf:ref}`prop-circuit-nonvanishing`(1) gives
 $y'\in\{0,\dots,D\}^k$ with $P_C(A_f,y')\neq0$ and with $y'_j=0$ for every $j$ such that $y_j$ does not occur in $P_C(A_f,\cdot)$, in
 particular if $y_j$ is not a gate of $C$. Let $P'(X)=P_C(X,y')$, let $\delta_C$ be the product of the denominators of the constants of
-$C$, and let $H$ be as in {prf:ref}`lem-circuit-degree-height` with $H\geq s$; $H$ can be chosen small. In this proof a positive number is
+$C$, and let $H$ be as in {prf:ref}`lem-circuit-degree-height` with $H\geq s$; one may take $H=s(\lceil b\rceil+1)$. In this proof a positive number is
 *small* if its logarithm is bounded by a fixed polynomial in $b'$, and an algebraic number is of *exponential size* if it has a size $(A,R)$
 with $\log A$ and $\log R$ bounded by $2^{q_1(b')}$ for a fixed polynomial $q_1$. If $n=0$, then {prf:ref}`prop-circuit-nonvanishing`(2)
 with $z=y'$ and $L=0$ gives the prime. Let $n\geq1$.
@@ -819,7 +824,7 @@ $g_{0,i}=\rho(y_i)$, and $D_iy_i\in\mathcal{O}_{K_i}$, so {prf:ref}`lem-central-
 quaternion algebra, the argument of the completeness part of the proof of {prf:ref}`thm-lattice-isomorphism-np` applies. In both cases
 $mD_ig_{0,i}\in\Lambda_i$.
 
-*A family of isomorphisms.* Let $h=\prod_iH_i$ with $H_i=|(\mathcal{O}_{K_i}/\Pi\mathcal{O}_{K_i})^\times|$, so $\log h$ is small, and let
+*A family of isomorphisms.* Let $h=\prod_iH_i$ with $H_i=|(\mathcal{O}_{K_i}/\Pi\mathcal{O}_{K_i})^\times|$, so $\log_2 h\leq(\sum_i s_i)\log_2\Pi\leq m\log_2\Pi$ is polynomially bounded in $b'$, and let
 $a_{iu}\in\{0,\dots,h-1\}$ with $a_{iu}\equiv-b_{iu}\pmod h$. Let $R$ be the number of pairs $(i,u)$. For $t\in\mathbb{Z}^R$ let
 $g_i(t)=g_{0,i}\rho(\prod_u\varepsilon_{iu}^{a_{iu}+ht_{iu}})$ and $f(t)=\bigoplus_iF^0_ig_i(t)$ on
 $M_{\mathbb{Q}}=\bigoplus_iL_{i,\mathbb{Q}}$. For the vector $t^\natural$ with $ht^\natural_{iu}=-a_{iu}-b_{iu}$ we have $f(t^\natural)=f$.
@@ -836,7 +841,7 @@ an isomorphism of $Q$-lattices with $A_{f(t)}\equiv T\pmod u$, and $(f(t)-f_p)(L
 
 *Small exponents.* Let $W_M$ and $W_N$ be the matrices whose columns are the computed bases of the $L_i$ and of the $P_i$; so
 $A_{f(t)}=W_N\operatorname{diag}_i(F^0_ig_i(t))W_M^{-1}$, and $mW_M^{-1}$ is integral by {prf:ref}`lem-component-gluing`(1). As in the proof
-of {prf:ref}`lem-endomorphism-orders`(2), $\mathbb{C}^{n_i}$ is the direct sum of subspaces $V_{i\sigma}$, one for each embedding $\sigma$
+of {prf:ref}`lem-endomorphism-orders`(2), $\mathbb{C}^{\operatorname{rank}L_i}$ is the direct sum of subspaces $V_{i\sigma}$, one for each embedding $\sigma$
 of $K_i$, with projections $\Pi_{i\sigma}$, on which $\rho(z)$ acts as $\sigma(z)$. So
 $\rho(\prod_u\varepsilon_{iu}^{a_{iu}+ht_{iu}})=\sum_\sigma \alpha_{i\sigma}\chi_{i\sigma}(t)\Pi_{i\sigma}$ with
 $\alpha_{i\sigma}=\prod_u\sigma(\varepsilon_{iu})^{a_{iu}}$ and $\chi_{i\sigma}(t)=\lambda_{i\sigma}^t$, where
@@ -846,7 +851,7 @@ has degree at most $D$, so $\Phi(t)=P'(A_{f(t)})$ is a linear combination of the
 with $\sum e_{i\sigma}\leq D$, that is, of the functions $t\mapsto\mu^t$ for at most $K=(D+1)^m$ vectors $\mu\in(\mathbb{C}^\times)^R$.
 Collect equal vectors $\mu$. Since $\Phi(t^\natural)=P'(A_f)\neq0$, not all coefficients vanish, and {prf:ref}`lem-exponential-sums` gives
 $t^*\in\{0,\dots,K-1\}^R$ with $\Phi(t^*)\neq0$. Let $f^*=f(t^*)$ and $g^*_i=g_i(t^*)$. The exponents $a_{iu}+ht^*_{iu}$ are less than $hK$,
-and $\log(hK)$ is small, since $\log(D+1)\leq s$. By {prf:ref}`lem-balancing-units`(1) and {prf:ref}`lem-central-coefficients`, the unit
+and $\log_2(hK)\leq m(\log_2\Pi+s)$ since $\log_2(D+1)\leq s$. By {prf:ref}`lem-balancing-units`(1) and {prf:ref}`lem-central-coefficients`, the unit
 $\prod_u\varepsilon_{iu}^{a_{iu}+ht^*_{iu}}$ has conjugates of absolute value at most $\exp(RhKe^2\log e)$ and coefficients with the
 denominator $m$. Hence, for a compact $i$, the entries of $g^*_i$ are rational numbers of exponential size; and for a noncompact $i$ the
 element $n_i=\operatorname{Nrd}(g^*_i)=y_i\prod_u\varepsilon_{iu}^{d_i(a_{iu}+ht^*_{iu})}$ satisfies $(mD_i)^{d_i}n_i\in\mathcal{O}_{K_i}$,
@@ -854,7 +859,7 @@ since $mD_ig^*_i\in\Lambda_i$, and its conjugates have exponential size.
 
 If every $i$ is compact, then $A_{f^*}$ is an integral matrix with entries of exponential size, $P'(A_{f^*})\neq0$, and
 {prf:ref}`prop-circuit-nonvanishing`(2) with $z=(A_{f^*},y')$, $L=0$, $N_0$, and $H$ enlarged to an exponential bound with $|z_j|\leq2^H$
-gives a prime $p$ with $\log p$ small; let $f'=f^*$.
+gives a prime $p$ with $\log_2 p$ polynomially bounded in $b'$; let $f'=f^*$.
 
 *The noncompact components over a number field.* Let $I$ be the set of the noncompact $i$, assumed nonempty. For $x=(x_i)_{i\in I}$ with
 $x_i\in B_i$ let $f[x]$ be the map that is $F^0_ig^*_i$ on $L_{i,\mathbb{Q}}$ for $i\notin I$ and $F^0_ix_i$ for $i\in I$, and
@@ -868,7 +873,7 @@ invertible ({prf:ref}`thm-discriminant-embeddings`) and has algebraic integers o
 C_l}\lambda_{c_i}$, hence of $\lambda_{\hat C_l}$, whose matrix in the basis $Q$ is a sum of $|C_l|$ permutation matrices),
 $e_{i\sigma}=\sum_ly_l\otimes w_{l\sigma}$ with $(w_{l\sigma})=Y^{-1}$. Then $B_i\otimes_{\mathbb{Q}}\mathbb{C}=\prod_\sigma
 B_i\otimes_{K_i,\sigma}\mathbb{C}$, the components are central simple of degree $d_i$, and the reduced norm of the $\sigma$-component of
-$1\otimes x$ is $\sigma(\operatorname{Nrd}x)$ ({prf:ref}`prop-reduced-norm-functoriality`). For $\kappa=(\kappa_{i\sigma})$ let $\kappa\star
+$x_i\otimes 1$ is $\sigma(\operatorname{Nrd}x_i)$ ({prf:ref}`prop-reduced-norm-functoriality`). For $\kappa=(\kappa_{i\sigma})$ let $\kappa\star
 x=(\sum_\sigma e_{i\sigma}\kappa_{i\sigma}x_i)_{i\in I}$, whose $\sigma$-components are those of $x$ multiplied by $\kappa_{i\sigma}$, and
 let $\Theta(\kappa,\xi)=\Psi(\kappa\star x(\xi))$; it is a polynomial of degree at most $D$ in $\kappa$ and at most $D$ in $\xi$. Let
 $\nu_{i\sigma}(\xi)=\sigma(\operatorname{Nrd}x_i(\xi))$, a polynomial of degree $d_i$ ({prf:ref}`lem-newton-identities`), and
@@ -888,14 +893,19 @@ $K_i\otimes_{\mathbb{Q}}F'$.
 *Sizes.* By {prf:ref}`lem-algebraic-sizes`(1) and (2): the $w_{l\sigma}$ have small sizes, since $\det Y$ is an algebraic integer with
 conjugates at most $s_i!\,m^{s_i}$; the $\nu_{i\sigma}(\xi^\circ)$ are nonzero algebraic integers of small size; the $\sigma(n_i)$ and hence
 the $\kappa^\circ_{i\sigma}$ have exponential size. So the coordinates of the $x^\circ_i$ in the bases $\lambda_{il}$, and the entries of
-$A_{f[x^\circ]}$, have exponential size; let $(A_0,R_0)$ be a common size. By {prf:ref}`lem-circuit-degree-height`(2), with
+$A_{f[x^\circ]}$, have exponential size; let $(A_0,R_0)$ be a common size.
+Indeed, the integral matrices $x_i(\xi^\circ)$ have entries of polynomial bit length by the grid bound. Each reduced norm at an
+embedding is a product of $d_i$ eigenvalues of such a matrix, by the decomposition over $\mathbb{C}$, so all its conjugates have
+polynomially bounded logarithmic height. Inverting these nonzero norms and $\det Y$ takes place in $E$, of degree at most $e$.
+For the subsequent roots one can retain the denominator of the radicand. The remaining matrix expressions have polynomially
+many terms of polynomially many factors, so multiplying their denominators gives the asserted common bound. By {prf:ref}`lem-circuit-degree-height`(2), with
 $N_s=\delta_C^{2^{s-1}}P_C$, $\alpha=A_0^{2^{s-1}}N_s(A_{f[x^\circ]},y')$ is a nonzero algebraic integer with conjugates of absolute value
 at most $2^{H2^s}(A_0\max(R_0,D))^{2^{s-1}}$, since $N_s$ has integral coefficients, degree at most $2^{s-1}$, and $\|N_s\|\leq2^{H2^s}$,
 and $\operatorname{N}_{F'/\mathbb{Q}}(\alpha)$ is a nonzero integer of exponential size.
 
 *The prime.* Let $N_1$ be the product of $N_0$, $\delta_C$, $A_0$, $\operatorname{N}_{F'/\mathbb{Q}}(\alpha)$, and the elements of $S$. Then
 $\log_2|N_1|$ is less than $2^{q_2(b')}$ for a fixed polynomial $q_2$. By {prf:ref}`cor-prime-avoiding-integer`(2) with $L=2n^2D+n$ there is
-a prime $p\nmid N_1$ with $L<p\leq(2^{q_2(b')}+L+1)^2$; so $\log p$ is small. Let $\mathfrak{P}$, $k_{\mathfrak{P}}$, and
+a prime $p\nmid N_1$ with $L<p\leq(2^{q_2(b')}+L+1)^2$; so $\log_2 p$ is polynomially bounded in $b'$. Let $\mathfrak{P}$, $k_{\mathfrak{P}}$, and
 $\mathcal{O}_{F',(\mathfrak{P})}$ be as in {prf:ref}`lem-algebraic-sizes`(3). Then the coordinates of the $x^\circ_i$ lie in
 $\mathcal{O}_{F',(\mathfrak{P})}$, and $\Psi(x^\circ)$ is a unit of this ring.
 
@@ -1247,8 +1257,8 @@ would have an irreducible factor of degree $j\leq3$ over $\mathbb{F}_3$, whose z
 divide $3^j-1\in\{2,8,26\}$. For $0\neq x\in\mathcal{O}$ let $v(x)$ be the largest $j$ with $x\in3^j\mathcal{O}$; since
 $\mathcal{O}/3\mathcal{O}$ is a field, $v(xy)=v(x)+v(y)$. From $\varepsilon^2=\varepsilon+1$ we get $\varepsilon^4=3\varepsilon+2\equiv-1$
 and $\varepsilon^8=21\varepsilon+13=1+3x_0$ with $x_0=7\varepsilon+4\equiv\varepsilon^2\pmod{3\mathcal{O}}$, so $v(x_0)=0$; and
-$\varepsilon^4-1=3\varepsilon+1\notin3\mathcal{O}$. So $\varepsilon$ has the order $8$ in $(\mathcal{O}/3\mathcal{O})^\times$. If $y=1+3^jx$
-with $j\geq1$ and $v(x)=0$, then $y^3-1=3^{j+1}(x+3^jx^2+3^{2j-1}x^3)$ has $v=j+1$, and for $3\nmid l$, $y^l-1=(y-1)(1+y+\dots+y^{l-1})$
+$\varepsilon^4-1=3\varepsilon+1\notin3\mathcal{O}$. So $\varepsilon$ has the order $8$ in $(\mathcal{O}/3\mathcal{O})^\times$. If $y=1+3^jx\in\mathcal{O}^\times$
+with $j\geq1$ and $v(x)=0$, then $y^3-1=3^{j+1}(x+3^jx^2+3^{2j-1}x^3)$ has $v=j+1$, and for $l\geq1$ with $3\nmid l$, $y^l-1=(y-1)(1+y+\dots+y^{l-1})$
 with the second factor congruent to $l\not\equiv0$ modulo $3\mathcal{O}$, so $v(y^l-1)=j$ for $l\geq1$, and also for $l\leq-1$, since
 $y^l-1=-y^l(y^{-l}-1)$ and $y$ is a unit. By induction on $v_3(l)$, starting from $y=\varepsilon^8$ and $j=1$, we get
 $v(\varepsilon^{8l}-1)=1+v_3(l)$ for every integer $l\neq0$.
