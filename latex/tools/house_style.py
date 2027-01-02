@@ -113,6 +113,9 @@ NAMED = {
     "Low in the Borel hierarchy": "the adjective, which is also the surname of an author",
     "Bell state": "the name of each of four states of two qubits; the word after the name is also a verb",
     "Werner state": "the name of each member of a family of states of two systems; the word after the name is also a verb",
+    "Jacobi method": "the name of an iteration for linear systems; the word after the name is also one for writings",
+    "Gauss--Seidel method": "the name of an iteration for linear systems; the word after the name is also one for writings",
+    "Gauss–Seidel method": "the same, in the MyST version",
 }
 OBJECTS = re.compile(r"\b(?:" + "|".join("\u200b*".join(r"\s+" if c == " " else re.escape(c) for c in n)
                                        for n in NAMED) + ")")

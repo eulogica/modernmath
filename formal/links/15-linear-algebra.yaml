@@ -6273,3 +6273,114 @@ prop:ldl-factorisation:
       In the factorisation of Mathlib for positive definite matrices, the diagonal entries of L are 1, and those of D are
       positive.
     checked: 2027-01-02
+
+# 41-m-matrices
+thm:characterisations-of-m-matrices:
+  - decl: Matrix.spectralRadius_map_lt_one_iff_isUnit_one_sub_and_inv_nonneg
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (a) and (b) for s = 1: for a real matrix B ≥ 0 the spectral radius of B is less than 1 if and only
+      if 1 - B is invertible with a nonnegative inverse. The other conditions are not part of the declaration.
+    checked: 2027-01-02
+  - decl: Matrix.IsLowerTriangular.inv_apply_nonneg
+    source: tauceti
+    match: related
+    note: >-
+      The inverse of a lower triangular matrix over an ordered field is nonnegative if the diagonal entries are nonnegative
+      and the other entries are nonpositive.
+    checked: 2027-01-02
+
+prop:diagonal-of-an-m-matrix:
+  - decl: [Matrix.diag_pos_of_inv_nonneg, Matrix.spectralRadius_map_jacobiMatrix_lt_one_of_inv_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the claim of (1) that the diagonal entries are positive, over an ordered commutative ring. The
+      second is one direction of (2): for an M-matrix the spectral radius of 1 - D⁻¹ A is less than 1. The bound for the
+      diagonal of A⁻¹ and the converse of (2) are not stated there.
+    checked: 2027-01-02
+
+def:splitting-of-a-matrix:
+  - decl: [Matrix.stationaryIterate, Matrix.jacobiMatrix, Matrix.jacobiIterate, Matrix.sorMatrix, Matrix.sorIterate]
+    source: tauceti
+    match: definition
+    note: >-
+      The iteration x ↦ G x + c, and the matrices and iterations of the Jacobi method and of the successive over-relaxation,
+      which for ω = 1 is the Gauss–Seidel method. The matrix of the over-relaxation is (D + ω L)⁻¹((1 - ω) D - ω U), which
+      is the iteration matrix of this page. Splittings themselves are hypotheses of the theorems and not a definition.
+    checked: 2027-01-02
+
+thm:convergence-of-splittings:
+  - decl: [Matrix.forall_exists_tendsto_stationaryIterate_iff, Matrix.tendsto_stationaryIterate,
+      Matrix.isFixedPt_mulVec_add_nonsing_inv_mulVec_iff, Matrix.stationaryIterate_sub_of_isFixedPt]
+    source: tauceti
+    match: partial
+    note: >-
+      The iteration x ↦ G x + c converges for every c and every start if and only if the powers of G tend to 0, which is
+      equivalent to r(G) < 1 for complex matrices. The limit is (1 - G)⁻¹ c, and for a splitting the fixed points are the
+      solutions of A x = b. The last declaration is the formula for the error in (2). The rate of convergence in (2) and the
+      bound (3) are not stated.
+    checked: 2027-01-02
+
+thm:regular-splittings:
+  - decl: [Matrix.spectralRadius_inv_mul_lt_one_iff_of_weakRegular, Matrix.spectralRadius_inv_mul_lt_one_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), and the second is its special case for regular splittings. The formula for the spectral
+      radius in (2) is not stated.
+    checked: 2027-01-02
+
+cor:jacobi-and-gauss-seidel-for-m-matrices:
+  - decl: [Matrix.spectralRadius_map_jacobiMatrix_lt_one_of_inv_nonneg,
+      Matrix.spectralRadius_map_sorMatrix_lt_one_of_inv_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The spectral radius is less than 1 for the Jacobi method and for the successive over-relaxation with 0 < ω ≤ 1. Item
+      (1) and the comparison of the spectral radii are not stated.
+    checked: 2027-01-02
+
+thm:jacobi-and-gauss-seidel-for-dominant-matrices:
+  - decl: [Matrix.tendsto_jacobiIterate_of_sum_row_lt_diag, Matrix.tendsto_sorIterate_one_of_sum_row_lt_diag]
+    source: tauceti
+    match: partial
+    note: >-
+      The convergence of both methods to A⁻¹ b from every start, for a matrix over a normed field that is strictly diagonally
+      dominant by rows. This is the first case of (2).
+    checked: 2027-01-02
+  - decl: [Matrix.exists_norm_jacobiMatrix_mulVec_le_of_sum_row_lt_diag,
+      Matrix.exists_norm_sorMatrix_one_mulVec_le_of_sum_row_lt_diag]
+    source: tauceti
+    match: partial
+    note: >-
+      For such matrices both iteration matrices satisfy ‖G v‖ ≤ q ‖v‖ in the maximum norm with some q < 1. The statements do not
+      give the value of q in (3).
+    checked: 2027-01-02
+
+thm:iterations-for-positive-definite-matrices:
+  - decl: [Matrix.forall_tendsto_sorIterate_iff, Matrix.isTopologicallyNilpotent_sorMatrix_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For a positive definite real or complex matrix A of size at least 1 and a real number ω, the successive over-relaxation
+      converges to A⁻¹ b for every b and every start if and only if 0 < ω < 2. This is one direction of (2), and (4) for
+      such matrices. That convergence implies positive definiteness is not stated.
+    checked: 2027-01-02
+  - decl: [Matrix.isTopologicallyNilpotent_of_posDef_sub_conjTranspose_mul_mul,
+      Matrix.sub_conjTranspose_sorMatrix_mul_mul_sorMatrix]
+    source: tauceti
+    match: partial
+    note: >-
+      If A is positive semidefinite and A - G* A G is positive definite, the powers of G tend to 0. With the formula in the
+      proof of (1) this gives one direction of (1). The second declaration is this formula for the successive
+      over-relaxation.
+    checked: 2027-01-02
+  - decl: Matrix.norm_one_sub_lt_one_of_isTopologicallyNilpotent_sorMatrix
+    source: tauceti
+    match: partial
+    note: >-
+      If all diagonal entries of a matrix over a normed field are different from 0 and the powers of the iteration matrix
+      tend to 0, then |1 - ω| < 1. This is the consequence in (4).
+    checked: 2027-01-02

@@ -276,6 +276,7 @@ stem	primary	secondary	note
 15-linear-algebra/36-singular-value-decomposition	15A18	15A23 65F55	matrix factorisations (15A23); low-rank approximation and singular value decomposition in numerical linear algebra (65F55)
 15-linear-algebra/37-moore-penrose-inverse	15A09	65F20	numerical solutions to overdetermined systems, pseudoinverses (65F20)
 15-linear-algebra/39-lu-factorisation	15A23	65F05 65G50	direct methods for linear systems (65F05); rounding errors (65G50)
+15-linear-algebra/41-m-matrices	15B48	65F10	iterative methods for linear systems (65F10)
 15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
 15-linear-algebra/30-sesquilinear-forms	15A63	11E39	Hermitian forms (11E39)
 15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
