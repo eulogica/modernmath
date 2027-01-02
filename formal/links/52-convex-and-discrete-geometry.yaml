@@ -13,6 +13,13 @@ def:convex-set:
       and the operations, and the space is an additive commutative monoid with
       a scalar action, for which the axioms of a semimodule are not needed.
     checked: 2026-12-25
+  - decl: [convex_iff_pointwise_add_subset, convex_iff_div]
+    match: related
+    note: >-
+      Two other forms of the condition: as + bs ⊆ s for nonnegative a and b with the
+      sum 1, and the condition for all nonnegative a and b with a positive sum,
+      after the division by a + b.
+    checked: 2027-01-02
 
 prop:intersection-convex:
   - decl: [convex_iInter, convex_sInter, convex_univ]
@@ -30,6 +37,12 @@ prop:sum-convex:
       The scalars form a semiring with a partial order, and the space is a
       semimodule over it (a Module on an additive commutative monoid).
     checked: 2026-12-25
+  - decl: [convexAddSubmonoid, convexHullAddMonoidHom]
+    match: related
+    note: >-
+      The convex sets form a monoid with the Minkowski sum, and the convex hull is a
+      homomorphism for this sum.
+    checked: 2027-01-02
 
 def:convex-hull:
   - decl: [convexHull, subset_convexHull, convex_convexHull, convexHull_min]
@@ -40,6 +53,12 @@ def:convex-hull:
       that it contains the set, that it is convex, and that it is contained in
       every convex set that contains the set.
     checked: 2026-12-25
+  - decl: Convexity.convexHull
+    match: related
+    note: >-
+      The convex hull of a subset of a convex space, which need not be a part of a
+      vector space.
+    checked: 2027-01-02
 
 def:convex-combination:
   - decl: [Finset.centerMass, Finset.centerMass_eq_of_sum_1, Convexity.StdSimplex]
@@ -65,6 +84,14 @@ thm:convex-hull-combinations:
       the finite index set is a type of the lowest universe. The second one is
       the implication from right to left for index sets in every universe.
     checked: 2026-12-25
+  - decl: [convexHull_eq, Finset.mem_convexHull', Set.convexHull_eq_range_iConvexComb, Convex.centerMass_mem, Finset.centerMass_id_mem_convexHull, Convex.finsum_mem]
+    match: related
+    note: >-
+      The description by centres of mass, the one for the convex hull of a finite
+      set, and the one by means of the standard simplex. The last three are the
+      implication from right to left for centres of mass and for finitely supported
+      families.
+    checked: 2027-01-02
 
 # 02-caratheodory-radon-helly
 
@@ -102,6 +129,13 @@ thm:caratheodory:
       bound d + 1 in a space of dimension d is not a part of the declarations.
       It follows from Lemma~\ref{lem:affine-independent-card}.
     checked: 2026-12-25
+  - decl: [Caratheodory.mem_convexHull_erase, convexHull_eq_union_convexHull_finite_subsets]
+    match: related
+    note: >-
+      The step of the proof: a point of the convex hull of an affinely dependent
+      finite set is in the convex hull of a smaller set. The second declaration is
+      the union over all finite subsets.
+    checked: 2027-01-02
 
 thm:radon:
   - decl: Convex.radon_partition
@@ -122,6 +156,13 @@ thm:helly-finite:
       with at most finrank + 1 members has a common point, and it needs no
       lower bound for the number of members.
     checked: 2026-12-25
+  - decl: [Convex.helly_theorem', Convex.helly_theorem_set, Convex.helly_theorem_set']
+    match: related
+    note: >-
+      The version in which every subfamily with at most d + 1 members has a common
+      point, with no condition on the number of the sets, and the versions for a
+      finite set of sets.
+    checked: 2027-01-02
 
 thm:helly-compact:
   - decl: Convex.helly_theorem_compact
@@ -130,6 +171,11 @@ thm:helly-compact:
       The space carries a Hausdorff topology that need not be compatible with
       the operations, as on the page.
     checked: 2026-12-25
+  - decl: [Convex.helly_theorem_compact', Convex.helly_theorem_set_compact, Convex.helly_theorem_set_compact']
+    match: related
+    note: >-
+      The corresponding versions for compact sets.
+    checked: 2027-01-02
 
 # 03-convex-functions
 
@@ -173,6 +219,11 @@ thm:jensen-ordered-field:
       group with a partial order that is compatible with the addition and with
       the products by positive scalars.
     checked: 2026-12-25
+  - decl: [ConvexOn.map_add_sum_le, ConcaveOn.map_add_sum_le]
+    match: related
+    note: >-
+      The inequality (1) with one summand written separately.
+    checked: 2027-01-02
 
 thm:jensen-equality:
   - decl: [StrictConvexOn.map_sum_eq_iff, StrictConcaveOn.map_sum_eq_iff]
@@ -187,6 +238,13 @@ thm:jensen-equality:
       The weights are only assumed to be nonnegative, and the condition is
       required for the points whose weights are not 0.
     checked: 2026-12-25
+  - decl: [StrictConvexOn.map_sum_lt, StrictConcaveOn.lt_map_sum, StrictConvexOn.eq_of_le_map_sum, StrictConcaveOn.eq_of_map_sum_eq, StrictConvexOn.map_sum_eq_iff_of_pos, StrictConvexOn.map_sum_eq_iff_of_nonneg, StrictConvexOn.map_sum_lt_iff_of_pos', StrictConvexOn.map_sum_lt_iff_of_nonneg', StrictConcaveOn.lt_map_sum_iff_of_pos', StrictConcaveOn.lt_map_sum_iff_of_nonneg']
+    match: related
+    note: >-
+      The strict inequality if two of the points are different, the equality of all
+      points if the inequality is not strict, and further forms of the two criteria,
+      with pairs of points or with the weighted mean.
+    checked: 2027-01-02
 
 thm:convex-maximum-principle:
   - decl: [ConvexOn.exists_ge_of_mem_convexHull,
@@ -195,6 +253,13 @@ thm:convex-maximum-principle:
     note: >-
       The two declarations are (1) and (2). The order of the values is total.
     checked: 2026-12-25
+  - decl: [ConvexOn.exists_ge_of_centerMass, ConcaveOn.exists_le_of_centerMass, ConvexOn.le_max_of_mem_segment, ConcaveOn.min_le_of_mem_segment, StrictConvexOn.lt_on_openSegment, StrictConcaveOn.lt_on_openSegment]
+    match: related
+    note: >-
+      The principle for centres of mass and for segments, and the strict inequality
+      for strictly convex and strictly concave functions at the inner points of a
+      segment.
+    checked: 2027-01-02
 
 prop:convex-on-interval:
   - decl: [ConvexOn.le_max_of_mem_Icc, ConcaveOn.min_le_of_mem_Icc]
@@ -216,6 +281,11 @@ def:convex-space:
       and the property IsStrictOrderedRing, which includes 0 <= 1 and that the ring
       is not zero.
     checked: 2026-12-27
+  - decl: [Convexity.Icc, Convexity.Ioo, Convexity.Ico, Convexity.Icc_symm, Convexity.Ioo_symm]
+    match: related
+    note: >-
+      The closed, open, and half-open segments between two points of a convex space.
+    checked: 2027-01-02
 
 prop:rules-for-convex-combinations:
   - decl: [Convexity.StdSimplex.map_id, Convexity.StdSimplex.map_comp, Convexity.StdSimplex.map_single, Convexity.StdSimplex.map_sConvexComb, Convexity.StdSimplex.iConvexComb_single, Convexity.sConvexComb_sConvexComb, Convexity.StdSimplex.affineMapMk, Convexity.StdSimplex.affineMapMk_apply, Convexity.StdSimplex.affineMapMk_single, Convexity.StdSimplex.affineMap_ext, Convexity.IsAffineMap.map_iConvexComb, Convexity.IsAffineMap.id, Convexity.IsAffineMap.comp, Convexity.ConvexSpace.subtype, Convexity.isAffineMap_subtypeVal, Convexity.IsConvexSet.image, Convexity.IsConvexSet.preimage, Convexity.iConvexComb_assoc, Convexity.convexCombPair_one, Convexity.convexCombPair_zero, Convexity.convexCombPair_same, Convexity.convexCombPair_symm, Convexity.convexCombPair_convexCombPair_assoc_left, Convexity.convexCombPair_convexCombPair_assoc_right, Convexity.iConvexComb_comm, Convexity.IsConvexCombComm.instSelf, Convexity.isAffineMap_convexCombPair, Convexity.IsConvexSet.convexCombPair_mem, Convexity.IsConvexSet.of_convexCombPair_mem]
@@ -615,6 +685,13 @@ def:strongly-convex-function:
     note: >-
       For a real normed space and a parameter of any sign.
     checked: 2026-12-29
+  - decl: [StrongConcaveOn, StrongConvexOn.mono, StrongConvexOn.strictConvexOn]
+    match: related
+    note: >-
+      The corresponding notion for concave functions; a strongly convex function is
+      strongly convex with every smaller parameter, and it is strictly convex if the
+      parameter is positive.
+    checked: 2027-01-02
 
 thm:criteria-for-strong-convexity:
   - decl: strongConvexOn_iff_convex
@@ -630,6 +707,11 @@ thm:criteria-for-strong-convexity:
       strong convexity, and (4), mostly in normed spaces. The converse implications
       in (2) and (3) are not in this list.
     checked: 2026-12-29
+  - decl: strongConcaveOn_iff_convex
+    match: related
+    note: >-
+      The version of (1) for strongly concave functions.
+    checked: 2027-01-02
 
 thm:minimiser-of-a-strongly-convex-function:
   - decl: [StrongConvexOn.existsUnique_isMinOn, StrongConvexOn.mul_norm_sub_sq_le_sub_of_isMinOn]
@@ -639,6 +721,23 @@ thm:minimiser-of-a-strongly-convex-function:
       For a function on a complete convex subset of a real normed space. The
       convergence of minimising sequences follows from the inequality.
     checked: 2026-12-29
+
+def:uniformly-convex-function:
+  - decl: [UniformConvexOn, UniformConcaveOn]
+    match: definition
+    note: >-
+      With a modulus with values in ℝ that need not be positive, for convex and for
+      concave functions.
+    checked: 2027-01-02
+
+prop:uniformly-convex-functions:
+  - decl: [UniformConvexOn.strictConvexOn, UniformConvexOn.mono, UniformConvexOn.add, UniformConvexOn.convexOn, UniformConcaveOn.strictConcaveOn, UniformConcaveOn.mono, UniformConcaveOn.add, UniformConcaveOn.concaveOn]
+    match: partial
+    note: >-
+      Item (1), and the sum in (2), for convex and for concave functions. The
+      criterion with midpoints (3) and the growth of the largest modulus (4) were
+      not found in Mathlib at this commit.
+    checked: 2027-01-02
 
 lem:descent-lemma:
   - decl: TauCeti.le_add_inner_add_of_lipschitzWith
@@ -678,6 +777,12 @@ prop:operations-on-convex-functions:
       whole space. Since sf(x/s) is positively homogeneous, this gives (5) in that
       case.
     checked: 2026-12-29
+  - decl: [ConvexOn.comp_linearMap, ConcaveOn.comp_linearMap, ConcaveOn.comp_affineMap, ConcaveOn.inf, StrictConvexOn.sup, StrictConcaveOn.inf, ConvexOn.translate_left, ConvexOn.translate_right]
+    match: related
+    note: >-
+      The composition with linear maps and translations, and the versions of (1) and
+      (2) for concave and for strictly convex functions.
+    checked: 2027-01-02
 
 thm:convex-functions-are-locally-lipschitz:
   - decl: [ConvexOn.lipschitzOnWith_of_abs_le, ConvexOn.continuousOn_tfae, ConvexOn.locallyLipschitzOn]
@@ -1221,4 +1326,125 @@ thm:suprema-of-affine-minorants:
     note: >-
       The implication from (a) to (b), and the last assertion, if the convex set is closed; the supremum is that of the functions on the set. For the last assertion the whole space is assumed to be
       hereditarily Lindelöf. The last two declarations are the version with the real parts of complex linear forms and the version for functions on the whole space.
+    checked: 2027-01-02
+
+# 25-quasiconvex-functions-and-sions-minimax-theorem
+def:quasiconvex-function:
+  - decl: [QuasiconvexOn, QuasiconcaveOn, QuasilinearOn]
+    match: definition
+    note: >-
+      The sets {x ∈ s : f(x) ≤ r} are convex for all r. The scalars form a semiring
+      with a partial order, and the values lie in a set with a relation ≤.
+    checked: 2027-01-02
+
+prop:descriptions-of-quasiconvex-functions:
+  - decl: [quasiconvexOn_iff_le_max, quasiconcaveOn_iff_min_le, quasilinearOn_iff_mem_uIcc, QuasiconvexOn.convex_lt, QuasiconvexOn.isPreconnected_preimage_subtype]
+    match: partial
+    note: >-
+      The first three are (1) and (3), together with the convexity of the domain.
+      Then follow one implication in (2) and (5) for the sets {f ≤ c}. Item (4) and
+      the other implication in (2) are not in this list.
+    checked: 2027-01-02
+
+prop:operations-on-quasiconvex-functions:
+  - decl: [QuasiconvexOn.sup, QuasiconvexOn.monotone_comp, QuasiconvexOn.antitone_comp, Convex.quasiconvexOn_restrict, ConvexOn.quasiconvexOn, ConcaveOn.quasiconcaveOn, MonotoneOn.quasilinearOn, AntitoneOn.quasilinearOn]
+    match: partial
+    note: >-
+      Item (1) for two functions, (2), the restriction in (3), (4), and (5). The
+      suprema of infinite families, the composition with affine maps, and (6) were
+      not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+thm:quasiconvex-functions-on-an-interval:
+  - decl: quasilinearOn_iff_monotoneOn_or_antitoneOn
+    match: partial
+    note: >-
+      Item (1), for a function on a convex subset of the ordered field. Item (2) was
+      not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+lem:sion-finitely-many-points:
+  - decl: [Sion.exists_lt_iInf_of_lt_iInf_of_sup, Sion.exists_lt_iInf_of_lt_iInf_of_finite]
+    match: partial
+    note: >-
+      The case of two points, and the case of a finite set of points. The theorems
+      give a point of Y, and they do not say that it is a convex combination of the
+      given points.
+    checked: 2027-01-02
+
+thm:sion-minimax:
+  - decl: [Sion.minimax', Sion.minimax, Sion.exists_isSaddlePointOn', Sion.exists_saddlePointOn', isSaddlePointOn_value]
+    match: same
+    note: >-
+      The first one is the equality of the two values in a complete and densely
+      ordered linear order, and the second one is the version for any dense linear
+      order in which the suprema and infima exist. The next two are the saddle point
+      for a compact set Y. The last one is the value at a saddle point. That the
+      minima are attained is not part of the first two; it follows from the
+      semicontinuity and the compactness of X.
+    checked: 2027-01-02
+  - decl: [Sion.DMCompletion.exists_isSaddlePointOn, Sion.exists_isSaddlePointOn]
+    match: related
+    note: >-
+      The saddle point for functions with values in a linear order with a continuous
+      order embedding into a complete and densely ordered one, and for real
+      functions.
+    checked: 2027-01-02
+
+# 26-convex-spaces-with-a-metric
+def:compatible-metric-on-a-convex-space:
+  - decl: Convexity.IsConvexDist
+    match: definition
+    note: >-
+      The inequality is required for two families that are given by one element of
+      the standard simplex on X × X.
+    checked: 2027-01-02
+
+prop:compatible-metrics-for-two-points:
+  - decl: Convexity.dist_convexCombPair_convexCombPair_le
+    match: partial
+    note: >-
+      The inequality for convex combinations of two pairs of points in a space with
+      a compatible metric. It contains the condition of the page, which is the case
+      in which the two second points are equal. That the condition is sufficient was
+      not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+prop:distances-of-convex-combinations:
+  - decl: [Convexity.dist_convexCombPair_convexCombPair, Convexity.dist_convexCombPair_left, Convexity.dist_convexCombPair_right, Convexity.dist_left_convexCombPair, Convexity.dist_right_convexCombPair, Convexity.dist_iConvexComb_left_le, Convexity.dist_iConvexComb_right_le]
+    match: partial
+    note: >-
+      The items (1) and (2), without the convexity of the balls.
+    checked: 2027-01-02
+  - decl: [Convexity.continuous_convexCombPair, Convexity.continuous_convexCombPair_of_isBounded, Convexity.continuous_convexCombPair']
+    match: partial
+    note: >-
+      The items (3) and (4). The last one is (4) for a bounded space.
+    checked: 2027-01-02
+
+thm:embedding-of-convex-spaces-with-a-metric:
+  - decl: Convexity.IsConvexDist.subtype
+    match: partial
+    note: >-
+      A convex subset of a convex space with a compatible metric has this property
+      too. Together with an instance without a name for the affine spaces of normed
+      spaces this is the implication from (b) to (a). The embedding was not found in
+      Mathlib at this commit.
+    checked: 2027-01-02
+
+# 27-unit-distance-embeddings-of-graphs
+def:unit-distance-embedding:
+  - decl: SimpleGraph.UnitDistEmbedding
+    match: definition
+    note: >-
+      The embedding into any metric space. The dimension of a graph was not found in
+      Mathlib at this commit.
+    checked: 2027-01-02
+
+prop:unit-distance-embeddings-of-subgraphs:
+  - decl: [SimpleGraph.UnitDistEmbedding.copy, SimpleGraph.UnitDistEmbedding.embed, SimpleGraph.UnitDistEmbedding.iso]
+    match: partial
+    note: >-
+      The composition with an injective homomorphism, with an embedding of graphs,
+      and with an isomorphism. The statements on the dimension are not there.
     checked: 2027-01-02

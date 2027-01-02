@@ -50,7 +50,7 @@ convex cone is also used without the requirement $0\in C$. The word pointed is u
 
 \begin{proposition}[Operations on convex cones]\label{prop:operations-on-convex-cones}
 \uses{def:convex-cone, def:convex-set}
-\origin{\cite[Theorem~2.5, p.~13, and Theorem~2.6, p.~14]{Rockafellar1970} (for items (1) and (2), $V=\mathbb{R}^n$, and cones that may omit $0$)}
+\otherhypotheses{\cite[Theorem~2.5, p.~13, and Theorem~2.6, p.~14]{Rockafellar1970} for items (1) and (2), $V=\mathbb{R}^n$, and cones that may omit $0$}
 \begin{enumerate}
 \item A subset $C$ of $V$ is a convex cone if and only if it is nonempty and convex and $ax\in C$ for all $x\in C$ and all $a\ge0$ in $K$.
 \item The intersection of a family of convex cones in $V$ is a convex cone.
@@ -76,8 +76,8 @@ conical combinations of elements of $S$ is the \emph{conical hull} $\operatornam
 
 \begin{proposition}[Properties of the conical hull]\label{prop:conical-hull}
 \uses{def:conical-hull, def:convex-set}
-\origin{\cite[Corollaries~2.6.1 to~2.6.3, p.~14, and Theorem~2.7, p.~15]{Rockafellar1970} (for items (1), (3), and (4) and $V=\mathbb{R}^n$);
-  \cite[p.~4, and Lemma~3.10, p.~123]{AliprantisTourky2007} (for items (3) and (4) and $K=\mathbb{R}$)}
+\otherhypotheses{\cite[Corollaries~2.6.1 to~2.6.3, p.~14, and Theorem~2.7, p.~15]{Rockafellar1970} for items (1), (3), and (4) and $V=\mathbb{R}^n$;
+  \cite[p.~4, and Lemma~3.10, p.~123]{AliprantisTourky2007} for items (3) and (4) and $K=\mathbb{R}$}
 Let $S$ be a subset of $V$.
 \begin{enumerate}
 \item The set $\operatorname{cone}(S)$ is the smallest convex cone in $V$ that contains $S$.
@@ -122,7 +122,7 @@ For example, let $S$ be the closed unit ball of a real normed space $E$. The con
 
 \begin{proposition}[Convex cones and orders]\label{prop:convex-cones-and-orders}
 \uses{def:convex-cone, def:ordered-vector-space}
-\origin{\cite[pp.~3--4, and Lemma~1.6, p.~5]{AliprantisTourky2007} (for $K=\mathbb{R}$; item (3) in the equivalent form with the upper bound of one element in $C$)}
+\otherhypotheses{\cite[pp.~3--4, and Lemma~1.6, p.~5]{AliprantisTourky2007} for $K=\mathbb{R}$, with item (3) in the equivalent form with the upper bound of one element in $C$}
 \begin{enumerate}
 \item Let $C$ be a salient convex cone in $V$. Write $x\le_Cy$ if $y-x\in C$. With the relation $\le_C$ the vector space $V$ is an ordered vector space, and $C=\{x\in V:0\le_Cx\}$.
 \item Let $\le$ be a partial order with which $V$ is an ordered vector space. Then $V_+=\{x\in V:x\ge0\}$ is a salient convex cone, and $\le$ is the relation $\le_{V_+}$.
@@ -152,7 +152,7 @@ The \emph{lineality space} of a convex cone $C$ is the set $\operatorname{lin}(C
 
 \begin{proposition}[Properties of the lineality space]\label{prop:lineality-space}
 \uses{def:lineality-space}
-\origin{\cite[Theorem~2.7, p.~15]{Rockafellar1970} (for item (1) and $V=\mathbb{R}^n$)}
+\otherhypotheses{\cite[Theorem~2.7, p.~15]{Rockafellar1970} for item (1) and $V=\mathbb{R}^n$}
 Let $C$ be a convex cone in $V$.
 \begin{enumerate}
 \item The set $\operatorname{lin}(C)$ is a linear subspace of $V$, and it contains every linear subspace that is contained in $C$.
@@ -196,7 +196,7 @@ For (1) and (2) the elements of $S^*$ are the linear forms that are nonnegative 
 
 \begin{proposition}[Rules for dual cones]\label{prop:rules-for-dual-cones}
 \uses{def:dual-cone, def:conical-hull}
-\origin{\cite[Theorem~2.13(1) and~(2), p.~71, and Corollary~2.14, p.~72]{AliprantisTourky2007} (for item (5), the last assertion of item (4), and $K=\mathbb{R}$)}
+\otherhypotheses{\cite[Theorem~2.13(1) and~(2), p.~71, and Corollary~2.14, p.~72]{AliprantisTourky2007} for item (5), the last assertion of item (4), and $K=\mathbb{R}$}
 Let $\langle\cdot,\cdot\rangle\colon V\times W\to K$ be a pairing.
 \begin{enumerate}
 \item For $S\subseteq V$ the set $S^*$ is a convex cone in $W$. If $S\subseteq T\subseteq V$, then $T^*\subseteq S^*$. For a family $(S_i)_{i\in I}$ of subsets of $V$ we have
@@ -252,7 +252,7 @@ Cauchy--Schwarz inequality (Proposition~\ref{prop:cauchy-schwarz}) the norm of t
 
 \begin{theorem}[Separation from a closed convex cone]\label{thm:separation-from-a-closed-convex-cone}
 \uses{def:convex-cone, def:locally-convex-space, def:topological-dual}
-\origin{\cite[proof of Theorem~2.13(3), p.~71]{AliprantisTourky2007} and \cite[Theorem~2.3.2, p.~24]{GartnerMatousek2009} (both for a single point; the second for Hilbert spaces)}
+\otherhypotheses{\cite[proof of Theorem~2.13(3), p.~71]{AliprantisTourky2007} for a single point; \cite[Theorem~2.3.2, p.~24]{GartnerMatousek2009} for a single point and Hilbert spaces}
 Let $E$ be a real locally convex space, $C$ a closed convex cone in $E$, and $L$ a nonempty compact convex subset of $E$ with $L\cap C=\emptyset$. There is a continuous linear form $f$ on $E$ with $f(x)\ge0$ for all
 $x\in C$ and $f(y)<0$ for all $y\in L$.
 \end{theorem}
@@ -265,7 +265,8 @@ If $f(x)<0$ for some $x\in C$, then $ax\in C$ and $f(ax)=af(x)\le\beta$ for $a=\
 
 \begin{theorem}[Bipolar theorem for cones]\label{thm:bipolar-theorem-for-cones}
 \uses{def:dual-cone, def:conical-hull, def:locally-convex-space, def:dual-pair}
-\origin{\cite[Theorem~14.1, p.~121]{Rockafellar1970} (for closed convex cones in $\mathbb{R}^n$); \cite[Theorem~2.13(3), p.~71]{AliprantisTourky2007} (for convex cones and weak topologies)}
+\origin{\cite[Theorem~2.13(3), p.~71]{AliprantisTourky2007} (for convex cones and weak topologies)}
+\otherhypotheses{\cite[Theorem~14.1, p.~121]{Rockafellar1970} for closed convex cones in $\mathbb{R}^n$}
 Let $E$ be a real locally convex space, with the pairing of $E$ and $E^*$.
 \begin{enumerate}
 \item For every $S\subseteq E$ the set $S^{**}$ is the closure of $\operatorname{cone}(S)$ in $E$.
@@ -321,8 +322,7 @@ $A^{\mathsf T}y\ge0$. This is Farkas's lemma (Theorem~\ref{thm:farkas-lemma}). I
 
 \begin{theorem}[M. Riesz extension theorem]\label{thm:riesz-extension-theorem}
 \uses{def:convex-cone}
-\earliest{\cite[Corollary~2.3, p.~8]{Namioka1957} (for salient $C$; the hypothesis is the equivalent one that every element of $C$ has an upper bound in $U$, if $C$ is generating)}
-\origin{\cite[Theorem~1.36, p.~34]{AliprantisTourky2007} (for salient $C$; the hypothesis says that every element of $V$ has an upper bound in $U$)}
+\otherhypotheses{\cite[Corollary~2.3, p.~8]{Namioka1957} for salient $C$, where the hypothesis is the equivalent one that every element of $C$ has an upper bound in $U$, if $C$ is generating; \cite[Theorem~1.36, p.~34]{AliprantisTourky2007} for salient $C$, where the hypothesis says that every element of $V$ has an upper bound in $U$}
 Let $V$ be a real vector space, $C$ a convex cone in $V$, and $U$ a linear subspace of $V$ with $U+C=V$. Let $g$ be a linear form on $U$ with $g(x)\ge0$ for all $x\in U\cap C$. Then there is a linear form $f$ on $V$ with $f(x)=g(x)$ for
 all $x\in U$ and $f(x)\ge0$ for all $x\in C$.
 \end{theorem}
@@ -346,8 +346,7 @@ If $C$ is salient, then the hypothesis $U+C=V$ says that every element of the or
 
 \begin{corollary}[Extension from a subspace with an interior point of the cone]\label{cor:extension-from-a-subspace-with-an-interior-point}
 \uses{def:convex-cone, def:topological-vector-space, def:dual-cone, def:interior-closure}
-\earliest{\cite[Corollary~2.4, p.~8]{Namioka1957} (for salient $C$, without a topology and without the continuity)}
-\origin{\cite[Chapter~V, Corollary~2 of Theorem~5.4, pp.~227--228]{Schaefer1966} (for salient $C$ and a continuous form on $U$)}
+\otherhypotheses{\cite[Corollary~2.4, p.~8]{Namioka1957} for salient $C$, without a topology and without the continuity; \cite[Chapter~V, Corollary~2 of Theorem~5.4, pp.~227--228]{Schaefer1966} for salient $C$ and a continuous form on $U$}
 Let $E$ be a real topological vector space, $C$ a convex cone in $E$, and $U$ a linear subspace of $E$ that contains an interior point of $C$. Let $g$ be a linear form on $U$ with $g(x)\ge0$ for all $x\in U\cap C$. Then there is a continuous
 linear form $f$ on $E$ that extends $g$ and is nonnegative on $C$. In particular $g$ is continuous.
 \end{corollary}

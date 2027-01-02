@@ -22,9 +22,9 @@ in it. Permanent tags assigned in this area begin with R.
   divergence theorem.
 * [26Cxx Polynomials, rational functions in real analysis](https://modernmath.com/msc/26Cxx/):
   analytic properties, and the location of zeros.
-* [26Dxx Inequalities in real analysis](https://modernmath.com/msc/26Dxx/): inequalities
-  for trigonometric functions, polynomials, derivatives, integral operators, sums,
-  series, and integrals.
+* [26Dxx Inequalities in real analysis](https://modernmath.com/msc/26Dxx/): Jensen's
+  inequality for integrals. The sub-area is also for inequalities for trigonometric
+  functions, polynomials, derivatives, integral operators, sums, and series.
 * [26Exx Miscellaneous topics in real functions](https://modernmath.com/msc/26Exx/):
   real-analytic functions on tori, smooth and set-valued functions, calculus in infinite dimensions,
   non-Archimedean, nonstandard, and constructive analysis, means, and time scales.

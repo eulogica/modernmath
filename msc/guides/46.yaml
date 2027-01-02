@@ -485,14 +485,19 @@
       physics, and biology.
 46Sxx:
   title: Other (nonclassical) types of functional analysis
-  topics: MSC2020 subjects
+  topics: functional analysis over fields with an absolute value
   description: >-
-    Other (nonclassical) types of functional analysis: the sub-area 46Sxx of MSC2020 and its
-    subjects.
+    Nonclassical functional analysis: gauges of sets in vector spaces over a field with an
+    absolute value, for example over the p-adic numbers.
   about:
     - >-
-      This sub-area is for other types of functional analysis: quaternionic, non-Archimedean,
-      nonstandard, constructive, and fuzzy functional analysis, and analysis on superspaces.
+      The Minkowski functional of a set in a real vector space uses the multiples of the set by
+      positive numbers. Over a field with an absolute value one uses the multiples by all scalars,
+      and the result is the [gauge](46-functional-analysis/177-gauges-over-fields-with-an-absolute-value)
+      of the set.
+    - >-
+      This sub-area is also for quaternionic, nonstandard, constructive, and fuzzy functional
+      analysis, and analysis on superspaces.
 46Txx:
   title: Nonlinear functional analysis
   topics: MSC2020 subjects

@@ -299,7 +299,7 @@ states this theorem, with a condition that needs no linear structure in the plac
 4.2, p. 175 of {cite}`Sion1958`). Nikaidô used Brouwer's fixed point theorem (see also [](#sec-brouwer-fixed-point-theorem)) to obtain
 saddle points under the weaker condition of von Neumann's proof, for functions that are continuous in each variable. Sion's theorem of 1958
 unites the two directions: it proves the equation of {prf:ref}`thm-minimax` if the convexity is required only of the sets on which the
-function is at least, or at most, a given number (Theorem 3.4, p. 174 of {cite}`Sion1958`).
+function is at least, or at most, a given number (Theorem 3.4, p. 174 of {cite}`Sion1958`). It is {prf:ref}`thm-sion-minimax`.
 
 % formalisation-note
 

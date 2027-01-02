@@ -27,7 +27,8 @@ in it. Permanent tags assigned in this area begin with V.
 * [51Fxx Metric geometry](https://modernmath.com/msc/51Fxx/): absolute planes and
   spaces, reflection groups, congruence and orthogonality, orthogonal and unitary
   groups, and the Lipschitz and coarse geometry of metric spaces.
-* [51Gxx Ordered geometries (ordered incidence structures, etc.)](https://modernmath.com/msc/51Gxx/).
+* [51Gxx Ordered geometries (ordered incidence structures, etc.)](https://modernmath.com/msc/51Gxx/):
+  betweenness and the sides of an affine subspace, with Pasch's axiom.
 * [51Hxx Topological geometry](https://modernmath.com/msc/51Hxx/): topological incidence
   structures, and geometries on manifolds with a differentiable or an algebraic
   structure.
@@ -38,8 +39,8 @@ in it. Permanent tags assigned in this area begin with V.
 * [51Lxx Geometric order structures](https://modernmath.com/msc/51Lxx/): curves and
   surfaces described by the number of their points on lines or other figures.
 * [51Mxx Real and complex geometry](https://modernmath.com/msc/51Mxx/): Euclidean affine
-  spaces, triangles, circles and spheres, triangle centres, and inversion; the
-  hyperbolic plane with its isometries, lines, triangles, and disc model; hyperbolic
+  spaces, triangles, circles and spheres, triangle centres, inversion, and the volumes of
+  simplices; the hyperbolic plane with its isometries, lines, triangles, and disc model; hyperbolic
   space; and convex polygons, Dirichlet domains, and Poincaré's polygon theorem.
 * [51Nxx Analytic and descriptive geometry](https://modernmath.com/msc/51Nxx/): affine
   spaces with their maps and subspaces, barycentric coordinates, midpoints and centroids,

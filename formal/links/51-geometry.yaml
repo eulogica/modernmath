@@ -2267,6 +2267,13 @@ prop:closed-and-open-simplices:
       face. The open simplex is there the intrinsic interior of the convex hull, and by
       the last theorem it consists of the affine combinations with positive weights.
     checked: 2026-12-27
+  - decl: [AffineBasis.convexHull_eq_nonneg_coord, AffineIndependent.convexHull_inter]
+    match: related
+    note: >-
+      The convex hull of an affine basis consists of the points with nonnegative
+      barycentric coordinates, and the convex hulls of two subsets of an affinely
+      independent set intersect in the convex hull of their intersection.
+    checked: 2027-01-02
 
 def:midpoint-and-centroid:
   - decl: [midpoint, Finset.centroid]
@@ -2414,3 +2421,244 @@ thm:projective-completion-of-an-affine-space:
       The affine structure, arbitrary affine spaces and hyperplanes, item (2) on
       subspaces, and item (3) on the affine group are not there.
     checked: 2026-12-27
+
+# 23-betweenness-and-sides-of-subspaces
+def:betweenness:
+  - decl: [affineSegment, Wbtw, Sbtw]
+    match: definition
+    note: >-
+      The segment is the image of the interval [0, 1] under the affine map t ↦ p +
+      t(q − p). The other two are the weak and the strict relation, with the point
+      between the other two as the second argument. The scalars form a ring with a
+      partial order.
+    checked: 2027-01-02
+
+prop:rules-for-betweenness:
+  - decl: [wbtw_iff_of_le, Wbtw.map, Function.Injective.wbtw_map_iff, Function.Injective.sbtw_map_iff, wbtw_comm, sbtw_comm, sbtw_iff_mem_image_Ioo_and_ne]
+    match: partial
+    note: >-
+      The items (1), for p ≤ q, (2), and (3).
+    checked: 2027-01-02
+  - decl: [wbtw_rotate_iff, wbtw_swap_left_iff, wbtw_swap_right_iff, Wbtw.trans_left, Wbtw.trans_right, Wbtw.trans_sbtw_left, Wbtw.trans_sbtw_right, Wbtw.trans_left_right, Wbtw.trans_right_left]
+    match: partial
+    note: >-
+      The items (4) and (5). The first three say that two of the three points are
+      equal if two of the three relations of betweenness hold. The others are the
+      rules of (5) and their mirror images.
+    checked: 2027-01-02
+  - decl: [Wbtw.trans_expand_left, Wbtw.trans_expand_right, Sbtw.trans_expand_left, Sbtw.trans_expand_right]
+    match: partial
+    note: >-
+      Item (6): if y is between x and q, x is between p and y, and x ≠ y, then x and
+      y are between p and q. The strict versions assume that both relations
+      are strict.
+    checked: 2027-01-02
+  - decl: [wbtw_midpoint, sbtw_midpoint_of_ne, wbtw_pointReflection, sbtw_pointReflection_of_ne]
+    match: partial
+    note: >-
+      Item (7).
+    checked: 2027-01-02
+
+prop:collinear-points-and-betweenness:
+  - decl: [Collinear.wbtw_or_wbtw_or_wbtw, Wbtw.collinear, AffineIndependent.not_wbtw_of_injective, wbtw_iff_sameRay_vsub, wbtw_total_of_sameRay_vsub_left]
+    match: same
+    note: >-
+      The first three are (1), and the last two are (2) and (3).
+    checked: 2027-01-02
+
+def:points-in-order:
+  - decl: [List.Wbtw, List.Sbtw, List.sbtw_iff_triplewise_and_ne_pair]
+    match: definition
+    note: >-
+      The two relations for a list of points. List.Sbtw says that the list is weakly
+      in order and that its members are pairwise different. The empty list is also
+      in order.
+    checked: 2027-01-02
+
+thm:points-in-order-on-a-line:
+  - decl: [List.exists_map_eq_of_sorted_iff_wbtw, List.exists_map_eq_of_sorted_nonempty_iff_wbtw, List.exists_map_eq_of_sorted_iff_sbtw, List.exists_map_eq_of_sorted_nonempty_iff_sbtw, List.SortedLE.wbtw, List.SortedLT.sbtw]
+    match: partial
+    note: >-
+      The items (1) and (2), for lists. The versions with nonempty lists have the
+      first and the last point as p and q. The numbering of a set of points on a
+      line in (3) was not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+prop:crossing-segments-in-a-triangle:
+  - decl: sbtw_of_sbtw_of_sbtw_of_mem_affineSpan_pair
+    match: partial
+    note: >-
+      If a point is on the two lines, it is strictly between a and x, and by
+      symmetry also between b and y. That the two lines have a common point is not a
+      part of the theorem.
+    checked: 2027-01-02
+
+def:sides-of-an-affine-subspace:
+  - decl: [AffineSubspace.WSameSide, AffineSubspace.SSameSide, AffineSubspace.WOppSide, AffineSubspace.SOppSide]
+    match: definition
+    note: >-
+      The two weak relations and the two strict relations. The scalars form a
+      commutative ring with a partial order.
+    checked: 2027-01-02
+
+prop:description-of-sides:
+  - decl: [AffineSubspace.wSameSide_iff_exists_left, AffineSubspace.sSameSide_iff_exists_left, AffineSubspace.wOppSide_iff_exists_left, AffineSubspace.sOppSide_iff_exists_left, AffineSubspace.setOfPred_wSameSide_eq_image2, AffineSubspace.setOfPred_sSameSide_eq_image2, AffineSubspace.setOfPred_wOppSide_eq_image2, AffineSubspace.setOfPred_sOppSide_eq_image2]
+    match: partial
+    note: >-
+      Item (3). The first four fix one of the two points of the subspace, and the
+      last four describe the sets of all points y as sets of sums. The description
+      in the quotient space, (1) and (2), is not there.
+    checked: 2027-01-02
+  - decl: [AffineSubspace.wSameSide_and_wOppSide_iff, AffineSubspace.SSameSide.not_sOppSide, Function.Injective.wSameSide_map_iff, Function.Injective.sSameSide_map_iff, Function.Injective.wOppSide_map_iff, Function.Injective.sOppSide_map_iff]
+    match: partial
+    note: >-
+      The items (4) and (5).
+    checked: 2027-01-02
+  - decl: [AffineSubspace.isConnected_setOfPred_wSameSide, AffineSubspace.isConnected_setOfPred_sSameSide, AffineSubspace.isConnected_setOfPred_wOppSide, AffineSubspace.isConnected_setOfPred_sOppSide]
+    match: partial
+    note: >-
+      The last statement in (6), for real normed spaces. The convexity of the four
+      sets is not in this list.
+    checked: 2027-01-02
+
+thm:sides-of-an-affine-subspace:
+  - decl: [AffineSubspace.SSameSide.trans, AffineSubspace.SOppSide.trans, AffineSubspace.SSameSide.trans_sOppSide, AffineSubspace.SOppSide.trans_sSameSide, AffineSubspace.sSameSide_comm, AffineSubspace.sSameSide_self_iff, AffineSubspace.WSameSide.trans]
+    match: partial
+    note: >-
+      The items (1) and (2), without the description of the sides by the rays of the
+      quotient space. The last one is the transitivity of the weak relation if the
+      point in the middle is not in the subspace. The items (3) and (4) on the
+      number of the sides were not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+prop:opposite-sides-and-betweenness:
+  - decl: [AffineSubspace.wOppSide_iff_exists_wbtw, AffineSubspace.SOppSide.exists_sbtw, Sbtw.sOppSide_of_notMem_of_mem, AffineSubspace.sSameSide_lineMap_left, AffineSubspace.sOppSide_lineMap_left]
+    match: partial
+    note: >-
+      The five declarations are (1), one implication in (2), (3), which contains the
+      other implication in (2), and the two statements in (4). That there is at most
+      one point in (2) is not a part of them.
+    checked: 2027-01-02
+
+prop:sides-of-the-faces-of-a-simplex:
+  - decl: [Affine.Simplex.sSameSide_affineSpan_faceOpposite_iff, Affine.Simplex.sOppSide_affineSpan_faceOpposite_iff, Affine.Simplex.wSameSide_affineSpan_faceOpposite_iff, Affine.Simplex.wOppSide_affineSpan_faceOpposite_iff]
+    match: partial
+    note: >-
+      Item (1). The first two compare the signs of the two weights. The last
+      statement in (1), on the points of the hyperplane, is contained in the third
+      one for x = y.
+    checked: 2027-01-02
+  - decl: [Affine.Simplex.sSameSide_affineSpan_faceOpposite_point_left_iff, Affine.Simplex.sSameSide_affineSpan_faceOpposite_point_right_iff, Affine.Simplex.wSameSide_affineSpan_faceOpposite_point_left_iff, Affine.Simplex.wSameSide_affineSpan_faceOpposite_point_right_iff]
+    match: partial
+    note: >-
+      The case of (1) in which one of the points is the opposite vertex. With the
+      description of the closed and of the open simplex by the weights this gives
+      (2).
+    checked: 2027-01-02
+  - decl: [Affine.Simplex.closedInterior_eq_affineSegment, Affine.Simplex.mem_closedInterior_iff_wbtw, Affine.Simplex.interior_eq_image_Ioo, Affine.Simplex.mem_interior_iff_sbtw, Affine.Simplex.closedInterior_face_eq_affineSegment, Affine.Simplex.mem_closedInterior_face_iff_wbtw, Affine.Simplex.mem_interior_face_iff_sbtw]
+    match: partial
+    note: >-
+      Item (3), for a simplex with two vertices and for the faces with two vertices
+      of any simplex.
+    checked: 2027-01-02
+
+def:polygon:
+  - decl: [Polygon, Polygon.edgePath, Polygon.edgeSet, Polygon.boundary, Polygon.HasNondegenerateEdges, Polygon.HasNondegenerateVertices]
+    match: definition
+    note: >-
+      The vertices are numbered by Fin n with the addition modulo n. The edges are
+      given as paths and as segments.
+    checked: 2027-01-02
+
+prop:nondegenerate-polygons:
+  - decl: [Polygon.HasNondegenerateEdges.two_le, Polygon.HasNondegenerateVertices.hasNondegenerateEdges, Polygon.HasNondegenerateVertices.three_le, Affine.Triangle.toPolygon_hasNondegenerateVertices, Polygon.toTriangle]
+    match: partial
+    note: >-
+      The items (1) and (2), and the first statement in (3): a triangle has
+      nondegenerate vertices as a polygon, and a polygon with three nondegenerate
+      vertices gives a triangle. The boundary of a triangle and (4) are not in this
+      list.
+    checked: 2027-01-02
+
+# 24-volumes-of-simplices-and-tangent-spheres
+def:volume-of-a-simplex:
+  - decl: [Affine.Simplex.volume, Affine.Simplex.height, Affine.Simplex.volume_eq_one, Affine.Simplex.volume_eq_dist, Affine.Simplex.volume_eq_volume_real_closedInterior]
+    match: definition
+    note: >-
+      The volume is defined by recursion, with the height of the first vertex and
+      the opposite face. By the last theorem it is the Lebesgue measure of the
+      closed simplex if the simplex spans the space.
+    checked: 2027-01-02
+
+thm:volume-of-a-simplex:
+  - decl: [Affine.Simplex.volume_pos, Affine.Simplex.volume_eq, Affine.Simplex.volume_eq_euclideanHausdorffMeasure_real_closedInterior, Affine.Simplex.volume_eq_volume_real_closedInterior, Affine.Simplex.volume_map, Affine.Simplex.volume_restrict]
+    match: partial
+    note: >-
+      The volume is positive, and then follow (2) and (3). The last two say that an
+      affine isometry does not change the volume, and that the volume is the same in
+      every subspace that contains the simplex; this is a part of (4). The
+      determinant in (1) was not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+thm:area-of-a-triangle:
+  - decl: [Affine.Triangle.volume_eq_height_mul, Affine.Triangle.volume_eq_mul_sin, Affine.Triangle.volume_eq_sqrt_mul_sub_mul_sub_mul_sub]
+    match: same
+    note: >-
+      The two equations in (1), and (2).
+    checked: 2027-01-02
+  - decl: [Affine.Triangle.volume_sq_eq_mul_sub_mul_sub_mul_sub, EuclideanGeometry.mul_sin_eq_sqrt_mul_sub_mul_sub_mul_sub]
+    match: related
+    note: >-
+      The square of Heron's formula, and the formula for three points that may be
+      collinear, with ab sin γ / 2 in the place of the area.
+    checked: 2027-01-02
+
+prop:distances-from-the-facets:
+  - decl: [Affine.Simplex.signedInfDist_affineCombination, Affine.Simplex.sum_inv_height_sq_smul_vsub_eq_zero, Affine.Simplex.inv_height_lt_sum_inv_height]
+    match: partial
+    note: >-
+      The first theorem is (1). The second one is the first equation in (2), with
+      the vector from the foot of the altitude to the vertex in the place of a
+      multiple of the unit vector. The third one is the first inequality in (3). The
+      statements with the volumes of the facets follow from the formula for the
+      volume and are not in this list.
+    checked: 2027-01-02
+
+thm:spheres-tangent-to-the-facets:
+  - decl: [Affine.Simplex.ExcenterExists, Affine.Simplex.excenterWeights, Affine.Simplex.excenter, Affine.Simplex.exradius, Affine.Simplex.exradius_eq_abs_inv_sum, Affine.Simplex.exists_forall_dist_eq_iff_exists_excenterExists_and_eq_excenter, Affine.Simplex.exists_forall_signedInfDist_eq_iff_excenterExists_and_eq_excenter, Affine.Simplex.ExcenterExists.excenter_eq_excenter_iff]
+    match: partial
+    note: >-
+      Item (1). The signs are given by the set of the indices with the sign −1, and
+      the sum of the signed reciprocals of the heights only has to be different from
+      0. So a set and its complement give the same point, and the radius is the
+      absolute value.
+    checked: 2027-01-02
+  - decl: [Affine.Simplex.exsphere, Affine.Simplex.insphere, Affine.Simplex.ExcenterExists.isTangentAt_touchpoint, Affine.Simplex.ExcenterExists.isTangentAt_exsphere_iff_eq_touchpoint, Affine.Simplex.isTangentAt_insphere_touchpoint]
+    match: partial
+    note: >-
+      Item (2), by means of the notion of a tangent space of a sphere at a point.
+    checked: 2027-01-02
+  - decl: [Affine.Simplex.exists_forall_signedInfDist_eq_iff_eq_incenter, Affine.Simplex.incenter_mem_interior, Affine.Simplex.inradius_eq_abs_inv_sum, Affine.Simplex.excenterExists_singleton, Affine.Simplex.sign_excenterWeights_singleton_neg, Affine.Simplex.sign_excenterWeights_singleton_pos]
+    match: partial
+    note: >-
+      The first three give (3): the incentre is the only point of the affine span
+      with equal signed distances from the facets, it belongs to the interior, and
+      the radius is as stated. For the points of the closed simplex the signed
+      distances are the distances. The last three are the existence in (4).
+    checked: 2027-01-02
+  - decl: [Affine.Triangle.excenterExists, Affine.Triangle.excenter_eq_incenter_or_excenter_singleton, Affine.Simplex.excenter_singleton_ne_incenter, Affine.Simplex.excenter_singleton_injective]
+    match: partial
+    note: >-
+      The last statement in (5): for a triangle all signs give a point, and the
+      points are the incentre and the three different excentres. The number of the
+      points for other simplices is not in this list.
+    checked: 2027-01-02
+
+cor:volume-and-inradius:
+  - decl: [Affine.Simplex.volume_eq_inradius_mul, Affine.Simplex.ExcenterExists.volume_eq_exradius_mul, Affine.Simplex.excenterWeights_eq_excenterWeightsFace_div]
+    match: same
+    note: >-
+      Item (1), and in the first theorem its case for the inscribed sphere. The
+      absolute value of the signed sum of the volumes takes the place of the choice
+      of the signs. Item (2) is the case of a triangle.
+    checked: 2027-01-02

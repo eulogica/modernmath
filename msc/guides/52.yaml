@@ -66,7 +66,11 @@
       if the convex hull of each of its components is the whole space. A lower semicontinuous
       convex function is the supremum of its
       [affine minorants](52-convex-and-discrete-geometry/24-affine-minorants-of-convex-functions),
-      and its convex conjugate describes them.
+      and its convex conjugate describes them. Functions whose sublevel sets are convex are called
+      [quasiconvex](52-convex-and-discrete-geometry/25-quasiconvex-functions-and-sions-minimax-theorem), and Sion's minimax
+      theorem holds for them. A convex space can also have a
+      [metric](52-convex-and-discrete-geometry/26-convex-spaces-with-a-metric) that fits its convex
+      combinations.
     - >-
       This sub-area is also for the geometry of convex bodies in two, three, and more
       dimensions, random convex sets, the asymptotic theory of convex bodies, mixed volumes,
@@ -114,6 +118,9 @@
         - entry: 52-convex-and-discrete-geometry/24-affine-minorants-of-convex-functions
           text: Affine minorants and conjugates of convex functions
           about: Suprema of affine functions, and the Fenchel–Moreau theorem.
+        - entry: 52-convex-and-discrete-geometry/25-quasiconvex-functions-and-sions-minimax-theorem
+          text: Quasiconvex functions
+          about: Convex sublevel sets, and Sion's minimax theorem.
 52Bxx:
   title: Polytopes and polyhedra
   topics: faces, vertices, and the Minkowski–Weyl theorem
@@ -131,10 +138,10 @@
       shellability, dissections and valuations, and isoperimetric problems.
 52Cxx:
   title: Discrete geometry
-  topics: characters of lattices, optimal metrics, and convex polygons
+  topics: lattices, convex polygons, and unit distances
   description: >-
-    Discrete geometry in ModernMath: characters of lattices, metrics that are adapted to an
-    integral lattice, and convexly independent points in the plane.
+    Discrete geometry in ModernMath: characters of lattices, metrics for integral lattices,
+    convexly independent points, and graphs with edges of length 1.
   about:
     - >-
       A homomorphism from a lattice in a Euclidean space to the circle group is given by the
@@ -149,6 +156,12 @@
       if none of them belongs to the convex hull of the others. By a theorem of Erdős and
       Szekeres every sufficiently large set of points in the plane, no three of which are on a
       line, contains the vertices of a convex polygon with a given number of vertices.
+    - >-
+      A graph has a
+      [unit-distance embedding](52-convex-and-discrete-geometry/27-unit-distance-embeddings-of-graphs) in a
+      space if its vertices can be placed at different points such that adjacent vertices have the
+      distance \(1\). In a Euclidean space of sufficiently large dimension every finite graph has
+      one.
     - >-
       This sub-area is also for lattices and convex bodies, packings and coverings, tilings
       and quasicrystals, rigidity, circle packings, arrangements, and oriented matroids.

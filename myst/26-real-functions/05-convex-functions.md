@@ -14,6 +14,8 @@ This page contains the following statements.
 * {prf:ref}`prop-support-lines`: lines below the graph, and minima.
 * {prf:ref}`thm-convex-derivative`: convexity in terms of the first and the second derivative.
 * {prf:ref}`prop-convex-elementary-functions`: the exponential function, the logarithm, and powers.
+* {prf:ref}`prop-bernoulli-inequality`: Bernoulli's inequality for real exponents.
+* {prf:ref}`prop-products-of-convex-functions`: products of nonnegative convex functions.
 * {prf:ref}`thm-jensen`: Jensen's inequality for finite weighted means.
 * {prf:ref}`thm-weighted-am-gm`: the inequality between the arithmetic and the geometric mean.
 * {prf:ref}`prop-young-inequality`, {prf:ref}`thm-hoelder-sums`, and {prf:ref}`thm-minkowski-sums`: Young's inequality,
@@ -153,6 +155,51 @@ By {prf:ref}`prop-exponential-logarithm-powers` the second derivatives of the fu
 function $y^p$ is continuous on $[0,\infty)$ if $p>0$. So the claims on convexity and concavity follow from {prf:ref}`thm-convex-derivative`(3). The inequality in (1) is
 {prf:ref}`thm-convex-derivative`(1) with $x=0$. If $\exp(t)=1+t$ for some $t\ne0$, then $\exp(t/2)<\frac12(1+\exp(t))=1+\frac t2$ because $\exp$ is strictly convex. This contradicts the
 inequality for $t/2$.
+:::
+
+:::{prf:proposition} Bernoulli's inequality for real exponents
+:label: prop-bernoulli-inequality
+
+Let $p$ and $u$ be real numbers with $u\ge-1$.
+
+1. If $p>1$, then $(1+u)^p\ge1+pu$.
+1. If $0<p<1$, then $(1+u)^p\le1+pu$.
+1. If $p<0$ and $u>-1$, then $(1+u)^p\ge1+pu$.
+
+In each case equality holds only for $u=0$.
+:::
+
+:::{prf:proof}
+Let $f(y)=y^p$, on $[0,\infty)$ for $p>0$ and on $(0,\infty)$ for $p<0$. We have $f'(1)=p$. In (1) and (3) the function $f$ is strictly convex by {prf:ref}`prop-convex-elementary-functions`(3). So
+{prf:ref}`thm-convex-derivative`(1) gives $f(y)\ge1+p(y-1)$ for all $y$, and this is the claim for $y=1+u$. Suppose that equality holds for some $y\ne1$, and let $z=\frac12(1+y)$. Then
+$f(z)<\frac12(f(1)+f(y))=1+p(z-1)$. This contradicts the inequality for $z$. In (2) the function $-f$ is strictly convex, and the same argument applies to it.
+:::
+
+The product of two nonnegative convex functions need not be convex. For example, $t$ and $1-t$ are convex on $[0,1]$, and $t(1-t)$ is strictly concave. The product is convex if the two functions
+increase and decrease together.
+
+:::{prf:proposition} Products of convex functions
+:label: prop-products-of-convex-functions
+
+Let $S$ be a convex subset of a real vector space, and let $f,g\colon S\to[0,\infty)$.
+
+1. If $f$ and $g$ are convex and $(f(x)-f(y))(g(x)-g(y))\ge0$ for all $x,y\in S$, then $fg$ is convex.
+1. If $f$ and $g$ are concave and $(f(x)-f(y))(g(x)-g(y))\le0$ for all $x,y\in S$, then $fg$ is concave.
+1. If $f$ is convex, then $f^n$ is convex for every integer $n\ge1$.
+:::
+
+:::{prf:proof}
+Let $x,y\in S$, $0\le t\le1$, and $z=(1-t)x+ty$. We have
+
+$$
+\begin{aligned}
+&\bigl((1-t)f(x)+tf(y)\bigr)\bigl((1-t)g(x)+tg(y)\bigr)\\
+&\qquad=(1-t)f(x)g(x)+tf(y)g(y)-t(1-t)(f(x)-f(y))(g(x)-g(y)).
+\end{aligned}
+$$
+
+In (1) the left-hand side is at least $f(z)g(z)$, because all values are nonnegative, and the right-hand side is at most $(1-t)f(x)g(x)+tf(y)g(y)$. In (2) both inequalities are reversed. For (3) we use (1) for the
+functions $f^{n-1}$ and $f$ and induction on $n$. The condition in (1) holds, because $a\le b$ implies $a^{n-1}\le b^{n-1}$ for nonnegative numbers $a$ and $b$.
 :::
 
 :::{prf:theorem} Jensen's inequality
@@ -350,7 +397,7 @@ derivatives of convex functions (Section 4.1, p. 85 of {cite}`BenyaminiLindenstr
 
 In Mathlib, convex functions are defined on convex subsets of modules over an ordered semiring, in the file `Function.lean` of the folder `Mathlib/Analysis/Convex`. The results on slopes and derivatives are in the files
 `Slope.lean` by Yury Kudryashov and Malo Jaffré and `Deriv.lean` by Sébastien Gouëzel, Yury Kudryashov, and David Loeffler, and Jensen's inequality is in `Jensen.lean` by Alexander Bentkamp and Yury Kudryashov,
-in the same folder. The inequalities for sums are in the files `MeanInequalities.lean` and `MeanInequalitiesPow.lean` by Yury Kudryashov, Sébastien Gouëzel, Rémy Degenne, and, for the first file, Jireh Loreaux. The full
+in the same folder. Products of convex functions are in `Mul.lean` by Yaël Dillies, and Bernoulli's inequality is in `SpecificFunctions/Basic.lean` by Yury Kudryashov, Sébastien Gouëzel, and Heather Macbeth. The inequalities for sums are in the files `MeanInequalities.lean` and `MeanInequalitiesPow.lean` by Yury Kudryashov, Sébastien Gouëzel, Rémy Degenne, and, for the first file, Jireh Loreaux. The full
 comparison of power means was not found in Mathlib, but it is in Tau Ceti, in the file `TauCeti/Analysis/MeanInequalities/PowerMean.lean` by the Tau Ceti contributors. That a convex function on an interval is differentiable outside a countable set was found in neither library in this form. But it follows from
 theorems of Tau Ceti on convex functions on finite-dimensional spaces, in the files `SingularSet/CMinusC.lean` and `Subgradient/Image.lean` of the folder `TauCeti/Analysis/Convex`, by the Tau Ceti contributors,
 if the function is given the value $\infty$ outside the interval. By these theorems, the points in the interior of the interval at which it is not differentiable are covered by
