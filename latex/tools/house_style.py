@@ -110,6 +110,7 @@ NAMED = {
     "Milne's method": "the name of a linear multistep method",
     "Gauss method": "the name of an implicit Runge--Kutta method for each number of stages",
     "Gauss, Radau, and Lobatto": "the names of three classes of Runge--Kutta methods",
+    "Riemann, Stieltjes and Lebesgue": "in the official title of the subject 26A42 of MSC2020, which the lists of Mathlib quote",
     "right Ore": "a domain is right Ore",
     "is McDuff": "a factor is McDuff",
     "is Eisenstein": "a polynomial is Eisenstein at a prime number",
@@ -301,7 +302,7 @@ def check(stem, names):
         words = " ".join(text[max(0, m.start() - 40):m.end() + 25].replace("\u200b", "").split())
         add("work", tex_rel, text, m.start(), words)
     for rel, whole in ((tex_rel, words_of(tex)), (myst_rel, myst)):
-        for at, words in people.commas(whole):
+        for at, words in people.commas(blank(OBJECTS, whole)):
             add("comma", rel, whole, at, words)
     front = re.search(r"\A---\n(.*?)\n---\n", myst, re.S)
     if front:
