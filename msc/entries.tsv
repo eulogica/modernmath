@@ -570,7 +570,7 @@ stem	primary	secondary	note
 22-topological-groups/26-properly-discontinuous-actions	22F05	22E40 54H15 57S30	
 22-topological-groups/27-ultrafilter-semigroups	22A15	54D80 05D10	idempotents in compact right topological semigroups; the ultrafilters on a semigroup (54D80), used for Hindman's theorem (05D10)
 22-topological-groups/34-homeomorphism-group-of-the-pseudo-arc	22F50	54F15 57S05	the group of homeomorphisms of the pseudo-arc (22F50, 54F15); stable homeomorphisms (57S05)
-22-topological-groups/35-generators-of-the-homeomorphism-group-of-the-pseudo-arc	22F50	22A05 54F15	dense subgroups of the homeomorphism group of the pseudo-arc (22F50, 54F15); topological rank (22A05)
+22-topological-groups/35-generators-of-the-pseudo-arc-homeomorphism-group	22F50	22A05 54F15	dense subgroups of the homeomorphism group of the pseudo-arc (22F50, 54F15); topological rank (22A05)
 22-topological-groups/36-point-stabilisers-of-the-pseudo-arc	22F50	54F15 57S05	the stabiliser of a point of the pseudo-arc and its action on subcontinua (22F50, 54F15); stable homeomorphisms (57S05)
 22-topological-groups/37-normal-subgroups-of-point-stabilisers-of-the-pseudo-arc	22F50	54F15 20E07	the stabiliser of a point of the pseudo-arc (22F50, 54F15); lattices of normal subgroups (20E07)
 22-topological-groups/38-germs-of-homeomorphisms-of-the-pseudo-arc	22F50	03E15 54F15	germs of homeomorphisms of the pseudo-arc (22F50, 54F15); the Borel complexity of their equality (03E15)
