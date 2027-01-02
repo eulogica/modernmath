@@ -46007,6 +46007,22 @@
    "start": 361,
    "kind": "structure"
   },
+  "CovariantDerivative.ContMDiffCovariantDerivative": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 412,
+   "end": 414,
+   "start": 406,
+   "kind": "class"
+  },
+  "CovariantDerivative.ContMDiffCovariantDerivative.finiteAffineCombination": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 472,
+   "end": 479,
+   "start": 471,
+   "kind": "lemma"
+  },
   "CovariantDerivative.IsLeviCivitaConnection": {
    "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
    "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
@@ -46039,12 +46055,44 @@
    "start": 152,
    "kind": "def"
   },
+  "CovariantDerivative.addOneForm": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 490,
+   "end": 493,
+   "start": 488,
+   "kind": "def"
+  },
+  "CovariantDerivative.difference": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 504,
+   "end": 506,
+   "start": 502,
+   "kind": "def"
+  },
+  "CovariantDerivative.finiteAffineCombination": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 449,
+   "end": 454,
+   "start": 448,
+   "kind": "def"
+  },
   "CovariantDerivative.isLeviCivitaConnection_leviCivitaConnection": {
    "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
    "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
    "line": 408,
    "end": 410,
    "start": 407,
+   "kind": "lemma"
+  },
+  "CovariantDerivative.isMetricCompatible_iff": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Metric.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric",
+   "line": 170,
+   "end": 180,
+   "start": 170,
    "kind": "lemma"
   },
   "CovariantDerivative.leviCivitaConnection": {
@@ -46062,6 +46110,14 @@
    "end": 119,
    "start": 117,
    "kind": "def"
+  },
+  "CovariantDerivative.torsion_apply": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Torsion.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion",
+   "line": 121,
+   "end": 125,
+   "start": 121,
+   "kind": "lemma"
   },
   "CoxeterMatrix": {
    "file": "Mathlib/GroupTheory/Coxeter/Matrix.lean",
@@ -73768,6 +73824,22 @@
    "end": 79,
    "start": 75,
    "kind": "theorem"
+  },
+  "IsCovariantDerivativeOn.congr_of_eventuallyEq": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 188,
+   "end": 197,
+   "start": 186,
+   "kind": "lemma"
+  },
+  "IsCovariantDerivativeOn.difference_apply": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 346,
+   "end": 350,
+   "start": 345,
+   "kind": "lemma"
   },
   "IsCoveringMap": {
    "file": "Mathlib/Topology/Covering/Basic.lean",
@@ -151020,6 +151092,22 @@
    "line": 210,
    "end": 213,
    "start": 210,
+   "kind": "theorem"
+  },
+  "TensorialAt.mkHom₂": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tensoriality.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tensoriality",
+   "line": 222,
+   "end": 274,
+   "start": 219,
+   "kind": "def"
+  },
+  "TensorialAt.mkHom₂_apply": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tensoriality.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tensoriality",
+   "line": 276,
+   "end": 283,
+   "start": 276,
    "kind": "theorem"
   },
   "TensorialAt.pointwise": {

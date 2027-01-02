@@ -1,5 +1,5 @@
 ---
-description: "Global analysis, analysis on manifolds, the area 58-XX of MSC2020 in ModernMath, with smooth manifolds, smooth maps, tangent bundles, partitions of unity, vector fields, submanifolds, submersions, vector bundles, and differential forms."
+description: "Global analysis, analysis on manifolds, the area 58-XX of MSC2020 in ModernMath, with smooth manifolds, smooth maps, tangent bundles, partitions of unity, vector fields and flows, submanifolds, submersions, vector bundles, tensor fields, and differential forms."
 ---
 
 (sec-about-global-analysis)=
@@ -14,7 +14,8 @@ in it. Permanent tags assigned in this area begin with ZC.
 * [58Axx General theory of differentiable manifolds](https://modernmath.com/msc/58Axx/):
   smooth manifolds, smooth maps and diffeomorphisms, the tangent bundle, smooth
   partitions of unity with embeddings of compact manifolds, vector fields with their
-  integral curves, submanifolds, smooth vector bundles, and differential forms.
+  integral curves and flows, submanifolds, smooth vector bundles, tensor fields,
+  distributions of tangent planes, and differential forms with their integrals.
 * [58Bxx Infinite-dimensional manifolds](https://modernmath.com/msc/58Bxx/): topology,
   differentiability, and geometric structures, quantum groups, and noncommutative
   geometry.

@@ -1974,3 +1974,691 @@ ex:computations-with-forms:
       = dz − x dy has the exterior derivative −dx ∧ dy, and α ∧ dα = −dx ∧ dy ∧ dz. That α
       is not f dg on any open set is not in these declarations.
     checked: 2026-12-29
+
+# 11-flows-of-vector-fields
+
+def:flow-of-a-vector-field:
+  - decl: [TauCeti.flowDomain, TauCeti.flowOf]
+    source: tauceti
+    match: definition
+    note: >-
+      For a vector field on a manifold, possibly with boundary or corners and modelled on any
+      real normed space. The first is the domain D in the order (time, point), and the second
+      is θ, with the value x outside the domain. No flow of a vector field on a manifold was
+      found in Mathlib at this commit.
+    checked: 2027-01-02
+
+thm:flow-of-a-vector-field:
+  - decl: [TauCeti.isOpen_flowDomain, TauCeti.mem_flowDomain_zero, TauCeti.contMDiffOn_flowOf, TauCeti.flowOf_zero, TauCeti.mem_flowDomain_flowOf_iff, TauCeti.flowOf_add, TauCeti.isOpen_setOf_mem_flowDomain, TauCeti.timeDependentFlowPartialDiffeomorph, TauCeti.timeDependentFlowOf_const_eq_flowOf_of_mem, TauCeti.mem_flowDomain_of_mem_timeDependentFlowDomain_const, TauCeti.flowOf_neg_flowOf, TauCeti.mfderiv_flowOf_apply_self, TauCeti.isCompleteVectorField_iff_maximalIntegralCurveInterval]
+    source: tauceti
+    match: general
+    note: >-
+      For vector fields of class Cⁿ, 1 ≤ n ≤ ∞, on a Hausdorff manifold without boundary that
+      is modelled on a Banach space. The diffeomorphism in (3) is stated for time-dependent
+      vector fields. The two declarations after it say that for a field that does not depend
+      on the time its source, its target, and its map are M_t, M₋ₜ, and θ_t. The last
+      declaration is (5).
+    checked: 2027-01-02
+
+prop:local-flows-and-generators:
+  - decl: [Flow.contMDiff_generator, TauCeti.isCompleteVectorField_generator, TauCeti.globalFlow_generator]
+    source: tauceti
+    match: partial
+    note: >-
+      The case D′ = ℝ × M: the velocities of a smooth action of ℝ at t = 0 form a smooth
+      vector field, this field is complete, and its flow is the action.
+    checked: 2027-01-02
+
+prop:flows-of-related-fields:
+  - decl: [MDifferentiable.maximalIntegralCurveInterval_subset, MDifferentiable.apply_flowOf, Diffeomorph.mem_flowDomain_apply_iff, Diffeomorph.apply_flowOf, Diffeomorph.flowOf_mpullback, MDifferentiable.isCompleteVectorField_of_surjective]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are one direction of (1), for differentiable maps and a field Y of class
+      C¹. The next three are (2), where the last of them is written for the pullback of Y by
+      the diffeomorphism. The sixth is (3). The other direction of (1) was not found.
+    checked: 2027-01-02
+
+thm:lie-derivative-is-the-bracket:
+  - decl: TauCeti.hasDerivAt_pullback_flowOfLipschitz
+    source: tauceti
+    match: partial
+    note: >-
+      The formula in (2) for a globally Lipschitz continuously differentiable field X on a
+      Banach space, where Y only has to be differentiable at the point that the flow has
+      reached. The formula on manifolds was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:commuting-vector-fields-and-flows:
+  - decl: [TauCeti.pullback_flowOfLipschitz_apply_eq_of_forall_lieBracket_eq_zero, TauCeti.lieBracket_eq_zero_iff_pullback_flowOfLipschitz_eq, TauCeti.lieBracket_eq_zero_iff_flowOfLipschitz_comm, TauCeti.eventually_flowOfLipschitz_comm_of_lieBracket_eventuallyEq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (a), (b), and the equation in (c) for all times, for globally
+      Lipschitz fields on a Banach space. Such fields are complete. The last declaration gives
+      the equation in (d) near a point at which the bracket is zero in a neighbourhood. For
+      general fields on manifolds the theorem was not found in Mathlib or Tau Ceti at these
+      commits.
+    checked: 2027-01-02
+  - decl: TauCeti.SmoothTwoForm.IsSymplectic.flowOf_flowOf_comm
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (c) for the Hamiltonian vector fields of two functions on a symplectic
+      manifold, if one function is constant along the flow of the other. The fields need not
+      be complete.
+    checked: 2027-01-02
+
+thm:commuting-fields-are-coordinate-fields:
+  - decl: TauCeti.exists_chart_mfderiv_eq_const_of_eventually_mlieBracket_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (1) for fields of class Cᵐ on a neighbourhood of an interior point of a
+      manifold whose model space has finite dimension. The chart takes the fields to constant
+      linearly independent vectors, and a linear change of coordinates turns these into the
+      first coordinate vectors. The submanifold S in (2) is not in the statement.
+    checked: 2027-01-02
+
+cor:straightening-on-manifolds:
+  - decl: [TauCeti.exists_chart_mfderiv_eq_const, TauCeti.exists_partialDiffeomorph_mfderiv_eq_const]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (1), for fields of class Cᵐ near the point. The chart takes the field to a
+      constant vector that is not 0, and in the second declaration it takes the point to 0.
+      The hypersurface S in (2) is not in the statement.
+    checked: 2027-01-02
+  - decl: TauCeti.isLocalDiffeomorph_globalFlow_comp
+    source: tauceti
+    match: partial
+    note: >-
+      For (2), if the field is complete and is nowhere tangent to S: the map (t, q) ↦ θ_t(q) on
+      ℝ × S is a local diffeomorphism. Its local inverses give charts as in (2).
+    checked: 2027-01-02
+
+def:time-dependent-vector-field:
+  - decl: [TauCeti.timeDependentSuspensionField, TauCeti.timeDependentSuspensionFieldOn]
+    source: tauceti
+    match: related
+    note: >-
+      A time-dependent field is a map that assigns a vector field to every time, and its
+      smoothness in both variables is a separate hypothesis. The declarations are the field
+      (1, X) from the proof of Theorem~\ref{thm:flow-of-a-time-dependent-field}, for all times
+      in ℝ and for the times in an open set.
+    checked: 2027-01-02
+
+thm:flow-of-a-time-dependent-field:
+  - decl: [TauCeti.timeDependentFlowDomainOn, TauCeti.timeDependentFlowOn, TauCeti.mem_timeDependentFlowDomainOn_self, TauCeti.hasMFDerivAt_timeDependentFlowOn, TauCeti.mem_timeDependentFlowDomainOn_of_hasMFDerivAt, TauCeti.timeDependentFlowOn_eq_of_hasMFDerivAt, TauCeti.isOpen_timeDependentFlowDomainOn, TauCeti.contMDiffOn_timeDependentFlowOn, TauCeti.timeDependentFlowOn_trans_of_mem, TauCeti.timeDependentFlowOn_symm_of_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      Statements (1) and (2) for times in any open subset of ℝ, for fields of class Cⁿ on
+      Hausdorff manifolds without boundary that are modelled on Banach spaces. That the map
+      from time s to time t is a diffeomorphism between its domain and the domain of the map
+      from t to s is stated only in the second link.
+    checked: 2027-01-02
+  - decl: [TauCeti.timeDependentFlowPartialDiffeomorph, TauCeti.isCompleteVectorField_timeDependentSuspensionField, TauCeti.timeDependentFlowDiffeomorph, TauCeti.eulerianField, TauCeti.contMDiff_eulerianField, TauCeti.timeDependentFlowOf_eulerianField]
+    source: tauceti
+    match: partial
+    note: >-
+      The case I = ℝ. The first declaration is the diffeomorphism in (2), and the next two are
+      about (3). The last three are about (4), where the smoothness of (t, p) ↦ fₜ⁻¹(p) is a
+      hypothesis and the uniqueness of the field is not stated.
+    checked: 2027-01-02
+
+thm:diffeomorphisms-move-points:
+  - decl: TauCeti.exists_flowOf_one_eq
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (2), for a connected Hausdorff smooth manifold of finite dimension without
+      boundary.
+    checked: 2027-01-02
+  - decl: [TauCeti.exists_diffeotopy_final_eqOn_of_isPreconnected, TauCeti.exists_diffeotopy_final_comp_eq_of_isPreconnected]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (3) in connected open subsets, with the last diffeomorphism of a smooth family
+      that begins at the identity and fixes all points outside a compact subset of the open
+      set. That it is a composition of maps of flows is not in the statement.
+    checked: 2027-01-02
+
+# 12-tensor-fields
+
+ex:flows-and-straightening:
+  - decl: [TauCeti.isCompleteVectorField_planarRotation, TauCeti.flowOf_planarRotation, TauCeti.isCompleteVectorField_dilation, TauCeti.flowOf_dilation]
+    source: tauceti
+    match: partial
+    note: >-
+      The two flows in (2), on the whole plane: the rotations by the angle ωt and the
+      dilations by the factor exp(ct). The page has ω = c = 1. The other parts are not
+      included.
+    checked: 2027-01-02
+
+ex:commuting-fields-with-incomplete-flows:
+  - decl: TauCeti.Examples.CommutingFlow.not_forall_flowOf_flowOf_comm
+    source: tauceti
+    match: related
+    note: >-
+      Another example with the same idea: two commuting Hamiltonian vector fields on ℂ × ℂ
+      that come from the constant fields 1 and i on ℂ without a point by the exponential map.
+      Both compositions of the flows are defined at some point and are different.
+    checked: 2027-01-02
+
+prop:components-of-a-tensor:
+  - decl: [Basis.multilinearMap, Basis.multilinearMap_apply_apply]
+    match: partial
+    note: >-
+      Statement (1), for multilinear maps on any finite family of modules with finite bases:
+      the products of the coordinates form a basis. Take k factors V* and l factors V.
+      Statements (2), (3), and (4) are not included.
+    checked: 2027-01-02
+
+prop:bundle-of-tensors:
+  - decl: [ContMDiffVectorBundle.continuousMultilinearMap, TauCeti.Manifold.contMDiffOn_continuousMultilinearMap_of_localFrame, TauCeti.Manifold.contMDiff_continuousMultilinearMap_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For covariant tensor fields. The first declaration is the smooth bundle in (3): the
+      multilinear maps on the fibres of a smooth vector bundle form a smooth vector bundle.
+      The second is (2): a family of multilinear maps is smooth on an open set if its values
+      on the vectors of a local frame are smooth. The third says that it is smooth if and only
+      if it takes smooth sections to smooth sections. The formula in (1), the uniqueness in
+      (3), and contravariant arguments are not included.
+    checked: 2027-01-02
+
+thm:tensor-fields-as-multilinear-maps:
+  - decl: [TensorialAt.pointwise, TensorialAt.mkHom, TensorialAt.mkHom_apply, TensorialAt.mkHom₂, TensorialAt.mkHom₂_apply]
+    match: partial
+    note: >-
+      The values at one point, for one and for two arguments: a map of sections that is
+      additive and linear over the functions differentiable at the point is given at this point
+      by a linear or a bilinear map. The smoothness of the resulting tensor field is not in the
+      statements.
+    checked: 2027-01-02
+  - decl: [ContMDiffSection.evalAlternatingEquiv, TensorialAt.mkMultilinear, TensorialAt.mkMultilinear_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1) for alternating covariant tensor fields, in particular for
+      one-forms, and for the sections of any smooth real vector bundle of finite rank. The
+      others give the value at one point for any number of arguments.
+    checked: 2027-01-02
+
+def:pullback-of-a-tensor-field:
+  - decl: TauCeti.mpullback
+    source: tauceti
+    match: partial
+    note: >-
+      The pullback of an alternating covariant tensor field, that is, of a differential form.
+    checked: 2027-01-02
+
+prop:rules-for-pullbacks-of-tensor-fields:
+  - decl: [TauCeti.mpullback_comp, TauCeti.mpullback_id]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (3) for differential forms.
+    checked: 2027-01-02
+
+def:curve-integral-on-a-manifold:
+  - decl: [TauCeti.pathIntegral, TauCeti.exactForms]
+    source: tauceti
+    match: definition
+    note: >-
+      The integral of a one-form with values in a normed space over an interval, for every map
+      γ: ℝ → M. The velocity at the points where γ is not differentiable is 0. The second
+      declaration is the space of the exact smooth forms of a given degree.
+    checked: 2027-01-02
+
+thm:curve-integrals-on-manifolds:
+  - decl: [TauCeti.pathIntegral_mpullback, TauCeti.pathIntegral_comp, TauCeti.pathIntegral_mextDeriv_ofFunction]
+    source: tauceti
+    match: partial
+    note: >-
+      Statements (1), (2), and (3) for curves that are differentiable or continuously
+      differentiable and not only piecewise. In (2) the function s need not be monotone.
+    checked: 2027-01-02
+  - decl: [TauCeti.mem_exactForms_one_iff_forall_loop_pathIntegral_eq_zero, TauCeti.pathIntegral_eq_of_forall_pathIntegral_eq_zero, TauCeti.exists_isPrimitiveOn_univ_iff_forall_monodromyIntegral_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (a) and (c) in (4) for a smooth one-form
+      that is assumed to be closed, with smooth closed curves. The second gives (b) from (c)
+      for smooth curves that are constant near their ends. The third is the equivalence of (a)
+      and (c) on a connected manifold for one-forms that have primitives near every point,
+      with integrals along continuous closed paths.
+    checked: 2027-01-02
+
+def:lie-derivative-of-a-tensor-field:
+  - decl: [TauCeti.mlieDerivForm, TauCeti.hasDerivAt_mpullback_flowOf_zero]
+    source: tauceti
+    match: related
+    note: >-
+      For differential forms only. The Lie derivative is defined by a formula in charts, and
+      the second declaration says that it is the derivative of the pullback along the flow.
+    checked: 2027-01-02
+
+thm:rules-for-lie-derivatives:
+  - decl: [TauCeti.hasDerivAt_mpullback_flowOf, TauCeti.SmoothForm.mlieDerivForm_mem_smoothBundleForms, TauCeti.mlieDerivForm_eq_interior_mextDeriv, TauCeti.SmoothForm.mlieDerivForm_eq_mextDeriv_interior, TauCeti.mlieDerivForm_add, TauCeti.mlieDerivForm_smul, TauCeti.mlieDerivForm_apply_vectorField]
+    source: tauceti
+    match: partial
+    note: >-
+      For differential forms. The first two declarations are the equation and the smoothness
+      in (1). The third is L_X f = Xf. The fourth is L_X ω = d(ι_X ω) for a closed form ω, and
+      for ω = df it is the last equation in (2). Then the linearity in (3) and the formula in
+      (4) follow. Contractions of tensor fields and statements (5) and (6) are not included.
+    checked: 2027-01-02
+  - decl: [TauCeti.LieAlgebroid.lieDeriv_smul_right, TauCeti.LieAlgebroid.lieDeriv_wedge]
+    source: tauceti
+    match: partial
+    note: >-
+      For differential forms: the rule for the product of a function and a form in (3), and
+      the product rule for the wedge product in place of the tensor product. Both are stated
+      for every Lie algebroid over a Hausdorff manifold of finite dimension, and the tangent
+      bundle is an example by TauCeti.LieAlgebroid.tangent.
+    checked: 2027-01-02
+
+thm:lie-derivative-is-unique:
+  - decl: TauCeti.mlieDerivForm_add_left
+    source: tauceti
+    match: partial
+    note: >-
+      The first equation in (2), on the sum of two vector fields, for differential forms.
+    checked: 2027-01-02
+  - decl: [TauCeti.LieAlgebroid.lieDeriv, TauCeti.LieAlgebroid.lieDeriv_bracket]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (2) for differential forms. The first declaration is the Lie derivative as a
+      map that is linear in the vector field, and the second is the equation for the bracket.
+      Both are stated for every Lie algebroid over a Hausdorff manifold of finite dimension,
+      and the tangent bundle is an example by TauCeti.LieAlgebroid.tangent.
+    checked: 2027-01-02
+  - decl: TauCeti.lieDerivEndomorphism_lieBracket
+    source: tauceti
+    match: partial
+    note: >-
+      The equation for the bracket in (2), for fields of endomorphisms of a normed space.
+    checked: 2027-01-02
+
+cor:tensor-fields-invariant-under-a-flow:
+  - decl: [TauCeti.mpullback_flowOf_apply_eq_exp_integral_smul, TauCeti.hasDerivAt_mpullback_flowOf_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      For differential forms. If L_Xω = gω with a continuous function g, the first declaration
+      computes θ_t*ω on the domain of θ_t, and for g = 0 it gives θ_t*ω = ω. The second says
+      that L_Xω is the derivative of θ_t*ω at t = 0, and this gives the other direction.
+    checked: 2027-01-02
+
+prop:killing-fields:
+  - decl: [TauCeti.Manifold.IsKillingField, TauCeti.Manifold.IsKillingField.inner_mfderiv_flowOf, TauCeti.Manifold.isKillingField_of_eventually_norm_mfderiv_flowOf, TauCeti.Manifold.isKillingField_zero, TauCeti.Manifold.IsKillingField.add, TauCeti.Manifold.IsKillingField.const_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      The definition, by X⟨Y, Z⟩ = ⟨[X, Y], Z⟩ + ⟨Y, [X, Z]⟩, and the first equivalence in (1),
+      where the third declaration is the direction from the flow to the field, for norms. The
+      last three say that the Killing fields form a linear subspace. The bracket in (2), the
+      equation in charts, and (3) are not included.
+    checked: 2027-01-02
+
+prop:tautological-one-form:
+  - decl: [TauCeti.CotangentBundle.liouvilleForm, TauCeti.CotangentBundle.liouvilleForm_apply, TauCeti.CotangentBundle.inChartAt_liouvilleForm, TauCeti.CotangentBundle.mpullback_liouvilleForm, Diffeomorph.cotangent, Diffeomorph.mpullback_cotangent_liouvilleForm]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (1), the equation α*λ = α of (2), and (3). That λ is the only one-form with the
+      property in (2) is not included.
+    checked: 2027-01-02
+
+ex:tensor-fields:
+  - decl: [AddCircle.timeForm, AddCircle.pathIntegral_timeForm_coe, AddCircle.timeForm_notMem_exactForms]
+    source: tauceti
+    match: partial
+    note: >-
+      Example (4), for the circle ℝ/pℤ and the one-form dt: its integral over intervals, and
+      the statement that it is not exact. The other examples are not included.
+    checked: 2027-01-02
+
+def:distribution-of-planes:
+  - decl: [TauCeti.IsContMDiffDistribution, TauCeti.IsInvolutiveDistribution, TauCeti.IsIntegralManifold, TauCeti.IntegralManifold, TauCeti.Foliation.IsFoliationChart]
+    source: tauceti
+    match: definition
+    note: >-
+      A distribution is a family of subspaces with a frame of class Cⁿ near every point. In
+      the definition of an involutive distribution the vector fields are differentiable and
+      need not be smooth. An integral manifold is an immersion of a manifold, which need not
+      be injective, with the distribution as the image of its derivatives. The last
+      declaration is the notion of a flat chart for a foliation. Its image is a product A × B
+      with a convex set A, in place of the cube.
+    checked: 2027-01-02
+
+prop:tests-for-involutive-distributions:
+  - decl: [TauCeti.mlieBracket_sum_smul_mem, TauCeti.distributionLeviForm_apply_eq_zero_iff, TauCeti.isInvolutiveDistribution_iff_distributionLeviForm_eq_zero, TauCeti.isInvolutiveDistribution_top, TauCeti.IsContMDiffDistribution.isInvolutiveDistribution_of_forall_exists_integralManifold]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the computation for (1): if the brackets of the fields Xᵢ are in
+      D at a point, so are the brackets of their combinations. By the next two it is enough to
+      test one extension of every vector of D, and (1) and (2) follow from this. The last two
+      are the case k = n of (3) and the last sentence of (4). The case k ≤ 1 and the first
+      sentence of (4) are not included.
+    checked: 2027-01-02
+
+thm:frobenius-integrability:
+  - decl: [TauCeti.IsContMDiffDistribution.isInvolutiveDistribution_iff_forall_exists_integralManifold, TauCeti.IsInvolutiveDistribution.exists_flatChart]
+    source: tauceti
+    match: general
+    note: >-
+      The first declaration is the equivalence of (a) and (b) for distributions of class Cᵐ
+      with m ≥ 2 on manifolds of class Cᵐ⁺¹. The second gives (c) from (a): a chart of the
+      atlas in which all planes are the same subspace of dimension k. A linear map and a
+      restriction to a cube give the form in (c), and (c) implies (b) through the plaques.
+    checked: 2027-01-02
+
+cor:first-integrals-of-a-distribution:
+  - decl: [ContMDiff.isInvolutiveDistribution_ker_mfderiv, TauCeti.IsInvolutiveDistribution.exists_flatChart, TauCeti.basicFunctions]
+    source: tauceti
+    match: partial
+    note: >-
+      For (1): the kernels of the derivatives of a smooth map form an involutive distribution
+      if they have constant rank, and for an involutive distribution there is a chart in which
+      all planes are the same subspace, so that the other coordinates are first integrals. The
+      last declaration is the algebra of the smooth functions h with dh = 0 on D. Statement (2)
+      is not included.
+    checked: 2027-01-02
+
+thm:overdetermined-systems:
+  - decl: [TauCeti.eventually_exists_hasFDerivAt_iff_eventually_isFrobeniusIntegrableAt, TauCeti.isInvolutiveDistribution_graphDistribution_iff_forall_exists, TauCeti.eventuallyEq_of_eventually_hasFDerivAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The system is written as Du(x) = f(x, u(x)) with values in the linear maps. The first
+      declaration is the equivalence in (1) near a point. Used at every point of U it gives
+      (1). The second is the equivalence on the whole space. The third is (2) near the point
+      at which the solutions agree.
+    checked: 2027-01-02
+
+thm:frobenius-for-one-forms:
+  - decl: TauCeti.isInvolutiveDistribution_iff_forall_mextDeriv
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (a) and (b) on a manifold, with the condition for all one-forms that
+      are zero on the distribution and not only for m given ones. The conditions (c) and (d)
+      are not included.
+    checked: 2027-01-02
+
+thm:leaves-of-a-distribution:
+  - decl: [TauCeti.IsInvolutiveDistribution.leaf, TauCeti.IsInvolutiveDistribution.exists_leaf, TauCeti.IsInvolutiveDistribution.range_leaf_eq_iff, TauCeti.IsInvolutiveDistribution.disjoint_range_leaf_iff, TauCeti.IsInvolutiveDistribution.range_subset_leaf, TauCeti.IsIntegralManifold.isOpen_preimage_image, TauCeti.IsIntegralManifold.exists_diffeomorph_of_range_eq, TauCeti.IsInvolutiveDistribution.range_subset_leaf_of_isHorizontalMap, TauCeti.IsInvolutiveDistribution.existsUnique_contMDiff_factor_leaf_of_isHorizontalMap, TauCeti.IsInvolutiveDistribution.existsUnique_contMDiff_factor_leaf]
+    source: tauceti
+    match: partial
+    note: >-
+      The leaves are constructed as maximal connected integral manifolds, with a countable
+      base if the manifold has one, and not by curves. The declarations are about all five
+      statements, for maps of class Cⁿ. The uniqueness in (2) is the statement that two
+      injective integral manifolds with the same image are diffeomorphic over M.
+    checked: 2027-01-02
+  - decl: [TauCeti.Foliation.SameLeaf, TauCeti.Foliation.leaf, TauCeti.Foliation.range_leaf_distribution]
+    source: tauceti
+    match: partial
+    note: >-
+      For a foliation that is given by an atlas of flat charts, the leaves are defined by chains
+      of curves that are tangent to the foliation, and they are the images of the maximal
+      connected integral manifolds of its distribution.
+    checked: 2027-01-02
+
+prop:leaves-of-vector-fields-and-submersions:
+  - decl: [TauCeti.isContMDiffDistribution_span_singleton, TauCeti.Foliation.flowOf_mem_leaf, Manifold.IsSubmersion.isContMDiffDistribution_ker_mfderiv, ContMDiff.isInvolutiveDistribution_ker_mfderiv]
+    source: tauceti
+    match: partial
+    note: >-
+      In (1): a vector field without zeros spans a distribution of rank 1, and an integral
+      curve of a field that is tangent to a foliation stays in one leaf. In (2): the kernels
+      form an involutive distribution. That the integral curve is the whole leaf and the
+      description of the leaves in (2) are not included.
+    checked: 2027-01-02
+
+ex:involutive-distributions:
+  - decl: [TauCeti.isInvolutiveDistribution_const, TauCeti.Foliation.leaf_ofSubmodule]
+    source: tauceti
+    match: related
+    note: >-
+      The constant distribution on a vector space that is given by a subspace S is involutive,
+      and its leaves are the sets x + S. The lines in example (3) before the passage to the
+      torus are of this kind. The examples of the page are not included.
+    checked: 2027-01-02
+
+ex:distributions-that-are-not-involutive:
+  - decl: TauCeti.not_isInvolutiveDistribution_standardContactDistribution
+    source: tauceti
+    match: partial
+    note: >-
+      The distribution in (1), with x and y exchanged, is not involutive.
+    checked: 2027-01-02
+
+# 14-differential-forms-on-manifolds
+
+def:differential-forms-on-a-manifold:
+  - decl: [TauCeti.SmoothForm, TauCeti.RoughForm.wedge, TauCeti.RoughForm.interior, TauCeti.mpullback]
+    source: tauceti
+    match: definition
+    note: >-
+      A smooth form is a smooth section of the bundle of continuous alternating maps, also
+      with values in a normed space and on manifolds with boundary or corners. The other
+      declarations are the product, the contraction, and the pullback.
+    checked: 2027-01-02
+
+prop:forms-on-manifolds-in-charts:
+  - decl: [TauCeti.RoughForm.wedge_comm, TauCeti.RoughForm.wedge_assoc, TauCeti.RoughForm.interior_wedge_apply, TauCeti.RoughForm.interior_smul_field, TauCeti.RoughForm.interior_swap, TauCeti.SmoothForm.mpullback_wedge, TauCeti.mpullback_interior, TauCeti.SmoothForm.eq_zero_of_finrank_lt, ContMDiffSection.evalAlternatingEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The equations in (2), where the product rule for the contraction is stated for forms of
+      degree at least 1. The last but one declaration is the last sentence of (1), and the
+      last one is (3). The coefficients in (1) and statement (4) are not included.
+    checked: 2027-01-02
+
+thm:exterior-derivative-on-manifolds:
+  - decl: [TauCeti.mextDeriv, TauCeti.RoughForm.inChartAt_mextDeriv, TauCeti.mextDeriv_ofFunction, TauCeti.mextDerivₗ, TauCeti.mextDeriv_wedge, TauCeti.SmoothForm.mextDeriv_mextDeriv, TauCeti.mpullback_mextDeriv, TauCeti.SmoothForm.mextDeriv_apply_vectorField]
+    source: tauceti
+    match: partial
+    note: >-
+      The exterior derivative is defined at a point by the chart that the atlas assigns to the
+      point, and the second declaration compares it with the charts that are assigned to other
+      points. The third is the case of a function, and the fourth is the linear map on smooth
+      forms. Then (2), (3), and (4) for k ≥ 1 follow. The characterisation (5) by the rules
+      was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:cartan-formula:
+  - decl: [TauCeti.mlieDerivForm, TauCeti.hasDerivAt_mpullback_flowOf, TauCeti.SmoothForm.mlieDerivForm_mem_smoothBundleForms, TauCeti.mlieDerivForm_eq_interior_mextDeriv_add, TauCeti.mlieDerivForm_eq_interior_mextDeriv, TauCeti.SmoothForm.mextDeriv_mlieDerivForm, TauCeti.mlieDerivForm_apply_vectorField]
+    source: tauceti
+    match: partial
+    note: >-
+      The Lie derivative is defined by its local formula, and the second declaration says that
+      it is the derivative of the pullbacks along the flow. The third is the first assertion
+      of (1). The next two are (2) for degree at least 1 and for functions, and then (3) for
+      degree at least 1. The last is the formula with vector fields that is used for (4). The
+      product rule, (4), and (5) are in the next item.
+    checked: 2027-01-02
+  - decl: [TauCeti.LieAlgebroid.tangent, TauCeti.LieAlgebroid.tangent_extDeriv_toContMDiffSection, TauCeti.LieAlgebroid.evalAlternating_lieDeriv, TauCeti.LieAlgebroid.lieDeriv_wedge, TauCeti.LieAlgebroid.interior_lieDeriv, TauCeti.LieAlgebroid.lieDeriv_smul_left_zero, TauCeti.LieAlgebroid.lieDeriv_smul_left_succ, TauCeti.LieAlgebroid.lieDeriv_extDeriv]
+    source: tauceti
+    match: partial
+    note: >-
+      For the forms on a Lie algebroid over a Hausdorff manifold of finite dimension. The
+      first two declarations say that the tangent bundle is a Lie algebroid and that its
+      exterior derivative is the usual one. The third is the formula with vector fields for
+      the Lie derivative. Then the product rule in (1) and statement (4) follow. The next two
+      express the Lie derivative of ω along fX as f ι_X dω + d(f ι_X ω), and as f L_X ω for
+      functions. This gives (5). The last is (3) in every degree.
+    checked: 2027-01-02
+  - decl: [TauCeti.deRhamCohomology.map_eq_of_homotopy, TauCeti.Diffeotopy.mpullback_final_sub_mem_exactForms]
+    source: tauceti
+    match: partial
+    note: >-
+      Smoothly homotopic maps have the same pullback on the de Rham cohomology. For the
+      homotopy (p, s) ↦ θ(st, p) from the inclusion of M_t to θ_t this is (6). The second
+      declaration is the case of a smooth family of diffeomorphisms of M, such as the flow
+      of a complete vector field.
+    checked: 2027-01-02
+
+def:orientation-of-a-smooth-manifold:
+  - decl: [TauCeti.Manifold.Orientation, TauCeti.Orientable, TauCeti.Manifold.Orientation.neg, TauCeti.Manifold.Orientation.IsOrientationPreservingAt]
+    source: tauceti
+    match: definition
+    note: >-
+      An orientation is a continuous family of orientations of the tangent spaces, described
+      by the preferred charts. By TauCeti.orientable_iff_exists_smoothForm_ne_zero the notion
+      of an orientable manifold is the one of this page. That a map preserves orientations is
+      defined at a point.
+    checked: 2027-01-02
+
+prop:orientations-of-smooth-manifolds:
+  - decl: [TauCeti.Manifold.Orientation.ofTopForm, TauCeti.Manifold.Orientation.exists_ofTopForm_eq, TauCeti.Manifold.Orientation.ofTopForm_eq_of_eq_smul, TauCeti.orientable_iff_exists_smoothForm_ne_zero, TauCeti.isOrientedAtlas_setOf_isOrientationPreservingAt, TauCeti.IsOrientedAtlas.orientation, TauCeti.IsOrientedAtlas.orientation_spec, TauCeti.orientation_isOrientedAtlas_setOf_isOrientationPreservingAt, TauCeti.Manifold.Orientation.neg_ne_self, TauCeti.Manifold.Orientation.eq_or_eq_neg, TauCeti.Manifold.Orientation.pullback, IsLocalDiffeomorphAt.isOrientationPreservingAt_or_isOrientationReversingAt, IsPreconnected.isOrientationPreservingAt_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four declarations are (1): the orientation of a form without zeros, the
+      existence of such a form for every orientation, forms that differ by a positive
+      function, and the last sentence. The next four are (2), from an orientation to the atlas
+      of its positive charts and back. The next two are (3), and the last three are about (4).
+      That f*ω has no zeros, and that two forms with the same orientation differ by a positive
+      function, are not separate declarations in the list.
+    checked: 2027-01-02
+
+def:integral-of-a-form:
+  - decl: TauCeti.integralTopForm
+    source: tauceti
+    match: definition
+    note: >-
+      The integral over the whole oriented manifold, which may have a boundary, also in
+      dimension 0. The form need not be continuous, so the integral over a Borel set B is the
+      integral of the form that is equal to ω on B and to 0 elsewhere. The value is 0 if the
+      form does not have compact support or is not integrable.
+    checked: 2027-01-02
+
+thm:integral-of-a-form:
+  - decl: [TauCeti.IsSmoothForm.integrableTopForm, TauCeti.integralTopForm_eq_sum_disjointed_chart_integrals, TauCeti.integralTopForm_eq_chartIntegral, TauCeti.integralTopForm_add, TauCeti.integralTopForm_smul, TauCeti.integralTopForm_neg, Topology.IsOpenEmbedding.integralTopForm_mpullback_of_isOrientationPreservingAt, Topology.IsOpenEmbedding.integralTopForm_mpullback_of_isOrientationReversingAt, TauCeti.integralTopForm_smul_nonneg, TauCeti.integralTopForm_pos, TauCeti.integralTopForm_ofTopForm_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are about (1): a continuous form with compact support is
+      integrable, its integral is a finite sum of integrals in charts, and one chart is enough
+      if it contains the support. The next three are the linearity in (2) and the change of
+      the orientation. Then (3) for open embeddings, and (4) in dimension at least 1. The integral over a Borel set is
+      not a separate notion there, so the sum over two disjoint sets in (2) is not included.
+    checked: 2027-01-02
+
+def:domain-with-smooth-boundary:
+  - decl: [TauCeti.IsOutwardPointing, TauCeti.scalarRegularSublevelChartedSpace]
+    source: tauceti
+    match: related
+    note: >-
+      Outward vectors are defined for manifolds with boundary that are modelled on a
+      half-space. The set where a function with the regular value a is at most a is made into
+      such a manifold. A general notion of a domain in a manifold was not found.
+    checked: 2027-01-02
+
+prop:boundary-of-a-domain:
+  - decl: [TauCeti.exists_isOutwardPointingField, TauCeti.isOutwardPointing_iff_mvfderiv_neg, TauCeti.boundaryOrientation, TauCeti.boundaryOrientation_spec]
+    source: tauceti
+    match: partial
+    note: >-
+      For manifolds with boundary that are modelled on a half-space: the outward vector field
+      in (2), the statement that outward vectors do not depend on the boundary chart, and the
+      boundary orientation in (4), with the outward vector first.
+    checked: 2027-01-02
+  - decl: [TauCeti.isManifold_scalarRegularSublevel, TauCeti.boundary_scalarRegularSublevel, TauCeti.isOutwardPointing_scalarRegularSublevel_iff_mfderiv, TauCeti.boundaryOrientation_scalarRegularSublevel_spec]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (3), for the set {f ≤ a} with a regular value a of a function f on a manifold
+      without boundary, and the boundary orientation in (4) for this set.
+    checked: 2027-01-02
+
+thm:stokes-theorem-on-manifolds:
+  - decl: TauCeti.integralTopForm_mextDeriv
+    source: tauceti
+    match: partial
+    note: >-
+      Stokes' theorem for a form of class C¹ with compact support on an oriented manifold
+      with boundary, and the boundary orientation with the outward vector first. A domain in
+      a manifold without boundary is not a separate case there.
+    checked: 2027-01-02
+
+cor:consequences-of-stokes-theorem:
+  - decl: [TauCeti.integralTopForm_mextDeriv_eq_zero, TauCeti.mem_closedForms_of_finrank_le, TauCeti.integralTopForm_eq_zero_of_mem_exactForms, TauCeti.integralTopForm_ofTopForm_pos, TauCeti.integralTopForm_wedge_mextDeriv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the first sentence of (1). The next three give the second one:
+      a form of the highest degree is closed, the integral of an exact form over a compact
+      manifold is 0, and the integral of an orientation form is positive. The last is (3) for
+      manifolds without boundary, where the integral over the boundary is 0.
+    checked: 2027-01-02
+
+thm:no-smooth-retraction-onto-the-boundary:
+  - decl: TauCeti.noRetraction_diskBoundary
+    source: tauceti
+    match: partial
+    note: >-
+      The case of the closed unit ball in ℝⁿ, for all continuous maps. The proof there uses
+      singular homology and not Stokes' theorem. General domains were not found in Mathlib or
+      Tau Ceti at these commits.
+    checked: 2027-01-02
+
+prop:divergence-for-a-volume-form:
+  - decl: [TauCeti.mextDeriv_interior_riemannianVolumeForm, TauCeti.integral_divergence_eq_integralTopForm_boundaryRestriction, TauCeti.Manifold.integral_divergence_eq_zero, TauCeti.integral_divergence_eq_boundaryFlux, TauCeti.chartVolumeDensity_mul_divergence]
+    source: tauceti
+    match: partial
+    note: >-
+      For the volume form μ of an oriented Riemannian manifold, where the divergence is
+      defined by the metric. The first declaration is d(ι_Xμ) = (div X)μ. The second is (2) for
+      a manifold with boundary and a field with compact support. The third is the case without
+      boundary, and the fourth has the flux through the boundary as in (4). The last is the
+      formula in (1).
+    checked: 2027-01-02
+  - decl: TauCeti.forall_mpullback_flowOf_apply_eq_self_iff_of_mlieDerivForm_eq_smul
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (3) along every trajectory, for any differential form μ and any continuous
+      function g with L_Xμ = gμ, at the points where μ is not zero.
+    checked: 2027-01-02
+
+ex:forms-on-spheres-and-projective-spaces:
+  - decl: [Orientation.mpullback_neg_sphereVolumeForm, TauCeti.orientable_sphere, Orientation.integralTopForm_sphereOrientation_sphereVolumeForm, TauCeti.RealProjectiveSpace.not_orientable_projectivization_of_even]
+    source: tauceti
+    match: partial
+    note: >-
+      The sign (−1)ⁿ⁺¹ for the map x ↦ −x, the orientability of the sphere, the integral 4π
+      for the sphere in ℝ³, and the projective spaces of even positive dimension, which are
+      not orientable. For those of odd dimension no smooth orientation was found.
+    checked: 2027-01-02
+  - decl: TauCeti.RealProjectiveSpace.nonempty_homologicalOrientation_projectivization_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The real projective space of dimension N has an orientation in the sense of singular
+      homology if and only if N = 0 or N is odd.
+    checked: 2027-01-02
+
+prop:symplectic-form-on-the-cotangent-bundle:
+  - decl: [TauCeti.CotangentBundle.symplecticForm, TauCeti.CotangentBundle.symplecticForm_eq_neg_mextDeriv, TauCeti.CotangentBundle.inChartAt_symplecticForm_apply, TauCeti.CotangentBundle.isSymplectic_symplecticForm]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (1).
+    checked: 2027-01-02
+  - decl: [TauCeti.SmoothTwoForm.wedgePow_eq_factorial_smul_volumeForm, TauCeti.SmoothTwoForm.IsNondegenerate.volumeForm_apply_ne_zero, TauCeti.SmoothTwoForm.IsNondegenerate.volumeOrientation, TauCeti.SmoothTwoForm.IsNondegenerate.isHamiltonianVectorField_iff_eq, TauCeti.SmoothTwoForm.IsNondegenerate.contMDiff_hamiltonianVectorField, TauCeti.SmoothTwoForm.IsHamiltonianVectorField.apply_eq_of_isMIntegralCurve, TauCeti.SmoothTwoForm.IsHamiltonianVectorField.mpullback_flowOf_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      For every smooth non-degenerate two-form σ, and the last one for closed σ. The first
+      three declarations are (2). The others are (3): the field X_H exists, is unique, and is
+      smooth, H is constant on its integral curves, and the flow preserves σ. The formula for
+      X_H in a chart is not included.
+    checked: 2027-01-02

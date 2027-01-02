@@ -1,10 +1,10 @@
 # The reading guides of the area 53-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 53-XX:
   title: Differential geometry
-  topics: Riemannian metrics and manifolds
+  topics: Riemannian metrics and manifolds, and connections
   description: >-
-    Differential geometry in ModernMath: Riemannian metrics, Riemannian manifolds and their
-    local isometries, and hyperbolic metrics on surfaces.
+    Differential geometry in ModernMath: Riemannian metrics and manifolds, connections on
+    vector bundles, and hyperbolic metrics on surfaces.
   about:
     - >-
       A [Riemannian metric](53-differential-geometry/01-riemannian-metrics) gives an inner
@@ -16,6 +16,10 @@
       [conformal](53-differential-geometry/03-conformal-hyperbolic-metrics) if one is a
       positive function times the other. They measure the same angles, but their curvatures
       can differ.
+    - >-
+      A [connection](53-differential-geometry/04-connections-on-vector-bundles) on a vector
+      bundle differentiates its sections and moves the vectors of a fibre along curves. Its
+      curvature is a two-form.
 53Axx:
   title: Classical differential geometry
   topics: MSC2020 subjects
@@ -43,10 +47,10 @@
       spaces.
 53Cxx:
   title: Global differential geometry
-  topics: Riemannian manifolds and hyperbolic metrics
+  topics: Riemannian manifolds, connections, and hyperbolic metrics
   description: >-
     Global differential geometry in ModernMath: Riemannian manifolds, local isometries,
-    coverings, and hyperbolic metrics on closed surfaces.
+    connections on vector bundles, and hyperbolic metrics.
   about:
     - >-
       A [Riemannian manifold](53-differential-geometry/02-riemannian-manifolds) is a smooth
@@ -55,8 +59,11 @@
       [hyperbolic metrics on closed surfaces](53-differential-geometry/03-conformal-hyperbolic-metrics)
       changes a metric by a conformal factor.
     - >-
-      This sub-area is also for connections and curvature, foliations, geodesics, Einstein and
-      other special manifolds, symmetric and homogeneous spaces, spin geometry, submanifolds,
+      With a [connection on a vector bundle](53-differential-geometry/04-connections-on-vector-bundles)
+      one can compare the vectors in different fibres by parallel transport along a curve. The
+      curvature is zero if and only if there are parallel frames near every point.
+    - >-
+      This sub-area is also for foliations, geodesics, Einstein and other special manifolds, symmetric and homogeneous spaces, spin geometry, submanifolds,
       and minimal surfaces.
 53Dxx:
   title: Symplectic geometry, contact geometry
