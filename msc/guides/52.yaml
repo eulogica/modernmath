@@ -4,7 +4,7 @@
   topics: convex sets, polyhedra, and lattices
   description: >-
     Convex and discrete geometry in ModernMath: convex sets and functions, linear
-    inequalities, polyhedra, the Brunn–Minkowski inequality, and lattices.
+    inequalities, polyhedra, convex bodies, lattices, and convex polygons.
   about:
     - >-
       A subset of a real vector space is
@@ -20,7 +20,9 @@
       homomorphism from a lattice to the circle group is given by the inner product with a
       vector, and one asks for a
       [small vector](52-convex-and-discrete-geometry/09-characters-of-a-lattice-and-small-vectors)
-      with this property.
+      with this property. Another subject is how many points of the plane are needed to find
+      the vertices of a [convex polygon](52-convex-and-discrete-geometry/22-convexly-independent-points)
+      with a given number of vertices among them.
 52Axx:
   title: General convexity
   topics: convex sets, convex functions, and Brunn–Minkowski
@@ -57,8 +59,18 @@
       norm is [strictly convex](52-convex-and-discrete-geometry/20-strictly-convex-sets-and-norms)
       if the boundary of its unit ball contains no segment.
     - >-
-      This sub-area is also for convex bodies in two, three, and more dimensions, random
-      convex sets, the asymptotic theory of convex bodies, mixed volumes, and inequalities.
+      The nonempty compact convex sets, or
+      [convex bodies](52-convex-and-discrete-geometry/21-convex-bodies), can be added and have a
+      distance from each other, and in finite dimension a bounded sequence of them has a
+      convergent subsequence. A set is [ample](52-convex-and-discrete-geometry/23-ample-sets)
+      if the convex hull of each of its components is the whole space. A lower semicontinuous
+      convex function is the supremum of its
+      [affine minorants](52-convex-and-discrete-geometry/24-affine-minorants-of-convex-functions),
+      and its convex conjugate describes them.
+    - >-
+      This sub-area is also for the geometry of convex bodies in two, three, and more
+      dimensions, random convex sets, the asymptotic theory of convex bodies, mixed volumes,
+      and inequalities.
   start:
     - heading: Convex sets
       entries:
@@ -74,6 +86,12 @@
         - entry: 52-convex-and-discrete-geometry/20-strictly-convex-sets-and-norms
           text: Strictly convex sets and norms
           about: Uniqueness of midpoints and nearest points, and isometries.
+        - entry: 52-convex-and-discrete-geometry/21-convex-bodies
+          text: Convex bodies
+          about: Sums of convex bodies, the Hausdorff distance, and Blaschke's selection theorem.
+        - entry: 52-convex-and-discrete-geometry/23-ample-sets
+          text: Ample sets
+          about: Complements of subspaces, and averages of loops.
     - heading: Convex cones
       entries:
         - entry: 52-convex-and-discrete-geometry/17-convex-cones
@@ -93,6 +111,9 @@
         - entry: 52-convex-and-discrete-geometry/07-convex-functions-of-several-variables
           text: Convex functions of several variables
           about: Gradients, Hessian matrices, and strong convexity.
+        - entry: 52-convex-and-discrete-geometry/24-affine-minorants-of-convex-functions
+          text: Affine minorants and conjugates of convex functions
+          about: Suprema of affine functions, and the Fenchel–Moreau theorem.
 52Bxx:
   title: Polytopes and polyhedra
   topics: faces, vertices, and the Minkowski–Weyl theorem
@@ -110,10 +131,10 @@
       shellability, dissections and valuations, and isoperimetric problems.
 52Cxx:
   title: Discrete geometry
-  topics: characters of lattices and optimal metrics
+  topics: characters of lattices, optimal metrics, and convex polygons
   description: >-
-    Discrete geometry in ModernMath: the characters of a lattice and the small vectors that
-    represent them, and metrics that are adapted to an integral lattice.
+    Discrete geometry in ModernMath: characters of lattices, metrics that are adapted to an
+    integral lattice, and convexly independent points in the plane.
   about:
     - >-
       A homomorphism from a lattice in a Euclidean space to the circle group is given by the
@@ -123,6 +144,11 @@
       The bound depends on the inner product, and the page on
       [optimal metrics](52-convex-and-discrete-geometry/10-optimal-metrics-for-integral-lattices)
       chooses another one for which these determinants are large.
+    - >-
+      Points are [convexly independent](52-convex-and-discrete-geometry/22-convexly-independent-points)
+      if none of them belongs to the convex hull of the others. By a theorem of Erdős and
+      Szekeres every sufficiently large set of points in the plane, no three of which are on a
+      line, contains the vertices of a convex polygon with a given number of vertices.
     - >-
       This sub-area is also for lattices and convex bodies, packings and coverings, tilings
       and quasicrystals, rigidity, circle packings, arrangements, and oriented matroids.

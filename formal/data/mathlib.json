@@ -1529,6 +1529,14 @@
    "start": 618,
    "kind": "theorem"
   },
+  "Affine.Simplex.dist_lt_of_mem_closedInterior_of_strictConvexSpace": {
+   "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+   "module": "Mathlib.Analysis.Convex.StrictCombination",
+   "line": 130,
+   "end": 150,
+   "start": 130,
+   "kind": "lemma"
+  },
   "Affine.Simplex.dist_point_centroid": {
    "file": "Mathlib/Geometry/Euclidean/Simplex.lean",
    "module": "Mathlib.Geometry.Euclidean.Simplex",
@@ -4648,6 +4656,54 @@
    "end": 267,
    "start": 261,
    "kind": "def"
+  },
+  "AmpleSet": {
+   "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+   "module": "Mathlib.Analysis.Convex.AmpleSet",
+   "line": 56,
+   "end": 57,
+   "start": 54,
+   "kind": "def"
+  },
+  "AmpleSet.image_iff": {
+   "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+   "module": "Mathlib.Analysis.Convex.AmpleSet",
+   "line": 97,
+   "end": 99,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "AmpleSet.of_one_lt_codim": {
+   "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+   "module": "Mathlib.Analysis.Convex.AmpleSet",
+   "line": 128,
+   "end": 140,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "AmpleSet.preimage_iff": {
+   "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+   "module": "Mathlib.Analysis.Convex.AmpleSet",
+   "line": 107,
+   "end": 109,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "AmpleSet.union": {
+   "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+   "module": "Mathlib.Analysis.Convex.AmpleSet",
+   "line": 73,
+   "end": 82,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "AmpleSet.vadd_iff": {
+   "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+   "module": "Mathlib.Analysis.Convex.AmpleSet",
+   "line": 119,
+   "end": 121,
+   "start": 118,
+   "kind": "theorem"
   },
   "AnalyticAt": {
    "file": "Mathlib/Analysis/Analytic/Basic.lean",
@@ -44657,6 +44713,14 @@
    "start": 37,
    "kind": "theorem"
   },
+  "Convex.add_smul": {
+   "file": "Mathlib/Analysis/Convex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.Basic",
+   "line": 572,
+   "end": 575,
+   "start": 572,
+   "kind": "theorem"
+  },
   "Convex.condExp_mem": {
    "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
    "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
@@ -44671,6 +44735,14 @@
    "line": 37,
    "end": 40,
    "start": 36,
+   "kind": "theorem"
+  },
+  "Convex.convexIndependent_extremePoints": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 197,
+   "end": 203,
+   "start": 197,
    "kind": "theorem"
   },
   "Convex.exists_forall_hasDerivWithinAt": {
@@ -44815,6 +44887,54 @@
    "start": 33,
    "kind": "theorem"
   },
+  "ConvexBody": {
+   "file": "Mathlib/Analysis/Convex/Body.lean",
+   "module": "Mathlib.Analysis.Convex.Body",
+   "line": 44,
+   "end": 52,
+   "start": 41,
+   "kind": "structure"
+  },
+  "ConvexBody.coe_add": {
+   "file": "Mathlib/Analysis/Convex/Body.lean",
+   "module": "Mathlib.Analysis.Convex.Body",
+   "line": 127,
+   "end": 128,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "ConvexBody.coe_smul": {
+   "file": "Mathlib/Analysis/Convex/Body.lean",
+   "module": "Mathlib.Analysis.Convex.Body",
+   "line": 141,
+   "end": 142,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "ConvexBody.iInter_smul_eq_self": {
+   "file": "Mathlib/Analysis/Convex/Body.lean",
+   "module": "Mathlib.Analysis.Convex.Body",
+   "line": 205,
+   "end": 224,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "ConvexBody.smul_le_of_le": {
+   "file": "Mathlib/Analysis/Convex/Body.lean",
+   "module": "Mathlib.Analysis.Convex.Body",
+   "line": 148,
+   "end": 158,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "ConvexBody.zero_mem_of_symmetric": {
+   "file": "Mathlib/Analysis/Convex/Body.lean",
+   "module": "Mathlib.Analysis.Convex.Body",
+   "line": 90,
+   "end": 94,
+   "start": 89,
+   "kind": "theorem"
+  },
   "ConvexCone": {
    "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
    "module": "Mathlib.Geometry.Convex.Cone.Basic",
@@ -44922,6 +45042,46 @@
    "start": 338,
    "kind": "lemma"
   },
+  "ConvexIndependent": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 58,
+   "end": 59,
+   "start": 56,
+   "kind": "def"
+  },
+  "ConvexIndependent.comp_embedding": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 79,
+   "end": 83,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "ConvexIndependent.injective": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 71,
+   "end": 75,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "ConvexIndependent.mono": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 103,
+   "end": 105,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "ConvexIndependent.range": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 93,
+   "end": 100,
+   "start": 92,
+   "kind": "theorem"
+  },
   "ConvexOn": {
    "file": "Mathlib/Analysis/Convex/Function.lean",
    "module": "Mathlib.Analysis.Convex.Function",
@@ -44968,6 +45128,22 @@
    "line": 118,
    "end": 164,
    "start": 118,
+   "kind": "lemma"
+  },
+  "ConvexOn.exists_affine_le_of_lt": {
+   "file": "Mathlib/Analysis/Convex/Approximation.lean",
+   "module": "Mathlib.Analysis.Convex.Approximation",
+   "line": 67,
+   "end": 87,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "ConvexOn.exists_affine_le_of_lt_real": {
+   "file": "Mathlib/Analysis/Convex/Approximation.lean",
+   "module": "Mathlib.Analysis.Convex.Approximation",
+   "line": 89,
+   "end": 94,
+   "start": 89,
    "kind": "lemma"
   },
   "ConvexOn.exists_ge_of_mem_convexHull": {
@@ -45114,6 +45290,38 @@
    "start": 489,
    "kind": "lemma"
   },
+  "ConvexOn.real_sSup_affine_eq": {
+   "file": "Mathlib/Analysis/Convex/Approximation.lean",
+   "module": "Mathlib.Analysis.Convex.Approximation",
+   "line": 236,
+   "end": 240,
+   "start": 235,
+   "kind": "theorem"
+  },
+  "ConvexOn.real_sSup_of_countable_affine_eq": {
+   "file": "Mathlib/Analysis/Convex/Approximation.lean",
+   "module": "Mathlib.Analysis.Convex.Approximation",
+   "line": 243,
+   "end": 247,
+   "start": 242,
+   "kind": "theorem"
+  },
+  "ConvexOn.real_sSup_of_nat_affine_eq": {
+   "file": "Mathlib/Analysis/Convex/Approximation.lean",
+   "module": "Mathlib.Analysis.Convex.Approximation",
+   "line": 250,
+   "end": 255,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "ConvexOn.real_univ_sSup_affine_eq": {
+   "file": "Mathlib/Analysis/Convex/Approximation.lean",
+   "module": "Mathlib.Analysis.Convex.Approximation",
+   "line": 258,
+   "end": 260,
+   "start": 257,
+   "kind": "theorem"
+  },
   "ConvexOn.rightDeriv_eq_sInf_slope_of_mem_interior": {
    "file": "Mathlib/Analysis/Convex/Deriv.lean",
    "module": "Mathlib.Analysis.Convex.Deriv",
@@ -45129,6 +45337,14 @@
    "end": 575,
    "start": 571,
    "kind": "lemma"
+  },
+  "ConvexOn.sSup_affine_eq": {
+   "file": "Mathlib/Analysis/Convex/Approximation.lean",
+   "module": "Mathlib.Analysis.Convex.Approximation",
+   "line": 108,
+   "end": 122,
+   "start": 105,
+   "kind": "theorem"
   },
   "ConvexOn.secant_mono": {
    "file": "Mathlib/Analysis/Convex/Slope.lean",
@@ -59612,6 +59828,14 @@
    "end": 126,
    "start": 125,
    "kind": "lemma"
+  },
+  "Function.Injective.convexIndependent_iff_set": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 108,
+   "end": 114,
+   "start": 107,
+   "kind": "theorem"
   },
   "Function.Injective.isSeparatedMap": {
    "file": "Mathlib/Topology/SeparatedMap.lean",
@@ -136155,6 +136379,14 @@
    "start": 321,
    "kind": "theorem"
   },
+  "Set.Countable.isPathConnected_compl_of_one_lt_rank": {
+   "file": "Mathlib/Analysis/Normed/Module/Connected.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Connected",
+   "line": 45,
+   "end": 112,
+   "start": 43,
+   "kind": "theorem"
+  },
   "Set.Countable.isSeparable": {
    "file": "Mathlib/Topology/Bases.lean",
    "module": "Mathlib.Topology.Bases",
@@ -141033,6 +141265,14 @@
    "start": 254,
    "kind": "theorem"
   },
+  "StrictConvex.centerMass_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+   "module": "Mathlib.Analysis.Convex.StrictCombination",
+   "line": 33,
+   "end": 75,
+   "start": 33,
+   "kind": "lemma"
+  },
   "StrictConvex.convex": {
    "file": "Mathlib/Analysis/Convex/Strict.lean",
    "module": "Mathlib.Analysis.Convex.Strict",
@@ -141071,6 +141311,14 @@
    "line": 50,
    "end": 57,
    "start": 50,
+   "kind": "lemma"
+  },
+  "StrictConvex.sum_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+   "module": "Mathlib.Analysis.Convex.StrictCombination",
+   "line": 77,
+   "end": 82,
+   "start": 77,
    "kind": "lemma"
   },
   "StrictConvexOn": {
@@ -144270,6 +144518,14 @@
    "line": 28,
    "end": 29,
    "start": 28,
+   "kind": "theorem"
+  },
+  "Subsingleton.convexIndependent": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 64,
+   "end": 68,
+   "start": 63,
    "kind": "theorem"
   },
   "Subspace.dualAnnihilator_dualCoannihilator_eq": {
@@ -160354,6 +160610,22 @@
    "start": 150,
    "kind": "theorem"
   },
+  "ampleSet_empty": {
+   "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+   "module": "Mathlib.Analysis.Convex.AmpleSet",
+   "line": 68,
+   "end": 68,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "ampleSet_univ": {
+   "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+   "module": "Mathlib.Analysis.Convex.AmpleSet",
+   "line": 61,
+   "end": 64,
+   "start": 59,
+   "kind": "theorem"
+  },
   "analyticOrderAt": {
    "file": "Mathlib/Analysis/Analytic/Order.lean",
    "module": "Mathlib.Analysis.Analytic.Order",
@@ -163602,6 +163874,46 @@
    "start": 322,
    "kind": "theorem"
   },
+  "convexIndependent_iff_finset": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 173,
+   "end": 192,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "convexIndependent_iff_notMem_convexHull_sdiff": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 125,
+   "end": 133,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "convexIndependent_set_iff_inter_convexHull_subset": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 138,
+   "end": 147,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "convexIndependent_set_iff_notMem_convexHull_sdiff": {
+   "file": "Mathlib/Analysis/Convex/Independent.lean",
+   "module": "Mathlib.Analysis.Convex.Independent",
+   "line": 151,
+   "end": 159,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "convexOn_iff_convex_epigraph": {
+   "file": "Mathlib/Analysis/Convex/Function.lean",
+   "module": "Mathlib.Analysis.Convex.Function",
+   "line": 304,
+   "end": 306,
+   "start": 304,
+   "kind": "theorem"
+  },
   "convexOn_iff_slope_mono_adjacent": {
    "file": "Mathlib/Analysis/Convex/Slope.lean",
    "module": "Mathlib.Analysis.Convex.Slope",
@@ -164398,6 +164710,14 @@
    "line": 94,
    "end": 102,
    "start": 92,
+   "kind": "lemma"
+  },
+  "dist_affineCombination_lt_of_strictConvexSpace": {
+   "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+   "module": "Mathlib.Analysis.Convex.StrictCombination",
+   "line": 116,
+   "end": 124,
+   "start": 116,
    "kind": "lemma"
   },
   "dist_birkhoffAverage_apply_birkhoffAverage": {
@@ -171226,6 +171546,14 @@
    "start": 95,
    "kind": "theorem"
   },
+  "isPathConnected_compl_of_one_lt_codim": {
+   "file": "Mathlib/Analysis/Normed/Module/Connected.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Connected",
+   "line": 254,
+   "end": 259,
+   "start": 252,
+   "kind": "theorem"
+  },
   "isPathConnected_iff": {
    "file": "Mathlib/Topology/Connected/PathConnected.lean",
    "module": "Mathlib.Topology.Connected.PathConnected",
@@ -172863,6 +173191,14 @@
    "line": 713,
    "end": 716,
    "start": 713,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuousOn_iff_isClosed_epigraph": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 337,
+   "end": 351,
+   "start": 337,
    "kind": "theorem"
   },
   "lowerSemicontinuous_iff_isClosed_epigraph": {
@@ -175154,6 +175490,14 @@
    "end": 82,
    "start": 74,
    "kind": "theorem"
+  },
+  "norm_sum_lt_of_strictConvexSpace": {
+   "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+   "module": "Mathlib.Analysis.Convex.StrictCombination",
+   "line": 106,
+   "end": 112,
+   "start": 106,
+   "kind": "lemma"
   },
   "norm_sup_sub_sup_le_add_norm": {
    "file": "Mathlib/Analysis/Normed/Order/Lattice.lean",
@@ -178370,6 +178714,14 @@
    "end": 231,
    "start": 223,
    "kind": "theorem"
+  },
+  "sum_mem_ball_of_strictConvexSpace": {
+   "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+   "module": "Mathlib.Analysis.Convex.StrictCombination",
+   "line": 99,
+   "end": 104,
+   "start": 99,
+   "kind": "lemma"
   },
   "sum_trapezoidal_error_adjacent_intervals": {
    "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean",

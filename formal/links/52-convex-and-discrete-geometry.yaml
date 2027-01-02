@@ -1072,6 +1072,14 @@ thm:characterisations-of-strictly-convex-spaces:
       is 0 or that they are positive multiples of each other. Condition (6) and the implication from (4) were not found.
     checked: 2027-01-02
 
+prop:convex-combinations-in-strictly-convex-sets:
+  - decl: [StrictConvex.sum_mem_interior, StrictConvex.centerMass_mem_interior, sum_mem_ball_of_strictConvexSpace, norm_sum_lt_of_strictConvexSpace, dist_affineCombination_lt_of_strictConvexSpace, Affine.Simplex.dist_lt_of_mem_closedInterior_of_strictConvexSpace]
+    match: partial
+    note: >-
+      Item (1) over any ordered field, and the first assertion of item (2). The weights may be 0, but two different points must have
+      weights that are not 0. The last declaration is the second assertion of item (2) for the vertices of a simplex.
+    checked: 2027-01-02
+
 prop:equality-in-the-triangle-inequality:
   - decl: [norm_sum_eq_iff_exists_smul, norm_sum_eq_iff_pairwise_sameRay]
     match: same
@@ -1099,4 +1107,118 @@ thm:isometries-into-strictly-convex-spaces:
     match: partial
     note: >-
       The first assertion, for isometries between affine spaces: the isometry is the underlying map of an affine isometry. The converse was not found.
+    checked: 2027-01-02
+
+# 21-convex-bodies
+
+def:convex-body:
+  - decl: [ConvexBody]
+    match: definition
+    note: >-
+      A structure that consists of a subset of a real vector space with a topology and the proofs that it is convex, compact, and nonempty.
+    checked: 2027-01-02
+
+prop:sums-and-multiples-of-convex-bodies:
+  - decl: [ConvexBody.coe_add, ConvexBody.coe_smul, Convex.add_smul, ConvexBody.smul_le_of_le, ConvexBody.zero_mem_of_symmetric]
+    match: partial
+    note: >-
+      The sums and the multiples of convex bodies are convex bodies whose sets are the sum and the multiple of the sets. The third declaration is
+      item (3) for all convex sets over an ordered field, and the last two are items (4) and (5). The rules in item (2) belong to instances
+      without a name in the same file: the convex bodies form a commutative monoid, on which the real numbers act by additive maps, and a module over
+      the nonnegative real numbers.
+    checked: 2027-01-02
+
+prop:intersection-of-dilations:
+  - decl: [ConvexBody.iInter_smul_eq_self]
+    match: partial
+    note: >-
+      For convex bodies in a seminormed space whose topology is Hausdorff. The page treats closed convex sets in topological vector spaces.
+    checked: 2027-01-02
+
+# 22-convexly-independent-points
+
+def:convexly-independent:
+  - decl: [ConvexIndependent]
+    match: definition
+    note: >-
+      For families in a module over any semiring with a partial order. A set is regarded as the family of its elements.
+    checked: 2027-01-02
+
+prop:convexly-independent-families:
+  - decl: [Subsingleton.convexIndependent, ConvexIndependent.comp_embedding, ConvexIndependent.mono, ConvexIndependent.injective, ConvexIndependent.range, Function.Injective.convexIndependent_iff_set, convexIndependent_set_iff_inter_convexHull_subset]
+    match: partial
+    note: >-
+      Items (1), (2), and (3), over any semiring with a partial order. Item (4) on affine maps was not found.
+    checked: 2027-01-02
+
+prop:criteria-for-convex-independence:
+  - decl: [convexIndependent_iff_notMem_convexHull_sdiff, convexIndependent_set_iff_notMem_convexHull_sdiff, convexIndependent_iff_finset]
+    match: partial
+    note: >-
+      The equivalence of (a) and (b), for families and for sets, and a form of the equivalence of (a) and (c), in which the sets in the
+      definition are finite. Condition (d) was not found.
+    checked: 2027-01-02
+
+thm:extreme-points-and-convex-independence:
+  - decl: [Convex.convexIndependent_extremePoints, extremePoints_convexHull_subset]
+    match: partial
+    note: >-
+      The first declaration is item (1), and the second one is the first assertion of item (2). The equivalence in item (2) was not found.
+    checked: 2027-01-02
+
+# 23-ample-sets
+
+def:ample-set:
+  - decl: [AmpleSet]
+    match: definition
+    note: >-
+      For subsets of a real vector space with a topology. The component of a point x of s is the connected component of x in s.
+    checked: 2027-01-02
+
+prop:operations-on-ample-sets:
+  - decl: [ampleSet_empty, ampleSet_univ, AmpleSet.union, AmpleSet.image_iff, AmpleSet.preimage_iff, AmpleSet.vadd_iff]
+    match: partial
+    note: >-
+      Item (1), for the whole space only if it is normed, item (2) for two sets, and item (3) for continuous affine equivalences and translations.
+      Item (4) was not found.
+    checked: 2027-01-02
+
+thm:complements-of-affine-subspaces:
+  - decl: [AmpleSet.of_one_lt_codim, isPathConnected_compl_of_one_lt_codim]
+    match: partial
+    note: >-
+      Item (1) for linear subspaces. Items (2) and (3) were not found.
+    checked: 2027-01-02
+
+ex:ample-sets:
+  - decl: [Set.Countable.isPathConnected_compl_of_one_lt_rank]
+    match: partial
+    note: >-
+      The first assertion of item (2): the complement of a countable set in a space of dimension at least 2 is path-connected.
+    checked: 2027-01-02
+
+# 24-affine-minorants-of-convex-functions
+
+prop:epigraphs-of-convex-functions:
+  - decl: [convexOn_iff_convex_epigraph, lowerSemicontinuousOn_iff_isClosed_epigraph]
+    match: partial
+    note: >-
+      Items (1) and (3). The first declaration is for functions with values in an ordered module, and the second one is for functions with values in a linear order, on a closed
+      subset of any topological space. Item (2) was not found in this form.
+    checked: 2027-01-02
+
+thm:affine-minorant-through-a-point:
+  - decl: [ConvexOn.exists_affine_le_of_lt, ConvexOn.exists_affine_le_of_lt_real]
+    match: partial
+    note: >-
+      For a closed convex set and a function that is lower semicontinuous on it. The space is real or complex, and the real part of a continuous
+      linear form is used. The second declaration is the case of the real line.
+    checked: 2027-01-02
+
+thm:suprema-of-affine-minorants:
+  - decl: [ConvexOn.real_sSup_affine_eq, ConvexOn.real_sSup_of_countable_affine_eq, ConvexOn.real_sSup_of_nat_affine_eq, ConvexOn.sSup_affine_eq, ConvexOn.real_univ_sSup_affine_eq]
+    match: partial
+    note: >-
+      The implication from (a) to (b), and the last assertion, if the convex set is closed; the supremum is that of the functions on the set. For the last assertion the whole space is assumed to be
+      hereditarily Lindelöf. The last two declarations are the version with the real parts of complex linear forms and the version for functions on the whole space.
     checked: 2027-01-02

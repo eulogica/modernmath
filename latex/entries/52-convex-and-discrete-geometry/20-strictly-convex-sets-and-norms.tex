@@ -11,6 +11,7 @@ This page contains the following statements.
 \item Proposition~\ref{prop:strict-convexity-and-segments}: strict convexity and segments in the boundary.
 \item Proposition~\ref{prop:extreme-points-of-strictly-convex-sets}: the extreme points of a strictly convex set.
 \item Definition~\ref{def:strictly-convex-space} and Theorem~\ref{thm:characterisations-of-strictly-convex-spaces}: strictly convex normed spaces and their descriptions.
+\item Proposition~\ref{prop:convex-combinations-in-strictly-convex-sets}: convex combinations of several points.
 \item Proposition~\ref{prop:equality-in-the-triangle-inequality}: equality in the triangle inequality for several vectors.
 \item Example~\ref{ex:strictly-convex-spaces}: inner product spaces, uniformly convex spaces, and a strictly convex norm on $c_0$.
 \item Proposition~\ref{prop:betweenness-in-strictly-convex-spaces}: points between two points.
@@ -121,6 +122,25 @@ By (2) we have $x'=y'$, so $y=cx$ with $c=\|y\|/\|x\|$.
 $f(x)=f(y)=1$, in contradiction to (6).
 \end{proof}
 
+\begin{proposition}[Convex combinations in strictly convex sets]\label{prop:convex-combinations-in-strictly-convex-sets}
+\uses{def:strictly-convex-set, def:strictly-convex-space, def:convex-hull}
+Let $z_1,\dots,z_n$ be points of $E$, and let $w_1,\dots,w_n>0$ be numbers with $w_1+\dots+w_n=1$.
+\begin{enumerate}
+\item If the points $z_i$ belong to a strictly convex set $S$ and are not all equal, then $\sum_iw_iz_i\in\operatorname{int}S$.
+\item Let $E=X$ be a strictly convex normed space, $p\in X$, and $r\ge0$ with $\|z_i-p\|\le r$ for all $i$. If the points $z_i$ are not all equal, then $\|\sum_iw_iz_i-p\|<r$. So every point $x$ of the convex hull of $\{z_1,\dots,z_n\}$ that is different from $z_1,\dots,z_n$ satisfies $\|x-p\|<r$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:strictly-convex-sets, thm:convex-hull-combinations}
+(1) Let $x=\sum_iw_iz_i$. Since the points are not all equal, there is $i$ with $z_i\ne x$, and $w_i<1$. The point $y=\frac1{1-w_i}\sum_{j\ne i}w_jz_j$ belongs to the convex set $S$, and $x=w_iz_i+(1-w_i)y$. If $y=z_i$, then $x=z_i$, which is not the case. So $x\in\operatorname{int}S$, because $S$ is strictly convex.
+
+(2) Since the points are not all equal, $r>0$. The closed ball with centre $p$ and radius $r$ is strictly convex by Proposition~\ref{prop:strictly-convex-sets}(3), and its interior is the open ball. So the first assertion follows from (1). By Theorem~\ref{thm:convex-hull-combinations} a point $x$ of the convex hull is a convex combination of some of the points $z_i$
+with positive weights. If these points are all equal, then $x$ is one of them. Otherwise the first assertion applies.
+\end{proof}
+
+For example, all points of a triangle in the Euclidean plane other than the vertices have a smaller distance from a given point $p$ than the vertex that is farthest from $p$.
+
 \begin{proposition}[Equality in the triangle inequality]\label{prop:equality-in-the-triangle-inequality}
 \uses{def:strictly-convex-space}
 Let $X$ be strictly convex and let $x_1,\dots,x_n\in X$. Then $\|x_1+\dots+x_n\|=\|x_1\|+\dots+\|x_n\|$ if and only if there is $v\in X$ with $x_i=\|x_i\|v$ for all $i$.
@@ -229,5 +249,5 @@ and extend it to other situations \cite[pp.~1--2 and~6]{MuraskoSzczepanski2026}.
 % formalisation-note
 
 The statements are formalised in Mathlib. Strictly convex sets are in \nolinkurl{Mathlib/Analysis/Convex/Strict.lean} (by Yaël Dillies) and \nolinkurl{Mathlib/Analysis/Convex/Topology.lean} (by Alexander Bentkamp and Yury Kudryashov), their extreme points in \nolinkurl{Mathlib/Analysis/Convex/Strict/Extreme.lean} (by Monica Omar), strictly convex normed spaces in
-\nolinkurl{Mathlib/Analysis/Convex/StrictConvexSpace.lean} (by Yaël Dillies and Yury Kudryashov), equality in the triangle inequality for several vectors in \nolinkurl{Mathlib/Analysis/Convex/TriangleEquality.lean} (by Matteo Cipollina and Michail Karatarakis), and the results on betweenness and isometries in
+\nolinkurl{Mathlib/Analysis/Convex/StrictConvexSpace.lean} (by Yaël Dillies and Yury Kudryashov), convex combinations of several points in \nolinkurl{Mathlib/Analysis/Convex/StrictCombination.lean} (by Joseph Myers), equality in the triangle inequality for several vectors in \nolinkurl{Mathlib/Analysis/Convex/TriangleEquality.lean} (by Matteo Cipollina and Michail Karatarakis), and the results on betweenness and isometries in
 \nolinkurl{Mathlib/Analysis/Convex/StrictConvexBetween.lean} (by Joseph Myers).
