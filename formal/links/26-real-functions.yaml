@@ -2090,7 +2090,7 @@ prop:rules-infinite-limits:
     note: >-
       The first declaration is written for products, and the attribute to_additive derives item (1)
       from it. The second one is item (2) for a sequence with a positive real limit. The last two are
-      item (3) for the sequence 1/a_n. The examples in item (4) are not there.
+      item (3) for the sequence 1/aₙ. The examples in item (4) are not there.
     checked: 2027-01-02
 
 ex:limits-of-quotients:
@@ -2146,7 +2146,7 @@ thm:number-e:
     match: partial
     note: >-
       For x = 1 the first declaration bounds exp(1) by a partial sum of the series and a remainder that is
-      a little larger than the one of item (2), and the second one is the limit of (1+1/n)^n. Mathlib
+      a little larger than the one of item (2), and the second one is the limit of (1 + 1/n)ⁿ. Mathlib
       defines e as exp(1). Its irrationality and the monotonicity in item (1) were not found in Mathlib or
       Tau Ceti at these commits.
     checked: 2027-01-02
@@ -2155,7 +2155,7 @@ thm:exponential-limit:
   - decl: [Complex.tendsto_one_add_pow_exp_of_tendsto, Real.tendsto_one_add_pow_exp_of_tendsto, Complex.tendsto_one_add_div_pow_exp, Real.tendsto_one_add_div_pow_exp]
     match: same
     note: >-
-      The hypothesis is that n g(n) tends to t, and the conclusion is about (1+g(n))^n.
+      The hypothesis is that n g(n) tends to t, and the conclusion is about (1 + g(n))ⁿ.
     checked: 2027-01-02
 
 prop:growth-of-sequences:
@@ -2177,8 +2177,8 @@ thm:stolz-cesaro:
     source: tauceti
     match: partial
     note: >-
-      For ℓ ≠ 0, a_{n+1}-a_n for S(n), and ℓ b_n for G(n), this is item (1) for a real limit if the numbers
-      b_n are not negative. It is stated for sequences in normed groups.
+      For ℓ ≠ 0, aₙ₊₁ - aₙ for S(n), and ℓ bₙ for G(n), this is item (1) for a real limit if the numbers
+      bₙ are not negative. It is stated for sequences in normed groups.
     checked: 2027-01-02
 
 # 21-continuous-functions-of-one-variable
