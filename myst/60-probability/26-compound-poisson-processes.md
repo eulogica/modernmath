@@ -684,7 +684,10 @@ The formula for the characteristic function and the uniqueness of the Lévy meas
 measure (Lemma 7.1, pp. 147–148 of {cite}`Kallenberg2021`). He derives the characterisation by stationary independent increments from the
 theory of Markov processes with jumps (Corollary 13.8, p. 283 of {cite}`Kallenberg2021`). The proof on this page is direct: it observes
 the process at the multiples of $2^{-n}$. Durrett computes the mean and the variance and gives the compound Poisson distributions as an
-example of infinitely divisible distributions (Theorem 3.7.3, pp. 177–178, and Example 3.9.5, p. 194 of {cite}`Durrett2019`). The part on
+example of infinitely divisible distributions (Theorem 3.7.3, pp. 177–178, and Example 3.9.5, p. 194 of {cite}`Durrett2019`). Shreve
+studies the processes with real jumps as models for prices, proves that the process is a martingale after its mean is subtracted, and
+computes the moment-generating function. The book uses this function to outline a proof that a process with finitely many heights of
+jumps splits into independent Poisson processes, one for each height (Section 11.3, pp. 468–473 of {cite}`Shreve2004`). The part on
 random measures follows Last and Penrose (Chapters 3 and 5 of {cite}`LastPenrose2018`). They use the name compound Poisson process in a
 wider sense, for random measures on general spaces (p. 153 of {cite}`LastPenrose2018`).
 
