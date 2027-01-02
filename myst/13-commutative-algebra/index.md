@@ -11,11 +11,11 @@ their primary codes. Each sub-area below links to its page in the
 [tree of ModernMath](https://modernmath.com/msc/13-XX/), with its subjects and the pages
 in it. Permanent tags assigned in this area begin with N.
 
-* [13Axx General commutative ring theory](https://modernmath.com/msc/13Axx/): prime and
-  maximal ideals, the radical of an ideal, the Chinese remainder theorem, local rings,
+* [13Axx General commutative ring theory](https://modernmath.com/msc/13Axx/): units,
+  zero divisors, ideals, and quotient rings, prime and maximal ideals, the radical of an ideal, the Chinese remainder theorem, local rings,
   localisation, associated prime ideals, primary decomposition, and graded rings.
 * [13Bxx Commutative ring extensions and related topics](https://modernmath.com/msc/13Bxx/):
-  integral elements, the prime ideals of integral extensions, normal domains and the
+  polynomials in one variable and their zeros, integral elements, the prime ideals of integral extensions, normal domains and the
   finiteness of the integral closure, the localisation of modules, and the adic completion
   of rings and modules.
 * [13Cxx Theory of modules and ideals in commutative rings](https://modernmath.com/msc/13Cxx/):

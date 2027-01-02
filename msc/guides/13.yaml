@@ -7,9 +7,11 @@
     Noetherian rings, Dedekind domains, and the Nullstellensatz.
   about:
     - >-
-      Commutative algebra studies commutative rings and the modules over them. An ideal is
-      [prime](13-commutative-algebra/01-prime-ideals-and-localisation) if the quotient by it
-      is an integral domain. The
+      Commutative algebra studies commutative rings and the modules over them. The place to
+      begin is the page on
+      [ideals and quotient rings](13-commutative-algebra/22-commutative-rings-and-quotient-rings).
+      An ideal is [prime](13-commutative-algebra/01-prime-ideals-and-localisation) if the
+      quotient by it is an integral domain. The
       [Krull dimension](13-commutative-algebra/07-krull-dimension-and-height) of a ring is the
       supremum of the lengths of the chains of its prime ideals. In a
       [Noetherian ring](13-commutative-algebra/04-noetherian-rings) every ideal is generated
@@ -23,13 +25,15 @@
       polynomials.
 13Axx:
   title: General commutative ring theory
-  topics: prime ideals, localisation, primary decomposition, and graded rings
+  topics: ideals, quotient rings, localisation, primary decomposition, and graded rings
   description: >-
-    Commutative rings: prime and maximal ideals, the Chinese remainder theorem, local rings,
-    localisation, primary decomposition, and graded rings.
+    Commutative rings: units and zero divisors, ideals and quotient rings, prime and maximal
+    ideals, localisation, primary decomposition, and graded rings.
   about:
     - >-
-      An ideal of a commutative ring is
+      The [first notions](13-commutative-algebra/22-commutative-rings-and-quotient-rings) are
+      units, zero divisors, ideals, and quotient rings, with the integers modulo \(n\) as the
+      main example. An ideal of a commutative ring is
       [prime](13-commutative-algebra/01-prime-ideals-and-localisation) if the quotient by it
       is an integral domain, and maximal if the quotient is a field. Localisation gives
       inverses to chosen elements of the ring. A
@@ -43,13 +47,14 @@
       characteristic \(p\), invariant theory, and the combinatorics of commutative rings.
 13Bxx:
   title: Commutative ring extensions and related topics
-  topics: integral extensions, normal domains, localisation, and completion
+  topics: polynomials, integral extensions, normal domains, localisation, and completion
   description: >-
-    Extensions of commutative rings: integral elements, the prime ideals of integral
-    extensions, normal domains, localisation of modules, and adic completion.
+    Extensions of commutative rings: polynomials in one variable, integral elements, normal
+    domains, localisation of modules, and adic completion.
   about:
     - >-
-      An element of a commutative ring is
+      [Polynomials in one variable](13-commutative-algebra/23-polynomials-in-one-variable)
+      can be divided with remainder, and their zeros correspond to linear factors. An element of a commutative ring is
       [integral](13-commutative-algebra/03-integral-extensions) over a subring if it is a root
       of a polynomial with coefficients in the subring and leading coefficient \(1\). An
       integral domain is [normal](13-commutative-algebra/19-normal-domains) if it contains all
@@ -59,8 +64,8 @@
       [adic completion](13-commutative-algebra/09-adic-completion) of a module replaces it by
       the compatible systems of residues modulo the powers of an ideal.
     - >-
-      This sub-area is also for Galois theory of commutative rings, polynomials, and étale
-      and flat extensions.
+      This sub-area is also for Galois theory of commutative rings, polynomials in several
+      variables, and étale and flat extensions.
 13Cxx:
   title: Theory of modules and ideals in commutative rings
   topics: Krull dimension, flatness, torsion, and the Picard group

@@ -3575,3 +3575,293 @@ prop:multiplicity-of-hypersurfaces:
       The Hilbert–Samuel function of a quotient of the local ring of affine space at a rational point as
       the dimension of a quotient of the polynomial ring. The formula of part (2) was not found.
     checked: 2026-12-29
+
+# 22-commutative-rings-and-quotient-rings
+
+def:units-zero-divisors-and-fields:
+  - decl: [IsUnit, nonZeroDivisors, IsNilpotent, IsDomain, IsField]
+    match: definition
+    note: >-
+      Mathlib has the set of the elements that are not zero divisors: r is in nonZeroDivisors R
+      if rx = 0 implies x = 0. So in a nonzero ring the element 0 is outside this set, although
+      it is not a zero divisor on the page. In IsNilpotent the exponent may be 0, which makes no
+      difference, because x⁰ = 0 only in the zero ring.
+    checked: 2027-01-02
+
+prop:units-and-zero-divisors:
+  - decl: [IsUnit.mem_nonZeroDivisors, mul_cancel_left_mem_nonZeroDivisors,
+      isUnit_iff_mem_nonZeroDivisors_of_finite, Finite.isField_of_domain, nilradical,
+      IsNilpotent.isUnit_add_left_of_commute]
+    match: partial
+    note: >-
+      The declarations are, in this order, the second part of (1), (2), the two parts of (3), the
+      first part of (4), and (5). The third one holds for finite rings that need not be
+      commutative. That a nonzero nilpotent element is a zero divisor is not among these
+      declarations.
+    checked: 2027-01-02
+
+prop:elements-of-integers-modulo-n:
+  - decl: [ZMod.isUnit_iff_coprime, isUnit_iff_mem_nonZeroDivisors_of_finite,
+      CharP.char_is_prime_or_zero]
+    match: partial
+    note: >-
+      The first two declarations give (1), for the class of a natural number. For a prime number
+      p the field structure of ℤ/pℤ is an instance without a name in
+      Mathlib/Algebra/Field/ZMod.lean. The last declaration, applied to the ring ℤ/nℤ of
+      characteristic n, shows that n is a prime number if ℤ/nℤ is an integral domain. The
+      statements (2) and (3) are not among these declarations.
+    checked: 2027-01-02
+
+def:ring-homomorphism-and-ideal:
+  - decl: [RingHom, RingHom.ker, RingEquiv, Subring, Ideal, Ideal.span]
+    match: definition
+    note: >-
+      Ideal.span s is the smallest left ideal that contains s. For a commutative ring it is the set
+      of the sums in the definition.
+    checked: 2027-01-02
+
+prop:operations-on-ideals:
+  - decl: [RingHom.injective_iff_ker_eq_bot, RingHom.range, Ideal.comap,
+      Ideal.mem_map_iff_of_surjective, Submodule.mem_sup, Ideal.mul_le_inf,
+      Ideal.mul_eq_inf_of_coprime, Ideal.span_singleton_mul_span_singleton, IsBezout.span_gcd]
+    match: partial
+    note: >-
+      The first four declarations give (1), and the next three give (2). The ideals of ℤ are
+      principal by EuclideanDomain.instIsPrincipalIdealRing, the last two declarations give the
+      generators of the product and of the sum of two principal ideals, and the generator of the
+      intersection is not among the declarations.
+    checked: 2027-01-02
+
+thm:quotient-ring:
+  - decl: [Ideal.Quotient.commRing, Ideal.Quotient.mk, Ideal.Quotient.mk_surjective, Ideal.mk_ker,
+      Ideal.Quotient.lift, Ideal.Quotient.ringHom_ext, Ideal.ker_quotient_lift]
+    match: same
+    note: >-
+      The first four declarations are (1). Ideal.Quotient.lift is the homomorphism of (2), ringHom_ext
+      is its uniqueness, and ker_quotient_lift is its kernel. Its image is that of f, because the
+      map from R to R/I is surjective.
+    checked: 2027-01-02
+
+thm:isomorphism-theorems-for-rings:
+  - decl: [RingHom.quotientKerEquivRange, RingCon.comapQuotientEquivRange,
+      DoubleQuot.quotQuotEquivQuotOfLE]
+    match: same
+    note: >-
+      The second declaration is stated with congruences of rings in place of ideals. It is (2) if f is
+      the inclusion of the subring T and the congruence is that of the ideal I: the range is then
+      the image of T in R/I, which is (T + I)/I.
+    checked: 2027-01-02
+
+prop:fields-and-ideals:
+  - decl: [Ring.isField_iff_isSimpleOrder_ideal, RingHom.injective]
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (1) and (2): the ideals form an order with exactly
+      two elements. The second says that (1) implies (3). That (3) implies (1) is not among these
+      declarations.
+    checked: 2027-01-02
+
+thm:field-of-fractions:
+  - decl: [FractionRing, IsFractionRing.toField, IsFractionRing.injective,
+      IsFractionRing.div_surjective, IsFractionRing.lift, IsFractionRing.lift_unique,
+      IsFractionRing.lift_fieldRange, FractionRing.algEquiv]
+    match: same
+    note: >-
+      Mathlib defines the field of fractions as the localisation with respect to the elements that are
+      not zero divisors. The declarations are its construction and field structure, the embedding of
+      the ring and the form of the elements, the homomorphism of (2) with its uniqueness and its
+      image, and the isomorphism of (3).
+    checked: 2027-01-02
+
+thm:characteristic-and-prime-field:
+  - decl: [Int.castRingHom, ringChar, ringChar.spec, CharP.char_is_prime_or_zero, Subfield.botEquivRat,
+      Subfield.bot_eq_of_zmod_algebra, add_pow_char, frobenius, frobenius_inj]
+    match: partial
+    note: >-
+      The declarations are the homomorphism of (1) and the characteristic, (2), the two cases of (3)
+      for the smallest subfield ⊥, and (4). The last one says that the Frobenius homomorphism is
+      injective if 0 is the only nilpotent element. The converse is not among these declarations.
+    checked: 2027-01-02
+
+thm:quadratic-extension-of-a-ring:
+  - decl: [QuadraticAlgebra, QuadraticAlgebra.omega_mul_omega_eq_mk, QuadraticAlgebra.lift,
+      QuadraticAlgebra.starAlgEquiv, QuadraticAlgebra.norm, QuadraticAlgebra.algebraMap_norm_eq_mul_star,
+      QuadraticAlgebra.isUnit_iff_norm_isUnit]
+    match: partial
+    note: >-
+      QuadraticAlgebra R a b consists of the elements x + yω with ω² = a + bω, and the ring of the page
+      is the case a = d and b = 0. The declarations give (1), (2) for algebras over R, and (3). The
+      criterion for an integral domain in (4) is not among these declarations.
+    checked: 2027-01-02
+  - decl: QuadraticAlgebra.isField_iff_not_isSquare
+    source: tauceti
+    match: partial
+    note: >-
+      This is the second statement of (4) for a field K: the algebra QuadraticAlgebra K r 0 is a field if
+      and only if r is not a square in K.
+    checked: 2027-01-02
+
+prop:idempotents-and-products:
+  - decl: [IsIdempotentElem, IsIdempotentElem.one_sub, RingHom.prod_bijective_of_isIdempotentElem]
+    match: partial
+    note: >-
+      The last declaration says that R → R/(e) × R/(f) is bijective if e and f are idempotent with
+      ef = 0 and e + f = 1. This is (1) with the rings R/(1 − e) and R/(e) in place of eR and (1 − e)R.
+      The criterion in (2) is not among these declarations.
+    checked: 2027-01-02
+
+ex:dual-numbers-and-functions:
+  - decl: [DualNumber, TrivSqZeroExt.isUnit_iff_isUnit_fst, DualNumber.isNilpotent_iff_eps_dvd,
+      DualNumber.ideal_trichotomy]
+    match: partial
+    note: >-
+      These declarations are the statements of (1) on units, nilpotent elements, and ideals. The rings
+      of functions in (2) and (3) are not covered.
+    checked: 2027-01-02
+
+# 23-polynomials-in-one-variable
+
+def:polynomial-ring-in-one-variable:
+  - decl: [Polynomial, Polynomial.degree, Polynomial.leadingCoeff, Polynomial.Monic]
+    match: definition
+    note: >-
+      The ring of coefficients may be any semiring. The degree of 0 is the smallest element ⊥,
+      which plays the part of −∞ on the page.
+    checked: 2027-01-02
+
+prop:degree-of-sums-and-products:
+  - decl: [Polynomial.C_injective, Polynomial.degree_add_le,
+      Polynomial.degree_add_eq_left_of_degree_lt, Polynomial.degree_mul_le, Polynomial.degree_mul',
+      Polynomial.degree_mul, Polynomial.isUnit_iff]
+    match: same
+    note: >-
+      The first declaration is the second claim of (1), the next four are (2), and the last two
+      are the statements on the degree and the units in (3). The ring structure of A[X] is an
+      instance in Mathlib/Algebra/Polynomial/Basic.lean. That A[X] is an integral domain if A is
+      one is an instance in Mathlib/Algebra/Polynomial/Degree/Domain.lean.
+    checked: 2027-01-02
+
+thm:homomorphisms-from-a-polynomial-ring:
+  - decl: [Polynomial.eval₂RingHom, Polynomial.ringHom_ext, Polynomial.aevalEquiv]
+    match: general
+    note: >-
+      The first declaration is the homomorphism ψ and the second its uniqueness. The third is the
+      bijection b ↦ ψ for algebras over A. The rings of coefficients may be semirings.
+    checked: 2027-01-02
+
+thm:division-of-polynomials-with-remainder:
+  - decl: [Polynomial.modByMonic_add_div, Polynomial.degree_modByMonic_lt,
+      Polynomial.div_modByMonic_unique, Polynomial.map_mod_divByMonic]
+    match: partial
+    note: >-
+      Existence, uniqueness, and the change of the ring, for a monic divisor g. The case of an
+      invertible leading coefficient c follows, because c⁻¹g is monic; it is not among these
+      declarations. The last one is for an arbitrary homomorphism in place of the inclusion of
+      A in B.
+    checked: 2027-01-02
+
+prop:quotient-by-a-monic-polynomial:
+  - decl: [AdjoinRoot, AdjoinRoot.powerBasis', AdjoinRoot.lift, AdjoinRoot.eval₂_root]
+    match: partial
+    note: >-
+      AdjoinRoot g is the ring A[X]/(g). The second declaration is the basis 1, x, …, xⁿ⁻¹ of (1),
+      the third the homomorphism of (2), and the fourth says that x is a zero of g. The two
+      isomorphisms of (3) are not among these declarations.
+    checked: 2027-01-02
+
+prop:zeros-and-multiplicity:
+  - decl: [Polynomial.modByMonic_X_sub_C_eq_C_eval, Polynomial.dvd_iff_isRoot,
+      Polynomial.rootMultiplicity, Polynomial.exists_eq_pow_rootMultiplicity_mul_and_not_dvd,
+      Polynomial.le_rootMultiplicity_iff, Polynomial.eval_divByMonic_pow_rootMultiplicity_ne_zero]
+    match: partial
+    note: >-
+      The first two declarations are (1). The others define the multiplicity as the largest
+      exponent and give f = (X − a)ᵐg with g(a) ≠ 0. The uniqueness of m and g is not among
+      these declarations.
+    checked: 2027-01-02
+
+thm:number-of-zeros-of-a-polynomial:
+  - decl: [Polynomial.exists_prod_multiset_X_sub_C_mul, Polynomial.count_roots,
+      Polynomial.card_roots']
+    match: same
+    note: >-
+      The roots of a polynomial form a multiset in which each root occurs as often as its
+      multiplicity says. The first declaration gives the factorisation for all roots together,
+      with a last factor that has no root in A.
+    checked: 2027-01-02
+
+thm:interpolation-over-a-field:
+  - decl: [Lagrange.interpolate, Lagrange.eval_interpolate_at_node, Lagrange.degree_interpolate_lt,
+      Lagrange.eq_interpolate_iff]
+    match: partial
+    note: >-
+      The polynomial of the formula, its values, its degree, and its uniqueness. The description
+      of all polynomials with the given values is not among these declarations.
+    checked: 2027-01-02
+
+prop:polynomials-and-polynomial-functions:
+  - decl: [Polynomial.funext, Polynomial.eq_of_infinite_eval_eq,
+      Polynomial.eq_zero_of_natDegree_lt_card_of_eval_eq_zero', Lagrange.funEquivDegreeLT,
+      FiniteField.roots_X_pow_card_sub_X]
+    match: partial
+    note: >-
+      The first three declarations give (1); the third is for the zero polynomial in place of a
+      difference. The fourth is the bijection between the polynomials of degree less than n and
+      the functions on n different elements of a field, which gives the first claim of (2) if
+      these are all elements of a finite field. The last one says that the elements of K are the
+      roots of X^q − X. The second claim of (2) is not among these declarations.
+    checked: 2027-01-02
+
+def:derivative-of-a-polynomial:
+  - decl: Polynomial.derivative
+    match: definition
+    checked: 2027-01-02
+
+prop:rules-for-derivatives-and-expansion:
+  - decl: [Polynomial.derivative_mul, Polynomial.derivative_pow, Polynomial.derivative_comp,
+      Polynomial.taylor_coeff, Polynomial.taylor_coeff_zero, Polynomial.taylor_coeff_one,
+      Polynomial.sum_taylor_eq, Polynomial.factorial_smul_hasseDeriv]
+    match: partial
+    note: >-
+      The first three declarations are rules of (1); the linear rules are part of the definition
+      of the derivative. In Mathlib the polynomial f(X + a) is called taylor a f, and its
+      coefficients are the values at a of the Hasse derivatives of f. So the other declarations
+      are (2), except for the uniqueness of the coefficients. Statement (3) is not among them.
+    checked: 2027-01-02
+
+thm:multiplicity-and-derivatives:
+  - decl: [Polynomial.one_lt_rootMultiplicity_iff_isRoot,
+      Polynomial.isRoot_iterate_derivative_of_lt_rootMultiplicity,
+      Polynomial.eval_iterate_derivative_rootMultiplicity,
+      Polynomial.lt_rootMultiplicity_iff_isRoot_iterate_derivative_of_mem_nonZeroDivisors']
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the last one gives (3). It asks only
+      that the integers 1, …, n are not zero divisors in the ring, if derivatives up to the
+      order n are used.
+    checked: 2027-01-02
+
+prop:irreducible-polynomials-of-small-degree:
+  - decl: [Polynomial.degree_eq_one_of_irreducible_of_root,
+      Polynomial.irreducible_of_degree_eq_one,
+      Polynomial.irreducible_iff_roots_eq_zero_of_degree_le_three,
+      quadratic_eq_zero_iff_discrim_eq_sq, quadratic_eq_zero_iff]
+    match: partial
+    note: >-
+      The first two declarations are (1), the third is (2), and the last two are on the zeros in
+      (3). The factorisation in (3) is not among these declarations.
+    checked: 2027-01-02
+
+prop:zeros-of-real-polynomials:
+  - decl: [Polynomial.quadratic_dvd_of_aeval_eq_zero_im_ne_zero, Irreducible.degree_le_two,
+      IsRealClosed]
+    match: partial
+    note: >-
+      The first declaration says that the product of X − z and X minus the conjugate of z divides a
+      real polynomial with the zero z that is not real. The second says that an irreducible real
+      polynomial has degree at most 2. The third is
+      the class of the real closed fields; (2) is a part of its definition, and that the field of
+      the real numbers belongs to it is an instance in
+      Mathlib/FieldTheory/IsRealClosed/Real.lean. The equality of the multiplicities in (1) and
+      the criterion with the discriminant in (3) are not among these declarations.
+    checked: 2027-01-02
