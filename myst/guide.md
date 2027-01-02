@@ -40,11 +40,12 @@ and the numbers within them, can change when pages are added, so cite a page by 
 The keyword belongs to the page for ever. If the page is given another code, its former tag
 leads to the new one. The box under the title of each page on both sites gives its tag.
 
-Every theorem, proposition, lemma, and corollary carries a flag for the evidence
-there is for it: *certified* (full green) when a declaration of a formal library
+A theorem, proposition, lemma, or corollary may carry a flag for the evidence
+recorded here for it: *certified* (full green) when a declaration of a formal library
 such as Lean's Mathlib proves it, *published* (light green) when it has appeared in
 a journal or a book, and *only in preprints* (orange) when it has so far appeared
-only in preprints or manuscripts.
+only in preprints or manuscripts. Some results have no flag. A note on the formalisation
+says which parts or special cases of a result a linked declaration covers.
 [The flags of the results](https://modernmath.com/latex/status.html) explains how
 they are assigned and counts them area by area.
 
