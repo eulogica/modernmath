@@ -1222,6 +1222,10 @@ Hensel, that is, from the completions {cite:p}`Hasse1931`, as Roquette explains 
 chapter of the book of Reiner on division algebras over complete fields, whose results are in {prf:ref}`thm-division-algebra-order`, is
 based on this paper of Hasse (p. 135 of {cite}`Reiner2003`).
 
+Artin proves a discriminant containment for orders (p. 265, (12) and the next paragraph of {cite}`Artin1927Arithmetik`).
+Hasse treats the unique maximal order in the local division algebra and the passage to completions
+(Sätze 10 and 60, pp. 503 and 527 of {cite}`Hasse1931`).
+
 The book of Reiner presents the theory over Dedekind domains. Orders and their discriminants are in its Sections 8 and 10, the passage to
 the completions is in Section 11, the division algebras and the matrix algebras over complete fields are in Sections 12 to 14 and 17, and
 the theorem that the integral group ring $\mathbb{Z}Q$ is maximal only for the trivial group is a case of its Theorem 41.1, which treats
