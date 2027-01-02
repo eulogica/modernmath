@@ -324,10 +324,10 @@ $X_1f=\dots=X_qf=0$ in $n$ variables has $n-q$ independent solutions (Chapter 5,
 of {cite}`LieEngel1888`). Chevalley calls a field of planes a distribution and gives the theorem
 its geometric form with integral manifolds. He also constructs the maximal integral manifolds and
 shows that they have a countable base (Chapter III, §§ VI–IX, pp. 86–96 of {cite}`Chevalley1946`).
-The proof on this page, which reduces the theorem to commuting vector fields, is that of Clebsch,
-in the form that it has in the books of Spivak (Chapter 6, Theorem 5 of {cite}`Spivak1999`) and
-Lee (Theorem 19.12 of {cite}`Lee2013`). Kolář, Michor, and Slovák treat distributions whose
-dimension may vary, for which the condition on brackets is not sufficient (3.18–3.25, pp. 24–29 of
+The proof on this page reduces the theorem to commuting vector fields, as Clebsch does, and
+follows the books of Spivak (Chapter 6, Theorem 5 of {cite}`Spivak1999`) and Lee (Theorem 19.12 of
+{cite}`Lee2013`). Kolář, Michor, and Slovák treat distributions whose dimension may vary, for
+which the condition on brackets is not sufficient (3.18–3.25, pp. 24–29 of
 {cite}`KolarMichorSlovak1993`).
 
 Spivak states the theorem on systems of differential equations for one initial value and leaves
