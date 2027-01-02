@@ -2520,3 +2520,26 @@ prop:dual-projective-maps:
       An invertible matrix g acts on the equations by the inverse matrix from the right, and x lies on g • H if and only if
       g⁻¹ • x lies on H. This is the first part of item (1) and item (2) for V = W = ι → K. Items (3) and (4) are not there.
     checked: 2027-01-02
+thm:projective-classification-of-quadrics:
+  - decl:
+      - QuadraticForm.equivalent_weightedSumSquares
+      - QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed
+      - QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared
+      - QuadraticMap.Equivalent.sigPos_eq
+    match: partial
+    note: >-
+      These are the statements on quadratic forms behind items (2) to (4): the diagonal form over a field in which 2 is invertible,
+      the sum of squares for a nondegenerate form over an algebraically closed field, the coefficients 1, 0, and -1 over the real
+      numbers, and the invariance of the signature. Forms up to a factor, item (1), and the degenerate case of item (3) are not there.
+    checked: 2027-01-02
+prop:quadrics-and-lines:
+  - decl:
+      - QuadraticForm.anisotropic_binary_iff
+      - QuadraticForm.not_anisotropic_of_isAlgClosed
+    match: partial
+    source: tauceti
+    note: >-
+      The first statement says that a x^2 + b y^2 has no zero except (0, 0) if and only if -ab is not a square. This is the last case of item
+      (1) for a pair of orthogonal vectors. The second one gives a point on every line over an algebraically closed field. The numbers
+      of the points, and items (2) and (3), are not there.
+    checked: 2027-01-02

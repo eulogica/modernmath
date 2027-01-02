@@ -467,14 +467,19 @@ $q\in\ell^\kappa$. Then $p\neq q$ and $q\in\ell^\kappa\subseteq p^\kappa$. So th
 it is a null line.
 :::
 
-:::{prf:example} Polarities over small fields, and a null polarity
+:::{prf:example} Polarities over small fields
 :label: ex-polarities-over-small-fields
 
-1. Let $B(x,y)=x_0y_0+x_1y_1+x_2y_2$. Over the field $\mathbb{F}_3$ this form gives a polarity of the plane $\mathbb{P}^2(\mathbb{F}_3)$.
-   Since $x^2=1$ for $x\neq0$ in $\mathbb{F}_3$, the absolute points are the points with three coordinates different from $0$. So there are
-   four absolute points, and they are $[1,\pm1,\pm1]$. No three of them are collinear. Indeed $(1,1,1)$, $(1,1,-1)$, and $(1,-1,1)$ have
-   the determinant $-4\neq0$, and every three of the four points arise from these three if the signs of the coordinates $x_1$ and $x_2$ are
-   changed.
+1. Over the field $\mathbb{F}_3$ the symmetric form
+
+   $$
+   B(x,y)=x_0y_0+x_1y_1+x_2y_2
+   $$
+
+   gives a polarity of the plane $\mathbb{P}^2(\mathbb{F}_3)$. Since $x^2=1$ for $x\neq0$ in $\mathbb{F}_3$, the absolute points are the
+   points with three coordinates different from $0$. So there are four absolute points, and they are $[1,\pm1,\pm1]$. No three of them are
+   collinear. Indeed $(1,1,1)$, $(1,1,-1)$, and $(1,-1,1)$ have the determinant $-4\neq0$, and every three of the four points arise from
+   these three if the signs of the coordinates $x_1$ and $x_2$ are changed.
 1. The same form gives a polarity of the plane $\mathbb{P}^2(\mathbb{F}_2)$. Here $B(x,x)=x_0^2+x_1^2+x_2^2=(x_0+x_1+x_2)^2$. So
    the absolute points are the three points $[1,1,0]$, $[1,0,1]$, and $[0,1,1]$ of a line. This line is the polar of $[1,1,1]$. So $[1,1,1]$
    is not absolute, and every point that is conjugate to it is absolute. This shows that {prf:ref}`thm-self-polar-simplices`(2) is false
