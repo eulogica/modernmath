@@ -133,7 +133,7 @@ $\mathrm{Homeo}(X)$ is not the natural action on $X$. This is the result recalle
 If $X$ is connected and has more than one point, the connected maximal chains
 form a nonempty, closed,
 invariant subset of $\Phi(X)$, so $\Phi(X)$ is not minimal. For the interval,
-the circle, and the Lelek fan, the universal minimal flow of the homeomorphism
+the circle, the pseudo-arc, and the Lelek fan, the universal minimal flow of the homeomorphism
 group can be realised inside this subspace; see
 [](#sec-continua). For zero-dimensional spaces, $\Phi(X)$ itself can
 be the universal minimal flow; see [](#sec-zero-dim).
@@ -161,4 +161,7 @@ the flow for the Hilbert cube and for manifolds of dimension at least two remain
 repeated the question in the monograph of 2006 (Section 6.4 of {cite}`Pestov2006`). Gutman,
 Tsankov, and Zucker proved in 2021 that these flows are not metrizable.
 {prf:ref}`rem-connected-chains` on connected chains follows the introduction of their paper
-{cite:p}`GutmanTsankovZucker2021`.
+{cite:p}`GutmanTsankovZucker2021`. That the universal minimal flow of the homeomorphism group of the pseudo-arc
+can be realised among the connected chains follows from a preprint of Codenotti and Lupini posted on
+Zenodo in 2026, which has not been refereed (Theorem A of
+{cite}`CodenottiLupiniMinimal2026`).

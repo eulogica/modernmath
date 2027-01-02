@@ -249,7 +249,16 @@
       A continuum is a compact connected metrizable space. Some continua are
       [indecomposable](54-general-topology/102-indecomposable-continua), that is, not the
       union of two proper subcontinua, and the
-      [pseudo-arc](54-general-topology/105-pseudo-arc) has this property hereditarily. A space
+      [pseudo-arc](54-general-topology/105-pseudo-arc) has this property hereditarily. The
+      pseudo-arc can be covered by arbitrarily fine
+      [chains](54-general-topology/106-chains-in-the-pseudo-arc), and it is the union of a
+      [continuous family](54-general-topology/107-continuous-decompositions-into-pseudo-arcs) of
+      disjoint pseudo-arcs. The points of an arc or of another one-dimensional space can also be
+      [replaced by pseudo-arcs](54-general-topology/108-arcs-of-pseudo-arcs). Homeomorphisms
+      [extend](54-general-topology/109-extending-homeomorphisms-of-the-pseudo-arc) from its proper
+      subcontinua to the whole pseudo-arc, and it has
+      [periodic homeomorphisms](54-general-topology/110-periodic-homeomorphisms-of-chainable-continua)
+      of every period. A space
       is [zero-dimensional](54-general-topology/42-zero-dimensional-spaces) if its clopen sets
       form a base, and the
       [small inductive dimension](54-general-topology/100-small-inductive-dimension) is
@@ -283,6 +292,21 @@
         - entry: 54-general-topology/105-pseudo-arc
           text: The pseudo-arc
           about: The continuum that is both chainable and hereditarily indecomposable.
+        - entry: 54-general-topology/106-chains-in-the-pseudo-arc
+          text: Chains in the pseudo-arc
+          about: Homeomorphisms that respect given chains, maps, and points.
+        - entry: 54-general-topology/107-continuous-decompositions-into-pseudo-arcs
+          text: Continuous decompositions into pseudo-arcs
+          about: Decompositions whose members and whose quotient are pseudo-arcs.
+        - entry: 54-general-topology/108-arcs-of-pseudo-arcs
+          text: Arcs of pseudo-arcs
+          about: Continua whose points are replaced by pseudo-arcs.
+        - entry: 54-general-topology/109-extending-homeomorphisms-of-the-pseudo-arc
+          text: Extending homeomorphisms of the pseudo-arc
+          about: Extensions that are the identity outside a given open set.
+        - entry: 54-general-topology/110-periodic-homeomorphisms-of-chainable-continua
+          text: Periodic homeomorphisms of chainable continua
+          about: Symmetries of the pseudo-arc and their fixed points.
     - heading: Dimension
       entries:
         - entry: 54-general-topology/42-zero-dimensional-spaces

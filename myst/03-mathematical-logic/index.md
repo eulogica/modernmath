@@ -31,8 +31,9 @@ had a tag keep it.
   $\Delta$-system lemma; and descriptive set theory: actions of Polish groups, standard
   Borel spaces and the Borel hierarchy, the classification of equivalence relations by
   Borel reducibility, its upper bounds and its form on conull sets, unions of
-  hypersmooth relations, Borel graphings, and
-  ideals on the natural numbers.
+  hypersmooth relations, Borel graphings,
+  closed groups of homeomorphisms of the interval, orbits on finite sets of the
+  pseudo-arc, and ideals on the natural numbers.
 * [03Fxx Proof theory and constructive mathematics](https://modernmath.com/msc/03Fxx/):
   ordinal notations and fundamental sequences, and Presburger arithmetic.
 * [03Gxx Algebraic logic](https://modernmath.com/msc/03Gxx/): Heyting algebras, the

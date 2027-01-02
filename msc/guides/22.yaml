@@ -178,16 +178,31 @@
       subgroups, and infinite-dimensional Lie groups.
 22Fxx:
   title: Noncompact transformation groups
-  topics: properly discontinuous actions
+  topics: properly discontinuous actions and homeomorphism groups
   description: >-
-    Transformation groups in ModernMath: properly discontinuous actions of discrete groups and
-    the spaces of their orbits.
+    Transformation groups in ModernMath: properly discontinuous actions of discrete groups,
+    and the group of homeomorphisms of the pseudo-arc.
   about:
     - >-
       A discrete group
       [acts properly discontinuously](22-topological-groups/26-properly-discontinuous-actions)
       on a space when only finitely many of its elements move a given compact set so little
       that it still meets another given compact set.
+    - >-
+      The homeomorphisms of a compact metrizable space form a Polish group. For the
+      [pseudo-arc](22-topological-groups/34-homeomorphism-group-of-the-pseudo-arc) this group
+      has no closed normal subgroups other than the trivial one and itself, and
+      [two elements](22-topological-groups/35-generators-of-the-pseudo-arc-homeomorphism-group)
+      generate a dense subgroup. The
+      [stabiliser of a point](22-topological-groups/36-point-stabilisers-of-the-pseudo-arc)
+      acts on the subcontinua that contain the point, and this action gives all increasing
+      homeomorphisms of an interval. The stabiliser has many
+      [normal subgroups](22-topological-groups/37-normal-subgroups-of-pseudo-arc-point-stabilisers)
+      that are not closed, which also appear as groups of
+      [germs](22-topological-groups/38-germs-of-homeomorphisms-of-the-pseudo-arc). As an
+      abstract group it
+      [determines](22-topological-groups/39-reconstruction-of-the-pseudo-arc)
+      the pseudo-arc and the point.
     - >-
       This sub-area is for actions of groups and pseudogroups, measurable actions, homogeneous
       spaces, and groups of automorphisms of other structures.
