@@ -220,7 +220,8 @@ and as $t\to-\infty$. Its orbit is homoclinic or heteroclinic. This is (3).
 
 All three cases occur. For the third one take the energy $H$ of Duffing's equation in {prf:ref}`ex-duffing-equation`. Its level set
 $L=\{H=0\}$ consists of a saddle and two homoclinic orbits. Add to the Hamiltonian field the field $-H\nabla H$. Then $H'=-H|\nabla H|^2$
-along the solutions. So $L$ is still invariant, and the solutions near $L$ approach it without tending to the saddle.
+along the solutions. So $L$ is still invariant, and the solutions that start near $L$, but not on it, approach it without tending to the
+saddle.
 
 :::{prf:corollary} Regions that no solution leaves
 :label: cor-trapping-regions
@@ -578,8 +579,9 @@ The equation of van der Pol and Liénard's theorem come from the theory of elect
 
 % formalisation-note
 
-The linked results are formalised in Tau Ceti by the Tau Ceti contributors. They concern vector fields on manifolds. The time at which an
-orbit meets a transverse section is in the file `Geometry/Manifold/Flow/HittingTime.lean`, and the derivative of the return map of a closed
-orbit in the files `ReturnDerivative.lean` and `Monodromy.lean` of the same folder. That the limit set of a bounded half-orbit is nonempty,
-compact, and connected is in the file `Topology/OmegaLimit.lean`. Formal versions of the Poincaré–Bendixson theorem, of the Bendixson–Dulac
-criterion, and of the theorem on Liénard's equation were not found.
+The linked results are formalised in Tau Ceti by the Tau Ceti contributors. Those on transversals and closed orbits concern vector fields
+on manifolds. The time at which an orbit meets a transverse section is in the file `Geometry/Manifold/Flow/HittingTime.lean`, and the
+derivative of the return map of a closed orbit in the files `ReturnDerivative.lean` and `Monodromy.lean` of the same folder. That the limit
+set of a bounded half-orbit is nonempty and compact is in the file `Dynamics/OmegaLimit.lean`, and that it is connected in
+`Topology/OmegaLimit.lean`. Formal versions of the Poincaré–Bendixson theorem, of the Bendixson–Dulac criterion, and of the theorem on
+Liénard's equation were not found.

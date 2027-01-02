@@ -564,8 +564,9 @@ textbook of Hirsch and Smale can be misunderstood here. The later book of Hirsch
 
 % formalisation-note
 
-The linked results are formalised in Tau Ceti, by the Tau Ceti contributors, except for the Poincaré lemma, which is in Mathlib. Most of
-them are in the folder `Analysis/Calculus/Morse`, which prepares Morse theory: the decrease along the solutions in `GradientFlow.lean`, the
+The linked results are formalised in Tau Ceti, by the Tau Ceti contributors, except for the symmetry of the second derivative, which is in
+Mathlib. The Poincaré lemma for star-shaped sets is in the file `Analysis/Calculus/DifferentialForm/Gradient.lean`. Most of the other
+results are in the folder `Analysis/Calculus/Morse`, which prepares Morse theory: the decrease along the solutions in `GradientFlow.lean`, the
 convergence in `Convergence.lean`, and the Łojasiewicz inequality in `Linearization.lean`, `Lojasiewicz.lean`, and
 `ExponentialConvergence.lean`. The functions are on a complete real inner product space, which can have infinite dimension. Results for
 functions on manifolds are in the folder `Geometry/Manifold/Morse`, and the solutions of $x'=x-x^3$ with $|x|\le1$ in the folder
