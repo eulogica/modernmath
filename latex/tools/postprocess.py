@@ -159,15 +159,19 @@ nav.toc ul.mm-menu,nav.toc ul.mm-menu ul,nav.toc ul.extra-nav{font:400 .92rem/1.
   margin:.4em .25em 0 .6em;border:solid #7b8794;border-width:1.5px 1.5px 0 0;transform:rotate(45deg);transition:transform .15s}
 .toc ul.mm-menu li.open>.row>button::after,details.mm-fold[open]>summary::after{transform:rotate(135deg)}
 /* The dropdowns, as the theme of the MyST site draws them: a card whose heading is a bar,
-   with the arrow at its right. */
-details.mm-fold{margin:0 0 1.25rem;border-radius:6px;background:#f9fafb;overflow:hidden;
+   with the arrow at its right. No "overflow:hidden" here: MathJax 3 does not break a formula in
+   a line of text, and the end of a long one would be cut off. It runs into the margin instead,
+   and where the margin is narrow (below 1280 pixels) the text of the card scrolls sideways. */
+details.mm-fold{margin:0 0 1.25rem;border-radius:6px;background:#f9fafb;
   box-shadow:0 1px 3px rgba(0,0,0,.12),0 1px 2px -1px rgba(0,0,0,.12)}
 details.mm-fold>summary{display:flex;justify-content:space-between;align-items:flex-start;list-style:none;
-  padding:.4rem .6rem .4rem .75rem;background:#eef3fb;color:#1f2933;cursor:pointer;
+  padding:.4rem .6rem .4rem .75rem;border-radius:6px;background:#eef3fb;color:#1f2933;cursor:pointer;
   font:500 1.1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+details.mm-fold[open]>summary{border-radius:6px 6px 0 0}
 details.mm-fold>summary::-webkit-details-marker{display:none}
 details.mm-fold>summary:hover{background:#e6edf8}
-details.mm-fold>.mm-body{padding:.3rem .9rem .5rem}
+details.mm-fold>.mm-body{display:flow-root;padding:.3rem .9rem .5rem}
+@media screen and (max-width:1279.98px){details.mm-fold>.mm-body,details.proof_wrapper>.proof_content{overflow-x:auto}}
 details.mm-fold>.mm-body>:first-child{margin-top:.4rem}
 hr.mm-rule{margin:2.2rem 0 1.4rem;border:0;border-top:1px solid #dfe3e9}
 .mm-page-foot{font-size:.95em}
@@ -193,7 +197,7 @@ dl.mm-references dd p{margin:0}
 /* The box after a statement, as on the MyST site: the flag of a result shows, as a chip and
    the colour of the edge; the rest is folded, a plain line inside the box. */
 .dep-links details.mm-fold{margin:.1em 0;border-radius:0;background:none;box-shadow:none}
-.dep-links details.mm-fold>summary{padding:.1em 0;background:none;color:#2b3540;font-size:1em;line-height:1.5}
+.dep-links details.mm-fold>summary{padding:.1em 0;border-radius:0;background:none;color:#2b3540;font-size:1em;line-height:1.5}
 .dep-links details.mm-fold>.mm-body{padding:.1em 0 .2em}
 .dep-links.flag-certified{border-left-color:#2e7d32}
 .dep-links.flag-published{border-left-color:#9ccc65}
@@ -206,7 +210,7 @@ dl.mm-references dd p{margin:0}
 .dep-links p.flag .st-preprint,.dep-links p.flag .st-preprint:visited{color:#1f1300}
 /* A proof, folded under its statement: the card of the MyST site, with a grey edge. */
 details.proof_wrapper{border-left:4px solid #6b7280;border-radius:0}
-details.proof_wrapper>summary.proof_heading{font-size:1em;color:#098a4d;background:#f3f5f8}
+details.proof_wrapper>summary.proof_heading{border-radius:0;font-size:1em;color:#098a4d;background:#f3f5f8}
 details.proof_wrapper>summary.proof_heading:hover{background:#e9edf2}
 details.proof_wrapper>.proof_content{padding:.3rem .9rem .5rem}
 .fold-note{font-size:.85em;color:#4a5560;margin:.2em 0 1em}
