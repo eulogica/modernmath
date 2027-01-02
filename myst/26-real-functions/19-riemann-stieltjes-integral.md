@@ -297,8 +297,8 @@ measure. The other formulas follow from $\mu_g(\{a\})=g(a+)-g(a)$.
 (2) The one-sided limits of $g$ and $\tilde g$ can be computed along the dense subset, so they coincide, and $\mu_{\tilde g}=\mu_g$.
 :::
 
-So the integral with respect to $\mu_g$ extends the Riemann–Stieltjes integral to all integrands that are integrable with respect to
-$|\mu_g|$, for example to all bounded Borel functions. With these integrals, integration by parts is
+So the integral with respect to $\mu_g$ extends the Riemann–Stieltjes integral of continuous functions to all integrands that are integrable
+with respect to $|\mu_g|$, for example to all bounded Borel functions. With these integrals, integration by parts is
 {prf:ref}`thm-integration-by-parts-bounded-variation`, which also holds if both functions have jumps at the same points.
 
 :::{prf:proposition} The integral as a function of its upper limit
@@ -492,12 +492,12 @@ $$
 
 So the sum converges absolutely.
 
-Let $\varepsilon>0$. By the lemma and the uniform continuity of $\nabla F$ on $K$ there is $\rho>0$ such that
+Let $\varepsilon>0$. By the lemma and the uniform continuity of $\nabla F$ on $K$ ({prf:ref}`thm-heine-cantor`) there is $\rho>0$ such that
 $|F(y)-F(x)-\nabla F(x)\cdot(y-x)|\leq\varepsilon|y-x|$ and $|\nabla F(y)-\nabla F(x)|\leq\varepsilon$ for all $x,y\in K$ with
 $|y-x|\leq\rho$. There is a partition $a=t_0<\dots<t_n=b$ such that $|g(s)-g(t)|\leq\rho$ whenever $s$ and $t$ lie in the same interval
 $[t_{i-1},t_i)$. Indeed, let $c$ be the supremum of the points $s\in(a,b]$ for which $[a,s]$ has such a partition. This set is not empty,
-because $g$ is right-continuous at $a$. Since $g$ has a limit from the left at $c$, the interval $[a,c]$ has such a partition, and if
-$c<b$, then the right continuity at $c$ gives a longer interval. So $c=b$.
+because $g$ is right-continuous at $a$. Since $g$ has a limit from the left at $c$, the interval $[a,c]$ has such a partition, and if $c<b$,
+then the right continuity at $c$ gives a longer interval. So $c=b$.
 
 Let $I_i=(t_{i-1},t_i)$. We pass to the limit $t\to t_i$ in the first inequality for $x=g(t_{i-1})$ and $y=g(t)$ with $t\in I_i$, and get
 
@@ -549,20 +549,24 @@ functions (Sections 49 and 50, pp. 105–107 of {cite}`RieszNagy1990`). They giv
 any two functions for which one of the two integrals exists (Section 54, pp. 118–119 of {cite}`RieszNagy1990`), and compare ways to
 extend the integral to more integrands (Section 56, pp. 122–123 of {cite}`RieszNagy1990`).
 
-Textbooks use two definitions. The limit for the mesh tending to $0$ is taken by Conway, who proves the existence for continuous $f$ and
-$g$ of bounded variation and the formula for continuously differentiable $g$ (Theorems 1.1.8 and 1.1.11, pp. 6–8 of {cite}`Conway2012`).
-Apostol takes the limit along refinements of partitions, and proves the rules, the change of the order of two integrations, and the
-theorem on common discontinuities in this setting (Chapter 7 of {cite}`Apostol1974`). The text follows Pascucci, whose course on
-stochastic calculus begins the construction of the stochastic integral with this integral. There the chain rule for continuous functions
-of bounded variation is called the deterministic Itô formula (Sections 9.1 and 9.2, pp. 154–159 of {cite}`Pascucci2024`). The chain rule
-with jumps is the simplest case of the substitution rule for semimartingales, for which Kallenberg names Kunita and Watanabe (Theorem
-20.7, p. 446 of {cite}`Kallenberg2021`). Its proof above does not need second derivatives.
+Textbooks use two definitions. The limit for the mesh tending to $0$ is taken by Conway, who proves the existence for continuous $f$ and $g$
+of bounded variation and the formula for continuously differentiable $g$ (Theorems 1.1.8 and 1.1.11, pp. 6–8 of {cite}`Conway2012`). Apostol
+takes the limit along refinements of partitions, and proves the rules, the change of the order of two integrations, and the theorem on
+common discontinuities in this setting (Chapter 7 of {cite}`Apostol1974`). The text follows Pascucci, whose course on stochastic calculus
+begins the construction of the stochastic integral with this integral. There the chain rule for continuous functions of bounded variation is
+called the deterministic Itô formula (Sections 9.1 and 9.2, pp. 154–159 of {cite}`Pascucci2024`). The chain rule with jumps is the simplest
+case of the substitution rule for semimartingales, for which Kallenberg names Kunita and Watanabe (Theorem 20.7, p. 446 of
+{cite}`Kallenberg2021`). Its proof above does not need second derivatives. For $d=1$ it is a proposition of Bertoin and Yor, who call the
+formula standard and prove it with the integral of $F'(g)$ with respect to the continuous part of $g$ and the sum of the jumps of $F(g)$
+(Proposition 1, pp. 4–5 of the preprint of {cite}`BertoinYor2014`). The two forms agree, because the sum of the numbers
+$|F'(g(t-))\Delta g(t)|$ is finite.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti. Both libraries treat integrals with respect to the vector measure
-of a function of bounded variation, in the directories `Mathlib/MeasureTheory/VectorMeasure` (files `BoundedVariation.lean` and
-`IntegrationByParts.lean`) and `TauCeti/MeasureTheory/VectorMeasure`. In the second one the file `RiemannSums.lean` contains the
-convergence of the Riemann–Stieltjes sums for a right-continuous function of bounded variation. The sums of products of increments are in
-the file `TauCeti/Analysis/QuadraticSums/BoundedVariation.lean`. A definition of the integral as the limit of these sums was not found in
-either library at these commits.
+The formalisation links on this page point to Mathlib and to Tau Ceti. Both libraries treat integrals with respect to the vector measure of
+a function of bounded variation, in the directories `Mathlib/MeasureTheory/VectorMeasure` (files `BoundedVariation.lean` and
+`IntegrationByParts.lean`) and `TauCeti/MeasureTheory/VectorMeasure`. In the second one the file `RiemannSums.lean` contains the convergence
+of the Riemann–Stieltjes sums for a right-continuous function of bounded variation. The sums of products of increments are in the file
+`TauCeti/Analysis/QuadraticSums/BoundedVariation.lean`. Mathlib defines the limit of such sums in the directory
+`Mathlib/Analysis/BoxIntegral`, for boxes and for additive functions of boxes. In dimension one, with the increments of $g$, this is the
+Riemann–Stieltjes integral, but the theorems there are not stated for this case.

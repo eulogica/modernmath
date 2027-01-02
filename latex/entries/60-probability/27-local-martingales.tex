@@ -39,9 +39,9 @@ adapted processes, stopping times, and martingales keep these properties. We say
 \uses{def:martingale, def:stopped-process, def:stopping-time}
 \earliest{\cite[p.~16]{ItoWatanabe1965} (with $X^{\tau_n}$ in the place of $X^{\tau_n}-X_0$)}
 \origin{\cite[p.~396]{Kallenberg2021}; \cite[Definition~8.4.2, p.~143]{Pascucci2024}}
-\othermeaning{\cite[p.~92]{DoleansDadeMeyer1970} (the stopped processes $X^{\tau_n}$ are uniformly integrable martingales, so that $X_0$ is
-  integrable); \cite[Definition~1.5.15, p.~36]{KaratzasShreve1991} (with $X_0=0$); \cite[Definition~1.1.8, p.~7]{Pham2009} (the processes
-  $X^{\tau_n}$ are martingales)}
+\othermeaning{\cite[p.~95]{Meyer1967II} and \cite[p.~92]{DoleansDadeMeyer1970} (the stopped processes $X^{\tau_n}$ are uniformly integrable
+  martingales, so that $X_0$ is integrable); \cite[Definition~1.5.15, p.~36]{KaratzasShreve1991} (with $X_0=0$);
+  \cite[Definition~1.1.8, p.~7]{Pham2009} (the processes $X^{\tau_n}$ are martingales)}
 A \emph{localising sequence} is a sequence $(\tau_n)_{n\geq1}$ of stopping times with $\tau_1\leq\tau_2\leq\cdots$ such that
 $\tau_n\to\infty$ almost surely. A right-continuous adapted process $X$ is a \emph{local martingale} if there is a localising sequence
 $(\tau_n)$ such that
@@ -57,7 +57,10 @@ integrable, then the condition says that the processes $X^{\tau_n}$ are martinga
 
 \begin{proposition}[Rules for local martingales]\label{prop:rules-for-local-martingales}
 \uses{def:local-martingale, def:usual-hypotheses}
-\origin{\cite[Lemma~18.1, p.~396]{Kallenberg2021} (items (2) and (4), for a right-continuous and complete filtration)}
+\earliest{\cite[Proposition~1, pp.~96--97]{Meyer1967II} (items (2), (3), and (4), for integrable initial values, which is enough, because one
+  can pass to $X-X_0$)}
+\origin{\cite[Lemma~18.1, p.~396]{Kallenberg2021} (item (2))}
+\otherhypotheses{\cite[Lemma~18.1, p.~396]{Kallenberg2021} (item (4), for a right-continuous and complete filtration)}
 \begin{enumerate}
 \item Every right-continuous martingale is a local martingale. If $X$ is a local martingale, and if the random variable $\xi$ is measurable
   with respect to $\mathcal{F}_0$, then $X+\xi$ and $\xi X$ are local martingales.
@@ -72,11 +75,14 @@ integrable, then the condition says that the processes $X^{\tau_n}$ are martinga
 \end{proposition}
 
 \begin{proof}
-\uses{thm:optional-sampling-continuous-time, prop:rules-for-stopping-times, prop:usual-augmentation}
+\uses{thm:optional-sampling-continuous-time, prop:rules-for-stopping-times, prop:usual-augmentation, prop:adapted-progressive-predictable,
+  prop:measurability-of-stopped-processes, thm:borel-cantelli}
 (2) The process $M=X^{\tau_n}-X_0$ is a right-continuous martingale, and so is $M^\sigma=(X^\sigma)^{\tau_n}-X_0$ for every stopping time
-$\sigma$ (Theorem~\ref{thm:optional-sampling-continuous-time}(3)). This is the first claim. The second claim is the case
-$\sigma=\sigma_n$, because $(X^{\sigma_n})^{\tau_n}=X^{\min(\tau_n,\sigma_n)}$, and $\min(\tau_n,\sigma_n)$ is nondecreasing in $n$ and tends
-to $\infty$ almost surely.
+$\sigma$ (Theorem~\ref{thm:optional-sampling-continuous-time}(3)). The process $X^\sigma$ is right-continuous. It is adapted, because $X$ is
+progressive (Proposition~\ref{prop:adapted-progressive-predictable}(4)), and hence $X^\sigma$ is, too
+(Proposition~\ref{prop:measurability-of-stopped-processes}). This is the first claim. The second claim is the case $\sigma=\sigma_n$,
+because $(X^{\sigma_n})^{\tau_n}=X^{\min(\tau_n,\sigma_n)}$, and $\min(\tau_n,\sigma_n)$ is nondecreasing in $n$ and tends to $\infty$
+almost surely.
 
 (1) For a martingale $X$ we take $\tau_n=\infty$. The claim on $X+\xi$ is clear. Let $(\tau_n)$ localise $X$, and let $\sigma_n=0$ on
 $\{|\xi|>n\}$ and $\sigma_n=\infty$ on $\{|\xi|\leq n\}$. These are stopping times, because $\{|\xi|>n\}\in\mathcal{F}_0$, and $(\sigma_n)$ is a
@@ -90,9 +96,10 @@ This is the product of a martingale with a bounded random variable that is measu
 linear combinations of martingales are martingales.
 
 (4) For $n\geq1$ let $(\sigma_{n,k})_k$ localise $X^{\sigma_n}$. We choose $k$ with $P(\sigma_{n,k}<n)\leq2^{-n}$ and let
-$\theta_n=\min(\sigma_n,\sigma_{n,k})$. Then $X^{\theta_n}-X_0$ is a martingale. By the Borel--Cantelli lemma almost surely
-$\sigma_{n,k}\geq n$ for all large $n$, so $\theta_n\to\infty$ almost surely. The sequence $(\theta_n)$ need not be monotone. Let
-$\rho_n=\max(\theta_1,\dots,\theta_n)$. We show by induction that $X^{\rho_n}-X_0$ is a martingale. For two stopping times $\rho$ and $\theta$
+$\theta_n=\min(\sigma_n,\sigma_{n,k})$. Then $X^{\theta_n}-X_0$ is a martingale. By the Borel--Cantelli lemma
+(Theorem~\ref{thm:borel-cantelli}) almost surely $\sigma_{n,k}\geq n$ for all large $n$, so $\theta_n\to\infty$ almost surely. The sequence
+$(\theta_n)$ need not be monotone. Let $\rho_n=\max(\theta_1,\dots,\theta_n)$. We show by induction that $X^{\rho_n}-X_0$ is a martingale.
+For two stopping times $\rho$ and $\theta$
 \[
 X^{\max(\rho,\theta)}=X^\rho+X^\theta-X^{\min(\rho,\theta)}.
 \]
@@ -181,7 +188,7 @@ Let $X$ be a local martingale.
 
 \begin{proof}
 \uses{thm:optional-sampling-continuous-time, thm:uniformly-integrable-martingales-continuous-time,
-  prop:uniform-integrability-of-conditional-expectations, thm:vitali-convergence}
+  prop:uniform-integrability-of-conditional-expectations, thm:vitali-convergence, prop:rules-for-conditional-expectations}
 Let $X$ be a martingale. If $\tau$ is a stopping time with $\tau\leq a$, then $X_\tau=\mathbb{E}(X_a\mid\mathcal{F}_\tau)$ by
 Theorem~\ref{thm:optional-sampling-continuous-time}(2). If $X$ is uniformly integrable and $X_\infty$ is its limit, then
 $X_\tau=\mathbb{E}(X_\infty\mid\mathcal{F}_\tau)$ for every finite stopping time $\tau$, by the same theorem. The conditional expectations of one
@@ -189,16 +196,17 @@ integrable random variable form a uniformly integrable family (Proposition~\ref{
 $X$ is of class (DL), and of class (D) in the second case.
 
 Let $X$ be of class (DL), let $(\tau_n)$ localise $X$, and let $s\leq t$. The variable $X_0$ is integrable, so
-$X_{\min(\tau_n,s)}=\mathbb{E}(X_{\min(\tau_n,t)}\mid\mathcal{F}_s)$. The times $\min(\tau_n,s)$ and $\min(\tau_n,t)$ are stopping times of at most
-$t$. For $n\to\infty$ the variables $X_{\min(\tau_n,t)}$ converge to $X_t$ almost surely, and they are uniformly integrable, so they converge
-in $L^1(P)$ by Theorem~\ref{thm:vitali-convergence}. The same holds for $s$. Conditional expectations are continuous in $L^1(P)$, so
-$X_s=\mathbb{E}(X_t\mid\mathcal{F}_s)$, and $X$ is a martingale. If $X$ is of class (D), then it is of class (DL), and the family of the
-variables $X_t$ is uniformly integrable, because constants are stopping times.
+$X_{\min(\tau_n,s)}=\mathbb{E}(X_{\min(\tau_n,t)}\mid\mathcal{F}_s)$. The times $\min(\tau_n,s)$ and $\min(\tau_n,t)$ are stopping times of
+at most $t$. For $n\to\infty$ the variables $X_{\min(\tau_n,t)}$ converge to $X_t$ almost surely, and they are uniformly integrable, so they
+converge in $L^1(P)$ by Theorem~\ref{thm:vitali-convergence}. The same holds for $s$. Conditional expectations are linear and monotone
+(Proposition~\ref{prop:rules-for-conditional-expectations}) and hence continuous in $L^1(P)$, so $X_s=\mathbb{E}(X_t\mid\mathcal{F}_s)$, and
+$X$ is a martingale. If $X$ is of class (D), then it is of class (DL), and the family of the variables $X_t$ is uniformly integrable,
+because constants are stopping times.
 \end{proof}
 
 \begin{example}[Local martingales that are not martingales]\label{ex:local-martingales-that-are-not-martingales}
 \uses{prop:rules-for-local-martingales, prop:nonnegative-local-martingales, def:brownian-motion, cor:oscillation-of-brownian-motion,
-  thm:optional-sampling-continuous-time, prop:martingales-of-brownian-motion}
+  thm:optional-sampling-continuous-time, prop:martingales-of-brownian-motion, thm:hitting-times}
 \origin{\cite[Examples~8.4.3 and~8.4.4, p.~144]{Pascucci2024} (item (1))}
 \begin{enumerate}
 \item Let $B$ be a Brownian motion, and let $\xi$ be a random variable that is independent of $B$ and not integrable. Let $\mathcal{F}_t$ be
@@ -216,11 +224,11 @@ variables $X_t$ is uniformly integrable, because constants are stopping times.
   continuous, because $X_t=-1$ as soon as $u(t)\geq\tau$. It is not a martingale, because $\mathbb{E}(X_0)=0$ and $\mathbb{E}(X_1)=-1$.
 
   But $X$ is a local martingale. Let $\rho_n$ be the first time at which $X$ has the value $n$, and $\kappa_n$ the first time at which $B$
-  has this value. Every path of $X$ is bounded, so $\rho_n=\infty$ for large $n$. The process
-  $Y_s=B_{\min(\tau,\kappa_n,s)}$ is a bounded martingale with respect to $(\mathcal{F}_s)$, so $Y_s=\mathbb{E}(B_{\min(\tau,\kappa_n)}\mid
-  \mathcal{F}_s)$ for every $s$. We have $X_{\min(\rho_n,t)}=Y_{u(t)}$ for $t<1$ and $X_{\min(\rho_n,t)}=B_{\min(\tau,\kappa_n)}$ for
-  $t\geq1$. So $X^{\rho_n}$ is a martingale. The process $1+X$ is a nonnegative local martingale and a supermartingale
-  (Proposition~\ref{prop:nonnegative-local-martingales}), but not a martingale.
+  has this value; like $\tau$ they are stopping times (Theorem~\ref{thm:hitting-times}(2)). Every path of $X$ is bounded, so $\rho_n=\infty$
+  for large $n$. The process $Y_s=B_{\min(\tau,\kappa_n,s)}$ is a bounded martingale with respect to $(\mathcal{F}_s)$, so
+  $Y_s=\mathbb{E}(B_{\min(\tau,\kappa_n)}\mid \mathcal{F}_s)$ for every $s$. We have $X_{\min(\rho_n,t)}=Y_{u(t)}$ for $t<1$ and
+  $X_{\min(\rho_n,t)}=B_{\min(\tau,\kappa_n)}$ for $t\geq1$. So $X^{\rho_n}$ is a martingale. The process $1+X$ is a nonnegative local
+  martingale and a supermartingale (Proposition~\ref{prop:nonnegative-local-martingales}), but not a martingale.
 \end{enumerate}
 \end{example}
 
@@ -249,11 +257,12 @@ $\sup_{s\leq t}|X^n_s-X^m_s|$ tend to $0$ in probability for $n,m\to\infty$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:rules-for-local-martingales, prop:dominated-local-martingales, thm:hitting-times}
+\uses{prop:rules-for-local-martingales, prop:dominated-local-martingales, thm:hitting-times, thm:borel-cantelli,
+  thm:convergence-of-conditional-expectations}
 (1) There are numbers $n_1<n_2<\cdots$ such that $P(\sup_{s\leq k}|X^{n_{k+1}}_s-X^{n_k}_s|>2^{-k})\leq2^{-k}$ for every $k$. By the
-Borel--Cantelli lemma there is an event $N$ with $P(N)=0$ outside of which the paths of the processes $X^{n_k}$ converge uniformly on every
-interval $[0,t]$. Let $X$ be the limit outside $N$, and let $X=0$ on $N$. All paths of $X$ are continuous. Since the filtration is complete,
-$N\in\mathcal{F}_0$, and so $X$ is adapted. For $t\geq0$
+Borel--Cantelli lemma (Theorem~\ref{thm:borel-cantelli}) there is an event $N$ with $P(N)=0$ outside of which the paths of the processes
+$X^{n_k}$ converge uniformly on every interval $[0,t]$. Let $X$ be the limit outside $N$, and let $X=0$ on $N$. All paths of $X$ are
+continuous. Since the filtration is complete, $N\in\mathcal{F}_0$, and so $X$ is adapted. For $t\geq0$
 \[
 \sup_{s\leq t}|X^n_s-X_s|\leq\sup_{s\leq t}|X^n_s-X^{n_k}_s|+\sup_{s\leq t}|X^{n_k}_s-X_s|.
 \]
@@ -267,9 +276,10 @@ paths converge uniformly on all compact intervals.
 
 Let $S_t=\sup_n\sup_{s\leq t}|X^n_s|$. The functions $t\mapsto\sup_{s\leq t}|X^n_s|$ are continuous, and for $n\to\infty$ they converge
 uniformly on compact intervals. So their supremum $S$ is finite and continuous, and it is adapted, with $S_0=0$. Therefore the times
-$\rho_k=\inf\{t:S_t\geq k\}$ form a localising sequence (Theorem~\ref{thm:hitting-times}(2)). The stopped processes $(X^n)^{\rho_k}$ are local
-martingales and bounded by $k$, so they are martingales (Proposition~\ref{prop:dominated-local-martingales}). For $n\to\infty$ they converge to
-$X^{\rho_k}$, and by dominated convergence $X^{\rho_k}$ is a martingale. So $(\rho_k)$ localises $X$.
+$\rho_k=\inf\{t:S_t\geq k\}$ form a localising sequence (Theorem~\ref{thm:hitting-times}(2)). The stopped processes $(X^n)^{\rho_k}$ are
+local martingales and bounded by $k$, so they are martingales (Proposition~\ref{prop:dominated-local-martingales}). For $n\to\infty$ they
+converge to $X^{\rho_k}$, and by dominated convergence (Theorem~\ref{thm:convergence-of-conditional-expectations}(1)) $X^{\rho_k}$ is a
+martingale. So $(\rho_k)$ localises $X$.
 \end{proof}
 
 The assumption that the filtration is complete is needed in (1): the limit exists only outside an event of the probability $0$, and the
@@ -277,8 +287,9 @@ processes know this event at the time $0$ only if it belongs to $\mathcal{F}_0$.
 
 \begin{theorem}[Hilbert space of continuous martingales]\label{thm:hilbert-space-of-continuous-martingales}
 \uses{def:martingale, def:filtration}
-\origin{\cite[Lemma~18.4, p.~398]{Kallenberg2021} (for right-continuous and complete filtrations);
-  \cite[Proposition~1.5.23, pp.~37--38]{KaratzasShreve1991} (for the seminorms on the intervals $[0,t]$)}
+\origin{\cite[Lemma~18.4, p.~398]{Kallenberg2021} (item (2), for the martingales with $M_0=0$)}
+\otherhypotheses{\cite[Proposition~1.5.23, pp.~37--38]{KaratzasShreve1991} (item (2), for the continuous martingales with $M_0=0$ and
+  $\mathbb{E}(M_t^2)<\infty$ for every $t$, with the convergence in the mean square for every $t$)}
 Let $\mathcal{M}^2$ be the set of the continuous martingales $M$ with $\sup_{t\geq0}\mathbb{E}(M_t^2)<\infty$, where indistinguishable
 martingales are identified.
 \begin{enumerate}
@@ -293,7 +304,8 @@ martingales are identified.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:lp-inequality-continuous-time, thm:uniformly-integrable-martingales-continuous-time, prop:limits-of-continuous-local-martingales}
+\uses{thm:lp-inequality-continuous-time, thm:uniformly-integrable-martingales-continuous-time, prop:limits-of-continuous-local-martingales,
+  prop:rules-for-conditional-expectations}
 (1) By Theorem~\ref{thm:lp-inequality-continuous-time} with $p=2$ the variable $S=\sup_t|M_t|$ satisfies
 $\mathbb{E}(S^2)\leq4\sup_t\mathbb{E}(M_t^2)<\infty$. So the variables $M_t$ are dominated by the integrable variable $S$, and they are uniformly
 integrable. By Theorem~\ref{thm:uniformly-integrable-martingales-continuous-time} the limit $M_\infty$ exists almost surely, and
@@ -307,7 +319,8 @@ sequence. By (1), applied to $M^n-M^m$,
 \]
 By Proposition~\ref{prop:limits-of-continuous-local-martingales}(1) the sequence converges to a continuous adapted process $M$ uniformly on
 compact intervals in probability. For every $t$ the sequence $(M^n_t)$ is a Cauchy sequence in $L^2(P)$, so $M_t$ is its limit in $L^2(P)$.
-Hence $M$ is a martingale. For a given $\varepsilon>0$ let $n$ be so large that $\|M^n-M^m\|\leq\varepsilon$ for all $m\geq n$. Then
+Since conditional expectations are continuous in $L^1(P)$ (Proposition~\ref{prop:rules-for-conditional-expectations}), $M$ is a martingale.
+For a given $\varepsilon>0$ let $n$ be so large that $\|M^n-M^m\|\leq\varepsilon$ for all $m\geq n$. Then
 $\mathbb{E}((M^n_t-M_t)^2)=\lim_m\mathbb{E}((M^n_t-M^m_t)^2)\leq\varepsilon^2$ for every $t$. So $M\in\mathcal{M}^2$ and
 $\|M^n-M\|\leq\varepsilon$. The last claim follows, because $M\mapsto M_0$ is a continuous linear map from $\mathcal{M}^2$ to $L^2(P)$.
 \end{proof}
@@ -316,8 +329,10 @@ $\|M^n-M\|\leq\varepsilon$. The last claim follows, because $M\mapsto M_0$ is a 
 
 \begin{definition}[Continuous semimartingale]\label{def:continuous-semimartingale}
 \uses{def:local-martingale, def:variation-of-a-function}
-\earliest{\cite[p.~92]{DoleansDadeMeyer1970} (without the continuity)}
-\origin{\cite[p.~404]{Kallenberg2021}; \cite[Definition~9.3.1, pp.~160--161]{Pascucci2024}}
+\earliest{\cite[p.~107]{Meyer1967II} (local semimartingales, without the continuity, and with $A$ of locally integrable
+  variation, which holds for every continuous $A$ with $A_0=0$)}
+\origin{\cite[p.~92]{DoleansDadeMeyer1970} (without the continuity); \cite[p.~404]{Kallenberg2021};
+  \cite[Definition~9.3.1, pp.~160--161]{Pascucci2024}}
 \begin{enumerate}
 \item A continuous adapted process $A$ is \emph{of finite variation} if each of its paths is of bounded variation on every interval $[0,t]$.
 \item A \emph{continuous semimartingale} is a process $X$ of the form $X=M+A$ with a continuous local martingale $M$ and a continuous adapted
@@ -341,7 +356,7 @@ almost surely $X_t=X_0$ for all $t\geq0$.
 
 \begin{proof}
 \uses{thm:limits-of-functions-of-bounded-variation, thm:hitting-times, prop:rules-for-local-martingales, prop:dominated-local-martingales,
-  thm:heine-cantor}
+  thm:heine-cantor, def:continuous-semimartingale}
 We can suppose that $X_0=0$. Leaving out an event of the probability $0$, we can also suppose that every path is of bounded variation on every
 interval $[0,t]$; the exceptional set is an event, because the variation on $[0,t]$ is the supremum of a sequence of random variables. Let
 $V_t$ be the variation on $[0,t]$. As we saw after Definition~\ref{def:continuous-semimartingale}, $V$ is a continuous adapted process with
@@ -385,19 +400,25 @@ Proposition~\ref{prop:measurability-of-stopped-processes}, and its paths are of 
 It\^o and Watanabe introduced local martingales in 1965, for the multiplicative functionals of a Markov process: a process is a local
 martingale if it becomes a martingale when it is stopped at times $T_n$ that increase to $\infty$ and are finite almost surely
 \cite[p.~16]{ItoWatanabe1965}. Kallenberg names their paper as the source of the localisation in the theory of stochastic integrals
-\cite[p.~870]{Kallenberg2021}. Dol\'eans-Dade and Meyer developed the theory in 1970. They require that the stopped martingales are uniformly
-integrable, observe that the study of continuous local martingales is reduced to that of bounded martingales by the times at which
-$|M_t|\geq n$, and define semimartingales without any condition of integrability
+\cite[p.~870]{Kallenberg2021}. Meyer's second lecture of 1967 on stochastic integrals requires that the stopped martingales are uniformly
+integrable. In this setting it proves items (2), (3), and (4) of Proposition~\ref{prop:rules-for-local-martingales}, and it defines
+semimartingales, for which it names Fisk, who called them quasimartingales; the part of finite variation is there of locally integrable
+variation. It also remarks, without a proof, that for a local martingale $X$ and a stopping time $\tau$ the process $X^\tau$ is a uniformly
+integrable martingale if and only if it is of class (D) \cite[pp.~95--97 and~107]{Meyer1967II}. Dol\'eans-Dade and Meyer developed the
+theory in 1970. They, too, require uniformly integrable martingales, observe that the study of continuous local martingales is reduced to
+that of bounded martingales by the times at which $|M_t|\geq n$, and define semimartingales without any condition of integrability
 \cite[pp.~92--93]{DoleansDadeMeyer1970}. In these definitions the initial value is integrable. Karatzas and Shreve let it be $0$
 \cite[Definition~1.5.15, p.~36]{KaratzasShreve1991}, and Pham requires martingales $X^{\tau_n}$ \cite[Definition~1.1.8, p.~7]{Pham2009}. The
 definition above, which allows every initial value, is that of Kallenberg and Pascucci.
 
-The text follows Pascucci's course \cite[Sections~8.4 and~9.3]{Pascucci2024} and Kallenberg \cite[pp.~396--398]{Kallenberg2021}. Kallenberg
-assumes throughout that the filtration is right-continuous and complete; the proofs above say where completeness is used. In
-Proposition~\ref{prop:rules-for-local-martingales}(4) maxima of stopping times take the place of his infima, which are stopping times only for
-right-continuous filtrations. Karatzas and Shreve define processes of class D and of class DL \cite[Definition~1.4.8, p.~24]{KaratzasShreve1991}, and leave
-it as an exercise that a local martingale of class DL is a martingale, and that a nonnegative local martingale is a supermartingale \cite[Problem~1.5.19, p.~36]{KaratzasShreve1991}. They prove the completeness of the space of the continuous square-integrable
-martingales in the topology of convergence on bounded intervals \cite[Proposition~1.5.23, pp.~37--38]{KaratzasShreve1991}.
+The text follows Pascucci's course \cite[Sections~8.4 and~9.3]{Pascucci2024} and Kallenberg \cite[pp.~396--398]{Kallenberg2021}. Meyer,
+Kallenberg, and Pascucci assume in this theory that the filtration is right-continuous and complete, and so do Karatzas and Shreve; the
+proofs above say where completeness is used. In Proposition~\ref{prop:rules-for-local-martingales}(4) maxima of stopping times, which Meyer
+uses, too, take the place of Kallenberg's infima, which in general are stopping times only for right-continuous filtrations. Karatzas and
+Shreve define processes of class D and of class DL \cite[Definition~1.4.8, p.~24]{KaratzasShreve1991}, and leave it as an exercise that a
+local martingale of class DL is a martingale, and that a nonnegative local martingale is a supermartingale \cite[Problem~1.5.19,
+p.~36]{KaratzasShreve1991}. They prove the completeness of the space of the continuous square-integrable martingales in the topology of
+convergence on bounded intervals \cite[Proposition~1.5.23, pp.~37--38]{KaratzasShreve1991}.
 
 % formalisation-note
 

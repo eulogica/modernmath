@@ -2547,10 +2547,10 @@ def:local-martingale:
       processes that a process has it locally, and a local martingale has locally
       the property of being a martingale. The stopped process is multiplied by
       the indicator function of the event that the stopping time is positive, and
-      X₀ is not subtracted. For processes with X₀ measurable with respect to the
-      first σ-algebra this gives the same notion, up to the continuity of the
-      paths from the right, which is not part of it. A name for local martingales
-      was not found in Mathlib at this commit.
+      X₀ is not subtracted. For an adapted process with right-continuous paths
+      this gives the same notion. That the process is adapted and that its paths
+      are continuous from the right are not part of it. A name for local
+      martingales was not found in Mathlib at this commit.
     checked: 2027-01-02
   - decl: MeasureTheory.StronglyMeasurable.locally_martingale_sub_initialValue_iff
     source: tauceti
@@ -2561,16 +2561,28 @@ def:local-martingale:
     checked: 2027-01-02
 
 prop:rules-for-local-martingales:
+  - decl: [ProbabilityTheory.Locally.of_prop, ProbabilityTheory.IsLocalizingSequence.min]
+    match: partial
+    note: >-
+      The first gives the first claim of (1): a process that has a property has
+      it locally. The second is used for the last claim of (2): the minima of two
+      localising sequences are a localising sequence.
+    checked: 2027-01-02
   - decl: [ProbabilityTheory.Locally.martingale_add_initial,
       ProbabilityTheory.Locally.martingale_smul_initial,
       MeasureTheory.IsStronglyProgressive.locally_martingale_stoppedProcess,
-      MeasureTheory.IsStronglyProgressive.locally_locally_martingale_iff]
+      MeasureTheory.IsStronglyProgressive.locally_locally_martingale_iff,
+      ProbabilityTheory.Locally.martingale_rightCont,
+      ProbabilityTheory.Locally.martingale_nullAugment]
     source: tauceti
     match: partial
     note: >-
-      In this order: the two last claims of (1), the first claim of (2), and (4).
-      The last one is stated for a right-continuous filtration. Items (3) and (5)
-      are not among the declarations.
+      In this order: the two last claims of (1), the first claim of (2), item (4),
+      and two declarations for (5). The one for (4) is stated for a
+      right-continuous filtration. The last one adds the null sets to the
+      filtration, on the completed probability space; the usual augmentation is
+      obtained by the two last declarations together. Item (3) is not among the
+      declarations.
     checked: 2027-01-02
 
 prop:dominated-local-martingales:
@@ -2584,6 +2596,19 @@ prop:dominated-local-martingales:
     checked: 2027-01-02
 
 prop:reduction-to-bounded-martingales:
+  - decl: [Continuous.tendsto_hittingAfter_compl,
+      MeasureTheory.Adapted.isStoppingTime_hittingAfter_compl_of_isOpen,
+      Continuous.stoppedProcess_hittingAfter_Ici_le_of_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim, if they are applied to X − X₀ and to the open balls with
+      the radius n. For an increasing sequence of open sets that contain all
+      values of a continuous path, the first times outside of these sets tend to
+      ∞; they are stopping times for an adapted process with continuous paths;
+      and a real process that is stopped when it reaches the level c is at most
+      c.
+    checked: 2027-01-02
   - decl: ProbabilityTheory.Locally.exists_isLocalizingSequence_bounded_martingale
     source: tauceti
     match: partial
@@ -2628,6 +2653,14 @@ thm:local-martingales-and-uniform-integrability:
     checked: 2027-01-02
 
 prop:limits-of-continuous-local-martingales:
+  - decl: TauCeti.Probability.exists_stronglyAdapted_tendsto_uniformlyInMeasure_of_cauchy
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) without the uniqueness, for processes with values in a Banach
+      space. The filtration need not be complete, and the paths of the limit are
+      continuous almost surely. Item (2) is not in the declaration.
+    checked: 2027-01-02
   - decl: MeasureTheory.exists_continuous_martingale_of_cauchySeq_Lp
     source: tauceti
     match: related
@@ -2648,6 +2681,28 @@ thm:hilbert-space-of-continuous-martingales:
       martingales that is a Cauchy sequence in L² for every time converges to a
       martingale with almost surely continuous paths. The filtration need not be
       complete. The Hilbert space and item (1) are not in the declaration.
+    checked: 2027-01-02
+  - decl: [MeasureTheory.Martingale.lintegral_iSup_eNorm_rpow_le,
+      MeasureTheory.Martingale.integral_toReal_iSup_eNorm_rpow_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The maximal inequality for p > 1 and for a bounded interval [0, T], with the
+      constant (p/(p − 1))^p. For p = 2 this is the last inequality of (1) with
+      the supremum over t ≤ T and with M_T in the place of the limit; for T → ∞ it
+      gives the inequality. The limit of M_t is not among the declarations.
+    checked: 2027-01-02
+
+def:continuous-semimartingale:
+  - decl: MeasureTheory.StronglyAdapted.exists_stieltjesFunction_sub_stieltjesFunction
+    source: tauceti
+    match: related
+    note: >-
+      For the processes of (1): a continuous adapted process all of whose paths
+      are of bounded variation on bounded intervals is, apart from its initial
+      value, the difference of two predictable processes with continuous
+      nondecreasing paths. Semimartingales were not found in Mathlib or in Tau
+      Ceti at these commits.
     checked: 2027-01-02
 
 thm:continuous-local-martingales-of-finite-variation:
@@ -2685,6 +2740,19 @@ lem:sums-of-squares-of-bounded-martingales:
       (3) are not among the declarations.
     checked: 2027-01-02
 
+thm:existence-of-the-quadratic-variation:
+  - decl: [TauCeti.Probability.IsItoIntegral.locally_martingale_sq_sub,
+      ProbabilityTheory.IsBrownianReal.tendsto_measure_exists_abs_quadraticSum_min_sub_time]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the existence in (1) for the Itô integrals M of a process H
+      with respect to a real Brownian motion: M² minus the integral of H² is
+      locally a martingale. The second is item (2) for a Brownian motion, on a
+      bounded interval. The quadratic variation of a general continuous local
+      martingale was not found in Mathlib or in Tau Ceti at these commits.
+    checked: 2027-01-02
+
 def:covariation:
   - decl: [TauCeti.Probability.covariationSum_eq_quadraticSum_sub,
       TauCeti.Probability.tendstoInMeasure_covariationSum]
@@ -2697,6 +2765,14 @@ def:covariation:
     checked: 2027-01-02
 
 thm:covariation-as-limit-of-sums:
+  - decl: ProbabilityTheory.IsBrownianReal.tendsto_measure_exists_abs_quadraticSum_min_sub_time
+    source: tauceti
+    match: partial
+    note: >-
+      The case X = Y = B of a Brownian motion, on a bounded interval [a, b]: the
+      sums of the squares of the increments, with the partition cut off at the
+      time u, converge to u − a uniformly in u, in probability.
+    checked: 2027-01-02
   - decl: [TauCeti.Probability.tendstoInMeasure_quadraticSum_add,
       TauCeti.Probability.tendstoInMeasure_covariationSum]
     source: tauceti
@@ -2707,6 +2783,27 @@ thm:covariation-as-limit-of-sums:
       continuous process of finite variation can be added without changing the
       limit. The second is the step from squares to products. The time is fixed,
       and the convergence for the local martingale is an assumption.
+    checked: 2027-01-02
+
+thm:square-integrable-martingales-and-quadratic-variation:
+  - decl: [MeasureTheory.Martingale.condExp_sq, MeasureTheory.Martingale.setIntegral_sub_sq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first equality of the formula in (1), for every square-integrable
+      martingale, as an equality of conditional expectations and as an equality of
+      the integrals over the events of the past. The quadratic variation does not
+      occur in them.
+    checked: 2027-01-02
+
+prop:intervals-of-constancy:
+  - decl: UniformContinuousOn.tendsto_sum_sub_mul_sub_of_boundedVariationOn
+    source: tauceti
+    match: related
+    note: >-
+      For one path and f = g this is used for one direction of (2): the sums of
+      the squares of the increments of a continuous function of bounded variation
+      tend to 0 with the mesh.
     checked: 2027-01-02
 
 ex:covariation-of-brownian-motions:
@@ -2731,27 +2828,37 @@ ex:covariation-of-brownian-motions:
 # 29-multidimensional-brownian-motion
 
 def:brownian-motion-in-several-dimensions:
-  - decl: TauCeti.Probability.IsBrownianVector
-    source: tauceti
-    match: related
-    note: >-
-      The Brownian motion in several dimensions without a filtration, defined by
-      independent coordinates that are real Brownian motions; the set of the
-      coordinates is arbitrary. This is the case of the natural filtration, by
-      the proposition on the coordinates.
-    checked: 2027-01-02
-  - decl: TauCeti.Probability.IsFilteredPreBrownianReal
+  - decl: [TauCeti.Probability.IsBrownianVector, TauCeti.Probability.IsBrownian,
+      TauCeti.Probability.isBrownian_iff_isBrownianVector]
     source: tauceti
     match: partial
     note: >-
-      The properties (1) and (2) for d = 1 with respect to a filtration. The
-      continuity of the paths is a separate assumption there.
+      The notion for the natural filtration, in two forms. The first is defined
+      by independent coordinates that are real Brownian motions, and the set of
+      the coordinates is arbitrary. The second is defined without coordinates, as
+      a centred Gaussian process with the covariance min(s, t)⟨u, v⟩ in the
+      directions u and v. The third says that they agree. For the natural
+      filtration this is the definition here, by
+      Proposition~\ref{prop:coordinates-of-a-brownian-motion}. Other filtrations do
+      not occur in the declarations.
+    checked: 2027-01-02
+  - decl: [TauCeti.Probability.IsFilteredPreBrownianReal,
+      MeasureTheory.Adapted.isFilteredPreBrownianReal]
+    source: tauceti
+    match: partial
+    note: >-
+      The definition for d = 1 with respect to a filtration, without the
+      continuity of the paths, which is a separate assumption there. The second
+      declaration says that an adapted process with (2), for which X_t has the
+      distribution N(0, t), is such a process.
     checked: 2027-01-02
 
 prop:coordinates-of-a-brownian-motion:
   - decl: [TauCeti.Probability.isPreBrownianVector_iff_isGaussianProcess,
       TauCeti.Probability.IsPreBrownianVector.indepFun_sub_past,
       TauCeti.Probability.IsPreBrownianVector.hasLaw_toLp_sub,
+      ProbabilityTheory.HasIndepIncrements.isPreBrownian_of_hasLaw,
+      TauCeti.Probability.isPreBrownian_iff_isPreBrownianVector,
       TauCeti.Probability.isBrownianVector_pi]
     source: tauceti
     match: partial
@@ -2759,8 +2866,23 @@ prop:coordinates-of-a-brownian-motion:
       The first is the equivalence of (b) and (c), apart from the continuity of
       the paths. The next two are the implication from (b) to (a): the increments
       are independent of the past, and they are normally distributed with the
-      covariance matrix (t - s)I. The last is the existence on a product space.
-      The implication from (a) to (b) is not among the declarations.
+      covariance matrix (t − s)I. The next two are the implication from (a) to
+      (b), again without the continuity: a process with independent increments for
+      which X_t has the distribution N(0, tI) has independent coordinates of this
+      kind. The last is the existence on a product space. The equality of the
+      laws of two Brownian motions is not among the declarations.
+    checked: 2027-01-02
+
+ex:distance-from-the-origin:
+  - decl: [TauCeti.Probability.map_norm_pi_gaussianReal,
+      TauCeti.Probability.chiPDFReal_of_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      The Euclidean norm of d independent variables with the distribution N(0, t)
+      has the chi distribution with d degrees of freedom and the scale √t, and the
+      second declaration is the formula for its density. For d = 2 the density is
+      (r/t)exp(−r²/2t), as here. The process B does not occur in them.
     checked: 2027-01-02
 
 prop:invariance-of-brownian-motion:
@@ -2810,8 +2932,8 @@ thm:markov-property-of-brownian-motion-in-several-dimensions:
     source: tauceti
     match: partial
     note: >-
-      Items (1) and (2) for d = 1. The transition function in (3) and item (4)
-      are not among the declarations.
+      Items (1) and (2) for d = 1. The usual augmentation is taken there on the
+      completed probability space. Item (4) is not among the declarations.
     checked: 2027-01-02
   - decl: TauCeti.Probability.IsPreBrownianVector.indepFun_shift
     source: tauceti
@@ -2820,6 +2942,17 @@ thm:markov-property-of-brownian-motion-in-several-dimensions:
       For a general d, the process after the time a is independent of the values
       up to the time a. This is the independence in (1) for the natural
       filtration, with the past up to a in the place of the right limit.
+    checked: 2027-01-02
+  - decl: [TauCeti.Probability.multivariateGaussian_smul_one_eq_withDensity_heatKernel,
+      TauCeti.Probability.integral_multivariateGaussian_smul_one_eq_heatKernel_convolution]
+    source: tauceti
+    match: partial
+    note: >-
+      The formulas for the transition function in (3), for a general d: the
+      distribution N(x, tI) has a density that is given by the heat kernel at the
+      time t/2, and the integral of f with respect to it is the value at x of the
+      convolution of this heat kernel with f. That ξ + B is a Feller process is
+      not among the declarations.
     checked: 2027-01-02
 
 thm:augmented-brownian-filtration:
@@ -2843,25 +2976,46 @@ thm:strong-markov-property-of-brownian-motion-in-several-dimensions:
       with respect to the shifted filtration is not stated.
     checked: 2027-01-02
 
-prop:exit-of-brownian-motion-from-a-ball:
-  - decl: [ProbabilityTheory.IsBrownianReal.ae_hittingAfter_compl_Ioo_ne_top,
-      ProbabilityTheory.IsBrownianReal.integral_hittingAfter_compl_Ioo_neg]
-    source: tauceti
-    match: partial
-    note: >-
-      Item (1) for d = 1, where the ball is an interval. Item (2) was not found
-      in Mathlib or in Tau Ceti at these commits.
-    checked: 2027-01-02
-
-# 30-ito-integral
-ex:sums-for-the-integral-of-brownian-motion:
-  - decl: TauCeti.Probability.IsItoIntegral.ito_formula
+thm:brownian-motion-and-the-heat-operator:
+  - decl: TauCeti.Probability.IsFilteredPreBrownianReal.exists_isItoIntegral_ito_formula
     source: tauceti
     match: related
     note: >-
-      Itô's formula for a function of class C² of a Brownian motion. For the
-      function x²/2 it gives the value of the integral of B with respect to B,
-      which is the case θ = 0 here. The sums for the other values of θ are not
+      Itô's formula for d = 1 and a function f of class C² that does not depend on
+      the time, if f′(B) is predictable: f(B_t) − f(0) minus the integral of
+      f″(B_s)/2 over [0, t] is an Itô integral, and it is locally a martingale.
+      The growth of f is not bounded there. The theorem says that this process is
+      a martingale if it is.
+    checked: 2027-01-02
+
+prop:exit-of-brownian-motion-from-a-ball:
+  - decl: [ProbabilityTheory.IsBrownianReal.ae_hittingAfter_compl_Ioo_ne_top,
+      ProbabilityTheory.IsBrownianReal.integral_hittingAfter_compl_Ioo_neg,
+      MeasureTheory.Adapted.isStoppingTime_hittingAfter_compl_of_isOpen,
+      ProbabilityTheory.IsBrownianReal.hasLaw_eval_hittingAfter_compl_Ioo]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are item (1) for d = 1, where the ball is an interval; the
+      third is for every adapted process with continuous paths and every open set.
+      The last one is the distribution in (2) for d = 1. For an interval (a, b)
+      and a starting point x it has the mass (b − x)/(b − a) at a and the mass
+      (x − a)/(b − a) at b, so for a = −r, b = r, and x = 0 both end points have
+      the probability 1/2. The independence in (2) and the case of a general d
+      were not found in Mathlib or in Tau Ceti at these commits.
+    checked: 2027-01-02
+
+# 30-ito-integral
+
+ex:sums-for-the-integral-of-brownian-motion:
+  - decl: [TauCeti.Probability.IsItoIntegral.tendstoInMeasure_sum_mul_sub,
+      TauCeti.Probability.IsItoIntegral.ito_formula]
+    source: tauceti
+    match: partial
+    note: >-
+      The case θ = 0, with convergence in probability in the place of L²: the sums
+      converge to the Itô integral of B, and Itô's formula for the function x²/2
+      gives its value (B_T² − T)/2. The sums for the other values of θ are not
       considered.
     checked: 2027-01-02
 
@@ -2873,20 +3027,38 @@ def:integrands-of-the-ito-integral:
     note: >-
       The two classes of integrands, the simple processes, and their integrals.
       The integrands are predictable there, while here they are progressive; the
-      two kinds agree up to a set of measure 0.
+      two kinds agree up to a set of measure 0. The last two are defined for
+      arbitrary times and factors: that the times increase and that the factors
+      are measurable and have finite second moments are hypotheses of the
+      theorems there.
     checked: 2027-01-02
 
 prop:integrals-of-simple-processes:
-  - decl: [TauCeti.Probability.IsFilteredPreBrownianReal.integral_sq_sum_mul_sub_min,
-      TauCeti.Probability.IsFilteredPreBrownianReal.condExp_sq_sum_mul_sub_min,
-      TauCeti.Probability.IsFilteredPreBrownianReal.martingale_sq_simpleGains_sub]
+  - decl: [MeasureTheory.Martingale.simpleGains,
+      TauCeti.Finance.continuous_simpleGains,
+      TauCeti.Probability.IsFilteredPreBrownianReal.memLp_simpleGains]
     source: tauceti
     match: partial
     note: >-
-      Item (2) for H = K: the second moment and the conditional second moment of
-      the integral of a simple process, and the martingale that is the square of
-      the integral minus its quadratic variation. The product of two different
-      integrals is not in these declarations.
+      Item (1). The first is for every martingale in the place of B and assumes
+      that the products of the factors and the increments are integrable, which
+      holds here because the factors are independent of the increments. The second
+      is the continuity of a path, and the third says that the second moments are
+      finite.
+    checked: 2027-01-02
+  - decl: [TauCeti.Probability.IsFilteredPreBrownianReal.integral_sq_sum_mul_sub_min,
+      TauCeti.Probability.IsFilteredPreBrownianReal.condExp_sq_sum_mul_sub_min,
+      TauCeti.Probability.IsFilteredPreBrownianReal.martingale_sq_simpleGains_sub,
+      TauCeti.Probability.IsFilteredPreBrownianReal.integral_mul_sub_mul_mul_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for H = K: the second moment of the integral of a simple process,
+      its conditional second moment for a time s before all intervals of the
+      process, and the martingale that is the square of the integral minus its
+      quadratic variation. The last one is the mean of the product of the
+      integrals of two simple processes with one interval each. The conditional
+      expectation for two different processes is not among the declarations.
     checked: 2027-01-02
 
 lem:approximation-by-simple-processes:
@@ -2896,18 +3068,31 @@ lem:approximation-by-simple-processes:
     note: >-
       Item (1) for predictable processes H, with bounded simple processes.
     checked: 2027-01-02
-  - decl: MeasureTheory.IsStronglyProgressive.exists_locallyBrownianIntegrable_ae_prod
+  - decl: MeasureTheory.IsStronglyPredictable.exists_seq_simpleHolding_ae_tendsto_lintegral_eNorm_sub_sq
     source: tauceti
     match: partial
     note: >-
-      Item (3) for progressive processes whose paths are square-integrable on
-      bounded intervals.
+      Item (2) for predictable processes H and a fixed time T, with bounded simple
+      processes and with almost sure convergence.
+    checked: 2027-01-02
+  - decl: MeasureTheory.IsStronglyProgressive.exists_isStronglyPredictable_ae_prod
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), for every real progressive process; the equality almost
+      everywhere is stated on (0, T] × Ω for every T.
     checked: 2027-01-02
 
 thm:ito-integral-of-square-integrable-processes:
   - decl: [TauCeti.BrownianIntegrable.exists_isItoIntegral,
       TauCeti.Probability.isItoIntegral_unique,
+      TauCeti.BrownianIntegrable.exists_isItoIntegral_approx,
+      TauCeti.Probability.IsFilteredPreBrownianReal.tendsto_measure_exists_le_simpleGains_sub_lt,
       TauCeti.Probability.IsItoIntegral.martingale,
+      TauCeti.Probability.IsItoIntegral.memLp,
+      TauCeti.Probability.IsItoIntegral.add,
+      TauCeti.Probability.IsItoIntegral.smul,
+      TauCeti.Probability.IsItoIntegral.integral_eq_zero,
       TauCeti.Probability.IsItoIntegral.integral_mul,
       TauCeti.Probability.IsItoIntegral.integral_sq,
       TauCeti.Probability.IsItoIntegral.condExp_sub_sq,
@@ -2916,17 +3101,32 @@ thm:ito-integral-of-square-integrable-processes:
     source: tauceti
     match: partial
     note: >-
-      Existence, uniqueness, the martingale property, the isometry, and the
-      conditional isometry for H = K, for predictable integrands. The integral is
-      described there by the approximation with simple processes in probability.
-      Instead of item (3) there is the martingale that is the square of the
-      integral minus the integral of H², and item (4) is the definition of
+      Existence, uniqueness, the martingale property with finite second moments,
+      item (1), and from (2) the mean, the isometry, and the conditional isometry
+      for H = K, for predictable integrands. The integral is described there by
+      the approximation with simple processes in probability. If simple processes
+      converge to H as in the theorem, then their integrals converge to that of H
+      uniformly on [0, T] in probability; the convergence of the supremum in L² is
+      not stated. Instead of item (3) there is the martingale that is the square
+      of the integral minus the integral of H², and item (4) is the definition of
       l2Integral, as a linear isometry.
     checked: 2027-01-02
 
 thm:ito-integral-of-locally-square-integrable-processes:
+  - decl: [TauCeti.LocallyBrownianIntegrable.isLocalizingSequence_energyLocalizer,
+      MeasureTheory.IsStronglyPredictable.brownianIntegrable_ite_le_energyLocalizer]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for predictable processes: the times at which the integral of H²
+      reaches the levels 1, 2, … are a localising sequence, and H stopped at such
+      a time belongs to the class of the square-integrable processes. Where the
+      integral of H² up to a time is infinite, H is replaced by 0 in the second
+      one.
+    checked: 2027-01-02
   - decl: [TauCeti.LocallyBrownianIntegrable.exists_isItoIntegral,
       TauCeti.Probability.IsFilteredPreBrownianReal.exists_isItoIntegral_of_isStronglyProgressive,
+      TauCeti.Probability.isItoIntegral_unique,
       TauCeti.Probability.IsItoIntegral.stoppedProcess,
       TauCeti.Probability.IsItoIntegral.of_stoppedProcess,
       TauCeti.Probability.IsItoIntegral.add,
@@ -2935,21 +3135,27 @@ thm:ito-integral-of-locally-square-integrable-processes:
     source: tauceti
     match: partial
     note: >-
-      Existence of the integral as a local martingale, its behaviour under
-      stopping, and linearity. A progressive integrand is first replaced by a
-      predictable one that is equal to it almost everywhere. In the place of the
-      covariation in (3) there is the local martingale that is the square of the
-      integral minus the integral of H².
+      Existence of the integral as a local martingale, its uniqueness, its
+      behaviour under stopping, and linearity. A progressive integrand is first
+      replaced by a predictable one that is equal to it almost everywhere. In the
+      place of the covariation in (3) there is the local martingale that is the
+      square of the integral minus the integral of H².
     checked: 2027-01-02
 
 prop:rules-for-the-ito-integral:
   - decl: [TauCeti.Probability.IsItoIntegral.stoppedProcess,
-      TauCeti.Probability.IsItoIntegral.mul_sub_min]
+      TauCeti.Probability.IsItoIntegral.mul_sub_min,
+      TauCeti.Probability.IsItoIntegral.indicator_Ioi_bdd_mul,
+      TauCeti.Probability.IsItoIntegral.martingale,
+      TauCeti.Probability.IsItoIntegral.memLp]
     source: tauceti
     match: partial
     note: >-
-      Item (1), and item (3) with a bounded interval in the place of the half-line,
-      for predictable integrands.
+      For predictable integrands. The first is item (1). The next two are item (3)
+      with a bounded interval (s, u] in the place of the half-line, and on the
+      half-line for a bounded variable ξ. The last two are one direction of (4):
+      the integral of a process in ℒ² is a martingale with finite second moments.
+      The converse was not found in Tau Ceti at this commit.
     checked: 2027-01-02
   - decl: TauCeti.Probability.IsFilteredPreBrownianReal.ae_l2Integral_eq_of_mem
     source: tauceti
@@ -2962,14 +3168,27 @@ prop:rules-for-the-ito-integral:
     checked: 2027-01-02
 
 prop:limits-of-ito-integrals:
-  - decl: [TauCeti.Probability.IsItoIntegral.tendstoInMeasure_sum_mul_sub,
+  - decl: [TauCeti.Probability.IsFilteredPreBrownianReal.measure_exists_abs_simpleGains_gt_le,
+      TauCeti.Probability.IsFilteredPreBrownianReal.tendsto_measure_exists_abs_simpleGains_gt_of_energy]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is item (1) for simple processes H, for the supremum over all
+      times and with strict inequalities. The second is one direction of (2) for
+      simple processes Hⁿ and H = 0: if the integrals of (Hⁿ)² tend to 0 in
+      probability, then the Itô integrals tend to 0 uniformly in the time, in
+      probability.
+    checked: 2027-01-02
+  - decl: [MeasureTheory.IsStronglyPredictable.locallyBrownianIntegrable_of_ae_continuous,
+      TauCeti.Probability.IsItoIntegral.tendstoInMeasure_sum_mul_sub,
       TauCeti.Probability.IsItoIntegral.tendstoInMeasure_simpleGains]
     source: tauceti
     match: partial
     note: >-
-      Item (3) at a fixed time t, and the convergence in (2) at a fixed time for
-      simple processes that approximate H. The convergence here is uniform on
-      compact intervals.
+      The first is the first claim of (3), for a predictable process with
+      continuous paths. The second is the limit in (3) at a fixed time t, and the
+      third is the convergence in (2) at a fixed time for simple processes that
+      approximate H. The convergence here is uniform on compact intervals.
     checked: 2027-01-02
 
 thm:ito-integral-of-deterministic-functions:
@@ -2994,5 +3213,18 @@ thm:ito-integral-of-deterministic-functions:
     match: partial
     note: >-
       Item (3) for continuous functions h that are differentiable in the open
-      interval with an integrable derivative, with a Lebesgue integral.
+      interval with an integrable derivative, with a Lebesgue integral. The
+      process B is assumed to be measurable in the time and in ω together, which
+      holds if its paths are continuous.
+    checked: 2027-01-02
+
+ex:ito-integral-with-constant-value:
+  - decl: ProbabilityTheory.IsPreBrownianReal.isPreBrownianReal_of_ae_eq_wienerIntegral
+    source: tauceti
+    match: related
+    note: >-
+      The step that W is a Brownian motion, without the continuity of its paths:
+      if the integral of k² over [0, a(t)] is t for every t, then the integral of
+      k with respect to B over [0, a(t)] is a Brownian motion as a function of t.
+      Here k(s) = 1/(1 − s) and a(t) = t/(1 + t).
     checked: 2027-01-02

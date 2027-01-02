@@ -543,9 +543,10 @@ value property of harmonic functions (pp. 240–241 of {cite}`KaratzasShreve1991
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti. There Brownian motions in several dimensions are defined in two ways, by
-independent coordinates in the file `TauCeti/Probability/BrownianMotion/Vector/Basic.lean` and by the covariance, without coordinates, in
+The formalisation links on this page point to Tau Ceti. There Brownian motions in several dimensions are defined in two ways, by independent
+coordinates in the file `TauCeti/Probability/BrownianMotion/Vector/Basic.lean` and by the covariance, without coordinates, in
 `TauCeti/Probability/BrownianMotion/Vector/InnerProduct.lean`, both by the Tau Ceti contributors. Brownian motions with respect to a
-filtration, the right continuity of the completed filtration, and the strong Markov property are formalised for the real Brownian motion.
-A version for several dimensions of these results, the theorem on the heat operator, and the exit from a ball were not found in Mathlib
-or in Tau Ceti at these commits.
+filtration, the right continuity of the completed filtration, and the strong Markov property are formalised for the real Brownian motion. In
+several dimensions the independence of the past is formalised for the natural filtration, and the exit from a ball is formalised for the
+real Brownian motion, where the ball is an interval. The other results for several dimensions, the theorem on the heat operator, and the
+independence of the time and the place of the exit were not found in Mathlib or in Tau Ceti at these commits.

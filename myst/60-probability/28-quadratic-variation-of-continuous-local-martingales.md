@@ -3,8 +3,9 @@
 
 The quadratic variation of a process with continuous paths is the limit of the sums of the squares of its increments over finer and finer
 partitions of an interval of time. For a continuously differentiable function this limit is zero, but for a continuous martingale it is a
-nondecreasing process, which is not zero unless the martingale is constant. It measures how much the martingale has moved: the square of
-the martingale minus its quadratic variation is again a martingale. For a Brownian motion the quadratic variation at the time $t$ is $t$.
+nondecreasing process, which is not zero unless the martingale is constant. It measures how much the martingale has moved: the square of the
+martingale minus its quadratic variation is a local martingale, and it is a martingale if the second moments are finite. For a Brownian
+motion the quadratic variation at the time $t$ is $t$.
 
 This page contains, as its main results, the existence and the uniqueness of the quadratic variation
 ({prf:ref}`thm-existence-of-the-quadratic-variation`); the theorem that the covariation of two continuous semimartingales is the limit of
@@ -90,9 +91,9 @@ M_{\min(t_i,t)}^2-M_{\min(t_{i-1},t)}^2=D_i^2+2M_{\min(t_{i-1},t)}D_i=D_i^2+2M_{
 $$
 
 because $D_i=0$ for $t\leq t_{i-1}$. The sum over $i$ is the formula. For every $i$ the process
-$t\mapsto M_{t_{i-1}}(M_{\min(t_i,t)}-M_{\min(t_{i-1},t)})$ is $0$ for $t\leq t_{i-1}$, and for $t\geq t_{i-1}$ it is the product of a
-martingale with a bounded variable that is measurable with respect to $\mathcal{F}_{t_{i-1}}$. So it is a martingale. On every bounded
-interval of time the sum is finite.
+$t\mapsto M_{t_{i-1}}(M_{\min(t_i,t)}-M_{\min(t_{i-1},t)})$ is $0$ for $t\leq t_{i-1}$, and for $t\geq t_{i-1}$ it is the product of a martingale with
+a bounded variable that is measurable with respect to $\mathcal{F}_{t_{i-1}}$. So it is a martingale ({prf:ref}`thm-pull-out-property`). On
+every bounded interval of time the sum is finite.
 
 (2) By (1) we have $\mathbb{E}(Q^\pi_t(M))=\mathbb{E}(M_t^2)\leq K^2$. Let $s_i=\min(t_i,t)$. Then
 
@@ -102,7 +103,8 @@ $$
 
 Since $M^2-Q^\pi(M)$ is a martingale,
 $\mathbb{E}(Q^\pi_t(M)-Q^\pi_{s_i}(M)\mid\mathcal{F}_{s_i})=\mathbb{E}(M_t^2-M_{s_i}^2\mid\mathcal{F}_{s_i})\leq K^2$. Moreover
-$D_i^4\leq4K^2D_i^2$. So $\mathbb{E}(Q^\pi_t(M)^2)\leq(4K^2+2K^2)\,\mathbb{E}\sum_iD_i^2\leq6K^4$.
+$D_i^4\leq4K^2D_i^2$. Since $D_i^2$ is measurable with respect to $\mathcal{F}_{s_i}$, {prf:ref}`thm-pull-out-property` and
+{prf:ref}`prop-rules-for-conditional-expectations`(1) give $\mathbb{E}(Q^\pi_t(M)^2)\leq(4K^2+2K^2)\,\mathbb{E}\sum_iD_i^2\leq6K^4$.
 
 (3) Let $(s_j)_{j\geq0}$ be the partition that consists of the points of $\pi$ and of $\sigma$. For $j\geq1$ let $a_j$ be the greatest
 point of $\pi$ with $a_j\leq s_{j-1}$, and let $b_j$ be the greatest point of $\sigma$ with $b_j\leq s_{j-1}$. The interval
@@ -555,25 +557,30 @@ For $k\to\infty$ it follows that $[M,N]=0$. Hence $MN=MN-[M,N]$ is a local marti
 
 % history
 
-The quadratic variation was first obtained in another way. For a square-integrable martingale $M$ the square $M^2$ is a submartingale,
-and the decomposition of Doob and Meyer writes it as the sum of a martingale and of an increasing process. In this form Meyer's lectures
-of 1967 introduce the process $\langle M,M\rangle$, and, following Motoo and Watanabe, the process $\langle M,N\rangle$, and prove the
-inequality of {prf:ref}`thm-kunita-watanabe-inequality` in the mean (pp. 77–78 of {cite}`Meyer1967`). Doléans-Dade and Meyer remark that
-the process $\langle M,M\rangle$ of a continuous local martingale is obtained by gluing (p. 97 of {cite}`DoleansDadeMeyer1970`).
-Kallenberg reports that Fisk noted in 1966 how the quadratic variation can be obtained directly from the process, and that Kunita and
-Watanabe introduced the covariation of two martingales in 1967 and established inequalities of the kind of
-{prf:ref}`thm-kunita-watanabe-inequality` (p. 870 of {cite}`Kallenberg2021`). Karatzas and Shreve, too, attribute the limit of the sums
-of squares to Fisk (p. 46 of {cite}`KaratzasShreve1991`). Föllmer showed in 1981 that the quadratic variation along a sequence of
-partitions makes it possible to compute with single paths, without probability (pp. 143–147 of {cite}`Follmer1981`).
+The quadratic variation was first obtained in another way. For a square-integrable martingale $M$ the square $M^2$ is a submartingale, and
+the decomposition of Doob and Meyer writes it as the sum of a martingale and of an increasing process. In this form Meyer's lectures of 1967
+introduce the process $\langle M,M\rangle$, and, following Motoo and Watanabe, the process $\langle M,N\rangle$, and prove the inequality of
+{prf:ref}`thm-kunita-watanabe-inequality` in the mean (pp. 77–78 of {cite}`Meyer1967`). Their appendix shows, for a square-integrable
+martingale that may have jumps, that the sums of the squares of the increments over the partitions of $[0,t]$ converge in the mean along the
+refinements of partitions; for a continuous martingale $M$ the limit is $\langle M,M\rangle_t$ (Appendix, Théorème 2, pp. 92–94 of
+{cite}`Meyer1967`). In these lectures the filtration is right-continuous and complete and has no times of discontinuity (p. 72 of
+{cite}`Meyer1967`). Doléans-Dade and Meyer remark that the process $\langle M,M\rangle$ of a continuous local martingale is obtained by
+gluing (p. 97 of {cite}`DoleansDadeMeyer1970`). Kallenberg reports that Fisk noted in 1966 how the quadratic variation can be obtained
+directly from the process, and that Kunita and Watanabe introduced the covariation of two martingales in 1967 and established inequalities
+of the kind of {prf:ref}`thm-kunita-watanabe-inequality` (p. 870 of {cite}`Kallenberg2021`). Karatzas and Shreve, too, attribute the limit
+of the sums of squares to Fisk (p. 46 of {cite}`KaratzasShreve1991`). Föllmer showed in 1981 that the quadratic variation along a sequence
+of partitions makes it possible to compute with single paths, without probability (pp. 143–147 of {cite}`Follmer1981`).
 
-The construction above does not use the decomposition of Doob and Meyer. Kallenberg's proof works with partitions by the times at which
-the martingale has moved by $2^{-n}$ (Theorem 18.5, pp. 398–400 of {cite}`Kallenberg2021`), and Pascucci's proof with dyadic partitions
-and convex combinations (pp. 168–172 of {cite}`Pascucci2024`). Here the sums for two arbitrary partitions are compared directly, by means
-of the bound for the second moments of the sums, which is a lemma of Karatzas and Shreve (Lemma 1.5.9, p. 33 of
-{cite}`KaratzasShreve1991`), and this gives the limit for all sequences of partitions at once. The books assume that the filtration is
-also right continuous, which the proofs above do not need. The proof of the Kunita–Watanabe inequality by densities is a variant of that
-of Kallenberg, who argues with open sets (Proposition 18.9, pp. 401–402 of {cite}`Kallenberg2021`); Karatzas and Shreve prove it for
-martingales with finite second moments (Proposition 3.2.14, pp. 142–143 of {cite}`KaratzasShreve1991`).
+The construction above does not use the decomposition of Doob and Meyer. Kallenberg's proof works with partitions by the times at which the
+martingale has moved by $2^{-n}$ (Theorem 18.5, pp. 398–400 of {cite}`Kallenberg2021`), and Pascucci's proof with dyadic partitions and
+convex combinations (pp. 168–172 of {cite}`Pascucci2024`). Here the sums for two arbitrary partitions are compared directly, by means of the
+bound for the second moments of the sums, which is a lemma of Karatzas and Shreve (Lemma 1.5.9, p. 33 of {cite}`KaratzasShreve1991`), and
+this gives the limit for all sequences of partitions at once, uniformly on bounded intervals. For a fixed time Kallenberg proves the limit
+of the sums of products (Proposition 18.17, p. 407 of {cite}`Kallenberg2021`), and Pascucci that of the sums of squares over dyadic
+partitions, with Itô's formula (Proposition 11.2.4, pp. 220–221 of {cite}`Pascucci2024`). The books assume that the filtration is also right
+continuous, which the proofs above do not need. The proof of the Kunita–Watanabe inequality by densities is a variant of that of Kallenberg,
+who names the inequality after Courrège and argues with open sets (Proposition 18.9, pp. 401–402 of {cite}`Kallenberg2021`); Karatzas and
+Shreve prove it for martingales with finite second moments (Proposition 3.2.14, pp. 142–143 of {cite}`KaratzasShreve1991`).
 
 % formalisation-note
 

@@ -4454,12 +4454,28 @@
    "start": 139,
    "kind": "theorem"
   },
+  "Continuous.stoppedProcess_hittingAfter_Ici_le_of_le": {
+   "file": "TauCeti/Probability/Process/LevelLocalizer.lean",
+   "module": "TauCeti.Probability.Process.LevelLocalizer",
+   "line": 152,
+   "end": 162,
+   "start": 150,
+   "kind": "theorem"
+  },
   "Continuous.strictMono_of_injective_of_map_add_one": {
    "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
    "module": "TauCeti.Dynamics.Circle.RotationNumber.Displacement",
    "line": 66,
    "end": 71,
    "start": 64,
+   "kind": "theorem"
+  },
+  "Continuous.tendsto_hittingAfter_compl": {
+   "file": "TauCeti/Probability/Process/ExitExhaustion.lean",
+   "module": "TauCeti.Probability.Process.ExitExhaustion",
+   "line": 49,
+   "end": 54,
+   "start": 47,
    "kind": "theorem"
   },
   "ContinuousAffineMap.homogenize": {
@@ -7038,6 +7054,14 @@
    "start": 98,
    "kind": "theorem"
   },
+  "Convex.exists_pos_norm_image_sub_sub_fderivWithin_le_of_isCompact": {
+   "file": "TauCeti/Analysis/Calculus/MeanValue.lean",
+   "module": "TauCeti.Analysis.Calculus.MeanValue",
+   "line": 939,
+   "end": 947,
+   "start": 938,
+   "kind": "theorem"
+  },
   "Convex.forall_mem_posTangentConeAt_iff_forall_mapsTo_Icc": {
    "file": "TauCeti/Analysis/ODE/ConvexInvariance.lean",
    "module": "TauCeti.Analysis.ODE.ConvexInvariance",
@@ -7060,6 +7084,14 @@
    "line": 251,
    "end": 276,
    "start": 249,
+   "kind": "theorem"
+  },
+  "Convex.locallyLipschitzOn_inter_of_contDiffOn": {
+   "file": "TauCeti/Analysis/Calculus/MeanValue.lean",
+   "module": "TauCeti.Analysis.Calculus.MeanValue",
+   "line": 887,
+   "end": 897,
+   "start": 886,
    "kind": "theorem"
   },
   "Convex.mapsTo_Icc_of_mem_posTangentConeAt": {
@@ -20428,6 +20460,22 @@
    "start": 282,
    "kind": "theorem"
   },
+  "MeasureTheory.Adapted.isFilteredPreBrownianReal": {
+   "file": "TauCeti/Probability/BrownianMotion/Filtered.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Filtered",
+   "line": 287,
+   "end": 292,
+   "start": 284,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Adapted.isStoppingTime_hittingAfter_compl_of_isOpen": {
+   "file": "TauCeti/Probability/Process/HittingTime.lean",
+   "module": "TauCeti.Probability.Process.HittingTime",
+   "line": 401,
+   "end": 404,
+   "start": 399,
+   "kind": "theorem"
+  },
   "MeasureTheory.AnalyticSet.exists_measurable_uniformization": {
    "file": "TauCeti/MeasureTheory/MeasurableSpace/Uniformization.lean",
    "module": "TauCeti.MeasureTheory.MeasurableSpace.Uniformization",
@@ -20692,12 +20740,36 @@
    "start": 349,
    "kind": "theorem"
   },
-  "MeasureTheory.IsStronglyProgressive.exists_locallyBrownianIntegrable_ae_prod": {
-   "file": "TauCeti/Probability/BrownianMotion/Integral/Progressive.lean",
-   "module": "TauCeti.Probability.BrownianMotion.Integral.Progressive",
-   "line": 90,
-   "end": 101,
-   "start": 87,
+  "MeasureTheory.IsStronglyPredictable.brownianIntegrable_ite_le_energyLocalizer": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Energy/Localization.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Energy.Localization",
+   "line": 45,
+   "end": 65,
+   "start": 43,
+   "kind": "theorem"
+  },
+  "MeasureTheory.IsStronglyPredictable.exists_seq_simpleHolding_ae_tendsto_lintegral_eNorm_sub_sq": {
+   "file": "TauCeti/Probability/Finance/SimpleStrategy/Approximation.lean",
+   "module": "TauCeti.Probability.Finance.SimpleStrategy.Approximation",
+   "line": 183,
+   "end": 247,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "MeasureTheory.IsStronglyPredictable.locallyBrownianIntegrable_of_ae_continuous": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Continuous.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Continuous",
+   "line": 108,
+   "end": 113,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "MeasureTheory.IsStronglyProgressive.exists_isStronglyPredictable_ae_prod": {
+   "file": "TauCeti/Probability/Process/TimeAverage.lean",
+   "module": "TauCeti.Probability.Process.TimeAverage",
+   "line": 178,
+   "end": 211,
+   "start": 175,
    "kind": "theorem"
   },
   "MeasureTheory.IsStronglyProgressive.locally_locally_martingale_iff": {
@@ -20980,6 +21052,14 @@
    "start": 72,
    "kind": "theorem"
   },
+  "MeasureTheory.Martingale.condExp_sq": {
+   "file": "TauCeti/Probability/Martingale/Basic.lean",
+   "module": "TauCeti.Probability.Martingale.Basic",
+   "line": 323,
+   "end": 336,
+   "start": 321,
+   "kind": "theorem"
+  },
   "MeasureTheory.Martingale.eLpNorm_iSup_eNorm_le": {
    "file": "TauCeti/Probability/Martingale/MaximalInequality/Lp.lean",
    "module": "TauCeti.Probability.Martingale.MaximalInequality.Lp",
@@ -21028,12 +21108,28 @@
    "start": 104,
    "kind": "theorem"
   },
+  "MeasureTheory.Martingale.integral_toReal_iSup_eNorm_rpow_le": {
+   "file": "TauCeti/Probability/Martingale/MaximalInequality/Lp.lean",
+   "module": "TauCeti.Probability.Martingale.MaximalInequality.Lp",
+   "line": 662,
+   "end": 671,
+   "start": 660,
+   "kind": "theorem"
+  },
   "MeasureTheory.Martingale.isClassDL_of_ae_isRightContinuous": {
    "file": "TauCeti/Probability/Martingale/ClassD.lean",
    "module": "TauCeti.Probability.Martingale.ClassD",
    "line": 195,
    "end": 202,
    "start": 193,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.lintegral_iSup_eNorm_rpow_le": {
+   "file": "TauCeti/Probability/Martingale/MaximalInequality/Lp.lean",
+   "module": "TauCeti.Probability.Martingale.MaximalInequality.Lp",
+   "line": 629,
+   "end": 636,
+   "start": 627,
    "kind": "theorem"
   },
   "MeasureTheory.Martingale.nullAugment": {
@@ -21058,6 +21154,22 @@
    "line": 604,
    "end": 612,
    "start": 602,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.setIntegral_sub_sq": {
+   "file": "TauCeti/Probability/Martingale/Basic.lean",
+   "module": "TauCeti.Probability.Martingale.Basic",
+   "line": 341,
+   "end": 362,
+   "start": 338,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Martingale.simpleGains": {
+   "file": "TauCeti/Probability/Finance/SimpleStrategy/Basic.lean",
+   "module": "TauCeti.Probability.Finance.SimpleStrategy.Basic",
+   "line": 446,
+   "end": 464,
+   "start": 442,
    "kind": "theorem"
   },
   "MeasureTheory.Martingale.stoppedProcess_of_isRightContinuous": {
@@ -21850,6 +21962,14 @@
    "line": 42,
    "end": 54,
    "start": 40,
+   "kind": "theorem"
+  },
+  "MeasureTheory.StronglyAdapted.exists_stieltjesFunction_sub_stieltjesFunction": {
+   "file": "TauCeti/Probability/Process/Variation.lean",
+   "module": "TauCeti.Probability.Process.Variation",
+   "line": 109,
+   "end": 164,
+   "start": 106,
    "kind": "theorem"
   },
   "MeasureTheory.StronglyAdapted.martingale_of_locally_martingale_of_bounded": {
@@ -25210,6 +25330,14 @@
    "start": 353,
    "kind": "theorem"
   },
+  "ProbabilityTheory.HasIndepIncrements.isPreBrownian_of_hasLaw": {
+   "file": "TauCeti/Probability/BrownianMotion/Vector/InnerProduct.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Vector.InnerProduct",
+   "line": 553,
+   "end": 580,
+   "start": 551,
+   "kind": "theorem"
+  },
   "ProbabilityTheory.IndepFun.hasLaw_add_compoundPoissonMeasure_cond": {
    "file": "TauCeti/Probability/Distributions/CompoundPoisson/Intensity.lean",
    "module": "TauCeti.Probability.Distributions.CompoundPoisson.Intensity",
@@ -25232,6 +25360,14 @@
    "line": 206,
    "end": 226,
    "start": 204,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IsBrownianReal.hasLaw_eval_hittingAfter_compl_Ioo": {
+   "file": "TauCeti/Probability/BrownianMotion/IntervalExit.lean",
+   "module": "TauCeti.Probability.BrownianMotion.IntervalExit",
+   "line": 317,
+   "end": 330,
+   "start": 314,
    "kind": "theorem"
   },
   "ProbabilityTheory.IsBrownianReal.integral_hittingAfter_compl_Ioo": {
@@ -25290,6 +25426,14 @@
    "start": 55,
    "kind": "theorem"
   },
+  "ProbabilityTheory.IsBrownianReal.tendsto_measure_exists_abs_quadraticSum_min_sub_time": {
+   "file": "TauCeti/Probability/BrownianMotion/QuadraticVariation/Uniform.lean",
+   "module": "TauCeti.Probability.BrownianMotion.QuadraticVariation.Uniform",
+   "line": 135,
+   "end": 173,
+   "start": 132,
+   "kind": "theorem"
+  },
   "ProbabilityTheory.IsPreBrownianReal.covariance_wienerIntegral": {
    "file": "TauCeti/Probability/BrownianMotion/Integral/Wiener.lean",
    "module": "TauCeti.Probability.BrownianMotion.Integral.Wiener",
@@ -25320,6 +25464,14 @@
    "line": 303,
    "end": 329,
    "start": 301,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IsPreBrownianReal.isPreBrownianReal_of_ae_eq_wienerIntegral": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/TimeChange.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.TimeChange",
+   "line": 58,
+   "end": 90,
+   "start": 54,
    "kind": "theorem"
   },
   "ProbabilityTheory.IsPreBrownianReal.tendstoInMeasure_quadraticSum": {
@@ -25392,6 +25544,22 @@
    "line": 63,
    "end": 107,
    "start": 61,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Locally.martingale_nullAugment": {
+   "file": "TauCeti/Probability/Martingale/NullAugmentation.lean",
+   "module": "TauCeti.Probability.Martingale.NullAugmentation",
+   "line": 103,
+   "end": 116,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Locally.martingale_rightCont": {
+   "file": "TauCeti/Probability/Martingale/RightContinuousFiltration.lean",
+   "module": "TauCeti.Probability.Martingale.RightContinuousFiltration",
+   "line": 94,
+   "end": 110,
+   "start": 90,
    "kind": "theorem"
   },
   "ProbabilityTheory.Locally.martingale_smul_initial": {
@@ -31179,6 +31347,14 @@
    "start": 147,
    "kind": "theorem"
   },
+  "TauCeti.BrownianIntegrable.exists_isItoIntegral_approx": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Isometry.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry",
+   "line": 130,
+   "end": 145,
+   "start": 125,
+   "kind": "theorem"
+  },
   "TauCeti.Bundle.range_mfderiv_zeroSection": {
    "file": "TauCeti/Geometry/Manifold/VectorBundle/ZeroSection.lean",
    "module": "TauCeti.Geometry.Manifold.VectorBundle.ZeroSection",
@@ -34010,6 +34186,14 @@
    "end": 53,
    "start": 40,
    "kind": "instance"
+  },
+  "TauCeti.Finance.continuous_simpleGains": {
+   "file": "TauCeti/Probability/Finance/SimpleStrategy/Basic.lean",
+   "module": "TauCeti.Probability.Finance.SimpleStrategy.Basic",
+   "line": 238,
+   "end": 243,
+   "start": 237,
+   "kind": "theorem"
   },
   "TauCeti.Finance.simpleGains": {
    "file": "TauCeti/Probability/Finance/SimpleStrategy/Basic.lean",
@@ -43462,6 +43646,14 @@
    "start": 156,
    "kind": "theorem"
   },
+  "TauCeti.LocallyBrownianIntegrable.isLocalizingSequence_energyLocalizer": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Energy/Localization.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Energy.Localization",
+   "line": 80,
+   "end": 89,
+   "start": 78,
+   "kind": "theorem"
+  },
   "TauCeti.LocallyFree.not_free_of_not_isPrincipal": {
    "file": "TauCeti/RingTheory/DedekindDomain/LocallyFree/Basic.lean",
    "module": "TauCeti.RingTheory.DedekindDomain.LocallyFree.Basic",
@@ -48748,6 +48940,14 @@
    "start": 139,
    "kind": "theorem"
   },
+  "TauCeti.Probability.IsBrownian": {
+   "file": "TauCeti/Probability/BrownianMotion/Vector/InnerProduct.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Vector.InnerProduct",
+   "line": 65,
+   "end": 68,
+   "start": 64,
+   "kind": "structure"
+  },
   "TauCeti.Probability.IsBrownian.isBrownianReal_inner_of_norm_eq_one": {
    "file": "TauCeti/Probability/BrownianMotion/Vector/InnerProduct.lean",
    "module": "TauCeti.Probability.BrownianMotion.Vector.InnerProduct",
@@ -48916,6 +49116,14 @@
    "start": 72,
    "kind": "theorem"
   },
+  "TauCeti.Probability.IsFilteredPreBrownianReal.exists_isItoIntegral_ito_formula": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Formula.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Ito.Formula",
+   "line": 144,
+   "end": 157,
+   "start": 139,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.IsFilteredPreBrownianReal.exists_isItoIntegral_of_isStronglyProgressive": {
    "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Local.lean",
    "module": "TauCeti.Probability.BrownianMotion.Integral.Ito.Local",
@@ -48954,6 +49162,14 @@
    "line": 501,
    "end": 523,
    "start": 498,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsFilteredPreBrownianReal.integral_mul_sub_mul_mul_sub": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Covariance.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Covariance",
+   "line": 98,
+   "end": 107,
+   "start": 95,
    "kind": "theorem"
   },
   "TauCeti.Probability.IsFilteredPreBrownianReal.integral_sq_sum_mul_sub_min": {
@@ -49012,6 +49228,22 @@
    "start": 112,
    "kind": "theorem"
   },
+  "TauCeti.Probability.IsFilteredPreBrownianReal.measure_exists_abs_simpleGains_gt_le": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Energy/Bound.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Energy.Bound",
+   "line": 481,
+   "end": 506,
+   "start": 478,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsFilteredPreBrownianReal.memLp_simpleGains": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Energy/Basic.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Energy.Basic",
+   "line": 50,
+   "end": 58,
+   "start": 48,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.IsFilteredPreBrownianReal.rightCont": {
    "file": "TauCeti/Probability/BrownianMotion/UsualFiltration.lean",
    "module": "TauCeti.Probability.BrownianMotion.UsualFiltration",
@@ -49036,6 +49268,22 @@
    "start": 123,
    "kind": "theorem"
   },
+  "TauCeti.Probability.IsFilteredPreBrownianReal.tendsto_measure_exists_abs_simpleGains_gt_of_energy": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Energy/Bound.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Energy.Bound",
+   "line": 511,
+   "end": 524,
+   "start": 508,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsFilteredPreBrownianReal.tendsto_measure_exists_le_simpleGains_sub_lt": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/L2.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Ito.L2",
+   "line": 135,
+   "end": 172,
+   "start": 131,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.IsItoIntegral.add": {
    "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Basic.lean",
    "module": "TauCeti.Probability.BrownianMotion.Integral.Ito.Basic",
@@ -49050,6 +49298,22 @@
    "line": 258,
    "end": 275,
    "start": 256,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsItoIntegral.indicator_Ioi_bdd_mul": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Basic.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Ito.Basic",
+   "line": 582,
+   "end": 604,
+   "start": 580,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsItoIntegral.integral_eq_zero": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/L2.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Ito.L2",
+   "line": 114,
+   "end": 117,
+   "start": 112,
    "kind": "theorem"
   },
   "TauCeti.Probability.IsItoIntegral.integral_mul": {
@@ -49098,6 +49362,14 @@
    "line": 220,
    "end": 229,
    "start": 216,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.IsItoIntegral.memLp": {
+   "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Isometry.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry",
+   "line": 221,
+   "end": 225,
+   "start": 219,
    "kind": "theorem"
   },
   "TauCeti.Probability.IsItoIntegral.mul_sub_min": {
@@ -49412,6 +49684,14 @@
    "start": 55,
    "kind": "theorem"
   },
+  "TauCeti.Probability.chiPDFReal_of_pos": {
+   "file": "TauCeti/Probability/Distributions/Chi/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.Chi.Basic",
+   "line": 97,
+   "end": 100,
+   "start": 95,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.coeFn_koopmanMarkov": {
    "file": "TauCeti/Probability/Ergodic/KoopmanMarkov.lean",
    "module": "TauCeti.Probability.Ergodic.KoopmanMarkov",
@@ -49580,6 +49860,14 @@
    "start": 114,
    "kind": "theorem"
   },
+  "TauCeti.Probability.exists_stronglyAdapted_tendsto_uniformlyInMeasure_of_cauchy": {
+   "file": "TauCeti/Probability/Process/UniformLimit.lean",
+   "module": "TauCeti.Probability.Process.UniformLimit",
+   "line": 174,
+   "end": 218,
+   "start": 169,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.finitePoissonLaw_eq_map_prod_infinitePi": {
    "file": "TauCeti/Probability/PointProcess/Poisson/Finite.lean",
    "module": "TauCeti.Probability.PointProcess.Poisson.Finite",
@@ -49716,6 +50004,14 @@
    "start": 217,
    "kind": "theorem"
   },
+  "TauCeti.Probability.integral_multivariateGaussian_smul_one_eq_heatKernel_convolution": {
+   "file": "TauCeti/Probability/Distributions/Gaussian/HeatKernel.lean",
+   "module": "TauCeti.Probability.Distributions.Gaussian.HeatKernel",
+   "line": 231,
+   "end": 244,
+   "start": 227,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.integral_neg_of_mgf_eq_one": {
    "file": "TauCeti/Probability/Ruin/AdjustmentCoefficient.lean",
    "module": "TauCeti.Probability.Ruin.AdjustmentCoefficient",
@@ -49786,6 +50082,14 @@
    "line": 378,
    "end": 381,
    "start": 377,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.isBrownian_iff_isBrownianVector": {
+   "file": "TauCeti/Probability/BrownianMotion/Vector/InnerProduct.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Vector.InnerProduct",
+   "line": 488,
+   "end": 491,
+   "start": 487,
    "kind": "theorem"
   },
   "TauCeti.Probability.isClosed_fixedSpace": {
@@ -49916,6 +50220,14 @@
    "start": 174,
    "kind": "theorem"
   },
+  "TauCeti.Probability.isPreBrownian_iff_isPreBrownianVector": {
+   "file": "TauCeti/Probability/BrownianMotion/Vector/InnerProduct.lean",
+   "module": "TauCeti.Probability.BrownianMotion.Vector.InnerProduct",
+   "line": 482,
+   "end": 485,
+   "start": 481,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.koopmanMarkov": {
    "file": "TauCeti/Probability/Ergodic/KoopmanMarkov.lean",
    "module": "TauCeti.Probability.Ergodic.KoopmanMarkov",
@@ -49978,6 +50290,14 @@
    "line": 193,
    "end": 229,
    "start": 191,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.map_norm_pi_gaussianReal": {
+   "file": "TauCeti/Probability/Distributions/Chi/Gaussian.lean",
+   "module": "TauCeti.Probability.Distributions.Chi.Gaussian",
+   "line": 101,
+   "end": 114,
+   "start": 97,
    "kind": "theorem"
   },
   "TauCeti.Probability.map_orderStatistics_pi_uniformMeasure": {
@@ -50114,6 +50434,14 @@
    "line": 33,
    "end": 43,
    "start": 30,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.multivariateGaussian_smul_one_eq_withDensity_heatKernel": {
+   "file": "TauCeti/Probability/Distributions/Gaussian/HeatKernel.lean",
+   "module": "TauCeti.Probability.Distributions.Gaussian.HeatKernel",
+   "line": 156,
+   "end": 163,
+   "start": 154,
    "kind": "theorem"
   },
   "TauCeti.Probability.pathTail_le_exchangeableSigma": {
@@ -75577,6 +75905,14 @@
    "start": 146,
    "kind": "theorem"
   },
+  "TauCeti.tendsto_dyadicSum_intervalIntegral": {
+   "file": "TauCeti/Analysis/RoughPath/YoungIntegral.lean",
+   "module": "TauCeti.Analysis.RoughPath.YoungIntegral",
+   "line": 247,
+   "end": 274,
+   "start": 243,
+   "kind": "theorem"
+  },
   "TauCeti.tendsto_eLpNorm_neg_log_measureReal_div_sub_informationRate": {
    "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean",
    "module": "TauCeti.Dynamics.Ergodic.MeasureEntropy.ShannonMcMillanBreiman",
@@ -76696,6 +77032,14 @@
    "end": 38,
    "start": 36,
    "kind": "def"
+  },
+  "TauCeti.youngIntegral_eq_intervalIntegral_of_hasDerivAt": {
+   "file": "TauCeti/Analysis/RoughPath/YoungIntegral.lean",
+   "module": "TauCeti.Analysis.RoughPath.YoungIntegral",
+   "line": 279,
+   "end": 285,
+   "start": 276,
+   "kind": "theorem"
   },
   "TauCeti.zero_mem_closure_toWeakSpace_setOf_norm_eq": {
    "file": "TauCeti/Analysis/Normed/Module/WeakSpace/Sphere.lean",

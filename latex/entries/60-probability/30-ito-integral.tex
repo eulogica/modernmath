@@ -1,10 +1,10 @@
 \section{The It\^o integral}\label{sec:ito-integral}
 
-The It\^o integral integrates a random function of time with respect to a Brownian motion: it is a limit of sums in which the values of
-the function are multiplied by the increments of the Brownian motion. The paths of a Brownian motion are not of bounded variation, so
-the limit does not exist path by path, but it exists in the mean square, if the value of the function in each term is taken at the
-beginning of the interval and depends only on the past. The integral is then a martingale in its upper limit, and its second moment is
-the mean of the integral of the square of the integrand.
+The It\^o integral integrates a random function of time with respect to a Brownian motion: it is a limit of sums in which the values of the
+function are multiplied by the increments of the Brownian motion. The paths of a Brownian motion are not of bounded variation, so the limit
+does not exist path by path, but it exists in the mean square, if the value of the function in each term is taken at the beginning of the
+interval and depends only on the past, and if the mean of the integral of the square of the function is finite. The integral is then a
+martingale in its upper limit, and its second moment is this mean.
 
 This page contains, as its main results, the integral of square-integrable processes and its isometry
 (Theorem~\ref{thm:ito-integral-of-square-integrable-processes}); its extension to all progressive processes whose paths are
@@ -151,9 +151,10 @@ We take conditional expectations with respect to $\mathcal{F}_s$ and add. This g
 
 \begin{lemma}[Approximation by simple processes]\label{lem:approximation-by-simple-processes}
 \uses{def:integrands-of-the-ito-integral, def:adapted-process}
-\earliest{\cite[Theorem~3.2, p.~523]{Ito1944Integral} (item (1), for bounded processes)}
-\origin{\cite[pp.~439--442]{Doob1953} (item (1)); \cite[Lemma~3.2.4, pp.~132--134, and Problem~3.2.27, pp.~147 and~228]{KaratzasShreve1991} (items (1) and~(2));
-\cite[Lemma~10.1.7, pp.~181--183]{Pascucci2024} (item (1)); \cite[Lemma~18.23, p.~411]{Kallenberg2021} (item (2))}
+\origin{\cite[pp.~439--442]{Doob1953} (item (1)); \cite[Lemma~3.2.4 and Proposition~3.2.6, pp.~132--135, and Problem~3.2.27, pp.~147
+  and~228]{KaratzasShreve1991} (items (1) and~(2)); \cite[Lemma~10.1.7, pp.~181--183]{Pascucci2024} (item (1));
+  \cite[Lemma~18.23, p.~411]{Kallenberg2021} (item (2))}
+\otherhypotheses{\cite[Theorem~3.2, p.~523]{Ito1944Integral} (item (1), for bounded processes)}
 \begin{enumerate}
 \item For every $H\in\mathcal{L}^2$ there are simple processes $H^1,H^2,\dots$ such that
   $\mathbb{E}\int_0^T(H^n_s-H_s)^2\,ds\to0$ for every $T\geq0$.
@@ -418,9 +419,10 @@ The union of these events over $n$ has the probability $1$, and $T$ is arbitrary
 
 \begin{proposition}[Covariations of the integral]\label{prop:covariations-of-the-ito-integral}
 \uses{thm:ito-integral-of-locally-square-integrable-processes, def:covariation}
-\earliest{\cite[Theorem~4, p.~79]{Meyer1967} (for square-integrable martingales in place of $B$ and bounded second moments of the integral on bounded intervals)}
 \origin{\cite[Theorem~6, p.~88, and Proposition~5, p.~99]{DoleansDadeMeyer1970} (for predictable integrands and local martingales in place of $B$);
 \cite[Propositions~3.2.19 and~3.2.24, pp.~144 and~147]{KaratzasShreve1991}; \cite[Theorem~18.11, pp.~403--404]{Kallenberg2021}}
+\otherhypotheses{\cite[Theorem~4, p.~79]{Meyer1967} (for square-integrable martingales in place of $B$ and bounded second moments of the integral on
+  bounded intervals)}
 Let $H\in\mathcal{L}^2_{\mathrm{loc}}$, and let $N$ be a continuous local martingale. Almost surely, for all $t\geq0$,
 \[
 \int_0^t|H_s|\,|d[B,N]|_s<\infty\qquad\text{and}\qquad[H\cdot B,N]_t=\int_0^tH_s\,d[B,N]_s .
@@ -462,8 +464,11 @@ Proposition~\ref{prop:intervals-of-constancy}(1) almost all paths of $Z$ are con
 \begin{proposition}[Limits of integrals and of sums]\label{prop:limits-of-ito-integrals}
 \uses{def:integrands-of-the-ito-integral, thm:ito-integral-of-locally-square-integrable-processes, def:covariation,
   def:uniform-convergence-on-compacts-in-probability, def:sums-of-products-of-increments, def:continuous-semimartingale}
-\origin{\cite[Proposition~3.2.26, p.~147]{KaratzasShreve1991} (item (2)); \cite[Lemma~10.2.25, Proposition~10.2.26, and Corollary~10.2.27,
-pp.~199--201]{Pascucci2024} (items (1), (2), and~(3), for a fixed time); \cite[Lemmas~18.12 and~18.13, pp.~404--405]{Kallenberg2021} (item (2))}
+\origin{\cite[Proposition~3.2.26, p.~147]{KaratzasShreve1991} (item (2)); \cite[Lemma~18.12, p.~404]{Kallenberg2021} (item (2), for the interval
+  $[0,\infty)$; apply it to the process stopped at~$t$)}
+\otherhypotheses{\cite[Corollary~18.13, p.~405]{Kallenberg2021} (one implication of item (2), for integrands that converge and have a common
+  bound); \cite[Lemma~10.2.25, Proposition~10.2.26, and Corollary~10.2.27, pp.~199--201]{Pascucci2024} (items (1), (2), and~(3), for a fixed
+  time)}
 Let $H,H^1,H^2,\dots\in\mathcal{L}^2_{\mathrm{loc}}$ and $t\geq0$.
 \begin{enumerate}
 \item For all $\delta,\varepsilon>0$
@@ -513,10 +518,12 @@ $\theta=1$.
 \begin{theorem}[Integrals of deterministic functions]\label{thm:ito-integral-of-deterministic-functions}
 \uses{thm:ito-integral-of-square-integrable-processes, def:gaussian-process, def:independent-increments, def:riemann-stieltjes-integral,
   def:variation-of-a-function}
-\earliest{\cite[\S11, pp.~168--170]{Wiener1923Differential} (the joint distribution of the integrals of finitely many orthonormal functions of the form
-$\int_x^1K(u)\,du$ with a square-integrable function $K$, written as integrals of the path multiplied by $K$)}
-\origin{\cite[pp.~651--654]{PaleyWienerZygmund1933} (the integral of a square-integrable function on $[0,1]$, its distribution, and item (3) as the
-definition for functions of bounded variation); \cite[pp.~426--428]{Doob1953} (the isometry, for processes with orthogonal increments); \cite[Example~11.1.9, p.~215]{Pascucci2024} (the distribution of $X_t$)}
+\earliest{\cite[pp.~651--654]{PaleyWienerZygmund1933} (the integral of a square-integrable function on $[0,1]$, its distribution, and item (3) as the
+  definition for functions of bounded variation)}
+\origin{\cite[pp.~426--428]{Doob1953} (the isometry, for processes with orthogonal increments); \cite[Example~11.1.9, p.~215]{Pascucci2024} (the
+  distribution of $X_t$)}
+\otherhypotheses{\cite[\S11, pp.~168--170]{Wiener1923Differential} (the joint distribution of the integrals of finitely many orthonormal functions
+  of the form $\int_x^1K(u)\,du$ with a square-integrable function $K$, written as integrals of the path multiplied by $K$)}
 Let $h\colon[0,\infty)\to\mathbb{R}$ be a Borel function with $\int_0^Th(s)^2\,ds<\infty$ for every $T\geq0$, and let $X_t=\int_0^th(s)\,dB_s$.
 \begin{enumerate}
 \item $X$ is a centred Gaussian process with $\operatorname{Cov}(X_s,X_t)=\int_0^{\min(s,t)}h(r)^2\,dr$. For $s\leq t$ the increment $X_t-X_s$ is independent of
@@ -673,7 +680,8 @@ For example $d(B_t^2)=dt+2B_t\,dB_t$ for a real Brownian motion, by the formula 
 
 \begin{proposition}[Coefficients of an It\^o process]\label{prop:coefficients-of-an-ito-process}
 \uses{def:ito-process, def:continuous-semimartingale, def:covariation-matrix, def:local-martingale}
-\origin{\cite[Remark~10.4.3, pp.~205--206]{Pascucci2024} (item (2), for $m=d=1$); \cite[Proposition~12.2.2, p.~232]{Pascucci2024} (the covariation matrix)}
+\origin{\cite[Proposition~12.2.2, p.~232]{Pascucci2024} (the covariation matrix)}
+\otherhypotheses{\cite[Remark~10.4.3, pp.~205--206]{Pascucci2024} (item (2), for $m=d=1$)}
 Let $X$ be an It\^o process in $\mathbb{R}^m$ with the coefficients $b$ and $\sigma$.
 \begin{enumerate}
 \item $X$ is a continuous semimartingale in $\mathbb{R}^m$ with the covariation matrix $[X]_t=\int_0^t\sigma_s\sigma_s^{\mathsf T}\,ds$.

@@ -38,7 +38,7 @@ the scalar product. $\lambda$ is Lebesgue measure.
 
 \begin{definition}[Riemann--Stieltjes integral]\label{def:riemann-stieltjes-integral}
 \earliest{\cite[No.~38, p.~J.71]{Stieltjes1894} (for continuous $f$ and nondecreasing $g$)}
-\origin{\cite[Section~49, p.~105]{RieszNagy1990}; \cite[Section~1.1, pp.~5--6]{Conway2012}; \cite[Section~9.1, p.~154]{Pascucci2024}}
+\origin{\cite[Section~49, p.~105]{RieszNagy1990}; \cite[Section~1.1, pp.~4--6]{Conway2012}; \cite[Section~9.1, p.~154]{Pascucci2024}}
 \othermeaning{\cite[Definition~7.1, p.~141]{Apostol1974} (the limit is taken along refinements of partitions, and not for the mesh tending
   to $0$; every integral of this page is also an integral in that sense, but not conversely)}
 Let $f$ and $g$ be functions on $[a,b]$.
@@ -87,8 +87,8 @@ $\delta>0$ such that any two sums for tagged partitions with a mesh smaller than
 
 \begin{proposition}[Rules for the integral]\label{prop:rules-for-riemann-stieltjes-integrals}
 \uses{def:riemann-stieltjes-integral, def:variation-of-a-function}
-\origin{\cite[Theorems~7.2 to~7.4, pp.~142--143]{Apostol1974} (items (1) and (2), for the limit along refinements);
-  \cite[Section~50, p.~106]{RieszNagy1990} (item (3))}
+\origin{\cite[Section~50, p.~106]{RieszNagy1990} (item (3))}
+\otherhypotheses{\cite[Theorems~7.2 to~7.4, pp.~142--143]{Apostol1974} (items (1) and (2), for the limit along refinements)}
 Let $f$, $\tilde f$, $g$, and $\tilde g$ be functions on $[a,b]$, and let $\alpha,\beta\in\mathbb{R}$.
 \begin{enumerate}
 \item If $\int_a^bf\,dg$ and $\int_a^b\tilde f\,dg$ exist, then $\int_a^b(\alpha f+\beta\tilde f)\,dg$ exists and is
@@ -205,9 +205,9 @@ paths.
 
 \begin{theorem}[Integration by parts]\label{thm:integration-by-parts-for-riemann-stieltjes-integrals}
 \uses{def:riemann-stieltjes-integral}
-\earliest{\cite[No.~38, p.~J.72]{Stieltjes1894} (for continuous $f$ and nondecreasing $g$)}
 \origin{\cite[Section~54, pp.~118--119]{RieszNagy1990}}
-\otherhypotheses{\cite[Theorem~7.6, p.~144]{Apostol1974} (for the limit along refinements)}
+\otherhypotheses{\cite[No.~38, p.~J.72]{Stieltjes1894} (for continuous $f$ and nondecreasing $g$);
+  \cite[Theorem~7.6, p.~144]{Apostol1974} (for the limit along refinements)}
 Let $f$ and $g$ be functions on $[a,b]$ such that $\int_a^bf\,dg$ exists. Then $\int_a^bg\,df$ exists, and
 \[
 \int_a^bf\,dg+\int_a^bg\,df=f(b)g(b)-f(a)g(a).
@@ -231,8 +231,8 @@ Theorem~\ref{thm:existence-of-the-riemann-stieltjes-integral}.
 
 \begin{proposition}[Absolutely continuous integrators]\label{prop:riemann-stieltjes-integral-for-absolutely-continuous-integrators}
 \uses{def:riemann-stieltjes-integral, def:absolutely-continuous-function}
-\origin{\cite[Theorem~1.1.11, pp.~7--8]{Conway2012} (for continuously differentiable $g$); \cite[Theorem~7.8, pp.~145--146]{Apostol1974}
-  (for continuously differentiable $g$ and the limit along refinements)}
+\origin{\cite[Theorem~1.1.11, pp.~7--8]{Conway2012} (the last sentence)}
+\otherhypotheses{\cite[Theorem~7.8, pp.~145--146]{Apostol1974} (the last sentence, for the limit along refinements)}
 Let $g$ be absolutely continuous on $[a,b]$, and let $h$ be the integrable function on $[a,b]$ with
 $g(x)=g(a)+\int_{[a,x]}h\,d\lambda$ for all $x\in[a,b]$, which is unique up to equality almost everywhere. Then for every continuous
 function $f$ on $[a,b]$
@@ -291,14 +291,14 @@ measure. The other formulas follow from $\mu_g(\{a\})=g(a+)-g(a)$.
 (2) The one-sided limits of $g$ and $\tilde g$ can be computed along the dense subset, so they coincide, and $\mu_{\tilde g}=\mu_g$.
 \end{proof}
 
-So the integral with respect to $\mu_g$ extends the Riemann--Stieltjes integral to all integrands that are integrable with respect to
-$|\mu_g|$, for example to all bounded Borel functions. With these integrals, integration by parts is
+So the integral with respect to $\mu_g$ extends the Riemann--Stieltjes integral of continuous functions to all integrands that are
+integrable with respect to $|\mu_g|$, for example to all bounded Borel functions. With these integrals, integration by parts is
 Theorem~\ref{thm:integration-by-parts-bounded-variation}, which also holds if both functions have jumps at the same points.
 
 \begin{proposition}[The integral as a function of its upper limit]\label{prop:indefinite-riemann-stieltjes-integral}
 \uses{thm:existence-of-the-riemann-stieltjes-integral}
-\origin{\cite[Theorems~7.26 and~7.32, pp.~158--159 and~161--162]{Apostol1974} (items (1) and (3), and the continuity in item (2), for the
-  limit along refinements)}
+\otherhypotheses{\cite[Theorems~7.26 and~7.32, pp.~158--159 and~161--162]{Apostol1974} (items (1) and (3), and the continuity in
+  item (2), for the limit along refinements)}
 Let $f$ be continuous on $[a,b]$, let $g$ be of bounded variation on $[a,b]$, and let $h(t)=\int_a^tf\,dg$ for $t\in[a,b]$.
 \begin{enumerate}
 \item The function $h$ is of bounded variation, and $V(h;[s,t])\leq\max_{[s,t]}|f|\cdot V(g;[s,t])$ for $a\leq s\leq t\leq b$.
@@ -338,7 +338,7 @@ For $|\pi|\to0$ the two sums converge to the two integrals.
 
 \begin{proposition}[Sums of products of increments]\label{prop:sums-of-products-of-increments}
 \uses{def:variation-of-a-function}
-\origin{\cite[Proposition~9.3.4, pp.~161--162]{Pascucci2024} (for $f=g$)}
+\otherhypotheses{\cite[Proposition~9.3.4, pp.~161--162]{Pascucci2024} (for $f=g$)}
 Let $f$ be continuous on $[a,b]$, and let $g$ be of bounded variation on $[a,b]$. For every partition $\pi$ of $[a,b]$
 \[
 \sum_{i=1}^n|f(t_i)-f(t_{i-1})|\,|g(t_i)-g(t_{i-1})|\leq w_f(|\pi|)\,V(g).
@@ -445,8 +445,9 @@ So $y=z$.
 
 \begin{theorem}[Chain rule for functions with jumps]\label{thm:chain-rule-for-functions-of-bounded-variation-with-jumps}
 \uses{thm:measure-of-a-function-of-bounded-variation, def:differentiability-normed-spaces, def:one-sided-limits}
-\otherhypotheses{\cite[Theorem~20.7, pp.~446--447]{Kallenberg2021} (for semimartingales $g$ and twice continuously differentiable functions $F$
-  on $\mathbb{R}^d$)}
+\otherhypotheses{\cite[Proposition~1, pp.~4--5 of the preprint]{BertoinYor2014} (for $d=1$ and $U=\mathbb{R}$, with the integral with respect
+  to the continuous part of~$g$); \cite[Theorem~20.7, pp.~446--447]{Kallenberg2021} (for semimartingales $g$ and twice continuously
+  differentiable functions $F$ on $\mathbb{R}^d$)}
 Let $g\colon[a,b]\to\mathbb{R}^d$ be right-continuous, with components $g_1,\dots,g_d$ of bounded variation. Let
 $U\subseteq\mathbb{R}^d$ be an open set that contains the closure of $g([a,b])$, and let $F\colon U\to\mathbb{R}$ be continuously differentiable.
 Then $F\circ g$ is right-continuous and of bounded variation, and
@@ -461,7 +462,7 @@ Here $\mu_g=(\mu_{g_1},\dots,\mu_{g_d})$. In the sum at most countably many term
 
 \begin{proof}
 \uses{lem:uniform-linear-approximation-on-compact-sets, thm:limits-of-functions-of-bounded-variation,
-  prop:rules-for-the-variation-of-functions}
+  prop:rules-for-the-variation-of-functions, thm:heine-cantor}
 Let $K$ be the closure of $g([a,b])$. It is compact, and it contains the limits $g(t-)$. Let
 $\nu=\sum_i|\mu_{g_i}|$, which is a finite measure with $|g(t)-g(s)|\leq\nu((s,t])$ for $s\leq t$ and $|\Delta g(t)|\leq\nu(\{t\})$ for
 $t>a$. In particular $\sum_{t\in(a,b]}|\Delta g(t)|\leq\nu((a,b])$. Let $h=F\circ g$. By
@@ -472,8 +473,8 @@ is of bounded variation, and it is right-continuous with $h(t-)=F(g(t-))$. With 
 \]
 So the sum converges absolutely.
 
-Let $\varepsilon>0$. By the lemma and the uniform continuity of $\nabla F$ on $K$ there is $\rho>0$ such that
-$|F(y)-F(x)-\nabla F(x)\cdot(y-x)|\leq\varepsilon|y-x|$ and $|\nabla F(y)-\nabla F(x)|\leq\varepsilon$ for all $x,y\in K$ with
+Let $\varepsilon>0$. By the lemma and the uniform continuity of $\nabla F$ on $K$ (Theorem~\ref{thm:heine-cantor}) there is $\rho>0$ such
+that $|F(y)-F(x)-\nabla F(x)\cdot(y-x)|\leq\varepsilon|y-x|$ and $|\nabla F(y)-\nabla F(x)|\leq\varepsilon$ for all $x,y\in K$ with
 $|y-x|\leq\rho$. There is a partition $a=t_0<\dots<t_n=b$ such that $|g(s)-g(t)|\leq\rho$ whenever $s$ and $t$ lie in the same interval
 $[t_{i-1},t_i)$. Indeed, let $c$ be the supremum of the points $s\in(a,b]$ for which $[a,s]$ has such a partition. This set is not empty,
 because $g$ is right-continuous at $a$. Since $g$ has a limit from the left at $c$, the interval $[a,c]$ has such a partition, and if $c<b$,
@@ -522,19 +523,21 @@ integrands \cite[Section~56, pp.~122--123]{RieszNagy1990}.
 
 Textbooks use two definitions. The limit for the mesh tending to $0$ is taken by Conway, who proves the existence for continuous $f$ and $g$
 of bounded variation and the formula for continuously differentiable $g$ \cite[Theorems~1.1.8 and~1.1.11, pp.~6--8]{Conway2012}. Apostol
-takes the limit along refinements of partitions, and proves the rules, the change of the order of two integrations, and the theorem on common
-discontinuities in this setting \cite[Chapter~7]{Apostol1974}. The text follows Pascucci, whose course on stochastic calculus begins the
-construction of the stochastic integral with this integral. There the chain rule for continuous functions of bounded variation is called the
-deterministic It\^o formula \cite[Sections~9.1 and~9.2, pp.~154--159]{Pascucci2024}. The chain rule with jumps is the simplest case of the
-substitution rule for semimartingales, for which Kallenberg names Kunita and Watanabe \cite[Theorem~20.7, p.~446]{Kallenberg2021}. Its proof
-above does not need second derivatives.
+takes the limit along refinements of partitions, and proves the rules, the change of the order of two integrations, and the theorem on
+common discontinuities in this setting \cite[Chapter~7]{Apostol1974}. The text follows Pascucci, whose course on stochastic calculus begins
+the construction of the stochastic integral with this integral. There the chain rule for continuous functions of bounded variation is called
+the deterministic It\^o formula \cite[Sections~9.1 and~9.2, pp.~154--159]{Pascucci2024}. The chain rule with jumps is the simplest case of
+the substitution rule for semimartingales, for which Kallenberg names Kunita and Watanabe \cite[Theorem~20.7, p.~446]{Kallenberg2021}. Its
+proof above does not need second derivatives. For $d=1$ it is a proposition of Bertoin and Yor, who call the formula standard and prove it
+with the integral of $F'(g)$ with respect to the continuous part of $g$ and the sum of the jumps of $F(g)$ \cite[Proposition~1, pp.~4--5 of
+the preprint]{BertoinYor2014}. The two forms agree, because the sum of the numbers $|F'(g(t-))\Delta g(t)|$ is finite.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti. Both libraries treat integrals with respect to the vector measure of a
-function of bounded variation, in the directories \nolinkurl{Mathlib/MeasureTheory/VectorMeasure} (files
-\nolinkurl{BoundedVariation.lean} and \nolinkurl{IntegrationByParts.lean}) and \nolinkurl{TauCeti/MeasureTheory/VectorMeasure}. In the
-second one the file \nolinkurl{RiemannSums.lean} contains the convergence of the
-Riemann--Stieltjes sums for a right-continuous function of bounded variation. The sums of products of increments are in the file
-\nolinkurl{TauCeti/Analysis/QuadraticSums/BoundedVariation.lean}. A definition of the integral as the limit of these sums was not found in
-either library at these commits.
+The formalisation links on this page point to Mathlib and to Tau Ceti. Both libraries treat integrals with respect to the vector measure of
+a function of bounded variation, in the directories \nolinkurl{Mathlib/MeasureTheory/VectorMeasure} (files \nolinkurl{BoundedVariation.lean}
+and \nolinkurl{IntegrationByParts.lean}) and \nolinkurl{TauCeti/MeasureTheory/VectorMeasure}. In the second one the file
+\nolinkurl{RiemannSums.lean} contains the convergence of the Riemann--Stieltjes sums for a right-continuous function of bounded variation.
+The sums of products of increments are in the file \nolinkurl{TauCeti/Analysis/QuadraticSums/BoundedVariation.lean}. Mathlib defines the
+limit of such sums in the directory \nolinkurl{Mathlib/Analysis/BoxIntegral}, for boxes and for additive functions of boxes. In dimension
+one, with the increments of~$g$, this is the Riemann--Stieltjes integral, but the theorems there are not stated for this case.

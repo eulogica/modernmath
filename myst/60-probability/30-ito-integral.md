@@ -2,10 +2,10 @@
 # The Itô integral
 
 The Itô integral integrates a random function of time with respect to a Brownian motion: it is a limit of sums in which the values of the
-function are multiplied by the increments of the Brownian motion. The paths of a Brownian motion are not of bounded variation, so the
-limit does not exist path by path, but it exists in the mean square, if the value of the function in each term is taken at the beginning
-of the interval and depends only on the past. The integral is then a martingale in its upper limit, and its second moment is the mean of
-the integral of the square of the integrand.
+function are multiplied by the increments of the Brownian motion. The paths of a Brownian motion are not of bounded variation, so the limit
+does not exist path by path, but it exists in the mean square, if the value of the function in each term is taken at the beginning of the
+interval and depends only on the past, and if the mean of the integral of the square of the function is finite. The integral is then a
+martingale in its upper limit, and its second moment is this mean.
 
 This page contains, as its main results, the integral of square-integrable processes and its isometry
 ({prf:ref}`thm-ito-integral-of-square-integrable-processes`); its extension to all progressive processes whose paths are

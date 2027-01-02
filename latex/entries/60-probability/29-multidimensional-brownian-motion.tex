@@ -53,8 +53,8 @@ larger filtration contains more information, and the definition demands that thi
 
 \begin{proposition}[Coordinates and covariance]\label{prop:coordinates-of-a-brownian-motion}
 \uses{def:brownian-motion-in-several-dimensions, def:brownian-motion, def:gaussian-process, def:independence}
-\origin{\cite[Proposition~4.1.4, p.~73]{Pascucci2024} (for $d=1$);
-  \cite[Proposition~12.1.2, pp.~228--229]{Pascucci2024} (independent coordinates of a Brownian motion)}
+\origin{\cite[Proposition~12.1.2, pp.~228--229]{Pascucci2024} (the increments of the coordinates over one interval are independent)}
+\otherhypotheses{\cite[Proposition~4.1.4, p.~73]{Pascucci2024} (for $d=1$)}
 Let $B$ be a process with values in $\mathbb{R}^d$. The following are equivalent.
 \begin{enumerate}
 \item[(a)] $B$ is a Brownian motion in $\mathbb{R}^d$.
@@ -310,8 +310,8 @@ event that there is an $\varepsilon>0$ with $B=0$ on $[0,\varepsilon]$ belongs t
 
 \begin{theorem}[Strong Markov property]\label{thm:strong-markov-property-of-brownian-motion-in-several-dimensions}
 \uses{def:brownian-motion-in-several-dimensions, def:stopping-time}
-\earliest{\cite[Theorem~2.5, p.~297]{Hunt1956} (for a class of stopping times of the natural filtration)}
 \origin{\cite[Theorem~14.11, p.~305]{Kallenberg2021}; \cite[Theorem~2.6.16, pp.~86--87]{KaratzasShreve1991}}
+\otherhypotheses{\cite[Theorem~2.5, p.~297]{Hunt1956} (for a class of stopping times of the natural filtration)}
 Let $B$ be a Brownian motion in $\mathbb{R}^d$ with respect to a filtration $(\mathcal{F}_t)$, and let all its paths be continuous. Let $\tau$ be a
 stopping time of the filtration $(\mathcal{F}_{t+})$ with $P(\tau<\infty)=1$, and let $\mathcal{F}_{\tau+}$ be the $\sigma$-algebra of its past, with
 respect to the same filtration. Let
@@ -349,7 +349,7 @@ coordinate $x_i$, and let $\Delta f=\sum_i\partial_i\partial_if$.
 
 \begin{theorem}[Brownian motion and the heat operator]\label{thm:brownian-motion-and-the-heat-operator}
 \uses{def:brownian-motion-in-several-dimensions, def:martingale}
-\origin{\cite[Theorem~4.4.3, p.~79]{Pascucci2024} (for $d=1$)}
+\otherhypotheses{\cite[Theorem~4.4.3, p.~79]{Pascucci2024} (for $d=1$)}
 Let $B$ be a Brownian motion in $\mathbb{R}^d$ with respect to a filtration $(\mathcal{F}_t)$, let all its paths be continuous, let
 $x\in\mathbb{R}^d$, and let $X_t=x+B_t$. Let $f\colon[0,\infty)\times\mathbb{R}^d\to\mathbb{R}$ be a continuous function whose partial derivatives
 $\partial_tf$, $\partial_if$, and $\partial_i\partial_jf$ exist and are continuous on $(0,\infty)\times\mathbb{R}^d$. For every $T>0$ let there be a
@@ -511,7 +511,8 @@ harmonic functions \cite[pp.~240--241]{KaratzasShreve1991}, and they give the me
 
 The formalisation links on this page point to Tau Ceti. There Brownian motions in several dimensions are defined in two ways, by independent
 coordinates in the file \nolinkurl{TauCeti/Probability/BrownianMotion/Vector/Basic.lean} and by the covariance, without coordinates, in
-\nolinkurl{TauCeti/Probability/BrownianMotion/Vector/InnerProduct.lean}, both by the Tau Ceti contributors. Brownian motions with respect to a
-filtration, the right continuity of the completed filtration, and the strong Markov property are formalised for the real Brownian motion. A
-version for several dimensions of these results, the theorem on the heat operator, and the exit from a ball were not found in Mathlib or in Tau
-Ceti at these commits.
+\nolinkurl{TauCeti/Probability/BrownianMotion/Vector/InnerProduct.lean}, both by the Tau Ceti contributors. Brownian motions with respect to
+a filtration, the right continuity of the completed filtration, and the strong Markov property are formalised for the real Brownian motion.
+In several dimensions the independence of the past is formalised for the natural filtration, and the exit from a ball is formalised for the
+real Brownian motion, where the ball is an interval. The other results for several dimensions, the theorem on the heat operator, and the
+independence of the time and the place of the exit were not found in Mathlib or in Tau Ceti at these commits.

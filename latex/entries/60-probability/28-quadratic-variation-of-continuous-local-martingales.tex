@@ -2,9 +2,9 @@
 
 The quadratic variation of a process with continuous paths is the limit of the sums of the squares of its increments over finer and finer
 partitions of an interval of time. For a continuously differentiable function this limit is zero, but for a continuous martingale it is a
-nondecreasing process, which is not zero unless the martingale is constant. It measures how much the martingale has moved: the
-square of the martingale minus its quadratic variation is again a martingale. For a Brownian motion the quadratic variation at the time $t$
-is $t$.
+nondecreasing process, which is not zero unless the martingale is constant. It measures how much the martingale has moved: the square of the
+martingale minus its quadratic variation is a local martingale, and it is a martingale if the second moments are finite. For a Brownian
+motion the quadratic variation at the time $t$ is $t$.
 
 This page contains, as its main results, the existence and the uniqueness of the quadratic variation
 (Theorem~\ref{thm:existence-of-the-quadratic-variation}); the theorem that the covariation of two continuous semimartingales is the limit of
@@ -73,6 +73,7 @@ partitions of $[0,\infty)$, and let $t\geq0$.
 \end{lemma}
 
 \begin{proof}
+\uses{thm:pull-out-property, prop:rules-for-conditional-expectations}
 Let $D_i=M_{\min(t_i,t)}-M_{\min(t_{i-1},t)}$.
 
 (1) We have
@@ -80,9 +81,9 @@ Let $D_i=M_{\min(t_i,t)}-M_{\min(t_{i-1},t)}$.
 M_{\min(t_i,t)}^2-M_{\min(t_{i-1},t)}^2=D_i^2+2M_{\min(t_{i-1},t)}D_i=D_i^2+2M_{t_{i-1}}D_i,
 \]
 because $D_i=0$ for $t\leq t_{i-1}$. The sum over $i$ is the formula. For every $i$ the process
-$t\mapsto M_{t_{i-1}}(M_{\min(t_i,t)}-M_{\min(t_{i-1},t)})$ is $0$ for $t\leq t_{i-1}$, and for $t\geq t_{i-1}$ it is the product of a
-martingale with a bounded variable that is measurable with respect to $\mathcal{F}_{t_{i-1}}$. So it is a martingale. On every bounded interval
-of time the sum is finite.
+$t\mapsto M_{t_{i-1}}(M_{\min(t_i,t)}-M_{\min(t_{i-1},t)})$ is $0$ for $t\leq t_{i-1}$, and for $t\geq t_{i-1}$ it is the product of a martingale with
+a bounded variable that is measurable with respect to $\mathcal{F}_{t_{i-1}}$. So it is a martingale (Theorem~\ref{thm:pull-out-property}).
+On every bounded interval of time the sum is finite.
 
 (2) By (1) we have $\mathbb{E}(Q^\pi_t(M))=\mathbb{E}(M_t^2)\leq K^2$. Let $s_i=\min(t_i,t)$. Then
 \[
@@ -90,7 +91,8 @@ Q^\pi_t(M)^2=\sum_iD_i^4+2\sum_iD_i^2\bigl(Q^\pi_t(M)-Q^\pi_{s_i}(M)\bigr).
 \]
 Since $M^2-Q^\pi(M)$ is a martingale,
 $\mathbb{E}(Q^\pi_t(M)-Q^\pi_{s_i}(M)\mid\mathcal{F}_{s_i})=\mathbb{E}(M_t^2-M_{s_i}^2\mid\mathcal{F}_{s_i})\leq K^2$. Moreover
-$D_i^4\leq4K^2D_i^2$. So $\mathbb{E}(Q^\pi_t(M)^2)\leq(4K^2+2K^2)\,\mathbb{E}\sum_iD_i^2\leq6K^4$.
+$D_i^4\leq4K^2D_i^2$. Since $D_i^2$ is measurable with respect to $\mathcal{F}_{s_i}$, Theorem~\ref{thm:pull-out-property} and
+Proposition~\ref{prop:rules-for-conditional-expectations}(1) give $\mathbb{E}(Q^\pi_t(M)^2)\leq(4K^2+2K^2)\,\mathbb{E}\sum_iD_i^2\leq6K^4$.
 
 (3) Let $(s_j)_{j\geq0}$ be the partition that consists of the points of $\pi$ and of $\sigma$. For $j\geq1$ let $a_j$ be the greatest point
 of $\pi$ with $a_j\leq s_{j-1}$, and let $b_j$ be the greatest point of $\sigma$ with $b_j\leq s_{j-1}$. The interval $[s_{j-1},s_j]$ lies in
@@ -117,9 +119,10 @@ and $4\sqrt6<10$.
 \begin{theorem}[Existence and uniqueness of the quadratic variation]\label{thm:existence-of-the-quadratic-variation}
 \uses{def:sums-of-products-of-increments, def:local-martingale, def:continuous-semimartingale,
   def:uniform-convergence-on-compacts-in-probability}
-\origin{\cite[Theorem~18.5, pp.~398--400]{Kallenberg2021} (items (1) and (3), for right-continuous and complete filtrations);
-  \cite[Theorem~1.5.8, pp.~32--34]{KaratzasShreve1991} (item (2), for square-integrable martingales and a fixed time);
-  \cite[Theorem~9.4.1, pp.~165--172]{Pascucci2024} (item (1))}
+\origin{\cite[Theorem~18.5, pp.~398--400]{Kallenberg2021} (items (1) and (3)); \cite[Theorem~9.4.1, pp.~165--172]{Pascucci2024} (item (1))}
+\otherhypotheses{\cite[Appendix, Th\'eor\`eme~2, pp.~92--94]{Meyer1967} (item (2), for square-integrable martingales, which may have jumps, and a
+  fixed time, with convergence in the mean along the refinements of partitions); \cite[Theorem~1.5.8, pp.~32--34]{KaratzasShreve1991}
+  (item (2), for square-integrable martingales and a fixed time)}
 Let $M$ be a continuous local martingale.
 \begin{enumerate}
 \item There is a continuous adapted process $[M]$ with $[M]_0=0$ and with nondecreasing paths such that
@@ -252,8 +255,8 @@ is.
 
 \begin{theorem}[Covariation as a limit of sums]\label{thm:covariation-as-limit-of-sums}
 \uses{def:covariation, def:sums-of-products-of-increments, def:uniform-convergence-on-compacts-in-probability}
-\origin{\cite[Proposition~18.17, p.~407]{Kallenberg2021} (for a fixed time); \cite[Theorem~9.4.1, pp.~165--166]{Pascucci2024} (for $X=Y$, a
-  fixed time, and dyadic partitions)}
+\otherhypotheses{\cite[Proposition~18.17, p.~407]{Kallenberg2021} (for a fixed time); \cite[Proposition~11.2.4, pp.~220--221]{Pascucci2024} (for
+  $X=Y$, a fixed time, and dyadic partitions)}
 Let $X$ and $Y$ be continuous semimartingales, and let $\pi_1,\pi_2,\dots$ be partitions of $[0,\infty)$ with $|\pi_n|\to0$. Then
 $Q^{\pi_n}(X,Y)$ converges to $[X,Y]$ uniformly on compact intervals in probability.
 
@@ -360,8 +363,8 @@ given $\delta$ and then $n$ large, and in the second one $\delta$ small for a gi
 
 \begin{proposition}[Intervals of constancy]\label{prop:intervals-of-constancy}
 \uses{def:covariation}
-\origin{\cite[Problem~1.5.12, pp.~35 and~44]{KaratzasShreve1991} (one implication of item (1), for a square-integrable martingale and intervals
-  that begin at $0$)}
+\otherhypotheses{\cite[Problem~1.5.12, pp.~35 and~44]{KaratzasShreve1991} (one implication of item (1), for a square-integrable martingale and
+  intervals that begin at $0$)}
 \begin{enumerate}
 \item Let $M$ be a continuous local martingale. Almost surely the following holds for all $0\leq a<b$: the path of $M$ is constant on $[a,b]$ if
   and only if $[M]_a=[M]_b$.
@@ -401,8 +404,9 @@ $[0,\infty)$. The path of $[X,Y]$ is of bounded variation on bounded intervals, 
 
 \begin{theorem}[Kunita--Watanabe inequality]\label{thm:kunita-watanabe-inequality}
 \uses{def:covariation, thm:measure-of-a-function-of-bounded-variation}
-\earliest{\cite[Proposition~3, pp.~77--78]{Meyer1967} (in the mean, for square-integrable martingales)}
-\origin{\cite[Proposition~18.9, pp.~401--402]{Kallenberg2021}; \cite[Proposition~3.2.14, pp.~142--143]{KaratzasShreve1991}}
+\origin{\cite[Proposition~18.9, pp.~401--402]{Kallenberg2021}}
+\otherhypotheses{\cite[Proposition~3, pp.~77--78]{Meyer1967} (in the mean, for square-integrable martingales);
+  \cite[Proposition~3.2.14, pp.~142--143]{KaratzasShreve1991} (for square-integrable martingales)}
 Let $X$ and $Y$ be continuous semimartingales. Almost surely, for all Borel functions $h,k\colon[0,\infty)\to\mathbb{R}$ and all $t\geq0$
 \[
 \int_0^t|h(s)k(s)|\,|d[X,Y]|_s\leq\Bigl(\int_0^th(s)^2\,d[X]_s\Bigr)^{1/2}\Bigl(\int_0^tk(s)^2\,d[Y]_s\Bigr)^{1/2}.
@@ -526,25 +530,30 @@ For $k\to\infty$ it follows that $[M,N]=0$. Hence $MN=MN-[M,N]$ is a local marti
 \end{example}
 
 \history
-The quadratic variation was first obtained in another way. For a square-integrable martingale $M$ the square $M^2$ is a submartingale, and the
-decomposition of Doob and Meyer writes it as the sum of a martingale and of an increasing process. In this form Meyer's lectures of 1967
+The quadratic variation was first obtained in another way. For a square-integrable martingale $M$ the square $M^2$ is a submartingale, and
+the decomposition of Doob and Meyer writes it as the sum of a martingale and of an increasing process. In this form Meyer's lectures of 1967
 introduce the process $\langle M,M\rangle$, and, following Motoo and Watanabe, the process $\langle M,N\rangle$, and prove the inequality of
-Theorem~\ref{thm:kunita-watanabe-inequality} in the mean \cite[pp.~77--78]{Meyer1967}. Dol\'eans-Dade and Meyer remark that the process
-$\langle M,M\rangle$ of a continuous local martingale is obtained by gluing \cite[p.~97]{DoleansDadeMeyer1970}. Kallenberg reports that Fisk
-noted in 1966 how the quadratic variation can be obtained directly from the process, and that Kunita and Watanabe introduced the covariation of
-two martingales in 1967 and established inequalities of the kind of Theorem~\ref{thm:kunita-watanabe-inequality}
-\cite[p.~870]{Kallenberg2021}. Karatzas and Shreve, too, attribute the limit of the sums of squares to Fisk
-\cite[p.~46]{KaratzasShreve1991}. F\"ollmer showed in 1981 that the quadratic variation along a sequence of partitions makes it possible to
-compute with single paths, without probability \cite[pp.~143--147]{Follmer1981}.
+Theorem~\ref{thm:kunita-watanabe-inequality} in the mean \cite[pp.~77--78]{Meyer1967}. Their appendix shows, for a square-integrable
+martingale that may have jumps, that the sums of the squares of the increments over the partitions of $[0,t]$ converge in the mean along the
+refinements of partitions; for a continuous martingale $M$ the limit is $\langle M,M\rangle_t$ \cite[Appendix, Th\'eor\`eme~2,
+pp.~92--94]{Meyer1967}. In these lectures the filtration is right-continuous and complete and has no times of discontinuity
+\cite[p.~72]{Meyer1967}. Dol\'eans-Dade and Meyer remark that the process $\langle M,M\rangle$ of a continuous local martingale is obtained
+by gluing \cite[p.~97]{DoleansDadeMeyer1970}. Kallenberg reports that Fisk noted in 1966 how the quadratic variation can be obtained
+directly from the process, and that Kunita and Watanabe introduced the covariation of two martingales in 1967 and established inequalities
+of the kind of Theorem~\ref{thm:kunita-watanabe-inequality} \cite[p.~870]{Kallenberg2021}. Karatzas and Shreve, too, attribute the limit of
+the sums of squares to Fisk \cite[p.~46]{KaratzasShreve1991}. F\"ollmer showed in 1981 that the quadratic variation along a sequence of
+partitions makes it possible to compute with single paths, without probability \cite[pp.~143--147]{Follmer1981}.
 
 The construction above does not use the decomposition of Doob and Meyer. Kallenberg's proof works with partitions by the times at which the
 martingale has moved by $2^{-n}$ \cite[Theorem~18.5, pp.~398--400]{Kallenberg2021}, and Pascucci's proof with dyadic partitions and convex
-combinations \cite[pp.~168--172]{Pascucci2024}. Here the sums for two arbitrary partitions are compared directly, by means of the bound for the
-second moments of the sums, which is a lemma of Karatzas and Shreve \cite[Lemma~1.5.9, p.~33]{KaratzasShreve1991}, and this gives the limit for
-all sequences of partitions at once. The books assume that the filtration is also right continuous, which the proofs above do not need. The
-proof of the Kunita--Watanabe inequality by densities is a variant of that of Kallenberg, who argues with open sets
-\cite[Proposition~18.9, pp.~401--402]{Kallenberg2021}; Karatzas and Shreve prove it for martingales with finite second moments
-\cite[Proposition~3.2.14, pp.~142--143]{KaratzasShreve1991}.
+combinations \cite[pp.~168--172]{Pascucci2024}. Here the sums for two arbitrary partitions are compared directly, by means of the bound for
+the second moments of the sums, which is a lemma of Karatzas and Shreve \cite[Lemma~1.5.9, p.~33]{KaratzasShreve1991}, and this gives the
+limit for all sequences of partitions at once, uniformly on bounded intervals. For a fixed time Kallenberg proves the limit of the sums of
+products \cite[Proposition~18.17, p.~407]{Kallenberg2021}, and Pascucci that of the sums of squares over dyadic partitions, with It\^o's
+formula \cite[Proposition~11.2.4, pp.~220--221]{Pascucci2024}. The books assume that the filtration is also right continuous, which the
+proofs above do not need. The proof of the Kunita--Watanabe inequality by densities is a variant of that of Kallenberg, who names the
+inequality after Courr\`ege and argues with open sets \cite[Proposition~18.9, pp.~401--402]{Kallenberg2021}; Karatzas and Shreve prove it
+for martingales with finite second moments \cite[Proposition~3.2.14, pp.~142--143]{KaratzasShreve1991}.
 
 % formalisation-note
 
