@@ -608,6 +608,9 @@ Theorem~\ref{thm:presburger-definable-semilinear}.
 \source{\cite[Theorem~1.3]{GinsburgSpanier1966};
   \cite[Chapter~24]{BoolosBurgessJeffrey2007}; see also \cite[Theorem~12.5.5]{Avigad2023};
   see also \cite[Corollary~3.1.21]{Marker2002}; \cite[p.~295]{BoolosBurgessJeffrey2007}}
+\otherhypotheses{\cite[pp.~8 and~11--16]{Stansifer1984}, a translation of \cite{Presburger1930},
+  for the algorithm: a sketch, for the integers with $0$, $1$, and $+$ in place of the natural
+  numbers}
 Theorem~\ref{thm:presburger-definable-semilinear} has an effective form: from a formula one can
 compute the finitely many generators of the semilinear set that it defines, and conversely.
 There is an algorithm that decides whether an $L_{\mathrm{Pr}}$-sentence is true in $\mathbb{N}$;
@@ -621,8 +624,16 @@ structure $(\mathbb{N},+,\cdot)$, whose theory is not decidable, has more defina
 Presburger, a student of Tarski, presented at the congress of the mathematicians of the Slavic
 countries in 1929 a proof that the theory of the integers with addition is complete, and that
 finitely many steps decide whether a sentence is a theorem of it \cite{Presburger1930},
-\cite[pp.~67--68]{Haase2018}. The proof reduces sentences to a normal form by the elimination of quantifiers, a method that Skolem and
-Langford had used before \cite[p.~50, note~11]{Tarski1951Decision}. Presburger states that the result remains true when the order is added.
+\cite[pp.~67--68]{Haase2018}. The paper is cited here by the pages of Stansifer's English translation
+\cite[pp.~8--16]{Stansifer1984}. Tarski had posed the problem, and Presburger dates the result to May
+1928 \cite[p.~8, note~1]{Stansifer1984}. The theory is given by axioms, among them infinitely many on
+multiples and on division with remainder \cite[pp.~9--11]{Stansifer1984}. The proof is a sketch. It
+eliminates the quantifiers from formulas built from equations and congruences, a method that Skolem and Langford
+had used before \cite[pp.~11--16, and p.~13, note~12]{Stansifer1984},
+\cite[p.~50, note~11]{Tarski1951Decision}. In an addition to the paper Presburger states, without
+proof, that the theory remains complete when the order is added \cite[p.~16]{Stansifer1984}.
+The case of the natural numbers follows from this extension, since $\mathbb{N}$ is definable in
+$\mathbb{Z}$ with its order.
 Haase's survey \cite{Haase2018} describes the origin of the work and later decision procedures.
 
 Semilinear sets come from the theory of formal languages. Parikh found them in a report of 1961,
