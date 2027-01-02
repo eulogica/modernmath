@@ -27,7 +27,6 @@
       [Gaussian quadrature](65-numerical-analysis/05-gaussian-quadrature) computes integrals
       from a few values of the function. The approximate solution of differential equations
       begins with the [one-step methods](65-numerical-analysis/06-one-step-methods).
-
     - >-
       Two pages are about computations with matrices: the
       [condition number](65-numerical-analysis/03-condition-number) measures how much errors
