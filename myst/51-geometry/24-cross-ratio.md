@@ -624,7 +624,7 @@ is determined by the images of three points is derived from an axiom (Sections 2
 {cite}`VeblenYoung1910`). They define the cross-ratio of four points as the coordinate of the fourth point if the others have the
 coordinates $\infty$, $0$, and $1$ (Section 56, pp. 159–161 of {cite}`VeblenYoung1910`). {prf:ref}`def-cross-ratio` is the same, as is the
 definition of Berger (Definition 6.1.2, p. 123 of {cite}`BergerM1987`). They also treat involutions, and prove that every projectivity of a
-line is a product of two of them (Section 78, pp. 221–224 of {cite}`VeblenYoung1910`). The proof of
+line is a product of two of them, if $1\neq-1$ in the field (Section 78, pp. 221–224 of {cite}`VeblenYoung1910`). The proof of
 {prf:ref}`thm-projectivities-and-perspectivities` is the usual one with the axis of the projectivity; compare the sketch of Cameron for
 planes that satisfy the theorem of Pappus (Section 2.3, pp. 24–26 of {cite}`Cameron1991`).
 

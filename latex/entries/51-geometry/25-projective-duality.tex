@@ -70,7 +70,7 @@ So the homogeneous coordinates of the point $[\varphi]$ are the coefficients of 
 \begin{theorem}[Duality of projective subspaces]\label{thm:projective-duality}
 \uses{def:dual-projective-space, thm:projective-dimension-formula}
 \earliest{\cite[Theorem~6, p.~81]{GruenbergWeir1977} (for the linear subspaces)}
-\origin{\cite[Section~26, pp.~315--319]{Sernesi1989}}
+\otherhypotheses{\cite[Section~26, pp.~315--319]{Sernesi1989} (over subfields of $\mathbb{C}$)}
 Let $\mathbb{P}(V)$ be a projective space of dimension $n\geq0$ over the field $K$.
 \begin{enumerate}
 \item The map $[\varphi]\mapsto H_\varphi$ is a bijection from $\mathbb{P}(V^*)$ to the set of the hyperplanes of $\mathbb{P}(V)$.
@@ -213,8 +213,8 @@ $a_0x_0+(a_1-a_0)x_1=0$. Indeed the first one is the point $[a_1,-a_0]$, and its
 \begin{theorem}[Principle of duality]\label{thm:principle-of-duality}
 \uses{thm:projective-duality, def:cross-ratio}
 \earliest{\cite[Theorem~7, p.~84]{GruenbergWeir1977}}
-\origin{\cite[Section~26, pp.~316--317]{Sernesi1989} (for points and hyperplanes)}
-\otherhypotheses{\cite[Theorems~11 and~12, pp.~28--29]{VeblenYoung1910} (for spaces of dimension $3$ and for their planes, from axioms)}
+\otherhypotheses{\cite[Theorems~11 and~12, pp.~28--29]{VeblenYoung1910} (for spaces of dimension $3$ and for their planes, from axioms);
+  \cite[Section~26, pp.~316--317]{Sernesi1989} (for points and hyperplanes, over subfields of $\mathbb{C}$)}
 Let $K$ be a field, and let $V$ be a vector space of finite dimension $n+1\geq1$ over $K$. Let $\mathcal{S}(V)^{\mathrm{op}}$ be the set
 $\mathcal{S}(V)$ with the reversed order, in which $S$ is below $T$ if $T\subseteq S$.
 \begin{enumerate}
@@ -425,10 +425,10 @@ symmetric and alternating, and hence $0$, because $2\neq0$.
 \uses{def:correlation}
 \othername{\cite[Theorem~22, p.~324]{VeblenYoung1910}: \emph{null system}}
 \earliest{\cite[Section~5, p.~252]{Brauer1936} (item (1), also for bijections that are given by semilinear maps)}
-\origin{\cite[Theorem~24 with its corollary, pp.~324--325]{VeblenYoung1910} (item (3)); \cite[Theorem~2, pp.~102--103, and Section~5.5,
-  p.~110]{GruenbergWeir1977}}
+\origin{\cite[Theorem~2, pp.~102--103, and Section~5.5, p.~110]{GruenbergWeir1977}}
 \otherhypotheses{\cite[Sections~4 and~5, pp.~320--322, and Sections~16 to~18, pp.~334--336]{Moebius1833} (items (1) and (3), in real space
-  without the points at infinity); \cite[Theorem~22, p.~324]{VeblenYoung1910} (item (1), for dimension $3$)}
+  without the points at infinity); \cite[Theorems~22 and~24, pp.~324--325]{VeblenYoung1910} (items (1) and (3), for dimension $3$ and
+  fields of characteristic different from $2$)}
 Let $K$ be a field of any characteristic, and let $n\geq1$.
 \begin{enumerate}
 \item A correlation $\kappa_B$ is a null polarity if and only if $B$ is alternating. Every null polarity is a polarity. There is a null

@@ -96,8 +96,9 @@ space.
 
 \begin{proposition}[Hypersurfaces and lines]\label{prop:hypersurfaces-and-lines}
 \uses{def:projective-space, def:projective-subspace}
-\earliest{\cite[Section~33 and Theorem~33.5, pp.~385--387]{Sernesi1989} (for curves of a plane; for $n\geq3$ we can restrict $F$ to a plane
-  that contains $\ell$)}
+\earliest{\cite[1.8 and~1.9]{Reid1988} (for curves of a plane; for $n\geq3$ we can restrict $F$ to a plane that contains $\ell$)}
+\otherhypotheses{\cite[Section~33 and Theorem~33.5, pp.~385--387]{Sernesi1989} (for curves of a plane over an algebraically closed subfield
+  of $\mathbb{C}$)}
 Let $K$ be an arbitrary field, let $n\geq1$, and let $F\in K[X_0,\dots,X_n]$ be homogeneous of degree $d\geq1$. Let $\ell$ be a line of
 $\mathbb{P}^n(K)$, let $[a]$ and $[b]$ be different points of $\ell$, and let
 \[
@@ -139,9 +140,9 @@ As $d\geq1$, there is a point with a positive multiplicity.
 
 \begin{theorem}[Projective classification of quadrics]\label{thm:projective-classification-of-quadrics}
 \uses{def:projective-quadric, def:quadratic-signature, prop:gram-matrix}
-\earliest{\cite[Section~30.5, pp.~357--358]{Sernesi1989} (item (3))}
-\otherhypotheses{\cite[Section~30.5, pp.~357--358]{Sernesi1989} (item (4), over $\mathbb{R}$); \cite[Theorems~30.2 and~30.3,
-  pp.~356--357]{Sernesi1989} (for conics)}
+\earliest{\cite[Chapter~8, Section~6, Theorem~4 and Propositions~6 and~7, pp.~439--442]{CoxLittleOShea2015} (items (2) and (3))}
+\otherhypotheses{\cite[Sections~30.2 to~30.5, pp.~356--358]{Sernesi1989} (items (3) and (4), over algebraically closed subfields of
+  $\mathbb{C}$ and over $\mathbb{R}$, with a proof for conics)}
 Let $K$ be a field of characteristic different from $2$, and let $n\geq1$.
 \begin{enumerate}
 \item Let $[Q]$ and $[Q']$ be quadrics in projective spaces of dimension $n$ over $K$, and let $G$ and $G'$ be the matrices of $Q$ and $Q'$
@@ -488,6 +489,7 @@ The vectors $e_j+e_{p+j}$ with $0\leq j<q$ span a subspace of dimension $q$ on w
 \othername{\cite[Section~103, p.~299]{VeblenYoung1910}: \emph{conjugate reguli}; \cite[Section~4.1, p.~43]{Cameron1991}: \emph{opposite
   reguli}; \cite[Lecture~22, p.~285]{Harris1992}: \emph{rulings}}
 \earliest{\cite[Theorem~3, p.~299]{VeblenYoung1910}}
+\origin{\cite[Chapter~8, Section~6, Proposition~10, p.~443]{CoxLittleOShea2015} (item (2))}
 \otherhypotheses{\cite[Lecture~22, p.~285]{Harris1992} (over algebraically closed fields)}
 Let $K$ be a field of characteristic different from $2$. Let $M_2(K)$ be the space of the matrices with two rows and two columns. It has the
 dimension $4$, and $\det$ is a nondegenerate quadratic form on it.
@@ -670,7 +672,8 @@ by a polynomial of degree $2$, and every polynomial of degree $2$ in $n$ variabl
 \begin{theorem}[Affine classification of quadrics]\label{thm:affine-classification-of-quadrics}
 \uses{def:affine-quadric, def:quadratic-signature, def:affine-subspace}
 \earliest{\cite[Proposition~12, p.~118]{GruenbergWeir1977} (item (1))}
-\otherhypotheses{\cite[Theorem~31.1, pp.~361--364]{Sernesi1989} (for conics)}
+\otherhypotheses{\cite[Theorem~31.1, pp.~361--364]{Sernesi1989} (for conics, over algebraically closed subfields of $\mathbb{C}$ and over
+  $\mathbb{R}$)}
 Let $K$ be a field of characteristic different from $2$, and let $[F]$ be an affine quadric in an affine space $P$ of dimension $n\geq1$
 over $K$. Let $s\geq1$ be the rank of $F_\infty$, and let $r$ be the rank of $\hat F$.
 \begin{enumerate}
@@ -860,10 +863,14 @@ characteristic different from $2$, and observe that the form is not always deter
 state that the polarity is determined if there is a point outside the vertex \cite[Section~5.6, pp.~111--113]{GruenbergWeir1977}. They
 obtain the equations of the affine quadrics from orthogonal bases of the hyperplane at infinity, and those of the Euclidean quadrics from
 the theorem on principal axes \cite[Section~5.7, pp.~115--119]{GruenbergWeir1977} \cite[Section~6.3, pp.~137--139]{GruenbergWeir1977}.
-Sernesi proves the classification for conics over algebraically closed fields and over the real numbers, in the projective, the affine, and
-the Euclidean plane, and states it for quadrics of a projective space \cite[Sections~30 and~31, pp.~355--366]{Sernesi1989}. In the book of
-Shafarevich the decomposition of a degenerate quadric into lines through its vertex is an example for singular points \cite[Chapter~2,
-Section~1.4, p.~94]{Shafarevich2013}.
+Sernesi, whose fields are subfields of $\mathbb{C}$, proves the classification for conics over algebraically closed fields and over the
+real numbers, in the projective, the affine, and the Euclidean plane, and states it for quadrics of a projective space \cite[Sections~30
+and~31, pp.~355--366]{Sernesi1989}. Cox, Little, and O'Shea prove the diagonal form over every field of characteristic different from $2$
+and the classification by the rank over algebraically closed fields. They also show that the image of the map $\sigma$ of
+Theorem~\ref{thm:rulings-of-a-quadric-surface} is a quadric \cite[Chapter~8, Section~6, pp.~439--443]{CoxLittleOShea2015}. The bound for
+the number of common points of a line and a plane curve is in the book of Reid \cite[1.8 and~1.9]{Reid1988}. In the book of Shafarevich the
+decomposition of a degenerate quadric into lines through its vertex is an example for singular points \cite[Chapter~2, Section~1.4,
+p.~94]{Shafarevich2013}.
 
 Artin shows that all maximal isotropic subspaces have the same dimension, by means of an extension theorem for isometries
 \cite[Theorems~3.9 and~3.10, pp.~121--122]{Artin1957}. The proof on this page uses only dimensions. Harris describes the set of all

@@ -920,10 +920,14 @@ characteristic different from $2$, and observe that the form is not always deter
 state that the polarity is determined if there is a point outside the vertex (Section 5.6, pp. 111–113 of {cite}`GruenbergWeir1977`). They
 obtain the equations of the affine quadrics from orthogonal bases of the hyperplane at infinity, and those of the Euclidean quadrics from
 the theorem on principal axes (Section 5.7, pp. 115–119 of {cite}`GruenbergWeir1977`) (Section 6.3, pp. 137–139 of
-{cite}`GruenbergWeir1977`). Sernesi proves the classification for conics over algebraically closed fields and over the real numbers, in the
-projective, the affine, and the Euclidean plane, and states it for quadrics of a projective space (Sections 30 and 31, pp. 355–366 of
-{cite}`Sernesi1989`). In the book of Shafarevich the decomposition of a degenerate quadric into lines through its vertex is an example for
-singular points (Chapter 2, Section 1.4, p. 94 of {cite}`Shafarevich2013`).
+{cite}`GruenbergWeir1977`). Sernesi, whose fields are subfields of $\mathbb{C}$, proves the classification for conics over algebraically
+closed fields and over the real numbers, in the projective, the affine, and the Euclidean plane, and states it for quadrics of a projective
+space (Sections 30 and 31, pp. 355–366 of {cite}`Sernesi1989`). Cox, Little, and O'Shea prove the diagonal form over every field of
+characteristic different from $2$ and the classification by the rank over algebraically closed fields. They also show that the image of the
+map $\sigma$ of {prf:ref}`thm-rulings-of-a-quadric-surface` is a quadric (Chapter 8, Section 6, pp. 439–443 of {cite}`CoxLittleOShea2015`).
+The bound for the number of common points of a line and a plane curve is in the book of Reid (1.8 and 1.9 of {cite}`Reid1988`). In the book
+of Shafarevich the decomposition of a degenerate quadric into lines through its vertex is an example for singular points (Chapter 2,
+Section 1.4, p. 94 of {cite}`Shafarevich2013`).
 
 Artin shows that all maximal isotropic subspaces have the same dimension, by means of an extension theorem for isometries
 (Theorems 3.9 and 3.10, pp. 121–122 of {cite}`Artin1957`). The proof on this page uses only dimensions. Harris describes the set of all

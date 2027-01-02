@@ -760,14 +760,18 @@ two of its vertices move on fixed lines. Then the third vertex describes a conic
 Von Staudt defines a conic by a polarity. He proves the harmonic property of the polar and the theorems of Pascal and Brianchon without
 coordinates (Nos. 246–249 and 257, pp. 137–144 of {cite}`Staudt1847`). Veblen and Young define a conic by two projective pencils, as in
 {prf:ref}`thm-chasles-steiner`(2) (Section 41, p. 109 of {cite}`VeblenYoung1910`), and they compare the three definitions (Section 100, pp.
-285–286 of {cite}`VeblenYoung1910`). In the book of Gruenberg and Weir a conic is a set of points (Section 5.6, p. 111 of
-{cite}`GruenbergWeir1977`).
+285–286 of {cite}`VeblenYoung1910`). They derive a parametrisation of degree $2$ from coordinates that are adapted to three points of the
+conic (Section 82, pp. 234–235 of {cite}`VeblenYoung1910`). Their chapters on conics suppose that $1\neq-1$ in the field. They leave it as
+an exercise to find the theorems that hold without this assumption (pp. 109, 205, and 261 of {cite}`VeblenYoung1910`). In the book of
+Gruenberg and Weir a conic is a set of points (Section 5.6, p. 111 of {cite}`GruenbergWeir1977`).
 
-The equation is the starting point in the books of Sernesi (Sections 30–32, pp. 355–377 of {cite}`Sernesi1989`), Reid
-(1.6–1.14 of {cite}`Reid1988`), and Harris (Lecture 22, p. 284 of {cite}`Harris1992`). Sernesi treats the projective, affine, and Euclidean
-classification and the foci. Reid treats the parametrisation, the conics through five points, and the pencils. Cox, Little, and O'Shea
-prove Pascal's theorem by Bézout's theorem: a suitable combination of the two products of three lines is divisible by the equation of the
-conic (Chapter 8, Section 7, p. 463 of {cite}`CoxLittleOShea2015`).
+The equation is the starting point in the books of Sernesi (Sections 30–32, pp. 355–377 of {cite}`Sernesi1989`), Reid (1.6–1.14 of
+{cite}`Reid1988`), and Harris (Lecture 22, p. 284 of {cite}`Harris1992`). Sernesi treats the projective, affine, and Euclidean
+classification and the foci. Reid treats the parametrisation, the conics through five points, and the pencils. He proves the theorem of
+Pascal and its converse over infinite fields from a property of cubic curves: if two of them have exactly nine common points, then every
+cubic curve through eight of these points contains the ninth (2.7 and 2.11 of {cite}`Reid1988`). Cox, Little, and O'Shea prove Pascal's
+theorem over the complex numbers by Bézout's theorem: a suitable combination of the two products of three lines is divisible by the
+equation of the conic (Chapter 8, Section 7, p. 463 of {cite}`CoxLittleOShea2015`).
 
 % formalisation-note
 
