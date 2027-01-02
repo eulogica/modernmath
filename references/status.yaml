@@ -36,3 +36,6 @@
 "prop:symmetric-powers-of-quotients-and-free-modules":
   status: preprint
   reason: The published works cited state items (4) and (5) only for vector spaces, and sketch a proof of item (1); no published source is cited for the whole statement.
+"thm:isometric-sharp-convexity":
+  status: preprint
+  reason: Proved in this entry; no published source is cited.
