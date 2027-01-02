@@ -119,6 +119,29 @@ def page(src, svg):
         + dependency_table(uses, drawn))
 
 
+def interactive(src):
+    """The text of /latex/dep_graph_document.html: where to find the interactive graphs. The page that
+    plastexdepgraph writes there held every statement and drew the graph of them all in the browser:
+    at 12,795 statements and 26,436 arrows it was 20 MB and stopped the browser for minutes."""
+    size = statements_of(src)
+    areas = "".join(f'<li><a href="{html.escape(depgraph.area_url(part, ".."))}">{html.escape(title)}</a> '
+                    f'({count(size[part], "statement")})</li>'
+                    for part, title, _ in layout.PARTS if size[part])
+    return (
+        '<h1>Interactive dependency graphs</h1>'
+        f'<p>ModernMath has {count(sum(size.values()), "statement")}, too many to read in one drawing. These '
+        'pages show the graph of what each statement rests on, and let you move through it:</p>'
+        '<ul>'
+        '<li><a href="../proof-tree/">The interactive proof tree</a> has every statement of the encyclopaedia, '
+        'with its text. Select a statement and choose “Show what it rests on” to see only its proof tree.</li>'
+        '<li><a href="../depgraph/">The dependency graphs by area</a> show the pages of an area, the statements '
+        'of a page, or what lies around one statement. The areas are listed below.</li>'
+        '<li><a href="../atlas/">The atlas</a> draws the statements of every area on one map.</li>'
+        '<li><a href="graph.html">The dependency graph of the areas</a> shows how the areas use each other.</li>'
+        '</ul>'
+        f'<h2 id="graphs-of-the-areas">The graphs of the areas</h2><ul>{areas}</ul>')
+
+
 def easy_to_point_at(svg):
     """The drawing with an unseen line, ten points wide, under each arrow: the arrows are too
     thin to hold the pointer over, which shows how often the one area uses the other."""

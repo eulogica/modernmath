@@ -845,7 +845,7 @@ maps of compact metric spaces. Bowen and Walters ascribe the inequality for expa
 {cite}`BowenWalters1972`), and Walters's book proves it (Theorem 8.16, p. 203 of {cite}`Walters1982`).
 
 In 1969 Keynes and Robertson characterised the expansive homeomorphisms of compact Hausdorff spaces by the existence of a generator, an open
-cover whose images under the powers of the homeomorphism separate the points (Definition 2.4, p. 53, and Theorem 3.2, p. 55 of
+cover whose images under the powers of the homeomorphism separate the points (Definition 2.4, p. 52, and Theorem 3.2, p. 55 of
 {cite}`KeynesRobertson1969`). They proved that the entropy is given by this cover alone (Theorem 2.6, p. 53 of {cite}`KeynesRobertson1969`),
 and so is finite (p. 56 of {cite}`KeynesRobertson1969`), and they noted that positively expansive continuous maps can be treated in the same
 way, with the nonnegative powers (p. 58 of {cite}`KeynesRobertson1969`). Walters's book credits the characterisation to Reddy as well
