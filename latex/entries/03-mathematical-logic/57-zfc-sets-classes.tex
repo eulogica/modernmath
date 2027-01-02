@@ -559,8 +559,9 @@ Proposition~\ref{prop:cofinality-ordinals}(2), and $x\in V_\kappa$.
 
 \begin{definition}[Pre-set]\label{def:pre-set}
 \uses{def:regular-cardinal, def:ordinal, thm:transfinite-induction}
-\origin{\cite[pp.~23--24]{Aczel1986}, in Martin-Löf's type theory, with small types as index
-  sets in the place of the ordinals less than $\kappa$; \cite[\S4.1, p.~540]{Werner1997}, in the
+\earliest{\cite[p.~61]{Aczel1978}, in Martin-Löf's type theory, with small types as index sets in the
+  place of the ordinals less than $\kappa$}
+\origin{\cite[pp.~23--24]{Aczel1986}, in the same theory; \cite[\S4.1, p.~540]{Werner1997}, in the
   calculus of inductive constructions, with the types of a universe as index sets}
 \othername{\cite[p.~23]{Aczel1986}: \emph{iterative set}}
 Let $\kappa$ be an inaccessible cardinal. For every ordinal $\alpha$ let $P_\alpha$ be
@@ -605,8 +606,8 @@ that there are no infinite branches.
 
 \begin{definition}[Equivalence, membership]\label{def:extensional-equivalence}
 \uses{def:pre-set, lem:pre-sets, thm:well-founded-induction}
-\origin{\cite[p.~24]{Aczel1986}, in Martin-Löf's type theory, for families indexed by small types;
-  \cite[\S4.2, pp.~540--541]{Werner1997}, in the calculus of inductive constructions, for families
+\earliest{\cite[p.~62]{Aczel1978}, in Martin-Löf's type theory, for families indexed by small types}
+\origin{\cite[p.~24]{Aczel1986}, in the same theory; \cite[\S4.2, pp.~540--541]{Werner1997}, in the calculus of inductive constructions, for families
   indexed by the types of a universe}
 \othername{\cite[p.~24]{Aczel1986}: \emph{extensional equality}}
 Let $P$ be the set of the pre-sets over an inaccessible cardinal. The \emph{extensional
@@ -1145,13 +1146,15 @@ cardinals $0$ and $\aleph_0$ are included there. Williams proved in 1969, in Gö
 the axiom of foundation, that they are the sets $V_\kappa$ with $\kappa$ inaccessible, and recorded
 what was known from the work of Kruse and of Shepherdson \cite[pp.~1--2]{Williams1969}.
 
-The model of sets as trees of types comes from Aczel, who used it in 1978 to interpret a constructive
-set theory in Martin-Löf's type theory \cite{Aczel1978},
-\cite[pp.~17, 23, and~24]{Aczel1986}. Werner adapted the construction in 1997 to
-the calculus of inductive constructions, on which Coq is based, and interpreted ZFC in it with the
-help of an axiom of choice for types. With the converse interpretation this compares universes of types
-with inaccessible cardinals \cite{Werner1997}. Definitions~\ref{def:pre-set}
-and~\ref{def:extensional-equivalence} transfer Aczel's construction to functions on ordinals.
+The model of sets as trees of types comes from Aczel, who used it in 1978 to interpret a constructive set
+theory in Martin-Löf's type theory (\cite[Sections~3 and~4, pp.~61--62]{Aczel1978}; \cite[pp.~17, 23,
+and~24]{Aczel1986}). The type of these sets had been introduced formally by Leversha, in a thesis of 1976,
+as Aczel notes; there it was only used to index the stages of another construction \cite[p.~56]{Aczel1978}.
+Werner adapted the construction in 1997 to the calculus of inductive constructions, on which Coq is based,
+and interpreted ZFC in it with the help of an axiom of choice for types. With the converse interpretation
+this compares universes of types with inaccessible cardinals \cite{Werner1997}.
+Definitions~\ref{def:pre-set} and~\ref{def:extensional-equivalence} transfer Aczel's construction to
+functions on ordinals.
 
 For set theory in ZFC the text follows Jech's book: the axioms are those of the list on
 \cite[p.~3]{Jech2003}, and the hierarchy, induction on sets, and the collapse are treated in

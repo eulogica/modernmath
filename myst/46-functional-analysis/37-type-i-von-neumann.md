@@ -86,13 +86,13 @@ direct if and only if it contains a minimal projection (Lemma 5.3.1 and Theorem 
 {cite}`MurrayvonNeumann1936`). For a finite-dimensional space they derive the statement from the
 theorems of Burnside, Frobenius, and Schur on matrix representations of groups.
 
-The algebras of type I that are not factors were studied around 1950, and in several ways. Von
-Neumann's reduction theory describes them as direct integrals of factors, when the Hilbert space
-is separable ({cite}`vonNeumann1949`; see p. 460 of {cite}`Kaplansky1952`). Segal treated them in
-1951 as matrix algebras over commutative algebras, without this restriction, in the paper on multiplicity theory
-{cite:p}`Segal1951Decompositions`. In the same year Dixmier gave another account, in a paper on
-reduction {cite:p}`Dixmier1951Reduction`. Abelian projections, on which the present proofs rest,
-come from Dixmier's paper of 1949 ({cite}`Dixmier1949`; 5.5.14 of {cite}`Pedersen2018`).
+The algebras of type I that are not factors were studied around 1950, and in several ways. Von Neumann's
+reduction theory of 1949 writes every algebra on a separable Hilbert space as a direct integral of factors
+(Theorem VII, p. 460 of {cite}`vonNeumann1949`), and so it describes those of type I as well (p. 460 of
+{cite}`Kaplansky1952`). Segal treated them in 1951 as matrix algebras over commutative algebras, without this
+restriction, in the paper on multiplicity theory {cite:p}`Segal1951Decompositions`. In the same year Dixmier
+gave another account, in a paper on reduction {cite:p}`Dixmier1951Reduction`. Abelian projections, on which the
+present proofs rest, come from Dixmier's paper of 1949 ({cite}`Dixmier1949`; 5.5.14 of {cite}`Pedersen2018`).
 
 Kaplansky introduced AW*-algebras of type I in 1951 and determined their structure in 1952.
 Matrix units with weak limits are not available there. Kaplansky showed instead that a

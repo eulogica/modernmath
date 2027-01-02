@@ -389,15 +389,18 @@ why a finitely additive measure on all subsets, invariant under motions, exists 
 the plane but not in space. The paper traces the paradoxical decomposition of the sphere found by
 Hausdorff to a free group of two generators inside the group of rotations (pp. 78–84 of
 {cite}`vonNeumann1929`). This is the origin of {prf:ref}`prop-f2-not-amenable`. The word amenable
-was coined by Day in 1949, and the theory was worked out in a paper of 1950 {cite:p}`Day1950`.
-Følner gave the condition with finite sets in 1955, and proved that it is equivalent to the
-existence of an invariant mean (Main Theorem, p. 245 of {cite}`Folner1955`). Day proved in 1957
-that an amenable semigroup is strongly amenable, which is the Reiter condition for functions with
-finite support (Theorem 1, p. 524 of {cite}`Day1957`). Reiter had used the condition with
-functions for abelian groups since 1952, and proved in 1965 that it is equivalent to the
-amenability of a locally compact group {cite:p}`Reiter1965`. The dates of Day's word and of Day's
-and Reiter's papers, and what Reiter proved, are taken from the historical survey in a paper by
-Bühler and Kaimanovich (Introduction, item 1 of {cite}`BuhlerKaimanovich2021`).
+was coined by Day in 1949. Day's paper of 1950 treats semigroups and groups with an invariant
+mean. It proves that an extension of such a group by another one has an invariant mean too, and it
+has a direct proof that the free group on two generators has none (Theorem 6, p. 286, and p. 290
+of {cite}`Day1950`). Følner gave the condition with finite sets in 1955, and proved that it is
+equivalent to the existence of an invariant mean (Main Theorem, p. 245 of {cite}`Folner1955`). Day
+proved in 1957 that an amenable semigroup is strongly amenable, which is the Reiter condition for
+functions with finite support (Theorem 1, p. 524 of {cite}`Day1957`). Reiter had used the
+condition with functions for abelian groups since 1952, and proved in 1965 that every amenable
+locally compact group satisfies it; that it implies amenability is called a simple exercise there
+(p. 697 of {cite}`Reiter1965`). The date of Day's word and that of Reiter's earlier use of the
+condition are taken from the historical survey in a paper by Bühler and Kaimanovich (Introduction,
+item 1 of {cite}`BuhlerKaimanovich2021`).
 
 Zimmer extended amenability to ergodic actions and to ergodic equivalence relations with a
 measure, by a fixed point property for cocycles (Definition 3.1, p. 27 of {cite}`Zimmer1977`).

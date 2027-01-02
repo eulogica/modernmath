@@ -139,32 +139,35 @@ Gale and Stewart studied infinite games of the kind of {prf:ref}`def-games` in 1
 that open games are determined (Corollary 7, p. 255, with the proof on p. 261 of
 {cite}`GaleStewart1953`), showed with the axiom of choice that some games are not (Theorem 1, pp.
 250–252 of {cite}`GaleStewart1953`), and asked how far determinacy extends, for instance to the
-Borel sets (Question 3, p. 266 of {cite}`GaleStewart1953`).
-The answer came by stages through the first levels of the hierarchy (p. 364 of
-{cite}`Martin1975`). Martin proved {prf:ref}`thm-borel-determinacy` in 1974
-{cite:p}`Martin1975` (p. 5 of {cite}`Larson2020`). By a result of Friedman of 1971, obtained
-before the theorem itself, such a proof cannot do without the axiom of replacement
-{cite:p}`Friedman1971` (p. 364 of {cite}`Martin1975`).
+Borel sets (Question 3, p. 266 of {cite}`GaleStewart1953`). The answer came by stages through the
+first levels of the hierarchy (p. 364 of {cite}`Martin1975`). Martin proved
+{prf:ref}`thm-borel-determinacy` in 1974 {cite:p}`Martin1975` (p. 5 of {cite}`Larson2020`).
+Friedman had shown in a paper of 1971, before the theorem itself, that Borel determinacy cannot be
+proved in Zermelo's set theory with the axiom of choice, not even for a fixed level of the
+hierarchy of Borel sets (Theorem 1.6 and its corollary, p. 339 of {cite}`Friedman1971`), and had
+conjectured that a proof with sets of higher rank exists (p. 327 of {cite}`Friedman1971`). So the
+proof cannot do without the axiom of replacement (p. 364 of {cite}`Martin1975`).
 
-The Wadge game was considered by Wadge in 1968 (Section 3.5, p. 22 of {cite}`Larson2020`), after a
-seminar of 1967 in which Addison had asked for a simple proof that a certain
-$\boldsymbol{\Sigma}^0_3$ set is not $\boldsymbol{\Pi}^0_3$ (p. 5 of {cite}`Wadge1983`). The
-reducibility, the lemma
-({prf:ref}`thm-wadge-lemma`), and the description of the complete sets
+Wadge found the Wadge game late in 1967, during a seminar in which Addison had asked for new
+proofs that certain sets in a book of Lusin, such as a $\boldsymbol{\Sigma}^0_3$ set that is not
+$\boldsymbol{\Pi}^0_3$, have no simpler definition (pp. 172 and 179 of {cite}`Wadge2012`; p. 5 of
+{cite}`Wadge1983`); Larson gives the year 1968 (Section 3.5, p. 22 of {cite}`Larson2020`). The
+reducibility, the lemma ({prf:ref}`thm-wadge-lemma`), and the description of the complete sets
 ({prf:ref}`thm-wadge-complete`) are from that work, which became a dissertation at Berkeley in
-1983, with the title “Reducibility and determinateness on the Baire space” (Definition I.A.1,
-p. 33, and Theorems II.A.3 and II.A.4, p. 86 of {cite}`Wadge1983`). For a long time little of it
-was in print (p. 440 of {cite}`Moschovakis1980`). An early account by another hand is that of Van
-Wesep {cite:p}`VanWesep1978` (p. 434 of {cite}`LouveauSaintRaymond1987`); a paper of Wadge, “Early
-investigations of the degrees of Borel sets”, appeared in 2012 {cite:p}`Wadge2012` (p. 2 of
-{cite}`Medini2023`).
+1983, with the title “Reducibility and determinateness on the Baire space” (Definition I.A.1, p.
+33, and Theorems II.A.3 and II.A.4, p. 86 of {cite}`Wadge1983`). For a long time little of it was
+in print (p. 440 of {cite}`Moschovakis1980`). An early account by another hand is that of Van
+Wesep, in the proceedings of a seminar of 1976–77; it notes that only one paper on the subject had
+been published so far (p. 151 of {cite}`VanWesep1978`). Wadge gave a summary of the dissertation,
+with the story of its origin, in a paper that appeared in 2012 {cite:p}`Wadge2012`.
 
 For Borel sets the well-foundedness of the order ({prf:ref}`thm-wadge-well-order`) was proved by
 Wadge, who announced it in 1972, when Borel determinacy was still an assumption (pp. 6 and 194 of
 {cite}`Wadge1983`). Martin proved in 1973 that under the axiom of determinacy the order is
-well-founded on all sets of reals (p. 200 of {cite}`Wadge1983`). The short argument in the book of
-Kechris is credited there to Martin and Monk (Theorem 21.15 of {cite}`Kechris1995`); the idea of
-Monk is also mentioned by Larson (Section 3.5, p. 22 of {cite}`Larson2020`).
+well-founded on all sets of reals (p. 200 of {cite}`Wadge1983`; p. 193 of {cite}`Wadge2012`); Van
+Wesep gives a proof (Theorem 2.2, pp. 153–154 of {cite}`VanWesep1978`). The short argument in the
+book of Kechris is credited there to Martin and Monk (Theorem 21.15 of {cite}`Kechris1995`); the
+idea of Monk is also mentioned by Larson (Section 3.5, p. 22 of {cite}`Larson2020`).
 
 Hurewicz proved in 1928 that an analytic set in a compact space that is not
 $\boldsymbol{\Sigma}^0_2$ has a relatively closed subset homeomorphic to the space of the

@@ -1022,8 +1022,10 @@ sets $V_\kappa$ with $\kappa$ inaccessible, and recorded what was known from the
 and of Shepherdson (pp. 1–2 of {cite}`Williams1969`).
 
 The model of sets as trees of types comes from Aczel, who used it in 1978 to interpret a
-constructive set theory in Martin-Löf's type theory ({cite}`Aczel1978`; pp. 17, 23, and 24 of
-{cite}`Aczel1986`). Werner adapted the
+constructive set theory in Martin-Löf's type theory (Sections 3 and 4, pp. 61–62 of
+{cite}`Aczel1978`; pp. 17, 23, and 24 of {cite}`Aczel1986`). The type of these sets had been
+introduced formally by Leversha, in a thesis of 1976, as Aczel notes; there it was only used to
+index the stages of another construction (p. 56 of {cite}`Aczel1978`). Werner adapted the
 construction in 1997 to the calculus of inductive constructions, on which Coq is based, and
 interpreted ZFC in it with the help of an axiom of choice for types. With the converse
 interpretation this compares universes of types with inaccessible cardinals

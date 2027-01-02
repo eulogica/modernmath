@@ -66,13 +66,15 @@ theory, in operator algebras, and in the theory of unitary representations. Beck
 name works of Mackey {cite:p}`Mackey1962`, Varadarajan {cite:p}`Varadarajan1963`, and Glimm
 {cite:p}`Glimm1961Transformation` among others (p. viii of {cite}`BeckerKechris1996`). Their own
 theorem on universal actions of Polish groups extends one of Mackey and Varadarajan (p. ix of
-{cite}`BeckerKechris1996`), and Effros set out from the results of Glimm (p. 38 of
-{cite}`Effros1965`). Such groups have a Haar measure, which other Polish groups lack; Baire
-category takes its place there. Ryll-Nardzewski proved in 1964 that the orbits of a continuous
-action of a Polish group are Borel (Theorem 1, p. 129 of {cite}`RyllNardzewski1964`). Effros used
-category in 1965 for actions of Polish groups on Polish spaces, with applications to C*-algebras
-(Theorem 2.1, p. 39 of {cite}`Effros1965`), and Miller extended the theorem of Ryll-Nardzewski to
-Borel actions in 1977 (p. 165 and Theorem 2$'$, p. 167 of {cite}`Miller1977`).
+{cite}`BeckerKechris1996`), and Effros set out from the theorem of Glimm on the equivalence of
+several conditions on the orbits and the orbit space (Theorem 1, p. 124 of
+{cite}`Glimm1961Transformation`; p. 38 of {cite}`Effros1965`). Such groups have a Haar measure,
+which other Polish groups lack; Baire category takes its place there. Ryll-Nardzewski proved in
+1964 that the orbits of a continuous action of a Polish group are Borel (Theorem 1, p. 129 of
+{cite}`RyllNardzewski1964`). Effros used category in 1965 for actions of Polish groups on Polish
+spaces, with applications to C*-algebras (Theorem 2.1, p. 39 of {cite}`Effros1965`), and Miller
+extended the theorem of Ryll-Nardzewski to Borel actions in 1977 (p. 165 and Theorem 2$'$, p. 167
+of {cite}`Miller1977`).
 
 A second source was logic. Scott proved, in a paper that appeared in 1965, that a countable
 structure is determined among the countable structures by one sentence of the infinitary logic
