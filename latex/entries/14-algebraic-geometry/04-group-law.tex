@@ -254,7 +254,7 @@ $P=Q$, and $x_1$ is a multiple root. So $W_x(P)+\lambda W_y(P)=0$. Since $P$ is 
 
 \begin{corollary}[Extensions of the field and changes of variables]\label{cor:weierstrass-group-functorial}
 \uses{thm:weierstrass-group-law, def:weierstrass-change, prop:weierstrass-change-group, def:elliptic-curve-automorphism}
-\source{\cite[Section~2, pp.~181--182]{Tate1974} and \cite[Section~8.1, p.~313]{DiamondShurman2005} for (1)}
+\source{\cite[Section~2, pp.~181--182]{Tate1974} and \cite[Section~8.1, p.~313]{DiamondShurman2005} for (1) in the case of elliptic curves and algebraic extensions}
 \begin{enumerate}
 \item If $L$ is an extension field of $K$, then $E_{\mathrm{ns}}(K)$ is a subgroup of $E_{\mathrm{ns}}(L)$.
 \item If $\tau$ is an admissible change of variables over $K$, then the bijection $\tau\colon E^\tau(K)\to E(K)$ of Proposition~\ref{prop:weierstrass-change-group}(3) gives an isomorphism of groups $E^\tau_{\mathrm{ns}}(K)\to E_{\mathrm{ns}}(K)$.
@@ -294,7 +294,7 @@ dimension $(m+e)-m=e$, for every $m$. These images form an increasing sequence w
 
 (b) \emph{Let $I$ and $J$ be ideals of $A$, let $I$ be invertible, and let $\dim A/J$ be finite. Then $\dim I/IJ=\dim A/J$.} Since $\dim A/J$ is finite, there is a sequence of ideals $A=J_0\supset J_1\supset\dots\supset J_k=J$ such that $J_{i-1}\neq J_i$ and there is no ideal strictly between $J_{i-1}$ and $J_i$, for $i=1,\dots,k$. So $J_{i-1}/J_i$
 is a simple $A$-module, and it is isomorphic to
-$A/M_i$ for a maximal ideal $M_i$ with $M_iJ_{i-1}\subseteq J_i$. The multiplication by $I$ is a bijection of the set of the fractional ideals of $A$ onto itself, and it respects inclusions in both directions, since its inverse is the multiplication by $I^{-1}$. So $IJ_{i-1}/IJ_i$ is also a simple $A$-module. It is annihilated by $M_i$, and hence
+$A/M_i$ for a maximal ideal $M_i$ with $M_iJ_{i-1}\subseteq J_i$. The multiplication by $I$ is a bijection of the set of the fractional ideals of $A$ onto itself, and it respects inclusions in both directions, since its inverse is the multiplication by $I^{-1}$. In particular, an ideal strictly between $IJ_i$ and $IJ_{i-1}$ would give, on multiplication by $I^{-1}$, an ideal strictly between $J_i$ and $J_{i-1}$. Thus $IJ_{i-1}/IJ_i$ is also a simple $A$-module. It is annihilated by $M_i$, and hence
 it is isomorphic to $A/M_i$. So $J_{i-1}/J_i$ and $IJ_{i-1}/IJ_i$ have the same dimension. We add these dimensions for $i=1,\dots,k$. The sum is $\dim A/J$ for the first modules and $\dim I/IJ$ for the second ones.
 
 (c) Every class in $\operatorname{Cl}(A)$ contains an invertible ideal $I$ of $A$, because we can multiply a fractional ideal by a common denominator. The ideal $I$ contains a principal ideal different from $0$, and so the dimension $n$ of $A/I$ is finite by (a). Since $\dim V_{n+1}=n+1$ is larger than $n$, there is an element $h\neq0$ in
@@ -303,7 +303,7 @@ Proposition~\ref{prop:invertible-ideals}(3) and~(4) $hA=IJ$ with an invertible i
 \[
 \dim A/J=\dim I/hA=\dim A/hA-\dim A/I\leq1 .
 \]
-If $J=A$, then $I=hA$ and $[I]=1=\kappa(O)$. Otherwise $A/J=K$. Let $x_0$ and $y_0$ be the images of $x$ and $y$ in $K$. Then $Q=(x_0,y_0)$ is an affine point of $E(K)$ and $J=I_Q$, by Lemma~\ref{lem:weierstrass-point-ideals}(1). By (b), with $J$ in the place of $I$, we have $\dim J/J^2=1$. If $Q$ were singular, we would have $\dim J/J^2=2$, by the
+If $J=A$, then $I=hA$ and $[I]=1=\kappa(O)$. Otherwise $A/J$ has dimension $1$ over $K$, so the map $K\to A/J$ sending $1$ to $1+J$ is an isomorphism of $K$-algebras. Let $x_0$ and $y_0$ be the images of $x$ and $y$ in $K$. Then $Q=(x_0,y_0)$ is an affine point of $E(K)$ and $J=I_Q$, by Lemma~\ref{lem:weierstrass-point-ideals}(1). By (b), with $J$ in the place of $I$, we have $\dim J/J^2=1$. If $Q$ were singular, we would have $\dim J/J^2=2$, by the
 proof of Lemma~\ref{lem:weierstrass-point-ideals}(4). So $Q$ is nonsingular, and $[I]=[J]^{-1}=\kappa(Q)^{-1}=\kappa(-Q)$. In both cases the class of $I$ is a value of $\kappa$.
 \end{proof}
 
@@ -401,7 +401,7 @@ of cubic curves \cite[Chapter~I, Section~3, pp.~27--29]{Milne2006}. He reports, 
 of the 1920s, while earlier authors worked with the third point of intersection \cite[Chapter~I, Section~3, p.~29]{Milne2006}.
 
 The proof of the associative law on this page is that of Angdinata and Xu, who also formalised it in Lean \cite{AngdinataXu2023}. They write that its main idea was inspired by an online post of Buzzard and by an answer of Chapman on MathOverflow, and that the use of the norm for the injectivity goes back to an exercise in the book of Hartshorne
-\cite[Section~3, p.~6:9, and Remark~15, p.~6:13]{AngdinataXu2023}. The proof of Lemma~\ref{lem:weierstrass-point-ideals}(3) on this page argues with maximal ideals instead of explicit identities, and the proof of part (4) follows their Remark~18. They mention that the class group of the coordinate ring is its Picard group
+\cite[Section~3, p.~6:9, and Remark~15, p.~6:13]{AngdinataXu2023}. The proof of Lemma~\ref{lem:weierstrass-point-ideals}(3) on this page argues with maximal ideals instead of explicit identities, and the proof of part (4) for a nonsingular point follows their Remark~18. They mention that the class group of the coordinate ring is its Picard group
 \cite[Remark~9, p.~6:10]{AngdinataXu2023}. The proof of Theorem~\ref{thm:weierstrass-class-group} was written for this page. The statement of its step (a) is a lemma of Angdinata and Xu, who prove it in another way, with the Smith normal form of a matrix \cite[Lemma~16, p.~6:14]{AngdinataXu2023}.
 
 Tate states the isomorphisms (1), (2), and (3) of Theorem~\ref{thm:singular-cubic-group} \cite[Section~2, p.~182]{Tate1974}. For a cusp he assumes only that the singular point belongs to $E(K)$. The theorem requires also that $\alpha\in K$, because otherwise the map does not take its values in $K$: in the example before the theorem the image of the point $(t,0)$ is $1/\alpha$. Milne treats the equations $y^2=x^3$ and

@@ -208,6 +208,12 @@ without repetitions as $(\mu_n)$. For every $\varepsilon>0$, only finitely many 
 $\mu_n$ have modulus at least $\varepsilon$, so $\mu_n\to0$.
 :::
 
+For self-adjoint operators on a Hilbert space more is true: if $K$ is compact and self-adjoint,
+then the space has an orthonormal basis that consists of eigenvectors of $K$
+({prf:ref}`cor-compact-self-adjoint-diagonalisation`). This form of the spectral
+theorem, and the singular values of compact operators between Hilbert spaces, are the subject of
+[](#sec-approximation-numbers).
+
 % history
 
 Fredholm proved the alternative in 1903 for integral equations, by means of infinite
