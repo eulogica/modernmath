@@ -39,8 +39,10 @@ automation:
       models: ["ChatGPT (OpenAI)"]
       framework: "ChatGPT"
       tool_setup: >-
-        The Borel reducibility modules credit both Claude and ChatGPT.
-        Their module docstrings record this assistance.
+        The Borel reducibility modules credit both Claude and ChatGPT. In the proof module
+        of the uniform boundedness principle ChatGPT wrote the proof of
+        uniform_boundedness_isMeagre, and Claude the others. The module docstrings record
+        this assistance.
   notes: >-
     Each Lean file names its author in its header and says, in its module docstring, that
     it was written with the assistance of an AI model, which it names (LEAN-PLAN.md,
@@ -128,8 +130,8 @@ classification:
   - 54H05
 status:
   scope: ModernMath's own Lean code for 3 pages of ModernMath, with 4 definitions and 19 statements
-    in statement files, of which 11 are proved in proof files and checked by lake comparator and
-    8 are stated with sorry. Other statements of ModernMath are linked to declarations of Mathlib
+    in statement files, of which 12 are proved in proof files and checked by lake comparator and
+    7 are stated with sorry. Other statements of ModernMath are linked to declarations of Mathlib
     or Tau Ceti that formalise them (formal/links/); that code is not part of this library.
   sorry_count: 0
   sorry_in_definitions: 0
@@ -211,6 +213,18 @@ status:
       tag: 93KG
       page: https://modernmath.com/latex/tag/93KG.html
   - declaration: ModernMath.uniform_boundedness
+    file: ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/46-functional-analysis/02-baire-principles.json
+    modernmath:
+      label: thm:uniform-boundedness
+      tag: "5014"
+      page: https://modernmath.com/latex/tag/5014.html
+  - declaration: ModernMath.uniform_boundedness_isMeagre
     file: ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean
     sorry_count: 0
     axioms:
@@ -334,8 +348,9 @@ alignment:
   - source: thm:uniform-boundedness (tag 5014)
     lean: ModernMath.uniform_boundedness_isMeagre
     module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
-    status: in-progress
-    note: stated in Lean, with sorry in the statement file; not yet proved
+    status: proved
+    note: proved in ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean; lake comparator
+      checks it against the statement file
   - source: cor:banach-steinhaus (tag 5015)
     lean: ModernMath.banach_steinhaus_limit
     module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
