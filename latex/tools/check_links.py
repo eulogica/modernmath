@@ -14,6 +14,7 @@ Usage: python3 latex/tools/check_links.py SITE    (the folder the workflow publi
 import collections
 import re
 import sys
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -37,10 +38,17 @@ def ids_of(path):
 
 def resolve(urlpath, base):
     """The file that serves urlpath (absolute, or relative to the file base)."""
-    if urlpath.startswith("/"):
+    # The assembled site does not change during this check. An absolute URL
+    # has the same target on every page. Relative ones share a parent directory.
+    return cached_target(urlpath, None if urlpath.startswith("/") else base.parent)
+
+
+@lru_cache(maxsize=65536)
+def cached_target(urlpath, directory):
+    if directory is None:
         p = SITE / unquote(urlpath.lstrip("/"))
     else:
-        p = (base.parent / unquote(urlpath)).resolve()
+        p = (directory / unquote(urlpath)).resolve()
     try:
         p.relative_to(SITE)
     except ValueError:

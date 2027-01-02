@@ -31,8 +31,12 @@ not exist or whose heading has no number.
 
 Usage: python3 latex/tools/check_site.py SITE    (the folder the workflow publishes)
 """
+import gc
+import os
+from itertools import groupby
 import re
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from bs4 import BeautifulSoup, Comment
@@ -115,15 +119,55 @@ def problems(path):
     return found
 
 
+# Beautiful Soup trees contain cycles. Collect after a few MiB of input
+# instead of retaining several large documents in every worker.
+uncollected_bytes = 0
+
+
+def checked(path):
+    global uncollected_bytes
+    found = problems(path)
+    uncollected_bytes += path.stat().st_size
+    if uncollected_bytes >= 4 * 1024 * 1024:
+        gc.collect()
+        uncollected_bytes = 0
+    return found
+
+
+def large(path):
+    return path.stat().st_size > 4 * 1024 * 1024
+
+
+def reports(pages, workers):
+    """Preserve order. Drain and release the pool before oversized pages."""
+    if workers == 1 or len(pages) < 32:
+        yield from map(problems, pages)
+        return
+    for oversized, group in groupby(pages, large):
+        batch = list(group)
+        # A single fresh worker for a large run also releases its high-water
+        # allocation before ordinary pages resume.
+        with ProcessPoolExecutor(max_workers=1 if oversized else workers) as pool:
+            for start in range(0, len(batch), 512):
+                yield from pool.map(checked, batch[start:start + 512], chunksize=4)
+
+
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     site = Path(sys.argv[1])
     pages = sorted(site.rglob("*.html"))
     report = []
-    for path in pages:
+    cpus = len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else os.cpu_count()
+    workers = min(2, cpus or 1)
+    if "MM_SITE_WORKERS" in os.environ:
+        value = os.environ["MM_SITE_WORKERS"]
+        if value not in ("1", "2", "3"):
+            sys.exit("MM_SITE_WORKERS must be 1, 2 or 3")
+        workers = min(cpus or 1, int(value))
+    for path, findings in zip(pages, reports(pages, workers), strict=True):
         rel = path.relative_to(site)
-        for problem in problems(path):
+        for problem in findings:
             report.append(f"{rel}: {problem}")
     if report:
         print("Raw TeX, formulas that MathJax cannot typeset, or unresolved references on "

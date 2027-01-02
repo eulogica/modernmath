@@ -248,16 +248,26 @@ jobs:
       - name: Add canonical subject pages to the sitemap
         run: python3 msc/tools/sitemap.py _site
 
+      # This trial branch measures the four checks concurrently. All remain required
+      # before artifact upload; main and every other branch keep the original sequence.
+      - name: Run the four site checks concurrently on the timing trial
+        if: github.event_name == 'pull_request' && github.head_ref == 'trial/modernmath-parallel-checks'
+        run: python3 latex/tools/validate_site.py
+
       - name: Check that no raw TeX shows on the built site
+        if: ${{ !(github.event_name == 'pull_request' && github.head_ref == 'trial/modernmath-parallel-checks') }}
         run: python3 latex/tools/check_site.py _site
 
       - name: Check that no page loads anything from another host
+        if: ${{ !(github.event_name == 'pull_request' && github.head_ref == 'trial/modernmath-parallel-checks') }}
         run: python3 latex/tools/libraries.py --check _site
 
       - name: Check that every internal link and anchor of the built site exists
+        if: ${{ !(github.event_name == 'pull_request' && github.head_ref == 'trial/modernmath-parallel-checks') }}
         run: python3 latex/tools/check_links.py _site
 
       - name: Check the Sphinx build of the MyST files (not published)
+        if: ${{ !(github.event_name == 'pull_request' && github.head_ref == 'trial/modernmath-parallel-checks') }}
         run: ./myst/build.sh "$RUNNER_TEMP/sphinx-check"
 
       - uses: actions/upload-artifact@v4
