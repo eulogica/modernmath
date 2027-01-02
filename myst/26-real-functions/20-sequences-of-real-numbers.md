@@ -285,7 +285,8 @@ For $n\geq1$ let $x_n=\bigl(1+\frac1n\bigr)^n$ and $y_n=\bigl(1+\frac1n\bigr)^{n
 $$
 \begin{aligned}
 \frac{x_n}{x_{n-1}}&=\frac n{n-1}\Bigl(\frac{n+1}n\cdot\frac{n-1}n\Bigr)^n=\frac n{n-1}\Bigl(1-\frac1{n^2}\Bigr)^n>\frac n{n-1}\Bigl(1-\frac1n\Bigr)=1,\\
-\frac{y_{n-1}}{y_n}&=\frac n{n+1}\Bigl(\frac n{n-1}\cdot\frac n{n+1}\Bigr)^n=\frac n{n+1}\Bigl(1+\frac1{n^2-1}\Bigr)^n>\frac n{n+1}\Bigl(1+\frac n{n^2-1}\Bigr)>\frac n{n+1}\Bigl(1+\frac1n\Bigr)=1.
+\frac{y_{n-1}}{y_n}&=\frac n{n+1}\Bigl(\frac n{n-1}\cdot\frac n{n+1}\Bigr)^n=\frac n{n+1}\Bigl(1+\frac1{n^2-1}\Bigr)^n\\
+&>\frac n{n+1}\Bigl(1+\frac n{n^2-1}\Bigr)>\frac n{n+1}\Bigl(1+\frac1n\Bigr)=1.
 \end{aligned}
 $$
 So $(x_n)$ is strictly increasing and $(y_n)$ is strictly decreasing. Since $x_n<y_n\leq y_1=4$, the sequence $(x_n)$ converges by {prf:ref}`thm-monotone-sequences`. Let $e$ be its limit. Then $y_n=x_n\bigl(1+\frac1n\bigr)\to e$ by {prf:ref}`thm-algebra-of-limits`. Since $e$ is the supremum of the numbers $x_n$ and the infimum of the numbers $y_n$, we have $x_n<x_{n+1}\leq e\leq y_{n+1}<y_n$.
