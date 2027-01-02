@@ -934,9 +934,9 @@ pp. 140–141 of {cite}`Taylor1992`).
 
 % formalisation-note
 
-In Mathlib four files of the folder `Mathlib/LinearAlgebra/QuadraticForm` belong to this page. The file `IsometryEquiv.lean` (by Kexing
-Ying and Eric Wieser) has the diagonal form of a quadratic form. The files `AlgClosed.lean` and `Real.lean` (by Anne Baanen, Kexing Ying,
-and Eric Wieser) have the classification over algebraically closed fields and over the real numbers. The file `Signature.lean` (by David
-Loeffler) has the signature. The library Tau Ceti has the condition for a zero of a diagonal form in two variables, in the file
+Four files of Mathlib belong to this page. They are in the folder `Mathlib/LinearAlgebra/QuadraticForm`. The file `IsometryEquiv.lean` (by
+Kexing Ying and Eric Wieser) has the diagonal form of a quadratic form. The files `AlgClosed.lean` and `Real.lean` (by Anne Baanen, Kexing
+Ying, and Eric Wieser) have the classification over algebraically closed fields and over the real numbers. The file `Signature.lean` (by
+David Loeffler) has the signature. The library Tau Ceti has the condition for a zero of a diagonal form in two variables, in the file
 `TauCeti/LinearAlgebra/QuadraticForm/Binary.lean` (by the Tau Ceti contributors). Quadrics of projective and affine spaces, polar
 hyperplanes, the lines of a quadric surface, and dual quadrics were not found in Mathlib or in Tau Ceti.

@@ -2534,7 +2534,7 @@ thm:projective-classification-of-quadrics:
     checked: 2027-01-02
 prop:quadrics-and-lines:
   - decl:
-      - QuadraticForm.anisotropic_binary_iff
+      - TauCeti.anisotropic_binary_iff
       - QuadraticForm.not_anisotropic_of_isAlgClosed
     match: partial
     source: tauceti
@@ -2542,4 +2542,15 @@ prop:quadrics-and-lines:
       The first statement says that a x^2 + b y^2 has no zero except (0, 0) if and only if -ab is not a square. This is the last case of item
       (1) for a pair of orthogonal vectors. The second one gives a point on every line over an algebraically closed field. The numbers
       of the points, and items (2) and (3), are not there.
+    checked: 2027-01-02
+thm:parametrisation-of-a-conic:
+  - decl:
+      - Projectivization.veronese_injective
+      - Projectivization.range_veronese
+    match: partial
+    source: tauceti
+    note: >-
+      For the degree 2 on the projective line these are parts of item (2): the map that takes [s, t] to the point with the coordinates
+      s^2, st, t^2 is injective over every field, and over the complex numbers its image is given by quadratic equations. The
+      normal form of a conic in item (1), and items (3) to (5), are not there.
     checked: 2027-01-02
