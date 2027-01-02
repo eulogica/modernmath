@@ -3,14 +3,16 @@
   title: Geometry
   topics: affine, projective, Euclidean, and hyperbolic geometry
   description: >-
-    An introduction to geometry: affine and projective spaces, Euclidean triangles and circles,
-    and the hyperbolic plane with its lines, triangles, and isometries.
+    An introduction to geometry: affine and projective spaces, conics and quadrics, Euclidean
+    triangles and circles, and the hyperbolic plane.
   about:
     - >-
       An [affine space](51-geometry/18-affine-spaces) consists of points on which the vectors
       of a vector space act as translations. The points of a
       [projective space](51-geometry/22-projective-spaces) are the one-dimensional subspaces of
-      a vector space, and any two lines of a projective plane meet.
+      a vector space, and any two lines of a projective plane meet. The
+      [cross-ratio](51-geometry/24-cross-ratio) of four points and the
+      [conics](51-geometry/27-conics-in-the-projective-plane) belong to projective geometry.
     - >-
       In a [Euclidean affine space](51-geometry/13-euclidean-affine-spaces) the difference of
       any two points is a vector of an inner product space, which gives lengths and angles.
@@ -25,10 +27,10 @@
       isometries lead to [polygons with paired sides](51-geometry/12-side-pairings).
 51Axx:
   title: Linear incidence geometry
-  topics: projective spaces
+  topics: projective spaces, the theorems of Desargues and Pappus, and duality
   description: >-
-    The projective spaces of vector spaces: points, lines, and other subspaces, the dimension
-    formula, frames, and the numbers of subspaces over finite fields.
+    Projective spaces and their subspaces, frames, the theorems of Desargues and Pappus,
+    coordinates of projective planes, and projective duality.
   about:
     - >-
       The points of a [projective space](51-geometry/22-projective-spaces) are the
@@ -38,10 +40,18 @@
       list of \(n+2\) points such that any \(n+1\) of them are independent. For any two frames
       exactly one projective linear map takes the first to the second.
     - >-
-      This sub-area is also for affine geometries, automorphisms and dualities, configuration
-      theorems, Desarguesian and other planes, translation planes, and polar geometry.
+      The [theorems of Desargues and Pappus](51-geometry/23-desargues-and-pappus) say that
+      certain points of a figure lie on one line. They hold in the planes over a field. For
+      planes that are given by axioms they decide whether there are coordinates in a skew field
+      or in a field. [Projective duality](51-geometry/25-projective-duality) exchanges points
+      and hyperplanes, and a symmetric or alternating bilinear form gives a polarity.
+    - >-
+      This sub-area is also for affine geometries, configuration theorems, translation planes,
+      and polar geometry.
       [Projective planes](05-combinatorics/51-projective-planes) that are given by points and
-      lines without a vector space are treated in the area [Combinatorics](05-XX).
+      lines without a vector space are treated in the area [Combinatorics](05-XX). The
+      cross-ratio, quadrics, and conics are treated in the sub-area
+      [Analytic and descriptive geometry](51Nxx).
 51Bxx:
   title: Nonlinear incidence geometry
   topics: MSC2020 subjects
@@ -214,10 +224,10 @@
           about: Groups from polygons.
 51Nxx:
   title: Analytic and descriptive geometry
-  topics: affine spaces and barycentric coordinates
+  topics: affine spaces, the cross-ratio, quadrics, and conics
   description: >-
-    Affine spaces: affine maps and subspaces, barycentric coordinates, midpoints and centroids,
-    the theorems of Ceva and Varignon, and the homogenisation.
+    Affine spaces and barycentric coordinates, the cross-ratio, quadrics in projective and
+    affine spaces, and conics with Pascal's theorem.
   about:
     - >-
       An [affine space](51-geometry/18-affine-spaces) is a set of points on which the vectors
@@ -236,9 +246,41 @@
       module that contains its points and its vectors, and affine maps become linear maps of
       this module.
     - >-
-      This sub-area is also for projective and Euclidean analytic geometry, the geometry of
-      classical groups, and questions of classical algebraic geometry. Euclidean affine spaces
-      are treated in the sub-area [Real and complex geometry](51Mxx).
+      The [cross-ratio](51-geometry/24-cross-ratio) of four points of a projective line is the
+      number that projective maps preserve. [Quadrics](51-geometry/26-projective-quadrics) are
+      given by one equation of degree \(2\), and they are classified in projective, affine, and
+      Euclidean spaces. The page on
+      [conics](51-geometry/27-conics-in-the-projective-plane) has the theorems of Steiner,
+      Pascal, and Brianchon, and the foci of ellipses, parabolas, and hyperbolas.
+    - >-
+      This sub-area is also for Euclidean analytic geometry, the geometry of classical groups,
+      and questions of classical algebraic geometry. Euclidean affine spaces are treated in the
+      sub-area [Real and complex geometry](51Mxx), and
+      [projective spaces](51-geometry/22-projective-spaces) in the sub-area
+      [Linear incidence geometry](51Axx).
+  start:
+    - heading: Affine geometry
+      entries:
+        - entry: 51-geometry/18-affine-spaces
+          text: Affine spaces
+          about: Points, vectors, affine maps, and subspaces.
+        - entry: 51-geometry/19-affine-independence-and-barycentric-coordinates
+          text: Barycentric coordinates
+          about: Coordinates with respect to independent points.
+        - entry: 51-geometry/21-homogenisation-of-affine-spaces
+          text: Homogenisation
+          about: How affine maps become linear maps.
+    - heading: Projective geometry
+      entries:
+        - entry: 51-geometry/24-cross-ratio
+          text: The cross-ratio
+          about: Four points of a line, and harmonic points.
+        - entry: 51-geometry/26-projective-quadrics
+          text: Quadrics
+          about: Tangents, polars, and the classification.
+        - entry: 51-geometry/27-conics-in-the-projective-plane
+          text: Conics
+          about: Five points, Pascal's theorem, and foci.
 51Pxx:
   title: Classical or axiomatic geometry and physics
   topics: MSC2020 subjects

@@ -638,10 +638,10 @@ Wedderburn constructed finite projective planes in which the theorem of Desargue
 The coordinates of a Desarguesian plane are constructed in Artin's book from the translations and dilatations of the affine plane. There
 the theorem of Pappus is shown to be equivalent to the commutative law, and it is deduced that finite Desarguesian planes are Pappian.
 Artin remarks that no purely geometric proof of this is known (Chapter II, pp. 51–75 of {cite}`Artin1957`). He also reports that Hessenberg
-deduced the theorem of Desargues from that of Pappus (p. 101 of {cite}`Artin1957`). Hessenberg's paper of 1905 was not available for this
-page, and the proof of {prf:ref}`thm-hessenberg` was written for it. It uses the theorem of Pappus three times in the general position and
-treats the remaining positions by duality. Another proof of item (2) of {prf:ref}`thm-coordinates-of-projective-planes`, which finds the
-theorem of Desargues by the group of collineations with a given centre and axis, is sketched by Cameron (Theorems 2.2 and 2.3, pp. 21–23 of
+deduced the theorem of Desargues from that of Pappus (p. 101 of {cite}`Artin1957`). Hessenberg's paper of 1905 was not consulted, and the
+proof of {prf:ref}`thm-hessenberg` was written for this page. It uses the theorem of Pappus three times in the general position and treats
+the remaining positions by duality. Another proof of item (2) of {prf:ref}`thm-coordinates-of-projective-planes`, which finds the theorem
+of Desargues by the group of collineations with a given centre and axis, is sketched by Cameron (Theorems 2.2 and 2.3, pp. 21–23 of
 {cite}`Cameron1991`).
 
 The calculations with vectors for {prf:ref}`thm-desargues`, {prf:ref}`thm-desargues-converse`, and {prf:ref}`thm-pappus` follow the book of

@@ -11,9 +11,10 @@ their primary codes. Each sub-area below links to its page in the
 [tree of ModernMath](https://modernmath.com/msc/51-XX/), with its subjects and the pages
 in it. Permanent tags assigned in this area begin with V.
 
-* [51Axx Linear incidence geometry](https://modernmath.com/msc/51Axx/): the projective
-  spaces of vector spaces with their subspaces, the dimension formula, frames, and the
-  numbers of subspaces over finite fields.
+* [51Axx Linear incidence geometry](https://modernmath.com/msc/51Axx/): the projective spaces of vector spaces with their subspaces, the dimension formula,
+  frames, and the numbers of subspaces over finite fields; the theorems of Desargues and
+  Pappus, and projective planes with coordinates; and projective duality with
+  correlations and polarities.
 * [51Bxx Nonlinear incidence geometry](https://modernmath.com/msc/51Bxx/): Möbius
   geometries, Laguerre geometries, Minkowski geometries, and Lie geometries.
 * [51Cxx Ring geometry (Hjelmslev, Barbilian, etc.)](https://modernmath.com/msc/51Cxx/):
@@ -41,9 +42,10 @@ in it. Permanent tags assigned in this area begin with V.
   spaces, triangles, circles and spheres, triangle centres, and inversion; the
   hyperbolic plane with its isometries, lines, triangles, and disc model; hyperbolic
   space; and convex polygons, Dirichlet domains, and Poincaré's polygon theorem.
-* [51Nxx Analytic and descriptive geometry](https://modernmath.com/msc/51Nxx/): affine
-  spaces with their maps and subspaces, barycentric coordinates, midpoints and centroids,
-  Ceva's theorem and Varignon's theorem, and the homogenisation of an affine space.
+* [51Nxx Analytic and descriptive geometry](https://modernmath.com/msc/51Nxx/): affine spaces with their maps and subspaces, barycentric coordinates, midpoints and
+  centroids, Ceva's theorem and Varignon's theorem, and the homogenisation of an affine
+  space; the cross-ratio and harmonic points; and quadrics and conics in projective,
+  affine, and Euclidean spaces.
 * [51Pxx Classical or axiomatic geometry and physics](https://modernmath.com/msc/51Pxx/):
   the relations of classical and axiomatic geometry with physics.
 
@@ -55,6 +57,10 @@ the hyperbolic plane are examples of the
 [properly discontinuous actions](#sec-properly-discontinuous-actions) in the area Topological groups, Lie groups. In
 the area Group theory and generalizations, the [hyperbolic groups](#sec-hyperbolic-groups) are the groups
 whose large-scale geometry resembles that of the hyperbolic plane.
+
+The pages on projective geometry rest on linear algebra. They use the [dual space of a vector space](#sec-algebraic-dual-spaces),
+[bilinear forms](#sec-bilinear-forms), and [quadratic forms](#sec-quadratic-forms), in the area Linear and multilinear
+algebra. [Projective planes](#sec-projective-planes) that are given by axioms are also treated in the area Combinatorics.
 
 **Conventions.** In a Euclidean affine space the difference $Q-P$ of two points is a vector, and $d(P,Q)$ is its norm. The angle $\angle AOB$ at the point $O$ lies in $[0,\pi]$ and has no sign. A segment $[A,B]$ contains its endpoints, and
 the vertices of a triangle are not collinear. The sides $a,b,c$ of a triangle $ABC$ are opposite the angles $\alpha,\beta,\gamma$ at $A,B,C$.
@@ -80,6 +86,10 @@ Euclid's *Elements* treat the congruence and the similarity of triangles, the th
 (Books I, III, and VI of {cite}`EuclidFitzpatrick2008`). Ptolemy's theorem is in the *Almagest*, where it serves to compute chords (Book I, Chapter IX of {cite}`Ptolemy1813`). The line through the circumcentre, the centroid, and the orthocentre
 is in a paper of Euler {cite:p}`Euler1767`, and the nine-point circle in a paper of Brianchon and Poncelet {cite:p}`BrianchonPoncelet1821`. The pages on Euclidean geometry
 use vectors, so most of their theorems hold in any dimension.
+
+The cross-ratio, projective pencils, conics, and polarities of real projective geometry are treated in books of Möbius {cite:p}`Moebius1827`, Steiner
+{cite:p}`Steiner1832`, Chasles {cite:p}`Chasles1837`, and von Staudt {cite:p}`Staudt1847`. The pages on projective geometry start from a vector space over a
+field, as the book of Gruenberg and Weir {cite:p}`GruenbergWeir1977` does.
 
 Hyperbolic geometry arose from the question whether the parallel postulate follows from the other axioms of Euclid. After
 attempts by Wallis, Saccheri, and Lambert, among others, to prove it, Gauss, János Bolyai, and Lobachevsky developed a geometry in

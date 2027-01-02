@@ -470,7 +470,7 @@ it is a null line.
 :::{prf:example} Polarities over small fields
 :label: ex-polarities-over-small-fields
 
-1. Over the field $\mathbb{F}_3$ the symmetric form
+1. Over $\mathbb{F}_3$ the symmetric form
 
    $$
    B(x,y)=x_0y_0+x_1y_1+x_2y_2
