@@ -587,17 +587,17 @@ two cocycles are not isomorphic when $p\equiv3\pmod4$.
 
 % history
 
-The first factors that are not isomorphic to their opposites were found by Connes in 1975, of
-type III {cite:p}`Connes1975AntiIsomorphic` and of type II$_1$ {cite:p}`Connes1975TypeII`. For
-C*-algebras Phillips mentions early examples of type I due to Raeburn and to Green (p. 2997 of
-{cite}`Phillips2004`), and gave others in 2001 {cite:p}`Phillips2001`. In 2004 Phillips obtained
-the first simple separable example, by taking a separable subalgebra of a factor of Connes
-(Theorem 3.2 and Remark 4.2 of {cite}`Phillips2004`). Phillips and Viola found an exact one in
-2013 (Proposition 5.5 and Theorem 5.6 of {cite}`PhillipsViola2013`), and asked whether a simple
-separable nuclear C*-algebra can fail to be isomorphic to its opposite (Question 8.3 of
+In 1975 Connes found factors that are not isomorphic to their opposites, of type III
+{cite:p}`Connes1975AntiIsomorphic` and of type II$_1$ (Corollary 7, p. 14 of
+{cite}`Connes1975TypeII`). For C*-algebras Phillips mentions early examples of type I due to Raeburn
+and to Green (p. 2997 of {cite}`Phillips2004`), and gave others in 2001 {cite:p}`Phillips2001`. In
+2004 Phillips obtained a simple separable example, by taking a separable subalgebra of this factor
+of type II$_1$ (Theorem 3.2 and Remark 4.2 of {cite}`Phillips2004`). Phillips and Viola found an
+exact one in 2013 (Proposition 5.5 and Theorem 5.6 of {cite}`PhillipsViola2013`), and asked whether
+a simple separable nuclear C*-algebra can fail to be isomorphic to its opposite (Question 8.3 of
 {cite}`PhillipsViola2013`). The nuclear algebras with an action of the circle in
-{prf:ref}`thm-separable-not-self-opposite` are of Dadarlat, Hirshberg, and Phillips (Lemma 1.1
-and Theorem 3.1 of {cite}`DadarlatHirshbergPhillips2018`). Buss and Sims showed in 2021 that the
+{prf:ref}`thm-separable-not-self-opposite` are of Dadarlat, Hirshberg, and Phillips (Lemma 1.1 and
+Theorem 3.1 of {cite}`DadarlatHirshbergPhillips2018`). Buss and Sims showed in 2021 that the
 C*-algebras of groupoids are isomorphic to their opposites, and described the opposites of the
 algebras of Fell bundles (Theorems 2.1 and 3.1, and Remark 3.2 of {cite}`BussSims2021`).
 

@@ -79649,6 +79649,14 @@
    "start": 176,
    "kind": "theorem"
   },
+  "ZFSet.model_zfc": {
+   "file": "TauCeti/ModelTheory/SetTheory/ZFSet.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.ZFSet",
+   "line": 94,
+   "end": 112,
+   "start": 93,
+   "kind": "instance"
+  },
   "ZFSet.realize_isOrdinalFormula": {
    "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
    "module": "TauCeti.ModelTheory.SetTheory.Ordinal",

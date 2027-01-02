@@ -1079,6 +1079,7 @@ $\widehat G$ is torsion-free, it needs only Theorem~\ref{thm:sidon-sets-torsion-
 
 \begin{corollary}[Unions of Sidon sets]\label{cor:union-of-sidon-sets}
 \uses{def:sidon-set-harmonic-analysis}
+\earliest{\cite[Theorem and Corollary, pp.~162--163]{Drury1970} (the deduction of the corollary from the theorem is left to the reader)}
 \origin{\cite[Corollary~6.3.3, p.~102, and Remark~7.2.3, p.~118]{GrahamHare2013}}
 Let $G$ be a compact Hausdorff abelian group, and let $E_1,E_2\subseteq\widehat G$ be Sidon sets. Then $E_1\cup E_2$ is a Sidon set.
 \end{corollary}
@@ -1114,8 +1115,14 @@ Lemma~\ref{lem:sidon-exponential-moment} is an estimate of the same kind for exp
 Corollary~\ref{cor:sidon-sets-in-progressions} is a consequence that Graham and Hare derive from the bound for the $L^p$ norms
 \cite[Corollary~6.3.13, p.~106]{GrahamHare2013}. Hartman and Ryll-Nardzewski introduced the interpolation sets of
 Definition~\ref{def:interpolation-set} in 1964 \cite{HartmanRyllNardzewski1964}, as sets on which every bounded function extends to an
-almost periodic function \cite[pp.~49--50]{GrahamHare2013}. Drury proved in 1970 that the union of two Sidon sets is a Sidon set
-\cite{Drury1970}, with a method that uses Riesz products \cite[pp.~102 and~112]{GrahamHare2013}.
+almost periodic function \cite[pp.~49--50]{GrahamHare2013}. Drury proved in 1970 that the union of two Sidon sets is a Sidon set, with a
+constant that depends only on the constants of the two sets \cite[Corollary, p.~162]{Drury1970}. He deduced this from a theorem on a single
+Sidon set $E$ of characters of a compact abelian group $G$. It says that for every $\varepsilon$ with $0<\varepsilon\leq1$ there is a
+regular complex Borel measure $\mu$ on $G$ such that $\widehat\mu=1$ on $E$, $|\widehat\mu|\leq\varepsilon$ outside of $E$, and
+$\|\mu\|\leq4C(E)^4/\varepsilon$. The proof takes an average of convolutions with Riesz products \cite[Theorem, pp.~162--163]{Drury1970}.
+Drury adds that the corollary was already known in certain cases, and refers to the note of Malliavin-Brameret and Malliavin of 1967
+\cite[p.~162 and note~3, p.~163]{Drury1970}, \cite{MalliavinBrameretMalliavin1967}. Graham and Hare report that his proof was the first one
+of the union theorem \cite[pp.~102 and~112]{GrahamHare2013}.
 
 Pisier announced in 1983 that a set of characters that does not contain $1$ is a Sidon set if and only if each of its finite subsets has a
 quasi-independent subset of proportional size \cite[Theorem~2, p.~89]{Pisier1983}. Bourgain gave another proof in 1985, and added the

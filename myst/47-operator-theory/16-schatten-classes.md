@@ -303,13 +303,27 @@ also called Schatten–von Neumann classes, are named after Schatten, who worked
 (1.21, p. 447 of {cite}`DiestelJarchowPietsch2001`). Weidmann treats the classes for all $p>0$ and
 for operators between two Hilbert spaces (Section 7.1 of {cite}`Weidmann1980`).
 
-Dixmier constructed his trace in a note of 1966. It answers in the negative the question whether
-the algebra of all operators on a Hilbert space has a unique non-trivial trace. The trace became
-important through the work of Connes, who related it to the residues of zeta functions and used it
-as an integral in non-commutative geometry (Section 1 of {cite}`CareySukochev2006`). Dixmier
-assumed that $\omega$ is also invariant under translations. Carey and Sukochev work, as this page
-does, with invariance under dilations alone, and they prove the additivity and the trace property
-in this way (Section 5.1 of {cite}`CareySukochev2006`).
+Dixmier constructed his trace in a note of 1966. There a trace is a positive, additive, homogeneous,
+and unitarily invariant function on the positive operators, with values in $[0,\infty]$. The normal
+traces are the multiples of the usual one. The note answers in the negative an old question, whether
+every trace is a multiple of the usual one on the set of the operators at which it is finite (p.
+1107 of {cite}`Dixmier1966`). Dixmier takes an increasing sequence of positive numbers $a_n$ that
+tends to $\infty$, such that the increments decrease and $a_{2n}/a_n$ tends to $1$, and the positive
+compact operators $T$ on a separable Hilbert space for which the quotients $\|T\|_{(n)}/a_n$ are
+bounded. The trace of $T$ is a generalised limit of these quotients. Apart from the properties of a
+generalised limit he uses only that the limit does not change when every term of a sequence is
+repeated twice, and his proof of the additivity is the one given here (pp. 1107–1108 of
+{cite}`Dixmier1966`). The quotients by the logarithm were suggested to him by Aronszajn (note 3, p.
+1108 of {cite}`Dixmier1966`). The trace became important through the work of Connes, who related it
+to the residues of zeta functions and used it as an integral in non-commutative geometry (Section 1
+of {cite}`CareySukochev2006`).
+
+Dixmier obtained his generalised limit from a mean for the bounded functions on the real line that
+is invariant under all maps $x\mapsto ax+b$ with $a\neq0$ (p. 1107 of {cite}`Dixmier1966`). Carey
+and Sukochev write that he assumed invariance under dilations and translations; in the note this
+is a property of the mean. They work, as this page does, with invariance under dilations alone, and
+they prove the additivity and the trace property in this way (Section 5.1 of
+{cite}`CareySukochev2006`).
 
 % formalisation-note
 

@@ -88,8 +88,8 @@ theorems of Burnside, Frobenius, and Schur on matrix representations of groups.
 
 The algebras of type I that are not factors were studied around 1950, and in several ways. Von
 Neumann's reduction theory describes them as direct integrals of factors, when the Hilbert space
-is separable {cite:p}`vonNeumann1949`. Segal treated them in 1951 as matrix algebras over
-commutative algebras, without this restriction, in the paper on multiplicity theory
+is separable ({cite}`vonNeumann1949`; see p. 460 of {cite}`Kaplansky1952`). Segal treated them in
+1951 as matrix algebras over commutative algebras, without this restriction, in the paper on multiplicity theory
 {cite:p}`Segal1951Decompositions`. In the same year Dixmier gave another account, in a paper on
 reduction {cite:p}`Dixmier1951Reduction`. Abelian projections, on which the present proofs rest,
 come from Dixmier's paper of 1949 ({cite}`Dixmier1949`; 5.5.14 of {cite}`Pedersen2018`).
