@@ -360,7 +360,7 @@ When the first $m$ columns of the remaining matrix are exchanged with the last $
 (3) If $\det H_n\ne0$, then $\det E\ne0$. So $E$ is positive definite, negative definite, or indefinite by {prf:ref}`lem-quadratic-form-and-eigenvalues`.
 :::
 
-For two variables and one constraint $g=0$ there is only one determinant. Let $a$ be a point with $g(a)=0$, $\nabla g(a)\ne0$, and $\nabla f(a)=\lambda\nabla g(a)$. With $L=f-\lambda g$ the determinant is
+For two variables and one constraint $g=0$ there is only one determinant. Let $f$ and $g$ be of class $C^2$, and let $a$ be a point with $g(a)=0$, $\nabla g(a)\ne0$, and $\nabla f(a)=\lambda\nabla g(a)$. With $L=f-\lambda g$ the determinant is
 $$
 D=\det\begin{pmatrix}0&\partial_1g&\partial_2g\\\partial_1g&\partial_1^2L&\partial_1\partial_2L\\\partial_2g&\partial_1\partial_2L&\partial_2^2L\end{pmatrix},
 $$
