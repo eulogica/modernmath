@@ -22581,6 +22581,7 @@ J126 ex:homeomorphism-without-approximate-diagram
 H7D5 sec:almost-transitive-spaces-of-continuous-functions
 H7D6 sec:transitive-norms
 H7D7 def:almost-transitive-norm
+H7D8 thm:isometric-sharp-convexity
 W03T sec:convex-cones
 W03U sec:convex-cones-generated-by-sets
 W03V def:convex-cone
