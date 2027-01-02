@@ -43,7 +43,9 @@
       [integral](26-real-functions/11-integrals-over-intervals) between two points of the line
       has a sign, and it is a function of its end points; an
       [improper integral](26-real-functions/12-improper-integrals) is a limit of integrals
-      over smaller intervals.
+      over smaller intervals. In the
+      [Riemann–Stieltjes integral](26-real-functions/19-riemann-stieltjes-integral) the lengths
+      of the intervals are replaced by the increments of a second function.
   start:
     - heading: The real line and derivatives
       entries:
@@ -67,6 +69,9 @@
         - entry: 26-real-functions/12-improper-integrals
           text: Improper integrals
           about: Integrals as limits.
+        - entry: 26-real-functions/19-riemann-stieltjes-integral
+          text: The Riemann–Stieltjes integral
+          about: Integrals with respect to a function of bounded variation.
         - entry: 26-real-functions/08-functions-of-bounded-variation
           text: Functions of bounded variation
           about: The total distance that a value covers.

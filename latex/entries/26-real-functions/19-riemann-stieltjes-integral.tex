@@ -1,0 +1,524 @@
+\section{The Riemann--Stieltjes integral}\label{sec:riemann-stieltjes-integral}
+
+In the sums of a Riemann integral the values of a function $f$ are multiplied by the lengths of small intervals. If instead they are
+multiplied by the increments of a second function $g$ over these intervals, then the limit is the integral of $f$ with respect to $g$, which
+is denoted by $\int f\,dg$. The function $g$ may describe a distribution of mass along a line, with point masses at its jumps, or the
+movement of a quantity in time, as in the integrals of the theory of stochastic processes. The integral exists for every continuous $f$ if
+$g$ is of bounded variation, and only then. For functions of bounded variation it obeys the rules of the differential calculus, and the
+chain rule holds in the form $dF(g)=F'(g)\,dg$ if $g$ is continuous. If $g$ has jumps, then every jump contributes a correction.
+
+This page contains, as its main results, the existence of the integral for continuous $f$ and $g$ of bounded variation
+(Theorem~\ref{thm:existence-of-the-riemann-stieltjes-integral}) and the converse
+(Proposition~\ref{prop:integrators-for-all-continuous-functions}); integration by parts
+(Theorem~\ref{thm:integration-by-parts-for-riemann-stieltjes-integrals}); the comparison with the integral with respect to a measure
+(Theorem~\ref{thm:riemann-stieltjes-and-lebesgue-stieltjes-integrals}); and the chain rule for continuous functions of bounded variation
+and for functions with jumps (Theorems~\ref{thm:chain-rule-for-continuous-functions-of-bounded-variation}
+and~\ref{thm:chain-rule-for-functions-of-bounded-variation-with-jumps}).
+
+It also contains the definition (Definition~\ref{def:riemann-stieltjes-integral}) with first examples
+(Example~\ref{ex:first-riemann-stieltjes-integrals}); rules (Proposition~\ref{prop:rules-for-riemann-stieltjes-integrals}); functions with
+common discontinuities (Proposition~\ref{prop:common-discontinuities-and-riemann-stieltjes-integrals}); absolutely continuous integrators
+(Proposition~\ref{prop:riemann-stieltjes-integral-for-absolutely-continuous-integrators}); the integral as a function of its upper limit
+(Proposition~\ref{prop:indefinite-riemann-stieltjes-integral}); sums of products of increments
+(Proposition~\ref{prop:sums-of-products-of-increments}); a lemma on differentiable functions
+(Lemma~\ref{lem:uniform-linear-approximation-on-compact-sets}); a linear equation for the exponential function
+(Example~\ref{ex:exponential-of-a-function-of-bounded-variation}); and squares of functions with jumps
+(Example~\ref{ex:square-of-a-function-with-jumps}).
+
+\paragraph{Conventions.} Let $a<b$ be real numbers. Functions are real-valued, if nothing else is said. A \emph{partition} $\pi$ of $[a,b]$
+is a finite sequence $a=t_0<t_1<\dots<t_n=b$, and its \emph{mesh} is $|\pi|=\max_i(t_i-t_{i-1})$. \emph{Tags} for $\pi$ are points
+$\xi_i\in[t_{i-1},t_i]$, $i=1,\dots,n$, and $(\pi,\xi)$ is a \emph{tagged partition}. For a function $f$ on $[a,b]$ and $\delta\geq0$ let
+$w_f(\delta)$ be the supremum of the numbers $|f(s)-f(t)|$ with $|s-t|\leq\delta$. If $f$ is continuous, then $w_f(\delta)\to0$ for
+$\delta\to0$, because $f$ is uniformly continuous (Theorem~\ref{thm:heine-cantor}). $V(g;S)$ is the variation of $g$ on a set $S$
+(Definition~\ref{def:variation-of-a-function}), and $V(g)=V(g;[a,b])$. One-sided limits are written $g(t-)$ and $g(t+)$, with
+$g(a-)=g(a)$ and $g(b+)=g(b)$, and $\Delta g(t)=g(t)-g(t-)$. The norm of $\mathbb{R}^d$ is the Euclidean norm $|\cdot|$, and $x\cdot y$ is
+the scalar product. $\lambda$ is Lebesgue measure.
+
+\subsection{Sums and integrals}\label{sec:rsi-sums}
+
+\begin{definition}[Riemann--Stieltjes integral]\label{def:riemann-stieltjes-integral}
+\earliest{\cite[No.~38, p.~J.71]{Stieltjes1894} (for continuous $f$ and nondecreasing $g$)}
+\origin{\cite[Section~49, p.~105]{RieszNagy1990}; \cite[Section~1.1, pp.~5--6]{Conway2012}; \cite[Section~9.1, p.~154]{Pascucci2024}}
+\othermeaning{\cite[Definition~7.1, p.~141]{Apostol1974} (the limit is taken along refinements of partitions, and not for the mesh tending
+  to $0$; every integral of this page is also an integral in that sense, but not conversely)}
+Let $f$ and $g$ be functions on $[a,b]$.
+\begin{enumerate}
+\item The \emph{Riemann--Stieltjes sum} of $f$ with respect to $g$ for a tagged partition $(\pi,\xi)$ of $[a,b]$ is
+  \[
+  S(f,g;\pi,\xi)=\sum_{i=1}^nf(\xi_i)\bigl(g(t_i)-g(t_{i-1})\bigr).
+  \]
+\item The function $f$ is \emph{Riemann--Stieltjes integrable} with respect to $g$ if there is a real number $I$ with the following
+  property: for every $\varepsilon>0$ there is $\delta>0$ such that $|S(f,g;\pi,\xi)-I|<\varepsilon$ for all tagged partitions $(\pi,\xi)$
+  of $[a,b]$ with $|\pi|<\delta$. Then $I$ is unique. It is the \emph{Riemann--Stieltjes integral} of the \emph{integrand} $f$ with respect
+  to the \emph{integrator} $g$, and it is denoted by
+  \[
+  \int_a^bf\,dg=\int_a^bf(t)\,dg(t).
+  \]
+\end{enumerate}
+We also say that the integral $\int_a^bf\,dg$ exists. We let $\int_a^af\,dg=0$. For functions $f=(f_1,\dots,f_d)$ and $g=(g_1,\dots,g_d)$
+with values in $\mathbb{R}^d$ let $\int_a^bf\cdot dg=\sum_{i=1}^d\int_a^bf_i\,dg_i$, if these integrals exist.
+\end{definition}
+
+For $g(t)=t$ this is the Riemann integral. By Cauchy's criterion, the integral exists if and only if for every $\varepsilon>0$ there is
+$\delta>0$ such that any two sums for tagged partitions with a mesh smaller than $\delta$ differ by less than $\varepsilon$.
+
+\begin{example}[First integrals]\label{ex:first-riemann-stieltjes-integrals}
+\uses{def:riemann-stieltjes-integral}
+\begin{enumerate}
+\item If $f$ has the constant value $k$, then every sum is $k(g(b)-g(a))$, and so is $\int_a^bf\,dg$, for every function $g$.
+\item We compute $\int_0^1t\,d(t^2)=\frac23$ from the definition. Let $0\leq s<t\leq1$ and $s\leq\xi\leq t$. The numbers $\xi(t+s)$ and
+  $\frac23(t^2+ts+s^2)$ both lie between $2s^2$ and $2t^2$, so they differ by at most $2(t^2-s^2)\leq4(t-s)$. We multiply by $t-s$ and get
+  \[
+  \bigl|\xi(t^2-s^2)-\tfrac23(t^3-s^3)\bigr|\leq4(t-s)^2.
+  \]
+  For a tagged partition of $[0,1]$ we add these inequalities for the intervals. Since $\sum_i(t_i^3-t_{i-1}^3)=1$, the sum for $f(t)=t$
+  and $g(t)=t^2$ differs from $\frac23$ by at most $4\sum_i(t_i-t_{i-1})^2\leq4|\pi|$.
+\item Let $a<c<b$, and let $g$ have the value $\alpha$ on $[a,c)$, the value $\beta$ on $(c,b]$, and any value $\gamma$ at $c$. If $f$ is
+  continuous at $c$, then
+  \[
+  \int_a^bf\,dg=f(c)(\beta-\alpha).
+  \]
+  Indeed, if $c$ is not a point of the partition, then the sum is $f(\xi_i)(\beta-\alpha)$ with a tag $\xi_i$ of an interval that contains
+  $c$. If $c=t_i$, then it is $f(\xi_i)(\gamma-\alpha)+f(\xi_{i+1})(\beta-\gamma)$. In both cases the tags have at most the distance $|\pi|$
+  from $c$. So a jump of $g$ is a point mass, and the value of $g$ at the jump does not matter. At the left endpoint it does: if
+  $g(a)=\gamma$ and $g=\beta$ on $(a,b]$, and if $f$ is continuous at $a$, then $\int_a^bf\,dg=f(a)(\beta-\gamma)$.
+\end{enumerate}
+\end{example}
+
+\begin{proposition}[Rules for the integral]\label{prop:rules-for-riemann-stieltjes-integrals}
+\uses{def:riemann-stieltjes-integral, def:variation-of-a-function}
+\origin{\cite[Theorems~7.2 to~7.4, pp.~142--143]{Apostol1974} (items (1) and (2), for the limit along refinements);
+  \cite[Section~50, p.~106]{RieszNagy1990} (item (3))}
+Let $f$, $\tilde f$, $g$, and $\tilde g$ be functions on $[a,b]$, and let $\alpha,\beta\in\mathbb{R}$.
+\begin{enumerate}
+\item If $\int_a^bf\,dg$ and $\int_a^b\tilde f\,dg$ exist, then $\int_a^b(\alpha f+\beta\tilde f)\,dg$ exists and is
+  $\alpha\int_a^bf\,dg+\beta\int_a^b\tilde f\,dg$. If $\int_a^bf\,dg$ and $\int_a^bf\,d\tilde g$ exist, then
+  $\int_a^bf\,d(\alpha g+\beta\tilde g)$ exists and is $\alpha\int_a^bf\,dg+\beta\int_a^bf\,d\tilde g$.
+\item Let $a<c<b$. If $\int_a^bf\,dg$ exists, then $\int_a^cf\,dg$ and $\int_c^bf\,dg$ exist, and
+  \[
+  \int_a^bf\,dg=\int_a^cf\,dg+\int_c^bf\,dg.
+  \]
+\item If $\int_a^bf\,dg$ exists, $f$ is bounded, and $g$ is of bounded variation, then
+  $\bigl|\int_a^bf\,dg\bigr|\leq\sup_{[a,b]}|f|\cdot V(g)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The sums satisfy the formulas in (1), and $|S(f,g;\pi,\xi)|\leq\sup|f|\sum_i|g(t_i)-g(t_{i-1})|\leq\sup|f|\cdot V(g)$. This gives (1)
+and~(3).
+
+(2) Let $\varepsilon>0$, and let $\delta>0$ be such that the sums for two tagged partitions of $[a,b]$ with a mesh smaller than $\delta$
+differ by less than $\varepsilon$. We fix a tagged partition $\rho$ of $[c,b]$ with a mesh smaller than $\delta$. Two tagged partitions of
+$[a,c]$ with a mesh smaller than $\delta$ become tagged partitions of $[a,b]$ if we join $\rho$ to each of them, and this adds the same
+number to both sums. So the sums for the two partitions of $[a,c]$ differ by less than $\varepsilon$, and $\int_a^cf\,dg$ exists by Cauchy's
+criterion. The same argument shows that $\int_c^bf\,dg$ exists. The formula follows if we join partitions of $[a,c]$ and $[c,b]$ whose meshes
+tend to $0$.
+\end{proof}
+
+\begin{proposition}[Common discontinuities]\label{prop:common-discontinuities-and-riemann-stieltjes-integrals}
+\uses{def:riemann-stieltjes-integral, prop:rules-for-riemann-stieltjes-integrals}
+\otherhypotheses{\cite[Theorem~7.29, p.~160]{Apostol1974} (for the limit along refinements and nondecreasing $g$: no common discontinuity from
+  the same side)}
+Let $f$ and $g$ be functions on $[a,b]$.
+\begin{enumerate}
+\item If $\int_a^bf\,dg$ exists, then there is no point of $[a,b]$ at which both $f$ and $g$ are discontinuous.
+\item The converse of Proposition~\ref{prop:rules-for-riemann-stieltjes-integrals}(2) fails. Let $a<c<b$, let $f=1_{(c,b]}$, and let
+  $g=1_{[c,b]}$. Then $\int_a^cf\,dg=0$ and $\int_c^bf\,dg=0$, but $\int_a^bf\,dg$ does not exist.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{ex:first-riemann-stieltjes-integrals}
+(1) Let $f$ and $g$ be discontinuous at $c\in[a,b]$. Then there is $\eta>0$ such that every neighbourhood of $c$ contains a point $u$ with
+$|g(u)-g(c)|\geq\eta$ and a point $x$ with $|f(x)-f(c)|\geq\eta$. Let $\delta>0$. We choose such a point $u$ with $|u-c|<\delta/2$, and then
+such a point $x$ that is closer to $c$ than $u$. We claim that there is an interval $[s,t]\subseteq[a,b]$ that contains $c$ and $x$ and
+satisfies $t-s<\delta$ and $|g(t)-g(s)|\geq\eta/2$. If $u$ and $x$ lie on the same side of $c$, we take the interval with the endpoints $c$
+and $u$. If they lie on different sides, then the increments of $g$ over the intervals with the endpoints $x,c$ and $x,u$ differ by
+$\pm(g(u)-g(c))$, so one of them has an absolute value of at least $\eta/2$, and we take this interval.
+
+We complete $s,t$ to a partition of $[a,b]$ with a mesh smaller than $\delta$, and choose tags in the other intervals. The sums with the tags
+$c$ and $x$ in the interval $[s,t]$ differ by $|f(x)-f(c)||g(t)-g(s)|\geq\eta^2/2$. Since $\delta$ was arbitrary, the integral does not
+exist.
+
+(2) On $[a,c]$ the function $f$ is $0$, and on $[c,b]$ the function $g$ is constant, so all sums for these intervals are $0$. Both functions
+are discontinuous at $c$, so the integral over $[a,b]$ does not exist by (1).
+\end{proof}
+
+If the limit is taken along refinements, then the integral in (2) exists and is $0$: as soon as $c$ is a point of the partition, the sum is
+$0$.
+
+\subsection{Existence}\label{sec:rsi-existence}
+
+\begin{theorem}[Existence of the Riemann--Stieltjes integral]\label{thm:existence-of-the-riemann-stieltjes-integral}
+\uses{def:riemann-stieltjes-integral, def:variation-of-a-function}
+\origin{\cite[Theorem~1.1.8, pp.~6--7]{Conway2012}; \cite[Proposition~9.1.3, p.~154]{Pascucci2024}}
+\otherhypotheses{\cite[Theorem~7.27, p.~159]{Apostol1974} (for the limit along refinements)}
+Let $f$ be continuous on $[a,b]$, and let $g$ be of bounded variation on $[a,b]$. Then $\int_a^bf\,dg$ exists. For every tagged partition
+$(\pi,\xi)$ of $[a,b]$
+\[
+\Bigl|S(f,g;\pi,\xi)-\int_a^bf\,dg\Bigr|\leq w_f(|\pi|)\,V(g).
+\]
+\end{theorem}
+
+\begin{proof}
+\uses{prop:rules-for-the-variation-of-functions, thm:heine-cantor}
+Let $(\pi,\xi)$ be a tagged partition with the points $t_0<\dots<t_n$, and let $(\pi',\xi')$ be a tagged partition such that every point of
+$\pi$ is a point of $\pi'$. Let $J$ be an interval of $\pi'$ that is contained in $[t_{i-1},t_i]$, with the tag $\xi'_J$ and the increment
+$\Delta_Jg$ of $g$. The increment of $g$ over $[t_{i-1},t_i]$ is the sum of these $\Delta_Jg$. The points $\xi_i$ and $\xi'_J$ lie in
+$[t_{i-1},t_i]$, so that
+\[
+|S(f,g;\pi,\xi)-S(f,g;\pi',\xi')|=\Bigl|\sum_i\sum_{J\subseteq[t_{i-1},t_i]}(f(\xi_i)-f(\xi'_J))\,\Delta_Jg\Bigr|
+\leq w_f(|\pi|)\sum_J|\Delta_Jg|\leq w_f(|\pi|)\,V(g).
+\]
+If $(\pi_1,\xi_1)$ and $(\pi_2,\xi_2)$ are any tagged partitions with a mesh of at most $\delta$, we compare both with a tagged partition
+whose points are those of $\pi_1$ and $\pi_2$. So their sums differ by at most $2w_f(\delta)V(g)$, which tends to $0$ for $\delta\to0$. Hence
+the integral exists. The estimate follows if $(\pi',\xi')$ runs through tagged partitions that contain the points of $\pi$ and whose meshes
+tend to $0$.
+\end{proof}
+
+\begin{proposition}[Integrators for all continuous functions]\label{prop:integrators-for-all-continuous-functions}
+\uses{def:riemann-stieltjes-integral, def:variation-of-a-function}
+Let $g$ be a function on $[a,b]$ such that $\int_a^bf\,dg$ exists for every continuous function $f$ on $[a,b]$. Then $g$ is of bounded
+variation.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:uniform-boundedness}
+Suppose that $V(g)=\infty$. For $n\geq1$ there is a partition $\pi_n$ with $|\pi_n|\leq1/n$ for which the sum $v_n$ of the numbers
+$|g(t_i)-g(t_{i-1})|$ is at least $n$, because this sum does not decrease if points are added to a partition. Let the tags $\xi_i$ for
+$\pi_n$ be the midpoints of the intervals. The map $L_n(f)=S(f,g;\pi_n,\xi)$ is a linear functional on the Banach space of the continuous
+functions on $[a,b]$ with the supremum norm, and $|L_n(f)|\leq v_n\|f\|$. Since the tags are distinct, there is a continuous function $f$ with
+$\|f\|\leq1$ such that $f(\xi_i)$ is the sign of $g(t_i)-g(t_{i-1})$ for every $i$, and so $\|L_n\|=v_n\geq n$. But $L_n(f)$ converges to
+$\int_a^bf\,dg$ for every continuous $f$. This contradicts Theorem~\ref{thm:uniform-boundedness}.
+\end{proof}
+
+Almost every path of a Brownian motion is of unbounded variation on every interval of positive length
+(Theorem~\ref{thm:quadratic-variation-of-brownian-motion}). So there is no integral with respect to such a path that is a limit of sums for
+all continuous integrands. This is the reason for which stochastic integrals are limits in the mean or in probability, and not for single
+paths.
+
+\subsection{Calculation}\label{sec:rsi-calculation}
+
+\begin{theorem}[Integration by parts]\label{thm:integration-by-parts-for-riemann-stieltjes-integrals}
+\uses{def:riemann-stieltjes-integral}
+\earliest{\cite[No.~38, p.~J.72]{Stieltjes1894} (for continuous $f$ and nondecreasing $g$)}
+\origin{\cite[Section~54, pp.~118--119]{RieszNagy1990}}
+\otherhypotheses{\cite[Theorem~7.6, p.~144]{Apostol1974} (for the limit along refinements)}
+Let $f$ and $g$ be functions on $[a,b]$ such that $\int_a^bf\,dg$ exists. Then $\int_a^bg\,df$ exists, and
+\[
+\int_a^bf\,dg+\int_a^bg\,df=f(b)g(b)-f(a)g(a).
+\]
+In particular $\int_a^bg\,df$ exists if $f$ is continuous and $g$ is of bounded variation.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:existence-of-the-riemann-stieltjes-integral}
+Let $(\pi,\xi)$ be a tagged partition of $[a,b]$ with the points $t_0<\dots<t_n$, and let $\xi_0=a$ and $\xi_{n+1}=b$. Then
+\[
+\sum_{i=1}^ng(\xi_i)\bigl(f(t_i)-f(t_{i-1})\bigr)+\sum_{i=0}^nf(t_i)\bigl(g(\xi_{i+1})-g(\xi_i)\bigr)=f(b)g(b)-f(a)g(a).
+\]
+Indeed, the terms $f(t_i)g(\xi_i)$ with $1\leq i\leq n$ cancel, and so do the terms $f(t_{i-1})g(\xi_i)$ with $1\leq i\leq n$, and there
+remain $f(t_n)g(\xi_{n+1})$ and $-f(t_0)g(\xi_0)$. We have $a=\xi_0\leq\xi_1\leq\dots\leq\xi_{n+1}=b$ and $t_i\in[\xi_i,\xi_{i+1}]$ for
+$0\leq i\leq n$. If we leave out the intervals of the length $0$, which contribute nothing, then the second sum is a Riemann--Stieltjes sum
+of $f$ with respect to $g$. The mesh of this partition is at most $2|\pi|$. So for $|\pi|\to0$ the second sum converges to $\int_a^bf\,dg$,
+and the first sum converges to $f(b)g(b)-f(a)g(a)-\int_a^bf\,dg$. The last statement follows from
+Theorem~\ref{thm:existence-of-the-riemann-stieltjes-integral}.
+\end{proof}
+
+\begin{proposition}[Absolutely continuous integrators]\label{prop:riemann-stieltjes-integral-for-absolutely-continuous-integrators}
+\uses{def:riemann-stieltjes-integral, def:absolutely-continuous-function}
+\origin{\cite[Theorem~1.1.11, pp.~7--8]{Conway2012} (for continuously differentiable $g$); \cite[Theorem~7.8, pp.~145--146]{Apostol1974}
+  (for continuously differentiable $g$ and the limit along refinements)}
+Let $g$ be absolutely continuous on $[a,b]$, and let $h$ be the integrable function on $[a,b]$ with
+$g(x)=g(a)+\int_{[a,x]}h\,d\lambda$ for all $x\in[a,b]$, which is unique up to equality almost everywhere. Then for every continuous
+function $f$ on $[a,b]$
+\[
+\int_a^bf\,dg=\int_{[a,b]}fh\,d\lambda.
+\]
+If $g$ is continuously differentiable, then $\int_a^bf\,dg=\int_a^bf(t)g'(t)\,dt$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:absolutely-continuous-functions-and-measures, thm:existence-of-the-riemann-stieltjes-integral,
+  thm:second-fundamental-theorem-of-calculus}
+By Theorem~\ref{thm:absolutely-continuous-functions-and-measures}(3) the function $h$ exists and is unique up to equality almost everywhere,
+and $g$ is of bounded variation. So $\int_a^bf\,dg$ exists. For a tagged partition of $[a,b]$
+\[
+\Bigl|S(f,g;\pi,\xi)-\int_{[a,b]}fh\,d\lambda\Bigr|=\Bigl|\sum_i\int_{[t_{i-1},t_i]}(f(\xi_i)-f)h\,d\lambda\Bigr|
+\leq w_f(|\pi|)\int_{[a,b]}|h|\,d\lambda.
+\]
+This tends to $0$ with $|\pi|$. If $g$ is continuously differentiable, then $h=g'$ has the required property, by
+Theorem~\ref{thm:second-fundamental-theorem-of-calculus}.
+\end{proof}
+
+A function $g$ of bounded variation on $[a,b]$ is extended to $\mathbb{R}$ by the value $g(a)$ on $(-\infty,a)$ and the value $g(b)$ on
+$(b,\infty)$. Let $\mu_g$ be the signed measure of the extension (Theorem~\ref{thm:measure-of-a-function-of-bounded-variation}). So
+$\mu_g((s,t])=g(t+)-g(s+)$ for $a\leq s\leq t\leq b$, and $\mu_g$ has the mass $g(a+)-g(a)$ at $a$ and no mass outside $[a,b]$. If $g$ is
+right-continuous on $[a,b)$, then $\mu_g((s,t])=g(t)-g(s)$, and $\mu_g(\{a\})=0$.
+
+\begin{theorem}[Comparison with the integral with respect to a measure]\label{thm:riemann-stieltjes-and-lebesgue-stieltjes-integrals}
+\uses{def:riemann-stieltjes-integral, thm:measure-of-a-function-of-bounded-variation}
+\origin{\cite[Section~56, pp.~122--123]{RieszNagy1990} (for item (2))}
+\otherhypotheses{\cite[Proposition~9.2.2, pp.~158--159]{Pascucci2024} (for continuous $g$)}
+Let $f$ be continuous on $[a,b]$, and let $g$ be of bounded variation on $[a,b]$.
+\begin{enumerate}
+\item We have
+  \[
+  \int_a^bf\,dg=\int_{[a,b]}f\,d\mu_g=f(a)\bigl(g(a+)-g(a)\bigr)+\int_{(a,b]}f\,d\mu_g.
+  \]
+  If $g$ is right-continuous at $a$, then $\int_a^bf\,dg=\int_{(a,b]}f\,d\mu_g$.
+\item Let $\tilde g$ be of bounded variation on $[a,b]$ with $\tilde g(a)=g(a)$ and $\tilde g(b)=g(b)$, and let $\tilde g(t)=g(t)$ for all
+  $t$ in a dense subset of $[a,b]$. Then $\int_a^bf\,d\tilde g=\int_a^bf\,dg$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:existence-of-the-riemann-stieltjes-integral, thm:limits-of-functions-of-bounded-variation}
+(1) The function $g$ has at most countably many discontinuities (Theorem~\ref{thm:limits-of-functions-of-bounded-variation}(3)). So for every
+$\delta>0$ there is a partition $\pi$ with $|\pi|<\delta$ such that $g$ is continuous at $t_1,\dots,t_{n-1}$. Then
+$g(t_i)-g(t_{i-1})=\mu_g((t_{i-1},t_i])$ for $2\leq i\leq n$, and $g(t_1)-g(a)=\mu_g([a,t_1])$. Let $f_\pi$ be the function with the value
+$f(t_i)$ on $(t_{i-1},t_i]$, and with the value $f(t_1)$ at $a$. With the tags $\xi_i=t_i$ we get
+\[
+S(f,g;\pi,\xi)=\int_{[a,b]}f_\pi\,d\mu_g,\qquad|f_\pi-f|\leq w_f(\delta).
+\]
+For $\delta\to0$ the left side converges to $\int_a^bf\,dg$, and the right side to $\int_{[a,b]}f\,d\mu_g$, because $|\mu_g|$ is a finite
+measure. The other formulas follow from $\mu_g(\{a\})=g(a+)-g(a)$.
+
+(2) The one-sided limits of $g$ and $\tilde g$ can be computed along the dense subset, so they coincide, and $\mu_{\tilde g}=\mu_g$.
+\end{proof}
+
+So the integral with respect to $\mu_g$ extends the Riemann--Stieltjes integral to all integrands that are integrable with respect to
+$|\mu_g|$, for example to all bounded Borel functions. With these integrals, integration by parts is
+Theorem~\ref{thm:integration-by-parts-bounded-variation}, which also holds if both functions have jumps at the same points.
+
+\begin{proposition}[The integral as a function of its upper limit]\label{prop:indefinite-riemann-stieltjes-integral}
+\uses{thm:existence-of-the-riemann-stieltjes-integral}
+\origin{\cite[Theorems~7.26 and~7.32, pp.~158--159 and~161--162]{Apostol1974} (items (1) and (3), and the continuity in item (2), for the
+  limit along refinements)}
+Let $f$ be continuous on $[a,b]$, let $g$ be of bounded variation on $[a,b]$, and let $h(t)=\int_a^tf\,dg$ for $t\in[a,b]$.
+\begin{enumerate}
+\item The function $h$ is of bounded variation, and $V(h;[s,t])\leq\max_{[s,t]}|f|\cdot V(g;[s,t])$ for $a\leq s\leq t\leq b$.
+\item For every $t\in[a,b]$ we have $h(t)-h(t-)=f(t)(g(t)-g(t-))$ and $h(t+)-h(t)=f(t)(g(t+)-g(t))$. So $h$ is continuous, or
+  right-continuous, at every point at which $g$ has this property.
+\item For every continuous function $k$ on $[a,b]$
+  \[
+  \int_a^bk\,dh=\int_a^bkf\,dg.
+  \]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:rules-for-riemann-stieltjes-integrals, prop:rules-for-the-variation-of-functions, thm:limits-of-functions-of-bounded-variation}
+For $s\leq t$ we have $h(t)-h(s)=\int_s^tf\,dg$ by Proposition~\ref{prop:rules-for-riemann-stieltjes-integrals}(2), and this is at most
+$\max_{[s,t]}|f|\cdot V(g;[s,t])$ in absolute value. We apply this to the intervals of a partition of $[s,t]$ and use that the variation is
+additive. This is (1).
+
+(2) Let $s<t$. The integral of the constant $f(t)$ with respect to $g$ over $[s,t]$ is $f(t)(g(t)-g(s))$. So
+\[
+|h(t)-h(s)-f(t)(g(t)-g(s))|=\Bigl|\int_s^t(f-f(t))\,dg\Bigr|\leq w_f(t-s)V(g).
+\]
+This tends to $0$ if $s$ increases to $t$, and the first formula follows. The second one follows in the same way from the integral over
+$[t,s]$ for $s>t$.
+
+(3) For a tagged partition of $[a,b]$ we have
+\[
+|S(k,h;\pi,\xi)-S(kf,g;\pi,\xi)|=\Bigl|\sum_ik(\xi_i)\int_{t_{i-1}}^{t_i}(f-f(\xi_i))\,dg\Bigr|\leq\max_{[a,b]}|k|\cdot w_f(|\pi|)\,V(g).
+\]
+For $|\pi|\to0$ the two sums converge to the two integrals.
+\end{proof}
+
+\subsection{The chain rule}\label{sec:rsi-chain-rule}
+
+\begin{proposition}[Sums of products of increments]\label{prop:sums-of-products-of-increments}
+\uses{def:variation-of-a-function}
+\origin{\cite[Proposition~9.3.4, pp.~161--162]{Pascucci2024} (for $f=g$)}
+Let $f$ be continuous on $[a,b]$, and let $g$ be of bounded variation on $[a,b]$. For every partition $\pi$ of $[a,b]$
+\[
+\sum_{i=1}^n|f(t_i)-f(t_{i-1})|\,|g(t_i)-g(t_{i-1})|\leq w_f(|\pi|)\,V(g).
+\]
+So these sums tend to $0$ for $|\pi|\to0$. In particular, if $g$ is continuous and of bounded variation, then
+$\sum_i(g(t_i)-g(t_{i-1}))^2$ tends to $0$ for $|\pi|\to0$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:heine-cantor}
+Every factor $|f(t_i)-f(t_{i-1})|$ is at most $w_f(|\pi|)$, and $\sum_i|g(t_i)-g(t_{i-1})|\leq V(g)$.
+\end{proof}
+
+The following lemma compares a differentiable function with its linear approximations, uniformly on a compact set. The gradient of a
+continuously differentiable function $F$ on an open subset of $\mathbb{R}^d$ is denoted by $\nabla F$, and its $i$-th partial derivative by
+$\partial_iF$.
+
+\begin{lemma}[Uniform linear approximation on compact sets]\label{lem:uniform-linear-approximation-on-compact-sets}
+\uses{def:differentiability-normed-spaces}
+Let $F\colon U\to\mathbb{R}$ be a continuously differentiable function on an open set $U\subseteq\mathbb{R}^d$, and let $K\subseteq U$ be
+compact.
+\begin{enumerate}
+\item For every $\varepsilon>0$ there is $\rho>0$ such that
+  \[
+  |F(y)-F(x)-\nabla F(x)\cdot(y-x)|\leq\varepsilon|y-x|\qquad\text{for all }x,y\in K\text{ with }|y-x|\leq\rho.
+  \]
+\item There is a number $L$ such that $|F(y)-F(x)|\leq L|y-x|$ for all $x,y\in K$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{thm:mean-value, thm:chain-rule-normed, thm:heine-cantor}
+We can suppose that $K$ is not empty. There is $r>0$ such that the set $K_r$ of the points whose distance from $K$ is at most $r$ is contained
+in $U$. It is compact. So $\nabla F$ is bounded on $K_r$, by a number $M$, and it is uniformly continuous on $K_r$. Let $x,y\in K$ with
+$|y-x|\leq r$. The segment from $x$ to $y$ lies in $K_r$. By the chain rule and the mean value theorem, applied to
+$\theta\mapsto F(x+\theta(y-x))$ on $[0,1]$, there is a point $z$ of the segment with $F(y)-F(x)=\nabla F(z)\cdot(y-x)$. Hence
+\[
+|F(y)-F(x)-\nabla F(x)\cdot(y-x)|\leq|\nabla F(z)-\nabla F(x)|\,|y-x|,\qquad|F(y)-F(x)|\leq M|y-x|.
+\]
+Since $|z-x|\leq|y-x|$, the uniform continuity gives (1). If $|y-x|>r$, then $|F(y)-F(x)|\leq(2/r)\max_K|F|\cdot|y-x|$. This and the
+second inequality give~(2).
+\end{proof}
+
+\begin{theorem}[Chain rule for continuous functions of bounded variation]\label{thm:chain-rule-for-continuous-functions-of-bounded-variation}
+\uses{def:riemann-stieltjes-integral, def:variation-of-a-function, def:differentiability-normed-spaces}
+\origin{\cite[Theorem~9.1.6, pp.~156--157]{Pascucci2024} (the deterministic It\^o formula)}
+Let $g=(g_1,\dots,g_d)\colon[a,b]\to\mathbb{R}^d$ be continuous, with components of bounded variation.
+\begin{enumerate}
+\item Let $F\colon U\to\mathbb{R}$ be continuously differentiable on an open set $U\subseteq\mathbb{R}^d$ that contains $g([a,b])$. Then
+  $F\circ g$ is of bounded variation, and
+  \[
+  F(g(b))-F(g(a))=\int_a^b\nabla F(g(t))\cdot dg(t)=\sum_{i=1}^d\int_a^b\partial_iF(g(t))\,dg_i(t).
+  \]
+\item Let $F$ be continuously differentiable on an open subset of $\mathbb{R}\times\mathbb{R}^d$ that contains the points $(t,g(t))$ for
+  $t\in[a,b]$. Let $\partial_tF$ be its derivative in the first variable, and let $\partial_iF$ be the derivative in the $i$-th of the other
+  variables. Then
+  \[
+  F(b,g(b))-F(a,g(a))=\int_a^b\partial_tF(t,g(t))\,dt+\sum_{i=1}^d\int_a^b\partial_iF(t,g(t))\,dg_i(t).
+  \]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{lem:uniform-linear-approximation-on-compact-sets, thm:existence-of-the-riemann-stieltjes-integral,
+  prop:rules-for-the-variation-of-functions}
+(1) The set $K=g([a,b])$ is compact, and $V=\sum_iV(g_i)$ is finite. The function $F$ is Lipschitz continuous on $K$ by
+Lemma~\ref{lem:uniform-linear-approximation-on-compact-sets}(2), so $F\circ g$ is of bounded variation. Let $\varepsilon>0$, and let $\rho$ be
+the number in part (1) of the lemma. Let $\pi$ be a partition whose mesh is so small that $|g(t_i)-g(t_{i-1})|\leq\rho$ for all $i$. Then
+\[
+\Bigl|F(g(b))-F(g(a))-\sum_i\nabla F(g(t_{i-1}))\cdot(g(t_i)-g(t_{i-1}))\Bigr|\leq\varepsilon\sum_i|g(t_i)-g(t_{i-1})|\leq\varepsilon V,
+\]
+because $F(g(b))-F(g(a))$ is the sum of the increments of $F\circ g$. The functions $t\mapsto\partial_jF(g(t))$ are continuous. So for
+$|\pi|\to0$ the sum converges to $\int_a^b\nabla F(g(t))\cdot dg(t)$, by Theorem~\ref{thm:existence-of-the-riemann-stieltjes-integral}. Since
+$\varepsilon$ was arbitrary, the formula follows.
+
+(2) This is (1) for the function $t\mapsto(t,g(t))$.
+\end{proof}
+
+For $F(x,y)=xy$ the theorem is integration by parts for two continuous functions of bounded variation. In the calculus with differentials the
+formula is written $dF(g)=\nabla F(g)\cdot dg$.
+
+\begin{example}[The exponential function]\label{ex:exponential-of-a-function-of-bounded-variation}
+\uses{thm:chain-rule-for-continuous-functions-of-bounded-variation, prop:indefinite-riemann-stieltjes-integral}
+Let $g$ be continuous and of bounded variation on $[a,b]$, and let $z_0\in\mathbb{R}$. Then $z(t)=z_0e^{g(t)-g(a)}$ is the only continuous
+function on $[a,b]$ with
+\[
+z(t)=z_0+\int_a^tz\,dg\qquad\text{for all }t\in[a,b].
+\]
+Indeed, $z$ has this property by Theorem~\ref{thm:chain-rule-for-continuous-functions-of-bounded-variation}(1) on the intervals $[a,t]$, with
+$F(x)=z_0e^{x-g(a)}$. Let $y$ be another continuous function with this property. By
+Proposition~\ref{prop:indefinite-riemann-stieltjes-integral} it is continuous and of bounded variation, and $\int_a^tk\,dy=\int_a^tky\,dg$
+for continuous $k$. The chain rule for $F(x,u)=xe^{-u}$ and the pair $(y,g)$ gives
+\[
+y(t)e^{-g(t)}-z_0e^{-g(a)}=\int_a^te^{-g}\,dy-\int_a^tye^{-g}\,dg=0.
+\]
+So $y=z$.
+\end{example}
+
+\begin{theorem}[Chain rule for functions with jumps]\label{thm:chain-rule-for-functions-of-bounded-variation-with-jumps}
+\uses{thm:measure-of-a-function-of-bounded-variation, def:differentiability-normed-spaces, def:one-sided-limits}
+\otherhypotheses{\cite[Theorem~20.7, pp.~446--447]{Kallenberg2021} (for semimartingales $g$ and twice continuously differentiable functions $F$
+  on $\mathbb{R}^d$)}
+Let $g=(g_1,\dots,g_d)\colon[a,b]\to\mathbb{R}^d$ be right-continuous, with components of bounded variation, and let
+$F\colon U\to\mathbb{R}$ be continuously differentiable on an open set $U\subseteq\mathbb{R}^d$ that contains the closure of $g([a,b])$. Then
+$F\circ g$ is right-continuous and of bounded variation, and
+\[
+F(g(b))-F(g(a))=\int_{(a,b]}\nabla F(g(t-))\cdot d\mu_g(t)
++\sum_{a<t\leq b}\Bigl(F(g(t))-F(g(t-))-\nabla F(g(t-))\cdot\Delta g(t)\Bigr).
+\]
+Here $\mu_g=(\mu_{g_1},\dots,\mu_{g_d})$. In the sum at most countably many terms are not $0$, and it converges absolutely.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:uniform-linear-approximation-on-compact-sets, thm:limits-of-functions-of-bounded-variation,
+  prop:rules-for-the-variation-of-functions}
+Let $K$ be the closure of $g([a,b])$. It is compact, and it contains the limits $g(t-)$. Let
+$\nu=\sum_i|\mu_{g_i}|$, which is a finite measure with $|g(t)-g(s)|\leq\nu((s,t])$ for $s\leq t$ and $|\Delta g(t)|\leq\nu(\{t\})$ for
+$t>a$. In particular $\sum_{t\in(a,b]}|\Delta g(t)|\leq\nu((a,b])$. Let $h=F\circ g$. By
+Lemma~\ref{lem:uniform-linear-approximation-on-compact-sets}(2) there is $L$ with $|h(t)-h(s)|\leq L|g(t)-g(s)|$ for all $s$ and $t$, so $h$
+is of bounded variation, and it is right-continuous with $h(t-)=F(g(t-))$. With $\Delta h(t)=h(t)-h(t-)$, the terms of the sum are
+\[
+\sigma(t)=\Delta h(t)-\nabla F(g(t-))\cdot\Delta g(t),\qquad|\sigma(t)|\leq\bigl(L+\max_K|\nabla F|\bigr)|\Delta g(t)|.
+\]
+So the sum converges absolutely.
+
+Let $\varepsilon>0$. By the lemma and the uniform continuity of $\nabla F$ on $K$ there is $\rho>0$ such that
+$|F(y)-F(x)-\nabla F(x)\cdot(y-x)|\leq\varepsilon|y-x|$ and $|\nabla F(y)-\nabla F(x)|\leq\varepsilon$ for all $x,y\in K$ with
+$|y-x|\leq\rho$. There is a partition $a=t_0<\dots<t_n=b$ such that $|g(s)-g(t)|\leq\rho$ whenever $s$ and $t$ lie in the same interval
+$[t_{i-1},t_i)$. Indeed, let $c$ be the supremum of the points $s\in(a,b]$ for which $[a,s]$ has such a partition. This set is not empty,
+because $g$ is right-continuous at $a$. Since $g$ has a limit from the left at $c$, the interval $[a,c]$ has such a partition, and if $c<b$,
+then the right continuity at $c$ gives a longer interval. So $c=b$.
+
+Let $I_i=(t_{i-1},t_i)$. We pass to the limit $t\to t_i$ in the first inequality for $x=g(t_{i-1})$ and $y=g(t)$ with $t\in I_i$, and get
+\[
+\bigl|h(t_i-)-h(t_{i-1})-\nabla F(g(t_{i-1}))\cdot(g(t_i-)-g(t_{i-1}))\bigr|\leq\varepsilon\,\nu(I_i).
+\]
+Since $g(t_i-)-g(t_{i-1})=\mu_g(I_i)$, and $|\nabla F(g(t-))-\nabla F(g(t_{i-1}))|\leq\varepsilon$ for $t\in I_i$, it follows that
+\[
+\Bigl|h(t_i-)-h(t_{i-1})-\int_{I_i}\nabla F(g(t-))\cdot d\mu_g(t)\Bigr|\leq2\varepsilon\,\nu(I_i).
+\]
+We add $\Delta h(t_i)=\sigma(t_i)+\int_{\{t_i\}}\nabla F(g(t-))\cdot d\mu_g(t)$ and sum over $i$. This gives
+\[
+\Bigl|h(b)-h(a)-\int_{(a,b]}\nabla F(g(t-))\cdot d\mu_g(t)-\sum_{i=1}^n\sigma(t_i)\Bigr|\leq2\varepsilon\,\nu((a,b]).
+\]
+If $t\in(a,b]$ is not one of the points $t_i$, then $|\Delta g(t)|\leq\rho$, and so $|\sigma(t)|\leq\varepsilon|\Delta g(t)|$. Hence we can
+replace the sum of the numbers $\sigma(t_i)$ by the sum of all $\sigma(t)$ if we also replace $2\varepsilon$ by $3\varepsilon$. Since
+$\varepsilon$ was arbitrary, the formula follows.
+\end{proof}
+
+\begin{example}[The square of a function with jumps]\label{ex:square-of-a-function-with-jumps}
+\uses{thm:chain-rule-for-functions-of-bounded-variation-with-jumps}
+Let $g\colon[a,b]\to\mathbb{R}$ be right-continuous and of bounded variation. For $F(x)=x^2$ the term of the sum for the point $t$ is
+$g(t)^2-g(t-)^2-2g(t-)\Delta g(t)=\Delta g(t)^2$. So Theorem~\ref{thm:chain-rule-for-functions-of-bounded-variation-with-jumps} gives
+\[
+g(b)^2-g(a)^2=2\int_{(a,b]}g(t-)\,d\mu_g(t)+\sum_{a<t\leq b}\Delta g(t)^2.
+\]
+Let $g$ be a counting function, which means that $g(a)=0$, that $g$ is constant between finitely many points $s_1<\dots<s_m$ of $(a,b]$, and
+that it has a jump of the height $1$ at each of these points. Then $g(s_k-)=k-1$, and the formula is $m^2=2\sum_{k=1}^m(k-1)+m$. The rule
+$d(g^2)=2g\,dg$ without a correction would give $m(m-1)$ for the values $g(t-)$ and $m(m+1)$ for the values $g(t)$.
+\end{example}
+
+\history
+
+Stieltjes introduced the integral in 1894, in his work on continued fractions. He describes a distribution of mass on a half-line by a
+nondecreasing function, considers the moments of such a distribution, and then, for a continuous function $f$, the limit of the sums
+$\sum_if(\xi_i)(\varphi(x_i)-\varphi(x_{i-1}))$. He says that the proof of the existence is the same as for an ordinary integral and leaves
+it out. He remarks that the value of $\varphi$ at a discontinuity inside the interval does not matter, and he proves integration by parts by
+a summation by parts \cite[No.~38, pp.~J.71--J.72]{Stieltjes1894}. Riesz and Sz.-Nagy report that there was little interest
+in the integral until Riesz connected it, fifteen years later, with the linear functionals on the space of the continuous functions
+\cite[Sections~49 and~50, pp.~105--107]{RieszNagy1990}. They give the proof of integration by parts that is used above, for any two functions
+for which one of the two integrals exists \cite[Section~54, pp.~118--119]{RieszNagy1990}, and compare ways to extend the integral to more
+integrands \cite[Section~56, pp.~122--123]{RieszNagy1990}.
+
+Textbooks use two definitions. The limit for the mesh tending to $0$ is taken by Conway, who proves the existence for continuous $f$ and $g$
+of bounded variation and the formula for continuously differentiable $g$ \cite[Theorems~1.1.8 and~1.1.11, pp.~6--8]{Conway2012}. Apostol
+takes the limit along refinements of partitions, and proves the rules, the change of the order of two integrations, and the theorem on common
+discontinuities in this setting \cite[Chapter~7]{Apostol1974}. The text follows Pascucci, whose course on stochastic calculus begins the
+construction of the stochastic integral with this integral. There the chain rule for continuous functions of bounded variation is called the
+deterministic It\^o formula \cite[Sections~9.1 and~9.2, pp.~154--159]{Pascucci2024}. The chain rule with jumps is the simplest case of the
+substitution rule for semimartingales, for which Kallenberg names Kunita and Watanabe \cite[Theorem~20.7, p.~446]{Kallenberg2021}. Its proof
+above does not need second derivatives.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib and to Tau Ceti. Both libraries treat integrals with respect to the vector measure of a
+function of bounded variation, in the files \nolinkurl{Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean} and
+\nolinkurl{Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean}, and in the directory
+\nolinkurl{TauCeti/MeasureTheory/VectorMeasure}. The sums of products of increments are in the file
+\nolinkurl{TauCeti/Analysis/QuadraticSums/BoundedVariation.lean}. The definition of the integral by Riemann--Stieltjes sums was not found in
+either library at these commits.

@@ -14,7 +14,7 @@ in it. Permanent tags assigned in this area begin with R.
 * [26Axx Functions of one variable](https://modernmath.com/msc/26Axx/): the topology of
   the real line, the extended real numbers, derivatives and Taylor's theorem, convex
   functions, functions of bounded variation, derivatives almost everywhere, integrals
-  over intervals, and improper integrals.
+  over intervals, improper integrals, and the Riemann–Stieltjes integral.
 * [26Bxx Functions of several variables](https://modernmath.com/msc/26Bxx/): the
   derivative of maps between normed spaces, the inverse and implicit function theorems,
   the change of variables, Rademacher's theorem on Lipschitz maps, Stepanov's theorem, the
