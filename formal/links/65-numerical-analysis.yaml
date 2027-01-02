@@ -235,7 +235,7 @@ thm:subspace-iteration:
     match: partial
     note: >-
       The first declaration is item (1) with a bound C rᵏ: α > 0 separates the absolute values of the eigenvalues, the
-      dominant subspace belongs to those with |μ| ≥ α, and |μ| < r α is supposed for the others. So r > |λ_{p+1}/λ_p| is
+      dominant subspace belongs to those with |μ| ≥ α, and |μ| < r α is supposed for the others. So r > |λₚ₊₁/λₚ| is
       possible in the place of the power of k. The second bounds the distance by a constant times the product of the norms of
       the powers of the two restrictions, as in the proof. The items (2), (3), and (4) are not part of these declarations.
     checked: 2027-01-02
