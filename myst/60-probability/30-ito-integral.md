@@ -1,11 +1,13 @@
 (sec-ito-integral)=
 # The Itô integral
 
-The Itô integral integrates a random function of time with respect to a Brownian motion: it is a limit of sums in which the values of the
-function are multiplied by the increments of the Brownian motion. The paths of a Brownian motion are not of bounded variation, so the limit
-does not exist path by path, but it exists in the mean square, if the value of the function in each term is taken at the beginning of the
-interval and depends only on the past, and if the mean of the integral of the square of the function is finite. The integral is then a
-martingale in its upper limit, and its second moment is this mean.
+The Itô integral integrates a random function of time with respect to a Brownian motion. If the function is constant on each of finitely
+many intervals of time, then the integral is the sum of its values, each multiplied by the increment of the Brownian motion over the
+interval. The paths of a Brownian motion are not of bounded variation, so the integral of a general function cannot be defined path by path
+as a limit of such sums. But if the function depends only on the past, and if the mean of the integral of its square is finite, then the
+integral exists as a limit in the mean square: the function is approximated by functions that are constant on intervals of time, with values
+that depend only on what happened before the interval. The integral is then a martingale in its upper limit, and its second moment is the
+mean of the integral of the square of the function.
 
 This page contains, as its main results, the integral of square-integrable processes and its isometry
 ({prf:ref}`thm-ito-integral-of-square-integrable-processes`); its extension to all progressive processes whose paths are

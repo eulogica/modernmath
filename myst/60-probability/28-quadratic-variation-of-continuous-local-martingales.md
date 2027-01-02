@@ -576,11 +576,14 @@ martingale has moved by $2^{-n}$ (Theorem 18.5, pp. 398–400 of {cite}`Kallenbe
 convex combinations (pp. 168–172 of {cite}`Pascucci2024`). Here the sums for two arbitrary partitions are compared directly, by means of the
 bound for the second moments of the sums, which is a lemma of Karatzas and Shreve (Lemma 1.5.9, p. 33 of {cite}`KaratzasShreve1991`), and
 this gives the limit for all sequences of partitions at once, uniformly on bounded intervals. For a fixed time Kallenberg proves the limit
-of the sums of products (Proposition 18.17, p. 407 of {cite}`Kallenberg2021`), and Pascucci that of the sums of squares over dyadic
-partitions, with Itô's formula (Proposition 11.2.4, pp. 220–221 of {cite}`Pascucci2024`). The books assume that the filtration is also right
-continuous, which the proofs above do not need. The proof of the Kunita–Watanabe inequality by densities is a variant of that of Kallenberg,
-who names the inequality after Courrège and argues with open sets (Proposition 18.9, pp. 401–402 of {cite}`Kallenberg2021`); Karatzas and
-Shreve prove it for martingales with finite second moments (Proposition 3.2.14, pp. 142–143 of {cite}`KaratzasShreve1991`).
+of the sums of products (Proposition 18.17, p. 407 of {cite}`Kallenberg2021`), and Pascucci that of the sums of the squares of the
+increments of a continuous local martingale over dyadic partitions, with Itô's formula (Proposition 11.2.4, pp. 220–221 of
+{cite}`Pascucci2024`). The books assume that the filtration is also right continuous, which the proofs above do not need. The proof of the
+Kunita–Watanabe inequality by densities is a variant of that of Kallenberg, who names the inequality after Courrège and argues with open
+sets (Proposition 18.9, pp. 401–402 of {cite}`Kallenberg2021`); Karatzas and Shreve prove it for martingales with finite second moments
+(Proposition 3.2.14, pp. 142–143 of {cite}`KaratzasShreve1991`). That the covariation of independent continuous local martingales is $0$ is
+an exercise in the book of Karatzas and Shreve, for the filtration that the filtrations of the two processes generate together (Problem
+1.5.26, p. 38 of {cite}`KaratzasShreve1991`).
 
 % formalisation-note
 

@@ -1,10 +1,12 @@
 \section{The It\^o integral}\label{sec:ito-integral}
 
-The It\^o integral integrates a random function of time with respect to a Brownian motion: it is a limit of sums in which the values of the
-function are multiplied by the increments of the Brownian motion. The paths of a Brownian motion are not of bounded variation, so the limit
-does not exist path by path, but it exists in the mean square, if the value of the function in each term is taken at the beginning of the
-interval and depends only on the past, and if the mean of the integral of the square of the function is finite. The integral is then a
-martingale in its upper limit, and its second moment is this mean.
+The It\^o integral integrates a random function of time with respect to a Brownian motion. If the function is constant on each of finitely
+many intervals of time, then the integral is the sum of its values, each multiplied by the increment of the Brownian motion over the
+interval. The paths of a Brownian motion are not of bounded variation, so the integral of a general function cannot be defined path by path
+as a limit of such sums. But if the function depends only on the past, and if the mean of the integral of its square is finite, then the
+integral exists as a limit in the mean square: the function is approximated by functions that are constant on intervals of time, with values
+that depend only on what happened before the interval. The integral is then a martingale in its upper limit, and its second moment is the
+mean of the integral of the square of the function.
 
 This page contains, as its main results, the integral of square-integrable processes and its isometry
 (Theorem~\ref{thm:ito-integral-of-square-integrable-processes}); its extension to all progressive processes whose paths are
@@ -464,8 +466,8 @@ Proposition~\ref{prop:intervals-of-constancy}(1) almost all paths of $Z$ are con
 \begin{proposition}[Limits of integrals and of sums]\label{prop:limits-of-ito-integrals}
 \uses{def:integrands-of-the-ito-integral, thm:ito-integral-of-locally-square-integrable-processes, def:covariation,
   def:uniform-convergence-on-compacts-in-probability, def:sums-of-products-of-increments, def:continuous-semimartingale}
-\origin{\cite[Proposition~3.2.26, p.~147]{KaratzasShreve1991} (item (2)); \cite[Lemma~18.12, p.~404]{Kallenberg2021} (item (2), for the interval
-  $[0,\infty)$; apply it to the process stopped at~$t$)}
+\origin{\cite[Proposition~3.2.26, p.~147]{KaratzasShreve1991} (item (2), the convergence of the integrals from that of the integrands);
+  \cite[Lemma~18.12, p.~404]{Kallenberg2021} (item (2), for the interval $[0,\infty)$; apply it to the process stopped at~$t$)}
 \otherhypotheses{\cite[Corollary~18.13, p.~405]{Kallenberg2021} (one implication of item (2), for integrands that converge and have a common
   bound); \cite[Lemma~10.2.25, Proposition~10.2.26, and Corollary~10.2.27, pp.~199--201]{Pascucci2024} (items (1), (2), and~(3), for a fixed
   time)}

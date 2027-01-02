@@ -224,9 +224,10 @@
       The [Itô integral](60-probability/30-ito-integral) is an integral of a random function of
       time with respect to a [Brownian motion](60-probability/21-brownian-motion). The paths of a
       Brownian motion are not of bounded variation, so the integral is not defined for each path
-      separately. It is a limit in the mean square of sums in which the integrand is evaluated at
-      the beginning of every interval of time. With this choice the integral is a martingale, or
-      in general a [local martingale](60-probability/27-local-martingales), and its
+      separately. It is defined first for integrands that are constant on each of finitely many
+      intervals of time, with values that depend only on the past, and then for others by
+      approximation. The integral is a martingale, or in general a
+      [local martingale](60-probability/27-local-martingales), and its
       [quadratic variation](60-probability/28-quadratic-variation-of-continuous-local-martingales)
       is the integral of the square of the integrand.
     - >-

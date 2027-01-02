@@ -256,7 +256,7 @@ is.
 \begin{theorem}[Covariation as a limit of sums]\label{thm:covariation-as-limit-of-sums}
 \uses{def:covariation, def:sums-of-products-of-increments, def:uniform-convergence-on-compacts-in-probability}
 \otherhypotheses{\cite[Proposition~18.17, p.~407]{Kallenberg2021} (for a fixed time); \cite[Proposition~11.2.4, pp.~220--221]{Pascucci2024} (for
-  $X=Y$, a fixed time, and dyadic partitions)}
+  a continuous local martingale $X=Y$, a fixed time, and dyadic partitions)}
 Let $X$ and $Y$ be continuous semimartingales, and let $\pi_1,\pi_2,\dots$ be partitions of $[0,\infty)$ with $|\pi_n|\to0$. Then
 $Q^{\pi_n}(X,Y)$ converges to $[X,Y]$ uniformly on compact intervals in probability.
 
@@ -549,11 +549,14 @@ martingale has moved by $2^{-n}$ \cite[Theorem~18.5, pp.~398--400]{Kallenberg202
 combinations \cite[pp.~168--172]{Pascucci2024}. Here the sums for two arbitrary partitions are compared directly, by means of the bound for
 the second moments of the sums, which is a lemma of Karatzas and Shreve \cite[Lemma~1.5.9, p.~33]{KaratzasShreve1991}, and this gives the
 limit for all sequences of partitions at once, uniformly on bounded intervals. For a fixed time Kallenberg proves the limit of the sums of
-products \cite[Proposition~18.17, p.~407]{Kallenberg2021}, and Pascucci that of the sums of squares over dyadic partitions, with It\^o's
-formula \cite[Proposition~11.2.4, pp.~220--221]{Pascucci2024}. The books assume that the filtration is also right continuous, which the
-proofs above do not need. The proof of the Kunita--Watanabe inequality by densities is a variant of that of Kallenberg, who names the
-inequality after Courr\`ege and argues with open sets \cite[Proposition~18.9, pp.~401--402]{Kallenberg2021}; Karatzas and Shreve prove it
-for martingales with finite second moments \cite[Proposition~3.2.14, pp.~142--143]{KaratzasShreve1991}.
+products \cite[Proposition~18.17, p.~407]{Kallenberg2021}, and Pascucci that of the sums of the squares of the increments of a continuous
+local martingale over dyadic partitions, with It\^o's formula \cite[Proposition~11.2.4, pp.~220--221]{Pascucci2024}. The books assume that
+the filtration is also right continuous, which the proofs above do not need. The proof of the Kunita--Watanabe inequality by densities is a
+variant of that of Kallenberg, who names the inequality after Courr\`ege and argues with open sets \cite[Proposition~18.9,
+pp.~401--402]{Kallenberg2021}; Karatzas and Shreve prove it for martingales with finite second moments \cite[Proposition~3.2.14,
+pp.~142--143]{KaratzasShreve1991}. That the covariation of independent continuous local martingales is $0$ is an exercise in the book of
+Karatzas and Shreve, for the filtration that the filtrations of the two processes generate together \cite[Problem~1.5.26,
+p.~38]{KaratzasShreve1991}.
 
 % formalisation-note
 
