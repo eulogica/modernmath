@@ -193,7 +193,7 @@ $$
 :::{prf:proof}
 (1) This is the definition of the values.
 
-(2) By (1), $v(\alpha\to\beta)=v(\neg\alpha\vee\beta)$ for every $v$ by definition, and the other laws are laws for
+(2) By definition, $v(\alpha\to\beta)=v(\neg\alpha\vee\beta)$ for every $v$. By (1), the other laws are laws for
 complements, intersections, and unions of subsets of a set; for instance, $\neg\beta\to\neg\alpha$ is equivalent to
 $\neg\neg\beta\vee\neg\alpha$, and hence to $\neg\alpha\vee\beta$.
 

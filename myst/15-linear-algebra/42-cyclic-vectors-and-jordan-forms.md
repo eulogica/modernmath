@@ -321,8 +321,9 @@ there is a vector whose minimal polynomial is that of the transformation, and he
 canonical forms from this. He attributes the formula for the number of linearly independent matrices
 that commute with a given matrix to Frobenius (Chapter III, pp. 66–71 and 111 of
 {cite}`Jacobson1953Lectures`). Gantmacher takes the same way in his account of the geometric theory,
-and he has the formula for the number of elementary divisors of a given degree in terms of the
-dimensions of the kernels of powers (pp. 155, 180–185, and 222 of {cite}`Gantmacher1959`).
+and he has the formula for the number of elementary divisors of a given degree, over the complex
+numbers, in terms of the dimensions of the kernels of powers (pp. 155, 180–185, and 222 of
+{cite}`Gantmacher1959`).
 
 Later textbooks often get these results from the structure of the finitely generated modules over
 the principal ideal domain $K[X]$ (Section VII.4, pp. 355–361 of {cite}`Hungerford1980`). Direct
