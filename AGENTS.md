@@ -385,6 +385,9 @@ these rules in both versions, and the build fails when a page breaks one.
    The links that the build adds to every page (the source on GitHub, the licence) are in the
    same dropdown "References". The front matter and the guide, which are about ModernMath and
    not about mathematics, may link to the editor's site, the repository and the licence.
+   The Bologna study guide (`/bologna/`, from `tools/bologna/`) may also link to the official
+   pages of the University of Bologna (`www.unibo.it`, `corsi.unibo.it`) and to `unibo.info`,
+   for teaching sheets, study plans and course pages only.
 
    **The names are fixed.** The dropdown that ends a page is called "References" on every page,
    with or without a note on the formalisation, and the list of the works that the page cites,

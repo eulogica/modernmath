@@ -30,6 +30,8 @@ site:
 
 ## Where to start
 
+The [Bologna study guide](https://modernmath.com/bologna/) connects the mathematics courses at the University of Bologna to worked examples, background reading and Lean source files.
+
 Some pages and subjects to begin with:
 
 - groups and symmetry: [automorphism groups of countable structures](#sec-automorphism-groups),

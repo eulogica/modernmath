@@ -242,6 +242,9 @@ jobs:
           mkdir -p _site/privacy
           cp latex/tools/privacy.html _site/privacy/index.html
 
+      - name: Build the Bologna study guide
+        run: python3 tools/bologna/build.py _site/bologna
+
       - name: Link previews for the pages that are not MyST pages
         run: python3 myst/tools/head_tags.py --rest _site
 
