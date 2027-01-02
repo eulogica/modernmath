@@ -246,7 +246,7 @@ The left side is the mean over all functions $g\colon C\to\{0,1\}$ of the number
 $q\geq\frac17$.
 :::
 
-So for no $n$ is there a method that from $n$ observations finds, for all distributions on a set with infinitely many points $x$ whose sets $\{x\}$ are measurable, for which some classifier makes no error, with a probability of more than $\frac67$ a classifier with a risk less than $\frac18$. By {prf:ref}`thm-finite-classes-of-predictors`(3)
+Now let $\mathcal{X}$ have infinitely many points $x$ whose sets $\{x\}$ are measurable. Then for no $n$ is there a method that from $n$ observations finds, for all distributions for which some classifier makes no error, a classifier with a risk less than $\frac18$ with a probability of more than $\frac67$. By {prf:ref}`thm-finite-classes-of-predictors`(3)
 empirical risk minimisation does this if the function $g$ is known to belong to a given finite class and $n$ is large enough.
 
 :::{prf:proposition} Selection by validation
