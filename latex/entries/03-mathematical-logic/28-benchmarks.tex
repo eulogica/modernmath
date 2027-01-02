@@ -16,6 +16,22 @@ understood.
 
 \begin{theorem}\label{thm:benchmark-reductions}
 \uses{cor:e0-successor, thm:e-infinity-not-hyperfinite, thm:kechris-louveau, def:e1, def:hyperfinite, prop:e0-below-ellp, thm:dougherty-hjorth, prop:countable-below-jump, thm:jump-increases, rem:jump-orbit, thm:graphs-complete, thm:complete-analytic, thm:universal-orbit-er, cor:ellp-not-classifiable, def:logic-action, def:ellp}
+\earliest{\cite[\S\S~1.1--1.3, pp.~899--903]{FriedmanStanley1989} for ${=^+}<_B{\cong_{\mathrm{graphs}}}$ in item (2),
+  with isomorphism of countable trees in place of ${\cong_{\mathrm{graphs}}}$, and in place of ${=^+}$
+  isomorphism of well-founded trees of bounded rank, that is, equality of countable families of reals in
+  which the number of occurrences of each real counts; this is Borel bireducible with ${=^+}$}
+\earliest{\cite[Section~5, p.~294, with Theorem~1.6, pp.~286--287 and~293--294]{Kechris1992} for
+  $E_1\not\leq_BE_0$ in item (3), with sequences in the circle and every countable Borel equivalence relation
+  in place of $E_0$}
+\earliest{\cite[Theorem~1.1, pp.~1836--1840, and Theorem~2.2, pp.~1840--1844]{DoughertyHjorth1999}
+  for $E_{\ell^p}<_BE_{\ell^q}$ in item (4)}
+\origin{\cite[Sections~5.5 and~5.6, pp.~67--69]{Kanovei2008} for item (1), where the reduction of
+  $\mathrm{id}(2^{\mathbb{N}})$ to $E_0$ is left out; \cite[Theorem~7.5.1, pp.~90--92, Lemma~6.1.3, p.~74, and
+  Theorem~17.1.3, pp.~204--208]{Kanovei2008} for $E_0<_BE_\infty<_B{=^+}$ in item (2);
+  \cite[Propositions~1.3 and~1.4 and Theorem~1.5, pp.~220--223]{KechrisLouveau1997} for item (3);
+  \cite[Theorem~5.1.9, pp.~119--120, and Corollary~10.5.3, p.~240]{Gao2009} for
+  ${\cong_{\mathrm{graphs}}}<_BE_{\mathrm{orb}}$; \cite[Lemma~8.4.1, p.~194, and Corollary~10.5.3,
+  p.~240]{Gao2009} for $E_0<_BE_{\ell^1}$ in item (4)}
 Write $\cong_{\mathrm{graphs}}$ for isomorphism of countable graphs and
 $E_{\mathrm{orb}}$ for the universal orbit equivalence relation of
 Theorem~\ref{thm:universal-orbit-er}. Then:
@@ -60,8 +76,15 @@ Theorem~\ref{thm:dougherty-hjorth} and the argument above.
 
 \begin{proposition}\label{prop:benchmark-nonreductions}
 \uses{thm:benchmark-reductions, cor:ellp-not-classifiable, thm:e-infinity-not-hyperfinite, def:e1, thm:djk, thm:e1-orbit, thm:e1-not-countable}
-\source{\cite[Theorem~10.6.1]{Gao2009}; \cite{KechrisLouveau1997};
-  \cite[Theorem~8.1.6]{Gao2009}}
+\earliest{\cite[Theorem~4.2, p.~239]{KechrisLouveau1997} for the first sentence of
+  item (1)}
+\earliest{\cite[Theorem~1.6, pp.~286--287, and Section~5, p.~294]{Kechris1992} for the
+  second sentence of item (1), with sequences in the circle}
+\earliest{\cite[Corollary~3.19, p.~50, and Proposition~3.25, p.~53]{Hjorth2000} for
+  item (2)}
+\origin{\cite[Theorem~10.6.1, pp.~241--243, Theorem~8.1.6, pp.~182--183, and
+  Corollary~10.5.3, p.~240]{Gao2009} for items (1) and (2);
+  \cite[Corollary~11.2.2, p.~135]{Kanovei2008} for item (3)}
 \begin{enumerate}
 \item $E_1$ is not Borel reducible to any orbit equivalence relation of a Borel
   action of a Polish group, in particular not to $E_{\mathrm{orb}}$ or to any
@@ -85,8 +108,11 @@ Theorem~\ref{thm:e-infinity-not-hyperfinite}.
 
 \begin{remark}\label{rem:roadmap}
 \uses{thm:benchmark-reductions, thm:adams-kechris, thm:rosendal, prop:pi03-reductions, thm:clemens-gao-kechris}
-\source{\cite[Theorem~8.4.2]{Gao2009}; \cite[Section~8.5]{Gao2009};
-  \cite[Figure~15.1]{Gao2009}; \cite{AdamsKechris2000}}
+\earliest{\cite[Theorem~17 and Proposition~19, pp.~1333--1335]{Rosendal2005} for
+  $E_{\ell^\infty}$; \cite[p.~912 and Theorems~4.1 and~4.2, pp.~927--930]{AdamsKechris2000} for the
+  last sentence}
+\origin{\cite[Theorem~8.4.2, p.~195]{Gao2009} for $E_{\ell^\infty}$}
+\source{\cite[Section~8.5]{Gao2009}; \cite[Figure~15.1]{Gao2009}}
 Many more benchmarks are known, among them the relation $E_{\ell^\infty}$,
 to which every $K_\sigma$ equivalence relation is Borel reducible
 (Theorem~\ref{thm:rosendal}), the relation
@@ -131,17 +157,19 @@ hypersmooth relation is hyperfinite, used in Proposition~\ref{prop:benchmark-non
 paper of Dougherty, Jackson, and Kechris of 1994 \cite{DJK1994}. The relation $E_{\mathrm{orb}}$ is due to
 Becker and Kechris \cite{BeckerKechris1996}.
 
-That $E_1$ is not reducible to an orbit equivalence relation is a theorem of Kechris and Louveau of 1997
-\cite{KechrisLouveau1997}; see also \cite[Theorem~10.6.1]{Gao2009}. Dougherty and Hjorth proved in 1999 that the relations $E_{\ell^p}$ increase
-strictly with $p$ \cite{DoughertyHjorth1999}. Their position relative to isomorphism of countable
-structures is an application of Hjorth's theory of turbulence \cite{Hjorth2000}. Rosendal showed that
-$E_{\ell^\infty}$ is the most complicated $K_\sigma$ equivalence relation \cite{Rosendal2005}.
+Kechris proved in 1992 that $E_1$ is not reducible to a countable Borel equivalence relation; the paper says
+that this had been known in some form in ergodic theory, and that Jackson and Louveau had proved it
+independently, by Baire category \cite[p.~287]{Kechris1992}. That $E_1$ is not reducible to an orbit
+equivalence relation is a theorem of Kechris and Louveau of 1997 \cite{KechrisLouveau1997}; see also
+\cite[Theorem~10.6.1]{Gao2009}. Dougherty and Hjorth proved in 1999 that the relations $E_{\ell^p}$ increase
+strictly with $p$ \cite{DoughertyHjorth1999}. Their position relative to isomorphism of countable structures
+is an application of Hjorth's theory of turbulence \cite{Hjorth2000}. Rosendal showed that $E_{\ell^\infty}$
+is the most complicated $K_\sigma$ equivalence relation \cite{Rosendal2005}.
 
 Louveau and Veli\v{c}kovi\'c showed in 1994 that the order $\leq_B$ is complicated, by embedding in it the
-inclusion of sets of natural numbers modulo finite sets
-\cite{LouveauVelickovic1994}. Adams and Kechris showed in 2000, by the ergodic theory of linear algebraic
-groups, that the countable Borel equivalence relations alone are already as complicated as the
-inclusion of Borel sets of reals \cite{AdamsKechris2000}.
+inclusion of sets of natural numbers modulo finite sets \cite{LouveauVelickovic1994}. Adams and Kechris
+showed in 2000, by the ergodic theory of linear algebraic groups, that the countable Borel equivalence
+relations alone are already as complicated as the inclusion of Borel sets of reals \cite{AdamsKechris2000}.
 
 The text gathers results that are proved on earlier pages, where their history is told. The choice of the
 benchmarks is close to that of Gao, whose book ends with a chapter on them. The remark that the order is not

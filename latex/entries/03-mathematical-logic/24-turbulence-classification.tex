@@ -10,15 +10,24 @@ of turbulent orbit equivalence relations.
 
 \begin{theorem}[Characterisations of generic turbulence]\label{thm:generic-turbulence-equivalences}
 \uses{def:turbulent, def:generically-f-ergodic, def:classifiable, def:jump}
-\source{\cite[Theorem~3.21]{Hjorth2000}; \cite[Definition~3.20]{Hjorth2000}}
+\earliest{\cite[Theorem~3.21, pp.~51--52, with Lemmas~3.14 and~3.16 and Theorem~3.18, pp.~42--50]{Hjorth2000}, when
+  every orbit is meagre}
+\origin{\cite[Corollaries~10.3.7 and~10.4.4, pp.~234 and~239]{Gao2009} for the equivalence of items (1), (2), (3),
+  and (6); \cite[Proposition~8.7, p.~145]{Kechris2002} for the equivalence of items (4), (5), and (6)}
+\otherhypotheses{\cite[Theorem~12.5, pp.~159--162]{Kechris2002} for the equivalence of items (1), (2), (3),
+  and (6), when some orbit is dense and every orbit is meagre}
+\flawed{\cite[Theorem~3.21, pp.~51--52]{Hjorth2000}: items (II) and (III), which correspond to (2) and (3) here, leave
+  out the condition that every orbit is meagre, while each of the other items implies it. For a group that acts on a
+  single point, (II) and (III) hold and the others fail (noted by ModernMath; the equivalence is true when every orbit
+  is meagre)}
 Let $G$ be a Polish group and $X$ a nonempty Polish $G$-space. The following
 are equivalent.
 \begin{enumerate}
 \item Every orbit is meagre, for comeagre many $x\in X$ the orbit of $x$ is dense, and for
   comeagre many $x,y\in X$ and all basic open $U\ni x$ in $X$ and $V\ni1_G$ in $G$ the
   closure of the local orbit $O(x,U,V)$ meets the orbit of $y$.
-\item $E^X_G$ is generically ${=^+}$-ergodic.
-\item For every countable language $L$, $E^X_G$ is generically
+\item $E^X_G$ is properly generically ${=^+}$-ergodic.
+\item For every countable language $L$, $E^X_G$ is properly generically
   ${\cong_L}$-ergodic.
 \item Every orbit is meagre, and for comeagre many $x\in X$ the orbit of $x$ is
   dense and, for all basic open $U\ni x$ in $X$ and $V\ni1_G$ in $G$, the local
@@ -33,7 +42,8 @@ are equivalent.
 
 \begin{theorem}[Dichotomy for actions of GE groups]\label{thm:ge-turbulence-dichotomy}
 \uses{def:ge-group, thm:hjorth-turbulence, def:classifiable, def:faithful-reduction}
-\source{\cite[Theorems~1.8 and~6.40]{Hjorth2000}}
+\earliest{\cite[Theorem~6.40, pp.~107--108]{Hjorth2000}}
+\origin{\cite[Theorem~13.18, pp.~182--183]{Kechris2002}, where one step is referred to the book of Hjorth}
 Let $G$ be a GE group (Definition~\ref{def:ge-group}), for instance an abelian
 Polish group, and $X$ a Polish $G$-space. The following are equivalent.
 \begin{enumerate}
@@ -47,7 +57,12 @@ Polish group, and $X$ a Polish $G$-space. The following are equivalent.
 
 \begin{theorem}[Products of locally compact groups]\label{thm:products-locally-compact}
 \uses{def:classifiable, prop:lc-polish, thm:ge-groups}
-\source{\cite[Theorem~1.3 and Corollary~7.43]{Hjorth2000}; \cite[Chapter~7]{Hjorth2000}}
+\earliest{\cite[Theorems~7.40 and~7.42 and Corollary~7.43, pp.~139--145]{Hjorth2000}}
+\origin{\cite[Theorem~11.6, pp.~154--155]{Kechris2002} for the last sentence, and more generally for
+  countable products of locally compact groups and closed subgroups of $S_\infty$}
+\otherhypotheses{\cite[Theorem~1.1 and Corollary~1.3, pp.~283--285, and Section~2,
+  pp.~288--291]{Kechris1992} for a single locally compact group; then $E^X_G$ is equivalent, for Borel
+  reductions, to a countable Borel equivalence relation}
 Let $G$ be a countable product of locally compact Polish groups and $X$ a Polish
 $G$-space. Then $E^X_G$ admits classification by countable structures. In particular the actions of
 locally compact Polish groups are never turbulent.
@@ -55,7 +70,10 @@ locally compact Polish groups are never turbulent.
 
 \begin{theorem}[Conjugacy of unitary operators]\label{thm:unitary-conjugacy-turbulent}
 \uses{def:turbulent, thm:generic-turbulence-equivalences, lem:generic-ergodicity-nonreduction, ex:polish-groups}
-\source{\cite[Theorem~3.27]{Hjorth2000}; \cite[Theorem~1.1]{Hjorth2000}}
+\earliest{\cite[Theorems~1 and~6.1, pp.~1460 and~1473--1478]{KechrisSofronidis2001}, where it is quoted from a paper
+  of Choksi and Nadkarni that some orbit is dense and every orbit is meagre}
+\source{\cite[Proposition~8.23 and Theorem~8.25(b), pp.~60--61]{Nadkarni2020} for a dense orbit and for the
+  meagreness of the orbits}
 Let $U_\infty$ be the unitary group of an infinite-dimensional separable Hilbert
 space. The action of $U_\infty$ on itself by conjugation is generically
 turbulent. Consequently, by
@@ -66,7 +84,10 @@ operators does not admit classification by countable structures.
 
 \begin{definition}[Minimal turbulent relations]\label{def:minimal-turbulent}
 \uses{def:turbulent, def:classifiable}
-\source{\cite[Definition~3.31]{Hjorth2000}; \cite[Theorem~3.36]{Hjorth2000}}
+\earliest{\cite[Definition~3.31, p.~57]{Hjorth2000}, where a minimal turbulent relation is not required to
+  be turbulent}
+\othermeaning{\cite[p.~2]{Farah2001Basis2}: a turbulent orbit equivalence relation $E$ is \emph{minimum} if
+  $E\leq_BF$ for every turbulent $F\leq_BE$}
 A turbulent orbit equivalence relation is \emph{minimum turbulent} if it is Borel
 reducible to every turbulent orbit equivalence relation. A turbulent orbit
 equivalence relation $E^X_G$ is \emph{minimal turbulent} if, for every
@@ -78,10 +99,11 @@ turbulent.
 
 \begin{theorem}[No small basis]\label{thm:no-basis-turbulence}
 \uses{def:minimal-turbulent, def:ellp}
-\source{\cite[Section~3.4]{Hjorth2000}; \cite[Theorem~3.32]{Hjorth2000};
-  \cite[Theorem~3.33]{Hjorth2000}; \cite[Theorem~3.34]{Hjorth2000};
-  \cite[Theorem~3.35]{Hjorth2000}; \cite[Theorem~1.2]{Farah2001Basis1};
-  \cite[Theorem~3.36]{Hjorth2000}}
+\earliest{\cite[Theorem~5.3 and Corollary~6.3, pp.~408--418]{Hjorth2000Banach} for item (1)}
+\earliest{\cite[Theorems~1.5 and~2.3, pp.~2420--2421 and~2424]{Oliver2006} for item (2), with the remarks after
+  Theorem~2.3}
+\earliest{\cite[Corollary~5.7, pp.~16--17]{Farah2001Basis2} for the last sentence of item (3)}
+\earliest{\cite[Theorem~1.2, pp.~190 and~201]{Farah2001Basis1} for the cardinality of a family in item (3)}
 The turbulent orbit equivalence relations have the following properties.
 \begin{enumerate}
 \item There is no minimum turbulent orbit equivalence relation, but $E_{\ell^1}$ is minimal turbulent.
@@ -98,7 +120,12 @@ The turbulent orbit equivalence relations have the following properties.
 
 \begin{remark}\label{rem:turbulence-dichotomy-general}
 \uses{thm:ge-turbulence-dichotomy, thm:hjorth-turbulence}
-\source{\cite[Theorem~9.7]{Hjorth2000}; \cite[Theorem~9.5 and Corollary~9.6]{Hjorth2000}}
+\earliest{\cite[Theorem~9.7, pp.~164--168]{Hjorth2000} for the dichotomy with turbulent spaces}
+\earliest{\cite[Theorem~9.5, pp.~159--163]{Hjorth2000} for the dichotomy with properly generically ergodic
+  spaces}
+\earliest{\cite[Theorem~2.1 and Corollary~2.2, pp.~1278--1282]{HjorthKechris1995} for the dichotomy of
+  Glimm--Effros type, with reductions that are given on codes by $C$-measurable maps}
+\origin{\cite[Corollary~9.6, pp.~163--164]{Hjorth2000} for the dichotomy of Glimm--Effros type}
 For arbitrary Polish groups there is a dichotomy in which classification by
 countable structures is replaced by a weaker, definable notion: for every Polish
 $G$-space $X$, either $E^X_G$ is reducible to equality of hereditarily countable
@@ -113,35 +140,43 @@ $\omega_1$, or $E_0\sqsubseteq_cE^X_G$.
 \history
 
 The results of this page belong to the theory of turbulence that Hjorth developed in the second half of
-the 1990s and published in the book of 2000 \cite{Hjorth2000}. Condition~(1) of
-Theorem~\ref{thm:generic-turbulence-equivalences} is Hjorth's definition of a generically turbulent action
-\cite[Definition~3.20]{Hjorth2000}, and the GE groups of Theorem~\ref{thm:ge-turbulence-dichotomy} were
-defined there too \cite[Definition~6.36 and Theorem~6.40]{Hjorth2000}. Kechris
-gave an exposition of the theory in lectures of 1997, published in 2002
+the 1990s and published with proofs in the book of 2000 \cite{Hjorth2000}; a survey of 1997 had announced
+the turbulence theorem and versions of the dichotomies of this page \cite[Section~8,
+p.~337]{HjorthKechris1997}. Condition~(1) of Theorem~\ref{thm:generic-turbulence-equivalences} is Hjorth's
+definition of a generically turbulent action \cite[Definition~3.20]{Hjorth2000}, and the GE groups of
+Theorem~\ref{thm:ge-turbulence-dichotomy} were defined there too \cite[Definition~6.36 and
+Theorem~6.40]{Hjorth2000}. Kechris gave an exposition of the theory in lectures of 1997, published in 2002
 \cite[Sections~7--13]{Kechris2002}.
 
-For one locally compact group, Theorem~\ref{thm:products-locally-compact} follows from a theorem of
-Kechris of 1992: every Borel action of such a group has a Borel section that meets each orbit in a
-nonempty countable set, so that the orbit equivalence relation is reducible to a countable one
-\cite{Kechris1992}. Products are due to Hjorth \cite[Corollary~7.43]{Hjorth2000}. The unitary group was
-treated by Kechris and Sofronidis, in a paper that appeared in 2001 \cite{KechrisSofronidis2001} and is
+For one locally compact group, Theorem~\ref{thm:products-locally-compact} follows from a theorem of Kechris
+of 1992: every Borel action of such a group has a Borel section that meets each orbit in a nonempty
+countable set, so that the orbit equivalence relation is reducible to a countable one \cite[Theorem~1.1 and
+Corollary~1.3]{Kechris1992}. Products are due to Hjorth \cite[Corollary~7.43]{Hjorth2000}. The unitary group
+was treated by Kechris and Sofronidis, in a paper that appeared in 2001 \cite{KechrisSofronidis2001} and is
 quoted in Hjorth's book \cite[Theorem~3.27]{Hjorth2000}; there it is recalled that Choksi and Nadkarni had
-shown before that the orbits are meagre and that some orbit is dense.
+shown before that the orbits are meagre and that some orbit is dense, and proofs are in a book of Nadkarni
+\cite[Proposition~8.23 and Theorem~8.25]{Nadkarni2020}.
 
 The dichotomies in the last remark have an older model, the theorem of Harrington, Kechris, and Louveau on
-$E_0$ and the Borel equivalence relations \cite{HKL1990}. Hjorth and Kechris proved a version for
-analytic equivalence relations in 1995, with reductions to bounded subsets of $\omega_1$
-\cite{HjorthKechris1995}; Hjorth credits the case of orbit equivalence relations to them and to Becker
-\cite[Corollary~9.6]{Hjorth2000}, and obtains it by the method that yields the dichotomy for turbulence
-\cite[Theorems~9.5 and~9.7]{Hjorth2000}. See also Becker's paper of 1998 \cite{Becker1998}.
+$E_0$ and the Borel equivalence relations \cite{HKL1990}. In 1995 Hjorth and Kechris proved a version with
+reductions to bounded subsets of $\omega_1$ \cite{HjorthKechris1995}: for the orbit equivalence relations
+of Polish groups \cite[Theorem~2.1]{HjorthKechris1995}, which Becker had obtained independently, and,
+under a hypothesis on sharps, for all analytic equivalence relations \cite[Theorem~1]{HjorthKechris1995}.
+Hjorth recovers the case of orbit equivalence relations \cite[Corollary~9.6]{Hjorth2000}, and obtains it
+by the method that yields the dichotomy for turbulence \cite[Theorems~9.5 and~9.7]{Hjorth2000}. See also
+Becker's paper of 1998 \cite{Becker1998}.
 
-Hjorth and Kechris asked in 1997 whether the turbulent relations have a finite basis
-\cite{HjorthKechris1997}. Part~(1) of Theorem~\ref{thm:no-basis-turbulence} is due to Hjorth. Oliver
-disproved Hjorth's conjecture that $E_{c_0}$ is minimal turbulent, by reducing to it a large family of
-incomparable relations \cite{Oliver2006}. Farah answered the question in the negative in 2001, and showed
-that a basis has the cardinality of the continuum \cite[Theorem~1.2]{Farah2001Basis1}; the relation
-without a minimal turbulent one below it is from the second part of the same work
-\cite{Farah2001Basis2}.
+Hjorth and Kechris thought it possible in 1997 that the turbulent relations have a finite basis, and
+conjectured that $E_{c_0}$, or the relation of the summable ideal, which is equivalent to $E_{\ell^1}$, is
+reducible to each of them \cite[Conjecture~7, p.~338]{HjorthKechris1997}. Part~(1) of
+Theorem~\ref{thm:no-basis-turbulence} is due to Hjorth, who obtained it in 1996 and published it in 2000
+\cite[Theorem~5.3 and Corollary~6.3]{Hjorth2000Banach}. Oliver disproved Hjorth's conjecture that $E_{c_0}$
+is minimal turbulent, and with it the conjecture of 1997, by reducing to $E_{c_0}$ a large family of
+incomparable relations; Hjorth's book quotes the result \cite[Theorem~3.34]{Hjorth2000}, which Oliver
+published in 2006 \cite[Theorem~2.3, p.~2424]{Oliver2006}. Farah showed in 2001 that there is no finite
+basis, and that a basis has the cardinality of the continuum \cite[Theorem~1.2]{Farah2001Basis1}; the
+relation without a minimal turbulent one below it is from the second part of the same work
+\cite[Corollary~5.7]{Farah2001Basis2}.
 
 The text follows Hjorth's book. The requirement in Definition~\ref{def:minimal-turbulent} that $E^X_G$ be
 turbulent is missing from Hjorth's definition \cite[Definition~3.31]{Hjorth2000}, but the name and Farah's

@@ -128,11 +128,13 @@ The book of Becker and Kechris, which appeared in 1996, asks whether every orbit
 relation of a Polish group is Borel reducible to one of $S_\infty$ (Problem 3.5.4 of
 {cite}`BeckerKechris1996`). Hjorth had found a counterexample in the spring of 1995, by an
 argument on ideals of subsets of $\mathbb{N}$, and then developed the theory of turbulence.
-Manuscripts circulated for some years, and the book of 2000 is the first publication (Sections
-3.2 and 3.4.2 of {cite}`Hjorth2000`). Hjorth remarks there that Friedman had an earlier proof,
-announced in the paper with Stanley of 1989 {cite:p}`FriedmanStanley1989`, that the coset
-equivalence relation of the density ideal does not admit classification by countable structures.
-It appeared in 2000 {cite:p}`Friedman2000`. Hjorth also proved a converse: when an orbit
+Manuscripts circulated for some years. The definition of a turbulent action and the turbulence
+theorem were printed without proof in a survey of Hjorth and Kechris of 1997 (Section 8, p. 337
+of {cite}`HjorthKechris1997`), and the book of 2000 gives the proofs (Sections 3.2 and 3.4.2 of
+{cite}`Hjorth2000`). Hjorth remarks there that Friedman had an earlier proof, announced in the
+paper with Stanley of 1989 (p. 896 of {cite}`FriedmanStanley1989`), that the coset equivalence
+relation of the density ideal does not admit classification by countable structures. It appeared
+in 2000 (Section 2 of {cite}`Friedman2000`). Hjorth also proved a converse: when an orbit
 equivalence relation cannot be reduced to isomorphism of countable structures, in a sense wider
 than that of Borel reducibility, a turbulent action embeds into the action. For some classes of
 Polish groups, such as the abelian ones, Borel reductions suffice (Theorem 0.14 and Chapter 9 of
@@ -140,23 +142,26 @@ Polish groups, such as the abelian ones, Borel reductions suffice (Theorem 0.14 
 
 The third condition of Hjorth's definition asks that, for all $x$ and $y$, the closure of every
 local orbit of $x$ meet the orbit of $y$ (Definition 3.13 of {cite}`Hjorth2000`). The condition
-that every local orbit is somewhere dense is that of Kechris's survey of the theory (Definition
-7.1 of {cite}`Kechris2002`) and of Gao (Definition 10.3.1 of {cite}`Gao2009`).
+that every local orbit is somewhere dense stands in the survey of 1997 (p. 337 of
+{cite}`HjorthKechris1997`), in Kechris's lectures on the theory (Definition 7.1 of
+{cite}`Kechris2002`), and in Gao's book (Definition 10.3.1 of {cite}`Gao2009`).
 {prf:ref}`thm-translation-turbulent` is due to Hjorth, who speaks of super dense subgroups
 (Proposition 3.25 of {cite}`Hjorth2000`).
 
 Dougherty and Hjorth proved {prf:ref}`thm-dougherty-hjorth` in 1999; the reduction is built from
-variants of the Koch snowflake curve {cite:p}`DoughertyHjorth1999`. Hjorth and Kechris asked
-whether finitely many turbulent orbit equivalence relations suffice to detect all the others by
-Borel reductions. Farah showed in 2001 that no family of fewer than continuum many does
-{cite:p}`Farah2001Basis1`.
+variants of the Koch snowflake curve {cite:p}`DoughertyHjorth1999`. Hjorth and Kechris
+thought it possible in 1997 that finitely many turbulent orbit equivalence relations suffice to
+detect all the others by Borel reductions, and conjectured that two do (Conjecture 7, p. 338 of
+{cite}`HjorthKechris1997`). Farah showed in 2001 that no family of fewer than continuum many
+does (Theorem 1.2 of {cite}`Farah2001Basis1`).
 
 Kechris observed that the translation action of a dense proper subspace of a separable Fréchet
 space is turbulent when the subspace carries a finer Polish vector space topology with the same
-Borel sets (Section 10, Example (iii) of {cite}`Kechris2002`).
-{prf:ref}`cor-cc-translation-dichotomy`, which characterises the closed ranges of operators, is
-from a preprint of Lupini of 2026, posted on Zenodo, which has not been refereed (Corollary 8.4
-of {cite}`LupiniOperatorImages2026`), and is proved here by its arguments. For the rest the text
-follows Hjorth's book {cite:p}`Hjorth2000` and Sections 8.2, 8.4, and 10.2 to 10.5 of Gao's book
-{cite:p}`Gao2009`, where the Polish subgroups of {prf:ref}`def-ellp` are called Polishable
-(Definition 8.2.3 of {cite}`Gao2009`).
+Borel sets (Section 10, Example (iii) of {cite}`Kechris2002`). By Hjorth's turbulence theorem this
+gives the equivalence of (i), (ii), and (iii) in {prf:ref}`cor-cc-translation-dichotomy`. The
+corollary as it stands, with its last sentence on open sets, is from a preprint of Lupini of 2026,
+posted on Zenodo, which has not been refereed (Corollary 8.4 of {cite}`LupiniOperatorImages2026`),
+and is proved here by its arguments. For the rest the text follows Hjorth's book
+{cite:p}`Hjorth2000` and Sections 8.2, 8.4, and 10.2 to 10.5 of Gao's book {cite:p}`Gao2009`,
+where the Polish subgroups of {prf:ref}`def-ellp` are called Polishable (Definition 8.2.3 of
+{cite}`Gao2009`).

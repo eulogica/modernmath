@@ -10,7 +10,8 @@ which Hjorth's turbulence theorem is proved.
 
 \begin{definition}[Properly generically ergodic actions]\label{def:properly-generically-ergodic}
 \uses{def:generically-ergodic, def:orbits}
-\source{\cite[Definition~3.1]{Hjorth2000}; \cite[Definition~10.1.6]{Gao2009}}
+\earliest{\cite[Definition~3.1, p.~37]{Hjorth2000} for actions}
+\origin{\cite[Definition~10.1.6, p.~226]{Gao2009} for equivalence relations}
 Let $G$ be a Polish group and $X$ a Polish $G$-space. The action is
 \emph{properly generically ergodic} if every orbit is dense and every orbit is
 meagre. More generally, an equivalence
@@ -21,7 +22,12 @@ $E$-class is meagre.
 
 \begin{theorem}\label{thm:invariant-maps-constant}
 \uses{def:properly-generically-ergodic, def:baire-property, cor:comeagre-translates}
-\source{\cite[Propositions~10.1.1 and~10.1.2]{Gao2009}; \cite[Theorem~3.2]{Hjorth2000}}
+\earliest{\cite[Theorem~3.2, and the remark after Corollary~3.3, p.~37]{Hjorth2000}, for maps into
+  $\mathbb{R}$ that are defined on all of $X$}
+\origin{\cite[Propositions~10.1.1 and~10.1.2, p.~224]{Gao2009} for maps into $2^{\mathbb{N}}$}
+\otherhypotheses{\cite[Theorem~8.46, p.~55]{Kechris1995} for invariant sets with the Baire property in
+  place of maps, and for every group $G$ of homeomorphisms of a Baire space such that for all nonempty
+  open sets $U$ and $V$ some $g\in G$ satisfies $g(U)\cap V\neq\emptyset$}
 Let $G$ be a Polish group and $X$ a Polish $G$-space such that $E^X_G$ is
 generically ergodic, and let $f$ be a Baire measurable map
 (Definition~\ref{def:baire-property}) from a comeagre
@@ -46,7 +52,8 @@ $C$, it is constant on $C$.
 
 \begin{lemma}\label{lem:dense-orbits-gdelta}
 \uses{def:orbits}
-\source{\cite[Lemma~3.4]{Hjorth2000}; \cite[Corollaries~3.3 and~3.5]{Hjorth2000}}
+\earliest{\cite[Lemma~3.4 and Corollaries~3.3 and~3.5, pp.~37--38]{Hjorth2000}}
+\origin{\cite[Proposition~6.1.9, p.~136]{Gao2009} for the first statement}
 Let $G$ be a Polish group and $X$ a Polish $G$-space with a dense orbit. Then the
 union of the dense orbits is an invariant dense $G_\delta$ subset of $X$. If moreover every orbit is meagre, this set is a
 properly generically ergodic Polish $G$-space, and $E^X_G\not\leq_B\mathrm{id}(Y)$
@@ -62,8 +69,10 @@ the dense orbits is the intersection of these sets.
 
 \begin{definition}[Generic $F$-ergodicity]\label{def:generically-f-ergodic}
 \uses{def:properly-generically-ergodic, def:baire-property}
-\source{\cite[Definitions~10.1.3, 10.1.4, and~10.1.6]{Gao2009};
-  \cite[Definition~3.6]{Hjorth2000}}
+\earliest{\cite[Definition~3.6, p.~38]{Hjorth2000}, with homomorphisms that are defined everywhere}
+\origin{\cite[Definitions~10.1.3, 10.1.4, and~10.1.6, pp.~224--226]{Gao2009};
+  \cite[Definition~12.1, p.~157]{Kechris2002}, with homomorphisms that are defined everywhere;
+  \cite[\S13.3, p.~157]{Kanovei2008}, with Borel generic homomorphisms}
 Let $E$ and $F$ be equivalence relations on Polish spaces $X$ and $Y$. A map
 $f\colon X\to Y$ is a \emph{homomorphism} of $E$ to $F$ if $x_1\mathrel{E}x_2$
 implies $f(x_1)\mathrel{F}f(x_2)$, and a \emph{generic homomorphism} if it is
@@ -77,14 +86,15 @@ $E$-class is meagre.
 
 \begin{proposition}\label{prop:generic-ergodicity-identity}
 \uses{def:generically-f-ergodic, thm:invariant-maps-constant}
-\source{\cite[Lemma~10.1.5]{Gao2009}}
+\origin{\cite[Lemma~10.1.5, p.~225]{Gao2009}}
 Let $G$ be a Polish group and $X$ a Polish $G$-space. Then $E^X_G$ is generically
 ergodic if and only if it is generically $\mathrm{id}(2^{\mathbb{N}})$-ergodic.
 \end{proposition}
 
 \begin{lemma}\label{lem:generic-ergodicity-nonreduction}
 \uses{def:generically-f-ergodic, def:baire-property, def:borel-reduction}
-\source{\cite[Lemma~10.1.7]{Gao2009}}
+\earliest{\cite[Lemma~13.3.2, pp.~157--158]{Kanovei2008}, for relations without comeagre classes}
+\origin{\cite[Lemma~10.1.7, p.~226]{Gao2009}}
 Let $E$ and $F$ be equivalence relations on Polish spaces $X$ and $Y$, with $X$
 nonempty. If $E$ is
 properly generically $F$-ergodic, there is no Baire measurable reduction of $E$
@@ -105,8 +115,11 @@ measurable (Proposition~\ref{prop:baire-property}~(1)), so $E\not\leq_BF$.
 
 \begin{remark}\label{rem:generic-ergodicity-uses}
 \uses{lem:generic-ergodicity-nonreduction, thm:dense-orbit-e0, thm:hjorth-turbulence, thm:e1-orbit}
-\source{\cite[Section~10.1]{Gao2009}; \cite[Theorem~3.18]{Hjorth2000};
-  \cite[Section~10.6]{Gao2009}}
+\earliest{\cite[Theorem~3.4.5, pp.~38--40]{BeckerKechris1996} for $E_0$}
+\earliest{\cite[Theorem~3.18, pp.~47--50]{Hjorth2000} for turbulent actions, and \cite[Theorem~8.2,
+  pp.~149--151]{Hjorth2000} for $E_1$}
+\origin{\cite[Theorem~6.2.1, pp.~137--139, and p.~226]{Gao2009} for $E_0$;
+  \cite[Theorem~10.6.1, pp.~241--243]{Gao2009} for $E_1$}
 In this terminology, Theorem~\ref{thm:dense-orbit-e0} says that a properly
 generically ergodic orbit equivalence relation on a nonempty Polish space
 continuously embeds $E_0$. Hjorth's turbulence theorem
@@ -118,29 +131,32 @@ Polish $S_\infty$-space $Y$, and the theorem that $E_1$ is not reducible to an o
 
 \history
 
-Glimm in 1961 \cite{Glimm1961Transformation} and Effros in 1965
-\cite{Effros1965} determined when the orbit space of an action has a well-behaved Borel structure, and
-Harrington, Kechris, and Louveau extended their dichotomy to all Borel equivalence relations in 1990
-\cite{HKL1990}. Hjorth remarks that the results on invariant maps in Theorem~\ref{thm:invariant-maps-constant}
-and Lemma~\ref{lem:dense-orbits-gdelta} are implicit in classical papers, such as that of Glimm, and appeared
+Glimm in 1961 \cite{Glimm1961Transformation} and Effros in 1965 \cite{Effros1965} determined when the orbit
+space of an action has a well-behaved Borel structure, as Harrington, Kechris, and Louveau report in the
+paper of 1990 that extends their dichotomy to all Borel equivalence relations \cite[p.~906]{HKL1990}. Hjorth
+remarks that the results on invariant maps in Theorem~\ref{thm:invariant-maps-constant} and
+Lemma~\ref{lem:dense-orbits-gdelta} are implicit in classical papers, such as that of Glimm, and appeared
 independently in several places \cite[Section~3.4.1]{Hjorth2000}.
 
 Generic $F$-ergodicity was defined by Hjorth, as a tool for the theory of turbulence. The aim was to find,
-for classification by countable structures, a parallel to the classical results on classification by points
-of a Polish space \cite[Definition~3.6 and Section~3.4.1]{Hjorth2000}. The theory dates from the middle of
-the 1990s, and the book of 2000 is its first publication. Hjorth records that Friedman had an earlier,
-unpublished argument for one example, the density ideal \cite[Section~3.4.2]{Hjorth2000}; Friedman
-published it in 2000 \cite{Friedman2000}. Kechris and Sofronidis established generic ergodicity with respect to
-the actions of $S_\infty$ for the unitary and the self-adjoint operators up to unitary equivalence
+for classification by countable structures, a parallel to the classical results on classification by
+points of a Polish space \cite[Definition~3.6 and Section~3.4.1]{Hjorth2000}. The theory dates from the
+middle of the 1990s. A survey of Hjorth and Kechris of 1997 states the theorem on turbulent actions
+\cite[Theorem~8.1, p.~337]{HjorthKechris1997}, and the proofs are in Hjorth's book of 2000. For one
+example, the density ideal, Friedman and Stanley had announced in 1989 that the equivalence relation of
+its cosets does not admit classification by countable structures \cite[p.~896]{FriedmanStanley1989}, as
+Hjorth records \cite[Section~3.4.2]{Hjorth2000}; Friedman published a proof in 2000
+\cite[Section~2]{Friedman2000}. Kechris and Sofronidis established generic ergodicity with respect to the
+actions of $S_\infty$ for the unitary and the self-adjoint operators up to unitary equivalence
 \cite{KechrisSofronidis2001}.
 
 Kechris and Louveau proved in 1997 that $E_1$ is not Borel reducible to an orbit equivalence relation of a
 Polish group \cite[Theorem~4.2]{KechrisLouveau1997}. The proof by generic homomorphisms, to which
-Remark~\ref{rem:generic-ergodicity-uses} refers, is due to Hjorth and is given by Gao
-\cite[Section~10.6]{Gao2009}.
+Remark~\ref{rem:generic-ergodicity-uses} refers, is due to Hjorth \cite[Theorem~8.2,
+pp.~149--151]{Hjorth2000}, and is given by Gao too \cite[Section~10.6]{Gao2009}.
 
 The text follows Section~3.1 of Hjorth's book \cite{Hjorth2000} and Section~10.1 of Gao's book
 \cite{Gao2009}. Hjorth calls an action properly generically ergodic when every orbit is dense and meagre;
 Gao asks that the orbit equivalence relation be generically ergodic with meagre classes. The definition of
-generic $F$-ergodicity with homomorphisms that are defined on a comeagre set is Gao's; in Hjorth's
-definition they are defined everywhere.
+generic $F$-ergodicity with homomorphisms that are defined on a comeagre set is Gao's; in the definitions
+of Hjorth and of Kechris \cite[Definition~12.1]{Kechris2002} they are defined everywhere.
