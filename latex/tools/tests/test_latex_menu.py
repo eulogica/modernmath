@@ -162,6 +162,31 @@ class LatexMenuTest(unittest.TestCase):
                          [f"part:{layout.unnumbered(slug)}" for slug, _, _ in layout.PARTS])
 
 
+class OtherViewsTest(unittest.TestCase):
+    """The links to the other views, under the menu of every page."""
+
+    def test_the_graphs_have_names_that_tell_them_apart_and_open_from_every_page(self):
+        for depth, prefix in ((0, ""), (1, "../")):   # a page, and the page of a tag
+            page = BeautifulSoup('<html><head></head><body><header></header><nav class="toc"></nav></body></html>',
+                                 "html.parser")
+            for _ in range(2):   # the second time changes nothing
+                postprocess.add_chrome(page, depth)
+            links = {a.get_text(): a["href"] for a in page.select("ul.extra-nav a")}
+            self.assertEqual(len(page.select("ul.extra-nav")), 1)
+            self.assertEqual(links["Dependency graphs by area"], f"{layout.SITE}/depgraph/")
+            self.assertEqual(links["Dependency graph of the areas"], f"{prefix}graph.html")
+            self.assertEqual(links["Interactive graphs"], f"{prefix}dep_graph_document.html")
+
+    def test_what_takes_the_focus_on_the_graph_of_the_areas_can_be_seen(self):
+        rules = dict(re.findall(r"^([^{}\n]+)\{([^{}]*)\}$", postprocess.CSS, re.M))
+        for part in (".graph-wrap", ".area-links", ".graph-wrap.areas a", ".area-links a"):
+            style, = [body for names, body in rules.items() if f"{part}:focus-visible" in names.split(",")]
+            self.assertRegex(style, r"outline:[23]px solid #")
+        # The row of headers stays at the top of the table, and must not cover the link with the focus.
+        self.assertIn("position:sticky", rules[".area-links thead th"])
+        self.assertIn("scroll-padding-top:5em", rules[".area-links"])
+
+
 class FootTest(unittest.TestCase):
     """The dropdown at the foot of a page, as myst/tools/source_links.py writes it."""
 

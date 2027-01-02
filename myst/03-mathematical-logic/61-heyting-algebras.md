@@ -22,14 +22,16 @@ This page defines lattices and Boolean algebras ({prf:ref}`def-lattice`) and Hey
 ({prf:ref}`def-heyting-algebra`). It shows that the implication is determined by the order and
 that Heyting algebras are distributive lattices ({prf:ref}`prop-heyting-adjunction`), and it
 gives the rules of computation of the implication ({prf:ref}`prop-implication-rules`) and of the
-pseudocomplement ({prf:ref}`prop-pseudocomplement-rules`). Boolean algebras, bounded chains, and
+pseudocomplement ({prf:ref}`prop-pseudocomplement-rules`). Heyting algebras can also be defined by identities
+alone ({prf:ref}`prop-heyting-identities`). Boolean algebras, bounded chains, and
 products of Heyting algebras are Heyting algebras ({prf:ref}`prop-heyting-examples`), and a
 Heyting algebra is a Boolean algebra exactly when $a\vee\neg a=1$ for every $a$, or
 $\neg\neg a=a$ for every $a$ ({prf:ref}`thm-boolean-heyting`). The complete Heyting algebras are
 the frames ({prf:ref}`def-frame` and {prf:ref}`thm-frame-heyting`); among them are the finite
 distributive lattices ({prf:ref}`cor-finite-distributive-heyting`) and the lattices of open sets
 of topological spaces ({prf:ref}`thm-open-sets-heyting`), and {prf:ref}`ex-heyting-not-boolean`
-works out the open sets of $\mathbb{R}$ above. After the homomorphisms of Heyting algebras
+works out the open sets of $\mathbb{R}$ above. A complete distributive lattice need not be a
+Heyting algebra ({prf:ref}`ex-distributive-not-heyting`). After the homomorphisms of Heyting algebras
 ({prf:ref}`def-heyting-homomorphism`), the page shows that the regular elements, those with
 $\neg\neg a=a$ ({prf:ref}`def-regular-element`), form a Boolean algebra, onto which
 $a\mapsto\neg\neg a$ is a homomorphism ({prf:ref}`thm-regular-boolean`); for the open sets of a
@@ -37,7 +39,9 @@ space they are the regular open sets ({prf:ref}`cor-regular-open-sets`). For a f
 algebra is complete ({prf:ref}`thm-regular-elements-frame`). Finally it proves, with
 prime filters ({prf:ref}`def-lattice-filter` and {prf:ref}`lem-prime-filter`), that every
 Heyting algebra is isomorphic to a subalgebra of the algebra of open sets of a topological space
-({prf:ref}`thm-heyting-representation`). {prf:ref}`rem-heyting-logic` describes the connection
+({prf:ref}`thm-heyting-representation`), and that the homomorphisms to the two-element algebra
+correspond to the maximal filters and separate the elements exactly when the algebra is Boolean
+({prf:ref}`prop-two-valued-heyting-homomorphisms`). {prf:ref}`rem-heyting-logic` describes the connection
 of these algebras with intuitionistic logic.
 
 Partial orders and chains are as in {prf:ref}`def-chain-partial-order`. The least
@@ -171,6 +175,44 @@ b\wedge(b\Rightarrow c)\leq c$, so $d\leq a\Rightarrow c$.
 
 (6) We have $(a\Rightarrow b)\wedge a'\leq(a\Rightarrow b)\wedge a\leq b\leq b'$, so
 $a\Rightarrow b\leq a'\Rightarrow b'$.
+:::
+
+:::{prf:proposition} Heyting algebras by identities
+:label: prop-heyting-identities
+
+Let $L$ be a lattice with a least element $0$ and a greatest element $1$, and let
+$\Rightarrow$ be a binary operation on $L$. Then $L$ is a Heyting algebra with the
+implication $\Rightarrow$ if and only if the following identities hold for all $a,b,c\in L$:
+
+1. $a\Rightarrow a=1$;
+2. $a\wedge(a\Rightarrow b)=a\wedge b$;
+3. $b\wedge(a\Rightarrow b)=b$;
+4. $a\Rightarrow(b\wedge c)=(a\Rightarrow b)\wedge(a\Rightarrow c)$.
+
+It is not assumed that $L$ is distributive. Since lattices with $0$ and $1$ are defined by identities as
+well, Heyting algebras are the sets with operations $\vee$, $\wedge$, $\Rightarrow$ and elements $0$, $1$
+that satisfy a certain finite list of identities.
+:::
+
+:::{prf:proof}
+In a Heyting algebra, (1) is {prf:ref}`prop-heyting-adjunction`(2), and (2), (3), and (4) are
+contained in {prf:ref}`prop-implication-rules`(1) and (3).
+
+Conversely, suppose that the identities hold, and let $a,b,c\in L$. If $c\leq a\Rightarrow b$, then
+$c\wedge a\leq(a\Rightarrow b)\wedge a=a\wedge b\leq b$ by (2). For the other direction, note first that
+$a\Rightarrow x\leq a\Rightarrow y$ whenever $x\leq y$, since then
+$a\Rightarrow x=a\Rightarrow(x\wedge y)=(a\Rightarrow x)\wedge(a\Rightarrow y)$ by (4). Moreover, by (4)
+and (1), $a\Rightarrow(c\wedge a)=(a\Rightarrow c)\wedge(a\Rightarrow a)=a\Rightarrow c$. So, if
+$c\wedge a\leq b$, then, by (3),
+$$
+c\leq a\Rightarrow c=a\Rightarrow(c\wedge a)\leq a\Rightarrow b.
+$$
+Hence $c\leq a\Rightarrow b$ if and only if $c\wedge a\leq b$, and $L$ is a Heyting algebra with the
+implication $\Rightarrow$.
+
+A set with two operations $\vee$ and $\wedge$ is a lattice if and only if the identities of
+{prf:ref}`def-lattice` hold, and then $0$ is its least element and $1$ its greatest element if and only
+if $0\wedge a=0$ and $a\wedge1=a$ for every $a$. This gives the last assertion.
 :::
 
 :::{prf:proposition} Rules for the pseudocomplement
@@ -358,6 +400,22 @@ $\{s_1,\dots,s_n\}$ and $\{a\wedge b_i:i\in I\}=\{a\wedge s_1,\dots,a\wedge s_n\
 law says $a\wedge(s_1\vee\dots\vee s_n)=(a\wedge s_1)\vee\dots\vee(a\wedge s_n)$, which
 follows from the distributive law by induction on $n$. So $L$ is a frame, and a complete
 Heyting algebra by {prf:ref}`thm-frame-heyting`.
+:::
+
+:::{prf:example} A complete distributive lattice that is not a Heyting algebra
+:label: ex-distributive-not-heyting
+
+{prf:ref}`cor-finite-distributive-heyting` does not extend to infinite lattices, even if they are
+complete. Let $L$ be the set whose elements are the finite subsets of $\mathbb{N}$ and $\mathbb{N}$ itself,
+ordered by inclusion. The union and the intersection of two elements of $L$ belong to $L$, so $L$ is a
+distributive lattice, in which the join is the union and the meet is the intersection, with least element
+$\emptyset$ and greatest element $\mathbb{N}$. It is complete: the least upper bound of a subset $S$ of $L$ is
+the union of the elements of $S$ if this union is finite, and $\mathbb{N}$ otherwise. But $L$ is not a Heyting
+algebra, since there is no largest $c\in L$ with $c\wedge\{0\}=\emptyset$, as there would be by
+{prf:ref}`prop-heyting-adjunction`(1). Indeed, such an element $c$ is a finite set with $0\notin c$,
+so there is $m\in\mathbb{N}\setminus c$ with $m\neq0$, and $c\cup\{m\}$ is a larger one. So $L$ is not a frame
+either, by {prf:ref}`thm-frame-heyting`: the least upper bound of the sets $\{n\}$ with $n\neq0$ is
+$\mathbb{N}$, and $\{0\}\wedge\mathbb{N}=\{0\}$, whereas $\{0\}\wedge\{n\}=\emptyset$ for every $n\neq0$.
 :::
 
 :::{prf:theorem} Open sets form a complete Heyting algebra
@@ -616,6 +674,71 @@ $P\in h(a\Rightarrow b)$. So $h$ is a homomorphism of Heyting algebras, and an i
 of $H$ onto its image, which is a Heyting subalgebra of $\mathcal{O}(X)$.
 :::
 
+:::{prf:proposition} Homomorphisms to the two-element algebra
+:label: prop-two-valued-heyting-homomorphisms
+
+Let $H$ be a Heyting algebra, and let $\{0,1\}$ be the chain with $0<1$, which is a Boolean algebra.
+
+1. For a subset $P$ of $H$ the following are equivalent:
+   (a) $P$ is a *maximal filter*, that is, a proper filter that is contained in no other proper filter;
+   (b) $P$ is a filter, and for every $a\in H$ either $a\in P$ or $\neg a\in P$, but not both;
+   (c) $P=h^{-1}(1)$ for a homomorphism of Heyting algebras $h\colon H\to\{0,1\}$.
+2. Every maximal filter in $H$ is prime. If $H$ is a Boolean algebra, every prime filter in $H$ is
+   maximal. In a chain $\{0,t,1\}$ with $0<t<1$, the filter $\{1\}$ is prime but not maximal.
+3. For every $a\in H$ with $a\neq0$ there is a homomorphism of Heyting algebras $h\colon H\to\{0,1\}$ with
+   $h(a)=1$. An element $b$ of $H$ satisfies $h(b)=1$ for every homomorphism of Heyting algebras
+   $h\colon H\to\{0,1\}$ if and only if $\neg\neg b=1$.
+4. The algebra $H$ is a Boolean algebra if and only if for any two distinct elements $a,b$ of $H$ there is a
+   homomorphism of Heyting algebras $h\colon H\to\{0,1\}$ with $h(a)\neq h(b)$.
+:::
+
+:::{prf:proof}
+A filter contains $1$, and it is proper if and only if it does not contain $0$. In $\{0,1\}$ we have
+$\neg0=1$, $\neg1=0$, and $x\Rightarrow y=0$ only for $x=1$ and $y=0$
+({prf:ref}`prop-heyting-examples`(2)).
+
+(1) (a) implies (b). Let $P$ be a maximal filter and $a\in H$. Since $a\wedge\neg a=0\notin P$
+({prf:ref}`prop-pseudocomplement-rules`(1)), $P$ does not contain both $a$ and $\neg a$. Suppose that
+$a\notin P$. The set $\{x\in H:x\geq p\wedge a\text{ for some }p\in P\}$ is a filter that contains $P$ and $a$,
+so it is not proper, and there is $p\in P$ with $p\wedge a=0$. Then $p\leq\neg a$, and $\neg a\in P$.
+
+(b) implies (c). Let $h(a)=1$ if $a\in P$ and $h(a)=0$ otherwise. We have $1\in P$, so that
+$0=\neg1\notin P$; thus $h(1)=1$ and $h(0)=0$. A filter contains $a\wedge b$ if and only if it contains $a$ and
+$b$, so $h$ preserves the meet. If $a\in P$ or $b\in P$, then $a\vee b\in P$. Otherwise $\neg a$ and $\neg b$
+belong to $P$, and so does $\neg a\wedge\neg b=\neg(a\vee b)$
+({prf:ref}`prop-pseudocomplement-rules`(3)); hence $a\vee b\notin P$. So $h$ preserves the join. For
+the implication, recall that $\neg a\leq a\Rightarrow b$ and $b\leq a\Rightarrow b$, by
+{prf:ref}`prop-pseudocomplement-rules`(3) and {prf:ref}`prop-implication-rules`(1). If $a\notin P$, then
+$\neg a\in P$, so $a\Rightarrow b\in P$; if $b\in P$, then also $a\Rightarrow b\in P$. If $a\in P$ and
+$b\notin P$, then $a\Rightarrow b\notin P$, since $a\wedge(a\Rightarrow b)\leq b$. So
+$h(a\Rightarrow b)=h(a)\Rightarrow h(b)$ in all cases.
+
+(c) implies (a). The homomorphism $h$ preserves the order and the meet, $h(1)=1$, and $h(0)=0$, so $P=h^{-1}(1)$
+is a proper filter. Let $F$ be a filter that contains $P$ and an element $a\notin P$. Then $h(a)=0$, so
+$h(\neg a)=\neg h(a)=1$ and $\neg a\in P\subseteq F$. Hence $0=a\wedge\neg a\in F$, and $F$ is not proper.
+
+(2) Let $P=h^{-1}(1)$ be a maximal filter, with $h$ as in (c). If $a\vee b\in P$, then $h(a)\vee h(b)=1$, so
+$h(a)=1$ or $h(b)=1$. So $P$ is prime. Let $H$ be a Boolean algebra and $P$ a prime filter in $H$. For every
+$a\in H$, $a\vee\neg a=1\in P$ by {prf:ref}`thm-boolean-heyting`, so $P$ contains $a$ or $\neg a$, and not
+both, since $a\wedge\neg a=0\notin P$. By (1), $P$ is maximal. In the chain $\{0,t,1\}$, the filter $\{1\}$ is
+prime, since a join of two elements different from $1$ is different from $1$, and it is contained in the proper
+filter $\{t,1\}$.
+
+(3) Let $a\neq0$. The set of filters in $H$ that contain $a$ but not $0$ contains $\{x\in H:a\leq x\}$, and
+the union of a nonempty chain of such filters is such a filter. By {prf:ref}`thm-zorn-lemma`(2), this set
+has a maximal element $P$. A proper filter that contains $P$ contains $a$ but not $0$, so it is equal to $P$;
+thus $P$ is a maximal filter, and (1) gives $h$ with $h(a)=1$. Let now $b\in H$. If $\neg\neg b=1$, then
+$\neg\neg h(b)=h(\neg\neg b)=1$ for every $h$, so $h(b)=1$. If $\neg\neg b\neq1$, then $\neg b\neq0$, since
+$\neg0=1$; so there is $h$ with $h(\neg b)=1$, and then $h(b)\neq1$.
+
+(4) For every $a\in H$ and every homomorphism $h\colon H\to\{0,1\}$,
+$h(\neg\neg a)=\neg\neg h(a)=h(a)$. So, if the homomorphisms to $\{0,1\}$ separate the elements of $H$, then
+$\neg\neg a=a$ for every $a$, and $H$ is a Boolean algebra by {prf:ref}`thm-boolean-heyting`. Conversely, let
+$H$ be a Boolean algebra and $a\neq b$. Exchanging $a$ and $b$ if necessary, we may assume that $a\not\leq b$.
+Then $a\wedge\neg b\neq0$, since otherwise $a\leq\neg\neg b=b$. By (3) there is $h$ with
+$1=h(a\wedge\neg b)=h(a)\wedge\neg h(b)$, that is, $h(a)=1$ and $h(b)=0$.
+:::
+
 :::{prf:remark} Intuitionistic logic
 :label: rem-heyting-logic
 
@@ -678,6 +801,13 @@ $T_0$, and derives the result from Theorem IV.3.1, pp. 57–58 of {cite}`Rasiowa
 algebraic characterisation of intuitionistic logic is the subject of Chapter XI of
 {cite}`Rasiowa1974`.
 
+The identities of {prf:ref}`prop-heyting-identities` are those of Mac Lane and Moerdijk (Section I.8,
+Proposition 3, p. 54 of {cite}`MacLaneMoerdijk1992`); Blyth gives a set of three
+identities, one of which is (2) (pp. 113–114 of {cite}`Blyth2005`). {prf:ref}`ex-distributive-not-heyting` is also in Blyth's book, for the finite subsets
+of any infinite set (Example 5.10, pp. 68–69 of {cite}`Blyth2005`). Balbes and Horn state
+{prf:ref}`prop-two-valued-heyting-homomorphisms`(1) in 1970, and deduce it from a book of Rasiowa and
+Sikorski (Lemma 4.2, p. 555 of {cite}`BalbesHorn1970`).
+
 % formalisation-note
 
 Most statements on this page are formalised in Mathlib: in the files `Basic`,
@@ -697,8 +827,9 @@ complete lattices with the structure of a Heyting algebra. Mathlib also treats c
 and bi-Heyting algebras, and Heyting algebras without a least element, which this page
 does not. Mathlib proves {prf:ref}`thm-regular-boolean` only in part: there,
 $a\Rightarrow b$ is regular when both $a$ and $b$ are, and the map $a\mapsto\neg\neg a$ is
-not stated to be a homomorphism of Heyting algebras. {prf:ref}`ex-heyting-not-boolean` and
-{prf:ref}`rem-heyting-logic` are not linked to Mathlib, nor are the frame homomorphisms of
+not stated to be a homomorphism of Heyting algebras. {prf:ref}`prop-heyting-identities`,
+{prf:ref}`prop-two-valued-heyting-homomorphisms`, {prf:ref}`ex-distributive-not-heyting`,
+{prf:ref}`ex-heyting-not-boolean`, and {prf:ref}`rem-heyting-logic` are not linked to Mathlib, nor are the frame homomorphisms of
 {prf:ref}`def-heyting-homomorphism`; Mathlib does not define Heyting subalgebras.
 Mathlib states neither the representation theorem ({prf:ref}`thm-heyting-representation`)
 nor {prf:ref}`cor-regular-open-sets`, although its Boolean algebra of regular elements

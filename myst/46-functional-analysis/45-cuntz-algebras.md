@@ -104,9 +104,11 @@ extension group of $\mathcal{O}_n$, which is $\mathbb{Z}/(n-1)\mathbb{Z}$.
 :::{prf:remark}
 :label: rem-cuntz-k-theory
 
-For a unital C*-algebra $A$, let $K_1(A)$ be the inductive limit
-of the groups $GL_k(A)/GL_k^0(A)$, where $GL_k(A)$ is the group of invertible
-elements of $M_k(A)$, $GL_k^0(A)$ is the connected component of its identity,
+Let $A$ be a C*-algebra, with or without unit, and let $A^+$ and the scalar part $s(x)$ of a matrix $x$ over $A^+$ be
+as in {prf:ref}`def-k-zero-cstar`. Let $GL_k(A)$ be the group of the invertible matrices $x\in M_k(A^+)$ with $s(x)=1$. If
+$A$ has a unit, then $A^+\cong A\times\mathbb{C}$, and $GL_k(A)$ is identified with the group of the invertible elements of
+$M_k(A)$. Let $K_1(A)$ be the inductive limit
+of the groups $GL_k(A)/GL_k^0(A)$, where $GL_k^0(A)$ is the connected component of the identity of $GL_k(A)$,
 and $GL_k(A)$ is mapped into $GL_{k+1}(A)$ by $x\mapsto\mathrm{diag}(x,1)$. With $K_0$ as in
 {prf:ref}`def-k-zero-cstar`, for $2\leq n<\infty$,
 

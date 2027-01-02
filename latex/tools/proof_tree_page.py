@@ -314,9 +314,12 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,32%);min-heig
 .n{cursor:pointer}.n:hover rect{stroke:var(--accent);stroke-width:2}.n:focus{outline:none}.n:focus-visible rect{stroke:var(--accent);stroke-width:3}
 .n.sel rect{stroke:var(--ink);stroke-width:3}.n.dep rect{stroke:var(--accent);stroke-width:2.4;fill:var(--accent-wash)}.n.use rect{stroke:var(--warm);stroke-width:2.4;fill:var(--warm-wash)}
 .n.main.dep rect,.n.main.use rect{fill:var(--accent)}.n.hit rect{stroke:var(--warm);stroke-width:2.6}
-.e{fill:none;stroke:var(--faint);stroke-width:1.1;opacity:.85}.e.st{stroke-dasharray:5 4}.e.ci{stroke-dasharray:1.5 3}.e.hid{stroke-dasharray:2 5;opacity:.6}
-.e.dep{stroke:var(--accent);stroke-width:2;opacity:1}.e.use{stroke:var(--warm);stroke-width:2;opacity:1}.dim{opacity:.16}
-#arw path{fill:var(--faint)}#arw-d path{fill:var(--accent)}#arw-u path{fill:var(--warm)}
+.e{fill:none;stroke:var(--faint);stroke-width:1.1;stroke-opacity:.85;marker-end:url(#arw)}.e.dim{stroke-opacity:.16;marker-end:url(#arw-x)}
+.e.st{stroke-dasharray:5 4}.e.ci{stroke-dasharray:1.5 3}.e.hid{stroke-dasharray:2 5;stroke-opacity:.6;marker-end:url(#arw-h)}
+.far .e{stroke-dasharray:none}
+.e.dep{stroke:var(--accent);stroke-width:2;stroke-opacity:1;marker-end:url(#arw-d)}.e.use{stroke:var(--warm);stroke-width:2;stroke-opacity:1;marker-end:url(#arw-u)}
+.n.dim :is(rect,circle,text){fill-opacity:.16;stroke-opacity:.16}
+#arw path{fill:var(--faint);fill-opacity:.85}#arw-h path{fill:var(--faint);fill-opacity:.6}#arw-x path{fill:var(--faint);fill-opacity:.16}#arw-d path{fill:var(--accent)}#arw-u path{fill:var(--warm)}
 aside{padding:20px 22px 28px;overflow:auto;max-height:calc(100vh - 60px);position:sticky;top:57px}
 aside h2{font-size:24px;line-height:1.15;margin:0 0 4px;font-weight:600}aside .meta{font:400 13px/1.45 system-ui,sans-serif;color:var(--soft);margin:0 0 6px}
 .links{font:500 13px/1.5 system-ui,sans-serif;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:4px 14px}.links a{color:var(--accent)}
@@ -340,9 +343,12 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 <div class="bar"><input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, pages, areas, and classes of MSC2020">
 <label class="tg"><input type="checkbox" id="t-def"> Definitions</label><label class="tg"><input type="checkbox" id="t-aside"> Remarks and examples</label>
 <label class="tg"><input type="checkbox" id="t-ext" checked> Cited results</label><label class="tg"><input type="checkbox" id="t-all"> Implied edges</label>
+<button class="btn" id="whole" type="button" title="Every statement and every link declared between statements, without the cited results">Complete graph</button>
 <span class="focus" id="focus"><span id="focus-t"></span><button class="btn" id="unfocus" type="button">Show all</button></span></div>
 <main><div class="map" id="map"><svg id="svg" role="img" aria-label="Dependency graph"><defs>
 <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
+<marker id="arw-h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
+<marker id="arw-x" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
 <marker id="arw-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
 <marker id="arw-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker></defs><g id="vp"><g id="eg"></g><g id="ng"></g></g></svg>
 <div class="legend"><span><i class="m"></i>main result</span><span><i></i>result</span><span><i class="d"></i>definition</span><span><i class="x"></i>cited result</span><span><i class="o"></i>conjecture</span><span><s></s>used in a proof</span><span><s class="st"></s>used in a statement</span><span><i class="st c"></i>certified by a proof assistant</span><span><i class="st p"></i>published</span><span><i class="st o"></i>only in preprints</span><span><i class="lean"></i>definition formalised in Lean</span></div>
@@ -420,15 +426,18 @@ function layout(V,E){
   return{P,L,segs}
 }
 function fitT(t,max){if(tw(t,'italic 11.5px Georgia')<=max)return t;let s=t;while(s.length>4&&tw(s+'…','italic 11.5px Georgia')>max)s=s.slice(0,-1);return s+'…'}
-let G=null,LY=null,drawn=false;
+let G=null,LY=null,drawn=false,redraw=0;
+// A large graph takes seconds to draw: boxes ticked one after the other share one redraw.
+function drawSoon(){clearTimeout(redraw);redraw=setTimeout(draw,G&&G.V.length>2000?400:0)}
 function draw(){
+  clearTimeout(redraw);
   G=graph();LY=layout(G.V,G.E);
   const eg=[],ng=[];
   for(const{e,pts}of LY.segs){
     const ps=pts.map((p,i)=>({x:p.x,y:i===0?p.y-p.h/2:i===pts.length-1?p.y+p.h/2+2:p.y}));
     let d=`M${ps[0].x},${ps[0].y}`;for(let i=1;i<ps.length;i++){const p=ps[i-1],q=ps[i],m=(p.y-q.y)/2;d+=` C${p.x},${p.y-m} ${q.x},${q.y+m} ${q.x},${q.y}`}
     const c=['e',e.via==='statement'?'st':'',e.basis==='cite'?'ci':'',e.hid?'hid':''].join(' ');
-    eg.push(`<path class="${c}" data-s="${esc(e.s)}" data-t="${esc(e.t)}" d="${d}" marker-end="url(#arw)"></path>`)}
+    eg.push(`<path class="${c}" data-s="${esc(e.s)}" data-t="${esc(e.t)}" d="${d}"></path>`)}
   for(const p of LY.P.values()){const n=p.n;const c=['n','k-'+n.kind,'f-'+n.fam,n.main?'main':'',n.st?'st-'+n.st:(n.lean?'lean lean-'+n.lean.s:'')].join(' ');
     ng.push(`<g class="${c}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.name+(n.title?' ('+n.title+')':''))}" transform="translate(${p.x},${p.y})"><title>${esc(n.name+(n.title?' — '+n.title:''))}</title><rect x="${-p.w/2}" y="${-p.h/2}" width="${p.w}" height="${p.h}" rx="${n.fam==='definition'?12:5}"></rect>${n.st?`<circle class="sm" cx="${p.w/2-6}" cy="${-p.h/2+6}" r="3.8"></circle>`:(n.lean?`<circle class="lm" cx="${p.w/2-6}" cy="${-p.h/2+6}" r="3.6"></circle>`:'')}<text text-anchor="middle" y="${p.t?-3:4}">${esc(n.short)}</text>${p.t?`<text class="t" text-anchor="middle" y="12">${esc(p.t)}</text>`:''}</g>`)}
   $('#eg').innerHTML=eg.join('');$('#ng').innerHTML=ng.join('');
@@ -445,7 +454,9 @@ function fit(first){const r=$('#map').getBoundingClientRect(),[a,b,c,d]=bbox(),p
     for(const m of pts){const x0=m.x-W/2,y0=m.y-top;let c=0;for(const p of all)if(p.x>x0&&p.x<x0+W&&p.y>y0&&p.y<y0+H)c++;if(c>most){most=c;p0=m}}
     S.x=r.width/2-p0.x*S.k;S.y=90-p0.y*S.k}
   apply()}
-function apply(){$('#vp').setAttribute('transform',`translate(${S.x},${S.y}) scale(${S.k})`)}
+// Zoomed out so far that a dash is under a pixel, the edges are drawn without dashes: they cannot be
+// seen, and cutting the long edges of the whole graph into them takes the browser many seconds.
+function apply(){$('#vp').classList.toggle('far',S.k<.2);$('#vp').setAttribute('transform',`translate(${S.x},${S.y}) scale(${S.k})`)}
 function zoom(f,cx,cy){const r=$('#map').getBoundingClientRect();cx??=r.width/2;cy??=r.height/2;const k=Math.max(.08,Math.min(4,S.k*f));S.x=cx-(cx-S.x)*k/S.k;S.y=cy-(cy-S.y)*k/S.k;S.k=k;apply()}
 function centre(id){const p=LY&&LY.P.get(id);if(!p)return;const r=$('#map').getBoundingClientRect();if(S.k<.7)S.k=.9;S.x=r.width/2-p.x*S.k;S.y=r.height/2-p.y*S.k;apply()}
 function setHash(){const h=S.focus&&S.focus.dir==='up'?'tree='+S.focus.id:(S.sel||'');try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}catch(e){}}
@@ -453,7 +464,7 @@ function paint(){
   const sel=S.sel,dset=new Set(),uset=new Set();
   if(sel){for(const e of G.All){if(e.t===sel)dset.add(e.s);if(e.s===sel)uset.add(e.t)}}
   for(const g of document.querySelectorAll('#ng .n')){const id=g.dataset.id;g.classList.toggle('sel',id===sel);g.classList.toggle('dep',dset.has(id));g.classList.toggle('use',uset.has(id));g.classList.toggle('dim',!S.focus&&!!sel&&id!==sel&&!dset.has(id)&&!uset.has(id))}
-  for(const p of document.querySelectorAll('#eg .e')){const s=p.dataset.s,t=p.dataset.t;const d=sel&&t===sel,u=sel&&s===sel;p.classList.toggle('dep',!!d);p.classList.toggle('use',!!u);p.classList.toggle('dim',!S.focus&&!!sel&&!d&&!u);p.setAttribute('marker-end',d?'url(#arw-d)':u?'url(#arw-u)':'url(#arw)')}
+  for(const p of document.querySelectorAll('#eg .e')){const s=p.dataset.s,t=p.dataset.t;const d=sel&&t===sel,u=sel&&s===sel;p.classList.toggle('dep',!!d);p.classList.toggle('use',!!u);p.classList.toggle('dim',!S.focus&&!!sel&&!d&&!u)}
   panel();setHash();
 }
 function origin(n){return{proved:'Proved here',cited:'Quoted from the literature',stated:n.fam==='result'?'No proof here':'',external:'Cited, not proved here'}[n.origin]||''}
@@ -492,7 +503,9 @@ svg.addEventListener('keydown',ev=>{const g=ev.target.closest&&ev.target.closest
 document.addEventListener('keydown',ev=>{if(ev.target.tagName==='INPUT')return;if(ev.key==='Escape'){S.sel=null;paint()}if(ev.key==='+'||ev.key==='=')zoom(1.25);if(ev.key==='-')zoom(.8);if(ev.key==='f')fit()});
 $('#zi').onclick=()=>zoom(1.25);$('#zo').onclick=()=>zoom(.8);$('#zf').onclick=()=>fit();
 $('#unfocus').onclick=()=>{S.focus=null;draw()};
-for(const[id,key]of[['#t-def','def'],['#t-aside','aside'],['#t-ext','ext'],['#t-all','all']])$(id).onchange=e=>{S[key]=e.target.checked;draw()};
+const boxes=[['#t-def','def'],['#t-aside','aside'],['#t-ext','ext'],['#t-all','all']];
+for(const[id,key]of boxes)$(id).onchange=e=>{S[key]=e.target.checked;drawSoon()};
+$('#whole').onclick=()=>{Object.assign(S,{def:true,aside:true,ext:false,all:true,focus:null});for(const[id,key]of boxes)$(id).checked=S[key];drawSoon()};
 document.addEventListener('click',ev=>{const b=ev.target.closest('[data-go],a.ref[data-id]');if(!b)return;ev.preventDefault();select(b.dataset.go||b.dataset.id,true)});
 const q=$('#q');const hits=()=>{const s=q.value.trim().toLowerCase();return s?D.nodes.filter(n=>(n.name+' '+n.short+' '+(n.title||'')+' '+n.id).toLowerCase().includes(s)):[]};
 const light=ids=>{const h=new Set(ids);for(const g of document.querySelectorAll('#ng .n'))g.classList.toggle('hit',h.has(g.dataset.id))};
