@@ -1064,6 +1064,10 @@ stem	primary	secondary	note
 52-convex-and-discrete-geometry/05-linear-inequalities-and-farkas-lemma	52A20	15A39 90C05	Farkas's lemma and the elimination of variables (15A39); the basis of linear programming (90C05)
 52-convex-and-discrete-geometry/07-convex-functions-of-several-variables	52A41	26B25	convex functions, their gradients and Hessian matrices (26B25)
 52-convex-and-discrete-geometry/08-brunn-minkowski-inequality	52A40	28A75	
+52-convex-and-discrete-geometry/17-convex-cones	52A05	46A22 46A40	the bipolar theorem and the extension of linear forms (46A22); the positive cones of ordered vector spaces (46A40)
+52-convex-and-discrete-geometry/18-faces-of-convex-cones	52A05	06B23	the complete lattice of faces (06B23)
+52-convex-and-discrete-geometry/19-tensor-products-of-convex-cones	52A20	15A69 46A40	tensor products of vector spaces (15A69); tensor products of ordered vector spaces (46A40)
+52-convex-and-discrete-geometry/20-strictly-convex-sets-and-norms	52A07	46B04 46B20	isometries between normed spaces (46B04); the geometry of strictly convex norms (46B20)
 52-convex-and-discrete-geometry/06-polyhedra-and-polytopes	52B11	90C05	polyhedra in Euclidean spaces; the vertices of a polyhedron in linear programming (90C05)
 52-convex-and-discrete-geometry/09-characters-of-a-lattice-and-small-vectors	52C07	11H31 11J71	
 52-convex-and-discrete-geometry/10-optimal-metrics-for-integral-lattices	52C07	11H06 11J71	
