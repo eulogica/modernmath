@@ -11,6 +11,7 @@ This page contains the following statements.
 \item Proposition~\ref{prop:strict-convexity-and-segments}: strict convexity and segments in the boundary.
 \item Proposition~\ref{prop:extreme-points-of-strictly-convex-sets}: the extreme points of a strictly convex set.
 \item Definition~\ref{def:strictly-convex-space} and Theorem~\ref{thm:characterisations-of-strictly-convex-spaces}: strictly convex normed spaces and their descriptions.
+\item Proposition~\ref{prop:convex-combinations-in-strictly-convex-sets}: convex combinations of several points.
 \item Proposition~\ref{prop:equality-in-the-triangle-inequality}: equality in the triangle inequality for several vectors.
 \item Example~\ref{ex:strictly-convex-spaces}: inner product spaces, uniformly convex spaces, and a strictly convex norm on $c_0$.
 \item Proposition~\ref{prop:betweenness-in-strictly-convex-spaces}: points between two points.
@@ -121,6 +122,25 @@ By (2) we have $x'=y'$, so $y=cx$ with $c=\|y\|/\|x\|$.
 $f(x)=f(y)=1$, in contradiction to (6).
 \end{proof}
 
+\begin{proposition}[Convex combinations in strictly convex sets]\label{prop:convex-combinations-in-strictly-convex-sets}
+\uses{def:strictly-convex-set, def:strictly-convex-space, def:convex-hull}
+Let $z_1,\dots,z_n$ be points of $E$, and let $w_1,\dots,w_n>0$ be numbers with $w_1+\dots+w_n=1$.
+\begin{enumerate}
+\item If the points $z_i$ belong to a strictly convex set $S$ and are not all equal, then $\sum_iw_iz_i\in\operatorname{int}S$.
+\item Let $E=X$ be a strictly convex normed space, $p\in X$, and $r\ge0$ with $\|z_i-p\|\le r$ for all $i$. If the points $z_i$ are not all equal, then $\|\sum_iw_iz_i-p\|<r$. So every point $x$ of the convex hull of $\{z_1,\dots,z_n\}$ that is different from $z_1,\dots,z_n$ satisfies $\|x-p\|<r$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:strictly-convex-sets, thm:convex-hull-combinations}
+(1) Let $x=\sum_iw_iz_i$. Since the points are not all equal, there is $i$ with $z_i\ne x$, and $w_i<1$. The point $y=\frac1{1-w_i}\sum_{j\ne i}w_jz_j$ belongs to the convex set $S$, and $x=w_iz_i+(1-w_i)y$. If $y=z_i$, then $x=z_i$, which is not the case. So $x\in\operatorname{int}S$, because $S$ is strictly convex.
+
+(2) Since the points are not all equal, $r>0$. The closed ball with centre $p$ and radius $r$ is strictly convex by Proposition~\ref{prop:strictly-convex-sets}(3), and its interior is the open ball. So the first assertion follows from (1). By Theorem~\ref{thm:convex-hull-combinations} a point $x$ of the convex hull is a convex combination of some of the points $z_i$
+with positive weights. If these points are all equal, then $x$ is one of them. Otherwise the first assertion applies.
+\end{proof}
+
+For example, all points of a triangle in the Euclidean plane other than the vertices have a smaller distance from a given point $p$ than the vertex that is farthest from $p$.
+
 \begin{proposition}[Equality in the triangle inequality]\label{prop:equality-in-the-triangle-inequality}
 \uses{def:strictly-convex-space}
 Let $X$ be strictly convex and let $x_1,\dots,x_n\in X$. Then $\|x_1+\dots+x_n\|=\|x_1\|+\dots+\|x_n\|$ if and only if there is $v\in X$ with $x_i=\|x_i\|v$ for all $i$.
@@ -167,6 +187,7 @@ passing to an equivalent norm (Proposition~\ref{prop:reflexive-permanence}), but
 
 \begin{proposition}[Points between two points]\label{prop:betweenness-in-strictly-convex-spaces}
 \uses{def:strictly-convex-space}
+\origin{\cite[Lemma~2, pp.~655--656]{Baker1971} (for the last assertion of item (2))}
 Let $X$ be strictly convex and let $x,y,p,q\in X$.
 \begin{enumerate}
 \item We have $\|x-p\|+\|p-y\|=\|x-y\|$ if and only if $p\in[x,y]$.
@@ -199,7 +220,8 @@ Theorem~\ref{thm:characterisations-of-strictly-convex-spaces}(5) there are $x\ne
 
 \begin{theorem}[Isometries into strictly convex spaces]\label{thm:isometries-into-strictly-convex-spaces}
 \uses{def:strictly-convex-space}
-\origin{\cite[Theorem~1.1, p.~2, and Lemma~1.2 with its proof, pp.~2 and~6]{MuraskoSzczepanski2026} (for the first assertion)}
+\earliest{\cite[Theorem, pp.~656--657]{Baker1971} (for the first assertion)}
+\origin{\cite[p.~657]{Baker1971} (for the converse); \cite[Theorem~1.1, p.~2, and Lemma~1.2 with its proof, pp.~2 and~6]{MuraskoSzczepanski2026} (for the first assertion)}
 Let $X$ and $Y$ be real normed spaces, and let $f\colon X\to Y$ be a map with $\|f(x)-f(y)\|=\|x-y\|$ for all $x,y\in X$. If $Y$ is strictly convex, then the map $x\mapsto f(x)-f(0)$ is linear.
 
 Conversely, if $Y$ is not strictly convex, then there is a map $f\colon\mathbb{R}\to Y$ with $f(0)=0$ and $\|f(s)-f(t)\|=|s-t|$ for all $s,t\in\mathbb{R}$ that is not linear.
@@ -223,11 +245,11 @@ an equivalent strictly convex norm, while several classical separable spaces hav
 Megginson, which treats the property in detail \cite[pp.~426--427]{Megginson1998}. Megginson also attributes the description of strict convexity by supporting hyperplanes, which is condition (6) of Theorem~\ref{thm:characterisations-of-strictly-convex-spaces}, to a paper of Ruston of 1949, and the existence of nearest points in closed convex
 subsets of reflexive strictly convex spaces to Day \cite[Theorem~5.1.15, p.~434, and Corollary~5.1.19, p.~435]{Megginson1998}.
 
-Mazur and Ulam proved in 1932 that every surjective isometry between real normed spaces is affine; a short proof was given by Nica \cite{Nica2013}. Theorem~\ref{thm:isometries-into-strictly-convex-spaces}, in which surjectivity is replaced by a condition on the target, was proved by Baker in 1971, according to Murasko and Szczepański, who follow his proof
-and extend it to other situations \cite[pp.~1--2 and~6]{MuraskoSzczepanski2026}. Dovgoshey, Prestin, and Shevchuk report that Baker also proved the converse \cite[Section~4]{DovgosheyPrestinShevchuk2023}.
+Mazur and Ulam proved in 1932 that every surjective isometry between real normed spaces is affine; a short proof was given by Nica \cite{Nica2013}. Theorem~\ref{thm:isometries-into-strictly-convex-spaces}, in which surjectivity is replaced by a condition on the target, was proved by Baker in 1971, together with the converse. The example for the converse
+follows a paper of Fischer and Muszély of 1967 \cite[pp.~655--657]{Baker1971}. Murasko and Szczepański follow the proof of Baker and extend it to other situations \cite[pp.~1--2 and~6]{MuraskoSzczepanski2026}.
 
 % formalisation-note
 
 The statements are formalised in Mathlib. Strictly convex sets are in \nolinkurl{Mathlib/Analysis/Convex/Strict.lean} (by Yaël Dillies) and \nolinkurl{Mathlib/Analysis/Convex/Topology.lean} (by Alexander Bentkamp and Yury Kudryashov), their extreme points in \nolinkurl{Mathlib/Analysis/Convex/Strict/Extreme.lean} (by Monica Omar), strictly convex normed spaces in
-\nolinkurl{Mathlib/Analysis/Convex/StrictConvexSpace.lean} (by Yaël Dillies and Yury Kudryashov), equality in the triangle inequality for several vectors in \nolinkurl{Mathlib/Analysis/Convex/TriangleEquality.lean} (by Matteo Cipollina and Michail Karatarakis), and the results on betweenness and isometries in
+\nolinkurl{Mathlib/Analysis/Convex/StrictConvexSpace.lean} (by Yaël Dillies and Yury Kudryashov), convex combinations of several points in \nolinkurl{Mathlib/Analysis/Convex/StrictCombination.lean} (by Joseph Myers), equality in the triangle inequality for several vectors in \nolinkurl{Mathlib/Analysis/Convex/TriangleEquality.lean} (by Matteo Cipollina and Michail Karatarakis), and the results on betweenness and isometries in
 \nolinkurl{Mathlib/Analysis/Convex/StrictConvexBetween.lean} (by Joseph Myers).

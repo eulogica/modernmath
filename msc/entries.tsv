@@ -1068,9 +1068,13 @@ stem	primary	secondary	note
 52-convex-and-discrete-geometry/18-faces-of-convex-cones	52A05	06B23	the complete lattice of faces (06B23)
 52-convex-and-discrete-geometry/19-tensor-products-of-convex-cones	52A20	15A69 46A40	tensor products of vector spaces (15A69); tensor products of ordered vector spaces (46A40)
 52-convex-and-discrete-geometry/20-strictly-convex-sets-and-norms	52A07	46B04 46B20	isometries between normed spaces (46B04); the geometry of strictly convex norms (46B20)
+52-convex-and-discrete-geometry/21-convex-bodies	52A07	52A20 54B20	convex bodies and polytopes in spaces of finite dimension (52A20); spaces of compact sets with the Hausdorff metric (54B20)
+52-convex-and-discrete-geometry/23-ample-sets	52A07	57R42	the convexity condition that is used for immersions (57R42)
+52-convex-and-discrete-geometry/24-affine-minorants-of-convex-functions	52A41	46N10 49N15	convex functions on locally convex spaces (46N10); the convex conjugate and the Fenchel–Moreau theorem (49N15)
 52-convex-and-discrete-geometry/06-polyhedra-and-polytopes	52B11	90C05	polyhedra in Euclidean spaces; the vertices of a polyhedron in linear programming (90C05)
 52-convex-and-discrete-geometry/09-characters-of-a-lattice-and-small-vectors	52C07	11H31 11J71	
 52-convex-and-discrete-geometry/10-optimal-metrics-for-integral-lattices	52C07	11H06 11J71	
+52-convex-and-discrete-geometry/22-convexly-independent-points	52C10	52A05 05D10	convex independence and extreme points (52A05); convex polygons in large sets of points (05D10)
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 53-differential-geometry/02-riemannian-manifolds	53C20	53C22 57M10 58A05	complete manifolds (53C22); coverings (57M10); smooth manifolds and their charts (58A05)
 53-differential-geometry/03-conformal-hyperbolic-metrics	53C18	58J05 35J61 30F10	the Laplace--Beltrami operator (58J05); semilinear elliptic equations (35J61); compact Riemann surfaces (30F10)

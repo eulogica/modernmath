@@ -3954,6 +3954,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.dist_lt_of_mem_closedInterior_of_strictConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+  "kind": "lemma",
+  "line": 130,
+  "labels": [
+   "prop:convex-combinations-in-strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.dist_point_centroid",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/Simplex.lean",
@@ -8924,6 +8937,84 @@
   "line": 264,
   "labels": [
    "thm:determinant-alternating-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AmpleSet",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:ample-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AmpleSet.image_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:operations-on-ample-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AmpleSet.of_one_lt_codim",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:complements-of-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AmpleSet.preimage_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:operations-on-ample-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AmpleSet.union",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:operations-on-ample-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AmpleSet.vadd_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:operations-on-ample-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -73525,6 +73616,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.add_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 572,
+  "labels": [
+   "prop:sums-and-multiples-of-convex-bodies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.condExp_mem",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
@@ -73545,6 +73649,19 @@
   "line": 37,
   "labels": [
    "thm:star-convex-contractible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.convexIndependent_extremePoints",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:extreme-points-and-convex-independence"
   ],
   "sha256": null,
   "group": 2,
@@ -73760,6 +73877,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexBody",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Body.lean",
+  "kind": "structure",
+  "line": 44,
+  "labels": [
+   "def:convex-body"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexBody.coe_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Body.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:sums-and-multiples-of-convex-bodies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexBody.coe_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Body.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:sums-and-multiples-of-convex-bodies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexBody.iInter_smul_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Body.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:intersection-of-dilations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexBody.smul_le_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Body.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:sums-and-multiples-of-convex-bodies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexBody.zero_mem_of_symmetric",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Body.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:sums-and-multiples-of-convex-bodies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexCone",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
@@ -73931,6 +74126,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:convexly-independent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexIndependent.comp_embedding",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:convexly-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexIndependent.injective",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:convexly-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexIndependent.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:convexly-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexIndependent.range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:convexly-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Function.lean",
@@ -74004,6 +74264,32 @@
   "line": 118,
   "labels": [
    "thm:convex-functions-are-locally-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.exists_affine_le_of_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Approximation.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "thm:affine-minorant-through-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.exists_affine_le_of_lt_real",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Approximation.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "thm:affine-minorant-through-a-point"
   ],
   "sha256": null,
   "group": 2,
@@ -74246,6 +74532,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.real_sSup_affine_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Approximation.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "thm:suprema-of-affine-minorants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.real_sSup_of_countable_affine_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Approximation.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:suprema-of-affine-minorants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.real_sSup_of_nat_affine_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Approximation.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "thm:suprema-of-affine-minorants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.real_univ_sSup_affine_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Approximation.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:suprema-of-affine-minorants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.rightDeriv_eq_sInf_slope_of_mem_interior",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Deriv.lean",
@@ -74268,6 +74606,19 @@
   "labels": [
    "prop:support-lines",
    "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.sSup_affine_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Approximation.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:suprema-of-affine-minorants"
   ],
   "sha256": null,
   "group": 2,
@@ -97496,6 +97847,19 @@
   "line": 125,
   "labels": [
    "prop:locally-injective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Injective.convexIndependent_iff_set",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:convexly-independent-families"
   ],
   "sha256": null,
   "group": 2,
@@ -220995,6 +221359,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.Countable.isPathConnected_compl_of_one_lt_rank",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Connected.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "ex:ample-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.Countable.isSeparable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -228877,6 +229254,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictConvex.centerMass_mem_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "prop:convex-combinations-in-strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictConvex.convex",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Strict.lean",
@@ -228936,6 +229326,19 @@
   "line": 50,
   "labels": [
    "prop:extreme-points-of-strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvex.sum_mem_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:convex-combinations-in-strictly-convex-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -234133,6 +234536,19 @@
   "line": 28,
   "labels": [
    "thm:ring-positive-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subsingleton.convexIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:convexly-independent-families"
   ],
   "sha256": null,
   "group": 2,
@@ -260210,6 +260626,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ampleSet_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:operations-on-ample-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ampleSet_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/AmpleSet.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:operations-on-ample-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "analyticOrderAt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Analytic/Order.lean",
@@ -265399,6 +265841,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexIndependent_iff_finset",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:criteria-for-convex-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexIndependent_iff_notMem_convexHull_sdiff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:criteria-for-convex-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexIndependent_set_iff_inter_convexHull_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:convexly-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexIndependent_set_iff_notMem_convexHull_sdiff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Independent.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:criteria-for-convex-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexOn_iff_convex_epigraph",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "prop:epigraphs-of-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexOn_iff_slope_mono_adjacent",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Slope.lean",
@@ -266678,6 +267185,19 @@
   "labels": [
    "prop:betweenness",
    "prop:betweenness-in-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dist_affineCombination_lt_of_strictConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "prop:convex-combinations-in-strictly-convex-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -269988,7 +270508,8 @@
   "kind": "theorem",
   "line": 294,
   "labels": [
-   "cor:polytope-convex-hull-of-vertices"
+   "cor:polytope-convex-hull-of-vertices",
+   "thm:extreme-points-and-convex-independence"
   ],
   "sha256": null,
   "group": 2,
@@ -277502,6 +278023,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isPathConnected_compl_of_one_lt_codim",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Connected.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:complements-of-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isPathConnected_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/PathConnected.lean",
@@ -280104,6 +280638,19 @@
   "line": 713,
   "labels": [
    "thm:semicontinuous-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lowerSemicontinuousOn_iff_isClosed_epigraph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "prop:epigraphs-of-convex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -283814,6 +284361,19 @@
   "line": 76,
   "labels": [
    "prop:equality-in-the-triangle-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_sum_lt_of_strictConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "prop:convex-combinations-in-strictly-convex-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -289006,6 +289566,19 @@
   "line": 226,
   "labels": [
    "thm:character-orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sum_mem_ball_of_strictConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictCombination.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:convex-combinations-in-strictly-convex-sets"
   ],
   "sha256": null,
   "group": 2,

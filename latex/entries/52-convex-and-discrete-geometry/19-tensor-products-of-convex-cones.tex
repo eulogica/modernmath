@@ -27,6 +27,7 @@ closure of $C$, by Theorem~\ref{thm:bipolar-theorem-for-cones}. For $f\in V^*$ a
 
 \begin{definition}[Tensor products of convex cones]\label{def:tensor-products-of-convex-cones}
 \uses{def:convex-cone, def:dual-cone, def:tensor-product-of-modules}
+\earliest{\cite[pp.~178--179]{HulanickiPhelps1968} (for any finite number of salient cones with an order unit over $\mathbb{R}$ whose positive linear forms separate points; the maximal tensor product is defined with the positive linear forms that have the value $1$ at the order unit)}
 \origin{\cite[Section~2.2]{AubrunLamiPalazuelosPlavala2021} (for closed, salient, and generating cones in spaces of finite dimension over $\mathbb{R}$)}
 \othername{\cite[p.~4]{vanDobbenDeBruyn2022}: \emph{projective cone} and \emph{injective cone}}
 The \emph{minimal tensor product} $C\otimes_{\min}D$ is the set of all finite sums $x_1\otimes y_1+\dots+x_n\otimes y_n$ in $V\otimes W$ with $n\ge0$, $x_i\in C$, and $y_i\in D$. The \emph{maximal tensor product} is
@@ -37,6 +38,7 @@ C\otimes_{\max}D=\{z\in V\otimes W:(f\otimes g)(z)\ge0\text{ for all }f\in C^*\t
 
 \begin{proposition}[Cones between the two tensor products]\label{prop:minimal-and-maximal-tensor-product}
 \uses{def:tensor-products-of-convex-cones, def:conical-hull}
+\origin{\cite[Theorem~3.3 and Corollary~3.4, p.~196]{Barker1976} (for the inclusion in item (1) and closed, salient, and generating cones in spaces of finite dimension over $\mathbb{R}$; the computation is the same for all cones)}
 \begin{enumerate}
 \item The set $C\otimes_{\min}D$ is the conical hull of $\{x\otimes y:x\in C,\ y\in D\}$, the set $C\otimes_{\max}D$ is a convex cone, and $C\otimes_{\min}D\subseteq C\otimes_{\max}D$.
 \item A convex cone $P$ in $V\otimes W$ satisfies $C\otimes_{\min}D\subseteq P\subseteq C\otimes_{\max}D$ if and only if $x\otimes y\in P$ for all $x\in C$ and $y\in D$, and $(f\otimes g)(z)\ge0$ for all $f\in C^*$, $g\in D^*$, and $z\in P$.
@@ -78,7 +80,7 @@ Let $V$ and $W$ have finite dimension. By Proposition~\ref{prop:dual-of-tensor-p
 
 \begin{proposition}[Duality of the two tensor products]\label{prop:duality-of-tensor-products-of-cones}
 \uses{def:tensor-products-of-convex-cones, def:dual-cone, prop:dual-of-tensor-product}
-\origin{\cite[Section~2.2]{AubrunLamiPalazuelosPlavala2021} (for closed, salient, and generating cones over $\mathbb{R}$); \cite[Corollary~6.13(b), pp.~67--68]{vanDobbenDeBruyn2022} (for item (3), where the closure is not needed)}
+\origin{\cite[Section~2.2]{AubrunLamiPalazuelosPlavala2021} (for closed, salient, and generating cones over $\mathbb{R}$); \cite[Theorem~1, pp.~281--282]{Tam1977} (for item (3), closed, salient, and generating cones, and $D=C^*$, where the closure is not needed); \cite[Corollary~6.13(b), pp.~67--68]{vanDobbenDeBruyn2022} (for item (3), where the closure is not needed)}
 Let $V$ and $W$ have finite dimension.
 \begin{enumerate}
 \item We have $C\otimes_{\max}D=(C^*\otimes_{\min}D^*)^*$.
@@ -99,6 +101,7 @@ $(C\otimes_{\min}D)^*$. Conversely, let $h\in(C\otimes_{\min}D)^*$. For $x\in C$
 
 \begin{proposition}[Closed minimal tensor products]\label{prop:closed-minimal-tensor-product}
 \uses{def:tensor-products-of-convex-cones}
+\earliest{\cite[Theorem~1 with its proof, pp.~281--282]{Tam1977} (for generating cones; the proof is written for $C$ and $C^*$, with the remark that it carries over to two different cones. The general case follows with the linear spans of $C$ and $D$ in place of $V$ and $W$)}
 \origin{\cite[Corollary~6.5, p.~66]{vanDobbenDeBruyn2022}}
 Let $K=\mathbb{R}$, let $V$ and $W$ have finite dimension, and let $C$ and $D$ be closed and salient. Then $C\otimes_{\min}D$ is closed and salient.
 \end{proposition}
@@ -137,6 +140,7 @@ Conversely, for $z=x\otimes y$ we have $\sum_ie_i\otimes u_z(e_i^*)=\sum_ie_i^*(
 
 \begin{theorem}[Tensor products with a simplicial cone]\label{thm:tensor-products-with-a-simplicial-cone}
 \uses{def:tensor-products-of-convex-cones, def:simplicial-cone}
+\earliest{\cite[Proposition~3.6, pp.~196--197]{Barker1976} (for the last assertion and closed, salient, and generating cones in spaces of finite dimension over $\mathbb{R}$; the proof uses of $D$ only that $D^{**}=D$)}
 \origin{\cite[proof of the easy direction in Theorem~A]{AubrunLamiPalazuelosPlavala2021} (for closed, salient, and generating cones $D$ in spaces of finite dimension over $\mathbb{R}$)}
 Let $V$ have finite dimension, let $B$ be a basis of $V$, and let $C=\operatorname{cone}(B)$. Every tensor $z\in V\otimes W$ has a unique expression $z=\sum_{b\in B}b\otimes y_b$ with $y_b\in W$.
 \begin{enumerate}
@@ -195,13 +199,15 @@ because the only linear relations between them are the multiples of $f_1-f_2+f_3
 
 \history
 
-Several authors noticed that the tensor product of two cones has at least two natural definitions. Namioka and Phelps compared two orders on the tensor product of ordered vector spaces with order units in 1969. They showed that the two orders have the same positive normalised linear forms for every second factor if and only if
+Several authors noticed that the tensor product of two cones has at least two natural definitions. Hulanicki and Phelps studied both for ordered vector spaces with order units in 1968, also for infinitely many factors. They showed that the two orders have the same positive normalised linear forms if for every factor the set of these forms is a simplex, and
+they noted that, by examples from the theory of $C^*$-algebras, the two orders can have different ones \cite[pp.~178--180, Proposition~3.2, p.~188, and p.~196]{HulanickiPhelps1968}. Namioka and Phelps continued this comparison for two factors in 1969. They showed that the two orders have the same positive normalised linear forms for every second factor if and only if
 the set of positive normalised linear forms on the first factor is a simplex. Their proof needs only one second factor, the space $\mathbb{R}^3$ with a cone that has four extreme rays \cite[Theorem~1.4, pp.~472--473]{NamiokaPhelps1969}. This cone is isomorphic to the cone over a square, and
 Example~\ref{ex:tensor-square-of-the-cone-over-a-square} is the case in which the first factor is the same space.
 
-For closed, salient, and generating cones in real vector spaces of finite dimension Barker proved in the 1970s that the two tensor products agree if one of the cones is generated by a basis, and he conjectured the converse, according to the account of van Dobben de Bruyn \cite[p.~11]{vanDobbenDeBruyn2022}. Aubrun, Lami, Palazuelos, and Plávala proved this conjecture. They also describe its earlier special cases and its meaning for the
+For closed, salient, and generating cones in real vector spaces of finite dimension Barker proved in 1976 that the two tensor products agree if one of the cones is generated by a basis, and asked for a necessary and sufficient condition \cite[Proposition~3.6, pp.~196--197]{Barker1976}. For $D=C^*$ the two tensor products agree only if $C$ is simplicial. This follows from a theorem of Barker and Loewy, of which Tam gave
+another proof in 1977 \cite[Theorems~3 and~4, p.~282]{Tam1977}. Barker also conjectured that in general, too, one of the two cones must be generated by a basis, according to the account of van Dobben de Bruyn, which refers to a paper of 1981 \cite[p.~11]{vanDobbenDeBruyn2022}. Aubrun, Lami, Palazuelos, and Plávala proved this conjecture. They also describe its earlier special cases and its meaning for the
 foundations of physics, where the tensors outside the minimal tensor product correspond to entangled states \cite[Sections~1 and~2]{AubrunLamiPalazuelosPlavala2021}. Independently, van Dobben de Bruyn proved it for nearly all pairs of cones \cite[abstract and pp.~2--4]{vanDobbenDeBruyn2022}. His work develops the theory for
-arbitrary convex cones in real vector spaces, without closedness and in any dimension, and it also shows that in finite dimension the minimal tensor product of any two closed convex cones is closed \cite[Theorem~6.10, p.~67]{vanDobbenDeBruyn2022}. For closed, salient, and generating cones he attributes this fact to Tam.
+arbitrary convex cones in real vector spaces, without closedness and in any dimension, and it also shows that in finite dimension the minimal tensor product of any two closed convex cones is closed \cite[Theorem~6.10, p.~67]{vanDobbenDeBruyn2022}. For closed, salient, and generating cones this is in the paper of Tam \cite[Theorem~1, pp.~281--282]{Tam1977}.
 
 A preprint of December 2026 by Umekawa, Ono, and Wen extends the theorem to infinite dimension. They show that for the positive cones of two Archimedean order unit spaces the Archimedean closure of the minimal tensor product is the maximal
 tensor product only if the state space of one of the two spaces is a Choquet simplex \cite[Theorem~3.5, p.~10]{UmekawaOnoWen2026}. They attribute the converse implication to Namioka and Phelps, and they exchange the names of the two tensor products.
