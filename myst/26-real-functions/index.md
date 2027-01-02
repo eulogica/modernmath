@@ -1,5 +1,5 @@
 ---
-description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the real line, derivatives, Taylor's theorem, convex functions, functions of bounded variation, derivatives almost everywhere, integrals over intervals, improper integrals, the inverse and implicit function theorems, the change of variables in integrals, the divergence theorem on boxes, and integrals along curves."
+description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the real line, sequences of real numbers, continuous functions, elementary functions, the Riemann integral, derivatives, Taylor's theorem, convex functions, functions of bounded variation, derivatives almost everywhere, integrals over intervals, improper integrals, the inverse and implicit function theorems, the change of variables in integrals, the divergence theorem on boxes, and integrals along curves."
 ---
 
 (sec-about-real-functions)=
@@ -12,9 +12,11 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with R.
 
 * [26Axx Functions of one variable](https://modernmath.com/msc/26Axx/): the topology of
-  the real line, the extended real numbers, derivatives and Taylor's theorem, convex
-  functions, functions of bounded variation, derivatives almost everywhere, integrals
-  over intervals, and improper integrals.
+  the real line, the extended real numbers, sequences of real numbers, continuous
+  functions on intervals, the exponential, logarithm, and trigonometric functions,
+  derivatives and Taylor's theorem, convex functions, functions of bounded variation,
+  derivatives almost everywhere, the Riemann integral, integrals over intervals, and
+  improper integrals.
 * [26Bxx Functions of several variables](https://modernmath.com/msc/26Bxx/): the
   derivative of maps between normed spaces, the inverse and implicit function theorems,
   the change of variables, Rademacher's theorem on Lipschitz maps, Stepanov's theorem, the
