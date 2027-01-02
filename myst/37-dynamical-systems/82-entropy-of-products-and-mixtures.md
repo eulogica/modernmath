@@ -381,15 +381,16 @@ the formula for the direct product of two automorphisms, and the statement that 
 components if a measurable partition decomposes the automorphism into components, which may be ergodic or not (Section 4, p. 982 of
 {cite}`Rokhlin1959`).
 
-For the shift on the two-sided sequences over a finite alphabet the same question came from information theory. Jacobs reports that Breiman
-showed in 1960 {cite:p}`Breiman1960` that the mean entropy is a linear and upper semicontinuous function of the invariant probability
-measure, and that a paper of Parthasarathy {cite:p}`Parthasarathy1961` proves that it is the mean value of the entropies of ergodic
-measures, also with the theory of Kryloff and Bogoliouboff, but with ideas that differ in the details from Jacobs' own (p. 35 of
-{cite}`Jacobs1962`). We have not seen these two papers. In the form of Jacobs, published in 1962, the mean entropy of an invariant
-probability measure $p$ is the integral over the sequences $\omega$, with respect to $p$, of the entropies of ergodic measures $m_\omega$,
-which are given by the averages along the orbit of $\omega$ (Satz 1, p. 40 of {cite}`Jacobs1962`). The proof uses the linearity and the
-upper semicontinuity, and it computes the integral with finite partitions of the space on which the integrand is nearly constant (Lemma, p.
-38 of {cite}`Jacobs1962`). Such partitions also occur in the proof of {prf:ref}`thm-entropy-of-mixtures`.
+For the shift on the two-sided sequences over a finite alphabet the same question came from information theory. Breiman showed in 1960 that
+the mean entropy is a linear function of the invariant probability measure (Theorem 4, p. 249 of {cite}`Breiman1960`), and that it is upper
+semicontinuous, also for the outputs of channels with finite memory (Theorem 5, p. 249 of {cite}`Breiman1960`). Parthasarathy proved in 1961
+that it is the mean value of the entropies of ergodic measures, with the theory of Kryloff and Bogoliouboff (Theorem 3.1, p. 302 of
+{cite}`Parthasarathy1961`). Jacobs used this theory too, and wrote that the ideas of the two proofs differ in the details (p. 35 of
+{cite}`Jacobs1962`). In the form of Jacobs, published in 1962, the mean entropy of an invariant probability measure $p$ is the integral over
+the sequences $\omega$, with respect to $p$, of the entropies of ergodic measures $m_\omega$, which are given by the averages along the
+orbit of $\omega$ (Satz 1, p. 40 of {cite}`Jacobs1962`). The proof uses the linearity and the upper semicontinuity, and it computes the
+integral with finite partitions of the space on which the integrand is nearly constant (Lemma, p. 38 of {cite}`Jacobs1962`). Such partitions
+also occur in the proof of {prf:ref}`thm-entropy-of-mixtures`.
 
 The book of Walters proves the formula for products on arbitrary probability spaces (Theorem 4.23, pp. 99–100 of {cite}`Walters1982`). For a
 continuous map of a compact metrisable space and its invariant Borel probability measures it shows that the entropy is affine (Theorem 8.1,

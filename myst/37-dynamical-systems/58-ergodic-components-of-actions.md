@@ -782,15 +782,18 @@ pp. 497–498 of {cite}`GreschonigSchmidt2000`). They sketch the extension to lo
 (p. 496, and Proposition 5.1 and Theorem 5.2, pp. 511–512 of {cite}`GreschonigSchmidt2000`). The proof of
 {prf:ref}`thm-ergodic-decomposition-for-polish-groups` makes the same reduction.
 
-According to Yoshimoto, Pitt proved the first random ergodic theorem in 1942, for finitely many measure-preserving maps, and Ulam and von
-Neumann found it independently (pp. 1–2 of {cite}`Yoshimoto2013`). They announced it in 1945 in an abstract, and their proof was not
-published (p. 247 of {cite}`Kakutani1951`). We have seen neither the paper of Pitt {cite:p}`Pitt1942` nor the abstract
-{cite:p}`UlamvonNeumann1945`. Kakutani's paper of 1951 has a measurable family of bijective maps that preserve a probability measure, and a
-probability measure on the set of the parameters. It proves that for almost every sequence of parameters the averages of a function in
-$L^p$, with $p\geq1$, along the random products converge almost everywhere and in $L^p$ (Theorem 1, p. 249 of {cite}`Kakutani1951`). The
-proof applies the ergodic theorems to one map of a product space, which is the analogue of the map $T$ of
-{prf:ref}`thm-invariant-sets-of-random-products` for sequences that are indexed by the integers (pp. 248–250 of {cite}`Kakutani1951`). The
-family is called ergodic if every measurable set that almost every map of the family changes only by a null set is null or conull, and
+According to Yoshimoto, Pitt proved the first random ergodic theorem in 1942, and Ulam and von Neumann found it independently (pp. 1–2 of
+{cite}`Yoshimoto2013`). In Pitt's theorem one of two bijective maps that preserve a finite measure is applied at each step, and the choices
+are independent, with fixed probabilities. For almost every sequence of choices the averages of an integrable function converge almost
+everywhere, and also in $L^p$ if the function is in $L^p$ (Theorem 8, pp. 342–343 of {cite}`Pitt1942`); the theorem does not say what the
+limit is. Pitt adds that the proof applies, with trivial changes, to a random choice from a set of maps that carries a measure (p. 342 of
+{cite}`Pitt1942`). Ulam and von Neumann announced the theorem in 1945 in an abstract, which we have not seen {cite:p}`UlamvonNeumann1945`,
+and their proof was not published (p. 247 of {cite}`Kakutani1951`). Kakutani's paper of 1951 has a measurable family of bijective maps that
+preserve a probability measure, and a probability measure on the set of the parameters. It proves that for almost every sequence of
+parameters the averages of a function in $L^p$, with $p\geq1$, along the random products converge almost everywhere and in $L^p$ (Theorem 1,
+p. 249 of {cite}`Kakutani1951`). The proof applies the ergodic theorems to one map of a product space, which is the analogue of the map $T$
+of {prf:ref}`thm-invariant-sets-of-random-products` for sequences that are indexed by the integers (pp. 248–250 of {cite}`Kakutani1951`).
+The family is called ergodic if every measurable set that almost every map of the family changes only by a null set is null or conull, and
 Kakutani proves that this holds if and only if the map of the product space is ergodic (p. 250 and Theorem 3, p. 258 of
 {cite}`Kakutani1951`).
 

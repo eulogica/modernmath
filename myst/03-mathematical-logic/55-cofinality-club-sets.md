@@ -750,7 +750,9 @@ intersections of decreasing families of closed sets (pp. 281–284 of {cite}`Veb
 
 Stationary sets are implicit in Mahlo's work of 1911 on large cardinals {cite:p}`Mahlo1911`.
 Alexandroff and Urysohn proved in their memoir on compact spaces, printed in 1929, a theorem on
-regressive functions that is a precursor of Fodor's theorem {cite:p}`AlexandroffUrysohn1929`.
+regressive functions that is a precursor of Fodor's theorem: if $f(\alpha)<\alpha$ for every $\alpha$
+with $0<\alpha<\omega_1$, then $f$ is constant on an uncountable set
+({cite}`AlexandroffUrysohn1929`; p. 94 of {cite}`Jech2010`).
 Neumer generalised it in 1951: if the complement of a cofinal subset $M$ of a regular initial ordinal
 $\kappa>\omega$ contains no closed cofinal set, then every regressive function on $M$ is constant on
 a subset of $M$ of cardinality $\kappa$ (Satz 2, p. 257 of {cite}`Neumer1951`). Fodor gave another

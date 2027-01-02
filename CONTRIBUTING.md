@@ -111,8 +111,9 @@ modernmath.com. Credits and the literature have places of their own:
 
 When you add or mathematically revise a definition, a result, or a proof, look for sources. Give the
 exact passages that you have read, in the editions cited, and put the source lines in the LaTeX file
-only. If you find no source, omit the line. A correction of spelling, punctuation, or formatting
-alone needs no new search.
+only. If you find no source, omit the line. A work that you know only from another one goes into the
+History, never into a source line. A correction of spelling, punctuation, or formatting alone needs
+no new search.
 
 [AGENTS.md](AGENTS.md) ("People, works and links") gives the rules in full. To check a page:
 
