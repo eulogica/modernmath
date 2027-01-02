@@ -34,8 +34,9 @@ keep it.
   subshifts and subshifts of finite type, strong shift equivalence, words with group
   actions that are attached to a tree, tilings of lattice
   actions, asymptotic dimension, recurrence, and topological entropy, its computation by
-  open covers and by metrics, its rules for iterates, products, and flows, and the
-  entropy of shifts and of toral endomorphisms.
+  open covers and by metrics, its rules for iterates, products, and flows, the
+  entropy of shifts and of toral endomorphisms, and interval maps whose inverse limit is
+  the pseudo-arc.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
   flows and semiflows on topological spaces, flows of vector fields, time-dependent
   fields and return maps, the variational equation, Liouville's formula and volume,

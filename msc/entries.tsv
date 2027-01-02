@@ -59,6 +59,7 @@ stem	primary	secondary	note
 03-mathematical-logic/25-polish-metric-spaces	03E15	54E50 54E45	
 03-mathematical-logic/26-homeomorphisms	03E15	37E05 37E30	
 03-mathematical-logic/95-closed-groups-of-homeomorphisms-of-the-interval	03E15	22F50 54F15	closed groups of homeomorphisms of the interval (22F50) and of the pseudo-arc (54F15)
+03-mathematical-logic/96-orbits-on-finite-sets-of-the-pseudo-arc	03E15	54F15 54B20 22F50	orbits of the homeomorphism group of the pseudo-arc (22F50, 54F15) on finite and compact subsets (54B20)
 03-mathematical-logic/27-unitary-representations	03E15	22D10 20E05	
 03-mathematical-logic/28-benchmarks	03E15		
 03-mathematical-logic/29-polish-subgroups	03E15	22A05 54H05	
@@ -750,6 +751,8 @@ stem	primary	secondary	note
 37-dynamical-systems/17-semigroup	37B05	22A15	enveloping semigroup
 37-dynamical-systems/18-discrete-groups	37B05	54D35	
 37-dynamical-systems/19-ea-catalogue	37B05	43A07 22A05	
+37-dynamical-systems/156-universal-minimal-flow-of-the-homeomorphism-group-of-the-pseudo-arc	37B05	22F50 54F15 43A07 22D10	the homeomorphism group of the pseudo-arc (22F50, 54F15); extreme amenability (43A07), proved with unitary representations (22D10)
+37-dynamical-systems/157-interval-maps-with-pseudo-arc-inverse-limits	37B45	37E05 54F15	inverse limits of maps of the interval (37E05) that are pseudo-arcs (54F15)
 37-dynamical-systems/20-maps-and-transformations	37B05	22A05	
 37-dynamical-systems/21-operator-algebras	37B05	46L40 43A07 46L05 46L80 46L35	
 37-dynamical-systems/22-inductive-limits	37B05	22E65 22C05	
@@ -851,6 +854,8 @@ stem	primary	secondary	note
 46-functional-analysis/109-weak-star-derived-sets	46B10	46B20	
 46-functional-analysis/09-reflexivity	46B10	46B50	
 46-functional-analysis/10-separability	46B20	46B04	universal separable spaces (isometric)
+46-functional-analysis/175-almost-transitive-spaces-of-continuous-functions	46B04	46E15 54F15	isometries of spaces of continuous functions (46B04, 46E15); the pseudo-arc (54F15)
+46-functional-analysis/176-contractive-projections-and-preduals-of-l1-spaces	46B04	46B25 46L05 17C65	contractive projections (46B04); preduals of L^1-spaces (46B25); C*-algebras (46L05) and JB*-triples (17C65)
 46-functional-analysis/11-schauder-bases	46B15	46B28	
 46-functional-analysis/12-unconditional-bases	46B15	46B03	
 46-functional-analysis/13-classical-sequence-spaces	46B45	46B25 46B03	

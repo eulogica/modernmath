@@ -104,8 +104,11 @@
       The shape of the unit ball is measured by
       [uniform convexity and smoothness](46-functional-analysis/15-uniform-convexity) and by
       the [type and the cotype](46-functional-analysis/76-type-cotype-k-convexity) of the
-      space. In a [Banach lattice](46-functional-analysis/70-banach-lattices) the vectors have
-      an order that agrees with the norm.
+      space. The norm is
+      [almost transitive](46-functional-analysis/175-almost-transitive-spaces-of-continuous-functions)
+      if the isometries carry every unit vector arbitrarily close to every other one. In a
+      [Banach lattice](46-functional-analysis/70-banach-lattices) the vectors have an order
+      that agrees with the norm.
     - >-
       A Banach lattice is [projective](46-functional-analysis/74-projective-banach-lattices) if
       its homomorphisms into quotients can be lifted. The bound for the norm of the lifts is an

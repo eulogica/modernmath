@@ -1105,8 +1105,8 @@ than the trace-norm topology; Section~\ref{sec:ind-separation} gives an explicit
 function separating the two right uniformities.
 
 \begin{remark}[Summary of the examples in this encyclopaedia]\label{rem:ea-summary}
-\uses{rem:herer-christensen, thm:gromov-milman, rem:levy, thm:pestov-ea, thm:kpt, ex:kpt-computations, ex:standard-chain, rem:lelek-method, cor:lc-not-ea, thm:lupini-trace-class, cor:wlp-ea, prop:wlp-no-compact}
-\source{\cite{GiordanoPestov2007}}
+\uses{rem:herer-christensen, thm:gromov-milman, rem:levy, thm:pestov-ea, thm:kpt, ex:kpt-computations, ex:standard-chain, rem:lelek-method, cor:lc-not-ea, thm:lupini-trace-class, cor:wlp-ea, prop:wlp-no-compact, thm:point-stabilisers-pseudo-arc-extremely-amenable, thm:unitary-representations-pseudo-arc-groups, prop:pseudo-arc-groups-not-roelcke-precompact}
+\source{\cite{GiordanoPestov2007}; \cite[Theorem~B, Corollary~7.1, and Proposition~7.2]{CodenottiLupiniMinimal2026} for item (8)}
 \begin{enumerate}
 \item The groups $L^0(\varphi,\mathbb{R})$ built from pathological submeasures
   (Remark~\ref{rem:herer-christensen}).
@@ -1129,6 +1129,12 @@ function separating the two right uniformities.
 \item The additive group of $L^p([0,1];\mathbb{R})$ for $0<p<1$, which has no
   nontrivial compact subgroup (Corollary~\ref{cor:wlp-ea} and
   Proposition~\ref{prop:wlp-no-compact}).
+\item The stabiliser of a point $p$ in the homeomorphism group of the pseudo-arc, and its closed
+  normal subgroup of the homeomorphisms that map every subcontinuum containing $p$ onto itself
+  (Theorem~\ref{thm:point-stabilisers-pseudo-arc-extremely-amenable}). These groups have no
+  nontrivial unitary representations
+  (Theorem~\ref{thm:unitary-representations-pseudo-arc-groups}) and are not Roelcke precompact
+  (Proposition~\ref{prop:pseudo-arc-groups-not-roelcke-precompact}).
 \end{enumerate}
 By Corollary~\ref{cor:lc-not-ea}, none of these groups is locally compact.
 \end{remark}
@@ -1179,3 +1185,12 @@ metric \cite{GromovMilman1983}. Theorem~\ref{thm:lupini-trace-class}, for the tr
 Section~\ref{sec:ind-trace-ea} are due to Codenotti, Gei{\ss}, and Lupini. They are from a preprint of 2026,
 which has not been refereed \cite{LupiniInductive2026}; its version of 13 September 2026 lists Codenotti and
 Lupini as its authors.
+
+Uspenskij asked in 2009 whether the stabiliser of a point of the pseudo-arc is extremely amenable
+\cite[Question~1.3, pp.~5--6]{Uspenskij2009}. A preprint of Codenotti and Lupini posted on Zenodo in 2026, which
+has not been refereed, answers this positively \cite[Theorem~B]{CodenottiLupiniMinimal2026}. The proof first treats
+the subgroup of the homeomorphisms that map every subcontinuum containing the point onto itself. For this subgroup it
+uses finite models with a spectral gap in place of concentration of measure or a Ramsey theorem. The quotient of the
+stabiliser by this subgroup is isomorphic to the group of increasing homeomorphisms of the interval, to which
+Theorem~\ref{thm:pestov-ea} applies. The proof is on
+Page~\ref{sec:universal-minimal-flow-of-the-homeomorphism-group-of-the-pseudo-arc}.
