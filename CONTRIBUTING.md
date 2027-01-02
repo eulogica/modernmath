@@ -6,9 +6,9 @@ LogicArtificialis, reviews it, and the site is rebuilt automatically when the ch
 merged into `main`. Comments, corrections and new pages are welcome from
 invited collaborators and from anyone with a GitHub account.
 
-Before writing, read [AGENTS.md](AGENTS.md). It is the shared brief for human
-and AI contributors. It explains the rules for attributions and references,
-labels and permanent tags, and how to keep the two versions in sync.
+Before editing, read [AGENTS.md](AGENTS.md), the shared instructions for authors
+and AI contributors. Start with the [guide to your change](#your-first-change)
+and use the linked sections for details.
 
 By proposing a change you agree that your contribution is published under the licence of
 what it changes: [CC BY 4.0](LICENSE) for the text, the figures and the data, the
@@ -17,19 +17,24 @@ publish under it; the [README](README.md) says what each licence covers.
 
 ## Your first change
 
-1. Find both files of the page with the links to its sources (["Where each page comes
-   from"](#where-each-page-comes-from)). Read the statement, its proof, and the conventions
-   around it. Keep all labels and tags.
-2. Check every new mathematical or historical claim against the passages that you will cite
-   ([AGENTS.md](AGENTS.md), "Sources of the statements").
-3. Edit both texts on one branch. The dependencies (`\uses`) and the sources of the statements
-   stand in the LaTeX file only. For a new page, see also ["The pages of areas, sub-areas and
-   subjects"](#the-pages-of-areas-sub-areas-and-subjects).
-4. Check both versions and the build (["Proposing a change"](#proposing-a-change)). If you added a
-   statement, run the LaTeX build and commit the new tags.
-5. In the pull request, say what changed and why, and name the places that you read. The programs
-   list the statements without a source to help the search: do not add a citation only to
-   shorten the list.
+To report an error, [open an issue](https://github.com/eulogica/modernmath/issues/new).
+Include the page or statement tag, the problematic passage, and a correction or
+counterexample if you have one. A report needs no checkout.
+
+For a pull request, find the [source files](#where-each-page-comes-from),
+read the relevant conventions, and choose the rows that apply.
+
+| Change | What to edit and check |
+|---|---|
+| Spelling or layout | Correct shared text in both editions. A format-specific fix can stay in one. No new literature search is needed. |
+| Dependencies, source lines, or formal links | Put `\uses` and statement source lines in LaTeX. Record formal links in `formal/links/`. Check the evidence and any affected History, proof tree, or flag. |
+| Definition, result, or proof | Edit both texts. Check the exact passages, the argument, and the claims that depend on the change. Follow [Reviewing a mathematical change](AGENTS.md#reviewing-a-mathematical-change). |
+| New, moved, or split page | Check for an existing home. Follow the [MSC instructions](#the-pages-of-areas-sub-areas-and-subjects), preserve tags and old links, and test both destinations. |
+
+Use one branch. [Check the change](#proposing-a-change), commit any new tags,
+and explain what changed and why. Give the passages you checked and identify
+any gap. Use the missing-source report to guide your search. Leave the
+attribution line out if you could not verify a suitable passage.
 
 ## What becomes public
 
@@ -62,23 +67,35 @@ Every page links to its sources:
 * **MyST version** (the site root). The pencil icon next to the title opens the
   page's Markdown file in the GitHub editor. The footer of each page links to
   the MyST file, to its LaTeX twin, and to their histories.
-* **LaTeX version** (`/latex/`). Each page shows its `.tex` and `.md`
-  files under the title, with links to their histories and to the GitHub
-  editor. Each tag page links to the exact line where the statement is
-  written.
+* **LaTeX version** (`/latex/`). Open **References** at the foot of the
+  page for the source files and their histories. A statement's tag page
+  links to its source line.
 
 The two versions of a page share a file name, in the folder of its area of
 MSC2020, the area of its primary MSC2020 code (`msc/entries.tsv`):
 `latex/entries/54-general-topology/06-automatic-continuity.tex` and
 `myst/54-general-topology/06-automatic-continuity.md`. The introduction of an area
-is `latex/entries/<area>/00-about.tex` and `myst/<area>/index.md`; the front page
-is `latex/entries/00-modernmath.tex` and `myst/index.md`. The bibliography for
-both is in `references/`: one file for each of the nine parts that the areas
+is `latex/entries/<area>/00-about.tex` and `myst/<area>/index.md`. The LaTeX
+front matter (`latex/entries/00-modernmath.tex`) shares text with both
+`myst/index.md` and `myst/guide.md`. Update the corresponding passages.
+The bibliography for both editions is in `references/`, with one file for each
+of the nine parts that the areas
 replaced, and `shared.bib` for works cited in several of them. A new page also
 needs its MSC2020 codes; [AGENTS.md](AGENTS.md) says where it goes. All pages are
 of one kind and follow the same rules: a page treats one topic, and the theorems
 of a preprint go into the pages of their topics, with adapted proofs (AGENTS.md,
 "Results from preprints").
+
+### Suggesting a Lean formalisation
+
+Give the ModernMath tag and the precise assertion covered. Link the public
+declaration at a fixed revision, including its module and name. If a separate
+file contains the proof, link that too. Mention any changed assumptions or
+missing parts. A versioned registry entry can document the checks performed.
+If you have only a lead, say so in the issue or pull request.
+
+See [Finding external Lean proofs](formal/README.md#finding-external-lean-proofs)
+for Palomar, Hexagon, and specialist libraries.
 
 ### People, works and links
 
@@ -101,19 +118,19 @@ modernmath.com. Credits and the literature have places of their own:
   where it has another name or where its name means something else. For a theorem they are the
   places where it is proved, if possible with the earliest, and those where it has other hypotheses,
   is proved only in a special case, or has a flawed proof;
-* the build writes them from lines of the LaTeX file that give the exact places: `\origin{...}`,
-  where the statement is from, `\earliest{...}`, the earliest source found, `\othername{...}`,
-  `\othermeaning{...}`, `\otherhypotheses{...}`, and `\flawed{...}`. The line `\source{...}` of a
-  statement or a proof gives the results of other works that it relies on, for its proof tree.
-  AGENTS.md, "Sources of the
+* in LaTeX, `\earliest` identifies the earliest qualifying passage inspected for a
+  claim and `\origin` gives other selected sources of that claim. Use `\othername`,
+  `\othermeaning`, `\otherhypotheses`, and `\flawed` for the distinctions they name.
+  Use `\source` for external results actually used or the exact location of an
+  omitted proof. AGENTS.md, "Sources of the
   statements", says what belongs in each line and what has to be checked first. Check the flag of a
   result against the evidence for the whole result (AGENTS.md, "Flags of the results").
 
 When you add or mathematically revise a definition, a result, or a proof, look for sources. Give the
-exact passages that you have read, in the editions cited, and put the source lines in the LaTeX file
-only. If you find no source, omit the line. A work that you know only from another one goes into the
-History, never into a source line. A correction of spelling, punctuation, or formatting alone needs
-no new search.
+exact passages that you read, in the editions cited, and put statement source lines in
+LaTeX only. If you find no source, omit the line. A work that you know only from another one goes
+into the History, never into a source line. If a proof is omitted, supply a verified proof locator
+or give the argument. Spelling and formatting alone need no search.
 
 [AGENTS.md](AGENTS.md) ("People, works and links") gives the rules in full. To check a page:
 
@@ -166,26 +183,69 @@ repository under your account, and the pull request comes from there.
 
 ### Larger changes, on your computer
 
+Start from the project repository. This keeps `origin/main` as the base for
+the tag check even if you push to a fork.
+
 ```sh
 git clone https://github.com/eulogica/modernmath.git
 cd modernmath
-git switch -c my-change          # one branch per topic
-# edit latex/entries/<area>/, myst/<area>/ and references/*.bib
-# (and, for a new page, add its line to msc/entries.tsv and see to the guide of its
-# sub-area in msc/guides/)
-python3 latex/tools/check_myst.py   # LaTeX outside formulas, text drawn into a list, and [ or * after \\ in formulas
-(cd latex && ./build.sh)         # LaTeX site and PDF; also assigns new permanent tags
-(cd myst && ./build.sh)          # quick check of the MyST files with Sphinx
-git add -A && git commit -m "Describe the change"
-git push -u origin my-change     # collaborators; others push to their fork
+git switch -c my-change
 ```
 
-Then open a pull request on GitHub. The requirements for the builds are in the
-[README](README.md). New statements get permanent tags when `latex/build.sh`
-runs. Commit the updated `latex/tags` file with your change, and never edit or
-delete its existing lines. The new tags are provisional until the pull request is
-merged: if another one takes them first, whoever merges yours gives its statements
-the next free tags (AGENTS.md, "Several open branches"). The tag of a page, such as `05C35+triangle-removal-lemma`, is
+After editing, run the applicable checks from the repository root. Include
+the [page checks](#people-works-and-links) for changed pages.
+
+```sh
+git diff --check
+python3 latex/tools/check_myst.py
+python3 latex/tools/bibliography.py       # if bibliography records changed
+python3 msc/tools/msc.py check           # if page classification or order changed
+```
+
+For new labels, assign the tags before submitting. Review the appended lines.
+Use the actual target branch for the base check if it differs from `origin/main`.
+If the target has advanced, reconcile changes before comparing tags.
+
+```sh
+python3 latex/tools/tags.py assign
+git diff -- latex/tags
+python3 latex/tools/tags.py check --base origin/main
+```
+
+See the [README](README.md) for build requirements. The local LaTeX build
+also assigns tags. The Sphinx check is separate from the public mystmd build.
+The full build workflow must pass before merging.
+
+```sh
+(cd latex && ./build.sh)
+(cd myst && ./build.sh)
+```
+
+Stage the intended files, including new ones, and inspect the diff. Replace
+the example paths with yours and include `latex/tags` if it changed.
+
+```sh
+git status --short
+git add -- latex/entries/54-general-topology/06-automatic-continuity.tex \
+  myst/54-general-topology/06-automatic-continuity.md
+git diff --cached --check
+git diff --cached
+git commit -m "Describe the change"
+```
+
+Collaborators can push with `git push -u origin my-change`. To contribute
+from a fork, first create the fork on GitHub, then use your account name below.
+Add the remote only once.
+
+```sh
+git remote add fork https://github.com/YOUR-ACCOUNT/modernmath.git
+git push -u fork my-change
+```
+
+Open a pull request against `eulogica/modernmath` on `main`. Preserve every
+existing line in `latex/tags`. New tags are provisional until merge. The person
+merging resolves any collisions (AGENTS.md, "Several open branches").
+The tag of a page, such as `05C35+triangle-removal-lemma`, is
 made from its primary MSC2020 code and its label (or the keyword that
 `latex/page-keywords.tsv` gives to the label), so never rename the label of a page. If
 you change its primary code, or merge it into another page, record the tag it had in
@@ -200,36 +260,28 @@ you change its primary code, or merge it into another page, record the tag it ha
 * Once merged, the change is live on the website when the site has been rebuilt, usually
   within two hours.
 
-To suggest a new page or report an error without writing it yourself, open an
-issue.
-
 ## Writing pages that readers find
 
-Most readers arrive from a search engine, more and more of them through an AI assistant,
-and often in the middle of ModernMath. These rules, for new pages and for changes to
-old ones, help them find the right page and understand it.
+Readers can enter through a subject, a search result, or a single statement.
+Check what they see at each of these starting points.
 
-* **Keep every page under 2 MB.** Google reads only the first 2 MB of a page: what comes
-  after cannot be found by a search. A long page is about six times as large on the web
-  as its MyST file, because of the formulas and the links under each statement. Aim for a MyST
-  file under 250 KB. If it reaches 250 KB, check the size of the rendered page, and split the
-  page by topic before that reaches 2 MB. What counts is the content: the HTML file is larger,
-  since it repeats the content in the data at its end. The build warns, with the size, when the
-  content of a page passes 2 MB.
+* **Keep rendered page content under 2 MB.** At 250 KB of MyST source, check
+  the rendered size. The build reports oversized content. Split by topic
+  before reaching 2 MB, taking care of old addresses and fragments as below.
 * **Give the page the title a reader would search for**: the usual name of its topic, in
   words rather than symbols, and different from the titles of other pages.
-* **Open with what the topic is.** The first paragraph says it in plain words, with a brief
-  definition, so that it makes sense to someone who has read nothing else; an example and
-  the list of what the page contains follow. Put the most important results early.
-* **Make the first sentence one that can stand alone.** Search engines show it under the
-  title, up to about 300 characters. If it needs formulas that plain text cannot write, or
-  refers to a numbered statement, add a `description` to the front matter of the MyST file.
+* **Open with the topic and its purpose.** The first two sentences should
+  make sense alone, without a numbered reference or "this page". Give a
+  concrete example where it helps. In "This page contains", link to the
+  statements or, on a long page, to the subsections. Explain the main results early.
+* **Check the description in plain text.** The site takes up to 300 characters
+  from the opening. If that loses a necessary qualification or depends on
+  formula layout, supply a self-contained `description` in MyST front matter.
 * **Name the results that have a name** ("Hopkins–Levitzki theorem"), in the usual
-  spelling, on one line; the title of any other says what the result is about, not whose it
-  is. The search of the site puts names first, and only the tag pages of
-  named statements are shown to search engines.
-* **Link with words that say where the link goes**: "[compact operators](...)", not "here".
-  Link to the page of a notion where the notion first appears.
+  spelling, on one line. For other central results, give a short descriptive title
+  where useful. Read it alongside the opening on the MSC subject page.
+* **Use descriptive links.** Link a notion at its first appearance, using
+  the name of the notion as the link text.
 * **Describe every figure** in its alternative text: what it shows, not that it is a figure.
 * **Keep addresses and labels.** Other sites link to them. If a file has to be moved or
   renamed, add its old address to `legacy/moved-pages.tsv`. To split a page, keep its
@@ -294,7 +346,7 @@ specification and the programs that write the dropdown.
 * **Between two points in time**, use the compare view, for example
   <https://github.com/eulogica/modernmath/compare/OLD...NEW>, where
   `OLD` and `NEW` are commits, branches or tags.
-* **Locally**, `git log -p -- myst/topological-dynamics/04-universal-minimal-flow.md` shows
+* **Locally**, `git log -p -- myst/37-dynamical-systems/05-universal-minimal-flow.md` shows
   the history of one page. `git diff --word-diff OLD NEW -- latex/entries/`
   compares two revisions word by word, which suits prose better than
   line-by-line diffs.

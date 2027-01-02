@@ -34,6 +34,8 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import certificate_checks  # noqa: E402  (stdlib only; shared with recheck.yml and certify.py)
 
+import correspondence  # noqa: E402
+
 FORMAL = Path(__file__).resolve().parent.parent
 ROOT = FORMAL.parent
 
@@ -119,9 +121,8 @@ def native_flags(it):
                   "a person has read this code against the encyclopaedia (formal/reviews.yaml)",
                   None)
     elif it["review"]:
-        review = ("review-none", "changed since its review",
-                  "the code has changed since a person read it, so it awaits a new review "
-                  "(formal/reviews.yaml)", None)
+        review = ("review-none", "no current full approval",
+                  "the latest record does not approve the current declaration and context", None)
     else:
         review = ("review-none", "not reviewed by a person",
                   "no person has read this code against the encyclopaedia yet "
@@ -191,7 +192,7 @@ def read_certificates(folder=None):
                      now (formal/reviews.yaml, through ledger.py), which is never read
                      off the certificate and is never written by any tool;
       current        authenticated, not stale and consistent: shown under the statement;
-      counts         current, full and reviewed: the result is flagged certified
+      counts         current, full, mapped without gaps and reviewed: the result is flagged certified
                      (status.py);
       problems       why it does not count, for the tag page and the build log;
       url            where the certificate can be read and downloaded.
@@ -212,6 +213,9 @@ def read_certificates(folder=None):
                   for p in (FORMAL / "lean" / "ModernMath" / "Defs").rglob("*.lean"))
     verified = verification_manifest(folder)
     native = None
+    manifest = certificate_checks.read_json(FORMAL / "lean" / "lake-manifest.json")
+    rows = correspondence.inventory(ROOT)
+    native_links = links()
     for path in sorted(folder.iterdir()):
         if not certificate_checks.CERTIFICATE_NAME.fullmatch(path.name):
             if path.suffix == ".json":
@@ -249,6 +253,8 @@ def read_certificates(folder=None):
         else:
             drift += [f"the pin of {name}" for name, rev in sorted(pins.items())
                       if then.get(name) != rev]
+        if c.get("dependency_lock") != manifest:
+            drift.append("the complete Lake dependency lock")
         c["drift"] = drift
         c["stale"] = bool(c["changed"] or drift)
         if c["changed"]:
@@ -268,11 +274,15 @@ def read_certificates(folder=None):
         reviewed_now = {it["decl"] for it in native if it["file"] == stmt_file and it["group"] == 2}
         c["reviewed"] = all(d["decl"] in reviewed_now for d in c["certified"])
         c["current"] = c["authenticated"] and not c["stale"] and c["consistent"]
-        c["counts"] = c["current"] and c["coverage"] == "full" and c["reviewed"]
+        c["correspondence"] = correspondence.coverage(c, rows, native_links)
+        c["counts"] = (c["current"] and c["coverage"] == "full" and c["reviewed"]
+                       and c["correspondence"] == "mapped")
+        if c["correspondence"] != "mapped":
+            problems.append("coverage of the mathematical statement is " + c["correspondence"])
         if c["coverage"] != "full":
             problems.append("it covers part of the Lean statements of the result")
         if not c["reviewed"]:
-            problems.append("no person has reviewed its Lean statements as they are now")
+            problems.append("full independent review of the current Lean statements is pending")
         c["problems"] = problems
         c["url"] = CERTIFICATE_URL.format(name=path.name)
         out[c["label"]] = c
@@ -312,17 +322,29 @@ def certified_labels():
 
 
 def certificate_phrase(c):
-    """What a certificate says, in one phrase for the line under its statement on both
-    sites: "proved in ModernMath's Lean library and checked by machine; its Lean
-    statement is not yet reviewed by a person"."""
+    """Separate the machine result from page coverage and human approval."""
     n = len(c.get("certified") or [])
     m = n + len(c.get("not_yet_proved") or [])
-    what = ("proved in ModernMath's Lean library" if c.get("coverage") == "full"
-            else f"proved in part in ModernMath's Lean library ({n} of {m} Lean statements)")
-    its = "its Lean statement" if n == 1 else "its Lean statements"
-    review = (f"{its} reviewed by a person" if c.get("reviewed")
-              else f"{its} {'is' if n == 1 else 'are'} not yet reviewed by a person")
-    return f"{what} and checked by machine; {review}"
+    if not c.get("current"):
+        return f"The record lists {n} of {m} Lean targets. Verification against this edition is pending."
+    scope = c.get("correspondence", "unmapped")
+    if scope == "mapped":
+        scope = "complete" if c["reviewed"] else "mapped, awaiting confirmation"
+    review = "recorded" if c["reviewed"] else "pending"
+    noun = "target" if m == 1 else "targets"
+    return (f"{n} of {m} Lean {noun} checked. Mathematical coverage is {scope}. "
+            f"Independent human review of the checked statements is {review}.")
+
+
+def unproved_html(c):
+    """The Lean targets that a certificate leaves open, or "". The list is that of the day of
+    issue: when the files have changed since, a target of it may have been proved."""
+    rest = c.get("not_yet_proved") or []
+    if not rest:
+        return ""
+    lead = ("Not yet proved in Lean" if c.get("current")
+            else "Not proved in Lean when this certificate was issued")
+    return f"<p>{lead}: " + ", ".join(f"<code>{html.escape(x)}</code>" for x in rest) + ".</p>"
 
 
 def sources():
@@ -456,6 +478,20 @@ def note_html(note, ref):
         last = m.end()
     out.append(html.escape(note[last:]))
     return "".join(out)
+
+
+def lean_dependencies_html(rows):
+    """The statements whose formalisations the linked declarations rest on in Lean, folded and
+    under a title of their own, so that nobody takes them for the dependencies of the statement
+    or for a proof of it: a partial link may bring many. rows has (address, name, whether the
+    text rests on the statement too)."""
+    other = sum(not here for _, _, here in rows)
+    links = ", ".join(f'<a href="{html.escape(to)}">{html.escape(name)}</a>'
+                      + ("" if here else " (not used here)") for to, name, here in rows)
+    return ('<details class="mm-fold lean-deps"><summary>Dependencies of the linked Lean declarations '
+            f'({len(rows)})</summary><p>In Lean, the declarations above rest on the formalisations of '
+            f'{links}.' + (' The text here does not rest on those marked "not used here".' if other else "")
+            + "</p></details>")
 
 
 def flags_html(flags):

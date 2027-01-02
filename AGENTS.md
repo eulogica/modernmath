@@ -9,17 +9,19 @@ changing anything. (CLAUDE.md and similar files should simply point here.)
 **ModernMath**, a living, hypertextual encyclopaedia of modern mathematics,
 published at <https://modernmath.com>. Its subtitle is "Mathematics Encyclopaedia"
 (`SUBTITLE` in `latex/tools/layout.py`). Editor: LogicArtificialis. Its pages lie in
-the **areas** of MSC2020 (see "Areas and parallel work" below). It currently has **two
-parallel versions of the same pages**, kept so the two toolchains can be
-compared:
+the **areas** of MSC2020 (see "Areas and parallel work" below). We publish two
+editions of the same pages. Both use the bibliography in `references/`.
 
-| Folder   | Source format  | Built with                         | Extras                                         |
-|----------|----------------|------------------------------------|------------------------------------------------|
-| `latex/` | LaTeX          | plasTeX + plastexdepgraph, pdflatex | permanent tags, dependency graph, proof trees, PDF |
-| `myst/`  | MyST Markdown  | Sphinx + myst-parser + sphinx-proof | hover previews of references, search           |
+| Sources | Public edition | Build |
+|---|---|---|
+| `myst/` | [Main site](https://modernmath.com/) | mystmd |
+| `latex/` | [LaTeX site](https://modernmath.com/latex/) and PDF | plasTeX with plastexdepgraph, and pdflatex |
 
-Both use the bibliography in `references/`. When one version is chosen, delete
-the other and this table.
+Sphinx checks the MyST sources separately. The [build workflow](.github/workflows/build.yml)
+shows which outputs are published. For the steps that apply to your change, start with
+[Your first change](CONTRIBUTING.md#your-first-change). For page content,
+see [Reviewing a mathematical change](#reviewing-a-mathematical-change) and
+[Sources of the statements](#sources-of-the-statements).
 
 ## Areas and parallel work
 
@@ -30,23 +32,8 @@ their folders and their tag blocks are listed in `latex/tools/layout.py`, which
 every tool reads; in the LaTeX document and in the code of the tools an area is a
 *part* (`\part{...}`, `layout.PARTS`, `part.tex`).
 
-| Area of MSC2020 | Folder | Tag block |
-|---|---|---|
-| 03-XX Mathematical logic and foundations | `03-mathematical-logic` | `9` |
-| 05-XX Combinatorics | `05-combinatorics` | `L` |
-| 06-XX Order, lattices, ordered algebraic structures | `06-order` | `A` |
-| 11-XX Number theory | `11-number-theory` | `M` |
-| 12-XX Field theory and polynomials | `12-field-theory` | `B` |
-| 16-XX Associative rings and algebras | `16-associative-rings` | `C` |
-| 18-XX Category theory; homological algebra | `18-category-theory` | `D` |
-| 20-XX Group theory and generalizations | `20-group-theory` | `E` |
-| 22-XX Topological groups, Lie groups | `22-topological-groups` | `F` |
-| 30-XX Functions of a complex variable | `30-complex-variable` | `I` |
-| 37-XX Dynamical systems and ergodic theory | `37-dynamical-systems` | `G` |
-| 46-XX Functional analysis | `46-functional-analysis` | `H` |
-| 47-XX Operator theory | `47-operator-theory` | `K` |
-| 54-XX General topology | `54-general-topology` | `J` |
-| 55-XX Algebraic topology | `55-algebraic-topology` | `X` |
+Look up a folder or a tag block in [`PARTS`](latex/tools/layout.py).
+Use the registry itself when adding an area or checking which blocks are free.
 
 The areas replaced, on 2 December 2026, the nine parts into which the former wikis
 had been merged (category theory, noncommutative algebra, ordered algebraic
@@ -71,16 +58,16 @@ An area owns these files, and only work on that area changes them:
 The bibliography records, the lines of `msc/entries.tsv`, the guides, the introductions and
 the new tags that a page needs go into the pull request of that page. Any other change to
 the shared files is made with care, in a pull request of its own: the front
-matter (`latex/entries/00-modernmath.tex`, `myst/index.md`), `latex/modernmath.tex`,
+matter (`latex/entries/00-modernmath.tex`, `myst/index.md`, `myst/guide.md`), `latex/modernmath.tex`,
 the other records of `references/*.bib`, `myst/myst.yml`, the other lines of
-`msc/entries.tsv` (one line per page, so two
-branches can each add their line), the tools and this file. Several sessions can
-work at once, each on its own branch and its own area, without conflicts.
+`msc/entries.tsv`, the tools, and this file. Before merging concurrent changes,
+check the combined page order, bibliography keys, and new tags.
 
 **Adding a page.** Choose its MSC2020 codes as for a paper, from the official
 list (`msc/MSC_2020.csv`): the primary code decides where it goes. Put its two
-files in the folder of the area of that code, give them the same name, numbered in
-the order of the area's `part.tex`, and add its `\input` line to `part.tex` in the
+files in the folder of the area of that code. Choose a fresh numbered filename
+with the same stem in both versions. Keep existing filenames. The `\input` lines
+of `part.tex` determine the reading order. Add the new line in the
 strand of its sub-area (the strands are named `% strand: <first page> 46Bxx
 Normed linear spaces ...`, with the title that MSC2020 gives the sub-area). The sub-areas of an area come in the order of MSC2020;
 within a sub-area, put the page after the pages it relies on. If its sub-area
@@ -99,22 +86,28 @@ sub-area in `msc/guides/<NN>.yaml`, or its line in the introduction of the area,
 cover the topic of the new page, change it ("The pages of areas, sub-areas and subjects").
 The guide of a sub-area that held no page must change: the tests fail until it names one.
 
-A result belongs to one page, the one whose subject it is; other pages cite it
-by its label instead of stating it again. Before adding a definition or theorem,
-search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`).
+Before adding a definition or theorem, search titles, alternative names, and distinctive
+phrases across areas (`git grep -in -e 'search term' -- latex/entries`). Compare the
+hypotheses and conclusions. Give each result one home and cite it elsewhere by its
+source label. Explain how a special case follows where that helps the reader.
 
-**Pages and their labels.** What readers open is a **page**: write "page" for it everywhere,
+**Which identifier to use.** Link within the sources by label (`thm:ellis` in LaTeX,
+`thm-ellis` in MyST). Cite the published page or statement by its permanent tag.
+The displayed number can change with the reading order. The filename locates the
+source and helps determine the public address.
+
+**Pages and their display labels.** What readers open is a **page**. Write "page" for it everywhere,
 never "section" or "entry" (in LaTeX, `Page~\ref{sec:...}`, and "on" the page, not "in" it;
 "Section" stays for the `\subsection`s of a page and for the sections of other works). Each
-page has a title and a **label**: its primary MSC2020 code, a full stop and its number, from 1,
+page has a title and a **display label** formed from its primary MSC2020 code, a full stop, and its number, from 1,
 among the pages with that code in document order, as in Page 18A05.1, "Categories, objects and
 morphisms". Statements, figures and subsections are numbered within the page: Definition
 18A05.1.1, Figure 18A05.1.1. The introduction of an area has the code of the area, 18-XX, and
 the front matter 0. The build works the labels out from `msc/entries.tsv` and the order of the
 `part.tex` files (`page_labels()` in `latex/tools/layout.py`; `menu.py` writes them for LaTeX
-in `latex/_pagelabels.tex`), so never write one in the sources. They change when a page with
-the same code is added before others, or when a primary code changes; so cite a page by its
-tag (below), never by its label. Nothing shown to readers says how many main results a page or an area has. The programs and
+in `latex/_pagelabels.tex`). These display labels can change when a page is
+inserted or reclassified. Let the build supply them. Cite by tag and link
+by source label. Nothing shown to readers says how many main results a page or an area has. The programs and
 their data still call a page an "entry" (`msc/entries.tsv`, `latex/entries/`, `#entry=<stem>`
 in addresses, the keys `entries` and `entry` of the data): these names are part of addresses
 and formats, and stay.
@@ -146,23 +139,27 @@ and links"). Pages are divided by topic, never by
 source: the structure of ModernMath does not follow the papers and preprints it
 draws on, and no page reproduces one of them.
 
-**Results from preprints.** The theorems of a preprint (or of a paper) go into the
-pages of their topics. Each is stated where its subject is, with its hypotheses, and with the
-preprint's locator in its `\origin` line; the History of the page credits it to the preprint
-(rule 6). So a preprint whose theorems span several topics is spread over several pages,
-existing ones where the topic already has a page. Each is proved under its statement by the
-preprint's argument adapted to ModernMath: written in the page's conventions and notation,
-resting on statements of ModernMath that its `\uses` lists, and filling in what the preprint
-leaves to the reader. A lemma goes, just before the result that uses it, into that result's
-page, or into the page of its own topic when results of several pages use it; a lemma that
-serves one proof only may become part of that proof. A preprint's remarks and examples are kept
-where they say something about their topic. A result that ModernMath already states is not
-stated again: the preprint goes into the `\source` line of its proof, not into its statement,
-so that the result keeps the flag of its published sources ("Flags of the results"), and the
-preprint's argument replaces the existing proof only where it is more complete. The History of
-a page names the preprints its results come from and says that they have not been refereed. A
-retired label keeps its tag and is recorded in `legacy/merged-labels.tsv` (old label, label
-that holds it), so that its tag page names the statement that holds it.
+**Results from preprints.** Put each result on the page of its topic. State its
+hypotheses and adapt the proof to the page's conventions. Supply omitted deductions
+and record the actual dependencies in `\uses`. A lemma used only once may sit
+inside the proof. Put a reusable lemma on the page of its own topic. Include
+remarks and examples where they explain the mathematics.
+
+If the result already has a home, compare the two statements and proofs there.
+Keep the clearer complete proof. Credit each work according to what it contributes
+("Sources of the statements"), independently of the flag the build will display.
+
+* Give the earliest qualifying passage inspected in `\earliest` and other selected
+  proofs of the claim in `\origin`. Identify the items each passage proves.
+* Give a variant with different hypotheses in `\otherhypotheses`. Explain any
+  additional assertion separately and supply its own justification.
+* Reserve `\source` for an external result actually used or the location of an
+  omitted proof. An alternative argument mentioned only for context belongs in
+  the History. Identify the version consulted and describe its publication or
+  review history only as far as verified.
+
+A retired label keeps its tag and is recorded in `legacy/merged-labels.tsv`
+(old label, label that holds it), so its tag page points to the surviving statement.
 
 **Reproduced preprints.** Before 12 December 2026 a page could reproduce the
 preprints its results come from, at its end, each in a part that opened with a
@@ -211,13 +208,11 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
      a page needs, one at a time, as the licence allows, and attach each to its Zotero
      record. Keep links that pass through the university's proxy out of the repository.
 
-   A work counts as **readable** if its full text can be read in one of these places, or
-   in another complete copy that the contributor may consult;
-   the page cites the exact place in the version that was read. A complete and legible copy
-   counts whatever its format, and whether or not Zotero has indexed it. A complete file in
-   Zotero counts wherever it came from, and its source need not be checked. Online,
-   unauthorised copies do not count: do not search for them, download them, or link to
-   them. Previews, and works that can only be borrowed, do not count either.
+   Use a complete, legible copy that you may consult. Check its title, authors,
+   edition or revision, and the passage itself against the citation. A Zotero
+   record can have attachments for different versions. Indexing is immaterial.
+   Cite the version read. Exclude previews and borrow-only copies from this
+   search. Do not seek, download, or link to unauthorised copies.
    A work a page needs but whose full text is not readable (no such copy online or
    through the university, and in Zotero no file, or only an incomplete or illegible
    one) goes in `ledger/modernmath.bib`, the single
@@ -230,8 +225,10 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    ledger. Remove an entry as soon as its full text is readable. An entry with the
    status `unreadable` stays until somebody has opened the file: before this rule, that
    status was also given to DjVu files and to files that Zotero had not indexed.
-3. **Keep the two versions in sync** while both exist: the same page, the same
-   statements, the same wording.
+3. **Keep the two versions in sync.** Give the same wording, mathematics, and order
+   in both. Match each statement's kind and label, and each proof to the statement
+   it proves. Put dependencies and statement source lines in LaTeX only. Leave
+   generated numbers, proof links, and flags to the build.
 4. Language: British English ("neighbourhood", "colouring", "encyclopaedia"), with the
    **serial comma**: a list of three or more items has a comma before the "and" or "or" that
    precedes its last item, in titles as in the text: "Categories, objects, and morphisms",
@@ -266,8 +263,8 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    result uses, statements that depend on themselves through `\uses`: a roadmap is
    built in layers, so the dependencies have no cycles, and a proof never lists its
    own statement). A result taken from a preprint meets this rule like any other:
-   a source the preprint names in its text goes into the statement's `\source` line, an
-   argument it gives in its text becomes the proof, a deduction it leaves out is
+   an external result used in the argument goes in the appropriate `\source` line,
+   an argument the preprint gives becomes the proof, a deduction it leaves out is
    written out, a statement states its hypotheses or uses a definition instead of
    leaning on the text around it, a reference that only points to another statement
    says so ("compare", "see also"), and a statement that bundles a result with a
@@ -275,6 +272,43 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    split in two. The export keeps the tree of
    ModernMath: the MSC2020 codes, not Tau Ceti's list of roadmaps, decide where a
    page lies.
+
+### Reviewing a mathematical change
+
+* **Read the statement on its own.** A reader may arrive at its tag. Give the
+  domains, quantifiers, hypotheses, and conclusion there. Link the relevant
+  definitions. Make any convention that affects the truth of the claim explicit
+  or point to the definition that fixes it.
+* **Test the scope.** Check a relevant boundary case. For instance, if a rule
+  for cardinal products says that one infinite factor suffices for the product
+  to equal the larger factor, try $0\cdot\aleph_0$. Check that the opening,
+  examples, proof, and History all respect the necessary restriction. A short
+  counterexample can explain why a hypothesis matters. Apply the same test to
+  every paraphrase in the History: a change from "countable" to "countably
+  infinite" can bring in a nonemptiness requirement.
+* **Settle the notation.** Where a notation has two readings, such as $F(X)$ for
+  a value and for an image, write them differently or give the smallest example
+  on which they differ. Where areas follow different conventions, state the one
+  in force and link to the other.
+* **Separate guidance from use.** Write "see also" or "compare" to point to a
+  later or related result. List a dependency in `\uses` only where the argument
+  uses it.
+* **Trace the consequences.** When the meaning changes, follow "Used by" and
+  search for the label in both sources. Check affected arguments and summaries
+  until the change has no further effect. Recheck the passages cited, formal
+  links, and any native formalisation against the revised claim. Report any
+  unresolved mismatch to the editor in the pull request.
+* **Keep separately used claims identifiable.** Number the parts of a single
+  result when their proofs or references differ. Give a separate label to a
+  result that needs to be cited or used independently. Preserve existing tags
+  and their meaning. Give a distinct new result its own tag.
+
+Where a proof is omitted, name the precise part omitted and give the passage
+that proves it in `\source`. A special case, an unfinished formalisation, or a
+citation to an ingredient cannot supply that proof. If no such passage can be
+verified, supply the argument or flag the gap for the editor. Withhold new
+unsupported claims and preserve the record of any correction to existing ones.
+The source and roadmap reports help locate issues. Review the argument itself.
 
 ## People, works and links
 
@@ -446,8 +480,8 @@ The statement.
    change its mathematical content or its proof, check its sources. On many older pages the `\source`
    line of a statement says where the statement is from. The box does not show
    it, since the line means something else. Read the statement and its proof before you separate such
-   a line: the places that the statement is from go into `\origin`, and `\source` keeps what it relies
-   on, and the place of a proof that is left out. A correction of spelling, punctuation, or formatting
+   a line. Move qualifying passages to `\earliest` or `\origin` under rules 1–3.
+   Keep actual inputs and locators of omitted proofs in `\source`. A correction of spelling, punctuation, or formatting
    alone needs no new search. Leave unrelated statements for a separate revision. New pages follow
    these rules from the start.
 
@@ -462,15 +496,11 @@ fault needs it.
 that every new or changed page follows so that search engines, AI assistants and the
 search of the site lead readers to it. Read it before writing. In short:
 
-* **A page stays under 2 MB on the web**, the part that Google reads. Aim for a MyST file under
-  250 KB (`wc -c myst/<area>/<entry>.md`; the page is about six times the file). If the file
-  reaches 250 KB, check the size of the rendered page, and split the page by topic before that
-  reaches 2 MB. What counts is the content: the HTML file is larger, since it repeats the content
-  in the data at its end. `myst/tools/light_pages.py`, which the workflow runs on the site, warns
-  when the content passes 2 MB. Never add to a page that is over the limit: put the new material
-  on a page of its own topic. On 24 December 2026 no page is over it, and three are
-  close to it, 51, 54, and 73 of `46-functional-analysis` (54 and 73, 56 and 88, and 58
-  and 89, are the halves of split pages: see `legacy/split-pages.tsv`).
+* **Keep rendered page content under 2 MB.** Use the size reported by
+  `myst/tools/light_pages.py`. The HTML file also contains repeated data. A MyST
+  file of 250 KB calls for checking the rendered size. Split by topic before the
+  rendered content reaches the limit. If already over it, put new material on a
+  page of its own topic.
 * The title is the usual name of the topic; the first sentence says what the topic is and
   makes sense alone, in plain text of at most 300 characters, or the front matter has a
   `description`; named results carry their name, on one line.
@@ -574,11 +604,18 @@ menu: each has the areas and the branch of its own page, and `js/menu.js` (from
 `latex/tools/tests` check that the versions agree. To change the menu, change `menu()`, for
 both versions at once.
 
-The opening, everything before the first statement, is written in both sources. The best
-ones have a brief definition, one concrete example, the list "This page contains" with a
-reference to each statement and what it says (in a long page, a reference to each
-subsection instead of its statements), and the context of the page. Keep that list in
-step with the statements.
+Write the opening in both sources. Start with the subject and explain what
+problem the page helps solve. The first two sentences must work in isolation
+("The pages of areas, sub-areas and subjects"). Follow with a brief example
+when it clarifies the definition or the point of a result. In the list
+"This page contains", link to the statements on a short page or to the
+subsections on a long one. Say what each establishes and keep the links current.
+
+Arrange the body so that readers can find the definitions needed for each
+result. A longer proof benefits from a sentence explaining its main idea.
+Before splitting a page, identify the question each part will answer and
+which definitions they will share. Link back to their home page.
+
 Where a page is formalised, the note that says where (the files of Mathlib or another
 library, their authors, what is not formalised) is not in the opening: it ends the page,
 in both sources, after a line `% formalisation-note`, which follows the History. On both sites
@@ -696,10 +733,10 @@ by `latex/tools/status.py`; keep them true by keeping the sources exact:
 1. Give the works that prove a result in `\earliest` and `\origin`, and in `\source` those that it
    relies on, or the place of a proof that is left out. Apart from certified results and the
    decisions of the editor (items 3 and 4), `status.py` reads the works cited in these three lines
-   of the statement, and those cited in its proof only if the statement gives no flag. A preprint
-   among them makes the result orange, even beside published works, since part of it then rests on
-   the preprint. The Stacks Project is the exception: it is `@misc`, and alone it makes the result
-   orange, but the program passes over it where a published work is cited beside it. So cite a
+   of the statement, and those cited in its proof only if the statement gives no flag.
+   The program treats a preprint among the works it counts as sufficient for orange,
+   even beside published works. The Stacks Project is the exception. Alone it makes
+   the result orange, but the program passes over it beside a published work. Cite a
    published work beside it only if that work proves the result. The works of `\othername`,
    `\othermeaning`, `\otherhypotheses`, and `\flawed` do not count ("Sources of the statements").
 
@@ -709,17 +746,36 @@ by `latex/tools/status.py`; keep them true by keeping the sources exact:
    in the pull request which parts have no source. Keep the citations exact whatever the flag.
 2. Enter a preprint or a manuscript (arXiv, Zenodo, a manuscript sent by its
    author) as `@misc` or `@unpublished`, and a published work by its type
-   (`@article`, `@book`, `@incollection`, `@inproceedings`). When a preprint is
-   published, change its entry to the published version: the results that rest
-   on it turn light green at the next build.
-3. A formal link with match `same` or `general` makes a result certified.
-4. Where the works cited do not decide a result's flag, the editor sets it, with
-   the reason, in `references/status.yaml`.
+   (`@article`, `@book`, `@incollection`, `@inproceedings`). Before replacing a
+   preprint entry, check **every use of its key** against the published version.
+   Compare hypotheses, conclusions, proofs, and locators. Update all verified
+   locators together. Keep distinct keys where either version is needed separately
+   or a citation has yet to be checked. Move only verified citations.
+3. For an external link to certify a result it must be a `same` or `general` match
+   in Mathlib or Tau Ceti covering the whole result. For ModernMath's own Lean
+   code the certificate must be current, full, and reviewed
+   ([formal/README.md](formal/README.md)). Recheck correspondence if the
+   mathematics changes under the same tag.
+4. Where the works cited do not decide a result's flag, the editor may record a
+   decision and its reason in `references/status.yaml`. Require the same formal
+   evidence for certification and revisit the decision if the evidence changes.
 
-Run `python3 latex/tools/status.py` to see the counts by area and the results
-with no source, hence no flag.
+Run `python3 latex/tools/status.py` to see the counts by area and results
+without a flag. A result proved here can have no flag.
 
 ## Formalisations (`formal/`)
+
+For rule 3 under "Flags of the results", only Mathlib and Tau Ceti are
+eligible external libraries. ModernMath's own certificates follow their
+separate rules. Check the full claim, including every part, before crediting
+a result. A formalisation can be useful to readers even if it does not count
+towards certification.
+
+For other projects, deposits, and registries, follow
+[Finding external Lean proofs](formal/README.md#finding-external-lean-proofs).
+Identify the actual proof and the precise scope of any external verification.
+An entry for a paper or a whole project cannot establish the match for a
+particular statement.
 
 Statements can be linked to the declarations that formalise them in Mathlib (or
 another Lean library), in `formal/links/<area>.yaml`; the site shows the links,
@@ -750,6 +806,12 @@ Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
 it can be submitted to Mathlib. The workflow `certify.yml` enforces them, with Tau Ceti's
 audits: run `bash formal/lean/scripts/check.sh` after changing a Lean file, and mend the
 code rather than switch off a linter (formal/README.md, "The checks of the Lean code").
+
+For native work follow [Native proofs with agents](formal/README.md#native-proofs-with-agents).
+Fix the statement and its definitions before assigning the proof. Keep a record
+of the assertions covered and any change of representation. Only an independent
+human reviewer may approve full correspondence. Keep experimental work private
+and let the established workflow issue certificates.
 
 `formal/LEDGER.md` keeps the ledger of the Lean code by provenance and human review:
 (1) native to ModernMath, not reviewed by a person; (2) native and reviewed by a person,
@@ -902,10 +964,10 @@ way upstream").
   `legacy/moved-pages.tsv`, so that it forwards to the new one.
 * Statements are `:::{prf:theorem} Title` blocks (also `prf:definition`,
   `prf:proposition`, `prf:corollary`, `prf:lemma`, `prf:remark`,
-  `prf:example`, `prf:proof`) with a `:label:` line. Keep the title on one line,
-  else the label is read as text, and give a block inside a `:::` block a backtick fence,
-  else it ends the outer block. Labels use the LaTeX label
-  with `-` instead of `:` (`thm-ellis`).
+  `prf:example`) with a `:label:` line. Keep the title on one line. Give a block
+  inside a `:::` block a backtick fence to keep the outer block open. Use the
+  LaTeX label with the prefix separator `:` changed to `-` (`thm-ellis`).
+  Use `prf:proof` for a proof. The build supplies its label from the LaTeX order.
 * Cross-references: ``{prf:ref}`thm-ellis` `` for statements, `[](#sec-umf)`
   for sections. Citations stand only in the History and in the note on the formalisation:
   ``{cite:p}`Ellis1960` `` after what the work is cited for, ``(Theorem 2.1 of
@@ -933,8 +995,9 @@ way upstream").
   `myst/tools/site_map.py` gives every statement the number of its LaTeX twin
   (`:enumerator: 18A05.1.6`) and leaves proofs unnumbered, so that both versions
   number statements alike and a reference to another page reads
-  "Proposition 18A05.1.6". A statement whose label has no LaTeX twin keeps mystmd's
-  own numbering, which starts again on every page.
+  "Proposition 18A05.1.6". An unmatched statement label fails the build.
+  Correct the labels or restore the missing twin. Compare the two lists in
+  both directions, including the kinds of statements and the targets of proofs.
 * Do not write lists of dependencies or links to proofs by hand either. The
   same step labels every proof `proof-<label>` (from its LaTeX twin: the proofs
   of a page come in the same order in both versions) and adds after every
@@ -1152,15 +1215,16 @@ way upstream").
   --base`); if an entry of a `.bib` file in `references/` or `ledger/` is not closed, or a key is
   defined twice in `references/` (`python3 latex/tools/bibliography.py`, in a second; run it after
   each merge that touches these files); if LaTeX stands outside formulas in a MyST page, or the text
-  after a list stands in its last item there, or a `[` or `*` comes after `\\` in a formula of either version
-  (`latex/tools/check_myst.py`, in the first minutes of the build); if a MyST statement has no LaTeX twin or
-  the proofs of a page are not in the LaTeX order (`myst/tools/site_map.py`);
-  or if raw TeX shows anywhere on the built site, such as maths in a MyST page
+  after a list stands in its last item there, or a literal `[` or `*` goes unprotected after `\\`
+  in a formula of either version (intentional spacing such as `\\[2pt]` is valid,
+  `latex/tools/check_myst.py`). The build checks for MyST statements without a LaTeX
+  twin and for proofs out of order (`myst/tools/site_map.py`). It also fails
+  if raw TeX shows anywhere on the built site, such as maths in a MyST page
   title, a stray `\label` or an accent written as a command, a `\ref` shows as "??", or a formula of the
   LaTeX site has a command or an environment that MathJax does not know, or a command
-  inside `\text{...}`, which it shows as it is written (`latex/tools/check_site.py`; the
-  names that it knows are in `latex/tools/mathjax_names.py`, and `mend_formulas` in
-  `latex/tools/postprocess.py` rewrites the ones that are right in the source); or if a page
+  inside `\text{...}`, which it shows as it is written (`latex/tools/check_site.py`, with
+  recognised names in `latex/tools/mathjax_names.py`). The function `mend_formulas` in
+  `latex/tools/postprocess.py` rewrites valid source formulas as needed. The build also fails if a page
   loads anything from another host (`latex/tools/libraries.py --check`).
 * The dependency graph of each area (`/depgraph/<area>/`) is written by
   `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the

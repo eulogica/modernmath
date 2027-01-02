@@ -5,6 +5,7 @@ Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
@@ -49,6 +50,34 @@ class KindOf(unittest.TestCase):
         types = status.bib_types()
         for key in status.REFERENCE_WORKS:
             self.assertIn(types.get(key), status.PREPRINT_TYPES)
+
+
+class Overrides(unittest.TestCase):
+    """references/status.yaml may take a flag away, with a reason. It never certifies."""
+
+    SRC = dict(statements=[dict(label="thm:a", kind="theorem", cites=["Book"]),
+                           dict(label="thm:b", kind="theorem", cites=["Book"])], proofs=[])
+
+    def classify(self, label="thm:a", certified=(), **record):
+        with patch.object(status, "overrides", return_value={label: (record["status"], record.get("reason", ""))}), \
+                patch.object(formal, "certified_labels", return_value=set(certified)):
+            return status.classify(self.SRC, links={}, types=TYPES)
+
+    def test_a_misleading_flag_is_taken_away(self):
+        self.assertEqual(self.classify(status="none", reason="The book proves a special case."),
+                         {"thm:a": None, "thm:b": "published"})
+        # Also from a result that a program would certify.
+        self.assertIsNone(self.classify(status="none", reason="Wrong link.", certified=["thm:a"])["thm:a"])
+
+    def test_a_reason_is_required(self):
+        for reason in ("", "  ", None):
+            with self.assertRaisesRegex(ValueError, "needs a reason"):
+                self.classify(status="none", reason=reason)
+
+    def test_no_certification_without_formal_evidence(self):
+        with self.assertRaisesRegex(ValueError, "cannot supply formal evidence"):
+            self.classify(status="certified", reason="An expert says so.")
+        self.assertEqual(self.classify(status="certified", reason="Checked.", certified=["thm:a"])["thm:a"], "certified")
 
 
 class SourcesOfLinks(unittest.TestCase):

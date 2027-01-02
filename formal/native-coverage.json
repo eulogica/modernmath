@@ -1,0 +1,121 @@
+{
+  "5014": {
+    "label": "thm:uniform-boundedness",
+    "entry": "46-functional-analysis/02-baire-principles",
+    "targets": {
+      "ModernMath.uniform_boundedness": "Pointwise boundedness implies a uniform bound.",
+      "ModernMath.uniform_boundedness_isMeagre": "For an unbounded family the points with bounded orbit form a meagre set."
+    },
+    "gaps": [],
+    "also_read": [
+      "46-functional-analysis/04-normed-spaces",
+      "03-mathematical-logic/07-vaught-transforms"
+    ]
+  },
+  "5015": {
+    "label": "cor:banach-steinhaus",
+    "entry": "46-functional-analysis/02-baire-principles",
+    "targets": {
+      "ModernMath.banach_steinhaus_limit": "Uniform bound, bounded linear limit and the liminf inequality."
+    },
+    "gaps": [
+      "Pointwise convergence need not imply operator-norm convergence."
+    ],
+    "also_read": [
+      "46-functional-analysis/04-normed-spaces",
+      "46-functional-analysis/05-classical-spaces"
+    ]
+  },
+  "5016": {
+    "label": "cor:weakly-bounded",
+    "entry": "46-functional-analysis/02-baire-principles",
+    "targets": {
+      "ModernMath.isBounded_iff_forall_dual": "Boundedness tested by continuous linear functionals.",
+      "ModernMath.isBounded_iff_forall_apply": "Boundedness in the dual tested at each point."
+    },
+    "gaps": [],
+    "also_read": [
+      "46-functional-analysis/04-normed-spaces",
+      "46-functional-analysis/01-hahn-banach"
+    ]
+  },
+  "5017": {
+    "label": "thm:open-mapping",
+    "entry": "46-functional-analysis/02-baire-principles",
+    "targets": {
+      "ModernMath.open_mapping": "The unit ball image contains a ball about zero and the map is open."
+    },
+    "gaps": [],
+    "also_read": [
+      "46-functional-analysis/04-normed-spaces"
+    ]
+  },
+  "5018": {
+    "label": "cor:inverse-mapping",
+    "entry": "46-functional-analysis/02-baire-principles",
+    "targets": {
+      "ModernMath.inverse_mapping": "Bounded inverse.",
+      "ModernMath.quotient_ker_equiv": "Quotient by the kernel.",
+      "ModernMath.norm_le_of_bounded_linearEquiv": "Equivalence of dominated complete norms."
+    },
+    "gaps": [],
+    "also_read": [
+      "46-functional-analysis/04-normed-spaces"
+    ]
+  },
+  "5019": {
+    "label": "thm:closed-graph",
+    "entry": "46-functional-analysis/02-baire-principles",
+    "targets": {
+      "ModernMath.closed_graph": "Closed graph implies continuity.",
+      "ModernMath.closed_graph_of_tendsto_zero": "Sequential criterion at zero."
+    },
+    "gaps": [],
+    "also_read": [
+      "46-functional-analysis/04-normed-spaces"
+    ]
+  },
+  "501B": {
+    "label": "prop:complemented-projections",
+    "entry": "46-functional-analysis/02-baire-principles",
+    "targets": {
+      "ModernMath.isComplementedSubspace_iff": "Complemented iff range of a bounded projection.",
+      "ModernMath.complement_of_idempotent": "Closed complement, sum map and quotient."
+    },
+    "gaps": [],
+    "also_read": [
+      "46-functional-analysis/04-normed-spaces"
+    ]
+  },
+  "9300": {
+    "label": "prop:generically-ergodic-not-smooth",
+    "entry": "03-mathematical-logic/09-borel-reducibility",
+    "targets": {
+      "ModernMath.not_isSmooth_of_isGenericallyErgodic": "Generic ergodicity and no comeagre class imply non-smoothness on a nonempty Polish space."
+    },
+    "gaps": [],
+    "also_read": [
+      "03-mathematical-logic/02-standard-borel-spaces",
+      "03-mathematical-logic/07-vaught-transforms",
+      "54-general-topology/03-polish-spaces"
+    ]
+  },
+  "93KG": {
+    "label": "thm:fast-growing-domination",
+    "entry": "03-mathematical-logic/58-ordinal-notations",
+    "targets": {
+      "ModernMath.ONote.fastGrowing_lt_fastGrowing": "Bound below epsilon zero for normal notations.",
+      "ModernMath.ONote.fastGrowing_lt_fastGrowingε₀": "Bound at epsilon zero.",
+      "ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowing": "Uniform leastness below epsilon zero.",
+      "ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowingε₀": "Uniform leastness through epsilon zero.",
+      "ModernMath.ONote.fastGrowing_four_lt": "Smaller bounds for particular pairs."
+    },
+    "gaps": [
+      "Transfer normal notations to all ordinals below epsilon zero, including the norms, fundamental sequences, hierarchy and uniform leastness."
+    ],
+    "also_read": [
+      "03-mathematical-logic/52-ordinals",
+      "03-mathematical-logic/56-normal-functions-ordinals"
+    ]
+  }
+}

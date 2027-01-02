@@ -25,7 +25,8 @@ does not import the statement file, as the comparison requires.
 The statements not proved here are `stated` until they are: they remain in the statement
 file with `sorry`.
 
-Written with the assistance of an AI model (Claude, by Anthropic).
+Written with the assistance of AI models (Claude, by Anthropic, and, for the proof of
+`uniform_boundedness_isMeagre`, ChatGPT, by OpenAI).
 -/
 
 public section
@@ -42,6 +43,38 @@ bounded operators from a Banach space that is bounded at every point is bounded 
 theorem uniform_boundedness {ι : Type*} [CompleteSpace E] (T : ι → E →L[𝕜] F)
     (h : ∀ x, ∃ C, ∀ i, ‖T i x‖ ≤ C) : ∃ C, ∀ i, ‖T i‖ ≤ C :=
   _root_.banach_steinhaus h
+
+/-- The second assertion of the uniform boundedness principle (ModernMath,
+`thm:uniform-boundedness`): if a family of bounded operators from a Banach space is not
+bounded in norm, the points where it is bounded form a meagre set. -/
+theorem uniform_boundedness_isMeagre {ι : Type*} [CompleteSpace E] (T : ι → E →L[𝕜] F)
+    (hT : ¬ ∃ C, ∀ i, ‖T i‖ ≤ C) : IsMeagre {x : E | ∃ C, ∀ i, ‖T i x‖ ≤ C} := by
+  let S (n : ℕ) := ⋂ i, {x : E | ‖T i x‖ ≤ (n : ℝ)}
+  have hclosed (n : ℕ) : IsClosed (S n) :=
+    isClosed_iInter fun i => isClosed_le (T i).continuous.norm continuous_const
+  have hcover : {x : E | ∃ C, ∀ i, ‖T i x‖ ≤ C} ⊆ ⋃ n, S n := by
+    rintro x ⟨C, hC⟩
+    obtain ⟨n, hn⟩ := exists_nat_gt C
+    exact Set.mem_iUnion.mpr ⟨n, Set.mem_iInter.mpr fun i => (hC i).trans hn.le⟩
+  refine IsMeagre.mono hcover (isMeagre_iUnion fun n => IsNowhereDense.isMeagre ?_)
+  rw [isNowhereDense_iff_forall_notMem_nhds, (hclosed n).closure_eq]
+  intro y hy hny
+  refine hT (_root_.banach_steinhaus (g := T) ?_)
+  intro x
+  have hcont : Continuous (fun a : 𝕜 => a • x + y) :=
+    (continuous_id.smul continuous_const).add continuous_const
+  have ht : Tendsto (fun a : 𝕜 => a • x + y) (𝓝 0) (𝓝 y) := by
+    simpa using hcont.tendsto 0
+  have hnear : {a : 𝕜 | a • x + y ∈ S n} ∈ 𝓝 (0 : 𝕜) := ht hny
+  obtain ⟨r, hr, hsub⟩ := Metric.mem_nhds_iff.mp hnear
+  obtain ⟨a, ha, har⟩ := NormedField.exists_norm_lt 𝕜 hr
+  have haz : a • x + y ∈ S n :=
+    hsub (show a ∈ Metric.ball (0 : 𝕜) r by simpa [Metric.mem_ball] using har)
+  refine ⟨((n : ℝ) + n) / ‖a‖, fun i => ?_⟩
+  apply (le_div_iff₀ ha).2
+  rw [mul_comm, ← norm_smul, ← map_smul, ← add_sub_cancel_right (a • x) y, map_sub]
+  exact (norm_sub_le _ _).trans
+    (add_le_add (Set.mem_iInter.mp haz i) (Set.mem_iInter.mp hy i))
 
 /-- **Open mapping theorem** (ModernMath, `thm:open-mapping`): a surjective bounded operator
 between Banach spaces maps the unit ball onto a set that contains a ball about zero, and

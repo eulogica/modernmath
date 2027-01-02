@@ -7,16 +7,18 @@ authenticated when verify_certificates.py verified the signed provenance of exac
 bytes at this build; stale when a Lean file it read, the toolchain or a dependency pin has
 changed; consistent when its tag, declarations, statements, coverage and configuration
 reconcile with the repository; reviewed when a person has read its Lean statements as
-they are now (never read off the certificate). It is current when authenticated, not
-stale and consistent, and it counts for the flag certified only when it is also full and
-reviewed. A file that is not a valid certificate for the tag of its name, or whose tag
+they are now (never read off the certificate); mapped when formal/native-coverage.json says
+which clause of the result each Lean statement gives and names no gap. It is current when
+authenticated, not stale and consistent, and it counts for the flag certified only when it
+is also full, mapped and reviewed. A file that is not a valid certificate for the tag of its name, or whose tag
 and label do not name each other in latex/tags, is left out.
 
-The fixture is the exact certificate of tag 9300 issued at commit 92450a2 (run
-51836222911), read against the files of that commit that it depends on
-(tree-9300-92450a2.json), not against the repository as it is now: a later change of the
+The fixture is the exact certificate of tag 9300 issued at commit 21da779 (run
+53185090394), read against the files of that commit that it depends on
+(tree-9300-21da779.json), not against the repository as it is now: a later change of the
 Lean library makes the certificate stale on the site, and must not make these tests fail.
-The older 9300 at formal-data 087607f, issued at 6ccbeda from other files, is stale there.
+The older 9300 at formal-data 087607f, issued at 6ccbeda from other files, is stale there,
+and so is the one issued at 92450a2, which records no dependency lock.
 No test here verifies a signature: verification manifests are
 written by the tests.
 
@@ -39,15 +41,19 @@ import certificate_checks as cc  # noqa: E402
 import formal  # noqa: E402
 import ledger  # noqa: E402
 
-REAL = ROOT / "formal" / "tools" / "tests" / "data" / "9300-92450a2.json"
+REAL = ROOT / "formal" / "tools" / "tests" / "data" / "9300-21da779.json"
+NO_LOCK = ROOT / "formal" / "tools" / "tests" / "data" / "9300-92450a2.json"
 OLD = ROOT / "formal" / "tools" / "tests" / "data" / "9300.json"
-TREE = ROOT / "formal" / "tools" / "tests" / "data" / "tree-9300-92450a2.json"
+TREE = ROOT / "formal" / "tools" / "tests" / "data" / "tree-9300-21da779.json"
 LABEL = "prop:generically-ergodic-not-smooth"
 DECL = "ModernMath.not_isSmooth_of_isGenericallyErgodic"
 STATEMENTS = "ModernMath/Statements/MathematicalLogic/BorelReducibility.lean"
-ATTESTED = {"run": "https://github.com/eulogica/modernmath/actions/runs/51836222911/attempts/1",
-            "commit": "92450a21c0c348f2d9ad1d3921c1018905947f06", "trigger": "push",
+ATTESTED = {"run": "https://github.com/eulogica/modernmath/actions/runs/53185090394/attempts/1",
+            "commit": "21da7797775aa1f47377f680016ccd4228936a24", "trigger": "push",
             "subject": "9300.json"}
+# The row of formal/native-coverage.json for the one Lean statement of the result.
+ROW = {"label": LABEL, "entry": "03-mathematical-logic/09-borel-reducibility",
+       "targets": {DECL: "The whole proposition."}, "gaps": []}
 
 
 class CertificatesTest(unittest.TestCase):
@@ -64,6 +70,12 @@ class CertificatesTest(unittest.TestCase):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, encoding="utf-8", newline="\n")
         self.pins = formal.direct_pins(tree["formal/lean/lakefile.toml"])
+        self.cover()
+
+    def cover(self, **changes):
+        """Write the row of the result in native-coverage.json, or no row for cover(row=None)."""
+        rows = {} if changes == {"row": None} else {"9300": dict(ROW, **changes)}
+        (self.root / "formal/native-coverage.json").write_text(json.dumps(rows), encoding="utf-8")
 
     def put(self, name="9300.json", cert=None, raw=None):
         path = self.folder / name
@@ -132,7 +144,8 @@ class CertificatesTest(unittest.TestCase):
         self.assertEqual(c["coverage"], "full")
         self.assertFalse(c["reviewed"])
         self.assertFalse(c["counts"])
-        self.assertIn("no person has reviewed its Lean statements as they are now", c["problems"])
+        self.assertEqual(c["correspondence"], "mapped")
+        self.assertIn("full independent review of the current Lean statements is pending", c["problems"])
         self.assertTrue(c["url"].endswith("/formal-data/certificates/9300.json"))
 
     def test_reviewed_in_full_counts(self):
@@ -141,6 +154,22 @@ class CertificatesTest(unittest.TestCase):
         c = self.read(reviewed=[DECL])[LABEL]
         self.assertTrue(c["counts"])
         self.assertEqual(c["problems"], [])
+
+    def test_a_passing_target_alone_does_not_count(self):
+        # Reviewed, and every Lean statement is proved: the flag still needs the whole result.
+        self.put()
+        self.authenticate("9300.json")
+        for changes, said in ((dict(gaps=["The converse is open."]), "partial"),
+                              (dict(targets={DECL: "One case.", "ModernMath.other": "The other."}), "unmapped"),
+                              (dict(row=None), "unmapped")):
+            self.cover(**changes)
+            c = self.read(reviewed=[DECL])[LABEL]
+            self.assertTrue(c["current"], changes)
+            self.assertEqual(c["coverage"], "full")
+            self.assertTrue(c["reviewed"])
+            self.assertEqual(c["correspondence"], said)
+            self.assertFalse(c["counts"])
+            self.assertEqual(c["problems"], [f"coverage of the mathematical statement is {said}"])
 
     def test_review_is_never_read_off_the_certificate(self):
         cert = self.real()
@@ -265,11 +294,22 @@ class CertificatesTest(unittest.TestCase):
         self.assertFalse(c["counts"])
 
     def test_other_mathlib_is_stale(self):
+        self.put()
+        self.authenticate("9300.json")
+        pinned = self.root / "formal/sources.yaml"
+        text = pinned.read_text(encoding="utf-8")
+        pinned.write_text(text.replace(self.real()["mathlib"], "1" * 40), encoding="utf-8")
+        c = self.read(reviewed=[DECL])[LABEL]
+        self.assertTrue(c["stale"])
+        self.assertEqual(c["drift"], ["the Mathlib commit of formal/sources.yaml"])
+
+    def test_a_mathlib_that_is_not_in_the_lock_is_left_out(self):
         cert = self.real()
         cert["mathlib"] = "1" * 40
         self.put(cert=cert)
         self.authenticate("9300.json")
-        self.assertTrue(self.read(reviewed=[DECL])[LABEL]["stale"])
+        self.assertEqual(self.read(reviewed=[DECL]), {})
+        self.assertIn("invalid dependency lock", formal.rejected_certificates()["9300.json"])
 
     def test_other_tau_ceti_pin_is_stale(self):
         self.put()
@@ -277,6 +317,28 @@ class CertificatesTest(unittest.TestCase):
         c = self.read(reviewed=[DECL], pins=dict(self.pins, TauCeti="2" * 40))[LABEL]
         self.assertTrue(c["stale"])
         self.assertIn("the pin of TauCeti", c["drift"])
+
+    def test_another_dependency_lock_is_stale(self):
+        # Also of a package that the lakefile does not name.
+        lock = self.root / "formal/lean/lake-manifest.json"
+        manifest = json.loads(lock.read_text(encoding="utf-8"))
+        direct = {"mathlib", "TauCeti"}
+        next(p for p in manifest["packages"] if p["name"] not in direct)["rev"] = "4" * 40
+        lock.write_text(json.dumps(manifest), encoding="utf-8")
+        self.put()
+        self.authenticate("9300.json")
+        c = self.read(reviewed=[DECL])[LABEL]
+        self.assertEqual(c["drift"], ["the complete Lake dependency lock"])
+        self.assertTrue(c["stale"])
+        self.assertFalse(c["counts"])
+
+    def test_a_certificate_without_a_lock_is_stale(self):
+        self.put(raw=NO_LOCK.read_bytes())
+        self.authenticate("9300.json")
+        c = self.read(reviewed=[DECL])[LABEL]
+        self.assertTrue(c["authenticated"])
+        self.assertIn("the complete Lake dependency lock", c["drift"])
+        self.assertFalse(c["current"])
 
     def test_unknown_issuance_pins_are_stale(self):
         self.put()
@@ -290,9 +352,9 @@ class CertificatesTest(unittest.TestCase):
         shown = mock.Mock(returncode=0, stdout=(self.root / "formal/lean/lakefile.toml")
                           .read_text(encoding="utf-8"))
         with mock.patch.object(formal.subprocess, "run", return_value=shown):
-            self.assertEqual(formal.issuance_pins(self.real()), self.pins)
+            self.assertEqual(formal.issuance_pins(json.loads(NO_LOCK.read_text(encoding="utf-8"))), self.pins)
         with mock.patch.object(formal.subprocess, "run", return_value=mock.Mock(returncode=128)):
-            self.assertIsNone(formal.issuance_pins(self.real()))
+            self.assertIsNone(formal.issuance_pins(json.loads(NO_LOCK.read_text(encoding="utf-8"))))
 
     def test_coverage_claim_that_does_not_reconcile(self):
         cert = self.real()
@@ -317,10 +379,28 @@ class CertificatesTest(unittest.TestCase):
         self.assertEqual(formal.read_certificates(ROOT / "no-such-folder"), {})
 
     def test_phrase(self):
-        c = dict(self.real(), coverage="part", not_yet_proved=["a", "b"], reviewed=False)
+        # The machine result, the coverage of the page and the human review, each on its own.
+        c = dict(self.real(), coverage="part", not_yet_proved=["a", "b"], reviewed=False,
+                 current=True, correspondence="partial")
         self.assertEqual(formal.certificate_phrase(c),
-                         "proved in part in ModernMath's Lean library (1 of 3 Lean statements) "
-                         "and checked by machine; its Lean statement is not yet reviewed by a person")
+                         "1 of 3 Lean targets checked. Mathematical coverage is partial. "
+                         "Independent human review of the checked statements is pending.")
+        c = dict(self.real(), reviewed=False, current=True, correspondence="mapped")
+        self.assertIn("coverage is mapped, awaiting confirmation", formal.certificate_phrase(c))
+        self.assertIn("coverage is complete", formal.certificate_phrase(dict(c, reviewed=True)))
+        self.assertEqual(formal.certificate_phrase(dict(c, current=False)),
+                         "The record lists 1 of 1 Lean targets. "
+                         "Verification against this edition is pending.")
+
+    def test_unproved(self):
+        # A certificate that is out of date says what was open when it was issued, not what is
+        # open now: a proof added since makes it stale and is not in its list.
+        c = dict(self.real(), not_yet_proved=["ModernMath.a", "ModernMath.b"], current=True)
+        self.assertEqual(formal.unproved_html(c), "<p>Not yet proved in Lean: "
+                         "<code>ModernMath.a</code>, <code>ModernMath.b</code>.</p>")
+        self.assertIn("when this certificate was issued: <code>ModernMath.a</code>",
+                      formal.unproved_html(dict(c, current=False)))
+        self.assertEqual(formal.unproved_html(dict(c, not_yet_proved=[])), "")
 
 
 class FlagTest(unittest.TestCase):

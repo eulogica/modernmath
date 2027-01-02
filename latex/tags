@@ -21975,6 +21975,9 @@ Y0BY ex:empty-boxes
 943L rem:completeness-euclidean-space
 943M sec:intuitionistic-disjunction-property
 943N thm:intuitionistic-disjunction-property
+H7BK lem:one-vector-finitely-many-maps
+H7BL lem:combining-two-witnesses
+H7BM lem:one-witness-basic-pieces
 J0WZ sec:chains-in-the-pseudo-arc
 J0X0 sec:taut-chains
 J0X1 def:taut-chain
@@ -22466,9 +22469,6 @@ G26F thm:arc-below-diagonal
 G26G ex:arcs-and-piecewise-monotone-maps
 G26H ex:chain-of-double-sine-continua
 G26I prop:continua-with-two-half-lines
-H7BK sec:almost-transitive-spaces-of-continuous-functions
-H7BL sec:transitive-norms
-H7BM def:almost-transitive-norm
 H7BN ex:hilbert-space-transitive
 H7BO prop:ultrapower-transitive
 H7BP prop:separable-almost-transitive-subspaces
@@ -22578,3 +22578,6 @@ J123 lem:maps-from-inverse-limits
 J124 thm:approximate-diagram-of-homeomorphism
 J125 eq:arcs-stage-approximation
 J126 ex:homeomorphism-without-approximate-diagram
+H7D5 sec:almost-transitive-spaces-of-continuous-functions
+H7D6 sec:transitive-norms
+H7D7 def:almost-transitive-norm

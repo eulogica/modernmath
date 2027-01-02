@@ -1,28 +1,25 @@
 (sec-cardinals)=
 # Cardinals
 
-A cardinal measures the size of a set: two sets have the same cardinality when there is a
-bijection between them. As every set can be well-ordered, every set is in bijection with an
-ordinal, and the cardinality of a set is the least such ordinal. Cardinals are therefore certain
-ordinals, and they are compared as ordinals: a set has an injective function into another if and
-only if its cardinality is at most that of the other. The Schröder–Bernstein theorem says that
-injective functions in both directions give a bijection. This page proves that theorem without the
-axiom of choice ({prf:ref}`thm-schroeder-bernstein`), defines cardinality
-({prf:ref}`def-cardinality` and {prf:ref}`prop-cardinality-basic`), shows that the cardinals are
-well-ordered ({prf:ref}`thm-cardinal-comparability`), and introduces the sum, the product, and
-the power of cardinals, with infinite sums and products ({prf:ref}`def-cardinal-operations` and
-{prf:ref}`prop-cardinality-set-operations` and {prf:ref}`prop-cardinal-operations-laws`). It
-proves the two classical strict inequalities, Cantor's theorem
-({prf:ref}`thm-cantor-cardinality` and {prf:ref}`cor-cardinals-unbounded`) and König's theorem
-({prf:ref}`thm-koenig-sum-product`); it defines successor, limit, and strong limit cardinals and
-the weak powers $\kappa^{<\lambda}$ ({prf:ref}`def-successor-cardinal`,
-{prf:ref}`def-strong-limit-cardinal`, and {prf:ref}`def-weak-cardinal-power` and
-{prf:ref}`prop-limit-cardinals` and {prf:ref}`prop-weak-cardinal-power`); and it treats the
-finite cardinals, which are the natural numbers ({prf:ref}`prop-finite-cardinals`,
-{prf:ref}`def-number-of-elements`, and {prf:ref}`prop-number-of-elements` and
-{prf:ref}`prop-extending-finite-injections`), and the countable sets
-({prf:ref}`prop-countable-sets`). {prf:ref}`rem-choice-cardinals` says where the axiom of choice
-is used.
+Two sets have the same cardinality if there is a bijection between them. The ordinals $\omega$ and
+$\omega+1$ have different order types and the same cardinality: map the greatest element of
+$\omega+1$ to $0$ and every natural number $n$ to $n+1$. By the axiom of choice every set can be
+well-ordered, so it is in bijection with an ordinal, and its cardinality is the least such ordinal.
+Cardinals are therefore certain ordinals, and they are compared as ordinals: a set has an injective
+function into another if and only if its cardinality is at most that of the other.
+
+This page contains the following parts.
+
+* [](#sec-cardinality-comparison) proves the Schröder–Bernstein theorem without the
+  axiom of choice, defines cardinality, and shows that the cardinals are well-ordered.
+* [](#sec-cardinal-operations) introduces the sum, the product, and the power of
+  cardinals, with infinite sums and products.
+* [](#sec-cantor-koenig) proves two strict inequalities, Cantor's theorem and König's
+  theorem.
+* [](#sec-successor-limit-cardinals) defines successor, limit, and strong limit
+  cardinals and the weak powers $\kappa^{<\lambda}$.
+* [](#sec-finite-countable-sets) treats the finite cardinals, which are the natural
+  numbers, and the countable sets, and says where the axiom of choice is used.
 
 Ordinals are von Neumann ordinals: $\alpha=\{\beta:\beta<\alpha\}$, and for
 ordinals $\alpha\leq\beta$ means $\alpha\subseteq\beta$. The least infinite ordinal
@@ -699,9 +696,13 @@ $$
 
 and $\aleph_0+0=\aleph_0$. If $|X|,|Y|\leq\aleph_0$, then
 $|X\times Y|\leq\aleph_0\cdot\aleph_0=\aleph_0$.
-(4) If $|I|\leq\aleph_0$ and $|X_i|\leq\aleph_0$ for every $i\in I$, then
-$|\bigcup_{i\in I}X_i|\leq|I|\cdot\sup_{i\in I}|X_i|\leq\aleph_0\cdot\aleph_0=\aleph_0$
-by {prf:ref}`prop-cardinality-set-operations`(4).
+(4) Let $I$ be countable, and let $X_i$ be countable for every $i\in I$. There is an
+injective function $e\colon I\to\mathbb{N}$, and for every $i\in I$ choose an injective
+function $g_i\colon X_i\to\mathbb{N}$. For $x\in\bigcup_{i\in I}X_i$ let $i(x)$ be the
+element $i$ of $I$ with $x\in X_i$ for which $e(i)$ is least. The function
+$x\mapsto(e(i(x)),g_{i(x)}(x))$ into $\mathbb{N}\times\mathbb{N}$ is injective: its first
+component determines $i(x)$, and then the second determines $x$. As
+$\mathbb{N}\times\mathbb{N}$ is countable by (3), so is the union.
 (5) Both sets contain $\mathbb{N}$, so they are infinite. The set $\mathbb{Z}$ is the
 union of $\mathbb{N}$ and its image under $n\mapsto-n$, so it is countable, and
 $(a,b)\mapsto a/b$ maps the countable set $\mathbb{Z}\times(\mathbb{Z}\setminus\{0\})$
@@ -723,9 +724,11 @@ It is also used to choose a point in each fibre of a surjective function
 of a family of sets ({prf:ref}`prop-cardinality-set-operations`(3) and (4)) and
 in the proof that an infinite set has a countable infinite subset
 ({prf:ref}`prop-finite-cardinals`(2)). The countability of a countable union of
-countable sets ({prf:ref}`prop-countable-sets`(4)) follows already from the axiom of
-choice for countable families of sets. If Zermelo–Fraenkel set theory is consistent,
-it cannot be proved there without some form of the axiom of choice.
+countable sets ({prf:ref}`prop-countable-sets`(4)) follows already from
+the axiom of choice for countable families of sets, which the proof uses to choose the
+functions $g_i$. If Zermelo–Fraenkel set theory is consistent, it cannot be proved there
+without some form of the axiom of choice: there is a model in which $\omega_1$ is the
+supremum, and so the union, of a countable set of countable ordinals.
 :::
 
 % history
@@ -735,8 +738,8 @@ of sets. Cantor proved in 1874 that the real algebraic numbers can be enumerated
 numbers cannot {cite:p}`Cantor1874`. In 1878 Cantor showed that the points of the line and those of
 a space of $n$ dimensions correspond to each other one to one {cite:p}`Cantor1878`. The same paper
 states, without a proof, that an infinite subset of a countable set is equinumerous with
-$\mathbb{N}$, and so is the union of a finite or countable family of sets that are equinumerous with
-$\mathbb{N}$ (p. 243 of {cite}`Cantor1878`). The diagonal argument is in a short paper of 1892,
+$\mathbb{N}$, and so is the union of a nonempty finite or countable family of sets that are
+equinumerous with $\mathbb{N}$ (p. 243 of {cite}`Cantor1878`). The diagonal argument is in a short paper of 1892,
 which uses it to show that for every set there is a set of greater cardinality. It carries the
 argument out for the interval $[0,1]$ and the set of the functions on it with two values, and says
 that the principle extends to the general case (p. 77 of {cite}`Cantor1892`). Borel gave the

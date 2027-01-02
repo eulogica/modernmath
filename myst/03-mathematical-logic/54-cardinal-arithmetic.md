@@ -1,29 +1,25 @@
 (sec-cardinal-arithmetic)=
 # Arithmetic of infinite cardinals
 
-By the axiom of choice, every infinite set $X$ is equinumerous with $X\times X$. So the
-addition and the multiplication of infinite cardinals are simple: if at least one of two
-cardinals is infinite, their sum is the greater of the two, and so is their product if
-neither of them is $0$. This page enumerates the infinite cardinals by the ordinals, as
-$\aleph_0<\aleph_1<\aleph_2<\cdots$ ({prf:ref}`def-aleph-numbers` and
-{prf:ref}`prop-aleph-numbers`), proves the theorem on $X\times X$
-({prf:ref}`thm-infinite-cardinal-square`), and deduces the rules for sums, products, and
-unions ({prf:ref}`thm-cardinal-absorption`), for cancellation
-({prf:ref}`prop-cardinal-cancellation`), for the complements of small sets
-({prf:ref}`prop-small-subsets`), and for divisibility
-({prf:ref}`prop-cardinal-divisibility`). It then computes the number of finite sequences
-and finite subsets of a set ({prf:ref}`thm-finite-sequences-cardinality`) and the
-cardinalities of free algebraic structures
-({prf:ref}`prop-free-constructions-cardinality`). Powers with an infinite exponent are
-larger: $\lambda^{\kappa}=2^{\kappa}$ if $2\leq\lambda\leq\kappa$ and $\kappa$ is
-infinite ({prf:ref}`prop-infinite-cardinal-powers`), with applications to sets of
-functions ({prf:ref}`prop-function-sets-cardinality`) and to the set of real numbers
-({prf:ref}`thm-continuum-cardinality` and {prf:ref}`rem-continuum-hypothesis`). Iterated
-powers of two give the beth numbers ({prf:ref}`def-beth-numbers` and
-{prf:ref}`prop-beth-numbers`). The last three results bound the cardinality of a set
-with a countable cover ({prf:ref}`prop-countable-cover-cardinality`), of a direct limit
-({prf:ref}`prop-direct-limit-cardinality`), and of the ordinals given by the operations
-of ordinal arithmetic ({prf:ref}`prop-ordinal-operations-cardinality`).
+The product of an infinite cardinal with itself is the cardinal itself. So the sum of two cardinals,
+at least one of them infinite, is the greater of the two, and so is their product if neither of them
+is $0$: for example $\aleph_0\cdot\aleph_0=\aleph_0$, while $\aleph_0\cdot0=0$. By the axiom of
+choice every infinite set $X$ is equinumerous with an infinite cardinal, and hence with $X\times X$.
+Powers with an infinite exponent can be larger: if $\kappa$ is infinite and
+$2\leq\lambda\leq\kappa$, then $\lambda^{\kappa}=2^{\kappa}>\kappa$. They are not the powers of
+ordinal arithmetic, where $2^{\omega}=\omega$.
+
+This page contains the following parts.
+
+* [](#sec-aleph-numbers) enumerates the infinite cardinals as
+  $\aleph_0<\aleph_1<\aleph_2<\cdots$, proves the theorem on $\kappa\cdot\kappa$, and deduces the
+  rules for sums, products, unions, cancellation, complements, and divisibility.
+* [](#sec-cardinality-free-constructions) computes the number of finite sequences and
+  of finite subsets of a set, and the cardinalities of free algebraic structures.
+* [](#sec-cardinal-powers-continuum) treats powers with an infinite exponent, the
+  cardinality of the set of real numbers, the continuum hypothesis, and the beth numbers.
+* [](#sec-cardinality-covers-limits) bounds the cardinality of a set with a countable
+  cover, of a direct limit, and of the ordinals given by the operations of ordinal arithmetic.
 
 A cardinal is an ordinal that is not equinumerous with a smaller one, and $|X|$ is the
 cardinality of the set $X$ ({prf:ref}`def-cardinality`). The letters
@@ -105,7 +101,7 @@ $|\beta|\leq\aleph_\alpha$.
 if and only if $|X|<\aleph_1$. For an ordinal $\beta$ use (4).
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} The square of an infinite cardinal
 :label: thm-infinite-cardinal-square
 
 $\kappa\cdot\kappa=\kappa$ for every infinite cardinal $\kappa$. In other words, every infinite set $X$ is equinumerous
@@ -143,10 +139,12 @@ belongs to $\delta\times\delta$. Hence $\kappa\leq|\delta\times\delta|=
 $|\delta|\cdot|\delta|=|\delta|<\kappa$ by the choice of $\kappa$. In both cases
 $|\delta|\cdot|\delta|<\kappa$, a contradiction.
 
-The second assertion follows, since $|X\times X|=|X|\cdot|X|$.
+The second assertion follows. By the well-ordering theorem an infinite set $X$ is equinumerous
+with an infinite cardinal $\kappa$ ({prf:ref}`def-cardinality`), so $X\times X$ is
+equinumerous with $\kappa\times\kappa$, and hence with $\kappa$ and with $X$.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Bounds for sums, products, and unions
 :label: thm-cardinal-absorption
 
 Let $\kappa$ and $\lambda$ be cardinals and $\mu$ an infinite cardinal.
@@ -342,7 +340,7 @@ $\kappa=\pi^{n}$ is finite, then $\pi\leq\pi^{n}$ is finite, so it is a prime nu
 (sec-cardinality-free-constructions)=
 ## Finite sequences and free constructions
 
-:::{prf:theorem}
+:::{prf:theorem} Finite sequences, finite subsets, and finitely supported functions
 :label: thm-finite-sequences-cardinality
 
 Let $X$ be a nonempty set.
@@ -380,6 +378,12 @@ get injective functions $X\to Y^{(X)}$ and $Y\to Y^{(X)}$. For the last assertio
 finite multiset of elements of $X$ is the function that gives the multiplicity of each
 element.
 :::
+
+The set $X^{<\omega}$ and the weak power $|X|^{<\aleph_0}$
+({prf:ref}`def-weak-cardinal-power`) can have different cardinalities. With $\kappa=|X|$ one
+has $|X^{<\omega}|=\sum_{n<\omega}\kappa^n$ and $\kappa^{<\aleph_0}=\sup_{n<\omega}\kappa^n$. If $X$
+has one element, there is one finite sequence of each length, so the first cardinal is $\aleph_0$,
+and the second is $1$. If $\kappa$ is infinite, both are $\kappa$.
 
 :::{prf:proposition}
 :label: prop-free-constructions-cardinality
@@ -617,6 +621,9 @@ continuum hypothesis holds if and only if $\beth_\alpha=\aleph_\alpha$ for every
 $\alpha$. Indeed, if it holds, the two functions satisfy the same recursion; and if
 $\beth_\alpha=\aleph_\alpha$ for every $\alpha$, then
 $2^{\aleph_\alpha}=2^{\beth_\alpha}=\beth_{\alpha+1}=\aleph_{\alpha+1}$.
+
+For values that $2^{\aleph_0}$ cannot have, such as $\aleph_\omega$, see also
+{prf:ref}`thm-koenig-cofinality`(2).
 :::
 
 (sec-cardinality-covers-limits)=
@@ -655,8 +662,8 @@ $\{m\in\mathbb{N}:m\geq n\}$.
 :::{prf:proposition}
 :label: prop-direct-limit-cardinality
 
-Let $(I,\leq)$ be a directed set, that is, a preordered set in which any two elements have
-an upper bound. Let $(X_i)_{i\in I}$ be a family of sets and, for $i\leq j$, let
+Let $(I,\leq)$ be a preordered set, possibly empty, in which any two elements have a common
+upper bound. Let $(X_i)_{i\in I}$ be a family of sets and, for $i\leq j$, let
 $f_{ij}\colon X_i\to X_j$ be functions with $f_{ii}=\mathrm{id}$ and
 $f_{jk}\circ f_{ij}=f_{ik}$ for $i\leq j\leq k$. Let $X$ be the direct limit: the quotient
 of $\{(i,x):i\in I,\ x\in X_i\}$ by the relation that identifies $(i,x)$ and $(j,y)$ if
@@ -671,6 +678,11 @@ the function that sends $x$ to the class of $(i,x)$.
 :::
 
 :::{prf:proof}
+The relation that identifies pairs is transitive. Let $(i,x)$ be identified with $(j,y)$ by
+means of $k$, and $(j,y)$ with $(h,z)$ by means of $\ell$, and let $m$ be a common upper bound
+of $k$ and $\ell$. Then $f_{im}(x)=f_{km}(f_{ik}(x))=f_{km}(f_{jk}(y))=f_{jm}(y)$, and in the same
+way $f_{jm}(y)=f_{hm}(z)$.
+
 (1) The set $X$ is an image of the set of pairs, whose cardinality is the sum, and it is
 the union of the sets $f_i(X_i)$. So both assertions follow, the second from
 {prf:ref}`thm-cardinal-absorption`(3).
@@ -678,7 +690,8 @@ the union of the sets $f_i(X_i)$. So both assertions follow, the second from
 (2) Put $\sigma=\sup_{i\in I}|X_i|$. As the functions $f_i$ are injective, $|X_i|\leq|X|$
 for every $i$, so $\sigma\leq|X|$. If $\sigma$ is infinite, then $|X|\leq\sigma$ by (1).
 If $\sigma$ is finite, so is $I$. If $I=\emptyset$, then $X=\emptyset$ and $\sigma=0$.
-Otherwise the finite set $I$ has an upper bound $m\in I$, since $I$ is directed. Every pair
+Otherwise the finite set $I$ has an upper bound $m\in I$, since any two elements have one.
+Every pair
 $(i,x)$ is identified with $(m,f_{im}(x))$, so $f_m$ is surjective and
 $|X|\leq|X_m|\leq\sigma$.
 :::
