@@ -2414,3 +2414,66 @@ thm:projective-completion-of-an-affine-space:
       The affine structure, arbitrary affine spaces and hyperplanes, item (2) on
       subspaces, and item (3) on the affine group are not there.
     checked: 2026-12-27
+
+thm:desargues:
+  - decl: [Projectivization.desargues]
+    match: general
+    source: tauceti
+    note: >-
+      V is any vector space over a division ring K. The points X, Y and Z are any common
+      points of the sides AB and A'B', AC and A'C', and BC and B'C', and the conclusion is
+      that they are collinear. The declaration also allows A = A' and equal meets. In the
+      theorem the sides AB and A'B' are different lines, which is the hypothesis here that
+      A, B, A', B' are not collinear. That the common points exist is part of the proof of
+      the page. It follows because the lines AA' and BB' meet in O.
+    checked: 2027-01-02
+
+def:cross-ratio:
+  - decl: [Projectivization.crossRatio]
+    match: partial
+    source: tauceti
+    note: >-
+      The four points a, b, c, d are on the projective line of K², and the value is an
+      element of K. It is the cross-ratio (b, a; c, d) of the page, because the coordinate is 0 at a,
+      infinity at b and 1 at c. For repeated points the value is set to a fixed element of K, so the
+      value infinity does not occur. Projective lines in other vector spaces are not there.
+    checked: 2027-01-02
+
+prop:cross-ratio-formulas:
+  - decl: [Projectivization.crossRatio_mk, Projectivization.crossRatio_zero_infty_one, TauCeti.crossRatio_def]
+    match: partial
+    source: tauceti
+    note: >-
+      crossRatio_mk is the formula with determinants in item (3), for a and b different and
+      c and d different, with the points a and b in the other order.
+      crossRatio_zero_infty_one is the normal form in item (2) for the
+      points [1,0], [0,1], [1,1] and [1,x]. TauCeti.crossRatio is defined by the first formula in item (4).
+      The bijection in item (1) is not there.
+    checked: 2027-01-02
+
+thm:cross-ratio-invariance:
+  - decl: [Projectivization.crossRatio_smul, Projectivization.crossRatio_eq_crossRatio_iff]
+    match: partial
+    source: tauceti
+    note: >-
+      crossRatio_smul is item (1) for an invertible matrix acting on the projective line of K², with a
+      and b different and c and d different. crossRatio_eq_crossRatio_iff is item (2) for four different points of
+      this line. Items (3) and (4) are not there.
+    checked: 2027-01-02
+
+prop:cross-ratio-permutations:
+  - decl:
+      - TauCeti.crossRatio_swap_within_pairs
+      - TauCeti.crossRatio_swap_pairs
+      - TauCeti.crossRatio_reverse
+      - TauCeti.crossRatio_swap_first_second
+      - TauCeti.crossRatio_swap_third_fourth
+      - TauCeti.crossRatio_swap_second_third
+      - TauCeti.crossRatio_swap_first_third
+    match: partial
+    source: tauceti
+    note: >-
+      The points are elements of K, and the point infinity is not considered. These are items (1)
+      and (2) and the value λ/(λ−1) of item (3). The number of the orders that belong to
+      each value, and the cases in item (4) in which values are equal, are not there.
+    checked: 2027-01-02
