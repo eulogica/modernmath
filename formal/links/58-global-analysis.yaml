@@ -2258,3 +2258,153 @@ ex:distributions-that-are-not-involutive:
     note: >-
       The distribution in (1), with x and y exchanged, is not involutive.
     checked: 2027-01-02
+
+# 14-differential-forms-on-manifolds
+
+def:differential-forms-on-a-manifold:
+  - decl: [TauCeti.SmoothForm, TauCeti.RoughForm.wedge, TauCeti.RoughForm.interior, TauCeti.mpullback]
+    source: tauceti
+    match: definition
+    note: >-
+      A smooth form is a smooth section of the bundle of continuous alternating maps, also
+      with values in a normed space and on manifolds with boundary or corners. The other
+      declarations are the product, the contraction, and the pullback.
+    checked: 2027-01-02
+
+prop:forms-on-manifolds-in-charts:
+  - decl: [TauCeti.RoughForm.wedge_comm, TauCeti.RoughForm.wedge_assoc, TauCeti.RoughForm.interior_wedge_apply, TauCeti.SmoothForm.mpullback_wedge]
+    source: tauceti
+    match: partial
+    note: >-
+      In (2): the rule for exchanging the factors, the associativity, the product rule for
+      the contraction, and the pullback of a product. Items (1), (3), and (4) are not linked.
+    checked: 2027-01-02
+
+thm:exterior-derivative-on-manifolds:
+  - decl: [TauCeti.mextDeriv, TauCeti.inChartAt_mextDeriv, TauCeti.mextDeriv_wedge, TauCeti.SmoothForm.mextDeriv_mextDeriv, TauCeti.mpullback_mextDeriv, TauCeti.SmoothForm.mextDeriv_apply_vectorField]
+    source: tauceti
+    match: partial
+    note: >-
+      The exterior derivative is defined at a point by the chart of the atlas there, and the
+      second declaration compares it with other charts. Then (2), (3), and (4) for k ≥ 1
+      follow. The characterisation (5) by the rules is not linked.
+    checked: 2027-01-02
+
+thm:cartan-formula:
+  - decl: [TauCeti.mlieDerivForm, TauCeti.mlieDerivForm_eq_interior_mextDeriv_add, TauCeti.mextDeriv_mlieDerivForm, TauCeti.mlieDerivForm_apply_vectorField, TauCeti.hasDerivAt_mpullback_flowOf]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (2) and (3) for forms of degree at least 1. The Lie derivative is defined by its
+      local formula, and the last declaration says that it is the derivative of the pullbacks
+      along the flow. The fourth is the formula with vector fields that is used for (4). The
+      product rule and items (4) to (6) are not linked.
+    checked: 2027-01-02
+
+def:orientation-of-a-smooth-manifold:
+  - decl: [TauCeti.Manifold.Orientation, TauCeti.Orientable]
+    source: tauceti
+    match: definition
+    note: >-
+      An orientation is a continuous family of orientations of the tangent spaces, described
+      by the preferred charts. By TauCeti.orientable_iff_exists_smoothForm_ne_zero the notion
+      of an orientable manifold is the one of this page.
+    checked: 2027-01-02
+
+prop:orientations-of-smooth-manifolds:
+  - decl: [TauCeti.orientable_iff_exists_smoothForm_ne_zero, TauCeti.orientable_iff_exists_atlas, TauCeti.Manifold.Orientation.eq_or_eq_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      The last sentence of (1), the existence of an oriented atlas in (2), and the statement
+      (3) that a connected manifold has at most two orientations. The uniqueness statements
+      in (1) and (2) and item (4) are not included.
+    checked: 2027-01-02
+
+def:integral-of-a-form:
+  - decl: TauCeti.integralTopForm
+    source: tauceti
+    match: definition
+    note: >-
+      The integral over the whole oriented manifold, which may have a boundary. The integral
+      over a Borel set is not a separate notion there.
+    checked: 2027-01-02
+
+thm:integral-of-a-form:
+  - decl: [TauCeti.integralTopForm_mpullback_of_isOrientationPreservingAt, TauCeti.integralTopForm_mpullback_of_isOrientationReversingAt, TauCeti.integralTopForm_smul_nonneg, TauCeti.integralTopForm_ofTopForm_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) for open embeddings and the integral over the whole manifold, the first
+      inequality in (4), and the positivity on compact manifolds.
+    checked: 2027-01-02
+
+def:domain-with-smooth-boundary:
+  - decl: [TauCeti.IsOutwardPointing, TauCeti.scalarRegularSublevelChartedSpace]
+    source: tauceti
+    match: related
+    note: >-
+      Outward vectors are defined for manifolds with boundary that are modelled on a
+      half-space. The set where a function with the regular value a is at most a is made into
+      such a manifold. A general notion of a domain in a manifold was not found.
+    checked: 2027-01-02
+
+prop:boundary-of-a-domain:
+  - decl: [TauCeti.exists_isOutwardPointingField, TauCeti.boundaryOrientation, TauCeti.boundaryOrientation_spec, TauCeti.isManifold_scalarRegularSublevel, TauCeti.boundary_scalarRegularSublevel]
+    source: tauceti
+    match: partial
+    note: >-
+      For manifolds with boundary: the outward vector field in (2) and the boundary
+      orientation in (4), with the outward vector first. The last two declarations are (3),
+      without the description of the outward vectors.
+    checked: 2027-01-02
+
+thm:stokes-theorem-on-manifolds:
+  - decl: TauCeti.integralTopForm_mextDeriv
+    source: tauceti
+    match: partial
+    note: >-
+      Stokes' theorem for a form of class C¹ with compact support on an oriented manifold
+      with boundary, and the boundary orientation with the outward vector first. A domain in
+      a manifold without boundary is not a separate case there.
+    checked: 2027-01-02
+
+cor:consequences-of-stokes-theorem:
+  - decl: [TauCeti.integralTopForm_mextDeriv_eq_zero, TauCeti.integralTopForm_wedge_mextDeriv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence of (1), and (3) for manifolds without boundary, where the integral
+      over the boundary is 0.
+    checked: 2027-01-02
+
+prop:divergence-for-a-volume-form:
+  - decl: [TauCeti.integral_divergence_eq_zero, TauCeti.integral_divergence_eq_boundaryFlux]
+    source: tauceti
+    match: related
+    note: >-
+      The divergence theorem on Riemannian manifolds without and with boundary. The
+      divergence is defined there by the metric and integrated with respect to the
+      Riemannian measure, and not by a form without zeros.
+    checked: 2027-01-02
+
+ex:forms-on-spheres-and-projective-spaces:
+  - decl: [Orientation.mpullback_neg_sphereVolumeForm, TauCeti.orientable_sphere, Orientation.integralTopForm_sphereOrientation_sphereVolumeForm, TauCeti.RealProjectiveSpace.not_orientable_projectivization_of_even]
+    source: tauceti
+    match: partial
+    note: >-
+      The sign (−1)ⁿ⁺¹ for the map x ↦ −x, the orientability of the sphere, the integral 4π
+      for the sphere in ℝ³, and the projective spaces of even positive dimension, which are
+      not orientable. The projective spaces of odd dimension are not included.
+    checked: 2027-01-02
+
+prop:symplectic-form-on-the-cotangent-bundle:
+  - decl: [TauCeti.CotangentBundle.symplecticForm, TauCeti.CotangentBundle.symplecticForm_eq_neg_mextDeriv, TauCeti.CotangentBundle.inChartAt_symplecticForm_apply, TauCeti.CotangentBundle.isSymplectic_symplecticForm, TauCeti.SmoothTwoForm.IsHamiltonianVectorField.unique, TauCeti.SmoothTwoForm.IsHamiltonianVectorField.apply_eq_of_isMIntegralCurve, TauCeti.SmoothTwoForm.IsHamiltonianVectorField.mpullback_flowOf_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), and in (3) the uniqueness of the vector field of a function, the statement
+      that the function is constant on its integral curves, and the invariance of the form
+      under the flow. Item (2) and the formula for the vector field in a chart are not
+      linked.
+    checked: 2027-01-02

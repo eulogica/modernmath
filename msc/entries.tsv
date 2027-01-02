@@ -1226,6 +1226,7 @@ stem	primary	secondary	note
 58-global-analysis/11-flows-of-vector-fields	58A05	37C10 57R25 34A34	dynamics induced by flows and ordinary differential equations (37C10); vector fields and frame fields in differential topology (57R25); nonlinear ordinary differential equations and systems (34A34)
 58-global-analysis/12-tensor-fields	58A05	53A45 53C20	vector and tensor analysis in differential geometry (53A45); Killing fields in global Riemannian geometry (53C20)
 58-global-analysis/13-frobenius-theorem	58A30	53C12 58A17 35N10	foliations in differential geometry (53C12); Pfaffian systems (58A17); overdetermined systems of partial differential equations with variable coefficients (35N10)
+58-global-analysis/14-differential-forms-on-manifolds	58A10	58A05 58C35 53D05	the calculus of differential forms on smooth manifolds (58A05); integration on manifolds (58C35); the symplectic form of the cotangent bundle (53D05)
 58-global-analysis/07-submersions-and-constant-rank	58C25	57R35 58A05	differentiable mappings in differential topology (57R35); foundations of differentiable manifolds (58A05)
 58-global-analysis/06-groups-of-diffeomorphisms	58D05	57R50 57R52	differential topological aspects of diffeomorphisms (57R50); isotopy (57R52)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
