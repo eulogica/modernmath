@@ -167,14 +167,17 @@ two countable atomic models of a complete theory are isomorphic, which Vaught sa
 had proved earlier (Theorem 3.2 of {cite}`Vaught1961`). Suzuki proved in 1970 that, among the
 countable models of a complete first-order theory, the orbit of a prime model is a comeagre
 $G_\delta$ set and every other orbit is meagre (Theorems 2 and 3 of {cite}`Suzuki1970`). D. E.
-Miller studied invariant Borel classes in the topologies given by countable fragments in 1978
-{cite:p}`Miller1978`. Hjorth and Kechris credit {prf:ref}`thm-miller-suzuki` to both, and part (3)
-of {prf:ref}`thm-fragment-topology` to Miller (pp. 236–238 of {cite}`HjorthKechris1996`). In 1996
-they deduced from these results the characterisation of smooth isomorphism relations in
-{prf:ref}`thm-smooth-isomorphism` (Proposition 4.2 of {cite}`HjorthKechris1996`), with the remark
-that it is implicit in earlier work. That every Borel action of $S_\infty$ is, up to Borel
-isomorphism, isomorphism on the models of an $L_{\omega_1\omega}$ sentence was proved by Becker
-and Kechris {cite:p}`BeckerKechris1996`.
+Miller studied invariant Borel classes in the topologies given by countable fragments in 1978. The
+paper shows that these topologies are Polish, and has {prf:ref}`thm-fragment-topology`(3) (pp.
+196–197, (23) of {cite}`Miller1978`). It proves that the models whose isomorphism class is
+$G_\delta$ are atomic, and observes that the arguments of Suzuki work for every countable fragment
+(Proposition 3.1, p. 197 of {cite}`Miller1978`). Hjorth and Kechris credit
+{prf:ref}`thm-miller-suzuki` to both, and part (3) of {prf:ref}`thm-fragment-topology` to Miller
+(pp. 236–238 of {cite}`HjorthKechris1996`). In 1996 they deduced from these results the
+characterisation of smooth isomorphism relations in {prf:ref}`thm-smooth-isomorphism` (Proposition
+4.2 of {cite}`HjorthKechris1996`), with the remark that it is implicit in earlier work. That every
+Borel action of $S_\infty$ is, up to Borel isomorphism, isomorphism on the models of an
+$L_{\omega_1\omega}$ sentence was proved by Becker and Kechris {cite:p}`BeckerKechris1996`.
 
 Vaught asked in 1961 whether it can be proved, without the continuum hypothesis, that some
 complete first-order theory has exactly $\aleph_1$ countable models up to isomorphism (p. 320 of

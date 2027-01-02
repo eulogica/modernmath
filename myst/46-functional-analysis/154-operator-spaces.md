@@ -893,15 +893,18 @@ Smith proved {prf:ref}`thm-smith-operator-spaces` in 1983 for maps of a C*-algeb
 from this by evaluation at the points of $X$.
 
 According to Pisier, the theory of operator spaces was developed by Effros and Ruan and by Blecher and Paulsen after the thesis of Ruan
-(Chapter 0, p. 1 of {cite}`Pisier2003`). Pisier credits {prf:ref}`thm-ruan` to Ruan {cite:p}`Ruan1988`, and he reports that the simpler
-proof that he gives is in a paper of Effros and Ruan {cite:p}`EffrosRuan1993` (Section 2.2, pp. 35–36 of {cite}`Pisier2003`). The proof on
+(Chapter 0, p. 1 of {cite}`Pisier2003`). {prf:ref}`thm-ruan` is the main result of a paper of Ruan of 1988, which is a part of this thesis
+(Theorem 3.1, p. 221, and p. 229 of {cite}`Ruan1988`). The proof there builds an operator system from the space, and uses the theorem of
+Choi and Effros on matrix ordered spaces (pp. 221–225 of {cite}`Ruan1988`). Pisier reports that the simpler proof in his book is from a
+paper of Effros and Ruan {cite:p}`EffrosRuan1993` (Section 2.2, pp. 35–36 of {cite}`Pisier2003`). The proof on
 this page is in substance the one in his book. It finds a common point for a convex cone of functions with the Hahn–Banach theorem, but it
 works with positive matrices of trace one where he uses states of the C*-algebra of the compact operators. In condition (2) of
 {prf:ref}`thm-ruan` the matrices $\alpha$ and $\beta$ may be rectangular, as is convenient for sums.
 
 The operator space structure of the dual was introduced independently by Blecher and Paulsen {cite:p}`BlecherPaulsen1991` and by Effros and
 Ruan {cite:p}`EffrosRuan1991`, as Pisier reports. He obtains it from Ruan's theorem, as well as the structure of a quotient, which he
-credits to Ruan (Sections 2.3 and 2.4, pp. 40–42 of {cite}`Pisier2003`). {prf:ref}`def-operator-space-dual` gives an explicit embedding of
+credits to Ruan (Sections 2.3 and 2.4, pp. 40–42 of {cite}`Pisier2003`) and which is in Ruan's paper of 1988 (Theorem 4.2, p. 227 of
+{cite}`Ruan1988`). {prf:ref}`def-operator-space-dual` gives an explicit embedding of
 the dual into a product of matrix algebras instead, so that the results on duals do not depend on Ruan's theorem. The minimal tensor norm,
 the examples of columns and rows, the lemma on the perturbation of a basis, and the sums follow the same book (Chapters 1 and 2 of
 {cite}`Pisier2003`). In this book operator spaces are closed. Here they need not be closed, which makes no difference for the norms by

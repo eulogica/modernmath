@@ -621,9 +621,12 @@ By the same notes the positive maximum principle appeared first in a work of It�
 due to Watanabe in 1968. Kinney showed in 1953 that every Feller process has a version with right-continuous paths that have left limits.
 The strong Markov property of Feller processes was proved independently by Dynkin and Yushkevich in 1956 and by Blumenthal in 1957, after
 special cases of Doob, Hunt, and Ray, and Blumenthal's paper also contains his zero-one law. A version of
-{prf:ref}`thm-continuous-feller-processes` is in a paper of Dynkin of 1956 (p. 869 of {cite}`Kallenberg2021`). We have not read these
-papers for this page, except Hunt's, who proves the strong Markov property for the Brownian motion and for processes with stationary
-independent increments (Theorem 2.5, p. 297, and Section 3.1, p. 300 of {cite}`Hunt1956`).
+{prf:ref}`thm-continuous-feller-processes` is in a paper of Dynkin of 1956 (p. 869 of {cite}`Kallenberg2021`). Of these papers we have
+read two for this page. Hunt proves the strong Markov property for the Brownian motion and for processes with stationary independent
+increments (Theorem 2.5, p. 297, and Section 3.1, p. 300 of {cite}`Hunt1956`). Dynkin and Yushkevich define strong Markov processes, and
+give an example of a Markov process with continuous paths that is not one of them (pp. 135–136 of {cite}`DynkinYushkevich1956`). They
+prove that a right-continuous Markov process with values in a metric space is strongly Markov if its transition operators map the bounded
+continuous functions to continuous functions (Theorem 2, p. 136, and pp. 138–139 of {cite}`DynkinYushkevich1956`).
 
 The text follows Kallenberg (Chapter 17 of {cite}`Kallenberg2021`). The proofs of {prf:ref}`thm-strong-continuity-of-feller-semigroups`(1)
 and of the implication from (b) to (a) in {prf:ref}`thm-continuous-feller-processes` are different. Kallenberg gets the strong continuity

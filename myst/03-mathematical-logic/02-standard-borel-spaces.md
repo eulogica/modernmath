@@ -371,9 +371,11 @@ case of it in 1933 (p. 207 of {cite}`SzpilrajnMarczewski1938`).
 
 The abstract notion, without a topology, came from probability and from the theory of group
 representations. Mackey introduced standard Borel spaces in 1957, in a paper on groups and their
-duals {cite:p}`Mackey1957`, to which Kechris refers for the basic facts on them (p. 358 of
-{cite}`Kechris1995`), and in a paper on extensions of groups, where he calls them canonical
-(pp. 173–174 of {cite}`Mackey1957Ensembles`). Blackwell had found very similar ideas
+duals, as the spaces that are isomorphic to a Borel subset of a complete separable metric space
+(p. 138 of {cite}`Mackey1957`). This is the paper to which Kechris refers for the basic facts on
+them (p. 358 of {cite}`Kechris1995`). They are also in a paper of Mackey of the same year on
+extensions of groups, where they are called canonical (pp. 173–174 of
+{cite}`Mackey1957Ensembles`). Blackwell had found very similar ideas
 independently and published them in 1956 {cite:p}`Blackwell1956`; Mackey acknowledges this in a
 later paper (p. 327 of {cite}`Mackey1962`).
 

@@ -86,15 +86,17 @@ without isolated points: a nonempty perfect set as in (1).
 
 \begin{definition}[Smooth equivalence relations]\label{def:smooth}
 \uses{def:identity-relation, thm:isomorphism-theorem}
-\earliest{\cite[pp.~69--71]{Arveson1976}, put another way: the quotient $X/E$, with the quotient Borel
-  structure, is \emph{countably separated}, that is, countably many invariant Borel sets separate the
-  classes}
-\origin{\cite[p.~903]{HKL1990}, by a countable Borel separating family; \cite[Definition~5.4.1,
-  p.~128]{Gao2009}; \cite[Definition~2.26, p.~16]{Hjorth2000}, with $\mathrm{id}(\mathbb{R})$}
+\earliest{\cite[pp.~137 and~141]{Mackey1957}, put another way: the quotient $X/E$, with the quotient
+  Borel structure, is \emph{countably separated}, that is, countably many invariant Borel sets separate
+  the classes}
+\origin{\cite[pp.~69--71]{Arveson1976}, in the same form; \cite[p.~903]{HKL1990}, by a countable Borel
+  separating family; \cite[Definition~5.4.1, p.~128]{Gao2009}; \cite[Definition~2.26, p.~16]{Hjorth2000},
+  with $\mathrm{id}(\mathbb{R})$}
 \othername{\cite[p.~333]{Burgess1979} and \cite[p.~187]{Srivastava1998}: \emph{countably separated};
   \cite[p.~910]{AdamsKechris2000}: \emph{tame}}
-\othermeaning{\cite[p.~592]{Glimm1961}: a separable C*-algebra has a \emph{smooth dual} if countably
-  many Borel sets separate the points of its dual}
+\othermeaning{\cite[p.~151]{Mackey1957}, for separable Banach $*$-algebras, and \cite[p.~592]{Glimm1961},
+  for separable C*-algebras: an algebra has a \emph{smooth dual} if countably many Borel sets separate
+  the points of its dual}
 An equivalence relation $E$ on a standard Borel space is \emph{smooth}, or
 \emph{concretely classifiable}, if $E\leq_B\mathrm{id}(2^{\mathbb{N}})$. By Theorem~\ref{thm:isomorphism-theorem}
 this is the same as $E\leq_B\mathrm{id}(Y)$ for any uncountable Polish space
@@ -174,10 +176,11 @@ contradiction.
 \earliest{\cite[Appendix, pp.~69--70]{Kolmogorov1950}, a translation of the book of 1933, for the
   ergodicity, put another way: if a Borel function of independent random variables does not change when
   finitely many of them are changed, it vanishes with probability $0$ or $1$}
-\earliest{\cite[p.~596]{Glimm1961} for the last sentence, from a theorem of Mackey that is quoted there,
-  put another way: the quotient of $2^{\mathbb{N}}$ by the subgroup of the sequences with finitely many
-  nonzero terms is not countably separated}
-\origin{\cite[Example~2.1.6, pp.~9--10, and Proposition~2.1.10, p.~11]{Zimmer1984}, with Fourier series;
+\earliest{\cite[Theorem~7.2, p.~148]{Mackey1957} for the last sentence, put another way: a subgroup of a
+  separable locally compact group is closed if the space of its cosets is countably separated; take in
+  $2^{\mathbb{N}}$ the subgroup of the sequences with finitely many nonzero terms, which is dense}
+\origin{\cite[p.~596]{Glimm1961} for the last sentence, from the theorem of Mackey; \cite[Example~2.1.6,
+  pp.~9--10, and Proposition~2.1.10, p.~11]{Zimmer1984}, with Fourier series;
   \cite[Proposition~6.1.7, pp.~135--136]{Gao2009}; \cite[Lemma~4.4.3, p.~56, and
   Proposition~7.2.1(v), p.~87]{Kanovei2008} for the last sentence, by category}
 The product measure on $2^{\mathbb{N}}$, giving each digit the values $0$ and
@@ -240,26 +243,32 @@ unique up to $\sim_B$; we denote it by $E_{\mathrm{orb}}$.
 \history
 
 Classification by points of a standard Borel space is an idea from the theory of unitary representations.
-Mackey put a Borel structure on the set of irreducible representations of a separable locally compact group
-in 1957 and singled out the groups for which it is well behaved, which are said to have a smooth dual
-\cite{Mackey1957}. Glimm repeats the definitions in a paper of 1961 \cite[pp.~591--592]{Glimm1961}, and
-proves there, as Mackey had conjectured, that a separable C*-algebra has a smooth dual exactly when it is of
-type~I \cite[Theorem~2, p.~592]{Glimm1961}. The word smooth of Definition~\ref{def:smooth} comes from there;
-tame and concretely classifiable mean the same.
+In 1957 Mackey put a Borel structure on the set of the classes of irreducible representations of a separable
+Banach $*$-algebra, and of a separable locally compact group \cite[pp.~149 and~154]{Mackey1957}. An algebra
+has a smooth dual if this structure is countably separated, that is, if countably many Borel invariants
+describe the classes \cite[p.~151]{Mackey1957}. The paper notes for equivalence relations in general that
+the quotient is countably separated if and only if the relation has a countable complete set of real
+invariants \cite[p.~141]{Mackey1957}. Glimm repeats the definitions in a paper of 1961
+\cite[pp.~591--592]{Glimm1961}, and proves there that a separable C*-algebra has a smooth dual exactly when
+it is of type~I \cite[Theorem~2, p.~592]{Glimm1961}. Mackey had conjectured this, in the paper of 1957 with
+a slightly weaker condition, which is called metric smoothness \cite[p.~163]{Mackey1957}. The word smooth of
+Definition~\ref{def:smooth} comes from there; tame and concretely classifiable mean the same.
 
 The two standard relations that are not smooth are older. Vitali used the cosets of the rational numbers in
 1905 to give a set of real numbers that is not Lebesgue measurable \cite{Vitali1905}, as Kanamori reports
 \cite[pp.~7 and~71]{Kanamori2010}, and the relation is named after Vitali for this reason
-\cite[p.~134]{Gao2009}. The relation $E_0$ is the prototype of the behaviour that is not smooth already in
-the opening paragraph of Glimm's paper of 1961 on transformation groups \cite{Glimm1961Transformation}, as
-Harrington, Kechris, and Louveau note \cite[p.~906]{HKL1990}. It is also in Glimm's paper on C*-algebras of
-the same year, as the cosets of the sequences with finitely many nonzero terms in the compact group of all
-sequences of zeros and ones, and a theorem of Mackey shows there that the quotient is not countably
-separated \cite[pp.~588 and~596]{Glimm1961}. In the setting of that paper, the actions of second countable
-locally compact groups, a nonatomic ergodic measure exists exactly when the orbit equivalence relation is
-not smooth. Effros proved the same in 1965 for the continuous actions of Polish groups that satisfy a
-condition on the closures of small pieces of the orbits \cite[Theorem~2.6, p.~42]{Effros1965}. So
-Proposition~\ref{prop:ergodic-not-smooth} has a converse there \cite[p.~906]{HKL1990}.
+\cite[p.~134]{Gao2009}. Mackey gives the same relation as a simple example of a quotient that is not
+countably separated \cite[p.~141]{Mackey1957}. The relation $E_0$ is the prototype of the behaviour that is
+not smooth already in the opening paragraph of Glimm's paper of 1961 on transformation groups
+\cite{Glimm1961Transformation}, as Harrington, Kechris, and Louveau note \cite[p.~906]{HKL1990}. It is also
+in Glimm's paper on C*-algebras of the same year, as the cosets of the sequences with finitely many nonzero
+terms in the compact group of all sequences of zeros and ones, and a theorem of Mackey shows there that the
+quotient is not countably separated \cite[pp.~588 and~596]{Glimm1961}. In the setting of that paper, the
+actions of second countable locally compact groups, a nonatomic ergodic measure exists exactly when the
+orbit equivalence relation is not smooth. Effros proved the same in 1965 for the continuous actions of
+Polish groups that satisfy a condition on the closures of small pieces of the orbits \cite[Theorem~2.6,
+p.~42]{Effros1965}. So Proposition~\ref{prop:ergodic-not-smooth} has a converse there
+\cite[p.~906]{HKL1990}.
 
 Borel reductions between equivalence relations were introduced at the end of the 1980s, from two sides.
 Friedman and Stanley compared in 1989 the isomorphism relations of classes of countable structures, by maps

@@ -159,8 +159,10 @@ n$ has to be shown, and it is much more difficult than the other one (Theorem 1.
 {cite}`Engelking1978`); (Theorem IV 1 of {cite}`HurewiczWallman1948`). It also gives the dimension
 of the cube and of the sphere (Corollary 1.8.3 of {cite}`Engelking1978`). The small inductive
 dimension of Alexandrov-discrete spaces was studied by Wiederhold and Wilson for applications to
-digital images. They called it the Alexandroff dimension, and proved in 1993 that it is given by
-the lengths of chains. In 1996 they showed that it is also equal to a Krull dimension that is
+digital images. They called it the Alexandrov dimension, defined it by the frontiers of the
+smallest neighbourhoods of the points, and proved in 1993 that it is given by the lengths of
+chains (Definition 1, p. 15, and Proposition 6, p. 19 of {cite}`WiederholdWilson1993`). In 1996
+they showed that it is also equal to a Krull dimension that is
 defined by lattices of closed sets, and not by chains of irreducible closed sets as on
 [](#sec-noetherian-spaces) (Sections 1 to 3 of {cite}`WiederholdWilson1996`).
 

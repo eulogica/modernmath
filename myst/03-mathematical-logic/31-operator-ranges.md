@@ -4569,11 +4569,12 @@ biduals of Fréchet spaces see p. 38 of {cite}`BDP2000`. They also listed the cl
 in a fixed Banach space (Theorems 2.6–2.8 and Proposition 2.10 of {cite}`BDP2000`), except
 $D(\boldsymbol\Pi^0_{1+\lambda+1})$ with $\lambda$ zero or a limit. The case $\lambda=0$ was
 known to them; the others are Question 2.11, p. 47 of {cite}`BDP2000`.
-{prf:ref}`lem-cc-additive-uniqueness` follows from a theorem that Kindermann and Hofmann credit
-to Barnes and to Embry: for bounded operators $A\colon X\to Y$ and $B\colon X\to Z$ between Banach
-spaces, the range of $B^*$ is contained in that of $A^*$ if and only if there is a constant $C$
-with $\|Bx\|\leq C\|Ax\|$ for all $x$ ({cite}`Embry1973`; see Theorem 7.4(1), p. 13 of
-{cite}`KindermannHofmann2025`).
+{prf:ref}`lem-cc-additive-uniqueness` follows from a theorem that Embry published in 1973: for
+bounded operators $A\colon X\to Y$ and $B\colon X\to Z$ between Banach spaces, the range of $B^*$
+is contained in that of $A^*$ if and only if there is a constant $C$ with $\|Bx\|\leq C\|Ax\|$ for
+all $x$ (Theorem 1, p. 587, and p. 588 of {cite}`Embry1973`). It generalises a theorem of Douglas
+on operators on a Hilbert space (p. 587 of {cite}`Embry1973`). Kindermann and Hofmann credit it to
+Barnes as well (Theorem 7.4(1), p. 13 of {cite}`KindermannHofmann2025`).
 
 Ding and Gao, who speak of SB subspaces (Theorem 1.1 of {cite}`DingGao2008`), and Malicki, who
 speaks of Polishable subspaces (Corollary 4 of {cite}`Malicki2008`), came to the subject from

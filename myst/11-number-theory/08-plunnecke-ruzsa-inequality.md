@@ -188,17 +188,22 @@ version of the inequality for sums, and writes that Ruzsa gave a simpler
 version of the proof in 1989 and extended the inequality from sums to differences. Zhao calls the proof of Petridis a surprising
 breakthrough (Remark 7.3.2 of {cite}`Zhao2023`). Petridis writes that Ruzsa rediscovered the theorem of Plünnecke, and that he combined it with
 his triangle inequality. He also writes that Tao had found a purely combinatorial proof with slightly worse bounds before
-(Section 1 of {cite}`Petridis2012`). We have not seen the papers of Ruzsa on this inequality. {prf:ref}`lem-plunnecke-petridis`, which is due to
-Petridis, holds in all groups. He uses it also for results on product sets in groups that are not abelian
-(Theorems 1.6 and 1.7 of {cite}`Petridis2012`). Tao
-gives another proof of it, which rests on the inequality of {prf:ref}`lem-hamidoune-connectivity` (1) (Theorem 4.1 of {cite}`Tao2013`).
+(Section 1 of {cite}`Petridis2012`). In a survey of 1996 Ruzsa quotes the theorem of Plünnecke and a version for sums with different summands
+from the paper of 1989 (Theorems 2.1, 2.3, and 2.4, pp. 283–284 of {cite}`Ruzsa1996`), and deduces
+{prf:ref}`thm-ruzsa-triangle-inequality-sums` from the latter ((4.6), p. 287 of {cite}`Ruzsa1996`). We have not seen the paper of 1989.
+{prf:ref}`lem-plunnecke-petridis`, which is due to Petridis, holds in all groups. He uses it also for results on product sets in groups that
+are not abelian (Theorems 1.6 and 1.7 of {cite}`Petridis2012`). Tao gives another proof of it, which rests on the inequality of
+{prf:ref}`lem-hamidoune-connectivity` (1) (Theorem 4.1 of {cite}`Tao2013`).
 
 Tao says that the triangle inequality was first established by Ruzsa in the commutative case, and that the argument extends easily to all
-groups (Remark 3.3 of {cite}`Tao2008`). The name comes from the function $d(A,B)=\log\bigl(|AB^{-1}|/\sqrt{|A|\,|B|}\bigr)$, which is called the
-Ruzsa distance. The first inequality of {prf:ref}`thm-ruzsa-triangle-inequality` says that $d(A,C)\leq d(A,B)+d(B,C)$. The Ruzsa
+groups (Remark 3.3 of {cite}`Tao2008`). Ruzsa's survey of 1996 states it for commutative groups and refers for the proof to an earlier paper,
+which we have not seen (Theorem 4.2, p. 287 of {cite}`Ruzsa1996`). The name comes from the function
+$d(A,B)=\log\bigl(|AB^{-1}|/\sqrt{|A|\,|B|}\bigr)$, which is called the Ruzsa distance. The first inequality of
+{prf:ref}`thm-ruzsa-triangle-inequality` says that $d(A,C)\leq d(A,B)+d(B,C)$. The Ruzsa
 distance is
 not a metric, because $d(A,A)$ is not $0$ in general (Remark 7.2.3 of {cite}`Zhao2023`). Breuillard uses it for the first part of
-{prf:ref}`cor-doubling-and-difference` (Section 2.2 of {cite}`Breuillard2016`).
+{prf:ref}`cor-doubling-and-difference` (Section 2.2 of {cite}`Breuillard2016`). For commutative groups the first two parts are in Ruzsa's
+survey, which says that Freiman and Pigaev had compared the two numbers before (p. 286, with Theorem 4.1 of {cite}`Ruzsa1996`).
 
 A subgroup $H$ satisfies $HH=H$. Tointon explains that a set of small doubling has an approximate version of this property, and that by
 {prf:ref}`thm-plunnecke-ruzsa` the sets $mA$ have it too, if the group is abelian (Section 3 of {cite}`Tointon2020`).

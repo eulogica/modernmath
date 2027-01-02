@@ -939,8 +939,13 @@ Prikry in 1973 (Theorem 2, p. 195 of {cite}`GalvinPrikry1973`). It implies that 
 joins each strictly increasing sequence of natural numbers to its shift has no Borel colouring
 with finitely many colours. Kechris, Solecki, and Todorcevic prove this in their paper of 1999.
 They write that it seems to be a folklore result, and that the earliest explicit proof that they
-found is in a paper of Nešetřil and Rödl of 1985 {cite:p}`NesetrilRodl1985` (Example 3.2, p. 10 of
-{cite}`KechrisSoleckiTodorcevic1999`).
+found is in a paper of Nešetřil and Rödl of 1985 (Example 3.2, p. 10 of
+{cite}`KechrisSoleckiTodorcevic1999`). That paper does not mention Borel colourings. It joins the
+sets $\{y_0<y_1<\cdots\}$ and $\{y_1<y_2<\cdots\}$ of ordinals below a cardinal $\kappa$, and
+notes that this graph has no cycles, so that two colours suffice by the axiom of choice. If every
+colouring of these sets with two colours had an infinite homogeneous set, more colours would be
+necessary. This shows that Ramsey's theorem does not extend to the partitions of infinite subsets
+(Theorem 1, p. 339 of {cite}`NesetrilRodl1985`).
 
 Maps that commute with the shift were studied before, under the name of shift-invariant maps. Di
 Prisco and Todorcevic published canonical forms for them in 2006 {cite:p}`DiPriscoTodorcevic2006`.

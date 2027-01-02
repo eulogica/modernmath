@@ -631,7 +631,9 @@ $\leftrightarrow^{*}$ if and only if they have the same normal form.
 
 \begin{theorem}[A criterion for the Church--Rosser property]\label{thm:church-rosser}
 \uses{def:confluent-relation}
-\earliest{\cite[Lemma~2.5, p.~801]{Huet1980}}
+\earliest{\cite[Lemma~3.6, pp.~164--166]{Rosen1973}, for two relations that commute; take the same
+  relation twice}
+\origin{\cite[Lemma~2.5, p.~801]{Huet1980}}
 \othername{\cite[p.~801]{Huet1980}: a relation that satisfies the hypothesis is \emph{strongly
   confluent}}
 \otherhypotheses{\cite[Theorem~1 and Corollary~1.1, p.~225]{Newman1942} and
@@ -880,10 +882,13 @@ one \cite[Theorem~1, p.~479]{ChurchRosser1936}. In a paper of 1942 Newman treate
 equivalence is defined by combinatorial moves, without reference to a particular calculus
 \cite{Newman1942}. It contains Lemma~\ref{lem:newman-diamond} \cite[Theorem~3, p.~226]{Newman1942}
 and the special case of Theorem~\ref{thm:church-rosser} in which $b\to^{=}d$ and $c\to^{=}d$
-\cite[Theorem~1 and Corollary~1.1, p.~225]{Newman1942}. Huet showed in 1980 that the slightly weaker
-hypothesis of Theorem~\ref{thm:church-rosser} suffices, in a study of confluence for the rewriting
-of terms \cite[Lemma~2.5, p.~801]{Huet1980}. Huet remarks that this is also a consequence of a lemma
-on relations that commute, in a paper of Rosen from 1973 \cite{Rosen1973}, \cite[p.~802]{Huet1980}.
+\cite[Theorem~1 and Corollary~1.1, p.~225]{Newman1942}. That the slightly weaker hypothesis of
+Theorem~\ref{thm:church-rosser} suffices is contained in a lemma on two relations that commute, in a
+paper of Rosen from 1973 \cite[Lemma~3.6, pp.~164--166]{Rosen1973}. Rosen writes that the lemma was
+also found, independently, by Hindley \cite[p.~166]{Rosen1973}. Huet stated and proved it for one
+relation in 1980, in a study of confluence for the rewriting of terms \cite[Lemma~2.5,
+p.~801]{Huet1980}, and remarks that it is a consequence of the lemma of Rosen
+\cite[p.~802]{Huet1980}.
 
 The multiset ordering was introduced by Dershowitz and Manna in 1979 as a means to prove that
 programs terminate. They showed that it is well-founded if and only if the given ordering is

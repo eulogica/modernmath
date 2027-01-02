@@ -676,6 +676,8 @@ Page~\ref{sec:factorisation-of-completely-bounded-maps}.
 
 \begin{theorem}[Ruan's theorem]\label{thm:ruan}
 \uses{def:operator-space}
+\earliest{\cite[Theorem~3.1, p.~221]{Ruan1988}, put another way: in (2) the second inequality is required for square matrices $\alpha$ and $\beta$,
+  together with $\|x\oplus0\|=\|x\|$, and the first one as an equality}
 \origin{\cite[Section~2.2, p.~35]{Pisier2003}}
 Let $V$ be a linear space, and let $\|\cdot\|_n$ be a norm on $M_n(V)$ for every $n\geq1$. The following conditions are equivalent.
 \begin{enumerate}
@@ -787,6 +789,7 @@ Theorem~\ref{thm:gelfand-naimark} we may regard $B$ as a C*-subalgebra of $B(H)$
 
 \begin{corollary}[Quotients of operator spaces]\label{cor:quotient-operator-space}
 \uses{def:operator-space, def:cb-operator-spaces, def:operator-space-dual}
+\earliest{\cite[Theorem~4.2, p.~227]{Ruan1988} for item (1)}
 \origin{\cite[Section~2.4, p.~42, (2.4.1), and Propositions~2.4.1 and~2.4.2]{Pisier2003}}
 Let $E$ be an operator space, let $N$ be a closed linear subspace of $E$, and let $q\colon E\to E/N$ be the quotient map. For $x\in M_n(E)$ let
 \[
@@ -837,14 +840,17 @@ Smith proved Theorem~\ref{thm:smith-operator-spaces} in 1983 for maps of a C*-al
 states it for operator spaces \cite[Proposition~1.12, p.~26]{Pisier2003}. The case of $C_0(X,M_m)$ follows from this by evaluation at the points of $X$.
 
 According to Pisier, the theory of operator spaces was developed by Effros and Ruan and by Blecher and Paulsen after the thesis of Ruan
-\cite[Chapter~0, p.~1]{Pisier2003}. Pisier credits Theorem~\ref{thm:ruan} to Ruan \cite{Ruan1988}, and he reports that the simpler proof that he gives is
-in a paper of Effros and Ruan \cite{EffrosRuan1993} \cite[Section~2.2, pp.~35--36]{Pisier2003}. The proof on this page is in substance the one in his book. It
+\cite[Chapter~0, p.~1]{Pisier2003}. Theorem~\ref{thm:ruan} is the main result of a paper of Ruan of 1988, which is a part of this thesis \cite[Theorem~3.1,
+p.~221, and p.~229]{Ruan1988}. The proof there builds an operator system from the space, and uses the theorem of Choi and Effros on matrix ordered spaces
+\cite[pp.~221--225]{Ruan1988}. Pisier reports that the simpler proof in his book is from a paper of Effros and Ruan \cite{EffrosRuan1993}
+\cite[Section~2.2, pp.~35--36]{Pisier2003}. The proof on this page is in substance the one in his book. It
 finds a common point for a convex cone of functions with the Hahn--Banach theorem, but it works with positive matrices of trace one where he uses states of
 the C*-algebra of the compact operators. In condition (2) of Theorem~\ref{thm:ruan} the matrices $\alpha$ and $\beta$ may be rectangular, as is convenient for sums.
 
 The operator space structure of the dual was introduced independently by Blecher and Paulsen \cite{BlecherPaulsen1991} and by Effros and Ruan
 \cite{EffrosRuan1991}, as Pisier reports. He obtains it from Ruan's theorem, as well as the structure of a quotient, which he credits to Ruan
-\cite[Sections~2.3 and~2.4, pp.~40--42]{Pisier2003}. Definition~\ref{def:operator-space-dual} gives an explicit embedding of the dual into a product of matrix
+\cite[Sections~2.3 and~2.4, pp.~40--42]{Pisier2003} and which is in Ruan's paper of 1988 \cite[Theorem~4.2, p.~227]{Ruan1988}.
+Definition~\ref{def:operator-space-dual} gives an explicit embedding of the dual into a product of matrix
 algebras instead, so that the results on duals do not depend on Ruan's theorem. The minimal tensor norm, the examples of columns and rows, the lemma on the
 perturbation of a basis, and the sums follow the same book \cite[Chapters~1 and~2]{Pisier2003}. In this book operator spaces are closed. Here they need not
 be closed, which makes no difference for the norms by Proposition~\ref{prop:cb-norm-operator-spaces}(5).
