@@ -1261,6 +1261,7 @@ stem	primary	secondary	note
 68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 68-computer-science/03-nondeterministic-polynomial-time	68Q15	68Q17 03D15	complete problems (68Q17); hierarchies of computability and definability (03D15)
+68-computer-science/05-empirical-risk-minimisation	68Q32	62H30	learning from a sample by minimising the empirical risk (68Q32); classification (62H30)
 68-computer-science/04-insertion-deletion-distance	68R15	05A05	words and matchings (05A05)
 90-operations-research/01-karush-kuhn-tucker-conditions	90C46	90C30	optimality conditions with multipliers; nonlinear programs (90C30)
 90-operations-research/02-linear-programming-duality	90C05	90C46	linear programs; duality and complementary slackness (90C46)
