@@ -15,6 +15,8 @@ Adds, on top of plasTeX + plastexdepgraph:
   * tags.html, an index of all tags with a lookup box;
   * graph.html, the dependency graph of the areas (area_overview.py; SVG drawn by
     Graphviz at build time, so it needs no WebAssembly in the browser);
+  * dep_graph_document.html, which leads to the interactive graphs, in the place of the graph
+    of all the statements that plastexdepgraph writes there;
   * the menu of the site, the tree of ModernMath in four levels, as in the MyST version
     (menu.py);
   * above the title of every page, the path from the root of the tree of ModernMath to
@@ -686,7 +688,7 @@ def add_chrome(soup, depth):
             f'<li><a href="{layout.SITE}/depgraph/"><span class="toc_entry">Dependency graphs by area</span></a></li>'
             f'<li><a href="{layout.SITE}/atlas/"><span class="toc_entry">Atlas</span></a></li>'
             f'<li><a href="{p}graph.html"><span class="toc_entry">Dependency graph of the areas</span></a></li>'
-            f'<li><a href="{p}dep_graph_document.html"><span class="toc_entry">Interactive graph</span></a></li>'
+            f'<li><a href="{p}dep_graph_document.html"><span class="toc_entry">Interactive graphs</span></a></li>'
             f'<li><a href="{p}tags.html"><span class="toc_entry">All tags</span></a></li>'
             f'<li><a href="{p}status.html"><span class="toc_entry">Flags of the results</span></a></li>'
             f'<li><a href="{p}formalisation.html"><span class="toc_entry">Formalisation</span></a></li>'
@@ -2106,13 +2108,12 @@ def main():
     add_chrome(soup, 0)
     (SITE / "graph.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
-    # The plugin's interactive graph page gets the same navigation.
-    dg = SITE / "dep_graph_document.html"
-    if dg.exists():
-        soup = BeautifulSoup(mend_formulas(dg.read_text(encoding="utf-8")), "html.parser")
-        the_menu.put(soup)
-        add_chrome(soup, 0)
-        dg.write_text(str(soup), encoding="utf-8", newline="\n")
+    # In the place of the plugin's graph of all the statements, which stopped the browser for
+    # minutes, a page that leads to the interactive graphs.
+    soup = copy.deepcopy(pages["index.html"])
+    set_main(soup, frag(area_overview.interactive(sources)), "Interactive dependency graphs")
+    add_chrome(soup, 0)
+    (SITE / "dep_graph_document.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
     # The interactive proof tree of the whole encyclopaedia, next to the LaTeX
     # version: _site/proof-tree/ when this is _site/latex/, and the proof trees of
