@@ -168,9 +168,11 @@ TOPIC = {
 # entry's roadmap. Tau Ceti's ids are unique over all its roadmaps (roadmap_ids.py), so
 # the entry keeps its name, and the sub-area takes one that says what MSC2020 puts under
 # it and that TauCetiRoadmap does not use. TopologicalFieldTheory would read as a
-# topological quantum field theory.
+# topological quantum field theory. The title of 20Axx and the first part of the title of
+# 81Pxx are both Foundations.
 NAME = {"12Jxx": "TopologicalFieldsAndValuations", "13Exx": "ChainConditionsInCommutativeRings",
         "16Txx": "HopfAlgebrasAndQuantumGroups",
+        "20Axx": "FoundationsOfGroupTheory",
         "30Fxx": "RiemannSurfaceTheory",
         "46Fxx": "DistributionsAndGeneralizedFunctions",
         "60Jxx": "MarkovChainsAndMarkovProcesses"}

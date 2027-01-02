@@ -312,7 +312,7 @@ $U_4\cap U_6=U_2$, and $U_4$ and $U_6$ generate $U_{12}$, since $12$ is the leas
 :::{prf:example} Groups that are not cyclic
 :label: ex-groups-that-are-not-cyclic
 
-1. Let $E$ be the group $\{1,-1\}$. The group $E\times E$ has four elements, and each of them satisfies $x^2=1$. So it is not cyclic. Groups isomorphic to it are
+1. We use the group $E=\{1,-1\}$. The group $E\times E$ has four elements, and each of them satisfies $x^2=1$. So it is not cyclic. Groups isomorphic to it are
    called *Klein four-groups*. Every group $G$ of order $4$ is either cyclic or a Klein four-group. For suppose that $G$ is not cyclic. Then no
    element has the order $4$, and so $x^2=1$ for all $x\in G$ by {prf:ref}`thm-lagrange`(3). Then $x=x^{-1}$ for all $x$, and so
    $xy=(xy)^{-1}=y^{-1}x^{-1}=yx$. Let $a$ and $b$ be two different elements other than $1$. The subgroups $\{1,a\}$ and $\{1,b\}$ are normal and have
