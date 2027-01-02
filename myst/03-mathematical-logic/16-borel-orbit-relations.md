@@ -94,15 +94,19 @@ $E_{c_0}$ of {prf:ref}`def-ellp`.
 
 % history
 
-Increasing unions of smooth relations were studied with a measure in the Russian literature,
-where they are called tame. Kechris and Louveau say this (pp. 215 and 219 of
-{cite}`KechrisLouveau1997`), and refer to Vershik and to the paper of Vershik and Fedorov on
-trajectory theory {cite:p}`VershikFedorov1987`. {prf:ref}`thm-hypersmooth-countable` is contained in the
-characterisation of hyperfinite relations by Dougherty, Jackson, and Kechris (Theorem 5.1 of
-{cite}`DJK1994`). The same paper calls increasing unions of smooth relations hypersmooth, and it
-notes that all of them embed into $E_1$ (Section 8, p. 213 of {cite}`DJK1994`). The statements of
-{prf:ref}`prop-hypersmooth-closure` are in the paper of Kechris and Louveau of 1997 (Section 1 of
-{cite}`KechrisLouveau1997`).
+Increasing unions of smooth relations were studied with a measure in the Russian literature, where
+they are called tame, as Kechris and Louveau say (pp. 215 and 219 of {cite}`KechrisLouveau1997`).
+The survey of Vershik and Fedorov on trajectory theory, in Russian from 1985 and in English from
+1987, is written in terms of partitions. It calls a partition of a compact space tame if it is the
+intersection of a decreasing sequence of Borel partitions, and a partition of a Lebesgue space if
+it is such an intersection of measurable partitions, without a condition on the number of points
+in the classes (p. 1804 of {cite}`VershikFedorov1987`). The equivalence relation of such an
+intersection is the union of an increasing sequence of smooth relations.
+{prf:ref}`thm-hypersmooth-countable` is contained in the characterisation of hyperfinite relations
+by Dougherty, Jackson, and Kechris (Theorem 5.1 of {cite}`DJK1994`). The same paper calls
+increasing unions of smooth relations hypersmooth, and it notes that all of them embed into $E_1$
+(Section 8, p. 213 of {cite}`DJK1994`). The statements of {prf:ref}`prop-hypersmooth-closure` are
+in the paper of Kechris and Louveau of 1997 (Section 1 of {cite}`KechrisLouveau1997`).
 
 That $E_1$ is not reducible to a countable relation was known earlier in ergodic theory. Kechris
 refers for it to the paper of Feldman, Hahn, and Moore on countable sections, which states that

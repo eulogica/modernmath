@@ -353,7 +353,9 @@ In his paper on adjoint functors of 1958, Kan defined the tensor product of two 
 written as a coend (Section 14 of {cite}`Kan1958`), (Notes to Chapter IX, p. 232 of {cite}`MacLane1998`). According to
 Mac Lane's notes, ends were discovered by Yoneda {cite:p}`Yoneda1960`, and their efficient use is due to Day and Kelly, who saw that they are essential for categories
 enriched in closed categories other than sets {cite:p}`DayKelly1969`, (Notes to Chapter IX, p. 232 of {cite}`MacLane1998`). The same notes attribute the extranatural transformations, of which wedges are an example, to
-Eilenberg and Kelly {cite:p}`EilenbergKelly1966` and the dinatural transformations to Dubuc and Street {cite:p}`DubucStreet1970`, (Notes to Chapter IX, p. 232 of {cite}`MacLane1998`).
+Eilenberg and Kelly {cite:p}`EilenbergKelly1966` and the dinatural transformations to Dubuc and Street (Notes to Chapter IX, p. 232 of {cite}`MacLane1998`). The note of Dubuc and Street, received in
+1969, introduces the concept and explains the name: the components lie between the values of the functors on the diagonal (pp. 126–127 of {cite}`DubucStreet1970`). It proves that for a small category
+$\mathcal C$ the dinatural transformations from $F$ to $G$ are the elements of the end of the functor $(c,c')\mapsto\mathcal D(F(c',c),G(c,c'))$ (Theorem 1, pp. 127–128 of {cite}`DubucStreet1970`).
 
 The page follows Mac Lane for the reduction of ends to limits, the ends with parameters, and the iterated ends (Sections IX.4–IX.8 of {cite}`MacLane1998`). The name “Fubini theorem” for
 the last of these is used by Mac Lane (pp. 230 and 241 of {cite}`MacLane1998`) and in Kelly's book on enriched categories, first published in 1982. Kelly's book proves the theorem for enriched categories and describes the formulas of

@@ -859,17 +859,18 @@ transport map, {prf:ref}`thm-union-not-hypersmooth`, and {prf:ref}`cor-union-hyp
 {cite}`LupiniHypersmooth2026`), and {prf:ref}`prop-union-conull-hypersmooth` and
 {prf:ref}`prop-union-above-e1` and {prf:ref}`cor-homeomorphism-union` (Propositions 4.2 and 4.3
 and Corollary 5.1 of {cite}`LupiniHypersmooth2026`). That the topology of
-{prf:ref}`lem-prefix-topology-baire` makes the space of arrays a Baire space was known. According
-to Telgársky, White proved in papers of 1974 and 1975 {cite:p}`White1975` that arbitrary box
-products of weakly $\alpha$-favourable spaces are weakly $\alpha$-favourable, and hence Baire
-spaces (pp. 234–235 of {cite}`Telgarsky1987`); the spaces of the rows are complete metric spaces,
-and so they belong to this class. Fleissner and Kunen noted in 1978 that the usual argument of
-completeness applies to box products of complete spaces (Section 1, p. 230 of
-{cite}`FleissnerKunen1978`). The preprint marks the control rows with their dates, so that its
-argument applies directly to both extensions, and it uses trajectories of maps with even values.
-The proof on this page needs no marks, because it obtains the result for unequal iterates from
-that for equal iterates by {prf:ref}`cor-unequal-iterates-hypersmooth`. The same preprint has a
-second example, on the space of infinite sets of natural numbers; compare
+{prf:ref}`lem-prefix-topology-baire` makes the space of arrays a Baire space was known. White
+stated in 1975 that arbitrary box products of weakly $\alpha$-favourable spaces are weakly
+$\alpha$-favourable, and that these spaces are Baire spaces, with the remark that the proofs are
+omitted (Theorem, (1) and (4), p. 478, and p. 479 of {cite}`White1975`). Telgársky refers for this
+also to a paper of White of 1974, which we have not seen (pp. 234–235 of {cite}`Telgarsky1987`).
+The spaces of the rows are complete metric spaces, and so they belong to this class. Fleissner and
+Kunen noted in 1978 that the usual argument of completeness applies to box products of complete
+spaces (Section 1, p. 230 of {cite}`FleissnerKunen1978`). The preprint marks the control rows with
+their dates, so that its argument applies directly to both extensions, and it uses trajectories of
+maps with even values. The proof on this page needs no marks, because it obtains the result for
+unequal iterates from that for equal iterates by {prf:ref}`cor-unequal-iterates-hypersmooth`. The
+same preprint has a second example, on the space of infinite sets of natural numbers; compare
 [](#sec-shift-commuting-maps-of-infinite-sets-of-integers).
 
 Schneider proved, in a preprint of November 2026, that a Borel equivalence relation which contains

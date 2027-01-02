@@ -104,6 +104,8 @@ The circle is a continuous image of $\mathbb{R}$. So it is connected, and $\oper
 
 \begin{theorem}[Alexandrov-discrete $T_0$ spaces]\label{thm:ind-alexandrov-discrete}
 \uses{def:small-inductive-dimension, def:alexandrov-discrete-space, def:preorder-topologies, def:specialisation, def:krull-dimension, def:t0-t1-spaces}
+\earliest{\cite[Proposition~6, p.~19, with Propositions~3 to~5, pp.~17--18]{WiederholdWilson1993} for the first claim; the dimension is defined there with the smallest
+  neighbourhoods of the points only (Definition~1, p.~15), which comes to the same}
 \origin{\cite[Proposition~1]{WiederholdWilson1996}}
 Let $X$ be a nonempty Alexandrov-discrete $T_0$ space, with the partial order in which $x\le y$ if and only if $y\rightsquigarrow x$. Then $\operatorname{ind}X$ is the supremum of all $n\in\mathbb{N}$ for which there are $x_0,\dots,x_n\in X$ with $x_0<x_1<\dots<x_n$. So the small inductive dimension of $X$ is equal to its Krull dimension.
 \end{theorem}
@@ -145,8 +147,9 @@ announced without proofs in September 1922, agrees with it in essentials \cite[p
 The dimension is also called the Menger--Urysohn dimension, and it is usually defined for regular spaces only \cite[Definition~1.1.1]{Engelking1978}. The book of Hurewicz and Wallman, first published in 1941, treats separable metric spaces \cite[Chapter~III]{HurewiczWallman1948}.
 
 The fundamental theorem of dimension theory states that $\operatorname{ind}\mathbb{R}^n=n$ for every $n$. By Proposition~\ref{prop:ind-euclidean} only the inequality $\operatorname{ind}\mathbb{R}^n\ge n$ has to be shown, and it is much more difficult than the other one \cite[Theorem~1.8.2]{Engelking1978}; \cite[Theorem~IV~1]{HurewiczWallman1948}. It also gives the
-dimension of the cube and of the sphere \cite[Corollary~1.8.3]{Engelking1978}. The small inductive dimension of Alexandrov-discrete spaces was studied by Wiederhold and Wilson for applications to digital images. They called it the Alexandroff dimension, and proved in 1993 that it is given by the lengths of chains. In 1996 they showed that it is also equal to a Krull dimension that is defined by lattices of closed sets, and not by chains of irreducible closed sets as on
-Page~\ref{sec:noetherian-spaces} \cite[Sections~1 to~3]{WiederholdWilson1996}.
+dimension of the cube and of the sphere \cite[Corollary~1.8.3]{Engelking1978}. The small inductive dimension of Alexandrov-discrete spaces was studied by Wiederhold and Wilson for applications to digital images. They called it the Alexandrov dimension, defined it by the frontiers of the smallest
+neighbourhoods of the points, and proved in 1993 that it is given by the lengths of chains \cite[Definition~1, p.~15, and Proposition~6, p.~19]{WiederholdWilson1993}. In 1996 they showed that it is also equal to a Krull dimension that is defined by lattices of closed sets, and not by chains of
+irreducible closed sets as on Page~\ref{sec:noetherian-spaces} \cite[Sections~1 to~3]{WiederholdWilson1996}.
 
 % formalisation-note
 

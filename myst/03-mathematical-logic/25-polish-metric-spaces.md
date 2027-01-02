@@ -704,19 +704,22 @@ shows, with short indications of the proofs, that it is universal, that isometri
 space carry congruent finite subsets onto one another, and that these properties determine it (pp.
 803–806 of {cite}`Urysohn1925Universel`). A longer paper followed in 1927 ({cite}`Urysohn1927`;
 see pp. 181–182 of {cite}`Uspenskij1990`). Gao credits the coding of Polish metric spaces by
-matrices of distances to Vershik (p. 324 of {cite}`Gao2009`). Hjorth's book of 2000 allows the
-distance $0$, so that finite spaces have codes too (Definition 4.19 of {cite}`Hjorth2000`). The
-coding by closed subsets of $\mathbb{U}$ is in the paper of Clemens, Gao, and Kechris of 2001 (p.
-362 of {cite}`ClemensGaoKechris2001`).
+matrices of distances to Vershik (p. 324 of {cite}`Gao2009`). A paper of Vershik of 1998 considers
+the infinite matrices of distances, in which distinct indices may have the distance $0$, and
+observes that each of them gives a Polish space by completion (pp. 923 and 925 of
+{cite}`Vershik1998`). So finite spaces have codes too, as in Hjorth's book of 2000 (Definition
+4.19, p. 72 of {cite}`Hjorth2000`). The coding by closed subsets of $\mathbb{U}$ is in the paper
+of Clemens, Gao, and Kechris of 2001 (p. 362 of {cite}`ClemensGaoKechris2001`).
 
 That isometry of compact metric spaces is smooth is credited by Clemens, Gao, and Kechris to
 Gromov's book on metric structures; they state it as concrete classifiability (Theorem 3.9 of
 {cite}`ClemensGaoKechris2001`). Gromov proves that two compact metric spaces are isometric if,
 for every $r$, the same matrices occur as the distances between $r$ points of each (pp. 94–95 of
 {cite}`Gromov1999`). Hjorth sketched another proof, by the Gromov–Hausdorff distance (Section
-4.4 of {cite}`Hjorth2000`). Vershik remarked in 1998 that isometry of all Polish metric spaces
-is not smooth ({cite}`Vershik1998`; see p. 361 of {cite}`ClemensGaoKechris2001`), and this
-remark led to the determination of its exact complexity.
+4.4 of {cite}`Hjorth2000`). Vershik remarked in the same paper, without a proof, that isometry of
+all Polish metric spaces is not smooth (p. 922 of {cite}`Vershik1998`). Clemens, Gao, and Kechris
+refer to this remark (p. 361 of {cite}`ClemensGaoKechris2001`), which led to the determination of
+the exact complexity.
 
 {prf:ref}`thm-clemens-gao-kechris` was announced in 2001 by Clemens, Gao, and Kechris, with
 sketches of two proofs (Theorem 2.1 of {cite}`ClemensGaoKechris2001`). Gao and Kechris proved
