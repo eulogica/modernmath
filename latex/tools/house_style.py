@@ -117,6 +117,8 @@ NAMED = {
     "Cesàro and Abel means": "the names of two kinds of means of a series; the word after the names is also a verb",
     "Abel method": "the name of a method of summability; the word after the name is also one for writings",
     "Low in the Borel hierarchy": "the adjective, which is also the surname of an author",
+    "Abel method": "the name of a method of summability; the word after the name is also one for writings",
+    "Poisson and Gaussian": "the names of two classes of transition functions",
     "Bell state": "the name of each of four states of two qubits; the word after the name is also a verb",
     "Werner state": "the name of each member of a family of states of two systems; the word after the name is also a verb",
 }

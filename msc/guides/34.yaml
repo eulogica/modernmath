@@ -86,10 +86,10 @@
       functions, and problems on graphs.
 34Cxx:
   title: Qualitative theory for ordinary differential equations
-  topics: planar linear systems, phase portraits, and conjugacy
+  topics: planar systems, phase portraits, oscillations, and conjugacy
   description: >-
-    The qualitative theory of ordinary differential equations: saddles, nodes, foci, and
-    centres, and the classification of linear flows.
+    The qualitative theory of ordinary differential equations: equilibria, linear flows,
+    conservative systems, limit cycles, and bifurcations.
   about:
     - >-
       The rest point of a
@@ -98,8 +98,24 @@
       matrix determine the type. Two hyperbolic linear flows are conjugate by a homeomorphism
       if and only if their stable subspaces have the same dimension.
     - >-
-      This sub-area is also for limit cycles, oscillation, periodic solutions, normal forms,
-      bifurcation, chaotic systems, averaging, and invariant manifolds.
+      A [conservative system with one degree of freedom](34-ordinary-differential-equations/08-conservative-systems),
+      such as the pendulum without friction, keeps its energy. So its solutions run along the
+      level curves of the energy in the phase plane, and the period of an oscillation is an
+      integral.
+    - >-
+      A bounded solution in the plane that does not come near an equilibrium is periodic or
+      spirals towards a periodic solution. This is the
+      [Poincaré–Bendixson theorem](34-ordinary-differential-equations/09-poincare-bendixson-theorem).
+      It gives the limit cycle of the van der Pol equation.
+    - >-
+      If an equation contains a parameter, then two equilibria can meet and vanish, or one
+      can split into three. A small oscillation starts when an equilibrium loses its
+      stability in a Hopf bifurcation. The page on
+      [bifurcations of equilibria](34-ordinary-differential-equations/10-bifurcations-of-equilibria)
+      gives the conditions.
+    - >-
+      This sub-area is also for oscillation, periodic solutions, normal forms, chaotic
+      systems, averaging, and invariant manifolds.
 34Dxx:
   title: Stability theory for ordinary differential equations
   topics: stable equilibria and Lyapunov functions

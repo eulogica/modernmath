@@ -679,6 +679,9 @@ stem	primary	secondary	note
 34-ordinary-differential-equations/05-dependence-on-initial-values	34A12	37C10	continuity and differentiability of solutions in the initial values and parameters (34A12); flows of vector fields (37C10)
 34-ordinary-differential-equations/11-differential-equations-solved-by-integration	34A05	34A30 34A34	linear equations (34A30); separable and other nonlinear equations of the first order (34A34)
 34-ordinary-differential-equations/06-planar-linear-systems	34C05	34A30	types and phase portraits of planar systems (34C05) for linear equations (34A30)
+34-ordinary-differential-equations/08-conservative-systems	34C05	34C25 34C37 70H05 34D20	phase portraits of planar systems (34C05); periodic (34C25), homoclinic, and heteroclinic (34C37) solutions; Hamiltonian systems with one degree of freedom (70H05); the stability of equilibria (34D20)
+34-ordinary-differential-equations/09-poincare-bendixson-theorem	34C05	34C25 34C07 37E35 34D20	limit sets and closed orbits of planar systems (34C05); periodic solutions (34C25), limit cycles (34C07), flows on surfaces (37E35); stability of closed orbits (34D20)
+34-ordinary-differential-equations/10-bifurcations-of-equilibria	34C23	34D20 37G10 37G15 47J15	bifurcations of ordinary differential equations (34C23) and the stability of equilibria (34D20); fold, pitchfork, and other bifurcations of equilibria (37G10), the Hopf bifurcation of closed orbits (37G15); the Lyapunov--Schmidt reduction and bifurcation from a simple eigenvalue (47J15)
 34-ordinary-differential-equations/07-lyapunov-stability	34D20	37B25 93D05	stability of solutions (34D20); Lyapunov functions (37B25, 93D05)
 35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
 35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)
@@ -754,6 +757,7 @@ stem	primary	secondary	note
 37-dynamical-systems/64-periodic-points-of-toral-automorphisms	37C25	37C30 37B05 37D20	zeta functions (37C30); expansive maps (37B05); hyperbolic toral automorphisms (37D20)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
+37-dynamical-systems/159-gradient-systems	37B35	34D05 34D20 37C10 26B25	gradient-like behaviour (37B35); limits (34D05) and stability (34D20) of the solutions of differential equations; flows of gradient fields (37C10); convex functions (26B25)
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
 37-dynamical-systems/04-greatest-ambit	37B05	54D35 54E15	Samuel compactification, RUC functions
@@ -801,6 +805,8 @@ stem	primary	secondary	note
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 37-dynamical-systems/95-preperiodic-points	37C25	37C30 20M20	zeta functions and numbers of periodic orbits (37C30); idempotent powers in the semigroup of all maps of a finite set, compare the index and the period of an element of a semigroup (20M20)
 37-dynamical-systems/96-newton-map	37C25	13B25 65H04 13J15	values and roots of polynomials over commutative rings (13B25); Newton's method for roots of polynomials (65H04); lifting of roots along nilpotent ideals (13J15)
+37-dynamical-systems/158-hamiltonian-systems	37J06	70H05 70H03	Hamilton's equations (70H05); Lagrange's equations (70H03)
+37-dynamical-systems/160-canonical-transformations	37J11	70H15 70H20	canonical transformations in mechanics (70H15); the Hamilton--Jacobi equation (70H20)
 37-dynamical-systems/97-homogeneous-lifts-of-rational-maps	37P05	13P15 11S82 37F10	resultants of binary forms (13P15); valuation rings, growth for absolute values, and good reduction (11S82); iteration of rational maps (37F10)
 37-dynamical-systems/98-persistence-of-periodic-points	37C25	37C20 58C30 26B10	openness of the condition that all periodic points of bounded period are nondegenerate, and generic hyperbolicity by local perturbations (37C20); fixed points of maps of Banach spaces (58C30); implicit function theorem, continuation of zeros (26B10)
 37-dynamical-systems/104-periodic-orbits-of-flows	37C27	37C10	flows on topological spaces (37C10)

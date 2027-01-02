@@ -19,8 +19,9 @@ in it. Permanent tags assigned in this area begin with Z2.
   linear and nonlinear problems, eigenvalue problems, Sturm–Liouville and Weyl theory,
   Green's functions, and problems on graphs.
 * [34Cxx Qualitative theory for ordinary differential equations](https://modernmath.com/msc/34Cxx/):
-  linear systems in the plane, their types, and the classification of hyperbolic linear
-  flows up to conjugacy.
+  linear systems in the plane, their types, the classification of hyperbolic linear flows
+  up to conjugacy, conservative systems with one degree of freedom, limit sets in the plane,
+  limit cycles, and bifurcations.
 * [34Dxx Stability theory for ordinary differential equations](https://modernmath.com/msc/34Dxx/):
   stable and unstable equilibria, basins of attraction, Lyapunov functions, and stability
   by linearisation.
@@ -68,6 +69,13 @@ Grönwall bound of {prf:ref}`def-gronwall-bound`.
 [Linear systems of differential equations](#sec-linear-differential-systems) are treated on a page of their own. For the determinant of $n$ solutions Liouville gave in 1838 the formula that now bears his name (pp. 342–349 of {cite}`Liouville1838`). The page [Maximal solutions](#sec-maximal-solutions) is about the interval on which a solution exists, and
 the page on the [dependence on the initial values](#sec-dependence-on-initial-values) about its derivatives with respect to the initial value. [Planar linear systems](#sec-planar-linear-systems) and [Stability of equilibria](#sec-stability-of-equilibria) describe the orbits of linear systems and the solutions near an equilibrium. The method of functions that decrease along the solutions goes back to Lyapunov, and LaSalle stated in 1960 the invariance principle for solutions in a compact set
 (p. 520 and Theorem 1 of {cite}`LaSalle1960`).
+
+The curves that a system of two equations defines in the plane were studied by Poincaré from 1881. He found that they can approach a
+closed curve, which he called a limit cycle (pp. 261–263 of {cite}`Poincare1882Courbes`), and Bendixson proved in 1901 the theorem that is
+named after both (Theorem II of {cite}`Bendixson1901`). It is on the page [The Poincaré–Bendixson theorem](#sec-poincare-bendixson-theorem), and the page
+[Conservative systems with one degree of freedom](#sec-conservative-systems-with-one-degree-of-freedom) treats the systems in the plane that have an energy. Hopf proved in 1942
+that a family of periodic solutions starts at an equilibrium when two conjugate eigenvalues cross the imaginary axis (Section 1 of {cite}`Hopf1942`).
+The case of two equations is on the page [Bifurcations of equilibria](#sec-bifurcations-of-equilibria).
 
 % formalisation-note
 
