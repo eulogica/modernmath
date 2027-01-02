@@ -340,15 +340,17 @@ Injective von Neumann algebras were first considered by Hakeda and Tomiyama in 1
 {cite:p}`HakedaTomiyama1967`, (IV.2.2.19 of {cite}`Blackadar2006`). Connes proved in 1976 that they are hyperfinite when the predual is
 separable {cite:p}`Connes1976`, and Haagerup gave a much simpler proof in 1985 {cite:p}`Haagerup1985`.
 
-In 1975 Connes found factors that are not isomorphic to their opposites, of type III {cite:p}`Connes1975AntiIsomorphic` and of type II$_1$
-{cite:p}`Connes1975TypeII`, as Phillips and Viola report (pp. 784 and 798 of {cite}`PhillipsViola2013`); see also (III.4.5.1 of
-{cite}`Blackadar2006`). Lück's book has the map $x\mapsto cx^*c$ of {prf:ref}`prop-transpose-on-a-group-von-neumann-algebra` (p. 340 of
-{cite}`Lueck2002`), and the homomorphism of group von Neumann algebras that belongs to an injective homomorphism of groups (Definition 1.23,
-p. 29, and Lemma 1.24, p. 30 of {cite}`Lueck2002`). Houdayer and Raum prove that the algebra of an open subgroup of a locally compact group
-is the range of a normal conditional expectation. They describe this as well known and refer to a theorem of Haagerup of 1978 (p. 10 and
-Proposition 2.9, p. 11 of {cite}`HoudayerRaum2019`). The two propositions are used in a preprint of Lupini of 2026, which has not been
-refereed, on the flatness of group von Neumann algebras over group rings (Section 2 and Lemma 2.2 of {cite}`LupiniFlatness2026`); this is
-the subject of [](#sec-flatness-of-group-von-neumann-algebras).
+In 1975 Connes found factors that are not isomorphic to their opposites, of type III {cite:p}`Connes1975AntiIsomorphic`, as Phillips and
+Viola report (pp. 784 and 798 of {cite}`PhillipsViola2013`), and of type II$_1$ (Corollary 7, p. 14 of {cite}`Connes1975TypeII`); see also
+(III.4.5.1 of {cite}`Blackadar2006`). The factor of type II$_1$ is a crossed product by an automorphism of order $3$. Connes remarks that it
+is not isomorphic to the factor of the regular representation of any discrete group (pp. 14–15 of {cite}`Connes1975TypeII`); this is the
+remark after {prf:ref}`prop-transpose-on-a-group-von-neumann-algebra`. Lück's book has the map $x\mapsto cx^*c$ of
+{prf:ref}`prop-transpose-on-a-group-von-neumann-algebra` (p. 340 of {cite}`Lueck2002`), and the homomorphism of group von Neumann algebras
+that belongs to an injective homomorphism of groups (Definition 1.23, p. 29, and Lemma 1.24, p. 30 of {cite}`Lueck2002`). Houdayer and Raum
+prove that the algebra of an open subgroup of a locally compact group is the range of a normal conditional expectation. They describe this
+as well known and refer to a theorem of Haagerup of 1978 (p. 10 and Proposition 2.9, p. 11 of {cite}`HoudayerRaum2019`). The two
+propositions are used in a preprint of Lupini of 2026, which has not been refereed, on the flatness of group von Neumann algebras over group
+rings (Section 2 and Lemma 2.2 of {cite}`LupiniFlatness2026`); this is the subject of [](#sec-flatness-of-group-von-neumann-algebras).
 
 Apart from these two propositions the text follows Blackadar's book.
 
