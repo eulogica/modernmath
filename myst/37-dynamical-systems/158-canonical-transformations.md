@@ -775,9 +775,10 @@ the eigenvalues from a canonical form ({cite}`Mehl2015`).
 
 The linked results are formalised in Mathlib and in Tau Ceti. The symplectic group and the Lie algebra of the Hamiltonian matrices are in
 the files `LinearAlgebra/SymplecticGroup.lean` and `Algebra/Lie/Classical.lean` of Mathlib, where $-J$ is used instead of $J$. Tau Ceti, by
-the Tau Ceti contributors, has the characteristic polynomial of symplectic matrices in `LinearAlgebra/Matrix/Charpoly/Symplectic.lean`,
-canonical transformations in `Geometry/Symplectic/Hamiltonian/CanonicalTransformation.lean`, the flow of a Hamiltonian that depends on the
-time in `TimeDependent.lean` in the same folder, and generating functions in the folder `Geometry/Symplectic/Cotangent/GeneratingFunction`.
+the Tau Ceti contributors, has the characteristic polynomial of symplectic matrices in `LinearAlgebra/Matrix/Charpoly/Symplectic.lean`.
+Canonical transformations are in its folder `Geometry/Symplectic/Hamiltonian`, in the file `CanonicalTransformation.lean`, and so is the
+flow of a Hamiltonian that depends on the time, in `TimeDependent.lean`. Generating functions are in the folder
+`Geometry/Symplectic/Cotangent/GeneratingFunction`.
 In these files the momenta are elements of the dual space, and the functions of the form $S(q,Q)$ are used first. Families of maps that
 depend on the time, with their Hamiltonians, are in the folder `Geometry/Symplectic/Flux`. The integral invariant along curves of states at
 different times, and complete solutions of the Hamilton–Jacobi equation, were not found.

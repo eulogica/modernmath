@@ -663,8 +663,8 @@ as the proof in the text does. Ahmad and Ambrosetti prove the theorem for the eq
 The linked results are formalised in Tau Ceti by the Tau Ceti contributors, except for the determinant of a symplectic matrix, which is in
 the file `LinearAlgebra/SymplecticGroup.lean` of Mathlib. Symplectic forms, Hamiltonian vector fields, and Poisson brackets on
 finite-dimensional spaces are in the folder `Geometry/Symplectic/Hamiltonian` of Tau Ceti, and for the standard form, with the signs of
-this page, in its file `Standard.lean`. The files `EulerLagrange.lean`, `LagrangianAction.lean`, and `Noether.lean` treat Lagrangians on a
-normed space, where the momenta are elements of the dual space, and `Bracket.lean` has the Jacobi identity for functions on manifolds with
+this page, in its file `Standard.lean`. Lagrangians on a normed space, where the momenta are elements of the dual space, are in the files
+`EulerLagrange.lean`, `LagrangianAction.lean`, and `Noether.lean`, and `Bracket.lean` has the Jacobi identity for functions on manifolds with
 a closed nondegenerate two-form. The stability of a strict minimum of the Hamiltonian is in `Stability.lean`. The Legendre transform as a
 supremum, for strictly convex functions that grow faster than the norm, is in `Analysis/Convex/Superlinear.lean`. The recurrence for
 Hamiltonian flows is in `Geometry/Symplectic/Manifold/Recurrence.lean`. Hamilton's principle for curves in the phase space, as in
