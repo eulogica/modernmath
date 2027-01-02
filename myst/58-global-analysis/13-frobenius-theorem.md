@@ -315,7 +315,9 @@ Samelson describes the further history. In his long paper of 1877 Frobenius revi
 work and gave his own proof, with the bilinear form that is now called the exterior derivative of
 a one-form. He noted that Deahna had proved the theorem already in 1840, and Samelson concludes
 that the theorem is Deahna's (pp. 524–525 of {cite}`Samelson2001`). The paper of Frobenius was not
-available for this page.
+available for this page. Élie Cartan gives the theorem of Frobenius in his book of 1922, with the
+conditions in {prf:ref}`thm-frobenius-for-one-forms`(b) and (d) and with a proof by induction on
+the number of variables (nos. 101 and 102, pp. 99–100 of {cite}`Cartan1922`).
 
 Lie and Engel prove for analytic coefficients that a complete system of $q$ linear equations
 $X_1f=\dots=X_qf=0$ in $n$ variables has $n-q$ independent solutions (Chapter 5, §24, Theorem 12

@@ -555,12 +555,16 @@ the coefficients, by its rules, and by the formula with vector fields (Chapter 7
 {cite}`Spivak1999`). Lang, and Kolář, Michor, and Slovák begin with the formula with vector fields
 (Chapter V, Proposition 3.2 of {cite}`Lang1999`; 7.8 of {cite}`KolarMichorSlovak1993`).
 
-Trautman writes that Élie Cartan defined the operator $L_X$ on forms around 1920, that he noted
-that it commutes with $d$, and that the formula $L_X=d\iota_X+\iota_Xd$ is in his book of 1922 on
-integral invariants (p. 297 of {cite}`Trautman2009`). That book was not available for this page.
-Kolář, Michor, and Slovák use the formula to derive the rules for $d$ from those for $L_X$ and
-$\iota_X$ (7.9, pp. 65–66 of {cite}`KolarMichorSlovak1993`). Here it is derived from the rules for
-$d$, as in the book of Lee (Theorem 14.35 of {cite}`Lee2013`).
+In his book of 1922 on integral invariants Élie Cartan applies an infinitesimal transformation $A$
+to differential forms by means of the increments of the variables and of their differentials, and
+he says that this operation has to be regarded as interchangeable with differentiation (no. 86, p.
+82 of {cite}`Cartan1922`). He also inserts $A$ into a form, which lowers the degree by one, and he
+calls the relation between the two operations and the exterior derivative, which is the formula
+$L_X=d\iota_X+\iota_Xd$, a fundamental formula (nos. 88 and 89, pp. 83–84 of {cite}`Cartan1922`).
+Trautman describes the later history of the operator $L_X$ {cite:p}`Trautman2009`. Kolář, Michor,
+and Slovák use the formula to derive the rules for $d$ from those for $L_X$ and $\iota_X$ (7.9,
+pp. 65–66 of {cite}`KolarMichorSlovak1993`). Here it is derived from the rules for $d$, as in the
+book of Lee (Theorem 14.35 of {cite}`Lee2013`).
 
 The cited books prove the theorem of Stokes for manifolds with boundary (Theorem 16.11 of
 {cite}`Lee2013`; Chapter 8, Theorem 6 of {cite}`Spivak1999`; Chapter XVII, Theorem 2.1 of

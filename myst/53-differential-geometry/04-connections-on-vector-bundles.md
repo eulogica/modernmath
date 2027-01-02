@@ -694,8 +694,15 @@ Let $n\ge1$, and let $S^n\subseteq\mathbb{R}^{n+1}$ have the metric induced by t
 :::{prf:example} The circle, the Möbius bundle, and line bundles over the plane
 :label: ex-flat-connections-on-the-circle
 
-1. Let $d\theta$ be the one-form on the circle $S^1\subseteq\mathbb{C}$ with $d\theta(c')=1$ for $c(t)=e^{it}$, and let $B\in\mathbb{K}^{r\times r}$. Let $\nabla$ be the connection on $S^1\times\mathbb{K}^r$ that has the connection matrix $B\,d\theta$ in the standard frame. It is flat, since every two-form on $S^1$ is $0$. A section $s$ along $c$ is parallel if and only if
-   $s'=-Bs$. Then $s(t)=\exp(-tB)s(0)$. So the parallel transport once around the circle is $\exp(-2\pi B)$. There is a parallel section over $S^1$ with the value $w$ at the point $1$ if and only if $\exp(2\pi B)w=w$, and there is a parallel frame over $S^1$ if and only if $\exp(2\pi B)$ is the identity matrix. For $r=1$ and $\mathbb{K}=\mathbb{C}$ this holds if and only if $B=ik$ with $k\in\mathbb{Z}$.
+We compute the parallel transport of three connections along closed curves.
+
+1. Let $d\theta$ be the one-form on the circle $S^1\subseteq\mathbb{C}$ with $d\theta(c')=1$ for $c(t)=e^{it}$, and let $B\in\mathbb{K}^{r\times r}$. Let $\nabla$ be the connection on $S^1\times\mathbb{K}^r$ that has the connection matrix $B\,d\theta$ in the standard frame. It is flat, since every two-form on $S^1$ is $0$. A section $s$ along $c$ is parallel if and only if $s'=-Bs$, which means
+
+   $$
+   s(t)=\exp(-tB)\,s(0).
+   $$
+
+   So the parallel transport once around the circle is $\exp(-2\pi B)$. There is a parallel section over $S^1$ with the value $w$ at the point $1$ if and only if $\exp(2\pi B)w=w$, and there is a parallel frame over $S^1$ if and only if $\exp(2\pi B)$ is the identity matrix. For $r=1$ and $\mathbb{K}=\mathbb{C}$ this holds if and only if $B=ik$ with $k\in\mathbb{Z}$.
 1. The *Möbius bundle* is the real line bundle $E=\{(e^{it},ae^{it/2}):t,a\in\mathbb{R}\}$ over $S^1$. It is a smooth subbundle of $S^1\times\mathbb{C}$, where $\mathbb{C}$ is regarded as a real vector space. Let $\nabla$ be the connection on $E$ that arises from the product connection by the orthogonal projection ({prf:ref}`prop-metric-connections`(4)).
    For a section $s(t)=a(t)e^{it/2}$ along $c(t)=e^{it}$ the derivative is $a'e^{it/2}+\tfrac12iae^{it/2}$, and its projection to $E_{c(t)}$ is $a'e^{it/2}$. So $s$ is parallel if and only if $a$ is constant. The connection is flat, and the parallel transport once around the circle is $-1$, since $e^{i\pi}=-1$. The bundle $E$ is not trivial. Indeed a
    continuous section $s$ over $S^1$ gives a continuous function $a\colon\mathbb{R}\to\mathbb{R}$ with $s(e^{it})=(e^{it},a(t)e^{it/2})$ and $a(t+2\pi)=-a(t)$, and $a$ has a zero.
@@ -745,14 +752,18 @@ fundamental group of the base to a group of transformations of the fibre, and th
 determined by this homomorphism (no. 3, p. 158 of {cite}`Ehresmann1952`). For vector bundles this
 is the situation of {prf:ref}`thm-flat-connections`(2).
 
-{prf:ref}`def-connection-on-a-vector-bundle`, which uses only the sections, is the one of Lee, who
-mentions the name Koszul connection (p. 89 of {cite}`Lee2018`). Milnor and Stasheff define a
-connection as a map from the sections of a complex vector bundle to the one-forms with values in
-the bundle (Appendix C of {cite}`MilnorStasheff1974`), and so does Husemoller (Chapter 19, Section
-2 of {cite}`Husemoller1994`). Kolář, Michor, and Slovák begin with subspaces of the tangent spaces
-of the total space, as Ehresmann does, and obtain the covariant derivative from them (11.11 and
-11.12, p. 110 of {cite}`KolarMichorSlovak1993`). Do Carmo treats the tangent bundle (Chapter 2 of
-{cite}`DoCarmo1992`).
+Koszul's lectures of 1960 define a derivation law in a module over a commutative algebra by the
+rules in {prf:ref}`def-connection-on-a-vector-bundle`, with the sections of a vector bundle as the
+main case. They contain the curvature, the torsion, both Bianchi identities, and the Levi-Civita
+connection in this algebraic form (Sections 1.2–1.12 of {cite}`Koszul1960`), and they derive the
+rules from a connection on a principal bundle (Section 5.6 of {cite}`Koszul1960`). Lee uses the
+same definition and mentions the name Koszul connection (p. 89 of {cite}`Lee2018`). Milnor and
+Stasheff define a connection as a map from the sections of a complex vector bundle to the
+one-forms with values in the bundle (Appendix C of {cite}`MilnorStasheff1974`), and so does
+Husemoller (Chapter 19, Section 2 of {cite}`Husemoller1994`). Kolář, Michor, and Slovák begin with
+subspaces of the tangent spaces of the total space, as Ehresmann does, and obtain the covariant
+derivative from them (11.11 and 11.12, p. 110 of {cite}`KolarMichorSlovak1993`). Do Carmo treats
+the tangent bundle (Chapter 2 of {cite}`DoCarmo1992`).
 
 % formalisation-note
 
