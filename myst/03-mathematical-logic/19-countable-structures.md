@@ -121,20 +121,27 @@ who had coded graphs into nilpotent groups of class $2$ and prime exponent in 19
 purposes of stability theory {cite:p}`Mekler1981`. They stated the completeness of the class of
 fields for every characteristic (Theorem 10 of {cite}`FriedmanStanley1989`), with a proof in
 characteristic $0$; a note added in proof records that the case of prime characteristic needs
-further arguments, and refers to Shapiro (p. 913 of {cite}`FriedmanStanley1989`)
-{cite:p}`Shapiro1990`. They conjectured that the torsion-free abelian groups are Borel complete
-too, which Paolini and Shelah proved in 2024 {cite:p}`PaoliniShelah2024`.
+further arguments, and refers to Shapiro (p. 913 of {cite}`FriedmanStanley1989`). Shapiro's paper
+of 1990 proves the theorem on composites of algebraically closed fields that is used, in every
+characteristic, and indicates how the construction is changed in characteristic $2$ (Theorem 1.5,
+p. 178, and p. 179 of {cite}`Shapiro1990`). Friedman and Stanley conjectured that the torsion-free
+abelian groups are Borel complete too, which Paolini and Shelah proved in 2024
+{cite:p}`PaoliniShelah2024`.
 
 The jump also goes back to Friedman and Stanley. They compared the classes of well-founded trees
 of bounded rank by a theorem that they called Cantor's theorem for Borel equivalence relations
-(Section 1.2 of {cite}`FriedmanStanley1989`). Their relation on $X^{\mathbb{N}}$ also compares
-how often each class occurs. The jump of {prf:ref}`def-jump`, which does not count, is in a
-paper of Louveau of 1994, with the statement of {prf:ref}`thm-jump-increases` and with another
-jump operator, for which he proves the analogous theorem in a simpler way (pp. 151 and 154 of
+(Section 1.2 of {cite}`FriedmanStanley1989`). Their relation on $X^{\mathbb{N}}$ also compares how
+often each class occurs. The jump of {prf:ref}`def-jump`, which does not count, is in a paper of
+Louveau of 1994, with the statement of {prf:ref}`thm-jump-increases` and with another jump
+operator, for which he proves the analogous theorem in a simpler way (pp. 151 and 154 of
 {cite}`Louveau1994`). The theorem of Friedman and Stanley rests on Friedman's results on Borel
-diagonalisation (p. 901 of {cite}`FriedmanStanley1989`). These belong to the study of statements
-about Borel sets whose proofs need strong set-theoretic axioms {cite:p}`Friedman1981`, as Kanamori
-reports (p. 80 of {cite}`Kanamori2012`). According to Gao, the original proof uses forcing
+diagonalisation (p. 901 of {cite}`FriedmanStanley1989`). Let $E$ be a Borel equivalence relation
+on $\mathbb{R}$, and let a Borel function map sequences of reals to reals, in such a way that the
+class of the value depends only on the set of the classes of the terms. Friedman proved in 1981,
+by Borel determinacy, that for some sequence the value is equivalent to one of the terms
+(Proposition D and Theorem 3.2, p. 235, and Corollary 3.3, p. 239 of {cite}`Friedman1981`). The
+same paper shows that every proof needs uncountably many iterations of the power set operation
+(Corollary 3.4, p. 239 of {cite}`Friedman1981`). According to Gao, the original proof uses forcing
 and Borel determinacy; Gao gives a proof due to Harrington, by Borel determinacy and effective
 descriptive set theory (Section 8.3 of {cite}`Gao2009`).
 

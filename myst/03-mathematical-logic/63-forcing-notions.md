@@ -313,23 +313,28 @@ and 1147 of {cite}`Cohen1963`); such a complete sequence exists because the mode
 (Lemma 4, p. 119 of {cite}`Cohen1966`). In Cohen's book of 1966 the conditions form a set with a
 reflexive and transitive relation, and for one new subset of $\mathbb{N}$ the complete sequences
 are characterised by the dense sets of conditions that belong to the model (pp. 126–128 of
-{cite}`Cohen1966`). Solovay extended forcing to arbitrary partially ordered sets of
-conditions, with dense sets and with Lévy's notion of a generic filter (p. 32 of
-{cite}`Kanamori2010`; p. 361 of {cite}`Shoenfield1971`). The lemma on countably many dense sets is
-older. Rasiowa and Sikorski proved it in 1950 for Boolean algebras: if countably many suprema are
-given in a Boolean algebra, every element other than the unit belongs to a prime ideal that
-preserves all these suprema ((iv), p. 197 of {cite}`RasiowaSikorski1950`). They deduced this from
-a category argument in the space of all prime ideals, and used it for a new proof of Gödel's
-completeness theorem. The statement for dense subsets of an ordered set, proved with a descending
-sequence of conditions, is in Shoenfield's paper of 1971, for the dense sets that belong to a
+{cite}`Cohen1966`). Solovay extended forcing to arbitrary partially ordered sets of conditions (p.
+32 of {cite}`Kanamori2010`; p. 361 of {cite}`Shoenfield1971`). Solovay's paper of 1970 on the
+measurability of all sets of reals, whose main results are of 1964, has the dense sets and the
+generic filters. A footnote says that the original definition of a generic set used complete
+sequences, and that the present one is due to Lévy (pp. 1 and 5 of {cite}`Solovay1970`). Martin
+and Solovay replaced the model by an arbitrary collection of dense sets in the same year (Section
+1.2, p. 148 of {cite}`MartinSolovay1970`). The lemma on countably many dense sets is older.
+Rasiowa and Sikorski proved it in 1950 for Boolean algebras: if countably many suprema are given
+in a Boolean algebra, every element other than the unit belongs to a prime ideal that preserves
+all these suprema ((iv), p. 197 of {cite}`RasiowaSikorski1950`). They deduced this from a category
+argument in the space of all prime ideals, and used it for a new proof of Gödel's completeness
+theorem. The statement for dense subsets of an ordered set, proved with a sequence of stronger and
+stronger conditions, is in the paper of Martin and Solovay for the dense sets in a countable model
+(p. 147 of {cite}`MartinSolovay1970`), in Shoenfield's paper of 1971 for those that belong to a
 countable set (Existence Theorem, p. 360 of {cite}`Shoenfield1971`), and in the books of Kunen and
-Jech (Lemma II.2.6(c) of {cite}`Kunen1980`;
-Lemma 14.4 of {cite}`Jech2003`; Lemma III.3.14 of {cite}`Kunen2011`). Martin's axiom asks for
-generic filters for all families of fewer than $2^{\aleph_0}$ dense sets, in the forcing notions
-without uncountable sets of pairwise incompatible conditions (Definition II.2.5 of
-{cite}`Kunen1980`); Martin formulated it after Solovay and Tennenbaum had proved that the
-existence of a Suslin line cannot be proved in ZFC (Historical Notes to Chapter 16 of
-{cite}`Jech2003`).
+Jech (Lemma II.2.6(c) of {cite}`Kunen1980`; Lemma 14.4 of {cite}`Jech2003`; Lemma III.3.14 of
+{cite}`Kunen2011`). Martin's axiom asks for generic filters for all families of fewer than
+$2^{\aleph_0}$ dense sets, in the forcing notions without uncountable sets of pairwise
+incompatible conditions (Definition II.2.5 of {cite}`Kunen1980`); Solovay and Tennenbaum had
+proved that the existence of a Suslin line cannot be proved in ZFC. Martin observed that their
+construction depends only on general properties of the extensions, and suggested the axiom, as
+Rowbottom did independently (pp. 144–145 of {cite}`MartinSolovay1970`).
 
 The text follows Kunen's book of 2011 for the definitions (Definitions III.3.1, III.3.3, III.3.6,
 III.3.8, III.3.10, and III.3.65 of {cite}`Kunen2011`). There a forcing notion is called a forcing

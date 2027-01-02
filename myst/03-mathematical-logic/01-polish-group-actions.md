@@ -158,27 +158,29 @@ to Borel actions in 1977: an argument of Mackey with Haar measure, carried out w
 instead, gives {prf:ref}`thm-miller` {cite:p}`Miller1977`.
 
 Glimm proved in 1961 that several conditions of regularity on the orbits and on the orbit space of
-a second countable locally compact transformation group are equivalent
-({cite}`Glimm1961Transformation`; see p. 38 of {cite}`Effros1965`). In 1965 Effros carried many of
-these results over to Polish groups acting on Polish spaces, again with category in the place of
-local compactness, and applied them to the representations of C*-algebras {cite:p}`Effros1965`.
-{prf:ref}`thm-effros` comes from that paper; the criterion for a Hausdorff orbit space is
-Proposition 2.2.5 of {cite}`BeckerKechris1996`. Vaught's paper of 1974 on invariant sets treats
-the isomorphism relation on countable structures as the orbit equivalence relation of the group
-$S_\infty$, acting as in {prf:ref}`def-logic-action` {cite:p}`Vaught1974`. For the continuity of
-separately continuous operations, as in {prf:ref}`thm-separate-continuity`, compare Montgomery's
-theorem of 1936 on the multiplication of a group with a complete metric (Theorem 1, p. 879 of
+a second countable locally compact transformation group are equivalent (Theorem 1, p. 124 of
+{cite}`Glimm1961Transformation`). In 1965 Effros carried many of these results over to Polish
+groups acting on Polish spaces, again with category in the place of local compactness, and applied
+them to the representations of C*-algebras {cite:p}`Effros1965`. {prf:ref}`thm-effros` comes from
+that paper, but for the class of $E^X_G$, which Effros treated in 1981 (p. 222 of
+{cite}`Effros1981`); the criterion for a Hausdorff orbit space is Proposition 2.2.5 of
+{cite}`BeckerKechris1996`. Vaught's paper of 1974 on invariant sets treats the isomorphism
+relation on countable structures as the orbit equivalence relation of the group $S_\infty$, acting
+as in {prf:ref}`def-logic-action` {cite:p}`Vaught1974`. For the continuity of separately
+continuous operations, as in {prf:ref}`thm-separate-continuity`, compare Montgomery's theorem of
+1936 on the multiplication of a group with a complete metric (Theorem 1, p. 879 of
 {cite}`Montgomery1936`).
 
-Miller (pp. 169–170 of {cite}`Miller1977`) and, for locally compact groups, Ramsay
-({cite}`Ramsay1985`; see p. ix of {cite}`BeckerKechris1996`) raised the question whether a Borel
-action becomes continuous after a change of the topology. This had been
-known for countable groups, and Wagh proved it for the real line in 1988 {cite:p}`Wagh1988`. Becker
-and Kechris proved {prf:ref}`thm-topological-realisation` for all Polish groups, together with the
-existence of universal actions ({prf:ref}`thm-universal-g-space`); they sketched the proofs of both
-in 1993 (pp. 338–339 of {cite}`BeckerKechris1993`) and gave them in full in their book
-{cite:p}`BeckerKechris1996`. The logic action is their example of a universal action of $S_\infty$:
-first for a language with a relation symbol of each arity (Corollary 2.2 of
+Miller raised the question whether a Borel action becomes continuous after a change of the topology
+(pp. 169–170 of {cite}`Miller1977`). Ramsay asked in 1985 whether an invariant Borel set in a
+compact metric space, on which a locally compact group acts continuously, has a Polish topology for
+which the action is still continuous, and noted that this was known for discrete groups (p. 340 of
+{cite}`Ramsay1985`). Wagh gave a positive answer for the Borel actions of the real line in 1988
+{cite:p}`Wagh1988`. Becker and Kechris proved {prf:ref}`thm-topological-realisation` for all Polish
+groups, together with the existence of universal actions ({prf:ref}`thm-universal-g-space`); they
+sketched the proofs of both in 1993 (pp. 338–339 of {cite}`BeckerKechris1993`) and gave them in
+full in their book {cite:p}`BeckerKechris1996`. The logic action is their example of a universal
+action of $S_\infty$: first for a language with a relation symbol of each arity (Corollary 2.2 of
 {cite}`BeckerKechris1993`), then for all languages with unbounded arities, as in
 {prf:ref}`thm-logic-action-universal`, by an argument that they credit to Dougherty (p. 31 of
 {cite}`BeckerKechris1996`). Hjorth constructed in 1999 a Polish $G$-space that is universal for

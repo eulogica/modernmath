@@ -129,16 +129,19 @@ and $(\mathrm{id}(2^{\mathbb{N}}),E_0)$.
 
 % history
 
-The two dichotomies come from different fields. The one on $E_0$ began with Glimm, who treated
-in 1961 the actions of second countable locally compact groups, after work on the type I problem
-for C*-algebras {cite:p}`Glimm1961Transformation`. Effros extended the results to continuous
-actions of Polish groups, in 1965 under a condition on the action by which every orbit is
-$F_\sigma$ (Theorem 2.6 and Lemma 2.7, p. 42 of {cite}`Effros1965`), and in a later paper
-{cite:p}`Effros1981`. Harrington, Kechris, and Louveau describe these results, with the
-condition that the orbit equivalence relation is $F_\sigma$ (p. 906 of {cite}`HKL1990`). The
-statements of Glimm and Effros are in terms of ergodic measures, of selectors, and of the
-topology of the orbits. The embedding of $E_0$, as in {prf:ref}`cor-effros-dichotomy`, is
-present in their proofs and was made explicit afterwards (p. 906 of {cite}`HKL1990`).
+The two dichotomies come from different fields. The one on $E_0$ began with Glimm, who treated in
+1961 the actions of second countable locally compact groups, after work on the type I problem for
+C*-algebras. The introduction calls the group of the sequences of zeros and ones with finitely
+many nonzero terms, acting on all sequences by addition modulo $2$, a prototype of the actions
+that the theorem excludes (Theorem 1, p. 124 of {cite}`Glimm1961Transformation`). Effros extended
+the results to continuous actions of Polish groups, in 1965 under a condition on the action by
+which every orbit is $F_\sigma$ (Theorem 2.6 and Lemma 2.7, p. 42 of {cite}`Effros1965`), and in
+1981 under the condition that the orbit equivalence relation is $F_\sigma$ (Theorem, p. 220 of
+{cite}`Effros1981`). This is always so for a second countable locally compact group (p. 223 of
+{cite}`Effros1981`). The statements of Glimm and Effros are in terms of ergodic measures, of
+selectors, and of the topology of the orbits. The embedding of $E_0$, as in
+{prf:ref}`cor-effros-dichotomy`, is present in their proofs and was made explicit afterwards (p.
+906 of {cite}`HKL1990`).
 
 The other dichotomy comes from set theory. Friedman asked whether a Borel equivalence relation can
 have uncountably many classes but no perfect set of inequivalent points, and Silver proved

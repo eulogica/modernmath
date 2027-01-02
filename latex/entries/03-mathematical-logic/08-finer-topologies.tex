@@ -13,12 +13,16 @@ characterisation of Polish spaces by the strong Choquet game is the common tool.
 
 \begin{definition}[Strong Choquet spaces]\label{def:strong-choquet}
 \uses{def:games}
-\earliest{\cite[\S2, pp.~909--910]{HKL1990}, where Proposition~2.1(i) proves that strong Choquet
-  spaces are Baire spaces}
-\origin{\cite[Definition~4.1.1, p.~97]{Gao2009}; \cite[Definition~8.14, pp.~44--45]{Kechris1995} for
+\earliest{\cite[\S7.11, pp.~115--117, and the appendix, first page]{Choquet1969}, in the appendix for a
+  player who knows all previous moves, as here}
+\origin{\cite[\S2, pp.~909--910]{HKL1990}, where Proposition~2.1(i) proves that strong Choquet
+  spaces are Baire spaces; \cite[Definition~4.1.1, p.~97]{Gao2009}; \cite[Definition~8.14, pp.~44--45]{Kechris1995} for
   nonempty spaces}
 \source{\cite[Exercises~4.1.2 and~4.1.3, p.~101]{Gao2009} and \cite[Exercise~8.16, p.~45]{Kechris1995}
   for the completely metrizable and the locally compact Hausdorff spaces}
+\othername{\cite[pp.~116--117]{Choquet1969}: \emph{strongly $\alpha$-favorable}, where $\alpha$ is the second
+  player, whose answer depends only on the last move; the appendix adds \emph{for a player with perfect
+  information}}
 Let $X$ be a topological space. In the \emph{strong Choquet game}
 $G_X$, players I and II alternate: I plays a point $x_i$ and an open set $U_i$,
 and II answers with an open set $V_i$, subject to $x_i\in V_i\subseteq U_i$ and
@@ -33,6 +37,8 @@ spaces are Baire spaces.
 
 \begin{theorem}[Choquet's theorem]\label{thm:choquet}
 \uses{def:strong-choquet, def:polish-space}
+\earliest{\cite[Theorem~8.7, pp.~136--139, and the appendix]{Choquet1969} for the second claim, and for the
+  first one in metrizable spaces; second countable $T_3$ spaces are metrizable by Urysohn's theorem}
 \origin{\cite[Theorems~4.1.3 and~4.1.4, pp.~99--100]{Gao2009} and \cite[Theorems~8.17(ii) and~8.18,
   pp.~45--47]{Kechris1995}; that Polish spaces are strong Choquet is an exercise in both books}
 A topological space is Polish if and only if it is second countable, $T_3$, and
@@ -246,14 +252,18 @@ set-theoretic argument with topologies used here is that of the book of
 Kechris \cite[Section~13]{Kechris1995}.
 
 The strong Choquet game is one of the games that Choquet introduced in connection with Baire category
-\cite[p.~909]{HKL1990}. Theorem~\ref{thm:choquet} is credited to him in the books of Kechris
-\cite[Theorem~8.18]{Kechris1995} and of Gao \cite[Theorem~4.1.4]{Gao2009}. Becker and Kechris call his
-criterion unpublished \cite[p.~339]{BeckerKechris1993}; the lectures on analysis that he published in 1969
-\cite{Choquet1969} contain similar results, with another notion of strategy \cite[p.~60]{BeckerKechris1996}.
-The game is a relative of the older game of Banach and Mazur, which characterises the meagre sets
-\cite[Theorem~8.33, p.~51]{Kechris1995}. The two halves of Theorem~\ref{thm:analytic-choquet-topology}, on
-topologies in which analytic sets are open, are in the book of Kechris, who credits the second half to
-Becker \cite[Theorem~25.18 and Exercise~25.19]{Kechris1995}.
+\cite[p.~909]{HKL1990}. Theorem~\ref{thm:choquet} is credited to Choquet in the books of Kechris
+\cite[Theorem~8.18]{Kechris1995} and of Gao \cite[Theorem~4.1.4]{Gao2009}. Becker and Kechris call the
+criterion unpublished \cite[p.~339]{BeckerKechris1993}, and say that the lectures on analysis that Choquet
+published in 1969 contain similar results with another notion of strategy \cite[p.~60]{BeckerKechris1996}.
+Indeed Choquet proves there, for strategies that depend only on the last move of the opponent, that a subset
+of a complete metric space is strong Choquet if and only if it is $G_\delta$, and if and only if it is
+completely metrizable \cite[Theorem~8.7, pp.~136--139]{Choquet1969}. But an appendix of the same volume
+proves it for strategies that depend on all previous moves as well, so that the two notions agree for metric
+spaces \cite[appendix on Theorem~8.7]{Choquet1969}. The game is a relative of the older game of Banach and
+Mazur, which characterises the meagre sets \cite[Theorem~8.33, p.~51]{Kechris1995}. The two halves of
+Theorem~\ref{thm:analytic-choquet-topology}, on topologies in which analytic sets are open, are in the book
+of Kechris, who credits the second half to Becker \cite[Theorem~25.18 and Exercise~25.19]{Kechris1995}.
 
 In the presence of an action the new topology must respect the group. This was known for countable groups
 \cite[p.~55]{BeckerKechris1996}. Sami proved it for the continuous actions of $S_\infty$ and of its closed

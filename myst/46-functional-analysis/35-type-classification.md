@@ -165,13 +165,16 @@ the natural limit of the matrix algebras. The paper gives examples of all types 
 Whether factors of type III exist was left open, and von Neumann settled it in 1940
 {cite:p}`vonNeumann1940Rings`.
 
-For algebras that are not factors, von Neumann's reduction theory, published in 1949, writes an
-algebra on a separable space as a direct integral of factors ({cite}`vonNeumann1949`; see p. 460
-of {cite}`Kaplansky1952`). Dixmier worked without this theory and without separability. The paper of 1949 on rings of finite class
-introduces the abelian projections, under the name of irreducible subspaces
-({cite}`Dixmier1949`; 5.5.14 of {cite}`Pedersen2018`). Kaplansky defined the types I, II, and III
-by abelian and finite projections in 1951, and proved that every AW*-algebra is a direct sum of
-algebras of the three types (Theorem 4.6 of {cite}`Kaplansky1951Projections`).
+For algebras that are not factors, von Neumann's reduction theory, which was written in 1937 and
+1938 and published in 1949, writes an algebra on a separable space as a direct integral of factors
+(p. 401, and Theorem VII, p. 460 of {cite}`vonNeumann1949`). The indices of the factors of type
+I$_n$ form a measurable set, and so do those of the factors of type II$_1$; whether the types
+II$_\infty$ and III can be separated in the same way was left open (Theorem IX, pp. 470–471 of
+{cite}`vonNeumann1949`). Dixmier worked without this theory and without separability. The paper of
+1949 on rings of finite class introduces the abelian projections, under the name of irreducible
+subspaces ({cite}`Dixmier1949`; 5.5.14 of {cite}`Pedersen2018`). Kaplansky defined the types I,
+II, and III by abelian and finite projections in 1951, and proved that every AW*-algebra is a
+direct sum of algebras of the three types (Theorem 4.6 of {cite}`Kaplansky1951Projections`).
 
 {prf:ref}`prop-factor-ideals` was proved for factors on a separable Hilbert space by Gelfand and
 Neumark in 1943 {cite:p}`GelfandNeumark1943`. The case of $B(H)$ is due to Calkin

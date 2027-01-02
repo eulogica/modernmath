@@ -194,16 +194,20 @@ of another one, in which a given Borel set becomes clopen (Théorème 2, p. 217 
 of Kechris (Section 13 of {cite}`Kechris1995`).
 
 The strong Choquet game is one of the games that Choquet introduced in connection with Baire
-category (p. 909 of {cite}`HKL1990`). {prf:ref}`thm-choquet` is credited to him in the books of
-Kechris (Theorem 8.18 of {cite}`Kechris1995`) and of Gao (Theorem 4.1.4 of {cite}`Gao2009`).
-Becker and Kechris call his criterion unpublished (p. 339 of {cite}`BeckerKechris1993`); the
-lectures on analysis that he published in 1969 {cite:p}`Choquet1969` contain similar results, with
-another notion of strategy (p. 60 of {cite}`BeckerKechris1996`). The game is a relative of the
+category (p. 909 of {cite}`HKL1990`). {prf:ref}`thm-choquet` is credited to Choquet in the books
+of Kechris (Theorem 8.18 of {cite}`Kechris1995`) and of Gao (Theorem 4.1.4 of {cite}`Gao2009`).
+Becker and Kechris call the criterion unpublished (p. 339 of {cite}`BeckerKechris1993`), and say
+that the lectures on analysis that Choquet published in 1969 contain similar results with another
+notion of strategy (p. 60 of {cite}`BeckerKechris1996`). Indeed Choquet proves there, for
+strategies that depend only on the last move of the opponent, that a subset of a complete metric
+space is strong Choquet if and only if it is $G_\delta$, and if and only if it is completely
+metrizable (Theorem 8.7, pp. 136–139 of {cite}`Choquet1969`). But an appendix of the same volume
+proves it for strategies that depend on all previous moves as well, so that the two notions agree
+for metric spaces (appendix on Theorem 8.7 of {cite}`Choquet1969`). The game is a relative of the
 older game of Banach and Mazur, which characterises the meagre sets (Theorem 8.33, p. 51 of
-{cite}`Kechris1995`). The two halves of
-{prf:ref}`thm-analytic-choquet-topology`, on topologies in which analytic sets are open, are in
-the book of Kechris, who credits the second half to Becker (Theorem 25.18 and Exercise 25.19 of
-{cite}`Kechris1995`).
+{cite}`Kechris1995`). The two halves of {prf:ref}`thm-analytic-choquet-topology`, on topologies
+in which analytic sets are open, are in the book of Kechris, who credits the second half to
+Becker (Theorem 25.18 and Exercise 25.19 of {cite}`Kechris1995`).
 
 In the presence of an action the new topology must respect the group. This was known for
 countable groups (p. 55 of {cite}`BeckerKechris1996`). Sami proved it for the continuous actions

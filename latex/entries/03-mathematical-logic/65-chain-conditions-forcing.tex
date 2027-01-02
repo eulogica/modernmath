@@ -37,7 +37,7 @@ Definition~\ref{def:forcing-notion}; the stronger conditions are the smaller one
 \earliest{\cite[Lemma~2, p.~131]{Cohen1966} for item (1), as a set of mutually incompatible
   conditions}
 \earliest{\cite[pp.~174 and~180]{KunenTall1979} for items (2) and (3), for partially ordered sets}
-\origin{\cite[\S4.1, p.~465]{Grigorieff1975} and \cite[Definition~II.2.2, p.~53]{Kunen1980} for item
+\origin{\cite[p.~149]{MartinSolovay1970} and \cite[Definition~II.2.2, p.~53]{Kunen1980} for item
   (1); \cite[Definitions~III.3.3, III.3.23, and~III.3.56, pp.~172, 178, and~185]{Kunen2011}}
 \othername{\cite[pp.~174 and~180]{KunenTall1979}: an \emph{incompatible} set for (1), a
   \emph{compatible} set for (2), and a \emph{finitely compatible} set for (3)}
@@ -99,13 +99,13 @@ Proposition~\ref{prop:forcing-dense-embeddings}(2).
 
 \begin{definition}[Countable chain condition, Knaster property, $\sigma$-linked, $\sigma$-centred]\label{def:forcing-chain-conditions}
 \uses{def:linked-centred, def:cardinality}
-\earliest{\cite[p.~371]{Shoenfield1971} for item (1), as a case of the condition that every set of
-  pairwise incompatible conditions has fewer than $\mathfrak{m}$ elements}
+\earliest{\cite[p.~149]{MartinSolovay1970} for item (1), for partially ordered sets}
 \earliest{\cite[pp.~174 and~180]{KunenTall1979} for items (2) and (4), for partially ordered sets}
 \origin{\cite[Definition~II.2.3, p.~53]{Kunen1980} for item (1); \cite[Definition~14.33, p.~220, and
   Definition~15.13, p.~231]{Jech2003} for items (1) and (2); \cite[Definitions~III.3.3, III.3.23,
   and~V.4.8, pp.~172, 178, and~338, and p.~185]{Kunen2011}}
-\othername{\cite[11A, p.~1]{Fremlin1984}: \emph{Knaster's condition} for (2)}
+\othername{\cite[p.~149]{MartinSolovay1970} and \cite[p.~237]{SolovayTennenbaum1971}: \emph{countable
+  antichain condition} for (1); \cite[11A, p.~1]{Fremlin1984}: \emph{Knaster's condition} for (2)}
 \othermeaning{\cite[pp.~128 and~130]{Marczewski1947}: property ($k$) of a class of sets and property
   (K) of a topological space, with sets that intersect in the place of compatible conditions;
   \cite[pp.~266--267]{Halbeisen2012}: $P$ is $\sigma$-\emph{centred} if it is the union of countably
@@ -255,7 +255,8 @@ The converses of parts (1) and~(3) of Theorem~\ref{thm:chain-condition-hierarchy
 
 \begin{theorem}[Chain conditions and dense embeddings]\label{thm:chain-conditions-dense-embeddings}
 \uses{def:forcing-chain-conditions, def:forcing-dense-embedding}
-\otherhypotheses{\cite[proof of Theorem~II.3.2, p.~64]{Kunen1980} and \cite[proof of
+\otherhypotheses{\cite[Lemma~7.8, p.~237]{SolovayTennenbaum1971} for item (3), for the countable chain
+  condition and the map to the Boolean completion; \cite[proof of Theorem~II.3.2, p.~64]{Kunen1980} and \cite[proof of
   Theorem~III.4.7, p.~199]{Kunen2011} for item (2), for the countable chain condition and the map to
   the Boolean completion}
 \source{see also \cite[Lemma~III.3.50, p.~184]{Kunen2011}}
@@ -298,19 +299,25 @@ Proposition~\ref{prop:forcing-dense-embeddings}(1).
 \history
 
 Marczewski compared in 1947 two properties of a family of sets: that every subfamily of pairwise disjoint
-sets is countable, and that every uncountable subfamily contains an uncountable subfamily of sets any two
-of which intersect. The second implies the first, and Marczewski credits Knaster with drawing attention to
-it in set theory and topology \cite[p.~128]{Marczewski1947}. The paper also has the form for families with
+sets is countable, and that every uncountable subfamily contains an uncountable subfamily of sets any two of
+which intersect. The second implies the first, and Marczewski credits Knaster with drawing attention to it
+in set theory and topology \cite[p.~128]{Marczewski1947}. The paper also has the form for families with
 repetitions, and shows that the measurable sets of positive measure have the second property \cite[(ii)
 and~(iii), pp.~128--129]{Marczewski1947}. For the nonempty open sets of a topological space, ordered by
 inclusion, these are the countable chain condition of Definition~\ref{def:topological-chain-condition} and
-the Knaster property. The relation between chain conditions and the preservation of cardinals in forcing
-is basically due to Cohen \cite[Historical Notes to Chapter~15]{Jech2003}. His book of 1966 shows that the
+the Knaster property. The relation between chain conditions and the preservation of cardinals in forcing is
+basically due to Cohen \cite[Historical Notes to Chapter~15]{Jech2003}. His book of 1966 shows that the
 forcing notion of the finite partial functions that gives many new subsets of $\mathbb{N}$ has only
 countable sets of pairwise incompatible conditions, and derives from this that the cardinals are preserved
-\cite[Lemma~2, p.~131, and Theorem~2, p.~132]{Cohen1966}. Kunen and Tall state the countable chain
-condition, the Knaster property, and the property of being $\sigma$-centred for partially ordered sets,
-beside the corresponding properties of topological spaces \cite[pp.~174 and~180]{KunenTall1979}.
+\cite[Lemma~2, p.~131, and Theorem~2, p.~132]{Cohen1966}. Solovay and Tennenbaum use the countable chain
+condition for complete Boolean algebras. They prove that it is preserved in transfinite iterations, and that
+a partially ordered set has the corresponding property if and only if its Boolean completion satisfies the
+condition \cite[Theorem~6.3, p.~228, and Lemma~7.8, p.~237]{SolovayTennenbaum1971}. Martin and Solovay state
+it in 1970 for partially ordered sets, as the countable antichain condition; it is the hypothesis of the
+axiom that they study, which is now called Martin's axiom \cite[p.~149]{MartinSolovay1970}. Kunen and Tall
+state the countable chain condition, the Knaster property, and the property of being $\sigma$-centred for
+partially ordered sets, beside the corresponding properties of topological spaces \cite[pp.~174
+and~180]{KunenTall1979}.
 
 It is not decided by the axioms of set theory whether the countable chain condition implies the Knaster
 property. Martin's axiom for $\aleph_1$ dense sets implies that it does

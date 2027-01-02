@@ -109,17 +109,20 @@ $p_k$ extends their union.
 
 \begin{definition}[Dense set, lower set]\label{def:dense-set-conditions}
 \uses{def:forcing-notion}
-\earliest{\cite[pp.~360 and~372]{Shoenfield1971} for dense sets and for lower sets}
+\earliest{\cite[pp.~146--147]{MartinSolovay1970} for dense sets and for dense lower sets, with the
+  larger conditions as the stronger ones}
+\earliest{\cite[p.~372]{Shoenfield1971} for lower sets}
 \origin{\cite[Definition~II.2.4, p.~53]{Kunen1980} for dense sets; \cite[pp.~201--202]{Jech2003} for
   dense sets and open dense sets; \cite[Definitions~III.3.8, III.3.53, and~III.3.54, pp.~174
   and~185]{Kunen2011} for dense sets, lower sets, and the downward closure}
-\othername{\cite[p.~372]{Shoenfield1971}: \emph{section} for a lower set;
+\othername{\cite[p.~146]{MartinSolovay1970}: \emph{dense open} for a dense lower set;
+  \cite[p.~372]{Shoenfield1971}: \emph{section} for a lower set;
   \cite[pp.~452--453]{Grigorieff1975} and \cite[Definition~III.3.53, p.~185]{Kunen2011}: \emph{open}
   for a lower set; \cite[Definition~III.3.54, p.~185]{Kunen2011}: \emph{open hull} for the downward
   closure; \cite[11A, p.~1]{Fremlin1984}: \emph{coinitial} for a dense set, and \emph{cofinal} for
   the opposite order}
-\othermeaning{\cite[pp.~126--127]{Cohen1966}: a \emph{dense} set also contains every
-  condition that is stronger than one of its elements}
+\othermeaning{\cite[pp.~126--127]{Cohen1966} and \cite[\S1.2, p.~5]{Solovay1970}: a \emph{dense} set
+  also contains every condition that is stronger than one of its elements}
 Let $P$ be a forcing notion. A set $D\subseteq P$ is \emph{dense} if for every $p\in P$ there is
 $d\in D$ with $d\leq p$. A set $D\subseteq P$ is a \emph{lower set} if $q\in D$ whenever $p\in D$ and
 $q\leq p$, and an \emph{upper set} if $q\in D$ whenever $p\in D$ and $p\leq q$. For $A\subseteq P$,
@@ -188,10 +191,12 @@ belongs to the set in (3).
 
 \begin{definition}[Filter, generic filter]\label{def:generic-filter}
 \uses{def:dense-set-conditions}
-\earliest{\cite[p.~360]{Shoenfield1971}, for a partially ordered set with a greatest element, and
-  for the dense sets that belong to a given set}
-\origin{\cite[Definition~14.1, p.~202]{Jech2003}; \cite[Definition~III.3.10, p.~174]{Kunen2011} for
-  filters; \cite[p.~264]{Halbeisen2012} for a set of dense lower sets}
+\earliest{\cite[\S1.3, p.~5]{Solovay1970}, for a partially ordered set, and for the dense lower sets
+  that belong to a transitive model of set theory}
+\origin{\cite[\S1.2, p.~148]{MartinSolovay1970} for a collection of dense lower sets;
+  \cite[p.~360]{Shoenfield1971}, for the dense sets that belong to a given set;
+  \cite[Definition~14.1, p.~202]{Jech2003}; \cite[Definition~III.3.10, p.~174]{Kunen2011} for
+  filters}
 \othermeaning{\cite[p.~174]{KunenTall1979} and \cite[Definition~II.2.4, p.~53]{Kunen1980}: the empty
   set is not excluded}
 A \emph{filter} on a forcing notion $P$ is a nonempty upper set $G\subseteq P$ such that for all
@@ -237,12 +242,14 @@ Proposition~\ref{prop:dense-sets-conditions}(2).
 
 \begin{theorem}[Rasiowa--Sikorski lemma]\label{thm:rasiowa-sikorski}
 \uses{def:generic-filter}
-\earliest{\cite[Existence Theorem, p.~360]{Shoenfield1971}, for a partially ordered set with a
-  greatest element, which the proof does not need, and for the dense sets that belong to a countable
-  set}
-\origin{\cite[Lemma~II.2.6(c), pp.~54--55]{Kunen1980}, stated for the countable chain condition,
+\earliest{\cite[p.~147]{MartinSolovay1970}, for a partially ordered set, and for the dense lower sets
+  that belong to a countable model; the proof uses only that they are countably many, and a dense set
+  can be replaced by its downward closure}
+\origin{\cite[Existence Theorem, p.~360]{Shoenfield1971}, for the dense sets that belong to a
+  countable set; \cite[Lemma~II.2.6(c), pp.~54--55]{Kunen1980}, stated for the countable chain condition,
   which the proof does not use; \cite[Lemma~14.4, p.~203]{Jech2003}; \cite[Lemma~III.3.14,
-  p.~175]{Kunen2011}; \cite[Proposition~13.1, p.~264]{Halbeisen2012} for dense lower sets}
+  p.~175]{Kunen2011}}
+\source{see also \cite[Proposition~13.1, p.~264]{Halbeisen2012}, for dense lower sets}
 \othername{\cite[Lemma~III.3.14, p.~175]{Kunen2011}: \emph{Generic Filter Existence Lemma}}
 \otherhypotheses{\cite[(iv), p.~197]{RasiowaSikorski1950} for a Boolean algebra, a prime ideal, and
   countably many suprema that it preserves; \cite[Lemma~4, p.~119]{Cohen1966} for the finite sets of
@@ -296,8 +303,10 @@ $\mathcal{H}$, and $f$ would not belong to it.
 \uses{def:generic-filter, def:finite-partial-functions}
 \origin{\cite[Lemma~III.3.20, p.~177]{Kunen2011}, without the case of $\operatorname{Fn}(I,J)$,
   where two values at a new argument give incompatible conditions}
-\otherhypotheses{\cite[Lemma~VII.2.4, p.~187]{Kunen1980} for a filter that belongs to a transitive
-  model of set theory, and for the dense sets in the model}
+\otherhypotheses{\cite[pp.~148--150]{MartinSolovay1970} for $\operatorname{Fn}(\omega,\omega_1)$ and
+  $\operatorname{Fn}(\omega,\{0,1\})$: no filter meets the dense sets of the conditions that take a
+  given value, or that differ from a given function; \cite[Lemma~VII.2.4, p.~187]{Kunen1980} for
+  a filter that belongs to a transitive model of set theory, and for the dense sets in the model}
 Let $P$ be a forcing notion in which every condition has two incompatible strengthenings. For every
 filter $G$ on $P$, the set $P\setminus G$ is a dense lower set. So no filter on $P$ meets every dense
 subset of $P$. This applies to $\operatorname{Fn}(I,J)$ if $I$ is infinite and $J$ has at least two
@@ -367,30 +376,33 @@ and $i(r)\leq i(s)\leq q$.
 
 \history
 
-Cohen introduced forcing in 1963 to prove that the continuum hypothesis does not follow from the
-axioms of set theory \cite{Cohen1963}, \cite[Historical Notes to Chapter~14]{Jech2003}. His
-conditions are finite sets of statements about the sets to be constructed, and these sets are
-obtained from a sequence of conditions that decides every statement \cite[Definitions~5 and~8,
-pp.~1145 and~1147]{Cohen1963}; such a complete sequence exists because the model is countable
-\cite[Lemma~4, p.~119]{Cohen1966}. In Cohen's book of 1966 the conditions form a set with a
-reflexive and transitive relation, and for one new subset of $\mathbb{N}$ the complete sequences are
-characterised by the dense sets of conditions that belong to the model
-\cite[pp.~126--128]{Cohen1966}. Solovay extended forcing to
-arbitrary partially ordered sets of conditions, with dense sets and with L\'evy's notion of a generic
-filter \cite[p.~32]{Kanamori2010}, \cite[p.~361]{Shoenfield1971}. The lemma on countably many dense
-sets is older. Rasiowa and Sikorski proved it in 1950 for Boolean algebras: if countably many
-suprema are given in a Boolean algebra, every element other than the unit belongs to a prime ideal
-that preserves all these suprema \cite[(iv), p.~197]{RasiowaSikorski1950}. They deduced this from a
-category argument in the space of all prime ideals, and used it for a new proof of G\"odel's
-completeness theorem. The statement for dense subsets of an ordered set, proved with a descending
-sequence of conditions, is in Shoenfield's paper of 1971, for the dense sets that belong to a
-countable set \cite[Existence Theorem, p.~360]{Shoenfield1971}, and in the books of Kunen and Jech
-\cite[Lemma~II.2.6(c)]{Kunen1980},
-\cite[Lemma~14.4]{Jech2003}, \cite[Lemma~III.3.14]{Kunen2011}. Martin's axiom asks for generic
-filters for all families of fewer than $2^{\aleph_0}$ dense sets, in the forcing notions without
-uncountable sets of pairwise incompatible conditions \cite[Definition~II.2.5]{Kunen1980}; Martin
-formulated it after Solovay and Tennenbaum had proved that the existence of a Suslin line cannot be
-proved in ZFC \cite[Historical Notes to Chapter~16]{Jech2003}.
+Cohen introduced forcing in 1963 to prove that the continuum hypothesis does not follow from the axioms of
+set theory \cite{Cohen1963}, \cite[Historical Notes to Chapter~14]{Jech2003}. His conditions are finite sets
+of statements about the sets to be constructed, and these sets are obtained from a sequence of conditions
+that decides every statement \cite[Definitions~5 and~8, pp.~1145 and~1147]{Cohen1963}; such a complete
+sequence exists because the model is countable \cite[Lemma~4, p.~119]{Cohen1966}. In Cohen's book of 1966
+the conditions form a set with a reflexive and transitive relation, and for one new subset of $\mathbb{N}$
+the complete sequences are characterised by the dense sets of conditions that belong to the model
+\cite[pp.~126--128]{Cohen1966}. Solovay extended forcing to arbitrary partially ordered sets of conditions
+(\cite[p.~32]{Kanamori2010}; \cite[p.~361]{Shoenfield1971}). Solovay's paper of 1970 on the measurability of
+all sets of reals, whose main results are of 1964, has the dense sets and the generic filters. A footnote
+says that the original definition of a generic set used complete sequences, and that the present one is due
+to L\'evy \cite[pp.~1 and~5]{Solovay1970}. Martin and Solovay replaced the model by an arbitrary collection
+of dense sets in the same year \cite[Section~1.2, p.~148]{MartinSolovay1970}. The lemma on countably many
+dense sets is older. Rasiowa and Sikorski proved it in 1950 for Boolean algebras: if countably many suprema
+are given in a Boolean algebra, every element other than the unit belongs to a prime ideal that preserves
+all these suprema \cite[(iv), p.~197]{RasiowaSikorski1950}. They deduced this from a category argument in
+the space of all prime ideals, and used it for a new proof of G\"odel's completeness theorem. The statement
+for dense subsets of an ordered set, proved with a sequence of stronger and stronger conditions, is in the
+paper of Martin and Solovay for the dense sets in a countable model \cite[p.~147]{MartinSolovay1970}, in
+Shoenfield's paper of 1971 for those that belong to a countable set \cite[Existence Theorem,
+p.~360]{Shoenfield1971}, and in the books of Kunen and Jech \cite[Lemma~II.2.6(c)]{Kunen1980},
+\cite[Lemma~14.4]{Jech2003}, \cite[Lemma~III.3.14]{Kunen2011}. Martin's axiom asks for generic filters for
+all families of fewer than $2^{\aleph_0}$ dense sets, in the forcing notions without uncountable sets of
+pairwise incompatible conditions \cite[Definition~II.2.5]{Kunen1980}; Solovay and Tennenbaum had proved that
+the existence of a Suslin line cannot be proved in ZFC. Martin observed that their construction depends only
+on general properties of the extensions, and suggested the axiom, as Rowbottom did independently
+\cite[pp.~144--145]{MartinSolovay1970}.
 
 The text follows Kunen's book of 2011 for the definitions \cite[Definitions~III.3.1, III.3.3, III.3.6,
 III.3.8, III.3.10, and~III.3.65]{Kunen2011}. There a forcing notion is called a forcing poset, and it
