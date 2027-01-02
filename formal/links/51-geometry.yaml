@@ -2477,3 +2477,46 @@ prop:cross-ratio-permutations:
       and (2) and the value λ/(λ−1) of item (3). The number of the orders that belong to
       each value, and the cases in item (4) in which values are equal, are not there.
     checked: 2027-01-02
+
+def:dual-projective-space:
+  - decl: [TauCeti.Hyperplane, TauCeti.Hyperplane.submodule, TauCeti.Hyperplane.mem_submodule_mk]
+    match: partial
+    source: tauceti
+    note: >-
+      Hyperplane is the projective space of the row vectors a in ι → K, and submodule is the
+      subspace of the x with a ⬝ᵥ x = 0. So this is the map from [φ] to the hyperplane in
+      coordinates, for V = ι → K with ι finite. The subspaces S⁰ for other projective subspaces are not there.
+    checked: 2027-01-02
+
+thm:projective-duality:
+  - decl:
+      - Subspace.orderIsoFiniteDimensional
+      - Subspace.finrank_add_finrank_dualAnnihilator_eq
+      - Subspace.dualAnnihilator_inf_eq
+      - Submodule.dualAnnihilator_sup_eq
+      - Subspace.dualAnnihilator_dualAnnihilator_eq_map
+    match: partial
+    note: >-
+      These are the statements on linear subspaces behind items (2) and (4): the bijection
+      that reverses inclusions, the sum of the dimensions, the annihilators of sums and intersections, and the
+      double annihilator. The translation to projective subspaces, and items (1) and (3), are not
+      stated.
+    checked: 2027-01-02
+  - decl: [TauCeti.Hyperplane.submodule_injective, TauCeti.Hyperplane.finrank_submodule_add_one]
+    match: partial
+    source: tauceti
+    note: >-
+      For V = ι → K with ι finite: different points of the dual space give different subspaces, and these
+      have codimension one. This is a part of item (1). That every hyperplane arises in this way is not stated.
+    checked: 2027-01-02
+
+prop:dual-projective-maps:
+  - decl:
+      - TauCeti.Hyperplane.smul_mk
+      - TauCeti.Hyperplane.mem_submodule_smul
+    match: partial
+    source: tauceti
+    note: >-
+      An invertible matrix g acts on the equations by the inverse matrix from the right, and x lies on g • H if and only if
+      g⁻¹ • x lies on H. This is the first part of item (1) and item (2) for V = W = ι → K. Items (3) and (4) are not there.
+    checked: 2027-01-02

@@ -1047,6 +1047,7 @@ stem	primary	secondary	note
 51-geometry/22-projective-spaces	51A05	51E20 20G40 51N15	finite projective spaces (51E20); linear groups over finite fields (20G40); projective analytic geometry (51N15)
 51-geometry/23-desargues-and-pappus	51A30	51A05 51N15 51A35	projective spaces (51A05, 51N15); planes that are not Desarguesian (51A35)
 51-geometry/24-cross-ratio	51N15	51A05	projective lines and perspectivities (51A05)
+51-geometry/25-projective-duality	51A05	51A10 51N15	correlations and polarities (51A10); coordinates of hyperplanes, bilinear forms (51N15)
 52-convex-and-discrete-geometry/01-convex-sets	52A05		convex sets and convex hulls
 52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
 52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
