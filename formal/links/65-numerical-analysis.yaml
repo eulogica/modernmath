@@ -101,3 +101,90 @@ thm:gauss-chebyshev-quadrature:
       The formula for the integral, for polynomials of degree less than 2n with real coefficients.
       That it is the Gaussian quadrature formula of the weight is not part of the declaration.
     checked: 2027-01-02
+
+# 06-one-step-methods
+def:one-step-method:
+  - decl: [TauCeti.meshNode, TauCeti.oneStepSeq, TauCeti.oneStepDefect]
+    source: tauceti
+    match: definition
+    note: >-
+      The grid is given by its first point and a sequence of steps, and the increment function is
+      defined for all real times and steps. The third declaration is h times the local truncation
+      error of the definition.
+    checked: 2027-01-02
+
+prop:consistency-criterion:
+  - decl: TauCeti.exists_forall_norm_oneStepDefect_le_of_consistent
+    source: tauceti
+    match: partial
+    note: >-
+      One direction: if F(t, x(t), h) is continuous in (t, h) and equal to f(t, x(t)) for h = 0,
+      then the method is consistent for the solution x. The converse is not part of the
+      declaration.
+    checked: 2027-01-02
+
+lem:discrete-gronwall-steps:
+  - decl: TauCeti.le_gronwallBound_add_of_le_one_add_mul_add
+    source: tauceti
+    match: partial
+    note: >-
+      The step from n to n + 1 in the proof, with one more error term. The induction over n is
+      part of the theorem on the stability of one-step methods.
+    checked: 2027-01-02
+  - decl: discrete_gronwall
+    match: related
+    note: >-
+      Another bound for the same kind of recursion: if u(n+1) ≤ (1 + c(n)) u(n) + b(n) with
+      nonnegative b and c, then u(n) is at most the sum of u(0) and of the b(k), times the
+      exponential of the sum of the c(k).
+    checked: 2027-01-02
+
+thm:convergence-of-one-step-methods:
+  - decl: [TauCeti.norm_sub_le_gronwallBound_of_oneStep, TauCeti.norm_sub_oneStepSeq_le, TauCeti.exists_forall_norm_sub_oneStepSeq_le_of_forall_norm_oneStepDefect_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration contains (1) and (2), for a normed space that need not be complete.
+      The second one is the bound for a method of order at least p in (3), and the third one is the
+      convergence of a consistent method with the exact start value. The convergence for start
+      values that tend to x(t₀) is not stated there.
+    checked: 2027-01-02
+
+cor:convergence-near-a-solution:
+  - decl: TauCeti.norm_sub_le_gronwallBound_of_oneStep_of_lipschitzOnWith
+    source: tauceti
+    match: partial
+    note: >-
+      The bound, if the increment function is Lipschitz on the balls of radius r around the values
+      of the solution. There the increment function is defined everywhere. The last claim, for
+      small steps, is not part of the declaration.
+    checked: 2027-01-02
+
+prop:rounding-errors-in-one-step-methods:
+  - decl: TauCeti.norm_sub_le_gronwallBound_of_perturbed_oneStep_of_defect_le
+    source: tauceti
+    match: related
+    note: >-
+      Another bound under the same hypotheses: the rounding errors of the first n steps are added
+      to the error of the start value. The best step is not considered.
+    checked: 2027-01-02
+
+thm:euler-method:
+  - decl: [TauCeti.explicitEuler_defect_le, TauCeti.explicitEuler_error_le]
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2), with a Lipschitz constant M of x' in place of a bound for x'', and with an
+      arbitrary start value. The convergence without a condition on x', (1), is not part of these
+      declarations.
+    checked: 2027-01-02
+
+thm:peano-existence:
+  - decl: TauCeti.exists_eulerPolygon_uniform_limit
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a right-hand side that is Lipschitz in the state, in an arbitrary Banach space:
+      the Euler polygons converge uniformly to a solution. The theorem for a continuous right-hand
+      side was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02

@@ -140,10 +140,10 @@ Let $m\ge1$.
    $$
 
    So the formula is the trapezoidal rule $T_1$ for $m=1$ and Simpson's rule $S_1$ for $m=2$. For $m=8$ the number $c_2$ is negative.
-1. For every function $f$ on $[a,b]$ and every $N\ge1$ we have
+1. Let $N\ge1$. For every function on $[a,b]$ the values $T_N$, $M_N$, and $S_N$ of the composite rules satisfy
 
    $$
-   T_{2N}=\frac{T_N+M_N}2,\qquad S_N=\frac{T_N+2M_N}3=\frac{4T_{2N}-T_N}3\qquad\text{at }f.
+   T_{2N}=\frac{T_N+M_N}2,\qquad S_N=\frac{T_N+2M_N}3=\frac{4T_{2N}-T_N}3.
    $$
 :::
 
