@@ -66,8 +66,28 @@ Equip the group of {prf:ref}`lem-wang-compact-family` with normalised Haar measu
 
 % history
 
-Ruijun Wang's unreviewed work (Theorem 1.1 of {cite}`WangNoUniversalModNull2026`) gives the compact family and the argument with almost everywhere equivalence. The exposition is by LogicArtificialis.
+Reductions on a conull set have been used before. Adams and Kechris call a countable Borel
+equivalence relation *essentially reducible* to another if its restriction to some conull Borel
+set is reducible to it (Section 7, p. 938 of {cite}`AdamsKechris2000`). Conley and Miller define
+the same notion for all Borel equivalence relations, under the name of $\mu$-reducibility (p. 350
+of {cite}`ConleyMiller2017`). The relation on measurable maps used in the proof of
+{prf:ref}`lem-wang-haar-amplification`, equivalence of the values almost everywhere, is considered
+by Tsirelson for an equivalence relation on a standard Borel space in place of $F$ (Section 1, p.
+3 of {cite}`Tsirelson2005`).
+
+Ruijun Wang's manuscript (Theorem 1.1 of {cite}`WangNoUniversalModNull2026`), which has not been
+refereed, gives the compact family and the argument with almost everywhere equivalence. Its Lemma
+3.2 is {prf:ref}`lem-wang-haar-amplification`, and its Proposition 4.1 and Section 5 contain the
+proof of {prf:ref}`lem-wang-compact-family`. The exposition is by LogicArtificialis.
 
 % formalisation-note
 
-Wang's Lean development proves [complexity and ordinary unboundedness](https://github.com/RayjunWang/NoUniversalModNull/blob/702b9e3f4d8cd0464cd1028d189408a8cdac36b7/ModNullProof/CompactFamily.lean#L9-L28), [Haar amplification](https://github.com/RayjunWang/NoUniversalModNull/blob/702b9e3f4d8cd0464cd1028d189408a8cdac36b7/Solutions/HaarAmplification.lean#L8-L17), and the [conull assertion](https://github.com/RayjunWang/NoUniversalModNull/blob/702b9e3f4d8cd0464cd1028d189408a8cdac36b7/Solutions/Main.lean#L10-L20). The amplification statement packages the target as a standard Borel space. Mathlib defines [Haar measure](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Group/Measure.lean#L795) and Tau Ceti proves [transitivity of Borel reducibility](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L240-L242).
+Wang's Lean development proves
+[complexity and ordinary unboundedness](https://github.com/RayjunWang/NoUniversalModNull/blob/702b9e3f4d8cd0464cd1028d189408a8cdac36b7/ModNullProof/CompactFamily.lean#L9-L28),
+[Haar amplification](https://github.com/RayjunWang/NoUniversalModNull/blob/702b9e3f4d8cd0464cd1028d189408a8cdac36b7/Solutions/HaarAmplification.lean#L8-L17),
+and the
+[conull assertion](https://github.com/RayjunWang/NoUniversalModNull/blob/702b9e3f4d8cd0464cd1028d189408a8cdac36b7/Solutions/Main.lean#L10-L20).
+The amplification statement packages the target as a standard Borel space. Mathlib defines
+[Haar measure](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Group/Measure.lean#L795)
+and Tau Ceti proves
+[transitivity of Borel reducibility](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L240-L242).

@@ -642,44 +642,85 @@ homeomorphism that preserves a hypersmooth relation while its inverse does not, 
 
 % history
 
-In ergodic theory, Connes, Feldman, and Weiss proved in 1981 that the tail relation of a nonsingular endomorphism of a measure space with
-countable fibres is hyperfinite up to a null set, and note that Vershik had stated this theorem (Corollary 13, p. 445 of
-{cite}`ConnesFeldmanWeiss1981`). They deduce it from a result on extensions: if a hyperfinite relation with countable classes, on a measure
-space, is preserved by a nonsingular countable-to-one map, then its extension at unequal iterates is hyperfinite (Corollary 12, pp. 444–445
-of {cite}`ConnesFeldmanWeiss1981`). Dougherty, Jackson, and Kechris introduced hypersmooth relations in the Borel setting in 1994 and proved
-{prf:ref}`thm-tail-hypersmooth`, with no measure and no condition on the map, and {prf:ref}`cor-tail-hyperfinite` (Theorem 8.1 and Corollary
-8.2, p. 214 of {cite}`DJK1994`). They reduce tail equivalence on sequences of points of Cantor space to $E_1$ by means of the least pattern
-that occurs infinitely often, and the proof on this page arranges their argument so that the smooth relations appear directly.
+In ergodic theory, Connes, Feldman, and Weiss proved in 1981 that the tail relation of a
+nonsingular endomorphism of a measure space with countable fibres is hyperfinite up to a null set,
+and note that Vershik had stated this theorem (Corollary 13, p. 445 of
+{cite}`ConnesFeldmanWeiss1981`). They deduce it from a result on extensions: if a hyperfinite
+relation with countable classes, on a measure space, is preserved by a nonsingular
+countable-to-one map, then its extension at unequal iterates is hyperfinite (Corollary 12, pp.
+444–445 of {cite}`ConnesFeldmanWeiss1981`). Dougherty, Jackson, and Kechris introduced hypersmooth
+relations in the Borel setting in 1994 and proved {prf:ref}`thm-tail-hypersmooth`, with no measure
+and no condition on the map, and {prf:ref}`cor-tail-hyperfinite` (Section 6, p. 209, and Theorem
+8.1 and Corollary 8.2, p. 214 of {cite}`DJK1994`). They reduce tail equivalence on sequences of
+points of Cantor space to $E_1$ by means of the least pattern that occurs infinitely often, and
+the proof on this page arranges their argument so that the smooth relations appear directly.
 
-The paper of 1994 also contains the extension of a relation by an endomorphism. Its authors asked whether the extension of a hypersmooth
-relation at unequal iterates is always hypersmooth, and whether that of a hyperfinite relation by a countable-to-one map is hyperfinite.
-They showed that a positive answer to the second question would imply that increasing unions of hyperfinite relations are hyperfinite, by
-the construction of {prf:ref}`prop-endomorphism-union`(2) (pp. 214–215 of {cite}`DJK1994`). Kechris and Louveau asked in 1997 whether
-increasing unions of hypersmooth relations are hypersmooth (Problem 1.2, p. 219 of {cite}`KechrisLouveau1997`), and they give the relations
-$E_0(T)$ and $E_t(T)$ as examples of hypersmooth relations (p. 220 of {cite}`KechrisLouveau1997`). Gao's book of 2009 has as an exercise
-that tail equivalence of binary sequences is not smooth (Exercise 6.1.1, p. 137 of {cite}`Gao2009`), and it contains the two parts of
-{prf:ref}`lem-e0-invariant-maps` for groups of homeomorphisms and for Polish group actions (Propositions 6.1.9 and 10.1.1, pp. 136 and 224
-of {cite}`Gao2009`). The notation $E_0(E,T)$ and $E_t(E,T)$ is that of Kechris's book, where the two questions are stated for both
-extensions (Problem 7.39, p. 72 of {cite}`Kechris2024`). The question about hyperfinite relations and the question whether increasing unions
-of hyperfinite relations are hyperfinite are listed there as open (Problems 7.24 and 7.39 of {cite}`Kechris2024`).
+The paper of 1994 also contains the extension of a relation by an endomorphism. Its authors asked
+whether the extension of a hypersmooth relation at unequal iterates is always hypersmooth, and
+whether that of a hyperfinite relation by a countable-to-one map is hyperfinite. They showed that
+a positive answer to the second question would imply that increasing unions of hyperfinite
+relations are hyperfinite, by the construction of {prf:ref}`prop-endomorphism-union`(2), and that
+all actions of countable abelian groups generate hyperfinite relations, because the relation of a
+finitely generated one arises by such extensions, one generator at a time (pp. 214–215 of
+{cite}`DJK1994`). Kechris and Louveau asked in 1997 whether increasing unions of hypersmooth
+relations are hypersmooth (Problem 1.2, p. 219 of {cite}`KechrisLouveau1997`), and they give the
+relations $E_0(T)$ and $E_t(T)$ as examples of hypersmooth relations (p. 220 of
+{cite}`KechrisLouveau1997`). Gao's book of 2009 has as an exercise that tail equivalence of binary
+sequences is not smooth (Exercise 6.1.1, p. 137 of {cite}`Gao2009`). The notation $E_0(E,T)$ and
+$E_t(E,T)$ is that of Kechris's book, where the two questions are stated for both extensions
+(Problem 7.39, p. 72 of {cite}`Kechris2024`). The question about hyperfinite relations and the
+question whether increasing unions of hyperfinite relations are hyperfinite are listed there as
+open (Problems 7.24 and 7.39 of {cite}`Kechris2024`).
 
-The hypersmooth questions were answered in the negative in December 2026, in preprints that have not been refereed. Wang (Theorem 1.1 of
-{cite}`Wang2026`) and, independently, Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky (Theorem 1.1 of
-{cite}`BursicsImolayKocsisLyonsVidnyanszky2026`) constructed two commuting maps that generate a relation which is not hypersmooth. As in
-{prf:ref}`ex-commuting-maps-extension`, this settles the case of unequal iterates. Lupini treated equal iterates, and with them increasing
-unions {cite:p}`LupiniHypersmooth2026`. The equivalence of the two questions in the form of {prf:ref}`cor-endomorphism-union-closure`,
-{prf:ref}`lem-countable-index-hypersmooth` on subrelations of countable index (Lemma 1.3 of {cite}`LupiniHypersmooth2026`), and
-{prf:ref}`prop-automorphism-unequal-iterates`, which rests on Wang's construction, are taken from Lupini's preprint.
+The two parts of {prf:ref}`lem-e0-invariant-maps` are cases of general facts. In 1961 Oxtoby
+proved that, in a product of Baire spaces with countable pseudo-bases, a set with the Baire
+property is meagre or comeagre if membership in it does not change when finitely many coordinates
+are changed (Theorem 4, p. 162 of {cite}`Oxtoby1961`). Kechris's book of 1995 proves this law for
+sequences of second countable Baire spaces, and another one for a Baire space with a group of
+homeomorphisms that can move every nonempty open set so that it meets any other one: an invariant
+set with the Baire property is then meagre or comeagre (Theorems 8.46 and 8.47, p. 55 of
+{cite}`Kechris1995`). Hjorth's book of 2000 contains, as a classical theorem, that a real function
+with the Baire property that is invariant under an action of a Polish group with dense orbits is
+constant on a comeagre set (Theorem 3.2, p. 37 of {cite}`Hjorth2000`). Gao's book has both parts
+as well; for the first one, the step from a dense orbit to the sets with the Baire property is an
+exercise there (Propositions 6.1.9 and 10.1.1, pp. 136 and 224, and Exercise 3.3.2, p. 84 of
+{cite}`Gao2009`).
 
-The argument by parity follows Wang, who proved {prf:ref}`lem-parity-potentials` for the group with two elements by the dichotomy of
-Harrington, Kechris, and Louveau ({prf:ref}`thm-hkl`) and noted a version for countable abelian groups (Lemma 2.1, p. 5, and Section 11, p.
-31 of {cite}`Wang2026`). The proof for an arbitrary finite group is the same. Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky place such
-cocycles in a cohomology theory for Borel equivalence relations, and they define the displacement cocycle of two freely commuting maps, of
-which {prf:ref}`prop-displacement-cocycle` is a variant (Lemma 2.3 and Section 4 of {cite}`BursicsImolayKocsisLyonsVidnyanszky2026`).
+The hypersmooth questions were answered in the negative in December 2026, in preprints that have
+not been refereed. Wang (Theorem 1.1 of {cite}`Wang2026`) and, independently, Bursics,
+Imolay-Kocsis, Lyons, and Vidnyánszky (Theorem 1.1 of
+{cite}`BursicsImolayKocsisLyonsVidnyanszky2026`) constructed two commuting maps that generate a
+relation which is not hypersmooth. As in {prf:ref}`ex-commuting-maps-extension`, this settles the
+case of unequal iterates. Lupini treated equal iterates, and with them increasing unions
+{cite:p}`LupiniHypersmooth2026`. The equivalence of the two questions in the form of
+{prf:ref}`cor-endomorphism-union-closure`, {prf:ref}`lem-countable-index-hypersmooth` on
+subrelations of countable index (Lemma 1.3 of {cite}`LupiniHypersmooth2026`), and
+{prf:ref}`prop-automorphism-unequal-iterates`, which rests on Wang's construction, are taken from
+Lupini's preprint. For relations with countable classes the two lemmas on subrelations are older:
+Dougherty, Jackson, and Kechris note that a Borel subrelation of a hyperfinite relation is
+hyperfinite (Proposition 5.2(1), p. 208 of {cite}`DJK1994`), and Conley and Miller prove that a
+Borel subrelation of a smooth relation with countable classes is smooth (Proposition 1.2.3, p. 356
+of {cite}`ConleyMiller2017`).
+
+Feldman and Moore studied cocycles on equivalence relations in 1977, for relations with countable
+classes on a measure space and up to null sets, and their coboundaries are the cocycles that have
+a potential (Section 5, pp. 304–305 of {cite}`FeldmanMoore1977`). Hjorth and Kechris defined the
+cocycles of an arbitrary equivalence relation in 1996 (Definition 7.2, p. 251 of
+{cite}`HjorthKechris1996`), with the two factors in the other order, as in Kechris's book (p. 43
+of {cite}`Kechris2024`). The argument by parity follows Wang, who proved
+{prf:ref}`lem-parity-potentials` for the group with two elements by the dichotomy of Harrington,
+Kechris, and Louveau ({prf:ref}`thm-hkl`) and noted a version for countable abelian groups (Lemma
+2.1, p. 5, and Section 11, p. 31 of {cite}`Wang2026`). The proof for an arbitrary finite group is
+the same. Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky place such cocycles in a cohomology
+theory for Borel equivalence relations, and they define the displacement cocycle of two freely
+commuting maps, of which {prf:ref}`prop-displacement-cocycle` is a variant (Lemma 2.3 and Section
+4 of {cite}`BursicsImolayKocsisLyonsVidnyanszky2026`).
 
 % formalisation-note
 
-The formalisation link on this page points to Tau Ceti: the file `TauCeti/SetTheory/Descriptive/EZero.lean` (by the Tau Ceti contributors)
-proves the first part of {prf:ref}`lem-e0-invariant-maps`. Smooth equivalence relations are defined in
-`TauCeti/SetTheory/Descriptive/BorelReducibility.lean`. Hypersmooth relations and the extensions of a relation by an endomorphism are
-treated neither there nor in Mathlib, so the other statements of this page have no links.
+The formalisation link on this page points to Tau Ceti: the file
+`TauCeti/SetTheory/Descriptive/EZero.lean` (by the Tau Ceti contributors) proves the first part of
+{prf:ref}`lem-e0-invariant-maps`. Smooth equivalence relations are defined in
+`TauCeti/SetTheory/Descriptive/BorelReducibility.lean`. Hypersmooth relations and the extensions
+of a relation by an endomorphism are treated neither there nor in Mathlib, so the other statements
+of this page have no links.

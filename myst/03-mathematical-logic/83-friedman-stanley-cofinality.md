@@ -69,8 +69,44 @@ A reduction back to $J_\alpha$ would put $J_{\alpha+1}$ below $J_\alpha$, contra
 
 % history
 
-Ruijun Wang states the cofinality and the graph obstruction together in the unreviewed source (Theorem 1.2 of {cite}`WangFriedmanStanley2026`). The exposition is by LogicArtificialis.
+Friedman and Stanley introduced the hierarchy in the form of {prf:ref}`def-wang-bounded-trees`, as
+isomorphism of the well-founded trees of bounded countable rank, and showed that it is strictly
+increasing (p. 899 and Section 1.2, pp. 901–902 of {cite}`FriedmanStanley1989`). They asked
+whether a class of countable structures to which all stages reduce must be Borel complete (p. 899
+of {cite}`FriedmanStanley1989`). Shelah and Ulrich repeat the question on p. 2 of the version
+arXiv:1804.08152v1 of their paper {cite:p}`ShelahUlrich2019`.
+
+Louveau iterates the jump through the countable ordinals, from equality on Cantor space (p. 151 of
+{cite}`Louveau1994`). At limits Harvey Friedman takes disjoint unions of the earlier stages (p. 62
+of {cite}`Friedman2000`), as in Kanovei's book (Example 4.2.3, pp. 53–54 of {cite}`Kanovei2008`),
+and Gao takes the product of all of them (Notation 12.2.6, p. 281 of {cite}`Gao2009`). No Borel
+equivalence relation lies above all stages of such a hierarchy: this is a theorem of Harrington,
+reported by Louveau (p. 152 of {cite}`Louveau1994`) and derived from potential classes by Hjorth,
+Kechris, and Louveau (Corollary 5.11, p. 94 of {cite}`HKL1998`). Friedman proved that every Borel
+equivalence relation that is classifiable by countable structures reduces to one of the stages
+(Theorem 1.5, pp. 64–65 of {cite}`Friedman2000`), so that, the hierarchy being strict, the
+isomorphism relation of {prf:ref}`thm-wang-fs-cofinality` cannot be Borel (Remark 5.2, p. 23 of
+{cite}`WangFriedmanStanleyPreprint2026`).
+
+Ruijun Wang's preprint of 3 November 2026, which has not been refereed, answers the question of
+Friedman and Stanley in the negative: {prf:ref}`thm-wang-fs-cofinality` is its Theorem 1.2 (p. 2
+of {cite}`WangFriedmanStanleyPreprint2026`). The three parts of {prf:ref}`lem-wang-fs-coding` are
+its Theorem 4.1, its Proposition 3.2 with Theorem 3.7, and its Proposition 4.15. The proof in Lean
+is in a repository, which states the cofinality and the graph obstruction together (Theorem 1.2 of
+{cite}`WangFriedmanStanley2026`). The exposition is by LogicArtificialis.
 
 % formalisation-note
 
-Wang's Lean files give the [tower](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Definitions/Def_FSCofinalityHierarchy20261102.lean#L97-L113), [coset reduction](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Solutions/CosetCofinality.lean#L7-L15), [invariant class](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassDefinition.lean#L21-L50), [image reduction](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassGraphCapture.lean#L36-L40), [graph obstruction](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassFibers.lean#L100-L102), [tree classifiers](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/TreeClassifiers.lean#L127), and [combined theorem](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Solutions/Main.lean#L7-L29). Mathlib proves [countable cofinality for countable nonzero limit ordinals](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/SetTheory/Cardinal/Cofinality/Ordinal.lean#L125). Tau Ceti proves [transitivity of reductions](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L240-L242).
+Wang's Lean files give the
+[tower](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Definitions/Def_FSCofinalityHierarchy20261102.lean#L97-L113),
+[coset reduction](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Solutions/CosetCofinality.lean#L7-L15),
+[invariant class](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassDefinition.lean#L21-L50),
+[image reduction](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassGraphCapture.lean#L36-L40),
+[graph obstruction](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/ParameterClassFibers.lean#L100-L102),
+[tree classifiers](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/FSCofinalityProof/TreeClassifiers.lean#L127),
+and
+[combined theorem](https://github.com/RayjunWang/FriedmanStanley/blob/ed09360fe124a7b066315efff8647899e0e55934/Solutions/Main.lean#L7-L29).
+Mathlib proves
+[countable cofinality for countable nonzero limit ordinals](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/SetTheory/Cardinal/Cofinality/Ordinal.lean#L125).
+Tau Ceti proves
+[transitivity of reductions](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L240-L242).

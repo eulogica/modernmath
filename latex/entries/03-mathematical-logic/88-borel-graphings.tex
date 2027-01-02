@@ -4,7 +4,14 @@ A Borel graphing presents an equivalence relation by finite paths in a Borel gra
 
 \begin{definition}[Graphings by finite edges]\label{def:borel-graphing}
 \uses{def:standard-borel, def:hypergraph}
-\origin{\cite[pp.~1 and~4]{WangResearchNotes2026}}
+\earliest{\cite[Section~3.1.1, p.~38]{Arant2019} for graphings}
+\origin{\cite[Definition~1, p.~2]{ArantKechrisLutz2026} for graphings; \cite[pp.~1
+  and~4]{WangResearchNotes2026} for families of edges of all finite sizes}
+\othermeaning{\cite[Definitions~62 and~63, p.~48]{ArantKechrisLutz2026}, where a relation is called
+  Borel hypergraphable if edges with at most $n$ points generate it for some $n$;
+  \cite[Section~9.1, p.~93]{Kechris2024}, where only countable Borel equivalence relations have
+  graphings; \cite[D\'efinition~I.1, p.~48]{Gaboriau2000}, where a graphing is a countable family of
+  partial Borel isomorphisms that preserve a measure}
 On a standard Borel space $X$, specify for each $k\geq2$ a symmetric Borel set of ordered $k$-tuples of distinct points. Regard each such tuple as an unordered edge. This family \emph{hypergraphs} an equivalence relation $E$ if $E$ is the least equivalence relation putting the members of each edge in a single class. A \emph{Borel graphing} uses only edges of size two.
 \end{definition}
 
@@ -38,6 +45,8 @@ Now let $s$ witness $t\in S$. Write $y$ as a computable triple $(k,l,v)$. Use as
 \begin{theorem}[Continuum classes without finite hyperedges generating them]\label{thm:no-finite-hypergraphing}
 \uses{def:borel-graphing, def:analytic}
 \origin{\cite[Question~4, pp.~4--5]{WangResearchNotes2026}}
+\otherhypotheses{\cite[Theorem~3.1.6, pp.~41--42]{Arant2019} and \cite[Corollary~23,
+  p.~14]{ArantKechrisLutz2026} for edges of two points, and another relation}
 An analytic equivalence relation on $C^2$ can have every class of cardinality continuum and admit no Borel hypergraphing by finite edges, even of unbounded sizes.
 \end{theorem}
 
@@ -56,7 +65,9 @@ In a hypergraphing's own fibre some edge of size at least two must lie in $P_c$.
 
 \begin{proposition}[Steiner triples on countable classes]\label{prop:steiner-borel-classes}
 \uses{def:countable-er, def:borel-graphing, prop:steiner-triple-necessary}
-\origin{\cite[Steiner notes, lines~7--18]{WangResearchNotes2026}}
+\origin{\cite[Steiner notes, lines~7--18 and~42--210]{WangResearchNotes2026}}
+\otherhypotheses{\cite[Chapter~14, Section~10, pp.~708--709]{HandbookCombinatorics1995} for a single
+  finite class}
 A countable Borel equivalence relation admits a Borel family of triples within its classes covering every distinct related pair exactly once if and only if every finite class has size congruent to $1$ or $3$ modulo $6$.
 \end{proposition}
 
@@ -75,8 +86,51 @@ Cyclically order these triples to obtain a permutation $T$ of $A$ of period thre
 
 \history
 
-The graphability arguments follow the unreviewed research note of 7 December 2026 in Ruijun Wang's repository \cite{WangResearchNotes2026}, Questions 2 and 4 of Arant, Kechris and Lutz. Pages 2 and 3 cite restricted quantification, the effective perfect set theorem and the relativised Martin--Friedman theorem for the effective inputs used here. The Steiner construction is from the pending research notes of 30 October 2026 in the same repository. Exposition by LogicArtificialis.
+Arant, Kechris, and Lutz call an equivalence relation on a Polish space Borel graphable if its
+classes are the connected components of a Borel graph \cite[Definition~1,
+p.~2]{ArantKechrisLutz2026}. They name the thesis of Arant, of 2019, as the place where this notion
+was studied before \cite[Section~3.1.1, p.~38]{Arant2019}. For countable Borel equivalence relations
+graphings are older. In the presence of a measure they were introduced in papers of Adams of 1988
+and 1990, according to Kechris's book \cite[Section~9.1, p.~93]{Kechris2024}. Gaboriau's paper of
+2000 on the cost of a relation with an invariant measure uses countable families of partial Borel
+isomorphisms, under the name \emph{graphage} \cite[D\'efinition~I.1, p.~48]{Gaboriau2000}, and
+Kechris's book uses Borel graphs.
+
+Arant asked in the thesis how complicated the property of being Borel graphable is, and remarked,
+without the details, that an easy computation shows that it is at most $\boldsymbol{\Sigma}^1_3$
+\cite[Question~3.1.12, p.~44]{Arant2019}. Arant, Kechris, and Lutz proved that no
+$\boldsymbol{\Pi}^1_3$ formula is equivalent to it provably in ZFC \cite[Corollary~16,
+p.~11]{ArantKechrisLutz2026}, and they asked whether it is $\boldsymbol{\Sigma}^1_3$-complete
+\cite[Question~2, p.~12]{ArantKechrisLutz2026}. Call two pairs $(x,z)$ and $(y,z)$ of sequences
+equivalent if the same countable ordinals are computable from $x\oplus z$ and from $y\oplus z$. This
+relation has only uncountable classes, and it is not Borel graphable \cite[Theorem~3.1.6,
+pp.~41--42]{Arant2019}, see also \cite[Corollary~23, p.~14]{ArantKechrisLutz2026}. But a Borel set
+of edges with at most three points generates it \cite[Theorem~66 and Corollary~67,
+pp.~50--51]{ArantKechrisLutz2026}. So Arant, Kechris, and Lutz asked whether a relation with only
+uncountable classes can fail to be generated by edges of bounded finite size \cite[Question~4,
+p.~51]{ArantKechrisLutz2026}.
+
+The answers to these two questions given here follow the note of 7 December 2026 in Ruijun Wang's
+collection of research notes \cite{WangResearchNotes2026}, which has not been refereed. Its example
+for the second question excludes edges of unbounded finite sizes too. For the effective facts that
+the proofs use, pages 2 and 3 of the note cite restricted quantification, the effective perfect set
+theorem, and the relativised Martin--Friedman theorem; compare \cite[Theorems~19 and~20,
+p.~13]{ArantKechrisLutz2026}.
+
+For a single finite set, the proposition on triples is a theorem of Kirkman of 1847, with a proof in
+\cite[Chapter~14, Section~10, pp.~708--709]{HandbookCombinatorics1995}. The construction on
+countable classes is from the notes of 30 October 2026 in Wang's collection, which are marked there
+as pending. Exposition by LogicArtificialis.
 
 % formalisation-note
 
-The reduction is on pages 2 and 3, and the hypergraph example on pages 4 and 5, of the note on the questions of Arant, Kechris, and Lutz in Wang's collection \cite{WangResearchNotes2026}. The Steiner construction is on lines 86--197 of its text file of proofs and research notes. Mathlib treats \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L155-L158}{standard Borel products} and Tau Ceti defines \href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/MeasureTheory/MeasurableSpace/BorelCode.lean#L72-L76}{Borel codes} and their \href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/MeasureTheory/MeasurableSpace/BorelCode.lean#L93-L98}{evaluation}. No Lean proof of the draft results was located.
+The reduction is on pages 2 and 3, and the hypergraph example on pages 4 and 5, of the note on the questions
+of Arant, Kechris, and Lutz in Wang's collection \cite{WangResearchNotes2026}. The Steiner construction is
+on lines 86--200 of its text file of proofs and research notes, with the tools on lines 42--84 and the
+finite classes on lines 202--210. Mathlib treats
+\href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L155-L158}{standard
+Borel products} and Tau Ceti defines
+\href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/MeasureTheory/MeasurableSpace/BorelCode.lean#L72-L76}{Borel
+codes} and their
+\href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/MeasureTheory/MeasurableSpace/BorelCode.lean#L93-L98}{evaluation}.
+No Lean proof of the draft results was located.
