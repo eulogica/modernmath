@@ -99,7 +99,7 @@ $(t,z)\in K$. There are $r,h_0>0$ and $L\ge0$ with $K_r\subseteq W$ and with the
 \end{lemma}
 
 \begin{proof}
-\uses{thm:banach-fixed-point, thm:mean-value-inequality-normed}
+\uses{thm:banach-fixed-point, thm:mean-value-inequality-normed, prop:runge-kutta-stages}
 Every point of $K$ is the centre of a ball in $\mathbb{R}\times E$ with the maximum norm whose closure is contained in $W$ and on which $f$ and the partial derivative $D_2f$ are bounded. Finitely many of the balls with half the radii cover
 $K$. So there are $\rho>0$ and $M\ge0$ such that $(t',y')\in W$, $\|f(t',y')\|\le M$, and $\|D_2f(t',y')\|\le M$ whenever $|t'-t|\le\rho$ and $\|y'-z\|\le\rho$ for some $(t,z)\in K$. Let $r=\frac\rho2$ and
 $a=\max_i\sum_j|a_{ij}|$, and choose $h_0$ with $h_0\max_i|c_i|\le\rho$, $h_0aM\le r$, and $h_0aM\le\frac12$.
@@ -475,7 +475,7 @@ Then $u$ is unique, and the next value is $u(t+h)$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:simplifying-assumptions, prop:bounds-for-the-order-of-runge-kutta-methods, thm:lagrange-interpolation, prop:vandermonde-determinant}
+\uses{thm:simplifying-assumptions, prop:bounds-for-the-order-of-runge-kutta-methods, prop:interpolatory-quadrature, thm:lagrange-interpolation, prop:vandermonde-determinant}
 For $0\le k<s$ we have $\theta^k=\sum_jc_j^k\ell_j(\theta)$ (Theorem~\ref{thm:lagrange-interpolation}). So every polynomial $g$ with coefficients in $E$ and of degree less than $s$ satisfies
 \[
 g(\theta)=\sum_j\ell_j(\theta)\,g(c_j).
@@ -525,7 +525,7 @@ A&=\begin{pmatrix}\frac5{12}&-\frac1{12}\\[2pt]\frac34&\frac14\end{pmatrix}.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:collocation-methods, thm:gaussian-quadrature, thm:gauss-radau-lobatto-quadrature}
+\uses{thm:collocation-methods, prop:interpolatory-quadrature, thm:gaussian-quadrature, thm:gauss-radau-lobatto-quadrature}
 The quadrature formula $\sum_ib_ig(c_i)$ of a collocation method is the interpolatory one. So by Theorem~\ref{thm:collocation-methods}(3) the order is $d+1$, where $d$ is the degree of exactness of the formula with these nodes. By Theorems~\ref{thm:gaussian-quadrature} and~\ref{thm:gauss-radau-lobatto-quadrature} $d$
 is at least $2s-1$, $2s-2$, and $2s-3$ in the three cases. It is not larger. For let $\omega_1$ be the product of the factors $\theta-c_i$ over all nodes $c_i$ that are not prescribed. The polynomials $\omega_1^2$, $(1-\theta)\,\omega_1^2$, and $\theta(1-\theta)\,\omega_1^2$ have the degrees $2s$, $2s-1$, and $2s-2$. They
 vanish at all nodes, but their integrals over $[0,1]$ are positive.

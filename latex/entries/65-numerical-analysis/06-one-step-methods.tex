@@ -107,7 +107,7 @@ Since $e_0=g(0)$, the claim follows by induction.
 \end{proof}
 
 \begin{theorem}[Stability and convergence of one-step methods]\label{thm:convergence-of-one-step-methods}
-\uses{def:consistency-and-order, def:gronwall-bound}
+\uses{def:one-step-method, def:consistency-and-order, def:gronwall-bound}
 \origin{\cite[Theorems~11.1 and~11.2, pp.~476--477]{QuarteroniSaccoSaleri2000} (equal steps, with other constants)}
 Let $F$ be a one-step method that is Lipschitz in $y$ with the constant $L$, and let $x_0,\dots,x_N$ be the points that it gives for a grid with the mesh $H\le h_*$.
 \begin{enumerate}
@@ -282,7 +282,7 @@ not every solution is a limit of Euler polygons. For Lipschitz right-hand sides,
 In the following two methods the new value $x_{n+1}$ is the solution of an equation.
 
 \begin{proposition}[Implicit Euler method and trapezoidal method]\label{prop:implicit-euler-and-trapezoidal-methods}
-\uses{def:consistency-and-order}
+\uses{def:one-step-method, def:consistency-and-order, thm:convergence-of-one-step-methods}
 \origin{\cite[Section~6.5, (6.5.1)--(6.5.6), pp.~366--368]{Atkinson1989} (the trapezoidal method: its local error, and the solution of the equation by iteration);
 \cite[(11.8) and~(11.9), p.~473]{QuarteroniSaccoSaleri2000} (the methods)}
 Let $f$ be Lipschitz in $y$ with the constant $L$. Consider the equations

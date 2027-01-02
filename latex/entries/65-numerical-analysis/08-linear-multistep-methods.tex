@@ -267,7 +267,7 @@ The start values $x_1,\dots,x_{k-1}$ are usually computed by a one-step method. 
 \subsection{Adams methods and backward differentiation formulas}\label{sec:adams-and-bdf-methods}
 
 \begin{theorem}[Adams methods]\label{thm:adams-methods}
-\uses{def:linear-multistep-method, def:order-of-a-multistep-method, def:zero-stability-and-convergence}
+\uses{def:linear-multistep-method, def:order-of-a-multistep-method, def:zero-stability-and-convergence, prop:multistep-methods-with-given-first-polynomial}
 \origin{\cite[Section~6.7, (6.7.13)--(6.7.26), pp.~385--388]{Atkinson1989}; \cite[Section~11.5.1, pp.~490--492]{QuarteroniSaccoSaleri2000}}
 Let $k\ge1$, and write $f_m=f(t_m,x_m)$. Consider the methods
 \[
@@ -406,7 +406,7 @@ x_{n+3}-\tfrac{18}{11}x_{n+2}+\tfrac9{11}x_{n+1}-\tfrac2{11}x_n&=\tfrac6{11}h\,f
 and for $k=1$ the formula is the implicit Euler method. The backward differentiation formulas are not zero-stable for any $k\ge7$. The proof of this fact is not given here.
 
 \begin{proposition}[Predictor and corrector]\label{prop:predictor-corrector-methods}
-\uses{def:linear-multistep-method, def:order-of-a-multistep-method, def:zero-stability-and-convergence}
+\uses{def:linear-multistep-method, def:order-of-a-multistep-method, def:zero-stability-and-convergence, thm:order-conditions-for-multistep-methods}
 \origin{\cite[Property~11.3, p.~506]{QuarteroniSaccoSaleri2000} (the orders, without proof)}
 Let $(\alpha_j,\beta_j)$ be a zero-stable linear multistep method with $k$ steps and order at least $p\ge1$, the \emph{corrector}. Let $(\alpha^*_j,\beta^*_j)$ be an explicit linear multistep method with $k$ steps, the \emph{predictor}. Consider the recursion
 \[
@@ -522,7 +522,7 @@ x_{n+2}=x_n+\frac h3\,(f_{n+2}+4f_{n+1}+f_n),
 which integrates $f$ with Simpson's rule. Here $\rho=\zeta^2-1$ and $c_5=-\frac1{90}$.
 
 \begin{example}[An unstable method]\label{ex:unstable-multistep-method}
-\uses{def:zero-stability-and-convergence, def:order-of-a-multistep-method}
+\uses{def:zero-stability-and-convergence, def:order-of-a-multistep-method, thm:order-conditions-for-multistep-methods}
 The explicit method $x_{n+2}+4x_{n+1}-5x_n=h\,(4f_{n+1}+2f_n)$ has $\rho=\zeta^2+4\zeta-5=(\zeta-1)(\zeta+5)$ and $\sigma=4\zeta+2$. The sums in Theorem~\ref{thm:order-conditions-for-multistep-methods} are
 \[
 \begin{aligned}
