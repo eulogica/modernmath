@@ -2180,3 +2180,104 @@ thm:stolz-cesaro:
       For ℓ ≠ 0, a_{n+1}-a_n for S(n), and ℓ b_n for G(n), this is item (1) for a real limit if the numbers
       b_n are not negative. It is stated for sequences in normed groups.
     checked: 2027-01-02
+
+# 21-continuous-functions-of-one-variable
+
+def:limit-of-function:
+  - decl: [Filter.Tendsto, nhdsWithin, ContinuousAt, ContinuousWithinAt, Metric.tendsto_nhdsWithin_nhds]
+    match: definition
+    note: >-
+      Limits are defined by filters: the filter of a limit at a is that of the neighbourhoods of a in the
+      punctured domain, or to one side of a. The last declaration is the condition with ε and δ, which Mathlib
+      states for all x in the set with distance from a less than δ, so the point a has to be removed
+      from the set. Asymptotes have no name of their own.
+    checked: 2027-01-02
+
+prop:function-limits-by-sequences:
+  - decl: [Filter.tendsto_iff_seq_tendsto, tendsto_nhds_iff_seq_tendsto]
+    match: general
+    note: >-
+      The first declaration is for a filter with a countable basis, which contains item (1), and item (2)
+      is part of its use for the values along all sequences. The second one is item (3), for
+      Fréchet--Urysohn spaces.
+    checked: 2027-01-02
+
+prop:rules-for-function-limits:
+  - decl: [Filter.Tendsto.mul, Filter.Tendsto.div, le_of_tendsto_of_tendsto, tendsto_of_tendsto_of_tendsto_of_le_of_le', tendsto_order, Filter.Tendsto.comp]
+    match: partial
+    note: >-
+      Products, quotients, inequalities, the squeeze theorem, item (3), and the composition of limits, for
+      filters. The rule for sums is derived from the one for products. Item (4) is stated in Mathlib for
+      continuity (continuousAt_iff_continuous_left'_right').
+    checked: 2027-01-02
+
+thm:continuous-functions-rules:
+  - decl: [ContinuousAt.mul, ContinuousAt.div, ContinuousAt.comp, Polynomial.continuous]
+    match: partial
+    note: >-
+      Products, quotients, compositions, and polynomials. The rule for sums is derived from the one for
+      products by the attribute to_additive.
+    checked: 2027-01-02
+
+thm:intermediate-value-bisection:
+  - decl: [intermediate_value_Icc, intermediate_value_Icc']
+    match: partial
+    note: >-
+      Item (2), for functions on an interval of a conditionally complete dense linear order.
+    checked: 2027-01-02
+  - decl: TauCeti.NewtonTypeMethodsAndAlgorithmicDifferentiation.exists_bisection_root
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for f(a) < 0 ≤ f(b), with the same error bound. If f is zero at a midpoint, the construction
+      goes on with the left half.
+    checked: 2027-01-02
+
+ex:zeros-by-bisection:
+  - decl: exists_mem_Icc_isFixedPt_of_mapsTo
+    match: partial
+    note: >-
+      Item (3).
+    checked: 2027-01-02
+
+thm:extreme-value-interval:
+  - decl: [IsCompact.exists_isMinOn, IsCompact.exists_isMaxOn, Continuous.exists_forall_le]
+    match: general
+    note: >-
+      For nonempty compact sets, and for continuous functions that tend to ∞ outside the compact sets of a
+      topological space.
+    checked: 2027-01-02
+
+cor:images-of-intervals:
+  - decl: [IsPreconnected.image, isPreconnected_iff_ordConnected, ContinuousOn.image_Icc]
+    match: general
+    note: >-
+      The first claim follows from the first two declarations: the intervals are the preconnected subsets of the
+      line.
+    checked: 2027-01-02
+
+thm:uniform-continuity-interval:
+  - decl: [IsCompact.uniformContinuousOn_of_continuous, continuousOn_Icc_extendFrom_Ioo]
+    match: partial
+    note: >-
+      Item (2), for compact sets in uniform spaces. The second declaration extends the function of item (3) to
+      the closed interval. Item (1) was not found in this form.
+    checked: 2027-01-02
+
+thm:monotone-functions-interval:
+  - decl: [Monotone.tendsto_nhdsLT, Monotone.countable_not_continuousAt, Monotone.continuous_of_surjective]
+    match: partial
+    note: >-
+      The limit from the left in item (1), whose dual is the limit from the right, and the countability in item
+      (2), for functions on a linear order with the order topology. The last declaration is close to item (3): it
+      assumes that the image is the whole target.
+    checked: 2027-01-02
+
+thm:continuous-inverse-interval:
+  - decl: [Continuous.strictMono_of_inj, ContinuousOn.strictMonoOn_of_injOn_Ioo, StrictMonoOn.orderIso, OrderIso.continuous]
+    match: partial
+    note: >-
+      Item (1), for functions on a whole conditionally complete dense linear order and on an open interval. A
+      strictly monotone function gives an order isomorphism onto its image, which is continuous for the
+      order topologies.
+    checked: 2027-01-02
