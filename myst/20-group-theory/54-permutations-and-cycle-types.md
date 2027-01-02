@@ -340,10 +340,13 @@ without common letters. He obtains the order as the least common multiple of the
 factors, and he states the number of permutations with given numbers of cycles of each length
 (pp. 286–289 of {cite}`Cauchy1845`). In two further notes of the same autumn he proves that the
 permutations with the same cycle type as $P$ are the products $RPR^{-1}$ (§II, pp. 347–349 of
-{cite}`Cauchy1845Proprietes`), and he proves the number of permutations of a given type and
-determines the number of permutations that commute with a given one (pp. 422–424 and 427 of
-{cite}`Cauchy1845Equations`). Jordan's treatise of 1870 contains these results and the
-representation of permutations by transpositions (nos. 24–33 and 76–79 of {cite}`Jordan1870`).
+{cite}`Cauchy1845Proprietes`), and he proves the formula for the number of permutations of a given
+type and determines how many permutations $R$ satisfy $QR=RP$ for two given permutations $P$ and $Q$
+of the same type (pp. 422–424 and 427 of {cite}`Cauchy1845Equations`). For $Q=P$ this is the number
+of permutations that commute with $P$. Jordan's treatise of 1870 contains the order of a
+permutation, the theorem on conjugate permutations, the number of permutations that commute with a
+given one, and the representation of permutations by transpositions (nos. 24–33 and 76–79 of
+{cite}`Jordan1870`).
 
 Cayley calls it an important theorem that in the group of permutations that belongs to a group of
 order $n$ all cycles of an element have the same length (p. 174 of {cite}`Cayley1878`). Burnside

@@ -3652,10 +3652,10 @@ ex:groups-that-are-not-cyclic:
       and with the exponent 2, and two such groups are isomorphic. They are not cyclic. The fourth one says
       that a group of order p² is not cyclic if and only if its exponent is p. For p = 2 this is the
       statement on groups of order 4. The fifth one is the first claim of part (2): a commutative group with
-      more than one element and with a dense total order is not cyclic. Mathlib derives the additive form,
-      for groups such as ℚ, from it. The last two are the first claim of part (3): the group of permutations
-      of a finite set is commutative, or cyclic, only if the set has at most two elements. That the other
-      subgroups of S₃ are cyclic is not a separate declaration.
+      more than one element and with a dense total order that is compatible with the product is not cyclic.
+      Mathlib derives the additive form, for groups such as ℚ, from it. The last two are the first claim of
+      part (3): the group of permutations of a finite set is commutative, or cyclic, only if the set has at
+      most two elements. That the other subgroups of S₃ are cyclic is not a separate declaration.
     checked: 2027-01-02
   - decl: Rat.exists_forall_mem_zmultiples_inv_natCast
     source: tauceti

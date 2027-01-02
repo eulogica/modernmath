@@ -211,7 +211,8 @@ first cycle of $\varrho'$ can be written in three ways and the second one in two
 
 \begin{proposition}[Number of permutations of a given type]\label{prop:number-of-permutations-of-a-type}
 \uses{def:cycle-type, def:conjugacy-class}
-\earliest{\cite[pp.~422--424 and~427]{Cauchy1845Equations}}
+\earliest{\cite[pp.~422--424 and~427]{Cauchy1845Equations}, where the order of the centraliser of a permutation $P$ is the number of
+  solutions $R$ of the equation $QR=RP$ for $Q=P$}
 \origin{\cite[no.~33]{Jordan1870} for the order of the centraliser; \cite[Proposition~1.3.2, p.~30]{Stanley2012} for the number of permutations}
 Let $n\geq1$, and let $m_1,\dots,m_n\in\mathbb{N}$ with $\sum_{i=1}^nim_i=n$. Let $z=\prod_{i=1}^ni^{m_i}m_i!$. There are exactly
 \[
@@ -374,8 +375,10 @@ subgroups of $S_4$ are $\{1\}$, $V$, $A_4$, and $S_4$.
 In a note of September 1845 Cauchy writes a permutation as a product of circular permutations without common letters. He obtains the order as the least common
 multiple of the orders of these factors, and he states the number of permutations with given numbers of cycles of each length
 \cite[pp.~286--289]{Cauchy1845}. In two further notes of the same autumn he proves that the permutations with the same cycle type as $P$ are the products
-$RPR^{-1}$ \cite[\S II, pp.~347--349]{Cauchy1845Proprietes}, and he proves the number of permutations of a given type and determines the number of
-permutations that commute with a given one \cite[pp.~422--424 and~427]{Cauchy1845Equations}. Jordan's treatise of 1870 contains these results and the
+$RPR^{-1}$ \cite[\S II, pp.~347--349]{Cauchy1845Proprietes}, and he proves the formula for the number of permutations of a given type and determines
+how many permutations $R$ satisfy $QR=RP$ for two given permutations $P$ and $Q$ of the same type
+\cite[pp.~422--424 and~427]{Cauchy1845Equations}. For $Q=P$ this is the number of permutations that commute with $P$. Jordan's treatise of 1870
+contains the order of a permutation, the theorem on conjugate permutations, the number of permutations that commute with a given one, and the
 representation of permutations by transpositions \cite[nos.~24--33 and~76--79]{Jordan1870}.
 
 Cayley calls it an important theorem that in the group of permutations that belongs to a group of order $n$ all cycles of an element have the same length
