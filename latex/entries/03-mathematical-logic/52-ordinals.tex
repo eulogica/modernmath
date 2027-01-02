@@ -1,38 +1,25 @@
 \section{Ordinals}\label{sec:ordinals}
 
-A well-ordered set is a linearly ordered set in which every nonempty subset has a
-least element. Of two well-ordered sets one is always isomorphic to an initial
-segment of the other, and in one way only. The ordinals are chosen representatives of
-the well-ordered sets: an ordinal is the set of all smaller ordinals, every
-well-ordered set is isomorphic to exactly one ordinal, and definitions and proofs run
-along the ordinals by transfinite recursion and induction. This page sets out
-well-ordered sets and their comparison (Definition~\ref{def:well-order},
-Proposition~\ref{prop:well-order-rigidity}, Theorem~\ref{thm:comparison-well-orders},
-and Corollary~\ref{cor:embedded-well-orders}); ordinals, order types, and suprema
-(Definition~\ref{def:ordinal}, Proposition~\ref{prop:ordinals-as-sets},
-Theorem~\ref{thm:order-type}, Propositions~\ref{prop:successor-ordinals}
-and~\ref{prop:order-type-comparison}, Theorem~\ref{thm:burali-forti},
-Definition~\ref{def:supremum-ordinals}, and
-Proposition~\ref{prop:supremum-ordinals}), with the first infinite ordinal $\omega$
-(Proposition~\ref{prop:finite-ordinals}); transfinite induction and recursion
-(Theorem~\ref{thm:transfinite-induction}); the arithmetic of ordinals and the normal
-functions, which preserve suprema of nonempty sets of ordinals whenever the supremum
-belongs to their domain (Definitions~\ref{def:ordinal-arithmetic}
-and~\ref{def:normal-function}, Remark~\ref{rem:ordinal-power-zero},
-Propositions~\ref{prop:normal-function-basic}
-and~\ref{prop:ordinal-arithmetic-laws}, Theorem~\ref{thm:ordinal-division},
-Propositions~\ref{prop:ordinal-division-rules}, \ref{prop:omega-arithmetic},
-and~\ref{prop:limit-ordinal-arithmetic}, and
-Example~\ref{ex:ordinal-arithmetic-failures}); the order types of sums and products
-of well-ordered sets (Definition~\ref{def:sum-product-orders} and
-Proposition~\ref{prop:order-type-sum-product}) and the pairs of ordinals that commute
-under addition (Proposition~\ref{prop:commuting-ordinals}); the enumeration of an
-unbounded class of ordinals (Definition~\ref{def:enumerating-function} and
-Proposition~\ref{prop:enumerating-function}); and the consequences of the axiom of
-choice: the well-ordering theorem, Zorn's lemma, and the existence of maximal chains
-(Theorem~\ref{thm:well-ordering}, Definition~\ref{def:chain-partial-order},
-Theorem~\ref{thm:zorn-lemma}, Corollary~\ref{cor:maximal-chain}, and
-Remark~\ref{rem:ordinals-history}).
+An ordinal is the order type of a well-ordered set, that is, of a linearly ordered set in which
+every nonempty subset has a least element. If one new point is placed before all natural numbers,
+the order type is still $\omega$, that of the natural numbers; if it is placed after them, the
+order type is $\omega+1$, since the new ordered set has a greatest element. Every ordinal is the
+set of all smaller ordinals, every well-ordered set is isomorphic to exactly one ordinal, and
+definitions and proofs run along the ordinals by transfinite recursion and induction.
+
+This page contains the following parts.
+\begin{itemize}
+\item Section~\ref{sec:well-ordered-sets} compares well-ordered sets: of two of them one is
+  isomorphic to an initial segment of the other, and in one way only.
+\item Section~\ref{sec:order-types-transfinite-induction} defines ordinals, order types, and
+  suprema, and proves transfinite induction and recursion.
+\item Section~\ref{sec:ordinal-arithmetic} defines the sum, the product, and the power of ordinals
+  and the normal functions, and proves the rules of arithmetic, with examples where the rules for
+  natural numbers fail.
+\item Section~\ref{sec:enumerating-functions} enumerates the unbounded classes of ordinals.
+\item Section~\ref{sec:well-ordering-zorn} derives the well-ordering theorem, Zorn's lemma, and the
+  existence of maximal chains from the axiom of choice.
+\end{itemize}
 
 The page is set in Zermelo--Fraenkel set theory with the axiom of choice, and the
 axiom of choice is used only from Theorem~\ref{thm:well-ordering} on. A
@@ -1365,11 +1352,11 @@ it belongs to $\mathcal{F}$ and is equal to $M$.
 \end{proof}
 
 \begin{remark}[Equivalents of the axiom of choice]\label{rem:ordinals-history}
-\uses{def:chain-partial-order, thm:well-ordering, thm:zorn-lemma}
+\uses{def:chain-partial-order, thm:well-ordering, thm:zorn-lemma, cor:maximal-chain}
 \origin{\cite[p.~48, after Theorem~5.1, and p.~50, after Theorem~5.4]{Jech2003}}
 On the basis of the other axioms of set theory each of the statements of
-Theorem~\ref{thm:well-ordering} and Theorem~\ref{thm:zorn-lemma} is equivalent to the axiom
-of choice.
+Theorem~\ref{thm:well-ordering}, Theorem~\ref{thm:zorn-lemma}, and
+Corollary~\ref{cor:maximal-chain} is equivalent to the axiom of choice.
 
 For the converse, let $\mathcal{A}$ be a set of nonempty sets. A well-order of
 $\bigcup\mathcal{A}$ gives a choice function on $\mathcal{A}$, whose value at $A$ is the
@@ -1380,7 +1367,9 @@ of them, and the union of a nonempty chain of them is again one of them. So eith
 (1) and (2) gives a maximal one, and so does (3), applied to the complements of the
 graphs in $\mathcal{A}\times\bigcup\mathcal{A}$. The domain of a maximal one is
 $\mathcal{A}$, since otherwise the function could be extended to one more element of
-$\mathcal{A}$.
+$\mathcal{A}$. By Corollary~\ref{cor:maximal-chain} there is a maximal chain of these functions,
+and its union is a maximal one: a function that properly extends the union could be added to the
+chain.
 \end{remark}
 
 \history

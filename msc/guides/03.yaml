@@ -213,6 +213,41 @@
         - entry: 03-mathematical-logic/09-borel-reducibility
           text: Borel reducibility
           about: Reductions and embeddings between equivalence relations.
+03E10:
+  title: Ordinal and cardinal numbers
+  topics: well-orders, cardinal arithmetic, and normal functions
+  description: >-
+    An introduction to ordinals and cardinals: well-ordered sets, transfinite recursion, the
+    sizes of infinite sets, normal functions, and where to start.
+  about:
+    - >-
+      An [ordinal](03-mathematical-logic/52-ordinals) is the order type of a well-ordered set,
+      and the [cardinality](03-mathematical-logic/53-cardinals) of a set is the least ordinal in
+      bijection with it. So two ordinals, such as \(\omega\) and \(\omega+1\), can have the same
+      cardinality.
+    - >-
+      Both paths below start from the page on ordinals. They meet in the
+      [cardinalities of the values of the Veblen functions](03-mathematical-logic/56-normal-functions-ordinals).
+  start:
+    - heading: The sizes of sets
+      entries:
+        - entry: 03-mathematical-logic/52-ordinals
+          text: Ordinals
+          about: Well-ordered sets, transfinite induction and recursion, and ordinal arithmetic.
+        - entry: 03-mathematical-logic/53-cardinals
+          text: Cardinals
+          about: The comparison of the sizes of sets, their arithmetic, and Cantor's theorem.
+        - entry: 03-mathematical-logic/54-cardinal-arithmetic
+          text: Arithmetic of infinite cardinals
+          about: The aleph numbers, the square of an infinite cardinal, and infinite powers.
+    - heading: Order and fixed points
+      entries:
+        - entry: 03-mathematical-logic/52-ordinals
+          text: Ordinals
+          about: The normal functions, and the enumeration of a class of ordinals.
+        - entry: 03-mathematical-logic/56-normal-functions-ordinals
+          text: Normal functions and normal forms of ordinals
+          about: Fixed points, the Cantor normal form, and the Veblen functions.
 03E15:
   title: Descriptive set theory
   topics: standard Borel spaces and Borel reducibility
