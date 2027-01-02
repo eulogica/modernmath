@@ -22581,3 +22581,6 @@ J126 ex:homeomorphism-without-approximate-diagram
 H7D5 sec:almost-transitive-spaces-of-continuous-functions
 H7D6 sec:transitive-norms
 H7D7 def:almost-transitive-norm
+9468 prop:heyting-identities
+9469 ex:distributive-not-heyting
+946A prop:two-valued-heyting-homomorphisms
