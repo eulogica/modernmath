@@ -4,36 +4,28 @@ description: "Normal functions of ordinals and their fixed points, the ordinals 
 (sec-normal-functions)=
 # Normal functions and normal forms of ordinals
 
-A normal function is a strictly increasing function from the class of all ordinals to
-itself that is continuous at limits, such as $\beta\mapsto\alpha+\beta$ or
-$\beta\mapsto\omega^\beta$. Iterating a normal function $\omega$ times leads from any
-ordinal to a fixed point, the fixed points are enumerated by a normal function again,
-and the process can be repeated transfinitely often. This yields large countable
-ordinals such as $\varepsilon_0$, the least solution of $\omega^\varepsilon=\varepsilon$,
-and $\Gamma_0$. This page sets out the fixed points of normal functions and the
-derivative ({prf:ref}`thm-normal-function-fixed-points`,
-{prf:ref}`def-derivative-normal-function`,
-and {prf:ref}`prop-derivative-normal-function`
-and {prf:ref}`prop-fixed-points-sum-product`); the ordinals closed under addition,
-multiplication, or exponentiation ({prf:ref}`def-principal-ordinal`,
-{prf:ref}`prop-principal-ordinals`, {prf:ref}`thm-additively-principal`,
-{prf:ref}`prop-additively-principal-rules`, and
-{prf:ref}`thm-multiplicatively-principal` and {prf:ref}`thm-exponentially-principal`);
-the Cantor normal form ({prf:ref}`thm-cantor-normal-form`,
-{prf:ref}`prop-cantor-normal-form-comparison`, and
-{prf:ref}`ex-cantor-normal-form`); the Veblen functions and the ordinals
-$\varepsilon_\alpha$ and $\Gamma_\alpha$ ({prf:ref}`def-veblen-functions`
-and {prf:ref}`def-epsilon-gamma-numbers`, {prf:ref}`prop-veblen-functions`,
-{prf:ref}`prop-epsilon-numbers`, {prf:ref}`prop-gamma-numbers`,
-{prf:ref}`prop-gamma-numbers-closed`, and {prf:ref}`prop-veblen-cardinality`,
-{prf:ref}`thm-veblen-normal-form`, and {prf:ref}`rem-veblen-indexing`); the order
-topology of ordinals, in which the normal functions are the continuous strictly
-increasing functions ({prf:ref}`def-order-topology-ordinals` and
-{prf:ref}`prop-order-topology-ordinals`
-and {prf:ref}`prop-normal-function-continuous`); and the fixed points of monotone maps of
-complete lattices, which are reached by transfinite iteration
-({prf:ref}`def-transfinite-iteration` and
-{prf:ref}`thm-fixed-points-iteration`).
+A normal function is a strictly increasing function from the class of all ordinals to itself that is
+continuous at limit ordinals, such as $\xi\mapsto\omega^\xi$. Applied again and again, beginning
+with $0$, this function gives $0,1,\omega,\omega^\omega,\dots$, and the supremum of these ordinals
+is $\varepsilon_0$, its least fixed point. Every normal function has fixed points above every
+ordinal, they are enumerated by a normal function again, and the process can be repeated
+transfinitely often. This yields large countable ordinals such as $\varepsilon_0$ and $\Gamma_0$.
+
+This page contains the following parts.
+
+* [](#sec-normal-function-fixed-points) finds the fixed points of normal functions and
+  defines the derivative.
+* [](#sec-principal-ordinals) describes the ordinals closed under addition,
+  multiplication, or exponentiation.
+* [](#sec-cantor-normal-form) writes every ordinal in Cantor normal form and compares
+  two such forms.
+* [](#sec-veblen-functions) defines the Veblen functions and the normal form given by
+  them.
+* [](#sec-epsilon-numbers) treats the ordinals $\varepsilon_\alpha$ and
+  $\Gamma_\alpha$ and the cardinalities of the values of the Veblen functions.
+* [](#sec-ordinals-order-topology) describes the order topology of ordinals, in which
+  the normal functions are the continuous strictly increasing functions, and reaches the fixed
+  points of monotone maps of complete lattices by transfinite iteration.
 
 Greek letters denote ordinals, $\mathrm{Ord}$ is the class of all ordinals, and the
 sums, products, and powers of ordinals are those of ordinal arithmetic
@@ -92,6 +84,9 @@ then $F_i(\sup X)=\sup_{\xi\in X}F_i(\xi)=\sup X$ for every $i\in I$ by
 (3) The first statement is the definition, and the second is
 {prf:ref}`prop-supremum-ordinals`(1).
 :::
+
+For normal functions from an ordinal $\delta$ to itself, where a fixed point need not exist, see
+{prf:ref}`prop-club-fixed-points`.
 
 :::{prf:definition} Derivative of a normal function
 :label: def-derivative-normal-function
@@ -182,6 +177,12 @@ $\alpha^\omega\beta<\alpha^\omega\beta+\gamma\leq\alpha^\omega\beta+\alpha^\omeg
 $\delta\geq\beta+1$, and $\alpha^\omega(\beta+1)$ is the least such fixed point.
 The last statement is the case $\beta=0$, $\gamma=1$.
 :::
+
+Two functions describe the fixed points of a normal function $F$: the function $N$ of
+{prf:ref}`thm-normal-function-fixed-points`, whose value at $\alpha$ is the least fixed point
+that is at least $\alpha$, and the derivative $F'$, which enumerates the fixed points. For
+$F(\xi)=1+\xi$ the fixed points are the infinite ordinals, $N(\alpha)=\max(\omega,\alpha)$, and
+$F'(\alpha)=\omega+\alpha$. So $N(1)=\omega$ and $F'(1)=\omega+1$.
 
 (sec-principal-ordinals)=
 ## Principal ordinals
@@ -519,7 +520,10 @@ $(\omega+1)(\omega+1)$ is $\omega^2+\omega+1$, by
 $\beta=1$. The first exponent $\gamma_1$ of $\alpha$ can be equal to $\alpha$: if
 $\omega^\alpha=\alpha$, then $\omega^\alpha$ is the normal form of $\alpha$ to the base
 $\omega$. The least such ordinal is $\varepsilon_0$, see also
-{prf:ref}`prop-epsilon-numbers`.
+{prf:ref}`prop-epsilon-numbers`. So the iterated normal form to the base $\omega$ is a
+notation only for the ordinals below $\varepsilon_0$; compare
+{prf:ref}`thm-ordinal-notation-values`. For larger ordinals compare
+{prf:ref}`thm-veblen-normal-form`, in which $\varepsilon_0=\varphi_1(0)$.
 :::
 
 (sec-veblen-functions)=
@@ -828,7 +832,8 @@ $\alpha\geq1$, the values of $\varphi^G_\alpha$ are the common fixed points $\ga
 the functions $\varphi^F_\eta$ with $\beta\leq\eta<\beta+\alpha$, and these satisfy
 $\varphi^F_\eta(\gamma)=\varphi^F_\eta(\varphi^F_\beta(\gamma))= \varphi^F_\beta(\gamma)=\gamma$
 for $\eta<\beta$ as well. For example, the functions that start with
-$\alpha\mapsto\varepsilon_\alpha$ are the functions $\varphi_{1+\alpha}$.
+$\alpha\mapsto\varepsilon_\alpha$ are the functions $\varphi_{1+\alpha}$. For $\alpha\geq\omega$
+they are the functions $\varphi_\alpha$ themselves, since $1+\alpha=\alpha$.
 :::
 
 (sec-ordinals-order-topology)=
@@ -1020,6 +1025,12 @@ particular $x_\kappa\leq y$.
 (5) The first statement is (4) for $x=\bot$, and the second is the first for the reverse
 order.
 :::
+
+The iteration can need more than $\omega$ steps. Let $\theta$ be an ordinal, let $L=\theta+1$ be the
+chain of the ordinals at most $\theta$, and let $f(\xi)=\min(\xi+1,\theta)$. By induction
+$f^{(\alpha)}(0)=\min(\alpha,\theta)$, so the first $\alpha$ for which $f^{(\alpha)}(0)$ is a fixed
+point of $f$ is $\theta$. For $\theta=\omega+1$ one has $f(\omega)=\omega+1$, while the supremum of
+the values $f(n)$ with $n<\omega$ is $\omega$.
 
 % history
 

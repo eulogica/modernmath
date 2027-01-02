@@ -1,28 +1,25 @@
 (sec-cardinals)=
 # Cardinals
 
-A cardinal measures the size of a set: two sets have the same cardinality when there is a
-bijection between them. As every set can be well-ordered, every set is in bijection with an
-ordinal, and the cardinality of a set is the least such ordinal. Cardinals are therefore certain
-ordinals, and they are compared as ordinals: a set has an injective function into another if and
-only if its cardinality is at most that of the other. The Schröder–Bernstein theorem says that
-injective functions in both directions give a bijection. This page proves that theorem without the
-axiom of choice ({prf:ref}`thm-schroeder-bernstein`), defines cardinality
-({prf:ref}`def-cardinality` and {prf:ref}`prop-cardinality-basic`), shows that the cardinals are
-well-ordered ({prf:ref}`thm-cardinal-comparability`), and introduces the sum, the product, and
-the power of cardinals, with infinite sums and products ({prf:ref}`def-cardinal-operations` and
-{prf:ref}`prop-cardinality-set-operations` and {prf:ref}`prop-cardinal-operations-laws`). It
-proves the two classical strict inequalities, Cantor's theorem
-({prf:ref}`thm-cantor-cardinality` and {prf:ref}`cor-cardinals-unbounded`) and König's theorem
-({prf:ref}`thm-koenig-sum-product`); it defines successor, limit, and strong limit cardinals and
-the weak powers $\kappa^{<\lambda}$ ({prf:ref}`def-successor-cardinal`,
-{prf:ref}`def-strong-limit-cardinal`, and {prf:ref}`def-weak-cardinal-power` and
-{prf:ref}`prop-limit-cardinals` and {prf:ref}`prop-weak-cardinal-power`); and it treats the
-finite cardinals, which are the natural numbers ({prf:ref}`prop-finite-cardinals`,
-{prf:ref}`def-number-of-elements`, and {prf:ref}`prop-number-of-elements` and
-{prf:ref}`prop-extending-finite-injections`), and the countable sets
-({prf:ref}`prop-countable-sets`). {prf:ref}`rem-choice-cardinals` says where the axiom of choice
-is used.
+Two sets have the same cardinality if there is a bijection between them. The ordinals $\omega$ and
+$\omega+1$ have different order types and the same cardinality: map the greatest element of
+$\omega+1$ to $0$ and every natural number $n$ to $n+1$. By the axiom of choice every set can be
+well-ordered, so it is in bijection with an ordinal, and its cardinality is the least such ordinal.
+Cardinals are therefore certain ordinals, and they are compared as ordinals: a set has an injective
+function into another if and only if its cardinality is at most that of the other.
+
+This page contains the following parts.
+
+* [](#sec-cardinality-comparison) proves the Schröder–Bernstein theorem without the
+  axiom of choice, defines cardinality, and shows that the cardinals are well-ordered.
+* [](#sec-cardinal-operations) introduces the sum, the product, and the power of
+  cardinals, with infinite sums and products.
+* [](#sec-cantor-koenig) proves two strict inequalities, Cantor's theorem and König's
+  theorem.
+* [](#sec-successor-limit-cardinals) defines successor, limit, and strong limit
+  cardinals and the weak powers $\kappa^{<\lambda}$.
+* [](#sec-finite-countable-sets) treats the finite cardinals, which are the natural
+  numbers, and the countable sets, and says where the axiom of choice is used.
 
 Ordinals are von Neumann ordinals: $\alpha=\{\beta:\beta<\alpha\}$, and for
 ordinals $\alpha\leq\beta$ means $\alpha\subseteq\beta$. The least infinite ordinal
