@@ -242,8 +242,8 @@ an equivalent strictly convex norm, while several classical separable spaces hav
 Megginson, which treats the property in detail (pp. 426–427 of {cite}`Megginson1998`). Megginson also attributes the description of strict convexity by supporting hyperplanes, which is condition (6) of {prf:ref}`thm-characterisations-of-strictly-convex-spaces`, to a paper of Ruston of 1949, and the existence of nearest points in closed convex
 subsets of reflexive strictly convex spaces to Day (Theorem 5.1.15, p. 434, and Corollary 5.1.19, p. 435 of {cite}`Megginson1998`).
 
-Mazur and Ulam proved in 1932 that every surjective isometry between real normed spaces is affine; a short proof was given by Nica {cite:p}`Nica2013`. {prf:ref}`thm-isometries-into-strictly-convex-spaces`, in which surjectivity is replaced by a condition on the target, was proved by Baker in 1971, according to Murasko and Szczepański, who follow his proof
-and extend it to other situations (pp. 1–2 and 6 of {cite}`MuraskoSzczepanski2026`). Dovgoshey, Prestin, and Shevchuk report that Baker also proved the converse (Section 4 of {cite}`DovgosheyPrestinShevchuk2023`).
+Mazur and Ulam proved in 1932 that every surjective isometry between real normed spaces is affine; a short proof was given by Nica {cite:p}`Nica2013`. {prf:ref}`thm-isometries-into-strictly-convex-spaces`, in which surjectivity is replaced by a condition on the target, was proved by Baker in 1971, together with the converse. The example for the converse
+follows a paper of Fischer and Muszély of 1967 (pp. 655–657 of {cite}`Baker1971`). Murasko and Szczepański follow the proof of Baker and extend it to other situations (pp. 1–2 and 6 of {cite}`MuraskoSzczepanski2026`).
 
 % formalisation-note
 

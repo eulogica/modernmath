@@ -187,6 +187,7 @@ passing to an equivalent norm (Proposition~\ref{prop:reflexive-permanence}), but
 
 \begin{proposition}[Points between two points]\label{prop:betweenness-in-strictly-convex-spaces}
 \uses{def:strictly-convex-space}
+\origin{\cite[Lemma~2, pp.~655--656]{Baker1971} (for the last assertion of item (2))}
 Let $X$ be strictly convex and let $x,y,p,q\in X$.
 \begin{enumerate}
 \item We have $\|x-p\|+\|p-y\|=\|x-y\|$ if and only if $p\in[x,y]$.
@@ -219,7 +220,8 @@ Theorem~\ref{thm:characterisations-of-strictly-convex-spaces}(5) there are $x\ne
 
 \begin{theorem}[Isometries into strictly convex spaces]\label{thm:isometries-into-strictly-convex-spaces}
 \uses{def:strictly-convex-space}
-\origin{\cite[Theorem~1.1, p.~2, and Lemma~1.2 with its proof, pp.~2 and~6]{MuraskoSzczepanski2026} (for the first assertion)}
+\earliest{\cite[Theorem, pp.~656--657]{Baker1971} (for the first assertion)}
+\origin{\cite[p.~657]{Baker1971} (for the converse); \cite[Theorem~1.1, p.~2, and Lemma~1.2 with its proof, pp.~2 and~6]{MuraskoSzczepanski2026} (for the first assertion)}
 Let $X$ and $Y$ be real normed spaces, and let $f\colon X\to Y$ be a map with $\|f(x)-f(y)\|=\|x-y\|$ for all $x,y\in X$. If $Y$ is strictly convex, then the map $x\mapsto f(x)-f(0)$ is linear.
 
 Conversely, if $Y$ is not strictly convex, then there is a map $f\colon\mathbb{R}\to Y$ with $f(0)=0$ and $\|f(s)-f(t)\|=|s-t|$ for all $s,t\in\mathbb{R}$ that is not linear.
@@ -243,8 +245,8 @@ an equivalent strictly convex norm, while several classical separable spaces hav
 Megginson, which treats the property in detail \cite[pp.~426--427]{Megginson1998}. Megginson also attributes the description of strict convexity by supporting hyperplanes, which is condition (6) of Theorem~\ref{thm:characterisations-of-strictly-convex-spaces}, to a paper of Ruston of 1949, and the existence of nearest points in closed convex
 subsets of reflexive strictly convex spaces to Day \cite[Theorem~5.1.15, p.~434, and Corollary~5.1.19, p.~435]{Megginson1998}.
 
-Mazur and Ulam proved in 1932 that every surjective isometry between real normed spaces is affine; a short proof was given by Nica \cite{Nica2013}. Theorem~\ref{thm:isometries-into-strictly-convex-spaces}, in which surjectivity is replaced by a condition on the target, was proved by Baker in 1971, according to Murasko and Szczepański, who follow his proof
-and extend it to other situations \cite[pp.~1--2 and~6]{MuraskoSzczepanski2026}. Dovgoshey, Prestin, and Shevchuk report that Baker also proved the converse \cite[Section~4]{DovgosheyPrestinShevchuk2023}.
+Mazur and Ulam proved in 1932 that every surjective isometry between real normed spaces is affine; a short proof was given by Nica \cite{Nica2013}. Theorem~\ref{thm:isometries-into-strictly-convex-spaces}, in which surjectivity is replaced by a condition on the target, was proved by Baker in 1971, together with the converse. The example for the converse
+follows a paper of Fischer and Muszély of 1967 \cite[pp.~655--657]{Baker1971}. Murasko and Szczepański follow the proof of Baker and extend it to other situations \cite[pp.~1--2 and~6]{MuraskoSzczepanski2026}.
 
 % formalisation-note
 
