@@ -24,9 +24,11 @@ characteristic of $K$ does not divide $n$.
 :label: def-j-invariant
 
 The *$j$-invariant* of an elliptic curve $E$ over $K$ is the element
+
 $$
 j(E)=\frac{c_4^3}{\Delta}\in K .
 $$
+
 :::
 
 :::{prf:proposition} Invariance
@@ -82,9 +84,11 @@ So every element of $K$ is the $j$-invariant of an elliptic curve over $K$.
 
 :::{prf:proof}
 (1) Let $k=1/(j-1728)$. The equation has $a_1=1$, $a_2=a_3=0$, $a_4=-36k$, and $a_6=-k$. Hence $b_2=1$, $b_4=-72k$, $b_6=-4k$, $b_8=-k-1296k^2$, and
+
 $$
 c_4=1+1728k,\qquad\Delta=k+3456k^2+1728^2k^3=k(1+1728k)^2 .
 $$
+
 Here $1+1728k=j/(j-1728)$. So $\Delta=j^2/(j-1728)^3\neq0$ and $c_4^3/\Delta=j$.
 
 (2) Here $a_3=1$ and all other coefficients are $0$. So $b_6=1$ and $b_2=b_4=b_8=0$, which gives $c_4=0$ and $\Delta=-27$.
@@ -102,14 +106,16 @@ Let $K$ be a separably closed field. Two elliptic curves $E$ and $E'$ over $K$ a
 
 :::{prf:proof}
 Isomorphic curves have the same $j$-invariant by {prf:ref}`prop-j-invariant-invariance`(1). Let $j(E)=j(E')=j$. By {prf:ref}`thm-weierstrass-normal-forms` we may assume that both equations have a normal form. By {prf:ref}`prop-j-invariant-invariance`(2) and the last statement of that
-theorem they have the same normal form in characteristic $2$ and $3$. In each case we give a change of variables that takes $E$ to $E'$. We denote the coefficients of $E'$ by a prime.
+theorem, in characteristics $2$ and $3$ the value of $j$ determines which of the two types of normal form occurs. The coefficients of the two equations may still differ. In each case we give a change of variables that takes $E$ to $E'$. We denote the coefficients of $E'$ by a prime.
 
 *Characteristic different from $2$ and $3$.* Let $E$ be $y^2=x^3+Ax+B$ and let $E'$ be $y^2=x^3+A'x+B'$. The change $(u,0,0,0)$ takes $E$ to $E'$ if $u^4A'=A$ and $u^6B'=B$. If $j=0$, then $A=A'=0$ and $B,B'\neq0$, and we take a root $u$ of $X^6-B/B'$. If $j=1728$, then $B=B'=0$ and $A,A'\neq0$, and we take a root $u$ of
 $X^4-A/A'$. In the other cases $A,A',B,B'$ are not zero. The equation $j(E)=j(E')$ gives $A^3(4A'^3+27B'^2)=A'^3(4A^3+27B^2)$, and hence $A^3B'^2=A'^3B^2$. Let $w=\dfrac{A'B}{AB'}$. Then
+
 $$
 w^2=\frac{A'^2B^2}{A^2B'^2}=\frac{A}{A'}\qquad\text{and}\qquad w^3=w\cdot\frac A{A'}=\frac B{B'} .
 $$
-We take a root $u$ of $X^2-w$.
+
+We take a root $u$ of $X^2-w$. All the binomials used in this case are separable, since their constant terms are nonzero and their exponents are nonzero in $K$.
 
 *Characteristic $3$.* If $j\neq0$, then $E$ is $y^2=x^3+a_2x^2+a_6$ with $a_2\neq0$, and $a_6=-a_2^3/j$. The same holds for $E'$. We take a root $u$ of $X^2-a_2/a_2'$. The change $(u,0,0,0)$ takes $E$ to $y^2=x^3+a_2'x^2+u^{-6}a_6$, and $u^{-6}a_6=-(u^{-2}a_2)^3/j=a_6'$. If $j=0$, then $E$ is
 $y^2=x^3+a_4x+a_6$ with $\Delta=-a_4^3\neq0$. We take a root $u$ of $X^4-a_4/a_4'$ and a root $r$ of $X^3+a_4X+a_6-u^6a_6'$. This polynomial is separable, because its derivative is the constant $a_4\neq0$. The change $(u,r,0,0)$ gives $a_1'=a_3'=0$, $a_2'=u^{-2}\cdot3r=0$, the coefficient $u^{-4}(a_4+3r^2)=a_4'$ of
@@ -117,13 +123,17 @@ $x$, and the constant coefficient $u^{-6}(a_6+ra_4+r^3)=a_6'$. So it takes $E$ t
 
 *Characteristic $2$.* If $j\neq0$, then $E$ is $y^2+xy=x^3+a_2x^2+1/j$, and $E'$ is $y^2+xy=x^3+a_2'x^2+1/j$. We take a root $s$ of $X^2+X+a_2+a_2'$, whose derivative is $1$. The change $(1,0,s,0)$ does not change the coefficients $a_1=1$, $a_3=0$, $a_4=0$, and $a_6$, and it takes $a_2$ to $a_2-s-s^2=a_2'$. If $j=0$, then
 $E$ is $y^2+a_3y=x^3+a_4x+a_6$ with $\Delta=a_3^4\neq0$. We take successively a root $u$ of $X^3-a_3/a_3'$, a root $s$ of
+
 $$
 X^4+a_3X+a_4+u^4a_4',
 $$
+
 and, with $r=s^2$, a root $t$ of
+
 $$
 X^2+a_3X+a_6+ra_4+r^3+u^6a_6' .
 $$
+
 The derivatives of the last two polynomials are the constant $a_3\neq0$. So they are separable. The change $(u,r,s,t)$ gives the new coefficients $a_1'=0$, $u^{-2}(3r-s^2)=0$, $u^{-3}a_3=a_3'$, $u^{-4}(a_4-sa_3+3r^2)=u^{-4}(a_4+a_3s+s^4)=a_4'$, and $u^{-6}(a_6+ra_4+r^3-ta_3-t^2)=a_6'$. So it takes $E$ to $E'$.
 :::
 
@@ -143,9 +153,11 @@ field, the extension $M/K$ is separable, and $\overline K/M$ is purely inseparab
 :label: def-elliptic-curve-automorphism
 
 Let $E$ be an elliptic curve over $K$. An *automorphism* of $E$ over $K$ is an admissible change of variables $\tau$ over $K$ with $E^\tau=E$. By {prf:ref}`prop-weierstrass-change-group` the automorphisms of $E$ over $K$ form a group, which we denote by $\operatorname{Aut}_K(E)$. The change of variables
+
 $$
 \iota=(-1,\,0,\,-a_1,\,-a_3),\qquad\iota(x,y)=(x,\,-y-a_1x-a_3)
 $$
+
 belongs to it.
 :::
 
@@ -189,12 +201,14 @@ If $j(E)\neq0,1728$, then $A,B\neq0$ by {prf:ref}`prop-j-invariant-normal-forms`
 $a_2'=u^{-2}a_2$ and $a_4'=u^{-4}\cdot2ra_2$. So $E^\tau=E$ implies $u^2=1$ and $r=0$, and there are exactly two automorphisms.
 
 (4) Let the characteristic be $2$. For $E$ of the form in (4) we have $a_1'=0$, and the conditions for $E^\tau=E$ are
+
 $$
 \begin{aligned}
 3r-s^2&=0,&a_3&=u^3a_3,\\
 a_4-sa_3+3r^2&=u^4a_4,&a_6+ra_4+r^3-ta_3-t^2&=u^6a_6 .
 \end{aligned}
 $$
+
 Since $a_3\neq0$, they mean that $r=s^2$, $u^3=1$, $s^4+a_3s+(1+u)a_4=0$, and $t^2+a_3t+s^6+a_4s^2=0$. Now let $j(E)\neq0$. Then we may assume that $E$ is $y^2+xy=x^3+a_2x^2+a_6$. The condition $a_1'=1$ gives $u=1$, $a_3'=0$ gives $r=0$, $a_4'=0$ gives $t=0$, and $a_2'=a_2$ gives $s+s^2=0$. So $s\in\{0,1\}$, and there are exactly
 two automorphisms.
 
@@ -206,9 +220,11 @@ polynomial for $s$ has the constant derivative $a_3\neq0$ and four roots, and fo
 :label: def-quadratic-twist-elliptic-curve
 
 Let the characteristic of $K$ be different from $2$, let $E$ be an elliptic curve over $K$ of the form $y^2=x^3+a_2x^2+a_4x+a_6$, and let $d\in K^\times$. The *quadratic twist* of $E$ by $d$ is the Weierstrass equation
+
 $$
 E_d\colon\quad y^2=x^3+da_2x^2+d^2a_4x+d^3a_6 .
 $$
+
 :::
 
 :::{prf:theorem} Quadratic twists
@@ -233,7 +249,7 @@ therefore assume that $E$ is $y^2=x^3+Ax+B$ with $A,B\neq0$ if the characteristi
 (2) If $d/d'$ is a square in $K$, we use (1) with $L=K$. Conversely let $(u,r,s,t)$ take $E_d$ to $E_{d'}$. Since $a_1$ and $a_3$ are zero for both curves, we have $s=t=0$. If the characteristic is not $3$, then the coefficients of $x^2$ give $r=0$. So $d'^2A=u^{-4}d^2A$ and $d'^3B=u^{-6}d^3B$. Hence $(d/d')^2=u^4$ and $(d/d')^3=u^6$, and $d/d'=u^2$. If the characteristic is
 $3$, then the coefficients of $x$ give $2rda_2=0$, and so $r=0$. The coefficients of $x^2$ give $d'a_2=u^{-2}da_2$. So $d/d'=u^2$.
 
-(3) We may assume that $E'$ has the same normal form as $E$. If the characteristic is not $3$, let $E'$ be $y^2=x^3+A'x+B'$. As in the proof of {prf:ref}`thm-j-invariant-classification` we have $A^3B'^2=A'^3B^2$. For $d=\dfrac{AB'}{A'B}$ this gives $d^2=A'/A$ and $d^3=B'/B$, that is, $E'=E_d$. If the characteristic is $3$, let $E'$ be $y^2=x^3+a_2'x^2+a_6'$. By
+(3) We may put $E'$ in the same type of normal form as $E$. If the characteristic is not $3$, let $E'$ be $y^2=x^3+A'x+B'$. As in the proof of {prf:ref}`thm-j-invariant-classification` we have $A^3B'^2=A'^3B^2$. For $d=\dfrac{AB'}{A'B}$ this gives $d^2=A'/A$ and $d^3=B'/B$, that is, $E'=E_d$. If the characteristic is $3$, let $E'$ be $y^2=x^3+a_2'x^2+a_6'$. By
 {prf:ref}`prop-j-invariant-normal-forms`(2) we have $a_2^3/a_6=a_2'^3/a_6'$. For $d=a_2'/a_2$ this gives $d^3=a_6'/a_6$, that is, $E'=E_d$.
 
 By {prf:ref}`thm-elliptic-curve-given-j` and {prf:ref}`thm-weierstrass-normal-forms`(1) there is an elliptic curve $E$ of the given form with $j(E)=j$. So the last claim follows from (2) and (3).

@@ -2,7 +2,7 @@
 
 An elliptic curve over a field $K$ is given by a Weierstrass equation, that is, by a cubic equation $y^2+a_1xy+a_3y=x^3+a_2x^2+a_4x+a_6$ with coefficients in $K$ whose discriminant $\Delta$ is not zero. The discriminant is a polynomial in the
 coefficients. It is not zero if and only if the cubic curve of the equation has no singular point, that is, no point over an algebraic closure of $K$ at which both partial derivatives of the equation are zero. For example, the equation $y^2=x^3+Ax+B$ has the discriminant $-16(4A^3+27B^2)$. So over a field of
-characteristic $2$ this equation never gives an elliptic curve, and the terms $a_1xy$ and $a_3y$ are needed there. The points of an elliptic curve, together with one point at infinity, form an abelian group. This is the subject of Page~\ref{sec:group-law-elliptic-curve}.
+characteristic $2$ this equation never gives an elliptic curve, and every elliptic curve in Weierstrass form has at least one of $a_1$ and $a_3$ nonzero. The affine points of an elliptic curve, together with its point at infinity, form an abelian group. This is the subject of Page~\ref{sec:group-law-elliptic-curve}.
 
 This page contains
 \begin{itemize}
@@ -212,7 +212,7 @@ The next proposition shows that the admissible changes of variables are not a sp
 \begin{proposition}[Linear maps between Weierstrass equations]\label{prop:weierstrass-change-projective}
 \uses{def:weierstrass-change, def:weierstrass-points}
 \source{\cite[Chapter~II, Theorem~2.4(b), p.~53]{Milne2006} for elliptic curves and isomorphisms of the projective curves}
-Let $E$ and $E'$ be Weierstrass equations over $K$, and let $T\colon K^3\to K^3$ be a bijective linear map that maps the line spanned by $(0,1,0)$ onto itself and satisfies $F_E\circ T=cF_{E'}$ for some $c\in K^\times$. Then there are a unique admissible
+Let $E$ and $E'$ be Weierstrass equations over $K$, and let $T\colon K^3\to K^3$ be a bijective linear map that maps the line spanned by $(0,1,0)$ onto itself and satisfies $F_E\circ T=cF_{E'}$ in $K[X,Y,Z]$ for some $c\in K^\times$. Then there are a unique admissible
 change of variables $\tau=(u,r,s,t)$ over $K$ and a unique $d\in K^\times$ with
 \[
 T(X,Y,Z)=d\,(u^2X+rZ,\ u^3Y+u^2sX+tZ,\ Z),
@@ -233,7 +233,7 @@ $\tau$ are determined by $T$. Finally $W_E(\tau(x,y))=F_E(T(x,y,1))=c\,W_{E'}(x,
 
 \begin{theorem}[The discriminant and singular points]\label{thm:weierstrass-singular-point}
 \uses{def:weierstrass-points, def:weierstrass-equation, def:separable-extension}
-\source{\cite[Section~2, pp.~180 and~182]{Tate1974}; \cite[Chapter~II, Theorem~2.4(a), p.~53]{Milne2006}; \cite[Section~8.1, p.~312, and Proposition~8.1.3, p.~314]{DiamondShurman2005}}
+\source{\cite[Section~2, pp.~180 and~182]{Tate1974}; \cite[Chapter~II, Theorem~2.4(a), p.~53]{Milne2006}; \cite[Section~8.1, pp.~312--314]{DiamondShurman2005} for the geometric criterion and uniqueness of the singular point}
 Let $E$ be a Weierstrass equation over $K$.
 \begin{enumerate}
 \item If $\Delta\neq0$, then for every extension field $L$ of $K$ all points of $E(L)$ are nonsingular.
@@ -374,15 +374,15 @@ points of $E(K)$ are nonsingular, but $E$ is not nonsingular. In the same way th
 \history
 
 Tate's survey of the arithmetic of elliptic curves, which appeared in 1974, contains the general equation with the coefficients $a_1$, $a_2$, $a_3$, $a_4$, and $a_6$, the quantities $b_i$, $c_i$, and $\Delta$, the relations between them, and the rules for their transformation \cite[Section~2, pp.~179--181]{Tate1974}. Tate calls it a Weierstrass equation because, if the characteristic is not $2$ or $3$, a
-linear change of the variables gives the equation of Weierstrass between the function $\wp$ and its derivative \cite[Section~2, p.~180]{Tate1974}. He states that the curve is nonsingular if and only if $\Delta\neq0$, and he describes the singular curves with a node and with a cusp \cite[Section~2, pp.~180--182]{Tate1974}. Milne reports that Tate first wrote out these formulas for an
+linear change of the variables gives the equation of Weierstrass between the function $\wp$ and its derivative \cite[Section~2, p.~180]{Tate1974}. He states that the curve is nonsingular if and only if $\Delta\neq0$, and he describes the singular curves with a node and with a cusp \cite[Section~2, pp.~180--182]{Tate1974}. Milne reports that Tate wrote out these formulas for an
 arbitrary characteristic in a letter to Cassels \cite[Chapter~II, Section~2, p.~54]{Milne2006}.
 
 The books of Milne and of Bombieri and Gubler obtain the Weierstrass equation from a curve of genus $1$ by the Riemann--Roch theorem \cite[Chapter~II, Section~1, pp.~47--48]{Milne2006}, \cite[Section~8.3.4, pp.~241--242]{BombieriGubler2006}. Diamond and Shurman define an elliptic curve by its Weierstrass equation, as on this page, and leave the
 transformation formulas to the reader as an exercise \cite[Section~8.1, p.~310, and Exercise~8.1.1, pp.~314--315]{DiamondShurman2005}. Milne states that every isomorphism of elliptic curves that maps the point $O$ to the point $O$ is given by an admissible change of variables \cite[Chapter~II, Theorem~2.4(b), p.~53]{Milne2006}.
 Proposition~\ref{prop:weierstrass-change-projective} is about linear maps, and it holds also for equations with $\Delta=0$.
 
-Angdinata and Xu prove that a singular point implies $\Delta=0$ by a translation of this point to $(0,0)$ \cite[Section~2.2, p.~6:5]{AngdinataXu2023}. Diamond and Shurman state that the coordinates of the singular point of a singular equation belong to the ground field \cite[Section~8.1, p.~313]{DiamondShurman2005}. By
-Example~\ref{ex:weierstrass-equations}(4) this needs a condition on the field, such as the one in Theorem~\ref{thm:weierstrass-singular-point}(3).
+Angdinata and Xu prove that a singular point implies $\Delta=0$ by a translation of this point to $(0,0)$ \cite[Section~2.2, p.~6:5]{AngdinataXu2023}. In the first printing of their book, Diamond and Shurman assert that the singular point has coordinates in the ground field \cite[Section~8.1, p.~313, and Exercise~8.1.5(a), p.~316]{DiamondShurman2005}. Shurman's corrections to the third printing add a perfectness hypothesis in characteristic $2$ (correction to p.~316, line~$-15$ of that printing), and also apply to earlier printings \cite[pp.~1, 5]{Shurman2016ModularFormsErrata}.
+The analogous obstruction in characteristic $3$ is not covered by that correction. Example~\ref{ex:weierstrass-equations}(4) gives counterexamples in both characteristics, and Theorem~\ref{thm:weierstrass-singular-point}(3) gives sufficient conditions for rationality.
 
 % formalisation-note
 

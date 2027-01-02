@@ -7,7 +7,7 @@ $(x_0,y_0)$ of the group has the order $3$ if and only if $x_0$ is a root of $\p
 This page contains
 \begin{itemize}
 \item the first coordinates of $P+Q$, $P-Q$, and $2P$ as functions of the first coordinates of $P$ and $Q$ (Lemma~\ref{lem:weierstrass-first-coordinates});
-\item the division polynomials $\psi_n$ and the polynomials $\varphi_n$ (Definition~\ref{def:division-polynomials}), with their degrees and leading coefficients (Proposition~\ref{prop:division-polynomials-degree});
+\item the division polynomials $\psi_n$ and the polynomials $\varphi_n$ (Definition~\ref{def:division-polynomials}), with their degree bounds and coefficients at those bounds (Proposition~\ref{prop:division-polynomials-degree});
 \item the general equation and its generic point (Definition~\ref{def:weierstrass-generic-point}), the transfer of identities from it to all Weierstrass equations (Lemma~\ref{lem:weierstrass-generic-transfer}), and the multiples of the generic point (Lemma~\ref{lem:generic-point-multiples});
 \item the relations between the division polynomials (Theorem~\ref{thm:division-polynomials-relations} and Corollary~\ref{cor:division-polynomials-doubling});
 \item the theorem on the multiples of a point (Theorem~\ref{thm:division-polynomials-multiples}), and its consequence that $\varphi_n$ and $\psi_n^2$ are relatively prime (Corollary~\ref{cor:division-polynomials-coprime});
@@ -64,7 +64,7 @@ which is symmetric in $X_1$, $X_2$, and $X_3$. If $x_1\neq x_2$, then for every 
 \[
 e^2x_+=(y_1-y_2)^2+a_1(y_1-y_2)e-(a_2+x_1+x_2)e^2 ,
 \]
-and for $x_-$ we replace $y_2$ by $y_2'$. So that we can divide by $4$ in every characteristic, we first reduce the claims to the case of indeterminates over $\mathbb{Z}$. They are identities between rational functions in the numbers $a_1,a_2,a_3,x_1,x_2,y_1,y_2$. Indeed, $a_4$ and $a_6$ are determined by these numbers, since
+and for $x_-$ we replace $y_2$ by $y_2'$. We first prove the identities over a ring of indeterminates in which we can cancel $4$ and $16$. We then specialise the resulting identities, even in characteristic $2$. They are identities between rational functions in the numbers $a_1,a_2,a_3,x_1,x_2,y_1,y_2$. Indeed, $a_4$ and $a_6$ are determined by these numbers, since
 $W_E(x_1,y_1)-W_E(x_2,y_2)=0$ is a linear equation for $a_4$ with the coefficient $-(x_1-x_2)$, and then $W_E(x_1,y_1)=0$ gives $a_6$. So it suffices to prove them if these numbers are indeterminates over $\mathbb{Z}$, in the ring $\mathbb{Z}[a_1,a_2,a_3,x_1,x_2,y_1,y_2,e^{-1}]$, because the homomorphisms from this ring to $K$ give all cases. In
 this ring $2$ is not a zero divisor.
 
@@ -141,14 +141,14 @@ If $R\to S$ is a homomorphism of rings, then the polynomials that belong to the 
 
 \begin{proposition}[Degrees and leading coefficients]\label{prop:division-polynomials-degree}
 \uses{def:division-polynomials}
-\source{\cite[Section~2, p.~486]{Schoof1985} for (1), for the equations $y^2=x^3+Ax+B$ over finite fields whose characteristic does not divide $6n$; \cite[Section~8.4, p.~334]{DiamondShurman2005} for (2), for the equations $y^2=x^3-g_2x-g_3$ in characteristic $0$}
+\source{\cite[Section~2, p.~486]{Schoof1985} for the degrees in (1), with $f_n=2p_n$ for even $n$, for the equations $y^2=x^3+Ax+B$ over finite fields whose characteristic does not divide $6n$; \cite[Section~8.4, p.~334]{DiamondShurman2005} for (2), for the equations $y^2=x^3-g_2x-g_3$ in characteristic $0$}
 Let $E$ be a Weierstrass equation over $R$, and let $n\geq1$.
 \begin{enumerate}
 \item If $n$ is odd, then the degree of $p_n$ is at most $(n^2-1)/2$, and the coefficient of $x^{(n^2-1)/2}$ is $n$. If $n$ is even, then the degree of $p_n$ is at most $(n^2-4)/2$, and the coefficient of $x^{(n^2-4)/2}$ is $n/2$.
 \item The degree of $q_n$ is at most $n^2-1$, and the coefficient of $x^{n^2-1}$ is $n^2$.
-\item The polynomial $\varphi_n$ is monic of degree $n^2$.
+\item The degree of $\varphi_n$ is at most $n^2$, and the coefficient of $x^{n^2}$ is $1$. In particular, if $1\neq0$ in $R$, then $\varphi_n$ is monic of degree $n^2$.
 \end{enumerate}
-Here $n$, $n/2$, and $n^2$ denote the images of these integers in $R$.
+A degree bound allows the zero polynomial. Here $n$, $n/2$, and $n^2$ denote the images of these integers in $R$.
 \end{proposition}
 
 \begin{proof}
@@ -164,15 +164,15 @@ The coefficient of $x^{d_n}$ is $16\cdot\frac{m+2}2\cdot\bigl(\frac m2\bigr)^3-(
 
 Let $n=2m$. If $m$ is even, then $d_m+d_{m+2}+2d_{m-1}=\frac12(m^2-4+(m+2)^2-4)+(m-1)^2-1=2m^2-2=d_n$, and also $d_m+d_{m-2}+2d_{m+1}=2m^2-2$. The coefficient is
 \[
-\tfrac m2\Bigl(\tfrac{m+2}2(m-1)^2-\tfrac{m-2}2(m+1)^2\Bigr)=\tfrac m4\bigl((m^3-3m+2)-(m^3-3m-2)\bigr)=m .
+\tfrac m2\Bigl(\tfrac{m+2}2(m-1)^2-\tfrac{m-2}2(m+1)^2\Bigr)=\tfrac m2\cdot 2=m .
 \]
-If $m$ is odd, then $d_m+d_{m+2}+2d_{m-1}=\frac12(m^2-1+(m+2)^2-1)+(m-1)^2-4=2m^2-2$, and also $d_m+d_{m-2}+2d_{m+1}=2m^2-2$. The coefficient is $m\bigl((m+2)\bigl(\frac{m-1}2\bigr)^2-(m-2)\bigl(\frac{m+1}2\bigr)^2\bigr)=m$ by the same calculation. All these numbers are integers, and the equations between them hold in $\mathbb{Z}$, and hence in $R$.
+The expression in parentheses is $2$ because $(m+2)(m-1)^2-(m-2)(m+1)^2=4$ in $\mathbb{Z}$. If $m$ is odd, then $d_m+d_{m+2}+2d_{m-1}=\frac12(m^2-1+(m+2)^2-1)+(m-1)^2-4=2m^2-2$, and also $d_m+d_{m-2}+2d_{m+1}=2m^2-2$. The coefficient is $m\bigl((m+2)\bigl(\frac{m-1}2\bigr)^2-(m-2)\bigl(\frac{m+1}2\bigr)^2\bigr)=m$ by the same calculation. All these numbers are integers, and the equations between them hold in $\mathbb{Z}$, and hence in $R$.
 
 (2) If $n$ is odd, then $q_n=p_n^2$, and the claim is clear from (1). If $n$ is even, then
 $q_n=D\,p_n^2$, and the claim follows from $3+2d_n=n^2-1$ and $4(n/2)^2=n^2$.
 
 (3) For $n=1$ we have $\varphi_1=x$. Let $n\geq2$. By (2) the degree of $xq_n$ is at most $n^2$, and the coefficient of $x^{n^2}$ is $n^2$. From $xq_n$ we subtract a polynomial of at most the same degree, in which this coefficient is $n^2-1$, as we show now. If $n$ is odd and $n\geq3$, then $3+d_{n+1}+d_{n-1}=n^2$, and the coefficient of $x^{n^2}$
-in $D\,p_{n+1}p_{n-1}$ is $4\cdot\frac{n+1}2\cdot\frac{n-1}2=n^2-1$. If $n$ is even, then $d_{n+1}+d_{n-1}=n^2$, and the coefficient of $x^{n^2}$ in $p_{n+1}p_{n-1}$ is $(n+1)(n-1)=n^2-1$.
+in $D\,p_{n+1}p_{n-1}$ is $4\cdot\frac{n+1}2\cdot\frac{n-1}2=n^2-1$. If $n$ is even, then $d_{n+1}+d_{n-1}=n^2$, and the coefficient of $x^{n^2}$ in $p_{n+1}p_{n-1}$ is $(n+1)(n-1)=n^2-1$. Thus the coefficient in $\varphi_n$ is $n^2-(n^2-1)=1$. This gives the exact degree when $1\neq0$ in $R$.
 \end{proof}
 
 \subsection{The generic point}
@@ -340,7 +340,7 @@ We multiply by $q_{n+1}^2q_n^2$. The left side becomes $q_{2n+1}(x_{2n+1}+x)=\va
 
 \begin{theorem}[Multiples of a point]\label{thm:division-polynomials-multiples}
 \uses{def:division-polynomials, thm:weierstrass-group-law}
-\source{\cite[Section~2, Propositions~2.1 and~2.2, p.~486]{Schoof1985} for elliptic curves $y^2=x^3+Ax+B$ over finite fields of characteristic different from $2$ and $3$; \cite[Section~7.1, p.~254]{DiamondShurman2005} for elliptic curves $y^2=4x^3-g_2x-g_3$ in characteristic $0$}
+\source{\cite[Section~2, Propositions~2.1 and~2.2, p.~486]{Schoof1985} for the criterion away from $E[2]$ in (2) and the first coordinate in (3), for elliptic curves $y^2=x^3+Ax+B$ over finite fields of characteristic different from $2$ and $3$; \cite[Section~7.1, p.~254]{DiamondShurman2005} for the division-polynomial criterion in (2) and the rational-coordinate formula in (3) for elliptic curves $y^2=4x^3-g_2x-g_3$ in characteristic $0$}
 Let $E$ be a Weierstrass equation over $K$, let $P=(x_0,y_0)$ be an affine point in $E_{\mathrm{ns}}(K)$, and let $n\geq1$.
 \begin{enumerate}
 \item The elements $\varphi_n(x_0)$ and $q_n(x_0)$ of $K$ are not both $0$.
@@ -411,11 +411,11 @@ Lemma~\ref{lem:weierstrass-first-coordinates}(3) the first coordinate of $2Q$ ha
 
 \history
 
-Schoof uses the division polynomials of the equation $y^2=x^3+Ax+B$ to compute the number of points of an elliptic curve over a finite field whose characteristic is not $2$ or $3$ \cite{Schoof1985}. He lists $\psi_1,\dots,\psi_4$ and the recursion, gives the degrees if the characteristic does not divide $n$, and states the formulas for the point $nP$, for whose proof he refers
+Schoof uses the division polynomials of the equation $y^2=x^3+Ax+B$ to compute the number of points of an elliptic curve over a finite field whose characteristic is not $2$ or $3$ \cite{Schoof1985}. He lists $\psi_1,\dots,\psi_4$ and the recursion. His $f_n$ equals $p_n$ for odd $n$ and $2p_n$ for even $n$. He gives the degrees if the characteristic does not divide $n$, and states the formulas for the point $nP$, for whose proof he refers
 to a book of Lang \cite[Section~2, pp.~485--486]{Schoof1985}. Diamond and Shurman state the formula for $nP$ over fields of characteristic $0$ and for equations $y^2=4x^3-g_2x-g_3$ \cite[Section~7.1, p.~254]{DiamondShurman2005}. They also give the leading term of $\psi_n^2$, in characteristic $0$ and for equations $y^2=x^3-g_2x-g_3$ \cite[Section~8.4, p.~334]{DiamondShurman2005}.
 
-For the general Weierstrass equation the recursion and the formula for $nP$ are stated in papers of Couveignes, Ezome, and Lercier \cite[Section~2.2.1, pp.~10--11]{CouveignesEzomeLercier2009} and of Jin \cite[Section~1.2, pp.~6--7]{Jin2015}. The first paper also states the relation of Theorem~\ref{thm:division-polynomials-relations}(2) \cite[Section~2.2.1, (30), p.~11]{CouveignesEzomeLercier2009}, and the
-second one the relation of Theorem~\ref{thm:division-polynomials-relations}(3) \cite[Remark~15, p.~6]{Jin2015}. The relation~(2) is given there without a reference. For the other statements both papers refer to a book of Enge.
+Couveignes, Ezome, and Lercier give the recursion and the coordinates of multiples on the universal curve with $\Delta$ inverted \cite[Section~2.2.1, pp.~10--11]{CouveignesEzomeLercier2009}. In their formula for $\psi_4$ on p. 10 the last term inside the parentheses is printed as $-B_6^6$. The calculation of $w_4$ above gives $-b_6^2$ in our notation.
+Their equation (30) gives the relation in Theorem~\ref{thm:division-polynomials-relations}(2) for $m>n>1$. Jin states the relation in part (3) for all integer indices and gives the formula for multiples on a generic smooth curve in characteristic zero \cite[Section~1.2, Remark~15 and Proposition~18, pp.~6--7]{Jin2015}. Both papers refer to a book of Enge.
 
 The proofs on this page were written for it. They use only the group law and the formulas of the addition, which are in the survey of Tate \cite[Section~2, p.~181]{Tate1974}: the relations are proved for a generic point by means of the symmetric polynomial $H$, and the curve with a cusp shows that the generic point has infinite order.
 

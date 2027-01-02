@@ -8,7 +8,7 @@ $(x_0,y_0)$ of the group has the order $3$ if and only if $x_0$ is a root of $\p
 This page contains
 
 - the first coordinates of $P+Q$, $P-Q$, and $2P$ as functions of the first coordinates of $P$ and $Q$ ({prf:ref}`lem-weierstrass-first-coordinates`);
-- the division polynomials $\psi_n$ and the polynomials $\varphi_n$ ({prf:ref}`def-division-polynomials`), with their degrees and leading coefficients ({prf:ref}`prop-division-polynomials-degree`);
+- the division polynomials $\psi_n$ and the polynomials $\varphi_n$ ({prf:ref}`def-division-polynomials`), with their degree bounds and coefficients at those bounds ({prf:ref}`prop-division-polynomials-degree`);
 - the general equation and its generic point ({prf:ref}`def-weierstrass-generic-point`), the transfer of identities from it to all Weierstrass equations ({prf:ref}`lem-weierstrass-generic-transfer`), and the multiples of the generic point ({prf:ref}`lem-generic-point-multiples`);
 - the relations between the division polynomials ({prf:ref}`thm-division-polynomials-relations` and {prf:ref}`cor-division-polynomials-doubling`);
 - the theorem on the multiples of a point ({prf:ref}`thm-division-polynomials-multiples`), and its consequence that $\varphi_n$ and $\psi_n^2$ are relatively prime ({prf:ref}`cor-division-polynomials-coprime`);
@@ -16,12 +16,14 @@ This page contains
 
 **Conventions.** Rings are commutative with an identity element. On this page $R$ is a ring, $K$ is a field, and $E$ is a Weierstrass equation $y^2+a_1xy+a_3y=x^3+a_2x^2+a_4x+a_6$ over $R$ or over $K$. The polynomial $W_E$ and the quantities $b_2$, $b_4$, $b_6$, and $b_8$ are those of
 {prf:ref}`def-weierstrass-equation`. The group $E_{\mathrm{ns}}(K)$ of the nonsingular points and its neutral element $O$ are those of {prf:ref}`thm-weierstrass-group-law`. We do not assume that $\Delta\neq0$. We use the polynomials
+
 $$
 \begin{aligned}
 D&=4x^3+b_2x^2+2b_4x+b_6,\\
 G&=x^4-b_4x^2-2b_6x-b_8
 \end{aligned}
 $$
+
 in $R[x]$. By {prf:ref}`lem-weierstrass-quantities`(2)
 
 $$
@@ -71,32 +73,42 @@ Let $E$ be a Weierstrass equation over $K$, and let $P=(x_1,y_1)$ and $Q=(x_2,y_
 
 :::{prf:proof}
 (1) By {prf:ref}`lem-weierstrass-negation`(2) $Q\neq\pm P$. So $P+Q$ and $P-Q$ are affine points. Let $\eta_i=2y_i+a_1x_i+a_3$ and $e=x_1-x_2$. The point $-Q$ is $(x_2,y_2')$ with $y_2'=-y_2-a_1x_2-a_3$. By {prf:ref}`lem-weierstrass-chord-tangent`
+
 $$
 e^2x_+=(y_1-y_2)^2+a_1(y_1-y_2)e-(a_2+x_1+x_2)e^2 ,
 $$
-and for $x_-$ we replace $y_2$ by $y_2'$. So that we can divide by $4$ in every characteristic, we first reduce the claims to the case of indeterminates over $\mathbb{Z}$. They are identities between rational functions in the numbers $a_1,a_2,a_3,x_1,x_2,y_1,y_2$. Indeed, $a_4$ and $a_6$ are determined by these numbers, since
+
+and for $x_-$ we replace $y_2$ by $y_2'$. We first prove the identities over a ring of indeterminates in which we can cancel $4$ and $16$. We then specialise the resulting identities, even in characteristic $2$. They are identities between rational functions in the numbers $a_1,a_2,a_3,x_1,x_2,y_1,y_2$. Indeed, $a_4$ and $a_6$ are determined by these numbers, since
 $W_E(x_1,y_1)-W_E(x_2,y_2)=0$ is a linear equation for $a_4$ with the coefficient $-(x_1-x_2)$, and then $W_E(x_1,y_1)=0$ gives $a_6$. So it suffices to prove them if these numbers are indeterminates over $\mathbb{Z}$, in the ring $\mathbb{Z}[a_1,a_2,a_3,x_1,x_2,y_1,y_2,e^{-1}]$, because the homomorphisms from this ring to $K$ give all cases. In
 this ring $2$ is not a zero divisor.
 
 We have $2(y_1-y_2)+a_1e=\eta_1-\eta_2$ and $2(y_1-y_2')+a_1e=\eta_1+\eta_2$. So we multiply the formulas for $e^2x_+$ and $e^2x_-$ by $4$ and complete the squares. With $g=(b_2+4x_1+4x_2)\,e^2$ this gives
+
 $$
 4e^2x_+=(\eta_1-\eta_2)^2-g,\qquad4e^2x_-=(\eta_1+\eta_2)^2-g .
 $$
+
 By {eq}`eq-division-polynomials-psi-two` $\eta_i^2=D(x_i)$. The sum of the two equations is
+
 $$
 4e^2(x_++x_-)=2D(x_1)+2D(x_2)-2g .
 $$
+
 In $D(x_1)+D(x_2)-g$ the terms with the coefficient $4$ give $4(x_1+x_2)(x_1^2-x_1x_2+x_2^2)-4(x_1+x_2)(x_1-x_2)^2=4x_1x_2(x_1+x_2)$, and the terms with $b_2$ give $b_2(x_1^2+x_2^2)-b_2(x_1-x_2)^2=2b_2x_1x_2$. The other terms are $2b_4(x_1+x_2)$ and $2b_6$. We divide by $4$ and obtain the first formula. The product of the two equations is
+
 $$
 \begin{aligned}
 16e^4x_+x_-&=(\eta_1^2-\eta_2^2)^2-2g(\eta_1^2+\eta_2^2)+g^2\\
 &=(D(x_1)-D(x_2))^2-2g\,(D(x_1)+D(x_2))+g^2 .
 \end{aligned}
 $$
+
 Here $D(x_1)-D(x_2)=e\,h$ with $h=4(x_1^2+x_1x_2+x_2^2)+b_2(x_1+x_2)+2b_4$. We divide by $e^2$ and get
+
 $$
 16e^2x_+x_-=h^2-(b_2+4x_1+4x_2)\bigl(2D(x_1)+2D(x_2)-g\bigr) .
 $$
+
 If we multiply out the right side and replace $b_2b_6-b_4^2$ by $4b_8$, we obtain $16$ times the right side of the second formula.
 
 (2) The left side is $(x_1-x_2)^2c^2-c\,(x_1-x_2)^2(x_++x_-)+(x_1-x_2)^2x_+x_-$. If we insert the two formulas of (1), we obtain $H(x_1,x_2,c)$. The polynomial $H$ is symmetric by its form.
@@ -109,12 +121,14 @@ G(x_1)=W_x^2-a_1W_xW_y-(a_2+2x_1)W_y^2 .
 $$ (eq-division-polynomials-doubling)
 
 Again it suffices to prove this if $a_1,a_2,a_3,a_4,x_1,y_1$ are indeterminates over $\mathbb{Z}$ and $a_6$ is given by $W_E(x_1,y_1)=0$. Four times the right side is $(2W_x-a_1W_y)^2-(b_2+8x_1)W_y^2$. Here $2W_x-a_1W_y=-(6x_1^2+b_2x_1+b_4)$ and $W_y^2=D(x_1)$. So it is
+
 $$
 \begin{aligned}
 (6x_1^2+b_2x_1+b_4)^2&-(b_2+8x_1)(4x_1^3+b_2x_1^2+2b_4x_1+b_6)\\
 &=4x_1^4-4b_4x_1^2-8b_6x_1+b_4^2-b_2b_6=4G(x_1) .
 \end{aligned}
 $$
+
 If $D(x_1)=0$, then $W_y(P)=0$. So $P=-P$ by {prf:ref}`lem-weierstrass-negation`(3), that is, $2P=O$. Moreover $G(x_1)=W_x(P)^2$, and this is not zero because $P$ is nonsingular. If $D(x_1)\neq0$, then $P\neq-P$, and by {prf:ref}`lem-weierstrass-chord-tangent` with $\lambda=-W_x/W_y$ the first coordinate of $2P$ is $\lambda^2+a_1\lambda-a_2-2x_1$. This is the right side of
 {eq}`eq-division-polynomials-doubling` divided by $W_y^2=D(x_1)$.
 
@@ -127,6 +141,7 @@ If $D(x_1)=0$, then $W_y(P)=0$. So $P=-P$ by {prf:ref}`lem-weierstrass-negation`
 :label: def-division-polynomials
 
 Let $E$ be a Weierstrass equation over $R$. We define polynomials $p_n\in R[x]$ for $n\geq0$ by
+
 $$
 \begin{aligned}
 p_0&=0,\qquad p_1=p_2=1,\\
@@ -134,7 +149,9 @@ p_3&=3x^4+b_2x^3+3b_4x^2+3b_6x+b_8,\\
 p_4&=2x^6+b_2x^5+5b_4x^4+10b_6x^3+10b_8x^2+(b_2b_8-b_4b_6)x+(b_4b_8-b_6^2)
 \end{aligned}
 $$
+
 and by the recursion
+
 $$
 \begin{aligned}
 p_{2m}&=p_m\bigl(p_{m+2}\,p_{m-1}^2-p_{m-2}\,p_{m+1}^2\bigr)&&\text{for }m\geq3,\\
@@ -142,17 +159,22 @@ p_{2m+1}&=D^2\,p_{m+2}\,p_m^3-p_{m-1}\,p_{m+1}^3&&\text{for even }m\geq2,\\
 p_{2m+1}&=p_{m+2}\,p_m^3-D^2\,p_{m-1}\,p_{m+1}^3&&\text{for odd }m\geq3 .
 \end{aligned}
 $$
+
 The *$n$-th division polynomial* of $E$ is the polynomial $\psi_n\in R[x,y]$ with
+
 $$
 \psi_n=p_n\text{ for odd }n,\qquad\psi_n=(2y+a_1x+a_3)\,p_n\text{ for even }n .
 $$
+
 Moreover let $q_n,\varphi_n\in R[x]$ be the polynomials with
+
 $$
 \begin{aligned}
 q_n&=p_n^2,&\varphi_n&=x\,p_n^2-D\,p_{n+1}p_{n-1}&&\text{for odd }n\geq1,\\
 q_n&=D\,p_n^2,&\varphi_n&=x\,D\,p_n^2-p_{n+1}p_{n-1}&&\text{for even }n\geq2 .
 \end{aligned}
 $$
+
 :::
 
 In particular $\psi_1=1$, $\psi_2=2y+a_1x+a_3$, and $\psi_3=p_3$. By {eq}`eq-division-polynomials-psi-two` the polynomials $\psi_n^2-q_n$ and $x\psi_n^2-\psi_{n+1}\psi_{n-1}-\varphi_n$ are multiples of $W_E$ in $R[x,y]$. So in the ring $R[x,y]/(W_E)$ we have
@@ -170,9 +192,9 @@ Let $E$ be a Weierstrass equation over $R$, and let $n\geq1$.
 
 1. If $n$ is odd, then the degree of $p_n$ is at most $(n^2-1)/2$, and the coefficient of $x^{(n^2-1)/2}$ is $n$. If $n$ is even, then the degree of $p_n$ is at most $(n^2-4)/2$, and the coefficient of $x^{(n^2-4)/2}$ is $n/2$.
 1. The degree of $q_n$ is at most $n^2-1$, and the coefficient of $x^{n^2-1}$ is $n^2$.
-1. The polynomial $\varphi_n$ is monic of degree $n^2$.
+1. The degree of $\varphi_n$ is at most $n^2$, and the coefficient of $x^{n^2}$ is $1$. In particular, if $1\neq0$ in $R$, then $\varphi_n$ is monic of degree $n^2$.
 
-Here $n$, $n/2$, and $n^2$ denote the images of these integers in $R$.
+A degree bound allows the zero polynomial. Here $n$, $n/2$, and $n^2$ denote the images of these integers in $R$.
 :::
 
 :::{prf:proof}
@@ -180,25 +202,29 @@ Here $n$, $n/2$, and $n^2$ denote the images of these integers in $R$.
 degree $d_n$ and that the coefficient of $x^{d_n}$ in their difference is $l_n$. The polynomial $D^2$ has the degree at most $6$, and the coefficient of $x^6$ is $16$.
 
 Let $n=2m+1$ with $m$ even. Then
+
 $$
 \begin{aligned}
 6+d_{m+2}+3d_m&=6+\tfrac12\bigl((m+2)^2-4+3m^2-12\bigr)=2m^2+2m=d_n,\\
 d_{m-1}+3d_{m+1}&=\tfrac12\bigl((m-1)^2-1+3(m+1)^2-3\bigr)=2m^2+2m=d_n .
 \end{aligned}
 $$
+
 The coefficient of $x^{d_n}$ is $16\cdot\frac{m+2}2\cdot\bigl(\frac m2\bigr)^3-(m-1)(m+1)^3=(m+2)m^3-(m-1)(m+1)^3=2m+1$. If $m$ is odd, then in the same way both terms have the degree at most $2m^2+2m$, and the coefficient is $(m+2)m^3-16\cdot\frac{m-1}2\cdot\bigl(\frac{m+1}2\bigr)^3=2m+1$.
 
 Let $n=2m$. If $m$ is even, then $d_m+d_{m+2}+2d_{m-1}=\frac12(m^2-4+(m+2)^2-4)+(m-1)^2-1=2m^2-2=d_n$, and also $d_m+d_{m-2}+2d_{m+1}=2m^2-2$. The coefficient is
+
 $$
-\tfrac m2\Bigl(\tfrac{m+2}2(m-1)^2-\tfrac{m-2}2(m+1)^2\Bigr)=\tfrac m4\bigl((m^3-3m+2)-(m^3-3m-2)\bigr)=m .
+\tfrac m2\Bigl(\tfrac{m+2}2(m-1)^2-\tfrac{m-2}2(m+1)^2\Bigr)=\tfrac m2\cdot 2=m .
 $$
-If $m$ is odd, then $d_m+d_{m+2}+2d_{m-1}=\frac12(m^2-1+(m+2)^2-1)+(m-1)^2-4=2m^2-2$, and also $d_m+d_{m-2}+2d_{m+1}=2m^2-2$. The coefficient is $m\bigl((m+2)\bigl(\frac{m-1}2\bigr)^2-(m-2)\bigl(\frac{m+1}2\bigr)^2\bigr)=m$ by the same calculation. All these numbers are integers, and the equations between them hold in $\mathbb{Z}$, and hence in $R$.
+
+The expression in parentheses is $2$ because $(m+2)(m-1)^2-(m-2)(m+1)^2=4$ in $\mathbb{Z}$. If $m$ is odd, then $d_m+d_{m+2}+2d_{m-1}=\frac12(m^2-1+(m+2)^2-1)+(m-1)^2-4=2m^2-2$, and also $d_m+d_{m-2}+2d_{m+1}=2m^2-2$. The coefficient is $m\bigl((m+2)\bigl(\frac{m-1}2\bigr)^2-(m-2)\bigl(\frac{m+1}2\bigr)^2\bigr)=m$ by the same calculation. All these numbers are integers, and the equations between them hold in $\mathbb{Z}$, and hence in $R$.
 
 (2) If $n$ is odd, then $q_n=p_n^2$, and the claim is clear from (1). If $n$ is even, then
 $q_n=D\,p_n^2$, and the claim follows from $3+2d_n=n^2-1$ and $4(n/2)^2=n^2$.
 
 (3) For $n=1$ we have $\varphi_1=x$. Let $n\geq2$. By (2) the degree of $xq_n$ is at most $n^2$, and the coefficient of $x^{n^2}$ is $n^2$. From $xq_n$ we subtract a polynomial of at most the same degree, in which this coefficient is $n^2-1$, as we show now. If $n$ is odd and $n\geq3$, then $3+d_{n+1}+d_{n-1}=n^2$, and the coefficient of $x^{n^2}$
-in $D\,p_{n+1}p_{n-1}$ is $4\cdot\frac{n+1}2\cdot\frac{n-1}2=n^2-1$. If $n$ is even, then $d_{n+1}+d_{n-1}=n^2$, and the coefficient of $x^{n^2}$ in $p_{n+1}p_{n-1}$ is $(n+1)(n-1)=n^2-1$.
+in $D\,p_{n+1}p_{n-1}$ is $4\cdot\frac{n+1}2\cdot\frac{n-1}2=n^2-1$. If $n$ is even, then $d_{n+1}+d_{n-1}=n^2$, and the coefficient of $x^{n^2}$ in $p_{n+1}p_{n-1}$ is $(n+1)(n-1)=n^2-1$. Thus the coefficient in $\varphi_n$ is $n^2-(n^2-1)=1$. This gives the exact degree when $1\neq0$ in $R$.
 :::
 
 ## The generic point
@@ -207,9 +233,11 @@ in $D\,p_{n+1}p_{n-1}$ is $4\cdot\frac{n+1}2\cdot\frac{n-1}2=n^2-1$. If $n$ is e
 :label: def-weierstrass-generic-point
 
 Let $\mathcal A$ be the polynomial ring $\mathbb{Z}[a_1,a_2,a_3,a_4,x,y]$ in six indeterminates, let
+
 $$
 a_6=y^2+a_1xy+a_3y-x^3-a_2x^2-a_4x\in\mathcal A,
 $$
+
 and let $\mathcal K$ be the field of fractions of $\mathcal A$. The *general Weierstrass equation* $\mathcal E$ is the Weierstrass equation over $\mathcal A$ with the coefficients $a_1,a_2,a_3,a_4,a_6$. The *generic point* is the point $\gamma=(x,y)$ of $\mathcal E(\mathcal K)$. It is nonsingular, because $2y+a_1x+a_3\neq0$ in $\mathcal K$. If $n\geq1$ is an
 integer such that the multiple $n\gamma$ in the group $\mathcal E_{\mathrm{ns}}(\mathcal K)$ is different from $O$, then $x_n\in\mathcal K$ denotes the first coordinate of $n\gamma$.
 :::
@@ -291,6 +319,7 @@ $$ (eq-division-polynomials-general)
 
 For $m=n$ both sides are $0$. For $m>n$ we use induction on $n$. For $n=1$ the claim is {eq}`eq-division-polynomials-w`. Let $n\geq1$, and suppose that the claim holds for $n$ and, if $n\geq2$, also for $n-1$, in both cases with all larger numbers in the place of $m$. We prove it for $n+1$ and a number $m>n+1$. We multiply
 {eq}`eq-division-polynomials-general` for the pairs $(m+1,n)$ and $(m-1,n)$ and use {eq}`eq-division-polynomials-w` for $m$. This gives
+
 $$
 \begin{aligned}
 w_{m+n+1}&w_{m-n+1}\cdot w_{m+n-1}w_{m-n-1}\\
@@ -298,37 +327,46 @@ w_{m+n+1}&w_{m-n+1}\cdot w_{m+n-1}w_{m-n-1}\\
 &=(x_{m+1}-x_n)(x_{m-1}-x_n)(x_m-x_1)^2\,w_m^4w_n^4 .
 \end{aligned}
 $$
+
 Since $(m\pm1)\gamma=m\gamma\pm\gamma$, {prf:ref}`lem-weierstrass-first-coordinates`(2) for the points $m\gamma$ and $\gamma$ and for $c=x_n$ shows that the right side is $H(x_m,x_1,x_n)\,w_m^4w_n^4$. On the left side we want to know the product $w_{m+n+1}w_{m-n-1}$. So we compute the other product $w_{m+n-1}w_{m-n+1}$ and divide by it.
 
 Let $n\geq2$. By the claim for $n-1$ we have $w_{m+n-1}w_{m-n+1}=(x_{n-1}-x_m)w_m^2w_{n-1}^2$. By the same lemma for the points $n\gamma$ and $\gamma$ and for $c=x_m$, and by {eq}`eq-division-polynomials-w` for $n$,
+
 $$
 \begin{aligned}
 H(x_n,x_1,x_m)\,w_n^4&=(x_{n+1}-x_m)(x_{n-1}-x_m)(x_n-x_1)^2\,w_n^4\\
 &=(x_{n+1}-x_m)(x_{n-1}-x_m)\,w_{n+1}^2w_{n-1}^2 .
 \end{aligned}
 $$
+
 Since $H$ is symmetric, $H(x_m,x_1,x_n)=H(x_n,x_1,x_m)$, and we obtain
+
 $$
 \begin{aligned}
 w_{m+n+1}w_{m-n-1}&\,(x_{n-1}-x_m)w_m^2w_{n-1}^2\\
 &=(x_{n+1}-x_m)(x_{n-1}-x_m)\,w_{n+1}^2w_{n-1}^2w_m^4 .
 \end{aligned}
 $$
+
 We divide by the factor $(x_{n-1}-x_m)w_m^2w_{n-1}^2\neq0$ and get the claim for $n+1$.
 
 Let $n=1$. Then $w_{m+n-1}w_{m-n+1}=w_m^2$. By {prf:ref}`lem-weierstrass-first-coordinates`(4) and (3) for the point $\gamma$ we have $H(x_m,x_1,x_1)=G(x_1)-x_mD(x_1)=(x_2-x_m)D(x_1)=(x_2-x_m)w_2^2$. Hence $w_{m+2}w_{m-2}w_m^2=(x_2-x_m)w_2^2w_m^4$, which is the claim for $n+1=2$.
 
 *Second step. For all $n\geq0$ we have $w_n=\psi_n(\gamma)$.* This is clear for $n\leq2$. We write $D$ and $G$ for $D(x)$ and $G(x)$. Then $x_1=x$, $w_2^2=D$, and $x_2=G/D$. For $n=3$ we get $w_3=(x_1-x_2)w_2^2=xD-G=p_3(x)$. For $n=4$ we use {prf:ref}`lem-weierstrass-first-coordinates`(1) for the points $2\gamma$ and $\gamma$. It gives
+
 $$
 (x_2-x)^2(x_3-x)=2x_2x(x_2+x)+b_2x_2x+b_4(x_2+x)+b_6-2x(x_2-x)^2 .
 $$
+
 We multiply by $-D^2$ and insert $x_2=G/D$. The left side becomes $(x_1-x_3)w_3^2=w_4w_2$, and we obtain
+
 $$
 \begin{aligned}
 w_4w_2&=2x(xD-G)^2-2xG(G+xD)-b_2xGD-b_4(G+xD)D-b_6D^2\\
 &=D\bigl((2x^3-b_4x-b_6)D-(6x^2+b_2x+b_4)G\bigr)=D\,p_4(x) .
 \end{aligned}
 $$
+
 The last equation follows by multiplying out and by $4b_8=b_2b_6-b_4^2$. Since $D=w_2^2$, we have $w_4=w_2\,p_4(x)=\psi_4(\gamma)$.
 
 By {eq}`eq-division-polynomials-w` we have $x_k=x-w_{k+1}w_{k-1}/w_k^2$ for $k\geq1$. If we insert this in {eq}`eq-division-polynomials-general`, the first coordinates disappear, and we obtain
@@ -349,25 +387,30 @@ Now (1) follows from $w_n\neq0$, from {eq}`eq-division-polynomials-w`, and from 
 :label: cor-division-polynomials-doubling
 
 Let $E$ be a Weierstrass equation over a ring $R$. In the ring $R[x]$ we have for all $n\geq1$
+
 $$
 \begin{aligned}
 q_{2n}&=4\varphi_n^3q_n+b_2\varphi_n^2q_n^2+2b_4\varphi_nq_n^3+b_6q_n^4,\\
 \varphi_{2n}&=\varphi_n^4-b_4\varphi_n^2q_n^2-2b_6\varphi_nq_n^3-b_8q_n^4,
 \end{aligned}
 $$
+
 and, with $\varphi=\varphi_{n+1}$, $q=q_{n+1}$, $\varphi'=\varphi_n$, and $q'=q_n$,
+
 $$
 \begin{aligned}
 q_{2n+1}&=(\varphi q'-\varphi'q)^2,\\
 \varphi_{2n+1}+x\,q_{2n+1}&=2\varphi\varphi'(\varphi q'+\varphi'q)+b_2\varphi\varphi'qq'+b_4(\varphi q'+\varphi'q)qq'+b_6q^2q'^2 .
 \end{aligned}
 $$
+
 :::
 
 :::{prf:proof}
 By {prf:ref}`lem-weierstrass-generic-transfer`(2) it suffices to prove these equations in $\mathcal K$ for the equation $\mathcal E$. We write $\psi_n$ for $\psi_n(\gamma)$. By {prf:ref}`thm-division-polynomials-relations`(1) $x_n=\varphi_n/q_n$ and $q_n=\psi_n^2\neq0$.
 
 The first two equations follow from $q_{2n}=D(x_n)\,q_n^4$, and we show this first. For $n=1$ this is clear. For $n\geq2$ we use {prf:ref}`thm-division-polynomials-relations`(2) for the pairs $(2n,1)$, $(n+1,n)$, $(n,n-1)$, and $(n,1)$. It gives
+
 $$
 \begin{aligned}
 (x_1-x_{2n})\,\psi_{2n}^2&=\psi_{2n+1}\psi_{2n-1}\\
@@ -376,14 +419,17 @@ $$
 &=-H(x_n,x_1,x_n)\,\psi_n^8 .
 \end{aligned}
 $$
+
 The last step is {prf:ref}`lem-weierstrass-first-coordinates`(2) for the points $n\gamma$ and $\gamma$ and for $c=x_n$. By parts (4) and (3) of the same lemma for the point $n\gamma$ we have $H(x_n,x_1,x_n)=G(x_n)-x_1D(x_n)=(x_{2n}-x_1)D(x_n)$. Since $x_{2n}\neq x_1$, we can divide by $x_1-x_{2n}$, and the claim follows. Now
 $D(\varphi_n/q_n)\,q_n^4$ is the right side of the first equation. And $\varphi_{2n}=x_{2n}q_{2n}=\frac{G(x_n)}{D(x_n)}\,D(x_n)\,q_n^4=G(\varphi_n/q_n)\,q_n^4$ is the right side of the second one.
 
 For the pair $(n+1,n)$ {prf:ref}`thm-division-polynomials-relations`(2) gives $\psi_{2n+1}=(x_n-x_{n+1})\,q_{n+1}q_n=\varphi_nq_{n+1}-\varphi_{n+1}q_n$. The square of this equation is the third equation. By {prf:ref}`lem-weierstrass-first-coordinates`(1) for the points $(n+1)\gamma$ and $n\gamma$, whose difference is $\gamma$, the number
 $(x_{n+1}-x_n)^2(x_{2n+1}+x)$ is equal to
+
 $$
 2x_{n+1}x_n(x_{n+1}+x_n)+b_2x_{n+1}x_n+b_4(x_{n+1}+x_n)+b_6 .
 $$
+
 We multiply by $q_{n+1}^2q_n^2$. The left side becomes $q_{2n+1}(x_{2n+1}+x)=\varphi_{2n+1}+x\,q_{2n+1}$, and the right side becomes the right side of the fourth equation.
 :::
 
@@ -417,9 +463,11 @@ If $S=O$, then $T=-P$ and $(2n+1)P=-P$. By assumption $q=0$, $\varphi\neq0$, $q'
 the same calculation with exchanged roles of $S$ and $T$ gives $\varphi_{2n+1}/q_{2n+1}=x_0$.
 
 Now let $S$ and $T$ be affine points with the first coordinates $\xi=\varphi/q$ and $\xi'=\varphi'/q'$. Then $q_{2n+1}=(\xi-\xi')^2q^2q'^2$ and
+
 $$
 \varphi_{2n+1}+x_0q_{2n+1}=\bigl(2\xi\xi'(\xi+\xi')+b_2\xi\xi'+b_4(\xi+\xi')+b_6\bigr)q^2q'^2 .
 $$
+
 If $\xi\neq\xi'$, then $q_{2n+1}\neq0$, and by {prf:ref}`lem-weierstrass-first-coordinates`(1) the sum of $x_0$ and of $\varphi_{2n+1}/q_{2n+1}$ is the sum of the first coordinates of $S-T=P$ and $S+T=(2n+1)P$. Since $x_0$ is the first coordinate of $P$, the claim holds.
 
 Finally let $\xi=\xi'$. Then $S=T$ or $S=-T$, by {prf:ref}`lem-weierstrass-negation`(2). Since $S-T\neq O$, we have $S=-T$ and $S\neq-S$. So $(2n+1)P=O$ and $q_{2n+1}=0$. Moreover
@@ -443,6 +491,7 @@ constant, but its degree is $n^2\geq1$.
 :label: ex-division-polynomials
 
 (1) For the equation $y^2=x^3+Ax+B$ we have $b_2=0$, $b_4=2A$, $b_6=4B$, and $b_8=-A^2$. So
+
 $$
 \begin{aligned}
 \psi_2&=2y,\\
@@ -454,9 +503,11 @@ $$
 (2) For the equation $y^2=x^3$ all $b_i$ are $0$, and $D=4x^3$. The recursion gives $\psi_n=n\,x^{(n^2-1)/2}$ for odd $n$ and $\psi_n=n\,y\,x^{(n^2-4)/2}$ for even $n$. This agrees with the isomorphism $(x,y)\mapsto x/y$ from the group of the nonsingular points onto the additive group of $K$.
 
 (3) Let $E$ be the elliptic curve $y^2+y=x^3-x$ over $\mathbb{Q}$, and let $P=(0,0)$. Here $b_2=0$, $b_4=-2$, $b_6=1$, and $b_8=-1$. So $\psi_1(P)=\psi_2(P)=1$, $\psi_3(P)=-1$, and $\psi_4(P)=b_4b_8-b_6^2=1$. The values of $\psi_1,\dots,\psi_{13}$ at $P$ are
+
 $$
 1,\ 1,\ -1,\ 1,\ 2,\ -1,\ -3,\ -5,\ 7,\ -4,\ -23,\ 29,\ 59 .
 $$
+
 By {prf:ref}`thm-division-polynomials-relations`(3) for the pairs $(n,2)$ they satisfy $\psi_{n+2}(P)\psi_{n-2}(P)=\psi_{n+1}(P)\psi_{n-1}(P)+\psi_n(P)^2$. For example, the first coordinate of $5P$ is $-\psi_6(P)\psi_4(P)/\psi_5(P)^2=\frac14$, and the first coordinate of $8P$ is $-7\cdot(-3)/25=\frac{21}{25}$. This agrees with {prf:ref}`ex-weierstrass-group-law`(1).
 
 (4) The point $P$ in (3) has infinite order. To see this, let $v$ be the $2$-adic valuation on $\mathbb{Q}$, and let $Q=(\xi,\eta)$ be a point of $E(\mathbb{Q})$ with $v(\xi)=-2k$ and $k\geq1$. Then $G(\xi)=\xi^4+2\xi^2-2\xi+1$ and $D(\xi)=4\xi^3-4\xi+1$ have the valuations $-8k$ and $2-6k$, since the first term has in both cases a smaller valuation than the other terms. By
@@ -467,7 +518,7 @@ By {prf:ref}`thm-division-polynomials-relations`(3) for the pairs $(n,2)$ they s
 
 Schoof uses the division polynomials of the equation $y^2=x^3+Ax+B$ to compute the number of
 points of an elliptic curve over a finite field whose characteristic is not $2$ or $3$
-{cite:p}`Schoof1985`. He lists $\psi_1,\dots,\psi_4$ and the recursion, gives the degrees if the
+{cite:p}`Schoof1985`. He lists $\psi_1,\dots,\psi_4$ and the recursion. His $f_n$ equals $p_n$ for odd $n$ and $2p_n$ for even $n$. He gives the degrees if the
 characteristic does not divide $n$, and states the formulas for the point $nP$, for whose proof he
 refers to a book of Lang (Section 2, pp. 485–486 of {cite}`Schoof1985`). Diamond and Shurman state
 the formula for $nP$ over fields of characteristic $0$ and for equations $y^2=4x^3-g_2x-g_3$
@@ -475,14 +526,8 @@ the formula for $nP$ over fields of characteristic $0$ and for equations $y^2=4x
 $\psi_n^2$, in characteristic $0$ and for equations $y^2=x^3-g_2x-g_3$ (Section 8.4, p. 334 of
 {cite}`DiamondShurman2005`).
 
-For the general Weierstrass equation the recursion and the formula for $nP$ are stated in papers
-of Couveignes, Ezome, and Lercier (Section 2.2.1, pp. 10–11 of {cite}`CouveignesEzomeLercier2009`)
-and of Jin (Section 1.2, pp. 6–7 of {cite}`Jin2015`). The first paper also states the relation of
-{prf:ref}`thm-division-polynomials-relations`(2) (Section 2.2.1, (30), p. 11 of
-{cite}`CouveignesEzomeLercier2009`), and the second one the relation of
-{prf:ref}`thm-division-polynomials-relations`(3) (Remark 15, p. 6 of {cite}`Jin2015`). The
-relation (2) is given there without a reference. For the other statements both papers refer to a
-book of Enge.
+Couveignes, Ezome, and Lercier give the recursion and the coordinates of multiples on the universal curve with $\Delta$ inverted (Section 2.2.1, pp. 10–11 of {cite}`CouveignesEzomeLercier2009`). In their formula for $\psi_4$ on p. 10 the last term inside the parentheses is printed as $-B_6^6$. The calculation of $w_4$ above gives $-b_6^2$ in our notation.
+Their equation (30) gives the relation in {prf:ref}`thm-division-polynomials-relations`(2) for $m>n>1$. Jin states the relation in part (3) for all integer indices and gives the formula for multiples on a generic smooth curve in characteristic zero (Section 1.2, Remark 15 and Proposition 18, pp. 6–7 of {cite}`Jin2015`). Both papers refer to a book of Enge.
 
 The proofs on this page were written for it. They use only the group law and the formulas of the
 addition, which are in the survey of Tate (Section 2, p. 181 of {cite}`Tate1974`): the relations

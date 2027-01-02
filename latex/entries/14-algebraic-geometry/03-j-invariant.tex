@@ -104,14 +104,14 @@ Let $K$ be a separably closed field. Two elliptic curves $E$ and $E'$ over $K$ a
 \uses{prop:j-invariant-invariance, prop:j-invariant-normal-forms, thm:weierstrass-normal-forms, prop:weierstrass-change-group, prop:separable-polynomials}
 \source{\cite[Chapter~II, Theorem~2.1(c), p.~51]{Milne2006} for characteristics different from $2$ and $3$}
 Isomorphic curves have the same $j$-invariant by Proposition~\ref{prop:j-invariant-invariance}(1). Let $j(E)=j(E')=j$. By Theorem~\ref{thm:weierstrass-normal-forms} we may assume that both equations have a normal form. By Proposition~\ref{prop:j-invariant-invariance}(2) and the last statement of that
-theorem they have the same normal form in characteristic $2$ and $3$. In each case we give a change of variables that takes $E$ to $E'$. We denote the coefficients of $E'$ by a prime.
+theorem, in characteristics $2$ and $3$ the value of $j$ determines which of the two types of normal form occurs. The coefficients of the two equations may still differ. In each case we give a change of variables that takes $E$ to $E'$. We denote the coefficients of $E'$ by a prime.
 
 \emph{Characteristic different from $2$ and $3$.} Let $E$ be $y^2=x^3+Ax+B$ and let $E'$ be $y^2=x^3+A'x+B'$. The change $(u,0,0,0)$ takes $E$ to $E'$ if $u^4A'=A$ and $u^6B'=B$. If $j=0$, then $A=A'=0$ and $B,B'\neq0$, and we take a root $u$ of $X^6-B/B'$. If $j=1728$, then $B=B'=0$ and $A,A'\neq0$, and we take a root $u$ of
 $X^4-A/A'$. In the other cases $A,A',B,B'$ are not zero. The equation $j(E)=j(E')$ gives $A^3(4A'^3+27B'^2)=A'^3(4A^3+27B^2)$, and hence $A^3B'^2=A'^3B^2$. Let $w=\dfrac{A'B}{AB'}$. Then
 \[
 w^2=\frac{A'^2B^2}{A^2B'^2}=\frac{A}{A'}\qquad\text{and}\qquad w^3=w\cdot\frac A{A'}=\frac B{B'} .
 \]
-We take a root $u$ of $X^2-w$.
+We take a root $u$ of $X^2-w$. All the binomials used in this case are separable, since their constant terms are nonzero and their exponents are nonzero in $K$.
 
 \emph{Characteristic $3$.} If $j\neq0$, then $E$ is $y^2=x^3+a_2x^2+a_6$ with $a_2\neq0$, and $a_6=-a_2^3/j$. The same holds for $E'$. We take a root $u$ of $X^2-a_2/a_2'$. The change $(u,0,0,0)$ takes $E$ to $y^2=x^3+a_2'x^2+u^{-6}a_6$, and $u^{-6}a_6=-(u^{-2}a_2)^3/j=a_6'$. If $j=0$, then $E$ is
 $y^2=x^3+a_4x+a_6$ with $\Delta=-a_4^3\neq0$. We take a root $u$ of $X^4-a_4/a_4'$ and a root $r$ of $X^3+a_4X+a_6-u^6a_6'$. This polynomial is separable, because its derivative is the constant $a_4\neq0$. The change $(u,r,0,0)$ gives $a_1'=a_3'=0$, $a_2'=u^{-2}\cdot3r=0$, the coefficient $u^{-4}(a_4+3r^2)=a_4'$ of
@@ -232,7 +232,7 @@ therefore assume that $E$ is $y^2=x^3+Ax+B$ with $A,B\neq0$ if the characteristi
 (2) If $d/d'$ is a square in $K$, we use (1) with $L=K$. Conversely let $(u,r,s,t)$ take $E_d$ to $E_{d'}$. Since $a_1$ and $a_3$ are zero for both curves, we have $s=t=0$. If the characteristic is not $3$, then the coefficients of $x^2$ give $r=0$. So $d'^2A=u^{-4}d^2A$ and $d'^3B=u^{-6}d^3B$. Hence $(d/d')^2=u^4$ and $(d/d')^3=u^6$, and $d/d'=u^2$. If the characteristic is
 $3$, then the coefficients of $x$ give $2rda_2=0$, and so $r=0$. The coefficients of $x^2$ give $d'a_2=u^{-2}da_2$. So $d/d'=u^2$.
 
-(3) We may assume that $E'$ has the same normal form as $E$. If the characteristic is not $3$, let $E'$ be $y^2=x^3+A'x+B'$. As in the proof of Theorem~\ref{thm:j-invariant-classification} we have $A^3B'^2=A'^3B^2$. For $d=\dfrac{AB'}{A'B}$ this gives $d^2=A'/A$ and $d^3=B'/B$, that is, $E'=E_d$. If the characteristic is $3$, let $E'$ be $y^2=x^3+a_2'x^2+a_6'$. By
+(3) We may put $E'$ in the same type of normal form as $E$. If the characteristic is not $3$, let $E'$ be $y^2=x^3+A'x+B'$. As in the proof of Theorem~\ref{thm:j-invariant-classification} we have $A^3B'^2=A'^3B^2$. For $d=\dfrac{AB'}{A'B}$ this gives $d^2=A'/A$ and $d^3=B'/B$, that is, $E'=E_d$. If the characteristic is $3$, let $E'$ be $y^2=x^3+a_2'x^2+a_6'$. By
 Proposition~\ref{prop:j-invariant-normal-forms}(2) we have $a_2^3/a_6=a_2'^3/a_6'$. For $d=a_2'/a_2$ this gives $d^3=a_6'/a_6$, that is, $E'=E_d$.
 
 By Theorem~\ref{thm:elliptic-curve-given-j} and Theorem~\ref{thm:weierstrass-normal-forms}(1) there is an elliptic curve $E$ of the given form with $j(E)=j$. So the last claim follows from (2) and (3).

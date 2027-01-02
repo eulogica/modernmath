@@ -799,7 +799,9 @@ prop:division-polynomials-degree:
       WeierstrassCurve.natDegree_Φ_le, WeierstrassCurve.coeff_Φ]
     match: same
     note: >-
-      (1), (2), and (3) in order, over every commutative ring.
+      The three pairs give the degree bounds and coefficients in (1), (2), and (3)
+      over every commutative ring. For Φ the coefficient is 1. It gives exact
+      degree n² when 1 ≠ 0, as in natDegree_Φ under [Nontrivial R].
     checked: 2026-12-26
 def:weierstrass-generic-point:
   - decl: [WeierstrassCurve.Universal.curve, WeierstrassCurve.Universal.Ring,
