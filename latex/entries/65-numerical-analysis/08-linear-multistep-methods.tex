@@ -222,8 +222,8 @@ For a one-step method in this class, $\rho=\zeta-1$, and the root condition hold
 
 \begin{theorem}[Convergence of multistep methods]\label{thm:convergence-of-multistep-methods}
 \uses{def:zero-stability-and-convergence, def:order-of-a-multistep-method}
-\origin{\cite[Theorem~11.5 and Corollary~11.1, pp.~498--499]{QuarteroniSaccoSaleri2000} (in (1), that a consistent method is convergent if and only if it is zero-stable; (2) for scalar equations)}
-\otherhypotheses{\cite[pp.~40--41, and Theorem~1, pp.~43--46]{Dahlquist1956} for $E=\mathbb{R}^d$, if $\rho$ and $\sigma$ have no common factor and $f$ has continuous derivatives of order $2$ near the solution, where the
+\origin{\cite[Theorem~11.5 and Corollary~11.1, pp.~498--499]{QuarteroniSaccoSaleri2000} (in (1), that a consistent method is convergent if and only if it is zero-stable)}
+\otherhypotheses{\cite[Theorem~11.5, pp.~498--499]{QuarteroniSaccoSaleri2000} for item (2), for scalar equations; \cite[pp.~40--41, and Theorem~1, pp.~43--46]{Dahlquist1956} for $E=\mathbb{R}^d$, if $\rho$ and $\sigma$ have no common factor and $f$ has continuous derivatives of order $2$ near the solution, where the
 convergence also allows small perturbations of every step; \cite[Theorem~6.6, p.~360]{Atkinson1989} for item (2), if $\alpha_j\le0$ for $j<k$}
 \begin{enumerate}
 \item A linear multistep method is convergent if and only if it is consistent and zero-stable.
@@ -472,7 +472,6 @@ Let a linear multistep method with $k$ steps be zero-stable and have order at le
 
 \begin{proof}
 \uses{thm:zero-stability-and-the-root-condition, thm:order-conditions-for-multistep-methods}
-\source{\cite[pp.~49--52]{Dahlquist1956} (the same substitution, with integrals for the numbers of Step 1)}
 \emph{Step 1.} Let $g_n=\frac1{2n+1}$ for $n\ge0$, and define $\gamma_1,\gamma_2,\dots$ recursively by $g_n=\sum_{\nu=1}^n\gamma_\nu g_{n-\nu}$ for $n\ge1$. We claim that $\gamma_\nu>0$ for all $\nu$ and $\sum_{\nu=1}^n\gamma_\nu<1$ for all $n$. We have $\gamma_1=g_1=\frac13$. The quotients $\frac{g_{m+1}}{g_m}=1-\frac2{2m+3}$ increase strictly with $m$. Let
 $n\ge1$ and $\gamma_1,\dots,\gamma_n>0$. Then
 \[
@@ -553,7 +552,8 @@ This does not contradict the convergence for $h\to0$ on a fixed interval. The me
 
 \history
 
-Dahlquist's paper of 1956 contains the general theory of linear multistep methods: the conditions for the order, the root condition, and the theorem that they are necessary and sufficient for convergence \cite[pp.~40--46]{Dahlquist1956}. It also contains the bounds of Theorem~\ref{thm:first-dahlquist-barrier} \cite[Theorems~4 and~5]{Dahlquist1956}. Dahlquist
+Dahlquist's paper of 1956 contains the general theory of linear multistep methods: the conditions for the order, the root condition, and the theorem that they are necessary and sufficient for convergence \cite[pp.~40--46]{Dahlquist1956}. It also contains the bounds of Theorem~\ref{thm:first-dahlquist-barrier} \cite[Theorems~4 and~5]{Dahlquist1956}. His proof uses the
+same substitution as the proof here, with integrals for the numbers of Step 1 \cite[pp.~49--52]{Dahlquist1956}. Dahlquist
 shows moreover that the order $2k$ can be attained for every $k$ if the root condition is dropped \cite[Theorem~2, p.~47]{Dahlquist1956}. For the existence and uniqueness of the next value of an implicit method he refers to a book of Collatz \cite[p.~39]{Dahlquist1956}.
 
 The terms of this page are those of the textbooks. Atkinson treats the convergence for non-positive coefficients $\alpha_0,\dots,\alpha_{k-1}$ first and then the general theory for the equation $x'=\lambda x$ \cite[Sections~6.3 and~6.8]{Atkinson1989}. Quarteroni, Sacco, and Saleri prove the equivalence of zero-stability and the root condition and quote the barrier without a

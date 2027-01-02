@@ -635,7 +635,9 @@ This does not contradict the convergence for $h\to0$ on a fixed interval. The me
 Dahlquist's paper of 1956 contains the general theory of linear multistep methods: the conditions
 for the order, the root condition, and the theorem that they are necessary and sufficient for
 convergence (pp. 40–46 of {cite}`Dahlquist1956`). It also contains the bounds of
-{prf:ref}`thm-first-dahlquist-barrier` (Theorems 4 and 5 of {cite}`Dahlquist1956`). Dahlquist
+{prf:ref}`thm-first-dahlquist-barrier` (Theorems 4 and 5 of {cite}`Dahlquist1956`). His proof
+uses the same substitution as the proof here, with integrals for the numbers of Step 1 (pp. 49–52
+of {cite}`Dahlquist1956`). Dahlquist
 shows moreover that the order $2k$ can be attained for every $k$ if the root condition is dropped
 (Theorem 2, p. 47 of {cite}`Dahlquist1956`). For the existence and uniqueness of the next value of
 an implicit method he refers to a book of Collatz (p. 39 of {cite}`Dahlquist1956`).

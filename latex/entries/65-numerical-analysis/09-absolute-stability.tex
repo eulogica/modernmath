@@ -82,7 +82,7 @@ coefficients of $z^j$ for $j\le p$ are $0$. The second claim follows with (2).
 
 \begin{theorem}[Regions of some methods]\label{thm:stability-regions-of-the-first-methods}
 \uses{def:stability-function-and-region}
-\origin{\cite[pp.~405--409]{Atkinson1989} (Euler's method, the implicit Euler method, and the real part of the region in (6))}
+\otherhypotheses{\cite[pp.~405--409]{Atkinson1989} for the region as the set where all numerical solutions tend to $0$, which does not contain the boundary: Euler's method, the implicit Euler method, and the real part of the region in (6)}
 The regions $S$ of the following methods are as stated.
 \begin{enumerate}
 \item Euler's method: $S=\{z:|1+z|\le1\}$.
@@ -164,7 +164,7 @@ a single step, even if the step is large.
 
 \begin{proposition}[Some A-stable methods]\label{prop:a-stable-methods-of-low-order}
 \uses{def:a-stability}
-\origin{\cite[pp.~408--409]{Atkinson1989} (the trapezoidal method and the implicit Euler method)}
+\origin{\cite[pp.~408--409]{Atkinson1989} (that the trapezoidal method and the implicit Euler method are A-stable)}
 \begin{enumerate}
 \item The implicit Euler method is L-stable. The trapezoidal method and the implicit midpoint method are A-stable, but not L-stable.
 \item The backward differentiation formula with two steps is A-stable.
