@@ -26,7 +26,7 @@
   topics: convex sets, convex functions, and Brunn–Minkowski
   description: >-
     General convexity: convex sets and hulls, the theorems of Carathéodory, Radon, and Helly,
-    convex functions, Farkas's lemma, and the Brunn–Minkowski inequality.
+    convex functions, convex cones, Farkas's lemma, and the Brunn–Minkowski inequality.
   about:
     - >-
       Intersections of [convex sets](52-convex-and-discrete-geometry/01-convex-sets) are
@@ -48,6 +48,15 @@
       bounds the volume of the set of all sums of a point of one set and a point of another
       from below by the volumes of the two sets.
     - >-
+      A [convex cone](52-convex-and-discrete-geometry/17-convex-cones) contains the sums and
+      the nonnegative multiples of its elements. A closed convex cone in a real vector space of
+      finite dimension is determined by the linear forms that are nonnegative on it. Its
+      [faces](52-convex-and-discrete-geometry/18-faces-of-convex-cones) form a complete
+      lattice, and two cones have a smallest and a largest
+      [tensor product](52-convex-and-discrete-geometry/19-tensor-products-of-convex-cones). A
+      norm is [strictly convex](52-convex-and-discrete-geometry/20-strictly-convex-sets-and-norms)
+      if the boundary of its unit ball contains no segment.
+    - >-
       This sub-area is also for convex bodies in two, three, and more dimensions, random
       convex sets, the asymptotic theory of convex bodies, mixed volumes, and inequalities.
   start:
@@ -62,6 +71,20 @@
         - entry: 52-convex-and-discrete-geometry/05-linear-inequalities-and-farkas-lemma
           text: Linear inequalities
           about: Elimination of variables, Farkas's lemma, and finitely generated cones.
+        - entry: 52-convex-and-discrete-geometry/20-strictly-convex-sets-and-norms
+          text: Strictly convex sets and norms
+          about: Uniqueness of midpoints and nearest points, and isometries.
+    - heading: Convex cones
+      entries:
+        - entry: 52-convex-and-discrete-geometry/17-convex-cones
+          text: Convex cones
+          about: Dual cones, the bipolar theorem, and the extension of linear forms.
+        - entry: 52-convex-and-discrete-geometry/18-faces-of-convex-cones
+          text: Faces of convex cones
+          about: The lattice of faces, extreme rays, and simplicial cones.
+        - entry: 52-convex-and-discrete-geometry/19-tensor-products-of-convex-cones
+          text: Tensor products of convex cones
+          about: The smallest and the largest tensor product, and when they agree.
     - heading: Convex functions
       entries:
         - entry: 52-convex-and-discrete-geometry/03-convex-functions

@@ -73707,6 +73707,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.strictConvex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:strict-convexity-and-segments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.strictConvex'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:strict-convexity-and-segments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.sum_mem",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Combination.lean",
@@ -73734,6 +73760,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexCone",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "structure",
+  "line": 59,
+  "labels": [
+   "def:convex-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.IsReproducing",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "def",
+  "line": 393,
+  "labels": [
+   "def:convex-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.Pointed",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "def",
+  "line": 277,
+  "labels": [
+   "def:convex-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexCone.Salient",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
@@ -73747,13 +73812,105 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexCone.coe_add",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "lemma",
+  "line": 374,
+  "labels": [
+   "prop:operations-on-convex-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.coe_hull_of_convex",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "lemma",
+  "line": 490,
+  "labels": [
+   "prop:conical-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.coe_sInf",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "prop:operations-on-convex-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.pointed_positive",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "theorem",
+  "line": 578,
+  "labels": [
+   "prop:convex-cones-and-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.positive",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "def",
+  "line": 559,
+  "labels": [
+   "prop:convex-cones-and-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.salient_positive",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "lemma",
+  "line": 572,
+  "labels": [
+   "prop:convex-cones-and-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.span_eq_top_iff_isReproducing",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "theorem",
+  "line": 457,
+  "labels": [
+   "prop:conical-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexCone.toPartialOrder",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
   "kind": "def",
   "line": 328,
   "labels": [
-   "def:ordered-banach-space"
+   "def:ordered-banach-space",
+   "prop:convex-cones-and-orders"
   ],
   "sha256": null,
   "group": 2,
@@ -73766,7 +73923,8 @@
   "kind": "lemma",
   "line": 339,
   "labels": [
-   "def:ordered-banach-space"
+   "def:ordered-banach-space",
+   "prop:convex-cones-and-orders"
   ],
   "sha256": null,
   "group": 2,
@@ -78005,6 +78163,19 @@
   "line": 39,
   "labels": [
    "thm:measurable-hulls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Directed.strictConvex_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:strictly-convex-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -113132,6 +113303,7 @@
   "kind": "instance",
   "line": 35,
   "labels": [
+   "ex:strictly-convex-spaces",
    "ex:uniformly-convex-spaces"
   ],
   "sha256": null,
@@ -124231,6 +124403,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpen.strictConvex_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpen.stronglyLocallyContractibleSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homotopy/LocallyContractible.lean",
@@ -128985,7 +129170,8 @@
   "line": 143,
   "labels": [
    "prop:euclidean-angle-properties",
-   "thm:isometric-maps-affine"
+   "thm:isometric-maps-affine",
+   "thm:isometries-into-strictly-convex-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -129011,7 +129197,8 @@
   "kind": "lemma",
   "line": 154,
   "labels": [
-   "thm:isometric-maps-affine"
+   "thm:isometric-maps-affine",
+   "thm:isometries-into-strictly-convex-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -194577,6 +194764,7 @@
   "kind": "abbrev",
   "line": 32,
   "labels": [
+   "def:convex-cone",
    "def:finitely-generated-cone"
   ],
   "sha256": null,
@@ -194610,14 +194798,446 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PointedCone.Face",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Lattice.lean",
+  "kind": "structure",
+  "line": 41,
+  "labels": [
+   "def:face-of-a-convex-cone",
+   "thm:lattice-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.Face.fst_prod_snd",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Lattice.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:faces-of-a-product-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.Face.lineal_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Lattice.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "thm:lattice-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.Face.prodOrderIso",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Lattice.lean",
+  "kind": "def",
+  "line": 180,
+  "labels": [
+   "prop:faces-of-a-product-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "structure",
+  "line": 52,
+  "labels": [
+   "def:face-of-a-convex-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.comap",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:faces-and-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.inf",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:faces-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.isExtreme",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:characterisations-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.isFaceOf_iff_le",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:faces-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.lineal",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "lemma",
+  "line": 230,
+  "labels": [
+   "prop:lineality-space-as-a-face"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.lineal_congr",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "lemma",
+  "line": 241,
+  "labels": [
+   "prop:lineality-space-as-a-face"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.lineal_le",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "prop:lineality-space-as-a-face"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.map",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:faces-and-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.mem_of_add_mem_left",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:characterisations-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.mem_of_add_mem_right",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:characterisations-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.mem_of_smul_add_smul_mem_left",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:characterisations-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.mem_of_sum_smul_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:characterisations-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.of_mem_of_add_mem_left",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "def:face-of-a-convex-cone",
+   "prop:characterisations-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "prop:faces-of-a-product-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.refl",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:faces-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.sInf",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:faces-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsFaceOf.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:faces-of-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.IsSimplicial",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Simplicial.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:simplicial-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.coe_comap",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "prop:operations-on-convex-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.coe_map",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:operations-on-convex-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.convex",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "prop:operations-on-convex-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PointedCone.dual",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
   "kind": "def",
   "line": 52,
   "labels": [
+   "def:dual-cone",
    "def:finitely-generated-cone",
    "def:ordered-banach-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.dual_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "prop:rules-for-dual-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.dual_dual_flip_dual",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:rules-for-dual-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.dual_hull",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:rules-for-dual-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.dual_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:rules-for-dual-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.dual_image",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "prop:rules-for-dual-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.dual_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "prop:rules-for-dual-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.gc_ofSubmodule_lineal",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:lineality-space"
   ],
   "sha256": null,
   "group": 2,
@@ -194630,6 +195250,7 @@
   "kind": "abbrev",
   "line": 186,
   "labels": [
+   "def:conical-hull",
    "def:finitely-generated-cone"
   ],
   "sha256": null,
@@ -194643,7 +195264,361 @@
   "kind": "lemma",
   "line": 53,
   "labels": [
-   "def:ordered-banach-space"
+   "def:ordered-banach-space",
+   "prop:rules-for-dual-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.isFaceOf_comap_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "prop:faces-and-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.isFaceOf_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "prop:faces-and-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.lineal",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "def",
+  "line": 348,
+  "labels": [
+   "def:lineality-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.lineal_eq_sSup",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "prop:lineality-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.maxTensorProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:tensor-products-of-convex-cones",
+   "prop:duality-of-tensor-products-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.maxTensorProduct_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:minimal-and-maximal-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.maxTensorProduct_map_le",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:tensor-products-of-positive-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.maxTensorProduct_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:minimal-and-maximal-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.mem_dual",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "def:dual-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.mem_hull_set",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "lemma",
+  "line": 194,
+  "labels": [
+   "def:conical-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.mem_lineal",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "lemma",
+  "line": 358,
+  "labels": [
+   "def:lineality-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.mem_maxTensorProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "def:tensor-products-of-convex-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.mem_span",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "lemma",
+  "line": 443,
+  "labels": [
+   "prop:conical-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.minTensorProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:tensor-products-of-convex-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.minTensorProduct_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:minimal-and-maximal-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.minTensorProduct_eq_max_of_simplicial_generating_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:tensor-products-with-a-simplicial-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.minTensorProduct_eq_max_of_simplicial_generating_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "thm:tensor-products-with-a-simplicial-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.minTensorProduct_le_maxTensorProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:minimal-and-maximal-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.minTensorProduct_map_le",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:tensor-products-of-positive-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.minTensorProduct_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:minimal-and-maximal-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.ofConeComb",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "def",
+  "line": 176,
+  "labels": [
+   "prop:operations-on-convex-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.salient_iff_inter_neg_eq_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "lemma",
+  "line": 380,
+  "labels": [
+   "def:convex-cone",
+   "prop:lineality-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.span_eq_hull_neg_sup_hull",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "lemma",
+  "line": 417,
+  "labels": [
+   "prop:conical-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.subset_dual_dual",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "prop:rules-for-dual-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.subset_hull",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "lemma",
+  "line": 188,
+  "labels": [
+   "prop:conical-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.tmul_mem_minTensorProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:minimal-and-maximal-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.to_isOrderedModule",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+  "kind": "lemma",
+  "line": 337,
+  "labels": [
+   "prop:convex-cones-and-orders"
   ],
   "sha256": null,
   "group": 2,
@@ -205002,6 +205977,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProperCone.dual_dual_flip",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:bipolar-theorem-for-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProperCone.dual_flip_dual",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:bipolar-theorem-for-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProperCone.hyperplane_separation",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "thm:separation-from-a-closed-convex-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProperCone.hyperplane_separation_point",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
@@ -205036,7 +206050,8 @@
   "kind": "theorem",
   "line": 111,
   "labels": [
-   "ex:farkas-lemma-closed-cones"
+   "ex:farkas-lemma-closed-cones",
+   "thm:farkas-lemma-for-convex-cones"
   ],
   "sha256": null,
   "group": 2,
@@ -218494,6 +219509,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Sbtw.dist_lt_max_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "prop:betweenness-in-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SchauderBasis",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
@@ -220969,6 +221997,19 @@
   "line": 102,
   "labels": [
    "prop:discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Subsingleton.strictConvex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:strictly-convex-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -227797,6 +228838,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictConvex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:strictly-convex-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvex.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvex.affinity",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvex.convex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvex.eq_of_openSegment_subset_frontier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "prop:strict-convexity-and-segments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvex.inter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvex.linear_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvex.sdiff_interior_subset_extremePoints",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict/Extreme.lean",
+  "kind": "lemma",
+  "line": 50,
+  "labels": [
+   "prop:extreme-points-of-strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictConvexOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Function.lean",
@@ -227897,6 +229042,84 @@
   "line": 846,
   "labels": [
    "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+  "kind": "class",
+  "line": 68,
+  "labels": [
+   "def:strictly-convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexSpace.of_norm_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:characterisations-of-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexSpace.of_norm_add_ne_two",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:characterisations-of-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexSpace.of_norm_combo_ne_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:characterisations-of-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexSpace.of_strictConvex_unitClosedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "def:strictly-convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexSpace.sphere_subset_extremePoints_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict/Extreme.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "thm:characterisations-of-strictly-convex-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -231620,6 +232843,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.map_span",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Span/Basic.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:conical-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.map₂_span_span",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Module/Submodule/Bilinear.lean",
@@ -232291,6 +233527,19 @@
   "line": 48,
   "labels": [
    "def:vector-space-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.span_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Span/Defs.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:conical-hull"
   ],
   "sha256": null,
   "group": 2,
@@ -247177,6 +248426,19 @@
   "line": 39,
   "labels": [
    "def:uniformly-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConvexSpace.toStrictConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Uniform.lean",
+  "kind": "instance",
+  "line": 120,
+  "labels": [
+   "ex:strictly-convex-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -265382,6 +266644,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "disjoint_interior_extremePoints",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict/Extreme.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "prop:extreme-points-of-strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "disjoint_interior_frontier",
   "source": "mathlib",
   "file": "Mathlib/Topology/Closure.lean",
@@ -265401,7 +266676,8 @@
   "kind": "lemma",
   "line": 94,
   "labels": [
-   "prop:betweenness"
+   "prop:betweenness",
+   "prop:betweenness-in-strictly-convex-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -266050,13 +267326,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eq_lineMap_of_dist_eq_mul_of_dist_eq_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "prop:betweenness-in-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eq_midpoint_of_dist_eq_half",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
   "kind": "lemma",
   "line": 132,
   "labels": [
-   "prop:betweenness"
+   "prop:betweenness",
+   "prop:betweenness-in-strictly-convex-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -282424,6 +283714,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "norm_midpoint_lt_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "thm:characterisations-of-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "norm_pow_le_mul_pow_of_gelfandRadius_lt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
@@ -282485,6 +283788,32 @@
   "line": 429,
   "labels": [
    "prop:polarization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_sum_eq_iff_exists_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/TriangleEquality.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:equality-in-the-triangle-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_sum_eq_iff_pairwise_sameRay",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/TriangleEquality.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:equality-in-the-triangle-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -285139,6 +286468,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "riesz_extension",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Cone/Extension.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:riesz-extension-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "riesz_lemma",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/RieszLemma.lean",
@@ -285448,6 +286790,19 @@
   "line": 348,
   "labels": [
    "thm:irreducible-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sameRay_iff_norm_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:characterisations-of-strictly-convex-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -287351,6 +288706,45 @@
   "line": 178,
   "labels": [
    "prop:convex-elementary-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strictConvex_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "def:strictly-convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strictConvex_iff_convex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "prop:strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strictConvex_iff_openSegment_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strict.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "def:strictly-convex-set"
   ],
   "sha256": null,
   "group": 2,

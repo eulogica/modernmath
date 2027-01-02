@@ -27,7 +27,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 94 | 94 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22106 | 10071 | 0 | 32177 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22212 | 10071 | 0 | 32283 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -5652,11 +5652,23 @@ group.
 | `Convex.nullMeasurableSet` | Mathlib | theorem | `Mathlib/Analysis/Convex/Measure.lean`, line 89 | `prop:boundaries-of-convex-sets` | Mathlib |  |
 | `Convex.radon_partition` | Mathlib | theorem | `Mathlib/Analysis/Convex/Radon.lean`, line 48 | `thm:radon` | Mathlib |  |
 | `Convex.set_average_mem` | Mathlib | theorem | `Mathlib/Analysis/Convex/Integral.lean`, line 94 | `prop:bochner-integral-properties` | Mathlib |  |
+| `Convex.strictConvex` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 263 | `prop:strict-convexity-and-segments` | Mathlib |  |
+| `Convex.strictConvex'` | Mathlib | theorem | `Mathlib/Analysis/Convex/Topology.lean`, line 245 | `prop:strict-convexity-and-segments` | Mathlib |  |
 | `Convex.sum_mem` | Mathlib | theorem | `Mathlib/Analysis/Convex/Combination.lean`, line 217 | `thm:jensen` | Mathlib |  |
 | `Convex.toWeakSpace_closure` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakSpace.lean`, line 40 | `thm:locally-convex-mazur`, `thm:mazur` | Mathlib |  |
+| `ConvexCone` | Mathlib | structure | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 59 | `def:convex-cone` | Mathlib |  |
+| `ConvexCone.IsReproducing` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 393 | `def:convex-cone` | Mathlib |  |
+| `ConvexCone.Pointed` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 277 | `def:convex-cone` | Mathlib |  |
 | `ConvexCone.Salient` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 298 | `def:ordered-banach-space` | Mathlib |  |
-| `ConvexCone.toPartialOrder` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 328 | `def:ordered-banach-space` | Mathlib |  |
-| `ConvexCone.to_isOrderedAddMonoid` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 339 | `def:ordered-banach-space` | Mathlib |  |
+| `ConvexCone.coe_add` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 374 | `prop:operations-on-convex-cones` | Mathlib |  |
+| `ConvexCone.coe_hull_of_convex` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 490 | `prop:conical-hull` | Mathlib |  |
+| `ConvexCone.coe_sInf` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 116 | `prop:operations-on-convex-cones` | Mathlib |  |
+| `ConvexCone.pointed_positive` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 578 | `prop:convex-cones-and-orders` | Mathlib |  |
+| `ConvexCone.positive` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 559 | `prop:convex-cones-and-orders` | Mathlib |  |
+| `ConvexCone.salient_positive` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 572 | `prop:convex-cones-and-orders` | Mathlib |  |
+| `ConvexCone.span_eq_top_iff_isReproducing` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 457 | `prop:conical-hull` | Mathlib |  |
+| `ConvexCone.toPartialOrder` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 328 | `def:ordered-banach-space`, `prop:convex-cones-and-orders` | Mathlib |  |
+| `ConvexCone.to_isOrderedAddMonoid` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Basic.lean`, line 339 | `def:ordered-banach-space`, `prop:convex-cones-and-orders` | Mathlib |  |
 | `ConvexOn` | Mathlib | def | `Mathlib/Analysis/Convex/Function.lean`, line 57 | `def:convex-function`, `def:convex-functional` | Mathlib |  |
 | `ConvexOn.add` | Mathlib | theorem | `Mathlib/Analysis/Convex/Function.lean`, line 231 | `prop:operations-on-convex-functions` | Mathlib |  |
 | `ConvexOn.comp` | Mathlib | theorem | `Mathlib/Analysis/Convex/Function.lean`, line 140 | `prop:operations-on-convex-functions` | Mathlib |  |
@@ -5981,6 +5993,7 @@ group.
 | `DirectSum.lieRing` | Mathlib | instance | `Mathlib/Algebra/Lie/DirectSum.lean`, line 104 | `prop:lie-direct-sum` | Mathlib |  |
 | `DirectSum.lie_of_of_ne` | Mathlib | theorem | `Mathlib/Algebra/Lie/DirectSum.lean`, line 129 | `prop:lie-direct-sum` | Mathlib |  |
 | `Directed.measure_iUnion` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Continuity.lean`, line 39 | `thm:measurable-hulls` | Mathlib |  |
+| `Directed.strictConvex_iUnion` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 80 | `prop:strictly-convex-sets` | Mathlib |  |
 | `DirectedOn` | Mathlib | def | `Mathlib/Order/Directed.lean`, line 51 | `def:scott-topology` | Mathlib |  |
 | `DirichletCharacter` | Mathlib | abbrev | `Mathlib/NumberTheory/DirichletCharacter/Basic.lean`, line 39 | `def:dirichlet-character` | Mathlib |  |
 | `DirichletCharacter.Even` | Mathlib | def | `Mathlib/NumberTheory/DirichletCharacter/Basic.lean`, line 540 | `def:dirichlet-character` | Mathlib |  |
@@ -8668,7 +8681,7 @@ group.
 | `InnerProductSpace.toDual_apply_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Dual.lean`, line 175 | `thm:riesz-frechet` | Mathlib |  |
 | `InnerProductSpace.toDual_symm_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Dual.lean`, line 178 | `thm:riesz-frechet` | Mathlib |  |
 | `InnerProductSpace.toMatrix_rankOne` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1260 | `prop:rank-one-matrix` | Mathlib |  |
-| `InnerProductSpace.toUniformConvexSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Convex.lean`, line 35 | `ex:uniformly-convex-spaces` | Mathlib |  |
+| `InnerProductSpace.toUniformConvexSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Convex.lean`, line 35 | `ex:strictly-convex-spaces`, `ex:uniformly-convex-spaces` | Mathlib |  |
 | `InnerProductSpace.trace_rankOne` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Trace.lean`, line 51 | `cor:spectral-invariants` | Mathlib |  |
 | `InnerProductSpace.unique_continuousLinearMapOfBilin` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Dual.lean`, line 208 | `prop:bounded-sesquilinear-forms` | Mathlib |  |
 | `InnerProductSpace.volume_ball` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean`, line 344 | `lem:unit-ball-volume-bound` | Mathlib |  |
@@ -9516,6 +9529,7 @@ group.
 | `IsOpen.preperfect` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 135 | `prop:perfect-space` | Mathlib |  |
 | `IsOpen.prod` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 247 | `prop:product-topology` | Mathlib |  |
 | `IsOpen.stableUnderGeneralization` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 268 | `prop:stable-under-specialisation` | Mathlib |  |
+| `IsOpen.strictConvex_iff` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 109 | `prop:strictly-convex-sets` | Mathlib |  |
 | `IsOpen.stronglyLocallyContractibleSpace` | Mathlib | theorem | `Mathlib/Topology/Homotopy/LocallyContractible.lean`, line 140 | `prop:locally-contractible-spaces` | Mathlib |  |
 | `IsOpen.trans` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 1436 | `prop:subspaces` | Mathlib |  |
 | `IsOpenMap` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 166 | `def:open-closed-map` | Mathlib |  |
@@ -9877,9 +9891,9 @@ group.
 | `IsWellOrder` | Mathlib | class | `Mathlib/Order/RelClasses.lean`, line 272 | `def:well-order` | Mathlib |  |
 | `IsZLattice` | Mathlib | class | `Mathlib/Algebra/Module/ZLattice/Basic.lean`, line 434 | `def:canonical-embedding` | Mathlib |  |
 | `Isometry` | Mathlib | def | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 39 | `def:isometric-map` | Mathlib |  |
-| `Isometry.affineIsometryOfStrictConvexSpace` | Mathlib | def | `Mathlib/Analysis/Convex/StrictConvexBetween.lean`, line 143 | `prop:euclidean-angle-properties`, `thm:isometric-maps-affine` | Mathlib |  |
+| `Isometry.affineIsometryOfStrictConvexSpace` | Mathlib | def | `Mathlib/Analysis/Convex/StrictConvexBetween.lean`, line 143 | `prop:euclidean-angle-properties`, `thm:isometric-maps-affine`, `thm:isometries-into-strictly-convex-spaces` | Mathlib |  |
 | `Isometry.antilipschitzWith` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 87 | `prop:isometric-maps` | Mathlib |  |
-| `Isometry.coe_affineIsometryOfStrictConvexSpace` | Mathlib | lemma | `Mathlib/Analysis/Convex/StrictConvexBetween.lean`, line 154 | `thm:isometric-maps-affine` | Mathlib |  |
+| `Isometry.coe_affineIsometryOfStrictConvexSpace` | Mathlib | lemma | `Mathlib/Analysis/Convex/StrictConvexBetween.lean`, line 154 | `thm:isometric-maps-affine`, `thm:isometries-into-strictly-convex-spaces` | Mathlib |  |
 | `Isometry.comp` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 130 | `prop:isometric-maps` | Mathlib |  |
 | `Isometry.comp_continuous_iff` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 195 | `prop:isometric-maps` | Mathlib |  |
 | `Isometry.completion_extension` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Completion.lean`, line 199 | `prop:completion-extension`, `thm:metric-completion` | Mathlib |  |
@@ -14885,12 +14899,72 @@ group.
 | `PiTensorProduct.tprod` | Mathlib | def | `Mathlib/LinearAlgebra/PiTensorProduct/Basic.lean`, line 277 | `def:tensor-product-of-a-family`, `prop:tensor-product-isomorphisms`, `thm:universal-property-tensor-product-of-a-family` | Mathlib |  |
 | `PiTensorProduct.tprodL` | Mathlib | def | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 203 | `thm:projective-universal-property` | Mathlib |  |
 | `PointDerivation` | Mathlib | abbrev | `Mathlib/Geometry/Manifold/DerivationBundle.lean`, line 92 | `def:germ-derivation-manifold` | Mathlib |  |
-| `PointedCone` | Mathlib | abbrev | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 32 | `def:finitely-generated-cone` | Mathlib |  |
+| `PointedCone` | Mathlib | abbrev | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 32 | `def:convex-cone`, `def:finitely-generated-cone` | Mathlib |  |
 | `PointedCone.DualFG` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/DualFinite.lean`, line 44 | `def:finitely-generated-cone` | Mathlib |  |
 | `PointedCone.DualFG.dual_of_fg` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/DualFinite.lean`, line 81 | `thm:finitely-generated-cones-are-polyhedral` | Mathlib |  |
-| `PointedCone.dual` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Dual.lean`, line 52 | `def:finitely-generated-cone`, `def:ordered-banach-space` | Mathlib |  |
-| `PointedCone.hull` | Mathlib | abbrev | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 186 | `def:finitely-generated-cone` | Mathlib |  |
-| `PointedCone.isClosed_dual` | Mathlib | lemma | `Mathlib/Analysis/Convex/Cone/Dual.lean`, line 53 | `def:ordered-banach-space` | Mathlib |  |
+| `PointedCone.Face` | Mathlib | structure | `Mathlib/Geometry/Convex/Cone/Face/Lattice.lean`, line 41 | `def:face-of-a-convex-cone`, `thm:lattice-of-faces` | Mathlib |  |
+| `PointedCone.Face.fst_prod_snd` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Lattice.lean`, line 158 | `prop:faces-of-a-product-of-cones` | Mathlib |  |
+| `PointedCone.Face.lineal_eq_bot` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Lattice.lean`, line 129 | `thm:lattice-of-faces` | Mathlib |  |
+| `PointedCone.Face.prodOrderIso` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Face/Lattice.lean`, line 180 | `prop:faces-of-a-product-of-cones` | Mathlib |  |
+| `PointedCone.IsFaceOf` | Mathlib | structure | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 52 | `def:face-of-a-convex-cone` | Mathlib |  |
+| `PointedCone.IsFaceOf.comap` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 183 | `prop:faces-and-linear-maps` | Mathlib |  |
+| `PointedCone.IsFaceOf.inf` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 87 | `prop:faces-of-faces` | Mathlib |  |
+| `PointedCone.IsFaceOf.isExtreme` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 81 | `prop:characterisations-of-faces` | Mathlib |  |
+| `PointedCone.IsFaceOf.isFaceOf_iff_le` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 76 | `prop:faces-of-faces` | Mathlib |  |
+| `PointedCone.IsFaceOf.lineal` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 230 | `prop:lineality-space-as-a-face` | Mathlib |  |
+| `PointedCone.IsFaceOf.lineal_congr` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 241 | `prop:lineality-space-as-a-face` | Mathlib |  |
+| `PointedCone.IsFaceOf.lineal_le` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 237 | `prop:lineality-space-as-a-face` | Mathlib |  |
+| `PointedCone.IsFaceOf.map` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 158 | `prop:faces-and-linear-maps` | Mathlib |  |
+| `PointedCone.IsFaceOf.mem_of_add_mem_left` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 111 | `prop:characterisations-of-faces` | Mathlib |  |
+| `PointedCone.IsFaceOf.mem_of_add_mem_right` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 116 | `prop:characterisations-of-faces` | Mathlib |  |
+| `PointedCone.IsFaceOf.mem_of_smul_add_smul_mem_left` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 61 | `prop:characterisations-of-faces` | Mathlib |  |
+| `PointedCone.IsFaceOf.mem_of_sum_smul_mem` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 137 | `prop:characterisations-of-faces` | Mathlib |  |
+| `PointedCone.IsFaceOf.of_mem_of_add_mem_left` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 223 | `def:face-of-a-convex-cone`, `prop:characterisations-of-faces` | Mathlib |  |
+| `PointedCone.IsFaceOf.prod` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 252 | `prop:faces-of-a-product-of-cones` | Mathlib |  |
+| `PointedCone.IsFaceOf.refl` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 71 | `prop:faces-of-faces` | Mathlib |  |
+| `PointedCone.IsFaceOf.sInf` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 103 | `prop:faces-of-faces` | Mathlib |  |
+| `PointedCone.IsFaceOf.trans` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 147 | `prop:faces-of-faces` | Mathlib |  |
+| `PointedCone.IsSimplicial` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Simplicial.lean`, line 43 | `def:simplicial-cone` | Mathlib |  |
+| `PointedCone.coe_comap` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 276 | `prop:operations-on-convex-cones` | Mathlib |  |
+| `PointedCone.coe_map` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 256 | `prop:operations-on-convex-cones` | Mathlib |  |
+| `PointedCone.convex` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 124 | `prop:operations-on-convex-cones` | Mathlib |  |
+| `PointedCone.dual` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Dual.lean`, line 52 | `def:dual-cone`, `def:finitely-generated-cone`, `def:ordered-banach-space` | Mathlib |  |
+| `PointedCone.dual_anti` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Dual.lean`, line 65 | `prop:rules-for-dual-cones` | Mathlib |  |
+| `PointedCone.dual_dual_flip_dual` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Dual.lean`, line 98 | `prop:rules-for-dual-cones` | Mathlib |  |
+| `PointedCone.dual_hull` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Dual.lean`, line 105 | `prop:rules-for-dual-cones` | Mathlib |  |
+| `PointedCone.dual_iUnion` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Dual.lean`, line 80 | `prop:rules-for-dual-cones` | Mathlib |  |
+| `PointedCone.dual_image` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Dual.lean`, line 119 | `prop:rules-for-dual-cones` | Mathlib |  |
+| `PointedCone.dual_sup` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Dual.lean`, line 114 | `prop:rules-for-dual-cones` | Mathlib |  |
+| `PointedCone.gc_ofSubmodule_lineal` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 363 | `prop:lineality-space` | Mathlib |  |
+| `PointedCone.hull` | Mathlib | abbrev | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 186 | `def:conical-hull`, `def:finitely-generated-cone` | Mathlib |  |
+| `PointedCone.isClosed_dual` | Mathlib | lemma | `Mathlib/Analysis/Convex/Cone/Dual.lean`, line 53 | `def:ordered-banach-space`, `prop:rules-for-dual-cones` | Mathlib |  |
+| `PointedCone.isFaceOf_comap_iff` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 209 | `prop:faces-and-linear-maps` | Mathlib |  |
+| `PointedCone.isFaceOf_map_iff` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Face/Basic.lean`, line 203 | `prop:faces-and-linear-maps` | Mathlib |  |
+| `PointedCone.lineal` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 348 | `def:lineality-space` | Mathlib |  |
+| `PointedCone.lineal_eq_sSup` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 369 | `prop:lineality-space` | Mathlib |  |
+| `PointedCone.maxTensorProduct` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 63 | `def:tensor-products-of-convex-cones`, `prop:duality-of-tensor-products-of-cones` | Mathlib |  |
+| `PointedCone.maxTensorProduct_comm` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 116 | `prop:minimal-and-maximal-tensor-product` | Mathlib |  |
+| `PointedCone.maxTensorProduct_map_le` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 152 | `prop:tensor-products-of-positive-maps` | Mathlib |  |
+| `PointedCone.maxTensorProduct_mono` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 134 | `prop:minimal-and-maximal-tensor-product` | Mathlib |  |
+| `PointedCone.mem_dual` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Dual.lean`, line 58 | `def:dual-cone` | Mathlib |  |
+| `PointedCone.mem_hull_set` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 194 | `def:conical-hull` | Mathlib |  |
+| `PointedCone.mem_lineal` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 358 | `def:lineality-space` | Mathlib |  |
+| `PointedCone.mem_maxTensorProduct` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 71 | `def:tensor-products-of-convex-cones` | Mathlib |  |
+| `PointedCone.mem_span` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 443 | `prop:conical-hull` | Mathlib |  |
+| `PointedCone.minTensorProduct` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 57 | `def:tensor-products-of-convex-cones` | Mathlib |  |
+| `PointedCone.minTensorProduct_comm` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 109 | `prop:minimal-and-maximal-tensor-product` | Mathlib |  |
+| `PointedCone.minTensorProduct_eq_max_of_simplicial_generating_left` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/TensorProduct.lean`, line 88 | `thm:tensor-products-with-a-simplicial-cone` | Mathlib |  |
+| `PointedCone.minTensorProduct_eq_max_of_simplicial_generating_right` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/TensorProduct.lean`, line 129 | `thm:tensor-products-with-a-simplicial-cone` | Mathlib |  |
+| `PointedCone.minTensorProduct_le_maxTensorProduct` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 101 | `prop:minimal-and-maximal-tensor-product` | Mathlib |  |
+| `PointedCone.minTensorProduct_map_le` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 143 | `prop:tensor-products-of-positive-maps` | Mathlib |  |
+| `PointedCone.minTensorProduct_mono` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 129 | `prop:minimal-and-maximal-tensor-product` | Mathlib |  |
+| `PointedCone.ofConeComb` | Mathlib | def | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 176 | `prop:operations-on-convex-cones` | Mathlib |  |
+| `PointedCone.salient_iff_inter_neg_eq_singleton` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 380 | `def:convex-cone`, `prop:lineality-space` | Mathlib |  |
+| `PointedCone.span_eq_hull_neg_sup_hull` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 417 | `prop:conical-hull` | Mathlib |  |
+| `PointedCone.subset_dual_dual` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Dual.lean`, line 91 | `prop:rules-for-dual-cones` | Mathlib |  |
+| `PointedCone.subset_hull` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 188 | `prop:conical-hull` | Mathlib |  |
+| `PointedCone.tmul_mem_minTensorProduct` | Mathlib | theorem | `Mathlib/Geometry/Convex/Cone/TensorProduct.lean`, line 86 | `prop:minimal-and-maximal-tensor-product` | Mathlib |  |
+| `PointedCone.to_isOrderedModule` | Mathlib | lemma | `Mathlib/Geometry/Convex/Cone/Pointed.lean`, line 337 | `prop:convex-cones-and-orders` | Mathlib |  |
 | `PointwiseConvergenceCLM` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean`, line 59 | `def:operator-topologies`, `def:s-topology`, `def:weak-operator-topology` | Mathlib |  |
 | `PointwiseConvergenceCLM.equivWeakDual` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean`, line 163 | `prop:s-topology`, `prop:wot-comparison` | Mathlib |  |
 | `PointwiseConvergenceCLM.withSeminorms` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/PointwiseConvergence.lean`, line 65 | `prop:s-topology` | Mathlib |  |
@@ -15681,9 +15755,12 @@ group.
 | `Projectivization.smul_mk` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Action.lean`, line 64 | `thm:projective-linear-group-on-frames` | Mathlib |  |
 | `Projectivization.specialLinearGroup_is_two_pretransitive` | Mathlib | instance | `Mathlib/LinearAlgebra/Projectivization/Action.lean`, line 122 | `prop:projective-action-on-lines` | Mathlib |  |
 | `ProperCone` | Mathlib | abbrev | `Mathlib/Analysis/Convex/Cone/Basic.lean`, line 60 | `def:ordered-banach-space` | Mathlib |  |
+| `ProperCone.dual_dual_flip` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/Dual.lean`, line 145 | `thm:bipolar-theorem-for-cones` | Mathlib |  |
+| `ProperCone.dual_flip_dual` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/Dual.lean`, line 137 | `thm:bipolar-theorem-for-cones` | Mathlib |  |
+| `ProperCone.hyperplane_separation` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/Dual.lean`, line 118 | `thm:separation-from-a-closed-convex-cone` | Mathlib |  |
 | `ProperCone.hyperplane_separation_point` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/Dual.lean`, line 132 | `lem:order-distance-norm`, `thm:dual-banach-lattice`, `thm:farkas-lemma` | Mathlib |  |
 | `ProperCone.positive` | Mathlib | def | `Mathlib/Analysis/Convex/Cone/Basic.lean`, line 148 | `thm:dual-banach-lattice` | Mathlib |  |
-| `ProperCone.relative_hyperplane_separation` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/InnerDual.lean`, line 111 | `ex:farkas-lemma-closed-cones` | Mathlib |  |
+| `ProperCone.relative_hyperplane_separation` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/InnerDual.lean`, line 111 | `ex:farkas-lemma-closed-cones`, `thm:farkas-lemma-for-convex-cones` | Mathlib |  |
 | `ProperSMul` | Mathlib | class | `Mathlib/Topology/Algebra/ProperAction/Basic.lean`, line 55 | `def:proper-action` | Mathlib |  |
 | `ProperSpace` | Mathlib | class | `Mathlib/Topology/MetricSpace/ProperSpace.lean`, line 39 | `def:proper-metric-space` | Mathlib |  |
 | `ProperSpace.of_isClosed` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ProperSpace.lean`, line 140 | `prop:proper-metric-spaces` | Mathlib |  |
@@ -16714,6 +16791,7 @@ group.
 | `SameRay.sum_left` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 222 | `prop:vectors-on-the-same-ray` | Mathlib |  |
 | `SameRay.trans` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 122 | `prop:vectors-on-the-same-ray` | Mathlib |  |
 | `Sbtw` | Mathlib | def | `Mathlib/Analysis/Convex/Between.lean`, line 139 | `def:euclidean-lines` | Mathlib |  |
+| `Sbtw.dist_lt_max_dist` | Mathlib | theorem | `Mathlib/Analysis/Convex/StrictConvexBetween.lean`, line 33 | `prop:betweenness-in-strictly-convex-spaces` | Mathlib |  |
 | `SchauderBasis` | Mathlib | abbrev | `Mathlib/Analysis/Normed/Module/Bases.lean`, line 120 | `def:schauder-basis` | Mathlib |  |
 | `SchauderBasis.exists_norm_proj_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Bases.lean`, line 331 | `prop:basis-constant` | Mathlib |  |
 | `SchauderBasis.nnNormProjBound` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Bases.lean`, line 351 | `prop:basis-constant` | Mathlib |  |
@@ -16904,6 +16982,7 @@ group.
 | `Set.Sized.upShadow` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 267 | `prop:shadow-properties` | Mathlib |  |
 | `Set.Sized.uvCompression` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 275 | `prop:compression-properties` | Mathlib |  |
 | `Set.Subsingleton.isDiscrete` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 102 | `prop:discrete-subsets` | Mathlib |  |
+| `Set.Subsingleton.strictConvex` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 115 | `prop:strictly-convex-sets` | Mathlib |  |
 | `Set.TermDefinable` | Mathlib | def | `Mathlib/ModelTheory/Definability.lean`, line 589 | `def:term-definable-function` | Mathlib |  |
 | `Set.TermDefinable.comp` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 688 | `prop:term-definable-functions` | Mathlib |  |
 | `Set.TermDefinable.const` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 679 | `prop:term-definable-functions` | Mathlib |  |
@@ -17427,6 +17506,14 @@ group.
 | `StrictConcaveOn` | Mathlib | def | `Mathlib/Analysis/Convex/Function.lean`, line 72 | `def:strictly-convex-function` | Mathlib |  |
 | `StrictConcaveOn.map_sum_eq_iff` | Mathlib | lemma | `Mathlib/Analysis/Convex/Jensen.lean`, line 264 | `thm:jensen`, `thm:jensen-equality` | Mathlib |  |
 | `StrictConcaveOn.map_sum_eq_iff'` | Mathlib | lemma | `Mathlib/Analysis/Convex/Jensen.lean`, line 291 | `thm:jensen-equality` | Mathlib |  |
+| `StrictConvex` | Mathlib | def | `Mathlib/Analysis/Convex/Strict.lean`, line 37 | `def:strictly-convex-set` | Mathlib |  |
+| `StrictConvex.add` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 217 | `prop:strictly-convex-sets` | Mathlib |  |
+| `StrictConvex.affinity` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 254 | `prop:strictly-convex-sets` | Mathlib |  |
+| `StrictConvex.convex` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 100 | `prop:strictly-convex-sets` | Mathlib |  |
+| `StrictConvex.eq_of_openSegment_subset_frontier` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 290 | `prop:strict-convexity-and-segments` | Mathlib |  |
+| `StrictConvex.inter` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 74 | `prop:strictly-convex-sets` | Mathlib |  |
+| `StrictConvex.linear_preimage` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 129 | `prop:strictly-convex-sets` | Mathlib |  |
+| `StrictConvex.sdiff_interior_subset_extremePoints` | Mathlib | lemma | `Mathlib/Analysis/Convex/Strict/Extreme.lean`, line 50 | `prop:extreme-points-of-strictly-convex-sets` | Mathlib |  |
 | `StrictConvexOn` | Mathlib | def | `Mathlib/Analysis/Convex/Function.lean`, line 67 | `def:convex-functional`, `def:strictly-convex-function` | Mathlib |  |
 | `StrictConvexOn.eq_of_isMinOn` | Mathlib | lemma | `Mathlib/Analysis/Convex/Function.lean`, line 1105 | `cor:convex-minimum` | Mathlib |  |
 | `StrictConvexOn.map_sum_eq_iff` | Mathlib | lemma | `Mathlib/Analysis/Convex/Jensen.lean`, line 244 | `thm:jensen`, `thm:jensen-equality` | Mathlib |  |
@@ -17435,6 +17522,12 @@ group.
 | `StrictConvexOn.secant_strict_mono` | Mathlib | theorem | `Mathlib/Analysis/Convex/Slope.lean`, line 247 | `prop:convex-slopes` | Mathlib |  |
 | `StrictConvexOn.slope_lt_leftDeriv` | Mathlib | lemma | `Mathlib/Analysis/Convex/Deriv.lean`, line 796 | `thm:convex-one-sided-derivatives` | Mathlib |  |
 | `StrictConvexOn.strictMonoOn_deriv` | Mathlib | lemma | `Mathlib/Analysis/Convex/Deriv.lean`, line 846 | `thm:convex-derivative` | Mathlib |  |
+| `StrictConvexSpace` | Mathlib | class | `Mathlib/Analysis/Convex/StrictConvexSpace.lean`, line 68 | `def:strictly-convex-space` | Mathlib |  |
+| `StrictConvexSpace.of_norm_add` | Mathlib | theorem | `Mathlib/Analysis/Convex/StrictConvexSpace.lean`, line 135 | `thm:characterisations-of-strictly-convex-spaces` | Mathlib |  |
+| `StrictConvexSpace.of_norm_add_ne_two` | Mathlib | theorem | `Mathlib/Analysis/Convex/StrictConvexSpace.lean`, line 119 | `thm:characterisations-of-strictly-convex-spaces` | Mathlib |  |
+| `StrictConvexSpace.of_norm_combo_ne_one` | Mathlib | theorem | `Mathlib/Analysis/Convex/StrictConvexSpace.lean`, line 106 | `thm:characterisations-of-strictly-convex-spaces` | Mathlib |  |
+| `StrictConvexSpace.of_strictConvex_unitClosedBall` | Mathlib | theorem | `Mathlib/Analysis/Convex/StrictConvexSpace.lean`, line 86 | `def:strictly-convex-space` | Mathlib |  |
+| `StrictConvexSpace.sphere_subset_extremePoints_closedBall` | Mathlib | lemma | `Mathlib/Analysis/Convex/Strict/Extreme.lean`, line 83 | `thm:characterisations-of-strictly-convex-spaces` | Mathlib |  |
 | `StrictMono` | Mathlib | def | `Mathlib/Order/Monotone/Defs.lean`, line 86 | `def:well-order` | Mathlib |  |
 | `StrictMono.isCofinal_range_of_wellFoundedLT` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 287 | `prop:increasing-well-ordered` | Mathlib |  |
 | `StrictMono.isEmbedding_of_ordConnected` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 328 | `prop:order-topology-subspace`, `thm:derivative-inverse-function` | Mathlib |  |
@@ -17719,6 +17812,7 @@ group.
 | `Submodule.localized'_inf` | Mathlib | theorem | `Mathlib/Algebra/Module/LocalizedModule/Submodule.lean`, line 137 | `prop:submodules-of-modules-of-fractions` | Mathlib |  |
 | `Submodule.localized'_smul` | Mathlib | lemma | `Mathlib/Algebra/Module/LocalizedModule/Submodule.lean`, line 204 | `prop:submodules-of-modules-of-fractions` | Mathlib |  |
 | `Submodule.localized'gi` | Mathlib | def | `Mathlib/Algebra/Module/LocalizedModule/Submodule.lean`, line 87 | `prop:submodules-of-modules-of-fractions`, `thm:local-properties-of-modules` | Mathlib |  |
+| `Submodule.map_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/Span/Basic.lean`, line 72 | `prop:conical-hull` | Mathlib |  |
 | `Submodule.map₂_span_span` | Mathlib | theorem | `Mathlib/Algebra/Module/Submodule/Bilinear.lean`, line 64 | `thm:tensor-product-universal-property` | Mathlib |  |
 | `Submodule.mem_adjoint_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 271 | `thm:unbounded-adjoint-closed` | Mathlib |  |
 | `Submodule.mem_torsion_iff` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 748 | `def:torsion-submodule` | Mathlib |  |
@@ -17770,6 +17864,7 @@ group.
 | `Submodule.reflection_sub` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean`, line 157 | `prop:reflection` | Mathlib |  |
 | `Submodule.smithNormalForm` | Mathlib | def | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 507 | `lem:subgroups-free-abelian-group`, `thm:smith-normal-form` | Mathlib |  |
 | `Submodule.span` | Mathlib | def | `Mathlib/LinearAlgebra/Span/Defs.lean`, line 48 | `def:vector-space-basis` | Mathlib |  |
+| `Submodule.span_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/Span/Defs.lean`, line 82 | `prop:conical-hull` | Mathlib |  |
 | `Submodule.starProjection` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 133 | `def:orthogonal-projection`, `prop:orthogonal-projection`, `thm:closed-convex-projection` | Mathlib |  |
 | `Submodule.starProjection_comp_starProjection_eq_zero_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 530 | `prop:orthogonal-projection` | Mathlib |  |
 | `Submodule.starProjection_comp_starProjection_of_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 566 | `prop:orthogonal-projection` | Mathlib |  |
@@ -18908,6 +19003,7 @@ group.
 | `UniformConvergenceCLM.tendsto_iff_tendstoUniformlyOn` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean`, line 355 | `prop:s-topology` | Mathlib |  |
 | `UniformConvergenceCLM.topologicalSpace_mono` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean`, line 408 | `prop:s-topology` | Mathlib |  |
 | `UniformConvexSpace` | Mathlib | class | `Mathlib/Analysis/Convex/Uniform.lean`, line 39 | `def:uniformly-convex` | Mathlib |  |
+| `UniformConvexSpace.toStrictConvexSpace` | Mathlib | instance | `Mathlib/Analysis/Convex/Uniform.lean`, line 120 | `ex:strictly-convex-spaces` | Mathlib |  |
 | `UniformEquicontinuous` | Mathlib | def | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 140 | `def:equicontinuous` | Mathlib |  |
 | `UniformEquicontinuous.equicontinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 325 | `prop:equicontinuity` | Mathlib |  |
 | `UniformEquicontinuous.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 376 | `prop:equicontinuity` | Mathlib |  |
@@ -20295,8 +20391,9 @@ group.
 | `discrete_gronwall` | Mathlib | theorem | `Mathlib/Analysis/ODE/DiscreteGronwall.lean`, line 80 | `thm:perturbed-recurrences` | Mathlib |  |
 | `disjoin_le` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 265 | `prop:many-one-join` | Mathlib |  |
 | `disjoin_manyOneReducible` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 258 | `prop:many-one-join` | Mathlib |  |
+| `disjoint_interior_extremePoints` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict/Extreme.lean`, line 37 | `prop:extreme-points-of-strictly-convex-sets` | Mathlib |  |
 | `disjoint_interior_frontier` | Mathlib | lemma | `Mathlib/Topology/Closure.lean`, line 514 | `prop:frontier` | Mathlib |  |
-| `dist_add_dist_eq_iff` | Mathlib | lemma | `Mathlib/Analysis/Convex/StrictConvexBetween.lean`, line 94 | `prop:betweenness` | Mathlib |  |
+| `dist_add_dist_eq_iff` | Mathlib | lemma | `Mathlib/Analysis/Convex/StrictConvexBetween.lean`, line 94 | `prop:betweenness`, `prop:betweenness-in-strictly-convex-spaces` | Mathlib |  |
 | `dist_birkhoffAverage_apply_birkhoffAverage` | Mathlib | theorem | `Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean`, line 73 | `prop:birkhoff-averages-in-normed-spaces` | Mathlib |  |
 | `dist_birkhoffAverage_birkhoffAverage` | Mathlib | theorem | `Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean`, line 62 | `prop:birkhoff-averages-in-normed-spaces` | Mathlib |  |
 | `dist_birkhoffSum_apply_birkhoffSum` | Mathlib | theorem | `Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean`, line 51 | `prop:birkhoff-averages-in-normed-spaces` | Mathlib |  |
@@ -20346,7 +20443,8 @@ group.
 | `eq_empty_or_univ_of_smul_invariant_closed` | Mathlib | theorem | `Mathlib/Dynamics/Minimal.lean`, line 94 | `prop:minimal-action` | Mathlib |  |
 | `eq_finite_iUnion_of_isTopologicalBasis_of_isCompact_open` | Mathlib | lemma | `Mathlib/Topology/Compactness/Bases.lean`, line 25 | `prop:compact-bases` | Mathlib |  |
 | `eq_if_stoneCechUnit_eq` | Mathlib | lemma | `Mathlib/Topology/Compactification/StoneCech.lean`, line 388 | `thm:stone-cech-universal` | Mathlib |  |
-| `eq_midpoint_of_dist_eq_half` | Mathlib | lemma | `Mathlib/Analysis/Convex/StrictConvexBetween.lean`, line 132 | `prop:betweenness` | Mathlib |  |
+| `eq_lineMap_of_dist_eq_mul_of_dist_eq_mul` | Mathlib | lemma | `Mathlib/Analysis/Convex/StrictConvexBetween.lean`, line 115 | `prop:betweenness-in-strictly-convex-spaces` | Mathlib |  |
+| `eq_midpoint_of_dist_eq_half` | Mathlib | lemma | `Mathlib/Analysis/Convex/StrictConvexBetween.lean`, line 132 | `prop:betweenness`, `prop:betweenness-in-strictly-convex-spaces` | Mathlib |  |
 | `eq_of_hammingDist_eq_zero` | Mathlib | theorem | `Mathlib/InformationTheory/Hamming.lean`, line 86 | `prop:hamming-metric` | Mathlib |  |
 | `eq_of_tendsto_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 725 | `prop:t1-spaces` | Mathlib |  |
 | `eq_open_union_countable` | Mathlib | lemma | `Mathlib/Topology/Compactness/Lindelof.lean`, line 741 | `prop:hereditarily-lindelof` | Mathlib |  |
@@ -21595,11 +21693,14 @@ group.
 | `norm_inner_le_norm` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 454 | `prop:cauchy-schwarz` | Mathlib |  |
 | `norm_le_gronwallBound_of_norm_deriv_right_le` | Mathlib | theorem | `Mathlib/Analysis/ODE/Gronwall.lean`, line 134 | `thm:gronwall` | Mathlib |  |
 | `norm_lineDeriv_le_of_lipschitz` | Mathlib | theorem | `Mathlib/Analysis/Calculus/LineDeriv/Basic.lean`, line 488 | `lem:directional-derivatives-of-lipschitz-functions` | Mathlib |  |
+| `norm_midpoint_lt_iff` | Mathlib | theorem | `Mathlib/Analysis/Convex/StrictConvexSpace.lean`, line 212 | `thm:characterisations-of-strictly-convex-spaces` | Mathlib |  |
 | `norm_pow_le_mul_pow_of_gelfandRadius_lt` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 131 | `thm:gelfand-radius-limit` | Mathlib |  |
 | `norm_sub_le_integral_of_norm_deriv_le_of_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean`, line 42 | `cor:displacement-and-speed` | Mathlib |  |
 | `norm_sub_le_mul_volume_of_norm_deriv_le_of_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean`, line 85 | `cor:displacement-and-speed`, `thm:mean-value-inequality`, `thm:mean-value-inequality-normed` | Mathlib |  |
 | `norm_sub_le_mul_volume_of_norm_lineDeriv_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean`, line 122 | `thm:mean-value-inequality-normed` | Mathlib |  |
 | `norm_sub_sq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 429 | `prop:polarization` | Mathlib |  |
+| `norm_sum_eq_iff_exists_smul` | Mathlib | theorem | `Mathlib/Analysis/Convex/TriangleEquality.lean`, line 94 | `prop:equality-in-the-triangle-inequality` | Mathlib |  |
+| `norm_sum_eq_iff_pairwise_sameRay` | Mathlib | theorem | `Mathlib/Analysis/Convex/TriangleEquality.lean`, line 76 | `prop:equality-in-the-triangle-inequality` | Mathlib |  |
 | `norm_sup_sub_sup_le_add_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Order/Lattice.lean`, line 110 | `prop:lattice-norm` | Mathlib |  |
 | `norm_torusIntegral_le_of_norm_le_const` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/TorusIntegral.lean`, line 175 | `prop:rules-for-torus-integrals` | Mathlib |  |
 | `norm_withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 586 | `ex:locally-convex-spaces`, `prop:seminorm-topology` | Mathlib |  |
@@ -21802,6 +21903,7 @@ group.
 | `riemannZeta_residue_one` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/RiemannZeta.lean`, line 243 | `thm:dirichlet-l-function-continuation` | Mathlib |  |
 | `riemannZeta_two` | Mathlib | theorem | `Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean`, line 224 | `ex:zeta-at-two` | Mathlib |  |
 | `riemannZeta_zero` | Mathlib | theorem | `Mathlib/NumberTheory/LSeries/RiemannZeta.lean`, line 151 | `cor:zeta-functional-equation` | Mathlib |  |
+| `riesz_extension` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/Extension.lean`, line 144 | `thm:riesz-extension-theorem` | Mathlib |  |
 | `riesz_lemma` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/RieszLemma.lean`, line 44 | `lem:riesz-lemma` | Mathlib |  |
 | `riesz_lemma_of_lt_one` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/RieszLemma.lean`, line 124 | `lem:riesz-lemma` | Mathlib |  |
 | `ringKrullDim` | Mathlib | def | `Mathlib/RingTheory/KrullDimension/Basic.lean`, line 29 | `def:ring-krull-dimension` | Mathlib |  |
@@ -21826,6 +21928,7 @@ group.
 | `sSupIndep_isotypicComponents` | Mathlib | theorem | `Mathlib/RingTheory/SimpleModule/Isotypic.lean`, line 293 | `prop:lattice-rational-components` | Mathlib |  |
 | `sSup_isotypicComponents` | Mathlib | theorem | `Mathlib/RingTheory/SimpleModule/Isotypic.lean`, line 484 | `prop:lattice-rational-components` | Mathlib |  |
 | `sUnion_irreducibleComponents` | Mathlib | theorem | `Mathlib/Topology/Irreducible.lean`, line 348 | `thm:irreducible-components` | Mathlib |  |
+| `sameRay_iff_norm_add` | Mathlib | theorem | `Mathlib/Analysis/Convex/StrictConvexSpace.lean`, line 192 | `thm:characterisations-of-strictly-convex-spaces` | Mathlib |  |
 | `sameRay_neg_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 383 | `prop:vectors-on-the-same-ray` | Mathlib |  |
 | `sameRay_neg_smul_right_iff_of_ne` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 532 | `prop:opposite-rays` | Mathlib |  |
 | `sameRay_or_sameRay_neg_iff_not_linearIndependent` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 556 | `prop:opposite-rays` | Mathlib |  |
@@ -21971,6 +22074,9 @@ group.
 | `strictConvexOn_of_deriv2_pos` | Mathlib | theorem | `Mathlib/Analysis/Convex/Deriv.lean`, line 267 | `thm:convex-derivative` | Mathlib |  |
 | `strictConvexOn_of_deriv2_pos'` | Mathlib | theorem | `Mathlib/Analysis/Convex/Deriv.lean`, line 309 | `thm:second-order-criterion-for-convexity` | Mathlib |  |
 | `strictConvexOn_rpow` | Mathlib | theorem | `Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean`, line 178 | `prop:convex-elementary-functions` | Mathlib |  |
+| `strictConvex_closedBall` | Mathlib | theorem | `Mathlib/Analysis/Convex/StrictConvexSpace.lean`, line 76 | `def:strictly-convex-space` | Mathlib |  |
+| `strictConvex_iff_convex` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 389 | `prop:strictly-convex-sets` | Mathlib |  |
+| `strictConvex_iff_openSegment_subset` | Mathlib | theorem | `Mathlib/Analysis/Convex/Strict.lean`, line 54 | `def:strictly-convex-set` | Mathlib |  |
 | `strictMonoOn_of_deriv_pos` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/MeanValue.lean`, line 377 | `thm:darboux`, `thm:derivative-monotone` | Mathlib |  |
 | `strongConvexOn_iff_convex` | Mathlib | lemma | `Mathlib/Analysis/Convex/Strong.lean`, line 167 | `thm:criteria-for-strong-convexity` | Mathlib |  |
 | `strongRankCondition_iff_forall_not_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 211 | `prop:reformulations-of-the-rank-conditions` | Mathlib |  |

@@ -44783,6 +44783,22 @@
    "start": 91,
    "kind": "theorem"
   },
+  "Convex.strictConvex": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 263,
+   "end": 270,
+   "start": 260,
+   "kind": "theorem"
+  },
+  "Convex.strictConvex'": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 245,
+   "end": 258,
+   "start": 242,
+   "kind": "theorem"
+  },
   "Convex.sum_mem": {
    "file": "Mathlib/Analysis/Convex/Combination.lean",
    "module": "Mathlib.Analysis.Convex.Combination",
@@ -44799,6 +44815,33 @@
    "start": 33,
    "kind": "theorem"
   },
+  "ConvexCone": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 59,
+   "end": 63,
+   "start": 56,
+   "kind": "structure",
+   "wikidata": [
+    "Q2256541"
+   ]
+  },
+  "ConvexCone.IsReproducing": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 393,
+   "end": 394,
+   "start": 391,
+   "kind": "def"
+  },
+  "ConvexCone.Pointed": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 277,
+   "end": 277,
+   "start": 276,
+   "kind": "def"
+  },
   "ConvexCone.Salient": {
    "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
    "module": "Mathlib.Geometry.Convex.Cone.Basic",
@@ -44806,6 +44849,62 @@
    "end": 298,
    "start": 297,
    "kind": "def"
+  },
+  "ConvexCone.coe_add": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 374,
+   "end": 374,
+   "start": 374,
+   "kind": "lemma"
+  },
+  "ConvexCone.coe_hull_of_convex": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 490,
+   "end": 491,
+   "start": 489,
+   "kind": "lemma"
+  },
+  "ConvexCone.coe_sInf": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 116,
+   "end": 116,
+   "start": 115,
+   "kind": "lemma"
+  },
+  "ConvexCone.pointed_positive": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 578,
+   "end": 579,
+   "start": 577,
+   "kind": "theorem"
+  },
+  "ConvexCone.positive": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 559,
+   "end": 562,
+   "start": 557,
+   "kind": "def"
+  },
+  "ConvexCone.salient_positive": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 572,
+   "end": 575,
+   "start": 571,
+   "kind": "lemma"
+  },
+  "ConvexCone.span_eq_top_iff_isReproducing": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 457,
+   "end": 460,
+   "start": 457,
+   "kind": "theorem"
   },
   "ConvexCone.toPartialOrder": {
    "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
@@ -47423,6 +47522,14 @@
    "line": 39,
    "end": 68,
    "start": 36,
+   "kind": "theorem"
+  },
+  "Directed.strictConvex_iUnion": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 80,
+   "end": 87,
+   "start": 80,
    "kind": "theorem"
   },
   "DirectedOn": {
@@ -76202,6 +76309,14 @@
    "end": 270,
    "start": 268,
    "kind": "lemma"
+  },
+  "IsOpen.strictConvex_iff": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 109,
+   "end": 110,
+   "start": 109,
+   "kind": "theorem"
   },
   "IsOpen.stronglyLocallyContractibleSpace": {
    "file": "Mathlib/Topology/Homotopy/LocallyContractible.lean",
@@ -119830,6 +119945,214 @@
    "start": 80,
    "kind": "lemma"
   },
+  "PointedCone.Face": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Lattice.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Lattice",
+   "line": 41,
+   "end": 42,
+   "start": 40,
+   "kind": "structure"
+  },
+  "PointedCone.Face.fst_prod_snd": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Lattice.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Lattice",
+   "line": 158,
+   "end": 171,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "PointedCone.Face.lineal_eq_bot": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Lattice.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Lattice",
+   "line": 129,
+   "end": 131,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "PointedCone.Face.prodOrderIso": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Lattice.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Lattice",
+   "line": 180,
+   "end": 190,
+   "start": 178,
+   "kind": "def"
+  },
+  "PointedCone.IsFaceOf": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 52,
+   "end": 55,
+   "start": 49,
+   "kind": "structure"
+  },
+  "PointedCone.IsFaceOf.comap": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 183,
+   "end": 186,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.inf": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 87,
+   "end": 93,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.isExtreme": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 81,
+   "end": 84,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.isFaceOf_iff_le": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 76,
+   "end": 78,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.lineal": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 230,
+   "end": 234,
+   "start": 229,
+   "kind": "lemma"
+  },
+  "PointedCone.IsFaceOf.lineal_congr": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 241,
+   "end": 245,
+   "start": 240,
+   "kind": "lemma"
+  },
+  "PointedCone.IsFaceOf.lineal_le": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 237,
+   "end": 238,
+   "start": 236,
+   "kind": "lemma"
+  },
+  "PointedCone.IsFaceOf.map": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 158,
+   "end": 165,
+   "start": 156,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.mem_of_add_mem_left": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 111,
+   "end": 114,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.mem_of_add_mem_right": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 116,
+   "end": 118,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.mem_of_smul_add_smul_mem_left": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 61,
+   "end": 63,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.mem_of_sum_smul_mem": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 137,
+   "end": 143,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.of_mem_of_add_mem_left": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 223,
+   "end": 227,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.prod": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 252,
+   "end": 258,
+   "start": 251,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.refl": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 71,
+   "end": 71,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.sInf": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 103,
+   "end": 109,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "PointedCone.IsFaceOf.trans": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 147,
+   "end": 150,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "PointedCone.IsSimplicial": {
+   "file": "Mathlib/Geometry/Convex/Cone/Simplicial.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Simplicial",
+   "line": 43,
+   "end": 44,
+   "start": 41,
+   "kind": "def"
+  },
+  "PointedCone.coe_comap": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 276,
+   "end": 277,
+   "start": 275,
+   "kind": "theorem"
+  },
+  "PointedCone.coe_map": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 256,
+   "end": 257,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "PointedCone.convex": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 124,
+   "end": 124,
+   "start": 124,
+   "kind": "lemma"
+  },
   "PointedCone.dual": {
    "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
    "module": "Mathlib.Geometry.Convex.Cone.Dual",
@@ -119837,6 +120160,62 @@
    "end": 56,
    "start": 50,
    "kind": "def"
+  },
+  "PointedCone.dual_anti": {
+   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Dual",
+   "line": 65,
+   "end": 65,
+   "start": 65,
+   "kind": "lemma"
+  },
+  "PointedCone.dual_dual_flip_dual": {
+   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Dual",
+   "line": 98,
+   "end": 99,
+   "start": 98,
+   "kind": "lemma"
+  },
+  "PointedCone.dual_hull": {
+   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Dual",
+   "line": 105,
+   "end": 112,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "PointedCone.dual_iUnion": {
+   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Dual",
+   "line": 80,
+   "end": 81,
+   "start": 80,
+   "kind": "lemma"
+  },
+  "PointedCone.dual_image": {
+   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Dual",
+   "line": 119,
+   "end": 120,
+   "start": 119,
+   "kind": "lemma"
+  },
+  "PointedCone.dual_sup": {
+   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Dual",
+   "line": 114,
+   "end": 115,
+   "start": 114,
+   "kind": "lemma"
+  },
+  "PointedCone.gc_ofSubmodule_lineal": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 363,
+   "end": 365,
+   "start": 362,
+   "kind": "theorem"
   },
   "PointedCone.hull": {
    "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
@@ -119852,6 +120231,222 @@
    "line": 53,
    "end": 56,
    "start": 53,
+   "kind": "lemma"
+  },
+  "PointedCone.isFaceOf_comap_iff": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 209,
+   "end": 211,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "PointedCone.isFaceOf_map_iff": {
+   "file": "Mathlib/Geometry/Convex/Cone/Face/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Face.Basic",
+   "line": 203,
+   "end": 205,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "PointedCone.lineal": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 348,
+   "end": 354,
+   "start": 346,
+   "kind": "def"
+  },
+  "PointedCone.lineal_eq_sSup": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 369,
+   "end": 370,
+   "start": 369,
+   "kind": "theorem"
+  },
+  "PointedCone.maxTensorProduct": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 63,
+   "end": 66,
+   "start": 61,
+   "kind": "def"
+  },
+  "PointedCone.maxTensorProduct_comm": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 116,
+   "end": 125,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "PointedCone.maxTensorProduct_map_le": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 152,
+   "end": 163,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "PointedCone.maxTensorProduct_mono": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 134,
+   "end": 137,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "PointedCone.mem_dual": {
+   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Dual",
+   "line": 58,
+   "end": 58,
+   "start": 58,
+   "kind": "lemma"
+  },
+  "PointedCone.mem_hull_set": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 194,
+   "end": 202,
+   "start": 193,
+   "kind": "lemma"
+  },
+  "PointedCone.mem_lineal": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 358,
+   "end": 358,
+   "start": 358,
+   "kind": "lemma"
+  },
+  "PointedCone.mem_maxTensorProduct": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 71,
+   "end": 77,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "PointedCone.mem_span": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 443,
+   "end": 447,
+   "start": 443,
+   "kind": "lemma"
+  },
+  "PointedCone.minTensorProduct": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 57,
+   "end": 59,
+   "start": 55,
+   "kind": "def"
+  },
+  "PointedCone.minTensorProduct_comm": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 109,
+   "end": 112,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "PointedCone.minTensorProduct_eq_max_of_simplicial_generating_left": {
+   "file": "Mathlib/Analysis/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.TensorProduct",
+   "line": 88,
+   "end": 125,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "PointedCone.minTensorProduct_eq_max_of_simplicial_generating_right": {
+   "file": "Mathlib/Analysis/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.TensorProduct",
+   "line": 129,
+   "end": 134,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "PointedCone.minTensorProduct_le_maxTensorProduct": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 101,
+   "end": 103,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "PointedCone.minTensorProduct_map_le": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 143,
+   "end": 148,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "PointedCone.minTensorProduct_mono": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 129,
+   "end": 131,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "PointedCone.ofConeComb": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 176,
+   "end": 179,
+   "start": 173,
+   "kind": "def"
+  },
+  "PointedCone.salient_iff_inter_neg_eq_singleton": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 380,
+   "end": 382,
+   "start": 378,
+   "kind": "lemma"
+  },
+  "PointedCone.span_eq_hull_neg_sup_hull": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 417,
+   "end": 423,
+   "start": 417,
+   "kind": "lemma"
+  },
+  "PointedCone.subset_dual_dual": {
+   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Dual",
+   "line": 91,
+   "end": 91,
+   "start": 90,
+   "kind": "lemma"
+  },
+  "PointedCone.subset_hull": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 188,
+   "end": 188,
+   "start": 188,
+   "kind": "lemma"
+  },
+  "PointedCone.tmul_mem_minTensorProduct": {
+   "file": "Mathlib/Geometry/Convex/Cone/TensorProduct.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.TensorProduct",
+   "line": 86,
+   "end": 88,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "PointedCone.to_isOrderedModule": {
+   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Pointed",
+   "line": 337,
+   "end": 338,
+   "start": 335,
    "kind": "lemma"
   },
   "PointwiseConvergenceCLM": {
@@ -126295,6 +126890,30 @@
    "end": 60,
    "start": 57,
    "kind": "abbrev"
+  },
+  "ProperCone.dual_dual_flip": {
+   "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Dual",
+   "line": 145,
+   "end": 146,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "ProperCone.dual_flip_dual": {
+   "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Dual",
+   "line": 137,
+   "end": 142,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "ProperCone.hyperplane_separation": {
+   "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Dual",
+   "line": 118,
+   "end": 128,
+   "start": 116,
+   "kind": "theorem"
   },
   "ProperCone.hyperplane_separation_point": {
    "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
@@ -134624,6 +135243,14 @@
    "start": 138,
    "kind": "def"
   },
+  "Sbtw.dist_lt_max_dist": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexBetween",
+   "line": 33,
+   "end": 47,
+   "start": 33,
+   "kind": "theorem"
+  },
   "SchauderBasis": {
    "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
    "module": "Mathlib.Analysis.Normed.Module.Bases",
@@ -136150,6 +136777,14 @@
    "end": 104,
    "start": 102,
    "kind": "lemma"
+  },
+  "Set.Subsingleton.strictConvex": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 115,
+   "end": 116,
+   "start": 115,
+   "kind": "theorem"
   },
   "Set.TermDefinable": {
    "file": "Mathlib/ModelTheory/Definability.lean",
@@ -140374,6 +141009,70 @@
    "start": 286,
    "kind": "lemma"
   },
+  "StrictConvex": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 37,
+   "end": 39,
+   "start": 35,
+   "kind": "def"
+  },
+  "StrictConvex.add": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 217,
+   "end": 229,
+   "start": 217,
+   "kind": "theorem"
+  },
+  "StrictConvex.affinity": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 254,
+   "end": 256,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "StrictConvex.convex": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 100,
+   "end": 102,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "StrictConvex.eq_of_openSegment_subset_frontier": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 290,
+   "end": 299,
+   "start": 290,
+   "kind": "theorem"
+  },
+  "StrictConvex.inter": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 74,
+   "end": 78,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "StrictConvex.linear_preimage": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 129,
+   "end": 134,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "StrictConvex.sdiff_interior_subset_extremePoints": {
+   "file": "Mathlib/Analysis/Convex/Strict/Extreme.lean",
+   "module": "Mathlib.Analysis.Convex.Strict.Extreme",
+   "line": 50,
+   "end": 57,
+   "start": 50,
+   "kind": "lemma"
+  },
   "StrictConvexOn": {
    "file": "Mathlib/Analysis/Convex/Function.lean",
    "module": "Mathlib.Analysis.Convex.Function",
@@ -140436,6 +141135,54 @@
    "line": 846,
    "end": 849,
    "start": 844,
+   "kind": "lemma"
+  },
+  "StrictConvexSpace": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexSpace",
+   "line": 68,
+   "end": 70,
+   "start": 62,
+   "kind": "class"
+  },
+  "StrictConvexSpace.of_norm_add": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexSpace",
+   "line": 135,
+   "end": 139,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "StrictConvexSpace.of_norm_add_ne_two": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexSpace",
+   "line": 119,
+   "end": 126,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "StrictConvexSpace.of_norm_combo_ne_one": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexSpace",
+   "line": 106,
+   "end": 117,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "StrictConvexSpace.of_strictConvex_unitClosedBall": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexSpace",
+   "line": 86,
+   "end": 88,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "StrictConvexSpace.sphere_subset_extremePoints_closedBall": {
+   "file": "Mathlib/Analysis/Convex/Strict/Extreme.lean",
+   "module": "Mathlib.Analysis.Convex.Strict.Extreme",
+   "line": 83,
+   "end": 89,
+   "start": 81,
    "kind": "lemma"
   },
   "StrictMono": {
@@ -142741,6 +143488,14 @@
    "start": 85,
    "kind": "def"
   },
+  "Submodule.map_span": {
+   "file": "Mathlib/LinearAlgebra/Span/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Span.Basic",
+   "line": 72,
+   "end": 74,
+   "start": 72,
+   "kind": "theorem"
+  },
   "Submodule.map₂_span_span": {
    "file": "Mathlib/Algebra/Module/Submodule/Bilinear.lean",
    "module": "Mathlib.Algebra.Module.Submodule.Bilinear",
@@ -143148,6 +143903,14 @@
    "end": 49,
    "start": 47,
    "kind": "def"
+  },
+  "Submodule.span_le": {
+   "file": "Mathlib/LinearAlgebra/Span/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Span.Defs",
+   "line": 82,
+   "end": 83,
+   "start": 82,
+   "kind": "theorem"
   },
   "Submodule.starProjection": {
    "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
@@ -152340,6 +153103,14 @@
    "end": 41,
    "start": 36,
    "kind": "class"
+  },
+  "UniformConvexSpace.toStrictConvexSpace": {
+   "file": "Mathlib/Analysis/Convex/Uniform.lean",
+   "module": "Mathlib.Analysis.Convex.Uniform",
+   "line": 120,
+   "end": 123,
+   "start": 120,
+   "kind": "instance"
   },
   "UniformEquicontinuous": {
    "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
@@ -163605,6 +164376,14 @@
    "start": 258,
    "kind": "theorem"
   },
+  "disjoint_interior_extremePoints": {
+   "file": "Mathlib/Analysis/Convex/Strict/Extreme.lean",
+   "module": "Mathlib.Analysis.Convex.Strict.Extreme",
+   "line": 37,
+   "end": 48,
+   "start": 37,
+   "kind": "theorem"
+  },
   "disjoint_interior_frontier": {
    "file": "Mathlib/Topology/Closure.lean",
    "module": "Mathlib.Topology.Closure",
@@ -164025,6 +164804,14 @@
    "line": 388,
    "end": 391,
    "start": 388,
+   "kind": "lemma"
+  },
+  "eq_lineMap_of_dist_eq_mul_of_dist_eq_mul": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexBetween",
+   "line": 115,
+   "end": 130,
+   "start": 115,
    "kind": "lemma"
   },
   "eq_midpoint_of_dist_eq_half": {
@@ -174304,6 +175091,14 @@
    "start": 485,
    "kind": "theorem"
   },
+  "norm_midpoint_lt_iff": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexSpace",
+   "line": 212,
+   "end": 215,
+   "start": 212,
+   "kind": "theorem"
+  },
   "norm_pow_le_mul_pow_of_gelfandRadius_lt": {
    "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
@@ -174342,6 +175137,22 @@
    "line": 429,
    "end": 431,
    "start": 428,
+   "kind": "theorem"
+  },
+  "norm_sum_eq_iff_exists_smul": {
+   "file": "Mathlib/Analysis/Convex/TriangleEquality.lean",
+   "module": "Mathlib.Analysis.Convex.TriangleEquality",
+   "line": 94,
+   "end": 103,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "norm_sum_eq_iff_pairwise_sameRay": {
+   "file": "Mathlib/Analysis/Convex/TriangleEquality.lean",
+   "module": "Mathlib.Analysis.Convex.TriangleEquality",
+   "line": 76,
+   "end": 82,
+   "start": 74,
    "kind": "theorem"
   },
   "norm_sup_sub_sup_le_add_norm": {
@@ -175986,6 +176797,21 @@
    "start": 150,
    "kind": "theorem"
   },
+  "riesz_extension": {
+   "file": "Mathlib/Analysis/Convex/Cone/Extension.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Extension",
+   "line": 144,
+   "end": 152,
+   "start": 140,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q3527217",
+     "M. Riesz extension theorem"
+    ]
+   ]
+  },
   "riesz_lemma": {
    "file": "Mathlib/Analysis/Normed/Module/RieszLemma.lean",
    "module": "Mathlib.Analysis.Normed.Module.RieszLemma",
@@ -176176,6 +177002,14 @@
    "line": 348,
    "end": 350,
    "start": 348,
+   "kind": "theorem"
+  },
+  "sameRay_iff_norm_add": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexSpace",
+   "line": 192,
+   "end": 193,
+   "start": 190,
    "kind": "theorem"
   },
   "sameRay_neg_iff": {
@@ -177351,6 +178185,30 @@
    "line": 178,
    "end": 204,
    "start": 177,
+   "kind": "theorem"
+  },
+  "strictConvex_closedBall": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexSpace.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexSpace",
+   "line": 76,
+   "end": 81,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "strictConvex_iff_convex": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 389,
+   "end": 390,
+   "start": 387,
+   "kind": "theorem"
+  },
+  "strictConvex_iff_openSegment_subset": {
+   "file": "Mathlib/Analysis/Convex/Strict.lean",
+   "module": "Mathlib.Analysis.Convex.Strict",
+   "line": 54,
+   "end": 56,
+   "start": 54,
    "kind": "theorem"
   },
   "strictMonoOn_of_deriv_pos": {

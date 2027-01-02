@@ -1,5 +1,5 @@
 ---
-description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, Jensen's inequality, convex spaces, linear inequalities, polyhedra, the Brunn–Minkowski inequality, and characters of lattices."
+description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, Jensen's inequality, convex spaces, linear inequalities, polyhedra, the Brunn–Minkowski inequality, convex cones, strictly convex norms, and characters of lattices."
 ---
 
 (sec-about-convex-and-discrete-geometry)=
@@ -15,7 +15,9 @@ in it. Permanent tags assigned in this area begin with W.
   hulls, Carathéodory's theorem, Radon's theorem, Helly's theorem, convex functions with
   Jensen's inequality, convex spaces, in which convex combinations are given without an
   ambient vector space, systems of linear inequalities with Farkas's lemma, convex
-  functions of several variables with their gradients, and the Brunn–Minkowski inequality.
+  functions of several variables with their gradients, the Brunn–Minkowski inequality,
+  convex cones with their dual cones, faces, and tensor products, and strictly convex sets
+  and norms.
 * [52Bxx Polytopes and polyhedra](https://modernmath.com/msc/52Bxx/): polyhedra and
   polytopes with their faces, vertices, and facets. The sub-area is also for symmetries and
   diagrams, lattice polytopes, shellability, dissections and valuations, and isoperimetric
