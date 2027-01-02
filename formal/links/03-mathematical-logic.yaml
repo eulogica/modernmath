@@ -4718,6 +4718,20 @@ thm:zfc-axioms-model:
       values ZFClass.fval for classes.
     checked: 2026-12-22
 
+cor:inaccessible-zfc:
+  - decl: ZFSet.model_zfc
+    source: tauceti
+    match: related
+    note: >-
+      The analogue in Lean's type theory: the type ZFSet of the sets of a universe of types, with its
+      membership, is a model of ZFC. No inaccessible cardinal occurs in the statement, and it does not
+      speak of the sets V_κ and M_κ. As on the page, ZFC is a first-order theory, with the schemas of
+      separation and replacement for formulas with finitely many parameters. Pairing, union, power set,
+      and replacement ask only for a set that contains the required elements, and choice is stated in
+      Zermelo's form, with a set that meets each of a set of nonempty, pairwise disjoint sets in exactly
+      one element; over the other axioms these forms are equivalent to the usual ones.
+    checked: 2027-01-01
+
 rem:zfset-mathlib:
   - decl: Cardinal.IsInaccessible.univ
     match: related

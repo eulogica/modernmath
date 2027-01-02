@@ -115,8 +115,10 @@ are; the definition of this encyclopaedia by abelian elements follows Pedersen
 {cite:p}`Pedersen2018`, and the names that tell the variants apart are Blackadar's (IV.1.1.1 of
 {cite}`Blackadar2006`).
 
-Mackey studied the Borel structure on the dual of a group in 1957, and conjectured that it can
-be countably separated only when all representations are of type I {cite:p}`Mackey1957`. In 1960
+Mackey studied the Borel structure on the dual of a separable locally compact group in a paper of
+1957 ({cite}`Mackey1957`; see pp. 591–592 of {cite}`Glimm1961`). He had conjectured, in lecture
+notes of 1955, that it is countably separated if and only if all representations of the group are
+of type I (p. 591 of {cite}`Glimm1961`). In 1960
 Fell proved that irreducible representations of a GCR algebra with the same kernel are
 equivalent {cite:p}`Fell1960Smooth`, and Dixmier proved the converse for separable algebras,
 together with the characterisation by compact operators {cite:p}`Dixmier1960`. In the following
