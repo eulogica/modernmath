@@ -2390,3 +2390,62 @@ prop:hyperbolic-functions:
       Items (1)--(3) without the derivatives of the hyperbolic tangent and of its inverse. The inverse functions are
       defined by the logarithmic formulas.
     checked: 2027-01-02
+
+# 23-riemann-integral
+
+def:riemann-integral:
+  - decl: [BoxIntegral.HasIntegral, BoxIntegral.IntegrationParams.Riemann]
+    match: related
+    note: >-
+      The integral over a box in ℝⁿ as a limit of sums over tagged partitions, and the parameter for which this is the
+      Riemann integral. For dimension 1 it is the characterisation of the integral in Theorem thm:riemann-sums. The
+      file Archive/RiemannStieltjes.lean of the repository of Mathlib derives the integral from a to b from it. Upper
+      and lower sums were not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+prop:rules-for-the-riemann-integral:
+  - decl: [BoxIntegral.integral_add, BoxIntegral.integral_smul, BoxIntegral.norm_integral_le_of_le_const, BoxIntegral.Integrable.sum_integral_congr]
+    match: partial
+    note: >-
+      Item (1), the second claim of item (2), and the additivity of the integral of a function that is integrable on
+      the whole box, for integrals over boxes in ℝⁿ.
+    checked: 2027-01-02
+
+thm:classes-of-riemann-integrable-functions:
+  - decl: [BoxIntegral.integrable_of_continuousOn, BoxIntegral.integrable_of_bounded_and_ae_continuousWithinAt]
+    match: partial
+    note: >-
+      Items (2) and (4), for integrals over boxes in ℝⁿ. The second declaration is for bounded functions that are
+      continuous almost everywhere.
+    checked: 2027-01-02
+
+thm:fundamental-theorem-riemann:
+  - decl: [intervalIntegral.integral_hasDerivAt_right, intervalIntegral.integral_eq_sub_of_hasDerivAt]
+    match: related
+    note: >-
+      Both parts for the Lebesgue integral.
+    checked: 2027-01-02
+
+cor:parts-and-substitution-riemann:
+  - decl: [intervalIntegral.integral_mul_deriv_eq_deriv_mul_of_hasDeriv_right, intervalIntegral.integral_comp_mul_deriv'']
+    match: general
+    note: >-
+      Both items for the Lebesgue integral, which is equal to the Riemann integral for the continuous functions in the
+      statement. The first declaration needs only integrable derivatives.
+    checked: 2027-01-02
+
+thm:lebesgue-criterion-riemann:
+  - decl: BoxIntegral.integrable_of_bounded_and_ae_continuous
+    match: partial
+    note: >-
+      One direction, for integrals over boxes in ℝⁿ: a bounded function that is continuous almost everywhere is
+      integrable. The other direction was not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+thm:riemann-and-lebesgue-integral:
+  - decl: [MeasureTheory.AEContinuous.hasBoxIntegral, MeasureTheory.ContinuousOn.hasBoxIntegral]
+    match: partial
+    note: >-
+      The integrals agree for bounded functions that are continuous almost everywhere. By Lebesgue's criterion these are
+      all Riemann integrable functions, but this direction of the criterion was not found in Mathlib at this commit.
+    checked: 2027-01-02

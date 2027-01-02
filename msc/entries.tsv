@@ -580,6 +580,7 @@ stem	primary	secondary	note
 26-real-functions/20-sequences-of-real-numbers	26A03	40A05	limits of sequences (40A05)
 26-real-functions/21-continuous-functions-of-one-variable	26A15	26A03 26A48	completeness and intervals of the real line (26A03); monotone functions and inverse functions (26A48)
 26-real-functions/22-elementary-functions	26A09	33B10 39B22	exponential and trigonometric functions (33B10); functional equations for real functions (39B22)
+26-real-functions/23-riemann-integral	26A42	28A25 26A06	comparison with the Lebesgue integral (28A25); one-variable calculus (26A06)
 26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
 26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
 26-real-functions/10-change-of-variables	26B15	28A75 26B10	the measure of the image of a map (28A75); Jacobians (26B10)
