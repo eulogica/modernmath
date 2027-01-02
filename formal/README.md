@@ -77,8 +77,82 @@ The rules are those of the encyclopaedia (AGENTS.md, "Rules for content"):
   two: generality, a missing half, a different but equivalent definition, universe
   restrictions. In a note, `Theorem~\ref{label}` becomes a link; the rest is shown as
   plain text, so write formulas in Unicode (`2⁻ᴺ`, not `2^{-N}`).
-* **No new mathematics or attributions.** Links never change the pages; they only
+* **Recheck a changed claim.** When a hypothesis, conclusion, part, or definition
+  changes in the prose, compare the revised claim with the pinned declarations
+  and any native Lean statements again. For each affected part, identify what
+  follows and under which assumptions. A special case warrants `partial`. For
+  `general`, give the specialisation. Update affected links and notes. Report a
+  gap in native coverage to the editor before merging. An unchanged tag and
+  unchanged Lean code do not establish correspondence to new prose.
+* **No new mathematics or attributions.** Links never change the pages. They only
   point from them.
+
+## Finding external Lean proofs
+
+Start with [Mathlib and Tau Ceti](#mathlib-first-then-tau-ceti). Keep the
+existing precedence for [other libraries](#other-libraries). If coverage
+is incomplete, search for the missing assertion. An additional proof of a
+covered result is worth suggesting when it clarifies a different foundation,
+hypothesis, or proof method. Explain that difference in the proposal.
+
+### Where to look
+
+* [Palomar](https://palomar-registry.org/about) records checks of named
+  statements at fixed revisions. Cite the ID **and version** and identify
+  the target in the comparator configuration. Read its formal statement
+  and the proof in the corresponding solution. Its automated comparison
+  with the submitted prose leaves the comparison with ModernMath to us.
+* [Hexagon](https://hexagonmath.org/about) can lead to an ancillary file
+  or a separate repository. Follow the link from a specific version of the
+  work. Hexagon does not check the Lean files. A verification log alone
+  cannot establish what a declaration says.
+* Search specialist libraries, public blueprint repositories, and completed
+  results in [Prove2Me's Formalpedia](https://prove2.me/). Follow each lead
+  to the actual statement and proof. Give a fixed public reference where
+  available. Keep untraceable leads out of the formal links.
+
+### What to compare
+
+1. Read the ModernMath statement and its definitions. Record the tag and,
+   where needed, the part, direction, or equation covered. Check domains,
+   quantifiers, parameters, universes, definitions, hypotheses, and conclusion.
+   Identify any change in the underlying theory or interpretation.
+2. Record the project, revision, module, fully qualified name, and source
+   location of the proof. When a challenge and a solution give the same
+   name to different declarations, identify **both** files and their roles.
+   Check the link after locating it. If the locator chooses an ambiguous or
+   incorrect target, report it and withhold that link until resolved.
+3. Distinguish a statement read in the source, a proof checked by an external
+   service, and a check reproduced here. Give the corresponding evidence.
+   Record the toolchain, dependency revisions, and actual axiom report where
+   available. Identify assumptions supplied as parameters as well as axioms.
+   Mark missing evidence as unknown. A command asking Lean for axioms does
+   not establish its output.
+4. Use the [existing match vocabulary](#a-link). Explain which declarations
+   cover which parts, and name separately a declaration that supplies a boundary
+   case, such as the empty set. For dual statements give both names and check the
+   direction of each inequality. Where it matters to the reader, say how the
+   witness constructed or the axioms used differ from the proof on the page. A
+   list of partial matches requires an explicit argument
+   before it can support the whole result. A result using our theorem as a
+   prerequisite provides no proof of that theorem.
+5. Recheck the comparison when either the mathematics or the code changes.
+   A new registry version needs its own inspection. Preserve the reference
+   to the version actually checked.
+
+### What to record now
+
+Use the existing link format for registered libraries. For an unregistered
+project, put the evidence in the issue or pull request and follow
+[Other libraries](#other-libraries) before adding links. A registry or
+repository of papers can refer to many independent projects, each with its
+own revision. Do not use the service name as a library key. Keep external
+URLs out of the mathematical body of a page.
+
+An external record alone changes no result flag, formal coverage count, or
+roadmap dependency. Keep publication evidence separate from formal evidence.
+The same proof reached via a paper, a registry, and its repository is one
+proof.
 
 ## Adding links
 
@@ -159,8 +233,9 @@ against the statement of ModernMath that it formalises (its proof is checked by
 machine); reading a definition means reading all of it. The record holds the SHA-256 of
 the declaration's code when it was read, which
 `python3 formal/tools/ledger.py --hash DECL --file FILE` prints with the rest of the
-record; if the code changes, the declaration goes back to the first group until it is
-read again.
+record. When the code changes, the declaration goes back to the first group until
+it is read again. The hash covers the declaration. Check changes to the prose
+separately, as described above. Only the human reviewer records a review.
 
 ## What readers see of the Lean code
 
@@ -304,6 +379,71 @@ so the statement tests invariant Borel sets and excludes Borel reductions.
 Tau Ceti has further checks that need its own repository or its reviewers: the limits on the
 size of a pull request, and the review by AI models of what a statement says. Whether a Lean
 statement says what its page says is for a person to judge ("The ledger").
+
+## Native proofs with agents
+
+One ModernMath statement can have several assertions. A successful comparison
+covers the Lean theorems that were compared. A person must still decide which
+assertions those theorems establish.
+
+### Agree on the target
+
+1. Start from the permanent tag, source label, and revision of the page.
+   Read both versions and the relevant definitions. List every assertion,
+   including converses, sharpness, and claims that a hypothesis is necessary.
+   Identify each assertion by a brief description as well as its number.
+2. Check the pinned Mathlib and Tau Ceti libraries first. Reuse an existing
+   theorem, specifying any specialisation. Record what still needs a proof.
+3. For native work, map each assertion to a Lean declaration or mark it open.
+   Explain any change of representation and identify the equivalence needed
+   to recover the result on the page. Include ambient variables, typeclass
+   assumptions, and the local definitions and imports the statement uses.
+4. Fix the target and allowed imports before delegating a proof. Give the
+   agent the statement, the relevant definitions, a proof sketch, and the
+   permitted files. Changes of meaning or new assumptions require a separate
+   proposal. Never repair both sides of a comparison to make a proof pass.
+
+### Produce and check the proof
+
+* Use an isolated checkout with the project's pinned toolchain. For a proof
+  task, change only the assigned proof code and its local auxiliary lemmas.
+  Keep the statements, shared definitions, dependency pins, comparator inputs,
+  checks, reviews, and publication credentials outside the agent's control.
+  An integrator checks the diff and registers completed targets separately.
+* Use interactive Lean feedback for development. For a paper-scale project,
+  [PaperFormalizer](https://github.com/Jiyuan-Tan/PaperFormalizer) can help
+  identify dependencies and audit the translation. Review proposed corrections
+  before proceeding. Discharge deferred results and account for every hypothesis
+  when transferring a proof. Rebuild in ModernMath at its own pins.
+* Keep the accepted sources in `lean/ModernMath/`. Use `Defs/` for shared
+  definitions, `Statements/` for the reference statements, and `Proofs/` for
+  completed proofs. Keep reusable Mathlib candidates in `ForMathlib/`.
+  Theorems in `Statements/` may use `sorry` as a placeholder. Definitions and
+  completed proofs may not. Keep experimental work and logs private.
+* Follow [the library checks](#the-checks-of-the-lean-code). Run the sandboxed
+  comparator in paranoid mode on the affected configuration. Reconcile the
+  target list with the assertions on the page. Report missing clauses even
+  when all selected targets pass. Leave signing and publication to the existing
+  workflow on `main`.
+
+### Review the translation
+
+Have a person independent of the statement's preparation compare the target
+with the page before approving full native coverage. For a definition, read
+its entire body. For a theorem, inspect the elaborated statement, its context,
+and the definitions it depends on. Check each direction of any translation.
+A formal proof of a weaker conclusion or a special case remains partial.
+
+Only the human reviewer records a review. If coverage is partial, document the
+gap in the proposal and keep full approval pending. Repeat this comparison
+when the mathematics, the statement, or a relevant definition changes.
+A proof-only revision requires fresh proof checks. Update the ledger and
+self-report, including the tools and models actually used.
+
+In the pull request, report the tag, source revision, clauses covered, open
+clauses, Lean declarations, changes to assumptions, checks run, and outstanding
+review. Distinguish the proof of the theorem from any claim that the formal
+proof follows the same argument as the text.
 
 ## The way upstream
 
