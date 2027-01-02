@@ -388,9 +388,10 @@ degree at least $n/2$ is Hamiltonian, and Ore found the generalisation in {prf:r
 in 1960 (Chapter 1, Sections 2.1 and 2.2 of {cite}`HandbookCombinatorics1995`). Chvátal tells the
 history of his theorem on the degrees, which he proved in January 1971, in his lecture notes
 (Section 1 of {cite}`Chvatal2020`). It was the last one in a sequence of theorems with weaker and
-weaker conditions on the degrees, to which {prf:ref}`cor-posa-condition` belongs. The closure was
-introduced by Bondy and Chvátal in 1976 (Chapter 1, Section 2.2 of
-{cite}`HandbookCombinatorics1995`). It came out of the attempt to turn the proof of Chvátal's
+weaker conditions on the degrees. Pósa proved {prf:ref}`cor-posa-condition` in 1962, and he
+remarks that his method also gives a very simple proof of Dirac's theorem (pp. 225–226 of
+{cite}`Posa1962`). The closure was introduced by Bondy and Chvátal in 1976 (Chapter 1, Section 2.2
+of {cite}`HandbookCombinatorics1995`). It came out of the attempt to turn the proof of Chvátal's
 theorem into an algorithm that finds a Hamiltonian cycle (Section 1 of {cite}`Chvatal2020`).
 
 Chvátal and Erdős proved {prf:ref}`thm-chvatal-erdos` in 1972. They also show that any two

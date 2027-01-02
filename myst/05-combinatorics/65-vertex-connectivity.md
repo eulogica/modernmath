@@ -591,14 +591,14 @@ characterisations of $2$-connected graphs by cycles through two vertices and by 
 paths (Theorems 7 and 19 of {cite}`Whitney1932`). The characterisation of $k$-connected graphs by
 paths is his as well, and he published it in the same year (Chapter 2, Theorem 7.5 of
 {cite}`HandbookCombinatorics1995`). The theorem on cycles through given vertices was proved by
-Dirac in 1960 (Theorem 4.4 of {cite}`HandbookCombinatorics1995`). Watkins and Mesner determined in
-1967 the $k$-connected graphs in which some set of $k+1$ vertices is not contained in a cycle
-(Remark 4.5 of {cite}`HandbookCombinatorics1995`). That the edge connectivity of a graph with $n$
-vertices is equal to the minimum degree $\delta$ if $n\leq2\delta+1$ is a result of Chartrand from
-1966 (Corollary 3.10 of {cite}`HellwigVolkmann2003`). Hellwig and Volkmann prove it under weaker
-conditions on the degrees, and also for directed graphs (Theorem 2.3 of
-{cite}`HellwigVolkmann2003`). The graphs in the proof of {prf:ref}`prop-harary-graphs` are known
-as Harary graphs.
+Dirac in 1960 (Chapter 1, Theorem 4.4 of {cite}`HandbookCombinatorics1995`). Watkins and Mesner
+determined in 1967 the $k$-connected graphs in which some set of $k+1$ vertices is not contained
+in a cycle (Chapter 1, Remark 4.5 of {cite}`HandbookCombinatorics1995`). That the edge
+connectivity of a graph with $n$ vertices is equal to the minimum degree $\delta$ if
+$n\leq2\delta+1$ is a result of Chartrand from 1966 (Corollary 3.10 of
+{cite}`HellwigVolkmann2003`). Hellwig and Volkmann prove it under weaker conditions on the
+degrees, and also for directed graphs (Theorem 2.3 of {cite}`HellwigVolkmann2003`). The graphs in
+the proof of {prf:ref}`prop-harary-graphs` are known as Harary graphs.
 
 % formalisation-note
 

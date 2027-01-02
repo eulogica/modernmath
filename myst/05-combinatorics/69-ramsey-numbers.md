@@ -399,9 +399,10 @@ convex quadrilateral, and asked for the corresponding result for polygons with $
 Ramsey's theorem in geometry began (Chapter 25, Section 1, pp. 1335–1336 of
 {cite}`HandbookCombinatorics1995`). The proof with the parity of the number of points in a
 triangle, which we give here, was found later by Johnson (Section 1.3 of {cite}`Promel2013`).
-{prf:ref}`thm-schur-sums` is older than Ramsey's theorem. Schur proved it in 1916 in order to give
-a simpler proof of a theorem of Dickson, which is {prf:ref}`cor-fermat-equation-modulo-primes` for
-all sufficiently large prime numbers (Section 0.1 of {cite}`Zhao2023`).
+{prf:ref}`thm-schur-sums` is older than Ramsey's theorem. It is a lemma in a paper of Schur,
+printed in 1917. He uses it for a simpler proof of a theorem of Dickson, which is
+{prf:ref}`cor-fermat-equation-modulo-primes` for prime numbers $k$ and all sufficiently large $p$
+(pp. 114–115 of {cite}`Schur1917Kongruenz`; Section 0.1 of {cite}`Zhao2023`).
 
 Erdős proved the lower bound in {prf:ref}`thm-ramsey-number-lower-bound` in 1947 (Theorem I of
 {cite}`Erdos1947`). It is an early example of the probabilistic method, in which one shows that an

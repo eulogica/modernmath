@@ -153,6 +153,7 @@ once and every team plays in every round.
 
 \begin{theorem}[Graphs with isomorphic line graphs]\label{thm:line-graph-isomorphisms}
 \uses{def:line-graph, def:connected-graph, def:graph-homomorphism}
+\origin{\cite[pp.~270--271]{Jung1966} (for (2) if $G'$ does not have four vertices, also for infinite graphs)}
 Let $G$ and $G'$ be connected graphs with at least one edge, and let $\varphi\colon L(G)\to L(G')$ be an isomorphism.
 \begin{enumerate}
 \item The graphs $G$ and $G'$ are isomorphic, unless one of them is a triangle and the other one is a star with three
@@ -220,6 +221,7 @@ complete graph has only $4!=24$.
 
 \begin{theorem}[Characterisation of line graphs by cliques]\label{thm:clique-partitions-line-graph}
 \uses{def:line-graph, def:graph-clique}
+\earliest{\cite[Theorem~I, p.~76]{Krausz1943}}
 A graph $H$ is isomorphic to the line graph of a graph if and only if there is a family $(C_i)_{i\in I}$ of cliques of
 $H$ with the following two properties.
 \begin{enumerate}
@@ -393,11 +395,14 @@ the eigenvalues of the Petersen graph are $3$, once, $1$, five times, and $-2$, 
 
 \history
 
-Whitney proved in 1932 that a connected line graph that is not a triangle comes from only one connected graph. The
-characterisation of line graphs in Theorem~\ref{thm:clique-partitions-line-graph} was given by Krausz in 1943, in a
-paper with a new proof of Whitney's theorem. Later van Rooij and Wilf found a characterisation by means of triangles,
-and Beineke one by means of forbidden induced subgraphs, in 1970 \cite[Section~1]{Stanic2025}. Beineke's list has nine
-graphs: a graph is a line graph if and only if none of them is isomorphic to an induced subgraph. The two graphs in
+Whitney proved in 1932 that a connected line graph that is not a triangle comes from only one connected graph. More
+precisely, he showed that for finite graphs the isomorphisms between line graphs come from isomorphisms of the graphs,
+with four exceptions. Jung published a short proof in 1966 that also applies to infinite graphs
+\cite[pp.~270--271]{Jung1966}. The characterisation of line graphs in Theorem~\ref{thm:clique-partitions-line-graph}
+was given by Krausz in 1943 \cite[Theorem~I, p.~76]{Krausz1943}, in a paper with a new proof of Whitney's theorem.
+Later van Rooij and Wilf found a characterisation by means of triangles, and Beineke one by means of forbidden induced
+subgraphs, in 1970 \cite[Section~1]{Stanic2025}. Beineke's list has nine graphs: a graph is a line graph if and only
+if none of them is isomorphic to an induced subgraph. The two graphs in
 Proposition~\ref{prop:induced-subgraphs-line-graph} belong to the list \cite[Theorem~1.1 and
 Figure~1]{AndersonBernshteyn2024}.
 
