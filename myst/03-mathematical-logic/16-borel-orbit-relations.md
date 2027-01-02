@@ -113,12 +113,14 @@ refers for it to the paper of Feldman, Hahn, and Moore on countable sections, wh
 $E_1$, on an infinite torus with Haar measure, has no countable section for almost all classes
 (Example 6.5, pp. 214–215 of {cite}`FeldmanHahnMoore1978`), and to arguments by category found by
 Jackson and by Louveau independently (p. 287 of {cite}`Kechris1992`). The same paper adds that
-Feldman and Ramsay also discuss $E_1$ {cite:p}`FeldmanRamsay1985` (p. 286 of {cite}`Kechris1992`);
-according to its review in zbMATH (Zbl 0605.28009), it deduces the statement on the torus again,
-because the proof of 1978 is said to be incomplete. He proved it for Borel reductions in the same
-paper, from his characterisation of locally compact groups by their actions (Theorem 1.6, p. 286,
-and Section 5, p. 294 of {cite}`Kechris1992`). {prf:ref}`thm-e1-not-countable` is a stronger form
-(Theorem 1.5, p. 221 of {cite}`KechrisLouveau1997`). Kechris and Louveau also proved
+Feldman and Ramsay also discuss $E_1$ (p. 286 of {cite}`Kechris1992`). They wrote in 1985 that the
+proof of 1978 is incomplete, as Connes had pointed out to them. They proved the statement on the
+torus again, from the fact that the group of the sequences with finitely many nontrivial terms has
+no quasi-invariant probability measure (Theorem A and Remark B, pp. 224–225 of
+{cite}`FeldmanRamsay1985`). Kechris proved the result for Borel reductions in 1992, from a
+characterisation of the locally compact groups by their actions (Theorem 1.6, p. 286, and Section
+5, p. 294 of {cite}`Kechris1992`). {prf:ref}`thm-e1-not-countable` is a stronger form (Theorem
+1.5, p. 221 of {cite}`KechrisLouveau1997`). Kechris and Louveau also proved
 {prf:ref}`thm-e1-orbit` (Theorem 4.2, p. 239 of {cite}`KechrisLouveau1997`). The proof with
 turbulence is due to Hjorth (Theorem 8.2, p. 149 of {cite}`Hjorth2000`), and it is in Gao's book
 (Section 10.6 of {cite}`Gao2009`). Kechris and Louveau also raised versions of the converse, one

@@ -148,10 +148,12 @@ of {cite}`Hodges1993`). Scott and Tarski treat the sentential calculus, with a c
 theorem for countably long expressions (Theorem 1, p. 168 of {cite}`ScottTarski1958`), and say
 that this is part of a study of the predicate logic by Karp (p. 165 of {cite}`ScottTarski1958`).
 The completeness theorem for $L_{\omega_1\omega}$ is named after Karp (Note III.4.7, p. 95 of
-{cite}`Barwise1975`). In 1965 Scott published the theorem that every countable
-structure is determined up to isomorphism by one sentence of $L_{\omega_1\omega}$
-{cite:p}`Scott1965` (Corollary 16.10, p. 98 of {cite}`Kechris1995`), which is the subject of
-[](#sec-scott-analysis).
+{cite}`Barwise1975`). It is in the book of 1964, and the proof there uses the lemma of Rasiowa and
+Sikorski on Boolean algebras (p. xix, and Theorem 11.4.1, pp. 133–134 of {cite}`Karp1964`). Most
+of the book up to this theorem comes from a dissertation of 1958 (pp. v–vi of {cite}`Karp1964`).
+In 1965 Scott published the theorem that every countable structure is determined up to isomorphism
+by one sentence of $L_{\omega_1\omega}$ {cite:p}`Scott1965` (Corollary 16.10, p. 98 of
+{cite}`Kechris1995`), which is the subject of [](#sec-scott-analysis).
 
 {prf:ref}`thm-invariant-borel-classes` comes from the same years. Scott had shown, in
 unpublished work, that it would follow from an interpolation theorem for $L_{\omega_1\omega}$.

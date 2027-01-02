@@ -948,12 +948,18 @@ necessary. This shows that Ramsey's theorem does not extend to the partitions of
 (Theorem 1, p. 339 of {cite}`NesetrilRodl1985`).
 
 Maps that commute with the shift were studied before, under the name of shift-invariant maps. Di
-Prisco and Todorcevic published canonical forms for them in 2006 {cite:p}`DiPriscoTodorcevic2006`.
-As Vidnyánszky reports in the slides of a talk of 2025, they proved that every Borel homomorphism
-of the graph of the shift into itself is given, on the infinite subsets of some infinite set, by a
-function of finite initial segments (p. 34 of {cite}`Vidnyanszky2025`). Todorcevic and Vidnyánszky
-used such maps in 2021 to pass from Borel sets to closed sets without a change of the Borel
-chromatic number (Theorem 1.4, p. 228 of {cite}`TodorcevicVidnyanszky2021`).
+Prisco and Todorcevic studied the continuous ones in 2006. They proved that such a map is given by a
+function of finite initial segments, and brought this function to a canonical form on the infinite
+subsets of some infinite set (Proposition 3, p. 1865, and p. 1867 of
+{cite}`DiPriscoTodorcevic2006`). They used this to answer a question of Kechris, Solecki, and
+Todorcevic: on some Borel set of infinite sets that is closed under the shift, the graph of the
+shift has no Borel colouring with finitely many colours, although the set does not contain all
+infinite subsets of any infinite set (Section 4, p. 1869 of {cite}`DiPriscoTodorcevic2006`). In the
+slides of a talk of 2025, Vidnyánszky states the first result for the Borel homomorphisms of the
+graph of the shift into itself, on the infinite subsets of some infinite set (p. 34 of
+{cite}`Vidnyanszky2025`). Todorcevic and Vidnyánszky used such maps in 2021 to pass from Borel sets
+to closed sets without a change of the Borel chromatic number (Theorem 1.4, p. 228 of
+{cite}`TodorcevicVidnyanszky2021`).
 
 The answers date from December 2026, and they are contained in preprints that have not been
 refereed. Wang found two commuting maps, on a space of arrays made from infinite sets of natural

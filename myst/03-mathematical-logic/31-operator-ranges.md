@@ -4625,10 +4625,11 @@ Ma's results (Theorems 1.1 and 1.3 of {cite}`Ma2017`); for unconditional bases D
 the theorem from a theorem of James (p. 1479 of {cite}`Ding2017`). The relation
 $E_{\mathrm{conv}}$ is the relation of Ding and Zheng {cite:p}`DingZheng2025`. Ghoussoub and
 Maurey constructed the space $JT_\infty$ in 1985, and proved that its predual $B_\infty$ fails the
-point of continuity property ({cite}`GhoussoubMaurey1985`; see Section 4.d.3, p. 227 of
-{cite}`FetterGamboadeBuen1997`). In a paper of 1987 with Schachermayer they proved that $B_\infty$
-has a weaker property, the convex point of continuity property
-({cite}`GhoussoubMaureySchachermayer1987`; see Section 4.d.3, p. 228 of
+point of continuity property (Example IV.1, pp. 93–94, and Proposition IV.2, p. 96 of
+{cite}`GhoussoubMaurey1985`; see also Section 4.d.3, p. 227 of {cite}`FetterGamboadeBuen1997`). In
+a paper of 1987 with Schachermayer they proved that $B_\infty$ has a weaker property, the convex
+point of continuity property (Theorem 2.2, pp. 281–282 of
+{cite}`GhoussoubMaureySchachermayer1987`; see also Section 4.d.3, p. 228 of
 {cite}`FetterGamboadeBuen1997`). Banakh recalls the construction and these properties (pp. 28–30
 of {cite}`Banakh2000WeakBalls`). For weak unit balls and the James tree space see also Theorem
 1.27(3), p. 23 of {cite}`Banakh2000WeakBalls` and Section 3.1 and Theorem 3.7 of

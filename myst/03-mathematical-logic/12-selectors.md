@@ -175,25 +175,29 @@ in the plane has a uniformisation that has the Baire property and is a countable
 countable unions of differences of two analytic sets (p. 597 of {cite}`Jankoff1941`); it is also
 Lebesgue measurable (p. 598 of {cite}`Jankoff1941`). The paper says that Lusin had already
 uniformised the analytic sets by sets of the $\sigma$-algebra that they generate (p. 597 of
-{cite}`Jankoff1941`). Von Neumann proved a measurable selection theorem in the paper on the
-reduction theory of rings of operators {cite:p}`vonNeumann1949`. The paper appeared in 1949, but
-the result was obtained before the war (p. 272 of {cite}`Moschovakis1980`).
-{prf:ref}`thm-jankov-von-neumann` bears the two names, as in the books of Gao (Theorem 6.4.3 of
-{cite}`Gao2009`) and Hjorth (Theorem 2.54 of {cite}`Hjorth2000`).
+{cite}`Jankoff1941`). Von Neumann proved in the paper on the reduction theory of rings of
+operators that a continuous real function on an analytic set has a measurable right inverse, whose
+value at a point is the least one in a lexicographic order (Lemma 5, pp. 448–451 of
+{cite}`vonNeumann1949`). The paper appeared in 1949, but it was written in 1937 and 1938 (p. 401
+of {cite}`vonNeumann1949`). {prf:ref}`thm-jankov-von-neumann` bears the two names, as in the books
+of Gao (Theorem 6.4.3 of {cite}`Gao2009`) and Hjorth (Theorem 2.54 of {cite}`Hjorth2000`).
 
-For classes that are closed, Ryll-Nardzewski proved in 1964 that a decomposition of a complete
-separable metric space has a Borel transversal if the saturation of every open set is open
-(Lemma, p. 129 of {cite}`RyllNardzewski1964`). Such results were also used in the theory of
-C*-algebras: Effros applied in 1965 a lemma of Dixmier to closed orbits (p. 49 of
-{cite}`Effros1965`), and Arveson proves a variation of a theorem of Dixmier (Theorem 3.4.1, p.
-75 of {cite}`Arveson1976`). In 1965 Kuratowski and Ryll-Nardzewski proved a general theorem on
-Borel selectors for maps whose values are closed sets {cite:p}`KuratowskiRyllNardzewski1965`,
-which is Theorem 5.2.1 in the book of Srivastava (p. 189 of {cite}`Srivastava1998`).
-{prf:ref}`prop-closed-classes-selector` is of this kind, and Srivastava extended the statement in
-1979 to classes that are $G_\delta$ (Theorem 5.1, p. 291 of {cite}`Srivastava1979`). This answered
-a question of Kallman and Mauldin, who had proved it for classes that are both $F_\sigma$ and
-$G_\delta$ (pp. 283 and 291 of {cite}`Srivastava1979`); a proof is also in the book
-(Theorem 5.9.2, pp. 213–214 of {cite}`Srivastava1998`).
+For classes that are closed, Dixmier proved in 1962 that there is a Borel set with exactly one
+point in each class if the saturation of every open set is Borel, and applied this to the cosets
+of a closed subgroup of a Polish group (Lemmas 2 and 3, p. 279 of {cite}`Dixmier1962`).
+Ryll-Nardzewski proved in 1964 that a decomposition of a complete separable metric space has a
+Borel transversal if the saturation of every open set is open (Lemma, p. 129 of
+{cite}`RyllNardzewski1964`). Such results were used in the theory of C*-algebras: Dixmier's paper
+is on the representations of these algebras, Effros applied Dixmier's lemma in 1965 to closed
+orbits (p. 49 of {cite}`Effros1965`), and Arveson proves a variation of a theorem of Dixmier
+(Theorem 3.4.1, p. 75 of {cite}`Arveson1976`). In 1965 Kuratowski and Ryll-Nardzewski proved a
+general theorem on Borel selectors for maps whose values are closed sets
+{cite:p}`KuratowskiRyllNardzewski1965`, which is Theorem 5.2.1 in the book of Srivastava (p. 189
+of {cite}`Srivastava1998`). {prf:ref}`prop-closed-classes-selector` is of this kind, and
+Srivastava extended the statement in 1979 to classes that are $G_\delta$ (Theorem 5.1, p. 291 of
+{cite}`Srivastava1979`). This answered a question of Kallman and Mauldin, who had proved it for
+classes that are both $F_\sigma$ and $G_\delta$ (pp. 283 and 291 of {cite}`Srivastava1979`); a
+proof is also in the book (Theorem 5.9.2, pp. 213–214 of {cite}`Srivastava1998`).
 
 For group actions, special cases of {prf:ref}`cor-burgess-selector` had been known and used in
 the theory of C*-algebras; one is a theorem of Effros of 1965 (Theorem 2.9, pp. 47–49 of
