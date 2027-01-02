@@ -40265,12 +40265,28 @@
    "start": 89,
    "kind": "theorem"
   },
+  "ContDiffAt.eventually_apply_eq_iff_implicitFunction": {
+   "file": "Mathlib/Analysis/Calculus/ImplicitContDiff.lean",
+   "module": "Mathlib.Analysis.Calculus.ImplicitContDiff",
+   "line": 78,
+   "end": 81,
+   "start": 78,
+   "kind": "theorem"
+  },
   "ContDiffAt.exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt₀": {
    "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
    "module": "Mathlib.Analysis.ODE.ExistUnique",
    "line": 157,
    "end": 163,
    "start": 155,
+   "kind": "theorem"
+  },
+  "ContDiffAt.hasStrictFDerivAt_implicitFunction": {
+   "file": "Mathlib/Analysis/Calculus/ImplicitContDiff.lean",
+   "module": "Mathlib.Analysis.Calculus.ImplicitContDiff",
+   "line": 83,
+   "end": 87,
+   "start": 83,
    "kind": "theorem"
   },
   "ContDiffAt.implicitFunction": {
@@ -80568,6 +80584,14 @@
    "end": 149,
    "start": 141,
    "kind": "theorem"
+  },
+  "LieAlgebra.Symplectic.sp": {
+   "file": "Mathlib/Algebra/Lie/Classical.lean",
+   "module": "Mathlib.Algebra.Lie.Classical",
+   "line": 157,
+   "end": 158,
+   "start": 155,
+   "kind": "def"
   },
   "LieAlgebra.abelian_derivedAbelianOfIdeal": {
    "file": "Mathlib/Algebra/Lie/Solvable.lean",

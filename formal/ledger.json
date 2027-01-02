@@ -66404,7 +66404,21 @@
   "kind": "theorem",
   "line": 91,
   "labels": [
+   "prop:persistence-of-equilibria",
    "thm:implicit-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContDiffAt.eventually_apply_eq_iff_implicitFunction",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/ImplicitContDiff.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:persistence-of-equilibria"
   ],
   "sha256": null,
   "group": 2,
@@ -66418,6 +66432,19 @@
   "line": 157,
   "labels": [
    "cor:picard-cont-diff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContDiffAt.hasStrictFDerivAt_implicitFunction",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/ImplicitContDiff.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:persistence-of-equilibria"
   ],
   "sha256": null,
   "group": 2,
@@ -73570,6 +73597,7 @@
   "kind": "theorem",
   "line": 380,
   "labels": [
+   "prop:which-fields-are-gradients",
    "thm:poincare-lemma-for-one-forms"
   ],
   "sha256": null,
@@ -131278,6 +131306,19 @@
   "line": 141,
   "labels": [
    "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Symplectic.sp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Classical.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "def:hamiltonian-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -297336,6 +297377,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContDiffAt.hasFDerivAt_neg_gradient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Linearization.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:linear-part-of-a-gradient-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContDiffAt.isSelfAdjoint_hessianOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Linearization.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:linear-part-of-a-gradient-system",
+   "prop:which-fields-are-gradients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContDiffMapSupportedIn.instCompleteSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Distribution/TestFunction/Frechet.lean",
@@ -306327,6 +306395,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.IsNegativeGradient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/GradientFlow.lean",
+  "kind": "def",
+  "line": 471,
+  "labels": [
+   "def:gradient-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.IsNegativeGradient.value_lt_of_mem_unstableSet_inter_stableSet",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Stable.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:descent-along-gradient-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.IsTopologicallyMixing",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
@@ -306690,6 +306784,19 @@
   "line": 47,
   "labels": [
    "prop:derivatives-of-the-time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.connectingOrbitSetoid",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ConnectingOrbit.lean",
+  "kind": "abbrev",
+  "line": 75,
+  "labels": [
+   "def:homoclinic-and-heteroclinic-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -308036,6 +308143,7 @@
   "kind": "def",
   "line": 78,
   "labels": [
+   "def:homoclinic-and-heteroclinic-orbits",
    "def:stability-of-equilibria"
   ],
   "sha256": null,
@@ -308169,6 +308277,19 @@
   "line": 87,
   "labels": [
    "thm:complete-fields-and-smooth-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.unstableSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Stable.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "def:homoclinic-and-heteroclinic-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -309515,6 +309636,19 @@
   "line": 52,
   "labels": [
    "lem:curves-in-a-level-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HasStrictFDerivAt.exists_hasStrictFDerivAt_schurComplement",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/LyapunovSchmidt.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:lyapunov-schmidt-reduction"
   ],
   "sha256": null,
   "group": 2,
@@ -313107,6 +313241,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsIntegralCurve.eq_const_of_tendsto",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/GradientFlow.lean",
+  "kind": "theorem",
+  "line": 437,
+  "labels": [
+   "thm:descent-along-gradient-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurve.eq_of_periodic_neg_gradient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/GradientFlow.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "thm:descent-along-gradient-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurve.hasDerivAt_comp_neg_gradient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/GradientFlow.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "thm:descent-along-gradient-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurve.strictAnti_comp_neg_gradient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/GradientFlow.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "thm:descent-along-gradient-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsIntegralCurveOn.dist_add_le_exp_mul_rpow",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Gronwall/LogLipschitz.lean",
@@ -313172,6 +313358,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsIntegralCurveOn.exists_norm_sub_le_mul_exp_atTop",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/ExponentialConvergence.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:lojasiewicz-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurveOn.exists_tendsto_atTop",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Convergence.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "thm:limit-sets-of-gradient-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurveOn.exists_tendsto_atTop_of_lojasiewicz",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Lojasiewicz.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "thm:lojasiewicz-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurveOn.gradient_eq_zero_of_mapClusterPt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Convergence.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "thm:limit-sets-of-gradient-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsIntegralCurveOn.integral_fderiv_eq_sub",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Transport.lean",
@@ -313179,6 +313417,45 @@
   "line": 67,
   "labels": [
    "prop:derivative-along-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurveOn.integral_norm_gradient_le_of_lojasiewicz",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Lojasiewicz.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:lojasiewicz-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurveOn.integral_norm_gradient_sq_eq_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/GradientFlow.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "thm:descent-along-gradient-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurveOn.tendsto_gradient_atTop",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Convergence.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:limit-sets-of-gradient-systems"
   ],
   "sha256": null,
   "group": 2,
@@ -319000,6 +319277,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LowerSemicontinuous.isGreatest_legendreTransformToReal",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Superlinear.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:legendre-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LowerSet.isRegular_iff",
   "source": "tauceti",
   "file": "TauCeti/Order/UpperLower.lean",
@@ -321896,6 +322186,19 @@
   "line": 193,
   "labels": [
    "cor:affine-farkas-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.forall_exp_smul_mem_symplecticGroup_iff_mem_sp",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Lie/Exponential/Matrix/Symplectic.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:hamiltonian-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -333350,6 +333653,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Real.eq_pendulumAngle_of_hasDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "ex:pendulum-phase-portrait"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Real.exists_eq_mul_convDen_add_mul_convDen",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
@@ -333376,6 +333692,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Real.hasDerivAt_deriv_pendulumAngle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "ex:pendulum-phase-portrait"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Real.isCoprime_convNum_convDen",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
@@ -333383,6 +333712,19 @@
   "line": 110,
   "labels": [
    "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.isLeast_pendulumPeriod",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "ex:pendulum-phase-portrait"
   ],
   "sha256": null,
   "group": 2,
@@ -333454,6 +333796,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Real.pendulumAngle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "ex:pendulum-phase-portrait"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Real.sineIntegral",
   "source": "tauceti",
   "file": "TauCeti/Analysis/SpecialFunctions/SineIntegral.lean",
@@ -333500,6 +333855,32 @@
   "line": 225,
   "labels": [
    "lem:sine-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.tendsto_pendulumPeriod_nhdsLT_pi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "ex:pendulum-phase-portrait"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.tendsto_pendulumPeriod_nhds_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "ex:pendulum-phase-portrait"
   ],
   "sha256": null,
   "group": 2,
@@ -336423,6 +336804,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "StrictConvexOn.contDiff_legendreTransformToReal_of_superlinear",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Superlinear.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:legendre-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "StrictConvexOn.fderiv_lt_sub_of_mem_closure",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convex/StrictTangent.lean",
@@ -336430,6 +336824,32 @@
   "line": 37,
   "labels": [
    "thm:first-order-criterion-for-convexity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "StrictConvexOn.leftInverse_gradient_legendreTransformToReal_of_superlinear",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Superlinear.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "thm:legendre-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "StrictConvexOn.rightInverse_gradient_legendreTransformToReal_of_superlinear",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Superlinear.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:legendre-transform"
   ],
   "sha256": null,
   "group": 2,
@@ -339504,6 +339924,19 @@
   "line": 240,
   "labels": [
    "thm:symmetrisation-and-symmetric-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymplecticGroup.charpolyRev_eq_charpoly",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Symplectic.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "prop:hamiltonian-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -343929,6 +344362,19 @@
   "line": 105,
   "labels": [
    "prop:tangent-cotangent-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CotangentSecondKindRelated",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Cotangent/GeneratingFunction/Legendre.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "thm:generating-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -356773,6 +357219,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsEVISolution.apply_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/GradientFlow/EVI/Basic.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "thm:gradient-systems-of-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsEVISolution.dist_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/GradientFlow/EVI/Basic.lean",
+  "kind": "theorem",
+  "line": 482,
+  "labels": [
+   "thm:gradient-systems-of-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsEndHomogeneousOn",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
@@ -359624,6 +360096,32 @@
   "line": 370,
   "labels": [
    "def:maps-close-with-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsNondegenerateCriticalPoint.eventually_fderiv_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Basic.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:linear-part-of-a-gradient-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsNondegenerateCriticalPoint.exists_mul_abs_sub_le_norm_gradient_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Linearization.lean",
+  "kind": "theorem",
+  "line": 482,
+  "labels": [
+   "prop:lojasiewicz-at-nondegenerate-points"
   ],
   "sha256": null,
   "group": 2,
@@ -377138,6 +377636,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SmoothTwoForm.IsNondegenerate.hamiltonianVectorField_poissonBracket",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Bracket.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "prop:rules-for-the-poisson-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsNondegenerate.isFirstIntegral_iff_forall_isMIntegralCurveOn",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Integrable.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:first-integrals-and-poisson-brackets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsNondegenerate.isFirstIntegral_poissonBracket",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Integrable.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:first-integrals-and-poisson-brackets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsNondegenerate.mlieBracket_hamiltonianVectorField_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Bracket.lean",
+  "kind": "theorem",
+  "line": 354,
+  "labels": [
+   "thm:first-integrals-and-poisson-brackets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsNondegenerate.poissonBracket_jacobi",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Bracket.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:rules-for-the-poisson-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsSymplectic.ae_frequently_iterate_globalFlowDiffeomorph_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Manifold/Recurrence.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:liouville-and-recurrence-for-hamiltonian-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SmoothTwoForm.IsSymplectic.commute_globalFlowDiffeomorph",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CommutingFlow.lean",
@@ -377145,6 +377721,71 @@
   "line": 556,
   "labels": [
    "thm:commuting-flows-on-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsSymplecticMap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Manifold/SymplecticMap.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "def:canonical-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsSymplecticMap.isMIntegralCurveOn_comp_hamiltonianVectorField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CanonicalTransformation.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:transformation-of-hamiltons-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsSymplecticMap.mfderiv_hamiltonianVectorField_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CanonicalTransformation.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:transformation-of-hamiltons-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsSymplecticMap.poissonBracket_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CanonicalTransformation.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:criteria-for-canonical-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.isFirstIntegral_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Integrable.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:first-integrals-and-poisson-brackets"
   ],
   "sha256": null,
   "group": 2,
@@ -378133,6 +378774,114 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SymplecticForm.apply_eq_of_hasDerivWithinAt_hamiltonianVectorField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Basic.lean",
+  "kind": "theorem",
+  "line": 685,
+  "labels": [
+   "prop:conservation-of-the-hamiltonian",
+   "prop:energy-of-a-conservative-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymplecticForm.apply_fderiv_timeDependentHamiltonianFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:hamiltonian-flows-are-canonical",
+   "thm:liouville-and-recurrence-for-hamiltonian-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymplecticForm.eventually_forall_mem_of_strictLocalMin",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Stability.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:equilibria-of-conservative-equations",
+   "thm:equilibria-of-hamiltonian-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymplecticForm.forall_apply_timeDependentHamiltonianFlow_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 362,
+  "labels": [
+   "thm:first-integrals-and-poisson-brackets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymplecticForm.hamiltonianVectorField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Basic.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:hamiltonian-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymplecticForm.hamiltonianVectorField_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Basic.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:equilibria-of-conservative-equations",
+   "thm:equilibria-of-hamiltonian-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymplecticForm.hasDerivAt_apply_of_hasDerivAt_hamiltonianVectorField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:first-integrals-and-poisson-brackets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymplecticForm.hasDerivAt_apply_of_hasDerivAt_hamiltonianVectorField_self",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:conservation-of-the-hamiltonian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SymplecticForm.isMIntegralCurve_reebVectorField_sphereContactForm_iff_eq_circleExp_smul",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Contact/Sphere/Hopf.lean",
@@ -378153,6 +378902,45 @@
   "line": 77,
   "labels": [
    "ex:vector-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymplecticForm.neg_poissonBracket",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Basic.lean",
+  "kind": "theorem",
+  "line": 544,
+  "labels": [
+   "prop:rules-for-the-poisson-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymplecticForm.poissonBracket",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Basic.lean",
+  "kind": "def",
+  "line": 510,
+  "labels": [
+   "def:poisson-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymplecticForm.poissonBracket_eq_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Basic.lean",
+  "kind": "theorem",
+  "line": 519,
+  "labels": [
+   "prop:rules-for-the-poisson-bracket"
   ],
   "sha256": null,
   "group": 2,
@@ -386978,6 +387766,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.charpoly_mfderiv_flowOf_eq_X_sub_one_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Monodromy.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:stability-of-planar-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.charpoly_mfderiv_flowOf_eq_X_sub_one_mul_charpoly_mapQ",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Flow/Monodromy.lean",
@@ -388451,6 +389252,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.contMDiffAt_flowHittingTime",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/HittingTime.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "lem:crossings-of-a-transversal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.contMDiffAt_flowTransition",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/HittingTime.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "thm:stability-of-planar-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contMDiffAt_toContinuousMultilinearMap_bundle_iff",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/VectorBundle/ContinuousAlternatingMap/Multilinear.lean",
@@ -388866,6 +389693,19 @@
   "line": 145,
   "labels": [
    "prop:poincare-disc-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.cotangentGeneratedMap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Cotangent/GeneratingFunction/Basic.lean",
+  "kind": "def",
+  "line": 379,
+  "labels": [
+   "thm:generating-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -391844,6 +392684,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eulerLagrange_of_hasDerivAt_hamiltonianVectorField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/EulerLagrange.lean",
+  "kind": "theorem",
+  "line": 445,
+  "labels": [
+   "thm:from-lagrange-to-hamilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eulerianField",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
@@ -391883,6 +392736,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eventually_apply_eq_zero_iff_of_injective_prod",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/LyapunovSchmidt.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:lyapunov-schmidt-reduction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eventually_cotangentLiouvilleForm_sub_cotangentGeneratedMap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Cotangent/GeneratingFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 565,
+  "labels": [
+   "thm:generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eventually_cotangentSecondKindRelated_cotangentPartialLegendre",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Cotangent/GeneratingFunction/Legendre.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "thm:generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eventually_finrank_eq_of_isClosed_of_isCompl",
   "source": "tauceti",
   "file": "TauCeti/Topology/VectorBundle/ClosedComplementRank.lean",
@@ -391896,6 +392788,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eventually_flowHittingTime",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/HittingTime.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "lem:crossings-of-a-transversal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eventually_flowOfLipschitz_comm_of_lieBracket_eventuallyEq_zero",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
@@ -391903,6 +392808,19 @@
   "line": 155,
   "labels": [
    "cor:commutation-near-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eventually_fold",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Bifurcation.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "thm:fold-bifurcation"
   ],
   "sha256": null,
   "group": 2,
@@ -391996,6 +392914,32 @@
   "labels": [
    "cor:bounded-solutions-ode",
    "thm:solutions-leave-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eventually_pitchfork",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Bifurcation.lean",
+  "kind": "theorem",
+  "line": 460,
+  "labels": [
+   "thm:pitchfork-bifurcation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eventually_strongDualCotangentSymplecticForm_fderiv_cotangentGeneratedMap",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Cotangent/GeneratingFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 554,
+  "labels": [
+   "thm:generating-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -392283,6 +393227,19 @@
   "line": 151,
   "labels": [
    "thm:regular-level-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_contDiffAt_apply_eq_smul_of_equivariant",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Bifurcation/Pitchfork.lean",
+  "kind": "theorem",
+  "line": 672,
+  "labels": [
+   "thm:lyapunov-schmidt-reduction"
   ],
   "sha256": null,
   "group": 2,
@@ -393503,6 +394460,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_mem_Ioo_fst_eq_of_forall_hasDerivAt_effectivePotential",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CentralForce/Oscillation.lean",
+  "kind": "theorem",
+  "line": 581,
+  "labels": [
+   "thm:oscillations-between-turning-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_mem_closedBall_prod_eq_zero_of_inner_nonneg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/PoincareMiranda.lean",
@@ -393564,6 +394534,32 @@
   "line": 684,
   "labels": [
    "ex:lebesgue-spine"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_mem_nhds_setOf_apply_eq_zero_eq_pair",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Bifurcation/Fold.lean",
+  "kind": "theorem",
+  "line": 607,
+  "labels": [
+   "thm:fold-bifurcation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_mem_nhds_setOf_apply_eq_zero_pitchfork_of_equivariant",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Bifurcation/Pitchfork.lean",
+  "kind": "theorem",
+  "line": 811,
+  "labels": [
+   "thm:bifurcation-from-a-simple-eigenvalue"
   ],
   "sha256": null,
   "group": 2,
@@ -394146,6 +395142,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_stableSet_of_isCompact_sublevel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/CompactSublevel.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:basins-of-minima"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_starAlgHom_multiplicityMatrix_eq_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Basic.lean",
@@ -394639,6 +395648,19 @@
   "line": 113,
   "labels": [
    "prop:fields-preserved-by-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.fderiv_gradient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Morse/Linearization.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:which-fields-are-gradients"
   ],
   "sha256": null,
   "group": 2,
@@ -395205,6 +396227,19 @@
   "line": 96,
   "labels": [
    "prop:golden-ratio-convergents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.flowHittingTime_self",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/HittingTime.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "lem:crossings-of-a-transversal"
   ],
   "sha256": null,
   "group": 2,
@@ -396950,6 +397985,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasDerivAt_lagrangianAction",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/LagrangianAction.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:hamiltons-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasDerivAt_logisticSolution",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Logistic.lean",
@@ -396983,6 +398031,19 @@
   "line": 319,
   "labels": [
    "thm:maximal-solution-ode"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasDerivAt_oscillatorActionAngle",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Oscillator/ActionAngle.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "ex:oscillator-in-phase-space"
   ],
   "sha256": null,
   "group": 2,
@@ -397029,6 +398090,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasDerivAt_timeDependent_linearLegendreMap_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/EulerLagrange.lean",
+  "kind": "theorem",
+  "line": 390,
+  "labels": [
+   "thm:from-lagrange-to-hamilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasDerivAt_unitDiscMoebiusFormula",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Moebius.lean",
@@ -397062,6 +398136,19 @@
   "line": 602,
   "labels": [
    "thm:heat-equation-continuous-data"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasFDerivAt_legendreHamiltonian",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/EulerLagrange.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:from-lagrange-to-hamilton"
   ],
   "sha256": null,
   "group": 2,
@@ -399188,6 +400275,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.intervalIntegrable_div_absRadialMomentum",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CentralForce/TurningPoint.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "thm:solutions-by-quadrature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.inv_dftMatrix",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
@@ -399312,6 +400412,19 @@
   "line": 83,
   "labels": [
    "ex:af-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isActionStationary_iff_eulerLagrange",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/LagrangianAction.lean",
+  "kind": "theorem",
+  "line": 534,
+  "labels": [
+   "thm:hamiltons-principle"
   ],
   "sha256": null,
   "group": 2,
@@ -403234,6 +404347,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.lagrangianVariation",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Noether.lean",
+  "kind": "def",
+  "line": 121,
+  "labels": [
+   "thm:noether-for-lagrangians"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.languageCount",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/SymbolicDynamics/Language.lean",
@@ -405362,6 +406488,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mem_Icc_of_forall_hasDerivAt_effectivePotential",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CentralForce/Oscillation.lean",
+  "kind": "theorem",
+  "line": 567,
+  "labels": [
+   "thm:oscillations-between-turning-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mem_absolutelySummingOperators_one_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
@@ -406918,6 +408057,32 @@
   "line": 71,
   "labels": [
    "thm:no-retraction-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.noetherCharge",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Noether.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "thm:noether-for-lagrangians"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.noetherCharge_eq_of_eulerLagrange",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Noether.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "thm:noether-for-lagrangians"
   ],
   "sha256": null,
   "group": 2,
@@ -408716,6 +409881,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.oscillatorHamiltonian",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Oscillator/Basic.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "ex:oscillator-in-phase-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.oscillatorHamiltonian_oscillatorActionAngle",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Oscillator/ActionAngle.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "ex:canonical-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.outerNormal_eq_of_hasGradientAt",
   "source": "tauceti",
   "file": "TauCeti/Analysis/BoundedVariation/LipschitzDomain/OuterNormal.lean",
@@ -409188,6 +410379,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.periodic_of_forall_hasDerivAt_effectivePotential",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CentralForce/Oscillation.lean",
+  "kind": "theorem",
+  "line": 593,
+  "labels": [
+   "thm:oscillations-between-turning-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.periodic_timeDependentFlow_iff",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Periodic/Basic.lean",
@@ -409413,6 +410617,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.pitchfork_coefficients_of_reduction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Bifurcation/Pitchfork.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "thm:lyapunov-schmidt-reduction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.planarGreenKernelDisk",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/GreenFunction/Disk.lean",
@@ -409563,6 +410780,19 @@
   "line": 89,
   "labels": [
    "thm:smooth-vector-bundle-from-trivialisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.poissonBracket_dotProduct_cotangentAngularMomentum",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Cotangent/Rotation.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "ex:angular-momentum-and-brackets"
   ],
   "sha256": null,
   "group": 2,
@@ -412432,6 +413662,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.stdSymplecticForm_fderiv_oscillatorActionAngle",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Oscillator/ActionAngle.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "ex:canonical-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stdSymplecticForm_fderiv_polarCanonical",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CentralForce/Polar.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "ex:canonical-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stdSymplecticForm_hamiltonianVectorField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Standard.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "def:hamiltonian-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stdSymplecticForm_hamiltonianVectorField_oscillatorHamiltonian",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Oscillator/Basic.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "ex:oscillator-in-phase-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stdSymplecticForm_poissonBracket",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Standard.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "def:poisson-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stdSymplecticForm_poissonBracket_angularMomentum_centralForceHamiltonian",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CentralForce.lean",
+  "kind": "theorem",
+  "line": 572,
+  "labels": [
+   "ex:angular-momentum-and-brackets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stdSymplecticForm_poissonBracket_inner_fst_inner_snd",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Standard.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:rules-for-the-poisson-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.steinerSymmetrization",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean",
@@ -412634,6 +413955,19 @@
   "line": 307,
   "labels": [
    "prop:twist-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sub_eq_integral_div_absRadialMomentum",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CentralForce/TurningPoint.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:solutions-by-quadrature"
   ],
   "sha256": null,
   "group": 2,
@@ -413895,6 +415229,19 @@
   "line": 149,
   "labels": [
    "thm:evolution-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeFDeriv_uncurry_legendreHamiltonian",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/EulerLagrange/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:from-lagrange-to-hamilton"
   ],
   "sha256": null,
   "group": 2,
