@@ -77,7 +77,10 @@ Let $\mathcal{Y}$ be a finite set of classes with the conditional probabilities 
 :::{prf:proof}
 (1) We have
 $$
-P(f(X)=Y)=\sum_kP\big(f(X)=k,\,Y=k\big)=\sum_k\mathbb{E}\big(1_{\{f(X)=k\}}\eta_k(X)\big)=\mathbb{E}\big(\eta_{f(X)}(X)\big) .
+\begin{aligned}
+P(f(X)=Y)&=\sum_kP\big(f(X)=k,\,Y=k\big)\\
+&=\sum_k\mathbb{E}\big(1_{\{f(X)=k\}}\eta_k(X)\big)=\mathbb{E}\big(\eta_{f(X)}(X)\big) .
+\end{aligned}
 $$
 This is at most $\mathbb{E}(\max_k\eta_k(X))$, with equality if and only if $\eta_{f(X)}(X)=\max_k\eta_k(X)$ almost surely. Let the classes be ordered. Then the map that takes $x$ to the smallest class $k$ with the largest $\eta_k(x)$ is measurable, and equality holds for it.
 
@@ -380,4 +383,4 @@ The formalisation links on this page point to Tau Ceti, except for the regressio
 Ceti the files on classification with two classes are in the directory `TauCeti/Statistics/Learning`: `Risk/Basic.lean` and `NearestNeighbor/CoverHart.lean` (by Claude),
 `Risk/BayesClassifier.lean` (by Codex), and `Risk/Calibration.lean` (by the Tau Ceti contributors). The risk for a general loss function and the sub-Gaussian bound for the empirical risk are in the files
 `Risk.lean` and `Hoeffding.lean` of the directory `TauCeti/Statistics/PACBayes` (by Claude), and the bound for the maximum of finitely many sub-Gaussian variables is in
-`TauCeti/Probability/Concentration/SubgaussianTail.lean` (by Codex).
+`Concentration/SubgaussianTail.lean` of the directory `TauCeti/Probability` (by Codex).

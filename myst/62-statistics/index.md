@@ -1,5 +1,5 @@
 ---
-description: "Statistics: posterior distributions, Bayes's formula for densities, decision problems, the Bayes risk, and the minimax risk."
+description: "Statistics: samples, point estimation, sufficient statistics, maximum likelihood, exponential families, posterior distributions, and decision problems."
 ---
 
 (sec-about-statistics)=
@@ -21,9 +21,11 @@ in it. Permanent tags assigned in this area begin with ZD.
 * [62Dxx Statistical sampling theory and related topics](https://modernmath.com/msc/62Dxx/):
   sampling theory and sample surveys, missing data, and causal inference.
 * [62Exx Statistical distribution theory](https://modernmath.com/msc/62Exx/):
+  the distributions of the sample mean and the sample variance, skewness and kurtosis, and
   characterization, exact distributions, approximations, and asymptotic theory.
-* [62Fxx Parametric inference](https://modernmath.com/msc/62Fxx/): tests of hypotheses,
-  ranking and selection, point estimation, Bayesian inference, confidence regions,
+* [62Fxx Parametric inference](https://modernmath.com/msc/62Fxx/): unbiased and
+  efficient estimators, sufficient statistics, maximum likelihood, and exponential families,
+  and tests of hypotheses, ranking and selection, Bayesian inference, confidence regions,
   robustness, and resampling methods.
 * [62Gxx Nonparametric inference](https://modernmath.com/msc/62Gxx/): estimation of
   densities and regression functions, tests, confidence regions, order statistics,
@@ -54,7 +56,9 @@ in it. Permanent tags assigned in this area begin with ZD.
 The area rests on the area [Probability theory and stochastic
 processes](#sec-about-probability), in particular on the pages on [transition
 kernels](#sec-transition-kernels) and on [regular conditional
-distributions](#sec-regular-conditional-distributions).
+distributions](#sec-regular-conditional-distributions). The learning of a predictor from
+a sample is treated on the page on [empirical risk
+minimisation](#sec-empirical-risk-minimisation) of the area Computer science.
 
 ```{toctree}
 :maxdepth: 1
@@ -66,11 +70,14 @@ distributions](#sec-regular-conditional-distributions).
 % history
 
 Bayes's essay of 1763 finds the posterior distribution of an unknown probability from the results of
-repeated trials {cite:p}`Bayes1763`. Wald's paper of 1949 treats statistical decision functions, with the
-Bayes risk and the minimax risk {cite:p}`Wald1949`. The history of the page gives the details.
+repeated trials {cite:p}`Bayes1763`. Student's paper of 1908 studies the means of small samples from a normal
+population {cite:p}`Student1908`. Wald's paper of 1949 treats statistical decision functions, with the
+Bayes risk and the minimax risk {cite:p}`Wald1949`. Halmos and Savage's paper of the same year defines sufficient
+statistics by means of conditional probabilities and proves the factorisation theorem for dominated families
+{cite:p}`HalmosSavage1949`. The histories of the pages give the details.
 
-The page follows the books of Polyanskiy and Wu {cite:p}`PolyanskiyWu2024` and Billingsley
-{cite:p}`Billingsley1995`.
+The page on posterior distributions and decisions follows the books of Polyanskiy and Wu
+{cite:p}`PolyanskiyWu2024` and Billingsley {cite:p}`Billingsley1995`.
 
 % formalisation-note
 

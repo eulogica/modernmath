@@ -479,6 +479,6 @@ a posteriori estimates are introduced as a form of regularisation (Section 2.6.2
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib for the relative entropy, which is defined in the file `Mathlib/InformationTheory/KullbackLeibler/Basic.lean` (by Rémy Degenne and Lorenzo Luccioli), and to Tau Ceti. There the
+The formalisation links on this page point to Mathlib for the relative entropy, which is defined in the file `KullbackLeibler/Basic.lean` of the directory `Mathlib/InformationTheory` (by Rémy Degenne and Lorenzo Luccioli), and to Tau Ceti. There the
 delta method of the second order is in `TauCeti/Statistics/Asymptotic/Euclidean/SecondOrderDeltaMethod.lean` (by the Tau Ceti contributors), and the consistency of minimum contrast estimators is in
 `TauCeti/Statistics/Estimation/MinContrast.lean` (by Claude).
