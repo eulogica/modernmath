@@ -467,10 +467,11 @@ $2-i$ are zero divisors, because $(2+i)(2-i)=5$. For $p=2$ the class of $1+i$ is
 1. Let $X$ be a nonempty set and $K$ a field. The functions $f\colon X\to K$ form a ring $K^X$ with the sums and products of their values. A
    function without zeros is a unit. Every other function $f\neq0$ is a zero divisor: $fg=0$ for the function $g$ that is $1$ at the zeros of $f$ and $0$
    elsewhere. Only $0$ is nilpotent. The idempotent elements are the functions with values in $\{0,1\}$. For $x\in X$ the map $f\mapsto f(x)$ is a
-   surjective homomorphism from $K^X$ to $K$. So the quotient of $K^X$ by the ideal of the functions with $f(x)=0$ is isomorphic to $K$.
+   surjective homomorphism from $K^X$ to $K$. So the quotient of $K^X$ by the ideal of the functions with $f(x)=0$ is isomorphic to $K$
+   ({prf:ref}`thm-isomorphism-theorems-for-rings`(1)).
 1. The ring of the continuous functions $f\colon[0,1]\to\mathbb{R}$ has zero divisors. The functions $f(t)=\max(t-\frac12,0)$ and
    $g(t)=\max(\frac12-t,0)$ are nonzero, and $fg=0$. The function $h(t)=t$ is neither a unit nor a zero divisor: it is zero at $0$, and if $hf=0$, then
-   $f(t)=0$ for $t>0$ and so $f(0)=0$ because $f$ is continuous. An idempotent element takes only the values $0$ and $1$. So it is constant by
+   $f(t)=0$ for $t>0$ and so $f(0)=0$ because $f$ is continuous. An idempotent element takes only the values $0$ and $1$. Since $[0,1]$ is connected, it is constant by
    the intermediate value theorem ({prf:ref}`thm-intermediate-value-order`), and by {prf:ref}`prop-idempotents-and-products` the ring is not a product of two nonzero rings.
 :::
 
@@ -510,17 +511,20 @@ pp. 92–111 of {cite}`Bourbaki1970Algebre`).
 
 % formalisation-note
 
-The formalisation links to Mathlib on this page point to files on units and zero divisors, `Mathlib/Algebra/GroupWithZero/NonZeroDivisors.lean`
-(by Kenny Lau, Devon Tuma, and Oliver Nash), `Mathlib/Algebra/Ring/NonZeroDivisors.lean` (by Yakov Pechersky),
-`Mathlib/RingTheory/IntegralDomain.lean` (by Johan Commelin and Chris Hughes), and `Mathlib/RingTheory/Nilpotent/Basic.lean` (by
-Oliver Nash); on residue classes, `Mathlib/Data/ZMod/Basic.lean` and `Mathlib/Algebra/Field/ZMod.lean` (by Chris Hughes); on ideals and
-quotient rings, in the directory `Mathlib/RingTheory/Ideal` (by Kenny Lau, Chris Hughes, Mario Carneiro, Anne Baanen, and Patrick Massot), and
-`Mathlib/RingTheory/Congruence/Hom.lean` (by Antoine Chambert-Loir); on fields of fractions,
-`Mathlib/RingTheory/Localization/FractionRing.lean` (by Kenny Lau, Mario Carneiro, Johan Commelin, Amelia Livingston, and Anne Baanen); on the
-characteristic, in the directory `Mathlib/Algebra/CharP` (by Kenny Lau, Joey van Langen, and Casper Putz), and
-`Mathlib/FieldTheory/PrimeField.lean` (by Xavier Roblot and Kenny Lau); and on the two constructions,
-`Mathlib/Algebra/QuadraticAlgebra/Defs.lean` (by Yunzhou Xie, Kenny Lau, and Jiayang Hong), `Mathlib/Algebra/QuadraticAlgebra/Basic.lean` (by
-Antoine Chambert-Loir), `Mathlib/RingTheory/Idempotents.lean` (by Andrew Yang), and `Mathlib/RingTheory/DualNumber.lean` (by Yakov
-Pechersky). In Mathlib the field of fractions is a localisation, and the ring $R[\sqrt d\,]$ is the quadratic algebra with $\omega^2=d+0\cdot\omega$. The link
-to Tau Ceti (by the Tau Ceti contributors) points to `TauCeti/Algebra/QuadraticAlgebra/Trichotomy.lean`, which decides when such an algebra over a
-field is a field.
+The formalisation links to Mathlib on this page point to files on units, zero divisors, and nilpotent elements, `Mathlib/Algebra/Group/Units/Defs.lean` (by
+Kenny Lau, Mario Carneiro, Johannes Hölzl, Chris Hughes, Jens Wagemaker, and Jon Eugster), `Mathlib/Algebra/GroupWithZero/NonZeroDivisors.lean` (by Kenny Lau,
+Devon Tuma, and Oliver Nash), `Mathlib/Algebra/Ring/NonZeroDivisors.lean` (by Yakov Pechersky), `Mathlib/RingTheory/IntegralDomain.lean` (by Johan Commelin and
+Chris Hughes), and `Mathlib/RingTheory/Nilpotent/Basic.lean` (by Oliver Nash); on residue classes, `Mathlib/Data/ZMod/Units.lean` (by Moritz Firsching, Ashvni
+Narayanan, and Michael Stoll) and `Mathlib/Algebra/Field/ZMod.lean` (by Chris Hughes); on ideals and quotient rings, in the directory `Mathlib/RingTheory/Ideal`
+(by Kenny Lau, Chris Hughes, Mario Carneiro, Anne Baanen, and Patrick Massot), and `Mathlib/LinearAlgebra/Span/Defs.lean` (by Johannes Hölzl, Mario Carneiro,
+Kevin Buzzard, Yury Kudryashov, Frédéric Dupuis, and Heather Macbeth), `Mathlib/RingTheory/PrincipalIdealDomain.lean` (by Chris Hughes and Morenikeji Neri),
+`Mathlib/RingTheory/Congruence/Hom.lean` (by Antoine Chambert-Loir), and `Basic.lean` and `Field.lean` in the directory `Mathlib/RingTheory/SimpleRing` (by
+Jujian Zhang); on fields of fractions, `Mathlib/RingTheory/Localization/FractionRing.lean` (by Kenny Lau, Mario Carneiro, Johan Commelin, Amelia Livingston, and
+Anne Baanen); on the characteristic, in the directory `Mathlib/Algebra/CharP` (by Kenny Lau, Joey van Langen, and Casper Putz), and
+`Mathlib/Data/Int/Cast/Lemmas.lean` (by Mario Carneiro), `Mathlib/FieldTheory/PrimeField.lean` (by Xavier Roblot and Kenny Lau), and
+`Mathlib/FieldTheory/IsPerfectClosure.lean` (by Jz Pan); and on the two constructions, `Mathlib/Algebra/QuadraticAlgebra/Defs.lean` (by Yunzhou Xie, Kenny Lau,
+and Jiayang Hong), `Mathlib/Algebra/QuadraticAlgebra/Basic.lean` (by Antoine Chambert-Loir), `Mathlib/Algebra/QuadraticAlgebra/Int.lean` (by Xavier Roblot),
+`Mathlib/RingTheory/Idempotents.lean` (by Andrew Yang), `Mathlib/Algebra/GroupWithZero/Idempotent.lean` (by Christopher Hoskin), and
+`Mathlib/RingTheory/DualNumber.lean` (by Yakov Pechersky). In Mathlib the field of fractions is a localisation, and the ring $R[\sqrt d\,]$ is the quadratic
+algebra with $\omega^2=d+0\cdot\omega$. The link to Tau Ceti (by the Tau Ceti contributors) points to `TauCeti/Algebra/QuadraticAlgebra/Trichotomy.lean`, which
+decides when such an algebra over a field is a field.

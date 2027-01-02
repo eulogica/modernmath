@@ -149,7 +149,7 @@ the divisors of $r_k$, and the formula for $r_k$ has the same proof.
 :::{prf:proposition} Norms and units
 :label: prop-norms-and-units-in-quadratic-rings
 
-Let $d$ be an integer that is not a square.
+Let $d$ be an integer that is not a square, and let $\theta=\frac12(1+\sqrt d\,)$ if $d\equiv1\pmod4$. The norm of $x=u+v\sqrt d$ with $u,v\in\mathbb{Q}$ is $N(x)=u^2-dv^2$.
 
 1. If $d\equiv1\pmod4$, then $\mathbb{Z}[\theta]$ is a subring of $\mathbb{Q}(\sqrt d\,)$. It consists of the numbers $\frac12(s+t\sqrt d\,)$ with integers $s$ and $t$ that are both even or both odd,
    and $N(m+n\theta)=m^2+mn+\frac{1-d}4n^2$.
@@ -180,10 +180,10 @@ $\mathbb{Z}[\theta]$, for $d\equiv1\pmod4$, and $\mathbb{Z}[\sqrt d\,]$, for $d\
 :::{prf:theorem} Quadratic rings with division
 :label: thm-quadratic-rings-with-division
 
-In the following rings $\varphi(x)=|N(x)|$ is a Euclidean function:
+In the following rings $\varphi(x)=|N(x)|$, with the norm $N(u+v\sqrt d\,)=u^2-dv^2$, is a Euclidean function:
 
 1. $\mathbb{Z}[\sqrt d\,]$ for $d=-2$, $-1$, $2$, and $3$;
-1. $\mathbb{Z}[\theta]$ for $d=-11$, $-7$, $-3$, $5$, and $13$.
+1. $\mathbb{Z}[\theta]$ with $\theta=\frac12(1+\sqrt d\,)$ for $d=-11$, $-7$, $-3$, $5$, and $13$.
 
 In particular these rings are principal ideal domains.
 :::
@@ -209,7 +209,7 @@ Among the rings of integers of the imaginary quadratic fields those in the theor
 :::{prf:theorem} Prime numbers as norms
 :label: thm-prime-numbers-as-norms
 
-Let $R=\mathbb{Z}[\sqrt d\,]$ and $g=X^2-d$, or let $d\equiv1\pmod4$, $R=\mathbb{Z}[\theta]$, and $g=X^2-X+\frac{1-d}4$. Suppose that $R$ is a principal ideal domain. Let $p$ be a prime number.
+Let $d$ be an integer that is not a square. Let $R=\mathbb{Z}[\sqrt d\,]$ and $g=X^2-d$, or let $d\equiv1\pmod4$, $R=\mathbb{Z}[\theta]$ with $\theta=\frac12(1+\sqrt d\,)$, and $g=X^2-X+\frac{1-d}4$. Suppose that $R$ is a principal ideal domain. Let $p$ be a prime number.
 
 1. There is an element $x\in R$ with $|N(x)|=p$ if and only if there is an integer $s$ with $g(s)\equiv0\pmod p$.
 1. There are integers $x$ and $y$ such that
@@ -356,33 +356,41 @@ series $1$, $2$, $3$, $5$, $8$, and so on, that he himself had used this series 
 for a similar purpose, and that he had given a weaker bound before. His note contains a short
 proof (pp. 71–73 of {cite}`Finck1845`).
 
-Gauss introduced the complex integers $a+bi$ in his second memoir on biquadratic residues, in
-order to give these residues their natural setting (Arts. 30 and 31, pp. 101–103 of
-{cite}`Gauss1832`). He determines the primes among them, proves that factorisation into primes is
-unique (Arts. 33, 34, and 37, pp. 104–109 of {cite}`Gauss1832`), and remarks that greatest common
-divisors are found by an algorithm like that for the integers (Art. 46, pp. 117–118 of
-{cite}`Gauss1832`). In his proof the unique factorisation comes before the algorithm. An algorithm
-of Cornacchia finds integers $x$ and $y$ with $x^2+dy^2=p$ for a prime number $p$, if there are
-any, by divisions of ordinary integers only; it is described by Cohen (Section 1.5.2, pp. 34–35 of
+Gauss introduced the complex integers $a+bi$ in his second memoir on biquadratic residues, in order
+to give these residues their natural setting (Arts. 30 and 31, pp. 101–103 of {cite}`Gauss1832`). He
+determines the primes among them, proves that factorisation into primes is unique (Arts. 33, 34, and
+37, pp. 104–109 of {cite}`Gauss1832`), and remarks that greatest common divisors are found by an
+algorithm like that for the integers (Art. 46, pp. 117–118 of {cite}`Gauss1832`). In his proof the
+unique factorisation comes before the algorithm. An algorithm of Cornacchia finds integers $x$ and
+$y$ with $x^2+dy^2=p$ for a prime number $p$ and $0<d<p$, if there are any. It starts from a square
+root of $-d$ modulo $p$ and then uses only the Euclidean algorithm for ordinary integers; it is
+described by Cohen, who refers to other works for its proof (Section 1.5.2, pp. 34–35 of
 {cite}`Cohen1993`).
 
 Hardy and Wright prove that there are exactly five rings of integers of imaginary quadratic fields
-in which the norm is a Euclidean function, and give the complete list for the real quadratic
-fields with a proof of a part of it (Sections 14.7 to 14.9 of {cite}`HardyWright2008`). That the
-ring with $d=-19$ has no Euclidean function at all was proved by Motzkin in 1949 (p. 101 of
-{cite}`Rotman2015`). Rotman describes his method and proves the step that is used above
-(Proposition A-3.122, p. 102 of {cite}`Rotman2015`). The definition of a Euclidean domain and its
-first properties are in most introductions to algebra (Section III.3, pp. 139–141 of
-{cite}`Hungerford1980`); (Section 12.2, pp. 361–363 of {cite}`Artin2011`); (Section I.1, pp. 1–4,
-and Section VIII.4, pp. 391–393 of {cite}`Knapp2016a`).
+in which the norm is a Euclidean function (Theorem 246, Section 14.7 of {cite}`HardyWright2008`),
+and give the complete list for the real quadratic fields with a proof of a part of it (Theorems 247
+to 249, Sections 14.8 and 14.9 of {cite}`HardyWright2008`). That the ring with $d=-19$ has no
+Euclidean function at all was proved by Motzkin in 1949 (p. 101 of {cite}`Rotman2015`). Rotman
+describes his method and proves the step that is used above (Proposition A-3.122, p. 102 of
+{cite}`Rotman2015`). The definition of a Euclidean domain and its first properties are in most
+introductions to algebra (Section III.3, pp. 139–141 of {cite}`Hungerford1980`); (Section 12.2, pp.
+361–363 of {cite}`Artin2011`); (Section I.1, pp. 1–4, and Section VIII.4, pp. 391–393 of
+{cite}`Knapp2016a`).
 
 % formalisation-note
 
-The formalisation links to Mathlib on this page point to `Mathlib/Data/Int/GCD.lean` (by Sangwoo Jo, Guy Leroy, Johannes Hölzl, and Mario Carneiro), to `Defs.lean`, `Basic.lean`,
-`Int.lean`, and `Field.lean` in the directory `Mathlib/Algebra/EuclideanDomain` (by Louis Carlin and Mario Carneiro), to `Mathlib/Algebra/Polynomial/FieldDivision.lean` (by Chris
-Hughes, Johannes Hölzl, Kim Morrison, and Jens Wagemaker), `Mathlib/RingTheory/PrincipalIdealDomain.lean` (by Chris Hughes and Morenikeji Neri), `Mathlib/NumberTheory/Zsqrtd/Basic.lean` (by Mario Carneiro),
-`GaussianInt.lean` and `QuadraticReciprocity.lean` in the same directory (by Chris Hughes), `Mathlib/NumberTheory/SumTwoSquares.lean` (by Chris Hughes and Michael Stoll), and
-`Mathlib/NumberTheory/PythagoreanTriples.lean` (by Paul van Wamelen). In Mathlib a Euclidean domain is a commutative ring with a chosen quotient and remainder, and in place of a function with integral values there is a
-well-founded relation. The links to Tau Ceti (by the Tau Ceti contributors) point to `TauCeti/NumberTheory/BinaryQuadraticForm/EisensteinNorm.lean`, on the norm of the Eisenstein integers, to
-`TauCeti/NumberTheory/ClassNumberOne/SmallDiscriminant.lean`, on imaginary quadratic fields with class number one, and to
-`TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, on the ring $\mathbb{Z}[\sqrt{-5}\,]$.
+The formalisation links to Mathlib on this page point to `Mathlib/Data/Int/GCD.lean` (by Sangwoo Jo, Guy Leroy, Johannes Hölzl, and Mario Carneiro), to
+`Defs.lean`, `Basic.lean`, `Int.lean`, and `Field.lean` in the directory `Mathlib/Algebra/EuclideanDomain` (by Louis Carlin and Mario Carneiro), to
+`Mathlib/Algebra/Polynomial/FieldDivision.lean` (by Chris Hughes, Johannes Hölzl, Kim Morrison, and Jens Wagemaker),
+`Mathlib/RingTheory/PrincipalIdealDomain.lean` (by Chris Hughes and Morenikeji Neri), `Mathlib/Algebra/QuadraticAlgebra/Basic.lean` (by Antoine Chambert-Loir),
+`Mathlib/NumberTheory/Zsqrtd/Basic.lean` (by Mario Carneiro), `GaussianInt.lean` and `QuadraticReciprocity.lean` in the same directory (by Chris Hughes),
+`Mathlib/NumberTheory/Pell.lean` (by Michael Geißer and Michael Stoll), `Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean` and
+`Mathlib/NumberTheory/SumTwoSquares.lean` (by Chris Hughes and Michael Stoll), and `Mathlib/NumberTheory/PythagoreanTriples.lean` (by Paul van Wamelen). In
+Mathlib a Euclidean domain is a commutative ring with a chosen quotient and remainder, and in place of a function with integral values there is a well-founded
+relation. The links to Tau Ceti (by the Tau Ceti contributors) point to `TauCeti/NumberTheory/BinaryQuadraticForm/EisensteinNorm.lean`, on the norm of the
+Eisenstein integers, to `Discriminant.lean` (by Wentao Li) and `Units.lean` in the directory `TauCeti/Algebra/QuadraticAlgebra`, on units, and to
+`TauCeti/NumberTheory/ClassNumberOne/HeegnerNumbers.lean`, on imaginary quadratic fields with class number one. In the directory
+`TauCeti/NumberTheory/NumberField` they point to `Quadratic/ClassNumber.lean` and `ClassNumber/SmallDiscriminant.lean`, on rings of integers that are principal
+ideal domains, and to `WorkedExamples/Sqrt2/Units.lean` and `WorkedExamples/SqrtNegFive/ClassNumber.lean`, on the rings $\mathbb{Z}[\sqrt2\,]$ and
+$\mathbb{Z}[\sqrt{-5}\,]$.

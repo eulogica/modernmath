@@ -237,11 +237,14 @@ $\gamma_1\vee\dots\vee\gamma_m$ with $m\geq1$, where every $\gamma_j$ is a conju
 $\lambda_1\wedge\dots\wedge\lambda_r$ of literals with $r\geq1$. It is in \emph{conjunctive normal form} if it is
 $\delta_1\wedge\dots\wedge\delta_m$ with $m\geq1$, where every $\delta_j$ is a disjunction
 $\lambda_1\vee\dots\vee\lambda_r$ of literals with $r\geq1$.
+Compare Definition~\ref{def:boolean-formula}, where formulas without the sign $\to$ in finitely many variables are the
+input of algorithms.
 
 \begin{theorem}[Truth functions and normal forms]\label{thm:truth-functions-and-normal-forms}
 \uses{def:truth-assignment, prop:truth-tables}
 \earliest{\cite[Section~2, pp.~167--168]{Post1921} for (1), with a formula in $\neg$ and $\vee$ found by induction
   on the number of variables}
+\earliest{\cite[pp.~170--172]{Post1921} for the disjunctive normal form in (2), by derivations, and for (3)}
 \origin{\cite[Theorem~15B and Corollary~15C, pp.~47--49]{Enderton2001};
   \cite[Theorem~11, pp.~134--135]{Kleene1952}}
 Let $p_1,\dots,p_n$ be distinct variables, with $n\geq1$.
@@ -283,6 +286,7 @@ $(1,0)$ and $(0,1)$. The proof gives the two forms
 
 \begin{theorem}[Complete sets of connectives]\label{thm:complete-sets-of-connectives}
 \uses{def:truth-assignment}
+\earliest{\cite[\S~2, Theorem~1, p.~487]{Sheffer1913} for $\downarrow$ in (2), which replaces $\neg$ and $\vee$}
 \origin{\cite[Theorem~15D and the examples after it, pp.~49--52]{Enderton2001}}
 For formulas $\alpha$ and $\beta$ write $\alpha\mathbin{|}\beta$ for $\neg(\alpha\wedge\beta)$, ``not both'', and
 $\alpha\downarrow\beta$ for $\neg(\alpha\vee\beta)$, ``neither''.
@@ -492,6 +496,7 @@ the last step is an indirect proof, and without this rule the formula $p\vee\neg
 \uses{def:truth-assignment, def:classical-propositional-calculus}
 \origin{\cite[Theorem~3.1.4, p.~61]{Avigad2023}; \cite[Theorem~9 and Corollary~2, pp.~128--129]{Kleene1952}, for
   derivations from tautologies}
+\otherhypotheses{\cite[Section~3, p.~169]{Post1921} for derivations without hypotheses, from other axioms}
 Let $\Gamma$ be a set of formulas and let $\alpha$ be a formula. If $\Gamma\vdash\alpha$, then
 $\Gamma\models\alpha$. Hence every satisfiable set of formulas is consistent; in particular the empty set is
 consistent.
@@ -624,6 +629,8 @@ intuitionistic calculus and the formulas $\neg\neg\beta\to\beta$.
 \earliest{\cite[\S1, pp.~323--325]{Malcev1936}, for a set of formulas of any cardinality}
 \origin{\cite[Corollary~1.2.12 and Corollary~1.2.13, pp.~11--12]{ChangKeisler1990};
   \cite[Section~1.7, pp.~59--60]{Enderton2001}}
+\otherhypotheses{\cite[Satz~X, p.~358]{Goedel1930} for countably infinite sets, of formulas of the predicate calculus, in which
+  propositional variables may occur}
 Let $\Gamma$ be a set of formulas and let $\alpha$ be a formula.
 \begin{enumerate}
 \item $\Gamma$ is satisfiable if and only if every finite subset of $\Gamma$ is satisfiable.
@@ -708,10 +715,15 @@ with the connectives $\neg$ and $\vee$ of the \emph{Principia Mathematica} of Wh
 \cite[pp.~167--168]{Post1921} and that the formulas that can be derived from the axioms are those with a table of ones only
 \cite[pp.~169--171]{Post1921}, and he remarked that this gives a method for deciding whether a formula can be derived
 \cite[p.~171]{Post1921}. Kleene writes that these completeness results appeared first in Post's paper
-\cite[p.~135]{Kleene1952}. According to Zach, Hilbert and Bernays had obtained the completeness and the decidability of
-the propositional calculus by 1918, in lecture notes and manuscripts that were not published then \cite{Zach1999}. That
-one connective is enough was shown by Sheffer in 1913 \cite{Sheffer1913}, as Post notes \cite[p.~174]{Post1921}; the sign
-$\mathbin{|}$ is called the Sheffer stroke \cite[p.~51]{Enderton2001}.
+\cite[p.~135]{Kleene1952}. According to Zach, Hilbert treated the completeness of
+the propositional calculus in lectures of 1917--18, in the sense that no further formula can be added to the axioms without a
+contradiction. Bernays proved in his \emph{Habilitationsschrift} of 1918 that the derivable formulas are exactly the
+tautologies, and that one can decide whether a formula is derivable; only parts of this work were published later
+\cite[pp.~332 and~339--343]{Zach1999}. That one connective is enough was shown by Sheffer in 1913
+\cite[pp.~486--488]{Sheffer1913}, as Post notes \cite[p.~174]{Post1921}. Sheffer replaces $\neg$ and $\vee$ by ``neither $p$
+nor $q$'', and remarks that ``not $p$ or not $q$'' has the same property; his own sign $\mathbin{|}$ stands for the
+operation in a list of axioms, of which ``neither $p$ nor $q$'' is an example. Today $\mathbin{|}$ is written for ``not both'' and is called the
+Sheffer stroke \cite[p.~51]{Enderton2001}.
 
 The ten axiom schemes are those of Kleene, who writes the first two members of (C2) in the other order
 \cite[p.~82]{Kleene1952}. Kleene attributes the deduction theorem to Herbrand, who
@@ -725,17 +737,26 @@ hypotheses.
 The proof by maximal consistent sets is the one given by Chang and Keisler \cite[pp.~10--11]{ChangKeisler1990}, who call the
 first part of Lemma~\ref{lem:maximal-consistent-sets-of-formulas} the theorem of Lindenbaum. Mal'tsev proved the compactness
 theorem in 1936 for sets of formulas of any cardinality, by transfinite induction, and attributes the countable case to
-G\"odel \cite[pp.~323--325]{Malcev1936}, \cite{Goedel1930}. The name of the theorem comes from the compactness of the space of truth
+G\"odel \cite[pp.~323--325]{Malcev1936}, who proved it in 1930 for countably infinite systems of formulas of the predicate
+calculus \cite[Satz~X, p.~358]{Goedel1930}. The name of the theorem comes from the compactness of the space of truth
 assignments \cite[p.~24]{Enderton2001}, and Kunen sets the proof by Tychonoff's theorem as an exercise
 \cite[p.~108]{Kunen2009}. That every partial order extends to a total order was proved by Szpilrajn in 1930
 \cite{Szpilrajn1930}, as Chang and Keisler note \cite[p.~605]{ChangKeisler1990}.
 
 % formalisation-note
 
-A theory of propositional formulas was not found in Mathlib at this commit; formulas in conjunctive normal form and their truth assignments are defined in \nolinkurl{Mathlib/Tactic/Sat/FromLRAT.lean} (by Mario Carneiro), for a tactic that
-reads the certificates of satisfiability solvers. The other formalisation links to Mathlib on this page point to \nolinkurl{Mathlib/Data/Set/Basic.lean} and
-\nolinkurl{Mathlib/Order/BooleanAlgebra/Set.lean} (by Jeremy Avigad and Leonardo de Moura) for the laws of sets, to \nolinkurl{Mathlib/ModelTheory/Satisfiability.lean} (by Aaron Anderson) for the compactness theorem of first-order logic, and to
-\nolinkurl{Mathlib/Order/Extension/Linear.lean} (by Bhavik Mehta) for the extension of a partial order, which is proved there by Zorn's lemma. Tau Ceti (by the Tau Ceti contributors) has propositional formulas in
-\nolinkurl{TauCeti/Logic/Propositional/Formula.lean}, with the connectives $\neg$, $\wedge$, and $\vee$ and two constants, and the compactness theorem for sets of clauses in \nolinkurl{TauCeti/Logic/Propositional/Compactness.lean}, with the
-second of the two proofs given here. Normal forms of truth functions, complete sets of connectives, and the calculi of this page with their completeness theorem were not found in either library at these commits. Tau Ceti has a sequent calculus for
-first-order logic in the directory \nolinkurl{TauCeti/ModelTheory/SequentCalculus}, and for sets of clauses the resolution rule in \nolinkurl{TauCeti/Logic/Propositional/Resolution.lean}.
+A theory of propositional formulas was not found in Mathlib at this commit; formulas in conjunctive normal form and their truth assignments are defined in
+\nolinkurl{Mathlib/Tactic/Sat/FromLRAT.lean} (by Mario Carneiro), for a tactic that reads the certificates of satisfiability solvers. The other formalisation
+links to Mathlib on this page point to \nolinkurl{Mathlib/Data/Set/Basic.lean} and \nolinkurl{Mathlib/Order/BooleanAlgebra/Set.lean} (by Jeremy Avigad and
+Leonardo de Moura) and \nolinkurl{Mathlib/Order/BooleanAlgebra/Basic.lean} (by Johannes H\"olzl and Bryan Gin-ge Chen) for the laws of sets, and to
+\nolinkurl{Mathlib/Order/Extension/Linear.lean} (by Bhavik Mehta) for the extension of a partial order, which is proved there by Zorn's lemma. In the directory
+\nolinkurl{Mathlib/ModelTheory} (by Aaron Anderson) they point to the corresponding facts for first-order logic: to \nolinkurl{Satisfiability.lean} for the
+compactness theorem and for maximal theories, to \nolinkurl{Types.lean} for the extension to a maximal theory, to \nolinkurl{Equivalence.lean} for equivalent
+formulas, and to \nolinkurl{Complexity.lean} for an induction on the formulas without quantifiers that uses only $\neg$ and one of $\wedge$ and $\vee$. Tau Ceti
+(by the Tau Ceti contributors) has propositional formulas in \nolinkurl{TauCeti/Logic/Propositional/Formula.lean}, with the connectives $\neg$, $\wedge$, and
+$\vee$ and two constants, sets of clauses and their consequences in \nolinkurl{TauCeti/Logic/Propositional/Clause.lean}, and the compactness theorem for sets of
+clauses in \nolinkurl{TauCeti/Logic/Propositional/Compactness.lean}, with the second of the two proofs given here. Normal forms of truth functions, the theorem
+on complete sets of connectives, and the calculi of this page with their completeness theorem were not found in either library at these commits. Tau Ceti has a
+sequent calculus for first-order logic and its soundness in the directory \nolinkurl{TauCeti/ModelTheory/SequentCalculus}, and for sets of clauses the
+resolution rule in \nolinkurl{TauCeti/Logic/Propositional/Resolution.lean}. Its files \nolinkurl{Equivalence.lean} and \nolinkurl{Tautology.lean} in the
+directory \nolinkurl{TauCeti/ModelTheory} treat equivalent first-order formulas and first-order formulas that are tautologies.
