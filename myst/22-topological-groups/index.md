@@ -30,7 +30,7 @@ keep it.
   rings, discrete subgroups, and infinite-dimensional Lie groups.
 * [22Fxx Noncompact transformation groups](https://modernmath.com/msc/22Fxx/): properly
   discontinuous actions, and the homeomorphism group of the pseudo-arc with its topological
-  generators and the stabilisers of points.
+  generators, the stabilisers of points, and their normal subgroups.
 
 The area [Group theory and generalizations](#sec-about-group-theory) treats
 [automorphism groups of countable structures](#sec-automorphism-groups) and

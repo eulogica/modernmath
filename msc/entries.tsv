@@ -58,6 +58,7 @@ stem	primary	secondary	note
 03-mathematical-logic/24-turbulence-classification	03E15	54H15 54H11	
 03-mathematical-logic/25-polish-metric-spaces	03E15	54E50 54E45	
 03-mathematical-logic/26-homeomorphisms	03E15	37E05 37E30	
+03-mathematical-logic/95-closed-groups-of-homeomorphisms-of-the-interval	03E15	22F50 54F15	closed groups of homeomorphisms of the interval (22F50) and of the pseudo-arc (54F15)
 03-mathematical-logic/27-unitary-representations	03E15	22D10 20E05	
 03-mathematical-logic/28-benchmarks	03E15		
 03-mathematical-logic/29-polish-subgroups	03E15	22A05 54H05	
@@ -571,6 +572,9 @@ stem	primary	secondary	note
 22-topological-groups/34-homeomorphism-group-of-the-pseudo-arc	22F50	54F15 57S05	the group of homeomorphisms of the pseudo-arc (22F50, 54F15); stable homeomorphisms (57S05)
 22-topological-groups/35-generators-of-the-homeomorphism-group-of-the-pseudo-arc	22F50	22A05 54F15	dense subgroups of the homeomorphism group of the pseudo-arc (22F50, 54F15); topological rank (22A05)
 22-topological-groups/36-point-stabilisers-of-the-pseudo-arc	22F50	54F15 57S05	the stabiliser of a point of the pseudo-arc and its action on subcontinua (22F50, 54F15); stable homeomorphisms (57S05)
+22-topological-groups/37-normal-subgroups-of-point-stabilisers-of-the-pseudo-arc	22F50	54F15 20E07	the stabiliser of a point of the pseudo-arc (22F50, 54F15); lattices of normal subgroups (20E07)
+22-topological-groups/38-germs-of-homeomorphisms-of-the-pseudo-arc	22F50	03E15 54F15	germs of homeomorphisms of the pseudo-arc (22F50, 54F15); the Borel complexity of their equality (03E15)
+22-topological-groups/39-reconstruction-of-the-pseudo-arc-from-point-stabilisers	22F50	54F15 20E36	isomorphisms between groups of homeomorphisms of the pseudo-arc (22F50, 54F15, 20E36)
 26-real-functions/01-topology-of-the-line	26A03	54F65 54D35 12J99 22B05	subspaces of the line (54F65); the one-point compactification of the rational numbers (54D35); closed subfields of the complex numbers (12J99); subgroups of the line (22B05)
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
 26-real-functions/03-derivatives-one-variable	26A24	26A06 26A48 26A09	one-variable calculus (26A06); monotone functions (26A48); the exponential function, the logarithm, and powers (26A09)
