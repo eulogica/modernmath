@@ -254,7 +254,7 @@ functions in the equations.
 :::{prf:corollary} Lagrange multipliers in $\mathbb{R}^n$
 :label: cor-lagrange-multipliers-on-a-level-set
 
-Let $1\le m<n$, let $f,g_1,\dots,g_m\colon U\to\mathbb{R}$ be functions of class $C^1$, and let $M=\{x\in U:g_1(x)=\dots=g_m(x)=0\}$. Let $a\in M$ be a point at which the gradients $\nabla g_1(a),\dots,\nabla g_m(a)$ are linearly independent.
+Let $1\le m<n$, and let $f$ and $g_1,\dots,g_m$ be functions of class $C^1$ from $U$ to $\mathbb{R}$. Let $M$ be the set of the points $x\in U$ with $g_1(x)=\dots=g_m(x)=0$, and let $a\in M$ be a point at which the gradients $\nabla g_1(a),\dots,\nabla g_m(a)$ are linearly independent.
 If the restriction of $f$ to $M$ has a local extremum at $a$, then there are numbers $\lambda_1,\dots,\lambda_m\in\mathbb{R}$ with
 
 $$

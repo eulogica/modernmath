@@ -430,7 +430,7 @@ Apostol (Chapter 9 of {cite}`Apostol1974`), Abbott (Chapter 6 of {cite}`Abbott20
 
 % formalisation-note
 
-In Mathlib, uniform convergence is defined in `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, and the continuity of uniform limits is in `UniformApproximation.lean` of the same directory (both by Sébastien Gouëzel).
+The definition of uniform convergence in Mathlib is in `Mathlib/Topology/UniformSpace/UniformConvergence.lean`. The continuity of uniform limits is in the same directory, in the file `UniformApproximation.lean` (both by Sébastien Gouëzel).
 The Weierstrass test and the continuity of sums are in `Mathlib/Analysis/Normed/Group/FunctionSeries.lean`, and the derivatives of sums in `Mathlib/Analysis/Calculus/SmoothSeries.lean` (both by Sébastien Gouëzel). The
 derivative of a limit is in `Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean` (by Kevin H. Wilson), for functions on open sets, and the integral of a limit in
 `Mathlib/MeasureTheory/Integral/DominatedConvergence.lean` (by Zhouhang Zhou, Yury Kudryashov, Patrick Massot, and Louis (Yiyang) Liu). Abel's theorem is in `Mathlib/Analysis/Complex/AbelLimit.lean` (by Jeremy Tan), as a
