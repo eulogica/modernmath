@@ -188,3 +188,99 @@ thm:peano-existence:
       the Euler polygons converge uniformly to a solution. The theorem for a continuous right-hand
       side was not found in Mathlib or Tau Ceti at these commits.
     checked: 2027-01-02
+
+# 07-runge-kutta-methods
+def:runge-kutta-method:
+  - decl: [TauCeti.ButcherTableau, TauCeti.ButcherTableau.IsExplicit, TauCeti.ButcherTableau.IsStage, TauCeti.ButcherTableau.increment]
+    source: tauceti
+    match: definition
+    note: >-
+      The stages of the declaration are the slopes f(t + cᵢh, Xᵢ) and not the points Xᵢ. The
+      increment function is defined with the unique family of stages, and with 0 if there is none.
+    checked: 2027-01-02
+
+prop:runge-kutta-stages:
+  - decl: [TauCeti.ButcherTableau.existsUnique_isStage_of_isExplicit, TauCeti.ButcherTableau.lipschitzWith_increment_of_isExplicit]
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2), for explicit methods, with a smaller Lipschitz constant. Implicit methods are
+      not covered.
+    checked: 2027-01-02
+  - decl: [TauCeti.ButcherTableau.increment_zero_right, TauCeti.ButcherTableau.continuous_increment_of_isExplicit, TauCeti.ButcherTableau.forall_increment_zero_right_eq_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      This is a part of (3): the value of the increment function for h = 0, its continuity for
+      explicit methods, and the condition that the sum of the bᵢ is 1, for all points instead of
+      one solution.
+    checked: 2027-01-02
+
+def:order-of-a-runge-kutta-method:
+  - decl: TauCeti.ButcherTableau.HasLocalOrder
+    source: tauceti
+    match: definition
+    note: >-
+      The declaration considers fields on ℝᵈ that are defined everywhere, steps of both signs, and
+      every family of stages that is continuous at h = 0.
+    checked: 2027-01-02
+
+prop:bounds-for-the-order-of-runge-kutta-methods:
+  - decl: TauCeti.ButcherTableau.hasLocalOrder_one_iff
+    source: tauceti
+    match: related
+    note: >-
+      The order is at least 1 if and only if the sum of the bᵢ is 1. The bounds 2s and s for the
+      order were not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:reduction-to-autonomous-equations:
+  - decl: TauCeti.ButcherTableau.hasLocalOrder_iff_hasAutonomousOrder
+    source: tauceti
+    match: partial
+    note: This is (2), for fields on ℝᵈ that are defined everywhere.
+    checked: 2027-01-02
+
+def:rooted-trees-and-elementary-weights:
+  - decl: [TauCeti.ButcherTree, TauCeti.OrderedTree.order, TauCeti.OrderedTree.density, TauCeti.OrderedTree.symmetry, TauCeti.OrderedTree.stageWeight, TauCeti.ButcherTree.weight]
+    source: tauceti
+    match: definition
+    note: >-
+      Rooted trees are classes of ordered trees, and the numbers are defined for ordered trees
+      with the same recursions.
+    checked: 2027-01-02
+
+thm:convergence-of-runge-kutta-methods:
+  - decl: TauCeti.ButcherTableau.norm_sub_oneStepSeq_increment_le_of_isExplicit
+    source: tauceti
+    match: partial
+    note: >-
+      The error bound for explicit methods and a right-hand side that is Lipschitz in the state
+      with one constant. The bound for the local truncation errors is a hypothesis. Implicit
+      methods, and right-hand sides of class Cᵖ on an open set, are not covered.
+    checked: 2027-01-02
+
+prop:explicit-methods-with-two-stages:
+  - decl: TauCeti.ButcherTableau.heun
+    source: tauceti
+    match: partial
+    note: The declaration is Heun's method in (2). Its order is not part of the declaration.
+    checked: 2027-01-02
+
+thm:simplifying-assumptions:
+  - decl: [TauCeti.ButcherTableau.SimplifyingB, TauCeti.ButcherTableau.SimplifyingC]
+    source: tauceti
+    match: related
+    note: >-
+      The declarations define the conditions B and C. The condition D and the theorem were not
+      found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:collocation-methods:
+  - decl: [TauCeti.collocationTableau, TauCeti.simplifyingB_collocationTableau, TauCeti.simplifyingC_collocationTableau, TauCeti.ButcherTableau.eq_collocationTableau_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The definition of the collocation method, and (2). The collocation polynomial in (1) and the
+      order in (3) are not part of these declarations.
+    checked: 2027-01-02

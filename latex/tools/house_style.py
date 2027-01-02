@@ -107,6 +107,8 @@ NAMED = {
     "Euler method": "the same, in the implicit Euler method",
     "Runge--Kutta method": "the name of a class of methods for differential equations",
     "Runge–Kutta method": "the same, in the MyST version",
+    "Gauss method": "the name of an implicit Runge--Kutta method for each number of stages",
+    "Gauss, Radau, and Lobatto": "the names of three classes of Runge--Kutta methods",
     "right Ore": "a domain is right Ore",
     "is McDuff": "a factor is McDuff",
     "is Eisenstein": "a polynomial is Eisenstein at a prime number",
