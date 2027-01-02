@@ -116,7 +116,7 @@ TOPIC = {
     "18Exx": "math.CT", "18Fxx": "math.CT", "18Gxx": "math.CT", "18Mxx": "math.CT",
     "18Nxx": "math.CT",
     "19Axx": "math.KT",
-    "20Bxx": "math.GR", "20Cxx": "math.RT", "20Dxx": "math.GR", "20Exx": "math.GR", "20Fxx": "math.GR",
+    "20Axx": "math.GR", "20Bxx": "math.GR", "20Cxx": "math.RT", "20Dxx": "math.GR", "20Exx": "math.GR", "20Fxx": "math.GR",
     "20Gxx": "math.GR", "20Hxx": "math.GR",
     "20Jxx": "math.GR", "20Kxx": "math.GR",
     "22Axx": "math.GR", "22Bxx": "math.GR", "22Dxx": "math.GR", "22Fxx": "math.GR",
@@ -169,9 +169,11 @@ TOPIC = {
 # entry's roadmap. Tau Ceti's ids are unique over all its roadmaps (roadmap_ids.py), so
 # the entry keeps its name, and the sub-area takes one that says what MSC2020 puts under
 # it and that TauCetiRoadmap does not use. TopologicalFieldTheory would read as a
-# topological quantum field theory.
+# topological quantum field theory. The title of 20Axx and the first part of the title of
+# 81Pxx are both Foundations.
 NAME = {"12Jxx": "TopologicalFieldsAndValuations", "13Exx": "ChainConditionsInCommutativeRings",
         "16Txx": "HopfAlgebrasAndQuantumGroups",
+        "20Axx": "FoundationsOfGroupTheory",
         "30Fxx": "RiemannSurfaceTheory",
         "46Fxx": "DistributionsAndGeneralizedFunctions",
         "60Jxx": "MarkovChainsAndMarkovProcesses"}

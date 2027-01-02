@@ -157,8 +157,8 @@
   title: Set theory
   topics: ordinals, forcing, and descriptive set theory
   description: >-
-    An introduction to set theory: ordinals, cardinals, the axioms of Zermelo and Fraenkel,
-    forcing, and descriptive set theory, and where to start reading.
+    An introduction to set theory: relations, ordinals, cardinals, the axioms of Zermelo and
+    Fraenkel, forcing, and descriptive set theory.
   about:
     - >-
       In set theory every well-ordered set is isomorphic to exactly one
@@ -177,6 +177,11 @@
       [Descriptive set theory](03E15), which studies the definable subsets of Polish spaces and
       compares classification problems by Borel reducibility, has a guide of its own.
   start:
+    - heading: Maps and relations
+      entries:
+        - entry: 03-mathematical-logic/97-equivalence-relations-and-orders
+          text: Maps, equivalence relations, and orders
+          about: Quotient sets, partially ordered sets, induction, and recursion, with examples.
     - heading: Ordinals and cardinals
       entries:
         - entry: 03-mathematical-logic/52-ordinals

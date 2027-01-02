@@ -22,6 +22,7 @@ stem	primary	secondary	note
 03-mathematical-logic/48-enumerable-sets-reducibility	03D25	03D30	
 03-mathematical-logic/49-turing-degrees	03D28	03D30	
 03-mathematical-logic/50-diophantine-sets	03D35	11U05 11D09	
+03-mathematical-logic/97-equivalence-relations-and-orders	03E20	06A05 06A06	
 03-mathematical-logic/51-well-founded-relations	03E20	06A07 68Q42	
 03-mathematical-logic/52-ordinals	03E10	06A05	
 03-mathematical-logic/53-cardinals	03E10		
@@ -511,6 +512,9 @@ stem	primary	secondary	note
 20-group-theory/48-images-in-virtually-abelian-groups	20F10	20E07 20F19	subgroups (20E07); virtually abelian groups (20F19)
 20-group-theory/49-undecidable-constraints-on-epimorphisms	20F10	03D40 11U05	undecidable problems (03D40); Diophantine equations (11U05)
 20-group-theory/51-complexity-of-epimorphisms	20F10	68Q17 20C10	complete problems (68Q17); integral representations (20C10)
+20-group-theory/52-subgroups-and-quotient-groups	20A05		subgroups, cosets, quotient groups, the isomorphism theorems
+20-group-theory/53-cyclic-groups	20K01	20A05	orders of elements, subgroups and automorphisms of cyclic groups
+20-group-theory/54-permutations-and-cycle-types	20B30	05A05	cycle types and conjugacy classes; permutations (05A05)
 20-group-theory/14-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
 20-group-theory/15-generators-and-relations	20F05	20E07 20F24	Schreier's lemma, finite presentability, groups with finitely many commutators
 20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
