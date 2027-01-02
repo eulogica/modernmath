@@ -7152,6 +7152,14 @@
    "start": 128,
    "kind": "lemma"
   },
+  "BoundedVariationOn.setIntegral_Icc_leftLim_vectorMeasure_eq_sub": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.IntegrationByParts",
+   "line": 205,
+   "end": 211,
+   "start": 203,
+   "kind": "theorem"
+  },
   "BoundedVariationOn.setIntegral_Ioc_leftLim_vectorMeasure_eq_sub": {
    "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
    "module": "Mathlib.MeasureTheory.VectorMeasure.IntegrationByParts",
@@ -123403,6 +123411,14 @@
    "start": 54,
    "kind": "structure"
   },
+  "ProbabilityTheory.IsLocalizingSequence": {
+   "file": "Mathlib/Probability/Process/LocalProperty.lean",
+   "module": "Mathlib.Probability.Process.LocalProperty",
+   "line": 64,
+   "end": 67,
+   "start": 62,
+   "kind": "structure"
+  },
   "ProbabilityTheory.IsMarkovKernel": {
    "file": "Mathlib/Probability/Kernel/Defs.lean",
    "module": "Mathlib.Probability.Kernel.Defs",
@@ -124113,6 +124129,14 @@
    "end": 66,
    "start": 62,
    "kind": "theorem"
+  },
+  "ProbabilityTheory.Locally": {
+   "file": "Mathlib/Probability/Process/LocalProperty.lean",
+   "module": "Mathlib.Probability.Process.LocalProperty",
+   "line": 93,
+   "end": 97,
+   "start": 90,
+   "kind": "def"
   },
   "ProbabilityTheory.absolutelyContinuous_posterior_iff": {
    "file": "Mathlib/Probability/Kernel/Posterior.lean",

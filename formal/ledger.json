@@ -12927,6 +12927,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BoundedVariationOn.setIntegral_Icc_leftLim_vectorMeasure_eq_sub",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "thm:integration-by-parts-for-riemann-stieltjes-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BoundedVariationOn.setIntegral_Ioc_leftLim_vectorMeasure_eq_sub",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
@@ -200372,6 +200385,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.IsLocalizingSequence",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/LocalProperty.lean",
+  "kind": "structure",
+  "line": 64,
+  "labels": [
+   "def:local-martingale"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.IsMarkovKernel",
   "source": "mathlib",
   "file": "Mathlib/Probability/Kernel/Defs.lean",
@@ -201514,6 +201540,19 @@
   "line": 62,
   "labels": [
    "prop:kernels-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Locally",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/LocalProperty.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "def:local-martingale"
   ],
   "sha256": null,
   "group": 2,
@@ -293010,6 +293049,85 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "BoundedVariationOn.continuousOn_Icc_primitive_Ioc_vectorMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:indefinite-riemann-stieltjes-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BoundedVariationOn.setIntegral_Ioc_vectorMeasureIcc_eq_sub",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/VectorMeasure/StieltjesProduct.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:integration-by-parts-for-riemann-stieltjes-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BoundedVariationOn.setIntegral_deriv_comp_vectorMeasureIcc",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/VectorMeasure/StieltjesChainRule.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "thm:chain-rule-for-continuous-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BoundedVariationOn.sum_dist_mul_dist_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/QuadraticSums/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:sums-of-products-of-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BoundedVariationOn.tendstoUniformlyOn_sum_tagged_min_sub",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/VectorMeasure/UniformSums.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "prop:indefinite-riemann-stieltjes-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BoundedVariationOn.tendsto_sum_tagged_sub",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/VectorMeasure/RiemannSums.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "thm:existence-of-the-riemann-stieltjes-integral",
+   "thm:riemann-stieltjes-and-lebesgue-stieltjes-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Bundle.ContMDiffRiemannianMetric.descend",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Pullback/Descent.lean",
@@ -324590,6 +324708,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.IsStronglyProgressive.exists_locallyBrownianIntegrable_ae_prod",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Progressive.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "lem:approximation-by-simple-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.IsStronglyProgressive.locally_locally_martingale_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Local/Stability.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:rules-for-local-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.IsStronglyProgressive.locally_martingale_stoppedProcess",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Local/Stability.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:rules-for-local-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.LocallyIntegrable.continuous_propagator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Propagator.lean",
@@ -324982,6 +325139,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Martingale.ae_eq_of_boundedVariationOn_of_bound",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/FiniteVariation.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "thm:continuous-local-martingales-of-finite-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Martingale.ae_terminal_pos_imp_exists_pos_forall_le",
   "source": "tauceti",
   "file": "TauCeti/Probability/Martingale/Positivity.lean",
@@ -325021,6 +325191,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Martingale.indist_initial_of_boundedVariationOn_of_bound",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/FiniteVariation.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:continuous-local-martingales-of-finite-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Martingale.integral_sq_sum_mul_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/QuadraticSums.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "lem:sums-of-squares-of-bounded-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Martingale.integral_sq_sum_sq_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/QuadraticSums.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "lem:sums-of-squares-of-bounded-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Martingale.integral_stoppedProcess_eq_of_ae_isRightContinuous",
   "source": "tauceti",
   "file": "TauCeti/Probability/Martingale/ContinuousStopping.lean",
@@ -325028,6 +325237,32 @@
   "line": 197,
   "labels": [
    "prop:martingales-and-bounded-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Martingale.integral_sum_sq_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/QuadraticSums.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "lem:sums-of-squares-of-bounded-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Martingale.isClassDL_of_ae_isRightContinuous",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/ClassD.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:local-martingales-and-uniform-integrability"
   ],
   "sha256": null,
   "group": 2,
@@ -326382,6 +326617,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.StronglyAdapted.martingale_of_locally_martingale_of_bounded",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Local/Dominated.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:dominated-local-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.StronglyAdapted.martingale_of_locally_martingale_of_dominated",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Local/Dominated.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:dominated-local-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.StronglyAdapted.martingale_of_uniformIntegrable_stoppedProcess",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Local/UniformIntegrable.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:local-martingales-and-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.StronglyAdapted.supermartingale_of_locally_martingale_of_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Local/Nonnegative.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:nonnegative-local-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.StronglyMeasurable.apply_of_forall_of_continuousAt",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/Caratheodory.lean",
@@ -326389,6 +326676,19 @@
   "line": 54,
   "labels": [
    "prop:superposition-measurable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.StronglyMeasurable.locally_martingale_sub_initialValue_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Local/Centering.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "def:local-martingale"
   ],
   "sha256": null,
   "group": 2,
@@ -326441,6 +326741,19 @@
   "line": 351,
   "labels": [
    "prop:superposition-measurable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.norm_sum_sub_setIntegral_Ioc_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/VectorMeasure/RiemannSums.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "thm:existence-of-the-riemann-stieltjes-integral"
   ],
   "sha256": null,
   "group": 2,
@@ -326586,6 +326899,20 @@
   "line": 404,
   "labels": [
    "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.exists_continuous_martingale_of_cauchySeq_Lp",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/ContinuousLimit.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:limits-of-continuous-local-martingales",
+   "thm:hilbert-space-of-continuous-martingales"
   ],
   "sha256": null,
   "group": 2,
@@ -331818,7 +332145,8 @@
   "kind": "theorem",
   "line": 49,
   "labels": [
-   "ex:exit-of-brownian-motion-from-an-interval"
+   "ex:exit-of-brownian-motion-from-an-interval",
+   "prop:exit-of-brownian-motion-from-a-ball"
   ],
   "sha256": null,
   "group": 2,
@@ -331845,6 +332173,45 @@
   "line": 351,
   "labels": [
    "ex:exit-of-brownian-motion-from-an-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.IsBrownianReal.integral_hittingAfter_compl_Ioo_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/IntervalExit.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:exit-of-brownian-motion-from-a-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.IsBrownianReal.inv",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/TimeInversion.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:invariance-of-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.IsBrownianReal.isRightContinuous_nullAugment_natural",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/RightContinuity.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:augmented-brownian-filtration"
   ],
   "sha256": null,
   "group": 2,
@@ -331883,7 +332250,99 @@
   "kind": "theorem",
   "line": 57,
   "labels": [
-   "cor:blumenthal-zero-one-law"
+   "cor:blumenthal-zero-one-law",
+   "thm:augmented-brownian-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.covariance_wienerIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Wiener.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "thm:ito-integral-of-deterministic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.hasLaw_wienerIntegral_toLp",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Wiener.lean",
+  "kind": "theorem",
+  "line": 393,
+  "labels": [
+   "thm:ito-integral-of-deterministic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.hasLaw_wienerIntegral_toLp_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Wiener.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "thm:ito-integral-of-deterministic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.isGaussianProcess_wienerIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Wiener.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "thm:ito-integral-of-deterministic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.tendstoInMeasure_quadraticSum",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/QuadraticVariation/Basic.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "ex:covariation-of-brownian-motions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.wienerIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Wiener.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "thm:ito-integral-of-deterministic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.wienerIntegral_ae_eq_mul_sub_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/ByParts.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:ito-integral-of-deterministic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -331936,6 +332395,45 @@
   "line": 27,
   "labels": [
    "prop:entropy-under-a-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.Locally.exists_isLocalizingSequence_bounded_martingale",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Local/Bounded.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:reduction-to-bounded-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.Locally.martingale_add_initial",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Local/Centering.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:rules-for-local-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.Locally.martingale_smul_initial",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Local/InitialMultiplier.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:rules-for-local-martingales"
   ],
   "sha256": null,
   "group": 2,
@@ -341344,6 +341842,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.BrownianIntegrable",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Integrable.lean",
+  "kind": "structure",
+  "line": 67,
+  "labels": [
+   "def:integrands-of-the-ito-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BrownianIntegrable.exists_isItoIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Isometry.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "thm:ito-integral-of-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Bundle.range_mfderiv_zeroSection",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/VectorBundle/ZeroSection.lean",
@@ -345969,6 +346493,32 @@
   "labels": [
    "prop:total-space-smooth-vector-bundle",
    "thm:tangent-bundle-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Finance.simpleGains",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Finance/SimpleStrategy/Basic.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "def:integrands-of-the-ito-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Finance.simpleHolding",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Finance/SimpleStrategy/Basic.lean",
+  "kind": "def",
+  "line": 112,
+  "labels": [
+   "def:integrands-of-the-ito-integral"
   ],
   "sha256": null,
   "group": 2,
@@ -356421,6 +356971,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsClassD",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/ClassD.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "def:processes-of-class-d"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsClassDL",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/ClassD.lean",
+  "kind": "def",
+  "line": 148,
+  "labels": [
+   "def:processes-of-class-d"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsClosedHakenSurfaceEmbedding",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Haken.lean",
@@ -361318,6 +361894,32 @@
   "line": 69,
   "labels": [
    "prop:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LocallyBrownianIntegrable",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Integrable.lean",
+  "kind": "structure",
+  "line": 77,
+  "labels": [
+   "def:integrands-of-the-ito-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LocallyBrownianIntegrable.exists_isItoIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Local.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:ito-integral-of-locally-square-integrable-processes"
   ],
   "sha256": null,
   "group": 2,
@@ -369947,6 +370549,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.IsBrownian.isBrownianReal_inner_of_norm_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Vector/InnerProduct.lean",
+  "kind": "theorem",
+  "line": 415,
+  "labels": [
+   "prop:invariance-of-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsBrownianVector",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Vector/Basic.lean",
+  "kind": "structure",
+  "line": 60,
+  "labels": [
+   "def:brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsBrownianVector.mulVec_of_mul_transpose_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Vector/Basic.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "prop:invariance-of-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsBrownianVector.smul",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Vector/Basic.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:invariance-of-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.IsFilteredPoissonProcess",
   "source": "tauceti",
   "file": "TauCeti/Probability/Process/Poisson/Filtered.lean",
@@ -370111,6 +370765,436 @@
   "line": 308,
   "labels": [
    "thm:strong-markov-property-of-poisson-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Filtered.lean",
+  "kind": "structure",
+  "line": 72,
+  "labels": [
+   "def:brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.ae_eq_wienerIntegral_of_isItoIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Deterministic.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:ito-integral-of-deterministic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.ae_l2Integral_eq_of_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Locality.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:rules-for-the-ito-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.condExp_sq_sum_mul_sub_min",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/ConditionalIsometry.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:integrals-of-simple-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.exists_isItoIntegral_of_isStronglyProgressive",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Local.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "thm:ito-integral-of-locally-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.exists_simpleHoldingApprox",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Simple.lean",
+  "kind": "theorem",
+  "line": 289,
+  "labels": [
+   "lem:approximation-by-simple-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.indep_shift_rightCont",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/UsualFiltration.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:markov-property-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.indep_stoppedValue_shift_rightCont",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/StrongMarkov.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "thm:strong-markov-property-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.indep_wienerIntegral_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Wiener.lean",
+  "kind": "theorem",
+  "line": 501,
+  "labels": [
+   "thm:ito-integral-of-deterministic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.integral_sq_sum_mul_sub_min",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Elementary.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:integrals-of-simple-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.isBrownianReal_stoppedValue_shift_rightCont",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/StrongMarkov.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "thm:strong-markov-property-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.l2Integral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/L2.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "thm:ito-integral-of-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.martingale",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Martingale.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:martingales-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.martingale_exponentialMartingale",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/ExponentialMartingale.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:martingales-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.martingale_sq_simpleGains_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Square.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:integrals-of-simple-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.martingale_sq_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Martingale.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:martingales-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.rightCont",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/UsualFiltration.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "thm:markov-property-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.rightCont_nullAugment",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/UsualFiltration.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:markov-property-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsFilteredPreBrownianReal.shift",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Filtered.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:markov-property-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.add",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Basic.lean",
+  "kind": "theorem",
+  "line": 533,
+  "labels": [
+   "thm:ito-integral-of-locally-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.condExp_sub_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/L2.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:ito-integral-of-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.integral_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Isometry.lean",
+  "kind": "theorem",
+  "line": 296,
+  "labels": [
+   "thm:ito-integral-of-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.integral_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Isometry.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:ito-integral-of-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.ito_formula",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Formula.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "ex:sums-for-the-integral-of-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.locally_martingale_sq_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Local.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:ito-integral-of-locally-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.martingale",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Isometry.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "thm:ito-integral-of-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.martingale_sq_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/L2.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:ito-integral-of-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.mul_sub_min",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Substitution.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:rules-for-the-ito-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.of_stoppedProcess",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Stopping.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "thm:ito-integral-of-locally-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.smul",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Basic.lean",
+  "kind": "theorem",
+  "line": 523,
+  "labels": [
+   "thm:ito-integral-of-locally-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.stoppedProcess",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Stopping.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:rules-for-the-ito-integral",
+   "thm:ito-integral-of-locally-square-integrable-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.tendstoInMeasure_simpleGains",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Basic.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:limits-of-ito-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsItoIntegral.tendstoInMeasure_sum_mul_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/RiemannSum.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:limits-of-ito-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -370361,6 +371445,59 @@
   "line": 259,
   "labels": [
    "thm:images-of-poisson-random-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsPreBrownian.tendstoInMeasure_covariationSum_inner",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/QuadraticVariation/Directional.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "ex:covariation-of-brownian-motions",
+   "prop:martingales-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsPreBrownianVector.hasLaw_toLp_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Vector/Basic.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "prop:coordinates-of-a-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsPreBrownianVector.indepFun_shift",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Vector/Basic.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "thm:markov-property-of-brownian-motion-in-several-dimensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.IsPreBrownianVector.indepFun_sub_past",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Vector/Basic.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "prop:coordinates-of-a-brownian-motion"
   ],
   "sha256": null,
   "group": 2,
@@ -370662,6 +371799,32 @@
   "line": 196,
   "labels": [
    "prop:martingales-of-compound-poisson-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.covariationSum",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Process/QuadraticVariation.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "def:sums-of-products-of-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.covariationSum_eq_quadraticSum_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Process/QuadraticVariation.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "def:covariation"
   ],
   "sha256": null,
   "group": 2,
@@ -371073,6 +372236,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.isBrownianVector_pi",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Vector/Basic.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "prop:coordinates-of-a-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.isClosed_fixedSpace",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/FixedSpace.lean",
@@ -371106,6 +372282,19 @@
   "line": 89,
   "labels": [
    "thm:poisson-process-from-waiting-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.isItoIntegral_unique",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Integral/Ito/Basic.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:ito-integral-of-square-integrable-processes"
   ],
   "sha256": null,
   "group": 2,
@@ -371252,6 +372441,19 @@
   "labels": [
    "thm:existence-of-poisson-random-measures",
    "thm:superposition-of-poisson-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.isPreBrownianVector_iff_isGaussianProcess",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/BrownianMotion/Vector/Basic.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:coordinates-of-a-brownian-motion"
   ],
   "sha256": null,
   "group": 2,
@@ -371664,6 +372866,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.quadraticSum",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Process/QuadraticVariation.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:sums-of-products-of-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.ruinProb",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ruin/Basic.lean",
@@ -371723,6 +372938,33 @@
   "line": 369,
   "labels": [
    "thm:limit-theorems-for-poisson-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.tendstoInMeasure_covariationSum",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Process/QuadraticVariation.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "def:covariation",
+   "thm:covariation-as-limit-of-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.tendstoInMeasure_quadraticSum_add",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Process/QuadraticVariation.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:covariation-as-limit-of-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -399461,6 +400703,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isClassD_of_ae_eq_condExp",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/ClassD.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:local-martingales-and-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isClosed_aestabilizer",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/AEStabilizer.lean",
@@ -417430,6 +418685,32 @@
   "line": 200,
   "labels": [
    "ex:schauder-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UniformContinuousOn.tendsto_sum_dist_mul_dist_of_boundedVariationOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/QuadraticSums/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:sums-of-products-of-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UniformContinuousOn.tendsto_sum_sub_mul_sub_of_boundedVariationOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/QuadraticSums/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:sums-of-products-of-increments"
   ],
   "sha256": null,
   "group": 2,
