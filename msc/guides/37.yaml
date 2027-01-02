@@ -186,7 +186,12 @@
       and then the group is [extremely amenable](37-dynamical-systems/06-extreme-amenability).
       By the [Kechris–Pestov–Todorcevic correspondence](37-dynamical-systems/11-kpt), the
       automorphism group of a countable homogeneous structure is extremely amenable exactly
-      when its finite substructures have the Ramsey property.
+      when its finite substructures have the Ramsey property. The homeomorphism group of the
+      pseudo-arc has the
+      [pseudo-arc itself](37-dynamical-systems/156-universal-minimal-flow-and-the-pseudo-arc)
+      as its universal minimal flow. The pseudo-arc is also the
+      [inverse limit](37-dynamical-systems/157-interval-maps-with-pseudo-arc-inverse-limits)
+      of maps of the interval, even of some with entropy zero.
     - >-
       The [limit sets](37-dynamical-systems/42-omega-limit-sets) and the
       [non-wandering points](37-dynamical-systems/47-non-wandering-points) of a map or a flow
