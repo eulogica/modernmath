@@ -2852,3 +2852,147 @@ prop:exit-of-brownian-motion-from-a-ball:
       Item (1) for d = 1, where the ball is an interval. Item (2) was not found
       in Mathlib or in Tau Ceti at these commits.
     checked: 2027-01-02
+
+# 30-ito-integral
+ex:sums-for-the-integral-of-brownian-motion:
+  - decl: TauCeti.Probability.IsItoIntegral.ito_formula
+    source: tauceti
+    match: related
+    note: >-
+      Itô's formula for a function of class C² of a Brownian motion. For the
+      function x²/2 it gives the value of the integral of B with respect to B,
+      which is the case θ = 0 here. The sums for the other values of θ are not
+      considered.
+    checked: 2027-01-02
+
+def:integrands-of-the-ito-integral:
+  - decl: [TauCeti.BrownianIntegrable, TauCeti.LocallyBrownianIntegrable,
+      TauCeti.Finance.simpleHolding, TauCeti.Finance.simpleGains]
+    source: tauceti
+    match: partial
+    note: >-
+      The two classes of integrands, the simple processes, and their integrals.
+      The integrands are predictable there, while here they are progressive; the
+      two kinds agree up to a set of measure 0.
+    checked: 2027-01-02
+
+prop:integrals-of-simple-processes:
+  - decl: [TauCeti.Probability.IsFilteredPreBrownianReal.integral_sq_sum_mul_sub_min,
+      TauCeti.Probability.IsFilteredPreBrownianReal.condExp_sq_sum_mul_sub_min,
+      TauCeti.Probability.IsFilteredPreBrownianReal.martingale_sq_simpleGains_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for H = K: the second moment and the conditional second moment of
+      the integral of a simple process, and the martingale that is the square of
+      the integral minus its quadratic variation. The product of two different
+      integrals is not in these declarations.
+    checked: 2027-01-02
+
+lem:approximation-by-simple-processes:
+  - decl: TauCeti.Probability.IsFilteredPreBrownianReal.exists_simpleHoldingApprox
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for predictable processes H, with bounded simple processes.
+    checked: 2027-01-02
+  - decl: MeasureTheory.IsStronglyProgressive.exists_locallyBrownianIntegrable_ae_prod
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) for progressive processes whose paths are square-integrable on
+      bounded intervals.
+    checked: 2027-01-02
+
+thm:ito-integral-of-square-integrable-processes:
+  - decl: [TauCeti.BrownianIntegrable.exists_isItoIntegral,
+      TauCeti.Probability.isItoIntegral_unique,
+      TauCeti.Probability.IsItoIntegral.martingale,
+      TauCeti.Probability.IsItoIntegral.integral_mul,
+      TauCeti.Probability.IsItoIntegral.integral_sq,
+      TauCeti.Probability.IsItoIntegral.condExp_sub_sq,
+      TauCeti.Probability.IsItoIntegral.martingale_sq_sub,
+      TauCeti.Probability.IsFilteredPreBrownianReal.l2Integral]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence, uniqueness, the martingale property, the isometry, and the
+      conditional isometry for H = K, for predictable integrands. The integral is
+      described there by the approximation with simple processes in probability.
+      Instead of item (3) there is the martingale that is the square of the
+      integral minus the integral of H², and item (4) is the definition of
+      l2Integral, as a linear isometry.
+    checked: 2027-01-02
+
+thm:ito-integral-of-locally-square-integrable-processes:
+  - decl: [TauCeti.LocallyBrownianIntegrable.exists_isItoIntegral,
+      TauCeti.Probability.IsFilteredPreBrownianReal.exists_isItoIntegral_of_isStronglyProgressive,
+      TauCeti.Probability.IsItoIntegral.stoppedProcess,
+      TauCeti.Probability.IsItoIntegral.of_stoppedProcess,
+      TauCeti.Probability.IsItoIntegral.add,
+      TauCeti.Probability.IsItoIntegral.smul,
+      TauCeti.Probability.IsItoIntegral.locally_martingale_sq_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence of the integral as a local martingale, its behaviour under
+      stopping, and linearity. A progressive integrand is first replaced by a
+      predictable one that is equal to it almost everywhere. In the place of the
+      covariation in (3) there is the local martingale that is the square of the
+      integral minus the integral of H².
+    checked: 2027-01-02
+
+prop:rules-for-the-ito-integral:
+  - decl: [TauCeti.Probability.IsItoIntegral.stoppedProcess,
+      TauCeti.Probability.IsItoIntegral.mul_sub_min]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), and item (3) with a bounded interval in the place of the half-line,
+      for predictable integrands.
+    checked: 2027-01-02
+  - decl: TauCeti.Probability.IsFilteredPreBrownianReal.ae_l2Integral_eq_of_mem
+    source: tauceti
+    match: related
+    note: >-
+      Locality as in (2) for square-integrable integrands and a fixed time T: if
+      two integrands agree almost everywhere up to a time s, and after the time s
+      on an event of the past of s, then their integrals agree almost everywhere
+      on this event.
+    checked: 2027-01-02
+
+prop:limits-of-ito-integrals:
+  - decl: [TauCeti.Probability.IsItoIntegral.tendstoInMeasure_sum_mul_sub,
+      TauCeti.Probability.IsItoIntegral.tendstoInMeasure_simpleGains]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) at a fixed time t, and the convergence in (2) at a fixed time for
+      simple processes that approximate H. The convergence here is uniform on
+      compact intervals.
+    checked: 2027-01-02
+
+thm:ito-integral-of-deterministic-functions:
+  - decl: [ProbabilityTheory.IsPreBrownianReal.wienerIntegral,
+      ProbabilityTheory.IsPreBrownianReal.hasLaw_wienerIntegral_toLp,
+      ProbabilityTheory.IsPreBrownianReal.hasLaw_wienerIntegral_toLp_sub,
+      ProbabilityTheory.IsPreBrownianReal.covariance_wienerIntegral,
+      ProbabilityTheory.IsPreBrownianReal.isGaussianProcess_wienerIntegral,
+      TauCeti.Probability.IsFilteredPreBrownianReal.indep_wienerIntegral_sub,
+      TauCeti.Probability.IsFilteredPreBrownianReal.ae_eq_wienerIntegral_of_isItoIntegral]
+    source: tauceti
+    match: partial
+    note: >-
+      The integral of a deterministic function as a linear isometry, its
+      distribution and that of its increments, the independence of the past, and
+      the agreement with the Itô integral. The Gaussian process there is indexed
+      by the functions for a fixed time T. That the image in (2) is the closed
+      linear span of the values of B is not stated.
+    checked: 2027-01-02
+  - decl: ProbabilityTheory.IsPreBrownianReal.wienerIntegral_ae_eq_mul_sub_integral
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) for continuous functions h that are differentiable in the open
+      interval with an integrable derivative, with a Lebesgue integral.
+    checked: 2027-01-02

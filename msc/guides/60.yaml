@@ -215,14 +215,29 @@
           about: Markov processes and the semigroups of operators that belong to them.
 60Hxx:
   title: Stochastic analysis
-  topics: MSC2020 subjects
+  topics: integrals with respect to a Brownian motion
   description: >-
-    Stochastic analysis: the sub-area 60Hxx of MSC2020 and its subjects.
+    Stochastic analysis: the Itô integral with respect to a Brownian motion, its isometry, its
+    quadratic variation, and Itô processes.
   about:
     - >-
-      This sub-area is for stochastic analysis: stochastic integrals, Malliavin calculus,
-      stochastic differential, integral, and partial differential equations, white noise, and
-      numerical methods.
+      The [Itô integral](60-probability/30-ito-integral) is an integral of a random function of
+      time with respect to a [Brownian motion](60-probability/21-brownian-motion). The paths of a
+      Brownian motion are not of bounded variation, so the integral is not defined for each path
+      separately. It is a limit in the mean square of sums in which the integrand is evaluated at
+      the beginning of every interval of time. With this choice the integral is a martingale, or
+      in general a [local martingale](60-probability/27-local-martingales), and its
+      [quadratic variation](60-probability/28-quadratic-variation-of-continuous-local-martingales)
+      is the integral of the square of the integrand.
+    - >-
+      This sub-area is also for stochastic differential, integral, and partial differential
+      equations, the Malliavin calculus, white noise, and numerical methods.
+  start:
+    - heading: Stochastic integrals
+      entries:
+        - entry: 60-probability/30-ito-integral
+          text: Itô integral
+          about: Integrals of random functions with respect to a Brownian motion.
 60Jxx:
   title: Markov processes
   topics: transition functions, the Markov property, and Brownian motion

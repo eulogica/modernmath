@@ -568,8 +568,8 @@ and convex combinations (pp. 168–172 of {cite}`Pascucci2024`). Here the sums f
 of the bound for the second moments of the sums, which is a lemma of Karatzas and Shreve (Lemma 1.5.9, p. 33 of
 {cite}`KaratzasShreve1991`), and this gives the limit for all sequences of partitions at once. The books assume that the filtration is
 also right continuous, which the proofs above do not need. The proof of the Kunita–Watanabe inequality by densities is a variant of that
-of Kallenberg, who argues with open sets (Proposition 18.9, pp. 401–402 of {cite}`Kallenberg2021`). Karatzas and Shreve prove the
-inequality in (Proposition 3.2.14, pp. 142–143 of {cite}`KaratzasShreve1991`).
+of Kallenberg, who argues with open sets (Proposition 18.9, pp. 401–402 of {cite}`Kallenberg2021`); Karatzas and Shreve prove it for
+martingales with finite second moments (Proposition 3.2.14, pp. 142–143 of {cite}`KaratzasShreve1991`).
 
 % formalisation-note
 

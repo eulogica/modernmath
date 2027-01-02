@@ -438,7 +438,7 @@ $$
 \tau=\inf\{t\geq0:|x+B_t|\geq r\}.
 $$
 
-1. $\tau$ is a stopping time with $P(\tau<\infty)=1$ and
+1. $\tau$ is a stopping time of the natural filtration of $B$ with $P(\tau<\infty)=1$ and
 
    $$
    \mathbb{E}(\tau)=\frac{r^2-|x|^2}d .
@@ -448,8 +448,9 @@ $$
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`thm-hitting-times`(2) $\tau$ is a stopping time. Let $X_t=x+B_t$. Then $|X_t|^2=|x|^2+2x\cdot B_t+|B_t|^2$, and so
-$|X_t|^2-dt$ is a martingale by {prf:ref}`prop-martingales-of-brownian-motion-in-several-dimensions`(1). Optional sampling
+(1) By {prf:ref}`thm-hitting-times`(2) $\tau$ is a stopping time, since the set $\{y:|x+y|\geq r\}$ is closed. Let $X_t=x+B_t$. Then
+$|X_t|^2=|x|^2+2x\cdot B_t+|B_t|^2$, and so $|X_t|^2-dt$ is a martingale by
+{prf:ref}`prop-martingales-of-brownian-motion-in-several-dimensions`(1). Optional sampling
 ({prf:ref}`thm-optional-sampling-continuous-time`) gives
 
 $$
@@ -457,7 +458,7 @@ d\,\mathbb{E}(\min(\tau,n))=\mathbb{E}\bigl(|X_{\min(\tau,n)}|^2\bigr)-|x|^2\qqu
 $$
 
 The right side is at most $r^2$. So $\mathbb{E}(\tau)<\infty$ by monotone convergence, and $\tau<\infty$ almost surely. Then
-$|X_\tau|=r$, and $|X_{\min(\tau,n)}|\leq r$ for all $n$. So the right side converges to $r^2-|x|^2$.
+$|X_\tau|=r$, and $|X_{\min(\tau,n)}|\leq r$ for all $n$. So by dominated convergence the right side tends to $r^2-|x|^2$.
 
 (2) Let $U$ be an orthogonal $d\times d$-matrix. Then $UB$ is a Brownian motion, with the same law as $B$
 ({prf:ref}`prop-invariance-of-brownian-motion` and {prf:ref}`prop-coordinates-of-a-brownian-motion`). Since $|UB_t|=|B_t|$, the time

@@ -416,7 +416,7 @@ Let $B$ be a Brownian motion in $\mathbb{R}^d$ with continuous paths, let $r>0$,
 \tau=\inf\{t\geq0:|x+B_t|\geq r\}.
 \]
 \begin{enumerate}
-\item $\tau$ is a stopping time with $P(\tau<\infty)=1$ and
+\item $\tau$ is a stopping time of the natural filtration of $B$ with $P(\tau<\infty)=1$ and
   \[
   \mathbb{E}(\tau)=\frac{r^2-|x|^2}d .
   \]
@@ -429,14 +429,14 @@ Let $B$ be a Brownian motion in $\mathbb{R}^d$ with continuous paths, let $r>0$,
 \uses{thm:hitting-times, prop:martingales-of-brownian-motion-in-several-dimensions, thm:optional-sampling-continuous-time,
   thm:integral-monotone-convergence, thm:dominated-convergence, prop:invariance-of-brownian-motion, prop:coordinates-of-a-brownian-motion,
   thm:integration-in-polar-coordinates, thm:uniqueness-characteristic-functions, thm:fubini}
-(1) By Theorem~\ref{thm:hitting-times}(2) $\tau$ is a stopping time. Let $X_t=x+B_t$. Then $|X_t|^2=|x|^2+2x\cdot B_t+|B_t|^2$, and so
+(1) By Theorem~\ref{thm:hitting-times}(2) $\tau$ is a stopping time, since the set $\{y:|x+y|\geq r\}$ is closed. Let $X_t=x+B_t$. Then $|X_t|^2=|x|^2+2x\cdot B_t+|B_t|^2$, and so
 $|X_t|^2-dt$ is a martingale by Proposition~\ref{prop:martingales-of-brownian-motion-in-several-dimensions}(1). Optional sampling
 (Theorem~\ref{thm:optional-sampling-continuous-time}) gives
 \[
 d\,\mathbb{E}(\min(\tau,n))=\mathbb{E}\bigl(|X_{\min(\tau,n)}|^2\bigr)-|x|^2\qquad(n\in\mathbb{N}).
 \]
 The right side is at most $r^2$. So $\mathbb{E}(\tau)<\infty$ by monotone convergence, and $\tau<\infty$ almost surely. Then $|X_\tau|=r$, and
-$|X_{\min(\tau,n)}|\leq r$ for all $n$. So the right side converges to $r^2-|x|^2$.
+$|X_{\min(\tau,n)}|\leq r$ for all $n$. So by dominated convergence the right side tends to $r^2-|x|^2$.
 
 (2) Let $U$ be an orthogonal $d\times d$-matrix. Then $UB$ is a Brownian motion, with the same law as $B$ (Propositions~\ref{prop:invariance-of-brownian-motion}
 and~\ref{prop:coordinates-of-a-brownian-motion}). Since $|UB_t|=|B_t|$, the time $\tau$ is the same for $UB$ and $B$. All paths are

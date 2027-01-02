@@ -28,9 +28,8 @@ in it. Permanent tags assigned in this area begin with Y.
   stopping times, martingales in discrete and in continuous time, local martingales and
   their quadratic variation, Gaussian processes, Kolmogorov's continuity theorem, Feller
   processes, and Poisson processes.
-* [60Hxx Stochastic analysis](https://modernmath.com/msc/60Hxx/): stochastic integrals,
-  Malliavin calculus, stochastic differential, integral, and partial differential
-  equations, white noise, and numerical methods.
+* [60Hxx Stochastic analysis](https://modernmath.com/msc/60Hxx/): the Itô integral
+  with respect to a Brownian motion, and Itô processes.
 * [60Jxx Markov processes](https://modernmath.com/msc/60Jxx/): transition
   functions, the Markov property, and Brownian motion on the line and in several
   dimensions.
