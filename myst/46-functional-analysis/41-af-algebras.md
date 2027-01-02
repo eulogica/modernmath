@@ -4,11 +4,15 @@
 Approximately finite-dimensional (AF) algebras are the closures of increasing
 unions of finite-dimensional C*-algebras. They are described combinatorially
 by Bratteli diagrams, recognised by a local approximation property, and
-classified by an ordered group built from their projections: UHF algebras by
-their supernatural numbers, and all AF algebras by Elliott's theorem, which
-also shows that their automorphisms are determined by their action on this
-group up to approximately inner automorphisms. This classification is the
-model for the classification programme for C*-algebras.
+classified by their scaled dimension groups. The scaled dimension group of an AF
+algebra is an ordered group built from the projections in the matrix algebras
+over it, together with its scale, the set of the classes of the projections in the
+algebra itself ({prf:ref}`def-dimension-group`). UHF algebras are
+classified by their supernatural numbers, and all AF algebras by Elliott's
+theorem ({prf:ref}`thm-elliott-af`), which also shows that their
+automorphisms are determined by their action on the dimension group up to
+approximately inner automorphisms. This classification is the model for the
+classification programme for C*-algebras.
 
 :::{prf:definition} AF and UHF algebras
 :label: def-af-algebra

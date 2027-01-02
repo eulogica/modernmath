@@ -31,6 +31,11 @@ a projection of norm one of $A$ onto $B$. It is
 *faithful* if $E(a^*a)=0$ implies $a=0$.
 :::
 
+Let $B\neq0$, and let $E\colon A\to B$ be a linear map with $E(b)=b$ for all $b\in B$. If $E$ is
+positive and $E(ab)=E(a)b$ for all $a\in A$ and $b\in B$, then $E$ is a conditional expectation. These
+two conditions hold if and only if $E$ is completely positive and $\|E\|\leq1$
+({prf:ref}`thm-conditional-expectation-positive`).
+
 :::{prf:definition} Twist
 :label: def-twist
 

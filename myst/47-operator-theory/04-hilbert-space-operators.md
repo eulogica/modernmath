@@ -1012,6 +1012,10 @@ $\mu_1\geq\mu_2\geq\dots\geq\mu_n\geq0$ ({prf:ref}`cor-spectral-invariants`). Th
 $s_k(T)=0$ for $k>n$.
 :::
 
+For an operator $T$ between arbitrary Hilbert spaces, $s_k(T)$ is defined as the distance from $T$ to
+the operators of rank less than $k$ ({prf:ref}`def-approximation-numbers`). In finite
+dimension the two definitions agree ({prf:ref}`cor-singular-values-eigenvalues`(1)).
+
 :::{prf:proposition} Singular values
 :label: prop-singular-values
 

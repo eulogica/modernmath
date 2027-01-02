@@ -218,6 +218,12 @@ $|f|\leq1$, then $|I(f)|\leq I(|f|)$, and $|f|$ is one of the functions in the f
 If $X$ is not compact, a bounded positive functional on $C_c(X)$ has a unique continuous extension to the Banach space $C_0(X)$ of the
 continuous functions that vanish at infinity, in which $C_c(X)$ is dense, and the extension is again the integral with respect to $\mu$.
 
+For linear functionals on the test functions on an open set $\Omega\subseteq\mathbb{R}^n$, the estimate in
+{prf:ref}`prop-bounded-positive-functionals`(1) defines the distributions of order $0$ ({prf:ref}`def-distribution`).
+Those with real values are the functionals $\varphi\mapsto\int\varphi\,d\mu-\int\varphi\,d\nu$, where $\mu$ and $\nu$
+are Borel measures on $\Omega$ that are finite on the compact sets ({prf:ref}`thm-distributions-order-zero`). They need not be
+positive.
+
 :::{prf:example} Measures defined by functionals
 :label: ex-riesz-measures
 
