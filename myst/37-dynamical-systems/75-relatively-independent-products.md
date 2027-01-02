@@ -424,11 +424,14 @@ characterises the measure (Proposition 5.10), the agreement of the two maps to t
 commutative group (Proposition 5.14). It also explains that the events of the two spaces become independent conditioned upon the factor. In
 the theory of joinings the measure is called the relatively independent joining over the common factor (Section 3.1 of
 {cite}`delaRue2006Introduction`) (pp. 41–42 of {cite}`HostKra2018`). The examples over a point and over the whole space are in these two
-works (Section 3.2 of {cite}`delaRue2006Introduction`) (p. 42 of {cite}`HostKra2018`). Glasner, Host, and Rudolph consider two ergodic
+works (Section 3.2 of {cite}`delaRue2006Introduction`) (p. 42 of {cite}`HostKra2018`). Glasner's book of 2003 defines the relatively
+independent joining for the ergodic actions of countable groups, and calls it easy to check that it is a joining, that is, that it has the
+right marginals and is invariant (Examples 6.3, pp. 126–127 of {cite}`Glasner2003`). Glasner, Host, and Rudolph consider two ergodic
 joinings of invertible ergodic maps of $X$ and $Y$, form their relatively independent product over $Y$, and take its image in $X\times X$.
 They prove that the diagonal has positive measure for this image if and only if the two joinings are equal and their fibre measures over $Y$
 are uniform distributions on $r$ points, and that this measure is then $\frac1r$ (Lemma 1, p. 134 of {cite}`GlasnerHostRudolph1992`).
-{prf:ref}`prop-relative-square-and-diagonal`(3) is the corresponding statement for extensions.
+Glasner's book proves the same for the ergodic joinings of ergodic actions of countable groups (Lemma 6.20, pp. 139–140 of
+{cite}`Glasner2003`). {prf:ref}`prop-relative-square-and-diagonal`(3) is the corresponding statement for extensions.
 
 % formalisation-note
 

@@ -26,7 +26,7 @@ This page contains the following statements.
 
 \begin{definition}[Distributions]\label{def:distribution}
 \uses{def:test-function-space, def:topological-dual, def:s-topology}
-\origin{\cite[Definition~2, p.~60, and \S5, p.~71]{Schwartz1945}}
+\origin{\cite[Definition~2, p.~60, and \S5, p.~71]{Schwartz1945}; \cite[Definitions~3.1 and~3.4, pp.~27 and~30]{Grubb2009} (with the topology of pointwise convergence)}
 \source{\cite[Section~6.7 and Theorem~6.8]{Rudin1991} (with the topology of pointwise convergence, Section~6.16); \cite[Chapter~21]{Treves1967}}
 A \emph{distribution} on $\Omega$ is a continuous linear functional $u\colon\mathcal{D}(\Omega)\to\mathbb{F}$. The vector space of the distributions on $\Omega$ is $\mathcal{D}'(\Omega)$. It has the topology of uniform convergence on the bounded subsets of $\mathcal{D}(\Omega)$, so it is the strong dual of $\mathcal{D}(\Omega)$.
 
@@ -37,6 +37,7 @@ Bounded sets are described in Theorem~\ref{thm:topology-test-functions}(3). As $
 
 \begin{theorem}[Estimates and extension]\label{thm:distribution-seminorms}
 \uses{def:distribution}
+\origin{\cite[Theorems~3.8 and~3.15, pp.~38--39 and~41--42]{DuistermaatKolk2010} (the equivalence of (b) and (c) in item (1), and item (2))}
 \source{\cite[Theorem~6.8]{Rudin1991} (item (1)); \cite[Proposition~21.1 and Chapter~24]{Treves1967}}
 \begin{enumerate}
 \item For a linear functional $u\colon\mathcal{D}(\Omega)\to\mathbb{F}$ the following are equivalent:
@@ -86,7 +87,7 @@ So for $\mathbb{F}=\mathbb{C}$ a distribution is determined by its values at the
 
 \begin{theorem}[Locally integrable functions as distributions]\label{thm:locally-integrable-distributions}
 \uses{def:distribution, def:locally-integrable-function}
-\origin{\cite[pp.~60--61]{Schwartz1945}}
+\origin{\cite[pp.~60--61]{Schwartz1945}; \cite[(3.3), p.~27, and Lemma~3.2, p.~28]{Grubb2009} (items (1) and (2)); \cite[Example~5.2, p.~51]{DuistermaatKolk2010} (item (3), for the topology of pointwise convergence)}
 \source{\cite[Section~6.11]{Rudin1991} (item (1)); \cite[Chapter~21]{Treves1967}}
 For a locally integrable function $f$ on $\Omega$ let
 \[
@@ -112,6 +113,7 @@ By (2) we can identify $f$ with the distribution $u_f$. We say that a distributi
 
 \begin{example}[Values and derivatives at a point]\label{ex:dirac-distribution}
 \uses{def:distribution, thm:locally-integrable-distributions}
+\origin{\cite[pp.~37--38]{DuistermaatKolk2010} (in item (1), that $\delta_a$ is not a locally integrable function)}
 \source{\cite[Remark~6.9]{Rudin1991} (item (1))}
 Let $a\in\Omega$.
 \begin{enumerate}
@@ -123,7 +125,7 @@ Let $a\in\Omega$.
 
 \begin{theorem}[Distributions of order zero and measures]\label{thm:distributions-order-zero}
 \uses{def:distribution}
-\origin{\cite[pp.~59--60]{Schwartz1945} (measures as distributions)}
+\origin{\cite[pp.~59--60]{Schwartz1945} (measures as distributions); \cite[Theorem~20.1, p.~321, with the proof on p.~342]{DuistermaatKolk2010} (item (3))}
 \source{\cite[Theorem~21.2 and pp.~218--221]{Treves1967}; \cite[Section~6.11]{Rudin1991} (the first claim in item (1))}
 Let $\mathcal{M}_+(\Omega)$ be the set of the Borel measures on $\Omega$ that are finite on the compact subsets of $\Omega$. For $\mu\in\mathcal{M}_+(\Omega)$ let $u_\mu(\varphi)=\int_\Omega\varphi\,d\mu$.
 \begin{enumerate}
@@ -162,7 +164,7 @@ These functionals are continuous by Proposition~\ref{prop:operations-test-functi
 
 \begin{proposition}[Rules for derivatives and products]\label{prop:operations-distributions}
 \uses{def:operations-distributions, def:weak-derivative-higher-order, thm:locally-integrable-distributions}
-\origin{\cite[pp.~61 and~66--67, and Theorem~2, p.~71]{Schwartz1945}}
+\origin{\cite[pp.~61 and~66--67, and Theorem~2, p.~71]{Schwartz1945}; \cite[Lemma~3.7 and Theorem~3.8, pp.~34--35]{Grubb2009} (item (3), and item (2) for the topology of pointwise convergence)}
 \source{\cite[Sections~6.12, 6.13, and~6.15]{Rudin1991}}
 Let $u\in\mathcal{D}'(\Omega)$, let $\alpha$ and $\beta$ be multi-indices, and let $a,b\colon\Omega\to\mathbb{F}$ be smooth.
 \begin{enumerate}
@@ -209,6 +211,7 @@ because $\delta(a\varphi)=a(0)\varphi(0)$ and $\delta'(a\varphi)=-(a\varphi)'(0)
 
 \begin{theorem}[Families and sequences of distributions]\label{thm:sequences-distributions}
 \uses{def:distribution, def:operations-distributions}
+\origin{\cite[Theorem~3.9, p.~36]{Grubb2009} (item (2), for the topology of pointwise convergence); \cite[Theorem~5.5, pp.~52--53]{DuistermaatKolk2010} (item (3), and item (2) without its last claim, for the same topology)}
 \source{\cite[Theorem~6.17]{Rudin1991} (item (2), with pointwise convergence); \cite[Corollary~2 of Proposition~34.6]{Treves1967} (convergence in the strong dual)}
 \begin{enumerate}
 \item Let $\mathcal{A}\subseteq\mathcal{D}'(\Omega)$ be a set of distributions with $\sup_{u\in\mathcal{A}}|u(\varphi)|<\infty$ for every $\varphi\in\mathcal{D}(\Omega)$. For every compact set $K\subseteq\Omega$ there are $N$ and $C$ such that $|u(\varphi)|\le C\,\|\varphi\|_{C^N}$ for all $u\in\mathcal{A}$ and all $\varphi\in\mathcal{D}_K$.
@@ -236,7 +239,8 @@ For example, if a sequence of locally integrable functions converges in $\mathca
 
 \begin{theorem}[Distributions with vanishing derivatives]\label{thm:vanishing-derivatives-distributions}
 \uses{def:operations-distributions, thm:locally-integrable-distributions}
-\origin{\cite[p.~64]{Schwartz1945} (without proof)}
+\origin{\cite[p.~64]{Schwartz1945} (without proof); \cite[Problem~12.9, p.~148, with its solution, p.~380]{DuistermaatKolk2010} (by the smoothness of harmonic distributions)}
+\otherhypotheses{\cite[Theorem~4.19, pp.~75--76]{Grubb2009} and \cite[Theorem~4.3, p.~47]{DuistermaatKolk2010} for an open interval of the line}
 Let $\Omega$ be connected and not empty, and let $u\in\mathcal{D}'(\Omega)$. The derivatives $\partial_1u,\dots,\partial_nu$ are all equal to $0$ if and only if $u$ is a constant function, that is, there is $c\in\mathbb{F}$ with $u(\varphi)=c\int_\Omega\varphi\,dx$ for all $\varphi\in\mathcal{D}(\Omega)$. The number $c$ is unique.
 \end{theorem}
 
@@ -258,7 +262,7 @@ Let $Q$ and $Q'$ be two such boxes with $Q\cap Q'\ne\emptyset$. The intersection
 
 \begin{proposition}[Distributions on an interval]\label{prop:distributions-interval}
 \uses{def:operations-distributions, thm:locally-integrable-distributions}
-\origin{\cite[pp.~64--65]{Schwartz1945} (items (1) and (2), without proofs)}
+\origin{\cite[pp.~64--65]{Schwartz1945} (items (1) and (2), without proofs); \cite[Theorem~4.3, p.~47, and Theorem~9.4, pp.~85--86]{DuistermaatKolk2010} (item (1), and item (2) for continuous functions $g$)}
 Let $I\subseteq\mathbb{R}$ be an open interval that is not empty, and let $u\in\mathcal{D}'(I)$.
 \begin{enumerate}
 \item Let $a\colon I\to\mathbb{F}$ be smooth, and let $A$ be a function on $I$ with $A'=a$. Then $u'=au$ if and only if $u$ is the function $c\,e^A$ for some $c\in\mathbb{F}$.

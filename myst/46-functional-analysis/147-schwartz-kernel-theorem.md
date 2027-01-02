@@ -253,16 +253,17 @@ $\mathcal{D}(\mathbb{R}^n)$ are the continuous linear maps into the continuous f
 commute with translations (Theorem 6.33 of {cite}`Rudin1991`).
 
 The kernel theorem is due to Schwartz. He states it, for separately continuous bilinear maps and
-for continuous linear maps, in the text of a talk of March 1950 at the Bourbaki seminar (Theorem
-1, p. 178 of {cite}`Schwartz1950Kodaira`). The printed text has additions of 1958, and one of its
+for continuous linear maps, in the text of a talk of March 1950 at the Bourbaki seminar (Theorem 1,
+p. 178 of {cite}`Schwartz1950Kodaira`). The printed text has additions of 1958, and one of its
 notes says that the proof is in his paper of 1954–55 on differentiable functions with values in
 vector spaces. The theorem for linear maps is also Theorem 2 of a talk that he gave in his own
 seminar in February 1954 {cite:p}`Schwartz1954Noyaux`. Gask mentions a much simpler proof of
 Ehrenpreis of 1956. Gask's own proof of 1960 uses expansions in Fourier series, and it also shows
 that $k\mapsto T_k$ is a homeomorphism for the topologies of uniform convergence on bounded sets
 (pp. 327–332 of {cite}`Gask1960`). The proof given here follows the same idea, with the Fourier
-inversion formula instead of Fourier series. Treves deduces the theorem from the theory of nuclear
-spaces (Chapter 51 of {cite}`Treves1967`).
+inversion formula instead of Fourier series. Duistermaat and Kolk prove the theorem for linear maps
+in this way (Theorem 15.2, pp. 224–226 of {cite}`DuistermaatKolk2010`). Treves deduces the theorem
+from the theory of nuclear spaces (Chapter 51 of {cite}`Treves1967`).
 
 % formalisation-note
 

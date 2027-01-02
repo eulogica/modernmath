@@ -482,7 +482,8 @@ measure on $X$ can nevertheless be divided into measures on the fibres.
 \begin{definition}[Fibre measures]\label{def:fibre-measures}
 \uses{thm:disintegration-along-a-map, def:transition-kernel, def:standard-borel, def:countably-generated, def:image-measure}
 \origin{\cite[pp.~502--503]{Rokhlin1961} for the measurable partitions of Lebesgue spaces; \cite[Theorem~5.8,
-  p.~108]{Furstenberg1981} for probability measures on compact metric spaces, by conditional expectations}
+  p.~108]{Furstenberg1981} for probability measures on compact metric spaces, by conditional expectations;
+  \cite[Theorem~A.7, p.~365]{Glasner2003} for probability measures on standard Borel spaces}
 Let $X$ be a nonempty standard Borel space with a finite measure $\mu$. Let $Z$ be a countably separated measurable space, for example a
 standard Borel space, let $\pi\colon X\to Z$ be measurable, and let $\varrho=\pi_{*}\mu$. A family $(\mu_z)_{z\in Z}$ of probability
 measures on $X$ is a family of \emph{fibre measures} of $\mu$ over $\pi$ if $z\mapsto\mu_z$ is a kernel from $Z$ to $X$ and
@@ -564,7 +565,8 @@ fibre over $z$ to the fibre over $gz$. If $g$ preserves $\mu$, one expects that 
 \begin{theorem}[Equivariance of the fibre measures]\label{thm:equivariance-of-fibre-measures}
 \uses{def:fibre-measures, def:factor-map-of-actions, def:ergodic-action}
 \otherhypotheses{\cite[Proposition~5.9, pp.~108--110]{Furstenberg1981} for commutative groups and probability
-  measures on compact metric spaces}
+  measures on compact metric spaces; \cite[p.~177]{Glasner2003} for countable groups, probability measures on
+  standard Borel spaces, and an ergodic action on the factor, a sketch}
 Let $\mu$, $\pi\colon X\to Z$, and $\varrho$ be as in Definition~\ref{def:fibre-measures}. Let a group $G$ act by measurable maps on $X$ and
 on $Z$, let the action on $X$ preserve $\mu$, and let $\pi$ be a factor map from the action on $X$ to the action on $Z$, for the measures
 $\mu$ and $\varrho$. For $g\in G$ let $g_{*}\mu_z$ be the image of $\mu_z$ under the map $x\mapsto gx$. Then for every $g\in G$ we have
@@ -600,7 +602,8 @@ the fibre measures.
 \begin{theorem}[The fibres of an ergodic extension]\label{thm:fibres-of-ergodic-extensions}
 \uses{def:fibre-measures, def:factor-map-of-actions, def:ergodic-action, def:atom-of-measure}
 \otherhypotheses{\cite[p.~134]{GlasnerHostRudolph1992} for the ergodic joinings of two invertible ergodic
-  maps, as extensions of one of them}
+  maps, as extensions of one of them; \cite[proof of Theorem~3.18, p.~70]{Glasner2003} for countable groups
+  and probability measures on standard Borel spaces}
 Let $\mu$, $\pi\colon X\to Z$, and $\varrho$ be as in Definition~\ref{def:fibre-measures}, and let $\mu(X)>0$. Let a group $G$ act by
 measurable maps on $X$ and on $Z$, let the action on $X$ be ergodic for $\mu$, and let $\pi$ be a factor map from the action on $X$ to the
 action on $Z$, for the measures $\mu$ and $\varrho$. Then exactly one of the following holds:
@@ -684,7 +687,9 @@ the transformations of the group permute the measures of the disintegration \cit
 1981 proves this for commutative groups and for probability measures on compact metric spaces: the existence and uniqueness of the measures
 are his Theorem~5.8, and the equivariance is his Proposition~5.9 \cite[pp.~103 and~108--110]{Furstenberg1981}. In that book a homomorphism
 of measure-preserving systems is a map between the algebras of measurable sets modulo null sets, and the maps of points are the standard
-examples \cite[Definition~5.4, p.~101]{Furstenberg1981}.
+examples \cite[Definition~5.4, p.~101]{Furstenberg1981}. Glasner's book of 2003 observes the equivariance for the actions of countable
+groups on standard probability spaces \cite[p.~159]{Glasner2003}, and remarks that it follows from the invariance of the measure and the
+uniqueness of the disintegration \cite[p.~177]{Glasner2003}.
 
 A theorem of Rokhlin, which Furstenberg, Katznelson, and Ornstein report for invertible ergodic maps, says that an ergodic extension can be
 identified with a skew product of the factor and one probability space, and then the fibre measures are copies of the measure of this space
@@ -692,8 +697,9 @@ identified with a skew product of the factor and one probability space, and then
 metric theory of dynamical systems \cite{Rokhlin1949Selected}, in which we have not looked it up. Kechris reports the theorem for the
 ergodic actions of countable groups \cite[p.~69]{Kechris2010}. That the fibre measures either have no atoms or are uniformly distributed on
 sets with the same number of elements is stated by Glasner, Host, and Rudolph for the ergodic joinings of two invertible ergodic maps,
-considered as extensions of one of the two maps \cite[p.~134]{GlasnerHostRudolph1992}. Theorem~\ref{thm:fibres-of-ergodic-extensions} is the
-corresponding statement for the actions of all groups.
+considered as extensions of one of the two maps \cite[p.~134]{GlasnerHostRudolph1992}. Glasner's book proves it for the ergodic actions of
+countable groups on standard probability spaces, as a step in the proof of Rokhlin's theorem for these actions \cite[Theorem~3.18,
+pp.~69--70]{Glasner2003}. Theorem~\ref{thm:fibres-of-ergodic-extensions} is the corresponding statement for the actions of all groups.
 
 Definition~\ref{def:factor-map-of-actions} is the one of Kechris \cite[p.~68]{Kechris2010}, without conditions on the semigroup and the
 spaces. Kerr and Li require the equations at every point of an invariant conull set \cite[Definitions~1.4 and~1.6, pp.~5--6]{KerrLi2016},

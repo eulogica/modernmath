@@ -27,7 +27,7 @@ which follows from $|y|^2\le2|x|^2+2|x-y|^2$.
 
 \begin{proposition}[Tempered distributions as distributions]\label{prop:tempered-as-distributions}
 \uses{def:tempered-distribution, def:tempered-operations, def:distribution, def:operations-distributions}
-\origin{\cite[pp.~10--11]{Schwartz1948} (items (2) and (3))}
+\origin{\cite[pp.~10--11]{Schwartz1948} (items (2) and (3)); \cite[(5.21), p.~103, and Theorem~5.10 with~(5.28), p.~104]{Grubb2009} (items (1) and (3), and in item (2), that the map is injective)}
 \source{\cite[Theorem~7.10 and Definition~7.11]{Rudin1991}}
 \begin{enumerate}
 \item A linear functional $u$ on $\mathcal{S}$ is a tempered distribution if and only if there are $N$ and $C$ with $|u(\varphi)|\le C\,p_N(\varphi)$ for all $\varphi\in\mathcal{S}$.
@@ -49,6 +49,7 @@ By (2) we identify a tempered distribution with its restriction to $\mathcal{D}(
 
 \begin{example}[Growth at infinity]\label{ex:tempered-growth}
 \uses{prop:tempered-as-distributions, prop:functions-tempered-distributions}
+\origin{\cite[Problem~14.24, p.~202, with its solution, pp.~393--394]{DuistermaatKolk2010} (item (1), for all exponential functions); \cite[Example~14.20, pp.~189--190]{DuistermaatKolk2010} (item (2))}
 \begin{enumerate}
 \item The function $e^x$ on $\mathbb{R}$ is not a tempered distribution. Let $\varphi\ge0$ be a test function with $\varphi\ne0$, and let $\varphi_j(x)=\varphi(x-j)$ for $j\ge1$. Then $\int e^x\varphi_j\,dx=e^j\int e^x\varphi\,dx$, but for every $N$ the numbers $p_N(\varphi_j)$ are bounded by a multiple of $j^{2N}$.
 \item The function $f(x)=e^x\cos(e^x)$ on $\mathbb{R}$ is a tempered distribution, because it is the derivative of the bounded function $\sin(e^x)$. Its value at $\varphi\in\mathcal{S}$ is $-\int\sin(e^x)\,\varphi'(x)\,dx$. But $(1+x^2)^{-N}f$ is not integrable for any $N$, so this is not an instance of Proposition~\ref{prop:functions-tempered-distributions}.
@@ -59,6 +60,7 @@ By (2) we identify a tempered distribution with its restriction to $\mathcal{D}(
 
 \begin{theorem}[Fourier transform of a distribution with compact support]\label{thm:fourier-compact-support}
 \uses{def:support-distribution, thm:distributions-compact-support, def:tempered-operations}
+\origin{\cite[Lemma~14.4, p.~180, (14.24), p.~189, Theorem~14.24, pp.~191--192, and Theorem~18.1, pp.~287--288]{DuistermaatKolk2010} (without the factor $(2\pi)^{-n/2}$, and with the estimate for $\alpha=0$)}
 \source{\cite[Example~7.12(a) and Theorem~7.23(a)]{Rudin1991}}
 Let $u$ be a distribution on $\mathbb{R}^n$ with compact support, and let $k$ be its order.
 \begin{enumerate}
@@ -89,6 +91,7 @@ For example, $\widehat\delta_a(\xi)=(2\pi)^{-n/2}e^{-ia\cdot\xi}$ for $a\in\math
 
 \begin{definition}[Convolution of a tempered distribution]\label{def:convolution-tempered}
 \uses{def:tempered-distribution, def:schwartz-space}
+\origin{\cite[Lemma~5.14, p.~106]{Grubb2009} (as the tempered distribution $\psi\mapsto u(\tilde g*\psi)$, where $\tilde g(x)=g(-x)$)}
 \source{\cite[Section~7.18 and Theorem~7.19]{Rudin1991}}
 Let $u\in\mathcal{S}'$ and $g\in\mathcal{S}$. The \emph{convolution} $g*u$ is the function on $\mathbb{R}^n$ with $(g*u)(x)=u(g(x-\cdot))$, where $g(x-\cdot)$ is the function $y\mapsto g(x-y)$ in $\mathcal{S}$.
 \end{definition}
@@ -97,6 +100,7 @@ For a test function $g$ this is the convolution of Definition~\ref{def:convoluti
 
 \begin{theorem}[Properties of the convolution]\label{thm:convolution-tempered}
 \uses{def:convolution-tempered, def:tempered-operations}
+\origin{\cite[Lemma~5.14, p.~106, and Theorem~5.18, p.~107]{Grubb2009} (sketches for the derivatives in item (1) and for item (3), without the factor $(2\pi)^{n/2}$)}
 \source{\cite[Theorem~7.19]{Rudin1991}}
 Let $u\in\mathcal{S}'$ and $g\in\mathcal{S}$, and let $N$ and $C$ be numbers with $|u(\varphi)|\le C\,p_N(\varphi)$ for all $\varphi\in\mathcal{S}$.
 \begin{enumerate}
@@ -147,6 +151,7 @@ For $|z|\le\varepsilon$ the absolute value of the difference in the integral is 
 
 \begin{corollary}[Approximation by test functions]\label{cor:approximation-tempered}
 \uses{def:tempered-distribution, def:convolution-tempered}
+\origin{\cite[p.~189]{DuistermaatKolk2010} (a sketch, with the functions $\varrho_{1/j}*(\chi(x/j)\,u)$ in place of $f_j$)}
 Let $u\in\mathcal{S}'$, and let $\chi$ be a test function on $\mathbb{R}^n$ that is equal to $1$ on the unit ball. The functions $f_j(x)=\chi(x/j)\,(\varrho_{1/j}*u)(x)$ with $j\ge1$ are test functions, and $f_j\to u$ in $\mathcal{S}'$ for $j\to\infty$.
 \end{corollary}
 
@@ -165,7 +170,7 @@ The support of the Fourier transform of a tempered distribution is also called i
 
 \begin{theorem}[Polynomials and the spectrum]\label{thm:tempered-spectrum-point}
 \uses{def:tempered-operations, def:support-distribution}
-\origin{\cite[p.~23]{Schwartz1948} (for $\xi_0=0$, without proof)}
+\origin{\cite[p.~23]{Schwartz1948} (for $\xi_0=0$, without proof); \cite[(14.36) and the text after it, p.~193]{DuistermaatKolk2010} (for finite sets in place of $\{\xi_0\}$)}
 Let $u\in\mathcal{S}'$ and $\xi_0\in\mathbb{R}^n$. Then $\operatorname{supp}\widehat u\subseteq\{\xi_0\}$ if and only if $u$ is a function $p(x)\,e^{ix\cdot\xi_0}$ with a polynomial $p$ with complex coefficients. In particular $\operatorname{supp}\widehat u\subseteq\{0\}$ if and only if $u$ is a polynomial.
 \end{theorem}
 
@@ -190,7 +195,7 @@ The hypothesis that $u$ is tempered is needed. The function $e^{x_1}\cos x_2$ on
 
 \begin{theorem}[Structure of tempered distributions]\label{thm:structure-tempered}
 \uses{def:tempered-distribution, def:tempered-operations}
-\origin{\cite[p.~12]{Schwartz1948} (with one derivative and without proof)}
+\origin{\cite[p.~12]{Schwartz1948} (with one derivative and without proof); \cite[Theorem~17.10, pp.~275--276]{DuistermaatKolk2010} (item (2), in the form $u=(1-\Delta)^Mf$ with one function $f$)}
 \source{\cite[Theorem~V.10]{ReedSimon1980} (with one derivative); \cite[Theorem~25.4]{Treves1967}}
 Let $u\in\mathcal{S}'$.
 \begin{enumerate}
@@ -234,7 +239,7 @@ The functions $f\,\partial^{\alpha-\beta}q$ are continuous, and they are bounded
 
 Schwartz introduced tempered distributions in his paper of 1947--1948 under the name \emph{distributions sphériques}, because they are the distributions on $\mathbb{R}^n$ that can be extended to a sphere of dimension $n$, which arises from $\mathbb{R}^n$ by adjoining a point \cite[pp.~10--12]{Schwartz1948}. He names the lectures of Bochner of 1932 as closely related. The paper contains the criterion of Proposition~\ref{prop:tempered-as-distributions}(3), in terms of sequences. It states without proof that every tempered distribution is a derivative of the product of a polynomial and a bounded continuous function \cite[p.~12]{Schwartz1948}, and that the Fourier transforms of the distributions with compact support are the entire functions of exponential type that are of polynomial growth on $\mathbb{R}^n$, in analogy to a theorem of Paley and Wiener \cite[pp.~18--19]{Schwartz1948}. The spectrum of a tempered distribution is defined there as the support of its Fourier transform \cite[p.~22]{Schwartz1948}. From the fact that the polynomials are the distributions with spectrum in the origin, Schwartz deduces that Laplace's equation has no tempered solutions except the harmonic polynomials, and he also deduces Liouville's theorem \cite[p.~23]{Schwartz1948}.
 
-Reed and Simon prove the structure theorem by means of expansions in Hermite functions \cite[Section~V.3]{ReedSimon1980}. Treves proves it by arguments similar to those for the structure of general distributions \cite[Theorem~25.4]{Treves1967}. Rudin's book has the results on convolutions and on distributions with compact support, with the measure $(2\pi)^{-n/2}\,dx$ in place of Lebesgue measure \cite[Chapter~7]{Rudin1991}.
+Reed and Simon prove the structure theorem by means of expansions in Hermite functions \cite[Section~V.3]{ReedSimon1980}. Treves proves it by arguments similar to those for the structure of general distributions \cite[Theorem~25.4]{Treves1967}. Duistermaat and Kolk convolve the distribution with a fundamental solution of a power of $1-\Delta$, and so they write it as $(1-\Delta)^Mf$ with one continuous function $f$ of at most polynomial growth \cite[Theorem~17.10, pp.~275--276]{DuistermaatKolk2010}. Rudin's book has the results on convolutions and on distributions with compact support, with the measure $(2\pi)^{-n/2}\,dx$ in place of Lebesgue measure \cite[Chapter~7]{Rudin1991}.
 
 % formalisation-note
 

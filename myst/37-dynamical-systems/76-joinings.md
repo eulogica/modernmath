@@ -555,6 +555,15 @@ the negative (Example 5, p. 120 of {cite}`Rudolph1979`). Glasner, Host, and Rudo
 every ergodic joining of two copies is the product measure or the graph joining of an isomorphism of the map with itself (p. 132 of
 {cite}`GlasnerHostRudolph1992`).
 
+In Glasner's book of 2003 joinings are the leading theme, and the general results of its first part are on the actions of countable groups
+on standard probability spaces (p. 3 of {cite}`Glasner2003`). The book represents two ergodic actions by continuous actions on Cantor
+spaces, and calls it clear that the set of their joinings is then compact in the weak topology. It proves that a sequence of joinings
+$\omega_n$ converges to a joining $\omega$ if and only if $\omega_n(A\times B)\to\omega(A\times B)$ for all measurable sets $A$ and $B$, so
+that the topology does not depend on the representation, and that the ergodic joinings are the extreme points (Definition 6.1 and Theorem
+6.2, pp. 125–126 of {cite}`Glasner2003`). The book also characterises the joinings that are given by isomorphisms (Theorem 6.5, p. 128 of
+{cite}`Glasner2003`), and proves that an action is ergodic if and only if it is disjoint from every action by identity maps (Theorem 6.26,
+p. 143 of {cite}`Glasner2003`).
+
 Joinings are the subject of a survey of de la Rue, for invertible maps of standard probability spaces {cite:p}`delaRue2006Introduction`, and
 of a section in the book of Host and Kra (Chapter 3, Section 5 of {cite}`HostKra2018`). In the survey are the topology of
 {prf:ref}`thm-space-of-joinings` and the statement that it is compact and metrizable (Section 1.3 of {cite}`delaRue2006Introduction`), the
