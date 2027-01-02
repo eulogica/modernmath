@@ -154,7 +154,9 @@
       respect to a filtration, and if its expected absolute values are bounded, it
       [converges](60-probability/18-convergence-of-martingales) almost surely. In
       [continuous time](60-probability/23-martingales-in-continuous-time) the same holds for
-      martingales with right-continuous paths.
+      martingales with right-continuous paths. A
+      [local martingale](60-probability/27-local-martingales) becomes a martingale if it is
+      stopped at suitable times, which can be chosen as late as one likes.
       The bounded differences inequality, for functions of independent variables, is on the page
       on martingales.
     - >-
@@ -186,6 +188,9 @@
         - entry: 60-probability/23-martingales-in-continuous-time
           text: Martingales in continuous time
           about: Right-continuous paths, inequalities, and optional sampling.
+        - entry: 60-probability/27-local-martingales
+          text: Local martingales
+          about: Processes that are martingales up to late stopping times.
     - heading: Processes in continuous time
       entries:
         - entry: 60-probability/19-gaussian-processes

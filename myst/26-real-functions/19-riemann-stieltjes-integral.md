@@ -107,8 +107,11 @@ Let $f$, $\tilde f$, $g$, and $\tilde g$ be functions on $[a,b]$, and let $\alph
 :::
 
 :::{prf:proof}
-The sums satisfy the formulas in (1), and $|S(f,g;\pi,\xi)|\leq\sup|f|\sum_i|g(t_i)-g(t_{i-1})|\leq\sup|f|\cdot V(g)$. This gives (1) and
-(3).
+The sums satisfy the formulas in (1), and this gives (1). Item (3) follows from
+
+$$
+|S(f,g;\pi,\xi)|\leq\sup_{[a,b]}|f|\sum_i|g(t_i)-g(t_{i-1})|\leq\sup_{[a,b]}|f|\cdot V(g).
+$$
 
 (2) Let $\varepsilon>0$, and let $\delta>0$ be such that the sums for two tagged partitions of $[a,b]$ with a mesh smaller than $\delta$
 differ by less than $\varepsilon$. We fix a tagged partition $\rho$ of $[c,b]$ with a mesh smaller than $\delta$. Two tagged partitions
@@ -168,8 +171,10 @@ increment $\Delta_Jg$ of $g$. The increment of $g$ over $[t_{i-1},t_i]$ is the s
 lie in $[t_{i-1},t_i]$, so that
 
 $$
-|S(f,g;\pi,\xi)-S(f,g;\pi',\xi')|=\Bigl|\sum_i\sum_{J\subseteq[t_{i-1},t_i]}(f(\xi_i)-f(\xi'_J))\,\Delta_Jg\Bigr|
-\leq w_f(|\pi|)\sum_J|\Delta_Jg|\leq w_f(|\pi|)\,V(g).
+\begin{aligned}
+|S(f,g;\pi,\xi)-S(f,g;\pi',\xi')|&=\Bigl|\sum_i\sum_{J\subseteq[t_{i-1},t_i]}(f(\xi_i)-f(\xi'_J))\,\Delta_Jg\Bigr|\\
+&\leq w_f(|\pi|)\sum_J|\Delta_Jg|\leq w_f(|\pi|)\,V(g).
+\end{aligned}
 $$
 
 If $(\pi_1,\xi_1)$ and $(\pi_2,\xi_2)$ are any tagged partitions with a mesh of at most $\delta$, we compare both with a tagged partition
@@ -328,7 +333,10 @@ $[t,s]$ for $s>t$.
 (3) For a tagged partition of $[a,b]$ we have
 
 $$
-|S(k,h;\pi,\xi)-S(kf,g;\pi,\xi)|=\Bigl|\sum_ik(\xi_i)\int_{t_{i-1}}^{t_i}(f-f(\xi_i))\,dg\Bigr|\leq\max_{[a,b]}|k|\cdot w_f(|\pi|)\,V(g).
+\begin{aligned}
+|S(k,h;\pi,\xi)-S(kf,g;\pi,\xi)|&=\Bigl|\sum_ik(\xi_i)\int_{t_{i-1}}^{t_i}(f-f(\xi_i))\,dg\Bigr|\\
+&\leq\max_{[a,b]}|k|\cdot w_f(|\pi|)\,V(g).
+\end{aligned}
 $$
 
 For $|\pi|\to0$ the two sums converge to the two integrals.
@@ -379,7 +387,10 @@ $x,y\in K$ with $|y-x|\leq r$. The segment from $x$ to $y$ lies in $K_r$. By the
 $\theta\mapsto F(x+\theta(y-x))$ on $[0,1]$, there is a point $z$ of the segment with $F(y)-F(x)=\nabla F(z)\cdot(y-x)$. Hence
 
 $$
-|F(y)-F(x)-\nabla F(x)\cdot(y-x)|\leq|\nabla F(z)-\nabla F(x)|\,|y-x|,\qquad|F(y)-F(x)|\leq M|y-x|.
+\begin{aligned}
+|F(y)-F(x)-\nabla F(x)\cdot(y-x)|&\leq|\nabla F(z)-\nabla F(x)|\,|y-x|,\\
+|F(y)-F(x)|&\leq M|y-x|.
+\end{aligned}
 $$
 
 Since $|z-x|\leq|y-x|$, the uniform continuity gives (1). If $|y-x|>r$, then $|F(y)-F(x)|\leq(2/r)\max_K|F|\cdot|y-x|$. This and the
@@ -413,7 +424,10 @@ $\rho$ be the number in part (1) of the lemma. Let $\pi$ be a partition whose me
 $i$. Then
 
 $$
-\Bigl|F(g(b))-F(g(a))-\sum_i\nabla F(g(t_{i-1}))\cdot(g(t_i)-g(t_{i-1}))\Bigr|\leq\varepsilon\sum_i|g(t_i)-g(t_{i-1})|\leq\varepsilon V,
+\begin{aligned}
+\Bigl|F(g(b))-F(g(a))-\sum_i\nabla F(g(t_{i-1}))\cdot(g(t_i)-g(t_{i-1}))\Bigr|&\leq\varepsilon\sum_i|g(t_i)-g(t_{i-1})|\\
+&\leq\varepsilon V,
+\end{aligned}
 $$
 
 because $F(g(b))-F(g(a))$ is the sum of the increments of $F\circ g$. The functions $t\mapsto\partial_jF(g(t))$ are continuous. So for
@@ -452,12 +466,14 @@ So $y=z$.
 :label: thm-chain-rule-for-functions-of-bounded-variation-with-jumps
 
 Let $g=(g_1,\dots,g_d)\colon[a,b]\to\mathbb{R}^d$ be right-continuous, with components of bounded variation, and let
-$F\colon U\to\mathbb{R}$ be continuously differentiable on an open set $U\subseteq\mathbb{R}^d$ that contains the closure of $g([a,b])$.
-Then $F\circ g$ is right-continuous and of bounded variation, and
+$U\subseteq\mathbb{R}^d$ be an open set that contains the closure of $g([a,b])$. Let $F\colon U\to\mathbb{R}$ be continuously
+differentiable. Then $F\circ g$ is right-continuous and of bounded variation, and
 
 $$
-F(g(b))-F(g(a))=\int_{(a,b]}\nabla F(g(t-))\cdot d\mu_g(t)
-+\sum_{a<t\leq b}\Bigl(F(g(t))-F(g(t-))-\nabla F(g(t-))\cdot\Delta g(t)\Bigr).
+\begin{aligned}
+F(g(b))-F(g(a))={}&\int_{(a,b]}\nabla F(g(t-))\cdot d\mu_g(t)\\
+&+\sum_{a<t\leq b}\Bigl(F(g(t))-F(g(t-))-\nabla F(g(t-))\cdot\Delta g(t)\Bigr).
+\end{aligned}
 $$
 
 Here $\mu_g=(\mu_{g_1},\dots,\mu_{g_d})$. In the sum at most countably many terms are not $0$, and it converges absolutely.
@@ -546,6 +562,7 @@ with jumps is the simplest case of the substitution rule for semimartingales, fo
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. Both libraries treat integrals with respect to the vector measure
 of a function of bounded variation, in the files `Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean` and
-`Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean`, and in the directory `TauCeti/MeasureTheory/VectorMeasure`. The sums of
-products of increments are in the file `TauCeti/Analysis/QuadraticSums/BoundedVariation.lean`. The definition of the integral by
-Riemann–Stieltjes sums was not found in either library at these commits.
+`Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean`, and in the directory `TauCeti/MeasureTheory/VectorMeasure`. There the file
+`RiemannSums.lean` contains the convergence of the Riemann–Stieltjes sums for a right-continuous function of bounded variation. The sums
+of products of increments are in the file `TauCeti/Analysis/QuadraticSums/BoundedVariation.lean`. A definition of the integral as the
+limit of these sums was not found in either library at these commits.

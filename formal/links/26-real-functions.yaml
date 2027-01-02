@@ -2046,3 +2046,83 @@ thm:stokes-theorem-for-surfaces:
       manifold with boundary. The formulation with the curl of a vector field and
       with the surface measure was not found in Tau Ceti at this commit.
     checked: 2026-12-29
+
+# 19-riemann-stieltjes-integral
+
+thm:existence-of-the-riemann-stieltjes-integral:
+  - decl: [BoundedVariationOn.tendsto_sum_tagged_sub,
+      MeasureTheory.VectorMeasure.norm_sum_sub_setIntegral_Ioc_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the convergence of the sums for a function g of bounded
+      variation that is continuous from the right, with values in Banach
+      spaces. The limit is an integral with respect to the vector measure of g.
+      The second is the estimate of the error, for a general vector measure and
+      with the oscillation of f on the intervals of the partition. Functions g
+      that are not continuous from the right are not treated.
+    checked: 2027-01-02
+
+thm:riemann-stieltjes-and-lebesgue-stieltjes-integrals:
+  - decl: BoundedVariationOn.tendsto_sum_tagged_sub
+    source: tauceti
+    match: partial
+    note: >-
+      This is the last claim of (1), for a function g that is continuous from
+      the right at all points of the interval. The functions may have values in
+      Banach spaces.
+    checked: 2027-01-02
+
+thm:integration-by-parts-for-riemann-stieltjes-integrals:
+  - decl: BoundedVariationOn.setIntegral_Icc_leftLim_vectorMeasure_eq_sub
+    match: related
+    note: >-
+      The formula for two functions of bounded variation and for the integrals
+      with respect to their vector measures, where one function is replaced by
+      its left limits and the other by its right limits. In the theorem only one
+      of the integrals is assumed to exist.
+    checked: 2027-01-02
+  - decl: BoundedVariationOn.setIntegral_Ioc_vectorMeasureIcc_eq_sub
+    source: tauceti
+    match: partial
+    note: >-
+      The case of two continuous functions of bounded variation, for integrals
+      with respect to their vector measures.
+    checked: 2027-01-02
+
+prop:indefinite-riemann-stieltjes-integral:
+  - decl: [BoundedVariationOn.continuousOn_Icc_primitive_Ioc_vectorMeasure,
+      BoundedVariationOn.tendstoUniformlyOn_sum_tagged_min_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the continuity in (2), for a function g that is continuous at
+      the points of (a, b]. The second says that the sums converge to the
+      integral uniformly in the upper limit, which is not stated in the
+      proposition. Items (1) and (3) are not among the declarations.
+    checked: 2027-01-02
+
+prop:sums-of-products-of-increments:
+  - decl: [BoundedVariationOn.sum_dist_mul_dist_le,
+      UniformContinuousOn.tendsto_sum_dist_mul_dist_of_boundedVariationOn,
+      UniformContinuousOn.tendsto_sum_sub_mul_sub_of_boundedVariationOn]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the estimate, with a bound of the increments of f in the place
+      of the modulus of continuity, and the second is the convergence to 0. The
+      functions have values in pseudometric spaces. The third is the convergence
+      for real functions without the absolute values; for f = g it is the last
+      claim.
+    checked: 2027-01-02
+
+thm:chain-rule-for-continuous-functions-of-bounded-variation:
+  - decl: BoundedVariationOn.setIntegral_deriv_comp_vectorMeasureIcc
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for one function g, which means for d = 1, and for the integral
+      with respect to the vector measure of g. The function F has to be
+      continuously differentiable only on the image of g. Several functions and
+      the additional variable t of (2) are not treated.
+    checked: 2027-01-02

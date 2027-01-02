@@ -2536,3 +2536,126 @@ thm:existence-of-gaussian-processes:
       function c is positive semidefinite is stated for the matrix with
       the entries c(s,t), whose index set T may be infinite.
     checked: 2026-12-29
+
+# 27-local-martingales
+
+def:local-martingale:
+  - decl: [ProbabilityTheory.IsLocalizingSequence, ProbabilityTheory.Locally]
+    match: partial
+    note: >-
+      The first is a localising sequence. The second says for a property p of
+      processes that a process has it locally, and a local martingale has locally
+      the property of being a martingale. The stopped process is multiplied by
+      the indicator function of the event that the stopping time is positive, and
+      X₀ is not subtracted. For processes with X₀ measurable with respect to the
+      first σ-algebra this gives the same notion, up to the continuity of the
+      paths from the right, which is not part of it. A name for local martingales
+      was not found in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: MeasureTheory.StronglyMeasurable.locally_martingale_sub_initialValue_iff
+    source: tauceti
+    match: related
+    note: >-
+      If X₀ is measurable with respect to the first σ-algebra, then X is locally a
+      martingale in the sense of Mathlib if and only if X − X₀ is one.
+    checked: 2027-01-02
+
+prop:rules-for-local-martingales:
+  - decl: [ProbabilityTheory.Locally.martingale_add_initial,
+      ProbabilityTheory.Locally.martingale_smul_initial,
+      MeasureTheory.IsStronglyProgressive.locally_martingale_stoppedProcess,
+      MeasureTheory.IsStronglyProgressive.locally_locally_martingale_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      In this order: the two last claims of (1), the first claim of (2), and (4).
+      The last one is stated for a right-continuous filtration. Items (3) and (5)
+      are not among the declarations.
+    checked: 2027-01-02
+
+prop:dominated-local-martingales:
+  - decl: [MeasureTheory.StronglyAdapted.martingale_of_locally_martingale_of_dominated,
+      MeasureTheory.StronglyAdapted.martingale_of_locally_martingale_of_bounded]
+    source: tauceti
+    match: general
+    note: >-
+      The two declarations are the two claims, for processes with values in a
+      Banach space and for linearly ordered index sets with a least element.
+    checked: 2027-01-02
+
+prop:reduction-to-bounded-martingales:
+  - decl: ProbabilityTheory.Locally.exists_isLocalizingSequence_bounded_martingale
+    source: tauceti
+    match: partial
+    note: >-
+      There is a localising sequence for which the stopped processes are bounded
+      martingales. The stopping times are not given in the statement.
+    checked: 2027-01-02
+
+prop:nonnegative-local-martingales:
+  - decl: MeasureTheory.StronglyAdapted.supermartingale_of_locally_martingale_of_nonneg
+    source: tauceti
+    match: partial
+    note: >-
+      This is the first claim. The criterion with the expectations is not part of
+      it.
+    checked: 2027-01-02
+
+def:processes-of-class-d:
+  - decl: [TauCeti.IsClassD, TauCeti.IsClassDL]
+    source: tauceti
+    match: definition
+    note: >-
+      In the definition of class (D) only bounded stopping times are used, and not
+      all finite ones. For processes with right-continuous paths this gives the
+      same class, because X_τ is the limit of the values at the times min(τ, n).
+      The paths are not assumed to be continuous from the right.
+    checked: 2027-01-02
+
+thm:local-martingales-and-uniform-integrability:
+  - decl: [MeasureTheory.Martingale.isClassDL_of_ae_isRightContinuous,
+      TauCeti.isClassD_of_ae_eq_condExp,
+      MeasureTheory.StronglyAdapted.martingale_of_uniformIntegrable_stoppedProcess]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two say that martingales are of class (DL), and that the
+      martingales of the conditional expectations of one integrable variable are
+      of class (D). In the third, which is for the converse, the values of the
+      stopped processes at every time are assumed to be uniformly integrable. This
+      follows from class (DL), but the implication from class (DL) to the
+      martingale property was not found in Tau Ceti at this commit.
+    checked: 2027-01-02
+
+prop:limits-of-continuous-local-martingales:
+  - decl: MeasureTheory.exists_continuous_martingale_of_cauchySeq_Lp
+    source: tauceti
+    match: related
+    note: >-
+      The limit of continuous martingales that form a Cauchy sequence in L^p for
+      every time, with uniform convergence on bounded intervals in probability and
+      with a subsequence that converges almost surely. In the proposition the
+      processes are local martingales, and the convergence in probability is the
+      assumption.
+    checked: 2027-01-02
+
+thm:hilbert-space-of-continuous-martingales:
+  - decl: MeasureTheory.exists_continuous_martingale_of_cauchySeq_Lp
+    source: tauceti
+    match: partial
+    note: >-
+      This is the main step of the completeness in (2): a sequence of continuous
+      martingales that is a Cauchy sequence in L² for every time converges to a
+      martingale with almost surely continuous paths. The filtration need not be
+      complete. The Hilbert space and item (1) are not in the declaration.
+    checked: 2027-01-02
+
+thm:continuous-local-martingales-of-finite-variation:
+  - decl: [MeasureTheory.Martingale.indist_initial_of_boundedVariationOn_of_bound,
+      MeasureTheory.Martingale.ae_eq_of_boundedVariationOn_of_bound]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a martingale M for which M_t − M_0 is bounded for every t. The
+      second declaration is for one interval of time.
+    checked: 2027-01-02
