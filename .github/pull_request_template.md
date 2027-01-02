@@ -4,23 +4,20 @@ keep your address private. -->
 
 ## What this changes
 
-<!-- Which pages or statements, and why. -->
+<!-- Give a page or statement tag where possible. Say what changes and why.
+For a change of meaning, name the affected uses and any uncertainty. -->
 
-## Sources
+## Evidence and checks
 
-<!-- The exact passages that you read for new or revised mathematical claims and for historical
-reports; say which reports are indirect. Check a new record against the publisher, MathSciNet,
-zbMATH or arXiv, and add it to the right file in references/ (AGENTS.md, "Rules for content",
-rule 2). -->
+<!-- Keep only the items that apply. Give the passages read, commands run, and results.
+Say which checks remain for a maintainer. Leave unresolved items visible. -->
 
-## Checklist
+- [ ] **Page text.** Both editions agree in wording, hypotheses, conclusions, and proof order. I identified any format-specific change. I checked the opening on its own and the affected links, lists, and displays. For MyST files of 250 KB or more I checked the rendered content against the 2 MB limit.
+- [ ] **Mathematics.** I checked the argument, affected uses, and relevant boundary cases. Each omitted argument has a precise proof locator. I rechecked affected formal correspondences and flags against the whole claim.
+- [ ] **Sources and History.** I looked for sources for new or revised mathematics, cited verified passages in the versions read, and identified any remaining gaps. I distinguished indirect reports in the History, checked new bibliography records, and followed the rule on reporting flawed proofs.
+- [ ] **Dependencies and labels.** Statements and proofs each list their own dependencies where present. New statements have labels and matching MyST twins. I committed the appended tags and preserved all earlier assignments.
+- [ ] **New or reorganised pages.** I checked the MSC codes, guides, area introductions, reading order, and old links in both editions.
+- [ ] **Source checks.** I checked house style and MyST syntax where applicable, protecting literal brackets and asterisks after line breaks and preserving intentional spacing such as `\\[2pt]`.
 
-- [ ] The LaTeX and MyST versions of each changed page say the same thing.
-- [ ] Every new statement has a `\label`. Each new statement and proof lists its dependencies, where it has any, in its own `\uses{...}` line. The updated `latex/tags` file is committed (existing lines unchanged).
-- [ ] The attributions were checked against the original works, and a historical report taken from another work is given as one, in the History (AGENTS.md, "Rules for content", rules 1 and 2).
-- [ ] The text of each changed page names people only in the names of mathematical objects and cites no work; its History credits the original authors (`python3 latex/tools/house_style.py`; AGENTS.md, "People, works and links").
-- [ ] For each new or mathematically revised definition, result or proof, sources were looked for, and the exact places that were read are given; where no source was found, the line is left out. A flawed proof is recorded only with the work that reports the fault, or with the editor's approval and the words "noted by ModernMath" (AGENTS.md, "Sources of the statements").
-- [ ] No LaTeX stands outside formulas in the MyST pages, no text after a list stands in its last item, and no `[` or `*` comes after `\\` in a formula (`python3 latex/tools/check_myst.py`).
-- [ ] Each changed page opens with a sentence that says what its topic is and makes sense alone, and is under 2 MB on the web; if its MyST file is 250 KB or more, the size was checked in the build (CONTRIBUTING.md, "Writing pages that readers find").
-- [ ] For a page that is new, moved or on another topic: the guide of its sub-area (`msc/guides/<NN>.yaml`) and the line of the sub-area in the introduction of the area, in both versions, fit it (AGENTS.md, "The pages of areas, sub-areas and subjects").
-- [ ] The build workflow passes.
+<!-- The build workflow must pass before merge. The editor reviews the mathematics,
+sources, and any unresolved evidence or flag discrepancy. See CONTRIBUTING.md and AGENTS.md. -->
