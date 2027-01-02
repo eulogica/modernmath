@@ -459,7 +459,10 @@ infinite.
 1. Let $G$ be a class function defined on the class of all sets. There is exactly
    one class function $F$ on $\mathrm{Ord}$ with $F(\alpha)=G(F|\alpha)$ for every
    ordinal $\alpha$, where $F|\alpha$ is the restriction of $F$ to $\alpha$.
-1. Let $a$ be a set and let $S$ and $L$ be class functions of two variables. There
+1. Let $a$ be a set, let $S$ be a class function of two variables such that
+   $S(\alpha,x)$ is defined for every ordinal $\alpha$ and every set $x$, and let $L$ be one
+   such that $L(\lambda,t)$ is defined for every limit ordinal $\lambda$ and every function
+   $t$ with domain $\lambda$. There
    is exactly one class function $F$ on $\mathrm{Ord}$ with $F(0)=a$,
    $F(\alpha+1)=S(\alpha,F(\alpha))$ for every ordinal $\alpha$, and
    $F(\lambda)=L(\lambda,F|\lambda)$ for every limit ordinal $\lambda$.
@@ -560,7 +563,7 @@ Let $F$ and $G$ be class functions from $\mathrm{Ord}$ to $\mathrm{Ord}$.
 1. If $F$ is normal and $\lambda$ is a limit ordinal, then $F(\lambda)$ is a limit
    ordinal.
 1. If $F$ is normal and $X$ is a nonempty set of ordinals, then
-   $F(\sup X)=\sup F(X)$.
+   $F(\sup X)=\sup_{\xi\in X}F(\xi)$.
 1. If $F$ and $G$ are normal, then $G\circ F$ is normal.
 1. If $F$ is normal and $\beta\geq F(0)$, then there is exactly one ordinal $\alpha$
    with $F(\alpha)\leq\beta<F(\alpha+1)$, and it is the greatest ordinal $\alpha$ with
@@ -586,12 +589,12 @@ $\beta<\alpha$ is possible, so $\alpha<\beta$.
 no greatest element, since $F(\xi)<F(\xi+1)$ and $\xi+1<\lambda$ for $\xi<\lambda$. The
 statement follows from {prf:ref}`prop-supremum-ordinals`(3).
 
-(4) If $X$ has a greatest element $\mu$, then $\sup X=\mu$ and $F(\mu)$ is the
-greatest element of $F(X)$. Otherwise $\lambda=\sup X$ is a limit ordinal and
+(4) Put $F[X]=\{F(\xi):\xi\in X\}$. If $X$ has a greatest element $\mu$, then $\sup X=\mu$
+and $F(\mu)$ is the greatest element of $F[X]$. Otherwise $\lambda=\sup X$ is a limit ordinal and
 $\xi<\lambda$ for every $\xi\in X$, by {prf:ref}`prop-supremum-ordinals`(3);
-hence $\sup F(X)\leq F(\lambda)$. If $\xi<\lambda$, then $\xi<\eta$ for some
-$\eta\in X$ and $F(\xi)<F(\eta)\leq\sup F(X)$; so
-$F(\lambda)=\sup_{\xi<\lambda}F(\xi)\leq\sup F(X)$.
+hence $\sup F[X]\leq F(\lambda)$. If $\xi<\lambda$, then $\xi<\eta$ for some
+$\eta\in X$ and $F(\xi)<F(\eta)\leq\sup F[X]$; so
+$F(\lambda)=\sup_{\xi<\lambda}F(\xi)\leq\sup F[X]$.
 
 (5) The composite is strictly increasing. If $\lambda$ is a limit ordinal, then (4) for
 $G$ and the set $X=\{F(\xi):\xi<\lambda\}$ gives
@@ -599,7 +602,7 @@ $G(F(\lambda))=G(\sup X)=\sup_{\xi<\lambda}G(F(\xi))$.
 
 (6) The class $A=\{\xi:F(\xi)\leq\beta\}$ contains $0$, and by (2) its elements
 satisfy $\xi\leq F(\xi)\leq\beta$. So $A$ is a nonempty set. Let $\alpha=\sup A$. By
-(4), $F(\alpha)=\sup F(A)\leq\beta$, so $\alpha$ is the greatest element of $A$, and
+(4), $F(\alpha)=\sup_{\xi\in A}F(\xi)\leq\beta$, so $\alpha$ is the greatest element of $A$, and
 $\beta<F(\alpha+1)$. If $F(\alpha')\leq\beta<F(\alpha'+1)$, then $\alpha'\leq\alpha$,
 and $F(\alpha)<F(\alpha'+1)$ gives $\alpha<\alpha'+1$ by (2); so $\alpha'=\alpha$.
 
@@ -1013,9 +1016,11 @@ $$
 :::
 
 :::{prf:proof}
-By {prf:ref}`thm-order-type`(2) let $V=\alpha$ and $W=\beta$ be ordinals. Define
-$f\colon\alpha\oplus\beta\to\alpha+\beta$ by $f(\xi)=\xi$ for $\xi\in\alpha$ and
-$f(\eta)=\alpha+\eta$ for $\eta\in\beta$. Since $\xi<\alpha\leq\alpha+\eta$ and
+By {prf:ref}`thm-order-type`(2) let $V=\alpha$ and $W=\beta$ be ordinals. Let
+$\iota_0\colon\alpha\to\alpha\oplus\beta$ and $\iota_1\colon\beta\to\alpha\oplus\beta$ be
+the two injections into the disjoint union. Define
+$f\colon\alpha\oplus\beta\to\alpha+\beta$ by $f(\iota_0(\xi))=\xi$ for $\xi\in\alpha$ and
+$f(\iota_1(\eta))=\alpha+\eta$ for $\eta\in\beta$. Since $\xi<\alpha\leq\alpha+\eta$ and
 $\eta\mapsto\alpha+\eta$ is strictly increasing, $f$ is strictly increasing, with
 values in $\alpha+\beta$. It is onto: if $\alpha\leq\zeta<\alpha+\beta$, then
 $\zeta=\alpha+\eta$ for some $\eta$ by {prf:ref}`thm-ordinal-division`(1), and
@@ -1026,6 +1031,7 @@ $\xi<\alpha$ and $\eta<\eta'$, then
 $$
 \alpha\eta+\xi<\alpha\eta+\alpha=\alpha(\eta+1)\leq\alpha\eta'.
 $$
+If $\xi<\xi'<\alpha$, then $\alpha\eta+\xi<\alpha\eta+\xi'$.
 Hence $g$ is strictly increasing, and, with $\eta'=\beta$, its values are smaller than
 $\alpha\beta$. It is onto: if $\zeta<\alpha\beta$, then $\alpha\geq1$ and
 $\zeta=\alpha\eta+\xi$ with $\xi<\alpha$ by {prf:ref}`thm-ordinal-division`(2), and
@@ -1070,8 +1076,10 @@ $\delta=\gamma k$ for some $\gamma$, $m$, and $k$. Hence $\beta=\gamma(m+k)$.
 Let $C$ be an unbounded class of ordinals. The *enumerating function* of $C$ is the
 class function $F_C$ on $\mathrm{Ord}$ defined by recursion
 ({prf:ref}`thm-transfinite-induction`(3)): $F_C(\alpha)$ is the least element of $C$
-that is greater than $F_C(\xi)$ for every $\xi<\alpha$. Such an element exists, because
-the set $\{F_C(\xi):\xi<\alpha\}$ has an upper bound and $C$ is unbounded. The class
+that is greater than $F_C(\xi)$ for every $\xi<\alpha$. Such an element exists: the class
+$\{F_C(\xi):\xi<\alpha\}$ is a set by replacement, so it has an upper bound
+({prf:ref}`prop-supremum-ordinals`(6)); as $C$ is unbounded, it has elements greater
+than this bound, and there is a least one ({prf:ref}`thm-order-type`(1)). The class
 $C$ is *closed* if $\sup X\in C$ for every nonempty set $X\subseteq C$.
 :::
 
@@ -1113,9 +1121,9 @@ $\sigma=\sup_{\xi<\lambda}F_C(\xi)$ is in $C$ and
 $F_C(\xi)<F_C(\xi+1)\leq\sigma$ for every $\xi<\lambda$; so
 $F_C(\lambda)\leq\sigma$. The reverse inequality holds because $F_C$ is strictly
 increasing. Conversely, let $F_C$ be normal and let $X\subseteq C$ be a nonempty set.
-By (1), $X=F_C(Y)$ for the class $Y=\{\alpha:F_C(\alpha)\in X\}$, which is bounded by
-$\sup X$ and so is a nonempty set. By {prf:ref}`prop-normal-function-basic`(4),
-$\sup X=F_C(\sup Y)\in C$.
+By (1), $X=\{F_C(\alpha):\alpha\in Y\}$ for the class $Y=\{\alpha:F_C(\alpha)\in X\}$, which
+is bounded by $\sup X$ and so is a nonempty set. By
+{prf:ref}`prop-normal-function-basic`(4), $\sup X=F_C(\sup Y)\in C$.
 :::
 
 (sec-well-ordering-zorn)=
@@ -1292,7 +1300,10 @@ is defined for nondecreasing sequences (Definition 2.17 of {cite}`Jech2003`). At
 sequence of the powers falls from $1$ to $0$ at the first step; here the supremum is taken over the
 positive exponents ({prf:ref}`rem-ordinal-power-zero`). For subsets of a regular uncountable
 cardinal in place of $\mathrm{Ord}$ the third part of {prf:ref}`prop-enumerating-function` is stated
-in Chapter 8 of {cite}`Jech2003`, after Lemma 8.2.
+in Chapter 8 of {cite}`Jech2003`, after Lemma 8.2. The fourth part of
+{prf:ref}`thm-transfinite-induction` is deduced from the third in the proof on this page; for a
+successor step that depends only on $F(\alpha)$, the existence of the function is Theorem 4.11,
+pp. 117–118, of {cite}`HrbacekJech1999`.
 
 % formalisation-note
 
@@ -1309,4 +1320,7 @@ the well-ordering theorem in `Mathlib/SetTheory/Cardinal/Order.lean` (by
 Johannes Hölzl, Mario Carneiro, and Floris van Doorn). In Mathlib an ordinal is an
 isomorphism class of well-ordered types of a fixed universe; such a class corresponds
 to the ordinal, in the sense of this page, to which its members are isomorphic, and
-the subsets of the type of ordinals play the part of the classes of ordinals.
+the subsets of the type of ordinals play the part of the classes of ordinals. That the
+recursion equations in the third and the fourth part of
+{prf:ref}`thm-transfinite-induction` determine the function is not stated separately
+there.

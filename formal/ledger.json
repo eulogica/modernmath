@@ -221118,6 +221118,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.countable_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Set/Countable.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:countable-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.countable_iUnion",
   "source": "mathlib",
   "file": "Mathlib/Data/Set/Countable.lean",

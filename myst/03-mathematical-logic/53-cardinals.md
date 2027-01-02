@@ -699,9 +699,13 @@ $$
 
 and $\aleph_0+0=\aleph_0$. If $|X|,|Y|\leq\aleph_0$, then
 $|X\times Y|\leq\aleph_0\cdot\aleph_0=\aleph_0$.
-(4) If $|I|\leq\aleph_0$ and $|X_i|\leq\aleph_0$ for every $i\in I$, then
-$|\bigcup_{i\in I}X_i|\leq|I|\cdot\sup_{i\in I}|X_i|\leq\aleph_0\cdot\aleph_0=\aleph_0$
-by {prf:ref}`prop-cardinality-set-operations`(4).
+(4) Let $I$ be countable, and let $X_i$ be countable for every $i\in I$. There is an
+injective function $e\colon I\to\mathbb{N}$, and for every $i\in I$ choose an injective
+function $g_i\colon X_i\to\mathbb{N}$. For $x\in\bigcup_{i\in I}X_i$ let $i(x)$ be the
+element $i$ of $I$ with $x\in X_i$ for which $e(i)$ is least. The function
+$x\mapsto(e(i(x)),g_{i(x)}(x))$ into $\mathbb{N}\times\mathbb{N}$ is injective: its first
+component determines $i(x)$, and then the second determines $x$. As
+$\mathbb{N}\times\mathbb{N}$ is countable by (3), so is the union.
 (5) Both sets contain $\mathbb{N}$, so they are infinite. The set $\mathbb{Z}$ is the
 union of $\mathbb{N}$ and its image under $n\mapsto-n$, so it is countable, and
 $(a,b)\mapsto a/b$ maps the countable set $\mathbb{Z}\times(\mathbb{Z}\setminus\{0\})$
@@ -723,9 +727,11 @@ It is also used to choose a point in each fibre of a surjective function
 of a family of sets ({prf:ref}`prop-cardinality-set-operations`(3) and (4)) and
 in the proof that an infinite set has a countable infinite subset
 ({prf:ref}`prop-finite-cardinals`(2)). The countability of a countable union of
-countable sets ({prf:ref}`prop-countable-sets`(4)) follows already from the axiom of
-choice for countable families of sets. If Zermelo–Fraenkel set theory is consistent,
-it cannot be proved there without some form of the axiom of choice.
+countable sets ({prf:ref}`prop-countable-sets`(4)) follows already from
+the axiom of choice for countable families of sets, which the proof uses to choose the
+functions $g_i$. If Zermelo–Fraenkel set theory is consistent, it cannot be proved there
+without some form of the axiom of choice: there is a model in which $\omega_1$ is the
+supremum, and so the union, of a countable set of countable ordinals.
 :::
 
 % history
@@ -735,8 +741,8 @@ of sets. Cantor proved in 1874 that the real algebraic numbers can be enumerated
 numbers cannot {cite:p}`Cantor1874`. In 1878 Cantor showed that the points of the line and those of
 a space of $n$ dimensions correspond to each other one to one {cite:p}`Cantor1878`. The same paper
 states, without a proof, that an infinite subset of a countable set is equinumerous with
-$\mathbb{N}$, and so is the union of a finite or countable family of sets that are equinumerous with
-$\mathbb{N}$ (p. 243 of {cite}`Cantor1878`). The diagonal argument is in a short paper of 1892,
+$\mathbb{N}$, and so is the union of a nonempty finite or countable family of sets that are
+equinumerous with $\mathbb{N}$ (p. 243 of {cite}`Cantor1878`). The diagonal argument is in a short paper of 1892,
 which uses it to show that for every set there is a set of greater cardinality. It carries the
 argument out for the interval $[0,1]$ and the set of the functions on it with two values, and says
 that the principle extends to the general case (p. 77 of {cite}`Cantor1892`). Borel gave the

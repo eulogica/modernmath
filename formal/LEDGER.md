@@ -27,7 +27,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 94 | 94 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22105 | 10071 | 0 | 32176 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22106 | 10071 | 0 | 32177 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -16915,6 +16915,7 @@ group.
 | `Set.UniformEquicontinuous` | Mathlib | abbrev | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 145 | `def:equicontinuous` | Mathlib |  |
 | `Set.UniformEquicontinuous.closure` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 872 | `thm:equicontinuous-closure` | Mathlib |  |
 | `Set.UniformEquicontinuous.mono` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 438 | `prop:equicontinuity` | Mathlib |  |
+| `Set.countable_empty` | Mathlib | theorem | `Mathlib/Data/Set/Countable.lean`, line 155 | `prop:countable-sets` | Mathlib |  |
 | `Set.countable_iUnion` | Mathlib | theorem | `Mathlib/Data/Set/Countable.lean`, line 212 | `prop:countable-sets` | Mathlib |  |
 | `Set.countable_iff_exists_injective` | Mathlib | theorem | `Mathlib/Data/Set/Countable.lean`, line 58 | `prop:countable-sets` | Mathlib |  |
 | `Set.countable_iff_exists_surjective` | Mathlib | theorem | `Mathlib/Data/Set/Countable.lean`, line 129 | `prop:countable-sets` | Mathlib |  |
