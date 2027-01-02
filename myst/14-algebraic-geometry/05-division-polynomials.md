@@ -526,7 +526,7 @@ the formula for $nP$ over fields of characteristic $0$ and for equations $y^2=4x
 $\psi_n^2$, in characteristic $0$ and for equations $y^2=x^3-g_2x-g_3$ (Section 8.4, p. 334 of
 {cite}`DiamondShurman2005`).
 
-Couveignes, Ezome, and Lercier give the recursion and the coordinates of multiples on the universal curve with $\Delta$ inverted (Section 2.2.1, pp. 10–11 of {cite}`CouveignesEzomeLercier2009`). In their formula for $\psi_4$ on p. 10 the last term inside the parentheses is printed as $-B_6^6$. The calculation of $w_4$ above gives $-b_6^2$ in our notation.
+Couveignes, Ezome, and Lercier give the recursion and the coordinates of multiples on the universal curve with $\Delta$ inverted (Section 2.2.1, pp. 10–11 of {cite}`CouveignesEzomeLercier2009`). In their formula for $\psi_4$ on p. 10 the last term inside the parentheses is printed as $-B_6^6$. The calculation of $w_4$ above gives $-b_6^2$ in our notation (noted by ModernMath).
 Their equation (30) gives the relation in {prf:ref}`thm-division-polynomials-relations`(2) for $m>n>1$. Jin states the relation in part (3) for all integer indices and gives the formula for multiples on a generic smooth curve in characteristic zero (Section 1.2, Remark 15 and Proposition 18, pp. 6–7 of {cite}`Jin2015`). Both papers refer to a book of Enge.
 
 The proofs on this page were written for it. They use only the group law and the formulas of the

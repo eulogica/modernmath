@@ -460,7 +460,7 @@ that the singular point has coordinates in the ground field (Section 8.1, p. 313
 8.1.5(a), p. 316 of {cite}`DiamondShurman2005`). Shurman's corrections to the third printing add
 a perfectness hypothesis in characteristic $2$ (correction to p. 316, line $-15$ of that
 printing), and also apply to earlier printings (pp. 1, 5 of {cite}`Shurman2016ModularFormsErrata`).
-The analogous obstruction in characteristic $3$ is not covered by that correction.
+The analogous obstruction in characteristic $3$ is not covered by that correction (noted by ModernMath).
 {prf:ref}`ex-weierstrass-equations`(4) gives counterexamples in both characteristics, and
 {prf:ref}`thm-weierstrass-singular-point`(3) gives sufficient conditions for rationality.
 
