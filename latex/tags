@@ -22780,3 +22780,4 @@ W07U prop:unit-distance-embeddings-of-complete-graphs
 W07V prop:unit-distance-embeddings-of-complete-bipartite-graphs
 W07W thm:dimension-and-chromatic-number
 W07X ex:unit-distance-embeddings-of-cubes
+R07R prop:gluing-convex-functions

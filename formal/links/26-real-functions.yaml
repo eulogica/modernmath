@@ -770,6 +770,17 @@ prop:products-of-convex-functions:
       in an ordered module.
     checked: 2027-01-02
 
+prop:gluing-convex-functions:
+  - decl: [convexOn_univ_piecewise_Iic_of_antitoneOn_Iic_monotoneOn_Ici, convexOn_univ_piecewise_Ici_of_monotoneOn_Ici_antitoneOn_Iic, concaveOn_univ_piecewise_Iic_of_monotoneOn_Iic_antitoneOn_Ici, concaveOn_univ_piecewise_Ici_of_antitoneOn_Ici_monotoneOn_Iic]
+    match: partial
+    note: >-
+      The case of a function that is decreasing and convex up to e, and increasing and
+      convex from e on, and the concave version, each with the value at e taken from
+      either of the two functions. The function is defined on a whole linearly ordered
+      module, and its values lie in an ordered module. That the inequality at e is
+      necessary and sufficient was not found in Mathlib at this commit.
+    checked: 2027-01-02
+
 thm:jensen:
   - decl: [Convex.sum_mem, ConvexOn.map_sum_le, ConcaveOn.le_map_sum]
     match: general

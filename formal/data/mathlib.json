@@ -45961,6 +45961,14 @@
    "start": 297,
    "kind": "def"
   },
+  "ConvexCone.closure": {
+   "file": "Mathlib/Analysis/Convex/Cone/Closure.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Closure",
+   "line": 32,
+   "end": 35,
+   "start": 30,
+   "kind": "def"
+  },
   "ConvexCone.coe_add": {
    "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
    "module": "Mathlib.Geometry.Convex.Cone.Basic",
@@ -46576,6 +46584,38 @@
    "end": 397,
    "start": 378,
    "kind": "class"
+  },
+  "Convexity.ConvexSpace.AffineMap": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineMap",
+   "line": 28,
+   "end": 32,
+   "start": 27,
+   "kind": "structure"
+  },
+  "Convexity.ConvexSpace.AffineMap.comp": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineMap",
+   "line": 61,
+   "end": 63,
+   "start": 59,
+   "kind": "def"
+  },
+  "Convexity.ConvexSpace.AffineMap.const": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineMap",
+   "line": 79,
+   "end": 80,
+   "start": 77,
+   "kind": "def"
+  },
+  "Convexity.ConvexSpace.AffineMap.id": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineMap",
+   "line": 56,
+   "end": 57,
+   "start": 54,
+   "kind": "def"
   },
   "Convexity.ConvexSpace.ofAddTorsor": {
    "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
@@ -121896,6 +121936,14 @@
    "start": 41,
    "kind": "def"
   },
+  "PointedCone.closure": {
+   "file": "Mathlib/Analysis/Convex/Cone/Closure.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Closure",
+   "line": 65,
+   "end": 70,
+   "start": 63,
+   "kind": "def"
+  },
   "PointedCone.coe_comap": {
    "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
    "module": "Mathlib.Geometry.Convex.Cone.Pointed",
@@ -165154,6 +165202,22 @@
    "start": 93,
    "kind": "theorem"
   },
+  "concaveOn_univ_piecewise_Ici_of_antitoneOn_Ici_monotoneOn_Iic": {
+   "file": "Mathlib/Analysis/Convex/Piecewise.lean",
+   "module": "Mathlib.Analysis.Convex.Piecewise",
+   "line": 121,
+   "end": 127,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "concaveOn_univ_piecewise_Iic_of_monotoneOn_Iic_antitoneOn_Ici": {
+   "file": "Mathlib/Analysis/Convex/Piecewise.lean",
+   "module": "Mathlib.Analysis.Convex.Piecewise",
+   "line": 110,
+   "end": 116,
+   "start": 107,
+   "kind": "theorem"
+  },
   "conformalAt_iff_differentiableAt_or_differentiableAt_comp_conj": {
    "file": "Mathlib/Analysis/Complex/Conformal.lean",
    "module": "Mathlib.Analysis.Complex.Conformal",
@@ -166327,6 +166391,22 @@
    "line": 323,
    "end": 327,
    "start": 321,
+   "kind": "theorem"
+  },
+  "convexOn_univ_piecewise_Ici_of_monotoneOn_Ici_antitoneOn_Iic": {
+   "file": "Mathlib/Analysis/Convex/Piecewise.lean",
+   "module": "Mathlib.Analysis.Convex.Piecewise",
+   "line": 96,
+   "end": 105,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "convexOn_univ_piecewise_Iic_of_antitoneOn_Iic_monotoneOn_Ici": {
+   "file": "Mathlib/Analysis/Convex/Piecewise.lean",
+   "module": "Mathlib.Analysis.Convex.Piecewise",
+   "line": 42,
+   "end": 91,
+   "start": 39,
    "kind": "theorem"
   },
   "convexOn_zpow": {
@@ -172572,6 +172652,22 @@
    "start": 252,
    "kind": "theorem"
   },
+  "isClosed_setOfPred_concaveOn": {
+   "file": "Mathlib/Analysis/Convex/FunctionTopology.lean",
+   "module": "Mathlib.Analysis.Convex.FunctionTopology",
+   "line": 49,
+   "end": 51,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "isClosed_setOfPred_convexOn": {
+   "file": "Mathlib/Analysis/Convex/FunctionTopology.lean",
+   "module": "Mathlib.Analysis.Convex.FunctionTopology",
+   "line": 36,
+   "end": 43,
+   "start": 35,
+   "kind": "theorem"
+  },
   "isClosed_setOfPred_inseparable": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -176863,6 +176959,14 @@
    "start": 190,
    "kind": "theorem"
   },
+  "mem_segment_iff_wbtw": {
+   "file": "Mathlib/Analysis/Convex/Between.lean",
+   "module": "Mathlib.Analysis.Convex.Between",
+   "line": 148,
+   "end": 149,
+   "start": 148,
+   "kind": "lemma"
+  },
   "mem_smul_of_egauge_lt": {
    "file": "Mathlib/Analysis/Convex/EGauge.lean",
    "module": "Mathlib.Analysis.Convex.EGauge",
@@ -178506,6 +178610,14 @@
    "end": 110,
    "start": 107,
    "kind": "lemma"
+  },
+  "openSegment": {
+   "file": "Mathlib/Analysis/Convex/Segment.lean",
+   "module": "Mathlib.Analysis.Convex.Segment",
+   "line": 55,
+   "end": 56,
+   "start": 53,
+   "kind": "def"
   },
   "orderBornology": {
    "file": "Mathlib/Topology/Order/Bornology.lean",
@@ -180218,6 +180330,14 @@
    "end": 457,
    "start": 446,
    "kind": "theorem"
+  },
+  "segment": {
+   "file": "Mathlib/Analysis/Convex/Segment.lean",
+   "module": "Mathlib.Analysis.Convex.Segment",
+   "line": 50,
+   "end": 51,
+   "start": 49,
+   "kind": "def"
   },
   "selfAdjoint.continuous_expUnitary": {
    "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",

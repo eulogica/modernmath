@@ -75610,6 +75610,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexCone.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Cone/Closure.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "thm:bipolar-theorem-for-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexCone.coe_add",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
@@ -76614,6 +76627,58 @@
   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
   "kind": "class",
   "line": 382,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.ConvexSpace.AffineMap",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+  "kind": "structure",
+  "line": 28,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.ConvexSpace.AffineMap.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.ConvexSpace.AffineMap.const",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.ConvexSpace.AffineMap.id",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+  "kind": "def",
+  "line": 56,
   "labels": [
    "def:convex-space"
   ],
@@ -197966,6 +198031,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PointedCone.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Cone/Closure.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "thm:bipolar-theorem-for-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PointedCone.coe_comap",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Convex/Cone/Pointed.lean",
@@ -267931,6 +268009,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "concaveOn_univ_piecewise_Ici_of_antitoneOn_Ici_monotoneOn_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Piecewise.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:gluing-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "concaveOn_univ_piecewise_Iic_of_monotoneOn_Iic_antitoneOn_Ici",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Piecewise.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:gluing-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "conformalAt_iff_differentiableAt_or_differentiableAt_comp_conj",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Conformal.lean",
@@ -269828,6 +269932,32 @@
   "line": 323,
   "labels": [
    "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexOn_univ_piecewise_Ici_of_monotoneOn_Ici_antitoneOn_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Piecewise.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:gluing-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexOn_univ_piecewise_Iic_of_antitoneOn_Iic_monotoneOn_Ici",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Piecewise.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:gluing-convex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -279744,6 +279874,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_setOfPred_concaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/FunctionTopology.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_setOfPred_convexOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/FunctionTopology.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_setOfPred_inseparable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -286633,6 +286789,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_segment_iff_wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "lemma",
+  "line": 148,
+  "labels": [
+   "def:betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mem_smul_of_egauge_lt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/EGauge.lean",
@@ -289245,6 +289414,19 @@
   "line": 107,
   "labels": [
    "prop:positive-negative-parts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "openSegment",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Segment.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:betweenness"
   ],
   "sha256": null,
   "group": 2,
@@ -292020,6 +292202,19 @@
   "line": 449,
   "labels": [
    "thm:symmetric-second-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "segment",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Segment.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:betweenness"
   ],
   "sha256": null,
   "group": 2,

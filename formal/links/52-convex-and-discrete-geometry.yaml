@@ -286,6 +286,12 @@ def:convex-space:
     note: >-
       The closed, open, and half-open segments between two points of a convex space.
     checked: 2027-01-02
+  - decl: [Convexity.ConvexSpace.AffineMap, Convexity.ConvexSpace.AffineMap.id, Convexity.ConvexSpace.AffineMap.comp, Convexity.ConvexSpace.AffineMap.const]
+    match: related
+    note: >-
+      The type of the affine maps between two convex spaces, with the identity, the
+      composition, and the constant maps.
+    checked: 2027-01-02
 
 prop:rules-for-convex-combinations:
   - decl: [Convexity.StdSimplex.map_id, Convexity.StdSimplex.map_comp, Convexity.StdSimplex.map_single, Convexity.StdSimplex.map_sConvexComb, Convexity.StdSimplex.iConvexComb_single, Convexity.sConvexComb_sConvexComb, Convexity.StdSimplex.affineMapMk, Convexity.StdSimplex.affineMapMk_apply, Convexity.StdSimplex.affineMapMk_single, Convexity.StdSimplex.affineMap_ext, Convexity.IsAffineMap.map_iConvexComb, Convexity.IsAffineMap.id, Convexity.IsAffineMap.comp, Convexity.ConvexSpace.subtype, Convexity.isAffineMap_subtypeVal, Convexity.IsConvexSet.image, Convexity.IsConvexSet.preimage, Convexity.iConvexComb_assoc, Convexity.convexCombPair_one, Convexity.convexCombPair_zero, Convexity.convexCombPair_same, Convexity.convexCombPair_symm, Convexity.convexCombPair_convexCombPair_assoc_left, Convexity.convexCombPair_convexCombPair_assoc_right, Convexity.iConvexComb_comm, Convexity.IsConvexCombComm.instSelf, Convexity.isAffineMap_convexCombPair, Convexity.IsConvexSet.convexCombPair_mem, Convexity.IsConvexSet.of_convexCombPair_mem]
@@ -783,6 +789,13 @@ prop:operations-on-convex-functions:
       The composition with linear maps and translations, and the versions of (1) and
       (2) for concave and for strictly convex functions.
     checked: 2027-01-02
+  - decl: [isClosed_setOfPred_convexOn, isClosed_setOfPred_concaveOn]
+    match: related
+    note: >-
+      The set of the convex functions on a set is closed for pointwise convergence, and
+      so is the set of the concave functions. So a pointwise limit of convex functions
+      is convex.
+    checked: 2027-01-02
 
 thm:convex-functions-are-locally-lipschitz:
   - decl: [ConvexOn.lipschitzOnWith_of_abs_le, ConvexOn.continuousOn_tfae, ConvexOn.locallyLipschitzOn]
@@ -1009,6 +1022,11 @@ thm:bipolar-theorem-for-cones:
     note: >-
       The equation C** = C for a closed convex cone C in a real locally convex space E, for a continuous perfect pairing of E with a
       second space. The statements about the closure of the conical hull, in items (1) and (3), were not found.
+    checked: 2027-01-02
+  - decl: [ConvexCone.closure, PointedCone.closure]
+    match: related
+    note: >-
+      The closure of a convex cone is a convex cone, which is used in the proof. The first one is for cones that may omit 0.
     checked: 2027-01-02
 
 thm:farkas-lemma-for-convex-cones:

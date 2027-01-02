@@ -2432,6 +2432,15 @@ def:betweenness:
       between the other two as the second argument. The scalars form a ring with a
       partial order.
     checked: 2027-01-02
+  - decl: [segment, openSegment, mem_segment_iff_wbtw]
+    match: related
+    note: >-
+      The segment in a module, as the set of all ax + by with a, b ≥ 0 and a + b = 1,
+      and the open segment, where a, b > 0. The open segment from x to x is {x}, and
+      so its points need not be strictly between the endpoints. The last one says that
+      a point of a vector space belongs to the segment if and only if it is weakly
+      between the endpoints.
+    checked: 2027-01-02
 
 prop:rules-for-betweenness:
   - decl: [wbtw_iff_of_le, Wbtw.map, Function.Injective.wbtw_map_iff, Function.Injective.sbtw_map_iff, wbtw_comm, sbtw_comm, sbtw_iff_mem_image_Ioo_and_ne]
