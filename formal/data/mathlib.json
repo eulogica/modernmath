@@ -40297,6 +40297,14 @@
    "start": 54,
    "kind": "def"
   },
+  "ContDiffAt.isSymmSndFDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Symmetric.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Symmetric",
+   "line": 538,
+   "end": 559,
+   "start": 536,
+   "kind": "theorem"
+  },
   "ContDiffAt.to_localInverse": {
    "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ContDiff.lean",
    "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff",

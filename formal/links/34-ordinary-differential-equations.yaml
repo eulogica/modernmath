@@ -765,8 +765,17 @@ prop:energy-of-a-conservative-equation:
     note: >-
       Item (1), as a case of the conservation of H along the solutions of
       x' = X_H(x) for a function H on a finite-dimensional symplectic space, on
-      any preconnected set of times. The symmetry in time, the period 2(t₁ − t₀),
-      and item (4) are not in this declaration.
+      any preconnected set of times. The symmetry about a time t₀ with x'(t₀) = 0,
+      the period 2(t₁ − t₀), and item (4) are not in this declaration.
+    checked: 2027-01-02
+  - decl: TauCeti.hasDerivAt_reverse_hamiltonianVectorField_effectivePotential
+    source: tauceti
+    match: partial
+    note: >-
+      The reflection in item (2), for the radial motion with the effective
+      potential W(r) = ℓ²/(2mr²) + U(r) on r > 0; for ℓ = 0 and m = 1 it is the
+      equation of this page. If (r, p) is a solution, then so is
+      t ↦ (r(−t), −p(−t)).
     checked: 2027-01-02
 
 thm:solutions-by-quadrature:
@@ -776,10 +785,21 @@ thm:solutions-by-quadrature:
     note: >-
       For the radial motion r'' = −W'(r)/m with the effective potential
       W(r) = ℓ²/(2mr²) + U(r) on r > 0; for ℓ = 0 and m = 1 it is the equation of
-      this page. The first: the time between two radii r₁ < r₂, with W < E
-      between them, is the integral of m/√(2m(E − W)). The second: this integral
-      is finite if W' ≠ 0 at the end points where W = E. The solution as the
-      inverse of the integral, and the case V'(b) = 0 of (3), were not found.
+      this page, where a bounded interval is translated to r > 0. The first: the
+      time between two radii r₁ < r₂, with W < E between them, is the integral of
+      m/√(2m(E − W)). The second: this integral is finite if W' ≠ 0 at the end
+      points where W = E. The solution as the inverse of the integral was not
+      found.
+    checked: 2027-01-02
+  - decl: [TauCeti.exists_isIntegralCurve_tendsto_of_pos, TauCeti.exists_eq_comp_add_of_isIntegralCurve_of_tendsto]
+    source: tauceti
+    match: related
+    note: >-
+      For an equation x' = v(x), where v is Lipschitz on [a, b], zero at a and b,
+      and positive between them: there is an increasing solution on ℝ that tends
+      to a as t → −∞ and to b as t → ∞, and it is unique up to a translation of
+      the time. With v = √(2(E − V)) this is the case V'(b) = 0 of item (3), if
+      also V(a) = E and V'(a) = 0.
     checked: 2027-01-02
 
 thm:oscillations-between-turning-points:
@@ -804,21 +824,33 @@ thm:equilibria-of-conservative-equations:
       For a function H on a finite-dimensional symplectic space: the equilibria
       are the critical points of H, and a strict local minimum of H is stable.
       With H(x, y) = y²/2 + V(x) these are the first claim and the stability in
-      (1). The closed orbits, and items (2) and (3), were not found.
+      (1). The closed orbits in (1) and item (2) were not found.
+    checked: 2027-01-02
+  - decl: [TauCeti.hasFDerivAt_hamiltonianVectorField_centralForceHamiltonian_effectivePotential,
+      TauCeti.hasEigenvector_fderiv_hamiltonianVectorField_centralForceHamiltonian_effectivePotential]
+    source: tauceti
+    match: partial
+    note: >-
+      The eigenvalues in (3), for the radial motion with the effective potential
+      W(r) = ℓ²/(2mr²) + U(r) on r > 0; for ℓ = 0 and m = 1 it is the equation of
+      this page. The derivative of the vector field at (r₀, p) is
+      (δr, δp) ↦ (δp/m, −W″(r₀)δr), and every κ with κ² = −W″(r₀)/m is an
+      eigenvalue with the eigenvector (1, mκ). The instability and the curves
+      y = ±σ(x) of (3) were not found.
     checked: 2027-01-02
 
 ex:pendulum-phase-portrait:
   - decl: [Real.pendulumAngle, Real.hasDerivAt_deriv_pendulumAngle, Real.eq_pendulumAngle_of_hasDerivAt, Real.isLeast_pendulumPeriod,
-      Real.tendsto_pendulumPeriod_nhds_zero, Real.tendsto_pendulumPeriod_nhdsLT_pi]
+      TauCeti.Real.strictMonoOn_legendreK, Real.tendsto_pendulumPeriod_nhds_zero, Real.tendsto_pendulumPeriod_nhdsLT_pi]
     source: tauceti
     match: partial
     note: >-
       Item (2): the solution with the amplitude θ₀, |θ₀| < π, in terms of a
       Jacobi elliptic function, its uniqueness, its least period 4K(k)/ω with
       k = sin(θ₀/2), where K is the complete elliptic integral of the first kind,
-      and the limits of the period as θ₀ → 0 and θ₀ → π. The monotonicity and the
-      expansion of the period, and items (1), (3), and (4), are not in these
-      declarations.
+      that K is strictly increasing on [0, 1), and the limits of the period as
+      θ₀ → 0 and θ₀ → π. The expansion of the period, and items (1), (3), and (4),
+      are not in these declarations.
     checked: 2027-01-02
 
 def:homoclinic-and-heteroclinic-orbits:
@@ -834,14 +866,67 @@ def:homoclinic-and-heteroclinic-orbits:
       definition there.
     checked: 2027-01-02
 
-lem:crossings-of-a-transversal:
-  - decl: [TauCeti.flowHittingTime_self, TauCeti.eventually_flowHittingTime, TauCeti.contMDiffAt_flowHittingTime]
+prop:homoclinic-orbits-of-conservative-equations:
+  - decl: [TauCeti.exists_isIntegralCurve_tendsto_of_pos, TauCeti.exists_eq_comp_add_of_isIntegralCurve_of_tendsto]
+    source: tauceti
+    match: related
+    note: >-
+      For an equation x' = v(x), where v is Lipschitz on [a, b], zero at a and b,
+      and positive between them: there is an increasing solution on ℝ that tends
+      to a as t → −∞ and to b as t → ∞, and it is unique up to a translation of
+      the time. With v = √(2(E − V)), which is Lipschitz if V'(a) = V'(b) = 0, this
+      is the first orbit in item (1). The plane and items (2) and (3) do not occur.
+    checked: 2027-01-02
+
+thm:planar-hamiltonian-systems:
+  - decl: StarConvex.exists_contDiffOn_forall_hasFDerivAt_of_fderiv_dotProduct_comm
     source: tauceti
     match: partial
     note: >-
-      Item (2), for a C¹ vector field on a manifold without boundary and a level
-      set of a function g with dg(v) ≠ 0 at the point, for T = 0. The time τ is
-      of class C¹ at the point z₀. Item (1) was not found.
+      Item (4), as a case of the theorem that a map h of class C¹ on an open set of
+      ℝⁿ that is star-shaped with respect to a point is the gradient of a
+      function of class C² if its derivative is symmetric. Take h = (−f₂, f₁): the
+      derivative of h is symmetric if and only if the divergence of f is 0.
+    checked: 2027-01-02
+  - decl: [TauCeti.SmoothTwoForm.IsSymplectic.range_hamiltonianFlowAction_apply, TauCeti.SmoothTwoForm.IsSymplectic.nonempty_homeomorph_unitAddTorus,
+      TauCeti.SymplecticForm.eventually_forall_mem_of_strictLocalMin]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are parts of item (1), as the case n = 1 of theorems on n
+      commuting smooth functions on a symplectic manifold of dimension 2n. For a
+      connected component C of a level set without critical points: C is an orbit
+      if the solutions exist for all times, and C is homeomorphic to a circle if
+      it is compact. The third is the stability in (2): a strict local minimum of
+      H is stable. The closed orbits in (2) and item (3) are not in these
+      declarations.
+    checked: 2027-01-02
+
+lem:crossings-of-a-transversal:
+  - decl: [TauCeti.flowHittingTime_self, TauCeti.eventually_flowHittingTime, TauCeti.contMDiffAt_flowHittingTime,
+      TauCeti.eventually_eq_flowHittingTime_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For a C¹ vector field v on a manifold without boundary and a level set of a
+      function g with dg(v) ≠ 0 at the point. The first three are item (2), for
+      T = 0. The time τ is of class C¹ at the point z₀. The last one says that
+      near (T, p) a solution is in the level set only at its hitting time. So the
+      crossing times are isolated, and item (1) follows by compactness; the
+      finiteness is not stated.
+    checked: 2027-01-02
+
+prop:limit-sets-and-transversals:
+  - decl: [TauCeti.isCompact_omegaLimit_of_eventually_mem, TauCeti.isPreconnected_setOf_mapClusterPt_atTop,
+      Flow.image_omegaLimit_eq_of_eventually_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      Only item (1). For any continuous curve whose values from some time on are
+      in a compact set of a Hausdorff space: the set of its limit points is
+      nonempty, compact, and connected, and the curve is in every given open set
+      that contains it from some time on. The third is the invariance of this set,
+      for flows that are defined for all times. Items (2) and (3) were not found.
     checked: 2027-01-02
 
 thm:stability-of-planar-closed-orbits:
@@ -853,19 +938,30 @@ thm:stability-of-planar-closed-orbits:
       level set of a function: the map to the section near a closed orbit is of
       class C¹ at the point, and the characteristic polynomial of the derivative
       of φ_T is X − 1 times that of the derivative of the return map. In the
-      plane this says that P'(0) is the determinant of the derivative of φ_T.
-      That τ(s) is the smallest crossing time, the formula with the divergence,
-      and items (2) and (3) are not in these declarations.
+      plane this says that P'(0) is the determinant of the derivative of φ_T. With
+      ODE.det_fderiv_nonautonomousSolution, the formula for this determinant, it
+      gives the formula with the divergence. That τ(s) is the smallest crossing
+      time, and items (2) and (3), are not in these declarations.
+    checked: 2027-01-02
+
+ex:limit-cycle-in-polar-coordinates:
+  - decl: [TauCeti.hasDerivAt_intervalBaseFlow, TauCeti.tendsto_intervalBaseFlow_atTop_sign]
+    source: tauceti
+    match: related
+    note: >-
+      Only the equation r' = r(1 − r²) for the radius (take C = 1), and only for
+      0 ≤ r₀ ≤ 1: the solution r₀/√(r₀² + (1 − r₀²)e^(−2t)), and its limit 1 for
+      r₀ > 0. The system in the plane does not occur.
     checked: 2027-01-02
 
 prop:persistence-of-equilibria:
   - decl: [ContDiffAt.eventually_apply_eq_iff_implicitFunction, ContDiffAt.hasStrictFDerivAt_implicitFunction, ContDiffAt.contDiffAt_implicitFunction]
     match: partial
     note: >-
-      Item (1), as a case of the implicit function theorem for maps between
-      products of Banach spaces over the real or the complex numbers. The
-      implicit function is of class C^k at the point a₀. The stability in item (2)
-      was not found.
+      Item (1), as a case of the implicit function theorem for a map from a
+      product E₁ × E₂ of Banach spaces to a Banach space F, over the real or the
+      complex numbers. The implicit function is of class C^k at the point a₀. The
+      stability in item (2) was not found.
     checked: 2027-01-02
 
 thm:fold-bifurcation:
@@ -875,20 +971,20 @@ thm:fold-bifurcation:
     note: >-
       Item (2) and the signs of the derivative in item (3), for a function of two
       real variables that is C² at (x₀, a₀) = (0, 0), with f_xx > 0. The case
-      f_xx < 0 follows with −f. The function φ of item (1), the asymptotic
-      formula for the two zeros, and the stability of the equilibria are not in
-      this declaration.
+      f_xx < 0 follows with −f. The asymptotic formula for the two zeros and the
+      stability of the equilibria are not in this declaration.
     checked: 2027-01-02
-  - decl: TauCeti.exists_mem_nhds_setOf_apply_eq_zero_eq_pair
+  - decl: [TauCeti.exists_curve_apply_eq_zero, TauCeti.exists_mem_nhds_setOf_apply_eq_zero_eq_pair]
     source: tauceti
-    match: related
+    match: partial
     note: >-
-      The fold for the zeros of a map of a finite-dimensional real vector space E
-      to itself that depends on a parameter: the kernel of the derivative is the
-      line through v, and φ is a functional that vanishes on its range. If
-      φ(D²f(v, v)) φ(∂ₛf) ≠ 0, then there are two zeros on one side and none on
-      the other, and the determinants of the derivative at the two zeros have
-      opposite signs.
+      For the zeros of a map between finite-dimensional real vector spaces that
+      depends on a parameter; the page is the case of dimension 1. The first: the
+      zeros near the point lie on a curve of class C² whose velocity at the point
+      has no component in the direction of the parameter. In dimension 1 this is
+      item (1) without the value of φ''(x₀). The second: there are two zeros on
+      one side and none on the other, and the determinants of the derivative at
+      the two zeros have opposite signs.
     checked: 2027-01-02
 
 thm:pitchfork-bifurcation:
@@ -902,19 +998,29 @@ thm:pitchfork-bifurcation:
       asymptotic formula for x(a) and the stability of the equilibria are not in
       this declaration.
     checked: 2027-01-02
+  - decl: TauCeti.exists_mem_nhds_setOf_apply_eq_zero_pitchfork
+    source: tauceti
+    match: partial
+    note: >-
+      The number of the zeros in item (1), for both signs of mκ, for a C³ family
+      of odd maps of a finite-dimensional real vector space to itself; the page is
+      the case of dimension 1. The signs of the determinants of the derivatives at
+      0 and at ±x(a) are opposite where the three zeros exist.
+    checked: 2027-01-02
 
 thm:lyapunov-schmidt-reduction:
   - decl: [TauCeti.eventually_apply_eq_zero_iff_of_injective_prod, HasStrictFDerivAt.exists_hasStrictFDerivAt_schurComplement]
     source: tauceti
     match: partial
     note: >-
-      Item (1) without the class C^k. The second declaration gives the solution of
-      the equation QF = QF(0, 0), for a map that is strictly differentiable at the
-      point, and the derivatives of the solution and of the reduced map. The
-      first shows that near the point the zeros of F are the points of the graph
-      at the zeros of the reduced map. The two projections are given by any pair
-      of operators that is injective together and for which the first block is
-      invertible.
+      Item (1) without the class C^k, and the first derivatives in item (2). The
+      second declaration gives the solution of the equation QF = QF(0, 0), for a
+      map that is strictly differentiable at the point, and the derivatives of the
+      solution and of the reduced map; for the choices of the page they are
+      η_s = 0, g_s = 0, and g_a = ψ(F_a). The first shows that near the point the
+      zeros of F are the points of the graph at the zeros of the reduced map. The
+      two projections are given by any pair of operators that is injective
+      together and for which the first block is invertible.
     checked: 2027-01-02
   - decl: [TauCeti.exists_contDiffAt_apply_eq_smul_of_equivariant, TauCeti.pitchfork_coefficients_of_reduction]
     source: tauceti

@@ -11777,13 +11777,31 @@ def:hamiltonian-system:
     checked: 2027-01-02
 
 ex:oscillator-in-phase-space:
-  - decl: [TauCeti.oscillatorHamiltonian, TauCeti.stdSymplecticForm_hamiltonianVectorField_oscillatorHamiltonian, TauCeti.hasDerivAt_oscillatorActionAngle]
+  - decl: [TauCeti.oscillatorHamiltonian, TauCeti.stdSymplecticForm_hamiltonianVectorField_oscillatorHamiltonian, TauCeti.hasDerivAt_oscillatorActionAngle,
+      TauCeti.oscillatorActionAngle_oscillatorAction, TauCeti.oscillatorActionAngle_add_eq_self_iff,
+      TauCeti.integral_oscillatorActionAngle_snd_mul_deriv_fst]
     source: tauceti
     match: partial
     note: >-
-      The Hamiltonian p²/(2m) + mν²q²/2 and its vector field (p/m, −mν²q), and the
-      solutions in the form (√(2I/(mν)) sin(θ + νt), √(2mνI) cos(θ + νt)). The
-      orbits, the areas, and item (2) are not in these declarations.
+      Most of (1), with ν for ω. The Hamiltonian p²/(2m) + mν²q²/2 and its vector
+      field (p/m, −mν²q), and the solutions in the form
+      (√(2I/(mν)) sin(θ + νt), √(2mνI) cos(θ + νt)). Every point (q, p) has this
+      form with I = E/ν. For I > 0 the periods are the multiples of 2π/ν, and the
+      integral of p dq over one period, which is the enclosed area, is
+      2πI = 2πE/ν. The solution in terms of q₀ and p₀, that the orbit is the whole
+      ellipse, and item (2) are not in these declarations.
+    checked: 2027-01-02
+
+def:legendre-transform:
+  - decl: TauCeti.legendreTransformToReal
+    source: tauceti
+    match: related
+    note: >-
+      The supremum of ⟪p, q⟫ − h(p) over all p in a real inner product space,
+      with the value 0 where the supremum is infinite. For a convex function on the
+      whole space as in the definition it has the values of f* at the points of
+      ∇f(ℝⁿ). Functions that are not convex, or are defined on an open subset,
+      are not covered.
     checked: 2027-01-02
 
 thm:legendre-transform:
@@ -11799,6 +11817,17 @@ thm:legendre-transform:
       each other. This covers (1), up to the second derivatives, and (4) for
       D = ℝⁿ. Functions on open subsets that are not convex are not covered.
     checked: 2027-01-02
+  - decl: [ConvexOn.legendreTransformToReal_legendreTransformToReal, TauCeti.inner_le_add_legendreTransformToReal,
+      ConvexOn.add_legendreTransformToReal_eq_inner_iff_mem_subdifferential_legendreTransformToReal]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (2) and (3) for the supremum over the whole space. For a convex lower
+      semicontinuous function h on a complete real inner product space whose
+      transform h* is finite everywhere: (h*)* = h, ⟪p, q⟫ ≤ h(p) + h*(q), and
+      equality holds if and only if p is a subgradient of h* at q. Functions on
+      open subsets, and equality in terms of ∇h, are not in these declarations.
+    checked: 2027-01-02
 
 thm:from-lagrange-to-hamilton:
   - decl: [TauCeti.hasFDerivAt_legendreHamiltonian, TauCeti.timeFDeriv_uncurry_legendreHamiltonian,
@@ -11812,8 +11841,9 @@ thm:from-lagrange-to-hamilton:
       the equivalence of the Euler–Lagrange equations and Hamilton's equations at
       one time, for L that may depend on the time. The fourth goes from a
       solution of Hamilton's equations to one of the Euler–Lagrange equations if L
-      does not depend on the time. That w exists and is of class C¹, and the
-      classes of H and of the solutions, are not in these declarations.
+      does not depend on the time. In the last two E is finite-dimensional. That
+      w exists and is of class C¹, and the classes of H and of the solutions, are
+      not in these declarations.
     checked: 2027-01-02
 
 thm:hamiltons-principle:
@@ -11835,7 +11865,16 @@ prop:conservation-of-the-hamiltonian:
     note: >-
       Item (1), at every time at which H is differentiable in all variables, and
       the first claim of (2), for a solution on any preconnected set of times.
-      The claim on compact level sets is not in these declarations.
+    checked: 2027-01-02
+  - decl: TauCeti.SmoothTwoForm.IsNondegenerate.mem_flowDomain_and_flowOf_mem_connectedComponentIn_of_isCompact
+    source: tauceti
+    match: partial
+    note: >-
+      The second claim of (2), for functions F₁, …, F_k of class C² with
+      {F_i, F_j} = 0 on a manifold with a nondegenerate two-form; take k = 1. If
+      the connected component of a point in its level set is compact, then the
+      solutions through the points of this component are defined for all times
+      and stay in it. The components of a compact level set are compact.
     checked: 2027-01-02
 
 def:poisson-bracket:
@@ -11849,63 +11888,99 @@ def:poisson-bracket:
     checked: 2027-01-02
 
 prop:rules-for-the-poisson-bracket:
-  - decl: [TauCeti.SymplecticForm.neg_poissonBracket, TauCeti.SymplecticForm.poissonBracket_eq_fderiv, TauCeti.stdSymplecticForm_poissonBracket_inner_fst_inner_snd,
+  - decl: [TauCeti.SymplecticForm.neg_poissonBracket, TauCeti.SmoothTwoForm.poissonBracket_add_left, TauCeti.SmoothTwoForm.poissonBracket_const_smul_left,
+      TauCeti.SmoothTwoForm.poissonBracket_mul_right, TauCeti.SymplecticForm.poissonBracket_eq_fderiv,
+      TauCeti.stdSymplecticForm_poissonBracket_inner_fst_inner_snd,
       TauCeti.SmoothTwoForm.IsNondegenerate.poissonBracket_jacobi, TauCeti.SmoothTwoForm.IsNondegenerate.hamiltonianVectorField_poissonBracket]
     source: tauceti
     match: partial
     note: >-
-      {G, F} = −{F, G}, {F, G} = DF X_G, and {q, p} = 1. The last two are the
-      Jacobi identity (4) and the formula (5), for functions of class C² on a
-      manifold with a closed nondegenerate two-form. The linked declarations do
-      not contain the product rule.
+      Item (1): {G, F} = −{F, G}, the linearity, and the product rule, the last
+      two on a manifold with a two-form, at the points where the functions are
+      differentiable. Then {F, G} = DF X_G and {q, p} = 1, the latter as
+      {⟪q, a⟫, ⟪p, b⟫} = ⟪a, b⟫. The last two are the Jacobi identity (4) and the
+      formula (5), for functions of class C² on a manifold with a closed
+      nondegenerate two-form. The brackets {q_i, q_j} = {p_i, p_j} = 0, {q_i, F},
+      and {p_i, F} in (2) are not stated separately.
     checked: 2027-01-02
 
 thm:first-integrals-and-poisson-brackets:
-  - decl: [TauCeti.SymplecticForm.hasDerivAt_apply_of_hasDerivAt_hamiltonianVectorField, TauCeti.SymplecticForm.forall_apply_timeDependentHamiltonianFlow_eq_iff,
+  - decl: [TauCeti.SymplecticForm.hasDerivAt_apply_of_hasDerivAt_hamiltonianVectorField, TauCeti.SmoothTwoForm.IsNondegenerate.forall_apply_timeDependentFlowOf_eq_iff,
       TauCeti.SmoothTwoForm.IsNondegenerate.isFirstIntegral_poissonBracket, TauCeti.SmoothTwoForm.isFirstIntegral_comm,
       TauCeti.SmoothTwoForm.IsNondegenerate.isFirstIntegral_iff_forall_isMIntegralCurveOn,
       TauCeti.SmoothTwoForm.IsNondegenerate.mlieBracket_hamiltonianVectorField_eq_zero]
     source: tauceti
     match: partial
     note: >-
-      The derivative of F along a solution in (1), and the characterisation of the
-      first integrals that depend on the time if the Hamiltonian system is
-      globally Lipschitz. The other declarations are for functions that do not
-      depend on the time, on a manifold with a closed nondegenerate two-form:
-      Poisson's theorem (2), and item (3). Poisson's theorem for functions that
-      depend on the time is not in them.
+      The first two are item (1): the derivative of F along a solution, and that F
+      is constant along all solutions if and only if ∂F/∂t + {F, H} = 0, for H of
+      class C² in all variables, including the time, on ℝ × M, where M is a
+      manifold with a nondegenerate two-form. The solutions need not exist for
+      all times. The other declarations are for functions that do not depend on
+      the time, on a manifold with a closed nondegenerate two-form: Poisson's
+      theorem (2), and item (3). Poisson's theorem for functions that depend on
+      the time is not in them.
     checked: 2027-01-02
 
 ex:angular-momentum-and-brackets:
-  - decl: [TauCeti.poissonBracket_dotProduct_cotangentAngularMomentum, TauCeti.stdSymplecticForm_poissonBracket_angularMomentum_centralForceHamiltonian]
+  - decl: [TauCeti.poissonBracket_dotProduct_cotangentAngularMomentum, TauCeti.stdSymplecticForm_hamiltonianVectorField_angularMomentum,
+      TauCeti.eq_rotation_of_forall_hasDerivAt_angularMomentum, TauCeti.stdSymplecticForm_poissonBracket_angularMomentum_centralForceHamiltonian]
     source: tauceti
     match: partial
     note: >-
       The brackets {ξ·ℓ, η·ℓ} = (ξ × η)·ℓ for ℓ = q × p, which contain those of
-      (1), and that the components of the angular momentum commute with the
+      (1). The vector field of ⟪q, u⟫⟪p, w⟫ − ⟪q, w⟫⟪p, u⟫ on a finite-dimensional
+      inner product space, which for u = e₁ and w = e₂ is the field of ℓ₃ in (2);
+      that its solutions are the rotations is stated for the plane only. The last
+      declaration: the components of the angular momentum commute with the
       Hamiltonian |p|²/(2m) + V(|q|), at the points where V is differentiable. The
-      plane of the motion and the areas are not in these declarations.
+      plane of the motion and the areas in (3) are not in these declarations.
     checked: 2027-01-02
 
 thm:noether-for-lagrangians:
-  - decl: [TauCeti.noetherCharge, TauCeti.lagrangianVariation, TauCeti.noetherCharge_eq_of_eulerLagrange]
+  - decl: [TauCeti.noetherCharge, TauCeti.lagrangianVariation, TauCeti.noetherCharge_eq_of_eulerLagrange,
+      TauCeti.lagrangianVariation_const_eq_zero, TauCeti.lagrangianVariation_comp_snd_eq_zero]
     source: tauceti
     match: partial
     note: >-
-      Item (1), for solutions on an open interval and with the condition only
-      along the solution. The field ξ and the function B may depend on the time.
-      Item (2), for a Lagrangian that is invariant under a flow, is not in these
-      declarations.
+      The first three are item (1), for solutions on an open interval and with the
+      condition only along the solution. The field ξ and the function B may depend
+      on the time. The last two give the condition of (1) with B = 0 for a
+      Lagrangian that is invariant under the translations q ↦ q + se, or under
+      linear maps g(s) with g(0) = 1. So item (2) holds for these two kinds of
+      flows.
+    checked: 2027-01-02
+  - decl: TauCeti.momentMap_legendreMap_eq_of_isMIntegralCurveOn
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for a smooth Lagrangian on the tangent bundle of a manifold that
+      does not depend on the time and is invariant under a smooth action of a Lie
+      group: the values of the momentum map are constant along the integral
+      curves of a Lagrangian vector field. For the group ℝ this is a flow that
+      is defined for all times.
     checked: 2027-01-02
 
 thm:liouville-and-recurrence-for-hamiltonian-systems:
-  - decl: [TauCeti.SymplecticForm.apply_fderiv_timeDependentHamiltonianFlow, TauCeti.SmoothTwoForm.IsSymplectic.ae_frequently_iterate_globalFlowDiffeomorph_mem]
+  - decl: SymplecticGroup.det_eq_one
+    match: partial
+    note: >-
+      The last step for the determinant in (1): a symplectic matrix over a
+      commutative ring has the determinant 1. That the derivatives of the flow are
+      symplectic is the next item.
+    checked: 2027-01-02
+  - decl: [TauCeti.SymplecticForm.apply_fderiv_timeDependentHamiltonianFlow,
+      TauCeti.SmoothTwoForm.IsSymplectic.measurePreserving_globalFlowDiffeomorph_liouvilleMeasure,
+      TauCeti.SymplecticForm.liouvilleMeasure_constSmooth_stdSymplecticForm,
+      TauCeti.SmoothTwoForm.IsSymplectic.ae_frequently_iterate_globalFlowDiffeomorph_mem]
     source: tauceti
     match: partial
     note: >-
       The first: the derivatives of the flow of a Hamiltonian of class C² whose
-      system is globally Lipschitz preserve the symplectic form; that their
-      determinant is 1 is not stated there. The second is the recurrence of almost
+      system is globally Lipschitz preserve the symplectic form. The second: the
+      flow of a smooth Hamiltonian that does not depend on the time and has a
+      complete flow preserves the Liouville measure, which by the third is the
+      Lebesgue measure for the standard form. The last is the recurrence of almost
       all points at the times that are multiples of a fixed number, for a smooth
       Hamiltonian with a complete flow on a symplectic manifold of finite volume.
       Invariant subsets are not considered.
@@ -11932,27 +12007,45 @@ def:hamiltonian-matrix:
     checked: 2027-01-02
 
 prop:hamiltonian-matrices:
-  - decl: [Matrix.forall_exp_smul_mem_symplecticGroup_iff_mem_sp, SymplecticGroup.charpolyRev_eq_charpoly]
+  - decl: [LieAlgebra.Symplectic.mem_sp, LieAlgebra.Symplectic.J_mul_mem_sp, Matrix.mem_symplecticLieAlgebra_iff,
+      TauCeti.LieAlgebra.Symplectic.finrank_sp]
     source: tauceti
     match: partial
     note: >-
-      The matrices exp(tA) are symplectic for all t if and only if A is
-      Hamiltonian, which is the last claim of (2), and the symmetry of the
-      characteristic polynomial of a symplectic matrix in (3). The other claims
-      are not in these declarations.
+      Item (1), for matrices over a commutative ring: A is Hamiltonian if and only
+      if AᵀJ = −JA, the matrices JS with S symmetric are Hamiltonian, the
+      description by blocks, and the dimension n(2n + 1). That A = JS for a
+      symmetric S if A is Hamiltonian follows from the first with J² = −1. The
+      Hamiltonian matrices are Mathlib's Lie subalgebra
+      LieAlgebra.Symplectic.sp, so AB − BA is Hamiltonian if A and B are.
+    checked: 2027-01-02
+  - decl: [Matrix.forall_exp_smul_mem_symplecticGroup_iff_mem_sp, HasDerivAt.transpose_mul_J_mul_add_transpose_mul_J_mul_eq_zero,
+      TauCeti.SymplecticForm.charpoly_comp_neg_X, SymplecticGroup.charpolyRev_eq_charpoly]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the last claim of (2): the matrices exp(tA) are symplectic for
+      all t if and only if A is Hamiltonian. The second: if the matrices M(t) are
+      symplectic, then M'ᵀJM + MᵀJM' = 0, which for M' = AM says that A(t) is
+      Hamiltonian. The last two are the symmetries of the characteristic
+      polynomials in (3), χ(−λ) = χ(λ) for a linear map that is skew for a
+      symplectic form, and the one for symplectic matrices. The other direction
+      of (2) for A that depends on t, and item (4), were not found.
     checked: 2027-01-02
 
 def:canonical-transformation:
-  - decl: TauCeti.SmoothTwoForm.IsSymplecticMap
+  - decl: [TauCeti.SmoothTwoForm.IsSymplecticMap, TauCeti.SmoothTwoForm.IsSymplecticMapOn, TauCeti.SmoothTwoForm.IsSymplectomorphism]
     source: tauceti
     match: definition
     note: >-
       A map between manifolds with smooth two-forms that pulls the second form
-      back to the first one, for open subsets of ℝ²ⁿ and the standard form the
-      symplectic maps of the page. Injectivity is not part of it, and the map is
-      not supposed to be of class C¹. At a point where a map is not differentiable
-      its derivative is 0 in Mathlib, so that a symplectic map of open subsets of
-      ℝ²ⁿ is differentiable.
+      back to the first one, the same on a subset, and a diffeomorphism with this
+      property. For open subsets of ℝ²ⁿ and the standard form the first is the
+      symplectic maps of the page. A canonical transformation of class Cⁿ is the
+      third for the open sets U and Ψ(U). The first two do not contain the
+      injectivity, and the map is not supposed to be of class C¹. At a point where
+      a map is not differentiable its derivative is 0 in Mathlib, so that a
+      symplectic map of open subsets of ℝ²ⁿ is differentiable.
     checked: 2027-01-02
 
 thm:criteria-for-canonical-transformations:
@@ -11965,21 +12058,80 @@ thm:criteria-for-canonical-transformations:
     checked: 2027-01-02
 
 thm:transformation-of-hamiltons-equations:
-  - decl: [TauCeti.SmoothTwoForm.IsSymplecticMap.mfderiv_hamiltonianVectorField_comp, TauCeti.SmoothTwoForm.IsSymplecticMap.isMIntegralCurveOn_comp_hamiltonianVectorField]
+  - decl: [TauCeti.SmoothTwoForm.IsSymplectomorphism.mfderiv_hamiltonianVectorField_comp,
+      TauCeti.SmoothTwoForm.IsSymplectomorphism.isMIntegralCurveOn_comp_hamiltonianVectorField,
+      TauCeti.SmoothTwoForm.IsSymplectomorphism.symm]
     source: tauceti
     match: partial
     note: >-
-      The formula in (1) and that Ψ carries solutions for K ∘ Ψ to solutions for K,
-      on manifolds with two-forms. Item (2) was not found.
+      Item (1), for a symplectic diffeomorphism Ψ of class Cⁿ, n ≠ 0, between
+      manifolds with two-forms: the formula for the vector fields, and that Ψ
+      carries solutions for K ∘ Ψ to solutions for K. By the third, Ψ⁻¹ is
+      symplectic too, which gives the other direction of the equivalence. Item (2)
+      was not found.
     checked: 2027-01-02
 
 thm:hamiltonian-flows-are-canonical:
-  - decl: TauCeti.SymplecticForm.apply_fderiv_timeDependentHamiltonianFlow
+  - decl: TauCeti.SmoothTwoForm.eval₂_mfderiv_timeDependentFlowOf_of_isHamiltonianVectorField
     source: tauceti
     match: partial
     note: >-
-      Only item (1), for a Hamiltonian of class C² in all variables on ℝ × V whose
-      system is globally Lipschitz.
+      Item (1), on a manifold M with a closed two-form, for a Hamiltonian on all
+      of ℝ × M that is of class C² in the space variables and whose vector field
+      is of class C¹ in all variables: at every point at which the map from the
+      time s to the time t is defined, its derivative preserves the form.
+    checked: 2027-01-02
+  - decl: TauCeti.Diffeotopy.HasHamiltonian.exists_mpullback_timeSlice_eq_add_mextDerivₗ
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), for a smooth family of diffeomorphisms φ_t of a manifold,
+      0 ≤ t ≤ 1, with φ_0 the identity, that is generated by a Hamiltonian H for a
+      two-form −dθ: the pullback of θ by φ_t is θ + dg_t, where g_t(x) is the
+      integral of θ(X_H) − H from 0 to t along the solution through x. For
+      θ = p·dq this is the function A of the page.
+    checked: 2027-01-02
+  - decl: TauCeti.mpullback_timeDependentFlowOf_eq_self_iff
+    source: tauceti
+    match: related
+    note: >-
+      For a time-dependent vector field of class C¹ whose solutions exist for all
+      times: the flow preserves a differential form if and only if the Lie
+      derivatives of the form along the fields X_t are 0. For a closed two-form
+      the latter says that the contraction of X_t with the form is closed. The
+      Hamiltonian in item (3) is not in this declaration.
+    checked: 2027-01-02
+
+thm:time-dependent-canonical-transformations:
+  - decl: [TauCeti.mextDeriv_interior_eulerianField_eq_zero, TauCeti.Diffeotopy.HasHamiltonian.trans]
+    source: tauceti
+    match: partial
+    note: >-
+      For families of maps of a whole manifold onto itself. The first is item (1)
+      for a fixed time: if the maps ψ_t, of class C² with their inverses in all
+      variables, preserve a closed two-form, then the contraction of this form
+      with the velocity field of ψ_t is closed, so that the field is locally
+      Hamiltonian. The second is item (2) for smooth families φ_t and ψ_t of
+      diffeomorphisms, 0 ≤ t ≤ 1, that start at the identity: if φ_t is generated
+      by H and ψ_t by K₀, and the ψ_t preserve the form, then ψ_t ∘ φ_t is
+      generated by K₀ + H ∘ ψ_t⁻¹. Maps between open subsets, and a function K₀
+      on a star-shaped set, are not in these declarations.
+    checked: 2027-01-02
+
+thm:poincare-cartan-integral-invariant:
+  - decl: [TauCeti.SmoothTwoForm.IsNondegenerate.ker_mfderiv_inf_orthogonal_eq_span_singleton,
+      TauCeti.SmoothTwoForm.IsNondegenerate.hamiltonianVectorField_extendedHamiltonian,
+      TauCeti.Diffeotopy.HasHamiltonian.exists_mpullback_timeSlice_eq_add_mextDerivₗ]
+    source: tauceti
+    match: related
+    note: >-
+      The first two belong to item (1). On the extended phase space with the
+      coordinates (z, t, e) and the function K = e + H(t, z), the vector field of K
+      is (X_H, 1, −∂H/∂t), and it spans the kernel of the symplectic form on each
+      level set of K. The level K = 0 is the graph e = −H, on which the form is
+      −dϑ_H. The third says that the flow changes p·dq by the derivative of a
+      function, which gives the last claim of item (2). Neither ϑ_H nor an
+      integral over a closed path occurs in them.
     checked: 2027-01-02
 
 thm:generating-functions:
@@ -11996,30 +12148,60 @@ thm:generating-functions:
       function S(q, Q) by a partial Legendre transform. The converse (2) and the
       dependence on the time are not in these declarations.
     checked: 2027-01-02
-
-ex:canonical-transformations:
-  - decl: [TauCeti.stdSymplecticForm_fderiv_polarCanonical, TauCeti.stdSymplecticForm_fderiv_oscillatorActionAngle, TauCeti.oscillatorHamiltonian_oscillatorActionAngle]
+  - decl: TauCeti.CotangentBundle.exists_diffeomorph_opens_of_isInvertible_mixedHessian
     source: tauceti
     match: partial
     note: >-
-      The polar coordinates in (2) and the action and angle variables of the
-      oscillator in (4) preserve the symplectic form, and the Hamiltonian of the
-      oscillator is ωI. The point transformations (1) and the rotating coordinates
-      (3) are not in these declarations.
+      Item (4) without the time, for a smooth function S(q, Q) on an open subset
+      of a product of two manifolds with an invertible mixed second derivative at
+      a point: there are open sets U and V and a diffeomorphism from U to V that
+      preserves the symplectic form, with p = ∂_q S, P = −∂_Q S, and
+      p dq − P dQ = dS. So the map is canonical on U, including the injectivity.
+    checked: 2027-01-02
+
+ex:canonical-transformations:
+  - decl: [Diffeomorph.mpullback_cotangent_liouvilleForm, Diffeomorph.mpullback_cotangent_symplecticForm]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for a smooth diffeomorphism between manifolds: its lift to the
+      cotangent bundles preserves p dq and the symplectic form. The case of class
+      C² is not in these declarations.
+    checked: 2027-01-02
+  - decl: [TauCeti.stdSymplecticForm_fderiv_polarCanonical, TauCeti.angularMomentum_polarCanonical, TauCeti.centralForceHamiltonian_polarCanonical,
+      TauCeti.hasDerivAt_polarCanonical_comp, TauCeti.stdSymplecticForm_fderiv_oscillatorActionAngle,
+      TauCeti.oscillatorHamiltonian_oscillatorActionAngle, TauCeti.integral_oscillatorActionAngle_snd_mul_deriv_fst]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are item (2): the polar coordinates preserve the symplectic
+      form, p_θ is q₁p₂ − q₂p₁, the Hamiltonian is
+      p_r²/(2m) + p_θ²/(2mr²) + V(r), and a solution of the equations in polar
+      coordinates is carried to a solution. The last three are item (4): the
+      action and angle variables of the oscillator preserve the form, the
+      Hamiltonian is ωI, and the integral of p dq over one period is 2πI. The
+      rotating coordinates (3) were not found.
     checked: 2027-01-02
 
 def:gradient-system:
   - decl: Flow.IsNegativeGradient
     source: tauceti
-    match: definition
+    match: partial
     note: >-
-      A flow on a complete real inner product space E, that is, with all
-      solutions defined for all times, whose orbits are solutions of x' = −∇f(x),
-      for a function f on the whole of E. Solutions that are not defined for all
-      times are treated as integral curves of −∇f on subsets of ℝ.
+      Only the systems on a whole complete real inner product space E whose
+      solutions are all defined for all times: a flow on E whose orbits are
+      solutions of x' = −∇f(x), for a function f on E. The system on an open
+      subset, and solutions on intervals, are treated in Tau Ceti as integral
+      curves of −∇f on subsets of ℝ, without a name for the system.
     checked: 2027-01-02
 
 prop:which-fields-are-gradients:
+  - decl: ContDiffAt.isSymmSndFDerivAt
+    match: partial
+    note: >-
+      Item (1), in terms of the second derivative: D²V(x)(v, w) = D²V(x)(w, v) for
+      a function V of class C² at x, on a real or complex normed space.
+    checked: 2027-01-02
   - decl: [ContDiffAt.isSelfAdjoint_hessianOperator, TauCeti.fderiv_gradient]
     source: tauceti
     match: partial
@@ -12028,25 +12210,41 @@ prop:which-fields-are-gradients:
       Hessian operator, and this operator is self-adjoint at a point where f is of
       class C².
     checked: 2027-01-02
-  - decl: Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric
+  - decl: [StarConvex.exists_contDiffOn_forall_hasFDerivAt_of_fderiv_dotProduct_comm,
+      StarConvex.exists_contDiffOn_forall_hasFDerivAt_of_fderiv_symmetric]
+    source: tauceti
     match: partial
     note: >-
-      Item (2), for convex open sets and not for star-shaped ones, and with
-      one-forms in the place of vector fields. The uniqueness is not in this
-      declaration.
+      Item (2) without the uniqueness, for open sets that are star-shaped with
+      respect to a point. The first is for a map h of an open subset of ℝⁿ to ℝⁿ
+      of class C^r, r ≥ 1, with a symmetric derivative: h is the gradient of a
+      function of class C^(r+1); take h = −f. The second has one-forms on a
+      normed space in the place of h. For convex sets Mathlib has
+      Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric.
     checked: 2027-01-02
 
 thm:descent-along-gradient-systems:
-  - decl: [IsIntegralCurve.hasDerivAt_comp_neg_gradient, IsIntegralCurveOn.integral_norm_gradient_sq_eq_sub,
-      IsIntegralCurve.strictAnti_comp_neg_gradient, IsIntegralCurve.eq_of_periodic_neg_gradient,
+  - decl: [IsIntegralCurveOn.hasDerivWithinAt_comp_neg_gradient, IsIntegralCurveOn.integral_norm_gradient_sq_eq_sub,
+      IsIntegralCurveOn.strictAntiOn_comp_neg_gradient, IsIntegralCurve.eq_of_periodic_neg_gradient,
       IsIntegralCurve.eq_const_of_tendsto]
     source: tauceti
     match: partial
     note: >-
       The derivative and the integral in (1), and from (2) the strict decrease, the
       periodic solutions, and the homoclinic orbits, for functions on a complete
-      real inner product space. The bound for |x(s) − x(r)|² and items (3) and (4)
-      are not in these declarations.
+      real inner product space. The strict decrease is stated for a solution
+      without critical points in the interior of its interval. The last two are
+      for solutions on ℝ. The bound for |x(s) − x(r)|² and item (3) are not in
+      these declarations.
+    checked: 2027-01-02
+  - decl: [IsIntegralCurveOn.integrableOn_Ioi_norm_gradient_sq, IsIntegralCurveOn.integral_Ioi_norm_gradient_sq_eq_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The integral in (4), for a solution on [a, ∞) along which V has a limit c:
+      it is V(x(a)) − c. If V is bounded below, then the limit exists, because V
+      decreases along the solution. That the solutions are defined for all t ≥ 0
+      was not found.
     checked: 2027-01-02
   - decl: Flow.IsNegativeGradient.value_lt_of_mem_unstableSet_inter_stableSet
     source: tauceti
@@ -12063,9 +12261,21 @@ thm:limit-sets-of-gradient-systems:
     note: >-
       For a solution on [0, ∞) in a compact set K: its limit points are critical
       points, the gradient tends to 0 along it, and it converges if K contains only
-      finitely many critical points, which is the case in (3). Item (1) for
-      solutions that are not in a compact set, the value of V on the limit set, and
-      the properties of ω(x) in (2) are not in these declarations.
+      finitely many critical points, which is the case in (3). That the limit
+      points are critical for a solution that is not in a compact set is not in
+      these declarations.
+    checked: 2027-01-02
+  - decl: [TauCeti.tendsto_comp_maximalIntegralCurve_neg_mgradient, TauCeti.le_comp_maximalIntegralCurve_neg_mgradient,
+      TauCeti.isCompact_omegaLimit_of_eventually_mem, TauCeti.isPreconnected_setOf_mapClusterPt_atTop]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the value of V in (1), on a manifold with a Riemannian
+      metric: if z is a limit point of a solution on [0, ∞), then V tends to V(z)
+      along the solution and is at least V(z), so that V(z) is the infimum. The
+      last two are the properties of ω(x) in (2), for any continuous curve in a
+      compact set: ω(x) is nonempty, compact, and connected, and the curve is in
+      every given open set that contains ω(x) from some time on.
     checked: 2027-01-02
 
 prop:linear-part-of-a-gradient-system:
@@ -12079,13 +12289,17 @@ prop:linear-part-of-a-gradient-system:
     checked: 2027-01-02
 
 thm:basins-of-minima:
-  - decl: TauCeti.exists_stableSet_of_isCompact_sublevel
+  - decl: [TauCeti.mapsTo_maximalIntegralCurve_neg_mgradient_preimage_Iic, TauCeti.Ici_subset_maximalIntegralCurveInterval_neg_mgradient,
+      IsIntegralCurveOn.exists_tendsto_atTop]
     source: tauceti
     match: partial
     note: >-
-      Item (1), if all critical points are nondegenerate and the gradient is
-      Lipschitz continuous on the whole space. Only the set {V ≤ V(y)} of the
-      initial value y is supposed to be compact. Items (2) and (3) are not covered.
+      Item (1) in three steps, with the compact set K = {V ≤ V(y)} for the initial
+      value y: the solution stays in K for t ≥ 0, a solution that stays in a
+      compact set is defined for all t ≥ 0, and it tends to a critical point if K
+      contains only finitely many of them. The last condition holds because the
+      critical points are isolated. The first two are for manifolds with a
+      Riemannian metric. Items (2) and (3) were not found.
     checked: 2027-01-02
 
 thm:gradient-systems-of-convex-functions:
@@ -12099,6 +12313,15 @@ thm:gradient-systems-of-convex-functions:
       bound for φ that gives item (2) for λ = 0. That the solutions of x' = −∇V(x)
       for a convex function V satisfy this inequality was not found.
     checked: 2027-01-02
+  - decl: [StrongConvexOn.polyakLojasiewicz, IsIntegralCurveOn.sub_le_mul_exp_of_mul_sub_le_norm_gradient_sq]
+    source: tauceti
+    match: partial
+    note: >-
+      The second inequality in (4), in two steps: a differentiable μ-strongly
+      convex function V with the minimum m satisfies 2μ(V − m) ≤ |∇V|², and if
+      λ(V − m) ≤ |∇V|² along a solution of x' = −∇V(x) on [T, ∞), then
+      V − m decreases at least like e^(−λ(t − T)).
+    checked: 2027-01-02
 
 prop:lojasiewicz-at-nondegenerate-points:
   - decl: TauCeti.IsNondegenerateCriticalPoint.exists_mul_abs_sub_le_norm_gradient_sq
@@ -12106,18 +12329,74 @@ prop:lojasiewicz-at-nondegenerate-points:
     match: partial
     note: >-
       Item (1), in the form λ|V(x) − V(a)| ≤ |∇V(x)|² near a with λ > 0, on a
-      complete real inner product space. Item (2) is not covered.
+      complete real inner product space.
     checked: 2027-01-02
-
-thm:lojasiewicz-convergence:
-  - decl: [IsIntegralCurveOn.integral_norm_gradient_le_of_lojasiewicz, IsIntegralCurveOn.exists_tendsto_atTop_of_lojasiewicz,
-      IsIntegralCurveOn.exists_norm_sub_le_mul_exp_atTop]
+  - decl: TauCeti.exists_pos_eventually_mul_rpow_le_norm_gradient_pow_four_iff
     source: tauceti
     match: partial
     note: >-
-      The first is item (1), with 1/C in the place of C and the inequality along the
-      solution only. The second is the convergence in (2), if the inequality holds
-      along the whole solution. That a solution with the limit point a stays near a
-      from some time on is not in it. The third is item (3) for θ = 1/2, if the
-      solution tends to the point. The speed for θ > 1/2 was not found.
+      Item (2) only for V(x) = x⁴ and a = 0, so k = 4: the exponents for which the
+      inequality holds are exactly the θ ≥ 3/4.
+    checked: 2027-01-02
+
+thm:lojasiewicz-convergence:
+  - decl: [TauCeti.tendsto_maximalIntegralCurve_neg_mgradient_of_mapClusterPt,
+      TauCeti.eventually_pathELength_maximalIntegralCurve_neg_mgradient_le_rpow,
+      TauCeti.exists_riemannianEDist_le_mul_exp_maximalIntegralCurve_neg_mgradient]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), and item (3) for θ ≤ 1/2, for a function f of class C² on a
+      finite-dimensional manifold without boundary with a Riemannian metric, for
+      example an open subset of ℝⁿ. The first: a maximal solution on [0, ∞) with
+      a limit point p near which c|f − f(p)|^θ ≤ ‖∇f‖ with θ < 1 tends to p. The
+      second bounds its length after a large time by
+      (f(γ(t)) − f(p))^(1−θ)/(c(1−θ)). The third is the exponential speed if
+      λ|f − f(p)| ≤ ‖∇f‖² near p; for θ < 1/2 this follows from the inequality
+      of the page near p. The speed for θ > 1/2 was not found.
+    checked: 2027-01-02
+  - decl: [IsIntegralCurveOn.integral_norm_gradient_le_of_lojasiewicz, IsIntegralCurveOn.exists_norm_sub_le_mul_exp_atTop]
+    source: tauceti
+    match: partial
+    note: >-
+      On a complete real inner product space. The first is item (1), with 1/C in
+      the place of C and the inequality along the solution only. The second is
+      item (3) for θ = 1/2, if the solution tends to the point.
+    checked: 2027-01-02
+
+cor:stable-if-and-only-if-minimum:
+  - decl: TauCeti.eventually_nhdsSet_forall_maximalIntegralCurve_mem_of_lojasiewicz
+    source: tauceti
+    match: partial
+    note: >-
+      Towards one direction, on a manifold with a Riemannian metric on which all
+      solutions are defined for all times: if the Łojasiewicz inequality holds
+      near a, then the solutions that start near a and along which V ≥ V(a) stay
+      near a. So a is stable if V ≥ V(a) everywhere. A minimum that is only local,
+      the converse, and the limits are not in this declaration.
+    checked: 2027-01-02
+
+ex:double-well-gradient:
+  - decl: [TauCeti.intervalBasePotential, TauCeti.intervalBaseFlow, TauCeti.isIntegralCurve_intervalBaseFlow,
+      TauCeti.tendsto_intervalBaseFlow_atTop_sign, TauCeti.tendsto_intervalBaseFlow_atBot]
+    source: tauceti
+    match: partial
+    note: >-
+      Only the coordinate x, and |x₀| ≤ 1: the potential (x² − 1)²/4 (take C = 1),
+      the solution x₀/√(x₀² + (1 − x₀²)e^(−2t)) of x' = x − x³, which is the
+      formula of the page, its limit ±1 or 0 as t → ∞, and its limit 0 as
+      t → −∞ if |x₀| < 1. The coordinate y, the initial values with |x₀| > 1, and
+      the basins in the plane are not in these declarations.
+    checked: 2027-01-02
+
+ex:least-squares-gradient:
+  - decl: [LinearMap.isLeastSquares_iff_adjoint_apply, LinearMap.existsUnique_isLeastSquares_mem_orthogonal_ker, LinearMap.polyakLojasiewicz_leastSquares]
+    source: tauceti
+    match: related
+    note: >-
+      For a linear map A between finite-dimensional real inner product spaces: the
+      minima of V are the solutions of AᵀAx = Aᵀb, exactly one of them is
+      orthogonal to the kernel of A, and V satisfies
+      2σ²(V − min V) ≤ |∇V|², if σ ≥ 0 is at most every singular value of A that
+      is not 0. The gradient system and its limit do not occur.
     checked: 2027-01-02
