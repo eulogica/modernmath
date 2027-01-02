@@ -50115,6 +50115,90 @@
    "start": 111,
    "kind": "theorem"
   },
+  "EuclideanDomain": {
+   "file": "Mathlib/Algebra/EuclideanDomain/Defs.lean",
+   "module": "Mathlib.Algebra.EuclideanDomain.Defs",
+   "line": 74,
+   "end": 95,
+   "start": 68,
+   "kind": "class",
+   "wikidata": [
+    "Q867345"
+   ]
+  },
+  "EuclideanDomain.dvd_gcd": {
+   "file": "Mathlib/Algebra/EuclideanDomain/Basic.lean",
+   "module": "Mathlib.Algebra.EuclideanDomain.Basic",
+   "line": 159,
+   "end": 162,
+   "start": 159,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "69",
+     "Greatest Common Divisor Algorithm"
+    ]
+   ]
+  },
+  "EuclideanDomain.gcd": {
+   "file": "Mathlib/Algebra/EuclideanDomain/Defs.lean",
+   "module": "Mathlib.Algebra.EuclideanDomain.Defs",
+   "line": 180,
+   "end": 185,
+   "start": 178,
+   "kind": "def",
+   "lists": [
+    [
+     "100",
+     "69",
+     "Greatest Common Divisor Algorithm"
+    ]
+   ]
+  },
+  "EuclideanDomain.gcd_dvd": {
+   "file": "Mathlib/Algebra/EuclideanDomain/Basic.lean",
+   "module": "Mathlib.Algebra.EuclideanDomain.Basic",
+   "line": 139,
+   "end": 146,
+   "start": 139,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "69",
+     "Greatest Common Divisor Algorithm"
+    ]
+   ]
+  },
+  "EuclideanDomain.gcd_eq_gcd_ab": {
+   "file": "Mathlib/Algebra/EuclideanDomain/Basic.lean",
+   "module": "Mathlib.Algebra.EuclideanDomain.Basic",
+   "line": 209,
+   "end": 213,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "EuclideanDomain.instIsPrincipalIdealRing": {
+   "file": "Mathlib/RingTheory/PrincipalIdealDomain.lean",
+   "module": "Mathlib.RingTheory.PrincipalIdealDomain",
+   "line": 286,
+   "end": 301,
+   "start": 286,
+   "kind": "instance",
+   "lists": [
+    [
+     "100",
+     "80",
+     "The Fundamental Theorem of Arithmetic"
+    ],
+    [
+     "1000",
+     "Q670235",
+     "Fundamental theorem of arithmetic"
+    ]
+   ]
+  },
   "EuclideanGeometry.Concyclic": {
    "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
    "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
@@ -51823,6 +51907,14 @@
    "line": 100,
    "end": 103,
    "start": 100,
+   "kind": "instance"
+  },
+  "Field.toEuclideanDomain": {
+   "file": "Mathlib/Algebra/EuclideanDomain/Field.lean",
+   "module": "Mathlib.Algebra.EuclideanDomain.Field",
+   "line": 28,
+   "end": 38,
+   "start": 28,
    "kind": "instance"
   },
   "Filter": {
@@ -60945,6 +61037,30 @@
    "start": 282,
    "kind": "theorem"
   },
+  "GaussianInt.norm_mod_lt": {
+   "file": "Mathlib/NumberTheory/Zsqrtd/GaussianInt.lean",
+   "module": "Mathlib.NumberTheory.Zsqrtd.GaussianInt",
+   "line": 204,
+   "end": 213,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "GaussianInt.prime_iff_mod_four_eq_three_of_nat_prime": {
+   "file": "Mathlib/NumberTheory/Zsqrtd/QuadraticReciprocity.lean",
+   "module": "Mathlib.NumberTheory.Zsqrtd.QuadraticReciprocity",
+   "line": 85,
+   "end": 87,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "GaussianInt.sq_add_sq_of_nat_prime_of_not_irreducible": {
+   "file": "Mathlib/NumberTheory/Zsqrtd/GaussianInt.lean",
+   "module": "Mathlib.NumberTheory.Zsqrtd.GaussianInt",
+   "line": 243,
+   "end": 255,
+   "start": 243,
+   "kind": "theorem"
+  },
   "GenContFract.IntFractPair.stream": {
    "file": "Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean",
    "module": "Mathlib.Algebra.ContinuedFractions.Computation.Basic",
@@ -69616,6 +69732,26 @@
    "end": 193,
    "start": 186,
    "kind": "theorem"
+  },
+  "Int.euclideanDomain": {
+   "file": "Mathlib/Algebra/EuclideanDomain/Int.lean",
+   "module": "Mathlib.Algebra.EuclideanDomain.Int",
+   "line": 25,
+   "end": 38,
+   "start": 25,
+   "kind": "instance",
+   "lists": [
+    [
+     "100",
+     "80",
+     "The Fundamental Theorem of Arithmetic"
+    ],
+    [
+     "1000",
+     "Q670235",
+     "Fundamental theorem of arithmetic"
+    ]
+   ]
   },
   "Int.gcd_eq_gcd_ab": {
    "file": "Mathlib/Data/Int/GCD.lean",
@@ -110328,6 +110464,26 @@
    "start": 448,
    "kind": "theorem"
   },
+  "Nat.gcd_eq_gcd_ab": {
+   "file": "Mathlib/Data/Int/GCD.lean",
+   "module": "Mathlib.Data.Int.GCD",
+   "line": 125,
+   "end": 127,
+   "start": 122,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "60",
+     "Bezout’s Theorem"
+    ],
+    [
+     "1000",
+     "Q513028",
+     "Bézout's identity"
+    ]
+   ]
+  },
   "Nat.hyperfilter_le_atTop": {
    "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
    "module": "Mathlib.Order.Filter.Ultrafilter.Basic",
@@ -110955,6 +111111,14 @@
    "end": 96,
    "start": 93,
    "kind": "theorem"
+  },
+  "Nat.xgcd": {
+   "file": "Mathlib/Data/Int/GCD.lean",
+   "module": "Mathlib.Data.Int.GCD",
+   "line": 63,
+   "end": 64,
+   "start": 61,
+   "kind": "def"
   },
   "NoBotOrder": {
    "file": "Mathlib/Order/Max.lean",
@@ -121026,6 +121190,14 @@
    "start": 59,
    "kind": "theorem"
   },
+  "Polynomial.instEuclideanDomain": {
+   "file": "Mathlib/Algebra/Polynomial/FieldDivision.lean",
+   "module": "Mathlib.Algebra.Polynomial.FieldDivision",
+   "line": 357,
+   "end": 365,
+   "start": 357,
+   "kind": "instance"
+  },
   "Polynomial.int_cyclotomic_spec": {
    "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean",
    "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
@@ -127217,6 +127389,22 @@
    "line": 273,
    "end": 275,
    "start": 273,
+   "kind": "theorem"
+  },
+  "PythagoreanTriple.coprime_classification": {
+   "file": "Mathlib/NumberTheory/PythagoreanTriples.lean",
+   "module": "Mathlib.NumberTheory.PythagoreanTriples",
+   "line": 525,
+   "end": 550,
+   "start": 525,
+   "kind": "theorem"
+  },
+  "PythagoreanTriple.coprime_classification'": {
+   "file": "Mathlib/NumberTheory/PythagoreanTriples.lean",
+   "module": "Mathlib.NumberTheory.PythagoreanTriples",
+   "line": 554,
+   "end": 602,
+   "start": 552,
    "kind": "theorem"
   },
   "QuadraticAlgebra": {
@@ -159933,6 +160121,30 @@
    "line": 134,
    "end": 137,
    "start": 134,
+   "kind": "theorem"
+  },
+  "Zsqrtd.isUnit_iff_norm_isUnit": {
+   "file": "Mathlib/NumberTheory/Zsqrtd/Basic.lean",
+   "module": "Mathlib.NumberTheory.Zsqrtd.Basic",
+   "line": 488,
+   "end": 489,
+   "start": 488,
+   "kind": "theorem"
+  },
+  "Zsqrtd.norm_eq_one_iff": {
+   "file": "Mathlib/NumberTheory/Zsqrtd/Basic.lean",
+   "module": "Mathlib.NumberTheory.Zsqrtd.Basic",
+   "line": 470,
+   "end": 486,
+   "start": 470,
+   "kind": "theorem"
+  },
+  "Zsqrtd.norm_mul": {
+   "file": "Mathlib/NumberTheory/Zsqrtd/Basic.lean",
+   "module": "Mathlib.NumberTheory.Zsqrtd.Basic",
+   "line": 439,
+   "end": 441,
+   "start": 438,
    "kind": "theorem"
   },
   "absConvexHull": {

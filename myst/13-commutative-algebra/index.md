@@ -30,7 +30,7 @@ in it. Permanent tags assigned in this area begin with N.
   Noetherian rings and their minimal prime ideals, commutative Artinian rings, Krull's
   intersection theorem, and modules of finite length.
 * [13Fxx Arithmetic rings and other special commutative rings](https://modernmath.com/msc/13Fxx/):
-  discrete valuation rings and Dedekind domains, unique factorisation domains, modules
+  Euclidean domains and the Gaussian integers, discrete valuation rings and Dedekind domains, unique factorisation domains, modules
   over principal ideal domains with the Smith normal form, and Noether's normalisation
   theorem with Hilbert's Nullstellensatz.
 * [13Gxx Integral domains](https://modernmath.com/msc/13Gxx/).

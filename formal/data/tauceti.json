@@ -12809,6 +12809,14 @@
    "start": 97,
    "kind": "theorem"
   },
+  "Int.exists_quotient_remainder_sq_sub_mul_add_sq": {
+   "file": "TauCeti/NumberTheory/BinaryQuadraticForm/EisensteinNorm.lean",
+   "module": "TauCeti.NumberTheory.BinaryQuadraticForm.EisensteinNorm",
+   "line": 127,
+   "end": 162,
+   "start": 122,
+   "kind": "theorem"
+  },
   "IntermediateField.eq_iff_finrank_eq_of_isCyclic": {
    "file": "TauCeti/FieldTheory/Galois/Cyclic.lean",
    "module": "TauCeti.FieldTheory.Galois.Cyclic",
@@ -22890,6 +22898,14 @@
    "start": 222,
    "kind": "theorem"
   },
+  "Nat.Prime.exists_eq_sq_sub_mul_add_sq_iff": {
+   "file": "TauCeti/NumberTheory/BinaryQuadraticForm/EisensteinNorm.lean",
+   "module": "TauCeti.NumberTheory.BinaryQuadraticForm.EisensteinNorm",
+   "line": 299,
+   "end": 304,
+   "start": 297,
+   "kind": "theorem"
+  },
   "Nat.card_primeFactors_mul_log_two_le": {
    "file": "TauCeti/NumberTheory/PrimeFactors/Bounds.lean",
    "module": "TauCeti.NumberTheory.PrimeFactors.Bounds",
@@ -25520,6 +25536,14 @@
    "line": 67,
    "end": 78,
    "start": 65,
+   "kind": "theorem"
+  },
+  "QuadraticAlgebra.isField_iff_not_isSquare": {
+   "file": "TauCeti/Algebra/QuadraticAlgebra/Trichotomy.lean",
+   "module": "TauCeti.Algebra.QuadraticAlgebra.Trichotomy",
+   "line": 51,
+   "end": 59,
+   "start": 48,
    "kind": "theorem"
   },
   "QuadraticForm.IsometryEquiv.tmulProd": {
@@ -44986,6 +45010,14 @@
    "line": 133,
    "end": 136,
    "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.NumberField.classNumber_eq_one_iff_of_neg_fifty_one_lt_discr": {
+   "file": "TauCeti/NumberTheory/ClassNumberOne/SmallDiscriminant.lean",
+   "module": "TauCeti.NumberTheory.ClassNumberOne.SmallDiscriminant",
+   "line": 56,
+   "end": 66,
+   "start": 53,
    "kind": "theorem"
   },
   "TauCeti.NumberField.classNumber_eq_one_of_mem_heegnerDiscriminants": {

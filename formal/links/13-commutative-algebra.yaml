@@ -3865,3 +3865,115 @@ prop:zeros-of-real-polynomials:
       Mathlib/FieldTheory/IsRealClosed/Real.lean. The equality of the multiplicities in (1) and
       the criterion with the discriminant in (3) are not among these declarations.
     checked: 2027-01-02
+
+# 24-euclidean-domains
+
+thm:euclidean-algorithm-for-integers:
+  - decl: [Nat.xgcd, Nat.gcd_eq_gcd_ab, Int.gcd_eq_gcd_ab]
+    match: partial
+    note: >-
+      The function xgcd carries out the algorithm together with the two sequences of
+      coefficients, for natural numbers, and the other declarations say that its result gives the
+      greatest common divisor. The sequence of the remainders and the bound for the number of the
+      divisions are not stated.
+    checked: 2027-01-02
+
+def:euclidean-domain:
+  - decl: EuclideanDomain
+    match: definition
+    note: >-
+      The quotient and the remainder are part of the structure, and a well-founded relation takes
+      the place of the function φ. So the definition admits more rings. It also asks that no
+      product ab with b ≠ 0 is smaller than a, as in Proposition~\ref{prop:euclidean-functions}(2).
+    checked: 2027-01-02
+
+prop:euclidean-functions:
+  - decl: [Int.euclideanDomain, Polynomial.instEuclideanDomain, Field.toEuclideanDomain]
+    match: partial
+    note: >-
+      The three kinds of examples in (1). The statements (2) and (3) are not among these
+      declarations.
+    checked: 2027-01-02
+
+thm:euclidean-domains-are-principal:
+  - decl: [EuclideanDomain.instIsPrincipalIdealRing, EuclideanDomain.gcd, EuclideanDomain.gcd_dvd,
+      EuclideanDomain.dvd_gcd, EuclideanDomain.gcd_eq_gcd_ab,
+      PrincipalIdealRing.to_uniqueFactorizationMonoid]
+    match: same
+    note: >-
+      The first declaration is (1), the next four are (2), where the greatest common divisor is
+      defined by the algorithm, and the last one is (3) for all principal ideal domains.
+    checked: 2027-01-02
+
+prop:norms-and-units-in-quadratic-rings:
+  - decl: [Zsqrtd.norm_mul, Zsqrtd.isUnit_iff_norm_isUnit, Zsqrtd.norm_eq_one_iff]
+    match: partial
+    note: >-
+      The norm on ℤ[√d] is multiplicative, and an element is a unit if and only if its norm is ±1.
+      The rings ℤ[θ], the lists of units in (3), and the statement (4) are not among these
+      declarations.
+    checked: 2027-01-02
+
+thm:quadratic-rings-with-division:
+  - decl: GaussianInt.norm_mod_lt
+    match: partial
+    note: The case d = −1.
+    checked: 2027-01-02
+  - decl: Int.exists_quotient_remainder_sq_sub_mul_add_sq
+    match: partial
+    source: tauceti
+    note: >-
+      The case d = −3 of (2), written with the quadratic form a² − ab + b²: the remainder has a
+      norm of at most 3/4 of the norm of the divisor.
+    checked: 2027-01-02
+
+thm:prime-numbers-as-norms:
+  - decl: [GaussianInt.sq_add_sq_of_nat_prime_of_not_irreducible, Nat.Prime.sq_add_sq]
+    match: partial
+    note: >-
+      For d = −1: a prime number that is not irreducible in ℤ[i] is a sum of two squares, and a
+      prime number that is not congruent to 3 modulo 4 is a sum of two squares.
+    checked: 2027-01-02
+  - decl: Nat.Prime.exists_eq_sq_sub_mul_add_sq_iff
+    match: partial
+    source: tauceti
+    note: >-
+      The last line of (2), with the form a² − ab + b², which has the same values, and with the
+      condition that p is not congruent to 2 modulo 3.
+    checked: 2027-01-02
+
+thm:primes-of-the-gaussian-integers:
+  - decl: GaussianInt.prime_iff_mod_four_eq_three_of_nat_prime
+    match: partial
+    note: >-
+      A prime number is a prime element of ℤ[i] if and only if it is congruent to 3 modulo 4. The
+      list of all prime elements is not stated.
+    checked: 2027-01-02
+
+thm:pythagorean-triples:
+  - decl: [PythagoreanTriple.coprime_classification, PythagoreanTriple.coprime_classification']
+    match: partial
+    note: >-
+      The solutions in integers with coprime x and y are those given by the formulas, where x and
+      y may be exchanged and signs are allowed. That the pair (m, n) is determined by the triple
+      is not stated.
+    checked: 2027-01-02
+
+thm:principal-but-not-euclidean:
+  - decl: TauCeti.NumberField.classNumber_eq_one_iff_of_neg_fifty_one_lt_discr
+    match: partial
+    source: tauceti
+    note: >-
+      Among the imaginary quadratic fields with a discriminant greater than −51 those with class
+      number one have the discriminants −3, −4, −7, −8, −11, −19, and −43. For the discriminant
+      −19 this is (1), for the ring of integers of the field. Statement (2) was not found in
+      Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+ex:quadratic-rings-without-division:
+  - decl: [TauCeti.NumberField.SqrtNegFive.two_mul_three_eq, TauCeti.NumberField.SqrtNegFive.irreducible_two,
+      TauCeti.NumberField.SqrtNegFive.not_prime_two, TauCeti.NumberField.SqrtNegFive.not_uniqueFactorizationMonoid]
+    match: partial
+    source: tauceti
+    note: The failure of unique factorisation in ℤ[√−5]. The ring ℤ[√−3] is not treated.
+    checked: 2027-01-02

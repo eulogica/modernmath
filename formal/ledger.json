@@ -3653,6 +3653,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AdjoinRoot",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdjoinRoot.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "prop:quotient-by-a-monic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdjoinRoot.eval₂_root",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdjoinRoot.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:quotient-by-a-monic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AdjoinRoot.instField",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/AdjoinRoot.lean",
@@ -3679,6 +3705,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AdjoinRoot.lift",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdjoinRoot.lean",
+  "kind": "def",
+  "line": 289,
+  "labels": [
+   "prop:quotient-by-a-monic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AdjoinRoot.powerBasis",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/AdjoinRoot.lean",
@@ -3686,6 +3725,19 @@
   "line": 819,
   "labels": [
    "thm:adjoining-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdjoinRoot.powerBasis'",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdjoinRoot.lean",
+  "kind": "def",
+  "line": 742,
+  "labels": [
+   "prop:quotient-by-a-monic-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -57780,6 +57832,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CharP.char_is_prime_or_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/CharP/Defs.lean",
+  "kind": "lemma",
+  "line": 247,
+  "labels": [
+   "prop:elements-of-integers-modulo-n",
+   "thm:characteristic-and-prime-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CharP.char_prime_of_ne_zero",
   "source": "mathlib",
   "file": "Mathlib/Algebra/CharP/Defs.lean",
@@ -79477,6 +79543,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DoubleQuot.quotQuotEquivQuotOfLE",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Quotient/Operations.lean",
+  "kind": "def",
+  "line": 957,
+  "labels": [
+   "thm:isomorphism-theorems-for-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Down.card_compression",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
@@ -79510,6 +79589,45 @@
   "line": 254,
   "labels": [
    "prop:down-compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DualNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/DualNumber.lean",
+  "kind": "abbrev",
+  "line": 46,
+  "labels": [
+   "ex:dual-numbers-and-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DualNumber.ideal_trichotomy",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DualNumber.lean",
+  "kind": "lemma",
+  "line": 107,
+  "labels": [
+   "ex:dual-numbers-and-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DualNumber.isNilpotent_iff_eps_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DualNumber.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "ex:dual-numbers-and-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -82239,6 +82357,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "EuclideanDomain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/EuclideanDomain/Defs.lean",
+  "kind": "class",
+  "line": 74,
+  "labels": [
+   "def:euclidean-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanDomain.dvd_gcd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/EuclideanDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:euclidean-domains-are-principal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanDomain.gcd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/EuclideanDomain/Defs.lean",
+  "kind": "def",
+  "line": 180,
+  "labels": [
+   "thm:euclidean-domains-are-principal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanDomain.gcd_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/EuclideanDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:euclidean-domains-are-principal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanDomain.gcd_eq_gcd_ab",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/EuclideanDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "thm:euclidean-domains-are-principal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PrincipalIdealDomain.lean",
+  "kind": "instance",
+  "line": 286,
+  "labels": [
+   "thm:euclidean-domains-are-principal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "EuclideanGeometry.Concyclic",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
@@ -84837,6 +85033,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Field.toEuclideanDomain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/EuclideanDomain/Field.lean",
+  "kind": "instance",
+  "line": 28,
+  "labels": [
+   "prop:euclidean-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Defs.lean",
@@ -85819,6 +86028,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finite.isField_of_domain",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralDomain.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:units-and-zero-divisors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finite.toAlexandrovDiscrete",
   "source": "mathlib",
   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
@@ -86102,6 +86324,7 @@
   "kind": "theorem",
   "line": 431,
   "labels": [
+   "prop:polynomials-and-polynomial-functions",
    "thm:finite-field-order"
   ],
   "sha256": null,
@@ -96772,6 +96995,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FractionRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/FractionRing.lean",
+  "kind": "abbrev",
+  "line": 744,
+  "labels": [
+   "thm:field-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionRing.algEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/FractionRing.lean",
+  "kind": "def",
+  "line": 804,
+  "labels": [
+   "thm:field-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FractionalIdeal",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/FractionalIdeal/Basic.lean",
@@ -99489,6 +99738,45 @@
   "line": 283,
   "labels": [
    "prop:galois-insertion-surjective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaussianInt.norm_mod_lt",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Zsqrtd/GaussianInt.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:quadratic-rings-with-division"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaussianInt.prime_iff_mod_four_eq_three_of_nat_prime",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Zsqrtd/QuadraticReciprocity.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:primes-of-the-gaussian-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaussianInt.sq_add_sq_of_nat_prime_of_not_irreducible",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Zsqrtd/GaussianInt.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:prime-numbers-as-norms"
   ],
   "sha256": null,
   "group": 2,
@@ -109915,6 +110203,7 @@
   "kind": "abbrev",
   "line": 42,
   "labels": [
+   "def:ring-homomorphism-and-ideal",
    "def:semiring-ideal"
   ],
   "sha256": null,
@@ -110183,6 +110472,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.Quotient.commRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Quotient/Defs.lean",
+  "kind": "instance",
+  "line": 73,
+  "labels": [
+   "thm:quotient-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.Quotient.isDomain_iff_prime",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/Quotient/Basic.lean",
@@ -110196,6 +110498,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.Quotient.lift",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Quotient/Defs.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "thm:quotient-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.Quotient.maximal_ideal_iff_isField_quotient",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/Quotient/Basic.lean",
@@ -110203,6 +110518,32 @@
   "line": 163,
   "labels": [
    "prop:prime-ideal-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.Quotient.mk",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Quotient/Defs.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "thm:quotient-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.Quotient.mk_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Quotient/Defs.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:quotient-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -110229,6 +110570,19 @@
   "line": 515,
   "labels": [
    "prop:quotient-banach-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.Quotient.ringHom_ext",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Quotient/Defs.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:quotient-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -110335,6 +110689,19 @@
   "line": 222,
   "labels": [
    "prop:closed-maximal-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.comap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Maps.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "prop:operations-on-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -110970,6 +111337,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.ker_quotient_lift",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Quotient/Operations.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:quotient-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.map_algebraMap_eq_finsetProd_pow",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
@@ -111003,6 +111383,19 @@
   "line": 99,
   "labels": [
    "lem:jacobson-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.mem_map_iff_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Maps.lean",
+  "kind": "theorem",
+  "line": 353,
+  "labels": [
+   "prop:operations-on-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -111055,6 +111448,45 @@
   "line": 132,
   "labels": [
    "prop:primary-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.mk_ker",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Quotient/Operations.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:quotient-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.mul_eq_inf_of_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Operations.lean",
+  "kind": "theorem",
+  "line": 774,
+  "labels": [
+   "prop:operations-on-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.mul_le_inf",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Operations.lean",
+  "kind": "theorem",
+  "line": 435,
+  "labels": [
+   "prop:operations-on-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -111278,6 +111710,32 @@
   "line": 45,
   "labels": [
    "thm:ufd-prime-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.span",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Span.lean",
+  "kind": "abbrev",
+  "line": 48,
+  "labels": [
+   "def:ring-homomorphism-and-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.span_singleton_mul_span_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Operations.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "prop:operations-on-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -113321,6 +113779,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Int.castRingHom",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Int/Cast/Lemmas.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "thm:characteristic-and-prime-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Int.closedBall_eq_Icc",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/Int.lean",
@@ -113360,13 +113831,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Int.euclideanDomain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/EuclideanDomain/Int.lean",
+  "kind": "instance",
+  "line": 25,
+  "labels": [
+   "prop:euclidean-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Int.gcd_eq_gcd_ab",
   "source": "mathlib",
   "file": "Mathlib/Data/Int/GCD.lean",
   "kind": "theorem",
   "line": 173,
   "labels": [
-   "thm:bezout-identity"
+   "thm:bezout-identity",
+   "thm:euclidean-algorithm-for-integers"
   ],
   "sha256": null,
   "group": 2,
@@ -114330,7 +114815,8 @@
   "kind": "lemma",
   "line": 210,
   "labels": [
-   "cor:real-polynomial-factors"
+   "cor:real-polynomial-factors",
+   "prop:zeros-of-real-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -115191,7 +115677,8 @@
   "kind": "theorem",
   "line": 183,
   "labels": [
-   "prop:factorisation-in-pids"
+   "prop:factorisation-in-pids",
+   "prop:operations-on-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -119413,6 +119900,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsDomain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Ring/Defs.lean",
+  "kind": "class",
+  "line": 426,
+  "labels": [
+   "def:units-zero-divisors-and-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsDomain.hasRankNullity",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
@@ -119569,6 +120069,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsField",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Field/IsField.lean",
+  "kind": "structure",
+  "line": 36,
+  "labels": [
+   "def:units-zero-divisors-and-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsFiniteLength",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/FiniteLength.lean",
@@ -119687,6 +120200,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsFractionRing.div_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/FractionRing.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "thm:field-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsFractionRing.exists_reduced_fraction",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Localization/NumDen.lean",
@@ -119713,6 +120239,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsFractionRing.injective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/FractionRing.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:field-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFractionRing.lift",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/FractionRing.lean",
+  "kind": "def",
+  "line": 364,
+  "labels": [
+   "thm:field-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFractionRing.lift_fieldRange",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/FractionRing.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "thm:field-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFractionRing.lift_unique",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/FractionRing.lean",
+  "kind": "theorem",
+  "line": 367,
+  "labels": [
+   "thm:field-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsFractionRing.num_den_unique",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Localization/NumDen.lean",
@@ -119720,6 +120298,19 @@
   "line": 147,
   "labels": [
    "prop:gcd-in-ufds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFractionRing.toField",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/FractionRing.lean",
+  "kind": "abbrev",
+  "line": 234,
+  "labels": [
+   "thm:field-of-fractions"
   ],
   "sha256": null,
   "group": 2,
@@ -120585,6 +121176,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsIdempotentElem",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Idempotent.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "prop:idempotents-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsIdempotentElem.Corner",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Idempotents.lean",
@@ -120605,6 +121209,19 @@
   "line": 170,
   "labels": [
    "cor:algebraic-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIdempotentElem.one_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Ring/Idempotent.lean",
+  "kind": "lemma",
+  "line": 31,
+  "labels": [
+   "prop:idempotents-and-products"
   ],
   "sha256": null,
   "group": 2,
@@ -123458,6 +124075,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/GroupWithZero/Basic.lean",
+  "kind": "def",
+  "line": 153,
+  "labels": [
+   "def:units-zero-divisors-and-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNilpotent.isUnit_add_left_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Nilpotent/Basic.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:units-and-zero-divisors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsNoetherian",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Noetherian/Defs.lean",
@@ -125958,6 +126601,19 @@
   "line": 682,
   "labels": [
    "thm:fundamental-group-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsRealClosed",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsRealClosed/Basic.lean",
+  "kind": "class",
+  "line": 51,
+  "labels": [
+   "prop:zeros-of-real-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -128885,6 +129541,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Units/Defs.lean",
+  "kind": "def",
+  "line": 364,
+  "labels": [
+   "def:units-zero-divisors-and-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUnit.mem_nonZeroDivisors",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/GroupWithZero/NonZeroDivisors.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "prop:units-and-zero-divisors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsUnit.mul_iff",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Group/Units/Defs.lean",
@@ -130154,13 +130836,53 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Lagrange.degree_interpolate_lt",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "thm:interpolation-over-a-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Lagrange.eq_interpolate_iff",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Lagrange.lean",
   "kind": "theorem",
   "line": 375,
   "labels": [
+   "thm:interpolation-over-a-field",
    "thm:lagrange-interpolation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Lagrange.eval_interpolate_at_node",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:interpolation-over-a-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Lagrange.funEquivDegreeLT",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+  "kind": "def",
+  "line": 384,
+  "labels": [
+   "prop:polynomials-and-polynomial-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -130173,6 +130895,7 @@
   "kind": "def",
   "line": 299,
   "labels": [
+   "thm:interpolation-over-a-field",
    "thm:lagrange-interpolation"
   ],
   "sha256": null,
@@ -178033,7 +178756,8 @@
   "kind": "theorem",
   "line": 36,
   "labels": [
-   "thm:fermat-two-squares"
+   "thm:fermat-two-squares",
+   "thm:prime-numbers-as-norms"
   ],
   "sha256": null,
   "group": 2,
@@ -178674,6 +179398,19 @@
   "line": 451,
   "labels": [
    "thm:dirichlet-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.gcd_eq_gcd_ab",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Int/GCD.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:euclidean-algorithm-for-integers"
   ],
   "sha256": null,
   "group": 2,
@@ -179638,6 +180375,19 @@
   "line": 94,
   "labels": [
    "prop:pairing-function-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.xgcd",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Int/GCD.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "thm:euclidean-algorithm-for-integers"
   ],
   "sha256": null,
   "group": 2,
@@ -194849,6 +195599,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Basic.lean",
+  "kind": "abbrev",
+  "line": 70,
+  "labels": [
+   "def:polynomial-ring-in-one-variable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.C_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Basic.lean",
+  "kind": "theorem",
+  "line": 574,
+  "labels": [
+   "prop:degree-of-sums-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.Chebyshev.T",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
@@ -195203,6 +195979,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.Monic",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Degree/Defs.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:polynomial-ring-in-one-variable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.Monic.irreducible_iff_irreducible_map_fraction_map",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/GaussLemma.lean",
@@ -195236,6 +196025,19 @@
   "line": 213,
   "labels": [
    "thm:splitting-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.aevalEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/AlgebraMap.lean",
+  "kind": "def",
+  "line": 243,
+  "labels": [
+   "thm:homomorphisms-from-a-polynomial-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -195300,7 +196102,8 @@
   "kind": "theorem",
   "line": 77,
   "labels": [
-   "prop:polynomial-congruences"
+   "prop:polynomial-congruences",
+   "thm:number-of-zeros-of-a-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -195346,6 +196149,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.count_roots",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Roots.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:number-of-zeros-of-a-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.cyclotomic",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean",
@@ -195367,6 +196183,162 @@
   "labels": [
    "prop:cyclotomic-field-galois",
    "thm:littlewood-cyclotomic-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.degree",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Degree/Defs.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:polynomial-ring-in-one-variable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.degree_add_eq_left_of_degree_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Degree/Operations.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:degree-of-sums-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.degree_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Degree/Defs.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "prop:degree-of-sums-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.degree_eq_one_of_irreducible_of_root",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "lemma",
+  "line": 787,
+  "labels": [
+   "prop:irreducible-polynomials-of-small-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.degree_modByMonic_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "thm:division-of-polynomials-with-remainder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.degree_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Degree/Operations.lean",
+  "kind": "lemma",
+  "line": 676,
+  "labels": [
+   "prop:degree-of-sums-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.degree_mul'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Degree/Operations.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:degree-of-sums-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.degree_mul_le",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Degree/Defs.lean",
+  "kind": "theorem",
+  "line": 399,
+  "labels": [
+   "prop:degree-of-sums-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.derivative",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Derivative.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:derivative-of-a-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.derivative_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Derivative.lean",
+  "kind": "theorem",
+  "line": 623,
+  "labels": [
+   "prop:rules-for-derivatives-and-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.derivative_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Derivative.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "prop:rules-for-derivatives-and-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.derivative_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Derivative.lean",
+  "kind": "theorem",
+  "line": 517,
+  "labels": [
+   "prop:rules-for-derivatives-and-expansion"
   ],
   "sha256": null,
   "group": 2,
@@ -195399,6 +196371,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.div_modByMonic_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "thm:division-of-polynomials-with-remainder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.dvd_iff_isRoot",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "theorem",
+  "line": 627,
+  "labels": [
+   "prop:zeros-and-multiplicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.eq_of_infinite_eval_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Roots.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:polynomials-and-polynomial-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.eq_zero_of_natDegree_lt_card_of_eval_eq_zero'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Roots.lean",
+  "kind": "lemma",
+  "line": 785,
+  "labels": [
+   "prop:polynomials-and-polynomial-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.evalSubFactor",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Polynomial/Identities.lean",
@@ -195406,6 +196430,32 @@
   "line": 107,
   "labels": [
    "lem:expansion-of-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.eval_divByMonic_pow_rootMultiplicity_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "theorem",
+  "line": 674,
+  "labels": [
+   "prop:zeros-and-multiplicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.eval_iterate_derivative_rootMultiplicity",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/FieldDivision.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:multiplicity-and-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -195438,6 +196488,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.eval₂RingHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Eval/Defs.lean",
+  "kind": "def",
+  "line": 213,
+  "labels": [
+   "thm:homomorphisms-from-a-polynomial-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.existsUnique_hilbertPoly",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/HilbertPoly.lean",
@@ -195458,6 +196521,19 @@
   "line": 105,
   "labels": [
    "thm:roots-from-nilpotent-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.exists_eq_pow_rootMultiplicity_mul_and_not_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "theorem",
+  "line": 555,
+  "labels": [
+   "prop:zeros-and-multiplicity"
   ],
   "sha256": null,
   "group": 2,
@@ -195504,6 +196580,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.exists_prod_multiset_X_sub_C_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Roots.lean",
+  "kind": "theorem",
+  "line": 856,
+  "labels": [
+   "thm:number-of-zeros-of-a-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.exists_separable_of_irreducible",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Separable.lean",
@@ -195511,6 +196600,32 @@
   "line": 354,
   "labels": [
    "prop:separable-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.factorial_smul_hasseDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/HasseDeriv.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:rules-for-derivatives-and-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.funext",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Roots.lean",
+  "kind": "theorem",
+  "line": 486,
+  "labels": [
+   "prop:polynomials-and-polynomial-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -195582,6 +196697,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.instEuclideanDomain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/FieldDivision.lean",
+  "kind": "instance",
+  "line": 357,
+  "labels": [
+   "prop:euclidean-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.int_cyclotomic_spec",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean",
@@ -195603,6 +196731,32 @@
   "line": 221,
   "labels": [
    "thm:irreducible-polynomials-finite-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.irreducible_iff_roots_eq_zero_of_degree_le_three",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/SpecificDegree.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:irreducible-polynomials-of-small-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.irreducible_of_degree_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/FieldDivision.lean",
+  "kind": "theorem",
+  "line": 635,
+  "labels": [
+   "prop:irreducible-polynomials-of-small-degree"
   ],
   "sha256": null,
   "group": 2,
@@ -195700,6 +196854,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.isRoot_iterate_derivative_of_lt_rootMultiplicity",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/FieldDivision.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:multiplicity-and-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.isUnit_aeval_of_isUnit_aeval_of_isNilpotent_sub",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Nilpotent.lean",
@@ -195713,6 +196880,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.isUnit_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Degree/Units.lean",
+  "kind": "lemma",
+  "line": 49,
+  "labels": [
+   "prop:degree-of-sums-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.le_rootMultiplicity_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "lemma",
+  "line": 563,
+  "labels": [
+   "prop:zeros-and-multiplicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.leadingCoeff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Degree/Defs.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:polynomial-ring-in-one-variable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.leadingCoeff_hermite",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Hermite/Basic.lean",
@@ -195720,6 +196926,58 @@
   "line": 112,
   "labels": [
    "thm:hermite-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.lt_rootMultiplicity_iff_isRoot_iterate_derivative_of_mem_nonZeroDivisors'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/FieldDivision.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:multiplicity-and-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.map_mod_divByMonic",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "thm:division-of-polynomials-with-remainder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.modByMonic_X_sub_C_eq_C_eval",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "theorem",
+  "line": 605,
+  "labels": [
+   "prop:zeros-and-multiplicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.modByMonic_add_div",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "thm:division-of-polynomials-with-remainder"
   ],
   "sha256": null,
   "group": 2,
@@ -195830,6 +197088,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.one_lt_rootMultiplicity_iff_isRoot",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/FieldDivision.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:multiplicity-and-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.prime_C_iff",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
@@ -195851,6 +197122,19 @@
   "line": 335,
   "labels": [
    "thm:littlewood-cyclotomic-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.quadratic_dvd_of_aeval_eq_zero_im_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Polynomial/Basic.lean",
+  "kind": "lemma",
+  "line": 189,
+  "labels": [
+   "prop:zeros-of-real-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -196045,6 +197329,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.ringHom_ext",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Monomial.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "thm:homomorphisms-from-a-polynomial-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.rootMultiplicity",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "def",
+  "line": 502,
+  "labels": [
+   "prop:zeros-and-multiplicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.rootMultiplicity_expand_pow",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Polynomial/Expand.lean",
@@ -196137,6 +197447,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.sum_taylor_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Taylor.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "prop:rules-for-derivatives-and-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.sup_ker_aeval_eq_ker_aeval_mul_of_coprime",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
@@ -196184,6 +197507,45 @@
   "line": 853,
   "labels": [
    "thm:multiples-of-the-resultant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.taylor_coeff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Taylor.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:rules-for-derivatives-and-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.taylor_coeff_one",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Taylor.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:rules-for-derivatives-and-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.taylor_coeff_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Taylor.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:rules-for-derivatives-and-expansion"
   ],
   "sha256": null,
   "group": 2,
@@ -199375,7 +200737,8 @@
   "line": 369,
   "labels": [
    "prop:dedekind-principal",
-   "prop:factorisation-in-pids"
+   "prop:factorisation-in-pids",
+   "thm:euclidean-domains-are-principal"
   ],
   "sha256": null,
   "group": 2,
@@ -205305,6 +206668,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PythagoreanTriple.coprime_classification",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/PythagoreanTriples.lean",
+  "kind": "theorem",
+  "line": 525,
+  "labels": [
+   "thm:pythagorean-triples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PythagoreanTriple.coprime_classification'",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/PythagoreanTriples.lean",
+  "kind": "theorem",
+  "line": 554,
+  "labels": [
+   "thm:pythagorean-triples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticAlgebra/Defs.lean",
+  "kind": "structure",
+  "line": 42,
+  "labels": [
+   "thm:quadratic-extension-of-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuadraticAlgebra.Int.isIntegralClosure_iff",
   "source": "mathlib",
   "file": "Mathlib/Algebra/QuadraticAlgebra/Int.lean",
@@ -205358,6 +206760,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "QuadraticAlgebra.algebraMap_norm_eq_mul_star",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "thm:quadratic-extension-of-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuadraticAlgebra.isIntegral_iff",
   "source": "mathlib",
   "file": "Mathlib/Algebra/QuadraticAlgebra/Integral.lean",
@@ -205365,6 +206780,71 @@
   "line": 93,
   "labels": [
    "prop:normality-of-square-root-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticAlgebra.isUnit_iff_norm_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "thm:quadratic-extension-of-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticAlgebra.lift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticAlgebra/Basic.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "thm:quadratic-extension-of-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticAlgebra.norm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticAlgebra/Basic.lean",
+  "kind": "def",
+  "line": 267,
+  "labels": [
+   "thm:quadratic-extension-of-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticAlgebra.omega_mul_omega_eq_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:quadratic-extension-of-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticAlgebra.starAlgEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticAlgebra/Basic.lean",
+  "kind": "def",
+  "line": 250,
+  "labels": [
+   "thm:quadratic-extension-of-a-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -212483,6 +213963,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ring.isField_iff_isSimpleOrder_ideal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Basic.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "prop:fields-and-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ring.jacobson",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Jacobson/Radical.lean",
@@ -212601,6 +214094,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "RingCon.comapQuotientEquivRange",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Congruence/Hom.lean",
+  "kind": "def",
+  "line": 422,
+  "labels": [
+   "thm:isomorphism-theorems-for-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RingEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Ring/Equiv.lean",
+  "kind": "structure",
+  "line": 70,
+  "labels": [
+   "def:ring-homomorphism-and-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "RingEquiv.lpBCF",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Lp/LpEquiv.lean",
@@ -212653,6 +214172,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "RingHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Ring/Hom/Defs.lean",
+  "kind": "structure",
+  "line": 308,
+  "labels": [
+   "def:ring-homomorphism-and-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "RingHom.IsIntegral.comap_surjective",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
@@ -212666,6 +214198,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "RingHom.injective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/SimpleRing/Basic.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:fields-and-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RingHom.injective_iff_ker_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Maps.lean",
+  "kind": "theorem",
+  "line": 812,
+  "labels": [
+   "prop:operations-on-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RingHom.ker",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Maps.lean",
+  "kind": "def",
+  "line": 749,
+  "labels": [
+   "def:ring-homomorphism-and-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "RingHom.map_det",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
@@ -212673,6 +214244,45 @@
   "line": 320,
   "labels": [
    "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RingHom.prod_bijective_of_isIdempotentElem",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Idempotents.lean",
+  "kind": "lemma",
+  "line": 454,
+  "labels": [
+   "prop:idempotents-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RingHom.quotientKerEquivRange",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Quotient/Operations.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "thm:isomorphism-theorems-for-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RingHom.range",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Ring/Subring/Basic.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "prop:operations-on-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -228456,6 +230066,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subfield.botEquivRat",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/PrimeField.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "thm:characteristic-and-prime-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subfield.bot_eq_of_zmod_algebra",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/PrimeField.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:characteristic-and-prime-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subfield.cardinalMk_closure",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Subfield.lean",
@@ -231646,6 +233282,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.mem_sup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Span/Defs.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "prop:operations-on-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.mem_torsion_iff",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
@@ -232819,6 +234468,19 @@
   "line": 56,
   "labels": [
    "def:subquotient-group-representations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subring",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Ring/Subring/Defs.lean",
+  "kind": "structure",
+  "line": 166,
+  "labels": [
+   "def:ring-homomorphism-and-ideal"
   ],
   "sha256": null,
   "group": 2,
@@ -245164,6 +246826,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TrivSqZeroExt.isUnit_iff_isUnit_fst",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/TrivSqZeroExt/Basic.lean",
+  "kind": "theorem",
+  "line": 754,
+  "labels": [
+   "ex:dual-numbers-and-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Turing.FinTM2",
   "source": "mathlib",
   "file": "Mathlib/Computability/TuringMachine/Computable.lean",
@@ -257452,6 +259127,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZMod.isUnit_iff_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/Data/ZMod/Basic.lean",
+  "kind": "lemma",
+  "line": 812,
+  "labels": [
+   "prop:elements-of-integers-modulo-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod.isUnit_intCast_iff_isCoprime",
   "source": "mathlib",
   "file": "Mathlib/Data/ZMod/Units.lean",
@@ -258016,6 +259704,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Zsqrtd.isUnit_iff_norm_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Zsqrtd/Basic.lean",
+  "kind": "theorem",
+  "line": 488,
+  "labels": [
+   "prop:norms-and-units-in-quadratic-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Zsqrtd.norm_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Zsqrtd/Basic.lean",
+  "kind": "theorem",
+  "line": 470,
+  "labels": [
+   "prop:norms-and-units-in-quadratic-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Zsqrtd.norm_mul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Zsqrtd/Basic.lean",
+  "kind": "theorem",
+  "line": 439,
+  "labels": [
+   "prop:norms-and-units-in-quadratic-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "absConvexHull",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
@@ -258311,6 +260038,19 @@
   "line": 156,
   "labels": [
    "prop:ackermann-function-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "add_pow_char",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/CharP/Lemmas.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "thm:characteristic-and-prime-field"
   ],
   "sha256": null,
   "group": 2,
@@ -269045,6 +270785,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "frobenius",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/CharP/Lemmas.lean",
+  "kind": "def",
+  "line": 325,
+  "labels": [
+   "thm:characteristic-and-prime-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "frobenius_inj",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/CharP/Reduced.lean",
+  "kind": "theorem",
+  "line": 28,
+  "labels": [
+   "thm:characteristic-and-prime-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "frontier",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -277342,6 +279108,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isUnit_iff_mem_nonZeroDivisors_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Ring/NonZeroDivisors.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "prop:elements-of-integers-modulo-n",
+   "prop:units-and-zero-divisors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isometry_cfcHom",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean",
@@ -281382,6 +283162,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mul_cancel_left_mem_nonZeroDivisors",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Ring/NonZeroDivisors.lean",
+  "kind": "lemma",
+  "line": 107,
+  "labels": [
+   "prop:units-and-zero-divisors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mul_eq_left",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Group/Basic.lean",
@@ -282105,7 +283898,8 @@
   "kind": "def",
   "line": 50,
   "labels": [
-   "def:radical-of-an-ideal"
+   "def:radical-of-an-ideal",
+   "prop:units-and-zero-divisors"
   ],
   "sha256": null,
   "group": 2,
@@ -282132,6 +283926,19 @@
   "line": 57,
   "labels": [
    "def:holder-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nonZeroDivisors",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/GroupWithZero/NonZeroDivisors.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "def:units-zero-divisors-and-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -284219,6 +286026,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "quadratic_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticDiscriminant.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:irreducible-polynomials-of-small-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quadratic_eq_zero_iff_discrim_eq_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticDiscriminant.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:irreducible-polynomials-of-small-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "quarter_mem_cantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -285159,6 +286992,32 @@
   "line": 124,
   "labels": [
    "lem:riesz-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ringChar",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/CharP/Defs.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "thm:characteristic-and-prime-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ringChar.spec",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/CharP/Defs.lean",
+  "kind": "lemma",
+  "line": 160,
+  "labels": [
+   "thm:characteristic-and-prime-field"
   ],
   "sha256": null,
   "group": 2,
@@ -311773,6 +313632,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Int.exists_quotient_remainder_sq_sub_mul_add_sq",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/BinaryQuadraticForm/EisensteinNorm.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:quadratic-rings-with-division"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IntermediateField.eq_iff_finrank_eq_of_isCyclic",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/Galois/Cyclic.lean",
@@ -328279,6 +330151,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Nat.Prime.exists_eq_sq_sub_mul_add_sq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/BinaryQuadraticForm/EisensteinNorm.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "thm:prime-numbers-as-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Nat.card_primeFactors_mul_log_two_le",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/PrimeFactors/Bounds.lean",
@@ -332589,6 +334474,19 @@
   "line": 67,
   "labels": [
    "thm:quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticAlgebra.isField_iff_not_isSquare",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/QuadraticAlgebra/Trichotomy.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:quadratic-extension-of-a-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -364159,6 +366057,7 @@
   "kind": "theorem",
   "line": 201,
   "labels": [
+   "ex:quadratic-rings-without-division",
    "ex:rings-that-are-not-factorial"
   ],
   "sha256": null,
@@ -364212,6 +366111,7 @@
   "kind": "theorem",
   "line": 223,
   "labels": [
+   "ex:quadratic-rings-without-division",
    "ex:rings-that-are-not-factorial"
   ],
   "sha256": null,
@@ -364226,6 +366126,7 @@
   "line": 235,
   "labels": [
    "ex:dedekind-domains",
+   "ex:quadratic-rings-without-division",
    "ex:rings-that-are-not-factorial"
   ],
   "sha256": null,
@@ -364292,6 +366193,7 @@
   "line": 197,
   "labels": [
    "ex:dedekind-domains",
+   "ex:quadratic-rings-without-division",
    "ex:rings-that-are-not-factorial"
   ],
   "sha256": null,
@@ -364372,6 +366274,19 @@
   "line": 133,
   "labels": [
    "thm:units-quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.classNumber_eq_one_iff_of_neg_fifty_one_lt_discr",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ClassNumberOne/SmallDiscriminant.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:principal-but-not-euclidean"
   ],
   "sha256": null,
   "group": 2,
