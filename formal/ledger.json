@@ -222787,6 +222787,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.IsHamiltonian",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
+  "kind": "def",
+  "line": 327,
+  "labels": [
+   "def:hamiltonian-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.IsIndepSet",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
@@ -223511,6 +223524,32 @@
   "labels": [
    "prop:eulerian-trail-degrees",
    "thm:euler-tours"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsHamiltonian",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:hamiltonian-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsHamiltonianCycle",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
+  "kind": "structure",
+  "line": 193,
+  "labels": [
+   "def:hamiltonian-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -225431,6 +225470,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.isHamiltonian_cycleGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "ex:hamiltonian-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isHamiltonian_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
+  "kind": "theorem",
+  "line": 419,
+  "labels": [
+   "ex:hamiltonian-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.isIndepSet_compl",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
@@ -225608,6 +225673,19 @@
   "line": 360,
   "labels": [
    "prop:graph-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.lineGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/LineGraph.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:line-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -303748,6 +303826,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Digraph.IsTournament",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Digraph/Tournament.lean",
+  "kind": "structure",
+  "line": 49,
+  "labels": [
+   "cor:tournament-hamiltonian-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Digraph.IsTournament.exists_isSpanningPath",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Digraph/Tournament.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "cor:tournament-hamiltonian-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Dioph.beta_dioph",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/Dioph/Beta.lean",
@@ -309155,6 +309259,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Graph.chromaticNumber_lineGraph_ofSimpleGraph",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/LineGraph.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:edge-colourings-line-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Graph.deleteEdgeComponentMap",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
@@ -309181,6 +309298,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Graph.incidenceCount_le_chromaticNumber_lineGraph",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/LineGraph.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:edge-colourings-line-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Graph.isBridge_ofSimpleGraph_iff",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/OfSimpleGraph.lean",
@@ -309188,6 +309318,32 @@
   "line": 50,
   "labels": [
    "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Graph.isClique_lineGraph_incidenceSet",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/LineGraph.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:line-graph-cliques"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Graph.isMatching_iff_isIndepSet_lineGraph",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Matching/Coloring.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:edge-colourings-line-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -336058,6 +336214,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SimpleGraph.Adj.existsUnique_isBlock_superset_pair",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "prop:blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SimpleGraph.Copy.cliqueNum_le",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/SimpleGraph/Clique/Basic.lean",
@@ -336065,6 +336234,32 @@
   "line": 140,
   "labels": [
    "prop:clique-complete-subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.EdgeColorable",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean",
+  "kind": "abbrev",
+  "line": 89,
+  "labels": [
+   "def:edge-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.EdgeColoring",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean",
+  "kind": "abbrev",
+  "line": 33,
+  "labels": [
+   "def:edge-colouring"
   ],
   "sha256": null,
   "group": 2,
@@ -336110,6 +336305,188 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SimpleGraph.IsBlock",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:cut-vertex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsBlock.inter_subsingleton",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsCutVertex",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/CutVertex.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:cut-vertex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsDegreeClosed",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:degree-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsDegreeClosed.eq_top_of_chvatalCondition",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:chvatal-degree-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsFractionalColoring",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Fractional/Basic.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:fractional-chromatic-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsHamiltonian.card_connectedComponent_induce_compl_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Toughness.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:hamiltonian-toughness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsRegularOfDegree.lineGraph",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:regular-line-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsSeparator",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Separator.lean",
+  "kind": "structure",
+  "line": 65,
+  "labels": [
+   "def:cut-vertex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsVertexConnected",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+  "kind": "def",
+  "line": 227,
+  "labels": [
+   "def:vertex-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsVertexConnected.exists_fan",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Fan.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "cor:fan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsVertexConnected.exists_isCycle_forall_mem_support",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/PrescribedCycle.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:cycles-through-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsVertexConnected.induce_compl",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Preservation.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:connectivity-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsVertexSetSeparator",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/SetSeparator.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:cut-vertex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SimpleGraph.Subgraph.IsMatching.encard_verts",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean",
@@ -336149,6 +336526,110 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SimpleGraph.Walk.IsHamiltonian.card_connectedComponent_induce_compl_le_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Toughness.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:hamiltonian-toughness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.adjSpectrum_lineGraph_of_isRegular",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "thm:regular-line-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.blockCutGraph",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/BlockCut/Basic.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "thm:block-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.blockCutGraph_isTree_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/BlockCut/Forest.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:block-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.card_div_indepNum_le_fractionalChromaticNumber",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Fractional/Bounds.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:fractional-chromatic-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.card_le_card_of_forall_exists_mem_support",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "thm:menger"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.card_le_card_of_not_reachable_induce",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "cor:menger-paths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.card_le_chromaticNumber_mul_chromaticNumber_compl",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Compl.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:nordhaus-gaddum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SimpleGraph.card_le_chromaticNumber_mul_indepNum",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/IndepNum.lean",
@@ -336156,6 +336637,266 @@
   "line": 48,
   "labels": [
    "prop:chromatic-number-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.card_le_encard_of_not_reachable_deleteEdges",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "cor:menger-paths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.chromaticIndex",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean",
+  "kind": "abbrev",
+  "line": 99,
+  "labels": [
+   "def:edge-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_add_chromaticNumber_compl_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Compl.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:nordhaus-gaddum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_mycielskian",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:mycielski"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.cliqueFree_mycielskian_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:mycielski"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.colorable_maxDegree_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Degeneracy.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:greedy-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.colorable_succ_of_forall_exists_card_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Degeneracy.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:colouring-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.connected_iff_exists_pair_connected_induce_compl_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexDeletion.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "prop:cut-vertex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.degreeClosure",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "def:degree-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.degreeClosure_eq_sInf",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "def:degree-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.edgeConnectivity",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:vertex-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.edgeConnectivity_le_minDegree",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:connectivity-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.eq_degreeClosure_iff_reflTransGen",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:bondy-chvatal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.exists_isAcyclic_orientation_of_colorable",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Orientation.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:gallai-roy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.exists_isHamiltonian_walk_of_ore",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "cor:hamiltonian-path-degrees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.exists_path_chromaticNumber_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Orientation.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:gallai-roy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.exists_paths_edgeSeparator_card_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "cor:menger-paths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.exists_paths_setSeparator_card_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "thm:menger"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.exists_paths_vertexSeparator_card_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "cor:menger-paths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.fractionalChromaticNumber",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Fractional/Basic.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "def:fractional-chromatic-number"
   ],
   "sha256": null,
   "group": 2,
@@ -336188,6 +336929,150 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SimpleGraph.isCutVertex_iff_exists_forall_walk_mem_support",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/CutVertex.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:cut-vertex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isCutVertex_iff_exists_isBlock_ne",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "prop:blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isEdgeReachable_iff_exists_paths",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "cor:menger-paths",
+   "thm:menger-global"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isHamiltonian_degreeClosure_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:bondy-chvatal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isHamiltonian_of_chvatalCondition",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:chvatal-degree-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isHamiltonian_of_degreeClosure_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:bondy-chvatal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isHamiltonian_of_dirac",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "thm:ore-dirac"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isHamiltonian_of_ore",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:ore-dirac"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isHamiltonian_of_posa",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "cor:posa-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isHamiltonian_sup_edge_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/DegreeSum.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "lem:hamiltonian-degree-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isLeast_degreeClosure",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:bondy-chvatal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SimpleGraph.isTotallyUnimodular_incMatrix_iff",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean",
@@ -336195,6 +337080,175 @@
   "line": 84,
   "labels": [
    "thm:total-unimodularity-of-incidence-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isVertexConnected_iff_forall_exists_paths",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+  "kind": "theorem",
+  "line": 595,
+  "labels": [
+   "thm:menger-global"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isVertexConnected_two_iff_exists_isOpen_earDecomposition",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Ear/Open.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:two-connected-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isVertexConnected_two_iff_forall_exists_isCycle_mem_edges_mem_edges",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/CommonCycle.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:two-connected-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isVertexConnected_two_iff_forall_exists_isCycle_mem_support",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/CommonCycle.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "thm:two-connected-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.mycielskian",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "thm:mycielski"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.neg_two_le_adjEigenvalues_lineGraph",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "thm:line-graph-incidence-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.transpose_mul_unsignedIncMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:line-graph-incidence-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.unsignedIncMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/IncMatrix.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "thm:line-graph-incidence-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.unsignedIncMatrix_mul_transpose",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/LapMatrix/Signless.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "thm:line-graph-incidence-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.vertexConnectivity",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+  "kind": "def",
+  "line": 488,
+  "labels": [
+   "def:vertex-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.vertexConnectivity_le_edgeConnectivity",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+  "kind": "theorem",
+  "line": 721,
+  "labels": [
+   "thm:connectivity-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.vertexConnectivity_mono",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "thm:connectivity-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.vertexConnectivity_top",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+  "kind": "theorem",
+  "line": 555,
+  "labels": [
+   "thm:connectivity-inequalities"
   ],
   "sha256": null,
   "group": 2,
@@ -354985,6 +356039,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HypergraphRamseyProp",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Hypergraph.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "def:ramsey-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Hyperplane",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
@@ -373208,6 +374275,19 @@
   "labels": [
    "prop:invariance-of-regular-measures",
    "thm:set-of-regular-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RamseyProp",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:ramsey-number"
   ],
   "sha256": null,
   "group": 2,
@@ -392146,6 +393226,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_add_eq_of_ramseyNumber_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Schur.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "thm:schur-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_ae_eq_const_norm_of_eigenfunction",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Action/Eigenfunction.lean",
@@ -392257,6 +393350,32 @@
   "line": 98,
   "labels": [
    "ex:veronese-and-segre-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_chvatalGraph_of_not_chvatalCondition",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Extremal.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:chvatal-degree-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_cliqueFree_three_chromaticNumber_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:mycielski"
   ],
   "sha256": null,
   "group": 2,
@@ -392832,6 +393951,19 @@
   "line": 37,
   "labels": [
    "thm:homogeneous-nullstellensatz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_hypergraphRamseyProp",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Hypergraph.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "thm:finite-ramsey"
   ],
   "sha256": null,
   "group": 2,
@@ -398278,6 +399410,32 @@
   "line": 221,
   "labels": [
    "def:closed-hyperbolic-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hypergraphRamseyNumber",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Hypergraph.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:ramsey-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hypergraphRamseyNumber_succ_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Hypergraph.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:finite-ramsey"
   ],
   "sha256": null,
   "group": 2,
@@ -404254,6 +405412,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.lt_ramseyNumber_of_choose_mul_two_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/LowerBound.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:ramsey-number-lower-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mFourierCoeff_comp_toralEndomorphism",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean",
@@ -407998,6 +409169,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.not_isHamiltonian_chvatalGraph",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Extremal.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:chvatal-degree-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.not_isIsomorphicModNull_id_not",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
@@ -409308,6 +410492,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.petersenGraph",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Kneser.lean",
+  "kind": "abbrev",
+  "line": 224,
+  "labels": [
+   "prop:petersen-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.petersenGraph_card",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Kneser.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:petersen-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.petersenGraph_isSRGWith",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/StronglyRegular/Moore.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:petersen-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.phaseBlockBernoulli",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
@@ -410181,6 +411404,201 @@
   "line": 316,
   "labels": [
    "lem:moment-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "def:ramsey-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_add_card_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/UpperBound.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:ramsey-number-three-colours"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "prop:ramsey-number-elementary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_eq_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "prop:ramsey-number-elementary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_fin_two_le_add",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/UpperBound.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:ramsey-number-recursion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_fin_two_le_choose",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/UpperBound.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "cor:ramsey-number-binomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_fin_two_lt_add_of_even_of_even",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/UpperBound.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:ramsey-number-recursion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_four_four",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/SmallValues.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:small-ramsey-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_subtype_ne_of_eq_two",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:ramsey-number-elementary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_three_five",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/SmallValues.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:small-ramsey-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_three_four",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/SmallValues.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:small-ramsey-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_three_three",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/SmallValues.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:small-ramsey-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_three_three_three",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/SmallValues.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:ramsey-number-three-colours"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyNumber_two_left",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+  "kind": "theorem",
+  "line": 409,
+  "labels": [
+   "prop:ramsey-number-elementary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ramseyProp_iff_forall_isNIndepSet_or_isNClique",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+  "kind": "theorem",
+  "line": 362,
+  "labels": [
+   "prop:ramsey-number-elementary"
   ],
   "sha256": null,
   "group": 2,
@@ -414327,6 +415745,19 @@
   "line": 203,
   "labels": [
    "thm:yorke"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.two_pow_lt_ramseyNumber_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/LowerBound.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:ramsey-number-lower-bound"
   ],
   "sha256": null,
   "group": 2,

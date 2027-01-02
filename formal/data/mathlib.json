@@ -137266,6 +137266,14 @@
    "start": 168,
    "kind": "lemma"
   },
+  "SimpleGraph.IsHamiltonian": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
+   "line": 327,
+   "end": 328,
+   "start": 321,
+   "kind": "def"
+  },
   "SimpleGraph.IsIndepSet": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
@@ -137719,6 +137727,22 @@
    "end": 150,
    "start": 146,
    "kind": "theorem"
+  },
+  "SimpleGraph.Walk.IsHamiltonian": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
+   "line": 38,
+   "end": 38,
+   "start": 36,
+   "kind": "def"
+  },
+  "SimpleGraph.Walk.IsHamiltonianCycle": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
+   "line": 193,
+   "end": 194,
+   "start": 192,
+   "kind": "structure"
   },
   "SimpleGraph.Walk.IsPath": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
@@ -138906,6 +138930,22 @@
    "start": 83,
    "kind": "theorem"
   },
+  "SimpleGraph.isHamiltonian_cycleGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
+   "line": 408,
+   "end": 409,
+   "start": 408,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isHamiltonian_top": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
+   "line": 419,
+   "end": 421,
+   "start": 419,
+   "kind": "theorem"
+  },
   "SimpleGraph.isIndepSet_compl": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
@@ -139024,6 +139064,14 @@
    "end": 369,
    "start": 360,
    "kind": "lemma"
+  },
+  "SimpleGraph.lineGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/LineGraph.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.LineGraph",
+   "line": 37,
+   "end": 39,
+   "start": 33,
+   "kind": "def"
   },
   "SimpleGraph.maxDegree": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",

@@ -85,8 +85,8 @@ Let $s$ and $t$ be positive integers.
 1. The number $R(s,t)$ is the least $n$ such that every graph with $n$ vertices has a clique with $s$ elements or
    an independent set with $t$ elements.
 1. We have $R(s,t)=R(t,s)$, and $R(s,t)\leq R(s',t')$ if $s\leq s'$ and $t\leq t'$.
-1. We have $R(1,t)=1$ and $R(2,t)=t$. More generally $R(m_1,\dots,m_r,2)=R(m_1,\dots,m_r)$ if $r\geq1$ and
-   $m_i\geq2$ for all $i$.
+1. We have $R(1,t)=1$ and $R(2,t)=t$. More generally $R(m_1,\dots,m_r,2)=R(m_1,\dots,m_r)$ for all positive
+   integers $r$ and $m_1,\dots,m_r$.
 :::
 
 :::{prf:proof}
@@ -102,7 +102,7 @@ pair has the colour $r+1$, it is a set with two elements as required. Otherwise 
 there is a set as required by the definition of $n$. So $R(m_1,\dots,m_r,2)\leq n$. Let $X$ be a set with $n-1$
 elements with a colouring with $r$ colours for which no set as required exists. It is also a colouring with $r+1$
 colours without such a set, since the colour $r+1$ does not occur. So $R(m_1,\dots,m_r,2)\geq n$. For $r=1$ we have
-$R(t)=t$, and so $R(2,t)=R(t,2)=t$ for $t\geq2$. Finally $R(2,1)=R(1,2)=1$.
+$R(t)=t$, and so $R(2,t)=R(t,2)=t$.
 :::
 
 :::{prf:theorem} Recursive bound for Ramsey numbers
@@ -395,12 +395,13 @@ larger than necessary (Theorem B, p. 267 of {cite}`Ramsey1930`). Erdős and Szek
 theorem again in 1935, when they studied a question of Esther Klein. She had observed that among
 five points of the plane, no three on a line, there are always four that are the vertices of a
 convex quadrilateral, and asked for the corresponding result for polygons with $n$ vertices (pp.
-463–464 of {cite}`ErdosSzekeres1935`). They proved it in two ways. The proof with the parity of
-the number of points in a triangle, which we give here, was found later by Johnson (Section 1.3 of
-{cite}`Promel2013`). {prf:ref}`thm-schur-sums` is older than Ramsey's theorem. Schur proved it in
-1916 in order to give a simpler proof of a theorem of Dickson, which is
-{prf:ref}`cor-fermat-equation-modulo-primes` for all sufficiently large prime numbers (Section 0.1
-of {cite}`Zhao2023`).
+463–464 of {cite}`ErdosSzekeres1935`). They proved it in two ways. With this the applications of
+Ramsey's theorem in geometry began (Chapter 25, Section 1, pp. 1335–1336 of
+{cite}`HandbookCombinatorics1995`). The proof with the parity of the number of points in a
+triangle, which we give here, was found later by Johnson (Section 1.3 of {cite}`Promel2013`).
+{prf:ref}`thm-schur-sums` is older than Ramsey's theorem. Schur proved it in 1916 in order to give
+a simpler proof of a theorem of Dickson, which is {prf:ref}`cor-fermat-equation-modulo-primes` for
+all sufficiently large prime numbers (Section 0.1 of {cite}`Zhao2023`).
 
 Erdős proved the lower bound in {prf:ref}`thm-ramsey-number-lower-bound` in 1947 (Theorem I of
 {cite}`Erdos1947`). It is an early example of the probabilistic method, in which one shows that an

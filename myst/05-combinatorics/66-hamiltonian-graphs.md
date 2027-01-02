@@ -128,7 +128,8 @@ between the vertex set of a component and its complement has an end in $S$. So f
 $3$ edges between it and $S$, and hence $3c\leq3|S|$, because there are at most $3|S|$ edges with an end in $S$. This
 shows that $c\leq|S|$, which is also true for $c\leq1$.
 
-In particular $P-S$ is connected if $|S|\leq1$. Let $|S|=2$, and suppose that $c=2$. Then equality holds in the
+In particular $P-S$ is connected if $|S|=1$. So $P$ is connected as well, because every vertex has a neighbour.
+Let $|S|=2$, and suppose that $c=2$. Then equality holds in the
 estimates above, so $e(U)=3$ for the vertex sets $U$ of both components. Then $U$ or its complement has exactly one
 element. So each of the two components has one or nine vertices. This is impossible, since together they have eight
 vertices. So $P-S$ is connected, and $\kappa(P)\geq3$. By {prf:ref}`thm-connectivity-inequalities` we have
@@ -394,18 +395,21 @@ theorem into an algorithm that finds a Hamiltonian cycle (Section 1 of {cite}`Ch
 
 Chvátal and Erdős proved {prf:ref}`thm-chvatal-erdos` in 1972. They also show that any two
 vertices are the ends of a Hamiltonian path if $\kappa(G)>\alpha(G)$, and they give the Petersen
-graph as an example for the last assertion (Theorems 1–3 of {cite}`ChvatalErdos1972`). Chvátal
-conjectured in 1973 that there is a number $t$ such that every graph $G$ with at least three
-vertices is Hamiltonian if $G-S$ has at most $|S|/t$ components for every set $S$ for which $G-S$
-is not connected (Section 10.1 of {cite}`Diestel2025`). This was still open in 2020, when it was
-known that such a number $t$ must be at least $9/4$ (Section 2 of {cite}`Chvatal2020`).
+graph as an example for the last assertion (Theorems 1–3 of {cite}`ChvatalErdos1972`). That the
+Petersen graph is not Hamiltonian can also be seen from the eigenvalues of its line graph (Section
+4.6.1 of {cite}`BrouwerHaemers2012`). Chvátal conjectured in 1973 that there is a number $t$ such
+that every graph $G$ with at least three vertices is Hamiltonian if $G-S$ has at most $|S|/t$
+components for every set $S$ for which $G-S$ is not connected (Section 10.1 of
+{cite}`Diestel2025`). This was still open in 2020, when it was known that such a number $t$ must
+be at least $9/4$ (Section 2 of {cite}`Chvatal2020`).
 
 % formalisation-note
 
 Hamiltonian cycles and paths are defined in Mathlib in the file
 `Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean` by Bhavik Mehta, Rishi Mehta, Linus Sommer, Yue Sun, and
-Snir Broshi. There a graph with one vertex is Hamiltonian by definition. The theorems of this page are formalised in
+Snir Broshi. There a graph with one vertex is Hamiltonian by definition. The theorems on degrees are formalised in
 Tau Ceti, by the Tau Ceti contributors, in the folder `TauCeti/Combinatorics/SimpleGraph/Hamiltonian`: the
 number of components in the file `Toughness.lean`, {prf:ref}`lem-hamiltonian-degree-sum` in
 `DegreeSum.lean`, the closure and the theorems of Ore and Dirac in `Closure.lean`, and the conditions of
-Chvátal and Pósa in `Chvatal.lean` and `Extremal.lean`.
+Chvátal and Pósa in `Chvatal.lean` and `Extremal.lean`. The Chvátal–Erdős theorem was not found there or
+in Mathlib at the commits to which the links of this page refer.

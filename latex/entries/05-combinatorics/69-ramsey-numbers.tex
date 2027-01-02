@@ -86,8 +86,8 @@ Let $s$ and $t$ be positive integers.
 \item The number $R(s,t)$ is the least $n$ such that every graph with $n$ vertices has a clique with $s$ elements or
   an independent set with $t$ elements.
 \item We have $R(s,t)=R(t,s)$, and $R(s,t)\leq R(s',t')$ if $s\leq s'$ and $t\leq t'$.
-\item We have $R(1,t)=1$ and $R(2,t)=t$. More generally $R(m_1,\dots,m_r,2)=R(m_1,\dots,m_r)$ if $r\geq1$ and
-  $m_i\geq2$ for all $i$.
+\item We have $R(1,t)=1$ and $R(2,t)=t$. More generally $R(m_1,\dots,m_r,2)=R(m_1,\dots,m_r)$ for all positive
+  integers $r$ and $m_1,\dots,m_r$.
 \end{enumerate}
 \end{proposition}
 
@@ -105,7 +105,7 @@ pair has the colour $r+1$, it is a set with two elements as required. Otherwise 
 there is a set as required by the definition of $n$. So $R(m_1,\dots,m_r,2)\leq n$. Let $X$ be a set with $n-1$
 elements with a colouring with $r$ colours for which no set as required exists. It is also a colouring with $r+1$
 colours without such a set, since the colour $r+1$ does not occur. So $R(m_1,\dots,m_r,2)\geq n$. For $r=1$ we have
-$R(t)=t$, and so $R(2,t)=R(t,2)=t$ for $t\geq2$. Finally $R(2,1)=R(1,2)=1$.
+$R(t)=t$, and so $R(2,t)=R(t,2)=t$.
 \end{proof}
 
 \begin{theorem}[Recursive bound for Ramsey numbers]\label{thm:ramsey-number-recursion}
@@ -387,8 +387,9 @@ problem of logic. He remarks that the numbers that he obtains are probably much 
 p.~267]{Ramsey1930}. Erdős and Szekeres found the theorem again in 1935, when they studied a question of Esther Klein.
 She had observed that among five points of the plane, no three on a line, there are always four that are the vertices
 of a convex quadrilateral, and asked for the corresponding result for polygons with $n$ vertices
-\cite[pp.~463--464]{ErdosSzekeres1935}. They proved it in two ways. The proof with the parity of the number of points
-in a triangle, which we give here, was found later by Johnson \cite[Section~1.3]{Promel2013}.
+\cite[pp.~463--464]{ErdosSzekeres1935}. They proved it in two ways. With this the applications of Ramsey's theorem in
+geometry began \cite[Chapter~25, Section~1, pp.~1335--1336]{HandbookCombinatorics1995}. The proof with the parity of
+the number of points in a triangle, which we give here, was found later by Johnson \cite[Section~1.3]{Promel2013}.
 Theorem~\ref{thm:schur-sums} is older than Ramsey's theorem. Schur proved it in 1916 in order to give a simpler proof
 of a theorem of Dickson, which is Corollary~\ref{cor:fermat-equation-modulo-primes} for all sufficiently large prime
 numbers \cite[Section~0.1]{Zhao2023}.

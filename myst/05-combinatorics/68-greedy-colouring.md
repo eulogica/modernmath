@@ -360,8 +360,9 @@ $K$, we obtain $\omega(G)\leq\chi_f(G)$. With $y_v=1/\alpha(G)$ for all $v$ we o
 (4) Let the vertices be the elements of $\mathbb{Z}/(2k+1)$, where $i$ and $i+1$ are adjacent. An independent set $S$
 and the set $S+1$ have no common element, so $2|S|\leq2k+1$ and $|S|\leq k$. By (3) we have $\chi_f(G)\geq(2k+1)/k$.
 The $2k+1$ sets $S_i=\{i,i+2,\dots,i+2(k-1)\}$ are independent, since the difference of two of their elements is one
-of $\pm2,\pm4,\dots,\pm2(k-1)$, and it is not $\pm1$. They are different, and every vertex belongs to exactly $k$ of
-them. So $x_{S_i}=1/k$, and $x_S=0$ for the other sets, is a fractional colouring, with the sum $(2k+1)/k$.
+of $\pm2,\pm4,\dots,\pm2(k-1)$, and it is not $\pm1$. They are different, because $i$ is the only element $j$ of $S_i$
+with $j-2\notin S_i$, and every vertex belongs to exactly $k$ of them. So $x_{S_i}=1/k$, and $x_S=0$ for the other
+sets, is a fractional colouring, with the sum $(2k+1)/k$.
 :::
 
 For example, a cycle of length $5$ has $\omega=2$, $\chi_f=\frac52$, and $\chi=3$.
@@ -389,14 +390,15 @@ time. So this number of rooms is sufficient, and the rooms can be assigned in th
 
 % history
 
-Brooks proved his theorem in 1941. The proof with a suitable order of the vertices is due to
-Lovász (pp. 269–270 of {cite}`Lovasz1975`). Instead of blocks we use here components with the
-least number of vertices. The bound in {prf:ref}`thm-colouring-number` was found by Szekeres and
-Wilf in 1968 (Chapter 4, Section 4.1 of {cite}`HandbookCombinatorics1995`).
-{prf:ref}`thm-nordhaus-gaddum` is due to Nordhaus and Gaddum, in 1956. There are many similar
-theorems for other numbers that belong to a graph and its complement (Section 1 of
-{cite}`FurediKostochkaSkrekovskiStiebitzWest2005`). Mycielski found his construction in 1955
-(Chapter 4, Section 2 of {cite}`HandbookCombinatorics1995`).
+Brooks proved his theorem in 1941 (Theorem 5.2.4 of {cite}`Diestel2025`). His own proof exchanges
+colours in a greedy colouring (Chapter 4, Section 4.1 of {cite}`HandbookCombinatorics1995`). The
+proof with a suitable order of the vertices is due to Lovász (pp. 269–270 of {cite}`Lovasz1975`).
+Instead of blocks we use here components with the least number of vertices. The bound in
+{prf:ref}`thm-colouring-number` was found by Szekeres and Wilf in 1968 (Chapter 4, Section 4.1 of
+{cite}`HandbookCombinatorics1995`). {prf:ref}`thm-nordhaus-gaddum` is due to Nordhaus and Gaddum,
+in 1956. There are many similar theorems for other numbers that belong to a graph and its
+complement (Section 1 of {cite}`FurediKostochkaSkrekovskiStiebitzWest2005`). Mycielski found his
+construction in 1955 (Chapter 4, Section 2 of {cite}`HandbookCombinatorics1995`).
 
 Roy proved the first part of {prf:ref}`thm-gallai-roy` in 1967 and deduced the second one. It had
 been conjectured by Berge, and Vitaver had proved it in 1962 for orientations without directed

@@ -7902,6 +7902,22 @@
    "start": 393,
    "kind": "theorem"
   },
+  "Digraph.IsTournament": {
+   "file": "TauCeti/Combinatorics/Digraph/Tournament.lean",
+   "module": "TauCeti.Combinatorics.Digraph.Tournament",
+   "line": 49,
+   "end": 49,
+   "start": 45,
+   "kind": "structure"
+  },
+  "Digraph.IsTournament.exists_isSpanningPath": {
+   "file": "TauCeti/Combinatorics/Digraph/Tournament.lean",
+   "module": "TauCeti.Combinatorics.Digraph.Tournament",
+   "line": 80,
+   "end": 81,
+   "start": 78,
+   "kind": "theorem"
+  },
   "Dioph.beta_dioph": {
    "file": "TauCeti/NumberTheory/Dioph/Beta.lean",
    "module": "TauCeti.NumberTheory.Dioph.Beta",
@@ -11206,6 +11222,14 @@
    "start": 141,
    "kind": "theorem"
   },
+  "Graph.chromaticNumber_lineGraph_ofSimpleGraph": {
+   "file": "TauCeti/Combinatorics/Graph/LineGraph.lean",
+   "module": "TauCeti.Combinatorics.Graph.LineGraph",
+   "line": 228,
+   "end": 230,
+   "start": 225,
+   "kind": "theorem"
+  },
   "Graph.deleteEdgeComponentMap": {
    "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
    "module": "TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic",
@@ -11222,12 +11246,36 @@
    "start": 163,
    "kind": "theorem"
   },
+  "Graph.incidenceCount_le_chromaticNumber_lineGraph": {
+   "file": "TauCeti/Combinatorics/Graph/LineGraph.lean",
+   "module": "TauCeti.Combinatorics.Graph.LineGraph",
+   "line": 219,
+   "end": 223,
+   "start": 217,
+   "kind": "theorem"
+  },
   "Graph.isBridge_ofSimpleGraph_iff": {
    "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/OfSimpleGraph.lean",
    "module": "TauCeti.Combinatorics.Graph.Connectivity.Bridge.OfSimpleGraph",
    "line": 50,
    "end": 57,
    "start": 45,
+   "kind": "theorem"
+  },
+  "Graph.isClique_lineGraph_incidenceSet": {
+   "file": "TauCeti/Combinatorics/Graph/LineGraph.lean",
+   "module": "TauCeti.Combinatorics.Graph.LineGraph",
+   "line": 93,
+   "end": 95,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "Graph.isMatching_iff_isIndepSet_lineGraph": {
+   "file": "TauCeti/Combinatorics/Graph/Matching/Coloring.lean",
+   "module": "TauCeti.Combinatorics.Graph.Matching.Coloring",
+   "line": 53,
+   "end": 55,
+   "start": 52,
    "kind": "theorem"
   },
   "Group.IsFinitelyPresented.isFinitelyNormallyGenerated_ker": {
@@ -27642,6 +27690,14 @@
    "start": 143,
    "kind": "theorem"
   },
+  "SimpleGraph.Adj.existsUnique_isBlock_superset_pair": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Block",
+   "line": 334,
+   "end": 340,
+   "start": 333,
+   "kind": "theorem"
+  },
   "SimpleGraph.Copy.cliqueNum_le": {
    "file": "TauCeti/Combinatorics/SimpleGraph/Clique/Basic.lean",
    "module": "TauCeti.Combinatorics.SimpleGraph.Clique.Basic",
@@ -27649,6 +27705,22 @@
    "end": 143,
    "start": 138,
    "kind": "theorem"
+  },
+  "SimpleGraph.EdgeColorable": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Edge",
+   "line": 89,
+   "end": 90,
+   "start": 87,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.EdgeColoring": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Edge",
+   "line": 33,
+   "end": 34,
+   "start": 32,
+   "kind": "abbrev"
   },
   "SimpleGraph.IsBipartite.isTotallyUnimodular_incMatrix": {
    "file": "TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean",
@@ -27674,6 +27746,118 @@
    "start": 259,
    "kind": "theorem"
   },
+  "SimpleGraph.IsBlock": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Block",
+   "line": 60,
+   "end": 62,
+   "start": 57,
+   "kind": "def"
+  },
+  "SimpleGraph.IsBlock.inter_subsingleton": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Block",
+   "line": 314,
+   "end": 325,
+   "start": 313,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsCutVertex": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/CutVertex.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.CutVertex",
+   "line": 45,
+   "end": 46,
+   "start": 43,
+   "kind": "def"
+  },
+  "SimpleGraph.IsDegreeClosed": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Closure",
+   "line": 66,
+   "end": 67,
+   "start": 64,
+   "kind": "def"
+  },
+  "SimpleGraph.IsDegreeClosed.eq_top_of_chvatalCondition": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Chvatal",
+   "line": 150,
+   "end": 185,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsFractionalColoring": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Fractional/Basic.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Fractional.Basic",
+   "line": 69,
+   "end": 71,
+   "start": 67,
+   "kind": "def"
+  },
+  "SimpleGraph.IsHamiltonian.card_connectedComponent_induce_compl_le": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Toughness.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Toughness",
+   "line": 74,
+   "end": 85,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsRegularOfDegree.lineGraph": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.LineGraph.Spectrum",
+   "line": 131,
+   "end": 165,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsSeparator": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Separator.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Separator",
+   "line": 65,
+   "end": 68,
+   "start": 62,
+   "kind": "structure"
+  },
+  "SimpleGraph.IsVertexConnected": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.VertexConnectivity",
+   "line": 227,
+   "end": 228,
+   "start": 224,
+   "kind": "def"
+  },
+  "SimpleGraph.IsVertexConnected.exists_fan": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Fan.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Fan",
+   "line": 205,
+   "end": 210,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsVertexConnected.exists_isCycle_forall_mem_support": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/PrescribedCycle.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.PrescribedCycle",
+   "line": 119,
+   "end": 136,
+   "start": 117,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsVertexConnected.induce_compl": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Preservation.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Preservation",
+   "line": 83,
+   "end": 90,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsVertexSetSeparator": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/SetSeparator.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.SetSeparator",
+   "line": 59,
+   "end": 60,
+   "start": 57,
+   "kind": "def"
+  },
   "SimpleGraph.Subgraph.IsMatching.encard_verts": {
    "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean",
    "module": "TauCeti.Combinatorics.SimpleGraph.Matching.Basic",
@@ -27698,6 +27882,70 @@
    "start": 212,
    "kind": "theorem"
   },
+  "SimpleGraph.Walk.IsHamiltonian.card_connectedComponent_induce_compl_le_add_one": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Toughness.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Toughness",
+   "line": 66,
+   "end": 70,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "SimpleGraph.adjSpectrum_lineGraph_of_isRegular": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.LineGraph.Spectrum",
+   "line": 171,
+   "end": 208,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "SimpleGraph.blockCutGraph": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/BlockCut/Basic.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Basic",
+   "line": 50,
+   "end": 57,
+   "start": 48,
+   "kind": "def"
+  },
+  "SimpleGraph.blockCutGraph_isTree_iff": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/BlockCut/Forest.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Forest",
+   "line": 316,
+   "end": 317,
+   "start": 314,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_div_indepNum_le_fractionalChromaticNumber": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Fractional/Bounds.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Fractional.Bounds",
+   "line": 88,
+   "end": 97,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_le_card_of_forall_exists_mem_support": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Menger",
+   "line": 325,
+   "end": 332,
+   "start": 322,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_le_card_of_not_reachable_induce": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Menger",
+   "line": 159,
+   "end": 164,
+   "start": 156,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_le_chromaticNumber_mul_chromaticNumber_compl": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Compl.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Compl",
+   "line": 120,
+   "end": 128,
+   "start": 118,
+   "kind": "theorem"
+  },
   "SimpleGraph.card_le_chromaticNumber_mul_indepNum": {
    "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/IndepNum.lean",
    "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.IndepNum",
@@ -27705,6 +27953,166 @@
    "end": 52,
    "start": 46,
    "kind": "theorem"
+  },
+  "SimpleGraph.card_le_encard_of_not_reachable_deleteEdges": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.Menger.Edge",
+   "line": 365,
+   "end": 369,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "SimpleGraph.chromaticIndex": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Edge",
+   "line": 99,
+   "end": 100,
+   "start": 98,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.chromaticNumber_add_chromaticNumber_compl_le": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Compl.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Compl",
+   "line": 108,
+   "end": 116,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "SimpleGraph.chromaticNumber_mycielskian": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Mycielskian",
+   "line": 195,
+   "end": 205,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "SimpleGraph.cliqueFree_mycielskian_iff": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Mycielskian",
+   "line": 228,
+   "end": 245,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "SimpleGraph.colorable_maxDegree_add_one": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Degeneracy.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Degeneracy",
+   "line": 79,
+   "end": 88,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "SimpleGraph.colorable_succ_of_forall_exists_card_le": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Degeneracy.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Degeneracy",
+   "line": 65,
+   "end": 76,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "SimpleGraph.connected_iff_exists_pair_connected_induce_compl_singleton": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexDeletion.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.VertexDeletion",
+   "line": 31,
+   "end": 56,
+   "start": 28,
+   "kind": "theorem"
+  },
+  "SimpleGraph.degreeClosure": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Closure",
+   "line": 100,
+   "end": 101,
+   "start": 96,
+   "kind": "def"
+  },
+  "SimpleGraph.degreeClosure_eq_sInf": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Closure",
+   "line": 145,
+   "end": 147,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "SimpleGraph.edgeConnectivity": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 73,
+   "end": 74,
+   "start": 71,
+   "kind": "def"
+  },
+  "SimpleGraph.edgeConnectivity_le_minDegree": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 223,
+   "end": 225,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "SimpleGraph.eq_degreeClosure_iff_reflTransGen": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Closure",
+   "line": 189,
+   "end": 196,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_isAcyclic_orientation_of_colorable": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Orientation.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Orientation",
+   "line": 125,
+   "end": 130,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_isHamiltonian_walk_of_ore": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Closure",
+   "line": 247,
+   "end": 285,
+   "start": 245,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_path_chromaticNumber_le": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Orientation.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Orientation",
+   "line": 145,
+   "end": 152,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_paths_edgeSeparator_card_eq": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.Menger.Edge",
+   "line": 317,
+   "end": 329,
+   "start": 312,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_paths_setSeparator_card_eq": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Menger",
+   "line": 340,
+   "end": 350,
+   "start": 334,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_paths_vertexSeparator_card_eq": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Menger",
+   "line": 172,
+   "end": 182,
+   "start": 166,
+   "kind": "theorem"
+  },
+  "SimpleGraph.fractionalChromaticNumber": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Fractional/Basic.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Fractional.Basic",
+   "line": 82,
+   "end": 83,
+   "start": 80,
+   "kind": "def"
   },
   "SimpleGraph.indepNum_add_vertexCoverNum_eq_enatCard": {
    "file": "TauCeti/Combinatorics/SimpleGraph/VertexCover.lean",
@@ -27722,12 +28130,204 @@
    "start": 335,
    "kind": "theorem"
   },
+  "SimpleGraph.isCutVertex_iff_exists_forall_walk_mem_support": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/CutVertex.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.CutVertex",
+   "line": 56,
+   "end": 66,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isCutVertex_iff_exists_isBlock_ne": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Block",
+   "line": 450,
+   "end": 453,
+   "start": 448,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isEdgeReachable_iff_exists_paths": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.Menger.Edge",
+   "line": 334,
+   "end": 346,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isHamiltonian_degreeClosure_iff": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Closure",
+   "line": 203,
+   "end": 212,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isHamiltonian_of_chvatalCondition": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Chvatal",
+   "line": 189,
+   "end": 195,
+   "start": 187,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isHamiltonian_of_degreeClosure_eq_top": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Closure",
+   "line": 216,
+   "end": 218,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isHamiltonian_of_dirac": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Closure",
+   "line": 239,
+   "end": 241,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isHamiltonian_of_ore": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Closure",
+   "line": 224,
+   "end": 235,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isHamiltonian_of_posa": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Chvatal",
+   "line": 203,
+   "end": 209,
+   "start": 197,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isHamiltonian_sup_edge_iff": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/DegreeSum.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.DegreeSum",
+   "line": 115,
+   "end": 150,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isLeast_degreeClosure": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Closure",
+   "line": 140,
+   "end": 142,
+   "start": 139,
+   "kind": "theorem"
+  },
   "SimpleGraph.isTotallyUnimodular_incMatrix_iff": {
    "file": "TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean",
    "module": "TauCeti.Combinatorics.SimpleGraph.IncMatrix.TotallyUnimodular",
    "line": 84,
    "end": 106,
    "start": 81,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isVertexConnected_iff_forall_exists_paths": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.VertexConnectivity",
+   "line": 595,
+   "end": 640,
+   "start": 591,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isVertexConnected_two_iff_exists_isOpen_earDecomposition": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/Ear/Open.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.Ear.Open",
+   "line": 309,
+   "end": 319,
+   "start": 305,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isVertexConnected_two_iff_forall_exists_isCycle_mem_edges_mem_edges": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/CommonCycle.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.CommonCycle",
+   "line": 208,
+   "end": 240,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isVertexConnected_two_iff_forall_exists_isCycle_mem_support": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/CommonCycle.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.CommonCycle",
+   "line": 54,
+   "end": 80,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "SimpleGraph.mycielskian": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Mycielskian",
+   "line": 52,
+   "end": 61,
+   "start": 49,
+   "kind": "def"
+  },
+  "SimpleGraph.neg_two_le_adjEigenvalues_lineGraph": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.LineGraph.Spectrum",
+   "line": 123,
+   "end": 126,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "SimpleGraph.transpose_mul_unsignedIncMatrix": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.LineGraph.Spectrum",
+   "line": 64,
+   "end": 91,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "SimpleGraph.unsignedIncMatrix": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/IncMatrix.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.IncMatrix",
+   "line": 54,
+   "end": 55,
+   "start": 52,
+   "kind": "def"
+  },
+  "SimpleGraph.unsignedIncMatrix_mul_transpose": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/LapMatrix/Signless.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.LapMatrix.Signless",
+   "line": 341,
+   "end": 354,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "SimpleGraph.vertexConnectivity": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.VertexConnectivity",
+   "line": 488,
+   "end": 489,
+   "start": 486,
+   "kind": "def"
+  },
+  "SimpleGraph.vertexConnectivity_le_edgeConnectivity": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.VertexConnectivity",
+   "line": 721,
+   "end": 722,
+   "start": 719,
+   "kind": "theorem"
+  },
+  "SimpleGraph.vertexConnectivity_mono": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.VertexConnectivity",
+   "line": 514,
+   "end": 515,
+   "start": 512,
+   "kind": "theorem"
+  },
+  "SimpleGraph.vertexConnectivity_top": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.VertexConnectivity",
+   "line": 555,
+   "end": 561,
+   "start": 553,
    "kind": "theorem"
   },
   "StarAlgHom.cstarMatrixConditionalExpectation": {
@@ -39235,6 +39835,14 @@
    "start": 79,
    "kind": "def"
   },
+  "TauCeti.HypergraphRamseyProp": {
+   "file": "TauCeti/Combinatorics/Ramsey/Hypergraph.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Hypergraph",
+   "line": 47,
+   "end": 49,
+   "start": 44,
+   "kind": "def"
+  },
   "TauCeti.Hyperplane": {
    "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
    "module": "TauCeti.LinearAlgebra.Projectivization.Hyperplane",
@@ -50395,6 +51003,14 @@
    "end": 45,
    "start": 35,
    "kind": "theorem"
+  },
+  "TauCeti.RamseyProp": {
+   "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Basic",
+   "line": 75,
+   "end": 76,
+   "start": 72,
+   "kind": "def"
   },
   "TauCeti.Real.volume_add_volume_le": {
    "file": "TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Real.lean",
@@ -61948,6 +62564,14 @@
    "start": 129,
    "kind": "theorem"
   },
+  "TauCeti.exists_add_eq_of_ramseyNumber_le": {
+   "file": "TauCeti/Combinatorics/Ramsey/Schur.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Schur",
+   "line": 77,
+   "end": 80,
+   "start": 74,
+   "kind": "theorem"
+  },
   "TauCeti.exists_ae_eq_const_norm_of_eigenfunction": {
    "file": "TauCeti/Dynamics/Ergodic/Action/Eigenfunction.lean",
    "module": "TauCeti.Dynamics.Ergodic.Action.Eigenfunction",
@@ -62018,6 +62642,22 @@
    "line": 98,
    "end": 108,
    "start": 93,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_chvatalGraph_of_not_chvatalCondition": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Extremal.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Extremal",
+   "line": 185,
+   "end": 215,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_cliqueFree_three_chromaticNumber_eq": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Mycielskian",
+   "line": 257,
+   "end": 268,
+   "start": 255,
    "kind": "theorem"
   },
   "TauCeti.exists_connectedPointedCoverClass_equiv_index": {
@@ -62370,6 +63010,14 @@
    "line": 37,
    "end": 72,
    "start": 33,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_hypergraphRamseyProp": {
+   "file": "TauCeti/Combinatorics/Ramsey/Hypergraph.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Hypergraph",
+   "line": 182,
+   "end": 209,
+   "start": 180,
    "kind": "theorem"
   },
   "TauCeti.exists_indecomposable_decomposition": {
@@ -65711,6 +66359,22 @@
    "end": 229,
    "start": 219,
    "kind": "def"
+  },
+  "TauCeti.hypergraphRamseyNumber": {
+   "file": "TauCeti/Combinatorics/Ramsey/Hypergraph.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Hypergraph",
+   "line": 59,
+   "end": 60,
+   "start": 57,
+   "kind": "def"
+  },
+  "TauCeti.hypergraphRamseyNumber_succ_le": {
+   "file": "TauCeti/Combinatorics/Ramsey/Hypergraph.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Hypergraph",
+   "line": 238,
+   "end": 244,
+   "start": 236,
+   "kind": "theorem"
   },
   "TauCeti.iSupIndep_iInf_eigenspace": {
    "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean",
@@ -69363,6 +70027,14 @@
    "start": 92,
    "kind": "theorem"
   },
+  "TauCeti.lt_ramseyNumber_of_choose_mul_two_lt": {
+   "file": "TauCeti/Combinatorics/Ramsey/LowerBound.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.LowerBound",
+   "line": 97,
+   "end": 100,
+   "start": 95,
+   "kind": "theorem"
+  },
   "TauCeti.mFourierCoeff_comp_toralEndomorphism": {
    "file": "TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean",
    "module": "TauCeti.Dynamics.Ergodic.ToralEndomorphism.Ergodic",
@@ -71638,6 +72310,14 @@
    "start": 86,
    "kind": "theorem"
   },
+  "TauCeti.not_isHamiltonian_chvatalGraph": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Extremal.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Extremal",
+   "line": 131,
+   "end": 162,
+   "start": 129,
+   "kind": "theorem"
+  },
   "TauCeti.not_isIsomorphicModNull_id_not": {
    "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
    "module": "TauCeti.Dynamics.Ergodic.IsomorphicModNull",
@@ -72438,6 +73118,30 @@
    "start": 530,
    "kind": "def"
   },
+  "TauCeti.petersenGraph": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Kneser.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Kneser",
+   "line": 224,
+   "end": 225,
+   "start": 222,
+   "kind": "abbrev"
+  },
+  "TauCeti.petersenGraph_card": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Kneser.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Kneser",
+   "line": 228,
+   "end": 237,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "TauCeti.petersenGraph_isSRGWith": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/StronglyRegular/Moore.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Moore",
+   "line": 133,
+   "end": 137,
+   "start": 132,
+   "kind": "theorem"
+  },
   "TauCeti.phaseBlockBernoulli": {
    "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
    "module": "TauCeti.Probability.Ergodic.Bernoulli.Block",
@@ -72972,6 +73676,126 @@
    "line": 316,
    "end": 319,
    "start": 315,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber": {
+   "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Basic",
+   "line": 86,
+   "end": 87,
+   "start": 83,
+   "kind": "def"
+  },
+  "TauCeti.ramseyNumber_add_card_le": {
+   "file": "TauCeti/Combinatorics/Ramsey/UpperBound.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.UpperBound",
+   "line": 57,
+   "end": 74,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_comm": {
+   "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Basic",
+   "line": 316,
+   "end": 320,
+   "start": 315,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_eq_one_iff": {
+   "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Basic",
+   "line": 258,
+   "end": 270,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_fin_two_le_add": {
+   "file": "TauCeti/Combinatorics/Ramsey/UpperBound.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.UpperBound",
+   "line": 91,
+   "end": 98,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_fin_two_le_choose": {
+   "file": "TauCeti/Combinatorics/Ramsey/UpperBound.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.UpperBound",
+   "line": 101,
+   "end": 125,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_fin_two_lt_add_of_even_of_even": {
+   "file": "TauCeti/Combinatorics/Ramsey/UpperBound.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.UpperBound",
+   "line": 162,
+   "end": 185,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_four_four": {
+   "file": "TauCeti/Combinatorics/Ramsey/SmallValues.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.SmallValues",
+   "line": 153,
+   "end": 158,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_subtype_ne_of_eq_two": {
+   "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Basic",
+   "line": 355,
+   "end": 357,
+   "start": 353,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_three_five": {
+   "file": "TauCeti/Combinatorics/Ramsey/SmallValues.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.SmallValues",
+   "line": 133,
+   "end": 137,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_three_four": {
+   "file": "TauCeti/Combinatorics/Ramsey/SmallValues.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.SmallValues",
+   "line": 122,
+   "end": 129,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_three_three": {
+   "file": "TauCeti/Combinatorics/Ramsey/SmallValues.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.SmallValues",
+   "line": 106,
+   "end": 112,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_three_three_three": {
+   "file": "TauCeti/Combinatorics/Ramsey/SmallValues.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.SmallValues",
+   "line": 193,
+   "end": 211,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_two_left": {
+   "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Basic",
+   "line": 409,
+   "end": 411,
+   "start": 407,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyProp_iff_forall_isNIndepSet_or_isNClique": {
+   "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Basic",
+   "line": 362,
+   "end": 375,
+   "start": 359,
    "kind": "theorem"
   },
   "TauCeti.range_gaussMap": {
@@ -75503,6 +76327,14 @@
    "line": 203,
    "end": 208,
    "start": 200,
+   "kind": "theorem"
+  },
+  "TauCeti.two_pow_lt_ramseyNumber_sq": {
+   "file": "TauCeti/Combinatorics/Ramsey/LowerBound.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.LowerBound",
+   "line": 104,
+   "end": 138,
+   "start": 102,
    "kind": "theorem"
   },
   "TauCeti.uniformContinuous_restrictNat": {

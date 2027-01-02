@@ -27,7 +27,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 94 | 94 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22106 | 10071 | 0 | 32177 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22112 | 10175 | 0 | 32287 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -17043,6 +17043,7 @@ group.
 | `SimpleGraph.IsFiveWheelLike.card_inter_lt_of_cliqueFree` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean`, line 204 | `prop:five-wheel-like-existence` | Mathlib |  |
 | `SimpleGraph.IsFiveWheelLike.minDegree_le_of_cliqueFree_fiveWheelLikeFree_succ` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean`, line 359 | `prop:five-wheel-like-degree` | Mathlib |  |
 | `SimpleGraph.IsFiveWheelLike.not_colorable_succ` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean`, line 171 | `prop:five-wheel-like-colouring` | Mathlib |  |
+| `SimpleGraph.IsHamiltonian` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean`, line 327 | `def:hamiltonian-graph` | Mathlib |  |
 | `SimpleGraph.IsIndepSet` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 915 | `def:graph-clique` | Mathlib |  |
 | `SimpleGraph.IsIsolated` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 1058 | `def:vertex-degree` | Mathlib |  |
 | `SimpleGraph.IsNClique` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 243 | `def:graph-clique` | Mathlib |  |
@@ -17099,6 +17100,8 @@ group.
 | `SimpleGraph.Walk.IsEulerian` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Trails.lean`, line 63 | `def:eulerian-trail` | Mathlib |  |
 | `SimpleGraph.Walk.IsEulerian.card_odd_degree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Trails.lean`, line 160 | `prop:eulerian-trail-degrees`, `thm:euler-tours` | Mathlib |  |
 | `SimpleGraph.Walk.IsEulerian.even_degree_iff` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Trails.lean`, line 146 | `prop:eulerian-trail-degrees`, `thm:euler-tours` | Mathlib |  |
+| `SimpleGraph.Walk.IsHamiltonian` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean`, line 38 | `def:hamiltonian-graph` | Mathlib |  |
+| `SimpleGraph.Walk.IsHamiltonianCycle` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean`, line 193 | `def:hamiltonian-graph` | Mathlib |  |
 | `SimpleGraph.Walk.IsPath` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Paths.lean`, line 73 | `def:graph-walk` | Mathlib |  |
 | `SimpleGraph.Walk.IsPath.exists_isCycle_of_ne` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Paths.lean`, line 865 | `prop:finding-cycles` | Mathlib |  |
 | `SimpleGraph.Walk.IsPath.length_lt` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Paths.lean`, line 486 | `prop:walk-contains-path` | Mathlib |  |
@@ -17246,6 +17249,8 @@ group.
 | `SimpleGraph.isEdgeConnected_two_iff_forall_not_isBridge` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 161 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.isEquivalent_extremalNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 126 | `prop:turan-density` | Mathlib |  |
 | `SimpleGraph.isGLB_turanDensity` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 83 | `prop:turan-density` | Mathlib |  |
+| `SimpleGraph.isHamiltonian_cycleGraph` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean`, line 408 | `ex:hamiltonian-graphs` | Mathlib |  |
+| `SimpleGraph.isHamiltonian_top` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean`, line 419 | `ex:hamiltonian-graphs` | Mathlib |  |
 | `SimpleGraph.isIndepSet_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 930 | `prop:clique-complement` | Mathlib |  |
 | `SimpleGraph.isIndepSet_compl_iff_isVertexCover` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 60 | `prop:vertex-cover-complement` | Mathlib |  |
 | `SimpleGraph.isIndepSet_neighborSet_of_triangleFree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 947 | `prop:triangle-free-neighbourhoods` | Mathlib |  |
@@ -17260,6 +17265,7 @@ group.
 | `SimpleGraph.isVertexCover_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 66 | `prop:vertex-cover-complement` | Mathlib |  |
 | `SimpleGraph.le_chromaticNumber_iff_forall_surjective` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 426 | `prop:surjective-colourings` | Mathlib |  |
 | `SimpleGraph.length_eq_dist_of_subwalk` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Metric.lean`, line 360 | `prop:graph-distance` | Mathlib |  |
+| `SimpleGraph.lineGraph` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/LineGraph.lean`, line 37 | `def:line-graph` | Mathlib |  |
 | `SimpleGraph.maxDegree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 491 | `def:vertex-degree` | Mathlib |  |
 | `SimpleGraph.maximal_isAcyclic_iff_reachable_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 406 | `thm:spanning-trees` | Mathlib |  |
 | `SimpleGraph.minDegree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 442 | `def:vertex-degree` | Mathlib |  |
@@ -23225,6 +23231,8 @@ group.
 | `DifferentiableOn.hasSum_mvTaylorCoeff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/PowerSeries/Polydisc.lean`, line 385 | `thm:cauchy-inequalities-polydisc`, `thm:power-series-polydisc` | Tau Ceti |  |
 | `DifferentiableOn.mvTaylorCoeff_eq_torusIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/PowerSeries/Polydisc.lean`, line 376 | `thm:power-series-polydisc` | Tau Ceti |  |
 | `DifferentiableOn.norm_mvTaylorCoeff_le` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/PowerSeries/Polydisc.lean`, line 396 | `thm:cauchy-inequalities-polydisc`, `thm:power-series-polydisc` | Tau Ceti |  |
+| `Digraph.IsTournament` | Tau Ceti | structure | `TauCeti/Combinatorics/Digraph/Tournament.lean`, line 49 | `cor:tournament-hamiltonian-path` | Tau Ceti |  |
+| `Digraph.IsTournament.exists_isSpanningPath` | Tau Ceti | theorem | `TauCeti/Combinatorics/Digraph/Tournament.lean`, line 80 | `cor:tournament-hamiltonian-path` | Tau Ceti |  |
 | `Dioph.beta_dioph` | Tau Ceti | theorem | `TauCeti/NumberTheory/Dioph/Beta.lean`, line 95 | `thm:enumerable-sets-diophantine` | Tau Ceti |  |
 | `DirichletCharacter.IsPrimitive.gaussianThetaSeries_one_div` | Tau Ceti | theorem | `TauCeti/NumberTheory/LSeries/ThetaInversion.lean`, line 85 | `lem:theta-dirichlet-character` | Tau Ceti |  |
 | `DirichletCharacter.LFunction_eq_mul_integral` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/LFunction/Bounds.lean`, line 71 | `thm:dirichlet-l-function-continuation` | Tau Ceti |  |
@@ -23638,9 +23646,13 @@ group.
 | `Graph.IsLink.deleteEdgeComponentMap_eq_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean`, line 171 | `prop:bridge` | Tau Ceti |  |
 | `Graph.IsLink.isBridge_iff_connectedComponentOf_deleteEdges_ne` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean`, line 201 | `prop:bridge` | Tau Ceti |  |
 | `Graph.Reachable.edgeCut_nonempty` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Connectivity/EdgeCut/Basic.lean`, line 143 | `prop:bond-connected-sides` | Tau Ceti |  |
+| `Graph.chromaticNumber_lineGraph_ofSimpleGraph` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/LineGraph.lean`, line 228 | `prop:edge-colourings-line-graph` | Tau Ceti |  |
 | `Graph.deleteEdgeComponentMap` | Tau Ceti | def | `TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean`, line 151 | `prop:bridge` | Tau Ceti |  |
 | `Graph.deleteEdgeComponentMap_surjective` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean`, line 165 | `prop:bridge` | Tau Ceti |  |
+| `Graph.incidenceCount_le_chromaticNumber_lineGraph` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/LineGraph.lean`, line 219 | `prop:edge-colourings-line-graph` | Tau Ceti |  |
 | `Graph.isBridge_ofSimpleGraph_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Connectivity/Bridge/OfSimpleGraph.lean`, line 50 | `prop:bridge` | Tau Ceti |  |
+| `Graph.isClique_lineGraph_incidenceSet` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/LineGraph.lean`, line 93 | `prop:line-graph-cliques` | Tau Ceti |  |
+| `Graph.isMatching_iff_isIndepSet_lineGraph` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Matching/Coloring.lean`, line 53 | `prop:edge-colourings-line-graph` | Tau Ceti |  |
 | `Group.IsFinitelyPresented.isFinitelyNormallyGenerated_ker` | Tau Ceti | theorem | `TauCeti/GroupTheory/FinitelyPresentedGroup.lean`, line 85 | `prop:finitely-presented-kernel` | Tau Ceti |  |
 | `Group.ResiduallyFinite.injective_of_surjective` | Tau Ceti | theorem | `TauCeti/GroupTheory/ResiduallyFinite.lean`, line 42 | `thm:residually-finite-hopfian` | Tau Ceti |  |
 | `GroupExtension.InducesAction` | Tau Ceti | def | `TauCeti/GroupTheory/GroupExtension/Basic.lean`, line 378 | `def:group-extension` | Tau Ceti |  |
@@ -25691,17 +25703,86 @@ group.
 | `Setoid.not_countablySeparated_quotient_of_isMeagre_or_mem_residual` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/GenericErgodicity.lean`, line 129 | `prop:generically-ergodic-not-smooth` | Tau Ceti |  |
 | `Setoid.silver_dichotomy` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/Silver.lean`, line 134 | `thm:silver` | Tau Ceti |  |
 | `Setoid.silver_dichotomy_standardBorel` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/Silver.lean`, line 146 | `thm:silver` | Tau Ceti |  |
+| `SimpleGraph.Adj.existsUnique_isBlock_superset_pair` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean`, line 334 | `prop:blocks` | Tau Ceti |  |
 | `SimpleGraph.Copy.cliqueNum_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Clique/Basic.lean`, line 140 | `prop:clique-complete-subgraph` | Tau Ceti |  |
+| `SimpleGraph.EdgeColorable` | Tau Ceti | abbrev | `TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean`, line 89 | `def:edge-colouring` | Tau Ceti |  |
+| `SimpleGraph.EdgeColoring` | Tau Ceti | abbrev | `TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean`, line 33 | `def:edge-colouring` | Tau Ceti |  |
 | `SimpleGraph.IsBipartite.isTotallyUnimodular_incMatrix` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean`, line 57 | `thm:total-unimodularity-of-incidence-matrices` | Tau Ceti |  |
 | `SimpleGraph.IsBipartiteWith.exists_isMatching_verts_superset_iff_forall_ncard_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Matching/Konig.lean`, line 233 | `cor:hall-matchings` | Tau Ceti |  |
 | `SimpleGraph.IsBipartiteWith.exists_isPerfectMatching_iff_ncard_eq_and_forall_ncard_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Matching/Konig.lean`, line 262 | `thm:frobenius-koenig-theorem` | Tau Ceti |  |
+| `SimpleGraph.IsBlock` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean`, line 60 | `def:cut-vertex` | Tau Ceti |  |
+| `SimpleGraph.IsBlock.inter_subsingleton` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean`, line 314 | `prop:blocks` | Tau Ceti |  |
+| `SimpleGraph.IsCutVertex` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Connectivity/CutVertex.lean`, line 45 | `def:cut-vertex` | Tau Ceti |  |
+| `SimpleGraph.IsDegreeClosed` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean`, line 66 | `def:degree-closure` | Tau Ceti |  |
+| `SimpleGraph.IsDegreeClosed.eq_top_of_chvatalCondition` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean`, line 150 | `thm:chvatal-degree-condition` | Tau Ceti |  |
+| `SimpleGraph.IsFractionalColoring` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Coloring/Fractional/Basic.lean`, line 69 | `def:fractional-chromatic-number` | Tau Ceti |  |
+| `SimpleGraph.IsHamiltonian.card_connectedComponent_induce_compl_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Toughness.lean`, line 74 | `prop:hamiltonian-toughness` | Tau Ceti |  |
+| `SimpleGraph.IsRegularOfDegree.lineGraph` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean`, line 131 | `thm:regular-line-graph` | Tau Ceti |  |
+| `SimpleGraph.IsSeparator` | Tau Ceti | structure | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Separator.lean`, line 65 | `def:cut-vertex` | Tau Ceti |  |
+| `SimpleGraph.IsVertexConnected` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean`, line 227 | `def:vertex-connectivity` | Tau Ceti |  |
+| `SimpleGraph.IsVertexConnected.exists_fan` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Fan.lean`, line 205 | `cor:fan` | Tau Ceti |  |
+| `SimpleGraph.IsVertexConnected.exists_isCycle_forall_mem_support` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/PrescribedCycle.lean`, line 119 | `thm:cycles-through-vertices` | Tau Ceti |  |
+| `SimpleGraph.IsVertexConnected.induce_compl` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Preservation.lean`, line 83 | `thm:connectivity-inequalities` | Tau Ceti |  |
+| `SimpleGraph.IsVertexSetSeparator` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Connectivity/SetSeparator.lean`, line 59 | `def:cut-vertex` | Tau Ceti |  |
 | `SimpleGraph.Subgraph.IsMatching.encard_verts` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean`, line 203 | `prop:matching-vertices` | Tau Ceti |  |
 | `SimpleGraph.Subgraph.IsMatching.ncard_le_ncard_biUnion_neighborSet` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean`, line 340 | `cor:hall-matchings` | Tau Ceti |  |
 | `SimpleGraph.Subgraph.IsMatching.ncard_verts` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean`, line 214 | `prop:matching-vertices` | Tau Ceti |  |
+| `SimpleGraph.Walk.IsHamiltonian.card_connectedComponent_induce_compl_le_add_one` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Toughness.lean`, line 66 | `prop:hamiltonian-toughness` | Tau Ceti |  |
+| `SimpleGraph.adjSpectrum_lineGraph_of_isRegular` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean`, line 171 | `thm:regular-line-graph` | Tau Ceti |  |
+| `SimpleGraph.blockCutGraph` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Connectivity/BlockCut/Basic.lean`, line 50 | `thm:block-graph` | Tau Ceti |  |
+| `SimpleGraph.blockCutGraph_isTree_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/BlockCut/Forest.lean`, line 316 | `thm:block-graph` | Tau Ceti |  |
+| `SimpleGraph.card_div_indepNum_le_fractionalChromaticNumber` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Fractional/Bounds.lean`, line 88 | `prop:fractional-chromatic-number` | Tau Ceti |  |
+| `SimpleGraph.card_le_card_of_forall_exists_mem_support` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean`, line 325 | `thm:menger` | Tau Ceti |  |
+| `SimpleGraph.card_le_card_of_not_reachable_induce` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean`, line 159 | `cor:menger-paths` | Tau Ceti |  |
+| `SimpleGraph.card_le_chromaticNumber_mul_chromaticNumber_compl` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Compl.lean`, line 120 | `thm:nordhaus-gaddum` | Tau Ceti |  |
 | `SimpleGraph.card_le_chromaticNumber_mul_indepNum` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/IndepNum.lean`, line 48 | `prop:chromatic-number-bounds` | Tau Ceti |  |
+| `SimpleGraph.card_le_encard_of_not_reachable_deleteEdges` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean`, line 365 | `cor:menger-paths` | Tau Ceti |  |
+| `SimpleGraph.chromaticIndex` | Tau Ceti | abbrev | `TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean`, line 99 | `def:edge-colouring` | Tau Ceti |  |
+| `SimpleGraph.chromaticNumber_add_chromaticNumber_compl_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Compl.lean`, line 108 | `thm:nordhaus-gaddum` | Tau Ceti |  |
+| `SimpleGraph.chromaticNumber_mycielskian` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 195 | `thm:mycielski` | Tau Ceti |  |
+| `SimpleGraph.cliqueFree_mycielskian_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 228 | `thm:mycielski` | Tau Ceti |  |
+| `SimpleGraph.colorable_maxDegree_add_one` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Degeneracy.lean`, line 79 | `prop:greedy-colouring` | Tau Ceti |  |
+| `SimpleGraph.colorable_succ_of_forall_exists_card_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Degeneracy.lean`, line 65 | `thm:colouring-number` | Tau Ceti |  |
+| `SimpleGraph.connected_iff_exists_pair_connected_induce_compl_singleton` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexDeletion.lean`, line 31 | `prop:cut-vertex` | Tau Ceti |  |
+| `SimpleGraph.degreeClosure` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean`, line 100 | `def:degree-closure` | Tau Ceti |  |
+| `SimpleGraph.degreeClosure_eq_sInf` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean`, line 145 | `def:degree-closure` | Tau Ceti |  |
+| `SimpleGraph.edgeConnectivity` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 73 | `def:vertex-connectivity` | Tau Ceti |  |
+| `SimpleGraph.edgeConnectivity_le_minDegree` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 223 | `thm:connectivity-inequalities` | Tau Ceti |  |
+| `SimpleGraph.eq_degreeClosure_iff_reflTransGen` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean`, line 189 | `thm:bondy-chvatal` | Tau Ceti |  |
+| `SimpleGraph.exists_isAcyclic_orientation_of_colorable` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Orientation.lean`, line 125 | `thm:gallai-roy` | Tau Ceti |  |
+| `SimpleGraph.exists_isHamiltonian_walk_of_ore` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean`, line 247 | `cor:hamiltonian-path-degrees` | Tau Ceti |  |
+| `SimpleGraph.exists_path_chromaticNumber_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Orientation.lean`, line 145 | `thm:gallai-roy` | Tau Ceti |  |
+| `SimpleGraph.exists_paths_edgeSeparator_card_eq` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean`, line 317 | `cor:menger-paths` | Tau Ceti |  |
+| `SimpleGraph.exists_paths_setSeparator_card_eq` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean`, line 340 | `thm:menger` | Tau Ceti |  |
+| `SimpleGraph.exists_paths_vertexSeparator_card_eq` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Menger.lean`, line 172 | `cor:menger-paths` | Tau Ceti |  |
+| `SimpleGraph.fractionalChromaticNumber` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Coloring/Fractional/Basic.lean`, line 82 | `def:fractional-chromatic-number` | Tau Ceti |  |
 | `SimpleGraph.indepNum_add_vertexCoverNum_eq_enatCard` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/VertexCover.lean`, line 201 | `prop:vertex-cover-complement` | Tau Ceti |  |
 | `SimpleGraph.isBipartite_iff_forall_isCycle_even_length` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Bipartite.lean`, line 336 | `thm:bipartite-odd-cycles` | Tau Ceti |  |
+| `SimpleGraph.isCutVertex_iff_exists_forall_walk_mem_support` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/CutVertex.lean`, line 56 | `prop:cut-vertex` | Tau Ceti |  |
+| `SimpleGraph.isCutVertex_iff_exists_isBlock_ne` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Block.lean`, line 450 | `prop:blocks` | Tau Ceti |  |
+| `SimpleGraph.isEdgeReachable_iff_exists_paths` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean`, line 334 | `cor:menger-paths`, `thm:menger-global` | Tau Ceti |  |
+| `SimpleGraph.isHamiltonian_degreeClosure_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean`, line 203 | `thm:bondy-chvatal` | Tau Ceti |  |
+| `SimpleGraph.isHamiltonian_of_chvatalCondition` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean`, line 189 | `thm:chvatal-degree-condition` | Tau Ceti |  |
+| `SimpleGraph.isHamiltonian_of_degreeClosure_eq_top` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean`, line 216 | `thm:bondy-chvatal` | Tau Ceti |  |
+| `SimpleGraph.isHamiltonian_of_dirac` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean`, line 239 | `thm:ore-dirac` | Tau Ceti |  |
+| `SimpleGraph.isHamiltonian_of_ore` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean`, line 224 | `thm:ore-dirac` | Tau Ceti |  |
+| `SimpleGraph.isHamiltonian_of_posa` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean`, line 203 | `cor:posa-condition` | Tau Ceti |  |
+| `SimpleGraph.isHamiltonian_sup_edge_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/DegreeSum.lean`, line 115 | `lem:hamiltonian-degree-sum` | Tau Ceti |  |
+| `SimpleGraph.isLeast_degreeClosure` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Closure.lean`, line 140 | `thm:bondy-chvatal` | Tau Ceti |  |
 | `SimpleGraph.isTotallyUnimodular_incMatrix_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean`, line 84 | `thm:total-unimodularity-of-incidence-matrices` | Tau Ceti |  |
+| `SimpleGraph.isVertexConnected_iff_forall_exists_paths` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean`, line 595 | `thm:menger-global` | Tau Ceti |  |
+| `SimpleGraph.isVertexConnected_two_iff_exists_isOpen_earDecomposition` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Ear/Open.lean`, line 309 | `thm:two-connected-graphs` | Tau Ceti |  |
+| `SimpleGraph.isVertexConnected_two_iff_forall_exists_isCycle_mem_edges_mem_edges` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/CommonCycle.lean`, line 208 | `thm:two-connected-graphs` | Tau Ceti |  |
+| `SimpleGraph.isVertexConnected_two_iff_forall_exists_isCycle_mem_support` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/CommonCycle.lean`, line 54 | `thm:two-connected-graphs` | Tau Ceti |  |
+| `SimpleGraph.mycielskian` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 52 | `thm:mycielski` | Tau Ceti |  |
+| `SimpleGraph.neg_two_le_adjEigenvalues_lineGraph` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean`, line 123 | `thm:line-graph-incidence-matrix` | Tau Ceti |  |
+| `SimpleGraph.transpose_mul_unsignedIncMatrix` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean`, line 64 | `thm:line-graph-incidence-matrix` | Tau Ceti |  |
+| `SimpleGraph.unsignedIncMatrix` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/IncMatrix.lean`, line 54 | `thm:line-graph-incidence-matrix` | Tau Ceti |  |
+| `SimpleGraph.unsignedIncMatrix_mul_transpose` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/LapMatrix/Signless.lean`, line 341 | `thm:line-graph-incidence-matrix` | Tau Ceti |  |
+| `SimpleGraph.vertexConnectivity` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean`, line 488 | `def:vertex-connectivity` | Tau Ceti |  |
+| `SimpleGraph.vertexConnectivity_le_edgeConnectivity` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean`, line 721 | `thm:connectivity-inequalities` | Tau Ceti |  |
+| `SimpleGraph.vertexConnectivity_mono` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean`, line 514 | `thm:connectivity-inequalities` | Tau Ceti |  |
+| `SimpleGraph.vertexConnectivity_top` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexConnectivity.lean`, line 555 | `thm:connectivity-inequalities` | Tau Ceti |  |
 | `StarAlgHom.cstarMatrixConditionalExpectation` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/ConditionalExpectation/Matrix.lean`, line 209 | `prop:trace-conditional-expectation` | Tau Ceti |  |
 | `StarAlgHom.cstarMatrixConditionalExpectation_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/ConditionalExpectation/Matrix.lean`, line 235 | `prop:trace-conditional-expectation` | Tau Ceti |  |
 | `StarAlgHom.exists_unitary_conj_iff_multiplicityMatrix_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Classification.lean`, line 608 | `thm:finite-dimensional` | Tau Ceti |  |
@@ -27139,6 +27220,7 @@ group.
 | `TauCeti.Hyperboloid.lorentzForm_self_pos` | Tau Ceti | theorem | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean`, line 151 | `prop:hyperboloid-model` | Tau Ceti |  |
 | `TauCeti.Hyperboloid.mem_tangent` | Tau Ceti | theorem | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean`, line 88 | `prop:hyperboloid-model` | Tau Ceti |  |
 | `TauCeti.Hyperboloid.tangent` | Tau Ceti | def | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean`, line 80 | `prop:hyperboloid-model` | Tau Ceti |  |
+| `TauCeti.HypergraphRamseyProp` | Tau Ceti | def | `TauCeti/Combinatorics/Ramsey/Hypergraph.lean`, line 47 | `def:ramsey-number` | Tau Ceti |  |
 | `TauCeti.Hyperplane` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 61 | `def:incidence-variety`, `prop:orthogonality-and-vector-product` | Tau Ceti |  |
 | `TauCeti.Hyperplane.finrank_submodule_add_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 146 | `prop:orthogonality-and-vector-product` | Tau Ceti |  |
 | `TauCeti.Hyperplane.mem_submodule_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 114 | `def:incidence-variety`, `prop:orthogonality-and-vector-product` | Tau Ceti |  |
@@ -28533,6 +28615,7 @@ group.
 | `TauCeti.RadonProbability.isConvexSet_setOf_map_eq` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/RadonProbability/Barycenter.lean`, line 174 | `thm:set-of-regular-invariant-measures` | Tau Ceti |  |
 | `TauCeti.RadonProbability.isEmbedding_integralLinearMap` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean`, line 357 | `thm:set-of-regular-invariant-measures` | Tau Ceti |  |
 | `TauCeti.RadonProbability.map_eq_iff_mem_invariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InvariantProbabilities/Radon.lean`, line 37 | `prop:invariance-of-regular-measures`, `thm:set-of-regular-invariant-measures` | Tau Ceti |  |
+| `TauCeti.RamseyProp` | Tau Ceti | def | `TauCeti/Combinatorics/Ramsey/Basic.lean`, line 75 | `def:ramsey-number` | Tau Ceti |  |
 | `TauCeti.Real.volume_add_volume_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Real.lean`, line 75 | `thm:brunn-minkowski` | Tau Ceti |  |
 | `TauCeti.Real.volume_add_volume_le_of_isCompact` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/BrunnMinkowski/Real.lean`, line 51 | `thm:brunn-minkowski` | Tau Ceti |  |
 | `TauCeti.RealProjectiveSpace.Infinite.singularCohomologyAlgEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cellular/RealProjective/Cohomology/Infinite.lean`, line 210 | `thm:cohomology-projective-spaces` | Tau Ceti |  |
@@ -29977,6 +30060,7 @@ group.
 | `TauCeti.existsUnique_vanKampenDesc` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/FundamentalGroup/VanKampen/Cover.lean`, line 310 | `thm:seifert-van-kampen` | Tau Ceti |  |
 | `TauCeti.exists_abs_pow_mul_norm_fourierCoeff_le` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Decay.lean`, line 428 | `prop:decay-of-fourier-coefficients` | Tau Ceti |  |
 | `TauCeti.exists_add_apply_sub_eq_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Cyclic.lean`, line 131 | `thm:cohomological-equation-on-cycles` | Tau Ceti |  |
+| `TauCeti.exists_add_eq_of_ramseyNumber_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/Schur.lean`, line 77 | `thm:schur-sums` | Tau Ceti |  |
 | `TauCeti.exists_ae_eq_const_norm_of_eigenfunction` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Eigenfunction.lean`, line 83 | `thm:eigenfunctions-of-ergodic-actions` | Tau Ceti |  |
 | `TauCeti.exists_algEquiv_pi_matrix` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Wedderburn.lean`, line 135 | `cor:group-algebra-closed` | Tau Ceti |  |
 | `TauCeti.exists_algebraicIndependent_of_le_ringKrullDim` | Tau Ceti | theorem | `TauCeti/RingTheory/KrullDimension/FiniteType.lean`, line 332 | `prop:dimension-and-algebraic-independence` | Tau Ceti |  |
@@ -29986,6 +30070,8 @@ group.
 | `TauCeti.exists_basis_norm_eq_one_and_norm_coord_eq_one` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Bases/Auerbach.lean`, line 185 | `lem:auerbach` | Tau Ceti |  |
 | `TauCeti.exists_bundleDiffeomorph_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/Hom/Basic.lean`, line 855 | `prop:smooth-bundle-homomorphisms` | Tau Ceti |  |
 | `TauCeti.exists_card_closure_eq_hilbertPoly_eval` | Tau Ceti | theorem | `TauCeti/RingTheory/MvPolynomial/ToricIdeal/HilbertSeries.lean`, line 98 | `ex:veronese-and-segre-rings` | Tau Ceti |  |
+| `TauCeti.exists_chvatalGraph_of_not_chvatalCondition` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Extremal.lean`, line 185 | `thm:chvatal-degree-condition` | Tau Ceti |  |
+| `TauCeti.exists_cliqueFree_three_chromaticNumber_eq` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 257 | `thm:mycielski` | Tau Ceti |  |
 | `TauCeti.exists_connectedPointedCoverClass_equiv_index` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Pointed/Equivalence.lean`, line 317 | `prop:coverings-with-finitely-many-sheets` | Tau Ceti |  |
 | `TauCeti.exists_constantRankFiber_smoothEmbedding` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/ConstantRank/Level.lean`, line 151 | `thm:regular-level-sets` | Tau Ceti |  |
 | `TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 184 | `prop:sobolev-interior-continuity` | Tau Ceti |  |
@@ -30030,6 +30116,7 @@ group.
 | `TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean`, line 135 | `prop:sobolev-weak-limits` | Tau Ceti |  |
 | `TauCeti.exists_holderWith_iteratedFDeriv_two_newtonianKernel_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Schauder.lean`, line 368 | `prop:newtonian-potential-holder` | Tau Ceti |  |
 | `TauCeti.exists_homogeneous_coordinate_certificate` | Tau Ceti | theorem | `TauCeti/RingTheory/MvPolynomial/Homogeneous/ProjectiveNullstellensatz.lean`, line 37 | `thm:homogeneous-nullstellensatz` | Tau Ceti |  |
+| `TauCeti.exists_hypergraphRamseyProp` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/Hypergraph.lean`, line 182 | `thm:finite-ramsey` | Tau Ceti |  |
 | `TauCeti.exists_indecomposable_decomposition` | Tau Ceti | theorem | `TauCeti/RingTheory/KrullSchmidt/Existence.lean`, line 225 | `thm:krull-schmidt` | Tau Ceti |  |
 | `TauCeti.exists_injective_nondegenerate_representation_separable` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/GNS/Separable.lean`, line 80 | `thm:gelfand-naimark` | Tau Ceti |  |
 | `TauCeti.exists_isBarrier_iff_of_inter_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 163 | `prop:barrier-local` | Tau Ceti |  |
@@ -30446,6 +30533,8 @@ group.
 | `TauCeti.hyperbolicLength_unitDiscMoebiusFormula_comp` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Length.lean`, line 396 | `prop:hyperbolic-length-invariance` | Tau Ceti |  |
 | `TauCeti.hyperboloid` | Tau Ceti | def | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Basic.lean`, line 118 | `prop:hyperboloid-model` | Tau Ceti |  |
 | `TauCeti.hyperboloidConvexRetract` | Tau Ceti | def | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Basic.lean`, line 221 | `def:closed-hyperbolic-manifold` | Tau Ceti |  |
+| `TauCeti.hypergraphRamseyNumber` | Tau Ceti | def | `TauCeti/Combinatorics/Ramsey/Hypergraph.lean`, line 59 | `def:ramsey-number` | Tau Ceti |  |
+| `TauCeti.hypergraphRamseyNumber_succ_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/Hypergraph.lean`, line 238 | `thm:finite-ramsey` | Tau Ceti |  |
 | `TauCeti.iSupIndep_iInf_eigenspace` | Tau Ceti | lemma | `TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean`, line 252 | `thm:commuting-endomorphisms` | Tau Ceti |  |
 | `TauCeti.iSup_iInf_eigenspace_eq_top_of_iSup_eigenspace_eq_top` | Tau Ceti | lemma | `TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean`, line 390 | `thm:commuting-endomorphisms` | Tau Ceti |  |
 | `TauCeti.iSup_naturalExtensionHistoryEvents` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/NaturalExtension/Space.lean`, line 243 | `thm:natural-extension` | Tau Ceti |  |
@@ -30902,6 +30991,7 @@ group.
 | `TauCeti.lsCupLength` | Tau Ceti | def | `TauCeti/Topology/Homotopy/LusternikSchnirelmann/CupLength.lean`, line 101 | `prop:cup-length` | Tau Ceti |  |
 | `TauCeti.lsCupLength_add_one_le_lsCategoryCount_univ` | Tau Ceti | theorem | `TauCeti/Topology/Homotopy/LusternikSchnirelmann/CupLength.lean`, line 330 | `prop:cup-length` | Tau Ceti |  |
 | `TauCeti.lt_positiveReturnTime_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ReturnTime.lean`, line 93 | `prop:measurability-of-return-times` | Tau Ceti |  |
+| `TauCeti.lt_ramseyNumber_of_choose_mul_two_lt` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/LowerBound.lean`, line 97 | `thm:ramsey-number-lower-bound` | Tau Ceti |  |
 | `TauCeti.mFourierCoeff_comp_toralEndomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean`, line 74 | `prop:fourier-coefficients-and-toral-endomorphisms` | Tau Ceti |  |
 | `TauCeti.mFourierCoeff_iterate_transpose_mulVec_of_comp_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean`, line 96 | `cor:fourier-coefficients-of-invariant-functions` | Tau Ceti |  |
 | `TauCeti.mFourierCoeff_transpose_mulVec_of_comp_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean`, line 88 | `cor:fourier-coefficients-of-invariant-functions` | Tau Ceti |  |
@@ -31186,6 +31276,7 @@ group.
 | `TauCeti.not_isBarrier_lebesgueSpineDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean`, line 628 | `ex:lebesgue-spine` | Tau Ceti |  |
 | `TauCeti.not_isBarrier_of_mem_nhdsNE` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 201 | `prop:isolated-boundary-point` | Tau Ceti |  |
 | `TauCeti.not_isExpansiveFlow_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive/Flow.lean`, line 88 | `cor:flow-of-the-identity-maps` | Tau Ceti |  |
+| `TauCeti.not_isHamiltonian_chvatalGraph` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Extremal.lean`, line 131 | `thm:chvatal-degree-condition` | Tau Ceti |  |
 | `TauCeti.not_isIsomorphicModNull_id_not` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 594 | `ex:isomorphic-and-nonisomorphic-maps` | Tau Ceti |  |
 | `TauCeti.not_isLipschitzDomain_roomsAndPassages` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 720 | `ex:rooms-and-passages` | Tau Ceti |  |
 | `TauCeti.not_isLipschitzDomain_slitUnitDisc` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean`, line 514 | `ex:not-lipschitz-domains` | Tau Ceti |  |
@@ -31286,6 +31377,9 @@ group.
 | `TauCeti.perronSolution` | Tau Ceti | def | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 170 | `def:perron-solution` | Tau Ceti |  |
 | `TauCeti.perronSolution_mono` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 243 | `prop:perron-solution-properties` | Tau Ceti |  |
 | `TauCeti.peterWeylBasis` | Tau Ceti | def | `TauCeti/RepresentationTheory/Compact/PeterWeyl.lean`, line 535 | `thm:parseval-compact-abelian-group` | Tau Ceti |  |
+| `TauCeti.petersenGraph` | Tau Ceti | abbrev | `TauCeti/Combinatorics/SimpleGraph/Kneser.lean`, line 224 | `prop:petersen-graph` | Tau Ceti |  |
+| `TauCeti.petersenGraph_card` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Kneser.lean`, line 228 | `prop:petersen-graph` | Tau Ceti |  |
+| `TauCeti.petersenGraph_isSRGWith` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/StronglyRegular/Moore.lean`, line 133 | `prop:petersen-graph` | Tau Ceti |  |
 | `TauCeti.phaseBlockBernoulli` | Tau Ceti | def | `TauCeti/Probability/Ergodic/Bernoulli/Block.lean`, line 164 | `ex:paired-letters` | Tau Ceti |  |
 | `TauCeti.phaseBlockBernoulli_ne_infinitePi_bernoulli` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Block.lean`, line 306 | `ex:paired-letters` | Tau Ceti |  |
 | `TauCeti.phaseBlockBernoulli_real_apply_eq_true` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Block.lean`, line 237 | `ex:paired-letters` | Tau Ceti |  |
@@ -31353,6 +31447,21 @@ group.
 | `TauCeti.rademacherMoment_le_kahaneConst_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/RademacherSum/Kahane.lean`, line 291 | `lem:moment-comparison` | Tau Ceti |  |
 | `TauCeti.rademacherSecondMoment` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/RademacherSum/Basic.lean`, line 70 | `def:rademacher-type-cotype` | Tau Ceti |  |
 | `TauCeti.rademacherSecondMoment_le_kahaneConst_mul_rademacherMoment` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/RademacherSum/Kahane.lean`, line 316 | `lem:moment-comparison` | Tau Ceti |  |
+| `TauCeti.ramseyNumber` | Tau Ceti | def | `TauCeti/Combinatorics/Ramsey/Basic.lean`, line 86 | `def:ramsey-number` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_add_card_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/UpperBound.lean`, line 57 | `thm:ramsey-number-three-colours` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_comm` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/Basic.lean`, line 316 | `prop:ramsey-number-elementary` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_eq_one_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/Basic.lean`, line 258 | `prop:ramsey-number-elementary` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_fin_two_le_add` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/UpperBound.lean`, line 91 | `thm:ramsey-number-recursion` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_fin_two_le_choose` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/UpperBound.lean`, line 101 | `cor:ramsey-number-binomial` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_fin_two_lt_add_of_even_of_even` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/UpperBound.lean`, line 162 | `thm:ramsey-number-recursion` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_four_four` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/SmallValues.lean`, line 153 | `thm:small-ramsey-numbers` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_subtype_ne_of_eq_two` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/Basic.lean`, line 355 | `prop:ramsey-number-elementary` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_three_five` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/SmallValues.lean`, line 133 | `thm:small-ramsey-numbers` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_three_four` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/SmallValues.lean`, line 122 | `thm:small-ramsey-numbers` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_three_three` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/SmallValues.lean`, line 106 | `thm:small-ramsey-numbers` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_three_three_three` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/SmallValues.lean`, line 193 | `thm:ramsey-number-three-colours` | Tau Ceti |  |
+| `TauCeti.ramseyNumber_two_left` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/Basic.lean`, line 409 | `prop:ramsey-number-elementary` | Tau Ceti |  |
+| `TauCeti.ramseyProp_iff_forall_isNIndepSet_or_isNClique` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/Basic.lean`, line 362 | `prop:ramsey-number-elementary` | Tau Ceti |  |
 | `TauCeti.range_gaussMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/GaussMap.lean`, line 81 | `prop:inverse-branches-of-the-gauss-map` | Tau Ceti |  |
 | `TauCeti.range_mfderiv_coe_regularLevelOn` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/RegularValue/Level/Open.lean`, line 220 | `prop:integrals-over-level-surfaces` | Tau Ceti |  |
 | `TauCeti.range_mfderiv_coe_stiefel` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/Stiefel.lean`, line 347 | `ex:matrix-groups-submanifolds` | Tau Ceti |  |
@@ -31669,6 +31778,7 @@ group.
 | `TauCeti.tsum_catalan_mul_pow_sq_mul_add_one` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/Catalan.lean`, line 56 | `thm:catalan-generating-function` | Tau Ceti |  |
 | `TauCeti.twoSidedLaw` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean`, line 184 | `prop:two-sided-extension-of-an-invariant-measure` | Tau Ceti |  |
 | `TauCeti.two_pi_le_mul_of_hasDerivAt_of_lipschitzOnWith` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Yorke.lean`, line 203 | `thm:yorke` | Tau Ceti |  |
+| `TauCeti.two_pow_lt_ramseyNumber_sq` | Tau Ceti | theorem | `TauCeti/Combinatorics/Ramsey/LowerBound.lean`, line 104 | `thm:ramsey-number-lower-bound` | Tau Ceti |  |
 | `TauCeti.uniformContinuous_restrictNat` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, line 115 | `prop:entropy-of-two-sided-sequences` | Tau Ceti |  |
 | `TauCeti.uniquelyErgodic_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean`, line 85 | `def:uniquely-ergodic-map` | Tau Ceti |  |
 | `TauCeti.uniquelyErgodic_iff_tendstoUniformly_birkhoffAverage` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean`, line 134 | `thm:unique-ergodicity-and-uniform-convergence` | Tau Ceti |  |
