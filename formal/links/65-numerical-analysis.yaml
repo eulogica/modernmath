@@ -55,3 +55,132 @@ lem:descartes-rule-of-signs:
       multiplicities, and the sign changes are those of the list of the coefficients without the
       zeros. The list begins with the leading coefficient, which does not change their number.
     checked: 2026-12-29
+
+# 03-condition-number
+prop:comparison-of-matrix-norms:
+  - decl: [Matrix.l2_opNorm_le_sqrt_mul_of_row_col_sum_le, Matrix.l2_opNorm_le_of_norm_apply_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the finite Schur test: if the sums of the absolute values in the rows are at most r and
+      those in the columns at most c, the Euclidean operator norm is at most √(r c). This is (1). The second is the first
+      claim of (4) for the Euclidean operator norm. The items (2) and (3) and the other claims of (4) are not part of
+      these declarations.
+    checked: 2027-01-02
+  - decl: [LinearMap.norm_toContinuousLinearMap_le_frobenius, LinearMap.frobenius_le_sqrt_finrank_mul_norm_toContinuousLinearMap]
+    source: tauceti
+    match: partial
+    note: >-
+      For a linear map A from E to F between finite-dimensional inner product spaces, ‖A‖ ≤ ‖A‖_F ≤ √(dim E) ‖A‖. In (2)
+      the rank stands in the place of the dimension of E, which is the number of columns.
+    checked: 2027-01-02
+
+def:condition-number:
+  - decl: [TauCeti.conditionNumber, TauCeti.conditionNumber_def]
+    source: tauceti
+    match: definition
+    note: >-
+      The condition number ‖a‖ ‖a⁻¹‖ of an element of a normed ring, which is 0 if a is not invertible. For the ring of
+      matrices, or of linear maps, with an operator norm this is the condition number of this page.
+    checked: 2027-01-02
+
+prop:properties-of-the-condition-number:
+  - decl: TauCeti.one_le_conditionNumber
+    source: tauceti
+    match: partial
+    note: >-
+      An invertible element of a normed ring with ‖1‖ = 1 has condition number at least 1. This is the first claim of (1).
+      The other claims are not part of the declaration.
+    checked: 2027-01-02
+
+thm:distance-to-the-singular-matrices:
+  - decl: [ContinuousLinearMap.isLeast_norm_of_not_isUnit_add, ContinuousLinearMap.isGLB_norm_of_not_isUnit_add]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the formula for the minimum, for an invertible linear map A of a normed space of finite
+      dimension over ℝ or ℂ that is not 0: the least norm of Δ for which A + Δ is not invertible is ‖A⁻¹‖⁻¹. The second says
+      that this number is the infimum for every Banach space that is not 0. That the minimum is attained by a map of rank 1
+      is not stated.
+    checked: 2027-01-02
+
+thm:perturbation-of-linear-systems:
+  - decl: [ContinuousLinearMap.norm_sub_le_of_perturbed_system, ContinuousLinearMap.norm_sub_div_norm_le_of_perturbed_system]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate in (1) and the first estimate in (2), for a continuous linear map A of a normed space that is invertible
+      and a solution y of the perturbed system. That A + E is invertible and the sharpness in (3) are not part of these
+      declarations.
+    checked: 2027-01-02
+
+thm:perturbation-of-the-inverse-matrix:
+  - decl: NormedRing.inverse_add_norm_diff_second_order
+    match: related
+    note: >-
+      In a complete normed ring, (x + t)⁻¹ - x⁻¹ + x⁻¹ t x⁻¹ is O(‖t‖²) for an invertible element x and t → 0. The proof of
+      (2) uses this expansion. The estimate in (1) and the limit in (2) are not stated there.
+    checked: 2027-01-02
+
+thm:error-and-residual:
+  - decl: ContinuousLinearMap.isUnit_and_norm_inverse_sub_le
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), for linear maps A and C of a normed space of finite dimension: if ‖1 - C A‖ < 1, then A and C are
+      invertible, and ‖A⁻¹b - y‖ ≤ ‖C(b - A y)‖ / (1 - ‖1 - C A‖). Item (1) is not part of the declaration.
+    checked: 2027-01-02
+
+def:skeel-condition-number:
+  - decl: [Matrix.skeelCond, Matrix.skeelCondMat]
+    source: tauceti
+    match: definition
+    note: >-
+      cond(A, x) and cond(A) for a real square matrix A, with the maximum norm of vectors and its operator norm. They are 0
+      if A is not invertible, and cond(A, 0) = 0. This page also allows complex matrices.
+    checked: 2027-01-02
+
+thm:componentwise-perturbation:
+  - decl: [Matrix.skeelCond_le_skeelCondMat, Matrix.skeelCondMat_le_conditionNumber, Matrix.skeelCond_diagonal_mul,
+      Matrix.skeelCondMat_diagonal_mul, Matrix.isLeast_conditionNumber_diagonal_mul, Matrix.norm_sub_le_of_componentwise]
+    source: tauceti
+    match: partial
+    note: >-
+      For real matrices: the first two declarations are the first two inequalities in (1), the next two are the invariance
+      under the multiplication of the rows by numbers that are not 0, the fifth is (2), and the last is the first estimate
+      in (3). The inequality cond(A) ≥ 1, the invertibility of A + E, and the last estimate in (3) are not part of these
+      declarations.
+    checked: 2027-01-02
+
+def:standard-model-of-rounded-arithmetic:
+  - decl: [TauCeti.HasRelativeError, TauCeti.roundingGamma]
+    source: tauceti
+    match: definition
+    note: >-
+      HasRelativeError u x y says that y = x (1 + δ) for a number δ with |δ| ≤ u. This is the condition that the model
+      imposes on the result of each operation. roundingGamma u n is the number γ_n = n u / (1 - n u).
+    checked: 2027-01-02
+
+lem:products-of-rounding-factors:
+  - decl: [TauCeti.hasRelativeError_prod_zpow, TauCeti.roundingGamma_add_add_mul_le, TauCeti.natCast_mul_roundingGamma_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), and the other two are the two inequalities in (2). Item (3) is not part of these
+      declarations.
+    checked: 2027-01-02
+  - decl: FreeAddMagma.exists_roundedEval_eq_sum_map_leaves_mul
+    source: tauceti
+    match: related
+    note: >-
+      A sum that is computed along a binary tree of additions with rounding, without products, is the exact sum of numbers
+      x_i (1 + ε_i) with |ε_i| ≤ γ_d, where d is the depth of the tree. Item (3) concerns sums of products.
+    checked: 2027-01-02
+
+ex:hilbert-matrix:
+  - decl: [Polynomial.shiftedLegendre, Polynomial.coeff_shiftedLegendre, Polynomial.factorial_mul_shiftedLegendre_eq]
+    match: partial
+    note: >-
+      The shifted Legendre polynomial is (-1)^k p_k, with the formula for the coefficients and the formula with the k-th
+      derivative. The Hilbert matrix and the integrals are not treated there.
+    checked: 2027-01-02

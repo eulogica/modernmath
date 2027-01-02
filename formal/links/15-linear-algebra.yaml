@@ -6203,3 +6203,73 @@ prop:resultant-common-root:
       Over a field, the resultant for the actual degrees is 0 if and only if f or g is not 0 and f and g are not coprime.
       This concerns the actual degrees, while item (3) holds for all formal degrees.
     checked: 2026-12-29
+
+# 39-lu-factorisation
+def:lu-factorisation:
+  - decl: [Matrix.IsLU, Matrix.isLU_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      IsLU A L U says that L is lower triangular with the entries 1 on the diagonal, that U is upper triangular, and that
+      L U = A, for square matrices over a semiring. Factorisations with a permutation of the rows are not defined there.
+    checked: 2027-01-02
+
+thm:existence-and-uniqueness-of-the-lu-factorisation:
+  - decl: [Matrix.existsUnique_isLU_iff, Matrix.IsLU.det_leadingBlock]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (2): over a field there is exactly one LU factorisation if and only if the leading principal
+      minors of the orders 0, …, n - 1 are not 0. The second is (1), over a commutative ring. Item (3) follows from the two.
+    checked: 2027-01-02
+  - decl: [Matrix.exists_isLU_of_isUnit_det_leadingBlock, Matrix.IsLU.exists_ne_of_det_leadingBlock_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the existence over a commutative ring if the minors of the orders 0, …, n - 1 are
+      invertible. The second constructs a second factorisation if one of these minors is 0, over an integral domain.
+    checked: 2027-01-02
+
+thm:lu-factorisation-with-pivoting:
+  - decl: [Echelon.Decomposition, Echelon.Decomposition.rank_eq]
+    match: related
+    note: >-
+      A certificate that L times a matrix with the rows of A in another order is in echelon form, where L is lower
+      triangular with no 0 on the diagonal. The second declaration reads off the rank. The existence of such a certificate
+      for every matrix and bounds for the entries of L are not stated.
+    checked: 2027-01-02
+
+thm:cholesky-factorisation:
+  - decl: [TauCeti.choleskyEquiv, TauCeti.cholesky_mul_transpose, TauCeti.choleskyReconstruction_coe,
+      TauCeti.eq_cholesky_of_mul_transpose_self_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      For real matrices: the first declaration is a bijection between the positive definite matrices and the lower
+      triangular matrices with positive diagonal. By the next two it maps A to the matrix L with A = L Lᵀ, and its inverse
+      maps L to L Lᵀ. The last one is the uniqueness of L. The formulas for the entries and the number of operations are not
+      part of these declarations.
+    checked: 2027-01-02
+  - decl: Matrix.PosDef.exists_isUpperTriangular_conjTranspose_mul_self_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The existence for real and complex matrices: a positive definite matrix is B* B with an upper triangular matrix B with
+      positive diagonal. Then L = B*.
+    checked: 2027-01-02
+
+prop:ldl-factorisation:
+  - decl: [LDL.lower_conj_diag, LDL.isLowerTriangular_lower]
+    match: partial
+    note: >-
+      The existence of the factorisation S = L D L* for a positive definite matrix S, with a lower triangular matrix L and a
+      diagonal matrix D. This page needs only that the leading principal minors are not 0. The uniqueness, the formula for
+      the entries of D, and the signs of the eigenvalues are not part of the declarations.
+    checked: 2027-01-02
+  - decl: [LDL.lower_apply_diag, LDL.diagEntries_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      In the factorisation of Mathlib for positive definite matrices, the diagonal entries of L are 1, and those of D are
+      positive.
+    checked: 2027-01-02
