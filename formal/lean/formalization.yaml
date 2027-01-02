@@ -35,6 +35,12 @@ automation:
         brief, AGENTS.md; the commits that wrote the Lean library carry the links of their
         sessions. lake comparator, in the workflow .github/workflows/certify.yml, checks
         every proof.
+    - method: agent
+      models: ["ChatGPT (OpenAI)"]
+      framework: "ChatGPT"
+      tool_setup: >-
+        The Borel reducibility modules credit both Claude and ChatGPT.
+        Their module docstrings record this assistance.
   notes: >-
     Each Lean file names its author in its header and says, in its module docstring, that
     it was written with the assistance of an AI model, which it names (LEAN-PLAN.md,

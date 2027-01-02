@@ -7,7 +7,9 @@ code (copy_problems); and no note shows raw TeX to readers (raw_tex); and the fi
 formal/lean/ModernMath keep the rules of lean_guards.py on options, metaprogramming and
 imports, and its Lake project has the pins of formal/sources.yaml (pin_problems); and the
 data of the Lean extraction are in the form that lean_data.py writes, with the short lists
-of dependencies (lean_data.problems). Run by the build workflow.
+of dependencies (lean_data.problems); and the clauses that native-coverage.json gives to
+ModernMath's own statements, and the records of reviews.yaml, are complete and agree with
+the tags and the pages (correspondence.problems). Run by the build workflow.
 
     python3 formal/tools/check.py
 """
@@ -18,6 +20,7 @@ import tomllib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import correspondence  # noqa: E402
 import formal  # noqa: E402
 import lean_data  # noqa: E402
 import lean_guards  # noqa: E402
@@ -206,6 +209,7 @@ def main():
     problems += lean_guards.problems()
     problems += pin_problems(sources)
     problems += lean_data.problems()
+    problems += correspondence.problems(formal.ROOT, native, ledger.reviews())
     for p in problems:
         print(p)
     if problems:

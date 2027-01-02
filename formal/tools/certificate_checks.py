@@ -296,6 +296,57 @@ def config_identity(config):
     return (config["challenge_module"], config["solution_module"], theorems, axioms)
 
 
+def import_lines(text):
+    """Read the module header, skipping nested Lean comments and stopping at the body."""
+    depth = 0
+    for raw in text.splitlines():
+        line = []
+        for token in re.split(r"(/-|-/|--)", raw):
+            if token == "/-":
+                depth += 1
+                line.append(" ")
+            elif depth:
+                if token == "-/":
+                    depth -= 1
+            elif token == "--":
+                break
+            else:
+                line.append(token)
+        line = "".join(line).strip()
+        if not line or line in {"module", "prelude"}:
+            continue
+        if not re.match(r"^(?:(?:public|meta|private|all)\s+)*import\b", line):
+            require(not re.search(r"\bimport\b", line), f"unknown import form: {line}")
+            break
+        yield line
+
+
+def local_inputs(root, seeds, all_defs=True):
+    """Follow local module imports. A certificate also lists every file of Defs, as those
+    already issued do; a review (correspondence.py) follows the imports alone.
+    Enforce the library convention of a single unquoted import per line."""
+    pending = list(seeds)
+    if all_defs:
+        pending.extend(p.relative_to(root).as_posix()
+                       for p in (root / "formal/lean/ModernMath/Defs").rglob("*.lean"))
+    seen = set()
+    while pending:
+        name = pending.pop()
+        if name in seen:
+            continue
+        seen.add(name)
+        text = local_file(root, name).read_text(encoding="utf-8")
+        for line in import_lines(text):
+            m = re.fullmatch(r"\s*(?:(?:public|meta|private|all)\s+)*import\s+"
+                             r"(?:all\s+)?([\w.]+)\s*(?:--.*)?", line)
+            require(m is not None, f"unsupported import in {name}: {line}")
+            module = m.group(1)
+            if module.split(".")[0] == "ModernMath":
+                require(matches(MODULE, module), f"unsupported local module {module}")
+                pending.append("formal/lean/" + module.replace(".", "/") + ".lean")
+    return seen
+
+
 def reconcile(c, root):
     root = Path(root).resolve()
     config_path = f"formal/lean/comparator/{c['entry']}.json"
@@ -306,9 +357,7 @@ def reconcile(c, root):
     require(c.get("statement_file") == statement_file and c.get("proof_file") == proof_file,
             "certificate modules disagree with comparator configuration")
     require(set(c["axioms"]) == axioms, "certificate axioms disagree with configuration")
-    defs = root / "formal/lean/ModernMath/Defs"
-    expected_sources = {config_path, statement_file, proof_file}
-    expected_sources.update(p.relative_to(root).as_posix() for p in defs.rglob("*.lean"))
+    expected_sources = {config_path} | local_inputs(root, {statement_file, proof_file})
     require(expected_sources == set(c["sources"]), "certificate source set differs from issuer convention")
     for path, want in c["sources"].items():
         require(path.startswith("formal/lean/"), f"unexpected source path {path!r}")
