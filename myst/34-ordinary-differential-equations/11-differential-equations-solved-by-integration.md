@@ -425,5 +425,6 @@ Ambrosetti gives many worked examples for all the methods of this page (Sections
 % formalisation-note
 
 Mathlib has general theorems on existence and uniqueness, in `Mathlib/Analysis/ODE/PicardLindelof.lean` (by Yury Kudryashov and Winston Yin) and `Mathlib/Analysis/ODE/ExistUnique.lean` (by Winston Yin), but the methods of this page were not found
-there at this commit, except for the existence of a primitive of a closed form on a convex open set. Tau Ceti has the scalar linear equation in `TauCeti/Analysis/ODE/ScalarLinear.lean`, the variation of constants in `TauCeti/Analysis/ODE/VariationOfConstants.lean`, and
+there at this commit, except for the existence of a primitive of a closed form on a convex open set. Tau Ceti has the scalar linear equation in `TauCeti/Analysis/ODE/ScalarLinear.lean` and `TauCeti/Analysis/ODE/Propagator/Liouville.lean`, the variation of constants in `TauCeti/Analysis/ODE/VariationOfConstants.lean`,
+the solution of an autonomous equation between two equilibria in `TauCeti/Analysis/ODE/Heteroclinic.lean`, and
 the logistic equation in `TauCeti/Analysis/ODE/Logistic.lean` (all by the Tau Ceti contributors). Separable, Bernoulli, and Riccati equations, integrating factors for exact equations, and resonance were not found in Mathlib or Tau Ceti at these commits.

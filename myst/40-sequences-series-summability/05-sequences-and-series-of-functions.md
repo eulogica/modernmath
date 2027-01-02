@@ -435,3 +435,5 @@ The Weierstrass test and the continuity of sums are in `Mathlib/Analysis/Normed/
 derivative of a limit is in `Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean` (by Kevin H. Wilson), for functions on open sets, and the integral of a limit in
 `Mathlib/MeasureTheory/Integral/DominatedConvergence.lean` (by Zhouhang Zhou, Yury Kudryashov, Patrick Massot, and Louis (Yiyang) Liu). Abel's theorem is in `Mathlib/Analysis/Complex/AbelLimit.lean` (by Jeremy Tan), as a
 statement on the limit; the uniform convergence up to the end point was not found in Mathlib at this commit. The binomial series is in `Mathlib/Analysis/Analytic/Binomial.lean` (by Vasilii Nesterov and Andrew Yang).
+Tau Ceti has the derivatives and the antiderivative of a power series with the centre $0$ in `TauCeti/Analysis/Analytic/OfScalars.lean`, the series of the logarithm on the closed unit disc without the point $1$ in
+`TauCeti/Analysis/SpecialFunctions/Complex/Log/UnitCircle.lean`, and the derivative of a limit on convex sets that need not be open in `TauCeti/Analysis/Calculus/UniformLimitsDeriv.lean` (all by the Tau Ceti contributors).

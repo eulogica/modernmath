@@ -6934,6 +6934,14 @@
    "start": 35,
    "kind": "theorem"
   },
+  "ContinuousOn.contDiffOn_one_Icc_of_integral_deriv_smul_add_eq_zero": {
+   "file": "TauCeti/Analysis/Distribution/DuBoisReymond.lean",
+   "module": "TauCeti.Analysis.Distribution.DuBoisReymond",
+   "line": 545,
+   "end": 585,
+   "start": 542,
+   "kind": "theorem"
+  },
   "ContinuousOn.eVariationOn_eq_euclideanHausdorffMeasure_image": {
    "file": "TauCeti/Topology/EMetricSpace/CurveLength.lean",
    "module": "TauCeti.Topology.EMetricSpace.CurveLength",
@@ -7036,6 +7044,14 @@
    "line": 218,
    "end": 246,
    "start": 213,
+   "kind": "theorem"
+  },
+  "Convex.hasFDerivWithinAt_of_tendstoLocallyUniformlyOn": {
+   "file": "TauCeti/Analysis/Calculus/UniformLimitsDeriv.lean",
+   "module": "TauCeti.Analysis.Calculus.UniformLimitsDeriv",
+   "line": 47,
+   "end": 100,
+   "start": 43,
    "kind": "theorem"
   },
   "Convex.isClosed_iff_forall_isClosed_inter_closedBall": {
@@ -11438,6 +11454,14 @@
    "start": 66,
    "kind": "theorem"
   },
+  "HasFPowerSeriesOnBall.iteratedDeriv_eq_tsum_descFactorial_mul_pow": {
+   "file": "TauCeti/Analysis/Analytic/OfScalars.lean",
+   "module": "TauCeti.Analysis.Analytic.OfScalars",
+   "line": 166,
+   "end": 190,
+   "start": 164,
+   "kind": "theorem"
+  },
   "HasStrictFDerivAt.analyticAt_implicitFunctionOfProdDomain": {
    "file": "TauCeti/Analysis/Analytic/Inverse.lean",
    "module": "TauCeti.Analysis.Analytic.Inverse",
@@ -13799,22 +13823,6 @@
    "line": 341,
    "end": 363,
    "start": 338,
-   "kind": "theorem"
-  },
-  "IsLocalMax.hasGradientAt_eq_zero": {
-   "file": "TauCeti/Analysis/Calculus/Gradient/LocalExtr.lean",
-   "module": "TauCeti.Analysis.Calculus.Gradient.LocalExtr",
-   "line": 36,
-   "end": 38,
-   "start": 34,
-   "kind": "theorem"
-  },
-  "IsLocalMin.hasGradientAt_eq_zero": {
-   "file": "TauCeti/Analysis/Calculus/Gradient/LocalExtr.lean",
-   "module": "TauCeti.Analysis.Calculus.Gradient.LocalExtr",
-   "line": 30,
-   "end": 32,
-   "start": 28,
    "kind": "theorem"
   },
   "IsLocalMinOn.exists_fritzJohn": {
@@ -17762,6 +17770,30 @@
    "line": 46,
    "end": 56,
    "start": 44,
+   "kind": "theorem"
+  },
+  "Matrix.IsHermitian.re_star_dotProduct_mulVec_eq_mul_iff_of_forall_ge": {
+   "file": "TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean",
+   "module": "TauCeti.Analysis.Matrix.Eigenvalues.Basic",
+   "line": 211,
+   "end": 219,
+   "start": 209,
+   "kind": "theorem"
+  },
+  "Matrix.IsHermitian.re_star_dotProduct_mulVec_eq_mul_iff_of_forall_le": {
+   "file": "TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean",
+   "module": "TauCeti.Analysis.Matrix.Eigenvalues.Basic",
+   "line": 183,
+   "end": 206,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "Matrix.IsHermitian.re_star_dotProduct_mulVec_mem_Icc": {
+   "file": "TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean",
+   "module": "TauCeti.Analysis.Matrix.Eigenvalues.Basic",
+   "line": 157,
+   "end": 178,
+   "start": 155,
    "kind": "theorem"
   },
   "Matrix.IsHermitian.signature_congr": {
@@ -60740,6 +60772,14 @@
    "start": 324,
    "kind": "theorem"
   },
+  "TauCeti.deriv_deriv_comp_exp": {
+   "file": "TauCeti/Analysis/Calculus/Deriv/Second.lean",
+   "module": "TauCeti.Analysis.Calculus.Deriv.Second",
+   "line": 361,
+   "end": 370,
+   "start": 360,
+   "kind": "theorem"
+  },
   "TauCeti.deriv_deriv_nonneg_of_isLocalMin": {
    "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
    "module": "TauCeti.Analysis.Calculus.DerivativeTest",
@@ -61514,6 +61554,14 @@
    "line": 507,
    "end": 522,
    "start": 504,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_of_forall_norm_lt_hasSum_mul_pow": {
+   "file": "TauCeti/Analysis/Analytic/OfScalars.lean",
+   "module": "TauCeti.Analysis.Analytic.OfScalars",
+   "line": 397,
+   "end": 411,
+   "start": 395,
    "kind": "theorem"
   },
   "TauCeti.eq_of_hasDerivAt_of_hasDerivAt_apply": {
@@ -62292,6 +62340,14 @@
    "start": 59,
    "kind": "theorem"
   },
+  "TauCeti.exists_eq_comp_add_of_isIntegralCurve_of_tendsto": {
+   "file": "TauCeti/Analysis/ODE/Heteroclinic.lean",
+   "module": "TauCeti.Analysis.ODE.Heteroclinic",
+   "line": 139,
+   "end": 158,
+   "start": 136,
+   "kind": "theorem"
+  },
   "TauCeti.exists_eq_hasDerivAt_of_hasDerivWithinAt_Icc": {
    "file": "TauCeti/Analysis/ODE/Gluing.lean",
    "module": "TauCeti.Analysis.ODE.Gluing",
@@ -62626,6 +62682,14 @@
    "line": 366,
    "end": 378,
    "start": 362,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isIntegralCurve_tendsto_of_pos": {
+   "file": "TauCeti/Analysis/ODE/Heteroclinic.lean",
+   "module": "TauCeti.Analysis.ODE.Heteroclinic",
+   "line": 82,
+   "end": 134,
+   "start": 78,
    "kind": "theorem"
   },
   "TauCeti.exists_isIsonormal": {
@@ -65045,6 +65109,14 @@
    "start": 228,
    "kind": "theorem"
   },
+  "TauCeti.hasDerivAt_lagrangianAction_of_contDiffAt_two": {
+   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/LagrangianAction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction",
+   "line": 288,
+   "end": 347,
+   "start": 280,
+   "kind": "theorem"
+  },
   "TauCeti.hasDerivAt_logisticSolution": {
    "file": "TauCeti/Analysis/ODE/Logistic.lean",
    "module": "TauCeti.Analysis.ODE.Logistic",
@@ -65101,6 +65173,14 @@
    "start": 332,
    "kind": "theorem"
   },
+  "TauCeti.hasDerivAt_tsum_div_mul_pow_succ": {
+   "file": "TauCeti/Analysis/Analytic/OfScalars.lean",
+   "module": "TauCeti.Analysis.Analytic.OfScalars",
+   "line": 539,
+   "end": 558,
+   "start": 536,
+   "kind": "theorem"
+  },
   "TauCeti.hasDerivAt_unitDiscMoebiusFormula": {
    "file": "TauCeti/Analysis/Complex/Conformal/Moebius.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.Moebius",
@@ -65139,6 +65219,14 @@
    "line": 264,
    "end": 300,
    "start": 260,
+   "kind": "theorem"
+  },
+  "TauCeti.hasFPowerSeriesOnBall_tsum_div_mul_pow_succ": {
+   "file": "TauCeti/Analysis/Analytic/OfScalars.lean",
+   "module": "TauCeti.Analysis.Analytic.OfScalars",
+   "line": 518,
+   "end": 534,
+   "start": 515,
    "kind": "theorem"
   },
   "TauCeti.hasFoelnerSets_iff": {
@@ -68914,6 +69002,14 @@
    "end": 123,
    "start": 120,
    "kind": "def"
+  },
+  "TauCeti.lagrangianVariation_const_eq_zero": {
+   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Noether.lean",
+   "module": "TauCeti.Geometry.Symplectic.Hamiltonian.Noether",
+   "line": 201,
+   "end": 210,
+   "start": 197,
+   "kind": "theorem"
   },
   "TauCeti.languageCount": {
    "file": "TauCeti/Dynamics/SymbolicDynamics/Language.lean",
@@ -73014,6 +73110,14 @@
    "start": 164,
    "kind": "theorem"
   },
+  "TauCeti.propagator_smul_one_apply_one": {
+   "file": "TauCeti/Analysis/ODE/Propagator/Liouville.lean",
+   "module": "TauCeti.Analysis.ODE.Propagator.Liouville",
+   "line": 150,
+   "end": 159,
+   "start": 148,
+   "kind": "theorem"
+  },
   "TauCeti.propagator_sub_propagator_eq_integral": {
    "file": "TauCeti/Analysis/ODE/VariationOfConstants.lean",
    "module": "TauCeti.Analysis.ODE.VariationOfConstants",
@@ -74455,6 +74559,14 @@
    "line": 270,
    "end": 272,
    "start": 269,
+   "kind": "theorem"
+  },
+  "TauCeti.sq_mul_deriv_deriv_comp_log": {
+   "file": "TauCeti/Analysis/Calculus/Deriv/Second.lean",
+   "module": "TauCeti.Analysis.Calculus.Deriv.Second",
+   "line": 348,
+   "end": 358,
+   "start": 346,
    "kind": "theorem"
   },
   "TauCeti.sq_sqrt_sub_sqrt_le_mul_log_sub_mul_log_sub": {
@@ -76385,6 +76497,14 @@
    "start": 184,
    "kind": "theorem"
   },
+  "TendstoUniformlyOn.tendsto_setLIntegral_enorm_sub": {
+   "file": "TauCeti/MeasureTheory/Integral/Bochner/Convergence.lean",
+   "module": "TauCeti.MeasureTheory.Integral.Bochner.Convergence",
+   "line": 160,
+   "end": 172,
+   "start": 155,
+   "kind": "theorem"
+  },
   "TensorPower.mem_symmetricTensors": {
    "file": "TauCeti/LinearAlgebra/TensorPower/Symmetric.lean",
    "module": "TauCeti.LinearAlgebra.TensorPower.Symmetric",
@@ -77584,6 +77704,14 @@
    "end": 204,
    "start": 198,
    "kind": "def"
+  },
+  "UniformCauchySeqOn.exists_tendstoUniformlyOn": {
+   "file": "TauCeti/Topology/UniformSpace/UniformConvergence/Complete.lean",
+   "module": "TauCeti.Topology.UniformSpace.UniformConvergence.Complete",
+   "line": 46,
+   "end": 51,
+   "start": 44,
+   "kind": "theorem"
   },
   "UniformSpace.Completion.algebraMap_residueField_bijective": {
    "file": "TauCeti/Topology/Algebra/ValuativeRel/Completion.lean",

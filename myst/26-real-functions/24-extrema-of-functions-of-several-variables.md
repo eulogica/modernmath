@@ -431,8 +431,9 @@ and 13.7 of {cite}`Apostol1974`). Taylor's formula with the integral remainder i
 
 % formalisation-note
 
-In Mathlib, the vanishing of the derivative at a local extremum is in `Mathlib/Analysis/Calculus/LocalExtr/Basic.lean` and the multipliers are in `Mathlib/Analysis/Calculus/LagrangeMultipliers.lean` (both by Yury Kudryashov). Taylor's
+In Mathlib, the vanishing of the derivative at a local extremum is in `Mathlib/Analysis/Calculus/LocalExtr/Basic.lean`, for partial derivatives in `LineDeriv.lean` of the same directory, and the multipliers are in `Mathlib/Analysis/Calculus/LagrangeMultipliers.lean` (all by Yury Kudryashov). Taylor's
 formula with the integral remainder is in `Mathlib/Analysis/Calculus/TaylorIntegral.lean` (by Moritz Doll), and the least value of a continuous function that tends to infinity in `Mathlib/Topology/Order/Compact.lean` (by Patrick
 Massot and Yury Kudryashov). The second derivative test in Mathlib is for functions of one variable; for several variables it was not found there at this commit. Tau Ceti has the necessary and the sufficient condition of the second order on normed spaces in
 `TauCeti/Analysis/Calculus/DerivativeTest.lean`, Peano's remainder in `TauCeti/Analysis/Calculus/SecondOrderExpansion.lean`, and the sufficient condition on a set in
-`TauCeti/Analysis/Calculus/LocalExtr/QuadraticGrowth.lean` (all by the Tau Ceti contributors). The criterion with the bordered Hessian matrix was not found in Mathlib or Tau Ceti at these commits.
+`TauCeti/Analysis/Calculus/LocalExtr/QuadraticGrowth.lean`. The bounds for a quadratic form by the eigenvalues are in `TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean`, and the least value of a convex function at a critical point in
+`TauCeti/Analysis/Variational/FirstVariation.lean` (all by the Tau Ceti contributors). The criterion with the bordered Hessian matrix was not found in Mathlib or Tau Ceti at these commits.

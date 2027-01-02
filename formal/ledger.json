@@ -67472,27 +67472,13 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Continuous.exists_forall_le",
-  "source": "mathlib",
-  "file": "Mathlib/Topology/Order/Compact.lean",
-  "kind": "theorem",
-  "line": 313,
-  "labels": [
-   "thm:global-extrema-several-variables"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "Continuous.exists_forall_le'",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Compact.lean",
   "kind": "theorem",
   "line": 299,
   "labels": [
-   "prop:extreme-values-order",
-   "thm:global-extrema-several-variables"
+   "prop:extreme-values-order"
   ],
   "sha256": null,
   "group": 2,
@@ -73075,6 +73061,19 @@
   "line": 511,
   "labels": [
    "prop:relative-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousOn.exists_isMinOn'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Compact.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:global-extrema-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -96724,11 +96723,24 @@
   "review": "Mathlib"
  },
  {
-  "decl": "FormalMultilinearSeries.ofScalars_radius_eq_inv_of_tendsto",
+  "decl": "FormalMultilinearSeries.le_radius_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Analytic/ConvergenceRadius.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:interval-of-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FormalMultilinearSeries.ofScalars_radius_eq_inv_of_tendsto_ENNReal",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Analytic/OfScalars.lean",
   "kind": "theorem",
-  "line": 225,
+  "line": 295,
   "labels": [
    "thm:interval-of-convergence"
   ],
@@ -121427,7 +121439,9 @@
   "kind": "theorem",
   "line": 201,
   "labels": [
-   "prop:gradient-at-a-local-extremum"
+   "prop:gradient-at-a-local-extremum",
+   "thm:global-extrema-several-variables",
+   "thm:second-order-necessary-condition"
   ],
   "sha256": null,
   "group": 2,
@@ -121461,6 +121475,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsLocalExtr.hasLineDerivAt_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/LocalExtr/LineDeriv.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:gradient-at-a-local-extremum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsLocalExtrOn.exists_linear_map_of_hasStrictFDerivAt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/LagrangeMultipliers.lean",
@@ -121480,6 +121507,7 @@
   "kind": "theorem",
   "line": 107,
   "labels": [
+   "cor:lagrange-multipliers-on-a-level-set",
    "thm:lagrange-multipliers"
   ],
   "sha256": null,
@@ -123230,21 +123258,7 @@
   "kind": "theorem",
   "line": 58,
   "labels": [
-   "prop:support-lines",
-   "thm:global-extrema-several-variables"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "IsMinOn.of_isLocalMin_of_convex_univ",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/Convex/Extrema.lean",
-  "kind": "theorem",
-  "line": 82,
-  "labels": [
-   "thm:global-extrema-several-variables"
+   "prop:support-lines"
   ],
   "sha256": null,
   "group": 2,
@@ -209863,7 +209877,8 @@
   "kind": "theorem",
   "line": 214,
   "labels": [
-   "prop:exponential-logarithm-powers"
+   "prop:exponential-logarithm-powers",
+   "prop:taylor-series-of-elementary-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -227981,7 +227996,8 @@
   "kind": "lemma",
   "line": 1105,
   "labels": [
-   "cor:convex-minimum"
+   "cor:convex-minimum",
+   "thm:global-extrema-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -233451,6 +233467,19 @@
   "line": 215,
   "labels": [
    "lem:unconditional-cauchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Summable.of_norm_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:weierstrass-test"
   ],
   "sha256": null,
   "group": 2,
@@ -247202,6 +247231,7 @@
   "kind": "theorem",
   "line": 564,
   "labels": [
+   "prop:cauchy-criterion-for-functions",
    "prop:uniform-convergence"
   ],
   "sha256": null,
@@ -260848,6 +260878,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "cauchy_map_of_uniformCauchySeqOn_fderiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:derivative-of-a-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "cauchy_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
@@ -263592,6 +263635,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuousWithinAt_of_locally_uniform_approx_of_continuousWithinAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformApproximation.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "thm:exchange-of-limits-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuous_apply",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -265207,6 +265263,19 @@
   "line": 145,
   "labels": [
    "def:derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "derivWithin_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/TsumUniformlyOn.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "cor:calculus-with-series-of-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -277726,6 +277795,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "iteratedDerivWithin_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/TsumUniformlyOn.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "cor:calculus-with-series-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "iteratedFDeriv",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/ContDiff/FTaylorSeries.lean",
@@ -277745,6 +277827,7 @@
   "kind": "theorem",
   "line": 189,
   "labels": [
+   "cor:calculus-with-series-of-functions",
    "prop:decay-of-fourier-coefficients"
   ],
   "sha256": null,
@@ -290010,6 +290093,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tsum_of_norm_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:weierstrass-test"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "two_mul_natCast_pentagonal",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean",
@@ -297581,7 +297677,8 @@
   "kind": "theorem",
   "line": 61,
   "labels": [
-   "ex:taylor"
+   "ex:taylor",
+   "prop:taylor-series-of-elementary-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -302493,6 +302590,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousOn.contDiffOn_one_Icc_of_integral_deriv_smul_add_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Distribution/DuBoisReymond.lean",
+  "kind": "theorem",
+  "line": 545,
+  "labels": [
+   "thm:euler-lagrange-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousOn.eVariationOn_eq_euclideanHausdorffMeasure_image",
   "source": "tauceti",
   "file": "TauCeti/Topology/EMetricSpace/CurveLength.lean",
@@ -302662,6 +302772,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Convex.hasFDerivWithinAt_of_tendstoLocallyUniformlyOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/UniformLimitsDeriv.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "thm:derivative-of-a-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Convex.isClosed_iff_forall_isClosed_inter_closedBall",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean",
@@ -302786,7 +302909,8 @@
   "kind": "theorem",
   "line": 74,
   "labels": [
-   "prop:convex-variational-inequality"
+   "prop:convex-variational-inequality",
+   "thm:global-extrema-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -309865,6 +309989,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "HasFPowerSeriesOnBall.iteratedDeriv_eq_tsum_descFactorial_mul_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Analytic/OfScalars.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:calculus-with-power-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "HasStrictFDerivAt.analyticAt_implicitFunctionOfProdDomain",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Analytic/Inverse.lean",
@@ -313719,32 +313856,6 @@
   "line": 341,
   "labels": [
    "prop:smooth-sections-frames"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "IsLocalMax.hasGradientAt_eq_zero",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/Calculus/Gradient/LocalExtr.lean",
-  "kind": "theorem",
-  "line": 36,
-  "labels": [
-   "prop:gradient-at-a-local-extremum"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "IsLocalMin.hasGradientAt_eq_zero",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/Calculus/Gradient/LocalExtr.lean",
-  "kind": "theorem",
-  "line": 30,
-  "labels": [
-   "prop:gradient-at-a-local-extremum"
   ],
   "sha256": null,
   "group": 2,
@@ -320197,6 +320308,45 @@
   "line": 46,
   "labels": [
    "thm:sylvester-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermitian.re_star_dotProduct_mulVec_eq_mul_iff_of_forall_ge",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "lem:quadratic-form-and-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermitian.re_star_dotProduct_mulVec_eq_mul_iff_of_forall_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "lem:quadratic-form-and-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermitian.re_star_dotProduct_mulVec_mem_Icc",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "lem:quadratic-form-and-eigenvalues"
   ],
   "sha256": null,
   "group": 2,
@@ -390493,6 +390643,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.deriv_deriv_comp_exp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Deriv/Second.lean",
+  "kind": "theorem",
+  "line": 361,
+  "labels": [
+   "prop:euler-differential-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.deriv_deriv_nonneg_of_isLocalMin",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
@@ -391760,6 +391923,19 @@
   "line": 507,
   "labels": [
    "prop:newtonian-potential-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eq_of_forall_norm_lt_hasSum_mul_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Analytic/OfScalars.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "thm:calculus-with-power-series"
   ],
   "sha256": null,
   "group": 2,
@@ -393041,6 +393217,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_eq_comp_add_of_isIntegralCurve_of_tendsto",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Heteroclinic.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:autonomous-equations-on-the-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_eq_hasDerivAt_of_hasDerivWithinAt_Icc",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Gluing.lean",
@@ -393581,6 +393770,19 @@
   "line": 366,
   "labels": [
    "thm:integral-curves-of-log-lipschitz-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isIntegralCurve_tendsto_of_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Heteroclinic.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:autonomous-equations-on-the-line"
   ],
   "sha256": null,
   "group": 2,
@@ -395167,6 +395369,7 @@
   "kind": "theorem",
   "line": 267,
   "labels": [
+   "thm:second-derivative-test-several-variables",
    "thm:second-order-necessary-condition"
   ],
   "sha256": null,
@@ -395180,6 +395383,7 @@
   "kind": "theorem",
   "line": 289,
   "labels": [
+   "thm:second-derivative-test-several-variables",
    "thm:second-order-necessary-condition"
   ],
   "sha256": null,
@@ -397531,6 +397735,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasDerivAt_lagrangianAction_of_contDiffAt_two",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/LagrangianAction.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "thm:euler-lagrange-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasDerivAt_logisticSolution",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Logistic.lean",
@@ -397623,6 +397840,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasDerivAt_tsum_div_mul_pow_succ",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Analytic/OfScalars.lean",
+  "kind": "theorem",
+  "line": 539,
+  "labels": [
+   "thm:calculus-with-power-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasDerivAt_unitDiscMoebiusFormula",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Moebius.lean",
@@ -397682,6 +397912,19 @@
   "line": 264,
   "labels": [
    "prop:area-preserving-maps-with-zero-flux"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasFPowerSeriesOnBall_tsum_div_mul_pow_succ",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Analytic/OfScalars.lean",
+  "kind": "theorem",
+  "line": 518,
+  "labels": [
+   "thm:calculus-with-power-series"
   ],
   "sha256": null,
   "group": 2,
@@ -403849,6 +404092,19 @@
   "line": 122,
   "labels": [
    "def:variational-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lagrangianVariation_const_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/Noether.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "thm:first-integrals-of-euler-lagrange"
   ],
   "sha256": null,
   "group": 2,
@@ -410587,6 +410843,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.propagator_smul_one_apply_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator/Liouville.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:linear-equation-of-first-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.propagator_sub_propagator_eq_integral",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/VariationOfConstants.lean",
@@ -412943,6 +413212,19 @@
   "labels": [
    "cor:clifford-algebra-hyperbolic-ring",
    "thm:clifford-algebra-hyperbolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sq_mul_deriv_deriv_comp_log",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Deriv/Second.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "prop:euler-differential-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -416106,6 +416388,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TendstoUniformlyOn.tendsto_setLIntegral_enorm_sub",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/Bochner/Convergence.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "thm:integral-of-a-uniform-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TensorPower.mem_symmetricTensors",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/TensorPower/Symmetric.lean",
@@ -418065,6 +418360,19 @@
   "line": 200,
   "labels": [
    "ex:schauder-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UniformCauchySeqOn.exists_tendstoUniformlyOn",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/UniformSpace/UniformConvergence/Complete.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:cauchy-criterion-for-functions"
   ],
   "sha256": null,
   "group": 2,

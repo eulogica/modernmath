@@ -196,29 +196,38 @@ thm:harmonic-series:
 
 def:convergence-of-sequences-and-series-of-functions:
   - decl: [TendstoUniformlyOn, TendstoUniformly, Metric.tendstoUniformlyOn_iff]
-    match: general
+    match: partial
     note: >-
-      Uniform convergence of maps into a uniform space, along any filter. The last declaration is the
-      form with ε for maps into a metric space. For a series one takes the partial sums, and pointwise
-      convergence is convergence at every point. Normal convergence has no name in Mathlib; it is the
-      hypothesis Summable of a family of bounds in the Weierstrass test.
+      Item (2), for maps into a uniform space and along any filter. The last declaration is the form with ε
+      for maps into a metric space. Pointwise convergence is convergence at every point, and for a series
+      one takes the partial sums. A name for normal convergence, item (4), was not found in Mathlib at this
+      commit; it is the hypothesis Summable on a family of bounds in the Weierstrass test.
     checked: 2027-01-02
 
 prop:cauchy-criterion-for-functions:
-  - decl: [UniformCauchySeqOn, TendstoUniformlyOn.uniformCauchySeqOn, UniformCauchySeqOn.tendstoUniformlyOn_of_tendsto]
+  - decl: [UniformCauchySeqOn, TendstoUniformlyOn.uniformCauchySeqOn, UniformCauchySeqOn.cauchy_map, UniformCauchySeqOn.tendstoUniformlyOn_of_tendsto]
     match: partial
     note: >-
-      A uniformly convergent sequence is a uniform Cauchy sequence, and a uniform Cauchy sequence that
-      converges pointwise converges uniformly. The pointwise limit, which exists because 𝕂 is complete,
-      is a hypothesis there. Item (2) was not found in Mathlib at this commit.
+      Item (1). A uniformly convergent sequence is a uniform Cauchy sequence. Conversely, the values of a
+      uniform Cauchy sequence at every point form a Cauchy sequence, which converges because 𝕂 is complete,
+      and a uniform Cauchy sequence that converges pointwise converges uniformly. Item (2) is item (1) for
+      the partial sums; it was not found as a statement in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [UniformCauchySeqOn.exists_tendstoUniformlyOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The converse in item (1) in one statement: a uniform Cauchy sequence of maps into a complete uniform
+      space converges uniformly to some map.
     checked: 2027-01-02
 
 thm:weierstrass-test:
-  - decl: [tendstoUniformly_tsum_nat, tendstoUniformly_tsum]
+  - decl: [tendstoUniformly_tsum_nat, tendstoUniformly_tsum, Summable.of_norm_bounded, tsum_of_norm_bounded]
     match: partial
     note: >-
-      The uniform convergence, for functions with values in a Banach space. The bound for the remainder
-      is not part of the statement.
+      The first two are the uniform convergence, for functions with values in a Banach space. By the third,
+      applied to the numbers |fₙ(x)|, the series converges absolutely. The last bounds a sum by the sum of the
+      bounds; for the remainder of the series it gives the inequality, which was not found in this form.
     checked: 2027-01-02
 
 thm:exchange-of-limits-of-functions:
@@ -228,11 +237,12 @@ thm:exchange-of-limits-of-functions:
       Item (1), for maps into a uniform space and arbitrary filters. The convergence of the sequence of
       the limits ℓₙ is a hypothesis there, and a conclusion here.
     checked: 2027-01-02
-  - decl: [TendstoUniformlyOn.continuousOn, TendstoUniformly.continuous]
+  - decl: [continuousWithinAt_of_locally_uniform_approx_of_continuousWithinAt, TendstoUniformlyOn.continuousOn, TendstoUniformly.continuous]
     match: partial
     note: >-
-      Item (2), for functions that are continuous on the whole set, on any topological space and with
-      values in any uniform space.
+      Item (2), on any topological space and with values in any uniform space. In the first, f is
+      approximated near the point, as closely as one likes, by functions that are continuous at the point.
+      The other two are for functions that are continuous on the whole set.
     checked: 2027-01-02
 
 thm:integral-of-a-uniform-limit:
@@ -240,37 +250,64 @@ thm:integral-of-a-uniform-limit:
     match: partial
     note: >-
       The limit of the integrals, for continuous functions with values in a Banach space. The integrable
-      case and the uniform convergence of the primitives were not found in this form.
+      case and the uniform convergence of the primitives were not found in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [TendstoUniformlyOn.tendsto_setLIntegral_enorm_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The integral of |fₙ - f| over a set of finite measure tends to 0, without any hypothesis on the
+      functions. If fₙ and f are integrable, this gives the limit of the integrals and the uniform
+      convergence of the primitives. That f is integrable, and the bound with b - a, are not part of it.
     checked: 2027-01-02
 
 thm:derivative-of-a-limit:
-  - decl: [hasDerivAt_of_tendstoUniformlyOn, hasDerivAt_of_tendstoLocallyUniformlyOn, uniformCauchySeqOn_ball_of_deriv]
+  - decl: [hasDerivAt_of_tendstoUniformlyOn, hasDerivAt_of_tendstoLocallyUniformlyOn, cauchy_map_of_uniformCauchySeqOn_fderiv, uniformCauchySeqOn_ball_of_deriv]
     match: partial
     note: >-
       For functions on an open set of ℝ or ℂ. The pointwise convergence of the functions is a hypothesis of
-      the first two. The third deduces from the convergence at one point that the functions form a uniform
-      Cauchy sequence on a ball. End points of the interval are not covered.
+      the first two. In the third the derivatives form a uniform Cauchy sequence on a connected open set,
+      and the convergence passes from one point to every other point. In the fourth the functions converge at
+      the centre of a ball, and they form a uniform Cauchy sequence on the ball.
+    checked: 2027-01-02
+  - decl: [Convex.hasFDerivWithinAt_of_tendstoLocallyUniformlyOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The derivative of the limit within a convex set that need not be open, so also at the end points of an
+      interval. The derivatives converge locally uniformly, and the pointwise convergence of the functions is a
+      hypothesis.
     checked: 2027-01-02
 
 cor:calculus-with-series-of-functions:
-  - decl: [continuousOn_tsum, intervalIntegral.hasSum_intervalIntegral_of_summable_norm, hasDerivAt_tsum_of_isPreconnected, contDiff_tsum]
+  - decl: [continuousOn_tsum, intervalIntegral.hasSum_intervalIntegral_of_summable_norm, hasDerivAt_tsum_of_isPreconnected, contDiff_tsum, iteratedFDeriv_tsum]
     match: partial
     note: >-
-      In order, the continuity and the integral in (1), item (2), and item (3) for functions on the whole
-      space. In all of them the hypothesis is normal convergence instead of uniform convergence.
+      In order, the continuity and the integral in (1), item (2) on a connected open set, and the two
+      statements of item (3). The second and the last two are for functions on the whole space. The
+      hypothesis is normal convergence, where items (1) and (2) have uniform convergence.
+    checked: 2027-01-02
+  - decl: [derivWithin_tsum, iteratedDerivWithin_tsum]
+    match: partial
+    note: >-
+      The derivatives in (2) and (3) on an open set of ℝ or ℂ. The series of the functions converges at every
+      point, and the sums of the derivatives over finite sets of indices converge locally uniformly. This is
+      the case if the series of the derivatives converges normally on bounded closed intervals.
     checked: 2027-01-02
 
 thm:interval-of-convergence:
-  - decl: [FormalMultilinearSeries.radius, FormalMultilinearSeries.summable_norm_mul_pow, FormalMultilinearSeries.radius_inv_eq_limsup, HasFPowerSeriesOnBall.tendstoUniformlyOn]
+  - decl: [FormalMultilinearSeries.radius, FormalMultilinearSeries.summable_norm_mul_pow, FormalMultilinearSeries.le_radius_of_tendsto, FormalMultilinearSeries.radius_inv_eq_limsup, HasFPowerSeriesOnBall.tendstoUniformlyOn]
     match: partial
     note: >-
-      For power series in a normed space. In order, the radius, the absolute convergence inside it, the
-      formula with the limit superior, and the uniform convergence on smaller balls.
+      For power series in a normed space. In order, the radius, the absolute convergence inside it, which
+      is also the normal convergence in (2), a bound for the divergence in (1), item (3), and the uniform
+      convergence on smaller balls. For the divergence: if the series converges at x, its terms tend to 0,
+      and then |x - x₀| ≤ R by the third declaration.
     checked: 2027-01-02
-  - decl: [FormalMultilinearSeries.ofScalars_radius_eq_inv_of_tendsto]
+  - decl: [FormalMultilinearSeries.ofScalars_radius_eq_inv_of_tendsto_ENNReal]
     match: partial
     note: >-
-      The radius from the limit of the quotients |aₙ₊₁|/|aₙ|, when this limit is a positive number.
+      Item (4): if |aₙ₊₁|/|aₙ| has a limit in [0, ∞], the radius is its inverse.
     checked: 2027-01-02
 
 thm:calculus-with-power-series:
@@ -279,7 +316,16 @@ thm:calculus-with-power-series:
     note: >-
       For power series in a normed space. In order, the series of the derivative, the coefficients as
       derivatives, the derivative of the sum of a series in one variable, and the uniqueness of the
-      coefficients. The integral of the sum was not found in this form.
+      coefficients. The integral of the sum was not found in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [HasFPowerSeriesOnBall.iteratedDeriv_eq_tsum_descFactorial_mul_pow, TauCeti.hasFPowerSeriesOnBall_tsum_div_mul_pow_succ, TauCeti.hasDerivAt_tsum_div_mul_pow_succ, TauCeti.eq_of_forall_norm_lt_hasSum_mul_pow]
+    source: tauceti
+    match: partial
+    note: >-
+      For the centre 0, with the coefficients and the variable in the same field. The first is the formula
+      for all derivatives in (1). The next two say that ∑ cₙ₊₁ zⁿ⁺¹/(n+1) has at least the radius of ∑ cₙ zⁿ,
+      and that its derivative at z ≠ 0 is (F(z) - c₀)/z, where F is the sum of ∑ cₙ zⁿ. For c₀ = 0 and
+      cₙ₊₁ = aₙ this is the formula in (2), by the fundamental theorem of calculus. The last is item (3).
     checked: 2027-01-02
 
 thm:abel-theorem-power-series:
@@ -291,15 +337,26 @@ thm:abel-theorem-power-series:
     checked: 2027-01-02
 
 prop:taylor-series-of-elementary-functions:
-  - decl: [NormedSpace.expSeries_div_hasSum_exp, Real.hasSum_sin, Real.hasSum_cos]
-    match: general
+  - decl: [NormedSpace.expSeries_div_hasSum_exp, Real.exp_eq_exp_ℝ, Real.hasSum_sin, Real.hasSum_cos]
+    match: partial
     note: >-
-      Item (1). The exponential series is stated for Banach algebras.
+      Item (1). The exponential series is stated for the exponential function of a complete normed division
+      ring over ℚ, such as ℝ or ℂ. The second declaration says that for ℝ this is the real exponential
+      function.
     checked: 2027-01-02
   - decl: [Real.hasSum_pow_div_log_of_abs_lt_one, Real.hasSum_arctan, Real.tendsto_sum_pi_div_four, Real.one_add_rpow_hasFPowerSeriesOnBall_zero]
     match: partial
     note: >-
       The series of log(1 - x) and arctan x for |x| < 1, the sum π/4, and the binomial series for |x| < 1.
+      Item (4) for x = 1 and x = -1 was not found in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [Complex.tendsto_sum_range_taylorSeries_neg_log]
+    source: tauceti
+    match: partial
+    note: >-
+      The series ∑ zⁿ/n converges to -log(1 - z) for all complex z with |z| ≤ 1 and z ≠ 1. For z = -x
+      this is item (2), also at x = 1. For z = ix the imaginary parts give item (3), also at x = 1 and
+      x = -1.
     checked: 2027-01-02
 
 ex:smooth-functions-that-are-not-analytic:

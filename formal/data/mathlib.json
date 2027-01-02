@@ -40916,14 +40916,6 @@
    "start": 78,
    "kind": "theorem"
   },
-  "Continuous.exists_forall_le": {
-   "file": "Mathlib/Topology/Order/Compact.lean",
-   "module": "Mathlib.Topology.Order.Compact",
-   "line": 313,
-   "end": 316,
-   "start": 311,
-   "kind": "theorem"
-  },
   "Continuous.exists_forall_le'": {
    "file": "Mathlib/Topology/Order/Compact.lean",
    "module": "Mathlib.Topology.Order.Compact",
@@ -44373,6 +44365,14 @@
    "line": 511,
    "end": 513,
    "start": 510,
+   "kind": "theorem"
+  },
+  "ContinuousOn.exists_isMinOn'": {
+   "file": "Mathlib/Topology/Order/Compact.lean",
+   "module": "Mathlib.Topology.Order.Compact",
+   "line": 279,
+   "end": 288,
+   "start": 277,
    "kind": "theorem"
   },
   "ContinuousOn.image_Icc": {
@@ -59108,12 +59108,20 @@
    "start": 112,
    "kind": "theorem"
   },
-  "FormalMultilinearSeries.ofScalars_radius_eq_inv_of_tendsto": {
+  "FormalMultilinearSeries.le_radius_of_tendsto": {
+   "file": "Mathlib/Analysis/Analytic/ConvergenceRadius.lean",
+   "module": "Mathlib.Analysis.Analytic.ConvergenceRadius",
+   "line": 237,
+   "end": 239,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "FormalMultilinearSeries.ofScalars_radius_eq_inv_of_tendsto_ENNReal": {
    "file": "Mathlib/Analysis/Analytic/OfScalars.lean",
    "module": "Mathlib.Analysis.Analytic.OfScalars",
-   "line": 225,
-   "end": 235,
-   "start": 223,
+   "line": 295,
+   "end": 327,
+   "start": 293,
    "kind": "theorem"
   },
   "FormalMultilinearSeries.radius": {
@@ -74487,6 +74495,14 @@
    "start": 196,
    "kind": "theorem"
   },
+  "IsLocalExtr.hasLineDerivAt_eq_zero": {
+   "file": "Mathlib/Analysis/Calculus/LocalExtr/LineDeriv.lean",
+   "module": "Mathlib.Analysis.Calculus.LocalExtr.LineDeriv",
+   "line": 100,
+   "end": 102,
+   "start": 100,
+   "kind": "theorem"
+  },
   "IsLocalExtrOn.exists_linear_map_of_hasStrictFDerivAt": {
    "file": "Mathlib/Analysis/Calculus/LagrangeMultipliers.lean",
    "module": "Mathlib.Analysis.Calculus.LagrangeMultipliers",
@@ -75577,14 +75593,6 @@
    "line": 58,
    "end": 74,
    "start": 56,
-   "kind": "theorem"
-  },
-  "IsMinOn.of_isLocalMin_of_convex_univ": {
-   "file": "Mathlib/Analysis/Convex/Extrema.lean",
-   "module": "Mathlib.Analysis.Convex.Extrema",
-   "line": 82,
-   "end": 85,
-   "start": 81,
    "kind": "theorem"
   },
   "IsModularLattice": {
@@ -143862,6 +143870,14 @@
    "start": 215,
    "kind": "theorem"
   },
+  "Summable.of_norm_bounded": {
+   "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
+   "module": "Mathlib.Analysis.Normed.Group.InfiniteSum",
+   "line": 111,
+   "end": 114,
+   "start": 109,
+   "kind": "theorem"
+  },
   "Sylow": {
    "file": "Mathlib/GroupTheory/Sylow.lean",
    "module": "Mathlib.GroupTheory.Sylow",
@@ -160786,6 +160802,14 @@
    "start": 103,
    "kind": "lemma"
   },
+  "cauchy_map_of_uniformCauchySeqOn_fderiv": {
+   "file": "Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean",
+   "module": "Mathlib.Analysis.Calculus.UniformLimitsDeriv",
+   "line": 229,
+   "end": 254,
+   "start": 226,
+   "kind": "theorem"
+  },
   "cauchy_nhds": {
    "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
    "module": "Mathlib.Topology.UniformSpace.Cauchy",
@@ -162486,6 +162510,14 @@
    "start": 341,
    "kind": "theorem"
   },
+  "continuousWithinAt_of_locally_uniform_approx_of_continuousWithinAt": {
+   "file": "Mathlib/Topology/UniformSpace/UniformApproximation.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformApproximation",
+   "line": 41,
+   "end": 55,
+   "start": 39,
+   "kind": "theorem"
+  },
   "continuous_apply": {
    "file": "Mathlib/Topology/Constructions.lean",
    "module": "Mathlib.Topology.Constructions",
@@ -163498,6 +163530,14 @@
    "end": 146,
    "start": 140,
    "kind": "def"
+  },
+  "derivWithin_tsum": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/TsumUniformlyOn.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.TsumUniformlyOn",
+   "line": 75,
+   "end": 89,
+   "start": 73,
+   "kind": "theorem"
   },
   "derivedSet": {
    "file": "Mathlib/Topology/DerivedSet.lean",
@@ -171360,6 +171400,14 @@
    "start": 184,
    "kind": "theorem"
   },
+  "iteratedDerivWithin_tsum": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/TsumUniformlyOn.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.TsumUniformlyOn",
+   "line": 96,
+   "end": 116,
+   "start": 91,
+   "kind": "theorem"
+  },
   "iteratedFDeriv": {
    "file": "Mathlib/Analysis/Calculus/ContDiff/FTaylorSeries.lean",
    "module": "Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries",
@@ -179034,6 +179082,14 @@
    "line": 511,
    "end": 512,
    "start": 511,
+   "kind": "theorem"
+  },
+  "tsum_of_norm_bounded": {
+   "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
+   "module": "Mathlib.Analysis.Normed.Group.InfiniteSum",
+   "line": 146,
+   "end": 151,
+   "start": 143,
    "kind": "theorem"
   },
   "two_mul_natCast_pentagonal": {

@@ -2050,17 +2050,13 @@ thm:stokes-theorem-for-surfaces:
 # 24-extrema-of-functions-of-several-variables
 
 prop:gradient-at-a-local-extremum:
-  - decl: [IsLocalExtr.fderiv_eq_zero, IsLocalExtr.hasFDerivAt_eq_zero]
-    match: partial
+  - decl: [IsLocalExtr.hasLineDerivAt_eq_zero, IsLocalExtr.hasFDerivAt_eq_zero, IsLocalExtr.fderiv_eq_zero]
+    match: general
     note: >-
-      The derivative vanishes at a local extremum, for functions on a real normed space. For a single
-      partial derivative one applies IsLocalExtr.deriv_eq_zero to a function of one variable.
-    checked: 2027-01-02
-  - decl: [IsLocalMin.hasGradientAt_eq_zero, IsLocalMax.hasGradientAt_eq_zero]
-    source: tauceti
-    match: partial
-    note: >-
-      The same with the gradient, on a real Hilbert space.
+      By the first, the derivative along any line through a local extremum is 0, for functions on a real
+      topological vector space. For the direction of the i-th unit vector this is the partial derivative. By
+      the other two, the derivative is 0, for functions on a real normed space. The gradient is the vector
+      that represents the derivative.
     checked: 2027-01-02
 
 thm:taylor-formula-of-order-two:
@@ -2082,16 +2078,31 @@ lem:quadratic-form-and-eigenvalues:
   - decl: [Matrix.IsHermitian.posDef_iff_eigenvalues_pos, Matrix.IsHermitian.posSemidef_iff_eigenvalues_nonneg]
     match: partial
     note: >-
-      The criteria for positive definite and for positive semidefinite matrices, real or complex.
+      The criteria for positive definite and for positive semidefinite matrices, real or complex. Negative
+      definite matrices are the case of -A. Indefinite matrices were not found in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [Matrix.IsHermitian.re_star_dotProduct_mulVec_mem_Icc, Matrix.IsHermitian.re_star_dotProduct_mulVec_eq_mul_iff_of_forall_le, Matrix.IsHermitian.re_star_dotProduct_mulVec_eq_mul_iff_of_forall_ge]
+    source: tauceti
+    match: partial
+    note: >-
+      The two inequalities, for real symmetric and complex Hermitian matrices, with the eigenvalues in
+      decreasing order. By the other two declarations equality holds exactly for the vectors with Ah = Λh or
+      Ah = λh.
     checked: 2027-01-02
 
 thm:second-order-necessary-condition:
+  - decl: [IsLocalExtr.fderiv_eq_zero]
+    match: partial
+    note: >-
+      The first derivative is zero, for functions on a real normed space. Together with the declarations of
+      Tau Ceti below this is the whole theorem.
+    checked: 2027-01-02
   - decl: [TauCeti.fderiv_fderiv_self_nonneg_of_isLocalMin, TauCeti.fderiv_fderiv_self_nonpos_of_isLocalMax]
     source: tauceti
-    match: general
+    match: partial
     note: >-
-      For functions on a real normed space that are differentiable near the point. The vanishing of the
-      first derivative is IsLocalExtr.fderiv_eq_zero in Mathlib.
+      The sign of the second derivative, for functions on a real normed space that are differentiable near
+      the point. Together with the declaration of Mathlib above this is the whole theorem.
     checked: 2027-01-02
 
 thm:second-derivative-test-several-variables:
@@ -2100,7 +2111,7 @@ thm:second-derivative-test-several-variables:
     match: partial
     note: >-
       The strict local minimum in item (1), for functions of class C² on a real normed space of finite
-      dimension.
+      dimension. Item (2) is this statement for -f.
     checked: 2027-01-02
   - decl: [TauCeti.exists_quadratic_growth_of_fderiv_fderiv_pos]
     source: tauceti
@@ -2109,19 +2120,42 @@ thm:second-derivative-test-several-variables:
       The quadratic lower bound in item (1) with some positive constant, for functions of class C², when
       the set s is the whole space and L = f.
     checked: 2027-01-02
-
-thm:global-extrema-several-variables:
-  - decl: [IsCompact.exists_isMinOn, Continuous.exists_forall_le, Continuous.exists_forall_le']
+  - decl: [TauCeti.fderiv_fderiv_self_nonneg_of_isLocalMin, TauCeti.fderiv_fderiv_self_nonpos_of_isLocalMax]
+    source: tauceti
     match: partial
     note: >-
-      Item (1) for compact sets, and for continuous functions on the whole space that tend to infinity.
-      The last declaration asks only that f(x) ≥ f(x₀) outside some compact set.
+      Item (3): if the second derivative takes a negative value, the point is not a local minimum, and if it
+      takes a positive value, it is not a local maximum. A critical point without a local extremum is a saddle
+      point.
     checked: 2027-01-02
-  - decl: [IsMinOn.of_isLocalMin_of_convex_univ, IsMinOn.of_isLocalMinOn_of_convexOn]
-    match: related
+
+thm:global-extrema-several-variables:
+  - decl: [ContinuousOn.exists_isMinOn', IsCompact.exists_isMinOn, IsLocalExtr.fderiv_eq_zero, StrictConvexOn.eq_of_isMinOn]
+    match: partial
     note: >-
-      A local minimum of a convex function is a global one. Item (3) assumes only that the derivative
-      vanishes.
+      The first is item (1): f is continuous on a closed set, and f(x) ≥ f(x₀) for the points x of the set
+      outside some compact set. The second is the case of a compact set. The third is item (2), because a
+      greatest or least value at an interior point is a local extremum. By the last, a strictly convex function
+      takes its least value at most once. Together with the declaration of Tau Ceti below this is the whole
+      theorem.
+    checked: 2027-01-02
+  - decl: [ConvexOn.isMinOn_of_hasFDerivWithinAt_of_forall_apply_sub_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement in item (3), for a convex function on a convex set of a real normed space: if the
+      derivative f' at u satisfies f'(v - u) ≥ 0 for all v in the set, for example if f' = 0, then f takes its
+      least value on the set at u.
+    checked: 2027-01-02
+
+cor:lagrange-multipliers-on-a-level-set:
+  - decl: [IsLocalExtrOn.exists_multipliers_of_hasStrictFDerivAt]
+    match: general
+    note: >-
+      For functions on a complete real normed space that are strictly differentiable at the point, as
+      functions of class C¹ are. There are numbers Λ₁, …, Λₘ and Λ₀, not all 0, with
+      ∑ Λⱼ ∇gⱼ(a) + Λ₀ ∇f(a) = 0. Since the gradients of the gⱼ are linearly independent, Λ₀ ≠ 0, and
+      λⱼ = -Λⱼ/Λ₀ are the multipliers. They are unique, again by the linear independence.
     checked: 2027-01-02
 
 thm:second-order-conditions-on-a-level-set:

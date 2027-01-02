@@ -429,8 +429,9 @@ The second derivative test, Example~\ref{ex:degenerate-critical-points}(2), and 
 
 % formalisation-note
 
-In Mathlib, the vanishing of the derivative at a local extremum is in \nolinkurl{Mathlib/Analysis/Calculus/LocalExtr/Basic.lean} and the multipliers are in \nolinkurl{Mathlib/Analysis/Calculus/LagrangeMultipliers.lean} (both by Yury Kudryashov). Taylor's
+In Mathlib, the vanishing of the derivative at a local extremum is in \nolinkurl{Mathlib/Analysis/Calculus/LocalExtr/Basic.lean}, for partial derivatives in \nolinkurl{LineDeriv.lean} of the same directory, and the multipliers are in \nolinkurl{Mathlib/Analysis/Calculus/LagrangeMultipliers.lean} (all by Yury Kudryashov). Taylor's
 formula with the integral remainder is in \nolinkurl{Mathlib/Analysis/Calculus/TaylorIntegral.lean} (by Moritz Doll), and the least value of a continuous function that tends to infinity in \nolinkurl{Mathlib/Topology/Order/Compact.lean} (by Patrick
 Massot and Yury Kudryashov). The second derivative test in Mathlib is for functions of one variable; for several variables it was not found there at this commit. Tau Ceti has the necessary and the sufficient condition of the second order on normed spaces in
 \nolinkurl{TauCeti/Analysis/Calculus/DerivativeTest.lean}, Peano's remainder in \nolinkurl{TauCeti/Analysis/Calculus/SecondOrderExpansion.lean}, and the sufficient condition on a set in
-\nolinkurl{TauCeti/Analysis/Calculus/LocalExtr/QuadraticGrowth.lean} (all by the Tau Ceti contributors). The criterion with the bordered Hessian matrix was not found in Mathlib or Tau Ceti at these commits.
+\nolinkurl{TauCeti/Analysis/Calculus/LocalExtr/QuadraticGrowth.lean}. The bounds for a quadratic form by the eigenvalues are in \nolinkurl{TauCeti/Analysis/Matrix/Eigenvalues/Basic.lean}, and the least value of a convex function at a critical point in
+\nolinkurl{TauCeti/Analysis/Variational/FirstVariation.lean} (all by the Tau Ceti contributors). The criterion with the bordered Hessian matrix was not found in Mathlib or Tau Ceti at these commits.
