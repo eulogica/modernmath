@@ -377,20 +377,85 @@ with constant one, $(\mathbb{R}^n,M)$ is $q$-concave with constant $C_{p,q}$.
 :::
 
 :::{prf:proof}
-Suppose that there is no such constant. Then for every $k$ there are $n_k$ and a lattice norm $M_k$ on $\mathbb{R}^{n_k}$ with a
-lower $p$-estimate with constant one whose $q$-concavity constant exceeds $k$. Let $X$ be the
-$\ell^p$-sum of the Banach lattices $(\mathbb{R}^{n_k},M_k)$, with the coordinatewise order. If
-$u^{(1)},\dots,u^{(m)}\in X$ are pairwise disjoint, so are their components $u^{(j)}_k$, and
+Let $r=p/(p-1)$ and $s=q/(q-1)$ be the conjugate exponents, so that $1<s<r<\infty$. We show that
 
 $$
- \Bigl\|\sum_ju^{(j)}\Bigr\|^p=\sum_kM_k\Bigl(\sum_ju^{(j)}_k\Bigr)^p
- \geq\sum_k\sum_jM_k(u^{(j)}_k)^p=\sum_j\|u^{(j)}\|^p.
+ C_{p,q}=\frac e{e-1}\Bigl(q+\Bigl(\frac{q(p-1)}{q-p}\Bigr)^{(p-1)/p}\Bigr)
 $$
 
-So $X$ has a lower $p$-estimate, and therefore it is $q$-concave with some constant $C$; this
-implication, which holds in every Banach lattice, is given here without proof. Each $(\mathbb{R}^{n_k},M_k)$ is a sublattice of
-$X$ on which the norm of $X$ is $M_k$, so its $q$-concavity constant is at most $C$, which fails
-for $k>C$.
+is such a constant. Let $M$ be a norm on $\mathbb{R}^n$ as in the statement. Powers, maxima, and absolute values of vectors are
+taken coordinatewise, $x1_A$ has the coordinates of $x$ in $A$ and is $0$ elsewhere, $\langle x,y\rangle=\sum_ix_iy_i$, and
+$M^*(y)=\max\{\langle x,y\rangle:M(x)\leq1\}$ is the dual norm.
+
+*The dual norm.* Since $M(|x|)=M(x)$, we have $M^*(y)=\max\{\langle|x|,|y|\rangle:M(x)\leq1\}$, so $M^*$ is a lattice norm
+as well. For every $x$ there is $y\geq0$ with $M^*(y)=1$ and $\langle|x|,y\rangle=M(x)$. This is clear for $x=0$. If $x\neq0$, then by
+{prf:ref}`cor-norming-functionals` some $y'$ has $M^*(y')=1$ and $\langle x,y'\rangle=M(x)$, and for $y=|y'|$ we get
+$M(x)\leq\langle|x|,y\rangle\leq M(x)M^*(y)=M(x)$. Moreover, if $g_1,\dots,g_m\geq0$, then
+
+$$
+ M^*\bigl(\max_jg_j\bigr)^r\leq\sum_jM^*(g_j)^r.
+$$
+
+To see this, divide $\{1,\dots,n\}$ into disjoint sets $A_1,\dots,A_m$ with $\max_jg_j=\sum_jg_j1_{A_j}$, and let $x\geq0$ with
+$M(x)\leq1$. By Hölder's inequality ({prf:ref}`thm-hoelder-sums`) and the lower $p$-estimate,
+
+$$
+\begin{aligned}
+ \Bigl\langle x,\max_jg_j\Bigr\rangle&=\sum_j\langle x1_{A_j},g_j\rangle\leq\sum_jM(x1_{A_j})M^*(g_j)\\
+ &\leq\Bigl(\sum_jM(x1_{A_j})^p\Bigr)^{1/p}\Bigl(\sum_jM^*(g_j)^r\Bigr)^{1/r}\leq\Bigl(\sum_jM^*(g_j)^r\Bigr)^{1/r}.
+\end{aligned}
+$$
+
+*Convexity of the dual norm.* We claim that
+
+$$
+ M^*\Bigl(\Bigl(\sum_jf_j^s\Bigr)^{1/s}\Bigr)\leq C_{p,q}\Bigl(\sum_jM^*(f_j)^s\Bigr)^{1/s}
+$$
+
+for all $f_1,\dots,f_m\geq0$ in $\mathbb{R}^n$. Let $\mathbb{E}$ be the integral over the cube $(0,1)^m$ with Lebesgue measure, and
+$\varphi_j(\omega)=\omega_j^{-1/s}$ for $\omega\in(0,1)^m$. These functions are independent, they are integrable because $s>1$, and
+$\varphi_j>t$ on a set of measure $t^{-s}$, for every $t\geq1$. If $a_1,\dots,a_m\geq0$ and $\sum_ja_j^s=1$, then the set where $\max_ja_j\varphi_j>1$ has measure
+$1-\prod_j(1-a_j^s)\geq1-e^{-1}$, because $1-t\leq e^{-t}$. Hence
+$(\sum_ja_j^s)^{1/s}\leq\frac e{e-1}\mathbb{E}\max_ja_j\varphi_j$, and this holds for all $a_j\geq0$ by homogeneity. We apply it in
+every coordinate. With $h=\max_j\varphi_jf_j$ we get $(\sum_jf_j^s)^{1/s}\leq\frac e{e-1}\mathbb{E}h$. Since
+$\langle x,\mathbb{E}h\rangle=\mathbb{E}\langle x,h\rangle\leq\mathbb{E}M^*(h)$ when $M(x)\leq1$, the left-hand side of the claim is at most
+$\frac e{e-1}\mathbb{E}M^*(h)$.
+
+The claim is clear if all $f_j$ are $0$. Otherwise we may assume, by homogeneity, that the numbers $b_j=M^*(f_j)$ satisfy $\sum_jb_j^s=1$;
+so $b_j\leq1$. Let $\varphi_j'=\varphi_j$ where
+$\varphi_jb_j\leq1$ and $\varphi_j'=0$ elsewhere, and $\varphi_j''=\varphi_j-\varphi_j'$. Then
+$h\leq\max_j\varphi_j'f_j+\sum_j\varphi_j''f_j$. If $b_j>0$, then
+
+$$
+\begin{aligned}
+ b_j^r\,\mathbb{E}(\varphi_j')^r&=b_j^r\int_1^{1/b_j}st^{r-s-1}\,dt\leq\frac s{r-s}b_j^s,\\
+ b_j\,\mathbb{E}\varphi_j''&=b_j\int_{1/b_j}^\infty st^{-s}\,dt=\frac s{s-1}b_j^s,
+\end{aligned}
+$$
+
+and if $b_j=0$, then $f_j=0$. So the inequality for maxima and the triangle inequality give
+
+$$
+\begin{aligned}
+ \mathbb{E}M^*(h)&\leq\Bigl(\mathbb{E}M^*\bigl(\max_j\varphi_j'f_j\bigr)^r\Bigr)^{1/r}+\sum_jb_j\,\mathbb{E}\varphi_j''\\
+ &\leq\Bigl(\sum_jb_j^r\,\mathbb{E}(\varphi_j')^r\Bigr)^{1/r}+\frac s{s-1}\leq\Bigl(\frac s{r-s}\Bigr)^{1/r}+\frac s{s-1}.
+\end{aligned}
+$$
+
+Here $s/(s-1)=q$, $s/(r-s)=q(p-1)/(q-p)$, and $1/r=(p-1)/p$, which proves the claim.
+
+*Duality.* Let $x_1,\dots,x_m\in\mathbb{R}^n$, not all $0$. Choose $c_j\geq0$ with $\sum_jc_j^s=1$ and
+$\sum_jc_jM(x_j)=(\sum_jM(x_j)^q)^{1/q}$, and $y_j\geq0$ with $M^*(y_j)=1$ and $\langle|x_j|,y_j\rangle=M(x_j)$. Hölder's inequality in
+every coordinate and the claim for $f_j=c_jy_j$ give
+
+$$
+\begin{aligned}
+ \Bigl(\sum_jM(x_j)^q\Bigr)^{1/q}&=\sum_j\langle|x_j|,c_jy_j\rangle\\
+ &\leq\Bigl\langle\Bigl(\sum_j|x_j|^q\Bigr)^{1/q},\Bigl(\sum_j(c_jy_j)^s\Bigr)^{1/s}\Bigr\rangle\\
+ &\leq M\Bigl(\Bigl(\sum_j|x_j|^q\Bigr)^{1/q}\Bigr)\,C_{p,q}\Bigl(\sum_jc_j^s\Bigr)^{1/s}\\
+ &=C_{p,q}M\Bigl(\Bigl(\sum_j|x_j|^q\Bigr)^{1/q}\Bigr).
+\end{aligned}
+$$
 :::
 
 :::{prf:lemma} Renorming with constants one
@@ -863,8 +928,104 @@ $\|C'\|_s\leq\gamma_s\|C\|_s$.
 :::
 
 :::{prf:proof}
-It is given here without proof, also for nonnegative
-$\lambda_i$ and $\mu_j$.
+All matrices are complex and square, $N$ is their size, and $s'=s/(s-1)$. The constants below do not depend on $N$. By
+{prf:ref}`prop-symmetric-ideal-norm`(1), $\|\cdot\|_s$ is a norm for $1\leq s<\infty$.
+
+*Products.* For all $N\times N$ matrices $A$ and $B$ and every $m$,
+
+$$
+ |\operatorname{Tr}(AB)|\leq\sum_is_i(A)s_i(B),\qquad\sum_{i\leq m}s_i(AB)\leq\sum_{i\leq m}s_i(A)s_i(B).
+$$
+
+Let $A=V|A|$ be the polar decomposition ({prf:ref}`thm-polar-decomposition`), let $P_k$ be the projection onto the span of the first
+$k$ vectors of an orthonormal basis of eigenvectors of $|A|$ for the eigenvalues $s_1(A)\geq\dots\geq s_N(A)$, and let $s_{N+1}(A)=0$.
+Then $A=\sum_k(s_k(A)-s_{k+1}(A))A_k$, where $A_k=VP_k$ has norm at most $1$ and rank at most $k$. Write
+$B=\sum_l(s_l(B)-s_{l+1}(B))B_l$ in the same way. Then $A_kB_l$ has norm at most $1$ and rank at most $\min\{k,l\}$, so
+$|\operatorname{Tr}(A_kB_l)|\leq\min\{k,l\}$ by {prf:ref}`lem-singular-value-inequalities`(4). As $\min\{k,l\}$ is the number of $i$
+with $i\leq k$ and $i\leq l$, summation over $k$ and $l$ gives the first inequality. For the second one, let $AB=W|AB|$ be the polar
+decomposition, and $P$ the projection onto the span of $m$ orthonormal eigenvectors of $|AB|$ for its $m$ largest eigenvalues. Then
+$\sum_{i\leq m}s_i(AB)=\operatorname{Tr}(PW^*AB)$, the matrix $PW^*A$ has rank at most $m$, and $s_i(PW^*A)\leq s_i(A)$ by
+{prf:ref}`lem-singular-value-inequalities`(1). So the second inequality follows from the first.
+
+By {prf:ref}`lem-weak-majorisation`(1), for the norm of $\ell^s$, and the Cauchy–Schwarz inequality, the second inequality gives
+$\|AB\|_s\leq\|A\|_{2s}\|B\|_{2s}$ for $1\leq s<\infty$. If $1<s<\infty$, then
+
+$$
+ \|A\|_s=\max\{|\operatorname{Tr}(AB)|:\|B\|_{s'}\leq1\}.
+$$
+
+Indeed the right-hand side is at most $\|A\|_s$ by the first inequality and Hölder's inequality ({prf:ref}`thm-hoelder-sums`). For
+$A\neq0$ let $B=|A|^{s-1}V^*$. Then $\operatorname{Tr}(AB)=\operatorname{Tr}(V|A|^sV^*)=\|A\|_s^s$, and
+$s_i(B)=s_i(B^*)=s_i(A)^{s-1}$, so $\|B\|_{s'}=\|A\|_s^{s-1}$.
+
+*Triangular truncation.* For $k,l\in\{1,\dots,N\}$ let $\sigma_{kl}$ be $1$ if $k<l$, $-1$ if $k>l$, and $0$ if $k=l$. For
+$X=(x_{kl})$ let $S(X)$ be the matrix with the entries $\sigma_{kl}x_{kl}$, and $\delta(X)$ the diagonal matrix with the diagonal of $X$.
+We show that for every $1<s<\infty$ there is a constant $\beta_s$ with $\|S(X)\|_s\leq\beta_s\|X\|_s$ for all $N$ and $X$. The sum
+of the squares of the moduli of the entries of a matrix is the square of its Hilbert–Schmidt norm
+({prf:ref}`def-symmetric-operator-ideal`), so $\beta_2=1$ is such a constant.
+
+If $k$, $l$, and $r$ are not all equal, then $\sigma_{kl}(\sigma_{kr}+\sigma_{rl})-\sigma_{kr}\sigma_{rl}=1$. To check this, let first
+$k\neq l$. If $r$ lies strictly between $k$ and $l$, then $\sigma_{kr}=\sigma_{rl}=\sigma_{kl}$; if $r=k$ or $r=l$, then one of
+$\sigma_{kr}$ and $\sigma_{rl}$ is $0$ and the other is $\sigma_{kl}$; in the other cases $\sigma_{kr}=-\sigma_{rl}\neq0$. If $k=l\neq r$,
+then $\sigma_{kl}=0$ and $\sigma_{kr}\sigma_{rl}=-1$. For $k=l=r$ the left-hand side is $0$. Therefore
+
+$$
+ S(X)S(Y)=S\bigl(S(X)Y+XS(Y)\bigr)-XY+\delta(X)\delta(Y)
+$$
+
+for all $X$ and $Y$. For $Y=X^*$ we have $S(X^*)=-S(X)^*$, and so
+
+$$
+ S(X)S(X)^*=XX^*-\delta(X)\delta(X)^*-S\bigl(S(X)X^*-XS(X)^*\bigr).
+$$
+
+Let $\beta_s$ be a constant as above for an exponent $s$, and put $t=\|S(X)\|_{2s}$ and $u=\|X\|_{2s}$. For every matrix $Z$ we have
+$\|ZZ^*\|_s=\|Z\|_{2s}^2$, since $s_i(ZZ^*)=s_i(Z^*)^2=s_i(Z)^2$. By {prf:ref}`lem-singular-value-inequalities`(5) and
+{prf:ref}`lem-weak-majorisation`(1), $\|\delta(X)\|_{2s}\leq u$. So the identity and the inequality for products give
+$t^2\leq2u^2+2\beta_stu$, that is, $t\leq(\beta_s+(\beta_s^2+2)^{1/2})u$. Starting from $s=2$ we obtain such constants for all
+exponents $2^j$ with $j\geq1$.
+
+Since $\operatorname{Tr}(S(X)Y)=-\operatorname{Tr}(XS(Y))$, the formula for $\|A\|_s$ shows that a constant for $s'$ is also one for $s$.
+Now let $2\leq s<\infty$. Choose a power $b\geq4$ of $2$ with $b>s$, and let $a=b'$, so that $1<a<2$. The space $\ell^s$ is
+$2$-convex with constant one, by the triangle inequality in $\ell^{s/2}$, and it has a lower $s$-estimate with constant one. So
+{prf:ref}`lem-ideal-interpolation` below, whose proof does not use the present lemma, applies to $E=\ell^s$, $p=s$, and $T=S$, and gives
+a constant $\beta_s$. By duality we obtain one for the exponents between $1$ and $2$ as well.
+
+*The multiplier.* Let $N=2n$, and let $d_1\geq\dots\geq d_N$ be the numbers $\lambda_1,\dots,\lambda_n,\mu_1,\dots,\mu_n$ in
+decreasing order, with $\lambda_i=d_{\rho(i)}$ and $\mu_j=d_{\tau(j)}$, where the $\rho(i)$ and $\tau(j)$ are $2n$ different indices. Let
+$X=(x_{kl})$ be the $N\times N$ matrix with $x_{\rho(i)\tau(j)}=C_{ij}$ and all other entries $0$. Its non-zero singular values are those of
+$C$, and the non-zero singular values of the matrix $X'$ with the entries $\frac{d_k-d_l}{d_k+d_l}x_{kl}$ are those of $C'$. Put
+
+$$
+ g_{kl}=\frac{2\min\{d_k,d_l\}}{d_k+d_l}=2\int_0^\infty\!\!\int_0^\infty1_{\{x<d_k\}}1_{\{x<d_l\}}e^{-d_kt}e^{-d_lt}\,dx\,dt,
+$$
+
+and let $G(X)$ be the matrix with the entries $g_{kl}x_{kl}$. Since $\frac{d_k-d_l}{d_k+d_l}=\sigma_{kl}(1-g_{kl})$ for all $k$ and $l$, we have
+$X'=S(X-G(X))$. We show that $\|G(X)\|_s\leq\|X\|_s$ for every $N\times N$ matrix $X$; then $\|C'\|_s=\|X'\|_s\leq2\beta_s\|X\|_s=2\beta_s\|C\|_s$,
+and $\gamma_s=2\beta_s$ has the required property.
+
+The integral shows that $(g_{kl})$ is a positive semidefinite real matrix, and $g_{kk}=1$. Let $(h_{kl})$ be its positive square root
+({prf:ref}`cor-square-root`), which is real and symmetric, and $E_r$ the diagonal matrix with the diagonal $(h_{rk})_k$. Then
+$G(X)=\sum_rE_rXE_r$ and $\sum_rE_r^2=1$. For vectors $\xi$ and $\eta$, the Cauchy–Schwarz inequality gives
+
+$$
+ |\langle G(X)\xi,\eta\rangle|\leq\|X\|\sum_r\|E_r\xi\|\|E_r\eta\|\leq\|X\|\|\xi\|\|\eta\|,
+$$
+
+so $\|G(X)\|\leq\|X\|$. Let $X=\sum_is_i(X)\langle\cdot,v_i\rangle u_i$ be a singular value decomposition, with orthonormal families
+$(u_i)$ and $(v_i)$. The matrix $\langle\cdot,v_i\rangle u_i$ is mapped by $G$ to $\sum_r\langle\cdot,E_rv_i\rangle E_ru_i$, whose norm
+$\|\cdot\|_1$ is at most $\sum_r\|E_rv_i\|\|E_ru_i\|\leq1$. So $\|G(X)\|_1\leq\|X\|_1$. Now let $m\leq N$. Let $X_0$ be the sum of the matrices
+$(s_i(X)-s_m(X))\langle\cdot,v_i\rangle u_i$ with $i\leq m$, and $X_1=X-X_0$, so that $\|X_1\|=s_m(X)$. By
+{prf:ref}`lem-singular-value-inequalities`(3),
+
+$$
+\begin{aligned}
+ \sum_{i\leq m}s_i(G(X))&\leq\|G(X_0)\|_1+m\|G(X_1)\|\\
+ &\leq\sum_{i\leq m}(s_i(X)-s_m(X))+ms_m(X)=\sum_{i\leq m}s_i(X).
+\end{aligned}
+$$
+
+By {prf:ref}`lem-weak-majorisation`(1), $\|G(X)\|_s\leq\|X\|_s$.
 :::
 
 :::{prf:lemma} Interpolation
@@ -1104,13 +1265,19 @@ and Johnson {cite:p}`FigielJohnson1974`. That a lower $p$-estimate implies $q$-c
 $q>p$ is due to Maurey {cite:p}`Maurey1974` and to Maurey and Pisier {cite:p}`MaureyPisier1976`.
 These credits are from the book of Lindenstrauss and Tzafriri
 {cite:p}`LindenstraussTzafriri1979`, which the page follows for lattices and for the moduli.
+The proof of {prf:ref}`lem-uniform-concavity` uses the random variables of the proof in that book
+(Lemma 1.f.8 and proof of Theorem 1.f.7, pp. 86–88 of {cite}`LindenstraussTzafriri1979`), and gives a
+value of the constant.
 The first two steps in the proof of {prf:ref}`lem-symmetric-renorming` have a counterpart there
 for $p>2$ (Lemma 1.f.11 of {cite}`LindenstraussTzafriri1979`), and the third is a renorming
 found in a survey of García-Sánchez (Theorems 6.1 and 6.4 of {cite}`GarciaSanchez2026`).
 
 Davies proved in 1988 that the absolute value is a Lipschitz map for the Schatten norm with
 $1<p<\infty$, and that it is not for $p=1$ and $p=\infty$ {cite:p}`Davies1988`. The multiplier
-estimate of {prf:ref}`lem-davies-multiplier` is the main tool of that paper. Kosaki
+estimate of {prf:ref}`lem-davies-multiplier` is the main tool of that paper. It is deduced there from
+a bound for triangular truncation, which is taken from the book of Gohberg and Krein on Volterra
+operators (Proposition 4 and Corollary 5, pp. 150–151 of {cite}`Davies1988`). The proof on this page
+also uses triangular truncation. Kosaki
 characterised in 1992 the symmetric norms for which the absolute value is Lipschitz
 {cite:p}`Kosaki1992`, without a bound for the constant in terms of convexity.
 
@@ -1121,4 +1288,7 @@ estimates that Ricard proved for the noncommutative Mazur maps (Section 1 of
 {cite}`Ricard2015`). The theorem was proved by Lupini in a preprint of 2026 that has not been
 refereed {cite:p}`LupiniSymmetricIdeals2026`. The renorming, the inequalities for the ideals, and
 the constants of [](#sec-symmetric-renorming) to [](#sec-ideal-embeddings) are taken from it, as
-is the simpler argument for $p=2$ (Section 6 of {cite}`LupiniSymmetricIdeals2026`).
+is the simpler argument for $p=2$ (Section 6 of {cite}`LupiniSymmetricIdeals2026`). The proofs of
+{prf:ref}`lem-uniform-concavity` and {prf:ref}`lem-davies-multiplier`, with their constants, are not
+from the preprint. It cites the two results, and deduces from the first that one constant serves for
+all lattices.

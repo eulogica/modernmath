@@ -150,9 +150,9 @@ linear functional on $M$. The following are equivalent:
 1. $\varphi$ is strongly continuous on the unit ball of $M$;
 1. $\varphi$ is normal.
 
-If $\varphi$ is a state, they are also equivalent to: (vii) there is an
+If $\varphi$ is a state, they are also equivalent to: (7) there is an
 orthogonal sequence $(\xi_n)$ in $H$ with $\sum_n\|\xi_n\|^2=1$ and
-$\varphi(x)=\sum_n\langle x\xi_n,\xi_n\rangle$; and (viii) $\varphi$ is
+$\varphi(x)=\sum_n\langle x\xi_n,\xi_n\rangle$; and (8) $\varphi$ is
 completely additive. A normal functional is moreover of the form
 $x\mapsto\operatorname{Tr}(Sx)$ for a trace-class operator $S$ on $H$.
 :::
