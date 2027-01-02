@@ -55,3 +55,49 @@ lem:descartes-rule-of-signs:
       multiplicities, and the sign changes are those of the list of the coefficients without the
       zeros. The list begins with the leading coefficient, which does not change their number.
     checked: 2026-12-29
+
+# 05-gaussian-quadrature
+prop:interpolatory-quadrature:
+  - decl: Lagrange.integral_eval_eq_sum_mul_integral_basis
+    source: tauceti
+    match: partial
+    note: >-
+      One direction of (1), for the Lebesgue measure on an interval and polynomials with real
+      coefficients: the interpolatory formula with n nodes is exact for the polynomials of degree
+      less than n. The converse, other measures, (2), and (3) are not part of the declaration.
+    checked: 2027-01-02
+
+def:newton-cotes-formulas:
+  - decl: TauCeti.simpsonRule
+    source: tauceti
+    match: partial
+    note: >-
+      The composite Simpson rule S_N(f) of (2), for real-valued f. The midpoint rule and the
+      Newton–Cotes formulas of (1) are not part of the declaration.
+    checked: 2027-01-02
+
+prop:newton-cotes-formulas:
+  - decl: TauCeti.integral_eq_simpsonRule_of_natDegree_le
+    source: tauceti
+    match: partial
+    note: >-
+      The case m = 2 of (2): Simpson's rule, also with N parts, is exact for the polynomials of
+      degree at most 3 with real coefficients. The other formulas are not part of the declaration.
+    checked: 2027-01-02
+
+thm:error-of-the-midpoint-and-simpson-rules:
+  - decl: TauCeti.exists_integral_sub_simpsonRule_eq
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2), with the constant 1/180 and half of the length h, and also for a = b. The
+      midpoint rule (1) is not part of the declaration.
+    checked: 2027-01-02
+
+thm:gauss-chebyshev-quadrature:
+  - decl: Polynomial.Chebyshev.integral_eq_sumZeroes
+    match: partial
+    note: >-
+      The formula for the integral, for polynomials of degree less than 2n with real coefficients.
+      That it is the Gaussian quadrature formula of the weight is not part of the declaration.
+    checked: 2027-01-02

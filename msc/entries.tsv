@@ -1254,6 +1254,7 @@ stem	primary	secondary	note
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
 65-numerical-analysis/01-bezier-curves	65D17	41A10	computer-aided design; the Bernstein basis of the polynomials (41A10)
 65-numerical-analysis/02-b-spline-curves	65D17	41A15 65D07	computer-aided design; spline functions (41A15); numerical computation with splines, subdivision (65D07)
+65-numerical-analysis/05-gaussian-quadrature	65D32	41A55 42C05	quadrature formulas and the Newton–Cotes formulas; approximate quadratures (41A55); orthogonal polynomials (42C05)
 68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 68-computer-science/03-nondeterministic-polynomial-time	68Q15	68Q17 03D15	complete problems (68Q17); hierarchies of computability and definability (03D15)
