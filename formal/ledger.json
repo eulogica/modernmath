@@ -3732,6 +3732,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.ExcenterExists",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.ExcenterExists.excenter_eq_excenter_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 681,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.ExcenterExists.isTangentAt_exsphere_iff_eq_touchpoint",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 900,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.ExcenterExists.isTangentAt_touchpoint",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 880,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.ExcenterExists.volume_eq_exradius_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Incenter.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "cor:volume-and-inradius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.Scalene",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Affine/Simplex.lean",
@@ -3915,6 +3980,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.closedInterior_eq_affineSegment",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "lemma",
+  "line": 628,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.closedInterior_face_eq_affineSegment",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "lemma",
+  "line": 654,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.closedInterior_map",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
@@ -4060,6 +4151,162 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.excenter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "def",
+  "line": 368,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.excenterExists_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 323,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.excenterWeights",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.excenterWeights_eq_excenterWeightsFace_div",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Incenter.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "cor:volume-and-inradius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.excenter_singleton_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 701,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.excenter_singleton_ne_incenter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 695,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.exists_forall_dist_eq_iff_exists_excenterExists_and_eq_excenter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 997,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.exists_forall_signedInfDist_eq_iff_eq_incenter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 990,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.exists_forall_signedInfDist_eq_iff_excenterExists_and_eq_excenter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 960,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.exradius",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "def",
+  "line": 413,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.exradius_eq_abs_inv_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 499,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.exsphere",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "def",
+  "line": 346,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.face",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
@@ -4127,6 +4374,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.height",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Altitude.lean",
+  "kind": "def",
+  "line": 265,
+  "labels": [
+   "def:volume-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.incenter_mem_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 532,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.inner_mongePoint_vsub_face_centroid_vsub",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
@@ -4134,6 +4407,32 @@
   "line": 226,
   "labels": [
    "thm:monge-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.inradius_eq_abs_inv_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 507,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.insphere",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "def",
+  "line": 357,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
   ],
   "sha256": null,
   "group": 2,
@@ -4153,6 +4452,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.interior_eq_image_Ioo",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "lemma",
+  "line": 680,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.interior_map",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
@@ -4166,6 +4478,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.inv_height_lt_sum_inv_height",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 280,
+  "labels": [
+   "prop:distances-from-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.isDiameter_ninePointCircle",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
@@ -4173,6 +4498,19 @@
   "line": 208,
   "labels": [
    "thm:feuerbach-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.isTangentAt_insphere_touchpoint",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 888,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
   ],
   "sha256": null,
   "group": 2,
@@ -4199,6 +4537,58 @@
   "line": 427,
   "labels": [
    "thm:medians-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.mem_closedInterior_face_iff_wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "lemma",
+  "line": 674,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.mem_closedInterior_iff_wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "lemma",
+  "line": 649,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.mem_interior_face_iff_sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "lemma",
+  "line": 708,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.mem_interior_iff_sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "lemma",
+  "line": 701,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
   ],
   "sha256": null,
   "group": 2,
@@ -4339,6 +4729,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.sOppSide_affineSpan_faceOpposite_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "lemma",
+  "line": 991,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.sSameSide_affineSpan_faceOpposite_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "lemma",
+  "line": 968,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.sSameSide_affineSpan_faceOpposite_point_left_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "lemma",
+  "line": 1061,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.sSameSide_affineSpan_faceOpposite_point_right_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "lemma",
+  "line": 1069,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.sign_excenterWeights_singleton_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 305,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.sign_excenterWeights_singleton_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 313,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.signedInfDist_affineCombination",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/SignedDist.lean",
+  "kind": "lemma",
+  "line": 316,
+  "labels": [
+   "prop:distances-from-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.smul_mongePoint_vsub_circumcenter_eq_sum_vsub",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
@@ -4347,6 +4828,202 @@
   "labels": [
    "thm:feuerbach-sphere",
    "thm:monge-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.sum_inv_height_sq_smul_vsub_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 212,
+  "labels": [
+   "prop:distances-from-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.volume",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Def.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "def:volume-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.volume_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Basic.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "thm:volume-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.volume_eq_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Basic.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "def:volume-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.volume_eq_euclideanHausdorffMeasure_real_closedInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/MeasureSimplex.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:volume-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.volume_eq_inradius_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Incenter.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "cor:volume-and-inradius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.volume_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Basic.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "def:volume-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.volume_eq_volume_real_closedInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/MeasureSimplex.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "def:volume-of-a-simplex",
+   "thm:volume-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.volume_map",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Basic.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:volume-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.volume_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Basic.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "thm:volume-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.volume_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Basic.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:volume-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.wOppSide_affineSpan_faceOpposite_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "lemma",
+  "line": 1035,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.wSameSide_affineSpan_faceOpposite_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "lemma",
+  "line": 1013,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.wSameSide_affineSpan_faceOpposite_point_left_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "lemma",
+  "line": 1090,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.wSameSide_affineSpan_faceOpposite_point_right_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "lemma",
+  "line": 1098,
+  "labels": [
+   "prop:sides-of-the-faces-of-a-simplex"
   ],
   "sha256": null,
   "group": 2,
@@ -4439,6 +5116,32 @@
   "line": 228,
   "labels": [
    "cor:nine-point-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.excenterExists",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 1290,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.excenter_eq_incenter_or_excenter_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Incenter/Basic.lean",
+  "kind": "lemma",
+  "line": 1301,
+  "labels": [
+   "thm:spheres-tangent-to-the-facets"
   ],
   "sha256": null,
   "group": 2,
@@ -4577,6 +5280,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Triangle.toPolygon_hasNondegenerateVertices",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:nondegenerate-polygons"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.volume_eq_height_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Triangle.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "thm:area-of-a-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.volume_eq_mul_sin",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Triangle.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:area-of-a-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.volume_eq_sqrt_mul_sub_mul_sub_mul_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Triangle.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:area-of-a-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.volume_sq_eq_mul_sub_mul_sub_mul_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Triangle.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:area-of-a-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AffineBasis",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
@@ -4662,6 +5430,19 @@
   "line": 946,
   "labels": [
    "prop:affine-independence-and-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.convexHull_eq_nonneg_coord",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "prop:closed-and-open-simplices"
   ],
   "sha256": null,
   "group": 2,
@@ -4931,6 +5712,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AffineIndependent.convexHull_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "lemma",
+  "line": 529,
+  "labels": [
+   "prop:closed-and-open-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AffineIndependent.eq_zero_of_affineCombination_mem_affineSpan",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
@@ -5029,6 +5823,19 @@
   "line": 679,
   "labels": [
    "prop:criteria-for-affine-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.not_wbtw_of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1090,
+  "labels": [
+   "prop:collinear-points-and-betweenness"
   ],
   "sha256": null,
   "group": 2,
@@ -5354,7 +6161,47 @@
   "kind": "def",
   "line": 60,
   "labels": [
-   "def:euclidean-lines"
+   "def:euclidean-lines",
+   "def:sides-of-an-affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.SOppSide.exists_sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 638,
+  "labels": [
+   "prop:opposite-sides-and-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.SOppSide.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 568,
+  "labels": [
+   "thm:sides-of-an-affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.SOppSide.trans_sSameSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 560,
+  "labels": [
+   "thm:sides-of-an-affine-subspace"
   ],
   "sha256": null,
   "group": 2,
@@ -5367,7 +6214,21 @@
   "kind": "def",
   "line": 52,
   "labels": [
-   "def:euclidean-lines"
+   "def:euclidean-lines",
+   "def:sides-of-an-affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.SSameSide.not_sOppSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 600,
+  "labels": [
+   "prop:description-of-sides"
   ],
   "sha256": null,
   "group": 2,
@@ -5381,6 +6242,71 @@
   "line": 889,
   "labels": [
    "thm:inscribed-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.SSameSide.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 521,
+  "labels": [
+   "thm:sides-of-an-affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.SSameSide.trans_sOppSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 529,
+  "labels": [
+   "thm:sides-of-an-affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.WOppSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:sides-of-an-affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.WSameSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:sides-of-an-affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.WSameSide.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "thm:sides-of-an-affine-subspace"
   ],
   "sha256": null,
   "group": 2,
@@ -5622,6 +6548,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AffineSubspace.isConnected_setOfPred_sOppSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 875,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.isConnected_setOfPred_sSameSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 822,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.isConnected_setOfPred_wOppSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 848,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.isConnected_setOfPred_wSameSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 794,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AffineSubspace.le_of_direction_le",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
@@ -5740,6 +6718,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AffineSubspace.sOppSide_iff_exists_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 476,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.sOppSide_lineMap_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 688,
+  "labels": [
+   "prop:opposite-sides-and-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.sSameSide_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "thm:sides-of-an-affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.sSameSide_iff_exists_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.sSameSide_lineMap_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 670,
+  "labels": [
+   "prop:opposite-sides-and-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.sSameSide_self_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:sides-of-an-affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.setOfPred_sOppSide_eq_image2",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 758,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.setOfPred_sSameSide_eq_image2",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 717,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.setOfPred_wOppSide_eq_image2",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 737,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.setOfPred_wSameSide_eq_image2",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 696,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AffineSubspace.span_empty",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
@@ -5799,6 +6907,58 @@
   "line": 62,
   "labels": [
    "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.wOppSide_iff_exists_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 445,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.wOppSide_iff_exists_wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 616,
+  "labels": [
+   "prop:opposite-sides-and-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.wSameSide_and_wOppSide_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 572,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.wSameSide_iff_exists_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "prop:description-of-sides"
   ],
   "sha256": null,
   "group": 2,
@@ -9561,6 +10721,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AntitoneOn.concaveOn_of_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AntitoneOn.derivWithin_nonpos",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/Deriv/Slope.lean",
@@ -9568,6 +10741,19 @@
   "line": 203,
   "labels": [
    "thm:derivative-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntitoneOn.quasilinearOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:operations-on-quasiconvex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -15772,6 +16958,19 @@
   "line": 78,
   "labels": [
    "def:induced-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Caratheodory.mem_convexHull_erase",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Caratheodory.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:caratheodory"
   ],
   "sha256": null,
   "group": 2,
@@ -61895,6 +63094,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Collinear.wbtw_or_wbtw_or_wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1046,
+  "labels": [
+   "prop:collinear-points-and-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Combinatorics.Line",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/HalesJewett.lean",
@@ -65560,6 +66772,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConcaveOn.antitoneOn_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 950,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.average_mem_hypograph",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "thm:jensen-in-banach-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.comp_affineMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 986,
+  "labels": [
+   "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.comp_linearMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 502,
+  "labels": [
+   "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.exists_le_of_centerMass",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 370,
+  "labels": [
+   "thm:convex-maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConcaveOn.exists_le_of_mem_convexHull",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Jensen.lean",
@@ -65573,6 +66850,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConcaveOn.inf",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 624,
+  "labels": [
+   "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.le_map_average",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:jensen-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConcaveOn.le_map_centerMass",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Jensen.lean",
@@ -65580,6 +66883,32 @@
   "line": 60,
   "labels": [
    "thm:jensen-ordered-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.le_map_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "thm:jensen-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.le_map_set_average",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:jensen-for-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -65600,6 +66929,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConcaveOn.map_add_sum_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "thm:jensen-ordered-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConcaveOn.min_le_of_mem_Icc",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Jensen.lean",
@@ -65607,6 +66949,97 @@
   "line": 408,
   "labels": [
    "prop:convex-on-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.min_le_of_mem_segment",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 397,
+  "labels": [
+   "thm:convex-maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Mul.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "prop:products-of-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.quasiconcaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "prop:operations-on-quasiconvex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.set_average_mem_hypograph",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:jensen-in-banach-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.slope_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 382,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.slope_anti_adjacent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.smul'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Mul.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "prop:products-of-convex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -73629,6 +75062,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.average_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:bochner-integral-properties",
+   "thm:jensen-in-banach-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.average_mem_interior_of_set",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:strict-jensen-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.centerMass_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:convex-hull-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.condExp_mem",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
@@ -73707,6 +75180,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.finsum_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:convex-hull-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.hasFDerivWithinAt_curveIntegral_segment_of_hasFDerivWithinAt_symmetric",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean",
@@ -73733,6 +75219,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.helly_theorem'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:helly-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.helly_theorem_compact",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Radon.lean",
@@ -73740,6 +75239,84 @@
   "line": 220,
   "labels": [
    "thm:helly-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.helly_theorem_compact'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:helly-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.helly_theorem_set",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "thm:helly-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.helly_theorem_set'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "thm:helly-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.helly_theorem_set_compact",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "thm:helly-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.helly_theorem_set_compact'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:helly-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.integral_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:bochner-integral-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -73798,6 +75375,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.quasiconvexOn_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:operations-on-quasiconvex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.radon_partition",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Radon.lean",
@@ -73816,6 +75406,19 @@
   "file": "Mathlib/Analysis/Convex/Integral.lean",
   "kind": "theorem",
   "line": 94,
+  "labels": [
+   "prop:bochner-integral-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.set_average_mem_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 103,
   "labels": [
    "prop:bochner-integral-properties"
   ],
@@ -74218,6 +75821,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.average_mem_epigraph",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:jensen-in-banach-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.comp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Function.lean",
@@ -74236,6 +75852,19 @@
   "file": "Mathlib/Analysis/Convex/Function.lean",
   "kind": "theorem",
   "line": 977,
+  "labels": [
+   "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.comp_linearMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 494,
   "labels": [
    "prop:operations-on-convex-functions"
   ],
@@ -74270,6 +75899,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.deriv_le_slope",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 602,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.exists_affine_le_of_lt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Approximation.lean",
@@ -74290,6 +75932,19 @@
   "line": 89,
   "labels": [
    "thm:affine-minorant-through-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.exists_ge_of_centerMass",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 354,
+  "labels": [
+   "thm:convex-maximum-principle"
   ],
   "sha256": null,
   "group": 2,
@@ -74361,6 +76016,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.le_max_of_mem_segment",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 391,
+  "labels": [
+   "thm:convex-maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.le_slope_of_hasDerivAt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Deriv.lean",
@@ -74368,6 +76036,19 @@
   "line": 596,
   "labels": [
    "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.le_slope_of_hasDerivWithinAt_Ioi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 556,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -74440,6 +76121,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.map_add_sum_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "thm:jensen-ordered-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.map_average_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:jensen-for-integrals",
+   "thm:jensen-in-banach-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.map_centerMass_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Jensen.lean",
@@ -74479,6 +76187,34 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.map_integral_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:jensen-for-integrals",
+   "thm:jensen-in-banach-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.map_set_average_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:jensen-for-integrals",
+   "thm:jensen-in-banach-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.map_sum_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Jensen.lean",
@@ -74498,6 +76234,19 @@
   "file": "Mathlib/Analysis/Convex/Deriv.lean",
   "kind": "theorem",
   "line": 684,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.monotoneOn_derivWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 674,
   "labels": [
    "thm:convex-derivative"
   ],
@@ -74526,6 +76275,45 @@
   "line": 489,
   "labels": [
    "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Mul.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "prop:products-of-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Mul.lean",
+  "kind": "lemma",
+  "line": 146,
+  "labels": [
+   "prop:products-of-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.quasiconvexOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "prop:operations-on-quasiconvex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -74598,6 +76386,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.rightDeriv_le_slope",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 566,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.rightDeriv_le_slope_of_mem_interior",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Deriv.lean",
@@ -74638,6 +76439,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.set_average_mem_epigraph",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:jensen-in-banach-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.slope_le_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 662,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.slope_le_leftDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 626,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.slope_le_leftDeriv_of_mem_interior",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Deriv.lean",
@@ -74665,6 +76505,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.slope_le_of_hasDerivWithinAt_Iio",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 616,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.slope_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 368,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.slope_mono_adjacent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.smul",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Function.lean",
@@ -74678,11 +76557,50 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.smul'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Mul.lean",
+  "kind": "lemma",
+  "line": 36,
+  "labels": [
+   "prop:products-of-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.sup",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Function.lean",
   "kind": "theorem",
   "line": 614,
+  "labels": [
+   "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.translate_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.translate_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 319,
   "labels": [
    "prop:operations-on-convex-functions"
   ],
@@ -74737,6 +76655,71 @@
   "line": 138,
   "labels": [
    "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Segment.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.Icc_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Segment.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.Ico",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Segment.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.Ioo",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Segment.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.Ioo_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Segment.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "def:convex-space"
   ],
   "sha256": null,
   "group": 2,
@@ -74815,6 +76798,32 @@
   "line": 628,
   "labels": [
    "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsConvexDist",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "class",
+  "line": 57,
+  "labels": [
+   "def:compatible-metric-on-a-convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsConvexDist.subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "instance",
+  "line": 272,
+  "labels": [
+   "thm:embedding-of-convex-spaces-with-a-metric"
   ],
   "sha256": null,
   "group": 2,
@@ -75082,6 +77091,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convexity.continuous_convexCombPair",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 174,
+  "labels": [
+   "prop:distances-of-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.continuous_convexCombPair'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 247,
+  "labels": [
+   "prop:distances-of-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.continuous_convexCombPair_of_isBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 196,
+  "labels": [
+   "prop:distances-of-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convexity.convexCombPair",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
@@ -75180,6 +77228,123 @@
   "line": 668,
   "labels": [
    "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Hull.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "def:convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.dist_convexCombPair_convexCombPair",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:distances-of-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.dist_convexCombPair_convexCombPair_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 163,
+  "labels": [
+   "prop:compatible-metrics-for-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.dist_convexCombPair_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "prop:distances-of-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.dist_convexCombPair_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "prop:distances-of-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.dist_iConvexComb_left_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "prop:distances-of-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.dist_iConvexComb_right_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "prop:distances-of-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.dist_left_convexCombPair",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "prop:distances-of-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.dist_right_convexCombPair",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/MetricSpace.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "prop:distances-of-convex-combinations"
   ],
   "sha256": null,
   "group": 2,
@@ -83883,6 +86048,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "EuclideanGeometry.mul_sin_eq_sqrt_mul_sub_mul_sub_mul_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Volume/Triangle.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "thm:area-of-a-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "EuclideanGeometry.orthogonalProjection",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
@@ -84205,6 +86383,19 @@
   "line": 175,
   "labels": [
    "thm:euler-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Even.convexOn_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Mul.lean",
+  "kind": "lemma",
+  "line": 159,
+  "labels": [
+   "prop:convex-elementary-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -87648,6 +89839,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.centerMass_id_mem_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "thm:convex-hull-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.centroid",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Centroid.lean",
@@ -88255,6 +90459,19 @@
   "labels": [
    "prop:affine-combinations-and-affine-maps",
    "thm:isometric-maps-affine"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mem_convexHull'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "lemma",
+  "line": 418,
+  "labels": [
+   "thm:convex-hull-combinations"
   ],
   "sha256": null,
   "group": 2,
@@ -97918,6 +100135,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.Injective.sOppSide_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Injective.sSameSide_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.Injective.sameRay_map_iff",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Ray.lean",
@@ -97925,6 +100168,58 @@
   "line": 181,
   "labels": [
    "prop:vectors-on-the-same-ray"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Injective.sbtw_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Injective.wOppSide_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Injective.wSameSide_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:description-of-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Injective.wbtw_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:rules-for-betweenness"
   ],
   "sha256": null,
   "group": 2,
@@ -123591,6 +125886,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsMaxOn.of_isLocalMaxOn_of_concaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Extrema.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:support-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMaxOn.of_isLocalMax_of_convex_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Extrema.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:support-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsMeagre",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -123713,6 +126034,19 @@
   "file": "Mathlib/Analysis/Convex/Extrema.lean",
   "kind": "theorem",
   "line": 58,
+  "labels": [
+   "prop:support-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMinOn.of_isLocalMin_of_convex_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Extrema.lean",
+  "kind": "theorem",
+  "line": 82,
   "labels": [
    "prop:support-lines"
   ],
@@ -139889,6 +142223,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "List.Sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/BetweenList.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:points-in-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.SortedLE.wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/BetweenList.lean",
+  "kind": "lemma",
+  "line": 184,
+  "labels": [
+   "thm:points-in-order-on-a-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.SortedLT.sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/BetweenList.lean",
+  "kind": "lemma",
+  "line": 189,
+  "labels": [
+   "thm:points-in-order-on-a-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.Wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/BetweenList.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:points-in-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.exists_map_eq_of_sorted_iff_sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/BetweenList.lean",
+  "kind": "lemma",
+  "line": 280,
+  "labels": [
+   "thm:points-in-order-on-a-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.exists_map_eq_of_sorted_iff_wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/BetweenList.lean",
+  "kind": "lemma",
+  "line": 241,
+  "labels": [
+   "thm:points-in-order-on-a-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.exists_map_eq_of_sorted_nonempty_iff_sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/BetweenList.lean",
+  "kind": "lemma",
+  "line": 251,
+  "labels": [
+   "thm:points-in-order-on-a-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.exists_map_eq_of_sorted_nonempty_iff_wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/BetweenList.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "thm:points-in-order-on-a-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "List.flatten_splitWrtComposition",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
@@ -139909,6 +142347,19 @@
   "line": 737,
   "labels": [
    "prop:splitting-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.sbtw_iff_triplewise_and_ne_pair",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/BetweenList.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "def:points-in-order"
   ],
   "sha256": null,
   "group": 2,
@@ -175226,6 +177677,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Monotone.convexOn_univ_of_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Monotone.countable_not_continuousAt",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Monotone.lean",
@@ -175534,6 +177998,19 @@
   "line": 1137,
   "labels": [
    "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonotoneOn.quasilinearOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "prop:operations-on-quasiconvex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -177736,6 +180213,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NNReal.concaveOn_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Pow.lean",
+  "kind": "lemma",
+  "line": 51,
+  "labels": [
+   "prop:convex-elementary-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NNReal.hasSum_geometric",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
@@ -177756,6 +180246,19 @@
   "line": 526,
   "labels": [
    "prop:tietze-extension-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NNReal.strictConcaveOn_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Pow.lean",
+  "kind": "lemma",
+  "line": 37,
+  "labels": [
+   "prop:convex-elementary-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -196188,6 +198691,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polygon",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "structure",
+  "line": 28,
+  "labels": [
+   "def:polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polygon.HasNondegenerateEdges",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polygon.HasNondegenerateEdges.two_le",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:nondegenerate-polygons"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polygon.HasNondegenerateVertices",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "def",
+  "line": 77,
+  "labels": [
+   "def:polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polygon.HasNondegenerateVertices.hasNondegenerateEdges",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:nondegenerate-polygons"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polygon.HasNondegenerateVertices.three_le",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:nondegenerate-polygons"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polygon.boundary",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "def:polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polygon.edgePath",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polygon.edgeSet",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polygon.toTriangle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Polygon/Basic.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "prop:nondegenerate-polygons"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.Chebyshev.T",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
@@ -207772,13 +210405,105 @@
   "review": "Mathlib"
  },
  {
+  "decl": "QuasiconcaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:quasiconvex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuasiconvexOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
   "kind": "def",
   "line": 49,
   "labels": [
-   "def:convex-functional"
+   "def:convex-functional",
+   "def:quasiconvex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasiconvexOn.antitone_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:operations-on-quasiconvex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasiconvexOn.convex_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:descriptions-of-quasiconvex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasiconvexOn.isPreconnected_preimage_subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:descriptions-of-quasiconvex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasiconvexOn.monotone_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:operations-on-quasiconvex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasiconvexOn.sup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:operations-on-quasiconvex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasilinearOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:quasiconvex-function"
   ],
   "sha256": null,
   "group": 2,
@@ -210835,6 +213560,19 @@
   "line": 1189,
   "labels": [
    "ex:metric-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.concaveOn_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Pow.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "prop:convex-elementary-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -219866,6 +222604,7 @@
   "kind": "def",
   "line": 139,
   "labels": [
+   "def:betweenness",
    "def:euclidean-lines"
   ],
   "sha256": null,
@@ -219880,6 +222619,45 @@
   "line": 33,
   "labels": [
    "prop:betweenness-in-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sbtw.sOppSide_of_notMem_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "theorem",
+  "line": 647,
+  "labels": [
+   "prop:opposite-sides-and-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sbtw.trans_expand_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1034,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sbtw.trans_expand_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1038,
+  "labels": [
+   "prop:rules-for-betweenness"
   ],
   "sha256": null,
   "group": 2,
@@ -220448,6 +223226,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Seminorm.div_le_egauge_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 330,
+  "labels": [
+   "prop:gauges-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.div_le_egauge_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 315,
+  "labels": [
+   "prop:gauges-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.egauge_ball_le_of_one_lt_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 338,
+  "labels": [
+   "prop:gauges-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.egauge_unitBall_le_of_one_lt_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 364,
+  "labels": [
+   "prop:gauges-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Seminorm.finset_sup_apply",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
@@ -220468,6 +223298,32 @@
   "line": 538,
   "labels": [
    "prop:minkowski-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.le_egauge_unitBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 333,
+  "labels": [
+   "prop:gauges-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.le_egauge_unitClosedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 327,
+  "labels": [
+   "prop:gauges-of-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -222260,6 +225116,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.MapsTo.egauge_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "prop:rules-for-gauges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.OrdConnected",
   "source": "mathlib",
   "file": "Mathlib/Order/Interval/Set/Defs.lean",
@@ -222530,6 +225399,19 @@
   "line": 438,
   "labels": [
    "prop:equicontinuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.convexHull_eq_range_iConvexComb",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StdSimplex.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:convex-hull-combinations"
   ],
   "sha256": null,
   "group": 2,
@@ -224849,6 +227731,58 @@
   "line": 246,
   "labels": [
    "prop:triangle-index-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.UnitDistEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/UnitDistance/Basic.lean",
+  "kind": "structure",
+  "line": 35,
+  "labels": [
+   "def:unit-distance-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.UnitDistEmbedding.copy",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/UnitDistance/Basic.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "prop:unit-distance-embeddings-of-subgraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.UnitDistEmbedding.embed",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/UnitDistance/Basic.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "prop:unit-distance-embeddings-of-subgraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.UnitDistEmbedding.iso",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/UnitDistance/Basic.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "prop:unit-distance-embeddings-of-subgraphs"
   ],
   "sha256": null,
   "group": 2,
@@ -228233,13 +231167,92 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Sion.DMCompletion.exists_isSaddlePointOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sion.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "thm:sion-minimax"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Sion.exists_isSaddlePointOn",
   "source": "mathlib",
   "file": "Mathlib/Topology/Sion.lean",
   "kind": "theorem",
   "line": 545,
   "labels": [
-   "thm:minimax"
+   "thm:minimax",
+   "thm:sion-minimax"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sion.exists_isSaddlePointOn'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sion.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "thm:sion-minimax"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sion.exists_lt_iInf_of_lt_iInf_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sion.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "lem:sion-finitely-many-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sion.exists_lt_iInf_of_lt_iInf_of_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sion.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "lem:sion-finitely-many-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sion.exists_saddlePointOn'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sion.lean",
+  "kind": "theorem",
+  "line": 458,
+  "labels": [
+   "thm:sion-minimax"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sion.minimax",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sion.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "thm:sion-minimax"
   ],
   "sha256": null,
   "group": 2,
@@ -228252,7 +231265,8 @@
   "kind": "theorem",
   "line": 451,
   "labels": [
-   "thm:minimax-one-compact-set"
+   "thm:minimax-one-compact-set",
+   "thm:sion-minimax"
   ],
   "sha256": null,
   "group": 2,
@@ -229175,6 +232189,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictAntiOn.strictConcaveOn_of_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictConcaveOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Function.lean",
@@ -229182,6 +232209,98 @@
   "line": 72,
   "labels": [
    "def:strictly-convex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.ae_eq_const_or_lt_map_average",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "thm:jensen-for-integrals",
+   "thm:strict-jensen-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.eq_of_map_sum_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.inf",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 640,
+  "labels": [
+   "prop:operations-on-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.lt_map_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 146,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.lt_map_sum_iff_of_nonneg'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.lt_map_sum_iff_of_pos'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.lt_on_openSegment",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 700,
+  "labels": [
+   "thm:convex-maximum-principle"
   ],
   "sha256": null,
   "group": 2,
@@ -229215,6 +232334,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictConcaveOn.secant_strict_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.slope_anti_adjacent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictConvex",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Strict.lean",
@@ -229235,6 +232380,19 @@
   "line": 217,
   "labels": [
    "prop:strictly-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvex.ae_eq_const_or_average_mem_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:strict-jensen-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -229359,6 +232517,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictConvexOn.ae_eq_const_or_map_average_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "thm:jensen-for-integrals",
+   "thm:strict-jensen-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictConvexOn.eq_of_isMinOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Function.lean",
@@ -229366,6 +232538,58 @@
   "line": 1105,
   "labels": [
    "cor:convex-minimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.eq_of_le_map_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.lt_on_openSegment",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 693,
+  "labels": [
+   "thm:convex-maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.lt_slope_of_hasDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 768,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.lt_slope_of_hasDerivWithinAt_Ioi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 735,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -229391,6 +232615,71 @@
   "file": "Mathlib/Analysis/Convex/Jensen.lean",
   "kind": "lemma",
   "line": 274,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.map_sum_eq_iff_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.map_sum_eq_iff_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.map_sum_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.map_sum_lt_iff_of_nonneg'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.map_sum_lt_iff_of_pos'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 297,
   "labels": [
    "thm:jensen-equality"
   ],
@@ -229438,6 +232727,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictConvexOn.slope_lt_of_hasDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 820,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.slope_lt_of_hasDerivWithinAt_Iio",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 787,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.slope_strict_mono_adjacent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictConvexOn.strictMonoOn_deriv",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Deriv.lean",
@@ -229445,6 +232773,32 @@
   "line": 846,
   "labels": [
    "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.strictMonoOn_derivWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 838,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.sup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "theorem",
+  "line": 628,
+  "labels": [
+   "prop:operations-on-convex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -229624,6 +232978,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictMono.strictConvexOn_univ_of_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictMonoOn.strictConvexOn_of_deriv",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Deriv.lean",
@@ -229638,11 +233005,50 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrongConcaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "def:strongly-convex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrongConvexOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Strong.lean",
   "kind": "def",
   "line": 117,
+  "labels": [
+   "def:strongly-convex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrongConvexOn.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 129,
+  "labels": [
+   "def:strongly-convex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrongConvexOn.strictConvexOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 141,
   "labels": [
    "def:strongly-convex-function"
   ],
@@ -248678,6 +252084,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniformConcaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:uniformly-convex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConcaveOn.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "prop:uniformly-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConcaveOn.concaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "prop:uniformly-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConcaveOn.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "prop:uniformly-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConcaveOn.strictConcaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:uniformly-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UniformContinuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Defs.lean",
@@ -248829,6 +252300,71 @@
   "line": 408,
   "labels": [
    "prop:s-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConvexOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:uniformly-convex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConvexOn.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:uniformly-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConvexOn.convexOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "prop:uniformly-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConvexOn.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:uniformly-convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConvexOn.strictConvexOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:uniformly-convex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -253640,7 +257176,138 @@
   "kind": "def",
   "line": 135,
   "labels": [
+   "def:betweenness",
    "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Wbtw.collinear",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1042,
+  "labels": [
+   "prop:collinear-points-and-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Wbtw.map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Wbtw.trans_expand_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1009,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Wbtw.trans_expand_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1031,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Wbtw.trans_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 472,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Wbtw.trans_left_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 973,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Wbtw.trans_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Wbtw.trans_right_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 996,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Wbtw.trans_sbtw_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 568,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Wbtw.trans_sbtw_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 573,
+  "labels": [
+   "prop:rules-for-betweenness"
   ],
   "sha256": null,
   "group": 2,
@@ -260008,6 +263675,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ae_eq_const_or_exists_average_ne_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "lem:means-over-complementary-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ae_eq_const_or_norm_average_lt_of_norm_le_const",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "cor:means-in-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ae_eq_const_or_norm_integral_lt_of_norm_le_const",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "cor:means-in-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ae_eq_const_or_norm_setIntegral_lt_of_norm_le_const",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Integral.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "cor:means-in-strictly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ae_le_essSup",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
@@ -260225,6 +263944,7 @@
   "kind": "def",
   "line": 43,
   "labels": [
+   "def:betweenness",
    "def:euclidean-lines"
   ],
   "sha256": null,
@@ -264172,6 +267892,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "concaveOn_iff_slope_anti_adjacent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "concaveOn_of_deriv2_nonpos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "concaveOn_of_slope_anti_adjacent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "conformalAt_iff_differentiableAt_or_differentiableAt_comp_conj",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Conformal.lean",
@@ -265776,6 +269535,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexAddSubmonoid",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "def",
+  "line": 200,
+  "labels": [
+   "prop:sum-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexHull",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Hull.lean",
@@ -265783,6 +269555,19 @@
   "line": 48,
   "labels": [
    "def:convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexHullAddMonoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "def",
+  "line": 483,
+  "labels": [
+   "prop:sum-convex"
   ],
   "sha256": null,
   "group": 2,
@@ -265802,11 +269587,37 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexHull_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "thm:convex-hull-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexHull_eq_union",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Caratheodory.lean",
   "kind": "theorem",
   "line": 109,
+  "labels": [
+   "thm:caratheodory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexHull_eq_union_convexHull_finite_subsets",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "theorem",
+  "line": 432,
   "labels": [
    "thm:caratheodory"
   ],
@@ -265893,6 +269704,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexOn_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:convex-elementary-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexOn_iff_convex_epigraph",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Function.lean",
@@ -265932,6 +269756,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexOn_of_deriv2_nonneg'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexOn_of_hasDerivWithinAt2_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 233,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexOn_of_slope_mono_adjacent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexOn_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Mul.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "prop:convex-elementary-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexOn_univ_norm",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/Convex.lean",
@@ -265939,6 +269815,32 @@
   "line": 55,
   "labels": [
    "ex:convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexOn_univ_of_deriv2_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexOn_zpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Mul.lean",
+  "kind": "lemma",
+  "line": 175,
+  "labels": [
+   "prop:convex-elementary-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -265989,6 +269891,32 @@
   "file": "Mathlib/Analysis/Convex/Basic.lean",
   "kind": "theorem",
   "line": 72,
+  "labels": [
+   "def:convex-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convex_iff_div",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 551,
+  "labels": [
+   "def:convex-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convex_iff_pointwise_add_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 77,
   "labels": [
    "def:convex-set"
   ],
@@ -267400,6 +271328,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "div_le_egauge_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 406,
+  "labels": [
+   "prop:gauges-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "div_le_egauge_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 398,
+  "labels": [
+   "prop:gauges-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "domain_mvt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
@@ -267723,6 +271677,188 @@
   "line": 55,
   "labels": [
    "prop:products-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "def:gauge-over-a-valued-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_add_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:gauges-of-products-and-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "prop:rules-for-gauges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_ball_le_of_one_lt_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 417,
+  "labels": [
+   "prop:gauges-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 133,
+  "labels": [
+   "prop:rules-for-gauges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 153,
+  "labels": [
+   "prop:rules-for-gauges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "prop:gauges-of-products-and-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_prod_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:gauges-of-products-and-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_smul_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 183,
+  "labels": [
+   "prop:rules-for-gauges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_smul_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "prop:rules-for-gauges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_union",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:rules-for-gauges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:rules-for-gauges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_univ_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "prop:gauges-of-products-and-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "egauge_zero_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "prop:rules-for-gauges"
   ],
   "sha256": null,
   "group": 2,
@@ -278594,7 +282730,8 @@
   "kind": "lemma",
   "line": 103,
   "labels": [
-   "thm:minimax"
+   "thm:minimax",
+   "thm:sion-minimax"
   ],
   "sha256": null,
   "group": 2,
@@ -279659,6 +283796,19 @@
   "line": 572,
   "labels": [
    "prop:heyting-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "le_egauge_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:rules-for-gauges"
   ],
   "sha256": null,
   "group": 2,
@@ -282377,6 +286527,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_of_egauge_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 130,
+  "labels": [
+   "prop:rules-for-gauges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mem_of_mem_measurableAtom",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean",
@@ -282464,6 +286627,19 @@
   "line": 191,
   "labels": [
    "prop:comeagre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_smul_of_egauge_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/EGauge.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "prop:rules-for-gauges"
   ],
   "sha256": null,
   "group": 2,
@@ -285036,6 +289212,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "one_add_mul_self_le_rpow_one_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:bernoulli-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "one_add_mul_self_lt_rpow_one_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:bernoulli-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "one_le_mabs",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
@@ -286173,6 +290375,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "quasiconcaveOn_iff_min_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "prop:descriptions-of-quasiconvex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasiconvexOn_iff_le_max",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "prop:descriptions-of-quasiconvex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasilinearOn_iff_mem_uIcc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:descriptions-of-quasiconvex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasilinearOn_iff_monotoneOn_or_antitoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "thm:quasiconvex-functions-on-an-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "quasispectrum",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
@@ -287264,6 +291518,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "rpow_one_add_le_one_add_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:bernoulli-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rpow_one_add_lt_one_add_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:bernoulli-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "sInfHom.continuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
@@ -287441,6 +291721,71 @@
   "line": 234,
   "labels": [
    "prop:vectors-on-the-same-ray"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sbtw_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sbtw_iff_mem_image_Ioo_and_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 485,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sbtw_midpoint_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1114,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sbtw_of_sbtw_of_sbtw_of_mem_affineSpan_pair",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 760,
+  "labels": [
+   "prop:crossing-segments-in-a-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sbtw_pointReflection_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1105,
+  "labels": [
+   "prop:rules-for-betweenness"
   ],
   "sha256": null,
   "group": 2,
@@ -289194,6 +293539,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "strictConcaveOn_iff_slope_strict_anti_adjacent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "strictConcaveOn_log_Ioi",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
@@ -289201,6 +293559,32 @@
   "line": 66,
   "labels": [
    "prop:convex-elementary-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strictConcaveOn_of_deriv2_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strictConcaveOn_of_slope_strict_anti_adjacent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:convex-slopes"
   ],
   "sha256": null,
   "group": 2,
@@ -289259,11 +293643,63 @@
   "review": "Mathlib"
  },
  {
+  "decl": "strictConvexOn_of_slope_strict_mono_adjacent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strictConvexOn_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Deriv.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:convex-elementary-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "strictConvexOn_rpow",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
   "kind": "theorem",
   "line": 178,
+  "labels": [
+   "prop:convex-elementary-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strictConvexOn_univ_of_deriv2_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strictConvexOn_zpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Deriv.lean",
+  "kind": "theorem",
+  "line": 100,
   "labels": [
    "prop:convex-elementary-functions"
   ],
@@ -289319,6 +293755,19 @@
   "labels": [
    "thm:darboux",
    "thm:derivative-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strongConcaveOn_iff_convex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Strong.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "thm:criteria-for-strong-convexity"
   ],
   "sha256": null,
   "group": 2,
@@ -292400,6 +296849,123 @@
   "line": 527,
   "labels": [
    "thm:layer-cake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "wbtw_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "wbtw_iff_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "lemma",
+  "line": 834,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "wbtw_iff_sameRay_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1070,
+  "labels": [
+   "prop:collinear-points-and-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "wbtw_midpoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1110,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "wbtw_pointReflection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 1100,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "wbtw_rotate_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 522,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "wbtw_swap_left_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 495,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "wbtw_swap_right_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "theorem",
+  "line": 517,
+  "labels": [
+   "prop:rules-for-betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "wbtw_total_of_sameRay_vsub_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "lemma",
+  "line": 1073,
+  "labels": [
+   "prop:collinear-points-and-betweenness"
   ],
   "sha256": null,
   "group": 2,

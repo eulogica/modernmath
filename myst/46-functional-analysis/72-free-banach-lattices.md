@@ -21,7 +21,8 @@ The canonical map of $X$ into a free lattice need not be isometric if $X$ is con
 order. [](#sec-isometric-canonical-maps) characterises the Banach lattices $X$ for
 which the canonical map into the free $p$-convex Banach lattice is isometric. For $1<p<\infty$
 this does not imply that $X$ is $p$-convex with constant $1$
-({prf:ref}`thm-isometric-not-convex`).
+({prf:ref}`thm-isometric-not-convex`), and for an explicit family of examples the least constant is
+computed ({prf:ref}`thm-isometric-sharp-convexity`).
 
 Isomorphic Banach spaces have lattice isomorphic free Banach lattices.
 [](#sec-nonisomorphic-generators) shows that the converse is false: there are two
@@ -2110,6 +2111,143 @@ function $F_\varepsilon$ is concave, in contradiction to
 {prf:ref}`lem-separately-concave-function`.
 :::
 
+The constant of $p$-convexity can be computed for an explicit example. By the proof of
+{prf:ref}`thm-isometric-not-convex` the norms $N$ built from $F_\varepsilon$ have the required
+properties for small $\varepsilon$. The next theorem gives a range of $\varepsilon$ and the least constant.
+
+:::{prf:theorem} Least convexity constant in an example
+:label: thm-isometric-sharp-convexity
+
+Let $1<p<\infty$ and $1/p+1/q=1$, let $n\geq3$ be an integer and $0<\varepsilon\leq1/(8p)$, and let
+$F_\varepsilon$ be the function of {prf:ref}`lem-separately-concave-function`. For
+$z\in\mathbb{R}^n$ let
+
+$$
+ N(z)=\Bigl(F_\varepsilon(|z_1|^q,|z_2|^q,|z_3|^q)+\sum_{i=4}^n|z_i|^q\Bigr)^{1/q}.
+$$
+
+1. $N$ is a norm, and $\mathbb{R}^n$ with $N$ and the coordinatewise order is a Banach lattice.
+1. Let $X$ be $\mathbb{R}^n$ with the coordinatewise order and the norm
+   $\|x\|=\max\{|\sum_ix_iz_i|:N(z)\leq1\}$. Then $X$ is a Banach lattice, the canonical map
+   $X\to\mathrm{FBL}^{(p)}(X,X_+)$ is isometric, and the least constant with which $X$ is $p$-convex is
+
+   $$
+    \Bigl(\frac{16+53\varepsilon}{16+52\varepsilon}\Bigr)^{1/q}>1 .
+   $$
+1. $(1+\frac{53}{16}\varepsilon)^{-1/q}\|x\|_p\leq\|x\|\leq\|x\|_p$ for all $x\in\mathbb{R}^n$.
+:::
+
+:::{prf:proof}
+Let $g$ be as in {prf:ref}`lem-separately-concave-function`. For nonzero $t\in[0,\infty)^3$ let
+$s=t_1+t_2+t_3$, $x=(t_1-t_2)/s$, $y=t_3/s$, and $h=y(1-y)$. Then $|x|\leq1-y$ and $0\leq h\leq\frac14$, and
+
+$$
+ g(t)=s\,(13h+x^2y^2),\qquad F_\varepsilon(t)=s\,\bigl(1+\varepsilon(13h+x^2y^2)\bigr).
+$$
+
+(1) The first derivatives of $g$ are
+
+$$
+\begin{aligned}
+ \partial_1g(t)&=y^2(13+2x-3x^2),\\
+ \partial_2g(t)&=y^2(13-2x-3x^2),\\
+ \partial_3g(t)&=13(1-y)^2+x^2y(2-3y).
+\end{aligned}
+$$
+
+They are nonnegative, the third because $x^2\leq(1-y)^2$ and $y(2-3y)\geq-1$. So
+$\partial_iF_\varepsilon\geq1$. Let $t\in(0,\infty)^3$ and $w\in\mathbb{R}^3$, and let
+$\sigma=w_1+w_2+w_3$, $a=w_1-w_2-x\sigma$, and $b=w_3-y\sigma$. A calculation gives
+
+$$
+ s\sum_{i,k}\partial_i\partial_kg(t)w_iw_k=2(ya+2xb)^2-(26+6x^2)b^2\geq-32\,b^2 .
+$$
+
+The number $b$ is the sum of $-yw_1$, $-yw_2$, and $(1-y)w_3$. By the Cauchy–Schwarz inequality
+
+$$
+ b^2\leq\bigl(y^2t_1+y^2t_2+(1-y)^2t_3\bigr)\sum_i\frac{w_i^2}{t_i}
+ =s\,h\sum_i\frac{w_i^2}{t_i}\leq\frac s4\sum_i\frac{w_i^2}{t_i} .
+$$
+
+So the second derivative of $g$ at $t$ in the direction $w$ is at least $-8\sum_iw_i^2/t_i$.
+
+Let $\Phi(z)=F_\varepsilon(|z_1|^q,|z_2|^q,|z_3|^q)$ for $z\in\mathbb{R}^3$. For
+$z\in(0,\infty)^3$ and $v\in\mathbb{R}^3$ let $t_i=z_i^q$ and $w_i=z_i^{q-1}v_i$. Then
+$w_i^2/t_i=z_i^{q-2}v_i^2$, and the second derivative of $\Phi$ at $z$ in the direction $v$ is
+
+$$
+ q(q-1)\sum_i\partial_iF_\varepsilon(t)z_i^{q-2}v_i^2
+ +\varepsilon q^2\sum_{i,k}\partial_i\partial_kg(t)w_iw_k
+ \geq q^2\Bigl(\frac1p-8\varepsilon\Bigr)\sum_iz_i^{q-2}v_i^2\geq0,
+$$
+
+since $(q-1)/q=1/p$. So $\Phi$ is convex on $(0,\infty)^3$ and by continuity on $[0,\infty)^3$. It
+increases if one of the numbers $|z_i|$ increases, and $\Phi(z)=\Phi(|z|)$. Since
+$|\lambda z+(1-\lambda)w|\leq\lambda|z|+(1-\lambda)|w|$ for $0\leq\lambda\leq1$, $\Phi$ is convex on
+$\mathbb{R}^3$. Hence $N^q$ is convex on $\mathbb{R}^n$, and the set $\{z:N(z)\leq1\}$ is convex. As
+$N(\lambda z)=|\lambda|N(z)$ for $\lambda\in\mathbb{R}$ and $N(z)\geq\|z\|_q$, $N$ is a norm. It
+depends only on the numbers $|z_i|$ and increases with each of them, so $\mathbb{R}^n$ with $N$ is a
+Banach lattice $Z$.
+
+(2) With the pairing $(x,z)\mapsto\sum_ix_iz_i$ the space $X$ is the dual of $Z$. So $X$ is a Banach
+lattice, and $X^*=Z$ because the dimension is finite ({prf:ref}`thm-dual-banach-lattice`(5)). The part
+of the proof of {prf:ref}`thm-isometric-not-convex` that shows that the canonical map is isometric
+uses only that $X^*=Z$ is a Banach lattice and that $F_\varepsilon$ is homogeneous of degree $1$,
+continuous, and concave in each variable. So {prf:ref}`thm-two-generator-criterion` applies here as well.
+
+Let $C=(16+53\varepsilon)/(16+52\varepsilon)$. By {prf:ref}`thm-convexity-duality` we have to show
+that $C^{1/q}$ is the least constant with which $Z$ is $q$-concave. Let $\gamma(y)=1+\varepsilon(13h+h^2)$
+for $y\in[0,1]$, with $h=y(1-y)$. Then $\gamma''(y)=-12\,\varepsilon(2+h)<0$, so $\gamma$ is
+concave. Let $G(0)=0$ and $G(t)=s\,\gamma(t_3/s)$ for nonzero $t\in[0,\infty)^3$. If
+$t,t'\in[0,\infty)^3$ are nonzero with the sums $s$ and $s'$, then concavity gives
+
+$$
+ G(t)+G(t')=s\,\gamma\Bigl(\frac{t_3}s\Bigr)+s'\,\gamma\Bigl(\frac{t'_3}{s'}\Bigr)
+ \leq(s+s')\,\gamma\Bigl(\frac{t_3+t'_3}{s+s'}\Bigr)=G(t+t') .
+$$
+
+Since $x^2y^2\leq h^2$, we have $F_\varepsilon\leq G$. Since $13h+x^2y^2\geq13h$ and $0\leq h\leq\frac14$,
+
+$$
+ \frac{G(t)}{F_\varepsilon(t)}\leq1+\frac{\varepsilon h^2}{1+13\varepsilon h}
+ \leq1+\frac{\varepsilon/16}{1+13\varepsilon/4}=C ,
+$$
+
+because $h^2/(1+13\varepsilon h)$ increases with $h$. Hence
+
+$$
+ \sum_jF_\varepsilon(t^{(j)})\leq\sum_jG(t^{(j)})\leq G\Bigl(\sum_jt^{(j)}\Bigr)
+ \leq C\,F_\varepsilon\Bigl(\sum_jt^{(j)}\Bigr)
+$$
+
+for all finite families $t^{(1)},\dots,t^{(m)}$ in $[0,\infty)^3$. Let $z^{(1)},\dots,z^{(m)}\in Z$ and
+apply this to the vectors $t^{(j)}$ with the coordinates $|z^{(j)}_i|^q$ for $i\leq3$. As $C\geq1$,
+adding the terms with $i\geq4$ gives
+
+$$
+ \sum_jN(z^{(j)})^q\leq C\,N\Bigl(\Bigl(\sum_j|z^{(j)}|^q\Bigr)^{1/q}\Bigr)^q .
+$$
+
+So $Z$ is $q$-concave with constant $C^{1/q}$.
+
+Let $z$ and $z'$ be the vectors in $\mathbb{R}^n$ whose first three coordinates are $(1,0,1)$ and
+$(0,1,1)$ and whose other coordinates are $0$. Since
+$F_\varepsilon(1,0,1)=F_\varepsilon(0,1,1)=2+\frac{53}8\varepsilon$ and
+$F_\varepsilon(1,1,2)=4+13\varepsilon$,
+
+$$
+ N(z)^q+N(z')^q=\frac{16+53\varepsilon}4=C\,(4+13\varepsilon)
+ =C\,N\bigl((|z|^q+|z'|^q)^{1/q}\bigr)^q .
+$$
+
+So $Z$ is not $q$-concave with a smaller constant.
+
+(3) As $0\leq13h+x^2y^2\leq13h+h^2\leq\frac{53}{16}$, we have
+$\|z\|_q\leq N(z)\leq(1+\frac{53}{16}\varepsilon)^{1/q}\|z\|_q$ for $z\in\mathbb{R}^n$. The assertion
+follows because $\|x\|_p=\max\{|\sum_ix_iz_i|:\|z\|_q\leq1\}$ ({prf:ref}`thm-lp-duals`).
+:::
+
 The next proposition shows that the conditions $n\geq3$ and $p<\infty$ are necessary in
 {prf:ref}`thm-isometric-not-convex`. For $p=1$ every Banach lattice is $p$-convex with constant
 $1$.
@@ -2560,11 +2698,11 @@ holds; the proof gives the inequality with $E$ and $G$ interchanged. The preprin
 De Jeu and Jiang proved {prf:ref}`prop-free-canonical-map` and raised two questions about it: for a convenient general criterion for $j$ to
 be isometric if $C\neq\{0\}$ (remark after Corollary 5.11 of {cite}`DeJeuJiang2026`), and whether $X$ is $\mathcal{D}$-convex if $X$ is a
 Banach lattice, $C=X_+$, and $j$ is isometric (Remark 5.15 of {cite}`DeJeuJiang2026`). A second preprint of Lupini of 2026 answers the
-second question in the negative; it contains the results of [](#sec-isometric-canonical-maps) {cite:p}`LupiniIsometricMaps2026`. The formula
+second question in the negative; it contains the results of [](#sec-isometric-canonical-maps) other than {prf:ref}`thm-isometric-sharp-convexity` {cite:p}`LupiniIsometricMaps2026`. The formula
 with contractions into $\ell^p_2$ in {prf:ref}`thm-exact-dual-criterion` is the case $m=n=1$ of (Proposition 6.7 of {cite}`DeJeuJiang2026`).
 {prf:ref}`ex-isometric-with-constant` is in the preprint for $p=2$. In place of $F_\varepsilon$ the preprint has another function: a small
 oscillating term, homogeneous of degree $1$ and supported near the centre of the simplex, is added to $(t_1^a+t_2^a+t_3^a)^{1/a}$ for some
-$a<1$ close to $1$ (Lemma 4.1 of {cite}`LupiniIsometricMaps2026`). For the duality of convexity and concavity see also García-Sánchez
+$a<1$ close to $1$ (Lemma 4.1 of {cite}`LupiniIsometricMaps2026`). The least constant and the range of $\varepsilon$ in {prf:ref}`thm-isometric-sharp-convexity` are proved here; they are not in the preprint. For the duality of convexity and concavity see also García-Sánchez
 (Theorem 4.1 of {cite}`GarciaSanchez2026`). The space of {prf:ref}`ex-upper-estimate-not-isometric` was found by García-Sánchez, Leung,
 Taylor, and Tradacete (Example 3.4 of {cite}`GarciaSanchezEtAl2026`); an earlier paper states its property without proof (Remark 3.4 of
 {cite}`GarciaSanchezEtAl2025`).
