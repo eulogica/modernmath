@@ -392,19 +392,28 @@ time. So this number of rooms is sufficient, and the rooms can be assigned in th
 
 Brooks proved his theorem in 1941 (Theorem 5.2.4 of {cite}`Diestel2025`). His own proof exchanges
 colours in a greedy colouring (Chapter 4, Section 4.1 of {cite}`HandbookCombinatorics1995`). The
-proof with a suitable order of the vertices is due to Lovász (pp. 269–270 of {cite}`Lovasz1975`).
-Instead of blocks we use here components with the least number of vertices. The bound in
-{prf:ref}`thm-colouring-number` was found by Szekeres and Wilf in 1968 (Chapter 4, Section 4.2 of
-{cite}`HandbookCombinatorics1995`). {prf:ref}`thm-nordhaus-gaddum` is due to Nordhaus and Gaddum,
-in 1956. There are many similar theorems for other numbers that belong to a graph and its
-complement (Section 1 of {cite}`FurediKostochkaSkrekovskiStiebitzWest2005`). Mycielski found his
-construction in 1955 (Chapter 4, Section 2 of {cite}`HandbookCombinatorics1995`).
+proof with a suitable order of the vertices is from a paper of Lovász of 1975. He remarks that
+Ponstein had used a related idea in 1969 (pp. 269–270 of {cite}`Lovasz1975`). Instead of blocks we
+use here components with the least number of vertices. The bound in {prf:ref}`thm-colouring-number`
+was found by Szekeres and Wilf in 1968 (Chapter 4, Section 4.2 of
+{cite}`HandbookCombinatorics1995`).
+
+{prf:ref}`thm-nordhaus-gaddum` is named after Nordhaus and Gaddum, whose paper appeared in 1956.
+There are many similar theorems for other numbers that belong to a graph and its complement
+(Section 1 of {cite}`FurediKostochkaSkrekovskiStiebitzWest2005`). The lower bound for the product is
+older. It is a special case of a theorem of Zykov, from 1949, on the union of several graphs
+(Chapter 2, §1, Theorem 2, of {cite}`Zykov1949`). Mycielski found his construction in 1955.
+Before him Descartes and Zykov had constructed graphs without triangles whose chromatic number is
+arbitrarily large (Chapter 4, Section 2 of {cite}`HandbookCombinatorics1995`; Chapter 3, §3,
+Theorem 8, of {cite}`Zykov1949`).
 
 Roy proved both parts of {prf:ref}`thm-gallai-roy` in 1967. The first one had been conjectured by
 Berge, and Vitaver had proved it in 1962 for orientations without directed cycles (pp. 129–132 of
 {cite}`Roy1967`). Gallai's paper with the same theorem appeared in 1968 (Chapter 1, Section 4 of
-{cite}`HandbookCombinatorics1995`). Fractional colourings were introduced in 1973, in connection
-with the four colour problem (Section 1 of {cite}`DvorakSereniVolec2014`).
+{cite}`HandbookCombinatorics1995`). {prf:ref}`cor-tournament-hamiltonian-path` was proved by Rédei
+in 1934 (Chapter 1, Section 3.1 of {cite}`HandbookCombinatorics1995`). Fractional colourings were
+introduced in 1973, in connection with the four colour problem (Section 1 of
+{cite}`DvorakSereniVolec2014`).
 
 To decide whether a graph is $3$-colourable is an NP-complete problem (Section 7.1, after
 Theorem 7.2, of {cite}`Schrijver2017`). So no method is known that finds a good order of the

@@ -193,6 +193,8 @@ have the same colour, but it does not give an example.
 
 \begin{theorem}[Small Ramsey numbers]\label{thm:small-ramsey-numbers}
 \uses{def:ramsey-number}
+\origin{\cite[Section~7.2, p.~83, with Theorem~7.3]{Promel2013} (for $R(3,3)=6$, $R(3,4)\leq9$, and $R(4,4)=18$; the
+  check of the graph that gives $R(4,4)>17$ is left to the reader)}
 We have
 \[
 R(3,3)=6,\qquad R(3,4)=9,\qquad R(3,5)=14,\qquad R(4,4)=18.
@@ -246,7 +248,9 @@ sets to cliques. So there is no independent set with $4$ elements either, and $R
 
 \begin{theorem}[Triangles and several colours]\label{thm:ramsey-number-three-colours}
 \uses{def:ramsey-number}
-\origin{\cite[Theorem~0.1.4]{Zhao2023} (for the existence in (1))}
+\origin{\cite[Theorem~0.1.4]{Zhao2023} (for the existence in (1)); \cite[Section~7.5, pp.~94--95]{Promel2013} (a
+  sketch, for the recursive bound in (1) and for (2); that the colouring has no triangle of one colour is left to the
+  reader)}
 For $r\geq1$ let $T_r=R(3,\dots,3)$ with $r$ entries.
 \begin{enumerate}
 \item We have $T_1=3$, and $T_r\leq r(T_{r-1}-1)+2$ for $r\geq2$. So

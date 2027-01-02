@@ -201,6 +201,9 @@ by the Cauchy--Schwarz inequality.
 
 \begin{theorem}[Nordhaus--Gaddum theorem]\label{thm:nordhaus-gaddum}
 \uses{def:graph-colouring, def:graph}
+\earliest{\cite[Chapter~2, \S1, Theorem~2, p.~167]{Zykov1949} (for the inequality $n\leq\chi(G)\,\chi(\overline G)$: by
+  the theorem the chromatic number of a union of graphs is at most the product of their chromatic numbers, and the union
+  of $G$ and $\overline G$ is a complete graph with $n$ vertices)}
 Let $G$ be a graph with $n\geq1$ vertices. Then
 \[
 2\sqrt n\leq\chi(G)+\chi(\overline G)\leq n+1\qquad\text{and}\qquad n\leq\chi(G)\,\chi(\overline G)\leq\Bigl(\frac{n+1}2\Bigr)^2.
@@ -233,6 +236,7 @@ $\chi(G)=q$, and $\overline G$ consists of $q$ complete graphs with $q$ vertices
 
 \begin{theorem}[Mycielski's construction]\label{thm:mycielski-construction}
 \uses{def:graph-colouring, def:graph-clique}
+\earliest{\cite[Chapter~3, \S3, Theorem~8, pp.~178--179]{Zykov1949} (for the last assertion, by another construction)}
 \origin{\cite[Chapter~4, Theorem~2.1, p.~239]{HandbookCombinatorics1995} (for the last assertion, by another construction)}
 Let $G$ be a graph with the vertices $v_1,\dots,v_n$. Let $M(G)$ be the graph with the vertices
 $v_1,\dots,v_n,u_1,\dots,u_n,w$ whose edges are the edges of $G$, the edges $u_iv_j$ for all $i$ and $j$ such that
@@ -297,6 +301,8 @@ adjacent vertices with $c(u)<c(v)$. This is an orientation, and the colours incr
 
 \begin{corollary}[Directed paths in tournaments]\label{cor:tournament-hamiltonian-path}
 \uses{thm:gallai-roy}
+\origin{\cite[Chapter~1, Theorem~3.1 and Lemma~3.2, pp.~28--29]{HandbookCombinatorics1995}}
+\othername{\cite[Chapter~1, Theorem~3.1, p.~28]{HandbookCombinatorics1995}: \emph{Rédei's theorem}}
 Every orientation of a complete graph with $n\geq1$ vertices has a directed path that contains all the vertices.
 \end{corollary}
 
@@ -393,16 +399,24 @@ time. So this number of rooms is sufficient, and the rooms can be assigned in th
 
 Brooks proved his theorem in 1941 \cite[Theorem~5.2.4]{Diestel2025}. His own proof exchanges colours in a greedy
 colouring \cite[Chapter~4, Section~4.1]{HandbookCombinatorics1995}. The proof with a suitable order of the vertices is
-due to Lovász \cite[pp.~269--270]{Lovasz1975}. Instead of blocks we use here components with the least number of
-vertices. The bound in Theorem~\ref{thm:colouring-number} was found by Szekeres and Wilf in 1968 \cite[Chapter~4,
-Section~4.2]{HandbookCombinatorics1995}. Theorem~\ref{thm:nordhaus-gaddum} is due to Nordhaus and Gaddum, in 1956.
-There are many similar theorems for other numbers that belong to a graph and its complement
-\cite[Section~1]{FurediKostochkaSkrekovskiStiebitzWest2005}. Mycielski found his construction in 1955 \cite[Chapter~4,
-Section~2]{HandbookCombinatorics1995}.
+from a paper of Lovász of 1975. He remarks that Ponstein had used a related idea in 1969
+\cite[pp.~269--270]{Lovasz1975}. Instead of blocks we use here components with the least number of vertices. The bound
+in Theorem~\ref{thm:colouring-number} was found by Szekeres and Wilf in 1968 \cite[Chapter~4,
+Section~4.2]{HandbookCombinatorics1995}.
+
+Theorem~\ref{thm:nordhaus-gaddum} is named after Nordhaus and Gaddum, whose paper appeared in 1956. There are many
+similar theorems for other numbers that belong to a graph and its complement
+\cite[Section~1]{FurediKostochkaSkrekovskiStiebitzWest2005}. The lower bound for the product is older. It is a special
+case of a theorem of Zykov, from 1949, on the union of several graphs \cite[Chapter~2, \S1, Theorem~2]{Zykov1949}.
+Mycielski found his construction in 1955. Before him Descartes and Zykov had constructed graphs without triangles whose
+chromatic number is arbitrarily large \cite[Chapter~4, Section~2]{HandbookCombinatorics1995}, \cite[Chapter~3, \S3,
+Theorem~8]{Zykov1949}.
 
 Roy proved both parts of Theorem~\ref{thm:gallai-roy} in 1967. The first one had been conjectured by Berge, and Vitaver
 had proved it in 1962 for orientations without directed cycles \cite[pp.~129--132]{Roy1967}.
 Gallai's paper with the same theorem appeared in 1968 \cite[Chapter~1, Section~4]{HandbookCombinatorics1995}.
+Corollary~\ref{cor:tournament-hamiltonian-path} was proved by Rédei in 1934 \cite[Chapter~1,
+Section~3.1]{HandbookCombinatorics1995}.
 Fractional colourings were introduced in 1973, in connection with the four colour problem
 \cite[Section~1]{DvorakSereniVolec2014}.
 
