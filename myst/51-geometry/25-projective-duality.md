@@ -517,9 +517,11 @@ four hyperplanes of a pencil (Section 6.5, pp. 130–132 of {cite}`BergerM1987`)
 Von Staudt considered the polarities of a plane in his book of 1847. He defined conjugate points, and the triangles of which every vertex
 is the pole of the opposite side (Nos. 235 to 239, pp. 132–134 of {cite}`Staudt1847`). Veblen and Young define a correlation of a plane by
 means of projectivities, describe it by a matrix, and show that a correlation that exchanges the vertices of a triangle with the opposite
-sides is a polarity (Sections 93 and 94, pp. 262–266 of {cite}`VeblenYoung1910`). In a space of dimension $3$ they obtain the null systems
-from sets of lines, the linear complexes, and prove that every bijection between the points and the planes in which every point lies in its
-plane, and which preserves incidence, is a null system (Section 108, pp. 324–325 of {cite}`VeblenYoung1910`).
+sides is a polarity (Sections 93 and 94, pp. 262–266 of {cite}`VeblenYoung1910`). In real space Möbius described in 1833 a duality in which
+every point lies in the plane that belongs to it. He found the form of its equation, and he studied the lines that belong to themselves
+(Sections 4, 5, and 16 to 18, pp. 320–322 and 334–336 of {cite}`Moebius1833`). In a space of dimension $3$ Veblen and Young obtain the null
+systems from sets of lines, the linear complexes, and prove that every bijection between the points and the planes in which every point
+lies in its plane, and which preserves incidence, is a null system (Section 108, pp. 324–325 of {cite}`VeblenYoung1910`).
 
 Brauer proved this for projective spaces of arbitrary dimension over every field (Section 5, p. 252 of {cite}`Brauer1936`). He allowed
 correlations that are given by a linear map together with an automorphism of the field, and he showed that the ones of period $2$ belong to

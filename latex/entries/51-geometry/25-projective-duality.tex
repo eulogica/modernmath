@@ -113,8 +113,8 @@ $\mathbb{P}(V)$ is then the hyperplane $p^0$ of $\mathbb{P}(V^*)$.
 
 \begin{proposition}[Pencils of hyperplanes]\label{prop:pencils-of-hyperplanes}
 \uses{def:dual-projective-space, def:cross-ratio}
-\earliest{\cite[Theorem~14, p.~162]{VeblenYoung1910} (for lines of a plane and for planes of a space)}
-\origin{\cite[Propositions~6.5.2 to~6.5.4, pp.~130--131]{BergerM1987}}
+\earliest{\cite[Propositions~6.5.2 to~6.5.4, pp.~130--131]{BergerM1987}}
+\otherhypotheses{\cite[Theorem~14, p.~162]{VeblenYoung1910} (for lines of a plane and for planes of a space)}
 Let $n\geq1$, and let $B$ be a projective subspace of $\mathbb{P}(V)$ of dimension $n-2$. The set of the hyperplanes that contain $B$ is
 called the \emph{pencil} of hyperplanes with the \emph{base} $B$. By Theorem~\ref{thm:projective-duality} it corresponds to the line $B^0$
 of $\mathbb{P}(V^*)$, and every line of $\mathbb{P}(V^*)$ comes from exactly one pencil in this way. So four hyperplanes of a pencil of
@@ -167,7 +167,7 @@ both cross-ratios of four lines through $O$ are equal to the cross-ratio of thei
 
 \begin{proposition}[Projective maps and hyperplanes]\label{prop:dual-projective-maps}
 \uses{def:dual-projective-space, prop:projective-maps}
-\origin{\cite[Section~67, pp.~187--190, and Theorem~12, p.~200]{VeblenYoung1910} (items (1) and (2), for dimensions $2$ and $3$)}
+\otherhypotheses{\cite[Section~67, pp.~187--190, and Theorem~12, p.~200]{VeblenYoung1910} (items (1) and (2), for dimensions $2$ and $3$)}
 Let $V$ and $W$ be vector spaces of dimension $n+1$ over $K$, and let $\gamma=\mathbb{P}(f)$ with a bijective linear map $f\colon V\to W$.
 Let $\gamma^\vee=\mathbb{P}((f^*)^{-1})\colon\mathbb{P}(V^*)\to\mathbb{P}(W^*)$, where $f^*\colon W^*\to V^*$ is the transpose of $f$.
 \begin{enumerate}
@@ -212,8 +212,9 @@ $a_0x_0+(a_1-a_0)x_1=0$. Indeed the first one is the point $[a_1,-a_0]$, and its
 
 \begin{theorem}[Principle of duality]\label{thm:principle-of-duality}
 \uses{thm:projective-duality, def:cross-ratio}
-\earliest{\cite[Theorems~11 and~12, pp.~28--29]{VeblenYoung1910} (for spaces of dimension $3$ and for their planes, from axioms)}
-\origin{\cite[Theorem~7, p.~84]{GruenbergWeir1977}; \cite[Section~26, pp.~316--317]{Sernesi1989} (for points and hyperplanes)}
+\earliest{\cite[Theorem~7, p.~84]{GruenbergWeir1977}}
+\origin{\cite[Section~26, pp.~316--317]{Sernesi1989} (for points and hyperplanes)}
+\otherhypotheses{\cite[Theorems~11 and~12, pp.~28--29]{VeblenYoung1910} (for spaces of dimension $3$ and for their planes, from axioms)}
 Let $K$ be a field, and let $V$ be a vector space of finite dimension $n+1\geq1$ over $K$. Let $\mathcal{S}(V)^{\mathrm{op}}$ be the set
 $\mathcal{S}(V)$ with the reversed order, in which $S$ is below $T$ if $T\subseteq S$.
 \begin{enumerate}
@@ -347,7 +348,7 @@ $p^\kappa=\{[x]:x_0=0\}=\{[0,1]\}$, and the point $q=[0,1]$ has $q^\kappa=\{[x]:
 
 \begin{proposition}[Conjugate points on a line]\label{prop:conjugate-points-on-a-line}
 \uses{def:correlation, def:harmonic-points, def:bilinear-orthogonal-complement}
-\origin{\cite[Section~44, Theorems~13 and~18, pp.~120 and~124]{VeblenYoung1910} (items (1) and (2), for the polarity of a conic)}
+\otherhypotheses{\cite[Section~44, Theorems~13 and~18, pp.~120 and~124]{VeblenYoung1910} (items (1) and (2), for the polarity of a conic)}
 Let $B$ be a symmetric or alternating bilinear form on $V$, which can be degenerate. We call points $[v]$ and $[w]$ of $\mathbb{P}(V)$
 \emph{conjugate} for $B$ if $B(v,w)=0$, and we call $[v]$ \emph{absolute} if $B(v,v)=0$. Let $\ell=\mathbb{P}(W)$ be a line of
 $\mathbb{P}(V)$.
@@ -424,8 +425,10 @@ symmetric and alternating, and hence $0$, because $2\neq0$.
 \uses{def:correlation}
 \othername{\cite[Theorem~22, p.~324]{VeblenYoung1910}: \emph{null system}}
 \earliest{\cite[Section~5, p.~252]{Brauer1936} (item (1), also for bijections that are given by semilinear maps)}
-\origin{\cite[Theorem~22, p.~324, and Theorem~24 with its corollary, pp.~324--325]{VeblenYoung1910} (item (3), and null polarities of a
-  space of dimension $3$); \cite[Theorem~2, pp.~102--103, and Section~5.5, p.~110]{GruenbergWeir1977}}
+\origin{\cite[Theorem~24 with its corollary, pp.~324--325]{VeblenYoung1910} (item (3)); \cite[Theorem~2, pp.~102--103, and Section~5.5,
+  p.~110]{GruenbergWeir1977}}
+\otherhypotheses{\cite[Sections~4 and~5, pp.~320--322, and Sections~16 to~18, pp.~334--336]{Moebius1833} (items (1) and (3), in real space
+  without the points at infinity); \cite[Theorem~22, p.~324]{VeblenYoung1910} (item (1), for dimension $3$)}
 Let $K$ be a field of any characteristic, and let $n\geq1$.
 \begin{enumerate}
 \item A correlation $\kappa_B$ is a null polarity if and only if $B$ is alternating. Every null polarity is a polarity. There is a null
@@ -509,9 +512,11 @@ hyperplanes of a pencil \cite[Section~6.5, pp.~130--132]{BergerM1987}.
 Von Staudt considered the polarities of a plane in his book of 1847. He defined conjugate points, and the triangles of which every vertex
 is the pole of the opposite side \cite[Nos.~235 to~239, pp.~132--134]{Staudt1847}. Veblen and Young define a correlation of a plane by
 means of projectivities, describe it by a matrix, and show that a correlation that exchanges the vertices of a triangle with the opposite
-sides is a polarity \cite[Sections~93 and~94, pp.~262--266]{VeblenYoung1910}. In a space of dimension $3$ they obtain the null systems from
-sets of lines, the linear complexes, and prove that every bijection between the points and the planes in which every point lies in its
-plane, and which preserves incidence, is a null system \cite[Section~108, pp.~324--325]{VeblenYoung1910}.
+sides is a polarity \cite[Sections~93 and~94, pp.~262--266]{VeblenYoung1910}. In real space Möbius described in 1833 a duality in which
+every point lies in the plane that belongs to it. He found the form of its equation, and he studied the lines that belong to themselves
+\cite[Sections~4, 5, and~16 to~18, pp.~320--322 and~334--336]{Moebius1833}. In a space of dimension $3$ Veblen and Young obtain the null
+systems from sets of lines, the linear complexes, and prove that every bijection between the points and the planes in which every point
+lies in its plane, and which preserves incidence, is a null system \cite[Section~108, pp.~324--325]{VeblenYoung1910}.
 
 Brauer proved this for projective spaces of arbitrary dimension over every field \cite[Section~5, p.~252]{Brauer1936}. He allowed
 correlations that are given by a linear map together with an automorphism of the field, and he showed that the ones of period $2$ belong to

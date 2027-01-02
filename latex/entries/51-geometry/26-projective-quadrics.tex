@@ -96,8 +96,8 @@ space.
 
 \begin{proposition}[Hypersurfaces and lines]\label{prop:hypersurfaces-and-lines}
 \uses{def:projective-space, def:projective-subspace}
-\earliest{\cite[Theorem~33.5, pp.~386--387]{Sernesi1989} (for curves of a plane)}
-\origin{\cite[Section~33, pp.~385--387]{Sernesi1989} (for curves of a plane)}
+\earliest{\cite[Section~33 and Theorem~33.5, pp.~385--387]{Sernesi1989} (for curves of a plane; for $n\geq3$ we can restrict $F$ to a plane
+  that contains $\ell$)}
 Let $K$ be an arbitrary field, let $n\geq1$, and let $F\in K[X_0,\dots,X_n]$ be homogeneous of degree $d\geq1$. Let $\ell$ be a line of
 $\mathbb{P}^n(K)$, let $[a]$ and $[b]$ be different points of $\ell$, and let
 \[
@@ -139,8 +139,9 @@ As $d\geq1$, there is a point with a positive multiplicity.
 
 \begin{theorem}[Projective classification of quadrics]\label{thm:projective-classification-of-quadrics}
 \uses{def:projective-quadric, def:quadratic-signature, prop:gram-matrix}
-\earliest{\cite[Section~30.5, pp.~357--358]{Sernesi1989} (over algebraically closed fields and over $\mathbb{R}$)}
-\origin{\cite[Theorems~30.2 and~30.3, pp.~356--357]{Sernesi1989} (for conics)}
+\earliest{\cite[Section~30.5, pp.~357--358]{Sernesi1989} (item (3))}
+\otherhypotheses{\cite[Section~30.5, pp.~357--358]{Sernesi1989} (item (4), over $\mathbb{R}$); \cite[Theorems~30.2 and~30.3,
+  pp.~356--357]{Sernesi1989} (for conics)}
 Let $K$ be a field of characteristic different from $2$, and let $n\geq1$.
 \begin{enumerate}
 \item Let $[Q]$ and $[Q']$ be quadrics in projective spaces of dimension $n$ over $K$, and let $G$ and $G'$ be the matrices of $Q$ and $Q'$
@@ -194,7 +195,7 @@ there are in addition the types $(4,0)$, $(3,1)$, and $(2,2)$.
 \begin{proposition}[Quadrics and lines]\label{prop:quadrics-and-lines}
 \uses{def:projective-quadric, def:quadratic-radical}
 \earliest{\cite[Section~5.6, p.~112]{GruenbergWeir1977}}
-\origin{\cite[Lecture~22, p.~283]{Harris1992} (tangent hyperplanes)}
+\otherhypotheses{\cite[Lecture~22, p.~283]{Harris1992} (tangent hyperplanes, over algebraically closed fields)}
 Let $K$ be a field of characteristic different from $2$, and let $[Q]$ be a quadric in $\mathbb{P}(V)$ with the bilinear form $B$.
 \begin{enumerate}
 \item Let $[a]$ and $[b]$ be different points of a line $\ell$, and let $\delta=B(a,b)^2-Q(a)Q(b)$. Exactly one of the following holds:
@@ -246,9 +247,9 @@ For $n=1$ the tangent hyperplane of a nonsingular point $p$ is the point $p$.
 
 \begin{theorem}[Polar hyperplanes]\label{thm:polar-hyperplanes}
 \uses{prop:quadrics-and-lines, def:harmonic-points, def:correlation}
-\earliest{\cite[Section~104, Theorem~8, pp.~302--303]{VeblenYoung1910} (for the quadrics with two families of lines in a space of
-  dimension $3$)}
-\origin{\cite[No.~249, pp.~139--140]{Staudt1847} (for conics); \cite[Lecture~22, p.~283]{Harris1992} (the points of contact)}
+\otherhypotheses{\cite[No.~249, pp.~139--140]{Staudt1847} (for conics, in real geometry); \cite[Section~104, Theorem~8,
+  pp.~302--303]{VeblenYoung1910} (for the quadrics with two families of lines in a space of dimension $3$); \cite[Lecture~22,
+  p.~283]{Harris1992} (the points of contact, over algebraically closed fields)}
 Let $K$ be a field of characteristic different from $2$, and let $[Q]$ be a quadric in $\mathbb{P}(V)$ with the bilinear form $B$. For a
 point $p=[v]$ that does not belong to the vertex the hyperplane
 \[
@@ -295,9 +296,9 @@ $q\in p^\perp$. So the tangents that pass through $p$ touch the quadric in the n
 
 \begin{proposition}[Projection of a quadric from a point]\label{prop:projection-of-a-quadric}
 \uses{prop:quadrics-and-lines}
-\earliest{\cite[Theorem~6.13, pp.~87--88]{Cameron1991} (for the number of points); \cite[Theorem~11.5, pp.~140--141]{Taylor1992} (for the
-  number of points)}
-\origin{\cite[Lecture~22, p.~284]{Harris1992} (the projection of a conic)}
+\earliest{\cite[Theorem~6.13, pp.~87--88]{Cameron1991} (item (4))}
+\origin{\cite[Theorem~11.5, pp.~140--141]{Taylor1992} (item (4))}
+\otherhypotheses{\cite[Lecture~22, p.~284]{Harris1992} (the projection of a conic, over algebraically closed fields)}
 Let $K$ be a field of characteristic different from $2$, and let $p=[e]$ be a nonsingular point of a quadric $[Q]$ in $\mathbb{P}(V)$.
 \begin{enumerate}
 \item There are $f\in V$ and a linear subspace $U$ of $V$ with $\dim U=n-1$ such that $V=Ke\oplus Kf\oplus U$ and
@@ -396,7 +397,7 @@ points of the conic $(x_0+x_1)x_2=0$, which has rank $2$.
 
 \begin{proposition}[Degenerate quadrics]\label{prop:degenerate-quadrics}
 \uses{def:projective-quadric}
-\origin{\cite[Chapter~2, Section~1.4, p.~94]{Shafarevich2013} (part (1), over algebraically closed fields)}
+\otherhypotheses{\cite[Chapter~2, Section~1.4, p.~94]{Shafarevich2013} (item (1), over algebraically closed fields)}
 Let $K$ be a field of characteristic different from $2$, and let $[Q]$ be a quadric of rank $r$ in $\mathbb{P}(V)$ with the vertex $S$.
 \begin{enumerate}
 \item Let $U$ be a linear subspace with $V=U\oplus\operatorname{rad}Q$. Then $\dim U=r$, and the restriction of $Q$ to $U$ is nondegenerate.
@@ -443,7 +444,7 @@ a nondegenerate quadric in $\mathbb{P}(U)$.
 \begin{theorem}[Projective subspaces of a quadric]\label{thm:linear-subspaces-of-quadrics}
 \uses{def:projective-quadric, def:quadratic-signature}
 \earliest{\cite[Theorems~3.10 and~3.11, p.~122]{Artin1957}}
-\origin{\cite[Theorem~22.13, pp.~292--293]{Harris1992} (over algebraically closed fields)}
+\origin{\cite[Theorem~22.13, pp.~292--293]{Harris1992} (item (3))}
 Let $K$ be a field of characteristic different from $2$, and let $[Q]$ be a nondegenerate quadric in $\mathbb{P}(V)$, where $\dim V=n+1$.
 \begin{enumerate}
 \item A projective subspace $\mathbb{P}(W)$ of $\mathbb{P}(V)$ is contained in $Z(Q)$ if and only if $W\subseteq W^\perp$. In this case its
@@ -487,7 +488,7 @@ The vectors $e_j+e_{p+j}$ with $0\leq j<q$ span a subspace of dimension $q$ on w
 \othername{\cite[Section~103, p.~299]{VeblenYoung1910}: \emph{conjugate reguli}; \cite[Section~4.1, p.~43]{Cameron1991}: \emph{opposite
   reguli}; \cite[Lecture~22, p.~285]{Harris1992}: \emph{rulings}}
 \earliest{\cite[Theorem~3, p.~299]{VeblenYoung1910}}
-\origin{\cite[Lecture~22, p.~285]{Harris1992} (over algebraically closed fields)}
+\otherhypotheses{\cite[Lecture~22, p.~285]{Harris1992} (over algebraically closed fields)}
 Let $K$ be a field of characteristic different from $2$. Let $M_2(K)$ be the space of the matrices with two rows and two columns. It has the
 dimension $4$, and $\det$ is a nondegenerate quadratic form on it.
 \begin{enumerate}
@@ -561,7 +562,7 @@ contain points but no lines. An ellipsoid, for example the sphere $x_1^2+x_2^2+x
 \othername{\cite[Section~103, p.~299]{VeblenYoung1910}: \emph{regulus} (for the set of the lines that meet the three lines);
   \cite[Section~4.1, p.~43]{Cameron1991}: \emph{regulus}}
 \earliest{\cite[Theorem~1, p.~298]{VeblenYoung1910} (for the lines that meet the three lines)}
-\origin{\cite[Example~8.36, p.~96]{Harris1992} (over algebraically closed fields)}
+\otherhypotheses{\cite[Example~8.36, p.~96]{Harris1992} (over algebraically closed fields)}
 Let $K$ be a field of characteristic different from $2$, and let $\ell_1$, $\ell_2$, and $\ell_3$ be pairwise disjoint lines of a
 projective space of dimension $3$ over $K$. There is exactly one quadric $[Q]$ with $\ell_1\cup\ell_2\cup\ell_3\subseteq Z(Q)$. It is
 nondegenerate. The lines $\ell_1$, $\ell_2$, and $\ell_3$ belong to the same of the two families of lines in $Z(Q)$, and the other family
@@ -595,8 +596,8 @@ it meets $\ell_1$, and also to $\ell_2$. So $m$ is a line $A_a$.
 
 \begin{proposition}[The dual quadric]\label{prop:dual-quadric}
 \uses{def:projective-quadric, prop:quadrics-and-lines, def:dual-projective-space}
-\earliest{\cite[Section~99, Theorem~10, p.~284]{VeblenYoung1910} (for conics)}
-\origin{\cite[Lecture~22, p.~283]{Harris1992} (the map that takes a point to its tangent hyperplane)}
+\otherhypotheses{\cite[Section~99, Theorem~10, p.~284]{VeblenYoung1910} (for conics); \cite[Lecture~22, p.~283]{Harris1992} (the map that
+  takes a point to its tangent hyperplane, over algebraically closed fields)}
 Let $K$ be a field of characteristic different from $2$, and let $[Q]$ be a nondegenerate quadric in $\mathbb{P}(V)$. Let $f\colon V\to V^*$
 be the bijective linear map that takes $v$ to the linear form $w\mapsto B(w,v)$, and let $Q^*(\varphi)=Q(f^{-1}(\varphi))$ for $\varphi\in
 V^*$.
@@ -668,8 +669,8 @@ by a polynomial of degree $2$, and every polynomial of degree $2$ in $n$ variabl
 
 \begin{theorem}[Affine classification of quadrics]\label{thm:affine-classification-of-quadrics}
 \uses{def:affine-quadric, def:quadratic-signature, def:affine-subspace}
-\earliest{\cite[Proposition~12, p.~118]{GruenbergWeir1977} (part (1))}
-\origin{\cite[Theorem~31.1, pp.~361--364]{Sernesi1989} (for conics)}
+\earliest{\cite[Proposition~12, p.~118]{GruenbergWeir1977} (item (1))}
+\otherhypotheses{\cite[Theorem~31.1, pp.~361--364]{Sernesi1989} (for conics)}
 Let $K$ be a field of characteristic different from $2$, and let $[F]$ be an affine quadric in an affine space $P$ of dimension $n\geq1$
 over $K$. Let $s\geq1$ be the rank of $F_\infty$, and let $r$ be the rank of $\hat F$.
 \begin{enumerate}
@@ -745,7 +746,7 @@ $x_1^2=0$, $x_1^2=1$, $-x_1^2=1$, $x_1^2=x_2$, $x_1^2+x_2^2=0$, $x_1^2-x_2^2=0$,
 \uses{def:affine-quadric, thm:affine-classification-of-quadrics, def:euclidean-space, prop:cartesian-coordinates}
 \othername{\cite[Section~6.3, Theorem~1, p.~137]{GruenbergWeir1977}: \emph{principal axes theorem} (for the part on quadratic forms)}
 \earliest{\cite[Section~6.3, Theorem~2, pp.~138--139]{GruenbergWeir1977} (the equations)}
-\origin{\cite[Theorem~31.3, pp.~365--366]{Sernesi1989} (for conics)}
+\otherhypotheses{\cite[Theorem~31.3, pp.~365--366]{Sernesi1989} (for conics)}
 Let $[F]$ be an affine quadric in a Euclidean affine space $E$ of dimension $n\geq1$, and let $s$ be the rank of $F_\infty$.
 \begin{enumerate}
 \item There are Cartesian coordinates $x_1,\dots,x_n$ of $E$ and numbers $\lambda_i\in\mathbb{R}^\times$ for $1\leq i\leq s$ such that

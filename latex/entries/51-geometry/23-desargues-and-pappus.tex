@@ -73,10 +73,12 @@ side, and that a vertex of one triangle lies on a side of the other. The two tri
 
 \begin{theorem}[Theorem of Desargues]\label{thm:desargues}
 \uses{def:triangles-in-perspective, def:projective-space, def:projective-subspace}
-\earliest{\cite[No.~90, p.~41]{Staudt1847} (in the plane of real geometry, completed by its points at infinity)}
-\origin{\cite[Theorem~1, p.~41]{VeblenYoung1910} (from axioms for spaces of dimension at least $3$); \cite[Theorem~8,
-  pp.~38--39]{GruenbergWeir1977} (by this calculation); \cite[p.~100]{Artin1957} (in the plane, over skew fields); \cite[Proposition~1.4,
-  pp.~4--5]{Cameron1991} (over skew fields)}
+\earliest{\cite[Theorem~1, p.~41]{VeblenYoung1910} (from axioms that hold in the spaces of dimension at least $3$, and every plane over $K$
+  is contained in such a space)}
+\origin{\cite[Theorem~8, pp.~38--39]{GruenbergWeir1977} (by this calculation); \cite[Proposition~1.4, pp.~4--5]{Cameron1991} (over skew
+  fields)}
+\otherhypotheses{\cite[No.~90, p.~41]{Staudt1847} (in real geometry, with points at infinity); \cite[p.~100]{Artin1957} (in the plane, over
+  skew fields)}
 Let $V$ be a left vector space over the skew field $D$. If two triangles in $\mathbb{P}(V)$ with the properties in
 Definition~\ref{def:triangles-in-perspective} are in perspective from a point, then they are in perspective from a line.
 \end{theorem}
@@ -102,9 +104,9 @@ So the linear subspace spanned by $p$, $q$, and $r$ has dimension at most $2$, a
 
 \begin{theorem}[Converse of the theorem of Desargues]\label{thm:desargues-converse}
 \uses{def:triangles-in-perspective, def:projective-space, def:projective-subspace}
-\earliest{\cite[No.~90, p.~41]{Staudt1847} (in the plane of real geometry, completed by its points at infinity)}
-\origin{\cite[Theorem~1$'$, p.~41]{VeblenYoung1910} (from axioms, for triangles in one plane); \cite[Theorem~8,
-  pp.~38--39]{GruenbergWeir1977}}
+\earliest{\cite[Theorem~8, pp.~38--39]{GruenbergWeir1977}}
+\otherhypotheses{\cite[No.~90, p.~41]{Staudt1847} (in real geometry, with points at infinity); \cite[Theorem~1$'$, p.~41]{VeblenYoung1910}
+  (from axioms, for triangles in one plane)}
 Let $V$ be a left vector space over $D$. If two triangles in $\mathbb{P}(V)$ with the properties in
 Definition~\ref{def:triangles-in-perspective} are in perspective from a line, then they are in perspective from a point.
 \end{theorem}
@@ -186,9 +188,10 @@ different, the statement is trivial. Therefore these positions are excluded.
 
 \begin{theorem}[The theorem of Pappus and the commutative law]\label{thm:pappus-and-commutativity}
 \uses{thm:pappus, def:projective-space}
-\earliest{\cite[Section~34, pp.~75--76]{Hilbert1899} (for the theorem in the affine plane and the multiplication of segments)}
-\origin{\cite[Theorem~7, p.~148]{VeblenYoung1910}; \cite[Theorem~2.18, pp.~73--74]{Artin1957} (in the affine plane); \cite[Theorem~2.3,
-  pp.~22--23]{Cameron1991}}
+\earliest{\cite[Theorem~7, p.~148]{VeblenYoung1910}}
+\origin{\cite[Theorem~2.3, pp.~22--23]{Cameron1991}}
+\otherhypotheses{\cite[Section~34, pp.~75--76]{Hilbert1899} (for the theorem in the affine plane and the multiplication of segments);
+  \cite[Theorem~2.18, pp.~73--74]{Artin1957} (in the affine plane)}
 Let $V$ be a left vector space over the skew field $D$ with $\dim V\geq3$. The statement of Theorem~\ref{thm:pappus} is true for all such
 points of $\mathbb{P}(V)$ if and only if the multiplication of $D$ is commutative.
 \end{theorem}
@@ -220,8 +223,9 @@ $C'A$ have no common point on $n$, and the statement of Theorem~\ref{thm:pappus}
 
 \begin{corollary}[The two theorems for parallel lines]\label{cor:affine-desargues-and-pappus}
 \uses{def:affine-space, def:affine-subspace}
-\earliest{\cite[Theorem~32, p.~49, and Section~34, pp.~75--76]{Hilbert1899}}
-\origin{\cite[Theorems~3 and~4, pp.~23--25]{GruenbergWeir1977}; \cite[Theorems~2.15 and~2.18, pp.~70 and~73--74]{Artin1957} (in the plane)}
+\earliest{\cite[Theorems~3 and~4, pp.~23--25]{GruenbergWeir1977}}
+\otherhypotheses{\cite[Theorem~32, p.~49, and Section~34, pp.~75--76]{Hilbert1899} (from axioms that include an order of the points of a
+  line); \cite[Theorems~2.15 and~2.18, pp.~70 and~73--74]{Artin1957} (in the plane)}
 Let $E$ be an affine space over the field $K$.
 \begin{enumerate}
 \item Let $A$, $B$, and $C$ be points of $E$ that are not collinear, and let $A'$, $B'$, and $C'$ be three different points with $A'\neq A$,
@@ -475,6 +479,7 @@ Z_{10}$, the point $Z$ is on the line $Z_{01}Z_{10}$, and it is a common point o
 
 \begin{theorem}[Hessenberg's theorem]\label{thm:hessenberg}
 \uses{def:desarguesian-and-pappian-planes, def:triangles-in-perspective}
+\earliest{\cite[Sections~5 to~7, pp.~166--172]{Hessenberg1905} (by perspectivities between three lines through a point)}
 Every Pappian projective plane is Desarguesian. In such a plane it is also true that two triangles with the properties in
 Definition~\ref{def:triangles-in-perspective} that are in perspective from a line are in perspective from a point.
 \end{theorem}
@@ -560,8 +565,8 @@ This is the second statement.
 
 \begin{theorem}[Coordinates of projective planes]\label{thm:coordinates-of-projective-planes}
 \uses{def:desarguesian-and-pappian-planes, def:projective-space}
-\earliest{\cite[Sections~24 to~29, pp.~55--70]{Hilbert1899} (item (1), for affine planes with an order of the points on the lines)}
-\origin{\cite[Chapter~II, Sections~1 to~7, pp.~51--75, and p.~101]{Artin1957}}
+\earliest{\cite[Chapter~II, Sections~1 to~7, pp.~51--75, and p.~101]{Artin1957}}
+\otherhypotheses{\cite[Sections~24 to~29, pp.~55--70]{Hilbert1899} (item (1), for affine planes with an order of the points on the lines)}
 Two projective planes are isomorphic if there is a bijection between their points that takes lines to lines in both directions. Let
 $\mathcal{P}$ be a projective plane.
 \begin{enumerate}
@@ -613,12 +618,14 @@ Wedderburn constructed finite projective planes in which the theorem of Desargue
 
 The coordinates of a Desarguesian plane are constructed in Artin's book from the translations and dilatations of the affine plane. There
 the theorem of Pappus is shown to be equivalent to the commutative law, and it is deduced that finite Desarguesian planes are Pappian.
-Artin remarks that no purely geometric proof of this is known \cite[Chapter~II, pp.~51--75]{Artin1957}. He also reports that Hessenberg
-deduced the theorem of Desargues from that of Pappus \cite[p.~101]{Artin1957}. Hessenberg's paper of 1905 was not consulted, and the proof
-of Theorem~\ref{thm:hessenberg} was written for this page. It uses the theorem of Pappus three times in the general position and treats the
-remaining positions by duality. Another proof of item~(2) of Theorem~\ref{thm:coordinates-of-projective-planes}, which finds the theorem of
-Desargues by the group of collineations with a given centre and axis, is sketched by Cameron \cite[Theorems~2.2 and~2.3,
-pp.~21--23]{Cameron1991}.
+Artin remarks that no purely geometric proof of this is known \cite[Chapter~II, pp.~51--75]{Artin1957}. Hessenberg deduced the theorem of
+Desargues from that of Pappus in 1905. He gave a proof for the affine plane that uses the theorem of Pappus three times, and in which one
+position of the points is excluded by the order of the points on a line. Then he gave a proof for the projective plane. There he shows that
+a composition of two perspectivities between three lines through one point is a perspectivity \cite[Sections~4 to~7,
+pp.~165--172]{Hessenberg1905}. The proof of Theorem~\ref{thm:hessenberg} was written for this page. It uses the theorem of Pappus three
+times in the general position and treats the remaining positions by duality. Another proof of item~(2) of
+Theorem~\ref{thm:coordinates-of-projective-planes}, which finds the theorem of Desargues by the group of collineations with a given centre
+and axis, is sketched by Cameron \cite[Theorems~2.2 and~2.3, pp.~21--23]{Cameron1991}.
 
 The calculations with vectors for Theorems~\ref{thm:desargues}, \ref{thm:desargues-converse}, and~\ref{thm:pappus} follow the book of
 Gruenberg and Weir \cite[Sections~2.4 and~2.7, pp.~22--26 and~38--41]{GruenbergWeir1977}. The theorem of Pappus is also in the textbook of
