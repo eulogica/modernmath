@@ -41,6 +41,7 @@ bounded variation on bounded intervals.
 
 \begin{example}[Brownian motion with respect to itself]\label{ex:sums-for-the-integral-of-brownian-motion}
 \uses{def:brownian-motion, thm:quadratic-variation-of-brownian-motion, thm:existence-of-the-riemann-stieltjes-integral}
+\earliest{\cite[pp.~443--444]{Doob1953} (the case $\theta=0$)}
 Let $T>0$ and $0\leq\theta\leq1$. For a subdivision $\pi=(t_0,\dots,t_n)$ of $[0,T]$ with $0=t_0<t_1<\dots<t_n=T$ and the mesh
 $|\pi|=\max_k(t_k-t_{k-1})$ let $s_k=t_{k-1}+\theta(t_k-t_{k-1})$ and
 \[
@@ -366,7 +367,8 @@ $e^{B_s^2}$ is such a process, but it is not in $\mathcal{L}^2$, because $\mathb
 \cite[Propositions~10.2.17, 10.2.19, and~10.2.23, pp.~193--198]{Pascucci2024} (items (1) and~(2))}
 Let $H\in\mathcal{L}^2_{\mathrm{loc}}$.
 \begin{enumerate}
-\item $(H\cdot B)^\tau=(H1_{[0,\tau]})\cdot B$ for every stopping time $\tau$.
+\item $(H\cdot B)^\tau=(H1_{[0,\tau]})\cdot B$ for every stopping time $\tau$. In particular, if $H_s(\omega)=0$ for almost all $(s,\omega)$ with
+  $s\leq\tau(\omega)$, then almost surely $(H\cdot B)_t=0$ for all $t\leq\tau$.
 \item Let $K\in\mathcal{L}^2_{\mathrm{loc}}$ and $T\geq0$. For almost all $\omega$ the following holds: if $H_s(\omega)=K_s(\omega)$ for almost all
   $s\in[0,T]$, then the paths of $H\cdot B$ and $K\cdot B$ at $\omega$ agree on $[0,T]$.
 \item Let $s\geq0$, and let $\xi$ be a real random variable that is measurable with respect to $\mathcal{F}_s$. The process $\xi1_{(s,\infty)}H$
@@ -389,7 +391,9 @@ $\min(\tau,\tau_n)$ and $\tau_n$
 \[
 \bigl((H\cdot B)^\tau\bigr)^{\tau_n}=(H1_{[0,\tau]}1_{[0,\tau_n]})\cdot B=\bigl((H1_{[0,\tau]})\cdot B\bigr)^{\tau_n},
 \]
-and $\tau_n\to\infty$ almost surely.
+and $\tau_n\to\infty$ almost surely. The second sentence follows, because the integral of a process that is $0$ almost everywhere is $0$: its quadratic
+variation is $0$ by Theorem~\ref{thm:ito-integral-of-locally-square-integrable-processes}(3), and we can apply
+Proposition~\ref{prop:intervals-of-constancy}(1).
 
 (2) Let $L=H-K$. By Theorem~\ref{thm:ito-integral-of-locally-square-integrable-processes}(3) $L\cdot B=H\cdot B-K\cdot B$ and $[L\cdot B]_T=\int_0^TL_s^2\,ds$. If
 $H_s(\omega)=K_s(\omega)$ for almost all $s\in[0,T]$, then this is $0$ at $\omega$. By Proposition~\ref{prop:intervals-of-constancy}(1), for almost all such $\omega$,

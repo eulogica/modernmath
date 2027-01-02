@@ -401,7 +401,8 @@ For example $e^{B_s^2}$ is such a process, but it is not in $\mathcal{L}^2$, bec
 
 Let $H\in\mathcal{L}^2_{\mathrm{loc}}$.
 
-1. $(H\cdot B)^\tau=(H1_{[0,\tau]})\cdot B$ for every stopping time $\tau$.
+1. $(H\cdot B)^\tau=(H1_{[0,\tau]})\cdot B$ for every stopping time $\tau$. In particular, if $H_s(\omega)=0$ for almost all $(s,\omega)$
+   with $s\leq\tau(\omega)$, then almost surely $(H\cdot B)_t=0$ for all $t\leq\tau$.
 1. Let $K\in\mathcal{L}^2_{\mathrm{loc}}$ and $T\geq0$. For almost all $\omega$ the following holds: if $H_s(\omega)=K_s(\omega)$ for
    almost all $s\in[0,T]$, then the paths of $H\cdot B$ and $K\cdot B$ at $\omega$ agree on $[0,T]$.
 1. Let $s\geq0$, and let $\xi$ be a real random variable that is measurable with respect to $\mathcal{F}_s$. The process
@@ -423,7 +424,9 @@ $$
 \bigl((H\cdot B)^\tau\bigr)^{\tau_n}=(H1_{[0,\tau]}1_{[0,\tau_n]})\cdot B=\bigl((H1_{[0,\tau]})\cdot B\bigr)^{\tau_n},
 $$
 
-and $\tau_n\to\infty$ almost surely.
+and $\tau_n\to\infty$ almost surely. The second sentence follows, because the integral of a process that is $0$ almost everywhere is $0$:
+its quadratic variation is $0$ by {prf:ref}`thm-ito-integral-of-locally-square-integrable-processes`(3), and we can apply
+{prf:ref}`prop-intervals-of-constancy`(1).
 
 (2) Let $L=H-K$. By {prf:ref}`thm-ito-integral-of-locally-square-integrable-processes`(3) $L\cdot B=H\cdot B-K\cdot B$ and
 $[L\cdot B]_T=\int_0^TL_s^2\,ds$. If $H_s(\omega)=K_s(\omega)$ for almost all $s\in[0,T]$, then this is $0$ at $\omega$. By
