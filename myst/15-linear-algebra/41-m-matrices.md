@@ -271,11 +271,16 @@ method* by $M=D+L$, and the *successive over-relaxation* with the parameter $\om
 So the new values of the coordinates $i=1,\dots,n$ are computed from the old values by
 
 $$
-x_i^{\mathrm{new}}=\frac1{a_{ii}}\Bigl(b_i-\sum_{j\neq i}a_{ij}x_j^{\mathrm{old}}\Bigr)\qquad\text{and}\qquad
+x_i^{\mathrm{new}}=\frac1{a_{ii}}\Bigl(b_i-\sum_{j\neq i}a_{ij}x_j^{\mathrm{old}}\Bigr)
+$$
+
+in the Jacobi method, and by
+
+$$
 x_i^{\mathrm{new}}=\frac1{a_{ii}}\Bigl(b_i-\sum_{j<i}a_{ij}x_j^{\mathrm{new}}-\sum_{j>i}a_{ij}x_j^{\mathrm{old}}\Bigr)
 $$
 
-in the Jacobi method and in the Gauss–Seidel method. In the successive over-relaxation the right side of the second formula is multiplied by
+in the Gauss–Seidel method. In the successive over-relaxation the right side of the second formula is multiplied by
 $\omega$, and $(1-\omega)x_i^{\mathrm{old}}$ is added. For $\omega=1$ this is the Gauss–Seidel method. A step costs about as much as one
 multiplication of $A$ with a column, and zeros in $A$ are left out.
 

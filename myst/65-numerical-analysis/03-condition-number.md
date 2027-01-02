@@ -5,7 +5,12 @@ The condition number of an invertible matrix $A$ is the product $\kappa(A)=\|A\|
 bounds the factor by which relative errors in $A$ and $b$ can grow in the solution of the linear system $Ax=b$. For example, let
 
 $$
-A=\begin{pmatrix}1&1\\1&1+10^{-4}\end{pmatrix},\qquad A^{-1}=\begin{pmatrix}10^4+1&-10^4\\-10^4&10^4\end{pmatrix},\qquad
+A=\begin{pmatrix}1&1\\1&1+10^{-4}\end{pmatrix},\qquad A^{-1}=\begin{pmatrix}10^4+1&-10^4\\-10^4&10^4\end{pmatrix},
+$$
+
+and let
+
+$$
 b=\begin{pmatrix}2\\2+10^{-4}\end{pmatrix},\qquad b'=\begin{pmatrix}2\\2+2\cdot10^{-4}\end{pmatrix}.
 $$
 
@@ -366,8 +371,13 @@ Let $A\in M_n(\mathbb{F})$ be invertible, and let $x\in\mathbb{F}^n$ with $x\neq
 Let $e$ be the column with all entries $1$. By {prf:ref}`thm-matrix-column-row-norms`, $\|M\|_\infty=\||M|e\|_\infty$ for every matrix
 $M$.
 
-(1) Since $|x|\leq\|x\|_\infty e$, we have $|A^{-1}||A||x|\leq\|x\|_\infty|A^{-1}||A|e$. So $\operatorname{cond}(A,x)\leq
-\operatorname{cond}(A)\leq\||A^{-1}|\|_\infty\||A|\|_\infty=\kappa_\infty(A)$. From $1_n=|A^{-1}A|\leq|A^{-1}||A|$ we get
+(1) Since $|x|\leq\|x\|_\infty e$, we have $|A^{-1}||A||x|\leq\|x\|_\infty|A^{-1}||A|e$. So
+
+$$
+\operatorname{cond}(A,x)\leq\operatorname{cond}(A)\leq\bigl\||A^{-1}|\bigr\|_\infty\bigl\||A|\bigr\|_\infty=\kappa_\infty(A) .
+$$
+
+From $1_n=|A^{-1}A|\leq|A^{-1}||A|$ we get
 $\operatorname{cond}(A)\geq1$. If $D$ is diagonal and invertible, then $|(DA)^{-1}||DA|=|A^{-1}||D|^{-1}|D||A|=|A^{-1}||A|$.
 
 (2) By (1), $\operatorname{cond}(A)=\operatorname{cond}(DA)\leq\kappa_\infty(DA)$ for all $D$. The entries of $|A|e$ are positive because no
@@ -471,9 +481,10 @@ $\int_0^1(t-t^2)^k\,dt=(k!)^2/(2k+1)!$, by $k$ integrations by parts again. So $
 
    $$
    H_3=\begin{pmatrix}1&\frac12&\frac13\\[2pt]\frac12&\frac13&\frac14\\[2pt]\frac13&\frac14&\frac15\end{pmatrix},\qquad
-   H_3^{-1}=\begin{pmatrix}9&-36&30\\-36&192&-180\\30&-180&180\end{pmatrix},\qquad\kappa_\infty(H_3)=\frac{11}6\cdot408=748 .
+   H_3^{-1}=\begin{pmatrix}9&-36&30\\-36&192&-180\\30&-180&180\end{pmatrix},
    $$
 
+   and $\kappa_\infty(H_3)=\frac{11}6\cdot408=748$.
 1. *Exponential growth.* Let $x$ be the vector of the coefficients of $p_{n-1}$. Its last entry is $\binom{2n-2}{n-1}$, so
    $x^{\mathsf T}H_nx/x^{\mathsf T}x\leq\frac1{2n-1}\binom{2n-2}{n-1}^{-2}$, and this is an upper bound for the least eigenvalue of $H_n$. The greatest eigenvalue
    is at least $e_1^{\mathsf T}H_ne_1=1$. Since $\binom{2k}k\geq4^k/(2\sqrt k)$ for $k\geq1$, we get

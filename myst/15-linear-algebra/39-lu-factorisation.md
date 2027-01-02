@@ -245,10 +245,10 @@ and
 
 $$
 \sum_{i\geq2,\,i\neq j}|b_{ij}|\leq\sum_{i\geq2,\,i\neq j}|a_{ij}|+|a_{1j}|\Bigl(s-\frac{|a_{j1}|}{|a_{11}|}\Bigr)
-<|a_{jj}|-|a_{1j}|+|a_{1j}|-\frac{|a_{1j}||a_{j1}|}{|a_{11}|}\leq|b_{jj}| .
+<|a_{jj}|-\frac{|a_{1j}||a_{j1}|}{|a_{11}|}\leq|b_{jj}| ,
 $$
 
-This is the dominance of the next matrix. The dominance of $(a_{ij}^{(k)})_{i,j\geq k}$ in its first column says that $\sum_{i>k}|l_{ik}|<1$, and
+because the first sum on the right is less than $|a_{jj}|-|a_{1j}|$ and $s<1$. This is the dominance of the next matrix. The dominance of $(a_{ij}^{(k)})_{i,j\geq k}$ in its first column says that $\sum_{i>k}|l_{ik}|<1$, and
 that the pivot has the greatest absolute value in this column. Finally, $\sum_i|a_{ij}|<2|a_{jj}|$ by assumption.
 
 (3) The transpose $A^{\mathsf T}$ satisfies the hypothesis of (1). The formula for $b_{ij}$ shows that the matrices of the elimination for
@@ -448,7 +448,13 @@ Let $0<\varepsilon<1$, and let
 
 $$
 A=\begin{pmatrix}\varepsilon&1\\1&1\end{pmatrix},\qquad b=\begin{pmatrix}1\\2\end{pmatrix},\qquad
-x=\frac1{1-\varepsilon}\begin{pmatrix}1\\1-2\varepsilon\end{pmatrix},\qquad A^{-1}=\frac1{1-\varepsilon}\begin{pmatrix}-1&1\\1&-\varepsilon\end{pmatrix}.
+x=\frac1{1-\varepsilon}\begin{pmatrix}1\\1-2\varepsilon\end{pmatrix}.
+$$
+
+The inverse matrix is
+
+$$
+A^{-1}=\frac1{1-\varepsilon}\begin{pmatrix}-1&1\\1&-\varepsilon\end{pmatrix}.
 $$
 
 Then $Ax=b$, and the condition number $\kappa_\infty(A)=4/(1-\varepsilon)$ is small if $\varepsilon$ is small. Let $\varepsilon$ be so small that
