@@ -170784,6 +170784,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.AEval",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Module/AEval.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:cyclic-vector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.AEval'",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Polynomial/Module/AEval.lean",
@@ -173623,7 +173636,8 @@
   "kind": "theorem",
   "line": 272,
   "labels": [
-   "cor:annihilator-and-number-of-generators"
+   "cor:annihilator-and-number-of-generators",
+   "thm:vector-with-the-minimal-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -197428,6 +197442,19 @@
   "line": 49,
   "labels": [
    "def:sign-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.span_minpoly_eq_annihilator",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:vector-with-the-minimal-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -319381,6 +319408,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.toMatrix_eq_companion_of_basis_shift",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "prop:cyclic-vectors-and-companion-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.toMatrix₂Aux_mul_map_basis_toMatrixₛₗ",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/BilinearMap/GramCongruence.lean",
@@ -328963,6 +329003,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.End.JordanChainBasis.card_len_eq_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "thm:number-of-jordan-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.End.JordanChainBasis.exists_equiv_len_eq",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
@@ -328976,6 +329029,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.End.JordanChainBasis.finrank_ker_pow_succ",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:number-of-jordan-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.JordanChainBasis.finrank_range_pow",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "thm:number-of-jordan-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.End.exists_basis_apply_eq_smul",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Eigenspace/Split.lean",
@@ -328983,6 +329062,19 @@
   "line": 111,
   "labels": [
    "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.exists_eq_sum_smul_of_commute",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/CyclicVector.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "thm:endomorphisms-that-commute"
   ],
   "sha256": null,
   "group": 2,
@@ -329008,6 +329100,7 @@
   "kind": "theorem",
   "line": 468,
   "labels": [
+   "cor:similarity-by-ranks",
    "prop:conjugacy-of-transvections"
   ],
   "sha256": null,
@@ -329035,6 +329128,19 @@
   "line": 176,
   "labels": [
    "thm:growth-of-matrix-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.finrank_centralizer_eq_sum_sq_ker",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/Nilpotent/Centralizer.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:endomorphisms-that-commute"
   ],
   "sha256": null,
   "group": 2,
@@ -332760,6 +332866,7 @@
   "kind": "theorem",
   "line": 187,
   "labels": [
+   "prop:cyclic-vectors-and-companion-matrices",
    "thm:rational-canonical-form"
   ],
   "sha256": null,
@@ -332947,7 +333054,8 @@
   "kind": "theorem",
   "line": 215,
   "labels": [
-   "prop:powers-of-companion-matrices"
+   "prop:powers-of-companion-matrices",
+   "thm:jordan-form-of-a-companion-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -333181,6 +333289,7 @@
   "kind": "theorem",
   "line": 202,
   "labels": [
+   "prop:cyclic-vectors-and-companion-matrices",
    "prop:powers-of-companion-matrices",
    "thm:rational-canonical-form"
   ],
@@ -358573,6 +358682,19 @@
   "line": 111,
   "labels": [
    "prop:operations-on-polyhedra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsCyclicVector",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/CyclicVector.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "def:cyclic-vector"
   ],
   "sha256": null,
   "group": 2,
@@ -387506,6 +387628,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.aeval_jordanBlock_apply_hasseDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:powers-of-jordan-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.affineEquivSemidirectProductMulEquiv",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean",
@@ -408045,6 +408180,19 @@
   "line": 174,
   "labels": [
    "thm:min-max"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.minpoly_jordanBlock",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:powers-of-jordan-blocks"
   ],
   "sha256": null,
   "group": 2,

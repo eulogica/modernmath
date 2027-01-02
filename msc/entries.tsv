@@ -274,6 +274,7 @@ stem	primary	secondary	note
 15-linear-algebra/24-gershgorin-circle-theorem	15A42	15A18 15B48	eigenvalues (15A18); matrices with a positivity condition (15B48)
 15-linear-algebra/29-hessenberg-matrices-and-determinants	15A15	15A18 65F40 68W30	characteristic polynomials (15A18); numerical computation of determinants (65F40); algebraic algorithms (68W30)
 15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
+15-linear-algebra/42-cyclic-vectors-and-jordan-forms	15A21	15A20 15A27	Jordan forms (15A20); endomorphisms that commute with a given one (15A27)
 15-linear-algebra/33-power-bounded-matrices	15A60	39A06 65F35	linear recurrences (39A06); norms and condition numbers in numerical linear algebra (65F35)
 15-linear-algebra/34-eigenvalue-inequalities	15A42	15A18	eigenvalues (15A18)
 15-linear-algebra/36-singular-value-decomposition	15A18	15A23 65F55	matrix factorisations (15A23); low-rank approximation and singular value decomposition in numerical linear algebra (65F55)

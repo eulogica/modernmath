@@ -105036,6 +105036,14 @@
    "start": 48,
    "kind": "class"
   },
+  "Module.AEval": {
+   "file": "Mathlib/Algebra/Polynomial/Module/AEval.lean",
+   "module": "Mathlib.Algebra.Polynomial.Module.AEval",
+   "line": 40,
+   "end": 42,
+   "start": 31,
+   "kind": "def"
+  },
   "Module.AEval'": {
    "file": "Mathlib/Algebra/Polynomial/Module/AEval.lean",
    "module": "Mathlib.Algebra.Polynomial.Module.AEval",
@@ -121657,6 +121665,14 @@
    "end": 49,
    "start": 47,
    "kind": "def"
+  },
+  "Polynomial.span_minpoly_eq_annihilator": {
+   "file": "Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean",
+   "module": "Mathlib.LinearAlgebra.AnnihilatingPolynomial",
+   "line": 165,
+   "end": 168,
+   "start": 165,
+   "kind": "theorem"
   },
   "Polynomial.sub_dvd_eval_sub": {
    "file": "Mathlib/Algebra/Polynomial/Div.lean",

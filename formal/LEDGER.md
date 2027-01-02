@@ -27,7 +27,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 94 | 94 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22248 | 10075 | 0 | 32323 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22250 | 10084 | 0 | 32334 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -13070,6 +13070,7 @@ group.
 | `ModularGroup.exists_smul_mem_fd` | Mathlib | theorem | `Mathlib/NumberTheory/Modular.lean`, line 408 | `ex:modular-group-domain` | Mathlib |  |
 | `ModularGroup.fd` | Mathlib | def | `Mathlib/NumberTheory/Modular.lean`, line 349 | `ex:modular-group-domain` | Mathlib |  |
 | `Module` | Mathlib | class | `Mathlib/Algebra/Module/Defs.lean`, line 54 | `def:semimodule` | Mathlib |  |
+| `Module.AEval` | Mathlib | def | `Mathlib/Algebra/Polynomial/Module/AEval.lean`, line 40 | `def:cyclic-vector` | Mathlib |  |
 | `Module.AEval'` | Mathlib | abbrev | `Mathlib/Algebra/Polynomial/Module/AEval.lean`, line 195 | `thm:rational-canonical-form` | Mathlib |  |
 | `Module.AEval.instFinitePolynomial` | Mathlib | instance | `Mathlib/Algebra/Polynomial/Module/AEval.lean`, line 91 | `thm:rational-canonical-form` | Mathlib |  |
 | `Module.AEval.isTorsion_of_finiteDimensional` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Module/FiniteDimensional.lean`, line 46 | `thm:rational-canonical-form` | Mathlib |  |
@@ -13286,7 +13287,7 @@ group.
 | `Module.equiv_directSum_of_isTorsion` | Mathlib | theorem | `Mathlib/Algebra/Module/PID.lean`, line 233 | `thm:structure-of-modules-over-pid` | Mathlib |  |
 | `Module.equiv_free_prod_directSum` | Mathlib | theorem | `Mathlib/Algebra/Module/PID.lean`, line 258 | `thm:structure-of-modules-over-pid` | Mathlib |  |
 | `Module.exists_dual_forall_apply_ne_zero` | Mathlib | lemma | `Mathlib/Algebra/Module/Submodule/Union.lean`, line 114 | `thm:root-system-bases-exist` | Mathlib |  |
-| `Module.exists_ker_toSpanSingleton_eq_annihilator` | Mathlib | theorem | `Mathlib/Algebra/Module/PID.lean`, line 272 | `cor:annihilator-and-number-of-generators` | Mathlib |  |
+| `Module.exists_ker_toSpanSingleton_eq_annihilator` | Mathlib | theorem | `Mathlib/Algebra/Module/PID.lean`, line 272 | `cor:annihilator-and-number-of-generators`, `thm:vector-with-the-minimal-polynomial` | Mathlib |  |
 | `Module.exists_localizedMap_away_surjective_of_localizedMap_atPrime_surjective` | Mathlib | lemma | `Mathlib/RingTheory/Support.lean`, line 241 | `prop:isomorphisms-near-a-prime` | Mathlib |  |
 | `Module.fgSystem.equiv` | Mathlib | def | `Mathlib/Algebra/Colimit/Finiteness.lean`, line 51 | `prop:direct-limits-of-modules` | Mathlib |  |
 | `Module.finitePresentation_of_free_of_surjective` | Mathlib | lemma | `Mathlib/Algebra/Module/FinitePresentation.lean`, line 131 | `def:finitely-presented-module` | Mathlib |  |
@@ -15103,6 +15104,7 @@ group.
 | `Polynomial.separable_iff_derivative_ne_zero` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 299 | `prop:separable-polynomials` | Mathlib |  |
 | `Polynomial.separable_map` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 311 | `prop:separable-polynomials` | Mathlib |  |
 | `Polynomial.signVariations` | Mathlib | def | `Mathlib/Algebra/Polynomial/RuleOfSigns.lean`, line 49 | `def:sign-changes` | Mathlib |  |
+| `Polynomial.span_minpoly_eq_annihilator` | Mathlib | theorem | `Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean`, line 165 | `thm:vector-with-the-minimal-polynomial` | Mathlib |  |
 | `Polynomial.sub_dvd_eval_sub` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Div.lean`, line 644 | `lem:expansion-of-polynomials` | Mathlib |  |
 | `Polynomial.sum_taylor_eq` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Taylor.lean`, line 220 | `prop:rules-for-derivatives-and-expansion` | Mathlib |  |
 | `Polynomial.sup_ker_aeval_eq_ker_aeval_mul_of_coprime` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Basic.lean`, line 869 | `prop:kernels-of-coprime-polynomials` | Mathlib |  |
@@ -24419,6 +24421,7 @@ group.
 | `LinearMap.sum_antitone_mul_re_inner_le_sum_mul_singularValues` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/KyFan.lean`, line 301 | `thm:von-neumann-trace-inequality` | Tau Ceti |  |
 | `LinearMap.sum_comp_eigenvalueModuli_le` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/EigenvalueInequalities/WeylMajorant.lean`, line 81 | `thm:schur-triangular-form` | Tau Ceti |  |
 | `LinearMap.sum_neg_one_pow_mul_trace_exteriorPower_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/Trace.lean`, line 72 | `prop:signed-zeta-function` | Tau Ceti |  |
+| `LinearMap.toMatrix_eq_companion_of_basis_shift` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 307 | `prop:cyclic-vectors-and-companion-matrices` | Tau Ceti |  |
 | `LinearMap.toMatrix₂Aux_mul_map_basis_toMatrixₛₗ` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearMap/GramCongruence.lean`, line 106 | `prop:matrices-of-sesquilinear-forms` | Tau Ceti |  |
 | `LinearMap.trace_eq_of_charpoly_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/Trace.lean`, line 69 | `cor:trace-determinant-eigenvalues` | Tau Ceti |  |
 | `LinearMap.trace_restrictScalars` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Trace/RestrictScalars.lean`, line 64 | `lem:determinant-restriction-of-scalars` | Tau Ceti |  |
@@ -25150,12 +25153,17 @@ group.
 | `Module.DirectLimit.exists_lTensor_of_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Colimit/Module.lean`, line 162 | `thm:tensor-products-and-direct-limits` | Tau Ceti |  |
 | `Module.DirectLimit.exists_rTensor_eq_of_rTensor_of_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Colimit/Module.lean`, line 194 | `thm:tensor-products-and-direct-limits` | Tau Ceti |  |
 | `Module.End.IsFinitelySemisimple.rootMultiplicity_charpoly` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Semisimple.lean`, line 116 | `prop:decomposition-triangularisable` | Tau Ceti |  |
+| `Module.End.JordanChainBasis.card_len_eq_add_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 266 | `thm:number-of-jordan-blocks` | Tau Ceti |  |
 | `Module.End.JordanChainBasis.exists_equiv_len_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 279 | `thm:rational-canonical-form` | Tau Ceti |  |
+| `Module.End.JordanChainBasis.finrank_ker_pow_succ` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 258 | `thm:number-of-jordan-blocks` | Tau Ceti |  |
+| `Module.End.JordanChainBasis.finrank_range_pow` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 205 | `thm:number-of-jordan-blocks` | Tau Ceti |  |
 | `Module.End.exists_basis_apply_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Split.lean`, line 111 | `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
+| `Module.End.exists_eq_sum_smul_of_commute` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/CyclicVector.lean`, line 47 | `thm:endomorphisms-that-commute` | Tau Ceti |  |
 | `Module.End.exists_jordanChainBasis` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 454 | `thm:rational-canonical-form` | Tau Ceti |  |
-| `Module.End.exists_linearEquiv_conj_eq_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 468 | `prop:conjugacy-of-transvections` | Tau Ceti |  |
+| `Module.End.exists_linearEquiv_conj_eq_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 468 | `cor:similarity-by-ranks`, `prop:conjugacy-of-transvections` | Tau Ceti |  |
 | `Module.End.exists_linearEquiv_conj_eq_iff_jordanPartition_parts_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Partition.lean`, line 163 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Module.End.exists_norm_pow_le_of_hasEigenvalue` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/SpectralPower.lean`, line 176 | `thm:growth-of-matrix-powers` | Tau Ceti |  |
+| `Module.End.finrank_centralizer_eq_sum_sq_ker` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/Nilpotent/Centralizer.lean`, line 108 | `thm:endomorphisms-that-commute` | Tau Ceti |  |
 | `Module.End.iSup_eigenspace_eq_top_of_aeval_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Split.lean`, line 79 | `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
 | `Module.End.isCompl_ker_aeval_of_isCoprime` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/Aeval.lean`, line 159 | `prop:kernels-of-coprime-polynomials` | Tau Ceti |  |
 | `Module.End.mapsTo_genEigenspace_aeval_of_comm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Commute.lean`, line 45 | `prop:kernels-of-coprime-polynomials` | Tau Ceti |  |
@@ -25438,7 +25446,7 @@ group.
 | `Polynomial.addGaussValuation` | Tau Ceti | def | `TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean`, line 54 | `thm:gauss-extension` | Tau Ceti |  |
 | `Polynomial.all_jets_vanish_iff_dvd` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/HermiteInterpolation.lean`, line 812 | `lem:polynomials-vanishing-on-nodes` | Tau Ceti |  |
 | `Polynomial.binaryResultant_toTupleMvPolynomial` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 306 | `prop:lifts-of-matrices-and-polynomials` | Tau Ceti |  |
-| `Polynomial.charpoly_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 187 | `thm:rational-canonical-form` | Tau Ceti |  |
+| `Polynomial.charpoly_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 187 | `prop:cyclic-vectors-and-companion-matrices`, `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.coeff_laguerre` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Laguerre/Basic.lean`, line 74 | `thm:laguerre-polynomials` | Tau Ceti |  |
 | `Polynomial.companion` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 102 | `prop:powers-of-companion-matrices`, `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.companion_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 109 | `thm:rational-canonical-form` | Tau Ceti |  |
@@ -25452,7 +25460,7 @@ group.
 | `Polynomial.exists_int_eval_hilbertPoly_map_intCast` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/HilbertPoly.lean`, line 112 | `thm:hilbert-polynomial` | Tau Ceti |  |
 | `Polynomial.exists_isRoot_addVal_eval_eq` | Tau Ceti | theorem | `TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean`, line 133 | `thm:hensel-lemma`, `thm:henselian-valued-fields` | Tau Ceti |  |
 | `Polynomial.exists_map_eq_factorial_nsmul_hilbertPoly` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/HilbertPoly.lean`, line 129 | `thm:hilbert-polynomial` | Tau Ceti |  |
-| `Polynomial.hasEigenvalue_toLin'_companion_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 215 | `prop:powers-of-companion-matrices` | Tau Ceti |  |
+| `Polynomial.hasEigenvalue_toLin'_companion_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 215 | `prop:powers-of-companion-matrices`, `thm:jordan-form-of-a-companion-matrix` | Tau Ceti |  |
 | `Polynomial.hensels_lemma_with_dist` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/Hensel.lean`, line 51 | `thm:hensel-lemma` | Tau Ceti |  |
 | `Polynomial.hermite_add_two` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Hermite/Derivative.lean`, line 84 | `thm:hermite-polynomials` | Tau Ceti |  |
 | `Polynomial.hermite_aeval_neg` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Hermite/Derivative.lean`, line 111 | `thm:hermite-polynomials` | Tau Ceti |  |
@@ -25470,7 +25478,7 @@ group.
 | `Polynomial.leadingCoeff_jacobi` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Jacobi/Basic.lean`, line 253 | `thm:legendre-polynomials` | Tau Ceti |  |
 | `Polynomial.leftMulMatrix_root_eq_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 170 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.mem_normalizedFactors_X_pow_card_pow_sub_X_iff` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Irreducible.lean`, line 56 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
-| `Polynomial.minpoly_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 202 | `prop:powers-of-companion-matrices`, `thm:rational-canonical-form` | Tau Ceti |  |
+| `Polynomial.minpoly_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 202 | `prop:cyclic-vectors-and-companion-matrices`, `prop:powers-of-companion-matrices`, `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.natCard_gal_dvd_factorial_natDegree` | Tau Ceti | theorem | `TauCeti/FieldTheory/GaloisGroups/Degree.lean`, line 80 | `prop:galois-group-roots` | Tau Ceti |  |
 | `Polynomial.natCast_mul_ncard_monicIrreduciblesOfDegree` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Irreducible/Count.lean`, line 115 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
 | `Polynomial.norm_coeff_mul_pow_le_norm_coeff_zero_of_irreducible` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Unbundled/SpectralNorm/Irreducible.lean`, line 80 | `prop:extensions-of-henselian-fields` | Tau Ceti |  |
@@ -27414,6 +27422,7 @@ group.
 | `TauCeti.IsConvexPolyhedron.intrinsicFrontier_eq_sUnion_facets` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Polyhedron/Facet.lean`, line 207 | `thm:facets-and-irredundant-systems` | Tau Ceti |  |
 | `TauCeti.IsConvexPolyhedron.isClosed` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Polyhedron/Basic.lean`, line 89 | `prop:operations-on-polyhedra` | Tau Ceti |  |
 | `TauCeti.IsConvexPolyhedron.preimage` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Polyhedron/Basic.lean`, line 111 | `prop:operations-on-polyhedra` | Tau Ceti |  |
+| `TauCeti.IsCyclicVector` | Tau Ceti | def | `TauCeti/LinearAlgebra/CyclicVector.lean`, line 31 | `def:cyclic-vector` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem` | Tau Ceti | def | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 78 | `def:delta-system` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem.apply_eq_apply_of_mem_inter` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 125 | `prop:delta-system-basic`, `thm:delta-system-agreement` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem.insert` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 120 | `prop:delta-system-basic` | Tau Ceti |  |
@@ -29624,6 +29633,7 @@ group.
 | `TauCeti.aestronglyMeasurable_iff_scalar_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 191 | `thm:pettis-measurability` | Tau Ceti |  |
 | `TauCeti.aestronglyMeasurable_iff_separating_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 123 | `thm:pettis-measurability` | Tau Ceti |  |
 | `TauCeti.aeval_jordanBlock` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean`, line 110 | `ex:holomorphic-calculus-matrices` | Tau Ceti |  |
+| `TauCeti.aeval_jordanBlock_apply_hasseDeriv` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean`, line 80 | `prop:powers-of-jordan-blocks` | Tau Ceti |  |
 | `TauCeti.affineEquivSemidirectProductMulEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`, line 75 | `thm:affine-group` | Tau Ceti |  |
 | `TauCeti.affineEquivSemidirectProductMulEquiv_left` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`, line 97 | `thm:affine-group` | Tau Ceti |  |
 | `TauCeti.affineEquivSemidirectProductMulEquiv_right` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`, line 102 | `thm:affine-group` | Tau Ceti |  |
@@ -31190,6 +31200,7 @@ group.
 | `TauCeti.minTensorNorm_mapNonUnitalStarAlgHom_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/MinTensor/Norm.lean`, line 193 | `lem:tensor-product-maps` | Tau Ceti |  |
 | `TauCeti.minTensorNorm_map_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/MinTensor/CompletelyPositive.lean`, line 153 | `cor:cp-tensor` | Tau Ceti |  |
 | `TauCeti.minTensorNorm_tmul` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/MinTensor/Norm.lean`, line 174 | `thm:min-max` | Tau Ceti |  |
+| `TauCeti.minpoly_jordanBlock` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean`, line 144 | `prop:powers-of-jordan-blocks` | Tau Ceti |  |
 | `TauCeti.mixingAlong_bot` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 117 | `prop:mixing-along-other-filters` | Tau Ceti |  |
 | `TauCeti.mixingAlong_iff_tendsto_integral_mul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing/L2.lean`, line 181 | `prop:mixing-by-koopman-coefficients`, `thm:mixing-and-square-integrable-functions` | Tau Ceti |  |
 | `TauCeti.mixingAlong_iterateMulAct_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 322 | `def:mixing-action` | Tau Ceti |  |

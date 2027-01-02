@@ -16324,6 +16324,14 @@
    "start": 69,
    "kind": "theorem"
   },
+  "LinearMap.toMatrix_eq_companion_of_basis_shift": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Charpoly.Companion",
+   "line": 307,
+   "end": 336,
+   "start": 304,
+   "kind": "theorem"
+  },
   "LinearMap.toMatrix₂Aux_mul_map_basis_toMatrixₛₗ": {
    "file": "TauCeti/LinearAlgebra/BilinearMap/GramCongruence.lean",
    "module": "TauCeti.LinearAlgebra.BilinearMap.GramCongruence",
@@ -22172,6 +22180,14 @@
    "start": 114,
    "kind": "theorem"
   },
+  "Module.End.JordanChainBasis.card_len_eq_add_one": {
+   "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.End.JordanChain.Basic",
+   "line": 266,
+   "end": 274,
+   "start": 264,
+   "kind": "theorem"
+  },
   "Module.End.JordanChainBasis.exists_equiv_len_eq": {
    "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
    "module": "TauCeti.LinearAlgebra.End.JordanChain.Basic",
@@ -22180,12 +22196,36 @@
    "start": 276,
    "kind": "theorem"
   },
+  "Module.End.JordanChainBasis.finrank_ker_pow_succ": {
+   "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.End.JordanChain.Basic",
+   "line": 258,
+   "end": 262,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "Module.End.JordanChainBasis.finrank_range_pow": {
+   "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.End.JordanChain.Basic",
+   "line": 205,
+   "end": 216,
+   "start": 204,
+   "kind": "theorem"
+  },
   "Module.End.exists_basis_apply_eq_smul": {
    "file": "TauCeti/LinearAlgebra/Eigenspace/Split.lean",
    "module": "TauCeti.LinearAlgebra.Eigenspace.Split",
    "line": 111,
    "end": 122,
    "start": 109,
+   "kind": "theorem"
+  },
+  "Module.End.exists_eq_sum_smul_of_commute": {
+   "file": "TauCeti/LinearAlgebra/End/CyclicVector.lean",
+   "module": "TauCeti.LinearAlgebra.End.CyclicVector",
+   "line": 47,
+   "end": 55,
+   "start": 44,
    "kind": "theorem"
   },
   "Module.End.exists_jordanChainBasis": {
@@ -22218,6 +22258,14 @@
    "line": 176,
    "end": 191,
    "start": 174,
+   "kind": "theorem"
+  },
+  "Module.End.finrank_centralizer_eq_sum_sq_ker": {
+   "file": "TauCeti/LinearAlgebra/End/Nilpotent/Centralizer.lean",
+   "module": "TauCeti.LinearAlgebra.End.Nilpotent.Centralizer",
+   "line": 108,
+   "end": 200,
+   "start": 104,
    "kind": "theorem"
   },
   "Module.End.iSup_eigenspace_eq_top_of_aeval_eq_zero": {
@@ -40299,6 +40347,14 @@
    "start": 109,
    "kind": "theorem"
   },
+  "TauCeti.IsCyclicVector": {
+   "file": "TauCeti/LinearAlgebra/CyclicVector.lean",
+   "module": "TauCeti.LinearAlgebra.CyclicVector",
+   "line": 31,
+   "end": 33,
+   "start": 29,
+   "kind": "def"
+  },
   "TauCeti.IsDeltaSystem": {
    "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
    "module": "TauCeti.SetTheory.Cardinal.DeltaSystem",
@@ -57988,6 +58044,14 @@
    "start": 108,
    "kind": "theorem"
   },
+  "TauCeti.aeval_jordanBlock_apply_hasseDeriv": {
+   "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.JordanBlock.Polynomial",
+   "line": 80,
+   "end": 87,
+   "start": 77,
+   "kind": "theorem"
+  },
   "TauCeti.affineEquivSemidirectProductMulEquiv": {
    "file": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean",
    "module": "TauCeti.LinearAlgebra.AffineSpace.AffineGroup.SemidirectProduct",
@@ -70532,6 +70596,14 @@
    "line": 174,
    "end": 176,
    "start": 172,
+   "kind": "theorem"
+  },
+  "TauCeti.minpoly_jordanBlock": {
+   "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.JordanBlock.Polynomial",
+   "line": 144,
+   "end": 161,
+   "start": 142,
    "kind": "theorem"
   },
   "TauCeti.mixingAlong_bot": {

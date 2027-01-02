@@ -56,6 +56,11 @@
       eigenvalues have absolute value at most 1 and those of absolute value 1 have no Jordan
       block of size greater than 1.
     - >-
+      A [cyclic vector](15-linear-algebra/42-cyclic-vectors-and-jordan-forms) of a linear map f
+      is a vector v such that v, f(v), f(f(v)), and so on span the space. There is one if and
+      only if the characteristic and the minimal polynomial are equal. In general the ranks of
+      the powers of f − λ give the number and the sizes of the Jordan blocks.
+    - >-
       A [bilinear form](15-linear-algebra/05-bilinear-forms) is a scalar-valued function of
       two vectors that is linear in each of them. A
       [sesquilinear form](15-linear-algebra/30-sesquilinear-forms), such as the inner product
@@ -95,6 +100,9 @@
         - entry: 15-linear-algebra/04-diagonalisation
           text: Diagonalisation
           about: Bases of eigenvectors, and the Jordan–Chevalley decomposition.
+        - entry: 15-linear-algebra/42-cyclic-vectors-and-jordan-forms
+          text: Cyclic vectors and the Jordan form
+          about: When a linear map is given by a companion matrix, and how ranks give the Jordan blocks.
         - entry: 15-linear-algebra/36-singular-value-decomposition
           text: Singular value decomposition
           about: Every matrix is diagonal in suitable orthonormal bases.
