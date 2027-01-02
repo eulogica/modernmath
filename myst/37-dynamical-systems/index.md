@@ -27,7 +27,7 @@ keep it.
   group of automorphisms of a probability space and Borel classes in it, ergodic group
   actions, their factors and joinings, and the classification of measure-preserving actions up to conjugacy and orbit equivalence.
 * [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets and
-  non-wandering points of maps and flows, topological transitivity and mixing, expansive
+  non-wandering points of maps and flows, gradient systems, topological transitivity and mixing, expansive
   maps, the specification property, flows of topological groups and minimal flows, the
   greatest ambit and the universal minimal flow, extreme amenability, the
   Kechris–Pestov–Todorcevic correspondence, universal minimal flows of many groups,
@@ -63,8 +63,8 @@ keep it.
 * [37Hxx Random dynamical systems](https://modernmath.com/msc/37Hxx/): generation,
   random iteration, Lyapunov exponents, bifurcation, and stability.
 * [37Jxx Dynamical aspects of finite-dimensional Hamiltonian and Lagrangian systems](https://modernmath.com/msc/37Jxx/):
-  symplectic maps, fixed and periodic points, bifurcation, stability, complete
-  integrability and obstructions to it, and relations with algebra and geometry.
+  Hamilton's equations, Poisson brackets and first integrals, and canonical
+  transformations.
 * [37Kxx Dynamical system aspects of infinite-dimensional Hamiltonian and Lagrangian systems](https://modernmath.com/msc/37Kxx/):
   integrable hierarchies, inverse scattering, solitons, and relations with algebraic
   geometry and Lie algebras.

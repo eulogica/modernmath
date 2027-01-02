@@ -1,13 +1,16 @@
 # The reading guides of the area 26-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 26-XX:
   title: Real functions
-  topics: the real line, derivatives, and integrals over intervals
+  topics: the real line, continuity, derivatives, and integrals
   description: >-
-    An introduction to real functions: the real line, derivatives, Taylor's theorem, convex
-    functions, integrals, and the inverse function theorem.
+    An introduction to real functions: limits, continuity, derivatives, Taylor's theorem,
+    convex functions, integrals, and the inverse function theorem.
   about:
     - >-
-      This area treats functions of one or several real variables. The
+      This area treats functions of one or several real variables. It begins with the
+      [limits of sequences](26-real-functions/20-sequences-of-real-numbers) and the
+      [continuous functions](26-real-functions/21-continuous-functions-of-one-variable) on an
+      interval. The
       [derivative](26-real-functions/03-derivatives-one-variable) of a function at a point is
       the limit of its difference quotients, and
       [Taylor's theorem](26-real-functions/04-taylor-theorem) approximates a function with
@@ -24,11 +27,20 @@
       [change of variables](26-real-functions/10-change-of-variables) of an integral.
 26Axx:
   title: Functions of one variable
-  topics: derivatives, Taylor's theorem, convexity, and integrals
+  topics: limits, continuity, derivatives, and integrals
   description: >-
-    Functions of one real variable: the real line, derivatives, Taylor's theorem, convex
-    functions, bounded variation, and integrals, and where to start.
+    Functions of one real variable: limits, continuity, elementary functions, derivatives,
+    Taylor's theorem, bounded variation, integrals, and where to start.
   about:
+    - >-
+      Every bounded monotone
+      [sequence of real numbers](26-real-functions/20-sequences-of-real-numbers) converges,
+      because the real line is complete. The same property gives the intermediate value
+      theorem and the maximum of a
+      [continuous function](26-real-functions/21-continuous-functions-of-one-variable) on a
+      closed bounded interval. The
+      [exponential, logarithm, and trigonometric functions](26-real-functions/22-elementary-functions)
+      are the first examples.
     - >-
       The [derivative](26-real-functions/03-derivatives-one-variable) of a function of a real
       variable is the slope of the line that best approximates its graph near a point, and
@@ -43,8 +55,26 @@
       [integral](26-real-functions/11-integrals-over-intervals) between two points of the line
       has a sign, and it is a function of its end points; an
       [improper integral](26-real-functions/12-improper-integrals) is a limit of integrals
-      over smaller intervals.
+      over smaller intervals. The [Riemann integral](26-real-functions/23-riemann-integral)
+      is defined by upper and lower sums, and it agrees with the Lebesgue integral where it
+      exists. In the
+      [Riemann–Stieltjes integral](26-real-functions/19-riemann-stieltjes-integral) the lengths
+      of the intervals are replaced by the increments of a second function.
   start:
+    - heading: A first course
+      entries:
+        - entry: 26-real-functions/20-sequences-of-real-numbers
+          text: Sequences of real numbers
+          about: Limits, monotone sequences, and Cauchy's criterion.
+        - entry: 26-real-functions/21-continuous-functions-of-one-variable
+          text: Continuous functions of one real variable
+          about: Limits of functions, intermediate values, and maxima.
+        - entry: 26-real-functions/22-elementary-functions
+          text: Exponential, logarithm, and trigonometric functions
+          about: Their definitions, rules, and limits.
+        - entry: 26-real-functions/23-riemann-integral
+          text: The Riemann integral
+          about: Upper and lower sums, and the fundamental theorem of calculus.
     - heading: The real line and derivatives
       entries:
         - entry: 26-real-functions/01-topology-of-the-line
@@ -67,6 +97,9 @@
         - entry: 26-real-functions/12-improper-integrals
           text: Improper integrals
           about: Integrals as limits.
+        - entry: 26-real-functions/19-riemann-stieltjes-integral
+          text: The Riemann–Stieltjes integral
+          about: Integrals with respect to a function of bounded variation.
         - entry: 26-real-functions/08-functions-of-bounded-variation
           text: Functions of bounded variation
           about: The total distance that a value covers.
@@ -75,10 +108,10 @@
           about: Where monotone functions are differentiable.
 26Bxx:
   title: Functions of several variables
-  topics: the derivative, inverse functions, and Lipschitz functions
+  topics: the derivative, inverse functions, extrema, and Lipschitz functions
   description: >-
     Functions of several variables: the derivative as a linear map, the inverse function
-    theorem, change of variables, curve integrals, and Rademacher's theorem.
+    theorem, extrema, change of variables, and curve integrals.
   about:
     - >-
       The [derivative](26-real-functions/06-frechet-derivative) of a map between normed spaces
@@ -90,6 +123,11 @@
       a derivative at almost every point, and
       [Stepanov's theorem](26-real-functions/18-gradients-of-lipschitz-functions) needs only
       that the difference quotients are bounded near the point.
+    - >-
+      At a [local extremum](26-real-functions/24-extrema-of-functions-of-several-variables) the
+      gradient of a function is zero, and the eigenvalues of the matrix of the second
+      derivatives often decide whether a point with this property is a minimum, a maximum, or
+      a saddle point. Extrema under constraints are found with multipliers.
     - >-
       Near a point a differentiable map changes volumes by the absolute value of the
       determinant of its derivative, which gives the formula for the

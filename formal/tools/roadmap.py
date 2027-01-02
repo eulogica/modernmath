@@ -116,7 +116,7 @@ TOPIC = {
     "18Exx": "math.CT", "18Fxx": "math.CT", "18Gxx": "math.CT", "18Mxx": "math.CT",
     "18Nxx": "math.CT",
     "19Axx": "math.KT",
-    "20Bxx": "math.GR", "20Cxx": "math.RT", "20Dxx": "math.GR", "20Exx": "math.GR", "20Fxx": "math.GR",
+    "20Axx": "math.GR", "20Bxx": "math.GR", "20Cxx": "math.RT", "20Dxx": "math.GR", "20Exx": "math.GR", "20Fxx": "math.GR",
     "20Gxx": "math.GR", "20Hxx": "math.GR",
     "20Jxx": "math.GR", "20Kxx": "math.GR",
     "22Axx": "math.GR", "22Bxx": "math.GR", "22Dxx": "math.GR", "22Fxx": "math.GR",
@@ -131,7 +131,7 @@ TOPIC = {
     "34Axx": "math.CA", "34Cxx": "math.CA", "34Dxx": "math.CA",
     "35Bxx": "math.AP", "35Jxx": "math.AP", "35Kxx": "math.AP", "35Pxx": "math.AP",
     "37Axx": "math.DS", "37Bxx": "math.DS", "37Cxx": "math.DS", "37Dxx": "math.DS", "37Exx": "math.DS", "37Gxx": "math.DS",
-    "37Pxx": "math.DS",
+    "37Jxx": "math.DS", "37Pxx": "math.DS",
     "40Axx": "math.CA",
     "41Axx": "math.CA",
     "39Axx": "math.CA",
@@ -142,7 +142,7 @@ TOPIC = {
     "46Fxx": "math.FA", "46Gxx": "math.FA",
     "46Hxx": "math.FA", "46Lxx": "math.OA", "46Mxx": "math.FA",
     "47Axx": "math.FA", "47Bxx": "math.FA", "47Dxx": "math.FA", "47Hxx": "math.FA",
-    "49Jxx": "math.OC",
+    "49Jxx": "math.OC", "49Kxx": "math.OC",
     "51Axx": "math.MG", "51Mxx": "math.MG", "51Nxx": "math.MG",
     "52Axx": "math.MG", "52Bxx": "math.MG", "52Cxx": "math.MG",
     "53Bxx": "math.DG", "53Cxx": "math.DG",
@@ -152,9 +152,10 @@ TOPIC = {
     "57Kxx": "math.GT", "57Mxx": "math.GT", "57Nxx": "math.GT", "57Qxx": "math.GT",
     "58Axx": "math.DG", "58Cxx": "math.DG", "58Dxx": "math.DG",
     "60Axx": "math.PR", "60Bxx": "math.PR", "60Exx": "math.PR",
-    "60Fxx": "math.PR", "60Gxx": "math.PR", "60Jxx": "math.PR",
-    "62Cxx": "math.ST",
-    "65Dxx": "math.NA",
+    "60Fxx": "math.PR", "60Gxx": "math.PR", "60Hxx": "math.PR",
+    "60Jxx": "math.PR",
+    "62Cxx": "math.ST", "62Exx": "math.ST", "62Fxx": "math.ST",
+    "65Dxx": "math.NA", "65Fxx": "math.NA", "65Lxx": "math.NA",
     "68Qxx": "cs.CC", "68Rxx": "cs.DM",
     "90Cxx": "math.OC",
     "81Pxx": "quant-ph",
@@ -168,9 +169,11 @@ TOPIC = {
 # entry's roadmap. Tau Ceti's ids are unique over all its roadmaps (roadmap_ids.py), so
 # the entry keeps its name, and the sub-area takes one that says what MSC2020 puts under
 # it and that TauCetiRoadmap does not use. TopologicalFieldTheory would read as a
-# topological quantum field theory.
+# topological quantum field theory. The title of 20Axx and the first part of the title of
+# 81Pxx are both Foundations.
 NAME = {"12Jxx": "TopologicalFieldsAndValuations", "13Exx": "ChainConditionsInCommutativeRings",
         "16Txx": "HopfAlgebrasAndQuantumGroups",
+        "20Axx": "FoundationsOfGroupTheory",
         "30Fxx": "RiemannSurfaceTheory",
         "46Fxx": "DistributionsAndGeneralizedFunctions",
         "60Jxx": "MarkovChainsAndMarkovProcesses"}

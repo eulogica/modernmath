@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, Young diagrams, matroids, block designs, projective planes, tilings, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, quivers, directed graphs, multigraphs, hypergraphs, Kőnig's infinity lemma, ends of graphs, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, extremal set theory, the combinatorial Nullstellensatz, and semistandard Young tableaux."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, Young diagrams, matroids, block designs, projective planes, tilings, graphs, their degrees, paths, cycles, and connectedness, Menger's theorem, Eulerian trails, Hamiltonian graphs, trees, distances in graphs, cliques, colourings, matchings, line graphs, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, quivers, directed graphs, multigraphs, hypergraphs, Kőnig's infinity lemma, ends of graphs, Ramsey numbers, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, extremal set theory, the combinatorial Nullstellensatz, and semistandard Young tableaux."
 ---
 
 (sec-about-combinatorics)=
@@ -19,14 +19,14 @@ in it. Permanent tags assigned in this area begin with L.
   systems and block designs, projective planes, matroids with their duality, minors,
   closure, circuits, and rank, and tilings.
 * [05Cxx Graph theory](https://modernmath.com/msc/05Cxx/): graphs and their degrees,
-  paths, connectedness, Eulerian trails, trees, distances, cliques, colourings, and
-  matchings; extremal graph theory from Turán's theorem to Szemerédi's regularity lemma;
+  paths, connectedness, connectivity and Menger's theorem, Eulerian trails, Hamiltonian
+  cycles, trees, distances, cliques, colourings, matchings, and line graphs; extremal graph theory from Turán's theorem to Szemerédi's regularity lemma;
   quivers and directed graphs; Borel colourings and quasi-kernels, and oriented
   colourings and continuous homomorphisms of the graphs of lattice actions; multigraphs and hypergraphs, with weights on
   hypergraphs that need many colours; two-colourings without short linear relations; and infinite graphs, with Kőnig's infinity lemma and ends.
 * [05Dxx Extremal combinatorics](https://modernmath.com/msc/05Dxx/): extremal set theory
   with Sperner's theorem, the Kruskal–Katona theorem, intersecting families, and the
-  Vapnik–Chervonenkis dimension; Ramsey theory with Hindman's theorem, the
+  Vapnik–Chervonenkis dimension; Ramsey theory with Ramsey numbers, Hindman's theorem, the
   Hales–Jewett theorem, and the Galvin–Prikry theorem; Hall's marriage theorem, the combinatorial Nullstellensatz, and
   the pigeonhole principle.
 * [05Exx Algebraic combinatorics](https://modernmath.com/msc/05Exx/): semistandard Young
@@ -72,7 +72,11 @@ The question whether there are Steiner systems with given parameters goes back t
 The oldest theorem on graphs in this area is Euler's theorem on the bridges of Königsberg, printed in
 1741 {cite:p}`Euler1741`. It was proved completely by Hierholzer in 1873 {cite:p}`Hierholzer1873`. Trees
 got their name from Cayley in 1857 {cite:p}`Cayley1857`. The histories are told on the pages about
-[Eulerian trails](#sec-eulerian-trails) and [trees and forests](#sec-trees-and-forests). The theory of
+[Eulerian trails](#sec-eulerian-trails) and [trees and forests](#sec-trees-and-forests).
+Menger proved his theorem on disjoint paths in 1927 (Theorem 3.3.1 of {cite}`Diestel2025`), and Dirac his
+theorem on Hamiltonian cycles in 1952 (Chapter 1, Section 2.1 of {cite}`HandbookCombinatorics1995`). More is
+said on the pages about [vertex connectivity](#sec-vertex-connectivity) and
+[Hamiltonian graphs](#sec-hamiltonian-graphs). The theory of
 colourings began with the four colour problem, which was raised by Francis Guthrie in 1852
 (Chapter 5, notes of {cite}`Diestel2025`). Tutte's theorem on perfect matchings is from 1947 (Theorem IV of
 {cite}`Tutte1947`). More is said on
@@ -102,10 +106,11 @@ maps, to lines of descent, and to games such as chess {cite:p}`Koenig1927`. Its 
 Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets (Theorem 1 of
 {cite}`Hall1935`). In 1927 van der Waerden proved his theorem on arithmetic progressions
 {cite:p}`VanDerWaerden1927`, which Hales and Jewett derived in 1963 from a theorem on words
-(Section 2 of {cite}`HalesJewett1963`). Hindman's theorem on finite sums is from 1974 {cite:p}`Hindman1974`.
+(Section 2 of {cite}`HalesJewett1963`). Ramsey published his theorem in 1930 (Theorem B of {cite}`Ramsey1930`).
+Hindman's theorem on finite sums is from 1974 {cite:p}`Hindman1974`.
 The histories of these theorems are told on the pages about
 [Hall's marriage theorem](#sec-hall-marriage-theorem),
-[the Hales–Jewett theorem](#sec-hales-jewett-theorem), and
+[the Hales–Jewett theorem](#sec-hales-jewett-theorem), [Ramsey numbers](#sec-ramsey-numbers), and
 [Hindman's theorem](#sec-hindman-theorem).
 
 The first result of extremal set theory is Sperner's theorem of 1928 {cite:p}`Sperner1928`. Erdős,

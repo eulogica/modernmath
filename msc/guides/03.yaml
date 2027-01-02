@@ -33,16 +33,21 @@
       foundations of mathematics, and for logic in the philosophy of science.
 03Bxx:
   title: General logic
-  topics: intuitionistic propositional logic and Glivenko's theorem
+  topics: classical and intuitionistic propositional logic
   description: >-
-    General logic in ModernMath: intuitionistic propositional logic, its completeness for Heyting
-    algebras, and how it compares with classical logic.
+    General logic in ModernMath: truth tables, derivations, and completeness in classical
+    propositional logic, and intuitionistic propositional logic.
   about:
     - >-
       This sub-area is for the systems of logic themselves: classical propositional and
       first-order logic, higher-order logic, and nonclassical logics, among them intuitionistic,
       modal, temporal, and many-valued logic. It is also for type theory, the lambda calculus,
       the decidability of theories, and the mechanisation of proofs.
+    - >-
+      In [classical propositional logic](03-mathematical-logic/98-propositional-logic) every
+      statement is true or false, and the truth value of a compound statement is computed from
+      those of its parts. What follows from a set of formulas is exactly what can be derived from
+      it in a calculus with ten axiom schemes and one rule.
     - >-
       [Intuitionistic propositional logic](03-mathematical-logic/94-intuitionistic-propositional-logic)
       has the connectives of classical propositional logic, but not the law of excluded middle. The
@@ -53,6 +58,15 @@
       The formulas of first-order logic, and what it means that a formula holds in a structure,
       are on the page [First-order formulas and theories](03-mathematical-logic/36-first-order-formulas),
       in [model theory](03Cxx).
+  start:
+    - heading: Propositional logic
+      entries:
+        - entry: 03-mathematical-logic/98-propositional-logic
+          text: Classical propositional logic
+          about: Truth tables, normal forms, derivations, completeness, and compactness.
+        - entry: 03-mathematical-logic/94-intuitionistic-propositional-logic
+          text: Intuitionistic propositional logic
+          about: The logic without the law of excluded middle, and its Heyting algebras.
 03Cxx:
   title: Model theory
   topics: structures, ultraproducts, and types
@@ -157,8 +171,8 @@
   title: Set theory
   topics: ordinals, forcing, and descriptive set theory
   description: >-
-    An introduction to set theory: ordinals, cardinals, the axioms of Zermelo and Fraenkel,
-    forcing, and descriptive set theory, and where to start reading.
+    An introduction to set theory: relations, ordinals, cardinals, the axioms of Zermelo and
+    Fraenkel, forcing, and descriptive set theory.
   about:
     - >-
       In set theory every well-ordered set is isomorphic to exactly one
@@ -177,6 +191,11 @@
       [Descriptive set theory](03E15), which studies the definable subsets of Polish spaces and
       compares classification problems by Borel reducibility, has a guide of its own.
   start:
+    - heading: Maps and relations
+      entries:
+        - entry: 03-mathematical-logic/97-equivalence-relations-and-orders
+          text: Maps, equivalence relations, and orders
+          about: Quotient sets, partially ordered sets, induction, and recursion, with examples.
     - heading: Ordinals and cardinals
       entries:
         - entry: 03-mathematical-logic/52-ordinals

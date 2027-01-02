@@ -154,7 +154,11 @@
       respect to a filtration, and if its expected absolute values are bounded, it
       [converges](60-probability/18-convergence-of-martingales) almost surely. In
       [continuous time](60-probability/23-martingales-in-continuous-time) the same holds for
-      martingales with right-continuous paths.
+      martingales with right-continuous paths. A
+      [local martingale](60-probability/27-local-martingales) becomes a martingale if it is
+      stopped at suitable times, which can be chosen as late as one likes. If its paths are
+      continuous, then the sums of the squares of its increments converge to its
+      [quadratic variation](60-probability/28-quadratic-variation-of-continuous-local-martingales).
       The bounded differences inequality, for functions of independent variables, is on the page
       on martingales.
     - >-
@@ -186,6 +190,12 @@
         - entry: 60-probability/23-martingales-in-continuous-time
           text: Martingales in continuous time
           about: Right-continuous paths, inequalities, and optional sampling.
+        - entry: 60-probability/27-local-martingales
+          text: Local martingales
+          about: Processes that are martingales up to late stopping times.
+        - entry: 60-probability/28-quadratic-variation-of-continuous-local-martingales
+          text: Quadratic variation of continuous local martingales
+          about: Limits of sums of squares of increments, and the Kunita–Watanabe inequality.
     - heading: Processes in continuous time
       entries:
         - entry: 60-probability/19-gaussian-processes
@@ -205,14 +215,30 @@
           about: Markov processes and the semigroups of operators that belong to them.
 60Hxx:
   title: Stochastic analysis
-  topics: MSC2020 subjects
+  topics: integrals with respect to a Brownian motion
   description: >-
-    Stochastic analysis: the sub-area 60Hxx of MSC2020 and its subjects.
+    Stochastic analysis: the Itô integral with respect to a Brownian motion, its isometry, its
+    quadratic variation, and Itô processes.
   about:
     - >-
-      This sub-area is for stochastic analysis: stochastic integrals, Malliavin calculus,
-      stochastic differential, integral, and partial differential equations, white noise, and
-      numerical methods.
+      The [Itô integral](60-probability/30-ito-integral) is an integral of a random function of
+      time with respect to a [Brownian motion](60-probability/21-brownian-motion). The paths of a
+      Brownian motion are not of bounded variation, so the integral is not defined for each path
+      separately. It is defined first for integrands that are constant on each of finitely many
+      intervals of time, with values that depend only on the past, and then for others by
+      approximation. The integral is a martingale, or in general a
+      [local martingale](60-probability/27-local-martingales), and its
+      [quadratic variation](60-probability/28-quadratic-variation-of-continuous-local-martingales)
+      is the integral of the square of the integrand.
+    - >-
+      This sub-area is also for stochastic differential, integral, and partial differential
+      equations, the Malliavin calculus, white noise, and numerical methods.
+  start:
+    - heading: Stochastic integrals
+      entries:
+        - entry: 60-probability/30-ito-integral
+          text: Itô integral
+          about: Integrals of random functions with respect to a Brownian motion.
 60Jxx:
   title: Markov processes
   topics: transition functions, the Markov property, and Brownian motion
@@ -228,7 +254,9 @@
     - >-
       A [Brownian motion](60-probability/21-brownian-motion) is a real process with continuous
       paths whose increments over disjoint intervals of time are independent and normally
-      distributed. Markov processes whose transition functions preserve the continuous functions
+      distributed. A [Brownian motion in several
+      dimensions](60-probability/29-multidimensional-brownian-motion) has independent Brownian
+      motions as its coordinates, and it is connected with the heat equation. Markov processes whose transition functions preserve the continuous functions
       that vanish at infinity are treated on the page on
       [Feller processes](60-probability/24-feller-processes).
     - >-

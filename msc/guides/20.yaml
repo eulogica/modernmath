@@ -7,6 +7,11 @@
     generators and relations, ordered groups, and hyperbolic groups.
   about:
     - >-
+      The first notions of group theory are
+      [subgroups and quotient groups](20-group-theory/52-subgroups-and-quotient-groups),
+      [cyclic groups](20-group-theory/53-cyclic-groups), and the
+      [cycle types of permutations](20-group-theory/54-permutations-and-cycle-types).
+    - >-
       A group [acts](20-group-theory/22-group-actions) on a set when each of its elements
       permutes the points of the set. Actions on sets lead to
       [Sylow's theorems](20-group-theory/23-sylow-theorems) on finite groups, linear actions
@@ -24,21 +29,30 @@
       [hyperbolic](20-group-theory/11-hyperbolic-groups).
 20Axx:
   title: Foundations
-  topics: MSC2020 subjects
+  topics: subgroups, quotient groups, and the isomorphism theorems
   description: >-
-    The foundations of group theory: axioms and elementary properties of groups, and relations
-    with logic: the sub-area 20Axx of MSC2020 and its subjects.
+    The foundations of group theory: subgroups, cosets, normal subgroups, quotient groups, and
+    the homomorphism and isomorphism theorems.
   about:
     - >-
-      This sub-area is for the foundations of group theory: axioms and elementary properties
-      of groups, and relations with logic.
+      A [subgroup](20-group-theory/52-subgroups-and-quotient-groups) divides a group into cosets
+      of the same size. The cosets of a normal subgroup form the quotient group, and every
+      homomorphic image of a group is isomorphic to a quotient. The simplest groups are the
+      [cyclic groups](20-group-theory/53-cyclic-groups), which consist of the powers of one
+      element.
+    - >-
+      This sub-area is also for the axioms of groups and for relations with logic.
 20Bxx:
   title: Permutation groups
   topics: group actions, primitive groups, and automorphism groups
   description: >-
-    Permutation groups: group actions, the class equation, primitive groups, the alternating
-    groups, and automorphism groups of countable structures.
+    Permutation groups: cycle types, group actions, the class equation, primitive groups, the
+    alternating groups, and automorphism groups of structures.
   about:
+    - >-
+      A permutation of a finite set is a product of
+      [disjoint cycles](20-group-theory/54-permutations-and-cycle-types), and two permutations
+      are conjugate in the symmetric group if and only if their cycles have the same lengths.
     - >-
       A group [acts](20-group-theory/22-group-actions) on a set when each of its elements
       permutes the points of the set and products correspond to compositions. A transitive
@@ -311,11 +325,15 @@
           about: One group that contains many, with the same seminorms from degree three on.
 20Kxx:
   title: Abelian groups
-  topics: classification of countable abelian groups
+  topics: cyclic groups, and the classification of countable abelian groups
   description: >-
-    Abelian groups in ModernMath: the classification of countable torsion groups by Ulm
-    invariants, of torsion-free groups of rank one, and beyond.
+    Abelian groups: cyclic groups, the classification of countable torsion groups by Ulm
+    invariants, and torsion-free groups of rank one.
   about:
+    - >-
+      A [cyclic group](20-group-theory/53-cyclic-groups) is isomorphic to the group of integers or
+      to a group of residue classes. Its subgroups, generators, and automorphisms are described
+      by divisibility.
     - >-
       [Countable abelian groups](20-group-theory/14-countable-abelian-groups) are classified
       completely in two classical cases: the torsion groups by their Ulm invariants, and the

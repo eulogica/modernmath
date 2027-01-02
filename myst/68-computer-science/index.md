@@ -1,5 +1,5 @@
 ---
-description: "Computer science, the area 68-XX of MSC2020 in ModernMath: the class NP and its complete problems, quantum query models, and worst-case bounds for Boolean functions."
+description: "Computer science, the area 68-XX of MSC2020 in ModernMath: the class NP and its complete problems, quantum query models, and empirical risk minimisation."
 ---
 
 (sec-about-computer-science)=
@@ -21,7 +21,8 @@ in it. Permanent tags assigned in this area begin with ZF.
   and sorting, databases, information retrieval, encryption, privacy, and coding.
 * [68Qxx Theory of computing](https://modernmath.com/msc/68Qxx/): polynomial time, the
   class NP and its complete problems, quantum query models for Boolean functions, with
-  successive and with parallel queries, and the number of queries needed at small error.
+  successive and with parallel queries, the number of queries needed at small error, and
+  the learning of predictors from a sample by empirical risk minimisation.
 * [68Rxx Discrete mathematics in relation to computer science](https://modernmath.com/msc/68Rxx/):
   the insertion-deletion distance of words, and combinatorics, satisfiability, graphs, metric
   embeddings, and combinatorics on words.
@@ -48,6 +49,9 @@ in it. Permanent tags assigned in this area begin with ZF.
 % history
 
 The two pages on quantum queries follow the unrefereed preprint of Luca Blanchi {cite}`BlanchiQuantum2026`.
+
+Cover and Hart's paper of 1967 gives the bounds for the error of the rule of the nearest neighbour in classification
+{cite}`CoverHart1967`. The history of the page on empirical risk minimisation gives the details.
 
 % formalisation-note
 

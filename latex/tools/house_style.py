@@ -25,6 +25,8 @@ For every entry, in both versions, this script checks that
   below, with the reason;
 * comma: a list of three or more surnames, in the text or in the History, has the serial comma
   ("Rules for content", 4): "Gao, Jackson, and Seward". Other lists are for the reader to check.
+  The lists that msc/tools/mathlib.py writes quote the titles of MSC2020 as they are, and
+  are left out.
 
 Entries of PENDING are reported and do not fail the check: those written before 22 December
 2026 in pull requests that were open then. Take an entry off the list when it is brought in line.
@@ -45,6 +47,7 @@ import status  # noqa: E402
 PENDING = set()
 NOTE = "\n% formalisation-note\n"
 HISTORY = {"tex": "\n\\history\n", "myst": "\n% history\n"}
+GENERATED = re.compile(r"^% begin mathlib\b.*?^% end mathlib\b", re.S | re.M)   # msc/tools/mathlib.py
 SITE = re.compile(r"https?://(?:www\.)?modernmath\.com(?:/|$)")
 CITE_TEX = re.compile(r"\\[cC]ite[a-zA-Z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
 CITE_MYST = re.compile(r"\{cite(?::[a-z]+)?\}`([^`]*)`")
@@ -103,6 +106,15 @@ NAMED = {
     "Gauss--Bonnet": "the name of the formula",
     "Gauss–Bonnet": "the same, in the MyST version",
     "Perron's method": "the name of a method for the Dirichlet problem; the word after the name is also one for writings",
+    "Euler's method": "the name of a method for differential equations; the word after the name is also one for writings",
+    "Euler method": "the same, in the implicit Euler method",
+    "Runge--Kutta method": "the name of a class of methods for differential equations",
+    "Runge–Kutta method": "the same, in the MyST version",
+    "Milne's method": "the name of a linear multistep method",
+    "Adams--Moulton method": "the name of a class of linear multistep methods; the word after the name is also one for writings",
+    "Adams–Moulton method": "the same, in the MyST version",
+    "Gauss method": "the name of an implicit Runge--Kutta method for each number of stages",
+    "Gauss, Radau, and Lobatto": "the names of three classes of Runge--Kutta methods",
     "right Ore": "a domain is right Ore",
     "is McDuff": "a factor is McDuff",
     "is Eisenstein": "a polynomial is Eisenstein at a prime number",
@@ -110,9 +122,17 @@ NAMED = {
     "Eberlein and Corson compacta": "the names of two classes of compact spaces",
     "Schrödinger and Dirac operators": "the names of two classes of differential operators",
     "Frattini argument": "the name of a method in group theory; the word after the name also means a proof",
+    "Cesàro method": "the name of a method of summability; the word after the name is also one for writings",
+    "Cesàro and Abel means": "the names of two kinds of means of a series; the word after the names is also a verb",
     "Low in the Borel hierarchy": "the adjective, which is also the surname of an author",
+    "Abel method": "the name of a method of summability; the word after the name is also one for writings",
+    "Poisson and Gaussian": "the names of two classes of transition functions",
+    "Cover by closed out-neighbourhoods": "the noun, which is also the surname of an author",
     "Bell state": "the name of each of four states of two qubits; the word after the name is also a verb",
     "Werner state": "the name of each member of a family of states of two systems; the word after the name is also a verb",
+    "Jacobi method": "the name of an iteration for linear systems; the word after the name is also one for writings",
+    "Gauss--Seidel method": "the name of an iteration for linear systems; the word after the name is also one for writings",
+    "Gauss–Seidel method": "the same, in the MyST version",
 }
 OBJECTS = re.compile(r"\b(?:" + "|".join("\u200b*".join(r"\s+" if c == " " else re.escape(c) for c in n)
                                        for n in NAMED) + ")")
@@ -293,7 +313,7 @@ def check(stem, names):
     for m in () if seed else WORKS.finditer(text):   # these introductions point to the list of Mathlib
         words = " ".join(text[max(0, m.start() - 40):m.end() + 25].replace("\u200b", "").split())
         add("work", tex_rel, text, m.start(), words)
-    for rel, whole in ((tex_rel, words_of(tex)), (myst_rel, myst)):
+    for rel, whole in ((tex_rel, words_of(blank(GENERATED, tex))), (myst_rel, blank(GENERATED, myst))):
         for at, words in people.commas(whole):
             add("comma", rel, whole, at, words)
     front = re.search(r"\A---\n(.*?)\n---\n", myst, re.S)

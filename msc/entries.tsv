@@ -4,6 +4,7 @@
 # and a note on the choice. Every entry has exactly one line, in document order;
 # msc/tools/msc.py check fails otherwise. Codes are five-character subjects of MSC2020.
 stem	primary	secondary	note
+03-mathematical-logic/98-propositional-logic	03B05	03F03 06E30	Derivations (03F03); functions of truth values (06E30)
 03-mathematical-logic/94-intuitionistic-propositional-logic	03B20	03G25 06D20	
 03-mathematical-logic/35-first-order-structures	03C07	03C05 08A05	
 03-mathematical-logic/36-first-order-formulas	03C07	03B10	
@@ -22,6 +23,7 @@ stem	primary	secondary	note
 03-mathematical-logic/48-enumerable-sets-reducibility	03D25	03D30	
 03-mathematical-logic/49-turing-degrees	03D28	03D30	
 03-mathematical-logic/50-diophantine-sets	03D35	11U05 11D09	
+03-mathematical-logic/97-equivalence-relations-and-orders	03E20	06A05 06A06	
 03-mathematical-logic/51-well-founded-relations	03E20	06A07 68Q42	
 03-mathematical-logic/52-ordinals	03E10	06A05	
 03-mathematical-logic/53-cardinals	03E10		
@@ -126,6 +128,7 @@ stem	primary	secondary	note
 05-combinatorics/62-galvin-prikry-theorem	05D10	03E15 54H05	descriptive set theory (03E15, 54H05)
 05-combinatorics/04-hall-marriage-theorem	05D15	05C70 05C15 05C63	matchings in bipartite graphs (05C70); the De Bruijn-Erdős theorem on colourings of infinite graphs (05C15, 05C63)
 05-combinatorics/05-pigeonhole-principle	05D99		
+05-combinatorics/69-ramsey-numbers	05D10	05C55 05D40	generalised Ramsey theory of graphs (05C55), the probabilistic method (05D40)
 05-combinatorics/06-sperner-theorem	05D05	06A07	antichains and maximal chains of subsets of a finite set (06A07)
 05-combinatorics/07-kruskal-katona-theorem	05D05	06A07	the colexicographic order (06A07)
 05-combinatorics/08-intersecting-families	05D05	05A20 06D99	correlation inequalities (05A20); the four functions theorem for distributive lattices (06D99)
@@ -138,9 +141,13 @@ stem	primary	secondary	note
 05-combinatorics/13-eulerian-trails	05C45		
 05-combinatorics/14-trees-and-forests	05C05		
 05-combinatorics/15-distance-in-graphs	05C12	05C38	the girth and the diameter (05C38)
+05-combinatorics/65-vertex-connectivity	05C40	05C38	paths between two vertices and cycles through given vertices (05C38)
 05-combinatorics/16-cliques-and-independent-sets	05C69		
+05-combinatorics/66-hamiltonian-graphs	05C45	05C38 05C07	paths and cycles (05C38), conditions on the degrees (05C07)
 05-combinatorics/17-graph-colourings	05C15	05C38	the chromatic number of paths and cycles (05C38)
+05-combinatorics/68-greedy-colouring	05C15	90C10	colouring as an integer program (90C10)
 05-combinatorics/18-matchings-and-tutte-theorem	05C70	05C38	alternating cycles (05C38)
+05-combinatorics/67-line-graphs	05C76	05C45 05C50	Hamiltonian cycles (05C45), eigenvalues (05C50)
 05-combinatorics/19-turan-theorem	05C35	05C07	a bound for the minimum degree (05C07)
 05-combinatorics/20-andrasfai-erdos-sos-theorem	05C35	05C15	colourings of graphs of large minimum degree (05C15)
 05-combinatorics/21-erdos-stone-theorem	05C35	05C15	the chromatic number and the Turán density (05C15)
@@ -230,9 +237,11 @@ stem	primary	secondary	note
 12-field-theory/12-p-adic-numbers	12J25	11S80	arithmetic of the field of p-adic numbers (11S80)
 12-field-theory/13-henselian-rings	12J10	13J15 11S05 12J25	Henselian local rings (13J15); equations over the p-adic numbers (11S05)
 12-field-theory/14-transcendence-degree	12F20		
+13-commutative-algebra/22-commutative-rings-and-quotient-rings	13A15	13B02	quadratic extensions of a ring (13B02)
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
 13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
 13-commutative-algebra/16-graded-rings-and-modules	13A02	13A30 13E05	Rees algebras and associated graded rings (13A30); Noetherian graded rings (13E05)
+13-commutative-algebra/23-polynomials-in-one-variable	13B25	12E05 12D10	polynomials over fields (12E05); zeros of real polynomials (12D10)
 13-commutative-algebra/03-integral-extensions	13B21	13B22	integral closure (13B22)
 13-commutative-algebra/19-normal-domains	13B22	13F05 13G05	discrete valuation rings and Krull domains (13F05); integral domains (13G05)
 13-commutative-algebra/09-adic-completion	13B35		adic completion of rings and modules
@@ -247,6 +256,7 @@ stem	primary	secondary	note
 13-commutative-algebra/101-local-cohomology	13D45	13C15 18G15	power torsion, regular sequences (13C15), and Ext modules (18G15)
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/15-modules-of-finite-length	13E10	16D60 16P20 16D70	simple modules (16D60); chain conditions for modules (16P20); direct sum decompositions (16D70)
+13-commutative-algebra/24-euclidean-domains	13F07	11A05 11R11 11D09	the Euclidean algorithm (11A05); quadratic integers (11R11); Pythagorean triples and prime numbers as norms (11D09)
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/13-unique-factorisation-domains	13F15	13A05	divisibility and greatest common divisors (13A05)
 13-commutative-algebra/12-modules-over-principal-ideal-domains	13F10	13C10 15A21 20K25	projective and free modules (13C10); canonical forms (15A21); direct sums of abelian groups (20K25)
@@ -273,10 +283,14 @@ stem	primary	secondary	note
 15-linear-algebra/24-gershgorin-circle-theorem	15A42	15A18 15B48	eigenvalues (15A18); matrices with a positivity condition (15B48)
 15-linear-algebra/29-hessenberg-matrices-and-determinants	15A15	15A18 65F40 68W30	characteristic polynomials (15A18); numerical computation of determinants (65F40); algebraic algorithms (68W30)
 15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
+15-linear-algebra/42-cyclic-vectors-and-jordan-forms	15A21	15A20 15A27	Jordan forms (15A20); endomorphisms that commute with a given one (15A27)
 15-linear-algebra/33-power-bounded-matrices	15A60	39A06 65F35	linear recurrences (39A06); norms and condition numbers in numerical linear algebra (65F35)
 15-linear-algebra/34-eigenvalue-inequalities	15A42	15A18	eigenvalues (15A18)
 15-linear-algebra/36-singular-value-decomposition	15A18	15A23 65F55	matrix factorisations (15A23); low-rank approximation and singular value decomposition in numerical linear algebra (65F55)
 15-linear-algebra/37-moore-penrose-inverse	15A09	65F20	numerical solutions to overdetermined systems, pseudoinverses (65F20)
+15-linear-algebra/39-lu-factorisation	15A23	65F05 65G50	direct methods for linear systems (65F05); rounding errors (65G50)
+15-linear-algebra/40-qr-factorisation	15A23	65F25 65G50	orthogonalisation in numerical linear algebra (65F25); rounding errors (65G50)
+15-linear-algebra/41-m-matrices	15B48	65F10	iterative methods for linear systems (65F10)
 15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
 15-linear-algebra/30-sesquilinear-forms	15A63	11E39	Hermitian forms (11E39)
 15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
@@ -506,6 +520,9 @@ stem	primary	secondary	note
 20-group-theory/48-images-in-virtually-abelian-groups	20F10	20E07 20F19	subgroups (20E07); virtually abelian groups (20F19)
 20-group-theory/49-undecidable-constraints-on-epimorphisms	20F10	03D40 11U05	undecidable problems (03D40); Diophantine equations (11U05)
 20-group-theory/51-complexity-of-epimorphisms	20F10	68Q17 20C10	complete problems (68Q17); integral representations (20C10)
+20-group-theory/52-subgroups-and-quotient-groups	20A05		subgroups, cosets, quotient groups, the isomorphism theorems
+20-group-theory/53-cyclic-groups	20K01	20A05	orders of elements, subgroups and automorphisms of cyclic groups
+20-group-theory/54-permutations-and-cycle-types	20B30	05A05	cycle types and conjugacy classes; permutations (05A05)
 20-group-theory/14-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
 20-group-theory/15-generators-and-relations	20F05	20E07 20F24	Schreier's lemma, finite presentability, groups with finitely many commutators
 20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
@@ -585,8 +602,14 @@ stem	primary	secondary	note
 26-real-functions/09-derivatives-almost-everywhere	26A24	26A46 26A48 26A45 28A15	absolutely continuous functions (26A46); monotone functions (26A48); functions of bounded variation (26A45); differentiation of measures (28A15)
 26-real-functions/11-integrals-over-intervals	26A42	26A06 26A24 28A25	one-variable calculus (26A06); mean value theorems (26A24); integrals with respect to a measure (28A25)
 26-real-functions/12-improper-integrals	26A42	28A25 40A10	integrals over exhausting sequences of sets (28A25); convergence of integrals (40A10)
+26-real-functions/19-riemann-stieltjes-integral	26A42	26A45	functions of bounded variation (26A45)
+26-real-functions/20-sequences-of-real-numbers	26A03	40A05	limits of sequences (40A05)
+26-real-functions/21-continuous-functions-of-one-variable	26A15	26A03 26A48	completeness and intervals of the real line (26A03); monotone functions and inverse functions (26A48)
+26-real-functions/22-elementary-functions	26A09	33B10 39B22	exponential and trigonometric functions (33B10); functional equations for real functions (39B22)
+26-real-functions/23-riemann-integral	26A42	28A25 26A06	comparison with the Lebesgue integral (28A25); one-variable calculus (26A06)
 26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
 26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
+26-real-functions/24-extrema-of-functions-of-several-variables	26B05	26B10 90C46	extrema under constraints by means of the implicit function theorem (26B10); optimality conditions (90C46)
 26-real-functions/10-change-of-variables	26B15	28A75 26B10	the measure of the image of a map (28A75); Jacobians (26B10)
 26-real-functions/16-rademacher-theorem	26B05	26A16 46E35	Lipschitz functions (26A16); weak derivatives and Sobolev spaces (46E35)
 26-real-functions/18-gradients-of-lipschitz-functions	26B05	26A16 46E35	Lipschitz functions (26A16); difference quotients in spaces of integrable functions (46E35)
@@ -657,7 +680,11 @@ stem	primary	secondary	note
 34-ordinary-differential-equations/03-linear-differential-systems	34A30	34A12 15A16	linear systems (34A30) with global solutions for every initial value (34A12); the exponential of a matrix (15A16)
 34-ordinary-differential-equations/04-maximal-solutions	34A12	34A34 34A40	the maximal solution of an initial value problem (34A12) for nonlinear equations (34A34); comparison with scalar equations (34A40)
 34-ordinary-differential-equations/05-dependence-on-initial-values	34A12	37C10	continuity and differentiability of solutions in the initial values and parameters (34A12); flows of vector fields (37C10)
+34-ordinary-differential-equations/11-differential-equations-solved-by-integration	34A05	34A30 34A34	linear equations (34A30); separable and other nonlinear equations of the first order (34A34)
 34-ordinary-differential-equations/06-planar-linear-systems	34C05	34A30	types and phase portraits of planar systems (34C05) for linear equations (34A30)
+34-ordinary-differential-equations/08-conservative-systems	34C05	34C25 34C37 70H05 34D20	phase portraits of planar systems (34C05); periodic (34C25), homoclinic, and heteroclinic (34C37) solutions; Hamiltonian systems with one degree of freedom (70H05); the stability of equilibria (34D20)
+34-ordinary-differential-equations/09-poincare-bendixson-theorem	34C05	34C25 34C07 37E35 34D20	limit sets and closed orbits of planar systems (34C05); periodic solutions (34C25), limit cycles (34C07), flows on surfaces (37E35); stability of closed orbits (34D20)
+34-ordinary-differential-equations/10-bifurcations-of-equilibria	34C23	34D20 37G10 37G15 47J15	bifurcations of ordinary differential equations (34C23) and the stability of equilibria (34D20); fold, pitchfork, and other bifurcations of equilibria (37G10), the Hopf bifurcation of closed orbits (37G15); the Lyapunov--Schmidt reduction and bifurcation from a simple eigenvalue (47J15)
 34-ordinary-differential-equations/07-lyapunov-stability	34D20	37B25 93D05	stability of solutions (34D20); Lyapunov functions (37B25, 93D05)
 35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
 35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)
@@ -733,6 +760,7 @@ stem	primary	secondary	note
 37-dynamical-systems/64-periodic-points-of-toral-automorphisms	37C25	37C30 37B05 37D20	zeta functions (37C30); expansive maps (37B05); hyperbolic toral automorphisms (37D20)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
+37-dynamical-systems/159-gradient-systems	37B35	34D05 34D20 37C10 26B25	gradient-like behaviour (37B35); limits (34D05) and stability (34D20) of the solutions of differential equations; flows of gradient fields (37C10); convex functions (26B25)
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
 37-dynamical-systems/04-greatest-ambit	37B05	54D35 54E15	Samuel compactification, RUC functions
@@ -780,6 +808,8 @@ stem	primary	secondary	note
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 37-dynamical-systems/95-preperiodic-points	37C25	37C30 20M20	zeta functions and numbers of periodic orbits (37C30); idempotent powers in the semigroup of all maps of a finite set, compare the index and the period of an element of a semigroup (20M20)
 37-dynamical-systems/96-newton-map	37C25	13B25 65H04 13J15	values and roots of polynomials over commutative rings (13B25); Newton's method for roots of polynomials (65H04); lifting of roots along nilpotent ideals (13J15)
+37-dynamical-systems/158-hamiltonian-systems	37J06	70H05 70H03	Hamilton's equations (70H05); Lagrange's equations (70H03)
+37-dynamical-systems/160-canonical-transformations	37J11	70H15 70H20	canonical transformations in mechanics (70H15); the Hamilton--Jacobi equation (70H20)
 37-dynamical-systems/97-homogeneous-lifts-of-rational-maps	37P05	13P15 11S82 37F10	resultants of binary forms (13P15); valuation rings, growth for absolute values, and good reduction (11S82); iteration of rational maps (37F10)
 37-dynamical-systems/98-persistence-of-periodic-points	37C25	37C20 58C30 26B10	openness of the condition that all periodic points of bounded period are nondegenerate, and generic hyperbolicity by local perturbations (37C20); fixed points of maps of Banach spaces (58C30); implicit function theorem, continuation of zeros (26B10)
 37-dynamical-systems/104-periodic-orbits-of-flows	37C27	37C10	flows on topological spaces (37C10)
@@ -813,6 +843,8 @@ stem	primary	secondary	note
 40-sequences-series-summability/01-summable-families	40A05		sums of families in a topological commutative monoid
 40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series
 40-sequences-series-summability/03-p-series	40A05		the p-series and the harmonic series
+40-sequences-series-summability/04-convergence-tests-for-series	40A05	26A06	one-variable calculus (26A06)
+40-sequences-series-summability/05-sequences-and-series-of-functions	40A30	26A24 26E05 40A05	derivatives of limits (26A24); real power series (26E05); convergence of series (40A05)
 41-approximations-and-expansions/01-approximation-by-polynomials	41A10	41A36 41A50	approximation by positive operators (41A36); best approximation, Chebyshev systems (41A50)
 41-approximations-and-expansions/02-peak-functions	41A35	28A25 41A10	integrals with respect to a measure (28A25); approximation by polynomials (41A10)
 41-approximations-and-expansions/03-trapezoidal-rule	41A55	65D30 26D15	numerical integration (65D30); inequalities for integrals (26D15)
@@ -1035,6 +1067,7 @@ stem	primary	secondary	note
 49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
 49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
 49-calculus-of-variations/03-minimax-theorem	49J35	52A41 91A05 90C47	convex functions (52A41); games with two players (91A05)
+49-calculus-of-variations/04-euler-lagrange-equation	49K05	49K10 49K21	functions of several variables (49K10); integral constraints and constraints at every point (49K21)
 51-geometry/01-hyperbolic-plane	51M10	30F45	the upper half-plane model and its distance (30F45)
 51-geometry/02-isometries-hyperbolic-plane	51M10	51N30 22F30	the action of PGL(2,R) on the upper half-plane (51N30, 22F30)
 51-geometry/03-geodesics-hyperbolic-plane	51M10	51M09 53C22	lines, parallels, half-planes and reflections (51M09); geodesics (53C22)
@@ -1057,6 +1090,11 @@ stem	primary	secondary	note
 51-geometry/20-ceva-and-varignon	51N10	51M04	Euclidean geometry (51M04)
 51-geometry/21-homogenisation-of-affine-spaces	51N10	51A05 15A03	projective spaces (51A05); dimension (15A03)
 51-geometry/22-projective-spaces	51A05	51E20 20G40 51N15	finite projective spaces (51E20); linear groups over finite fields (20G40); projective analytic geometry (51N15)
+51-geometry/23-desargues-and-pappus	51A30	51A05 51N15 51A35	projective spaces (51A05, 51N15); planes that are not Desarguesian (51A35)
+51-geometry/24-cross-ratio	51N15	51A05	projective lines and perspectivities (51A05)
+51-geometry/25-projective-duality	51A05	51A10 51N15	correlations and polarities (51A10); coordinates of hyperplanes, bilinear forms (51N15)
+51-geometry/26-projective-quadrics	51N15	51N10 15A63	projective, affine, and Euclidean classification of quadrics, polar hyperplanes, and projective subspaces of a quadric
+51-geometry/27-conics-in-the-projective-plane	51N15	51N20 51M04	conics over a field: parametrisation, five points, the theorems of Steiner, Pascal, and Brianchon, pencils, affine and Euclidean conics
 52-convex-and-discrete-geometry/01-convex-sets	52A05		convex sets and convex hulls
 52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
 52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
@@ -1070,6 +1108,7 @@ stem	primary	secondary	note
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 53-differential-geometry/02-riemannian-manifolds	53C20	53C22 57M10 58A05	complete manifolds (53C22); coverings (57M10); smooth manifolds and their charts (58A05)
 53-differential-geometry/03-conformal-hyperbolic-metrics	53C18	58J05 35J61 30F10	the Laplace--Beltrami operator (58J05); semilinear elliptic equations (35J61); compact Riemann surfaces (30F10)
+53-differential-geometry/04-connections-on-vector-bundles	53C05	53B05 53C29 58A10	connections on the tangent bundle and the Levi-Civita connection (53B05); parallel transport around closed curves (53C29); forms with values in a bundle (58A10)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
@@ -1240,6 +1279,10 @@ stem	primary	secondary	note
 58-global-analysis/08-submanifolds	58A05	57R40 58C25	embeddings in differential topology (57R40); differentiable maps on manifolds (58C25)
 58-global-analysis/09-smooth-vector-bundles	58A05	57R22 55R25	topology of vector bundles and fibre bundles in differential topology (57R22); sphere bundles and vector bundles in algebraic topology (55R25)
 58-global-analysis/10-differential-forms	58A10	26B12 58A12	gradient, curl, and divergence in the calculus of vector functions (26B12); closed and exact forms and the Poincaré lemma, as in de Rham theory (58A12)
+58-global-analysis/11-flows-of-vector-fields	58A05	37C10 57R25 34A34	dynamics induced by flows and ordinary differential equations (37C10); vector fields and frame fields in differential topology (57R25); nonlinear ordinary differential equations and systems (34A34)
+58-global-analysis/12-tensor-fields	58A05	53A45 53C20	vector and tensor analysis in differential geometry (53A45); Killing fields in global Riemannian geometry (53C20)
+58-global-analysis/13-frobenius-theorem	58A30	53C12 58A17 35N10	foliations in differential geometry (53C12); Pfaffian systems (58A17); overdetermined systems of partial differential equations with variable coefficients (35N10)
+58-global-analysis/14-differential-forms-on-manifolds	58A10	58A05 58C35 53D05	the calculus of differential forms on smooth manifolds (58A05); integration on manifolds (58C35); the symplectic form of the cotangent bundle (53D05)
 58-global-analysis/07-submersions-and-constant-rank	58C25	57R35 58A05	differentiable mappings in differential topology (57R35); foundations of differentiable manifolds (58A05)
 58-global-analysis/06-groups-of-diffeomorphisms	58D05	57R50 57R52	differential topological aspects of diffeomorphisms (57R50); isotopy (57R52)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
@@ -1263,17 +1306,33 @@ stem	primary	secondary	note
 60-probability/19-gaussian-processes	60G15	60G51 60G05	processes with independent increments (60G51); finite-dimensional distributions (60G05)
 60-probability/20-kolmogorov-continuity-theorem	60G17	60G05	finite-dimensional distributions (60G05)
 60-probability/23-martingales-in-continuous-time	60G44	60G07 60G17	filtrations with the usual hypotheses (60G07); regularity of the paths (60G17)
+60-probability/27-local-martingales	60G44	60G07	classes of processes that are defined by stopping (60G07)
+60-probability/28-quadratic-variation-of-continuous-local-martingales	60G44	60G17 60H05	sums of squares of the increments of the paths (60G17); covariation in the theory of stochastic integrals (60H05)
 60-probability/24-feller-processes	60G53	60J35 47D07	generators and resolvents (60J35); semigroups of operators of Markov processes (47D07)
 60-probability/25-poisson-process	60G55	60G51 60J27	processes with independent increments (60G51); Markov processes on discrete state spaces (60J27)
 60-probability/26-compound-poisson-processes	60G51	60G55 60E07	Poisson random measures (60G55); infinitely divisible distributions (60E07)
+60-probability/30-ito-integral	60H05	60J65	integrals with respect to a Brownian motion (60J65)
 60-probability/21-brownian-motion	60J65	60G15 60G17	Gaussian processes (60G15); properties of the paths (60G17)
+60-probability/29-multidimensional-brownian-motion	60J65	60G15 60J25	covariance and independence of the coordinates (60G15); transition function and strong Markov property (60J25)
 60-probability/22-markov-processes	60J25	60J35	transition functions (60J35)
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
+62-statistics/02-sample-mean-and-sample-variance	62E15	60E05 62F10	exact distributions of the mean and the variance of a sample (62E15); the chi-squared and the Student distributions (60E05); unbiased estimation of the variance (62F10)
+62-statistics/03-point-estimation	62F10	62B05	point estimation (62F10); sufficient statistics (62B05)
+62-statistics/04-maximum-likelihood	62F12	62F10 62E20	asymptotic properties of estimators (62F12); point estimation (62F10); asymptotic distributions (62E20)
+62-statistics/05-exponential-families	62F10	62E10 62B05 94A17	estimation in exponential families (62F10); characterisation and structure of distributions (62E10); sufficient statistics (62B05); maximum entropy (94A17)
 65-numerical-analysis/01-bezier-curves	65D17	41A10	computer-aided design; the Bernstein basis of the polynomials (41A10)
 65-numerical-analysis/02-b-spline-curves	65D17	41A15 65D07	computer-aided design; spline functions (41A15); numerical computation with splines, subdivision (65D07)
+65-numerical-analysis/05-gaussian-quadrature	65D32	41A55 42C05	quadrature formulas and the Newton–Cotes formulas; approximate quadratures (41A55); orthogonal polynomials (42C05)
+65-numerical-analysis/06-one-step-methods	65L05	65L20 65L70	initial value problems; stability and convergence (65L20); error bounds (65L70)
+65-numerical-analysis/07-runge-kutta-methods	65L06	65L05	Runge–Kutta methods; initial value problems (65L05)
+65-numerical-analysis/08-linear-multistep-methods	65L06	65L20 39A06	multistep methods; stability and convergence of numerical methods (65L20); linear difference equations (39A06)
+65-numerical-analysis/09-absolute-stability	65L04	65L20 65L06	stiff equations; stability and convergence of numerical methods (65L20); multistep and Runge–Kutta methods (65L06)
+65-numerical-analysis/03-condition-number	65F35	15A12 15A60	conditioning of matrices (15A12); norms of matrices (15A60)
+65-numerical-analysis/04-power-iteration	65F15	15A18	computation of eigenvalues and eigenvectors; eigenvalues of matrices (15A18)
 68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 68-computer-science/03-nondeterministic-polynomial-time	68Q15	68Q17 03D15	complete problems (68Q17); hierarchies of computability and definability (03D15)
+68-computer-science/05-empirical-risk-minimisation	68Q32	62H30	learning from a sample by minimising the empirical risk (68Q32); classification (62H30)
 68-computer-science/04-insertion-deletion-distance	68R15	05A05	words and matchings (05A05)
 90-operations-research/01-karush-kuhn-tucker-conditions	90C46	90C30	optimality conditions with multipliers; nonlinear programs (90C30)
 90-operations-research/02-linear-programming-duality	90C05	90C46	linear programs; duality and complementary slackness (90C46)

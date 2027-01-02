@@ -1,5 +1,5 @@
 ---
-description: "Differential geometry, the area 53-XX of MSC2020 in ModernMath: Riemannian metrics and Riemannian manifolds, their distances, connections, curvature, and volumes, and hyperbolic metrics on closed surfaces."
+description: "Differential geometry, the area 53-XX of MSC2020 in ModernMath: Riemannian metrics and Riemannian manifolds, their distances, connections, curvature, and volumes, hyperbolic metrics on closed surfaces, and connections on vector bundles."
 ---
 
 (sec-about-differential-geometry)=
@@ -18,7 +18,8 @@ in it. Permanent tags assigned in this area begin with ZA.
   metrics on open subsets of Euclidean space, with the length of curves and the
   distance.
 * [53Cxx Global differential geometry](https://modernmath.com/msc/53Cxx/): Riemannian
-  manifolds, local isometries, and coverings, and hyperbolic metrics on closed surfaces.
+  manifolds, local isometries, and coverings, hyperbolic metrics on closed surfaces, and
+  connections on vector bundles.
 * [53Dxx Symplectic geometry, contact geometry](https://modernmath.com/msc/53Dxx/):
   symplectic, contact, and Poisson manifolds, Lagrangian submanifolds, momentum maps,
   Floer homology, Gromov–Witten invariants, and geometric and deformation quantization.

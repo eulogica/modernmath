@@ -1,5 +1,5 @@
 ---
-description: "Sequences, series, and summability, the area 40-XX of MSC2020: summable families, geometric series, Cauchy's condensation test, and the p-series."
+description: "Sequences, series, and summability, the area 40-XX of MSC2020: summable families, geometric series, the p-series, convergence tests, and series of functions."
 ---
 
 (sec-about-sequences-series-summability)=
@@ -12,8 +12,9 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with U.
 
 * [40Axx Convergence and divergence of infinite limiting processes](https://modernmath.com/msc/40Axx/):
-  summable families in commutative topological monoids, geometric series, and the
-  $p$-series.
+  summable families in commutative topological monoids, geometric series, the
+  $p$-series, the convergence tests for series of real numbers, and sequences and
+  series of functions with their limits, derivatives, and integrals.
 * [40Bxx Multiple sequences and series](https://modernmath.com/msc/40Bxx/).
 * [40Cxx General summability methods](https://modernmath.com/msc/40Cxx/): matrix,
   integral, and function-theoretic methods.
@@ -47,7 +48,7 @@ the two notions agree ({prf:ref}`lem-nonnegative-families`).
 % history
 
 Cauchy's textbook of 1821 has a chapter on series, with the definition of convergence by partial sums, Cauchy's
-criterion, and all the tests on the pages of this area except Dirichlet's (Chapter VI of {cite}`Cauchy1821`). Bourbaki remarks that the
+criterion, the condensation test, the root test, the ratio test, and the test for alternating series (Chapter VI of {cite}`Cauchy1821`). Bourbaki remarks that the
 principles of the theory are given there correctly for the first time (Historical Note to Chapter IV,
 p. 413 of {cite}`Bourbaki1989`), and defines the sum of a family in a Hausdorff commutative topological group as a limit over the finite sets
 of indices (Chapter III, §5 of {cite}`Bourbaki1989`). The histories of the pages give the details.

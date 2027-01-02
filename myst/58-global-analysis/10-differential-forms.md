@@ -23,7 +23,7 @@ This page contains the following statements.
 * {prf:ref}`ex-computations-with-forms`: polar coordinates, and forms on $\mathbb{R}^3$ and $\mathbb{R}^4$.
 
 The products of alternating maps are on [](#sec-products-of-alternating-maps). One-forms, their integrals along curves, and the Poincaré lemma for them are on [](#sec-curve-integrals). The page treats forms with real values on open
-subsets of $\mathbb{R}^n$. Forms on manifolds and their integrals are not treated here.
+subsets of $\mathbb{R}^n$. Forms on manifolds and their integrals are treated on [](#sec-differential-forms-on-manifolds).
 
 **Conventions.** The numbers $m,n,p$ are positive integers, $U\subseteq\mathbb{R}^n$ is an open set, and $e_1,\dots,e_n$ is the standard basis of $\mathbb{R}^n$. For $k\geq0$ let
 $\operatorname{Alt}^k(\mathbb{R}^n)=\operatorname{Alt}^k(\mathbb{R}^n;\mathbb{R})$ be the space of the alternating $k$-linear forms on $\mathbb{R}^n$, so that $\operatorname{Alt}^0(\mathbb{R}^n)=\mathbb{R}$ ({prf:ref}`def-alternating-map`). It has finite

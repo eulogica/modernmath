@@ -15,7 +15,8 @@ had a tag keep it.
 * [03Axx Philosophical aspects of logic and foundations](https://modernmath.com/msc/03Axx/):
   the philosophical and critical aspects of logic and foundations, and logic in the
   philosophy of science.
-* [03Bxx General logic](https://modernmath.com/msc/03Bxx/): intuitionistic
+* [03Bxx General logic](https://modernmath.com/msc/03Bxx/): classical
+  propositional logic with its completeness and compactness theorems, and intuitionistic
   propositional logic, its completeness for Heyting algebras, its decidability, and its relation to
   classical propositional logic.
 * [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): first-order structures and
@@ -25,7 +26,7 @@ had a tag keep it.
 * [03Dxx Computability and recursion theory](https://modernmath.com/msc/03Dxx/):
   automata and formal languages, primitive recursive and partial recursive functions,
   Turing machines, enumerable sets, the Turing degrees, and Diophantine sets.
-* [03Exx Set theory](https://modernmath.com/msc/03Exx/): ordinals, cardinals, and
+* [03Exx Set theory](https://modernmath.com/msc/03Exx/): maps, equivalence relations, orders, and induction; ordinals, cardinals, and
   Zermelo–Fraenkel set theory; forcing notions with their generic filters, chain
   conditions, names, and Boolean completions, Boolean-valued models, and the
   $\Delta$-system lemma; and descriptive set theory: actions of Polish groups, standard

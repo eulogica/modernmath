@@ -1,14 +1,30 @@
 # The reading guides of the area 62-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 62-XX:
   title: Statistics
-  topics: posterior distributions and statistical decisions
+  topics: estimation, maximum likelihood, and statistical decisions
   description: >-
-    Statistics in ModernMath: posterior distributions, Bayes's formula for densities, decision
-    problems, the Bayes risk, and the minimax risk.
+    Statistics: samples, point estimation, sufficient statistics, maximum likelihood,
+    exponential families, posterior distributions, and decisions.
   about:
     - >-
       In statistics one observes data whose distribution depends on an unknown parameter, and
-      one wants to draw conclusions about the parameter. The page about
+      one wants to draw conclusions about the parameter. The
+      [mean and the variance of a sample](62-statistics/02-sample-mean-and-sample-variance)
+      are estimates of the mean and the variance of the distribution. For normal
+      distributions their own distributions are known.
+    - >-
+      What is a good estimator? The page on
+      [point estimation](62-statistics/03-point-estimation) compares estimators by their mean
+      squared error, and contains sufficient and complete statistics, the theorems of
+      Rao–Blackwell and Lehmann–Scheffé, and the information inequality.
+    - >-
+      The method of [maximum likelihood](62-statistics/04-maximum-likelihood) takes the
+      parameter for which the observed data have the largest density. For
+      [exponential families](62-statistics/05-exponential-families), such as the normal and
+      the Poisson distributions, this is the parameter that gives a statistic the observed
+      mean.
+    - >-
+      The page about
       [posterior distributions and statistical decisions](62-statistics/01-posterior-distributions-and-decisions)
       treats the case in which the parameter is itself random, and the loss that a decision
       can cause.
@@ -26,13 +42,18 @@
       analysis.
 62Bxx:
   title: Sufficiency and information
-  topics: MSC2020 subjects
+  topics: sufficient statistics, information, and experiments
   description: >-
     Sufficiency and information: the sub-area 62Bxx of MSC2020 and its subjects.
   about:
     - >-
       This sub-area is for sufficient statistics, the relations of statistics with information
       theory, information geometry, and the theory of statistical experiments.
+    - >-
+      Sufficient statistics and the factorisation theorem are on the page on
+      [point estimation](62-statistics/03-point-estimation), and the relative entropy is
+      defined on the page on [maximum likelihood](62-statistics/04-maximum-likelihood), both
+      in the sub-area [Parametric inference](62Fxx).
 62Cxx:
   title: Statistical decision theory
   topics: posterior distributions, Bayes risk, and minimax risk
@@ -61,23 +82,45 @@
       inference.
 62Exx:
   title: Statistical distribution theory
-  topics: MSC2020 subjects
+  topics: sample mean, sample variance, skewness, and kurtosis
   description: >-
-    Statistical distribution theory: the sub-area 62Exx of MSC2020 and its subjects.
+    The mean and the variance of a sample, the chi-squared and the Student distributions, and
+    the skewness and the kurtosis of a distribution.
   about:
     - >-
-      This sub-area is for the theory of statistical distributions: characterization, exact
+      The [mean and the variance of a sample](62-statistics/02-sample-mean-and-sample-variance)
+      are random variables. If the sample comes from a normal distribution, then they are
+      independent, and their distributions are a normal distribution and a multiple of a
+      chi-squared distribution. The standardised mean with the variance of the sample has the
+      Student distribution. For every distribution with a finite positive variance the
+      limit distribution of this quotient for large samples is the standard normal
+      distribution.
+    - >-
+      This sub-area is also for the characterization of distributions, other exact
       distributions, approximations, and asymptotic theory.
 62Fxx:
   title: Parametric inference
-  topics: tests, estimation, and Bayesian inference
+  topics: point estimation, maximum likelihood, and exponential families
   description: >-
-    Parametric inference: the sub-area 62Fxx of MSC2020 and its subjects.
+    Parametric inference: unbiased estimators, sufficient statistics, the information
+    inequality, maximum likelihood, and exponential families.
   about:
     - >-
-      This sub-area is for parametric inference: tests of hypotheses, ranking and selection,
-      point estimation, Bayesian inference, confidence regions, robustness, and resampling
-      methods.
+      An estimator is unbiased if its mean is the quantity that it estimates. The page on
+      [point estimation](62-statistics/03-point-estimation) shows how a sufficient statistic
+      improves an unbiased estimator, when this gives the smallest variance, and how the
+      Fisher information bounds the variance from below.
+    - >-
+      [Maximum likelihood](62-statistics/04-maximum-likelihood) estimates converge to the true
+      parameter for large samples under suitable hypotheses, and their errors have
+      approximately a normal distribution. The page also treats the method of moments.
+    - >-
+      In an [exponential family](62-statistics/05-exponential-families) the logarithm of the
+      density is a linear function of the parameter up to a normalising term. The natural statistic is then sufficient, and
+      the maximum likelihood estimate is the solution of one equation.
+    - >-
+      This sub-area is also for tests of hypotheses, ranking and selection, Bayesian
+      inference, confidence regions, robustness, and resampling methods.
 62Gxx:
   title: Nonparametric inference
   topics: MSC2020 subjects

@@ -2414,3 +2414,438 @@ thm:projective-completion-of-an-affine-space:
       The affine structure, arbitrary affine spaces and hyperplanes, item (2) on
       subspaces, and item (3) on the affine group are not there.
     checked: 2026-12-27
+
+thm:desargues:
+  - decl: [Projectivization.desargues]
+    match: partial
+    source: tauceti
+    note: >-
+      V is any vector space over a division ring K, as in the theorem. The points X, Y and Z are given common points of the sides AB
+      and A'B', AC and A'C', and BC and B'C', and the conclusion is that they are collinear. That such common points exist is a part
+      of the theorem, and it is not proved there. It follows because the lines AA' and BB' meet in O. In the theorem the sides AB
+      and A'B' are different lines, which is the hypothesis here that A, B, A', B' are not collinear. The declaration also allows A
+      = A'.
+    checked: 2027-01-02
+
+def:cross-ratio:
+  - decl:
+      - OnePoint.crossRatioSphere
+      - OnePoint.coe_crossRatioSphere_eq_crossRatio
+    match: partial
+    source: tauceti
+    note: >-
+      The projective line is K with one more point infinity, and the value is an element of K. For different a, b, c and for d ≠ a
+      the number crossRatioSphere a b c d is the cross-ratio (a, b; c, d) of the page, except for c = d = infinity, where it is 0
+      and not 1. For d = a it is 0, since infinity is not an element of K. The second declaration compares it with
+      OnePoint.crossRatio, which can have the value infinity. Projective lines of other vector spaces are not there.
+    checked: 2027-01-02
+  - decl: [OnePoint.crossRatio]
+    match: partial
+    source: tauceti
+    note: >-
+      The projective line is K with one more point infinity, and the value may be infinity. Here a, b and c are taken to 0, 1 and
+      infinity, so crossRatio a b c d is the cross-ratio (c, a; b, d) of the page. If a, b and c are not different, the value is
+      infinity. Projective lines of other vector spaces are not there.
+    checked: 2027-01-02
+  - decl: [Projectivization.crossRatio]
+    match: partial
+    source: tauceti
+    note: >-
+      The four points a, b, c, d are on the projective line of K², and the value is an element of K. For different a, b, c and for d
+      ≠ b it is the cross-ratio (b, a; c, d) of the page, because the coordinate is 0 at a, infinity at b and 1 at c. The only
+      exception is c = d = [1, 0], where the value is 0 and not 1. For d = b the value is 0, since infinity is not an element of K.
+      Projective lines in other vector spaces are not there.
+    checked: 2027-01-02
+
+prop:cross-ratio-formulas:
+  - decl: [Projectivization.crossRatio_mk, Projectivization.crossRatio_zero_infty_one, TauCeti.crossRatio_def]
+    match: partial
+    source: tauceti
+    note: >-
+      crossRatio_mk is the formula with determinants in item (3), for a and b different and
+      c and d different, with the points a and b in the other order.
+      crossRatio_zero_infty_one is the normal form in item (2) for the
+      points [1,0], [0,1], [1,1] and [1,x]. TauCeti.crossRatio is defined by the first formula in item (4).
+      The bijection in item (1) is in the next link.
+    checked: 2027-01-02
+  - decl:
+      - OnePoint.crossRatio_bijective
+      - OnePoint.crossRatio_fourth_eq_first
+      - OnePoint.crossRatio_fourth_eq_second
+      - OnePoint.crossRatio_fourth_eq_third
+      - OnePoint.crossRatio_coe
+      - OnePoint.crossRatio_coe_coe_coe_infty
+      - OnePoint.crossRatio_coe_coe_infty_coe
+    match: partial
+    source: tauceti
+    note: >-
+      For K with the point infinity, and with crossRatio a b c d equal to (c, a; b, d) on the page. The first four are item (1): the
+      bijection and the values 0, 1 and infinity. The other three are the two formulas in the first display of item (4), and the
+      formula for (∞, b; c, d). The last two formulas of item (4) are in the next link.
+    checked: 2027-01-02
+  - decl:
+      - OnePoint.crossRatioSphere_coe
+      - OnePoint.crossRatioSphere_coe_coe_coe_infty
+      - OnePoint.crossRatioSphere_infty_coe_coe_coe
+      - OnePoint.crossRatioSphere_coe_infty_coe_coe
+      - OnePoint.crossRatioSphere_coe_coe_infty_coe
+      - OnePoint.crossRatioSphere_eq_det_div
+    match: partial
+    source: tauceti
+    note: >-
+      For K with the point infinity, where crossRatioSphere a b c d is (a, b; c, d) as on the page. The first five are the five
+      formulas of item (4), the first one together with the definition of TauCeti.crossRatio. The last one is the formula with
+      determinants in item (3), for homogeneous coordinates in K², if the third and the fourth point are not both infinity.
+    checked: 2027-01-02
+
+thm:cross-ratio-invariance:
+  - decl: [Projectivization.crossRatio_smul, Projectivization.crossRatio_eq_crossRatio_iff]
+    match: partial
+    source: tauceti
+    note: >-
+      crossRatio_smul is item (1) for an invertible matrix acting on the projective line of K², with a
+      and b different and c and d different. crossRatio_eq_crossRatio_iff is item (2) for four different points of
+      this line. Items (3) and (4) are not there.
+    checked: 2027-01-02
+  - decl:
+      - OnePoint.crossRatio_smul
+      - OnePoint.crossRatio_eq_crossRatio_iff
+    match: partial
+    source: tauceti
+    note: >-
+      For K with the point infinity, where PGL(2, K) acts by fractional linear maps. crossRatio_smul is item
+      (1) for all points, and crossRatio_eq_crossRatio_iff is item (2) for four different points. Items (3)
+      and (4) are not stated.
+    checked: 2027-01-02
+
+prop:cross-ratio-permutations:
+  - decl:
+      - OnePoint.crossRatioSphere_ne_zero_of_injective
+      - OnePoint.crossRatioSphere_ne_one_of_injective
+      - OnePoint.crossRatioSphere_swap_within_pairs
+      - OnePoint.crossRatioSphere_swap_pairs
+      - OnePoint.crossRatioSphere_reverse
+      - OnePoint.crossRatioSphere_swap_first_second
+      - OnePoint.crossRatioSphere_swap_third_fourth
+      - OnePoint.crossRatioSphere_swap_second_third_of_injective
+      - OnePoint.crossRatioSphere_swap_first_third_of_injective
+    match: partial
+    source: tauceti
+    note: >-
+      For K with the point infinity, where crossRatioSphere a b c d is (a, b; c, d) as on the page. For four different points the
+      value λ is not 0 and not 1. The next three are item (1), the three after them are item (2), and the last one is the value
+      λ/(λ−1) of item (3). The values 1/(1−λ) and (λ−1)/λ, the number of the orders that belong to each value, and the cases in item
+      (4) in which values are equal, are not there.
+    checked: 2027-01-02
+
+def:dual-projective-space:
+  - decl:
+      - Submodule.dualAnnihilator
+      - Submodule.mem_dualAnnihilator
+      - Submodule.projectivization
+    match: partial
+    note: >-
+      dualAnnihilator is the subspace U⁰ of the dual space for a linear subspace U of V, and projectivization is the order
+      isomorphism from the linear subspaces to the projective subspaces. Together they give S⁰. The notation S⁰ for projective
+      subspaces, and the hyperplane of a point of the dual space, are not stated in this form.
+    checked: 2027-01-02
+  - decl:
+      - TauCeti.Hyperplane
+      - TauCeti.Hyperplane.submodule
+      - TauCeti.Hyperplane.mem_submodule_mk
+    match: partial
+    source: tauceti
+    note: >-
+      Hyperplane is the projective space of the row vectors a in ι → K, and submodule is the subspace of the x with a ⬝ᵥ x = 0. So
+      this is the map from [φ] to the hyperplane in coordinates, for V = ι → K with ι finite. The subspaces S⁰ are in the link to
+      Mathlib.
+    checked: 2027-01-02
+
+thm:projective-duality:
+  - decl:
+      - Subspace.orderIsoFiniteDimensional
+      - Subspace.finrank_add_finrank_dualAnnihilator_eq
+      - Subspace.dualAnnihilator_inf_eq
+      - Submodule.dualAnnihilator_sup_eq
+      - Subspace.forall_mem_dualAnnihilator_apply_eq_zero_iff
+      - Module.Dual.finrank_ker_add_one_of_ne_zero
+      - Module.evalEquiv
+      - Subspace.dualAnnihilator_dualAnnihilator_eq_map
+    match: partial
+    note: >-
+      These are the statements on linear subspaces behind the theorem. The first four are item (2): the bijection that reverses
+      inclusions, the sum of the dimensions, and the annihilators of sums and intersections. The fifth one says that a subspace
+      consists of the common zeros of its annihilator, as in item (3). The sixth one says that the kernel of a linear form that is
+      not zero has codimension one, which is a part of item (1). The last two are item (4): the isomorphism with the double dual,
+      and the double annihilator. The translation to projective subspaces is not stated.
+    checked: 2027-01-02
+  - decl:
+      - TauCeti.Hyperplane.submodule_injective
+      - TauCeti.Hyperplane.finrank_submodule_add_one
+      - Submodule.exists_linearIndependent_iInf_ker_eq
+    match: partial
+    source: tauceti
+    note: >-
+      These belong to item (1). For V = ι → K with ι finite, different points of the dual space give different subspaces, and these
+      have codimension one. The third declaration says that a subspace of finite codimension n of any vector space is the common
+      kernel of n linearly independent linear forms. For n = 1 this means that every hyperplane is the kernel of a linear form.
+    checked: 2027-01-02
+
+prop:dual-projective-maps:
+  - decl:
+      - LinearMap.toMatrix_transpose
+      - LinearEquiv.dualMap
+      - LinearEquiv.dualMap_trans
+      - LinearEquiv.dualMap_symm
+    match: partial
+    note: >-
+      These are the statements on linear maps behind items (2) and (3). The transpose of f has the transposed matrix with respect to
+      the dual bases. The transpose of a bijective linear map is bijective, and it is compatible with compositions and inverses. The
+      maps of projective spaces, and item (4), are not there.
+    checked: 2027-01-02
+  - decl:
+      - TauCeti.Hyperplane.smul_mk
+      - TauCeti.Hyperplane.mem_submodule_smul
+    match: partial
+    source: tauceti
+    note: >-
+      An invertible matrix g acts on the equations by the inverse matrix from the right, and x lies on g • H if and only if g⁻¹ • x
+      lies on H. This is the first part of item (1) and item (2) for V = W = ι → K. The matrices act as a group, which belongs to
+      the first part of item (3). Item (4) is not there.
+    checked: 2027-01-02
+
+thm:projective-classification-of-quadrics:
+  - decl:
+      - QuadraticForm.equivalent_weightedSumSquares
+      - QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed
+      - QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared
+      - QuadraticMap.Equivalent.sigPos_eq
+      - QuadraticMap.Equivalent.sigNeg_eq
+      - QuadraticMap.Equivalent.rank_radical_eq
+    match: partial
+    note: >-
+      These are the statements on quadratic forms behind items (2) to (4): the diagonal form over a field in which 2 is invertible,
+      the sum of squares for a nondegenerate form over an algebraically closed field, the coefficients 1, 0, and -1 over the real
+      numbers, and the invariance of the two numbers of the signature. The radicals of equivalent forms have the same dimension,
+      which is behind the last sentence of item (1). Forms up to a factor and the degenerate case of item (3) are in the next link.
+    checked: 2027-01-02
+  - decl:
+      - QuadraticMap.Equivalent.finrank_radical_eq_of_smul
+      - Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal
+      - QuadraticForm.exists_equivalent_zero_radical_prod
+      - QuadraticForm.equivalent_iff_finrank_eq_of_isSepClosed
+      - QuadraticForm.equivalent_iff_finrank_eq_and_sigPos_eq_and_sigNeg_eq
+      - QuadraticForm.sigPos_smul_of_neg
+      - QuadraticForm.sigNeg_smul_of_neg
+    match: partial
+    source: tauceti
+    note: >-
+      If cQ and Q' are equivalent for a unit c, then their radicals have the same dimension. This is the last sentence of item (1).
+      The second declaration is item (2) for matrices, over a field in which 2 is invertible. The third one splits off the radical,
+      and the fourth one says that nondegenerate forms over a separably closed field in which 2 is invertible are equivalent if and
+      only if they have the same dimension. Together they give item (3). The fifth one says that two real forms, which can be
+      degenerate, are equivalent if and only if the dimensions and the signatures are equal. A negative factor exchanges the two
+      numbers of the signature. This is behind item (4) for the real numbers. Quadrics and projective equivalence are not there.
+    checked: 2027-01-02
+
+prop:quadrics-and-lines:
+  - decl:
+      - TauCeti.anisotropic_binary_iff
+      - QuadraticForm.not_anisotropic_of_isAlgClosed
+    match: partial
+    source: tauceti
+    note: >-
+      The first statement says that a x^2 + b y^2 has no zero except (0, 0) if and only if -ab is not a square. This is the last case of item
+      (1) for a pair of orthogonal vectors. The second one gives a point on every line over an algebraically closed field. The numbers
+      of the points, and items (2) and (3), are not there.
+    checked: 2027-01-02
+
+thm:parametrisation-of-a-conic:
+  - decl: [Projectivization.card_of_finrank_two]
+    match: partial
+    note: >-
+      The projective line over a finite field with q elements has q + 1 points. By the bijection in item (2) this is the number of
+      the points of the conic. The bijection itself, and the other items, are not there.
+    checked: 2027-01-02
+  - decl:
+      - Projectivization.veronese_injective
+      - Projectivization.range_veronese
+    match: partial
+    source: tauceti
+    note: >-
+      For the degree 2 on the projective line these are parts of item (2): the map that takes [s, t] to the point with the
+      coordinates s^2, st, t^2, up to their order, is injective over every field, and over the complex numbers its image is given by
+      quadratic equations. The normal form of a conic in item (1), and items (3) to (5), are not there.
+    checked: 2027-01-02
+
+thm:self-polar-simplices:
+  - decl:
+      - LinearMap.BilinForm.exists_orthogonal_basis
+      - LinearMap.BilinForm.linearIndependent_of_iIsOrtho
+      - LinearMap.BilinForm.iIsOrtho.not_isOrtho_basis_self_of_nondegenerate
+    match: partial
+    note: >-
+      These are statements on bilinear forms. A symmetric form has an orthogonal basis if 2 is invertible. For a nondegenerate form
+      this is the existence of a self-polar simplex in item (2). Vectors v that are orthogonal to each other and have B(v, v) ≠ 0
+      are linearly independent, as in item (2). The vectors of an orthogonal basis of a nondegenerate form have B(v, v) ≠ 0, which
+      is the last sentence of item (1). The extension of given points is in the next link. The first part of item (1) is not stated.
+    checked: 2027-01-02
+  - decl:
+      - LinearMap.BilinForm.IsSymm.exists_orthogonal_basis_apply_zero_eq
+      - LinearMap.BilinForm.IsSymm.exists_orthogonal_basis_apply_zero_one_eq
+      - LinearMap.BilinForm.iIsOrtho.toMatrix_eq_diagonal
+    match: partial
+    source: tauceti
+    note: >-
+      One vector with B(v, v) ≠ 0, or two such vectors that are orthogonal, can be extended to an orthogonal basis of a symmetric
+      form if 2 is invertible. This is the extension in item (2) for one and for two points. The matrix of the form in an orthogonal
+      basis is diagonal, which is one direction of item (3).
+    checked: 2027-01-02
+
+thm:null-polarities:
+  - decl:
+      - LinearMap.BilinForm.IsAlt.even_finrank
+      - LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_J
+      - LinearMap.BilinForm.eq_orthogonal_iff_two_mul_finrank_eq
+    match: partial
+    source: tauceti
+    note: >-
+      A nondegenerate alternating form exists only on spaces of even dimension, and it has the standard matrix
+      in a suitable basis. These are the statements on forms behind the last part of item (1) and behind item
+      (2). The third declaration says that a subspace on which a nondegenerate form is zero is equal to its orthogonal
+      subspace if and only if its dimension is half the dimension of V. For n = 3 this is behind the null lines in item (3).
+      Polarities, and null lines themselves, are not there.
+    checked: 2027-01-02
+
+thm:linear-subspaces-of-quadrics:
+  - decl:
+      - QuadraticMap.IsTotallyIsotropic.le_orthogonal_polarBilin
+      - QuadraticMap.IsTotallyIsotropic.two_mul_finrank_le_finrank
+      - QuadraticForm.finrank_eq_wittIndex_of_maximal
+      - QuadraticMap.Nondegenerate.exists_isTotallyIsotropic_finrank_eq_iff_le_wittIndex
+    match: partial
+    source: tauceti
+    note: >-
+      If Q is zero on a linear subspace W, then W is contained in its orthogonal subspace, and its dimension is at most half the
+      dimension of V, as in item (1). The converse in item (1) is not among these declarations. All maximal subspaces on which Q is
+      zero have the same dimension, the Witt index, as in item (2), for a field in which 2 is invertible. There is such a subspace
+      of dimension k if and only if k is at most the Witt index. Items (3) and (4) are not stated in this form.
+    checked: 2027-01-02
+
+thm:rulings-of-a-quadric-surface:
+  - decl: [QuadraticMap.IsTotallyIsotropic.formClass_eq_nsmul_hyperbolicClass]
+    match: partial
+    source: tauceti
+    note: >-
+      A nondegenerate form with a totally isotropic subspace of half the dimension is a sum of hyperbolic
+      planes. In dimension 4 this gives item (1), since the determinant is such a form. The determinant
+      itself, and items (2) to (4) on the two families of lines, are not there.
+    checked: 2027-01-02
+
+thm:involutions-of-a-projective-line:
+  - decl:
+      - Matrix.ProjGenLinGroup.mk_sq_eq_one_of_trace_eq_zero
+      - Matrix.ProjGenLinGroup.trace_eq_zero_of_mk_sq_eq_one
+      - Matrix.ProjGenLinGroup.orderOf_mk_eq_two_iff_trace_eq_zero
+    match: partial
+    source: tauceti
+    note: >-
+      This is item (1) for W = K², with the class mk g of an invertible matrix g in PGL(2, K). The first two declarations are the
+      two directions, over a field of any characteristic. The third one says that mk g has the order 2 if and only if the trace of g
+      is 0, for a field in which 2 is not 0. Items (2) to (6) are not there.
+    checked: 2027-01-02
+
+thm:correlations-and-bilinear-forms:
+  - decl:
+      - LinearMap.BilinForm.toDual
+      - LinearMap.BilinForm.orthogonal_le
+      - LinearMap.BilinForm.finrank_orthogonal
+      - LinearMap.BilinForm.orthogonal_orthogonal
+    match: partial
+    note: >-
+      These are statements on a nondegenerate bilinear form on a finite-dimensional space. toDual is the isomorphism from V to the
+      dual space that is behind item (1). Here v is taken to the form x ↦ B(v, x), and on the page to x ↦ B(x, v). The orthogonal
+      subspaces reverse inclusions and have the dimension in item (2). If B is reflexive, for example symmetric or alternating, then
+      the double orthogonal of W is W, which is one implication of item (3). That a reflexive form is symmetric or alternating, and
+      correlations of projective spaces, are not there.
+    checked: 2027-01-02
+
+prop:projection-of-a-quadric:
+  - decl:
+      - QuadraticMap.exists_isotropic_polar_eq_one_of_radical_eq_bot
+      - QuadraticForm.equivalent_binaryQuadraticForm_zero_prod_restrict_orthogonal
+      - QuadraticMap.Nondegenerate.nondegenerate_restrict_orthogonal_span_pair
+    match: partial
+    source: tauceti
+    note: >-
+      These are item (1) for a nondegenerate form. For a vector e ≠ 0 with Q(e) = 0 there is f with Q(f) = 0 and with the value 1 of
+      the polar form at (e, f). For every such pair Q is the sum of the form xy on the span of e and f and of its restriction to the
+      orthogonal subspace U. If Q is nondegenerate and 2 is invertible, then this restriction is nondegenerate. Forms with a
+      radical, and items (2) to (4), are not there.
+    checked: 2027-01-02
+
+prop:degenerate-quadrics:
+  - decl:
+      - QuadraticMap.nondegenerate_restrict_of_isCompl_radical
+      - QuadraticForm.exists_equivalent_zero_radical_prod
+      - TauCeti.anisotropic_binary_iff
+    match: partial
+    source: tauceti
+    note: >-
+      If 2 is invertible, the restriction of Q to a complement of the radical is nondegenerate, as in item (1), and Q is the sum of
+      the zero form on the radical and of this restriction. The last declaration says that a x^2 + b y^2 has no zero except (0, 0)
+      if and only if −ab is not a square. This is behind the last sentence of item (3). The sets of points, products of linear
+      forms, and items (2) and (4) are not there.
+    checked: 2027-01-02
+
+thm:polar-hyperplanes:
+  - decl:
+      - EuclideanGeometry.Sphere.polar
+      - EuclideanGeometry.Sphere.mem_polar_iff_mem_polar
+      - EuclideanGeometry.Sphere.polar_eq_orthRadius_self_iff
+      - EuclideanGeometry.Sphere.pole_polar
+    match: partial
+    note: >-
+      The special case of a sphere in a real Euclidean affine space, for points different from the centre. For two such points the
+      first is on the polar of the second if and only if the second is on the polar of the first. The polar of p is the hyperplane
+      through p that is orthogonal to the radius if and only if p is on the sphere. If the radius is not 0, the pole of the polar of
+      p is p. Points at infinity, other quadrics, and items (2) and (3) are not there.
+    checked: 2027-01-02
+
+prop:dual-quadric:
+  - decl:
+      - LinearMap.BilinForm.dualForm
+      - LinearMap.BilinForm.nondegenerate_dualForm
+      - LinearMap.BilinForm.IsSymm.dualForm
+      - LinearMap.BilinForm.dualForm_smul
+    match: partial
+    source: tauceti
+    note: >-
+      The dual form of a nondegenerate bilinear form B is the form that B defines on the dual space through the isomorphism of V
+      with its dual space. For a symmetric B it is the bilinear form of Q* on the page. It is nondegenerate and symmetric, and the
+      dual form of cB is the one of B times 1/c. So its class depends only on the class of B, as in item (1). The inverse matrix in
+      item (1), and items (2) and (3), are not there.
+    checked: 2027-01-02
+
+thm:euclidean-classification-of-quadrics:
+  - decl: [QuadraticMap.comp_mulVecLin_eigenvectorUnitary]
+    match: partial
+    source: tauceti
+    note: >-
+      A real quadratic form on ι → ℝ with ι finite becomes a sum of multiples of squares after an orthogonal change of the
+      coordinates. The coefficients are half the eigenvalues of the matrix of the polar form, and some of them can be 0. This is the
+      first step of item (1), for the quadratic part of F. The linear part and the constant of F, and item (2), are not there.
+    checked: 2027-01-02
+
+prop:polars-of-a-conic:
+  - decl:
+      - EuclideanGeometry.Sphere.ncard_inter_polar_eq_two_of_radius_lt_dist
+      - EuclideanGeometry.Sphere.ncard_tangentsFrom_eq_two_of_radius_lt_dist
+      - EuclideanGeometry.Sphere.tangentsFrom_eq_image_orthRadius_inter_polar
+      - EuclideanGeometry.Sphere.tangentsFrom_eq_empty_of_dist_lt_radius
+    match: partial
+    note: >-
+      Item (1) in the special case of a circle in the real Euclidean plane. The polar of a point outside the circle meets the circle
+      in exactly two points, and exactly two tangents pass through the point. They are the tangents at the two points on the polar.
+      No tangent passes through a point inside the circle. Points at infinity, other conics, and item (2) are not there.
+    checked: 2027-01-02

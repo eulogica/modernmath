@@ -191,3 +191,372 @@ thm:harmonic-series:
       The partial sums tend to infinity, and the family is not summable. The
       lower bound for the partial sums is not a part of the declarations.
     checked: 2026-12-25
+
+# 04-convergence-tests-for-series
+
+def:convergent-series:
+  - decl: [HasProd, Multipliable, SummationFilter.conditional,
+      SummationFilter.conditional_filter_eq_map_range]
+    match: definition
+    note: >-
+      HasProd and Multipliable have a filter on the finite sets of indices as an
+      argument, and the attribute to_additive derives HasSum and Summable from
+      them. For the filter conditional and the index set of the natural numbers
+      the finite sums are the partial sums of the page, by the last declaration.
+      Absolute convergence has no name of its own. It is written as the
+      summability of the family of the absolute values. The remainder has no name
+      either, and the sum ∞ is a limit of the partial sums.
+    checked: 2027-01-02
+  - decl: [TauCeti.hasSum_conditional_nat_iff,
+      TauCeti.summable_conditional_nat_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For the filter conditional, a series has the sum s if and only if its
+      partial sums tend to s, and it is summable if and only if they converge.
+      This is item (2).
+    checked: 2027-01-02
+
+ex:telescoping-and-geometric-series:
+  - decl: [Finset.prod_range_div', geom_sum_eq, hasSum_geometric_of_abs_lt_one,
+      summable_geometric_iff_norm_lt_one]
+    match: partial
+    note: >-
+      The attribute to_additive derives the formula for the partial sums in (1)
+      from the first declaration. The others are the partial sums of the geometric
+      series, its sum for |q| < 1, and its divergence for |q| ≥ 1.
+    checked: 2027-01-02
+
+prop:rules-for-convergent-series:
+  - decl: [HasProd.mul, HasSum.mul_left, hasProd_le, hasProd_lt]
+    match: partial
+    note: >-
+      Parts (1) and (3), for a filter on the finite sets of indices as the way of
+      summation. For the partial sums it is the filter conditional. The attribute
+      to_additive derives HasSum.add, hasSum_le, and hasSum_lt from the
+      declarations for products.
+    checked: 2027-01-02
+  - decl: [multipliable_nat_add_iff, Multipliable.prod_mul_tprod_nat_add,
+      tendsto_prod_nat_add, HasProd.sigma]
+    match: partial
+    note: >-
+      Parts (2) and (4), for summable families only. For them the last
+      declaration allows any division of the family into parts, and not only
+      parentheses. The attribute to_additive derives the versions for sums.
+    checked: 2027-01-02
+
+thm:cauchy-criterion-series:
+  - decl: [Multipliable.tendsto_atTop_one, Summable.of_norm,
+      norm_tsum_le_tsum_norm]
+    match: partial
+    note: >-
+      Parts (2) and (3), for summable families in topological groups and in
+      complete normed groups. The attribute to_additive derives
+      Summable.tendsto_atTop_zero from the first declaration. A convergent
+      series whose family of terms is not summable is not covered by it. Part (1)
+      is not stated as such. It is Theorem~\ref{thm:cauchy-criterion-sequences}
+      for the partial sums.
+    checked: 2027-01-02
+
+thm:comparison-test-series:
+  - decl: [hasSum_iff_tendsto_nat_of_nonneg, summable_of_sum_range_le,
+      isLUB_hasProd, not_summable_iff_tendsto_nat_atTop_of_nonneg,
+      Summable.of_norm_bounded_eventually_nat, summable_of_isBigO_nat,
+      Asymptotics.isBigO_of_div_tendsto_nhds,
+      Asymptotics.isBigO_of_div_tendsto_nhds_of_ne_zero]
+    match: partial
+    note: >-
+      The first four declarations give (1). The attribute to_additive derives the
+      statement on the supremum from the third one. The next two are the first
+      statement in (2), and with the last two they give (3) for a finite limit ℓ.
+      The case ℓ = ∞ in (3) and the sum ∞ in the second statement of (2) are not
+      stated.
+    checked: 2027-01-02
+
+thm:root-and-ratio-tests:
+  - decl: [summable_of_ratio_norm_eventually_le,
+      summable_of_ratio_test_tendsto_lt_one,
+      not_summable_of_ratio_norm_eventually_ge,
+      not_summable_of_ratio_test_tendsto_gt_one]
+    match: partial
+    note: >-
+      The ratio test, in normed groups. The first declaration is the first
+      statement in (2), because its bound r < 1 holds for all large n if and
+      only if the limit superior of the quotients is smaller than 1. The third
+      one assumes that the quotients are at least r for some r > 1, and not only
+      at least 1. The second and the fourth one are the case of a limit in (3).
+      The root test was not found for series of numbers. For the radius of
+      convergence of a power series it is the formula of Cauchy and Hadamard.
+    checked: 2027-01-02
+
+ex:convergence-tests-applied:
+  - decl: [Real.summable_pow_div_factorial, Real.summable_one_div_nat_rpow]
+    match: partial
+    note: >-
+      The first series in (2), and the first one in (4), without the use of the
+      tests.
+    checked: 2027-01-02
+
+thm:integral-test-series:
+  - decl: [AntitoneOn.sum_le_integral_Ico, AntitoneOn.integral_le_sum_Ico,
+      AntitoneOn.summable_of_integrableOn_Ioi,
+      AntitoneOn.integrableOn_Ioi_of_summable_comp_add,
+      AntitoneOn.tsum_comp_add_le_integral,
+      AntitoneOn.integral_le_tsum_comp_add]
+    match: partial
+    note: >-
+      Parts (1) and (2), with the Lebesgue integral. For a nonnegative function
+      that is integrable on bounded intervals, integrability on [1, ∞) means
+      that the integrals over [1, t] have a finite limit.
+    checked: 2027-01-02
+  - decl: [AntitoneOn.antitoneOn_sum_Ioc_sub_integral,
+      AntitoneOn.exists_tendsto_sum_Ioc_sub_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3). The sums start after the left end of the interval of integration,
+      so the term f(1) is missing in them. That the numbers lie in [0, f(1)] is
+      not stated. It follows from part (1).
+    checked: 2027-01-02
+
+ex:p-series-and-bertrand-series:
+  - decl: [Real.summable_one_div_nat_rpow, Real.strictAnti_eulerMascheroniSeq',
+      Real.tendsto_harmonic_sub_log, Real.eulerMascheroniConstant]
+    match: partial
+    note: >-
+      The convergence of the p-series in (1), and (2). The sequence in (2) is
+      Real.eulerMascheroniSeq', with the value 2 for n = 0. The bounds for the
+      remainder in (1) and the series in (3) are not there.
+    checked: 2027-01-02
+
+thm:alternating-series-remainder:
+  - decl: [Antitone.tendsto_alternating_series_of_tendsto_zero,
+      Antitone.alternating_series_le_tendsto,
+      Antitone.tendsto_le_alternating_series]
+    match: partial
+    note: >-
+      The convergence and the inequalities between the sum and the partial sums
+      with an even and with an odd number of terms. The bound for the remainder
+      follows from them. Mathlib states it as alternating_series_error_bound,
+      but only for a summable sequence.
+    checked: 2027-01-02
+
+ex:alternating-harmonic-series:
+  - decl: Complex.tendsto_sum_range_taylorSeries_neg_log
+    source: tauceti
+    match: partial
+    note: >-
+      The sum of the series in (1). For z = -1 the partial sums of the series of
+      zⁿ/n tend to -log 2, and the term with n = 0 is 0. The rearrangement in (2)
+      and the example in (3) are not there.
+    checked: 2027-01-02
+
+thm:rearrangement-absolutely-convergent-series:
+  - decl: [summable_of_absolute_convergence_real, multipliable_mabs_iff,
+      HasProd.tendsto_prod_nat, Equiv.multipliable_iff, Equiv.tprod_eq]
+    match: same
+    note: >-
+      The first two declarations are the equivalence. By the third one the
+      series converges to the sum of the family, and by the last two a bijection
+      of the index set changes neither the summability nor the sum. All but the first are
+      stated for products, and the attribute to_additive derives the versions
+      for sums.
+    checked: 2027-01-02
+
+thm:cauchy-product-mertens:
+  - decl: [cauchy_product, summable_norm_sum_mul_range_of_summable_norm,
+      tsum_mul_tsum_eq_tsum_sum_range_of_summable_norm]
+    match: general
+    note: >-
+      The first declaration is the first statement, in a ring with an absolute
+      value. It says that the difference between the product of the partial sums
+      and the partial sum of the Cauchy product tends to 0, if the partial sums
+      of one series and those of the absolute values of the other one are Cauchy
+      sequences. The other two are the case of two absolutely convergent series,
+      in a complete normed ring.
+    checked: 2027-01-02
+
+ex:cauchy-products:
+  - decl: [hasSum_coe_mul_geometric_of_norm_lt_one,
+      tsum_coe_mul_geometric_of_norm_lt_one, Real.exp_add]
+    match: partial
+    note: >-
+      The sum of the series of n qⁿ in (1), and the rule for the exponential
+      function in (2). The example in (3) is not there.
+    checked: 2027-01-02
+
+
+# 05-sequences-and-series-of-functions
+
+def:convergence-of-sequences-and-series-of-functions:
+  - decl: [TendstoUniformlyOn, TendstoUniformly, Metric.tendstoUniformlyOn_iff]
+    match: partial
+    note: >-
+      Item (2), for maps into a uniform space and along any filter. The last declaration is the form with ε
+      for maps into a metric space. Pointwise convergence is convergence at every point, and for a series
+      one takes the partial sums. A name for normal convergence, item (4), was not found in Mathlib at this
+      commit; it is the hypothesis Summable on a family of bounds in the Weierstrass test.
+    checked: 2027-01-02
+
+prop:cauchy-criterion-for-functions:
+  - decl: [UniformCauchySeqOn, TendstoUniformlyOn.uniformCauchySeqOn, UniformCauchySeqOn.cauchy_map, UniformCauchySeqOn.tendstoUniformlyOn_of_tendsto]
+    match: partial
+    note: >-
+      Item (1). A uniformly convergent sequence is a uniform Cauchy sequence. Conversely, the values of a
+      uniform Cauchy sequence at every point form a Cauchy sequence, which converges because 𝕂 is complete,
+      and a uniform Cauchy sequence that converges pointwise converges uniformly. Item (2) is item (1) for
+      the partial sums; it was not found as a statement in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [UniformCauchySeqOn.exists_tendstoUniformlyOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The converse in item (1) in one statement: a uniform Cauchy sequence of maps into a complete uniform
+      space converges uniformly to some map.
+    checked: 2027-01-02
+
+thm:weierstrass-test:
+  - decl: [tendstoUniformly_tsum_nat, tendstoUniformly_tsum, Summable.of_norm_bounded, tsum_of_norm_bounded]
+    match: partial
+    note: >-
+      The first two are the uniform convergence, for functions with values in a Banach space. By the third,
+      applied to the numbers |fₙ(x)|, the series converges absolutely. The last bounds a sum by the sum of the
+      bounds; for the remainder of the series it gives the inequality, which was not found in this form.
+    checked: 2027-01-02
+
+thm:exchange-of-limits-of-functions:
+  - decl: [TendstoUniformlyOnFilter.tendsto_of_eventually_tendsto, TendstoUniformly.tendsto_of_eventually_tendsto]
+    match: partial
+    note: >-
+      Item (1), for maps into a uniform space and arbitrary filters. The convergence of the sequence of
+      the limits ℓₙ is a hypothesis there, and a conclusion here.
+    checked: 2027-01-02
+  - decl: [continuousWithinAt_of_locally_uniform_approx_of_continuousWithinAt, TendstoUniformlyOn.continuousOn, TendstoUniformly.continuous]
+    match: partial
+    note: >-
+      Item (2), on any topological space and with values in any uniform space. In the first, f is
+      approximated near the point, as closely as one likes, by functions that are continuous at the point.
+      The other two are for functions that are continuous on the whole set.
+    checked: 2027-01-02
+
+thm:integral-of-a-uniform-limit:
+  - decl: [TendstoUniformlyOn.tendsto_intervalIntegral_of_continuousOn]
+    match: partial
+    note: >-
+      The limit of the integrals, for continuous functions with values in a Banach space. The integrable
+      case and the uniform convergence of the primitives were not found in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [TendstoUniformlyOn.tendsto_setLIntegral_enorm_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The integral of |fₙ - f| over a set of finite measure tends to 0, without any hypothesis on the
+      functions. If fₙ and f are integrable, this gives the limit of the integrals and the uniform
+      convergence of the primitives. That f is integrable, and the bound with b - a, are not part of it.
+    checked: 2027-01-02
+
+thm:derivative-of-a-limit:
+  - decl: [hasDerivAt_of_tendstoUniformlyOn, hasDerivAt_of_tendstoLocallyUniformlyOn, cauchy_map_of_uniformCauchySeqOn_fderiv, uniformCauchySeqOn_ball_of_deriv]
+    match: partial
+    note: >-
+      For functions on an open set of ℝ or ℂ. The pointwise convergence of the functions is a hypothesis of
+      the first two. In the third the derivatives form a uniform Cauchy sequence on a connected open set,
+      and the convergence passes from one point to every other point. In the fourth the functions converge at
+      the centre of a ball, and they form a uniform Cauchy sequence on the ball.
+    checked: 2027-01-02
+  - decl: [Convex.hasFDerivWithinAt_of_tendstoLocallyUniformlyOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The derivative of the limit within a convex set that need not be open, so also at the end points of an
+      interval. The derivatives converge locally uniformly, and the pointwise convergence of the functions is a
+      hypothesis.
+    checked: 2027-01-02
+
+cor:calculus-with-series-of-functions:
+  - decl: [continuousOn_tsum, intervalIntegral.hasSum_intervalIntegral_of_summable_norm, hasDerivAt_tsum_of_isPreconnected, contDiff_tsum, iteratedFDeriv_tsum]
+    match: partial
+    note: >-
+      In order, the continuity and the integral in (1), item (2) on a connected open set, and the two
+      statements of item (3). The second and the last two are for functions on the whole space. The
+      hypothesis is normal convergence, where items (1) and (2) have uniform convergence.
+    checked: 2027-01-02
+  - decl: [derivWithin_tsum, iteratedDerivWithin_tsum]
+    match: partial
+    note: >-
+      The derivatives in (2) and (3) on an open set of ℝ or ℂ. The series of the functions converges at every
+      point, and the sums of the derivatives over finite sets of indices converge locally uniformly. This is
+      the case if the series of the derivatives converges normally on bounded closed intervals.
+    checked: 2027-01-02
+
+thm:interval-of-convergence:
+  - decl: [FormalMultilinearSeries.radius, FormalMultilinearSeries.summable_norm_mul_pow, FormalMultilinearSeries.le_radius_of_tendsto, FormalMultilinearSeries.radius_inv_eq_limsup, HasFPowerSeriesOnBall.tendstoUniformlyOn]
+    match: partial
+    note: >-
+      For power series in a normed space. In order, the radius, the absolute convergence inside it, which
+      is also the normal convergence in (2), a bound for the divergence in (1), item (3), and the uniform
+      convergence on smaller balls. For the divergence: if the series converges at x, its terms tend to 0,
+      and then |x - x₀| ≤ R by the third declaration.
+    checked: 2027-01-02
+  - decl: [FormalMultilinearSeries.ofScalars_radius_eq_inv_of_tendsto_ENNReal]
+    match: partial
+    note: >-
+      Item (4): if |aₙ₊₁|/|aₙ| has a limit in [0, ∞], the radius is its inverse.
+    checked: 2027-01-02
+
+thm:calculus-with-power-series:
+  - decl: [HasFPowerSeriesOnBall.fderiv, HasFPowerSeriesOnBall.factorial_smul, FormalMultilinearSeries.hasDerivAt_sum, HasFPowerSeriesAt.eq_formalMultilinearSeries]
+    match: partial
+    note: >-
+      For power series in a normed space. In order, the series of the derivative, the coefficients as
+      derivatives, the derivative of the sum of a series in one variable, and the uniqueness of the
+      coefficients. The integral of the sum was not found in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [HasFPowerSeriesOnBall.iteratedDeriv_eq_tsum_descFactorial_mul_pow, TauCeti.hasFPowerSeriesOnBall_tsum_div_mul_pow_succ, TauCeti.hasDerivAt_tsum_div_mul_pow_succ, TauCeti.eq_of_forall_norm_lt_hasSum_mul_pow]
+    source: tauceti
+    match: partial
+    note: >-
+      For the centre 0, with the coefficients and the variable in the same field. The first is the formula
+      for all derivatives in (1). The next two say that ∑ cₙ₊₁ zⁿ⁺¹/(n+1) has at least the radius of ∑ cₙ zⁿ,
+      and that its derivative at z ≠ 0 is (F(z) - c₀)/z, where F is the sum of ∑ cₙ zⁿ. For c₀ = 0 and
+      cₙ₊₁ = aₙ this is the formula in (2), by the fundamental theorem of calculus. The last is item (3).
+    checked: 2027-01-02
+
+thm:abel-theorem-power-series:
+  - decl: [Real.tendsto_tsum_powerSeries_nhdsWithin_lt, Complex.tendsto_tsum_powerSeries_nhdsWithin_lt]
+    match: partial
+    note: >-
+      The limit at the end point, for the centre 0 and R = 1. The uniform convergence on [x₀, x₀ + R] was
+      not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+prop:taylor-series-of-elementary-functions:
+  - decl: [NormedSpace.expSeries_div_hasSum_exp, Real.exp_eq_exp_ℝ, Real.hasSum_sin, Real.hasSum_cos]
+    match: partial
+    note: >-
+      Item (1). The exponential series is stated for the exponential function of a complete normed division
+      ring over ℚ, such as ℝ or ℂ. The second declaration says that for ℝ this is the real exponential
+      function.
+    checked: 2027-01-02
+  - decl: [Real.hasSum_pow_div_log_of_abs_lt_one, Real.hasSum_arctan, Real.tendsto_sum_pi_div_four, Real.one_add_rpow_hasFPowerSeriesOnBall_zero]
+    match: partial
+    note: >-
+      The series of log(1 - x) and arctan x for |x| < 1, the sum π/4, and the binomial series for |x| < 1.
+      Item (4) for x = 1 and x = -1 was not found in Mathlib at this commit.
+    checked: 2027-01-02
+  - decl: [Complex.tendsto_sum_range_taylorSeries_neg_log]
+    source: tauceti
+    match: partial
+    note: >-
+      The series ∑ zⁿ/n converges to -log(1 - z) for all complex z with |z| ≤ 1 and z ≠ 1. For z = -x
+      this is item (2), also at x = 1. For z = ix the imaginary parts give item (3), also at x = 1 and
+      x = -1.
+    checked: 2027-01-02
+
+ex:smooth-functions-that-are-not-analytic:
+  - decl: [expNegInvGlue, expNegInvGlue.contDiff, expNegInvGlue.not_analyticAt_zero]
+    match: related
+    note: >-
+      The function that is exp(-1/x) for x > 0 and 0 for x ≤ 0. It is smooth and not analytic at 0. The
+      function in item (1) is its composition with x². Item (2) was not found in Mathlib at this commit.
+    checked: 2027-01-02
