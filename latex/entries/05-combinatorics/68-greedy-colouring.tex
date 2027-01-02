@@ -78,7 +78,7 @@ $b_i$.
 
 \begin{theorem}[Minimum degrees of subgraphs and colourings]\label{thm:colouring-number}
 \uses{def:greedy-colouring, def:subgraph, def:vertex-degree}
-\origin{\cite[Proposition~5.2.2, p.~127]{Diestel2025}; \cite[Chapter~4, Section~4.1, pp.~250--251]{HandbookCombinatorics1995}}
+\origin{\cite[Proposition~5.2.2, p.~127]{Diestel2025}; \cite[Chapter~4, Section~4.2, pp.~250--251]{HandbookCombinatorics1995}}
 Let $G$ be a graph with at least one vertex, and let $k\in\mathbb{N}$. The following are equivalent.
 \begin{enumerate}
 \item Every subgraph of $G$ with at least one vertex has a vertex of degree at most $k$ in this subgraph.
@@ -111,13 +111,14 @@ that forests are $2$-colourable.
 
 \begin{theorem}[Brooks's theorem]\label{thm:brooks}
 \uses{def:graph-colouring, def:vertex-degree, def:connected-graph, def:graph-cycle}
-\origin{\cite[pp.~269--270]{Lovasz1975}; \cite[Theorem~5.2.4, pp.~127--129]{Diestel2025};
+\origin{\cite[pp.~269--270]{Lovasz1975} (for $\Delta(G)\geq3$); \cite[Theorem~5.2.4, pp.~127--129]{Diestel2025};
 \cite[Chapter~4, Theorem~4.1, pp.~248--249]{HandbookCombinatorics1995}}
 Let $G$ be a connected graph. If $G$ is neither a complete graph nor a cycle of odd length, then $\chi(G)\leq\Delta(G)$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:greedy-colouring, thm:bipartite-odd-cycles, prop:small-chromatic-number, def:cut-vertex, prop:connected-boundary}
+\uses{prop:greedy-colouring, thm:bipartite-odd-cycles, prop:small-chromatic-number, def:graph-distance,
+  def:cut-vertex, prop:connected-boundary}
 Let $\Delta=\Delta(G)$. A connected graph with $\Delta\leq1$ is complete. Let $\Delta=2$. If $G$ contains a cycle $C$
 of odd length, no vertex of $C$ has a neighbour outside $C$ or a further neighbour on $C$. Since $G$ is connected,
 $G=C$, which is excluded. So $G$ is bipartite by Theorem~\ref{thm:bipartite-odd-cycles}, and $\chi(G)\leq2$. From now
@@ -266,7 +267,7 @@ cycle, we obtain a graph with $11$ vertices without triangles whose chromatic nu
 
 \begin{theorem}[Gallai--Roy theorem]\label{thm:gallai-roy}
 \uses{def:graph-colouring}
-\earliest{\cite[Theorems~1 and~2, pp.~129--131]{Roy1967}}
+\earliest{\cite[Theorems~1 and~2, pp.~129--132]{Roy1967}}
 \origin{\cite[Chapter~1, Theorem~4.43 and Remark~4.44, pp.~48--49]{HandbookCombinatorics1995}}
 Let $G$ be a graph with at least one vertex. An \emph{orientation} of $G$ is a set $D$ of pairs of vertices that
 contains exactly one of the pairs $(u,v)$ and $(v,u)$ for every edge $uv$ of $G$, and no other pairs. A \emph{directed
@@ -394,24 +395,27 @@ Brooks proved his theorem in 1941 \cite[Theorem~5.2.4]{Diestel2025}. His own pro
 colouring \cite[Chapter~4, Section~4.1]{HandbookCombinatorics1995}. The proof with a suitable order of the vertices is
 due to Lovász \cite[pp.~269--270]{Lovasz1975}. Instead of blocks we use here components with the least number of
 vertices. The bound in Theorem~\ref{thm:colouring-number} was found by Szekeres and Wilf in 1968 \cite[Chapter~4,
-Section~4.1]{HandbookCombinatorics1995}. Theorem~\ref{thm:nordhaus-gaddum} is due to Nordhaus and Gaddum, in 1956.
+Section~4.2]{HandbookCombinatorics1995}. Theorem~\ref{thm:nordhaus-gaddum} is due to Nordhaus and Gaddum, in 1956.
 There are many similar theorems for other numbers that belong to a graph and its complement
 \cite[Section~1]{FurediKostochkaSkrekovskiStiebitzWest2005}. Mycielski found his construction in 1955 \cite[Chapter~4,
 Section~2]{HandbookCombinatorics1995}.
 
-Roy proved the first part of Theorem~\ref{thm:gallai-roy} in 1967 and deduced the second one. It had been conjectured
-by Berge, and Vitaver had proved it in 1962 for orientations without directed cycles \cite[pp.~129--131]{Roy1967}.
+Roy proved both parts of Theorem~\ref{thm:gallai-roy} in 1967. The first one had been conjectured by Berge, and Vitaver
+had proved it in 1962 for orientations without directed cycles \cite[pp.~129--132]{Roy1967}.
 Gallai's paper with the same theorem appeared in 1968 \cite[Chapter~1, Section~4]{HandbookCombinatorics1995}.
 Fractional colourings were introduced in 1973, in connection with the four colour problem
 \cite[Section~1]{DvorakSereniVolec2014}.
 
-To decide whether a graph is $3$-colourable is an NP-complete problem \cite[Theorem~7.2]{Schrijver2017}. So no method
-is known that finds a good order of the vertices quickly for every graph.
+To decide whether a graph is $3$-colourable is an NP-complete problem \cite[Section~7.1, after
+Theorem~7.2]{Schrijver2017}. So no method is known that finds a good order of the vertices quickly for every graph.
 
 % formalisation-note
 
 In Tau Ceti, by the Tau Ceti contributors, the folder \texttt{TauCeti/Combinatorics/SimpleGraph/Coloring} contains the
 bound by the degrees of the subgraphs in \texttt{Degeneracy.lean}, the inequalities for a graph and its complement in
 \texttt{Compl.lean}, Mycielski's construction in \texttt{Mycielskian.lean}, the Gallai--Roy theorem in
-\texttt{Orientation.lean}, and fractional colourings in the folder \texttt{Fractional}. Brooks's theorem was not found
-there or in Mathlib at the commits to which the links of this page refer.
+\texttt{Orientation.lean}, and fractional colourings in the folder \texttt{Fractional}. The equation for interval graphs
+is a special case of a theorem in \texttt{TauCeti/Combinatorics/SimpleGraph/Perfect/Comparability.lean}. The bound in
+Proposition~\ref{prop:chromatic-number-edges}(2) follows from Turán's theorem, which is in Mathlib in the file
+\texttt{Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean} by Jeremy Tan. Brooks's theorem was not found in Tau Ceti
+or in Mathlib at the commits to which the links of this page refer.

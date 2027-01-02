@@ -394,26 +394,29 @@ Brooks proved his theorem in 1941 (Theorem 5.2.4 of {cite}`Diestel2025`). His ow
 colours in a greedy colouring (Chapter 4, Section 4.1 of {cite}`HandbookCombinatorics1995`). The
 proof with a suitable order of the vertices is due to Lovász (pp. 269–270 of {cite}`Lovasz1975`).
 Instead of blocks we use here components with the least number of vertices. The bound in
-{prf:ref}`thm-colouring-number` was found by Szekeres and Wilf in 1968 (Chapter 4, Section 4.1 of
+{prf:ref}`thm-colouring-number` was found by Szekeres and Wilf in 1968 (Chapter 4, Section 4.2 of
 {cite}`HandbookCombinatorics1995`). {prf:ref}`thm-nordhaus-gaddum` is due to Nordhaus and Gaddum,
 in 1956. There are many similar theorems for other numbers that belong to a graph and its
 complement (Section 1 of {cite}`FurediKostochkaSkrekovskiStiebitzWest2005`). Mycielski found his
 construction in 1955 (Chapter 4, Section 2 of {cite}`HandbookCombinatorics1995`).
 
-Roy proved the first part of {prf:ref}`thm-gallai-roy` in 1967 and deduced the second one. It had
-been conjectured by Berge, and Vitaver had proved it in 1962 for orientations without directed
-cycles (pp. 129–131 of {cite}`Roy1967`). Gallai's paper with the same theorem appeared in 1968
-(Chapter 1, Section 4 of {cite}`HandbookCombinatorics1995`). Fractional colourings were introduced
-in 1973, in connection with the four colour problem (Section 1 of {cite}`DvorakSereniVolec2014`).
+Roy proved both parts of {prf:ref}`thm-gallai-roy` in 1967. The first one had been conjectured by
+Berge, and Vitaver had proved it in 1962 for orientations without directed cycles (pp. 129–132 of
+{cite}`Roy1967`). Gallai's paper with the same theorem appeared in 1968 (Chapter 1, Section 4 of
+{cite}`HandbookCombinatorics1995`). Fractional colourings were introduced in 1973, in connection
+with the four colour problem (Section 1 of {cite}`DvorakSereniVolec2014`).
 
-To decide whether a graph is $3$-colourable is an NP-complete problem (Theorem 7.2 of
-{cite}`Schrijver2017`). So no method is known that finds a good order of the vertices quickly for
-every graph.
+To decide whether a graph is $3$-colourable is an NP-complete problem (Section 7.1, after
+Theorem 7.2, of {cite}`Schrijver2017`). So no method is known that finds a good order of the
+vertices quickly for every graph.
 
 % formalisation-note
 
 In Tau Ceti, by the Tau Ceti contributors, the folder `TauCeti/Combinatorics/SimpleGraph/Coloring` contains the
 bound by the degrees of the subgraphs in `Degeneracy.lean`, the inequalities for a graph and its complement in
 `Compl.lean`, Mycielski's construction in `Mycielskian.lean`, the Gallai–Roy theorem in
-`Orientation.lean`, and fractional colourings in the folder `Fractional`. Brooks's theorem was not found
-there or in Mathlib at the commits to which the links of this page refer.
+`Orientation.lean`, and fractional colourings in the folder `Fractional`. The equation for interval graphs
+is a special case of a theorem in `TauCeti/Combinatorics/SimpleGraph/Perfect/Comparability.lean`. The bound in
+{prf:ref}`prop-chromatic-number-edges`(2) follows from Turán's theorem, which is in Mathlib in the file
+`Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean` by Jeremy Tan. Brooks's theorem was not found in Tau Ceti
+or in Mathlib at the commits to which the links of this page refer.

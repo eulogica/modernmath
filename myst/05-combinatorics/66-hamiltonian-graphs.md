@@ -92,8 +92,8 @@ connected and has at least three vertices. So it is $2$-connected.
 (2) If we remove the elements of $S$ from a Hamiltonian path, at most $|S|+1$ paths remain.
 :::
 
-A graph with this property for all nonempty sets $S$ is called *tough*. The next proposition shows that a tough
-graph need not be Hamiltonian.
+A connected graph $G$ is called *tough* if $G-S$ has at most $|S|$ components for every nonempty set $S$ of
+vertices. The next proposition shows that a tough graph need not be Hamiltonian.
 
 :::{prf:proposition} Petersen graph
 :label: prop-petersen-graph

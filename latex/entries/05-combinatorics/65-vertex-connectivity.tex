@@ -41,7 +41,9 @@ than its ends. We say that paths are \emph{disjoint} if no two of them have a co
 
 \begin{definition}[Separating set, cut vertex, block]\label{def:cut-vertex}
 \uses{def:connected-graph, def:subgraph}
+\earliest{\cite[pp.~341--342 and~344]{Whitney1932} (for cut vertices and blocks, by joining two graphs at a vertex)}
 \origin{\cite[Section~1.4, p.~11; Section~3.1, p.~64]{Diestel2025}}
+\othername{\cite[Section~4, p.~344]{Whitney1932}: \emph{components}, for the blocks}
 Let $G$ be a graph.
 
 Let $A$, $B$, and $S$ be sets of vertices. A \emph{path from $A$ to $B$} is a path from an element of $A$ to an
@@ -62,6 +64,7 @@ every $x\in U$ and $U$ is connected in $G$.
 
 \begin{proposition}[Cut vertices]\label{prop:cut-vertex}
 \uses{def:cut-vertex, def:graph-tree}
+\earliest{\cite[Theorem~6, p.~342]{Whitney1932} (for (1))}
 \origin{\cite[Proposition~1.4.1, p.~11]{Diestel2025} (for (2))}
 Let $G$ be a connected graph.
 \begin{enumerate}
@@ -91,7 +94,8 @@ Proposition~\ref{prop:tree-leaves}, and it is connected. If $d(v)=0$, then $v$ i
 
 \begin{proposition}[Blocks]\label{prop:blocks}
 \uses{def:cut-vertex}
-\origin{\cite[Section~3.1, p.~64]{Diestel2025} (without details)}
+\earliest{\cite[Theorem~11, p.~344]{Whitney1932} (for the existence of a block that contains a given edge or cycle)}
+\origin{\cite[Section~3.1, p.~64, with Lemma~3.1.2]{Diestel2025} (a sketch, for (1) and one direction of (2))}
 Let $G$ be a graph.
 \begin{enumerate}
 \item Two different blocks of $G$ have at most one common vertex. For every edge there is exactly one block that
@@ -137,7 +141,7 @@ an element of $D$. So again $U\setminus\{x\}$ is connected.
 
 \begin{theorem}[Block graph]\label{thm:block-graph}
 \uses{def:cut-vertex, def:graph-tree, def:bipartite-graph}
-\origin{\cite[Chapter~1, p.~11]{HandbookCombinatorics1995}; \cite[Lemma~3.1.4, p.~66]{Diestel2025} (without a proof)}
+\origin{\cite[Chapter~1, p.~11]{HandbookCombinatorics1995} (a sketch)}
 Let $G$ be a connected graph. The \emph{block graph} of $G$ is the bipartite graph whose vertices are the blocks and
 the cut vertices of $G$, and in which a cut vertex $v$ and a block $B$ are adjacent if $v\in B$. It is a tree. If $G$
 has a cut vertex, then at least two blocks of $G$ contain exactly one cut vertex.
@@ -277,7 +281,9 @@ $\kappa(G)=\kappa$.
 
 \begin{proposition}[Large minimum degree]\label{prop:large-minimum-degree}
 \uses{def:vertex-connectivity, def:vertex-degree}
-\origin{\cite[Theorem~2.3]{HellwigVolkmann2003} (also for directed graphs)}
+\origin{\cite[Corollary~3.10, p.~27]{HellwigVolkmann2003}}
+\otherhypotheses{\cite[Theorem~2.3, pp.~24--25]{HellwigVolkmann2003} for directed graphs, and with a weaker condition on
+  the degrees}
 Let $G$ be a graph with $n\geq2$ vertices. If $\delta(G)\geq(n-1)/2$, then $G$ is connected and
 $\lambda(G)=\delta(G)$.
 \end{proposition}
@@ -302,7 +308,7 @@ minimum degree $m-1=(n-2)/2$ and the edge connectivity $0$.
 \begin{theorem}[Menger's theorem]\label{thm:menger}
 \uses{def:cut-vertex}
 \origin{\cite[pp.~111--112]{Goring2002}; \cite[Theorem~3.3.1, p.~71]{Diestel2025};
-\cite[Chapter~1, Theorem~4.1, pp.~34--35]{HandbookCombinatorics1995} (for two vertices that are not adjacent)}
+\cite[Chapter~2, Theorem~7.1, pp.~145--146]{HandbookCombinatorics1995} (for two vertices that are not adjacent)}
 Let $G$ be a graph, and let $A$ and $B$ be sets of vertices. The least number of elements of a set of vertices that
 separates $A$ from $B$ is equal to the greatest number of pairwise disjoint paths from $A$ to $B$.
 \end{theorem}
@@ -452,7 +458,7 @@ $N(v)$ to $B$ in $G-v$. We end each of them at its first vertex in $B$, and we a
 
 \begin{theorem}[Cycles through given vertices]\label{thm:cycles-through-vertices}
 \uses{def:vertex-connectivity, def:graph-cycle}
-\origin{\cite[Chapter~1, Theorem~4.4, pp.~35--36]{HandbookCombinatorics1995}}
+\origin{\cite[Chapter~1, Theorem~4.4, pp.~35--36]{HandbookCombinatorics1995} (for the first assertion)}
 Let $k\geq2$, and let $G$ be a $k$-connected graph. For every set $X$ of at most $k$ vertices there is a cycle in $G$ that
 contains all the elements of $X$. There is a $k$-connected graph with a set of $k+1$ vertices that is not contained in the
 set of the vertices of a cycle.

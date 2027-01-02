@@ -91,8 +91,8 @@ connected and has at least three vertices. So it is $2$-connected.
 (2) If we remove the elements of $S$ from a Hamiltonian path, at most $|S|+1$ paths remain.
 \end{proof}
 
-A graph with this property for all nonempty sets $S$ is called \emph{tough}. The next proposition shows that a tough
-graph need not be Hamiltonian.
+A connected graph $G$ is called \emph{tough} if $G-S$ has at most $|S|$ components for every nonempty set $S$ of
+vertices. The next proposition shows that a tough graph need not be Hamiltonian.
 
 \begin{proposition}[Petersen graph]\label{prop:petersen-graph}
 \uses{def:hamiltonian-graph, def:vertex-connectivity, def:graph-clique}
@@ -317,7 +317,7 @@ If $\delta(G)\geq n/2$, no vertex has a degree at most $(n-1)/2$. So Dirac's the
 
 \begin{corollary}[Degree sums and Hamiltonian paths]\label{cor:hamiltonian-path-degrees}
 \uses{def:hamiltonian-graph, def:vertex-degree}
-\origin{\cite[Chapter~1, Corollary~2.3, p.~23]{HandbookCombinatorics1995} (if $\delta(G)\geq(n-1)/2$)}
+\otherhypotheses{\cite[Chapter~1, Corollary~2.3, p.~23]{HandbookCombinatorics1995} if $\delta(G)\geq(n-1)/2$}
 Let $G$ be a graph with $n\geq1$ vertices. If $d(u)+d(v)\geq n-1$ for any two different vertices $u$ and $v$ that are
 not adjacent, then $G$ has a Hamiltonian path.
 \end{corollary}

@@ -244,9 +244,9 @@ $\mathbb{Z}/17$. We have $-1=4^2$, and so $S=-S$. Suppose that $G(17,S)$ has a c
 subtracting one of its elements from all of them, and then dividing by one of the others, which is a square, we obtain
 a clique that contains $0$ and $1$. Its two other elements $x$ satisfy $x\in S$ and $x-1\in S$. So they belong to
 $\{2,9,16\}$. But the differences $9-2=7$, $16-9=7$, and $16-2=14$ do not belong to $S$, and neither do their
-negatives. This is a contradiction. The element $3$ is not a square. Since the squares form a subgroup of index $2$ in
-the multiplicative group, the multiplication by $3$ maps independent sets to cliques. So there is no independent set
-with $4$ elements either, and $R(4,4)>17$.
+negatives. This is a contradiction. The element $3$ is not a square. The multiplicative group has
+$16$ elements, so the eight squares form a subgroup of index $2$. Hence the multiplication by $3$ maps independent
+sets to cliques. So there is no independent set with $4$ elements either, and $R(4,4)>17$.
 :::
 
 :::{prf:theorem} Triangles and several colours
@@ -411,13 +411,16 @@ probability (Chapter 11 of {cite}`Diestel2025`). The upper bound $4^s$ for $R(s,
 by $(4-\varepsilon)^s$, for some $\varepsilon>0$ and all large $s$, by Campos, Griffiths, Morris,
 and Sahasrabudhe (Section 2.4 of {cite}`RadziszowskiDS1`).
 
-Greenwood and Gleason found the last three values in {prf:ref}`thm-small-ramsey-numbers` and the
-value $R(3,3,3)=17$ in 1955. The value of $R(5,5)$ is not known (Sections 2.1 and 6.1 of
-{cite}`RadziszowskiDS1`). For $t\to\infty$ the order of magnitude of $R(3,t)$ is $t^2/\log t$. The
-upper bound is due to Ajtai, Komlós, and Szemerédi (Theorem 3, p. 358 of
-{cite}`AjtaiKomlosSzemeredi1980`), and the lower bound to Kim, in 1995 (Section 2.4 of
-{cite}`RadziszowskiDS1`). {prf:ref}`thm-ramsey-number-trees` was proved by Chvátal in 1977
-(Section 5.10 of {cite}`RadziszowskiDS1`).
+Erdős and Szekeres also proved the first inequality in {prf:ref}`thm-ramsey-number-recursion` and the
+bound by a binomial coefficient in {prf:ref}`cor-ramsey-number-binomial` (pp. 465–466 of
+{cite}`ErdosSzekeres1935`). The improvement for even numbers is due to Greenwood and Gleason
+(Section 2.3 of {cite}`RadziszowskiDS1`). They found the last three values in
+{prf:ref}`thm-small-ramsey-numbers` and the value $R(3,3,3)=17$ in 1955. The value of $R(5,5)$ is
+not known (Sections 2.1 and 6.1 of {cite}`RadziszowskiDS1`). For $t\to\infty$ the order of
+magnitude of $R(3,t)$ is $t^2/\log t$. The upper bound is due to Ajtai, Komlós, and Szemerédi
+(Theorem 3, p. 358 of {cite}`AjtaiKomlosSzemeredi1980`), and the lower bound to Kim, in 1995
+(Section 2.4 of {cite}`RadziszowskiDS1`). {prf:ref}`thm-ramsey-number-trees` was proved by Chvátal
+in 1977 (Section 5.10 of {cite}`RadziszowskiDS1`).
 
 % formalisation-note
 

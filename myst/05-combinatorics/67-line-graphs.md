@@ -49,8 +49,8 @@ $0$, have no influence on $L(G)$.
 
 Let $G$ be a graph.
 
-1. For every vertex $v$ of $G$ the set $E(v)$ is a clique of $L(G)$. Every vertex of $L(G)$ belongs to exactly two
-   of these cliques, and the two ends of an edge of $L(G)$ belong together to exactly one of them.
+1. For every vertex $v$ of $G$ the set $E(v)$ is a clique of $L(G)$. Every vertex of $L(G)$ belongs to $E(v)$
+   for exactly two vertices $v$, and the two ends of an edge of $L(G)$ belong together to $E(v)$ for exactly one $v$.
 1. If $G$ is finite, an edge $uv$ has the degree $d(u)+d(v)-2$ in $L(G)$, and the number of edges of $L(G)$ is
 
 $$
@@ -62,8 +62,8 @@ $$
 :::
 
 :::{prf:proof}
-(1) The vertex $uv$ of $L(G)$ belongs to $E(u)$ and to $E(v)$, and to no other of these sets. Two edges that are
-adjacent in $L(G)$ have exactly one common end $w$, and $E(w)$ is the only one of the sets that contains both.
+(1) The vertex $uv$ of $L(G)$ belongs to $E(u)$ and to $E(v)$, and to $E(x)$ for no other vertex $x$. Two edges that
+are adjacent in $L(G)$ have exactly one common end $w$, and $w$ is the only vertex for which $E(w)$ contains both.
 
 (2) The neighbours of $uv$ in $L(G)$ are the $d(u)-1$ other elements of $E(u)$ and the $d(v)-1$ other elements of
 $E(v)$, and no edge belongs to both of these sets. By (1) the number of edges of $L(G)$ is the sum of the numbers of
@@ -186,8 +186,8 @@ $G$, we exchange the roles of $G$ and $G'$. In both cases $G$ has at most four v
 
 *Second case.* Suppose that neither of these situations occurs. By {prf:ref}`prop-line-graph-cliques`(3)
 both $\varphi$ and $\varphi^{-1}$ map any three edges with a common end to three edges with a common end. Let $W$ and
-$W'$ be the sets of the vertices of degree at least $2$ of $G$ and $G'$. We show that for every $v\in W$ there is a
-$v'\in W'$ with $\varphi(E(v))=E(v')$.
+$W'$ be the sets of the vertices of $G$ and $G'$ that have at least two neighbours. We show that for every $v\in W$
+there is a $v'\in W'$ with $\varphi(E(v))=E(v')$.
 
 Let $E(v)$ have at least three elements. We choose different edges $e$ and $f$ in $E(v)$, and denote by $v'$ the
 common end of $\varphi(e)$ and $\varphi(f)$. For every other $g\in E(v)$ the edges $\varphi(e)$, $\varphi(f)$, and
@@ -196,8 +196,8 @@ least three elements, and in the same way there is a vertex $w$ of $G$ with $\va
 $e,f\in E(w)$, we have $w=v$. So $\varphi(E(v))=E(v')$.
 
 Let $E(v)=\{e,f\}$ with $e\neq f$, and let $v'$ be the common end of $\varphi(e)$ and $\varphi(f)$. If $E(v')$ had
-more than two elements, then $\varphi^{-1}(E(v'))=E(w)$ for some vertex $w$ of degree at least $3$, by what we have
-just shown. Since $e,f\in E(w)$, we would have $w=v$, a contradiction. So $E(v')=\{\varphi(e),\varphi(f)\}$.
+more than two elements, then $\varphi^{-1}(E(v'))=E(w)$ for some vertex $w$ with at least three neighbours, by what
+we have just shown. Since $e,f\in E(w)$, we would have $w=v$, a contradiction. So $E(v')=\{\varphi(e),\varphi(f)\}$.
 
 A vertex in $W$ is determined by the set $E(v)$, because two different edges have at most one common end. The same
 holds for $W'$ and $\varphi^{-1}$. So $v\mapsto v'$ is a bijection from $W$ onto $W'$, and an edge $e$ contains
@@ -208,9 +208,9 @@ ends of $\varphi(e)$ for every edge $e$. It is an isomorphism with $\varphi(vw)=
 This proves (1) and the existence in (2).
 
 For the uniqueness in (2) let $\psi$ be an isomorphism with this property. If $v$ has at least two edges $e$ and $f$,
-then $\psi(v)$ is the common end of $\varphi(e)$ and $\varphi(f)$. If $v$ has degree $1$, its neighbour $w$ has degree
-at least $2$, because $G$ is connected and has more than two vertices. So $\psi(w)$ is determined by $\varphi$, and
-$\psi(v)$ is the other end of $\varphi(vw)$.
+then $\psi(v)$ is the common end of $\varphi(e)$ and $\varphi(f)$. If $v$ has degree $1$, its neighbour $w$ has at
+least two neighbours, because $G$ is connected and has more than two vertices. So $\psi(w)$ is determined by
+$\varphi$, and $\psi(v)$ is the other end of $\varphi(vw)$.
 :::
 
 The bound in (2) cannot be improved. The line graph of a complete graph with four vertices is the graph of the
@@ -416,4 +416,5 @@ them belong to a family that slightly extends the line graphs (Theorem 8.4.1 of
 Line graphs are defined in Mathlib in the file `Mathlib/Combinatorics/SimpleGraph/LineGraph.lean` by Bhavik
 Mehta and Snir Broshi. Edge colourings and the chromatic index are defined in Tau Ceti, by the Tau Ceti contributors,
 in the file `TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean`. The eigenvalues of line graphs are treated
-in the file `TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean`.
+in the file `TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean`, and those of the Petersen graph are a
+special case of the results in the folder `TauCeti/Combinatorics/SimpleGraph/StronglyRegular`.
