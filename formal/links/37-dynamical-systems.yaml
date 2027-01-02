@@ -12007,3 +12007,117 @@ ex:canonical-transformations:
       oscillator is ωI. The point transformations (1) and the rotating coordinates
       (3) are not in these declarations.
     checked: 2027-01-02
+
+def:gradient-system:
+  - decl: Flow.IsNegativeGradient
+    source: tauceti
+    match: definition
+    note: >-
+      A flow on a complete real inner product space E, that is, with all
+      solutions defined for all times, whose orbits are solutions of x' = −∇f(x),
+      for a function f on the whole of E. Solutions that are not defined for all
+      times are treated as integral curves of −∇f on subsets of ℝ.
+    checked: 2027-01-02
+
+prop:which-fields-are-gradients:
+  - decl: [ContDiffAt.isSelfAdjoint_hessianOperator, TauCeti.fderiv_gradient]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), on a complete real inner product space: the derivative of ∇f is the
+      Hessian operator, and this operator is self-adjoint at a point where f is of
+      class C².
+    checked: 2027-01-02
+  - decl: Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric
+    match: partial
+    note: >-
+      Item (2), for convex open sets and not for star-shaped ones, and with
+      one-forms in the place of vector fields. The uniqueness is not in this
+      declaration.
+    checked: 2027-01-02
+
+thm:descent-along-gradient-systems:
+  - decl: [IsIntegralCurve.hasDerivAt_comp_neg_gradient, IsIntegralCurveOn.integral_norm_gradient_sq_eq_sub,
+      IsIntegralCurve.strictAnti_comp_neg_gradient, IsIntegralCurve.eq_of_periodic_neg_gradient,
+      IsIntegralCurve.eq_const_of_tendsto]
+    source: tauceti
+    match: partial
+    note: >-
+      The derivative and the integral in (1), and from (2) the strict decrease, the
+      periodic solutions, and the homoclinic orbits, for functions on a complete
+      real inner product space. The bound for |x(s) − x(r)|² and items (3) and (4)
+      are not in these declarations.
+    checked: 2027-01-02
+  - decl: Flow.IsNegativeGradient.value_lt_of_mem_unstableSet_inter_stableSet
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality V(a) > V(b) in (2), for a flow, if a ≠ b.
+    checked: 2027-01-02
+
+thm:limit-sets-of-gradient-systems:
+  - decl: [IsIntegralCurveOn.gradient_eq_zero_of_mapClusterPt, IsIntegralCurveOn.tendsto_gradient_atTop,
+      IsIntegralCurveOn.exists_tendsto_atTop]
+    source: tauceti
+    match: partial
+    note: >-
+      For a solution on [0, ∞) in a compact set K: its limit points are critical
+      points, the gradient tends to 0 along it, and it converges if K contains only
+      finitely many critical points, which is the case in (3). Item (1) for
+      solutions that are not in a compact set, the value of V on the limit set, and
+      the properties of ω(x) in (2) are not in these declarations.
+    checked: 2027-01-02
+
+prop:linear-part-of-a-gradient-system:
+  - decl: [ContDiffAt.hasFDerivAt_neg_gradient, ContDiffAt.isSelfAdjoint_hessianOperator,
+      TauCeti.IsNondegenerateCriticalPoint.eventually_fderiv_ne_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The linear part and its symmetry in (1), and item (3). The statements on
+      stability in (2) are not in these declarations.
+    checked: 2027-01-02
+
+thm:basins-of-minima:
+  - decl: TauCeti.exists_stableSet_of_isCompact_sublevel
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), if all critical points are nondegenerate and the gradient is
+      Lipschitz continuous on the whole space. Only the set {V ≤ V(y)} of the
+      initial value y is supposed to be compact. Items (2) and (3) are not covered.
+    checked: 2027-01-02
+
+thm:gradient-systems-of-convex-functions:
+  - decl: [TauCeti.IsEVISolution.dist_le, TauCeti.IsEVISolution.apply_le]
+    source: tauceti
+    match: related
+    note: >-
+      For curves in a metric space that satisfy the evolution variational
+      inequality with the constant λ for a lower semicontinuous function φ: the
+      distance of two such curves decreases at least like e^(−λt), and there is a
+      bound for φ that gives item (2) for λ = 0. That the solutions of x' = −∇V(x)
+      for a convex function V satisfy this inequality was not found.
+    checked: 2027-01-02
+
+prop:lojasiewicz-at-nondegenerate-points:
+  - decl: TauCeti.IsNondegenerateCriticalPoint.exists_mul_abs_sub_le_norm_gradient_sq
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), in the form λ|V(x) − V(a)| ≤ |∇V(x)|² near a with λ > 0, on a
+      complete real inner product space. Item (2) is not covered.
+    checked: 2027-01-02
+
+thm:lojasiewicz-convergence:
+  - decl: [IsIntegralCurveOn.integral_norm_gradient_le_of_lojasiewicz, IsIntegralCurveOn.exists_tendsto_atTop_of_lojasiewicz,
+      IsIntegralCurveOn.exists_norm_sub_le_mul_exp_atTop]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is item (1), with 1/C in the place of C and the inequality along the
+      solution only. The second is the convergence in (2), if the inequality holds
+      along the whole solution. That a solution with the limit point a stays near a
+      from some time on is not in it. The third is item (3) for θ = 1/2, if the
+      solution tends to the point. The speed for θ > 1/2 was not found.
+    checked: 2027-01-02

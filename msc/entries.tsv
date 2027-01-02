@@ -727,6 +727,7 @@ stem	primary	secondary	note
 37-dynamical-systems/64-periodic-points-of-toral-automorphisms	37C25	37C30 37B05 37D20	zeta functions (37C30); expansive maps (37B05); hyperbolic toral automorphisms (37D20)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
+37-dynamical-systems/157-gradient-systems	37B35	34D05 34D20 37C10 26B25	gradient-like behaviour (37B35); limits (34D05) and stability (34D20) of the solutions of differential equations; flows of gradient fields (37C10); convex functions (26B25)
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
 37-dynamical-systems/04-greatest-ambit	37B05	54D35 54E15	Samuel compactification, RUC functions

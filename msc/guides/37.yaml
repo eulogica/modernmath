@@ -190,7 +190,9 @@
     - >-
       The [limit sets](37-dynamical-systems/42-omega-limit-sets) and the
       [non-wandering points](37-dynamical-systems/47-non-wandering-points) of a map or a flow
-      describe its orbits for large times. A map is
+      describe its orbits for large times. In a
+      [gradient system](37-dynamical-systems/157-gradient-systems) a function decreases along
+      all orbits, and the limit sets consist of its critical points. A map is
       [topologically transitive](37-dynamical-systems/48-topological-transitivity) if every
       nonempty open set meets every other one after some number of steps, and
       [mixing](37-dynamical-systems/49-topological-mixing) if it does so after every large
@@ -440,7 +442,7 @@
       exponents, bifurcation, and stability.
 37Jxx:
   title: Dynamical aspects of finite-dimensional Hamiltonian and Lagrangian systems
-    topics: Hamilton's equations and canonical transformations
+  topics: Hamilton's equations and canonical transformations
   description: >-
     Hamilton's equations, the Legendre transform, Poisson brackets, first integrals, and
     canonical transformations in ModernMath.
