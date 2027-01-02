@@ -361,7 +361,10 @@ order to give these residues their natural setting (Arts. 30 and 31, pp. 101–1
 {cite}`Gauss1832`). He determines the primes among them, proves that factorisation into primes is
 unique (Arts. 33, 34, and 37, pp. 104–109 of {cite}`Gauss1832`), and remarks that greatest common
 divisors are found by an algorithm like that for the integers (Art. 46, pp. 117–118 of
-{cite}`Gauss1832`). In his proof the unique factorisation comes before the algorithm.
+{cite}`Gauss1832`). In his proof the unique factorisation comes before the algorithm. An algorithm
+of Cornacchia finds integers $x$ and $y$ with $x^2+dy^2=p$ for a prime number $p$, if there are
+any, by divisions of ordinary integers only; it is described by Cohen (Section 1.5.2, pp. 34–35 of
+{cite}`Cohen1993`).
 
 Hardy and Wright prove that there are exactly five rings of integers of imaginary quadratic fields
 in which the norm is a Euclidean function, and give the complete list for the real quadratic

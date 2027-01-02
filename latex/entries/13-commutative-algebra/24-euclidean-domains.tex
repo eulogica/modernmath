@@ -126,7 +126,7 @@ second case is impossible, since $\psi(1)\leq\psi(r)$ for every nonzero $r$. So 
 \end{proof}
 
 \begin{theorem}[Euclidean domains are principal ideal domains]\label{thm:euclidean-domains-are-principal}
-\uses{def:euclidean-domain, def:irreducible-and-prime-elements, def:ring-homomorphism-and-ideal}
+\uses{def:euclidean-domain, def:irreducible-and-prime-elements, def:ring-homomorphism-and-ideal, thm:euclidean-algorithm-for-integers}
 \origin{\cite[Theorem~III.3.9, p.~139]{Hungerford1980}; \cite[Proposition~12.2.7, p.~362]{Artin2011}; \cite[Theorem~8.17, p.~393]{Knapp2016a}}
 Let $\varphi$ be a Euclidean function on the integral domain $R$.
 \begin{enumerate}
@@ -140,7 +140,7 @@ Let $\varphi$ be a Euclidean function on the integral domain $R$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:factorisation-in-pids, thm:ufd-prime-elements}
+\uses{prop:factorisation-in-pids, thm:ufd-prime-elements, thm:euclidean-algorithm-for-integers}
 (1) Let $a\in I$ and $a=qb+r$ with $r=0$ or $\varphi(r)<\varphi(b)$. Then $r=a-qb$ is in $I$, and the choice of $b$ excludes the second case. So $a\in(b)$.
 
 (2) The nonnegative integers $\varphi(r_1)>\varphi(r_2)>\cdots$ cannot decrease for ever. So some $r_{k+1}$ is $0$. As in Theorem~\ref{thm:euclidean-algorithm-for-integers} the common divisors of $a$ and $b$ are
@@ -351,7 +351,7 @@ $a=\theta$ we see that $b$ divides $\theta$, $\theta-1$, or $\theta+1$. These el
 \end{proof}
 
 \begin{example}[Quadratic rings without unique factorisation]\label{ex:quadratic-rings-without-division}
-\uses{thm:euclidean-domains-are-principal, prop:norms-and-units-in-quadratic-rings}
+\uses{thm:euclidean-domains-are-principal, prop:norms-and-units-in-quadratic-rings, ex:rings-that-are-not-factorial}
 \begin{enumerate}
 \item The ring $\mathbb{Z}[\sqrt{-5}\,]$ has no Euclidean function, because $6=2\cdot3=(1+\sqrt{-5}\,)(1-\sqrt{-5}\,)$ has two different factorisations into irreducible elements
   (Example~\ref{ex:rings-that-are-not-factorial}).
@@ -367,7 +367,8 @@ The algorithm for the greatest common divisor is in Euclid's \emph{Elements}. Pr
 he had given a weaker bound before. His note contains a short proof \cite[pp.~71--73]{Finck1845}.
 
 Gauss introduced the complex integers $a+bi$ in his second memoir on biquadratic residues, in order to give these residues their natural setting \cite[Arts.~30 and~31, pp.~101--103]{Gauss1832}. He determines the primes among them, proves that factorisation into primes is unique
-\cite[Arts.~33, 34, and~37, pp.~104--109]{Gauss1832}, and remarks that greatest common divisors are found by an algorithm like that for the integers \cite[Art.~46, pp.~117--118]{Gauss1832}. In his proof the unique factorisation comes before the algorithm.
+\cite[Arts.~33, 34, and~37, pp.~104--109]{Gauss1832}, and remarks that greatest common divisors are found by an algorithm like that for the integers \cite[Art.~46, pp.~117--118]{Gauss1832}. In his proof the unique factorisation comes before the algorithm. An algorithm of
+Cornacchia finds integers $x$ and $y$ with $x^2+dy^2=p$ for a prime number $p$, if there are any, by divisions of ordinary integers only; it is described by Cohen \cite[Section~1.5.2, pp.~34--35]{Cohen1993}.
 
 Hardy and Wright prove that there are exactly five rings of integers of imaginary quadratic fields in which the norm is a Euclidean function, and give the complete list for the real quadratic fields with a proof of a part of it \cite[Sections~14.7 to~14.9]{HardyWright2008}. That the ring with $d=-19$ has no Euclidean function at all was
 proved by Motzkin in 1949 \cite[p.~101]{Rotman2015}. Rotman describes his method and proves the step that is used above \cite[Proposition~A-3.122, p.~102]{Rotman2015}. The definition of a Euclidean domain and its first properties are in most introductions to algebra

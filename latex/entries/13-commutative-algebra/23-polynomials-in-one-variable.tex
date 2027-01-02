@@ -44,7 +44,10 @@ symbol~$-\infty$ with $-\infty<n$ and $-\infty+n=-\infty+(-\infty)=-\infty$ for 
 A \emph{polynomial} over $A$ in the variable $X$ is a sequence $(a_0,a_1,a_2,\dots)$ of elements of $A$, its \emph{coefficients}, of which only
 finitely many are nonzero. It is written as $\sum_ia_iX^i$, or as $a_0+a_1X+\dots+a_nX^n$ if $a_i=0$ for all $i>n$. The sum and the product are
 \[
-\sum_ia_iX^i+\sum_ib_iX^i=\sum_i(a_i+b_i)X^i,\qquad\Bigl(\sum_ia_iX^i\Bigr)\Bigl(\sum_jb_jX^j\Bigr)=\sum_k\Bigl(\sum_{i+j=k}a_ib_j\Bigr)X^k.
+\begin{aligned}
+\sum_ia_iX^i+\sum_ib_iX^i&=\sum_i(a_i+b_i)X^i,\\
+\Bigl(\sum_ia_iX^i\Bigr)\Bigl(\sum_jb_jX^j\Bigr)&=\sum_k\Bigl(\sum_{i+j=k}a_ib_j\Bigr)X^k.
+\end{aligned}
 \]
 The set of these polynomials is denoted by $A[X]$.
 
@@ -179,7 +182,7 @@ bijective, since by (1) every element of $A[X]/(X-a)$ is the class of exactly on
 $A[X]/(X^2-d)$ to $A[\sqrt d\,]$ that takes $a_0+a_1x$ to $a_0+a_1\sqrt d$. It is bijective by (1) and the definition of $A[\sqrt d\,]$.
 \end{proof}
 
-For example $\mathbb{C}$ is isomorphic to $\mathbb{R}[X]/(X^2+1)$. The ring $F=(\mathbb{Z}/2\mathbb{Z})[X]/(X^2+X+1)$ has the four elements $0$, $1$, $x$, and $x+1$.
+For example $\mathbb{C}$ is isomorphic to $\mathbb{R}[X]/(X^2+1)$. Let $F$ be the ring $A[X]/(X^2+X+1)$ for $A=\mathbb{Z}/2\mathbb{Z}$. It has the four elements $0$, $1$, $x$, and $x+1$.
 Here $x(x+1)=x^2+x=-1=1$, so every nonzero element is a unit, and $F$ is a field with four elements. If $K$ is a field and $g\in K[X]$ is irreducible, then
 $K[X]/(g)$ is a field in which $g$ has a zero (Theorem~\ref{thm:adjoining-root}).
 
@@ -351,7 +354,7 @@ Let $c_0,\dots,c_n$ be the coefficients of the expansion of $f$ at $a$, with $n=
 
 (1) We have $c_0=f(a)=0$. By part (3) of the proposition the multiplicity of $a$ is $1$ if and only if $c_1=f'(a)$ is nonzero.
 
-(2) The smallest $i$ with $c_i\neq0$ is $m$, and the formula $f=(X-a)^m\sum_{i\geq m}c_i(X-a)^{i-m}$ and the uniqueness of $g$ give $c_m=g(a)$. The claim
+(2) The smallest $i$ with $c_i\neq0$ is $m$. So $f=(X-a)^m\sum_{i\geq m}c_i(X-a)^{i-m}$, and the sum is $g$, because $g$ is unique. Hence $c_m=g(a)$. The claim
 follows from $f^{(i)}(a)=i!\,c_i$.
 
 (3) The multiplicity $m$ is at most $\deg f$. So $m!$ is a product of positive integers that are smaller than the characteristic if this is not $0$. Hence $m!\neq0$ in
