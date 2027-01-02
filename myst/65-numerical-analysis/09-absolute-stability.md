@@ -506,5 +506,5 @@ that the method Radau IIA with two stages is algebraically stable (Example 4.2 o
 
 % formalisation-note
 
-The matrix $M$, algebraic stability, the identity in {prf:ref}`thm-algebraic-stability`(1), and the equivalence of BN-stability on $\mathbb{C}$ and algebraic stability are in the folder `RungeKutta` of `TauCeti/Analysis/ODE`, by the Tau Ceti contributors. No declaration was found for the region of absolute
+The matrix $M$, algebraic stability, the identity in {prf:ref}`thm-algebraic-stability`(1), the equivalence of BN-stability on $\mathbb{C}$ and algebraic stability, and the uniqueness of the stages under a one-sided Lipschitz condition are in the folder `RungeKutta` of `TauCeti/Analysis/ODE`, by the Tau Ceti contributors. No declaration was found for the region of absolute
 stability, for A-stability and L-stability, for the second barrier, or for the stability of the Gauss and Radau methods.

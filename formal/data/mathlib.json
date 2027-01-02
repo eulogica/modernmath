@@ -120046,6 +120046,14 @@
    "start": 143,
    "kind": "theorem"
   },
+  "Polynomial.Chebyshev.integral_eq_sumZeroes": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/ChebyshevGauss.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.ChebyshevGauss",
+   "line": 109,
+   "end": 130,
+   "start": 106,
+   "kind": "theorem"
+  },
   "Polynomial.Chebyshev.integral_eval_T_real_mul_eval_T_real_measureT_of_ne": {
    "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Orthogonality.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Orthogonality",

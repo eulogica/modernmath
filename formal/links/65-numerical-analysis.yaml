@@ -93,6 +93,14 @@ thm:error-of-the-midpoint-and-simpson-rules:
       This is (2), with the constant 1/180 and half of the length h, and also for a = b. The
       midpoint rule (1) is not part of the declaration.
     checked: 2027-01-02
+  - decl: [TauCeti.integral_sub_sum_eq_integral_peanoKernel, TauCeti.exists_integral_sub_sum_eq_of_peanoKernel_sign]
+    source: tauceti
+    match: related
+    note: >-
+      The error of an arbitrary quadrature formula on an interval as an integral of a derivative
+      times the Peano kernel, and the form with one value of the derivative for a kernel that does
+      not change its sign. That the kernels of the two rules have this property is not stated.
+    checked: 2027-01-02
 
 thm:gauss-chebyshev-quadrature:
   - decl: Polynomial.Chebyshev.integral_eq_sumZeroes
@@ -323,6 +331,16 @@ def:stability-function-and-region:
       The declaration is the function K(Z) for the equation x' = λ(t)x, with a separate number for
       each stage. If all these numbers are equal to z, it is R(z). The region of absolute stability
       was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:implicit-euler-and-midpoint-for-dissipative-equations:
+  - decl: TauCeti.ButcherTableau.isStage_unique
+    source: tauceti
+    match: partial
+    note: >-
+      The uniqueness of the next values, as the case of methods with one stage and an invertible
+      matrix: for the implicit Euler method if hm < 1, and for the implicit midpoint method if
+      hm < 2. The existence, the estimates, and the error bound are not part of the declaration.
     checked: 2027-01-02
 
 def:b-stability-and-algebraic-stability:

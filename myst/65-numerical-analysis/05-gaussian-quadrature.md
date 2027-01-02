@@ -471,6 +471,7 @@ are in the book of Gautschi (Section 3.1 of {cite}`Gautschi2004`).
 
 The composite Simpson rule, its exactness for the polynomials of degree at most $3$, and the formula for its error are in
 `TauCeti/MeasureTheory/Integral/IntervalIntegral/SimpsonRule.lean`. The exactness of the interpolatory formula with $n$ nodes on an interval for the
-polynomials of degree less than $n$ is in `TauCeti/Analysis/Polynomial/Integral.lean`. Both files are by the Tau Ceti contributors. Mathlib has the
+polynomials of degree less than $n$ is in `TauCeti/Analysis/Polynomial/Integral.lean`, and a formula for the error of an arbitrary quadrature formula on an
+interval is in the file `PeanoKernel.lean` next to the one on Simpson's rule. These files are by the Tau Ceti contributors. Mathlib has the
 Gauss–Chebyshev formula in the file `ChebyshevGauss.lean` of its folder on the Chebyshev polynomials. No declaration was found for the Gaussian formula of a general measure, for
 the Newton–Cotes formulas with more than three nodes, or for the formulas with prescribed end points.
