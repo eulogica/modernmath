@@ -372,7 +372,7 @@ are collinear, then there is exactly one conic that contains $p_1,\dots,p_6$, an
 \end{theorem}
 
 \begin{proof}
-\uses{thm:conic-through-five-points, prop:degenerate-conics} Let $\ell_{ij}$ be as in the proof of Theorem~\ref{thm:pascal}. Let
+\uses{thm:conic-through-five-points, prop:degenerate-conics, thm:pascal} Let $\ell_{ij}$ be as in the proof of Theorem~\ref{thm:pascal}. Let
 $p_1=\mathbb{P}(L_1)$, $p_4=\mathbb{P}(L_4)$, and $W=L_1\oplus L_4$, so that $p_1p_4=\mathbb{P}(W)$. The restrictions of $\ell_{12}$ and
 $\ell_{16}$ to $W$ are linear forms with the kernel $L_1$, and those of $\ell_{34}$ and $\ell_{45}$ have the kernel $L_4$. So there are
 $\alpha,\gamma\in K^\times$ such that the quadratic form
@@ -440,11 +440,12 @@ least one point.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:degenerate-conics, thm:conic-through-five-points} (1) By Theorem~\ref{thm:polar-hyperplanes}(1) the tangent at a point $q$ of $Z(Q)$
-passes through $p$ if and only if $q\in p^\perp$. Then it is the line $pq$. By Proposition~\ref{prop:degenerate-conics}(4) the line
-$p^\perp$ contains at most two points of $Z(Q)$. If it contained exactly one point $q$, then it would be the tangent $T_q=q^\perp$ by
-Proposition~\ref{prop:degenerate-conics}(2), and by Theorem~\ref{thm:polar-hyperplanes}(4) we would have $p=q$. If it contains $a$ and $b$,
-then the lines $pa$ and $pb$ are different, because $p\notin p^\perp$.
+\uses{prop:degenerate-conics, thm:conic-through-five-points}
+(1) By Theorem~\ref{thm:polar-hyperplanes}(1) the tangent at a point $q$ of $Z(Q)$ passes through $p$ if and only if $q\in p^\perp$. Then it
+is the line $pq$. By Proposition~\ref{prop:degenerate-conics}(4) the line $p^\perp$ contains at most two points of $Z(Q)$. If it contained
+exactly one point $q$, then it would be the tangent $T_q=q^\perp$ by Proposition~\ref{prop:degenerate-conics}(2), and by
+Theorem~\ref{thm:polar-hyperplanes}(4) we would have $p=q$. If it contains $a$ and $b$, then the lines $pa$ and $pb$ are different, because
+$p\notin p^\perp$.
 
 (2) No three of the points are collinear. By the proof of Theorem~\ref{thm:conic-through-five-points}(1) there are coordinates in which the
 points are $[1,0,0]$, $[0,1,0]$, $[0,0,1]$, and $[1,1,1]$, and $Q=ax_0x_1+bx_1x_2+cx_2x_0$ with $a+b+c=0$. The diagonal points are
@@ -543,8 +544,9 @@ completion is a nondegenerate conic.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:quadrics-and-lines, prop:degenerate-quadrics} (1) The points of $[\hat F]$ on the line at infinity $x_0=0$ are the points $[0,x,y]$
-with $ax^2+2bxy+cy^2=0$. So the statement is Proposition~\ref{prop:quadrics-and-lines}(1) for this line, since $F_\infty\neq0$.
+\uses{prop:quadrics-and-lines, prop:degenerate-quadrics, prop:degenerate-conics}
+(1) The points of $[\hat F]$ on the line at infinity $x_0=0$ are the points $[0,x,y]$ with $ax^2+2bxy+cy^2=0$. So the statement is
+Proposition~\ref{prop:quadrics-and-lines}(1) for this line, since $F_\infty\neq0$.
 
 Let $s$ be the rank of $F_\infty$. Since the rank of $\hat F$ is $3$, Theorem~\ref{thm:affine-classification-of-quadrics}(1) gives the
 equation $a_1x^2=y$ for $s=1$ and $a_1x^2+a_2y^2=1$ for $s=2$, in suitable coordinates. In these coordinates $\delta$ is $0$ in the first
@@ -723,5 +725,7 @@ conic \cite[Chapter~8, Section~7, p.~463]{CoxLittleOShea2015}.
 The library Tau Ceti has the Veronese maps of all degrees between projective spaces over a field. They are in the file
 \nolinkurl{Veronese.lean} of its folder \nolinkurl{TauCeti/LinearAlgebra/Projectivization} (by the Tau Ceti contributors). It has a proof
 that they are injective and, over the complex numbers, the equations of the image. The parametrisation in
-Theorem~\ref{thm:parametrisation-of-a-conic}(2) is the map of degree $2$ on the projective line. The theorems of Steiner, Pascal, and
-Brianchon, pencils of conics, and the foci were not found in Mathlib or in Tau Ceti.
+Theorem~\ref{thm:parametrisation-of-a-conic}(2) is the map of degree $2$ on the projective line. For a circle of the Euclidean plane,
+Mathlib has the polars and the tangents from a point, in the files \nolinkurl{PolePolar.lean} and \nolinkurl{Tangent.lean} of its folder
+\nolinkurl{Mathlib/Geometry/Euclidean/Sphere} (by Joseph Myers). The theorems of Steiner, Pascal, and Brianchon, pencils of conics, and the
+foci were not found in Mathlib or in Tau Ceti.

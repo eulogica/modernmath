@@ -508,37 +508,41 @@ it is a null line.
 
 Veblen and Young prove the principle of duality for a space of dimension $3$ from their axioms. They show that the dual statements of the
 axioms follow from the axioms, and so the dual of every theorem can be derived in the same way. From this they obtain the principle for the
-plane, where points and lines are exchanged (Section 11, pp. 26–29 of {cite}`VeblenYoung1910`). In the books of Sernesi and of Gruenberg
-and Weir the principle is a consequence of the theorem on annihilators of subspaces, as on this page (Section 26, pp. 315–319 of
-{cite}`Sernesi1989`) (Theorems 6 and 7, pp. 81 and 84 of {cite}`GruenbergWeir1977`). The second of these books also notes that the dual of
-the theorem of Desargues in the plane is its converse (Section 4.7, p. 86 of {cite}`GruenbergWeir1977`). Berger treats the cross-ratio of
-four hyperplanes of a pencil (Section 6.5, pp. 130–132 of {cite}`BergerM1987`).
+plane, where points and lines are exchanged (Section 11, pp. 26–29 of {cite}`VeblenYoung1910`). In the books of Sernesi and of Gruenberg and
+Weir the principle is a consequence of the theorem on annihilators of subspaces, as on this page (Section 26, pp. 315–319 of
+{cite}`Sernesi1989`) (Theorems 6 and 7, pp. 81 and 84 of {cite}`GruenbergWeir1977`). The second of these books also gives as an exercise
+that the dual of the theorem of Desargues in the plane is its converse (Section 4.7, Exercise 1, p. 86 of {cite}`GruenbergWeir1977`). Berger
+treats the cross-ratio of four hyperplanes of a pencil (Section 6.5, pp. 130–132 of {cite}`BergerM1987`).
 
-Von Staudt considered the polarities of a plane in his book of 1847. He defined conjugate points, and the triangles of which every vertex
-is the pole of the opposite side (Nos. 235 to 239, pp. 132–134 of {cite}`Staudt1847`). Veblen and Young define a correlation of a plane by
+Von Staudt considered the polarities of a plane in his book of 1847. He defined conjugate points, and the triangles of which every vertex is
+the pole of the opposite side (Nos. 235 to 239, pp. 132–134 of {cite}`Staudt1847`). Veblen and Young define a correlation of a plane by
 means of projectivities, describe it by a matrix, and show that a correlation that exchanges the vertices of a triangle with the opposite
 sides is a polarity (Sections 93 and 94, pp. 262–266 of {cite}`VeblenYoung1910`). In real space Möbius described in 1833 a duality in which
 every point lies in the plane that belongs to it. He found the form of its equation, and he studied the lines that belong to themselves
 (Sections 4, 5, and 16 to 18, pp. 320–322 and 334–336 of {cite}`Moebius1833`). In a space of dimension $3$ Veblen and Young obtain the null
-systems from sets of lines, the linear complexes, and prove that every bijection between the points and the planes in which every point
-lies in its plane, and which preserves incidence, is a null system (Section 108, pp. 324–325 of {cite}`VeblenYoung1910`).
+systems from sets of lines, the linear complexes, and they state as a corollary that a bijection between the points and the planes in which
+every point lies in its plane is a null system (Section 108, pp. 324–325 of {cite}`VeblenYoung1910`).
 
-Brauer proved this for projective spaces of arbitrary dimension over every field (Section 5, p. 252 of {cite}`Brauer1936`). He allowed
+Brauer refers to their book for a proof of this statement with a second condition, that for every point $p$ the planes of the points in the
+plane of $p$ contain $p$. He remarks that the first condition alone is not sufficient (p. 248 of {cite}`Brauer1936`). With both conditions
+he proved the statement for projective spaces of arbitrary dimension over every field (Section 5, p. 252 of {cite}`Brauer1936`). He allowed
 correlations that are given by a linear map together with an automorphism of the field, and he showed that the ones of period $2$ belong to
 symmetric, to alternating, and to Hermitian forms (Section 6, pp. 253–254 of {cite}`Brauer1936`). In a paper of the same year Birkhoff and
 von Neumann considered the bijections of period $2$ that reverse the inclusions of the subspaces and for which no point lies in its polar.
 In a space of dimension at least $3$ over a skew field they obtained them from the Hermitian forms $h$ with $h(x,x)\neq0$ for every vector
 $x\neq0$ (Section 14, pp. 834–836, and Appendix, pp. 837–843 of {cite}`BirkhoffNeumann1936`). Taylor proves a theorem for all polarities
-over skew fields, and attributes it to them (Theorem 7.1, pp. 53–54 of {cite}`Taylor1992`). The connection of polarities with bilinear
-forms is also in the book of Gruenberg and Weir (Section 5.5, p. 110 of {cite}`GruenbergWeir1977`).
+over skew fields, and attributes it to them (Theorem 7.1, pp. 53–54 of {cite}`Taylor1992`). The connection of polarities with bilinear forms
+is also in the book of Gruenberg and Weir (Section 5.5, p. 110 of {cite}`GruenbergWeir1977`).
 
 % formalisation-note
 
-Mathlib contains the bijection $U\mapsto U^0$ from the subspaces of a finite-dimensional vector space to the subspaces of its dual space,
-in the file `Mathlib/LinearAlgebra/Dual/Lemmas.lean` (by Johan Commelin, Fabian Glöckle, and Kyle Miller). The library Tau Ceti has
-hyperplanes of $K^n$ as points of a projective space, with the action of the invertible matrices, in the file
-`TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean` (by the Tau Ceti contributors). Two files contain statements on the forms behind
-the polarities. Mathlib has the orthogonal bases of symmetric forms in the file `Basic.lean` of its folder
-`Mathlib/LinearAlgebra/QuadraticForm` (by Anne Baanen, Kexing Ying, and Eric Wieser). Tau Ceti has the symplectic bases of alternating
-forms in the file `SymplecticBasis.lean` of its folder `TauCeti/LinearAlgebra/BilinearForm`. Pencils of hyperplanes, the principle of
-duality, correlations, polarities, self-polar simplices, and null polarities of projective spaces were not found in Mathlib or in Tau Ceti.
+Mathlib contains the bijection $U\mapsto U^0$ from the subspaces of a finite-dimensional vector space to the subspaces of its dual space, in
+the file `Mathlib/LinearAlgebra/Dual/Lemmas.lean` (by Johan Commelin, Fabian Glöckle, and Kyle Miller). The library Tau Ceti has hyperplanes
+of $K^n$ as points of a projective space, with the action of the invertible matrices, in the file
+`TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean` (by the Tau Ceti contributors). Other files contain statements on the forms behind
+correlations and polarities. Mathlib has the isomorphism to the dual space that belongs to a nondegenerate bilinear form, and the orthogonal
+subspaces, in the files `Properties.lean` and `Orthogonal.lean` of its folder `Mathlib/LinearAlgebra/BilinearForm` (by Andreas Swerdlow and
+Kexing Ying). It has the orthogonal bases of symmetric forms in the file `Basic.lean` of its folder `Mathlib/LinearAlgebra/QuadraticForm`
+(by Anne Baanen, Kexing Ying, and Eric Wieser). Tau Ceti has the symplectic bases of alternating forms in the file `SymplecticBasis.lean` of
+its folder `TauCeti/LinearAlgebra/BilinearForm`. Pencils of hyperplanes, the principle of duality, correlations, polarities, self-polar
+simplices, and null polarities of projective spaces were not found in Mathlib or in Tau Ceti.

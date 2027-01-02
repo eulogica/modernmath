@@ -604,20 +604,20 @@ $i$.
 
 % history
 
-Möbius introduced the cross-ratio in his book of 1827 under the name *Doppelschnittsverhältniss*. He defined it for four points of a line
-as the quotient of the ratios in which two of them divide the segment between the two others, and he counted segments with signs. So his
-number for the points $A$, $B$, $C$, and $D$ is the number $(A,B;C,D)$ of this page. He computed the values for all orders of the points,
-and he showed that the number for the points in which a line meets four lines through a point does not depend on the line. He also noted
-that it is $-1$ for harmonic points (Sections 182 to 184, 189, and 198, pp. 243–263 of {cite}`Moebius1827`). Agoston reports that Chasles
-found the cross-ratio independently, and that the English name is due to Clifford, in 1878 (p. 130 of {cite}`Agoston2005Mathematics`).
+Möbius introduced the cross-ratio in his book of 1827 under the name *Doppelschnittsverhältniss*. He defined it for four points of a line as
+the quotient of the ratios in which two of them divide the segment between the two others, and he counted segments with signs. So his number
+for the points $A$, $B$, $C$, and $D$ is the number $(A,B;C,D)$ of this page. He computed the values for all orders of the points, and he
+showed that the number for the points in which a line meets four lines through a point does not depend on the line. He also noted that it is
+$-1$ for harmonic points (Sections 182 to 184, 189, and 198 of {cite}`Moebius1827`). Agoston reports that Chasles found the cross-ratio
+independently, and that the English name is due to Clifford, in 1878 (p. 130 of {cite}`Agoston2005Mathematics`).
 
-Von Staudt avoided measurement in his book of 1847. He defined harmonic points by the complete quadrangle, proved that the fourth point
-does not depend on the quadrangle, and called a relation between two lines projective if it takes harmonic points to harmonic points (Nos.
-93, 96, and 103, pp. 43–49 of {cite}`Staudt1847`). He then stated that such a relation of a line to itself that fixes three points fixes
-every point (No. 106, p. 51 of {cite}`Staudt1847`). This is the statement on real projective lines in {prf:ref}`thm-von-staudt-harmonic`.
-The form for other fields, with an automorphism of the field, is in the books of Artin and of Berger (Theorem 2.25, pp. 84–85 of
-{cite}`Artin1957`) (Proposition 6.4.10, pp. 129–130 of {cite}`BergerM1987`). Artin treats the points of an affine line over a skew field,
-where antiautomorphisms occur as well.
+Von Staudt avoided measurement in his book of 1847. He defined harmonic points by the complete quadrangle, proved that the fourth point does
+not depend on the quadrangle, and called a relation between two lines projective if it takes harmonic points to harmonic points (Nos. 93,
+96, and 103, pp. 43–49 of {cite}`Staudt1847`). He then stated that such a relation of a line to itself that fixes three points fixes every
+point (No. 106, p. 51 of {cite}`Staudt1847`). This is the statement on real projective lines in {prf:ref}`thm-von-staudt-harmonic`. The form
+for other fields, with an automorphism of the field, is in the books of Artin and of Berger (Theorem 2.25, pp. 84–85 of {cite}`Artin1957`)
+(Proposition 6.4.10, p. 130 of {cite}`BergerM1987`). Artin treats the points of an affine line over a skew field, where antiautomorphisms
+occur as well.
 
 Veblen and Young use perspectivities. In their book a projectivity is defined as a composition of perspectivities, and the theorem that it
 is determined by the images of three points is derived from an axiom (Sections 22, 23, and 35, pp. 56–59 and 95 of
@@ -630,8 +630,8 @@ planes that satisfy the theorem of Pappus (Section 2.3, pp. 24–26 of {cite}`Ca
 
 The computation for the complete quadrangle is in the book of Gruenberg and Weir (Theorems 10 and 11, p. 40 of {cite}`GruenbergWeir1977`).
 Sernesi classifies sets of four points by a rational function of the cross-ratio that has the same value for the six numbers of
-{prf:ref}`prop-cross-ratio-permutations`(3) (Propositions 27.8 and 27.9, pp. 327–328 of {cite}`Sernesi1989`). The criterion for four
-points of a circle is in the book of Beardon (Section 4.4, pp. 75–78 of {cite}`Beardon1983`).
+{prf:ref}`prop-cross-ratio-permutations`(3) (Lemma 27.8 and Theorem 27.9, pp. 326–328 of {cite}`Sernesi1989`). The criterion for four points
+of a circle is in the book of Beardon (Section 4.4, pp. 75–78 of {cite}`Beardon1983`).
 
 % formalisation-note
 
@@ -639,7 +639,11 @@ The library Tau Ceti has the cross-ratio of four elements of a field in the file
 cross-ratio of four points of $\mathbb{P}^1(K)$ in the file `TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean` (both by the Tau Ceti
 contributors). The second file contains the formula with determinants, the invariance under invertible matrices, and the classification of
 four different points. Its number for the points $a$, $b$, $c$, and $d$ is the number $(b,a;c,d)$ of this page. A third file,
-`CrossRatio/Basic.lean` in the folder `TauCeti/Topology/Compactification/OnePoint`, treats the points of $K\cup\{\infty\}$, with $\infty$
-as a possible value. There the number is $(c,a;b,d)$, and the file also has the bijection of {prf:ref}`prop-cross-ratio-formulas`(1) and
-the values after an exchange of two points. Pencils of lines and perspectivities, harmonic points, the complete quadrangle, involutions,
-von Staudt's theorem, and the criterion for four points of a circle were not found in Mathlib or in Tau Ceti.
+`CrossRatio/Basic.lean` in the folder `TauCeti/Topology/Compactification/OnePoint`, treats the points of $K\cup\{\infty\}$, with $\infty$ as
+a possible value. There the number is $(c,a;b,d)$, and the file also has the bijection of {prf:ref}`prop-cross-ratio-formulas`(1) and the
+values after an exchange of two points. A fourth file, `CrossRatio/Scalar.lean` in the same folder, has a number in $K$ that is $(a,b;c,d)$
+for four different points, with the formulas and the permutations of this page. The criterion of
+{prf:ref}`thm-involutions-of-a-projective-line`(1) is there for $W=K^2$, in the file `KleinFour.lean` of the folder
+`TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/ProjGenLinGroup`. Pencils of lines and perspectivities, harmonic points, the complete
+quadrangle, the other statements on involutions, von Staudt's theorem, and the criterion for four points of a circle were not found in
+Mathlib or in Tau Ceti.

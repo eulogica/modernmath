@@ -50235,6 +50235,14 @@
    "start": 318,
    "kind": "theorem"
   },
+  "EuclideanGeometry.Sphere.mem_polar_iff_mem_polar": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/PolePolar.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.PolePolar",
+   "line": 123,
+   "end": 125,
+   "start": 121,
+   "kind": "theorem"
+  },
   "EuclideanGeometry.Sphere.mul_dist_eq_abs_power": {
    "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
    "module": "Mathlib.Geometry.Euclidean.Sphere.Power",
@@ -50259,6 +50267,14 @@
    "start": 359,
    "kind": "lemma"
   },
+  "EuclideanGeometry.Sphere.ncard_inter_polar_eq_two_of_radius_lt_dist": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/PolePolar.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.PolePolar",
+   "line": 143,
+   "end": 151,
+   "start": 143,
+   "kind": "lemma"
+  },
   "EuclideanGeometry.Sphere.ncard_tangentsFrom_eq_two_of_radius_lt_dist": {
    "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
    "module": "Mathlib.Geometry.Euclidean.Sphere.Tangent",
@@ -50274,6 +50290,30 @@
    "end": 41,
    "start": 37,
    "kind": "def"
+  },
+  "EuclideanGeometry.Sphere.polar": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/PolePolar.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.PolePolar",
+   "line": 50,
+   "end": 51,
+   "start": 48,
+   "kind": "def"
+  },
+  "EuclideanGeometry.Sphere.polar_eq_orthRadius_self_iff": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/PolePolar.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.PolePolar",
+   "line": 87,
+   "end": 104,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.Sphere.pole_polar": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/PolePolar.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.PolePolar",
+   "line": 70,
+   "end": 71,
+   "start": 70,
+   "kind": "lemma"
   },
   "EuclideanGeometry.Sphere.power": {
    "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
@@ -50322,6 +50362,22 @@
    "end": 90,
    "start": 80,
    "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.tangentsFrom_eq_empty_of_dist_lt_radius": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Tangent",
+   "line": 313,
+   "end": 320,
+   "start": 313,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.Sphere.tangentsFrom_eq_image_orthRadius_inter_polar": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Tangent",
+   "line": 299,
+   "end": 306,
+   "start": 299,
+   "kind": "lemma"
   },
   "EuclideanGeometry.Sphere.thales_theorem": {
    "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
@@ -81616,6 +81672,22 @@
    "start": 139,
    "kind": "def"
   },
+  "LinearEquiv.dualMap_symm": {
+   "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Dual.Defs",
+   "line": 158,
+   "end": 160,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "LinearEquiv.dualMap_trans": {
+   "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Dual.Defs",
+   "line": 162,
+   "end": 164,
+   "start": 162,
+   "kind": "theorem"
+  },
   "LinearEquiv.finrank_eq": {
    "file": "Mathlib/LinearAlgebra/Dimension/Finrank.lean",
    "module": "Mathlib.LinearAlgebra.Dimension.Finrank",
@@ -82286,6 +82358,14 @@
    "start": 161,
    "kind": "theorem"
   },
+  "LinearMap.BilinForm.iIsOrtho.not_isOrtho_basis_self_of_nondegenerate": {
+   "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+   "module": "Mathlib.LinearAlgebra.BilinearForm.Orthogonal",
+   "line": 156,
+   "end": 159,
+   "start": 154,
+   "kind": "theorem"
+  },
   "LinearMap.BilinForm.isAdjointPairLeftAdjointOfNondegenerate": {
    "file": "Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
    "module": "Mathlib.LinearAlgebra.BilinearForm.Properties",
@@ -82342,6 +82422,14 @@
    "start": 50,
    "kind": "def"
   },
+  "LinearMap.BilinForm.linearIndependent_of_iIsOrtho": {
+   "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+   "module": "Mathlib.LinearAlgebra.BilinearForm.Orthogonal",
+   "line": 79,
+   "end": 89,
+   "start": 77,
+   "kind": "theorem"
+  },
   "LinearMap.BilinForm.linearIndependent_of_pairwise_le_zero": {
    "file": "Mathlib/LinearAlgebra/QuadraticForm/Dual.lean",
    "module": "Mathlib.LinearAlgebra.QuadraticForm.Dual",
@@ -82381,6 +82469,14 @@
    "end": 102,
    "start": 95,
    "kind": "def"
+  },
+  "LinearMap.BilinForm.orthogonal_le": {
+   "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+   "module": "Mathlib.LinearAlgebra.BilinearForm.Orthogonal",
+   "line": 113,
+   "end": 113,
+   "start": 113,
+   "kind": "theorem"
   },
   "LinearMap.BilinForm.orthogonal_orthogonal": {
    "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
@@ -105220,6 +105316,14 @@
    "start": 50,
    "kind": "theorem"
   },
+  "Module.Dual.finrank_ker_add_one_of_ne_zero": {
+   "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.Dual.Lemmas",
+   "line": 772,
+   "end": 777,
+   "start": 772,
+   "kind": "lemma"
+  },
   "Module.Dual.transpose": {
    "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
    "module": "Mathlib.LinearAlgebra.Dual.Defs",
@@ -106293,6 +106397,14 @@
      "Structure theorem for finitely generated modules over a principal ideal domain"
     ]
    ]
+  },
+  "Module.evalEquiv": {
+   "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Dual.Defs",
+   "line": 215,
+   "end": 216,
+   "start": 214,
+   "kind": "def"
   },
   "Module.exists_dual_forall_apply_ne_zero": {
    "file": "Mathlib/Algebra/Module/Submodule/Union.lean",
@@ -126762,6 +126874,14 @@
    "start": 46,
    "kind": "def"
   },
+  "QuadraticMap.Equivalent.rank_radical_eq": {
+   "file": "Mathlib/LinearAlgebra/QuadraticForm/Radical.lean",
+   "module": "Mathlib.LinearAlgebra.QuadraticForm.Radical",
+   "line": 60,
+   "end": 63,
+   "start": 59,
+   "kind": "lemma"
+  },
   "QuadraticMap.Equivalent.sigNeg_eq": {
    "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
    "module": "Mathlib.LinearAlgebra.QuadraticForm.Signature",
@@ -142765,6 +142885,14 @@
    "start": 270,
    "kind": "theorem"
   },
+  "Submodule.mem_dualAnnihilator": {
+   "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Dual.Defs",
+   "line": 331,
+   "end": 333,
+   "start": 330,
+   "kind": "theorem"
+  },
   "Submodule.mem_torsion_iff": {
    "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
    "module": "Mathlib.Algebra.Module.Torsion.Basic",
@@ -143579,6 +143707,14 @@
    "line": 572,
    "end": 574,
    "start": 572,
+   "kind": "theorem"
+  },
+  "Subspace.forall_mem_dualAnnihilator_apply_eq_zero_iff": {
+   "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.Dual.Lemmas",
+   "line": 443,
+   "end": 445,
+   "start": 443,
    "kind": "theorem"
   },
   "Subspace.orderIsoFiniteCodimDim": {

@@ -777,6 +777,7 @@ equation of the conic (Chapter 8, Section 7, p. 463 of {cite}`CoxLittleOShea2015
 
 The library Tau Ceti has the Veronese maps of all degrees between projective spaces over a field. They are in the file `Veronese.lean` of
 its folder `TauCeti/LinearAlgebra/Projectivization` (by the Tau Ceti contributors). It has a proof that they are injective and, over the
-complex numbers, the equations of the image. The parametrisation in {prf:ref}`thm-parametrisation-of-a-conic`(2) is the map of degree $2$
-on the projective line. The theorems of Steiner, Pascal, and Brianchon, pencils of conics, and the foci were not found in Mathlib or in Tau
-Ceti.
+complex numbers, the equations of the image. The parametrisation in {prf:ref}`thm-parametrisation-of-a-conic`(2) is the map of degree $2$ on
+the projective line. For a circle of the Euclidean plane, Mathlib has the polars and the tangents from a point, in the files
+`PolePolar.lean` and `Tangent.lean` of its folder `Mathlib/Geometry/Euclidean/Sphere` (by Joseph Myers). The theorems of Steiner, Pascal,
+and Brianchon, pencils of conics, and the foci were not found in Mathlib or in Tau Ceti.

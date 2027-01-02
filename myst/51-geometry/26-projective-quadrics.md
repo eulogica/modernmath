@@ -919,15 +919,15 @@ In later books a quadric is given by a quadratic form. Gruenberg and Weir define
 characteristic different from $2$, and observe that the form is not always determined by the points, since a quadric can be empty. They
 state that the polarity is determined if there is a point outside the vertex (Section 5.6, pp. 111–113 of {cite}`GruenbergWeir1977`). They
 obtain the equations of the affine quadrics from orthogonal bases of the hyperplane at infinity, and those of the Euclidean quadrics from
-the theorem on principal axes (Section 5.7, pp. 115–119 of {cite}`GruenbergWeir1977`) (Section 6.3, pp. 137–139 of
-{cite}`GruenbergWeir1977`). Sernesi, whose fields are subfields of $\mathbb{C}$, proves the classification for conics over algebraically
-closed fields and over the real numbers, in the projective, the affine, and the Euclidean plane, and states it for quadrics of a projective
-space (Sections 30 and 31, pp. 355–366 of {cite}`Sernesi1989`). Cox, Little, and O'Shea prove the diagonal form over every field of
-characteristic different from $2$ and the classification by the rank over algebraically closed fields. They also show that the image of the
-map $\sigma$ of {prf:ref}`thm-rulings-of-a-quadric-surface` is a quadric (Chapter 8, Section 6, pp. 439–443 of {cite}`CoxLittleOShea2015`).
-The bound for the number of common points of a line and a plane curve is in the book of Reid (1.8 and 1.9 of {cite}`Reid1988`). In the book
-of Shafarevich the decomposition of a degenerate quadric into lines through its vertex is an example for singular points (Chapter 2,
-Section 1.4, p. 94 of {cite}`Shafarevich2013`).
+the simultaneous diagonalisation of two symmetric bilinear forms, one of them positive definite (Section 5.7, pp. 115–119 of
+{cite}`GruenbergWeir1977`) (Section 6.3, pp. 137–139 of {cite}`GruenbergWeir1977`). Sernesi, whose fields are subfields of $\mathbb{C}$,
+proves the classification for conics over algebraically closed fields and over the real numbers, in the projective, the affine, and the
+Euclidean plane, and states it for quadrics of a projective space (Sections 30 and 31, pp. 355–366 of {cite}`Sernesi1989`). Cox, Little, and
+O'Shea prove the diagonal form over every field of characteristic different from $2$ and the classification by the rank over algebraically
+closed fields. They also show that the image of the map $\sigma$ of {prf:ref}`thm-rulings-of-a-quadric-surface` is a quadric (Chapter 8,
+Section 6, pp. 439–443 of {cite}`CoxLittleOShea2015`). The bound for the number of common points of a line and a plane curve is in the book
+of Reid (1.8 and 1.9 of {cite}`Reid1988`). In the book of Shafarevich the decomposition of a degenerate quadric into lines through its
+vertex is an example for singular points (Chapter 2, Section 1.4, p. 94 of {cite}`Shafarevich2013`).
 
 Artin shows that all maximal isotropic subspaces have the same dimension, by means of an extension theorem for isometries
 (Theorems 3.9 and 3.10, pp. 121–122 of {cite}`Artin1957`). The proof on this page uses only dimensions. Harris describes the set of all
@@ -938,10 +938,13 @@ pp. 140–141 of {cite}`Taylor1992`).
 
 % formalisation-note
 
-Four files of Mathlib belong to this page. They are in the folder `Mathlib/LinearAlgebra/QuadraticForm`. The file `IsometryEquiv.lean` (by
-Kexing Ying and Eric Wieser) has the diagonal form of a quadratic form. The files `AlgClosed.lean` and `Real.lean` (by Anne Baanen, Kexing
-Ying, and Eric Wieser) have the classification over algebraically closed fields and over the real numbers. The file `Signature.lean` (by
-David Loeffler) has the signature. The library Tau Ceti has the condition for a zero of a diagonal form in two variables, in the file
-`TauCeti/LinearAlgebra/QuadraticForm/Binary.lean` (by the Tau Ceti contributors). The dimensions of the subspaces on which a quadratic form
-is zero are in `TotallyIsotropic.lean` and `Witt/TotallyIsotropic.lean` in the same folder of Tau Ceti. Quadrics of projective and affine
-spaces, polar hyperplanes, the lines of a quadric surface, and dual quadrics were not found in Mathlib or in Tau Ceti.
+Five files of Mathlib belong to this page. Four of them are in the folder `Mathlib/LinearAlgebra/QuadraticForm`. The file
+`IsometryEquiv.lean` (by Kexing Ying and Eric Wieser) has the diagonal form of a quadratic form. The files `AlgClosed.lean` and `Real.lean`
+(by Anne Baanen, Kexing Ying, and Eric Wieser) have the classification over algebraically closed fields and over the real numbers. The file
+`Signature.lean` (by David Loeffler) has the signature. The fifth file, `Mathlib/Geometry/Euclidean/Sphere/PolePolar.lean` (by Joseph
+Myers), has the poles and polars for spheres of a Euclidean space. The library Tau Ceti has the condition for a zero of a diagonal form in
+two variables, in the file `TauCeti/LinearAlgebra/QuadraticForm/Binary.lean` (by the Tau Ceti contributors). The files
+`TotallyIsotropic.lean` and `Witt/TotallyIsotropic.lean` in the same folder of Tau Ceti have the dimensions of the subspaces on which a
+quadratic form is zero. The form on the dual space that belongs to a nondegenerate bilinear form is in
+`TauCeti/LinearAlgebra/BilinearForm/Dual/Form.lean`. Quadrics of projective and affine spaces, the polar hyperplanes of other quadrics than
+spheres, the lines of a quadric surface, and dual quadrics were not found in Mathlib or in Tau Ceti.

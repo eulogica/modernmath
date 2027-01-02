@@ -72,7 +72,7 @@ six values in Proposition~\ref{prop:cross-ratio-permutations} is called the cros
 
 \begin{proposition}[Formulas for the cross-ratio]\label{prop:cross-ratio-formulas}
 \uses{def:cross-ratio}
-\earliest{\cite[Theorem~13, p.~159, and Section~58, p.~165]{VeblenYoung1910}}
+\earliest{\cite[Theorem~13, p.~160, and Section~58, p.~165]{VeblenYoung1910}}
 \origin{\cite[Propositions~6.1.3 and~6.1.6 and Section~6.2, pp.~123--125]{BergerM1987}}
 Let $L=\mathbb{P}(W)$ be a projective line over $K$, and let $p_1$, $p_2$, and $p_3$ be different points of $L$.
 \begin{enumerate}
@@ -126,7 +126,7 @@ by $(a,b;c,d)$ for points on a line of an affine space over $K$, where the line 
 
 \begin{theorem}[Invariance of the cross-ratio]\label{thm:cross-ratio-invariance}
 \uses{def:cross-ratio, prop:projective-maps}
-\earliest{\cite[Theorem~13, p.~159, and Theorem~13, Corollary~5, p.~161]{VeblenYoung1910} (items (1) and~(2))}
+\earliest{\cite[Section~56, pp.~159--161]{VeblenYoung1910} (items (1) and~(2))}
 \origin{\cite[Corollary~6.1.4, p.~123]{BergerM1987} (item (2))}
 \otherhypotheses{\cite[Theorem~27.7, p.~325]{Sernesi1989} (item (2), over subfields of $\mathbb{C}$)}
 Let $L$ and $L'$ be projective lines over $K$.
@@ -146,7 +146,8 @@ Let $L$ and $L'$ be projective lines over $K$.
 \end{theorem}
 
 \begin{proof}
-\uses{def:cross-ratio, thm:projective-linear-group-on-frames, prop:projective-maps, thm:projective-subspaces-and-linear-subspaces}
+\uses{def:cross-ratio, prop:cross-ratio-formulas, thm:projective-linear-group-on-frames, prop:projective-maps,
+  thm:projective-subspaces-and-linear-subspaces}
 (1) Let $\delta\colon L'\to\mathbb{P}^1(K)$ be the projectivity that takes $\gamma(p_1)$, $\gamma(p_2)$, and $\gamma(p_3)$ to $\infty$,
 $0$, and $1$. Then $\delta\gamma$ takes $p_1$, $p_2$, and $p_3$ to $\infty$, $0$, and $1$. So both sides are equal to
 $\delta(\gamma(p_4))$.
@@ -170,8 +171,8 @@ $\mathbb{P}(f)$ is a projectivity from $\mathbb{P}(U)$ to the line $\mathbb{P}(f
 \uses{def:cross-ratio}
 \earliest{\cite[Section~56, p.~161]{VeblenYoung1910}}
 \origin{\cite[Propositions~6.3.1 and~6.3.2, p.~126]{BergerM1987}}
-\otherhypotheses{\cite[Section~184, pp.~248--250]{Moebius1827} (the six values, for points of a real line); \cite[Propositions~27.8
-  and~27.9, pp.~327--328]{Sernesi1989} (over subfields of $\mathbb{C}$)}
+\otherhypotheses{\cite[Section~184]{Moebius1827} (the six values, for points of a real line); \cite[(27.10), Lemma~27.8, and Theorem~27.9,
+  pp.~326--328]{Sernesi1989} (over subfields of $\mathbb{C}$)}
 Let $p_1$, $p_2$, $p_3$, and $p_4$ be four different points of a projective line over $K$, and let $\lambda=(p_1,p_2;p_3,p_4)$. Then
 $\lambda\in K\setminus\{0,1\}$.
 \begin{enumerate}
@@ -260,9 +261,9 @@ Let $\mathbb{P}(E)$ be a projective plane over $K$, and let $O=[o]$ be a point o
 
 \begin{proposition}[Cross-ratio of four lines]\label{prop:cross-ratio-of-four-lines}
 \uses{def:perspectivity, def:cross-ratio}
-\earliest{\cite[Theorem~14, p.~162]{VeblenYoung1910}}
-\origin{\cite[Propositions~6.5.2 to~6.5.4, pp.~130--131]{BergerM1987}}
-\otherhypotheses{\cite[Section~189, pp.~253--255]{Moebius1827} (the independence of the line, in the real plane)}
+\earliest{\cite[Section~56, pp.~159--161]{VeblenYoung1910} (for the one-dimensional forms, among them the pencils of lines)}
+\origin{\cite[Propositions~6.5.2 to~6.5.4, pp.~131--132]{BergerM1987}}
+\otherhypotheses{\cite[Section~189, p.~253]{Moebius1827} (the independence of the line, in the real plane)}
 Let $\mathbb{P}(E)$ be a projective plane over $K$, and let $O=[o]$ be a point of it.
 \begin{enumerate}
 \item The map that takes the line $\mathbb{P}(F)$ through $O$ to the point $F/O$ of $\mathbb{P}(E/O)$ is a bijection from $\Lambda_O$ to
@@ -368,7 +369,6 @@ $p_4=p_3$.
 
 \begin{proposition}[Harmonic conjugates]\label{prop:harmonic-conjugates}
 \uses{def:harmonic-points}
-\earliest{\cite[Theorem~13, Corollary~2, pp.~159--161]{VeblenYoung1910} (the value $-1$ of the cross-ratio)}
 \origin{\cite[Sections~6.4.2 and~6.4.3, pp.~127--128]{BergerM1987} (item (3)); \cite[Theorem~5, pp.~27--28]{GruenbergWeir1977} (item (1))}
 Let $K$ have a characteristic different from $2$, and let $L=\mathbb{P}(W)$ be a projective line over $K$.
 \begin{enumerate}
@@ -401,7 +401,8 @@ $b,c,d\neq0$ the condition in (3) is $\frac2b=\frac1c+\frac1d$.
 
 \begin{theorem}[Complete quadrangle]\label{thm:complete-quadrangle}
 \uses{def:harmonic-points, def:projective-subspace}
-\earliest{\cite[pp.~79--81 and~100]{Artin1957} (over skew fields)}
+\earliest{\cite[pp.~79--81 and~100]{Artin1957} (item (1), over skew fields)}
+\earliest{\cite[Section~31, pp.~80--81, and Section~56, Theorem~13, Corollary~2, p.~161]{VeblenYoung1910} (item (2))}
 \origin{\cite[Theorems~10 and~11, p.~40]{GruenbergWeir1977}; \cite[Section~6.4.4, p.~128]{BergerM1987} (item (2))}
 \otherhypotheses{\cite[Nos.~93 and~96, pp.~43--45]{Staudt1847} (the points in item (2), in real geometry)}
 Let $\mathbb{P}(E)$ be a projective plane over $K$, and let $A$, $B$, $C$, and $D$ be four points of which no three are collinear. Let $X$,
@@ -446,7 +447,7 @@ does not depend on the choice.
 \uses{def:harmonic-points, prop:projective-maps}
 \earliest{\cite[Theorem~26 with its corollary, and Theorem~27, Corollaries~1, 2, and~4, pp.~102--103]{VeblenYoung1910} (items (2) to~(4))}
 \origin{\cite[Propositions~6.7.2 and~6.7.3, p.~137]{BergerM1987} (items (1), (2), and~(4))}
-\otherhypotheses{\cite[Nos.~215 and~219, pp.~119--120]{Staudt1847} (items (2) and~(4), in real geometry); \cite[Section~78,
+\otherhypotheses{\cite[Nos.~215 and~216, pp.~119--120]{Staudt1847} (items (2) and~(4), in real geometry); \cite[Section~78,
   pp.~221--224]{VeblenYoung1910} (item (6), for fields of characteristic different from $2$)}
 Let $L=\mathbb{P}(W)$ be a projective line over $K$. An \emph{involution} of $L$ is a projectivity $\gamma$ from $L$ to $L$ that is not the
 identity and for which $\gamma^2$ is the identity.
@@ -502,7 +503,7 @@ $\mathbb{R}$, it has the fixed points $i$ and $-i$ over $\mathbb{C}$, and it has
 
 \begin{theorem}[Von Staudt's theorem on harmonic points]\label{thm:von-staudt-harmonic}
 \uses{def:harmonic-points, thm:cross-ratio-invariance}
-\earliest{\cite[Proposition~6.4.10 and Corollary~6.4.11, pp.~129--130]{BergerM1987}}
+\earliest{\cite[Proposition~6.4.10 and Corollary~6.4.11, p.~130]{BergerM1987}}
 \otherhypotheses{\cite[Theorem~2.25, pp.~84--85]{Artin1957} (for the points of an affine line, also over skew fields)}
 Let $K$ have a characteristic different from $2$, and let $g\colon\mathbb{P}^1(K)\to\mathbb{P}^1(K)$ be a bijection. The following are
 equivalent.
@@ -602,16 +603,16 @@ Möbius introduced the cross-ratio in his book of 1827 under the name \emph{Dopp
 line as the quotient of the ratios in which two of them divide the segment between the two others, and he counted segments with signs. So
 his number for the points $A$, $B$, $C$, and $D$ is the number $(A,B;C,D)$ of this page. He computed the values for all orders of the
 points, and he showed that the number for the points in which a line meets four lines through a point does not depend on the line. He also
-noted that it is $-1$ for harmonic points \cite[Sections~182 to~184, 189, and~198, pp.~243--263]{Moebius1827}. Agoston reports that Chasles
-found the cross-ratio independently, and that the English name is due to Clifford, in 1878 \cite[p.~130]{Agoston2005Mathematics}.
+noted that it is $-1$ for harmonic points \cite[Sections~182 to~184, 189, and~198]{Moebius1827}. Agoston reports that Chasles found the
+cross-ratio independently, and that the English name is due to Clifford, in 1878 \cite[p.~130]{Agoston2005Mathematics}.
 
-Von Staudt avoided measurement in his book of 1847. He defined harmonic points by the complete quadrangle, proved that the fourth point
-does not depend on the quadrangle, and called a relation between two lines projective if it takes harmonic points to harmonic points
+Von Staudt avoided measurement in his book of 1847. He defined harmonic points by the complete quadrangle, proved that the fourth point does
+not depend on the quadrangle, and called a relation between two lines projective if it takes harmonic points to harmonic points
 \cite[Nos.~93, 96, and~103, pp.~43--49]{Staudt1847}. He then stated that such a relation of a line to itself that fixes three points fixes
 every point \cite[No.~106, p.~51]{Staudt1847}. This is the statement on real projective lines in Theorem~\ref{thm:von-staudt-harmonic}. The
 form for other fields, with an automorphism of the field, is in the books of Artin and of Berger \cite[Theorem~2.25, pp.~84--85]{Artin1957}
-\cite[Proposition~6.4.10, pp.~129--130]{BergerM1987}. Artin treats the points of an affine line over a skew field, where antiautomorphisms
-occur as well.
+\cite[Proposition~6.4.10, p.~130]{BergerM1987}. Artin treats the points of an affine line over a skew field, where antiautomorphisms occur
+as well.
 
 Veblen and Young use perspectivities. In their book a projectivity is defined as a composition of perspectivities, and the theorem that it
 is determined by the images of three points is derived from an axiom \cite[Sections~22, 23, and~35, pp.~56--59 and~95]{VeblenYoung1910}.
@@ -624,7 +625,7 @@ planes that satisfy the theorem of Pappus \cite[Section~2.3, pp.~24--26]{Cameron
 
 The computation for the complete quadrangle is in the book of Gruenberg and Weir \cite[Theorems~10 and~11, p.~40]{GruenbergWeir1977}.
 Sernesi classifies sets of four points by a rational function of the cross-ratio that has the same value for the six numbers of
-Proposition~\ref{prop:cross-ratio-permutations}(3) \cite[Propositions~27.8 and~27.9, pp.~327--328]{Sernesi1989}. The criterion for four
+Proposition~\ref{prop:cross-ratio-permutations}(3) \cite[Lemma~27.8 and Theorem~27.9, pp.~326--328]{Sernesi1989}. The criterion for four
 points of a circle is in the book of Beardon \cite[Section~4.4, pp.~75--78]{Beardon1983}.
 
 % formalisation-note
@@ -635,6 +636,9 @@ Tau Ceti contributors). The second file contains the formula with determinants, 
 classification of four different points. Its number for the points $a$, $b$, $c$, and $d$ is the number $(b,a;c,d)$ of this page. A third
 file, \nolinkurl{CrossRatio/Basic.lean} in the folder \nolinkurl{TauCeti/Topology/Compactification/OnePoint}, treats the points of
 $K\cup\{\infty\}$, with $\infty$ as a possible value. There the number is $(c,a;b,d)$, and the file also has the bijection of
-Proposition~\ref{prop:cross-ratio-formulas}(1) and the values after an exchange of two points. Pencils of lines and perspectivities,
-harmonic points, the complete quadrangle, involutions, von Staudt's theorem, and the criterion for four points of a circle were not found
-in Mathlib or in Tau Ceti.
+Proposition~\ref{prop:cross-ratio-formulas}(1) and the values after an exchange of two points. A fourth file,
+\nolinkurl{CrossRatio/Scalar.lean} in the same folder, has a number in $K$ that is $(a,b;c,d)$ for four different points, with the formulas
+and the permutations of this page. The criterion of Theorem~\ref{thm:involutions-of-a-projective-line}(1) is there for $W=K^2$, in the file
+\nolinkurl{KleinFour.lean} of the folder \nolinkurl{TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/ProjGenLinGroup}. Pencils of lines and
+perspectivities, harmonic points, the complete quadrangle, the other statements on involutions, von Staudt's theorem, and the criterion for
+four points of a circle were not found in Mathlib or in Tau Ceti.

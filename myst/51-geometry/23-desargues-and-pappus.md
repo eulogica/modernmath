@@ -197,8 +197,8 @@ $(A',B',C')$ are permuted cyclically. So $BC'$ and $B'C$ meet in $P=[p]$, and $C
 points are collinear.
 :::
 
-If one of the six points is equal to $O$, or if two of the points on one line are equal, then the lines can be equal, and if they are
-different, the statement is trivial. Therefore these positions are excluded.
+If one of the six points is equal to $O$, or if two of the points on one line are equal, then some of the lines can be equal or not defined,
+and where all of them are defined and different, the statement is trivial. Therefore these positions are excluded.
 
 :::{prf:theorem} The theorem of Pappus and the commutative law
 :label: thm-pappus-and-commutativity
@@ -629,22 +629,34 @@ by an example that it does not follow from the axioms of the plane on incidence,
 {cite}`Hilbert1899`). From the theorem he constructed a calculus of segments, in which all rules for fields hold except the commutative law
 of multiplication, and a space that contains the given plane (Sections 24 to 30, pp. 55–70 of {cite}`Hilbert1899`). He also explained that
 the commutative law is the theorem of Pappus, which he called the theorem of Pascal (Section 34, pp. 75–76 of {cite}`Hilbert1899`). This is
-the affine form of {prf:ref}`thm-pappus-and-commutativity`. Moulton described the plane of {prf:ref}`ex-moulton-plane` in 1902, as a
-simpler example than that of Hilbert. There the lines of positive slope are broken at the other axis, with an arbitrary factor different
-from $1$, and he showed that the theorems of Desargues and of Pappus fail (pp. 192–195 of {cite}`Moulton1902`). The form on this page is in
-the lecture notes of Moorhouse (p. 11 of {cite}`Moorhouse2007`). In the book of Cameron this is an exercise, and he reports that Veblen and
-Wedderburn constructed finite projective planes in which the theorem of Desargues fails (pp. 18 and 20 of {cite}`Cameron2015`).
+the affine form of {prf:ref}`thm-pappus-and-commutativity`. Moulton described the plane of {prf:ref}`ex-moulton-plane` in 1902, as a simpler
+example than that of Hilbert. There the lines of positive slope are broken at the other axis, with an arbitrary factor different from $1$,
+and he showed that the theorems of Desargues and of Pappus fail (pp. 192–195 of {cite}`Moulton1902`). The form on this page is in the
+lecture notes of Moorhouse (p. 11 of {cite}`Moorhouse2007`). Cameron describes it with the same factor and sketches why the theorem of
+Desargues fails. He also reports that Veblen and Wedderburn constructed finite projective planes in which this theorem fails (p. 18 of
+{cite}`Cameron2015`).
 
-The coordinates of a Desarguesian plane are constructed in Artin's book from the translations and dilatations of the affine plane. There
-the theorem of Pappus is shown to be equivalent to the commutative law, and it is deduced that finite Desarguesian planes are Pappian.
-Artin remarks that no purely geometric proof of this is known (Chapter II, pp. 51–75 of {cite}`Artin1957`). Hessenberg deduced the theorem
-of Desargues from that of Pappus in 1905. He gave a proof for the affine plane that uses the theorem of Pappus three times, and in which
-one position of the points is excluded by the order of the points on a line. Then he gave a proof for the projective plane. There he shows
-that a composition of two perspectivities between three lines through one point is a perspectivity (Sections 4 to 7, pp. 165–172 of
-{cite}`Hessenberg1905`). The proof of {prf:ref}`thm-hessenberg` was written for this page. It uses the theorem of Pappus three times in the
-general position and treats the remaining positions by duality. Another proof of item (2) of
-{prf:ref}`thm-coordinates-of-projective-planes`, which finds the theorem of Desargues by the group of collineations with a given centre and
-axis, is sketched by Cameron (Theorems 2.2 and 2.3, pp. 21–23 of {cite}`Cameron2015`).
+The coordinates of a Desarguesian plane are constructed in Artin's book from the translations and dilatations of the affine plane. There the
+theorem of Pappus is shown to be equivalent to the commutative law, and it is deduced that finite Desarguesian planes are Pappian. Artin
+remarked in 1957 that no purely geometric proof of this was known (Chapter II, pp. 51–75 of {cite}`Artin1957`). There are later works on
+this question, which were not consulted for this page. According to its review in zbMATH, a paper of Tecklenburg gives a proof for finite
+affine planes that is synthetic except for the last step, where facts on cyclotomic polynomials are used ({cite}`Tecklenburg1987`; Zbl
+0636.51001). According to its summary in zbMATH, a paper of Bamberg and Penttila gives a geometric proof for finite projective spaces
+({cite}`BambergPenttila2015`; Zbl 1316.12001).
+
+Hessenberg deduced the theorem of Desargues from that of Pappus in 1905. He gave a proof for the affine plane that uses the theorem of
+Pappus three times, and in which one position of the points is excluded by the order of the points on a line. Then he gave a proof for the
+projective plane. There he shows that a composition of two perspectivities between three lines through one point is a perspectivity
+(Sections 4 to 7, pp. 165–172 of {cite}`Hessenberg1905`). Pedoe, as quoted by Bruen, writes that Pickert lists eight defective versions of
+the theorem, and that two of these proofs are by Hessenberg himself (p. 3 of {cite}`Bruen2023`). De Vogelaere divides the proof into two
+cases, and leaves the reduction to them as an exercise. In the first case there are, after a permutation of the letters, a vertex of one
+triangle and a vertex of the other one, with different letters, such that neither of them is on the corresponding side of the other
+triangle. He attributes this case to Hessenberg. In the second case all vertices of one triangle are on the sides of the other one. He
+attributes this case and the reduction to a paper of Cronheim of 1953 (p. 179 of {cite}`DeVogelaere2019`), which was not consulted for this
+page ({cite}`Cronheim1953`). Banakh gives a proof for affine spaces that follows the one of Hessenberg and fills in the details (p. 344 of
+{cite}`Banakh2026`). Step 2 of the proof of {prf:ref}`thm-hessenberg` is the argument in the book of Cameron, with three applications of the
+theorem of Pappus, which he gives for the general position (Theorem 2.3, p. 22 of {cite}`Cameron2015`). The special positions in Steps 1 and
+3 to 5 were worked out for this page.
 
 The calculations with vectors for {prf:ref}`thm-desargues`, {prf:ref}`thm-desargues-converse`, and {prf:ref}`thm-pappus` follow the book of
 Gruenberg and Weir (Sections 2.4 and 2.7, pp. 22–26 and 38–41 of {cite}`GruenbergWeir1977`). The theorem of Pappus is also in the textbook
@@ -652,8 +664,8 @@ of Sernesi (Theorem 25.2, pp. 303–304 of {cite}`Sernesi1989`).
 
 % formalisation-note
 
-The theorem of Desargues is in the library Tau Ceti, in the file `TauCeti/LinearAlgebra/Projectivization/Desargues.lean` (by the
-Tau Ceti contributors), for the projective space of every vector space over a skew field. The axioms of projective planes are in the file
-`Mathlib/Combinatorics/Configuration.lean` (by Thomas Browning). The converse of the theorem of Desargues, the theorem of Pappus
-and its relation to the commutative law, projective geometries given by axioms, the Moulton plane, and Hessenberg's theorem were not found
-in Mathlib or in Tau Ceti.
+The theorem of Desargues is in the library Tau Ceti, in the file `TauCeti/LinearAlgebra/Projectivization/Desargues.lean` (by the Tau Ceti
+contributors), for the projective space of every vector space over a skew field. There the common points of the sides are given, and the
+conclusion is that they are collinear. The axioms of projective planes are in the file `Mathlib/Combinatorics/Configuration.lean` (by Thomas
+Browning). The converse of the theorem of Desargues, the theorem of Pappus and its relation to the commutative law, projective geometries
+given by axioms, the Moulton plane, and Hessenberg's theorem were not found in Mathlib or in Tau Ceti.

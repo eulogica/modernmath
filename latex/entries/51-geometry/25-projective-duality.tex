@@ -113,8 +113,9 @@ $\mathbb{P}(V)$ is then the hyperplane $p^0$ of $\mathbb{P}(V^*)$.
 
 \begin{proposition}[Pencils of hyperplanes]\label{prop:pencils-of-hyperplanes}
 \uses{def:dual-projective-space, def:cross-ratio}
-\earliest{\cite[Propositions~6.5.2 to~6.5.4, pp.~130--131]{BergerM1987}}
-\otherhypotheses{\cite[Theorem~14, p.~162]{VeblenYoung1910} (for lines of a plane and for planes of a space)}
+\earliest{\cite[Propositions~6.5.2 to~6.5.4, pp.~131--132]{BergerM1987}}
+\otherhypotheses{\cite[Section~56, pp.~159--161]{VeblenYoung1910} (for the one-dimensional forms, among them the pencils of lines and of
+  planes)}
 Let $n\geq1$, and let $B$ be a projective subspace of $\mathbb{P}(V)$ of dimension $n-2$. The set of the hyperplanes that contain $B$ is
 called the \emph{pencil} of hyperplanes with the \emph{base} $B$. By Theorem~\ref{thm:projective-duality} it corresponds to the line $B^0$
 of $\mathbb{P}(V^*)$, and every line of $\mathbb{P}(V^*)$ comes from exactly one pencil in this way. So four hyperplanes of a pencil of
@@ -301,10 +302,11 @@ p^\kappa$ are called \emph{conjugate}. A \emph{null polarity} is a correlation f
 \begin{theorem}[Correlations and bilinear forms]\label{thm:correlations-and-bilinear-forms}
 \uses{def:correlation, def:bilinear-form, def:nondegenerate-bilinear-form}
 \earliest{\cite[Sections~4 and~6, pp.~251--254]{Brauer1936} (for bijections of points and hyperplanes that preserve incidence, where
-  semilinear maps occur)}
-\origin{\cite[Section~5.5, p.~110]{GruenbergWeir1977}; \cite[Theorem~7.1, pp.~53--54]{Taylor1992} (over skew fields, for $n\geq2$)}
-\otherhypotheses{\cite[Section~14, pp.~834--836, and Appendix, pp.~837--843]{BirkhoffNeumann1936} (over skew fields and for $n\geq3$, for
-  polarities without absolute points, where Hermitian forms occur)}
+  semilinear maps occur, for $n\geq2$)}
+\origin{\cite[Section~5.5, p.~110]{GruenbergWeir1977}}
+\otherhypotheses{\cite[Theorem~7.1, pp.~53--54]{Taylor1992} (over skew fields, for $n\geq2$); \cite[Section~14, pp.~834--836, and Appendix,
+  pp.~837--843]{BirkhoffNeumann1936} (over skew fields and for $n\geq3$, for polarities without absolute points, where Hermitian forms
+  occur)}
 Let $n\geq1$. For a nondegenerate bilinear form $B$ on $V$ let $\kappa_B=\mathbb{P}(f)$, where $f(v)$ is the linear form $x\mapsto B(x,v)$.
 \begin{enumerate}
 \item The map $\kappa_B$ is a correlation, and $[v]^{\kappa_B}=\{[x]\in\mathbb{P}(V):B(x,v)=0\}$. Every correlation is equal to $\kappa_B$
@@ -318,11 +320,11 @@ Let $n\geq1$. For a nondegenerate bilinear form $B$ on $V$ let $\kappa_B=\mathbb
 
 \begin{proof}
 \uses{thm:nondegenerate-bilinear-forms, prop:projective-maps, thm:projective-duality, thm:projective-subspaces-and-linear-subspaces,
-  thm:classification-of-reflexive-forms, thm:bilinear-orthogonal-complement} (1) The maps $f\colon V\to V^*$ that are linear correspond to
-  the bilinear forms by $B(x,v)=f(v)(x)$. The map $f$ is injective if and only if $v=0$ is the only vector with $B(x,v)=0$ for all $x\in
-  V$. By Theorem~\ref{thm:nondegenerate-bilinear-forms} this means that $B$ is nondegenerate. Since $\dim V=\dim V^*$, injective linear
-  maps $V\to V^*$ are bijective. So the correlations are the maps $\kappa_B$. The rest of (1) follows from the definition of $[v]^\kappa$
-  and from Proposition~\ref{prop:projective-maps}(3).
+  thm:finite-codimension-duality, thm:classification-of-reflexive-forms, thm:bilinear-orthogonal-complement}
+(1) The maps $f\colon V\to V^*$ that are linear correspond to the bilinear forms by $B(x,v)=f(v)(x)$. The map $f$ is injective if and only
+if $v=0$ is the only vector with $B(x,v)=0$ for all $x\in V$. By Theorem~\ref{thm:nondegenerate-bilinear-forms} this means that $B$ is
+nondegenerate. Since $\dim V=\dim V^*$, injective linear maps $V\to V^*$ are bijective. So the correlations are the maps $\kappa_B$. The
+rest of (1) follows from the definition of $[v]^\kappa$ and from Proposition~\ref{prop:projective-maps}(3).
 
 (2) Let $\kappa=\mathbb{P}(f)$. By Theorem~\ref{thm:projective-subspaces-and-linear-subspaces} the map
 $\mathbb{P}(U)\mapsto\mathbb{P}(f(U))$ is an isomorphism of ordered sets from $\mathcal{S}(V)$ to $\mathcal{S}(V^*)$, and it preserves
@@ -366,7 +368,7 @@ $\mathbb{P}(V)$.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:involutions-of-a-projective-line, thm:nondegenerate-bilinear-forms, prop:projective-maps}
+\uses{thm:involutions-of-a-projective-line, thm:nondegenerate-bilinear-forms, prop:projective-maps, prop:pencils-of-hyperplanes}
 (1) Let $f\colon W\to W^*$ be the linear map for which $f(v)$ is the map $x\mapsto B(x,v)$, and let $j\colon W\to W^*$ be a bijective
 linear map for which $j(w)(w)=0$ for all $w\in W$, as in the proof of Proposition~\ref{prop:pencils-of-hyperplanes}. Both maps are
 bijective. For $v\neq0$ the kernel of $f(v)$ has the dimension $1$. Let $w=j^{-1}(f(v))$. Then $w\neq0$ and $f(v)(w)=j(w)(w)=0$. So $[w]$
@@ -505,20 +507,22 @@ Veblen and Young prove the principle of duality for a space of dimension $3$ fro
 axioms follow from the axioms, and so the dual of every theorem can be derived in the same way. From this they obtain the principle for the
 plane, where points and lines are exchanged \cite[Section~11, pp.~26--29]{VeblenYoung1910}. In the books of Sernesi and of Gruenberg and
 Weir the principle is a consequence of the theorem on annihilators of subspaces, as on this page \cite[Section~26,
-pp.~315--319]{Sernesi1989} \cite[Theorems~6 and~7, pp.~81 and~84]{GruenbergWeir1977}. The second of these books also notes that the dual of
-the theorem of Desargues in the plane is its converse \cite[Section~4.7, p.~86]{GruenbergWeir1977}. Berger treats the cross-ratio of four
-hyperplanes of a pencil \cite[Section~6.5, pp.~130--132]{BergerM1987}.
+pp.~315--319]{Sernesi1989} \cite[Theorems~6 and~7, pp.~81 and~84]{GruenbergWeir1977}. The second of these books also gives as an exercise
+that the dual of the theorem of Desargues in the plane is its converse \cite[Section~4.7, Exercise~1, p.~86]{GruenbergWeir1977}. Berger
+treats the cross-ratio of four hyperplanes of a pencil \cite[Section~6.5, pp.~130--132]{BergerM1987}.
 
-Von Staudt considered the polarities of a plane in his book of 1847. He defined conjugate points, and the triangles of which every vertex
-is the pole of the opposite side \cite[Nos.~235 to~239, pp.~132--134]{Staudt1847}. Veblen and Young define a correlation of a plane by
-means of projectivities, describe it by a matrix, and show that a correlation that exchanges the vertices of a triangle with the opposite
-sides is a polarity \cite[Sections~93 and~94, pp.~262--266]{VeblenYoung1910}. In real space Möbius described in 1833 a duality in which
-every point lies in the plane that belongs to it. He found the form of its equation, and he studied the lines that belong to themselves
+Von Staudt considered the polarities of a plane in his book of 1847. He defined conjugate points, and the triangles of which every vertex is
+the pole of the opposite side \cite[Nos.~235 to~239, pp.~132--134]{Staudt1847}. Veblen and Young define a correlation of a plane by means of
+projectivities, describe it by a matrix, and show that a correlation that exchanges the vertices of a triangle with the opposite sides is a
+polarity \cite[Sections~93 and~94, pp.~262--266]{VeblenYoung1910}. In real space Möbius described in 1833 a duality in which every point
+lies in the plane that belongs to it. He found the form of its equation, and he studied the lines that belong to themselves
 \cite[Sections~4, 5, and~16 to~18, pp.~320--322 and~334--336]{Moebius1833}. In a space of dimension $3$ Veblen and Young obtain the null
-systems from sets of lines, the linear complexes, and prove that every bijection between the points and the planes in which every point
-lies in its plane, and which preserves incidence, is a null system \cite[Section~108, pp.~324--325]{VeblenYoung1910}.
+systems from sets of lines, the linear complexes, and they state as a corollary that a bijection between the points and the planes in which
+every point lies in its plane is a null system \cite[Section~108, pp.~324--325]{VeblenYoung1910}.
 
-Brauer proved this for projective spaces of arbitrary dimension over every field \cite[Section~5, p.~252]{Brauer1936}. He allowed
+Brauer refers to their book for a proof of this statement with a second condition, that for every point $p$ the planes of the points in the
+plane of $p$ contain $p$. He remarks that the first condition alone is not sufficient \cite[p.~248]{Brauer1936}. With both conditions he
+proved the statement for projective spaces of arbitrary dimension over every field \cite[Section~5, p.~252]{Brauer1936}. He allowed
 correlations that are given by a linear map together with an automorphism of the field, and he showed that the ones of period $2$ belong to
 symmetric, to alternating, and to Hermitian forms \cite[Section~6, pp.~253--254]{Brauer1936}. In a paper of the same year Birkhoff and von
 Neumann considered the bijections of period $2$ that reverse the inclusions of the subspaces and for which no point lies in its polar. In a
@@ -529,12 +533,14 @@ in the book of Gruenberg and Weir \cite[Section~5.5, p.~110]{GruenbergWeir1977}.
 
 % formalisation-note
 
-Mathlib contains the bijection $U\mapsto U^0$ from the subspaces of a finite-dimensional vector space to the subspaces of its dual space,
-in the file \nolinkurl{Mathlib/LinearAlgebra/Dual/Lemmas.lean} (by Johan Commelin, Fabian Glöckle, and Kyle Miller). The library Tau Ceti
-has hyperplanes of $K^n$ as points of a projective space, with the action of the invertible matrices, in the file
-\nolinkurl{TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean} (by the Tau Ceti contributors). Two files contain statements on the
-forms behind the polarities. Mathlib has the orthogonal bases of symmetric forms in the file \nolinkurl{Basic.lean} of its folder
-\nolinkurl{Mathlib/LinearAlgebra/QuadraticForm} (by Anne Baanen, Kexing Ying, and Eric Wieser). Tau Ceti has the symplectic bases of
-alternating forms in the file \nolinkurl{SymplecticBasis.lean} of its folder \nolinkurl{TauCeti/LinearAlgebra/BilinearForm}. Pencils of
-hyperplanes, the principle of duality, correlations, polarities, self-polar simplices, and null polarities of projective spaces were not
-found in Mathlib or in Tau Ceti.
+Mathlib contains the bijection $U\mapsto U^0$ from the subspaces of a finite-dimensional vector space to the subspaces of its dual space, in
+the file \nolinkurl{Mathlib/LinearAlgebra/Dual/Lemmas.lean} (by Johan Commelin, Fabian Glöckle, and Kyle Miller). The library Tau Ceti has
+hyperplanes of $K^n$ as points of a projective space, with the action of the invertible matrices, in the file
+\nolinkurl{TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean} (by the Tau Ceti contributors). Other files contain statements on the
+forms behind correlations and polarities. Mathlib has the isomorphism to the dual space that belongs to a nondegenerate bilinear form, and
+the orthogonal subspaces, in the files \nolinkurl{Properties.lean} and \nolinkurl{Orthogonal.lean} of its folder
+\nolinkurl{Mathlib/LinearAlgebra/BilinearForm} (by Andreas Swerdlow and Kexing Ying). It has the orthogonal bases of symmetric forms in the
+file \nolinkurl{Basic.lean} of its folder \nolinkurl{Mathlib/LinearAlgebra/QuadraticForm} (by Anne Baanen, Kexing Ying, and Eric Wieser).
+Tau Ceti has the symplectic bases of alternating forms in the file \nolinkurl{SymplecticBasis.lean} of its folder
+\nolinkurl{TauCeti/LinearAlgebra/BilinearForm}. Pencils of hyperplanes, the principle of duality, correlations, polarities, self-polar
+simplices, and null polarities of projective spaces were not found in Mathlib or in Tau Ceti.

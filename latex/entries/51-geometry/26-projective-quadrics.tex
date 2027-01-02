@@ -62,7 +62,7 @@ $\varphi=0$.
 
 \begin{definition}[Quadrics]\label{def:projective-quadric}
 \uses{def:quadratic-form, def:quadratic-radical, def:projective-space, def:projective-subspace}
-\origin{\cite[Section~5.6, pp.~111--112]{GruenbergWeir1977}; \cite[Lecture~22, pp.~282--283]{Harris1992}}
+\origin{\cite[Lecture~22, pp.~282--283]{Harris1992} (as the set of the zeros of a quadratic form, over algebraically closed fields)}
 \othermeaning{\cite[Section~5.6, p.~111]{GruenbergWeir1977} (the set of the points)}
 Let $K$ be a field of characteristic different from $2$, and let $V$ be a vector space of dimension $n+1\geq2$ over $K$. A \emph{quadric} in
 $\mathbb{P}(V)$ is a set $[Q]=\{cQ:c\in K^\times\}$, where $Q\neq0$ is a quadratic form on $V$. Its \emph{points} are the elements of
@@ -488,7 +488,8 @@ The vectors $e_j+e_{p+j}$ with $0\leq j<q$ span a subspace of dimension $q$ on w
 \uses{def:projective-quadric, prop:quadrics-and-lines}
 \othername{\cite[Section~103, p.~299]{VeblenYoung1910}: \emph{conjugate reguli}; \cite[Section~4.1, p.~42]{Cameron2015}: \emph{opposite
   reguli}; \cite[Lecture~22, p.~285]{Harris1992}: \emph{rulings}}
-\earliest{\cite[Theorem~3, p.~299]{VeblenYoung1910}}
+\earliest{\cite[Theorem~3, p.~299]{VeblenYoung1910} (the two families of lines in item (3), for the surface that is formed by the lines of a
+  regulus)}
 \origin{\cite[Chapter~8, Section~6, Proposition~10, p.~443]{CoxLittleOShea2015} (item (2))}
 \otherhypotheses{\cite[Lecture~22, p.~285]{Harris1992} (over algebraically closed fields)}
 Let $K$ be a field of characteristic different from $2$. Let $M_2(K)$ be the space of the matrices with two rows and two columns. It has the
@@ -510,7 +511,7 @@ dimension $4$, and $\det$ is a nondegenerate quadratic form on it.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:bilinear-orthogonal-complement, thm:linear-subspaces-of-quadrics, thm:projective-dimension-formula} In the coordinates
+\uses{thm:bilinear-orthogonal-complement, thm:linear-subspaces-of-quadrics, thm:polar-hyperplanes} In the coordinates
 $X=\begin{pmatrix}x_0&x_1\\x_2&x_3\end{pmatrix}$ we have $\det X=x_0x_3-x_1x_2$. The bilinear form of $\det$ is
 \[
 B(X,Y)=\tfrac12(x_0y_3+x_3y_0-x_1y_2-x_2y_1),
@@ -747,7 +748,6 @@ $x_1^2=0$, $x_1^2=1$, $-x_1^2=1$, $x_1^2=x_2$, $x_1^2+x_2^2=0$, $x_1^2-x_2^2=0$,
 
 \begin{theorem}[Euclidean classification of quadrics]\label{thm:euclidean-classification-of-quadrics}
 \uses{def:affine-quadric, thm:affine-classification-of-quadrics, def:euclidean-space, prop:cartesian-coordinates}
-\othername{\cite[Section~6.3, Theorem~1, p.~137]{GruenbergWeir1977}: \emph{principal axes theorem} (for the part on quadratic forms)}
 \earliest{\cite[Section~6.3, Theorem~2, pp.~138--139]{GruenbergWeir1977} (the equations)}
 \otherhypotheses{\cite[Theorem~31.3, pp.~365--366]{Sernesi1989} (for conics)}
 Let $[F]$ be an affine quadric in a Euclidean affine space $E$ of dimension $n\geq1$, and let $s$ be the rank of $F_\infty$.
@@ -771,7 +771,8 @@ Let $[F]$ be an affine quadric in a Euclidean affine space $E$ of dimension $n\g
 \end{theorem}
 
 \begin{proof}
-\uses{thm:finite-dimensional-spectral-theorem, thm:nondegenerate-bilinear-forms, thm:isometric-maps-affine, prop:finite-orthonormal-bases} Let $V_0$ be the space of vectors of
+\uses{thm:finite-dimensional-spectral-theorem, thm:nondegenerate-bilinear-forms, thm:isometric-maps-affine, prop:finite-orthonormal-bases}
+Let $V_0$ be the space of vectors of
 $E$, with the inner product $\langle\cdot,\cdot\rangle$.
 
 (1) Let $B_\infty$ be the bilinear form of $F_\infty$. By Theorem~\ref{thm:nondegenerate-bilinear-forms}, applied to the inner product,
@@ -862,15 +863,15 @@ In later books a quadric is given by a quadratic form. Gruenberg and Weir define
 characteristic different from $2$, and observe that the form is not always determined by the points, since a quadric can be empty. They
 state that the polarity is determined if there is a point outside the vertex \cite[Section~5.6, pp.~111--113]{GruenbergWeir1977}. They
 obtain the equations of the affine quadrics from orthogonal bases of the hyperplane at infinity, and those of the Euclidean quadrics from
-the theorem on principal axes \cite[Section~5.7, pp.~115--119]{GruenbergWeir1977} \cite[Section~6.3, pp.~137--139]{GruenbergWeir1977}.
-Sernesi, whose fields are subfields of $\mathbb{C}$, proves the classification for conics over algebraically closed fields and over the
-real numbers, in the projective, the affine, and the Euclidean plane, and states it for quadrics of a projective space \cite[Sections~30
-and~31, pp.~355--366]{Sernesi1989}. Cox, Little, and O'Shea prove the diagonal form over every field of characteristic different from $2$
-and the classification by the rank over algebraically closed fields. They also show that the image of the map $\sigma$ of
-Theorem~\ref{thm:rulings-of-a-quadric-surface} is a quadric \cite[Chapter~8, Section~6, pp.~439--443]{CoxLittleOShea2015}. The bound for
-the number of common points of a line and a plane curve is in the book of Reid \cite[1.8 and~1.9]{Reid1988}. In the book of Shafarevich the
-decomposition of a degenerate quadric into lines through its vertex is an example for singular points \cite[Chapter~2, Section~1.4,
-p.~94]{Shafarevich2013}.
+the simultaneous diagonalisation of two symmetric bilinear forms, one of them positive definite \cite[Section~5.7,
+pp.~115--119]{GruenbergWeir1977} \cite[Section~6.3, pp.~137--139]{GruenbergWeir1977}. Sernesi, whose fields are subfields of $\mathbb{C}$,
+proves the classification for conics over algebraically closed fields and over the real numbers, in the projective, the affine, and the
+Euclidean plane, and states it for quadrics of a projective space \cite[Sections~30 and~31, pp.~355--366]{Sernesi1989}. Cox, Little, and
+O'Shea prove the diagonal form over every field of characteristic different from $2$ and the classification by the rank over algebraically
+closed fields. They also show that the image of the map $\sigma$ of Theorem~\ref{thm:rulings-of-a-quadric-surface} is a quadric
+\cite[Chapter~8, Section~6, pp.~439--443]{CoxLittleOShea2015}. The bound for the number of common points of a line and a plane curve is in
+the book of Reid \cite[1.8 and~1.9]{Reid1988}. In the book of Shafarevich the decomposition of a degenerate quadric into lines through its
+vertex is an example for singular points \cite[Chapter~2, Section~1.4, p.~94]{Shafarevich2013}.
 
 Artin shows that all maximal isotropic subspaces have the same dimension, by means of an extension theorem for isometries
 \cite[Theorems~3.9 and~3.10, pp.~121--122]{Artin1957}. The proof on this page uses only dimensions. Harris describes the set of all
@@ -881,12 +882,14 @@ pp.~140--141]{Taylor1992}.
 
 % formalisation-note
 
-Four files of Mathlib belong to this page. They are in the folder \nolinkurl{Mathlib/LinearAlgebra/QuadraticForm}. The file
+Five files of Mathlib belong to this page. Four of them are in the folder \nolinkurl{Mathlib/LinearAlgebra/QuadraticForm}. The file
 \nolinkurl{IsometryEquiv.lean} (by Kexing Ying and Eric Wieser) has the diagonal form of a quadratic form. The files
 \nolinkurl{AlgClosed.lean} and \nolinkurl{Real.lean} (by Anne Baanen, Kexing Ying, and Eric Wieser) have the classification over
-algebraically closed fields and over the real numbers. The file \nolinkurl{Signature.lean} (by David Loeffler) has the signature. The
-library Tau Ceti has the condition for a zero of a diagonal form in two variables, in the file
-\nolinkurl{TauCeti/LinearAlgebra/QuadraticForm/Binary.lean} (by the Tau Ceti contributors). The dimensions of the subspaces on which a
-quadratic form is zero are in \nolinkurl{TotallyIsotropic.lean} and \nolinkurl{Witt/TotallyIsotropic.lean} in the same folder of Tau Ceti.
-Quadrics of projective and affine spaces, polar hyperplanes, the lines of a quadric surface, and dual quadrics were not found in Mathlib or
-in Tau Ceti.
+algebraically closed fields and over the real numbers. The file \nolinkurl{Signature.lean} (by David Loeffler) has the signature. The fifth
+file, \nolinkurl{Mathlib/Geometry/Euclidean/Sphere/PolePolar.lean} (by Joseph Myers), has the poles and polars for spheres of a Euclidean
+space. The library Tau Ceti has the condition for a zero of a diagonal form in two variables, in the file
+\nolinkurl{TauCeti/LinearAlgebra/QuadraticForm/Binary.lean} (by the Tau Ceti contributors). The files \nolinkurl{TotallyIsotropic.lean} and
+\nolinkurl{Witt/TotallyIsotropic.lean} in the same folder of Tau Ceti have the dimensions of the subspaces on which a quadratic form is
+zero. The form on the dual space that belongs to a nondegenerate bilinear form is in
+\nolinkurl{TauCeti/LinearAlgebra/BilinearForm/Dual/Form.lean}. Quadrics of projective and affine spaces, the polar hyperplanes of other
+quadrics than spheres, the lines of a quadric surface, and dual quadrics were not found in Mathlib or in Tau Ceti.
