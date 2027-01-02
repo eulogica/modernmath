@@ -11270,6 +11270,14 @@
    "start": 92,
    "kind": "theorem"
   },
+  "Graph.isCutVertex_iff_componentCount_lt_componentCount_deleteVerts": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/CutVertex.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.CutVertex",
+   "line": 168,
+   "end": 187,
+   "start": 166,
+   "kind": "theorem"
+  },
   "Graph.isMatching_iff_isIndepSet_lineGraph": {
    "file": "TauCeti/Combinatorics/Graph/Matching/Coloring.lean",
    "module": "TauCeti.Combinatorics.Graph.Matching.Coloring",
@@ -27762,6 +27770,14 @@
    "start": 313,
    "kind": "theorem"
   },
+  "SimpleGraph.IsComparabilityGraph.isPerfect_compl": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Perfect/Comparability.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Perfect.Comparability",
+   "line": 225,
+   "end": 228,
+   "start": 224,
+   "kind": "theorem"
+  },
   "SimpleGraph.IsCutVertex": {
    "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/CutVertex.lean",
    "module": "TauCeti.Combinatorics.SimpleGraph.Connectivity.CutVertex",
@@ -27802,12 +27818,44 @@
    "start": 72,
    "kind": "theorem"
   },
+  "SimpleGraph.IsPerfect.chromaticNumber_eq_cliqueNum": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Perfect/Basic.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Perfect.Basic",
+   "line": 106,
+   "end": 109,
+   "start": 105,
+   "kind": "theorem"
+  },
   "SimpleGraph.IsRegularOfDegree.lineGraph": {
    "file": "TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean",
    "module": "TauCeti.Combinatorics.SimpleGraph.LineGraph.Spectrum",
    "line": 131,
    "end": 165,
    "start": 129,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsRegularOfDegree.two_mul_card_edgeFinset": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Degree.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Degree",
+   "line": 108,
+   "end": 112,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsSRGWith.adjEigenMultiplicity_spec": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/StronglyRegular/Multiplicity.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity",
+   "line": 98,
+   "end": 115,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsSRGWith.spectrum_adjMatrix": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/StronglyRegular/Spectrum.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Spectrum",
+   "line": 276,
+   "end": 308,
+   "start": 271,
    "kind": "theorem"
   },
   "SimpleGraph.IsSeparator": {
@@ -28074,6 +28122,14 @@
    "start": 245,
    "kind": "theorem"
   },
+  "SimpleGraph.exists_ne_zero_signlessLapMatrix_mulVec_eq_zero_iff": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/LapMatrix/Signless.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.LapMatrix.Signless",
+   "line": 332,
+   "end": 337,
+   "start": 329,
+   "kind": "theorem"
+  },
   "SimpleGraph.exists_path_chromaticNumber_le": {
    "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Orientation.lean",
    "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.Orientation",
@@ -28128,6 +28184,14 @@
    "line": 336,
    "end": 342,
    "start": 335,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isComparabilityGraph_fromRel": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Perfect/Comparability.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Perfect.Comparability",
+   "line": 83,
+   "end": 85,
+   "start": 81,
    "kind": "theorem"
   },
   "SimpleGraph.isCutVertex_iff_exists_forall_walk_mem_support": {
@@ -32386,6 +32450,22 @@
    "end": 256,
    "start": 245,
    "kind": "def"
+  },
+  "TauCeti.ChvatalCondition": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Chvatal",
+   "line": 41,
+   "end": 44,
+   "start": 38,
+   "kind": "def"
+  },
+  "TauCeti.ChvatalCondition.mono": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Chvatal",
+   "line": 62,
+   "end": 71,
+   "start": 61,
+   "kind": "theorem"
   },
   "TauCeti.CircleSobolev.summable_norm_coeff": {
    "file": "TauCeti/Analysis/Sobolev/Circle/Basic.lean",
@@ -59508,6 +59588,14 @@
    "start": 272,
    "kind": "theorem"
   },
+  "TauCeti.chvatalGraph_degree": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Extremal.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Extremal",
+   "line": 87,
+   "end": 110,
+   "start": 85,
+   "kind": "theorem"
+  },
   "TauCeti.circleAverage_planarNewtonianKernel_sub_of_abs_le_norm_sub": {
    "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean",
    "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.BallPotential",
@@ -66376,6 +66464,14 @@
    "start": 236,
    "kind": "theorem"
   },
+  "TauCeti.hypergraphRamseyNumber_two_uniformity": {
+   "file": "TauCeti/Combinatorics/Ramsey/Uniformity/Two.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Uniformity.Two",
+   "line": 65,
+   "end": 67,
+   "start": 62,
+   "kind": "theorem"
+  },
   "TauCeti.iSupIndep_iInf_eigenspace": {
    "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean",
    "module": "TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic",
@@ -69058,6 +69154,14 @@
    "end": 313,
    "start": 308,
    "kind": "def"
+  },
+  "TauCeti.johnsonGraph_two_isSRGWith": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/StronglyRegular/Triangular.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Triangular",
+   "line": 125,
+   "end": 141,
+   "start": 122,
+   "kind": "theorem"
   },
   "TauCeti.joined_skeletonLT_iff": {
    "file": "TauCeti/Topology/CWComplex/Classical/Skeleton/Compression.lean",
@@ -73740,6 +73844,14 @@
    "line": 153,
    "end": 158,
    "start": 151,
+   "kind": "theorem"
+  },
+  "TauCeti.ramseyNumber_of_unique": {
+   "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+   "module": "TauCeti.Combinatorics.Ramsey.Basic",
+   "line": 281,
+   "end": 293,
+   "start": 279,
    "kind": "theorem"
   },
   "TauCeti.ramseyNumber_subtype_ne_of_eq_two": {

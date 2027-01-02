@@ -221868,7 +221868,8 @@
   "line": 432,
   "labels": [
    "cor:mantel",
-   "cor:turan-bound"
+   "cor:turan-bound",
+   "prop:chromatic-number-edges"
   ],
   "sha256": null,
   "group": 2,
@@ -221895,6 +221896,19 @@
   "line": 161,
   "labels": [
    "def:graph-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Colorable.cliqueFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 552,
+  "labels": [
+   "prop:chromatic-number-edges"
   ],
   "sha256": null,
   "group": 2,
@@ -222078,7 +222092,8 @@
   "kind": "lemma",
   "line": 468,
   "labels": [
-   "cor:connected-number-of-edges"
+   "cor:connected-number-of-edges",
+   "prop:harary-graphs"
   ],
   "sha256": null,
   "group": 2,
@@ -222605,6 +222620,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.IsContained.isIndContained_lineGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/LineGraph.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:induced-subgraphs-line-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.IsContained.of_extremalNumber_lt_card_edgeFinset",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
@@ -223080,6 +223108,19 @@
   "line": 192,
   "labels": [
    "prop:graph-distance-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Iso.lineGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/LineGraph.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "thm:line-graph-isomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -225470,19 +225511,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "SimpleGraph.isHamiltonian_cycleGraph",
-  "source": "mathlib",
-  "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
-  "kind": "theorem",
-  "line": 408,
-  "labels": [
-   "ex:hamiltonian-graphs"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "SimpleGraph.isHamiltonian_top",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
@@ -225541,7 +225569,8 @@
   "kind": "lemma",
   "line": 479,
   "labels": [
-   "cor:tree-number-of-edges"
+   "cor:tree-number-of-edges",
+   "prop:harary-graphs"
   ],
   "sha256": null,
   "group": 2,
@@ -225855,6 +225884,7 @@
   "line": 420,
   "labels": [
    "cor:turan-bound",
+   "prop:chromatic-number-edges",
    "prop:turan-number"
   ],
   "sha256": null,
@@ -309337,6 +309367,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Graph.isCutVertex_iff_componentCount_lt_componentCount_deleteVerts",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/CutVertex.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:cut-vertex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Graph.isMatching_iff_isIndepSet_lineGraph",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/Graph/Matching/Coloring.lean",
@@ -336331,6 +336374,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SimpleGraph.IsComparabilityGraph.isPerfect_compl",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Perfect/Comparability.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:interval-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SimpleGraph.IsCutVertex",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/SimpleGraph/Connectivity/CutVertex.lean",
@@ -336396,6 +336452,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SimpleGraph.IsPerfect.chromaticNumber_eq_cliqueNum",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Perfect/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:interval-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SimpleGraph.IsRegularOfDegree.lineGraph",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean",
@@ -336403,6 +336472,45 @@
   "line": 131,
   "labels": [
    "thm:regular-line-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsRegularOfDegree.two_mul_card_edgeFinset",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Degree.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:regular-line-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsSRGWith.adjEigenMultiplicity_spec",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/StronglyRegular/Multiplicity.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "ex:triangular-graph-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsSRGWith.spectrum_adjMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/StronglyRegular/Spectrum.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "ex:triangular-graph-spectrum"
   ],
   "sha256": null,
   "group": 2,
@@ -336636,7 +336744,8 @@
   "kind": "theorem",
   "line": 48,
   "labels": [
-   "prop:chromatic-number-bounds"
+   "prop:chromatic-number-bounds",
+   "prop:edge-colourings-line-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -336838,6 +336947,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SimpleGraph.exists_ne_zero_signlessLapMatrix_mulVec_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/LapMatrix/Signless.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:line-graph-incidence-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SimpleGraph.exists_path_chromaticNumber_le",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/Orientation.lean",
@@ -336923,6 +337045,19 @@
   "line": 336,
   "labels": [
    "thm:bipartite-odd-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isComparabilityGraph_fromRel",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Perfect/Comparability.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:interval-graphs"
   ],
   "sha256": null,
   "group": 2,
@@ -343874,6 +344009,32 @@
   "line": 252,
   "labels": [
    "thm:universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ChvatalCondition",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "thm:chvatal-degree-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ChvatalCondition.mono",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Chvatal.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:chvatal-degree-condition"
   ],
   "sha256": null,
   "group": 2,
@@ -388203,6 +388364,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.chvatalGraph_degree",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Extremal.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:ore-dirac"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.circleAverage_planarNewtonianKernel_sub_of_abs_le_norm_sub",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean",
@@ -399442,6 +399616,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hypergraphRamseyNumber_two_uniformity",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Uniformity/Two.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "def:ramsey-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.iSupIndep_iInf_eigenspace",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean",
@@ -399528,6 +399715,7 @@
   "kind": "theorem",
   "line": 119,
   "labels": [
+   "prop:petersen-graph",
    "thm:erdos-ko-rado"
   ],
   "sha256": null,
@@ -403826,6 +404014,19 @@
   "line": 310,
   "labels": [
    "prop:jacobi-matrix-orthogonal-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.johnsonGraph_two_isSRGWith",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/StronglyRegular/Triangular.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "ex:triangular-graph-spectrum"
   ],
   "sha256": null,
   "group": 2,
@@ -409175,7 +409376,8 @@
   "kind": "theorem",
   "line": 131,
   "labels": [
-   "thm:chvatal-degree-condition"
+   "thm:chvatal-degree-condition",
+   "thm:ore-dirac"
   ],
   "sha256": null,
   "group": 2,
@@ -410524,6 +410726,7 @@
   "kind": "theorem",
   "line": 133,
   "labels": [
+   "ex:triangular-graph-spectrum",
    "prop:petersen-graph"
   ],
   "sha256": null,
@@ -411514,13 +411717,27 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ramseyNumber_of_unique",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "thm:ramsey-number-three-colours"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ramseyNumber_subtype_ne_of_eq_two",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/Ramsey/Basic.lean",
   "kind": "theorem",
   "line": 355,
   "labels": [
-   "prop:ramsey-number-elementary"
+   "prop:ramsey-number-elementary",
+   "thm:ramsey-number-three-colours"
   ],
   "sha256": null,
   "group": 2,

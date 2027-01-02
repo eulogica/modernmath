@@ -136722,6 +136722,14 @@
    "start": 160,
    "kind": "def"
   },
+  "SimpleGraph.Colorable.cliqueFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex",
+   "line": 552,
+   "end": 557,
+   "start": 552,
+   "kind": "theorem"
+  },
   "SimpleGraph.Colorable.mono": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex",
@@ -137154,6 +137162,14 @@
    "start": 147,
    "kind": "theorem"
   },
+  "SimpleGraph.IsContained.isIndContained_lineGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/LineGraph.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.LineGraph",
+   "line": 63,
+   "end": 64,
+   "start": 63,
+   "kind": "theorem"
+  },
   "SimpleGraph.IsContained.of_extremalNumber_lt_card_edgeFinset": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
@@ -137455,6 +137471,14 @@
    "end": 194,
    "start": 191,
    "kind": "theorem"
+  },
+  "SimpleGraph.Iso.lineGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/LineGraph.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.LineGraph",
+   "line": 74,
+   "end": 79,
+   "start": 73,
+   "kind": "def"
   },
   "SimpleGraph.Iso.maxDegree_eq": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
@@ -138928,14 +138952,6 @@
    "line": 83,
    "end": 93,
    "start": 83,
-   "kind": "theorem"
-  },
-  "SimpleGraph.isHamiltonian_cycleGraph": {
-   "file": "Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean",
-   "module": "Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
-   "line": 408,
-   "end": 409,
-   "start": 408,
    "kind": "theorem"
   },
   "SimpleGraph.isHamiltonian_top": {

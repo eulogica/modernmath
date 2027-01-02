@@ -3814,15 +3814,19 @@ def:cut-vertex:
 
 prop:cut-vertex:
   - decl: [SimpleGraph.isCutVertex_iff_exists_forall_walk_mem_support,
+      Graph.isCutVertex_iff_componentCount_lt_componentCount_deleteVerts,
       SimpleGraph.connected_iff_exists_pair_connected_induce_compl_singleton]
     source: tauceti
     match: partial
     note: >-
       The first declaration is the equivalence of the first and the third condition in (1): v is a cut vertex if
       and only if there are u and w, different from v and joined in the graph, such that every walk from u to w
-      contains v. By the second one a graph with at least three vertices is connected if and only if it has two
-      different vertices u and v such that G − u and G − v are connected; this is (2), except for graphs with two
-      vertices. The condition on G − v in (1) is not stated, and (3) was not found.
+      contains v. The second one is for graphs that can have loops and multiple edges, and the cut vertices of a
+      simple graph are defined through them. If G − v has finitely many components, v is a cut vertex if and only
+      if G − v has more components than G. For a connected graph this is the second condition in (1). By the third
+      one a graph with at least three vertices is connected if and only if it has two different vertices u and v
+      such that G − u and G − v are connected; this is (2), except for graphs with two vertices. Part (3) was not
+      found.
     checked: 2027-01-02
 
 prop:blocks:
@@ -3935,6 +3939,14 @@ thm:two-connected-graphs:
       construction in (4) is called an open ear decomposition.
     checked: 2027-01-02
 
+prop:harary-graphs:
+  - decl: [SimpleGraph.Connected.card_vert_le_card_edgeSet_add_one, SimpleGraph.isTree_iff_connected_and_card]
+    match: partial
+    note: >-
+      Only the last assertion: a connected graph with n vertices has at least n − 1 edges, and a tree has exactly
+      n − 1. The assertion for k ≥ 2 was not found in Mathlib or in Tau Ceti at these commits.
+    checked: 2027-01-02
+
 # 66 Hamiltonian graphs
 
 def:hamiltonian-graph:
@@ -3947,11 +3959,10 @@ def:hamiltonian-graph:
     checked: 2027-01-02
 
 ex:hamiltonian-graphs:
-  - decl: [SimpleGraph.isHamiltonian_top, SimpleGraph.isHamiltonian_cycleGraph]
+  - decl: SimpleGraph.isHamiltonian_top
     match: partial
     note: >-
-      The first declaration is (1). The second one says that a cycle with at least three vertices is Hamiltonian.
-      Complete bipartite graphs and cubes were not found.
+      This is (1). The assertions on complete bipartite graphs and on cubes were not found.
     checked: 2027-01-02
 
 prop:hamiltonian-toughness:
@@ -3965,13 +3976,16 @@ prop:hamiltonian-toughness:
     checked: 2027-01-02
 
 prop:petersen-graph:
-  - decl: [TauCeti.petersenGraph, TauCeti.petersenGraph_card, TauCeti.petersenGraph_isSRGWith]
+  - decl: [TauCeti.petersenGraph, TauCeti.petersenGraph_card, TauCeti.petersenGraph_isSRGWith,
+      TauCeti.indepNum_kneserGraph]
     source: tauceti
     match: partial
     note: >-
       The Petersen graph is defined as on the page. It has 10 vertices, it is 3-regular, two adjacent vertices
       have no common neighbour, and two different vertices that are not adjacent have exactly one. This is (1)
-      except for the cycle of length 5. The assertions in (2) and (3) were not found.
+      except for the cycle of length 5. The last declaration gives the independence number of the graph of the
+      disjoint subsets with k elements of a set with n ≥ 2k elements. For n = 5 and k = 2 it is 4, which is the
+      second equation in (2). The other assertions in (2), and (3), were not found.
     checked: 2027-01-02
 
 lem:hamiltonian-degree-sum:
@@ -4005,26 +4019,28 @@ thm:bondy-chvatal:
     checked: 2027-01-02
 
 thm:ore-dirac:
-  - decl: [SimpleGraph.isHamiltonian_of_ore, SimpleGraph.isHamiltonian_of_dirac]
+  - decl: [SimpleGraph.isHamiltonian_of_ore, SimpleGraph.isHamiltonian_of_dirac,
+      TauCeti.not_isHamiltonian_chvatalGraph, TauCeti.chvatalGraph_degree]
     source: tauceti
-    match: partial
+    match: general
     note: >-
-      These are (1) and (2). The last assertion is not stated. It follows from
-      TauCeti.not_isHamiltonian_chvatalGraph and TauCeti.chvatalGraph_degree, which treat a graph with n vertices
-      that is not Hamiltonian and in which the least degree is m, for 1 ≤ m < n/2.
+      The first two declarations are (1) and (2). The last two treat a graph with n vertices that is not
+      Hamiltonian, for 1 ≤ m < n/2. Its degrees are m, n − m − 1, and n − 1, and the degree m occurs, so the
+      minimum degree is m. For m = ⌈n/2⌉ − 1 this is the last assertion.
     checked: 2027-01-02
 
 thm:chvatal-degree-condition:
-  - decl: [SimpleGraph.isHamiltonian_of_chvatalCondition, SimpleGraph.IsDegreeClosed.eq_top_of_chvatalCondition,
+  - decl: [TauCeti.ChvatalCondition, SimpleGraph.isHamiltonian_of_chvatalCondition,
+      SimpleGraph.IsDegreeClosed.eq_top_of_chvatalCondition, TauCeti.ChvatalCondition.mono,
       TauCeti.exists_chvatalGraph_of_not_chvatalCondition, TauCeti.not_isHamiltonian_chvatalGraph]
     source: tauceti
     match: partial
     note: >-
       The condition is stated by counting: if at least i vertices have degree at most i, then at least i + 1
       vertices have degree at least n − i, for 1 ≤ i < n/2. This is equivalent to the condition on the page. The
-      first declaration says that G is Hamiltonian, and the last two give (2). That the closure of G is complete
-      is stated only for a graph that is equal to its closure. The general case follows, since the condition
-      remains true if the degrees become larger.
+      second declaration says that G is Hamiltonian, and the last two give (2). That the closure of G is complete
+      is stated only for a graph that is equal to its closure, in the third one. The general case follows, since
+      by the fourth one the condition remains true if the degrees become larger.
     checked: 2027-01-02
 
 cor:posa-condition:
@@ -4077,34 +4093,70 @@ def:edge-colouring:
 
 prop:edge-colourings-line-graph:
   - decl: [Graph.isMatching_iff_isIndepSet_lineGraph, Graph.incidenceCount_le_chromaticNumber_lineGraph,
-      Graph.chromaticNumber_lineGraph_ofSimpleGraph]
+      Graph.chromaticNumber_lineGraph_ofSimpleGraph, SimpleGraph.card_le_chromaticNumber_mul_indepNum]
     source: tauceti
     match: partial
     note: >-
       The first declaration is the first assertion in (1), for graphs without loops that can have multiple edges.
-      By the other two the number of the edges at a vertex is at most the chromatic index, which is the first
-      inequality in (3). Part (2) is the definition of the chromatic index in the code. The second inequality in
-      (3) and the chromatic index of a complete graph in (4) were not found.
+      By the next two the number of the edges at a vertex is at most the chromatic index, which is the first
+      inequality in (3). Part (2) is the definition of the chromatic index in the code. The last declaration says
+      that a finite graph with n vertices satisfies n ≤ χ · α. For the line graph of G this is the second
+      inequality in (3). The chromatic index of a complete graph in (4) was not found.
+    checked: 2027-01-02
+
+thm:line-graph-isomorphisms:
+  - decl: SimpleGraph.Iso.lineGraph
+    match: related
+    note: >-
+      The converse direction: an isomorphism between two graphs gives an isomorphism between their line graphs.
+      The theorem was not found in Mathlib or in Tau Ceti at these commits.
+    checked: 2027-01-02
+
+prop:induced-subgraphs-line-graph:
+  - decl: SimpleGraph.IsContained.isIndContained_lineGraph
+    match: related
+    note: >-
+      If H is isomorphic to a subgraph of G, the line graph of H is isomorphic to an induced subgraph of the line
+      graph of G. Part (1) says that all the induced subgraphs arise in this way, which is not stated. Part (2)
+      was not found.
     checked: 2027-01-02
 
 thm:line-graph-incidence-matrix:
   - decl: [SimpleGraph.unsignedIncMatrix, SimpleGraph.unsignedIncMatrix_mul_transpose,
-      SimpleGraph.transpose_mul_unsignedIncMatrix, SimpleGraph.neg_two_le_adjEigenvalues_lineGraph]
+      SimpleGraph.transpose_mul_unsignedIncMatrix, SimpleGraph.neg_two_le_adjEigenvalues_lineGraph,
+      SimpleGraph.exists_ne_zero_signlessLapMatrix_mulVec_eq_zero_iff]
     source: tauceti
     match: partial
     note: >-
       The matrix B, the two equations in (1), and the bound in (2). The matrix A(G) + D is called the signless
-      Laplacian. The equations hold over every semiring. The dimension in (3) is not stated.
+      Laplacian. The equations hold over every semiring. The dimension in (3) is not stated. By the last
+      declaration the matrix A(G) + D is singular if and only if G has a component that is bipartite, which is
+      the case b > 0.
     checked: 2027-01-02
 
 thm:regular-line-graph:
-  - decl: [SimpleGraph.IsRegularOfDegree.lineGraph, SimpleGraph.adjSpectrum_lineGraph_of_isRegular]
+  - decl: [SimpleGraph.IsRegularOfDegree.two_mul_card_edgeFinset, SimpleGraph.IsRegularOfDegree.lineGraph,
+      SimpleGraph.adjSpectrum_lineGraph_of_isRegular]
     source: tauceti
     match: partial
     note: >-
-      The line graph of a k-regular graph is (2k − 2)-regular, and for k ≥ 2 its eigenvalues with their
-      multiplicities are θᵢ + k − 2 and m − n further times −2, where m is written as kn/2. The equation between
-      the characteristic polynomials, which includes the case k = 1, is not stated.
+      For a k-regular graph we have 2m = kn, the line graph is (2k − 2)-regular, and for k ≥ 2 its eigenvalues
+      with their multiplicities are θᵢ + k − 2 and m − n further times −2, where m is written as kn/2. The
+      equation between the characteristic polynomials, which includes the case k = 1, is not stated.
+    checked: 2027-01-02
+
+ex:triangular-graph-spectrum:
+  - decl: [SimpleGraph.IsSRGWith.spectrum_adjMatrix, SimpleGraph.IsSRGWith.adjEigenMultiplicity_spec,
+      TauCeti.petersenGraph_isSRGWith, TauCeti.johnsonGraph_two_isSRGWith]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations give the eigenvalues of a strongly regular graph and their multiplicities in
+      terms of its parameters. With the parameters (10, 3, 0, 1) of the Petersen graph one obtains 3, 1, and −2
+      with the multiplicities 1, 5, and 4. The last declaration gives the parameters of the graph whose vertices
+      are the subsets with two elements of a set with n elements, which leads to the eigenvalues of L(G) for
+      n ≥ 4. That this graph is the line graph of a complete graph is not stated. The proof on the page is
+      different.
     checked: 2027-01-02
 
 # 68 Greedy colouring
@@ -4126,6 +4178,16 @@ thm:colouring-number:
       If every nonempty finite set of vertices contains a vertex with at most k neighbours in the set, the graph
       has a colouring with k + 1 colours. This is the bound under the condition (1), which can be tested on
       induced subgraphs, and the graph can be infinite. The equivalence of (1) and (2) is not stated.
+    checked: 2027-01-02
+
+prop:chromatic-number-edges:
+  - decl: [SimpleGraph.CliqueFree.card_edgeFinset_le, SimpleGraph.mul_turanNumber_le,
+      SimpleGraph.Colorable.cliqueFree]
+    match: partial
+    note: >-
+      These give (2). By the first two a graph with n vertices and m edges that has no clique with r + 1 elements
+      satisfies 2rm ≤ (r − 1)n². By the third one this holds for a graph that has a colouring with r colours.
+      For r = χ(G) this is n² ≤ χ(G) · (n² − 2m). The inequality in (1) was not found.
     checked: 2027-01-02
 
 thm:nordhaus-gaddum:
@@ -4187,17 +4249,31 @@ prop:fractional-chromatic-number:
       The inequalities n/α(G) ≤ χ_f(G) ≤ χ(G) in (3). The bound by ω(G), and (1), (2), and (4), are not stated.
     checked: 2027-01-02
 
+thm:interval-graphs:
+  - decl: [SimpleGraph.isComparabilityGraph_fromRel, SimpleGraph.IsComparabilityGraph.isPerfect_compl,
+      SimpleGraph.IsPerfect.chromaticNumber_eq_cliqueNum]
+    source: tauceti
+    match: partial
+    note: >-
+      Only the last assertion, χ(G) = ω(G), as a special case. In the code it holds for a finite graph in which
+      two different vertices are adjacent if and only if they are not comparable in some strict order. For
+      intervals one takes the order in which u comes before v if b_u < a_v. Interval graphs and the greedy
+      colouring were not found in Mathlib or in Tau Ceti at these commits.
+    checked: 2027-01-02
+
 # 69 Ramsey numbers
 
 def:ramsey-number:
-  - decl: [TauCeti.HypergraphRamseyProp, TauCeti.hypergraphRamseyNumber, TauCeti.RamseyProp, TauCeti.ramseyNumber]
+  - decl: [TauCeti.HypergraphRamseyProp, TauCeti.hypergraphRamseyNumber, TauCeti.RamseyProp, TauCeti.ramseyNumber,
+      TauCeti.hypergraphRamseyNumber_two_uniformity]
     source: tauceti
     match: definition
     note: >-
       The first two declarations are the Ramsey numbers for sets with m elements, where the colours are the
-      elements of any type and the prescribed sizes are natural numbers. The other two are the case of pairs, in
-      which a colouring is a labelling of the edges of a complete graph. The numbers are infima of sets of natural
-      numbers, and these sets are not empty if the number of colours is finite.
+      elements of any type and the prescribed sizes are natural numbers. The next two are defined separately for
+      pairs, where a colouring is a labelling of the edges of a complete graph, and by the last one they agree
+      with the first two for m = 2. The numbers are infima of sets of natural numbers, and these sets are not
+      empty if the number of colours is finite.
     checked: 2027-01-02
 
 thm:finite-ramsey:
@@ -4258,13 +4334,15 @@ thm:small-ramsey-numbers:
     checked: 2027-01-02
 
 thm:ramsey-number-three-colours:
-  - decl: [TauCeti.ramseyNumber_add_card_le, TauCeti.ramseyNumber_three_three_three]
+  - decl: [TauCeti.ramseyNumber_of_unique, TauCeti.ramseyNumber_add_card_le,
+      TauCeti.ramseyNumber_subtype_ne_of_eq_two, TauCeti.ramseyNumber_three_three_three]
     source: tauceti
     match: partial
     note: >-
-      The second declaration is (2). The first one is a recursive bound for any sizes that are at least 2 and any
-      finite number of colours. For sizes 3 it is the recursive bound in (1), if one omits the colour with the
-      size 2 by TauCeti.ramseyNumber_subtype_ne_of_eq_two. The bound with factorials is not stated.
+      The last declaration is (2). By the first one the Ramsey number for one colour is the prescribed size, so
+      T₁ = 3. The second one is a recursive bound for any sizes that are at least 2 and any finite number of
+      colours. For sizes 3 it is the recursive bound in (1), since by the third one a colour with the size 2 can
+      be omitted. The bound with factorials is not stated.
     checked: 2027-01-02
 
 thm:schur-sums:
