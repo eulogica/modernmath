@@ -5,7 +5,8 @@ points: the value of $f_n$ at $\frac1n$ is $\frac12$ for every $n$. On an interv
 convergence is called uniform. It is what one needs in order to exchange the limit of a sequence of functions with another limit, with an integral, or with a derivative.
 
 The same questions arise for a series of functions, and above all for power series: when is the sum continuous, and when can it be integrated and differentiated term by term? A power series behaves inside its
-interval of convergence like a polynomial. So the series of the elementary functions can be found from the geometric series by integration and differentiation.
+interval of convergence like a polynomial. So the series of $\log(1+x)$ and $\arctan x$ can be found from the geometric series by integration.
+Those of the exponential function, sine, and cosine come from Taylor's formula, and that of $(1+x)^a$ from a differential equation.
 
 This page contains the following statements.
 \begin{itemize}
@@ -32,7 +33,7 @@ with $n=0$; the statements hold in the same way for series that begin with anoth
 \begin{definition}[Convergence of sequences and series of functions]\label{def:convergence-of-sequences-and-series-of-functions}
 \uses{def:uniform-convergence}
 \earliest{\cite[\S91, pp.~102--103]{Dini1878} (uniform convergence of series of functions of a real variable)}
-\origin{\cite[Definition~7.7]{Rudin1976}; \cite[Definitions~6.2.1, 6.2.1B, and~6.4.1]{Abbott2015}; \cite[Definition~9.1]{Apostol1974}}
+\origin{\cite[Definition~7.7]{Rudin1976}; \cite[Definitions~6.2.1, 6.2.3, and~6.4.1]{Abbott2015}; \cite[Definition~9.1]{Apostol1974}}
 Let $X$ be a set, and let $f$ and $f_0,f_1,f_2,\dots$ be functions from $X$ to $\mathbb{K}$. For $g\colon X\to\mathbb{K}$ let $\|g\|_X=\sup_{x\in X}|g(x)|\in[0,\infty]$, with $\|g\|_X=0$ if $X$ is empty.
 \begin{enumerate}
 \item The sequence $(f_n)$ \emph{converges pointwise} to $f$ if $f_n(x)\to f(x)$ for every $x\in X$.
@@ -89,7 +90,7 @@ fixed, and get $|f(x)-f_n(x)|\le\varepsilon$ for all $n\ge N$ and all $x\in X$.
 
 \begin{theorem}[Weierstrass test]\label{thm:weierstrass-test}
 \uses{def:convergence-of-sequences-and-series-of-functions}
-\earliest{\cite[\S93, pp.~104--105]{Dini1878} (for functions of a real variable)}
+\earliest{\cite[\S93, pp.~104--105]{Dini1878} (for functions of a real variable; the proof is the same on every set $X$)}
 \origin{\cite[Theorem~7.10]{Rudin1976}; \cite[Theorem~9.6]{Apostol1974}}
 Let $f_0,f_1,f_2,\dots$ be functions from a set $X$ to $\mathbb{K}$, and let $M_0,M_1,M_2,\dots$ be real numbers with $\sum_{n=0}^\infty M_n<\infty$ and $|f_n(x)|\le M_n$ for all $n$ and all $x\in X$. Then the series
 $\sum_{n=0}^\infty f_n(x)$ converges absolutely for every $x\in X$, and the series $\sum_{n=0}^\infty f_n$ converges uniformly on $X$. Its sum $s$ satisfies
@@ -116,7 +117,7 @@ For functions on a topological space with values in a Banach space, and for fami
 
 \begin{theorem}[Exchange of limits, and continuity of uniform limits]\label{thm:exchange-of-limits-of-functions}
 \uses{def:convergence-of-sequences-and-series-of-functions, def:metric-space}
-\earliest{\cite[\S94, pp.~105--106, and \S98, p.~110]{Dini1878} (for series of functions of a real variable)}
+\earliest{\cite[\S94, pp.~105--106, and \S98, p.~110]{Dini1878} (for series of functions of a real variable; a sequence is the series of its differences, and the proof is the same in a metric space)}
 \origin{\cite[Theorems~7.11 and~7.12]{Rudin1976}; \cite[Theorem~6.2.6]{Abbott2015} (item (2), for subsets of $\mathbb{R}$)}
 Let $X$ be a subset of a metric space $M$, for example of $\mathbb{R}^d$, and let the functions $f_n\colon X\to\mathbb{K}$ converge uniformly to $f\colon X\to\mathbb{K}$.
 \begin{enumerate}
@@ -147,7 +148,8 @@ $(-1,1)$, although the convergence on $(-1,1)$ is not uniform. Theorem~\ref{thm:
 
 \begin{theorem}[Integral of a uniform limit]\label{thm:integral-of-a-uniform-limit}
 \uses{def:convergence-of-sequences-and-series-of-functions, def:integral-between-two-points}
-\origin{\cite[Theorem~7.16]{Rudin1976}, \cite[Theorem~7.4.4]{Abbott2015}, and \cite[Theorem~1.31]{Knapp2016c} (the limit of the integrals over $[a,b]$, for Riemann integrable functions); \cite[Theorem~9.8]{Apostol1974} (for Riemann--Stieltjes integrals)}
+\origin{\cite[Theorem~1.31]{Knapp2016c} (the limit of the integrals over $[a,b]$, for Riemann integrable functions; for integrable functions the estimate of the integrals is the same)}
+\otherhypotheses{\cite[Theorem~7.16]{Rudin1976} and \cite[Theorem~9.8]{Apostol1974} for Riemann--Stieltjes integrals; \cite[Theorem~7.4.4]{Abbott2015} for Riemann integrable functions, where the integrability of the limit is left to an exercise}
 Let $a<b$, and let $f_n\colon[a,b]\to\mathbb{K}$ be integrable functions, for example continuous functions, that converge uniformly to $f\colon[a,b]\to\mathbb{K}$. Then $f$ is integrable, and
 \[
 \int_a^bf(x)\,dx=\lim_{n\to\infty}\int_a^bf_n(x)\,dx.
@@ -169,8 +171,8 @@ in Proposition~\ref{prop:bochner-integral-properties}(2), on dominated convergen
 
 \begin{theorem}[Derivative of a limit]\label{thm:derivative-of-a-limit}
 \uses{def:convergence-of-sequences-and-series-of-functions, def:derivative}
-\earliest{\cite[\S105, pp.~115--116]{Dini1878} (for series that converge at every point)}
 \origin{\cite[Theorem~7.17]{Rudin1976}; \cite[Theorem~9.13]{Apostol1974}; \cite[Theorem~1.23]{Knapp2016c} (for the interior points)}
+\otherhypotheses{\cite[\S105, pp.~115--116]{Dini1878} for series that are supposed to converge at every point}
 Let $I$ be an interval, and let $f_n\colon I\to\mathbb{K}$ be differentiable functions. Suppose that the sequence $(f_n(x_0))$ converges for some $x_0\in I$, and that the derivatives $f_n'$ converge to a function $g\colon I\to\mathbb{K}$, uniformly on
 every bounded closed interval contained in $I$. Then the functions $f_n$ converge to a differentiable function $f\colon I\to\mathbb{K}$, uniformly on every bounded closed interval contained in $I$, and $f'=g$. In other words,
 \[
@@ -230,7 +232,7 @@ The theory of power series with a complex variable is on Page~\ref{sec:holomorph
 
 \begin{theorem}[Interval of convergence]\label{thm:interval-of-convergence}
 \uses{def:radius-of-convergence, def:convergence-of-sequences-and-series-of-functions}
-\earliest{\cite[Chapter~VI, \S4, Theorems~1 and~2, pp.~151--152]{Cauchy1821} (item (1), with the radius given by (3) and by (4), for real coefficients)}
+\earliest{\cite[Chapter~VI, \S4, Theorems~1 and~2, pp.~151--152]{Cauchy1821} (item (1), with the radius given by (3) and by (4), for real coefficients; the proof uses only their absolute values)}
 \origin{\cite[Theorem~8.1]{Rudin1976} (item (2)); \cite[Theorem~1.37]{Knapp2016c} (item (2), for a complex variable)}
 Let $x_0\in\mathbb{R}$, let $a_0,a_1,a_2,\dots\in\mathbb{K}$, and let $R\in[0,\infty]$ be the radius of convergence of the power series $\sum_{n=0}^\infty a_n(x-x_0)^n$, that is, the supremum of the numbers $r\ge0$ for which the sequence $(|a_n|r^n)$ is
 bounded.
@@ -333,8 +335,10 @@ compares such limits with other methods of summation.
 
 \begin{proposition}[Series of the elementary functions]\label{prop:taylor-series-of-elementary-functions}
 \uses{prop:exponential-logarithm-powers, thm:interval-of-convergence}
-\origin{\cite[Chapter~VI, \S4, pp.~165--170]{Cauchy1821} (the exponential series, (2), and (4) for $|x|<1$; the proof of (4) uses an incorrect theorem on the continuity of sums); \cite[Thirty-seventh lesson, p.~146]{Cauchy1823} (item (1));
-\cite[Sections~9.21 and~9.22]{Apostol1974} (item (4) for $|x|<1$, and (2)); \cite[Section~6.6, p.~199]{Abbott2015} (item (3) for $|x|<1$)}
+\origin{\cite[Thirty-seventh lesson, p.~148, and thirty-eighth lesson, p.~152]{Cauchy1823} (item (1), and items (2) and (4) for $|x|<1$); \cite[Sections~9.21 and~9.22]{Apostol1974} (item (4) for $|x|<1$, and (2));
+\cite[Section~6.6, p.~199]{Abbott2015} (item (3) for $|x|<1$)}
+\flawed{\cite[Chapter~VI, \S4, pp.~165--170]{Cauchy1821}: the proof of (4) for $|x|<1$ uses the theorem that the sum of a convergent series of continuous functions is continuous, which has exceptions (reported in
+\cite[p.~71]{Abel1839}), and the exponential series and item (2) are then obtained from (4) by passing to the limit; the results are true}
 For $a\in\mathbb{R}$ and an integer $n\ge0$ let $\binom an=\frac{a(a-1)\cdots(a-n+1)}{n!}$, with $\binom a0=1$. Let $\arctan\colon\mathbb{R}\to(-\frac\pi2,\frac\pi2)$ be the inverse function of $\tan=\frac{\sin}{\cos}$ on $(-\frac\pi2,\frac\pi2)$.
 \begin{enumerate}
 \item For all $x\in\mathbb{R}$ we have
@@ -387,8 +391,8 @@ continuous on $[-1,1]$ too, with the value $0$ at $-1$. The two functions agree 
 \uses{ex:taylor, thm:taylor-peano, cor:calculus-with-series-of-functions, thm:calculus-with-power-series, prop:taylor-series-of-elementary-functions}
 \origin{\cite[Thirty-eighth lesson, p.~152]{Cauchy1823} (the function in (1))}
 \begin{enumerate}
-\item Let $f(x)=e^{-1/x^2}$ for $x\ne0$ and $f(0)=0$. This function is of class $C^\infty$ on $\mathbb{R}$, because $f(x)=\varphi(x^2)$ with the function $\varphi$ of class $C^\infty$ in Example~\ref{ex:taylor}(3). For $n\ge0$ we have
-  $e^{1/x^2}\ge\frac1{n!\,x^{2n}}$ by the exponential series, so $0\le f(x)\le n!\,x^{2n}$ for $x\neq0$, and $\frac{f(x)}{x^n}\to0$ as $x\to0$. By Theorem~\ref{thm:taylor-peano} the polynomial $0$ is the Taylor polynomial of $f$ of order $n$ at $0$. So $f^{(n)}(0)=0$ for all
+\item Let $f(x)=e^{-1/x^2}$ for $x\ne0$ and $f(0)=0$. This function is of class $C^\infty$ on $\mathbb{R}$, because $f(x)=\varphi(x^2)$ with the function $\varphi$ of class $C^\infty$ in Example~\ref{ex:taylor}(3). For $n\ge1$ we have
+  $e^{1/x^2}\ge\frac1{n!\,x^{2n}}$ by the exponential series, so $0\le f(x)\le n!\,x^{2n}$ for $x\neq0$, and $\frac{f(x)}{x^n}\to0$ as $x\to0$. This holds also for $n=0$, because it holds for $n=1$. By Theorem~\ref{thm:taylor-peano} the polynomial $0$ is the Taylor polynomial of $f$ of order $n$ at $0$. So $f^{(n)}(0)=0$ for all
   $n$. The Taylor series of $f$ at $0$ converges everywhere, and its sum is $0$, but $f(x)>0$ for $x\ne0$.
 \item The Taylor series of a function of class $C^\infty$ can have the radius of convergence $0$. For $x\in\mathbb{R}$ let
   \[
@@ -408,11 +412,12 @@ continuous on $[-1,1]$ too, with the value $0$ at $-1$. The two functions agree 
 \history
 
 In his \emph{Cours d'analyse} of 1821 Cauchy found the interval of convergence of a power series from the roots and the quotients of the coefficients \cite[Chapter~VI, \S4, pp.~151--152]{Cauchy1821}, and the series of
-$(1+x)^a$, $e^x$, and $\log(1+x)$ \cite[pp.~165--170]{Cauchy1821}. For the first of them he used his theorem that the sum of a convergent series of continuous functions is continuous. Abel remarked in a paper of 1826 on the binomial series that
-this theorem admits exceptions, and gave the series $\sin\varphi-\frac12\sin2\varphi+\frac13\sin3\varphi-\cdots$ as an example \cite[p.~71]{Abel1839}. In the same paper he proved Theorem~\ref{thm:abel-theorem-power-series}, in the form
-that the sum tends to its value at the end point \cite[pp.~69--70]{Abel1839}. The history of uniform convergence itself is told on Page~\ref{sec:uniform-convergence}.
+$(1+x)^a$, $e^x$, and $\log(1+x)$ \cite[pp.~165--170]{Cauchy1821}. For the first of them he used his theorem that the sum of a convergent series of continuous functions is continuous, and he obtained the other two from it by passing to the limit in every term. Abel remarked in a paper of
+1826 on the binomial series that the theorem on the sum admits exceptions, and gave the series $\sin\varphi-\frac12\sin2\varphi+\frac13\sin3\varphi-\cdots$ as an example \cite[p.~71]{Abel1839}. In the same paper he proved
+Theorem~\ref{thm:abel-theorem-power-series}, in the form that the sum tends to its value at the end point \cite[pp.~69--70]{Abel1839}. The history of uniform convergence itself is told on Page~\ref{sec:uniform-convergence}.
 
-Cauchy gave the function $e^{-1/x^2}$ in his lectures of 1823, as an example of a function that is not the sum of its Taylor series although this series converges \cite[Thirty-eighth lesson, p.~152]{Cauchy1823}.
+The three series of Cauchy are correct. In his lectures of 1823 he derived them in another way, from Taylor's formula with a remainder \cite[Thirty-seventh and thirty-eighth lessons, pp.~148 and~152]{Cauchy1823}. There he also gave the
+function $e^{-1/x^2}$, as an example of a function that is not the sum of its Taylor series although this series converges \cite[Thirty-eighth lesson, p.~152]{Cauchy1823}.
 
 The book of Dini of 1878 contains the main theorems on series of functions of a real variable, in terms of remainders: uniform convergence \cite[\S91]{Dini1878}, the comparison with a convergent series of constants \cite[\S93]{Dini1878},
 the exchange of limits \cite[\S94]{Dini1878}, the continuity of the sum \cite[\S98]{Dini1878}, and the derivative of the sum when the series of the derivatives converges uniformly \cite[\S105]{Dini1878}. The theorems for sequences are in the

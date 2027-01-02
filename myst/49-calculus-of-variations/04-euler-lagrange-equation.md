@@ -313,7 +313,8 @@ $$
 $$
 G(\beta)=\int_a^\beta f\bigl(t,\,u(t)+(t-a)c(\beta),\,u'(t)+c(\beta)\bigr)\,dt
 $$
-has a local minimum at $b$. The integrand and its derivative with respect to $\beta$ are continuous in $(t,\beta)$. So
+has a local minimum at $b$. Here $\beta$ is the upper limit of the integral, and it is also in the integrand. So $G(\beta)=H(\beta,\beta)$, where the first variable of $H$ is the upper limit and the second one is the variable in the integrand. The integrand and its derivative
+with respect to $\beta$ are continuous in $(t,\beta)$. So $H$ has continuous partial derivatives, and the chain rule gives
 $$
 0=G'(b)=f[u](b)+\int_a^b\bigl(f_x[u]\cdot(t-a)c'(b)+f_p[u]\cdot c'(b)\bigr)\,dt.
 $$
@@ -507,16 +508,26 @@ The affine functions are solutions. Another solution is $u(x,y)=\log\frac{\cos y
 
 The book of Hadamard describes how Euler derived the equation by replacing the curve by a polygon,
 and how Lagrange replaced this by the method of variations (nos. 34–36, pp. 38–41 of
-{cite}`Hadamard1910`). Textbooks at the beginning of the twentieth century paid attention to the
-assumptions on the derivatives. In the lectures of Bolza the equation is first derived for
-minimisers of class $C^2$ and then for those of class $C^1$, by two proofs of the lemma on $\int
-g\eta'\,dt$, of which he attributes one to du Bois-Reymond and the other to Hilbert (§§5–6, pp.
-20–26 of {cite}`Bolza1904`). He also proves that the second derivative exists where $f_{pp}\neq0$,
-and says that Hilbert pointed out this question in lectures of 1899 (§6, pp. 24–26 of
-{cite}`Bolza1904`). His book contains the first integral for $f_t=0$ with the catenaries (§7, pp.
-27–28 of {cite}`Bolza1904`), the condition of Legendre (§11, pp. 46–47 of {cite}`Bolza1904`), the
-condition at an end that moves on a curve (§23, p. 106 of {cite}`Bolza1904`), and the multiplier
-for integral constraints with the example of the circle (§39, pp. 206–211 of {cite}`Bolza1904`).
+{cite}`Hadamard1910`). In an appendix to his essay on this method Lagrange also treated surfaces.
+He derived the equation for the surface of least area with a given boundary, by integration by
+parts in each of the two variables (Appendice I, pp. 353–356 of {cite}`Lagrange1762`).
+
+In 1879 du Bois-Reymond proved the fundamental lemma with functions that have continuous
+derivatives of all orders and are $0$ outside an interval (Arts. 8 and 10–12, pp. 297–304 of
+{cite}`duBoisReymond1879`). For the shortest line he supposed only that the first derivative is
+continuous. He read the condition that the variation is $0$ at both ends as a condition on the
+integral of its derivative, and concluded that $\frac{u'}{\sqrt{1+u'^2}}$ is constant (Art. 18,
+pp. 312–313 of {cite}`duBoisReymond1879`). Textbooks at the beginning of the twentieth century
+paid attention to the assumptions on the derivatives. In the lectures of Bolza the equation is
+first derived for minimisers of class $C^2$ and then for those of class $C^1$, by two proofs of
+the lemma on $\int g\eta'\,dt$, of which he attributes one to du Bois-Reymond and the other to
+Hilbert (§§5–6, pp. 20–26 of {cite}`Bolza1904`). He also proves that the second derivative exists
+where $f_{pp}\neq0$, and says that Hilbert pointed out this question in lectures of 1899 (§6, pp.
+24–26 of {cite}`Bolza1904`). His book contains the first integral for $f_t=0$ with the catenaries
+(§7, pp. 27–28 of {cite}`Bolza1904`), the condition of Legendre (§11, pp. 46–48 of
+{cite}`Bolza1904`), the condition at an end that moves on a curve (§8, p. 36 of
+{cite}`Bolza1904`), and the multiplier for integral constraints with the example of the circle
+(§39, pp. 206–211 of {cite}`Bolza1904`).
 
 Hadamard treats functions with several components and constraints at every point, where the
 multiplier is a function (no. 121 bis, pp. 132–134 of {cite}`Hadamard1910`), and several integral

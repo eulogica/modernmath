@@ -6,7 +6,8 @@ points: the value of $f_n$ at $\frac1n$ is $\frac12$ for every $n$. On an interv
 convergence is called uniform. It is what one needs in order to exchange the limit of a sequence of functions with another limit, with an integral, or with a derivative.
 
 The same questions arise for a series of functions, and above all for power series: when is the sum continuous, and when can it be integrated and differentiated term by term? A power series behaves inside its
-interval of convergence like a polynomial. So the series of the elementary functions can be found from the geometric series by integration and differentiation.
+interval of convergence like a polynomial. So the series of $\log(1+x)$ and $\arctan x$ can be found from the geometric series by integration.
+Those of the exponential function, sine, and cosine come from Taylor's formula, and that of $(1+x)^a$ from a differential equation.
 
 This page contains the following statements.
 
@@ -376,8 +377,8 @@ continuous on $[-1,1]$ too, with the value $0$ at $-1$. The two functions agree 
 :::{prf:example} Functions of class $C^\infty$ and their Taylor series
 :label: ex-smooth-functions-that-are-not-analytic
 
-1. Let $f(x)=e^{-1/x^2}$ for $x\ne0$ and $f(0)=0$. This function is of class $C^\infty$ on $\mathbb{R}$, because $f(x)=\varphi(x^2)$ with the function $\varphi$ of class $C^\infty$ in {prf:ref}`ex-taylor`(3). For $n\ge0$ we have
-   $e^{1/x^2}\ge\frac1{n!\,x^{2n}}$ by the exponential series, so $0\le f(x)\le n!\,x^{2n}$ for $x\neq0$, and $\frac{f(x)}{x^n}\to0$ as $x\to0$. By {prf:ref}`thm-taylor-peano` the polynomial $0$ is the Taylor polynomial of $f$ of order $n$ at $0$. So $f^{(n)}(0)=0$ for all
+1. Let $f(x)=e^{-1/x^2}$ for $x\ne0$ and $f(0)=0$. This function is of class $C^\infty$ on $\mathbb{R}$, because $f(x)=\varphi(x^2)$ with the function $\varphi$ of class $C^\infty$ in {prf:ref}`ex-taylor`(3). For $n\ge1$ we have
+   $e^{1/x^2}\ge\frac1{n!\,x^{2n}}$ by the exponential series, so $0\le f(x)\le n!\,x^{2n}$ for $x\neq0$, and $\frac{f(x)}{x^n}\to0$ as $x\to0$. This holds also for $n=0$, because it holds for $n=1$. By {prf:ref}`thm-taylor-peano` the polynomial $0$ is the Taylor polynomial of $f$ of order $n$ at $0$. So $f^{(n)}(0)=0$ for all
    $n$. The Taylor series of $f$ at $0$ converges everywhere, and its sum is $0$, but $f(x)>0$ for $x\ne0$.
 1. The Taylor series of a function of class $C^\infty$ can have the radius of convergence $0$. For $x\in\mathbb{R}$ let
 
@@ -403,15 +404,18 @@ In his *Cours d'analyse* of 1821 Cauchy found the interval of convergence of a p
 the roots and the quotients of the coefficients (Chapter VI, §4, pp. 151–152 of
 {cite}`Cauchy1821`), and the series of $(1+x)^a$, $e^x$, and $\log(1+x)$ (pp. 165–170 of
 {cite}`Cauchy1821`). For the first of them he used his theorem that the sum of a convergent series
-of continuous functions is continuous. Abel remarked in a paper of 1826 on the binomial series
-that this theorem admits exceptions, and gave the series
+of continuous functions is continuous, and he obtained the other two from it by passing to the
+limit in every term. Abel remarked in a paper of 1826 on the binomial series that the theorem on
+the sum admits exceptions, and gave the series
 $\sin\varphi-\frac12\sin2\varphi+\frac13\sin3\varphi-\cdots$ as an example (p. 71 of
 {cite}`Abel1839`). In the same paper he proved {prf:ref}`thm-abel-theorem-power-series`, in the
 form that the sum tends to its value at the end point (pp. 69–70 of {cite}`Abel1839`). The history
 of uniform convergence itself is told on [](#sec-uniform-convergence).
 
-Cauchy gave the function $e^{-1/x^2}$ in his lectures of 1823, as an example of a function that is
-not the sum of its Taylor series although this series converges (Thirty-eighth lesson, p. 152 of
+The three series of Cauchy are correct. In his lectures of 1823 he derived them in another way, from
+Taylor's formula with a remainder (Thirty-seventh and thirty-eighth lessons, pp. 148 and 152 of
+{cite}`Cauchy1823`). There he also gave the function $e^{-1/x^2}$, as an example of a function that
+is not the sum of its Taylor series although this series converges (Thirty-eighth lesson, p. 152 of
 {cite}`Cauchy1823`).
 
 The book of Dini of 1878 contains the main theorems on series of functions of a real variable, in

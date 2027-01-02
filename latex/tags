@@ -22043,3 +22043,4 @@ Z91H ex:extremals-on-the-sphere
 Z91I prop:euler-lagrange-change-of-coordinates
 Z91J thm:legendre-necessary-condition
 Z91K thm:euler-lagrange-several-variables
+R07W cor:lagrange-multipliers-on-a-level-set

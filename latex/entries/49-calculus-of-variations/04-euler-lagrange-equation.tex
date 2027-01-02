@@ -76,7 +76,7 @@ Let $U$, $f$, and $F$ be as in Definition~\ref{def:variational-integral}.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:mean-value-inequality-normed, thm:heine-cantor, prop:derivative-linear-bilinear, thm:chain-rule-normed, cor:product-rule, thm:first-variation}
+\uses{thm:mean-value-inequality-normed, thm:heine-cantor, prop:derivative-linear-bilinear, thm:chain-rule-normed, cor:product-rule, thm:derivative-of-a-limit, thm:first-variation}
 (1) We prove a more general fact. Let $\Omega\subseteq\mathbb{R}\times\mathbb{R}^m$ be open and let $g\colon\Omega\to\mathbb{R}^k$ be continuous, with partial derivatives with respect to the last $m$ variables that are continuous on $\Omega$. Let $g_y$ be the matrix of these derivatives. Let $C([a,b],\mathbb{R}^m)$ have
 the norm $\|w\|=\max|w|$. Then the set $O'$ of the functions $w\in C([a,b],\mathbb{R}^m)$ with $(t,w(t))\in\Omega$ for all $t$ is open, and the map $w\mapsto g(\cdot,w(\cdot))$ from $O'$ to $C([a,b],\mathbb{R}^k)$ is continuously differentiable with the derivative
 $\omega\mapsto g_y(\cdot,w(\cdot))\,\omega$.
@@ -103,8 +103,10 @@ $\|w\|_1=\|w\|+\|w'\|$, the two results together are the claim.
 
 \begin{lemma}[Fundamental lemma, and lemma of du Bois-Reymond]\label{lem:du-bois-reymond}
 \uses{def:integral-between-two-points}
-\earliest{\cite[\S5, pp.~20--21, and \S6, pp.~22--24]{Bolza1904} (for continuous functions)}
+\earliest{\cite[Arts.~8 and~10--12, pp.~297--302, and p.~304]{duBoisReymond1879} (item (1))}
 \origin{\cite[no.~56, p.~64]{Hadamard1910} (item (1)); \cite[Lemmas~1.3, 1.4, and~1.8, pp.~12--15]{ButtazzoGiaquintaHildebrandt1998}}
+\otherhypotheses{\cite[Art.~18, p.~313]{duBoisReymond1879} for the function $g$ that belongs to the length of a graph, item (2); \cite[\S5, pp.~20--21, and \S6, pp.~22--24]{Bolza1904} for items (1) and (2), where the integrals are supposed to be $0$ for all $\eta$
+of class $C^1$ that are $0$ at $a$ and $b$}
 Let $g\colon[a,b]\to\mathbb{R}$ be continuous.
 \begin{enumerate}
 \item If $\int_a^bg\,\eta\,dt=0$ for all test functions $\eta$ on $(a,b)$, then $g=0$.
@@ -130,8 +132,9 @@ By (1) $g=c$.
 
 \begin{theorem}[Euler--Lagrange equation]\label{thm:euler-lagrange-equation}
 \uses{def:variational-integral}
-\earliest{\cite[\S\S5--6, pp.~20--25]{Bolza1904} (for $n=1$)}
-\origin{\cite[no.~58, pp.~66--67, and nos.~64--65, pp.~71--73]{Hadamard1910}; \cite[Propositions~1.5 and~1.9 and Corollary~1.10, pp.~12--16]{ButtazzoGiaquintaHildebrandt1998}; \cite[Section~3.3.1, Theorem~1]{Evans2010} (for minimisers of class $C^2$); \cite[Section~8.2.3]{Evans2010} (item (4))}
+\earliest{\cite[\S\S5--6, pp.~20--25]{Bolza1904} (item (3), for $n=1$; for more components the same argument applies to each of them)}
+\origin{\cite[no.~58, pp.~66--67, and nos.~64--65, pp.~70--73]{Hadamard1910}; \cite[Propositions~1.5 and~1.9 and Corollary~1.10, pp.~12--16]{ButtazzoGiaquintaHildebrandt1998}; \cite[Section~8.2.3]{Evans2010} (item (4))}
+\otherhypotheses{\cite[Section~3.3.1, Theorem~1]{Evans2010} for minimisers of class $C^2$, item (3)}
 Let $F$ be the variational integral with the Lagrangian $f\colon U\to\mathbb{R}$ of class $C^1$, and let $u\in C^1_U$.
 \begin{enumerate}
 \item The following are equivalent:
@@ -189,8 +192,9 @@ In this example $f_{pp}(t,x,p)=2x^2$ is $0$ for $x=0$. This is the reason, as th
 
 \begin{theorem}[Regularity of extremals]\label{thm:regularity-of-extremals}
 \uses{def:variational-integral, def:higher-frechet-derivatives}
-\earliest{\cite[\S6, pp.~25--26]{Bolza1904} (item (1) for $n=1$)}
-\origin{\cite[nos.~65--66, pp.~72--74]{Hadamard1910} (item (1)); \cite[Propositions~4.2 and~4.3, p.~135]{ButtazzoGiaquintaHildebrandt1998}}
+\earliest{\cite[nos.~65--66, pp.~72--74]{Hadamard1910} (item (1))}
+\origin{\cite[Propositions~4.2 and~4.3, p.~135]{ButtazzoGiaquintaHildebrandt1998}}
+\otherhypotheses{\cite[\S6, pp.~25--26]{Bolza1904} for $n=1$, item (1)}
 Let $F$ be the variational integral with the Lagrangian $f\colon U\to\mathbb{R}$ of class $C^1$, and let $u\in C^1_U$ be an extremal.
 \begin{enumerate}
 \item Let $f_p$ be of class $C^1$, and let the matrix $f_{pp}(t,u(t),u'(t))$ be invertible for all $t\in[a,b]$. Then $u$ is twice continuously differentiable, and
@@ -216,8 +220,8 @@ induction $u$ is of class $C^k$.
 
 \begin{theorem}[First integrals]\label{thm:first-integrals-of-euler-lagrange}
 \uses{def:variational-integral}
-\earliest{\cite[\S7, p.~27]{Bolza1904} (items (2) and (4) for $f_t=0$, $n=1$, and functions of class $C^2$)}
 \origin{\cite[no.~62, p.~69]{Hadamard1910} (item (1)); \cite[Propositions~1.13--1.16, pp.~17--21]{ButtazzoGiaquintaHildebrandt1998} (items (2) and (3))}
+\otherhypotheses{\cite[\S7, p.~27]{Bolza1904} for $f_t=0$, $n=1$, and functions of class $C^2$, items (2) and (4)}
 Let $F$ be the variational integral with the Lagrangian $f\colon U\to\mathbb{R}$ of class $C^1$, let $u\in C^1_U$, and let
 \[
 E(t)=f\bigl(t,u(t),u'(t)\bigr)-u'(t)\cdot f_p\bigl(t,u(t),u'(t)\bigr)\qquad(t\in[a,b]).
@@ -288,8 +292,8 @@ For $f(t,x,p)=\frac m2|p|^2-V(x)$ the Euler--Lagrange equation is Newton's equat
 
 \begin{theorem}[Free ends and moving ends]\label{thm:natural-boundary-conditions}
 \uses{def:variational-integral}
-\earliest{\cite[\S23, p.~106]{Bolza1904} (item (3) for $n=1$)}
-\origin{\cite[nos.~129--134 and~152, pp.~143--148 and~170--171]{Hadamard1910} (ends on curves and surfaces); \cite[Proposition~1.12, p.~17]{ButtazzoGiaquintaHildebrandt1998} (item (2))}
+\origin{\cite[nos.~129--134 and~152, pp.~142--148 and~170--171]{Hadamard1910} (ends on curves and surfaces); \cite[Proposition~1.12, p.~17]{ButtazzoGiaquintaHildebrandt1998} (item (2))}
+\otherhypotheses{\cite[\S8, p.~36]{Bolza1904} for $n=1$ and minimisers of class $C^2$, item (3)}
 Let $F$ be the variational integral with the Lagrangian $f\colon U\to\mathbb{R}$ of class $C^1$, and let $u\in C^1_U$.
 \begin{enumerate}
 \item Let $M\subseteq\mathbb{R}^n$ with $u(b)\in M$, and let $u$ be a local minimiser of $F$ on the set of all $v\in C^1_U$ with $v(a)=u(a)$ and $v(b)\in M$. Then $u$ is an extremal, and $f_p\bigl(b,u(b),u'(b)\bigr)\cdot\gamma'(0)=0$ for every map $\gamma\colon(-1,1)\to M$ with $\gamma(0)=u(b)$ that is differentiable at $0$ as a map to $\mathbb{R}^n$.
@@ -307,7 +311,7 @@ Corresponding statements hold for the end $a$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:euler-lagrange-equation, prop:first-variation-of-a-variational-integral, prop:derivative-local-extremum, thm:chain-rule-normed, thm:integrals-with-parameter}
+\uses{thm:euler-lagrange-equation, prop:first-variation-of-a-variational-integral, prop:derivative-local-extremum, thm:chain-rule-normed, thm:integrals-with-parameter, thm:first-fundamental-theorem-of-calculus, thm:partial-derivatives}
 In each case $u$ is a local minimiser among the functions with the same values at $a$ and $b$. So it is an extremal by Theorem~\ref{thm:euler-lagrange-equation}(3). Let $\theta(t)=\frac{t-a}{b-a}$.
 
 (1) For $s$ near $0$ let $v_s=u+\theta\,(\gamma(s)-u(b))$. Then $v_s(a)=u(a)$ and $v_s(b)=\gamma(s)\in M$. The map $s\mapsto v_s$ to $C^1([a,b],\mathbb{R}^n)$ is differentiable at $0$ with the derivative $\theta\gamma'(0)$. So by Proposition~\ref{prop:first-variation-of-a-variational-integral}(1) the function $s\mapsto F(v_s)$ is differentiable at $0$. It has a
@@ -322,7 +326,8 @@ local minimum there, so by Theorem~\ref{thm:euler-lagrange-equation}(2)
 \[
 G(\beta)=\int_a^\beta f\bigl(t,\,u(t)+(t-a)c(\beta),\,u'(t)+c(\beta)\bigr)\,dt
 \]
-has a local minimum at $b$. The integrand and its derivative with respect to $\beta$ are continuous in $(t,\beta)$. So
+has a local minimum at $b$. Here $\beta$ is the upper limit of the integral, and it is also in the integrand. So $G(\beta)=H(\beta,\beta)$, where the first variable of $H$ is the upper limit and the second one is the variable in the integrand. The integrand and its derivative
+with respect to $\beta$ are continuous in $(t,\beta)$. So $H$ has continuous partial derivatives, and the chain rule gives
 \[
 0=G'(b)=f[u](b)+\int_a^b\bigl(f_x[u]\cdot(t-a)c'(b)+f_p[u]\cdot c'(b)\bigr)\,dt.
 \]
@@ -334,8 +339,9 @@ natural boundary condition $u'(1)=0$. The solution of $u''=u$ with $u(0)=1$ and 
 
 \begin{theorem}[Integral constraints]\label{thm:integral-constraints-multipliers}
 \uses{def:variational-integral}
-\earliest{\cite[\S39, pp.~206--210]{Bolza1904} (for $n=1$ and $m=1$, and curves given by a parameter)}
-\origin{\cite[nos.~175--176, pp.~197--198]{Hadamard1910}; \cite[Proposition~1.17, pp.~23--24]{ButtazzoGiaquintaHildebrandt1998} (for $m=1$); \cite[Section~8.4.1, Theorem~2]{Evans2010} (for $\int|\nabla u|^2$ in several variables)}
+\earliest{\cite[nos.~175--176~bis, pp.~194--198]{Hadamard1910}}
+\otherhypotheses{\cite[\S39, pp.~206--210]{Bolza1904} for $m=1$ and curves in the plane that are given by a parameter; \cite[Proposition~1.17, pp.~23--24]{ButtazzoGiaquintaHildebrandt1998} for $m=1$; \cite[Section~8.4.1, Theorem~2]{Evans2010} for $\int|\nabla u|^2$ in several
+variables with one constraint}
 Let $F,G_1,\dots,G_m$ be the variational integrals with the Lagrangians $f,g_1,\dots,g_m\colon U\to\mathbb{R}$ of class $C^1$. Let $u\in C^1_U$ be a local minimiser of $F$ on the set of all $v\in C^1_U$ with $v(a)=u(a)$, $v(b)=u(b)$, and $G_j(v)=G_j(u)$ for $1\le j\le m$. Then there are real numbers
 $\lambda_0,\dots,\lambda_m$, not all $0$, such that $u$ is an extremal of $\lambda_0f+\lambda_1g_1+\dots+\lambda_mg_m$. If $u$ is not an extremal of any linear combination of $g_1,\dots,g_m$ with coefficients that are not all $0$, then one can take $\lambda_0=1$.
 \end{theorem}
@@ -414,7 +420,7 @@ If $\omega>0$, then $u(t)=\cos(\omega(t-a))\,u(a)+\sin(\omega(t-a))\,\frac{u'(a)
 
 \begin{proposition}[Change of coordinates]\label{prop:euler-lagrange-change-of-coordinates}
 \uses{def:variational-integral}
-\origin{\cite[no.~66, pp.~73--74]{Hadamard1910} and \cite[Section~1.2, p.~26]{ButtazzoGiaquintaHildebrandt1998} (item (1))}
+\origin{\cite[no.~51, p.~58]{Hadamard1910} and \cite[Section~1.2, p.~26]{ButtazzoGiaquintaHildebrandt1998} (item (1))}
 Let $F$ be the variational integral with the Lagrangian $f\colon U\to\mathbb{R}$ of class $C^1$.
 \begin{enumerate}
 \item Let $S$ be a real function of class $C^2$ on an open set $V\subseteq\mathbb{R}\times\mathbb{R}^n$ with $(t,x)\in V$ for all $(t,x,p)\in U$, and let $\tilde f(t,x,p)=f(t,x,p)+S_t(t,x)+S_x(t,x)\cdot p$. The variational integral $\tilde F$ with the Lagrangian $\tilde f$ satisfies
@@ -449,8 +455,8 @@ The second one says that the line from $0$ to the point covers equal areas in eq
 
 \begin{theorem}[Necessary condition of Legendre]\label{thm:legendre-necessary-condition}
 \uses{def:variational-integral}
-\earliest{\cite[\S11, p.~47]{Bolza1904} (for $n=1$)}
-\origin{\cite[Section~1.1, pp.~21--22]{ButtazzoGiaquintaHildebrandt1998}; \cite[Section~8.1.3]{Evans2010} (for functions of several variables)}
+\origin{\cite[Section~1.1, pp.~21--22]{ButtazzoGiaquintaHildebrandt1998}}
+\otherhypotheses{\cite[\S11, pp.~47--48]{Bolza1904} for $n=1$; \cite[Section~8.1.3]{Evans2010} for real functions of several variables}
 Let $F$ be the variational integral with a Lagrangian $f\colon U\to\mathbb{R}$ of class $C^2$, and let $u\in C^1_U$ be a local minimiser of $F$ on the set of all $v\in C^1_U$ with $v(a)=u(a)$ and $v(b)=u(b)$. Then the symmetric matrix $f_{pp}\bigl(t,u(t),u'(t)\bigr)$ is positive semidefinite for all $t\in[a,b]$.
 \end{theorem}
 
@@ -475,8 +481,8 @@ For functions of several variables the same method gives a partial differential 
 
 \begin{theorem}[Several independent variables]\label{thm:euler-lagrange-several-variables}
 \uses{def:test-function-space, def:higher-frechet-derivatives}
-\earliest{\cite[Introduction, pp.~1--2]{Giusti2003} (item (1))}
-\origin{\cite[Sections~8.1.2 and~8.2.3, pp.~454--458 and~474--475]{Evans2010}}
+\origin{\cite[Introduction, pp.~1--2]{Giusti2003} (item (1)); \cite[Sections~8.1.2 and~8.2.3, pp.~454--458 and~474--475]{Evans2010}}
+\otherhypotheses{\cite[Appendice~I, pp.~353--356]{Lagrange1762} for the area of a graph with $N=2$, item (1)}
 Let $\Omega\subseteq\mathbb{R}^N$ be open, let $f\colon\Omega\times\mathbb{R}\times\mathbb{R}^N\to\mathbb{R}$, $(x,z,p)\mapsto f(x,z,p)$, be of class $C^2$, and let $u\colon\Omega\to\mathbb{R}$ be of class $C^2$. For $\varphi\in C_c^\infty(\Omega)$ let
 \[
 \Delta(\varphi)=\int_\Omega\Bigl(f\bigl(x,u+\varphi,\nabla u+\nabla\varphi\bigr)-f\bigl(x,u,\nabla u\bigr)\Bigr)\,dx,
@@ -517,9 +523,13 @@ The affine functions are solutions. Another solution is $u(x,y)=\log\frac{\cos y
 
 \history
 
-The book of Hadamard describes how Euler derived the equation by replacing the curve by a polygon, and how Lagrange replaced this by the method of variations \cite[nos.~34--36, pp.~38--41]{Hadamard1910}. Textbooks at the beginning of the twentieth century paid attention to the
+The book of Hadamard describes how Euler derived the equation by replacing the curve by a polygon, and how Lagrange replaced this by the method of variations \cite[nos.~34--36, pp.~38--41]{Hadamard1910}. In an appendix to his essay on this method Lagrange also treated surfaces. He
+derived the equation for the surface of least area with a given boundary, by integration by parts in each of the two variables \cite[Appendice~I, pp.~353--356]{Lagrange1762}.
+
+In 1879 du Bois-Reymond proved the fundamental lemma with functions that have continuous derivatives of all orders and are $0$ outside an interval \cite[Arts.~8 and~10--12, pp.~297--304]{duBoisReymond1879}. For the shortest line he supposed only that the first derivative is continuous. He
+read the condition that the variation is $0$ at both ends as a condition on the integral of its derivative, and concluded that $\frac{u'}{\sqrt{1+u'^2}}$ is constant \cite[Art.~18, pp.~312--313]{duBoisReymond1879}. Textbooks at the beginning of the twentieth century paid attention to the
 assumptions on the derivatives. In the lectures of Bolza the equation is first derived for minimisers of class $C^2$ and then for those of class $C^1$, by two proofs of the lemma on $\int g\eta'\,dt$, of which he attributes one to du Bois-Reymond and the other to Hilbert \cite[\S\S5--6, pp.~20--26]{Bolza1904}.
-He also proves that the second derivative exists where $f_{pp}\neq0$, and says that Hilbert pointed out this question in lectures of 1899 \cite[\S6, pp.~24--26]{Bolza1904}. His book contains the first integral for $f_t=0$ with the catenaries \cite[\S7, pp.~27--28]{Bolza1904}, the condition of Legendre \cite[\S11, pp.~46--47]{Bolza1904}, the condition at an end that moves on a curve \cite[\S23, p.~106]{Bolza1904}, and the multiplier for
+He also proves that the second derivative exists where $f_{pp}\neq0$, and says that Hilbert pointed out this question in lectures of 1899 \cite[\S6, pp.~24--26]{Bolza1904}. His book contains the first integral for $f_t=0$ with the catenaries \cite[\S7, pp.~27--28]{Bolza1904}, the condition of Legendre \cite[\S11, pp.~46--48]{Bolza1904}, the condition at an end that moves on a curve \cite[\S8, p.~36]{Bolza1904}, and the multiplier for
 integral constraints with the example of the circle \cite[\S39, pp.~206--211]{Bolza1904}.
 
 Hadamard treats functions with several components and constraints at every point, where the multiplier is a function \cite[no.~121~bis, pp.~132--134]{Hadamard1910}, and several integral constraints \cite[nos.~174--187]{Hadamard1910}.

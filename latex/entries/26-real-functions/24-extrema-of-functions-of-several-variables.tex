@@ -20,6 +20,7 @@ This page contains the following statements.
 \item Corollary~\ref{cor:second-derivative-test-two-variables}: the test for functions of two variables.
 \item Example~\ref{ex:degenerate-critical-points}: critical points that the test does not decide.
 \item Theorem~\ref{thm:global-extrema-several-variables} and Example~\ref{ex:global-extrema-computed}: greatest and least values.
+\item Corollary~\ref{cor:lagrange-multipliers-on-a-level-set}: Lagrange multipliers for extrema under constraints.
 \item Theorem~\ref{thm:second-order-conditions-on-a-level-set}: conditions of the second order for extrema under constraints.
 \item Theorem~\ref{thm:bordered-hessian-test}: the test with the determinants of the bordered Hessian matrix.
 \item Example~\ref{ex:extrema-with-constraints-computed} and Example~\ref{ex:regression-line}: eigenvalues, products with a given sum, and the line of least squares.
@@ -29,7 +30,7 @@ This page contains the following statements.
 $\nabla^2f(a)$ are those of Definition~\ref{def:gradient-on-a-hilbert-space}: their entries are the partial derivatives $\partial_if(a)$ and $\partial_i\partial_jf(a)$. Differentiability is that of
 Definition~\ref{def:differentiability-normed-spaces}, and functions that are twice differentiable at a point and functions of class $C^k$ are those of Definition~\ref{def:higher-frechet-derivatives}. Local maxima and minima are those of
 Definition~\ref{def:local-extremum}. Functions whose partial derivatives up to the order $k$ exist and are continuous are of class $C^k$, by Theorem~\ref{thm:partial-derivatives}. Matrices are real. The existence of solutions of equations, and
-multipliers, are on Page~\ref{sec:inverse-implicit-functions}.
+multipliers for maps between Banach spaces, are on Page~\ref{sec:inverse-implicit-functions}.
 
 \subsection{Critical points}
 
@@ -126,7 +127,7 @@ Sylvester's criterion (Theorem~\ref{thm:sylvester-criterion}) describes the posi
 
 \begin{theorem}[Necessary condition of the second order]\label{thm:second-order-necessary-condition}
 \uses{def:local-extremum, def:gradient-on-a-hilbert-space, def:indefinite-matrix}
-\earliest{\cite[no.~134, pp.~196--197]{GenocchiPeano1884} (for continuous second derivatives)}
+\earliest{\cite[no.~134, pp.~196--197]{GenocchiPeano1884} (for continuous second derivatives; the proof uses only their values at $a$)}
 Let $f\colon U\to\mathbb{R}$ be twice differentiable at $a\in U$. If $f$ has a local minimum at $a$, then $\nabla f(a)=0$ and $\nabla^2f(a)$ is positive semidefinite. If $f$ has a local maximum at $a$, then $\nabla f(a)=0$ and $\nabla^2f(a)$ is
 negative semidefinite.
 \end{theorem}
@@ -139,8 +140,8 @@ $\varphi'(t)=\nabla f(a+th)\cdot h$, and $\varphi''(0)=h\cdot\nabla^2f(a)h$. By 
 
 \begin{theorem}[Second derivative test]\label{thm:second-derivative-test-several-variables}
 \uses{def:critical-point-and-saddle-point, def:indefinite-matrix, def:local-extremum}
-\earliest{\cite[no.~135, p.~197]{GenocchiPeano1884} (items (1) and (2), and the absence of an extremum in (3), for the first term of any order in Taylor's formula)}
-\origin{\cite[Theorem~13.10, p.~378]{Apostol1974} (for second derivatives that are continuous at $a$)}
+\earliest{\cite[nos.~166--167, pp.~160--163]{ValleePoussin1914} (without the bound in (1); for more than two variables the proof is a sketch)}
+\otherhypotheses{\cite[no.~135, p.~197]{GenocchiPeano1884} for continuous derivatives and the first term of any order in Taylor's formula; \cite[Theorem~13.10, p.~378]{Apostol1974} for second derivatives that exist near $a$ and are continuous at $a$}
 Let $f\colon U\to\mathbb{R}$ be twice differentiable at a critical point $a\in U$, and let $A=\nabla^2f(a)$.
 \begin{enumerate}
 \item If $A$ is positive definite, then $f$ has a strict local minimum at $a$. More precisely, if $\lambda$ is the least eigenvalue of $A$ and $\mu<\lambda$, then $f(x)\ge f(a)+\frac\mu2|x-a|^2$ for all $x$ in a neighbourhood of $a$.
@@ -167,8 +168,8 @@ whether there is an extremum (Example~\ref{ex:degenerate-critical-points}).
 
 \begin{corollary}[Test for two variables]\label{cor:second-derivative-test-two-variables}
 \uses{thm:second-derivative-test-several-variables}
-\earliest{\cite[nos.~135--136, pp.~197--199]{GenocchiPeano1884} (items (1) and (2))}
-\origin{\cite[Theorem~13.11, p.~379]{Apostol1974}}
+\earliest{\cite[no.~166, pp.~160--162]{ValleePoussin1914}}
+\otherhypotheses{\cite[nos.~135--136, pp.~197--199]{GenocchiPeano1884} for continuous second derivatives, items (1) and (2); \cite[Theorem~13.11, p.~379]{Apostol1974} for continuous second derivatives}
 Let $U\subseteq\mathbb{R}^2$ be open, let $f\colon U\to\mathbb{R}$ be twice differentiable at a critical point $a\in U$, and let
 \[
 A=\partial_1^2f(a),\qquad B=\partial_1\partial_2f(a),\qquad C=\partial_2^2f(a),\qquad\Delta=AC-B^2.
@@ -196,7 +197,7 @@ For the function $f(x,y)=x^3+y^3-3xy$ we have $A=6x$, $B=-3$, $C=6y$, and $\Delt
 
 \begin{example}[Critical points that the test does not decide]\label{ex:degenerate-critical-points}
 \uses{thm:second-derivative-test-several-variables, cor:second-derivative-test-two-variables}
-\origin{\cite[Annotations to nos.~133--136]{GenocchiPeano1884} (the function $(y^2-2px)(y^2-2qx)$, which is similar to the one in (2)); \cite[Section~13.5, pp.~376--377]{Apostol1974} (the function in (2))}
+\origin{\cite[Annotations to nos.~133--136]{GenocchiPeano1884} (the function $(y^2-2px)(y^2-2qx)$, which is similar to the one in (2)); \cite[Section~13.6, pp.~376--377]{Apostol1974} (the function in (2))}
 \begin{enumerate}
 \item The functions $x^2+y^4$, $x^2$, $x^2-y^4$, and $x^2+y^3$ have the critical point $(0,0)$, and the same Hessian matrix there, with $A=2$ and $B=C=0$. The first one has a strict local minimum at $(0,0)$, the second one a local minimum that is not strict, and for the third
   and the fourth one $(0,0)$ is a saddle point, because their values on the $y$-axis are $-y^4$ and $y^3$, and the values on the $x$-axis are $x^2$.
@@ -255,19 +256,38 @@ For greatest values one applies the theorem to $-f$. A function of class $C^2$ o
 
 \subsection{Extrema under constraints}
 
-Let $g_1,\dots,g_m\colon U\to\mathbb{R}$ be functions of class $C^1$ with $1\le m<n$, and let $M$ be the set of the points $x\in U$ with $g_1(x)=\dots=g_m(x)=0$. Let $a\in M$ be a point at which the gradients $\nabla g_1(a),\dots,\nabla g_m(a)$ are linearly
-independent. If the restriction to $M$ of a function $f\colon U\to\mathbb{R}$ of class $C^1$ has a local extremum at $a$, then by Theorem~\ref{thm:lagrange-multipliers}(2) there are numbers $\lambda_1,\dots,\lambda_m$ with
+Now the variables are bound by equations, and a function is compared only with its values at the other solutions of these equations. At an extremum its gradient need not be $0$. It is a combination of the gradients of the
+functions in the equations.
+
+\begin{corollary}[Lagrange multipliers in $\mathbb{R}^n$]\label{cor:lagrange-multipliers-on-a-level-set}
+\uses{def:local-extremum, def:gradient-on-a-hilbert-space, def:higher-frechet-derivatives}
+\earliest{\cite[no.~138, pp.~202--203]{GenocchiPeano1884} (the existence of the multipliers; the computation is for three variables and one equation, and the other cases are said to be similar)}
+\origin{\cite[Theorem~13.12, pp.~381--382]{Apostol1974} (the existence of the multipliers; their uniqueness is the linear independence of the gradients)}
+\otherhypotheses{\cite[Chapter~VI, \S71, pp.~98--100]{Hancock1917} for functions given by power series}
+Let $1\le m<n$, let $f,g_1,\dots,g_m\colon U\to\mathbb{R}$ be functions of class $C^1$, and let $M=\{x\in U:g_1(x)=\dots=g_m(x)=0\}$. Let $a\in M$ be a point at which the gradients $\nabla g_1(a),\dots,\nabla g_m(a)$ are linearly independent.
+If the restriction of $f$ to $M$ has a local extremum at $a$, then there are numbers $\lambda_1,\dots,\lambda_m\in\mathbb{R}$ with
 \begin{equation}\label{eq:multipliers-for-a-level-set}
 \nabla f(a)=\lambda_1\nabla g_1(a)+\dots+\lambda_m\nabla g_m(a),
 \end{equation}
-and they are unique. In other words, $a$ is a critical point of $f-\sum_j\lambda_jg_j$. To find the points $a$, one solves the $n+m$ equations \eqref{eq:multipliers-for-a-level-set} and $g_1(a)=\dots=g_m(a)=0$ for the $n+m$ unknown coordinates of $a$ and
-numbers $\lambda_j$. The second derivatives of the same function decide whether there is an extremum.
+and they are unique. In other words, $a$ is a critical point of $f-\sum_j\lambda_jg_j$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:lagrange-multipliers, thm:continuous-derivatives, prop:derivative-linear-bilinear}
+The functions $f$ and $g_j$ are strictly differentiable at $a$ by Theorem~\ref{thm:continuous-derivatives}(2), and so is the map $g=(g_1,\dots,g_m)\colon U\to\mathbb{R}^m$ by Proposition~\ref{prop:derivative-linear-bilinear}(3). The derivatives
+$h\mapsto\nabla g_j(a)\cdot h$ are linearly independent, because the gradients are. So Theorem~\ref{thm:lagrange-multipliers}(2), applied to the map $g$ and the function $f$, shows that the derivative $h\mapsto\nabla f(a)\cdot h$ is a linear
+combination of them. This is \eqref{eq:multipliers-for-a-level-set}. The numbers $\lambda_j$ are unique, again because the gradients are linearly independent.
+\end{proof}
+
+To find the points $a$, one solves the $n+m$ equations \eqref{eq:multipliers-for-a-level-set} and $g_1(a)=\dots=g_m(a)=0$ for the $n+m$ unknown coordinates of $a$ and numbers $\lambda_j$. The second derivatives of the function $f-\sum_j\lambda_jg_j$
+often decide whether there is an extremum at such a point.
 
 \begin{theorem}[Conditions of the second order on a level set]\label{thm:second-order-conditions-on-a-level-set}
 \uses{def:local-extremum, def:gradient-on-a-hilbert-space, def:higher-frechet-derivatives}
-\origin{\cite[Chapter~VI, \S\S74--76 and~88--89, pp.~101--103 and~114--117]{Hancock1917}}
-Let $1\le m<n$, let $f,g_1,\dots,g_m\colon U\to\mathbb{R}$ be of class $C^2$, let $M=\{x\in U:g_1(x)=\dots=g_m(x)=0\}$, and let $a\in M$ be a point at which $\nabla g_1(a),\dots,\nabla g_m(a)$ are linearly independent. Suppose that
-\eqref{eq:multipliers-for-a-level-set} holds with the numbers $\lambda_1,\dots,\lambda_m$. Let
+\earliest{\cite[nos.~175--176, pp.~176--178]{ValleePoussin1914} (items (2) and (3); the test for independent variables is applied to $f$ as a function of $n-m$ of the variables, and the second differential is computed with $f-\sum_j\lambda_jg_j$)}
+\otherhypotheses{\cite[Chapter~VI, \S\S74--76, pp.~102--103, and \S\S88--89, pp.~114--116]{Hancock1917} for functions given by power series, item (2)}
+Let $1\le m<n$, let $f,g_1,\dots,g_m\colon U\to\mathbb{R}$ be of class $C^2$, let $M=\{x\in U:g_1(x)=\dots=g_m(x)=0\}$, and let $a\in M$ be a point at which $\nabla g_1(a),\dots,\nabla g_m(a)$ are linearly independent. Let
+$\lambda_1,\dots,\lambda_m$ be numbers with $\nabla f(a)=\lambda_1\nabla g_1(a)+\dots+\lambda_m\nabla g_m(a)$, and let
 \[
 A=\nabla^2f(a)-\sum_{j=1}^m\lambda_j\nabla^2g_j(a),\qquad T=\{h\in\mathbb{R}^n:\nabla g_j(a)\cdot h=0\text{ for }1\le j\le m\}.
 \]
@@ -352,15 +372,15 @@ When the first $m$ columns of the remaining matrix are exchanged with the last $
 (3) If $\det H_n\ne0$, then $\det E\ne0$. So $E$ is positive definite, negative definite, or indefinite by Lemma~\ref{lem:quadratic-form-and-eigenvalues}.
 \end{proof}
 
-For two variables and one constraint $g=0$ there is only one determinant. With $L=f-\lambda g$ it is
+For two variables and one constraint $g=0$ there is only one determinant. Let $a$ be a point with $g(a)=0$, $\nabla g(a)\ne0$, and $\nabla f(a)=\lambda\nabla g(a)$. With $L=f-\lambda g$ the determinant is
 \[
 D=\det\begin{pmatrix}0&\partial_1g&\partial_2g\\\partial_1g&\partial_1^2L&\partial_1\partial_2L\\\partial_2g&\partial_1\partial_2L&\partial_2^2L\end{pmatrix},
 \]
-taken at the point $a$. If $D<0$, then $f$ has a strict local minimum on the curve $g=0$ at $a$, and if $D>0$, a strict local maximum. In this case it is enough that $\nabla g(a)\ne0$, because $D$ does not change when the variables are
-exchanged.
+taken at the point $a$. If $D<0$, then $f$ has a strict local minimum on the curve $g=0$ at $a$, and if $D>0$, a strict local maximum. It does not matter which one of the numbers $\partial_1g(a)$ and $\partial_2g(a)$ is different from $0$,
+because $D$ does not change when the variables are exchanged.
 
 \begin{example}[Extrema under constraints]\label{ex:extrema-with-constraints-computed}
-\uses{thm:second-order-conditions-on-a-level-set, thm:bordered-hessian-test, thm:lagrange-multipliers, thm:global-extrema-several-variables, lem:quadratic-form-and-eigenvalues}
+\uses{thm:second-order-conditions-on-a-level-set, thm:bordered-hessian-test, cor:lagrange-multipliers-on-a-level-set, thm:global-extrema-several-variables, lem:quadratic-form-and-eigenvalues}
 \origin{\cite[no.~137, pp.~199--201]{GenocchiPeano1884} (the greatest value of a product of powers with a given sum, which contains (3))}
 \begin{enumerate}
 \item Let $f(x,y)=x+2y$ and $g(x,y)=x^2+y^2-5$. The equations $1=2\lambda x$, $2=2\lambda y$, and $x^2+y^2=5$ have the solutions $(1,2)$ with $\lambda=\frac12$, and $(-1,-2)$ with $\lambda=-\frac12$. At $(1,2)$ we have
@@ -372,7 +392,7 @@ exchanged.
   eigenvalue, and $f(a)=\lambda$. The Hessian matrix of $f-\lambda g$ is $2(A-\lambda1_n)$, and $T$ is the set of the vectors orthogonal to $a$. It is spanned by eigenvectors of $A$. So if $\lambda$ is neither the least nor the greatest eigenvalue, then $f$ has no
   local extremum on the sphere at $a$. If $\lambda$ is the least eigenvalue and the space of its eigenvectors has dimension $1$, then $f$ has a strict local minimum on the sphere at $a$.
 \item Let $s>0$, and let $f(x)=x_1x_2\cdots x_n$ on the set $K$ of the points $x$ with $x_i\ge0$ for all $i$ and $x_1+\dots+x_n=s$, where $n\geq2$. The set $K$ is compact, so $f$ has a greatest value on it. It is positive, so it is taken at a point $a$ with
-  $a_i>0$ for all $i$. By \eqref{eq:multipliers-for-a-level-set} with $g(x)=x_1+\dots+x_n-s$ we have $\frac{f(a)}{a_i}=\lambda$ for all $i$. So all $a_i$ are equal to $\frac sn$, and the greatest value is $(\frac sn)^n$. This is the inequality
+  $a_i>0$ for all $i$. By Corollary~\ref{cor:lagrange-multipliers-on-a-level-set} with $g(x)=x_1+\dots+x_n-s$ we have $\frac{f(a)}{a_i}=\lambda$ for all $i$. So all $a_i$ are equal to $\frac sn$, and the greatest value is $(\frac sn)^n$. This is the inequality
   $(x_1\cdots x_n)^{1/n}\le\frac1n(x_1+\dots+x_n)$ between the geometric and the arithmetic mean.
 \end{enumerate}
 \end{example}
@@ -399,12 +419,13 @@ So it is positive definite by Theorem~\ref{thm:sylvester-criterion}, $F$ is stri
 
 The treatise of Genocchi on the differential calculus, which Peano published in 1884 with many additions, gives proofs of the
 necessary and of the sufficient conditions for several variables \cite[nos.~133--136, pp.~195--199]{GenocchiPeano1884}. Peano introduces there definite and indefinite forms of any degree and proves that the remainder in Taylor's formula is small in comparison with
-a definite form \cite[no.~130, pp.~185--190]{GenocchiPeano1884}. In the annotations he criticises the rules in several textbooks of his time and refutes them with the function $(y^2-2px)(y^2-2qx)$ \cite[Annotations to nos.~133--136]{GenocchiPeano1884}. The method of multipliers for extrema under constraints is in the same book \cite[no.~138, pp.~202--203]{GenocchiPeano1884}.
+a definite form \cite[no.~130, pp.~185--190]{GenocchiPeano1884}. In the annotations he criticises the rules in several textbooks of his time, and refutes one of them with the function $(y^2-2px)(y^2-2qx)$ \cite[Annotations to nos.~133--136]{GenocchiPeano1884}. The method of multipliers for extrema under constraints is in the same book \cite[no.~138, pp.~202--203]{GenocchiPeano1884}.
 
-Hancock's book of 1917 reduces the question for extrema under constraints to the sign of a quadratic form on the solutions of linear equations. It decides this by the signs of the roots of an equation with a determinant, and gives an
+De la Vallée Poussin points out in his \emph{Cours d'analyse} that the test needs the second derivatives only at the point itself, if the first derivatives are differentiable there \cite[no.~166, pp.~160--162]{ValleePoussin1914}. For extrema under constraints he shows that the second differential of
+$f$ can be computed with the function $f-\sum_j\lambda_jg_j$ \cite[no.~176, pp.~177--178]{ValleePoussin1914}. Hancock's book of 1917 reduces the question for extrema under constraints to the sign of a quadratic form on the solutions of linear equations. It decides this by the signs of the roots of an equation with a determinant, and gives an
 argument of Weierstrass that all its roots are real \cite[Chapter~VI, pp.~96--117]{Hancock1917}.
 
-The second derivative test and Example~\ref{ex:degenerate-critical-points}(2) are in the textbook of Apostol \cite[Sections~13.5 and~13.6]{Apostol1974}. Taylor's formula with the integral remainder is in the one of Knapp \cite[Theorem~3.11]{Knapp2016c}.
+The second derivative test, Example~\ref{ex:degenerate-critical-points}(2), and Corollary~\ref{cor:lagrange-multipliers-on-a-level-set} are in the textbook of Apostol \cite[Sections~13.6 and~13.7]{Apostol1974}. Taylor's formula with the integral remainder is in the one of Knapp \cite[Theorem~3.11]{Knapp2016c}.
 
 % formalisation-note
 

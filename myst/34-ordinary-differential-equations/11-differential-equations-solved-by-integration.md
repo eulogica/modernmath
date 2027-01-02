@@ -91,7 +91,8 @@ Let $y\colon I_1\to J$ be a solution with $y(t_0)=x_0$. Since $A$ is continuous 
 By (2) $y(t_1)$ is the limit of $x(t)$ as $t\to t_1$, which is not in $J$, a contradiction. So $I_1\subseteq I_0$, and $y$ is the restriction of $x$ by (2).
 :::
 
-Without the Lipschitz condition a solution can reach a zero of $g$ after a finite time, and then it can often be continued in several ways ({prf:ref}`ex-model-equations-of-first-order`(4)).
+Without the Lipschitz condition a solution can reach a zero of $g$ after a finite time. Then solutions with different values at an earlier time can agree from some time on ({prf:ref}`ex-model-equations-of-first-order`(4)). A solution can also leave a zero of $g$ in several ways. For
+example, $x'=2\sqrt{|x|}$ with $x(0)=0$ has the solution $0$, and for every $c\ge0$ the solution that is $0$ for $t\le c$ and $(t-c)^2$ for $t\ge c$.
 
 :::{prf:theorem} Autonomous equations on the line
 :label: thm-autonomous-equations-on-the-line
@@ -412,7 +413,7 @@ The same methods are in the second, fifth, and sixth chapters of the book of Inc
 Bernoulli the year 1695, and for the one of Riccati the year 1724 (Sections 2.14 and 2.15, pp.
 22–25 of {cite}`Ince1927`). Ince finds special solutions of linear equations with constant
 coefficients by computing with polynomials in the operator of differentiation (Section 6.2, pp.
-137–139 of {cite}`Ince1927`), as in the proof of {prf:ref}`thm-undetermined-coefficients`.
+138–140 of {cite}`Ince1927`), as in the proof of {prf:ref}`thm-undetermined-coefficients`.
 
 Recent textbooks add the question on which interval a solution exists. The time of blow-up of an
 autonomous equation is computed in the book of Teschl (Section 1.3 of {cite}`Teschl2012`), which
