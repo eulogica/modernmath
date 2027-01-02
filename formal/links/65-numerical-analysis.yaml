@@ -312,3 +312,34 @@ thm:order-conditions-for-multistep-methods:
       and the last claim. The condition with the logarithm, the definition of the order by smooth
       functions, and the formula with the error constant are not covered.
     checked: 2027-01-02
+
+# 09-absolute-stability
+
+def:stability-function-and-region:
+  - decl: TauCeti.ButcherTableau.anStabilityFunction
+    source: tauceti
+    match: related
+    note: >-
+      The declaration is the function K(Z) for the equation x' = λ(t)x, with a separate number for
+      each stage. If all these numbers are equal to z, it is R(z). The region of absolute stability
+      was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+def:b-stability-and-algebraic-stability:
+  - decl: [TauCeti.ButcherTableau.algStabMatrix, TauCeti.ButcherTableau.IsAlgebraicallyStable, TauCeti.ButcherTableau.IsBNStable]
+    source: tauceti
+    match: definition
+    note: >-
+      In the library BN-stability refers only to the space ℂ, and the right-hand side need not be
+      continuous. B-stability for autonomous equations is not defined there.
+    checked: 2027-01-02
+
+thm:algebraic-stability:
+  - decl: [TauCeti.ButcherTableau.norm_add_weighted_sum_sq, TauCeti.ButcherTableau.norm_sub_le_of_isAlgebraicallyStable, TauCeti.ButcherTableau.isANStable_of_isAlgebraicallyStable, TauCeti.ButcherTableau.isBNStable_iff_isAlgebraicallyStable]
+    source: tauceti
+    match: partial
+    note: >-
+      These are (1), the BN-stability and the bound for R(z) in (2), and (3) under a stronger
+      hypothesis, since BN-stability in the library also refers to right-hand sides that are not
+      continuous. The claim on A-stability for positive weights is not covered.
+    checked: 2027-01-02
