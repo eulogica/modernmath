@@ -3841,8 +3841,10 @@ thm:schroeder-bernstein:
     note: >-
       The first declaration is the version with a relation R that contains the graph of f and the converse of the
       graph of g; with R(x, y) meaning "y = f(x) or x = g(y)" it is the first assertion of the page. The other two
-      give the bijection alone.
-    checked: 2026-12-17
+      give the bijection alone. The page takes the greatest fixed point of Φ and the proof in Mathlib the least
+      one; the bijections can differ, and each has the property stated. The proof of the page does not use the
+      axiom of choice; the proof in Mathlib uses Classical.choice.
+    checked: 2027-01-01
 
 def:cardinality:
   - decl: [Cardinal, Cardinal.mk, Cardinal.ord, Ordinal.IsInitial, Cardinal.aleph0]
@@ -3998,12 +4000,13 @@ prop:extending-finite-injections:
     checked: 2026-12-17
 
 prop:countable-sets:
-  - decl: [Cardinal.mk_le_aleph0_iff, Set.countable_iff_exists_injective, Set.countable_iff_exists_surjective, Cardinal.denumerable_iff, Set.Countable.mono, Set.Countable.image, Cardinal.aleph0_add_nat, Cardinal.nat_mul_aleph0, Cardinal.aleph0_add_aleph0, Cardinal.aleph0_mul_aleph0, Set.Countable.prod, Set.countable_iUnion, Cardinal.mk_int, Cardinal.mkRat]
+  - decl: [Cardinal.mk_le_aleph0_iff, Set.countable_iff_exists_injective, Set.countable_iff_exists_surjective, Set.countable_empty, Cardinal.denumerable_iff, Set.Countable.mono, Set.Countable.image, Cardinal.aleph0_add_nat, Cardinal.nat_mul_aleph0, Cardinal.aleph0_add_aleph0, Cardinal.aleph0_mul_aleph0, Set.Countable.prod, Set.countable_iUnion, Cardinal.mk_int, Cardinal.mkRat]
     match: same
     note: >-
       The items in the order of the list. The statements for sets are in Mathlib.Data.Set.Countable, the others
-      are equalities of cardinals.
-    checked: 2026-12-17
+      are equalities of cardinals. In (1), Set.countable_iff_exists_surjective is for a nonempty set, and
+      Set.countable_empty is the case of the empty set.
+    checked: 2027-01-01
 
 # 54 Arithmetic of infinite cardinals
 
@@ -4527,9 +4530,12 @@ thm:fixed-points-iteration:
     note: >-
       The first four declarations are (1), the next two are (2), the next two are (3), the next
       four are (4), and the last four are (5), the last two without naming the ordinal. The ordinal κ of the page is ord (succ #α). The
-      declarations with gfpApprox in place of lfpApprox are the statements for the downward
-      iterates.
-    checked: 2026-12-22
+      statements for the downward iterates are the declarations of the same namespace with gfpApprox
+      in place of lfpApprox, except that gfpApprox_anti_right corresponds to lfpApprox_mono_right,
+      le_gfpApprox_of_mem_fixedPoints to lfpApprox_le_of_mem_fixedPoints, and
+      prevFixed_eq_iInf_gfpApprox to nextFixed_eq_iSup_lfpApprox. The downward iteration in (5)
+      starts at ⊤.
+    checked: 2027-01-01
   - decl: [OrderHom.lfp, OrderHom.isLeast_lfp, OrderHom.isGreatest_gfp]
     match: related
     note: >-

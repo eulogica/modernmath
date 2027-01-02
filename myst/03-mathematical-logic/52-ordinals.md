@@ -4,37 +4,25 @@ description: "An ordinal is the set of all smaller ordinals, and every well-orde
 (sec-ordinals)=
 # Ordinals
 
-A well-ordered set is a linearly ordered set in which every nonempty subset has a
-least element. Of two well-ordered sets one is always isomorphic to an initial
-segment of the other, and in one way only. The ordinals are chosen representatives of
-the well-ordered sets: an ordinal is the set of all smaller ordinals, every
-well-ordered set is isomorphic to exactly one ordinal, and definitions and proofs run
-along the ordinals by transfinite recursion and induction. This page sets out
-well-ordered sets and their comparison ({prf:ref}`def-well-order`,
-{prf:ref}`prop-well-order-rigidity`, {prf:ref}`thm-comparison-well-orders`,
-and {prf:ref}`cor-embedded-well-orders`); ordinals, order types, and suprema
-({prf:ref}`def-ordinal`, {prf:ref}`prop-ordinals-as-sets`,
-{prf:ref}`thm-order-type`, {prf:ref}`prop-successor-ordinals`
-and {prf:ref}`prop-order-type-comparison`, {prf:ref}`thm-burali-forti`,
-{prf:ref}`def-supremum-ordinals`, and
-{prf:ref}`prop-supremum-ordinals`), with the first infinite ordinal $\omega$
-({prf:ref}`prop-finite-ordinals`); transfinite induction and recursion
-({prf:ref}`thm-transfinite-induction`); the arithmetic of ordinals and the normal
-functions, which preserve suprema of nonempty sets of ordinals whenever the supremum
-belongs to their domain ({prf:ref}`def-ordinal-arithmetic` and
-{prf:ref}`def-normal-function`, {prf:ref}`rem-ordinal-power-zero`,
-{prf:ref}`prop-normal-function-basic` and {prf:ref}`prop-ordinal-arithmetic-laws`,
-{prf:ref}`thm-ordinal-division`, {prf:ref}`prop-ordinal-division-rules`,
-{prf:ref}`prop-omega-arithmetic`, and {prf:ref}`prop-limit-ordinal-arithmetic`, and
-{prf:ref}`ex-ordinal-arithmetic-failures`); the order types of sums and products of
-well-ordered sets ({prf:ref}`def-sum-product-orders` and
-{prf:ref}`prop-order-type-sum-product`) and the pairs of ordinals that commute under
-addition ({prf:ref}`prop-commuting-ordinals`); the enumeration of an unbounded class of
-ordinals ({prf:ref}`def-enumerating-function` and {prf:ref}`prop-enumerating-function`);
-and the consequences of the axiom of choice: the well-ordering theorem, Zorn's lemma,
-and the existence of maximal chains ({prf:ref}`thm-well-ordering`,
-{prf:ref}`def-chain-partial-order`, {prf:ref}`thm-zorn-lemma`,
-{prf:ref}`cor-maximal-chain`, and {prf:ref}`rem-ordinals-history`).
+An ordinal is the order type of a well-ordered set, that is, of a linearly ordered set in which
+every nonempty subset has a least element. If one new point is placed before all natural numbers,
+the order type is still $\omega$, that of the natural numbers; if it is placed after them, the
+order type is $\omega+1$, since the new ordered set has a greatest element. Every ordinal is the
+set of all smaller ordinals, every well-ordered set is isomorphic to exactly one ordinal, and
+definitions and proofs run along the ordinals by transfinite recursion and induction.
+
+This page contains the following parts.
+
+* [](#sec-well-ordered-sets) compares well-ordered sets: of two of them one is
+  isomorphic to an initial segment of the other, and in one way only.
+* [](#sec-order-types-transfinite-induction) defines ordinals, order types, and
+  suprema, and proves transfinite induction and recursion.
+* [](#sec-ordinal-arithmetic) defines the sum, the product, and the power of ordinals
+  and the normal functions, and proves the rules of arithmetic, with examples where the rules for
+  natural numbers fail.
+* [](#sec-enumerating-functions) enumerates the unbounded classes of ordinals.
+* [](#sec-well-ordering-zorn) derives the well-ordering theorem, Zorn's lemma, and the
+  existence of maximal chains from the axiom of choice.
 
 The page is set in Zermelo–Fraenkel set theory with the axiom of choice, and the
 axiom of choice is used only from {prf:ref}`thm-well-ordering` on. A
@@ -459,7 +447,10 @@ infinite.
 1. Let $G$ be a class function defined on the class of all sets. There is exactly
    one class function $F$ on $\mathrm{Ord}$ with $F(\alpha)=G(F|\alpha)$ for every
    ordinal $\alpha$, where $F|\alpha$ is the restriction of $F$ to $\alpha$.
-1. Let $a$ be a set and let $S$ and $L$ be class functions of two variables. There
+1. Let $a$ be a set, let $S$ be a class function of two variables such that
+   $S(\alpha,x)$ is defined for every ordinal $\alpha$ and every set $x$, and let $L$ be one
+   such that $L(\lambda,t)$ is defined for every limit ordinal $\lambda$ and every function
+   $t$ with domain $\lambda$. There
    is exactly one class function $F$ on $\mathrm{Ord}$ with $F(0)=a$,
    $F(\alpha+1)=S(\alpha,F(\alpha))$ for every ordinal $\alpha$, and
    $F(\lambda)=L(\lambda,F|\lambda)$ for every limit ordinal $\lambda$.
@@ -560,7 +551,7 @@ Let $F$ and $G$ be class functions from $\mathrm{Ord}$ to $\mathrm{Ord}$.
 1. If $F$ is normal and $\lambda$ is a limit ordinal, then $F(\lambda)$ is a limit
    ordinal.
 1. If $F$ is normal and $X$ is a nonempty set of ordinals, then
-   $F(\sup X)=\sup F(X)$.
+   $F(\sup X)=\sup_{\xi\in X}F(\xi)$.
 1. If $F$ and $G$ are normal, then $G\circ F$ is normal.
 1. If $F$ is normal and $\beta\geq F(0)$, then there is exactly one ordinal $\alpha$
    with $F(\alpha)\leq\beta<F(\alpha+1)$, and it is the greatest ordinal $\alpha$ with
@@ -586,12 +577,12 @@ $\beta<\alpha$ is possible, so $\alpha<\beta$.
 no greatest element, since $F(\xi)<F(\xi+1)$ and $\xi+1<\lambda$ for $\xi<\lambda$. The
 statement follows from {prf:ref}`prop-supremum-ordinals`(3).
 
-(4) If $X$ has a greatest element $\mu$, then $\sup X=\mu$ and $F(\mu)$ is the
-greatest element of $F(X)$. Otherwise $\lambda=\sup X$ is a limit ordinal and
+(4) Put $F[X]=\{F(\xi):\xi\in X\}$. If $X$ has a greatest element $\mu$, then $\sup X=\mu$
+and $F(\mu)$ is the greatest element of $F[X]$. Otherwise $\lambda=\sup X$ is a limit ordinal and
 $\xi<\lambda$ for every $\xi\in X$, by {prf:ref}`prop-supremum-ordinals`(3);
-hence $\sup F(X)\leq F(\lambda)$. If $\xi<\lambda$, then $\xi<\eta$ for some
-$\eta\in X$ and $F(\xi)<F(\eta)\leq\sup F(X)$; so
-$F(\lambda)=\sup_{\xi<\lambda}F(\xi)\leq\sup F(X)$.
+hence $\sup F[X]\leq F(\lambda)$. If $\xi<\lambda$, then $\xi<\eta$ for some
+$\eta\in X$ and $F(\xi)<F(\eta)\leq\sup F[X]$; so
+$F(\lambda)=\sup_{\xi<\lambda}F(\xi)\leq\sup F[X]$.
 
 (5) The composite is strictly increasing. If $\lambda$ is a limit ordinal, then (4) for
 $G$ and the set $X=\{F(\xi):\xi<\lambda\}$ gives
@@ -599,7 +590,7 @@ $G(F(\lambda))=G(\sup X)=\sup_{\xi<\lambda}G(F(\xi))$.
 
 (6) The class $A=\{\xi:F(\xi)\leq\beta\}$ contains $0$, and by (2) its elements
 satisfy $\xi\leq F(\xi)\leq\beta$. So $A$ is a nonempty set. Let $\alpha=\sup A$. By
-(4), $F(\alpha)=\sup F(A)\leq\beta$, so $\alpha$ is the greatest element of $A$, and
+(4), $F(\alpha)=\sup_{\xi\in A}F(\xi)\leq\beta$, so $\alpha$ is the greatest element of $A$, and
 $\beta<F(\alpha+1)$. If $F(\alpha')\leq\beta<F(\alpha'+1)$, then $\alpha'\leq\alpha$,
 and $F(\alpha)<F(\alpha'+1)$ gives $\alpha<\alpha'+1$ by (2); so $\alpha'=\alpha$.
 
@@ -1013,9 +1004,11 @@ $$
 :::
 
 :::{prf:proof}
-By {prf:ref}`thm-order-type`(2) let $V=\alpha$ and $W=\beta$ be ordinals. Define
-$f\colon\alpha\oplus\beta\to\alpha+\beta$ by $f(\xi)=\xi$ for $\xi\in\alpha$ and
-$f(\eta)=\alpha+\eta$ for $\eta\in\beta$. Since $\xi<\alpha\leq\alpha+\eta$ and
+By {prf:ref}`thm-order-type`(2) let $V=\alpha$ and $W=\beta$ be ordinals. Let
+$\iota_0\colon\alpha\to\alpha\oplus\beta$ and $\iota_1\colon\beta\to\alpha\oplus\beta$ be
+the two injections into the disjoint union. Define
+$f\colon\alpha\oplus\beta\to\alpha+\beta$ by $f(\iota_0(\xi))=\xi$ for $\xi\in\alpha$ and
+$f(\iota_1(\eta))=\alpha+\eta$ for $\eta\in\beta$. Since $\xi<\alpha\leq\alpha+\eta$ and
 $\eta\mapsto\alpha+\eta$ is strictly increasing, $f$ is strictly increasing, with
 values in $\alpha+\beta$. It is onto: if $\alpha\leq\zeta<\alpha+\beta$, then
 $\zeta=\alpha+\eta$ for some $\eta$ by {prf:ref}`thm-ordinal-division`(1), and
@@ -1026,6 +1019,7 @@ $\xi<\alpha$ and $\eta<\eta'$, then
 $$
 \alpha\eta+\xi<\alpha\eta+\alpha=\alpha(\eta+1)\leq\alpha\eta'.
 $$
+If $\xi<\xi'<\alpha$, then $\alpha\eta+\xi<\alpha\eta+\xi'$.
 Hence $g$ is strictly increasing, and, with $\eta'=\beta$, its values are smaller than
 $\alpha\beta$. It is onto: if $\zeta<\alpha\beta$, then $\alpha\geq1$ and
 $\zeta=\alpha\eta+\xi$ with $\xi<\alpha$ by {prf:ref}`thm-ordinal-division`(2), and
@@ -1070,8 +1064,10 @@ $\delta=\gamma k$ for some $\gamma$, $m$, and $k$. Hence $\beta=\gamma(m+k)$.
 Let $C$ be an unbounded class of ordinals. The *enumerating function* of $C$ is the
 class function $F_C$ on $\mathrm{Ord}$ defined by recursion
 ({prf:ref}`thm-transfinite-induction`(3)): $F_C(\alpha)$ is the least element of $C$
-that is greater than $F_C(\xi)$ for every $\xi<\alpha$. Such an element exists, because
-the set $\{F_C(\xi):\xi<\alpha\}$ has an upper bound and $C$ is unbounded. The class
+that is greater than $F_C(\xi)$ for every $\xi<\alpha$. Such an element exists: the class
+$\{F_C(\xi):\xi<\alpha\}$ is a set by replacement, so it has an upper bound
+({prf:ref}`prop-supremum-ordinals`(6)); as $C$ is unbounded, it has elements greater
+than this bound, and there is a least one ({prf:ref}`thm-order-type`(1)). The class
 $C$ is *closed* if $\sup X\in C$ for every nonempty set $X\subseteq C$.
 :::
 
@@ -1113,9 +1109,9 @@ $\sigma=\sup_{\xi<\lambda}F_C(\xi)$ is in $C$ and
 $F_C(\xi)<F_C(\xi+1)\leq\sigma$ for every $\xi<\lambda$; so
 $F_C(\lambda)\leq\sigma$. The reverse inequality holds because $F_C$ is strictly
 increasing. Conversely, let $F_C$ be normal and let $X\subseteq C$ be a nonempty set.
-By (1), $X=F_C(Y)$ for the class $Y=\{\alpha:F_C(\alpha)\in X\}$, which is bounded by
-$\sup X$ and so is a nonempty set. By {prf:ref}`prop-normal-function-basic`(4),
-$\sup X=F_C(\sup Y)\in C$.
+By (1), $X=\{F_C(\alpha):\alpha\in Y\}$ for the class $Y=\{\alpha:F_C(\alpha)\in X\}$, which
+is bounded by $\sup X$ and so is a nonempty set. By
+{prf:ref}`prop-normal-function-basic`(4), $\sup X=F_C(\sup Y)\in C$.
 :::
 
 (sec-well-ordering-zorn)=
@@ -1219,8 +1215,8 @@ it belongs to $\mathcal{F}$ and is equal to $M$.
 :label: rem-ordinals-history
 
 On the basis of the
-other axioms of set theory each of the statements of {prf:ref}`thm-well-ordering` and
-{prf:ref}`thm-zorn-lemma` is equivalent to the axiom of choice.
+other axioms of set theory each of the statements of {prf:ref}`thm-well-ordering`,
+{prf:ref}`thm-zorn-lemma`, and {prf:ref}`cor-maximal-chain` is equivalent to the axiom of choice.
 
 For the converse, let $\mathcal{A}$ be a set of nonempty sets. A well-order of
 $\bigcup\mathcal{A}$ gives a choice function on $\mathcal{A}$, whose value at $A$ is the
@@ -1231,7 +1227,9 @@ of them, and the union of a nonempty chain of them is again one of them. So eith
 (1) and (2) gives a maximal one, and so does (3), applied to the complements of the
 graphs in $\mathcal{A}\times\bigcup\mathcal{A}$. The domain of a maximal one is
 $\mathcal{A}$, since otherwise the function could be extended to one more element of
-$\mathcal{A}$.
+$\mathcal{A}$. By {prf:ref}`cor-maximal-chain` there is a maximal chain of these functions,
+and its union is a maximal one: a function that properly extends the union could be added to the
+chain.
 :::
 
 % history
@@ -1292,7 +1290,10 @@ is defined for nondecreasing sequences (Definition 2.17 of {cite}`Jech2003`). At
 sequence of the powers falls from $1$ to $0$ at the first step; here the supremum is taken over the
 positive exponents ({prf:ref}`rem-ordinal-power-zero`). For subsets of a regular uncountable
 cardinal in place of $\mathrm{Ord}$ the third part of {prf:ref}`prop-enumerating-function` is stated
-in Chapter 8 of {cite}`Jech2003`, after Lemma 8.2.
+in Chapter 8 of {cite}`Jech2003`, after Lemma 8.2. The fourth part of
+{prf:ref}`thm-transfinite-induction` is deduced from the third in the proof on this page; for a
+successor step that depends only on $F(\alpha)$, the existence of the function is Theorem 4.11,
+pp. 117–118, of {cite}`HrbacekJech1999`.
 
 % formalisation-note
 
@@ -1309,4 +1310,7 @@ the well-ordering theorem in `Mathlib/SetTheory/Cardinal/Order.lean` (by
 Johannes Hölzl, Mario Carneiro, and Floris van Doorn). In Mathlib an ordinal is an
 isomorphism class of well-ordered types of a fixed universe; such a class corresponds
 to the ordinal, in the sense of this page, to which its members are isomorphic, and
-the subsets of the type of ordinals play the part of the classes of ordinals.
+the subsets of the type of ordinals play the part of the classes of ordinals. That the
+recursion equations in the third and the fourth part of
+{prf:ref}`thm-transfinite-induction` determine the function is not stated separately
+there.

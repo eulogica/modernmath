@@ -57,8 +57,9 @@ nothing the second time.
     (journals_as_written()), and family names such as "von Neumann" are kept whole
     (names_in_full()).
 
-It fails (and the build with it) if a MyST statement has no LaTeX twin or the
-proofs of a page do not follow the LaTeX order.
+It fails (and the build with it) if the two versions of a page do not have the same
+statements, of the same kinds and in the same order, or the same number of proofs, or if
+its proofs do not follow the LaTeX order (check_statements(), check_proofs()).
 
 Usage: python3 tools/site_map.py        (from the myst/ folder or anywhere)
 """
@@ -447,9 +448,36 @@ def annotate(path, ctx):
     return numbered, linked, missing
 
 
+def check_statements(path, ctx):
+    """The kinds and labels of the statements of a page, and the number of its proofs,
+    against its LaTeX twin, in both directions: a statement or a proof that only one
+    version has, a change of kind and a change of order are each reported."""
+    stem, lines = layout.stem_of_myst(path), path.read_text(encoding="utf-8").split("\n")
+    if DONE in lines:
+        return []
+    myst, proofs = [], 0
+    for kind, _, i, j, _ in directives(lines):
+        if kind == "proof":
+            proofs += 1
+            continue
+        options = dict(OPTION.match(x).groups() for x in lines[i + 1:j])
+        myst.append((kind, options.get("label", "without a label").strip().replace("-", ":", 1)))
+    tex = [(s["kind"], s["label"]) for s in ctx.st.values() if s["file"] == stem]
+    odd = [f"{stem}: {name} only in {where}"
+           for mine, other, where in ((myst, tex, "MyST"), (tex, myst, "LaTeX"))
+           for name in (" ".join(x) for x in mine if mine.count(x) > other.count(x))]
+    if not odd and myst != tex:
+        k = next(n for n, pair in enumerate(zip(myst, tex)) if pair[0] != pair[1])
+        odd.append(f"{stem}: {myst[k][1]} stands where LaTeX has {tex[k][1]}")
+    if proofs != len(ctx.proofs.get(stem, [])):
+        odd.append(f"{stem}: {proofs} MyST proofs, {len(ctx.proofs.get(stem, []))} LaTeX proofs")
+    return odd
+
+
 def check_proofs(path, ctx):
     """The proof labels taken from the LaTeX twins, against the MyST text: each MyST
-    proof should follow its statement or name it in its title."""
+    proof should follow its statement or name it in its title, and a title that names
+    statements should name that one."""
     lines, expected = path.read_text(encoding="utf-8").split("\n"), list(ctx.proofs.get(layout.stem_of_myst(path), []))
     if DONE in lines:  # already annotated (and its proofs moved): nothing to check
         return []
@@ -465,9 +493,11 @@ def check_proofs(path, ctx):
             target = expected.pop(0)[0]
             # A proof away from its statement names it: "*Proof of {prf:ref}`thm-x`.*"
             first = next((x for x in lines[k + 1:k + 6] if x.strip() and not OPTION.match(x)), "")
-            named = re.findall(r"prf:ref\}`([^`<]+)`", m.group(2) + " " + first.split(".*")[0])
-            if target != last and myst_label(target) not in [n.strip() for n in named]:
-                odd.append(f"{layout.stem_of_myst(path)}: proof of {target} follows {last}")
+            title = first.split(".*")[0] if first.lstrip().startswith("*Proof") else ""
+            named = [n.strip() for n in re.findall(r"prf:ref\}`(?:[^`<]*<)?([^`<>]+)>?`", m.group(2) + " " + title)]
+            if myst_label(target) not in named and (named or target != last):
+                odd.append(f"{layout.stem_of_myst(path)}: proof of {target} follows {last}"
+                           + (f" and names {', '.join(named)}" if named else ""))
     return odd
 
 
@@ -647,7 +677,7 @@ def main():
     ctx = Context(src)
     entries = [ROOT / layout.myst_rel(s) for s in layout.stems() if not layout.is_intro(s)]
     intros = [ROOT / layout.myst_rel(s) for s in layout.stems() if layout.is_intro(s) and s != layout.FRONT]
-    odd = [x for path in entries for x in check_proofs(path, ctx)]
+    odd = [x for path in entries for x in check_statements(path, ctx) + check_proofs(path, ctx)]
     if not odd:
         print(f"Moved {relocate(entries, ctx)} proofs under their statements")
     total_n = total_l = 0
@@ -661,7 +691,7 @@ def main():
     if missing:
         print("Not matched with the LaTeX version:", ", ".join(missing))
     if odd:
-        print("Proofs to check (labels follow the LaTeX order):", "; ".join(odd))
+        print("The two versions differ (proof labels follow the LaTeX order):", "; ".join(odd))
     if missing or odd:
         # The two versions have drifted apart: fail, so that it is fixed before merging.
         sys.exit(1)

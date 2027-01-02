@@ -136239,6 +136239,14 @@
    "start": 438,
    "kind": "theorem"
   },
+  "Set.countable_empty": {
+   "file": "Mathlib/Data/Set/Countable.lean",
+   "module": "Mathlib.Data.Set.Countable",
+   "line": 155,
+   "end": 155,
+   "start": 155,
+   "kind": "theorem"
+  },
   "Set.countable_iUnion": {
    "file": "Mathlib/Data/Set/Countable.lean",
    "module": "Mathlib.Data.Set.Countable",

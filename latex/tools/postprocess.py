@@ -1393,9 +1393,8 @@ def main():
                 mine = rests_on_all(label)
                 labels = sorted({u for u in uses if u in items and u != label}, key=lambda x: items[x]["tag"])
                 if labels:
-                    body.append("<p>In Lean, its proof rests on the formalisations of " + ", ".join(
-                        f'<a href="tag/{items[u]["tag"]}.html">{html.escape(name_of(u))}</a>'
-                        + ("" if u in mine else " (not used here)") for u in labels) + ".</p>")
+                    body.append(formal.lean_dependencies_html(
+                        [(f'tag/{items[u]["tag"]}.html', name_of(u), u in mine) for u in labels]))
             against = ("ModernMath's own code" if src.get("kind") == "native"
                        else f'{html.escape(src["name"])} at commit {commit[:7]}')
             body.append(f'<p class="checked">Link checked on {html.escape(l["checked"])} against '
@@ -1415,18 +1414,14 @@ def main():
         Lean proof says, and how to check it (LEAN-PLAN.md, "What a certificate is")."""
         c = CERTS[label]
         at = c.get("modernmath", "")
-        n, rest = len(c.get("certified") or []), c.get("not_yet_proved") or []
-        what = ("ModernMath's own Lean library proves this result"
-                if c.get("coverage") == "full" else
-                f"ModernMath's own Lean library proves {n} of the {n + len(rest)} Lean statements "
-                "that formalise this result")
+        what = html.escape(formal.certificate_phrase(c))
         checks = c.get("checks") or {}
         others = [k for k, v in (checks.get("kernels") or {}).items()
                   if v == "success" and not k.startswith("Lean")]
         names = [f"<code>{html.escape(a)}</code>" for a in c.get("axioms") or []]
         axioms = layout.series(names)
         out = ['<h2 id="certificate">Certificate</h2>',
-               f'<p>{what}, and a machine checked the proof on {html.escape(c.get("issued", "")[:10])}: '
+               f'<p>{what} The certificate records a check on {html.escape(c.get("issued", "")[:10])}: '
                f'<code>{html.escape(checks.get("tool", "lake comparator --paranoid"))}</code> verified that '
                'each Lean theorem below proves exactly its statement in the statement file, using only '
                f'the axioms {axioms}, and Lean\'s kernel'
@@ -1436,25 +1431,12 @@ def main():
             code = f'theorem {d.get("decl", "")} {d.get("statement", "")}'
             out.append(f'<div class="lean-code"><pre class="lean"><code>{formal.highlighted(code)}'
                        '</code></pre></div>')
-        if rest:
-            out.append('<p>Not yet proved in Lean: '
-                       + ", ".join(f"<code>{html.escape(x)}</code>" for x in rest) + '.</p>')
-        its = "its Lean statement" if n == 1 else "its Lean statements"
+        out.append(formal.unproved_html(c))
         if c["counts"]:
-            out.append(f'<p>A person has read {its} against the result above (formal/reviews.yaml), '
-                       'so the result is flagged <span class="status-badge st-certified">Certified'
-                       '</span>.</p>')
-        elif c["reviewed"]:
-            out.append(f'<p>A person has read {its} against the result above (formal/reviews.yaml); '
-                       'until every Lean statement of the result is proved, the result keeps the '
-                       'flag that its sources give it.</p>')
+            out.append('<p>The current proof and independent review cover the result. '
+                       '<span class="status-badge st-certified">Certified</span>.</p>')
         else:
-            out.append(f'<p>No person has yet read {its} against the result above '
-                       '(formal/reviews.yaml), so the certificate shows that '
-                       + ("the Lean statement is" if n == 1 else "the Lean statements are")
-                       + ' proved, not that ' + ("it says" if n == 1 else "they say")
-                       + ' what the result says. Until a person has, the result keeps the flag '
-                       'that its sources give it.</p>')
+            out.append('<p>This certificate alone does not qualify the result for a certification flag.</p>')
         prov = c.get("provenance") or {}
         if c["authenticated"]:
             out.append('<p><b>Provenance.</b> When this site was built, the signed provenance of the '
@@ -1611,6 +1593,9 @@ def main():
                 line += f' {html.escape(status_reasons[label])}'
             line += ' <a href="status.html">How results are flagged</a>.'
             nodes += frag(f'<p class="status-line">{line}</p>')
+        elif status_reasons.get(label):
+            nodes += frag(f'<p class="status-line">This result has no flag. {html.escape(status_reasons[label])} '
+                          '<a href="status.html">How results are flagged</a>.</p>')
         nodes.append(block)
         if label in locs:
             path, line = locs[label]
@@ -1905,7 +1890,8 @@ def main():
         c = CERTS[label]
         n = len(c.get("certified") or [])
         m = n + len(c.get("not_yet_proved") or [])
-        coverage = "full" if c.get("coverage") == "full" else f"part ({n} of {m})"
+        coverage = f"{n} of {m}"
+        scope = ("complete" if c["counts"] else c["correspondence"]) if c["current"] else "pending"
         review = "reviewed" if c["reviewed"] else "not yet reviewed"
         provenance = "verified at build" if c["authenticated"] else "not verified"
         state = (f'{html.escape(c.get("issued", "")[:10])}'
@@ -1914,11 +1900,11 @@ def main():
                     if not c["stale"] and not c["consistent"] else ""))
         cert_rows.append(
             f'<tr><td><a href="tag/{items[label]["tag"]}.html#certificate">{items[label]["tag"]}</a></td>'
-            f'<td>{html.escape(name_of(label))}</td><td>{provenance}</td><td>{coverage}</td>'
+            f'<td>{html.escape(name_of(label))}</td><td>{provenance}</td><td>{coverage}</td><td>{scope}</td>'
             f'<td>{review}</td><td>{state}</td></tr>')
     cert_table = scroll_box(
         '<table class="tag-index cert-table"><thead><tr><th>Tag</th><th>Statement</th><th>Signed provenance</th>'
-        '<th>Lean statements proved</th><th>Review by a person</th><th>Issued</th></tr></thead><tbody>'
+        '<th>Lean targets</th><th>Page coverage</th><th>Statement review</th><th>Issued</th></tr></thead><tbody>'
         + "".join(cert_rows) + '</tbody></table>') if cert_rows else '<p>None yet.</p>'
     # ModernMath's own Lean code: every declaration of formal/lean/ModernMath, with its
     # review by a person and its way upstream (formal/LEDGER.md, formal/upstream.yaml).
@@ -1987,13 +1973,15 @@ def main():
         f'with the workflow <a href="{REPO}/blob/main/.github/workflows/recheck.yml">Check a '
         'certificate again</a> run from a fork of ModernMath on GitHub. A certificate makes the '
         'result <span class="status-badge '
-        'st-certified">Certified</span> once it covers all the Lean statements of the result, a '
-        'person has read them against the encyclopaedia (formal/reviews.yaml), its signed '
+        'st-certified">Certified</span> once it covers all the Lean statements of the result, '
+        'these give the whole result (formal/native-coverage.json), an independent person has read '
+        'them against the encyclopaedia (formal/reviews.yaml), its signed '
         'provenance is verified when the site is built, and it agrees with the repository (its '
         'tag, declarations, statements and configuration). These are separate facts, shown '
         'separately: the provenance says who issued it, the comparison that the proofs prove the '
-        'Lean statements, the coverage how many of them, and the review whether they say what the '
-        'result says. When its Lean files, the Lean toolchain or the pins of Mathlib or Tau Ceti '
+        'Lean statements, the targets how many of them are proved, the coverage how much of the '
+        'result they give, and the review whether an independent person agrees that they say what '
+        'the result says. When its Lean files, the Lean toolchain or the pins of Mathlib or Tau Ceti '
         'change, a certificate is <span class="lean-flag review-none">stale</span> and counts for '
         'nothing until the workflow issues a new one.</p>' + cert_table +
         '<h2 id="provenance">Where the Lean code comes from</h2>'
@@ -2067,8 +2055,8 @@ def main():
                       f'{html.escape(result_status.HELP[k])}.</li>' for k in result_status.ORDER)
     nodes = frag(
         '<h1>Flags of the results</h1>'
-        '<p>Every theorem, proposition, lemma, and corollary carries a flag that says what evidence '
-        'there is for it. The flag stands next to the statement, on its tag page, and in the map of '
+        '<p>A theorem, proposition, lemma, or corollary may carry a flag that says what evidence is '
+        'recorded here for it. The flag stands next to the statement, on its tag page, and in the map of '
         'its sub-area, and colours its outline in the proof trees and the dependency graphs by area:</p>'
         f'<ul>{meaning}</ul>'
         '<p>The flag is read off the sources at every build. A result is certified when one of its '
@@ -2082,11 +2070,12 @@ def main():
         'proof do not count. '
         'The Stacks Project, which is only online, is passed over where a published work is cited '
         'beside it, and counts as a preprint where none is. '
-        'A result whose statement cites nothing takes the flag of the works its proof cites. A few '
-        'short consequences proved here and attributed to no work have no flag. When a preprint is '
+        'A result whose statement cites nothing takes the flag of the works its proof cites. Some '
+        'results have no flag, such as the short consequences proved here and attributed to no work. '
+        'A formalisation note says which parts or special cases a linked declaration covers. When a preprint is '
         'published, its bibliography entry becomes a journal article, and the results that rest on '
         'it change flag at the next build. The editor can set the flag of a result whose sources do '
-        f'not decide it, with the reason (<a href="{REPO}/blob/{BRANCH}/references/status.yaml">'
+        f'not decide it, or take away a flag that would mislead, with the reason (<a href="{REPO}/blob/{BRANCH}/references/status.yaml">'
         'references/status.yaml</a>); its tag page then gives the reason.</p>'
         '<h2>By area</h2>'
         '<table class="tag-index status-table"><thead><tr><th>Area</th><th>Results</th>'
@@ -2094,7 +2083,7 @@ def main():
         + '<th>No flag</th></tr></thead><tbody>' + "".join(rows) + '</tbody></table>'
         '<h2>The results, flag by flag</h2>'
         + "".join(flag_list(k, result_status.LONG[k]) for k in result_status.ORDER)
-        + flag_list(None, "No flag: consequences proved here, attributed to no work")
+        + flag_list(None, "No flag, such as the consequences proved here and attributed to no work")
         + f'<p>How the flags are computed: <a href="{REPO}/blob/{BRANCH}/latex/tools/status.py">'
         'latex/tools/status.py</a>.</p>')
     set_main(soup, nodes, "Flags of the results")

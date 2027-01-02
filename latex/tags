@@ -21975,3 +21975,6 @@ Y0BY ex:empty-boxes
 943L rem:completeness-euclidean-space
 943M sec:intuitionistic-disjunction-property
 943N thm:intuitionistic-disjunction-property
+H7BK lem:one-vector-finitely-many-maps
+H7BL lem:combining-two-witnesses
+H7BM lem:one-witness-basic-pieces

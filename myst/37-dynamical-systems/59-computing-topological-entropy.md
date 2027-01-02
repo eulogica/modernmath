@@ -834,6 +834,16 @@ Bowen entropy depends on the metric: for the map $x\mapsto2x$ of $(0,\infty)$ it
 another metric with the same topology, for which the map is an isometry (Remark 15, p. 171 of {cite}`Walters1982`). The statements for
 arbitrary maps and for arbitrary subsets of uniform spaces have the form that they have in Tau Ceti.
 
+In 1968 Conze treated the expansive homeomorphisms and the positively expansive continuous maps of a compact metric space. On the model of
+the generating partitions of ergodic theory he introduced generators: open covers whose images under the powers of the homeomorphism, or
+whose inverse images under the iterates of the map, separate the points. He stated without proof that there is a generator if and only if
+the homeomorphism is expansive or the map is positively expansive, respectively (Definition 2 and Proposition, pp. A149–A150 of
+{cite}`Conze1968`). He proved that an open cover gives the entropy alone if the diameters of its successive joins tend to $0$, and he
+deduced that the entropy of these maps is finite and not less than the upper growth rate of the number of fixed points of the $n$th iterate
+(Lemma and Theorem, pp. A150–A151 of {cite}`Conze1968`). This is {prf:ref}`prop-periodic-points-and-entropy` for $F=X$ and for continuous
+maps of compact metric spaces. Bowen and Walters ascribe the inequality for expansive homeomorphisms to Conze, among others (p. 180 of
+{cite}`BowenWalters1972`), and Walters's book proves it (Theorem 8.16, p. 203 of {cite}`Walters1982`).
+
 In 1969 Keynes and Robertson characterised the expansive homeomorphisms of compact Hausdorff spaces by the existence of a generator, an open
 cover whose images under the powers of the homeomorphism separate the points (Definition 2.4, p. 52, and Theorem 3.2, p. 55 of
 {cite}`KeynesRobertson1969`). They proved that the entropy is given by this cover alone (Theorem 2.6, p. 53 of {cite}`KeynesRobertson1969`),
@@ -845,10 +855,7 @@ map of a compact metric space entropy-expansive if there is $\varepsilon>0$ such
 stay $\varepsilon$-close to a given orbit, and showed in 1972 that the entropy of such a map is the growth rate of the numbers
 $r_n(\varepsilon,X)$ for this $\varepsilon$ (Theorem 2.4, p. 327 of {cite}`Bowen1972EntropyExpansive`). Walters's book treats expansive
 homeomorphisms of compact metric spaces with generators, obtains the entropy from spanning and from separated sets whose radius is less than
-a quarter of an expansive constant, and concludes that it is finite (Theorem 7.11 and Corollary 7.11.1, p. 177 of {cite}`Walters1982`). The
-inequality between the entropy of an expansive homeomorphism of a compact metric space and the growth rate of the number of its periodic
-points is ascribed by Bowen and Walters to Conze, in 1968, among others {cite:p}`Conze1968`, (p. 180 of {cite}`BowenWalters1972`); we have
-not seen Conze's note. Walters's book proves it for compact metric spaces (Theorem 8.16, p. 203 of {cite}`Walters1982`).
+a quarter of an expansive constant, and concludes that it is finite (Theorem 7.11 and Corollary 7.11.1, p. 177 of {cite}`Walters1982`).
 
 Bounds by the dimension and the expansion of a map are known since 1965 for the entropy with respect to an invariant measure. In that year
 Kushnirenko showed that a diffeomorphism of a compact $n$-dimensional Riemannian manifold that preserves the normalised Riemannian measure

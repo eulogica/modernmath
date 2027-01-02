@@ -33,7 +33,7 @@ NAMESPACE = re.compile(r"^namespace\s+(\S+)", re.M)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ledger  # noqa: E402
-from certificate_checks import (declarations, dependency_lock, git_head, read_json, reconcile,
+from certificate_checks import (declarations, dependency_lock, git_head, local_inputs, read_json, reconcile,
                                 require, validate_certificate, validate_report)
 
 
@@ -115,8 +115,9 @@ def main():
         stmts = declarations(module_file(config["challenge_module"]).read_text(encoding="utf-8"))
         files = [module_file(config["challenge_module"]), module_file(config["solution_module"]),
                  config_path]
-        files += sorted((LEAN / "ModernMath" / "Defs").rglob("*.lean"))
-        sources = {f.relative_to(ROOT).as_posix(): sha256(f.read_text(encoding="utf-8")) for f in files}
+        inputs = local_inputs(ROOT, {f.relative_to(ROOT).as_posix() for f in files[:2]})
+        inputs.add(config_path.relative_to(ROOT).as_posix())
+        sources = {p: sha256((ROOT / p).read_text(encoding="utf-8")) for p in sorted(inputs)}
         # The reviews of the statement file's declarations that are current (ledger.py).
         stmt_file = module_file(config["challenge_module"]).relative_to(LEAN).as_posix()
         reviewed = {it["decl"]: it["review"] for it in ledger.classify(ledger.native(), ledger.reviews())

@@ -1009,12 +1009,16 @@ mixing of all orders (p. 334 of {cite}`Rokhlin1949`). A list of unsolved problem
 sets for the order $k$, and asks whether every mixing map is mixing of order $2$; the maps are bijective there (no. 10, pp. 98–99 of
 {cite}`Halmos1956`). According to a survey by de la Rue the question is Rokhlin's own. The survey adds that Rokhlin numbers the orders as it
 is done here, while most authors count the sets, so that they call the usual mixing property twofold mixing (p. 162 of {cite}`delaRue2023`).
-For actions of $\mathbb{Z}^2$ the answer is negative. Ledrappier found the example of {prf:ref}`thm-ledrappier-example` in 1978
-{cite:p}`Ledrappier1978`. We have not seen this paper. Kitchens and Schmidt report two examples from it: this one, and an action that is
-mixing, but not mixing of order $4$, for which the number at each point is the sum modulo $2$ of the numbers at its four neighbours
-(Examples 12.2(7) and (8), p. 733 of {cite}`KitchensSchmidt1989`). De la Rue describes the first one, with the sketch of a proof (Section
-1.2 of {cite}`delaRue2006`). Bergelson and Zelada report it as well, and define mixing of higher order for the actions of countable abelian
-groups (p. 2 of {cite}`BergelsonZelada2024`).
+For actions of $\mathbb{Z}^2$ the answer is negative, as Ledrappier showed in 1978. His example is the action by shifts on the compact group
+of the families of zeros and ones on $\mathbb{Z}^2$ in which the number at each point is the sum modulo $2$ of the numbers at its four
+neighbours. He proved that this action has Lebesgue spectrum, so that it is mixing, and he stated that its entropy is $0$. The same
+equations hold with the four points at the distance $2^n$ in the directions of the axes, for every $n$, and he deduced from this that the
+action is not mixing of all orders (pp. A561–A562 of {cite}`Ledrappier1978`). Kitchens and Schmidt note that it is not mixing of order $4$
+(Example 12.2(7), p. 733 of {cite}`KitchensSchmidt1989`). The example of {prf:ref}`thm-ledrappier-example`, in which the equations have
+three terms instead of five, bears Ledrappier's name, but it is not in this note. Kitchens and Schmidt ascribe it to the note as well
+(Example 12.2(8), p. 733 of {cite}`KitchensSchmidt1989`), and so do de la Rue, who describes it with the sketch of a proof (Section 1.2 of
+{cite}`delaRue2006`), and Bergelson and Zelada, who also define mixing of higher order for the actions of countable abelian groups (p. 2 of
+{cite}`BergelsonZelada2024`).
 
 For a single map the question is called open in the survey of de la Rue, which was published in 2019 and again in 2023 (pp. 149 and 162 of
 {cite}`delaRue2023`), and in a paper of Ryzhikov of February 2026 (p. 614 of {cite}`Ryzhikov2026`). For some classes of bijective maps of
