@@ -613,10 +613,17 @@ structure $(\mathbb{N},+,\cdot)$, whose theory is not decidable, has more defina
 Presburger, a student of Tarski, presented at the congress of the mathematicians of the Slavic
 countries in 1929 a proof that the theory of the integers with addition is complete, and that
 finitely many steps decide whether a sentence is a theorem of it ({cite}`Presburger1930`;
-pp. 67–68 of {cite}`Haase2018`). The proof reduces sentences to a normal form by the elimination of quantifiers, a method that Skolem
-and Langford had used before (p. 50, note 11 of {cite}`Tarski1951Decision`). Presburger states that the result remains true when the order is
-added. Haase's survey {cite:p}`Haase2018` describes the origin of the work and later decision
-procedures.
+pp. 67–68 of {cite}`Haase2018`). The paper is cited here by the pages of Stansifer's English
+translation (pp. 8–16 of {cite}`Stansifer1984`). Tarski had posed the problem, and Presburger dates
+the result to May 1928 (p. 8, note 1 of {cite}`Stansifer1984`). The theory is given by axioms, among
+them infinitely many on multiples and on division with remainder (pp. 9–11 of
+{cite}`Stansifer1984`). The proof is a sketch. It eliminates the quantifiers from formulas built from equations and congruences, a method that
+Skolem and Langford had used before (pp. 11–16, and p. 13, note 12 of
+{cite}`Stansifer1984`; p. 50, note 11 of {cite}`Tarski1951Decision`). In an addition to the paper
+Presburger states, without proof, that the theory remains complete when the order is added (p. 16 of
+{cite}`Stansifer1984`). The case of the natural numbers follows from this extension, since
+$\mathbb{N}$ is definable in $\mathbb{Z}$ with its order. Haase's survey {cite:p}`Haase2018`
+describes the origin of the work and later decision procedures.
 
 Semilinear sets come from the theory of formal languages. Parikh found them in a report of 1961,
 reprinted in 1966: the numbers of occurrences of the letters in the words of a context-free
