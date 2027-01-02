@@ -55,7 +55,7 @@ The decimal number $0.999\ldots$ is the sum $\sum_{n=1}^\infty\frac9{10^n}=\frac
 \begin{proposition}[Rules for convergent series]\label{prop:rules-for-convergent-series}
 \uses{def:convergent-series}
 \earliest{\cite[Chapter~VI, \S3, Theorem~5, p.~147]{Cauchy1821} for the sum of two series in item (1)}
-\origin{\cite[Theorem~3.47]{Rudin1976} for item (1); \cite[Theorems~8.8 and~8.13]{Apostol1974} for item (1) and the first statement in (4); \cite[Theorem~2.7.1]{Abbott2015} for item (1); \cite[Proposition~4.2]{Beals2004} for item (1)}
+\origin{\cite[Theorem~3.47]{Rudin1976} for item (1); \cite[Theorems~8.8 and~8.13]{Apostol1974} for item (1) and the first statement in (4); \cite[Theorem~2.7.1]{Abbott2015} for item (1); \cite[Theorem~4.2]{Beals2004} for item (1)}
 Let $(a_n)$ and $(b_n)$ be sequences of real numbers.
 \begin{enumerate}
 \item Let $\sum_{n=0}^\infty a_n=A$ and $\sum_{n=0}^\infty b_n=B$ converge. Then $\sum_{n=0}^\infty(\lambda a_n+\mu b_n)$ converges for all $\lambda,\mu\in\mathbb{R}$, and its sum is $\lambda A+\mu B$.
@@ -86,8 +86,8 @@ The converse in (4) fails for terms of both signs. The series $1-1+1-1+\cdots$ d
 
 \begin{theorem}[Cauchy's criterion for series]\label{thm:cauchy-criterion-series}
 \uses{def:convergent-series}
-\earliest{\cite[\S9, p.~39]{Bolzano1817} for the sufficiency in (1), with an incomplete proof; \cite[Chapter~VI, \S1, p.~125, and \S3, p.~142]{Cauchy1821} for item (2) and the convergence in (3)}
-\origin{\cite[Theorems~3.22, 3.23, and~3.45]{Rudin1976}; \cite[Theorems~8.11 and~8.18, with the text after Theorem~8.11]{Apostol1974}; \cite[Theorems~2.7.2, 2.7.3, and~2.7.6]{Abbott2015}; \cite[Proposition~4.3]{Beals2004} for item (3)}
+\earliest{\cite[Chapter~VI, \S1, p.~125, and \S3, p.~142]{Cauchy1821} for item (2) and the convergence in (3)}
+\origin{\cite[Theorems~3.22, 3.23, and~3.45]{Rudin1976}; \cite[Theorems~8.11 and~8.18, with the text after Theorem~8.11]{Apostol1974}; \cite[Theorems~2.7.2, 2.7.3, and~2.7.6]{Abbott2015}; \cite[Theorem~4.3]{Beals2004} for item (3)}
 Let $(a_n)$ be a sequence of real numbers.
 \begin{enumerate}
 \item The series $\sum_{n=0}^\infty a_n$ converges if and only if for every $\varepsilon>0$ there is $N\in\mathbb{N}$ such that
@@ -116,7 +116,7 @@ for all $n\geq1$. So the condition in (1) fails for $\varepsilon=\frac12$, and t
 
 \begin{theorem}[Comparison test]\label{thm:comparison-test-series}
 \uses{def:convergent-series}
-\origin{\cite[Theorems~8.9, 8.20, and~8.21, with the text after Theorem~8.21]{Apostol1974}; \cite[Theorems~3.24 and~3.25]{Rudin1976} for items (1) and (2); \cite[Theorem~2.7.4]{Abbott2015} for item (2) with $C=1$; \cite[Propositions~4.4 and~4.5]{Beals2004} for item (1) and the first statement in (2)}
+\origin{\cite[Theorems~8.9, 8.20, and~8.21, with the text after Theorem~8.21]{Apostol1974}; \cite[Theorems~3.24 and~3.25]{Rudin1976} for items (1) and (2); \cite[Theorem~2.7.4]{Abbott2015} for item (2) with $C=1$; \cite[Theorems~4.4 and~4.5]{Beals2004} for item (1) and the first statement in (2)}
 Let $(a_n)$ and $(b_n)$ be sequences of real numbers, and let $b_n\geq0$ for all $n$.
 \begin{enumerate}
 \item The series $\sum_{n=0}^\infty b_n$ converges if and only if its partial sums are bounded above, and its sum is then their supremum. Otherwise $\sum_{n=0}^\infty b_n=\infty$.
@@ -136,7 +136,7 @@ Let $(a_n)$ and $(b_n)$ be sequences of real numbers, and let $b_n\geq0$ for all
 
 \begin{theorem}[Root test and ratio test]\label{thm:root-and-ratio-tests}
 \uses{def:convergent-series, def:limit-superior}
-\earliest{\cite[Chapter~VI, \S2, Theorems~1 and~2, pp.~132--135, and \S3, Theorems~1 and~2, p.~143]{Cauchy1821} for items (1) and (2), the latter if the quotients have a limit; \cite[Chapter~II, \S3, Theorem~4, pp.~59--60]{Cauchy1821} for item (3) in the same case}
+\earliest{\cite[Chapter~VI, \S2, Theorems~1 and~2, pp.~132--135, and \S3, Theorems~1 and~2, p.~143]{Cauchy1821} for item (1) and the last sentence of (3); \cite[Chapter~II, \S3, Theorem~4, pp.~59--60]{Cauchy1821} for the sentence before it}
 \origin{\cite[Theorems~3.33, 3.34, and~3.37]{Rudin1976}; \cite[Theorems~8.25 and~8.26]{Apostol1974} for items (1) and (2); \cite[Theorems~4.6 and~4.7]{Beals2004} for items (1) and (2)}
 Let $(a_n)$ be a sequence of real numbers.
 \begin{enumerate}
@@ -167,7 +167,7 @@ By (3) the root test decides in every case in which the limit superior of the qu
 
 \begin{theorem}[Raabe's test]\label{thm:raabe-test}
 \uses{def:convergent-series}
-\earliest{\cite[Nos.~3--4, pp.~215--217]{Duhamel1839} for the case that $n\bigl(\frac{a_n}{a_{n+1}}-1\bigr)$ has a limit and the quotients $\frac{a_{n+1}}{a_n}$ are smaller than $1$}
+\earliest{\cite[Nos.~3--4, pp.~215--218]{Duhamel1839} for the last sentence with $0<\rho<\infty$, and for item (2) if the limit $\rho$ exists and is equal to $1$}
 Let $(a_n)$ be a sequence of real numbers with $a_n>0$ for all large $n$.
 \begin{enumerate}
 \item If there is $c>1$ with $n\bigl(\frac{a_n}{a_{n+1}}-1\bigr)\geq c$ for all large $n$, then $\sum_{n=0}^\infty a_n$ converges.
@@ -221,7 +221,8 @@ Hence $\sum_{n=0}^\infty a_n$ diverges and $\sum_{n=0}^\infty b_n$ converges. In
 \begin{theorem}[Integral test]\label{thm:integral-test-series}
 \uses{def:convergent-series, def:riemann-integral}
 \earliest{\cite[No.~6, pp.~219--220]{Duhamel1839} for the equivalence in (2) and the inequalities in it, except the last one}
-\origin{\cite[\S174]{Hardy1921} for continuous functions, in the case $m=1$ of (2); \cite[Theorem~8.23]{Apostol1974} for functions with the limit $0$; \cite[Theorem~4.9]{Beals2004} for the equivalence in (2) and continuous functions}
+\origin{\cite[Theorem~8.23]{Apostol1974} for functions with the limit $0$, from which the general case follows when the limit is subtracted from the function}
+\otherhypotheses{\cite[\S174]{Hardy1921} for continuous functions, with $m=1$ in (2); \cite[Theorem~4.9]{Beals2004} for the equivalence in (2), for continuous functions}
 Let $f\colon[1,\infty)\to[0,\infty)$ be a decreasing function. It is Riemann integrable on $[1,t]$ for every $t>1$.
 \begin{enumerate}
 \item For all integers $n>m\geq1$ we have
@@ -256,7 +257,7 @@ By Theorem~\ref{thm:riemann-and-lebesgue-integral} the number $\int_1^\infty f(x
 \begin{example}[The $p$-series and the series of $\frac1{n(\log n)^q}$]\label{ex:p-series-and-bertrand-series}
 \uses{thm:integral-test-series, thm:p-series, ex:integrals-by-antiderivatives, thm:fundamental-theorem-riemann, thm:exponential-function-real, prop:real-logarithm-rules, thm:comparison-test-series, thm:raabe-test, thm:root-and-ratio-tests, prop:elementary-limits-at-zero}
 \begin{enumerate}
-\item Let $p>0$ and $f(x)=x^{-p}$. We have $\int_1^tf(x)\,dx=\frac{1-t^{1-p}}{p-1}$ for $p\neq1$, and $\int_1^t\frac{dx}x=\log t$. So the integral has a finite limit if and only if $p>1$. This proves Theorem~\ref{thm:p-series} again, and for $p>1$ and $m\geq1$ it gives
+\item Let $p>0$ and $f(x)=x^{-p}$. We have $\int_1^tf(x)\,dx=\frac{1-t^{1-p}}{p-1}$ for $p\neq1$, and $\int_1^t\frac{dx}x=\log t$. So the integral has a finite limit if and only if $p>1$. This proves Theorem~\ref{thm:p-series} again for $p>0$, and for $p\leq0$ the terms of the series do not tend to $0$. For $p>1$ and $m\geq1$ Theorem~\ref{thm:integral-test-series}(2) gives
 \[
 \frac{m^{1-p}}{p-1}\leq\sum_{k=m}^\infty\frac1{k^p}\leq\frac{m^{1-p}}{p-1}+\frac1{m^p}.
 \]
@@ -277,8 +278,8 @@ n\Bigl(\frac{a_n}{a_{n+1}}-1\Bigr)=n\Bigl(\frac{n+1}nu_n^q-1\Bigr)=n(u_n^q-1)+u_
 
 \begin{theorem}[Alternating series]\label{thm:alternating-series-remainder}
 \uses{def:convergent-series}
-\earliest{\cite[Chapter~VI, \S3, Theorem~3, pp.~144--145]{Cauchy1821} for the convergence, with a proof for the series $1-\frac12+\frac13-\cdots$}
-\origin{\cite[Theorem~8.16]{Apostol1974}; \cite[\S188, with Examples~LXXVIII, 3]{Hardy1921}; \cite[Theorem~4.10]{Beals2004} for the convergence and the inequalities $s_{2m}\leq s\leq s_{2m+1}$; \cite[Theorem~3.43]{Rudin1976} for the convergence}
+\earliest{\cite[Chapter~VI, \S3, Theorem~3, pp.~144--145]{Cauchy1821} for the convergence; the proof is written for the series $1-\frac12+\frac13-\cdots$, with the remark that the same argument applies to all series of this kind}
+\origin{\cite[Theorem~8.16]{Apostol1974}; \cite[\S188]{Hardy1921} for the convergence and the inequalities $s_2\leq s\leq s_1$; \cite[Theorem~4.10]{Beals2004} for the convergence and the inequalities $s_{2m}\leq s\leq s_{2m+1}$; \cite[Theorem~3.43]{Rudin1976} for the convergence}
 Let $(a_n)$ be a decreasing sequence of real numbers with $a_n\to0$. Then the series $\sum_{n=0}^\infty(-1)^na_n$ converges. Let $s$ be its sum and $s_n$ its partial sums. Then
 \[
 s_{2m}\leq s\leq s_{2m+1}\qquad\text{and}\qquad|s-s_n|\leq a_n\qquad\text{for all }m,n\in\mathbb{N}.
@@ -352,8 +353,8 @@ So the partial sums of $\sum_{n=0}^\infty|a_n|$ are bounded above, and the serie
 
 \begin{theorem}[Riemann's rearrangement theorem]\label{thm:riemann-rearrangement}
 \uses{def:convergent-series, def:limit-superior}
-\earliest{\cite[\S3]{Riemann1868Trigonometric} for a real number $\alpha=\beta$}
-\origin{\cite[Theorem~3.54]{Rudin1976}; \cite[Theorem~8.33]{Apostol1974}; \cite[Theorem~4.12]{Beals2004} for a real number $\alpha=\beta$}
+\earliest{\cite[\S3]{Riemann1868Trigonometric} for the second statement, for a real number $s$}
+\origin{\cite[Theorem~3.54]{Rudin1976}; \cite[Theorem~8.33]{Apostol1974}; \cite[Theorem~4.12]{Beals2004} for the second statement, for a real number $s$}
 Let $\sum_{n=0}^\infty a_n$ be a conditionally convergent series of real numbers, and let $-\infty\leq\alpha\leq\beta\leq\infty$. Then there is a bijection $\sigma\colon\mathbb{N}\to\mathbb{N}$ such that the partial sums $t_n$ of the series $\sum_{n=0}^\infty a_{\sigma(n)}$ satisfy
 \[
 \liminf_{n\to\infty}t_n=\alpha\qquad\text{and}\qquad\limsup_{n\to\infty}t_n=\beta .
@@ -382,8 +383,9 @@ A series in a Banach space all of whose rearrangements converge is called uncond
 
 \begin{theorem}[Product of two series]\label{thm:cauchy-product-mertens}
 \uses{def:convergent-series}
-\earliest{\cite[Chapter~VI, \S3, Theorem~6, pp.~147--149]{Cauchy1821} for two absolutely convergent series; \cite[pp.~182--184]{Mertens1875} for the first statement}
-\origin{\cite[Theorem~3.50]{Rudin1976} for the first statement; \cite[Theorem~8.46]{Apostol1974} for the first statement; \cite[\S195]{Hardy1921} for two absolutely convergent series}
+\earliest{\cite[pp.~182--184]{Mertens1875} for the first statement}
+\origin{\cite[Theorem~3.50]{Rudin1976} for the first statement; \cite[Theorem~8.46]{Apostol1974} for the first statement}
+\otherhypotheses{\cite[Chapter~VI, \S3, Theorem~6, pp.~147--149]{Cauchy1821} for two absolutely convergent series; \cite[\S195]{Hardy1921} for two absolutely convergent series}
 \othername{\cite[Theorem~8.46]{Apostol1974}: \emph{Mertens' theorem}}
 Let the series $\sum_{n=0}^\infty a_n$ converge absolutely with the sum $A$, and let the series $\sum_{n=0}^\infty b_n$ converge with the sum $B$. Let
 \[
@@ -428,9 +430,9 @@ We have $\sqrt{(k+1)(n-k+1)}\leq\frac{(k+1)+(n-k+1)}2=\frac{n+2}2$, and so $|c_n
 
 Cauchy defines the convergence, the sum, and the remainder of a series by limits \cite[Chapter~VI, \S1, pp.~123--131]{Cauchy1821}. In the same chapter he proves the root test and the ratio test, the condensation test, and the convergence of alternating series. He also proves that two absolutely convergent series can be multiplied, and he gives the series of Example~\ref{ex:cauchy-products}(3) to show that convergence alone is not enough \cite[Chapter~VI, \S3, pp.~147--150]{Cauchy1821}. His criterion for convergence is stated as necessary and sufficient. Its sufficiency rests on the completeness of the real numbers, for which he gives no argument. The criterion is also in Bolzano's paper of 1817, with the remark that it is not enough that the terms tend to $0$, as the series $\frac12+\frac13+\frac14+\cdots$ shows \cite[\S\S9--10, pp.~39--40]{Bolzano1817}.
 
-The test of Theorem~\ref{thm:raabe-test} is proved in \cite{Duhamel1839}, where it is compared with the integral test. A note by Raabe says that he had proved the same test before, in the tenth volume of the journal of Ettingshausen and Baumgartner \cite{Raabe1841}. Bertrand calls it Raabe's rule and continues it by an infinite sequence of finer tests, for which he compares a series with $\sum\frac1{n(\log n)^q}$ and with series that contain iterated logarithms \cite{Bertrand1842}. He takes the convergence of these series from the integral test, which he attributes to Cauchy. Hardy says that the integral test was discovered by Maclaurin and rediscovered by Cauchy \cite[\S174]{Hardy1921}.
+The test of Theorem~\ref{thm:raabe-test} is proved in \cite{Duhamel1839}, where it is compared with the integral test. An article by Raabe, dated 1833 and translated into French in 1841, says that he had proved the same test before, in the tenth volume of the journal of Ettingshausen and Baumgartner \cite{Raabe1841}. Bertrand calls it Raabe's rule and continues it by an infinite sequence of finer tests, for which he compares a series with $\sum\frac1{n(\log n)^q}$ and with series that contain iterated logarithms \cite{Bertrand1842}. He reports that De Morgan's treatise of 1839 has a corresponding sequence of tests, which he came to know only after he had found his own. He takes the convergence of these series from the integral test, which he attributes to Cauchy. Hardy says that the integral test was discovered by Maclaurin and rediscovered by Cauchy \cite[\S174]{Hardy1921}.
 
-Riemann divides the convergent series into those that remain convergent when all their terms are made positive and the other ones. For the first class he says that the terms can be rearranged arbitrarily, and for the second class he shows that a suitable order of the terms gives any prescribed sum \cite[\S3]{Riemann1868Trigonometric}. The form with a prescribed limit inferior and limit superior is in \cite[Theorem~3.54]{Rudin1976} and \cite[Theorem~8.33]{Apostol1974}. Mertens extends Cauchy's theorem on products to the case in which only one of the two convergent series converges absolutely \cite[pp.~182--184]{Mertens1875}. This form is in \cite[Theorem~3.50]{Rudin1976} and \cite[Theorem~8.46]{Apostol1974}.
+Following an observation of Dirichlet, Riemann divides the convergent series into those that remain convergent when all their terms are made positive and the other ones. For the first class he says that the terms can be rearranged arbitrarily, and for the second class he shows that a suitable order of the terms gives any prescribed sum \cite[\S3]{Riemann1868Trigonometric}. The form with a prescribed limit inferior and limit superior is in \cite[Theorem~3.54]{Rudin1976} and \cite[Theorem~8.33]{Apostol1974}. Mertens extends Cauchy's theorem on products to the case in which only one of the two convergent series converges absolutely \cite[pp.~182--184]{Mertens1875}. This form is in \cite[Theorem~3.50]{Rudin1976} and \cite[Theorem~8.46]{Apostol1974}.
 
 The results of this page are also treated in \cite[Chapter~VIII]{Hardy1921}, \cite[Chapter~2]{Abbott2015}, and \cite[Chapter~4]{Beals2004}. The equivalence of absolute convergence and summability for families of real numbers is in \cite[Chapter~IV, \S7]{Bourbaki1989}.
 

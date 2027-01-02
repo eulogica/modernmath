@@ -15,7 +15,7 @@ This page contains
 * the Stolz–Cesàro theorem on quotients of differences and on means ({prf:ref}`thm-stolz-cesaro`);
 * Heron's iteration for square roots ({prf:ref}`ex-heron-iteration`).
 
-All results rest on the completeness of the real line: every nonempty set of real numbers that has an upper bound has a least one, its supremum ({prf:ref}`ex-complete-linear-orders`). One consequence is used all the time: for every real number $x$ there is a natural number $n>x$. Otherwise $\mathbb{N}$ would have a supremum $s$. Then $s-1$ would not be an upper bound, so there would be $n\in\mathbb{N}$ with $n>s-1$, and $n+1>s$ would be a natural number. In particular, for every $\varepsilon>0$ there is an integer $n\geq1$ with $\frac1n<\varepsilon$.
+All results rest on the completeness of the real line: every nonempty set of real numbers that has an upper bound has a least one, its supremum. In the words of {prf:ref}`def-complete-linear-order`, the real line is Dedekind complete ({prf:ref}`ex-complete-linear-orders`). One consequence is used all the time: for every real number $x$ there is a natural number $n>x$. Otherwise $\mathbb{N}$ would have a supremum $s$. Then $s-1$ would not be an upper bound, so there would be $n\in\mathbb{N}$ with $n>s-1$, and $n+1>s$ would be a natural number. In particular, for every $\varepsilon>0$ there is an integer $n\geq1$ with $\frac1n<\varepsilon$.
 
 As usual, a sequence $(a_n)$ of real numbers assigns a real number $a_n$ to every natural number $n$, or to every integer $n$ from some index on. A property of $n$ holds *for all large $n$* if there is $N\in\mathbb{N}$ such that it holds for all $n\geq N$. If two properties hold for all large $n$, then they hold together for all large $n$: take the larger of the two indices $N$. A sequence is increasing if $a_n\leq a_{n+1}$ for all $n$, and strictly increasing if $a_n<a_{n+1}$ for all $n$.
 
@@ -43,7 +43,7 @@ $$
 $$
 The last step also shows that the inequality is strict if $h\neq0$ and $n\geq2$.
 
-Let $q$ be a real number. If $q>1$, then $q^n\geq1+n(q-1)$, and so $q^n\to\infty$. If $0<|q|<1$, let $\frac1{|q|}=1+h$ with $h>0$. Then $|q^n|\leq\frac1{1+nh}<\frac1{nh}$ for $n\geq1$, and this is smaller than $\varepsilon$ if $n\geq\frac1{\varepsilon h}$. So $q^n\to0$ if $|q|<1$, and the limit is $1$ if $q=1$.
+Let $q$ be a real number. If $q>1$, then $q^n\geq1+n(q-1)$, and so $q^n\to\infty$. If $0<|q|<1$, let $\frac1{|q|}=1+h$ with $h>0$. Then $|q^n|\leq\frac1{1+nh}<\frac1{nh}$ for $n\geq1$, and $\frac1{nh}\leq\varepsilon$ if $n\geq\frac1{\varepsilon h}$. So $q^n\to0$ if $|q|<1$, and the limit is $1$ if $q=1$.
 
 If $q\leq-1$, the sequence $(q^n)$ has no limit in $[-\infty,\infty]$. It has terms $\geq1$ and terms $\leq-1$ with arbitrarily large indices, so it does not tend to $\infty$ or to $-\infty$. Let $\ell$ be a real number with $|q^n-\ell|<1$ for all large $n$. Then $|q^n-q^{n+1}|<2$ for all large $n$, but $|q^n-q^{n+1}|=|q|^n(1+|q|)\geq2$, a contradiction.
 :::

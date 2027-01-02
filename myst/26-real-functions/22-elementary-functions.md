@@ -394,10 +394,13 @@ computation of $\pi$ (Chapter VIII, §142 of {cite}`Euler1748`).
 
 Cauchy determined in his textbook of 1821 all continuous functions that satisfy one of the four
 functional equations of this page (Chapter V, §1, pp. 104–112 of {cite}`Cauchy1821`). The proof
-goes from integers to fractions and then to all numbers by continuity. The same book compares the
-growth of $x$ with that of its logarithm and of the exponential functions (Chapter II, §3, pp.
-52–53 of {cite}`Cauchy1821`), and it proves that $\frac{\sin x}x$ tends to $1$ by comparing an arc
-with its chord and its tangents (Chapter II, §3, pp. 63–64 of {cite}`Cauchy1821`).
+goes from integers to fractions and then to all numbers by continuity. If a function satisfies the
+first equation and is not of the form $cx$, then its graph is dense in the plane (Theorem 2.2 of
+{cite}`Jung2011`), and so the function is not bounded above on any interval with more than one
+point. Cauchy's book also compares the growth of $x$ with that of its logarithm and of the
+exponential functions (Chapter II, §3, pp. 52–53 of {cite}`Cauchy1821`), and it proves that
+$\frac{\sin x}x$ tends to $1$ by comparing an arc with its chord and its tangents (Chapter II, §3,
+pp. 63–64 of {cite}`Cauchy1821`).
 
 The books differ in the definition from which they start. Rudin (Chapter 8 of {cite}`Rudin1976`),
 Beals (Chapters 5, 8, and 9 of {cite}`Beals2004`), and Knapp (Chapter I, §7 of {cite}`Knapp2016c`)
@@ -413,7 +416,7 @@ McMahon's monograph develops the hyperbolic functions from areas of sectors of a
 parallel with the circular functions, and obtains their expressions by exponentials and the
 logarithmic formulas for their inverses (Articles 17 and 19 of {cite}`McMahon1906`). Its
 historical appendix names Vincenzo Riccati, in a work of 1757, as the inventor of the hyperbolic
-trigonometry, and reports that Lambert systematised the subject and introduced the notation that
+trigonometry, and reports that Lambert systematised the subject and adopted the notation that
 is now usual (Article 40 of {cite}`McMahon1906`).
 
 % formalisation-note

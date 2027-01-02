@@ -92,7 +92,8 @@ is a \emph{Riemann sum} of $f$ for $P$. If $f$ is bounded, it lies between $L(f,
 
 \begin{theorem}[The integral as a limit of sums]\label{thm:riemann-sums}
 \uses{def:riemann-integral}
-\origin{\cite[Part~II, pp.~65--70, and Part~III, pp.~72--73]{Darboux1875} for item (1), and for item (2) for bounded functions; \cite[Theorem~1.35]{Knapp2016c} for item (2), for bounded functions; \cite[\S156]{Hardy1921} for continuous functions}
+\origin{\cite[Part~II, pp.~65--70, and Part~III, pp.~72--73]{Darboux1875} for item (1), and for item (2) for bounded functions; \cite[Theorem~1.35]{Knapp2016c} for item (2), for bounded functions}
+\otherhypotheses{\cite[\S156]{Hardy1921} for continuous functions}
 \begin{enumerate}
 \item Let $f\colon[a,b]\to\mathbb{R}$ be bounded, with lower integral $J$ and upper integral $J'$. For every $\varepsilon>0$ there is $\delta>0$ such that $L(f,P)>J-\varepsilon$ and $U(f,P)<J'+\varepsilon$ for every partition $P$ of mesh less than $\delta$.
 \item Let $f\colon[a,b]\to\mathbb{R}$ be any function, and let $I\in\mathbb{R}$. The following are equivalent.
@@ -179,7 +180,7 @@ By (1) and the rules, every difference of two increasing functions is Riemann in
 
 \begin{theorem}[Fundamental theorem of calculus]\label{thm:fundamental-theorem-riemann}
 \uses{def:riemann-integral, def:derivative}
-\origin{\cite[Part~IV, pp.~75--76]{Darboux1875}; \cite[Theorems~6.20 and~6.21]{Rudin1976} for item (1), and for item (2) without exceptional points; \cite[Theorem~7.5.1]{Abbott2015} for item (1), and for item (2) without exceptional points}
+\origin{\cite[Part~IV, pp.~75--76]{Darboux1875} for item (1), and \cite[Part~IX, pp.~111--112]{Darboux1875} for item (2) without exceptional points; \cite[Theorems~6.20 and~6.21]{Rudin1976} for item (1), and for item (2) without exceptional points; \cite[Theorem~7.5.1]{Abbott2015} for item (1), and for item (2) without exceptional points}
 Let $f\colon[a,b]\to\mathbb{R}$ be Riemann integrable.
 \begin{enumerate}
 \item Let $F(x)=\int_a^xf(t)\,dt$ for $x\in[a,b]$. If $|f|\leq K$, then $|F(x)-F(y)|\leq K|x-y|$ for all $x,y\in[a,b]$. If $f$ is continuous at the point $x$, then $F$ is differentiable at $x$, and $F'(x)=f(x)$. In particular every continuous function on $[a,b]$ is the derivative of a function.
@@ -255,7 +256,7 @@ Let $f$ be Riemann integrable on $[0,1]$. The sums $\frac1n\sum_{i=0}^{n-1}f\big
 \frac1n+\frac1{n+1}+\cdots+\frac1{2n-1}\to\int_0^1\frac{dx}{1+x}=\log2 .
 \]
 Since $f$ is decreasing, this sum is an upper sum, and by Theorem~\ref{thm:classes-of-riemann-integrable-functions}(1) the difference between it and $\log2$ is at most $\frac1{2n}$. For $n=10$ the sum is $0.7187\ldots$, and $\log2=0.6931\ldots$.
-\item For $p\geq0$ we have $\frac{1^p+2^p+\cdots+n^p}{n^{p+1}}\to\frac1{p+1}$. Here $f(x)=x^p$ for $x>0$, and $f(0)=0$.
+\item For $p\geq0$ we have $\frac{1^p+2^p+\cdots+n^p}{n^{p+1}}\to\frac1{p+1}$. Here $f(x)=x^p$ for $x>0$, and $f(0)=0$. The integral is the value $\frac1{p+1}$ of $\frac{x^{p+1}}{p+1}$ at $1$ minus its value $0$ at $0$, by Theorem~\ref{thm:fundamental-theorem-riemann}(2) with the exceptional point $0$.
 \item We have $\sum_{i=1}^n\frac n{n^2+i^2}=\frac1n\sum_{i=1}^n\frac1{1+(i/n)^2}\to\frac\pi4$.
 \end{enumerate}
 \end{example}
@@ -302,7 +303,8 @@ A set $N\subseteq\mathbb{R}$ is \emph{negligible} if for every $\varepsilon>0$ t
 
 \begin{theorem}[Lebesgue's criterion]\label{thm:lebesgue-criterion-riemann}
 \uses{def:riemann-integral, def:almost-everywhere}
-\origin{\cite[Theorem~7.48]{Apostol1974}; \cite[Theorem~11.33(b)]{Rudin1976}; \cite[Theorem~12.3]{Beals2004} for measurable functions}
+\origin{\cite[Theorem~7.48]{Apostol1974}; \cite[Theorem~11.33(b)]{Rudin1976}}
+\otherhypotheses{\cite[Theorem~12.3]{Beals2004} for bounded functions that are assumed to be measurable}
 A bounded function $f\colon[a,b]\to\mathbb{R}$ is Riemann integrable if and only if the set of the points of $[a,b]$ at which $f$ is not continuous is negligible.
 \end{theorem}
 
@@ -364,7 +366,7 @@ An unbounded derivative does not always have a Lebesgue integral (Example~\ref{e
 
 Riemann's paper on trigonometric series, which was written in 1854 and printed in 1868, defines the integral of a function as the limit of the sums $S(f,P,t)$, if this limit exists, and extends the definition by a limit to functions that are unbounded near a single point \cite[\S4]{Riemann1868Trigonometric}. It then asks for which functions the limit exists. The answer is the condition of Theorem~\ref{thm:riemann-integrability-criteria}(3), for all partitions of small mesh \cite[\S5]{Riemann1868Trigonometric}. The series $R$ of Example~\ref{ex:limits-of-riemann-integrable-functions} is the example there of an integrable function with discontinuities in every interval \cite[\S6]{Riemann1868Trigonometric}.
 
-Two publications of 1875 present the theory with upper and lower sums. Thomae shows that these sums have limits that do not depend on the partitions, and he treats continuous functions, functions with isolated discontinuities, and Riemann's condition \cite[\S\S17--19, pp.~11--14]{Thomae1875}. His examples are the function $T$ and Riemann's series \cite[\S20, pp.~14--15]{Thomae1875}. Darboux proves that the sums have limits for every bounded function as the lengths of the intervals tend to zero \cite[Part~II, pp.~65--70]{Darboux1875}. The continuity of the integral as a function of its upper limit, its derivative at the points of continuity, and the integral of an integrable derivative are on the pages that follow \cite[Part~IV, pp.~75--76]{Darboux1875}, and a later part of the memoir contains the theorem on uniformly convergent series \cite[Theorem~V, pp.~82--83]{Darboux1875}.
+Two publications of 1875 present the theory with upper and lower sums. Thomae shows that these sums have limits that do not depend on the partitions, and he treats continuous functions, functions with isolated discontinuities, and Riemann's condition \cite[\S\S17--19, pp.~11--14]{Thomae1875}. His examples include the function $T$ and Riemann's series \cite[\S20, pp.~14--15]{Thomae1875}. Darboux proves that the sums have limits for every bounded function as the lengths of the intervals tend to zero \cite[Part~II, pp.~65--70]{Darboux1875}. The continuity of the integral as a function of its upper limit and its derivative at the points of continuity are on the pages that follow \cite[Part~IV, pp.~75--76]{Darboux1875}. Later parts of the memoir contain the theorem on uniformly convergent series \cite[Theorem~V, pp.~82--83]{Darboux1875} and the integral of an integrable derivative \cite[Part~IX, pp.~111--112]{Darboux1875}.
 
 Most textbooks follow the presentation with upper and lower bounds, as Hardy does for continuous functions \cite[\S156]{Hardy1921}, and as Abbott \cite[\S7.2]{Abbott2015}, Beals \cite[Proposition~8.16]{Beals2004}, and Knapp \cite[Lemma~1.25]{Knapp2016c} do for bounded functions. Rudin's chapter on the integral treats at the same time the integral with respect to an increasing function \cite[Definition~6.2]{Rudin1976}. In the memoir of 1910 Lebesgue notes that the functions that are integrable in the sense of Riemann are also integrable in his sense, and that the two definitions never disagree \cite[no.~15, p.~377]{Lebesgue1910}. Apostol's book gives a proof of Lebesgue's criterion without measure theory, by the oscillation of the function at a point \cite[Theorem~7.48]{Apostol1974}. The construction of a bounded derivative that is not Riemann integrable is described by Abbott for a Cantor set of positive measure \cite[\S7.6]{Abbott2015}. The example of this page uses the complement of small intervals around the rational numbers.
 

@@ -33,8 +33,8 @@
     - >-
       The page on [convergence tests](40-sequences-series-summability/04-convergence-tests-for-series)
       treats series of real numbers as limits of their partial sums. It has the comparison,
-      root, ratio, and integral tests, alternating series, rearrangements, and products. It
-      needs only the limits of
+      root, ratio, and integral tests, alternating series, rearrangements, and products.
+      Apart from the integral test and some examples, it needs only the limits of
       [sequences of real numbers](26-real-functions/20-sequences-of-real-numbers).
     - >-
       This sub-area is also for the convergence of integrals, continued fractions, infinite

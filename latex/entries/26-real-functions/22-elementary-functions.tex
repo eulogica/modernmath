@@ -42,7 +42,7 @@ By (2) with $x=\frac1n$ and $e=(e^{1/n})^n$ we have $\bigl(1+\frac1n\bigr)^n<e<\
 
 \begin{proposition}[Rules for the logarithm]\label{prop:real-logarithm-rules}
 \uses{prop:exponential-logarithm-powers}
-\origin{\cite[Chapter~8, The exponential and logarithmic functions]{Rudin1976} for item (1); \cite[\S\S197--198 and Examples~LXXXII, 1]{Hardy1921} for item (1) without powers and for item (2) with $x>1$}
+\origin{\cite[Chapter~8, The exponential and logarithmic functions]{Rudin1976} for item (1); \cite[\S\S197--198]{Hardy1921} for item (1) without powers; \cite[Examples~LXXXII, 1]{Hardy1921} for item (2) with $x>1$, in a sketch, from which the case $x<1$ follows with $\frac1x$ in place of $x$}
 \begin{enumerate}
 \item The logarithm is a strictly increasing bijection from $(0,\infty)$ onto $\mathbb{R}$, with $\log1=0$ and $\log e=1$. We have $\log x\to\infty$ as $x\to\infty$, and $\log x\to-\infty$ as $x\to0$. For $x,y>0$ and $p\in\mathbb{R}$
 \[
@@ -86,7 +86,8 @@ For example, $2^{10}=1024>10^3$ and $2^{13}=8192<10^4$, so $\frac3{10}<\log_{10}
 
 \begin{theorem}[Cauchy's functional equations]\label{thm:cauchy-functional-equations}
 \uses{prop:exponential-logarithm-powers, def:limit-of-function}
-\earliest{\cite[Chapter~V, \S1, Problems~1--4, pp.~104--112]{Cauchy1821} for continuous functions}
+\earliest{\cite[Chapter~V, \S1, Problems~1--4, pp.~104--112]{Cauchy1821} for continuous functions; a function that satisfies one of the equations and is continuous at one point is continuous, by the equation}
+\origin{\cite[Theorem~2.2]{Jung2011} for item (1), put as follows: the graph of $f$ is dense in the plane if $f$ is not of the form $cx$}
 \begin{enumerate}
 \item Let $f\colon\mathbb{R}\to\mathbb{R}$ be a function with $f(x+y)=f(x)+f(y)$ for all $x,y\in\mathbb{R}$. If $f$ is bounded above on some interval with more than one point, then $f(x)=f(1)\,x$ for all $x\in\mathbb{R}$. This holds in particular if $f$ is monotone, or if $f$ is continuous at one point at least.
 \item Let $g\colon\mathbb{R}\to\mathbb{R}$ be a function with $g(x+y)=g(x)g(y)$ for all $x,y\in\mathbb{R}$ that is not the function $0$. If $g$ is monotone, or continuous at one point at least, then $a=g(1)$ is positive and $g(x)=a^x$ for all $x\in\mathbb{R}$.
@@ -116,8 +117,8 @@ Item (1) for continuous maps between topological vector spaces is Theorem~\ref{t
 
 \begin{proposition}[Comparison of growth]\label{prop:growth-of-exponential-and-logarithm}
 \uses{prop:exponential-logarithm-powers, def:limit-of-function}
-\earliest{\cite[Chapter~II, \S3, pp.~52--53 and~57]{Cauchy1821} for $\frac{A^x}x$ with $A>1$, for $\frac{\log x}x$, and for $x^{1/x}$}
-\origin{\cite[\S\S200, 201, and~206]{Hardy1921} for item (1) with $a=1$ and for items (2) and (3) with $b=1$; \cite[Theorem~8.6~(f) and the end of the section on the exponential and logarithmic functions]{Rudin1976} for $x^ne^{-x}$ and $x^{-a}\log x$}
+\earliest{\cite[Chapter~II, \S3, pp.~52--53 and~57]{Cauchy1821} for the first limit in item (4), and for $\frac{A^x}x$ with $A>1$ and $\frac{\log x}x$, from which items (1) and (2) follow by taking powers, with $A=e^{a/b}$ and with $x^{a/b}$ in place of $x$}
+\origin{\cite[\S\S200, 201, and~206]{Hardy1921} for item (1) with $a=1$ and for items (2) and (3) with $b=1$, from which the other cases follow with $ax$ in place of $x$ and by taking powers; \cite[Theorem~8.6~(f) and the end of the section on the exponential and logarithmic functions]{Rudin1976} for $x^ne^{-x}$ in item (1) and for item (2) with $b=1$}
 Let $a$ and $b$ be positive real numbers.
 \begin{enumerate}
 \item $\frac{e^{ax}}{x^b}\to\infty$ as $x\to\infty$.
@@ -212,7 +213,7 @@ For $x,y\in\mathbb{R}$ we have
 \begin{proposition}[Inequalities and limits at zero]\label{prop:elementary-limits-at-zero}
 \uses{prop:exponential-logarithm-powers, def:limit-of-function}
 \earliest{\cite[Chapter~II, \S3, pp.~62--64]{Cauchy1821} for $\sin x<x<\tan x$ and the limit of $\frac{\sin x}x$, by a geometric argument}
-\origin{\cite[Examples~XXXVI, 13, and \S\S207--208]{Hardy1921} for the limits of $\frac{\sin x}x$, $\frac{e^x-1}x$, and $(1+x)^{1/x}$; \cite[Examples~LXXXII, 4]{Hardy1921} for that of $\frac{\log(1+x)}x$}
+\origin{\cite[Examples~XXXVI, 13, and \S\S207--208]{Hardy1921} for the limits of $\frac{\sin x}x$, $\frac{e^x-1}x$, $\frac{\log(1+x)}x$, and $(1+x)^{1/x}$}
 \begin{enumerate}
 \item For $x>0$ we have $x-\frac{x^3}6<\sin x<x$. For $x\neq0$ we have $1-\frac{x^2}2<\cos x<1-\frac{x^2}2+\frac{x^4}{24}$.
 \item For $0<x<\frac\pi2$ we have $\frac2\pi x<\sin x<x<\frac{\sin x}{\cos x}$.
@@ -261,7 +262,8 @@ and it is positive on $\bigl(0,\frac\pi2\bigr)$. This gives the last inequality.
 
 \begin{theorem}[Length of an arc of a circle]\label{thm:length-of-circular-arc}
 \uses{prop:exponential-logarithm-powers}
-\origin{\cite[Theorem~9.5]{Beals2004} for $s=0$ and divisions into equal parts; \cite[Chapter~8, the end of the section on the trigonometric functions]{Rudin1976} for the whole circle, by an integral}
+\origin{\cite[Chapter~8, the end of the section on the trigonometric functions]{Rudin1976} for the length of the circle in item (2), by an integral}
+\otherhypotheses{\cite[Theorem~9.5]{Beals2004} for item (2), for arcs that begin at the point $(1,0)$ and for divisions into equal parts}
 Let $s<t$ be real numbers with $t\leq s+2\pi$. For $s=t_0<t_1<\dots<t_n=t$ let
 \[
 L(t_0,\ldots,t_n)=\sum_{j=1}^n|e^{it_j}-e^{it_{j-1}}|
@@ -406,11 +408,11 @@ The formulas in (1) come from those for the cosine and the sine by the substitut
 
 Euler's \emph{Introductio} of 1748 treats the exponential function, the logarithm, and the functions of an arc of a circle in two consecutive chapters. It obtains the series of $e^z$ from the power of $1+\frac zi$ with an infinitely large exponent $i$, and it introduces the number $e$ and computes many of its decimals \cite[Chapter~VII, \S\S115--123]{Euler1748}. For the sine and the cosine it collects the addition formulas with their consequences for products and sums \cite[Chapter~VIII, \S\S128--131]{Euler1748}, derives the two series \cite[Chapter~VIII, \S134]{Euler1748}, and connects them with the exponential function of an imaginary number \cite[Chapter~VIII, \S138]{Euler1748}. The example $\frac\pi4=\arctan\frac12+\arctan\frac13$ is used there for the computation of $\pi$ \cite[Chapter~VIII, \S142]{Euler1748}.
 
-Cauchy determined in his textbook of 1821 all continuous functions that satisfy one of the four functional equations of this page \cite[Chapter~V, \S1, pp.~104--112]{Cauchy1821}. The proof goes from integers to fractions and then to all numbers by continuity. The same book compares the growth of $x$ with that of its logarithm and of the exponential functions \cite[Chapter~II, \S3, pp.~52--53]{Cauchy1821}, and it proves that $\frac{\sin x}x$ tends to $1$ by comparing an arc with its chord and its tangents \cite[Chapter~II, \S3, pp.~63--64]{Cauchy1821}.
+Cauchy determined in his textbook of 1821 all continuous functions that satisfy one of the four functional equations of this page \cite[Chapter~V, \S1, pp.~104--112]{Cauchy1821}. The proof goes from integers to fractions and then to all numbers by continuity. If a function satisfies the first equation and is not of the form $cx$, then its graph is dense in the plane \cite[Theorem~2.2]{Jung2011}, and so the function is not bounded above on any interval with more than one point. Cauchy's book also compares the growth of $x$ with that of its logarithm and of the exponential functions \cite[Chapter~II, \S3, pp.~52--53]{Cauchy1821}, and it proves that $\frac{\sin x}x$ tends to $1$ by comparing an arc with its chord and its tangents \cite[Chapter~II, \S3, pp.~63--64]{Cauchy1821}.
 
 The books differ in the definition from which they start. Rudin \cite[Chapter~8]{Rudin1976}, Beals \cite[Chapters~5, 8, and~9]{Beals2004}, and Knapp \cite[Chapter~I, \S7]{Knapp2016c} define the exponential function and the trigonometric functions by power series, as is done here, and $\pi$ by the least positive zero of the cosine. Hardy defines the logarithm by the integral of $\frac1t$ and the exponential function as its inverse function \cite[\S\S197 and~204]{Hardy1921}, and he remarks that the trigonometric functions can be based in the same way on the integral of $\frac1{1+t^2}$ \cite[\S158]{Hardy1921}. Beals shows with inscribed polygons that the variable of the sine and the cosine is the length of an arc \cite[Theorem~9.5]{Beals2004}.
 
-McMahon's monograph develops the hyperbolic functions from areas of sectors of a hyperbola, in parallel with the circular functions, and obtains their expressions by exponentials and the logarithmic formulas for their inverses \cite[Articles~17 and~19]{McMahon1906}. Its historical appendix names Vincenzo Riccati, in a work of 1757, as the inventor of the hyperbolic trigonometry, and reports that Lambert systematised the subject and introduced the notation that is now usual \cite[Article~40]{McMahon1906}.
+McMahon's monograph develops the hyperbolic functions from areas of sectors of a hyperbola, in parallel with the circular functions, and obtains their expressions by exponentials and the logarithmic formulas for their inverses \cite[Articles~17 and~19]{McMahon1906}. Its historical appendix names Vincenzo Riccati, in a work of 1757, as the inventor of the hyperbolic trigonometry, and reports that Lambert systematised the subject and adopted the notation that is now usual \cite[Article~40]{McMahon1906}.
 
 % formalisation-note
 

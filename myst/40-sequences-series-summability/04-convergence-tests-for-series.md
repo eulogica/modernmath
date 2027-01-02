@@ -245,7 +245,7 @@ By {prf:ref}`thm-riemann-and-lebesgue-integral` the number $\int_1^\infty f(x)\,
 :::{prf:example} The $p$-series and the series of $\frac1{n(\log n)^q}$
 :label: ex-p-series-and-bertrand-series
 
-1. Let $p>0$ and $f(x)=x^{-p}$. We have $\int_1^tf(x)\,dx=\frac{1-t^{1-p}}{p-1}$ for $p\neq1$, and $\int_1^t\frac{dx}x=\log t$. So the integral has a finite limit if and only if $p>1$. This proves {prf:ref}`thm-p-series` again, and for $p>1$ and $m\geq1$ it gives
+1. Let $p>0$ and $f(x)=x^{-p}$. We have $\int_1^tf(x)\,dx=\frac{1-t^{1-p}}{p-1}$ for $p\neq1$, and $\int_1^t\frac{dx}x=\log t$. So the integral has a finite limit if and only if $p>1$. This proves {prf:ref}`thm-p-series` again for $p>0$, and for $p\leq0$ the terms of the series do not tend to $0$. For $p>1$ and $m\geq1$ {prf:ref}`thm-integral-test-series`(2) gives
 $$
 \frac{m^{1-p}}{p-1}\leq\sum_{k=m}^\infty\frac1{k^p}\leq\frac{m^{1-p}}{p-1}+\frac1{m^p}.
 $$
@@ -419,16 +419,18 @@ that the terms tend to $0$, as the series $\frac12+\frac13+\frac14+\cdots$ shows
 39–40 of {cite}`Bolzano1817`).
 
 The test of {prf:ref}`thm-raabe-test` is proved in {cite:p}`Duhamel1839`, where it is compared
-with the integral test. A note by Raabe says that he had proved the same test before, in the tenth
-volume of the journal of Ettingshausen and Baumgartner {cite:p}`Raabe1841`. Bertrand calls it
-Raabe's rule and continues it by an infinite sequence of finer tests, for which he compares a
-series with $\sum\frac1{n(\log n)^q}$ and with series that contain iterated logarithms
-{cite:p}`Bertrand1842`. He takes the convergence of these series from the integral test, which he
-attributes to Cauchy. Hardy says that the integral test was discovered by Maclaurin and
-rediscovered by Cauchy (§174 of {cite}`Hardy1921`).
+with the integral test. An article by Raabe, dated 1833 and translated into French in 1841, says
+that he had proved the same test before, in the tenth volume of the journal of Ettingshausen and
+Baumgartner {cite:p}`Raabe1841`. Bertrand calls it Raabe's rule and continues it by an infinite
+sequence of finer tests, for which he compares a series with $\sum\frac1{n(\log n)^q}$ and with
+series that contain iterated logarithms {cite:p}`Bertrand1842`. He reports that De Morgan's
+treatise of 1839 has a corresponding sequence of tests, which he came to know only after he had
+found his own. He takes the convergence of these series from the integral test, which he attributes
+to Cauchy. Hardy says that the integral test was discovered by Maclaurin and rediscovered by Cauchy
+(§174 of {cite}`Hardy1921`).
 
-Riemann divides the convergent series into those that remain convergent when all their terms are
-made positive and the other ones. For the first class he says that the terms can be rearranged
+Following an observation of Dirichlet, Riemann divides the convergent series into those that remain
+convergent when all their terms are made positive and the other ones. For the first class he says that the terms can be rearranged
 arbitrarily, and for the second class he shows that a suitable order of the terms gives any
 prescribed sum (§3 of {cite}`Riemann1868Trigonometric`). The form with a prescribed limit inferior
 and limit superior is in Theorem 3.54 of {cite}`Rudin1976` and Theorem 8.33 of

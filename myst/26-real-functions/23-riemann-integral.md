@@ -244,7 +244,7 @@ $$
 \frac1n+\frac1{n+1}+\cdots+\frac1{2n-1}\to\int_0^1\frac{dx}{1+x}=\log2 .
 $$
    Since $f$ is decreasing, this sum is an upper sum, and by {prf:ref}`thm-classes-of-riemann-integrable-functions`(1) the difference between it and $\log2$ is at most $\frac1{2n}$. For $n=10$ the sum is $0.7187\ldots$, and $\log2=0.6931\ldots$.
-1. For $p\geq0$ we have $\frac{1^p+2^p+\cdots+n^p}{n^{p+1}}\to\frac1{p+1}$. Here $f(x)=x^p$ for $x>0$, and $f(0)=0$.
+1. For $p\geq0$ we have $\frac{1^p+2^p+\cdots+n^p}{n^{p+1}}\to\frac1{p+1}$. Here $f(x)=x^p$ for $x>0$, and $f(0)=0$. The integral is the value $\frac1{p+1}$ of $\frac{x^{p+1}}{p+1}$ at $1$ minus its value $0$ at $0$, by {prf:ref}`thm-fundamental-theorem-riemann`(2) with the exceptional point $0$.
 1. We have $\sum_{i=1}^n\frac n{n^2+i^2}=\frac1n\sum_{i=1}^n\frac1{1+(i/n)^2}\to\frac\pi4$.
 
 :::
@@ -360,13 +360,13 @@ function with discontinuities in every interval (§6 of {cite}`Riemann1868Trigon
 Two publications of 1875 present the theory with upper and lower sums. Thomae shows that these
 sums have limits that do not depend on the partitions, and he treats continuous functions,
 functions with isolated discontinuities, and Riemann's condition (§§17–19, pp. 11–14 of
-{cite}`Thomae1875`). His examples are the function $T$ and Riemann's series (§20, pp. 14–15 of
+{cite}`Thomae1875`). His examples include the function $T$ and Riemann's series (§20, pp. 14–15 of
 {cite}`Thomae1875`). Darboux proves that the sums have limits for every bounded function as the
 lengths of the intervals tend to zero (Part II, pp. 65–70 of {cite}`Darboux1875`). The continuity
-of the integral as a function of its upper limit, its derivative at the points of continuity, and
-the integral of an integrable derivative are on the pages that follow Part IV, pp. 75–76 of
-{cite}`Darboux1875`, and a later part of the memoir contains the theorem on uniformly convergent
-series (Theorem V, pp. 82–83 of {cite}`Darboux1875`).
+of the integral as a function of its upper limit and its derivative at the points of continuity are
+on the pages that follow (Part IV, pp. 75–76 of {cite}`Darboux1875`). Later parts of the memoir
+contain the theorem on uniformly convergent series (Theorem V, pp. 82–83 of {cite}`Darboux1875`)
+and the integral of an integrable derivative (Part IX, pp. 111–112 of {cite}`Darboux1875`).
 
 Most textbooks follow the presentation with upper and lower bounds, as Hardy does for continuous
 functions (§156 of {cite}`Hardy1921`), and as Abbott (§7.2 of {cite}`Abbott2015`), Beals

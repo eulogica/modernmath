@@ -15,7 +15,7 @@ This page contains
 \item Heron's iteration for square roots (Example~\ref{ex:heron-iteration}).
 \end{itemize}
 
-All results rest on the completeness of the real line: every nonempty set of real numbers that has an upper bound has a least one, its supremum (Example~\ref{ex:complete-linear-orders}). One consequence is used all the time: for every real number $x$ there is a natural number $n>x$. Otherwise $\mathbb{N}$ would have a supremum $s$. Then $s-1$ would not be an upper bound, so there would be $n\in\mathbb{N}$ with $n>s-1$, and $n+1>s$ would be a natural number. In particular, for every $\varepsilon>0$ there is an integer $n\geq1$ with $\frac1n<\varepsilon$.
+All results rest on the completeness of the real line: every nonempty set of real numbers that has an upper bound has a least one, its supremum. In the words of Definition~\ref{def:complete-linear-order}, the real line is Dedekind complete (Example~\ref{ex:complete-linear-orders}). One consequence is used all the time: for every real number $x$ there is a natural number $n>x$. Otherwise $\mathbb{N}$ would have a supremum $s$. Then $s-1$ would not be an upper bound, so there would be $n\in\mathbb{N}$ with $n>s-1$, and $n+1>s$ would be a natural number. In particular, for every $\varepsilon>0$ there is an integer $n\geq1$ with $\frac1n<\varepsilon$.
 
 As usual, a sequence $(a_n)$ of real numbers assigns a real number $a_n$ to every natural number $n$, or to every integer $n$ from some index on. A property of $n$ holds \emph{for all large $n$} if there is $N\in\mathbb{N}$ such that it holds for all $n\geq N$. If two properties hold for all large $n$, then they hold together for all large $n$: take the larger of the two indices $N$. A sequence is increasing if $a_n\leq a_{n+1}$ for all $n$, and strictly increasing if $a_n<a_{n+1}$ for all $n$.
 
@@ -43,7 +43,7 @@ So a sequence that tends to $\infty$ diverges, although it has a limit in $[-\in
 \]
 The last step also shows that the inequality is strict if $h\neq0$ and $n\geq2$.
 
-Let $q$ be a real number. If $q>1$, then $q^n\geq1+n(q-1)$, and so $q^n\to\infty$. If $0<|q|<1$, let $\frac1{|q|}=1+h$ with $h>0$. Then $|q^n|\leq\frac1{1+nh}<\frac1{nh}$ for $n\geq1$, and this is smaller than $\varepsilon$ if $n\geq\frac1{\varepsilon h}$. So $q^n\to0$ if $|q|<1$, and the limit is $1$ if $q=1$.
+Let $q$ be a real number. If $q>1$, then $q^n\geq1+n(q-1)$, and so $q^n\to\infty$. If $0<|q|<1$, let $\frac1{|q|}=1+h$ with $h>0$. Then $|q^n|\leq\frac1{1+nh}<\frac1{nh}$ for $n\geq1$, and $\frac1{nh}\leq\varepsilon$ if $n\geq\frac1{\varepsilon h}$. So $q^n\to0$ if $|q|<1$, and the limit is $1$ if $q=1$.
 
 If $q\leq-1$, the sequence $(q^n)$ has no limit in $[-\infty,\infty]$. It has terms $\geq1$ and terms $\leq-1$ with arbitrarily large indices, so it does not tend to $\infty$ or to $-\infty$. Let $\ell$ be a real number with $|q^n-\ell|<1$ for all large $n$. Then $|q^n-q^{n+1}|<2$ for all large $n$, but $|q^n-q^{n+1}|=|q|^n(1+|q|)\geq2$, a contradiction.
 \end{example}
@@ -112,7 +112,8 @@ and the right-hand side tends to $0$. So $\frac1{b_n}\to\frac1b$, and the claim 
 
 \begin{proposition}[Rules for infinite limits and indeterminate forms]\label{prop:rules-infinite-limits}
 \uses{def:limit-real-sequence}
-\origin{\cite[Chapter~IV, \S4, no.~3, Propositions~7 and~8]{Bourbaki1989} for items (1) and (2) and sequences $(b_n)$ with a limit; \cite[\S3F, p.~41]{Beals2004} for examples of products in item (4)}
+\origin{\cite[\S3F, p.~41]{Beals2004} for examples of products in item (4)}
+\otherhypotheses{\cite[Chapter~IV, \S4, no.~3, Proposition~7]{Bourbaki1989} for item (1), for sequences $(b_n)$ with a limit}
 Let $(a_n)$ and $(b_n)$ be sequences of real numbers.
 \begin{enumerate}
 \item If $a_n\to\infty$ and $(b_n)$ is bounded below, then $a_n+b_n\to\infty$.
@@ -199,7 +200,7 @@ The intervals have to be closed and bounded. The intervals $(0,\frac1n)$ with $n
 
 \begin{theorem}[Bolzano--Weierstrass theorem]\label{thm:bolzano-weierstrass-sequences}
 \uses{def:limit-real-sequence}
-\origin{\cite[Theorem~3.6(b)]{Rudin1976} for item (2), in $\mathbb{R}^k$; \cite[Theorem~2.5.5]{Abbott2015} for item (2); \cite[Theorem~1.8]{Knapp2016c} for item (2); \cite[Theorem~3.13]{Beals2004} for item (2), in $\mathbb{C}$}
+\origin{\cite[Theorem~3.6(b)]{Rudin1976} for item (2), in $\mathbb{R}^k$; \cite[Theorem~2.5.5]{Abbott2015} for item (2); \cite[Theorem~1.8]{Knapp2016c} for item (2)}
 Let $(a_n)$ be a sequence of real numbers.
 \begin{enumerate}
 \item It has a monotone subsequence.
@@ -222,7 +223,7 @@ For example, $a_n=\sin n$ is a bounded sequence, so it has convergent subsequenc
 
 \begin{theorem}[Cauchy's criterion]\label{thm:cauchy-criterion-sequences}
 \uses{def:limit-real-sequence}
-\earliest{\cite[\S7, pp.~35--38]{Bolzano1817} for the sufficiency in item (1), with an incomplete proof; \cite[\S7]{Dedekind1872} for a proof from the completeness of the real line}
+\earliest{\cite[\S7]{Dedekind1872} for the sufficiency of the condition in item (1)}
 \origin{\cite[Theorem~3.11]{Rudin1976} for item (1), in $\mathbb{R}^k$; \cite[Theorem~2.6.4]{Abbott2015} for item (1); \cite[Theorem~1.9]{Knapp2016c} for item (1); \cite[Theorem~3.8]{Beals2004} for item (1)}
 Let $(a_n)$ be a sequence of real numbers.
 \begin{enumerate}
@@ -254,8 +255,8 @@ of $[-\infty,\infty]$ (Definition~\ref{def:limit-superior}). Since $\sup_m(-a_m)
 
 \begin{proposition}[Limit superior and limit inferior of a sequence]\label{prop:limsup-sequences}
 \uses{def:limit-superior, def:limit-real-sequence}
-\earliest{\cite[\S7]{Dedekind1872} for item (1) and the equality of both limits in (3), for a bounded variable}
-\origin{\cite[Theorems~3.17 and~3.19]{Rudin1976} for items (1) and (4), with the supremum of the limits of subsequences as definition; \cite[Proposition~1.7]{Knapp2016c} for items (1)--(4), in $[-\infty,\infty]$}
+\earliest{\cite[\S7]{Dedekind1872} for item (1) and the equality of both limits in (3), for a bounded variable; infinite values of $u$ and $l$ are immediate from the definition, and for a real number $u$ the terms below $u-1$ can be replaced by $u-1$}
+\origin{\cite[Theorem~3.17]{Rudin1976} for item (1), with the supremum of the limits of subsequences as definition; \cite[Proposition~1.7]{Knapp2016c} for items (1)--(4), in $[-\infty,\infty]$}
 Let $(a_n)$ be a sequence of real numbers, $u$ its limit superior, and $l$ its limit inferior.
 \begin{enumerate}
 \item Every real number $c>u$ satisfies $a_n<c$ for all large $n$, and every real number $c<u$ satisfies $a_n>c$ for infinitely many $n$. No other element of $[-\infty,\infty]$ has these two properties.
@@ -320,7 +321,7 @@ The series gives $e$ quickly and the powers do so slowly. Already $s_8=2.7182787
 
 \begin{theorem}[The exponential function as a limit of powers]\label{thm:exponential-limit}
 \uses{def:banach-exponential}
-\origin{\cite[Proposition~9.8]{Beals2004} for constant sequences}
+\origin{\cite[Proposition~9.8]{Beals2004} for the last sentence, also for complex $x$}
 Let $(z_n)$ be a sequence of complex numbers that converges to $z\in\mathbb{C}$, that is, $|z_n-z|\to0$. Then
 \[
 \Bigl(1+\frac{z_n}n\Bigr)^n\to\exp(z).
@@ -351,7 +352,8 @@ For example, $\bigl(1+\frac1{n^2}\bigr)^n\to1$, with $z_n=\frac1n$, while $\bigl
 
 \begin{proposition}[Orders of growth]\label{prop:growth-of-sequences}
 \uses{def:limit-real-sequence, prop:exponential-logarithm-powers}
-\origin{\cite[Theorem~3.20]{Rudin1976} for items (2) and (3) and the first limit in (1); \cite[Chapter~II, \S3, Corollaries~1 and~2 to Theorem~1, pp.~52--53, and Corollary~1 to Theorem~2, p.~57]{Cauchy1821} for $\alpha=1$ in items (1) and (3), and for $\sqrt[n]n$ in (2)}
+\earliest{\cite[Chapter~II, \S3, Corollary~1 to Theorem~2, p.~57]{Cauchy1821} for the limit of $\sqrt[n]n$ in item (2); \cite[Chapter~II, \S3, Corollaries~1 and~2 to Theorem~1, pp.~52--53]{Cauchy1821} for the second limit in item (1) and for item (3), with $\alpha=1$ and a real variable in place of $n$, from which the case of any $\alpha>0$ follows with $n^\alpha$ in place of $n$ in (1), and with $q^{1/\alpha}$ in place of $q$ and by taking powers in (3)}
+\origin{\cite[Theorem~3.20]{Rudin1976} for items (2) and (3) and the first limit in (1)}
 \begin{enumerate}
 \item If $\alpha>0$, then $\frac1{n^\alpha}\to0$ and $\frac{\log n}{n^\alpha}\to0$.
 \item We have $\sqrt[n]n\to1$, and $\sqrt[n]c\to1$ for every $c>0$.
@@ -389,8 +391,10 @@ The proposition says nothing about small indices. For example, $\frac{n^{10}}{2^
 
 \begin{theorem}[Stolz--Cesàro theorem]\label{thm:stolz-cesaro}
 \uses{def:limit-real-sequence, prop:exponential-logarithm-powers}
-\earliest{\cite[Chapter~II, \S3, Theorems~3 and~4, p.~59]{Cauchy1821} for item (1) with $b_n=n$, and for item (4); \cite[\S1, no.~2, pp.~234--235]{Stolz1878} for item (1), for continuous monotone functions of a real variable}
-\origin{\cite[pp.~51--54]{Cesaro1888} for finite limits; \cite[Theorem~1.47]{Knapp2016c} for item (2) and finite limits}
+\earliest{\cite[Chapter~II, \S3, Theorems~3 and~4, p.~59]{Cauchy1821} for item (2), put for the sequence of the sums $a_1+\cdots+a_n$ and its differences $a_n$, and for item (4)}
+\earliest{\cite[pp.~52 and~54]{Cesaro1888} for item (1) and a finite limit, put for the partial sums of two series, and for item (3) with $0<\ell<\infty$; if $\ell=\infty$ in (1), then $(a_n)$ is strictly increasing from some index on and tends to $\infty$, and the two sequences can be exchanged}
+\origin{\cite[Theorem~1.47]{Knapp2016c} for item (2) and finite limits}
+\otherhypotheses{\cite[\S1, no.~2, pp.~234--235]{Stolz1878} for item (1), for continuous monotone functions of a real variable}
 Let $(a_n)_{n\geq1}$ and $(b_n)_{n\geq1}$ be sequences of real numbers, and let $\ell\in[-\infty,\infty]$.
 \begin{enumerate}
 \item If $(b_n)$ is strictly increasing and tends to $\infty$, and $\frac{a_{n+1}-a_n}{b_{n+1}-b_n}\to\ell$, then $\frac{a_n}{b_n}\to\ell$.

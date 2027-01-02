@@ -65,7 +65,7 @@ For $n\in\mathbb{N}$ let $U_n$ be the basic neighbourhood $(a-\frac1{n+1},a+\fra
 
 (1) Since $a$ is an accumulation point of $D$, we can choose $x_n\in D\cap U_n$ with $x_n\neq a$, and then $x_n\to a$. Let $\ell$ be the limit of $f$ at $a$, let $(x_n)$ be a sequence as in (1), and let $V$ be a basic neighbourhood of $\ell$. There is a basic neighbourhood $U$ of $a$ such that $f(x)\in V$ for all $x\in D\cap U$ with $x\neq a$. Since $x_n\in U$ for all large $n$, also $f(x_n)\in V$ for all large $n$. So $f(x_n)\to\ell$. Conversely, suppose that $\ell$ is not the limit of $f$ at $a$. Then there is a basic neighbourhood $V$ of $\ell$ such that for every $n$ there is $x_n\in D\cap U_n$ with $x_n\neq a$ and $f(x_n)\notin V$. So $x_n\to a$, but $(f(x_n))$ does not have the limit $\ell$.
 
-(2) Let $(x_n)$ and $(y_n)$ be two such sequences. The sequence $x_0,y_0,x_1,y_1,\ldots$ is another one, and by hypothesis the values of $f$ along it have a limit. It is also the limit of the subsequences $(f(x_n))$ and $(f(y_n))$. So the limit is the same for all such sequences, and the claim follows from (1).
+(2) Let $(x_n)$ and $(y_n)$ be two such sequences. The sequence $x_0,y_0,x_1,y_1,\ldots$ is another one, and by hypothesis the values of $f$ along it have a limit. It is also the limit of the subsequences $(f(x_n))$ and $(f(y_n))$, and each of them has only one limit ({prf:ref}`prop-limits-and-order` (2) and (3)). So the limit is the same for all such sequences, and the claim follows from (1).
 
 (3) This is proved like (1), with the basic neighbourhoods of $b$ and without the condition $x\neq a$.
 :::
@@ -287,9 +287,11 @@ time, or motion. It calls a function continuous for the values $x$ within certai
 every such $x$ the difference $f(x+\omega)-f(x)$ can be made smaller than any given quantity by
 taking $\omega$ small enough (pp. 6–12 of {cite}`Bolzano1817`). Let a property hold for all $x$
 below some number, but not for all $x$. Bolzano shows that there is a greatest number $U$ such
-that the property holds for all $x<U$. He deduces that two continuous functions $f$ and $\varphi$
+that the property holds for all $x<U$. This rests on his criterion for the convergence of a
+sequence, and his proof of the criterion does not show that the limit exists
+([](#sec-sequences-of-real-numbers)). He deduces that two continuous functions $f$ and $\varphi$
 with $f(\alpha)<\varphi(\alpha)$ and $f(\beta)>\varphi(\beta)$ have the same value at a point
-between $\alpha$ and $\beta$ (§§12 and 15, pp. 41–55 of {cite}`Bolzano1817`).
+between $\alpha$ and $\beta$ (§7, pp. 35–38, and §§12 and 15, pp. 41–55 of {cite}`Bolzano1817`).
 
 Cauchy's textbook of 1821 calls a function continuous between two limits if, between these limits,
 an infinitely small increment of the variable always produces an infinitely small increment of the

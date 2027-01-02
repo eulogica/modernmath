@@ -63,11 +63,12 @@ Let $f\colon D\to\mathbb{R}$ be a function on a set $D$ of real numbers, and let
 \end{proposition}
 
 \begin{proof}
+\uses{prop:limits-and-order}
 For $n\in\mathbb{N}$ let $U_n$ be the basic neighbourhood $(a-\frac1{n+1},a+\frac1{n+1})$ of $a$ if $a$ is real, $(n,\infty]$ if $a=\infty$, and $[-\infty,-n)$ if $a=-\infty$. Every basic neighbourhood of $a$ contains $U_n$ for all large $n$. So if $x_n\in U_n$ for all $n$, then $x_n\to a$.
 
 (1) Since $a$ is an accumulation point of $D$, we can choose $x_n\in D\cap U_n$ with $x_n\neq a$, and then $x_n\to a$. Let $\ell$ be the limit of $f$ at $a$, let $(x_n)$ be a sequence as in (1), and let $V$ be a basic neighbourhood of $\ell$. There is a basic neighbourhood $U$ of $a$ such that $f(x)\in V$ for all $x\in D\cap U$ with $x\neq a$. Since $x_n\in U$ for all large $n$, also $f(x_n)\in V$ for all large $n$. So $f(x_n)\to\ell$. Conversely, suppose that $\ell$ is not the limit of $f$ at $a$. Then there is a basic neighbourhood $V$ of $\ell$ such that for every $n$ there is $x_n\in D\cap U_n$ with $x_n\neq a$ and $f(x_n)\notin V$. So $x_n\to a$, but $(f(x_n))$ does not have the limit $\ell$.
 
-(2) Let $(x_n)$ and $(y_n)$ be two such sequences. The sequence $x_0,y_0,x_1,y_1,\ldots$ is another one, and by hypothesis the values of $f$ along it have a limit. It is also the limit of the subsequences $(f(x_n))$ and $(f(y_n))$. So the limit is the same for all such sequences, and the claim follows from (1).
+(2) Let $(x_n)$ and $(y_n)$ be two such sequences. The sequence $x_0,y_0,x_1,y_1,\ldots$ is another one, and by hypothesis the values of $f$ along it have a limit. It is also the limit of the subsequences $(f(x_n))$ and $(f(y_n))$, and each of them has only one limit (Proposition~\ref{prop:limits-and-order}~(2) and~(3)). So the limit is the same for all such sequences, and the claim follows from (1).
 
 (3) This is proved like (1), with the basic neighbourhoods of $b$ and without the condition $x\neq a$.
 \end{proof}
@@ -133,7 +134,8 @@ By Proposition~\ref{prop:rules-for-function-limits}~(4), $f$ is continuous at $a
 
 \begin{theorem}[Intermediate value theorem by bisection]\label{thm:intermediate-value-bisection}
 \uses{def:limit-of-function}
-\earliest{\cite[\S15, pp.~51--55]{Bolzano1817} for item (2), without bisection; \cite[Note~III, Theorem~1, pp.~460--462]{Cauchy1821} for item (1), with a division into any number of equal parts}
+\earliest{\cite[\S15, pp.~51--55]{Bolzano1817} for item (2), from the existence of a least upper bound, which \S12 deduces from the criterion for convergence in \S7}
+\earliest{\cite[Note~III, Theorem~1, pp.~460--462]{Cauchy1821} for item (1), with a division into any number of equal parts}
 \origin{\cite[B, \S3, Theorem~2, pp.~185--186]{Heine1872} for zeros; \cite[Theorem~4.23]{Rudin1976} for item (2); \cite[Theorem~4.5.1]{Abbott2015} for item (2); \cite[Theorem~4.33]{Apostol1974} for item (2)}
 Let $a<b$ be real numbers, and let $f\colon[a,b]\to\mathbb{R}$ be a continuous function.
 \begin{enumerate}
@@ -163,8 +165,8 @@ The theorem for functions on connected spaces is Theorem~\ref{thm:intermediate-v
 
 \begin{theorem}[Extreme value theorem]\label{thm:extreme-value-interval}
 \uses{def:limit-of-function}
-\earliest{\cite[B, \S3, Theorem~4 and the corollary to it, pp.~186--188]{Heine1872} for item (1) and bounded functions}
 \origin{\cite[Theorem~4.16]{Rudin1976} for item (1), on compact metric spaces; \cite[Theorem~4.4.2]{Abbott2015} for item (1), on compact sets; \cite[Theorem~4.28]{Apostol1974} for item (1), on compact sets}
+\otherhypotheses{\cite[B, \S3, Theorem~4 and the corollary to it, pp.~186--188]{Heine1872} for item (1), for functions that are assumed to be bounded}
 \begin{enumerate}
 \item Let $a\leq b$ be real numbers. A continuous function $f\colon[a,b]\to\mathbb{R}$ is bounded, and it has a largest and a smallest value.
 \item Let $f\colon\mathbb{R}\to\mathbb{R}$ be a continuous function with $f(x)\to\infty$ as $x\to\infty$ and as $x\to-\infty$. Then $f$ has a smallest value.
@@ -182,7 +184,7 @@ The function $\frac1x$ on $(0,1]$ is not bounded, and the function $x$ on $[0,1)
 
 \begin{corollary}[Images of intervals]\label{cor:images-of-intervals}
 \uses{def:limit-of-function}
-\origin{\cite[Theorem~4.33 and the remark after it]{Apostol1974} for closed bounded intervals}
+\origin{\cite[Theorem~4.33 and the remark after it]{Apostol1974} for the last sentence}
 Let $f$ be a continuous real function on an interval $I$. Then $f(I)$ is an interval. If $I$ is a closed bounded interval and $I\neq\varnothing$, then $f(I)=[m,M]$, where $m$ is the smallest and $M$ the largest value of $f$.
 \end{corollary}
 
@@ -253,7 +255,8 @@ General forms for linearly ordered spaces are Theorems~\ref{thm:monotone-one-sid
 
 \begin{theorem}[Continuity of inverse functions]\label{thm:continuous-inverse-interval}
 \uses{def:limit-of-function}
-\origin{\cite[Chapter~IV, \S2, no.~6, Theorem~5]{Bourbaki1989} for items (1) and (3); \cite[Theorem~4.53]{Apostol1974} for item (3) and strictly increasing functions on closed bounded intervals; \cite[Theorem~4.17]{Rudin1976} for the continuity of the inverse on compact metric spaces}
+\origin{\cite[Chapter~IV, \S2, no.~6, Theorem~5]{Bourbaki1989} for items (1) and (3)}
+\otherhypotheses{\cite[Theorem~4.53]{Apostol1974} for item (3), for strictly increasing functions on closed bounded intervals; \cite[Theorem~4.17]{Rudin1976} for the continuity of the inverse function, on compact metric spaces}
 Let $f$ be a real function on an interval $I$.
 \begin{enumerate}
 \item If $f$ is continuous and injective, then it is strictly increasing or strictly decreasing.
@@ -295,7 +298,7 @@ Thomae's function (Example~\ref{ex:thomae-function}) is continuous at all irrati
 
 \history
 
-Bolzano's paper of 1817 objects to proofs of the intermediate value theorem that use geometry, time, or motion. It calls a function continuous for the values $x$ within certain limits if for every such $x$ the difference $f(x+\omega)-f(x)$ can be made smaller than any given quantity by taking $\omega$ small enough \cite[pp.~6--12]{Bolzano1817}. Let a property hold for all $x$ below some number, but not for all $x$. Bolzano shows that there is a greatest number $U$ such that the property holds for all $x<U$. He deduces that two continuous functions $f$ and $\varphi$ with $f(\alpha)<\varphi(\alpha)$ and $f(\beta)>\varphi(\beta)$ have the same value at a point between $\alpha$ and $\beta$ \cite[\S\S12 and~15, pp.~41--55]{Bolzano1817}.
+Bolzano's paper of 1817 objects to proofs of the intermediate value theorem that use geometry, time, or motion. It calls a function continuous for the values $x$ within certain limits if for every such $x$ the difference $f(x+\omega)-f(x)$ can be made smaller than any given quantity by taking $\omega$ small enough \cite[pp.~6--12]{Bolzano1817}. Let a property hold for all $x$ below some number, but not for all $x$. Bolzano shows that there is a greatest number $U$ such that the property holds for all $x<U$. This rests on his criterion for the convergence of a sequence, and his proof of the criterion does not show that the limit exists (Page~\ref{sec:sequences-of-real-numbers}). He deduces that two continuous functions $f$ and $\varphi$ with $f(\alpha)<\varphi(\alpha)$ and $f(\beta)>\varphi(\beta)$ have the same value at a point between $\alpha$ and $\beta$ \cite[\S7, pp.~35--38, and \S\S12 and~15, pp.~41--55]{Bolzano1817}.
 
 Cauchy's textbook of 1821 calls a function continuous between two limits if, between these limits, an infinitely small increment of the variable always produces an infinitely small increment of the function, and it speaks also of continuity in the neighbourhood of a value \cite[Chapter~II, \S2, pp.~34--35]{Cauchy1821}. The intermediate value theorem is deduced there from the picture of a curve that meets a line \cite[Chapter~II, \S2, Theorem~4, pp.~43--44]{Cauchy1821}. A note at the end of the book, on the numerical solution of equations, proves it by repeated division of the interval into $m$ equal parts, and observes that half the length of the interval bounds the error of its midpoint \cite[Note~III, Theorem~1, pp.~460--463]{Cauchy1821}. The bisection of this page is the case $m=2$.
 
