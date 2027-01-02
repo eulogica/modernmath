@@ -807,6 +807,7 @@ stem	primary	secondary	note
 40-sequences-series-summability/01-summable-families	40A05		sums of families in a topological commutative monoid
 40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series
 40-sequences-series-summability/03-p-series	40A05		the p-series and the harmonic series
+40-sequences-series-summability/04-convergence-tests-for-series	40A05	26A06	one-variable calculus (26A06)
 41-approximations-and-expansions/01-approximation-by-polynomials	41A10	41A36 41A50	approximation by positive operators (41A36); best approximation, Chebyshev systems (41A50)
 41-approximations-and-expansions/02-peak-functions	41A35	28A25 41A10	integrals with respect to a measure (28A25); approximation by polynomials (41A10)
 41-approximations-and-expansions/03-trapezoidal-rule	41A55	65D30 26D15	numerical integration (65D30); inequalities for integrals (26D15)

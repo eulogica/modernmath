@@ -191,3 +191,137 @@ thm:harmonic-series:
       The partial sums tend to infinity, and the family is not summable. The
       lower bound for the partial sums is not a part of the declarations.
     checked: 2026-12-25
+
+# 04-convergence-tests-for-series
+
+def:convergent-series:
+  - decl: [HasProd, Multipliable, SummationFilter.conditional,
+      SummationFilter.conditional_filter_eq_map_range]
+    match: definition
+    note: >-
+      HasProd and Multipliable have a filter on the finite sets of indices as an
+      argument, and the attribute to_additive derives HasSum and Summable from
+      them. For the filter conditional and the index set of the natural numbers
+      the finite sums are the partial sums of the page, by the last declaration.
+      Absolute convergence has no name of its own. It is written as the
+      summability of the family of the absolute values.
+    checked: 2027-01-02
+
+prop:rules-for-convergent-series:
+  - decl: [HasProd.mul, HasSum.mul_left, hasProd_le, hasProd_lt]
+    match: partial
+    note: >-
+      Parts (1) and (3), for every filter that is allowed as a way of summation.
+      The attribute to_additive derives HasSum.add, hasSum_le, and hasSum_lt
+      from the declarations for products.
+    checked: 2027-01-02
+  - decl: [multipliable_nat_add_iff, Multipliable.prod_mul_tprod_nat_add,
+      tendsto_prod_nat_add]
+    match: partial
+    note: >-
+      Part (2), for summable families. The attribute to_additive derives the
+      versions for sums.
+    checked: 2027-01-02
+
+thm:cauchy-criterion-series:
+  - decl: [Multipliable.tendsto_atTop_one, Summable.of_norm,
+      norm_tsum_le_tsum_norm]
+    match: partial
+    note: >-
+      Parts (2) and (3), for summable families in topological groups and in
+      complete normed groups. The attribute to_additive derives
+      Summable.tendsto_atTop_zero from the first declaration. A convergent
+      series whose family of terms is not summable is not covered by it.
+    checked: 2027-01-02
+
+thm:comparison-test-series:
+  - decl: [hasSum_iff_tendsto_nat_of_nonneg, summable_of_sum_range_le,
+      not_summable_iff_tendsto_nat_atTop_of_nonneg,
+      Summable.of_norm_bounded_eventually_nat, summable_of_isBigO_nat,
+      Asymptotics.IsEquivalent.summable_iff_nat]
+    match: partial
+    note: >-
+      The first three declarations give (1) without the statement on the
+      supremum. The next two are the first statement in (2), and the last one is
+      the case of the limit 1 in (3).
+    checked: 2027-01-02
+
+thm:root-and-ratio-tests:
+  - decl: [summable_of_ratio_norm_eventually_le,
+      summable_of_ratio_test_tendsto_lt_one,
+      not_summable_of_ratio_norm_eventually_ge,
+      not_summable_of_ratio_test_tendsto_gt_one]
+    match: partial
+    note: >-
+      The ratio test, in normed groups. The first declaration is the first
+      statement in (2), because its bound r < 1 holds for all large n if and
+      only if the limit superior of the quotients is smaller than 1. The third
+      one assumes that the quotients are at least r for some r > 1, and not only
+      at least 1. The second and the fourth one are the case of a limit in (3).
+      The root test was not found for series of numbers. For the radius of
+      convergence of a power series it is the formula of Cauchy and Hadamard.
+    checked: 2027-01-02
+
+thm:integral-test-series:
+  - decl: [AntitoneOn.sum_le_integral_Ico, AntitoneOn.integral_le_sum_Ico,
+      AntitoneOn.summable_of_integrableOn_Ioi,
+      AntitoneOn.integrableOn_Ioi_of_summable_comp_add,
+      AntitoneOn.tsum_comp_add_le_integral,
+      AntitoneOn.integral_le_tsum_comp_add]
+    match: partial
+    note: >-
+      Parts (1) and (2), with the Lebesgue integral. For a nonnegative function
+      that is integrable on bounded intervals, integrability on [1, ∞) means
+      that the integrals over [1, t] have a finite limit.
+    checked: 2027-01-02
+  - decl: [AntitoneOn.antitoneOn_sum_Ioc_sub_integral,
+      AntitoneOn.exists_tendsto_sum_Ioc_sub_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3), without the interval for the limit. The sums start after the
+      left end of the interval of integration, so the term f(1) is missing in
+      them.
+    checked: 2027-01-02
+
+thm:alternating-series-remainder:
+  - decl: [Antitone.tendsto_alternating_series_of_tendsto_zero,
+      Antitone.alternating_series_le_tendsto,
+      Antitone.tendsto_le_alternating_series]
+    match: partial
+    note: >-
+      The convergence and the inequalities between the sum and the partial sums
+      with an even and with an odd number of terms. The bound for the remainder
+      follows from them. Mathlib states it as alternating_series_error_bound,
+      but only for a summable sequence.
+    checked: 2027-01-02
+
+thm:rearrangement-absolutely-convergent-series:
+  - decl: [summable_of_absolute_convergence_real, summable_abs_iff,
+      HasProd.tendsto_prod_nat, Equiv.multipliable_iff, Equiv.tprod_eq]
+    match: same
+    note: >-
+      The first two declarations are the equivalence. By the third one the
+      series converges to the sum of the family, and by the last two a bijection
+      of the index set changes neither the summability nor the sum. They are
+      stated for products, and the attribute to_additive derives the versions
+      for sums.
+    checked: 2027-01-02
+
+thm:cauchy-product-mertens:
+  - decl: cauchy_product
+    match: partial
+    note: >-
+      The first statement, in a ring with an absolute value. The declaration
+      says that the difference between the product of the partial sums and the
+      partial sum of the Cauchy product tends to 0, if the partial sums of one
+      series and those of the absolute values of the other one are Cauchy
+      sequences.
+    checked: 2027-01-02
+  - decl: [summable_norm_sum_mul_range_of_summable_norm,
+      tsum_mul_tsum_eq_tsum_sum_range_of_summable_norm]
+    match: partial
+    note: >-
+      The second statement and the formula for the sum, for two absolutely
+      convergent series in a complete normed ring.
+    checked: 2027-01-02
