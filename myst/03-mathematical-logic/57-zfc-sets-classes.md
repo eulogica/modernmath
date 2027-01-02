@@ -973,8 +973,8 @@ The ordered pair of {prf:ref}`def-kuratowski-pair` was defined by Kuratowski in 
 {cite}`Kuratowski1921`). In 1914 Hausdorff had remarked that $\{\{a,1\},\{b,2\}\}$ has the
 properties of the ordered pair if the objects $1$ and $2$ differ from each other and from $a$ and
 $b$, and had described functions as sets of ordered pairs
-(pp. 32–33 of {cite}`Hausdorff1914`); a definition of Wiener is of the same year (p. 36 of
-{cite}`Enderton1977`).
+(pp. 32–33 of {cite}`Hausdorff1914`); a definition of Wiener is of the same year (p. 388 of
+{cite}`Wiener1914`).
 
 The picture of the hierarchy goes back to Mirimanoff, who studied in 1917 the sets without an
 infinite descending sequence under membership (p. 42 of {cite}`Mirimanoff1917`). Mirimanoff
@@ -988,7 +988,8 @@ characterisation was attributed to a paper of Raphael Robinson of 1937 (p. 59 of
 predecessors (nos. 1, 2, and 5, pp. 200–202 of {cite}`vonNeumann1923`), and compared them there
 as in {prf:ref}`prop-ordinals-order-types`(3) (nos. 14 and 15, p. 206 of
 {cite}`vonNeumann1923`). Condition (2) of {prf:ref}`prop-von-neumann-ordinals` was proposed as
-the definition by Bernays, in a letter to Gödel of 1931 (p. 59 of {cite}`Kanamori2012`). An
+the definition by Bernays, in a letter to Gödel of 3 May 1931 (p. 59, note 17 of
+{cite}`Kanamori2012`). An
 axiom of regularity stands in von Neumann's axiomatisation of 1925, in the form that no function on the natural
 numbers yields a descending sequence under membership (Axiom VI.4, p. 239 of
 {cite}`vonNeumann1925`); Skolem had considered a similar principle earlier (p. 71 of

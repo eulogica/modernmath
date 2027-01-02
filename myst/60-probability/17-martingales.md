@@ -486,11 +486,15 @@ martingales whose differences are bounded, and derived from it theorems on the g
 
 The idea to write a function of independent random variables as a sum of martingale differences, and to use exponential inequalities for
 martingales, was applied before 1989 by Yurinskii, by Maurey, by Milman and Schechtman, and by Shamir and Spencer, according to Boucheron,
-Lugosi, and Massart. They report that the bounded differences inequality was first stated explicitly, with many applications, in a survey by
-McDiarmid {cite:p}`McDiarmid1989`, and that it is often called McDiarmid's inequality (pp. 207–208 of {cite}`BoucheronLugosiMassart2013`).
-We have not seen the survey. They describe the proof by martingales in their introduction (pp. 3–4 of {cite}`BoucheronLugosiMassart2013`),
-and they give another one, which uses the subadditivity of the entropy (Theorem 6.2, pp. 171–172 of {cite}`BoucheronLugosiMassart2013`). The
-proof on this page is the first of the two, written with integrals over the single variables.
+Lugosi, and Massart. They report that the bounded differences inequality was first stated explicitly, with many applications, in a survey
+by McDiarmid (Lemma 1.2, p. 149 of {cite}`McDiarmid1989`), and that it is often called McDiarmid's inequality (pp. 207–208 of
+{cite}`BoucheronLugosiMassart2013`). McDiarmid's survey begins the story of the method with an isoperimetric inequality that Maurey proved
+in 1979 (p. 148 of {cite}`McDiarmid1989`). It derives the bounded differences inequality from an inequality for martingales in which the
+bounds for a difference may depend on the past, and a bound for the moment generating function is a step of that proof (Theorem 6.7 and
+Corollary 6.10, pp. 166–168 of {cite}`McDiarmid1989`). Boucheron, Lugosi, and Massart describe the proof by martingales in their
+introduction (pp. 3–4 of {cite}`BoucheronLugosiMassart2013`), and they give another one, which uses the subadditivity of the entropy
+(Theorem 6.2, pp. 171–172 of {cite}`BoucheronLugosiMassart2013`). The proof on this page is the first of the two, written with integrals
+over the single variables.
 
 The text follows Kallenberg (Chapter 9 of {cite}`Kallenberg2021`) and Williams (Chapters 10, 12, and 14 of {cite}`Williams1991`).
 

@@ -46,6 +46,9 @@ NEEDS_WORDS = {"othername": "the other name", "othermeaning": "the other meaning
                "otherhypotheses": "the hypotheses", "flawed": "what is wrong with the proof"}
 NOT_IN_DEFINITIONS = ("otherhypotheses", "flawed")   # a definition has no hypotheses and no proof
 OURS = "noted by ModernMath"   # in \flawed, of a gap that no work reports
+# A work that was not read, before the one that reports it, belongs in the History (AGENTS.md,
+# "Sources of the statements", rule 3). \flawed may have the words: it names who reports the fault.
+REPORTED = re.compile(r"\baccording[\s~]+to\b", re.I)
 KINDS = ("definition",) + site_map.RESULTS + ("lemma",)   # those that the report counts
 
 CITE = re.compile(r"\\cite(?:\[((?:[^\[\]]|\[[^\]]*\])*)\])?\{([^}]*)\}")
@@ -183,6 +186,9 @@ def faults(kind, text, known):
             out.append(f"{name} in a definition")
         if not tex:
             out.append(f"{name} is empty")
+        if command != "flawed" and REPORTED.search(tex):
+            out.append(f"{name}: \"according to\": a work known only from another one is no source "
+                       "here, report it in the History")
         for key in site_map.cite_keys(tex):
             if key not in known:
                 out.append(f"{name}: {key} is not in the bibliography")

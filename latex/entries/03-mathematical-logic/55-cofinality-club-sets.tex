@@ -395,8 +395,6 @@ Proposition~\ref{prop:beth-numbers}(2).
 
 \begin{remark}\label{rem:inaccessible-existence}
 \uses{def:regular-cardinal, prop:regular-singular-cardinals, prop:limit-cardinals}
-\earliest{\cite[p.~146]{Kuratowski1924}, an outline of a proof, according to
-  \cite[p.~408, note~1]{Sierpinski1965}}
 \origin{\cite[p.~292]{SierpinskiTarski1930}, without proof, for the axiom systems of the time;
   for the regular limit cardinals it is assumed that the generalised continuum hypothesis is
   compatible with the axioms; \cite[pp.~33 and~58]{Jech2003}; \cite[p.~34]{Kunen1980}; \cite[p.~79]{Kunen2011}}
@@ -860,10 +858,7 @@ neither of them contains a club in $\aleph_2$.
   \cite[Theorem~1.5, p.~95]{Jech2010}; \cite[Lemma~III.6.14, p.~220]{Kunen2011}}
 \othername{\cite[Lemma~6.15, p.~80]{Kunen1980} and \cite[Lemma~III.6.14, p.~220]{Kunen2011}:
   \emph{Pressing-Down Lemma}}
-\otherhypotheses{\cite{AlexandroffUrysohn1929}, according to \cite[p.~94]{Jech2010}, for
-  $\kappa=\omega_1$ and the set $S$ of all $\alpha$ with $0<\alpha<\omega_1$: $f$ is constant on
-  an uncountable set; \cite[Theorem~2, p.~257]{Neumer1951}: $f$ is constant on a cofinal subset
-  of $S$}
+\otherhypotheses{\cite[Theorem~2, p.~257]{Neumer1951}: $f$ is constant on a cofinal subset of $S$}
 Let $\kappa$ be a regular uncountable cardinal, $S$ a stationary subset of $\kappa$, and $f$ a
 function that sends every $\alpha\in S$ to an ordinal $f(\alpha)<\alpha$. There is
 $\gamma<\kappa$ such that $\{\alpha\in S:f(\alpha)=\gamma\}$ is stationary in $\kappa$.
@@ -901,8 +896,12 @@ regular limit cardinals, as Sierpi\'nski and Tarski report
 Definition~\ref{def:regular-cardinal}, which are also called strongly inaccessible; the definition
 of Sierpi\'nski and Tarski includes $\aleph_0$ \cite[p.~292]{SierpinskiTarski1930}. Zermelo linked
 them with models of the axioms of set theory in which every set occurs at some layer of a
-hierarchy. Tarski discussed both notions of inaccessibility in 1938 and proposed an axiom by
-which there are arbitrarily large inaccessible cardinals \cite{Tarski1938}.
+hierarchy. Tarski discussed both notions of inaccessibility in 1938 and proposed an axiom by which there
+are arbitrarily large inaccessible cardinals \cite{Tarski1938}.
+Remark~\ref{rem:inaccessible-existence} has an older origin: in 1924 Kuratowski outlined a proof
+that the assumption that all cardinals are accessible does not lead to a contradiction with the
+axioms of set theory \cite[p.~146]{Kuratowski1924}. Sierpi\'nski reports this from a book of
+Kuratowski and Mostowski \cite[p.~408, note~1]{Sierpinski1965}.
 
 Theorem~\ref{thm:koenig-cofinality} has its origin in the lecture on the continuum problem that
 König gave in 1904. It contains the inequality $\kappa<\kappa^{\aleph_0}$ for the cardinals
@@ -915,7 +914,9 @@ intersections of decreasing families of closed sets \cite[pp.~281--284]{Veblen19
 
 Stationary sets are implicit in Mahlo's work of 1911 on large cardinals \cite{Mahlo1911}.
 Alexandroff and Urysohn proved in their memoir on compact spaces, printed in 1929, a theorem on
-regressive functions that is a precursor of Fodor's theorem \cite{AlexandroffUrysohn1929}.
+regressive functions that is a precursor of Fodor's theorem: if $f(\alpha)<\alpha$ for every $\alpha$
+with $0<\alpha<\omega_1$, then $f$ is constant on an uncountable set
+\cite{AlexandroffUrysohn1929}, \cite[p.~94]{Jech2010}.
 Neumer generalised it in 1951: if the complement of a cofinal subset $M$ of a regular initial ordinal
 $\kappa>\omega$ contains no closed cofinal set, then every regressive function on $M$ is constant on a
 subset of $M$ of cardinality $\kappa$ \cite[Satz~2, p.~257]{Neumer1951}. Fodor gave another generalisation

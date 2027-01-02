@@ -113,8 +113,15 @@ by enumerating the functions of each class and applying Cantor's diagonal argume
 origin of {prf:ref}`thm-hierarchy-proper` and of its proof (Section 2.3 of
 {cite}`Kanamori2012Cantor`).
 
-{prf:ref}`def-borel-hierarchy`, which starts from the open sets and alternates countable unions
-with complements, goes back to a paper of Hausdorff of 1919 {cite:p}`Hausdorff1919`. Universal
+A recursion that starts from the open sets and does not use functions, as in
+{prf:ref}`def-borel-hierarchy`, is in a paper of Hausdorff of 1916. It is written for Euclidean
+spaces, and the classes consist in turn of unions and of intersections of sets of lower classes
+(p. 431 of {cite}`Hausdorff1916`). In 1919 Hausdorff treated all metric spaces, again through
+classes of functions (pp. 307–308 of {cite}`Hausdorff1919`). Kuratowski noted in 1931 that the
+preimage of a set of class $\beta$ under a function of class $\alpha$ has the class $\alpha+\beta$
+(no. 1, p. 276 of {cite}`Kuratowski1931Fonctions`), and his textbook of 1933 defines the classes of
+sets in metric
+spaces directly (§26, II and III, pp. 160–161 of {cite}`Kuratowski1933`). Universal
 sets, as in {prf:ref}`def-universal-set`, were defined by Lusin in 1925 for the analytic sets
 {cite:p}`Lusin1925Diagonale`; Lusin credited them to Lebesgue, whose memoir has parametrisations
 of families of functions instead of sets in a product (Section 1H of {cite}`Moschovakis1980`).

@@ -35,7 +35,11 @@ $a\wedge\bigvee_{i\in I}b_i=\bigvee_{i\in I}(a\wedge b_i)$ holds for every famil
 
 \begin{definition}[Separative forcing notion]\label{def:separative-forcing}
 \uses{def:forcing-notion}
-\source{\cite[Definition~14.8]{Jech2003}; \cite[Definition~III.4.10]{Kunen2011}}
+\origin{\cite[511B(k), p.~14]{Fremlin2008}, for preordered sets, as here}
+\othermeaning{\cite[\S2.2, p.~453]{Grigorieff1975}, \cite[Definition~14.8, p.~204]{Jech2003}, and
+  \cite[Definition~4.15, p.~58]{Koppelberg1989}: the same condition, for partially ordered sets only;
+  \cite[Exercise~II.15, p.~88]{Kunen1980} and \cite[Definition~III.4.10, p.~200]{Kunen2011}: the order must also
+  be antisymmetric}
 Let $P$ be a forcing notion. For $p,q\in P$ write $p\leq^*q$ if every strengthening of $p$ is compatible with
 $q$. The forcing notion $P$ is \emph{separative} if $p\leq^*q$ implies $p\leq q$ for all $p,q\in P$.
 \end{definition}
@@ -45,7 +49,9 @@ incompatible with $q$. Often a separative forcing notion is also required to be 
 
 \begin{proposition}[The separative preorder]\label{prop:separative-order}
 \uses{def:separative-forcing, def:forcing-dense-embedding}
-\source{see also \cite[Lemma~14.11]{Jech2003}}
+\origin{\cite[514M(a)(iii), p.~43]{Fremlin2008} for item (1), with the opposite order}
+\otherhypotheses{\cite[Lemma~14.11, p.~205]{Jech2003} for items (2)--(4), for partially ordered sets, with the order
+  on the classes of equivalent conditions (a sketch)}
 Let $P$ be a forcing notion with the order $\leq$.
 \begin{enumerate}
 \item For $p,q\in P$, $p\leq^*q$ if and only if every condition that is compatible with $p$ is compatible
@@ -80,7 +86,8 @@ and is surjective.
 
 \begin{proposition}[Separative quotient]\label{prop:separative-quotient}
 \uses{def:separative-forcing, prop:separative-order, def:forcing-dense-embedding}
-\source{\cite[Lemma~14.11 and Exercise~14.9]{Jech2003}}
+\otherhypotheses{\cite[Lemma~14.11, p.~205]{Jech2003} for item (1), for partially ordered sets (a sketch)}
+\source{for (2), \cite[Exercise~14.9]{Jech2003}}
 Let $P$ be a forcing notion. Call $p,q\in P$ equivalent if $p\leq^*q$ and $q\leq^*p$, and let
 $P_{\mathrm{sep}}$ be the set of the equivalence classes $[p]$, with the order in which $[p]\leq[q]$ if and
 only if $p\leq^*q$. It is called the \emph{separative quotient} of $P$.
@@ -114,7 +121,10 @@ is. It is unique, because every element of $P_{\mathrm{sep}}$ is a class $[p]$.
 \begin{example}[Separative and non-separative forcing notions]\label{ex:separative-forcing}
 \uses{def:separative-forcing, prop:separative-quotient, ex:forcing-notions, def:finite-partial-functions,
   cor:regular-open-sets}
-\source{\cite[Definition~III.4.10, Exercise~III.4.14, and p.~200]{Kunen2011}}
+\origin{\cite[p.~58]{Koppelberg1989} for items (1) and (2), as cases of more general statements;
+  \cite[p.~200]{Kunen2011} for item (1)}
+\otherhypotheses{\cite[p.~200]{Kunen2011} for item (3), for a linearly ordered set with a greatest element}
+\source{\cite[Exercise~III.4.14]{Kunen2011}}
 The forcing notions of Example~\ref{ex:forcing-notions} and the finite partial functions behave as follows.
 \begin{enumerate}
 \item Let $B$ be a Boolean algebra with $0\neq1$. The forcing notion $B\setminus\{0\}$ is separative: if
@@ -141,7 +151,12 @@ The forcing notions of Example~\ref{ex:forcing-notions} and the finite partial f
 
 \begin{definition}[Regular cut, canonical map]\label{def:regular-cut}
 \uses{def:dense-set-conditions, def:separative-forcing}
-\source{\cite[Theorem~7.13]{Jech2003}; \cite[Lemma~II.3.3]{Kunen1980}}
+\origin{\cite[proof of Lemma~II.3.3, p.~64]{Kunen1980}, \cite[proof of Lemma~III.4.8, p.~199]{Kunen2011} (for forcing
+  notions with a greatest element), and \cite[514L and 514M(d), pp.~43--44]{Fremlin2008}, as the regular open sets of
+  the topology whose open sets are the lower sets}
+\othername{\cite[Definition~8, p.~63]{Stone1936Representations}: \emph{normal ideal}, for the nonzero elements of a
+  Boolean ring, with $0$ added to the set}
+\othermeaning{\cite[p.~83 and p.~205]{Jech2003}: the same sets, for separative partially ordered sets only}
 Let $P$ be a forcing notion. For a lower set $U\subseteq P$ let $\neg U$ be the set of the conditions $p\in P$
 such that no strengthening of $p$ belongs to $U$. A \emph{regular cut} in $P$ is a lower set $U\subseteq P$
 that contains every $p\in P$ with the property that each strengthening of $p$ has a strengthening in $U$. The
@@ -158,6 +173,9 @@ $q\leq^*p$. The letters RO stand for regular open.
 
 \begin{proposition}[The frame of lower sets]\label{prop:pseudocomplement-lower-sets}
 \uses{def:regular-cut, def:frame, def:regular-element, cor:regular-open-sets, def:preorder-topologies}
+\origin{\cite[514M(b) and~(d), pp.~43--44]{Fremlin2008} for the formula in item (2), put as the interior of the
+  closure of $U$, for the second sentence of item (3), and for item (4), where $\neg U=\emptyset$ means that $U$ is
+  dense in the topology}
 \source{see also \cite[Theorem~7.13]{Jech2003}}
 Let $P$ be a forcing notion, and let $L$ be the set of the lower sets of $P$, ordered by inclusion.
 \begin{enumerate}
@@ -198,7 +216,12 @@ $\neg U=\neg\neg\neg U=\neg P=\emptyset$, by Proposition~\ref{prop:pseudocomplem
 
 \begin{theorem}[The Boolean algebra of the regular cuts]\label{thm:regular-cuts-boolean}
 \uses{def:regular-cut, def:lattice}
-\source{\cite[Lemma~II.3.3]{Kunen1980}; see also \cite[Theorem~7.13]{Jech2003}}
+\origin{\cite[Theorem~1.37, pp.~26--27]{Koppelberg1989} and \cite[Chapter~10, Theorem~1, pp.~66--70]{GivantHalmos2009}
+  for the regular open sets of an arbitrary topological space, here the set $P$ with the lower sets as open sets}
+\otherhypotheses{\cite[Theorem~29, pp.~68--71]{Stone1936Representations} for the nonzero elements of a Boolean
+  algebra, with the normal ideals in the place of the regular cuts; \cite[Theorem~7.13, p.~83]{Jech2003} for the
+  nonzero elements of a Boolean algebra (a sketch)}
+\source{\cite[Lemma~II.3.3]{Kunen1980}}
 Let $P$ be a forcing notion. The set $\operatorname{RO}(P)$ of the regular cuts in $P$ is a complete Boolean
 algebra. Its least element is $\emptyset$, its greatest element is $P\neq\emptyset$, and the complement of $U$
 is $\neg U$. For a family $(U_i)_{i\in I}$ of regular cuts the infimum is $\bigcap_{i\in I}U_i$, which is $P$ for
@@ -218,6 +241,9 @@ Theorem~\ref{thm:regular-boolean} gives the complement and the last assertion.
 
 \begin{proposition}[The canonical map]\label{prop:canonical-map-regular-cuts}
 \uses{def:regular-cut, thm:regular-cuts-boolean}
+\origin{\cite[proof of Lemma~II.3.3, p.~64]{Kunen1980} for items (1) and (3);
+  \cite[514M(a)(iii), p.~43]{Fremlin2008} for item (2), with the opposite order;
+  \cite[Lemma~4.9, pp.~54--55]{Koppelberg1989} for item (4), for an arbitrary dense subset of a Boolean algebra}
 \source{\cite[Exercises~III.4.11 and~III.4.15]{Kunen2011}}
 Let $P$ be a forcing notion, let $p,q\in P$, and let $U\in\operatorname{RO}(P)$.
 \begin{enumerate}
@@ -250,7 +276,10 @@ contains $U$, because $p\in e_P(p)$.
 
 \begin{definition}[Completion map, Boolean completion]\label{def:boolean-completion-map}
 \uses{def:forcing-notion, def:lattice, def:forcing-dense-embedding, ex:forcing-notions}
-\source{\cite[Lemma~III.4.8]{Kunen2011}; \cite[Corollary~14.12]{Jech2003}}
+\origin{\cite[Lemma~II.3.3, pp.~63--64]{Kunen1980}; \cite[Lemma~III.4.8, p.~199]{Kunen2011}, for forcing notions with
+  a greatest element; \cite[514S(a), p.~47]{Fremlin2008}, without a name for it}
+\othermeaning{\cite[Definition~4.12, p.~55]{Koppelberg1989} and \cite[Corollary~14.12, p.~206]{Jech2003}: the
+  completion of a partially ordered set only}
 Let $P$ be a forcing notion and $B$ a Boolean algebra. A \emph{completion map} from $P$ to $B$ is a map
 $e\colon P\to B$ with the following properties.
 \begin{enumerate}
@@ -266,6 +295,12 @@ $P\to B$.
 
 \begin{proposition}[Order and compatibility in the completion]\label{prop:boolean-completion-map-order}
 \uses{def:boolean-completion-map, def:separative-forcing}
+\origin{\cite[proof of Lemma~II.3.3, p.~64]{Kunen1980} for item (1), of which one direction is part of the definition;
+  \cite[514S, parts~(i) and~(ii) of the proof, p.~47]{Fremlin2008} for items (2) and (3);
+  \cite[Lemma~4.9, pp.~54--55]{Koppelberg1989} for the second sentence of item (5), for an arbitrary dense subset of a
+  Boolean algebra}
+\otherhypotheses{\cite[Proposition~4.16, pp.~58--59]{Koppelberg1989} for the second sentence of item (4), for a partially
+  ordered set $P$ and the algebra $\operatorname{RO}(P)$}
 \source{see also \cite[Exercise~III.4.11]{Kunen2011}}
 Let $e\colon P\to B$ be a completion map, and let $p,q\in P$ and $b,c\in B$.
 \begin{enumerate}
@@ -302,6 +337,8 @@ upper bound $c$ of the set $\{e(r):e(r)\leq b\}$, and it is an upper bound itsel
 
 \begin{theorem}[Computing in a Boolean completion]\label{thm:boolean-completion-operations}
 \uses{def:boolean-completion-map, def:heyting-algebra}
+\otherhypotheses{\cite[proof of Theorem~14.7, p.~215]{Jech2003} for items (1) and (4), with the Boolean values of formulas
+  in the place of $b$ and $b_i$ (a sketch)}
 Let $e\colon P\to B$ be a completion map to a complete Boolean algebra. Let $p,q\in P$ and $a,b\in B$, and let
 $(b_i)_{i\in I}$ and $(p_i)_{i\in I}$ be families in $B$ and in $P$.
 \begin{enumerate}
@@ -348,8 +385,14 @@ $e(r)\leq e(s)\leq b_i$.
 
 \begin{theorem}[Existence and uniqueness of the Boolean completion]\label{thm:boolean-completion-unique}
 \uses{def:boolean-completion-map, def:regular-cut, thm:regular-cuts-boolean}
-\source{\cite[Theorem~14.10 and Corollary~14.12]{Jech2003}; \cite[Lemma~II.3.3 and Exercise~II.18]{Kunen1980};
-  \cite[Lemma~III.4.8 and Exercise~III.4.9]{Kunen2011}}
+\earliest{\cite[Lemma~II.3.3, pp.~63--64]{Kunen1980} for item (1)}
+\origin{\cite[Lemma~III.4.8, p.~199]{Kunen2011} for item (1), for forcing notions with a greatest element;
+  \cite[514S(a), p.~47]{Fremlin2008} for item (2), without the value of the isomorphism at $e(p)$, which is $e_P(p)$
+  since $e(q)\leq e(p)$ if and only if $q\leq^*p$; \cite[Theorem~4.14, pp.~56--57]{Koppelberg1989} for item (3), for
+  partially ordered sets, from which the general case follows at once, since $e(p)=e(q)$ if $p\leq q\leq p$}
+\otherhypotheses{\cite[Theorem~4.13, p.~56]{Koppelberg1989} for item (1), for partially ordered sets;
+  \cite[Theorem~14.10, p.~205]{Jech2003} for item (1), for separative partially ordered sets (a sketch)}
+\source{\cite[Corollary~14.12]{Jech2003}; \cite[Exercise~II.18]{Kunen1980}; \cite[Exercise~III.4.9]{Kunen2011}}
 Let $P$ be a forcing notion.
 \begin{enumerate}
 \item The complete Boolean algebra $\operatorname{RO}(P)$ with the canonical map $e_P$ is a Boolean completion
@@ -394,7 +437,14 @@ $\varphi(b)=\bigvee\{e'(p):p\in P,\ e(p)\leq b\}$. So $\varphi$ is determined by
 
 \begin{corollary}[Completion of a Boolean algebra]\label{cor:completion-nonzero-elements}
 \uses{def:boolean-completion-map, def:regular-cut, thm:regular-cuts-boolean, ex:forcing-notions}
-\source{\cite[Theorem~11.13]{MacNeille1937}; \cite[Lemma~7.12 and Theorem~7.13]{Jech2003}}
+\earliest{\cite[Theorems~29 and~31, pp.~68--72]{Stone1936Representations} for item (3), with the normal ideals in the
+  place of the regular cuts, and without the density, which is plain, since a nonzero ideal contains a nonzero
+  principal ideal}
+\origin{\cite[Theorems~11.9 and~11.13, pp.~444--446]{MacNeille1937} for item (3), with pairs of a set of lower bounds and
+  a set of upper bounds in the place of the regular cuts;
+  \cite[p.~56, and Theorem~4.19, p.~60]{Koppelberg1989} for items (2) and~(3);
+  \cite[Theorem~7.13, p.~83]{Jech2003} for item (3) (a sketch);
+  \cite[514S(a) and~(b), p.~47]{Fremlin2008} for items (1) and (2)}
 Let $B$ be a Boolean algebra with $0\neq1$, and for $b\in B$ let
 $\iota(b)=\{a\in B\setminus\{0\}:a\leq b\}$.
 \begin{enumerate}
@@ -430,6 +480,8 @@ of $U$. If $0=1$ in a Boolean algebra, it has one element and is complete.
 \begin{example}[Regular open sets as Boolean completions]\label{ex:regular-open-completion}
 \uses{def:boolean-completion-map, cor:regular-open-sets, thm:regular-elements-frame, ex:forcing-notions,
   def:finite-partial-functions}
+\origin{\cite[514S(c) and~(d), p.~47]{Fremlin2008} for items (1) and (2), put as an isomorphism of $\operatorname{RO}(P)$
+  with the algebra of the regular open subsets of $X$ (a sketch)}
 \source{\cite[Lemma~II.3.3]{Kunen1980}; \cite[Exercise~III.4.14]{Kunen2011}}
 Let $X$ be a nonempty topological space, and let $B$ be the complete Boolean algebra of its regular open subsets
 (Theorem~\ref{thm:regular-elements-frame}(4)).
@@ -458,7 +510,7 @@ Let $X$ be a nonempty topological space, and let $B$ be the complete Boolean alg
 
 \begin{definition}[Predense set, maximal antichain]\label{def:predense-set}
 \uses{def:linked-centred}
-\source{\cite[p.~202]{Jech2003}; \cite[Definitions~III.3.57 and~III.3.58]{Kunen2011}}
+\origin{\cite[p.~202]{Jech2003}; \cite[Definitions~III.3.57 and~III.3.58, p.~186]{Kunen2011}}
 Let $P$ be a forcing notion. A set $S\subseteq P$ is \emph{predense} if every condition is compatible with an
 element of $S$. A \emph{maximal antichain} in $P$ is an antichain that is not properly contained in another
 antichain.
@@ -466,7 +518,11 @@ antichain.
 
 \begin{proposition}[Predense sets]\label{prop:predense-sets}
 \uses{def:predense-set, def:dense-set-conditions}
-\source{\cite[Lemma~III.3.59 and Theorem~III.3.60]{Kunen2011}}
+\origin{\cite[proof of Theorem~III.3.60, p.~186]{Kunen2011} for item (3)}
+\otherhypotheses{for item (3): \cite[513A(a), pp.~25--26]{Fremlin2008} for partially ordered sets, with the opposite
+  order; \cite[Lemma~2, pp.~317--318]{ErdosTarski1943} for partially ordered sets, and the dense set of the elements
+  that are homogeneous for an increasing function}
+\source{\cite[Lemma~III.3.59]{Kunen2011}}
 Let $P$ be a forcing notion.
 \begin{enumerate}
 \item A set $S\subseteq P$ is predense if and only if its downward closure is dense. In particular, dense sets are
@@ -493,6 +549,8 @@ $d\in A$. Then $p$ is compatible with this element. So $A$ is predense, and it i
 
 \begin{proposition}[Antichains in the completion]\label{prop:boolean-completion-antichains}
 \uses{def:boolean-completion-map, def:predense-set, def:linked-centred}
+\origin{\cite[proof of Lemma~II.3.3, p.~64]{Kunen1980} for the first sentence of item (1), of which one direction is
+  part of the definition}
 \source{see also \cite[Definition~7.14]{Jech2003}}
 Let $e\colon P\to B$ be a completion map to a complete Boolean algebra, and let $S\subseteq P$.
 \begin{enumerate}
@@ -522,7 +580,11 @@ every $p\in P$, that is, if and only if every condition is compatible with an el
 
 \begin{proposition}[Elements as suprema of antichains]\label{prop:boolean-completion-refining}
 \uses{def:boolean-completion-map, def:linked-centred}
-\source{see also \cite[proof of Lemma~7.16]{Jech2003}; \cite[proof of Theorem~III.4.7]{Kunen2011}}
+\origin{\cite[Lemma~4.9, pp.~54--55]{Koppelberg1989} for item (1), for an arbitrary dense subset of a Boolean algebra,
+  here the set of the elements $e(p)$}
+\otherhypotheses{\cite[proof of Theorem~II.3.2, p.~64]{Kunen1980} and
+  \cite[proof of Theorem~III.4.7, p.~199]{Kunen2011} for item (2), for families of $\aleph_1$ elements}
+\source{see also \cite[proof of Lemma~7.16]{Jech2003}}
 Let $e\colon P\to B$ be a completion map to a complete Boolean algebra.
 \begin{enumerate}
 \item For every $b\in B$ there is an antichain $A$ in $P$ with $\bigvee_{p\in A}e(p)=b$.
@@ -546,6 +608,10 @@ $p_b$ and $p_c$ are incompatible by Proposition~\ref{prop:boolean-completion-map
 
 \begin{theorem}[Sizes of antichains]\label{thm:boolean-completion-antichain-size}
 \uses{def:boolean-completion-map, def:linked-centred, def:cardinality, def:forcing-chain-conditions}
+\origin{\cite[514N(c), p.~44, with 514H(b), p.~40]{Fremlin2008}, for the completion $\operatorname{RO}(P)$, to which every
+  other one is isomorphic}
+\otherhypotheses{\cite[proof of Theorem~II.3.2, p.~64]{Kunen1980} and \cite[proof of Theorem~III.4.7,
+  p.~199]{Kunen2011} for the countable chain condition, from $P$ to $B$}
 \source{see also \cite[p.~84]{Jech2003}}
 Let $e\colon P\to B$ be a completion map to a complete Boolean algebra, and let $\kappa$ be a cardinal. Every
 antichain in $P$ has cardinality less than $\kappa$ if and only if every set $S\subseteq B\setminus\{0\}$ with
@@ -567,7 +633,11 @@ $\kappa=\aleph_1$.
 
 \begin{definition}[Atom, atomless and atomic Boolean algebras]\label{def:boolean-atom}
 \uses{def:lattice}
-\source{\cite[Chapter~14, pp.~117--118]{GivantHalmos2009}}
+\earliest{\cite[p.~43]{Peirce1880} for the atoms, in the algebra of logical terms}
+\origin{\cite[Definition~C and Postulate~D, pp.~191--192]{Tarski1935Boole} for atoms, and for atomic algebras among
+  the complete ones; \cite[Chapter~14, pp.~117--118]{GivantHalmos2009}; \cite[Definition~2.3, p.~29]{Koppelberg1989}}
+\othername{\cite[p.~43]{Peirce1880}: \emph{individual}; \cite[\S47, pp.~320--321]{Schroeder1891}: \emph{Individuum} or
+  \emph{Punkt}; \cite[Definition~3, p.~50]{Stone1936Representations}: \emph{atomic element}}
 Let $B$ be a Boolean algebra. An \emph{atom} of $B$ is an element $a\neq0$ such that $0$ and $a$ are the only
 elements $b\in B$ with $b\leq a$. The Boolean algebra $B$ is \emph{atomless} if it has no atoms, and \emph{atomic} if
 for every $b\in B$ with $b\neq0$ there is an atom $a$ with $a\leq b$.
@@ -575,7 +645,12 @@ for every $b\in B$ with $b\neq0$ there is an atom $a$ with $a\leq b$.
 
 \begin{proposition}[Atoms of a Boolean algebra]\label{prop:boolean-atoms}
 \uses{def:boolean-atom}
-\source{\cite[Chapter~14, Lemmas~1 and~3]{GivantHalmos2009}}
+\earliest{\cite[\S47, pp.~320--322 and 326--328]{Schroeder1891} for item (1), where the third condition says that of two
+  disjoint elements at most one meets $a$}
+\origin{\cite[Definition~3 and Theorem~6, pp.~50--51]{Stone1936Representations} for the first two conditions of item (1)
+  and for item (2); \cite[Chapter~14, Lemma~3, pp.~118--119]{GivantHalmos2009} for item (3);
+  \cite[Lemma~2.4, p.~29]{Koppelberg1989} for the first two conditions of item (1)}
+\otherhypotheses{\cite[Theorem~4, pp.~192--194]{Tarski1935Boole} for item (3), for complete Boolean algebras}
 Let $B$ be a Boolean algebra.
 \begin{enumerate}
 \item For an element $a\neq0$ of $B$ the following conditions are equivalent: $a$ is an atom; for every $b\in B$,
@@ -603,6 +678,8 @@ set is not empty.
 
 \begin{theorem}[Atoms of the Boolean completion]\label{thm:boolean-completion-atoms}
 \uses{def:boolean-completion-map, def:boolean-atom}
+\otherhypotheses{\cite[\S35, Examples~A) and~B), p.~154]{Sikorski1969} for the sufficiency of the conditions in items
+  (3) and (4), for the nonzero elements of an atomless or an atomic Boolean algebra (a sketch)}
 \source{see also \cite[Chapter~25, Exercises~2, 3, and~6]{GivantHalmos2009}}
 Let $e\colon P\to B$ be a completion map.
 \begin{enumerate}
@@ -657,16 +734,20 @@ Jech credits the existence of the completion of a Boolean algebra
 (Corollary~\ref{cor:completion-nonzero-elements}) to Stone
 \cite[Historical Notes to Chapter~7, p.~89]{Jech2003}. Stone's paper of 1936 calls an ideal of a Boolean algebra
 normal if it is equal to $\mathfrak{a}''$, where $\mathfrak{a}'$ is the ideal of the elements that are disjoint
-from all elements of the ideal $\mathfrak{a}$. The normal ideals form a Boolean algebra with sums and products of
-arbitrary families, and the normal ideals of this new Boolean algebra are all principal
-\cite[Theorem~29]{Stone1936Representations}. In 1937
-Stone showed that they correspond to the regular open sets of the space that represents the algebra
-\cite[Theorem~5]{Stone1937}. In the same year MacNeille extended to partially ordered sets the method by which
-Dedekind had constructed the real numbers from the rational numbers \cite[p.~219]{GivantHalmos2009}. He proved
-that the extension of a Boolean algebra by cuts is a complete Boolean algebra, and that every partially ordered
-set can be extended to a complete Boolean algebra \cite[Theorems~11.13 and~13.19]{MacNeille1937}. Givant and Halmos
-credit the existence of the completion of a Boolean algebra to MacNeille and, independently, to Tarski
-\cite[p.~215]{GivantHalmos2009}.
+from all elements of the ideal $\mathfrak{a}$. The normal ideals form a Boolean algebra with sums and products
+of arbitrary families, and the normal ideals of this new Boolean algebra are all principal
+\cite[Theorem~29]{Stone1936Representations}. The principal ideals of the given algebra form a subalgebra of the
+algebra of its normal ideals, and this subalgebra is isomorphic to the given algebra
+\cite[Theorem~31]{Stone1936Representations}. In 1937 Stone showed that the normal ideals correspond to the
+regular open sets of the space that represents the algebra \cite[Theorem~5]{Stone1937}. In the same year
+MacNeille extended to partially ordered sets the method by which Dedekind had constructed the real numbers from
+the rational numbers \cite[p.~219]{GivantHalmos2009}. He proved that the extension of a Boolean algebra by cuts
+is a complete Boolean algebra, and that every partially ordered set can be extended to a complete Boolean
+algebra \cite[Theorems~11.13 and~13.19]{MacNeille1937}. Givant and Halmos credit the existence of the completion
+of a Boolean algebra to MacNeille and, independently, to Tarski \cite[p.~215]{GivantHalmos2009}. Sikorski proved
+in 1950 that the minimal extensions of a Boolean algebra are the complete Boolean algebras that contain a copy
+of it as a dense subalgebra, and that they are all isomorphic; for this he refers to MacNeille
+\cite[Theorem~3.6, p.~36]{Sikorski1950}.
 
 Complete Boolean algebras came into the theory of forcing after Solovay had observed that the forcing relation
 can be viewed as an assignment of Boolean values to formulas. The Boolean-valued form of the method was worked
@@ -674,15 +755,30 @@ out by Scott, Solovay, and Vop\v{e}nka; Vop\v{e}nka had used the open sets of a 
 before \cite[Historical Notes to Chapter~14, p.~224]{Jech2003}.
 
 The construction by regular cuts is the one in Jech's book, where it is carried out for Boolean algebras and for
-separative partially ordered sets \cite[Theorems~7.13 and~14.10]{Jech2003}; the general case follows there by way
-of the separative quotient \cite[Lemma~14.11 and Corollary~14.12]{Jech2003}. Kunen uses the regular open sets of
-the topology in which the open sets are the lower sets of the forcing notion \cite[Lemma~II.3.3]{Kunen1980},
-\cite[Lemma~III.4.8]{Kunen2011}. By Proposition~\ref{prop:pseudocomplement-lower-sets} these are the same sets. Both
-authors define separative forcing notions for partially ordered sets only \cite[Definition~14.8]{Jech2003},
-\cite[Definition~III.4.10]{Kunen2011}. For
-the completion of a Boolean algebra, Givant and Halmos credit to Tarski the theorem that it is atomic if and only
-if the given algebra is atomic \cite[Chapter~25, Exercise~3]{GivantHalmos2009}. Erd\H{o}s and Tarski studied the
-cardinalities of the sets of pairwise disjoint elements of a Boolean algebra in 1943 \cite{ErdosTarski1943}.
+separative partially ordered sets \cite[Theorems~7.13 and~14.10]{Jech2003}; the general case follows there by
+way of the separative quotient \cite[Lemma~14.11 and Corollary~14.12]{Jech2003}. Kunen uses the regular open
+sets of the topology in which the open sets are the lower sets of the forcing notion
+\cite[Lemma~II.3.3]{Kunen1980}, \cite[Lemma~III.4.8]{Kunen2011}. By
+Proposition~\ref{prop:pseudocomplement-lower-sets} these are the same sets. Grigorieff's paper of 1975 recalls,
+without proofs, that the separative ordered sets are those that are isomorphic to a dense subset of a complete
+Boolean algebra, which is unique up to isomorphism and can be taken to consist of the regular open sets, and it
+contains the separative quotient \cite[\S2.2, p.~453]{Grigorieff1975}. Koppelberg proves the existence of the
+completion, also by regular open sets, and its uniqueness for all partially ordered sets
+\cite[Theorems~4.13 and~4.14]{Koppelberg1989}. Jech and Kunen define separative forcing notions for partially
+ordered sets only \cite[Definition~14.8]{Jech2003}, \cite[Definition~III.4.10]{Kunen2011}. Fremlin works with
+preordered sets, as this page does; his book contains the separative preordered sets and the isomorphism of
+Theorem~\ref{thm:boolean-completion-unique}(2) \cite[511B(k), p.~14, and 514S, p.~47]{Fremlin2008}.
+
+The atoms of a Boolean algebra are in Peirce's paper of 1880, where an individual is a term that is not $0$ and
+that contains no term smaller than itself but $0$ \cite[p.~43]{Peirce1880}. Schr\"oder uses the same word in his
+lectures of 1891, and proves that Peirce's definition is equivalent to two others
+\cite[\S47, pp.~320--328]{Schroeder1891}. Tarski's paper of 1935 refers to Schr\"oder, speaks of atom elements,
+and proves that a complete Boolean algebra is atomic if and only if every element is the sum of the atoms below
+it \cite[pp.~191--194]{Tarski1935Boole}. For the completion of a Boolean algebra, Givant and Halmos credit to
+Tarski the theorem that it is atomic if and only if the given algebra is atomic
+\cite[Chapter~25, Exercise~3]{GivantHalmos2009}. Erd\H{o}s and Tarski studied in 1943 the cardinalities of the
+sets of pairwise disjoint elements of a partially ordered set, which are the antichains of this page
+\cite[pp.~316--317]{ErdosTarski1943}.
 
 % formalisation-note
 

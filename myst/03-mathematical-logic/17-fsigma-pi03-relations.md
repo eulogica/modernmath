@@ -162,16 +162,20 @@ up to unitary equivalence.
 
 Dougherty and Hjorth compared the relations $E_{\ell^p}$ in 1999 {cite:p}`DoughertyHjorth1999`.
 Rosendal proved in 2005 that $E_{K_\sigma}$, and hence $E_{\ell^\infty}$, is universal for the
-$K_\sigma$ relations (Definition 18 and Proposition 19 of {cite}`Rosendal2005`). The Lipschitz
-isomorphism of compact metric spaces is another complete $K_\sigma$ relation in that paper.
-Complete relations in this class were also studied by Louveau and Rosendal
-{cite:p}`LouveauRosendal2005`. In 2009 Gao recorded as open whether $E_{\ell^\infty}$ is
-universal for all $F_\sigma$ relations (Section 8.4 of {cite}`Gao2009`). {prf:ref}`thm-wang-no-upper-bound` gives a negative answer.
+$K_\sigma$ relations (Definition 18 and Proposition 19 of {cite}`Rosendal2005`). He starts from
+another universal relation in this class, which he attributes to Kechris and to Louveau and
+Rosendal (Theorem 17 of {cite}`Rosendal2005`); the paper of Louveau and Rosendal of the same year
+also describes one (Proposition 2.2 of {cite}`LouveauRosendal2005`). The Lipschitz isomorphism of
+compact metric spaces is another complete $K_\sigma$ relation in Rosendal's paper. In 2009 Gao
+recorded as open whether $E_{\ell^\infty}$ is universal for all $F_\sigma$ relations (Section 8.4
+of {cite}`Gao2009`). {prf:ref}`thm-wang-no-upper-bound` gives a negative answer.
 
-The relation $E_0^{\mathbb{N}}$ is written $E_3$ by Hjorth and Kechris. Up to an identification
-it is the relation of an ideal of sets of pairs of natural numbers, and Solecki proved in 1996
-that it is reducible to the relation of every Polishable ideal that is not $F_\sigma$
-{cite:p}`Solecki1996`. Hjorth and Kechris announced in 1997 a dichotomy for the relations below
-it {cite:p}`HjorthKechris1997`, and published the proof in 2001 {cite:p}`HjorthKechris2001`:
-such a relation is reducible to $E_0$ or bireducible with $E_0^{\mathbb{N}}$. The text follows
-Sections 8.4 and 8.5 of Gao's book {cite:p}`Gao2009`.
+The relation $E_0^{\mathbb{N}}$ is written $E_3$ by Hjorth and Kechris. Up to an identification it
+is the relation of an ideal of sets of pairs of natural numbers, and Solecki proved in 1996 that
+it is reducible to the relation of every Polishable ideal that is not $F_\sigma$
+{cite:p}`Solecki1996`. Hjorth and Kechris announced in 1997 a dichotomy for the relations below it
+{cite:p}`HjorthKechris1997`, and published the proof in 2001 {cite:p}`HjorthKechris2001`: such a
+relation is reducible to $E_0$ or bireducible with $E_0^{\mathbb{N}}$.
+{prf:ref}`thm-e0-power-not-sigma3` is contained in a theorem of Louveau of 1994 on the relations
+defined by filters (Theorem 2 of {cite}`Louveau1994`). The text follows Sections 8.4 and 8.5 of
+Gao's book {cite:p}`Gao2009`.

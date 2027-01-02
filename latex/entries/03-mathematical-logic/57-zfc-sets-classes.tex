@@ -252,8 +252,6 @@ $V_3=\{\emptyset,\{\emptyset\},\{\{\emptyset\}\},\{\emptyset,\{\emptyset\}\}\}$.
 
 \begin{definition}[Von Neumann ordinal]\label{def:von-neumann-ordinal-set}
 \uses{def:ordinal}
-\earliest{a letter of Bernays to Gödel of 3~May 1931, according to
-  \cite[p.~59, note~17]{Kanamori2012}}
 \origin{\cite[Exercise~8, p.~107]{Kunen1980} and \cite[Exercise~39, p.~208]{Enderton1977}, as a
   property that characterises the ordinals; \cite[Definition~I.7.3, p.~34, and Exercise~I.7.26,
   p.~39]{Kunen2011}, where a von Neumann ordinal is a transitive set that is well-ordered by
@@ -440,8 +438,8 @@ $|V_{\omega+\alpha}|=\beth_\alpha\leq\beth_\lambda$ for $\alpha<\lambda$.
 \origin{\cite[pp.~7, 10, and~11]{Jech2003}; \cite[pp.~12--14]{Kunen1980};
   \cite[pp.~36--37]{Enderton1977} for the pair and the product}
 \othermeaning{\cite[p.~32]{Hausdorff1914}: the ordered pair is $\{\{a,1\},\{b,2\}\}$, with two
-  objects $1$ and $2$ that differ from each other and from $a$ and $b$; a definition of Wiener of 1914, according to
-  \cite[p.~36]{Enderton1977}: it is $\{\{\{a\},\emptyset\},\{\{b\}\}\}$}
+  objects $1$ and $2$ that differ from each other and from $a$ and $b$; \cite[p.~388]{Wiener1914}, in the
+  theory of types: it is $\{\{\{a\},\emptyset\},\{\{b\}\}\}$}
 The \emph{ordered pair} of the sets $a$ and $b$ is $(a,b)=\{\{a\},\{a,b\}\}$. The \emph{product} $x\times y$ of two sets consists of the pairs $(a,b)$
 with $a\in x$ and $b\in y$. A \emph{function} from $x$ to $y$ is a subset $f$ of
 $x\times y$ such that for every $a\in x$ there is exactly one $b$ with $(a,b)\in f$; this
@@ -561,10 +559,9 @@ Proposition~\ref{prop:cofinality-ordinals}(2), and $x\in V_\kappa$.
 
 \begin{definition}[Pre-set]\label{def:pre-set}
 \uses{def:regular-cardinal, def:ordinal, thm:transfinite-induction}
-\earliest{\cite{Aczel1978}, according to \cite[p.~24]{Aczel1986}, in Martin-Löf's type theory,
-  with small types as index sets in the place of the ordinals less than $\kappa$}
-\origin{\cite[\S4.1, p.~540]{Werner1997}, in the calculus of inductive constructions, with the
-  types of a universe as index sets}
+\origin{\cite[pp.~23--24]{Aczel1986}, in Martin-Löf's type theory, with small types as index
+  sets in the place of the ordinals less than $\kappa$; \cite[\S4.1, p.~540]{Werner1997}, in the
+  calculus of inductive constructions, with the types of a universe as index sets}
 \othername{\cite[p.~23]{Aczel1986}: \emph{iterative set}}
 Let $\kappa$ be an inaccessible cardinal. For every ordinal $\alpha$ let $P_\alpha$ be
 the set of all functions $x$ such that the domain of $x$ is an ordinal less than $\kappa$
@@ -1105,7 +1102,7 @@ In 1914 Hausdorff had remarked that $\{\{a,1\},\{b,2\}\}$ has the properties of 
 objects $1$ and $2$ differ from each other and from $a$ and $b$, and had described functions as sets of
 ordered pairs
 \cite[pp.~32--33]{Hausdorff1914}; a definition of Wiener is of the same year
-\cite[p.~36]{Enderton1977}.
+\cite[p.~388]{Wiener1914}.
 
 The picture of the hierarchy goes back to Mirimanoff, who studied in 1917 the sets without an infinite
 descending sequence under membership \cite[p.~42]{Mirimanoff1917}. Mirimanoff defined the ranks of
@@ -1118,7 +1115,7 @@ later this characterisation was attributed to a paper of Raphael Robinson of 193
 \cite[nos.~1, 2, and~5, pp.~200--202]{vonNeumann1923}, and compared them there as in
 Proposition~\ref{prop:ordinals-order-types}(3) \cite[nos.~14 and~15, p.~206]{vonNeumann1923}.
 Condition (2) of Proposition~\ref{prop:von-neumann-ordinals} was proposed as the definition by
-Bernays, in a letter to Gödel of 1931 \cite[p.~59]{Kanamori2012}. An axiom of regularity stands in
+Bernays, in a letter to Gödel of 3~May 1931 \cite[p.~59, note~17]{Kanamori2012}. An axiom of regularity stands in
 von Neumann's axiomatisation of 1925, in the form that no function on the natural numbers yields a
 descending sequence under membership \cite[Axiom~VI.4, p.~239]{vonNeumann1925}; Skolem had considered a similar
 principle earlier \cite[p.~71]{Jech2003}. In 1929 von Neumann defined a hierarchy by transfinite

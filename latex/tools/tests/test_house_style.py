@@ -126,6 +126,18 @@ class HouseStyleTest(unittest.TestCase):
         self.assertEqual(found(TEX.replace("[Theorem~2.1]{A}", "[Theorem~2.1]{Z}")),
                          [("sources", "\\origin: Z is not in the bibliography")])
 
+    def test_a_work_known_only_from_another_one_is_in_the_history(self):
+        proof = "\\end{theorem}\n\\begin{proof}\n\\source{\\cite[p.~1]{B}%s}\nTwo cases, according to $x$.\n\\end{proof}"
+        said = " of 1900,\n  according to \\cite[p.~2]{C}"
+        for tex, line in ((TEX.replace("[Theorem~2.1]{A}", "[Theorem~2.1]{A}" + said), "\\origin"),
+                          (TEX.replace("; see also \\cite{C}}", said + "}"), "\\source"),
+                          (TEX.replace("\\end{theorem}", proof % said), "\\source")):
+            self.assertEqual([(rule, words.split(": a work")[0]) for rule, words in found(tex)],
+                             [("sources", line + ": \"according to\"")])
+        self.assertEqual(found(TEX.replace("\\end{theorem}", proof % "")), [])
+        self.assertEqual(found(TEX.replace("\\cite{B}; see also", "\\cite{B}, according\nto"),
+                               MYST.replace("`B`; see also", "`B`, according\nto")), [])
+
     def test_a_title_says_what_the_statement_is_about(self):
         for title in ("Becker--Kechris", "Kechris", "Theorem~2.1", "Glimm, Theorem 4"):
             self.assertIn("title", [r for r, _ in found(TEX.replace("Glimm's theorem", title))], title)

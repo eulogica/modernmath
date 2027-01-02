@@ -732,9 +732,12 @@ cardinals, as Sierpiński and Tarski report (p. 292 of {cite}`SierpinskiTarski19
 cardinals of {prf:ref}`def-regular-cardinal`, which are also called strongly inaccessible; the
 definition of Sierpiński and Tarski includes $\aleph_0$ (p. 292 of {cite}`SierpinskiTarski1930`).
 Zermelo linked them with models of the axioms of set theory in which
-every set occurs at some layer of a hierarchy. Tarski discussed both notions of inaccessibility
-in 1938 and proposed an axiom by which there are arbitrarily large inaccessible cardinals
-{cite:p}`Tarski1938`.
+every set occurs at some layer of a hierarchy. Tarski discussed both notions of inaccessibility in
+1938 and proposed an axiom by which there are arbitrarily large inaccessible cardinals
+{cite:p}`Tarski1938`. {prf:ref}`rem-inaccessible-existence` has an older origin: in 1924 Kuratowski
+outlined a proof that the assumption that all cardinals are accessible does not lead to a
+contradiction with the axioms of set theory (p. 146 of {cite}`Kuratowski1924`). Sierpiński reports
+this from a book of Kuratowski and Mostowski (p. 408, note 1 of {cite}`Sierpinski1965`).
 
 {prf:ref}`thm-koenig-cofinality` has its origin in the lecture on the continuum problem that
 König gave in 1904. It contains the inequality $\kappa<\kappa^{\aleph_0}$ for the cardinals
@@ -747,7 +750,9 @@ intersections of decreasing families of closed sets (pp. 281–284 of {cite}`Veb
 
 Stationary sets are implicit in Mahlo's work of 1911 on large cardinals {cite:p}`Mahlo1911`.
 Alexandroff and Urysohn proved in their memoir on compact spaces, printed in 1929, a theorem on
-regressive functions that is a precursor of Fodor's theorem {cite:p}`AlexandroffUrysohn1929`.
+regressive functions that is a precursor of Fodor's theorem: if $f(\alpha)<\alpha$ for every $\alpha$
+with $0<\alpha<\omega_1$, then $f$ is constant on an uncountable set
+({cite}`AlexandroffUrysohn1929`; p. 94 of {cite}`Jech2010`).
 Neumer generalised it in 1951: if the complement of a cofinal subset $M$ of a regular initial ordinal
 $\kappa>\omega$ contains no closed cofinal set, then every regressive function on $M$ is constant on
 a subset of $M$ of cardinality $\kappa$ (Satz 2, p. 257 of {cite}`Neumer1951`). Fodor gave another

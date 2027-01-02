@@ -1,3 +1,6 @@
+---
+description: "An ordinal is the set of all smaller ordinals, and every well-ordered set is isomorphic to exactly one ordinal. Ordinal arithmetic, transfinite induction and recursion, and Zorn's lemma."
+---
 (sec-ordinals)=
 # Ordinals
 
@@ -17,22 +20,21 @@ and {prf:ref}`prop-order-type-comparison`, {prf:ref}`thm-burali-forti`,
 {prf:ref}`prop-supremum-ordinals`), with the first infinite ordinal $\omega$
 ({prf:ref}`prop-finite-ordinals`); transfinite induction and recursion
 ({prf:ref}`thm-transfinite-induction`); the arithmetic of ordinals and the normal
-functions, which commute with suprema ({prf:ref}`def-ordinal-arithmetic`
-and {prf:ref}`def-normal-function`, {prf:ref}`rem-ordinal-power-zero`,
-{prf:ref}`prop-normal-function-basic`
-and {prf:ref}`prop-ordinal-arithmetic-laws`, {prf:ref}`thm-ordinal-division`,
-{prf:ref}`prop-ordinal-division-rules`, {prf:ref}`prop-omega-arithmetic`,
-and {prf:ref}`prop-limit-ordinal-arithmetic`, and
-{prf:ref}`ex-ordinal-arithmetic-failures`); the order types of sums and products
-of well-ordered sets ({prf:ref}`def-sum-product-orders` and
-{prf:ref}`prop-order-type-sum-product`) and the pairs of ordinals that commute
-under addition ({prf:ref}`prop-commuting-ordinals`); the enumeration of an
-unbounded class of ordinals ({prf:ref}`def-enumerating-function` and
-{prf:ref}`prop-enumerating-function`); and the consequences of the axiom of
-choice: the well-ordering theorem, Zorn's lemma, and the existence of maximal chains
-({prf:ref}`thm-well-ordering`, {prf:ref}`def-chain-partial-order`,
-{prf:ref}`thm-zorn-lemma`, {prf:ref}`cor-maximal-chain`, and
-{prf:ref}`rem-ordinals-history`).
+functions, which preserve suprema of nonempty sets of ordinals whenever the supremum
+belongs to their domain ({prf:ref}`def-ordinal-arithmetic` and
+{prf:ref}`def-normal-function`, {prf:ref}`rem-ordinal-power-zero`,
+{prf:ref}`prop-normal-function-basic` and {prf:ref}`prop-ordinal-arithmetic-laws`,
+{prf:ref}`thm-ordinal-division`, {prf:ref}`prop-ordinal-division-rules`,
+{prf:ref}`prop-omega-arithmetic`, and {prf:ref}`prop-limit-ordinal-arithmetic`, and
+{prf:ref}`ex-ordinal-arithmetic-failures`); the order types of sums and products of
+well-ordered sets ({prf:ref}`def-sum-product-orders` and
+{prf:ref}`prop-order-type-sum-product`) and the pairs of ordinals that commute under
+addition ({prf:ref}`prop-commuting-ordinals`); the enumeration of an unbounded class of
+ordinals ({prf:ref}`def-enumerating-function` and {prf:ref}`prop-enumerating-function`);
+and the consequences of the axiom of choice: the well-ordering theorem, Zorn's lemma,
+and the existence of maximal chains ({prf:ref}`thm-well-ordering`,
+{prf:ref}`def-chain-partial-order`, {prf:ref}`thm-zorn-lemma`,
+{prf:ref}`cor-maximal-chain`, and {prf:ref}`rem-ordinals-history`).
 
 The page is set in Zermelo–Fraenkel set theory with the axiom of choice, and the
 axiom of choice is used only from {prf:ref}`thm-well-ordering` on. A
@@ -66,7 +68,7 @@ if $f(x)<f(y)$. An *isomorphism* from $W$ onto $V$ is a strictly increasing
 bijection, and $W\cong V$ means that there is one. An *initial segment* of $W$ is
 a subset $I$ of $W$ such that $y<x$ and $x\in I$ imply $y\in I$; it is *proper*
 if $I\neq W$. For $x\in W$ the set $W_{<x}=\{y\in W:y<x\}$ is a proper initial
-segment of $W$.
+segment of $W$. Elsewhere the term initial segment is sometimes kept for the proper ones.
 :::
 
 :::{prf:proposition} Rigidity of well-ordered sets
@@ -527,12 +529,10 @@ ordinal $\gamma$.
 :::{prf:remark} The base zero
 :label: rem-ordinal-power-zero
 
-Often the
-value $\alpha^\lambda$ at a limit ordinal is defined as the limit of $\alpha^\xi$ for
-$\xi\to\lambda$, the supremum over all $\xi<\lambda$. For $\alpha\geq1$ this is the
-same, because $\alpha^0=1$ is at most $\alpha^1=\alpha$. For $\alpha=0$ the supremum
-over all $\xi<\lambda$ would be $1$. With the supremum over $0<\xi<\lambda$ one has
-$0^0=1$ and $0^\beta=0$ for every $\beta\geq1$, and the rules
+For a limit ordinal $\lambda$, consider instead the supremum of $\alpha^\xi$ over all
+$\xi<\lambda$. For $\alpha\geq1$ it is equal to $\alpha^\lambda$, because $\alpha^0=1$
+is at most $\alpha^1=\alpha$. For $\alpha=0$ it is $1$. With the supremum over
+$0<\xi<\lambda$ one has $0^0=1$ and $0^\beta=0$ for every $\beta\geq1$, and the rules
 $\alpha^{\beta+\gamma}=\alpha^\beta\alpha^\gamma$ and
 $\alpha^{\beta\gamma}=(\alpha^\beta)^\gamma$ hold for all bases.
 :::
@@ -764,7 +764,9 @@ the suprema over $0<\xi<\lambda$ term by term.
 Let $\alpha$ and $\beta$ be ordinals.
 
 1. If $\alpha\leq\beta$, there is exactly one ordinal $\gamma$ with
-   $\alpha+\gamma=\beta$. It is the *difference* $\beta-\alpha$.
+   $\alpha+\gamma=\beta$. It is the *difference* $\beta-\alpha$. Elsewhere
+   $\beta-\alpha$ sometimes denotes the least ordinal $\xi$ with $\xi+\alpha=\beta$, if
+   there is one.
 1. If $\beta\geq1$, there is exactly one pair $(\gamma,\rho)$ of ordinals with
    $\alpha=\beta\gamma+\rho$ and $\rho<\beta$. The ordinal $\gamma$ is the
    *quotient* and $\rho$ the *remainder* of $\alpha$ on division by $\beta$.
@@ -935,9 +937,9 @@ $\alpha<\omega^\gamma=\omega^\gamma1$ for some $\gamma<\beta$.
 
 By {prf:ref}`prop-omega-arithmetic`(2), $1+\omega=\omega<\omega+1$ and
 $2\omega=\omega<\omega+\omega=\omega2$, so neither the sum nor the product is
-commutative. The product is not distributive over sums on
-the left: $(1+1)\omega=\omega$, while $1\omega+1\omega=\omega2$. The power of a product
-is not the product of the powers:
+commutative. The product does not distribute over a sum in the left factor:
+$(1+1)\omega=\omega$, while $1\omega+1\omega=\omega2$. The power of a product is not the
+product of the powers:
 $(\omega2)^2=\omega(2\omega)2=\omega\omega2=\omega^22<\omega^24=\omega^22^2$. The weak
 inequalities of {prf:ref}`prop-ordinal-arithmetic-laws` cannot be replaced by
 strict ones: $0<1$ and $0+\omega=1+\omega$; $1<2$ and $1\omega=2\omega$; $2<3$ and
@@ -1082,7 +1084,8 @@ $F_D$.
 1. $F_C$ is the only strictly increasing class function from $\mathrm{Ord}$ to
    $\mathrm{Ord}$ whose class of values is $C$. In particular $F_C(0)$ is the least
    element of $C$, $\alpha\leq F_C(\alpha)$ for every $\alpha$, and the enumerating
-   function of the class of values of a strictly increasing function is that function.
+   function of the class of values of a strictly increasing class function
+   $F\colon\mathrm{Ord}\to\mathrm{Ord}$ is $F$.
 1. If $C\subseteq D$, then $F_D(\alpha)\leq F_C(\alpha)$ for every ordinal $\alpha$.
 1. $F_C$ is normal if and only if $C$ is closed.
 :::
@@ -1137,10 +1140,10 @@ $F(\alpha)=a$ otherwise. If $F(\alpha)\neq a$, then $F(\alpha)\in X$ and
 $F(\alpha)\neq F(\xi)$ for every $\xi<\alpha$. If this were the case for all $\alpha$,
 then $F$ would be an injective class function from $\mathrm{Ord}$ to $X$, against
 {prf:ref}`thm-burali-forti`. Let $\theta$ be the least ordinal with
-$F(\theta)=a$. The restriction of $F$ to $\theta$ is an injective map into $X$, and it
-is onto because $X\setminus\{F(\xi):\xi<\theta\}$ is empty. This is the required
-bijection $\theta\to X$, and the relation $x<y$ defined by
-$F^{-1}(x)<F^{-1}(y)$, where $F^{-1}\colon X\to\theta$, is a well-order of $X$.
+$F(\theta)=a$. The restriction $h=F|\theta$ is an injective map into $X$, and it is onto
+because $X\setminus\{F(\xi):\xi<\theta\}$ is empty. So $h\colon\theta\to X$ is the
+required bijection, and the relation $x<y$ defined by $h^{-1}(x)<h^{-1}(y)$ is a
+well-order of $X$.
 :::
 
 :::{prf:definition} Partial order, chain, maximal element
@@ -1150,10 +1153,10 @@ A *partial order* on a set $P$ is a relation $\leq$ on $P$ that is reflexive,
 transitive, and antisymmetric, that is, $x\leq y$ and $y\leq x$ imply $x=y$; $x<y$ means
 $x\leq y$ and $x\neq y$. A *chain* of the partially ordered set $P$ is a subset
 $C$ of $P$ such that $x\leq y$ or $y\leq x$ for all $x,y\in C$; the empty set is a
-chain. An *upper bound* of a subset $A$ of $P$ is an element $u\in P$ with
-$x\leq u$ for every $x\in A$. An element $m\in P$ is *maximal* if $m\leq x$
-implies $x=m$, and *minimal* if $x\leq m$ implies $x=m$. A set of sets is
-partially ordered by inclusion.
+chain, although elsewhere chains are sometimes required to be nonempty. An *upper bound*
+of a subset $A$ of $P$ is an element $u\in P$ with $x\leq u$ for every $x\in A$. An
+element $m\in P$ is *maximal* if $m\leq x$ implies $x=m$, and *minimal* if $x\leq m$
+implies $x=m$. A set of sets is partially ordered by inclusion.
 :::
 
 :::{prf:theorem} Zorn's lemma
@@ -1176,16 +1179,16 @@ partially ordered by inclusion.
 Let $P_x=\{y\in P:x\leq y\}$. If $C$ is a nonempty chain contained in $P_x$, there is
 $v\in P_x$ with $c<v$ for every $c\in C$: an upper bound $u$ of $C$ belongs to $P_x$
 and is not maximal, so there is $v$ with $u<v$, and $c\leq u<v$ for $c\in C$. By the
-axiom of choice there is a function $g$ that assigns to every nonempty chain
-$C\subseteq P_x$ such an element $g(C)$; let $g(C)=x$ for every other set $C$. By
-{prf:ref}`thm-transfinite-induction`(3) there is a class function $F$ on
+axiom of choice there is a function $h$ on the set of the nonempty chains
+$C\subseteq P_x$ such that $h(C)\in P_x$ and $c<h(C)$ for every $c\in C$. Let $g$ be the
+class function with $g(C)=h(C)$ for these chains and $g(C)=x$ for every other set $C$.
+By {prf:ref}`thm-transfinite-induction`(3) there is a class function $F$ on
 $\mathrm{Ord}$ with $F(\alpha)=g(\{F(\xi):\xi<\alpha\})$ for every $\alpha$. By
-induction on $\alpha$, $F(\alpha)\in P_x$ and $F(\xi)<F(\alpha)$ for every
-$\xi<\alpha$. Indeed $F(0)=g(\emptyset)=x$. If $\alpha\geq1$ and the claim holds for the
-ordinals smaller than $\alpha$, then $\{F(\xi):\xi<\alpha\}$ is a nonempty chain
-contained in $P_x$, and the claim for $\alpha$ is the property of $g$. Hence $F$ is an
-injective class function from $\mathrm{Ord}$ to $P$, against
-{prf:ref}`thm-burali-forti`.
+induction on $\alpha$, $F(\alpha)\in P_x$ and $F(\xi)<F(\alpha)$ for every $\xi<\alpha$.
+Indeed $F(0)=g(\emptyset)=x$. If $\alpha\geq1$ and the claim holds for the ordinals
+smaller than $\alpha$, then $\{F(\xi):\xi<\alpha\}$ is a nonempty chain contained in
+$P_x$, and the claim for $\alpha$ is the property of $g$. Hence $F$ is an injective
+class function from $\mathrm{Ord}$ to $P$, against {prf:ref}`thm-burali-forti`.
 
 (2) In $\mathcal{F}$ ordered by inclusion, $\bigcup\mathcal{C}$ is an upper bound of a
 nonempty chain $\mathcal{C}$, and (1) applies.
@@ -1218,6 +1221,17 @@ it belongs to $\mathcal{F}$ and is equal to $M$.
 On the basis of the
 other axioms of set theory each of the statements of {prf:ref}`thm-well-ordering` and
 {prf:ref}`thm-zorn-lemma` is equivalent to the axiom of choice.
+
+For the converse, let $\mathcal{A}$ be a set of nonempty sets. A well-order of
+$\bigcup\mathcal{A}$ gives a choice function on $\mathcal{A}$, whose value at $A$ is the
+least element of $A$. For the three statements of {prf:ref}`thm-zorn-lemma`, consider the
+functions $f$ whose domain is a subset of $\mathcal{A}$ and that satisfy $f(A)\in A$ for
+every $A$ in the domain, ordered by inclusion of their graphs. The empty function is one
+of them, and the union of a nonempty chain of them is again one of them. So either of
+(1) and (2) gives a maximal one, and so does (3), applied to the complements of the
+graphs in $\mathcal{A}\times\bigcup\mathcal{A}$. The domain of a maximal one is
+$\mathcal{A}$, since otherwise the function could be extended to one more element of
+$\mathcal{A}$.
 :::
 
 % history
@@ -1229,44 +1243,56 @@ of its predecessors. The theory of well-ordered sets, which includes transfinite
 to Cantor (p. 26 of {cite}`Jech2003`). It was presented in full in 1897: Cantor defined the ordinals
 as the order types of well-ordered sets, compared two well-ordered sets by means of their initial
 segments, and treated the sums and products of ordinals and the powers of countable ordinals
-{cite:p}`Cantor1897`. Hessenberg's book of 1906 has the theory for ordinals of every cardinality,
-with the theorem that a set of ordinals is well-ordered and is followed by a next ordinal (pp. 65–66
-of {cite}`Hessenberg1906`). In 1897 Burali-Forti derived a contradiction from the comparability of
-the order types of the “perfectly ordered” classes, a wider notion than that of a well-ordered set
-{cite:p}`BuraliForti1897`. The argument that the ordinals do not form a set
-({prf:ref}`thm-burali-forti`) is named after Burali-Forti. Cantor, who had come to it before that
-paper appeared, described it in a letter to Dedekind of 3 August 1899 (p. 55 of
-{cite}`Kanamori2012`).
+{cite:p}`Cantor1897`. The same paper considers the limit of a strictly increasing sequence of
+countable ordinals (§14, Theorem I, p. 220 of {cite}`Cantor1897`). Hessenberg's book of 1906 has the
+theory for ordinals of every cardinality, with the theorem that a set of ordinals is well-ordered
+and is followed by a next ordinal (pp. 65–66 of {cite}`Hessenberg1906`). In 1897 Burali-Forti
+derived a contradiction from the comparability of the order types of the “perfectly ordered”
+classes, a wider notion than that of a well-ordered set {cite:p}`BuraliForti1897`. The argument that
+the ordinals do not form a set ({prf:ref}`thm-burali-forti`) is named after Burali-Forti. Cantor,
+who had come to it before that paper appeared, described it in a letter to Dedekind of 3 August 1899
+(p. 55 of {cite}`Kanamori2012`). Hessenberg discussed the contradiction in 1906 as an unresolved
+problem (§98, p. 145 of {cite}`Hessenberg1906`). Hausdorff concluded in 1914, from the fact that
+every set of ordinals is followed by a greater ordinal, that the ordinals do not form a set (p. 106
+of {cite}`Hausdorff1914`).
 
 Jacobsthal determined in 1907 the ordinals that commute with a given one under addition,
 multiplication, or exponentiation {cite:p}`Jacobsthal1907`; for the addition of countable ordinals
-Cantor had done so in 1897 (§19, Theorem I, p. 239 of {cite}`Cantor1897`). In 1909 Jacobsthal
-founded the arithmetic of ordinals on transfinite recursion alone, without reference to ordered sets
+Cantor had done so in 1897 (§19, Theorem I, p. 239 of {cite}`Cantor1897`). Jacobsthal also based the
+arithmetic of ordinals on transfinite recursion, without reference to ordered sets
 {cite:p}`Jacobsthal1909`. Veblen studied the continuous increasing functions of ordinals, which are
-now called normal functions {cite:p}`Veblen1908`. The identification of an ordinal with the set of
-the smaller ordinals is due to Zermelo and von Neumann (p. 26 of {cite}`Jech2003`). Zermelo had it
-most probably by 1915, in notes that were not published (p. 58 of {cite}`Kanamori2012`). Mirimanoff
-described in 1917 the same sets, with an indecomposable object in the place of the empty set (pp.
-45–47 of {cite}`Mirimanoff1917`). Von Neumann published the identification in 1923, in order to
-avoid the notion of an order type, which von Neumann found vague, with the proof that every
-well-ordered set is isomorphic to exactly one ordinal (p. 199 and no. 17, p. 207 of
-{cite}`vonNeumann1923`). The same paper states the theorem that justifies definitions by transfinite
-recursion, with a sketch of the proof (pp. 207–208 of {cite}`vonNeumann1923`); the proof in full
-followed in 1928 (pp. 386–391 of {cite}`vonNeumann1928Induktion`).
+now called normal functions {cite:p}`Veblen1908`, and the sets of their values, which contain the
+supremum of each of their nonempty subsets with the possible exception of their own supremum (§1, p.
+281 of {cite}`Veblen1908`). The identification of an ordinal with the set of the smaller ordinals is
+due to Zermelo and von Neumann (p. 26 of {cite}`Jech2003`). Zermelo had it most probably by 1915, in
+notes that were not published (p. 58 of {cite}`Kanamori2012`). Mirimanoff described in 1917 the same
+sets, with an indecomposable object in the place of the empty set (pp. 45–47 of
+{cite}`Mirimanoff1917`). Von Neumann published the identification in 1923, in order to avoid the
+notion of an order type, which von Neumann found vague, with the proof that every well-ordered set
+is isomorphic to exactly one ordinal (p. 199 and no. 17, p. 207 of {cite}`vonNeumann1923`). The same
+paper sketches a proof of the theorem on definitions by transfinite recursion in which each value
+depends on the set of the earlier values (pp. 207–208 of {cite}`vonNeumann1923`). In 1928 a proof in
+full followed, in which each value depends on the whole preceding function and on the ordinal that
+is reached (Part III, pp. 386–391 of {cite}`vonNeumann1928Induktion`).
 
 Cantor regarded it as a law of thought that every set can be well-ordered. Zermelo proved it in
 1904 from the axiom of choice, which was formulated there for this purpose
 {cite:p}`Zermelo1904`. Principles that yield maximal elements directly came later. Hausdorff
-proved in the book of 1914 that every partially ordered set has a maximal chain (pp. 140–141 of
-{cite}`Hausdorff1914`), and Kuratowski stated a related principle in 1922
-{cite:p}`Kuratowski1922`. Zorn's paper of 1935 applied such a principle, for sets of sets that
-are closed under unions of chains, to prove theorems of algebra {cite:p}`Zorn1935`.
+proved in a book of 1914 that every partially ordered set has a maximal chain (pp. 140–141 of
+{cite}`Hausdorff1914`). Kuratowski deduced from the axiom of choice in 1922 that a nonempty family
+of sets has minimal elements if it contains the intersection of each of its decreasing well-ordered
+chains, and that the corresponding statement holds for unions and maximal elements (pp. 88–89 of
+{cite}`Kuratowski1922`). Zorn's paper of 1935 took such a principle, for sets of sets that are
+closed under unions of chains, as an axiom, and used it to prove theorems of algebra (p. 667 of
+{cite}`Zorn1935`).
 
-The text follows Chapters 2 and 5 of Jech's book {cite:p}`Jech2003`, in which $0$ counts as a
-limit ordinal and the power $0^\lambda$ is defined as described in
-{prf:ref}`rem-ordinal-power-zero`. For subsets of a regular uncountable cardinal in place of
-$\mathrm{Ord}$ the third part of {prf:ref}`prop-enumerating-function` is stated in Chapter 8 of
-{cite}`Jech2003`, after Lemma 8.2.
+The text follows Chapters 2 and 5 of Jech's book {cite:p}`Jech2003`. There $0$ counts as a limit
+ordinal, and the power with a limit exponent is a limit (Definition 2.20 of {cite}`Jech2003`), which
+is defined for nondecreasing sequences (Definition 2.17 of {cite}`Jech2003`). At the base $0$ the
+sequence of the powers falls from $1$ to $0$ at the first step; here the supremum is taken over the
+positive exponents ({prf:ref}`rem-ordinal-power-zero`). For subsets of a regular uncountable
+cardinal in place of $\mathrm{Ord}$ the third part of {prf:ref}`prop-enumerating-function` is stated
+in Chapter 8 of {cite}`Jech2003`, after Lemma 8.2.
 
 % formalisation-note
 

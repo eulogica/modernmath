@@ -368,29 +368,34 @@ omitted in {prf:ref}`cor-distributive-forcing-equivalence`.
 
 The definition of forcing equivalence by isomorphic completions agrees with that in Kunen's book of
 2011, where two forcing notions are called strongly forcing equivalent if both have dense embeddings
-into a third (Definition IV.4.25 of {cite}`Kunen2011`). Kunen shows that this holds if and only if
-the completions are isomorphic, and that it follows from the existence of dense embeddings of a
-common forcing notion into both (Lemma IV.4.26 of {cite}`Kunen2011`). Under the axiom $\diamondsuit$
-the converse of the last implication fails for two dense subsets of a Suslin tree (Exercise IV.4.27
-of {cite}`Kunen2011`). There are also weaker notions of equivalence, which compare only the generic
-extensions (p. 279 of {cite}`Kunen2011`). That a forcing notion and its Boolean completion produce
-the same generic extensions is shown in Jech's book (p. 206 of {cite}`Jech2003`). Jech also extends
-the automorphisms of a separative forcing notion to its Boolean completion (p. 221 of
-{cite}`Jech2003`).
+into a third (Definition IV.4.25 of {cite}`Kunen2011`). Kunen states, as easy consequences of the
+definition of the completion, that this holds if and only if the completions are isomorphic, and
+that it follows from the existence of dense embeddings of a common forcing notion into both (Lemma
+IV.4.26 of {cite}`Kunen2011`). Under the axiom $\diamondsuit$ the converse of the last implication
+fails for two dense subsets of a Suslin tree (Exercise IV.4.27 of {cite}`Kunen2011`). There are also
+weaker notions of equivalence, which compare only the generic extensions (p. 279 of
+{cite}`Kunen2011`). In this weaker sense Kunen's book of 1980 treats the dense embeddings (Theorem
+VII.7.11, pp. 221–222 of {cite}`Kunen1980`). That a forcing notion and its Boolean completion produce the same generic
+extensions is shown in Jech's book (p. 206 of {cite}`Jech2003`). Jech also extends the automorphisms
+of a separative forcing notion to its Boolean completion (p. 221 of {cite}`Jech2003`), which
+Grigorieff's paper of 1975 states for every ordered set (§3.3, p. 459 of {cite}`Grigorieff1975`).
 
 Erdős and Tarski introduced in 1943, in a problem about the representation of Boolean algebras by
 fields of sets, the distributive law for fewer than $\kappa$ factors, each of which is the supremum
 of fewer than $\kappa$ elements (Problem 1, pp. 326–327 of {cite}`ErdosTarski1943`), and Pierce
-credits the notion to them (footnote 1 of {cite}`Pierce1957`). In {prf:ref}`def-distributive-law`,
-as in Jech's book, the sets $S_i$ can be arbitrarily large, so the law is formally stronger. The law
-for any number of factors is called complete distributivity in the book of Givant and Halmos, where
-the algebra of all subsets of a set is an example (p. 49 and p. 122 of {cite}`GivantHalmos2009`).
-Pierce characterised the law for at most $\alpha$ factors with at most $\alpha$ terms each by common
-refinements of coverings of the unit element with at most $\alpha$ elements (Proposition 3.2 of
-{cite}`Pierce1957`). Jech proves that a complete Boolean algebra satisfies the law for $\kappa$
-factors if and only if the intersection of any $\kappa$ open dense subsets is open and dense (Lemma
-7.16 of {cite}`Jech2003`). This is {prf:ref}`thm-distributive-law-completion`(3), up to the bound
-for the number of factors.
+credits the notion to them (footnote 1, p. 983 of {cite}`Pierce1957`). Smith and Tarski studied in
+1957 the law for $\alpha$ factors with $\beta$ terms each (Definition 2.1, p. 233 of
+{cite}`SmithTarski1957`). In {prf:ref}`def-distributive-law`, as in Jech's book, the sets $S_i$ can
+be arbitrarily large, so the law is formally stronger. For unions and intersections of sets, with
+any number of factors, the law is in Hausdorff's book of 1914 ((11), pp. 41–42 of
+{cite}`Hausdorff1914`). The law for any number of factors is called complete distributivity in the
+book of Givant and Halmos, where the algebra of all subsets of a set is an example (p. 49 and p. 122
+of {cite}`GivantHalmos2009`). Pierce characterised the law for at most $\alpha$ factors with at most
+$\alpha$ terms each by common refinements of coverings of the unit element with at most $\alpha$
+elements (Proposition 3.2 of {cite}`Pierce1957`). Jech proves that a complete Boolean algebra
+satisfies the law for $\kappa$ factors if and only if the intersection of any $\kappa$ open dense
+subsets is open and dense (Lemma 7.16 of {cite}`Jech2003`). This is
+{prf:ref}`thm-distributive-law-completion`(3), up to the bound for the number of factors.
 
 % formalisation-note
 

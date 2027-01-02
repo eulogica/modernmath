@@ -388,7 +388,8 @@ sum. It is useful if a change of one of the variables has only a small influence
 
 \begin{theorem}[Bounded differences inequality]\label{thm:bounded-differences-inequality}
 \uses{def:independence, def:expectation, def:sub-gaussian, def:product-sigma-algebra, def:measurable-map}
-\source{\cite[Theorem~6.2, p.~171]{BoucheronLugosiMassart2013} (for variables with values in one space)}
+\earliest{\cite[Lemma~1.2, p.~149, with the proof on pp.~166--168]{McDiarmid1989} (the sub-Gaussian bound is a step of the proof of Theorem~6.7)}
+\origin{\cite[Theorem~6.2, p.~171]{BoucheronLugosiMassart2013} (for variables with values in one space)}
 Let $n\geq1$, and let $X_1,\dots,X_n$ be independent random variables on a probability space, where $X_k$ has values in a measurable space
 $S_k$. Let $f\colon S_1\times\dots\times S_n\to\mathbb{R}$ be measurable for the product $\sigma$-algebra, and let $c_1,\dots,c_n\geq0$ be
 real numbers with the following property: for every $k$, if the points $x$ and $y$ of $S_1\times\dots\times S_n$ satisfy $x_i=y_i$ for all
@@ -485,12 +486,15 @@ martingales whose differences are bounded, and derived from it theorems on the g
 
 The idea to write a function of independent random variables as a sum of martingale differences, and to use exponential inequalities for
 martingales, was applied before 1989 by Yurinskii, by Maurey, by Milman and Schechtman, and by Shamir and Spencer, according to Boucheron,
-Lugosi, and Massart. They report that the bounded differences inequality was first stated explicitly, with many applications, in a survey by
-McDiarmid \cite{McDiarmid1989}, and that it is often called McDiarmid's inequality
-\cite[pp.~207--208]{BoucheronLugosiMassart2013}. We have not seen the survey. They describe the proof by martingales in their introduction
-\cite[pp.~3--4]{BoucheronLugosiMassart2013}, and they give another one, which uses the subadditivity of the entropy
-\cite[Theorem~6.2, pp.~171--172]{BoucheronLugosiMassart2013}. The proof on this page is the first of the two, written with integrals over the
-single variables.
+Lugosi, and Massart. They report that the bounded differences inequality was first stated explicitly, with many applications, in a survey
+by McDiarmid \cite[Lemma~1.2, p.~149]{McDiarmid1989}, and that it is often called McDiarmid's inequality
+\cite[pp.~207--208]{BoucheronLugosiMassart2013}. McDiarmid's survey begins the story of the method with an isoperimetric inequality that
+Maurey proved in 1979 \cite[p.~148]{McDiarmid1989}. It derives the bounded differences inequality from an inequality for martingales in
+which the bounds for a difference may depend on the past, and a bound for the moment generating function is a step of that proof
+\cite[Theorem~6.7 and Corollary~6.10, pp.~166--168]{McDiarmid1989}. Boucheron, Lugosi, and Massart describe the proof by martingales in
+their introduction \cite[pp.~3--4]{BoucheronLugosiMassart2013}, and they give another one, which uses the subadditivity of the entropy
+\cite[Theorem~6.2, pp.~171--172]{BoucheronLugosiMassart2013}. The proof on this page is the first of the two, written with integrals over
+the single variables.
 
 The text follows Kallenberg \cite[Chapter~9]{Kallenberg2021} and Williams \cite[Chapters~10, 12, and~14]{Williams1991}.
 

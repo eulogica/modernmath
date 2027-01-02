@@ -8,7 +8,11 @@ is reducible to it.
 
 \begin{definition}[Homeomorphism groups]\label{def:homeomorphism-group}
 \uses{def:polish-group}
-\source{\cite[Definition~4.1]{Hjorth2000}; \cite[Lemma~4.2]{Hjorth2000}}
+\earliest{\cite[p.~229, example~14]{Banach1932}, among the examples of complete metric groups, with the sum of the
+  two suprema in place of their maximum}
+\origin{\cite[Proposition~1.3.10, p.~25]{vanMill1989}, a proof that this sum is a complete metric;
+  \cite[\S9.B, example~8, p.~60]{Kechris1995}, with the same sum; \cite[Definition~4.1 and Lemma~4.2,
+  pp.~59--60]{Hjorth2000}}
 For a compact metric space $(K,d)$, $\mathrm{Hom}(K)$ is the group of
 homeomorphisms of $K$ with the metric
 $\hat d(\pi_1,\pi_2)=\sup_{x\in K}\max\{d(\pi_1(x),\pi_2(x)),d(\pi_1^{-1}(x),\pi_2^{-1}(x))\}$,
@@ -22,7 +26,7 @@ conjugation, $\sigma\cdot\pi=\sigma\circ\pi\circ\sigma^{-1}$.
 
 \begin{lemma}\label{lem:clopen-subgroup-classification}
 \uses{def:classifiable}
-\source{\cite[Lemma~4.7]{Hjorth2000}}
+\earliest{\cite[Lemma~4.7, p.~62]{Hjorth2000}}
 Let $G$ be a Polish group, $H$ a clopen subgroup of $G$, and $X$ a Polish
 $G$-space. If $E^X_H$ admits classification by countable structures, so does
 $E^X_G$.
@@ -30,8 +34,8 @@ $E^X_G$.
 
 \begin{theorem}[Homeomorphisms of the interval]\label{thm:interval-homeomorphisms}
 \uses{def:homeomorphism-group, lem:clopen-subgroup-classification, thm:friedman-stanley-complete, def:classifiable}
-\source{\cite[Theorem~4.6]{Hjorth2000}; \cite[Corollary~4.11]{Hjorth2000};
-  \cite[Theorem~4.9]{Hjorth2000}}
+\earliest{\cite[Theorem~4.6, pp.~61--62, and Corollary~4.11, p.~66]{Hjorth2000} for item (1)}
+\earliest{\cite[Theorem~4.9, p.~63]{Hjorth2000} for item (2)}
 Let $\approx$ be conjugacy on $\mathrm{Hom}^+([0,1])$ by elements of
 $\mathrm{Hom}^+([0,1])$.
 \begin{enumerate}
@@ -45,10 +49,11 @@ $\mathrm{Hom}^+([0,1])$.
 
 \begin{remark}\label{rem:interval-invariants}
 \uses{thm:interval-homeomorphisms}
-\source{\cite[proof of Theorem~4.6]{Hjorth2000}; \cite[Theorem~4.10]{Hjorth2000}}
+\origin{\cite[pp.~61--62]{Hjorth2000}; \cite[Theorem~1.1.4, pp.~900--901]{FriedmanStanley1989} for the theorem on
+  linear orders; \cite[Theorem~4.10, pp.~63--66]{Hjorth2000} for the same theorem}
 The countable structure assigned to $\pi\in\mathrm{Hom}^+([0,1])$ in the proof of
 Theorem~\ref{thm:interval-homeomorphisms} is built from the maximal open intervals
-on which $\pi$ lies above, or below, the identity, and the fixed points of $\pi$,
+on which $\pi$ lies above, lies below, or coincides with the identity,
 ordered as in $[0,1]$. The reduction of
 isomorphism of countable structures to $\approx$ goes through the theorem
 that countable linear orders are Borel complete
@@ -57,7 +62,7 @@ that countable linear orders are Borel complete
 
 \begin{lemma}\label{lem:sublinear-sequences}
 \uses{def:turbulent, def:cc-polish-subgroup}
-\source{\cite[Notation~4.15 and Lemma~4.16]{Hjorth2000}}
+\earliest{\cite[Notation~4.15 and Lemma~4.16, pp.~66--67]{Hjorth2000}}
 Let $G=\mathbb{Z}^{\mathbb{N}}$ and $\hat G=\{x\in G : x_n/n\to0\}$. Then $\hat G$
 is a Polishable subgroup of $G$, with the complete metric
 $d(x,y)=\sup_n|x_n-y_n|/n$, and its coset equivalence relation on $G$ does not
@@ -67,7 +72,7 @@ on $G$ is turbulent.
 
 \begin{theorem}[Homeomorphisms of the square]\label{thm:square-homeomorphisms}
 \uses{lem:sublinear-sequences, def:homeomorphism-group, thm:hjorth-turbulence}
-\source{\cite[Theorem~4.17]{Hjorth2000}; \cite[Theorem~4.18]{Hjorth2000}}
+\earliest{\cite[Theorems~4.17 and~4.18, pp.~67--72]{Hjorth2000}}
 Conjugacy on $\mathrm{Hom}([0,1]^2)$ does not admit classification by countable
 structures. Moreover ${\cong_L}$ is Borel reducible
 to it for every countable language $L$.
@@ -75,7 +80,11 @@ to it for every countable language $L$.
 
 \begin{remark}\label{rem:cantor-homeomorphisms}
 \uses{thm:non-archimedean-classifiable}
-\source{\cite[Section~4.4]{Hjorth2000}; \cite{CamerloGao2001}}
+\earliest{\cite[p.~95]{BeckerKechris1996} for the closed subgroup of $S_\infty$, a sketch by the automorphisms of the
+  countable atomless Boolean algebra}
+\earliest{\cite[Theorem~5, pp.~511--512]{CamerloGao2001} for the converse}
+\origin{\cite[pp.~496--497]{CamerloGao2001} for the closed subgroup of $S_\infty$}
+\source{\cite[Section~4.4]{Hjorth2000}}
 The homeomorphism group of the Cantor space is isomorphic to a closed subgroup
 of $S_\infty$, so all its orbit equivalence relations admit classification by
 countable structures (Theorem~\ref{thm:non-archimedean-classifiable}). For conjugacy there
@@ -88,25 +97,34 @@ by Stone duality is homeomorphism of zero-dimensional compact metrizable spaces.
 
 \history
 
+Banach's book of 1932 has the homeomorphisms of a compact metric space onto itself among the examples of
+complete metric groups, with the sum of the two suprema as the distance \cite[p.~229]{Banach1932}. In 1934
+Birkhoff took the supremum of the distances of the images alone as the distance, and proved that the group is
+separable \cite[Theorem~23, pp.~872--873]{Birkhoff1934Transformation}; Arens referred to this paper in 1946 for
+the topology of the group \cite[p.~480]{Arens1946Topology}. That Banach's distance is complete
+is proved in van Mill's book of 1989 \cite[Proposition~1.3.10]{vanMill1989}, and Kechris's book of 1995 has
+the group among the examples of Polish groups \cite[p.~60]{Kechris1995}.
+
 The results on the interval and on the square are in the fourth chapter of Hjorth's book of 2000
 \cite{Hjorth2000}. Hjorth describes the classification of the homeomorphisms of the interval by countable
-structures as essentially folklore, and names no earlier source. The lower bound in
+structures as essentially folklore \cite[p.~59]{Hjorth2000}, and names no earlier source. The lower bound in
 Theorem~\ref{thm:interval-homeomorphisms} rests on the theorem of Friedman and Stanley of 1989 that
-isomorphism of countable linear orders is Borel complete \cite{FriedmanStanley1989}.
+isomorphism of countable linear orders is Borel complete \cite[Theorem~1.1.4]{FriedmanStanley1989}.
 
-Hjorth believed the non-classification theorem for the square to be new
-\cite[Theorem~4.17]{Hjorth2000}. It is one of the applications of turbulence, a notion introduced by Hjorth;
-the turbulent action used in the proof is the translation action of Lemma~\ref{lem:sublinear-sequences}. The
-second part of Theorem~\ref{thm:square-homeomorphisms} shows that conjugacy on the square is strictly more
-complicated than isomorphism of countable structures.
+Hjorth believed the non-classification theorem for the square to be new \cite[p.~59]{Hjorth2000}, and writes
+that its proof was inspired by a construction of Gao \cite[p.~71]{Hjorth2000}. It is one of the applications
+of turbulence, a notion introduced by Hjorth; the turbulent action used in the proof is the translation
+action of Lemma~\ref{lem:sublinear-sequences}. The second part of Theorem~\ref{thm:square-homeomorphisms}
+shows that conjugacy on the square is strictly more complicated than isomorphism of countable structures.
 
 Camerlo and Gao proved in 2001 that isomorphism of countable Boolean algebras is Borel complete, and derived
-from it the same for conjugacy of the homeomorphisms of the Cantor space \cite{CamerloGao2001}. Hjorth's
-book already mentions the result \cite[Section~4.4]{Hjorth2000}.
+from it the same for conjugacy of the homeomorphisms of the Cantor space \cite[Theorem~5]{CamerloGao2001}.
+Hjorth's book already mentions the result \cite[Section~4.4]{Hjorth2000}.
 
 Bruin and Vejnar took up the subject for maps that need not be invertible. They proved in 2023 that conjugacy
 of continuous maps of the interval into itself is Borel bireducible with the universal orbit equivalence
 relation of actions of $S_\infty$, and that conjugacy of the homeomorphisms of the Hilbert cube is Borel
-bireducible with the universal orbit equivalence relation of all Polish groups \cite{BruinVejnar2023}.
+bireducible with the universal orbit equivalence relation of all Polish groups
+\cite[Theorems~3.16 and~4.10]{BruinVejnar2023}.
 
 The text follows Hjorth's book.

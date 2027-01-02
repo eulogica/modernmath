@@ -339,34 +339,43 @@ equivalence relations on them, whose quotients need not be standard
 % history
 
 Borel considered in 1898, for a theory of measure, the sets that arise from the intervals by
-countable unions and complements {cite:p}`Borel1898`. Lebesgue made these sets and the functions
-that go with them the subject of a memoir of 1905 {cite:p}`Lebesgue1905`. Alexandroff
-{cite:p}`Alexandroff1916` and Hausdorff {cite:p}`Hausdorff1916` proved in 1916 that an
-uncountable Borel set contains a perfect set, and so has the cardinality of the continuum
-({prf:ref}`thm-perfect-set-borel`).
+countable unions of disjoint sets and by differences (pp. 46–48 of {cite}`Borel1898`). Lebesgue
+made these sets and the functions that go with them, in Euclidean spaces, the subject of a memoir
+of 1905 {cite:p}`Lebesgue1905`, and Hausdorff defined the Borel sets of a metric space in 1914
+(p. 305 of {cite}`Hausdorff1914`). Alexandroff {cite:p}`Alexandroff1916` and Hausdorff
+{cite:p}`Hausdorff1916` proved in 1916 that an uncountable Borel set contains a perfect set, and
+so has the cardinality of the continuum ({prf:ref}`thm-perfect-set-borel`). Hausdorff writes the
+proof for Euclidean spaces and remarks that it holds in all complete spaces with a countable
+dense subset (pp. 436–437 of {cite}`Hausdorff1916`).
 
 Lebesgue had stated, with a wrong proof, that sets and functions defined implicitly from Borel
 ones are Borel. Souslin found the error {cite:p}`Souslin1917`. In a note printed next to
-Souslin's, Lusin announced that the Borel sets are the injective continuous images of the closed
-sets of irrational numbers, and referred for the proof to a method of Souslin
-{cite:p}`Lusin1917`. {prf:ref}`thm-lusin-souslin` belongs to this circle of results and carries
-both names; Lusin gave full proofs in 1927 {cite:p}`Lusin1927`. More on the discovery of the
-analytic sets is in [](#sec-analytic).
+Souslin's, Lusin announced, in terms of systems of intervals, that the Borel sets are the
+injective continuous images of the closed sets of irrational numbers, and referred for the proof
+to a method of Souslin (Théorème IV, p. 93 of {cite}`Lusin1917`). {prf:ref}`thm-lusin-souslin`
+belongs to this circle of results and carries both names. Lusin gave full proofs in 1927, for
+sets and functions in Euclidean spaces (nos. 45 to 53, pp. 55–63 of {cite}`Lusin1927`), and
+Kuratowski's textbook of 1933 has the theorem for all complete separable metric spaces (§35, V,
+p. 253 of {cite}`Kuratowski1933`). More on the discovery of the analytic sets is in
+[](#sec-analytic).
 
 {prf:ref}`thm-isomorphism-theorem` is a result of Kuratowski, whose paper of 1934 on generalised
 homeomorphisms takes up the question whether a bijection between two Borel sets can be replaced
 by one that is Borel in both directions; for Borel subsets of complete separable metric spaces
-the answer is positive {cite:p}`Kuratowski1934`. Kuratowski's textbook also has a result close
-to {prf:ref}`thm-clopen-topology`, in terms of such homeomorphisms (Section 37.II of
-{cite}`Kuratowski1966`). Szpilrajn, who later took the name Marczewski, introduced in 1938 the
-map of {prf:ref}`prop-countably-generated`(2), the characteristic function of a sequence of sets
-{cite:p}`SzpilrajnMarczewski1938`.
+the answer is positive {cite:p}`Kuratowski1934`. The same paper has
+{prf:ref}`thm-clopen-topology` in terms of such homeomorphisms (Théorème 2, p. 217 of
+{cite}`Kuratowski1934`). Szpilrajn, who later took the name Marczewski, studied in 1936 and 1938
+the map of {prf:ref}`prop-countably-generated`(2), the characteristic function of a sequence of
+sets {cite:p}`Szpilrajn1936,SzpilrajnMarczewski1938`. He notes that Kuratowski had used a special
+case of it in 1933 (p. 207 of {cite}`SzpilrajnMarczewski1938`).
 
 The abstract notion, without a topology, came from probability and from the theory of group
-representations. Mackey defined standard Borel spaces in 1957 and proved the basic facts on
-countably generated and countably separated spaces {cite:p}`Mackey1957`. Blackwell had found
-very similar ideas independently and published them in 1956 {cite:p}`Blackwell1956`; Mackey
-acknowledges this in a later paper {cite:p}`Mackey1962`.
+representations. Mackey introduced standard Borel spaces in 1957, in a paper on groups and their
+duals {cite:p}`Mackey1957`, to which Kechris refers for the basic facts on them (p. 358 of
+{cite}`Kechris1995`), and in a paper on extensions of groups, where he calls them canonical
+(pp. 173–174 of {cite}`Mackey1957Ensembles`). Blackwell had found very similar ideas
+independently and published them in 1956 {cite:p}`Blackwell1956`; Mackey acknowledges this in a
+later paper (p. 327 of {cite}`Mackey1962`).
 
 The text follows Sections 10 to 15 of the book of Kechris {cite:p}`Kechris1995`. The statements
 on atoms and on sets of convergence are also in the books of Srivastava, who defines the atoms

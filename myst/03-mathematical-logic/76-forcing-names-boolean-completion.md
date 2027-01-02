@@ -565,12 +565,21 @@ the model, he derives truth values from this relation (Definition VII.7.14 of {c
 That names over a complete Boolean algebra can be replaced by functions is an exercise in his second
 book (Exercise IV.4.23 of {cite}`Kunen2011`).
 
-The truth lemma for atomic formulas is in these books a statement on a transitive model $M$ and a
-filter that meets every dense set in $M$ (Theorem VII.3.5 of {cite}`Kunen1980`; Lemma IV.2.40 of
-{cite}`Kunen2011`; Lemma 14.28 of {cite}`Jech2003`). Vopěnka considered, for an algebra that is
-complete in the sense of a model, the ultrafilters that respect all suprema in the model, and called
-them free (Section 8, Definition 3, p. 166 of {cite}`Vopenka1967`). The formulation without a model,
-for a class of names that is closed under subnames, is that of the formalisation in Tau Ceti.
+Cohen's paper of 1963 contains a truth lemma for the forcing relation that is defined there by
+recursion: the statements that are forced by a condition in a certain sequence, which decides every statement, are true in the
+extension, and conversely (Lemma 5, p. 1147 of {cite}`Cohen1963`). In Shoenfield's paper of 1971
+every set in the ground model is a name, a recursion defines when a condition forces that two names
+are different, and the truth lemma is proved for the relation that arises (pp. 361–363 of
+{cite}`Shoenfield1971`). The truth lemma for atomic formulas is in the books of Jech and Kunen a
+statement on a transitive model $M$ and a filter that meets every dense set in $M$ (Theorem VII.3.5
+of {cite}`Kunen1980`; Lemma IV.2.40 of {cite}`Kunen2011`; Lemma 14.28 of {cite}`Jech2003`). Vopěnka
+considered, for an algebra that is complete in the sense of a model, the ultrafilters that respect
+all suprema in the model, and called them free (Section 8, Definition 3, p. 166 of
+{cite}`Vopenka1967`). For such an ultrafilter he defined the valuation of the Boolean-valued names
+by recursion, and sketched the proof that a formula holds for the valuations if and only if its
+Boolean value belongs to the ultrafilter (Section 9, Definition 1 and Metatheorem 1, pp. 168–169 of
+{cite}`Vopenka1967`). The formulation without a model, for a class of names that is closed under
+subnames, is that of the formalisation in Tau Ceti.
 
 % formalisation-note
 

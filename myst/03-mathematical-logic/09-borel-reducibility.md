@@ -200,28 +200,40 @@ unique up to $\sim_B$; we denote it by $E_{\mathrm{orb}}$.
 Classification by points of a standard Borel space is an idea from the theory of unitary
 representations. Mackey put a Borel structure on the set of irreducible representations of a
 separable locally compact group in 1957 and singled out the groups for which it is well behaved,
-which are said to have a smooth dual {cite:p}`Mackey1957`. Glimm proved in 1961 that a separable
-C*-algebra has this property exactly when it is of type I {cite:p}`Glimm1961`. The word smooth
-of {prf:ref}`def-smooth` comes from there; tame and concretely classifiable mean the same.
+which are said to have a smooth dual {cite:p}`Mackey1957`. Glimm repeats the definitions in a
+paper of 1961 (pp. 591–592 of {cite}`Glimm1961`), and proves there, as Mackey had conjectured,
+that a separable C*-algebra has a smooth dual exactly when it is of type I (Theorem 2, p. 592 of
+{cite}`Glimm1961`). The word smooth of {prf:ref}`def-smooth` comes from there; tame and
+concretely classifiable mean the same.
 
 The two standard relations that are not smooth are older. Vitali used the cosets of the rational
 numbers in 1905 to give a set of real numbers that is not Lebesgue measurable
-{cite:p}`Vitali1905`, and the relation is named after Vitali for this reason. The relation $E_0$
-is the prototype of the behaviour that is not smooth already in Glimm's paper of 1961 on
-transformation groups {cite:p}`Glimm1961Transformation`. In the setting of that paper, and for
-the actions of Polish groups studied by Effros in 1965 {cite:p}`Effros1965`, a nonatomic ergodic
-measure exists exactly when the orbit equivalence relation is not smooth; so
-{prf:ref}`prop-ergodic-not-smooth` has a converse there (Section 1 of {cite}`HKL1990`).
+{cite:p}`Vitali1905`, as Kanamori reports (pp. 7 and 71 of {cite}`Kanamori2010`), and the relation
+is named after Vitali for this reason (p. 134 of {cite}`Gao2009`). The relation $E_0$ is the
+prototype of the behaviour that is not smooth already in the opening paragraph of Glimm's paper of
+1961 on transformation groups {cite:p}`Glimm1961Transformation`, as Harrington, Kechris, and
+Louveau note (p. 906 of {cite}`HKL1990`). It is also in Glimm's paper on C*-algebras of the same
+year, as the cosets of the sequences with finitely many nonzero terms in the compact group of all
+sequences of zeros and ones, and a theorem of Mackey shows there that the quotient is not
+countably separated (pp. 588 and 596 of {cite}`Glimm1961`). In the setting of that paper, the
+actions of second countable locally compact groups, a nonatomic ergodic measure exists exactly
+when the orbit equivalence relation is not smooth. Effros proved the same in 1965 for the
+continuous actions of Polish groups that satisfy a condition on the closures of small pieces of
+the orbits (Theorem 2.6, p. 42 of {cite}`Effros1965`). So {prf:ref}`prop-ergodic-not-smooth` has a
+converse there (p. 906 of {cite}`HKL1990`).
 
 Borel reductions between equivalence relations were introduced at the end of the 1980s, from two
 sides. Friedman and Stanley compared in 1989 the isomorphism relations of classes of countable
-structures {cite:p}`FriedmanStanley1989`. Harrington, Kechris, and Louveau defined reductions and
-embeddings of arbitrary Borel equivalence relations in 1990, and showed that $E_0$ embeds into
-every one of them that is not smooth {cite:p}`HKL1990`. The reading of the order as a comparison
-of Borel cardinalities is explained by Adams and Kechris {cite:p}`AdamsKechris2000`.
-{prf:ref}`thm-universal-orbit-er` is due to Becker and Kechris, who deduce it from a universal
-action of the homeomorphism group of the Hilbert cube, by the extension of actions from closed
-subgroups (Section 3.5 of {cite}`BeckerKechris1996`).
+structures, by maps that they call Borel embeddings (p. 895 of {cite}`FriedmanStanley1989`).
+In the same paper they use the notion for arbitrary equivalence relations, in a form of Cantor's
+theorem for Borel equivalence relations (p. 902 of {cite}`FriedmanStanley1989`).
+Harrington, Kechris, and Louveau defined reductions and embeddings of arbitrary Borel
+equivalence relations in 1990, and showed that $E_0$ embeds into every one of them that is not
+smooth {cite:p}`HKL1990`. The reading of the order as a comparison of Borel cardinalities is
+explained by Adams and Kechris {cite:p}`AdamsKechris2000`. {prf:ref}`thm-universal-orbit-er` is
+due to Becker and Kechris, who deduce it from a universal action of the homeomorphism group of
+the Hilbert cube, by the extension of actions from closed subgroups (Section 3.5 of
+{cite}`BeckerKechris1996`).
 
 The text follows Sections 5.1, 5.4, and 6.1 of Gao's book {cite:p}`Gao2009`. Some authors write
 $\leq$ for $\leq_B$ and $\sqsubseteq$ for $\sqsubseteq_B$, and Becker and Kechris speak of
