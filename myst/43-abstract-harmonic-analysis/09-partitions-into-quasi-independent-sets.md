@@ -944,15 +944,19 @@ $(g_\lambda)_{\lambda\in D}$ has less than $4$ per cent of the members. Here $sL
 
 % history
 
-In 1967 Malliavin-Brameret and Malliavin gave a positive answer for the groups of prime exponent {cite:p}`MalliavinBrameretMalliavin1967`:
-in the dual of a power of a cyclic group of prime order, every Sidon set that does not contain the neutral element is a finite union of
-linearly independent sets. Bourgain quotes their theorem and says that it follows from the theorem of Rado and Horn (Proposition 1.2, p. 422
-of {cite}`Bourgain1983`), and Pisier refers to it for the positive answer in these groups (p. 89 of {cite}`Pisier1983`). In 1983 Pisier
-characterised the Sidon sets by quasi-independent subsets of proportional size. He named the question whether every Sidon set is a finite
-union of quasi-independent sets as the main open problem, and his theorem reduces it to a question of combinatorics (Theorem 2 and p. 89 of
-{cite}`Pisier1983`). In the same year Bourgain extended the positive answer to powers of cyclic groups whose order is a product of distinct
-primes, a result that he also attributes to Varopoulos, and he proved that for every $l$ each Sidon set without the neutral element is a
-finite union of sets that have no signed relations of length at most $l$ (Propositions 2.4 and 3.2, pp. 424–425 of {cite}`Bourgain1983`).
+In 1967 Malliavin-Brameret and Malliavin solved the corresponding problem for Helson sets ({prf:ref}`def-helson-set`) in a compact abelian
+group in which all elements other than the neutral element have the same prime order. They proved that a countable closed subset that does
+not contain the neutral element is a Helson set if and only if it is a finite union of linearly independent sets. The proof uses Riesz
+products and a theorem of Rado, which is the Rado–Horn theorem ({prf:ref}`cor-rado-horn`) for finite subsets of these groups (pp. 192–193 of
+{cite}`MalliavinBrameretMalliavin1967`). The note does not mention Sidon sets, but Bourgain and Pisier refer to it for the positive answer
+to the partition problem in the groups of prime exponent: in the dual of a power of a cyclic group of prime order, every Sidon set that does
+not contain the neutral element is a finite union of linearly independent sets (Proposition 1.2, p. 422 of {cite}`Bourgain1983`; p. 89 of
+{cite}`Pisier1983`). Bourgain says that this follows from the theorem of Rado and Horn. In 1983 Pisier characterised the Sidon sets by
+quasi-independent subsets of proportional size. He named the question whether every Sidon set is a finite union of quasi-independent sets as
+the main open problem, and his theorem reduces it to a question of combinatorics (Theorem 2 and p. 89 of {cite}`Pisier1983`). In the same
+year Bourgain extended the positive answer to powers of cyclic groups whose order is a product of distinct primes, a result that he also
+attributes to Varopoulos, and he proved that for every $l$ each Sidon set without the neutral element is a finite union of sets that have no
+signed relations of length at most $l$ (Propositions 2.4 and 3.2, pp. 424–425 of {cite}`Bourgain1983`).
 
 For sets of integers, Grow and Whicher proved in 1984 that the combinatorial question for infinite sets is equivalent to the question
 whether for finite sets the number of the classes is bounded in terms of the proportion (pp. 490–492 of {cite}`GrowWhicher1984`). This is

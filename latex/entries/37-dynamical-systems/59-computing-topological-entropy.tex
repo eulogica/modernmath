@@ -690,7 +690,8 @@ set. For this the space need not be compact, and the map need not be continuous.
 
 \begin{proposition}[Periodic points and entropy]\label{prop:periodic-points-and-entropy}
 \uses{def:topological-entropy, def:spanning-and-separated-sets, def:expansive-action, def:periodic-point, prop:metric-balls}
-\otherhypotheses{\cite[Theorem~8.16, p.~203]{Walters1982} for compact metric spaces}
+\otherhypotheses{\cite[Theorem, pp.~A150--A151]{Conze1968}, for $F=X$ and for continuous maps of compact metric spaces;
+  \cite[Theorem~8.16, p.~203]{Walters1982} for compact metric spaces}
 Let $X$ be a metric space, let $\delta>0$, and let $T\colon X\to X$ be a map that is positively expansive with the constant $\delta$, or a
 bijective map that is expansive with the constant $\delta$. Let $F\subseteq X$, and for $n\geq1$ let $p_n(F)\in\mathbb{N}\cup\{\infty\}$ be
 the number of the points $x\in F$ with $T^n(x)=x$. Then $p_n(F)\leq s_n(\delta,F)$ for all $n\geq1$, and
@@ -838,6 +839,16 @@ on the metric: for the map $x\mapsto2x$ of $(0,\infty)$ it is at least $\log2$ f
 the same topology, for which the map is an isometry \cite[Remark~15, p.~171]{Walters1982}. The statements for arbitrary maps and for
 arbitrary subsets of uniform spaces have the form that they have in Tau Ceti.
 
+In 1968 Conze treated the expansive homeomorphisms and the positively expansive continuous maps of a compact metric space. On the model of
+the generating partitions of ergodic theory he introduced generators: open covers whose images under the powers of the homeomorphism, or
+whose inverse images under the iterates of the map, separate the points. He stated without proof that there is a generator if and only if
+the homeomorphism is expansive or the map is positively expansive, respectively \cite[Definition~2 and Proposition,
+pp.~A149--A150]{Conze1968}. He proved that an open cover gives the entropy alone if the diameters of its successive joins tend to $0$, and
+he deduced that the entropy of these maps is finite and not less than the upper growth rate of the number of fixed points of the $n$th
+iterate \cite[Lemma and Theorem, pp.~A150--A151]{Conze1968}. This is Proposition~\ref{prop:periodic-points-and-entropy} for $F=X$ and for
+continuous maps of compact metric spaces. Bowen and Walters ascribe the inequality for expansive homeomorphisms to Conze, among others
+\cite[p.~180]{BowenWalters1972}, and Walters's book proves it \cite[Theorem~8.16, p.~203]{Walters1982}.
+
 In 1969 Keynes and Robertson characterised the expansive homeomorphisms of compact Hausdorff spaces by the existence of a generator, an open
 cover whose images under the powers of the homeomorphism separate the points \cite[Definition~2.4, p.~52, and Theorem~3.2,
 p.~55]{KeynesRobertson1969}. They proved that the entropy is given by this cover alone \cite[Theorem~2.6, p.~53]{KeynesRobertson1969}, and
@@ -849,10 +860,7 @@ compact metric space entropy-expansive if there is $\varepsilon>0$ such that the
 $\varepsilon$-close to a given orbit, and showed in 1972 that the entropy of such a map is the growth rate of the numbers
 $r_n(\varepsilon,X)$ for this $\varepsilon$ \cite[Theorem~2.4, p.~327]{Bowen1972EntropyExpansive}. Walters's book treats expansive
 homeomorphisms of compact metric spaces with generators, obtains the entropy from spanning and from separated sets whose radius is less than
-a quarter of an expansive constant, and concludes that it is finite \cite[Theorem~7.11 and Corollary~7.11.1, p.~177]{Walters1982}. The
-inequality between the entropy of an expansive homeomorphism of a compact metric space and the growth rate of the number of its periodic
-points is ascribed by Bowen and Walters to Conze, in 1968, among others \cite{Conze1968}, \cite[p.~180]{BowenWalters1972}; we have not seen
-Conze's note. Walters's book proves it for compact metric spaces \cite[Theorem~8.16, p.~203]{Walters1982}.
+a quarter of an expansive constant, and concludes that it is finite \cite[Theorem~7.11 and Corollary~7.11.1, p.~177]{Walters1982}.
 
 Bounds by the dimension and the expansion of a map are known since 1965 for the entropy with respect to an invariant measure. In that year
 Kushnirenko showed that a diffeomorphism of a compact $n$-dimensional Riemannian manifold that preserves the normalised Riemannian measure

@@ -315,11 +315,17 @@ the variable $X+Y$ has the value $0$ with the probability $\frac12$, so it is no
 
 According to Kallenberg, the normal law appears in the work of de Moivre in 1738 as an approximation of binomial probabilities, and Gauss
 used it to model the distribution of errors in astronomical observations (p. 857 of {cite}`Kallenberg2021`). We have not read these works for
-this page. {prf:ref}`thm-fernique` is due to Fernique, in a note of 1970 on the integrability of Gaussian vectors, which we have not
-read for this page either; the attribution, with the reference, is in the lecture notes of Hairer (Theorem 4.13, p. 21 of {cite}`Hairer2009`).
-Hairer points out that the proof uses only the invariance of $\mu\otimes\mu$ under one rotation, and that every number $c$ smaller than
-$1/(2\|C\|)$ is possible, where $\|C\|$ is the norm of the covariance; the notes refer to Ledoux for this (Remark 4.15,
-p. 22 of {cite}`Hairer2009`).
+this page.
+
+{prf:ref}`thm-fernique` was proved by Fernique in a note of 1970, for centred Gaussian vectors. They have their values in a real vector
+space with a $\sigma$-algebra for which the vector operations are measurable, and the norm may be replaced by any measurable seminorm.
+Fernique calls a random vector $X$ Gaussian if, for two independent vectors $X_1$ and $X_2$ with the distribution of $X$ and for all real
+numbers $s$ and $t$ with $s^2+t^2=1$, the vectors $sX_1+tX_2$ and $tX_1-sX_2$ are again independent and have the distribution of $X$
+(Sections 1 and 2, pp. 1698–1699 of {cite}`Fernique1970`). For centred measures the proof given here follows his. A remark that was added in
+proof says that an article of Shepp, then about to appear, solves the same problem by other methods (p. 1699 of {cite}`Fernique1970`). The
+lecture notes of Hairer have the theorem with the same argument (Theorem 4.13, p. 21 of {cite}`Hairer2009`). Hairer points out that it uses
+only the invariance of $\mu\otimes\mu$ under one rotation, and that every number $c$ smaller than $1/(2\|C\|)$ is possible, where $\|C\|$ is
+the norm of the covariance; the notes refer to Ledoux for this (Remark 4.15, p. 22 of {cite}`Hairer2009`).
 
 The text follows Mathlib, Hairer (Section 4 of {cite}`Hairer2009`), and, for $\mathbb{R}^d$, Billingsley (pp. 383–385 of {cite}`Billingsley1995`).
 

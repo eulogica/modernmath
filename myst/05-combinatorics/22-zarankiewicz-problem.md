@@ -120,9 +120,13 @@ $n^{2-1/t}$ and $\binom n2$ converges to $0$.
 
 % history
 
-According to the *Handbook of combinatorics*, Zarankiewicz asked in 1951 for the numbers in the cases $s=t=3$ and
-$m=n=4,5,6$, and the general problem was named after him (Chapter 23, Section 1.3 of {cite}`HandbookCombinatorics1995`). We
-have not seen the paper of 1951.
+In 1951 Zarankiewicz asked the following question. Let $n>3$, and let $n^2$ points be arranged in $n$ rows and $n$
+columns. What is the least number $k_2(n)$ such that every set of $k_2(n)$ of these points contains four points that lie
+in only two rows and two columns? In general he asked for the least number $k_j(n)$ such that every set of $k_j(n)$ of
+these points contains $j^2$ points that lie in only $j$ rows and $j$ columns (p. 301 of {cite}`Zarankiewicz1951`). For
+$j\leq n$ this number is $z(n,n;j,j)+1$. The *Handbook of combinatorics* reports the question only for $s=t=3$ and
+$m=n=4,5,6$, and it says that the general problem was named after Zarankiewicz (Chapter 23, Section 1.3 of
+{cite}`HandbookCombinatorics1995`).
 
 Kővári, Sós, and Turán treated the case $m=n$ and $s=t$ in 1954. For $2\leq t\leq n-1$ they proved that
 $z(n,n;t,t)\leq(t-1)^{1/t}n^{2-1/t}+tn$ ((1.5), p. 50, and Section 4, pp. 53–54 of {cite}`KovariSosTuran1954`). In their
