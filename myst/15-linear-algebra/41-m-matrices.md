@@ -129,6 +129,9 @@ is an M-matrix. For $\varepsilon\to0$ its inverse converges to $A^{-1}$, and so 
 {prf:ref}`thm-characterisations-of-m-matrices`.
 :::
 
+If all sums $s_1,\dots,s_n$ of the rows of a Z-matrix are positive, its determinant is at least $s_1s_2\cdots s_n$ by
+{prf:ref}`thm-nonpositive-entries-off-the-diagonal`.
+
 (sec-m-matrices-inequalities)=
 ## Inequalities
 
@@ -513,21 +516,25 @@ Gauss and Seidel, was discussed by Nekrasov in 1884. Mehmke and Nekrasov found t
 the sums of the rows and columns in 1892. Ostrowski showed that the Jacobi method and the
 Gauss–Seidel method converge for all matrices with given absolute values of the entries if and
 only if these matrices are H-matrices (Satz II to Satz IV, pp. 183–184 of {cite}`Ostrowski1956`).
+He remarks that his proof of the necessity could be shortened by a theorem of Stein and Rosenberg
+of 1948 (p. 183, note 5 of {cite}`Ostrowski1956`).
 That convergence forces a symmetric matrix with positive diagonal to be positive definite was
-proved by Reich in 1949, and Ostrowski gave a simpler proof for more general methods (pp. 1–4 of
-{cite}`Ostrowski1952`). The comparison of two regular splittings is attributed to a book of Varga
-(pp. 170 and 185 of {cite}`SeidmanSchneiderArav2005`). Theorems on the successive over-relaxation
-are in the textbooks (Theorem 4.10, p. 122 of {cite}`Saad2003`; Sections 4.2.1 to 4.2.3, pp.
+proved by Reich in 1949, and Ostrowski gave a simpler proof for more general methods, also with
+relaxation factors between $0$ and $2$ (pp. 1–5 of {cite}`Ostrowski1952`). The comparison of two regular splittings is attributed to a book of Varga
+(pp. 170 and 185 of {cite}`SeidmanSchneiderArav2005`). Theorems on the successive over-relaxation,
+in part without proofs, are in the textbooks (Theorem 4.10, p. 122 of {cite}`Saad2003`; Sections 4.2.1 to 4.2.3, pp.
 127–131 of {cite}`QuarteroniSaccoSaleri2000`).
 
 % formalisation-note
 
 Mathlib has no definition of M-matrices at this commit. Its file
-`Mathlib/LinearAlgebra/Matrix/ZMatrix.lean` contains two lemmas on matrices without positive
-entries off the diagonal. Tau Ceti (by the Tau Ceti contributors) has the criterion with the
+`Mathlib/LinearAlgebra/Matrix/ZMatrix.lean` contains a bound for the eigenvalues of matrices $A$
+without positive entries off the diagonal for which $DA$ is positive definite with a positive
+diagonal matrix $D$. Tau Ceti (by the Tau Ceti contributors) has the criterion with the
 spectral radius in `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/NeumannSeries.lean`, regular and
 weakly regular splittings in `TauCeti/Analysis/Matrix/WeakRegularSplitting.lean`, and the methods
 of Jacobi and of Gauss and Seidel with the successive over-relaxation in
-`TauCeti/Analysis/Matrix/JacobiSOR.lean` and in the directory with the same name. The
-characterisations by minors and by positive columns, the comparison theorems, and the formula for
+`TauCeti/Analysis/Matrix/JacobiSOR.lean` and in the directory with the same name. Symmetric
+Z-matrices that are not positive definite are treated in
+`TauCeti/LinearAlgebra/Matrix/ZMatrix.lean`. The characterisations by minors and by positive columns, the comparison theorems, and the formula for
 the spectral radius of a regular splitting were not found.

@@ -385,7 +385,7 @@ row of $A$ is zero. Let $D$ be the diagonal matrix whose diagonal entries are th
 $\kappa_\infty(DA)=\|A^{-1}D^{-1}\|_\infty=\bigl\||A^{-1}|D^{-1}e\bigr\|_\infty=\bigl\||A^{-1}||A|e\bigr\|_\infty=\operatorname{cond}(A)$.
 
 (3) Since $|A^{-1}E|\leq\varepsilon|A^{-1}|H$, we have $\|A^{-1}E\|_\infty\leq\varepsilon\||A^{-1}|H\|_\infty<1$, and $A+E=A(1_n+A^{-1}E)$
-is invertible by {prf:ref}`prop-neumann-series`. As in the proof of {prf:ref}`thm-perturbation-of-linear-systems`,
+is invertible by {prf:ref}`prop-neumann-series`. From $(A+E)y=b+f$ and $Ax=b$ we get $A(y-x)=f-Ey=f-Ex-E(y-x)$, and therefore
 $y-x=A^{-1}\bigl(f-Ex-E(y-x)\bigr)$. So
 
 $$
@@ -505,6 +505,8 @@ $\int_0^1(t-t^2)^k\,dt=(k!)^2/(2k+1)!$, by $k$ integrations by parts again. So $
    $$
 :::
 
+With the Legendre polynomials $P_k$ of {prf:ref}`thm-legendre-polynomials`, the polynomials of this example are $p_k(t)=P_k(2t-1)$.
+
 :::{prf:example} Second differences and a triangular matrix
 :label: ex-condition-number-of-second-differences
 
@@ -524,20 +526,24 @@ $\int_0^1(t-t^2)^k\,dt=(k!)^2/(2k+1)!$, by $k$ integrations by parts again. So $
    the entries $1$ on the diagonal and $2^{j-i-1}$ at $(i,j)$ for $i<j$. In fact, if $S$ is this matrix, the entry of $T_nS$ at $(i,j)$
    for $i<j$ is $2^{j-i-1}-\sum_{k=i+1}^{j-1}2^{j-k-1}-1=0$. The first rows have the greatest sums of absolute values, so
    $\|T_n\|_\infty=n$, $\|T_n^{-1}\|_\infty=1+1+2+\dots+2^{n-2}=2^{n-1}$ for $n\geq2$, and $\kappa_\infty(T_n)=n2^{n-1}$. So the matrix becomes singular if it is
-   changed by a suitable matrix $E$ with $\|E\|_\infty=2^{1-n}$, by {prf:ref}`thm-distance-to-the-singular-matrices`. For example, if one puts
-   $-2^{2-n}$ in the lower left corner in place of $0$, the matrix $T_n$ becomes singular for $n\geq2$.
+   changed by a suitable matrix $E$ with $\|E\|_\infty=2^{1-n}$, by {prf:ref}`thm-distance-to-the-singular-matrices`. A change of one entry is
+   also enough: if one puts $-2^{2-n}$ in the lower left corner in place of $0$, a change of twice this size, the matrix $T_n$ becomes singular
+   for $n\geq2$.
 :::
 
 % history
 
-According to Higham, the condition number of a matrix was first introduced explicitly by Turing in
-1948 (p. 126 of {cite}`Higham1996`). The bounds for the change of the solution and for the error
+According to Higham, the condition number of a matrix appears to have been introduced explicitly
+first by Turing, in 1948 (p. 126 of {cite}`Higham1996`). The bounds for the change of the solution and for the error
 in terms of the residual are in the textbooks (Section 3-4, pp. 136–138 of {cite}`Hager1988`;
 Section 8.4, pp. 530–536 of {cite}`Atkinson1989`; Theorem 7.2, p. 133 of {cite}`Higham1996`).
 Higham calls the formula for the distance to the singular matrices the theorem of Gastinel and
 Kahan. It was proved by Kahan in 1966, who attributes it to Gastinel, and for the Euclidean norm
 it is in the paper of Eckart and Young of 1936 (Theorem 6.5, p. 123, and pp. 126–127 of
-{cite}`Higham1996`).
+{cite}`Higham1996`). The textbook of Atkinson states the formula and refers to Kahan for the proof
+(Theorem 8.3, p. 533 of {cite}`Atkinson1989`). The inequalities of
+{prf:ref}`prop-comparison-of-matrix-norms` are in Higham's book, without proof (Table 6.2, p. 122,
+and (6.19), p. 125 of {cite}`Higham1996`).
 
 The formula for the backward error for norms is a theorem of Rigal and Gaches of 1967, and the
 formula for the entries is a theorem of Oettli and Prager of 1964 (Theorem 7.1, p. 132, and
@@ -546,7 +552,8 @@ Theorem 7.3, p. 135 of {cite}`Higham1996`). The condition numbers of
 {cite}`Higham1996`). The constants $\gamma_k$ and the first two parts of
 {prf:ref}`lem-products-of-rounding-factors` follow Higham's book, which traces the first part to
 the textbook of Stoer and Bulirsch of 1972 (Section 3.1, p. 69, and p. 84 of {cite}`Higham1996`).
-The same book has more about the Hilbert matrix, whose condition number grows like $e^{3.5n}$
+The same book has more about the Hilbert matrix, without proofs: its inverse has integral entries,
+and its condition number grows like $e^{3.5n}$
 (Section 26.1, pp. 514–515 of {cite}`Higham1996`). The proof above with Legendre polynomials gives
 a smaller rate of growth, but is short. The table of Atkinson has the same condition numbers
 (Table 8.2, p. 534 of {cite}`Atkinson1989`).
@@ -560,7 +567,8 @@ at this commit. The other links point to Tau Ceti (by the Tau Ceti contributors)
 number of an element of a normed ring is in the file `StableSequence.lean` of
 `TauCeti/Analysis/Normed/Ring`. The files `DistanceToNonunits.lean`, `PerturbedSystem.lean`, and
 `ApproximateInverse.lean` of `TauCeti/Analysis/Normed/Operator` contain the distance to the
-singular matrices and bounds for the error, and Skeel's condition numbers are in
+singular matrices and bounds for the error, `TauCeti/Analysis/Normed/Ring/Units.lean` contains the
+bound for the change of the inverse, and Skeel's condition numbers are in
 `TauCeti/Analysis/Matrix/SkeelCondition.lean`. The rounding factors are in the directory
 `TauCeti/NumericalAnalysis/FloatingPoint`. No declaration was found for the two formulas for the
 backward error or for the condition numbers of the two families of matrices in the examples.

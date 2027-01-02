@@ -73309,7 +73309,8 @@
   "kind": "theorem",
   "line": 295,
   "labels": [
-   "thm:banach-fixed-point"
+   "thm:banach-fixed-point",
+   "thm:convergence-of-splittings"
   ],
   "sha256": null,
   "group": 2,
@@ -142438,6 +142439,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.PosDef.mul_conjTranspose_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 556,
+  "labels": [
+   "thm:cholesky-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.PosDef.smul",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
@@ -144411,6 +144425,19 @@
   "line": 143,
   "labels": [
    "def:rank-of-a-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.frobenius_norm_map_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Normed.lean",
+  "kind": "theorem",
+  "line": 631,
+  "labels": [
+   "prop:comparison-of-matrix-norms"
   ],
   "sha256": null,
   "group": 2,
@@ -230812,6 +230839,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.det_reflection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:properties-of-householder-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.disjoint_ker_of_finrank_le",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/RankNullity.lean",
@@ -232346,6 +232386,7 @@
   "kind": "theorem",
   "line": 115,
   "labels": [
+   "prop:properties-of-householder-reflections",
    "prop:reflection"
   ],
   "sha256": null,
@@ -265209,6 +265250,7 @@
   "kind": "theorem",
   "line": 73,
   "labels": [
+   "thm:elimination-for-diagonally-dominant-matrices",
    "thm:strictly-diagonally-dominant-matrices"
   ],
   "sha256": null,
@@ -265223,6 +265265,7 @@
   "line": 63,
   "labels": [
    "prop:tridiagonal-elimination",
+   "thm:elimination-for-diagonally-dominant-matrices",
    "thm:strictly-diagonally-dominant-matrices"
   ],
   "sha256": null,
@@ -312027,6 +312070,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "InnerProductSpace.gramSchmidt_mem_orthogonal_span_Iio",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/GramSchmidt/Unitriangular.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:qr-factorisation-gram-schmidt-and-cholesky"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "InnerProductSpace.inner_gramSchmidtNormed_eq_norm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/GramSchmidt/Ortho.lean",
@@ -312047,6 +312103,19 @@
   "line": 69,
   "labels": [
    "prop:same-pure-state"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "InnerProductSpace.sub_gramSchmidt_mem_span_Iio",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/GramSchmidt/Unitriangular.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "prop:qr-factorisation-gram-schmidt-and-cholesky"
   ],
   "sha256": null,
   "group": 2,
@@ -317200,6 +317269,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.isLeast_minimalStretch",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/SingularValues/Least.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:properties-of-the-condition-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.isMoorePenroseInverse_iff_eq_moorePenroseInverse",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/MoorePenrose.lean",
@@ -317429,7 +317511,21 @@
   "kind": "theorem",
   "line": 90,
   "labels": [
+   "prop:properties-of-the-condition-number",
    "prop:singular-vectors-and-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.minimalStretch_eq_norm_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/SingularValues/Least.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:properties-of-the-condition-number"
   ],
   "sha256": null,
   "group": 2,
@@ -317442,6 +317538,7 @@
   "kind": "theorem",
   "line": 182,
   "labels": [
+   "prop:properties-of-the-condition-number",
    "prop:singular-vectors-and-norms"
   ],
   "sha256": null,
@@ -317651,6 +317748,7 @@
   "kind": "theorem",
   "line": 64,
   "labels": [
+   "thm:inverse-iteration",
    "thm:power-method-for-normal-matrices"
   ],
   "sha256": null,
@@ -319891,6 +319989,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.IsConsistentlyOrdered.mem_spectrum_sorMatrix_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/JacobiSOR/ConsistentlyOrdered.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "ex:m-matrices-from-difference-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.IsHermiteDecomposition.rank_map_eq",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/HermiteNormalForm/Decomposition.lean",
@@ -320074,6 +320185,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.IsHermitian.exists_blockLDU",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/LDU.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "prop:ldl-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.IsHermitian.hasDerivAt_eigenvalues₀_add_smul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/Eigenvalues/Smooth.lean",
@@ -320146,6 +320270,19 @@
   "line": 147,
   "labels": [
    "thm:eigenvalues-of-congruent-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsHermitian.signature_eq_of_congr_diagonal",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Hermitian/Signature/Basic.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:ldl-factorisation"
   ],
   "sha256": null,
   "group": 2,
@@ -320476,6 +320613,20 @@
   "line": 96,
   "labels": [
    "def:qr-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsReducedQR.conjTranspose_mul_self",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/QR.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:qr-factorisation-gram-schmidt-and-cholesky",
+   "thm:existence-and-uniqueness-of-the-qr-factorisation"
   ],
   "sha256": null,
   "group": 2,
@@ -321486,6 +321637,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.charpoly_add_vecMulVec_of_mulVec_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/RankOne.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "ex:ranking-of-pages",
+   "prop:deflation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.charpoly_kronecker_eq_companion",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean",
@@ -321741,6 +321906,7 @@
   "kind": "theorem",
   "line": 85,
   "labels": [
+   "cor:diagonally-dominant-m-matrices",
    "thm:weakly-diagonally-dominant-matrices"
   ],
   "sha256": null,
@@ -321787,6 +321953,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.det_sorMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/JacobiSOR.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "thm:iterations-for-positive-definite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.det_submatrix_mul_eq_sum",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/ExteriorPower/Plucker.lean",
@@ -321794,6 +321973,19 @@
   "line": 257,
   "labels": [
    "prop:minors-exterior-power"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.det_toSquareBlockProp_blockLDU",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/LDU.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "prop:ldl-factorisation"
   ],
   "sha256": null,
   "group": 2,
@@ -321872,6 +322064,19 @@
   "line": 130,
   "labels": [
    "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.eq_of_blockLDU_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/LDU.lean",
+  "kind": "theorem",
+  "line": 410,
+  "labels": [
+   "prop:ldl-factorisation"
   ],
   "sha256": null,
   "group": 2,
@@ -322226,6 +322431,19 @@
   "line": 251,
   "labels": [
    "thm:farkas-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_nonneg_mulVec_nonpos_of_not_posDef",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/ZMatrix.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "prop:symmetric-m-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -322664,6 +322882,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.isConsistentlyOrdered_of_isUpperHessenberg_of_isUpperHessenberg_transpose",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/JacobiSOR/ConsistentlyOrdered.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "ex:m-matrices-from-difference-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.isFixedPt_mulVec_add_nonsing_inv_mulVec_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/StationaryIteration.lean",
@@ -322866,6 +323097,7 @@
   "kind": "theorem",
   "line": 108,
   "labels": [
+   "thm:convergence-of-splittings",
    "thm:powers-tending-to-zero"
   ],
   "sha256": null,
@@ -323112,6 +323344,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.l2_opNorm_eq_singularValues_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/L2OpNorm.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:properties-of-the-condition-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.l2_opNorm_le_of_norm_apply_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/EntrywiseOpNorm.lean",
@@ -323199,6 +323444,19 @@
    "thm:complementary-slackness",
    "thm:duality-of-linear-programs",
    "thm:optimal-solutions-of-linear-programs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.linfty_opNorm_map_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Normed.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:comparison-of-matrix-norms"
   ],
   "sha256": null,
   "group": 2,
@@ -323860,6 +324118,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.posPart_dotProduct_mulVec_negPart_nonpos",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/ZMatrix.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:symmetric-m-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.posSemidef_and_rank_le_iff_eq_conjTranspose_mul_self",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/GramFactorization.lean",
@@ -324339,6 +324610,8 @@
   "kind": "theorem",
   "line": 107,
   "labels": [
+   "prop:diagonal-of-an-m-matrix",
+   "thm:characterisations-of-m-matrices",
    "thm:nonnegative-inverses",
    "thm:regular-splittings"
   ],
@@ -324917,6 +325190,7 @@
   "kind": "theorem",
   "line": 95,
   "labels": [
+   "thm:qr-factorisation-by-reflections",
    "thm:reduction-to-bidiagonal-form"
   ],
   "sha256": null,
@@ -324968,6 +325242,19 @@
   "file": "TauCeti/LinearAlgebra/Matrix/UnitaryGroup/Householder/Reflector.lean",
   "kind": "theorem",
   "line": 50,
+  "labels": [
+   "prop:properties-of-householder-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.unitaryGroupOf.reflection_mulVec_eq_sub",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/UnitaryGroup/UnitaryTransvection.lean",
+  "kind": "theorem",
+  "line": 214,
   "labels": [
    "prop:properties-of-householder-reflections"
   ],
@@ -328278,7 +328565,8 @@
   "kind": "theorem",
   "line": 68,
   "labels": [
-   "thm:convergence-of-the-power-method"
+   "thm:convergence-of-the-power-method",
+   "thm:inverse-iteration"
   ],
   "sha256": null,
   "group": 2,
@@ -330031,6 +330319,33 @@
   "labels": [
    "prop:extensions-of-henselian-fields",
    "thm:extension-of-complete-absolute-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NormedRing.isUnit_add_of_norm_inv_mul_lt_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Ring/Units.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:perturbation-of-linear-systems",
+   "thm:perturbation-of-the-inverse-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NormedRing.norm_inverse_add_mul_sub_one_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Ring/Units.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:perturbation-of-the-inverse-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -393889,6 +394204,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_eq_conj_of_two_sided_steps",
+  "source": "tauceti",
+  "file": "TauCeti/NumericalAnalysis/BackwardError/OrthogonalSimilarity.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:backward-error-of-qr-by-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_eq_hasDerivAt_of_hasDerivWithinAt_Icc",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Gluing.lean",
@@ -408778,6 +409106,19 @@
   "line": 527,
   "labels": [
    "thm:fourier-coefficients-of-real-analytic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_gramSchmidt_le_norm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/GramSchmidt/Ortho.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:qr-factorisation-gram-schmidt-and-cholesky"
   ],
   "sha256": null,
   "group": 2,

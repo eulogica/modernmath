@@ -48,7 +48,9 @@ of no importance.
 \subsection{Definition and characterisations}\label{sec:m-matrices-characterisations}
 
 \begin{definition}[Monotone matrices and M-matrices]\label{def:m-matrix}
-\source{\cite[Definition~1.25, p.~29]{QuarteroniSaccoSaleri2000}; \cite[Definition~1.30, p.~30]{Saad2003}}
+\earliest{\cite[p.~69]{Ostrowski1937} (M-matrices, with the name \emph{eigentliche M-Determinante}, by an equivalent condition: Z-matrices
+  with nonnegative principal minors and a positive determinant)}
+\origin{\cite[Definition~1.25, p.~29]{QuarteroniSaccoSaleri2000}; \cite[Definition~1.30, p.~30]{Saad2003}}
 \othermeaning{\cite[p.~69]{Ostrowski1937} (also some singular matrices are admitted: the principal minors have to be nonnegative)}
 A matrix $A\in M_n(\mathbb{R})$ is \emph{monotone} if for all $x\in\mathbb{R}^n$ with $Ax\geq0$ we have $x\geq0$. An \emph{M-matrix} is a
 monotone Z-matrix.
@@ -60,8 +62,9 @@ monotone matrices are monotone, and transposes of M-matrices are M-matrices.
 
 \begin{theorem}[Characterisations of M-matrices]\label{thm:characterisations-of-m-matrices}
 \uses{def:m-matrix, def:power-bounded-matrix}
-\origin{\cite[Theorem~(4,3), pp.~387--389]{FiedlerPtak1962}; \cite[Hilfssatz~H and Korollar, pp.~205--206]{Ostrowski1956} (the equivalence
-  of (a), (c), and (f))}
+\earliest{\cite[Satz~II with its Zusatz, p.~71]{Ostrowski1937} (that (f) implies (a), and the last claim)}
+\origin{\cite[Theorem~(4,3), pp.~387--389]{FiedlerPtak1962} (without (b) and the last claim);
+  \cite[Hilfssatz~H and Korollar, pp.~205--206]{Ostrowski1956} (that (a) and (c) imply (f))}
 Let $A\in M_n(\mathbb{R})$ be a Z-matrix. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $A$ is an M-matrix;
@@ -75,7 +78,7 @@ In this case $s>r(B)$ for every representation $A=s1_n-B$ with $B\geq0$. If $A$ 
 \end{theorem}
 
 \begin{proof}
-\uses{thm:nonnegative-inverses, thm:perron-frobenius-nonnegative, prop:irreducible-matrix-partition}
+\uses{thm:nonnegative-inverses, thm:perron-frobenius-nonnegative, def:irreducible-matrix, prop:irreducible-matrix-partition}
 Let $s\geq a_{ii}$ for all $i$, and let $B=s1_n-A$. Then $B\geq0$, and every representation as in (b) is of this kind. By
 Theorem~\ref{thm:nonnegative-inverses}, applied to $B$ and $\lambda=s$, each of (a), (c), and (e) is equivalent to $s>r(B)$, and $s>r(B)$ implies (f).
 Clearly (f) implies (e). So (a), (b), (c), (e), and (f) are equivalent, and the additional claim about $s$ holds.
@@ -91,7 +94,7 @@ Proposition~\ref{prop:irreducible-matrix-partition}. So $A^{-1}>0$ by the last c
 \begin{proposition}[The diagonal of an M-matrix]\label{prop:diagonal-of-an-m-matrix}
 \uses{def:m-matrix, def:power-bounded-matrix}
 \origin{\cite[Theorems~1.31 and~1.32, pp.~30--31]{Saad2003}; \cite[Satz~I, p.~182, with the proof in no.~15, pp.~190--191]{Ostrowski1956}
-  (item (2))}
+  (item (2)); \cite[Theorem~(4,3), $5^\circ$, pp.~387--388]{FiedlerPtak1962} (item (2))}
 Let $A\in M_n(\mathbb{R})$ be a Z-matrix.
 \begin{enumerate}
 \item If $A$ is an M-matrix, then all $a_{ii}$ are positive, and the diagonal entries of $A^{-1}$ are at least $1/a_{ii}$.
@@ -134,11 +137,14 @@ is an M-matrix. For $\varepsilon\to0$ its inverse converges to $A^{-1}$, and so 
 Theorem~\ref{thm:characterisations-of-m-matrices}.
 \end{proof}
 
+If all sums $s_1,\dots,s_n$ of the rows of a Z-matrix are positive, its determinant is at least $s_1s_2\cdots s_n$ by
+Theorem~\ref{thm:nonpositive-entries-off-the-diagonal}.
+
 \subsection{Inequalities}\label{sec:m-matrices-inequalities}
 
 \begin{theorem}[Majorants]\label{thm:majorants-for-monotone-matrices}
 \uses{def:m-matrix}
-\source{\cite[Lemma~5.22, pp.~71--72]{John2021} (the inequality in item (2), for M-matrices)}
+\otherhypotheses{\cite[Lemma~5.22, pp.~71--72]{John2021} (the inequality in item (2), for M-matrices)}
 Let $A\in M_n(\mathbb{R})$ be monotone.
 \begin{enumerate}
 \item If $x,z\in\mathbb{R}^n$ and $|Ax|\leq Az$, then $|x|\leq z$.
@@ -237,6 +243,8 @@ and the diagonal entries stay positive.
 
 \begin{proposition}[Symmetric M-matrices]\label{prop:symmetric-m-matrices}
 \uses{def:m-matrix, def:positive-definite-matrix}
+\origin{\cite[Theorem~(4,3), pp.~387--389]{FiedlerPtak1962} (item (1) is the equivalence of $7^\circ$ and $11^\circ$ for a symmetric matrix,
+  and item (2) follows from that of $13^\circ$ and $11^\circ$)}
 Let $A\in M_n(\mathbb{R})$ be a Z-matrix.
 \begin{enumerate}
 \item If $A$ is symmetric, then $A$ is an M-matrix if and only if $A$ is positive definite.
@@ -259,7 +267,7 @@ $4-t^2$.
 \subsection{Splittings and iterative methods}\label{sec:splittings-of-matrices}
 
 \begin{definition}[Splitting of a matrix]\label{def:splitting-of-a-matrix}
-\source{\cite[Definition~4.3, p.~118]{Saad2003} (regular splittings); \cite[Section~4.2, pp.~126--128]{QuarteroniSaccoSaleri2000}}
+\origin{\cite[Definition~4.3, p.~118]{Saad2003} (regular splittings); \cite[Section~4.2, pp.~126--128]{QuarteroniSaccoSaleri2000}}
 Let $A\in M_n(\mathbb{C})$. A \emph{splitting} of $A$ is a representation $A=M-N$ with an invertible matrix $M$. Its
 \emph{iteration matrix} is $G=M^{-1}N=1_n-M^{-1}A$. For $b\in\mathbb{C}^n$ and $x_0\in\mathbb{C}^n$ the splitting defines the sequence with
 \[
@@ -313,7 +321,7 @@ $G^ky\to0$ for all $y\in\mathbb{C}^n$, and $r(G)<1$ by Theorem~\ref{thm:powers-t
 
 \begin{theorem}[Regular splittings]\label{thm:regular-splittings}
 \uses{def:splitting-of-a-matrix, def:m-matrix}
-\origin{\cite[Theorem~4.4, pp.~118--119]{Saad2003} (item (1), for regular splittings)}
+\otherhypotheses{\cite[Theorem~4.4, pp.~118--119]{Saad2003} (item (1), for regular splittings)}
 Let $A=M-N$ be a weakly regular splitting of $A\in M_n(\mathbb{R})$ with the iteration matrix $G$.
 \begin{enumerate}
 \item We have $r(G)<1$ if and only if $A$ is monotone.
@@ -342,7 +350,7 @@ $r(A^{-1}N)=r/(1-r)$.
 
 \begin{theorem}[Comparison of regular splittings]\label{thm:comparison-of-regular-splittings}
 \uses{def:splitting-of-a-matrix, def:m-matrix}
-\origin{\cite[Theorem~5.3, pp.~184--185]{SeidmanSchneiderArav2005} (the first claim for regular splittings, in an ordered Banach algebra)}
+\otherhypotheses{\cite[Theorem~5.3, pp.~184--185]{SeidmanSchneiderArav2005} (the first claim for regular splittings, in an ordered Banach algebra)}
 Let $A\in M_n(\mathbb{R})$ be monotone, and let $A=M_1-N_1=M_2-N_2$ be weakly regular splittings with $N_1\leq N_2$ and the iteration matrices $G_1$ and
 $G_2$. Then $r(G_1)\leq r(G_2)<1$. If moreover both splittings are regular, $A^{-1}>0$, and $N_1\neq N_2$, then $r(G_1)<r(G_2)$.
 \end{theorem}
@@ -360,8 +368,9 @@ Theorem~\ref{thm:monotonicity-of-the-spectral-radius}(2), $r(P_1[J])<r(P_2[J])$.
 
 \begin{corollary}[Classical iterative methods for M-matrices]\label{cor:jacobi-and-gauss-seidel-for-m-matrices}
 \uses{def:splitting-of-a-matrix, def:m-matrix}
-\origin{\cite[Satz~IV and the remark after it, p.~184, and Hilfssatz~F, pp.~193--195]{Ostrowski1956} (items (1) and (2), where entries of
-  $A$ can be multiplied by numbers in $[0,1]$)}
+\origin{\cite[Satz~III, p.~183, and Satz~IV and the remark after it, p.~184]{Ostrowski1956} (the convergence in item (2));
+  \cite[Hilfssatz~F, pp.~193--195]{Ostrowski1956} (the inequality between the Gauss--Seidel method and the Jacobi method in item (2))}
+\otherhypotheses{\cite[Hilfssatz~F, pp.~193--195]{Ostrowski1956} (item (1), if $M$ and $A$ have the same diagonal)}
 Let $A\in M_n(\mathbb{R})$ be an M-matrix.
 \begin{enumerate}
 \item Let $M\geq A$ be a Z-matrix. Then $M$ is an M-matrix, and $A=M-(M-A)$ is a regular splitting that converges.
@@ -388,8 +397,8 @@ $-U\neq-L-U$.
 
 \begin{theorem}[Diagonally dominant matrices]\label{thm:jacobi-and-gauss-seidel-for-dominant-matrices}
 \uses{def:splitting-of-a-matrix, def:m-matrix}
-\origin{\cite[Satz~III and Satz~IV, pp.~183--184, with the proofs in no.~19--27]{Ostrowski1956} (item (1), for more general methods);
-  \cite[Theorem~4.9, pp.~121--122]{Saad2003} (strict or irreducible diagonal dominance)}
+\earliest{\cite[Satz~III and Satz~IV, pp.~183--184, with the proofs in no.~19--27]{Ostrowski1956} (item (1), for more general methods)}
+\origin{\cite[Theorem~4.9, pp.~121--122]{Saad2003} (strict or irreducible diagonal dominance)}
 Let $A\in M_n(\mathbb{C})$.
 \begin{enumerate}
 \item If $\langle A\rangle$ is an M-matrix, then the Jacobi method and the Gauss--Seidel method for $A$ converge, and the spectral radii of their
@@ -419,10 +428,11 @@ $|a_{ii}||y_i|\leq\sum_{j\neq i}|a_{ij}|\leq q|a_{ii}|$. So $|y_i|\leq q$ for al
 
 \begin{theorem}[Positive definite matrices]\label{thm:iterations-for-positive-definite-matrices}
 \uses{def:splitting-of-a-matrix, def:positive-definite-matrix}
-\origin{\cite[Theorem~III, pp.~1--4]{Ostrowski1952} (convergence implies that the matrix is positive definite, for cyclic methods that change
-  one or several coordinates at a time); \cite[Theorem~4.7, p.~131]{QuarteroniSaccoSaleri2000} (the necessity of $0<\omega<2$)}
-\source{\cite[Theorem~4.10, p.~122]{Saad2003} and \cite[Property~4.2, p.~127, and Theorems~4.3 and~4.5,
-  p.~129]{QuarteroniSaccoSaleri2000} (without complete proofs)}
+\earliest{\cite[Theorem~III with its proof and no.~12, pp.~1--5]{Ostrowski1952} (in item (2), that $A$ is positive definite if the method
+  converges, for all $\omega$ with $0<\omega<2$; also for methods that change several coordinates at a time)}
+\origin{\cite[Theorem~4.7, p.~131]{QuarteroniSaccoSaleri2000} (the necessity of $0<\omega<2$ in item (4)); \cite[Theorems~4.3 and~4.5,
+  p.~129]{QuarteroniSaccoSaleri2000} (for real matrices one direction of (3), and the Gauss--Seidel method for positive definite matrices in
+  (2), both from general criteria that are quoted there)}
 Let $A\in M_n(\mathbb{C})$ be Hermitian.
 \begin{enumerate}
 \item Let $A=M-N$ be a splitting such that $M+M^*-A$ is positive definite. Then it converges if and only if $A$ is positive definite. In this case
@@ -462,7 +472,8 @@ $-\frac12<a<1$, since its eigenvalues are $1+2a$ and $1-a$. So for these $a$ the
 $|a|<\frac12$, because its iteration matrix has the eigenvalues $-2a$ and $a$.
 
 \begin{example}[Difference equations]\label{ex:m-matrices-from-difference-equations}
-\uses{def:m-matrix, def:splitting-of-a-matrix, ex:condition-number-of-second-differences}
+\uses{def:m-matrix, def:splitting-of-a-matrix, cor:diagonally-dominant-m-matrices, thm:majorants-for-monotone-matrices, prop:symmetric-m-matrices,
+  ex:condition-number-of-second-differences}
 Let $n\geq1$ and $h=1/(n+1)$.
 \begin{enumerate}
 \item Let $L_n$ have the entries $2$ on the diagonal, $-1$ at $(i,j)$ with $|i-j|=1$, and $0$ elsewhere. It is irreducible, and the sums of its rows are
@@ -515,16 +526,18 @@ symmetric definite matrices that changes one coordinate at a time, but he did no
 order. This cyclic method, which is now named after Gauss and Seidel, was discussed by Nekrasov in 1884. Mehmke and Nekrasov found the
 criteria with the sums of the rows and columns in 1892. Ostrowski showed that the Jacobi method and the Gauss--Seidel method converge
 for all matrices with given absolute values of the entries if and only if these matrices are H-matrices \cite[Satz~II to
-Satz~IV, pp.~183--184]{Ostrowski1956}. That convergence forces a symmetric matrix with positive diagonal to be positive definite was proved by
-Reich in 1949, and Ostrowski gave a simpler proof for more general methods \cite[pp.~1--4]{Ostrowski1952}. The comparison of two regular
-splittings is attributed to a book of Varga \cite[pp.~170 and~185]{SeidmanSchneiderArav2005}. Theorems on the successive over-relaxation are in the textbooks \cite[Theorem~4.10, p.~122]{Saad2003}, \cite[Sections~4.2.1 to~4.2.3,
+Satz~IV, pp.~183--184]{Ostrowski1956}. He remarks that his proof of the necessity could be shortened by a theorem of Stein and Rosenberg of 1948
+\cite[p.~183, note~5]{Ostrowski1956}. That convergence forces a symmetric matrix with positive diagonal to be positive definite was proved by
+Reich in 1949, and Ostrowski gave a simpler proof for more general methods, also with relaxation factors between $0$ and $2$ \cite[pp.~1--5]{Ostrowski1952}. The comparison of two regular
+splittings is attributed to a book of Varga \cite[pp.~170 and~185]{SeidmanSchneiderArav2005}. Theorems on the successive over-relaxation, in part without proofs, are in the textbooks \cite[Theorem~4.10, p.~122]{Saad2003}, \cite[Sections~4.2.1 to~4.2.3,
 pp.~127--131]{QuarteroniSaccoSaleri2000}.
 
 % formalisation-note
 
-Mathlib has no definition of M-matrices at this commit. Its file \texttt{Mathlib/LinearAlgebra/Matrix/ZMatrix.lean} contains two lemmas on
-matrices without positive entries off the diagonal. Tau Ceti (by the Tau Ceti contributors) has the criterion with the spectral radius in
+Mathlib has no definition of M-matrices at this commit. Its file \texttt{Mathlib/LinearAlgebra/Matrix/ZMatrix.lean} contains a bound for the
+eigenvalues of matrices $A$ without positive entries off the diagonal for which $DA$ is positive definite with a positive diagonal matrix $D$. Tau Ceti (by the Tau Ceti contributors) has the criterion with the spectral radius in
 \texttt{TauCeti/LinearAlgebra/Matrix/PerronFrobenius/NeumannSeries.lean}, regular and weakly regular splittings in
 \texttt{TauCeti/Analysis/Matrix/WeakRegularSplitting.lean}, and the methods of Jacobi and of Gauss and Seidel with the successive
-over-relaxation in \texttt{TauCeti/Analysis/Matrix/JacobiSOR.lean} and in the directory with the same name. The characterisations by minors and
+over-relaxation in \texttt{TauCeti/Analysis/Matrix/JacobiSOR.lean} and in the directory with the same name. Symmetric Z-matrices that are not
+positive definite are treated in \texttt{TauCeti/LinearAlgebra/Matrix/ZMatrix.lean}. The characterisations by minors and
 by positive columns, the comparison theorems, and the formula for the spectral radius of a regular splitting were not found.

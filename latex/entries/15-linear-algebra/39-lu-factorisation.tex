@@ -46,7 +46,8 @@ square root.
 \subsection{Gaussian elimination}\label{sec:lu-and-gaussian-elimination}
 
 \begin{definition}[LU factorisation]\label{def:lu-factorisation}
-\source{\cite[Section~9.1, pp.~171--173]{Higham1996}; \cite[Section~8.1, p.~511]{Atkinson1989}}
+\uses{def:permutation-matrix}
+\origin{\cite[Section~9.1, pp.~171--173]{Higham1996}; \cite[Section~8.1, p.~511]{Atkinson1989}}
 Let $A\in M_n(K)$. An \emph{LU factorisation} of $A$ is a pair of a unit lower triangular matrix $L\in M_n(K)$ and an upper triangular matrix
 $U\in M_n(K)$ with $A=LU$. An \emph{LU factorisation with pivoting} consists of an LU factorisation $PA=LU$ and a permutation matrix $P$
 (Definition~\ref{def:permutation-matrix}).
@@ -191,8 +192,10 @@ definite. If it is not, a number that is not positive appears under one of the s
 
 \begin{proposition}[The factorisation $A=LDL^*$ and the signs of the eigenvalues]\label{prop:ldl-factorisation}
 \uses{def:hermitian-matrix}
-\origin{\cite[Theorem~3.5, pp.~79--80]{QuarteroniSaccoSaleri2000} (the factorisation, in a form for general matrices)}
-\source{\cite[Section~10.1, p.~205, and Section~10.4, p.~218]{Higham1996}}
+\origin{\cite[Theorem~3.5, pp.~79--80]{QuarteroniSaccoSaleri2000} (the factorisation, in a form for general matrices);
+  \cite[Section~10.4, p.~218]{Higham1996} (the signs of the eigenvalues, by Sylvester's theorem, for real matrices and also for diagonal
+  blocks with two rows)}
+\otherhypotheses{\cite[Section~10.1, p.~205]{Higham1996} (the factorisation, for real positive definite matrices)}
 Let $A\in M_n(\mathbb{F})$ be Hermitian with $\det A_k\neq0$ for $1\leq k\leq n$. Then there is exactly one pair of a unit lower triangular
 matrix $L$ and a diagonal matrix $D$ with $A=LDL^*$. The diagonal entries of $D$ are the real numbers $d_k=\det A_k/\det A_{k-1}$. The number
 of the positive $d_k$ is the number of positive eigenvalues of $A$, and the number of the negative $d_k$ is the number of negative eigenvalues of
@@ -215,7 +218,7 @@ kind.
 
 \begin{theorem}[Diagonally dominant matrices]\label{thm:elimination-for-diagonally-dominant-matrices}
 \uses{thm:gaussian-elimination-and-the-lu-factorisation}
-\origin{\cite[Theorem~9.8, p.~181]{Higham1996}}
+\origin{\cite[Theorem~9.8, pp.~181--182, with the proofs of Theorems~12.5 and~12.6, pp.~252--253]{Higham1996}}
 Let $A\in M_n(\mathbb{F})$ be \emph{strictly diagonally dominant by columns}, that is, $|a_{jj}|>\sum_{i\neq j}|a_{ij}|$ for all $j$.
 \begin{enumerate}
 \item All $\det A_k$ are different from $0$, and each matrix $(a_{ij}^{(k)})_{i,j\geq k}$ of the elimination is strictly diagonally dominant by
@@ -249,8 +252,8 @@ $A^{\mathsf T}$ are the transposes of those for $A$. So (3) follows from (1) and
 
 \begin{theorem}[Band matrices]\label{thm:lu-factorisation-of-band-matrices}
 \uses{thm:gaussian-elimination-and-the-lu-factorisation}
-\origin{\cite[Section~8.3, pp.~527--529]{Atkinson1989} (tridiagonal matrices)}
-\source{\cite[Section~9.5, p.~182]{Higham1996} (item (1), without proof); \cite[Section~2-4, pp.~78--80]{Hager1988}}
+\origin{\cite[Section~8.3, pp.~527--528]{Atkinson1989} (item (3), with the numbers of the multiplications and divisions only)}
+\otherhypotheses{\cite[Section~2-4, pp.~78--80]{Hager1988} (item (1), tridiagonal matrices)}
 Let $0\leq p,q<n$, and let $A\in M_n(K)$ with $a_{ij}=0$ if $i-j>p$ or $j-i>q$. Suppose that $\det A_k\neq0$ for $1\leq k\leq n$, and let
 $A=LU$.
 \begin{enumerate}
@@ -279,7 +282,6 @@ tridiagonal matrix $L_n$ of Example~\ref{ex:condition-number-of-second-differenc
 
 \begin{proposition}[Envelope]\label{prop:envelope-of-a-matrix}
 \uses{thm:cholesky-factorisation}
-\source{\cite[Section~2-4, pp.~98--99]{Hager1988} (without a detailed proof)}
 Let $A\in M_n(\mathbb{F})$ be positive definite with the Cholesky factorisation $A=LL^*$, and let $f_i$ be the least $j$ with $a_{ij}\neq0$. Then
 $f_i\leq i$, and $l_{ij}=0$ for $j<f_i$. If $j=f_i$, then $l_{ij}\neq0$.
 \end{proposition}
@@ -379,7 +381,6 @@ With pivoting the theorem is applied to $PA$ and $Pb$. The exchanges do not caus
 \begin{theorem}[Growth factor]\label{thm:growth-factor}
 \uses{thm:lu-factorisation-with-pivoting, thm:backward-error-of-gaussian-elimination}
 \origin{\cite[Theorem~9.5, p.~177]{Higham1996} (item (2), with bounds for the exact factors in the proof)}
-\source{\cite[Section~9.3, p.~177]{Higham1996} (item (1), without a detailed proof)}
 Let $A\in M_n(\mathbb{R})$ be invertible. The \emph{growth factor} of the elimination with partial pivoting is the quotient of the
 greatest absolute value of all numbers $a_{ij}^{(k)}$ with $i,j\geq k$ and the greatest absolute value of an entry of $A$.
 \begin{enumerate}
@@ -438,7 +439,7 @@ No growth factor appears in this bound, and no pivoting is needed. This is so al
 
 \begin{example}[A small pivot]\label{ex:elimination-with-a-small-pivot}
 \uses{thm:lu-factorisation-with-pivoting, thm:backward-error-of-gaussian-elimination}
-\source{\cite[Section~9.1, p.~171]{Higham1996}}
+\origin{\cite[Section~9.1, p.~171]{Higham1996}}
 Let $0<\varepsilon<1$, and let
 \[
 A=\begin{pmatrix}\varepsilon&1\\1&1\end{pmatrix},\qquad b=\begin{pmatrix}1\\2\end{pmatrix},\qquad
@@ -483,7 +484,8 @@ The existence theorem is in the textbooks \cite[Theorem~9.1, pp.~171--172]{Higha
 factorisation $A=LDM^{\mathsf T}$ for general matrices is in another one \cite[Theorem~3.5, pp.~79--80]{QuarteroniSaccoSaleri2000}. Atkinson's
 book gives the numbers of operations and the formulas for tridiagonal matrices \cite[Table~8.1, p.~513, and pp.~527--529]{Atkinson1989}.
 Hager's book treats band matrices, and the storage inside the envelope, which it attributes to Jennings \cite[Section~2-4,
-pp.~77--99]{Hager1988}. The analysis of the rounding errors above follows Higham's book \cite[Chapters~8 to~10]{Higham1996}. The bound for the
+pp.~77--99]{Hager1988}. Higham's book states Theorem~\ref{thm:lu-factorisation-of-band-matrices}(1), and it refers to Golub and Van Loan for
+the proof \cite[Section~9.4, p.~182]{Higham1996}. The analysis of the rounding errors above follows Higham's book \cite[Chapters~8 to~10]{Higham1996}. The bound for the
 single entries of $E$ in Theorem~\ref{thm:backward-error-of-the-cholesky-factorisation} is a theorem of Demmel \cite[Theorem~10.5,
 p.~207]{Higham1996}.
 
@@ -494,5 +496,6 @@ certificates for a reduction to echelon form with exchanges of rows, in \texttt{
 LU factorisation was not found in Mathlib at this commit. It is in the file \texttt{TauCeti/LinearAlgebra/Matrix/LU.lean} of Tau Ceti (by
 the Tau Ceti contributors), with the characterisation of existence and uniqueness. The Cholesky factorisation is in the directory
 \texttt{TauCeti/LinearAlgebra/Matrix/Cholesky} for real matrices, and in \texttt{TauCeti/Analysis/Matrix/LDL.lean} for real and complex
-ones. No declaration was found for partial pivoting, the numbers of operations, band matrices, or the bounds for rounding errors in
+ones. The factorisation $A=LDL^*$ for Hermitian matrices that need not be positive definite is in \texttt{TauCeti/LinearAlgebra/Matrix/LDU.lean},
+for matrices that are divided into blocks. No declaration was found for partial pivoting, the numbers of operations, band matrices, or the bounds for rounding errors in
 elimination.

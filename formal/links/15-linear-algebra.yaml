@@ -6217,10 +6217,12 @@ def:lu-factorisation:
 thm:existence-and-uniqueness-of-the-lu-factorisation:
   - decl: [Matrix.existsUnique_isLU_iff, Matrix.IsLU.det_leadingBlock]
     source: tauceti
-    match: same
+    match: general
     note: >-
       The first declaration is (2): over a field there is exactly one LU factorisation if and only if the leading principal
-      minors of the orders 0, …, n - 1 are not 0. The second is (1), over a commutative ring. Item (3) follows from the two.
+      minors of the orders 0, …, n - 1 are not 0. The second is (1), over a commutative ring. Item (3) follows: if A = L U is
+      invertible, (1) for k = n says that no u_ii is 0, and so no minor is 0. The formula for u_kk is the quotient of (1) for
+      k and k - 1.
     checked: 2027-01-02
   - decl: [Matrix.exists_isLU_of_isUnit_det_leadingBlock, Matrix.IsLU.exists_ne_of_det_leadingBlock_eq_zero]
     source: tauceti
@@ -6239,7 +6241,22 @@ thm:lu-factorisation-with-pivoting:
       for every matrix and bounds for the entries of L are not stated.
     checked: 2027-01-02
 
+thm:elimination-for-diagonally-dominant-matrices:
+  - decl: [det_ne_zero_of_sum_col_lt_diag, det_ne_zero_of_sum_row_lt_diag]
+    match: partial
+    note: >-
+      A matrix over a normed field that is strictly diagonally dominant by columns, or by rows, has a determinant different
+      from 0. For the matrices A_k, which have the same property, this is the first claim of (1) and of (3). The matrices of
+      the elimination and the bounds are not treated there.
+    checked: 2027-01-02
+
 thm:cholesky-factorisation:
+  - decl: Matrix.PosDef.mul_conjTranspose_self
+    match: partial
+    note: >-
+      L L* is positive definite if x L = 0 only for the row x = 0. This is one direction of the equivalence, for real and
+      complex matrices.
+    checked: 2027-01-02
   - decl: [TauCeti.choleskyEquiv, TauCeti.cholesky_mul_transpose, TauCeti.choleskyReconstruction_coe,
       TauCeti.eq_cholesky_of_mul_transpose_self_eq]
     source: tauceti
@@ -6266,6 +6283,17 @@ prop:ldl-factorisation:
       diagonal matrix D. This page needs only that the leading principal minors are not 0. The uniqueness, the formula for
       the entries of D, and the signs of the eigenvalues are not part of the declarations.
     checked: 2027-01-02
+  - decl: [Matrix.IsHermitian.exists_blockLDU, Matrix.eq_of_blockLDU_eq, Matrix.det_toSquareBlockProp_blockLDU,
+      Matrix.IsHermitian.signature_eq_of_congr_diagonal]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are for matrices over a commutative ring (for the first one with an involution) that are
+      divided into blocks. For blocks of size 1 they are the existence, with L = U*, the uniqueness, and the equation
+      d_1 ⋯ d_k = det A_k, which gives the formula for d_k. By the last one, for P = L⁻¹, the number of positive eigenvalues
+      minus the number of negative ones is the same number for the d_k. As no eigenvalue and no d_k is 0, both numbers agree.
+      The proposition is a consequence of the four statements, but it is not stated there.
+    checked: 2027-01-02
   - decl: [LDL.lower_apply_diag, LDL.diagEntries_pos]
     source: tauceti
     match: partial
@@ -6276,51 +6304,83 @@ prop:ldl-factorisation:
 
 # 41-m-matrices
 thm:characterisations-of-m-matrices:
-  - decl: Matrix.spectralRadius_map_lt_one_iff_isUnit_one_sub_and_inv_nonneg
+  - decl: [Matrix.spectralRadius_map_lt_one_iff_isUnit_one_sub_and_inv_nonneg, Matrix.spectralRadius_inv_mul_lt_one_iff]
     source: tauceti
     match: partial
     note: >-
-      The equivalence of (a) and (b) for s = 1: for a real matrix B ≥ 0 the spectral radius of B is less than 1 if and only
-      if 1 - B is invertible with a nonnegative inverse. The other conditions are not part of the declaration.
+      The equivalence of (a) and (b). The first declaration is the case s = 1: for a real matrix B ≥ 0 the spectral radius of B
+      is less than 1 if and only if 1 - B is invertible with a nonnegative inverse. The second is a criterion for regular
+      splittings. For M = s 1 and N = B it is the case of an arbitrary s > 0. The other conditions are not part of the
+      declarations.
     checked: 2027-01-02
   - decl: Matrix.IsLowerTriangular.inv_apply_nonneg
     source: tauceti
     match: related
     note: >-
-      The inverse of a lower triangular matrix over an ordered field is nonnegative if the diagonal entries are nonnegative
-      and the other entries are nonpositive.
+      The inverse of a lower triangular matrix over a linearly ordered commutative ring is nonnegative if the diagonal entries
+      are nonnegative and the other entries are nonpositive. If the matrix is not invertible, its inverse is 0 there.
     checked: 2027-01-02
 
 prop:diagonal-of-an-m-matrix:
-  - decl: [Matrix.diag_pos_of_inv_nonneg, Matrix.spectralRadius_map_jacobiMatrix_lt_one_of_inv_nonneg]
+  - decl: [Matrix.diag_pos_of_inv_nonneg, Matrix.spectralRadius_inv_mul_lt_one_iff,
+      Matrix.spectralRadius_map_jacobiMatrix_lt_one_of_inv_nonneg]
     source: tauceti
     match: partial
     note: >-
       The first declaration is the claim of (1) that the diagonal entries are positive, over an ordered commutative ring. The
-      second is one direction of (2): for an M-matrix the spectral radius of 1 - D⁻¹ A is less than 1. The bound for the
-      diagonal of A⁻¹ and the converse of (2) are not stated there.
+      second is a criterion for regular splittings A = M - N. For M = D and N = D - A it is (2). The third is one
+      direction of (2), for the matrix 1 - D⁻¹ A. The bound for the diagonal of A⁻¹ is not stated.
+    checked: 2027-01-02
+
+cor:diagonally-dominant-m-matrices:
+  - decl: Matrix.det_ne_zero_of_isIrreduciblyDiagDominant
+    source: tauceti
+    match: related
+    note: >-
+      An irreducible matrix over a normed field that is diagonally dominant by rows, with a strict inequality in at least one
+      row, is invertible. For the matrices in (2) this is a part of the claim. The sign of the inverse is not stated.
+    checked: 2027-01-02
+
+prop:symmetric-m-matrices:
+  - decl: [Matrix.exists_nonneg_mulVec_nonpos_of_not_posDef, Matrix.posPart_dotProduct_mulVec_negPart_nonpos]
+    source: tauceti
+    match: partial
+    note: >-
+      If a symmetric Z-matrix A is not positive definite, there is a column x ≥ 0 with x ≠ 0 and A x ≤ 0. Then A is not
+      monotone, because A(−x) ≥ 0. This is one direction of (1). The second declaration says that (x⁺)ᵀ A x⁻ ≤ 0 for every
+      Z-matrix A and every column x with positive part x⁺ and negative part x⁻. Used for −x, it is the main step of a proof
+      of (2). The statement (2) is not there.
     checked: 2027-01-02
 
 def:splitting-of-a-matrix:
   - decl: [Matrix.stationaryIterate, Matrix.jacobiMatrix, Matrix.jacobiIterate, Matrix.sorMatrix, Matrix.sorIterate]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
       The iteration x ↦ G x + c, and the matrices and iterations of the Jacobi method and of the successive over-relaxation,
-      which for ω = 1 is the Gauss–Seidel method. The matrix of the over-relaxation is (D + ω L)⁻¹((1 - ω) D - ω U), which
-      is the iteration matrix of this page. Splittings themselves are hypotheses of the theorems and not a definition.
+      which for ω = 1 is the Gauss–Seidel method, over a commutative ring. The matrix of the over-relaxation is
+      (D + ω L)⁻¹((1 - ω) D - ω U). If no diagonal entry is 0 and ω ≠ 0, this is the iteration matrix of this page. The inverse
+      of a singular matrix is 0 there. Splittings, and regular and weakly regular ones, are not defined. They are hypotheses
+      of the theorems.
     checked: 2027-01-02
 
 thm:convergence-of-splittings:
-  - decl: [Matrix.forall_exists_tendsto_stationaryIterate_iff, Matrix.tendsto_stationaryIterate,
-      Matrix.isFixedPt_mulVec_add_nonsing_inv_mulVec_iff, Matrix.stationaryIterate_sub_of_isFixedPt]
+  - decl: ContractingWith.apriori_dist_iterate_fixedPoint_le
+    match: partial
+    note: >-
+      If f is a contraction with the constant q < 1 of a complete metric space and x its fixed point, the distance of fᵏ(x₀)
+      from x is at most qᵏ/(1 - q) times the distance of x₀ from f(x₀). For f(y) = G y + M⁻¹ b this is (3).
+    checked: 2027-01-02
+  - decl: [Matrix.forall_exists_tendsto_stationaryIterate_iff, Matrix.isTopologicallyNilpotent_iff_spectralRadius_lt_one,
+      Matrix.tendsto_stationaryIterate, Matrix.isFixedPt_mulVec_add_nonsing_inv_mulVec_iff,
+      Matrix.stationaryIterate_sub_of_isFixedPt]
     source: tauceti
     match: partial
     note: >-
-      The iteration x ↦ G x + c converges for every c and every start if and only if the powers of G tend to 0, which is
-      equivalent to r(G) < 1 for complex matrices. The limit is (1 - G)⁻¹ c, and for a splitting the fixed points are the
-      solutions of A x = b. The last declaration is the formula for the error in (2). The rate of convergence in (2) and the
-      bound (3) are not stated.
+      The iteration x ↦ G x + c converges for every c and every start if and only if the powers of G tend to 0. By the second
+      declaration this is equivalent to r(G) < 1 for complex matrices. The limit is (1 - G)⁻¹ c, and for a splitting the
+      fixed points are the solutions of A x = b. Together this is (1). The last declaration is the formula for the error in
+      (2). The rate of convergence in (2) is not stated.
     checked: 2027-01-02
 
 thm:regular-splittings:
@@ -6377,19 +6437,32 @@ thm:iterations-for-positive-definite-matrices:
       proof of (1) this gives one direction of (1). The second declaration is this formula for the successive
       over-relaxation.
     checked: 2027-01-02
-  - decl: Matrix.norm_one_sub_lt_one_of_isTopologicallyNilpotent_sorMatrix
+  - decl: [Matrix.det_sorMatrix, Matrix.norm_one_sub_lt_one_of_isTopologicallyNilpotent_sorMatrix]
     source: tauceti
     match: partial
     note: >-
-      If all diagonal entries of a matrix over a normed field are different from 0 and the powers of the iteration matrix
-      tend to 0, then |1 - ω| < 1. This is the consequence in (4).
+      The determinant of the iteration matrix is (1 - ω)ⁿ if all diagonal entries are invertible. This gives the bound in (4),
+      which is not stated. If the powers of the iteration matrix tend to 0, then |1 - ω| < 1, for a matrix of size at least 1
+      over a normed field without zeros on the diagonal. This is the consequence in (4).
+    checked: 2027-01-02
+
+ex:m-matrices-from-difference-equations:
+  - decl: [Matrix.IsConsistentlyOrdered.mem_spectrum_sorMatrix_iff,
+      Matrix.isConsistentlyOrdered_of_isUpperHessenberg_of_isUpperHessenberg_transpose]
+    source: tauceti
+    match: partial
+    note: >-
+      For a tridiagonal complex matrix without zeros on the diagonal, λ is an eigenvalue of the iteration matrix of the
+      successive over-relaxation if and only if (λ + ω - 1)² = λ ω² μ² for an eigenvalue μ of the iteration matrix of the
+      Jacobi method. For ω = 1 this is the relation λ = μ² for λ ≠ 0 in (1). The eigenvalues of L_n, the bounds, and the
+      items (2) and (3) are not treated.
     checked: 2027-01-02
 
 # 40-qr-factorisation
 def:qr-factorisation:
   - decl: Matrix.IsReducedQR
     source: tauceti
-    match: definition
+    match: partial
     note: >-
       The reduced QR factorisation of a real or complex matrix with any finite set of rows and n columns. The factorisation with
       a square unitary matrix is not a definition there, but the conclusion of Matrix.exists_unitary_mul_upperTrapezoidal.
@@ -6411,12 +6484,12 @@ thm:existence-and-uniqueness-of-the-qr-factorisation:
       second declaration is the uniqueness without the hypothesis on the rank. The description of the other factorisations
       is not stated.
     checked: 2027-01-02
-  - decl: [Matrix.IsReducedQR.det_ne_zero, Matrix.IsReducedQR.range_toEuclideanLin_eq]
+  - decl: [Matrix.IsReducedQR.conjTranspose_mul_self, Matrix.IsReducedQR.det_ne_zero, Matrix.IsReducedQR.range_toEuclideanLin_eq]
     source: tauceti
     match: partial
     note: >-
-      A part of (2): for rank n the matrix R is invertible, and the columns of Q and of A span the same subspace. The
-      statement for the first k columns is not there.
+      A part of (2): R* R = A* A, so that A and R have the same rank. For rank n the matrix R is invertible, and the columns
+      of Q and of A span the same subspace. The statement for the first k columns is not there.
     checked: 2027-01-02
 
 prop:qr-factorisation-gram-schmidt-and-cholesky:
@@ -6440,6 +6513,21 @@ prop:qr-factorisation-gram-schmidt-and-cholesky:
       normalised, and the determinant for the orthonormal basis of the process is the product of these norms. This is the formula for r_jj in (1),
       and (3) up to the change of the orthonormal basis.
     checked: 2027-01-02
+  - decl: Matrix.IsReducedQR.conjTranspose_mul_self
+    source: tauceti
+    match: partial
+    note: >-
+      R* R = A* A for every reduced QR factorisation of a real or complex matrix. If the diagonal entries of R are positive,
+      this is (2), with L = R*.
+    checked: 2027-01-02
+  - decl: [InnerProductSpace.sub_gramSchmidt_mem_span_Iio, InnerProductSpace.gramSchmidt_mem_orthogonal_span_Iio,
+      TauCeti.norm_gramSchmidt_le_norm]
+    source: tauceti
+    match: partial
+    note: >-
+      The vector of the Gram–Schmidt process that belongs to a_j, before it is normalised, is the component of a_j orthogonal
+      to the span of the earlier vectors, and its norm is at most ‖a_j‖. So this norm is the distance in (1).
+    checked: 2027-01-02
 
 def:householder-reflection:
   - decl: [Matrix.unitaryGroupOf.reflection, Matrix.unitaryGroupOf.val_reflection]
@@ -6451,13 +6539,23 @@ def:householder-reflection:
     checked: 2027-01-02
 
 prop:properties-of-householder-reflections:
+  - decl: [Submodule.det_reflection, Submodule.reflection_eq_self_iff, Submodule.reflection_orthogonalComplement_singleton_eq_neg,
+      Submodule.reflection_sub]
+    match: partial
+    note: >-
+      For the reflection in the hyperplane orthogonal to v in an inner product space over ℝ or ℂ, which is H_v: its determinant
+      is −1, because the orthogonal complement of the hyperplane has dimension 1, it fixes exactly the vectors of the
+      hyperplane, and it maps v to −v. By the last declaration, for v and w of equal norm in a real space, the reflection for
+      v − w maps v to w. This is one direction of (2) for real vectors.
+    checked: 2027-01-02
   - decl: [Matrix.unitaryGroupOf.reflection_mul_reflection, Matrix.unitaryGroupOf.conjTranspose_val_reflection_one,
       Matrix.unitaryGroupOf.reflection_mulVec_self, Matrix.unitaryGroupOf.reflection_mulVec_of_dotProduct_eq_zero]
     source: tauceti
     match: partial
     note: >-
-      Item (1) without the determinant: the matrix is its own inverse, Hermitian, and unitary by its type, it maps v to -v, and it
-      fixes the vectors orthogonal to v. That it fixes no other vectors is not stated.
+      A part of (1): the matrix is its own inverse, Hermitian, and unitary by its type, it maps v to -v, and it
+      fixes the vectors orthogonal to v. The determinant, and that no other
+      vectors are fixed, are not part of these declarations.
     checked: 2027-01-02
   - decl: Matrix.unitaryGroupOf.reflection_add_smul_single_mulVec
     source: tauceti
@@ -6466,11 +6564,23 @@ prop:properties-of-householder-reflections:
       The first formula in (3), for an arbitrary coordinate in place of the first one and for every vector x: the reflection in
       x + ω ‖x‖ e maps x to -ω ‖x‖ e.
     checked: 2027-01-02
-  - decl: [Submodule.reflection_sub, Submodule.reflection_orthogonalComplement_singleton_eq_neg]
+  - decl: Matrix.unitaryGroupOf.reflection_mulVec_eq_sub
+    source: tauceti
     match: partial
     note: >-
-      For vectors v and w of equal norm in a real inner product space, the reflection in the hyperplane orthogonal to v - w maps
-      v to w. This is one direction of (2) for real vectors. The second declaration is H_v v = -v, over ℝ or ℂ.
+      If v* v = 2 v* x is not 0, then H_v x = x − v. For v = x − y with ‖x‖ = ‖y‖ and a real number y* x the condition holds,
+      and H_v x = y. This is one direction of (2), also for complex vectors. The other direction and the uniqueness of v are
+      not stated.
+    checked: 2027-01-02
+
+thm:qr-factorisation-by-reflections:
+  - decl: Matrix.unitaryGroupOf.exists_reflection_mulVec_eq_single
+    source: tauceti
+    match: related
+    note: >-
+      For every real or complex vector x and every coordinate there is a Householder reflection, or the unit matrix, that maps x
+      to a multiple of the coordinate vector. This is one step of the computation. The factorisation by successive
+      reflections is not stated.
     checked: 2027-01-02
 
 thm:unitary-matrices-as-products-of-reflections:
@@ -6488,6 +6598,16 @@ thm:least-squares-by-qr-factorisation:
     note: >-
       Item (1) without the value of the minimum: for a reduced QR factorisation with an invertible matrix R the only minimal
       vector is R⁻¹ Q* b. In the second declaration R need not be triangular.
+    checked: 2027-01-02
+
+thm:backward-error-of-qr-by-reflections:
+  - decl: TauCeti.exists_eq_conj_of_two_sided_steps
+    source: tauceti
+    match: related
+    note: >-
+      If B_(k+1) = P_k (B_k + E_k) P_k* with unitary matrices P_k and ‖E_k‖ ≤ ζ ‖B_k‖ for N steps, then B_N = P (B_0 + E) P* with
+      the product P of the P_k and ‖E‖ ≤ ((1 + ζ)^N − 1) ‖B_0‖, in the Frobenius norm. In the proof of (1) the matrices are
+      multiplied only on the left, and the bound is for each column.
     checked: 2027-01-02
 
 thm:sensitivity-of-the-qr-factorisation:

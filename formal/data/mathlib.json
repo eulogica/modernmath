@@ -87419,6 +87419,14 @@
    "start": 201,
    "kind": "theorem"
   },
+  "Matrix.PosDef.mul_conjTranspose_self": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 556,
+   "end": 560,
+   "start": 556,
+   "kind": "theorem"
+  },
   "Matrix.PosDef.smul": {
    "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
@@ -88650,6 +88658,14 @@
    "line": 143,
    "end": 144,
    "start": 141,
+   "kind": "theorem"
+  },
+  "Matrix.frobenius_norm_map_eq": {
+   "file": "Mathlib/Analysis/Matrix/Normed.lean",
+   "module": "Mathlib.Analysis.Matrix.Normed",
+   "line": 631,
+   "end": 633,
+   "start": 630,
    "kind": "theorem"
   },
   "Matrix.fromBlocks_eq_of_invertible₁₁": {
@@ -142241,6 +142257,14 @@
    "end": 354,
    "start": 350,
    "kind": "instance"
+  },
+  "Submodule.det_reflection": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional",
+   "line": 59,
+   "end": 72,
+   "start": 58,
+   "kind": "theorem"
   },
   "Submodule.disjoint_ker_of_finrank_le": {
    "file": "Mathlib/LinearAlgebra/Dimension/RankNullity.lean",

@@ -58,6 +58,12 @@ lem:descartes-rule-of-signs:
 
 # 03-condition-number
 prop:comparison-of-matrix-norms:
+  - decl: Matrix.frobenius_norm_map_eq
+    match: partial
+    note: >-
+      The Frobenius norm does not change if a map that preserves the norm is applied to the entries. For the absolute value
+      this is ‖ |A| ‖_F = ‖A‖_F in (4).
+    checked: 2027-01-02
   - decl: [Matrix.l2_opNorm_le_sqrt_mul_of_row_col_sum_le, Matrix.l2_opNorm_le_of_norm_apply_le]
     source: tauceti
     match: partial
@@ -73,6 +79,13 @@ prop:comparison-of-matrix-norms:
     note: >-
       For a linear map A from E to F between finite-dimensional inner product spaces, ‖A‖ ≤ ‖A‖_F ≤ √(dim E) ‖A‖. In (2)
       the rank stands in the place of the dimension of E, which is the number of columns.
+    checked: 2027-01-02
+  - decl: Matrix.linfty_opNorm_map_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The same for the operator norm of the maximum norms. For the absolute value this is ‖ |A| ‖_∞ = ‖A‖_∞ in (4), and for
+      the transpose it is the claim on ‖·‖₁.
     checked: 2027-01-02
 
 def:condition-number:
@@ -91,6 +104,16 @@ prop:properties-of-the-condition-number:
     note: >-
       An invertible element of a normed ring with ‖1‖ = 1 has condition number at least 1. This is the first claim of (1).
       The other claims are not part of the declaration.
+    checked: 2027-01-02
+  - decl: [LinearMap.minimalStretch_def, LinearMap.isLeast_minimalStretch, LinearMap.minimalStretch_mul_norm_symm,
+      LinearMap.minimalStretch_eq_norm_iff, Matrix.l2_opNorm_eq_singularValues_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      For the Euclidean norm, as for all maps between finite-dimensional inner product spaces: the least singular value s_n(A)
+      is the minimum of ‖A x‖ for ‖x‖ = 1, and s_n(A) ‖A⁻¹‖ = 1 if A is invertible. The norm of A is s_1(A). So
+      κ₂(A) = s_1(A)/s_n(A) is the quotient in (2). Further s_n(A) = ‖A‖ only if A is 0 or a multiple of an isometry, which
+      is the case κ₂(A) = 1 in (3). Other norms, the other claims of (3), and (4) are not treated.
     checked: 2027-01-02
 
 thm:distance-to-the-singular-matrices:
@@ -113,6 +136,13 @@ thm:perturbation-of-linear-systems:
       and a solution y of the perturbed system. That A + E is invertible and the sharpness in (3) are not part of these
       declarations.
     checked: 2027-01-02
+  - decl: NormedRing.isUnit_add_of_norm_inv_mul_lt_one
+    source: tauceti
+    match: partial
+    note: >-
+      If A is a unit of a normed ring in which geometric series converge, and ‖A⁻¹E‖ < 1, then A + E is a unit. For the
+      matrices with an operator norm this is the invertibility of A + E.
+    checked: 2027-01-02
 
 thm:perturbation-of-the-inverse-matrix:
   - decl: NormedRing.inverse_add_norm_diff_second_order
@@ -120,6 +150,14 @@ thm:perturbation-of-the-inverse-matrix:
     note: >-
       In a complete normed ring, (x + t)⁻¹ - x⁻¹ + x⁻¹ t x⁻¹ is O(‖t‖²) for an invertible element x and t → 0. The proof of
       (2) uses this expansion. The estimate in (1) and the limit in (2) are not stated there.
+    checked: 2027-01-02
+  - decl: [NormedRing.isUnit_add_of_norm_inv_mul_lt_one, NormedRing.norm_inverse_add_mul_sub_one_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For a unit A of a normed ring in which geometric series converge, and ‖A⁻¹E‖ < 1: A + E is a unit, and
+      ‖(A + E)⁻¹A − 1‖ ≤ ‖A⁻¹E‖ / (1 − ‖A⁻¹E‖). Multiplication by A⁻¹ gives the first estimate in (1). The limit in (2) is
+      not stated.
     checked: 2027-01-02
 
 thm:error-and-residual:
@@ -134,10 +172,10 @@ thm:error-and-residual:
 def:skeel-condition-number:
   - decl: [Matrix.skeelCond, Matrix.skeelCondMat]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
       cond(A, x) and cond(A) for a real square matrix A, with the maximum norm of vectors and its operator norm. They are 0
-      if A is not invertible, and cond(A, 0) = 0. This page also allows complex matrices.
+      if A is not invertible, and cond(A, 0) = 0. Complex matrices, which this page also allows, are not treated.
     checked: 2027-01-02
 
 thm:componentwise-perturbation:
@@ -155,10 +193,11 @@ thm:componentwise-perturbation:
 def:standard-model-of-rounded-arithmetic:
   - decl: [TauCeti.HasRelativeError, TauCeti.roundingGamma]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
       HasRelativeError u x y says that y = x (1 + δ) for a number δ with |δ| ≤ u. This is the condition that the model
-      imposes on the result of each operation. roundingGamma u n is the number γ_n = n u / (1 - n u).
+      imposes on the result of each operation. roundingGamma u n is the number γ_n = n u / (1 - n u). A computation that is
+      carried out in the model is not defined there. For trees of additions this is FreeAddMagma.HasStableEvaluation.
     checked: 2027-01-02
 
 lem:products-of-rounding-factors:
@@ -195,6 +234,7 @@ thm:convergence-of-the-power-method:
       with |μ| < r |λ| for all other eigenvalues μ, the vectors λ⁻ᵏ Tᵏ v converge to the component u of v in the eigenspace
       with an error of at most C rᵏ, and u ≠ 0 exactly if v is not in the sum of the other generalised eigenspaces. The
       theorem of this page has the factor k^(m−1) (ρ/|λ|)ᵏ and the bound for the numbers μ_k in addition.
+      The vectors are not normalised there, and the decomposition in (1) is not stated.
     checked: 2027-01-02
 
 thm:power-method-for-normal-matrices:
@@ -218,6 +258,15 @@ thm:inverse-iteration:
       factor of (2) is |λ − σ| / d, where d is the distance of σ from the other eigenvalues, and d ≥ δ − |λ − σ|. The items
       (1) and (3) are not part of the declaration.
     checked: 2027-01-02
+  - decl: [LinearMap.norm_starProjection_mul_norm_pow_apply_sub_le, Module.End.exists_norm_inv_pow_smul_pow_apply_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Inverse iteration is the power method for (A − μ)⁻¹, and these are theorems on the power method. For this map the first
+      declaration, with ρ = |λ − μ|/d, is (2), multiplied by the denominators of the tangents. The second gives the
+      convergence in (1) without the normalisation and with an error of at most C rᵏ for every r > |λ − μ|/d. The bound for
+      the Rayleigh quotients and (3) are not stated.
+    checked: 2027-01-02
 
 thm:rayleigh-quotient-iteration:
   - decl: [ContinuousLinearMap.sq_norm_mul_norm_rayleigh_sub_le, LinearMap.sub_mul_norm_starProjection_mul_norm_sub_le_of_sub_smul_eq]
@@ -236,8 +285,10 @@ thm:subspace-iteration:
     note: >-
       The first declaration is item (1) with a bound C rᵏ: α > 0 separates the absolute values of the eigenvalues, the
       dominant subspace belongs to those with |μ| ≥ α, and |μ| < r α is supposed for the others. So r > |λₚ₊₁/λₚ| is
-      possible in the place of the power of k. The second bounds the distance by a constant times the product of the norms of
-      the powers of the two restrictions, as in the proof. The items (2), (3), and (4) are not part of these declarations.
+      possible in the place of the power of k.
+      The second bounds the distance by a constant times the product of the norms of the powers of the restriction to the
+      other invariant subspace and of the inverse of the restriction to the dominant one, as in the proof. That all S_k have
+      the dimension p, and the items (2), (3), and (4), are not part of these declarations.
     checked: 2027-01-02
   - decl: Submodule.projectionGap_eq_directedProjectionGap_of_finrank_eq
     source: tauceti
@@ -283,8 +334,23 @@ prop:deflation:
       in (1) and (2). The second declaration is the formula det(A + u vᵀ) = det A · (1 + vᵀ A⁻¹ u) for an invertible matrix A,
       from which (1) also follows.
     checked: 2027-01-02
+  - decl: Matrix.charpoly_add_vecMulVec_of_mulVec_eq_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The formula in (1), over a commutative ring: if A u = λ u, then (t − λ) χ(t) for the matrix A + u yᵀ is
+      (t − λ − yᵀu) times the characteristic polynomial of A. Here y = c w̄, and yᵀu = c. That normal matrices remain normal,
+      and the items (2), (3), and (4), are not part of the declaration.
+    checked: 2027-01-02
 
 ex:ranking-of-pages:
+  - decl: Matrix.charpoly_add_vecMulVec_of_mulVec_eq_smul
+    source: tauceti
+    match: partial
+    note: >-
+      For the matrix α S, its eigenvector e with the eigenvalue α, and the row (1 − α) w, the declaration gives
+      (t − α) χ_G(t) = (t − 1) χ(t), where χ is the characteristic polynomial of α S. This is (3).
+    checked: 2027-01-02
   - decl: Matrix.hasSum_pow_smul_of_mem_rowStochastic
     source: tauceti
     match: related

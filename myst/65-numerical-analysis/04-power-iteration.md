@@ -22,9 +22,8 @@ $$
 After four steps one has a matrix with the diagonal entries $2.99970$ and $1.00030$ and the other entries $0.02469$, all rounded. The
 eigenvalues $3$ and $1$ appear on the diagonal.
 
-Every monic polynomial is the characteristic polynomial of a matrix. So for five or more rows there is no general formula for the eigenvalues that
-uses only the four arithmetic operations and roots, and all methods are iterations. The questions are when they converge, how fast, and how many operations one
-step needs.
+Every monic polynomial is the characteristic polynomial of a matrix. So the computation of eigenvalues contains the solution of polynomial equations, and the
+methods used are iterations. The questions are when they converge, how fast, and how many operations one step needs.
 
 This page contains the following statements.
 
@@ -223,8 +222,8 @@ where the last inequality is claimed if $x_{k+1}$ is defined. If $\mu_k$ is an e
 :::
 
 :::{prf:proof}
-We use induction and assume that $2D\tan^2\theta_k<\delta$. Let $M=\ker(A-\lambda)$, and let $N$ be its orthogonal complement. As in the proof of {prf:ref}`thm-power-method-for-normal-matrices`, $N$ has an orthonormal basis of eigenvectors for
-the other eigenvalues. Let $x_k=u+v$ with $u\in M$ and $v\in N$. Then $\mu_k-\lambda=v^*(A-\lambda)v$, and so $|\mu_k-\lambda|\leq D\|v\|^2=D\sin^2\theta_k\leq D\tan^2\theta_k<\frac12\delta$. Every eigenvalue $\lambda'\neq\lambda$ satisfies
+We use induction and assume that $2D\tan^2\theta_k<\delta$. Let $M=\ker(A-\lambda)$, and let $N$ be its orthogonal complement. By {prf:ref}`thm-schur-triangular-form`(2) $\mathbb{C}^n$ has an orthonormal basis of eigenvectors of $A$, and so $N$ has an orthonormal basis of eigenvectors for
+the other eigenvalues. Let $x_k=u+v$ with $u\in M$ and $v\in N$. Then $(A-\lambda)x_k=(A-\lambda)v\in N$. Hence $\mu_k-\lambda=v^*(A-\lambda)v$, and so $|\mu_k-\lambda|\leq D\|v\|^2=D\sin^2\theta_k\leq D\tan^2\theta_k<\frac12\delta$. Every eigenvalue $\lambda'\neq\lambda$ satisfies
 
 $$
 |\lambda'-\mu_k|\geq\delta-|\lambda-\mu_k|>\tfrac12\delta .
@@ -373,7 +372,8 @@ says that the last row of $A_k$ converges with the order $3$ to a multiple of $e
 
 Let $A_k=(a_{ij}^{(k)})$ be the matrices of a QR algorithm for $A$ without shifts.
 
-1. Let $1\leq p<n$ and $|\lambda_p|>|\lambda_{p+1}|$, and suppose that the span of $e_1,\dots,e_p$ and the subspace $N_p$ have the intersection $0$. Let $a$ and $b$ be as in {prf:ref}`thm-subspace-iteration`. Then there is a number $C$ with
+1. Let $1\leq p<n$ and $|\lambda_p|>|\lambda_{p+1}|$. Let $N_p$ be the sum of the generalised eigenspaces of $A$ for the eigenvalues $\lambda$ with $|\lambda|<|\lambda_p|$, and suppose that the span of $e_1,\dots,e_p$ and $N_p$ have the intersection $0$. Let $a$ and $b$ be the greatest
+   indices of eigenvalues of $A$ with the absolute values $|\lambda_{p+1}|$ and $|\lambda_p|$. Then there is a number $C$ with
 
    $$
    |a_{ij}^{(k)}|\leq C\,k^{a+b-2}\left|\frac{\lambda_{p+1}}{\lambda_p}\right|^k\qquad(1\leq j\leq p<i\leq n,\ k\geq a).
@@ -408,7 +408,7 @@ $a_{11}^{(k)}+\dots+a_{pp}^{(k)}$ converges to $\lambda_1+\dots+\lambda_p$ for $
 $x,Ax,\dots,A^{n-j}x$ are linearly independent. If $x$ were in $N_p$, these $n-j+1>n-p$ vectors would be in $N_p$. This is impossible. Hence the condition in (1) is true. In (2) it is true for all $p<n$, and by the proof of (2) $\det W_p\neq0$ for $p<n$. Also $\det W\neq0$, and $W$ has an LU factorisation.
 :::
 
-The condition on $X^{-1}$ cannot be omitted in (2). For $A=\operatorname{diag}(1,2)$ all matrices $A_k$ are equal to $A$ if the factors $R_k$ have a positive diagonal, and the eigenvalues are in the wrong order. If two eigenvalues have the same absolute value, blocks with two or more rows remain. An example is
+The condition on $X^{-1}$ cannot be omitted in (2). For $A=\operatorname{diag}(1,2)$ all matrices $A_k$ are equal to $A$ if the factors $R_k$ have a positive diagonal, and the eigenvalues are in the wrong order. If two eigenvalues have the same absolute value, blocks with two or more rows can remain. An example is
 
 $$
 A=\begin{pmatrix}0&1\\1&0\end{pmatrix}
@@ -426,8 +426,8 @@ if the factors $R_k$ have a positive diagonal.
 (sec-hessenberg-form)=
 ## Hessenberg form and deflation
 
-One step of the QR algorithm for a matrix without zeros needs a number of operations of the order of $n^3$. Therefore $A$ is first transformed into an upper Hessenberg matrix ({prf:ref}`def-hessenberg-matrix`), and the steps of the algorithm keep this form. Finitely many reflections are sufficient
-for this transformation.
+One step of the QR algorithm for a matrix without zeros needs a number of operations of the order of $n^3$. Therefore $A$ is first transformed into an upper Hessenberg matrix ({prf:ref}`def-hessenberg-matrix`), and the steps of the algorithm keep this form. Finitely many steps of elimination
+are sufficient for this, over every field ({prf:ref}`thm-hessenberg-form-and-characteristic-polynomial`(3)). With reflections the transformation is unitary.
 
 :::{prf:proposition} Reduction to Hessenberg form by reflections
 :label: prop-reduction-to-hessenberg-form
@@ -471,7 +471,7 @@ If $w_i$ is in the span of $e_1,\dots,e_i$ for $i\leq j$, then $Gw_j$ is in the 
 $D=W^*$. Then $V=QD$ and $G=V^*AV=D^*HD$.
 :::
 
-Hence a step of the QR algorithm for a Hessenberg matrix can be computed in another way. If a unitary matrix $V$ has the same first column as the matrix $Q_k$ of the step and $V^*A_kV$ is a Hessenberg matrix, then it is $A_{k+1}$ up to a diagonal unitary matrix, if the entries of $A_{k+1}$ below the diagonal are not
+Hence a step of the QR algorithm for a Hessenberg matrix can be computed in another way. If a unitary matrix $V$ has the same first column as the matrix $Q_k$ of the step and $V^*A_kV$ is a Hessenberg matrix, then it is $A_{k+1}$ up to a diagonal unitary matrix, if the entries of $A_{k+1}$ directly below the diagonal are not
 $0$. In this way two steps with conjugate shifts can be done for a real matrix without complex numbers.
 
 :::{prf:proposition} QR steps for Hessenberg matrices
@@ -568,7 +568,7 @@ and $\pi\approx(0.3878,0.2148,0.3974)$. The page $3$ with two incoming links is 
 % history
 
 Iteration with powers of a matrix is a classical method for the greatest eigenvalue. Inverse
-iteration is attributed to Wielandt, in a report of 1944 (p. 628 of {cite}`Atkinson1989`), and so
+iteration is attributed to Wielandt, in 1944 (p. 628 of {cite}`Atkinson1989`), and so
 is the rule for the eigenvalues in {prf:ref}`prop-deflation`(1) (Theorem 4.2, p. 91 of
 {cite}`Saad2011`). Rutishauser published in 1958 an algorithm that exchanges the factors of LU
 factorisations (p. 628 of {cite}`Atkinson1989`). The QR algorithm was found around 1960 by Francis
@@ -576,13 +576,15 @@ and by Kublanovskaya (p. 269 of {cite}`Hager1988`; p. 2 of
 {cite}`BanksGarzaVargasSrivastava2025`). Later it was in a list of the ten most important
 algorithms of the twentieth century (p. 2 of {cite}`BanksGarzaVargasSrivastava2025`).
 
-For the convergence without shifts Atkinson refers to Wilkinson's book of 1965 and to a paper of
-Parlett of 1968 (p. 625 of {cite}`Atkinson1989`). For real symmetric tridiagonal matrices
+The textbooks {cite}`Atkinson1989` (Theorem 9.6, p. 625) and {cite}`QuarteroniSaccoSaleri2000`
+(Property 5.9, p. 202) state the convergence without shifts for real matrices, without proof.
+Atkinson refers to Wilkinson's book of 1965 and to a paper of Parlett of 1968. For real symmetric tridiagonal matrices
 Wilkinson proved in 1968 that the algorithm converges from every start if the shift is the
 eigenvalue of the last block with two rows that is closer to the last diagonal entry (p. 3 of
 {cite}`BanksGarzaVargasSrivastava2025`; Theorem 5.8, p. 214 of {cite}`Demmel1997`). For matrices
-that are not normal a strategy for the shifts with a proof of fast convergence was found only
-recently {cite:p}`BanksGarzaVargasSrivastava2025`. The same paper describes the history of the
+that are not Hermitian, strategies for the shifts with a proof of fast convergence were found only
+recently, for diagonalisable matrices with a bound for the condition number of a basis of
+eigenvectors {cite:p}`BanksGarzaVargasSrivastava2025`. The same paper describes the history of the
 Rayleigh quotient iteration, which Ostrowski studied in the 1950s. Parlett showed in 1974 that it
 converges in almost all cases if the matrix is normal (p. 10 of
 {cite}`BanksGarzaVargasSrivastava2025`).
@@ -610,6 +612,8 @@ step of inverse iteration, and `SubspaceIteration.lean`. The error of the Raylei
 the file `RayleighQuotient.lean` of its subdirectory `Spectral`. The QR algorithm with shifts and
 its accumulated factors are in the file `QRIteration.lean` of the directory `Matrix/Eigenvalue` of
 `TauCeti/LinearAlgebra`. Mathlib defines upper Hessenberg matrices in the directory
-`Matrix/Hessenberg` of `Mathlib/LinearAlgebra`. No declaration was found in the two libraries for
-the convergence of the QR algorithm, the unitary reduction to Hessenberg form and its uniqueness,
-the cost of a step, or the theorem on the eigenvalues in the example.
+`Matrix/Hessenberg` of `Mathlib/LinearAlgebra`. The change of the characteristic polynomial in
+{prf:ref}`prop-deflation`(1), and with it the theorem on the eigenvalues in the example, is in the
+file `RankOne.lean` of the directory `Matrix/Charpoly` of `TauCeti/LinearAlgebra`. No declaration
+was found in the two libraries for the convergence of the QR algorithm, the unitary reduction to
+Hessenberg form and its uniqueness, or the cost of a step.

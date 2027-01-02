@@ -50,7 +50,6 @@ entries, and $A\leq B$ for real matrices means that $a_{ij}\leq b_{ij}$ for all 
 
 \begin{proposition}[Comparison of matrix norms]\label{prop:comparison-of-matrix-norms}
 \uses{def:matrix-lp-norms, thm:matrix-column-row-norms, prop:singular-vectors-and-norms}
-\source{\cite[Table~6.2, p.~122, and (6.19), p.~125]{Higham1996} (the inequalities, without proof)}
 Let $A\in M_{m,n}(\mathbb{F})$ have the rank $r$.
 \begin{enumerate}
 \item $\|A\|_2^2\leq\|A\|_1\|A\|_\infty$.
@@ -81,7 +80,7 @@ so $\|Ax\|_2\leq\|B|x|\,\|_2\leq\|B\|_2\|x\|_2$. Finally, $\|\,|A|\,\|_2\leq\|\,
 
 \begin{definition}[Condition number]\label{def:condition-number}
 \uses{def:operator-norm}
-\source{\cite[(18), p.~137]{Hager1988}; \cite[Section~6.2, pp.~121--123]{Higham1996}}
+\origin{\cite[(18), p.~137]{Hager1988}; \cite[Section~6.2, pp.~121--123]{Higham1996}}
 Let $\mathbb{F}^n$ have a norm, and let $A\in M_n(\mathbb{F})$ be invertible. The \emph{condition number} of $A$ for this norm is
 \[
 \kappa(A)=\|A\|\,\|A^{-1}\| .
@@ -94,7 +93,7 @@ This is not a definition, since what is large depends on the precision of the da
 
 \begin{proposition}[Properties of the condition number]\label{prop:properties-of-the-condition-number}
 \uses{def:condition-number, prop:comparison-of-matrix-norms}
-\source{\cite[Section~8.4, pp.~530--531]{Atkinson1989} (parts of (1), (2), and (3)); \cite[Section~3-4, p.~138]{Hager1988}
+\origin{\cite[Section~8.4, pp.~530--531]{Atkinson1989} (parts of (1), (2), and (3)); \cite[Section~3-4, p.~138]{Hager1988}
   ($\kappa(A)\geq1$)}
 Let $\mathbb{F}^n$ have a norm, and let $A,B\in M_n(\mathbb{F})$ be invertible.
 \begin{enumerate}
@@ -237,7 +236,7 @@ $\|A^{-1}EA^{-1}\|\geq\varepsilon\kappa(A)\|A^{-1}\|$. So the lower limit is at 
 
 \begin{theorem}[Error and residual]\label{thm:error-and-residual}
 \uses{def:condition-number}
-\origin{\cite[(23), p.~138]{Hager1988} (the upper bound in (1)); \cite[Section~8.4, pp.~530--531]{Atkinson1989}}
+\origin{\cite[(23), p.~138]{Hager1988} (the upper bound in (1)); \cite[Section~8.4, pp.~530--531]{Atkinson1989} (item (1))}
 Let $\mathbb{F}^n$ have a norm, let $A\in M_n(\mathbb{F})$, and let $Ax=b$. For $y\in\mathbb{F}^n$ let $r=b-Ay$ be the \emph{residual} of
 $y$.
 \begin{enumerate}
@@ -320,7 +319,7 @@ numbers. The condition number that fits it is the following.
 
 \begin{definition}[Skeel's condition number]\label{def:skeel-condition-number}
 \uses{def:matrix-lp-norms}
-\source{\cite[Section~7.2, pp.~135--136]{Higham1996}}
+\origin{\cite[Section~7.2, pp.~135--136]{Higham1996}}
 Let $A\in M_n(\mathbb{F})$ be invertible, and let $x\in\mathbb{F}^n$ with $x\neq0$. \emph{Skeel's condition numbers} are
 \[
 \operatorname{cond}(A,x)=\frac{\bigl\||A^{-1}||A||x|\bigr\|_\infty}{\|x\|_\infty}\qquad\text{and}\qquad
@@ -363,7 +362,7 @@ row of $A$ is zero. Let $D$ be the diagonal matrix whose diagonal entries are th
 $\kappa_\infty(DA)=\|A^{-1}D^{-1}\|_\infty=\bigl\||A^{-1}|D^{-1}e\bigr\|_\infty=\bigl\||A^{-1}||A|e\bigr\|_\infty=\operatorname{cond}(A)$.
 
 (3) Since $|A^{-1}E|\leq\varepsilon|A^{-1}|H$, we have $\|A^{-1}E\|_\infty\leq\varepsilon\||A^{-1}|H\|_\infty<1$, and $A+E=A(1_n+A^{-1}E)$
-is invertible by Proposition~\ref{prop:neumann-series}. As in the proof of Theorem~\ref{thm:perturbation-of-linear-systems},
+is invertible by Proposition~\ref{prop:neumann-series}. From $(A+E)y=b+f$ and $Ax=b$ we get $A(y-x)=f-Ey=f-Ex-E(y-x)$, and therefore
 $y-x=A^{-1}\bigl(f-Ex-E(y-x)\bigr)$. So
 \[
 |y-x|\leq\varepsilon|A^{-1}|(H|x|+h)+\varepsilon|A^{-1}|H|y-x| ,
@@ -383,7 +382,7 @@ $2^{-53}$, as long as the number is neither too large nor too small for the form
 needed. In the following definition $u$ is this greatest relative error of one operation.
 
 \begin{definition}[Standard model of rounded arithmetic]\label{def:standard-model-of-rounded-arithmetic}
-\source{\cite[(2.4), p.~44, and Lemma~3.1, p.~69]{Higham1996}}
+\origin{\cite[(2.4), p.~44, and Lemma~3.1, p.~69]{Higham1996}}
 Let $0<u<1$. A computation with real numbers is \emph{carried out in the standard model with the unit roundoff $u$} if it consists of
 finitely many additions, subtractions, multiplications, divisions, and square roots, and if the result $z$ of each of these operations
 with the numbers that have been computed before is replaced by a number $z(1+\delta)$ with $|\delta|\leq u$. The number $\delta$ may be
@@ -430,8 +429,7 @@ elimination are on the page on the LU factorisation (Page~\ref{sec:lu-factorisat
 
 \begin{example}[Hilbert matrix]\label{ex:hilbert-matrix}
 \uses{prop:properties-of-the-condition-number, def:positive-definite-matrix, thm:integration-by-parts-on-an-interval}
-\source{\cite[Section~26.1, pp.~514--515]{Higham1996} (the integral inverse and the growth, without proof);
-  \cite[Table~8.2, p.~534]{Atkinson1989} (condition numbers)}
+\origin{\cite[Table~8.2, p.~534]{Atkinson1989} (the condition numbers in item (3))}
 The \emph{Hilbert matrix} $H_n=\bigl(1/(i+j-1)\bigr)_{i,j=1}^n$ is the matrix of the inner products $\int_0^1t^{i-1}t^{j-1}\,dt$. So
 $x^{\mathsf T}H_nx=\int_0^1p(t)^2\,dt$ for $x\in\mathbb{R}^n$ and $p(t)=\sum_ix_it^{i-1}$, and $H_n$ is positive definite. For $k\geq0$ let
 \[
@@ -471,8 +469,10 @@ n&2&3&4&5&6\\\hline
 \end{enumerate}
 \end{example}
 
+With the Legendre polynomials $P_k$ of Theorem~\ref{thm:legendre-polynomials}, the polynomials of this example are $p_k(t)=P_k(2t-1)$.
+
 \begin{example}[Second differences and a triangular matrix]\label{ex:condition-number-of-second-differences}
-\uses{prop:properties-of-the-condition-number, ex:gershgorin-discs}
+\uses{prop:properties-of-the-condition-number, thm:distance-to-the-singular-matrices, thm:matrix-column-row-norms, ex:gershgorin-discs}
 \begin{enumerate}
 \item Let $L_n$ be the matrix with the entries $2$ on the diagonal, $-1$ directly above and below it, and $0$ elsewhere. It belongs to the
   approximation of $-v''$ by second differences. Let $\varphi_k=k\pi/(n+1)$ for $1\leq k\leq n$, and let $v_k$ be the vector with the entries
@@ -488,24 +488,30 @@ n&2&3&4&5&6\\\hline
   the entries $1$ on the diagonal and $2^{j-i-1}$ at $(i,j)$ for $i<j$. In fact, if $S$ is this matrix, the entry of $T_nS$ at $(i,j)$
   for $i<j$ is $2^{j-i-1}-\sum_{k=i+1}^{j-1}2^{j-k-1}-1=0$. The first rows have the greatest sums of absolute values, so
   $\|T_n\|_\infty=n$, $\|T_n^{-1}\|_\infty=1+1+2+\dots+2^{n-2}=2^{n-1}$ for $n\geq2$, and $\kappa_\infty(T_n)=n2^{n-1}$. So the matrix becomes singular if it is
-  changed by a suitable matrix $E$ with $\|E\|_\infty=2^{1-n}$, by Theorem~\ref{thm:distance-to-the-singular-matrices}. For example, if one puts
-  $-2^{2-n}$ in the lower left corner in place of $0$, the matrix $T_n$ becomes singular for $n\geq2$.
+  changed by a suitable matrix $E$ with $\|E\|_\infty=2^{1-n}$, by Theorem~\ref{thm:distance-to-the-singular-matrices}. A change of one entry is
+  also enough: if one puts $-2^{2-n}$ in the lower left corner in place of $0$, a change of twice this size, the matrix $T_n$ becomes singular
+  for $n\geq2$.
 \end{enumerate}
 \end{example}
 
 \history
 
-According to Higham, the condition number of a matrix was first introduced explicitly by Turing in 1948 \cite[p.~126]{Higham1996}. The
+According to Higham, the condition number of a matrix appears to have been introduced explicitly first by Turing, in 1948
+\cite[p.~126]{Higham1996}. The
 bounds for the change of the solution and for the error in terms of the residual are in the textbooks \cite[Section~3-4,
 pp.~136--138]{Hager1988}, \cite[Section~8.4, pp.~530--536]{Atkinson1989}, \cite[Theorem~7.2, p.~133]{Higham1996}. Higham calls the formula
 for the distance to the singular matrices the theorem of Gastinel and Kahan. It was proved by Kahan in 1966, who attributes it to Gastinel,
 and for the Euclidean norm it is in the paper of Eckart and Young of 1936 \cite[Theorem~6.5, p.~123, and pp.~126--127]{Higham1996}.
+The textbook of Atkinson states the formula and refers to Kahan for the proof \cite[Theorem~8.3, p.~533]{Atkinson1989}. The inequalities
+of Proposition~\ref{prop:comparison-of-matrix-norms} are in Higham's book, without proof \cite[Table~6.2, p.~122, and (6.19),
+p.~125]{Higham1996}.
 
 The formula for the backward error for norms is a theorem of Rigal and Gaches of 1967, and the formula for the entries is a theorem of
 Oettli and Prager of 1964 \cite[Theorem~7.1, p.~132, and Theorem~7.3, p.~135]{Higham1996}. The condition numbers of
 Definition~\ref{def:skeel-condition-number} were introduced by Skeel in 1979 \cite[p.~135]{Higham1996}. The constants $\gamma_k$
 and the first two parts of Lemma~\ref{lem:products-of-rounding-factors} follow Higham's book, which traces the first part to the textbook of Stoer and
-Bulirsch of 1972 \cite[Section~3.1, p.~69, and p.~84]{Higham1996}. The same book has more about the Hilbert matrix, whose condition number grows
+Bulirsch of 1972 \cite[Section~3.1, p.~69, and p.~84]{Higham1996}. The same book has more about the Hilbert matrix, without proofs: its
+inverse has integral entries, and its condition number grows
 like $e^{3.5n}$ \cite[Section~26.1, pp.~514--515]{Higham1996}. The proof above with Legendre polynomials gives a smaller rate of growth,
 but is short. The table of Atkinson has the same condition numbers \cite[Table~8.2, p.~534]{Atkinson1989}.
 
@@ -516,7 +522,8 @@ Example~\ref{ex:hilbert-matrix}, the shifted Legendre polynomials, in \texttt{Ma
 condition number was not found in Mathlib at this commit. The other links point to Tau Ceti (by the Tau Ceti contributors). The condition
 number of an element of a normed ring is in the file \texttt{StableSequence.lean} of \texttt{TauCeti/Analysis/Normed/Ring}. The files
 \texttt{DistanceToNonunits.lean}, \texttt{PerturbedSystem.lean}, and \texttt{ApproximateInverse.lean} of
-\texttt{TauCeti/Analysis/Normed/Operator} contain the distance to the singular matrices and bounds for the error, and Skeel's condition
+\texttt{TauCeti/Analysis/Normed/Operator} contain the distance to the singular matrices and bounds for the error,
+\texttt{TauCeti/Analysis/Normed/Ring/Units.lean} contains the bound for the change of the inverse, and Skeel's condition
 numbers are in \texttt{TauCeti/Analysis/Matrix/SkeelCondition.lean}. The rounding factors are in the directory
 \texttt{TauCeti/NumericalAnalysis/FloatingPoint}. No declaration was found for the two formulas for the backward error or for the
 condition numbers of the two families of matrices in the examples.

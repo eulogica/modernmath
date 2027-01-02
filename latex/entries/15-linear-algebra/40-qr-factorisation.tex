@@ -48,7 +48,7 @@ two numbers, or a square root. Changes of sign and comparisons are not counted.
 
 \begin{definition}[QR factorisation]\label{def:qr-factorisation}
 \uses{def:unitary-matrix}
-\source{\cite[Definition~3.1 and Property~3.3, p.~82]{QuarteroniSaccoSaleri2000}; \cite[Section~5.2, pp.~223 and~230]{GolubVanLoan1996}}
+\origin{\cite[Definition~3.1 and Property~3.3, p.~82]{QuarteroniSaccoSaleri2000}; \cite[Section~5.2, pp.~223 and~230]{GolubVanLoan1996}}
 Let $A\in M_{m,n}(\mathbb{F})$. A \emph{QR factorisation} of $A$ is a pair of a unitary matrix $Q\in M_m(\mathbb{F})$ and an upper trapezoidal
 matrix $R\in M_{m,n}(\mathbb{F})$ with $A=QR$. If $m\geq n$, a \emph{reduced QR factorisation} of $A$ is a pair of a matrix
 $Q\in M_{m,n}(\mathbb{F})$ with $Q^*Q=1_n$ and an upper triangular matrix $R\in M_n(\mathbb{F})$ with $A=QR$.
@@ -58,7 +58,7 @@ The condition $Q^*Q=1_n$ says that the columns of $Q$ are orthonormal. For $m=n$
 
 \begin{theorem}[Existence and uniqueness]\label{thm:existence-and-uniqueness-of-the-qr-factorisation}
 \uses{def:qr-factorisation}
-\origin{\cite[Theorems~5.2.1 and~5.2.2, pp.~229--230]{GolubVanLoan1996} (items (2) and (3), real matrices); \cite[Theorem~3.1,
+\origin{\cite[Theorems~5.2.1 and~5.2.2, pp.~229--230]{GolubVanLoan1996} (items (2) and (3), real matrices; the same proof); \cite[Theorem~3.1,
 p.~107]{Demmel1997} (reduced factorisation, real matrices of rank $n$); \cite[pp.~613--614]{Atkinson1989} (uniqueness, invertible real matrices)}
 Let $A\in M_{m,n}(\mathbb{F})$.
 \begin{enumerate}
@@ -136,7 +136,7 @@ Items (1) and (3) give $|\det A|\leq\|a_1\|\cdots\|a_n\|$. This is Hadamard's in
 
 \begin{definition}[Householder reflection]\label{def:householder-reflection}
 \uses{def:unitary-matrix}
-\source{\cite[Section~5.1.2, p.~209]{GolubVanLoan1996}; \cite[Section~18.1, p.~362]{Higham1996}; \cite[pp.~208--209]{Hager1988}}
+\origin{\cite[Section~5.1.2, p.~209]{GolubVanLoan1996}; \cite[Section~18.1, p.~362]{Higham1996}; \cite[pp.~208--209]{Hager1988}}
 Let $v\in\mathbb{F}^m$ with $v\neq0$. The matrix
 \[
 H_v=1_m-\frac2{v^*v}\,vv^*
@@ -149,7 +149,7 @@ formed. The product $H_vb=b-\frac{2v^*b}{v^*v}\,v$ needs only one inner product 
 
 \begin{proposition}[Properties of Householder reflections]\label{prop:properties-of-householder-reflections}
 \uses{def:householder-reflection}
-\origin{\cite[Section~18.1, pp.~362--363]{Higham1996} (real matrices); \cite[Sections~5.1.2 and~5.1.3, pp.~209--210]{GolubVanLoan1996} (items (1) and (3), real
+\origin{\cite[Section~18.1, pp.~362--363]{Higham1996} (real matrices, where $\omega$ is a sign and $y^*x$ is always real; the calculation is the same); \cite[Sections~5.1.2 and~5.1.3, pp.~209--210]{GolubVanLoan1996} (items (1) and (3), real
 matrices); \cite[pp.~208--210]{Hager1988} (real matrices)}
 Let $m\geq1$.
 \begin{enumerate}
@@ -181,7 +181,7 @@ $x-\omega\|x\|e_1$ would also give a multiple of $e_1$ if it is not $0$, but its
 
 \begin{theorem}[QR factorisation by reflections]\label{thm:qr-factorisation-by-reflections}
 \uses{def:qr-factorisation, def:householder-reflection, prop:properties-of-householder-reflections}
-\origin{\cite[pp.~214--215]{Golub1965LeastSquares} (item (1), real matrices); \cite[Algorithm~5.2.1, pp.~224--225]{GolubVanLoan1996} (real matrices); \cite[Section~18.2,
+\origin{\cite[pp.~214--215]{Golub1965LeastSquares} (item (1), real matrices); \cite[Algorithm~5.2.1, pp.~224--225]{GolubVanLoan1996} (real matrices; the same steps); \cite[Section~18.2,
 pp.~363--364]{Higham1996} (real matrices); \cite[pp.~211--216]{Hager1988} (item (1), real matrices)}
 Let $A\in M_{m,n}(\mathbb{F})$ and $p=\min(m-1,n)$. Let $A_1=A$, and for $k=1,\dots,p$ let $x_k\in\mathbb{F}^{m-k+1}$ be the part of the column
 $k$ of $A_k$ that begins with the row $k$. If $x_k=0$, let $H_k=1_m$. Otherwise let $v_k$ be the vector of
@@ -280,11 +280,12 @@ $x_1^2+\dots+x_n^2$.
 \subsection{Least squares}\label{sec:least-squares-by-qr}
 
 If $m>n$, the system $Ax=b$ usually has no solution, and one looks for the vectors $x$ for which $\|Ax-b\|$ is as small as possible. They are the solutions of the \emph{normal equations}
-$A^*Ax=A^*b$ (Proposition~\ref{prop:least-squares}).
+$A^*Ax=A^*b$ (Proposition~\ref{prop:least-squares}). For a matrix of any rank they are described by the Moore--Penrose inverse (Theorem~\ref{thm:linear-systems-and-the-moore-penrose-inverse}).
 
 \begin{theorem}[Least squares by QR factorisation]\label{thm:least-squares-by-qr-factorisation}
 \uses{def:qr-factorisation}
-\origin{\cite[p.~214]{Golub1965LeastSquares} (item (1), real matrices); \cite[Theorem~3.8, p.~113]{QuarteroniSaccoSaleri2000} (item (1), real matrices);
+\earliest{\cite[p.~214]{Golub1965LeastSquares} (item (1), real matrices; the same proof)}
+\origin{\cite[Theorem~3.8, p.~113]{QuarteroniSaccoSaleri2000} (item (1), real matrices);
 \cite[Section~19.2, p.~395]{Higham1996} (item (1), real matrices)}
 Let $m\geq n$, let $A\in M_{m,n}(\mathbb{F})$ have the rank $n$, and let $b\in\mathbb{F}^m$. Let $A=QR$ be a QR factorisation, let $R_1\in M_n(\mathbb{F})$ consist of the first $n$ rows of $R$, and let
 $Q^*b=\begin{pmatrix}c\\d\end{pmatrix}$ with $c\in\mathbb{F}^n$ and $d\in\mathbb{F}^{m-n}$.
@@ -310,7 +311,7 @@ relevant for the problem itself depends on the residual, as the following theore
 
 \begin{theorem}[Perturbation of least squares solutions]\label{thm:perturbation-of-least-squares-solutions}
 \uses{def:moore-penrose-inverse}
-\source{\cite[Theorem~5.3.1, pp.~242--243]{GolubVanLoan1996} (up to terms of second order); \cite[Theorem~19.1, p.~392]{Higham1996} (with other constants)}
+\otherhypotheses{\cite[Theorem~5.3.1, pp.~242--244]{GolubVanLoan1996} (real matrices, up to terms of second order); \cite[Theorem~19.1, p.~392, with the proof in Section~19.8, pp.~407--409]{Higham1996} (real matrices, with other constants)}
 Let $m\geq n$, let $A\in M_{m,n}(\mathbb{F})$ have the rank $n$, let $b\in\mathbb{F}^m$, let $x$ be the vector for which $\|Ax-b\|$ is minimal, and let $r=b-Ax$. Let $E\in M_{m,n}(\mathbb{F})$ with
 $\|A^+\|\,\|E\|<1$ and $f\in\mathbb{F}^m$, and let $\rho=\|A^+\|/(1-\|A^+\|\,\|E\|)$.
 \begin{enumerate}
@@ -408,7 +409,7 @@ weights, have the order $k$. If $\rho$ has the order $k$ and $ku<1$, then $|\rho
 
 \begin{lemma}[Rounding errors of a reflection]\label{lem:rounding-errors-of-a-reflection}
 \uses{def:standard-model-of-rounded-arithmetic, prop:properties-of-householder-reflections}
-\source{\cite[Lemmas~18.1 and~18.2, pp.~365--367]{Higham1996} (without explicit constants)}
+\otherhypotheses{\cite[Lemmas~18.1 and~18.2, pp.~365--367]{Higham1996} (with constants that are not explicit)}
 Let $m\geq2$ and $33mu<1$, let $x\in\mathbb{R}^m$ with $x\neq0$, let $\omega=1$ if $x_1\geq0$ and $\omega=-1$ if $x_1<0$, let $v=x+\omega\|x\|e_1$, and let $h=\frac12v^{\mathsf T}v$. Suppose that $\|x\|$, $v_1=x_1+\omega\|x\|$, and $h=\|x\|\,|v_1|$ are
 computed in the standard model, that $b\in\mathbb{R}^m$, and that $b-\bigl((v^{\mathsf T}b)/h\bigr)v$ is computed from them. Then the computed vector $\hat y$ satisfies
 \[
@@ -432,7 +433,7 @@ $3(5m+11)\leq33m$ for $m\geq2$, this is at most $\gamma_{33m}\|b\|$ by Lemma~\re
 
 \begin{theorem}[Backward error of the computation by reflections]\label{thm:backward-error-of-qr-by-reflections}
 \uses{thm:qr-factorisation-by-reflections, def:standard-model-of-rounded-arithmetic}
-\source{\cite[Theorem~18.4, p.~368, and Theorem~19.3, p.~395]{Higham1996} (without explicit constants, and the second one without proof)}
+\otherhypotheses{\cite[Theorem~18.4, p.~368]{Higham1996} (item (1), with constants that are not explicit)}
 Let $m\geq n$, let $A\in M_{m,n}(\mathbb{R})$ and $b\in\mathbb{R}^m$, and let $34mnu<1$. Suppose that the matrix $R$ of Theorem~\ref{thm:qr-factorisation-by-reflections} and the vector $c=Q^{\mathsf T}b$ are computed in the
 standard model, where the entries below the diagonal that are $0$ in exact arithmetic are set to $0$. Let $\hat R$ and $\hat c$ be the computed values.
 \begin{enumerate}
@@ -479,8 +480,8 @@ The Gram--Schmidt process computes the factor $Q$ itself. In rounded arithmetic 
 
 \begin{theorem}[Modified Gram--Schmidt process]\label{thm:modified-gram-schmidt}
 \uses{def:qr-factorisation, def:householder-reflection, def:standard-model-of-rounded-arithmetic}
-\source{\cite[Theorem~18.12 and its proof, pp.~379--381]{Higham1996} (items (2) to (4) without explicit constants); \cite[Algorithm~5.2.5, pp.~231--232]{GolubVanLoan1996} (item (1), real
-matrices)}
+\origin{\cite[Algorithm~5.2.5, pp.~231--232]{GolubVanLoan1996} (item (1), real matrices; the same proof); \cite[Section~18.7, p.~379]{Higham1996} (item (2), real matrices, a sketch)}
+\otherhypotheses{\cite[Theorem~18.12, pp.~379--381]{Higham1996} (items (3) and (4), with constants that are not explicit)}
 Let $A\in M_{m,n}(\mathbb{F})$ have the rank $n$, and let $a_j^{(1)}$ be the columns of $A$. For $k=1,\dots,n$ let
 \[
 r_{kk}=\|a_k^{(k)}\|,\qquad q_k=\frac1{r_{kk}}a_k^{(k)},
@@ -506,7 +507,7 @@ H_{v_n}\cdots H_{v_1}\begin{pmatrix}0\\A\end{pmatrix}=\begin{pmatrix}R\\0\end{pm
 \end{theorem}
 
 \begin{proof}
-\uses{thm:existence-and-uniqueness-of-the-qr-factorisation, thm:singular-value-decomposition, thm:perturbation-of-singular-values, lem:products-of-rounding-factors, thm:backward-error-of-qr-by-reflections}
+\uses{thm:existence-and-uniqueness-of-the-qr-factorisation, thm:singular-value-decomposition, thm:perturbation-of-singular-values, lem:products-of-rounding-factors, lem:rounding-errors-of-a-reflection, thm:backward-error-of-qr-by-reflections}
 (1) We have $a_j=\sum_{i<k}r_{ij}q_i+a_j^{(k)}$ for $j\geq k$. By induction on $k$ the vectors $q_1,\dots,q_{k-1}$ are orthonormal and $a_j^{(k)}$ is orthogonal to them for $j\geq k$. In fact, if this is true for $k$, then $a_k^{(k)}\neq0$, because
 $a_1,\dots,a_k$ are linearly independent and $q_1,\dots,q_{k-1}$ are linear combinations of $a_1,\dots,a_{k-1}$. So $q_k$ is a unit vector orthogonal to $q_1,\dots,q_{k-1}$, and $a_j^{(k+1)}$ is orthogonal to these and to $q_k$. For $j=k$ we get
 $a_j=\sum_{i\leq j}r_{ij}q_i$. This is $A=QR$ with $r_{jj}>0$, and the factorisation is unique
@@ -569,7 +570,7 @@ orthogonal only if $\kappa(A)u$ is small. For the classical process there is no 
 
 \begin{example}[Loss of orthogonality]\label{ex:loss-of-orthogonality}
 \uses{thm:modified-gram-schmidt, thm:least-squares-by-qr-factorisation}
-\source{\cite[pp.~213--214]{Golub1965LeastSquares} (item (1), with five columns)}
+\origin{\cite[pp.~213--214]{Golub1965LeastSquares} (item (1), with five columns)}
 Let $0<\varepsilon<1$ with $\varepsilon^2\leq u$. \emph{Läuchli's matrix} is
 \[
 A=\begin{pmatrix}1&1&1\\\varepsilon&0&0\\0&\varepsilon&0\\0&0&\varepsilon\end{pmatrix},\qquad
@@ -600,7 +601,6 @@ For $X\in M_n(\mathbb{F})$ let $\operatorname{up}(X)$ be the upper triangular ma
 
 \begin{theorem}[Derivatives of the factors]\label{thm:sensitivity-of-the-qr-factorisation}
 \uses{def:qr-factorisation, def:moore-penrose-inverse}
-\source{\cite[Section~18.8, pp.~381--382]{Higham1996} (bounds as in item (2), with constants that are not explicit and without proof)}
 Let $m\geq n$, let $\Omega$ be the open set of the matrices of rank $n$ in $M_{m,n}(\mathbb{F})$, and for $A\in\Omega$ let $A=Q(A)R(A)$ be the reduced QR factorisation with positive diagonal.
 \begin{enumerate}
 \item The maps $Q$ and $R$ are infinitely differentiable on $\Omega$ as functions of real variables. Let $A=QR\in\Omega$, $B\in M_{m,n}(\mathbb{F})$, and $W=Q^*BR^{-1}$. The derivatives at $A$ in the direction $B$ are
@@ -649,7 +649,8 @@ paper of 1966 \cite[p.~161]{Higham1996}.
 Rice noticed in 1966 that the modified Gram--Schmidt process gives vectors that are closer to orthogonal ones than those of the classical process, and Björck proved the bounds for it in 1967. The proof through reflections of the larger matrix is due to
 Björck and Paige \cite[pp.~379--381 and~385]{Higham1996}. For the classical process with another formula for the diagonal entries of $R$, Smoktunowicz, Barlow, and Langou proved a bound with the square of the condition number
 \cite[Theorem~1]{SmoktunowiczBarlowLangou2006}. The theorem on the perturbation of least squares solutions is attributed to Wedin \cite[Theorem~19.1, p.~392]{Higham1996}, and the first bounds for the change of $Q$ and $R$ to Stewart
-\cite[pp.~381--382]{Higham1996}.
+\cite[Section~18.8, pp.~381--382]{Higham1996}. Higham's book states bounds as in Theorem~\ref{thm:sensitivity-of-the-qr-factorisation}(2) there, with constants that are not explicit and without proof. It also
+leaves the proof of a bound as in Theorem~\ref{thm:backward-error-of-qr-by-reflections}(2) as an exercise \cite[Theorem~19.3, p.~395]{Higham1996}.
 
 The factorisation and its computation are in the textbooks \cite[Sections~5.1 to~5.4, pp.~208--250]{GolubVanLoan1996}, \cite[Theorem~3.1, p.~107]{Demmel1997}, \cite[Section~3.4.3 and Theorem~3.8, pp.~82--84
 and~113]{QuarteroniSaccoSaleri2000}, \cite[pp.~613--615]{Atkinson1989}, and \cite[Sections~5-5 and~5-6, pp.~208--223]{Hager1988}. The analysis of the rounding errors above follows Higham's book

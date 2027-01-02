@@ -499,7 +499,9 @@ The existence theorem is in the textbooks (Theorem 9.1, pp. 171–172 of {cite}`
 is in another one (Theorem 3.5, pp. 79–80 of {cite}`QuarteroniSaccoSaleri2000`). Atkinson's book
 gives the numbers of operations and the formulas for tridiagonal matrices (Table 8.1, p. 513, and
 pp. 527–529 of {cite}`Atkinson1989`). Hager's book treats band matrices, and the storage inside
-the envelope, which it attributes to Jennings (Section 2-4, pp. 77–99 of {cite}`Hager1988`). The
+the envelope, which it attributes to Jennings (Section 2-4, pp. 77–99 of {cite}`Hager1988`).
+Higham's book states {prf:ref}`thm-lu-factorisation-of-band-matrices`(1), and it refers to Golub
+and Van Loan for the proof (Section 9.4, p. 182 of {cite}`Higham1996`). The
 analysis of the rounding errors above follows Higham's book (Chapters 8 to 10 of
 {cite}`Higham1996`). The bound for the single entries of $E$ in
 {prf:ref}`thm-backward-error-of-the-cholesky-factorisation` is a theorem of Demmel (Theorem 10.5,
@@ -514,6 +516,8 @@ factorisation was not found in Mathlib at this commit. It is in the file
 `TauCeti/LinearAlgebra/Matrix/LU.lean` of Tau Ceti (by the Tau Ceti contributors), with the
 characterisation of existence and uniqueness. The Cholesky factorisation is in the directory
 `TauCeti/LinearAlgebra/Matrix/Cholesky` for real matrices, and in
-`TauCeti/Analysis/Matrix/LDL.lean` for real and complex ones. No declaration was found for partial
-pivoting, the numbers of operations, band matrices, or the bounds for rounding errors in
+`TauCeti/Analysis/Matrix/LDL.lean` for real and complex ones. The factorisation $A=LDL^*$ for
+Hermitian matrices that need not be positive definite is in
+`TauCeti/LinearAlgebra/Matrix/LDU.lean`, for matrices that are divided into blocks. No declaration
+was found for partial pivoting, the numbers of operations, band matrices, or the bounds for rounding errors in
 elimination.

@@ -282,7 +282,7 @@ $x_1^2+\dots+x_n^2$.
 ## Least squares
 
 If $m>n$, the system $Ax=b$ usually has no solution, and one looks for the vectors $x$ for which $\|Ax-b\|$ is as small as possible. They are the solutions of the *normal equations*
-$A^*Ax=A^*b$ ({prf:ref}`prop-least-squares`).
+$A^*Ax=A^*b$ ({prf:ref}`prop-least-squares`). For a matrix of any rank they are described by the Moore–Penrose inverse ({prf:ref}`thm-linear-systems-and-the-moore-penrose-inverse`).
 
 :::{prf:theorem} Least squares by QR factorisation
 :label: thm-least-squares-by-qr-factorisation
@@ -703,7 +703,12 @@ of {cite}`Higham1996`). For the classical process with another formula for the d
 $R$, Smoktunowicz, Barlow, and Langou proved a bound with the square of the condition number
 (Theorem 1 of {cite}`SmoktunowiczBarlowLangou2006`). The theorem on the perturbation of least
 squares solutions is attributed to Wedin (Theorem 19.1, p. 392 of {cite}`Higham1996`), and the
-first bounds for the change of $Q$ and $R$ to Stewart (pp. 381–382 of {cite}`Higham1996`).
+first bounds for the change of $Q$ and $R$ to Stewart (Section 18.8, pp. 381–382 of
+{cite}`Higham1996`). Higham's book states bounds as in
+{prf:ref}`thm-sensitivity-of-the-qr-factorisation`(2) there, with constants that are not explicit
+and without proof. It also leaves the proof of a bound as in
+{prf:ref}`thm-backward-error-of-qr-by-reflections`(2) as an exercise (Theorem 19.3, p. 395 of
+{cite}`Higham1996`).
 
 The factorisation and its computation are in the textbooks (Sections 5.1 to 5.4, pp. 208–250 of
 {cite}`GolubVanLoan1996`; Theorem 3.1, p. 107 of {cite}`Demmel1997`; Section 3.4.3 and Theorem
