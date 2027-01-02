@@ -111,6 +111,8 @@ NAMED = {
     "Runge--Kutta method": "the name of a class of methods for differential equations",
     "Runge–Kutta method": "the same, in the MyST version",
     "Milne's method": "the name of a linear multistep method",
+    "Adams--Moulton method": "the name of a class of linear multistep methods; the word after the name is also one for writings",
+    "Adams–Moulton method": "the same, in the MyST version",
     "Gauss method": "the name of an implicit Runge--Kutta method for each number of stages",
     "Gauss, Radau, and Lobatto": "the names of three classes of Runge--Kutta methods",
     "right Ore": "a domain is right Ore",
