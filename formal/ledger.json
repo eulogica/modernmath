@@ -2076,7 +2076,8 @@
   "kind": "def",
   "line": 289,
   "labels": [
-   "def:accumulation-point"
+   "def:accumulation-point",
+   "def:limit-of-function"
   ],
   "sha256": null,
   "group": 2,
@@ -3173,6 +3174,19 @@
   "line": 235,
   "labels": [
    "thm:raikov-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddMonoidHom.continuous_of_isBounded_nhds_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Basic.lean",
+  "kind": "lemma",
+  "line": 793,
+  "labels": [
+   "thm:cauchy-functional-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -10727,11 +10741,24 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Asymptotics.IsEquivalent.summable_iff_nat",
+  "decl": "Asymptotics.isBigO_of_div_tendsto_nhds",
   "source": "mathlib",
-  "file": "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
+  "file": "Mathlib/Analysis/Asymptotics/Lemmas.lean",
   "kind": "theorem",
-  "line": 706,
+  "line": 550,
+  "labels": [
+   "thm:comparison-test-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Asymptotics.isBigO_of_div_tendsto_nhds_of_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Asymptotics/Lemmas.lean",
+  "kind": "theorem",
+  "line": 576,
   "labels": [
    "thm:comparison-test-series"
   ],
@@ -11271,6 +11298,7 @@
   "line": 42,
   "labels": [
    "def:chain-partial-order",
+   "def:limit-real-sequence",
    "def:supremum-ordinals"
   ],
   "sha256": null,
@@ -12003,7 +12031,8 @@
   "kind": "def",
   "line": 101,
   "labels": [
-   "def:bornology"
+   "def:bornology",
+   "def:limit-real-sequence"
   ],
   "sha256": null,
   "group": 2,
@@ -13279,6 +13308,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BoxIntegral.Integrable.to_subbox",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 501,
+  "labels": [
+   "prop:rules-for-the-riemann-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BoxIntegral.IntegrationParams.Riemann",
   "source": "mathlib",
   "file": "Mathlib/Analysis/BoxIntegral/Partition/Filter.lean",
@@ -13305,26 +13347,14 @@
   "review": "Mathlib"
  },
  {
-  "decl": "BoxIntegral.integrable_of_bounded_and_ae_continuous",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
-  "kind": "theorem",
-  "line": 748,
-  "labels": [
-   "thm:lebesgue-criterion-riemann"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "BoxIntegral.integrable_of_bounded_and_ae_continuousWithinAt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
   "kind": "theorem",
   "line": 639,
   "labels": [
-   "thm:classes-of-riemann-integrable-functions"
+   "thm:classes-of-riemann-integrable-functions",
+   "thm:lebesgue-criterion-riemann"
   ],
   "sha256": null,
   "group": 2,
@@ -13349,6 +13379,32 @@
   "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
   "kind": "theorem",
   "line": 261,
+  "labels": [
+   "prop:rules-for-the-riemann-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoxIntegral.integral_const",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "ex:riemann-integral-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoxIntegral.integral_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 349,
   "labels": [
    "prop:rules-for-the-riemann-integral"
   ],
@@ -62952,6 +63008,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompactSpace.tendsto_subseq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "thm:bolzano-weierstrass-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CompactSpace.uniformContinuous_of_continuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/HeineCantor.lean",
@@ -68585,6 +68654,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousAt.eventually_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 746,
+  "labels": [
+   "thm:continuous-functions-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousAt.inner_bundle",
   "source": "mathlib",
   "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
@@ -68644,6 +68726,19 @@
   "line": 363,
   "labels": [
    "prop:product-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAt.sup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "thm:continuous-functions-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -73468,7 +73563,6 @@
   "kind": "theorem",
   "line": 880,
   "labels": [
-   "thm:continuous-inverse-interval",
    "thm:derivative-inverse-function"
   ],
   "sha256": null,
@@ -81697,6 +81791,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "EReal.tendsto_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:limits-and-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EReal.tendsto_coe_nhds_bot_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+  "kind": "lemma",
+  "line": 178,
+  "labels": [
+   "prop:limits-and-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EReal.tendsto_coe_nhds_top_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+  "kind": "lemma",
+  "line": 169,
+  "labels": [
+   "prop:limits-and-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "EReal.tendsto_nhds_bot_iff_real",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
@@ -85512,6 +85645,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.Tendsto.atTop_mul_atTop₀",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/AtTopBot/Ring.lean",
+  "kind": "theorem",
+  "line": 28,
+  "labels": [
+   "prop:rules-infinite-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.Tendsto.atTop_mul_const",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/AtTopBot/Field.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:rules-infinite-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.Tendsto.atTop_mul_pos",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Order/Field.lean",
@@ -85572,7 +85731,21 @@
   "line": 125,
   "labels": [
    "prop:continuity-at-point",
+   "prop:limits-and-order",
    "prop:rules-for-function-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.Tendsto.congr'",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/Tendsto.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:limits-and-order"
   ],
   "sha256": null,
   "group": 2,
@@ -85645,13 +85818,13 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Filter.Tendsto.inv_tendsto_atTop",
+  "decl": "Filter.Tendsto.eventually_ne",
   "source": "mathlib",
-  "file": "Mathlib/Topology/Algebra/Order/Field.lean",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
   "kind": "theorem",
-  "line": 81,
+  "line": 732,
   "labels": [
-   "prop:rules-infinite-limits"
+   "thm:algebra-of-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -85692,6 +85865,21 @@
   "labels": [
    "prop:limsup-sequences",
    "thm:limsup-cluster-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.Tendsto.mabs",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Order/Group.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:rules-for-function-limits",
+   "thm:algebra-of-limits",
+   "thm:continuous-functions-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -85882,6 +86070,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.exists_seq_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/AtTopBot/CountablyGenerated.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:function-limits-by-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.generate",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Basic.lean",
@@ -86001,6 +86202,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.le_limsup_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Order/LiminfLimsup.lean",
+  "kind": "theorem",
+  "line": 698,
+  "labels": [
+   "prop:limsup-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.le_pure_iff",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Map.lean",
@@ -86035,6 +86249,19 @@
   "line": 313,
   "labels": [
    "def:tail-sigma-algebra",
+   "prop:limsup-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.limsup_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Order/LiminfLimsup.lean",
+  "kind": "theorem",
+  "line": 667,
+  "labels": [
    "prop:limsup-sequences"
   ],
   "sha256": null,
@@ -86217,7 +86444,8 @@
   "kind": "theorem",
   "line": 67,
   "labels": [
-   "prop:limits-and-order"
+   "prop:limits-and-order",
+   "prop:rules-infinite-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -86250,13 +86478,13 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Filter.tendsto_of_subseq_tendsto",
+  "decl": "Filter.tendsto_sup",
   "source": "mathlib",
-  "file": "Mathlib/Order/Filter/AtTopBot/CountablyGenerated.lean",
+  "file": "Mathlib/Order/Filter/Tendsto.lean",
   "kind": "theorem",
-  "line": 125,
+  "line": 215,
   "labels": [
-   "thm:bolzano-weierstrass-sequences"
+   "prop:rules-for-function-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -88802,6 +89030,19 @@
   "line": 81,
   "labels": [
    "thm:double-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.prod_range_div'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean",
+  "kind": "lemma",
+  "line": 941,
+  "labels": [
+   "ex:telescoping-and-geometric-series"
   ],
   "sha256": null,
   "group": 2,
@@ -103862,6 +104103,19 @@
   "labels": [
    "prop:rules-for-convergent-series",
    "prop:sum-of-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasProd.sigma",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Constructions.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:rules-for-convergent-series"
   ],
   "sha256": null,
   "group": 2,
@@ -125801,7 +126055,9 @@
   "line": 291,
   "labels": [
    "cor:images-of-intervals",
-   "thm:connected-image"
+   "thm:connected-image",
+   "thm:continuous-inverse-interval",
+   "thm:monotone-functions-interval"
   ],
   "sha256": null,
   "group": 2,
@@ -126539,6 +126795,32 @@
   "line": 682,
   "labels": [
    "thm:fundamental-group-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsRealClosed",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsRealClosed/Basic.lean",
+  "kind": "class",
+  "line": 51,
+  "labels": [
+   "ex:zeros-by-bisection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsRealClosed.exists_eq_pow_of_odd",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsRealClosed/Basic.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "ex:continuity-of-roots"
   ],
   "sha256": null,
   "group": 2,
@@ -141690,6 +141972,7 @@
   "kind": "theorem",
   "line": 765,
   "labels": [
+   "thm:bolzano-weierstrass-sequences",
    "thm:cluster-point-subsequence"
   ],
   "sha256": null,
@@ -151474,6 +151757,7 @@
   "kind": "theorem",
   "line": 307,
   "labels": [
+   "cor:parts-and-substitution-riemann",
    "thm:riemann-and-lebesgue-integral"
   ],
   "sha256": null,
@@ -153864,7 +154148,8 @@
   "kind": "lemma",
   "line": 81,
   "labels": [
-   "thm:automatic-continuity"
+   "thm:automatic-continuity",
+   "thm:cauchy-functional-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -163222,6 +163507,7 @@
   "kind": "theorem",
   "line": 374,
   "labels": [
+   "thm:fundamental-theorem-riemann",
    "thm:second-fundamental-theorem-of-calculus"
   ],
   "sha256": null,
@@ -175303,6 +175589,7 @@
   "kind": "theorem",
   "line": 302,
   "labels": [
+   "thm:monotone-functions-interval",
    "thm:monotone-one-sided-limits"
   ],
   "sha256": null,
@@ -175421,6 +175708,7 @@
   "kind": "theorem",
   "line": 230,
   "labels": [
+   "thm:monotone-functions-interval",
    "thm:monotone-one-sided-limits"
   ],
   "sha256": null,
@@ -175480,12 +175768,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Monotone.measurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean",
+  "kind": "theorem",
+  "line": 876,
+  "labels": [
+   "thm:cauchy-functional-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Monotone.rightLim_le_leftLim",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/LeftRightLim.lean",
   "kind": "theorem",
   "line": 267,
   "labels": [
+   "thm:monotone-functions-interval",
    "thm:monotone-one-sided-limits"
   ],
   "sha256": null,
@@ -175580,6 +175882,19 @@
   "labels": [
    "thm:convex-derivative",
    "thm:first-order-criterion-for-convexity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonotoneOn.countable_not_continuousWithinAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Monotone.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:classes-of-riemann-integrable-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -183423,6 +183738,19 @@
   "line": 468,
   "labels": [
    "thm:ordinal-notation-arithmetic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Odd.strictMono_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Basic.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "ex:continuity-of-roots"
   ],
   "sha256": null,
   "group": 2,
@@ -209981,26 +210309,14 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Real.add_one_le_exp",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/Complex/Exponential.lean",
-  "kind": "theorem",
-  "line": 659,
-  "labels": [
-   "thm:exponential-function-real"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "Real.add_one_lt_exp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Exponential.lean",
   "kind": "theorem",
   "line": 650,
   "labels": [
-   "prop:convex-elementary-functions"
+   "prop:convex-elementary-functions",
+   "thm:exponential-function-real"
   ],
   "sha256": null,
   "group": 2,
@@ -210111,6 +210427,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.arctan_inv_2_add_arctan_inv_3",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "ex:arctangent-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.arctan_inv_of_neg",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
@@ -210131,6 +210460,19 @@
   "line": 261,
   "labels": [
    "prop:inverse-trigonometric-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.arctan_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "ex:integrals-by-antiderivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -210413,6 +210755,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.continuous_const_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean",
+  "kind": "lemma",
+  "line": 226,
+  "labels": [
+   "prop:growth-of-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.continuous_mul_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "prop:growth-of-exponential-and-logarithm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.continuous_negMulLog",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
@@ -210432,6 +210800,7 @@
   "kind": "theorem",
   "line": 221,
   "labels": [
+   "ex:continuity-of-roots",
    "prop:exponential-logarithm-powers"
   ],
   "sha256": null,
@@ -210504,6 +210873,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.cos_add_pi_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 468,
+  "labels": [
+   "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.cos_antiperiodic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.cos_arctan",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "ex:arctangent-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.cos_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 545,
+  "labels": [
+   "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.cos_eq_zero_iff",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean",
@@ -210530,11 +210951,37 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.cos_periodic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.cos_pi_div_four",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
   "kind": "theorem",
   "line": 734,
+  "labels": [
+   "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.cos_pi_div_six",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 806,
   "labels": [
    "thm:periods-and-values"
   ],
@@ -210621,6 +211068,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.cos_two_mul'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+  "kind": "theorem",
+  "line": 737,
+  "labels": [
+   "prop:trigonometric-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.cos_two_mul_eq_one_sub",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
@@ -210660,6 +211120,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.cosh_arcosh",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Arcosh.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:hyperbolic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.cosh_bijOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Arcosh.lean",
@@ -210691,6 +211164,19 @@
   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
   "kind": "theorem",
   "line": 863,
+  "labels": [
+   "prop:hyperbolic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.cosh_strictMonoOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/DerivHyp.lean",
+  "kind": "theorem",
+  "line": 427,
   "labels": [
    "prop:hyperbolic-functions"
   ],
@@ -210829,6 +211315,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.eulerMascheroniConstant",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Harmonic/EulerMascheroni.lean",
+  "kind": "def",
+  "line": 134,
+  "labels": [
+   "ex:p-series-and-bertrand-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.exists_int_int_abs_mul_sub_le",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/DiophantineApproximation/Basic.lean",
@@ -210875,6 +211374,7 @@
   "kind": "theorem",
   "line": 221,
   "labels": [
+   "ex:cauchy-products",
    "thm:exponential-function-real"
   ],
   "sha256": null,
@@ -210915,6 +211415,19 @@
   "line": 61,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.exp_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Exponential.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:exponential-function-real"
   ],
   "sha256": null,
   "group": 2,
@@ -211163,6 +211676,7 @@
   "kind": "theorem",
   "line": 267,
   "labels": [
+   "prop:elementary-limits-at-zero",
    "prop:exponential-logarithm-powers",
    "thm:exponential-function-real"
   ],
@@ -211177,6 +211691,7 @@
   "kind": "theorem",
   "line": 54,
   "labels": [
+   "prop:elementary-limits-at-zero",
    "prop:exponential-logarithm-powers",
    "prop:real-logarithm-rules"
   ],
@@ -211191,6 +211706,7 @@
   "kind": "theorem",
   "line": 458,
   "labels": [
+   "prop:elementary-limits-at-zero",
    "prop:exponential-logarithm-powers"
   ],
   "sha256": null,
@@ -211218,6 +211734,19 @@
   "line": 311,
   "labels": [
    "prop:hyperbolic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.hasStrictDerivAt_const_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean",
+  "kind": "theorem",
+  "line": 418,
+  "labels": [
+   "prop:exponentials-to-a-base"
   ],
   "sha256": null,
   "group": 2,
@@ -211407,13 +211936,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.log_div",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:real-logarithm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.log_div_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:exponentials-to-a-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.log_exp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
   "kind": "theorem",
   "line": 77,
   "labels": [
-   "prop:exponential-logarithm-powers"
+   "prop:exponential-logarithm-powers",
+   "prop:real-logarithm-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -211433,6 +211989,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.log_lt_sub_one_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "prop:real-logarithm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.log_mul",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
@@ -211440,6 +212009,19 @@
   "line": 135,
   "labels": [
    "prop:exponential-logarithm-powers",
+   "prop:real-logarithm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.log_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
    "prop:real-logarithm-rules"
   ],
   "sha256": null,
@@ -211585,6 +212167,19 @@
   "line": 155,
   "labels": [
    "lem:entropy-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.mul_logb",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:exponentials-to-a-base"
   ],
   "sha256": null,
   "group": 2,
@@ -211773,6 +212368,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.one_sub_lt_exp_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Exponential.lean",
+  "kind": "lemma",
+  "line": 664,
+  "labels": [
+   "thm:exponential-function-real"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.one_sub_sq_div_two_lt_cos",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
@@ -211786,6 +212394,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.pi_gt_three",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Pi/Bounds.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "ex:elementary-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.pi_lt_d2",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Pi/Bounds.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "ex:elementary-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.pi_pos",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
@@ -211793,6 +212427,19 @@
   "line": 158,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.pow_rpow_inv_natCast",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+  "kind": "theorem",
+  "line": 509,
+  "labels": [
+   "ex:continuity-of-roots"
   ],
   "sha256": null,
   "group": 2,
@@ -211851,13 +212498,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.rpow_add_le_add_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/MeanInequalitiesPow.lean",
+  "kind": "lemma",
+  "line": 240,
+  "labels": [
+   "ex:continuity-of-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.rpow_def_of_pos",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
   "kind": "theorem",
   "line": 50,
   "labels": [
-   "prop:exponential-logarithm-powers"
+   "prop:exponential-logarithm-powers",
+   "prop:exponentials-to-a-base"
   ],
   "sha256": null,
   "group": 2,
@@ -211897,6 +212558,32 @@
   "line": 412,
   "labels": [
    "lem:power-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.rpow_inv_natCast_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+  "kind": "theorem",
+  "line": 513,
+  "labels": [
+   "ex:continuity-of-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.rpow_logb",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:exponentials-to-a-base"
   ],
   "sha256": null,
   "group": 2,
@@ -211975,6 +212662,19 @@
   "line": 231,
   "labels": [
    "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sin_arctan",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "ex:arctangent-formulas"
   ],
   "sha256": null,
   "group": 2,
@@ -212072,11 +212772,50 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.sin_pi_div_four",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 741,
+  "labels": [
+   "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.sin_pi_div_six",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
   "kind": "theorem",
   "line": 817,
+  "labels": [
+   "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sin_pi_div_three",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 831,
+  "labels": [
+   "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sin_pi_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 455,
   "labels": [
    "thm:periods-and-values"
   ],
@@ -212176,6 +212915,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.sinh_arsinh",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Arsinh.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:hyperbolic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.sinh_bijective",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Arsinh.lean",
@@ -212196,6 +212948,19 @@
   "line": 789,
   "labels": [
    "def:hyperbolic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sinh_strictMono",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/DerivHyp.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "prop:hyperbolic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -212247,7 +213012,34 @@
   "kind": "theorem",
   "line": 592,
   "labels": [
-   "lem:cosine-addition"
+   "lem:cosine-addition",
+   "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.strictAnti_eulerMascheroniSeq'",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Harmonic/EulerMascheroni.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "ex:p-series-and-bertrand-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.strictAnti_rpow_of_base_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+  "kind": "lemma",
+  "line": 918,
+  "labels": [
+   "prop:exponentials-to-a-base"
   ],
   "sha256": null,
   "group": 2,
@@ -212280,13 +213072,53 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.strictMonoOn_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "prop:real-logarithm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.strictMonoOn_rpow_Ici_of_exponent_pos",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
   "kind": "theorem",
   "line": 545,
   "labels": [
+   "ex:continuity-of-roots",
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.strictMonoOn_sin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 577,
+  "labels": [
+   "thm:periods-and-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.strictMono_rpow_of_base_gt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+  "kind": "lemma",
+  "line": 907,
+  "labels": [
+   "prop:exponentials-to-a-base"
   ],
   "sha256": null,
   "group": 2,
@@ -212300,6 +213132,19 @@
   "line": 81,
   "labels": [
    "thm:closed-subfields-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sum_le_exp_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Exponential.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "thm:number-e"
   ],
   "sha256": null,
   "group": 2,
@@ -212351,7 +213196,35 @@
   "kind": "theorem",
   "line": 315,
   "labels": [
+   "ex:convergence-tests-applied",
+   "ex:p-series-and-bertrand-series",
    "thm:p-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.summable_pow_div_factorial",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 1106,
+  "labels": [
+   "ex:convergence-tests-applied"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.surjOn_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:real-logarithm-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -212391,6 +213264,19 @@
   "line": 113,
   "labels": [
    "def:hyperbolic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.tanh_artanh",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Artanh.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:hyperbolic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -212501,6 +213387,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.tendsto_harmonic_sub_log",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Harmonic/EulerMascheroni.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "ex:p-series-and-bertrand-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.tendsto_integral_exp_smul_cocompact",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean",
@@ -212527,6 +213426,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.tendsto_log_nhdsGT_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+  "kind": "lemma",
+  "line": 356,
+  "labels": [
+   "prop:real-logarithm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.tendsto_one_add_div_pow_exp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
@@ -212535,6 +213447,19 @@
   "labels": [
    "thm:exponential-limit",
    "thm:number-e"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.tendsto_one_add_div_rpow_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
+  "kind": "lemma",
+  "line": 420,
+  "labels": [
+   "ex:elementary-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -212587,6 +213512,32 @@
   "line": 123,
   "labels": [
    "lem:theta-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.two_mul_cos_mul_cos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+  "kind": "theorem",
+  "line": 671,
+  "labels": [
+   "prop:trigonometric-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.two_mul_sin_mul_cos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+  "kind": "theorem",
+  "line": 675,
+  "labels": [
+   "prop:trigonometric-formulas"
   ],
   "sha256": null,
   "group": 2,
@@ -229722,6 +230673,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictMono.tendsto_atTop",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/AtTopBot/Tendsto.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:limits-and-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictMonoOn.orderIso",
   "source": "mathlib",
   "file": "Mathlib/Order/Hom/Set.lean",
@@ -237170,6 +238134,19 @@
   "line": 449,
   "labels": [
    "prop:path-integral-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TendstoUniformlyOn.tendsto_intervalIntegral_of_continuousOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:uniform-limits-riemann-integral"
   ],
   "sha256": null,
   "group": 2,
@@ -262924,6 +263901,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ciSup_mem_iInter_Icc_of_antitone_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Order/ConditionallyCompletePartialOrder/Indexed.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:nested-intervals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "circleAverage_of_differentiable_on_off_countable",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/MeanValue.lean",
@@ -265107,6 +266097,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuousOn_floor",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Order/Floor.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "ex:limits-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuousOn_iff'",
   "source": "mathlib",
   "file": "Mathlib/Topology/ContinuousOn.lean",
@@ -265634,7 +266637,8 @@
   "line": 118,
   "labels": [
    "prop:bounded-operators",
-   "prop:continuous-homomorphisms"
+   "prop:continuous-homomorphisms",
+   "thm:cauchy-functional-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -268864,6 +269868,7 @@
   "kind": "theorem",
   "line": 103,
   "labels": [
+   "prop:rules-for-the-riemann-integral",
    "thm:first-mean-value-theorem-for-integrals"
   ],
   "sha256": null,
@@ -271560,6 +272565,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "geom_sum_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Field/GeomSum.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "ex:telescoping-and-geometric-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "geometric_hahn_banach_closed_compact",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
@@ -272447,6 +273465,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "hasDerivAt_iff_tendsto_slope_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Deriv/Slope.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:elementary-limits-at-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "hasDerivAt_integral_of_dominated_loc_of_deriv_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/ParametricIntegral.lean",
@@ -272813,6 +273844,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "hasSum_coe_mul_geometric_of_norm_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 720,
+  "labels": [
+   "ex:cauchy-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "hasSum_eulerFunction_pentagonal",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean",
@@ -272832,6 +273876,7 @@
   "kind": "theorem",
   "line": 514,
   "labels": [
+   "ex:telescoping-and-geometric-series",
    "thm:geometric-series"
   ],
   "sha256": null,
@@ -273306,7 +274351,8 @@
   "kind": "theorem",
   "line": 268,
   "labels": [
-   "prop:order-topology-subspace"
+   "prop:order-topology-subspace",
+   "thm:continuous-inverse-interval"
   ],
   "sha256": null,
   "group": 2,
@@ -274116,6 +275162,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "integral_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "ex:integrals-by-antiderivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_one_div_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "ex:riemann-integral-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_one_div_one_add_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "ex:integrals-by-antiderivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "ex:riemann-integral-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "ex:integrals-by-antiderivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "integral_rpow_mul_exp_neg_mul_rpow",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Gamma.lean",
@@ -274123,6 +275234,32 @@
   "line": 46,
   "labels": [
    "prop:integrals-of-exponentials-of-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_sin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "ex:integrals-by-antiderivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_sqrt_one_sub_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean",
+  "kind": "theorem",
+  "line": 662,
+  "labels": [
+   "ex:integrals-by-antiderivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -274630,7 +275767,6 @@
   "kind": "theorem",
   "line": 1150,
   "labels": [
-   "thm:fundamental-theorem-riemann",
    "thm:second-fundamental-theorem-of-calculus"
   ],
   "sha256": null,
@@ -274683,8 +275819,7 @@
   "kind": "theorem",
   "line": 726,
   "labels": [
-   "thm:first-fundamental-theorem-of-calculus",
-   "thm:fundamental-theorem-riemann"
+   "thm:first-fundamental-theorem-of-calculus"
   ],
   "sha256": null,
   "group": 2,
@@ -274723,7 +275858,8 @@
   "kind": "theorem",
   "line": 868,
   "labels": [
-   "lem:integrals-continuous-functions"
+   "lem:integrals-continuous-functions",
+   "thm:fundamental-theorem-riemann"
   ],
   "sha256": null,
   "group": 2,
@@ -274777,6 +275913,19 @@
   "labels": [
    "cor:parts-and-substitution-riemann",
    "thm:integration-by-parts-on-an-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_pos",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "lemma",
+  "line": 1417,
+  "labels": [
+   "prop:rules-for-the-riemann-integral"
   ],
   "sha256": null,
   "group": 2,
@@ -274868,6 +276017,19 @@
   "line": 767,
   "labels": [
    "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.norm_integral_le_of_norm_le_const",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 793,
+  "labels": [
+   "thm:fundamental-theorem-riemann"
   ],
   "sha256": null,
   "group": 2,
@@ -277179,7 +278341,8 @@
   "kind": "theorem",
   "line": 102,
   "labels": [
-   "lem:nonnegative-families"
+   "lem:nonnegative-families",
+   "thm:comparison-test-series"
   ],
   "sha256": null,
   "group": 2,
@@ -278279,7 +279442,9 @@
   "labels": [
    "cor:images-of-intervals",
    "thm:connected-linear-order",
-   "thm:connected-subsets-line"
+   "thm:connected-subsets-line",
+   "thm:continuous-inverse-interval",
+   "thm:monotone-functions-interval"
   ],
   "sha256": null,
   "group": 2,
@@ -283835,6 +285000,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "nhdsWithinLT_sup_nhdsWithinGT",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LeftRight.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:rules-for-function-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "nhdsWithin_le_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/NhdsWithin.lean",
@@ -285215,6 +286393,19 @@
   "file": "Mathlib/Algebra/Order/Ring/Pow.lean",
   "kind": "lemma",
   "line": 99,
+  "labels": [
+   "ex:powers-of-a-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "one_add_mul_self_lt_rpow_one_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
+  "kind": "theorem",
+  "line": 97,
   "labels": [
    "ex:powers-of-a-number"
   ],
@@ -289733,6 +290924,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "summable_geometric_iff_norm_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 527,
+  "labels": [
+   "ex:telescoping-and-geometric-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "summable_geometric_of_norm_lt_one",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
@@ -290516,6 +291720,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tendsto_bdd_div_atTop_nhds_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Order/Field.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "prop:rules-infinite-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tendsto_birkhoffAverage_apply_sub_birkhoffAverage",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
@@ -290568,11 +291785,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "tendsto_exp_div_rpow_atTop",
+  "decl": "tendsto_exp_mul_div_rpow_atTop",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean",
   "kind": "theorem",
-  "line": 124,
+  "line": 132,
   "labels": [
    "prop:growth-of-exponential-and-logarithm"
   ],
@@ -290601,6 +291818,32 @@
   "line": 673,
   "labels": [
    "prop:growth-of-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_floor_left'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Order/Floor.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "ex:limits-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_floor_right'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Order/Floor.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "ex:limits-of-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -290711,6 +291954,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tendsto_nhdsWithin_of_tendsto_nhds_of_eventually_within",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsWithin.lean",
+  "kind": "theorem",
+  "line": 472,
+  "labels": [
+   "prop:rules-for-function-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tendsto_nhds_iff_seq_tendsto",
   "source": "mathlib",
   "file": "Mathlib/Topology/Sequences.lean",
@@ -290733,6 +291989,19 @@
   "line": 277,
   "labels": [
    "prop:cauchy-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_nhds_of_unique_mapClusterPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 873,
+  "labels": [
+   "thm:bolzano-weierstrass-sequences"
   ],
   "sha256": null,
   "group": 2,
@@ -290874,11 +292143,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "tendsto_pow_atTop_nhds_zero_of_lt_one",
+  "decl": "tendsto_pow_atTop_nhds_zero_of_abs_lt_one",
   "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
   "kind": "theorem",
-  "line": 189,
+  "line": 230,
   "labels": [
    "ex:powers-of-a-number"
   ],
@@ -290908,6 +292177,32 @@
   "labels": [
    "prop:growth-of-exponential-and-logarithm",
    "prop:growth-of-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_rpow_neg_atTop",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:growth-of-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_rpow_sub_one_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/RpowTendsto.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "ex:elementary-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -291914,6 +293209,19 @@
   "line": 95,
   "labels": [
    "prop:grad-curl-div"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tsum_coe_mul_geometric_of_norm_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 725,
+  "labels": [
+   "ex:cauchy-products"
   ],
   "sha256": null,
   "group": 2,
@@ -294789,6 +296097,32 @@
   "line": 286,
   "labels": [
    "thm:integral-test-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AntitoneOn.mul_sum_le_integral_le_mul_sum",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SumIntegralComparisons.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:classes-of-riemann-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AntitoneOn.uniform_mesh_darboux_bounds",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SumIntegralComparisons.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:classes-of-riemann-integrable-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -299556,6 +300890,7 @@
   "kind": "theorem",
   "line": 61,
   "labels": [
+   "ex:alternating-harmonic-series",
    "ex:taylor"
   ],
   "sha256": null,
@@ -304462,6 +305797,19 @@
   "line": 213,
   "labels": [
    "cor:length-of-lipschitz-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousOn.eVariationOn_eq_of_image_eq_sphere",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/AreaFormula/Circle.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:length-of-circular-arc"
   ],
   "sha256": null,
   "group": 2,
@@ -315956,6 +317304,19 @@
   "line": 245,
   "labels": [
    "thm:preperiodic-points-of-power-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsPreconnected.eq_exp_sub_smul_of_hasDerivWithinAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/ScalarLinear.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:sine-cosine-differential-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -335539,6 +336900,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Real.abs_sqrt_sub_sqrt_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Real/Sqrt.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "ex:uniform-continuity-on-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Real.continuous_sineIntegral",
   "source": "tauceti",
   "file": "TauCeti/Analysis/SpecialFunctions/SineIntegral.lean",
@@ -335682,6 +337056,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Real.hasDerivAt_artanh",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Artanh.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:hyperbolic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.hasDerivAt_tanh",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Hyperbolic.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:hyperbolic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Real.isCoprime_convNum_convDen",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
@@ -335721,6 +337121,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Real.not_continuousAt_indicator_rat",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/Real/IndicatorRat.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "ex:dirichlet-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Real.odd_sineIntegral",
   "source": "tauceti",
   "file": "TauCeti/Analysis/SpecialFunctions/SineIntegral.lean",
@@ -335728,6 +337141,45 @@
   "line": 89,
   "labels": [
    "lem:sine-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.one_add_inv_pow_lt_exp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Exp/OneAddInvPow.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "thm:number-e"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.one_sub_cos_eq_sq_div_two_mul_sinc_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Trigonometric/Sinc.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:elementary-limits-at-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.one_sub_tanh_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Hyperbolic.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:hyperbolic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -335806,6 +337258,19 @@
   "line": 225,
   "labels": [
    "lem:sine-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.tanh_strictMono",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Hyperbolic.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:hyperbolic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -343592,6 +345057,84 @@
   "labels": [
    "prop:adjoints-and-isometries-of-forms",
    "prop:isometry-groups-of-standard-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BoxIntegral.HasHenstockIntervalIntegral.eq_intervalIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoxIntegral/Oriented/Basic.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "thm:riemann-and-lebesgue-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BoxIntegral.HasHenstockIntervalIntegral.norm_le_of_norm_le_const",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoxIntegral/Oriented/Basic.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "thm:fundamental-theorem-riemann"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BoxIntegral.HenstockIntervalIntegrable.aemeasurable",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoxIntegral/Oriented/Measurable.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:riemann-and-lebesgue-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BoxIntegral.hasDerivWithinAt_henstockPrimitive_of_continuousWithinAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoxIntegral/Oriented/Primitive.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:fundamental-theorem-riemann"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BoxIntegral.hasHenstockIntervalIntegral_sub_of_primitive",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoxIntegral/Oriented/Basic.lean",
+  "kind": "theorem",
+  "line": 533,
+  "labels": [
+   "thm:fundamental-theorem-riemann"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BoxIntegral.hasIntegral_Henstock_of_hasDerivAt_off_countable",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/BoxIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "thm:fundamental-theorem-riemann"
   ],
   "sha256": null,
   "group": 2,
@@ -391165,6 +392708,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.cos_bound_six",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:elementary-limits-at-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.cosh_hyperbolicDist",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean",
@@ -393212,6 +394768,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eVariationOn_eq_lintegral_enorm_derivWithin",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/MetricVariation.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:length-of-circular-arc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eZero",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
@@ -393458,6 +395027,19 @@
   "line": 71,
   "labels": [
    "prop:calkin"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eq_exp_smul_of_hasDerivWithinAt_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/ScalarLinear.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:exponential-function-real"
   ],
   "sha256": null,
   "group": 2,
@@ -399727,6 +401309,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasSum_conditional_nat_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/InfiniteSum/NatInt.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "def:convergent-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasSum_holomorphicCalculus_of_hasFPowerSeriesOnBall",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/PowerSeries.lean",
@@ -401501,6 +403096,32 @@
   "line": 95,
   "labels": [
    "prop:blocks-of-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.intervalIntegral.tendsto_riemannSum",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "thm:riemann-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.intervalIntegral.tendsto_riemannSum_zero_one",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "ex:limits-of-sums-as-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -408601,6 +410222,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.monotone_one_add_inv_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Field/OneAddInvPow.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "thm:number-e"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.monotone_partitionEntropyRate_finiteGeneratingLabel",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/CountablyGenerated.lean",
@@ -415116,6 +416750,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.summable_conditional_nat_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/InfiniteSum/NatInt.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "def:convergent-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.summable_fourierCoeff_of_contDiff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/Decay.lean",
@@ -416594,6 +418241,19 @@
   "line": 219,
   "labels": [
    "prop:homeomorphisms-induced-on-the-annulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.transcendental_exp_of_isAlgebraic",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Transcendental/Lindemann/Corollaries.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:number-e"
   ],
   "sha256": null,
   "group": 2,
@@ -419762,6 +421422,19 @@
   "line": 200,
   "labels": [
    "ex:schauder-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UniformContinuousOn.exists_tendsto_nhdsWithin",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/UniformSpace/Complete.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:uniform-continuity-interval"
   ],
   "sha256": null,
   "group": 2,

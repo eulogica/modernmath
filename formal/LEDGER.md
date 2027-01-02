@@ -27,7 +27,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 94 | 94 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22277 | 10075 | 0 | 32352 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22375 | 10103 | 0 | 32478 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -177,7 +177,7 @@ group.
 | `AbstractSimplicialComplex.top_toPreAbstractSimplicialComplex` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean`, line 259 | `prop:lattice-simplicial-complexes` | Mathlib |  |
 | `Acc.cutExpand` | Mathlib | theorem | `Mathlib/Logic/Hydra.lean`, line 168 | `thm:hydra` | Mathlib |  |
 | `Acc.of_fibration` | Mathlib | theorem | `Mathlib/Logic/Relation.lean`, line 200 | `prop:accessible-points` | Mathlib |  |
-| `AccPt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 289 | `def:accumulation-point` | Mathlib |  |
+| `AccPt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 289 | `def:accumulation-point`, `def:limit-of-function` | Mathlib |  |
 | `AccPt.isSuccLimit` | Mathlib | theorem | `Mathlib/Topology/Order/SuccPred.lean`, line 113 | `prop:order-topology-ordinals` | Mathlib |  |
 | `AccPt.map` | Mathlib | theorem | `Mathlib/Topology/DerivedSet.lean`, line 24 | `prop:derived-sets` | Mathlib |  |
 | `AccPt.nhds_inter` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 65 | `prop:derived-sets-t1`, `prop:preperfect-basic` | Mathlib |  |
@@ -260,6 +260,7 @@ group.
 | `AddCommGrpCat.leftExactFunctorForgetEquivalence` | Mathlib | def | `Mathlib/Algebra/Category/Grp/LeftExactFunctor.lean`, line 125 | `thm:ind-objects-of-an-abelian-category` | Mathlib |  |
 | `AddDissociated.randomisation` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Randomisation.lean`, line 33 | `lem:dissociated-randomisation` | Mathlib |  |
 | `AddMonoidHom.continuous_extension` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 235 | `thm:raikov-completion` | Mathlib |  |
+| `AddMonoidHom.continuous_of_isBounded_nhds_zero` | Mathlib | lemma | `Mathlib/Analysis/Normed/Module/Basic.lean`, line 793 | `thm:cauchy-functional-equations` | Mathlib |  |
 | `AddMonoidHom.extension` | Mathlib | def | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 218 | `thm:raikov-completion`, `thm:weil-completion` | Mathlib |  |
 | `AddMonoidHom.extension_coe` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 230 | `thm:raikov-completion` | Mathlib |  |
 | `AddMonoidHom.toRealLinearMap` | Mathlib | def | `Mathlib/Topology/Instances/RealVectorSpace.lean`, line 39 | `thm:continuous-additive-linear` | Mathlib |  |
@@ -835,7 +836,8 @@ group.
 | `ArzelaAscoli.isCompact_of_equicontinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Ascoli.lean`, line 499 | `thm:arzela-ascoli` | Mathlib |  |
 | `Associated` | Mathlib | def | `Mathlib/Algebra/GroupWithZero/Associated.lean`, line 30 | `def:irreducible-and-prime-elements` | Mathlib |  |
 | `Associates.isAtom_iff` | Mathlib | theorem | `Mathlib/RingTheory/ChainOfDivisors.lean`, line 45 | `prop:irreducible-and-prime-elements` | Mathlib |  |
-| `Asymptotics.IsEquivalent.summable_iff_nat` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 706 | `thm:comparison-test-series` | Mathlib |  |
+| `Asymptotics.isBigO_of_div_tendsto_nhds` | Mathlib | theorem | `Mathlib/Analysis/Asymptotics/Lemmas.lean`, line 550 | `thm:comparison-test-series` | Mathlib |  |
+| `Asymptotics.isBigO_of_div_tendsto_nhds_of_ne_zero` | Mathlib | theorem | `Mathlib/Analysis/Asymptotics/Lemmas.lean`, line 576 | `thm:comparison-test-series` | Mathlib |  |
 | `AugmentedSimplexCategory` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean`, line 35 | `def:augmented-simplex-category` | Mathlib |  |
 | `AugmentedSimplexCategory.associator` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 99 | `prop:ordinal-sum` | Mathlib |  |
 | `AugmentedSimplexCategory.equivAugmentedCosimplicialObject` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean`, line 54 | `prop:augmented-objects-as-functors` | Mathlib |  |
@@ -876,7 +878,7 @@ group.
 | `Basis.piTensorProduct` | Mathlib | def | `Mathlib/LinearAlgebra/PiTensorProduct/Basis.lean`, line 36 | `thm:basis-of-a-tensor-product-of-a-family`, `thm:tensor-algebra-of-free-module` | Mathlib |  |
 | `Basis.piTensorProduct_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/PiTensorProduct/Basis.lean`, line 52 | `thm:basis-of-a-tensor-product-of-a-family`, `thm:tensor-algebra-of-free-module` | Mathlib |  |
 | `Basis.piTensorProduct_repr_tprod_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/PiTensorProduct/Basis.lean`, line 45 | `thm:basis-of-a-tensor-product-of-a-family` | Mathlib |  |
-| `BddAbove` | Mathlib | def | `Mathlib/Order/Bounds/Defs.lean`, line 42 | `def:chain-partial-order`, `def:supremum-ordinals` | Mathlib |  |
+| `BddAbove` | Mathlib | def | `Mathlib/Order/Bounds/Defs.lean`, line 42 | `def:chain-partial-order`, `def:limit-real-sequence`, `def:supremum-ordinals` | Mathlib |  |
 | `Behrend.bound_aux` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 268 | `prop:lattice-points-on-spheres` | Mathlib |  |
 | `Behrend.card_sphere_le_rothNumberNat` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 214 | `prop:lattice-points-on-spheres` | Mathlib |  |
 | `Behrend.roth_lower_bound` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 483 | `thm:behrend` | Mathlib |  |
@@ -932,7 +934,7 @@ group.
 | `BooleanAlgebra.toBiheytingAlgebra` | Mathlib | instance | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 446 | `prop:heyting-examples` | Mathlib |  |
 | `BorelSpace` | Mathlib | class | `Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean`, line 114 | `def:borel-sets` | Mathlib |  |
 | `Bornology` | Mathlib | class | `Mathlib/Topology/Bornology/Basic.lean`, line 52 | `def:bornology` | Mathlib |  |
-| `Bornology.IsBounded` | Mathlib | def | `Mathlib/Topology/Bornology/Basic.lean`, line 101 | `def:bornology` | Mathlib |  |
+| `Bornology.IsBounded` | Mathlib | def | `Mathlib/Topology/Bornology/Basic.lean`, line 101 | `def:bornology`, `def:limit-real-sequence` | Mathlib |  |
 | `Bornology.IsBounded.cthickening` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Thickening.lean`, line 277 | `prop:thickenings` | Mathlib |  |
 | `Bornology.IsBounded.isCompact_closure` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 333 | `thm:heine-borel` | Mathlib |  |
 | `Bornology.IsBounded.subset` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 164 | `prop:bounded-sets` | Mathlib |  |
@@ -1030,12 +1032,14 @@ group.
 | `BoxIntegral.Box.exists_taggedPartition_isHenstock_isSubordinate_homothetic` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Partition/SubboxInduction.lean`, line 103 | `lem:tagged-subdivisions-of-boxes` | Mathlib |  |
 | `BoxIntegral.HasIntegral` | Mathlib | def | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 163 | `def:riemann-integral` | Mathlib |  |
 | `BoxIntegral.Integrable.sum_integral_congr` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 606 | `prop:rules-for-the-riemann-integral` | Mathlib |  |
+| `BoxIntegral.Integrable.to_subbox` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 501 | `prop:rules-for-the-riemann-integral` | Mathlib |  |
 | `BoxIntegral.IntegrationParams.Riemann` | Mathlib | def | `Mathlib/Analysis/BoxIntegral/Partition/Filter.lean`, line 236 | `def:riemann-integral` | Mathlib |  |
 | `BoxIntegral.Prepartition.card_filter_mem_Icc_le` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Partition/Basic.lean`, line 184 | `lem:tagged-subdivisions-of-boxes` | Mathlib |  |
-| `BoxIntegral.integrable_of_bounded_and_ae_continuous` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 748 | `thm:lebesgue-criterion-riemann` | Mathlib |  |
-| `BoxIntegral.integrable_of_bounded_and_ae_continuousWithinAt` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 639 | `thm:classes-of-riemann-integrable-functions` | Mathlib |  |
+| `BoxIntegral.integrable_of_bounded_and_ae_continuousWithinAt` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 639 | `thm:classes-of-riemann-integrable-functions`, `thm:lebesgue-criterion-riemann` | Mathlib |  |
 | `BoxIntegral.integrable_of_continuousOn` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 758 | `thm:classes-of-riemann-integrable-functions` | Mathlib |  |
 | `BoxIntegral.integral_add` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 261 | `prop:rules-for-the-riemann-integral` | Mathlib |  |
+| `BoxIntegral.integral_const` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 300 | `ex:riemann-integral-examples` | Mathlib |  |
+| `BoxIntegral.integral_nonneg` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 349 | `prop:rules-for-the-riemann-integral` | Mathlib |  |
 | `BoxIntegral.integral_smul` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 338 | `prop:rules-for-the-riemann-integral` | Mathlib |  |
 | `BoxIntegral.norm_integral_le_of_le_const` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Basic.lean`, line 371 | `prop:rules-for-the-riemann-integral` | Mathlib |  |
 | `BrauerGroup` | Mathlib | abbrev | `Mathlib/Algebra/BrauerGroup/Defs.lean`, line 103 | `def:brauer-group` | Mathlib |  |
@@ -4831,6 +4835,7 @@ group.
 | `CompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 301 | `def:compact-space` | Mathlib |  |
 | `CompactSpace.lebesgue_number_lemma` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 688 | `thm:lebesgue-number` | Mathlib |  |
 | `CompactSpace.nonempty_sInter` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 308 | `thm:compact-criteria` | Mathlib |  |
+| `CompactSpace.tendsto_subseq` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 307 | `thm:bolzano-weierstrass-sequences` | Mathlib |  |
 | `CompactSpace.uniformContinuous_of_continuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 41 | `thm:heine-cantor` | Mathlib |  |
 | `CompactSpace.uniformEquicontinuous_of_equicontinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 148 | `thm:equicontinuity-evaluation` | Mathlib |  |
 | `CompactT2.ExtremallyDisconnected.projective` | Mathlib | theorem | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 257 | `thm:gleason-projective` | Mathlib |  |
@@ -5261,11 +5266,13 @@ group.
 | `ContinuousAt.continuousWithinAt` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 337 | `prop:relative-continuity` | Mathlib |  |
 | `ContinuousAt.div` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupWithZero.lean`, line 224 | `thm:continuous-functions-rules` | Mathlib |  |
 | `ContinuousAt.eventuallyEq_nhds_iff_eventuallyEq_nhdsNE` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 665 | `prop:coincidence-set` | Mathlib |  |
+| `ContinuousAt.eventually_ne` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 746 | `thm:continuous-functions-rules` | Mathlib |  |
 | `ContinuousAt.inner_bundle` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 112 | `prop:riemannian-metric-continuity` | Mathlib |  |
 | `ContinuousAt.integral_sub_linear_isLittleO_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/FundThmCalculus.lean`, line 95 | `prop:means-over-small-sets` | Mathlib |  |
 | `ContinuousAt.mul` | Mathlib | theorem | `Mathlib/Topology/Algebra/Monoid/Defs.lean`, line 101 | `thm:continuous-functions-rules` | Mathlib |  |
 | `ContinuousAt.ne_iff_eventually_ne` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 645 | `prop:coincidence-set` | Mathlib |  |
 | `ContinuousAt.prodMap` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 363 | `prop:product-continuity` | Mathlib |  |
+| `ContinuousAt.sup` | Mathlib | lemma | `Mathlib/Topology/Order/Lattice.lean`, line 147 | `thm:continuous-functions-rules` | Mathlib |  |
 | `ContinuousAt.tendsto` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 59 | `prop:continuity-at-point` | Mathlib |  |
 | `ContinuousConstSMul.secondCountableTopology` | Mathlib | theorem | `Mathlib/Topology/Algebra/ConstMulAction.lean`, line 658 | `prop:properly-discontinuous-quotient` | Mathlib |  |
 | `ContinuousGeneratedByCat` | Mathlib | structure | `Mathlib/Topology/Convenient/Category.lean`, line 90 | `thm:generated-spaces-localisation` | Mathlib |  |
@@ -5633,7 +5640,7 @@ group.
 | `ContinuousOn.measurableEmbedding` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 865 | `thm:lusin-souslin` | Mathlib |  |
 | `ContinuousOn.mono` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 326 | `prop:relative-continuity` | Mathlib |  |
 | `ContinuousOn.strictMonoOn_of_injOn_Icc'` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 859 | `thm:derivative-inverse-function`, `thm:injective-continuous-order` | Mathlib |  |
-| `ContinuousOn.strictMonoOn_of_injOn_Ioo` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 880 | `thm:continuous-inverse-interval`, `thm:derivative-inverse-function` | Mathlib |  |
+| `ContinuousOn.strictMonoOn_of_injOn_Ioo` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 880 | `thm:derivative-inverse-function` | Mathlib |  |
 | `ContinuousOn.stronglyMeasurable_of_countable_compl` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 854 | `prop:measurability-of-almost-continuous-functions` | Mathlib |  |
 | `ContinuousOn.union_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 885 | `prop:pasting` | Mathlib |  |
 | `ContinuousSMul` | Mathlib | class | `Mathlib/Topology/Algebra/MulAction.lean`, line 43 | `def:g-space`, `def:topological-module`, `def:topological-vector-space` | Mathlib |  |
@@ -6263,6 +6270,9 @@ group.
 | `EReal.negOrderIso` | Mathlib | def | `Mathlib/Data/EReal/Operations.lean`, line 295 | `thm:extended-addition` | Mathlib |  |
 | `EReal.nhds_bot_basis` | Mathlib | theorem | `Mathlib/Topology/Instances/EReal/Lemmas.lean`, line 124 | `thm:extended-real-topology` | Mathlib |  |
 | `EReal.nhds_top_basis` | Mathlib | theorem | `Mathlib/Topology/Instances/EReal/Lemmas.lean`, line 106 | `thm:extended-real-topology` | Mathlib |  |
+| `EReal.tendsto_coe` | Mathlib | theorem | `Mathlib/Topology/Instances/EReal/Lemmas.lean`, line 48 | `prop:limits-and-order` | Mathlib |  |
+| `EReal.tendsto_coe_nhds_bot_iff` | Mathlib | lemma | `Mathlib/Topology/Instances/EReal/Lemmas.lean`, line 178 | `prop:limits-and-order` | Mathlib |  |
+| `EReal.tendsto_coe_nhds_top_iff` | Mathlib | lemma | `Mathlib/Topology/Instances/EReal/Lemmas.lean`, line 169 | `prop:limits-and-order` | Mathlib |  |
 | `EReal.tendsto_nhds_bot_iff_real` | Mathlib | theorem | `Mathlib/Topology/Instances/EReal/Lemmas.lean`, line 136 | `thm:extended-real-topology` | Mathlib |  |
 | `EReal.tendsto_nhds_top_iff_real` | Mathlib | theorem | `Mathlib/Topology/Instances/EReal/Lemmas.lean`, line 117 | `thm:extended-real-topology` | Mathlib |  |
 | `Echelon.Decomposition.rank_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Echelon/Decomposition.lean`, line 64 | `prop:pivots-and-rank` | Mathlib |  |
@@ -6555,20 +6565,24 @@ group.
 | `Filter.NeBot` | Mathlib | class | `Mathlib/Order/Filter/Defs.lean`, line 271 | `def:ultrafilter` | Mathlib |  |
 | `Filter.Product` | Mathlib | def | `Mathlib/Order/Filter/Germ/Basic.lean`, line 91 | `def:ultraproduct` | Mathlib |  |
 | `Filter.Tendsto` | Mathlib | def | `Mathlib/Order/Filter/Defs.lean`, line 416 | `def:filter-convergence`, `def:limit-of-function`, `def:limit-real-sequence`, `def:relative-limit` | Mathlib |  |
+| `Filter.Tendsto.atTop_mul_atTop₀` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/Ring.lean`, line 28 | `prop:rules-infinite-limits` | Mathlib |  |
+| `Filter.Tendsto.atTop_mul_const` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/Field.lean`, line 79 | `prop:rules-infinite-limits` | Mathlib |  |
 | `Filter.Tendsto.atTop_mul_pos` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/Field.lean`, line 41 | `prop:rules-infinite-limits` | Mathlib |  |
 | `Filter.Tendsto.cauchySeq` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 201 | `prop:cauchy-sequences`, `thm:cauchy-criterion-sequences` | Mathlib |  |
 | `Filter.Tendsto.cesaro` | Mathlib | theorem | `Mathlib/Analysis/Asymptotics/SpecificAsymptotics.lean`, line 191 | `thm:stolz-cesaro` | Mathlib |  |
 | `Filter.Tendsto.cesaro_smul` | Mathlib | theorem | `Mathlib/Analysis/Asymptotics/SpecificAsymptotics.lean`, line 176 | `thm:cesaro-abel-regularity` | Mathlib |  |
-| `Filter.Tendsto.comp` | Mathlib | theorem | `Mathlib/Order/Filter/Tendsto.lean`, line 125 | `prop:continuity-at-point`, `prop:rules-for-function-limits` | Mathlib |  |
+| `Filter.Tendsto.comp` | Mathlib | theorem | `Mathlib/Order/Filter/Tendsto.lean`, line 125 | `prop:continuity-at-point`, `prop:limits-and-order`, `prop:rules-for-function-limits` | Mathlib |  |
+| `Filter.Tendsto.congr'` | Mathlib | theorem | `Mathlib/Order/Filter/Tendsto.lean`, line 107 | `prop:limits-and-order` | Mathlib |  |
 | `Filter.Tendsto.const_mul` | Mathlib | theorem | `Mathlib/Topology/Algebra/Monoid/Defs.lean`, line 132 | `thm:algebra-of-limits` | Mathlib |  |
 | `Filter.Tendsto.continuousAt_of_equicontinuousAt` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 920 | `thm:equicontinuous-closure` | Mathlib |  |
 | `Filter.Tendsto.continuous_of_equicontinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 928 | `thm:equicontinuous-closure` | Mathlib |  |
 | `Filter.Tendsto.dist` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean`, line 259 | `prop:distance-function` | Mathlib |  |
 | `Filter.Tendsto.div` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupWithZero.lean`, line 189 | `prop:rules-for-function-limits`, `thm:algebra-of-limits` | Mathlib |  |
-| `Filter.Tendsto.inv_tendsto_atTop` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/Field.lean`, line 81 | `prop:rules-infinite-limits` | Mathlib |  |
+| `Filter.Tendsto.eventually_ne` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 732 | `thm:algebra-of-limits` | Mathlib |  |
 | `Filter.Tendsto.inv_tendsto_nhdsGT_zero` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/Field.lean`, line 84 | `prop:rules-infinite-limits` | Mathlib |  |
 | `Filter.Tendsto.isCompact_insert_range` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 641 | `prop:compact-sets` | Mathlib |  |
 | `Filter.Tendsto.limsup_eq` | Mathlib | theorem | `Mathlib/Topology/Order/LiminfLimsup.lean`, line 160 | `prop:limsup-sequences`, `thm:limsup-cluster-points` | Mathlib |  |
+| `Filter.Tendsto.mabs` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/Group.lean`, line 68 | `prop:rules-for-function-limits`, `thm:algebra-of-limits`, `thm:continuous-functions-rules` | Mathlib |  |
 | `Filter.Tendsto.mapClusterPt` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 175 | `prop:limit-sets-by-sequences`, `prop:map-limits` | Mathlib |  |
 | `Filter.Tendsto.mul` | Mathlib | theorem | `Mathlib/Topology/Algebra/Monoid/Defs.lean`, line 78 | `prop:rules-for-function-limits`, `thm:algebra-of-limits` | Mathlib |  |
 | `Filter.Tendsto.sup_nhds` | Mathlib | lemma | `Mathlib/Topology/Order/Lattice.lean`, line 94 | `prop:topological-lattice-constructions` | Mathlib |  |
@@ -6583,6 +6597,7 @@ group.
 | `Filter.empty_mem_iff_bot` | Mathlib | theorem | `Mathlib/Order/Filter/Basic.lean`, line 399 | `thm:number-of-ultrafilters` | Mathlib |  |
 | `Filter.eq_principal_of_finite` | Mathlib | theorem | `Mathlib/Order/Filter/Finite.lean`, line 236 | `prop:filter-generation` | Mathlib |  |
 | `Filter.exists_antitone_basis` | Mathlib | theorem | `Mathlib/Order/Filter/CountablyGenerated.lean`, line 142 | `prop:first-countable` | Mathlib |  |
+| `Filter.exists_seq_tendsto` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/CountablyGenerated.lean`, line 55 | `prop:function-limits-by-sequences` | Mathlib |  |
 | `Filter.generate` | Mathlib | def | `Mathlib/Order/Filter/Basic.lean`, line 170 | `prop:filter-generation` | Mathlib |  |
 | `Filter.generate_neBot_iff` | Mathlib | theorem | `Mathlib/Order/Filter/Bases/Finite.lean`, line 59 | `prop:filter-generation` | Mathlib |  |
 | `Filter.hyperfilter` | Mathlib | def | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 100 | `def:hyperreals`, `lem:ultrafilter-lemma` | Mathlib |  |
@@ -6592,9 +6607,11 @@ group.
 | `Filter.le_def` | Mathlib | theorem | `Mathlib/Order/Filter/Defs.lean`, line 188 | `def:filter-convergence` | Mathlib |  |
 | `Filter.le_generate_iff` | Mathlib | theorem | `Mathlib/Order/Filter/Basic.lean`, line 179 | `prop:filter-generation` | Mathlib |  |
 | `Filter.le_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 349 | `prop:filter-convergence` | Mathlib |  |
+| `Filter.le_limsup_iff` | Mathlib | theorem | `Mathlib/Order/LiminfLimsup.lean`, line 698 | `prop:limsup-sequences` | Mathlib |  |
 | `Filter.le_pure_iff` | Mathlib | theorem | `Mathlib/Order/Filter/Map.lean`, line 840 | `prop:discrete-indiscrete` | Mathlib |  |
 | `Filter.limsup` | Mathlib | def | `Mathlib/Order/LiminfLimsup.lean`, line 75 | `def:limit-superior`, `def:tail-sigma-algebra` | Mathlib |  |
 | `Filter.limsup_eq_iInf_iSup_of_nat` | Mathlib | theorem | `Mathlib/Order/LiminfLimsup.lean`, line 313 | `def:tail-sigma-algebra`, `prop:limsup-sequences` | Mathlib |  |
+| `Filter.limsup_le_iff` | Mathlib | theorem | `Mathlib/Order/LiminfLimsup.lean`, line 667 | `prop:limsup-sequences` | Mathlib |  |
 | `Filter.limsup_le_limsup` | Mathlib | theorem | `Mathlib/Order/LiminfLimsup.lean`, line 172 | `prop:limsup-sequences` | Mathlib |  |
 | `Filter.map` | Mathlib | def | `Mathlib/Order/Filter/Defs.lean`, line 407 | `def:filter-convergence` | Mathlib |  |
 | `Filter.map_add_atTop_eq` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/Archimedean.lean`, line 164 | `lem:translation-invariant-filters` | Mathlib |  |
@@ -6608,10 +6625,10 @@ group.
 | `Filter.self_mem_codiscreteWithin` | Mathlib | theorem | `Mathlib/Topology/DiscreteSubset.lean`, line 293 | `prop:codiscrete-sets` | Mathlib |  |
 | `Filter.tendsto_atTop_atTop` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/Basic.lean`, line 194 | `def:limit-real-sequence` | Mathlib |  |
 | `Filter.tendsto_atTop_atTop_of_monotone'` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/Tendsto.lean`, line 156 | `thm:monotone-sequences` | Mathlib |  |
-| `Filter.tendsto_atTop_mono'` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/Tendsto.lean`, line 67 | `prop:limits-and-order` | Mathlib |  |
+| `Filter.tendsto_atTop_mono'` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/Tendsto.lean`, line 67 | `prop:limits-and-order`, `prop:rules-infinite-limits` | Mathlib |  |
 | `Filter.tendsto_atTop_mul_right_of_le'` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/Group.lean`, line 50 | `prop:rules-infinite-limits` | Mathlib |  |
 | `Filter.tendsto_iff_seq_tendsto` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/CountablyGenerated.lean`, line 84 | `prop:function-limits-by-sequences` | Mathlib |  |
-| `Filter.tendsto_of_subseq_tendsto` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/CountablyGenerated.lean`, line 125 | `thm:bolzano-weierstrass-sequences` | Mathlib |  |
+| `Filter.tendsto_sup` | Mathlib | theorem | `Mathlib/Order/Filter/Tendsto.lean`, line 215 | `prop:rules-for-function-limits` | Mathlib |  |
 | `Fin.Embedding.exists_embedding_disjoint_range_of_add_le_ENat_card` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Embedding.lean`, line 44 | `prop:extending-finite-injections` | Mathlib |  |
 | `Fin.Embedding.restrictSurjective_of_le_ENatCard` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Embedding.lean`, line 82 | `prop:extending-finite-injections` | Mathlib |  |
 | `Fin.addRothNumber_eq_rothNumberNat` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 447 | `prop:roth-number-residue-classes` | Mathlib |  |
@@ -6807,6 +6824,7 @@ group.
 | `Finset.pow_right_strictMonoOn` | Mathlib | lemma | `Mathlib/Geometry/Group/Growth/LinearLowerBound.lean`, line 68 | `thm:powers-of-finite-sets` | Mathlib |  |
 | `Finset.pow_ssubset_pow_succ_of_pow_ne_closure` | Mathlib | lemma | `Mathlib/Geometry/Group/Growth/LinearLowerBound.lean`, line 31 | `thm:powers-of-finite-sets` | Mathlib |  |
 | `Finset.prod_prod_bipartiteAbove_eq_prod_prod_bipartiteBelow` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 81 | `thm:double-counting` | Mathlib |  |
+| `Finset.prod_range_div'` | Mathlib | lemma | `Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean`, line 941 | `ex:telescoping-and-geometric-series` | Mathlib |  |
 | `Finset.rado_selection` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 67 | `thm:rado-selection` | Mathlib |  |
 | `Finset.rado_selection_subtype` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 91 | `thm:rado-selection` | Mathlib |  |
 | `Finset.ruzsa_covering_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/RuzsaCovering.lean`, line 35 | `lem:ruzsa-covering` | Mathlib |  |
@@ -7959,6 +7977,7 @@ group.
 | `HasOpenLowerSections.lowerHemicontinuous` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 1082 | `prop:open-lower-sections` | Mathlib |  |
 | `HasProd` | Mathlib | def | `Mathlib/Topology/Algebra/InfiniteSum/Defs.lean`, line 107 | `def:convergent-series`, `def:has-sum` | Mathlib |  |
 | `HasProd.mul` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Basic.lean`, line 314 | `prop:rules-for-convergent-series`, `prop:sum-of-summable` | Mathlib |  |
+| `HasProd.sigma` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Constructions.lean`, line 113 | `prop:rules-for-convergent-series` | Mathlib |  |
 | `HasProd.tendsto_prod_nat` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean`, line 48 | `prop:summable-series`, `thm:rearrangement-absolutely-convergent-series` | Mathlib |  |
 | `HasProd.tprod_eq` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Defs.lean`, line 336 | `def:tsum` | Mathlib |  |
 | `HasProd.unique` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Defs.lean`, line 331 | `def:tsum` | Mathlib |  |
@@ -9634,7 +9653,7 @@ group.
 | `IsPreconnected.closure` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 282 | `prop:connected-closure` | Mathlib |  |
 | `IsPreconnected.iUnion_of_chain` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 228 | `prop:connected-unions` | Mathlib |  |
 | `IsPreconnected.iUnion_of_reflTransGen` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 186 | `prop:connected-unions` | Mathlib |  |
-| `IsPreconnected.image` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 291 | `cor:images-of-intervals`, `thm:connected-image` | Mathlib |  |
+| `IsPreconnected.image` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 291 | `cor:images-of-intervals`, `thm:connected-image`, `thm:continuous-inverse-interval`, `thm:monotone-functions-interval` | Mathlib |  |
 | `IsPreconnected.infinite_of_nontrivial` | Mathlib | theorem | `Mathlib/Topology/Separation/Connected.lean`, line 38 | `prop:connected-t1` | Mathlib |  |
 | `IsPreconnected.inter_derivedSet_nonempty` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 117 | `prop:derived-sets-t1` | Mathlib |  |
 | `IsPreconnected.ordConnected` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 206 | `thm:connected-linear-order` | Mathlib |  |
@@ -9691,6 +9710,8 @@ group.
 | `IsQuotientCoveringMap.ker_monodromyPerm` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 623 | `thm:covering-homotopy`, `thm:fundamental-group-orbit-space` | Mathlib |  |
 | `IsQuotientCoveringMap.monodromy_toPermFiber` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 585 | `thm:fundamental-group-orbit-space` | Mathlib |  |
 | `IsQuotientCoveringMap.unop_fundamentalGroupToMulOpposite_smul` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 682 | `thm:fundamental-group-orbit-space` | Mathlib |  |
+| `IsRealClosed` | Mathlib | class | `Mathlib/FieldTheory/IsRealClosed/Basic.lean`, line 51 | `ex:zeros-by-bisection` | Mathlib |  |
+| `IsRealClosed.exists_eq_pow_of_odd` | Mathlib | theorem | `Mathlib/FieldTheory/IsRealClosed/Basic.lean`, line 81 | `ex:continuity-of-roots` | Mathlib |  |
 | `IsReduced` | Mathlib | class | `Mathlib/Algebra/GroupWithZero/Basic.lean`, line 191 | `def:radical-of-an-ideal` | Mathlib |  |
 | `IsRegularCardinalOrder` | Mathlib | class | `Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean`, line 49 | `prop:club-enumeration` | Mathlib |  |
 | `IsRegularLocalRing` | Mathlib | class | `Mathlib/RingTheory/RegularLocalRing/Defs.lean`, line 52 | `def:regular-local-ring` | Mathlib |  |
@@ -10844,7 +10865,7 @@ group.
 | `MapClusterPt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 284 | `def:cluster-point` | Mathlib |  |
 | `MapClusterPt.exists_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 758 | `prop:limit-sets-by-sequences`, `thm:cluster-point-subsequence` | Mathlib |  |
 | `MapClusterPt.of_comp` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 178 | `prop:limit-sets-by-sequences` | Mathlib |  |
-| `MapClusterPt.tendsto_subseq` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 765 | `thm:cluster-point-subsequence` | Mathlib |  |
+| `MapClusterPt.tendsto_subseq` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 765 | `thm:bolzano-weierstrass-sequences`, `thm:cluster-point-subsequence` | Mathlib |  |
 | `Mathlib.Tactic.Hessenberg.charpoly_eq_hessCharpoly` | Mathlib | theorem | `Mathlib/Tactic/Hessenberg/Charpoly.lean`, line 424 | `thm:hessenberg-form-and-characteristic-polynomial` | Mathlib |  |
 | `Mathlib.Tactic.Hessenberg.hessP_succ` | Mathlib | theorem | `Mathlib/Tactic/Hessenberg/Charpoly.lean`, line 139 | `thm:hessenberg-form-and-characteristic-polynomial` | Mathlib |  |
 | `Mathlib.Tactic.Hessenberg.hessP_zero` | Mathlib | theorem | `Mathlib/Tactic/Hessenberg/Charpoly.lean`, line 136 | `thm:hessenberg-form-and-characteristic-polynomial` | Mathlib |  |
@@ -11592,7 +11613,7 @@ group.
 | `MeasureTheory.Content.outerMeasure_eq_iInf` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Content.lean`, line 258 | `thm:measure-from-content` | Mathlib |  |
 | `MeasureTheory.Content.outerMeasure_interior_compacts` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Content.lean`, line 262 | `thm:measure-from-content` | Mathlib |  |
 | `MeasureTheory.Content.regular` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/Content.lean`, line 376 | `thm:measure-from-content` | Mathlib |  |
-| `MeasureTheory.ContinuousOn.hasBoxIntegral` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Integrability.lean`, line 307 | `thm:riemann-and-lebesgue-integral` | Mathlib |  |
+| `MeasureTheory.ContinuousOn.hasBoxIntegral` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Integrability.lean`, line 307 | `cor:parts-and-substitution-riemann`, `thm:riemann-and-lebesgue-integral` | Mathlib |  |
 | `MeasureTheory.Dieudonne.measure` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Dieudonne.lean`, line 87 | `prop:dieudonne-measure` | Mathlib |  |
 | `MeasureTheory.Dieudonne.measure_eq_one_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Dieudonne.lean`, line 118 | `prop:dieudonne-measure` | Mathlib |  |
 | `MeasureTheory.Dieudonne.measure_eq_zero_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Dieudonne.lean`, line 122 | `prop:dieudonne-measure` | Mathlib |  |
@@ -11774,7 +11795,7 @@ group.
 | `MeasureTheory.Measure.AbsolutelyContinuous.map` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/AbsolutelyContinuous.lean`, line 88 | `prop:absolute-continuity` | Mathlib |  |
 | `MeasureTheory.Measure.AbsolutelyContinuous.prod` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Prod.lean`, line 422 | `prop:rules-for-product-measures` | Mathlib |  |
 | `MeasureTheory.Measure.AbsolutelyContinuous.trans` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/AbsolutelyContinuous.lean`, line 85 | `prop:absolute-continuity` | Mathlib |  |
-| `MeasureTheory.Measure.AddMonoidHom.continuous_of_measurable` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Haar/NormedSpace.lean`, line 81 | `thm:automatic-continuity` | Mathlib |  |
+| `MeasureTheory.Measure.AddMonoidHom.continuous_of_measurable` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Haar/NormedSpace.lean`, line 81 | `thm:automatic-continuity`, `thm:cauchy-functional-equations` | Mathlib |  |
 | `MeasureTheory.Measure.HaveLebesgueDecomposition` | Mathlib | class | `Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean`, line 65 | `def:radon-nikodym-derivative` | Mathlib |  |
 | `MeasureTheory.Measure.InnerRegular` | Mathlib | class | `Mathlib/MeasureTheory/Measure/Regular.lean`, line 329 | `def:regular-measure` | Mathlib |  |
 | `MeasureTheory.Measure.InnerRegular.map_of_continuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Regular.lean`, line 737 | `prop:regular-measures-and-continuous-maps` | Mathlib |  |
@@ -12489,7 +12510,7 @@ group.
 | `MeasureTheory.integral_divergence_prod_Icc_of_hasFDerivAt_off_countable_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean`, line 428 | `cor:green-theorem-for-rectangles` | Mathlib |  |
 | `MeasureTheory.integral_empiricalMeasure_eq_birkhoffaverage` | Mathlib | lemma | `Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean`, line 71 | `prop:birkhoff-sums-of-measures`, `prop:orbit-averages-of-measures` | Mathlib |  |
 | `MeasureTheory.integral_eq_lintegral_pos_part_sub_lintegral_neg_part` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 486 | `def:integrable-function` | Mathlib |  |
-| `MeasureTheory.integral_eq_of_hasDerivAt_off_countable_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean`, line 374 | `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
+| `MeasureTheory.integral_eq_of_hasDerivAt_off_countable_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean`, line 374 | `thm:fundamental-theorem-riemann`, `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
 | `MeasureTheory.integral_eq_setToFun` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 191 | `ex:operators-from-set-functions` | Mathlib |  |
 | `MeasureTheory.integral_eq_zero_of_hasDerivAt_of_integrable` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1099 | `thm:fundamental-theorem-for-improper-integrals` | Mathlib |  |
 | `MeasureTheory.integral_eq_zero_of_mul_left_eq_neg` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Integral.lean`, line 121 | `prop:integrals-for-invariant-measures-on-groups` | Mathlib |  |
@@ -13413,7 +13434,7 @@ group.
 | `Monotone.ae_differentiableAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Monotone.lean`, line 213 | `thm:derivatives-of-monotone-functions` | Mathlib |  |
 | `Monotone.ae_hasDerivAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Monotone.lean`, line 137 | `thm:derivatives-of-monotone-functions` | Mathlib |  |
 | `Monotone.ciSup_mem_iInter_Icc_of_antitone` | Mathlib | theorem | `Mathlib/Order/ConditionallyCompletePartialOrder/Indexed.lean`, line 148 | `thm:nested-intervals` | Mathlib |  |
-| `Monotone.continuousAt_iff_leftLim_eq_rightLim` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 302 | `thm:monotone-one-sided-limits` | Mathlib |  |
+| `Monotone.continuousAt_iff_leftLim_eq_rightLim` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 302 | `thm:monotone-functions-interval`, `thm:monotone-one-sided-limits` | Mathlib |  |
 | `Monotone.continuous_of_denseRange` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneContinuity.lean`, line 254 | `prop:monotone-dense-image` | Mathlib |  |
 | `Monotone.continuous_of_surjective` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneContinuity.lean`, line 262 | `thm:monotone-functions-interval` | Mathlib |  |
 | `Monotone.countable_not_continuousAt` | Mathlib | theorem | `Mathlib/Topology/Order/Monotone.lean`, line 168 | `thm:monotone-discontinuities`, `thm:monotone-functions-interval` | Mathlib |  |
@@ -13422,12 +13443,13 @@ group.
 | `Monotone.expGrowthSup_comp` | Mathlib | lemma | `Mathlib/Analysis/Asymptotics/ExpGrowth.lean`, line 419 | `lem:growth-rates-along-sequences` | Mathlib |  |
 | `Monotone.le_leftLim` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 244 | `thm:monotone-one-sided-limits` | Mathlib |  |
 | `Monotone.leftLim_eq_sSup` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 225 | `thm:monotone-one-sided-limits` | Mathlib |  |
-| `Monotone.leftLim_le` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 230 | `thm:monotone-one-sided-limits` | Mathlib |  |
+| `Monotone.leftLim_le` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 230 | `thm:monotone-functions-interval`, `thm:monotone-one-sided-limits` | Mathlib |  |
 | `Monotone.leftOrdContinuous` | Mathlib | theorem | `Mathlib/Topology/Order/Monotone.lean`, line 195 | `prop:monotone-maps-suprema` | Mathlib |  |
 | `Monotone.locallyIntegrable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 705 | `prop:rules-for-locally-integrable-functions` | Mathlib |  |
 | `Monotone.map_csSup_of_continuousAt` | Mathlib | theorem | `Mathlib/Topology/Order/Monotone.lean`, line 228 | `prop:monotone-maps-suprema` | Mathlib |  |
 | `Monotone.map_limsup_of_continuousAt` | Mathlib | theorem | `Mathlib/Topology/Order/LiminfLimsup.lean`, line 505 | `thm:limsup-cluster-points` | Mathlib |  |
-| `Monotone.rightLim_le_leftLim` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 267 | `thm:monotone-one-sided-limits` | Mathlib |  |
+| `Monotone.measurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean`, line 876 | `thm:cauchy-functional-equations` | Mathlib |  |
+| `Monotone.rightLim_le_leftLim` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 267 | `thm:monotone-functions-interval`, `thm:monotone-one-sided-limits` | Mathlib |  |
 | `Monotone.tendstoLocallyUniformly_of_forall_tendsto` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Dini.lean`, line 54 | `thm:dini` | Mathlib |  |
 | `Monotone.tendstoUniformlyOn_of_forall_tendsto` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Dini.lean`, line 97 | `thm:dini` | Mathlib |  |
 | `Monotone.tendstoUniformly_of_forall_tendsto` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Dini.lean`, line 88 | `thm:dini` | Mathlib |  |
@@ -13435,6 +13457,7 @@ group.
 | `MonotoneOn.ae_differentiableWithinAt_of_mem` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Monotone.lean`, line 221 | `thm:derivatives-of-monotone-functions` | Mathlib |  |
 | `MonotoneOn.boundedVariationOn` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 1141 | `prop:rules-for-the-variation-of-functions` | Mathlib |  |
 | `MonotoneOn.convexOn_of_deriv` | Mathlib | theorem | `Mathlib/Analysis/Convex/Deriv.lean`, line 36 | `thm:convex-derivative`, `thm:first-order-criterion-for-convexity` | Mathlib |  |
+| `MonotoneOn.countable_not_continuousWithinAt` | Mathlib | theorem | `Mathlib/Topology/Order/Monotone.lean`, line 156 | `thm:classes-of-riemann-integrable-functions` | Mathlib |  |
 | `MonotoneOn.derivWithin_nonneg` | Mathlib | lemma | `Mathlib/Analysis/Calculus/Deriv/Slope.lean`, line 176 | `thm:convex-derivative`, `thm:derivative-monotone` | Mathlib |  |
 | `MonotoneOn.eVariationOn_eq` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 1110 | `prop:rules-for-the-variation-of-functions` | Mathlib |  |
 | `MonotoneOn.intervalIntegrable_deriv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean`, line 92 | `thm:derivatives-of-monotone-functions` | Mathlib |  |
@@ -14033,6 +14056,7 @@ group.
 | `ONote.split_dvd` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 711 | `thm:ordinal-notation-arithmetic` | Mathlib |  |
 | `ONote.sub` | Mathlib | def | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 390 | `def:ordinal-notation-arithmetic` | Mathlib |  |
 | `ONote.sub_nf` | Mathlib | instance | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 468 | `thm:ordinal-notation-arithmetic` | Mathlib |  |
+| `Odd.strictMono_pow` | Mathlib | lemma | `Mathlib/Algebra/Order/Ring/Basic.lean`, line 191 | `ex:continuity-of-roots` | Mathlib |  |
 | `OneOneEquiv` | Mathlib | def | `Mathlib/Computability/Reduce.lean`, line 135 | `def:many-one-reducibility` | Mathlib |  |
 | `OneOneEquiv.le_congr_left` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 211 | `prop:many-one-preorder` | Mathlib |  |
 | `OneOneEquiv.le_congr_right` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 215 | `prop:many-one-preorder` | Mathlib |  |
@@ -16059,8 +16083,7 @@ group.
 | `Real.Icc_mem_vitaliFamily_at_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/OneDim.lean`, line 31 | `prop:examples-of-vitali-families` | Mathlib |  |
 | `Real.Lp.fourierTransformCLM` | Mathlib | def | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 536 | `def:fourier-transform` | Mathlib |  |
 | `Real.Lp_add_le` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalities.lean`, line 961 | `thm:minkowski-sums` | Mathlib |  |
-| `Real.add_one_le_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/Exponential.lean`, line 659 | `thm:exponential-function-real` | Mathlib |  |
-| `Real.add_one_lt_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/Exponential.lean`, line 650 | `prop:convex-elementary-functions` | Mathlib |  |
+| `Real.add_one_lt_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/Exponential.lean`, line 650 | `prop:convex-elementary-functions`, `thm:exponential-function-real` | Mathlib |  |
 | `Real.arccos` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean`, line 277 | `def:inverse-trigonometric-functions` | Mathlib |  |
 | `Real.arccos_eq_pi_div_two_sub_arcsin` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean`, line 280 | `prop:inverse-trigonometric-functions` | Mathlib |  |
 | `Real.arcosh` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Arcosh.lean`, line 61 | `prop:hyperbolic-functions` | Mathlib |  |
@@ -16069,8 +16092,10 @@ group.
 | `Real.arctan_add` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 288 | `prop:inverse-trigonometric-functions` | Mathlib |  |
 | `Real.arctan_add_eq_add_pi` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 299 | `prop:inverse-trigonometric-functions` | Mathlib |  |
 | `Real.arctan_add_eq_sub_pi` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 309 | `prop:inverse-trigonometric-functions` | Mathlib |  |
+| `Real.arctan_inv_2_add_arctan_inv_3` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 329 | `ex:arctangent-formulas` | Mathlib |  |
 | `Real.arctan_inv_of_neg` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 267 | `prop:inverse-trigonometric-functions` | Mathlib |  |
 | `Real.arctan_inv_of_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 261 | `prop:inverse-trigonometric-functions` | Mathlib |  |
+| `Real.arctan_one` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 203 | `ex:integrals-by-antiderivatives` | Mathlib |  |
 | `Real.arith_mean_le_rpow_mean` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalitiesPow.lean`, line 83 | `thm:power-means` | Mathlib |  |
 | `Real.arsinh` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Arsinh.lean`, line 54 | `prop:hyperbolic-functions` | Mathlib |  |
 | `Real.artanh_eq_half_log` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Artanh.lean`, line 55 | `prop:hyperbolic-functions` | Mathlib |  |
@@ -16092,28 +16117,39 @@ group.
 | `Real.circleAverage_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 337 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.circleAverage_zero_one_congr_inv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 174 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.closedBall_eq_Icc` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1189 | `ex:metric-spaces` | Mathlib |  |
+| `Real.continuous_const_rpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean`, line 226 | `prop:growth-of-sequences` | Mathlib |  |
+| `Real.continuous_mul_log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 44 | `prop:growth-of-exponential-and-logarithm` | Mathlib |  |
 | `Real.continuous_negMulLog` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 185 | `lem:entropy-function` | Mathlib |  |
-| `Real.continuous_rpow_const` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean`, line 221 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.continuous_rpow_const` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean`, line 221 | `ex:continuity-of-roots`, `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.continuous_sinc` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Sinc.lean`, line 90 | `prop:elementary-limits-at-zero` | Mathlib |  |
 | `Real.convergent` | Mathlib | def | `Mathlib/NumberTheory/DiophantineApproximation/Basic.lean`, line 350 | `def:continued-fraction-expansion` | Mathlib |  |
 | `Real.convexOn_log_Gamma` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean`, line 111 | `thm:bohr-mollerup` | Mathlib |  |
 | `Real.cos_add` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 646 | `lem:cosine-addition` | Mathlib |  |
 | `Real.cos_add_cos` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 661 | `prop:trigonometric-formulas` | Mathlib |  |
+| `Real.cos_add_pi_div_two` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 468 | `thm:periods-and-values` | Mathlib |  |
+| `Real.cos_antiperiodic` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 310 | `thm:periods-and-values` | Mathlib |  |
+| `Real.cos_arctan` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 151 | `ex:arctangent-formulas` | Mathlib |  |
+| `Real.cos_eq_one_iff` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 545 | `thm:periods-and-values` | Mathlib |  |
 | `Real.cos_eq_zero_iff` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean`, line 302 | `thm:periods-and-values` | Mathlib |  |
 | `Real.cos_neg` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 640 | `lem:cosine-addition` | Mathlib |  |
+| `Real.cos_periodic` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 312 | `thm:periods-and-values` | Mathlib |  |
 | `Real.cos_pi_div_four` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 734 | `thm:periods-and-values` | Mathlib |  |
+| `Real.cos_pi_div_six` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 806 | `thm:periods-and-values` | Mathlib |  |
 | `Real.cos_pi_div_three` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 792 | `thm:periods-and-values` | Mathlib |  |
 | `Real.cos_pi_div_two` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 135 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.cos_pi_sub` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 336 | `lem:cosine-addition` | Mathlib |  |
 | `Real.cos_pos_of_mem_Ioo` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 475 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.cos_sub_cos` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 664 | `prop:trigonometric-formulas` | Mathlib |  |
 | `Real.cos_two_mul` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 734 | `prop:trigonometric-formulas` | Mathlib |  |
+| `Real.cos_two_mul'` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 737 | `prop:trigonometric-formulas` | Mathlib |  |
 | `Real.cos_two_mul_eq_one_sub` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 740 | `prop:trigonometric-formulas` | Mathlib |  |
 | `Real.cosh` | Mathlib | def | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 107 | `def:hyperbolic-functions` | Mathlib |  |
 | `Real.cosh_add` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 818 | `prop:hyperbolic-functions` | Mathlib |  |
+| `Real.cosh_arcosh` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Arcosh.lean`, line 77 | `prop:hyperbolic-functions` | Mathlib |  |
 | `Real.cosh_bijOn` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Arcosh.lean`, line 196 | `prop:hyperbolic-functions` | Mathlib |  |
 | `Real.cosh_eq` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 802 | `def:hyperbolic-functions` | Mathlib |  |
 | `Real.cosh_sq_sub_sinh_sq` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 863 | `prop:hyperbolic-functions` | Mathlib |  |
+| `Real.cosh_strictMonoOn` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/DerivHyp.lean`, line 427 | `prop:hyperbolic-functions` | Mathlib |  |
 | `Real.diam_Icc` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 733 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.diam_Ico` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 736 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.diam_Ioc` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 739 | `prop:bounded-real-sets` | Mathlib |  |
@@ -16124,13 +16160,15 @@ group.
 | `Real.dist_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1164 | `ex:metric-spaces` | Mathlib |  |
 | `Real.ediam_eq` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 694 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.eq_Gamma_of_log_convex` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean`, line 307 | `thm:bohr-mollerup` | Mathlib |  |
+| `Real.eulerMascheroniConstant` | Mathlib | def | `Mathlib/NumberTheory/Harmonic/EulerMascheroni.lean`, line 134 | `ex:p-series-and-bertrand-series` | Mathlib |  |
 | `Real.exists_int_int_abs_mul_sub_le` | Mathlib | theorem | `Mathlib/NumberTheory/DiophantineApproximation/Basic.lean`, line 97 | `ex:conservative-maps`, `prop:dirichlet-returns-of-rotations` | Mathlib |  |
 | `Real.exists_seq_rat_strictAnti_tendsto` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 91 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.exists_seq_rat_strictMono_tendsto` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 87 | `prop:rationals-irrationals-dense` | Mathlib |  |
-| `Real.exp_add` | Mathlib | theorem | `Mathlib/Analysis/Complex/Exponential.lean`, line 221 | `thm:exponential-function-real` | Mathlib |  |
+| `Real.exp_add` | Mathlib | theorem | `Mathlib/Analysis/Complex/Exponential.lean`, line 221 | `ex:cauchy-products`, `thm:exponential-function-real` | Mathlib |  |
 | `Real.exp_bound'` | Mathlib | theorem | `Mathlib/Analysis/Complex/Exponential.lean`, line 549 | `thm:number-e` | Mathlib |  |
 | `Real.exp_eq_exp_ℝ` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exponential.lean`, line 214 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.exp_log` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 61 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.exp_neg` | Mathlib | theorem | `Mathlib/Analysis/Complex/Exponential.lean`, line 267 | `thm:exponential-function-real` | Mathlib |  |
 | `Real.exp_strictMono` | Mathlib | theorem | `Mathlib/Analysis/Complex/Exponential.lean`, line 326 | `prop:exponential-logarithm-powers`, `thm:exponential-function-real` | Mathlib |  |
 | `Real.fourier_eq` | Mathlib | lemma | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 434 | `def:fourier-transform` | Mathlib |  |
 | `Real.fourier_iteratedFDeriv` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransformDeriv.lean`, line 723 | `prop:fourier-schwartz` | Mathlib |  |
@@ -16149,11 +16187,12 @@ group.
 | `Real.hasDerivAt_arsinh` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Arsinh.lean`, line 166 | `prop:hyperbolic-functions` | Mathlib |  |
 | `Real.hasDerivAt_cos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean`, line 372 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.hasDerivAt_cosh` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/DerivHyp.lean`, line 352 | `prop:hyperbolic-functions` | Mathlib |  |
-| `Real.hasDerivAt_exp` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean`, line 267 | `prop:exponential-logarithm-powers`, `thm:exponential-function-real` | Mathlib |  |
-| `Real.hasDerivAt_log` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean`, line 54 | `prop:exponential-logarithm-powers`, `prop:real-logarithm-rules` | Mathlib |  |
-| `Real.hasDerivAt_rpow_const` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean`, line 458 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.hasDerivAt_exp` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean`, line 267 | `prop:elementary-limits-at-zero`, `prop:exponential-logarithm-powers`, `thm:exponential-function-real` | Mathlib |  |
+| `Real.hasDerivAt_log` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean`, line 54 | `prop:elementary-limits-at-zero`, `prop:exponential-logarithm-powers`, `prop:real-logarithm-rules` | Mathlib |  |
+| `Real.hasDerivAt_rpow_const` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean`, line 458 | `prop:elementary-limits-at-zero`, `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.hasDerivAt_sin` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean`, line 331 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.hasDerivAt_sinh` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/DerivHyp.lean`, line 311 | `prop:hyperbolic-functions` | Mathlib |  |
+| `Real.hasStrictDerivAt_const_rpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean`, line 418 | `prop:exponentials-to-a-base` | Mathlib |  |
 | `Real.hasSum_cos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Series.lean`, line 100 | `thm:sine-cosine-differential-equation` | Mathlib |  |
 | `Real.hasSum_pow_div_log_of_abs_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean`, line 363 | `ex:taylor` | Mathlib |  |
 | `Real.hasSum_sin` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Series.lean`, line 105 | `ex:taylor`, `thm:sine-cosine-differential-equation` | Mathlib |  |
@@ -16168,9 +16207,13 @@ group.
 | `Real.isScalarTower` | Mathlib | instance | `Mathlib/Topology/Instances/RealVectorSpace.lean`, line 59 | `thm:continuous-additive-linear` | Mathlib |  |
 | `Real.isTopologicalBasis_Ioo_rat` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 34 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.iteratedFDeriv_fourier` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransformDeriv.lean`, line 715 | `prop:fourier-schwartz` | Mathlib |  |
-| `Real.log_exp` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 77 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.log_div` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 140 | `prop:real-logarithm-rules` | Mathlib |  |
+| `Real.log_div_log` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Base.lean`, line 50 | `prop:exponentials-to-a-base` | Mathlib |  |
+| `Real.log_exp` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 77 | `prop:exponential-logarithm-powers`, `prop:real-logarithm-rules` | Mathlib |  |
 | `Real.log_le_sub_one_of_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 309 | `prop:real-logarithm-rules` | Mathlib |  |
+| `Real.log_lt_sub_one_of_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 262 | `prop:real-logarithm-rules` | Mathlib |  |
 | `Real.log_mul` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 135 | `prop:exponential-logarithm-powers`, `prop:real-logarithm-rules` | Mathlib |  |
+| `Real.log_one` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 109 | `prop:real-logarithm-rules` | Mathlib |  |
 | `Real.log_rpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 494 | `prop:real-logarithm-rules` | Mathlib |  |
 | `Real.logb` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Log/Base.lean`, line 47 | `prop:exponentials-to-a-base` | Mathlib |  |
 | `Real.logb_mul` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Base.lean`, line 88 | `prop:exponentials-to-a-base` | Mathlib |  |
@@ -16182,6 +16225,7 @@ group.
 | `Real.mul_exp_neg_le_exp_neg_one` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exp.lean`, line 219 | `lem:entropy-function` | Mathlib |  |
 | `Real.mul_le_sin` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean`, line 84 | `lem:twisted-moments-uniform`, `prop:one-minus-zeta` | Mathlib |  |
 | `Real.mul_log_neg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 155 | `lem:entropy-function` | Mathlib |  |
+| `Real.mul_logb` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Base.lean`, line 116 | `prop:exponentials-to-a-base` | Mathlib |  |
 | `Real.mul_lt_sin` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean`, line 74 | `prop:elementary-limits-at-zero` | Mathlib |  |
 | `Real.mul_rpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 476 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.negMulLog_lt_one_sub_self` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 229 | `lem:entropy-function` | Mathlib |  |
@@ -16196,22 +16240,30 @@ group.
 | `Real.ofDigits_digits` | Mathlib | theorem | `Mathlib/Analysis/Real/OfDigits.lean`, line 158 | `prop:binary-digits-as-itineraries` | Mathlib |  |
 | `Real.ofDigits_eq_sum_add_ofDigits` | Mathlib | theorem | `Mathlib/Analysis/Real/OfDigits.lean`, line 87 | `prop:cylinders-and-dyadic-arcs` | Mathlib |  |
 | `Real.one_sub_inv_le_log_of_pos` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 314 | `prop:real-logarithm-rules` | Mathlib |  |
+| `Real.one_sub_lt_exp_neg` | Mathlib | lemma | `Mathlib/Analysis/Complex/Exponential.lean`, line 664 | `thm:exponential-function-real` | Mathlib |  |
 | `Real.one_sub_sq_div_two_lt_cos` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean`, line 120 | `prop:elementary-limits-at-zero` | Mathlib |  |
+| `Real.pi_gt_three` | Mathlib | theorem | `Mathlib/Analysis/Real/Pi/Bounds.lean`, line 151 | `ex:elementary-limits` | Mathlib |  |
+| `Real.pi_lt_d2` | Mathlib | theorem | `Mathlib/Analysis/Real/Pi/Bounds.lean`, line 163 | `ex:elementary-limits` | Mathlib |  |
 | `Real.pi_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 158 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.pow_rpow_inv_natCast` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 509 | `ex:continuity-of-roots` | Mathlib |  |
 | `Real.qaryEntropy` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`, line 214 | `thm:fano-inequality` | Mathlib |  |
 | `Real.range_exp` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exp.lean`, line 331 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.rank_rat_real` | Mathlib | lemma | `Mathlib/LinearAlgebra/Complex/FiniteDimensional.lean`, line 69 | `ex:reals-over-the-rationals` | Mathlib |  |
 | `Real.rpow_add` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 207 | `prop:exponential-logarithm-powers` | Mathlib |  |
-| `Real.rpow_def_of_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 50 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.rpow_add_le_add_rpow` | Mathlib | lemma | `Mathlib/Analysis/MeanInequalitiesPow.lean`, line 240 | `ex:continuity-of-roots` | Mathlib |  |
+| `Real.rpow_def_of_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 50 | `prop:exponential-logarithm-powers`, `prop:exponentials-to-a-base` | Mathlib |  |
 | `Real.rpow_eq_const_mul_integral` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 340 | `lem:power-integrals` | Mathlib |  |
 | `Real.rpow_eq_const_mul_integral_rpowIntegrandNeg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 484 | `lem:power-integrals` | Mathlib |  |
 | `Real.rpow_eq_const_mul_integral_rpowIntegrand₁₂` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 412 | `lem:power-integrals` | Mathlib |  |
+| `Real.rpow_inv_natCast_pow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 513 | `ex:continuity-of-roots` | Mathlib |  |
+| `Real.rpow_logb` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Base.lean`, line 150 | `prop:exponentials-to-a-base` | Mathlib |  |
 | `Real.rpow_mul` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 414 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.rpow_natCast` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 61 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.sin_add` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 633 | `lem:cosine-addition` | Mathlib |  |
 | `Real.sin_add_pi_div_two` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 462 | `thm:periods-and-values` | Mathlib |  |
 | `Real.sin_add_sin` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 655 | `prop:trigonometric-formulas` | Mathlib |  |
 | `Real.sin_antiperiodic` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 231 | `thm:periods-and-values` | Mathlib |  |
+| `Real.sin_arctan` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 148 | `ex:arctangent-formulas` | Mathlib |  |
 | `Real.sin_eq_sqrt_one_sub_cos_sq` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 493 | `lem:cosine-addition` | Mathlib |  |
 | `Real.sin_eq_zero_iff` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 526 | `thm:periods-and-values` | Mathlib |  |
 | `Real.sin_gt_sub_cube` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean`, line 151 | `prop:elementary-limits-at-zero` | Mathlib |  |
@@ -16219,7 +16271,10 @@ group.
 | `Real.sin_neg` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 631 | `lem:cosine-addition` | Mathlib |  |
 | `Real.sin_periodic` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 233 | `thm:periods-and-values` | Mathlib |  |
 | `Real.sin_pi` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 217 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.sin_pi_div_four` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 741 | `thm:periods-and-values` | Mathlib |  |
 | `Real.sin_pi_div_six` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 817 | `thm:periods-and-values` | Mathlib |  |
+| `Real.sin_pi_div_three` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 831 | `thm:periods-and-values` | Mathlib |  |
+| `Real.sin_pi_div_two` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 455 | `thm:periods-and-values` | Mathlib |  |
 | `Real.sin_pi_sub` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 253 | `lem:cosine-addition` | Mathlib |  |
 | `Real.sin_pos_of_pos_of_lt_pi` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 411 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.sin_sq_add_cos_sq` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 704 | `prop:exponential-logarithm-powers` | Mathlib |  |
@@ -16227,23 +16282,34 @@ group.
 | `Real.sin_two_mul` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 743 | `prop:trigonometric-formulas` | Mathlib |  |
 | `Real.sinh` | Mathlib | def | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 101 | `def:hyperbolic-functions` | Mathlib |  |
 | `Real.sinh_add` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 798 | `prop:hyperbolic-functions` | Mathlib |  |
+| `Real.sinh_arsinh` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Arsinh.lean`, line 75 | `prop:hyperbolic-functions` | Mathlib |  |
 | `Real.sinh_bijective` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Arsinh.lean`, line 91 | `prop:hyperbolic-functions` | Mathlib |  |
 | `Real.sinh_eq` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 789 | `def:hyperbolic-functions` | Mathlib |  |
+| `Real.sinh_strictMono` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/DerivHyp.lean`, line 389 | `prop:hyperbolic-functions` | Mathlib |  |
 | `Real.smoothTransition` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean`, line 147 | `lem:smooth-step-function` | Mathlib |  |
 | `Real.smoothTransition.contDiff` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean`, line 206 | `lem:smooth-step-function` | Mathlib |  |
 | `Real.smul_map_diagonal_volume_pi` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 359 | `thm:lebesgue-measure-on-euclidean-space` | Mathlib |  |
-| `Real.strictAntiOn_cos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 592 | `lem:cosine-addition` | Mathlib |  |
+| `Real.strictAntiOn_cos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 592 | `lem:cosine-addition`, `thm:periods-and-values` | Mathlib |  |
+| `Real.strictAnti_eulerMascheroniSeq'` | Mathlib | lemma | `Mathlib/NumberTheory/Harmonic/EulerMascheroni.lean`, line 91 | `ex:p-series-and-bertrand-series` | Mathlib |  |
+| `Real.strictAnti_rpow_of_base_lt_one` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 918 | `prop:exponentials-to-a-base` | Mathlib |  |
 | `Real.strictConcaveOn_negMulLog` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 223 | `lem:entropy-function` | Mathlib |  |
 | `Real.strictConcaveOn_rpow` | Mathlib | lemma | `Mathlib/Analysis/Convex/SpecificFunctions/Pow.lean`, line 71 | `prop:convex-elementary-functions` | Mathlib |  |
-| `Real.strictMonoOn_rpow_Ici_of_exponent_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 545 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.strictMonoOn_log` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 251 | `prop:real-logarithm-rules` | Mathlib |  |
+| `Real.strictMonoOn_rpow_Ici_of_exponent_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 545 | `ex:continuity-of-roots`, `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.strictMonoOn_sin` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 577 | `thm:periods-and-values` | Mathlib |  |
+| `Real.strictMono_rpow_of_base_gt_one` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 907 | `prop:exponentials-to-a-base` | Mathlib |  |
 | `Real.subfield_eq_of_closed` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 81 | `thm:closed-subfields-complex` | Mathlib |  |
+| `Real.sum_le_exp_of_nonneg` | Mathlib | theorem | `Mathlib/Analysis/Complex/Exponential.lean`, line 275 | `thm:number-e` | Mathlib |  |
 | `Real.summable_nat_pow_inv` | Mathlib | theorem | `Mathlib/Analysis/PSeries.lean`, line 322 | `cor:p-series-integer` | Mathlib |  |
 | `Real.summable_nat_rpow_inv` | Mathlib | theorem | `Mathlib/Analysis/PSeries.lean`, line 278 | `thm:p-series` | Mathlib |  |
 | `Real.summable_one_div_nat_pow` | Mathlib | theorem | `Mathlib/Analysis/PSeries.lean`, line 328 | `cor:p-series-integer` | Mathlib |  |
-| `Real.summable_one_div_nat_rpow` | Mathlib | theorem | `Mathlib/Analysis/PSeries.lean`, line 315 | `thm:p-series` | Mathlib |  |
+| `Real.summable_one_div_nat_rpow` | Mathlib | theorem | `Mathlib/Analysis/PSeries.lean`, line 315 | `ex:convergence-tests-applied`, `ex:p-series-and-bertrand-series`, `thm:p-series` | Mathlib |  |
+| `Real.summable_pow_div_factorial` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 1106 | `ex:convergence-tests-applied` | Mathlib |  |
+| `Real.surjOn_log` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 96 | `prop:real-logarithm-rules` | Mathlib |  |
 | `Real.tan` | Mathlib | def | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 91 | `def:inverse-trigonometric-functions` | Mathlib |  |
 | `Real.tanOrderIso` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 115 | `def:inverse-trigonometric-functions` | Mathlib |  |
 | `Real.tanh` | Mathlib | def | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 113 | `def:hyperbolic-functions` | Mathlib |  |
+| `Real.tanh_artanh` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Artanh.lean`, line 90 | `prop:hyperbolic-functions` | Mathlib |  |
 | `Real.tanh_bijOn` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Artanh.lean`, line 166 | `prop:hyperbolic-functions` | Mathlib |  |
 | `Real.tanh_eq` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 831 | `def:hyperbolic-functions` | Mathlib |  |
 | `Real.tendsto_arctan_atBot` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean`, line 195 | `prop:inverse-trigonometric-functions` | Mathlib |  |
@@ -16252,13 +16318,18 @@ group.
 | `Real.tendsto_exp_atBot` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exp.lean`, line 234 | `thm:exponential-function-real` | Mathlib |  |
 | `Real.tendsto_exp_atTop` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exp.lean`, line 212 | `thm:exponential-function-real` | Mathlib |  |
 | `Real.tendsto_exp_div_pow_atTop` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exp.lean`, line 260 | `ex:derivatives` | Mathlib |  |
+| `Real.tendsto_harmonic_sub_log` | Mathlib | lemma | `Mathlib/NumberTheory/Harmonic/EulerMascheroni.lean`, line 156 | `ex:p-series-and-bertrand-series` | Mathlib |  |
 | `Real.tendsto_integral_exp_smul_cocompact` | Mathlib | theorem | `Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean`, line 207 | `thm:riemann-lebesgue-lemma` | Mathlib |  |
 | `Real.tendsto_log_atTop` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 353 | `prop:real-logarithm-rules` | Mathlib |  |
+| `Real.tendsto_log_nhdsGT_zero` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 356 | `prop:real-logarithm-rules` | Mathlib |  |
 | `Real.tendsto_one_add_div_pow_exp` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean`, line 444 | `thm:exponential-limit`, `thm:number-e` | Mathlib |  |
+| `Real.tendsto_one_add_div_rpow_exp` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean`, line 420 | `ex:elementary-limits` | Mathlib |  |
 | `Real.tendsto_one_add_pow_exp_of_tendsto` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean`, line 437 | `thm:exponential-limit` | Mathlib |  |
 | `Real.tendsto_sum_pi_div_four` | Mathlib | theorem | `Mathlib/Analysis/Real/Pi/Leibniz.lean`, line 27 | `ex:special-sums-fourier-series` | Mathlib |  |
 | `Real.tendsto_sum_range_one_div_nat_succ_atTop` | Mathlib | theorem | `Mathlib/Analysis/PSeries.lean`, line 359 | `thm:harmonic-series` | Mathlib |  |
 | `Real.tsum_exp_neg_mul_int_sq` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gaussian/PoissonSummation.lean`, line 123 | `lem:theta-dirichlet-character` | Mathlib |  |
+| `Real.two_mul_cos_mul_cos` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 671 | `prop:trigonometric-formulas` | Mathlib |  |
+| `Real.two_mul_sin_mul_cos` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 675 | `prop:trigonometric-formulas` | Mathlib |  |
 | `Real.two_mul_sin_mul_sin` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 667 | `prop:trigonometric-formulas` | Mathlib |  |
 | `Real.volume_Icc` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 87 | `thm:lebesgue-measure` | Mathlib |  |
 | `Real.volume_Icc_pi` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 236 | `thm:lebesgue-measure-on-euclidean-space` | Mathlib |  |
@@ -17572,6 +17643,7 @@ group.
 | `StrictMono.lt_iff_lt` | Mathlib | theorem | `Mathlib/Order/Monotone/Basic.lean`, line 402 | `prop:normal-function-basic` | Mathlib |  |
 | `StrictMono.not_bddAbove_range_of_wellFoundedLT` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 292 | `prop:increasing-well-ordered` | Mathlib |  |
 | `StrictMono.range_inj_of_wellFoundedLT` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 258 | `prop:increasing-well-ordered` | Mathlib |  |
+| `StrictMono.tendsto_atTop` | Mathlib | theorem | `Mathlib/Order/Filter/AtTopBot/Tendsto.lean`, line 84 | `prop:limits-and-order` | Mathlib |  |
 | `StrictMonoOn.orderIso` | Mathlib | def | `Mathlib/Order/Hom/Set.lean`, line 140 | `thm:continuous-inverse-interval` | Mathlib |  |
 | `StrictMonoOn.strictConvexOn_of_deriv` | Mathlib | theorem | `Mathlib/Analysis/Convex/Deriv.lean`, line 157 | `thm:convex-derivative`, `thm:first-order-criterion-for-convexity` | Mathlib |  |
 | `StrongConvexOn` | Mathlib | def | `Mathlib/Analysis/Convex/Strong.lean`, line 117 | `def:strongly-convex-function` | Mathlib |  |
@@ -18141,6 +18213,7 @@ group.
 | `TendstoUniformlyOn.tendstoLocallyUniformlyOn` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean`, line 88 | `prop:uniform-convergence` | Mathlib |  |
 | `TendstoUniformlyOn.tendsto_at` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 154 | `prop:uniform-convergence` | Mathlib |  |
 | `TendstoUniformlyOn.tendsto_circleIntegral_of_continuousOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleIntegral.lean`, line 449 | `prop:path-integral-properties` | Mathlib |  |
+| `TendstoUniformlyOn.tendsto_intervalIntegral_of_continuousOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DominatedConvergence.lean`, line 183 | `thm:uniform-limits-riemann-integral` | Mathlib |  |
 | `TendstoUniformlyOn.uniformCauchySeqOn` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 462 | `prop:uniform-convergence` | Mathlib |  |
 | `TendstoUniformlyOnFilter` | Mathlib | def | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 74 | `def:uniform-convergence` | Mathlib |  |
 | `TendstoUniformlyOnFilter.mono_left` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 164 | `prop:uniform-convergence` | Mathlib |  |
@@ -20105,6 +20178,7 @@ group.
 | `char_dvd_card_solutions_of_sum_lt` | Mathlib | theorem | `Mathlib/FieldTheory/ChevalleyWarning.lean`, line 109 | `thm:chevalley-warning` | Mathlib |  |
 | `charpoly_leftMulMatrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Minpoly.lean`, line 75 | `thm:trace-norm-minimal-polynomial` | Mathlib |  |
 | `chartedSpaceSelf` | Mathlib | instance | `Mathlib/Geometry/Manifold/ChartedSpace.lean`, line 342 | `prop:smooth-manifold-constructions` | Mathlib |  |
+| `ciSup_mem_iInter_Icc_of_antitone_Icc` | Mathlib | theorem | `Mathlib/Order/ConditionallyCompletePartialOrder/Indexed.lean`, line 159 | `thm:nested-intervals` | Mathlib |  |
 | `circleAverage_of_differentiable_on_off_countable` | Mathlib | theorem | `Mathlib/Analysis/Complex/MeanValue.lean`, line 93 | `cor:holomorphic-mean-value` | Mathlib |  |
 | `circleIntegral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CircleIntegral.lean`, line 435 | `def:path-integral` | Mathlib |  |
 | `circleIntegral.integral_eq_zero_of_hasDerivWithinAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleIntegral.lean`, line 599 | `prop:path-integral-properties` | Mathlib |  |
@@ -20272,6 +20346,7 @@ group.
 | `continuousOn_cfc_setProd` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 253 | `cor:functional-calculus-parameters`, `thm:functional-calculus-jointly-continuous` | Mathlib |  |
 | `continuousOn_closure_inter_setOf` | Mathlib | lemma | `Mathlib/Topology/Separation/Regular.lean`, line 301 | `prop:regular-continuity` | Mathlib |  |
 | `continuousOn_extendFrom` | Mathlib | theorem | `Mathlib/Topology/ExtendFrom.lean`, line 63 | `thm:extension-by-continuity` | Mathlib |  |
+| `continuousOn_floor` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/Floor.lean`, line 88 | `ex:limits-of-functions` | Mathlib |  |
 | `continuousOn_iff'` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 129 | `prop:relative-continuity` | Mathlib |  |
 | `continuousOn_iff_continuous_domRestrict` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 110 | `prop:subspace-maps` | Mathlib |  |
 | `continuousOn_iff_isClosed` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 155 | `prop:relative-continuity` | Mathlib |  |
@@ -20312,7 +20387,7 @@ group.
 | `continuous_inner` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Continuous.lean`, line 63 | `prop:inner-product-norm` | Mathlib |  |
 | `continuous_le_dom` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 793 | `prop:continuity-comparison` | Mathlib |  |
 | `continuous_le_rng` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 798 | `prop:continuity-comparison` | Mathlib |  |
-| `continuous_of_continuousAt_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 118 | `prop:bounded-operators`, `prop:continuous-homomorphisms` | Mathlib |  |
+| `continuous_of_continuousAt_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 118 | `prop:bounded-operators`, `prop:continuous-homomorphisms`, `thm:cauchy-functional-equations` | Mathlib |  |
 | `continuous_of_cover_nhds` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 163 | `prop:pasting` | Mathlib |  |
 | `continuous_of_discreteTopology` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 334 | `prop:continuity-comparison` | Mathlib |  |
 | `continuous_of_indiscreteTopology` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 303 | `prop:continuity-comparison` | Mathlib |  |
@@ -20559,7 +20634,7 @@ group.
 | `exists_eq_const_mul_intervalIntegral_of_nonneg_of_monotoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean`, line 187 | `thm:second-mean-value-theorem-for-integrals` | Mathlib |  |
 | `exists_eq_const_mul_setIntegral_of_ae_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/MeanValue.lean`, line 38 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
 | `exists_eq_const_mul_setIntegral_of_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/MeanValue.lean`, line 116 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
-| `exists_eq_interval_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalAverage.lean`, line 103 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
+| `exists_eq_interval_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalAverage.lean`, line 103 | `prop:rules-for-the-riemann-integral`, `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
 | `exists_eq_sum_perm_of_mem_doublyStochastic` | Mathlib | lemma | `Mathlib/Analysis/Convex/Birkhoff.lean`, line 149 | `thm:birkhoff-von-neumann`, `thm:decomposition-into-permutation-matrices` | Mathlib |  |
 | `exists_extension_norm_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 43 | `thm:hahn-banach` | Mathlib |  |
 | `exists_extension_of_le_sublinear` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/Extension.lean`, line 158 | `thm:hahn-banach-sublinear` | Mathlib |  |
@@ -20765,6 +20840,7 @@ group.
 | `genericPoints.equiv` | Mathlib | def | `Mathlib/Topology/Sober.lean`, line 331 | `prop:generic-points-components` | Mathlib |  |
 | `geom_series_eq_inverse` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 478 | `prop:neumann-series` | Mathlib |  |
 | `geom_series_mul_neg` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 451 | `thm:powers-tending-to-zero` | Mathlib |  |
+| `geom_sum_eq` | Mathlib | theorem | `Mathlib/Algebra/Field/GeomSum.lean`, line 43 | `ex:telescoping-and-geometric-series` | Mathlib |  |
 | `geometric_hahn_banach_closed_compact` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 218 | `thm:separation` | Mathlib |  |
 | `geometric_hahn_banach_compact_closed` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 198 | `thm:locally-convex-separation` | Mathlib |  |
 | `geometric_hahn_banach_open` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 95 | `thm:locally-convex-separation`, `thm:separation` | Mathlib |  |
@@ -20833,6 +20909,7 @@ group.
 | `hasCardinalLT_iUnion` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/HasCardinalLT.lean`, line 176 | `prop:regular-singular-cardinals` | Mathlib |  |
 | `hasDerivAt_exp_smul_const` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exponential.lean`, line 382 | `thm:exponential-derivative`, `thm:uniformly-continuous-semigroup` | Mathlib |  |
 | `hasDerivAt_exp_smul_const'` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exponential.lean`, line 386 | `prop:von-neumann-equation`, `thm:exponential-derivative` | Mathlib |  |
+| `hasDerivAt_iff_tendsto_slope_zero` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/Slope.lean`, line 82 | `prop:elementary-limits-at-zero` | Mathlib |  |
 | `hasDerivAt_integral_of_dominated_loc_of_deriv_le` | Mathlib | theorem | `Mathlib/Analysis/Calculus/ParametricIntegral.lean`, line 571 | `thm:integrals-with-parameter` | Mathlib |  |
 | `hasDerivAt_pow` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/Pow.lean`, line 140 | `prop:holomorphic-rules` | Mathlib |  |
 | `hasDerivAt_taylorWithinEval_succ` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Taylor.lean`, line 226 | `prop:taylor-polynomial-derivatives` | Mathlib |  |
@@ -20861,8 +20938,9 @@ group.
 | `hasStrictFDerivAt_norm_sq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Calculus.lean`, line 198 | `ex:frechet-derivative` | Mathlib |  |
 | `hasStrictFDerivAt_of_hasFDerivAt_of_continuousAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 834 | `thm:continuous-derivatives` | Mathlib |  |
 | `hasStrictFDerivAt_uncurry_coprod` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Partial.lean`, line 62 | `thm:partial-derivatives` | Mathlib |  |
+| `hasSum_coe_mul_geometric_of_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 720 | `ex:cauchy-products` | Mathlib |  |
 | `hasSum_eulerFunction_pentagonal` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean`, line 114 | `thm:pentagonal-number-theorem-analytic` | Mathlib |  |
-| `hasSum_geometric_of_abs_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 514 | `thm:geometric-series` | Mathlib |  |
+| `hasSum_geometric_of_abs_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 514 | `ex:telescoping-and-geometric-series`, `thm:geometric-series` | Mathlib |  |
 | `hasSum_geometric_of_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 498 | `ex:p-adic-series`, `thm:geometric-series-normed-ring` | Mathlib |  |
 | `hasSum_iff_tendsto_nat_of_nonneg` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/ENNReal.lean`, line 576 | `lem:nonnegative-families`, `thm:comparison-test-series` | Mathlib |  |
 | `hasSum_one_div_nat_pow_mul_cos` | Mathlib | theorem | `Mathlib/NumberTheory/ZetaValues.lean`, line 358 | `ex:classical-fourier-series` | Mathlib |  |
@@ -20898,7 +20976,7 @@ group.
 | `induced_compose` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 502 | `prop:initial-topologies` | Mathlib |  |
 | `induced_orderTopology` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 308 | `prop:order-topology-subspace` | Mathlib |  |
 | `induced_orderTopology'` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 300 | `prop:order-topology-subspace` | Mathlib |  |
-| `induced_topology_le_preorder` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 268 | `prop:order-topology-subspace` | Mathlib |  |
+| `induced_topology_le_preorder` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 268 | `prop:order-topology-subspace`, `thm:continuous-inverse-interval` | Mathlib |  |
 | `induced_topology_pure` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 142 | `prop:ultrafilter-space` | Mathlib |  |
 | `inducing_iInf_to_pi` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 1232 | `prop:product-subspaces` | Mathlib |  |
 | `inducing_pullbackTotalSpaceEmbedding` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Constructions.lean`, line 281 | `prop:pullback-bundles` | Mathlib |  |
@@ -20960,7 +21038,14 @@ group.
 | `integral_comp_polarCoord_symm` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/PolarCoord.lean`, line 141 | `ex:polar-coordinates` | Mathlib |  |
 | `integral_exp_neg_mul_rpow` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Gamma.lean`, line 72 | `prop:integrals-of-exponentials-of-powers` | Mathlib |  |
 | `integral_gaussian` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean`, line 210 | `ex:polar-coordinates` | Mathlib |  |
+| `integral_log` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean`, line 308 | `ex:integrals-by-antiderivatives` | Mathlib |  |
+| `integral_one_div_of_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean`, line 229 | `ex:riemann-integral-examples` | Mathlib |  |
+| `integral_one_div_one_add_sq` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean`, line 347 | `ex:integrals-by-antiderivatives` | Mathlib |  |
+| `integral_pow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean`, line 173 | `ex:riemann-integral-examples` | Mathlib |  |
+| `integral_rpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean`, line 147 | `ex:integrals-by-antiderivatives` | Mathlib |  |
 | `integral_rpow_mul_exp_neg_mul_rpow` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Gamma.lean`, line 46 | `prop:integrals-of-exponentials-of-powers` | Mathlib |  |
+| `integral_sin` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean`, line 315 | `ex:integrals-by-antiderivatives` | Mathlib |  |
+| `integral_sqrt_one_sub_sq` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean`, line 662 | `ex:integrals-by-antiderivatives` | Mathlib |  |
 | `integral_withDensity_eq_integral_toReal_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean`, line 322 | `thm:integration-with-density` | Mathlib |  |
 | `interior` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 122 | `def:interior-closure` | Mathlib |  |
 | `interior_Icc` | Mathlib | theorem | `Mathlib/Topology/Order/DenselyOrdered.lean`, line 107 | `prop:densely-ordered-spaces` | Mathlib |  |
@@ -20999,18 +21084,19 @@ group.
 | `intervalIntegral.integral_deriv_smul_comp'''` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 238 | `thm:substitution-rule-for-integrals` | Mathlib |  |
 | `intervalIntegral.integral_deriv_smul_comp_of_deriv_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 323 | `thm:monotone-substitution` | Mathlib |  |
 | `intervalIntegral.integral_deriv_smul_comp_of_deriv_nonpos` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 385 | `thm:monotone-substitution` | Mathlib |  |
-| `intervalIntegral.integral_eq_sub_of_hasDerivAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1150 | `thm:fundamental-theorem-riemann`, `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
+| `intervalIntegral.integral_eq_sub_of_hasDerivAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1150 | `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
 | `intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1142 | `lem:integrals-continuous-functions` | Mathlib |  |
 | `intervalIntegral.integral_eq_sub_of_hasDerivAt_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1155 | `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
 | `intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1118 | `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
-| `intervalIntegral.integral_hasDerivAt_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 726 | `thm:first-fundamental-theorem-of-calculus`, `thm:fundamental-theorem-riemann` | Mathlib |  |
+| `intervalIntegral.integral_hasDerivAt_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 726 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
 | `intervalIntegral.integral_hasDerivWithinAt_of_tendsto_ae_left` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 896 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
 | `intervalIntegral.integral_hasDerivWithinAt_of_tendsto_ae_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 858 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
-| `intervalIntegral.integral_hasDerivWithinAt_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 868 | `lem:integrals-continuous-functions` | Mathlib |  |
+| `intervalIntegral.integral_hasDerivWithinAt_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 868 | `lem:integrals-continuous-functions`, `thm:fundamental-theorem-riemann` | Mathlib |  |
 | `intervalIntegral.integral_hasFDerivAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 690 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
 | `intervalIntegral.integral_lt_integral_of_continuousOn_of_le_of_exists_lt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 1383 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `intervalIntegral.integral_mono_ae_restrict` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 1444 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `intervalIntegral.integral_mul_deriv_eq_deriv_mul_of_hasDeriv_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 97 | `cor:parts-and-substitution-riemann`, `thm:integration-by-parts-on-an-interval` | Mathlib |  |
+| `intervalIntegral.integral_pos` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 1417 | `prop:rules-for-the-riemann-integral` | Mathlib |  |
 | `intervalIntegral.integral_same` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 705 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `intervalIntegral.integral_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 821 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `intervalIntegral.integral_smul_deriv_eq_deriv_smul_of_hasDerivAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 185 | `thm:integration-by-parts-on-an-interval` | Mathlib |  |
@@ -21018,6 +21104,7 @@ group.
 | `intervalIntegral.integral_sub_linear_isLittleO_of_tendsto_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 491 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
 | `intervalIntegral.integral_symm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 708 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `intervalIntegral.norm_integral_le_abs_integral_norm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 767 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.norm_integral_le_of_norm_le_const` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 793 | `thm:fundamental-theorem-riemann` | Mathlib |  |
 | `intervalIntegral.norm_integral_le_of_norm_le_const_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 786 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `intervalIntegral.sub_le_integral_of_hasDeriv_right_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1070 | `lem:increments-bounded-by-integrals` | Mathlib |  |
 | `inv_inf` | Mathlib | lemma | `Mathlib/Algebra/Order/Group/Lattice.lean`, line 83 | `lem:l-group-distributive` | Mathlib |  |
@@ -21193,7 +21280,7 @@ group.
 | `isJacobsonRing_iff_prime_eq` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Ring.lean`, line 77 | `def:jacobson-ring` | Mathlib |  |
 | `isJacobsonRing_iff_sInf_maximal` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Ring.lean`, line 91 | `def:jacobson-ring` | Mathlib |  |
 | `isJacobsonRing_of_finiteType` | Mathlib | lemma | `Mathlib/RingTheory/Jacobson/Ring.lean`, line 686 | `thm:nullstellensatz-jacobson-rings` | Mathlib |  |
-| `isLUB_hasProd` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Order.lean`, line 102 | `lem:nonnegative-families` | Mathlib |  |
+| `isLUB_hasProd` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Order.lean`, line 102 | `lem:nonnegative-families`, `thm:comparison-test-series` | Mathlib |  |
 | `isLUB_inv'` | Mathlib | theorem | `Mathlib/Algebra/Order/Group/Pointwise/Bounds.lean`, line 98 | `lem:po-inverse` | Mathlib |  |
 | `isLUB_of_mem_closure` | Mathlib | theorem | `Mathlib/Topology/Order/IsLUB.lean`, line 67 | `prop:suprema-closure` | Mathlib |  |
 | `isLUB_of_tendsto_atTop` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneConvergence.lean`, line 371 | `prop:lattice-norm`, `thm:monotone-convergence` | Mathlib |  |
@@ -21277,7 +21364,7 @@ group.
 | `isPiSystem_pi` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/Pi.lean`, line 45 | `prop:maps-into-products` | Mathlib |  |
 | `isPreconnected_closed_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 316 | `prop:connected-criteria`, `prop:connected-subsets` | Mathlib |  |
 | `isPreconnected_iUnion` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 113 | `prop:connected-unions` | Mathlib |  |
-| `isPreconnected_iff_ordConnected` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 477 | `cor:images-of-intervals`, `thm:connected-linear-order`, `thm:connected-subsets-line` | Mathlib |  |
+| `isPreconnected_iff_ordConnected` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 477 | `cor:images-of-intervals`, `thm:connected-linear-order`, `thm:connected-subsets-line`, `thm:continuous-inverse-interval`, `thm:monotone-functions-interval` | Mathlib |  |
 | `isPreconnected_iff_preconnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 804 | `def:connected-space` | Mathlib |  |
 | `isPreconnected_iff_subset_of_disjoint` | Mathlib | theorem | `Mathlib/Topology/Connected/Clopen.lean`, line 247 | `prop:connected-subsets` | Mathlib |  |
 | `isPreconnected_iff_subset_of_disjoint_closed` | Mathlib | theorem | `Mathlib/Topology/Connected/Clopen.lean`, line 300 | `prop:connected-subsets` | Mathlib |  |
@@ -21700,6 +21787,7 @@ group.
 | `nhdsSet_diagonal_le_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 180 | `prop:uniform-topology` | Mathlib |  |
 | `nhdsSet_nhdsKer` | Mathlib | lemma | `Mathlib/Topology/NhdsKer.lean`, line 110 | `prop:neighbourhood-kernel` | Mathlib |  |
 | `nhdsWithin` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 141 | `def:limit-of-function`, `def:neighbourhood`, `def:relative-limit` | Mathlib |  |
+| `nhdsWithinLT_sup_nhdsWithinGT` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRight.lean`, line 128 | `prop:rules-for-function-limits` | Mathlib |  |
 | `nhdsWithin_le_nhds` | Mathlib | theorem | `Mathlib/Topology/NhdsWithin.lean`, line 190 | `prop:neighbourhood-axioms` | Mathlib |  |
 | `nhdsWithin_univ` | Mathlib | lemma | `Mathlib/Topology/NhdsWithin.lean`, line 76 | `prop:neighbourhood-axioms` | Mathlib |  |
 | `nhds_basis_balanced` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean`, line 320 | `prop:balanced-neighbourhoods` | Mathlib |  |
@@ -21806,6 +21894,7 @@ group.
 | `onePointEquivSphereOfFinrankEq` | Mathlib | def | `Mathlib/Topology/Compactification/OnePoint/Sphere.lean`, line 35 | `thm:one-point-sphere` | Mathlib |  |
 | `onePointHyperplaneHomeoUnitSphere` | Mathlib | def | `Mathlib/Topology/Compactification/OnePoint/Sphere.lean`, line 26 | `thm:one-point-sphere` | Mathlib |  |
 | `one_add_mul_le_pow` | Mathlib | lemma | `Mathlib/Algebra/Order/Ring/Pow.lean`, line 99 | `ex:powers-of-a-number` | Mathlib |  |
+| `one_add_mul_self_lt_rpow_one_add` | Mathlib | theorem | `Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean`, line 97 | `ex:powers-of-a-number` | Mathlib |  |
 | `one_le_mabs` | Mathlib | lemma | `Mathlib/Algebra/Order/Group/Unbundled/Abs.lean`, line 107 | `prop:positive-negative-parts` | Mathlib |  |
 | `orderBornology` | Mathlib | def | `Mathlib/Topology/Order/Bornology.lean`, line 38 | `def:order-bornology` | Mathlib |  |
 | `orderBornology_isBounded` | Mathlib | lemma | `Mathlib/Topology/Order/Bornology.lean`, line 45 | `def:order-bornology` | Mathlib |  |
@@ -22150,6 +22239,7 @@ group.
 | `sum_trapezoidal_error_adjacent_intervals` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean`, line 109 | `prop:rules-for-trapezoidal-sums` | Mathlib |  |
 | `sum_trapezoidal_integral_adjacent_intervals` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean`, line 88 | `prop:rules-for-trapezoidal-sums` | Mathlib |  |
 | `summable_condensed_iff_of_nonneg` | Mathlib | theorem | `Mathlib/Analysis/PSeries.lean`, line 231 | `lem:cauchy-condensation` | Mathlib |  |
+| `summable_geometric_iff_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 527 | `ex:telescoping-and-geometric-series` | Mathlib |  |
 | `summable_geometric_of_norm_lt_one` | Mathlib | lemma | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 448 | `thm:powers-tending-to-zero` | Mathlib |  |
 | `summable_iff_vanishing_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/InfiniteSum.lean`, line 54 | `def:unconditional-convergence`, `lem:unconditional-cauchy` | Mathlib |  |
 | `summable_norm_sum_mul_range_of_summable_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Ring/InfiniteSum.lean`, line 130 | `thm:cauchy-product-mertens` | Mathlib |  |
@@ -22210,13 +22300,16 @@ group.
 | `tendsto_atTop_ciSup` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneConvergence.lean`, line 121 | `thm:monotone-sequences` | Mathlib |  |
 | `tendsto_atTop_isLUB` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneConvergence.lean`, line 92 | `thm:monotone-convergence` | Mathlib |  |
 | `tendsto_atTop_of_monotone` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneConvergence.lean`, line 242 | `thm:monotone-convergence`, `thm:monotone-sequences` | Mathlib |  |
+| `tendsto_bdd_div_atTop_nhds_zero` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/Field.lean`, line 293 | `prop:rules-infinite-limits` | Mathlib |  |
 | `tendsto_birkhoffAverage_apply_sub_birkhoffAverage` | Mathlib | theorem | `Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean`, line 84 | `prop:birkhoff-averages-in-normed-spaces` | Mathlib |  |
 | `tendsto_cofinite_cocompact_iff` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 182 | `prop:closed-discrete-subsets` | Mathlib |  |
 | `tendsto_const_add_cobounded` | Mathlib | lemma | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 182 | `prop:bornological-groups` | Mathlib |  |
 | `tendsto_const_sub_cobounded` | Mathlib | theorem | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 198 | `prop:bornological-groups` | Mathlib |  |
-| `tendsto_exp_div_rpow_atTop` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean`, line 124 | `prop:growth-of-exponential-and-logarithm` | Mathlib |  |
+| `tendsto_exp_mul_div_rpow_atTop` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean`, line 132 | `prop:growth-of-exponential-and-logarithm` | Mathlib |  |
 | `tendsto_extendFrom` | Mathlib | theorem | `Mathlib/Topology/ExtendFrom.lean`, line 48 | `thm:extension-by-continuity` | Mathlib |  |
 | `tendsto_factorial_div_pow_self_atTop` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Basic.lean`, line 673 | `prop:growth-of-sequences` | Mathlib |  |
+| `tendsto_floor_left'` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/Floor.lean`, line 167 | `ex:limits-of-functions` | Mathlib |  |
+| `tendsto_floor_right'` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/Floor.lean`, line 121 | `ex:limits-of-functions` | Mathlib |  |
 | `tendsto_gelfandRadius` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 60 | `thm:gelfand-radius-limit` | Mathlib |  |
 | `tendsto_iff_dist_tendsto_zero` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1249 | `prop:metric-convergence` | Mathlib |  |
 | `tendsto_integral_comp_smul_smul_of_integrable` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 394 | `thm:dilations-of-an-integrable-function` | Mathlib |  |
@@ -22225,8 +22318,10 @@ group.
 | `tendsto_integral_peak_smul_of_integrable_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 222 | `thm:integrals-against-peak-functions` | Mathlib |  |
 | `tendsto_mulIndicator_cthickening_mulIndicator_closure` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 339 | `prop:thickened-indicator` | Mathlib |  |
 | `tendsto_mulIndicator_thickening_mulIndicator_closure` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 327 | `prop:thickened-indicator` | Mathlib |  |
+| `tendsto_nhdsWithin_of_tendsto_nhds_of_eventually_within` | Mathlib | theorem | `Mathlib/Topology/NhdsWithin.lean`, line 472 | `prop:rules-for-function-limits` | Mathlib |  |
 | `tendsto_nhds_iff_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 119 | `prop:frechet-urysohn`, `prop:function-limits-by-sequences`, `prop:metric-convergence` | Mathlib |  |
 | `tendsto_nhds_of_cauchySeq_of_subseq` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 277 | `prop:cauchy-sequences` | Mathlib |  |
+| `tendsto_nhds_of_unique_mapClusterPt` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 873 | `thm:bolzano-weierstrass-sequences` | Mathlib |  |
 | `tendsto_nhds_unique` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 179 | `prop:limits-and-order`, `prop:unique-limits` | Mathlib |  |
 | `tendsto_nhds_unique_inseparable` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 988 | `prop:unique-limits` | Mathlib |  |
 | `tendsto_nhds_unique_of_frequently_eq` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 191 | `prop:unique-limits` | Mathlib |  |
@@ -22237,9 +22332,11 @@ group.
 | `tendsto_of_tendsto_of_tendsto_of_le_of_le'` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 220 | `prop:limits-and-order`, `prop:rules-for-function-limits`, `thm:squeeze` | Mathlib |  |
 | `tendsto_order` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 139 | `prop:limits-and-order`, `prop:order-topology-base`, `prop:rules-for-function-limits` | Mathlib |  |
 | `tendsto_pow_atTop_atTop_of_one_lt` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Basic.lean`, line 182 | `ex:powers-of-a-number` | Mathlib |  |
-| `tendsto_pow_atTop_nhds_zero_of_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Basic.lean`, line 189 | `ex:powers-of-a-number` | Mathlib |  |
+| `tendsto_pow_atTop_nhds_zero_of_abs_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 230 | `ex:powers-of-a-number` | Mathlib |  |
 | `tendsto_prod_nat_add` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean`, line 246 | `prop:rules-for-convergent-series` | Mathlib |  |
 | `tendsto_rpow_div` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean`, line 114 | `prop:growth-of-exponential-and-logarithm`, `prop:growth-of-sequences` | Mathlib |  |
+| `tendsto_rpow_neg_atTop` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean`, line 47 | `prop:growth-of-sequences` | Mathlib |  |
+| `tendsto_rpow_sub_one_log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/RpowTendsto.lean`, line 92 | `ex:elementary-limits` | Mathlib |  |
 | `tendsto_setIntegral_peak_smul_of_integrableOn_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 184 | `thm:integrals-against-peak-functions` | Mathlib |  |
 | `tendsto_setIntegral_pow_smul_of_unique_maximum_of_isCompact_of_continuousOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 371 | `thm:powers-with-a-unique-maximum` | Mathlib |  |
 | `tendsto_setIntegral_pow_smul_of_unique_maximum_of_isCompact_of_integrableOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 350 | `thm:powers-with-a-unique-maximum` | Mathlib |  |
@@ -22317,6 +22414,7 @@ group.
 | `trdeg_lt_aleph0_of_finiteType` | Mathlib | theorem | `Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean`, line 454 | `prop:transcendence-degree-of-domains` | Mathlib |  |
 | `triple_product_eq_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/CrossProduct.lean`, line 103 | `prop:grad-curl-div`, `prop:hodge-star-in-dimensions-two-and-three` | Mathlib |  |
 | `triple_product_permutation` | Mathlib | theorem | `Mathlib/LinearAlgebra/CrossProduct.lean`, line 95 | `prop:grad-curl-div` | Mathlib |  |
+| `tsum_coe_mul_geometric_of_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 725 | `ex:cauchy-products` | Mathlib |  |
 | `tsum_geometric_le_of_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 430 | `prop:neumann-series` | Mathlib |  |
 | `tsum_geometric_of_abs_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 521 | `thm:geometric-series` | Mathlib |  |
 | `tsum_geometric_of_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 511 | `ex:p-adic-series` | Mathlib |  |
@@ -22537,6 +22635,8 @@ group.
 | `AnalyticOnNhd.exists_eq_prod_pow_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Analytic/ExtractZeros.lean`, line 136 | `prop:zero-factorisation` | Tau Ceti |  |
 | `AntitoneOn.antitoneOn_sum_Ioc_sub_integral` | Tau Ceti | theorem | `TauCeti/Analysis/SumIntegralComparisons.lean`, line 245 | `thm:integral-test-series` | Tau Ceti |  |
 | `AntitoneOn.exists_tendsto_sum_Ioc_sub_integral` | Tau Ceti | theorem | `TauCeti/Analysis/SumIntegralComparisons.lean`, line 286 | `thm:integral-test-series` | Tau Ceti |  |
+| `AntitoneOn.mul_sum_le_integral_le_mul_sum` | Tau Ceti | theorem | `TauCeti/Analysis/SumIntegralComparisons.lean`, line 140 | `thm:classes-of-riemann-integrable-functions` | Tau Ceti |  |
+| `AntitoneOn.uniform_mesh_darboux_bounds` | Tau Ceti | theorem | `TauCeti/Analysis/SumIntegralComparisons.lean`, line 162 | `thm:classes-of-riemann-integrable-functions` | Tau Ceti |  |
 | `ApproximatesLinearOn.exists_eq_zero_of_two_mul_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/ApproximatesLinearOn/Basic.lean`, line 126 | `lem:fixed-points-near-a-point` | Tau Ceti |  |
 | `ArithmeticFunction.IsCompletelyMultiplicative` | Tau Ceti | def | `TauCeti/NumberTheory/ArithmeticFunction/CompletelyMultiplicative.lean`, line 64 | `def:completely-multiplicative-function` | Tau Ceti |  |
 | `ArithmeticFunction.IsCompletelyMultiplicative.LSeries_mul_vonMangoldt_eq` | Tau Ceti | theorem | `TauCeti/NumberTheory/LSeries/CompletelyMultiplicative.lean`, line 191 | `prop:dirichlet-series-completely-multiplicative` | Tau Ceti |  |
@@ -22901,7 +23001,7 @@ group.
 | `Complex.integral_cpow_mul_exp_neg_mul_Ioi_of_re_pos` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Gamma/IntegralComplexRate.lean`, line 254 | `prop:laplace-powers` | Tau Ceti |  |
 | `Complex.legP_succ_succ` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Legendre/GeneratingFunction.lean`, line 89 | `thm:legendre-polynomials` | Tau Ceti |  |
 | `Complex.not_differentiableAt_conj` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/RealDeriv.lean`, line 97 | `ex:conjugation-not-holomorphic` | Tau Ceti |  |
-| `Complex.tendsto_sum_range_taylorSeries_neg_log` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Complex/Log/UnitCircle.lean`, line 61 | `ex:taylor` | Tau Ceti |  |
+| `Complex.tendsto_sum_range_taylorSeries_neg_log` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Complex/Log/UnitCircle.lean`, line 61 | `ex:alternating-harmonic-series`, `ex:taylor` | Tau Ceti |  |
 | `CongruenceSubgroup.Gamma0_prime_index` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Index.lean`, line 149 | `ex:congruence-subgroup-cusps`, `ex:signatures-modular-subgroups` | Tau Ceti |  |
 | `CongruenceSubgroup.index_Gamma` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Basic.lean`, line 271 | `cor:congruence-subgroup-index` | Tau Ceti |  |
 | `CongruenceSubgroup.index_Gamma_eq_prod_factorization` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Principal.lean`, line 127 | `cor:congruence-subgroup-index` | Tau Ceti |  |
@@ -23277,6 +23377,7 @@ group.
 | `ContinuousMultilinearMap.norm_alternatization_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Alternating/Alternatization.lean`, line 36 | `thm:alternatization` | Tau Ceti |  |
 | `ContinuousOn.eVariationOn_eq_euclideanHausdorffMeasure_image` | Tau Ceti | theorem | `TauCeti/Topology/EMetricSpace/CurveLength.lean`, line 290 | `cor:length-of-lipschitz-curves` | Tau Ceti |  |
 | `ContinuousOn.eVariationOn_eq_lintegral_encard` | Tau Ceti | theorem | `TauCeti/Topology/EMetricSpace/CurveLength.lean`, line 213 | `cor:length-of-lipschitz-curves` | Tau Ceti |  |
+| `ContinuousOn.eVariationOn_eq_of_image_eq_sphere` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/AreaFormula/Circle.lean`, line 110 | `thm:length-of-circular-arc` | Tau Ceti |  |
 | `ContinuousOn.index_eq_of_isPreconnected` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ContinuousFamily.lean`, line 76 | `cor:index-homotopy` | Tau Ceti |  |
 | `ContinuousOn.monotoneOn_of_integral_deriv_mul_nonpos` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/DuBoisReymond.lean`, line 482 | `prop:distributions-interval` | Tau Ceti |  |
 | `ContinuousOn.propagator_ofReal_smul_one` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 410 | `prop:commuting-coefficients-propagator` | Tau Ceti |  |
@@ -24155,6 +24256,7 @@ group.
 | `IsNonarchimedean.iSup_eval_eq_pow_of_binaryResultant` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/NonarchimedeanBounds.lean`, line 148 | `prop:norms-for-a-unit-resultant` | Tau Ceti |  |
 | `IsNonarchimedean.iSup_iterate_eval_eq_pow_of_binaryResultant` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/NonarchimedeanBounds.lean`, line 162 | `prop:norms-for-a-unit-resultant` | Tau Ceti |  |
 | `IsOfFinOrder.isPreperiodicPt_pow` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 245 | `thm:preperiodic-points-of-power-maps` | Tau Ceti |  |
+| `IsPreconnected.eq_exp_sub_smul_of_hasDerivWithinAt` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/ScalarLinear.lean`, line 216 | `thm:sine-cosine-differential-equation` | Tau Ceti |  |
 | `IsPreconnected.isInvertible_of_forall_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean`, line 132 | `thm:method-of-continuity` | Tau Ceti |  |
 | `IsPreconnected.ode_eqOn` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/ExistUnique.lean`, line 122 | `thm:uniqueness-locally-lipschitz-ode` | Tau Ceti |  |
 | `IsPreconnected.surjective_iff_of_forall_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean`, line 115 | `thm:method-of-continuity` | Tau Ceti |  |
@@ -25648,6 +25750,7 @@ group.
 | `Real.abs_convErr_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean`, line 157 | `prop:golden-ratio-convergents` | Tau Ceti |  |
 | `Real.abs_convErr_mul_convDen_succ_add_abs_convErr_succ_mul_convDen` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 347 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
 | `Real.abs_convErr_succ_lt` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 374 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.abs_sqrt_sub_sqrt_le` | Tau Ceti | theorem | `TauCeti/Analysis/Real/Sqrt.lean`, line 450 | `ex:uniform-continuity-on-line` | Tau Ceti |  |
 | `Real.continuous_sineIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/SineIntegral.lean`, line 76 | `lem:sine-integral` | Tau Ceti |  |
 | `Real.convDen` | Tau Ceti | def | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 89 | `def:continued-fraction-expansion` | Tau Ceti |  |
 | `Real.convDen_add_two_eq_partQuot_mul_add` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 181 | `lem:position-between-denominators` | Tau Ceti |  |
@@ -25659,16 +25762,23 @@ group.
 | `Real.convergent_eq_self_of_terminatedAt` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Basic.lean`, line 151 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
 | `Real.exists_eq_mul_convDen_add_mul_convDen` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 240 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
 | `Real.fourierCharContinuousMulEquiv` | Tau Ceti | def | `TauCeti/Analysis/Fourier/Archimedean/PontryaginDual.lean`, line 97 | `ex:dual-groups` | Tau Ceti |  |
+| `Real.hasDerivAt_artanh` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Artanh.lean`, line 204 | `prop:hyperbolic-functions` | Tau Ceti |  |
+| `Real.hasDerivAt_tanh` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Hyperbolic.lean`, line 197 | `prop:hyperbolic-functions` | Tau Ceti |  |
 | `Real.isCoprime_convNum_convDen` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 110 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
 | `Real.mul_log_sub_mul_log_ge` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Log/MulLog.lean`, line 134 | `lem:entropy-function` | Tau Ceti |  |
 | `Real.negMulLog_add_le` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Log/MulLog.lean`, line 438 | `lem:entropy-function` | Tau Ceti |  |
+| `Real.not_continuousAt_indicator_rat` | Tau Ceti | theorem | `TauCeti/Topology/Instances/Real/IndicatorRat.lean`, line 27 | `ex:dirichlet-function` | Tau Ceti |  |
 | `Real.odd_sineIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/SineIntegral.lean`, line 89 | `lem:sine-integral` | Tau Ceti |  |
+| `Real.one_add_inv_pow_lt_exp` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Exp/OneAddInvPow.lean`, line 27 | `thm:number-e` | Tau Ceti |  |
+| `Real.one_sub_cos_eq_sq_div_two_mul_sinc_sq` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Trigonometric/Sinc.lean`, line 169 | `prop:elementary-limits-at-zero` | Tau Ceti |  |
+| `Real.one_sub_tanh_sq` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Hyperbolic.lean`, line 183 | `prop:hyperbolic-functions` | Tau Ceti |  |
 | `Real.partQuot` | Tau Ceti | def | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 163 | `def:continued-fraction-expansion` | Tau Ceti |  |
 | `Real.partQuot_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean`, line 84 | `prop:golden-ratio-convergents` | Tau Ceti |  |
 | `Real.sineIntegral` | Tau Ceti | def | `TauCeti/Analysis/SpecialFunctions/SineIntegral.lean`, line 62 | `lem:sine-integral` | Tau Ceti |  |
 | `Real.sineIntegral_eq_integral_sin_div` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/SineIntegral.lean`, line 107 | `lem:sine-integral` | Tau Ceti |  |
 | `Real.sineIntegral_le_sineIntegral_pi` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/SineIntegral.lean`, line 244 | `lem:sine-integral` | Tau Ceti |  |
 | `Real.sineIntegral_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/SineIntegral.lean`, line 225 | `lem:sine-integral` | Tau Ceti |  |
+| `Real.tanh_strictMono` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Hyperbolic.lean`, line 146 | `prop:hyperbolic-functions` | Tau Ceti |  |
 | `Real.tendsto_sineIntegral_mul_atTop` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/SineIntegral.lean`, line 118 | `lem:sine-integral` | Tau Ceti |  |
 | `Real.tendsto_sum_Icc_sin_mul_div` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Complex/Log/UnitCircle.lean`, line 170 | `ex:special-sums-fourier-series` | Tau Ceti |  |
 | `RelSeries.exists_relSeries_isCompositionStep_refinement` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Refinement.lean`, line 37 | `prop:composition-series-existence`, `thm:jordan-holder-groups` | Tau Ceti |  |
@@ -26264,6 +26374,12 @@ group.
 | `TauCeti.BilinForm.IsIsometry.det_sq_eq_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/Isometry.lean`, line 457 | `prop:adjoints-and-isometries-of-forms` | Tau Ceti |  |
 | `TauCeti.BilinForm.IsIsometry.isUnit_det` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/Isometry.lean`, line 465 | `prop:adjoints-and-isometries-of-forms` | Tau Ceti |  |
 | `TauCeti.BilinForm.isIsometry_iff_toMatrix` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/Isometry.lean`, line 343 | `prop:adjoints-and-isometries-of-forms`, `prop:isometry-groups-of-standard-forms` | Tau Ceti |  |
+| `TauCeti.BoxIntegral.HasHenstockIntervalIntegral.eq_intervalIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/BoxIntegral/Oriented/Basic.lean`, line 371 | `thm:riemann-and-lebesgue-integral` | Tau Ceti |  |
+| `TauCeti.BoxIntegral.HasHenstockIntervalIntegral.norm_le_of_norm_le_const` | Tau Ceti | theorem | `TauCeti/Analysis/BoxIntegral/Oriented/Basic.lean`, line 301 | `thm:fundamental-theorem-riemann` | Tau Ceti |  |
+| `TauCeti.BoxIntegral.HenstockIntervalIntegrable.aemeasurable` | Tau Ceti | theorem | `TauCeti/Analysis/BoxIntegral/Oriented/Measurable.lean`, line 115 | `thm:riemann-and-lebesgue-integral` | Tau Ceti |  |
+| `TauCeti.BoxIntegral.hasDerivWithinAt_henstockPrimitive_of_continuousWithinAt` | Tau Ceti | theorem | `TauCeti/Analysis/BoxIntegral/Oriented/Primitive.lean`, line 114 | `thm:fundamental-theorem-riemann` | Tau Ceti |  |
+| `TauCeti.BoxIntegral.hasHenstockIntervalIntegral_sub_of_primitive` | Tau Ceti | theorem | `TauCeti/Analysis/BoxIntegral/Oriented/Basic.lean`, line 533 | `thm:fundamental-theorem-riemann` | Tau Ceti |  |
+| `TauCeti.BoxIntegral.hasIntegral_Henstock_of_hasDerivAt_off_countable` | Tau Ceti | theorem | `TauCeti/Analysis/BoxIntegral/FundThmCalculus.lean`, line 123 | `thm:fundamental-theorem-riemann` | Tau Ceti |  |
 | `TauCeti.BrauerGroup.instCommGroup` | Tau Ceti | instance | `TauCeti/Algebra/BrauerGroup/Group.lean`, line 171 | `def:brauer-group` | Tau Ceti |  |
 | `TauCeti.BrauerGroup.mk_base` | Tau Ceti | theorem | `TauCeti/Algebra/BrauerGroup/Group.lean`, line 197 | `def:brauer-group` | Tau Ceti |  |
 | `TauCeti.BrauerGroup.mk_op` | Tau Ceti | theorem | `TauCeti/Algebra/BrauerGroup/Group.lean`, line 203 | `thm:brauer-group` | Tau Ceti |  |
@@ -29900,6 +30016,7 @@ group.
 | `TauCeti.convex_setOf_measurePreserving` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean`, line 106 | `prop:set-of-invariant-probability-measures` | Tau Ceti |  |
 | `TauCeti.convex_stateSpace` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/State/Space.lean`, line 223 | `def:pure-state` | Tau Ceti |  |
 | `TauCeti.convex_steinerSymmetrization` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/Lebesgue/Steiner/Basic.lean`, line 208 | `prop:properties-of-steiner-symmetrisation` | Tau Ceti |  |
+| `TauCeti.cos_bound_six` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Trigonometric/Bounds.lean`, line 73 | `prop:elementary-limits-at-zero` | Tau Ceti |  |
 | `TauCeti.cosh_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 117 | `prop:poincare-disc-formulas` | Tau Ceti |  |
 | `TauCeti.cosh_two_mul_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 145 | `prop:poincare-disc-formulas` | Tau Ceti |  |
 | `TauCeti.countablePartitionEntropy` | Tau Ceti | def | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 82 | `def:entropy-of-a-partition`, `def:shannon-entropy` | Tau Ceti |  |
@@ -30056,6 +30173,7 @@ group.
 | `TauCeti.eLpNorm_hilbertSchmidtNorm_le_of_hasWeakFDerivOn_heatSemigroup` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/GradientEnergy.lean`, line 102 | `prop:heat-equation-energy` | Tau Ceti |  |
 | `TauCeti.eLpNorm_normed_convolution_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 189 | `prop:bochner-mollification` | Tau Ceti |  |
 | `TauCeti.eNorm_fourierCoeff_le_eLpNorm_one` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/AddCircle.lean`, line 483 | `prop:rules-for-fourier-coefficients` | Tau Ceti |  |
+| `TauCeti.eVariationOn_eq_lintegral_enorm_derivWithin` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/MetricVariation.lean`, line 60 | `thm:length-of-circular-arc` | Tau Ceti |  |
 | `TauCeti.eZero` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 86 | `def:e0` | Tau Ceti |  |
 | `TauCeti.eZero_flipAt` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 104 | `lem:bit-flip-difference` | Tau Ceti |  |
 | `TauCeti.element_annihilator_flat_baseChange` | Tau Ceti | theorem | `TauCeti/RingTheory/Flat/Annihilator.lean`, line 79 | `prop:vanishing-of-pure-tensors` | Tau Ceti |  |
@@ -30075,6 +30193,7 @@ group.
 | `TauCeti.eqOn_zero_of_le_integral_mul_one_add_posLog_inv` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Gronwall/LogLipschitz.lean`, line 349 | `lem:log-lipschitz-comparison` | Tau Ceti |  |
 | `TauCeti.eq_arborescenceSum_div_of_vecMul_eq` | Tau Ceti | theorem | `TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean`, line 64 | `thm:stationary-distributions` | Tau Ceti |  |
 | `TauCeti.eq_bot_or_eq_compactOperatorIdeal_or_eq_top_of_isClosed` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Calkin.lean`, line 71 | `prop:calkin` | Tau Ceti |  |
+| `TauCeti.eq_exp_smul_of_hasDerivWithinAt_smul` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/ScalarLinear.lean`, line 165 | `thm:exponential-function-real` | Tau Ceti |  |
 | `TauCeti.eq_flowOfLipschitz` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 121 | `cor:flow-of-an-autonomous-equation`, `thm:flow-of-a-lipschitz-field` | Tau Ceti |  |
 | `TauCeti.eq_frobeniusFixedSubfield_of_natCard` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 100 | `ex:frobenius-not-closed`, `thm:finite-field-subfields` | Tau Ceti |  |
 | `TauCeti.eq_graphPlan_iff` | Tau Ceti | theorem | `TauCeti/MeasureTheory/OptimalTransport/GraphPlan/Basic.lean`, line 403 | `lem:measures-on-graphs`, `thm:joinings-on-graphs` | Tau Ceti |  |
@@ -30553,6 +30672,7 @@ group.
 | `TauCeti.hasStrictFDerivAt_of_hasDerivAt_single` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean`, line 267 | `thm:partial-derivatives` | Tau Ceti |  |
 | `TauCeti.hasStrongSpecification_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Specification/Basic.lean`, line 153 | `def:specification-property` | Tau Ceti |  |
 | `TauCeti.hasSum_chebyshevT_expansion` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Parseval.lean`, line 75 | `thm:chebyshev-polynomials-orthogonal` | Tau Ceti |  |
+| `TauCeti.hasSum_conditional_nat_iff` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/InfiniteSum/NatInt.lean`, line 127 | `def:convergent-series` | Tau Ceti |  |
 | `TauCeti.hasSum_holomorphicCalculus_of_hasFPowerSeriesOnBall` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/PowerSeries.lean`, line 90 | `prop:holomorphic-calculus-power-series` | Tau Ceti |  |
 | `TauCeti.hasSum_norm_sq_peterWeylCoeff` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Compact/PeterWeyl.lean`, line 633 | `thm:parseval-compact-abelian-group` | Tau Ceti |  |
 | `TauCeti.hasSum_of_forall_hasSum_strongDual_indicator` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/OrliczPettis.lean`, line 184 | `thm:orlicz-pettis` | Tau Ceti |  |
@@ -30689,6 +30809,8 @@ group.
 | `TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_norm_lt` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean`, line 141 | `prop:potential-sphere-ball` | Tau Ceti |  |
 | `TauCeti.interleavePairs` | Tau Ceti | def | `TauCeti/Probability/Ergodic/Bernoulli/Block.lean`, line 67 | `prop:blocks-of-letters` | Tau Ceti |  |
 | `TauCeti.interleavePairs_shift_one` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Block.lean`, line 95 | `prop:blocks-of-letters` | Tau Ceti |  |
+| `TauCeti.intervalIntegral.tendsto_riemannSum` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 467 | `thm:riemann-sums` | Tau Ceti |  |
+| `TauCeti.intervalIntegral.tendsto_riemannSum_zero_one` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 478 | `ex:limits-of-sums-as-integrals` | Tau Ceti |  |
 | `TauCeti.inv_dftMatrix` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 232 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.inv_smul_dirichletFace` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean`, line 129 | `prop:dirichlet-faces` | Tau Ceti |  |
 | `TauCeti.invariantProbabilities` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean`, line 52 | `def:invariant-probability-measures` | Tau Ceti |  |
@@ -31229,6 +31351,7 @@ group.
 | `TauCeti.modularCharacter_eq_one_of_mem_of_isCompact` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ModularCharacter.lean`, line 153 | `prop:unimodular-groups` | Tau Ceti |  |
 | `TauCeti.modulusOfSmoothness` | Tau Ceti | def | `TauCeti/Analysis/Convex/Uniform/Smoothness.lean`, line 62 | `def:uniformly-smooth` | Tau Ceti |  |
 | `TauCeti.monotoneOn_norm_one_add_smul_sub_one_div` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/LogarithmicNorm.lean`, line 107 | `prop:properties-logarithmic-norm` | Tau Ceti |  |
+| `TauCeti.monotone_one_add_inv_pow` | Tau Ceti | theorem | `TauCeti/Algebra/Order/Field/OneAddInvPow.lean`, line 37 | `thm:number-e` | Tau Ceti |  |
 | `TauCeti.monotone_partitionEntropyRate_finiteGeneratingLabel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/CountablyGenerated.lean`, line 31 | `cor:one-sequence-of-partitions-for-all-measures` | Tau Ceti |  |
 | `TauCeti.montel` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/HolomorphicFunctions/Montel/Basic.lean`, line 65 | `thm:montel-several-variables` | Tau Ceti |  |
 | `TauCeti.mpullback_comp_at` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/DifferentialForm/Pullback/Basic.lean`, line 438 | `thm:pullback-of-forms` | Tau Ceti |  |
@@ -31726,6 +31849,7 @@ group.
 | `TauCeti.sum_le_sum_take_rowLens_of_diagramKostkaNumber_ne_zero` | Tau Ceti | theorem | `TauCeti/Combinatorics/Young/Kostka.lean`, line 260 | `thm:kostka-dominance` | Tau Ceti |  |
 | `TauCeti.sum_quadraticChar_add_mul_add` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 100 | `thm:paley-construction-of-hadamard-matrices` | Tau Ceti |  |
 | `TauCeti.sum_walshCoeff_mul_walsh` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/BooleanCube/Walsh.lean`, line 296 | `lem:noise-basic` | Tau Ceti |  |
+| `TauCeti.summable_conditional_nat_iff` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/InfiniteSum/NatInt.lean`, line 135 | `def:convergent-series` | Tau Ceti |  |
 | `TauCeti.summable_fourierCoeff_of_contDiff` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Decay.lean`, line 459 | `thm:absolutely-convergent-fourier-series` | Tau Ceti |  |
 | `TauCeti.summable_norm_apply_of_forall_norm_sum_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/BoundedCoefficients.lean`, line 317 | `thm:bessaga-pelczynski-c0` | Tau Ceti |  |
 | `TauCeti.summable_norm_catalan_mul_pow` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/Catalan.lean`, line 39 | `thm:catalan-generating-function` | Tau Ceti |  |
@@ -31839,6 +31963,7 @@ group.
 | `TauCeti.trace_pauli_mul_pauli` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Pauli.lean`, line 174 | `prop:pauli-matrices` | Tau Ceti |  |
 | `TauCeti.trans_apply_add_of_apply_add` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/Annulus.lean`, line 211 | `prop:homeomorphisms-induced-on-the-annulus` | Tau Ceti |  |
 | `TauCeti.trans_stripDeck_apply_add_of_apply_add` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/Annulus.lean`, line 219 | `prop:homeomorphisms-induced-on-the-annulus` | Tau Ceti |  |
+| `TauCeti.transcendental_exp_of_isAlgebraic` | Tau Ceti | theorem | `TauCeti/NumberTheory/Transcendental/Lindemann/Corollaries.lean`, line 50 | `thm:number-e` | Tau Ceti |  |
 | `TauCeti.translationFlow` | Tau Ceti | def | `TauCeti/Dynamics/Flow/Translation.lean`, line 178 | `prop:translation-flows` | Tau Ceti |  |
 | `TauCeti.translationFlow_comm` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Translation.lean`, line 198 | `prop:translation-flows` | Tau Ceti |  |
 | `TauCeti.tsum_catalan_mul_pow_sq_mul_add_one` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/Catalan.lean`, line 56 | `thm:catalan-generating-function` | Tau Ceti |  |
@@ -32081,6 +32206,7 @@ group.
 | `TwoSidedIdeal.topologicalClosure` | Tau Ceti | def | `TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean`, line 103 | `prop:ring-ideals` | Tau Ceti |  |
 | `TwoSidedIdeal.topologicalClosure_ne_top_of_isOpen_isUnit` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean`, line 247 | `prop:closed-maximal-ideals` | Tau Ceti |  |
 | `UnconditionalSchauderBasis.toSchauderBasis` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Bases/Basic.lean`, line 200 | `ex:schauder-bases` | Tau Ceti |  |
+| `UniformContinuousOn.exists_tendsto_nhdsWithin` | Tau Ceti | theorem | `TauCeti/Topology/UniformSpace/Complete.lean`, line 87 | `thm:uniform-continuity-interval` | Tau Ceti |  |
 | `UniformSpace.Completion.algebraMap_residueField_bijective` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/ValuativeRel/Completion.lean`, line 148 | `prop:completion-value-group-residue-field` | Tau Ceti |  |
 | `UniformSpace.Completion.continuousSMul` | Tau Ceti | instance | `TauCeti/Topology/Algebra/UniformMulAction.lean`, line 91 | `prop:module-constructions` | Tau Ceti |  |
 | `UniformSpace.Completion.denseRange_algebraMap_integer` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/ValuativeRel/Completion.lean`, line 130 | `prop:completion-value-group-residue-field` | Tau Ceti |  |

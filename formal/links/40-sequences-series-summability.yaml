@@ -204,23 +204,45 @@ def:convergent-series:
       them. For the filter conditional and the index set of the natural numbers
       the finite sums are the partial sums of the page, by the last declaration.
       Absolute convergence has no name of its own. It is written as the
-      summability of the family of the absolute values.
+      summability of the family of the absolute values. The remainder has no name
+      either, and the sum ∞ is a limit of the partial sums.
+    checked: 2027-01-02
+  - decl: [TauCeti.hasSum_conditional_nat_iff,
+      TauCeti.summable_conditional_nat_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For the filter conditional, a series has the sum s if and only if its
+      partial sums tend to s, and it is summable if and only if they converge.
+      This is item (2).
+    checked: 2027-01-02
+
+ex:telescoping-and-geometric-series:
+  - decl: [Finset.prod_range_div', geom_sum_eq, hasSum_geometric_of_abs_lt_one,
+      summable_geometric_iff_norm_lt_one]
+    match: partial
+    note: >-
+      The attribute to_additive derives the formula for the partial sums in (1)
+      from the first declaration. The others are the partial sums of the geometric
+      series, its sum for |q| < 1, and its divergence for |q| ≥ 1.
     checked: 2027-01-02
 
 prop:rules-for-convergent-series:
   - decl: [HasProd.mul, HasSum.mul_left, hasProd_le, hasProd_lt]
     match: partial
     note: >-
-      Parts (1) and (3), for every filter that is allowed as a way of summation.
-      The attribute to_additive derives HasSum.add, hasSum_le, and hasSum_lt
-      from the declarations for products.
+      Parts (1) and (3), for a filter on the finite sets of indices as the way of
+      summation. For the partial sums it is the filter conditional. The attribute
+      to_additive derives HasSum.add, hasSum_le, and hasSum_lt from the
+      declarations for products.
     checked: 2027-01-02
   - decl: [multipliable_nat_add_iff, Multipliable.prod_mul_tprod_nat_add,
-      tendsto_prod_nat_add]
+      tendsto_prod_nat_add, HasProd.sigma]
     match: partial
     note: >-
-      Part (2), for summable families. The attribute to_additive derives the
-      versions for sums.
+      Parts (2) and (4), for summable families only. For them the last
+      declaration allows any division of the family into parts, and not only
+      parentheses. The attribute to_additive derives the versions for sums.
     checked: 2027-01-02
 
 thm:cauchy-criterion-series:
@@ -231,19 +253,24 @@ thm:cauchy-criterion-series:
       Parts (2) and (3), for summable families in topological groups and in
       complete normed groups. The attribute to_additive derives
       Summable.tendsto_atTop_zero from the first declaration. A convergent
-      series whose family of terms is not summable is not covered by it.
+      series whose family of terms is not summable is not covered by it. Part (1)
+      is not stated as such. It is Theorem~\ref{thm:cauchy-criterion-sequences}
+      for the partial sums.
     checked: 2027-01-02
 
 thm:comparison-test-series:
   - decl: [hasSum_iff_tendsto_nat_of_nonneg, summable_of_sum_range_le,
-      not_summable_iff_tendsto_nat_atTop_of_nonneg,
+      isLUB_hasProd, not_summable_iff_tendsto_nat_atTop_of_nonneg,
       Summable.of_norm_bounded_eventually_nat, summable_of_isBigO_nat,
-      Asymptotics.IsEquivalent.summable_iff_nat]
+      Asymptotics.isBigO_of_div_tendsto_nhds,
+      Asymptotics.isBigO_of_div_tendsto_nhds_of_ne_zero]
     match: partial
     note: >-
-      The first three declarations give (1) without the statement on the
-      supremum. The next two are the first statement in (2), and the last one is
-      the case of the limit 1 in (3).
+      The first four declarations give (1). The attribute to_additive derives the
+      statement on the supremum from the third one. The next two are the first
+      statement in (2), and with the last two they give (3) for a finite limit ℓ.
+      The case ℓ = ∞ in (3) and the sum ∞ in the second statement of (2) are not
+      stated.
     checked: 2027-01-02
 
 thm:root-and-ratio-tests:
@@ -260,6 +287,14 @@ thm:root-and-ratio-tests:
       at least 1. The second and the fourth one are the case of a limit in (3).
       The root test was not found for series of numbers. For the radius of
       convergence of a power series it is the formula of Cauchy and Hadamard.
+    checked: 2027-01-02
+
+ex:convergence-tests-applied:
+  - decl: [Real.summable_pow_div_factorial, Real.summable_one_div_nat_rpow]
+    match: partial
+    note: >-
+      The first series in (2), and the first one in (4), without the use of the
+      tests.
     checked: 2027-01-02
 
 thm:integral-test-series:
@@ -279,9 +314,19 @@ thm:integral-test-series:
     source: tauceti
     match: partial
     note: >-
-      Part (3), without the interval for the limit. The sums start after the
-      left end of the interval of integration, so the term f(1) is missing in
-      them.
+      Part (3). The sums start after the left end of the interval of integration,
+      so the term f(1) is missing in them. That the numbers lie in [0, f(1)] is
+      not stated. It follows from part (1).
+    checked: 2027-01-02
+
+ex:p-series-and-bertrand-series:
+  - decl: [Real.summable_one_div_nat_rpow, Real.strictAnti_eulerMascheroniSeq',
+      Real.tendsto_harmonic_sub_log, Real.eulerMascheroniConstant]
+    match: partial
+    note: >-
+      The convergence of the p-series in (1), and (2). The sequence in (2) is
+      Real.eulerMascheroniSeq', with the value 2 for n = 0. The bounds for the
+      remainder in (1) and the series in (3) are not there.
     checked: 2027-01-02
 
 thm:alternating-series-remainder:
@@ -294,6 +339,16 @@ thm:alternating-series-remainder:
       with an even and with an odd number of terms. The bound for the remainder
       follows from them. Mathlib states it as alternating_series_error_bound,
       but only for a summable sequence.
+    checked: 2027-01-02
+
+ex:alternating-harmonic-series:
+  - decl: Complex.tendsto_sum_range_taylorSeries_neg_log
+    source: tauceti
+    match: partial
+    note: >-
+      The sum of the series in (1). For z = -1 the partial sums of the series of
+      zⁿ/n tend to -log 2, and the term with n = 0 is 0. The rearrangement in (2)
+      and the example in (3) are not there.
     checked: 2027-01-02
 
 thm:rearrangement-absolutely-convergent-series:
@@ -309,19 +364,23 @@ thm:rearrangement-absolutely-convergent-series:
     checked: 2027-01-02
 
 thm:cauchy-product-mertens:
-  - decl: cauchy_product
-    match: partial
-    note: >-
-      The first statement, in a ring with an absolute value. The declaration
-      says that the difference between the product of the partial sums and the
-      partial sum of the Cauchy product tends to 0, if the partial sums of one
-      series and those of the absolute values of the other one are Cauchy
-      sequences.
-    checked: 2027-01-02
-  - decl: [summable_norm_sum_mul_range_of_summable_norm,
+  - decl: [cauchy_product, summable_norm_sum_mul_range_of_summable_norm,
       tsum_mul_tsum_eq_tsum_sum_range_of_summable_norm]
+    match: general
+    note: >-
+      The first declaration is the first statement, in a ring with an absolute
+      value. It says that the difference between the product of the partial sums
+      and the partial sum of the Cauchy product tends to 0, if the partial sums
+      of one series and those of the absolute values of the other one are Cauchy
+      sequences. The other two are the case of two absolutely convergent series,
+      in a complete normed ring.
+    checked: 2027-01-02
+
+ex:cauchy-products:
+  - decl: [hasSum_coe_mul_geometric_of_norm_lt_one,
+      tsum_coe_mul_geometric_of_norm_lt_one, Real.exp_add]
     match: partial
     note: >-
-      The second statement and the formula for the sum, for two absolutely
-      convergent series in a complete normed ring.
+      The sum of the series of n qⁿ in (1), and the rule for the exponential
+      function in (2). The example in (3) is not there.
     checked: 2027-01-02

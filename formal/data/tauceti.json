@@ -1030,6 +1030,22 @@
    "start": 284,
    "kind": "theorem"
   },
+  "AntitoneOn.mul_sum_le_integral_le_mul_sum": {
+   "file": "TauCeti/Analysis/SumIntegralComparisons.lean",
+   "module": "TauCeti.Analysis.SumIntegralComparisons",
+   "line": 140,
+   "end": 158,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "AntitoneOn.uniform_mesh_darboux_bounds": {
+   "file": "TauCeti/Analysis/SumIntegralComparisons.lean",
+   "module": "TauCeti.Analysis.SumIntegralComparisons",
+   "line": 162,
+   "end": 198,
+   "start": 160,
+   "kind": "theorem"
+  },
   "ApproximatesLinearOn.exists_eq_zero_of_two_mul_norm_le": {
    "file": "TauCeti/Analysis/Calculus/ApproximatesLinearOn/Basic.lean",
    "module": "TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic",
@@ -6948,6 +6964,14 @@
    "line": 213,
    "end": 241,
    "start": 209,
+   "kind": "theorem"
+  },
+  "ContinuousOn.eVariationOn_eq_of_image_eq_sphere": {
+   "file": "TauCeti/MeasureTheory/Function/AreaFormula/Circle.lean",
+   "module": "TauCeti.MeasureTheory.Function.AreaFormula.Circle",
+   "line": 110,
+   "end": 115,
+   "start": 108,
    "kind": "theorem"
   },
   "ContinuousOn.index_eq_of_isPreconnected": {
@@ -13978,6 +14002,14 @@
    "line": 245,
    "end": 249,
    "start": 243,
+   "kind": "theorem"
+  },
+  "IsPreconnected.eq_exp_sub_smul_of_hasDerivWithinAt": {
+   "file": "TauCeti/Analysis/ODE/ScalarLinear.lean",
+   "module": "TauCeti.Analysis.ODE.ScalarLinear",
+   "line": 216,
+   "end": 224,
+   "start": 213,
    "kind": "theorem"
   },
   "IsPreconnected.isInvertible_of_forall_norm_le": {
@@ -25930,6 +25962,14 @@
    "start": 372,
    "kind": "theorem"
   },
+  "Real.abs_sqrt_sub_sqrt_le": {
+   "file": "TauCeti/Analysis/Real/Sqrt.lean",
+   "module": "TauCeti.Analysis.Real.Sqrt",
+   "line": 450,
+   "end": 454,
+   "start": 449,
+   "kind": "theorem"
+  },
   "Real.continuous_sineIntegral": {
    "file": "TauCeti/Analysis/SpecialFunctions/SineIntegral.lean",
    "module": "TauCeti.Analysis.SpecialFunctions.SineIntegral",
@@ -26018,6 +26058,22 @@
    "start": 95,
    "kind": "def"
   },
+  "Real.hasDerivAt_artanh": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Artanh.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Artanh",
+   "line": 204,
+   "end": 229,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_tanh": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Hyperbolic.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Hyperbolic",
+   "line": 197,
+   "end": 202,
+   "start": 196,
+   "kind": "theorem"
+  },
   "Real.isCoprime_convNum_convDen": {
    "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
    "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
@@ -26042,12 +26098,44 @@
    "start": 437,
    "kind": "theorem"
   },
+  "Real.not_continuousAt_indicator_rat": {
+   "file": "TauCeti/Topology/Instances/Real/IndicatorRat.lean",
+   "module": "TauCeti.Topology.Instances.Real.IndicatorRat",
+   "line": 27,
+   "end": 38,
+   "start": 26,
+   "kind": "theorem"
+  },
   "Real.odd_sineIntegral": {
    "file": "TauCeti/Analysis/SpecialFunctions/SineIntegral.lean",
    "module": "TauCeti.Analysis.SpecialFunctions.SineIntegral",
    "line": 89,
    "end": 90,
    "start": 89,
+   "kind": "theorem"
+  },
+  "Real.one_add_inv_pow_lt_exp": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Exp/OneAddInvPow.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Exp.OneAddInvPow",
+   "line": 27,
+   "end": 37,
+   "start": 26,
+   "kind": "theorem"
+  },
+  "Real.one_sub_cos_eq_sq_div_two_mul_sinc_sq": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Trigonometric/Sinc.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Trigonometric.Sinc",
+   "line": 169,
+   "end": 175,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "Real.one_sub_tanh_sq": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Hyperbolic.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Hyperbolic",
+   "line": 183,
+   "end": 188,
+   "start": 181,
    "kind": "theorem"
   },
   "Real.partQuot": {
@@ -26096,6 +26184,14 @@
    "line": 225,
    "end": 238,
    "start": 225,
+   "kind": "theorem"
+  },
+  "Real.tanh_strictMono": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Hyperbolic.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Hyperbolic",
+   "line": 146,
+   "end": 148,
+   "start": 144,
    "kind": "theorem"
   },
   "Real.tendsto_sineIntegral_mul_atTop": {
@@ -30865,6 +30961,54 @@
    "line": 343,
    "end": 348,
    "start": 341,
+   "kind": "theorem"
+  },
+  "TauCeti.BoxIntegral.HasHenstockIntervalIntegral.eq_intervalIntegral": {
+   "file": "TauCeti/Analysis/BoxIntegral/Oriented/Basic.lean",
+   "module": "TauCeti.Analysis.BoxIntegral.Oriented.Basic",
+   "line": 371,
+   "end": 373,
+   "start": 370,
+   "kind": "theorem"
+  },
+  "TauCeti.BoxIntegral.HasHenstockIntervalIntegral.norm_le_of_norm_le_const": {
+   "file": "TauCeti/Analysis/BoxIntegral/Oriented/Basic.lean",
+   "module": "TauCeti.Analysis.BoxIntegral.Oriented.Basic",
+   "line": 301,
+   "end": 304,
+   "start": 299,
+   "kind": "theorem"
+  },
+  "TauCeti.BoxIntegral.HenstockIntervalIntegrable.aemeasurable": {
+   "file": "TauCeti/Analysis/BoxIntegral/Oriented/Measurable.lean",
+   "module": "TauCeti.Analysis.BoxIntegral.Oriented.Measurable",
+   "line": 115,
+   "end": 133,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.BoxIntegral.hasDerivWithinAt_henstockPrimitive_of_continuousWithinAt": {
+   "file": "TauCeti/Analysis/BoxIntegral/Oriented/Primitive.lean",
+   "module": "TauCeti.Analysis.BoxIntegral.Oriented.Primitive",
+   "line": 114,
+   "end": 135,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "TauCeti.BoxIntegral.hasHenstockIntervalIntegral_sub_of_primitive": {
+   "file": "TauCeti/Analysis/BoxIntegral/Oriented/Basic.lean",
+   "module": "TauCeti.Analysis.BoxIntegral.Oriented.Basic",
+   "line": 533,
+   "end": 536,
+   "start": 532,
+   "kind": "theorem"
+  },
+  "TauCeti.BoxIntegral.hasIntegral_Henstock_of_hasDerivAt_off_countable": {
+   "file": "TauCeti/Analysis/BoxIntegral/FundThmCalculus.lean",
+   "module": "TauCeti.Analysis.BoxIntegral.FundThmCalculus",
+   "line": 123,
+   "end": 135,
+   "start": 121,
    "kind": "theorem"
   },
   "TauCeti.BrauerGroup.instCommGroup": {
@@ -59964,6 +60108,14 @@
    "start": 207,
    "kind": "theorem"
   },
+  "TauCeti.cos_bound_six": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds",
+   "line": 73,
+   "end": 85,
+   "start": 71,
+   "kind": "theorem"
+  },
   "TauCeti.cosh_hyperbolicDist": {
    "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.Hyperbolic.ClosedForm",
@@ -61212,6 +61364,14 @@
    "start": 482,
    "kind": "theorem"
   },
+  "TauCeti.eVariationOn_eq_lintegral_enorm_derivWithin": {
+   "file": "TauCeti/Analysis/Calculus/MetricVariation.lean",
+   "module": "TauCeti.Analysis.Calculus.MetricVariation",
+   "line": 60,
+   "end": 80,
+   "start": 58,
+   "kind": "theorem"
+  },
   "TauCeti.eZero": {
    "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
    "module": "TauCeti.SetTheory.Descriptive.EZero",
@@ -61362,6 +61522,14 @@
    "line": 71,
    "end": 89,
    "start": 69,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_exp_smul_of_hasDerivWithinAt_smul": {
+   "file": "TauCeti/Analysis/ODE/ScalarLinear.lean",
+   "module": "TauCeti.Analysis.ODE.ScalarLinear",
+   "line": 165,
+   "end": 170,
+   "start": 162,
    "kind": "theorem"
   },
   "TauCeti.eq_flowOfLipschitz": {
@@ -65197,6 +65365,14 @@
    "start": 73,
    "kind": "theorem"
   },
+  "TauCeti.hasSum_conditional_nat_iff": {
+   "file": "TauCeti/Topology/Algebra/InfiniteSum/NatInt.lean",
+   "module": "TauCeti.Topology.Algebra.InfiniteSum.NatInt",
+   "line": 127,
+   "end": 131,
+   "start": 125,
+   "kind": "theorem"
+  },
   "TauCeti.hasSum_holomorphicCalculus_of_hasFPowerSeriesOnBall": {
    "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/PowerSeries.lean",
    "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.PowerSeries",
@@ -66286,6 +66462,22 @@
    "line": 95,
    "end": 99,
    "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.intervalIntegral.tendsto_riemannSum": {
+   "file": "TauCeti/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic",
+   "line": 467,
+   "end": 474,
+   "start": 464,
+   "kind": "theorem"
+  },
+  "TauCeti.intervalIntegral.tendsto_riemannSum_zero_one": {
+   "file": "TauCeti/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic",
+   "line": 478,
+   "end": 484,
+   "start": 476,
    "kind": "theorem"
   },
   "TauCeti.inv_dftMatrix": {
@@ -70614,6 +70806,14 @@
    "start": 105,
    "kind": "theorem"
   },
+  "TauCeti.monotone_one_add_inv_pow": {
+   "file": "TauCeti/Algebra/Order/Field/OneAddInvPow.lean",
+   "module": "TauCeti.Algebra.Order.Field.OneAddInvPow",
+   "line": 37,
+   "end": 62,
+   "start": 35,
+   "kind": "theorem"
+  },
   "TauCeti.monotone_partitionEntropyRate_finiteGeneratingLabel": {
    "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/CountablyGenerated.lean",
    "module": "TauCeti.Dynamics.Ergodic.MeasureEntropy.CountablyGenerated",
@@ -74593,6 +74793,14 @@
    "start": 294,
    "kind": "theorem"
   },
+  "TauCeti.summable_conditional_nat_iff": {
+   "file": "TauCeti/Topology/Algebra/InfiniteSum/NatInt.lean",
+   "module": "TauCeti.Topology.Algebra.InfiniteSum.NatInt",
+   "line": 135,
+   "end": 138,
+   "start": 133,
+   "kind": "theorem"
+  },
   "TauCeti.summable_fourierCoeff_of_contDiff": {
    "file": "TauCeti/Analysis/Fourier/Decay.lean",
    "module": "TauCeti.Analysis.Fourier.Decay",
@@ -75495,6 +75703,14 @@
    "line": 219,
    "end": 223,
    "start": 217,
+   "kind": "theorem"
+  },
+  "TauCeti.transcendental_exp_of_isAlgebraic": {
+   "file": "TauCeti/NumberTheory/Transcendental/Lindemann/Corollaries.lean",
+   "module": "TauCeti.NumberTheory.Transcendental.Lindemann.Corollaries",
+   "line": 50,
+   "end": 64,
+   "start": 48,
    "kind": "theorem"
   },
   "TauCeti.translationFlow": {
@@ -77432,6 +77648,14 @@
    "end": 204,
    "start": 198,
    "kind": "def"
+  },
+  "UniformContinuousOn.exists_tendsto_nhdsWithin": {
+   "file": "TauCeti/Topology/UniformSpace/Complete.lean",
+   "module": "TauCeti.Topology.UniformSpace.Complete",
+   "line": 87,
+   "end": 92,
+   "start": 85,
+   "kind": "theorem"
   },
   "UniformSpace.Completion.algebraMap_residueField_bijective": {
    "file": "TauCeti/Topology/Algebra/ValuativeRel/Completion.lean",
