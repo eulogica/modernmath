@@ -3,7 +3,7 @@
 
 An elliptic curve over a field $K$ is given by a Weierstrass equation, that is, by a cubic equation $y^2+a_1xy+a_3y=x^3+a_2x^2+a_4x+a_6$ with coefficients in $K$ whose discriminant $\Delta$ is not zero. The discriminant is a polynomial in the
 coefficients. It is not zero if and only if the cubic curve of the equation has no singular point, that is, no point over an algebraic closure of $K$ at which both partial derivatives of the equation are zero. For example, the equation $y^2=x^3+Ax+B$ has the discriminant $-16(4A^3+27B^2)$. So over a field of
-characteristic $2$ this equation never gives an elliptic curve, and the terms $a_1xy$ and $a_3y$ are needed there. The points of an elliptic curve, together with one point at infinity, form an abelian group. This is the subject of [](#sec-group-law-elliptic-curve).
+characteristic $2$ this equation never gives an elliptic curve, and every elliptic curve in Weierstrass form has at least one of $a_1$ and $a_3$ nonzero. The affine points of an elliptic curve, together with its point at infinity, form an abelian group. This is the subject of [](#sec-group-law-elliptic-curve).
 
 This page contains
 
@@ -21,14 +21,19 @@ points of the projective plane over $L$ are the one-dimensional subspaces of $L^
 :label: def-weierstrass-equation
 
 Let $R$ be a ring. A *Weierstrass equation* $E$ over $R$ is an equation
+
 $$
 y^2+a_1xy+a_3y=x^3+a_2x^2+a_4x+a_6
 $$
+
 with coefficients $a_1,a_2,a_3,a_4,a_6\in R$. We write
+
 $$
 W_E(x,y)=y^2+a_1xy+a_3y-x^3-a_2x^2-a_4x-a_6\in R[x,y].
 $$
+
 The following elements of $R$ belong to $E$:
+
 $$
 \begin{aligned}
 b_2&=a_1^2+4a_2,\qquad b_4=a_1a_3+2a_4,\qquad b_6=a_3^2+4a_6,\\
@@ -37,6 +42,7 @@ c_4&=b_2^2-24b_4,\qquad c_6=-b_2^3+36b_2b_4-216b_6,\\
 \Delta&=-b_2^2b_8-8b_4^3-27b_6^2+9b_2b_4b_6 .
 \end{aligned}
 $$
+
 The element $\Delta$ is the *discriminant* of $E$. If $\varphi\colon R\to S$ is a homomorphism of rings, then $\varphi E$ is the Weierstrass equation over $S$ with the coefficients $\varphi(a_i)$. Its quantities are the images of the quantities of $E$ under $\varphi$. If $R$ is
 a subring of $S$, we regard $E$ also as a Weierstrass equation over $S$.
 :::
@@ -65,21 +71,27 @@ Let $E$ be a Weierstrass equation over a ring $R$.
 
 :::{prf:proof}
 (1) The first equation follows from
+
 $$
 (a_1^2+4a_2)(a_3^2+4a_6)-(a_1a_3+2a_4)^2=4a_1^2a_6+4a_2a_3^2+16a_2a_6-4a_1a_3a_4-4a_4^2 .
 $$
+
 In $c_4^3-c_6^2=(b_2^2-24b_4)^3-(b_2^3-36b_2b_4+216b_6)^2$ the terms $b_2^6$ and $b_2^4b_4$ cancel, and
+
 $$
 c_4^3-c_6^2=432b_2^2b_4^2-432b_2^3b_6-13824b_4^3+15552b_2b_4b_6-46656b_6^2 .
 $$
+
 The first two terms are $-432b_2^2(b_2b_6-b_4^2)=-1728b_2^2b_8$. So the right side is $1728\Delta$.
 
 (2) The left side is $4(y^2+a_1xy+a_3y)+(a_1x+a_3)^2$, and $4(x^3+a_2x^2+a_4x+a_6)+(a_1x+a_3)^2=4x^3+b_2x^2+2b_4x+b_6$.
 
 (3) Let $s_1=e_1+e_2+e_3$, $s_2=e_1e_2+e_1e_3+e_2e_3$, and $s_3=e_1e_2e_3$. Then $b_2=-4s_1$, $b_4=2s_2$, and $b_6=-4s_3$, and (1) gives $b_8=4s_1s_3-s_2^2$. We insert this in the definition of $\Delta$ and obtain
+
 $$
 \Delta=16\bigl(s_1^2s_2^2-4s_2^3-4s_1^3s_3+18s_1s_2s_3-27s_3^2\bigr).
 $$
+
 The factor in brackets is the square of $(e_1-e_2)(e_1-e_3)(e_2-e_3)$, as one sees by multiplying out.
 :::
 
@@ -87,6 +99,7 @@ The factor in brackets is the square of $(e_1-e_2)(e_1-e_3)(e_2-e_3)$, as one se
 :label: def-weierstrass-points
 
 Let $E$ be a Weierstrass equation over $K$, and let
+
 $$
 F_E(X,Y,Z)=Y^2Z+a_1XYZ+a_3YZ^2-X^3-a_2X^2Z-a_4XZ^2-a_6Z^3 .
 $$
@@ -98,6 +111,7 @@ $$
 :::
 
 The polynomial $F_E$ and its derivatives are homogeneous, so these conditions do not depend on the choice of the vector $(X,Y,Z)$. In (3) it is not enough to look at the points of $E(K)$, as {prf:ref}`ex-weierstrass-equations`(4) shows. The partial derivatives of $W_E$ are
+
 $$
 \frac{\partial W_E}{\partial x}=a_1y-3x^2-2a_2x-a_4\qquad\text{and}\qquad\frac{\partial W_E}{\partial y}=2y+a_1x+a_3 .
 $$
@@ -128,10 +142,13 @@ We write $(x,y)$ for the point $(x:y:1)$ of $E(L)$ and call it an *affine point*
 :label: def-weierstrass-change
 
 Let $E$ be a Weierstrass equation over a ring $R$. An *admissible change of variables* over $R$ is a quadruple $\tau=(u,r,s,t)$ with $u\in R^\times$ and $r,s,t\in R$. For every ring $S$ that contains $R$ it gives the map
+
 $$
 \tau\colon S^2\to S^2,\qquad\tau(x,y)=(u^2x+r,\ u^3y+u^2sx+t).
 $$
+
 Let $E^\tau$ be the Weierstrass equation over $R$ with the coefficients
+
 $$
 \begin{aligned}
 a_1'&=u^{-1}(a_1+2s),\\
@@ -141,6 +158,7 @@ a_4'&=u^{-4}(a_4-sa_3+2ra_2-(t+rs)a_1+3r^2-2st),\\
 a_6'&=u^{-6}(a_6+ra_4+r^2a_2+r^3-ta_3-t^2-rta_1).
 \end{aligned}
 $$
+
 Two Weierstrass equations $E$ and $E'$ over $R$ are *isomorphic* over $R$ if $E'=E^\tau$ for some admissible change of variables $\tau$ over $R$.
 :::
 
@@ -148,10 +166,13 @@ Two Weierstrass equations $E$ and $E'$ over $R$ are *isomorphic* over $R$ if $E'
 :label: prop-weierstrass-transformation
 
 Let $\tau=(u,r,s,t)$ be an admissible change of variables over $R$. In the ring $R[x,y]$ we have
+
 $$
 W_E(u^2x+r,\,u^3y+u^2sx+t)=u^6\,W_{E^\tau}(x,y),
 $$
+
 and $E^\tau$ is the only Weierstrass equation over $R$ with this property. The quantities of $E^\tau$ are
+
 $$
 \begin{aligned}
 b_2'&=u^{-2}(b_2+12r),\\
@@ -161,6 +182,7 @@ b_8'&=u^{-8}(b_8+3rb_6+3r^2b_4+r^3b_2+3r^4),\\
 c_4'&=u^{-4}c_4,\qquad c_6'=u^{-6}c_6,\qquad\Delta'=u^{-12}\Delta .
 \end{aligned}
 $$
+
 :::
 
 :::{prf:proof}
@@ -170,12 +192,14 @@ $u^5(a_1+2s)$, $-u^4(a_2-sa_1+3r-s^2)$, $u^3(a_3+ra_1+2t)$, and so on. These are
 The formulas for the $b_i'$ and for $c_4'$, $c_6'$, and $\Delta'$ are identities between polynomials in $a_1,a_2,a_3,a_4,a_6,r,s,t$ with integral coefficients, after a multiplication by a power of $u$. For $b_2'$, $b_4'$, and $b_6'$ they follow at once from the definitions.
 For example, $(a_1+2s)^2+4(a_2-sa_1+3r-s^2)=b_2+12r$. To prove the other identities we may work in the polynomial ring $\mathbb{Z}[a_1,\dots,a_6,r,s,t]$, in which $4$ and $1728$ are not zero divisors. The formula for $b_8'$ follows from $4b_8'=b_2'b_6'-b_4'^2$. For $c_4'$
 and $c_6'$ we have $(b_2+12r)^2-24(b_4+rb_2+6r^2)=b_2^2-24b_4$ and
+
 $$
 \begin{aligned}
 -(b_2+12r)^3&+36(b_2+12r)(b_4+rb_2+6r^2)\\
 &-216(b_6+2rb_4+r^2b_2+4r^3)=-b_2^3+36b_2b_4-216b_6,
 \end{aligned}
 $$
+
 and the formula for $\Delta'$ follows from $1728\Delta'=c_4'^3-c_6'^2$.
 :::
 
@@ -207,12 +231,14 @@ and the formula for $\Delta'$ follows from $1728\Delta'=c_4'^3-c_6'^2$.
 
 :::{prf:proof}
 (1) We compute $\tau(\tau'(x,y))$ with $\tau'(x,y)=(u'^2x+r',\,u'^3y+u'^2s'x+t')$. The first coordinate is $(uu')^2x+u^2r'+r$. The second one is
+
 $$
 \begin{aligned}
 u^3(u'^3y+u'^2s'x+t')&+u^2s(u'^2x+r')+t\\
 &=(uu')^3y+(uu')^2(us'+s)x+u^3t'+u^2sr'+t .
 \end{aligned}
 $$
+
 This is the map of the quadruple that is given for $\tau\tau'$. Let $M_\tau$ be the matrix of the linear map in (3), with entries in $R$. The same calculation gives $M_{\tau\tau'}=M_\tau M_{\tau'}$. The matrix $M_\tau$ determines $\tau$, because $u=u^3\cdot(u^2)^{-1}$ and $s=(u^2)^{-1}(u^2s)$. So
 the product of the quadruples is associative, and one checks the statements on the identity element and on $\tau^{-1}$ by inserting these quadruples in the formula for the product.
 
@@ -227,20 +253,24 @@ The next proposition shows that the admissible changes of variables are not a sp
 :::{prf:proposition} Linear maps between Weierstrass equations
 :label: prop-weierstrass-change-projective
 
-Let $E$ and $E'$ be Weierstrass equations over $K$, and let $T\colon K^3\to K^3$ be a bijective linear map that maps the line spanned by $(0,1,0)$ onto itself and satisfies $F_E\circ T=cF_{E'}$ for some $c\in K^\times$. Then there are a unique admissible
+Let $E$ and $E'$ be Weierstrass equations over $K$, and let $T\colon K^3\to K^3$ be a bijective linear map that maps the line spanned by $(0,1,0)$ onto itself and satisfies $F_E\circ T=cF_{E'}$ in $K[X,Y,Z]$ for some $c\in K^\times$. Then there are a unique admissible
 change of variables $\tau=(u,r,s,t)$ over $K$ and a unique $d\in K^\times$ with
+
 $$
 T(X,Y,Z)=d\,(u^2X+rZ,\ u^3Y+u^2sX+tZ,\ Z),
 $$
+
 and $E'=E^\tau$.
 :::
 
 :::{prf:proof}
 Let $T(0,1,0)=(0,\delta,0)$ and $T(1,0,0)=(\alpha,\beta,\gamma)$. By {prf:ref}`prop-weierstrass-point-at-infinity`(1) we have $F_E(T(X,Y,0))=-cX^3$. The coefficient of $XY^2$ in $F_E(\alpha X,\beta X+\delta Y,\gamma X)$ is $\gamma\delta^2$, and $\delta\neq0$. Hence $\gamma=0$, and the
 formula gives $\alpha^3=c$. Since $T$ is bijective, the last coordinate of $T(X,Y,Z)$ is $dZ$ with $d\in K^\times$. If we replace $T$ by $d^{-1}T$ and $c$ by $d^{-3}c$, we may assume that $d=1$. Then
+
 $$
 T(X,Y,Z)=(\alpha X+rZ,\ \beta X+\delta Y+tZ,\ Z)
 $$
+
 with $r,t\in K$. The coefficient of $Y^2Z$ in $F_E\circ T$ is $\delta^2$, and in $cF_{E'}$ it is $c$. So $\delta^2=\alpha^3$. We put $u=\delta/\alpha$. Then $u^2=\alpha^3/\alpha^2=\alpha$ and $u^3=\alpha u=\delta$. With $s=u^{-2}\beta$ the map $T$ has the required form. The number $d$ and the quadruple
 $\tau$ are determined by $T$. Finally $W_E(\tau(x,y))=F_E(T(x,y,1))=c\,W_{E'}(x,y)$ and $c=\alpha^3=u^6$. So $E'=E^\tau$ by {prf:ref}`prop-weierstrass-transformation`.
 :::
@@ -263,16 +293,20 @@ $(0,0)$ are $-a_6'$, $-a_4'$, and $a_3'$. So these coefficients are $0$. Hence $
 
 (2) First let the characteristic of $K$ be different from $2$. Let $g=4x^3+b_2x^2+2b_4x+b_6$. By {prf:ref}`lem-weierstrass-quantities`(2) we have $4W_E=\eta^2-g$ with $\eta=2y+a_1x+a_3$. We take derivatives and get $\partial W_E/\partial y=\eta$ and $4\,\partial W_E/\partial x=2a_1\eta-g'$. So a
 point $(x_0,y_0)\in\overline K^2$ is a singular point of $E(\overline K)$ if and only if
+
 $$
 2y_0+a_1x_0+a_3=0\qquad\text{and}\qquad g(x_0)=g'(x_0)=0 .
 $$
+
 The second condition means that $x_0$ is a multiple root of $g$, and $y_0$ is determined by $x_0$. Over $\overline K$ we have $g=4(x-e_1)(x-e_2)(x-e_3)$. If $\Delta=0$, then two of the roots $e_i$ are equal, by {prf:ref}`lem-weierstrass-quantities`(3). A polynomial of degree $3$ has at most one multiple
 root. So there is exactly one singular point.
 
 Now let $K$ have characteristic $2$. Then the derivatives of $W_E$ are $a_1y+x^2+a_4$ and $a_1x+a_3$. Moreover $b_2=a_1^2$, $b_4=a_1a_3$, $b_6=a_3^2$, and
+
 $$
 \Delta=a_1^4b_8+a_3^4+a_1^3a_3^3 .
 $$
+
 If $a_1\neq0$, then both derivatives are zero only at the point with $x_0=a_3/a_1$ and $y_0=(x_0^2+a_4)/a_1$. A calculation gives $W_E(x_0,y_0)=\Delta/a_1^6$. So for $\Delta=0$ this is the only singular point. If $a_1=0$, then $\Delta=a_3^4$. For $\Delta=0$ we have $a_3=0$, and a point $(x_0,y_0)$ is singular if and
 only if $x_0^2=a_4$ and $y_0^2=x_0^3+a_2x_0^2+a_4x_0+a_6$. In characteristic $2$ every element of $\overline K$ has exactly one square root. So there is exactly one singular point.
 
@@ -290,9 +324,11 @@ Let the characteristic be $2$. Then $c_4=a_1^4$. If $c_4\neq0$, then the formula
 
 Let $E$ be a Weierstrass equation over $K$ with $\Delta=0$, let $S=(x_0,y_0)$ be the singular point of $E(\overline K)$, and let $\tau=(1,x_0,0,y_0)$. Then $E^\tau$ is the equation $y^2+a_1xy=x^3+bx^2$ with $b=a_2+3x_0$. Let $\alpha,\beta\in\overline K$ be the roots of $T^2+a_1T-b$. Then $E^\tau$
 is the equation
+
 $$
 (y-\alpha x)(y-\beta x)=x^3 .
 $$
+
 The lines $y-y_0=\alpha(x-x_0)$ and $y-y_0=\beta(x-x_0)$ are the *tangents* of $E$ at $S$. The point $S$ is a *node* if $\alpha\neq\beta$, and a *cusp* if $\alpha=\beta$.
 :::
 
@@ -378,9 +414,11 @@ isomorphism is not always given by a linear change of the coordinates of the pla
 :label: ex-weierstrass-equations
 
 (1) The equation $y^2+y=x^3-x$ over $\mathbb{Q}$ has $a_3=1$, $a_4=-1$, and $a_1=a_2=a_6=0$. So $b_2=0$, $b_4=-2$, $b_6=1$, $b_8=-1$, $c_4=48$, $c_6=-216$, and
+
 $$
 \Delta=-8\cdot(-2)^3-27=37 .
 $$
+
 It is an elliptic curve over $\mathbb{Q}$, and the same equation is an elliptic curve over the field $\mathbb{F}_p$ for every prime number $p\neq37$. Over $\mathbb{F}_{37}$ we have $\Delta=0$ and $c_4\neq0$. The singular point is the node $(5,18)$: we have $2\cdot18+1=37$, $3\cdot5^2-1=74$, and $18^2+18=342=5^3-5+6\cdot37$.
 The change of variables $(\tfrac12,0,0,-\tfrac12)$ takes the equation over $\mathbb{Q}$ to $y^2=x^3-16x+16$, whose discriminant is $2^{12}\cdot37$.
 
@@ -402,7 +440,7 @@ and $\Delta$, the relations between them, and the rules for their transformation
 is not $2$ or $3$, a linear change of the variables gives the equation of Weierstrass between the
 function $\wp$ and its derivative (Section 2, p. 180 of {cite}`Tate1974`). He states that the
 curve is nonsingular if and only if $\Delta\neq0$, and he describes the singular curves with a
-node and with a cusp (Section 2, pp. 180–182 of {cite}`Tate1974`). Milne reports that Tate first
+node and with a cusp (Section 2, pp. 180–182 of {cite}`Tate1974`). Milne reports that Tate
 wrote out these formulas for an arbitrary characteristic in a letter to Cassels (Chapter II,
 Section 2, p. 54 of {cite}`Milne2006`).
 
@@ -417,10 +455,14 @@ point $O$ to the point $O$ is given by an admissible change of variables (Chapte
 maps, and it holds also for equations with $\Delta=0$.
 
 Angdinata and Xu prove that a singular point implies $\Delta=0$ by a translation of this point to
-$(0,0)$ (Section 2.2, p. 6:5 of {cite}`AngdinataXu2023`). Diamond and Shurman state that the
-coordinates of the singular point of a singular equation belong to the ground field (Section 8.1,
-p. 313 of {cite}`DiamondShurman2005`). By {prf:ref}`ex-weierstrass-equations`(4) this needs a
-condition on the field, such as the one in {prf:ref}`thm-weierstrass-singular-point`(3).
+$(0,0)$ (Section 2.2, p. 6:5 of {cite}`AngdinataXu2023`). In the first printing of their book, Diamond and Shurman assert
+that the singular point has coordinates in the ground field (Section 8.1, p. 313, and Exercise
+8.1.5(a), p. 316 of {cite}`DiamondShurman2005`). Shurman's corrections to the third printing add
+a perfectness hypothesis in characteristic $2$ (correction to p. 316, line $-15$ of that
+printing), and also apply to earlier printings (pp. 1, 5 of {cite}`Shurman2016ModularFormsErrata`).
+The analogous obstruction in characteristic $3$ is not covered by that correction (noted by ModernMath).
+{prf:ref}`ex-weierstrass-equations`(4) gives counterexamples in both characteristics, and
+{prf:ref}`thm-weierstrass-singular-point`(3) gives sufficient conditions for rationality.
 
 % formalisation-note
 

@@ -1,7 +1,7 @@
 (sec-torsion-points-elliptic-curve)=
 # Torsion points of an elliptic curve
 
-The points $P$ of an elliptic curve $E$ with $nP=O$ form the subgroup $E[n]$ of the $n$-torsion points. If the ground field is separably closed and its characteristic does not divide $n$, then $E[n]$ is isomorphic to $(\mathbb{Z}/n\mathbb{Z})^2$. It follows that a finite subgroup of $E(K)$ whose order is not divisible by the characteristic of $K$ is a
+For an elliptic curve $E$ over $K$, the points $P$ over an algebraic closure of $K$ with $nP=O$ form the subgroup $E[n]$ of the $n$-torsion points. If the ground field is separably closed and its characteristic does not divide $n$, then every point of $E[n]$ is defined over $K$, and $E[n]$ is isomorphic to $(\mathbb{Z}/n\mathbb{Z})^2$. It follows that a finite subgroup of $E(K)$ whose order is not divisible by the characteristic of $K$ is a
 product of at most two cyclic groups, for every field $K$. For example, in a characteristic different from $2$ the points of order $2$ on the elliptic curve $y^2=(x-e_1)(x-e_2)(x-e_3)$ are $(e_1,0)$, $(e_2,0)$, and $(e_3,0)$, and together with $O$ they form a group that is isomorphic to $(\mathbb{Z}/2\mathbb{Z})^2$.
 
 This page contains
@@ -92,7 +92,7 @@ Let $n\geq1$. The group $E[n]$ is finite, and it has at most $n^2$ elements. If 
 We may assume that $K=\overline K$. By {prf:ref}`cor-division-polynomials-coprime` $q_n\neq0$. The first coordinate of an affine point of $E[n]$ is a root of $q_n$. So $E[n]$ is finite. To count its elements, we count the first coordinates of the points $P$ with $nP=Q$ or $nP=-Q$ for a suitable point $Q$.
 
 Let $Q=(c,e)$ be an affine point of $E(K)$ with $2Q\neq O$. By {prf:ref}`prop-elliptic-curve-order-two` this excludes only finitely many points. Let $M$ be the set of the points $P\in E(K)$ with $nP=Q$ or $nP=-Q$. By {prf:ref}`thm-elliptic-curve-divisible` each of these two equations has a solution, and its solutions form a coset of $E[n]$. Since $Q\neq-Q$, the set $M$ has $2\,|E[n]|$ elements.
-With a point $P$ the set $M$ contains also $-P$, and $P\neq-P$, since $nP\neq-nP$. So the number of the first coordinates of the points of $M$ is $|E[n]|$. By {prf:ref}`thm-division-polynomials-multiples` these first coordinates are the roots of the polynomial $f_c=\varphi_n-c\,q_n$ in $K$. It is monic of degree $n^2$. So $|E[n]|\leq n^2$, and equality holds if and only if $f_c$ has no multiple root.
+With a point $P$ the set $M$ contains also $-P$, and $P\neq-P$, since $nP\neq-nP$. So the number of the first coordinates of the points of $M$ is $|E[n]|$. By {prf:ref}`thm-division-polynomials-multiples` each such first coordinate is a root of $f_c=\varphi_n-c\,q_n$. Conversely, at any root $x_0$ of $f_c$, coprimality gives $q_n(x_0)\neq0$. Choose a point $P$ above $x_0$. Then $nP$ is affine with first coordinate $c$, so $nP=Q$ or $nP=-Q$. Thus $|E[n]|$ counts the distinct roots of $f_c$. This polynomial is monic of degree $n^2$. So $|E[n]|\leq n^2$, and equality holds if and only if $f_c$ has no multiple root.
 
 Now let the characteristic of $K$ not divide $n$. We show that $f_c$ has no multiple root for a suitable choice of $Q$. The coefficient of $x^{2n^2-2}$ in the polynomial $h=\varphi_n'q_n-\varphi_nq_n'$ is $n^2\cdot n^2-n^2(n^2-1)=n^2\neq0$, by {prf:ref}`prop-division-polynomials-degree`. So $h\neq0$. Let $x_0$ be a multiple root of $f_c$. Then
 $\varphi_n(x_0)=c\,q_n(x_0)$ and $\varphi_n'(x_0)=c\,q_n'(x_0)$. Hence $h(x_0)=0$, and $x_0$ is one of the finitely many roots of $h$. Moreover $q_n(x_0)\neq0$ by
@@ -167,8 +167,7 @@ the six points $(w,\pm\sqrt{-3})$, and the points of order $3$ over $\mathbb{Q}$
 
 Tate states that, for a separably closed field $K$ and a number $m$ that is not divisible by the
 characteristic, the group $E(K)$ is divisible by $m$ and the group of its points of order dividing
-$m$ is isomorphic to $(\mathbb{Z}/m\mathbb{Z})^2$; he also describes the points of order dividing
-a power of the characteristic (Theorem 1, p. 185 of {cite}`Tate1974`). Diamond and Shurman quote
+$m$ is isomorphic to $(\mathbb{Z}/m\mathbb{Z})^2$. In characteristic $p>0$, over an algebraically closed field, he also states divisibility by $p$ and describes the points of order dividing a power of $p$ (Theorem 1, p. 185 of {cite}`Tate1974`). Diamond and Shurman quote
 the corresponding theorem without proof (Theorem 7.1.3, p. 255, and Theorem 8.1.2, p. 313 of
 {cite}`DiamondShurman2005`), and Schoof uses it for finite fields of characteristic different from
 $2$ and $3$ (Section 2, p. 485 of {cite}`Schoof1985`). Over the complex numbers the theorem
